@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1571082:por
 title: Declaração de Rectificação n.º 1128/2011
 short_title: null
-summary: Rectifica os dados referentes à classificação profissional de Pedro Miguel Gomes Ferreira
+summary: Rectifica os dados referentes à classificação profissional de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1128/2011
 
-Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 116, de 17 de Junho de 2010, no despacho n.º 10210/2010, dados referentes ao docente Pedro Miguel Gomes Ferreira, que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, de 15 de Março, publicado no Diário da República, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê «no ano lectivo de 2008-2009, o 1.º ano da profissionalização em serviço» deve ler-se «no ano lectivo de 2008-2009, o 2.º ano da profissionalização em serviço».
+Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 116, de 17 de Junho de 2010, no despacho n.º 10210/2010, dados referentes ao docente [nome], que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, de 15 de Março, publicado no Diário da República, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê «no ano lectivo de 2008-2009, o 1.º ano da profissionalização em serviço» deve ler-se «no ano lectivo de 2008-2009, o 2.º ano da profissionalização em serviço».
 
 7 de Julho de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

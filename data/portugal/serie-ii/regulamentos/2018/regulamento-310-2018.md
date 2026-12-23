@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ b) O Vogal da Junta de Freguesia com responsabilidade sobre a Educação;
 
 c) Um representante do Agrupamento de Escolas Gaia Nascente;
 
-d) Um representante da Fundação Joaquim Oliveira Lopes;
+d) Um representante da Fundação [nome];
 
 e) Um representante da entidade coordenadora do programa Gai@prende+ na Freguesia;
 
@@ -176,7 +178,7 @@ b) O Vogal da Junta de Freguesia com o Pelouro da Educação que assegura a subs
 
 c) Um representante do Agrupamento de Escolas Gaia Nascente;
 
-d) Um representante da Fundação Joaquim Oliveira Lopes;
+d) Um representante da Fundação [nome];
 
 e) Um representante da entidade coordenadora do programa Gai@prende+ na Freguesia;
 

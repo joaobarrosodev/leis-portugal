@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2685830:por
 title: Portaria n.º 287/2008
 short_title: null
-summary: Passagem do NRP Comandante João Belo ao estado de desarmamento para abate
+summary: Passagem do NRP Comandante [nome] ao estado de desarmamento para abate
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Portaria n.º 287/2008
 
-Alteração da situação de armamento de unidades navais - NRP Comandante João Belo
+Alteração da situação de armamento de unidades navais - NRP Comandante [nome]
 
-Tornando-se necessário passar o NRP Comandante João Belo ao estado de desarmamento, com vista ao abate ao efectivo dos navios da Marinha;
+Tornando-se necessário passar o NRP Comandante [nome] ao estado de desarmamento, com vista ao abate ao efectivo dos navios da Marinha;
 
 No uso da competência que me é conferida pelo disposto na alínea a., do número 4., do artigo 8º, da lei n.º 111/91, de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional,
 
 Determino:
 
-Que o NRP Comandante João Belo passe ao estado de desarmamento para abate, a partir do dia 07 de Março de 2008.
+Que o NRP Comandante [nome] passe ao estado de desarmamento para abate, a partir do dia 07 de Março de 2008.
 
 7 de Março de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

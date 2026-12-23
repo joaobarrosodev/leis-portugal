@@ -4,7 +4,7 @@ id: pt:dre:2834546:por
 title: Regulamento n.º 358/2013
 short_title: null
 summary: Alteração ao regulamento de reingresso, mudança de curso e transferência para a Escola Superior de Enfermagem Dr.
-  José Timóteo Montalvão Machado
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ validation:
 
 # Regulamento n.º 358/2013
 
-Regulamento dos Regimes de Reingresso, Mudança de Curso e Transferência para a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento dos Regimes de Reingresso, Mudança de Curso e Transferência para a Escola Superior de Enfermagem Dr. [nome]
 
 Alteração ao [Regulamento n.º 593/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/593-2010-2508434), de 9 de julho
 
-Tendo-se procedido à alteração do Regulamento dos regimes de reingresso, mudança de curso e transferência para a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, publicado no Diário da República, 2.ª série, n.º 132, de 9 de julho de 2010, republica -se na íntegra o referido Regulamento com as alterações introduzidas, ao abrigo do disposto no n.º 3 do artigo 10.º da Portaria n.º 401/2007, de 5 de abril.
+Tendo-se procedido à alteração do Regulamento dos regimes de reingresso, mudança de curso e transferência para a Escola Superior de Enfermagem Dr. [nome], publicado no Diário da República, 2.ª série, n.º 132, de 9 de julho de 2010, republica -se na íntegra o referido Regulamento com as alterações introduzidas, ao abrigo do disposto no n.º 3 do artigo 10.º da Portaria n.º 401/2007, de 5 de abril.
 
 Preâmbulo
 
@@ -124,7 +126,7 @@ Nos termos do disposto no n.º 1 do artigo 10.º da mesma portaria, é aprovado 
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento estabelece as normas relativas aos regimes de reingresso, mudança de curso e transferência no ciclo de estudos conducente ao grau de licenciado na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM).
+1 - O presente regulamento estabelece as normas relativas aos regimes de reingresso, mudança de curso e transferência no ciclo de estudos conducente ao grau de licenciado na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM).
 
 2 - O disposto no presente Regulamento aplica-se aos estudantes que estejam ou tenham estado matriculados e inscritos em estabelecimento de ensino superior nacional ou estrangeiro reconhecido como tal pelas autoridades competentes.
 
@@ -150,13 +152,13 @@ b) Cursos de Bacharelato em Enfermagem, Ano Complementar de Formação em Enferm
 
 ###### Artigo 4.º — Creditação
 
-1 - Cabe ao Conselho Técnico-Científico do Escola Superior Dr. José Timóteo Montalvão Machado, creditar a formação obtida pelo estudante durante anterior inscrição no mesmo curso ou no curso que o antecedeu.
+1 - Cabe ao Conselho Técnico-Científico do Escola Superior Dr. José Timóteo Montalvão [nome], creditar a formação obtida pelo estudante durante anterior inscrição no mesmo curso ou no curso que o antecedeu.
 
 2 - O número de créditos a realizar para a obtenção do grau académico não pode ser superior à diferença entre o número de créditos necessário para a obtenção do grau e o valor creditado.
 
 ###### Artigo 5.º — Condições habilitacionais para a mudança de curso
 
-1 - A mudança de curso é requerida ao Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão Machado
+1 - A mudança de curso é requerida ao Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão [nome]
 
 2 - Podem requerer a mudança de curso, os estudantes cuja última inscrição tenha sido realizada em curso superior diferente do CLE e que satisfaçam as seguintes condições:
 
@@ -168,9 +170,9 @@ c) Os estudantes que tenham estado inscritos e matriculados em estabelecimento d
 
 ###### Artigo 6.º — Creditação
 
-1 - Os alunos integram-se nos programas e Plano de estudos em vigor na Escola Superior Dr. José Timóteo Montalvão Machado.
+1 - Os alunos integram-se nos programas e Plano de estudos em vigor na Escola Superior Dr. José Timóteo Montalvão [nome].
 
-2 - Cabe ao Conselho Técnico-Científico da Escola Superior Dr. José Timóteo Montalvão Machado proceder à adequação em créditos ECTS das unidades curriculares que o estudante concluiu e que sejam reconhecidas como integrantes do plano de estudos do curso para o qual o estudante requer a mudança.
+2 - Cabe ao Conselho Técnico-Científico da Escola Superior Dr. José Timóteo Montalvão [nome] proceder à adequação em créditos ECTS das unidades curriculares que o estudante concluiu e que sejam reconhecidas como integrantes do plano de estudos do curso para o qual o estudante requer a mudança.
 
 ###### Artigo 7.º — Transferência
 
@@ -186,7 +188,7 @@ b) Ter estado inscrito e matriculado em estabelecimento de ensino superior estra
 
 ###### Artigo 8.º — Creditação
 
-1 - Cabe ao Conselho Técnico-Científico da Escola Superior Dr. José Timóteo Montalvão Machado, creditar a formação obtida pelo estudante durante a sua anterior inscrição num curso congénere ao curso para o qual solicitou transferência, nos termos da legislação em vigor.
+1 - Cabe ao Conselho Técnico-Científico da Escola Superior Dr. José Timóteo Montalvão [nome], creditar a formação obtida pelo estudante durante a sua anterior inscrição num curso congénere ao curso para o qual solicitou transferência, nos termos da legislação em vigor.
 
 ### CAPÍTULO II — Regime geral de admissão por reingresso, mudança de curso e transferência
 
@@ -200,11 +202,11 @@ b) Ter estado inscrito e matriculado em estabelecimento de ensino superior estra
 
 1 - O reingresso não está sujeito a limitações quantitativas.
 
-2 - A mudança de curso e a transferência estão sujeitas a limitações quantitativas, fixadas anualmente pelo Conselho de Direção do Escola Superior Dr. José Timóteo Montalvão Machado.
+2 - A mudança de curso e a transferência estão sujeitas a limitações quantitativas, fixadas anualmente pelo Conselho de Direção do Escola Superior Dr. José Timóteo Montalvão [nome].
 
 a) O número de vagas destinado à inscrição no 1.º ano do ciclo de estudos está sujeito à aplicação de 20 % das vagas aprovadas para a 1.ª matrícula, nos termos do n.º 2 e 3 do artigo 5.º do [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115), de 2 de outubro, alterado pelos Decretos-Leis n.os [64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março e [88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), de 23 de maio.
 
-b) Ao abrigo do n.º 4 do artigo 4.º da portaria n.º 401/2007 de 5 de abril o Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão Machado pode aceitar requerimentos de reingresso, mudança de curso e transferência em qualquer momento do ano letivo, sempre que entenda existirem ou poder criar condições de integração dos requerentes nos cursos em causa, nomeadamente a existência de vagas oriundas do contingente geral.
+b) Ao abrigo do n.º 4 do artigo 4.º da portaria n.º 401/2007 de 5 de abril o Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão [nome] pode aceitar requerimentos de reingresso, mudança de curso e transferência em qualquer momento do ano letivo, sempre que entenda existirem ou poder criar condições de integração dos requerentes nos cursos em causa, nomeadamente a existência de vagas oriundas do contingente geral.
 
 ###### Artigo 11.º — Candidatura
 
@@ -236,7 +238,7 @@ f) Nota biográfica de acesso ao ensino superior onde conste, de acordo com o ap
 
 i) Certidão de um curso do ensino secundário (12 anos de escolaridade) ou de habilitação legalmente equivalente ou do 10.º/11.º e do 12.º ano de escolaridade, com a respetiva classificação final;
 
-ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 2 do artigo 5.º do presente regulamento (Ficha ENES);
+ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 2 do artigo 5.º do presente regulamento ([nome]);
 
 g) No caso dos estudantes oriundos de sistemas de ensino superior estrangeiros, documento que permita atestar que o candidato reúne as condições previstas no n.º 2 do artigo 5.º;
 
@@ -258,7 +260,7 @@ c) Infrinjam expressamente alguma das regras fixadas pelo presente regulamento.
 
 1 - Quando se considerar necessário, os critérios de seriação para os requerimentos de mudança de curso ou de transferência serão determinados pelo número de créditos obtidos e pelas classificações das unidades curriculares.
 
-2 - Sempre que dois ou mais candidatos sejam colocados em situação de empate e disputem o último lugar disponível para esse concurso, cabe ao Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão Machado decidir quanto ao desempate e, se necessário, criar vagas adicionais para o efeito.
+2 - Sempre que dois ou mais candidatos sejam colocados em situação de empate e disputem o último lugar disponível para esse concurso, cabe ao Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão [nome] decidir quanto ao desempate e, se necessário, criar vagas adicionais para o efeito.
 
 ###### Artigo 15.º — Decisão
 
@@ -288,7 +290,7 @@ c) Excluído.
 
 1 - Os requerimentos de reingresso, transferência e mudança de curso, podem ser apresentados dentro dos prazos estabelecidos para o efeito, em cada ano letivo.
 
-2 - O Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão Machado pode aceitar requerimentos de mudança de curso, transferência e reingresso em qualquer momento do ano letivo, sempre que entenda existirem ou poder criar condições de integração dos requerentes nos cursos em causa.
+2 - O Conselho de Direção da Escola Superior Dr. José Timóteo Montalvão [nome] pode aceitar requerimentos de mudança de curso, transferência e reingresso em qualquer momento do ano letivo, sempre que entenda existirem ou poder criar condições de integração dos requerentes nos cursos em causa.
 
 3 - A apreciação desses requerimentos e a publicitação dos resultados da seriação das mudanças de cursos e das transferências, serão realizadas dentro dos prazos estabelecidos para o efeito, em cada ano letivo.
 

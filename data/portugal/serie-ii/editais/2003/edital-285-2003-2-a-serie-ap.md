@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -612,7 +614,7 @@ Com a entrada em vigor do presente Regulamento considera-se revogada a Tabela de
 
 Nível ... Freguesia ... Aglomerados urbanos
 
-1 ... Fátima ... Cidade de Fátima + Cova da Iria + Moita Redonda + Lomba d'Égua + Aljustrel + Moimento + Casa Velha + Eira da Pedra.
+1 ... Fátima ... Cidade de Fátima + Cova da Iria + Moita Redonda + [nome] + Aljustrel + Moimento + Casa Velha + Eira da Pedra.
 
 1 ... Nossa Senhora das Misericórdias, Nossa Senhora da Piedade - ... Cidade de Ourém + Ourém/Castelo + Santo Amaro + Lagoa da Carapita + Vale do Lobo + Hortas + Regato + Corredoura + Lagarinho + Penigardos.
 
@@ -634,7 +636,7 @@ Nível ... Freguesia ... Aglomerados urbanos
 
 2 ... Gondemaria ... Gondemaria + Cidral + Fartaria + Palheiro + Cardiais.
 
-2 ... Matas ... Matas + Achada + Casal Menino + Cubal + Barreirinhas.
+2 ... Matas ... Matas + Achada + [nome] + Cubal + Barreirinhas.
 
 2 ... Matas ... Lavradio + Vesparia + Perdigão.
 
@@ -642,7 +644,7 @@ Nível ... Freguesia ... Aglomerados urbanos
 
 2 ... Nossa Senhora das Misericórdias ... Melroeira.
 
-2 ... Nossa Senhora da Piedade ... Vale Travesso + Casal Matos + Casal Castanheiro.
+2 ... Nossa Senhora da Piedade ... Vale Travesso + [nome] + [nome].
 
 2 ... Nossa Senhora da Piedade ... Alqueidão + Cartacha + Quinta Nova + Casais da Caridade.
 
@@ -656,7 +658,7 @@ Nível ... Freguesia ... Aglomerados urbanos
 
 2 ... Rio de Couros ... Sandoeira + Castelejo.
 
-2 ... Seiça ... Seiça + Pombalinho + Outeiro + Alqueidão + Carvalhal + Chão de Maçãs + Estremadouro.
+2 ... Seiça ... Seiça + Pombalinho + Outeiro + Alqueidão + Carvalhal + [nome] + Estremadouro.
 
 2 ... Seiça ... Pêras Ruivas + Pedreiras.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 2257/2024](https://diariodarepublica.pt/dr/detalhe/despacho/2257-2024-854001183), de 1 de março, publicado no Diário da República, 2.ª série, n.º 44, de 1 de março de 2024, retifica-se que onde se lê:
 
-"[...] com o doutor Diogo Canhão de Sousa Canavarro, na sequência de concurso de seleção internacional para um lugar de investigador, [...]"
+"[...] com o doutor [nome], na sequência de concurso de seleção internacional para um lugar de investigador, [...]"
 
 deve ler-se:
 
-"[...] com o Doutor Diogo Canhão de Sousa Canavarro, na sequência de concurso de seleção internacional para um lugar de investigador (equiparado a investigador auxiliar), [...]"
+"[...] com o Doutor [nome], na sequência de concurso de seleção internacional para um lugar de investigador (equiparado a investigador auxiliar), [...]"
 
 E onde se lê:
 

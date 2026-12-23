@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,69 +88,69 @@ Deliberação n.º 260/2005 - AP. - Por deliberação do conselho de administra�
 
 Renovados os regimes de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Janeiro de 2005, aos seguintes enfermeiros:
 
-Maria da Conceição Silva Martins.
+[nome].
 
-Maria Leonor Reis Oliveira Sanches.
+[nome].
 
-Maria José Lourenço.
+[nome].
 
-Eurico Ferreira Santos.
+[nome].
 
-Maria Helena Brito Valente Rocha.
+[nome].
 
-Luís António Marques Vieira Polido.
+[nome].
 
-João Manuel Oliveira Gomes.
+[nome].
 
-Maria José Alcaide Carinhas.
+[nome].
 
-Olga Maria Santos Ferreira.
+[nome].
 
-Maria Teresa Lopes Anjos Machado.
+[nome].
 
-Maria Conceição Pereira Borges Reis Faria.
+[nome].
 
-Maria João Taia Cascais Viegas Santos.
+[nome].
 
-Maria Rosário Costa Lino Moura.
+[nome].
 
-Solange Couto Português.
+[nome].
 
-Antónia Conceição Antunes Fernandes.
+[nome].
 
-Maria de Fátima Egídio André Santos.
+[nome].
 
-Paula Cristina Fonseca Costa Vale Loureiro.
+[nome].
 
-José Manuel Santos Roseiro.
+[nome].
 
-Marisa Fátima Lopes Pereira Santos.
+[nome].
 
-Natividade Olinda Vasques Silva.
+[nome].
 
-Maria João Guerreiro Martins.
+[nome].
 
-Filomena Maria Conceição Nascimento Ferreira.
+[nome].
 
-Guilhermina Maria Pesquita Ferreira.
+[nome].
 
-Carla Maria Nobre Seabra Contente.
+[nome].
 
-Ana Paula Galamba Latourrete Martins.
+[nome].
 
-Maria Edite Alves Nunes.
+[nome].
 
-Maria Oliveira Augusto.
+[nome].
 
-Isabel Maria Almeida Lopes.
+[nome].
 
-Paula Fernanda Sá Pinto Araújo.
+[nome].
 
-José Manuel Rodrigues Gonzaga Machado.
+[nome].
 
-Ana Cristina Santos Rodrigues Ferreira.
+[nome].
 
-Ana Maria Castel-Branco Cabral Barata.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

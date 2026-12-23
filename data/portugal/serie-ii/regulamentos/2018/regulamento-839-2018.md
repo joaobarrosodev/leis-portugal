@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ O presente regulamento define os critérios, as competências e os procedimentos
 
 ###### Artigo 2.º — Âmbito de Aplicação
 
-Serão abrangidos pelo presente regulamento todos os atletas e outros agentes desportivos que estejam enquadrados no Associativismo Desportivo da Nazaré, ou sejam naturais do Concelho de Nazaré e tenham desempenho desportivo de destaque.
+Serão abrangidos pelo presente regulamento todos os atletas e outros agentes desportivos que estejam enquadrados no Associativismo Desportivo [nome], ou sejam naturais do Concelho de Nazaré e tenham desempenho desportivo de destaque.
 
 ###### Artigo 3.º — Objetivos
 
@@ -178,7 +180,7 @@ P - Mérito Desportivo (Distrital, Regional, Nacional e Internacional).
 
 a) Formulário online;
 
-b) Via correio eletrónico (edi.milhazes@cm-nazare.pt);
+b) Via correio eletrónico ([número]);
 
 c) Em mão, no gabinete de relações públicas da Câmara Municipal da Nazaré;
 

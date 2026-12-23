@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 1242/2001 (2.ª série)
 
-Portaria n.º 1242/2001 (2.ª série). - Pela [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, foram expropriados a Filipe Gonzalez Blanco Félix os prédios rústicos Corte do Poço e Freiras, com 631,7625 ha, sito na freguesia de Brinches, concelho de Serpa, e inscrito na respectiva matriz cadastral sob o artigo 1 da secção O, Cangueiro, com 62,3750 ha, sito na freguesia de Brinches, concelho de Serpa, e inscrito na respectiva matriz cadastral sob o artigo 28 da secção N, e Sesmo da Lobata e Vale de Calças, com 17,6375 ha, sito na freguesia de Santa Maria, concelho de Serpa, inscrito na respectiva matriz cadastral sob o artigo 1 da secção H.
+Portaria n.º 1242/2001 (2.ª série). - Pela [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, foram expropriados a [nome] os prédios rústicos Corte do Poço e Freiras, com 631,7625 ha, sito na freguesia de Brinches, concelho de Serpa, e inscrito na respectiva matriz cadastral sob o artigo 1 da secção O, Cangueiro, com 62,3750 ha, sito na freguesia de Brinches, concelho de Serpa, e inscrito na respectiva matriz cadastral sob o artigo 28 da secção N, e Sesmo da Lobata e Vale de Calças, com 17,6375 ha, sito na freguesia de Santa Maria, concelho de Serpa, inscrito na respectiva matriz cadastral sob o artigo 1 da secção H.
 
-Na sequência do pedido de reversão de uma área de 151,2660 ha do prédio rústico Corte do Poço e Freiras, formulado por Maria Manuel de Meireles Vasconcelos Félix e Maria Teresa Meireles Blanco Félix Nunes Caiado, herdeiras do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, confirmando-se a existência dos requisitos previstos neste normativo para a reversão, ou seja, que as herdeiras do anterior titular regressaram à posse da área em apreço.
+Na sequência do pedido de reversão de uma área de 151,2660 ha do prédio rústico Corte do Poço e Freiras, formulado por [nome], herdeiras do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, confirmando-se a existência dos requisitos previstos neste normativo para a reversão, ou seja, que as herdeiras do anterior titular regressaram à posse da área em apreço.
 
 Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, reverter a mencionada área de 151,2660 ha do prédio rústico Corte do Poço e Freiras, determinando para o efeito a derrogação da [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, na parte em que o expropria.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,8 +76,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2406599:por
-  label: Exonerado o Lic. José Miguel Fernandes das funções de Presidente da Entidade das Contas e Financiamentos Políticos,
-    pela DECL.383/2008.27.11.2008.TCS, DR.IIS [231] de 27.11.2008
+  label: Exonerado o Lic. [nome] das funções de Presidente da Entidade das Contas e Financiamentos Políticos, pela DECL.383/2008.27.11.2008.TCS,
+    DR.IIS [231] de 27.11.2008
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/383-2008-2406599
   date: '2008-11-27'
 - type: cites
@@ -104,12 +106,12 @@ validation:
 
 Declaração n.º 6/2005 (2.ª série). - Nos termos do artigo 6.º, n.º 1, da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de Janeiro, declara-se que, em sessão plenária realizada em 12 de Janeiro de 2005, foram eleitos pelo Tribunal Constitucional os seguintes membros da Entidade das Contas e Financiamentos Políticos, criada pela [Lei n.º 19/2003](https://diariodarepublica.pt/dr/detalhe/lei/19-2003-692850), de 20 de Junho:
 
-Presidente - Licenciado José Miguel Antunes Fernandes.
+Presidente - Licenciado [nome].
 
 Vogais:
 
-Licenciado Jorge Manuel Senica Galamba Marques.
+Licenciado [nome].
 
-Licenciado Pedro Manuel Travassos de Carvalho.
+Licenciado [nome].
 
 12 de Janeiro de 2005. - O Presidente do Tribunal Constitucional, Artur Joaquim de Faria Maurício.

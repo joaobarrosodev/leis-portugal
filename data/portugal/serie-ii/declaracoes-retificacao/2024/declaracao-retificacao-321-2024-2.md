@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Retifica nome de trabalhadora
 
-Por ter saído com inexatidão, no Diário da República, 2.ª série, n.º 62, de 27 de março de 2024, retifica-se que no Aviso n.º 6779/2024/2, de 27 de março, ponto 1, linha 8, onde se lê «[...] Fátima Alexandra Passinho Alves» deve ler-se «[…] Fátima Alexandra Passarinho Alves».
+Por ter saído com inexatidão, no Diário da República, 2.ª série, n.º 62, de 27 de março de 2024, retifica-se que no Aviso n.º 6779/2024/2, de 27 de março, ponto 1, linha 8, onde se lê «[...] [nome]» deve ler-se «[…] [nome]».
 
 4 de abril de 2024. - A Presidente, Rute Lima.
 

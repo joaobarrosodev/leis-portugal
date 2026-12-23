@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1284407:por
 title: Deliberação n.º 1340/2009
 short_title: null
-summary: Designa a licenciada Maria Cristina Pereira Andrade Monteiro da Costa presidente do conselho clínico do Agrupamento
-  de Centros de Saúde Dão Lafões I
+summary: Designa a licenciada [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Dão Lafões I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +95,7 @@ validation:
 
 Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/lei/28-2008-456484) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Dão Lafões I a Licenciada Maria Cristina Pereira Andrade Monteiro da Costa, Chefe de Serviço de Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Dão Lafões I a Licenciada [nome], Chefe de Serviço de Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
@@ -102,38 +103,6 @@ Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diarioda
 
 Notas curriculares
 
-Dados Biográficos
-
-Maria Cristina Pereira Andrade Monteiro da Costa, nascida a [data], no concelho de Lisboa, casada, residente em Viseu, licenciada em Medicina e Cirurgia pela Faculdade de Medicina da Universidade de Lisboa, inscrita no Colégio da Especialidade da Ordem dos Médicos com a cédula profissional n.º 17.693, iniciando a sua actividade medica a 16 de Janeiro de 1978.
-
-Formação Académica
-
-Licenciou-se em Medicina a 12 de Janeiro de 1978 com 14 valores.
-
-Inicia funções como Médica da Carreira de Clínica Geral / Medicina Familiar em Agosto de 1982 no Centro de Saúde de Viseu.
-
-Atinge o grau de Assistente com a classificação de 17,5 valores e é provida no lugar em 06 de Junho de 1990.
-
-Passa a regime de trabalho de 42 horas semanais com exclusividade em 19 de Maio de 1990.
-
-Obteve a categoria de Assistente Graduado com o respectivo provimento a 06 de Julho de 1995.
-
-Concorre para a categoria de Chefe de Serviço, sendo provida no lugar a 01 de Março de 2000.
-
-Cargos
-
-De Janeiro de 1988 a Dezembro de 1995, exerce funções de Coordenadora Concelhia de Saúde Infantil.
-
-Em Fevereiro de 1999 é nomeada Chefe de Serviço de Cuidados Personalizados de Saúde.
-
-A partir de Abril de 1999 é orientadora dos estágios referentes ao Internato Complementar de Pediatria a nível dos Cuidados de Saúde Primários.
-
-Em Julho de 1999 é colocada interinamente como Directora do Centro de saúde de Viseu 1, ocorrendo a nomeação em Outubro do mesmo ano.
-
-Em 1999, 2001 e 2002 integra como vogal efectiva diversos júris de concursos.
-
-Desempenha funções de Coordenadora Concelhia de Saúde Escolar e Desabituação Tabagica desde 2002.
-
-É nomeada em Fevereiro de 2003 como representante da Sub-região de Saúde de Viseu na Unidade Coordenadora Funcional da Urgência Geral.
+[…]
 
 201759137

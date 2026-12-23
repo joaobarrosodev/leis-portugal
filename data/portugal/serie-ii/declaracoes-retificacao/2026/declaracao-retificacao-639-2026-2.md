@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ deve ler-se:
 
 «Caraterização do posto de trabalho:
 
-Exerce com base em diretivas bem definidas e instruções gerais, funções de natureza executiva e de aplicação de métodos e processos, nas áreas de atuação comuns e instrumentais e nos vários domínios de atuação dos órgãos e serviços, requerendo conhecimentos técnicos, teóricos e práticos, incumbindo-lhe nomeadamente o apoio administrativo à Assembleia Municipal, incluindo a atividade internalizada do Centro de Acolhimento a Micro Empresas de Moura (CAMM) da Empresa Municipal Lógica que consiste na prestação de informação sobre o funcionamento do CAMM; receção de candidaturas e encaminhamento para a avaliação superior; elaboração de contratos de comodato; gestão de espaços comuns, nomeadamente limpeza e manutenção.»
+Exerce com base em diretivas bem definidas e instruções gerais, funções de natureza executiva e de aplicação de métodos e processos, nas áreas de atuação comuns e instrumentais e nos vários domínios de atuação dos órgãos e serviços, requerendo conhecimentos técnicos, teóricos e práticos, incumbindo-lhe nomeadamente o apoio administrativo à Assembleia Municipal, incluindo a atividade internalizada do Centro de Acolhimento a Micro Empresas [nome] (CAMM) da Empresa Municipal Lógica que consiste na prestação de informação sobre o funcionamento do CAMM; receção de candidaturas e encaminhamento para a avaliação superior; elaboração de contratos de comodato; gestão de espaços comuns, nomeadamente limpeza e manutenção.»
 
 Nestes termos, é concedido o prazo de 10 dias úteis para apresentação de candidaturas a todos os potenciais interessados no procedimento concursal em causa, a contar da data de publicação da presente retificação no Diário da República e na Bolsa de Emprego Público (BEP).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 614/2002 (2.ª série)
 
-Portaria n.º 614/2002 (2.ª série). - Considerando que a licenciada Maria Vitória da Silva Lopes Pereira, a exercer ininterruptamente funções dirigentes, em comissão de serviço, desde 14 de Setembro de 1994, no cargo de Chefe de Divisão de Informação e Documentação na ex-Direcção-Geral dos Serviços de Informática do Ministério da Justiça, tendo-lhe sido renovada a comissão de serviço, em 15 de Julho de 1997, e encontrando-se, desde 14 de Setembro de 2000, em gestão corrente no exercício de tais funções;
+Portaria n.º 614/2002 (2.ª série). - Considerando que a licenciada [nome], a exercer ininterruptamente funções dirigentes, em comissão de serviço, desde 14 de Setembro de 1994, no cargo de Chefe de Divisão de Informação e Documentação na ex-Direcção-Geral dos Serviços de Informática do Ministério da Justiça, tendo-lhe sido renovada a comissão de serviço, em 15 de Julho de 1997, e encontrando-se, desde 14 de Setembro de 2000, em gestão corrente no exercício de tais funções;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7, e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

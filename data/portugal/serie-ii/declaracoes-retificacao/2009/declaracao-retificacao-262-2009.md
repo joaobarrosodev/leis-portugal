@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 262/2009
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 245/2009, publicada no Diário da República, n.º 15, 2.ª Série, de 22 de Janeiro de 2009, rectifica-se onde se lê "... foi Maria Regina dos Santos Parreira Martins ..." deve ler-se "... foi Maria Regina dos Santos Parreira Henriques ..." (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter saído com inexactidão a deliberação (extracto) n.º 245/2009, publicada no Diário da República, n.º 15, 2.ª Série, de 22 de Janeiro de 2009, rectifica-se onde se lê "... foi [nome] ..." deve ler-se "... foi [nome] ..." (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Janeiro de 2009. - A Presidente do Conselho de Administração, Adelaide Belo.

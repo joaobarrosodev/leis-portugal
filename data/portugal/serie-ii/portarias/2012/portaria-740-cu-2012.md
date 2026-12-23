@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 740-CU/2012
 
-A Igreja de Nossa Senhora da Purificação de Montelavar é uma característica edificação religiosa da região de Lisboa, que ocupa uma pequena plataforma dominante, formando um adro. A primeira campanha construtiva remonta ao reinado de D. Manuel, e a esta seguiram-se, ao longo dos dois séculos seguintes, diversos melhoramentos e reformas.
+A Igreja de Nossa Senhora da Purificação de Montelavar é uma característica edificação religiosa da região de Lisboa, que ocupa uma pequena plataforma dominante, formando um adro. A primeira campanha construtiva remonta ao reinado de [nome], e a esta seguiram-se, ao longo dos dois séculos seguintes, diversos melhoramentos e reformas.
 
 A parcela que subsiste da estrutura primitiva é a capela-mor rectangular, precedida por arco triunfal apontado ornamentado no intradorso com roseta, capitéis vegetalistas e um busto de anjo no fecho, sendo o espaço coberto por abóbada polinervada com bocetes decorados por motivos vegetalistas. No final do século XVII o templo recebeu uma grande campanha de obras, com a reconstrução da fachada principal e da nave, a edificação da torre sineira, da sacristia e de um alpendre, renovação que lhe deu o aspecto atual. A austeridade da estrutura, que acompanha o gosto chão da fachada e da nave, contrasta com o revestimento de azulejos de padrão do espaço interior, que conferem ao espaço cor e dinamismo.
 

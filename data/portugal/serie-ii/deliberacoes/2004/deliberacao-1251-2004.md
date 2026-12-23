@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1251/2004. - Por deliberação do conselho de administração deste Hospital de 18 de Agosto de 2004:
 
-Maria Paula Pinto Martins Salazar Costa Reis, técnica superior de saúde assessora, ramo de farmácia - autorizada licença sem vencimento de longa duração, ao abrigo dos artigos 73.º, alínea c), 78.º, 79.º, 80.º, 81.º, 82.º e 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, e sob regime das normas dos artigos 15.º e 16.º do [Decreto-Lei n.º 285/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2002-438193), de 10 de Dezembro, com efeitos a 18 de Outubro de 2004, inclusive.
+[nome], técnica superior de saúde assessora, ramo de farmácia - autorizada licença sem vencimento de longa duração, ao abrigo dos artigos 73.º, alínea c), 78.º, 79.º, 80.º, 81.º, 82.º e 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, e sob regime das normas dos artigos 15.º e 16.º do [Decreto-Lei n.º 285/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2002-438193), de 10 de Dezembro, com efeitos a 18 de Outubro de 2004, inclusive.
 
 28 de Setembro de 2004. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

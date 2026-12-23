@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 # Deliberação n.º 970/2008
 
-Por deliberação do Conselho de Administração do Hospital Arcebispo João Crisóstomo de Cantanhede de 06-03-2008
+Por deliberação do Conselho de Administração do Hospital Arcebispo [nome] de 06-03-2008
 
-Nomeadas definitivamente precedendo concurso para a Categoria de Assistente Administrativo Principal para o quadro de pessoal do Hospital Arcebispo João Crisóstomo de Cantanhede as candidatas abaixo mencionadas, ao abrigo do artigo 8º de [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7.12 e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18.12
+Nomeadas definitivamente precedendo concurso para a Categoria de Assistente Administrativo Principal para o quadro de pessoal do Hospital Arcebispo [nome] as candidatas abaixo mencionadas, ao abrigo do artigo 8º de [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7.12 e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18.12
 
 Pessoal pertencente ao quadro de pessoal do Hospital
 
-Rosa Maria Jorge Valente - escalão 1 índice - 222
+[nome] - escalão 1 índice - 222
 
-Maria da Conceição Dinis Oliveira Tavares - escalão 1 - índice 222
+[nome] - escalão 1 - índice 222
 
-Maria de Lurdes Almeida da Silva Fontes - escalão 3 - índice 244
+[nome] - escalão 3 - índice 244
 
-Maria Manuela Rodrigues Oliveira Vilão - escalão 2 - índice 233
+[nome] - escalão 2 - índice 233
 
 As mesmas considerar-se-ão exoneradas da anterior categoria à data da aceitação do novo lugar.
 

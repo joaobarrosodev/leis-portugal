@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ validation:
 
 # Declaração de Retificação n.º 398/2024/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 82, de 26 de abril de 2024, o [Aviso (extrato) n.º 8832/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8832-2024-862906347), relativo a Ana Paula Santos Rodrigues e a Ana Cristina Aparício Teodoro Pereira, retifica-se que onde se lê:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 82, de 26 de abril de 2024, o [Aviso (extrato) n.º 8832/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8832-2024-862906347), relativo a [nome] e a [nome], retifica-se que onde se lê:
 
-"Ana Maria Santos Rodrigues
+"[nome]
 
-Ana Cristina Aparício Teodoro Pedreira"
+[nome]"
 
 deve ler-se:
 
-"Ana Paula Santos Rodrigues
+"[nome]
 
-Ana Cristina Aparício Teodoro Pereira".
+[nome]".
 
 16 de maio de 2024. - O Vogal do Conselho Diretivo, Nuno Venade.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1973/2001 (2.ª série)
 
-Portaria n.º 1973/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME, foi promovido ao posto de tenente-coronel o MAJ INF (17766982) Fernando Manuel Rodrigues Pereira Albuquerque, nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto. A antiguidade deste oficial no novo posto é contada desde 1 de Setembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do posto de tenente-coronel, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Mantém a situação de adido ao quadro pelo que, nos termos do artigo 192.º do EMFAR, não encerra vaga. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF (08976784) João Carlos Sobral dos Santos.
+Portaria n.º 1973/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME, foi promovido ao posto de tenente-coronel o MAJ INF ([número]) [nome], nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto. A antiguidade deste oficial no novo posto é contada desde 1 de Setembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do posto de tenente-coronel, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Mantém a situação de adido ao quadro pelo que, nos termos do artigo 192.º do EMFAR, não encerra vaga. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF ([número]) [nome].
 
 7 de Novembro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

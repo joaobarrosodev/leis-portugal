@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 622/2009
 
-Rectifica-se o [Despacho n.º 14668/2008](https://diariodarepublica.pt/dr/detalhe/despacho/14668-2008-2721162) de 30 de Abril de 2008, publicado no Diário da República 101 2.ª série de 27 de Maio de 2008, página 23525, onde se lê Tânia Isabel Machado dos Santos, do QZP de Lisboa Ocidental..., código 23, deve ler-se Tânia Isabel Machado dos Santos, do QZP da Península de Setúbal, código 15.
+Rectifica-se o [Despacho n.º 14668/2008](https://diariodarepublica.pt/dr/detalhe/despacho/14668-2008-2721162) de 30 de Abril de 2008, publicado no Diário da República 101 2.ª série de 27 de Maio de 2008, página [número], onde se lê [nome], do QZP de Lisboa Ocidental..., código 23, deve ler-se [nome], do QZP da Península de Setúbal, código 15.
 
 19 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Teresa Maria Silva Cabeça Vicente Rodrigues.

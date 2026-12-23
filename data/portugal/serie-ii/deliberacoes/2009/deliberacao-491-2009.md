@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2310243:por
 title: Deliberação n.º 491/2009
 short_title: null
-summary: Transferência de Armanda Isabel Fortuna Fernandes Barbosa Valcôvo, técnica de 1.ª classe da carreira técnica de diagnóstico
-  e terapêutica, área de radiologia, do quadro de pessoal do Centro Hospitalar de Setúbal, E. P. E., para o quadro de pessoal
-  da ARSLVT, I. P., Sub-Região de Saúde de Setúbal, Centro de Saúde de Barreiro
+summary: Transferência de [nome], técnica de 1.ª classe da carreira técnica de diagnóstico e terapêutica, área de radiologia,
+  do quadro de pessoal do Centro Hospitalar de Setúbal, E. P. E., para o quadro de pessoal da ARSLVT, I. P., Sub-Região de
+  Saúde de Setúbal, Centro de Saúde de Barreiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 # Deliberação n.º 491/2009
 
-Por deliberação de 30/12'09, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, IP, foi autorizada a transferência de Armanda Isabel Fortuna Fernandes Barbosa Valcôvo, técnica de 1.ª classe da carreira técnica de diagnóstico e terapêutica, área de radiologia, do quadro de pessoal do Centro Hospitalar de Setúbal, EPE, para o quadro de pessoal da ARSLVT, I. P., Sub-Região de Saúde de Setúbal, Centro de Saúde de Barreiro, ao abrigo do artigo 4.º da Lei 53/2006, de 7 de Dezembro.
+Por deliberação de 30/12'09, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, IP, foi autorizada a transferência de [nome], técnica de 1.ª classe da carreira técnica de diagnóstico e terapêutica, área de radiologia, do quadro de pessoal do Centro Hospitalar de Setúbal, EPE, para o quadro de pessoal da ARSLVT, I. P., Sub-Região de Saúde de Setúbal, Centro de Saúde de Barreiro, ao abrigo do artigo 4.º da Lei 53/2006, de 7 de Dezembro.
 
 5 de Fevereiro de 2009. - A Chefe de Divisão de Gestão de Recursos Humanos, Arlete da Fonseca Mendes.

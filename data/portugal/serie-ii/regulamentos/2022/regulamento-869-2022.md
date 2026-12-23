@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -325,7 +327,7 @@ Página de Internet: www.jf-olivais.pt
 
 Correio eletrónico: geral@jf-olivais.pt e educacao@jf-olivais.pt
 
-Telefone: 218 540 690
+Telefone: [número]
 
 Horário de Atendimento: de segunda-feira a sexta-feira entre as 09h00 e as 17h00
 

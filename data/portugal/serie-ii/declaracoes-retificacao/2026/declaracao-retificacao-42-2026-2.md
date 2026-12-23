@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,19 +113,19 @@ deve ler-se:
 
 No n.º 2 onde se lê:
 
-«Ref.ª A - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Bibliotecas (devendo a licenciatura enquadrar-se na área de educação e formação 322 da Classificação Nacional das Áreas de Educação e Formação (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 2 (dois) postos de trabalho, para exercer funções na Direção de Serviços de Bibliotecas;»
+«Ref.ª A - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Bibliotecas (devendo a licenciatura enquadrar-se na área de educação e formação 322 da Classificação Nacional das Áreas de Educação e Formação (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 2 (dois) postos de trabalho, para exercer funções na Direção de Serviços de Bibliotecas;»
 
 deve ler-se:
 
-«Ref.ª A - Candidatos com Licenciatura em Ciências da Documentação ou equivalente ou Licenciatura em qualquer área complementada por curso de especialização na área de biblioteca e documentação, ou Licenciatura complementada com parte curricular de Mestrado e/ou de Doutoramento na área das Ciências da Documentação ou equivalente, (devendo enquadrar-se na área de educação e formação 322 da Classificação Nacional das Áreas de Educação e Formação (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 2 (dois) postos de trabalho, para exercer funções na Direção de Serviços de Bibliotecas;»
+«Ref.ª A - Candidatos com Licenciatura em Ciências da Documentação ou equivalente ou Licenciatura em qualquer área complementada por curso de especialização na área de biblioteca e documentação, ou Licenciatura complementada com parte curricular de Mestrado e/ou de Doutoramento na área das Ciências da Documentação ou equivalente, (devendo enquadrar-se na área de educação e formação 322 da Classificação Nacional das Áreas de Educação e Formação (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 2 (dois) postos de trabalho, para exercer funções na Direção de Serviços de Bibliotecas;»
 
 No n.º 2 onde se lê:
 
-«Ref.ª B - Candidatos com licenciatura em Relações Internacionais (devendo a licenciatura enquadrar-se nas áreas de educação e formação 312 e 313 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 1 (um) posto de trabalho, para exercer funções na Direção de Serviços do Livro.»
+«Ref.ª B - Candidatos com licenciatura em Relações Internacionais (devendo a licenciatura enquadrar-se nas áreas de educação e formação 312 e 313 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 1 (um) posto de trabalho, para exercer funções na Direção de Serviços do Livro.»
 
 deve ler-se:
 
-«Ref.ª C - Candidatos com licenciatura em Relações Internacionais (devendo a licenciatura enquadrar-se nas áreas de educação e formação 312 e 313 da (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 1 (um) posto de trabalho, para exercer funções na Direção de Serviços do Livro.»
+«Ref.ª C - Candidatos com licenciatura em Relações Internacionais (devendo a licenciatura enquadrar-se nas áreas de educação e formação 312 e 313 da (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 1 (um) posto de trabalho, para exercer funções na Direção de Serviços do Livro.»
 
 No n.º 4 onde se lê:
 

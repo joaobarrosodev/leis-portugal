@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Deliberação da Câmara Municipal
 
 13 - Alteração do Plano Diretor Municipal por Adaptação ao Novo Estatuto das Estradas da Rede Rodoviária Nacional - Informação n.º 4115.
 
-A Câmara Municipal analisou a informação subscrita pela Técnica Superior, Rute Pereira de Sousa, sobre o assunto supra mencionado, na qual se refere que, na sequência da deliberação da Câmara Municipal de 16/11/2015, foi desencadeado o procedimento de alteração do Plano Diretor Municipal, para compatibilização do mesmo com o novo Estatuto das Estradas da Rede Rodoviária Nacional, aprovado pela [Lei n.º 34/2015](https://diariodarepublica.pt/dr/detalhe/lei/34-2015-67085601), de 27 de abril, do qual resulta a alteração da Planta de Condicionantes - Espaços Canais.
+A Câmara Municipal analisou a informação subscrita pela Técnica Superior, [nome], sobre o assunto supra mencionado, na qual se refere que, na sequência da deliberação da Câmara Municipal de 16/11/2015, foi desencadeado o procedimento de alteração do Plano Diretor Municipal, para compatibilização do mesmo com o novo Estatuto das Estradas da Rede Rodoviária Nacional, aprovado pela [Lei n.º 34/2015](https://diariodarepublica.pt/dr/detalhe/lei/34-2015-67085601), de 27 de abril, do qual resulta a alteração da Planta de Condicionantes - Espaços Canais.
 
 Atendendo ao disposto no artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT):
 

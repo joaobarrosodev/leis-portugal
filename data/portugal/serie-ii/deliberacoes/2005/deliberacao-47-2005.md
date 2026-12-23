@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 47/2005. - Por deliberação do conselho de administração d
 
 Autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas adiante indicadas:
 
-Susana Maria Vieira Ramos - 2 de Janeiro de 2005.
+[nome] - 2 de Janeiro de 2005.
 
-Mercedes Gallego Bilbao de Carvalho - 1 de Janeiro de 2005.
+[nome] - 1 de Janeiro de 2005.
 
-Paula Maria Pereira Santos - 6 de Janeiro de 2005.
+[nome] - 6 de Janeiro de 2005.
 
-Maria Isabel Coelho Jorge - 8 de Janeiro de 2005.
+[nome] - 8 de Janeiro de 2005.
 
-Isidro Francisco Lutas Faustino - 8 de Janeiro de 2005.
+[nome] - 8 de Janeiro de 2005.
 
-Edite de Jesus Pedro Nobre Diniz - 8 de Janeiro de 2005.
+[nome] - 8 de Janeiro de 2005.
 
-Marília de Fátima dos Santos Feteira - 12 de Janeiro de 2005.
+[nome] - 12 de Janeiro de 2005.
 
 23 de Dezembro de 2004. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

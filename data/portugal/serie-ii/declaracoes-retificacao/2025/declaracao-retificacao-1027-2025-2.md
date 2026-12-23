@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 1027/2025/2
 
-Por ter sido publicado com inexatidão, retifica-se o [Contrato (extrato) n.º 120/2025](https://diariodarepublica.pt/dr/detalhe/contrato-extrato/120-2025-943915107), publicado no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2025, respeitante à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Liliana Sofia Sequeira Paulos como professora auxiliar, na Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.
+Por ter sido publicado com inexatidão, retifica-se o [Contrato (extrato) n.º 120/2025](https://diariodarepublica.pt/dr/detalhe/contrato-extrato/120-2025-943915107), publicado no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2025, respeitante à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome] como professora auxiliar, na Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.
 
 Onde se lê:
 

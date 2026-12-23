@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 372/2024/2
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 6270/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6270-2024-856836511) publicitado no Diário da República, 2.ª série, n.º 59, de 22 de março de 2024, referente a homologação da lista de classificação final do procedimento concursal na categoria de enfermeiro especialista em enfermagem de saúde infantil e pediátrica, onde se lê "Susete Nunes Peres" deve ler-se "Susete Nunes Pires", onde se lê "12,75 valores" deve ler-se "13,40 valores", onde se lê "11,7 valores" deve ler-se "11,70 valores" e onde se lê "9,7 valores" deve ler-se "9,75 valores".
+Por ter saído com inexatidão o [Aviso (extrato) n.º 6270/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6270-2024-856836511) publicitado no Diário da República, 2.ª série, n.º 59, de 22 de março de 2024, referente a homologação da lista de classificação final do procedimento concursal na categoria de enfermeiro especialista em enfermagem de saúde infantil e pediátrica, onde se lê "[nome]" deve ler-se "[nome]", onde se lê "12,75 valores" deve ler-se "13,40 valores", onde se lê "11,7 valores" deve ler-se "11,70 valores" e onde se lê "9,7 valores" deve ler-se "9,75 valores".
 
 7 de maio de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Elisabete Rebelo Mendes.
 

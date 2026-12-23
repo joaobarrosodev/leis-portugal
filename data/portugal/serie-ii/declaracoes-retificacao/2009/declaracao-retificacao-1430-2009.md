@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,25 +89,25 @@ Declaração de rectificação n.º 1430/2009
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª serie, n.º69 de 08.04.09 o aviso (extracto) n.º 7728/2009, pp. 14244,14248,14249,14257, 14259,14269, rectifica-se que:
 
-Onde se lê: "(...) Deolinda Marques Pinto Baptista Duarte(...)".
+Onde se lê: "(...) [nome](...)".
 
-Deve ler-se: "(...)Deolinda Marques Pinto Baptista Duarte (...) mantem o exercício de funções em Timor".
+Deve ler-se: "(...)[nome] (...) mantem o exercício de funções em Timor".
 
-Onde se lê: "(...) Maria Isabel Monteiro Ginja (...)"
+Onde se lê: "(...) [nome] (...)"
 
-Deve ler-se: "(...) Maria Isabel Monteiro Ginja (...)" Tribunal: Aveiro, Secretaria dos Juízos (...)".
+Deve ler-se: "(...) [nome] (...)" Tribunal: Aveiro, Secretaria dos Juízos (...)".
 
-Onde se lê: "(...) Victor Renato Rodrigues da Costa (...)"
+Onde se lê: "(...) [nome] (...)"
 
-Deve ler-se: "(...) Victor Renato Rodrigues da Costa (...)" Tribunal: Aveiro, Família e Menores Secretaria dos Juízos (...)".
+Deve ler-se: "(...) [nome] (...)" Tribunal: Aveiro, Família e Menores Secretaria dos Juízos (...)".
 
-Onde se lê: "(...) Maria Luisa Carvalho Nogueira (...)"
+Onde se lê: "(...) [nome] (...)"
 
-Deve ler-se: "(...) Maria Luisa Carvalho Nogueira Tavares (...)
+Deve ler-se: "(...) [nome] (...)
 
-Onde se lê: "(...) Rui Pedro Torres da Silva (...)"Obs: cessa destacamento"
+Onde se lê: "(...) [nome] (...)"Obs: cessa destacamento"
 
-Deve ler-se: "(...) Rui Pedro Torres da Silva (...)" Obs: mantém destacamento"
+Deve ler-se: "(...) [nome] (...)" Obs: mantém destacamento"
 
 21 de Maio de 2009. - A Directora de Serviços, Helena Almeida.
 

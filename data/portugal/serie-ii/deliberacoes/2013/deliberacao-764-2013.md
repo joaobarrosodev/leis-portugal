@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1187171:por
 title: Deliberação n.º 764/2013
 short_title: null
-summary: Nomeação, em regime de substituição, do Licenciado e José António Ferreira para exercer o cargo de Coordenador do
-  Gabinete de Sistemas e Tecnologias de Informação
+summary: Nomeação, em regime de substituição, do Licenciado e [nome] para exercer o cargo de Coordenador do Gabinete de Sistemas
+  e Tecnologias de Informação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,70 +89,26 @@ validation:
 
 # Deliberação n.º 764/2013
 
-Por deliberação do Conselho Diretivo, publicada no Diário da República, 2.ª série, de 29 de junho, sob o n.º 854/2012, foi nomeado com efeitos a 29 de maio de 2012, o Eng.º Paulo Renato Marques Pinto, do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P., para o exercício, em regime de substituição, do cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, unidade orgânica criada pela Portaria n.º 158/2012, de 22 de maio, que aprovou os Estatutos do INEM, I. P.
+Por deliberação do Conselho Diretivo, publicada no Diário da República, 2.ª série, de 29 de junho, sob o n.º 854/2012, foi nomeado com efeitos a 29 de maio de 2012, o Eng.º [nome], do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P., para o exercício, em regime de substituição, do cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, unidade orgânica criada pela Portaria n.º 158/2012, de 22 de maio, que aprovou os Estatutos do INEM, I. P.
 
-Por carta datada de 31 de janeiro de 2013, o Eng.º Paulo Renato Marques Pinto, apresentou o seu pedido de demissão do mencionado cargo, por razões estritamente pessoais.
+Por carta datada de 31 de janeiro de 2013, o Eng.º [nome], apresentou o seu pedido de demissão do mencionado cargo, por razões estritamente pessoais.
 
 Considerando que:
 
 Importa proceder à nomeação do novo titular do referido Gabinete; e que
 
-O Licenciado em Estatística e Gestão de Informação e Pós-graduado em Gestão dos Sistemas e Tecnologias de Informação, José António Ferreira, é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete Sistemas e Tecnologias de Informação, como resulta da súmula curricular anexa à presente Deliberação,
+O Licenciado em Estatística e Gestão de Informação e Pós-graduado em Gestão dos Sistemas e Tecnologias de Informação, [nome], é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete Sistemas e Tecnologias de Informação, como resulta da súmula curricular anexa à presente Deliberação,
 
 O Conselho Diretivo delibera:
 
-1 - Aceitar o pedido de cessação da comissão de serviço do Eng.º Paulo Renato Marques Pinto, como Coordenador do Gabinete de Sistemas e Tecnologias de Informação, com efeitos a 31 de janeiro de 2013;
+1 - Aceitar o pedido de cessação da comissão de serviço do Eng.º [nome], como Coordenador do Gabinete de Sistemas e Tecnologias de Informação, com efeitos a 31 de janeiro de 2013;
 
-2 - Nomear, nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, o Licenciado em Estatística e Gestão de Informação, José António Ferreira para, em regime de substituição, exercer o cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
+2 - Nomear, nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, o Licenciado em Estatística e Gestão de Informação, [nome] para, em regime de substituição, exercer o cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
 
 27 de fevereiro de 2013. - O Conselho Diretivo: Miguel Soares de Oliveira, presidente - Júlio Pedro, vogal.
 
 Nota Curricular
 
-1 - Dados Pessoais:
-
-Nome: José António Ferreira;
-
-Data de Nascimento: [data].
-
-2 - Habilitações Literárias:
-
-Bacharel em Gestão Informática, ramo Informática de Gestão pelo Instituto Politécnico da Guarda - Escola Superior de Tecnologia e Gestão;
-
-Licenciado em Estatística e Gestão de Informação pela Universidade Nova de Lisboa - Instituto Superior de Estatística e Gestão de Informação;
-
-Pós-Graduação em Gestão dos Sistemas e Tecnologias de Informação pela Universidade Nova de Lisboa - Instituto Superior de Estatística e Gestão de Informação;
-
-Concluiu com aproveitamento a componente curricular do Curso de Mestrado em Gestão de Informação, especialização em Gestão de Sistemas e Tecnologias de Informação (em fase final de elaboração da dissertação) pela Universidade Nova de Lisboa - Instituto Superior de Estatística e Gestão de Informação.
-
-3 - Experiência Profissional:
-
-De fevereiro de 2013 até presente data: Coordenador do Gabinete de Sistemas e Tecnologias de Informação do Instituto Nacional de Emergência Médica, I. P.;
-
-De junho de 2012 a janeiro de 2013: Especialista informática do Instituto Nacional de Emergência Médica, I. P.;
-
-De janeiro de 2011 a maio de 2012: Coordenador do Serviço de Informática do Instituto Nacional de Emergência Médica, I. P.;
-
-De outubro de 2009 a janeiro de 2011: Chefe de Divisão de Informática e Comunicações Autoridade de Segurança Alimentar e Económica
-
-De junho de 2003 a outubro de 2009: Especialista informática do Instituto Nacional de Emergência Médica, I. P.;
-
-De dezembro de 2000 a junho de 2003: Técnico de Informática do Hospital de Santa Cruz;
-
-Entre 2006 e 2010 - Formador nas áreas das tecnologias de informação no Centro Hospitalar de Lisboa Ocidental;
-
-Entre 2006 e 2008 - Formador do curso Técnico de Informática no INETE - Instituto de Educação Técnica;
-
-Em 2005 - Formador nas áreas das tecnologias de informação no Hospital de Santa Cruz;
-
-Entre 2003 e 2006 - Formador nas áreas das tecnologias de informação no INOVINTER - Centro de Formação e de Inovação Tecnológica;
-
-Desde 2003 - Coordenador do projeto "Sistema de Apoio ao Assistente Social". Este projeto desenvolvido em ambiente Web (ASP, HTML e MSSQL) visa a informatização dos Serviços Sociais das Instituições de Saúde e de Apoio Social.
-
-4 - Formação Profissional:
-
-2012 - FORGEP - Programa de Formação em Gestão Pública;
-
-2008 - DESIS - Diploma de Especialização em Sistemas de Informação para a Saúde pelo INA - Instituto Nacional de Administração.
+[…]
 
 206821597

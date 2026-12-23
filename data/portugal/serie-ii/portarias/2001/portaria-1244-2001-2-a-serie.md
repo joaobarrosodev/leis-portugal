@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1244/2001 (2.ª série)
 
-Portaria n.º 1244/2001 (2.ª série). - Louvo o tenente-coronel farmacêutico NIM 09259971, José Manuel de Sousa Casanovas, pela forma extraordinariamente dedicada e elevada competência técnico-profissional como tem desempenhado as funções de director técnico do Laboratório de Análises Clínicas do Hospital Militar de Maputo, no âmbito da cooperação técnico-militar com Moçambique.
+Portaria n.º 1244/2001 (2.ª série). - Louvo o tenente-coronel farmacêutico NIM [número], [nome], pela forma extraordinariamente dedicada e elevada competência técnico-profissional como tem desempenhado as funções de director técnico do Laboratório de Análises Clínicas do Hospital Militar de Maputo, no âmbito da cooperação técnico-militar com Moçambique.
 
 No âmbito desta cooperação destaca-se a forma abnegada como, em ligação com o Hospital Militar de Belém, executou, entre 1997 e 1999, a montagem do Laboratório de Análises Clínicas do Hospital Militar de Maputo, desde a sua concepção arquitectónica em coordenação com a engenharia militar portuguesa, ao conceito e filosofia dos serviços a prestar pelo Laboratório, à coordenação logística, desde os processos de aquisição ao transporte e montagem de todos os meios técnicos e materiais necessários.
 
@@ -96,6 +98,6 @@ Com a sua acção e dedicação exemplares, desde sempre demonstradas, prestigio
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel farmacêutico NIM 09259971, José Manuel de Sousa Casanovas.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel farmacêutico NIM [número], [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

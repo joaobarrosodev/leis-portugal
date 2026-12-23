@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 1247/2002 (2.ª série)
 
-Edital n.º 1247/2002 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 2, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias, concurso de provas públicas para admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa na área científica de Dietética do Núcleo das Tecnologias da Saúde.
+Edital n.º 1247/2002 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 2, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias, concurso de provas públicas para admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa na área científica de Dietética do Núcleo das Tecnologias da Saúde.
 
 2 - O presente concurso tem por base o despacho n.º 8396/2002 (2.ª série), de 19 de Março, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2002, que atribui a esta Escola Superior 114 docentes ETI padrão.
 

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 Portugal está confrontado com diversos desafios associados à sustentabilidade e transição climática, com especial enfoque na descarbonização dos diversos setores da economia, de forma a cumprir o objetivo nacional de alcançar a neutralidade carbónica em 2050. No setor da mobilidade, tal implica o desenvolvimento de projetos que melhorem os sistemas de transporte coletivo, promovendo a utilização crescente do transporte público com a consequente redução da dependência do transporte individual rodoviário, contribuindo para a descarbonização do setor dos transportes.
 
-A Metro do Porto, S. A. (MP), pretende desenvolver um conjunto de projetos que se enquadram neste desígnio, nomeadamente: Linha da Trofa - Linha de Metro entre o ISMAI e o Muro com 3,10 km e 2 estações e Linha de BRT (Bus Rapid Transit/Metrobus) entre o Muro e Paradela com 7,12 km e 4 estações/paragens; Linha da Maia II - Linha de BRT entre Roberto Frias e Verdes II com cerca de 13,0 km e 16 estações/paragens; Linha de Gondomar - Linha de Metro entre o Estádio do Dragão e Souto com cerca de 6,9 km e 8 estações; Linha de São Mamede - Linha de Metro entre o Hospital de São João, Senhora da Hora e Estádio do Mar com cerca de 6,6 km e 8 estações.
+A Metro do Porto, S. A. (MP), pretende desenvolver um conjunto de projetos que se enquadram neste desígnio, nomeadamente: Linha da Trofa - Linha de Metro entre o ISMAI e o Muro com 3,10 km e 2 estações e Linha de BRT (Bus Rapid Transit/Metrobus) entre o Muro e Paradela com 7,12 km e 4 estações/paragens; Linha da Maia II - Linha de BRT entre [nome] com cerca de 13,0 km e 16 estações/paragens; Linha de Gondomar - Linha de Metro entre o Estádio do [nome] com cerca de 6,9 km e 8 estações; Linha de São Mamede - Linha de Metro entre o Hospital de São João, Senhora da Hora e Estádio do Mar com cerca de 6,6 km e 8 estações.
 
 O Portugal 2030, que materializa o Acordo de Parceria entre Portugal e a Comissão Europeia para aplicar 23 mil milhões de euros de fundos europeus em projetos que estimulem e desenvolvam a economia portuguesa, entre 2021 e 2027, conta com o Programa Temático designado Programa Ação Climática e Sustentabilidade (PACS), o qual terá uma dotação de 3,1 mil milhões de euros financiados pelo Fundo de Coesão destinados ao financiamento de projetos enquadrados nas prioridades definidas para este programa, entre as quais se contam a Mobilidade Urbana Sustentável, onde aqueles projetos se enquadram.
 

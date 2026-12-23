@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 310/2004 - AP. - Por deliberação de 27 de Novembro de 2003 
 
 Ratificadas as renovações dos contratos de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, celebrado com os enfermeiros abaixo designados, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto:
 
-Centro de Saúde de Arcozelo - RRE São Félix da Marinha:
+Centro de Saúde de Arcozelo - [nome]:
 
-Maria Teresa Figueiredo Silva Sampaio - início em 29 de Julho de 2003.
+[nome] - início em 29 de Julho de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Pedro Manuel Pereira Quintas - início em 2 de Setembro de 2003.
+[nome] - início em 2 de Setembro de 2003.
 
 Centro de Diagnóstico Pneumológico:
 
-Maria da Conceição Moreira Oliveira Rodrigues - início em 15 de Julho de 2003.
+[nome] - início em 15 de Julho de 2003.
 
 Centro de Saúde de Felgueiras:
 
-Patrícia Angelino Azevedo Sousa Ferreira Leite - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
 Centro de Saúde da Maia:
 
-Cátia Madalena Couto Sanfins - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 16 de Janeiro de 2004. - A Coordenadora, Maria Georgina Cruz.

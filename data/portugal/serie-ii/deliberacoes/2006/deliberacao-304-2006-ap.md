@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 304/2006 - AP. - Por deliberação do conselho de administra�
 
 Nome ... Categoria
 
-Marta Parente Figueiredo ... Enfermeira.
+[nome] ... Enfermeira.
 
-Maria Teresa Barreiro Ramos Freixo ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Anabela Rodrigues Silva Dias ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
 30 de Dezembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

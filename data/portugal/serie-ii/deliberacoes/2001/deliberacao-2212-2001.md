@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 2212/2001. - Delegação de competências no presidente do CD para autorização de despesas até ao montante de 20 000 contos. - Considerando que, por inexistência actual do titular do respectivo pelouro e por imperativo de funcionamento, os assuntos relacionados com as atribuições cometidas ao Departamento Financeiro e de Administração deste Instituto têm estado a ser apreciados pelo presidente do conselho directivo, e mostrando-se desejável que esses assuntos tenham continuidade na sua apreciação e decisão, sobremaneira também na óptica da agilização, eficácia e adequação dos procedimentos, o conselho directivo delibera o seguinte:
 
-1 - Ao abrigo das disposições conjugadas dos artigos 35.º, n.º 1, do Código do Procedimento Administrativo, 7.º, n.º 2, dos Estatutos aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, delegar no seu presidente, Dr. Manuel António Martins Alves, a competência para autorizar as despesas previstas no artigo 17.º deste último diploma até ao montante de 20 000 contos.
+1 - Ao abrigo das disposições conjugadas dos artigos 35.º, n.º 1, do Código do Procedimento Administrativo, 7.º, n.º 2, dos Estatutos aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, delegar no seu presidente, Dr. [nome], a competência para autorizar as despesas previstas no artigo 17.º deste último diploma até ao montante de 20 000 contos.
 
 2 - Ratificar todos os actos praticados pelo presidente do conselho directivo no âmbito das matérias abrangidas pela presente delegação de competências, independentemente do seu valor.
 

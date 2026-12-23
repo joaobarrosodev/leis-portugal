@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:15:58Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -116,40 +119,6 @@ Nos termos do artigo 14.º dos Estatutos da Autoridade da Concorrência, aprovad
 
 ## ANEXO — Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Margarida Isabel Rebelo de Matos Rosa.
-
-Data de nascimento: [data].
-
-Nacionalidade: Portuguesa.
-
-2 - Formação académica:
-
-1998: Master in Public Affairs (M.P.A.), pela Princeton University (Estados Unidos da América);
-
-1995: Licence en Sciences Economiques, pela Université Catholique de Louvain (Bélgica).
-
-3 - Experiência profissional:
-
-Desde julho de 2011: Diretora do Departamento de Supervisão da Gestão do Investimento Coletivo, na Comissão do Mercado de Valores Mobiliários;
-
-Entre 2009 e 2011: Assessora do Conselho Diretivo, na Comissão do Mercado de Valores Mobiliários;
-
-Entre 2008 e 2009: Diretora, no UBS Bank (Portugal);
-
-Entre 2006 e 2007: Diretora, no Banco Santander de Negócios (Portugal);
-
-Entre junho e novembro de 2005: Assessora, no Ministério da Economia (Portugal);
-
-Entre 1998 e 2006: Economista e Diretora, no BNP Paribas (Reino Unido, França e Portugal);
-
-Entre 1997 e 1998: Consultora-estudante, no J. P. Morgan (Estados Unidos da América);
-
-Entre julho e agosto de 1997: Estagiária, no Inter-American Development Bank (Estados Unidos da América);
-
-Entre março e julho de 1996: Estagiária, na D. G. III (Indústria) da Comissão Europeia (Bélgica);
-
-Entre outubro de 1995 e fevereiro de 1996: Estagiária, na Nomisma S.p.A (Itália).
+[…]
 
 210077715

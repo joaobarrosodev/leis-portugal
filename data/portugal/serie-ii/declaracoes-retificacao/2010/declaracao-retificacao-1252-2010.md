@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ Passagem à situação de reforma
 
 Por ter saído com inexactidão a portaria n.º 386/2010, publicada no Diário da República, 2.ª série, n.º 109, de 7 de Junho de 2010, a p. 31102, rectifica-se que onde se lê «desde 07 de Janeiro de 2010» deve ler-se «desde 1 de Janeiro de 2010».
 
-21 de Junho de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+21 de Junho de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 203400788

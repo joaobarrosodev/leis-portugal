@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1175/2003. - Por deliberação do conselho de administração de 21 de Março de 2003:
 
-Elsa Cristina Faustino Costa e Maria de Lurdes Martins Selidónio Gomes, enfermeiras graduadas do quadro deste Hospital - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, com efeitos a 2 de Janeiro de 2003.
+[nome], enfermeiras graduadas do quadro deste Hospital - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, com efeitos a 2 de Janeiro de 2003.
 
 21 de Julho de 2003. - A Administradora Executiva, Izabel Pinto Monteiro.

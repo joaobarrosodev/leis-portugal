@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Edital n.º 1971/2004 (2.ª série). - 1 - Faz-se público que, por deliberaçã
 
 3 - Conteúdo funcional - o mencionado no n.º 5 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-4 - O local de trabalho situa-se na Escola Superior de Enfermagem de Artur Ravara, sita na Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa, e nos locais onde a Escola desenvolve actividades.
+4 - O local de trabalho situa-se na Escola Superior de Enfermagem de [nome], sita na Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa, e nos locais onde a Escola desenvolve actividades.
 
 5 - Vencimento e regalias sociais - o vencimento e as regalias sociais são os estabelecidos no estatuto remuneratório do pessoal docente da carreira do ensino superior politécnico.
 
 6 - Formalização das candidaturas:
 
-6.1 - As candidaturas deverão ser formalizadas mediante requerimento solicitando a admissão ao concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Artur Ravara, Avenida de D. João II, lote 4.69-01, Parque das Nações, 1900-096 Lisboa, e entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada com aviso de recepção, expedida de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
+6.1 - As candidaturas deverão ser formalizadas mediante requerimento solicitando a admissão ao concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], Avenida de D. João II, lote 4.69-01, Parque das Nações, 1900-096 Lisboa, e entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada com aviso de recepção, expedida de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
 
 a) Identificação completa (nome completo, filiação, naturalidade, estado civil, data de nascimento, número e data do bilhete de identidade, validade e serviço de identificação que o emitiu, número fiscal do contribuinte, residência e telefone);
 
@@ -158,21 +160,21 @@ h) Cinco exemplares do currículo científico e pedagógico a que se refere a al
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Elisa Maria Bernardo Garcia, presidente do conselho directivo da Escola Superior de Enfermagem de Artur Ravara.
+Presidente - Elisa Maria Bernardo Garcia, presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Maria Arminda da Silva Mendes Costa Carneiro, professora-coordenadora da Escola Superior de Enfermagem da Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem da Cidade do Porto.
 
-Joaquim Paulo Cabral de Oliveira, professor-coordenador da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
-Maria Adriana Pereira Henriques, professora-coordenadora da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Jorge Eurico Gonçalves de Sousa Ferreira, professor-coordenador da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
-João Manuel Galhanas Mendes, professor-coordenador da Escola Superior de Enfermagem São João de Deus de Évora.
+[nome], professor-coordenador da Escola Superior de Enfermagem São João de Deus de Évora.
 
 O 1.º vogal efectivo substitui a presidente nas suas faltas e impedimentos.
 

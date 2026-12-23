@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2655393:por
 title: Portaria n.º 590/2010
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de Marinha o primeiro-tenente Francisco Moisés Soares Calisto de Almeida
+summary: Promove ao posto de capitão-tenente da classe de Marinha o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 590/2010
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente graduado em capitão-tenente da classe de Marinha, 20291 Francisco Moisés Soares Calisto de Almeida (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, em consequência da vacatura ocorrida em 24 de Julho de 2009, resultante da passagem à situação de adido ao quadro do 22089 capitão-tenente da classe de Marinha Pedro Miguel Abrantes Viegas, ficando colocado no 1.º escalão do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente graduado em capitão-tenente da classe de Marinha, [número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, em consequência da vacatura ocorrida em 24 de Julho de 2009, resultante da passagem à situação de adido ao quadro do [número] capitão-tenente da classe de Marinha [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 27189 capitão-tenente da classe de Marinha José Manuel Varela Mendes e à direita do 21491 capitão-tenente da classe de Marinha Paulo Alexandre Costa Ramos.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Marinha [nome] e à direita do [número] capitão-tenente da classe de Marinha [nome].
 
 Ministério da Defesa Nacional - Marinha, 20-07-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

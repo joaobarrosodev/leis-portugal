@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,21 +87,21 @@ validation:
 
 Por despachos da Presidente do Instituto Politécnico de Beja de 9 de setembro de 2022, foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com a categoria de professor adjunto convidado, para o Instituto Politécnico de Beja, auferindo a remuneração mensal ilíquida correspondente ao escalão 1, índice 185, da tabela remuneratória do pessoal docente do ensino superior politécnico, dos seguintes docentes:
 
-Ana Paula Lopes Tavares Martins, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-António José Arsénio Duarte, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-Carina Isabel Martins Rodrigues, em regime de acumulação de 30 %, no período de 13-09-2022 a 17-02-2023;
+[nome], em regime de acumulação de 30 %, no período de 13-09-2022 a 17-02-2023;
 
-Clarisse Isabel de Oliveira Mendes, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-Emanuel Antunes de Oliveira, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-Hugo Alexandre dos Santos Quaresma Candeias, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-Joana Cristina Maurício Pinto, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
+[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023;
 
-Maria Catarina Estevéns das Pazes, em regime de acumulação de 20 %, no período de 22-09-2022 a 17-02-2023.
+[nome], em regime de acumulação de 20 %, no período de 22-09-2022 a 17-02-2023.
 
 12 de abril de 2023. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

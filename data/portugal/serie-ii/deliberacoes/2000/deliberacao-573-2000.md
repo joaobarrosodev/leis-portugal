@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Deliberação n.º 573/2000. - Devidamente homologada por deliberação do conse
 
 Valores
 
-Helena Paula Saraiva Moreira ... 17,76
+[nome] ... 17,76
 
-Lurdes da Conceição Morais ... 17,5
+[nome] ... 17,5
 
-Arménia Maria Seabra Oliveira Veiga de Macedo ... 17,18
+[nome] ... 17,18
 
-Teresa Maria Tavares Vieira da Costa Tavares ... 16,74
+[nome] ... 16,74
 
-Inês Conceição Cancelo Carrilho ... 16,11
+[nome] ... 16,11
 
-Rosa Maria da Silva Meireles da Rocha Lima ... 14,93
+[nome] ... 14,93
 
-Ana Maria Rocha Maia Ferreira ... 14,75
+[nome] ... 14,75
 
 Da presente lista cabe recurso, a interpor para o membro do Governo competente no prazo de 10 dias úteis a contar desta publicação.
 

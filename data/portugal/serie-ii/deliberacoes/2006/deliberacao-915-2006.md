@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 915/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi a Cristina Maria de Carvalho Sousa Castela, enfermeira graduada pertencente ao quadro de pessoal deste Hospital, autorizada a licença sem vencimento por 90 dias, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início em 15 de Junho de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi a [nome], enfermeira graduada pertencente ao quadro de pessoal deste Hospital, autorizada a licença sem vencimento por 90 dias, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início em 15 de Junho de 2006.
 
 25 de Maio de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

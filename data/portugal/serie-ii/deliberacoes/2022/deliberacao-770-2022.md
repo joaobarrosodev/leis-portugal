@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegar no Senhor Presidente do Instituto Superior de Contabilidade e Administra
 
 Delegar no Senhor Vice-presidente do Instituto Superior de Contabilidade e Administração de Coimbra, Doutor Bruno José Machado de Almeida, no âmbito das competências do Conselho Administrativo, a competência para autorizar despesas até ao limite de (euro)5.000;
 
-Delegar na Secretária do Instituto Superior de Contabilidade e Administração de Coimbra, Dr.ª Isabel Margarida Félix de Lemos, no âmbito das competências do Conselho Administrativo, a competência para autorizar despesas até ao limite de (euro)5.000.
+Delegar na Secretária do Instituto Superior de Contabilidade e Administração de Coimbra, Dr.ª [nome], no âmbito das competências do Conselho Administrativo, a competência para autorizar despesas até ao limite de (euro)5.000.
 
 17 de junho de 2022. - O Presidente do Conselho Administrativo do Instituto Superior de Contabilidade e Administração de Coimbra, Alexandre Miguel Fernandes Gomes da Silva.
 

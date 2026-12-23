@@ -5,9 +5,9 @@ title: Portaria n.º 253/2016
 short_title: null
 summary: Fixa a zona especial de proteção do Edifício da Imprensa Nacional, na Rua da Escola Politécnica, 135, classificado
   como monumento de interesse público pela Portaria n.º 229/2013, publicada no Diário da República, 2.ª série, n.º 72, de
-  12 de abril, e do Edifício da Rua da Escola Politécnica, 147, conhecido pelas designações de Palácio Bramão ou Palácio Ceia,
-  classificado como imóvel de interesse público pelo Decreto n.º 516/71, publicado no Diário do Governo, 1.ª série, n.º 274,
-  de 22 de novembro, em Lisboa, freguesia de Santo António, concelho e distrito de Lisboa
+  12 de abril, e do Edifício da Rua da Escola Politécnica, 147, conhecido pelas designações de Palácio Bramão ou [nome], classificado
+  como imóvel de interesse público pelo Decreto n.º 516/71, publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro,
+  em Lisboa, freguesia de Santo António, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 O Edifício da Imprensa Nacional, em Lisboa, encontra-se classificado como monumento de interesse público, conforme Portaria n.º 229/2013, publicada no Diário da República, 2.ª série, n.º 72, de 12 de abril.
 
-O Edifício da Rua da Escola Politécnica, 147, em Lisboa, conhecido pelas designações de Palácio Bramão ou Palácio Ceia, encontra-se classificado como imóvel de interesse público, conforme [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
+O Edifício da Rua da Escola Politécnica, 147, em Lisboa, conhecido pelas designações de Palácio Bramão ou [nome], encontra-se classificado como imóvel de interesse público, conforme [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
 
 Os imóveis são contíguos, constituindo a maior parte de um quarteirão situado numa zona que acolhe diversos edifícios com valor patrimonial, sendo que as respetivas fachadas principais compõem uma frente de rua contínua. É indiscutível a importância que ambos detém na relação com o espaço envolvente, destacando-se pelas dimensões e qualidade arquitetónica, e conjugando-se harmoniosamente com as características dos eixos urbanos onde se situam, apesar da relativa disparidade de cronologias e estilos.
 
@@ -140,7 +142,7 @@ Ao abrigo do disposto no n.º 2 do artigo 43.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Zona especial de proteção
 
-1 - É fixada a zona especial de proteção do Edifício da Imprensa Nacional, na Rua da Escola Politécnica, 135, classificado como monumento de interesse público pela Portaria n.º 229/2013, publicada no Diário da República, 2.ª série, n.º 72, de 12 de abril, e do Edifício da Rua da Escola Politécnica, 147, conhecido pelas designações de Palácio Bramão ou Palácio Ceia, classificado como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro, em Lisboa, freguesia de Santo António, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É fixada a zona especial de proteção do Edifício da Imprensa Nacional, na Rua da Escola Politécnica, 135, classificado como monumento de interesse público pela Portaria n.º 229/2013, publicada no Diário da República, 2.ª série, n.º 72, de 12 de abril, e do Edifício da Rua da Escola Politécnica, 147, conhecido pelas designações de Palácio Bramão ou [nome], classificado como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro, em Lisboa, freguesia de Santo António, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Leis n.os [115/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2011-145271), de 5 de dezembro, e [265/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-2012-190388), de 28 de dezembro, são fixadas as seguintes restrições:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ d) Gabinete de Assessoria Técnica e;
 
 e) Gabinete de Auditoria Interna.
 
-1.2 - Vogal do Conselho Diretivo, Dr. Pedro Miguel Guerreiro Silva:
+1.2 - Vogal do Conselho Diretivo, Dr. [nome]:
 
 a) Direção de Serviços de Regulamentação Jurídico-Económica, à exceção do Departamento de Regulamentação e Licenciamento de Atividades Marítimo-Portuárias;
 
@@ -126,7 +128,7 @@ f) Gabinete Jurídico e de Contencioso;
 
 g) Direções Regionais de Mobilidade e Transportes, respetivamente: do Norte, do Centro, de Lisboa e Vale do Tejo, do Alentejo e do Algarve.
 
-1.3 - Vogal do Conselho Diretivo, Dr.ª Maria da Luz Rodrigues António:
+1.3 - Vogal do Conselho Diretivo, Dr.ª [nome]:
 
 a) Direção de Serviços de Gestão de Contratos e Concessões;
 
@@ -154,11 +156,11 @@ c) Praticar todos os atos de gestão do pessoal afeto às unidades orgânicas ou
 
 7 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, Dr. João Manuel Henriques de Jesus Caetano da Silva, será substituído nas suas faltas, ausências e impedimentos pelo Vogal Dr. Pedro Miguel Guerreiro Silva e, na ausência deste, pela Vogal Dr.ª Maria da Luz Rodrigues António.
+a) O Presidente do Conselho Diretivo, Dr. João Manuel Henriques de Jesus Caetano da Silva, será substituído nas suas faltas, ausências e impedimentos pelo Vogal Dr. [nome] e, na ausência deste, pela Vogal Dr.ª [nome].
 
-b) O Vogal do Conselho Diretivo, Dr. Pedro Miguel Guerreiro Silva, será substituído nas suas faltas, ausências e impedimentos pela Vogal Dr.ª Maria da Luz Rodrigues António e, na ausência desta, pelo Presidente Dr. João Manuel Henriques de Jesus Caetano da Silva.
+b) O Vogal do Conselho Diretivo, Dr. [nome], será substituído nas suas faltas, ausências e impedimentos pela Vogal Dr.ª [nome] e, na ausência desta, pelo Presidente Dr. João Manuel Henriques de Jesus Caetano da Silva.
 
-c) A Vogal do Conselho Diretivo, Dr.ª Maria da Luz Rodrigues António, será substituída nas suas faltas, ausências e impedimentos pelo Vogal Dr. Pedro Miguel Guerreiro Silva e, na ausência deste, pelo Presidente Dr. João Manuel Henriques de Jesus Caetano da Silva.
+c) A Vogal do Conselho Diretivo, Dr.ª [nome], será substituída nas suas faltas, ausências e impedimentos pelo Vogal Dr. [nome] e, na ausência deste, pelo Presidente Dr. João Manuel Henriques de Jesus Caetano da Silva.
 
 8 - A presente Deliberação produz efeitos a partir do dia 20 de setembro de 2022, ficando, como tal, ratificados todos os atos praticados pelos membros do Conselho Diretivo do IMT, I. P., nos termos da distribuição de pelouros e das competências ora delegadas, até à presente data.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Reorganização dos serviços do Município de Ponte de Lima - Alteração à Estrutura Orgânica
 
-Vasco Nuno Magalhães Velho de Almeida Ferraz, Presidente da Câmara Municipal de Ponte de Lima, torna público, nos termos do n.º 6 do artigo 10.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que a Câmara Municipal de Ponte de Lima, em Reunião Ordinária de 14 de novembro de 2023, deliberou por maioria com seis votos a favor e uma abstenção do Senhor Vereador Dr. José Nuno Vieira de Araújo, aprovar a Proposta de "Reorganização dos Serviços do Município de Ponte de Lima - Alteração à Estrutura Orgânica", tendo a Assembleia Municipal, em sessão realizada no dia 16 de dezembro de 2023, aprovado a referida proposta no modelo de estrutura orgânica hierarquizada composta por:
+Vasco Nuno Magalhães Velho de Almeida Ferraz, Presidente da Câmara Municipal de Ponte de Lima, torna público, nos termos do n.º 6 do artigo 10.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que a Câmara Municipal de Ponte de Lima, em Reunião Ordinária de 14 de novembro de 2023, deliberou por maioria com seis votos a favor e uma abstenção do Senhor Vereador Dr. [nome], aprovar a Proposta de "Reorganização dos Serviços do Município de Ponte de Lima - Alteração à Estrutura Orgânica", tendo a Assembleia Municipal, em sessão realizada no dia 16 de dezembro de 2023, aprovado a referida proposta no modelo de estrutura orgânica hierarquizada composta por:
 
 1) Número máximo de unidade orgânicas flexíveis 9 (nove)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão, procede-se à seguinte alteração à Deliberação (extrato) n.º 2030/2022, publicada no Diário da República, 2.ª série, n.º 20, de 28 de janeiro de 2022, retifica-se que onde se lê:
 
-«1.ª Vogal Efetiva: Dra. Maria Alcídia Mendes dos Santos»
+«1.ª Vogal Efetiva: Dra. [nome]»
 
 deve ler-se:
 
-«1.ª Vogal Efetiva: Dr.ª Maria Acilda Mendes dos Santos»
+«1.ª Vogal Efetiva: Dr.ª [nome]»
 
 e onde se lê «17 - Política de Igualdade - ...» é para eliminar.
 

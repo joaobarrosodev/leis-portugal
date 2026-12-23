@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -534,7 +536,7 @@ ANEXO 1
 
 10 - Cineclube do Porto
 
-11 - Cinema Trindade
+11 - [nome]
 
 12 - Circolando/CRL - Central Elétrica
 
@@ -554,7 +556,7 @@ ANEXO 1
 
 20 - Escola Superior de Música e Artes do Espetáculo
 
-21 - Espaço Mira
+21 - [nome]
 
 22 - Faculdade de Arquitetura da Universidade do Porto
 
@@ -572,7 +574,7 @@ ANEXO 1
 
 29 - Fundação Livraria Lello
 
-30 - Fundação Manuel António da Mota
+30 - Fundação [nome]
 
 31 - Fundação de Serralves
 
@@ -612,6 +614,6 @@ ANEXO 1
 
 49 - Sonoscopia Associação Cultural
 
-50 - STOP (Associação Cultural de Músicos do STOP, para os primeiros dois anos; ALMA STOP - Associação, para os dois últimos anos)
+50 - STOP (Associação Cultural de Músicos do STOP, para os primeiros dois anos; [nome] - Associação, para os dois últimos anos)
 
 320024872

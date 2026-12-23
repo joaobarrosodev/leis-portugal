@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1390/2000
 
-Deliberação n.º 1390/2000. - Deliberação de 4 de Outubro de 2000 sobre a atribuição do alvará para o exercício de radiodifusão sonora no concelho de Proença-a-Nova (95,7 MHz; 27,0 PAR). - 1 - Na sequência da sua deliberação de 20 de Maio de 2000, a Alta Autoridade para a Comunicação Social procedeu à audiência prévia dos dois concorrentes - INFORBER, Comunicação Social, Lda. (processo n.º 19) e Proença FM - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38) - à frequência 95,7 MHz, do concelho de Proença-a-Nova, no âmbito do concurso público para a atribuição de alvarás para o exercício da actividade de radiodifusão, aberto pelo despacho conjunto n.º 363/98, dos Secretários de Estado da Comunicação Social e da Habitação e Comunicações, publicado no Diário da República, 2.ª série, de 20 de de Abril de 1998, que aprovou o respectivo regulamento.
+Deliberação n.º 1390/2000. - Deliberação de 4 de Outubro de 2000 sobre a atribuição do alvará para o exercício de radiodifusão sonora no concelho de Proença-a-Nova (95,7 MHz; 27,0 PAR). - 1 - Na sequência da sua deliberação de 20 de Maio de 2000, a Alta Autoridade para a Comunicação Social procedeu à audiência prévia dos dois concorrentes - INFORBER, Comunicação Social, Lda. (processo n.º 19) e [nome] - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38) - à frequência 95,7 MHz, do concelho de Proença-a-Nova, no âmbito do concurso público para a atribuição de alvarás para o exercício da actividade de radiodifusão, aberto pelo despacho conjunto n.º 363/98, dos Secretários de Estado da Comunicação Social e da Habitação e Comunicações, publicado no Diário da República, 2.ª série, de 20 de de Abril de 1998, que aprovou o respectivo regulamento.
 
 2 - À audiência prévia respondeu o concorrente INFORBER, Comunicação Social, Lda., classificado em segundo lugar, pelo qual, em síntese, foi dito que:
 
-Dadas as semelhanças entre os estudos económicos apresentados nesta candidatura pela concorrente Proença FM - Sociedade de Radiodifusão Sonora, Lda., e nas que apresentou às frequências de Castelo de Vide e de Cadaval "se pode constatar estar na presença de um grupo com o objectivo de possuir uma ampla cobertura radiofónica, monopolizando a vasta área compreendida entre os três concelhos, dada também a proximidade das frequências atribuídas";
+Dadas as semelhanças entre os estudos económicos apresentados nesta candidatura pela concorrente [nome] - Sociedade de Radiodifusão Sonora, Lda., e nas que apresentou às frequências de Castelo de Vide e de Cadaval "se pode constatar estar na presença de um grupo com o objectivo de possuir uma ampla cobertura radiofónica, monopolizando a vasta área compreendida entre os três concelhos, dada também a proximidade das frequências atribuídas";
 
 O relatório do Instituto Superior de Economia e Gestão (ISEG) não está correcto na parte em que refere que do projecto de viabilidade económica e financeira que apresentou não consta o estudo económico (p. 17), na medida em que tal estudo foi incluído no processo da candidatura;
 
@@ -102,14 +104,14 @@ No que concerne ao projecto técnico, o Instituto das Comunicações de Portugal
 
 5 - Nestes termos, a Alta Autoridade para a Comunicação Social decide que a ordenação dos candidatos para efeitos de atribuição do alvará de actividade de radiodifusão na frequência de 95,7 MHz, no concelho de Proença-a-Nova, é a seguinte:
 
-1.ª classificada - Proença FM - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38);
+1.ª classificada - [nome] - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38);
 
 2.ª classificada - INFORBER, Comunicação Social, Lda. (processo n.º 19).
 
-6 - Em sequência, a Alta Autoridade para a Comunicação Social delibera atribuir o alvará para o exercício de actividade de radiodifusão para a frequência 95,7 MHz PAR 27,0, do concelho de Proença-a-Nova, à entidade classificada em primeiro lugar, Proença FM - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38).
+6 - Em sequência, a Alta Autoridade para a Comunicação Social delibera atribuir o alvará para o exercício de actividade de radiodifusão para a frequência 95,7 MHz PAR 27,0, do concelho de Proença-a-Nova, à entidade classificada em primeiro lugar, [nome] - Sociedade de Radiodifusão Sonora, Lda. (processo n.º 38).
 
 7 - Face ao disposto no artigo 3.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, o concorrente referido no número anterior deverá no prazo de 20 dias úteis fazer prova de que não detém participação em mais de cinco operadores de radiodifusão, bem como deverá juntar ao processo declarações individuais actualizadas de cada um dos elementos que integram a pessoa colectiva em como também não detém participação no capital de mais cinco operadores de rádio. Findo esse prazo, sem que a entidade classificada em primeiro lugar faça a entrega dos documentos indicados, o alvará será automaticamente atribuído à segunda classificada, que deverá fazer a dita prova em prazo idêntico.
 
-Esta deliberação foi aprovada por maioria, com votos a favor de Maria de Lurdes Monteiro (relatora), José Maria Gonçalves Pereira, Sebastião Lima Rego, Amândio de Oliveira, Fátima Resende e abstenções de Artur Portela, José Garibaldi e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome] (relatora), [nome], [nome], [nome], [nome] e abstenções de [nome], [nome].
 
 4 de Outubro de 2000. - O Presidente, José Maria Gonçalves Pereira.

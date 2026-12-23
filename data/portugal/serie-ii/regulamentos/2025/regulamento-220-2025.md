@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906944129:por
 title: Regulamento n.º 220/2025
 short_title: null
-summary: Divulga o Regulamento Municipal do Programa Figueira Cuida Melhor.
+summary: Divulga o Regulamento Municipal do Programa [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,9 +138,9 @@ validation:
 
 # Regulamento n.º 220/2025
 
-Regulamento Municipal Programa Figueira Cuida Melhor
+Regulamento Municipal Programa [nome]
 
-Pedro Miguel de Santana Lopes, Presidente da Câmara Municipal da Figueira da Foz, em cumprimento e para os efeitos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na atual redação, torna público que a Assembleia Municipal da Figueira da Foz na sua sessão ordinária de 20 de dezembro de 2024,e sob proposta da Câmara Municipal deliberada em reunião ordinária de 28 de novembro de 2024, aprovou o Regulamento Municipal do Programa Figueira Cuida Melhor.
+Pedro Miguel de Santana Lopes, Presidente da Câmara Municipal da Figueira da Foz, em cumprimento e para os efeitos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na atual redação, torna público que a Assembleia Municipal da Figueira da Foz na sua sessão ordinária de 20 de dezembro de 2024,e sob proposta da Câmara Municipal deliberada em reunião ordinária de 28 de novembro de 2024, aprovou o Regulamento Municipal do Programa [nome].
 
 5 de fevereiro de 2025. - O Presidente da Câmara Municipal, Pedro Miguel de Santana Lopes.
 
@@ -158,7 +160,7 @@ Estas respostas têm-se mostrado eficazes e de grande relevância para as popula
 
 Na área do Município da Figueira da Foz, as respostas existentes a este nível são de apoio no domicílio, tendo as pessoas que carecem de respostas de internamento de aceitar a sua integração em Unidades existentes noutros municípios e aguardar, por vezes, muito tempo, pela atribuição de vaga na rede.
 
-Atendendo a que os setores da ação social e da saúde têm sido aposta do Município da Figueira da Foz, tendo o mesmo aceitado as transferências de competências previstas na [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto, concretizadas nestas áreas, respetivamente, pelo [Decreto-Lei n.º 55/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2020-140087205), de 12 de agosto e o [Decreto-Lei n.º 23/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2019-118748850), de 30 de janeiro, nas suas atuais redações, percebendo a importância de criar soluções que sirvam os interesses da população e que possam responder de forma adequada às suas necessidades, particularmente, aos cidadãos/cidadãs de idades mais avançadas, uma vez que o envelhecimento traz naturalmente um aumento de necessidades de respostas de saúde e de apoio social, principalmente para aqueles que se encontram em situação de perda de funcionalidade e/ou dependência, reputa-se de revelante interesse público, mediante regulamento municipal, a necessidade de criar respostas de cudados diferenciados para pessoas mais idosas, surgindo assim o Programa “Figueira Cuida Melhor”
+Atendendo a que os setores da ação social e da saúde têm sido aposta do Município da Figueira da Foz, tendo o mesmo aceitado as transferências de competências previstas na [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto, concretizadas nestas áreas, respetivamente, pelo [Decreto-Lei n.º 55/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2020-140087205), de 12 de agosto e o [Decreto-Lei n.º 23/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2019-118748850), de 30 de janeiro, nas suas atuais redações, percebendo a importância de criar soluções que sirvam os interesses da população e que possam responder de forma adequada às suas necessidades, particularmente, aos cidadãos/cidadãs de idades mais avançadas, uma vez que o envelhecimento traz naturalmente um aumento de necessidades de respostas de saúde e de apoio social, principalmente para aqueles que se encontram em situação de perda de funcionalidade e/ou dependência, reputa-se de revelante interesse público, mediante regulamento municipal, a necessidade de criar respostas de cudados diferenciados para pessoas mais idosas, surgindo assim o Programa “[nome]”
 
 Nota Justificativa
 
@@ -192,7 +194,7 @@ Considerando o quadro legal de atribuições das autarquias locais, primacialmen
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento visa proceder à criação do Programa “Figueira Cuida Melhor”, definindo as condições de acesso ao serviço, respetivos procedimentos e critérios a utilizar pelo Município da Figueira da Foz no âmbito da sua implementação.
+O presente Regulamento visa proceder à criação do Programa “[nome]”, definindo as condições de acesso ao serviço, respetivos procedimentos e critérios a utilizar pelo Município da Figueira da Foz no âmbito da sua implementação.
 
 ###### Artigo 2.º — ÂMBITO E FINALIDADE
 
@@ -276,23 +278,23 @@ k) Cuidador Informal, pessoas que prestem cuidados permanentes ou regulares a ou
 
 ###### Artigo 5.º — Organização/Coordenação
 
-A organização e coordenação do Programa “Figueira Cuida Melhor” é da responsabilidade do Município da Figueira da Foz, através dos serviços com competência na área da ação social e/ou saúde.
+A organização e coordenação do Programa “[nome]” é da responsabilidade do Município da Figueira da Foz, através dos serviços com competência na área da ação social e/ou saúde.
 
 ### CAPÍTULO II — CONDIÇÕES DE ACESSO E DE COMPARTICIPAÇÃO
 
 ###### Artigo 6.º — PRINCÍPIOS GERAIS
 
-As condições de acesso e de comparticipação no âmbito do Programa “Figueira Cuida Melhor” regem-se pelos princípios gerais das autarquias locais, previstos no artigo 4.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, bem como pelos princípios de confiança mútua, igualdade, imparcialidade e de transparência.
+As condições de acesso e de comparticipação no âmbito do Programa “[nome]” regem-se pelos princípios gerais das autarquias locais, previstos no artigo 4.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, bem como pelos princípios de confiança mútua, igualdade, imparcialidade e de transparência.
 
 ###### Artigo 7.º — Condições de elegibilidade
 
-Considera-se elegível, para efeitos de integração no Programa “Figueira Cuida Melhor”, a pessoa que satisfaça, cumulativamente, as seguintes condições:
+Considera-se elegível, para efeitos de integração no Programa “[nome]”, a pessoa que satisfaça, cumulativamente, as seguintes condições:
 
 1 - Idade igual ou superior a 66 anos.
 
 2 - Residência permanente na área geográfica do Município da Figueira da Foz.
 
-3 - Ser detentora de nacionalidade portuguesa ou autorização de residência permanente ou de autorização de residência temporária válida, pelo menos, por um período de 90 dias a contar da sua candidatura ao Programa “Figueira Cuida Melhor”.
+3 - Ser detentora de nacionalidade portuguesa ou autorização de residência permanente ou de autorização de residência temporária válida, pelo menos, por um período de 90 dias a contar da sua candidatura ao Programa “[nome]”.
 
 4 - Um ou mais dos requisitos previstos no artigo 2.º do presente Regulamento, desde que não apresente comorbilidade com doença do foro mental ou deficiência mental, devidamente comprovados por Relatório do Médico de Família, excetuando nos casos previstos no n.º 2 do artigo 2.º do presente Regulamento.
 
@@ -386,17 +388,17 @@ j) Redução de 10 %, para os/as candidatos/as com um Rendimento Mensal Per Capi
 
 2 - Não será atribuída qualquer redução aos/às candidatos/as que tenham um Rendimento Mensal Per Capita igual ou superior a 11 IAS.
 
-3 - As situações de isenção ou redução do valor têm de ser requeridas pelo/a candidato/a, seus Responsáveis/Tutores ou Cuidadores Informais legalmente constituídos, sendo que a sua atribuição será analisada e confirmada pelos serviços municipais responsáveis pela organização e coordenação do Programa “Figueira Cuida Melhor”.
+3 - As situações de isenção ou redução do valor têm de ser requeridas pelo/a candidato/a, seus Responsáveis/Tutores ou Cuidadores Informais legalmente constituídos, sendo que a sua atribuição será analisada e confirmada pelos serviços municipais responsáveis pela organização e coordenação do Programa “[nome]”.
 
 4 - O valor do preço aplicável depende do serviço contratualizado e é revisto e atualizado a cada contrato de prestação de serviços, em função da tabela de preços apresentada ao Município pela entidade adjudicatária.
 
 ###### Artigo 11.º — Intransmissibilidade do Serviço
 
-Os serviços prestados no âmbito do Programa “Figueira Cuida Melhor” são pessoais e intransmissíveis.
+Os serviços prestados no âmbito do Programa “[nome]” são pessoais e intransmissíveis.
 
 ###### Artigo 12.º — Prazos, Análise e Avaliação da Candidatura
 
-1 - As candidaturas ao Programa “Figueira Cuida Melhor” podem ser apresentadas a todo o tempo.
+1 - As candidaturas ao Programa “[nome]” podem ser apresentadas a todo o tempo.
 
 2 - As candidaturas são efetuadas no sítio eletrónico do Município da Figueira da Foz, em área reservada para o efeito, sendo válidas apenas para a situação apresentada.
 
@@ -422,7 +424,7 @@ d) Quaisquer outros incumprimentos dos critérios e pressupostos do presente Reg
 
 ###### Artigo 14.º — Critérios de Aceitação e Seriação dos/as Candidatos/as
 
-1 - A aceitação de candidatos/as está dependente do número de vagas disponíveis no Programa “Figueira Cuida Melhor”, sendo possível a existência de lista de espera.
+1 - A aceitação de candidatos/as está dependente do número de vagas disponíveis no Programa “[nome]”, sendo possível a existência de lista de espera.
 
 2 - Os/as candidatos/as são ordenados/as em lista de espera segundo o rendimento mensal per capita mais baixo, sendo que, em caso de igualdade de circunstâncias, deve ser dada preferência aos/às candidatos/as referenciados/as para Unidade de Média Duração e Reabilitação, seguido dos/das candidatos/as referenciados/as para Estrutura Residencial para Idosos e, em último lugar, para Descanso do Cuidador em Unidade de Longa Duração e Manutenção.
 
@@ -438,7 +440,7 @@ O/a candidato/a será notificado/a, por escrito, do deferimento/indeferimento da
 
 3 - Os serviços com competência na área da Ação Social e/ou Saúde do Município da Figueira da Foz, após a receção da pronúncia prevista no n.º 1, elaboram relatório e formulam proposta de decisão, sintetizando as razões de facto e de direito que a justificam. Da decisão proferida pelo órgão competente, será dado conhecimento ao candidato, no prazo de 20 dias.
 
-### CAPÍTULO III — DIREITOS E DEVERES DOS BENEFICIÁRIOS DO PROGRAMA “FIGUEIRA CUIDA MELHOR”
+### CAPÍTULO III — DIREITOS E DEVERES DOS BENEFICIÁRIOS DO PROGRAMA “[nome]”
 
 ###### Artigo 17.º — Direitos dos/as Beneficiários/as
 
@@ -482,7 +484,7 @@ g) Outros que estejam previstos no Regulamento Interno da Unidade de Cuidados Di
 
 ###### Artigo 18.º — Deveres dos/as Beneficiários/as
 
-No âmbito do presente Regulamento, constituem deveres dos/as beneficiários/as do Programa “Figueira Cuida Melhor”, os seguintes:
+No âmbito do presente Regulamento, constituem deveres dos/as beneficiários/as do Programa “[nome]”, os seguintes:
 
 1 - Informar os Serviços com competência na área da Ação Social ou Saúde do Município da Figueira da Foz, no prazo de 15 dias úteis:
 
@@ -508,21 +510,21 @@ c) Sempre que se verifique alguma situação anómala durante a concessão do ap
 
 No âmbito do presente Regulamento, constituem deveres do Município da Figueira da Foz:
 
-1 - Acompanhar e avaliar a implementação do Programa “Figueira Cuida Melhor”;
+1 - Acompanhar e avaliar a implementação do Programa “[nome]”;
 
 2 - Definir o procedimento concursal a adotar, de modo a assegurar a prestação dos serviços em causa, nos termos do Código dos Contratos Públicos;
 
-3 - Definir anualmente o valor da verba destinada ao Programa “Figueira Cuida Melhor”, em função da sua disponibilidade financeira e do número expectável de candidatos ao Programa;
+3 - Definir anualmente o valor da verba destinada ao Programa “[nome]”, em função da sua disponibilidade financeira e do número expectável de candidatos ao Programa;
 
 4 - Proceder à análise das candidaturas, através dos Serviços com competência na área da Ação Social ou Saúde, com vista à avaliação dos requisitos de acesso ao Programa e autorizar apenas a integração dos/as munícipes que os preencham;
 
-5 - Elaborar e facultar à entidade adjudicatária a listagem dos/as beneficiários/as do Programa “Figueira Cuida Melhor”;
+5 - Elaborar e facultar à entidade adjudicatária a listagem dos/as beneficiários/as do Programa “[nome]”;
 
 6 - Manter atualizada a listagem dos/as beneficiários/as e o registo da conta corrente dos/as mesmos/as, mediante permanente comunicação entre os serviços do Município e a empresa adjudicatária;
 
 7 - Proceder ao pagamento das faturas apresentadas pela entidade adjudicatária, nos termos da Lei dos Compromissos e Pagamentos em Atraso ([Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996) de 21 de fevereiro);
 
-8 - Divulgar, pelos meios adequados, o Programa “Figueira Cuida Melhor” e prestar todos os esclarecimentos necessários sobre o mesmo.
+8 - Divulgar, pelos meios adequados, o Programa “[nome]” e prestar todos os esclarecimentos necessários sobre o mesmo.
 
 ### CAPÍTULO IV — CESSAÇÃO E REGIME SANCIONATÓRIO
 
@@ -530,7 +532,7 @@ No âmbito do presente Regulamento, constituem deveres do Município da Figueira
 
 Constituem causas de cessação do direito de comparticipação (isenções e reduções previstas no artigo 10.º) dos serviços contemplados no presente Regulamento, as seguintes:
 
-1 - A alteração de alguma das condições que determinou a concessão do direito à isenção total ou parcial do preço a aplicar no âmbito do Programa “Figueira Cuida Melhor”;
+1 - A alteração de alguma das condições que determinou a concessão do direito à isenção total ou parcial do preço a aplicar no âmbito do Programa “[nome]”;
 
 2 - A prestação de falsas declarações ou omissões para obtenção da isenção ou redução do pagamento do preço fixado e ainda a ocultação de elementos da situação financeira, patrimonial e social do agregado familiar do/a beneficiário/a;
 

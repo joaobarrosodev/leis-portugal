@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2525713:por
 title: Deliberação n.º 679/2008
 short_title: null
-summary: Nomeação de Nuno Eduardo dos Santos Ventura, José Eduardo Coelho Moreto e de Ana Marília Ferreira Canelas da Silva,
-  na categoria de técnico de 1.ª classe de fisioterapia da carreira de pessoal técnico de diagnósticos terapêutica
+summary: Nomeação de [nome], [nome], na categoria de técnico de 1.ª classe de fisioterapia da carreira de pessoal técnico
+  de diagnósticos terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 12 de Fevereiro de 2008:
 
-Nuno Eduardo dos Santos Ventura, José Eduardo Coelho Moreto e Ana Marília Ferreira Canelas da Silva, técnicos de 2ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeados definitivamente, precedendo concurso, na categoria de técnico de 1ª classe de fisioterapia, escalão 1, índice 128, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerados do lugar que ocupam, com efeitos à data da aceitação de nomeação do novo lugar.
+[nome], [nome], técnicos de 2ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeados definitivamente, precedendo concurso, na categoria de técnico de 1ª classe de fisioterapia, escalão 1, índice 128, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerados do lugar que ocupam, com efeitos à data da aceitação de nomeação do novo lugar.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

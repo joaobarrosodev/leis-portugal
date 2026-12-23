@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Procedimento Concursal Comum para Constituição de Relação Jurídica de Empre
 
 1 - Nos termos e para os efeitos previstos no artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, de acordo com o despacho de 13 de janeiro de 2026 do Senhor Presidente do Conselho de Administração, Sérgio Fernando da Silva Costa, se encontra aberto, pelo prazo de 10 dias úteis, a contar da publicação do presente aviso no Diário da República, procedimento concursal comum para a constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho infra identificado nas Águas Públicas em Altitude - Serviços Intermunicipalizados, APAL-SIM.
 
-1.1 - Referência AO-MANOBRADOR_DE_MAQUINAS.2026 - Um posto de trabalho na categoria e carreira geral de Assistente Operacional para exercício de funções de manobrador de máquinas na Divisão de Exploração, Gestão de Ativos e Projetos, Unidade de Operação e Manutenção de Sistemas de AR, AP e Afluências Indevidas: Exerce funções de natureza executiva, de carácter manual ou mecânico, enquadradas em diretivas gerais bem definidas, executando tarefas de apoio indispensáveis ao funcionamento dos serviços, podendo comportar esforço físico, nomeadamente: Conduz e manobra máquinas, tratores com ou sem atrelado; Recebe diariamente ordens sobre o serviço especifico a desempenhar, no qual compreende o transporte de materiais para as obras em curso; Procede a pequenas reparações; Procede à arrumação da viatura no final do serviço; Verifica, limpa, afina e lubrifica o equipamento, tendo em vista a sua conservação e manutenção; Verifica diariamente os níveis de óleo e água; Comunicar as ocorrências detetadas nas viaturas; Manobra sistemas hidráulicos ou mecânicos complementares das viaturas.
+1.1 - Referência [nome].2026 - Um posto de trabalho na categoria e carreira geral de Assistente Operacional para exercício de funções de manobrador de máquinas na Divisão de Exploração, Gestão de Ativos e Projetos, Unidade de Operação e Manutenção de Sistemas de AR, AP e Afluências Indevidas: Exerce funções de natureza executiva, de carácter manual ou mecânico, enquadradas em diretivas gerais bem definidas, executando tarefas de apoio indispensáveis ao funcionamento dos serviços, podendo comportar esforço físico, nomeadamente: Conduz e manobra máquinas, tratores com ou sem atrelado; Recebe diariamente ordens sobre o serviço especifico a desempenhar, no qual compreende o transporte de materiais para as obras em curso; Procede a pequenas reparações; Procede à arrumação da viatura no final do serviço; Verifica, limpa, afina e lubrifica o equipamento, tendo em vista a sua conservação e manutenção; Verifica diariamente os níveis de óleo e água; Comunicar as ocorrências detetadas nas viaturas; Manobra sistemas hidráulicos ou mecânicos complementares das viaturas.
 
 1.2 - A descrição das funções em referência não prejudica a atribuição ao trabalhador de funções não expressamente mencionadas que lhe sejam afins ou funcionalmente ligadas, para as quais o trabalhador detenha a qualificação adequada e que não impliquem desvalorização profissional, nos termos do artigo 81.º da LTFP.
 

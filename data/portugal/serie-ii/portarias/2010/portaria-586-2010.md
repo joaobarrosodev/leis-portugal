@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2655389:por
 title: Portaria n.º 586/2010
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de médicos navais o capitão-de-fragata António Carlos Brito
-  de Aguiar
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de médicos navais o capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,9 +84,9 @@ validation:
 
 # Portaria n.º 586/2010
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Médicos Navais 10284, António Carlos Brito de Aguiar (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 27 de Abril de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 63680 capitão-de-mar-e-guerra da classe de Médicos Navais Armando Filipe da Silva Roque, ficando colocado na 1.ª posição remuneratória do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Médicos Navais [número], [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 27 de Abril de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] capitão-de-mar-e-guerra da classe de Médicos Navais [nome], ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 10584 capitão-de-mar-e-guerra da classe de Médicos Navais José Alberto Galvão.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Médicos Navais [nome].
 
 Ministério da Defesa Nacional - Marinha, 20-07-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

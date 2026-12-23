@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 572/2003. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despacho n.º 5484/2003 (2.ª série), de 10 de Março, do Secretário de Estado Adjunto e das Pescas, publicado no Diário da República, 2.ª série, n.º 67, de 20 de Março de 2003, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 3 de Abril de 2003, deliberou o seguinte:
 
-1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, as seguintes competências:
+1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª [nome], as seguintes competências:
 
 1.1 - Autorizar as despesas resultantes de indemnizações a terceiros ou da recuperação de bens afectos ao serviço danificados por acidentes com intervenção de terceiros até ao limite de Euro 4 987,98.
 
 1.2 - Autorizar o processamento de despesas resultantes de acidentes em serviço até ao limite de Euro 4 987,98.
 
-2 - Delegar na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, competência para:
+2 - Delegar na directora de serviços de Gestão e Administração, Dr.ª [nome], competência para:
 
 2.1 - Autorizar despesas correntes e de capital até aos limites de Euro 2 493,99 e Euro 498,80, respectivamente, em cada caso, sem prejuízo do cumprimento das disposições legais aplicáveis.
 
@@ -106,4 +108,4 @@ Deliberação n.º 572/2003. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despac
 
 5 - A presente deliberação ratifica todos os actos praticados pela directora de serviços de Gestão e Administração no âmbito das competências delegada e subdelegadas.
 
-31 de Março de 2003. - O Conselho Administrativo: Carlos Manuel de Agrela Pinheiro - Fernando Manuel d'Almeida Bernardo - José Augusto Cardoso Resende.
+31 de Março de 2003. - O Conselho Administrativo: [nome] - [nome] - [nome].

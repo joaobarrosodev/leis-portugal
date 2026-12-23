@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição e do artigo 21.º do [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, o Conselho de Ministros resolveu nomear o novo conselho directivo da Comissão do Mercado de Valores Mobiliários, com a seguinte constituição:
 
-a) Presidente, Doutor Fernando Teixeira dos Santos;
+a) Presidente, Doutor [nome];
 
-b) Vice-presidente, licenciado Luís Lopes Laranjo;
+b) Vice-presidente, licenciado [nome];
 
-c) Vogais, mestre Amadeu José Ferreira, mestre Carlos Manuel Costa Pina e licenciado Rui Ambrósio Tribolet.
+c) Vogais, mestre [nome], mestre [nome] e licenciado [nome].
 
 24 de Fevereiro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

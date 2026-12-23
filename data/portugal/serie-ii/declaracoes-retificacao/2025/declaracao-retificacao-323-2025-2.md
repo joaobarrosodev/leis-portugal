@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,19 +84,19 @@ validation:
 
 # Declaração de Retificação n.º 323/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 14, de 21 de janeiro de 2025, o Aviso n.º 1775/2025/2, de 21 de janeiro, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com os trabalhadores Elsa Marina Fernandes Lila da Costa, Liliana Andreia Bispo Fontoura, Miguel Ângelo de Andrade Ramos dos Santos, Nelson Ricardo Perdigão Pereira, Sandra Isabel Costa Silva, Sandra Isabel Guerreiro Mestre e Susana Raquel de Santa Cruz Martins, procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 14, de 21 de janeiro de 2025, o Aviso n.º 1775/2025/2, de 21 de janeiro, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com os trabalhadores [nome], [nome], [nome], [nome], [nome], [nome], procede-se à seguinte retificação:
 
 Onde se lê:
 
 | Nome | Carreira | Posição e Nível Remuneratório | Data de efeitos |
 | --- | --- | --- | --- |
-| Nelson Ricardo Perdigão Pereira | Especialista de sistemas e tecnologias de informação | Entre a 2.ª e 3.ª PR e entre o NR 28 e 30 | 01/01/2024 |
+| [nome] | Especialista de sistemas e tecnologias de informação | Entre a 2.ª e 3.ª PR e entre o NR 28 e 30 | 01/01/2024 |
 
 deve ler-se:
 
 | Nome | Carreira | Posição e Nível Remuneratório | Data de efeitos |
 | --- | --- | --- | --- |
-| Nelson Ricardo Perdigão Pereira | Especialista de sistemas e tecnologias de informação | Entre a 2.ª e 3.ª PR e entre o NR 28 e 32 | 01/01/2024 |
+| [nome] | Especialista de sistemas e tecnologias de informação | Entre a 2.ª e 3.ª PR e entre o NR 28 e 32 | 01/01/2024 |
 
 18 de março de 2025. - O Subdiretor-Geral, Bruno Santos.
 

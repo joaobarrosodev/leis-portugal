@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Pelo Empregador Público:
 
 Bernardino António Bengalinha Pinto, Presidente da Câmara Municipal de Viana do Alentejo, no uso de competência própria, nos termos das disposições conjugadas da alínea b) do n.º 3 do artigo 364.º com a alínea a) do n.º 2 do artigo 27.º, ambos da Lei Geral do Trabalho em Funções Públicas aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
 
-Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), Vitor Manuel Carrasco e José Manuel Batista Leitão, representantes legais da Direção Nacional nos termos do Artigo 48.º dos Estatutos do STAL, publicados no "Boletim de Trabalho e Emprego", 1.ª série, n.º 3 de 22 de janeiro de 2014 e mandatados para o efeito.
+Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), [nome], representantes legais da Direção Nacional nos termos do Artigo 48.º dos Estatutos do STAL, publicados no "Boletim de Trabalho e Emprego", 1.ª série, n.º 3 de 22 de janeiro de 2014 e mandatados para o efeito.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -442,9 +444,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vítor Manuel Carrasco, Dirigente da Direção Nacional, mandatado para o efeito.
+[nome], Dirigente da Direção Nacional, mandatado para o efeito.
 
-José Manuel Batista Leitão, Dirigente da Direção Nacional, mandatado para o efeito.
+[nome], Dirigente da Direção Nacional, mandatado para o efeito.
 
 Depositado em 17 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 274/2015, a fls. 71 do livro n.º 1.
 

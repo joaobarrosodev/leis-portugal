@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,7 +179,7 @@ e) Exercer as demais competências que a Lei e os regulamentos lhe confiram.
 
 ###### Artigo 6.º — Apresentação das reclamações
 
-1 - As reclamações devem ser remetidas ao Provedor através de correio eletrónico para o endereço provedor@oroc.pt ou carta.
+1 - As reclamações devem ser remetidas ao Provedor através de correio eletrónico para o endereço [número] ou carta.
 
 2 - As reclamações devem ser redigidas em língua portuguesa e ser inteligíveis, sendo obrigatório a identificação do reclamante, com nome completo, número de identificação civil, morada completa e endereço de correio eletrónico, bem como a identificação do membro da Ordem, alvo da reclamação e ainda a descrição dos factos com a respetiva fundamentação.
 
@@ -257,6 +259,6 @@ Aprovado em Assembleia Representativa de 9 de janeiro de 2025.
 
 Publique-se.
 
-14 de janeiro de 2025. - O Presidente do Conselho Diretivo|Ordem dos Revisores Oficiais de Contas, Virgílio Macedo.
+14 de janeiro de 2025. - O Presidente do Conselho Diretivo|Ordem dos Revisores Oficiais de Contas, [nome].
 
 318572486

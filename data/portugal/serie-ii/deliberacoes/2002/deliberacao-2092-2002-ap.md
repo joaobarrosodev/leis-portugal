@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2092/2002 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 27 de Maio de 2002 e com a anuência do Hospital de D. Estefânia:
 
-Alberto Guerra Sanchez, enfermeiro do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções nesta Maternidade, pelo período de um ano, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, até ao limite de dezanove horas semanais e com efeitos a partir de 18 de Setembro de 2002.
+[nome], enfermeiro do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções nesta Maternidade, pelo período de um ano, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, até ao limite de dezanove horas semanais e com efeitos a partir de 18 de Setembro de 2002.
 
-18 de Setembro de 2002. - O Admnistrador-Delegado, Leonel Rodrigues.
+18 de Setembro de 2002. - O Admnistrador-Delegado, [nome].

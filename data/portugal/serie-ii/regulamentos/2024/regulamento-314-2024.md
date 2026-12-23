@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ m) Outras Informações complementares quando se mostrem necessárias.
 
 ###### Artigo 16.º — Veículos com matrícula estrangeira
 
-No caso de remoção de veículos de matrícula estrangeira, será feita comunicação à Delegação Aduaneira de Vilar Formoso.
+No caso de remoção de veículos de matrícula estrangeira, será feita comunicação à Delegação Aduaneira de [nome].
 
 ### CAPÍTULO IV — VEÍCULOS NÃO RECLAMADOS
 
@@ -324,7 +326,7 @@ b) Por meio de Edital, quando a via postal se mostrar frustrada.
 
 ###### Artigo 18.º — Informação sobre veículos abandonados à Entidade Policial e ESPAP
 
-1 - O Serviço de Fiscalização em colaboração com o Gabinete Jurídico, informará o Destacamento Territorial de Vilar Formoso da Guarda Nacional Republicana, dos veículos recolhidos no Município, em situação de abandono e degradação na via publica, para que informem, no prazo de dez dias, se algum dos veículos constante da lista é suscetível de apreensão.
+1 - O Serviço de Fiscalização em colaboração com o Gabinete Jurídico, informará o Destacamento Territorial de [nome], dos veículos recolhidos no Município, em situação de abandono e degradação na via publica, para que informem, no prazo de dez dias, se algum dos veículos constante da lista é suscetível de apreensão.
 
 2 - Não estando o veículo sujeito a apreensão, o Município antes de proceder à sua aquisição deve notificar a Entidade de Serviços Partilhados da Administração Pública (ESPAP), para que no prazo de dez dias, manifeste vontade na aquisição do veículo.
 

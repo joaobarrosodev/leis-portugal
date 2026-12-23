@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter saído com inexactidão o [Despacho (extracto) n.º 9555/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/9555-2009-958979), publicado no Diário da República, 2.ª série, n.º 67, de 6 de Abril de 2009, rectifica-se;
 
-Onde se lê Maria Manuela Martins Correia Neves, Assistente Operacional, deve ler-se Maria Manuela Martins Correia Neves, Assistente Técnica.
+Onde se lê [nome], Assistente Operacional, deve ler-se [nome], Assistente Técnica.
 
 5 de Maio de 2009. - A Directora de Serviços, Maria Isabel Lopes Afonso Pereira Leitão.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2261690:por
 title: Deliberação n.º 15/2013
 short_title: null
-summary: Licença sem remuneração por um ano de Paulo Eduardo dos Santos Varela
+summary: Licença sem remuneração por um ano de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 15/2013
 
-Por deliberação do Conselho de Administração, de 7 de novembro de 2012, autorizada Licença Sem Remuneração por um ano, ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de novembro, ao Enfermeiro Especialista, Paulo Eduardo dos Santos Varela do mapa de pessoal deste hospital, com efeitos a partir de 26 de dezembro de 2012. (Isento de fiscalização do Tribunal de Contas)
+Por deliberação do Conselho de Administração, de 7 de novembro de 2012, autorizada Licença Sem Remuneração por um ano, ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de novembro, ao Enfermeiro Especialista, [nome] do mapa de pessoal deste hospital, com efeitos a partir de 26 de dezembro de 2012. (Isento de fiscalização do Tribunal de Contas)
 
 27 de dezembro de 2012. - O Presidente do Conselho de Administração, Adriano Rodrigues.
 

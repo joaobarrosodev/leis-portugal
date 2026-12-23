@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Delegar nos Ministros de Estado e dos Negócios Estrangeiros e do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional a supervisão e a coordenação, ao nível governamental, dos trabalhos de concepção, preparação, organização e execução da representação nacional na Exposição Internacional de Saragoça em 2008 - Expo Zaragoza 2008.
 
-2 - Nomear o Dr. Rolando José Ribeiro Borges Martins comissário-geral de Portugal para a Exposição Internacional de Saragoça em 2008 - Expo Zaragoza 2008.
+2 - Nomear o Dr. [nome] comissário-geral de Portugal para a Exposição Internacional de Saragoça em 2008 - Expo Zaragoza 2008.
 
 3 - Incumbir o comissário-geral de Portugal na Exposição Internacional de Saragoça em 2008 - Expo Zaragoza 2008 de submeter à homologação dos Ministros de Estado e dos Negócios Estrangeiros e do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional até 15 de Dezembro de 2006 uma proposta de modelo institucional e de programa de actividades para a participação portuguesa naquele evento.
 

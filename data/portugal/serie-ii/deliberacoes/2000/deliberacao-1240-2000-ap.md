@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1240/2000 - AP. - Por deliberação de 25 de Maio de 2000 do conselho de administração:
 
-Autorizado o regime de horário acrescido, por um período de três meses, com início em 1 de Junho de 2000, ao enfermeiro Alberto José Roque Teixeira Abrunhosa, enfermeiro, nível 1. (Isento de fiscalização do Tribunal de Contas.)
+Autorizado o regime de horário acrescido, por um período de três meses, com início em 1 de Junho de 2000, ao enfermeiro [nome], enfermeiro, nível 1. (Isento de fiscalização do Tribunal de Contas.)
 
 16 de Junho de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

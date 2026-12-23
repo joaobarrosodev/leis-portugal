@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Edital n.º 686/2000 (2.ª série)
 
-Edital n.º 686/2000 (2.ª série). - Nos termos da alínea d) do n.º 1 do artigo 70.º do Código do Procedimento Administrativo, conjugado com o artigo 14.º, alínea a), do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, por não ter sido recebido o ofício remetido por via postal para a residência habitual do contratado, conhecida por informação escrita do próprio, e pela notificação pessoal, notifica-se o docente Doutor Joaquim Miguel Fernandes Lourenço de que não foi renovado o seu contrato administrativo de provimento para o próximo ano lectivo neste Instituto.
+Edital n.º 686/2000 (2.ª série). - Nos termos da alínea d) do n.º 1 do artigo 70.º do Código do Procedimento Administrativo, conjugado com o artigo 14.º, alínea a), do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, por não ter sido recebido o ofício remetido por via postal para a residência habitual do contratado, conhecida por informação escrita do próprio, e pela notificação pessoal, notifica-se o docente [nome] de que não foi renovado o seu contrato administrativo de provimento para o próximo ano lectivo neste Instituto.
 
 4 de Setembro de 2000. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

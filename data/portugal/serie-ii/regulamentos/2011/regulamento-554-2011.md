@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 554/2011
 
-Berta Maria Correia de Almeida de Melo Cabral, Presidente do Munícipio de Ponta Delgada:
+[nome], Presidente do Munícipio de Ponta Delgada:
 
 Torna público, ao abrigo da alínea a) do n.º 7 do artº. 64.º da Lei n.º 169/89 de 18 de Setembro, na redacção conferida pela Lei n.º 5/A/2002 de 11 de Janeiro, que, a Câmara Municipal em reunião ordinária de 09 de Setembro de 2011, aprovou, o Regulamento Municipal de Circulação de Veículos Pesados em vias Condicionadas e Interditas. Nos termos do artº. 7.º do Citado Regulamento o mesmo entra em vigor 30 dias decorridos da sua publicação.
 

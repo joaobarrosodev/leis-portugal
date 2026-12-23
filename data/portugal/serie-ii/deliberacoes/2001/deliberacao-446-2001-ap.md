@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 446/2001 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo de 12 de Dezembro de 2000 e de 11 de Janeiro de 2001, respectivamente:
 
-Autorizada a transferência da enfermeira Maria de Lurdes Pereira da Rocha do quadro de pessoal do Hospital de Santa Marta para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isenta de visto do Tribunal de Contas.)
+Autorizada a transferência da enfermeira [nome] do quadro de pessoal do Hospital de Santa Marta para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isenta de visto do Tribunal de Contas.)
 
 26 de Janeiro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

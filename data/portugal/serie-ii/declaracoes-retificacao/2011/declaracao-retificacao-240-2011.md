@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,159 +92,159 @@ Na indicação dos eleitos para o Conselho de Deontologia de Lisboa, onde se lê
 
 «Conselho de Deontologia de Lisboa:
 
-Presidente - Dr. Rui Santos.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Manuel Cordeiro
+Dr. [nome]
 
-Dr. José António de Albuquerque Dias
+Dr. [nome]
 
-Dr. Mário Alcobia Oleiro
+Dr. [nome]
 
-Dr. Fernando Moura Santos
+Dr. [nome]
 
-Dr. António José Santos Nunes
+Dr. [nome]
 
-Dra. Teresa Alves de Azevedo
+Dra. [nome]
 
-Dr. Manuel Sebastião
+Dr. [nome]
 
-Dr. Esteves de Almeida
+Dr. [nome]
 
-Dra. Adelaide Guitart
+Dra. [nome]
 
-Dr. Filipe Pimenta
+Dr. [nome]
 
-Dr. Paulo Graça
+Dr. [nome]
 
-Dra. Paula Cabral
+Dra. [nome]
 
-Dr. João Maria Pimentel
+Dr. [nome]
 
-Dr. Pedro Dias Louro
+Dr. [nome]
 
-Dra. Maria Susete Freitas
+Dra. [nome]
 
-Dra. Ana Lúcia Guerra
+Dra. [nome]
 
-Dra. Fernanda Peixoto
+Dra. [nome]
 
-Dr. José Carvalhal
+Dr. [nome]
 
-Dr. Paulo da Silva Almeida»
+Dr. [nome]»
 
 deve ler-se:
 
 «Conselho de Deontologia de Lisboa:
 
-Presidente - Dr. Rui Santos.
+Presidente - Dr. [nome].
 
 Vice-presidentes:
 
-Dr. José António de Albuquerque Dias.
+Dr. [nome].
 
-Dr. António José Santos Nunes.
+Dr. [nome].
 
-Dr.ª Teresa Alves de Azevedo.
+Dr.ª [nome].
 
 Vogais:
 
-Dr. Manuel Cordeiro.
+Dr. [nome].
 
-Dr. Mário Alcobia Oleiro.
+Dr. [nome].
 
-Dr. Fernando Moura Santos.
+Dr. [nome].
 
-Dr. Manuel Sebastião.
+Dr. [nome].
 
-Dr. Esteves de Almeida.
+Dr. [nome].
 
-Dra. Adelaide Guitart.
+Dra. [nome].
 
-Dr. Filipe Pimenta.
+Dr. [nome].
 
-Dr. Paulo Graça.
+Dr. [nome].
 
-Dra. Paula Cabral.
+Dra. [nome].
 
-Dr. João Maria Pimentel.
+Dr. [nome].
 
-Dr. Pedro Dias Louro.
+Dr. [nome].
 
-Dr.ª Maria Susete Freitas.
+Dr.ª [nome].
 
-Dr.ª Ana Lúcia Guerra.
+Dr.ª [nome].
 
-Dr.ª Fernanda Peixoto.
+Dr.ª [nome].
 
-Dr. José Carvalhal.
+Dr. [nome].
 
-Dr. Paulo da Silva Almeida.»
+Dr. [nome].»
 
 Na indicação dos eleitos para o Conselho de Deontologia de Évora, onde se lê:
 
 «Conselho de Deontologia de Évora:
 
-Presidente - Dr. Adriano Marques Pinto.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. António Espada
+Dr. [nome]
 
-Dra. Isabel Alves de Matos
+Dra. [nome]
 
-Dr. António Velez
+Dr. [nome]
 
-Dr. António Amando»
+Dr. [nome]»
 
 deve ler-se:
 
 «Conselho de Deontologia de Évora:
 
-Presidente - Dr. Adriano Marques Pinto.
+Presidente - Dr. [nome].
 
-Vice-presidente - Dr. António Espada.
+Vice-presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Isabel Alves de Matos.
+Dr.ª [nome].
 
-Dr. António Velez.
+Dr. [nome].
 
-Dr. António Amado.»
+Dr. [nome].»
 
 Na indicação dos eleitos para o Conselho de Deontologia dos Açores, onde se lê:
 
 «Conselho de Deontologia dos Açores
 
-Presidente - Dr. Carlos Melo Bento.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Luís Cota Moniz
+Dr. [nome]
 
-Dr. Eduardo Medeiros
+Dr. [nome]
 
-Dr. Nuno Peixoto Xavier
+Dr. [nome]
 
-Dra. Ana Luísa Baptista»
+Dra. [nome]»
 
 deve ler-se:
 
 «Conselho de Deontologia dos Açores:
 
-Presidente - Dr. Carlos Melo Bento.
+Presidente - Dr. [nome].
 
-Vice-presidente - Dr. Luís Cota Moniz.
+Vice-presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Eduardo Medeiros.
+Dr. [nome].
 
-Dr. Nuno Peixoto Xavier.
+Dr. [nome].
 
-Dr.ª Ana Luísa Baptista.»
+Dr.ª [nome].»
 
 21 de Janeiro de 2011. - O Bastonário da Ordem dos Advogados e Presidente da Assembleia Geral, António Marinho e Pinto.
 

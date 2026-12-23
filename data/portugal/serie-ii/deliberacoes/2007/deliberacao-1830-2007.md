@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 22 de Agosto de 2007, foram nomeados definitivamente na categoria de auxiliar de acção médica principal do quadro de pessoal do Hospital de São Paulo, Serpa, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse, os seguintes funcionários:
 
-Sandra Paula Mendes Carrilho.
+[nome].
 
-Barbara Grilo Carolino Sanches.
+[nome].
 
-Rosa Mariana da Silva Coelho Oca.
+[nome].
 
-Maria de Fátima Coelho Diogo.
+[nome].
 
-Margarida de Guadalupe Matos Canhita Camões.
+[nome].
 
-Augusta Maria Canoilas Lopes.
+[nome].
 
-Maria Cândida Castelhano Rendeiro Coelho.
+[nome].
 
-Maria Cristina Canhita Grilo Nobre.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

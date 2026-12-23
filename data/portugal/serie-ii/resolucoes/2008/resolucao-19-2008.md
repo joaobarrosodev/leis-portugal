@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,9 +80,9 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2983263:por
-  label: "Prorrogados excecionalmente, pelo prazo de um ano, até 18.06.2014, os mandatos de João Lobo Antunes e Alfredo Jorge\
-    \ Silva como membros do conselho de curadores, para que foram designados pelo presente diploma, pela RES.28/2013.04.12.2013.PCM,\
-    \ DR.IIS [235] de 04.12.2013\0\0"
+  label: "Prorrogados excecionalmente, pelo prazo de um ano, até 18.06.2014, os mandatos de [nome] como membros do conselho\
+    \ de curadores, para que foram designados pelo presente diploma, pela RES.28/2013.04.12.2013.PCM, DR.IIS [235] de 04.12.2013\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/28-2013-2983263
   date: '2013-12-04'
 - type: cites
@@ -129,15 +131,15 @@ Nos termos do artigo 8.º dos Estatutos da Agência de Avaliação e Acreditaç�
 
 1 - Designar como membros do conselho de curadores da Agência de Avaliação e Acreditação do Ensino Superior, sob proposta do ministro responsável pela área do ensino superior:
 
-Prof. Alfredo Jorge Silva;
+Prof. [nome];
 
-Prof. António de Almeida Costa;
+Prof. [nome];
 
-Prof.ª Irene Fonseca;
+Prof.ª [nome];
 
-Prof. João Lobo Antunes;
+Prof. [nome];
 
-Prof. José Joaquim Gomes Canotilho, que preside.
+Prof. [nome], que preside.
 
 2 - Determinar que os membros do conselho de curadores têm direito ao reembolso das despesas que realizem no exercício ou por causa das suas funções e a senhas de presença de valor correspondente ao per diam dos avaliadores científicos internacionais, de acordo com os parâmetros seguidos pela Fundação para a Ciência e Tecnologia, I. P., pelo dia ou dias seguidos de presença em reunião do conselho, a suportar pela Agência de Avaliação e Acreditação do Ensino Superior.
 

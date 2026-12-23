@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1387/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2000:
 
-Renato do Rosário Maceno Penas - nomeado operário principal da carreira de fogueiro do quadro de pessoal deste Hospital, tendo precedido concurso interno de acesso limitado. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado operário principal da carreira de fogueiro do quadro de pessoal deste Hospital, tendo precedido concurso interno de acesso limitado. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2000. - A Administradora Hospitalar, Maria de Lourdes C. Bastos.

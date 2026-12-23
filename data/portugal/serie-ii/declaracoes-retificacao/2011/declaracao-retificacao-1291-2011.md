@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ validation:
 
 Nos termos dos n.os 8 a 9 do artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, alterada e republicada pela [Portaria n.º 145-A/2011](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), de 6 de Abril, e por impedimento legal, nos termos do artigo 44.º do CPA, do presidente do júri e do 1.º vogal suplente do procedimento concursal comum para constituição de relação jurídica de emprego em contrato de trabalho em funções públicas por tempo indeterminado, para preenchimento de um posto de trabalho, na categoria e carreira de assistente operacional (fiel de armazém), publicado no Diário da República, 2.ª série, n.º 133, de 13 de Julho, aviso n.º 14148/2011, Ref.ª A, procede-se à rectificação da constituição do júri do citado procedimento, pelo que onde se lê:
 
-«Presidente: Eng. Manuel António Dias Neves Sançana, Chefe da Divisão de Urbanismo e Ambiente;
+«Presidente: Eng. [nome], Chefe da Divisão de Urbanismo e Ambiente;
 
-Vogais efectivos: Dr. Fernando António Correia Prata Evangelho, Técnico Superior, o qual substituirá o Presidente nas suas faltas e impedimentos, e Dr.ª Sílvia Liliana Simões Sêco, Chefe da Divisão Administrativa;
+Vogais efectivos: Dr. [nome], Técnico Superior, o qual substituirá o Presidente nas suas faltas e impedimentos, e Dr.ª [nome], Chefe da Divisão Administrativa;
 
-Vogais suplentes: Dr.ª Catarina Isabel Rodrigues Marcos Lopes Ávila, técnica superior e Paulo Manuel Lemos Machado, Assistente Operacional (Fiel de Armazém);»
+Vogais suplentes: Dr.ª [nome], técnica superior e [nome], Assistente Operacional (Fiel de Armazém);»
 
 deve ler-se:
 
-«Presidente - Dr. Fernando António Correia Prata Evangelho, técnico superior;
+«Presidente - Dr. [nome], técnico superior;
 
-Vogais efectivos - Dr.ª Sílvia Liliana Simões Sêco, chefe da Divisão Administrativa, a qual substituirá o presidente nas suas faltas e impedimentos, e Dr. Bruno Roberto Gaspar de Faria, técnico superior;
+Vogais efectivos - Dr.ª [nome], chefe da Divisão Administrativa, a qual substituirá o presidente nas suas faltas e impedimentos, e Dr. [nome], técnico superior;
 
-Vogais suplentes - Dr.ª Hélia Maria Neves Dutra, técnica superior, e Paulo Manuel Lemos Machado, assistente operacional (fiel de armazém).»
+Vogais suplentes - Dr.ª [nome], técnica superior, e [nome], assistente operacional (fiel de armazém).»
 
 5 de Agosto de 2011. - O Presidente da Câmara, José António Marcos Soares.
 

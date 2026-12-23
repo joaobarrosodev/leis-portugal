@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1289903:por
 title: Deliberação n.º 2472/2007
 short_title: null
-summary: Renovação dos contratos de trabalho a termo certo das enfermeiras Barbara Catarina Ribeiro Silva e Teresa Alexandra
-  dos Santos Moreira
+summary: Renovação dos contratos de trabalho a termo certo das enfermeiras [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ validation:
 
 Por deliberação do Conselho de administração da Administração Regional de Saúde do Norte, de 27 de Setembro de 2007:
 
-Autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do Decreto [Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/lei/11-1993-683011), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com as enfermeiras Barbara Catarina Ribeiro Silva e Teresa Alexandra dos Santos Moreira.
+Autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do Decreto [Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/lei/11-1993-683011), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com as enfermeiras [nome].
 
 12 de Dezembro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.
 

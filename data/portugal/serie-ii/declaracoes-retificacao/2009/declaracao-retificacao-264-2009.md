@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 264/2009
 
-Por se ter verificado erro no [Despacho n.º 2870/2009](https://diariodarepublica.pt/dr/detalhe/despacho/2870-2009-1636870) publicado no Diário da República, n.º 15, 2.ª série, de 22 de Janeiro, solicita-se a seguinte rectificação: onde se lê «António Brandão Pereira Tavares Teixeira» deve ler-se «António Brandão Ferreira Tavares Teixeira».
+Por se ter verificado erro no [Despacho n.º 2870/2009](https://diariodarepublica.pt/dr/detalhe/despacho/2870-2009-1636870) publicado no Diário da República, n.º 15, 2.ª série, de 22 de Janeiro, solicita-se a seguinte rectificação: onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Janeiro de 2009. - A Presidente do Conselho Executivo, Adília Maria Rosa Fonseca Ferreira da Cruz.

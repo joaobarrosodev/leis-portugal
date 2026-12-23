@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2467783:por
 title: Despacho (extracto) n.º 2794/2009
 short_title: null
-summary: Nomeação, em comissão de serviço extraordinária, de Ana Paula Nunes Pinto Salgueiro Simões como operária qualificada
-  principal (fotocopista)
+summary: Nomeação, em comissão de serviço extraordinária, de [nome] como operária qualificada principal (fotocopista)
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 2794/2009
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa, de 30.12.2008 foi autorizada a nomeação em comissão de serviço extraordinária, precedida de concurso, com Ana Paula Nunes Pinto Salgueiro Simões, como Operária Qualificada Principal (fotocopista), para o Instituto Politécnico de Lisboa, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor, com efeitos a partir de 01.01.2009. (Não carece de Fiscalização Prévia).
+Por despacho do Presidente do Instituto Politécnico de Lisboa, de 30.12.2008 foi autorizada a nomeação em comissão de serviço extraordinária, precedida de concurso, com [nome], como Operária Qualificada Principal (fotocopista), para o Instituto Politécnico de Lisboa, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor, com efeitos a partir de 01.01.2009. (Não carece de Fiscalização Prévia).
 
 30 de Dezembro de 2008. - O Administrador, António José Carvalho Marques.

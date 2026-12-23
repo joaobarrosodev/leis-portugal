@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1201986729:por
 title: Declaração n.º 71/2026/2
 short_title: null
-summary: Renovação da autorização concedida à organização sem fins lucrativos Nederlandse Adoptie Stichting para o exercício
-  da atividade mediadora em Portugal.
+summary: Renovação da autorização concedida à organização sem fins lucrativos [nome] para o exercício da atividade mediadora
+  em Portugal.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +95,17 @@ validation:
 
 Considerando que o Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro, prevê, no seu artigo 66.º, o exercício da atividade mediadora em Portugal, cujos pressupostos, condições e requisitos são estabelecidos nos artigos 67.º a 75.º do mesmo diploma legal;
 
-Considerando que a Nederlandse Adoptie Stichting é uma organização sem fins lucrativos com sede nos Países Baixos, Leeuweringerstraat 57 -59 NL - 3421 AB Oudewater, constituída e dotada de personalidade jurídica nos termos da legislação neerlandesa aplicável;
+Considerando que a [nome] é uma organização sem fins lucrativos com sede nos Países Baixos, Leeuweringerstraat 57 -59 NL - 3421 AB Oudewater, constituída e dotada de personalidade jurídica nos termos da legislação neerlandesa aplicável;
 
-Considerando que a Nederlandse Adoptie Stichting foi autorizada pelo competente membro do Governo neerlandês - Secretário de Estado da Justiça e da Segurança - e pela Autoridade Central para a Adoção Internacional dos Países Baixos a exercer atividade mediadora em adoção internacional em Portugal;
+Considerando que a [nome] foi autorizada pelo competente membro do Governo neerlandês - Secretário de Estado da Justiça e da Segurança - e pela Autoridade Central para a Adoção Internacional dos Países Baixos a exercer atividade mediadora em adoção internacional em Portugal;
 
-Considerando que, nos termos da Portaria n.º 287/2013 de 19 de setembro, foi concedida à Nederlandse Adoptie Stichting autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, o que vem realizando até ao presente; Considerando que a Nederlandse Adoptie Stichting apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, pedido de renovação da autorização para o exercício da atividade mediadora em matéria de adoção internacional em Portugal; Considerando que, na sequência do acompanhamento e fiscalização efetuados pela Autoridade Central para a Adoção Internacional, nos termos do artigo 73.º do RJPA, se concluiu que a Nederlandse Adoptie Stichting continua a reunir os requisitos exigidos para o exercício da atividade mediadora em matéria de adoção internacional e tem desenvolvido a sua atividade de forma adequada aos objetivos prosseguidos pelo regime jurídico aplicável;
+Considerando que, nos termos da Portaria n.º 287/2013 de 19 de setembro, foi concedida à [nome] autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, o que vem realizando até ao presente; Considerando que a [nome] apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, pedido de renovação da autorização para o exercício da atividade mediadora em matéria de adoção internacional em Portugal; Considerando que, na sequência do acompanhamento e fiscalização efetuados pela Autoridade Central para a Adoção Internacional, nos termos do artigo 73.º do RJPA, se concluiu que a [nome] continua a reunir os requisitos exigidos para o exercício da atividade mediadora em matéria de adoção internacional e tem desenvolvido a sua atividade de forma adequada aos objetivos prosseguidos pelo regime jurídico aplicável;
 
 Considerando que o Instituto da Segurança Social, I. P., é a Autoridade Central Portuguesa para a Adoção Internacional, nos termos da alínea t), do n.º 1, do artigo 5.º, do [Decreto-Lei n.º 63/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2026-1060895758), de 26 de fevereiro e em cumprimento do disposto nos artigos 65.º, 66.º, 67.º, 68.º, e 73.º do RJPA, aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
 
 O Conselho Diretivo deliberou, em reunião de 6 de novembro de 2026:
 
-a) Conceder à entidade Nederlandse Adoptie Stichting, organização sem fins lucrativos, constituída e com sede nos Países Baixos, a renovação da autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
+a) Conceder à entidade [nome], organização sem fins lucrativos, constituída e com sede nos Países Baixos, a renovação da autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
 
 b) A atividade referida na alínea anterior pode ser exercida em todo o território nacional;
 

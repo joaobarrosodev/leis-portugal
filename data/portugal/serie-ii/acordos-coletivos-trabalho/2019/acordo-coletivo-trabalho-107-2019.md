@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designa
 
 Atendendo às especificidades dos serviços que o Município de São João da Pesqueira presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções.
 
-Assim e com estes fundamentos celebra-se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de São João da Pesqueira, representada pelo Presidente da Câmara Municipal, Manuel António Natário Cordeiro, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo, Secretario Nacional, José Ribeiro Jacinto dos Santos e pela Secretária Nacional, Ana Paula de Paiva Ribeiro Seabra, na qualidade de mandatários.
+Assim e com estes fundamentos celebra-se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de São João da Pesqueira, representada pelo Presidente da Câmara Municipal, Manuel António Natário Cordeiro, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo, Secretario Nacional, [nome] e pela Secretária Nacional, [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -726,15 +728,15 @@ São João da Pesqueira, 20 de agosto de 2019.
 
 Pelo Empregador Público,
 
-O Presidente da Câmara Municipal, Manuel António Natário Cordeiro
+O Presidente da Câmara Municipal, [nome]
 
 Pela Associação sindical,
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de secretários nacionais e mandatários
 
-José Ribeiro Jacinto dos Santos
+[nome]
 
-Ana Paula de Paiva Ribeiro Seabra
+[nome]
 
 Depositado em 27 de agosto de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 72/2019, a fls. 13 do Livro n.º 3.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 669/2006. - Por deliberação do conselho de administração 
 
 Autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros-chefes do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas aditante mencionadas:
 
-Mercedes Bilbao de Carvalho - 1 de Abril de 2006.
+[nome] - 1 de Abril de 2006.
 
-Susana Maria Vieira Ramos - 2 de Abril de 2006.
+[nome] - 2 de Abril de 2006.
 
-Paula Maria Pereira Santos - 6 de Abril de 2006.
+[nome] - 6 de Abril de 2006.
 
-Maria Isabel Coelho Jorge - 8 de Abril de 2006.
+[nome] - 8 de Abril de 2006.
 
-Edite de Jesus Pedro Nobre Diniz - 8 de Abril de 2006.
+[nome] - 8 de Abril de 2006.
 
-Isidro Francisco Lutas Faustino - 8 de Abril de 2006.
+[nome] - 8 de Abril de 2006.
 
-Marília de Fátima Santos Feteira - 12 de Abril de 2006.
+[nome] - 12 de Abril de 2006.
 
-Mónica Alexandra Miranda Pereira - 1 de Maio de 2006.
+[nome] - 1 de Maio de 2006.
 
-Lucinda Maria Valério Pacheco - 1 de Maio de 2006.
+[nome] - 1 de Maio de 2006.
 
-Anabela David Caetano Madaleno - 13 de Maio de 2006.
+[nome] - 13 de Maio de 2006.
 
-Maria Clara Oliveira Vital - 21 de Maio de 2006.
+[nome] - 21 de Maio de 2006.
 
 6 de Abril de 2006. - Pelo Conselho de Administração, a Enfermeira-Directora, Ana Soares.

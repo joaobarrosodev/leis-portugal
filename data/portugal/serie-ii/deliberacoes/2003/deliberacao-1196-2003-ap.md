@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1196/2003 - AP. - Por deliberação de 11 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Ana Maria Jesus Santos Antunes, Anabela Lameira Almeida, Bruno Ricardo Pinto Fernandes, Carlos João Matos Ventura Fernandes Serigado, Fernanda Carlota Oliveira Fernandes, Josefa Carrillo Alfonso, Maria Adelina Sousa Antunes, Maria Cristina Rodrigues Carmo Mendes, Nice Alexandra Antão Antunes, Nuno Miguel Gomes Silva, Paula Silva Pinto, Paulo Manuel Ferreira Domingos, Rui Jorge Santos Lima e Vera Cristina Costa Mantinha - autorizada a renovação dos contratos de trabalho a termo certo, para exercerem as funções correspondentes às da categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 4 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - autorizada a renovação dos contratos de trabalho a termo certo, para exercerem as funções correspondentes às da categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 4 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Agosto de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

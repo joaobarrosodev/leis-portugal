@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Regulamento do Concurso Especial de Acesso e Ingresso para Estudantes Internacio
 
 ###### Artigo 1.º — Objeto e âmbito
 
-O presente regulamento disciplina o concurso especial de acesso e ingresso de estudantes internacionais nos ciclos de estudo de licenciatura do Instituto Politécnico de Saúde do Norte (IPSN) - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale do Sousa, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março.
+O presente regulamento disciplina o concurso especial de acesso e ingresso de estudantes internacionais nos ciclos de estudo de licenciatura do Instituto Politécnico de Saúde do Norte (IPSN) - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março.
 
 ###### Artigo 2.º — Estudante Internacional
 

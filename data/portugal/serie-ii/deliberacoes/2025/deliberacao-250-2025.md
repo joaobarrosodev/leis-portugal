@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria Conceição Rafael Monge, Enfermeira, exercendo funções na UCC de Serpa, acumulando funções no Lar S. Jorge e Nossa Senhora das Pazes.
+[nome], Enfermeira, exercendo funções na UCC de Serpa, acumulando funções no Lar S. Jorge e Nossa Senhora das Pazes.
 
-Sónia da Conceição Mestre Jacob, Enfermeira exercendo funções na UCC de Beja, acumulando funções na Clínica Davita Beja.
+[nome], Enfermeira exercendo funções na UCC de Beja, acumulando funções na Clínica Davita Beja.
 
-Idália Jesus Gavino Baleizão Marcelo, Enfermeira exercendo funções na Oncologia Médica- Hospital de Dia, acumulando funções na Escola Superior de Saúde de Beja
+[nome], Enfermeira exercendo funções na Oncologia Médica- Hospital de Dia, acumulando funções na Escola Superior de Saúde de Beja
 
-Carla Sofia Farinho Pinheiro, Técnico Superior especialista Áreas Diag. Terap., exercendo funções no Serviço de Nutrição, acumulando funções Santa Casa da Misericórdia de Serpa.
+[nome], Técnico Superior especialista Áreas Diag. Terap., exercendo funções no Serviço de Nutrição, acumulando funções Santa Casa da Misericórdia de Serpa.
 
-José Maria Cerejo Gonçalves, Enfermeiro, exercendo funções no serviço de UCSP Centro de Saúde de Serpa- Extensão Pias, acumulando funções na SYNLAB (Laboratório de análises clínicas) e Santa Casa da Misericórdia de Serpa.
+[nome], Enfermeiro, exercendo funções no serviço de UCSP Centro de Saúde de Serpa- Extensão Pias, acumulando funções na SYNLAB (Laboratório de análises clínicas) e Santa Casa da Misericórdia de Serpa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

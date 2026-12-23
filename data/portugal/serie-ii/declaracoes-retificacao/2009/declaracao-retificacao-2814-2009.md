@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2814/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 211, de 30 de Outubro de 2009, a p. 44 329, o despacho (extracto) n.º 23 890/2009, rectifica-se que onde se lê «Dr.ª Olga Maria Barata de Lemos Figueira, Assistente Graduada da Carreira Médica de Saúde Pública» deve ler-se «Dr.ª Olga Maria Barata de Lemos Figueira, assistente da carreira médica de saúde pública».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 211, de 30 de Outubro de 2009, a p. 44 329, o despacho (extracto) n.º 23 890/2009, rectifica-se que onde se lê «Dr.ª [nome], Assistente Graduada da Carreira Médica de Saúde Pública» deve ler-se «Dr.ª [nome], assistente da carreira médica de saúde pública».
 
 3 de Novembro de 2009. - O Director-Geral, Francisco George.
 

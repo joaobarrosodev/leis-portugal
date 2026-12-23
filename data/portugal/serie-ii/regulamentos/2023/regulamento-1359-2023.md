@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1487,7 +1489,7 @@ O presente Regulamento, entra em vigor 15 dias após a sua publicação, pela fo
 | Nome | Lugar | Classificação | Número<br>árvores |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Platanus hybrida Brot... | São João de Loure e Frossos Côja. | D. R., n.º 44 2.ª série de 21/02/1995. | 2 |
+| [nome] | São João de Loure e Frossos Côja. | D. R., n.º 44 2.ª série de 21/02/1995. | 2 |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/835663406/835663681.png) |
 | --- |

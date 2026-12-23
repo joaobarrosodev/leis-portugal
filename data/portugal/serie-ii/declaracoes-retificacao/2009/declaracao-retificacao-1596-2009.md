@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «7 - "O Júri terá a seguinte constituição:
 
-Presidente - Prof.ª Doutora Maria de Fátima Costa Farelo, Professora Associada do Departamento de Engenharia Química e Biológica do Instituto Superior Técnico;
+Presidente - Prof.ª [nome], Professora Associada do Departamento de Engenharia Química e Biológica do Instituto Superior Técnico;
 
 Vogais:
 
-Prof.ª Doutora Maria Filomena Filipe Barreiro, Professora Adjunta de Nomeação Definitiva da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
+Prof.ª [nome], Professora Adjunta de Nomeação Definitiva da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
 
-Prof. Doutor Simão Pedro de Almeida Pinho. Professor Adjunto de Nomeação Definitiva da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;»
+Prof. [nome]. Professor Adjunto de Nomeação Definitiva da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;»
 
 deve ler-se:
 
 «7 - "O Júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Rolando Carlos Pereira Simões Dias, Professor Coordenador da Escola Superior de Tecnologia e de Gestão de Bragança;
+Presidente - Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e de Gestão de Bragança;
 
 Vogais:
 
-Prof. Doutor Ramiro José Espinheira Martins, Professor Adjunto da Escola Superior de Tecnologia e de Gestão de Bragança;
+Prof. [nome], Professor Adjunto da Escola Superior de Tecnologia e de Gestão de Bragança;
 
-Prof. Doutor José António Correia Silva, Professor Adjunto da Escola Superior de Tecnologia e de Gestão de Bragança;».
+Prof. [nome], Professor Adjunto da Escola Superior de Tecnologia e de Gestão de Bragança;».
 
 25 de Junho de 2009. - O Presidente, João Alberto Sobrinho Teixeira.
 

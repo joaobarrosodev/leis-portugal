@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Edital n.º 499/2003 (2.ª série) - AP. - Nos termos da [Lei n.º 26/94](https:
 
 Beneficiário ... Valor ... Observações (em euros)
 
-Amália do Rosário ... 500,00 ... Subsídio - Deliberação de 31 de Julho de 2002.
+[nome] ... 500,00 ... Subsídio - Deliberação de 31 de Julho de 2002.
 
-Américo Freitas ... 1 250,00 ... Subsídio - Deliberação de 2 de Maio de 2002.
+[nome] ... 1 250,00 ... Subsídio - Deliberação de 2 de Maio de 2002.
 
 Associação Académica de Coimbra ... 200,00 ... Subsídio - Deliberação de 12 de Junho de 2002.
 
 Associação de Atletismo da Região Autónoma da Madeira ... 250,00 ... Subsídio - Deliberação de 18 de Dezembro de 2002.
 
-Associação Cultural Encontros da Eira ... 1 000,00 ... Subsídio - Deliberação de 29 de Maio de 2002.
+Associação Cultural Encontros [nome] ... 1 000,00 ... Subsídio - Deliberação de 29 de Maio de 2002.
 
 Associação Desportiva da Camacha ... 33 870,38 ... Contrato-programa.
 
@@ -144,11 +146,11 @@ Corpo Nacional de Escutas ... 1 000,00 ... Subsídio - Deliberação de 20 de No
 
 Corpo Nacional de Escutas ... 5 000,00 ... Subsídio - Deliberação de 26 de Junho de 2002.
 
-Grupo Recreativo Cruzado Caniçense ... 20 251,21 ... Contrato-programa.
+Grupo Recreativo [nome] ... 20 251,21 ... Contrato-programa.
 
 Iate Clube de Santa Cruz ... 6 141,73 ... Contrato-programa.
 
-Maria Nóbrega ... 3 000,00 ... Subsídio - Deliberação de 31 de Julho de 2002.
+[nome] ... 3 000,00 ... Subsídio - Deliberação de 31 de Julho de 2002.
 
 Junta de Freguesia do Caniço ... 10 000,00 ... Subsídio - Deliberação de 14 de Agosto de 2002.
 

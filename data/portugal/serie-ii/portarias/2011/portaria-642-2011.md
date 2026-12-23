@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1452473:por
 title: Portaria n.º 642/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado Leonel Sanches
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 642/2011
 
-Atento o louvor concedido pelo inspector-geral da Defesa Nacional, em 20 de Abril de 2011, considero que os serviços prestados pelo inspector Dr. Leonel Sanches, satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas.
+Atento o louvor concedido pelo inspector-geral da Defesa Nacional, em 20 de Abril de 2011, considero que os serviços prestados pelo inspector Dr. [nome], satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas.
 
-Concedo, sob proposta do inspector-geral da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, a medalha da defesa nacional de 2.ª classe ao Dr. Leonel Sanches.
+Concedo, sob proposta do inspector-geral da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, a medalha da defesa nacional de 2.ª classe ao Dr. [nome].
 
 17 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

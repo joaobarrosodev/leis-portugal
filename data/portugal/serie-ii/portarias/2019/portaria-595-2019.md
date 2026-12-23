@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ validation:
 
 # Portaria n.º 595/2019
 
-Considerando que atualmente não existe um Acordo-Quadro destinado à aquisição de Gás Propano e Butano a Granel para os organismos do Ministério da Defesa Nacional;
+Considerando que atualmente não existe um Acordo-Quadro destinado à aquisição de Gás [nome] a Granel para os organismos do Ministério da Defesa Nacional;
 
-Considerando que o Exército Português necessita de lançar um procedimento aquisitivo com vista a garantir o fornecimento do Gás Propano e Butano a Granel para fazer face às suas necessidades permanentes;
+Considerando que o Exército Português necessita de lançar um procedimento aquisitivo com vista a garantir o fornecimento do Gás [nome] a Granel para fazer face às suas necessidades permanentes;
 
 Considerando que a contratação em causa configura uma despesa recorrente, é do interesse público que o contrato a celebrar vigore por mais de um ano económico, uma vez que uma contratação em escala trará uma redução dos custos bem como a simplificação dos atos administrativos inerentes à fase pré contratual deste tipo de procedimento;
 
@@ -120,7 +122,7 @@ Considerando ainda que, de acordo com o disposto no n.º 1 do artigo 22.º do [D
 
 Assim, nos termos da alínea c) do n.º 1 do artigo 17.º e dos n.º 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º, do n.º 1 do artigo 36.º e dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, dos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e da alínea g) do artigo 199.º da Constituição, manda o Governo, pelo Ministro da Defesa Nacional, e pelo Secretário de Estado do Orçamento, no uso das competências que lhe foram delegadas pela alínea c) do n.º 3 do [Despacho n.º 7316/2017](https://diariodarepublica.pt/dr/detalhe/despacho/7316-2017-108025637), de 4 de agosto do Ministro das Finanças, publicado no Diário da República, 2.ª série, n.º 160, de 21 de agosto de 2017, o seguinte:
 
-1 - Autorizar o Exército Português a realizar a despesa inerente à aquisição de Gás Propano e Butano a Granel para as suas diversas Unidades, Estabelecimentos e Órgãos, no período de 1 de outubro de 2019 a 30 de setembro de 2022 e até ao montante global de 3.662.700(euro) (três milhões, seiscentos e sessenta e dois mil e setecentos euros) ao qual acresce o IVA à taxa legal em vigor;
+1 - Autorizar o Exército Português a realizar a despesa inerente à aquisição de Gás [nome] a Granel para as suas diversas Unidades, Estabelecimentos e Órgãos, no período de 1 de outubro de 2019 a 30 de setembro de 2022 e até ao montante global de 3.662.700(euro) (três milhões, seiscentos e sessenta e dois mil e setecentos euros) ao qual acresce o IVA à taxa legal em vigor;
 
 2 - Autorizar o lançamento do procedimento, nos termos previstos na alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos;
 

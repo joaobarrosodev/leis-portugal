@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1231234:por
 title: Deliberação n.º 1028/2008
 short_title: null
-summary: Avaliação curricular da assistente de MFR Dr.ª Teresa Louzada
+summary: Avaliação curricular da assistente de MFR Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1028/2008
 
-Por deliberação do Conselho de Administração de 18/03/08, foi homologada a acta da comissão de avaliação curricular que concede a progressão a Assistente Graduada de Medicina Física e Reabilitação à Assistente Maria Teresa Penetra Cerveira Louzada, com efeitos reportados a 04 de Junho de 2000, data em que perfez oito anos de antiguidade na categoria.
+Por deliberação do Conselho de Administração de 18/03/08, foi homologada a acta da comissão de avaliação curricular que concede a progressão a Assistente Graduada de Medicina Física e Reabilitação à Assistente [nome], com efeitos reportados a 04 de Junho de 2000, data em que perfez oito anos de antiguidade na categoria.
 
 25 de Março de 2008. - A Vogal do Conselho de Administração, Isabel Bento.

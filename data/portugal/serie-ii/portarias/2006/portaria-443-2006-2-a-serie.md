@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Praça Mouzinho de Albuquerque (ou Campo Novo), freguesia de São Vicente - apre
 
 Município de Guimarães:
 
-Casa de Sezim, também conhecida por Casa Grande ou Paço de Sezim, freguesia de Nespereira - trata-se de um imóvel com elevado valor histórico-arquitectónico que se integra na arquitectura solarenga minhota, cuja cronologia se atribui a finais do século XVIII com ampliações do século XIX.
+Casa de Sezim, também conhecida por Casa Grande ou [nome], freguesia de Nespereira - trata-se de um imóvel com elevado valor histórico-arquitectónico que se integra na arquitectura solarenga minhota, cuja cronologia se atribui a finais do século XVIII com ampliações do século XIX.
 
 Apresenta uma fachada de aparato, com planta em U, reportando-se à linguagem do barroco rural, tardio na sua formulação, sendo rematada por um portal de traça neoclássica.
 
@@ -141,7 +143,7 @@ Igreja do Convento de São Filipe Nery, no lugar do Convento, com acesso pela EN
 
 Município de Miranda do Douro:
 
-Eremitério Os Santos, entre os lugares de Malhada Brava e São Paulo, com acesso por caminho público não classificado entre o campo de futebol de Sendim e o rio Douro, a 3 km do campo de futebol, nas freguesias de Picote e Sendim.
+[nome], entre os lugares de Malhada Brava e São Paulo, com acesso por caminho público não classificado entre o campo de futebol de Sendim e o rio Douro, a 3 km do campo de futebol, nas freguesias de Picote e Sendim.
 
 Raro exemplo de eremitério informal, constituído por uma capela em ruínas e por uma fraga com pinturas murais de elevada qualidade artística e iconográfica, datáveis do século XVI. Testemunho de um eremitismo tardio, relacionado com a renovação da religiosidade em pleno clima contra-reformista, não deverá ser estranho à sua implantação o sítio ermo e a proximidade com o rio Douro, que prolongam, presumivelmente, uma antiquíssima tradição sagrada que remonta aos tempos pagãos e aumenta a aura do lugar.
 

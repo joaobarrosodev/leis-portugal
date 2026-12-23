@@ -4,7 +4,7 @@ id: pt:dre:1138714113:por
 title: Regulamento n.º 779/2026
 short_title: null
 summary: Revisão (5.ª) do Regulamento do Concurso Institucional para Ingresso nos Ciclos de Estudo de Licenciatura Ministrados
-  na Escola Superior de Saúde Egas Moniz (ESSEM).
+  na Escola Superior de Saúde [nome] (ESSEM).
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Regulamento n.º 779/2026
 
-A Egas Moniz - Cooperativa de Ensino Superior, C. R. L., entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM) torna público a revisão (05) do Regulamento do concurso institucional para ingresso nos ciclos de estudo de licenciatura ministrados na Escola Superior de Saúde Egas Moniz (ESSEM), cuja versão anterior foi publicada no Diário da República, n.º 147, 2.ª série, de 01 de agosto de 2025, ([Regulamento n.º 961/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/961-2025-927367012)).
+A Egas Moniz - Cooperativa de Ensino Superior, C. R. L., entidade instituidora da Escola Superior de Saúde [nome] (ESSEM) torna público a revisão (05) do Regulamento do concurso institucional para ingresso nos ciclos de estudo de licenciatura ministrados na Escola Superior de Saúde [nome] (ESSEM), cuja versão anterior foi publicada no Diário da República, n.º 147, 2.ª série, de 01 de agosto de 2025, ([Regulamento n.º 961/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/961-2025-927367012)).
 
 Após aprovação pelos órgãos competentes, a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
@@ -124,7 +126,7 @@ Regulamento do Concurso Institucional para ingresso nos cursos de Licenciatura m
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina o concurso institucional para ingresso nos ciclos de estudo de licenciatura ministrados na Escola Superior de Saúde Egas Moniz (ESSEM), a que se refere o artigo 29.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de setembro, na sua redação atual, bem como documentação normativa em vigor, para matrícula e inscrição em cada ano letivo.
+O presente Regulamento disciplina o concurso institucional para ingresso nos ciclos de estudo de licenciatura ministrados na Escola Superior de Saúde [nome] (ESSEM), a que se refere o artigo 29.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de setembro, na sua redação atual, bem como documentação normativa em vigor, para matrícula e inscrição em cada ano letivo.
 
 ###### Artigo 2.º — Âmbito
 
@@ -208,7 +210,7 @@ c) Sendo o estudante menor, a pessoa que demonstre exercer as responsabilidades 
 
 1 - O processo de candidatura online é realizado e submetido na página web https://seconline.egasmoniz.edu.pt/cssnet/page, devendo ser anexados os seguintes documentos:
 
-a) Ficha ENES do ano civil em que a candidatura é apresentada, que constitui o documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudo a que concorre;
+a) [nome] do ano civil em que a candidatura é apresentada, que constitui o documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudo a que concorre;
 
 b) Documento de identificação;
 
@@ -226,7 +228,7 @@ b) Notificação de Deferimento emitida pelo IES, I. P. de substituição das pr
 
 5 - A candidatura é validada após o pagamento do emolumento de candidatura e submissão de toda a documentação solicitada para o efeito.
 
-6 - A entrega ou o respetivo envio da Ficha ENES é obrigatória para a seriação/colocação e para efetivar matrícula.
+6 - A entrega ou o respetivo envio da [nome] é obrigatória para a seriação/colocação e para efetivar matrícula.
 
 ###### Artigo 13.º — Emigrantes portugueses, familiares que com eles residam e lusodescendentes Instrução do processo de candidatura
 
@@ -246,7 +248,7 @@ a) Documento comprovativo da situação de emigrante, de seu familiar ou de luso
 
 b) Quando concorrem com a titularidade do ensino secundário português:
 
-i) Ficha ENES do ano civil em que se está a candidatar;
+i) [nome] do ano civil em que se está a candidatar;
 
 ii) Documento comprovativo de conclusão do curso de ensino secundário;
 

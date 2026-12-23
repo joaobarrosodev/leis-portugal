@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,18 +132,18 @@ h) Menção expressa da disponibilidade para o exercício imediato de funções 
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático.
+Presidente - Doutor [nome], professor catedrático.
 
 Vogais efectivos:
 
-Doutor José Luís da Silva, professor auxiliar.
+Doutor [nome], professor auxiliar.
 
-Doutora Custódia Mercês Reis Rodrigues Drumond.
+Doutora [nome].
 
 Vogais suplentes:
 
-Doutor José Manuel Nunes Castanheira da Costa, professor associado.
+Doutor [nome], professor associado.
 
-Doutora Margarida Maria Coelho Ribeiro de Faria, professora associada.
+Doutora [nome], professora associada.
 
 16 de Julho de 2001. - O Reitor, Ruben Antunes Capela.

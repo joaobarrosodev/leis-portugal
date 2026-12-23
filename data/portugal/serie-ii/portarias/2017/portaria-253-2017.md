@@ -4,7 +4,7 @@ id: pt:dre:108079230:por
 title: Portaria n.º 253/2017
 short_title: null
 summary: Constitui a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com prédio
-  sito na Estrada Nacional n.º 327, Quintas do Sul, freguesia da Torreira, concelho da Murtosa
+  sito na Estrada [morada], Quintas do Sul, freguesia da Torreira, concelho da Murtosa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 253/2017
 
-O prédio descrito na Conservatória do Registo Predial da Murtosa com o n.º 3589/20170202, correspondendo aos artigos matriciais 1473 Urbano e 838, 839, 840 e 841 Rústicos, sito na Estrada Nacional n.º 327, Quintas do Sul, freguesia da Torreira, concelho da Murtosa, encontra-se atualmente inscrito a favor de Riabela - Iniciativas Turísticas da Ria de Aveiro, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00028.2017.
+O prédio descrito na Conservatória do Registo Predial da Murtosa com o n.º [número], correspondendo aos artigos matriciais [número] Urbano e 838, 839, 840 e 841 Rústicos, sito na Estrada [morada], Quintas do Sul, freguesia da Torreira, concelho da Murtosa, encontra-se atualmente inscrito a favor de Riabela - Iniciativas Turísticas da Ria de Aveiro, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00028.2017.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, alterada e republicada pela [Lei n.º 31/2016](https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439), de 23 de agosto, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -113,7 +115,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-É constituída a Comissão de Delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito na Estrada Nacional n.º 327, Quintas do Sul, freguesia da Torreira, concelho da Murtosa, descrito na Conservatória do Registo Predial da Murtosa com o n.º 3589/20170202, com a seguinte composição:
+É constituída a Comissão de Delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito na Estrada [morada], Quintas do Sul, freguesia da Torreira, concelho da Murtosa, descrito na Conservatória do Registo Predial da Murtosa com o n.º [número], com a seguinte composição:
 
 a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 

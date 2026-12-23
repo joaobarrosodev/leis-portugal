@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2333/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 28 de Abril de 2005:
 
-Ângela Del Vale Paez, clínico geral - ratificada a renovação do contrato de trabalho a termo resolutivo certo, celebrado pelo período de três meses em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo e Ermesinde, Unidade de Valongo, com efeitos a 26 de Novembro de 2004.
+[nome], clínico geral - ratificada a renovação do contrato de trabalho a termo resolutivo certo, celebrado pelo período de três meses em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo e Ermesinde, Unidade de Valongo, com efeitos a 26 de Novembro de 2004.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

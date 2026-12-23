@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 357/2000 (2.ª série) - AP
 
-Edital n.º 357/2000 (2.ª série) - AP. - Rui António Pinto da Silva, licenciado em História e presidente da Câmara Municipal de Penafiel:
+Edital n.º 357/2000 (2.ª série) - AP. - [nome], licenciado em História e presidente da Câmara Municipal de Penafiel:
 
 Torna público que, de harmonia com a deliberação tomada por esta Câmara Municipal, em sua reunião ordinária realizada no dia 5 de Junho do ano corrente, e nos termos do disposto no artigo 118.º do CPA, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, está aberto inquérito público, pelo período de 30 dias, a contar da data da publicação no Diário da República, 2.ª série, para recolha de sugestões sobre as alterações dos artigos 1.º, 2.º, 5.º, 7.º, 11.º, 12.º, 13.º, 16.º, 18.º, 19.º, 20.º, 21.º e 23.º e epígrafes do capítulo I, da secção II, da secção III, da secção IV e da secção V da Tabela de Taxas e Licenças, da seguinte forma:
 

@@ -4,7 +4,7 @@ id: pt:dre:186831444:por
 title: Declaração de Retificação n.º 661/2022
 short_title: null
 summary: Retifica o Aviso n.º 131288/2022, de 6 de julho, publicado no Diário da República, 2.ª série, n.º 129, de 6 de julho
-  de 2022, nomeação do diretor do Agrupamento de Escolas D. Dinis, Lisboa
+  de 2022, nomeação do diretor do Agrupamento de Escolas [nome], Lisboa
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 661/2022
 
-No Aviso n.º 131288/2022, de 6 de julho, publicado no Diário da República, 2.ª série, n.º 129, de 6 de julho de 2022, nomeação do diretor do Agrupamento de Escolas D. Dinis, Lisboa, onde se lê «Diretor do Agrupamento de Escolas D. Dinis, Lisboa para o quadriénio de 2022/2026, com efeitos a partir da data da tomada de posse, 06 de junho de 2021» deve ler-se «Diretor do Agrupamento de Escolas D. Dinis, Lisboa, para o quadriénio de 2022/2026, com efeitos a partir da data da tomada de posse, 6 de junho de 2022».
+No Aviso n.º 131288/2022, de 6 de julho, publicado no Diário da República, 2.ª série, n.º 129, de 6 de julho de 2022, nomeação do diretor do Agrupamento de Escolas [nome], Lisboa, onde se lê «Diretor do Agrupamento de Escolas [nome], Lisboa para o quadriénio de 2022/2026, com efeitos a partir da data da tomada de posse, 06 de junho de 2021» deve ler-se «Diretor do Agrupamento de Escolas [nome], Lisboa, para o quadriénio de 2022/2026, com efeitos a partir da data da tomada de posse, 6 de junho de 2022».
 
 18-07-2022. - A Presidente do Conselho Geral, Maria de Lourdes Amaral de Matos Rosa.
 

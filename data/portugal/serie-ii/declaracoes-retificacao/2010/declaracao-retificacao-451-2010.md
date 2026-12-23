@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no 
 
 Assim, onde se lê «técnica superior» deve ler-se «especialista de informática, grau 3, nível 2».
 
-1 de Março de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+1 de Março de 2010. - O Secretário-Geral, [nome].
 
 202973198

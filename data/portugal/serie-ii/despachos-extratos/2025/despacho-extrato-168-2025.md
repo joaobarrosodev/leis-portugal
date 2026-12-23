@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,73 +89,73 @@ Por despachos da presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 31/08/2024
 
-Paulo Filipe Martins Fournier - autorizada, pelo período de 01/09/2024 a 31/08/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 55 % para 15 %, com a remuneração mensal de 177,84€, correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
+[nome] - autorizada, pelo período de 01/09/2024 a 31/08/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 55 % para 15 %, com a remuneração mensal de 177,84€, correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
 
 05/09/2024
 
-Elisabete Simões Antunes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 541,97€, correspondente ao escalão 1, índice 185, pelo período de 16/ 09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 541,97€, correspondente ao escalão 1, índice 185, pelo período de 16/ 09/2024 a 17/03/2025.
 
-Sérgio Lauro Nogueira Teixeira dos Santos - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 45 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 533,51€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 45 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 533,51€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 31/08/2025.
 
 06/09/2024
 
-Ana Sofia Gomes Ferreira de Sousa - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-Pedro Miguel Emídio Félix - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 541,97€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 541,97€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 17/03/2025.
 
-André Filipe dos Ramos Gonçalves - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-José Vaz Afonso - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 1.083,94€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 1.083,94€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 31/08/2025.
 
 11/09/2024
 
-Sónia Cristina Candeias Bronze Pereira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-Daniel Valente de Almeida Santos - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 15 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 177,84€, correspondente ao escalão 1, índice 100, pelo período 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 15 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 177,84€, correspondente ao escalão 1, índice 100, pelo período 16/09/2024 a 17/03/2025.
 
-Alfredo Miguel de Cabral Figueiredo Rodrigues da Cruz - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-Diana Cláudia Martins Teixeira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-Marta Catarina Nunes da Silva Pato - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
-Tiago Miguel dos Santos Dias - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 118,56€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 17/03/2025.
 
 13/09/2024
 
-José Miguel Vieira Domingues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo integral com dedicação exclusiva, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.251,84€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo integral com dedicação exclusiva, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.251,84€, correspondente ao escalão 1, índice 185, pelo período de 16/09/2024 a 31/08/2025.
 
-David Vila Cantiga Vasconcelos Lopes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitor, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 16/09/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitor, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 16/09/2024 a 17/03/2025.
 
-Patrícia Daniela Nascimento Gaspar - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitora, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 16/09/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitora, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 16/09/2024 a 31/08/2025.
 
-Pedro Jorge dos Santos Nunes Ricardo Mesquita - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/09/2024 a 31/08/2025.
 
 27/09/2024
 
-Manuel António de Santos Landum - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 185, pelo período de 01/10/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 185, pelo período de 01/10/2024 a 17/03/2025.
 
-Ana Paula Portela Soromenho Fernandes - autorizada, pelo período de 01/10/2024 a 31/03/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 30 % para 40 %, com a remuneração mensal de 474,23€, correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
+[nome] - autorizada, pelo período de 01/10/2024 a 31/03/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 30 % para 40 %, com a remuneração mensal de 474,23€, correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
 
-César Augusto Furriela Nero - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 55 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 652,06€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 31/08/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 55 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 652,06€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 31/08/2025.
 
-Duarte Lourenço António - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitor, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 01/10/2024 a 31/07/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como monitor, em regime de tempo parcial, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 474,23€, correspondente a 40 % do vencimento dos assistentes estagiários a tempo integral, pelo período de 01/10/2024 a 31/07/2025.
 
 28/09/2024
 
-Filipe Miguel dos Santos Oliveira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
 
-Bráulio José D’ Almeida Marques - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
+[nome] D’ [nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 592,79€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
 
-André Meirinhos Afonso - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 01/10/2024 a 17/03/2025.
 
 03/10/2024
 
-Gerson da Cruz dos Anjos - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 04/10/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 04/10/2024 a 17/03/2025.
 
 15/10/2024
 
-Teresa Margarida Marto Augusto - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/10/2024 a 17/03/2025.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 355,67€, correspondente ao escalão 1, índice 100, pelo período de 16/10/2024 a 17/03/2025.
 
 19 de dezembro de 2024. - A Administradora, Maria de Lurdes Cardina Pedro.
 

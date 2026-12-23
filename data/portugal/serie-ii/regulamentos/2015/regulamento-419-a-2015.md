@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Regulamento para Reconhecimento das Entidades Certificadoras
 
 ###### Artigo 2.º — Requerimento
 
-1 - A pessoa coletiva que pretenda ser reconhecida como entidade certificadora deve solicitá-lo ao Serviço de Regulação e Inspeção de Jogos (SRIJ) mediante requerimento dirigido por correio eletrónico, para o endereço sugestoes.srij@turismodeportugal.pt, ou por correio registado para o seguinte endereço: Rua Ivone Silva, lote 6, 1050-124 Lisboa.
+1 - A pessoa coletiva que pretenda ser reconhecida como entidade certificadora deve solicitá-lo ao Serviço de Regulação e Inspeção de Jogos (SRIJ) mediante requerimento dirigido por correio eletrónico, para o endereço [número], ou por correio registado para o seguinte endereço: [morada].
 
 2 - O requerimento, bem como os documentos que o acompanham, devem ser redigidos em língua portuguesa.
 
@@ -156,13 +158,13 @@ vi) Payment Card Industry (PCI) Qualified Security Assessor (QSA).
 
 c) Identificação do pessoal técnico afeto à realização de testes de segurança que possua, pelo menos, uma das seguintes certificações ou equivalente, devendo ser junto o respetivo certificado:
 
-i) International Council of E-Commerce (EC-Council) Certified Ethical Hacker (CEH);
+i) International Council of E-Commerce (EC-Council) [nome] (CEH);
 
-ii) International Council of E-Commerce (EC-Council) Licensed Penetration Tester (LPT);
+ii) International Council of E-Commerce (EC-Council) [nome] (LPT);
 
-iii) Information Assurance Certification Review Board (IACRB) Certified Penetration Tester (CPT);
+iii) Information Assurance Certification Review Board (IACRB) [nome] (CPT);
 
-iv) Global Information Assurance Certification (GIAC) Certified Penetration Tester (GPEN);
+iv) Global Information Assurance Certification (GIAC) [nome] (GPEN);
 
 v) CESG CHECK Team Leader;
 
@@ -170,11 +172,11 @@ vi) CESG CHECK Team Member;
 
 vii) CREST Infrastructure Certification;
 
-viii) CREST Registered Tester;
+viii) [nome];
 
-ix) Tiger Scheme Senior Security Tester;
+ix) Tiger Scheme Senior Security [nome];
 
-x) Tiger Scheme Qualified Security Tester;
+x) [nome];
 
 xi) OSCP - Offensive Security Certified Professional.
 

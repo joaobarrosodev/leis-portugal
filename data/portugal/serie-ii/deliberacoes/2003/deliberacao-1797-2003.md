@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 1797/2003
 
-Deliberação n.º 1797/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do n.º 1 do artigo 12.º dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1999-391577), de 30 de Outubro, e da Resolução do Conselho de Ministros n.º 76-B/2002, de 7 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 16 de Julho de 2003, são delegadas nos directores de Estradas, engenheiro Joaquim Adriano Flor de Almeida Rosa, engenheiro Luís Manuel de Castro Melo, engenheiro José Alberto da Cunha Martins Peixoto, engenheiro Manuel Cordeiro Fernandes, engenheiro Albano Costa Oliveira, engenheiro José António de Almeida Gomes, engenheiro Joaquim Mendes dos Santos Bilro, engenheiro António Joaquim Simões Vasco, engenheira Maria de Jesus Coelho de Castro, engenheiro Luís António Serrano Pinelo; engenheira Ana Paula de Sousa Tavares, engenheiro Joaquim Manuel Ramos Cavalheiro, engenheiro Alcindo Duarte Cordeiro, engenheiro José Augusto Santana Gonçalves, engenheiro António Luís Rodrigues da Cruz, engenheiro Jorge Manuel da Costa Machado e engenheiro António dos Anjos Lourenço Tavares Martins, no âmbito das respectivas direcções de estradas, as competências para a prática dos seguintes actos:
+Deliberação n.º 1797/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do n.º 1 do artigo 12.º dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1999-391577), de 30 de Outubro, e da Resolução do Conselho de Ministros n.º 76-B/2002, de 7 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 16 de Julho de 2003, são delegadas nos directores de Estradas, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheira [nome], engenheiro [nome]; engenheira [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das respectivas direcções de estradas, as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, despacho e correspondência relativa a assuntos correntes e da gestão administrativa das respectivas direcções de estradas;
 
@@ -174,6 +176,6 @@ bb) Autorizar o corte, poda ou plantação de árvores do património do IEP, co
 
 2 - Ficam autorizadas as delegações e subdelegações de competências estabelecidas nas alíneas do número anterior, salvo quando a lei ou o subdelegante disponham em contrário.
 
-3 - São ratificados todos os actos que, no âmbito dos poderes agora delegados, tenham sido praticados pelos directores supra-identificados desde o dia 7 de Maio de 2003, à excepção do director de Estradas de Setúbal, engenheiro José Augusto Santana Gonçalves, cujos actos são ratificados desde que praticados desde o dia 22 de Maio e até à data da presente deliberação.
+3 - São ratificados todos os actos que, no âmbito dos poderes agora delegados, tenham sido praticados pelos directores supra-identificados desde o dia 7 de Maio de 2003, à excepção do director de Estradas de Setúbal, engenheiro [nome], cujos actos são ratificados desde que praticados desde o dia 22 de Maio e até à data da presente deliberação.
 
 16 de Julho de 2003. - O Conselho de Administração: José Luís Ribeiro dos Santos, presidente - João Manuel de Sousa Marques, vice-presidente - Rui Filipe Moura Gomes, vogal - Maria Cristina da Cunha Honório Paulino Resende Elvas, vogal - Artur José Pontvianne Homem de Trindade, vogal.

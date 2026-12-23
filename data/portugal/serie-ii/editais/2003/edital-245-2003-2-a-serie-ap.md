@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1688,6 +1690,6 @@ Assuntos administrativos
 
 7.5 - Fornecimento de livro de obras (ver nota a) ... 7,50
 
-(nota a) Acresce IVA à taxa legal em vigor.
+(nota a) [nome] à taxa legal em vigor.
 
 19 de Fevereiro de 2003. - (Assinaturas ilegíveis.)

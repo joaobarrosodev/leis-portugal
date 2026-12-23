@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,19 +194,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 13 - A constituição do júri será a seguinte:
 
-Presidente - Prof. Doutor João Alberto Sobrinho Teixeira, vice-presidente do Instituto Politécnico de Bragança.
+Presidente - Prof. [nome], vice-presidente do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Doutor Osvaldo Adérito Régua, administrador dos Serviços de Acção Social do Instituto Politécnico de Bragança.
+Doutor [nome], administrador dos Serviços de Acção Social do Instituto Politécnico de Bragança.
 
-Maria Noémia Santos Ferreira Reis, técnica superior de 1.ª classe do Instituto Politécnico de Bragança.
+[nome], técnica superior de 1.ª classe do Instituto Politécnico de Bragança.
 
 Vogais suplentes:
 
-Mestre Manuel Joaquim da Costa Minhoto, vice-presidente da Escola Superior de Tecnologia e Gestão do Instituo Politécnico de Bragança.
+Mestre [nome], vice-presidente da Escola Superior de Tecnologia e Gestão do Instituo Politécnico de Bragança.
 
-Mestre António Augusto Nogueiro Prada, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

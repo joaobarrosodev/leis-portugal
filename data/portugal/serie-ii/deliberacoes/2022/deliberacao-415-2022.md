@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181454176:por
 title: Deliberação n.º 415/2022
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Susana Margarida Romão Ferreira Soares Paulino no cargo de diretora
-  de serviços de Formação e Certificação
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora de serviços de Formação e Certificação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +92,13 @@ validation:
 
 # Deliberação n.º 415/2022
 
-A licenciada Susana Margarida Romão Ferreira Soares Paulino foi designada, em comissão de serviço, no cargo de Diretora de Serviços de Formação e Certificação, pela [Deliberação n.º 280/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/280-2019-120999214), do Conselho Diretivo do IMT, I. P., de 31 de janeiro de 2019, publicada no Diário da República, n.º 52/2019, Série II de 14 de março de 2019;
+A licenciada [nome] foi designada, em comissão de serviço, no cargo de Diretora de Serviços de Formação e Certificação, pela [Deliberação n.º 280/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/280-2019-120999214), do Conselho Diretivo do IMT, I. P., de 31 de janeiro de 2019, publicada no Diário da República, n.º 52/2019, Série II de 14 de março de 2019;
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada;
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 17 de março de 2022, deliberou renovar a comissão de serviço da licenciada, Susana Margarida Romão Ferreira Soares Paulino, no cargo de Diretora de Serviços de Formação e Certificação, por um período de três anos, com efeitos a partir do dia 18 de março de 2022.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 17 de março de 2022, deliberou renovar a comissão de serviço da licenciada, [nome], no cargo de Diretora de Serviços de Formação e Certificação, por um período de três anos, com efeitos a partir do dia 18 de março de 2022.
 
 17 de março de 2022. - O Conselho Diretivo: Eduardo Elísio Silva Peralta Feio, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 

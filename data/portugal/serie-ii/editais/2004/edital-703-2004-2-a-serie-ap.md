@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,6 +138,6 @@ c) A circulação de cães e gatos na via pública ou outros locais públicos se
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares habituais.
 
-E eu, Elisabete Barnabé, assistente administrativo o subscrevi.
+E eu, [nome], assistente administrativo o subscrevi.
 
 7 de Outubro de 2004. - O Presidente da Junta, António de Jesus Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,56 +96,56 @@ Portaria n.º 1058/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) TOCC:
 
-ASPOFG TOCC 133157 E, Luís Filipe Torres Moreira, GAEMFA.
+ASPOFG TOCC [número] E, [nome], GAEMFA.
 
-ASPOFG TOCC 133156 G, Irina Maria Melo Afonso, COFA.
+ASPOFG TOCC [número] G, [nome], COFA.
 
-ASPOFG TOCC 133179 F, Filipe António Ribeiro Paiva, DGMFA.
+ASPOFG TOCC [número] F, [nome], DGMFA.
 
-ASPOFG TOCC 133158 C, Mónica Sofia da Silva Mourão, BALUM.
+ASPOFG TOCC [número] C, [nome], BALUM.
 
 b) TMMA:
 
-ASPOFG TMMA 133154 L, Pedro Martinho de Castro Monteiro Dias, BA 4.
+ASPOFG TMMA [número] L, [nome], BA 4.
 
 c) TMMEL:
 
-ASPOFG TMMEL 133145 A, Ricardo Godinho Soares Vieira, BA 4.
+ASPOFG TMMEL [número] A, [nome], BA 4.
 
 d) TABST:
 
-ASPOFG TABST 133153 B, Sérgio Alexandre Vilela Campão, DMA.
+ASPOFG TABST [número] B, [nome], DMA.
 
-ASPOFG TABST 133188 E, Isabel Maria Ramos Pires, DE.
+ASPOFG TABST [número] E, [nome], DE.
 
-ASPOFG TABST 133180 K, Vanessa Inocência Vilela Duarte, BALUM.
+ASPOFG TABST [número] K, [nome], BALUM.
 
-ASPOFG TABST 133150 H, Rogério Paulo Botas Tomás, BA 11.
+ASPOFG TABST [número] H, [nome], BA 11.
 
-ASPOFG TABST 133146 K, Nélson Norte da Silva, CFMTFA.
+ASPOFG TABST [número] K, [nome], CFMTFA.
 
-ASPOFG TABST 133181 H, Andreia Cecília Gonçalves Costa, DGMFA.
+ASPOFG TABST [número] H, [nome], DGMFA.
 
-ASPOFG TABST 133151 F, João Alexandre Pastorinho Sanches, DGMFA.
+ASPOFG TABST [número] F, [nome], DGMFA.
 
-ASPOFG TABST 133147 H, Sandra Maria Ferrão Marcos, CFMTFA.
+ASPOFG TABST [número] H, [nome], CFMTFA.
 
-ASPOFG TABST 133149 D, Natália Jennifer Watts Soares, CFMTFA.
+ASPOFG TABST [número] D, [nome], CFMTFA.
 
-ASPOFG TABST 133152 D, Ana Margarida da Silva Ruivo, MUSAR.
+ASPOFG TABST [número] D, [nome], MUSAR.
 
 e) TPAA:
 
-ASPOFG TPAA 133138 J, Luís António Araújo Decq Mota, DA.
+ASPOFG TPAA [número] J, [nome], DA.
 
-ASPOFG TPAA 133139 G, Vera Lúcia Caldeira Monteiro, CRM.
+ASPOFG TPAA [número] G, [nome], CRM.
 
-ASPOFG TPAA 133142 G, Cristina Maria Sá Novais, BALUM.
+ASPOFG TPAA [número] G, [nome], BALUM.
 
-ASPOFG TPAA 133141 J, Ana Rita Cardoso Silveira Lopes, ISFA.
+ASPOFG TPAA [número] J, [nome], ISFA.
 
-ASPOFG TPAA 133143 E, Susana Sanches Tourais, BA 1.
+ASPOFG TPAA [número] E, [nome], BA 1.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2004.
 
-10 de Outubro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+10 de Outubro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

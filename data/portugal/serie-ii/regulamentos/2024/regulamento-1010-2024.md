@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ f) Os serviços adicionais a disponibilizar.
 
 2 - O Regulamento aplica-se igualmente a todas as entidades e operadores responsáveis pela instalação, operação, gestão, manutenção e fiscalização das UPAC´s destinadas à produção de energia elétrica de origem renovável para autoconsumo no Núcleo de Energia Renovável dos 3 Vales.
 
-3 - Os autoconsumidores que constituem o Núcleo de Energia Renovável dos 3 Vales são residentes nos Edifícios de Habilitação Social n.º 48, 50, 52, 54, 56, 58 e 60 da Rua dos Três Vales, e os Edifícios de Habilitação Social n.º 16, 18 e 20 da Rua de São Lourenço Poente, Caparica, sem prejuízo da entrada de novos autoconsumidores que cumpram as disposições do presente Regulamento, bem como todas as demais disposições legais aplicáveis.
+3 - Os autoconsumidores que constituem o Núcleo de Energia Renovável dos 3 Vales são residentes nos [morada] e 60 da Rua dos Três Vales, e os Edifícios de Habilitação Social n.º 16, 18 e 20 da Rua de São Lourenço Poente, Caparica, sem prejuízo da entrada de novos autoconsumidores que cumpram as disposições do presente Regulamento, bem como todas as demais disposições legais aplicáveis.
 
 4 - No atual momento da constituição do Núcleo de Energia Renovável dos 3 Vales, este é constituído pelas frações e equipamentos listados nos Anexos II e III.
 
@@ -484,7 +486,7 @@ k) Assegurar a comunicação rápida e eficaz entre todos os membros e a EGAC.
 
 6 - O desmantelamento de UPAC assegura a reposição da parte comum do edifício em que se encontrava instalado ao seu estado original.
 
-### CAPÍTULO IV — MAIORIAS DELIBERATIVAS
+### CAPÍTULO IV — [nome]
 
 ###### Artigo 15.º — Convocatória, Modo e forma das deliberações
 
@@ -532,19 +534,19 @@ b) Dimensão do agregado familiar em cada habitação.
 
 4 - Na eventualidade de existir algum excedente decorrente do modo de partilha referida no número anterior, o excedente da energia elétrica produzida irá obedecer a uma alocação segundo o critério de hierarquia, com a seguinte ordem decrescente:
 
-a) PT0002000114837538SJ, que corresponde ao Complexo Municipal de Piscinas da Caparica;
+a) [número], que corresponde ao Complexo Municipal de Piscinas da Caparica;
 
-b) PT0002000114632187BY, que corresponde à Biblioteca Municipal Maria Lamas;
+b) [número], que corresponde à Biblioteca Municipal Maria Lamas;
 
-c) PT0002000089511508PL, que corresponde à USF Monte Caparica;
+c) [número], que corresponde à USF Monte Caparica;
 
-d) PT0002000006394099ZX, que corresponde à Escola Básica N.º1 Monte de Caparica;
+d) [número], que corresponde à Escola Básica N.º1 Monte de Caparica;
 
-e) PT0002000066437197ZK, que corresponde à Escola Básica N.º2 e 3 Monte de Caparica;
+e) [número], que corresponde à Escola Básica N.º2 e 3 Monte de Caparica;
 
-f) PT0002000006405588FE, que corresponde à Escola Básica Maria Adelaide Silva;
+f) [número], que corresponde à Escola Básica Maria Adelaide Silva;
 
-g) PT0002000083751052RM, que corresponde Escola básica e Jardim de Infância Miradouro de Alfazina.
+g) [número], que corresponde Escola básica e Jardim de Infância Miradouro de Alfazina.
 
 5 - Os coeficientes de partilha referidos nos números anteriores poderão ser consultados pelos autoconsumidores nas faturas relativas ao consumo de energia renovável, a enviar pela EGAC aos membros do núcleo;
 
@@ -887,13 +889,13 @@ Tabela 2 - Hierarquia de partilha de excedentes do Núcleo de Energia Renovável
 
 | Edifício | CPE |
 | --- | --- |
-| PT0002000114837538SJ | Complexo Municipal de Piscinas da Caparica |
-| PT0002000114632187BY | Biblioteca Municipal Maria Lamas |
-| PT0002000089511508PL | Unidade de Saúde Familiar Monte Caparica |
-| PT0002000006394099ZX | Escola Básica N.º1 Monte de Caparica |
-| PT0002000066437197ZK | Escola Básica N.º2 e 3 Monte de Caparica |
-| PT0002000006405588FE | Escola Básica Maria Adelaide Silva |
-| PT0002000083751052RM | Escola básica e Jardim de Infância Miradouro de Alfazina |
+| [número] | Complexo Municipal de Piscinas da Caparica |
+| [número] | Biblioteca Municipal Maria Lamas |
+| [número] | Unidade de Saúde Familiar Monte Caparica |
+| [número] | Escola Básica N.º1 Monte de Caparica |
+| [número] | Escola Básica N.º2 e 3 Monte de Caparica |
+| [número] | Escola Básica Maria Adelaide Silva |
+| [número] | Escola básica e Jardim de Infância Miradouro de Alfazina |
 
 ## ANEXO IV — Formulário de Participação
 

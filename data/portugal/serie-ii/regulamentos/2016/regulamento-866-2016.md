@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -480,7 +482,7 @@ Anexos ao Regulamento para Comparticipação ao Arrendamento Habitacional a Fam�
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/09/174000000/2797927984.pdf)
 
-## ANEXO III — Valor Máximo de Comparticipação
+## ANEXO III — Valor [nome]
 
 (a que se refere o artigo 11.º)
 

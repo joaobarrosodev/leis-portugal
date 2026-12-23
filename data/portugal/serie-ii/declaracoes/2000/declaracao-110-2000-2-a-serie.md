@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 110/2000 (2.ª série)
 
-Declaração n.º 110/2000 (2.ª série). - Entre a Fundação para a Ciência e a Tecnologia e Joana Camilo Alves Montalvão e Silva foi celebrado contrato de trabalho a termo certo, em regime de substituição, pelo prazo de um ano, renovável, a partir de 1 de Fevereiro de 2000, para exercer funções equiparadas à categoria de técnico superior de 2.ª classe, escalão 3, índice 435.
+Declaração n.º 110/2000 (2.ª série). - Entre a Fundação para a Ciência e a Tecnologia e [nome] foi celebrado contrato de trabalho a termo certo, em regime de substituição, pelo prazo de um ano, renovável, a partir de 1 de Fevereiro de 2000, para exercer funções equiparadas à categoria de técnico superior de 2.ª classe, escalão 3, índice 435.
 
 A remuneração mensal é actualizável na mesma percentagem que vier a ser atribuída aos funcionários públicos que desempenhem as mesmas funções. (Excluído de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2513624:por
 title: Deliberação n.º 1554/2009
 short_title: null
-summary: 'Licença sem remuneração: Enf.ª Idalina Vilela'
+summary: 'Licença sem remuneração: Enf.ª [nome]'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1554/2009
 
-Por deliberação do Conselho de administração de 7/05/2009, concedida licença sem remuneração por 60 dias, nos termos dos artigos 234.º e 235.º do Anexo I à [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11-9, à enfermeira supervisora Idalina da Conceição dos Santos Peres Bessa Vilela, com efeitos a 13 de Maio de 2009.
+Por deliberação do Conselho de administração de 7/05/2009, concedida licença sem remuneração por 60 dias, nos termos dos artigos 234.º e 235.º do Anexo I à [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11-9, à enfermeira supervisora [nome], com efeitos a 13 de Maio de 2009.
 
 26 de Maio de 2009. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

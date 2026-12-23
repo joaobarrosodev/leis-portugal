@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1741/2010
 
-Por ter saído com inexactidão o aviso n.º 13 202/2010, publicado no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, a p. 36 020, rectifica-se que onde se lê «Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 27/10/2010» deve ler-se «Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 27 de Maio de 2010» e onde se lê «Nuno Filipe Reis da Silva Queiroz» deve ler-se «Nuno Filipe Reis da Silva Queiroz, enfermeiro».
+Por ter saído com inexactidão o aviso n.º 13 202/2010, publicado no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, a p. 36 020, rectifica-se que onde se lê «Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 27/10/2010» deve ler-se «Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 27 de Maio de 2010» e onde se lê «[nome]» deve ler-se «[nome], enfermeiro».
 
 23 de Agosto de 2010. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

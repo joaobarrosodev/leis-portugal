@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Deliberação n.º 198/2002
 
-Deliberação n.º 198/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, apreciado o pedido formulado em 7 de Fevereiro de 2000 pelo proprietário da Farmácia Tomaz, sita em Pousos, Leiria, de transferência da mesma para a Rua das Olhalvas, letras D e E, piso 1, Pousos, Leiria, nos termos da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, tendo em conta os pareceres GJU/241, de 6 de Julho de 2001, e GJC/418, de 31 de Dezembro de 2001, da Comissão de Avaliação de Transferências; e
+Deliberação n.º 198/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, apreciado o pedido formulado em 7 de Fevereiro de 2000 pelo proprietário da [nome], sita em Pousos, Leiria, de transferência da mesma para a Rua das Olhalvas, letras D e E, piso 1, Pousos, Leiria, nos termos da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, tendo em conta os pareceres GJU/241, de 6 de Julho de 2001, e GJC/418, de 31 de Dezembro de 2001, da Comissão de Avaliação de Transferências; e
 
 Considerando que:
 
-A Farmácia Tomaz é farmácia única na freguesia de Pousos;
+A [nome] é farmácia única na freguesia de Pousos;
 
 A mesma Farmácia se encontra actualmente a 500 m da extensão do Centro de Saúde;
 

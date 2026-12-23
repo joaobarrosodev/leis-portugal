@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2289438:por
-  label: "Prorrogada por 12 meses a nomeação de José Carlos Júlio da Cruz Almeida, pela RES.69/98(2ªsérie).30.04.1998.PCM,\
-    \ DR.IIS [115] de 19.05.1998\0\0"
+  label: "Prorrogada por 12 meses a nomeação de [nome], pela RES.69/98(2ªsérie).30.04.1998.PCM, DR.IIS [115] de 19.05.1998\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/69-1998-2289438
   date: '1998-04-30'
 article_structure:

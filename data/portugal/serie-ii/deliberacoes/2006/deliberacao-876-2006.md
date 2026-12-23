@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 876/2006
 
-Por despacho de 20 de Março de 2006 da Secretária de Estado Adjunta e da Saúde, foi autorizado o pedido de licença sem vencimento por um ano a Maria Cecília da Cruz Vilas Boas, enfermeira graduada do Centro de Saúde de Barcelos/Barcelinhos, com efeitos a 21 de Abril de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por despacho de 20 de Março de 2006 da Secretária de Estado Adjunta e da Saúde, foi autorizado o pedido de licença sem vencimento por um ano a [nome], enfermeira graduada do Centro de Saúde de Barcelos/Barcelinhos, com efeitos a 21 de Abril de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 9 de Maio de 2006. - O Coordenador, José Agostinho Dias de Castro e Freitas.

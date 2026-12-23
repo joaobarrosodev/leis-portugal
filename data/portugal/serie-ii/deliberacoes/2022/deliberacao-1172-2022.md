@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202740432:por
 title: Deliberação n.º 1172/2022
 short_title: null
-summary: Delegação de competências no presidente da Escola de Engenharia, Prof. Doutor Pedro Miguel Ferreira Martins Arezes
+summary: Delegação de competências no presidente da Escola de Engenharia, Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decreto-Lei n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2016-73115727), de 13 de janeiro, e os Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 15/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2021-165201923), publicado no Diário da República, 2.ª série, de 16 de junho de 2021;
 
-De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 13 de outubro de 2022, deliberou delegar no Professor Doutor Pedro Miguel Ferreira Martins Arezes, na qualidade de Presidente da Escola de Engenharia, no âmbito da competência administrativa e competência de gestão da respetiva Unidade Orgânica (UO), a competência para a prática dos atos a seguir indicados:
+De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 13 de outubro de 2022, deliberou delegar no Professor Doutor [nome], na qualidade de Presidente da Escola de Engenharia, no âmbito da competência administrativa e competência de gestão da respetiva Unidade Orgânica (UO), a competência para a prática dos atos a seguir indicados:
 
 a) Autorizar as despesas com deslocações em serviço ao estrangeiro no âmbito das equiparações a bolseiro de docentes por períodos até 120 dias, desde que os respetivos encargos, caso existam, sejam cabimentados por dimensões próprias;
 

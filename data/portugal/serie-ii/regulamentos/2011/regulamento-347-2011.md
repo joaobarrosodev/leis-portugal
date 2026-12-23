@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -457,7 +459,7 @@ g) Membros da Academia Nacional de Belas Artes;
 
 h) Professores e alunos de qualquer grau de ensino, quando integrados em visita de estudo, desde que efectuem marcação prévia e mediante autorização da Câmara, podendo ser delegada essa competência.
 
-9 - Os portadores do Cartão Jovem Municipal estão isentos do pagamento de taxas de utilização nas pistas de atletismo no Estádio Sousa Lima.
+9 - Os portadores do Cartão Jovem Municipal estão isentos do pagamento de taxas de utilização nas pistas de atletismo no Estádio [nome].
 
 10 - Em museus, monumentos municipais ou equiparados, beneficiam do desconto de 50 % nas entradas, mediante a respectiva comprovação:
 
@@ -475,7 +477,7 @@ f) Grupos com mais de 10 pessoas.
 
 11 - A Câmara poderá ainda, por razões promocionais ou outras de carácter excepcional, tendo em vista incentivar o desenvolvimento cultural, dispensar os visitantes dos museus, monumentos municipais, equipamentos equiparados e casas museus do pagamento de bilhete por um período de tempo predeterminado, podendo ser delegada esta competência.
 
-12 - O Auditório do Museu de Tapeçarias de Portalegre - Guy Fino e a Sala Polivalente da Biblioteca Municipal, podem ser cedidos gratuitamente, a título excepcional, por motivos de interesse público municipal, mediante autorização da Câmara Municipal devidamente fundamentada, podendo ser delegada esta competência. A cedência a título gratuito só pode ocorrer fora do período normal de funcionamento do Museu de Tapeçarias e da Biblioteca Municipal.
+12 - O Auditório do Museu de Tapeçarias de Portalegre - [nome] e a Sala Polivalente da Biblioteca Municipal, podem ser cedidos gratuitamente, a título excepcional, por motivos de interesse público municipal, mediante autorização da Câmara Municipal devidamente fundamentada, podendo ser delegada esta competência. A cedência a título gratuito só pode ocorrer fora do período normal de funcionamento do Museu de Tapeçarias e da Biblioteca Municipal.
 
 13 - O Centro de Artes do Espectáculo de Portalegre, pode ser cedido gratuitamente, a título excepcional, por motivos de interesse público municipal, mediante autorização da Câmara Municipal devidamente fundamentada, podendo ser delegada esta competência. A cedência a título gratuito só pode ocorrer no período normal diurno de funcionamento do Centro de Artes. Esta isenção pode ser concedida às associações e instituições de natureza cultural, desportiva, social juvenil, recreativa, e de desenvolvimento local, bem como a outras entidades desde que a cedência revista de interesse municipal.
 
@@ -489,7 +491,7 @@ b) 50 % na entrada das Piscinas Municipais;
 
 c) 50 % no aluguer dos campos de ténis;
 
-d) 50 % na taxa de utilização dos Estádios Municipais, salvo na utilização da pista de atletismo no Estádio Eduardo Sousa Lima;
+d) 50 % na taxa de utilização dos Estádios Municipais, salvo na utilização da pista de atletismo no Estádio [nome];
 
 e) 50 % na taxa de utilização do Pavilhão Municipal.
 

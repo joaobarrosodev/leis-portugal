@@ -4,7 +4,7 @@ id: pt:dre:2432538:por
 title: Declaração de Rectificação n.º 1170/2011
 short_title: null
 summary: Anula o despacho n.º 9009/2011, de 8 de Junho, publicado no Diário da República, 2.ª série, n.º 131, de 11 de Julho
-  de 2011 (IC3 - Avelar Sul-Avelar Norte - lote 4 - do quilómetro 0 + 000 ao quilómetro 5 + 786,226 - lote 4.1- expropriações)
+  de 2011 (IC3 - [nome] - lote 4 - do quilómetro 0 + 000 ao quilómetro 5 + 786,226 - lote 4.1- expropriações)
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Declaração de rectificação n.º 1170/2011
 
-Para os devidos efeitos, declara-se que o despacho n.º 9009/2011, de 8 de Junho, publicado no Diário da República, 2.ª série, n.º 131, de 11 de Julho de 2011, pelo qual foi declarada a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno necessárias à construção da obra do IC 3 - Avelar Sul-Avelar Norte - lote 4 - do quilómetro 0 + 000 ao quilómetro 5 + 786,226 - lote 4.1 - expropriações -, não produz qualquer efeito, por a declaração de utilidade pública destas parcelas ter sido, por lapso, objecto de publicação em dois números do Diário da República.
+Para os devidos efeitos, declara-se que o despacho n.º 9009/2011, de 8 de Junho, publicado no Diário da República, 2.ª série, n.º 131, de 11 de Julho de 2011, pelo qual foi declarada a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno necessárias à construção da obra do IC 3 - [nome] - lote 4 - do quilómetro 0 + 000 ao quilómetro 5 + 786,226 - lote 4.1 - expropriações -, não produz qualquer efeito, por a declaração de utilidade pública destas parcelas ter sido, por lapso, objecto de publicação em dois números do Diário da República.
 
 Mais se declara que se mantém em vigor o despacho n.º 8670/2011, de 8 de Junho, publicado no Diário da República, 2.ª série, n.º 122, de 28 de Junho de 2011.
 

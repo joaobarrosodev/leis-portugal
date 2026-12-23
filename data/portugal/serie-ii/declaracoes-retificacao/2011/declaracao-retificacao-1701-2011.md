@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1701/2011
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 13 835/2011, publicado no Diário da República, 2.ª série, n.º 129, de 7 de Julho de 2011, rectifica-se que a p. 28 572, onde se lê «Cecília Alice Sena Gaspar Esteves, assistente operacional,» deve ler-se «Cecília Alice Sena Gaspar Esteves, assistente técnica,».
+Por ter saído com inexactidão o aviso n.º 13 835/2011, publicado no Diário da República, 2.ª série, n.º 129, de 7 de Julho de 2011, rectifica-se que a p. 28 572, onde se lê «[nome], assistente operacional,» deve ler-se «[nome], assistente técnica,».
 
 2 de Novembro de 2011. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -289,15 +291,15 @@ Presidente - Professora Doutora Joana Rita Pinho Resende, Vice-Reitor da Univers
 
 Vogais:
 
-Doutor Jorge Manuel Rodrigues Ricardo da Silva, Professor Catedrático do Departamento de Ciências e Engenharia de Biossistemas, Instituto Superior de Agronomia, Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Ciências e Engenharia de Biossistemas, Instituto Superior de Agronomia, Universidade de Lisboa;
 
-Doutora Cristina Maria Moniz Simões Oliveira, Professora Catedrática, Secção de Horticultura, Fruticultura e Viticultura, Departamento de Ciências e Engenharia de Biossistemas, Instituto Superior de Agronomia, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Secção de Horticultura, Fruticultura e Viticultura, Departamento de Ciências e Engenharia de Biossistemas, Instituto Superior de Agronomia, Universidade de Lisboa;
 
-Doutor Eduardo Augusto dos Santos Rosa, Professor Catedrático do Departamento de Agronomia da Universidade Trás-os-Montes e Alto Douro;
+Doutor [nome], Professor Catedrático do Departamento de Agronomia da Universidade Trás-os-Montes e Alto Douro;
 
-Doutora Anabela Maria Lopes Romano, Professora Catedrática, Instituto Mediterrâneo para a Agricultura, Ambiente e Desenvolvimento, Faculdade de Ciências e Tecnologia, Universidade do Algarve;
+Doutora [nome], Professora Catedrática, Instituto Mediterrâneo para a Agricultura, Ambiente e Desenvolvimento, Faculdade de Ciências e Tecnologia, Universidade do Algarve;
 
-Doutor Joaquim Carlos Gomes Esteves da Silva, Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
 
 9 - Outras Disposições:
 

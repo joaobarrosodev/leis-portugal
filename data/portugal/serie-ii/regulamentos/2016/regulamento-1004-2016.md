@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75639552:por
 title: Regulamento n.º 1004/2016
 short_title: null
-summary: Regulamento do Prémio Literário Raul de Carvalho
+summary: Regulamento do Prémio Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,19 +101,19 @@ validation:
 
 # Regulamento n.º 1004/2016
 
-Regulamento do Prémio Literário Raul de Carvalho
+Regulamento do Prémio Literário [nome]
 
 Preâmbulo
 
-A Câmara Municipal de Alvito, com o intuito de desenvolver o gosto pela leitura e pela escrita, decidiu instituir, em 1997, um Prémio Literário, que viria a receber o nome de Raul de Carvalho, honrando a memória deste insigne poeta alvitense, cujo espólio, por doação dos familiares, integra o fundo documental da Biblioteca Municipal Luís de Camões.
+A Câmara Municipal de Alvito, com o intuito de desenvolver o gosto pela leitura e pela escrita, decidiu instituir, em 1997, um Prémio Literário, que viria a receber o nome de [nome], honrando a memória deste insigne poeta alvitense, cujo espólio, por doação dos familiares, integra o fundo documental da Biblioteca Municipal Luís de Camões.
 
 A aprovação do presente regulamento tem em vista fixar um conjunto de regras, por forma a garantir uma correta avaliação dos trabalhos que serão apresentados no âmbito desta iniciativa.
 
-Nestes termos, a Assembleia Municipal de Alvito, sob proposta da Câmara Municipal, aprovou em 22 de setembro de 2016, o Regulamento do Prémio Literário Raul de Carvalho, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa e alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e dos artigos 99.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+Nestes termos, a Assembleia Municipal de Alvito, sob proposta da Câmara Municipal, aprovou em 22 de setembro de 2016, o Regulamento do Prémio Literário [nome], ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa e alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e dos artigos 99.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 ###### Artigo 1.º — Instituição, finalidade e âmbito
 
-Este regulamento define as normas que regem as edições do concurso Prémio Literário Raul de Carvalho, instituído pela Câmara Municipal de Alvito, que tem como objetivos estimular a criação literária, o gosto pela leitura e a revelação de novos autores.
+Este regulamento define as normas que regem as edições do concurso Prémio Literário [nome], instituído pela Câmara Municipal de Alvito, que tem como objetivos estimular a criação literária, o gosto pela leitura e a revelação de novos autores.
 
 ###### Artigo 2.º — Periodicidade
 
@@ -171,7 +173,7 @@ c) Capa com o título da obra e o pseudónimo do seu autor.
 
 1 - A Câmara define anualmente os prazos de apresentação das candidaturas e divulgação dos resultados.
 
-2 - As obras a concurso podem ser enviadas por correio, registado e com aviso de receção, ou entregues em mão no Balcão Único da Câmara Municipal de Alvito, em envelope fechado, com o seguinte endereço: Concurso Literário Raul de Carvalho, data e pseudónimo.
+2 - As obras a concurso podem ser enviadas por correio, registado e com aviso de receção, ou entregues em mão no Balcão Único da Câmara Municipal de Alvito, em envelope fechado, com o seguinte endereço: Concurso Literário [nome], data e pseudónimo.
 
 3 - Dentro deste envelope deve estar um outro envelope fechado, com o pseudónimo não conhecido escrito no exterior, e, no interior, a identificação do autor, o telefone, a morada e o e-mail.
 
@@ -193,7 +195,7 @@ c) Capa com o título da obra e o pseudónimo do seu autor.
 
 Os pedidos de informação devem ser dirigidos ao Presidente da Câmara Municipal de Alvito
 
-Telef.: 284 480 800
+Telef.: [número]
 
 e-mail: geral@cm-alvito.pt
 

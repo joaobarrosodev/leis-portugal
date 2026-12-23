@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 640/2014
 
-Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e do n.º 3 do artigo 51.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delego, com efeitos imediatos, no Senhor Vice-Presidente do Conselho Distrital de Coimbra, Dr. A. Crespos Couto, bem como nos Vogais do Conselho Distrital de Coimbra, Senhor Dr. Miguel Garrido, Senhora Dra. Marta Ávila e Senhor Dr. Nunes da Costa, as competências que me são conferidas pela alínea m) do n.º 1, do artigo 51.º e pelo n.º 4 do artigo 87.º, ambos do EOA, conjugados com o Regulamento de Dispensa de Segredo Profissional ([Regulamento n.º 94/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/94-2006-1200275), de 12 de junho), para decidir sobre os pedidos de dispensa de sigilo profissional.
+Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e do n.º 3 do artigo 51.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delego, com efeitos imediatos, no Senhor Vice-Presidente do Conselho Distrital de Coimbra, Dr. [nome], bem como nos Vogais do Conselho Distrital de Coimbra, Senhor Dr. [nome], Senhora Dra. [nome] e Senhor Dr. [nome], as competências que me são conferidas pela alínea m) do n.º 1, do artigo 51.º e pelo n.º 4 do artigo 87.º, ambos do EOA, conjugados com o Regulamento de Dispensa de Segredo Profissional ([Regulamento n.º 94/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/94-2006-1200275), de 12 de junho), para decidir sobre os pedidos de dispensa de sigilo profissional.
 
 Ficam ratificados os atos que, no âmbito das competências ora delegadas, tenham sido praticados desde 14 de fevereiro de 2014.
 

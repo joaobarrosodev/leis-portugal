@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ b) Em consequência, negar provimento ao recurso.
 
 Sem custas ex vi artigo 4.º, n.º 1, alínea a), do Regulamento das Custas Processuais.
 
-Lisboa, 21 de novembro de 2018. - Maria de Fátima Mata-Mouros - José Teles Pereira - Claudio Monteiro - João Pedro Caupers - Manuel da Costa Andrade.
+Lisboa, 21 de novembro de 2018. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 187/2008
 
-Por ter saído com inexactidão no Diário da República n.º 117, de 19 de Maio de 2004, a página 7572, portaria 568/2004 (2.ª Série), que ingressou no quadro especial da classe de Médicos Navais no posto de segundo-tenente a candidata licenciada em Medicina, especializada em Medicina Interna Anabela Batista Alves, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República n.º 117, de 19 de Maio de 2004, a página 7572, portaria 568/2004 (2.ª Série), que ingressou no quadro especial da classe de Médicos Navais no posto de segundo-tenente a candidata licenciada em Medicina, especializada em Medicina Interna [nome], solicita-se anular e considerar sem efeito a referida portaria.
 
 29 de Abril de 2008. - O Chefe do Gabinete, José Montenegro, Contra-Almirante.

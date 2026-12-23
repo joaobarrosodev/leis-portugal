@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1088,7 +1090,7 @@ Os CEME devem avaliar os seus desempenhos na resposta a reclamações através d
 
 Caso se verifique a impossibilidade de resposta, por se tratar de uma reclamação anónima ou para a qual não são conhecidos meios de contacto da entidade que a apresentou, deve considerar-se como respondida na data em que se identifique esta situação.
 
-#### SECÇÃO V — DESEMPENHO EM AÇÕES RELACIONADAS COM A ENTRADA E SAÍDA DE ENTIDADES DA REDE DE MOBILIDADE ELÉTRICA
+#### SECÇÃO V — DESEMPENHO EM AÇÕES RELACIONADAS COM A ENTRADA E [nome] DA REDE DE MOBILIDADE ELÉTRICA
 
 ###### Artigo 74.º — Desempenho da EGME na integração, remoção ou alteração de CEME, OPC ou DPC da rede de mobilidade elétrica
 
@@ -1238,7 +1240,7 @@ j) Número de dias em que foi excedido o prazo previsto para a disponibilizaçã
 
 2 - Os indicadores previstos nas alíneas a) a f) do número anterior devem ser publicados pela EGME na sua página na internet.
 
-#### SECÇÃO IV — INFORMAÇÃO RELATIVA À ATUAÇÃO DA EGME NA ENTRADA E SAÍDA DE ENTIDADES DA REDE DE MOBILIDADE ELÉTRICA
+#### SECÇÃO IV — INFORMAÇÃO RELATIVA À ATUAÇÃO DA EGME NA ENTRADA E [nome] DA REDE DE MOBILIDADE ELÉTRICA
 
 ###### Artigo 82.º — Dados sobre integração, remoção ou alteração de CEME, OPC ou DPC da rede de mobilidade elétrica
 
@@ -1596,6 +1598,6 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 O presente regulamento produz efeitos na data de entrada em vigor, com exceção das matérias relativas às instalações de consumo não exclusivas para a mobilidade elétrica com pontos de entrega internos no Capítulo II do Título III e o Artigo 106.º, as quais produzem efeitos 6 meses após a publicação do presente regulamento no Diário da República.
 
-22 de dezembro de 2025. - O Conselho de Administração: Pedro Verdelho, Presidente. - Ricardo Loureiro, Vogal. - Isabel Apolinário, Vogal.
+22 de dezembro de 2025. - O Conselho de Administração: [nome], Presidente. - [nome], Vogal. - [nome], Vogal.
 
 319931885

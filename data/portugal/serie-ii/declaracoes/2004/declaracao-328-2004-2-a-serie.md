@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Esta alteração foi registada em 14 de Dezembro de 2004, com o n.º 03.11.07.00
 
 ## ANEXO — "Acta n.º 11/2004, da 2.ª reunião da 3.ª sessão ordinária de 2004 da Assembleia Municipal de Odivelas
 
-Ao 1.º dia do mês de Julho de 2004, pelas 21 horas e 10 minutos, reuniu a Assembleia Municipal de Odivelas, em 2.ª reunião da 3.ª sessão ordinária, no Salão Nobre dos Paços do Concelho, sito na Quinta da Memória, Rua de Guilherme Gomes Fernandes, em Odivelas, sob a presidência de Susana de Fátima Carvalho Amador, secretariada por José Manuel Tudela e Alcina dos Prazeres Lourenço Gomes Trindade, respectivamente 1.º e 2.º secretários, com a seguinte ordem de trabalhos:
+Ao 1.º dia do mês de Julho de 2004, pelas 21 horas e 10 minutos, reuniu a Assembleia Municipal de Odivelas, em 2.ª reunião da 3.ª sessão ordinária, no Salão Nobre dos Paços do Concelho, sito na Quinta da Memória, Rua de Guilherme Gomes Fernandes, em Odivelas, sob a presidência de [nome], secretariada por [nome], respectivamente 1.º e 2.º secretários, com a seguinte ordem de trabalhos:
 
 ...
 

@@ -4,7 +4,7 @@ id: pt:dre:220059156:por
 title: Deliberação n.º 796/2023
 short_title: null
 summary: Delegação de competências no presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra,
-  Prof. Doutor Ricardo Nuno Ferreira Paes Mamede
+  Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ validation:
 
 Proposta de Deliberação
 
-Delegação de competências no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, Prof. Doutor Ricardo Nuno Ferreira Paes Mamede
+Delegação de competências no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, Prof. [nome]
 
-1 - Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 6 do artigo 34.º e no n.º 3 do artigo 66.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho de 2019, publicado no Diário da República, n.º 174, 2.ª série, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão do ISCTE - IUL, reunido em 22 de junho de 2023, deliberou delegar, sem prejuízo do poder de avocação, no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, o Professor Doutor Ricardo Nuno Ferreira Paes Mamede, as competências e poderes, condicionado ao orçamento e respetivas rubricas orçamentais, para a prática dos seguintes atos:
+1 - Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 6 do artigo 34.º e no n.º 3 do artigo 66.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho de 2019, publicado no Diário da República, n.º 174, 2.ª série, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão do ISCTE - IUL, reunido em 22 de junho de 2023, deliberou delegar, sem prejuízo do poder de avocação, no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, o Professor Doutor [nome], as competências e poderes, condicionado ao orçamento e respetivas rubricas orçamentais, para a prática dos seguintes atos:
 
 a) Autorizar a realização e o pagamento de despesas com aquisição de bens e serviços, nos termos conjugados do Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, até ao montante de (euro) 5000,00 (cinco mil euros), acrescido de IVA à taxa legal em vigor, por despesa, com exceção de equipamento de telecomunicações, bem como contratação de trabalhadores docentes e não docentes;
 

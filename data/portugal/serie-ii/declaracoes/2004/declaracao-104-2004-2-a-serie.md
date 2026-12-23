@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,6 +103,6 @@ Certidão
 
 Maria Teresa Artilheiro Ferreira, chefe de divisão de Administração Geral da Câmara Municipal de Sousel, certifica que, conforme consta da respectiva minuta da acta da 3.ª sessão ordinária da Assembleia Municipal de Sousel, realizada no dia 27 de Junho de 2003, devidamente aprovada, relativamente ao ponto 4 da ordem de trabalhos, foi deliberado, por maioria, aprovar a apresentação à DGOT-DU de uma "alteração do Plano Director Municipal de Sousel sujeita ao regime simplificado (artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro), com incidência apenas sobre o traçado do perímetro urbano na zona a poente da vila, adjacente à zona industrial, de acordo com as plantas que integram o anexo XVI da acta".
 
-14 de Julho de 2003. - Maria Teresa Artilheiro Ferreira.
+14 de Julho de 2003. - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/04/102000000/0674306744.pdf)

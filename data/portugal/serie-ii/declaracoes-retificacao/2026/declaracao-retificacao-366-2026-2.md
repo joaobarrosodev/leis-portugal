@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 366/2026/2
 
-Por ter sido publicado com inexatidão o [Aviso n.º 8849/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/8849-2026-1086825334), no Diário da República, 2.ª série, n.º 76, de 20 de abril de 2026, referente à lista nominativa de pessoal docente que transitou para o quadro de escola/quadro do Agrupamento de Escolas Dr.ª Laura Ayres, Loulé, com efeitos a 1 de setembro de 2025, retifica-se que onde se lê «Carla Margarida Nunes Freitas Rodrigues» deve ler-se «Carla Margarida Nunes Freitas Vinagre».
+Por ter sido publicado com inexatidão o [Aviso n.º 8849/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/8849-2026-1086825334), no Diário da República, 2.ª série, n.º 76, de 20 de abril de 2026, referente à lista nominativa de pessoal docente que transitou para o quadro de escola/quadro do Agrupamento de Escolas Dr.ª [nome], Loulé, com efeitos a 1 de setembro de 2025, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de abril de 2026. - A Diretora, Dalila Maria Palma Afonso.
 

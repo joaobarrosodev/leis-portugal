@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1523/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 20 de Setembro de 2011, a p. 37798, o n.º iv do edital n.º 881/2011, rectifica-se que onde se lê «Doutor Eugénio Manuel de Faria Campos Ferreira, professor catedrático da Escola de Engenharia da Universidade Nova de Lisboa;» deve ler-se «Doutor Eugénio Manuel de Faria Campos Ferreira, professor catedrático da Escola de Engenharia da Universidade do Minho;».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 20 de Setembro de 2011, a p. [número], o n.º iv do edital n.º 881/2011, rectifica-se que onde se lê «Doutor [nome], professor catedrático da Escola de Engenharia da Universidade Nova de Lisboa;» deve ler-se «Doutor [nome], professor catedrático da Escola de Engenharia da Universidade do Minho;».
 
 3 de Outubro de 2011. - O Vice-Reitor, Prof. Doutor José Esteves Pereira.
 

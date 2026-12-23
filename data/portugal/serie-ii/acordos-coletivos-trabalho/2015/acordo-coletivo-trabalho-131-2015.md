@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -337,13 +339,13 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Sr. Francisco José dos Santos Braz, na qualidade de Presidente, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+Sr. [nome], na qualidade de Presidente, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
-Sr.ª Ludovina Maria Gomes de Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr.ª [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Sr. Orlando Sérgio Machado Gonçalves e Sr.ª Helena Sofia Pinheiro Peixoto, na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, nos termos do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no Boletim do Trabalho e Emprego, n.º 40 de 29 de outubro de 2013.
+Sr. [nome].ª [nome], na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, nos termos do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no Boletim do Trabalho e Emprego, n.º 40 de 29 de outubro de 2013.
 
 Depositado em 27 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 137/2015, a fls. 52 do livro n.º 1.
 

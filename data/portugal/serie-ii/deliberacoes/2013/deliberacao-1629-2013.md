@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1660567:por
 title: Deliberação n.º 1629/2013
 short_title: null
-summary: Mobilidade interna intercarreiras de José António Malheiro de Carvalho Martins
+summary: Mobilidade interna intercarreiras de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., proferida em sessão de 28 de fevereiro de 2013:
 
-José António Malheiro de Carvalho Martins, autorizada a mobilidade interna intercarreiras, no mesmo local de trabalho, nos termos e para os efeitos do disposto no artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com as alterações introduzidas pelas Leis n.os [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro, pelo prazo máximo de 18 meses a partir de 1 de julho de 2013, para a carreira de técnico ajudante de medicina legal, mantendo a remuneração que detinha na carreira/categoria de origem, por força do disposto na alínea d), n.º 2 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, que aprova a lei do Orçamento do Estado para 2013. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], autorizada a mobilidade interna intercarreiras, no mesmo local de trabalho, nos termos e para os efeitos do disposto no artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com as alterações introduzidas pelas Leis n.os [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro, pelo prazo máximo de 18 meses a partir de 1 de julho de 2013, para a carreira de técnico ajudante de medicina legal, mantendo a remuneração que detinha na carreira/categoria de origem, por força do disposto na alínea d), n.º 2 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, que aprova a lei do Orçamento do Estado para 2013. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de julho de 2013. - O Diretor do Departamento de Administração Geral, Carlos Dias.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Dos estatutos consta, nomeadamente, o seguinte:
 
 Denominação - ADESCO - Associação de Desenvolvimento Comunitário.
 
-Sede - Avenida 1.º. de Maio, Edifício Mirante, Fracção XUV, Amarante - Porto.
+Sede - Avenida 1.º. de Maio, Edifício Mirante, [nome], Amarante - Porto.
 
 Fins - Promover a integração económica e social dos grupos mais desfavorecidos, nomeadamente crianças, jovens, idosos e deficientes; desenvolver e alargar a base de apoio da solidariedade, designadamente, quanto à sensibilização para o voluntariado e à mobilização das comunidades para o desenvolvimento económico-social e luta contra a exclusão social.
 

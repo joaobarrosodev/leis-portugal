@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,9 +212,9 @@ a) O parque do Largo de 25 de Abril, devendo os veículos respeitar as marcaçõ
 
 b) O parque dos Paços do Concelho, do lado sul do edifício da Câmara, sempre na perpendicular do muro de vedação, ficando obrigatoriamente livre o espaço de acesso às garagens municipais e ao parque de estacionamento privativo do lado poente;
 
-c) As zonas delimitadas para o efeito nas Ruas de Camões, Dr. Flávio Resende, Conselheiro Martins de Carvalho, Capitão Salgueiro Maia, General Humberto Delgado, São Sebastião e Cor. Numa Pompílio;
+c) As zonas delimitadas para o efeito nas Ruas de Camões, Dr. [nome], Conselheiro [nome], Capitão [nome], General Humberto Delgado, São Sebastião e Cor. Numa Pompílio;
 
-d) A zona delimitada para o efeito no Jardim Serpa Pinto;
+d) A zona delimitada para o efeito no Jardim [nome];
 
 e) As zonas delimitadas para o efeito na Urbanização da Quinta dos Passais;
 
@@ -316,11 +318,11 @@ Os veículos pesados e ligeiros de mercadorias e ligeiros de passageiros, devida
 
 ###### Artigo 20.º
 
-1 - É proibido estacionar na Feira-Nespereira, do lado da farmácia, desde o Café Barra Azul, na Estrada Nacional 225, até à escola, sendo porém, permitido o estacionamento do lado oposto, excepto entre a casa do senhor Francisco Vasconcelos e a entrada para a casa da senhora Dr.ª Belmira Mendes.
+1 - É proibido estacionar na Feira-Nespereira, do lado da farmácia, desde o Café Barra Azul, na Estrada [morada], até à escola, sendo porém, permitido o estacionamento do lado oposto, excepto entre a casa do senhor [nome] e a entrada para a casa da senhora Dr.ª [nome].
 
-2 - É proibido o estacionamento, nos dias de feira, entre a casa do senhor Ricardo Teles e a entrada para a casa do senhor Francisco Vasconcelos.
+2 - É proibido o estacionamento, nos dias de feira, entre a casa do senhor [nome] e a entrada para a casa do senhor [nome].
 
-3 - É proibido o estacionamento em Vila Chã (Nespereira), do lado da escola, entre o caminho de acesso à casa do senhor Heitor da Silva Pinto e a casa do senhor José de Almeida.
+3 - É proibido o estacionamento em Vila Chã (Nespereira), do lado da escola, entre o caminho de acesso à casa do senhor [nome] e a casa do senhor [nome].
 
 ###### Artigo 21.º
 

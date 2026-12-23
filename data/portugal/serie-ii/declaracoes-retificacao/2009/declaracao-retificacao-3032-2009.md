@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Para os devidos efeitos se declara que a deliberação (extracto) n.º 3289/2009
 
 No n.º 2 do artigo 7.º, onde se lê «[Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975)» deve ler-se «[Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251)».
 
-14 de Dezembro de 2009. - A Juíza-Secretária, Maria João Sousa e Faro.
+14 de Dezembro de 2009. - A Juíza-Secretária, [nome].
 
 202690434

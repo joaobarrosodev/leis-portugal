@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -454,7 +456,7 @@ k) Promover a preservação do ambiente, limpeza, higiene e salubridade dos espa
 
 2 - O serviço de recolha considera-se disponível, para efeitos do presente Regulamento, desde que o equipamento de recolha indiferenciada se encontre instalado a uma distância inferior a 100 m do limite do prédio e a Entidade Gestora efetue uma frequência mínima de recolha que salvaguarde a saúde pública, o ambiente e a qualidade de vida dos cidadãos.
 
-3 - Exceto nos novos loteamentos, o limite previsto no número anterior é aumentado até 200 m nas áreas com características de maior ruralidade, nomeadamente nas freguesias de Arcos, Glória, Evoramonte, Santa Vitória do Ameixial, Santo Estêvão, São Bento do Ameixial, São Bento de Ana Loura, São Bento do Cortiço, São Domingos de Ana Loura, São Lourenço de Mamporcão e Veiros.
+3 - Exceto nos novos loteamentos, o limite previsto no número anterior é aumentado até 200 m nas áreas com características de maior ruralidade, nomeadamente nas freguesias de Arcos, Glória, Evoramonte, Santa Vitória do Ameixial, Santo Estêvão, São Bento do Ameixial, São Bento de Ana Loura, São Bento do Cortiço, São Domingos de [nome], São Lourenço de Mamporcão e Veiros.
 
 ###### Artigo 10.º — Direito à informação
 
@@ -682,7 +684,7 @@ b) Recolha especial na sede do concelho.
 
 ###### Artigo 25.º — Transporte
 
-O transporte de RU é da exclusiva responsabilidade do Município de Estremoz, reservando-se a possibilidade de outras entidades virem a executar estes sob autorização expressa ou concessão do município, tendo por destino final a Estação de Transferência de Borba ou o Aterro de Évora, nos caso de RU provenientes da recolha indiferenciada e para o Ecocentro de Estremoz, no caso de RU valorizáveis e fluxos especiais.
+O transporte de RU é da exclusiva responsabilidade do Município de Estremoz, reservando-se a possibilidade de outras entidades virem a executar estes sob autorização expressa ou concessão do município, tendo por destino final a Estação de Transferência [nome] ou o Aterro de Évora, nos caso de RU provenientes da recolha indiferenciada e para o Ecocentro de Estremoz, no caso de RU valorizáveis e fluxos especiais.
 
 ###### Artigo 26.º — Recolha e transporte de óleos alimentares usados
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Procedimento comum de recrutamento para 25 lugares de assistente operacional - g
 
 Por ter sido publicado com inexactidão o aviso n.º 10858/2011 no Diário da República, 2.ª série, n.º 94, de 16 de Maio de 2011, a p. 21102, referente ao procedimento concursal em título, vimos pelo presente proceder à sua rectificação.
 
-Assim, onde se lê: «1.º Elsa Maria de Sousa Ribeiro: 9,25 valores» deve ler-se «1.º Elsa Maria de Sousa Ribeiro: 19,25 valores».
+Assim, onde se lê: «1.º [nome]: 9,25 valores» deve ler-se «1.º [nome]: 19,25 valores».
 
 16 de Maio de 2011. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

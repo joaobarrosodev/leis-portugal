@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 # Portaria n.º 1211/2001 (2.ª série)
 
-Portaria n.º 1211/2001 (2.ª série). - Louvo o primeiro-sargento AMAN 660082971, João Honorato Costa, pelas notáveis qualidades pessoais e profissionais reveladas nas funções que lhe estão cometidas no âmbito da Secretaria de Apoio do meu Gabinete.
+Portaria n.º 1211/2001 (2.ª série). - Louvo o primeiro-sargento AMAN [número], [nome], pelas notáveis qualidades pessoais e profissionais reveladas nas funções que lhe estão cometidas no âmbito da Secretaria de Apoio do meu Gabinete.
 
-O sargento Costa revelou uma excepcional capacidade de trabalho e um elevado sentido das responsabilidades, aliados a uma sólida formação técnica na área do secretariado e contribuiu de forma muito meritória para o bom funcionamento do serviço respeitante ao arquivo, preparação e agendamento dos diversos processos deste Gabinete.
+O sargento [nome] revelou uma excepcional capacidade de trabalho e um elevado sentido das responsabilidades, aliados a uma sólida formação técnica na área do secretariado e contribuiu de forma muito meritória para o bom funcionamento do serviço respeitante ao arquivo, preparação e agendamento dos diversos processos deste Gabinete.
 
 Destaco também a sua fácil adaptação às novas tecnologias, mediante um atinente e constante esforço pessoal, que lhe possibilitou a melhor operação e tratamento informático da documentação à sua responsabilidade.
 
@@ -98,6 +100,6 @@ Foram também apreciáveis a sua esmerada educação, elevada discrição e fort
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o primeiro-sargento João Honorato Costa.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o primeiro-sargento [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

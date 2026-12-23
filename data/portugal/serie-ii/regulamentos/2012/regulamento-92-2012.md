@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ Considerando que terá sido também este o sentido que o legislador quis dar ao 
 
 Considerando que é importante salientar que o conceito de interesse público é um conceito elástico, de natureza abstrata e indeterminada, que permite o abarcamento de múltiplas situações; estamos, pois, ante um conceito evolutivo e transitório, dependente dos costumes e das próprias transformações económicas e sociais, não sendo possível uma determinação do seu conteúdo válida para todos os tempos e para todos os municípios, carecendo aquele conceito de ser concretizado pela Câmara Municipal com subordinação aos princípios jurídicos fundamentais e ao interesse geral do Município;
 
-Considerando que na tarefa de regulamentar a disposição de recursos e apoios a estratos socialmente desfavorecidos se procurou sempre encontrar um fio condutor entre o espírito da lei, a prática municipal e a realidade social, tendo ainda sempre presente que não se deve "[...] ensaiar-se, com base no que se estipula nos artigos 1.º a 12.º e 16.º e seguintes..., qualquer tese que expresse a proibição de atuação das autarquias no âmbito geral das suas atribuições, só porque essa atuação não conste ou esteja prevista nas novas competências que, obrigatoriamente, passaram a ser atribuídas aos seus órgãos, no âmbito e para os fins específicos previstos neste diploma legal. É que as autarquias e os órgãos autárquicos, no quadro das suas atribuições e autonomia constitucional, podem e têm de ter liberdade de escolha, contanto que os seus atos sejam praticados na intenção de realizar qualquer dos fins coletivos que a lei lhes reconhece", conforme António Cluny, Procurador-Geral Adjunto no Tribunal de Contas na "Revista de Administração Local", n.º 180, novembro/dezembro de 2000;
+Considerando que na tarefa de regulamentar a disposição de recursos e apoios a estratos socialmente desfavorecidos se procurou sempre encontrar um fio condutor entre o espírito da lei, a prática municipal e a realidade social, tendo ainda sempre presente que não se deve "[...] ensaiar-se, com base no que se estipula nos artigos 1.º a 12.º e 16.º e seguintes..., qualquer tese que expresse a proibição de atuação das autarquias no âmbito geral das suas atribuições, só porque essa atuação não conste ou esteja prevista nas novas competências que, obrigatoriamente, passaram a ser atribuídas aos seus órgãos, no âmbito e para os fins específicos previstos neste diploma legal. É que as autarquias e os órgãos autárquicos, no quadro das suas atribuições e autonomia constitucional, podem e têm de ter liberdade de escolha, contanto que os seus atos sejam praticados na intenção de realizar qualquer dos fins coletivos que a lei lhes reconhece", conforme [nome], Procurador-Geral Adjunto no Tribunal de Contas na "Revista de Administração Local", n.º 180, novembro/dezembro de 2000;
 
 Considerando que a evolução que se tem vindo a verificar na prática municipal e a reflexão construtiva que sobre a mesma tem vindo a ser feita internamente, implicam que se simplifiquem procedimentos internos, se atualizem valores de apoios, se afinem as fórmulas de cálculo de alguns deles e se determine com maior precisão as situações em que se justifica ou pode justificar-se a dispensa de apoios municipais;
 
@@ -1212,7 +1214,7 @@ O cartão atribui aos seus titulares os seguintes benefícios:
 
 a) Acesso ao Projeto Municipal de Atividade Física Sénior nas Piscinas Desportivas Municipais onde, mediante o pagamento de uma taxa de inscrição mensal de 10,00(euro), e atentas as disponibilidades dos espaços, poderá frequentar de aulas de Hidroginástica, Hidroterapia e Ginástica;
 
-b) Redução de 30 % no valor da mensalidade nas Piscinas Municipais de Joane, Oliveira S. Mateus e Ribeirão para a frequência de aulas de Natação e de Hidroginástica;
+b) Redução de 30 % no valor da mensalidade nas Piscinas Municipais de Joane, [nome] para a frequência de aulas de Natação e de Hidroginástica;
 
 c) Redução de 30 % na entrada das piscinas municipais para frequência do horário livre;
 

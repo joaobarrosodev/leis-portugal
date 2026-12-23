@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Ao abrigo da deliberação n.º 249/2022, publicada no Diário da República n.º 39/2022, Série II de 24 de fevereiro de 2022, e do disposto nos artigos 44.º a 51.º do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, reunido a sete de março de dois mil e vinte e dois e um, deliberou:
 
-1) Subdelegar no Presidente da Escola e do Conselho Administrativo Professor Doutor António Ventura Gouveia, as seguintes competências:
+1) Subdelegar no Presidente da Escola e do Conselho Administrativo Professor Doutor [nome], as seguintes competências:
 
 a) Autorizar as despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de junho, até ao montante de 90.000,00 (euro) (noventa mil euros);
 
 b) Autorizar as despesas referentes a abonos de ajudas de custo antecipadas ou não e reembolsos que forem legalmente devidos e outros abonos decorrentes de deslocação em serviço oficial previamente autorizadas;
 
-2) Subdelegar na Vice-Presidente Professora Doutora Suzanne Fonseca Amaro e na Diretora de Serviços Dr.ª Olga Maria de Loureiro Rebelo membros do Conselho Administrativo, as seguintes competências:
+2) Subdelegar na Vice-Presidente Professora [nome] e na Diretora de Serviços Dr.ª [nome] membros do Conselho Administrativo, as seguintes competências:
 
 a) Autorizar o pagamento de despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de junho, até ao montante de 90.000,00 (euro) (noventa mil euros), que tenham sido previamente autorizados.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ GERAL/GENERAL
 
 Os operadores aéreos e os aeroportos e aeródromos nacionais (Continente e Regiões Autónomas da Madeira e dos Açores) devem utilizar o presente formulário, em papel ou em formato eletrónico, para reportar as operações aéreas comerciais e não comercias realizadas.
 
-Air operators and national airports and aerodromes (Mainland Portugal and the Autonomous Regions of Madeira and Azores) must use this form, in paper or electronic format, to report commercial and non-commercial air operations.
+Air operators and national airports and aerodromes (Mainland Portugal and the [nome] of Madeira and Azores) must use this form, in paper or electronic format, to report commercial and non-commercial air operations.
 
 Os aeroportos e aeródromos nacionais mencionados no parágrafo anterior são fixados em legislação própria.
 
@@ -352,11 +354,11 @@ The identification of the Nature and Type of operation in each movement must com
 
 4.3 - P.M.D. (ton. Métrica) - Peso Máximo à Descolagem em número inteiro arredondado por excesso, tal como inscrito no Certificado de Aeronavegabilidade e/ou Certificado de Ruído da aeronave.
 
-4.3 - MTOW (Metric Ton) - Maximum Takeoff Weight in whole number rounded up, as registered on the Airworthiness Certificate and/or Noise Certificate of the aircraft.
+4.3 - MTOW (Metric Ton) - [nome] in whole number rounded up, as registered on the Airworthiness Certificate and/or Noise Certificate of the aircraft.
 
 4.4 - Lugares Disponíveis - Lugares de acordo com o Certificado de Aeronavegabilidade ou folha de carga (só para voos comerciais).
 
-4.4 - Available Seats - Seats as shown in the Airworthiness Certificate or in the load sheet (only for commercial flights).
+4.4 - [nome] - [nome] as shown in the Airworthiness Certificate or in the load sheet (only for commercial flights).
 
 4.5 - Certificado de Ruído - Capítulo de ruído em que se encontra a aeronave, de acordo com o Certificado de Ruído ou documento equivalente oficial.
 
@@ -386,7 +388,7 @@ Arrival and departure form, when the time between an aircraft’s arrival at the
 
 Locais - Passageiros que iniciam ou terminam a sua viagem no aeroporto considerado.
 
-Local - Passengers who start or end their trip in the considered airport.
+Local - [nome] who start or end their trip in the considered airport.
 
 Sem taxa - Passageiros isentos de taxa de acordo com a lei.
 
@@ -394,15 +396,15 @@ Without charge - Exempted passengers according to law.
 
 Com taxa - Passageiros que iniciam ou terminam a sua viagem no aeroporto considerado exceto a tripulação operacional ativa do voo.
 
-With charge - Passengers who start or end their trip in the considered airport, except operational active flight personnel.
+With charge - [nome] who start or end their trip in the considered airport, except operational active flight personnel.
 
 Trânsito Direto - Passageiros que, após uma breve escala num determinado aeroporto ou aeródromo, continuam a sua viagem na mesma aeronave com o mesmo número de voo daquele em que chegaram ou noutra aeronave com o mesmo número de voo após mudança devido a problemas técnicos.
 
-Direct Transit - Passengers who, after a brief stopover in an airport or aerodrome, continue their trip in the same aircraft with the same flight number on which they arrived or in another aircraft with the same flight number after changing due to technical problems.
+Direct Transit - [nome] who, after a brief stopover in an airport or aerodrome, continue their trip in the same aircraft with the same flight number on which they arrived or in another aircraft with the same flight number after changing due to technical problems.
 
 Em Transferência - Passageiros que chegam ao aeroporto ou aeródromo, numa aeronave com um determinado número de voo e partem, num lapso de tempo determinado não superior a 18 horas, ou, no caso dos aeroportos da Região Autónoma dos Açores, num lapso de tempo determinado não superior a 24 horas, nessa mesma aeronave ou noutra, mas com diferente número de voo, ou noutra aeronave com o mesmo número de voo, salvo se a mudança de aeronave for devida a problemas técnicos, e cujo destino não seja o aeroporto ou aeródromo de origem;
 
-Transfers - Passengers who arrive at an airport or aerodrome, in an aircraft with a flight number, and depart in a period of time not exceeding 8 hours, or, for airports in the Autonomous Region of Azores, in a period of time not exceeding 24 hours, in the same aircraft or another, but with a different flight number, or in other aircraft with the same flight number, unless the change of aircraft is due to technical problems, and which destination is not the airport or aerodrome of origin.
+Transfers - [nome] who arrive at an airport or aerodrome, in an aircraft with a flight number, and depart in a period of time not exceeding 8 hours, or, for airports in the Autonomous Region of Azores, in a period of time not exceeding 24 hours, in the same aircraft or another, but with a different flight number, or in other aircraft with the same flight number, unless the change of aircraft is due to technical problems, and which destination is not the airport or aerodrome of origin.
 
 O preenchimento deste campo deve recorrer à verificação do número de passageiros constantes das mensagens “Aircraft Movement Message” - MVT e “Load Message” - LDM, “Passenger Transfer Message” - PTM ou outro documento emitido pelo operador aéreo ou agente autorizado.
 
@@ -440,7 +442,7 @@ In the REMARKS field should be inserted information not suitable to be accounted
 
 Apêndice I - MATRIZ DE COMPATIBILIDADE ENTRE NATUREZA DO VOO E TIPO DE OPERAÇÃO
 
-Appendix I - COMPATIBILITY MATRIX BETWEEN THE TYPE OF FLIGHT AND TYPE OF OPERATION
+Appendix I - [nome] OPERATION
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1003371848/1003372579.png) |
 | --- |
@@ -482,9 +484,9 @@ O Formulário ANAC 2 deve ser preenchido numa base anual e enviado à ANAC no pr
 
 The ANAC Form 2 must be completed on an annual basis and sent to ANAC within six months of the end of the reporting year.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 DADOS A REPORTAR/DATA TO BE REPORTED
 
@@ -551,9 +553,9 @@ O Formulário ANAC 3 deve ser preenchido numa base anual e enviado à ANAC no pr
 
 The ANAC Form 3 must be completed on an annual basis and sent to ANAC within six months of the end of the reporting year.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 DADOS A REPORTAR/DATA TO BE REPORTED
 
@@ -563,7 +565,7 @@ Section I - Relationship between the number of flights (distance segments) and s
 
 Secção II - Voos (segmentos de distância) por regiões de origem/e destino de voo
 
-Section II - Flights (distance segments) by region of origin/and flight destination
+Section II - [nome] (distance segments) by region of origin/and flight destination
 
 Secção III - Indicadores Operacionais
 
@@ -577,7 +579,7 @@ Secção V - Indicadores Económicos
 
 Section V - Economic Indicators
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Unidades de serviço (N = d * p)
 
@@ -585,23 +587,23 @@ Service units (N = d * p)
 
 d. Coeficiente de distância (n.º Km/100)
 
-d. Distance coefficient (no Km/100)
+d. [nome] coefficient (no Km/100)
 
 p. Coeficiente de peso
 
-p. Weight coefficient
+p. [nome] coefficient
 
 Km Controlados. Distância que cada aeronave percorre no espaço aéreo de cada Região de Informação de Voo (RIV) sob responsabilidade da NAV Portugal E. P. E. (NAV).
 
-Km Controlled. Distance that each aircraft travels in the airspace of each Flight Information Region (FIR) under NAV responsibility.
+Km Controlled. [nome] that each aircraft travels in the airspace of each Flight Information Region (FIR) under NAV responsibility.
 
 Voos Atrasados. Voos cuja hora de descolagem atribuída pelo Central Flow Management Unit (CFMU) - “slot” - foi superior à última hora de descolagem solicitada pelo operador. Indicador aplicável apenas à RIV de Lisboa.
 
-Delayed Flights. Flights whose take-off time allocated by the CFMU - “slot” - was higher than the last take-off time requested by the operator. Indicator applicable to Lisbon FIR only.
+[nome]. [nome] whose take-off time allocated by the CFMU - “slot” - was higher than the last take-off time requested by the operator. Indicator applicable to [nome] only.
 
 Atraso Médio/Movimento. Soma dos minutos de atraso de todos os voos atrasados, a dividir pelo número de voos controlados, o que corresponde aos voos operados com base nas Regras de Voo por Instrumentos (IFR). Indicador aplicável apenas à RIV Lisboa.
 
-Average Delay/Movement. Sum of the minutes of delay of all delayed flights divided by the number of controlled flights, which corresponds to the Instrument Flight Rules (IFR) flights. Indicator applicable to Lisbon FIR only.
+[nome]/Movement. Sum of the minutes of delay of all delayed flights divided by the number of controlled flights, which corresponds to the Instrument Flight Rules (IFR) flights. Indicator applicable to [nome] only.
 
 Operacionais ao Serviço. Número de efetivos operacionais que se encontram no ativo. Os operacionais compreendem os controladores de tráfego aéreo (CTA), os técnicos de telecomunicações aeronáuticas (TTA) e os técnicos de informação aeronáutica (TICA).
 
@@ -609,7 +611,7 @@ Operational Workers. Number of operational staff in active employment. Operation
 
 Voos Controlados/Efetivos Médios. Número de voos controlados, a dividir pelos efetivos médios ao serviço ao longo do período em análise.
 
-Controlled Flights/Average Staff. Number of controlled flights divided by the average number of staff on duty over the period considered.
+[nome]/Average Staff. Number of controlled flights divided by the average number of staff on duty over the period considered.
 
 Valor acrescentado bruto. Diferença entre o valor da produção de bens e serviços e o valor dos bens e serviços utilizados na produção.
 
@@ -646,9 +648,9 @@ O Formulário ANAC 4 deve ser preenchido numa base mensal e enviado à ANAC no p
 
 The ANAC Form 4 must be completed on a monthly basis and sent to ANAC within 15 days of the end of the reporting month.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anca.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 ## ANEXO V — (a que se refere a alínea e) do artigo 2.º)
 
@@ -673,9 +675,9 @@ O Formulário ANAC 5 deve ser preenchido numa base anual e enviado à ANAC até 
 
 The ANAC Form 5 must be completed on an annual basis and sent to ANAC by the end of March of the following year.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 DEFINIÇÕES/DEFINITIONS
 
@@ -698,7 +700,7 @@ Gross Investment. Set of investment expenses incurred by the company in tangible
 
 FORMULÁRIO ANAC 6 - PESSOAL E INDICADORES ECONÓMICOSDAS TRANSPORTADORAS AÉREAS
 
-(ANAC FORM 6 - AIR CARRIERS STAFF AND ECONOMIC INDICATORS)
+(ANAC FORM 6 - AIR [nome])
 
 Instruções de reporte/Reporting Instructions
 
@@ -714,9 +716,9 @@ O Formulário ANAC 6 deve ser preenchido numa base anual e enviado à ANAC até 
 
 The ANAC Form 6 must be completed on an annual basis and sent to ANAC by the end of March of the following year.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 DADOS A REPORTAR/DATA TO BE REPORTED
 
@@ -732,7 +734,7 @@ Secção III - Distribuição do Total do Volume de Negócios pelo tipo de servi
 
 Section III - Breakdown of Total Business Volume by type of services offered and commercial nature of operations. The sum of the amounts indicated in each field must correspond to the total indicated in 1. Total Business Volume of Section II.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Total de Volume de Negócios. Deve incluir receitas provenientes do transporte de correio, excesso de bagagem, venda de alimentos e bebidas não incluídas no preço do bilhete.
 
@@ -750,9 +752,9 @@ Aeronaves da empresa. Aeronaves da empresa ou ao seu serviço inscritas no Certi
 
 Company aircraft. Aircraft owned or operated by the Company and listed on the Company Air Operator Certificate.
 
-Aeronaves alugadas. Aeronaves inscritas no Certificado de Operador Aéreo da Empresa e ao serviço de terceiros (Ex: Wet Lease Out e Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
+Aeronaves alugadas. Aeronaves inscritas no Certificado de Operador Aéreo da Empresa e ao serviço de terceiros (Ex: [nome], Crew, Maintenance and Insurance (ACMI) Leasing).
 
-Leased aircraft. Aircraft registered in the Company’s Air Operator’s Certificate and at the service of third parties (Ex: Wet Lease Out and Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
+Leased aircraft. Aircraft registered in the Company’s Air Operator’s Certificate and at the service of third parties (Ex: [nome] and Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
 
 ## ANEXO VII — (a que se refere a alínea g) do artigo 2.º)
 
@@ -764,7 +766,7 @@ Leased aircraft. Aircraft registered in the Company’s Air Operator’s Certifi
 
 FORMULÁRIO ANAC 7 - INDICADORES DE ATIVIDADE DAS TRANSPORTADORAS AÉREAS
 
-(ANAC FORM 7 - AIR CARRIERS ACTIVITY INDICATORS)
+(ANAC FORM 7 - AIR [nome])
 
 Instruções de reporte/Reporting Instructions
 
@@ -782,9 +784,9 @@ O Formulário ANAC 7 deve ser preenchido numa base anual e enviado à ANAC até 
 
 The ANAC Form 7 must be completed on an annual basis and sent to ANAC by the end of March of the following year.
 
-As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
+As entidades declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ANAC (https://www.anac.pt).
 
-Reporting entities must provide the requested elements in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
+Reporting entities must provide the requested elements in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ANAC’s website (https://www.anac.pt).
 
 DADOS A REPORTAR/DATA TO BE REPORTED
 
@@ -798,19 +800,19 @@ Secção III - Tráfego Comercial Regular e Não Regular
 
 Section III - Scheduled and Non-Scheduled Commercial Traffic
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Aeronaves da empresa ao serviço da própria. Aeronaves da empresa ou ao seu serviço inscritas no Certificado de Operador Aéreo da Empresa.
 
 Company aircraft at its own service. Aircraft owned or operated by the Company and listed on the Company Air Operator’s Certificate.
 
-Aeronaves da empresa ao serviço de terceiros. Aeronaves inscritas no Certificado de Operador Aéreo da Empresa e ao serviço de terceiros (Ex: Wet Lease Out e Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
+Aeronaves da empresa ao serviço de terceiros. Aeronaves inscritas no Certificado de Operador Aéreo da Empresa e ao serviço de terceiros (Ex: [nome], Crew, Maintenance and Insurance (ACMI) Leasing).
 
-Company aircraft at the service of third parties. Aircraft registered in the Company’s Air Operator’s Certificate and at the service of third parties (Ex: Wet Lease Out and Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
+Company aircraft at the service of third parties. Aircraft registered in the Company’s Air Operator’s Certificate and at the service of third parties (Ex: [nome] and Aircraft, Crew, Maintenance and Insurance (ACMI) Leasing).
 
-Aeronaves alugadas. Aeronaves alugadas a terceiros (Ex: Wet Lease In e ACMI).
+Aeronaves alugadas. Aeronaves alugadas a terceiros (Ex: [nome]).
 
-Leased Aircraft. Aircraft leased from third parties (Ex: Wet Lease In and ACMI).
+Leased Aircraft. Aircraft leased from third parties (Ex: [nome] and ACMI).
 
 Pares de cidades. Identificação dos pontos de partida e destino de cada etapa de voo das rotas operadas, independentemente de envolverem ou não aeroportos nacionais.
 
@@ -826,7 +828,7 @@ City pairs. Identification of the departure and destination points of each fligh
 
 FORMULÁRIO ANAC 8 - FORMULÁRIOS TAXA DE CARBONO - modelos A e B
 
-(ANAC FORM 8 - CARBON TAX FORMS - models A and B)
+(ANAC FORM 8 - [nome] - models A and B)
 
 Instruções de reporte/Reporting Instructions
 
@@ -846,7 +848,7 @@ O formulário eletrónico deve ser preenchido até ao 15.º dia do mês seguinte
 
 The electronic form must be completed until the 15th day of the month following the fight month.
 
-LEGISLAÇÃO APLICÁVEL/APPLICABLE LEGISLATION
+LEGISLAÇÃO APLICÁVEL/[nome]
 
 i) Artigo 390.º da [Lei n.º 75](https://diariodarepublica.pt/dr/detalhe/lei/75-1913-590903).º-B/2020, de 31 de dezembro/Article 390 of Law no. 75.º-B/2020, of December 31st;
 
@@ -964,7 +966,7 @@ Para efetuar a consulta dos formulários submetidos, a entidade deve autenticar-
 
 In order to consult the submitted forms, the entity must perform the authentication and select the option “Details” in the table of submitted forms, available on the home page. By selecting this option it is possible to consult the submitted forms and the correspondent stage.
 
-NOMEAR UM REPRESENTANTE (PARA CONTAS DE TRANSPORTADORAS AÉREAS)/APPOINT A REPRESENTATIVE (FOR AIR CARRIERS ACCOUNTS)
+NOMEAR UM REPRESENTANTE (PARA CONTAS DE TRANSPORTADORAS AÉREAS)/APPOINT A REPRESENTATIVE (FOR AIR [nome])
 
 De acordo com o artigo 17.º da Portaria n.º 38/2021, as transportadoras aéreas não estabelecidas em território nacional que aqui pratiquem negócios sujeitos à presente taxa, podem nomear um representante com residência em território nacional. A nomeação do representante é obrigatória caso a transportadora aérea não dispor de sede, estabelecimento estável ou domicílio noutro Estado membro da União Europeia.
 
@@ -992,13 +994,13 @@ Página eletrónica da Autoridade Nacional da Aviação Civil - https://www.anac
 
 Nesta página pode encontrar a legislação relativa à presente matéria, bem como os respetivos formulários, as instruções de preenchimento e outra informação relevante.
 
-Quaisquer questões relacionadas com o cumprimento do regime da taxa de carbono podem ser esclarecidas através de email para txcarbono@anac.pt.
+Quaisquer questões relacionadas com o cumprimento do regime da taxa de carbono podem ser esclarecidas através de email para [número].
 
 Portuguese Civil Aviation Authority website - https://www.anac.pt
 
 On this page it is possible to find legislation on this subject, as well as the correspondent forms, filling instructions and other relevant information.
 
-Any questions regarding the compliance with the carbon tax regime may be clarified through the email txcarbono@anac.pt.
+Any questions regarding the compliance with the carbon tax regime may be clarified through the email [número].
 
 ## ANEXO IX — (a que se refere a alínea i) do artigo 2.º)
 
@@ -1041,9 +1043,9 @@ O Formulário A deve ser preenchido numa base mensal até um mês após o final 
 
 Form A must be filled on a monthly basis within one month of the end of the reporting month to which it refers. In the event this is not practicable, Form A be filled no later than two months of the end of the reporting month to which it refers.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must submit the requested data in electronic format, by e-mail (dre.dee@anac.pt). An electronic copy of this form, together with the relevant instructions, can be obtained from the ICAO Internet site (https://www.icao.int/statistics-programme) by contacting the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must submit the requested data in electronic format, by e-mail ([número]). An electronic copy of this form, together with the relevant instructions, can be obtained from the ICAO Internet site (https://www.icao.int/statistics-programme) by contacting the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -1107,11 +1109,11 @@ Aircraft hours (Items 3, 14, 21). Aircraft hours are to be reported to the neare
 
 Passageiros transportados (items 4 e 15). O número de passageiros transportados a título oneroso (consultar a secção Definições, abaixo) deve ser obtido contando cada passageiro num determinado voo (que mantenha o mesmo número de voo durante a viagem do passageiro) apenas uma vez e não a cada etapa individual daquele voo, com a única exceção dos passageiros que voem nas etapas internacional e doméstica do mesmo voo, os quais devem ser contabilizados como passageiros domésticos e também como passageiros internacionais. Passageiros transportados a título não oneroso devem ser excluídos.
 
-Passengers carried (Items 4, 15). The number of revenue passengers carried (see definition below) should be obtained by counting each passenger on a particular flight (one that has the same flight number throughout the journey of the passenger) only once and not at each individual stage of that flight, with the single exception that a passenger flying on both the international and domestic stages of the same flight should be counted as both a domestic and an international passenger. Non-revenue passengers should be excluded.
+[nome] carried (Items 4, 15). The number of revenue passengers carried (see definition below) should be obtained by counting each passenger on a particular flight (one that has the same flight number throughout the journey of the passenger) only once and not at each individual stage of that flight, with the single exception that a passenger flying on both the international and domestic stages of the same flight should be counted as both a domestic and an international passenger. Non-revenue passengers should be excluded.
 
 Toneladas de carga transportadas (items 5 e 16). O número de toneladas de carga transportadas a título oneroso deve ser obtido contando cada tonelada de carga num determinado voo (que mantenha o mesmo número de voo durante toda a duração da viagem) apenas uma vez e não a cada etapa individual daquele voo, com a única exceção da carga transportada nas etapas domésticas e internacionais de um mesmo voo, a qual deve ser contabilizada como doméstica e também como internacional.
 
-Freight tonnes carried (Items 5, 16). The number of revenue freight tonnes carried should be obtained by counting each tonne of freight on a particular flight (one that has the same flight number throughout the trip of the shipment) only once and not at each individual stage of that flight, with the single exception that freight flown on both the international and domestic stages of the same flight should be counted as both a domestic and an international shipment.
+[nome] tonnes carried (Items 5, 16). The number of revenue freight tonnes carried should be obtained by counting each tonne of freight on a particular flight (one that has the same flight number throughout the trip of the shipment) only once and not at each individual stage of that flight, with the single exception that freight flown on both the international and domestic stages of the same flight should be counted as both a domestic and an international shipment.
 
 Passageiros-quilómetros realizados (items 6 e 17). Indicar a soma dos produtos obtidos através da multiplicação do número de passageiros transportados a título oneroso (consultar a secção Definições, abaixo) transportados em cada etapa de voo pela correspondente distância da etapa. O resultado é igual ao número de quilómetros viajados por todos os passageiros.
 
@@ -1119,7 +1121,7 @@ Passenger-kilometres performed (Items 6, 17). Enter the sum of the products obta
 
 Lugares-quilómetros disponíveis (items 7 e 18). Indicar a soma dos produtos obtidos através da multiplicação do número de lugares disponíveis para venda em cada etapa de voo pela correspondente distância da etapa. Os lugares não disponíveis para transporte de passageiros devido à necessidade de um maior volume de combustível ou a outras restrições operacionais ou de carga, devem ser excluídos dos cálculos.
 
-Seat-kilometres available (Items 7, 18). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. Seats not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
+Seat-kilometres available (Items 7, 18). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. [nome] not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
 
 Taxa de ocupação de passageiros (item 8). Indicar o valor de passageiros-quilómetros realizados (item 6) expresso em percentagem dos lugares-quilómetros disponíveis (item 7). Indicar esta taxa arredondada a uma casa decimal, isto é, à décima mais próxima de um ponto percentual.
 
@@ -1131,11 +1133,11 @@ Tonne-kilometres performed (Items 9, 19). Enter the sum of the products obtained
 
 Passageiros (items 9 a) e 19 a)). Incluir o limite normal de bagagem e o excesso de bagagem. Para converter o peso dos passageiros da aeronave numa medida de massa, o número de passageiros transportados deve ser multiplicado por um fator que represente a massa média do passageiro, adicionada do limite normal de bagagem e do excesso de bagagem. Este fator de conversão pode ser escolhido pelo operador, sendo que, na sua ausência, recomenda-se a utilização de um fator de 100 quilogramas por passageiro.
 
-Passengers (Items 9 a), 19 a)). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
+[nome] (Items 9 a), 19 a)). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
 
 Carga (items 9 b), 19 b)). Incluir correio expresso e malas diplomáticas.
 
-Freight (Item 9 b), 19 b). Express and diplomatic bags should be included under this heading.
+[nome] (Item 9 b), 19 b). Express and diplomatic bags should be included under this heading.
 
 Correio (items 9 c), 19 c)). Incluir toda a correspondência e outros objetos entregues e destinados à entrega a administrações postais.
 
@@ -1151,9 +1153,9 @@ Tonne-kilometres available (Items 10, 20). Enter the sum of the products obtaine
 
 Taxa de ocupação das toneladas-quilómetros (item 11). Indicar o total de toneladas-quilómetros realizados (item 9 d)) expressos em percentagem das toneladas-quilómetros disponíveis (item 10). Indicar esta taxa arredondada a uma casa decimal, isto é, à décima mais próxima de um ponto percentual.
 
-Weight load factor (Item 11). Enter the total tonne-kilometres performed (Item 9 d) expressed as a percentage of tonne-kilometres available (Item 10). Report the weight load factor to one decimal (i.e. the nearest tenth of a percentage point).
+[nome] load factor (Item 11). Enter the total tonne-kilometres performed (Item 9 d) expressed as a percentage of tonne-kilometres available (Item 10). Report the weight load factor to one decimal (i.e. the nearest tenth of a percentage point).
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos de táxi aéreo e voos executivos comerciais. Voos de táxi aéreo comerciais. Voos a pedido, não regulares e a curto prazo, para o transporte aéreo de passageiros, carga ou correio, ou qualquer combinação dos mesmos, a título oneroso e habitualmente realizados com aeronaves mais pequenas, incluindo helicópteros (normalmente não mais de 30 lugares). Esta definição inclui quaisquer voos de posicionamento necessários para a prestação do serviço.
 
@@ -1173,7 +1175,7 @@ Code sharing. The use of the flight designator code of one air carrier on a serv
 
 Distâncias. As grandes distâncias circulares de aeroporto a aeroporto devem ser usadas em todos os items que envolvam cálculos de distância (items 1, 6, 7, 9, 10, 12, 17, 18, 19 e 20). As distâncias podem ser calculadas usando a Distância do Grande Círculo que é definida como a distância mais curta entre quaisquer dois pontos na superfície da Terra que deve ser aproximada usando a fórmula de distância de Vincenty associada ao Sistema Geodésico Mundial - 1984 (WGS 84) adotada pela ICAO e referida no Anexo 15 da Convenção de Chicago. A latitude e longitude de cada aeródromo podem ser retiradas dos dados publicados na Publicação de Informação Aeronáutica (AIP).
 
-Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the Great Circle Distance which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either from aerodrome data published in Aeronautical Information Publication (AIP).
+Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the [nome] which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either from aerodrome data published in [nome] (AIP).
 
 Voo. A operação de uma aeronave numa etapa de voo ou em várias etapas de voo com o mesmo número de voo.
 
@@ -1235,7 +1237,7 @@ Notas/Notes
 
 2 - This definition excludes, for example, a) persons travelling free; b) persons travelling at a fare or discount available only to employees of air carriers or their agents or only for travel on business for the carriers; c) infants who do not occupy a seat.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Report all distance and weight items according to the metric system using the following conversion factors (foot/pound system to metric system):
 
@@ -1304,9 +1306,9 @@ O Formulário AS deve ser preenchido numa base anual e enviado à ANAC no prazo 
 
 Form AS must be completed on an annual basis and sent to ANAC within five months of the end of the reporting year.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -1374,11 +1376,11 @@ Aircraft hours (Items 3, 14, 21). Aircraft hours are to be reported to the neare
 
 Passageiros transportados (items 4 e 15). O número de passageiros transportados a título oneroso (consultar a secção Definições, abaixo) deve ser obtido contando cada passageiro num determinado voo (que mantenha o mesmo número de voo durante toda a duração da viagem do passageiro) apenas uma vez e não a cada etapa individual daquele voo, com a única exceção dos passageiros que voem nas etapas domésticas e internacionais de um mesmo voo, devam ser contabilizados como passageiros domésticos e também como passageiros internacionais. Passageiros transportados a título não oneroso devem ser excluídos.
 
-Passengers carried (Items 4, 15). The number of revenue passengers carried (see definition below) should be obtained by counting each passenger on a particular flight (one that has the same flight number throughout the journey of the passenger) only once and not at each individual stage of that flight, with the single exception that a passenger flying on both the international and domestic stages of the same flight should be counted as both a domestic and an international passenger. Non-revenue passengers should be excluded.
+[nome] carried (Items 4, 15). The number of revenue passengers carried (see definition below) should be obtained by counting each passenger on a particular flight (one that has the same flight number throughout the journey of the passenger) only once and not at each individual stage of that flight, with the single exception that a passenger flying on both the international and domestic stages of the same flight should be counted as both a domestic and an international passenger. Non-revenue passengers should be excluded.
 
 Toneladas de carga transportadas (items 5 e 16). O número de toneladas de carga transportadas a título oneroso deve ser obtido contando cada tonelada de carga num determinado voo (que mantenha o mesmo número de voo durante toda a duração da viagem) apenas uma vez e não a cada etapa individual daquele voo, com a única exceção da carga transportada nas etapas domésticas e internacionais de um mesmo voo, a qual deve ser contabilizada como doméstica e também como internacional.
 
-Freight tonnes carried (Items 5, 16). The number of revenue freight tonnes carried should be obtained by counting each tonne of freight on a particular flight (one that has the same flight number throughout the trip of the shipment) only once and not at each individual stage of that flight, with the single exception that freight flown on both the international and domestic stages of the same flight should be counted as both a domestic and an international shipment.
+[nome] tonnes carried (Items 5, 16). The number of revenue freight tonnes carried should be obtained by counting each tonne of freight on a particular flight (one that has the same flight number throughout the trip of the shipment) only once and not at each individual stage of that flight, with the single exception that freight flown on both the international and domestic stages of the same flight should be counted as both a domestic and an international shipment.
 
 Passageiros-quilómetros realizados (items 6 e 17). Indicar a soma dos produtos obtidos através da multiplicação do número de passageiros transportados a título oneroso (consultar a secção Definições, abaixo) transportados em cada etapa de voo, pela correspondente distância da etapa. O valor resultante é igual ao número de quilómetros viajados por todos os passageiros.
 
@@ -1386,7 +1388,7 @@ Passenger- kilometres performed (Items 6, 17). Enter the sum of the products obt
 
 Lugares-quilómetros disponíveis (items 7 e 18). Indicar a soma dos produtos obtidos através da multiplicação do número de lugares de passageiro disponíveis para venda em cada etapa de voo, pela correspondente distância da etapa. Os lugares não disponíveis para transporte de passageiros devido à necessidade de um maior volume de combustível ou a outras restrições operacionais ou de carga, devem ser excluídos dos cálculos.
 
-Seat-kilometres available (Items 7, 18). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. Seats not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
+Seat-kilometres available (Items 7, 18). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. [nome] not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
 
 Taxa de ocupação de passageiros (item 8). Indicar o valor de passageiros-quilómetros realizados (item 6) expresso em percentagem dos lugares-quilómetro disponíveis (item 7). Indicar esta taxa arredondada a uma casa decimal, isto é, à décima mais próxima de um ponto percentual.
 
@@ -1398,11 +1400,11 @@ Tonne-kilometres performed (Items 9, 19). Enter the sum of the products obtained
 
 Passageiros (items 9 a) e 19 a)). Incluir o limite normal de bagagem e o excesso de bagagem. Para converter o peso dos passageiros da aeronave numa medida de massa, o número de passageiros transportados deve ser multiplicado por um fator que represente a massa média do passageiro, adicionada do limite normal de bagagem e do excesso de bagagem. Este fator de conversão pode ser escolhido pelo operador, sendo que, na sua ausência, recomenda-se a utilização de um fator de 100 quilogramas por passageiro.
 
-Passengers (Items 9 a), 19 a)). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
+[nome] (Items 9 a), 19 a)). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
 
 Carga (items 9 b), 19 b)). Incluir correio expresso e malas diplomáticas.
 
-Freight (Item 9 b), 19 b). Express and diplomatic bags should be included under this heading.
+[nome] (Item 9 b), 19 b). Express and diplomatic bags should be included under this heading.
 
 Correio (items 9 c), 19 c)). Incluir toda a correspondência e outros objetos entregues e destinados à entrega a administrações postais.
 
@@ -1418,9 +1420,9 @@ Tonne-kilometres available (Items 10, 20). Enter the sum of the products obtaine
 
 Taxa de ocupação das toneladas-quilómetros (item 11). Indicar o total de toneladas-quilómetros realizados (item 9 d)) expressos em percentagem das toneladas-quilómetros disponíveis (item 10). Indicar esta taxa arredondada a uma casa decimal, isto é, à décima mais próxima de um ponto percentual.
 
-Weight load factor (Item 11). Enter the total tonne-kilometres performed (Item 9 d) expressed as a percentage of tonne-kilometres available (Item 10). Report the weight load factor to one decimal (i.e. the nearest tenth of a percentage point).
+[nome] load factor (Item 11). Enter the total tonne-kilometres performed (Item 9 d) expressed as a percentage of tonne-kilometres available (Item 10). Report the weight load factor to one decimal (i.e. the nearest tenth of a percentage point).
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos de táxi aéreo e voos executivos comerciais. Voos de táxi aéreo comerciais. Voos a pedido, não regulares e a curto prazo, para o transporte aéreo de passageiros, carga ou correio, ou qualquer combinação dos mesmos, a título oneroso e habitualmente realizados com aeronaves mais pequenas, incluindo helicópteros (normalmente não mais de 30 lugares). Esta definição inclui quaisquer voos de posicionamento necessários para a prestação do serviço.
 
@@ -1440,7 +1442,7 @@ Code sharing. The use of the flight designator code of one air carrier on a serv
 
 Distâncias. As grandes distâncias circulares de aeroporto a aeroporto devem ser usadas em todos os items que envolvam cálculos de distância (items 1, 6, 7, 9, 10, 12, 17, 18, 19 e 20). As distâncias podem ser calculadas usando a Distância do Grande Círculo que é definida como a distância mais curta entre quaisquer dois pontos na superfície da Terra que deve ser aproximada usando a fórmula de distância de Vincenty associada ao Sistema Geodésico Mundial - 1984 (WGS 84) adotada pela ICAO e referida no Anexo 15 da Convenção de Chicago. A latitude e longitude de cada aeródromo podem ser retiradas dos dados publicados na Publicação de Informação Aeronáutica (AIP).
 
-Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the Great Circle Distance which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either form aerodrome data published in Aeronautical Information Publication (AIP).
+Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the [nome] which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either form aerodrome data published in [nome] (AIP).
 
 Etapa de voo. Uma etapa de voo corresponde à operação de uma aeronave desde a sua descolagem até à aterragem seguinte. Uma etapa de voo é classificada como doméstica ou internacional de acordo com as seguintes definições:
 
@@ -1498,7 +1500,7 @@ Notas/Notes:
 
 2 - This definition excludes, for example, a) persons travelling free; b) persons travelling at a fare or discount available only to employees of air carriers or their agents or only for travel on business for the carriers; c) infants who do not occupy a seat.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Report all distance and weight items according to the metric system using the following conversion factors (foot/pound system to metric system):
 
@@ -1535,7 +1537,7 @@ FORMULÁRIO B - ICAO
 
 TRÁFEGO - TRANSPORTADORAS AÉREAS COMERCIAIS (VOOS ORIGEM/DESTINO)
 
-(TRAFFIC - COMMERCIAL AIR CARRIERS (ON-FLIGHT ORIGIN AND DESTINATION)
+(TRAFFIC - COMMERCIAL AIR CARRIERS ([nome])
 
 Instruções de reporte/Reporting Instructions
 
@@ -1557,9 +1559,9 @@ O Formulário B é preenchido trimestralmente e deve ser enviado à ANAC no praz
 
 Form B is completed quarterly and must be sent to ANAC within one month of the end of the quarter reported.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -1597,9 +1599,9 @@ d) Quando for possível aos Estados distinguir com precisão as operações regu
 
 d) Where States can clearly distinguish between scheduled and non-scheduled operations, OFOD data should be reported using two separate Forms clearly identifying the nature of the traffic by placing an X in the appropriate box. Those States which were unable to do so could report aggregate data by clearly indicating so in the reporting form.
 
-Sempre que possível, para identificar as cidades, devem ser utilizados os identificadores de localização IATA (códigos de três letras listados no “IATA Airline Coding Directory” ou no “Official Airline Guide”) em detrimento dos respetivos nomes.
+Sempre que possível, para identificar as cidades, devem ser utilizados os identificadores de localização IATA (códigos de três letras listados no “[nome]” ou no “[nome]”) em detrimento dos respetivos nomes.
 
-Whenever possible, IATA location identifiers (three-letter codes listed in the IATA Airline Coding Directory or in the Official Airline Guide) rather than city names should be used to identify cities.
+Whenever possible, IATA location identifiers (three-letter codes listed in the [nome] or in the [nome]) rather than city names should be used to identify cities.
 
 Tráfego Comercial (colunas c, d e e)/Revenue traffic (Columns c, d and e)
 
@@ -1607,7 +1609,7 @@ Nota: O termo “comercial” refere-se ao transporte, a título oneroso, de pas
 
 Passageiros (número) (coluna c). Considerar os passageiros cujo transporte gere uma remuneração comercial para a transportadora aérea.
 
-Passengers (number) (Column c). Include in this column all passengers for whose transportation an air carrier receives commercial remuneration.
+[nome] (number) (Column c). Include in this column all passengers for whose transportation an air carrier receives commercial remuneration.
 
 Esta definição inclui, por exemplo: a) passageiros que viajam com ofertas promocionais disponíveis ao público (por exemplo, “dois por um”) ou programas de fidelidade (por exemplo, resgate de pontos de passageiro frequente); b) passageiros que viajam como compensação por recusa de embarque; c) passageiros que viajam com descontos empresariais; d) passageiros que viajam com tarifas preferenciais (governo, marinheiros, militares, jovens, estudantes, etc.).
 
@@ -1619,13 +1621,13 @@ This definition excludes, for example, a) persons travelling free; b) persons tr
 
 Carga (toneladas) (coluna d). Inclui correio expresso e malas diplomáticas. Não inclui a bagagem registada pelo passageiro.
 
-Freight (tonnes) (Column d). The term freight includes express and diplomatic bags but not passenger’s checked baggage.
+[nome] (tonnes) (Column d). The term freight includes express and diplomatic bags but not passenger’s checked baggage.
 
 Correio (toneladas) (coluna e). Incluir toda a correspondência e outros objetos entregues e destinados à entrega a administrações postais.
 
 Mail (tonnes) (Column e). The terms mail refers to correspondence and other objects tendered by and intended for delivery to postal administrations.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos de táxi aéreo e voos executivos comerciais. Voos de táxi aéreo comerciais. Voos a pedido, não regulares e a curto prazo, para o transporte aéreo de passageiros, carga ou correio, ou qualquer combinação dos mesmos, a título oneroso e habitualmente realizados com aeronaves mais pequenas, incluindo helicópteros (normalmente não mais de 30 lugares). Esta definição inclui quaisquer voos de posicionamento necessários para a prestação do serviço.
 
@@ -1687,7 +1689,7 @@ Serviços não regulares (comerciais). Os serviços não regulares (comerciais) 
 
 Non-Scheduled services (revenue). Non-Scheduled services (revenue) are charter flights and special flights performed for remuneration other than those reported under scheduled flights. Any items related to blocked-off charters should also be included here. The statistics to be reported under this heading exclude air taxi, commercial business aviation or other on demand revenue flights.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Data for freight (Column c) and mail (Column d) should be reported in metric tonnes to three decimal places using the following conversion factors (foot/pound system to metric system):
 
@@ -1734,9 +1736,9 @@ O Formulário C deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form C must be completed on an annual basis and sent to ANAC within two months of the end of the reporting year.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -1770,13 +1772,13 @@ b) Reportar separadamente os serviços exclusivamente de carga, ou seja, não co
 
 b) Report all-freight services separately; do not consolidate them with passenger or combined (passenger/freight) services. All-freight services are flights performed by aircraft carrying loads other than passengers, i.e. freight, unaccompanied baggage, mail. Exclude all flights carrying one or more revenue passengers, and flights listed in schedules as providing any passenger service.
 
-c) Sempre que possível, devem ser utilizados os identificadores de localização IATA (códigos de três letras listados no “IATA Airline Coding Directory” ou no “Official Airline Guide”) em detrimento dos nomes de escalas/cidades.
+c) Sempre que possível, devem ser utilizados os identificadores de localização IATA (códigos de três letras listados no “[nome]” ou no “[nome]”) em detrimento dos nomes de escalas/cidades.
 
-c) Whenever possible, IATA location identifiers (three-letter codes listed in the IATA Airline Coding Directory or in the Official Airline Guide) rather than station names should be used to identify stations.
+c) Whenever possible, IATA location identifiers (three-letter codes listed in the [nome] or in the [nome]) rather than station names should be used to identify stations.
 
-Tipo de aeronaves (coluna c). Introduzir o código (e.g. 747, M11, 340, AT4, etc.) para o tipo de aeronave utilizada entre cada par de estações. Estes códigos podem ser obtidos no “IATA Airline Coding Directory” ou no “Official Airline Guide”. Quando mais do que um tipo de aeronave tenha sida usada na mesma etapa de voo, introduzir cada tipo de aeronave (identificada pelo seu código) e os correspondentes dados de tráfego e capacidade numa linha separada, abaixo do identificador da etapa de voo.
+Tipo de aeronaves (coluna c). Introduzir o código (e.g. 747, M11, 340, AT4, etc.) para o tipo de aeronave utilizada entre cada par de estações. Estes códigos podem ser obtidos no “[nome]” ou no “[nome]”. Quando mais do que um tipo de aeronave tenha sida usada na mesma etapa de voo, introduzir cada tipo de aeronave (identificada pelo seu código) e os correspondentes dados de tráfego e capacidade numa linha separada, abaixo do identificador da etapa de voo.
 
-Type of aircraft (Column c). Enter the code (e.g. 747, M11, 340, AT4, etc.) for the type of aircraft used between each pair of stations. These codes can be obtained from the IATA Airline Coding Directory or the Official Airline Guide. When more than one aircraft type has been used on the same flight stage, enter each aircraft type (identified by its code) and the corresponding traffic and capacity data in a separate row under the flight stage identifier.
+Type of aircraft (Column c). Enter the code (e.g. 747, M11, 340, AT4, etc.) for the type of aircraft used between each pair of stations. These codes can be obtained from the [nome] or the [nome]. When more than one aircraft type has been used on the same flight stage, enter each aircraft type (identified by its code) and the corresponding traffic and capacity data in a separate row under the flight stage identifier.
 
 Número de voos (coluna d). Indicar o número de etapas de voo realizadas durante o ano entre cada par de estações apresentadas na coluna a.
 
@@ -1798,7 +1800,7 @@ Revenue traffic (Columns g, h and i). Enter the total revenue load, in terms of 
 
 Passageiros (número) (coluna g). Considerar os passageiros cujo transporte gere uma remuneração comercial para a transportadora aérea.
 
-Passengers (number) (Column g). Include in this column all passengers for whose transportation an air carrier receives commercial remuneration.
+[nome] (number) (Column g). Include in this column all passengers for whose transportation an air carrier receives commercial remuneration.
 
 Esta definição inclui, por exemplo: a) passageiros que viajam com ofertas promocionais disponíveis ao público (por exemplo, “dois por um”) ou programas de fidelidade (por exemplo, resgate de pontos de passageiro frequente); b) passageiros que viajam como compensação por recusa de embarque; c) passageiros que viajam com descontos empresariais; d) passageiros que viajam com tarifas preferenciais (governo, marinheiros, militares, jovens, estudantes, etc.).
 
@@ -1810,13 +1812,13 @@ This definition excludes, for example, a) persons travelling free; b) persons tr
 
 Carga (toneladas) (coluna h). Inclui correio expresso e malas diplomáticas. Não inclui a bagagem registada pelo passageiro.
 
-Freight (tonnes) (Column h). The term freight includes express and diplomatic bags but not passenger’s checked baggage.
+[nome] (tonnes) (Column h). The term freight includes express and diplomatic bags but not passenger’s checked baggage.
 
 Correio (toneladas) (coluna i). Incluir toda a correspondência e outros objetos entregues e destinados à entrega a administrações postais.
 
 Mail (tonnes) (Column i). The terms mail refers to correspondence and other objects tendered by and intended for delivery to postal administrations.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Charters blocked-off. A capacidade total de uma aeronave é reservada para vendas charter nos voos anunciados como voos regulares, mas efetuados como voos charter, na mesma ou em similar rota e horário de voo.
 
@@ -1884,7 +1886,7 @@ Serviços regulares (comerciais). Os serviços regulares (comerciais) são voos 
 
 Scheduled services (revenue). Scheduled services (revenue) are flights scheduled and performed for remuneration according to a published timetable, or so regular or frequent as to constitute a recognizably systematic series, which are open to direct booking by members of the public; and extra section flights occasioned by overflow traffic from scheduled flights.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Data for freight (Column c) and mail (Column d) should be reported in metric tonnes to three decimal places using the following conversion factors (foot/pound system to metric system):
 
@@ -1945,9 +1947,9 @@ O Formulário D deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form D must be completed on an annual basis and sent to ANAC within three months of the end of the reporting year.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -1989,7 +1991,7 @@ Average payload capacity (tonnes) (Column h). For each type of aircraft, report 
 
 Média da massa máxima à descolagem (toneladas) (coluna i). Para cada tipo de aeronave, reportar, em toneladas métricas, a massa média certificada à descolagem (MMMD) de acordo com o certificado de aeronavegabilidade, o manual de voo ou outros documentos oficiais. A massa das aeronaves deve ser reportada em toneladas métricas arredondadas à décima de tonelada.
 
-Average MCTOM (tonnes) (Column i). For each type of aircraft, report the average maximum certificated take-off mass (MCTOM) (in metric tonnes) according to the certificate of airworthiness, the flight manual or other official documents. Aircraft mass should be reported in metric tonnes to the nearest tenth of a tonne.
+[nome] (tonnes) (Column i). For each type of aircraft, report the average maximum certificated take-off mass (MCTOM) (in metric tonnes) according to the certificate of airworthiness, the flight manual or other official documents. Aircraft mass should be reported in metric tonnes to the nearest tenth of a tonne.
 
 Utilização anual de aeronaves (colunas j a s):/Utilization of aircraft during the year (Columns j to s):
 
@@ -2005,11 +2007,11 @@ Voos comerciais/Revenue flights
 
 Regulares. Compreendem os voos regulares efetuados a título oneroso e de acordo com um horário publicado ou de forma regular ou frequente constituindo, de forma patente, uma série sistemática de voos, abertos à reserva direta do público; e voos extra ocasionados pelo excesso de tráfego dos voos regulares.
 
-Scheduled. Flights scheduled and performed for remuneration according to a published timetable, or so regular or frequent as to constitute a recognizably systematic series, which are open to direct booking by members of the public; and extra section flights occasioned by overflow traffic from scheduled flights.
+Scheduled. [nome] scheduled and performed for remuneration according to a published timetable, or so regular or frequent as to constitute a recognizably systematic series, which are open to direct booking by members of the public; and extra section flights occasioned by overflow traffic from scheduled flights.
 
 Não-regulares (excluindo voos a pedido). Voos, diferentes daqueles reportados como voos regulares, realizados de um modo irregular, a título oneroso, incluindo os voos vazios relacionados com esses serviços, as viagens tudo incluído e charters blocked-off. As estatísticas a reportar nesta rubrica não devem incluir os voos de táxi aéreo, a aviação executiva comercial ou outros voos comerciais a pedido.
 
-Non-scheduled (excluding on-demand flights). Flights, other than those reported under scheduled flights, that are performed on an irregular basis for remuneration including empty flights related thereto, inclusive tours, and blocked-off charters. The statistics to be reported under this heading exclude air taxi, commercial business aviation or other on demand revenue flights.
+Non-scheduled (excluding on-demand flights). [nome], other than those reported under scheduled flights, that are performed on an irregular basis for remuneration including empty flights related thereto, inclusive tours, and blocked-off charters. The statistics to be reported under this heading exclude air taxi, commercial business aviation or other on demand revenue flights.
 
 Todos os voos/All Flights
 
@@ -2079,7 +2081,7 @@ Despesa total anual por categoria de pessoal (coluna d). Indicar os encargos tot
 
 Total annual expenditures for each category of personnel (Column d). Report the total annual expenditures for the salaries and allowances of all employees in each of the six categories. Gross salary (before deduction of income tax, pension, social welfare and voluntary payments), overtime pay, flying pay, and subsistence allowances, such as cost-of-living, station and overseas allowances should be included. Expenses for travelling, moving, training, uniforms, etc., should not be included. Please report the currency in which the figures have been given.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos de táxi aéreo e voos executivos comerciais. Voos de táxi aéreo comerciais. Voos a pedido, não regulares e a curto prazo para o transporte aéreo de passageiros, carga ou correio, ou qualquer combinação dos mesmos, a título oneroso e habitualmente realizados com aeronaves mais pequenas, incluindo helicópteros (normalmente não mais de 30 lugares). Esta definição inclui quaisquer voos de posicionamento necessários para a prestação do serviço.
 
@@ -2147,7 +2149,7 @@ Notas/Notes:
 
 2 - A technical stop should not result in any flight stage being classified differently than would have been the case had the technical stop not been made.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Report all distance and weight items according to the metric system using the following conversion factors (foot/pound system to metric system):
 
@@ -2224,9 +2226,9 @@ A Parte I (Demonstração de Resultados) deve ser enviada no prazo de três mese
 
 The preliminary Form EF Part 1 - Profit and Loss Statement should be filed within three months of the end of the reporting period and the final completed Form EF (all parts) no later than five months after the end of the reporting period to which it refers.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -2246,7 +2248,7 @@ The data collected under this form are intended to reflect the financial situati
 
 Os elementos não-operacionais, bem como outros dados financeiros apresentados na Parte II (Balanço) e na Parte III (Resultado líquido e resultados transitados) podem reportar-se ao grupo como um todo.
 
-The non-operating items as well as the other financial data shown in the Balance Sheet (Part 2) and in the Statement of Retained Earnings (Part 3) could be reported for the group as a whole.
+The non-operating items as well as the other financial data shown in the [nome] (Part 2) and in the Statement of [nome] (Part 3) could be reported for the group as a whole.
 
 Na Parte IV (Tráfego), os declarantes devem apresentar os dados de tráfego e de capacidade que digam respeito às receitas e despesas operacionais reportadas na Parte I (Demonstração dos Resultados).
 
@@ -2256,9 +2258,9 @@ A moeda e as unidades de reporte (milhares, milhões, etc.) devem ser explicitad
 
 The reporting currency and the units (i.e. thousands, millions, etc.) should be clearly stated in the space provided at the top of the reporting form.
 
-PARTE I - DEMOSTRAÇÃO DE RESULTADOS/PART I - PROFIT AND LOSS STATEMENT
+PARTE I - DEMOSTRAÇÃO DE RESULTADOS/PART I - [nome]
 
-Receitas Operacionais (items 1 a 4)/Operating Revenues (Items 1 to 4)
+Receitas Operacionais (items 1 a 4)/[nome] (Items 1 to 4)
 
 Serviços regulares (total) (item 1) - Reportar nesta rubrica todas as receitas obtidas com a operação de voos regulares.
 
@@ -2288,7 +2290,7 @@ Excess baggage (Item 1.2). Include all revenues arising from the transportation 
 
 Carga (incluindo correio expresso e malas diplomáticas) (item 1.3). Incluir as receitas com o transporte de carga, após dedução de descontos e abatimentos e taxas diretas pro-rateadas entre transportadoras aéreas. Incluir as receitas provenientes de correio expresso e malas diplomáticas. Quando o pessoal da transportadora aérea tiver o privilégio de enviar remessas pessoais a preços reduzidos, essas receitas devem ser consideradas como receitas normais.
 
-Freight (including express and diplomatic bags) (Item 1.3). Include revenues for the carriage of freight, after deduction of applicable discounts and rebates, and interline prorated through-tariffs. Include express revenue and revenue from the carriage of diplomatic bags. Where the air carrier’s staff has the privilege of sending personal consignments at reduced rates, such revenue shall be considered as normal freight revenue.
+[nome] (including express and diplomatic bags) (Item 1.3). Include revenues for the carriage of freight, after deduction of applicable discounts and rebates, and interline prorated through-tariffs. Include express revenue and revenue from the carriage of diplomatic bags. Where the air carrier’s staff has the privilege of sending personal consignments at reduced rates, such revenue shall be considered as normal freight revenue.
 
 Correio (item 1.4). Incluir as receitas geradas com o transporte de correio nacional e internacional de acordo com as taxas estabelecidas, independentemente de estas serem estabelecidas antes ou depois do transporte.
 
@@ -2308,7 +2310,7 @@ Passenger and excess baggage (Item 2.1). Include gross revenues derived from the
 
 Carga (incluindo correio expresso e malas diplomáticas) e correio (item 2.2). Incluir as receitas brutas com o transporte aéreo de carga, incluindo correio expresso, mala diplomática e correio.
 
-Freight (including express and diplomatic bags) and mail (Item 2.2). Include gross revenues derived from the air transportation of freight, including express and diplomatic bags, and mail.
+[nome] (including express and diplomatic bags) and mail (Item 2.2). Include gross revenues derived from the air transportation of freight, including express and diplomatic bags, and mail.
 
 Outras receitas operacionais (total) (item 3)/Other operating revenues (total) (Item 3)
 
@@ -2482,11 +2484,11 @@ Lucro ou Prejuízo após items extraordinários (item 26). Introduzir a soma do 
 
 Profit or (loss) after extraordinary items (Item 26). Enter the sum of Item 24 and Item 25.
 
-DADOS A REPORTAR POR OPERAÇÕES CONDUZIDAS SOB CERTOS ACORDOS COMERCIAIS ENTRE DUAS OU MAIS TRANSPORTADORAS AÉREAS/REPORTING OF DATA FOR OPERATIONS CONDUCTED UNDER CERTAIN COMMERCIAL AGREEMENTS BETWEEN TWO OR MORE AIR CARRIERS
+DADOS A REPORTAR POR OPERAÇÕES CONDUZIDAS SOB CERTOS ACORDOS COMERCIAIS ENTRE DUAS OU MAIS TRANSPORTADORAS AÉREAS/REPORTING OF DATA FOR [nome] AIR CARRIERS
 
 Serviços comuns (pooled services). Cada transportadora aérea que participe no acordo deve incluir as receitas totais do tráfego por si desenvolvido no âmbito do acordo nos items de receitas adequados, segregadas por tipo de tráfego (items 1.1 a 1.4), e as despesas incorridas com as suas operações próprias no âmbito do acordo, nos items de despesas apropriados (items 5 a 12). As receitas derivadas de pagamentos de compensação de capacidade devem ser incluídos no item 3.1. Os pagamentos de compensação de capacidade no âmbito dos serviços comuns (pooled services) devem ser incluídos no item 13.1.
 
-Pooled services. Each air carrier participating in pooled service agreements should report the total revenues of the traffic it carried on its services under the pool under the appropriate revenue items, broken down by type of traffic (Items 1.1 to 1.4), and the expenses it incurred for its own operations under the pool under the appropriate expense items (Items 5 to 12). Revenues from capacity equalization payments should be included under Item 3.1. Payments made for capacity equalization of pooled services should be entered under Item 13.1.
+Pooled services. Each air carrier participating in pooled service agreements should report the total revenues of the traffic it carried on its services under the pool under the appropriate revenue items, broken down by type of traffic (Items 1.1 to 1.4), and the expenses it incurred for its own operations under the pool under the appropriate expense items (Items 5 to 12). [nome] from capacity equalization payments should be included under Item 3.1. Payments made for capacity equalization of pooled services should be entered under Item 13.1.
 
 Códigos partilhados, acordos blocked-space e acordos de serviços conjuntos. Nestes casos a transportadora operadora deve reportar a receita bruta do transporte do seu próprio tráfego, acrescida da receita adicional obtida com a venda de capacidade da aeronave ao abrigo destes acordos. O total destas receitas deve ser segregado por tipo de tráfego (items 1.1 a 1.4). As despesas operacionais correspondentes são reportadas nos items individuais de despesas (items 5 a 12).
 
@@ -2508,9 +2510,9 @@ Franchises. The carrier that is granting the franchise should report under Item 
 
 Aeronaves alugadas, charter e intercâmbios. As receitas provenientes de aeronaves em contratos charter, aeronaves em intercâmbio ou aeronaves em contratos de locação operacional ou de curto prazo celebrados com outra transportadora aérea (não operada sob o controlo da transportadora declarante) são reportados no item 3.1. Receitas da venda da capacidade total de uma aeronave a outras entidades, quando a responsabilidade recaia na esfera da transportadora declarante, devem ser reportados no item 2. Todos os dados sobre o tráfego e a capacidade relativos a estas operações são reportados na Parte IV.
 
-Leased, chartered and interchanged aircraft. Revenues from aircraft chartered, interchanged or leased under an operating or short-term lease to another air carrier not operated under the control of the reporting carrier should be reported under Item 3.1. Revenues from the charter sale of the whole capacity of an aircraft to other parties when the transportation responsibility is that of the reporting carrier should be reported under Item 2. All the traffic and capacity data for these operations shall be included under Part 4.
+Leased, chartered and interchanged aircraft. [nome] from aircraft chartered, interchanged or leased under an operating or short-term lease to another air carrier not operated under the control of the reporting carrier should be reported under Item 3.1. [nome] from the charter sale of the whole capacity of an aircraft to other parties when the transportation responsibility is that of the reporting carrier should be reported under Item 2. All the traffic and capacity data for these operations shall be included under Part 4.
 
-PARTE II - BALANÇO/PART II - BALANCE SHEET
+PARTE II - BALANÇO/PART II - [nome]
 
 Reportar os ativos e os passivos registados no final do ano declarado (civil ou fiscal)./Report the assets and liabilities as at the end of the reported year (calendar or fiscal).
 
@@ -2702,7 +2704,7 @@ Total do capital próprio e passivo (item 11). Introduzir a soma dos items 7 a 1
 
 Total liabilities and stockholder’s equity (Item 11). Enter the sum of Items 7 through 10, which should be equal to Item 6 above.
 
-PARTE III - DECLARAÇÃO DE LUCROS ACUMULADOS/PART III - STATEMENT OF RETAINED EARNINGS
+PARTE III - DECLARAÇÃO DE LUCROS ACUMULADOS/PART III - STATEMENT [nome]
 
 Resultados transitados (conforme indicado no item 5 da Parte III do formulário EF do ano anterior) (item 1). Auto-explicativo, é o saldo de abertura dos resultados transitados.
 
@@ -2736,7 +2738,7 @@ Passenger-kilometres performed (Item 1). Enter the sum of the products obtained 
 
 Lugares-quilómetros disponíveis (item 2). Indicar a soma dos produtos obtidos através da multiplicação do número de lugares disponíveis para venda em cada etapa de voo, pela correspondente distância da etapa. Os lugares não disponíveis para transporte de passageiros devido à necessidade de um maior volume de combustível ou a outras restrições operacionais ou de carga, devem ser excluídos dos cálculos.
 
-Seat-kilometres available (Item 2). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. Seats not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
+Seat-kilometres available (Item 2). Enter the sum of the products obtained by multiplying the number of passenger-seats available for sale on each flight stage by the corresponding stage distance. [nome] not actually available for the carriage of passengers because of higher amount of fuel required or other payload/operational restrictions should be excluded from the calculations.
 
 Toneladas-quilómetros realizadas (items 3.1 a 3.4). Indicar a soma dos produtos obtidos através da multiplicação do número de toneladas de carga transportadas a título oneroso (i.e. pela qual é recebida uma remuneração) em cada etapa de voo, pela correspondente distância da etapa. Devem ser apresentados cálculos separados para:
 
@@ -2744,11 +2746,11 @@ Tonne-kilometres performed (Items 3.1 to 3.4). Enter the sum of the products obt
 
 Passageiros (incluindo bagagem) (item 3.1). Incluir o limite normal de bagagem e o excesso de bagagem. Para converter o peso dos passageiros da aeronave numa medida de massa, o número de passageiros transportados deve ser multiplicado por um fator que represente a massa média do passageiro, adicionada do limite normal de bagagem e do excesso de bagagem. Este fator de conversão pode ser escolhido pelo operador, sendo que, na sua ausência, recomenda-se a utilização de um fator de 100 quilogramas.
 
-Passengers (including baggage) (Item 3.1). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
+[nome] (including baggage) (Item 3.1). Normal baggage allowance and excess baggage should be included here. To convert aircraft passenger loads into weight loads, the number of passengers carried is multiplied by a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage. This conversion factor is left to the discretion of the operator. However, where an air carrier does not have a factor representing the average mass of the passenger plus both normal baggage allowance and excess baggage to convert them into a mass, it is recommended that 100 kilograms be used.
 
 Carga (item 3.2). Incluir correio expresso e malas diplomáticas.
 
-Freight (including express) (Item 3.2). Express and diplomatic bags should be included under this item.
+[nome] (including express) (Item 3.2). Express and diplomatic bags should be included under this item.
 
 Correio (item 3.3). Incluir toda a correspondência e outros objetos entregues e destinados à entrega a administrações postais.
 
@@ -2766,7 +2768,7 @@ Toneladas-quilómetros disponíveis (item 4). Indicar a soma dos produtos obtido
 
 Tonne-kilometres available (Item 4). Enter the sum of the products obtained by multiplying the number of tonnes of payload capacity available above and below the deck for the carriage of revenue load (passengers, freight and mail), taking into account payload and operational restrictions on the supply of capacity where applicable, on each flight stage by the corresponding stage distance.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Companhias associadas. Empresas nas quais a transportadora aérea declarante detém participações, mas não exerce um controlo efetivo.
 
@@ -2828,7 +2830,7 @@ Notas/Notes:
 
 Voos comerciais regulares. Voos regulares, efetuados a título oneroso e de acordo com um horário publicado ou de forma regular ou frequente constituindo, de forma patente, uma série sistemática de voos, abertos à reserva direta do público; e voos extra ocasionados pelo excesso de tráfego dos voos regulares.
 
-Scheduled revenue flights. Flights scheduled and performed for remuneration according to a published timetable, or so regular or frequent as to constitute a recognizably systematic series, which are open to direct booking by members of the public; and extra section flights occasioned by overflow traffic from scheduled flights.
+Scheduled revenue flights. [nome] scheduled and performed for remuneration according to a published timetable, or so regular or frequent as to constitute a recognizably systematic series, which are open to direct booking by members of the public; and extra section flights occasioned by overflow traffic from scheduled flights.
 
 ## ANEXO XV — (a que se refere a alínea o) do artigo 2.º)
 
@@ -2857,15 +2859,15 @@ O Formulário I deve ser preenchido mensal ou trimestralmente (com os meses repo
 
 Form I must be completed monthly or quarterly (with the months reported individually) and must be sent to ANAC within one month of the end of the period reported.
 
-Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airports must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airports must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 O formato eletrónico deste formulário deve ser acompanhado de uma folha de cálculo (Excel-versão 7 ou anterior - ou Lotus) ou ficheiro de texto, com os dados constantes do formulário, em formato definido nas presentes instruções.
 
 The electronic format of this form must be accompanied by a spreadsheet (Excel-version 7 or lower - or Lotus) or text file, with the data contained in the form, with the layout defined in these instructions.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Movimentos. Um movimento é uma aterragem ou descolagem de uma aeronave num aeroporto.
 
@@ -2873,31 +2875,31 @@ Moviments. A movement is a landing or take-off of an aircraft at an airport.
 
 Avião de passageiros e Combi (combinação). Movimentos realizados por aeronaves e helicópteros operados para operações de transporte comercial envolvendo passageiros, carga e correio.
 
-Passenger and Combi (combination) Aircraft. Movements by aircraft and helicopters operated for commercial transport operations involving passengers, freight and mail.
+Passenger and Combi (combination) Aircraft. [nome] by aircraft and helicopters operated for commercial transport operations involving passengers, freight and mail.
 
 Avião de Carga e correio. Movimentos realizados por aeronaves e helicópteros operados para operações de transporte comercial envolvendo apenas mercadorias e/ou correio.
 
-All-Cargo and Mail Aircraft. Movements by aircraft and helicopters operated for commercial transport operations involving goods and/or mail only.
+All-Cargo and Mail Aircraft. [nome] by aircraft and helicopters operated for commercial transport operations involving goods and/or mail only.
 
 Movimentos de Transporte Aéreo. Um movimento de transporte aéreo é uma aterragem ou descolagem de uma aeronave que opera um serviço regular ou não regular.
 
-Air Transport Movements. An air transport movement is a landing or take-off of an aircraft operating a scheduled or non-scheduled service.
+Air Transport [nome]. An air transport movement is a landing or take-off of an aircraft operating a scheduled or non-scheduled service.
 
 Aviação Geral e Outros Movimentos de Aeronaves. Movimentos de aeronaves e helicópteros pertencentes a empresas com licença de táxi aéreo ou de trabalho aéreo, para um indivíduo, um aeroclube ou uma empresa cujo objetivo principal não seja o de fornecer transporte comercial de passageiros. Incluem voos de posicionamento, teste e treino de aeronaves de transportadoras aéreas, estatais e militares.
 
-General Aviation and Other Aircraft Movements. Movements of aircraft and helicopters belonging to companies with an air taxi or air work license, to an individual, to a flying club or to a company whose main objective is not to provide revenue passenger transport. Include positioning, test and training flights of airline, state and military aircraft.
+General Aviation and Other Aircraft [nome]. [nome] of aircraft and helicopters belonging to companies with an air taxi or air work license, to an individual, to a flying club or to a company whose main objective is not to provide revenue passenger transport. Include positioning, test and training flights of airline, state and military aircraft.
 
 Passageiros Comerciais. O número de passageiros transportados a título oneroso e a título não oneroso que chegam ou partem através de aviões comerciais e helicópteros num voo regular ou não-regular.
 
-Commercial Passengers. The number of revenue and non-revenue passengers arriving or departing via commercial aircraft and helicopters on a scheduled or non-scheduled flight.
+Commercial [nome]. The number of revenue and non-revenue passengers arriving or departing via commercial aircraft and helicopters on a scheduled or non-scheduled flight.
 
 Passageiros em Trânsito Direto. Passageiros que chegam e partem do aeroporto num voo com o mesmo número. São contados apenas UMA VEZ, quer à chegada quer à partida.
 
-Direct Transit Passengers. Passengers who arrive at and depart from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure.
+Direct Transit [nome]. [nome] who arrive at and depart from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure.
 
 Carga. Carga é carga + correio, incluindo expresso, carregado e descarregado (à chegada ou à partida) no aeroporto. A carga inclui mercadorias, jornais, malas diplomáticas, encomendas postais e encomendas expresso. O correio inclui sacos entregues pelos serviços postais. A carga não inclui bagagem de passageiros e carga transportada em camiões.
 
-Cargo. Cargo is freight + mail, including express, loaded and unloaded (arriving or departing) at the airport. Freight comprises goods, newspapers, diplomatic bags, parcel post and express parcel. Mail comprises closed bags handed over by the postal service. Cargo does not include passenger baggage and trucked freight.
+Cargo. Cargo is freight + mail, including express, loaded and unloaded (arriving or departing) at the airport. [nome] comprises goods, newspapers, diplomatic bags, parcel post and express parcel. Mail comprises closed bags handed over by the postal service. Cargo does not include passenger baggage and trucked freight.
 
 Tráfego Doméstico. Tráfego (passageiros, carga e correio) realizado entre dois aeroportos localizados no mesmo país/território.
 
@@ -2909,7 +2911,7 @@ International Traffic. Traffic (passengers, freight and mail) performed between 
 
 FORMATAÇÃO DO FICHEIRO/LAYOUT
 
-CODE PER ATMSA ATMSB ATMSC ATMSD TATMS PAXA PAXB PAXC PAXD TPAX FRTA FRTB TRFT MAIL TCGO
+CODE PER [nome]
 
 O ficheiro de estrutura unidimensional deve conter os seguintes 17 campos:/Each record contains 17 fields and they are as follows:
 
@@ -2939,23 +2941,23 @@ ATMSC. Total Air Transport (ATMSA+ATMSB).
 
 ATMSD. Aviação Geral e Outros Movimentos de Aeronaves.
 
-ATMSD. General Aviation and Other Aircraft Movements.
+ATMSD. General Aviation and Other Aircraft [nome].
 
 TATMS. Total de Movimentos de Aeronaves (ATMSC+ATMSD).
 
-TATMS. Total Aircraft Movements (ATMSC+ATMSD).
+TATMS. Total Aircraft [nome] (ATMSC+ATMSD).
 
 PAXA. Passageiros Internacionais
 
-PAXA. International Passengers.
+PAXA. International [nome].
 
 PAXB. Passageiros Domésticos.
 
-PAXB. Domestic Passengers.
+PAXB. [nome].
 
 PAXC. Total de Passageiros processados no Terminal (PAXA+PAXB).
 
-PAXC. Total Terminal Passengers (PAXA+PAXB).
+PAXC. Total Terminal [nome] (PAXA+PAXB).
 
 PAXD. Passageiros em Trânsito Direto
 
@@ -2963,27 +2965,27 @@ PAXD. Direct Transit Passengers
 
 TPAX. Total de Passageiros Comerciais
 
-TPAX. Total Commercial Passengers (PAXC+PAXD)
+TPAX. Total Commercial [nome] (PAXC+PAXD)
 
 FRTA. Carga Internacional em Toneladas métricas: duas casas decimais
 
-FRTA. International Freight in Metric Tonnes: two decimal places
+FRTA. International [nome] in [nome]: two decimal places
 
 FRTB. Carga Doméstica em Toneladas métricas: duas casas decimais
 
-FRTB. Domestic Freight in Metric Tonnes: two decimal places
+FRTB. [nome] in [nome]: two decimal places
 
 TFRT. Total de Carga em Toneladas métricas (FRTA+FRTB): duas casas decimais
 
-TFRT. Total Freight in Metric Tonnes (FRTA+FRTB): two decimal places
+TFRT. Total [nome] in [nome] (FRTA+FRTB): two decimal places
 
 MAIL. Total de Correio em Toneladas métricas: duas casas decimais
 
-MAIL. Total Mail in Metric Tonnes: two decimal places
+MAIL. Total Mail in [nome]: two decimal places
 
 TCGO. Total de Carga em Toneladas (TFRT+MAIL): duas casas decimais
 
-TCGO. Total Cargo in Metric Tonnes (TFRT+MAIL): two decimal places
+TCGO. Total Cargo in [nome] (TFRT+MAIL): two decimal places
 
 Cada registo é composto por duas linhas de reporte: uma do período N e outra do período N-1./Each record is composed of two reporting lines: one from period N and one from period N-1.
 
@@ -3014,11 +3016,11 @@ O Formulário IS deve ser preenchido numa base anual e enviado à ANAC no prazo 
 
 Form IS must be completed on an annual basis and sent to ANAC within four months of the end of the reporting year.
 
-Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airports must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airports must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Movimentos. Um movimento é uma aterragem ou descolagem de uma aeronave num aeroporto.
 
@@ -3026,15 +3028,15 @@ Moviments. A movement is a landing or take-off of an aircraft at an airport.
 
 Avião de passageiros e Combi (combinação). Movimentos realizados por aeronaves e helicópteros operados para operações de transporte comercial envolvendo passageiros, carga e correio.
 
-Passenger and Combi (combination) Aircraft. Movements by aircraft and helicopters operated for commercial transport operations involving passengers, freight and mail.
+Passenger and Combi (combination) Aircraft. [nome] by aircraft and helicopters operated for commercial transport operations involving passengers, freight and mail.
 
 Avião de Carga e Correio. Movimentos realizados por aeronaves e helicópteros operados para operações de transporte comercial envolvendo apenas mercadorias e/ou correio.
 
-All-Cargo and Mail Aircraft. Movements by aircraft and helicopters operated for commercial transport operations involving goods and/or mail only.
+All-Cargo and Mail Aircraft. [nome] by aircraft and helicopters operated for commercial transport operations involving goods and/or mail only.
 
 Movimentos de Transporte Aéreo. Um movimento de transporte aéreo é uma aterragem ou descolagem de uma aeronave que opera um serviço regular ou não regular.
 
-Air Transport Movements. An air transport movement is a landing or take-off of an aircraft operating a scheduled or non-scheduled service.
+Air Transport [nome]. An air transport movement is a landing or take-off of an aircraft operating a scheduled or non-scheduled service.
 
 Serviço Regular. Qualquer voo com um horário regular; qualquer voo adicional resultante de tráfego extra em serviços com horário regular.
 
@@ -3050,27 +3052,27 @@ International Movement. An international movement is a landing or take-off of an
 
 Movimento Doméstico. Um movimento doméstico é uma aterragem ou descolagem de um avião ou de um helicóptero que efetua um movimento doméstico.
 
-Domestic Movements. A domestic movement is a landing or take-off of an aircraft or a helicopter which performs a domestic movement.
+[nome]. A domestic movement is a landing or take-off of an aircraft or a helicopter which performs a domestic movement.
 
 Outros Movimentos de Aeronaves. Movimentos de aeronaves e helicópteros pertencentes a empresas com licença de táxi aéreo ou de trabalho aéreo, para um indivíduo, um aeroclube ou uma empresa cujo objetivo principal não seja o de fornecer transporte comercial de passageiros. Incluem voos de posicionamento, teste e treino de aeronaves de transportadoras aéreas, estatais e militares.
 
-Other Aircraft Movements. Movements of aircraft and helicopters belonging to companies with an air taxi or air work license, to an individual, to a flying club or to a company whose main objective is not to provide revenue passenger transport. Include positioning, test and training flights of airline, state and military aircraft.
+Other Aircraft [nome]. [nome] of aircraft and helicopters belonging to companies with an air taxi or air work license, to an individual, to a flying club or to a company whose main objective is not to provide revenue passenger transport. Include positioning, test and training flights of airline, state and military aircraft.
 
 Passageiros Comerciais. O número de passageiros transportados a título oneroso e a título não oneroso que chegam ou partem através de aviões comerciais e helicópteros num voo regular ou não regular.
 
-Commercial Passengers. The number of revenue and non-revenue passengers arriving or departing via commercial aircraft and helicopters on a scheduled or non-scheduled flight.
+Commercial [nome]. The number of revenue and non-revenue passengers arriving or departing via commercial aircraft and helicopters on a scheduled or non-scheduled flight.
 
 Passageiros processados no Terminal. O total de passageiros que terminam a sua viagem (passageiros que iniciam e terminam a sua viagem no aeroporto designado) ou que estão em transferência (passageiros que chegam e partem numa aeronave diferente, ou na mesma aeronave com números de voo diferentes. São contados duas vezes: à chegada e à partida).
 
-Terminal Passengers. Total of terminating (passengers starting and ending their trip at the designated airport) and transfer passengers (passengers arriving and departing on a different aircraft, or on the same aircraft bearing different flight numbers. They are counted TWICE: upon arrival and departure).
+Terminal [nome]. Total of terminating (passengers starting and ending their trip at the designated airport) and transfer passengers (passengers arriving and departing on a different aircraft, or on the same aircraft bearing different flight numbers. They are counted TWICE: upon arrival and departure).
 
 Passageiros em Trânsito Direto. Passageiros que chegam e partem do aeroporto num voo com o mesmo número. São contados apenas UMA VEZ, quer à chegada quer à partida.
 
-Direct Transit Passengers. Passengers who arrive at and depart from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure.
+Direct Transit [nome]. [nome] who arrive at and depart from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure.
 
 Carga. Carga é carga + correio, incluindo expresso, carregado e descarregado (à chegada ou à partida) no aeroporto. A carga inclui mercadorias, jornais, malas diplomáticas, encomendas postais e encomendas expresso. O correio inclui sacos entregues pelos serviços postais. A carga não inclui bagagem de passageiros e carga transportada em camiões.
 
-Cargo. Cargo is freight + mail, including express, loaded and unloaded (arriving or departing) at the airport. Freight comprises goods, newspapers, diplomatic bags, parcel post and express parcel. Mail comprises closed bags handed over by the postal service. Cargo does not include passenger baggage and trucked freight.
+Cargo. Cargo is freight + mail, including express, loaded and unloaded (arriving or departing) at the airport. [nome] comprises goods, newspapers, diplomatic bags, parcel post and express parcel. Mail comprises closed bags handed over by the postal service. Cargo does not include passenger baggage and trucked freight.
 
 Tráfego Doméstico. Tráfego (passageiros, carga e correio) realizado entre dois aeroportos localizados no mesmo país/território.
 
@@ -3082,15 +3084,15 @@ International Traffic. Traffic (passengers, freight and mail) performed between 
 
 Carga Carregada: Carga e carga expresso que é carregada no aeroporto declarante, com exceção do correio e das malas de passageiros.
 
-Loaded Freight: Freight and express, with the exception of mail and passenger bags, that is loaded at the reporting airport.
+[nome]: [nome] and express, with the exception of mail and passenger bags, that is loaded at the reporting airport.
 
 Carga Descarregada: Carga e carga expresso que é descarregada no aeroporto declarante, com exceção de correio e malas de passageiros.
 
-Unloaded Freight: Freight and express, with the exception of mail and passenger bags, that is unloaded at the reporting airport.
+[nome]: [nome] and express, with the exception of mail and passenger bags, that is unloaded at the reporting airport.
 
 Carga em Trânsito Direto: Carga aérea que chega e parte de um aeroporto num voo com o mesmo número. São contadas apenas UMA VEZ, quer à chegada quer à partida. A carga em trânsito não está incluída na Carga total.
 
-Transit Freight - Air freight that arrives and departs from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure. Transit freight is not included in Total cargo.
+Transit [nome] - Air freight that arrives and departs from the airport on a flight bearing the same number. They are counted only ONCE, either upon arrival or upon departure. Transit freight is not included in Total cargo.
 
 ## ANEXO XVII — (a que se refere a alínea q) do artigo 2.º)
 
@@ -3123,9 +3125,9 @@ O Formulário J deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form J must be completed on an annual basis and sent to ANAC within four months of the end of the reporting year.
 
-Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+Os aeroportos declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airports must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airports must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 DADOS A REPORTAR/DATA TO BE REPORTED
 
@@ -3145,7 +3147,7 @@ Nos casos em que a mesma entidade declarante seja solicitada a preencher o prese
 
 In cases where the same entity provides financial data for both this form and Form K (Air Navigation Services Financial Data), it is essential that any revenues, expenses or investments which are reported on both forms be clearly identified and the amounts involved shown in the “Remarks” section.
 
-RENDIMENTO POR FUNÇÃO E ITEM/INCOME BY FUNCTION AND ITEM
+RENDIMENTO POR FUNÇÃO E ITEM/[nome]
 
 Operações de tráfego aéreo (item 1)/Air traffic operations (Item 1)
 
@@ -3339,9 +3341,9 @@ O Formulário L deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form L must be completed on an annual basis and sent to ANAC within four months of the end of the reporting year.
 
-Os serviços de navegação aérea declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt) ou gravados em disco compacto. Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+Os serviços de navegação aérea declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]) ou gravados em disco compacto. Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting air navigation services must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services. (https://www.anac.pt).
+Reporting air navigation services must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services. (https://www.anac.pt).
 
 DADOS A COMUNICAR/DATA TO BE REPORTED
 
@@ -3413,7 +3415,7 @@ Afetação das despesas por função (montantes ou percentagem do total). No rep
 
 Expense allocation by function (amounts or percentages of total expenses). When reporting the allocation of total expenses for en-route services, approach and aerodrome control services, other ANS and non-aeronautical activities, approximate amounts or percentages may be given if the actual amounts are not available.
 
-PARTE III - INVESTIMENTOS BRUTOS EM ATIVOS FIXOS DURANTE O ANO, POR SERVIÇO/PART III - GROSS CAPITAL INVESTMENTS DURING THE YEAR BY SERVICE
+PARTE III - INVESTIMENTOS BRUTOS EM ATIVOS FIXOS DURANTE O ANO, POR SERVIÇO/PART III - GROSS CAPITAL [nome]
 
 O valor do ativo fixo adquirido durante o ano, em relação a cada um dos serviços providos é reportado nos items 1 a 6. No item 7, indicar a soma dos items 1 a 6.
 
@@ -3425,7 +3427,7 @@ Indicar o número de trabalhadores para cada uma das categorias indicadas e o to
 
 The number of employees, for each of the categories of personnel defined, and in total, should be reported for each of the services described. The number of staff reported should be the full time equivalent (FTE). Where breakdowns of staff by activity are difficult to provide, the “joint” column should be used and difficulties explained in the “Remarks” box below.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Administração. Pessoal alocado a trabalhos administrativos. Se o pessoal administrativo se dedica a um serviço particular, deve ser incluído na coluna relacionada com esse serviço. O pessoal administrativo geral, não alocável a um serviço particular, deve incluir-se na coluna “Agrupado”.
 
@@ -3455,7 +3457,7 @@ ATCO, outras tarefas. ATCOs que participam numa atividade que não faz parte de 
 
 ATCO other duties. An ATCO who is participating in an activity outside OPS, such as special projects, teaching at a training academy, providing instruction in a simulator, working in a full-time management position, etc.
 
-ATM (Air traffic management) (gestão do tráfego aéreo). Pessoal, instalações e serviços alocadas ao serviço do tráfego aéreo (ATS), gestão do fluxo de tráfego e gestão de espaço aéreo. Os ATS compreendem o serviço de controlo do tráfego aéreo (serviço de controlo de área, serviço de controlo de aproximação ou serviço de controlo de aeródromo), o serviço de informação de voo (incluindo o serviço de assessoria de tráfego aéreo) e serviços de alerta.
+ATM (Air traffic management) (gestão do tráfego aéreo). Pessoal, instalações e serviços alocadas ao serviço do tráfego aéreo (ATS), gestão do fluxo de tráfego e gestão de espaço aéreo. [nome] compreendem o serviço de controlo do tráfego aéreo (serviço de controlo de área, serviço de controlo de aproximação ou serviço de controlo de aeródromo), o serviço de informação de voo (incluindo o serviço de assessoria de tráfego aéreo) e serviços de alerta.
 
 ATM (air traffic management). Personnel and facilities employed to provide air traffic services (ATS), air traffic flow management and airspace management. ATS comprises air traffic control service (area control service, approach control service, or aerodrome control service), flight information service (including air traffic advisory service) and alerting service.
 
@@ -3536,7 +3538,7 @@ This form is to be completed by air navigation service providers providing area 
 
 Só devem notificar-se os voos operados com base nas regras de voo por instrumentos (IFR) e voos cujos planos tenham sido registados no(s) centro(s) de controlo de área ou região(ões) de informação de voo. Os voos devem notificar-se separadamente, por cada FIR/UIR que atravessem.
 
-Only instrument flight rules (IFR) flights and flights for which flight plans have been filed with the respective area control centre(s) or flight information centre(s) should be reported. Flights should be counted separately for each FIR/UIR through which they move.
+Only instrument flight rules (IFR) flights and flights for which flight plans have been filed with the respective area control centre(s) or flight information centre(s) should be reported. [nome] should be counted separately for each FIR/UIR through which they move.
 
 Os dados reportados devem corresponder ao ano civil, isto é, de janeiro a dezembro, exceto se for mais conveniente reportar um diferente período anual (por exemplo, o ano fiscal, se este for diferente do ano civil).
 
@@ -3548,11 +3550,11 @@ O Formulário L deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form L must be completed on an annual basis and sent to ANAC within two months of the end of the reporting year.
 
-Os serviços de navegação aérea declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt) ou gravados em disco compacto. Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+Os serviços de navegação aérea declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]) ou gravados em disco compacto. Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da Internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting air navigation services must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services. (https://www.anac.pt).
+Reporting air navigation services must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services. (https://www.anac.pt).
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos civis domésticos. Todos os voos civis, incluindo os voos da aviação geral (GA), realizados totalmente dentro do território nacional exceto os voos realizados por aeronaves Estatais para fins alheios ao civil e que devem notificar-se na coluna d - Outros voos.
 
@@ -3576,7 +3578,7 @@ Domestic. A flight stage not classifiable as international. Domestic flight stag
 
 Voos IFR. Voos realizados em conformidade com as regras de voo por instrumentos.
 
-IFR flights. Flights conducted in accordance with instrument flight rules.
+IFR flights. [nome] conducted in accordance with instrument flight rules.
 
 Voos civis internacionais. Todos os voos internacionais de transporte aéreo civil incluindo os voos internacionais da aviação geral (IGA).
 
@@ -3623,9 +3625,9 @@ O Formulário M deve ser preenchido numa base anual e enviado à ANAC no prazo d
 
 Form M must be completed on an annual basis and sent to ANAC within one month of the end of the reporting year.
 
-As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico (dre.dee@anac.pt). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
+As transportadoras aéreas declarantes devem fornecer os elementos solicitados em formato eletrónico, via correio eletrónico ([número]). Uma cópia eletrónica deste formulário e correspondentes instruções podem ser obtidos no sítio da internet da ICAO (https://www.icao.int/statistics-programme), solicitados ao Secretariado da ICAO ou aos serviços da ANAC (https://www.anac.pt).
 
-Reporting airlines must provide the requested items in electronic format, via e-mail (dre.dee@anac.pt). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
+Reporting airlines must provide the requested items in electronic format, via e-mail ([número]). An electronic copy of this form and corresponding instructions can be obtained from the ICAO website (https://www.icao.int/statistics-programme), requested from the ICAO Secretariat or ANAC services (https://www.anac.pt).
 
 CONFIDENCIALIDADE/CONFIDENTIALITY
 
@@ -3675,7 +3677,7 @@ To convert aircraft passenger loads into weight loads, the number of revenue pas
 
 O transporte de carga deve incluir a correio expresso e as malas diplomáticas.
 
-Freight shall include express and diplomatic bags.
+[nome] shall include express and diplomatic bags.
 
 O transporte de correio deve incluir toda a correspondência e outros objetos enviados por uma administração postal para ser entregue a outra administração postal.
 
@@ -3729,7 +3731,7 @@ Percentagem de biocombustíveis (serviços totais) (coluna o). Indicar a percent
 
 Per cent of biofuels (total services) (Column o). The share of biofuels in total fuel uplift should be given for total services (international and domestic, scheduled and non-scheduled excluding on-demand flights). It can be calculated, for instance, from the fuel purchase records, which indicate the biomass fraction and net caloric value of the fuel.
 
-DEFINIÇÕES/DEFINITIONS OF TERMS USED
+DEFINIÇÕES/[nome]
 
 Voos de táxi aéreo comerciais. Os voos a pedido, não regulares e a curto prazo, para o transporte aéreo de passageiros, carga ou correio, ou qualquer combinação dos mesmos, a título oneroso e habitualmente realizados em aeronaves mais pequenas, incluindo helicópteros (normalmente não mais de 30 lugares). Esta definição inclui quaisquer voos de posicionamento necessários para a prestação do serviço.
 
@@ -3753,7 +3755,7 @@ Code sharing. The use of the flight designator code of one air carrier on a serv
 
 Distâncias. As grandes distâncias circulares de aeroporto a aeroporto devem ser usadas em todos os items que envolvam cálculos de distância (items 1, 6, 7, 9, 10, 12, 17, 18, 19 e 20). As distâncias podem ser calculadas usando a Distância do Grande Círculo que é definida como a distância mais curta entre quaisquer dois pontos na superfície da Terra que deve ser aproximada usando a fórmula de distância de Vincenty associada ao Sistema Geodésico Mundial - 1984 (WGS 84) adotada pela ICAO e referida no Anexo 15 da Convenção de Chicago. A latitude e longitude de cada aeródromo podem ser retiradas dos dados publicados na Publicação de Informação Aeronáutica (AIP).
 
-Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the Great Circle Distance which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either from aerodrome data published in Aeronautical Information Publication (AIP).
+Distances. Aerodrome-to-aerodrome great circle distances should be used in all items involving distance computations (Items 1, 6, 7, 9, 10, 12, 17, 18, 19 and 20). Distances can be calculated using the [nome] which is defined as the shortest distance between any two points on the surface of the Earth which should be approximated using the Vincenty distance formula associated with the World Geodesic System - 1984 (WGS 84) adopted by ICAO and referred to in Annex 15 to the Chicago Convention. The latitude and longitude of aerodromes can be taken either from aerodrome data published in [nome] (AIP).
 
 Etapa de voo. Uma etapa de voo corresponde à operação de uma aeronave desde a sua descolagem até à aterragem seguinte. Uma etapa de voo é classificada como doméstica ou internacional de acordo com as seguintes definições:
 
@@ -3811,7 +3813,7 @@ Notas/Notes:
 
 2 - This definition excludes, for example, a) persons travelling free; b) persons travelling at a fare or discount available only to employees of air carriers or their agents or only for travel on business for the carriers; c) infants who do not occupy a seat.
 
-UNIDADES DE MEDIDA/UNITS OF MEASUREMENT
+UNIDADES DE MEDIDA/[nome]
 
 Reporte todas as distâncias e pesos de acordo com o sistema métrico, utilizando os seguintes fatores de conversão (sistema de pés/libras para o sistema métrico):/Report all distance and weight items according to the metric system using the following conversion factors (foot/pound system to metric system):
 

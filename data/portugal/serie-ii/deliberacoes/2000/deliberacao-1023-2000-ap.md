@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1023/2000 - AP. - Por deliberação de 9 de Março de 2000 do presidente do conselho de administração do Hospital de São João e despacho de 8 de Maio de 2000 da directora de serviço de Saúde desta Sub-Região de Saúde do Porto, ao abrigo do n.º 2 do artigo 41.º do Código de Processo Administrativo:
 
-Maria José Ferreira Gomes, enfermeira, nível 1 - autorizada a acumulação de funções e o início das mesmas, com efeitos a partir de 17 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira, nível 1 - autorizada a acumulação de funções e o início das mesmas, com efeitos a partir de 17 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 2 de Junho de 2000. - A Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

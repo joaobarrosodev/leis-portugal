@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 7/2001 (2.ª série) - AP
 
-Declaração n.º 7/2001 (2.ª série) - AP. - Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como reitor da Universidade Católica Portuguesa, para um mandato no quadriénio de 2000-2004, o Doutor Manuel António Garcia Braga da Cruz.
+Declaração n.º 7/2001 (2.ª série) - AP. - Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como reitor da Universidade Católica Portuguesa, para um mandato no quadriénio de 2000-2004, o Doutor [nome].
 
 4 de Dezembro de 2000. - O Director-Geral, Manuel Brandão Alves.

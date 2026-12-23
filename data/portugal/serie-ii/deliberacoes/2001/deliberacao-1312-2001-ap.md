@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1312/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 1 de Junho de 2001:
 
-Dora Cristina Ferreira Salvador, técnica de análises clínicas e de saúde pública de 2.ª classe, do quadro do Instituto Português do Sangue, em regime de horário acrescido, quarenta e duas horas semanais (requisitada no Hospital de Santa Marta) - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe do quadro do Hospital de Santa Marta, em regime de horário acrescido (quarenta e duas horas semanais), considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome], técnica de análises clínicas e de saúde pública de 2.ª classe, do quadro do Instituto Português do Sangue, em regime de horário acrescido, quarenta e duas horas semanais (requisitada no Hospital de Santa Marta) - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe do quadro do Hospital de Santa Marta, em regime de horário acrescido (quarenta e duas horas semanais), considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
-Ruth Maria da Silva dos Santos Lopes, técnica de análises clínicas e de saúde pública, do quadro do Hospital de São Francisco Xavier - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome], técnica de análises clínicas e de saúde pública, do quadro do Hospital de São Francisco Xavier - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

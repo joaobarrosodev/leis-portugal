@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,7 +265,7 @@ Espaço Idade D'Ouro de Ponte Real, Gondomar (S. Cosme);
 
 Espaço Idade D'Ouro de Rio Tinto;
 
-Espaço Idade D'Ouro de Valbom;
+Espaço Idade D'Ouro [nome];
 
 Outros Espaços que o Município entenda integrar.
 

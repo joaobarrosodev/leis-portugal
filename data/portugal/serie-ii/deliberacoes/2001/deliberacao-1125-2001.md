@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1125/2001
 
-Deliberação n.º 1125/2001. - Por deliberação de 1 de Março de 2001, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Prolixan 600, pó e solvente injectável, 535,8 mg/ml, consubstanciada nos n.os 9642504, 9642512 e 9642520, cujo titular era a firma Sociedade J. Neves, Lda.
+Deliberação n.º 1125/2001. - Por deliberação de 1 de Março de 2001, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Prolixan 600, pó e solvente injectável, 535,8 mg/ml, consubstanciada nos n.os [número], [número] e [número], cujo titular era a firma Sociedade [nome], Lda.
 
 A referida deliberação enferma, contudo, de um erro, dado que o número de registo relativo àquele medicamento é o 8642405.
 
 Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o conselho de administração do INFARMAED delibera rectificar a deliberação de 1 de Março de 2001, passando a referir-se ao número de registo 8642405.
 
-17 de Maio de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves,vogal.
+17 de Maio de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - [nome],vogal.

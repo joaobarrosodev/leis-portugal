@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1608,7 +1610,7 @@ Resolução alternativa de litígios
 
 Rua D. Afonso Henriques, 1, 4700-030 Braga,
 
-Telefone: 253 619 107;
+Telefone: [número];
 
 E-mail: geral@cniacc.pt..
 
@@ -1928,6 +1930,6 @@ Ficha de entrega de pneus usados
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/10/207000000/0058600624.pdf)
 
-18 de agosto de 2020. - A Responsável pela Direção Administrativa e Financeira, Susana Cristina Ildefonso Marques.
+18 de agosto de 2020. - A Responsável pela Direção Administrativa e Financeira, [nome].
 
 313503829

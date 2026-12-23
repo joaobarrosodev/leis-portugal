@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ Quadro de correspondência
 | 525 | Construção e Reparação de Veículos a Motor | 481 | Ciências Informáticas |
 | 541 | Indústrias Alimentares | 520 | Engenharia e Técnicas Afins |
 | 542 | Indústrias do Têxtil, Vestuário, Calçado e Couro | 521 | Metalurgia e Metalomecânica |
-| 543 | Materiais (Indústria da Madeira, Cortiça, Papel, Plástico, Vidro e outros) | 522523524525529 | Eletricidade e EnergiaEletrónica e AutomaçãoTecnologia dos Processos QuímicosConstrução e Reparação de Veículos a MotorEngenharia e Técnicas Afins - programas não classificados noutra área de formação |
+| 543 | Materiais (Indústria da Madeira, Cortiça, Papel, Plástico, Vidro e outros) | 522523524525529 | Eletricidade e [nome] a MotorEngenharia e Técnicas Afins - programas não classificados noutra área de formação |
 | 544 | Indústrias Extrativas |  |  |
 | 581 | Arquitetura e Urbanismo |  |  |
 | 582 | Construção Civil e Engenharia Civil |  |  |
@@ -232,7 +234,7 @@ Quadro de correspondência
 | 347 | Enquadramento na Organização/Empresa | 420 | Ciências da Vida |
 | 522 | Eletricidade e Energia | 421 | Biologia e Bioquímica |
 | 523 | Eletrónica e Automação | 422 | Ciências do Ambiente |
-| 524541621622623624850861862 | Tecnologia dos Processos QuímicosIndústrias AlimentaresProdução Agrícola e AnimalFloricultura e JardinagemSilvicultura e CaçaPescasProteção do AmbienteProteção de Pessoas e BensSegurança e Higiene no Trabalho | 429 | Ciências da Vida - programas não classificados noutra área de formação |
+| 524541621622623624850861862 | Tecnologia dos Processos [nome] no Trabalho | 429 | Ciências da Vida - programas não classificados noutra área de formação |
 | 443 | Ciências da Terra |  |  |
 | 524 | Tecnologia dos Processos Químicos |  |  |
 | 541 | Indústrias Alimentares |  |  |
@@ -253,7 +255,7 @@ Quadro de correspondência
 | 724 | Ciências Dentárias | 421 | Biologia e Bioquímica |
 | 725 | Tecnologias de Diagnóstico e Terapêutica | 429 | Ciências Forenses |
 | 727 | Ciências Farmacêuticas | 524 | Tecnologia dos Processos Químicos |
-| 729 | Saúde - programas não classificados noutra área de formação | 640720721723724725726727 | Ciências VeterináriasSaúdeMedicinaEnfermagemCiências DentáriasTecnologias de Diagnóstico e TerapêuticaTerapia e ReabilitaçãoCiências Farmacêuticas |
+| 729 | Saúde - programas não classificados noutra área de formação | 640720721723724725726727 | Ciências [nome] |
 | 761 | Serviços de Apoio a Crianças e Jovens |  |  |
 | 762 | Trabalho Social e Orientação |  |  |
 | 813 | Desporto |  |  |

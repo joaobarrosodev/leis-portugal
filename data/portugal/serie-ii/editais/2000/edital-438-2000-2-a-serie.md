@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 438/2000 (2.ª série)
 
-Edital n.º 438/2000 (2.ª série). - O Prof. Doutor Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
+Edital n.º 438/2000 (2.ª série). - O Prof. [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
 
 1 - Autorizado por seu despacho de 1 de Junho de 2000, se encontra aberto, pelo prazo de 30 dias a contar da publicação no Diário da República, concurso documental para o recrutamento de um professor-adjunto para a área científica de Educação Visual e Tecnológica, Departamento de Artes, para integrar o corpo docente da Escola Superior de Educação deste Instituto Politécnico.
 
@@ -154,13 +156,13 @@ d) Residir na região.
 
 10 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Luís Manuel Leitão Canotilho, professor-coordenador e presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Presidente - [nome], professor-coordenador e presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
 Vogais:
 
-Maria Helena Pires César Canotilho, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Bragança.
+[nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
-Acácio Rodrigues de Carvalho, professor-adjunto da Escola Superior de Educação do Porto.
+[nome], professor-adjunto da Escola Superior de Educação do Porto.
 
 11 - A apresentação das candidaturas é feita directamente no Instituto Politécnico de Bragança, ou serão enviadas pelo correio, registadas com aviso de recepção, para o Instituto Politécnico de Bragança, Quinta de Santa Apolónia, apartado 38, 5300 Bragança.
 

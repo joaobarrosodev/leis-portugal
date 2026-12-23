@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2255935:por
 title: Portaria n.º 373/2008
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TABST 064850-H, Manuel Maria Perdigão Giga Fernandes
+summary: Promoção ao posto de MAJ do CAP TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ Quadro de Oficiais TABST
 
 Major:
 
-CAP TABST Q 064850-H, Manuel Maria Perdigão Giga Fernandes - BA5.
+CAP TABST Q [número], [nome] - BA5.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TABST 040455-B, Artur Agostinho Ferrão De Figueiredo, verificada em 29 de Janeiro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TABST [número], [nome], verificada em 29 de Janeiro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 29JAN08.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TABST 074359-D, ...João Manuel Franco Rocha.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TABST [número], ...[nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do nº 1 do artigo 12º do Decreto-Lei nº 328/99, de 18 de Agosto.
 
-29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

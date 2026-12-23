@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:161386553:por
 title: Declaração n.º 37/2021
 short_title: null
-summary: Renovação da nomeação da Dr.ª Sofia de Campos Coelho como juíza de paz no Julgado de Paz de Lisboa
+summary: Renovação da nomeação da Dr.ª [nome] como juíza de paz no Julgado de Paz de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr
 
 A requerente exerce funções de juíza de paz desde 5 de abril de 2004. Os elementos disponíveis no Conselho dos Julgados de Paz, relativos ao serviço prestado pela requerente no último quinquénio nos Julgados de Paz de Sintra e Lisboa, permitem inequivocamente reconhecer, nos aspetos quantitativo e qualitativo do desempenho, a sua aptidão para o exercício das funções de Juíza de Paz.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz, por deliberação de 25 de março de 2021, decidiu renovar a nomeação da Dr.ª Sofia de Campos Coelho, como juíza de paz no Julgado de Paz de Lisboa, com efeitos reportados a 5 de abril de 2021.
+Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz, por deliberação de 25 de março de 2021, decidiu renovar a nomeação da Dr.ª [nome], como juíza de paz no Julgado de Paz de Lisboa, com efeitos reportados a 5 de abril de 2021.
 
 Sem necessidade de nova posse.
 

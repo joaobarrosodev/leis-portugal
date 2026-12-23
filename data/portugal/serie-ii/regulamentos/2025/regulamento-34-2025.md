@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:902718883:por
 title: Regulamento n.º 34/2025
 short_title: null
-summary: Aprova o Regulamento da Biblioteca Municipal Almeida Faria de Montemor-o-Novo.
+summary: Aprova o Regulamento da Biblioteca Municipal Almeida [nome]-o-Novo.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Regulamento n.º 34/2025
 
-Regulamento da Biblioteca Municipal Almeida Faria de Montemor-o-Novo
+Regulamento da Biblioteca Municipal Almeida [nome]-o-Novo
 
-Olímpio Manuel Vidigal Galvão, Presidente da Câmara Municipal de Montemor-o-Novo, torna público, que após consulta pública e recolha de sugestões, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, no uso da competência referida na alínea g) do n.º 1 do artigo 25.º, conjugada com a alínea k) do n.º 1 do artigo 33.º do anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que a Assembleia Municipal de Montemor-o-Novo, na sua sessão ordinária realizada no dia 29 de abril de 2022, sob proposta da Câmara Municipal, tomada em reunião de 20 de abril de 2022, aprovou por unanimidade, o Regulamento da Biblioteca Municipal Almeida Faria de Montemor-o-Novo, que entrará em vigor no dia seguinte ao da sua publicação no Diário da República.
+Olímpio Manuel Vidigal Galvão, Presidente da Câmara Municipal de Montemor-o-Novo, torna público, que após consulta pública e recolha de sugestões, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, no uso da competência referida na alínea g) do n.º 1 do artigo 25.º, conjugada com a alínea k) do n.º 1 do artigo 33.º do anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que a Assembleia Municipal de Montemor-o-Novo, na sua sessão ordinária realizada no dia 29 de abril de 2022, sob proposta da Câmara Municipal, tomada em reunião de 20 de abril de 2022, aprovou por unanimidade, o Regulamento da Biblioteca Municipal Almeida [nome]-o-Novo, que entrará em vigor no dia seguinte ao da sua publicação no Diário da República.
 
 19 de dezembro de 2024. - O Presidente da Câmara Municipal de Montemor-o-Novo, Olímpio Manuel Vidigal Galvão.
 
@@ -112,7 +114,7 @@ As bibliotecas são, no contexto emergente da Sociedade de Informação e do Con
 
 As necessidades de informação e de conhecimento e a proliferação dos diferentes suportes documentais levam as bibliotecas de hoje a grandes desafios e a atualizações constantes.
 
-Assim, o Regulamento da Biblioteca Municipal Almeida Faria de Montemor-o-Novo que aqui se apresenta, pretende, por um lado, responder às atuais necessidades de funcionamento deste equipamento cultural.
+Assim, o Regulamento da Biblioteca Municipal Almeida [nome]-o-Novo que aqui se apresenta, pretende, por um lado, responder às atuais necessidades de funcionamento deste equipamento cultural.
 
 Por outro lado, a criação da Rede Intermunicipal de Bibliotecas do Alentejo Central (RIBAC), que surgiu do Acordo de Cooperação firmado em 25 de Julho de 2017 entre a Comunidade Intermunicipal do Alentejo Central, a Direção-Geral do Livro, dos Arquivos e das Bibliotecas e a Biblioteca Pública de Évora e que integra as Bibliotecas Municipais de Alandroal, Arraiolos, Borba, Estremoz, Montemor-o-Novo, Mourão, Portel, Redondo, Reguengos de Monsaraz, Vendas Novas e Viana do Alentejo, bem como o Município de Mora e a Biblioteca Pública de Évora e cujos objetivos são, designadamente, fomentar a cooperação e colaboração entre as bibliotecas da RIBAC, permitindo a partilha de recursos e serviços entre estas bem como a prestação de serviços em rede a todos os utilizadores das bibliotecas da RIBAC, fundamenta, igualmente, a elaboração deste Regulamento.
 
@@ -124,7 +126,7 @@ O presente regulamento é elaborado ao abrigo do disposto do n.º 7 do artigo 11
 
 ###### Artigo 2.º — Âmbito
 
-O presente regulamento define as condições de funcionamento e utilização da Biblioteca Municipal Almeida Faria de Montemor-o-Novo, doravante referida como BMAF.
+O presente regulamento define as condições de funcionamento e utilização da Biblioteca Municipal Almeida [nome]-o-Novo, doravante referida como BMAF.
 
 ###### Artigo 3.º — Definições
 

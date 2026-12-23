@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 590/2003
 
-Deliberação n.º 590/2003. - O conselho de direcção do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar nas Dr.ªs Alice da Conceição Zamora Lúzio, Alexandra Maria Machado Sousa Almeida e Luísa Mateus os seguintes poderes, a exercer, respectivamente, no âmbito da função de coordenação dos serviços do Instituto nas regiões de saúde do Norte, Centro e Algarve, que lhes foram atribuídas:
+Deliberação n.º 590/2003. - O conselho de direcção do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar nas Dr.ªs [nome], [nome] os seguintes poderes, a exercer, respectivamente, no âmbito da função de coordenação dos serviços do Instituto nas regiões de saúde do Norte, Centro e Algarve, que lhes foram atribuídas:
 
 1) Autorizar o uso do automóvel próprio nas deslocações em serviço que se mostrem indispensáveis, desde que se encontrem reunidos os pressupostos enunciados no artigo 20.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril;
 

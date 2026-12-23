@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1976550:por
 title: Portaria n.º 185/2014
 short_title: null
-summary: Portaria de ingresso no quadro do ALFG ADMAER 135395-A, Nélson Brandão Ferreira
+summary: Portaria de ingresso no quadro do ALFG ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Quadro de Oficiais ADMAER
 
-ALFG ADMAER 135395 A Nélson Brandão Ferreira DFFA
+ALFG ADMAER [número] A [nome]
 
 2 - Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

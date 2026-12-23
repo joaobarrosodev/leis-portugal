@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,7 +294,7 @@ a) No caso de empresas constituídas antes de 1 de janeiro de 2022, declaraçõe
 
 b) Sendo o caso, balanço intercalar, à data da candidatura, certificado por contabilista certificado, para verificação da situação líquida;
 
-c) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social 20003562314;
+c) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social [número];
 
 d) Código de acesso à certidão permanente de registo comercial;
 

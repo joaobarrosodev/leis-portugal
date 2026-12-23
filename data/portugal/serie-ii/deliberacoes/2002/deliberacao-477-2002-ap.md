@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 477/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 27 de Junho de 2001:
 
-Esmeralda da Conceição Ferreira - contratada ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renováel por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de auxiliar de apoio e vigilância, remuneração correspondente ao índice 134 do grupo de pessoal auxiliar, com início em 2 de Outubro de 2001. (Isenta de visto do Tribunal de Contas.)
+[nome] - contratada ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renováel por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de auxiliar de apoio e vigilância, remuneração correspondente ao índice 134 do grupo de pessoal auxiliar, com início em 2 de Outubro de 2001. (Isenta de visto do Tribunal de Contas.)
 
 18 de Janeiro de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

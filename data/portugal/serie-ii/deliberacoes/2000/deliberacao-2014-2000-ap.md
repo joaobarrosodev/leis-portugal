@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 2014/2000 - AP. - Por deliberação do conselho de administração de 11 de Outubro de 2000:
 
-Ermelinda Maria do Nascimento Augusto Ribeiro Couto - nomeada provisoriamente operadora de lavandaria do quadro deste hospital, após concurso externo geral de ingresso, a partir da data da posse.
+[nome] - nomeada provisoriamente operadora de lavandaria do quadro deste hospital, após concurso externo geral de ingresso, a partir da data da posse.
 
-Rosa Pires Moço Sebastião e Maria Manuel Cachola Carapuça Baioneta - nomeadas provisoriamente auxiliares de apoio e vigilância do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
+[nome] - nomeadas provisoriamente auxiliares de apoio e vigilância do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
 
-Fernanda Maria Fernandes da Silva, Ana Paula Silva Orelha, Timorete Noronha Gomes da Silva Raimundo, Maria Fernanda Cardoso dos Santos Branquinho Arruda Reis e Teresa Maria Ramos - nomeadas provisoriamente auxiliares de acção médica do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
+[nome], [nome], [nome], [nome] - nomeadas provisoriamente auxiliares de acção médica do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
 
-Vítor Hugo Fonseca Soeiro - contratado como técnico superior de serviço social, estagiário, em regime de contrato administrativo de provimento, por um período de um ano, passando a vencer pelo escalão 1, índice 310, com efeitos a partir de 1 de Novembro de 2000.
+[nome] - contratado como técnico superior de serviço social, estagiário, em regime de contrato administrativo de provimento, por um período de um ano, passando a vencer pelo escalão 1, índice 310, com efeitos a partir de 1 de Novembro de 2000.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

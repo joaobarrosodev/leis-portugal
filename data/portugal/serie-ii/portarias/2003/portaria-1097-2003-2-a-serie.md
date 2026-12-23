@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Portaria n.º 1097/2003 (2.ª série). - Considerando o disposto nos n.os 2, alínea a), 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria da Graça Raposeiro Morais, pertencente ao quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, exerceu as funções de chefe de divisão de Organização e Modernização Administrativa do extinto Centro Regional de Segurança Social do Centro, de forma ininterrupta, desde 16 de Outubro de 1996 até 30 de Maio de 2001, reunindo os requisitos legais para provimento na categoria de técnico superior principal:
+Considerando que a licenciada [nome], pertencente ao quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, exerceu as funções de chefe de divisão de Organização e Modernização Administrativa do extinto Centro Regional de Segurança Social do Centro, de forma ininterrupta, desde 16 de Outubro de 1996 até 30 de Maio de 2001, reunindo os requisitos legais para provimento na categoria de técnico superior principal:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Segurança Social e do Trabalho, o seguinte:
 

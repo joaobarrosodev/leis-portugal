@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ Presidente - Maria Gabriela do Nascimento Martins Cavaco Calado, presidente do c
 
 Vogais efectivos:
 
-1.º Graça Maria Feio da Gama Pereira Antunes de Carvalho, professora-coordenadora, presidente do conselho directivo da Escola Superior de Enfermagem de Portalegre.
+1.º [nome], professora-coordenadora, presidente do conselho directivo da Escola Superior de Enfermagem de Portalegre.
 
-2.º Maria de Lurdes Esteves Asseiro da Luz, professora-coordenadora, presidente do conselho directivo da Escola Superior de Enfermagem de Santarém.
+2.º [nome], professora-coordenadora, presidente do conselho directivo da Escola Superior de Enfermagem de Santarém.
 
-3.º Otília Maria Teixeira Fernandes, professora-coordenadora, vice-presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende.
+3.º [nome], professora-coordenadora, vice-presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
-4.º Maria Fernanda Gaspar Brites, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+4.º [nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-1.º Ana Maria Baptista Oliveira Dias Malva Vaz, professora-coordenadora, directora da Escola Superior de Enfermagem Dr. Lopes Dias.
+1.º [nome], professora-coordenadora, directora da Escola Superior de Enfermagem Dr. [nome].
 
-2.º Maria de Lourdes Fonseca Agostinho Polido Mourato, professora-coordenadora, presidente do conselho científico da Escola Superior de Enfermagem de Portalegre.
+2.º [nome], professora-coordenadora, presidente do conselho científico da Escola Superior de Enfermagem de Portalegre.
 
 17 - No caso de impedimento, o presidente do júri é substituído pelo 1.º vogal efectivo, passando, nesta circunstância, os vogais efectivos a três elementos.
 

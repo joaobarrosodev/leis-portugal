@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,16 +136,16 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Dr.ª Maria Manuela Costa Neves Figueiredo, professora associada do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Dr.ª [nome], professora associada do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Dr. José Rodrigues Dias, professor associado com agregação da Universidade de Évora.
+Dr. [nome], professor associado com agregação da Universidade de Évora.
 
-Dr. Ilídio Adérito Barreiras Fonseca, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+Dr. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 Vogais suplentes:
 
-Doutor João Carlos David Vieira, professor associado da Universidade de Aveiro.
+Doutor [nome], professor associado da Universidade de Aveiro.
 
-Dr.ª Júlia Alberta de Almeida Martins Mendes Valério, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+Dr.ª [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 12 de Setembro de 2003. - O Presidente, José Manuel Torres Farinha.

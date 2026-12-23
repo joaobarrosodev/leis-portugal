@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Edital n.º 597/2005 (2.ª série) - AP
 
-Edital n.º 597/2005 (2.ª série) - AP. - Para os devidos efeitos torna-se público que a Junta de Freguesia de Caldelas, em sua reunião ordinária realizada em 7 de Setembro de 2005, deliberou por unanimidade, nos termos do disposto na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir menção de mérito excepcional, nos termos da alínea b) do n.º 4 do artigo 30.º do decreto-lei atrás mencionado para promoção na respectiva carreira independentemente de concurso à funcionária Maria Rosa das Neves Rodrigues, assistente administrativa principal, posicionada no escalão 3, índice 244, promovida a assistente administrativa especialista, escalão 1, índice 269. Esta deliberação foi tomada de acordo com os termos do n.º 5 do artigo 3.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, e ratificada por unanimidade pela Assembleia de Freguesia, na sua sessão ordinária realizada em 28 de Setembro de 2005. Para efeitos do n.º 6 do artigo 30.º do já citado diploma legal, a seguir se enumeram os motivos da atribuição: A funcionária acima referida está na categoria de assistente administrativo principal e desempenha funções inerentes à categoria de administrativo especialista. A funcionária deve tomar posse da nova categoria no prazo de 20 dias após publicação deste aviso no Diário da República.
+Edital n.º 597/2005 (2.ª série) - AP. - Para os devidos efeitos torna-se público que a Junta de Freguesia de Caldelas, em sua reunião ordinária realizada em 7 de Setembro de 2005, deliberou por unanimidade, nos termos do disposto na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir menção de mérito excepcional, nos termos da alínea b) do n.º 4 do artigo 30.º do decreto-lei atrás mencionado para promoção na respectiva carreira independentemente de concurso à funcionária [nome], assistente administrativa principal, posicionada no escalão 3, índice 244, promovida a assistente administrativa especialista, escalão 1, índice 269. Esta deliberação foi tomada de acordo com os termos do n.º 5 do artigo 3.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, e ratificada por unanimidade pela Assembleia de Freguesia, na sua sessão ordinária realizada em 28 de Setembro de 2005. Para efeitos do n.º 6 do artigo 30.º do já citado diploma legal, a seguir se enumeram os motivos da atribuição: A funcionária acima referida está na categoria de assistente administrativo principal e desempenha funções inerentes à categoria de administrativo especialista. A funcionária deve tomar posse da nova categoria no prazo de 20 dias após publicação deste aviso no Diário da República.
 
 16 de Outubro de 2005. - O Presidente, Carlos Manuel Remísio Dias de Castro.

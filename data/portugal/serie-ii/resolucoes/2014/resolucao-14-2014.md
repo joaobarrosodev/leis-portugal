@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Os membros do conselho são nomeados por resolução do Conselho de Ministros, s
 
 Nos termos do n.º 1 do artigo 13.º dos Estatutos da Autoridade da Concorrência, o mandato dos membros do conselho tem a duração de cinco anos, renovável uma vez em conformidade com o disposto no n.º 2 daquele preceito legal.
 
-Considerando que através da [Resolução n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/resolucao/22-2013-1660827), de 14 de agosto, publicada no Diário da República, n.º 166, 2.ª série, de 29 de agosto, foram nomeados António Júlio Leitão Ferreira Gomes e Nuno Rocha de Carvalho, para os cargos, respetivamente, de presidente e vogal do conselho da Autoridade da Concorrência.
+Considerando que através da [Resolução n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/resolucao/22-2013-1660827), de 14 de agosto, publicada no Diário da República, n.º 166, 2.ª série, de 29 de agosto, foram nomeados [nome], para os cargos, respetivamente, de presidente e vogal do conselho da Autoridade da Concorrência.
 
-Considerando que nos termos da referida resolução, e de acordo com o disposto nos artigos 13.º e 15.º do Estatuto da Autoridade da Concorrência, não obstante o termo do mandato, foi mantido em exercício de funções, até à sua efetiva substituição, o vogal Jaime Serrão Andrez, a presente resolução procede à nomeação de um vogal da Autoridade da Concorrência em substituição do referido vogal.
+Considerando que nos termos da referida resolução, e de acordo com o disposto nos artigos 13.º e 15.º do Estatuto da Autoridade da Concorrência, não obstante o termo do mandato, foi mantido em exercício de funções, até à sua efetiva substituição, o vogal [nome], a presente resolução procede à nomeação de um vogal da Autoridade da Concorrência em substituição do referido vogal.
 
 Foi ouvida, nos termos do n.º 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, a Comissão de Recrutamento e Seleção para a Administração Pública, que se pronunciou favoravelmente sobre a nomeação constante da presente resolução.
 
@@ -125,42 +127,6 @@ Nos termos do n.º 2 do artigo 12.º dos Estatutos da Autoridade da Concorrênci
 
 ## ANEXO — Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: Maria João Laureano Melícias Duarte
-
-Data de Nascimento: [data]
-
-Naturalidade: Lisboa, Portugal
-
-2 - Formação Académica:
-
-2007-2008 - Master of Laws (LL.M.) in Trade Regulation, pela Universidade de Nova Iorque, E.U.A.
-
-2006-2007 - Master of Arts (M.A.) in EU Competition Law, pelo King's College, Universidade de Londres
-
-2006 - Advanced Course in EU Law, pelo King's College, Universidade de Londres
-
-2005 - Competition Law Course, Downing College, Cambridge
-
-2002-2003 - Pós-Graduação em EC Competition Law, pelo King's College, Universidade de Londres
-
-1994-1999 - Licenciatura em Direito, pela Faculdade de Direito da Universidade de Lisboa
-
-3 - Atividade Profissional:
-
-2012-presente - Referendária junto do Tribunal de Justiça da União Europeia, Luxemburgo
-
-2008-presente - Docente no módulo de Regras de Concorrência, ISEG - Instituto Superior de Economia e Gestão, Lisboa
-
-2007-2008 - Research Assistant convidada em Antitrust e EU Economic Law, Universidade de Nova Iorque, E.U.A.
-
-2007-2012 - Associada Sénior da área de Direito Europeu e da Concorrência da PLMJ - Sociedade de Advogados RL, Lisboa
-
-2002-2006 - Associada da área de Direito Europeu e da Concorrência da PLMJ - Sociedade de Advogados RL, Lisboa
-
-1999-2002 - Advogada-estagiária da PLMJ - Sociedade de Advogados RL, Lisboa
-
-1999-2002 - Inscrita no Centro Distrital de Lisboa da Ordem dos Advogados desde janeiro de 2002
+[…]
 
 207765377

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +95,17 @@ Onde se lê:
 
 «[Louvor n.º 976/2025](https://diariodarepublica.pt/dr/detalhe/louvor/976-2025-921978971)
 
-Sumário: Concede louvor a Pedro Gonçalo dos Santos Rosa, técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
+Sumário: Concede louvor a [nome], técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
 
-Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a Pedro Gonçalo dos Santos Rosa, técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.»
+Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a [nome], técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.»
 
 deve ler-se:
 
 «[Louvor n.º 976/2025](https://diariodarepublica.pt/dr/detalhe/louvor/976-2025-921978971)
 
-Sumário: Concede louvor a Pedro Miguel Nunes Gonçalves da Rosa, técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
+Sumário: Concede louvor a [nome], técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
 
-Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a Pedro Miguel Nunes Gonçalves da Rosa, técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.»
+Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a [nome], técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.»
 
 2 - Por tal se considerar adequado, procede-se à republicação integral do ato original, na sua versão corrigida, como anexo i à presente declaração de retificação.
 
@@ -113,9 +115,9 @@ Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento
 
 [Louvor n.º 976/2025](https://diariodarepublica.pt/dr/detalhe/louvor/976-2025-921978971)
 
-Sumário: Concede louvor a Pedro Miguel Nunes Gonçalves da Rosa, técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
+Sumário: Concede louvor a [nome], técnico especialista no Gabinete do Secretário de Estado Adjunto e do Orçamento.
 
-Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a Pedro Miguel Nunes Gonçalves da Rosa, técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.
+Ao cessar as minhas funções como Secretário de Estado Adjunto e do Orçamento, presto público louvor a [nome], técnico especialista do meu Gabinete, pelo rigor, dedicação e competência que demonstrou no desempenho das suas funções.
 
 Responsável pelo acompanhamento da área governativa da economia e pela gestão dos temas ligados à ADSE e à ESPAP, teve um papel essencial na análise e coordenação dos processos financeiros, garantindo sempre uma abordagem prática.
 

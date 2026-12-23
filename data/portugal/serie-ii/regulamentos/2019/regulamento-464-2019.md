@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122403233:por
 title: Regulamento n.º 464/2019
 short_title: null
-summary: Regulamento do Beato Jovem
+summary: Regulamento do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,17 +109,17 @@ validation:
 
 # Regulamento n.º 464/2019
 
-Regulamento do Programa Beato Jovem da Freguesia do Beato
+Regulamento do Programa [nome] da Freguesia do Beato
 
 Preâmbulo
 
-No uso da competência prevista no artigo 241.º da Constituição da República Portuguesa e conferida pela alínea h), do n.º 1, do artigo 16.º, do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprova o Regime Jurídico das Autarquias Locais, foi elaborado o Regulamento do Programa Beato Jovem da Freguesia do Beato.
+No uso da competência prevista no artigo 241.º da Constituição da República Portuguesa e conferida pela alínea h), do n.º 1, do artigo 16.º, do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprova o Regime Jurídico das Autarquias Locais, foi elaborado o Regulamento do Programa [nome] da Freguesia do Beato.
 
 A promoção e generalização da prática desportiva junto da população jovem são fatores essenciais para a melhoria da qualidade de vida e para formação pessoal, social e desportiva. O acesso dos jovens à prática física e desportiva constitui um importante fator de desenvolvimento quer desportivo, quer social.
 
-O Beato Jovem visa contribuir para a emergência de uma nova vivência do Desporto e Cultura Juvenis.
+O [nome] visa contribuir para a emergência de uma nova vivência do Desporto e Cultura Juvenis.
 
-O Beato Jovem visa constituir um elemento de motivação e promoção da atividade física desportiva, assentando nos seguintes conceitos:
+O [nome] visa constituir um elemento de motivação e promoção da atividade física desportiva, assentando nos seguintes conceitos:
 
 a) Respeito e promoção de uma prática desportiva e educativa saudável;
 
@@ -129,7 +131,7 @@ Pretende-se conceber, a cada ano, uma proposta de atividades num contexto difere
 
 Para que as atividades das Férias Desportivas se processem de forma correta e racional, é necessário estabelecer um conjunto de normas e princípios a que deve obedecer a sua organização.
 
-Assim, e de acordo com o [Decreto-Lei n.º 304/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2003-429175), de 9 de dezembro, o [Decreto-Lei n.º 109/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2005-235909), de 8 de julho, [Decreto-Lei n.º 163/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2009-493240), de 22 de julho, é elaborado o presente Regulamento do Programa Beato Jovem da Freguesia do Beato, que foi previamente submetido a consulta pública, nos termos do artigo 101.º, do CPA.
+Assim, e de acordo com o [Decreto-Lei n.º 304/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2003-429175), de 9 de dezembro, o [Decreto-Lei n.º 109/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2005-235909), de 8 de julho, [Decreto-Lei n.º 163/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2009-493240), de 22 de julho, é elaborado o presente Regulamento do Programa [nome] da Freguesia do Beato, que foi previamente submetido a consulta pública, nos termos do artigo 101.º, do CPA.
 
 ### CAPÍTULO I — Princípios gerais de orientação
 
@@ -139,7 +141,7 @@ O presente regulamento é elaborado, nos termos do n.º 7, segunda parte, do art
 
 ###### Artigo 2.º — Objetivo
 
-Com a iniciativa Beato Jovem pretende-se proporcionar aos jovens a oportunidade de experienciarem um conjunto de modalidades desportivas e/ou atividades de âmbito sociocultural, sensibilizando-os para a continuidade da sua prática e para a transmissão de valores coincidentes com uma forma de vida saudável.
+Com a iniciativa [nome] pretende-se proporcionar aos jovens a oportunidade de experienciarem um conjunto de modalidades desportivas e/ou atividades de âmbito sociocultural, sensibilizando-os para a continuidade da sua prática e para a transmissão de valores coincidentes com uma forma de vida saudável.
 
 ###### Artigo 3.º — Visão
 
@@ -147,19 +149,19 @@ Pretende-se constituir um modelo de excelência organizacional e de referência 
 
 ###### Artigo 4.º — Política de qualidade
 
-Constitui a política de qualidade do Beato Jovem proporcionar plena satisfação aos participantes e encarregados de educação, assumindo uma atitude dialogante e aberta a sugestões internas e externas, procurando a contínua melhoria dos serviços prestados.
+Constitui a política de qualidade do [nome] proporcionar plena satisfação aos participantes e encarregados de educação, assumindo uma atitude dialogante e aberta a sugestões internas e externas, procurando a contínua melhoria dos serviços prestados.
 
 ### CAPÍTULO II — Organização
 
 ###### Artigo 5.º — Entidade Promotora
 
-1 - O Beato Jovem tem como entidade promotora e organizadora a Junta de Freguesia do Beato.
+1 - O [nome] tem como entidade promotora e organizadora a Junta de Freguesia do Beato.
 
 2 - A autarquia poderá ter como parceiros associações e entidades da freguesia, do concelho de Lisboa e de outros concelhos, com a realização de parte ou da totalidade das atividades a desenvolver, sempre com a colaboração dos monitores e coordenação da Junta de Freguesia.
 
 ###### Artigo 6.º — Destinatários
 
-1 - O Beato Jovem destina-se a todos os jovens com idades compreendidas entre os 13 e os 16 anos, inclusive.
+1 - O [nome] destina-se a todos os jovens com idades compreendidas entre os 13 e os 16 anos, inclusive.
 
 2 - Consideram-se elegíveis para inscrição todos os jovens que cumpram os seguintes requisitos:
 
@@ -221,7 +223,7 @@ iii) Apresentação de certificado de registo criminal.
 
 ###### Artigo 8.º — Desistências
 
-1 - O participante ou o seu representante legal podem desistir da inscrição no Beato Jovem, comunicando essa intenção à Junta de Freguesia, até ao final das inscrições.
+1 - O participante ou o seu representante legal podem desistir da inscrição no [nome], comunicando essa intenção à Junta de Freguesia, até ao final das inscrições.
 
 2 - A Junta de Freguesia pode, em caso de desistência de um participante, promover a substituição.
 
@@ -235,7 +237,7 @@ As atividades serão realizadas em locais que disponham das condições necessá
 
 ###### Artigo 11.º — Funcionamento e Horários
 
-O Beato Jovem terá a duração de 5 dias úteis, realizando-se durante o mês de Julho, com data e horário a comunicar pela Junta de Freguesia na reunião de pais/encarregados de educação.
+O [nome] terá a duração de 5 dias úteis, realizando-se durante o mês de Julho, com data e horário a comunicar pela Junta de Freguesia na reunião de pais/encarregados de educação.
 
 ###### Artigo 12.º — Regras de conduta
 
@@ -289,7 +291,7 @@ f) Detenção de um seguro de acidentes pessoais.
 
 ###### Artigo 15.º — Direitos dos Participantes
 
-Todos os participantes do Beato Jovem têm, entre outros, os seguintes direitos:
+Todos os participantes do [nome] têm, entre outros, os seguintes direitos:
 
 a) Serem acompanhados pelos técnicos em todas as atividades desenvolvidas;
 
@@ -325,11 +327,11 @@ A organização não se responsabiliza por quaisquer extravios de bens dos parti
 
 ###### Artigo 18.º — Material necessário
 
-Para a participação nas atividades do Beato Jovem é necessária a utilização de roupa e calçado adequado às atividades propostas aos jovens.
+Para a participação nas atividades do [nome] é necessária a utilização de roupa e calçado adequado às atividades propostas aos jovens.
 
 ###### Artigo 19.º — Sanções
 
-1 - O não cumprimento do disposto neste regulamento e a prática de atos contrários às orientações legítimas do pessoal ao serviço do Beato Jovem, dará origem à aplicação de sanções, conforme a gravidade do caso.
+1 - O não cumprimento do disposto neste regulamento e a prática de atos contrários às orientações legítimas do pessoal ao serviço do [nome], dará origem à aplicação de sanções, conforme a gravidade do caso.
 
 2 - Os infratores podem ser sancionados com:
 
@@ -337,9 +339,9 @@ a) Repreensão verbal;
 
 b) Inibição temporária da realização de determinada(s) atividade(s);
 
-c) Inibição de continuidade de participação nas atividades do Beato Jovem.
+c) Inibição de continuidade de participação nas atividades do [nome].
 
-3 - A desistência por parte de um participante, sem justificação atendível, depois do período de inscrições importa que o mesmo seja considerado como menos prioritário na inscrição em futuras atividades do Beato Jovem.
+3 - A desistência por parte de um participante, sem justificação atendível, depois do período de inscrições importa que o mesmo seja considerado como menos prioritário na inscrição em futuras atividades do [nome].
 
 ###### Artigo 20.º — Proteção de dados
 

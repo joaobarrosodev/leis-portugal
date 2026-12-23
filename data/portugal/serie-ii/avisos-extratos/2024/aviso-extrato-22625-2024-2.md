@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -105,10 +107,10 @@ Em cumprimento do disposto do artigo 4.º da Lei n.º 35/2014, de 20 de junho, n
 
 | Nome | Carreira/Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data<br>despacho |
 | --- | --- | --- | --- | --- | --- |
-| Luís Miguel dos Anjos Ataíde | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
+| [nome] | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
 
 > Retificado pelo/a [Declaração de Retificação n.º 961/2024/2 - Diário da República n.º 221/2024, Série II de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/961-2024-896585412), com efeitos a partir de 2024-10-14.
 
-30/09/2024. - O Chefe da RGPC/DPC, TCOR INF José Manuel Ferreira Ribeiro.
+30/09/2024. - O Chefe da RGPC/DPC, TCOR INF [nome].
 
 318172086

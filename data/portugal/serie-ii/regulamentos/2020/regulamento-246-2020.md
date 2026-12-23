@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -418,15 +420,15 @@ O exercício da atividade das Brigadas é no território da NUT III do Médio Te
 
 3 - Os elementos que constituem a Brigada são:
 
-a) Técnico de acompanhamento/Líder de Brigada;
+a) Técnico de acompanhamento/[nome];
 
 b) Chefe de Equipa/Coordenador de Sapadores Florestais e /ou Sapadores Bombeiros Florestais;
 
 c) Sapadores Florestais e/ou Sapadores Bombeiros Florestais.
 
-###### Artigo 6.º — Técnico de acompanhamento/Líder de Brigada
+###### Artigo 6.º — Técnico de acompanhamento/[nome]
 
-No âmbito da Brigada cabe ao Técnico de Acompanhamento/Líder de Brigada o apoio na planificação do Plano de Ação do Trabalho anual a desenvolver pelas Brigadas, Coordenação e Supervisão em campo, das Equipas de Sapadores Florestais e /ou Sapadores Bombeiros Florestais, conforme definido no artigo 3.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, para além de outras constantes em demais legislação aplicável, bem como:
+No âmbito da Brigada cabe ao Técnico de Acompanhamento/[nome] o apoio na planificação do Plano de Ação do Trabalho anual a desenvolver pelas Brigadas, Coordenação e Supervisão em campo, das Equipas de Sapadores Florestais e /ou Sapadores Bombeiros Florestais, conforme definido no artigo 3.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, para além de outras constantes em demais legislação aplicável, bem como:
 
 a) Garantir a operacionalidade bem como, supervisionar o uso dos Equipamentos Individuais e Coletivos das equipas de Sapadores Florestais, sua manutenção e informação das necessidades de substituição;
 
@@ -456,7 +458,7 @@ m) Comunicar superiormente à Chefe da Equipa Multidisciplinar, qualquer ocorrê
 
 ###### Artigo 7.º — Chefe de Equipa/Coordenador
 
-No âmbito das Brigadas cabe ao Chefe de Equipa/Coordenador, sob a coordenação e supervisão do Técnico de Acompanhamento/Líder de Brigada, desempenhar as funções que lhe forem atribuídas, designadamente:
+No âmbito das Brigadas cabe ao Chefe de Equipa/Coordenador, sob a coordenação e supervisão do Técnico de Acompanhamento/[nome], desempenhar as funções que lhe forem atribuídas, designadamente:
 
 a) Acompanhar/orientar os trabalhos dentro da sua equipa;
 
@@ -474,7 +476,7 @@ f) Comunicar avarias detetadas na viatura, bem como no equipamento coletivo pert
 
 g) Comunicar as necessidades ao nível do EPI (Equipamento de Proteção Individual) e material coletivo, designadamente sobressalentes, com a antecedência mínima de 3 dias.
 
-h) Comunicar ao Técnico de Acompanhamento/Líder de Brigada, qualquer ocorrência de força maior, bem como qualquer tipo de comportamento por parte dos elementos da sua equipa que possam ser passíveis de desencadear procedimento disciplinar;
+h) Comunicar ao Técnico de Acompanhamento/[nome], qualquer ocorrência de força maior, bem como qualquer tipo de comportamento por parte dos elementos da sua equipa que possam ser passíveis de desencadear procedimento disciplinar;
 
 ###### Artigo 8.º — Sapador Florestal e/ou Sapador Bombeiro Florestal
 
@@ -506,7 +508,7 @@ k) Proceder à devolução do Equipamento de Proteção Individual, sempre que e
 
 O Operador de maquinaria pesada será indicado dentro dos Sapadores Florestais/Sapadores Bombeiros Florestais que disponham de habilitação para o efeito e em função dos trabalhos em curso.
 
-O Operador no âmbito do uso do referido equipamento deverá sob a coordenação e supervisão do Técnico de Acompanhamento/Líder de Brigada:
+O Operador no âmbito do uso do referido equipamento deverá sob a coordenação e supervisão do Técnico de Acompanhamento/[nome]:
 
 a) Zelar pelo bom uso do equipamento;
 

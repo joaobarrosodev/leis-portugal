@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais TOCART:
 
 Tenente-coronel:
 
-MAJ TOCART ADCN 014292-B, João Manuel Silva Duque, EMFADI.
+MAJ TOCART ADCN [número], [nome], EMFADI.
 
-MAJ TOCART Q 035820-H, José Manuel Cunha Centúrio, EMFA.
+MAJ TOCART Q [número], [nome], EMFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TOCART 005210-J, Vítor Manuel da Silva Carrasqueiro, verificada em 1 de Fevereiro de 2003.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TOCART [número], [nome], verificada em 1 de Fevereiro de 2003.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Fevereiro de 2003.
 

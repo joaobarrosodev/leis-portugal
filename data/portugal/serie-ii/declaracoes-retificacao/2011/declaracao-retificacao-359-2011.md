@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 359/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 17, de 25 de Janeiro de 2011, a p. 4990, o despacho (extracto) n.º 1861/2011, relativo ao contrato de trabalho por tempo indeterminado, rectifica-se que onde se lê «Joana Domingos Cruz» deve ler-se «Joana Domingues Cruz».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 17, de 25 de Janeiro de 2011, a p. 4990, o despacho (extracto) n.º 1861/2011, relativo ao contrato de trabalho por tempo indeterminado, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
-3 de Fevereiro de 2011. - O Membro do Conselho de Gestão, Prof. Miguel Ayala Botto.
+3 de Fevereiro de 2011. - O Membro do Conselho de Gestão, Prof. [nome].
 
 204309332

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1088310:por
 title: Deliberação n.º 2321/2009
 short_title: null
-summary: Subdelega na directora do Departamento de Gestão e Administração Geral, Dr.ª Carolina Maria Ferreira Oliveira, o
-  poder de autorizar a prestação e o pagamento de trabalho extraordinário
+summary: Subdelega na directora do Departamento de Gestão e Administração Geral, Dr.ª [nome], o poder de autorizar a prestação
+  e o pagamento de trabalho extraordinário
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 2321/2009
 
-Por deliberação de 19 de Janeiro de 2009, ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Alcindo Salgado Maciel Barbosa, o seu Vice-presidente, Fernando Manuel Ferreira Araújo, o seu Vogal, António José da Silva Pimenta Marinho, a sua Vogal Isabel Maria de Oliveira e Silva e a sua Vogal Maria Suzete dos Santos Gonçalves, subdelegam na Directora do Departamento de Gestão e Administração Geral, Dr.ª Carolina Maria Ferreira Oliveira, o poder de autorizar a prestação e o pagamento do trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com a redacção introduzida pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, para além dos limites fixados nos n.º s 1 e 2 da citada disposição legal, e com a observância do disposto no n.º 1 do artigo 30.º do mesmo diploma.
+Por deliberação de 19 de Janeiro de 2009, ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], o seu Vice-presidente, [nome], o seu Vogal, [nome], a sua Vogal [nome] e a sua Vogal [nome], subdelegam na Directora do Departamento de Gestão e Administração Geral, Dr.ª [nome], o poder de autorizar a prestação e o pagamento do trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com a redacção introduzida pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, para além dos limites fixados nos n.º s 1 e 2 da citada disposição legal, e com a observância do disposto no n.º 1 do artigo 30.º do mesmo diploma.
 
 Esta competência foi delegada no Conselho Directivo da Administração Regional de Saúde do Norte, I. P., pelo despacho da Ministra da Saúde n.º 32431/2008, de 10 de Dezembro, publicado no Diário da República, 2.ª série, n.º 245, de 19 de Dezembro.
 

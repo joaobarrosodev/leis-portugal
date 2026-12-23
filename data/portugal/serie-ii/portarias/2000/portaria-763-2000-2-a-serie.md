@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 763/2000 (2.ª série)
 
-Portaria n.º 763/2000 (2.ª série). - Considerando que a licenciada Maria Zulmira do Rego Ramalho é assessora principal, em lugar a extinguir quando vagar, do quadro de pessoal do Gabinete do Serviço Cívico dos Objectores de Consciência e foi autorizada a sua transferência para o quadro de pessoal da Direcção-Geral dos Assuntos Comunitários;
+Portaria n.º 763/2000 (2.ª série). - Considerando que a licenciada [nome] é assessora principal, em lugar a extinguir quando vagar, do quadro de pessoal do Gabinete do Serviço Cívico dos Objectores de Consciência e foi autorizada a sua transferência para o quadro de pessoal da Direcção-Geral dos Assuntos Comunitários;
 
 Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 

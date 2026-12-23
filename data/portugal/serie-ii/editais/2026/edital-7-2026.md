@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Delegação e Subdelegação de Competências no Chefe do Serviço de Fiscalização
 
-Mário de Sousa Passos, Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, nos termos e para os efeitos do disposto no n.º 1 do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, conjugado com o disposto no n.º 2 do artigo 47.º e no artigo 159.º do Código do Procedimento Administrativo, o Despacho de Delegação e Subdelegação de Competências no Chefe do Serviço de Fiscalização, João Manuel Lemos Jesus, proferido a 4 de dezembro de 2025, cuja cópia se anexa.
+Mário de Sousa Passos, Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, nos termos e para os efeitos do disposto no n.º 1 do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, conjugado com o disposto no n.º 2 do artigo 47.º e no artigo 159.º do Código do Procedimento Administrativo, o Despacho de Delegação e Subdelegação de Competências no Chefe do Serviço de Fiscalização, [nome], proferido a 4 de dezembro de 2025, cuja cópia se anexa.
 
 Para constar se lavrou o presente Edital e outros de igual teor, que vão ser afixados nos lugares do costume e no sítio oficial do Município na Internet em www.famalicao.pt/avisos-e-editais-administrativo-e-financeiro e no Diário da República, 2.ª série.
 
@@ -118,7 +120,7 @@ Delegação e Subdelegação de Competências no Chefe do Serviço de Fiscaliza�
 
 1.4 - Do despacho proferido pelo Presidente da Câmara Municipal a 11 de novembro de 2025 em matéria de delegação e subdelegação de competências no Vereador;
 
-1.5 - Do despacho proferido pelo Presidente da Câmara Municipal no dia 29 de agosto de 2023 renovando a comissão de serviço a partir do dia 1 de novembro de 2023 como Chefe do Serviço de Fiscalização, ao licenciado João Manuel Lemos Jesus.
+1.5 - Do despacho proferido pelo Presidente da Câmara Municipal no dia 29 de agosto de 2023 renovando a comissão de serviço a partir do dia 1 de novembro de 2023 como Chefe do Serviço de Fiscalização, ao licenciado [nome].
 
 2 - Considerando:
 

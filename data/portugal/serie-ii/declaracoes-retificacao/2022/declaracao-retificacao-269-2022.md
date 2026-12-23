@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,43 +116,43 @@ deve ler-se:
 
 No Anexo C, parágrafo 7, alínea c.(2) Reserva, onde se lê:
 
-«TCOR/TMMA 073679-B Aurélio Santos (AFA)»
+«TCOR/TMMA [número] [nome] (AFA)»
 
 deve ler-se:
 
-«MAJ/TOMET 132080-H Pedro Guerreiro (AFA)»
+«MAJ/TOMET [número] [nome] (AFA)»
 
 No Anexo C, parágrafo 9 alínea b.(1) Efetivos, onde se lê:
 
-«Presidente: TCOR/TMMA 073679-B Aurélio Santos (AFA);
+«Presidente: TCOR/TMMA [número] [nome] (AFA);
 
-Vogal: TCOR/TMMA 11888-G Sónia Figueira (DEP);
+Vogal: TCOR/TMMA [número] [nome] (DEP);
 
-Vogal: MAJ/TMMA 130484-E João Pinto (DMSA).»
+Vogal: MAJ/TMMA [número] [nome] (DMSA).»
 
 deve ler-se:
 
-«Presidente: TCOR/TMMA 111884-G Sónia Figueira (DEP);
+«Presidente: TCOR/TMMA [número] [nome] (DEP);
 
-Vogal: TCOR/TMMT 120290-B João Serpa (AFA);
+Vogal: TCOR/TMMT [número] [nome] (AFA);
 
-Vogal: MAJ/TMMA 130484-E João Pinto (DMSA).»
+Vogal: MAJ/TMMA [número] [nome] (DMSA).»
 
 No Anexo C, parágrafo 11 alínea b.(1) Efetivos, onde se lê:
 
-«Presidente: TCOR/TMAEQ 087456-G António Regouga (DMSA);
+«Presidente: TCOR/TMAEQ [número] [nome] (DMSA);
 
-Vogal: TCOR /TMMA 073679-B Aurélio Santos (AFA);
+Vogal: TCOR /TMMA [número] [nome] (AFA);
 
-Vogal: MAJ/TMAEQ 128139-K José Martins (DMSA).»
+Vogal: MAJ/TMAEQ [número] [nome] (DMSA).»
 
 deve ler-se:
 
-«Presidente: TCOR/TMAEQ 087456-G António Regouga (DMSA);
+«Presidente: TCOR/TMAEQ [número] [nome] (DMSA);
 
-Vogal: TCOR/TMMT 120290-B João Serpa (AFA);
+Vogal: TCOR/TMMT [número] [nome] (AFA);
 
-Vogal: MAJ/TMAEQ 128139-K José Martins (DMSA).»
+Vogal: MAJ/TMAEQ [número] [nome] (DMSA).»
 
 30 de março de 2022. - O Chefe do Estado-Maior da Força Aérea, João Guilherme Rosado Cartaxo Alves, General.
 

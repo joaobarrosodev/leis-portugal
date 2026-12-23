@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 587/2002
 
-Deliberação n.º 587/2002. - 1 - O conselho de administração, ao abrigo do disposto na alínea d) do artigo 6.º do protocolo que cria o Centro Protocolar de Formação Profissional para o Sector da Justiça (CPJ), homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296), de 10 de Agosto, delibera delegar no director, licenciado Fernando Manuel Tordo Gonçalves, competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
+Deliberação n.º 587/2002. - 1 - O conselho de administração, ao abrigo do disposto na alínea d) do artigo 6.º do protocolo que cria o Centro Protocolar de Formação Profissional para o Sector da Justiça (CPJ), homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296), de 10 de Agosto, delibera delegar no director, licenciado [nome], competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
 
 1.1 - No âmbito da gestão corrente:
 

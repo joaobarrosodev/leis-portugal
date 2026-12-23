@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,11 +123,11 @@ validation:
 
 # Regulamento n.º 411/2026
 
-O Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, aprovado pelo [Decreto-Lei n.º 106/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), de 15 de setembro, veio consagrar um nível de proteção elevado para as denominações de origem protegidas Porto e Douro, indicação geográfica Douro e para a indicação geográfica protegida Duriense, bem como para as respetivas menções tradicionais.
+O Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, aprovado pelo [Decreto-Lei n.º 106/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), de 15 de setembro, veio consagrar um nível de proteção elevado para as denominações de origem protegidas [nome] e [nome], indicação geográfica Douro e para a indicação geográfica protegida Duriense, bem como para as respetivas menções tradicionais.
 
 A disciplina da rotulagem - designação, apresentação e proteção - encontra-se disseminada por diversa regulamentação europeia e nacional tendo sido objeto de múltiplas alterações nestes últimos anos.
 
-As menções tradicionais da denominação de origem Porto continuam a merecer uma especial disciplina. O reconhecimento e a disciplina de algumas destas menções são muito antigos. É o caso, por exemplo, dos vinhos do Porto Ruby e Vintage. Se o uso de algumas dessas menções remonta a meados do século xviii, a disciplina jurídica começa a esboçar-se no início do século xx com o [Decreto n.º 20](https://diariodarepublica.pt/dr/detalhe/decreto/20-1913-586447):956, de 2 de março de 1932, relativo ao comércio dos vinhos do Porto. A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP) no uso dos seus poderes de disciplina emanou o Regulamento das Categorias Especiais do Vinho do Porto aprovado pelo Conselho Geral do IVP em 27 de novembro de 1973, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções Vintage, Late Bottled Vintage, Porto com data de colheita e Porto com indicação de idade. De seguida, foi publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de junho, que aprovou o Regulamento da Denominação de Origem Porto, que no seu artigo 11.º, n.º 1, alínea c), definiu e regulamentou, nomeadamente, as menções Vintage, Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade. O prestígio destas menções é retomado nos regulamentos posteriores emitidos pelo IVDP, I. P. Perante a regulamentação específica de que gozam, o seu uso tradicional, bem como o modo preciso com que estão definidas, as menções da denominação de origem protegida Porto beneficiam de grande reputação e de uma clara força distintiva ou apelativa que a atual disciplina deverá reforçar. São menções que identificam categorias da denominação de origem protegida Porto que pelo seu nível de qualidade e características organoléticas próprias e específicas, apenas podemos encontrar nesta categoria de vinho. As menções tradicionais da denominação de origem protegida Porto estão intimamente associadas à denominação de origem e a uma tradição típica da Região Demarcada do Douro. São modos de expressão dos conhecimentos humanos próprios de uma região determinada conjugados com as inimitáveis características do meio natural. Neste sentido, pretende-se com o atual regulamento contribuir para a valorização das categorias especiais da denominação de origem protegida Porto, assegurar-lhes uma disciplina que concorra para a afirmação do seu grande renome, atestando a tipicidade e a unicidade baseadas em métodos de elaboração e de envelhecimento, com uma qualidade, cor, aroma e sabor que lhe atribuem características excecionais ou singulares.
+As menções tradicionais da denominação de origem [nome] continuam a merecer uma especial disciplina. O reconhecimento e a disciplina de algumas destas menções são muito antigos. É o caso, por exemplo, dos vinhos do Porto [nome]. Se o uso de algumas dessas menções remonta a meados do século xviii, a disciplina jurídica começa a esboçar-se no início do século xx com o [Decreto n.º 20](https://diariodarepublica.pt/dr/detalhe/decreto/20-1913-586447):956, de 2 de março de 1932, relativo ao comércio dos vinhos do Porto. A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP) no uso dos seus poderes de disciplina emanou o Regulamento das Categorias Especiais do Vinho do Porto aprovado pelo Conselho Geral do IVP em 27 de novembro de 1973, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções [nome], Late Bottled Vintage, Porto com data de colheita e Porto com indicação de idade. De seguida, foi publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de junho, que aprovou o Regulamento da Denominação de Origem Porto, que no seu artigo 11.º, n.º 1, alínea c), definiu e regulamentou, nomeadamente, as menções [nome], Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade. O prestígio destas menções é retomado nos regulamentos posteriores emitidos pelo IVDP, I. P. Perante a regulamentação específica de que gozam, o seu uso tradicional, bem como o modo preciso com que estão definidas, as menções da denominação de origem protegida [nome] beneficiam de grande reputação e de uma clara força distintiva ou apelativa que a atual disciplina deverá reforçar. São menções que identificam categorias da denominação de origem protegida [nome] que pelo seu nível de qualidade e características organoléticas próprias e específicas, apenas podemos encontrar nesta categoria de vinho. As menções tradicionais da denominação de origem protegida [nome] estão intimamente associadas à denominação de origem e a uma tradição típica da Região Demarcada do Douro. São modos de expressão dos conhecimentos humanos próprios de uma região determinada conjugados com as inimitáveis características do meio natural. Neste sentido, pretende-se com o atual regulamento contribuir para a valorização das categorias especiais da denominação de origem protegida [nome], assegurar-lhes uma disciplina que concorra para a afirmação do seu grande renome, atestando a tipicidade e a unicidade baseadas em métodos de elaboração e de envelhecimento, com uma qualidade, cor, aroma e sabor que lhe atribuem características excecionais ou singulares.
 
 Assim, nos termos do disposto nos artigos 19.º, 22.º, 23.º, 26.º, 28.º, 32.º, n.º 4, e 33.º, n.os 1, do Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, aprovado pelo [Decreto-Lei n.º 106/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2025-935257200), de 15 de setembro, e dos artigos 5.º, n.º 2, alíneas b), e), e q), 11.º, n.º 2, alíneac), e 12.º, n.º 2, alínea c), do [Decreto-Lei n.º 97/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2012-552998), de 23 de abril, alterado pelo [Decreto-Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2013-513621), de 5 de junho, e pelo [Decreto-Lei n.º 152/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2014-58325220), de 15 de outubro, o Conselho Diretivo do IVDP, I. P., após prévia aprovação do Conselho Interprofissional, estabelece o seguinte regulamento:
 
@@ -153,7 +155,7 @@ e) Campo visual - É a parte do recipiente, que pode ser vista sem se tornar nec
 
 f) Exploração vitícola ou Quinta - Uma parcela ou conjunto de parcelas com vinha na mesma freguesia ou em freguesias limítrofes utilizadas por qualquer pessoa singular ou coletiva, ou o agrupamento dessas pessoas, desde que se encontrem numa posição decorrente de propriedade ou de uma relação contratual em que lhes seja assegurado o gozo, o uso ou a fruição dessas parcelas;
 
-g) Eletronic Label (e-label) - Imagem desenhada no rótulo ou contra-rótulo que seja universalmente e facilmente acedida, que permita ajustes no tamanho, tradução e informações chave e adicionais, e cuja utilização garante a informação ao consumidor e o cumprimento deste Regulamento.
+g) [nome] (e-label) - Imagem desenhada no rótulo ou contra-rótulo que seja universalmente e facilmente acedida, que permita ajustes no tamanho, tradução e informações chave e adicionais, e cuja utilização garante a informação ao consumidor e o cumprimento deste Regulamento.
 
 ### CAPÍTULO II — DOP DOURO
 
@@ -213,7 +215,7 @@ c) Palhete ou Palheto;
 
 d) Colheita;
 
-e) Colheita Tardia, Vindima Tardia ou Late Harvest;
+e) Colheita Tardia, Vindima Tardia ou [nome];
 
 f) Reserva;
 
@@ -301,7 +303,7 @@ a) Referência à Região Demarcada do Douro;
 
 b) Qualquer das menções tradicionais referidas no artigo 11.º;
 
-c) Referência à casta Moscatel Galego Branco;
+c) Referência à casta [nome];
 
 d) Referência à Quinta, casta, Vinhas Velhas, vinho Biológico, e outras nos termos da legislação em vigor;
 
@@ -445,7 +447,7 @@ b) Ser apresentadas em caracteres nítidos, legíveis, indeléveis e suficientem
 
 Deverão constar obrigatoriamente da rotulagem da aguardente IGP Douro as seguintes indicações:
 
-a) A indicação geográfica Douro, sempre associada à designação «Aguardente de vinho» ou «Aguardente Vínica Douro»;
+a) A indicação geográfica Douro, sempre associada à designação «Aguardente de vinho» ou «[nome]»;
 
 b) A marca;
 
@@ -485,7 +487,7 @@ e) Outras indicações admitidas nos termos da regulamentação nacional e europ
 
 a) Very Superior/VS;
 
-b) Very Superior Old Pale/VSOP ou Reserva;
+b) Very Superior [nome]/VSOP ou Reserva;
 
 c) Extra Old/XO;
 
@@ -579,7 +581,7 @@ c) Palhete ou Palheto;
 
 d) Colheita;
 
-e) Colheita Tardia, Vindima Tardia ou Late Harvest;
+e) Colheita Tardia, Vindima Tardia ou [nome];
 
 f) Reserva;
 
@@ -731,7 +733,7 @@ O estágio dos espumantes com IGP Duriense está definido no Anexo III do presen
 
 Deverão constar obrigatoriamente da rotulagem da garrafa da DOP Porto as seguintes indicações:
 
-a) A denominação de origem Vinho do Porto, Vin de Porto, Port Wine, Porto, Port, Oporto, Portwein, Portvin e Portwijn ou outras traduções aprovadas pelo IVDP, I. P.;
+a) A denominação de origem Vinho do Porto, [nome], Port Wine, Porto, Port, Oporto, Portwein, Portvin e Portwijn ou outras traduções aprovadas pelo IVDP, I. P.;
 
 b) A marca;
 
@@ -749,7 +751,7 @@ h) A indicação Produto de Portugal e suas traduções;
 
 i) A indicação do ano do engarrafamento nos vinhos Colheita, Garrafeira e com Indicação de Idade;
 
-j) A indicação do ano da colheita nos vinhos Vintage, Late Bottled Vintage e Colheita;
+j) A indicação do ano da colheita nos vinhos [nome], Late Bottled Vintage e Colheita;
 
 k) O número de lote, precedido da letra maiúscula L, facilmente visível, claramente legível e indelével, conforme legislação nacional, europeia ou do país de destino, podendo ser marcado na garrafa ou na cápsula;
 
@@ -783,11 +785,11 @@ j) Outras indicações admitidas nos termos da regulamentação nacional, europe
 
 Sem prejuízo do disposto no artigo seguinte, no rótulo da garrafa da DOP Porto deve constar a indicação de apenas uma das seguintes menções tradicionais:
 
-a) Vintage;
+a) [nome];
 
 b) Late Bottled Vintage ou LBV, a qual terá de figurar numa só linha e no mesmo tipo de impressão e cor;
 
-c) Colheita ou Data de Colheita, ou tradução para Harvest ou Single Harvest;
+c) Colheita ou Data de Colheita, ou tradução para Harvest ou Single [nome];
 
 d) Garrafeira;
 
@@ -797,7 +799,7 @@ f) Very Very Old ou VVO ou W para vinhos com 80 anos de idade, ou mais anos, mas
 
 g) Crusted;
 
-h) Reserva Ruby ou Ruby Reserve;
+h) Reserva Ruby ou [nome];
 
 i) Reserva Tawny ou Tawny Reserve;
 
@@ -807,9 +809,9 @@ k) Tawny;
 
 l) Ruby;
 
-m) Branco, Blanc ou White;
+m) Branco, Blanc ou [nome];
 
-n) Branco Leve Seco ou tradução Light Dry White;
+n) Branco Leve Seco ou tradução [nome];
 
 o) Rosado, Rosé ou Pink.
 
@@ -817,7 +819,7 @@ o) Rosado, Rosé ou Pink.
 
 1 - Na rotulagem da garrafa com DOP Porto pode ainda constar, nos termos da alínea c) do artigo 39.º, a indicação de apenas uma das seguintes menções tradicionais:
 
-a) Envelhecido em Garrafa, Bottle Matured ou Bottle Aged para os vinhos Vintage, Late Bottled Vintage, Crusted ou Garrafeira;
+a) Envelhecido em Garrafa, [nome] ou [nome] para os vinhos [nome], Late Bottled Vintage, Crusted ou Garrafeira;
 
 b) Velho ou Old, para os vinhos com Indicação de Idade de 10 ou 20 anos, Colheita e Branco com pelo menos 10 anos de envelhecimento em madeira;
 
@@ -825,19 +827,19 @@ c) Muito Velho ou Very Old, para os vinhos com Indicação de Idade de 30, 40 ou
 
 d) Garrafeira nos termos da legislação em vigor;
 
-e) Reserve ou Reserva para vinho Reserva Ruby ou Ruby Reserve;
+e) Reserve ou Reserva para vinho Reserva Ruby ou [nome];
 
 f) Reserve ou Reserva para os vinhos Reserva Tawny ou Tawny Reserve, desde que a indicação
 
 «envelhecido em madeira» ou equivalente esteja no rótulo de forma destacada;
 
-g) Tawny, Branco, Blanc ou White para os vinhos com Indicação de Idade;
+g) Tawny, Branco, Blanc ou [nome] para os vinhos com Indicação de Idade;
 
-h) Tawny, Branco, Blanc ou White para os vinhos com Data de Colheita;
+h) Tawny, Branco, Blanc ou [nome] para os vinhos com Data de Colheita;
 
-i) Especial ou Special ou Finest para os vinhos Reserva Ruby ou Ruby Reserve, Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve;
+i) Especial ou Special ou Finest para os vinhos Reserva Ruby ou [nome], Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve;
 
-j) Fine para o vinho Tawny, Ruby, Rosado ou Rosé e Branco, Blanc ou White. 2 - Em derrogação ao disposto no n.º 1, estabelece-se o seguinte:
+j) Fine para o vinho Tawny, Ruby, Rosado ou [nome], Blanc ou [nome]. 2 - Em derrogação ao disposto no n.º 1, estabelece-se o seguinte:
 
 a) A menção Garrafeira poderá ser utilizada em conjugação com as menções referidas nas alíneas a) e d) do n.º 1 deste artigo;
 
@@ -883,11 +885,11 @@ b) Ser apresentadas em caracteres nítidos, legíveis, indeléveis e suficientem
 
 Às categorias especiais da DOP Porto são atribuídas menções tradicionais reconhecidas no presente regulamento, associadas àquela denominação de origem, e que obedeçam cumulativamente às características físico-químicas e organoléticas legalmente fixadas e às regras consagradas neste regulamento.
 
-###### Artigo 46.º — Vintage
+###### Artigo 46.º — [nome]
 
 1 - Vinho do Porto com características organoléticas de excecional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, I. P., com direito ao uso da designação e data correspondente, nos termos dos números seguintes.
 
-2 - Para obter a aprovação da designação Vintage, devem ser entregues no IVDP, I. P., em data a fixar, durante 2.º ano a contar do ano da vindima, amostras do vinho a apreciar, em quantidade a determinar pelo IVDP, I. P., representativas do lote a constituir.
+2 - Para obter a aprovação da designação [nome], devem ser entregues no IVDP, I. P., em data a fixar, durante 2.º ano a contar do ano da vindima, amostras do vinho a apreciar, em quantidade a determinar pelo IVDP, I. P., representativas do lote a constituir.
 
 3 - Pelo menos 15 dias antes do início do engarrafamento, os agentes económicos podem requerer ao IVDP,
 
@@ -915,9 +917,9 @@ I. P., uma apreciação de características dos lotes efetivamente constituídos
 
 6 - A sua comercialização será permitida a partir da aprovação do registo.
 
-7 - O vinho do Porto com direito ao uso da designação Late Bottled Vintage ou LBV que estagie em garrafa durante um período mínimo de três anos pode usar a menção Bottle Matured, Bottle Aged ou Envelhecido em garrafa.
+7 - O vinho do Porto com direito ao uso da designação Late Bottled Vintage ou LBV que estagie em garrafa durante um período mínimo de três anos pode usar a menção [nome], [nome] ou Envelhecido em garrafa.
 
-8 - No caso previsto no número anterior, o agente económico indicará ao IVDP, I. P., no momento da comunicação do respetivo engarrafamento, a sua intenção de reservar uma dada quantidade de vinho para Bottle Matured ou Envelhecido em garrafa, cujo rótulo será aprovado após o referido estágio.
+8 - No caso previsto no número anterior, o agente económico indicará ao IVDP, I. P., no momento da comunicação do respetivo engarrafamento, a sua intenção de reservar uma dada quantidade de vinho para [nome] ou Envelhecido em garrafa, cujo rótulo será aprovado após o referido estágio.
 
 ###### Artigo 48.º — Porto com Data de Colheita
 
@@ -977,21 +979,21 @@ f) 80 anos de idade.
 
 5 - A comercialização do Crusted pressupõe uma prévia apreciação por parte do IVDP, I. P.
 
-6 - No vinho do Porto com direito ao uso da designação Crusted é permitido o uso da menção Bottle Matured, Bottle Aged ou Envelhecido em garrafa.
+6 - No vinho do Porto com direito ao uso da designação Crusted é permitido o uso da menção [nome], [nome] ou Envelhecido em garrafa.
 
-###### Artigo 52.º — Reserva Ruby ou Ruby Reserve, Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve
+###### Artigo 52.º — Reserva Ruby ou [nome], Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve
 
 1 - Vinho do Porto com características organoléticas de muito boa qualidade, apresentando complexidade de aroma e sabor, obtido por lotação de vinhos de grau de estágio variável que lhe conferem características organoléticas específicas, reconhecido pelo IVDP, I. P., com direito ao uso da designação nos termos dos números seguintes.
 
 2 - Para obter a aprovação de vinho do Porto Reserva devem ser entregues no IVDP, I. P., amostras do vinho a apreciar, em quantidade a determinar pelo IVDP, I. P.
 
-3 - O vinho do Porto com direito ao uso da designação Reserva Ruby ou Ruby Reserve que se apresente tinto ou retinto pode utilizar apenas a menção Reserva ou Reserve.
+3 - O vinho do Porto com direito ao uso da designação Reserva Ruby ou [nome] que se apresente tinto ou retinto pode utilizar apenas a menção Reserva ou Reserve.
 
 4 - O vinho do Porto Reserva Tawny ou Tawny Reserve pode ser comercializado apenas com a menção Reserva ou Reserve desde que, com destaque no rótulo, seja indicado o envelhecimento em madeira.
 
 5 - O vinho do Porto Reserva Tawny ou Tawny Reserve, Reserva Branco, Blanc Reserve ou White Reserve deverá ter estagiado em madeira por um período mínimo de 6 anos.
 
-6 - À menção Reserva Ruby ou Ruby Reserve, Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve pode ser associado uma, e só uma, das seguintes menções: Especial ou Special e Finest.
+6 - À menção Reserva Ruby ou [nome], Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve pode ser associado uma, e só uma, das seguintes menções: Especial ou Special e Finest.
 
 ### CAPÍTULO VII — DISPOSIÇÕES COMUNS
 
@@ -1103,7 +1105,7 @@ Proceda-se à publicação deste regulamento no Diário da República, 2.ª sér
 | DOPDouro | Vinho de Missa ou Novo | Boa | Nível 1 ou superior | Após entrega DCP |  |  |
 | Clarete ou Palhete |  | Após entrega DCP |  |  |  |  |
 | Colheita/ sem designativo | Boa | Nível 1 ou superior |  | 15-maio (n + 1) |  | Após entrega DCP |
-| Colheita Tardia ou Late Harvest | Muito boa | Nível 2 ou superior |  |  | 6 meses | 01- abril (n+1) |
+| Colheita Tardia ou [nome] | Muito boa | Nível 2 ou superior |  |  | 6 meses | 01- abril (n+1) |
 | Reserva ou equivalente | Muito boa | Nível 2 ou superior | 12 meses | 01 - outubro (n + 1) | 6 meses | 01- março (n+1) |
 | Garrafeira | Muito boa | Nível 2 ou superior | 30 meses | 01 - abril (n + 3) | 12 meses | 01- outubro (n+1) |
 | Grande Reserva ou equivalente* | Elevada | Nível 3 | 18 meses | 01- abril (n + 2) | 9 meses | 01- junho (n+1) |
@@ -1120,7 +1122,7 @@ c) Palhete ou Palheto, menção reservada para vinho tinto, obtido da curtimenta
 
 d) Colheita, menção reservada para os vinhos de uma só colheita, com nota de prova mínima compatível para vinho de boa qualidade;
 
-e) Colheita Tardia, Vindima Tardia ou Late Harvest, menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se pode desenvolver a Botrytis cinerea spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol;
+e) Colheita Tardia, Vindima Tardia ou [nome], menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se pode desenvolver a Botrytis cinerea spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol;
 
 f) Reserva ou equivalente, menção reservada para os vinhos de uma só colheita, com um título alcoométrico volúmico adquirido igual ou superior a 11,5 % e com nota de prova mínima compatível para vinho de muito boa qualidade;
 
@@ -1140,13 +1142,13 @@ h) Grande Reserva, Colheita Selecionada e Reserva Especial ou equivalentes, men�
 
 n - ano de vindima
 
-a) Sem designativo - Vinho produzido com a casta Moscatel Galego Branco com características organoléticas de boa qualidade e proveniente da lotação de vários anos, com estágio em madeira durante um período mínimo equivalente a 6 meses;
+a) Sem designativo - Vinho produzido com a casta [nome] com características organoléticas de boa qualidade e proveniente da lotação de vários anos, com estágio em madeira durante um período mínimo equivalente a 6 meses;
 
-b) Moscatel do Douro Reserva - Vinho produzido com a casta Moscatel Galego Branco com características organoléticas de muito boa qualidade e proveniente da lotação de vários anos, com estágio mínimo em madeira equivalente a 12 meses;
+b) Moscatel do Douro Reserva - Vinho produzido com a casta [nome] com características organoléticas de muito boa qualidade e proveniente da lotação de vários anos, com estágio mínimo em madeira equivalente a 12 meses;
 
-c) Moscatel do Douro com Indicação de Idade - Vinho produzido com a casta Moscatel Galego Branco de muito boa qualidade, obtido por lotação de vinhos de diversos anos que estagiaram em madeira, de forma a conseguir-se complementaridade de características organoléticas;
+c) Moscatel do Douro com Indicação de Idade - Vinho produzido com a casta [nome] de muito boa qualidade, obtido por lotação de vinhos de diversos anos que estagiaram em madeira, de forma a conseguir-se complementaridade de características organoléticas;
 
-d) Moscatel do Douro com Data de Colheita - Vinho produzido com a casta Moscatel Galego Branco com características organoléticas de elevada qualidade e proveniente de uma só vindima, com estágio em madeira durante um período mínimo de 7 anos após a vindima e reconhecido pelo IVDP, I. P., com direito ao uso da indicação nos termos dos números seguintes.
+d) Moscatel do Douro com Data de Colheita - Vinho produzido com a casta [nome] com características organoléticas de elevada qualidade e proveniente de uma só vindima, com estágio em madeira durante um período mínimo de 7 anos após a vindima e reconhecido pelo IVDP, I. P., com direito ao uso da indicação nos termos dos números seguintes.
 
 3 - Critérios e definições para a utilização das menções tradicionais para o espumante DOP Douro:
 
@@ -1188,7 +1190,7 @@ Definições e relativas às menções tradicionais da aguardente IGP Douro:
 | Tempo de estágio | Data de início de comercialização | Tempo de estágio | Data de início de comercialização |  |  |  |  |
 | Aguardente IGP Douro | Sem designativo | Boa | Nível 1 ou superior |  |  |  | 01- abril (n+1) |
 |  | Very Superior/ VS | Muito boa | Nível 2 ou superior |  |  | 3 anos* |  |
-|  | Very Superior Old Pale/VSOP ou Reserva | Muito boa | Nível 2 ou superior |  |  | 5 anos* |  |
+|  | Very Superior [nome]/VSOP ou Reserva | Muito boa | Nível 2 ou superior |  |  | 5 anos* |  |
 |  | Extra Old/XO | Elevada | Nível 3 |  |  | 10 anos* |  |
 |  | Extra Extra Old/XXO | Elevada | Nível 3 |  |  | 16 anos* |  |
 
@@ -1196,7 +1198,7 @@ Definições e relativas às menções tradicionais da aguardente IGP Douro:
 
 a) Very Superior/VS, menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 3 anos;
 
-b) Very Superior Old Pale/VSOP ou Reserva, menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 5 anos;
+b) Very Superior [nome]/VSOP ou Reserva, menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 5 anos;
 
 c) Extra Old/XO, menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 10 anos;
 
@@ -1212,7 +1214,7 @@ d) Extra Extra Old/ XXO, menção reservada para aguardentes vínicas sujeitas a
 | IGPDuriense | Vinho de Missa ou Novo | Boa qualidade | Nível 1 ou superior | Após entrega DCP |  |  |  |
 |  | Clarete ou Palhete |  | Após entrega DCP |  |  |  |  |
 |  | Colheita | Boa qualidade | Nível 1 ou superior |  | 15-maio (n+1) |  | Após entrega DCP |
-|  | Colheita Tardia ou Late Harvest | Muito boa | Nível 2 ou superior |  |  | 6 meses | 01- abril (n+1) |
+|  | Colheita Tardia ou [nome] | Muito boa | Nível 2 ou superior |  |  | 6 meses | 01- abril (n+1) |
 |  | Reserva ou equivalente | Muito boa | Nível 2 ou superior | 12 meses | 01-outubro (n+1) | 6 meses | 01- abril (n+1) |
 |  | Garrafeira | Muito boa | Nível 2 ou superior | 30 meses | 01-abril (n+3) | 12 meses | 01- outubro (n+1) |
 |  | Grande Reserva ou equivalente | Elevada | Nível 3 | 18 meses | 01-abril (n+1) | 9 meses | 01- junho (n+1) |
@@ -1229,7 +1231,7 @@ c) Palhete ou Palheto, menção reservada para vinho tinto, obtido da curtimenta
 
 d) Colheita, menção reservada para os vinhos de uma só colheita, com nota de prova mínima compatível para vinho de boa qualidade;
 
-e) Colheita Tardia, Vindima Tardia ou Late Harvest, menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se pode desenvolver a Botrytis cinerea spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol;
+e) Colheita Tardia, Vindima Tardia ou [nome], menção reservada para vinho produzido a partir de uvas com sobrematuração, sobre as quais se pode desenvolver a Botrytis cinerea spp. em condições que provocam a podridão nobre ou que tenham sofrido outro processo de sobrematuração, com um título alcoométrico volúmico natural mínimo de 15 % vol;
 
 f) Reserva ou equivalente, menção reservada para os vinhos de uma só colheita, com um título alcoométrico volúmico adquirido igual ou superior a 11,5 % e com nota de prova mínima compatível para vinho de muito boa qualidade;
 
@@ -1272,7 +1274,7 @@ g) Colheita selecionada, Millesime, Velha Reserva ou Grande Reserva, menção re
 
 | Menção tradicional | Menção tradicional facultativa | Nota | Classificação |
 | --- | --- | --- | --- |
-| Vintage |  | 9 | Excecional |
+| [nome] |  | 9 | Excecional |
 | Com indicação de idade (80 anos) Very Very Old ou VVO ou W (vinhos com 80 ou mais anos) |  | 9 | Excecional |
 | LBV ou Late Bottled Vintage |  | 8 | Elevada |
 |  | Envelhecido em Garrafa ou Bottle matured | 8 | Elevada |
@@ -1284,10 +1286,10 @@ g) Colheita selecionada, Millesime, Velha Reserva ou Grande Reserva, menção re
 | Com Indicação de Idade (10, 20, 30, 40 e 50 anos) |  | 8 | Elevada |
 | Velho ou Muito velho/Old ou Very old |  | 8 | Elevada |
 | Reserva Tawny ou Tawny Reserve (Especial/Special ou Finest) | 7 | Muito Boa |  |
-| Reserva Ruby ou Ruby Reserve (Especial/Special ou Finest), | 7 | Muito Boa |  |
+| Reserva Ruby ou [nome] (Especial/Special ou Finest), | 7 | Muito Boa |  |
 | Reserva Branco, Blanc Reserve ou White Reserve (Especial/Special ou Finest) | 7 | Muito Boa |  |
 | Rosado ou Rosé |  | 5 | De Qualidade |
-| Tawny, Ruby e Branco |  | 5 | De Qualidade |
+| Tawny, [nome] |  | 5 | De Qualidade |
 
 ## ANEXO V — Definições das menções tradicionais, cor e doçura dos vinhos com direito à DOP Porto
 
@@ -1295,7 +1297,7 @@ A DOP Porto pode ser utilizada pelo vinho generoso a integrar na categoria de vi
 
 1) Menções tradicionais:
 
-a) Vintage - Vinho do Porto com características organoléticas de excecional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, I. P., com direito ao uso da designação e data correspondente, nos termos referidos no artigo 46.º;
+a) [nome] - Vinho do Porto com características organoléticas de excecional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, I. P., com direito ao uso da designação e data correspondente, nos termos referidos no artigo 46.º;
 
 b) Late Bottled Vintage ou LBV - Vinho do Porto com características organoléticas de elevada qualidade, proveniente de uma só vindima, tinto ou retinto e encorpado, no momento da aprovação, de aroma e paladar finos, reconhecido pelo IVDP, I. P., com direito ao uso da designação, nos termos referidos no artigo 47.º;
 
@@ -1305,7 +1307,7 @@ d) Porto com Indicação de Idade - Vinho do Porto de elevada qualidade, obtido 
 
 e) Crusted - Vinho do Porto de elevada qualidade, retinto e encorpado, no momento do engarrafamento, de aroma e paladar finos, obtido por lotação de vinhos de forma a se obter complementaridade de características organoléticas, cujas características peculiares levam à formação de depósito (crosta) na parede da garrafa onde se efetua parte do estágio e reconhecido pelo IVDP, I. P., com direito ao uso da designação nos termos referidos no artigo 51.º;
 
-f) Reserva Ruby ou Ruby Reserve, Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve - Vinho do Porto de muito boa qualidade, apresentando complexidade de aroma e sabor, obtido por lotação de vinhos de grau de estágio variável que lhe conferem características organoléticas específicas e reconhecido pelo IVDP, I. P., com direito ao uso da designação nos termos referidos no artigo 52.º;
+f) Reserva Ruby ou [nome], Reserva Tawny ou Tawny Reserve e Reserva Branco, Blanc Reserve ou White Reserve - Vinho do Porto de muito boa qualidade, apresentando complexidade de aroma e sabor, obtido por lotação de vinhos de grau de estágio variável que lhe conferem características organoléticas específicas e reconhecido pelo IVDP, I. P., com direito ao uso da designação nos termos referidos no artigo 52.º;
 
 g) Garrafeira - Vinho do Porto tinto ou branco com características organoléticas de elevada qualidade e proveniente de uma só vindima, com estágio em madeira durante um período mínimo de 4 a 8 anos após a vindima, seguido de um período de estágio em vidro igual ou superior a 15 anos, com direito ao uso da designação nos termos referidos no artigo 45.º;
 

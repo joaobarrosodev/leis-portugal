@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135295:por
 title: Portaria n.º 463/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Dr. Pedro Abecasis de Andrada da Costa Pereira
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 463/2022
 
-Louvo o Dr. Pedro Abecasis de Andrada da Costa Pereira, Conselheiro de Embaixada, do Quadro Diplomático do Ministério dos Negócios Estrangeiros, pela forma muito competente, dedicada e eficiente como desempenhou as funções de meu Adjunto Diplomático.
+Louvo o Dr. [nome], Conselheiro de Embaixada, do Quadro Diplomático do Ministério dos Negócios Estrangeiros, pela forma muito competente, dedicada e eficiente como desempenhou as funções de meu Adjunto Diplomático.
 
-O Dr. Pedro Abecasis Costa Pereira é uma pessoa com conhecimentos e experiência profissional diplomática muito relevantes e que, a par da sua proatividade, dinâmica e aptidões linguísticas, desempenhou com eficácia as várias tarefas que lhe foram cometidas no quadro do relacionamento internacional em matéria de Defesa. De forma muito competente, organizou a preparação das atividades do Ministro da Defesa Nacional, em especial, a preparação das visitas e reuniões internacionais de alto-nível, quer bilaterais, quer no âmbito da Organização do Tratado do Atlântico Norte, da Organização das Nações Unidas e da Iniciativa Europeia de Intervenção, entre outras. Neste âmbito, relevo de forma muito particular a permanente articulação com a Direção-Geral de Política da Defesa Nacional e com o Ministério dos Negócios Estrangeiros.
+O Dr. [nome] é uma pessoa com conhecimentos e experiência profissional diplomática muito relevantes e que, a par da sua proatividade, dinâmica e aptidões linguísticas, desempenhou com eficácia as várias tarefas que lhe foram cometidas no quadro do relacionamento internacional em matéria de Defesa. De forma muito competente, organizou a preparação das atividades do Ministro da Defesa Nacional, em especial, a preparação das visitas e reuniões internacionais de alto-nível, quer bilaterais, quer no âmbito da Organização do Tratado do Atlântico Norte, da Organização das Nações Unidas e da Iniciativa Europeia de Intervenção, entre outras. Neste âmbito, relevo de forma muito particular a permanente articulação com a Direção-Geral de Política da Defesa Nacional e com o Ministério dos Negócios Estrangeiros.
 
-A par do seu desempenho profissional de grande qualidade, o Dr. Pedro Abecasis Costa Pereira relevou sempre uma atitude de grande cordialidade, disponibilidade e elevado trato e simpatia, no seu relacionamento com todos os elementos do meu Gabinete, conquistando a amizade, o apreço e o respeito de todos aqueles com quem trabalhou.
+A par do seu desempenho profissional de grande qualidade, o Dr. [nome] relevou sempre uma atitude de grande cordialidade, disponibilidade e elevado trato e simpatia, no seu relacionamento com todos os elementos do meu Gabinete, conquistando a amizade, o apreço e o respeito de todos aqueles com quem trabalhou.
 
-Pelas razões enunciadas, os serviços do Dr. Pedro Abecasis Costa Pereira devem ser considerados de muito elevado mérito, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
+Pelas razões enunciadas, os serviços do Dr. [nome] devem ser considerados de muito elevado mérito, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, ao Dr. Pedro Abecasis Costa Pereira.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, ao Dr. [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

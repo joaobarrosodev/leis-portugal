@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ validation:
 
 # Edital n.º 224/2001 (2.ª série)
 
-Edital n.º 224/2001 (2.ª série). - Por despacho de 14 de Março de 2001 do vice-reitor da Universidade Técnica de Lisboa, proferido por delegação, prof. Doutor Fernando Manuel Ramôa Cardoso Ribeiro, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 727/2000, publicado no Diário da República, 2.ª série, n.º 243, de 20 de Outubro de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Florestal do Instituto Superior de Agronomia, nos seguintes termos:
+Edital n.º 224/2001 (2.ª série). - Por despacho de 14 de Março de 2001 do vice-reitor da Universidade Técnica de Lisboa, proferido por delegação, prof. Doutor [nome], é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 727/2000, publicado no Diário da República, 2.ª série, n.º 243, de 20 de Outubro de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Florestal do Instituto Superior de Agronomia, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Rui Manuel Vítor Cortes, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Ilídio Rosário Santos Moreira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Dias dos Santos Pereira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Armando Valeriano Madeira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Martins Soares David, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António Manuel Dorotêa Fabião, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Francisco Manuel Cardoso de Castro Rego, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

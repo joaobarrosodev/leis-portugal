@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,47 +98,47 @@ Onde se lê:
 
 «Júri n.º 2 de Cardiologia - Região Norte
 
-Ana Filipa Polónia de Brito Cordeiro - Aprovado
+[nome] - Aprovado
 
-Ana Isabel Pereira de Azevedo - Aprovado
+[nome] - Aprovado
 
-Ana Rita Biscaia Godinho - Aprovado
+[nome] - Aprovado
 
-Bruno Miguel Fernandes Brochado - Aprovado
+[nome] - Aprovado
 
-Glória Patrícia Pedrosa de Abreu - Aprovado
+[nome] - Aprovado
 
-Gonçalo Neves Pestana - Aprovado
+[nome] - Aprovado
 
-Joana Catarina Duarte Rodrigues - Aprovado
+[nome] - Aprovado
 
-José Miguel Pina Amado - Aprovado
+[nome] - Aprovado
 
-Vânia Marisa Faustino Enes - Aprovado»
+[nome] - Aprovado»
 
 deve ler-se:
 
 «Júri n.º 2 de Cardiologia - Região Norte
 
-Ana Filipa Polónia de Brito Cordeiro - Aprovado
+[nome] - Aprovado
 
-Ana Isabel Pereira de Azevedo - Aprovado
+[nome] - Aprovado
 
-Ana Rita Biscaia Godinho - Aprovado
+[nome] - Aprovado
 
-Bruno Miguel Fernandes Brochado - Aprovado
+[nome] - Aprovado
 
-Dina Maria Correia Bento - Aprovado
+[nome] - Aprovado
 
-Glória Patrícia Pedrosa de Abreu - Aprovado
+[nome] - Aprovado
 
-Gonçalo Neves Pestana - Aprovado
+[nome] - Aprovado
 
-Joana Catarina Duarte Rodrigues - Aprovado
+[nome] - Aprovado
 
-José Miguel Pina Amado - Aprovado
+[nome] - Aprovado
 
-Vânia Marisa Faustino Enes - Aprovado»
+[nome] - Aprovado»
 
 15 de junho de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

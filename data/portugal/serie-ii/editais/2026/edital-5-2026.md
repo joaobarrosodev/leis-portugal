@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Considerando:
 
 4 - O Regulamento da Organização dos Serviços Municipais, publicado por Edital n.º 1475/2021, Diário da República, 2.ª série, Parte H, n.º 249, de 27 de dezembro, com as alterações introduzidas pelo Edital n.º 1558/2022, Diário da República, 2.ª série, Parte H, n.º
 
-205, de 24 de outubro, conjugados com o n.º 4 do artigo 58.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela Lei n.º 5-A/202, de 11 de janeiro, torno público, nos termos e para os efeitos do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que nesta data nomeio, ao abrigo da alínea b), n.º 2 do artigo 35.º do mesmo diploma, como Oficial Público para lavrar todos os contratos nos termos da lei a Técnica Superior Jurista, Sara Maria Azevedo Barroso de Sá Carneiro.
+205, de 24 de outubro, conjugados com o n.º 4 do artigo 58.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela Lei n.º 5-A/202, de 11 de janeiro, torno público, nos termos e para os efeitos do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que nesta data nomeio, ao abrigo da alínea b), n.º 2 do artigo 35.º do mesmo diploma, como Oficial Público para lavrar todos os contratos nos termos da lei a Técnica Superior Jurista, [nome].
 
-A mesma, nas suas ausências ou impedimentos e também por motivos de celeridade quando o volume de trabalho assim o exigir, será coadjuvada, atenta a formação académica e profissional respetiva, e por ordem sucessiva, por Luís Miguel Alves Fernandes, Susana Cláudia Machado de Sousa Lobo e Quintino Ferreira Pinto.
+A mesma, nas suas ausências ou impedimentos e também por motivos de celeridade quando o volume de trabalho assim o exigir, será coadjuvada, atenta a formação académica e profissional respetiva, e por ordem sucessiva, por [nome], [nome].
 
 Com o presente fica revogado o despacho por mim exarado em 30 de março de 2022.
 

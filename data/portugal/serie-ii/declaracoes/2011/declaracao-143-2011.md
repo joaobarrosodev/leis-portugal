@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ i) Planta de enquadramento, à escala de 1:250 000;
 
 ii) Extracto da planta de ordenamento do PDM de Rio Maior, à escala de 1:25 000;
 
-iii) Extracto da planta de condicionantes - RAN e REN do PDM de Rio Maior, à escala de 1:25 000;
+iii) Extracto da planta de condicionantes - [nome] de Rio Maior, à escala de 1:25 000;
 
 iv) Extracto da planta de condicionantes - sistema viário do PDM de Rio Maior, à escala de 1:25 000;
 

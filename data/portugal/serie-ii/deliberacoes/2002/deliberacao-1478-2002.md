@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Deliberação n.º 1478/2002. - Nos termos do artigo 18.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, o respectivo conselho directivo delibera:
 
-1 - Delegar no presidente do conselho directivo, Dr. Rui Manuel Leão Martinho, com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
+1 - Delegar no presidente do conselho directivo, Dr. [nome], com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
 
 a) Direcção de Supervisão;
 
@@ -105,7 +107,7 @@ c) Delegação do Porto.
 
 1.1 - A presente delegação inclui a representação do ISP a nível nacional e internacional no âmbito do normal funcionamento daquelas áreas.
 
-2 - Delegar no vice-presidente do conselho directivo, Dr. António Manuel da Silva Osório, com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
+2 - Delegar no vice-presidente do conselho directivo, Dr. [nome], com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
 
 a) Departamento de Sistemas de Informação;
 
@@ -117,7 +119,7 @@ d) Departamento de Documentação.
 
 2.1 - A presente delegação inclui a representação do ISP a nível nacional no âmbito do normal funcionamento daquelas áreas.
 
-3 - Delegar no vogal do conselho directivo Dr. Rodrigo Fernandes Homem de Lucena, com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
+3 - Delegar no vogal do conselho directivo Dr. [nome], com a faculdade de subdelegar, as competências para os actos de orientação e gestão das seguintes áreas de funcionamento:
 
 a) Departamento Jurídico;
 
@@ -129,7 +131,7 @@ d) Departamento do FAT - Fundo de Acidentes de Trabalho.
 
 3.1 - A presente delegação inclui a representação do ISP a nível nacional no âmbito do normal funcionamento daquelas áreas.
 
-4 - Delegar no vogal do conselho directivo Dr. Rui Carlos Alvarez Carp, com a faculdade de subdelegar, as competências para os actos de orientação e gestão da seguinte área de funcionamento:
+4 - Delegar no vogal do conselho directivo Dr. [nome], com a faculdade de subdelegar, as competências para os actos de orientação e gestão da seguinte área de funcionamento:
 
 Direcção de Serviços Partilhados.
 

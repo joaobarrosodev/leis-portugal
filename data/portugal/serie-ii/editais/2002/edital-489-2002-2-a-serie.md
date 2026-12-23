@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 489/2002 (2.ª série)
 
-Edital n.º 489/2002 (2.ª série). - Por despacho de 14 de Dezembro de 2001 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de mestrado em Matemática para o Ensino cujo tema é "Equações algébricas", requeridas pela licenciada Márcia Freitas Teixeira Furtado:
+Edital n.º 489/2002 (2.ª série). - Por despacho de 14 de Dezembro de 2001 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de mestrado em Matemática para o Ensino cujo tema é "Equações algébricas", requeridas pela licenciada [nome]:
 
-Presidente - Prof. Doutora Margarida Maria Coelho Ribeiro de Faria, professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino.)
+Presidente - Prof. [nome], professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino.)
 
 Vogais:
 
-Prof. Doutor Jorge Nuno Monteiro de Oliveira e Silva (orientador), professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome] (orientador), professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor José Francisco da Silva Costa Rodrigues, professor catedrático do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor catedrático do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor José Luís da Silva, professor auxiliar do Departamento de Matemática da Universidade da Madeira.
+Prof. [nome], professor auxiliar do Departamento de Matemática da Universidade da Madeira.
 
-14 de Dezembro de 2001. - A Responsável pelo Sector Académico, Maria Lurdes Cunha e Silva.
+14 de Dezembro de 2001. - A Responsável pelo Sector Académico, [nome].

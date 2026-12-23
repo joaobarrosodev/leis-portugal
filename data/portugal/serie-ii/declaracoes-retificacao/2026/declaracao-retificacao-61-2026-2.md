@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Devido a alteração do Presidente de júri publicado pelo [Aviso n.º 29211/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/29211-2025-953219117) no Diário da República n.º 229 (2.ª série), de 26 de novembro de 2025, é necessário alteração do ato publicado, pelo que onde se lê:
 
-«Presidente - Doutor Feliz Manuel Barrão Minhós, Professor Catedrático da Escola de Ciências e Tecnologia da Universidade de Évora.»
+«Presidente - Doutor [nome], Professor Catedrático da Escola de Ciências e Tecnologia da Universidade de Évora.»
 
 deve ler-se:
 
-«Presidente - Doutora Fátima de Jesus Folgôa Baptista, Professora Catedrática da Escola Ciências e Tecnologia da Universidade de Évora.»
+«Presidente - Doutora [nome], Professora Catedrática da Escola Ciências e Tecnologia da Universidade de Évora.»
 
 8 de janeiro de 2026. - A Vice-Reitora para a Educação e Inovação Pedagógica, Ana Paula Canavarro.
 

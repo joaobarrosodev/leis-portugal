@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1066,7 +1068,7 @@ Prevê-se a execução de um aro/sapata em betão pré moldado, (cujas dimensõe
 
 A cabeceira da sepultura é constituída por tampo liso em pedra com 4 cm de espessura (dimensões 0,71 x 0,55 m) assente sobre a bordadura conforme indicado em projeto.
 
-Os elementos Pétreos são ligados entre si por peças metálicas, em Aço Inox de 1.º qualidade, garantindo assim a perfeita fixação.
+Os elementos Pétreos são ligados entre si por peças metálicas, em [nome] de 1.º qualidade, garantindo assim a perfeita fixação.
 
 Os elementos de construção da sepultura serão de pedra, podendo ser utilizado Granito, Mármore claro de Estremoz ou Lioz, amaciado, de 1.º qualidade.
 

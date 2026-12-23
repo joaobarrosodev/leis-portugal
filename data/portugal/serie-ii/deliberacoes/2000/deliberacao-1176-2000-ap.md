@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1176/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 26 de Junho de 2000, no uso das competências delegadas:
 
-Susana Margarida Silva Moutinho Magalhães - nomeada, provisoriamente, precedida de concurso, no lugar de técnica-profissional de 2.ª classe da área de biblioteca e documentação, da carreira técnico-profissional da área de biblioteca e documentação, do quadro de pessoal deste Centro.
+[nome] - nomeada, provisoriamente, precedida de concurso, no lugar de técnica-profissional de 2.ª classe da área de biblioteca e documentação, da carreira técnico-profissional da área de biblioteca e documentação, do quadro de pessoal deste Centro.
 
-José António de Barros Almeida - nomeado, provisoriamente, precedido de concurso, no lugar de carpinteiro, da carreira de pessoal operário altamente qualificado, do quadro de pessoal deste Centro.
+[nome] - nomeado, provisoriamente, precedido de concurso, no lugar de carpinteiro, da carreira de pessoal operário altamente qualificado, do quadro de pessoal deste Centro.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

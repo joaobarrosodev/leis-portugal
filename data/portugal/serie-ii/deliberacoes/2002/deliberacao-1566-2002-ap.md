@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 1566/2002 - AP. - Por deliberação do conselho de administra
 
 Nomeados os seguintes enfermeiros do quadro de pessoal deste Hospital, precedendo concurso interno geral de ingresso, cessando a situação anterior com efeitos à data da publicação no Diário da República:
 
-Paulo Agostinho Leite Sousa - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Raquel Maria Mota da Silva - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Maria Inês de Oliveira Gonçalves - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Andrea Cristiana da Silva Oliviera - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Filipa Maria Almeida Reis - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Cláudia Cristina Carvalho Vieira de Oliveira - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Cristina Maria Pereira Cardoso - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
-Ana Sofia Rebelo Martins Mendes - escalão 1, índice 110.
+[nome] - escalão 1, índice 110.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

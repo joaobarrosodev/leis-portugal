@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1342/2010
 
 Por ter saído com inexactidão o aviso (extracto) n.º 13026/2010, publicado no Diário da República, 2.ª série, n.º 125, de 30 de Junho de 2010, a p. 35714, rectifica-se que onde se lê:
 
-«Bárbara Cortes Magalhães de Castro Gonçalves [...] Unidade de Desenvolvimento Social - Núcleo de Planeamento e Gestão da Informação»
+«[nome] [...] Unidade de Desenvolvimento Social - Núcleo de Planeamento e Gestão da Informação»
 
 deve ler-se:
 
-«Bárbara Cortes Magalhães de Castro Gonçalves [...] Unidade de Desenvolvimento Social».
+«[nome] [...] Unidade de Desenvolvimento Social».
 
 30 de Junho de 2010. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

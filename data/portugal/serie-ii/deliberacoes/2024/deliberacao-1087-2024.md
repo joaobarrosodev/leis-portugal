@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:884568020:por
 title: Deliberação n.º 1087/2024
 short_title: null
-summary: Nomeação da licenciada Tatiana Neto de Figueiredo, em regime de substituição, como coordenadora da Unidade de Instrução
-  de Pedidos de Proteção Internacional.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Instrução de Pedidos de
+  Proteção Internacional.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 9 de fevereiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da Licenciada Tatiana Neto de Figueiredo, em regime de substituição, como Coordenadora da Unidade de Instrução de Pedidos de Proteção Internacional (UIPPI), na dependência hierárquica do Centro Nacional para o Asilo e Refugiados AIMA.
+1 - Proceder à nomeação da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Instrução de Pedidos de Proteção Internacional (UIPPI), na dependência hierárquica do Centro Nacional para o Asilo e Refugiados AIMA.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Instrução de Pedidos de Proteção Internacional (UIPPI), o cargo de dirigente intermédio de 3.º grau.
 
@@ -107,32 +109,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 ## ANEXO — Nota Curricular
 
-Nome completo: Tatiana Neto de Figueiredo
-
-Naturalidade: Fátima, Ourém
-
-Data de nascimento: [data]
-
-Licenciatura: Direito pela Faculdade de Direito da Universidade de Coimbra
-
-Mestrado: Ciências Jurídico-Forenses pela Faculdade de Direito da Universidade de Coimbra
-
-Funções:
-
-Iniciou funções no Alto Comissariado para as Migrações, I. P. a 16 de outubro de 2017 como mediadora sociocultural. A 1 de outubro de 2021 ingressou no mesmo instituto público como trabalhadora em funções públicas;
-
-Entre 1 de novembro de 2022 e 31 de janeiro de 2024 exerceu funções de Coordenação do gabinete de apoio à Comissão para a Igualdade e Contra a Discriminação Racial (CICDR) que funcionava junto do ACM, I. P.;
-
-Principais formações relevantes:
-
-Formação SIADAP para Avaliadores, ministrada pela empresa Companhia Própria - fevereiro 2023
-
-Workshop on Structural Racism, promovido pela Comissão Europeia em cooperação com o Ministério da Justiça da Finlândia - novembro 2022
-
-Training on the Use of Equality Data in Non-Discrimination Legal Casework, promovido pela Equinet - outubro 2022
-
-Curso sobre o Código do Procedimento Administrativo, ministrado pelo Instituto Jurídico de Ciências Jurídico Políticas (ICJP) - Faculdade de Direito da Universidade de Lisboa entre outubro 2021 - novembro 2021
-
-Discurso de ódio: conceito, limites da liberdade de expressão e responsabilidade disciplinar e criminal, ministrado pelo UNIFOJ - setembro 2020
+[…]
 
 317964273

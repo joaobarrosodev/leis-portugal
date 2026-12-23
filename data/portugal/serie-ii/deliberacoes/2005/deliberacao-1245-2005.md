@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Considerando que se verificou que a sociedade não possuía qualquer documentaç
 
 Considerando que o conselho de administração do INFARMED deliberou, em 17 de Julho de 2001, suspender todas as autorizações de introdução no mercado de todos os medicamentos de que era titular a sociedade Caldeira e Marques, Lda., em virtude do não cumprimento das obrigações legais para o exercício da actividade, nomeadamente no que concerne ao [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e às normas do Guia das Boas Praticas de Fabrico de Medicamentos, aprovado pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro;
 
-Considerando que a sociedade Caldeira e Marques, Lda., submeteu no INFARMED um pedido de alteração do local de fabrico do medicamento Amoxicilina, cápsulas, 500 mg, indicando como fabricante a sociedade Reig Jofré, S. A., sito na C/ Jarama, Poligno Industrial, E-45007, Toledo, Espanha, deferido pelo INFARMED em 21 de Outubro de 2004;
+Considerando que a sociedade Caldeira e Marques, Lda., submeteu no INFARMED um pedido de alteração do local de fabrico do medicamento Amoxicilina, cápsulas, 500 mg, indicando como fabricante a sociedade [nome], S. A., sito na C/ Jarama, Poligno Industrial, E-45007, Toledo, Espanha, deferido pelo INFARMED em 21 de Outubro de 2004;
 
-Considerando que a sociedade Reig Jofré, S. A., é detentora da autorização de fabrico n.º 1155-E, que contempla a forma farmacêutica do medicamento Amoxicilina, cápsulas, 500 mg;
+Considerando que a sociedade [nome], S. A., é detentora da autorização de fabrico n.º 1155-E, que contempla a forma farmacêutica do medicamento Amoxicilina, cápsulas, 500 mg;
 
 Considerando que a sociedade Caldeira e Marques, Lda., vem agora solicitar a revogação da suspensão da autorização de introdução no mercado (AIM) do medicamento Amoxicilina, cápsulas, 500 mg;
 

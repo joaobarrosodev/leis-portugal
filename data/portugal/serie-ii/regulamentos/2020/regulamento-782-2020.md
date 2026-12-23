@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -388,7 +390,7 @@ Relatório avaliação imobiliária de 12 lotes para construção
 
 Introdução
 
-O presente relatório tem por objetivo avaliar 12 lotes para construção, localizados na Rua dos Bacelinhos na Freguesia de Santo António, no Concelho de São Roque na Ilha do Pico. Os lotes em assunto resultaram de uma operação de loteamento do terreno que se encontra inscrito na matriz predial sob o n.º 823 da freguesia e concelho atrás referidos do distrito da Horta.
+O presente relatório tem por objetivo avaliar 12 lotes para construção, localizados na Rua dos Bacelinhos na Freguesia de Santo António, no Concelho de São Roque na Ilha do Pico. Os lotes em assunto resultaram de uma operação de loteamento do terreno que se encontra inscrito na matriz predial sob o n.º [número] da freguesia e concelho atrás referidos do distrito da Horta.
 
 Para o efeito, procedeu-se a um reconhecimento do loteamento, o que permitiu obter dados importantes para a elaboração da avaliação, bem como informações relevantes para a identificação de situações especiais.
 

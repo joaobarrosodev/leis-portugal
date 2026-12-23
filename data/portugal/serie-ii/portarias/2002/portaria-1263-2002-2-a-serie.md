@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Portaria n.º 1263/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais PA:
 
-ALF ASPOFG PA 092694 K, Paulo Jorge Casimiro Vieira - AFA.
+ALF ASPOFG PA [número] K, [nome] - AFA.
 
-ALF ASPOFG PA 092597 H, Francisco António César Balhanas - BA 1.
+ALF ASPOFG PA [número] H, [nome] - BA 1.
 
-ALF ASPOFG PA 082237 L, Mário Luís de Jesus Arrais - BA 6.
+ALF ASPOFG PA [número] L, [nome] - BA 6.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Deliberação n.º 939/2010
 
-Luís Miguel Carraça Franco (Dr.), na qualidade de Presidente da Câmara Municipal de Alcochete, torna pública, nos termos e para efeitos do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela autarquia à qual preside na sua reunião de 21/04/2010, a qual passa a transcrever cf. patente em acta, na sequência das deliberações de 11/11/2009 e de 23/12/2009, publicadas na 2.ª série do D.R. n.º 44, de 4 de Março de 2010:
+[nome] (Dr.), na qualidade de Presidente da Câmara Municipal de Alcochete, torna pública, nos termos e para efeitos do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela autarquia à qual preside na sua reunião de 21/04/2010, a qual passa a transcrever cf. patente em acta, na sequência das deliberações de 11/11/2009 e de 23/12/2009, publicadas na 2.ª série do D.R. n.º 44, de 4 de Março de 2010:
 
 Reunião de Câmara de 2010.04.21:
 
 «[...] Construção do Centro Escolar de S. Francisco - Proc.º I - 02/10 - Autorização da despesa; aprovação das peças do procedimento (convite e caderno de encargos); designação de júri; escolha das entidades a convidar.
 
-Pelo senhor Vereador José Luís dos Santos Alfélua foi apresentada a seguinte proposta:
+Pelo senhor [nome] foi apresentada a seguinte proposta:
 
 De acordo com a informação técnica da Divisão de Obras Municipais e Rede Viária, n.º 048/10/DOMRV, referente à empreitada referida em epígrafe, propomos à aprovação da Câmara Municipal o seguinte:
 
@@ -121,7 +123,7 @@ Oikos - Construções, S. A. - Alvará de Construção n.º 2643;
 
 Montiterras - Soc. de Terraplanagens, S. A. - Alvará de Construção n.º 1408;
 
-Tomás de Oliveira Empreiteiros, S. A. - Alvará de Construção n.º 610.'
+[nome], S. A. - Alvará de Construção n.º 610.'
 
 Da referida informação técnica consta o seguinte:
 
@@ -151,21 +153,21 @@ Decidir sobre a designação do Júri que irá conduzir o presente procedimento,
 
 Membros Efectivos:
 
-Vice-Presidente José Luís Alfélua (Presidente do Júri).
+Vice-Presidente [nome] (Presidente do Júri).
 
-Eng.º Vítor Valente.
+Eng.º [nome].
 
-Dra. Cláudia Carneiro.
+Dra. [nome].
 
-Arqt.ª Rute Vaz.
+Arqt.ª [nome].
 
-Sra. Ana Paula Dias (Secretária).
+Sra. [nome] (Secretária).
 
 Membros Suplentes:
 
-Eng.º Cláudio Casinhas.
+Eng.º [nome].
 
-Eng.ª Sónia Maria.
+Eng.ª [nome].
 
 4 - De acordo com o disposto no n.º 1 do artigo 113.º do CCP, a escolha das entidades convidadas a apresentar proposta no procedimento de ajuste directo cabe ao órgão competente para a decisão de contratar, sendo que, para efeitos de aplicação do artigo 112.º do CCP, nos procedimentos de ajuste directo adoptados ao abrigo do regime estabelecido pelo [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, que é o presente caso, deve a entidade adjudicante convidar, pelo menos, três entidades distintas para apresentação de propostas.
 

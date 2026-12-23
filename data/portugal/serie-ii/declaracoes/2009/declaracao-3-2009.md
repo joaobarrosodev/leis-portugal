@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Declaração n.º 3/2009
 
-Por ter renunciado ao mandato, cessou, em 18 de Dezembro de 2008, as suas funções como membro da Comissão de Acesso aos Documentos Administrativos (CADA) o Dr. Eduardo Manuel Castro Guimarães de Carvalho Campos [cf. alínea c) do n.º 4 do artigo 29.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto].
+Por ter renunciado ao mandato, cessou, em 18 de Dezembro de 2008, as suas funções como membro da Comissão de Acesso aos Documentos Administrativos (CADA) o Dr. [nome] [cf. alínea c) do n.º 4 do artigo 29.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto].
 
 29 de Dezembro de 2008. - O Presidente, António José Pimpão.

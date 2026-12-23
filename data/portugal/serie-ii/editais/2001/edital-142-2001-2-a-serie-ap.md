@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ f) Qualquer pessoa ou entidade.
 
 ###### Artigo 3.º — Âmbito
 
-1 - Os cemitérios municipais da Eirinha, Carvoeira e Carvalhal de Mançores, destinam-se à inumação e cremação dos cadáveres de indivíduos falecidos na área do município de Penacova, excepto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio.
+1 - Os cemitérios municipais da Eirinha, [nome], destinam-se à inumação e cremação dos cadáveres de indivíduos falecidos na área do município de Penacova, excepto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio.
 
 2 - Poderão ainda ser inumados ou cremados nos cemitérios municipais de Penacova, referidos no número anterior, observadas, quando for caso disso, as disposições legais e regulamentares:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ Assim, obtido parecer favorável da entidade emitente, republica-se a referida l
 
 24 de setembro de 2023. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 
-Número: 36146
+Número: [número]
 
-NOME: MARIA ALCINA DOS SANTOS ALVES MONTEIRO E SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 413/2022 Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -115,15 +117,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44515
+Número: [número]
 
-NOME: MARIA DE FÁTIMA DE SOUSA E SILVA VIGÁRIO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 697/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -133,15 +135,15 @@ Tribunal: Alenquer núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43941
+Número: [número]
 
-NOME: JOSÉ ANTÓNIO DA COSTA OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 754/2022 Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -151,15 +153,15 @@ Tribunal: Sintra TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 44552
+Número: [número]
 
-NOME: MARIA DO CARMO DOS SANTOS CAMPANTE
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 822/2022 Antiguidade: 21 anos, 9 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -171,15 +173,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 34894
+Número: [número]
 
-NOME: DULCE PIRES PIMENTEL
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Mirandela TAFiscal
 
-N.º Ordem: 869/2022 Antiguidade: 20 anos, 10 meses, 16 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 10 meses, 16 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -189,15 +191,15 @@ Tribunal: Vila Real núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46856
+Número: [número]
 
-NOME: JOSÉ ANTÓNIO BALTAZAR AURÉLIO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1139/2022 Antiguidade: 16 anos, 8 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 16 anos, 8 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -209,15 +211,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 46122
+Número: [número]
 
-NOME: ANA CRISTINA TEIXEIRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 1402/2022 Antiguidade: 12 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -227,15 +229,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50649
+Número: [número]
 
-NOME: MARIA MANUELA SANTOS SILVESTRE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Albufeira núcleo
 
-N.º Ordem: 499/2022 Antiguidade: 12 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -245,29 +247,29 @@ Tribunal: Albufeira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 36036
+Número: [número]
 
-NOME: ANTÓNIO LUÍS ALVES MORAIS
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Torre Moncorvo núcleo
 
-Exerce funções: Macedo Cavaleiros núcleo como Escrivão Adjunto em Recolocação Transitória
+Exerce funções: [nome] núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1490/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
 Escrivão Adjunto
 
-Tribunal: Macedo Cavaleiros núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 32505
+Número: [número]
 
-NOME: ANA MANUELA FERREIRA NORONHA MATOS
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -275,7 +277,7 @@ Tribunal: Funchal núcleo
 
 Exerce funções: Santa Cruz núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 176/2022 Antiguidade: 26 anos, 7 meses, 15 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 26 anos, 7 meses, 15 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -285,9 +287,9 @@ Tribunal: Santa Cruz núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40615
+Número: [número]
 
-NOME: OTÍLIA MARIA MARTINS MEIRELES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -295,7 +297,7 @@ Tribunal: Santarém núcleo
 
 Exerce funções: Abrantes núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1111/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -305,15 +307,15 @@ Tribunal: Abrantes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46197
+Número: [número]
 
-NOME: CARLOS MIGUEL RODRIGUES COELHO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 1380/2022 Antiguidade: 12 anos, 9 meses, 13 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 12 anos, 9 meses, 13 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -323,9 +325,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46099
+Número: [número]
 
-NOME: RUI MANUEL TEIXEIRA MENESES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -333,7 +335,7 @@ Tribunal: Vila do Conde núcleo
 
 Exerce funções: Vila Nova Gaia núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1590/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -343,9 +345,9 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51951
+Número: [número]
 
-NOME: ANA CRISTINA RITA DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -353,7 +355,7 @@ Tribunal: Oliveira Bairro núcleo
 
 Exerce funções: Aveiro núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1693/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -365,15 +367,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52977
+Número: [número]
 
-NOME: PEDRO MIGUEL POMBO SOARES NUNES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Alenquer núcleo
 
-N.º Ordem: 1700/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -385,15 +387,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 44481
+Número: [número]
 
-NOME: CRISTINA MARIA DURÃES DA COSTA DIAS
+NOME: [nome] DA COSTA DIAS
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 1725/2022 Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -403,15 +405,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48574
+Número: [número]
 
-NOME: SUSANA MARGARIDA LOPES DA CRUZ
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 1825/2022 Antiguidade: 3 anos, 4 meses, 5 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 3 anos, 4 meses, 5 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -421,15 +423,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47096
+Número: [número]
 
-NOME: MARIA DA CONCEIÇÃO GONÇALVES BATISTA CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Águeda núcleo
 
-N.º Ordem: 1631/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -439,9 +441,9 @@ Tribunal: Santa Comba Dão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52443
+Número: [número]
 
-NOME: PAULO JOÃO ALPANDE VIEIRA DELGADO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -449,7 +451,7 @@ Tribunal: Águeda núcleo
 
 Exerce funções: Santa Maria Feira núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1699/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -459,15 +461,15 @@ Tribunal: Chaves núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 50775
+Número: [número]
 
-NOME: FERNANDA MARIA DOS SANTOS SILVA VARELA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 1768/2022 Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -477,9 +479,9 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52886
+Número: [número]
 
-NOME: VERA LÚCIA ALVES CALADO REVERENDO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -487,7 +489,7 @@ Tribunal: Portimão núcleo
 
 Exerce funções: Albufeira núcleo como Escrivão Adjunto em Recolocação Transitória
 
-N.º Ordem: 1924/2022 Antiguidade: 3 anos, 4 meses, 5 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 4 meses, 5 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -497,9 +499,9 @@ Tribunal: Lagos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47129
+Número: [número]
 
-NOME: NUNO AUGUSTO DE MIRA CURVA FERRO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -519,9 +521,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 49593
+Número: [número]
 
-NOME: BERNARDINO JOSÉ BATALHA TRINDADE
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -541,9 +543,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52938
+Número: [número]
 
-NOME: RUI PEDRO ANTUNES MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -563,9 +565,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52845
+Número: [número]
 
-NOME: LÍDIA MARIA PEREIRA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -585,9 +587,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 46766
+Número: [número]
 
-NOME: SILVÉRIA DE FÁTIMA FERNANDES DE ALMEIDA SIMÕES
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -607,9 +609,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52700
+Número: [número]
 
-NOME: LARA CRISTINA DUARTE BAIA TEIXEIRA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -629,31 +631,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52960
+Número: [número]
 
-NOME: AUGUSTA DA CONCEIÇÃO TERESO TOMÁS ALONSO
-
-Categoria: Escrivão Adjunto
-
-Tribunal: Loures núcleo
-
-Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Colocação
-
-N.º Ordem: S/N Antiguidade: 1 ano, 4 meses, 2 dias Classific. Serv.: S/C
-
-Provimento: Transferência
-
-Escrivão Adjunto
-
-Tribunal: Lisboa núcleo
-
-Obs.: Artigo 13.º, n.º 3
-
-Prazo para início de funções: 2 dias
-
-Número: 52742
-
-NOME: JOSÉ MANUEL DOS SANTOS PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -673,9 +653,31 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 53000
+Número: [número]
 
-NOME: EUNICE CALDEIRA TRINDADE
+NOME: [nome]
+
+Categoria: Escrivão Adjunto
+
+Tribunal: Loures núcleo
+
+Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Colocação
+
+N.º Ordem: S/N Antiguidade: 1 ano, 4 meses, 2 dias Classific. Serv.: S/C
+
+Provimento: Transferência
+
+Escrivão Adjunto
+
+Tribunal: Lisboa núcleo
+
+Obs.: Artigo 13.º, n.º 3
+
+Prazo para início de funções: 2 dias
+
+Número: [número]
+
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
@@ -695,15 +697,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 36043
+Número: [número]
 
-NOME: AURORA DE JESUS FERNANDES DE OLIVEIRA LUÍS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Mirandela núcleo
 
-N.º Ordem: 47/2022 Antiguidade: 32 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 32 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -713,15 +715,15 @@ Tribunal: Mirandela TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 26173
+Número: [número]
 
-NOME: JOSÉ FRANCISCO FONSECA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 99/2022 Antiguidade: 29 anos, 3 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 29 anos, 3 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -731,15 +733,15 @@ Tribunal: Bragança núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 40635
+Número: [número]
 
-NOME: ROSA MARIA OLIVEIRA MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Famalicão núcleo
 
-N.º Ordem: 105/2022 Antiguidade: 28 anos, 8 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 8 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -749,27 +751,27 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40389
+Número: [número]
 
-NOME: ANTÓNIO LUÍS CARRAZEDO QUITÉRIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 109/2022 Antiguidade: 28 anos, 8 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 8 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40638
+Número: [número]
 
-NOME: RUI HERCULANO DE LIMA RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -777,7 +779,7 @@ Tribunal: Leiria núcleo
 
 Exerce funções: Leiria Trib. Judicial Comarca como Escrivão Auxiliar em Apoio Técnico ao Conselho de Gestão
 
-N.º Ordem: 114/2022 Antiguidade: 28 anos, 7 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 7 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -785,15 +787,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40579
+Número: [número]
 
-NOME: MARIA DE LOS ANGELES DE GREGÓRIO CARNEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Verde núcleo
 
-N.º Ordem: 116/2022 Antiguidade: 28 anos, 7 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 7 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -803,15 +805,15 @@ Tribunal: Ponte da Barca núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40877
+Número: [número]
 
-NOME: ALDA DA GRAÇA GONÇALVES FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Chaves núcleo
 
-N.º Ordem: 119/2022 Antiguidade: 28 anos, 7 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 7 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -821,15 +823,15 @@ Tribunal: Chaves núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 34943
+Número: [número]
 
-NOME: MARIA JACINTA BORGES RODRIGUES GARCIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Bragança núcleo
 
-N.º Ordem: 135/2022 Antiguidade: 28 anos, 2 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 2 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -839,15 +841,15 @@ Tribunal: Bragança núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 38053
+Número: [número]
 
-NOME: RUI JORGE CORDEIRO DE SOUSA OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Rio Maior núcleo
 
-N.º Ordem: 136/2022 Antiguidade: 28 anos, 2 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 2 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -857,15 +859,15 @@ Tribunal: Rio Maior núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40746
+Número: [número]
 
-NOME: MARIA HELENA FERREIRA OSÓRIO COSTA SOARES
+NOME: [nome] COSTA SOARES
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lamego núcleo
 
-N.º Ordem: 137/2022 Antiguidade: 28 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -875,15 +877,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 42453
+Número: [número]
 
-NOME: ANABELA DOS SANTOS BANDEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Soure núcleo
 
-N.º Ordem: 156/2022 Antiguidade: 27 anos, 1 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 27 anos, 1 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -893,15 +895,15 @@ Tribunal: Soure núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 42381
+Número: [número]
 
-NOME: MARIA AURORA MARQUES PEREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Abrantes núcleo
 
-N.º Ordem: 162/2022 Antiguidade: 26 anos, 11 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 11 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -911,15 +913,15 @@ Tribunal: Abrantes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43742
+Número: [número]
 
-NOME: FERNANDA DO CÉU SILVA MORAIS SÁ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 171/2022 Antiguidade: 26 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -929,15 +931,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43945
+Número: [número]
 
-NOME: MARIA DE LURDES DIZ DA POÇA DINIZ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Bragança núcleo
 
-N.º Ordem: 174/2022 Antiguidade: 26 anos, 7 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 7 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -947,15 +949,15 @@ Tribunal: Bragança núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43809
+Número: [número]
 
-NOME: ISABEL MARIA TRIGO MOTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Valongo núcleo
 
-N.º Ordem: 176/2022 Antiguidade: 26 anos, 7 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 7 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -965,15 +967,15 @@ Tribunal: Maia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 42277
+Número: [número]
 
-NOME: MARIA DA CONCEIÇÃO CARDOSO RELVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cantanhede núcleo
 
-N.º Ordem: 201/2022 Antiguidade: 26 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -983,9 +985,9 @@ Tribunal: Cantanhede núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40520
+Número: [número]
 
-NOME: MANUEL FERNANDO GONÇALVES DA COSTA ANDRADE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -993,7 +995,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Gondomar núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 205/2022 Antiguidade: 26 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1003,15 +1005,15 @@ Tribunal: Gondomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46078
+Número: [número]
 
-NOME: PAULO MANUEL RAMOS TEIXEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 222/2022 Antiguidade: 25 anos, 5 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 5 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1021,15 +1023,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46158
+Número: [número]
 
-NOME: ALEXANDRA SOFIA VAZ DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 236/2022 Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1039,15 +1041,15 @@ Tribunal: Albergaria-a-Velha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44596
+Número: [número]
 
-NOME: ANA CRISTINA DAS NEVES SOARES LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 242/2022 Antiguidade: 25 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1057,15 +1059,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 45932
+Número: [número]
 
-NOME: CARLOS ARTUR OLIVEIRA FERREIRA CANDEIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 244/2022 Antiguidade: 25 anos, 2 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 2 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1075,15 +1077,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 45979
+Número: [número]
 
-NOME: JOÃO JOSÉ SERRALHA TEMUDO BEATO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Montijo núcleo
 
-N.º Ordem: 245/2022 Antiguidade: 25 anos, 2 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 2 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1093,15 +1095,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43897
+Número: [número]
 
-NOME: ALDINA DA CONCEIÇÃO LOUREIRO DE LEMOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 252/2022 Antiguidade: 25 anos, 0 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 0 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1111,15 +1113,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47076
+Número: [número]
 
-NOME: LUÍSA MARIA VIANA DIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Esposende núcleo
 
-N.º Ordem: 268/2022 Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1129,15 +1131,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46964
+Número: [número]
 
-NOME: DINIS DOS SANTOS SIMÕES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 274/2022 Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1147,15 +1149,15 @@ Tribunal: Penacova núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47099
+Número: [número]
 
-NOME: MARIA DE LA SALETE ALVES DE MOURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Mafra núcleo
 
-N.º Ordem: 282/2022 Antiguidade: 24 anos, 7 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1165,15 +1167,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47041
+Número: [número]
 
-NOME: JOSÉ FERNANDO TEIXEIRA DA MOTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Real núcleo
 
-N.º Ordem: 283/2022 Antiguidade: 24 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1183,15 +1185,15 @@ Tribunal: Vila Real núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46954
+Número: [número]
 
-NOME: CARLOS MANUEL PEREIRA SALVADOR
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Figueira Foz núcleo
 
-N.º Ordem: 286/2022 Antiguidade: 24 anos, 6 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1201,15 +1203,15 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46948
+Número: [número]
 
-NOME: CARLOS JORGE LORGA MORGADO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guarda núcleo
 
-N.º Ordem: 292/2022 Antiguidade: 24 anos, 6 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1219,15 +1221,15 @@ Tribunal: Guarda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47205
+Número: [número]
 
-NOME: VICTOR MANUEL SOARES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Gondomar núcleo
 
-N.º Ordem: 297/2022 Antiguidade: 24 anos, 6 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1237,15 +1239,15 @@ Tribunal: Gondomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46940
+Número: [número]
 
-NOME: CARLA CRISTINA DE SOUSA KASPRZYKOWSKI CRUZ
+NOME: [nome] CRUZ
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 301/2022 Antiguidade: 24 anos, 5 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 5 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1255,15 +1257,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48156
+Número: [número]
 
-NOME: ANA MARIA TRINDADE GOMES MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Maia núcleo
 
-N.º Ordem: 311/2022 Antiguidade: 24 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1273,15 +1275,15 @@ Tribunal: Maia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46933
+Número: [número]
 
-NOME: ANTÓNIO PEDRO FERNANDES DA SILVA CASTRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 322/2022 Antiguidade: 24 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1291,15 +1293,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47084
+Número: [número]
 
-NOME: MANUEL PEREIRA MARTINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 323/2022 Antiguidade: 24 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1309,15 +1311,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46799
+Número: [número]
 
-NOME: JOAQUIM ANTÓNIO GONÇALVES DE CASTRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viana Castelo núcleo
 
-N.º Ordem: 328/2022 Antiguidade: 24 anos, 2 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 2 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1327,15 +1329,15 @@ Tribunal: Valença núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47068
+Número: [número]
 
-NOME: LUÍS MANUEL COELHO FERREIRA DE MORAIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 333/2022 Antiguidade: 24 anos, 1 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 1 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1345,15 +1347,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47897
+Número: [número]
 
-NOME: CARLOS JORGE LOPES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra TAFiscal
 
-N.º Ordem: 341/2022 Antiguidade: 23 anos, 10 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1363,15 +1365,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48423
+Número: [número]
 
-NOME: JOSÉ CASTRO NOVAIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fafe núcleo
 
-N.º Ordem: 344/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1381,15 +1383,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48471
+Número: [número]
 
-NOME: MARIA JOSÉ DA SILVA MACHADO DE MELO SARRIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viana Castelo núcleo
 
-N.º Ordem: 345/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1399,15 +1401,15 @@ Tribunal: Vila Nova Cerveira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48365
+Número: [número]
 
-NOME: CRISTINA MARGARIDA M. MONTENEGRO QUEIRÓS GONÇALVES RIBEIRO DA CRUZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 348/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1417,15 +1419,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48502
+Número: [número]
 
-NOME: PEDRO MIGUEL LOPES DINIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 351/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1435,15 +1437,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48425
+Número: [número]
 
-NOME: JOSÉ GABRIEL ALVES BRAGANÇA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fundão núcleo
 
-N.º Ordem: 353/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1453,15 +1455,15 @@ Tribunal: Fundão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48545
+Número: [número]
 
-NOME: GRAZIELA DA CONCEIÇÃO MARQUES PINTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 355/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1471,15 +1473,15 @@ Tribunal: Albergaria-a-Velha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48522
+Número: [número]
 
-NOME: TITO LÍVIO GOMES MENDONÇA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 368/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1489,15 +1491,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48708
+Número: [número]
 
-NOME: MARIA FERNANDA DE OLIVEIRA VILAS BOAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 370/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1507,15 +1509,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48417
+Número: [número]
 
-NOME: JOAQUIM VIRGÍLIO BRIOTE DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Póvoa Lanhoso núcleo
 
-N.º Ordem: 375/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1525,15 +1527,15 @@ Tribunal: Póvoa Lanhoso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48387
+Número: [número]
 
-NOME: FERNANDO PAULO MACEDO ELAVAI
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 376/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1543,9 +1545,9 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48447
+Número: [número]
 
-NOME: MANUEL JOÃO SEQUEIRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -1553,7 +1555,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lamego núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 383/2022 Antiguidade: 23 anos, 10 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1563,15 +1565,15 @@ Tribunal: Moimenta Beira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48342
+Número: [número]
 
-NOME: ANTÓNIO JOSÉ MALHEIRO ARAÚJO RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Monção núcleo
 
-N.º Ordem: 386/2022 Antiguidade: 23 anos, 10 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1581,15 +1583,15 @@ Tribunal: Melgaço núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48484
+Número: [número]
 
-NOME: MÁRIO RUI BORGES DA COSTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Barcelos núcleo
 
-N.º Ordem: 389/2022 Antiguidade: 23 anos, 10 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1599,15 +1601,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48374
+Número: [número]
 
-NOME: EDUARDO FILIPE PINHEIRO SIMÕES PINTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 402/2022 Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1617,15 +1619,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48638
+Número: [número]
 
-NOME: MARIA GORETI TEIXEIRA VENTURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fafe núcleo
 
-N.º Ordem: 403/2022 Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1635,15 +1637,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48468
+Número: [número]
 
-NOME: MARIA DA GRAÇA PORTIJO CORREIOS FARINHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Castelo Branco núcleo
 
-N.º Ordem: 407/2022 Antiguidade: 23 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1653,9 +1655,9 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48475
+Número: [número]
 
-NOME: MARIA LAURINDA AMADO VEIGA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -1663,7 +1665,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Bragança núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 410/2022 Antiguidade: 23 anos, 9 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1673,15 +1675,15 @@ Tribunal: Miranda Douro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48690
+Número: [número]
 
-NOME: EDGAR MANUEL DUARTE FERREIRA PINTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 411/2022 Antiguidade: 23 anos, 9 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1691,15 +1693,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48366
+Número: [número]
 
-NOME: CRISTINA MARIA CARDOSO MENDES OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 413/2022 Antiguidade: 23 anos, 9 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1709,15 +1711,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48697
+Número: [número]
 
-NOME: GRAÇA MARIA DOS SANTOS FIGUEIREDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto Santo núcleo
 
-N.º Ordem: 425/2022 Antiguidade: 23 anos, 8 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 8 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1729,33 +1731,33 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 35779
+Número: [número]
 
-NOME: MARIA DULCE CARVALHO PIRES DE MOURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 429/2022 Antiguidade: 23 anos, 8 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 8 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49320
+Número: [número]
 
-NOME: FILIPE MANUEL FERREIRA GONÇALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Gondomar núcleo
 
-N.º Ordem: 434/2022 Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1765,15 +1767,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49639
+Número: [número]
 
-NOME: NATÉRCIA MARIA FERREIRA CHAVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Valongo núcleo
 
-N.º Ordem: 435/2022 Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1783,15 +1785,15 @@ Tribunal: Maia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49352
+Número: [número]
 
-NOME: RUI JORGE DOS SANTOS FIGUEIREDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 439/2022 Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1801,15 +1803,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49712
+Número: [número]
 
-NOME: FERNANDO JOSÉ CUNHA VIDEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 440/2022 Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1819,15 +1821,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49607
+Número: [número]
 
-NOME: LÍDIA MOREIRA GONÇALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 441/2022 Antiguidade: 23 anos, 6 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1837,15 +1839,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43910
+Número: [número]
 
-NOME: MARIA AMÉLIA ALVES DE OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 454/2022 Antiguidade: 23 anos, 5 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1855,15 +1857,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49373
+Número: [número]
 
-NOME: MARIA ETELVINA SOARES AZEVEDO COUTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: São João Madeira núcleo
 
-N.º Ordem: 463/2022 Antiguidade: 23 anos, 5 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1873,15 +1875,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50525
+Número: [número]
 
-NOME: MANUELA DA CONCEIÇÃO SEQUEIRA CARDOSO DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Valongo núcleo
 
-N.º Ordem: 466/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1891,15 +1893,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50592
+Número: [número]
 
-NOME: PAULA MARIA DA COSTA MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Póvoa de Varzim núcleo
 
-N.º Ordem: 467/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1909,15 +1911,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50572
+Número: [número]
 
-NOME: MARTA ANDREA FERREIRA DA COSTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 470/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1927,15 +1929,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50533
+Número: [número]
 
-NOME: MARIA DO CÉU JESUS GOMES SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Balcão Nacional de Injunções
 
-N.º Ordem: 471/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1945,15 +1947,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50638
+Número: [número]
 
-NOME: ANTÓNIO JOSÉ FERREIRA GOUVEIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 472/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1963,15 +1965,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50451
+Número: [número]
 
-NOME: FERNANDO MANUEL DINIS FERREIRA SERÔDIO PORTELA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 474/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1981,9 +1983,9 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50812
+Número: [número]
 
-NOME: MARIA FERNANDA FERREIRA MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -1991,7 +1993,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Porto Relação como Escrivão Auxiliar em Mobilidade na Categoria
 
-N.º Ordem: 475/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2001,15 +2003,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50646
+Número: [número]
 
-NOME: MARIA DE FÁTIMA TEIXEIRA DA COSTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Famalicão núcleo
 
-N.º Ordem: 486/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2019,9 +2021,9 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50500
+Número: [número]
 
-NOME: JOSÉ JOAQUIM SOARES GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2029,7 +2031,7 @@ Tribunal: Porto núcleo
 
 Exerce funções: Balcão Nacional do Arrendamento (BNA) como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 496/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -2037,15 +2039,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50657
+Número: [número]
 
-NOME: SUSANA MARIA TAVARES FREDERICO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 499/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2055,9 +2057,9 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50808
+Número: [número]
 
-NOME: MARIA CECÍLIA DA FONSECA PAIVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2065,7 +2067,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 501/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2075,9 +2077,9 @@ Tribunal: Sesimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44715
+Número: [número]
 
-NOME: MARIA OTÍLIA DE NOVAIS COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2085,7 +2087,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Fafe núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 503/2022 Antiguidade: 23 anos, 4 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2095,15 +2097,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50636
+Número: [número]
 
-NOME: ANA ISABEL DA COSTA VILA NUNES PIRES
+NOME: [nome] VILA [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Estarreja núcleo
 
-N.º Ordem: 514/2022 Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2113,33 +2115,33 @@ Tribunal: Estarreja núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50494
+Número: [número]
 
-NOME: JOSÉ CARLOS ALMEIDA DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 515/2022 Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50507
+Número: [número]
 
-NOME: LINA MARIA ANDRADE MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ovar núcleo
 
-N.º Ordem: 516/2022 Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2149,15 +2151,15 @@ Tribunal: Estarreja núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50496
+Número: [número]
 
-NOME: JOSÉ CARLOS PINTO ARAÚJO DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lousada núcleo
 
-N.º Ordem: 520/2022 Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2167,15 +2169,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50461
+Número: [número]
 
-NOME: HÉLDER JOSÉ ALMEIDA FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Celorico Beira núcleo
 
-N.º Ordem: 523/2022 Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2185,15 +2187,15 @@ Tribunal: Torre Moncorvo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44556
+Número: [número]
 
-NOME: MARIA MANUELA DIAS DE CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 539/2022 Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2203,15 +2205,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49332
+Número: [número]
 
-NOME: JOSÉ CARLOS XAVIER RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viana Castelo núcleo
 
-N.º Ordem: 541/2022 Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2221,15 +2223,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50497
+Número: [número]
 
-NOME: JOSÉ CORDEIRO VINTÉM
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ansião núcleo
 
-N.º Ordem: 550/2022 Antiguidade: 23 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2239,15 +2241,15 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50377
+Número: [número]
 
-NOME: ADELFO FRANCISCO ALVES EDRAL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 551/2022 Antiguidade: 23 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2257,15 +2259,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50811
+Número: [número]
 
-NOME: MARIA DE FÁTIMA PINTO RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 552/2022 Antiguidade: 23 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2275,15 +2277,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50737
+Número: [número]
 
-NOME: ALDINA MARIA DUARTE RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 555/2022 Antiguidade: 23 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2293,15 +2295,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50800
+Número: [número]
 
-NOME: JÚLIA MARIA SEBASTIÃO RIBEIRO DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amarante núcleo
 
-N.º Ordem: 560/2022 Antiguidade: 23 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2311,15 +2313,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50656
+Número: [número]
 
-NOME: SOFIA MARGARIDA DOS SANTOS SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Azeméis núcleo
 
-N.º Ordem: 567/2022 Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2329,15 +2331,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50831
+Número: [número]
 
-NOME: SANDRA FILIPA MOREIRA MENDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 569/2022 Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2347,15 +2349,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50477
+Número: [número]
 
-NOME: JOÃO ERNESTO RIBEIRO DE CASTRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Felgueiras núcleo
 
-N.º Ordem: 570/2022 Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2365,15 +2367,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50536
+Número: [número]
 
-NOME: MARIA DA CONCEIÇÃO FREITAS QUEIRÓS MOURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amarante núcleo
 
-N.º Ordem: 579/2022 Antiguidade: 23 anos, 3 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2383,33 +2385,33 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50758
+Número: [número]
 
-NOME: CARLA ISABEL NEVES ALBUQUERQUE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 580/2022 Antiguidade: 23 anos, 3 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50527
+Número: [número]
 
-NOME: MARGARIDA ISABEL BARBOSA LOURO SEQUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guarda núcleo
 
-N.º Ordem: 583/2022 Antiguidade: 23 anos, 3 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2419,15 +2421,15 @@ Tribunal: Gouveia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44614
+Número: [número]
 
-NOME: MARIA DA ESPERANÇA LOPES PINA CHIQUELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 584/2022 Antiguidade: 23 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2437,15 +2439,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50599
+Número: [número]
 
-NOME: PAULO MANUEL DE BESSA PACHECO REGO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lousada núcleo
 
-N.º Ordem: 587/2022 Antiguidade: 23 anos, 2 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 2 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2455,15 +2457,15 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50608
+Número: [número]
 
-NOME: REGINA CÉLIA DOS SANTOS SIMÕES VENTURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 602/2022 Antiguidade: 23 anos, 1 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 1 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2473,15 +2475,15 @@ Tribunal: Figueiró Vinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50421
+Número: [número]
 
-NOME: CARLOS MANUEL ABRUNHOSA BORGES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 604/2022 Antiguidade: 23 anos, 1 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 1 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2491,15 +2493,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50815
+Número: [número]
 
-NOME: MARIA HELENA PEREIRA DOS SANTOS RODRIGUES SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: São Pedro Sul núcleo
 
-N.º Ordem: 633/2022 Antiguidade: 22 anos, 10 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 10 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2509,9 +2511,9 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50512
+Número: [número]
 
-NOME: LUÍS FILIPE SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2519,7 +2521,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Instituto Gestão Financeira e Equipamentos da Justiça (IGFEJ) como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 635/2022 Antiguidade: 22 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2529,9 +2531,9 @@ Tribunal: Leiria núcleo
 
 Obs.: Mantém exercício de funções no IGFEJ com declaração de vacatura de lugar
 
-Número: 51427
+Número: [número]
 
-NOME: PAULO SÉRGIO LOPES MELO NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2539,7 +2541,7 @@ Tribunal: Coimbra TAFiscal
 
 Exerce funções: Zona Centro TAF como Escrivão Auxiliar em Apoio Técnico ao Conselho de Gestão
 
-N.º Ordem: 644/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2549,15 +2551,15 @@ Tribunal: Oliveira Bairro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51567
+Número: [número]
 
-NOME: JORGE PAULO SOARES NOBRE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Torres Vedras núcleo
 
-N.º Ordem: 648/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2567,9 +2569,9 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51383
+Número: [número]
 
-NOME: FERNANDO JORGE PEREIRA TAVARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2577,7 +2579,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 650/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2587,15 +2589,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51385
+Número: [número]
 
-NOME: FILIPE MANUEL DA CONCEIÇÃO SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 660/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2605,15 +2607,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51421
+Número: [número]
 
-NOME: MÓNICA CRISTINA FERREIRA DA SILVA REAL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 667/2022 Antiguidade: 22 anos, 8 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 8 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2623,9 +2625,9 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51466
+Número: [número]
 
-NOME: SUSANA MARIA RODRIGUES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2633,7 +2635,7 @@ Tribunal: Coimbra núcleo
 
 Exerce funções: DGAJ/Gabinete de Planeamento e Apoio à Direção como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 676/2022 Antiguidade: 22 anos, 8 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 8 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -2641,15 +2643,15 @@ Tribunal: Aveiro núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 51811
+Número: [número]
 
-NOME: ANTÓNIO JOÃO MARREIROS RAINHA
+NOME: [nome] RAINHA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sines núcleo
 
-N.º Ordem: 684/2022 Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2659,9 +2661,9 @@ Tribunal: Sines núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51840
+Número: [número]
 
-NOME: LUCÍLIA DO SACRAMENTO MOTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2669,7 +2671,7 @@ Tribunal: Pombal núcleo
 
 Exerce funções: Leiria núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 685/2022 Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2679,15 +2681,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51876
+Número: [número]
 
-NOME: MARIA MANUELA PIRES FREITAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Azeméis núcleo
 
-N.º Ordem: 686/2022 Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2697,15 +2699,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51805
+Número: [número]
 
-NOME: MARIA JOÃO CORVEIRA GONÇALVES DE FIGUEIREDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 687/2022 Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -2713,15 +2715,15 @@ Tribunal: Oliveira Bairro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51800
+Número: [número]
 
-NOME: JOSÉ MANUEL GONÇALVES DINIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 696/2022 Antiguidade: 22 anos, 5 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 5 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2731,15 +2733,15 @@ Tribunal: Oliveira Bairro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52776
+Número: [número]
 
-NOME: MARIA ELISABETE GUIMARÃES FILIPE FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 699/2022 Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2749,15 +2751,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52706
+Número: [número]
 
-NOME: FERNANDO JORGE AIRES VIZINHO GAIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ílhavo núcleo
 
-N.º Ordem: 701/2022 Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2767,15 +2769,15 @@ Tribunal: Ílhavo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52210
+Número: [número]
 
-NOME: LUÍS HERCULANO NEVES CARNEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Pombal núcleo
 
-N.º Ordem: 703/2022 Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 5 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2785,9 +2787,9 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52927
+Número: [número]
 
-NOME: LILIBETH LOPES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2795,7 +2797,7 @@ Tribunal: Penacova núcleo
 
 Exerce funções: DGAJ/Centro de Formação como Formador Coordenador em Comissão de Serviço
 
-N.º Ordem: 711/2022 Antiguidade: 22 anos, 5 meses, 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 5 meses, 10 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2805,15 +2807,15 @@ Tribunal: Leiria núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 44639
+Número: [número]
 
-NOME: JOSÉ MAXIMINO OSÓRIO MACHADO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amarante núcleo
 
-N.º Ordem: 723/2022 Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2823,15 +2825,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44628
+Número: [número]
 
-NOME: SANDRA MARIA FREIRE PEBRE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Alcobaça núcleo
 
-N.º Ordem: 724/2022 Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2841,15 +2843,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52561
+Número: [número]
 
-NOME: ANTÓNIO AUGUSTO RIBEIRO ROCHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 732/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2859,15 +2861,15 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52664
+Número: [número]
 
-NOME: JOANA MOURA FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 738/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2877,15 +2879,15 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52083
+Número: [número]
 
-NOME: ISABEL MARIA DE AGUIAR TEIXEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
-Tribunal: Marco Canaveses núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 740/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2895,15 +2897,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52476
+Número: [número]
 
-NOME: PAULA MANUELA MOREIRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 746/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2913,27 +2915,27 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52087
+Número: [número]
 
-NOME: ALFREDO JOSÉ FERNANDIM FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 755/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Vieira Minho núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52490
+Número: [número]
 
-NOME: MARIA DA GRAÇA FURTADO ALVES DE SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -2941,7 +2943,7 @@ Tribunal: Matosinhos núcleo
 
 Exerce funções: Vila do Conde núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 760/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2951,15 +2953,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 52034
+Número: [número]
 
-NOME: MARIA DE JESUS GUERREIRO GONÇALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto Mós núcleo
 
-N.º Ordem: 765/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2969,15 +2971,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52032
+Número: [número]
 
-NOME: PAULO ALEXANDRE RIBEIRO MARQUES DE AGONIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 801/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -2987,15 +2989,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51933
+Número: [número]
 
-NOME: PAULA CRISTINA MARQUES CONTENTE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 802/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3005,15 +3007,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52102
+Número: [número]
 
-NOME: MARIA DE FÁTIMA MARTINS FELICIDADE ANDRÉ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Marinha Grande núcleo
 
-N.º Ordem: 807/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3023,15 +3025,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52019
+Número: [número]
 
-NOME: VÍTOR MANUEL FERREIRA SILVESTRE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 809/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3041,15 +3043,15 @@ Tribunal: Benavente núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52198
+Número: [número]
 
-NOME: MARCO PAULO RODRIGUES SARAIVA DA ROSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 817/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3059,15 +3061,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51918
+Número: [número]
 
-NOME: DUARTE MAGALHÃES GONÇALVES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 823/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3077,15 +3079,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51987
+Número: [número]
 
-NOME: LUÍS MIGUEL MARTINS PIRES MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 838/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3095,9 +3097,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51913
+Número: [número]
 
-NOME: PAULO JORGE DO VALE GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3105,7 +3107,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 843/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3115,15 +3117,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52849
+Número: [número]
 
-NOME: JAQUELINA MANUEL FUNG DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 846/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3133,15 +3135,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52743
+Número: [número]
 
-NOME: DOUZÉLIA CARMEN GONÇALVES RODRIGUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 854/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3151,15 +3153,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52958
+Número: [número]
 
-NOME: ANA CRISTINA COSTA ASCENÇÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 855/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3169,15 +3171,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52955
+Número: [número]
 
-NOME: CARLOS MANUEL BATALHA FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 857/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3187,15 +3189,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52667
+Número: [número]
 
-NOME: MANUEL JOSÉ RODRIGUES RAMALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Famalicão núcleo
 
-N.º Ordem: 863/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3205,9 +3207,9 @@ Tribunal: Almeida núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 51836
+Número: [número]
 
-NOME: TERESA ISABEL SIMÕES JOSÉ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3215,7 +3217,7 @@ Tribunal: Santiago Cacém núcleo
 
 Exerce funções: Santiago Cacém núcleo como Secretário de Justiça em Regime de Substituição
 
-N.º Ordem: 875/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3225,15 +3227,15 @@ Tribunal: Santiago Cacém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51944
+Número: [número]
 
-NOME: OTELO ELIAS CANTEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Montijo núcleo
 
-N.º Ordem: 878/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3243,9 +3245,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52632
+Número: [número]
 
-NOME: LUÍS GABRIEL ALVES SOARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3253,7 +3255,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Fafe núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 896/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3265,15 +3267,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 52795
+Número: [número]
 
-NOME: PEDRO MIGUEL PINTO VALENÇA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 926/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3283,15 +3285,15 @@ Tribunal: Montalegre núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52692
+Número: [número]
 
-NOME: IRENE CARDOSO SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Águeda núcleo
 
-N.º Ordem: 953/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3301,15 +3303,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52039
+Número: [número]
 
-NOME: PAULO MANUEL COELHO SOARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 958/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3319,15 +3321,15 @@ Tribunal: Ílhavo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52705
+Número: [número]
 
-NOME: CARLOS MANUEL OLIVEIRA CONCEIÇÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vagos núcleo
 
-N.º Ordem: 969/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3337,15 +3339,15 @@ Tribunal: Ílhavo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52866
+Número: [número]
 
-NOME: SANDRA MARIA GONÇALVES PEREIRA DINIZ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Torres Vedras núcleo
 
-N.º Ordem: 982/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3355,15 +3357,15 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52018
+Número: [número]
 
-NOME: MARIA DE FÁTIMA DA SILVA LEAL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sines núcleo
 
-N.º Ordem: 987/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3373,9 +3375,9 @@ Tribunal: Santiago Cacém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52787
+Número: [número]
 
-NOME: ISABEL MARIA BATISTA SOARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3383,7 +3385,7 @@ Tribunal: Figueiró Vinhos núcleo
 
 Exerce funções: Ansião núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 990/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3393,15 +3395,15 @@ Tribunal: Sertã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52902
+Número: [número]
 
-NOME: HÉLDER JOÃO SEIÇA ROSEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 1005/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3411,15 +3413,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52991
+Número: [número]
 
-NOME: ELISABETE DA SILVA JORGE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1007/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3429,15 +3431,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52051
+Número: [número]
 
-NOME: SÉRGIO RAMOS CALDEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1010/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3447,15 +3449,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53008
+Número: [número]
 
-NOME: MARIA JOÃO ALVES LEAL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 1012/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3465,15 +3467,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52922
+Número: [número]
 
-NOME: JORGE MANUEL SERRA DUARTE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 1017/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3483,15 +3485,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52771
+Número: [número]
 
-NOME: DUARTE MANUEL MARQUES SIMÕES CATARRE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Relação
 
-N.º Ordem: 1036/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3501,15 +3503,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52287
+Número: [número]
 
-NOME: MARIA CÉLIA DOS SANTOS MARINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1039/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3519,15 +3521,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51902
+Número: [número]
 
-NOME: JOÃO AUGUSTO DOS REIS CARIA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 1040/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3537,15 +3539,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 45120
+Número: [número]
 
-NOME: ANA CRISTINA GOMES CARVALHO CALDEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1042/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3555,15 +3557,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52515
+Número: [número]
 
-NOME: PAULA CRISTINA MIRA ROMEIRAS BRANDÃO MARCOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1043/2022 Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3573,15 +3575,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51900
+Número: [número]
 
-NOME: MARISA SUCÁ IZIDINE FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1048/2022 Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3591,15 +3593,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52797
+Número: [número]
 
-NOME: ZÉLIA MARIA GONÇALVES CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Nazaré núcleo
 
-N.º Ordem: 1051/2022 Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3609,15 +3611,15 @@ Tribunal: Nazaré núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51929
+Número: [número]
 
-NOME: PAULA MANUELA TRINDADE MONTEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amadora núcleo
 
-N.º Ordem: 1053/2022 Antiguidade: 22 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3627,15 +3629,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52645
+Número: [número]
 
-NOME: PAULO COUTINHO MENDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 1081/2022 Antiguidade: 22 anos, 3 meses, 16 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 16 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3645,9 +3647,9 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51967
+Número: [número]
 
-NOME: MARCIANO LOURENÇO FÉLIX
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3655,7 +3657,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1090/2022 Antiguidade: 22 anos, 3 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3665,15 +3667,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52364
+Número: [número]
 
-NOME: AUSINDA MANUELA NEVES MARQUES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Alcobaça núcleo
 
-N.º Ordem: 1109/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3683,15 +3685,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53116
+Número: [número]
 
-NOME: MARIA HELENA QUEIRÓZ DA COSTA
+NOME: [nome] DA COSTA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 1113/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3701,15 +3703,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53040
+Número: [número]
 
-NOME: MARIA DO CARMO GALRINHO LOURENÇO PRATAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 1114/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3719,15 +3721,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53062
+Número: [número]
 
-NOME: MARIA FILOMENA MOTA VENTURA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1122/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3737,9 +3739,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53123
+Número: [número]
 
-NOME: PAULO ALEXANDRE CARVALHEIRA DO ROSÁRIO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3747,7 +3749,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1123/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3757,15 +3759,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Obs.: Mantém exercício de funções no Tribunal da Relação de Lisboa com declaração de vacatura de lugar
 
-Número: 53112
+Número: [número]
 
-NOME: MARIA LISETE DE ALMEIDA BRADO PAIVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 1134/2022 Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3775,15 +3777,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 52646
+Número: [número]
 
-NOME: FLORBELA SIMÕES DOS SANTOS OLEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1140/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3793,15 +3795,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53142
+Número: [número]
 
-NOME: ALEXANDRA DE FIGUEIREDO DUARTE PEDROSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1144/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3811,9 +3813,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53189
+Número: [número]
 
-NOME: CRISTINA BENVINDA MOREIRA GONÇALVES MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3821,7 +3823,7 @@ Tribunal: Setúbal núcleo
 
 Exerce funções: Conselho Superior da Magistratura como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1147/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3831,15 +3833,15 @@ Tribunal: Montemor-o-Novo núcleo
 
 Obs.: Mantém exercício de funções no CSM com declaração de vacatura de lugar
 
-Número: 53092
+Número: [número]
 
-NOME: LÍDIA MARIA DOS REIS BELO FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Benavente núcleo
 
-N.º Ordem: 1148/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3849,15 +3851,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53051
+Número: [número]
 
-NOME: JOÃO CARLOS DOS REIS CAMPOS CARLÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sesimbra núcleo
 
-N.º Ordem: 1149/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3867,9 +3869,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52376
+Número: [número]
 
-NOME: RUI VICENTE MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -3877,7 +3879,7 @@ Tribunal: Leiria núcleo
 
 Exerce funções: Conselho de Oficiais de Justiça como Vogal em Comissão de Serviço
 
-N.º Ordem: 1156/2022 Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3887,33 +3889,15 @@ Tribunal: Nazaré núcleo
 
 Obs.: Mantém exercício de funções no COJ com declaração de vacatura de lugar
 
-Número: 51937
+Número: [número]
 
-NOME: NEUSA MARINA RODRIGUES FERNANDES
-
-Categoria: Escrivão Auxiliar
-
-Tribunal: Barreiro e Moita núcleo
-
-N.º Ordem: 1157/2022 Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
-
-Provimento: Promoção
-
-Escrivão Adjunto
-
-Tribunal: Lisboa núcleo
-
-Prazo para início de funções: 2 dias
-
-Número: 52586
-
-NOME: SANDRA CRISTINA DE ASCENÇÃO BAIÃO NOGUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 1179/2022 Antiguidade: 22 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3923,15 +3907,33 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51931
+Número: [número]
 
-NOME: MARIA ISABEL SANTOS RODRIGUES
+NOME: [nome]
+
+Categoria: Escrivão Auxiliar
+
+Tribunal: Barreiro e Moita núcleo
+
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
+
+Provimento: Promoção
+
+Escrivão Adjunto
+
+Tribunal: Lisboa núcleo
+
+Prazo para início de funções: 2 dias
+
+Número: [número]
+
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1181/2022 Antiguidade: 22 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3941,15 +3943,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53010
+Número: [número]
 
-NOME: SARA DANIELA DE FIGUEIREDO LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1184/2022 Antiguidade: 22 anos, 2 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3959,15 +3961,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52953
+Número: [número]
 
-NOME: ANA MARIA DOS SANTOS MARTELO DE CAMPOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1190/2022 Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3977,15 +3979,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52308
+Número: [número]
 
-NOME: LEONTINA DE JESUS SANTO LOPES
+NOME: [nome] SANTO LOPES
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portalegre núcleo
 
-N.º Ordem: 1204/2022 Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -3995,15 +3997,15 @@ Tribunal: Fronteira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53134
+Número: [número]
 
-NOME: CARLA SOFIA DOS SANTOS RODRIGUES MIRANDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Torres Vedras núcleo
 
-N.º Ordem: 1205/2022 Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4013,15 +4015,15 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53115
+Número: [número]
 
-NOME: ANA LUÍSA CARAPINHA COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa TTributário
 
-N.º Ordem: 1208/2022 Antiguidade: 22 anos, 2 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4031,15 +4033,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51407
+Número: [número]
 
-NOME: LUÍS MIGUEL MONTEIRO MENDES MURTINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Pombal núcleo
 
-N.º Ordem: 1209/2022 Antiguidade: 22 anos, 2 meses, 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4049,15 +4051,15 @@ Tribunal: Nazaré núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52097
+Número: [número]
 
-NOME: CARLA MARIA DA SILVA ANDRADE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1221/2022 Antiguidade: 22 anos, 2 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4067,15 +4069,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52092
+Número: [número]
 
-NOME: HÉLDER JOSÉ AZEVEDO VAZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1225/2022 Antiguidade: 22 anos, 2 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4085,15 +4087,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52577
+Número: [número]
 
-NOME: HUGO JOSÉ DOS REIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1226/2022 Antiguidade: 22 anos, 2 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4103,15 +4105,15 @@ Tribunal: Odemira núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 53143
+Número: [número]
 
-NOME: MARIA DA CONCEIÇÃO FERNANDES VELOSO DOMINGUEZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1244/2022 Antiguidade: 22 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4121,15 +4123,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53154
+Número: [número]
 
-NOME: ANA LUÍSA LOURO DE OLIVEIRA CORREIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Benavente núcleo
 
-N.º Ordem: 1246/2022 Antiguidade: 22 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4139,15 +4141,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52180
+Número: [número]
 
-NOME: ANA PAULA CORTES MOTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 1267/2022 Antiguidade: 22 anos, 1 meses, 16 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 1 meses, 16 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4157,15 +4159,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53249
+Número: [número]
 
-NOME: ANABELA FARINHA CERQUEIRA FIGUEIREDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1273/2022 Antiguidade: 22 anos, 1 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 1 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4175,15 +4177,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51981
+Número: [número]
 
-NOME: MARIA DO CARMO GONÇALVES ROBERTO CORREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Benavente núcleo
 
-N.º Ordem: 1276/2022 Antiguidade: 22 anos, 0 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4193,15 +4195,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53076
+Número: [número]
 
-NOME: SANDRA CRISTINA FERNANDES LOUREIRO PIRES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1290/2022 Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4211,15 +4213,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52363
+Número: [número]
 
-NOME: ALDA PAULA SOARES AFONSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 1313/2022 Antiguidade: 22 anos, 0 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4231,15 +4233,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 48692
+Número: [número]
 
-NOME: EVA MARIA GARCIA DE ALMEIDA SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa TACírculo
 
-N.º Ordem: 1330/2022 Antiguidade: 21 anos, 11 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 11 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4249,15 +4251,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53246
+Número: [número]
 
-NOME: ANABELA OLIVEIRA PRATAS RESGATE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1336/2022 Antiguidade: 21 anos, 11 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 11 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4267,15 +4269,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52518
+Número: [número]
 
-NOME: MARIA ROSALINA PIMENTA LARANJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1338/2022 Antiguidade: 21 anos, 10 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 10 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4285,15 +4287,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52017
+Número: [número]
 
-NOME: ISABEL MARIA OLIVEIRA MAGALHÃES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1343/2022 Antiguidade: 21 anos, 10 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 10 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4303,9 +4305,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53909
+Número: [número]
 
-NOME: ODETE CLÁUDIA SANTOS DE MOURA BRITO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -4313,7 +4315,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Coimbra Relação como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 1353/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4323,9 +4325,9 @@ Tribunal: Sertã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54279
+Número: [número]
 
-NOME: NELSON DAVID MADALENO SOARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4333,7 +4335,7 @@ Tribunal: Évora núcleo
 
 Exerce funções: Conselho Superior da Magistratura como Técnico Superior em Comissão de Serviço
 
-N.º Ordem: 1355/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4343,15 +4345,15 @@ Tribunal: Montemor-o-Novo núcleo
 
 Obs.: Mantém exercício de funções no CSM com declaração de vacatura de lugar
 
-Número: 54325
+Número: [número]
 
-NOME: ELISA DE AMORIM SOARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponte Lima núcleo
 
-N.º Ordem: 1365/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4361,15 +4363,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 54065
+Número: [número]
 
-NOME: JÚLIO MIGUEL FONSECA PACHECO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1367/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4379,15 +4381,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53793
+Número: [número]
 
-NOME: AMÉLIA CRISTINA ELIAS FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 1374/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4397,15 +4399,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54283
+Número: [número]
 
-NOME: MARIA LUÍSA DA SILVA GONÇALINHO SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 1381/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4417,9 +4419,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 53924
+Número: [número]
 
-NOME: RUI MANUEL DA COSTA UMBELINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4427,7 +4429,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1382/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4437,15 +4439,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções no Tribunal da Relação de Lisboa com declaração de vacatura de lugar
 
-Número: 53835
+Número: [número]
 
-NOME: ALEXANDRA ANGELINA VIANA DIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1383/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4455,15 +4457,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53773
+Número: [número]
 
-NOME: JOAQUINA DE JESUS MIRANDA BARREIROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra TAFiscal
 
-N.º Ordem: 1389/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4473,9 +4475,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54110
+Número: [número]
 
-NOME: MARIA LAURA CARIDADE MAGALHÃES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4483,7 +4485,7 @@ Tribunal: Maia núcleo
 
 Exerce funções: Procuradoria-Geral da República como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1391/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4493,15 +4495,15 @@ Tribunal: Fronteira núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 53892
+Número: [número]
 
-NOME: ALICE MARIA PRAZERES MATOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1400/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4511,9 +4513,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54043
+Número: [número]
 
-NOME: CARLA ISABEL CRESPO SERRÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4521,7 +4523,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Conselho de Oficiais de Justiça como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1407/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4531,15 +4533,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções no COJ com declaração de vacatura de lugar
 
-Número: 53877
+Número: [número]
 
-NOME: JOÃO ANTÓNIO PINHEIRO GRILO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1423/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4549,9 +4551,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54082
+Número: [número]
 
-NOME: FRANCISCO MANUEL PEREIRA MEDEIROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4559,7 +4561,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Sindicato dos Funcionários Judiciais como Escrivão Auxiliar em Nomeação
 
-N.º Ordem: 1424/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4569,15 +4571,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54235
+Número: [número]
 
-NOME: ALDA CRISTINA NOGUEIRA FERNANDES NEVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 1429/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4587,9 +4589,9 @@ Tribunal: Fronteira núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 53749
+Número: [número]
 
-NOME: TIAGO JOSÉ MOREIRA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4597,7 +4599,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Instituto Gestão Financeira e Equipamentos da Justiça (IGFEJ) como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1433/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4607,15 +4609,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções no IGFEJ com declaração de vacatura de lugar
 
-Número: 53913
+Número: [número]
 
-NOME: ANA MARIA LISBOA VALENTE DIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1434/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4625,15 +4627,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54243
+Número: [número]
 
-NOME: RUI MANUEL BARÃO COLAÇO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Beja núcleo
 
-N.º Ordem: 1437/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4643,9 +4645,9 @@ Tribunal: Beja núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54042
+Número: [número]
 
-NOME: JOAQUIM JOSÉ DA SILVA GRAÇA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4653,7 +4655,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Divisão de Recrutamento e Gestão de Recursos Humanos como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1438/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4663,9 +4665,9 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 53980
+Número: [número]
 
-NOME: CÉLIA LILIANA RIBEIRO BERNARDINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4673,7 +4675,7 @@ Tribunal: Leiria núcleo
 
 Exerce funções: DGAJ/Gabinete de Planeamento e Apoio à Direção como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1439/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -4681,15 +4683,15 @@ Tribunal: Montemor-o-Novo núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 54049
+Número: [número]
 
-NOME: CARLA CRISTINA DIAS DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1441/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4699,15 +4701,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54052
+Número: [número]
 
-NOME: PAULA MARIA CORREIA MORGADO MENDES VELEZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1445/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4717,15 +4719,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54284
+Número: [número]
 
-NOME: ANA CRISTINA LOUREIRO GRILO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1446/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4735,15 +4737,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53825
+Número: [número]
 
-NOME: ISABEL MARIA SALVADO MONTEIRO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 1453/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4753,15 +4755,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54244
+Número: [número]
 
-NOME: PATRÍCIA DA SILVA CARDOSO COSTA PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1455/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4771,15 +4773,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54080
+Número: [número]
 
-NOME: ISAURA ANTÓNIA d'HORTA PEREIRA SANITA
+NOME: [nome] d'[nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1457/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4791,15 +4793,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54047
+Número: [número]
 
-NOME: CESALTINA MARIA PINHEIRO MAGALHÃES CORREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1468/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4809,15 +4811,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54051
+Número: [número]
 
-NOME: ELSA DO ROSÁRIO TEIXEIRA FERNANDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1471/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4827,15 +4829,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54024
+Número: [número]
 
-NOME: MARIA DA CONCEIÇÃO HENRIQUES PAULO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Mafra núcleo
 
-N.º Ordem: 1474/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4845,9 +4847,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53894
+Número: [número]
 
-NOME: JOSÉ LUÍS PINTO DE OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4855,7 +4857,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Departamento Central Investigação Ação Penal como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1477/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -4863,9 +4865,9 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 53987
+Número: [número]
 
-NOME: JOAQUIM MANUEL CORREIA DA COSTA ROLÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4873,7 +4875,7 @@ Tribunal: Portalegre núcleo
 
 Exerce funções: Ponte Sor núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1481/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4883,15 +4885,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 47196
+Número: [número]
 
-NOME: SARA BRANCO DE OLIVEIRA E SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1482/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4901,15 +4903,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54246
+Número: [número]
 
-NOME: PEDRO MANUEL CALÇADA ROCHA OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Alenquer núcleo
 
-N.º Ordem: 1483/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4919,15 +4921,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54079
+Número: [número]
 
-NOME: MARIA LUCRÉCIA CEVADINHA GUERREIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1486/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4937,15 +4939,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54271
+Número: [número]
 
-NOME: LUÍS FILIPE RODRIGUES DIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1487/2022 Antiguidade: 21 anos, 9 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4955,9 +4957,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54002
+Número: [número]
 
-NOME: CARLA MARIA CAMACHO FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -4965,7 +4967,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Tribunal de Contas como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1493/2022 Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4975,15 +4977,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 54027
+Número: [número]
 
-NOME: EMÍLIA MARIA JESUS ALVES FÉLIX
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 1494/2022 Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -4993,15 +4995,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53992
+Número: [número]
 
-NOME: MARIA HELENA OLIVEIRA FAZENDA
+NOME: [nome] FAZENDA
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 1497/2022 Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5011,9 +5013,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54327
+Número: [número]
 
-NOME: ANABELA PEDRO VERÍSSIMO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5021,7 +5023,7 @@ Tribunal: Fundão núcleo
 
 Exerce funções: DGAJ/Divisão de Planeamento e Organização como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1500/2022 Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -5029,15 +5031,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 48175
+Número: [número]
 
-NOME: CARLOS ALBERTO SANTOS COMPLETO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Peniche núcleo
 
-N.º Ordem: 1502/2022 Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5047,9 +5049,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53744
+Número: [número]
 
-NOME: VÍTOR PAULO NUNES PEREIRA DE CAMPOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5057,7 +5059,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Central Administrativo Sul como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1508/2022 Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5067,15 +5069,15 @@ Tribunal: Cascais núcleo
 
 Obs.: Mantém exercício de funções no TCA Sul com declaração de vacatura de lugar
 
-Número: 54086
+Número: [número]
 
-NOME: ELSA MARIA FONSECA CARRAPATOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1511/2022 Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5085,9 +5087,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54241
+Número: [número]
 
-NOME: SANDRA AIDA GONÇALVES FERREIRA GUERRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5095,7 +5097,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Divisão de Recrutamento e Gestão de Recursos Humanos como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1523/2022 Antiguidade: 21 anos, 9 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5105,9 +5107,9 @@ Tribunal: Loures núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 50751
+Número: [número]
 
-NOME: ANTÓNIO ÓSCAR DIAS AMARAL SAMPAIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5115,7 +5117,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Instituto Gestão Financeira e Equipamentos da Justiça (IGFEJ) como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1530/2022 Antiguidade: 21 anos, 9 meses, 16 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 16 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5125,15 +5127,15 @@ Tribunal: Cascais núcleo
 
 Obs.: Mantém exercício de funções no IGFEJ com declaração de vacatura de lugar
 
-Número: 53886
+Número: [número]
 
-NOME: ANA CRISTINA VELOZA DRUMMOND LOPES CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1534/2022 Antiguidade: 21 anos, 9 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5143,9 +5145,9 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53810
+Número: [número]
 
-NOME: CLARA MARIA SALVADO RAMOS DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5153,7 +5155,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Conselho Superior da Magistratura como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1542/2022 Antiguidade: 21 anos, 9 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5163,15 +5165,15 @@ Tribunal: Cascais núcleo
 
 Obs.: Mantém exercício de funções no CSM com declaração de vacatura de lugar
 
-Número: 53816
+Número: [número]
 
-NOME: ANA DA ASSUNÇÃO LOPES SEIXAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 1550/2022 Antiguidade: 21 anos, 9 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5181,9 +5183,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 54254
+Número: [número]
 
-NOME: CÁTIA SUSANA DA SILVA MOUTINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5191,7 +5193,7 @@ Tribunal: Vila Nova Gaia núcleo
 
 Exerce funções: Porto Trib. Judicial Comarca como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1560/2022 Antiguidade: 21 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5203,15 +5205,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 52067
+Número: [número]
 
-NOME: CARLA ISABEL MESTRE COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1561/2022 Antiguidade: 21 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5221,9 +5223,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53982
+Número: [número]
 
-NOME: ROGÉRIO PAULO GALINHA TENREIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5231,7 +5233,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Divisão de Processamento de Remunerações como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1574/2022 Antiguidade: 21 anos, 8 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -5239,15 +5241,15 @@ Tribunal: Cascais núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 54050
+Número: [número]
 
-NOME: CARLA ALEXANDRA VALVERDE SESINANDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1589/2022 Antiguidade: 21 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5257,15 +5259,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53966
+Número: [número]
 
-NOME: SILVÉRIO CLARO RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1593/2022 Antiguidade: 21 anos, 8 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5275,15 +5277,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 37430
+Número: [número]
 
-NOME: MARIA FERNANDA ASSUNÇÃO CONSCIÊNCIA VALENTE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Supremo Tribunal Administrativo
 
-N.º Ordem: 1600/2022 Antiguidade: 21 anos, 7 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 7 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5293,9 +5295,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54118
+Número: [número]
 
-NOME: ALEXANDRA ISABEL PINHEIRO RODRIGUES LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5303,7 +5305,7 @@ Tribunal: Santa Maria Feira núcleo
 
 Exerce funções: Sindicato dos Funcionários Judiciais como Escrivão Auxiliar em Nomeação
 
-N.º Ordem: 1601/2022 Antiguidade: 21 anos, 7 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 7 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5313,9 +5315,9 @@ Tribunal: Montemor-o-Novo núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 51910
+Número: [número]
 
-NOME: SANDRA DA CONCEIÇÃO DIAS MORAIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5323,7 +5325,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Conselho Superior da Magistratura como Técnico Superior em Comissão de Serviço
 
-N.º Ordem: 1618/2022 Antiguidade: 21 anos, 6 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 6 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5333,15 +5335,15 @@ Tribunal: Cascais núcleo
 
 Obs.: Mantém exercício de funções no CSM com declaração de vacatura de lugar
 
-Número: 54216
+Número: [número]
 
-NOME: TERESA CARVALHO COSTA ANDRÉ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 1631/2022 Antiguidade: 21 anos, 5 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 5 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5351,15 +5353,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54966
+Número: [número]
 
-NOME: CRISTINA ALEXANDRA REIS TOMAZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1658/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5369,9 +5371,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55036
+Número: [número]
 
-NOME: PAULA MARINA TAVARES NORTE DA COSTA SOARES
+NOME: [nome] DA COSTA SOARES
 
 Categoria: Escrivão Auxiliar
 
@@ -5379,7 +5381,7 @@ Tribunal: Oeiras núcleo
 
 Exerce funções: Cascais núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1662/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5389,15 +5391,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54711
+Número: [número]
 
-NOME: ROSALINA VAZ MENDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1663/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5407,9 +5409,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54675
+Número: [número]
 
-NOME: PEDRO MANUEL MARTINS BARROS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -5417,25 +5419,25 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Central Administrativo Sul como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1664/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
 Obs.: Mantém exercício de funções no TCA Sul com declaração de vacatura de lugar
 
-Número: 54684
+Número: [número]
 
-NOME: MARIA JOSÉ DAS DORES CASANOVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1675/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5447,9 +5449,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 55330
+Número: [número]
 
-NOME: MIGUEL ÂNGELO MARQUES CANINHAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5457,25 +5459,25 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Conselho Superior da Magistratura como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1688/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
 Obs.: Mantém exercício de funções no CSM com declaração de vacatura de lugar
 
-Número: 54812
+Número: [número]
 
-NOME: TERESA HELENA LEITÃO PEREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1692/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5487,15 +5489,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 55087
+Número: [número]
 
-NOME: RICARDO JOSÉ RIBEIRO MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1693/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5507,15 +5509,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 55014
+Número: [número]
 
-NOME: LUÍS MANUEL MARTINHO DIREITO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 1720/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5527,15 +5529,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54816
+Número: [número]
 
-NOME: RAQUEL LARANJEIRA DE SAMPAIO E MELO E SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 1728/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5547,15 +5549,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 55068
+Número: [número]
 
-NOME: GRAÇA MARIA GUERREIRO SEQUEIRA GOMES LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lagos núcleo
 
-N.º Ordem: 1730/2022 Antiguidade: 21 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5567,9 +5569,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54703
+Número: [número]
 
-NOME: ANA CRISTINA SANTOS RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5577,43 +5579,43 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Divisão de Administração de Recursos Humanos como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1749/2022 Antiguidade: 21 anos, 3 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 55075
+Número: [número]
 
-NOME: MARIA DA SILVA BERNARDES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 1777/2022 Antiguidade: 21 anos, 1 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 1 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Escrivão Adjunto
 
-Tribunal: Figueira Castelo Rodrigo núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 55016
+Número: [número]
 
-NOME: CRISTINA MARIA DA SILVA JACINTO CERIEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1800/2022 Antiguidade: 20 anos, 11 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 11 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5625,15 +5627,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54707
+Número: [número]
 
-NOME: LAURINDA MARIA FERNANDES DOMINGUES DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Albufeira núcleo
 
-N.º Ordem: 1820/2022 Antiguidade: 20 anos, 9 meses, 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 9 meses, 10 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5645,15 +5647,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 55063
+Número: [número]
 
-NOME: VERA LÚCIA DA MATA FURA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Olhão núcleo
 
-N.º Ordem: 1835/2022 Antiguidade: 20 anos, 8 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 8 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5665,15 +5667,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54289
+Número: [número]
 
-NOME: ANABELA ADELAIDE ANDRADE GONÇALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 1853/2022 Antiguidade: 20 anos, 0 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 0 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5685,15 +5687,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 52536
+Número: [número]
 
-NOME: SIBILA ALINA HENRIQUES DE PAIVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1862/2022 Antiguidade: 19 anos, 6 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 6 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5705,15 +5707,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 3 dias
 
-Número: 53808
+Número: [número]
 
-NOME: MARIA ISABEL VIEIRA COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponta Sol núcleo
 
-N.º Ordem: 1879/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5725,15 +5727,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54003
+Número: [número]
 
-NOME: LUÍS MIGUEL FERNANDES BASTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 1901/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5745,15 +5747,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 54889
+Número: [número]
 
-NOME: RICARDO JORGE DA SILVA VIANA
+NOME: [nome] VIANA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 1922/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5765,15 +5767,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54845
+Número: [número]
 
-NOME: LÚCIA VIRGÍNIA MOREIRA DE CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1926/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5785,15 +5787,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56032
+Número: [número]
 
-NOME: MARIA DOS ANJOS SERRÃO SANTOS VELOSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 1994/2022 Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5805,15 +5807,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56064
+Número: [número]
 
-NOME: RICARDO JORGE JARDIM FREITAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 2014/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5825,9 +5827,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56076
+Número: [número]
 
-NOME: ILDEBERTA MONIZ RAPOSO MEDEIROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -5835,7 +5837,7 @@ Tribunal: Ponta Delgada núcleo
 
 Exerce funções: Açores Trib. Judicial Comarca como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2017/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Escrivão Adjunto
 
@@ -5845,15 +5847,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56125
+Número: [número]
 
-NOME: PEDRO MIGUEL CORREIA GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 2040/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5865,15 +5867,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 56135
+Número: [número]
 
-NOME: HÉLDER JARDIM FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 2043/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5885,15 +5887,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56221
+Número: [número]
 
-NOME: GABRIELA GUEDES DE JESUS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 2077/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5905,15 +5907,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 56227
+Número: [número]
 
-NOME: MARIA RAFAELA BETTENCOURT ALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Velas núcleo
 
-N.º Ordem: 2080/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5925,15 +5927,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 3 dias
 
-Número: 56245
+Número: [número]
 
-NOME: JOÃO PAULO PEREIRA HORTÊNSIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Praia da Vitória núcleo
 
-N.º Ordem: 2090/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5945,15 +5947,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56273
+Número: [número]
 
-NOME: LUÍS MANUEL DUARTE ROSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 2100/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5965,15 +5967,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 3 dias
 
-Número: 56304
+Número: [número]
 
-NOME: CARLA SOFIA FREITAS PIMENTEL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponta Delgada núcleo
 
-N.º Ordem: 2166/2022 Antiguidade: 13 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -5985,15 +5987,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56387
+Número: [número]
 
-NOME: TÂNIA CRISTINA TERRA ANDRADE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: São Roque Pico núcleo
 
-N.º Ordem: 2210/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -6005,15 +6007,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56400
+Número: [número]
 
-NOME: LÍVIA DE FÁTIMA PEREIRA AMARAL MEDEIROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ribeira Grande núcleo
 
-N.º Ordem: 2219/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -6025,15 +6027,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56452
+Número: [número]
 
-NOME: NORBERTO EDGAR SOUSA FERNANDES CASTRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fafe núcleo
 
-N.º Ordem: 2251/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -6045,15 +6047,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 57315
+Número: [número]
 
-NOME: RODRIGO ALEXANDRE SALES SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponta Delgada núcleo
 
-N.º Ordem: 2620/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -6065,9 +6067,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 3 dias
 
-Número: 52571
+Número: [número]
 
-NOME: RENATO JOSÉ COSTA NOGUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6075,7 +6077,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 885/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6087,9 +6089,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 51989
+Número: [número]
 
-NOME: TERESA DA CONCEIÇÃO RODRIGUES PIRES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6097,7 +6099,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Vila Nova Famalicão núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 949/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6109,9 +6111,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 52948
+Número: [número]
 
-NOME: ANTÓNIO MANUEL DA SILVA ROIOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -6119,7 +6121,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Vila Flor núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 979/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6131,9 +6133,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52901
+Número: [número]
 
-NOME: CLAUDINA MARIA GOMES LIMA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6141,7 +6143,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1132/2022 Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6153,9 +6155,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 52446
+Número: [número]
 
-NOME: SUSANA MARTA GUEDES MASSA FERREIRA DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6163,7 +6165,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1257/2022 Antiguidade: 22 anos, 1 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 1 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6175,9 +6177,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 53809
+Número: [número]
 
-NOME: CARLOS JORGE SOUSA MATIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6185,7 +6187,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1379/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6197,9 +6199,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 53947
+Número: [número]
 
-NOME: NATÁLIA ROSA DAMIÃO VIEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6207,7 +6209,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Valpaços núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1580/2022 Antiguidade: 21 anos, 8 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6219,9 +6221,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 53146
+Número: [número]
 
-NOME: JOSÉ JOAQUIM MATOS DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6229,7 +6231,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Vila Verde núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1602/2022 Antiguidade: 21 anos, 7 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 7 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6241,9 +6243,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 55056
+Número: [número]
 
-NOME: MARIA ELISABETE FERREIRA MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6251,7 +6253,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1717/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6263,9 +6265,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 53797
+Número: [número]
 
-NOME: MARGARIDA MARIA CARIA PIRES DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6273,7 +6275,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Moimenta Beira núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1739/2022 Antiguidade: 21 anos, 3 meses, 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6285,9 +6287,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56106
+Número: [número]
 
-NOME: NATÁLIA MARIA AGOSTINHO LAGARTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6295,7 +6297,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2028/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6307,9 +6309,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56386
+Número: [número]
 
-NOME: CATARINA RAQUEL PÓVOA FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6317,7 +6319,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Aveiro núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2209/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6329,9 +6331,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56990
+Número: [número]
 
-NOME: CRISTIANA OLIVEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -6339,7 +6341,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Guimarães núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 2560/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6351,9 +6353,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57113
+Número: [número]
 
-NOME: JOANA VERA NORONHA ASSUNÇÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6361,7 +6363,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Funchal núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2646/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6373,9 +6375,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 57506
+Número: [número]
 
-NOME: JOÃO MIGUEL VARELA LOPES FEIJÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6383,7 +6385,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 3119/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6395,9 +6397,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 57116
+Número: [número]
 
-NOME: JOÃO GILBERTO RAMOS DE ABREU
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6405,7 +6407,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Funchal núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2773/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -6417,9 +6419,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 48642
+Número: [número]
 
-NOME: MARIA JOÃO LOUREIRO FILIPE NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6427,7 +6429,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 432/2022 Antiguidade: 23 anos, 7 meses, 17 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 7 meses, 17 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -6439,9 +6441,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57002
+Número: [número]
 
-NOME: DANIELA FILIPA LABRECO DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6449,7 +6451,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2766/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -6461,9 +6463,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 57190
+Número: [número]
 
-NOME: MÁRCIA BESSONE CABRAL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6471,7 +6473,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Aveiro núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 3007/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -6483,9 +6485,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 57597
+Número: [número]
 
-NOME: SARA RAQUEL DE MIRANDA SARILHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6493,7 +6495,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Coimbra núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 3179/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -6505,15 +6507,15 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 42238
+Número: [número]
 
-NOME: JOÃO JORGE LOPES CERQUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 155/2022 Antiguidade: 27 anos, 2 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 27 anos, 2 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6523,29 +6525,29 @@ Tribunal: Braga TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 50766
+Número: [número]
 
-NOME: CARMINA DE ALMEIDA CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-Exerce funções: Marco Canaveses núcleo como Escrivão Auxiliar em Recolocação Transitória
+Exerce funções: [nome] núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 613/2022 Antiguidade: 22 anos, 11 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 11 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
 Escrivão Auxiliar
 
-Tribunal: Marco Canaveses núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47148
+Número: [número]
 
-NOME: PAULO ALEXANDRE PARENTE ESPADA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -6553,7 +6555,7 @@ Tribunal: Faro núcleo
 
 Exerce funções: Vila Real Santo António núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 671/2022 Antiguidade: 22 anos, 8 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 8 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição Escrivão Auxiliar
 
@@ -6561,9 +6563,9 @@ Tribunal: Vila Real Santo António núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52992
+Número: [número]
 
-NOME: MARIA DO CÉU FERREIRA LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6571,7 +6573,7 @@ Tribunal: Matosinhos núcleo
 
 Exerce funções: Vila Nova Gaia núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 907/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6581,9 +6583,9 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52934
+Número: [número]
 
-NOME: EDITE DE JESUS MIRA COLAÇO RAFAEL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6591,7 +6593,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Supremo Tribunal de Justiça como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1019/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6601,15 +6603,15 @@ Tribunal: Supremo Tribunal de Justiça
 
 Prazo para início de funções: 2 dias
 
-Número: 52587
+Número: [número]
 
-NOME: ALEXANDRE JOSÉ BETTENCOURT RIVIERE DE NORONHA TUDELLA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ovar núcleo
 
-N.º Ordem: 1024/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6619,9 +6621,9 @@ Tribunal: São João Madeira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52701
+Número: [número]
 
-NOME: MIGUEL ÂNGELO BRANCO GANCHAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6629,7 +6631,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Supremo Tribunal de Justiça como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1087/2022 Antiguidade: 22 anos, 3 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6639,15 +6641,15 @@ Tribunal: Supremo Tribunal de Justiça
 
 Prazo para início de funções: 2 dias
 
-Número: 52379
+Número: [número]
 
-NOME: MARIA ERCÍLIA PEREIRA PINTO DE ARAÚJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 1143/2022 Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6657,15 +6659,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53148
+Número: [número]
 
-NOME: BRÍGIDA ROSA REIS MALHEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 1195/2022 Antiguidade: 22 anos, 2 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6675,15 +6677,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52939
+Número: [número]
 
-NOME: TERESA DA GRAÇA VASCO SIMÃO CALEJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 1203/2022 Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6693,15 +6695,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53036
+Número: [número]
 
-NOME: SANDRA MARGARIDA FERNANDES DE FREITAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 1334/2022 Antiguidade: 21 anos, 11 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 11 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6711,15 +6713,15 @@ Tribunal: Montijo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53815
+Número: [número]
 
-NOME: ANA MARIA DE AZEVEDO DE SOUSA JOSÉ FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 1399/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6729,15 +6731,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54031
+Número: [número]
 
-NOME: MARCO PAULO DA SILVA MENDES GUERREIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santiago Cacém núcleo
 
-N.º Ordem: 1460/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6747,9 +6749,9 @@ Tribunal: Santiago Cacém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55195
+Número: [número]
 
-NOME: SANDRA ISABEL URBANO MACHADO DA SILVA NEVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6757,7 +6759,7 @@ Tribunal: Santarém núcleo
 
 Exerce funções: Almeirim núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1655/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6767,9 +6769,9 @@ Tribunal: Almeirim núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55108
+Número: [número]
 
-NOME: PEDRO NUNO RODRIGUES DE CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6777,7 +6779,7 @@ Tribunal: Guimarães núcleo
 
 Exerce funções: Braga núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1668/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6787,9 +6789,9 @@ Tribunal: Braga núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50236
+Número: [número]
 
-NOME: EMÍLIA FERNANDES PATRÍCIO GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6797,7 +6799,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Barreiro e Moita núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1709/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6807,15 +6809,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54934
+Número: [número]
 
-NOME: JOSÉ PEDRO AMADOR CATARINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 1752/2022 Antiguidade: 21 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6825,15 +6827,15 @@ Tribunal: Elvas núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 53775
+Número: [número]
 
-NOME: MARIA DO ROSÁRIO ELÓI JANEIRO ESTEVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1793/2022 Antiguidade: 21 anos, 0 meses, 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 0 meses, 10 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6843,15 +6845,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54946
+Número: [número]
 
-NOME: MARIA JOÃO FORTES NOGUEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 1812/2022 Antiguidade: 20 anos, 9 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 9 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6861,9 +6863,9 @@ Tribunal: Supremo Tribunal de Justiça
 
 Prazo para início de funções: 2 dias
 
-Número: 53781
+Número: [número]
 
-NOME: CARLA SANDRA BANDARRA FERREIRA DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6871,7 +6873,7 @@ Tribunal: Porto núcleo
 
 Exerce funções: Vila Nova Gaia núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1837/2022 Antiguidade: 20 anos, 7 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 7 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6881,9 +6883,9 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51410
+Número: [número]
 
-NOME: MARIA ALEXANDRA XAVIER VELOSO LUCAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6901,9 +6903,9 @@ Obs.: Artigo 53.º
 
 Prazo para início de funções: 8 dias
 
-Número: 54240
+Número: [número]
 
-NOME: CARLOS ALBERTO MATEUS VAZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6911,7 +6913,7 @@ Tribunal: Castelo Branco núcleo
 
 Exerce funções: Covilhã núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1900/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6921,9 +6923,9 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55173
+Número: [número]
 
-NOME: MANUEL GUARDADO DOS SANTOS BATALHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -6931,7 +6933,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Gabinete de Administração Patrimonial como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1928/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -6939,15 +6941,15 @@ Tribunal: Soure núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55111
+Número: [número]
 
-NOME: MARIA DE FÁTIMA SILVA PORTELA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Amarante núcleo
 
-N.º Ordem: 1945/2022 Antiguidade: 17 anos, 2 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 2 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6957,9 +6959,9 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56025
+Número: [número]
 
-NOME: MÓNICA SUNGO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -6967,7 +6969,7 @@ Tribunal: Sintra núcleo
 
 Exerce funções: Supremo Tribunal de Justiça como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1991/2022 Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -6977,15 +6979,15 @@ Tribunal: Supremo Tribunal de Justiça
 
 Prazo para início de funções: 2 dias
 
-Número: 56062
+Número: [número]
 
-NOME: ROGÉRIO MANUEL DE ALMEIDA COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 2012/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -6995,15 +6997,15 @@ Tribunal: Valongo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56203
+Número: [número]
 
-NOME: LUÍS MIGUEL CARVALHO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Famalicão núcleo
 
-N.º Ordem: 2069/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7013,15 +7015,15 @@ Tribunal: Viana Castelo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56105
+Número: [número]
 
-NOME: VÍTOR MANUEL ALVES BRITES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2111/2022 Antiguidade: 13 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7031,15 +7033,15 @@ Tribunal: Lisboa TACírculo
 
 Prazo para início de funções: 2 dias
 
-Número: 56006
+Número: [número]
 
-NOME: ISABEL MARIA CAMPOS MACHADO MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2138/2022 Antiguidade: 13 anos, 5 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 5 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7049,15 +7051,15 @@ Tribunal: Sintra TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 56330
+Número: [número]
 
-NOME: CARLOS ANTÓNIO BARROS DE CARVALHO RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 2159/2022 Antiguidade: 13 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 2 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7067,15 +7069,15 @@ Tribunal: Coimbra TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 56350
+Número: [número]
 
-NOME: SÍLVIA CARINA ROCHA FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2183/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7085,15 +7087,15 @@ Tribunal: Fafe núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56378
+Número: [número]
 
-NOME: ROSA MARIA COSTA NEVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 2204/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7103,9 +7105,9 @@ Tribunal: Figueira Foz núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56402
+Número: [número]
 
-NOME: ANA CATARINA LOPES ESTÊVÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7113,7 +7115,7 @@ Tribunal: Oliveira Bairro núcleo
 
 Exerce funções: Águeda núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2221/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7123,15 +7125,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56422
+Número: [número]
 
-NOME: SUSETE SOUSA CASTRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2234/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7141,15 +7143,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56432
+Número: [número]
 
-NOME: ELIANA MARIA LIMA VIEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ponte Lima núcleo
 
-N.º Ordem: 2237/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7159,15 +7161,15 @@ Tribunal: Ponte Lima núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56439
+Número: [número]
 
-NOME: SARA CELINA FERNANDES RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2242/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7177,15 +7179,15 @@ Tribunal: Fafe núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56459
+Número: [número]
 
-NOME: JOANA RITA FREITAS ÉVORA
+NOME: [nome] ÉVORA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tomar núcleo
 
-N.º Ordem: 2258/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7195,15 +7197,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56469
+Número: [número]
 
-NOME: RUTE ISABEL MACHADO NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2264/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7213,15 +7215,15 @@ Tribunal: Lisboa TACírculo
 
 Prazo para início de funções: 2 dias
 
-Número: 56483
+Número: [número]
 
-NOME: ANA PATRÍCIA BARBOSA FERREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2275/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7231,15 +7233,15 @@ Tribunal: Braga núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56520
+Número: [número]
 
-NOME: HELENA INÊS PEDROSA LEITÃO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Alenquer núcleo
 
-N.º Ordem: 2305/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7249,15 +7251,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56521
+Número: [número]
 
-NOME: SUSANA ISABEL NÓBREGA PIEDADE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 2325/2022 Antiguidade: 12 anos, 6 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 6 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7267,15 +7269,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56361
+Número: [número]
 
-NOME: MAURÍCIO ANDRÉ MENDES GONÇALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2338/2022 Antiguidade: 12 anos, 4 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 4 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7285,15 +7287,15 @@ Tribunal: Fafe núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56662
+Número: [número]
 
-NOME: ANA PATRÍCIA CARITA PEREIRA CANINHAS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 2402/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7303,15 +7305,15 @@ Tribunal: Nisa núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57022
+Número: [número]
 
-NOME: DIANA MARQUES DOS SANTOS CARTAXO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 2503/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7321,15 +7323,15 @@ Tribunal: Vagos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57387
+Número: [número]
 
-NOME: SOPHIA ISABEL PEREIRA LEIRINHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 2505/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7339,15 +7341,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56852
+Número: [número]
 
-NOME: ANA OTÍLIA GONÇALVES PIRES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Bairro núcleo
 
-N.º Ordem: 2524/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7357,15 +7359,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57402
+Número: [número]
 
-NOME: TÂNIA FILIPA RODRIGUES MANO SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2535/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7375,15 +7377,15 @@ Tribunal: Braga núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56942
+Número: [número]
 
-NOME: CARLA SOFIA LOURENÇO MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2547/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7393,9 +7395,9 @@ Tribunal: Monção núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57159
+Número: [número]
 
-NOME: LILIANA SOFIA PEREIRA DAMAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7403,7 +7405,7 @@ Tribunal: Vila do Conde núcleo
 
 Exerce funções: Matosinhos núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2622/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7413,15 +7415,15 @@ Tribunal: Oliveira Bairro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57013
+Número: [número]
 
-NOME: DIANA ALICE BROCHADO DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2680/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7431,15 +7433,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57331
+Número: [número]
 
-NOME: SANDRA CRISTINA ALVES GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2689/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7449,9 +7451,9 @@ Tribunal: Braga núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56952
+Número: [número]
 
-NOME: CATARINA DA CONCEIÇÃO CANTO PEREIRA REBELO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7459,7 +7461,7 @@ Tribunal: Ribeira Grande núcleo
 
 Exerce funções: Ponta Delgada núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2726/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7469,15 +7471,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57075
+Número: [número]
 
-NOME: HELENA MARIA RODRIGUES VIEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponta Delgada núcleo
 
-N.º Ordem: 2797/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7487,9 +7489,9 @@ Tribunal: Funchal núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 57008
+Número: [número]
 
-NOME: DAVID RAFAEL PEREIRA HERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7497,7 +7499,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Conselho de Oficiais de Justiça como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 2803/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7507,9 +7509,9 @@ Tribunal: Faro núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57321
+Número: [número]
 
-NOME: ROSA MARIA SILVA LOURENÇO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -7517,7 +7519,7 @@ Tribunal: Oliveira Hospital núcleo
 
 Exerce funções: Coimbra Trib. Judicial Comarca como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2804/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição Escrivão Auxiliar
 
@@ -7525,15 +7527,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56993
+Número: [número]
 
-NOME: CRISTINA MARIA JESUS ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2829/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7543,15 +7545,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56893
+Número: [número]
 
-NOME: ANDREÍNA RAQUEL FARIA ABREU
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2841/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -7561,15 +7563,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57056
+Número: [número]
 
-NOME: FLÁVIA ENCARNAÇÃO MENDONÇA ARAÚJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 2842/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7579,15 +7581,15 @@ Tribunal: Funchal núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 57189
+Número: [número]
 
-NOME: MÁRCIA ALEXANDRA MALHEIRO DE ARAÚJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Felgueiras núcleo
 
-N.º Ordem: 2872/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7597,15 +7599,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57390
+Número: [número]
 
-NOME: SUSANA FILIPA CACELAS MAGALHÃES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 2888/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7615,9 +7617,9 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56808
+Número: [número]
 
-NOME: ADRIANA TOME DA FONSECA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7625,7 +7627,7 @@ Tribunal: Porto núcleo
 
 Exerce funções: Vila Nova Famalicão núcleo como Escrivão Auxiliar em Destacamento
 
-N.º Ordem: 2909/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7635,9 +7637,9 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56812
+Número: [número]
 
-NOME: ALEXANDRA FERREIRA DE OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7645,7 +7647,7 @@ Tribunal: Leiria TAFiscal
 
 Exerce funções: Coimbra TAFiscal como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3037/2022 Antiguidade: 6 anos, 11 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 6 anos, 11 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7655,9 +7657,9 @@ Tribunal: Coimbra TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 57920
+Número: [número]
 
-NOME: CARLOS MANUEL MACHADO SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7665,7 +7667,7 @@ Tribunal: Porto núcleo
 
 Exerce funções: Porto Trib. Judicial Comarca como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3048/2022 Antiguidade: 6 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 6 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7675,7 +7677,7 @@ Tribunal: Póvoa Lanhoso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57182
+Número: [número]
 
 NOME: MAIA POZNEACOV
 
@@ -7683,7 +7685,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 3070/2022 Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -7693,15 +7695,15 @@ Tribunal: Ponta Sol núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 48343
+Número: [número]
 
-NOME: ANTÓNIO MANUEL GONÇALVES NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Beja TAFiscal
 
-N.º Ordem: 366/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7711,9 +7713,9 @@ Tribunal: Leiria TAFiscal
 
 Prazo para início de funções: 3 dias
 
-Número: 52605
+Número: [número]
 
-NOME: ANA BELA ALVES FERNANDES DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7721,7 +7723,7 @@ Tribunal: Lagoa núcleo
 
 Exerce funções: Silves núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1645/2022 Antiguidade: 21 anos, 3 meses, 22 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 22 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7731,15 +7733,15 @@ Tribunal: Silves núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55096
+Número: [número]
 
-NOME: ANTÓNIA MAGALHÃES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1735/2022 Antiguidade: 21 anos, 3 meses, 19 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 19 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7749,9 +7751,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 52865
+Número: [número]
 
-NOME: CRISTINA VALENTE DA FONSECA PEREIRA DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -7759,7 +7761,7 @@ Tribunal: Covilhã núcleo
 
 Exerce funções: Guarda núcleo como Técnico de Justiça Auxiliar em Destacamento
 
-N.º Ordem: 1842/2022 Antiguidade: 20 anos, 4 meses, 25 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 20 anos, 4 meses, 25 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -7769,15 +7771,15 @@ Tribunal: Guarda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53861
+Número: [número]
 
-NOME: SÓNIA MARIA MENEZES SERRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1961/2022 Antiguidade: 17 anos, 0 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 17 anos, 0 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7787,15 +7789,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56239
+Número: [número]
 
-NOME: FERNANDO MANUEL CASTANHEIRA CORDEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2086/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7805,9 +7807,9 @@ Tribunal: Tomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56185
+Número: [número]
 
-NOME: ANA FÁTIMA DA COSTA NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7815,7 +7817,7 @@ Tribunal: Lagoa núcleo
 
 Exerce funções: Direção Regional de Cultura do Algarve como Técnico Superior em Mobilidade Intercarreiras ou Intercategorias
 
-N.º Ordem: 2135/2022 Antiguidade: 13 anos, 6 meses, 15 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 13 anos, 6 meses, 15 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7825,15 +7827,15 @@ Tribunal: Moura núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56501
+Número: [número]
 
-NOME: DANIEL JORGE GOMES MANAGIL
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Évora núcleo
 
-N.º Ordem: 2290/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -7843,15 +7845,15 @@ Tribunal: Évora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56513
+Número: [número]
 
-NOME: TIAGO FILIPE DA SILVA FERREIRA GOUVEIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 2301/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7861,9 +7863,9 @@ Tribunal: Lagos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56384
+Número: [número]
 
-NOME: BRUNO JORGE GONÇALVES CUNHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -7871,7 +7873,7 @@ Tribunal: Lousada núcleo
 
 Exerce funções: Paredes núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2331/2022 Antiguidade: 12 anos, 6 meses, 10 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 12 anos, 6 meses, 10 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7881,15 +7883,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56626
+Número: [número]
 
-NOME: MARIA FÁTIMA SEQUEIRA MORGADO REBELO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2381/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7899,15 +7901,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 56751
+Número: [número]
 
-NOME: PEDRO MIGUEL CUNHA FERREIRA PEREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 2450/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -7917,15 +7919,15 @@ Tribunal: Lagoa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56797
+Número: [número]
 
-NOME: ALBERTO JOSÉ DINIS JORGE NEVES CORREIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Albufeira núcleo
 
-N.º Ordem: 2480/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -7935,15 +7937,15 @@ Tribunal: Albufeira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57063
+Número: [número]
 
-NOME: GEORGINA DA CONCEIÇÃO NUNES AFONSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2528/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7953,15 +7955,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56907
+Número: [número]
 
-NOME: BÁRBARA LETÍCIA CARDOSO PINTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2590/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -7971,9 +7973,9 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56895
+Número: [número]
 
-NOME: ÂNGELA FILIPA DA SILVA BARBOSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -7981,7 +7983,7 @@ Tribunal: Oliveira Azeméis núcleo
 
 Exerce funções: Albergaria-a-Velha núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2660/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -7991,15 +7993,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57260
+Número: [número]
 
-NOME: ÓSCAR MANUEL SIMPLÍCIO SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa TACírculo
 
-N.º Ordem: 2703/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8009,15 +8011,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56965
+Número: [número]
 
-NOME: CÁTIA SOFIA DELGADO LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 2711/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8027,15 +8029,15 @@ Tribunal: Guarda núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 56936
+Número: [número]
 
-NOME: CARLA PATRÍCIA FRAUSTO TRAVESSA GIL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portalegre núcleo
 
-N.º Ordem: 2746/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8045,9 +8047,9 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57090
+Número: [número]
 
-NOME: INÊS MOIANE PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8055,7 +8057,7 @@ Tribunal: Alcobaça núcleo
 
 Exerce funções: Caldas Rainha núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2754/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8065,15 +8067,15 @@ Tribunal: Caldas Rainha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56854
+Número: [número]
 
-NOME: ANA PATRÍCIA SIMÕES DOS SANTOS BRITO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 2762/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8083,15 +8085,15 @@ Tribunal: Rio Maior núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57229
+Número: [número]
 
-NOME: MARLENE SOFIA PIRES VITORINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 2821/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8101,15 +8103,15 @@ Tribunal: Caldas Rainha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57356
+Número: [número]
 
-NOME: SARA RAQUEL GOMES RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 2844/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8119,15 +8121,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57429
+Número: [número]
 
-NOME: VANESSA ALEXANDRA PEREIRA SARAIVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 2890/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8137,9 +8139,9 @@ Tribunal: Fundão núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 56851
+Número: [número]
 
-NOME: ANA MARISELA VIEIRA FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8147,7 +8149,7 @@ Tribunal: Ponta Delgada núcleo
 
 Exerce funções: Funchal núcleo como Escrivão Auxiliar em Destacamento
 
-N.º Ordem: 2922/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8157,9 +8159,9 @@ Tribunal: Porto Santo núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57281
+Número: [número]
 
-NOME: PAULO TIAGO CERQUEIRA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8167,7 +8169,7 @@ Tribunal: Porto núcleo
 
 Exerce funções: Balcão Nacional do Arrendamento (BNA) como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2926/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8177,15 +8179,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56959
+Número: [número]
 
-NOME: CATHERINE ISABELLE COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portalegre núcleo
 
-N.º Ordem: 2957/2022 Antiguidade: 7 anos, 3 meses, 18 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 18 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8195,9 +8197,9 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56864
+Número: [número]
 
-NOME: ANA ROSA DOMINGUES DA SILVA MAIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8205,7 +8207,7 @@ Tribunal: Póvoa de Varzim núcleo
 
 Exerce funções: Vila do Conde núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2974/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8215,15 +8217,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57352
+Número: [número]
 
-NOME: SARA ISABEL SANTANA DUARTE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ansião núcleo
 
-N.º Ordem: 3001/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8233,9 +8235,9 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57257
+Número: [número]
 
-NOME: OKSANA LEVYTSKA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -8243,7 +8245,7 @@ Tribunal: Loures núcleo
 
 Exerce funções: Inst. Gestão Financeira Patrimonial da Justiça como Técnico Superior em Mobilidade Intercarreiras ou Intercategorias
 
-N.º Ordem: 3012/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -8255,15 +8257,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57282
+Número: [número]
 
-NOME: PEDRO HENRIQUE LOPES RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria TAFiscal
 
-N.º Ordem: 3028/2022 Antiguidade: 7 anos, 1 meses, 29 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 1 meses, 29 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8273,9 +8275,9 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57938
+Número: [número]
 
-NOME: NATACHA ANAÍSA ALEIXO CASTRO GUIMARÃES DE OLIVEIRA
+NOME: [nome] GUIMARÃES DE OLIVEIRA
 
 Categoria: Escrivão Auxiliar
 
@@ -8283,7 +8285,7 @@ Tribunal: Olhão núcleo
 
 Exerce funções: Lagoa núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3067/2022 Antiguidade: 6 anos, 3 meses, 6 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 6 anos, 3 meses, 6 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8293,9 +8295,9 @@ Tribunal: Lagoa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57186
+Número: [número]
 
-NOME: MARA CÍNTIA MARQUES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8303,7 +8305,7 @@ Tribunal: Ansião núcleo
 
 Exerce funções: Pombal núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3071/2022 Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8313,15 +8315,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57100
+Número: [número]
 
-NOME: JOANA CRISTINA FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 3079/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8331,15 +8333,15 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57462
+Número: [número]
 
-NOME: DIANA SOFIA FERREIRA PEIXOTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 3088/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8349,9 +8351,9 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57471
+Número: [número]
 
-NOME: SARA RAQUEL FREITAS SÁ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8359,7 +8361,7 @@ Tribunal: Vila do Conde núcleo
 
 Exerce funções: Santo Tirso núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3094/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8369,15 +8371,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57478
+Número: [número]
 
-NOME: SANDRA FILIPA LOURENÇO CORREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 3099/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8387,15 +8389,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57524
+Número: [número]
 
-NOME: ANA FILIPA RODRIGUES PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3129/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8405,15 +8407,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57546
+Número: [número]
 
-NOME: MARTA MARGARIDA FRAZÃO BORGES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 3143/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8423,17 +8425,17 @@ Tribunal: Benavente núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57567
+Número: [número]
 
-NOME: INÊS FERNANDES ROCHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
-Tribunal: Marco Canaveses núcleo
+Tribunal: [nome] núcleo
 
 Exerce funções: Penafiel núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3160/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8443,15 +8445,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57598
+Número: [número]
 
-NOME: ANA LÚCIA ROCHA COELHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 3180/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8461,15 +8463,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57599
+Número: [número]
 
-NOME: FÁBIO JOSÉ SANTOS SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 3181/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -8477,15 +8479,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57640
+Número: [número]
 
-NOME: ANTÓNIO FILIPE AFONSO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3204/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8495,15 +8497,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57690
+Número: [número]
 
-NOME: ANA SOFIA MARTINS MIGUÉIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3231/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8513,15 +8515,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57696
+Número: [número]
 
-NOME: MICAELA BATISTA CORREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria TAFiscal
 
-N.º Ordem: 3236/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8531,15 +8533,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57735
+Número: [número]
 
-NOME: NÁDIA MARISA SILVA ANTUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 3255/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8549,15 +8551,15 @@ Tribunal: Valongo núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57742
+Número: [número]
 
-NOME: MARTA MARGARIDA DA SILVA ALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Grândola núcleo
 
-N.º Ordem: 3258/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8567,15 +8569,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57769
+Número: [número]
 
-NOME: CÁTIA RAFAELA SUSANO SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3272/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8585,9 +8587,9 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57780
+Número: [número]
 
-NOME: DANIELA CATARINA BAPTISTA ALVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8595,7 +8597,7 @@ Tribunal: Amadora núcleo
 
 Exerce funções: Sintra núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3282/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8607,15 +8609,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57790
+Número: [número]
 
-NOME: CLÁNIA IVONE ÉVORA SILVA LIMA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 3286/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8625,15 +8627,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57803
+Número: [número]
 
-NOME: LILIANA PATRÍCIA DOS SANTOS LOPEZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 3292/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8643,9 +8645,9 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57810
+Número: [número]
 
-NOME: CÁTIA SOFIA SOUSA FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8653,7 +8655,7 @@ Tribunal: Amarante núcleo
 
 Exerce funções: Paredes núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3296/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8663,9 +8665,9 @@ Tribunal: Fafe núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57864
+Número: [número]
 
-NOME: JORGE AUGUSTO JAQUES MACIEL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8673,7 +8675,7 @@ Tribunal: Portimão núcleo
 
 Exerce funções: Albufeira núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3326/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8683,15 +8685,15 @@ Tribunal: Albufeira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57888
+Número: [número]
 
-NOME: GISELA SOFIA PINHO ROCHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loulé núcleo
 
-N.º Ordem: 3336/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8701,15 +8703,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57568
+Número: [número]
 
-NOME: FRANCISCO LUÍS EVARISTO PEIXOTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ponta Delgada núcleo
 
-N.º Ordem: 3351/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -8719,15 +8721,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57806
+Número: [número]
 
-NOME: ANA SOFIA BORDONHOS LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3370/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -8737,15 +8739,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57833
+Número: [número]
 
-NOME: ANDRÉ MIGUEL ASCENSO SILVESTRE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3375/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -8755,15 +8757,15 @@ Tribunal: Leiria TAFiscal
 
 Prazo para início de funções: 3 dias
 
-Número: 45909
+Número: [número]
 
-NOME: ANTÓNIO AUGUSTO DOS REIS CASEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Benavente núcleo
 
-N.º Ordem: 234/2022 Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -8773,15 +8775,15 @@ Tribunal: Benavente núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 42501
+Número: [número]
 
-NOME: MARIA LUÍSA SEQUEIRA ALEXANDRE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 303/2022 Antiguidade: 24 anos, 5 meses, 15 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 5 meses, 15 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8791,9 +8793,9 @@ Tribunal: Tomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57378
+Número: [número]
 
-NOME: SOLANGE MARGARIDA JESUS LOURENÇO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8811,15 +8813,15 @@ Obs.: Artigo 53.º
 
 Prazo para início de funções: 2 dias
 
-Número: 56722
+Número: [número]
 
-NOME: ANA CRISTINA RAMOS PACHECO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2434/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8829,9 +8831,9 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57168
+Número: [número]
 
-NOME: LUÍS MIGUEL DOS SANTOS CHARRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8839,7 +8841,7 @@ Tribunal: Castelo Branco núcleo
 
 Exerce funções: Fundão núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2611/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8849,15 +8851,15 @@ Tribunal: Fundão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57265
+Número: [número]
 
-NOME: PATRÍCIA ANDREIA PINTO CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2705/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8867,15 +8869,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 56894
+Número: [número]
 
-NOME: ÂNGELA DANIELA TEIXEIRA ABREU
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Alcobaça núcleo
 
-N.º Ordem: 2725/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8885,9 +8887,9 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57194
+Número: [número]
 
-NOME: MARGARIDA ISABEL DOS SANTOS REIS MARTINEZ FREITAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8895,7 +8897,7 @@ Tribunal: Vila do Conde núcleo
 
 Exerce funções: Matosinhos núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2788/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8905,9 +8907,9 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57142
+Número: [número]
 
-NOME: LEONARDO BALDO SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8915,7 +8917,7 @@ Tribunal: Castelo Branco núcleo
 
 Exerce funções: Covilhã núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2850/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8925,9 +8927,9 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57092
+Número: [número]
 
-NOME: ISA ALEXANDRA MARTINS FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8935,7 +8937,7 @@ Tribunal: Penafiel núcleo
 
 Exerce funções: Porto Este Trib. Judicial Comarca como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2864/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -8943,9 +8945,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56910
+Número: [número]
 
-NOME: BÁRBARA RAQUEL MARTINS FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8953,7 +8955,7 @@ Tribunal: Praia da Vitória núcleo
 
 Exerce funções: Santa Cruz Graciosa núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2893/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -8961,15 +8963,15 @@ Tribunal: Santa Cruz Graciosa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56926
+Número: [número]
 
-NOME: CARINA RAINHO AGOSTINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 2917/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8979,9 +8981,9 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57406
+Número: [número]
 
-NOME: TÂNIA MARIA RODRIGUES MORAIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -8989,7 +8991,7 @@ Tribunal: Amarante núcleo
 
 Exerce funções: Paredes núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2927/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -8999,15 +9001,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56813
+Número: [número]
 
-NOME: ALEXANDRA MARIA DO CARMO RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 2939/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9017,15 +9019,15 @@ Tribunal: Alenquer núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57043
+Número: [número]
 
-NOME: FÁBIO MIGUEL GOMES PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3032/2022 Antiguidade: 7 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9035,15 +9037,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57493
+Número: [número]
 
-NOME: NUNO FABIEN LEMOS SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 3108/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -9053,9 +9055,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57494
+Número: [número]
 
-NOME: ANA MARGARIDA MONTEIRO RIBEIRO LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -9063,7 +9065,7 @@ Tribunal: Cascais núcleo
 
 Exerce funções: Direção-Geral de Reinserção Serviços Prisionais como Técnico Superior em Título Experimental Lei 35/2014 20/JUN
 
-N.º Ordem: 3109/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -9073,15 +9075,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57509
+Número: [número]
 
-NOME: LILIANE RODRIGUES DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3121/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9091,15 +9093,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57522
+Número: [número]
 
-NOME: TERESA MARGARIDA DA ROCHA ROSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 3128/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9109,15 +9111,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57554
+Número: [número]
 
-NOME: SÓNIA FILIPA MIRANDA FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 3149/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9127,15 +9129,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57580
+Número: [número]
 
-NOME: ANA MARISA LIMA GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 3167/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9145,9 +9147,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57606
+Número: [número]
 
-NOME: MARTA ALEXANDRA FERREIRA ARAÚJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9155,7 +9157,7 @@ Tribunal: Benavente núcleo
 
 Exerce funções: Instituto Mobilidade e dos Transportes como Assistente Técnico em Título Experimental Lei 35/2014 20/JUN
 
-N.º Ordem: 3183/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9165,15 +9167,15 @@ Tribunal: Póvoa de Varzim núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57607
+Número: [número]
 
-NOME: SARA MANUELA RIBEIRO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 3184/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9183,15 +9185,15 @@ Tribunal: Felgueiras núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57649
+Número: [número]
 
-NOME: ANA CATARINA DOS SANTOS MARINHEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3208/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9201,9 +9203,9 @@ Tribunal: Póvoa de Varzim núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57655
+Número: [número]
 
-NOME: CLÁUDIA GRÁCIO CATARINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9211,7 +9213,7 @@ Tribunal: Nisa núcleo
 
 Exerce funções: Ponte Sor núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3211/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9221,15 +9223,15 @@ Tribunal: Ponte Sor núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57658
+Número: [número]
 
-NOME: PATRÍCIA ALEXANDRA LIMA ANTUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3213/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9239,15 +9241,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57693
+Número: [número]
 
-NOME: MARGARIDA DE FÁTIMA SANTOS BORGES PARREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Cruz Flores núcleo
 
-N.º Ordem: 3234/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9257,15 +9259,15 @@ Tribunal: Praia da Vitória núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57701
+Número: [número]
 
-NOME: LUÍS MIGUEL FALCÃO CURTO CAETANO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Portalegre núcleo
 
-N.º Ordem: 3238/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9275,15 +9277,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57705
+Número: [número]
 
-NOME: DANIELA CRISTINA SALGADO MENDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 3240/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9293,15 +9295,15 @@ Tribunal: Felgueiras núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57722
+Número: [número]
 
-NOME: MARCO ALEXANDRE CRISTÓVÃO GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santiago Cacém núcleo
 
-N.º Ordem: 3248/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9311,15 +9313,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57749
+Número: [número]
 
-NOME: RUI MIGUEL PEIXOTO CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 3261/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9329,9 +9331,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57751
+Número: [número]
 
-NOME: MARTA VILA TEIXEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9339,7 +9341,7 @@ Tribunal: Setúbal núcleo
 
 Exerce funções: Sesimbra núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3262/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -9347,15 +9349,15 @@ Tribunal: Sesimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57758
+Número: [número]
 
-NOME: ANA ISABEL FERNANDES PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 3266/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9365,15 +9367,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57767
+Número: [número]
 
-NOME: CÁTIA FILIPA JESUS FREITAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3270/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9383,15 +9385,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57772
+Número: [número]
 
-NOME: ÂNGELA FILIPA RODRIGUES ROCHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3275/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9401,15 +9403,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57818
+Número: [número]
 
-NOME: JULIANE BARROSO IKERT
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3302/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9419,15 +9421,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57824
+Número: [número]
 
-NOME: VERA CRISTINA GOMES PACHECO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 3308/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9437,15 +9439,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57827
+Número: [número]
 
-NOME: RAQUEL LEVY SANTOS GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3310/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9455,15 +9457,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57832
+Número: [número]
 
-NOME: CARLOS TIAGO JANEIRO DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3313/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência Escrivão Auxiliar
 
@@ -9471,9 +9473,9 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57852
+Número: [número]
 
-NOME: CARLA MANUELA OLIVEIRA SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9481,7 +9483,7 @@ Tribunal: Grândola núcleo
 
 Exerce funções: Setúbal núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3320/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9491,15 +9493,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57857
+Número: [número]
 
-NOME: VÍTOR ANDRÉ PINHEIRO SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santiago Cacém núcleo
 
-N.º Ordem: 3323/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9509,15 +9511,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57885
+Número: [número]
 
-NOME: PATRÍCIA ALEXANDRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Olhão núcleo
 
-N.º Ordem: 3334/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9527,9 +9529,9 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57713
+Número: [número]
 
-NOME: ANA FILIPA HENRIQUES RAMOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9537,7 +9539,7 @@ Tribunal: Torres Vedras núcleo
 
 Exerce funções: Lourinhã núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3363/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9547,15 +9549,15 @@ Tribunal: Peniche núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57801
+Número: [número]
 
-NOME: NEUZA PATRÍCIA PIRES DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3369/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -9565,15 +9567,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57815
+Número: [número]
 
-NOME: TIAGO BRITO COSTA
+NOME: [nome] COSTA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3372/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9583,15 +9585,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57866
+Número: [número]
 
-NOME: ANDREIA FILIPA MAGALHÃES SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Beja núcleo
 
-N.º Ordem: 3384/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9601,15 +9603,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57870
+Número: [número]
 
-NOME: SANDRA MARIA CORREIA MACHADO DE CARVALHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 3385/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9619,15 +9621,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57872
+Número: [número]
 
-NOME: EVA SOFIA HORTA DOS REIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3386/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9637,15 +9639,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57896
+Número: [número]
 
-NOME: FLÁVIA VALÉRIA FIGUEIREDO TEIXEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 3397/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9655,15 +9657,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57902
+Número: [número]
 
-NOME: VANDA BATISTA MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3399/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9673,15 +9675,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57909
+Número: [número]
 
-NOME: MARIA ALEXANDRA SOUSA PONTE
+NOME: [nome] PONTE
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Beja núcleo
 
-N.º Ordem: 3405/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9691,15 +9693,15 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57911
+Número: [número]
 
-NOME: MARGARIDA NETO DE SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 3407/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9709,9 +9711,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57873
+Número: [número]
 
-NOME: EVA LÚCIA PEREIRA DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9719,7 +9721,7 @@ Tribunal: Santarém núcleo
 
 Exerce funções: Ourém núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3408/2022 Antiguidade: 4 anos, 7 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 7 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9729,15 +9731,15 @@ Tribunal: Leiria TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 57950
+Número: [número]
 
-NOME: RAQUEL TAVARES PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 3422/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9747,33 +9749,33 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 57974
+Número: [número]
 
-NOME: ESPERANÇA SALOMÉ MONTEIRO DA COSTA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amadora núcleo
 
-N.º Ordem: 3437/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
 Escrivão Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 58002
+Número: [número]
 
-NOME: CAROLINE LUIZA BATISTA NEVES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3451/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9783,15 +9785,15 @@ Tribunal: Tomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58007
+Número: [número]
 
-NOME: SORAIA CRISTINA SILVA MONTEZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3455/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9801,15 +9803,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 58021
+Número: [número]
 
-NOME: MARIA HELENA RIBEIRO MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Évora núcleo
 
-N.º Ordem: 3464/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9819,15 +9821,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 58022
+Número: [número]
 
-NOME: MARYORBI SORANYE DOS SANTOS LOPEZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3465/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9837,15 +9839,15 @@ Tribunal: Marinha Grande núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 58029
+Número: [número]
 
-NOME: ANA RAQUEL MONTEIRO AUGUSTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3472/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9855,15 +9857,15 @@ Tribunal: Nazaré núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58032
+Número: [número]
 
-NOME: BEATRIZ MARQUES BAIRROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 3474/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9873,9 +9875,9 @@ Tribunal: Porto Mós núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58035
+Número: [número]
 
-NOME: HÉLIA FILIPA MARTINS FRADINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -9883,7 +9885,7 @@ Tribunal: Cuba núcleo
 
 Exerce funções: Beja núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3476/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9893,15 +9895,15 @@ Tribunal: Évora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58040
+Número: [número]
 
-NOME: CATARINA DA SILVA BRITO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 3485/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -9911,9 +9913,9 @@ Tribunal: Marinha Grande núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 58042
+Número: [número]
 
-NOME: MÓNICA MARGARIDA MIGUEL PATRÍCIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -9921,7 +9923,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Almada núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3487/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -9931,15 +9933,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 58004
+Número: [número]
 
-NOME: JOANA PATRÍCIA PEREIRA VIEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 3453/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: S/C
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: S/C
 
 Provimento: Transferência
 
@@ -9949,15 +9951,15 @@ Tribunal: Mogadouro núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 30962
+Número: [número]
 
-NOME: ELISA DOS ANJOS VAZ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 30/2022 Antiguidade: 32 anos, 7 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 32 anos, 7 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -9969,15 +9971,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 15 dias
 
-Número: 33090
+Número: [número]
 
-NOME: ILDA MARIA PEREIRA PINTO BRUNO RIBEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Peniche núcleo
 
-N.º Ordem: 128/2022 Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -9987,15 +9989,15 @@ Tribunal: Caldas Rainha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 33269
+Número: [número]
 
-NOME: JOSÉ MANUEL MONTEIRO DE SOUSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 247/2022 Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -10005,15 +10007,15 @@ Tribunal: Valongo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46861
+Número: [número]
 
-NOME: LUÍS ALBERTO MARQUES CABRAL DE CARVALHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 413/2022 Antiguidade: 15 anos, 9 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 15 anos, 9 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -10023,15 +10025,15 @@ Tribunal: Moimenta Beira núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 46150
+Número: [número]
 
-NOME: MARIA DE LA SALETE ADRIANA MENDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Amarante núcleo
 
-N.º Ordem: 470/2022 Antiguidade: 13 anos, 8 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 8 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -10041,15 +10043,15 @@ Tribunal: Felgueiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46462
+Número: [número]
 
-NOME: ANTÓNIO JOAQUIM CAMPELO TUNA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 486/2022 Antiguidade: 12 anos, 10 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 10 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -10059,15 +10061,15 @@ Tribunal: Peso Régua núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 49338
+Número: [número]
 
-NOME: LUÍS CARLOS PEREIRA BENTO
+NOME: [nome]
 
 Categoria: Escrivão Adjunto
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1465/2022 Antiguidade: 12 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -10077,9 +10079,9 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43799
+Número: [número]
 
-NOME: HELENA MARIA OLIVEIRA MARQUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10087,7 +10089,7 @@ Tribunal: Póvoa de Varzim núcleo
 
 Exerce funções: Vila do Conde núcleo como Técnico de Justiça Principal em Regime de Substituição
 
-N.º Ordem: 453/2022 Antiguidade: 13 anos, 9 meses, 1 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 1 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -10097,15 +10099,15 @@ Tribunal: Vila do Conde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43942
+Número: [número]
 
-NOME: PAULA CRISTINA AMORIM CARNEIRO DE MORAIS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Vale Cambra núcleo
 
-N.º Ordem: 567/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -10115,9 +10117,9 @@ Tribunal: Moimenta Beira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 43770
+Número: [número]
 
-NOME: MARIA GORETI DE MORAIS MATOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10125,7 +10127,7 @@ Tribunal: Vila Nova Gaia núcleo
 
 Exerce funções: Porto núcleo como Técnico de Justiça Adjunto em Recolocação Transitória
 
-N.º Ordem: 572/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -10135,15 +10137,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47028
+Número: [número]
 
-NOME: JORGE MANUEL NETO MAIA DE AGUIAR
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 612/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -10153,15 +10155,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46996
+Número: [número]
 
-NOME: HUGO JOSÉ ESTEVES PIRES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 764/2022 Antiguidade: 2 anos, 9 meses, 12 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 2 anos, 9 meses, 12 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -10171,9 +10173,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40574
+Número: [número]
 
-NOME: MARIA JOÃO DA PIEDADE CORREIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10181,7 +10183,7 @@ Tribunal: Lousã núcleo
 
 Exerce funções: Coimbra núcleo como Técnico de Justiça Adjunto em Recolocação Transitória
 
-N.º Ordem: 556/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência Técnico de Justiça Adjunto
 
@@ -10189,9 +10191,9 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48647
+Número: [número]
 
-NOME: OSVALDO GIL DA SILVA FREITAS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10199,7 +10201,7 @@ Tribunal: Funchal núcleo
 
 Exerce funções: Santa Cruz núcleo como Técnico de Justiça Adjunto em Recolocação Transitória
 
-N.º Ordem: 636/2022 Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência Técnico de Justiça Adjunto
 
@@ -10207,15 +10209,15 @@ Tribunal: Santa Cruz núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51376
+Número: [número]
 
-NOME: ELISABETH MARIA MOURATO ESTEVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
 Tribunal: Portimão núcleo
 
-N.º Ordem: 696/2022 Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 4 meses, 4 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -10225,9 +10227,9 @@ Tribunal: Beja núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 46475
+Número: [número]
 
-NOME: SANDRO FILIPE CABRITA GONÇALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10247,9 +10249,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 3 dias
 
-Número: 48619
+Número: [número]
 
-NOME: JORGE MANUEL GOMES DA SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10269,9 +10271,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 50556
+Número: [número]
 
-NOME: MARIA JOÃO VALENTE LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10289,9 +10291,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 49727
+Número: [número]
 
-NOME: ISABEL MARIA FILIPE ROCADAS RODRIGUES GOMES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10311,9 +10313,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52128
+Número: [número]
 
-NOME: SOFIA DO ROSÁRIO BASÍLIO SIMÕES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10333,9 +10335,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52380
+Número: [número]
 
-NOME: SUSANA MARIA DOS SANTOS E SOUSA LUCIANO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10355,9 +10357,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52465
+Número: [número]
 
-NOME: PAULO MANUEL LOPES GARCIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10377,9 +10379,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52394
+Número: [número]
 
-NOME: LINA MARIA FERREIRA ESPINHEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10399,9 +10401,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 53095
+Número: [número]
 
-NOME: JOÃO GOMES DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10421,9 +10423,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 51949
+Número: [número]
 
-NOME: RUI PEDRO CÉSAR DAMIÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10443,9 +10445,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 52071
+Número: [número]
 
-NOME: MARÍLIA CAMILO GRILO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Adjunto
 
@@ -10465,15 +10467,15 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 33165
+Número: [número]
 
-NOME: CARMINA MARIA BAETA MENDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lousã núcleo
 
-N.º Ordem: 25/2022 Antiguidade: 34 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 34 anos, 3 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10483,15 +10485,15 @@ Tribunal: Lousã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 33278
+Número: [número]
 
-NOME: MARIA MANUELA MIRANDA COELHO PINTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 33/2022 Antiguidade: 34 anos, 0 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 34 anos, 0 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10501,15 +10503,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 34532
+Número: [número]
 
-NOME: AURORA MARIA MADUREIRA PAIS RAMINHOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Valpaços núcleo
 
-N.º Ordem: 70/2022 Antiguidade: 31 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 31 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10519,15 +10521,15 @@ Tribunal: Chaves núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 34959
+Número: [número]
 
-NOME: RITA MARGARIDA ALVES DOS SANTOS DA COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 75/2022 Antiguidade: 30 anos, 10 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 30 anos, 10 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10537,15 +10539,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51214
+Número: [número]
 
-NOME: JOÃO CÂNDIDO DE MENDONÇA BANDEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 82/2022 Antiguidade: 30 anos, 5 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 30 anos, 5 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10557,15 +10559,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 38293
+Número: [número]
 
-NOME: JOÃO MANUEL FRONTEIRA PINHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Verde núcleo
 
-N.º Ordem: 87/2022 Antiguidade: 30 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 30 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10575,15 +10577,15 @@ Tribunal: Vila Verde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40909
+Número: [número]
 
-NOME: HELENA ISABEL DE JESUS FARIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 118/2022 Antiguidade: 28 anos, 7 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 28 anos, 7 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10593,15 +10595,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 40589
+Número: [número]
 
-NOME: MARIA MANUELA SILVA BÁRBARA DOS SANTOS RELVAS VARANDAS ELVAS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Guarda núcleo
 
-N.º Ordem: 140/2022 Antiguidade: 27 anos, 11 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 27 anos, 11 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10611,15 +10613,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 42387
+Número: [número]
 
-NOME: ANTÓNIO LOPES DA SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 158/2022 Antiguidade: 27 anos, 1 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 27 anos, 1 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10629,15 +10631,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 41054
+Número: [número]
 
-NOME: MARIA AMÁLIA DE JESUS REBELO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 199/2022 Antiguidade: 26 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10647,15 +10649,15 @@ Tribunal: Mangualde núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44793
+Número: [número]
 
-NOME: PAULA ALEXANDRA MONTEIRO DE SOUSA NUNES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 200/2022 Antiguidade: 26 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10665,9 +10667,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44627
+Número: [número]
 
-NOME: ROSA DO CÉU DA SILVA PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -10675,7 +10677,7 @@ Tribunal: Viana Castelo núcleo
 
 Exerce funções: Ponte Lima núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 204/2022 Antiguidade: 26 anos, 3 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 26 anos, 3 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10685,15 +10687,15 @@ Tribunal: Ponte Lima núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44655
+Número: [número]
 
-NOME: MARIA ZITA FERREIRA DA PAIXÃO LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 214/2022 Antiguidade: 25 anos, 7 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 7 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10703,15 +10705,15 @@ Tribunal: São Pedro Sul núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44778
+Número: [número]
 
-NOME: LUÍS MANUEL DO COUTO NEVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 225/2022 Antiguidade: 25 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10721,15 +10723,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44576
+Número: [número]
 
-NOME: LEONILDE SERRA SARAIVA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Figueira Foz núcleo
 
-N.º Ordem: 228/2022 Antiguidade: 25 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 4 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10739,15 +10741,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46984
+Número: [número]
 
-NOME: FERNANDO RAMOS PINTO OSÓRIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 260/2022 Antiguidade: 24 anos, 7 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10759,15 +10761,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 47030
+Número: [número]
 
-NOME: JORGE MANUEL VIEIRA MORAIS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Gondomar núcleo
 
-N.º Ordem: 262/2022 Antiguidade: 24 anos, 7 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10777,15 +10779,15 @@ Tribunal: Gondomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47116
+Número: [número]
 
-NOME: MÁRIO AUGUSTO TEIXEIRA ALBERTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 273/2022 Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10795,15 +10797,15 @@ Tribunal: Amares núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46857
+Número: [número]
 
-NOME: JOSÉ CARLOS MARQUES SIMÕES PEREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 276/2022 Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 7 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10813,15 +10815,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47098
+Número: [número]
 
-NOME: MARIA DE FÁTIMA BASTOS DE JESUS CHAVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 288/2022 Antiguidade: 24 anos, 6 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10831,15 +10833,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47211
+Número: [número]
 
-NOME: AMÉRICO JORGE RODRIGUES BAPTISTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 290/2022 Antiguidade: 24 anos, 6 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10849,15 +10851,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 47050
+Número: [número]
 
-NOME: JOSÉ MANUEL PACHECO FALCÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Olhão núcleo
 
-N.º Ordem: 295/2022 Antiguidade: 24 anos, 6 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10869,9 +10871,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 47034
+Número: [número]
 
-NOME: JOSÉ ALEXANDRE OLIVEIRA GUEDES MATOS DA SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -10879,7 +10881,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Instituto Gestão Financeira e Equipamentos da Justiça (IGFEJ) como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 300/2022 Antiguidade: 24 anos, 6 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 6 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10889,15 +10891,15 @@ Tribunal: Tondela núcleo
 
 Obs.: Mantém exercício de funções no IGFEJ com declaração de vacatura de lugar
 
-Número: 48020
+Número: [número]
 
-NOME: MARIA IDÁLIA SEQUEIRA DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 310/2022 Antiguidade: 24 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10907,15 +10909,15 @@ Tribunal: Gondomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44504
+Número: [número]
 
-NOME: JOÃO PAULO AMARAL RODRIGUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 313/2022 Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10925,15 +10927,15 @@ Tribunal: Ansião núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44583
+Número: [número]
 
-NOME: MARIA HELENA VARANDAS LOPES LOURO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 314/2022 Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 24 anos, 3 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10943,15 +10945,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48481
+Número: [número]
 
-NOME: MARIA OTÍLIA DA SILVEIRA MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 347/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10961,15 +10963,15 @@ Tribunal: Tondela núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48611
+Número: [número]
 
-NOME: HÉLDER MIGUEL COELHO OLIVEIRA AZEVEDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Valongo núcleo
 
-N.º Ordem: 364/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10979,15 +10981,15 @@ Tribunal: Paredes núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48583
+Número: [número]
 
-NOME: ANTÓNIO JOSÉ CALIXTO DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santa Comba Dão núcleo
 
-N.º Ordem: 369/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -10997,15 +10999,15 @@ Tribunal: Santa Comba Dão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48555
+Número: [número]
 
-NOME: LUÍS FILIPE PEREIRA GONÇALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ovar núcleo
 
-N.º Ordem: 387/2022 Antiguidade: 23 anos, 10 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11015,15 +11017,15 @@ Tribunal: Ovar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48369
+Número: [número]
 
-NOME: DAVIDE ANTÓNIO FALCÃO ARAÚJO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga núcleo
 
-N.º Ordem: 392/2022 Antiguidade: 23 anos, 10 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11033,9 +11035,9 @@ Tribunal: Barcelos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48501
+Número: [número]
 
-NOME: PEDRO MANUEL CANCELA FERNANDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -11043,7 +11045,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viana Castelo Trib. Judicial Comarca como Escrivão Auxiliar em Apoio Técnico ao Conselho de Gestão
 
-N.º Ordem: 397/2022 Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11053,9 +11055,9 @@ Tribunal: Melgaço núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48451
+Número: [número]
 
-NOME: MARCO ALEXANDRE DE SOUSA ROSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -11063,7 +11065,7 @@ Tribunal: Pombal núcleo
 
 Exerce funções: Leiria núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 415/2022 Antiguidade: 23 anos, 9 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11073,15 +11075,15 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48582
+Número: [número]
 
-NOME: ANGELINA MARIA LONGRAS FRANQUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Barcelos núcleo
 
-N.º Ordem: 417/2022 Antiguidade: 23 anos, 9 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11091,15 +11093,15 @@ Tribunal: Barcelos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48612
+Número: [número]
 
-NOME: HELENA ISABEL CAPELA DOS SANTOS CORREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Águeda núcleo
 
-N.º Ordem: 418/2022 Antiguidade: 23 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11109,15 +11111,15 @@ Tribunal: Águeda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48591
+Número: [número]
 
-NOME: ARLINDO ANTÓNIO DIAS FERREIRA DE SEQUEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto TAFiscal
 
-N.º Ordem: 421/2022 Antiguidade: 23 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 8 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11127,17 +11129,17 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49329
+Número: [número]
 
-NOME: JOAQUIM MANUEL PASSOS MILHEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guarda núcleo
 
-Exerce funções: Figueira Castelo Rodrigo núcleo como Escrivão Auxiliar em Recolocação Transitória
+Exerce funções: [nome] núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 442/2022 Antiguidade: 23 anos, 6 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11147,15 +11149,15 @@ Tribunal: Almeida núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49384
+Número: [número]
 
-NOME: FRANCISCO ANTÓNIO RODRIGUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 450/2022 Antiguidade: 23 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11165,15 +11167,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49316
+Número: [número]
 
-NOME: CARLOS ALBERTO MARTINS MORAIS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Gondomar núcleo
 
-N.º Ordem: 451/2022 Antiguidade: 23 anos, 6 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11183,15 +11185,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49357
+Número: [número]
 
-NOME: VÍTOR MANUEL DE JESUS LOPES DE CARVALHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Póvoa de Varzim núcleo
 
-N.º Ordem: 452/2022 Antiguidade: 23 anos, 6 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 6 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11201,15 +11203,15 @@ Tribunal: Póvoa de Varzim núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49612
+Número: [número]
 
-NOME: MARIA MADALENA COSTA DE AMARAL PINTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 455/2022 Antiguidade: 23 anos, 5 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11219,15 +11221,15 @@ Tribunal: Celorico Beira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49631
+Número: [número]
 
-NOME: HENRIQUE JOSÉ ROCHA DE ARAÚJO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 459/2022 Antiguidade: 23 anos, 5 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11237,15 +11239,15 @@ Tribunal: Póvoa de Varzim núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49335
+Número: [número]
 
-NOME: LAURA MARIA TORRÃO DOS REIS LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fundão núcleo
 
-N.º Ordem: 460/2022 Antiguidade: 23 anos, 5 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11255,15 +11257,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49350
+Número: [número]
 
-NOME: PAULA CRISTINA DIAS DA COSTA
+NOME: [nome] DA COSTA
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 461/2022 Antiguidade: 23 anos, 5 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 5 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11273,15 +11275,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49599
+Número: [número]
 
-NOME: FERNANDO ANTÓNIO PEREIRA RODRIGUES MAGALHÃES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 465/2022 Antiguidade: 23 anos, 4 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11291,15 +11293,15 @@ Tribunal: Seixal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50463
+Número: [número]
 
-NOME: HELENA MARGARIDA SALVADO PIRES AMARO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Castelo Branco núcleo
 
-N.º Ordem: 482/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11309,15 +11311,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50565
+Número: [número]
 
-NOME: MARIA RAQUEL ASCENÇÃO MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 491/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11327,15 +11329,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50398
+Número: [número]
 
-NOME: ANTÓNIO MANUEL FREITAS FONTES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Praia da Vitória núcleo
 
-N.º Ordem: 493/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11347,15 +11349,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 50794
+Número: [número]
 
-NOME: JORGE RIBEIRO LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 498/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11365,15 +11367,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50534
+Número: [número]
 
-NOME: MARIA DO CÉU MACHADO AGUDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 502/2022 Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11383,15 +11385,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50816
+Número: [número]
 
-NOME: MÁRIO JOSÉ MATOS E LEMOS CARNEIRO DE AMARAL
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 512/2022 Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11401,15 +11403,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50604
+Número: [número]
 
-NOME: PEDRO JORGE ARAÚJO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Braga TAFiscal
 
-N.º Ordem: 513/2022 Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11419,15 +11421,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50488
+Número: [número]
 
-NOME: JORGE MANUEL ALDINHAS CANETA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 519/2022 Antiguidade: 23 anos, 4 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11437,15 +11439,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50654
+Número: [número]
 
-NOME: RODOLFO ARMANDO BRITES DE SÁ ALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Nova Famalicão núcleo
 
-N.º Ordem: 521/2022 Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11455,15 +11457,15 @@ Tribunal: Vila Nova Famalicão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50458
+Número: [número]
 
-NOME: GIL CLÁUDIO DE CARVALHO LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santo Tirso núcleo
 
-N.º Ordem: 526/2022 Antiguidade: 23 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11473,15 +11475,15 @@ Tribunal: Santo Tirso núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 44696
+Número: [número]
 
-NOME: FERNANDA MARIA LOUREIRO ALEXANDRE CAMPOS BRAZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 535/2022 Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11491,15 +11493,15 @@ Tribunal: Fundão núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48694
+Número: [número]
 
-NOME: FERNANDO MANUEL MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Amadora núcleo
 
-N.º Ordem: 536/2022 Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11509,15 +11511,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50736
+Número: [número]
 
-NOME: ALDA MARIA MARTINS NETO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 557/2022 Antiguidade: 23 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11527,33 +11529,33 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50503
+Número: [número]
 
-NOME: JOSÉ LUÍS TEIXEIRA ROXO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
-Tribunal: Vieira Minho núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 573/2022 Antiguidade: 23 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Técnico de Justiça Adjunto
 
-Tribunal: Vieira Minho núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48620
+Número: [número]
 
-NOME: JOSÉ ANTÓNIO LOURENÇO JANUÁRIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fundão núcleo
 
-N.º Ordem: 599/2022 Antiguidade: 23 anos, 1 meses, 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 1 meses, 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11563,15 +11565,15 @@ Tribunal: Idanha-a-Nova núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 49364
+Número: [número]
 
-NOME: CRISTINA ISABEL DE OLIVEIRA MARTINS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 607/2022 Antiguidade: 23 anos, 0 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 0 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11581,15 +11583,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50607
+Número: [número]
 
-NOME: PEDRO MIGUEL RAPOSO COUTINHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cantanhede núcleo
 
-N.º Ordem: 615/2022 Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11599,15 +11601,15 @@ Tribunal: Pombal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50470
+Número: [número]
 
-NOME: ISABEL MARGARIDA VENTURA MARQUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tomar núcleo
 
-N.º Ordem: 620/2022 Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11617,15 +11619,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50768
+Número: [número]
 
-NOME: DINIS JOSÉ FERNANDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loulé núcleo
 
-N.º Ordem: 623/2022 Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 11 meses, 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11637,15 +11639,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 50547
+Número: [número]
 
-NOME: MARIA FERREIRA COUTINHO NANQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Ponte Sor núcleo
 
-N.º Ordem: 636/2022 Antiguidade: 22 anos, 10 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 10 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11655,15 +11657,15 @@ Tribunal: Ponte Sor núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48662
+Número: [número]
 
-NOME: SÓNIA CRISTINA CARVALHO MEIAS CARTAGENO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Real núcleo
 
-N.º Ordem: 637/2022 Antiguidade: 22 anos, 9 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11673,15 +11675,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51448
+Número: [número]
 
-NOME: IDALINA MARIA MATIAS LOPES FLORÊNCIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 641/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11691,15 +11693,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51432
+Número: [número]
 
-NOME: SANDRA BELISA COSTA SALGADO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Fafe núcleo
 
-N.º Ordem: 655/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11709,15 +11711,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50471
+Número: [número]
 
-NOME: ISABEL MARTINS LOPES DUARTE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 657/2022 Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 9 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11727,15 +11729,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51453
+Número: [número]
 
-NOME: LUÍS MANUEL OLIVEIRA DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 675/2022 Antiguidade: 22 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11745,15 +11747,15 @@ Tribunal: Lousada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52867
+Número: [número]
 
-NOME: CARLOS ALBERTO NOGUEIRA DE MOURA E VASCONCELOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
-N.º Ordem: 689/2022 Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11763,9 +11765,9 @@ Tribunal: Felgueiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51810
+Número: [número]
 
-NOME: SANDRA SOFIA DINIS MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -11773,7 +11775,7 @@ Tribunal: Santa Maria Feira núcleo
 
 Exerce funções: Estarreja núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 693/2022 Antiguidade: 22 anos, 6 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11783,15 +11785,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51464
+Número: [número]
 
-NOME: SANDRA ISABEL GOMES GONÇALVES CUSTÓDIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 726/2022 Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11801,15 +11803,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51379
+Número: [número]
 
-NOME: EUNICE ALEXANDRA DIAS MARQUES OLIVEIRA SIMÕES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 728/2022 Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 4 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11819,15 +11821,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52853
+Número: [número]
 
-NOME: MARIA JOSÉ MAIA DIAS PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 730/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11837,15 +11839,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52880
+Número: [número]
 
-NOME: JOAQUIM MARTINS LOURENÇO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 733/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Técnico de Justiça Adjunto
 
@@ -11853,15 +11855,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52670
+Número: [número]
 
-NOME: CARLA MARIA FAUSTINO CRUZ
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 763/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11871,15 +11873,15 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52978
+Número: [número]
 
-NOME: RAQUEL AMEIXA COHEN
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 767/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11889,15 +11891,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52802
+Número: [número]
 
-NOME: FRANCISCO JOSÉ FERREIRA MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vale Cambra núcleo
 
-N.º Ordem: 770/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11907,15 +11909,15 @@ Tribunal: Vale Cambra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52150
+Número: [número]
 
-NOME: ANA PAULA SILVESTRE OLIVEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Entroncamento núcleo
 
-N.º Ordem: 776/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11925,15 +11927,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52501
+Número: [número]
 
-NOME: CLÁUDIA ALEXANDRA ALVES RODRIGUES MAIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 777/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11943,15 +11945,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52138
+Número: [número]
 
-NOME: CARLA ISABEL BATISTA PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 779/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11961,15 +11963,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52549
+Número: [número]
 
-NOME: SARA MARIA CASTANHEIRA FRANCISCO CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Castelo Branco núcleo
 
-N.º Ordem: 788/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Técnico de Justiça Adjunto
 
@@ -11977,15 +11979,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51997
+Número: [número]
 
-NOME: EDUARDO MANUEL FIDALGO PEIXOTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Flor núcleo
 
-N.º Ordem: 792/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -11995,15 +11997,15 @@ Tribunal: Mogadouro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52576
+Número: [número]
 
-NOME: ANA CRISTINA ESTEVES DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: São Pedro Sul núcleo
 
-N.º Ordem: 793/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12013,15 +12015,15 @@ Tribunal: Albergaria-a-Velha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52623
+Número: [número]
 
-NOME: JOSÉ ALBERTO ARTILHEIRO PIRES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Bragança núcleo
 
-N.º Ordem: 800/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12031,15 +12033,15 @@ Tribunal: Miranda Douro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52957
+Número: [número]
 
-NOME: REGINA MARIA TAVARES ESTEVES DA SILVA MATOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 803/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12049,15 +12051,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51898
+Número: [número]
 
-NOME: LUÍS MANUEL GOMES DA CRUZ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 808/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12067,15 +12069,15 @@ Tribunal: Seixal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52999
+Número: [número]
 
-NOME: MANUEL PEDRO LARANJO DA SILVA MOURATO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 816/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12085,15 +12087,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51533
+Número: [número]
 
-NOME: PAULO ALEXANDRE ALVES MARQUES PATRÍCIO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ovar núcleo
 
-N.º Ordem: 818/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Técnico de Justiça Adjunto
 
@@ -12101,9 +12103,9 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52937
+Número: [número]
 
-NOME: RUI MANUEL DE CARVALHO ROSA CORREA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12111,7 +12113,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Departamento Central Investigação Ação Penal como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 821/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12121,15 +12123,15 @@ Tribunal: Lisboa núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 52012
+Número: [número]
 
-NOME: JOÃO PEDRO FERREIRA PEREIRA DE MELO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 826/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12139,15 +12141,15 @@ Tribunal: Oliveira Hospital núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52085
+Número: [número]
 
-NOME: EVARISTO ANTUNES MENDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Castelo Branco núcleo
 
-N.º Ordem: 834/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12157,15 +12159,15 @@ Tribunal: Castelo Branco núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52163
+Número: [número]
 
-NOME: RAQUEL MARIA PEREIRA GERARDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 859/2022 Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12175,15 +12177,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52644
+Número: [número]
 
-NOME: SANDRA ISABEL DUARTE ESTEVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 876/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12193,15 +12195,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52961
+Número: [número]
 
-NOME: CARLOS MIGUEL GALHOS FRANCO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 880/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12211,15 +12213,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52890
+Número: [número]
 
-NOME: PAULO ADOLFO VASCONCELOS DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santa Comba Dão núcleo
 
-N.º Ordem: 892/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12229,15 +12231,15 @@ Tribunal: Gouveia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52663
+Número: [número]
 
-NOME: MIQUELINA MARIA DE ALMEIDA MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Viseu núcleo
 
-N.º Ordem: 893/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12247,15 +12249,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52040
+Número: [número]
 
-NOME: SUSANA MARIA FERREIRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Azeméis núcleo
 
-N.º Ordem: 902/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12265,15 +12267,15 @@ Tribunal: Arouca núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52896
+Número: [número]
 
-NOME: PAULO SALVADOR SIMÕES DA SILVA FRAZÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Évora núcleo
 
-N.º Ordem: 928/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12283,15 +12285,15 @@ Tribunal: Évora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52688
+Número: [número]
 
-NOME: ALBANO NOVAIS DA COSTA
+NOME: [nome] DA COSTA
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 934/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12301,9 +12303,9 @@ Tribunal: Felgueiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52151
+Número: [número]
 
-NOME: MARIA JOSÉ PEREIRA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -12311,7 +12313,7 @@ Tribunal: Caldas Rainha núcleo
 
 Exerce funções: Peniche núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 940/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12321,15 +12323,15 @@ Tribunal: Peniche núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52110
+Número: [número]
 
-NOME: MARIA FERNANDA GONÇALVES CRISTINA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 956/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12339,9 +12341,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52786
+Número: [número]
 
-NOME: RUI FILIPE RODRIGUES MARQUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12349,7 +12351,7 @@ Tribunal: Alcobaça núcleo
 
 Exerce funções: Marinha Grande núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 986/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12359,15 +12361,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 51904
+Número: [número]
 
-NOME: ANTÓNIO JOSÉ CORREIA GARCIA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1023/2022 Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12377,15 +12379,15 @@ Tribunal: Almada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52473
+Número: [número]
 
-NOME: CLÁUDIA MARIA RODRIGUES DOS SANTOS CASTRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 1060/2022 Antiguidade: 22 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12395,15 +12397,15 @@ Tribunal: Almada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52964
+Número: [número]
 
-NOME: ISIDRO LOURO HORTA VILHENA BARREIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Montijo núcleo
 
-N.º Ordem: 1064/2022 Antiguidade: 22 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12413,15 +12415,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52774
+Número: [número]
 
-NOME: MARIA DE FÁTIMA DE JESUS PINTO DUARTE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1066/2022 Antiguidade: 22 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12431,15 +12433,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52904
+Número: [número]
 
-NOME: PAULA CRISTINA TRINCHEIRAS BORBINHA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Viçosa núcleo
 
-N.º Ordem: 1075/2022 Antiguidade: 22 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12449,15 +12451,15 @@ Tribunal: Redondo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52517
+Número: [número]
 
-NOME: MARIA DOS ANJOS MOURO BATISTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1076/2022 Antiguidade: 22 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12467,15 +12469,15 @@ Tribunal: Almada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53127
+Número: [número]
 
-NOME: FERNANDA MARIA FONSECA PIMENTEL RAMOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Pombal núcleo
 
-N.º Ordem: 1105/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12485,15 +12487,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52398
+Número: [número]
 
-NOME: CRISTINA ISABEL RODRIGUES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 1115/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12503,15 +12505,15 @@ Tribunal: Cartaxo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52454
+Número: [número]
 
-NOME: MARTA ISABEL PEREIRA DA COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1121/2022 Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12521,9 +12523,9 @@ Tribunal: Almada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52053
+Número: [número]
 
-NOME: LUÍS MIGUEL COSTA GONÇALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12531,7 +12533,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1160/2022 Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12541,15 +12543,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52203
+Número: [número]
 
-NOME: ALEXANDRA LUÍSA FERRAZ DA SILVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 1183/2022 Antiguidade: 22 anos, 2 meses, 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12559,15 +12561,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52653
+Número: [número]
 
-NOME: ISABEL MARIA ALVES CARDOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1192/2022 Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12577,15 +12579,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53055
+Número: [número]
 
-NOME: MARIA DO ROSÁRIO LOPES DA ROSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1213/2022 Antiguidade: 22 anos, 2 meses, 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12595,15 +12597,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52467
+Número: [número]
 
-NOME: SANDRA SUSANA POUSADAS LOURENÇO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1270/2022 Antiguidade: 22 anos, 1 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 1 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12613,15 +12615,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53044
+Número: [número]
 
-NOME: MARIA JOSÉ PEREIRA DAS NEVES BATISTA RESENDE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1306/2022 Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12631,15 +12633,15 @@ Tribunal: Oeiras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52433
+Número: [número]
 
-NOME: ANTÓNIO JORGE PITA GROZ SARAIVA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1308/2022 Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12649,15 +12651,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52863
+Número: [número]
 
-NOME: ANABELA BARBOSA LOURENÇO SOBRAL
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Grândola núcleo
 
-N.º Ordem: 1320/2022 Antiguidade: 21 anos, 11 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 11 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12667,15 +12669,15 @@ Tribunal: Grândola núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53869
+Número: [número]
 
-NOME: MARIA TERESA PEREIRA OLIVEIRA DAMIÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Torres Vedras núcleo
 
-N.º Ordem: 1346/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12685,15 +12687,15 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53920
+Número: [número]
 
-NOME: NUNO ALEXANDRE DE JESUS DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1362/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12703,15 +12705,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53896
+Número: [número]
 
-NOME: VÍTOR MANUEL SANTOS OLIVEIRA DANIEL
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Caldas Rainha núcleo
 
-N.º Ordem: 1370/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12721,9 +12723,9 @@ Tribunal: Caldas Rainha núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53915
+Número: [número]
 
-NOME: ELSA MARIA LEAL DA COSTA PEREIRA
+NOME: [nome] DA COSTA PEREIRA
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12731,7 +12733,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Departamento Central Investigação Ação Penal como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1386/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12741,15 +12743,15 @@ Tribunal: Loures núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 53984
+Número: [número]
 
-NOME: CÁRMEN SOFIA RUIVO PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 1392/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12759,15 +12761,15 @@ Tribunal: Alcobaça núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54250
+Número: [número]
 
-NOME: ANA PAULA FERREIRA DOS REIS ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Torres Vedras núcleo
 
-N.º Ordem: 1396/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12777,15 +12779,15 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54073
+Número: [número]
 
-NOME: PAULO JORGE HENRIQUES ANACLETO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 1405/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12795,15 +12797,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53772
+Número: [número]
 
-NOME: PAULO MIGUEL DE AMORIM TRIGO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1427/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12813,15 +12815,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53969
+Número: [número]
 
-NOME: CARLOS JOÃO MOREIRA RIBEIRO GOULÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Albufeira núcleo
 
-N.º Ordem: 1431/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12833,15 +12835,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 53863
+Número: [número]
 
-NOME: MARIA JOSÉ BOTAS MARQUES VIDAL
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1436/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12851,15 +12853,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53834
+Número: [número]
 
-NOME: ANA CRISTINA BRANCO NEVES SOARES GOMES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 1449/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12869,9 +12871,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54017
+Número: [número]
 
-NOME: MARIA ALEXANDRA FIGUEIRA DE ALMEIDA DUARTE DA GRAÇA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -12879,7 +12881,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1451/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12889,15 +12891,15 @@ Tribunal: Mafra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54203
+Número: [número]
 
-NOME: PAULA MARIA MARTINS RAMOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Barreiro e Moita núcleo
 
-N.º Ordem: 1452/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12907,15 +12909,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54258
+Número: [número]
 
-NOME: GISELA BERNARDO DE OLIVEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1463/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12925,9 +12927,9 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53917
+Número: [número]
 
-NOME: JOÃO LUÍS VITORINO LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12935,7 +12937,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Divisão de Administração de Recursos Humanos como Chefe de Divisão em Comissão de Serviço
 
-N.º Ordem: 1472/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12945,9 +12947,9 @@ Tribunal: Sintra núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 54098
+Número: [número]
 
-NOME: LEONEL FREIRE CARRASQUEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12955,7 +12957,7 @@ Tribunal: Almada núcleo
 
 Exerce funções: Departamento Central Investigação Ação Penal como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1473/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12965,9 +12967,9 @@ Tribunal: Loures núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 54016
+Número: [número]
 
-NOME: MARIA LAURA SALVADOR MACHADO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -12975,7 +12977,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Tribunal Constitucional como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1479/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -12985,15 +12987,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Obs.: Mantém exercício de funções no Tribunal Constitucional com declaração de vacatura de lugar
 
-Número: 54124
+Número: [número]
 
-NOME: VÍTOR MANUEL MONTEIRO GERALDO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Seixal núcleo
 
-N.º Ordem: 1480/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13003,15 +13005,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53796
+Número: [número]
 
-NOME: MARIA DA PIEDADE DE ALMEIDA ANTUNES MENDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1510/2022 Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13021,15 +13023,15 @@ Tribunal: Vila Franca Xira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54046
+Número: [número]
 
-NOME: AUDREY ANETTE SANCHES MASCARENHAS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1527/2022 Antiguidade: 21 anos, 9 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13039,15 +13041,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52124
+Número: [número]
 
-NOME: ISABEL MARIA MARQUES PEREIRA PINTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1529/2022 Antiguidade: 21 anos, 9 meses, 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13057,15 +13059,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53970
+Número: [número]
 
-NOME: ELSA MARIA SALVADO NUNES GODINHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Oeiras núcleo
 
-N.º Ordem: 1538/2022 Antiguidade: 21 anos, 9 meses, 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13075,9 +13077,9 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53933
+Número: [número]
 
-NOME: ANTÓNIO MANUEL ABREU DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13085,7 +13087,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa Relação como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1549/2022 Antiguidade: 21 anos, 9 meses, 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13095,15 +13097,15 @@ Tribunal: Cascais núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53875
+Número: [número]
 
-NOME: MADALENA MARQUES NEVES MARCELINO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1563/2022 Antiguidade: 21 anos, 8 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13113,15 +13115,15 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54077
+Número: [número]
 
-NOME: MARIA DO CARMO OLIVEIRA RODRIGUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1564/2022 Antiguidade: 21 anos, 8 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 8 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13131,15 +13133,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54324
+Número: [número]
 
-NOME: ANA RODRIGUES RAINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra TAFiscal
 
-N.º Ordem: 1621/2022 Antiguidade: 21 anos, 6 meses, 22 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 6 meses, 22 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13149,15 +13151,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53053
+Número: [número]
 
-NOME: FRANCISCO MANUEL FERNANDES GARCIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sertã núcleo
 
-N.º Ordem: 1628/2022 Antiguidade: 21 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13167,15 +13169,15 @@ Tribunal: Figueiró Vinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53922
+Número: [número]
 
-NOME: PAULO ALEXANDRE DOS SANTOS RIBEIRO SOARES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 1632/2022 Antiguidade: 21 anos, 5 meses, 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 5 meses, 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13185,15 +13187,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54256
+Número: [número]
 
-NOME: ANA PAULA MATIAS BERNARDES SIMÕES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1641/2022 Antiguidade: 21 anos, 4 meses, 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 4 meses, 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13203,15 +13205,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54866
+Número: [número]
 
-NOME: MARIA DULCE CARVALHO DUARTE PEREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1660/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13221,9 +13223,9 @@ Tribunal: Alenquer núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54906
+Número: [número]
 
-NOME: ANA TERESA AFONSO LEANDRO FARINHA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13231,7 +13233,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Almada núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1670/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13241,9 +13243,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54948
+Número: [número]
 
-NOME: RUI SÉRGIO GONÇALVES COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13251,7 +13253,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Gabinete de Planeamento e Apoio à Direção como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1678/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13261,15 +13263,15 @@ Tribunal: Sintra núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 54695
+Número: [número]
 
-NOME: CÁRMEN SOFIA PEREIRA FILIPE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1685/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13279,15 +13281,15 @@ Tribunal: Alenquer núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54705
+Número: [número]
 
-NOME: LAURA DE JESUS CONDE MEDEIROS RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amadora núcleo
 
-N.º Ordem: 1694/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13297,15 +13299,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54709
+Número: [número]
 
-NOME: NUNO FILIPE AFONSO TOMÁS DIOGO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 1697/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13315,15 +13317,15 @@ Tribunal: Loures núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54699
+Número: [número]
 
-NOME: PEDRO NUNO OSÓRIO DE MATOS FERREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 1703/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13335,15 +13337,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 37702
+Número: [número]
 
-NOME: NATÁLIA FERNANDES DINIS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 1726/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13353,9 +13355,9 @@ Tribunal: Torres Vedras núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54666
+Número: [número]
 
-NOME: CARLA MARIA ROLO GOMES SAMPAIO NASCIMENTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13363,7 +13365,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Tribunal Constitucional como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1780/2022 Antiguidade: 21 anos, 1 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 1 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13373,15 +13375,15 @@ Tribunal: Almodôvar núcleo
 
 Obs.: Mantém exercício de funções no Tribunal Constitucional com declaração de vacatura de lugar
 
-Número: 54677
+Número: [número]
 
-NOME: JOÃO MANUEL DIOGO DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 1801/2022 Antiguidade: 20 anos, 11 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 11 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13393,15 +13395,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 54688
+Número: [número]
 
-NOME: MÁRIO DOS SANTOS DINIS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ponta Sol núcleo
 
-N.º Ordem: 1811/2022 Antiguidade: 20 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 9 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13413,9 +13415,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 52844
+Número: [número]
 
-NOME: MARIANA DA CONCEIÇÃO CAVEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13423,7 +13425,7 @@ Tribunal: Mogadouro núcleo
 
 Exerce funções: Miranda Douro núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1831/2022 Antiguidade: 20 anos, 8 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 8 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13433,9 +13435,9 @@ Tribunal: Miranda Douro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54328
+Número: [número]
 
-NOME: HÉLDER AUGUSTO RODRIGUES GOMES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13443,7 +13445,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Procuradoria-Geral da República como Técnico de Justiça Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1833/2022 Antiguidade: 20 anos, 8 meses, 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 8 meses, 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Técnico de Justiça Adjunto
 
@@ -13451,15 +13453,15 @@ Tribunal: Grândola núcleo
 
 Obs.: Mantém exercício de funções na PGR com declaração de vacatura de lugar
 
-Número: 50645
+Número: [número]
 
-NOME: MARIA CRISTINA GOMES CANO DARGENT CAMACHO LAMPREIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almodôvar núcleo
 
-N.º Ordem: 1854/2022 Antiguidade: 20 anos, 0 meses, 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 0 meses, 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13469,9 +13471,9 @@ Tribunal: Almodôvar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53991
+Número: [número]
 
-NOME: CLÁUDIO JORGE MALTEZ FERNANDES COIMBRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13479,7 +13481,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: DGAJ/Gabinete de Tecnologias de Informação e Comunicação como Escrivão Auxiliar em Comissão de Serviço
 
-N.º Ordem: 1887/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13489,15 +13491,15 @@ Tribunal: Grândola núcleo
 
 Obs.: Mantém exercício de funções na DGAJ com declaração de vacatura de lugar
 
-Número: 27641
+Número: [número]
 
-NOME: VÍTOR GREGÓRIO DE BARROS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Funchal núcleo
 
-N.º Ordem: 1952/2022 Antiguidade: 17 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 2 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13509,15 +13511,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56033
+Número: [número]
 
-NOME: ANTÓNIO CARLOS NETO ALVES MOREIRA DE SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria núcleo
 
-N.º Ordem: 1995/2022 Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13527,33 +13529,33 @@ Tribunal: Grândola núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56052
+Número: [número]
 
-NOME: PAULO ALEXANDRE DA COSTA FERNANDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Viana Castelo núcleo
 
-N.º Ordem: 2007/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
 Técnico de Justiça Adjunto
 
-Tribunal: Ferreira Alentejo núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 56122
+Número: [número]
 
-NOME: DENISE DE FÁTIMA FERNANDES PINTO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 2038/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13565,15 +13567,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 56124
+Número: [número]
 
-NOME: LAURA DA CONCEIÇÃO DOS SANTOS SILVEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 2039/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13585,15 +13587,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 5 dias
 
-Número: 56191
+Número: [número]
 
-NOME: SÉRGIO MANUEL CORREIA DA COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Ponta Delgada núcleo
 
-N.º Ordem: 2065/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13605,15 +13607,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56242
+Número: [número]
 
-NOME: JOÃO CARLOS AFONSO DO CANTO BRANDÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2089/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13625,15 +13627,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 3 dias
 
-Número: 56288
+Número: [número]
 
-NOME: LUÍS ALEXANDRE CAMACHO DUARTE BELO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 2107/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13645,15 +13647,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56560
+Número: [número]
 
-NOME: SUSANA MARIA MEDEIROS BRITO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Olhão núcleo
 
-N.º Ordem: 2352/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13665,15 +13667,15 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56663
+Número: [número]
 
-NOME: NUNO DUARTE CORREIA GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 2403/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -13685,9 +13687,9 @@ Obs.: Artigo 40.º, b)
 
 Prazo para início de funções: 15 dias
 
-Número: 52074
+Número: [número]
 
-NOME: LÍLIA MARIA DE SOUSA GOMES DE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13695,7 +13697,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Viseu núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1188/2022 Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13707,9 +13709,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 53931
+Número: [número]
 
-NOME: MARIA MADALENA DIAS CARRAGOSO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13717,7 +13719,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Mangualde núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 1388/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13729,9 +13731,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56133
+Número: [número]
 
-NOME: DUARTE MANUEL MAGALHÃES DA ROCHA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13739,7 +13741,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Porto núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 2332/2022 Antiguidade: 12 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 6 meses, 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -13751,9 +13753,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 56540
+Número: [número]
 
-NOME: MARISA MILENE FERNANDES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13761,7 +13763,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Funchal núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 2656/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -13773,9 +13775,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56187
+Número: [número]
 
-NOME: ANABELA MARQUES SILVEIRINHA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13783,7 +13785,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Elvas núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 2170/2022 Antiguidade: 13 anos, 0 meses, 24 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 13 anos, 0 meses, 24 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -13795,9 +13797,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 56800
+Número: [número]
 
-NOME: MARIA NÉLIA MENDES JARDIM
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13805,7 +13807,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Funchal núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 2482/2022 Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 2 meses, 14 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -13817,9 +13819,9 @@ Obs.: Artigo 52.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57164
+Número: [número]
 
-NOME: LUÍS CARLOS DIAS NUNES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13827,7 +13829,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Lisboa núcleo como Escrivão Auxiliar em Afetação
 
-N.º Ordem: 3074/2022 Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 9 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -13839,9 +13841,9 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 57562
+Número: [número]
 
-NOME: ANA ISABEL CORREIA DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13849,7 +13851,7 @@ Tribunal: Tribunal Não Atribuído
 
 Exerce funções: Setúbal núcleo como Técnico de Justiça Auxiliar em Afetação
 
-N.º Ordem: 3156/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -13861,15 +13863,15 @@ Obs.: Artigo 51.º, n.º 4
 
 Prazo para início de funções: 2 dias
 
-Número: 48600
+Número: [número]
 
-NOME: CLARA MARIA SERRA BANDEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lousã núcleo
 
-N.º Ordem: 367/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13879,15 +13881,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 50652
+Número: [número]
 
-NOME: PALMIRA ISABEL DOS SANTOS MONTEIRO FONSECA BARBOSA SOUSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 480/2022 Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 4 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -13897,15 +13899,15 @@ Tribunal: Porto TAFiscal
 
 Prazo para início de funções: 2 dias
 
-Número: 51875
+Número: [número]
 
-NOME: RAUL NUNO RIBEIRO VIEITE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Central Administrativo Norte
 
-N.º Ordem: 690/2022 Antiguidade: 22 anos, 6 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 6 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13915,9 +13917,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52881
+Número: [número]
 
-NOME: PAULO ADRIANO PEIXOTO DIAS DE OLIVEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -13925,7 +13927,7 @@ Tribunal: Guimarães núcleo
 
 Exerce funções: Braga núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1189/2022 Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 2 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -13935,15 +13937,15 @@ Tribunal: Braga núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53153
+Número: [número]
 
-NOME: RUTE MARINA BATISTA LOPES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tomar núcleo
 
-N.º Ordem: 1292/2022 Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses, 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13953,9 +13955,9 @@ Tribunal: Tomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54092
+Número: [número]
 
-NOME: CELSA FERNANDA NUNES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -13963,7 +13965,7 @@ Tribunal: Coimbra núcleo
 
 Exerce funções: Figueira Foz núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1415/2022 Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 9 meses, 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13973,15 +13975,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54101
+Número: [número]
 
-NOME: MARIA GRACINDA MARTINS LOURENÇO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 1595/2022 Antiguidade: 21 anos, 7 meses, 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 7 meses, 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -13991,15 +13993,15 @@ Tribunal: Coimbra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55179
+Número: [número]
 
-NOME: SÉRGIO JOSÉ NEIVA REBELO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Santa Maria Feira núcleo
 
-N.º Ordem: 1671/2022 Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14009,15 +14011,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55154
+Número: [número]
 
-NOME: ANA MARIA SOARES DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Marinha Grande núcleo
 
-N.º Ordem: 1745/2022 Antiguidade: 21 anos, 3 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14027,15 +14029,15 @@ Tribunal: Marinha Grande núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55275
+Número: [número]
 
-NOME: MARIA ISABEL TEIXEIRA DA COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Vila Nova Gaia núcleo
 
-N.º Ordem: 1791/2022 Antiguidade: 21 anos, 0 meses, 21 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 0 meses, 21 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14045,15 +14047,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54084
+Número: [número]
 
-NOME: REGINA MARIA TEIXEIRA DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 1797/2022 Antiguidade: 21 anos, 0 meses, 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 0 meses, 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14063,15 +14065,15 @@ Tribunal: Cantanhede núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54676
+Número: [número]
 
-NOME: LINA MARIA CRISTÓVÃO DA COSTA MENDES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 1827/2022 Antiguidade: 20 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14081,15 +14083,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53826
+Número: [número]
 
-NOME: PEDRO NUNO ANTUNES DA FONSECA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Covilhã núcleo
 
-N.º Ordem: 1883/2022 Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 17 anos, 3 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14099,9 +14101,9 @@ Tribunal: Guarda núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55181
+Número: [número]
 
-NOME: MARIA MARGARIDA MOREIRA MARQUES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14109,7 +14111,7 @@ Tribunal: Gondomar núcleo
 
 Exerce funções: Matosinhos núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1962/2022 Antiguidade: 16 anos, 11 meses, 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 16 anos, 11 meses, 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14119,15 +14121,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 55027
+Número: [número]
 
-NOME: ANA CRISTINA DA FONSECA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Maia núcleo
 
-N.º Ordem: 1966/2022 Antiguidade: 16 anos, 9 meses, 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 16 anos, 9 meses, 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14137,9 +14139,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54249
+Número: [número]
 
-NOME: NUNO MANUEL MENDONÇA GONÇALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14147,7 +14149,7 @@ Tribunal: Montijo núcleo
 
 Exerce funções: Barreiro e Moita núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1975/2022 Antiguidade: 15 anos, 8 meses, 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 15 anos, 8 meses, 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14157,9 +14159,9 @@ Tribunal: Sertã núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56026
+Número: [número]
 
-NOME: SÓNIA ALEXANDRA GONÇALVES GASPAR
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -14167,7 +14169,7 @@ Tribunal: Oeiras núcleo
 
 Exerce funções: Sintra núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1992/2022 Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 10 meses, 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14177,15 +14179,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56063
+Número: [número]
 
-NOME: BELINDA CORONEL LEITE DA SILVA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2013/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14195,9 +14197,9 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56117
+Número: [número]
 
-NOME: DANIEL DA FONSECA MONTEIRO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14205,7 +14207,7 @@ Tribunal: Pombal núcleo
 
 Exerce funções: Leiria núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2034/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14215,9 +14217,9 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56247
+Número: [número]
 
-NOME: PEDRO MIGUEL PIRES ALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14225,7 +14227,7 @@ Tribunal: Santarém núcleo
 
 Exerce funções: Tomar núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2092/2022 Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 9 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14235,15 +14237,15 @@ Tribunal: Tomar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56101
+Número: [número]
 
-NOME: HELENA ISABEL BRANDÃO VALENTE SALOIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 2122/2022 Antiguidade: 13 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 13 anos, 8 meses, 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14253,9 +14255,9 @@ Tribunal: Setúbal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56364
+Número: [número]
 
-NOME: JOANA FILIPA OLIVEIRA DA SILVA SOUSA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -14263,7 +14265,7 @@ Tribunal: Aveiro núcleo
 
 Exerce funções: Direção-Geral de Reinserção Serviços Prisionais como Técnico Superior em Título Experimental Lei 35/2014 20/JUN
 
-N.º Ordem: 2192/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14273,15 +14275,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56382
+Número: [número]
 
-NOME: ALEXANDRA VANESSA FERREIRA DE ALMEIDA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Coimbra núcleo
 
-N.º Ordem: 2207/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14291,15 +14293,15 @@ Tribunal: Aveiro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56406
+Número: [número]
 
-NOME: CRISTIANA PINHO PINTO RESENDE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Aveiro núcleo
 
-N.º Ordem: 2222/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14309,15 +14311,15 @@ Tribunal: Ovar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56490
+Número: [número]
 
-NOME: MÁRCIO RAFAEL DOS SANTOS MARTINS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2281/2022 Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 12 anos, 7 meses, 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14327,15 +14329,15 @@ Tribunal: Oliveira Hospital núcleo
 
 Prazo para início de funções: 3 dias
 
-Número: 56985
+Número: [número]
 
-NOME: CRISTIANA FILIPA DA ROCHA RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Bairro núcleo
 
-N.º Ordem: 2617/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14345,9 +14347,9 @@ Tribunal: Ovar núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57005
+Número: [número]
 
-NOME: DANIELA PEREIRA DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14355,7 +14357,7 @@ Tribunal: Vila Nova Gaia núcleo
 
 Exerce funções: Porto núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2626/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14365,15 +14367,15 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57305
+Número: [número]
 
-NOME: RICARDO JORGE PEREIRA FIGUEIREDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cartaxo núcleo
 
-N.º Ordem: 2642/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14383,15 +14385,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57212
+Número: [número]
 
-NOME: MARIANA PARENTE CASTILHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila do Conde núcleo
 
-N.º Ordem: 2698/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14401,9 +14403,9 @@ Tribunal: Viana Castelo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57248
+Número: [número]
 
-NOME: NELSON FERNANDO LOPES ALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14411,7 +14413,7 @@ Tribunal: Marinha Grande núcleo
 
 Exerce funções: Leiria núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2724/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14421,15 +14423,15 @@ Tribunal: Leiria núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56877
+Número: [número]
 
-NOME: ANDREIA DE FÁTIMA SILVA LEITE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães núcleo
 
-N.º Ordem: 2733/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14439,15 +14441,15 @@ Tribunal: Guimarães núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57150
+Número: [número]
 
-NOME: LILIANA ISABEL MATOS DIAS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém núcleo
 
-N.º Ordem: 2743/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14457,15 +14459,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56840
+Número: [número]
 
-NOME: ANA ISABEL BARATA MENDES PEREIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Sertã núcleo
 
-N.º Ordem: 2811/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14475,15 +14477,15 @@ Tribunal: Covilhã núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57210
+Número: [número]
 
-NOME: MARIANA DE ALMEIDA DUARTE
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2822/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14493,15 +14495,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56816
+Número: [número]
 
-NOME: ALEXANDRINA MARIA DUARTE ALMEIDA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2824/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14511,15 +14513,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57010
+Número: [número]
 
-NOME: DÉBORA SOFIA ANDRADE PONTES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lagos núcleo
 
-N.º Ordem: 2839/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transferência
 
@@ -14529,15 +14531,15 @@ Tribunal: Faro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56888
+Número: [número]
 
-NOME: ANDREIA MARISA DE ANDRADE RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 2950/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14547,17 +14549,17 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57197
+Número: [número]
 
-NOME: MARIA AUGUSTA FERNANDES DA SILVA MOREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Exerce funções: Paredes núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2996/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Muito Bom
 
 Provimento: Transição
 
@@ -14567,15 +14569,15 @@ Tribunal: Penafiel núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48726
+Número: [número]
 
-NOME: MAURO JOSÉ PEREIRA DIAS DOS SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Odemira núcleo
 
-N.º Ordem: 372/2022 Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 23 anos, 10 meses, 9 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14585,15 +14587,15 @@ Tribunal: Lagos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 52615
+Número: [número]
 
-NOME: RICARDO JORGE GUEDES TEIXEIRA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Baião núcleo
 
-N.º Ordem: 1067/2022 Antiguidade: 22 anos, 3 meses, 19 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 22 anos, 3 meses, 19 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14603,15 +14605,15 @@ Tribunal: Amarante núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 53883
+Número: [número]
 
-NOME: MARIA DO CARMO AZEVEDO DOS SANTOS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 1808/2022 Antiguidade: 20 anos, 10 meses, 14 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 20 anos, 10 meses, 14 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14621,15 +14623,15 @@ Tribunal: Matosinhos núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56482
+Número: [número]
 
-NOME: RUTE ISABEL FIGUEIREDO INÁCIO MATA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Cartaxo núcleo
 
-N.º Ordem: 2339/2022 Antiguidade: 12 anos, 4 meses, 5 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 12 anos, 4 meses, 5 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14639,15 +14641,15 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57073
+Número: [número]
 
-NOME: HELENA CRISTINA DE CASTRO BONIFÁCIO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira Azeméis núcleo
 
-N.º Ordem: 2520/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14657,33 +14659,33 @@ Tribunal: Oliveira Azeméis núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57180
+Número: [número]
 
-NOME: MAGDA CAROLINA DE MAGALHÃES FARIA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Penafiel núcleo
 
-N.º Ordem: 2616/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
 Técnico de Justiça Auxiliar
 
-Tribunal: Marco Canaveses núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57442
+Número: [número]
 
-NOME: VERA LÚCIA DIAS TAVARES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Maia núcleo
 
-N.º Ordem: 2669/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14693,15 +14695,15 @@ Tribunal: Vale Cambra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56911
+Número: [número]
 
-NOME: BÁRBARA RUBINA BERENGUER MARTINS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Almada núcleo
 
-N.º Ordem: 2718/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14711,15 +14713,15 @@ Tribunal: Ponta Sol núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 57178
+Número: [número]
 
-NOME: MAFALDA SOFIA GOMES FIGUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2727/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14729,15 +14731,15 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57322
+Número: [número]
 
-NOME: RUBEN LUÍS DE FREITAS VARES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loulé núcleo
 
-N.º Ordem: 2771/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14747,15 +14749,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 56943
+Número: [número]
 
-NOME: CARLA SOFIA REIS DAS NEVES MORGADO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Amadora núcleo
 
-N.º Ordem: 2866/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14765,15 +14767,15 @@ Tribunal: Amadora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57307
+Número: [número]
 
-NOME: ORLANDO FILIPE ARNAUTH PEREIRA ESPERANÇA DA PAZ
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 2918/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14783,9 +14785,9 @@ Tribunal: Lagos núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57301
+Número: [número]
 
-NOME: RICARDO ANDRÉ BARBOSA LEITE
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14793,7 +14795,7 @@ Tribunal: Loulé núcleo
 
 Exerce funções: Lisboa Oeste Trib. Judicial Comarca como Técnico de Justiça Auxiliar em Destacamento
 
-N.º Ordem: 2929/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14803,9 +14805,9 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57277
+Número: [número]
 
-NOME: PAULA SOLANGE DA COSTA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14813,7 +14815,7 @@ Tribunal: Almeirim núcleo
 
 Exerce funções: Santarém núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2991/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transferência
 
@@ -14823,9 +14825,9 @@ Tribunal: Santarém núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57581
+Número: [número]
 
-NOME: PATRÍCIA ALEXANDRA NUNES DA SILVA PEDREIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -14833,7 +14835,7 @@ Tribunal: Barreiro e Moita núcleo
 
 Exerce funções: Montijo núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3168/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14843,15 +14845,15 @@ Tribunal: Montijo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57820
+Número: [número]
 
-NOME: TÂNIA SOFIA CAETANO OLIVEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 3304/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom com Distinção
 
 Provimento: Transição
 
@@ -14861,15 +14863,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 46144
+Número: [número]
 
-NOME: JOSÉ DUARTE ALMEIDA JÚNIOR
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 237/2022 Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 25 anos, 3 meses, 17 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14879,15 +14881,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 48464
+Número: [número]
 
-NOME: MARIA DE FÁTIMA GOUVEIA GASPAR AZEVEDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 603/2022 Antiguidade: 23 anos, 1 meses, 2 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 1 meses, 2 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14897,9 +14899,9 @@ Tribunal: Bragança núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 52968
+Número: [número]
 
-NOME: LUDOVINA DA CONCEIÇÃO FERNANDES FIGUEIREDO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14907,7 +14909,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Barreiro e Moita núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 1607/2022 Antiguidade: 21 anos, 7 meses, 10 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 7 meses, 10 dias Classific. Serv.: Bom
 
 Provimento: Transferência Técnico de Justiça Auxiliar
 
@@ -14915,15 +14917,15 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 54197
+Número: [número]
 
-NOME: FERNANDO JOSÉ PEREIRA HELENO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Setúbal núcleo
 
-N.º Ordem: 1784/2022 Antiguidade: 21 anos, 1 meses, 17 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 1 meses, 17 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14933,9 +14935,9 @@ Tribunal: Barreiro e Moita núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56762
+Número: [número]
 
-NOME: ANA PAULA BRASÃO DIAS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -14943,7 +14945,7 @@ Tribunal: Almada núcleo
 
 Exerce funções: Seixal núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 2497/2022 Antiguidade: 9 anos, 0 meses, 13 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 9 anos, 0 meses, 13 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14953,15 +14955,15 @@ Tribunal: Seixal núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57258
+Número: [número]
 
-NOME: OLGA ISABEL TEIXEIRA MORAIS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Matosinhos núcleo
 
-N.º Ordem: 2596/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14971,15 +14973,15 @@ Tribunal: Porto núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57117
+Número: [número]
 
-NOME: JOÃO MANUEL CAMPOS OLIVEIRA DE SANTOS
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Paredes núcleo
 
-N.º Ordem: 2675/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -14989,15 +14991,15 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57141
+Número: [número]
 
-NOME: LÉNIA CARINA LIMA FERNANDES FERREIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Horta núcleo
 
-N.º Ordem: 2756/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15007,15 +15009,15 @@ Tribunal: Horta núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57235
+Número: [número]
 
-NOME: MARTINA CATARINA DE BALTAZAR E FARIA LOPES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Loures núcleo
 
-N.º Ordem: 2790/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -15025,15 +15027,15 @@ Tribunal: Praia da Vitória núcleo
 
 Prazo para início de funções: 15 dias
 
-Número: 57284
+Número: [número]
 
-NOME: PEDRO MIGUEL DA PALMA LONGUINHO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Loulé núcleo
 
-N.º Ordem: 2892/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15043,15 +15045,15 @@ Tribunal: Loulé núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 56977
+Número: [número]
 
-NOME: CLÁUDIA MARIA MAGALHÃES XAVIER
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Porto núcleo
 
-N.º Ordem: 2949/2022 Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 3 meses, 27 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15061,9 +15063,9 @@ Tribunal: Vila Nova Gaia núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57364
+Número: [número]
 
-NOME: SHEILA SILVA TAVARES RIBEIRO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -15071,7 +15073,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Almada núcleo como Escrivão Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3019/2022 Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 7 anos, 2 meses, 0 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15081,9 +15083,9 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57608
+Número: [número]
 
-NOME: MANUEL JOÃO DOS SANTOS PINHO VIEIRA ARAÚJO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -15091,7 +15093,7 @@ Tribunal: Lousada núcleo
 
 Exerce funções: Penafiel núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3185/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -15101,33 +15103,33 @@ Tribunal: Santa Maria Feira núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57612
+Número: [número]
 
-NOME: CINDY FERNANDES BESSA
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Elvas núcleo
 
-N.º Ordem: 3189/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
 Técnico de Justiça Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57706
+Número: [número]
 
-NOME: VERA LÚCIA MOCHILA BARROS
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Montemor-o-Novo núcleo
 
-N.º Ordem: 3241/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15137,15 +15139,15 @@ Tribunal: Évora núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57822
+Número: [número]
 
-NOME: VLADIMIR VALENTINOV TONEV
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Sintra núcleo
 
-N.º Ordem: 3306/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15155,15 +15157,15 @@ Tribunal: Sintra núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57836
+Número: [número]
 
-NOME: PATRÍCIA LEONOR CORREIA BOLOTO
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Franca Xira núcleo
 
-N.º Ordem: 3315/2022 Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 5 anos, 1 meses, 3 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15173,15 +15175,15 @@ Tribunal: Montijo núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57828
+Número: [número]
 
-NOME: MARIA DE LURDES PROENÇA GOMES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3374/2022 Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 4 anos, 8 meses, 11 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15191,27 +15193,27 @@ Tribunal: Lisboa núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 57972
+Número: [número]
 
-NOME: ANA CAROLINA CUBAL DOS SANTOS GONÇALVES
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Mafra núcleo
 
-N.º Ordem: 3435/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
 Técnico de Justiça Auxiliar
 
-Tribunal: Paços Ferreira núcleo
+Tribunal: [nome] núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 57973
+Número: [número]
 
-NOME: BEATRIZ DA CONCEIÇÃO RAPOSO BOTELHO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -15219,7 +15221,7 @@ Tribunal: Horta núcleo
 
 Exerce funções: Ponta Delgada núcleo como Técnico de Justiça Auxiliar em Recolocação Transitória
 
-N.º Ordem: 3436/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência Técnico de Justiça Auxiliar
 
@@ -15227,15 +15229,15 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58015
+Número: [número]
 
-NOME: RENATA MOREIRA CERQUEIRA
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Cascais núcleo
 
-N.º Ordem: 3459/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15245,15 +15247,15 @@ Tribunal: Baião núcleo
 
 Prazo para início de funções: 5 dias
 
-Número: 58024
+Número: [número]
 
-NOME: ANA RITA MACEDO RODRIGUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Faro núcleo
 
-N.º Ordem: 3467/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15263,15 +15265,15 @@ Tribunal: Faro núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58037
+Número: [número]
 
-NOME: JOSUÉ FILIPE MARTINS MARQUES
+NOME: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa núcleo
 
-N.º Ordem: 3477/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transição
 
@@ -15283,9 +15285,9 @@ Obs.: Artigo 13.º, n.º 3
 
 Prazo para início de funções: 2 dias
 
-Número: 57985
+Número: [número]
 
-NOME: BEATRIZ VERÍSSIMO PAVÃO
+NOME: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
@@ -15293,7 +15295,7 @@ Tribunal: Lisboa núcleo
 
 Exerce funções: Ponta Delgada núcleo como Técnico de Justiça Auxiliar em Destacamento
 
-N.º Ordem: 3482/2022 Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
+N.º Ordem: [número] Antiguidade: 3 anos, 2 meses, 9 dias Classific. Serv.: Bom
 
 Provimento: Transferência
 
@@ -15303,11 +15305,11 @@ Tribunal: Ponta Delgada núcleo
 
 Prazo para início de funções: 2 dias
 
-Número: 58060
+Número: [número]
 
-NOME: ELISABETE CRISTINA MARTINS FARIA
+NOME: [nome]
 
-N.º Ordem: 2/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15317,11 +15319,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58061
+Número: [número]
 
-NOME: RAQUEL MATOS FERREIRA
+NOME: [nome]
 
-N.º Ordem: 3/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15331,25 +15333,11 @@ Tribunal: Seixal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58062
+Número: [número]
 
-NOME: DIANA ISABEL PATRÍCIO SARAIVA
+NOME: [nome]
 
-N.º Ordem: 4/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Mafra núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58063
-
-NOME: RODRIGO LEANDRO DOS SANTOS BRITES GASPAR
-
-N.º Ordem: 5/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15359,11 +15347,25 @@ Tribunal: Mafra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58064
+Número: [número]
 
-NOME: CARLA SOFIA GOMES DE ALMEIDA
+NOME: [nome]
 
-N.º Ordem: 6/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Mafra núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15373,11 +15375,11 @@ Tribunal: Torres Vedras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58065
+Número: [número]
 
-NOME: MAURO SAMUEL DA SILVA MOREIRA
+NOME: [nome]
 
-N.º Ordem: 7/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15387,11 +15389,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58066
+Número: [número]
 
-NOME: SANDRA MANUELA DA SILVA RIBEIRO
+NOME: [nome]
 
-N.º Ordem: 8/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15401,11 +15403,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58067
+Número: [número]
 
-NOME: ANDREIA FILIPA PEREIRA CARNEIRO
+NOME: [nome]
 
-N.º Ordem: 9/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15415,11 +15417,11 @@ Tribunal: Figueiró Vinhos núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58068
+Número: [número]
 
-NOME: ÓSCAR DOS SANTOS JOÃO NETO
+NOME: [nome]
 
-N.º Ordem: 10/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15429,11 +15431,11 @@ Tribunal: Ansião núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58069
+Número: [número]
 
-NOME: JOSÉ PEDRO PIRES VIANA DE OLIVEIRA DUARTE
+NOME: [nome]
 
-N.º Ordem: 11/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15443,11 +15445,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58070
+Número: [número]
 
-NOME: INÊS ISABEL DA MATA GANDUM
+NOME: [nome]
 
-N.º Ordem: 12/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15457,25 +15459,11 @@ Tribunal: Évora núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58071
+Número: [número]
 
-NOME: BRUNO MIGUEL MONTEIRO GONÇALVES
+NOME: [nome]
 
-N.º Ordem: 14/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58072
-
-NOME: BRUNO MIGUEL SIMÕES FERREIRA
-
-N.º Ordem: 15/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15485,11 +15473,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58074
+Número: [número]
 
-NOME: ANA PATRÍCIA MOREIRA RODRIGUES
+NOME: [nome]
 
-N.º Ordem: 17/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15499,11 +15501,11 @@ Tribunal: Oeiras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58075
+Número: [número]
 
-NOME: VÍTOR MIGUEL CANCELINHA MOREIRA
+NOME: [nome]
 
-N.º Ordem: 18/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15513,11 +15515,11 @@ Tribunal: Ansião núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58076
+Número: [número]
 
-NOME: MARIA EDUARDA NUNES MAGALHÃES ALVES
+NOME: [nome]
 
-N.º Ordem: 19/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15527,11 +15529,11 @@ Tribunal: Tavira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58078
+Número: [número]
 
-NOME: JOÃO PEDRO BATISTA JERÓNIMO
+NOME: [nome]
 
-N.º Ordem: 21/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15541,11 +15543,11 @@ Tribunal: Oeiras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58079
+Número: [número]
 
-NOME: TÂNIA PATRÍCIA SIMÕES RODRIGUES
+NOME: [nome]
 
-N.º Ordem: 22/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15555,11 +15557,11 @@ Tribunal: Ansião núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58080
+Número: [número]
 
-NOME: JOANA DOMINGUES CARREIRA
+NOME: [nome]
 
-N.º Ordem: 23/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15569,11 +15571,11 @@ Tribunal: Tomar núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58082
+Número: [número]
 
-NOME: JOSÉ ALBERTO BESSA VELHO
+NOME: [nome]
 
-N.º Ordem: 25/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15583,11 +15585,11 @@ Tribunal: Vila Real Santo António núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58084
+Número: [número]
 
-NOME: SARA FILIPA CORREIA PEREIRA
+NOME: [nome]
 
-N.º Ordem: 27/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15597,11 +15599,11 @@ Tribunal: Castelo Branco núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58086
+Número: [número]
 
-NOME: ANA ISABEL DO VALE FARIA MACEDO
+NOME: [nome]
 
-N.º Ordem: 29/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15611,11 +15613,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58088
+Número: [número]
 
-NOME: INÊS DUARTE CARVALHEIRA
+NOME: [nome]
 
-N.º Ordem: 31/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15625,11 +15627,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58089
+Número: [número]
 
-NOME: ROMANA MEIRELES ARAÚJO
+NOME: [nome]
 
-N.º Ordem: 32/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15639,11 +15641,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58090
+Número: [número]
 
-NOME: VERA LÚCIA SERENO COUCEIRO
+NOME: [nome]
 
-N.º Ordem: 33/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15653,11 +15655,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58093
+Número: [número]
 
-NOME: ALEXANDRA AZÉLIA ARAÚJO CARDOSO
+NOME: [nome]
 
-N.º Ordem: 36/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15667,11 +15669,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58095
+Número: [número]
 
-NOME: MARÍLIA JULIANA MAGALHÃES LOUREIRO CARVALHO
+NOME: [nome]
 
-N.º Ordem: 38/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15681,11 +15683,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58097
+Número: [número]
 
-NOME: MARA FRANCISCA MARTINS GONÇALVES DE FREITAS
+NOME: [nome]
 
-N.º Ordem: 40/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15695,11 +15697,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58098
+Número: [número]
 
-NOME: TATIANA SOFIA SANTOS MARTINS
+NOME: [nome]
 
-N.º Ordem: 41/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15709,11 +15711,11 @@ Tribunal: Albufeira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58101
+Número: [número]
 
-NOME: JOSÉ DIOGO FÉLIX DA SILVA
+NOME: [nome]
 
-N.º Ordem: 44/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15723,11 +15725,11 @@ Tribunal: Beja TAFiscal
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58103
+Número: [número]
 
-NOME: MARINA GONÇALVES AMORIM
+NOME: [nome]
 
-N.º Ordem: 46/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15737,25 +15739,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58104
+Número: [número]
 
-NOME: DIOGO RAFAEL DO ROSÁRIO FERREIRA
+NOME: [nome]
 
-N.º Ordem: 47/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58106
-
-NOME: ANABELA DA SILVA MONTEIRO
-
-N.º Ordem: 49/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15765,11 +15753,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58107
+Número: [número]
 
-NOME: ANA TERESA MASCARENHAS FERNANDES
+NOME: [nome]
 
-N.º Ordem: 50/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15779,11 +15781,11 @@ Tribunal: Olhão núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58108
+Número: [número]
 
-NOME: JOÃO FERNANDO DE SOUSA OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 51/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15793,11 +15795,11 @@ Tribunal: Odemira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58112
+Número: [número]
 
-NOME: MARIANA ALVES ANTUNES
+NOME: [nome]
 
-N.º Ordem: 55/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15807,11 +15809,11 @@ Tribunal: Cartaxo núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58113
+Número: [número]
 
-NOME: ANA CATARINA OLIVEIRA DE SOUSA
+NOME: [nome]
 
-N.º Ordem: 56/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15821,11 +15823,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58117
+Número: [número]
 
-NOME: SÍLVIA MARIA SANTINHO AIRES MORAIS
+NOME: [nome]
 
-N.º Ordem: 60/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15835,11 +15837,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58119
+Número: [número]
 
-NOME: CARLA MARIA NUNES DA SILVA
+NOME: [nome]
 
-N.º Ordem: 62/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15849,11 +15851,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58120
+Número: [número]
 
-NOME: DANIELA SOFIA RIVA PARADINHA
+NOME: [nome]
 
-N.º Ordem: 63/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15863,11 +15865,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58121
+Número: [número]
 
-NOME: VERÓNICA ISABEL VALENTE FERNANDES
+NOME: [nome]
 
-N.º Ordem: 64/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15877,25 +15879,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58124
+Número: [número]
 
-NOME: MÓNICA PAULA LOPES BARRENTO
+NOME: [nome]
 
-N.º Ordem: 67/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Santarém núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58125
-
-NOME: CARINA DE SOUSA DUARTE
-
-N.º Ordem: 68/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15905,11 +15893,25 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58129
+Número: [número]
 
-NOME: ANDREIA FILIPA SILVA CARDADOR
+NOME: [nome]
 
-N.º Ordem: 72/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Santarém núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15919,11 +15921,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58130
+Número: [número]
 
-NOME: NELMA MARIA DE OLIVEIRA ROCHA
+NOME: [nome]
 
-N.º Ordem: 73/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15933,11 +15935,11 @@ Tribunal: Almeirim núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58131
+Número: [número]
 
-NOME: SARA RAQUEL POLÓNIA SOUSA BATISTA GOMES
+NOME: [nome]
 
-N.º Ordem: 74/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15947,11 +15949,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58133
+Número: [número]
 
-NOME: JOANA PIMENTEL DE SOUSA
+NOME: [nome]
 
-N.º Ordem: 76/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15961,11 +15963,11 @@ Tribunal: Ponta Delgada núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58135
+Número: [número]
 
-NOME: MARIA MARGARIDA VIEIRA NETO
+NOME: [nome]
 
-N.º Ordem: 78/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15975,11 +15977,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58136
+Número: [número]
 
-NOME: JOGIANA ARAÚJO ALVES
+NOME: [nome]
 
-N.º Ordem: 79/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -15989,11 +15991,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58137
+Número: [número]
 
-NOME: BRUNO MIGUEL ALPOIM MENESES TACÃO
+NOME: [nome]
 
-N.º Ordem: 80/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16003,11 +16005,11 @@ Tribunal: Amadora núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58140
+Número: [número]
 
-NOME: PATRÍCIA ISABEL SANTOS SIMÕES
+NOME: [nome]
 
-N.º Ordem: 83/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16017,11 +16019,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58144
+Número: [número]
 
-NOME: MARIA JOSÉ PEREIRA MARQUES
+NOME: [nome]
 
-N.º Ordem: 87/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16031,11 +16033,11 @@ Tribunal: Silves núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58165
+Número: [número]
 
-NOME: CATARINA DOS SANTOS PEREIRA
+NOME: [nome]
 
-N.º Ordem: 89/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16045,11 +16047,11 @@ Tribunal: Cascais núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 57995
+Número: [número]
 
-NOME: TÂNIA FILIPA MONTEIRO DOS SANTOS
+NOME: [nome]
 
-N.º Ordem: 91/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16059,11 +16061,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58148
+Número: [número]
 
-NOME: PEDRO ANTÓNIO SILVA NOVAIS
+NOME: [nome]
 
-N.º Ordem: 92/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16073,11 +16075,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58149
+Número: [número]
 
-NOME: MARIA LUÍS RATÃO PAULINO
+NOME: [nome]
 
-N.º Ordem: 93/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16087,11 +16089,11 @@ Tribunal: Vila Viçosa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58151
+Número: [número]
 
-NOME: ANTÓNIO ALBERTO MOTA VIEIRA DE MACEDO
+NOME: [nome]
 
-N.º Ordem: 95/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16101,11 +16103,11 @@ Tribunal: Portimão núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58153
+Número: [número]
 
-NOME: ÂNGELA SOFIA RIBEIRO MACHADO
+NOME: [nome]
 
-N.º Ordem: 98/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16115,11 +16117,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58044
+Número: [número]
 
-NOME: JOANA ISABEL PEREIRA LEIRINHA
+NOME: [nome]
 
-N.º Ordem: 102/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16129,11 +16131,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58160
+Número: [número]
 
-NOME: MICHEL JOSÉ ALVES
+NOME: [nome]
 
-N.º Ordem: 104/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16143,25 +16145,11 @@ Tribunal: Beja núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58162
+Número: [número]
 
-NOME: JOÃO DANIEL GUERRA DO COUTO SEVIVAS
+NOME: [nome]
 
-N.º Ordem: 106/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58163
-
-NOME: VÍTOR LOPES VARELLA
-
-N.º Ordem: 107/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16171,11 +16159,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58164
+Número: [número]
 
-NOME: BRUNO MIGUEL DA SILVA VICENTE DA ROSA
+NOME: [nome]
 
-N.º Ordem: 108/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16185,11 +16187,11 @@ Tribunal: Cartaxo núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58167
+Número: [número]
 
-NOME: CATARINA RAQUEL BRITO AGRELA
+NOME: [nome]
 
-N.º Ordem: 110/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16199,11 +16201,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58172
+Número: [número]
 
-NOME: SÍLVIA NAVE FERNANDES
+NOME: [nome]
 
-N.º Ordem: 115/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16213,11 +16215,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58174
+Número: [número]
 
-NOME: DAIANE NUNES DE SOUZA
+NOME: [nome]
 
-N.º Ordem: 117/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16227,11 +16229,11 @@ Tribunal: Torres Vedras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58177
+Número: [número]
 
-NOME: ALEXANDRA FILIPA SILVA RIBEIRO
+NOME: [nome]
 
-N.º Ordem: 120/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16241,11 +16243,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58180
+Número: [número]
 
-NOME: ANA ISABEL FIGUEIREDO SEIXAS
+NOME: [nome]
 
-N.º Ordem: 123/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16255,25 +16257,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58181
+Número: [número]
 
-NOME: ALICE REBELO SILVA
+NOME: [nome]
 
-N.º Ordem: 124/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Técnico de Justiça Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58182
-
-NOME: BEATRIZ DA SILVA PEREIRA
-
-N.º Ordem: 125/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16283,11 +16271,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58185
+Número: [número]
 
-NOME: CARLA IVONE DOS REIS BORGES BARBOSA AMADO
+NOME: [nome]
 
-N.º Ordem: 128/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Técnico de Justiça Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16297,11 +16299,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58186
+Número: [número]
 
-NOME: FILIPE MIGUEL LEMOS TAVARES
+NOME: [nome]
 
-N.º Ordem: 129/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16311,11 +16313,11 @@ Tribunal: Seixal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58187
+Número: [número]
 
-NOME: SÉRGIO PAULO DOS SANTOS BARBOSA
+NOME: [nome]
 
-N.º Ordem: 130/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16325,25 +16327,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 57733
+Número: [número]
 
-NOME: MÓNICA ANDREIA ABREU ALEXANDRE
+NOME: [nome]
 
-N.º Ordem: 131/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Torres Vedras núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58189
-
-NOME: RITA TERESA DA SILVA MACHADO
-
-N.º Ordem: 132/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16353,11 +16341,11 @@ Tribunal: Torres Vedras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58191
+Número: [número]
 
-NOME: JULIANA SOFIA VALENTE CACHAÇO
+NOME: [nome]
 
-N.º Ordem: 134/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16367,11 +16355,25 @@ Tribunal: Torres Vedras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58192
+Número: [número]
 
-NOME: MARINA ANDREIA MATOS RAMOS SANCA
+NOME: [nome]
 
-N.º Ordem: 135/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Torres Vedras núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16381,11 +16383,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58194
+Número: [número]
 
-NOME: JAMILSON SOUSA PITA ESCRIVANES
+NOME: [nome]
 
-N.º Ordem: 137/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16395,11 +16397,11 @@ Tribunal: Seixal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58199
+Número: [número]
 
-NOME: INÊS CRISTIANA CABANAS MONTEIRO
+NOME: [nome]
 
-N.º Ordem: 142/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16409,11 +16411,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58201
+Número: [número]
 
-NOME: HÉLDER JOÃO MIRANDA FIGUEIREDO
+NOME: [nome]
 
-N.º Ordem: 144/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16423,11 +16425,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58204
+Número: [número]
 
-NOME: VANESSA ALEXANDRA TEIXEIRA MENDES
+NOME: [nome]
 
-N.º Ordem: 147/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16437,11 +16439,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58207
+Número: [número]
 
-NOME: CRISTINA PAULA BREIA DOMINGUES
+NOME: [nome]
 
-N.º Ordem: 150/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16451,11 +16453,11 @@ Tribunal: Cascais núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58209
+Número: [número]
 
-NOME: SÓNIA MARGARIDA DA PONTE MOTA
+NOME: [nome]
 
-N.º Ordem: 152/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16465,11 +16467,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58218
+Número: [número]
 
-NOME: JOÃO DUARTE FELIZ DE OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 161/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16479,11 +16481,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58219
+Número: [número]
 
-NOME: ROSANA RIBEIRO MARTINS
+NOME: [nome]
 
-N.º Ordem: 162/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16493,11 +16495,11 @@ Tribunal: Loulé núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58220
+Número: [número]
 
-NOME: TERESA ESTEVES CHAGAS PATRÍCIO
+NOME: [nome]
 
-N.º Ordem: 163/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16507,11 +16509,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58222
+Número: [número]
 
-NOME: LETÍCIA MESTRE MAMEDE
+NOME: [nome]
 
-N.º Ordem: 165/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16521,11 +16523,11 @@ Tribunal: Albufeira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58225
+Número: [número]
 
-NOME: TÂNIA ANDREIA COELHO FERRAZ
+NOME: [nome]
 
-N.º Ordem: 168/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16535,11 +16537,11 @@ Tribunal: Oeiras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58226
+Número: [número]
 
-NOME: CARINA ISABEL CALADO ALVES
+NOME: [nome]
 
-N.º Ordem: 169/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16549,11 +16551,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58227
+Número: [número]
 
-NOME: TÂNIA MARGARIDA ZAMBUJEIRO CATITA
+NOME: [nome]
 
-N.º Ordem: 170/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16563,11 +16565,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58230
+Número: [número]
 
-NOME: ANTÓNIO MANUEL PARREIRA BARATA
+NOME: [nome]
 
-N.º Ordem: 173/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16577,11 +16579,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58231
+Número: [número]
 
-NOME: JOSÉ MANUEL FERRO BALSA GARRAFEIRO
+NOME: [nome]
 
-N.º Ordem: 174/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16591,11 +16593,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58232
+Número: [número]
 
-NOME: TERESA ALEXANDRA VIEGAS CALVINHO
+NOME: [nome]
 
-N.º Ordem: 175/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16605,11 +16607,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58233
+Número: [número]
 
-NOME: DÁLIO TOSCANO AZENHA
+NOME: [nome]
 
-N.º Ordem: 176/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16619,11 +16621,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58242
+Número: [número]
 
-NOME: AIDA SOFIA RIBEIRO DA SILVA
+NOME: [nome]
 
-N.º Ordem: 185/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16633,11 +16635,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 57626
+Número: [número]
 
-NOME: ANDREIA FILIPA REIS ANDRÉ
+NOME: [nome]
 
-N.º Ordem: 187/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16647,11 +16649,11 @@ Tribunal: Montemor-o-Novo núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58245
+Número: [número]
 
-NOME: CRISTINA MARIA FLOR PALHARES
+NOME: [nome]
 
-N.º Ordem: 188/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16661,11 +16663,11 @@ Tribunal: Santarém núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58250
+Número: [número]
 
-NOME: MARIA INÊS GOMES PINTO DIAS
+NOME: [nome]
 
-N.º Ordem: 193/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16675,11 +16677,11 @@ Tribunal: Ponta Delgada núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58253
+Número: [número]
 
-NOME: JORGE EMANUEL OLIVEIRA DA LUZ RIBEIRO DOS SANTOS
+NOME: [nome]
 
-N.º Ordem: 196/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16689,11 +16691,11 @@ Tribunal: Grândola núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58254
+Número: [número]
 
-NOME: RITA CATARINA RODRIGUES DO ESPÍRITO SANTO
+NOME: [nome] SANTO
 
-N.º Ordem: 197/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16703,11 +16705,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58257
+Número: [número]
 
-NOME: CRISTIANA FILIPA BIZARRO DE ALMEIDA MONTEIRO
+NOME: [nome]
 
-N.º Ordem: 200/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16717,11 +16719,11 @@ Tribunal: Cascais núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58258
+Número: [número]
 
-NOME: PATRÍCIA RODRIGUES BORGES
+NOME: [nome]
 
-N.º Ordem: 201/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16731,11 +16733,11 @@ Tribunal: Almeirim núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58259
+Número: [número]
 
-NOME: JOÃO PEDRO BOTELHO LOPES
+NOME: [nome]
 
-N.º Ordem: 202/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16745,11 +16747,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58262
+Número: [número]
 
-NOME: HILLARY ALANUBIA DIAS DE OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 205/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16759,11 +16761,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58264
+Número: [número]
 
-NOME: GONÇALO MEDEIROS CORREIA
+NOME: [nome]
 
-N.º Ordem: 207/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16773,11 +16775,11 @@ Tribunal: Horta núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58274
+Número: [número]
 
-NOME: ANA RUTE GRILO VIÇOSO
+NOME: [nome]
 
-N.º Ordem: 217/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16787,11 +16789,11 @@ Tribunal: Amadora núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58275
+Número: [número]
 
-NOME: SOFIA MARGARIDA FIGUEIREDO COELHO
+NOME: [nome]
 
-N.º Ordem: 218/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16801,11 +16803,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58278
+Número: [número]
 
-NOME: ANA MARGARIDA MARQUES MACHADO
+NOME: [nome]
 
-N.º Ordem: 221/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16815,11 +16817,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58280
+Número: [número]
 
-NOME: NAIR DO NASCIMENTO FERREIRA
+NOME: [nome]
 
-N.º Ordem: 223/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16829,11 +16831,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58281
+Número: [número]
 
-NOME: RUTE BIANCA FERREIRA DE OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 224/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16843,11 +16845,11 @@ Tribunal: Oeiras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58284
+Número: [número]
 
-NOME: ADRIANA SOFIA ABREU JERÓNIMO
+NOME: [nome]
 
-N.º Ordem: 227/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16857,11 +16859,11 @@ Tribunal: Benavente núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58285
+Número: [número]
 
-NOME: OPHÉLIE TORRES RIBEIRO
+NOME: [nome]
 
-N.º Ordem: 228/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16871,11 +16873,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58290
+Número: [número]
 
-NOME: MARIA DE FÁTIMA ANTUNES CARVALHO
+NOME: [nome]
 
-N.º Ordem: 233/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16885,11 +16887,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58293
+Número: [número]
 
-NOME: ERINA PRATAS CORREIA
+NOME: [nome]
 
-N.º Ordem: 236/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16899,11 +16901,11 @@ Tribunal: Portimão núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58296
+Número: [número]
 
-NOME: ELSA CRISTINA MONTEIRO PIRRALHA
+NOME: [nome]
 
-N.º Ordem: 239/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16913,11 +16915,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58298
+Número: [número]
 
-NOME: SANDRA CRISTINA MARTINS DA CUNHA
+NOME: [nome]
 
-N.º Ordem: 241/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16927,11 +16929,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58301
+Número: [número]
 
-NOME: ANA RAQUEL GRINCHO AFONSO DELGADO
+NOME: [nome]
 
-N.º Ordem: 244/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16941,11 +16943,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58302
+Número: [número]
 
-NOME: HUGO MIGUEL REGUEIRA COELHO CARREIRA
+NOME: [nome]
 
-N.º Ordem: 245/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16955,11 +16957,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58304
+Número: [número]
 
-NOME: VÂNIA ISABEL CARMONA PIRES
+NOME: [nome]
 
-N.º Ordem: 247/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16969,11 +16971,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58305
+Número: [número]
 
-NOME: MARTA DANIELA PONTES FERREIRA GOMES
+NOME: [nome]
 
-N.º Ordem: 248/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16983,11 +16985,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58306
+Número: [número]
 
-NOME: GABRIEL DA CRUZ CERVEIRA
+NOME: [nome]
 
-N.º Ordem: 249/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -16997,11 +16999,11 @@ Tribunal: Almada núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58309
+Número: [número]
 
-NOME: ANA SOFIA AGOSTINHO DA COSTA
+NOME: [nome]
 
-N.º Ordem: 252/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17011,11 +17013,11 @@ Tribunal: Benavente núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58310
+Número: [número]
 
-NOME: MARCO RAFAEL SILVA PINTO
+NOME: [nome]
 
-N.º Ordem: 253/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17025,11 +17027,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58312
+Número: [número]
 
-NOME: BEATRIZ MEDEIROS CORVELO
+NOME: [nome]
 
-N.º Ordem: 255/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17039,11 +17041,11 @@ Tribunal: Ribeira Grande núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58316
+Número: [número]
 
-NOME: JOÃO MIGUEL LEAL BRÁS
+NOME: [nome]
 
-N.º Ordem: 259/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17053,11 +17055,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58319
+Número: [número]
 
-NOME: ANA ROSA VEIGA MARTINS
+NOME: [nome]
 
-N.º Ordem: 262/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17067,11 +17069,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58320
+Número: [número]
 
-NOME: INÊS ALEXANDRA MACHADO SILVA
+NOME: [nome]
 
-N.º Ordem: 263/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17081,11 +17083,11 @@ Tribunal: Beja núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58322
+Número: [número]
 
-NOME: MAFALDA MARIA CORDEIRO ALEMIDA
+NOME: [nome]
 
-N.º Ordem: 265/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17095,11 +17097,11 @@ Tribunal: Ribeira Grande núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58323
+Número: [número]
 
-NOME: RODRIGO ALMEIDA SARAIVA ALMEIDA SARAIVA
+NOME: [nome]
 
-N.º Ordem: 266/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17109,11 +17111,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58324
+Número: [número]
 
-NOME: GORETI SOFIA GASPAR DOS REIS
+NOME: [nome]
 
-N.º Ordem: 267/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17123,11 +17125,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58327
+Número: [número]
 
-NOME: MARIA MANUELA CONCEIÇÃO FERREIRA
+NOME: [nome]
 
-N.º Ordem: 270/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17137,11 +17139,11 @@ Tribunal: Portalegre núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58328
+Número: [número]
 
-NOME: MARIA JOSÉ DUARTE FERREIRA FONSECA
+NOME: [nome]
 
-N.º Ordem: 271/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17151,11 +17153,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58330
+Número: [número]
 
-NOME: MARIA SUSANA FERNANDES DIAS
+NOME: [nome]
 
-N.º Ordem: 273/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17165,11 +17167,11 @@ Tribunal: Loures núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58336
+Número: [número]
 
-NOME: PATRÍCIA DOS SANTOS GOMES
+NOME: [nome]
 
-N.º Ordem: 279/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17179,11 +17181,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58337
+Número: [número]
 
-NOME: JOANA CARDADOR TEIXEIRA
+NOME: [nome]
 
-N.º Ordem: 280/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17193,11 +17195,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58339
+Número: [número]
 
-NOME: LILIANA DE SOUSA DINIS
+NOME: [nome]
 
-N.º Ordem: 282/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17207,11 +17209,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58340
+Número: [número]
 
-NOME: SUSANA CRISTINA MARQUES BRANCO
+NOME: [nome]
 
-N.º Ordem: 283/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17221,11 +17223,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58342
+Número: [número]
 
-NOME: ELISABETE ALEXANDRA PINHEIRO PIRES
+NOME: [nome]
 
-N.º Ordem: 285/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17235,11 +17237,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58343
+Número: [número]
 
-NOME: MÓNICA ISABEL SIMÃO RÊGO
+NOME: [nome]
 
-N.º Ordem: 286/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17249,11 +17251,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58344
+Número: [número]
 
-NOME: FÁBIO ALEIXO PANACHANDE FERNANDES
+NOME: [nome]
 
-N.º Ordem: 287/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17263,11 +17265,11 @@ Tribunal: Seixal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58346
+Número: [número]
 
-NOME: EMÍLIA RAQUEL DOS SANTOS PEREIRA VALÉRIO
+NOME: [nome]
 
-N.º Ordem: 289/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17277,11 +17279,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58347
+Número: [número]
 
-NOME: DAVID EMANUEL RIBEIRO DA CRUZ
+NOME: [nome]
 
-N.º Ordem: 290/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17291,11 +17293,11 @@ Tribunal: Cascais núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58358
+Número: [número]
 
-NOME: MARIANA SEQUEIRA VICENTE
+NOME: [nome]
 
-N.º Ordem: 301/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17305,11 +17307,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58359
+Número: [número]
 
-NOME: DANIELA FILIPA GASPAR FONSECA
+NOME: [nome]
 
-N.º Ordem: 302/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17319,11 +17321,11 @@ Tribunal: Almada núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58360
+Número: [número]
 
-NOME: ANA SOFIA ROSA RAMOS
+NOME: [nome]
 
-N.º Ordem: 303/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17333,11 +17335,11 @@ Tribunal: Beja núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58362
+Número: [número]
 
-NOME: BERNARDO PEREIRA DELGADO
+NOME: [nome]
 
-N.º Ordem: 305/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17347,11 +17349,11 @@ Tribunal: Almodôvar núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58365
+Número: [número]
 
-NOME: CLÁUDIA ISABEL FREITAS FERREIRA
+NOME: [nome]
 
-N.º Ordem: 308/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17361,11 +17363,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58366
+Número: [número]
 
-NOME: MARIANA ISABEL BAPTISTA ABRANTES
+NOME: [nome]
 
-N.º Ordem: 309/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17375,11 +17377,11 @@ Tribunal: Portimão núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58368
+Número: [número]
 
-NOME: BEATRIZ CLEMENTE LINO
+NOME: [nome]
 
-N.º Ordem: 311/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17389,11 +17391,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58369
+Número: [número]
 
-NOME: ÂNGELO JOSÉ MARTINS DIAMANTINO DE MATOS
+NOME: [nome]
 
-N.º Ordem: 312/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17403,11 +17405,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58370
+Número: [número]
 
-NOME: MARÍSIA DO ROSÁRIO LOPES
+NOME: [nome]
 
-N.º Ordem: 313/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17417,11 +17419,11 @@ Tribunal: Oeiras núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58372
+Número: [número]
 
-NOME: SÓNIA MARGARIDA DOS SANTOS CRUZ
+NOME: [nome]
 
-N.º Ordem: 315/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17431,11 +17433,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58375
+Número: [número]
 
-NOME: SÍLVIA MARIA TAVARES MARQUES
+NOME: [nome]
 
-N.º Ordem: 318/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17445,11 +17447,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58376
+Número: [número]
 
-NOME: RICARDO JORGE DOS SANTOS SOARES
+NOME: [nome]
 
-N.º Ordem: 319/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17459,11 +17461,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58380
+Número: [número]
 
-NOME: VANESSA FLÁVIA SANTOS MORATO
+NOME: [nome]
 
-N.º Ordem: 323/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17473,11 +17475,11 @@ Tribunal: Barreiro e Moita núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58381
+Número: [número]
 
-NOME: CÁRMEN DOLORES GODINHO MADEIRA CABEÇA
+NOME: [nome]
 
-N.º Ordem: 324/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17487,11 +17489,11 @@ Tribunal: Beja núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58382
+Número: [número]
 
-NOME: CRISTINA MADALENA BARRADAS DE OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 325/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17501,25 +17503,11 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58384
+Número: [número]
 
-NOME: ELIAS BATISTA DA COSTA
+NOME: [nome]
 
-N.º Ordem: 327/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Técnico de Justiça Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58387
-
-NOME: CAROLINA CABRAL COSTA
-
-N.º Ordem: 330/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17529,11 +17517,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58390
+Número: [número]
 
-NOME: DIANA CATARINA MARTINS DA SILVA
+NOME: [nome]
 
-N.º Ordem: 333/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Técnico de Justiça Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17543,11 +17545,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58391
+Número: [número]
 
-NOME: ANA LUÍSA MENESES CARVALHO
+NOME: [nome]
 
-N.º Ordem: 334/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17557,11 +17559,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58393
+Número: [número]
 
-NOME: ANDREIA FILIPA SIMÕES CANDEIAS
+NOME: [nome]
 
-N.º Ordem: 336/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17571,11 +17573,11 @@ Tribunal: Odemira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58399
+Número: [número]
 
-NOME: ANA CAROLINA FERNANDES DA SILVA
+NOME: [nome]
 
-N.º Ordem: 342/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17585,11 +17587,11 @@ Tribunal: Almada núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58401
+Número: [número]
 
-NOME: INÊS ROCHA PARENTE
+NOME: [nome]
 
-N.º Ordem: 344/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17599,11 +17601,11 @@ Tribunal: Amadora núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58402
+Número: [número]
 
-NOME: VANESSA SOFIA TEIXEIRA VIANA
+NOME: [nome]
 
-N.º Ordem: 345/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17613,11 +17615,11 @@ Tribunal: Faro núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58403
+Número: [número]
 
-NOME: MÁRCIA SOFIA PALMA REIS
+NOME: [nome]
 
-N.º Ordem: 346/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17627,11 +17629,11 @@ Tribunal: Beja núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58404
+Número: [número]
 
-NOME: GABRIEL POLÓNIO BARREIRA
+NOME: [nome]
 
-N.º Ordem: 347/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17641,11 +17643,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58405
+Número: [número]
 
-NOME: LUANA MARGARIDA TABORDA SEROMENHO
+NOME: [nome]
 
-N.º Ordem: 348/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17655,25 +17657,11 @@ Tribunal: Alenquer núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58406
+Número: [número]
 
-NOME: SOFIA ALEXANDRA DE ALBUQUERQUE E CASTRO GUIMARÃES
+NOME: [nome] GUIMARÃES
 
-N.º Ordem: 349/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58407
-
-NOME: CARLA ALEXANDRA DA SILVA ROMA MOURA
-
-N.º Ordem: 350/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17683,11 +17671,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58410
+Número: [número]
 
-NOME: IRINA ALEXANDRA GONÇALVES VICENTE
+NOME: [nome]
 
-N.º Ordem: 353/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17697,25 +17699,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58412
+Número: [número]
 
-NOME: SUKAYNA ALVES DO SACRAMENTO NETO SEQUEIRA BRAGANÇA
+NOME: [nome]
 
-N.º Ordem: 355/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58415
-
-NOME: RICARDO NUNO ERVEDOSO PINTO
-
-N.º Ordem: 358/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17725,11 +17713,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58416
+Número: [número]
 
-NOME: EMANUEL MEDEIROS LEITE
+NOME: [nome]
 
-N.º Ordem: 359/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17739,25 +17741,11 @@ Tribunal: Santa Cruz Flores núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58421
+Número: [número]
 
-NOME: MARIA LEONOR PIRES DIAS COSTA
+NOME: [nome] COSTA
 
-N.º Ordem: 364/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58422
-
-NOME: FERNANDA CRISTINA SOUSA SPINELLI
-
-N.º Ordem: 365/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17767,11 +17755,25 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58423
+Número: [número]
 
-NOME: JULIANA MARIA MORAIS NUNES
+NOME: [nome]
 
-N.º Ordem: 366/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17781,11 +17783,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58424
+Número: [número]
 
-NOME: ANA RAQUEL FILIPE BRANCO
+NOME: [nome]
 
-N.º Ordem: 367/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17795,25 +17797,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58425
+Número: [número]
 
-NOME: MIRIÃ OLÍMPIA GUERRA
+NOME: [nome]
 
-N.º Ordem: 368/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação
-
-Técnico de Justiça Auxiliar
-
-Tribunal: Sintra núcleo
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58426
-
-NOME: DANIEL DA SILVA FERNANDES
-
-N.º Ordem: 369/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17823,11 +17811,25 @@ Tribunal: Sintra núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58427
+Número: [número]
 
-NOME: ANA MARGARIDA GODINHO BARRADAS RAMOS MATA
+NOME: [nome]
 
-N.º Ordem: 370/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação
+
+Técnico de Justiça Auxiliar
+
+Tribunal: Sintra núcleo
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17837,11 +17839,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58428
+Número: [número]
 
-NOME: ANA CARINA TEIXEIRA CARDOSO
+NOME: [nome]
 
-N.º Ordem: 371/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Técnico de Justiça Auxiliar
 
@@ -17851,11 +17853,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58429
+Número: [número]
 
-NOME: LÚCIA CATARINA FERREIRA DA COSTA
+NOME: [nome]
 
-N.º Ordem: 372/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17865,25 +17867,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58430
+Número: [número]
 
-NOME: JOANA PATRÍCIA MONTEIRO ALVES
+NOME: [nome]
 
-N.º Ordem: 373/2023 Classific. Serv.: S/C
-
-Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
-
-Tribunal: Lisboa núcleo
-
-Obs.: Artigo 46.º
-
-Início de funções: 1 de setembro de 2023
-
-Número: 58431
-
-NOME: ADRIANA SOFIA MIRANDA AMORIM
-
-N.º Ordem: 374/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17893,11 +17881,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58432
+Número: [número]
 
-NOME: LUÍS MIGUEL FERREIRA DA SILVA
+NOME: [nome]
 
-N.º Ordem: 375/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17907,11 +17895,25 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58433
+Número: [número]
 
-NOME: BEATRIZ PIRES CARDOSO
+NOME: [nome]
 
-N.º Ordem: 376/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
+
+Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
+
+Tribunal: Lisboa núcleo
+
+Obs.: Artigo 46.º
+
+Início de funções: 1 de setembro de 2023
+
+Número: [número]
+
+NOME: [nome]
+
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17921,11 +17923,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58434
+Número: [número]
 
-NOME: FLÁVIA ALEXANDRA BASTOS LOURENÇO
+NOME: [nome]
 
-N.º Ordem: 377/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17935,11 +17937,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58435
+Número: [número]
 
-NOME: FRANCISCO MIGUEL LÓ BATISTA
+NOME: [nome]
 
-N.º Ordem: 378/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17949,11 +17951,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58436
+Número: [número]
 
-NOME: FÁTIMA SOFIA CAIRES CARTAXO
+NOME: [nome]
 
-N.º Ordem: 379/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -17963,11 +17965,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58437
+Número: [número]
 
-NOME: BÁRBARA MARQUES TAVARES
+NOME: [nome]
 
-N.º Ordem: 380/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17977,11 +17979,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58439
+Número: [número]
 
-NOME: JOSÉ DIOGO MACHADO PAREDES COSTA
+NOME: [nome] COSTA
 
-N.º Ordem: 382/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -17991,11 +17993,11 @@ Tribunal: Vila Franca Xira núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58440
+Número: [número]
 
-NOME: JÉSSICA DANIELA FERREIRA POLICARPO
+NOME: [nome]
 
-N.º Ordem: 383/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -18005,11 +18007,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58441
+Número: [número]
 
-NOME: EDUARDA ALVES RAMALHO
+NOME: [nome]
 
-N.º Ordem: 384/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -18019,11 +18021,11 @@ Tribunal: Lisboa núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58443
+Número: [número]
 
-NOME: SORAIA ALEXANDRA ALMEIDA MENDES
+NOME: [nome]
 
-N.º Ordem: 386/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -18033,11 +18035,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58444
+Número: [número]
 
-NOME: MARLENE SOFIA DA SILVA BARREIRA
+NOME: [nome]
 
-N.º Ordem: 387/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -18047,11 +18049,11 @@ Tribunal: Setúbal núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58445
+Número: [número]
 
-NOME: ANA CATARINA FERREIRA GOMES
+NOME: [nome]
 
-N.º Ordem: 388/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -18061,11 +18063,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58446
+Número: [número]
 
-NOME: BEATRIZ DA SILVA SEABRA
+NOME: [nome]
 
-N.º Ordem: 389/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação
 
@@ -18075,11 +18077,11 @@ Tribunal: Barreiro e Moita núcleo
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58447
+Número: [número]
 
-NOME: SORAIA FILIPA MEDEIROS MONTE OLIVEIRA
+NOME: [nome]
 
-N.º Ordem: 390/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação/Oficiosa Escrivão Auxiliar
 
@@ -18089,11 +18091,11 @@ Obs.: Artigo 46.º
 
 Início de funções: 1 de setembro de 2023
 
-Número: 58448
+Número: [número]
 
-NOME: DÉBORA FILIPA FERNANDES BALROA
+NOME: [nome]
 
-N.º Ordem: 391/2023 Classific. Serv.: S/C
+N.º Ordem: [número] Classific. Serv.: S/C
 
 Provimento: 1.ª Colocação Técnico de Justiça Auxiliar
 

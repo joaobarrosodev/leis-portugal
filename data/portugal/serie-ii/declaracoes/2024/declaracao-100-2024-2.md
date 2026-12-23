@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Esta alteração entra em vigor 5 dias após publicação no Diário da Repúbli
 
 Deliberação
 
-Catarina Lopes Avelino, Chefe de Divisão Administrativa da Câmara Municipal de Torres Vedras:
+[nome], Chefe de Divisão Administrativa da Câmara Municipal de Torres Vedras:
 
 Certifica, que da minuta da ata da reunião ordinária da câmara municipal, realizada em 27/08/2024, aprovada por unanimidade, nos termos do n.º 3, do artigo 57.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09, na sua atual redação, a fim de surtir efeitos imediatos, consta a deliberação do teor que abaixo se transcreve:
 
@@ -163,7 +165,7 @@ e) Divulgar o teor da presente deliberação e respetiva documentação anexa no
 
 O referido é verdade
 
-Torres Vedras, 15 de outubro 2024. - A Chefe da Divisão Administrativa, Catarina Lopes Avelino.
+Torres Vedras, 15 de outubro 2024. - A Chefe da Divisão Administrativa, [nome].
 
 Alteração ao Plano de Urbanização da Cidade de Torres Vedras
 

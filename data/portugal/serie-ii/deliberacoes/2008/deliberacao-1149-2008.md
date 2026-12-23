@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do previsto no artigo 23.º n.º 1 al. d) da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, republicada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e atento o disposto no artigo 19.º, n.º 5 do [Decreto-Lei n.º 209/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2006-545637), de 27 de Outubro, e no artigo 5.º n.º 4 do [Decreto-Lei n.º 356/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/356-2007-628851), de 29 de Outubro, o Conselho Directivo do INRB, I. P., reunido no dia 17 de Março de 2008, deliberou:
 
-I - Delegar na Presidente do Conselho Directivo do INRB, I. P., Maria Rosa Tobias Sá, as competências necessárias para dirigir a respectiva actividade e para a prática dos seguintes actos:
+I - Delegar na Presidente do Conselho Directivo do INRB, I. P., [nome], as competências necessárias para dirigir a respectiva actividade e para a prática dos seguintes actos:
 
 1 - Elaborar e submeter à aprovação do membro do Governo da Tutela, os planos anuais e plurianuais de actividades, bem como os respectivos relatórios de execução e o balanço social, nos termos da lei aplicável;
 
@@ -142,7 +144,7 @@ I - Delegar na Presidente do Conselho Directivo do INRB, I. P., Maria Rosa Tobia
 
 12 - Exercer os demais poderes e praticar os demais actos de gestão, que não estejam atribuídos a outro órgão, decorrentes da aplicação da lei e dos Estatutos do INRB, I. P., e necessários ao bom funcionamento dos serviços.
 
-II - Delegar nos Vogais do Conselho Directivo do INRB, I. P., Maria de Fátima de Sousa Calouro, Directora do INIA, Carlos Luciano da Costa Monteiro, Director do IPIMAR e José Manuel Alves Correia da Costa, Director do LNIV, as competências necessárias para, no âmbito de cada um dos respectivos Departamentos:
+II - Delegar nos Vogais do Conselho Directivo do INRB, I. P., [nome], Directora do INIA, [nome], [nome], Director do LNIV, as competências necessárias para, no âmbito de cada um dos respectivos Departamentos:
 
 1 - Praticar os actos referidos nos n.os 2, 4, 5, 6, e 9 do ponto anterior;
 

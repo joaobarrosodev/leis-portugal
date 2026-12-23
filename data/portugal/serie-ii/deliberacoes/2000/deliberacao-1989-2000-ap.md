@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1989/2000 - AP. - Por deliberação de 24 de Fevereiro de 2000 do conselho de administração do Hospital de São João e despacho de 19 de Outubro de 2000 da chefe de divisão de gestão de recursos humanos, no uso de competência subdelegada:
 
-Sandrina Alexandra Tavares Moutinho, enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 2 de Novembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Sousa, em regime de dezoito horas semanais.
+[nome], enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 2 de Novembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Sousa, em regime de dezoito horas semanais.
 
 7 de Novembro de 2000. - Pelo Coordenador da Sub-Região, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Regulamento da Porta do Lindoso
 
 Preâmbulo
 
-A Porta do Lindoso faz parte do projecto Portas do Parque Nacional da Peneda Gerês (PNPG), tendo como objectivos:
+A Porta do Lindoso faz parte do projecto Portas do Parque Nacional da [nome] (PNPG), tendo como objectivos:
 
 Possuir uma linguagem comum com as restantes Portas do PNPG, como instrumento de reconhecimento do território do Parque Nacional na sua totalidade, permitindo o desenvolvimento de temas que se reportam à especificidade da região;
 
@@ -124,7 +126,7 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º e 238
 
 ###### Artigo 2.º — Competência
 
-O Parque Nacional da Peneda Gerês, o Instituto de Conservação da Natureza e Biodiversidade e a Adere-PG, têm por protocolo assinado com o Município de Ponte da Barca e outros com jurisdição geográfica naquele Parque, uma dinamização partilhada das "Portas do PNPG".
+O Parque Nacional da [nome], o Instituto de Conservação da Natureza e Biodiversidade e a Adere-PG, têm por protocolo assinado com o Município de Ponte da Barca e outros com jurisdição geográfica naquele Parque, uma dinamização partilhada das "Portas do PNPG".
 
 ###### Artigo 3.º — Gestão da Porta do Parque Nacional da Peneda - Gerês de Lindoso
 
@@ -198,19 +200,19 @@ Condições de utilização
 
 3 - Os programas disponíveis para apresentação aos grupos são:
 
-a) Programa I: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da Peneda Gerês, Projecção de apresentação sobre o PNPG. Este programa contempla no máximo 50 pessoas;
+a) Programa I: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da [nome], Projecção de apresentação sobre o PNPG. Este programa contempla no máximo 50 pessoas;
 
 Valor a cobrar: Grupos de 10 até 50 pessoas: 50,00(euro) (Cinquenta euros)
 
 Grupos de 6 a 9 pessoas: 3,00(euro) (Três euros por pessoa)
 
-b) Programa II: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da Peneda Gerês, Projecção de apresentação sobre o PNPG, Visita guiada ao Centro, à Eira dos Espigueiros do Lindoso e à Zona de Protecção do Castelo. Os grupos não poderão exceder os 30 elementos;
+b) Programa II: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da [nome], Projecção de apresentação sobre o PNPG, Visita guiada ao Centro, à [nome] e à Zona de Protecção do Castelo. Os grupos não poderão exceder os 30 elementos;
 
 Valor a cobrar: Grupos de 10 até 30 pessoas: 75,00(euro) (Setenta e cinco euros);
 
 Grupos de 6 a 9 pessoas: 4,50(euro) (Quatro euros e cinquenta cêntimos por pessoa).
 
-c) Programa III: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da Peneda Gerês, Projecção de apresentação sobre o PNPG, Visita guiada ao Centro, à Eira dos Espigueiros do Lindoso e ao Castelo do Lindoso. Os grupos não poderão exceder os 30 elementos;
+c) Programa III: Recepção do Grupo no Auditório, com apresentação sobre o Projecto Portas do Parque Nacional da Peneda-Gerês e contextualização histórico-geográfica Parque Nacional da [nome], Projecção de apresentação sobre o PNPG, Visita guiada ao Centro, à [nome] e ao Castelo do Lindoso. Os grupos não poderão exceder os 30 elementos;
 
 Valor a cobrar: Grupos de 10 até 30 pessoas: 100,00(euro) (Cem euros);
 

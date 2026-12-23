@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ validation:
 
 Deliberação n.º 355/2005 - AP. - Por deliberação de 25 de Novembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a atribuição do regime de horário acrescido, para o Centro de Saúde de Almada, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro de 1992, tendo o referido regime de trabalho sido atribuído aos profissionais a seguir indicados, com efeitos a 7 de Janeiro de 2005:
 
-Maria Teresa Silva Pincho Areias Figueira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-M. Celina Lopes Santos Custódio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Maria Correia Dias Afonso - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Ivone Rodrigues Vicente Pais - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Maria Pacheco Melão Gonçalves - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Paulo Ilustrino dos Santos Silva - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Alcina Maria Pinto Pereira Ramos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Aguiar de Oliveira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Domingos Eduardo de Almeida Ferreira - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Maria Manuela Pereira Ramos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria da Luz Jansénio Monteiro de Almeida Fonseca Rosa - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Inácia Catarina Ratinho Fazenda Pereira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Conceição Romeiro Patrício Noivo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Inácia Rosa Carrilho Lopes Baltazar - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

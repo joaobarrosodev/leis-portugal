@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -376,7 +378,7 @@ d) Que em momento algum irá subalugar/ceder o material ou permitir que este sej
 
 #### SECÇÃO IV — CEDÊNCIA DE INSTALAÇÕES
 
-A presente secção regula a cedência de espaços existentes nos edifícios da Freguesia de Matosinhos, nomeadamente, o Salão Nobre e o Centro de Convívio e Desportivo “Vítor Oliveira”.
+A presente secção regula a cedência de espaços existentes nos edifícios da Freguesia de Matosinhos, nomeadamente, o Salão Nobre e o Centro de Convívio e Desportivo “[nome]”.
 
 ###### Artigo 12.º — Cedência de espaços
 
@@ -422,7 +424,7 @@ d) que em momento algum irá subalugar/ceder o espaço ou permitir que este seja
 
 ###### Artigo 13.º — Campo de jogos
 
-1 - As taxas referentes à utilização do campo de jogos do Centro de Convívio e Desportivo “Vítor Oliveira”, constam da Tabela V (anexo) e têm como base de cálculo, o tempo de cedência do espaço, os recursos humanos afetos e os custos inerentes à prestação do serviço (inclui, limpeza, eletricidade, água e outros encargos inerentes à manutenção do espaço e balneários), acrescida de taxa de responsabilidade.
+1 - As taxas referentes à utilização do campo de jogos do Centro de Convívio e Desportivo “[nome]”, constam da Tabela V (anexo) e têm como base de cálculo, o tempo de cedência do espaço, os recursos humanos afetos e os custos inerentes à prestação do serviço (inclui, limpeza, eletricidade, água e outros encargos inerentes à manutenção do espaço e balneários), acrescida de taxa de responsabilidade.
 
 1.1 - A fórmula de cálculo é a seguinte:
 
@@ -744,7 +746,7 @@ Tabela IV - Cedência de Espaços
 
 Salão Nobre (valor hora) - 37,75 €
 
-Centro de Convívio e Desportivo “Vítor Oliveira” - CCDVO (valor hora) - 37,75 €
+Centro de Convívio e Desportivo “[nome]” - CCDVO (valor hora) - 37,75 €
 
 Agravamento de 50 % em todas as taxas, quando o serviço é prestado fora do horário de expediente.
 

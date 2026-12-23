@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -323,7 +325,7 @@ g) Comparticipação em 50 % no pagamento de mensalidades relativas às resposta
 
 h) Comparticipação em 50 % nas despesas com produtos e equipamentos que não se consigam adquirir através do sistema de atribuição de produtos de apoio, até ao montante anual do IAS;
 
-2 - As comparticipações previstas nas alíneas d) e f) serão pagas aos beneficiários, até ao valor máximo de 400(euro) anuais, mediante a entrega de prescrição médica ou equivalente e respetiva fatura/recibo, emitido pela farmácia ou posto de venda de medicamentos e/ou dos documentos emitidos pela Associação Humanitária dos Bombeiros Voluntários de Alvito e empresas de transportes públicos.
+2 - As comparticipações previstas nas alíneas d) e f) serão pagas aos beneficiários, até ao valor máximo de 400(euro) anuais, mediante a entrega de prescrição médica ou equivalente e respetiva fatura/recibo, emitido pela farmácia ou posto de venda de medicamentos e/ou dos documentos emitidos pela Associação Humanitária dos Bombeiros Voluntários [nome] e empresas de transportes públicos.
 
 ### CAPÍTULO III
 

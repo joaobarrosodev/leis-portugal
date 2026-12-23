@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1287/2000 (2.ª série)
 
-Portaria n.º 1287/2000 (2.ª série). - Considerando que a licenciada Elsa Maria de Queiroz Rodrigues de Sousa Loreto cessou em 30 de Agosto de 1993 a comissão de serviço no cargo de directora de serviços dos Assuntos Comunitários da Secretaria-Geral do Ministério da Saúde;
+Portaria n.º 1287/2000 (2.ª série). - Considerando que a licenciada [nome] cessou em 30 de Agosto de 1993 a comissão de serviço no cargo de directora de serviços dos Assuntos Comunitários da Secretaria-Geral do Ministério da Saúde;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor pela alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e nos n.os 6 e 8 do artigo 32.º da mesma lei:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,21 +122,21 @@ validation:
 
 # Regulamento n.º 698/2024
 
-Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao [Regulamento n.º 3/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2021-152850579) - Regulamento do Prémio de Teatro “Mário Rui Gonçalves”, aprovada pela Assembleia Municipal na sua sessão extraordinária e pública de 23 de maio de 2024, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária e pública de 2 de maio de 2024, cujo projeto foi submetido a consulta pública, mediante publicação do [Aviso n.º 9188/2023](https://diariodarepublica.pt/dr/detalhe/aviso/9188-2023-212850291), no Diário da República, 2.ª série, n.º 90, de 10 de maio de 2024, conforme consta do [Edital n.º 482/2024](https://diariodarepublica.pt/dr/detalhe/edital/482-2024-859647156), datado de 27 de abril de 2024.
+Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao [Regulamento n.º 3/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2021-152850579) - Regulamento do Prémio de Teatro “Mário Rui [nome]”, aprovada pela Assembleia Municipal na sua sessão extraordinária e pública de 23 de maio de 2024, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária e pública de 2 de maio de 2024, cujo projeto foi submetido a consulta pública, mediante publicação do [Aviso n.º 9188/2023](https://diariodarepublica.pt/dr/detalhe/aviso/9188-2023-212850291), no Diário da República, 2.ª série, n.º 90, de 10 de maio de 2024, conforme consta do [Edital n.º 482/2024](https://diariodarepublica.pt/dr/detalhe/edital/482-2024-859647156), datado de 27 de abril de 2024.
 
-Alteração ao [Regulamento n.º 3/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2021-152850579) - Regulamento do Prémio de Teatro “Mário Rui Gonçalves”
+Alteração ao [Regulamento n.º 3/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2021-152850579) - Regulamento do Prémio de Teatro “Mário Rui [nome]”
 
 Preâmbulo
 
-A Câmara Municipal de Vila Franca de Xira instituiu em 2014 o Prémio de Teatro “Mário Rui Gonçalves”, como forma de reconhecer e incentivar o trabalho dos grupos de teatro de amadores do concelho e, simultaneamente, homenagear o encenador e ator do concelho, que lhe dá o nome e cujo percurso assim se evidencia.
+A Câmara Municipal de Vila Franca de Xira instituiu em 2014 o Prémio de Teatro “Mário Rui [nome]”, como forma de reconhecer e incentivar o trabalho dos grupos de teatro de amadores do concelho e, simultaneamente, homenagear o encenador e ator do concelho, que lhe dá o nome e cujo percurso assim se evidencia.
 
 O presente Regulamento, define os requisitos que possibilitam a candidatura a este Prémio de Teatro, não só aos grupos de teatro de amadores do concelho, como também a grupos de teatro de amadores com sede na restante Área Metropolitana de Lisboa. Este alargamento teve o objetivo de projetar este Prémio de Teatro a outros territórios, conferindo-lhe uma maior notoriedade, dinamismo e relevância no seio dos grupos de teatro de amadores, sendo ainda relevante neste contexto, o prémio monetário concedido ao “Melhor espetáculo”, os troféus atribuídos às restantes categorias, bem como a possibilidade de realização de alguns espetáculos que têm por finalidade dar a conhecer o trabalho realizado.
 
-Neste sentido, foi criado o presente Regulamento, nos termos da alínea u) do n.º 1 do artigo 33.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação em vigor, que visa estabelecer as condições de candidatura ao Prémio de Teatro “Mário Rui Gonçalves”.
+Neste sentido, foi criado o presente Regulamento, nos termos da alínea u) do n.º 1 do artigo 33.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação em vigor, que visa estabelecer as condições de candidatura ao Prémio de Teatro “Mário Rui [nome]”.
 
 ###### Artigo 1.º — Objeto
 
-A Câmara Municipal de Vila Franca de Xira (doravante, CMVFX) institui o concurso denominado Prémio de Teatro “Mário Rui Gonçalves” (doravante designado por Prémio), prestando assim homenagem à memória do referencial ator e encenador.
+A Câmara Municipal de Vila Franca de Xira (doravante, CMVFX) institui o concurso denominado Prémio de Teatro “Mário Rui [nome]” (doravante designado por Prémio), prestando assim homenagem à memória do referencial ator e encenador.
 
 ###### Artigo 2.º — Requisitos de participação
 
@@ -160,11 +162,11 @@ A Câmara Municipal de Vila Franca de Xira (doravante, CMVFX) institui o concurs
 
 a) Loja do Munícipe de Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira;
 
-b) Loja do Munícipe de Alverca do Ribatejo, Av. Capitão João de Almeida Meleças, n.º 38, 2615-049 Alverca do Ribatejo;
+b) Loja do Munícipe de Alverca do Ribatejo, Av. [morada], [morada] Alverca do Ribatejo;
 
 c) Loja do Munícipe da Póvoa de Santa Iria, Palácio Quinta da Piedade, Rua Padre Manuel Duarte, 2625 Póvoa de Santa Iria.
 
-4 - Em caso de impossibilidade de entrega presencial da ficha de inscrição num dos locais referidos nas alíneas a), b) e c) do número anterior, a mesma pode ser enviada por via postal até ao termo do prazo de candidatura, devendo ser colocada num envelope endereçado para um dos locais mencionados no número precedente, identificando no exterior a candidatura ao Prémio de Teatro “Mário Rui Gonçalves”.
+4 - Em caso de impossibilidade de entrega presencial da ficha de inscrição num dos locais referidos nas alíneas a), b) e c) do número anterior, a mesma pode ser enviada por via postal até ao termo do prazo de candidatura, devendo ser colocada num envelope endereçado para um dos locais mencionados no número precedente, identificando no exterior a candidatura ao Prémio de Teatro “Mário Rui [nome]”.
 
 ###### Artigo 5.º — Apresentação da produção teatral
 
@@ -244,7 +246,7 @@ i) Prémio Interpares;
 
 6 - O júri pode atribuir menções honrosas nos prémios.
 
-7 - Sem prejuízo do referido no presente artigo, o júri reserva-se o direito de não atribuir qualquer prémio/troféu e/ou menção honrosa se entender que as produções teatrais concorrentes ao Prémio de Teatro “Mário Rui Gonçalves” não apresentam a qualidade minimamente exigida.
+7 - Sem prejuízo do referido no presente artigo, o júri reserva-se o direito de não atribuir qualquer prémio/troféu e/ou menção honrosa se entender que as produções teatrais concorrentes ao Prémio de Teatro “Mário Rui [nome]” não apresentam a qualidade minimamente exigida.
 
 8 - Das decisões do júri não cabe recurso para os órgãos municipais.
 
@@ -272,7 +274,7 @@ i) Prémio Interpares;
 
 2 - A apresentação das candidaturas, deve ser realizada nos termos do artigo 4.º do presente Regulamento, sendo necessário para o efeito o consentimento expresso, de forma livre, específica e informada do titular dos dados pessoais no momento da apresentação da ficha de inscrição, conforme anexo, sendo motivo de rejeição da candidatura a falta de consentimento expresso.
 
-3 - Na ficha de inscrição, deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: “Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, e em conformidade com a Política de Privacidade do Município de Vila Franca de Xira, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Teatro “Mário Rui Gonçalves” e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem.”
+3 - Na ficha de inscrição, deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: “Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, e em conformidade com a Política de Privacidade do Município de Vila Franca de Xira, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Teatro “Mário Rui [nome]” e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem.”
 
 4 - Nos termos previstos no Regulamento Geral sobre a Proteção de Dados, é garantido ao titular dos dados pessoais o direito de acesso, atualização, retificação, oposição e eliminação desses mesmos dados.
 
@@ -282,13 +284,13 @@ i) Prémio Interpares;
 
 7 - Os concorrentes e elementos do júri que participem do evento da entrega de prémios, ficam informados que o município irá proceder à captação e divulgação de imagens, fotografia e/ou vídeo, assim como incorporar estes mesmos conteúdos no seu arquivo fotográfico e audiovisual.
 
-8 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Teatro “Mário Rui Gonçalves”, sem serem comunicados ou transmitidos para qualquer outra entidade.
+8 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Teatro “Mário Rui [nome]”, sem serem comunicados ou transmitidos para qualquer outra entidade.
 
 9 - O dirigente da unidade orgânica do município com competência para a presente iniciativa ficará responsável pelos dados pessoais agora recolhidos.
 
 ###### Artigo 13.º — Disposições complementares
 
-A inscrição para participação no Prémio de Teatro “Mário Rui Gonçalves” pressupõe a aceitação do presente Regulamento.
+A inscrição para participação no Prémio de Teatro “Mário Rui [nome]” pressupõe a aceitação do presente Regulamento.
 
 ###### Artigo 14.º — Dúvidas e omissões
 
@@ -300,13 +302,13 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 27 de maio de 2024. - O Presidente da Câmara Municipal, Fernando Paulo Ferreira.
 
-## ANEXO I — Prémio de Teatro “Mário Rui Gonçalves”
+## ANEXO I — Prémio de Teatro “Mário Rui [nome]”
 
 Ficha de Inscrição
 
 Responsável pela candidatura: ___
 
-Nome: ___ Cartão Cidadão N.º:___
+Nome: ___ [nome]:___
 
 Morada: ___
 
@@ -353,9 +355,9 @@ Luminotécnica: ___
 
 Elemento que acompanha o Júri para apuramento do Prémio Interpares: ___
 
-☐ Declaro que conheço e aceito o estipulado no Regulamento do Prémio de Teatro “Mário Rui Gonçalves”.
+☐ Declaro que conheço e aceito o estipulado no Regulamento do Prémio de Teatro “Mário Rui [nome]”.
 
-☐ Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, especifica e informada, para a recolha e tratamento dos meus dados pessoais por parte do Município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio de Teatro “Mário Rui Gonçalves” e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinam.
+☐ Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, especifica e informada, para a recolha e tratamento dos meus dados pessoais por parte do Município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio de Teatro “Mário Rui [nome]” e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinam.
 
 Assinatura do responsável pela candidatura:
 
@@ -369,13 +371,13 @@ teatro@cm-vfxira.pt;
 
 a) Loja do Munícipe Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 –Quinta da Mina, 2600-076 Vila Franca de Xira;
 
-b) Loja do Munícipe de Alverca do Ribatejo, Av. Capitão João de Almeida Meleças, nº 38, 2615-049 Alverca do Ribatejo;
+b) Loja do Munícipe de Alverca do Ribatejo, Av. [morada], [morada] Alverca do Ribatejo;
 
 c) Loja do Munícipe da Póvoa de Santa Iria, Palácio Quinta da Piedade, Rua Padre Manuel Duarte, 2625 Póvoa de Santa Iria.
 
-- Por via postal até ao termo do prazo de candidatura, remetendo a ficha de inscrição para um dos locais mencionados acima, em envelope fechado que identifica no exterior a candidatura ao Prémio de Teatro “Mário Rui Gonçalves”.
+- Por via postal até ao termo do prazo de candidatura, remetendo a ficha de inscrição para um dos locais mencionados acima, em envelope fechado que identifica no exterior a candidatura ao Prémio de Teatro “Mário Rui [nome]”.
 
-## ANEXO II — Prémio de Teatro Mário Rui Gonçalves
+## ANEXO II — Prémio de Teatro [nome]
 
 Parametrização do espetáculo observado pelo Júri
 

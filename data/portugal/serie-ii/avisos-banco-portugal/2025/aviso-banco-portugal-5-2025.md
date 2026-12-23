@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ b) A razão da cessação da atividade em Portugal.
 
 ###### Artigo 6.º — Comunicações com o Banco de Portugal
 
-As comunicações referidas no presente Capítulo devem ser efetuadas através do preenchimento do Anexo ao presente Aviso, disponibilizado em formato eletrónico no sítio institucional do Banco de Portugal, e remetidas para o endereço de correio eletrónico: oversight@bportugal.pt.
+As comunicações referidas no presente Capítulo devem ser efetuadas através do preenchimento do Anexo ao presente Aviso, disponibilizado em formato eletrónico no sítio institucional do Banco de Portugal, e remetidas para o endereço de correio eletrónico: [número].
 
 ###### Artigo 7.º — Contagem dos prazos
 
@@ -254,7 +256,7 @@ Os prazos fixados no presente Capítulo são contínuos, não se suspendendo a s
 
 3 - O disposto nos números anteriores não prejudica, nem limita a possibilidade de o Banco de Portugal pedir informação adicional ou de realizar outras ações de avaliação em cumprimento do enquadramento aplicável definido pelo SEBC.
 
-### CAPÍTULO IV — INCIDENTES DE CARÁCTER SEVERO
+### CAPÍTULO IV — INCIDENTES DE [nome]
 
 ###### Artigo 9.º — Reporte de incidentes de carácter severo
 
@@ -316,11 +318,11 @@ A solicitar ao Banco o acesso aos dados pessoais que lhe digam respeito, à sua 
 
 5 - Contactos:
 
-Eventuais pedidos de informação ou esclarecimentos relacionados com o exercício de direitos relativos à proteção de dados pessoais no âmbito da presente comunicação devem ser dirigidos ao Banco de Portugal, através do correio eletrónico: oversight@bportugal.pt.
+Eventuais pedidos de informação ou esclarecimentos relacionados com o exercício de direitos relativos à proteção de dados pessoais no âmbito da presente comunicação devem ser dirigidos ao Banco de Portugal, através do correio eletrónico: [número].
 
 6 - Reclamação:
 
-Eventuais reclamações relacionadas com o exercício de direitos relativos à proteção de dados pessoais no âmbito da presente comunicação devem ser dirigidas à Encarregada de Proteção de Dados do Banco de Portugal, através do correio eletrónico: encarregado.protecao.dados@bportugal.pt. Não obstante, tem ainda o direito de apresentar uma reclamação junto da Comissão Nacional de Proteção de Dados (CNPD), enquanto autoridade de controlo.
+Eventuais reclamações relacionadas com o exercício de direitos relativos à proteção de dados pessoais no âmbito da presente comunicação devem ser dirigidas à Encarregada de Proteção de Dados do Banco de Portugal, através do correio eletrónico: [número]. Não obstante, tem ainda o direito de apresentar uma reclamação junto da Comissão Nacional de Proteção de Dados (CNPD), enquanto autoridade de controlo.
 
 Entities that carry out activities within the scope of the payment systems
 
@@ -356,10 +358,10 @@ To restrict and object to the processing, without prejudice to point 2.
 
 5 - Contact details:
 
-Any requests for information regarding the aforementioned rights should be sent to Banco de Portugal to the following e-mail address: oversight@bportugal.pt.
+Any requests for information regarding the aforementioned rights should be sent to Banco de Portugal to the following e-mail address: [número].
 
 6 - Complaints:
 
-Any complaints regarding data processing for the purpose of this communication should be sent to Banco de Portugal’s Data Protection Officer to the following e-mail address: encarregado.protecao.dados@bportugal.pt. Notwithstanding, you also have the right to file a complaint to the Portuguese Data Protection Authority (Comissão Nacional de Proteção de Dados - CNPD), as the supervisory authority.
+Any complaints regarding data processing for the purpose of this communication should be sent to Banco de Portugal’s Data Protection Officer to the following e-mail address: [número]. Notwithstanding, you also have the right to file a complaint to the Portuguese Data Protection Authority (Comissão Nacional de Proteção de Dados - CNPD), as the supervisory authority.
 
 319380371

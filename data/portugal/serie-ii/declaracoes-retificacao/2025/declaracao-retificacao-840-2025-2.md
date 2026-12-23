@@ -4,7 +4,7 @@ id: pt:dre:934466012:por
 title: Declaração de Retificação n.º 840/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 20456/2025/2, publicado no Diário da República, 2.ª série, n.º 155, de 13 de agosto de 2025
-  ― período experimental de Andreia Filipa Curto Valadas da Silva.
+  ― período experimental de [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 20456/2025/2](https://diari
 
 Onde se lê:
 
-«Andreia Filipa Curto Valadas da Silva, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 18 de julho de 2025, cuja homologação da avaliação do período experimental ocorreu em 16 de maio de 2025, tendo obtido a classificação de 13,68 valores.»
+«[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 18 de julho de 2025, cuja homologação da avaliação do período experimental ocorreu em 16 de maio de 2025, tendo obtido a classificação de 13,68 valores.»
 
 deve ler-se:
 
-«Andreia Filipa Curto Valadas da Silva, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de fevereiro de 2025, cuja homologação da avaliação do período experimental ocorreu em 16 de maio de 2025, tendo obtido a classificação de 13,68 valores.»
+«[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de fevereiro de 2025, cuja homologação da avaliação do período experimental ocorreu em 16 de maio de 2025, tendo obtido a classificação de 13,68 valores.»
 
 25 de agosto de 2025. - O Presidente da Câmara, António José Vicente Domingues.
 

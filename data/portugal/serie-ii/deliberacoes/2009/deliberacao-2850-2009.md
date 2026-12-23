@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2176259:por
 title: Deliberação n.º 2850/2009
 short_title: null
-summary: Colocação em situação de mobilidade interna intercategorias a assistente operacional Maria Felismina Jorge Fernandes,
-  para o exercício de funções de Encarregada Operacional, com efeitos a 1 de Outubro de 2009, pelo período de um ano
+summary: Colocação em situação de mobilidade interna intercategorias a assistente operacional [nome], para o exercício de
+  funções de Encarregada Operacional, com efeitos a 1 de Outubro de 2009, pelo período de um ano
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 2850/2009
 
-No uso das competências delegadas por despacho de 31 de Julho de 2009, do Secretário de Estado da Educação, conforme o ofício-circular conjunto n.º 1/DGHRE/GGF/2009 de 5 de Agosto, coloco em situação de mobilidade interna intercategorias a assistente operacional Maria Felismina Jorge Fernandes, para o exercício de funções de Encarregada Operacional, com efeitos a 1 de Outubro de 2009, pelo período de um ano.
+No uso das competências delegadas por despacho de 31 de Julho de 2009, do Secretário de Estado da Educação, conforme o ofício-circular conjunto n.º 1/DGHRE/GGF/2009 de 5 de Agosto, coloco em situação de mobilidade interna intercategorias a assistente operacional [nome], para o exercício de funções de Encarregada Operacional, com efeitos a 1 de Outubro de 2009, pelo período de um ano.
 
 7 de Outubro de 2009. - A Directora, Maria Armandina Costa Soares.
 

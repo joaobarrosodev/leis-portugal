@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Considerando que através do aviso n.º 14 847-DH/2001 (2.ª série), publicado 
 
 Considerando que através do aviso n.º 10 741/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 240, de 17 de Outubro de 2002, se tornou pública a lista de classificação final dos candidatos admitidos ao concurso público para instalação de nova farmácia no lugar da Falagueira, freguesia da Falagueira, concelho da Amadora, distrito de Lisboa;
 
-Considerando que a Dr.ª Ana Maria Costa Durão Ferra de Sousa, candidata classificada em 1.º lugar no presente concurso, propôs a instalação de nova farmácia na Urbanização do Casal do Silva, a menos de 500 m de distância em linha recta às Farmácias Flama e Carmele;
+Considerando que a Dr.ª [nome], candidata classificada em 1.º lugar no presente concurso, propôs a instalação de nova farmácia na Urbanização do [nome], a menos de 500 m de distância em linha recta às Farmácias [nome];
 
 Considerando que, por deliberação do conselho de administração do INFARMED de 11 de Abril de 2003, o processo de instalação apresentado pela candidata foi indeferido, por incumprimento do disposto na [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, na sua redacção actual;
 
-Considerando que no dia 28 de Abril de 2003 foi notificado o Dr. António Leandro Fernandes de Ponte, candidato classificado em 2.º lugar ao presente concurso;
+Considerando que no dia 28 de Abril de 2003 foi notificado o Dr. [nome], candidato classificado em 2.º lugar ao presente concurso;
 
 Considerando que o referido candidato apresentou, no passado dia 24 de Julho de 2003, o processo de instalação de nova farmácia no lugar e freguesia da Falagueira;
 
@@ -112,7 +114,7 @@ Considerando que no dia 16 de Abril de 2004 o candidato solicitou a prorrogaçã
 
 Considerando que o candidato não solicitou a competente vistoria às instalações da nova farmácia no prazo legal, o que tem como consequência a caducidade da autorização de instalação e a notificação da candidata classificada em 3.º lugar;
 
-Considerando que por despacho datado de 22 de Setembro de 2004 se ordenou a notificação da candidata classificada em 3.º lugar, Dr.ª Maria José Nunes Elói Santos de Almeida;
+Considerando que por despacho datado de 22 de Setembro de 2004 se ordenou a notificação da candidata classificada em 3.º lugar, Dr.ª [nome];
 
 Considerando que a candidata notificada foi recebida em audiência neste Instituto, tendo manifestado que a instalação de nova farmácia no local posto a concurso é impossível;
 

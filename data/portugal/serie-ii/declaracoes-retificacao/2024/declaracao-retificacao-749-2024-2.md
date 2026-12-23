@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 10513/2024](ht
 
 Onde se lê:
 
-"Renovação da comissão de serviço da oficial de justiça Rosa Maria Garcia Martins Galvão."
+"Renovação da comissão de serviço da oficial de justiça [nome]."
 
 deve ler-se:
 
-"Renovação da comissão de serviço da oficial de justiça Rosa Maria Garcia Matias Galvão."
+"Renovação da comissão de serviço da oficial de justiça [nome]."
 
 Onde se lê:
 
-"é renovada a comissão de serviço da técnica de justiça auxiliar Rosa Maria Martins Galvão"
+"é renovada a comissão de serviço da técnica de justiça auxiliar [nome]"
 
 deve ler-se:
 
-"é renovada a comissão de serviço da técnica de justiça auxiliar Rosa Maria Matias Galvão"
+"é renovada a comissão de serviço da técnica de justiça auxiliar [nome]"
 
 6 de setembro de 2024. - O Secretário-Adjunto da Procuradoria-Geral da República, Rui Dias Fernandes.
 

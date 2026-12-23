@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ e) Observatório da Habitação, Arrendamento e Reabilitação Urbana (OHARU);
 
 f) Gabinete de Fiscalização do Arrendamento Habitacional (GFAH).
 
-1.2 - Vogal do Conselho Diretivo, licenciado Henrique Daniel Dias Pinto Ferreira:
+1.2 - Vogal do Conselho Diretivo, licenciado [nome]:
 
 a) Direção de Gestão do Património Arrendado (DGPA);
 
@@ -136,7 +138,7 @@ c) Direção de Sistemas de Informação DSI);
 
 d) Gabinete de Auditoria Interna (GAI);
 
-1.3 - Vogal do Conselho Diretivo, licenciado Fernando dos Santos Almeida:
+1.3 - Vogal do Conselho Diretivo, licenciado [nome]:
 
 a) Direção de Promoção e Reabilitação do Património Imobiliário (DPRPI);
 
@@ -180,11 +182,11 @@ b) Vogal do Conselho Diretivo: 100.000 (euro).
 
 9 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) A Presidente do Conselho Diretivo, licenciada Isabel Maria Martins Dias, será substituída pelo Vogal, licenciado Henrique Pinto Ferreira e, na ausência deste, pelo Vogal, licenciado Fernando dos Santos Almeida;
+a) A Presidente do Conselho Diretivo, licenciada Isabel Maria Martins Dias, será substituída pelo Vogal, licenciado [nome] e, na ausência deste, pelo Vogal, licenciado [nome];
 
-b) O Vogal do Conselho Diretivo, licenciado Henrique Daniel Dias Pinto Ferreira será substituído pelo Vogal, licenciado Fernando dos Santos Almeida, e, na ausência deste, pela Presidente, licenciada Isabel Maria Martins Dias;
+b) O Vogal do Conselho Diretivo, licenciado [nome] será substituído pelo Vogal, licenciado [nome], e, na ausência deste, pela Presidente, licenciada Isabel Maria Martins Dias;
 
-c) O Vogal do Conselho Diretivo, licenciado Fernando dos Santos Almeida, será substituído pela Presidente, licenciada Isabel Maria Martins Dias e, na ausência desta, pelo Vogal, licenciado Henrique Pinto Ferreira,
+c) O Vogal do Conselho Diretivo, licenciado [nome], será substituído pela Presidente, licenciada Isabel Maria Martins Dias e, na ausência desta, pelo Vogal, licenciado [nome],
 
 10 - São ratificados todos os atos praticados pelos membros do Conselho Diretivo no período compreendido entre o dia 16 de setembro de 2022 e a data de produção de efeitos da presente deliberação, no âmbito da gestão das unidades orgânicas a que se refere o n.º 1 da presente deliberação, bem como todos os atos praticados pela Presidente do Conselho Diretivo na área da inventariação do património e da aquisição de imóveis no mercado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2070/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, aos enfermeiros abaixo mencionados, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Lousada:
 
-Jorge Luciano Leite Monteiro, enfermeiro especialista - início em 5 de Novembro de 2001.
+[nome], enfermeiro especialista - início em 5 de Novembro de 2001.
 
-Maria Amélia Leite Ferreira, enfermeira de nível 1 - início em 5 de Novembro de 2001.
+[nome], enfermeira de nível 1 - início em 5 de Novembro de 2001.
 
-Maria Margarida Monteiro Soares Sousa Moura, enfermeira graduada - início em 5 de Novembro de 2001.
+[nome], enfermeira graduada - início em 5 de Novembro de 2001.
 
 6 de Novembro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

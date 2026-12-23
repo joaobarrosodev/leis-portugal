@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,11 +164,11 @@ A estrutura do ML-A é composta por uma sede e por vários núcleos museológico
 
 4.º O acesso a exposições temporárias, bem como às exposições patentes na Casa da Cultura é gratuito.
 
-5.º Os núcleos museológicos de tutela camarária que constituem a estrutura do ML-A são: o convento de Santo António, o núcleo museológico da Casa do Romeiro, a Casa da Cultura Carlos César, o núcleo museológico do Cabouco e a Mercearia Central - Casa tradicional.
+5.º Os núcleos museológicos de tutela camarária que constituem a estrutura do ML-A são: o convento de Santo António, o núcleo museológico da Casa do Romeiro, a Casa da Cultura [nome], o núcleo museológico do Cabouco e a Mercearia Central - Casa tradicional.
 
 6.º As reservas dos núcleos que as possuem são condicionadas ao visitante comum. Esse acesso pode ser facultado a investigadores e especialistas, mediante pedido fundamentado à instituição.
 
-7.º Também integram a estrutura da instituição, como entidades parceiras, a Coleção Visitável da Matriz de Lagoa e os núcleos museológicos da Ribeira Chã, ambos sob alçada das respetivas paróquias, e a Tenda do Ferreiro Ferrador, de competência privada.
+7.º Também integram a estrutura da instituição, como entidades parceiras, a Coleção Visitável da Matriz de Lagoa e os núcleos museológicos da Ribeira Chã, ambos sob alçada das respetivas paróquias, e a Tenda do [nome], de competência privada.
 
 8.º As entidades parceiras obrigam-se a cumprir os requisitos das boas práticas museológicas, podendo beneficiar da orientação especializada e da divulgação das suas atividades, disponibilizadas pelo ML-A.
 
@@ -190,7 +192,7 @@ O ML-A disponibiliza ao público três tipos de exposições, designadamente, ex
 
 a) O convento de Santo António onde se inserem os núcleos da Memória do Concelho e do Presépio.
 
-b) A Casa da Cultura Carlos César que recebe a coleção de arte da Câmara Municipal de Lagoa.
+b) A Casa da Cultura [nome] que recebe a coleção de arte da Câmara Municipal de Lagoa.
 
 c) A Casa do Romeiro que aloja o núcleo museológico do Romeiro.
 
@@ -214,7 +216,7 @@ O Museu de Lagoa - Açores apoia a realização de exposições temporárias pro
 
 2.º A proposta será apreciada pela Câmara Municipal da Lagoa, através do Pelouro da Cultura e respetivo serviço de Educação e Cultura.
 
-3.º São disponibilizados dois espaços para esse fim: a sala de exposições temporárias no 1.º piso da Casa da Cultura Carlos César (Santa Cruz) e uma sala no Centro Comunitário João Bosco Mota Amaral (Água de Pau).
+3.º São disponibilizados dois espaços para esse fim: a sala de exposições temporárias no 1.º piso da Casa da Cultura [nome] (Santa Cruz) e uma sala no Centro Comunitário [nome] (Água de Pau).
 
 4.º Caso a proposta seja aprovada, a exposição será realizada conforme a disponibilidade do espaço e por um período máximo de dois meses.
 
@@ -266,7 +268,7 @@ g) Todos os visitantes no Dia Internacional dos Museus, dia 18 de maio;
 
 h) Sempre que a Câmara Municipal entender, temporariamente, e tendo por base festividades e efemérides com relevância na dinâmica social local, poderá dispensar a aquisição de bilhetes para visitar o núcleo ou núcleos museológicos visados por esta decisão, desde que autorizadas pelo Presidente da Câmara Municipal de Lagoa ou Vereador com competência delegada para o efeito;
 
-i) Residentes no Arquipélago dos Açores;
+i) Residentes no [morada];
 
 3.º As visitas de grupo serão sempre orientadas por funcionário do ML-A.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1177471433:por
 title: Regulamento n.º 1238/2026
 short_title: null
-summary: Aprovação do Regulamento da Feira e do Mercadinho Saloio da Terrugem.
+summary: Aprovação do Regulamento da Feira e do [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Regulamento n.º 1238/2026
 
-Aprovação do Regulamento da Feira e do Mercadinho Saloio da Terrugem
+Aprovação do Regulamento da Feira e do [nome]
 
-Ana Cláudia Branco Rolo, Presidente da Junta de Freguesia de Terrugem, torna público, nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, que a Assembleia de Freguesia de Terrugem, na sua sessão ordinária de 28 de setembro de 2026, sob proposta da Junta de Freguesia de Terrugem, aprovada em reunião do Executivo realizada em 15 de julho de 2026, aprovou o Regulamento da Feira e do Mercadinho Saloio da Terrugem, que se publica em anexo ao presente Aviso e dele faz parte integrante.
+Ana Cláudia Branco Rolo, Presidente da Junta de Freguesia de Terrugem, torna público, nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, que a Assembleia de Freguesia de Terrugem, na sua sessão ordinária de 28 de setembro de 2026, sob proposta da Junta de Freguesia de Terrugem, aprovada em reunião do Executivo realizada em 15 de julho de 2026, aprovou o Regulamento da Feira e do [nome], que se publica em anexo ao presente Aviso e dele faz parte integrante.
 
-O presente Regulamento estabelece as normas de organização e funcionamento da Feira e do Mercadinho Saloio da Terrugem, incluindo as condições de acesso e participação, ocupação dos lugares, direitos e deveres dos participantes, regras de funcionamento, fiscalização e demais condições aplicáveis.
+O presente Regulamento estabelece as normas de organização e funcionamento da Feira e do [nome], incluindo as condições de acesso e participação, ocupação dos lugares, direitos e deveres dos participantes, regras de funcionamento, fiscalização e demais condições aplicáveis.
 
 O presente Regulamento entra em vigor no quinto dia após a sua publicação no Diário da República.
 
@@ -118,27 +120,27 @@ Preâmbulo
 
 A reposição da Freguesia de Terrugem, na sequência do processo de desagregação das freguesias, veio restabelecer a sua autonomia administrativa, tornando necessária a aprovação dos instrumentos regulamentares próprios indispensáveis ao exercício das competências legalmente atribuídas aos seus órgãos.
 
-Todavia, a recuperação da autonomia administrativa da Freguesia de Terrugem justifica a aprovação de um regulamento próprio que estabeleça as normas de organização e funcionamento da Feira e Mercadinho Saloio da Terrugem, definindo os direitos e deveres dos participantes, os critérios de admissão, as condições de utilização dos espaços e as regras necessárias ao bom funcionamento do evento.
+Todavia, a recuperação da autonomia administrativa da Freguesia de Terrugem justifica a aprovação de um regulamento próprio que estabeleça as normas de organização e funcionamento da Feira e [nome], definindo os direitos e deveres dos participantes, os critérios de admissão, as condições de utilização dos espaços e as regras necessárias ao bom funcionamento do evento.
 
 Importa ainda referir que, durante o período transitório subsequente à reposição da Freguesia de Terrugem, continuaram a aplicar-se os regulamentos e demais normas regulamentares da extinta União das Freguesias de São João das Lampas e Terrugem, nos termos do artigo 18.º da Lei n.º 39/2021, de 24 de junho, e da legislação aplicável ao processo de reposição das freguesias, assegurando-se desse modo a continuidade administrativa e o regular funcionamento das atividades promovidas pela autarquia.
 
-A realização da Feira e Mercadinho Saloio da Freguesia de Terrugem constitui uma importante iniciativa de dinamização económica, social, cultural e turística da freguesia, contribuindo para a valorização dos produtos locais e regionais, para a promoção dos pequenos produtores, artesãos e comerciantes e para a preservação e divulgação das tradições e identidade saloia que caracterizam o território.
+A realização da Feira e [nome] da Freguesia de Terrugem constitui uma importante iniciativa de dinamização económica, social, cultural e turística da freguesia, contribuindo para a valorização dos produtos locais e regionais, para a promoção dos pequenos produtores, artesãos e comerciantes e para a preservação e divulgação das tradições e identidade saloia que caracterizam o território.
 
-Assim, ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e demais legislação aplicável, é elaborado o presente Regulamento da Feira e Mercadinho Saloio da Terrugem, para apreciação e aprovação pelos órgãos competentes da Freguesia de Terrugem.
+Assim, ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e demais legislação aplicável, é elaborado o presente Regulamento da Feira e [nome], para apreciação e aprovação pelos órgãos competentes da Freguesia de Terrugem.
 
 ###### Artigo 1.º — Horário e Dias de Funcionamento
 
 1 - A Feira da Terrugem tem lugar no terceiro e quinto domingo de cada mês, entre as 07.00H e as 15.00H.
 
-2 - O “Mercadinho Saloio” realiza-se semanalmente às terças-feiras entre as 7.00H e as 12.30H.
+2 - O “[nome]” realiza-se semanalmente às terças-feiras entre as 7.00H e as 12.30H.
 
-3 - A feira ou Mercadinho Saloio não se realiza sempre que as festas da Freguesia ou outro acontecimento extraordinário de relevo assim considerado pelo Executivo da Junta, coincidam com os dias de feira.
+3 - A feira ou [nome] não se realiza sempre que as festas da Freguesia ou outro acontecimento extraordinário de relevo assim considerado pelo Executivo da Junta, coincidam com os dias de feira.
 
 ###### Artigo 2.º — Localização da Feira
 
-1 - A Feira da Terrugem realiza-se no Recinto Polivalente João de Sousa Leitão, na Terrugem.
+1 - A Feira da Terrugem realiza-se no Recinto Polivalente [nome], na Terrugem.
 
-2 - O “Mercadinho Saloio” realiza-se no mesmo espaço da respetiva Feira Mensal.
+2 - O “[nome]” realiza-se no mesmo espaço da respetiva Feira Mensal.
 
 ###### Artigo 3.º — Demarcação dos terrados
 
@@ -156,7 +158,7 @@ As viaturas poderão ficar estacionadas no espaço de venda contratado desde que
 
 ###### Artigo 5.º — Autorização/Licenciamento para o exercício da atividade
 
-1 - A atividade comercial a retalho exercida no espaço da Feira/Mercadinho Saloio, depende de prévia autorização/licenciamento concedida pela Junta de Freguesia, a qual é concedida a título precário e oneroso e é condicionada pelo presente regulamento e pelas disposições legais aplicáveis.
+1 - A atividade comercial a retalho exercida no espaço da Feira/[nome], depende de prévia autorização/licenciamento concedida pela Junta de Freguesia, a qual é concedida a título precário e oneroso e é condicionada pelo presente regulamento e pelas disposições legais aplicáveis.
 
 2 - O pedido de autorização/licenciamento para o exercício da atividade de feirante é efetuado por meio de requerimento dirigido ao/à Presidente da Junta de Freguesia, nos termos do Anexo I ao presente Regulamento.
 
@@ -178,7 +180,7 @@ d) Cartão de Pessoa Coletiva, Certidão permanente ou código de acesso;
 
 7 - O feirante ocasional/sazonal, encontra-se isento do pagamento de jóia, mas só poderá vender os artigos referidos no ponto anterior, durante a época da respetiva produção.
 
-8 - Os vendedores do “Mercadinho Saloio” também se encontram isentos do pagamento de joia.
+8 - Os vendedores do “[nome]” também se encontram isentos do pagamento de joia.
 
 ###### Artigo 6.º — Troca ou Correção de lugares
 
@@ -344,7 +346,7 @@ Assembleia de Freguesia de Terrugem em 28/09/2026.
 
 ## ANEXO I — Requerimento Para Inscrição
 
-Feira/Mercadinho Saloio de Terrugem (riscar o que não interessar)
+Feira/[nome] (riscar o que não interessar)
 
 Exmo.(a) Senhor(a)
 
@@ -356,7 +358,7 @@ Presidente da Junta de Freguesia de Terrugem
 | Morada: |  |  |  |  |
 | Telefone: |  | N.º Contribuinte |  |  |
 | Cartão de Cidadão n.º |  | Válido até: |  |  |
-| Data Nascimento |  | Estado Civil |  |  |
+| [nome] |  | Estado Civil |  |  |
 | Email: |  |  |  |  |
 | Substituto Indicado |  |  |  |  |
 | Parentesco: |  | Nome: |  |  |
@@ -364,7 +366,7 @@ Presidente da Junta de Freguesia de Terrugem
 | Ramo de Comércio: |  |  |  |  |
 | Cartão de Feirante n.º: |  | Emitido em: |  |  |
 
-Pretendendo exercer a sua atividade na Feira/Mercadinho Saloio de Terrugem, vem, nos termos do n.º 2 do Art.5.º do Regulamento da Feira da Freguesia de Terrugem, requerer a V. Exª a concessão da necessária autorização para o efeito, comprometendo-se a respeitar o Regulamento em vigor.
+Pretendendo exercer a sua atividade na Feira/[nome], vem, nos termos do n.º 2 do Art.5.º do Regulamento da Feira da Freguesia de Terrugem, requerer a V. Exª a concessão da necessária autorização para o efeito, comprometendo-se a respeitar o Regulamento em vigor.
 
 Anexar: * Uma fotografia * Cópia do B.I./C.C. * Cópia de Cartão de Contribuinte/Cópia de Registo de Feirante * Cópia de Cartão de Pess. Coletiva
 
@@ -374,7 +376,7 @@ Anexar: * Uma fotografia * Cópia do B.I./C.C. * Cópia de Cartão de Contribuin
 
 Informação sobre o Tratamento de Dados Pessoais (artigo 13.º do Regulamento (UE) 2016/679)
 
-Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/Mercadinho Saloio, atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
+Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/[nome], atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
 
 O tratamento tem por fundamento o exercício de funções de interesse público de que se encontra investida a Junta de Freguesia, nos termos do artigo 6.º, n.º 1, alínea e), do RGPD, não dependendo do consentimento do titular dos dados. A prestação dos dados assinalados como obrigatórios é necessária à apreciação do pedido, não podendo este ser tramitado sem eles. Os dados serão conservados pelo período necessário à prossecução destas finalidades e pelos prazos legalmente exigidos, podendo o titular exercer os direitos de acesso, retificação, apagamento, limitação do tratamento e oposição, bem como reclamar junto da Comissão Nacional de Proteção de Dados (CNPD), através dos contactos do Encarregado de Proteção de Dados disponibilizados pela Junta de Freguesia.
 
@@ -384,7 +386,7 @@ Assinatura: ___
 
 ## ANEXO II — (Troca de lugar)
 
-Feira/Mercadinho Saloio de Terrugem (riscar o que não interessar)
+Feira/[nome] (riscar o que não interessar)
 
 Exmo.(a) Senhor(a)
 
@@ -395,7 +397,7 @@ Presidente da Junta de Freguesia de Terrugem
 | Nome: |  |
 | Morada: |  |
 
-Tendo conhecimento que o terrado n.º ___ da Feira/Mercadinho Saloio de Terrugem, se encontra vago, vem, nos termos do n.º 1 do Art.6.º do Regulamento da Feira da Freguesia de Terrugem, requerer a V. Exª a troca desse lugar por aquele que atualmente ocupa, que é o n.º ___, bem como a correspondente alteração nos respetivos documentos.
+Tendo conhecimento que o terrado n.º ___ da Feira/[nome], se encontra vago, vem, nos termos do n.º 1 do Art.6.º do Regulamento da Feira da Freguesia de Terrugem, requerer a V. Exª a troca desse lugar por aquele que atualmente ocupa, que é o n.º ___, bem como a correspondente alteração nos respetivos documentos.
 
 | Data: |  | Assinatura: |  |
 | --- | --- | --- | --- |
@@ -406,7 +408,7 @@ Tendo conhecimento que o terrado n.º ___ da Feira/Mercadinho Saloio de Terrugem
 
 Informação sobre o Tratamento de Dados Pessoais (artigo 13.º do Regulamento (UE) 2016/679)
 
-Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/Mercadinho Saloio, atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
+Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/[nome], atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
 
 O tratamento tem por fundamento o exercício de funções de interesse público de que se encontra investida a Junta de Freguesia, nos termos do artigo 6.º, n.º 1, alínea e), do RGPD, não dependendo do consentimento do titular dos dados. A prestação dos dados assinalados como obrigatórios é necessária à apreciação do pedido, não podendo este ser tramitado sem eles. Os dados serão conservados pelo período necessário à prossecução destas finalidades e pelos prazos legalmente exigidos, podendo o titular exercer os direitos de acesso, retificação, apagamento, limitação do tratamento e oposição, bem como reclamar junto da Comissão Nacional de Proteção de Dados (CNPD), através dos contactos do Encarregado de Proteção de Dados disponibilizados pela Junta de Freguesia.
 
@@ -419,7 +421,7 @@ Data: ___ Assinatura ___
 | Nome: |  |
 | Morada: |  |
 
-Vem, nos termos do n.º 3 do Artigo 16.º do Regulamento da Feira, comunicar a V. Exª a desistência do lugar n.º___ da Feira/Mercadinho Saloio de Terrugem.
+Vem, nos termos do n.º 3 do Artigo 16.º do Regulamento da Feira, comunicar a V. Exª a desistência do lugar n.º___ da Feira/[nome].
 
 | Data: |  | Assinatura: |  |
 | --- | --- | --- | --- |
@@ -428,7 +430,7 @@ Vem, nos termos do n.º 3 do Artigo 16.º do Regulamento da Feira, comunicar a V
 
 Informação sobre o Tratamento de Dados Pessoais (artigo 13.º do Regulamento (UE) 2016/679)
 
-Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/Mercadinho Saloio, atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
+Os dados pessoais recolhidos neste formulário são tratados pela Junta de Freguesia de Terrugem, com sede no Largo Francisco Duarte Prego, n.º 4, 1.º andar, 2705-855 Terrugem, Sintra, na qualidade de responsável pelo tratamento, para efeitos de apreciação do pedido de inscrição, gestão da participação na Feira/[nome], atribuição de lugares, cobrança de taxas e fiscalização do cumprimento do Regulamento.
 
 O tratamento tem por fundamento o exercício de funções de interesse público de que se encontra investida a Junta de Freguesia, nos termos do artigo 6.º, n.º 1, alínea e), do RGPD, não dependendo do consentimento do titular dos dados. A prestação dos dados assinalados como obrigatórios é necessária à apreciação do pedido, não podendo este ser tramitado sem eles. Os dados serão conservados pelo período necessário à prossecução destas finalidades e pelos prazos legalmente exigidos, podendo o titular exercer os direitos de acesso, retificação, apagamento, limitação do tratamento e oposição, bem como reclamar junto da Comissão Nacional de Proteção de Dados (CNPD), através dos contactos do Encarregado de Proteção de Dados disponibilizados pela Junta de Freguesia.
 

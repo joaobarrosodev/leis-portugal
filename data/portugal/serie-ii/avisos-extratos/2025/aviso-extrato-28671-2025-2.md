@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:946840237:por
 title: Aviso (extrato) n.º 28671/2025/2
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas com Fernando Rafael de Sousa Costa, com a categoria de assistente
-  operacional (funções de cantoneiro de limpeza).
+summary: Celebração de contrato de trabalho em funções públicas com [nome], com a categoria de assistente operacional (funções
+  de cantoneiro de limpeza).
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,49 +93,11 @@ validation:
 
 # Aviso (extrato) n.º 28671/2025/2
 
-Para os devidos efeitos se torna público que, no uso da faculdade prevista na alínea c) do n.º 2 do artigo 42.º conciliado com o n.º 5 do artigo 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e de acordo com os artigos 11.º e 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376) de 20 de janeiro, designei por meu despacho de 24 de outubro de 2025, para o cargo de Secretário de Apoio à Vereação, o Técnico Superior do Município de Valongo, Dr. Rui José Fernandes Silva, com a remuneração igual a 60 % da remuneração base do vereador a tempo inteiro, de acordo com o n.º 3 do artigo 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Para os devidos efeitos se torna público que, no uso da faculdade prevista na alínea c) do n.º 2 do artigo 42.º conciliado com o n.º 5 do artigo 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e de acordo com os artigos 11.º e 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376) de 20 de janeiro, designei por meu despacho de 24 de outubro de 2025, para o cargo de Secretário de Apoio à Vereação, o Técnico Superior do Município de Valongo, Dr. [nome], com a remuneração igual a 60 % da remuneração base do vereador a tempo inteiro, de acordo com o n.º 3 do artigo 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 Nota curricular
 
-Nome: Rui José Fernandes da Silva.
-
-Data de nascimento: [data].
-
-Formação Académica: Licenciatura em Ciências Históricas.
-
-Formação Profissional:
-
-Planificação de atividades pedagógicas e gestão do tempo.
-
-Reclamações - tratamento e encaminhamento.
-
-Formação pedagógica e inicial de formadores - CCP, E-formador.
-
-Intervenção sócio educativa.
-
-Fundamentos da pedagogia.
-
-Relações interpessoais.
-
-Coaching e Liderança.
-
-Museologia e Museografia.
-
-Percurso Profissional:
-
-1991 a 1999 - Empregado bancário do Banco Totta & Açores.
-
-1999 a 2008 - Gerente Bancário do Banco Português de Negócios.
-
-2009 a 2015 - Gerente Bancário do Banco Internacional do Funchal.
-
-2016 a 2020 - Comercial e Gestor clientes na empresa A C Unipessoal.
-
-2020 a 2021 - Técnico superior na empresa SUCH.
-
-2021 a 08/11/2024 - Técnico superior na Câmara Municipal de Valongo.
-
-9/11/2024 até à atualidade - Secretário de Apoio à Vereação na Câmara Municipal de Paredes.
+[…]
 
 6 de novembro de 2025. - O Presidente da Câmara, Alexandre Almeida, Dr.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 192/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 3 de Janeiro de 2006, foram nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de enfermeiro, sendo rescindido o contrato administrativo de provimento a partir da posse:
 
-Cláudia Sofia Mendes Pimenta.
+[nome].
 
-Filomena Laura Borges Soares.
+[nome].
 
-Julieta Fátima Sousa Almeida.
+[nome].
 
-Liliana Claudia Braz Fernandes.
+[nome].
 
-Liliana Felicidade Alves Carvalho Monteiro.
+[nome].
 
-Sandra Cristina Couto Alves.
+[nome].
 
-Sílvia Liliana Ferreira Silva.
+[nome].
 
-Susana Daniela Pereira Ribeiro.
+[nome].
 
 3 de Janeiro de 2005. - O Administrador Executivo, Carlos Oliveira.

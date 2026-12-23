@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:301672:por
-  label: "Exonerados os lic. António Brito da Silva, Carlos José Nunes Rodrigues Ventura e João José Oliveira Falcão respectivamente\
-    \ dos cargos de presidente e de vogal, pela RES.1/97.1996.12.19.PCM DR.IS-B [8] de 10/JAN/1997\0\0"
+  label: "Exonerados os lic. [nome], [nome] respectivamente dos cargos de presidente e de vogal, pela RES.1/97.1996.12.19.PCM\
+    \ DR.IS-B [8] de 10/JAN/1997\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/1-1997-301672
   date: '1996-12-19'
 article_structure:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 3077/2009
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, declara-se que o despacho (extracto) n.º 27071/2009, publicado no Diário da República, 2.ª série, n.º 242, de 16 de Dezembro de 2009, foi publicado com inexactidão.
 
-No texto do referido despacho, onde se lê «Doutora Inês Luísa de Ornellas de Andre da Silva e Castro» deve ler-se «Doutora Inês Luísa de Ornellas de Andrade da Silva e Castro».
+No texto do referido despacho, onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]».
 
 16 de Dezembro de 2009. - O Director, João Sàágua.
 

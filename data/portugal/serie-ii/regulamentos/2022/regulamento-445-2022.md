@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183294395:por
 title: Regulamento n.º 445/2022
 short_title: null
-summary: Regulamento de Apoio no Combate à Vespa Velutina
+summary: Regulamento de Apoio no Combate à [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Regulamento n.º 445/2022
 
-Regulamento de Apoio no Combate à Vespa Velutina
+Regulamento de Apoio no Combate à [nome]
 
-João Manuel Ventura Grilo de Melo Lobo, Presidente da Câmara Municipal de Proença-a-Nova torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária realizada no dia 29 de abril de 2022, sob proposta da Câmara Municipal, aprovou por unanimidade, o Regulamento de Apoio no Combate à Vespa Velutina.
+João Manuel Ventura Grilo de Melo Lobo, Presidente da Câmara Municipal de Proença-a-Nova torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária realizada no dia 29 de abril de 2022, sob proposta da Câmara Municipal, aprovou por unanimidade, o Regulamento de Apoio no Combate à [nome].
 
 2 de maio de 2022. - O Presidente da Câmara Municipal, João Manuel Ventura Grilo de Melo Lobo.
 
 Nota justificativa
 
-A Vespa Velutina, é considerada uma espécie invasora em quase todos os países da Europa e devido à sua origem passou a ser conhecida e muitas vezes designada, por vespa asiática.
+A [nome], é considerada uma espécie invasora em quase todos os países da Europa e devido à sua origem passou a ser conhecida e muitas vezes designada, por vespa asiática.
 
 A sua presença em Portugal foi confirmada em Viana do Castelo em 2011 e desde essa altura tem vindo a progredir ao longo do território.
 
@@ -113,7 +115,7 @@ O impacto económico mais severo da vespa constata-se na apicultura, pela reduç
 
 Fazendo uma ponderação dos custos e benefícios das medidas a implementar no âmbito deste regulamento verifica-se que a atribuição de apoios terá um custo reduzido face ao benefício que o mesmo irá gerar diretamente no ecossistema, não havendo desta forma um benefício individual, mas pelo contrário um benefício coletivo ou da sociedade em geral, afigurando-se assim os benefícios superiores aos custos.
 
-No concelho de Proença-a-Nova no ano de 2019 foram detetados e registados 45 ninhos de Vespa Velutina, 48 no ano de 2020, 139 no ano de 2021 e no presente ano durante os meses de janeiro e fevereiro foram já registados 23 ninhos.
+No concelho de Proença-a-Nova no ano de 2019 foram detetados e registados 45 ninhos de [nome], 48 no ano de 2020, 139 no ano de 2021 e no presente ano durante os meses de janeiro e fevereiro foram já registados 23 ninhos.
 
 Torna-se, por isso, necessário e indispensável o combate à vespa velutina, por forma a reduzir e minorar os impactos negativos sobretudo na apicultura, pelo que importa regular estas situações no sentido de minorar o impacto desta invasora no ecossistema.
 

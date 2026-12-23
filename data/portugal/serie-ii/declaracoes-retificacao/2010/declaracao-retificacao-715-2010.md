@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração de rectificação n.º 715/2010
 
-Por ter saído com inexactidão, rectifica-se que no aviso (extracto) n.º 3902/2010, publicado no Diário da República, 2.ª série, de 23 de Fevereiro de 2010, onde se lê «Rui Manuel Silvestre Azedo, Assistente Técnico, para a posição remuneratória 9,nível remuneratório 9» deve ler-se «Rui Manuel Silvestre Azedo, assistente técnico, para a posição remuneratória 4, nível remuneratório 9».
+Por ter saído com inexactidão, rectifica-se que no aviso (extracto) n.º 3902/2010, publicado no Diário da República, 2.ª série, de 23 de Fevereiro de 2010, onde se lê «[nome], Assistente Técnico, para a posição remuneratória 9,nível remuneratório 9» deve ler-se «[nome], assistente técnico, para a posição remuneratória 4, nível remuneratório 9».
 
 Mais se publica que deverá ser aditado ao referido aviso o seguinte:
 
-«Manuel Horta Lourenço, assistente operacional, para a posição remuneratória 8, nível remuneratório 8.»
+«[nome], assistente operacional, para a posição remuneratória 8, nível remuneratório 8.»
 
 23 de Março de 2010. - A Vereadora, com competências delegadas, Sandra da Cruz Gonçalves.
 

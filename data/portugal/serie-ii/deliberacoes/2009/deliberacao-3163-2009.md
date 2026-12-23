@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:909498:por
 title: Deliberação n.º 3163/2009
 short_title: null
-summary: Fernanda Maria Alves dos Reis, nomeada assistente graduada de Radiologia do quadro de pessoal médico do Centro Hospitalar
-  do Porto, E. P. E.
+summary: '[nome], nomeada assistente graduada de Radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E.
+  P. E.'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 3163/2009
 
-Por deliberação do Conselho de Administração de 29 de Setembro de 2009 para produzir efeitos a 12 de Março de 2009, Fernanda Maria Alves dos Reis, nomeada Assistente Graduada de Radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E.P.E. precedendo Concurso de Avaliação Curricular.
+Por deliberação do Conselho de Administração de 29 de Setembro de 2009 para produzir efeitos a 12 de Março de 2009, [nome], nomeada Assistente Graduada de Radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E.P.E. precedendo Concurso de Avaliação Curricular.
 
 16 de Novembro de 2009. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

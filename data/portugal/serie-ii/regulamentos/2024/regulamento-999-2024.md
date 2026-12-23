@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886180955:por
 title: Regulamento n.º 999/2024
 short_title: null
-summary: Aprova o Regulamento de Funcionamento das Piscinas Descobertas de Campelo e Vilas de Pedro.
+summary: Aprova o Regulamento de Funcionamento das Piscinas Descobertas de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Jorge Manuel Fernandes de Abreu, Presidente da Câmara Municipal de Figueiró do
 
 5 de agosto de 2024. - O Presidente da Câmara, Jorge Manuel Fernandes de Abreu.
 
-Regulamento de Funcionamento das Piscinas Descobertas de Campelo e Vilas de Pedro
+Regulamento de Funcionamento das Piscinas Descobertas de [nome]
 
 Nota justificativa
 
@@ -167,7 +169,7 @@ As normas e condições de funcionamento e utilização das Piscinas Descobertas
 
 ###### Artigo 7.º — Instalações
 
-1 - A Piscina Descoberta de Vilas de Pedro é constituída por:
+1 - A Piscina Descoberta de [nome] é constituída por:
 
 a) Zona de banho ou zona de cais constituída por um tanque de aprendizagem e recreio com as dimensões (12 m por 6 m).
 
@@ -175,7 +177,7 @@ b) Zona de serviços anexos constituída por dois Wc’s (masculino e feminino)
 
 c) Zona de serviços técnicos constituída por casa das máquinas, arrumos/armazém.
 
-2 - A Piscina Descoberta de Campelo é constituída por:
+2 - A Piscina Descoberta [nome] é constituída por:
 
 a) Zona de banho ou zona de cais constituída por um tanque de aprendizagem e recreio com as dimensões (9 m por 4.40 m).
 
@@ -311,7 +313,7 @@ d) Inibição definitiva da utilização das instalações.
 
 ###### Artigo 16.º — Funções do pessoal de serviço
 
-O pessoal de serviço nas Piscinas Municipais será recrutado de acordo com as necessidades, podendo ser destacado de outros serviços ou ainda ser contratado, de acordo com as normas gerais em vigor. Para além dos deveres especiais que derivam das disposições deste regulamento e do regime geral das leis gerais do país, o pessoal de serviço na Piscina Descoberta de Campelo e Vilas de Pedro tem os seguintes deveres comuns:
+O pessoal de serviço nas Piscinas Municipais será recrutado de acordo com as necessidades, podendo ser destacado de outros serviços ou ainda ser contratado, de acordo com as normas gerais em vigor. Para além dos deveres especiais que derivam das disposições deste regulamento e do regime geral das leis gerais do país, o pessoal de serviço na Piscina Descoberta de [nome] tem os seguintes deveres comuns:
 
 a) Atuar sempre com elevado grau de profissionalismo, a bem da prestação de um serviço público de qualidade e manter uma atitude de empenhamento, de colaboração e de interesse pelo bom funcionamento da Instalação Desportiva e dos programas e atividades nela desenvolvidos;
 
@@ -415,7 +417,7 @@ c) Chamar educadamente a atenção dos utentes para o disposto neste regulamento
 
 ###### Artigo 20.º — Aceitação do Regulamento
 
-1 - A utilização da Piscina Descoberta de Campelo e Vilas de Pedro, pressupõe o conhecimento e aceitação do presente regulamento.
+1 - A utilização da Piscina Descoberta de [nome], pressupõe o conhecimento e aceitação do presente regulamento.
 
 2 - O presente regulamento e anexo, assim como extratos com as principais regras de utilização, deveres e direitos dos utilizadores, serão afixados em locais bem visíveis nas instalações.
 

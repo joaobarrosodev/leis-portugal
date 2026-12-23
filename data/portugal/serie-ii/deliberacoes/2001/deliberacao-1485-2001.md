@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,89 +86,89 @@ validation:
 
 Deliberação n.º 1485/2001. - Deliberação do Conselho Superior do Ministério Público de 11 de Julho de 2001:
 
-Licenciada Maria Helena da Silva Santos Delgado António, procuradora-geral-adjunta em comissão de serviço como inspectora do Ministério Público - nomeada em comissão de serviço para os supremos tribunais.
+Licenciada [nome], procuradora-geral-adjunta em comissão de serviço como inspectora do Ministério Público - nomeada em comissão de serviço para os supremos tribunais.
 
-Licenciada Maria José da Conceição Veiga, procuradora-geral-adjunta na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeada em comissão de serviço para os supremos tribunais.
+Licenciada [nome], procuradora-geral-adjunta na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeada em comissão de serviço para os supremos tribunais.
 
-Licenciado António Henrique Lourenço Farinha, procurador-geral-adjunto, em regime de destacamento, como auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - colocado a seu pedido na Secção de Contencioso Administrativo do Tribunal Central Administrativo.
+Licenciado [nome], procurador-geral-adjunto, em regime de destacamento, como auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - colocado a seu pedido na Secção de Contencioso Administrativo do Tribunal Central Administrativo.
 
-Licenciado Vinício Augusto Pereira Ribeiro, procurador da República no círculo judicial de Bragança - promovido a procurador-geral adjunto e colocado na sede do distrito judicial de Évora.
+Licenciado [nome], procurador da República no círculo judicial de Bragança - promovido a procurador-geral adjunto e colocado na sede do distrito judicial de Évora.
 
-Licenciado Albino Oliveira de Almeida, procurador da República no Tribunal Tributário de 1.ª Instância de Braga - promovido a procurador-geral-adjunto - nomeado, em regime de destacamento, como auxiliar e colocado na Secção de Contencioso Administrativo do Tribunal Central Administrativo.
+Licenciado [nome], procurador da República no Tribunal Tributário de 1.ª Instância de Braga - promovido a procurador-geral-adjunto - nomeado, em regime de destacamento, como auxiliar e colocado na Secção de Contencioso Administrativo do Tribunal Central Administrativo.
 
-Licenciada Francisca Eugénia da Silva Dias Van Dunem, procuradora da República no círculo judicial de Lisboa, em comissão de serviço como assessora do Gabinete do Procurador-Geral da República - promovida a procuradora-geral-adjunta e nomeada em comissão de serviço para o Departamento de Investigação e Acção Penal de Lisboa.
+Licenciada [nome], procuradora da República no círculo judicial de Lisboa, em comissão de serviço como assessora do Gabinete do Procurador-Geral da República - promovida a procuradora-geral-adjunta e nomeada em comissão de serviço para o Departamento de Investigação e Acção Penal de Lisboa.
 
-Licenciado Paulo José Rodrigues Antunes, procurador da República, no círculo judicial de Lisboa, área de jurisdição cível - promovido a procurador-geral-adjunto e colocado na sede do distrito judicial de Évora.
+Licenciado [nome], procurador da República, no círculo judicial de Lisboa, área de jurisdição cível - promovido a procurador-geral-adjunto e colocado na sede do distrito judicial de Évora.
 
-Licenciada Maria Paula Horta da Costa Pereira, procuradora da República no Tribunal Administrativo e Fiscal do Funchal - transferida a seu pedido e colocada no círculo judicial do Funchal.
+Licenciada [nome], procuradora da República no Tribunal Administrativo e Fiscal do Funchal - transferida a seu pedido e colocada no círculo judicial do Funchal.
 
-Licenciada Lina Maria Calado Ramos Guerreiro Langweg, procuradora da República no círculo judicial de Faro - transferida a seu pedido e colocada no círculo judicial de Loulé.
+Licenciada [nome], procuradora da República no círculo judicial de Faro - transferida a seu pedido e colocada no círculo judicial de Loulé.
 
-Licenciado Gonçalo Nuno de Matos Eleutério Silva, procurador da República no círculo judicial do Porto, área de jurisdição laboral - nomeado, em regime de destacamento, como auxiliar e colocado a seu pedido no Tribunal Administrativo de Círculo do Porto.
+Licenciado [nome], procurador da República no círculo judicial do Porto, área de jurisdição laboral - nomeado, em regime de destacamento, como auxiliar e colocado a seu pedido no Tribunal Administrativo de Círculo do Porto.
 
-Licenciada Celeste Maria Lanita Campos, procuradora da República no círculo judicial de Lisboa, área de jurisdição laboral - nomeada, em regime de destacamento, como auxiliar e colocada a seu pedido no Tribunal Administrativo de Círculo de Lisboa.
+Licenciada [nome], procuradora da República no círculo judicial de Lisboa, área de jurisdição laboral - nomeada, em regime de destacamento, como auxiliar e colocada a seu pedido no Tribunal Administrativo de Círculo de Lisboa.
 
-Licenciada Maria Fernanda Gonçalves Mendes Costa Marques Gonçalves, procuradora da República no círculo judicial de Penafiel - transferida a seu pedido e colocada no círculo judicial de Bragança.
+Licenciada [nome], procuradora da República no círculo judicial de Penafiel - transferida a seu pedido e colocada no círculo judicial de Bragança.
 
-Licenciado Domingos Soares Brandão, procurador da República no círculo judicial de Guimarães - transferido a seu pedido e colocado no Tribunal Tributário de 1.ª Instância de Braga.
+Licenciado [nome], procurador da República no círculo judicial de Guimarães - transferido a seu pedido e colocado no Tribunal Tributário de 1.ª Instância de Braga.
 
-Licenciado Luís Manuel dos Santos Nunes Pires, procurador da República no círculo judicial de Loures, em comissão de serviço na Inspecção-Geral da Administração Interna - transferido a seu pedido e colocado no círculo judicial de Vila Franca de Xira, continuando na referida comissão de serviço.
+Licenciado [nome], procurador da República no círculo judicial de Loures, em comissão de serviço na Inspecção-Geral da Administração Interna - transferido a seu pedido e colocado no círculo judicial de Vila Franca de Xira, continuando na referida comissão de serviço.
 
-Licenciado Luís Fernando Barateiro Afonso, procurador da República, em regime de destacamento, como auxiliar no círculo judicial do Porto, área de jurisdição criminal - colocado a seu pedido no círculo judicial do Funchal.
+Licenciado [nome], procurador da República, em regime de destacamento, como auxiliar no círculo judicial do Porto, área de jurisdição criminal - colocado a seu pedido no círculo judicial do Funchal.
 
-Licenciado José Joaquim Remísio Melhorado, procurador da República no círculo judicial de Gondomar - transferido a seu pedido e colocado no círculo judicial de Penafiel.
+Licenciado [nome], procurador da República no círculo judicial de Gondomar - transferido a seu pedido e colocado no círculo judicial de Penafiel.
 
-Licenciado Orlando Amorim Damas Barroso, procurador da República, em regime de destacamento, como auxiliar no círculo judicial de Lisboa, área de jurisdição cível - colocado a seu pedido no círculo judicial de Lisboa, área de jurisdição cível.
+Licenciado [nome], procurador da República, em regime de destacamento, como auxiliar no círculo judicial de Lisboa, área de jurisdição cível - colocado a seu pedido no círculo judicial de Lisboa, área de jurisdição cível.
 
-Licenciada Maria Ema Gabriel Cordeiro, procuradora da República no círculo judicial de Vila Franca de Xira - nomeada, em regime de destacamento, como auxiliar e colocada a seu pedido no círculo judicial do Porto.
+Licenciada [nome], procuradora da República no círculo judicial de Vila Franca de Xira - nomeada, em regime de destacamento, como auxiliar e colocada a seu pedido no círculo judicial do Porto.
 
-Licenciado João José Couto Pinto Bronze, procurador da República, em regime de destacamento, como auxiliar no círculo judicial de Guimarães - colocado a seu pedido no referido círculo judicial.
+Licenciado [nome], procurador da República, em regime de destacamento, como auxiliar no círculo judicial de Guimarães - colocado a seu pedido no referido círculo judicial.
 
-Licenciado Gabriel Rodrigues, procurador da República no círculo judicial do Funchal, nomeado - em regime de destacamento, como auxiliar e colocado a seu pedido no círculo judicial de Lisboa, área de jurisdição cível.
+Licenciado [nome], procurador da República no círculo judicial do Funchal, nomeado - em regime de destacamento, como auxiliar e colocado a seu pedido no círculo judicial de Lisboa, área de jurisdição cível.
 
-Licenciada Maria José Sequeira Carrilho, procuradora da República, em regime de destacamento, como auxiliar no círculo judicial de Lisboa, área de jurisdição laboral - colocada a seu pedido no círculo judicial de Lisboa, área de jurisdição laboral.
+Licenciada [nome], procuradora da República, em regime de destacamento, como auxiliar no círculo judicial de Lisboa, área de jurisdição laboral - colocada a seu pedido no círculo judicial de Lisboa, área de jurisdição laboral.
 
-Licenciada Ana Maria Carvalho Massena Carreiro, procuradora da República, em regime de destacamento, como auxiliar no círculo judicial de Loures - colocada a seu pedido no referido círculo judicial.
+Licenciada [nome], procuradora da República, em regime de destacamento, como auxiliar no círculo judicial de Loures - colocada a seu pedido no referido círculo judicial.
 
-Licenciada Olga Maria das Dores Coimbra, procuradora-adjunta na comarca de Coimbra, área de jurisdição criminal - promovida por concurso a procuradora da República e nomeada em regime de destacamento, como auxiliar e colocada no círculo judicial do Porto, área de jurisdição criminal.
+Licenciada [nome], procuradora-adjunta na comarca de Coimbra, área de jurisdição criminal - promovida por concurso a procuradora da República e nomeada em regime de destacamento, como auxiliar e colocada no círculo judicial do Porto, área de jurisdição criminal.
 
-Licenciado Fernando Manuel da Luz Gomes, procurador-adjunto na comarca de Cascais - promovido por antiguidade a procurador da República e colocado no Tribunal Administrativo e Fiscal do Funchal.
+Licenciado [nome], procurador-adjunto na comarca de Cascais - promovido por antiguidade a procurador da República e colocado no Tribunal Administrativo e Fiscal do Funchal.
 
-Licenciado Carlos Jorge Viegas de Jesus Ribeiro, procurador-adjunto na comarca de Cascais - promovido por concurso a procurador da República e colocado no círculo judicial de Lisboa.
+Licenciado [nome], procurador-adjunto na comarca de Cascais - promovido por concurso a procurador da República e colocado no círculo judicial de Lisboa.
 
-Licenciada Francisca Mónica Costa dos Santos, procuradora-adjunta na comarca de Lisboa, área de jurisdição cível - promovida por concurso a procuradora da República e colocada no círculo judicial do Porto, área de jurisdição laboral.
+Licenciada [nome], procuradora-adjunta na comarca de Lisboa, área de jurisdição cível - promovida por concurso a procuradora da República e colocada no círculo judicial do Porto, área de jurisdição laboral.
 
-Licenciado Jorge Humberto Gil Moreira do Rosário Teixeira, procurador-adjunto na comarca de Lisboa, área de jurisdição criminal - promovido por antiguidade a procurador da República e colocado no círculo judicial de Faro.
+Licenciado [nome], procurador-adjunto na comarca de Lisboa, área de jurisdição criminal - promovido por antiguidade a procurador da República e colocado no círculo judicial de Faro.
 
-Licenciado Manuel Soares Martins, procurador-adjunto na comarca de Lisboa - promovido por concurso a procurador da República e nomeado, em regime de destacamento, como auxiliar e colocado no círculo judicial de Vila Franca de Xira.
+Licenciado [nome], procurador-adjunto na comarca de Lisboa - promovido por concurso a procurador da República e nomeado, em regime de destacamento, como auxiliar e colocado no círculo judicial de Vila Franca de Xira.
 
-Licenciado Francisco Álvaro André de Mendonça Narciso, procurador-adjunto na comarca de Setúbal - promovido por concurso a procurador da República e nomeado, em regime de destacamento, como auxiliar e colocado no círculo judicial do Funchal.
+Licenciado [nome], procurador-adjunto na comarca de Setúbal - promovido por concurso a procurador da República e nomeado, em regime de destacamento, como auxiliar e colocado no círculo judicial do Funchal.
 
-Licenciada Palmira Bela Afonso da Silva Gil, procuradora-adjunta na comarca de Coimbra, Departamento de Investigação e Acção Penal - promovida por antiguidade a procuradora da República e colocada no círculo judicial de Gondomar.
+Licenciada [nome], procuradora-adjunta na comarca de Coimbra, Departamento de Investigação e Acção Penal - promovida por antiguidade a procuradora da República e colocada no círculo judicial de Gondomar.
 
-Licenciado José António Barradas Fonte Santa, procurador-adjunto na comarca de Lisboa - transferido a seu pedido e colocado na comarca de Cascais.
+Licenciado [nome], procurador-adjunto na comarca de Lisboa - transferido a seu pedido e colocado na comarca de Cascais.
 
-Licenciada Maria da Conceição Liberato Serra Caetano Gersão Ventura, procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Coimbra - colocada a seu pedido na referida comarca.
+Licenciada [nome], procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Coimbra - colocada a seu pedido na referida comarca.
 
-Licenciado João Pires Cardoso Alves, procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Lisboa, área de jurisdição cível - colocado a seu pedido na comarca de Lisboa, área de jurisdição cível.
+Licenciado [nome], procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Lisboa, área de jurisdição cível - colocado a seu pedido na comarca de Lisboa, área de jurisdição cível.
 
-Licenciado Mário Gomes Silveira, procurador-adjunto na comarca de Santarém - transferido a seu pedido e colocado na comarca de Loulé.
+Licenciado [nome], procurador-adjunto na comarca de Santarém - transferido a seu pedido e colocado na comarca de Loulé.
 
-Licenciado Alberto Figueiras de Campos, procurador-adjunto na comarca de Peso da Régua - transferido a seu pedido e colocado na comarca de Vila Real.
+Licenciado [nome], procurador-adjunto na comarca de Peso da Régua - transferido a seu pedido e colocado na comarca de Vila Real.
 
-Licenciada Constança Maria Teixeira Dias de Meneses Almeida Guerra, procuradora-adjunta na comarca de Santa Comba Dão - transferida a seu pedido e colocada na comarca de Albergaria-a-Velha.
+Licenciada [nome], procuradora-adjunta na comarca de Santa Comba Dão - transferida a seu pedido e colocada na comarca de Albergaria-a-Velha.
 
-Licenciada Maria Manuela Maurício Neto, procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Lisboa, área de jurisdição cível - colocada a seu pedido na comarca de Lisboa, área de jurisdição cível.
+Licenciada [nome], procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Lisboa, área de jurisdição cível - colocada a seu pedido na comarca de Lisboa, área de jurisdição cível.
 
-Licenciada Ana Paula Salgueiro Ferreira, procuradora-adjunta na comarca de Albufeira - transferida a seu pedido e colocada na comarca de Lisboa, área de jurisdição criminal.
+Licenciada [nome], procuradora-adjunta na comarca de Albufeira - transferida a seu pedido e colocada na comarca de Lisboa, área de jurisdição criminal.
 
-Licenciado José António Lopes Ranito, procurador-adjunto, em regime de destacamento, como auxiliar nas comarcas agregadas de Fronteira/Avis - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Lisboa, área de jurisdição cível.
+Licenciado [nome], procurador-adjunto, em regime de destacamento, como auxiliar nas comarcas agregadas de Fronteira/Avis - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Lisboa, área de jurisdição cível.
 
-Licenciada Ana Helena Pires Costa de Bastos Monteiro, procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Alijó - nomeada, em regime de destacamento, como auxiliar e colocada, por conveniência de serviço, na comarca de Peso da Régua.
+Licenciada [nome], procuradora-adjunta, em regime de destacamento, como auxiliar na comarca de Alijó - nomeada, em regime de destacamento, como auxiliar e colocada, por conveniência de serviço, na comarca de Peso da Régua.
 
-Licenciado Luís Filipe Cabral Almiro Pinto Ferreira, procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Idanha-a-Nova - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Santa Comba Dão.
+Licenciado [nome], procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Idanha-a-Nova - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Santa Comba Dão.
 
-Licenciado Carlos Rodrigo Pereira Fraga Figueiredo, procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Moura - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Santarém.
+Licenciado [nome], procurador-adjunto, em regime de destacamento, como auxiliar na comarca de Moura - nomeado, em regime de destacamento, como auxiliar e colocado, por conveniência de serviço, na comarca de Santarém.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 
@@ -174,6 +176,6 @@ Prazo para aceitação da nomeação: cinco dias para os magistrados deslocados 
 
 Os magistrados deslocados entre as Regiões Autónomas e o continente terão 15 dias.
 
-A licenciada Maria Paula Horta da Costa Pereira terá para o efeito cinco dias.
+A licenciada [nome] terá para o efeito cinco dias.
 
 3 de Setembro de 2001. - O Secretário, Jorge Albino Alves Costa.

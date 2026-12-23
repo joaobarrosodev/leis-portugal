@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1938636:por
 title: Deliberação n.º 463/2014
 short_title: null
-summary: Deliberação do conselho diretivo que determina a pena de demissão à assistente operacional Cláudia Sofia César Augusto
-  Lemos
+summary: Deliberação do conselho diretivo que determina a pena de demissão à assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 463/2014
 
-Por deliberação de 16 de dezembro de 2013 do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., na sequência do Processo Disciplinar n.º 4/ARSN/12, foi aplicada a pena de demissão a Cláudia Sofia César Augusto Lemos, assistente operacional no Agrupamento de Centros de Saúde do Grande Porto VII - Gaia, nos termos da alínea d) do n.º 1 do artigo 9.º, do n.º 5 do artigo 10.º e do artigo 18.º do Estatuto Disciplinar dos Trabalhadores Que Exercem Funções Públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9 de setembro.
+Por deliberação de 16 de dezembro de 2013 do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., na sequência do Processo Disciplinar n.º 4/ARSN/12, foi aplicada a pena de demissão a [nome], assistente operacional no Agrupamento de Centros de Saúde do Grande Porto VII - Gaia, nos termos da alínea d) do n.º 1 do artigo 9.º, do n.º 5 do artigo 10.º e do artigo 18.º do Estatuto Disciplinar dos Trabalhadores Que Exercem Funções Públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9 de setembro.
 
 17-02-2014. - O Vogal do Conselho Diretivo, Ponciano Manuel Castanheira de Oliveira.
 

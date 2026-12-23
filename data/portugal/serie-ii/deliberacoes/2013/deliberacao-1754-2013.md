@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1584646:por
 title: Deliberação n.º 1754/2013
 short_title: null
-summary: Eleição do presidente do Conselho Geral - Doutor Carlos Lopes
+summary: Eleição do presidente do Conselho Geral - Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 1754/2013
 
-Considerando os termos do artigo 4.º do Regimento do Conselho Geral foi eleito para Presidente do Conselho Geral o Doutor Carlos Alberto Pinto Lopes.
+Considerando os termos do artigo 4.º do Regimento do Conselho Geral foi eleito para Presidente do Conselho Geral o Doutor [nome].
 
-Considerando os termos do artigo 5.º do Regimento do Conselho Geral, foi nomeada secretária do Conselho Geral, Ana Margarida Duarte Salvado Pereira, técnica superior do ISCTE-IUL.
+Considerando os termos do artigo 5.º do Regimento do Conselho Geral, foi nomeada secretária do Conselho Geral, [nome], técnica superior do ISCTE-IUL.
 
 13 de setembro de 2013. - O Presidente do Conselho Geral, Carlos Lopes.
 

@@ -4,8 +4,7 @@ id: pt:dre:896310:por
 title: Declaração de Rectificação n.º 1811/2011
 short_title: null
 summary: Rectifica-se o despacho n.º 13830/2011, publicado no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de
-  2011, relativo à contratação como professora associada, em funções públicas por tempo indeterminado, da Prof. Doutora Maria
-  João da Silva Baila Madeira Antunes - DRH01-10-216
+  2011, relativo à contratação como professora associada, em funções públicas por tempo indeterminado, da Prof. [nome] - DRH01-10-216
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1811/2011
 
-Rectifica-se o despacho n.º 13830/2011, publicado no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de 2011, relativo à contratação como professora associada, em funções públicas por tempo indeterminado, da Prof. Doutora Maria João da Silva Baila Madeira Antunes:
+Rectifica-se o despacho n.º 13830/2011, publicado no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de 2011, relativo à contratação como professora associada, em funções públicas por tempo indeterminado, da Prof. [nome]:
 
 Assim, onde se lê «contratada em funções públicas por tempo indeterminado em período experimental» deve ler-se «contratada em funções públicas por tempo indeterminado, em regime de tenure».
 

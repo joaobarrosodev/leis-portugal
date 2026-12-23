@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2599,7 +2601,7 @@ b) Quando o Município proferir decisão em sentido contrário.
 
 1 - Os litígios de consumo entre o Município, como entidade gestora, e os utilizadores finais estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos do Consumo da Região de Coimbra (sito na Avenida Fernão de Magalhães n.º 240.º, 1.º, 3000-172 Coimbra, contacto telefónico 239821690, e endereço de correio eletrónico: geral@cacrc.pt).
+2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos do Consumo da Região de Coimbra (sito na Avenida Fernão de Magalhães n.º 240.º, 1.º, 3000-172 Coimbra, contacto telefónico [número], e endereço de correio eletrónico: geral@cacrc.pt).
 
 3 - Quando as partes, em caso de litígio resultante do presente serviço de gestão de águas optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se no seu decurso os prazos previstos nos números 1 e 4 do artigo 10.º da Lei dos Serviços Públicos Essenciais, aprovada pela [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 

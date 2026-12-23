@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ e) Outra experiência profissional relevante.
 
 6 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 
-7 - A apresentação das candidaturas pode ser feita directamente nos serviços da Escola Superior de Tecnologia da Saúde do Porto ou enviadas, por correio registado, para a Escola Superior de Tecnologia da Saúde do Porto, concurso de professor-adjunto em Terapêutica da Fala, grupo disciplinar de Patologia da Comunicação e Intervenção Terapêutica na Deficiência Mental, Rua de João de Oliveira Ramos, 87, 4000-294 Porto.
+7 - A apresentação das candidaturas pode ser feita directamente nos serviços da Escola Superior de Tecnologia da Saúde do Porto ou enviadas, por correio registado, para a Escola Superior de Tecnologia da Saúde do Porto, concurso de professor-adjunto em Terapêutica da Fala, grupo disciplinar de Patologia da Comunicação e Intervenção Terapêutica na Deficiência Mental, Rua [morada], [morada] Porto.
 
 14 de Março de 2002. - A Directora, Maria Carolina S. T. Costa e Silva.

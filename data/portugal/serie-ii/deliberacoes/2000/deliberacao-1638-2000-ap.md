@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1638/2000 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 29 de Maio de 2000:
 
-Dr. Paulo Alexandre Arroja de Almeida - nomeado, precedendo concurso externo de provimento, por urgente conveniência de serviço, assistente de psiquiatria, com efeitos a 1 de Junho de 2000, a que corresponde o escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, em regime de exclusividade (quarenta e duas horas semanais).
+Dr. [nome] - nomeado, precedendo concurso externo de provimento, por urgente conveniência de serviço, assistente de psiquiatria, com efeitos a 1 de Junho de 2000, a que corresponde o escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, em regime de exclusividade (quarenta e duas horas semanais).
 
-Dr.ª Sílvia Alexandra Albuquerque Castro - nomeada, precedendo concurso externo de provimento, por urgente conveniência de serviço, assistente de psiquiatria, com efeitos a 1 de Junho de 2000, a que corresponde o escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, em regime de exclusividade (quarenta e duas horas semanais).
+Dr.ª [nome] - nomeada, precedendo concurso externo de provimento, por urgente conveniência de serviço, assistente de psiquiatria, com efeitos a 1 de Junho de 2000, a que corresponde o escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, em regime de exclusividade (quarenta e duas horas semanais).
 
 30 de Agosto de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

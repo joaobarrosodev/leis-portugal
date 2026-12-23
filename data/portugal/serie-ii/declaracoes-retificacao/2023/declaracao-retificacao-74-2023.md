@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 14004/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14004-2022-204311513), de 5 de dezembro, retifica-se que, no sumário, onde se lê:
 
-«Contrato como professores associados dos doutores Maria Melo e Paulo Cardoso, na sequência de concurso interno de promoção na área de Psicologia Educacional.»
+«Contrato como professores associados dos doutores [nome], na sequência de concurso interno de promoção na área de Psicologia Educacional.»
 
 deve ler-se:
 
-«Contrato como professores associados dos doutores Madalena Melo e Paulo Cardoso, na sequência de concurso interno de promoção na área de Psicologia da Educação.»
+«Contrato como professores associados dos doutores [nome], na sequência de concurso interno de promoção na área de Psicologia da Educação.»
 
 07/12/2022. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

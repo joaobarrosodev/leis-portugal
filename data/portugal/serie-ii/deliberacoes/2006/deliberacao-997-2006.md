@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 A firma Véris Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Diclover, Comprimido Revestido a 50 mg, concedida em 3 de Agosto de 1996, consubstanciada na autorização com os registos n.os 4617098, 4617197, 2421394 e 2421295; e
+Diclover, Comprimido Revestido a 50 mg, concedida em 3 de Agosto de 1996, consubstanciada na autorização com os registos n.os 4617098, 4617197, 2421394 e [número]; e
 
-Diclover Retard, Cápsula de Libertação Prolongada a 100 mg, concedida em 7 de Outubro de 1997, consubstanciada na autorização com os registos n.os 4726196 e 2578094;
+[nome], Cápsula de Libertação Prolongada a 100 mg, concedida em 7 de Outubro de 1997, consubstanciada na autorização com os registos n.os 4726196 e 2578094;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofício de 21 de Março de 2006.
 
@@ -98,4 +100,4 @@ Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Ad
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 
-20 de Abril de 2006. - O Conselho de Administração: Vasco Maria, presidente - Hélder Mota Filipe, Vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves, vogal - Fernando Bello, vogal.
+20 de Abril de 2006. - O Conselho de Administração: Vasco Maria, presidente - [nome], Vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves, vogal - Fernando Bello, vogal.

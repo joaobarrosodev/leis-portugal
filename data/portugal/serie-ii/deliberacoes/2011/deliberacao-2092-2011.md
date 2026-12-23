@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2092/2011
 
-A Junta de Freguesia da Maia, no uso da sua competência e para os efeitos previstos no n.º 4, do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna público que na reunião de 13 de Abril de 2011, deliberou, por unanimidade, proceder à alteração da posição remuneratória, como medida gestionária, da funcionária Assistente Técnica, Carla Susana Martins Pereira Dessai.
+A Junta de Freguesia da Maia, no uso da sua competência e para os efeitos previstos no n.º 4, do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna público que na reunião de 13 de Abril de 2011, deliberou, por unanimidade, proceder à alteração da posição remuneratória, como medida gestionária, da funcionária Assistente Técnica, [nome].
 
 Fundamentação:
 

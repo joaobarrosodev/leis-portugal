@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,20 +152,20 @@ l) Lista completa da documentação apresentada.
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Maria Ana Carvalho Viana Baptista, professora-coordenadora do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
+Presidente - Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais:
 
-José Manuel Nunes Leitão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+[nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Paulo Jorge dos Santos Gonçalves Ferreira, professor catedrático da Universidade de Aveiro.
+[nome], professor catedrático da Universidade de Aveiro.
 
-Paulo da Costa Luís da Fonseca Pinto, professor associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+[nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-José Manuel Proença Cameira, professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
 
-Carlos Eduardo Meneses Ribeiro, professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
 
-Suplente - Arnaldo Joaquim Castro Abrantes, professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
+Suplente - [nome], professor-coordenador do Instituto Superior de Engenharia, de Lisboa, do Instituto Politécnico de Lisboa.
 
 31 de Agosto de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

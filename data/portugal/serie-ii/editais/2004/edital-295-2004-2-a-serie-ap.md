@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Proposta de Plano Estratégico Museológico para o Concelho de Arruda dos Vinhos
 
 Introdução
 
-A Câmara Municipal de Arruda dos Vinhos pretende colocar em curso a organização e desenvolvimento de três museus no concelho. O museu municipal que procurará reflectir os antepassados e a realidade concelhia, o Museu da Vinha e do Vinho dada a importância deste sector no concelho e o Museu Irene Lisboa em homenagem à escritora natural de Arruda dos Vinhos.
+A Câmara Municipal de Arruda dos Vinhos pretende colocar em curso a organização e desenvolvimento de três museus no concelho. O museu municipal que procurará reflectir os antepassados e a realidade concelhia, o Museu da Vinha e do Vinho dada a importância deste sector no concelho e o Museu [nome] em homenagem à escritora natural de Arruda dos Vinhos.
 
 O programa operativo de gestão estratégica para o concelho de Arruda dos Vinhos estabelece um conjunto de linhas estratégicas para o desenvolvimento equilibrado do concelho de Arruda dos Vinhos, do ponto de vista da estrutura urbana e da sua afirmação no espaço regional e nacional.
 
@@ -178,7 +180,7 @@ Os museus devem ser entendidos como instrumentos de desenvolvimento e, neste sen
 
 Rede municipal de museus
 
-O Sector Cultural da Câmara Municipal de Arruda dos Vinhos propõe a criação de uma rede municipal de museus com a integração do museu municipal, Museu da Vinha e do Vinho e Museu Irene Lisboa, salvaguardando a possibilidade de existirem outros museus futuramente. Arruda dos Vinhos é detentora de um património natural e cultural inigualável.
+O Sector Cultural da Câmara Municipal de Arruda dos Vinhos propõe a criação de uma rede municipal de museus com a integração do museu municipal, Museu da [nome], salvaguardando a possibilidade de existirem outros museus futuramente. Arruda dos Vinhos é detentora de um património natural e cultural inigualável.
 
 O museu municipal será composto por uma estrutura museológica polinucleada que identifique e restitui à população local o património natural e histórico-cultural do concelho de Arruda dos Vinhos. O Núcleo arqueológico, onde a história de formação do concelho desde a pré-história até às invasões francesas e a restauração do concelho em 1898 são matéria de grande investigação e recolha que deverá ser devolvida aos arrudenses e seus visitantes. Por outro lado, o núcleo de arte sacra onde todo o espólio religioso que existe no concelho deve estar retratado e exposto com a segurança que lhe é devido, pois tratam-se de bens históricos, religiosos e muitíssimo valiosos. A etnografia deverá, também, possuir um núcleo específico que aprofunde todas as artes e culturas associadas ao saber-fazer dos nossos antepassados. Está proposto, nas instalações da galeria municipal no Palácio do Morgado, a existência de oficinas de trabalho artesanal ao vivo.
 
@@ -188,9 +190,9 @@ O Museu da Vinha e do Vinho será constituído pelo núcleo da vinha e do vinho,
 
 O Museu da Vinha e do Vinho não se deve esgotar pelas suas instalações, devendo ser desenvolvido, em parceria com todos os produtores e possuidores de imóveis de interesse cultural para este sector, uma rota municipal de adegas vinícolas.
 
-O Museu Irene Lisboa, cujo desenvolvimento está a cargo da Junta de Freguesia de Arranhó (com a qual se fará um protocolo de cooperação), será criado de raiz na sede de freguesia de Arranhó (naturalidade da escritora) e composto por um núcleo museológico fotográfico, um centro de documentação Irene Lisboa e o núcleo da vida e obra da escritora e uma extensão da biblioteca municipal. Irene Lisboa nasceu em Arruda dos Vinhos em 1892 e foi uma das grandes escritoras portuguesas do século XX, em Portugal. Com os pseudónimos Manuel Soares (obras de cariz pedagógico) e José Falco (obras publicadas entre 1936 e 1940), Irene do Céu Vieira Lisboa mereceu, de todas as escritoras suas contemporâneas, o maior reconhecimento crítico de José Régio, João Gaspar Simões e Vitorino Nemésio. No entanto, a sua obra nunca atingiu grande popularidade junto do grande público.
+O Museu [nome], cujo desenvolvimento está a cargo da Junta de Freguesia de Arranhó (com a qual se fará um protocolo de cooperação), será criado de raiz na sede de freguesia de Arranhó (naturalidade da escritora) e composto por um núcleo museológico fotográfico, um centro de documentação [nome] e o núcleo da vida e obra da escritora e uma extensão da biblioteca municipal. [nome] nasceu em Arruda dos Vinhos em 1892 e foi uma das grandes escritoras portuguesas do século XX, em Portugal. Com os pseudónimos [nome] (obras de cariz pedagógico) e [nome] (obras publicadas entre 1936 e 1940), [nome] mereceu, de todas as escritoras suas contemporâneas, o maior reconhecimento crítico de [nome], [nome]. No entanto, a sua obra nunca atingiu grande popularidade junto do grande público.
 
-Apostada em contribuir para o reconhecimento, por parte dos arrudenses, a esta escritora, decidiu a Câmara apoiar a Junta de Freguesia de Arranhó e criar um museu em sua homenagem, a par de outras actividades que já vêem sendo desenvolvidas há alguns anos. No museu deverá estar patente uma exposição da vida e obra de Irene Lisboa, acompanhada por uma componente de imagens fotográficas. Por outro lado, a literatura terá de ser uma vertente muito marcante neste espaço, pelo que se prevê aqui uma extensão da biblioteca municipal.
+Apostada em contribuir para o reconhecimento, por parte dos arrudenses, a esta escritora, decidiu a Câmara apoiar a Junta de Freguesia de Arranhó e criar um museu em sua homenagem, a par de outras actividades que já vêem sendo desenvolvidas há alguns anos. No museu deverá estar patente uma exposição da vida e obra de [nome], acompanhada por uma componente de imagens fotográficas. Por outro lado, a literatura terá de ser uma vertente muito marcante neste espaço, pelo que se prevê aqui uma extensão da biblioteca municipal.
 
 Considerações finais
 

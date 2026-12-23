@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Declaração de rectificação n.º 517/2010
 
-Por ter sido publicada com inexactidão a portaria n.º 50/2010, no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2167, rectifica-se que onde se lê «José Coelho Duarte Alves» deve ler-se «António José Coelho Duarte Alves».
+Por ter sido publicada com inexactidão a portaria n.º 50/2010, no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2167, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 5 de Março de 2010. - O Chefe de Gabinete do Ministro da Justiça, Nuno Fernando Teixeira Ferreira da Silva.
 

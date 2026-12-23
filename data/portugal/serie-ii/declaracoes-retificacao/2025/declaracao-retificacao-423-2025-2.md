@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 423/2025/2
 
-Por ter saído com inexatidão o Despacho n.º 4417/2025, publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, retifica-se que onde se lê «dou posse do cargo de diretora adjunta do Agrupamento, à professora do quadro de zona pedagógica, Telma Cristina Martinho Marques» deve ler-se «dou posse no cargo de ajunta da diretora, à professora do quadro de zona pedagógica, Telma Cristina Martinho Marques».
+Por ter saído com inexatidão o Despacho n.º 4417/2025, publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, retifica-se que onde se lê «dou posse do cargo de diretora adjunta do Agrupamento, à professora do quadro de zona pedagógica, [nome]» deve ler-se «dou posse no cargo de ajunta da diretora, à professora do quadro de zona pedagógica, [nome]».
 
 15 de abril de 2025. - A Diretora do Agrupamento, Isabel Maria Fernandes da Silva.
 

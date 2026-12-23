@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:880805:por
 title: Portaria n.º 456/2013
 short_title: null
-summary: Promoção ao posto imediato do TCOR TPAA Rui Roque
+summary: Promoção ao posto imediato do TCOR TPAA [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TPAA
 
 Coronel:
 
-TCOR TPAA Q 043323-D Rui Alberto Gomes Bento Roque - GCEMFA
+TCOR TPAA Q [número] [nome] - GCEMFA
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA 047950-A Joaquim Antunes Pereira, ocorrida em 10 de dezembro de 2012.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA [número] [nome], ocorrida em 10 de dezembro de 2012.
 
 Conta a antiguidade desde 24 de dezembro de 2012.
 

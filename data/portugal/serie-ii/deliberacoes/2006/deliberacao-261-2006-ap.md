@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 261/2006 - AP. - Por deliberação do conselho de administração do Centro de Hospitalar de Vila Nova de Gaia de 11 de Janeiro de 2006:
 
-José Pedro Oliveira Pinto Brandão - nomeado assistente de cirurgia vascular, em regime de trabalho de tempo completo, 2.º escalão, índice 130, com efeitos a 11 de Janeiro de 2006.
+[nome] - nomeado assistente de cirurgia vascular, em regime de trabalho de tempo completo, 2.º escalão, índice 130, com efeitos a 11 de Janeiro de 2006.
 
-Maria de Fátima Oliveira dos Santos Poças - nomeada assistente de pediatria, em regime de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 11 de Janeiro de 2006.
+[nome] - nomeada assistente de pediatria, em regime de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 11 de Janeiro de 2006.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

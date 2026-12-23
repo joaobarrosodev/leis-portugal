@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,15 +174,15 @@ CF=(3a+4b+3c+3d+3e+2f+2g)/20
 
 12 - O júri terá a seguinte constituição:
 
-Presidente - Maria Lisete Borges de Meneses Parreira de Bruges, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
-1.º vogal efectivo - Cidália de Fátima Cabral Frias, professora-adjunta.
+1.º vogal efectivo - [nome], professora-adjunta.
 
-2.º vogal efectivo - Maria Manuela Reis Amorim Borges, professora-adjunta.
+2.º vogal efectivo - [nome], professora-adjunta.
 
-1.º vogal suplente - Maria Filomena Vieira Brito de Azevedo Vieira Gomes, professora-adjunta.
+1.º vogal suplente - [nome], professora-adjunta.
 
-2.º vogal suplente - Maria Luísa Santos Bettencourt, professora-adjunta.
+2.º vogal suplente - [nome], professora-adjunta.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

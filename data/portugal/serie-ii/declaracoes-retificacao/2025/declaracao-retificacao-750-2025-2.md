@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,14 +89,14 @@ Por ter saído com inexatidão o Aviso (extrato) n.º 13800/2025, publicado no D
 
 | Nome | Posição remuneratória | Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Alexandrina Barroso Silva de Carvalho | 1.ª | 7 | 06-03-2025 |
+| [nome] | 1.ª | 7 | 06-03-2025 |
 
 deve ler-se:
 
 | Nome | Posição remuneratória | Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Alexandrina Barroso Silva de Carvalho | 2.ª | 8 | 06-03-2025 |
+| [nome] | 2.ª | 8 | 06-03-2025 |
 
-4 de agosto de 2025. - O Chefe da Repartição de Militarizados e Civis, Paulo Jorge Mateus, Capitão-de-Mar-e-Guerra.
+4 de agosto de 2025. - O Chefe da Repartição de Militarizados e Civis, [nome], Capitão-de-Mar-e-Guerra.
 
 319414886

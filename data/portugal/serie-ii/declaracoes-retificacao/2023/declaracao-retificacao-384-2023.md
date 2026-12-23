@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ b. Módulo ao ar livre em piso de cimento de 3 m x 3 m - (euro) 420,00 + IVA
 
 c. Frente suplementar - (euro) 120,00 + IVA
 
-d) Os preços de renda dos espaços do Setor Agro-Pecuário AMAR a TERRA são os seguintes:
+d) Os preços de renda dos espaços do Setor [nome] a TERRA são os seguintes:
 
 a. Stand coberto de 3 m x 3 m - (euro) 380,00 + IVA
 
@@ -198,7 +200,7 @@ b. Módulo ao ar livre em piso de cimento de 3 m x 3 m - (euro) 420,00 + IVA
 
 c. Frente suplementar - (euro) 120,00 + IVA
 
-d) Os preços de renda dos espaços do Setor Agro-Pecuário AMAR a TERRA são os seguintes:
+d) Os preços de renda dos espaços do Setor [nome] a TERRA são os seguintes:
 
 a. Stand coberto de 3 m x 3 m - (euro) 380,00 + IVA
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1738327:por
 title: Regulamento n.º 415/2008
 short_title: null
-summary: Regulamento do Espaço Internet de Casas do Soeiro
+summary: Regulamento do Espaço Internet de Casas [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 # Regulamento n.º 415/2008
 
-José Francisco Gomes Monteiro, Presidente da Câmara Municipal de Celorico da Beira, torna público que, para efeitos do disposto na alínea a) do n.º 7 do artigo 64.º e na alínea a) do n.º 2 do artigo 53.º da Lei 169/99, de 18 Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, por deliberação da Câmara Municipal de 18 de Junho de 2008 e da Assembleia Municipal de Celorico da Beira, em sessão ordinária de 30 de Junho de 2008, foi aprovado o Regulamento do Espaço Internet de Casas Do Soeiro, que se publica em anexo.
+José Francisco Gomes Monteiro, Presidente da Câmara Municipal de Celorico da Beira, torna público que, para efeitos do disposto na alínea a) do n.º 7 do artigo 64.º e na alínea a) do n.º 2 do artigo 53.º da Lei 169/99, de 18 Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, por deliberação da Câmara Municipal de 18 de Junho de 2008 e da Assembleia Municipal de Celorico da Beira, em sessão ordinária de 30 de Junho de 2008, foi aprovado o Regulamento do Espaço Internet de Casas Do [nome], que se publica em anexo.
 
 11 de Julho de 2008. - O Presidente da Câmara, José Francisco Gomes Monteiro.
 
-Regulamento do Espaço Internet de Casas do Soeiro
+Regulamento do Espaço Internet de Casas [nome]
 
 ###### Artigo 1.º — Âmbito de aplicações gerais
 
-O Espaço Internet de Casas do Soeiro, adiante designado por EI, constitui um espaço público de acesso gratuito a Tecnologias de Informação e Comunicação (TIC) e serviços, tendo como objectivo massificar e generalizar a sua utilização contribuindo para o combate à info-exclusão, designadamente no que concerne à utilização da Internet e novas tecnologias.
+O Espaço Internet de Casas [nome], adiante designado por EI, constitui um espaço público de acesso gratuito a Tecnologias de Informação e Comunicação (TIC) e serviços, tendo como objectivo massificar e generalizar a sua utilização contribuindo para o combate à info-exclusão, designadamente no que concerne à utilização da Internet e novas tecnologias.
 
 ###### Artigo 2.º — Gestão e Coordenação do Espaço
 
@@ -122,7 +124,7 @@ Promove na sua intervenção acções de animação e interacção com os restan
 
 ###### Artigo 3.º — Local e horário de funcionamento
 
-1 - O EI de Casas do Soeiro está instalado no edifício da Junta de freguesia, largo do Terreiro, R/ch, 6360-220 Casas do Soeiro, funcionando todos os dias (excepto Feriados Nacionais e Municipal) nos seguintes horários: Segundas, Terças, Quartas, Quintas, Sextas, Sábados e Domingos: das 14:00 Horas às 22:00 Horas.
+1 - O [nome] está instalado no edifício da Junta de freguesia, largo do Terreiro, R/ch, 6360-220 Casas do Soeiro, funcionando todos os dias (excepto Feriados Nacionais e Municipal) nos seguintes horários: Segundas, Terças, Quartas, Quintas, Sextas, Sábados e Domingos: das 14:00 Horas às 22:00 Horas.
 
 2 - Estes horários podem ser alterados pontualmente ou estruturalmente de acordo com o n.º 2 do artigo 2.º
 

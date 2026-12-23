@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2234/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 13838/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, onde se lê "Foi a Licenciada Isabel Maria Rocha Abreu...", deve ler-se "Foi a Mestre Isabel Maria Rocha Abreu...".
+Por ter saído com inexactidão o despacho (extracto) n.º 13838/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, onde se lê "Foi a Licenciada [nome]...", deve ler-se "Foi a Mestre [nome]...".
 
 (Não carece de verificação prévia do Tribunal de Contas)
 

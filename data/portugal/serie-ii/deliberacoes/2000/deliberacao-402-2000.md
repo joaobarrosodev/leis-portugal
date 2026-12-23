@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 402/2000. - Por deliberação de 14 de Março de 2000 do conselho directivo:
 
-José Luís Fialho Duarte Banha, que se encontra a estagiar na carreira técnica superior, com contrato administrativo de provimento, neste Centro Regional - nomeado defintivamente na categoria de técnico superior de 2.ª classe, por isenção de estágio. A presente deliberação produz efeitos a 10 de Fevereiro de 1999 e revoga e substitui na parte referente ao ora nomeado a deliberação de 9 de Fevereiro de 1999, que nomeou estagiário da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 110, de 12 de Maio de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], que se encontra a estagiar na carreira técnica superior, com contrato administrativo de provimento, neste Centro Regional - nomeado defintivamente na categoria de técnico superior de 2.ª classe, por isenção de estágio. A presente deliberação produz efeitos a 10 de Fevereiro de 1999 e revoga e substitui na parte referente ao ora nomeado a deliberação de 9 de Fevereiro de 1999, que nomeou estagiário da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 110, de 12 de Maio de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

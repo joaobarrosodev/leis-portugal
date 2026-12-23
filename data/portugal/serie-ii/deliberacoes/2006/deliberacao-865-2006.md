@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 865/2006
 
-Deliberação n.º 865/2006. - A firma Generis Farmacêutica, S. A., titular da autorização de introdução no mercado (AIM) do medicamento Alfuzosina Fenbac 5 mg Comprimidos de Libertação Prolongada, concedida em 17 de Novembro de 2004, consubstanciada na autorização com os registos n.os 5257084 e 5257183, requereu ao INFARMED a revogação da mesma, conforme ofício de 3 de Abril de 2006.
+Deliberação n.º 865/2006. - A firma Generis Farmacêutica, S. A., titular da autorização de introdução no mercado (AIM) do medicamento [nome] 5 mg Comprimidos de Libertação Prolongada, concedida em 17 de Novembro de 2004, consubstanciada na autorização com os registos n.os 5257084 e 5257183, requereu ao INFARMED a revogação da mesma, conforme ofício de 3 de Abril de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

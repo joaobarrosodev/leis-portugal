@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1146,7 +1148,7 @@ b) Sala Business, pressupõe a utilização de um gabinete com todos os pontos d
 
 a) Funcionários públicos de outros concelhos que estejam em teletrabalho e pretendam realizar o seu trabalho à distância. O período de permanência pode ir até 3 anos, com possibilidade de renovação.
 
-b) Coworker Projet - quem pretende desenvolver um projeto e opta por usufruir de um espaço equipado e pertencer a uma rede de contactos. O período de permanência pode ir até 2 anos;
+b) Coworker [nome] - quem pretende desenvolver um projeto e opta por usufruir de um espaço equipado e pertencer a uma rede de contactos. O período de permanência pode ir até 2 anos;
 
 c) Coworker Business - para empresas que se encontram em fase de arranque ou em processo de desenvolvimento dos seus negócios. O período de permanência pode ir até 3 anos;
 
@@ -1164,7 +1166,7 @@ b) Por carta enviada para o Município de Alfândega da Fé para a morada Largo 
 
 c) Por correio eletrónico para o e-mail economia@cm-alfandegadafe.pt.
 
-2 - A candidatura a Coworker Projet não pressupõe que tenha atividade empresarial aberta.
+2 - A candidatura a Coworker [nome] não pressupõe que tenha atividade empresarial aberta.
 
 3 - A candidatura a Coworker Business destina -se a quem preencha os seguintes requisitos:
 
@@ -1188,7 +1190,7 @@ c) Por correio eletrónico para o e-mail economia@cm-alfandegadafe.pt.
 
 ###### Artigo C-15.º — Formalização das Candidaturas
 
-1 - As candidaturas às modalidades Coworker Projet e Coworker Business são formalizadas através do preenchimento de formulário próprio para o efeito, que estará disponível para download no site institucional do Município de Alfândega da Fé e a sua entrega pode ser efetuada nos seguintes termos:
+1 - As candidaturas às modalidades Coworker [nome] e Coworker Business são formalizadas através do preenchimento de formulário próprio para o efeito, que estará disponível para download no site institucional do Município de Alfândega da Fé e a sua entrega pode ser efetuada nos seguintes termos:
 
 a) Em papel presencialmente junto dos serviços de atendimento do Município de Alfândega da Fé ou da Equipa Multidisciplinar + Economia;
 
@@ -1218,7 +1220,7 @@ f) Outra documentação considerada relevante e solicitada no formulário de can
 
 ###### Artigo C-16.º — Critérios de seleção das candidaturas
 
-Os critérios de seleção para Coworker Projet e Cowork Business são:
+Os critérios de seleção para Coworker [nome] e Cowork Business são:
 
 a) Desenvolvimento de Projeto de Investimento de Interesse Municipal (PIIM), previsto no Título IV da Parte B do presente Código - 5 pontos;
 
@@ -1292,7 +1294,7 @@ a) Termo de aceitação, formatado em função da natureza da solicitação, di�
 
 b) Termo de aceitação, formatado em função da natureza da solicitação, diária, semanal, mensal ou anual para funcionários públicos de outros concelhos em teletrabalho;
 
-c) Contrato celebrado com o Município de Alfândega da Fé, no âmbito das modalidades Coworker Projet e CoworkerBusiness.
+c) Contrato celebrado com o Município de Alfândega da Fé, no âmbito das modalidades [nome].
 
 2 - As presentes normas fazem parte integrante dos termos de aceitação e contrato referidos no número anterior, e é aceite pelo Coworker, que o rubrica e assina, obrigando -se a cumpri-lo nos seus precisos termos.
 
@@ -1394,13 +1396,13 @@ i) Incrementar networking, entre os stakeholders do concelho e da região;
 
 j) Fomentar a parceria com entidades locais, regionais e nacionais, pela importância para a estruturação da oferta e pela vantagem gerada pelo efeito sinérgico;
 
-k) Gerar desenvolvimento pela via do turismo, apoiando e beneficiando dinâmicas geradoras de fluxos de visitantes e turistas com destaque para a Festa da Cereja, as Festas do Martir S. Sebastião, a Festa da Montanha (Sambade), bem como outras épocas festivas de relevância para a dinamização da gastronomia e ainda os fins-de-semana gastronómicos;
+k) Gerar desenvolvimento pela via do turismo, apoiando e beneficiando dinâmicas geradoras de fluxos de visitantes e turistas com destaque para a Festa da Cereja, as Festas do [nome], a Festa da Montanha (Sambade), bem como outras épocas festivas de relevância para a dinamização da gastronomia e ainda os fins-de-semana gastronómicos;
 
 2 - O projeto "Alfândega da Fé à Mesa" pretende criar um apoio financeiro, destinado aos estabelecimentos de restauração do concelho que a ele adiram, sob compromisso do cumprimento das regras e objetivos constantes na presente Parte.
 
 ###### Artigo D-2.º — Organização e Parcerias
 
-Compete à Câmara Municipal de Alfândega da Fé a organização, promoção e divulgação do projeto "Alfândega da Fé à Mesa" em parceria com o Chef Marco Gomes.
+Compete à Câmara Municipal de Alfândega da Fé a organização, promoção e divulgação do projeto "Alfândega da Fé à Mesa" em parceria com o [nome].
 
 ###### Artigo D-3.º — Duração do projeto
 
@@ -1464,7 +1466,7 @@ Cabrito assado com batatinha assada OU Caldeirada de cabrito Transmontano (por e
 
 Posta de Vitela
 
-Cordeiro Transmontano grelhado na brasa
+[nome] grelhado na brasa
 
 Butelo com casulas (disponível entre os meses de outubro a março)
 
@@ -1494,11 +1496,11 @@ a) Apoio técnico na conceção de todo o grafismo do Projeto "Alfândega da Fé
 
 b) A Promoção e divulgação do projeto "Alfândega da Fé à Mesa" são da responsabilidade do Município de Alfândega da Fé através de todos os meios de comunicação utilizados por este e ao seu dispor, bem como a contratação de serviços externos para o efeito sempre que necessário e o dinamismo do projeto o justifique;
 
-c) Apoio na conceção e criação de um vídeo promocional para cada aderente com a participação do Chef Marco Gomes e o Chef responsável de cada restaurante, para divulgação do aderente e do seu espaço (restaurante);
+c) Apoio na conceção e criação de um vídeo promocional para cada aderente com a participação do [nome] e o Chef responsável de cada restaurante, para divulgação do aderente e do seu espaço (restaurante);
 
 d) Apoio financeiro de (euro) 1.000,00 (mil euros) anuais, a pagar semestralmente, pela adesão de cada restaurante;
 
-e) Participação em ações, reuniões e formações organizadas pelo Município e pelo Chef Marco Gomes para dinamização e preparação de eventos;
+e) Participação em ações, reuniões e formações organizadas pelo Município e pelo [nome] para dinamização e preparação de eventos;
 
 f) Uma equipa técnica liderada pelo Município para supervisionar os restaurantes, controlar o HACCP, apoiar as cozinhas e avaliar diariamente os espaços;
 

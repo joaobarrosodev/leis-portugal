@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:866415:por
 title: Portaria n.º 651/2008
 short_title: null
-summary: Condecoração do major-general José Ribeirinha Diniz da Costa
+summary: Condecoração do major-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 651/2008
 
-Louvo o major-general NIM 01157867, José Ribeirinha Diniz da Costa, pela forma extraordinariamente competente, dedicada e distinta como desempenhou as funções de subdirector e director do Departamento de Investigação e Doutrina do Instituto de Estudos Superiores Militares (IESM).
+Louvo o major-general NIM [número], [nome], pela forma extraordinariamente competente, dedicada e distinta como desempenhou as funções de subdirector e director do Departamento de Investigação e Doutrina do Instituto de Estudos Superiores Militares (IESM).
 
-Oficial de vincada personalidade e indelével firmeza de carácter, o major-general Diniz da Costa pautou a sua actuação por uma grande sobriedade e honestidade intelectual, denotando uma apurada e louvável visão de futuro.
+Oficial de vincada personalidade e indelével firmeza de carácter, o major-general [nome] pautou a sua actuação por uma grande sobriedade e honestidade intelectual, denotando uma apurada e louvável visão de futuro.
 
 Apresentou e desenvolveu acções extremamente válidas, fundamentadas por argutas e sólidas argumentações, muito contribuindo, com a sua total disponibilidade, experiência e conhecimento, para a missão do IESM.
 
-Patenteando um louvável espírito de colaboração e iniciativa, temperado por inequívoco bom senso e férrea vontade de bem servir, o major-general Diniz da Costa foi responsável por vários e importantes projectos, destacando-se:
+Patenteando um louvável espírito de colaboração e iniciativa, temperado por inequívoco bom senso e férrea vontade de bem servir, o major-general [nome] foi responsável por vários e importantes projectos, destacando-se:
 
 O levantamento da descrição das múltiplas funções presentes no IESM;
 
@@ -102,12 +104,12 @@ A elaboração do seu plano de actividade e quadro orgânico; e
 
 A dinamização dos seus centros de estudo, pilares de referência do IESM.
 
-Ponderado, dotado de um raciocínio claro e estruturado, permanentemente empenhado na gestão e motivação dos recursos humanos, soube o major-general Diniz da Costa antecipar as dificuldades e propor as melhores soluções para decisão, sem perder de vista a oportunidade da sua implementação, bem como a necessidade de rigor no acompanhamento da sua execução.
+Ponderado, dotado de um raciocínio claro e estruturado, permanentemente empenhado na gestão e motivação dos recursos humanos, soube o major-general [nome] antecipar as dificuldades e propor as melhores soluções para decisão, sem perder de vista a oportunidade da sua implementação, bem como a necessidade de rigor no acompanhamento da sua execução.
 
-Concretizando as opções tomadas pela direcção do IESM, o major-general Diniz da Costa promoveu, com elevado dinamismo, zelo e sensibilidade prática, o seu acompanhamento ulterior, constituindo-se como exemplo de entusiasmo e eficácia, cativando o respeito, a admiração e a simpatia de todos quantos com ele serviram e um inequívoco elemento de coesão, motivação e liderança.
+Concretizando as opções tomadas pela direcção do IESM, o major-general [nome] promoveu, com elevado dinamismo, zelo e sensibilidade prática, o seu acompanhamento ulterior, constituindo-se como exemplo de entusiasmo e eficácia, cativando o respeito, a admiração e a simpatia de todos quantos com ele serviram e um inequívoco elemento de coesão, motivação e liderança.
 
-Atento quanto precede, devem os serviços prestados pelo major-general Diniz da Costa ser considerados relevantes, extraordinários e distintos, tendo, como resultado da sua acção, contribuído significativamente para o prestígio, honra e lustre do Instituto de Estudos Superiores Militares e para as Forças Armadas Portuguesas.
+Atento quanto precede, devem os serviços prestados pelo major-general [nome] ser considerados relevantes, extraordinários e distintos, tendo, como resultado da sua acção, contribuído significativamente para o prestígio, honra e lustre do Instituto de Estudos Superiores Militares e para as Forças Armadas Portuguesas.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major-general NIM 01157867, José Ribeirinha Diniz da Costa.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major-general NIM [número], [nome].
 
 26 de Junho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

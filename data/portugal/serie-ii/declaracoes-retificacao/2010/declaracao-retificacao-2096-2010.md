@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2096/2010
 
-Por ter saído com inexactidão o aviso n.º 16545/2010, respeitante ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado para o preenchimento de quatro postos de trabalho de técnico superior no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, rectifica-se que onde se lê «Avenida António Augusto Aguiar, n.º 19 - 2.º andar, 1050-012 Lisboa» deve ler-se «Largo do Dr. Dário Gandra Nunes, 1, 2704-511 Amadora».
+Por ter saído com inexactidão o aviso n.º 16545/2010, respeitante ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado para o preenchimento de quatro postos de trabalho de técnico superior no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, rectifica-se que onde se lê «Avenida [morada] - 2.º andar, [morada] Lisboa» deve ler-se «Largo [morada], [morada] Amadora».
 
 20 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

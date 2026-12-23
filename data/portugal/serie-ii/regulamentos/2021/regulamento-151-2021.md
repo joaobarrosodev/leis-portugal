@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ b) frequentem estabelecimentos de ensino público, fora da sua área de influên
 
 c) beneficiem de medidas ao abrigo da educação inclusiva, independente da distância da sua residência ao estabelecimento público que frequentam; ou,
 
-d) sejam utilizadores do Passe 4_18@escola.tp.
+d) sejam utilizadores do Passe 4_[número].
 
 ###### Artigo 4.º — Apoio
 
@@ -173,9 +175,9 @@ O apoio previsto no presente Regulamento consiste no direito à comparticipaçã
 
 1 - Os alunos que residem a mais de 3 km e que pretendam inscrever-se na rede de transporte escolar do município de Óbidos terão obrigatoriamente de preencher e apresentar requisição de transporte escolar (modelo do município de Óbidos), devidamente preenchida e assinada, acompanhadas de requisição da operadora de transportes quando se trate de pedido de novo cartão, de pedido de uma segunda via ou quando seja necessária a alteração de dados do cartão de passe escolar.
 
-2 - Os alunos que frequentem estabelecimentos de ensino fora do concelho, por inexistência de vaga ou curso na escola da sua área de residência, terão de preencher e apresentar a requisição de transporte escolar (modelo do município de Óbidos), acompanhada do respetivo certificado de matrícula na escola a frequentar e a declaração do agrupamento de escolas Josefa de Óbidos em como este não dispõem de resposta curricular na área pretendida pelo aluno.
+2 - Os alunos que frequentem estabelecimentos de ensino fora do concelho, por inexistência de vaga ou curso na escola da sua área de residência, terão de preencher e apresentar a requisição de transporte escolar (modelo do município de Óbidos), acompanhada do respetivo certificado de matrícula na escola a frequentar e a declaração do agrupamento de escolas [nome] em como este não dispõem de resposta curricular na área pretendida pelo aluno.
 
-3 - Os alunos que residem a menos de 3 km e que pretendam utilizar a rede de transporte escolar do município de Óbidos, terão de solicitar junto da operadora de transportes a emissão do cartão na modalidade do Passe 4_18@escola.tp.
+3 - Os alunos que residem a menos de 3 km e que pretendam utilizar a rede de transporte escolar do município de Óbidos, terão de solicitar junto da operadora de transportes a emissão do cartão na modalidade do Passe 4_[número].
 
 4 - A comparticipação prevista no artigo 4.º será efetuada por período letivo, sendo a primeira efetuada até final do mês de outubro, mediante apresentação do comprovativo do pagamento da emissão do cartão de passe e/ou carregamento do cartão no primeiro mês.
 

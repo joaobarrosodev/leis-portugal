@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206399114:por
 title: Despacho (extrato) n.º 1068/2023
 short_title: null
-summary: Conclusão com sucesso do período experimental da técnica superior Elisabete Alexandra Amador Nunes
+summary: Conclusão com sucesso do período experimental da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 1068/2023
 
-Para efeitos do disposto no n.º 6, do artigo 46.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por despacho de 9 de janeiro de 2023, do Presidente do Conselho Diretivo, foi homologada a avaliação final do período experimental, o qual foi concluído com sucesso, da trabalhadora Elisabete Alexandra Amador Nunes, na carreira/categoria de Técnico Superior, de acordo com o processo de avaliação, elaborado nos termos do disposto no n.º 3, do artigo 46.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sendo o tempo de duração desse período contado para efeitos da atual carreira e categoria.
+Para efeitos do disposto no n.º 6, do artigo 46.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por despacho de 9 de janeiro de 2023, do Presidente do Conselho Diretivo, foi homologada a avaliação final do período experimental, o qual foi concluído com sucesso, da trabalhadora [nome], na carreira/categoria de Técnico Superior, de acordo com o processo de avaliação, elaborado nos termos do disposto no n.º 3, do artigo 46.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sendo o tempo de duração desse período contado para efeitos da atual carreira e categoria.
 
 11 de janeiro de 2023. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

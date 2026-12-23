@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Assim, nos termos e para os efeitos do disposto do artigo 191.º do Regime Jurí
 
 8 de julho de 2021. - A Presidente da Câmara Municipal, Maria Clara Pimenta Pinto Martins Safara.
 
-«O artigo 8.º do PDM Mourão passa a ter a seguinte redação
+«O artigo 8.º do [nome] passa a ter a seguinte redação
 
 Artigo 8.º
 
@@ -215,7 +217,7 @@ c) Apenas são permitidas obras de conservação, reconstrução e de ampliaçã
 
 d) Excecionam-se as obras de reabilitação do edificado existente ou da sua ampliação para a instalação de empreendimentos turísticos em espaço rural, desde que não haja aumento de cércea."
 
-Aditamento do artigo 8.º - A ao PDM Mourão
+Aditamento do artigo 8.º - A ao [nome]
 
 8.º - A
 
@@ -225,7 +227,7 @@ Aditamento do artigo 8.º - A ao PDM Mourão
 
 2 - As áreas com vocação turística no concelho encontram-se delimitadas na planta de ordenamento, cuja capacidade de carga máxima admissível é a seguinte:
 
-a) UT 2, Mourão Norte, 2250 camas turísticas;
+a) UT 2, [nome], 2250 camas turísticas;
 
 b) UT 3, Mourão Sul, 1144 camas turísticas;
 

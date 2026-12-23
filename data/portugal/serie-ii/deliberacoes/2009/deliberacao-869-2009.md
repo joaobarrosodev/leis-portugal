@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,7 +294,7 @@ Coreano
 
 Malaio
 
-Bahasa Indonésio
+[nome]
 
 Grupo 2 - Ciências Sociais e Humanas
 
@@ -300,27 +302,27 @@ Grupo 2 - Ciências Sociais e Humanas
 
 História do Índico
 
-O Islão Asiático
+O [nome]
 
 A Índia Antiga e Medieval
 
 A Índia Moderna e Contemporânea
 
-A China Antiga e Imperial
+A [nome]
 
-A China Imperial e Contemporânea
+A [nome]
 
-O Sueste Asiático
+O [nome]
 
 O Japão e a Coreia
 
 História da Expansão Europeia na Ásia - sécs. XV-XIX
 
-Economias e Sociedades da Ásia Contemporânea
+Economias e Sociedades da [nome]
 
-Sistemas Políticos Comparados na Ásia Contemporânea
+Sistemas Políticos Comparados na [nome]
 
-A Ásia na Globalização
+A [nome] na Globalização
 
 Relações entre a União Europeia e a Ásia
 
@@ -328,7 +330,7 @@ Contrastes ambientais da Ásia
 
 Recursos e riscos na Ásia
 
-Geografia Humana da Ásia
+[nome]
 
 Grupo 3 - Ciências Sociais e Humanas
 
@@ -342,11 +344,11 @@ História das Culturas da China
 
 História das Culturas do Japão e da Coreia
 
-História das Culturas do Sueste Asiático
+História das Culturas do [nome]
 
 Filosofias na Ásia
 
-Religiões Comparadas da Ásia
+[nome]
 
 História das Relações Artísticas Europa-Ásia
 

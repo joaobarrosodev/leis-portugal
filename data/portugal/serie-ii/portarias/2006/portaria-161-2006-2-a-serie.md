@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais ENGAED:
 
 Coronel:
 
-TCOR ENGAED ADCN 043554-G, José Manuel Alface Caldeira, IASFA.
+TCOR ENGAED ADCN [número], [nome], IASFA.
 
-TCOR ENGAED Q 039571-E, Joaquim José Carvalheira Baptista Veloso, DI.
+TCOR ENGAED Q [número], [nome], DI.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED 063577-E, Vítor Paulo da Rocha Marques, verificada em 11 de Novembro de 2005.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED [número], [nome], verificada em 11 de Novembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 11 de Novembro de 2005.
 

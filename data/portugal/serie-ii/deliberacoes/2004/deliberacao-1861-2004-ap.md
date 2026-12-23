@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1861/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 18 de Agosto de 2004:
 
-Dr. Alberto António Pimenta Ramalho Duarte, chefe de serviço de obstetrícia - nomeado no cargo de director do serviço de obstetrícia, com efeitos a partir de 18 de Agosto de 2004.
+Dr. [nome], chefe de serviço de obstetrícia - nomeado no cargo de director do serviço de obstetrícia, com efeitos a partir de 18 de Agosto de 2004.
 
 20 de Agosto de 2004. - O Vogal Executivo do Conselho de Administração, Luís Carlos Clemente Amaral Figueiredo.

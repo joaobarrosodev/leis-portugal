@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ O presente regulamento tem por objeto a definição das regras de utilização e
 
 ###### Artigo 2.º — Localização e número de lugares
 
-1 - O Parque fica situado na Av. de Portugal, n.º 164, em Carcavelos.
+1 - O Parque fica situado na Av. [morada], em Carcavelos.
 
 2 - O Parque dispõe de 298 (duzentos e noventa e oito) lugares destinados a veículos automóveis ligeiros devidamente assinalados, dos quais 4 (quatro) lugares são reservados a pessoas portadoras de mobilidade reduzida.
 
@@ -188,7 +190,7 @@ O Parque dispõe de um circuito interno de videovigilância devidamente autoriza
 
 ###### Artigo 9.º — Regime de acesso e utilização
 
-1 - O acesso de veículos ao Parque é feito pela Av. de Portugal, n.º 164, em Carcavelos.
+1 - O acesso de veículos ao Parque é feito pela Av. [morada], em Carcavelos.
 
 2 - O acesso de pessoas é feito pelos locais de acesso existentes para esse efeito.
 

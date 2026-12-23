@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,7 +384,7 @@ Total de créditos para parte curricular: 20 UC/60 ECTS.
 
 Álgebras de Lie.
 
-Álgebras de Lie Afins.
+[nome].
 
 Teoria de Categorias.
 
@@ -414,7 +416,7 @@ Bloco C
 
 Grupos de Lie.
 
-Geometria Riemanniana e Simplética.
+Geometria [nome].
 
 Superfícies de Riemann.
 

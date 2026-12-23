@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,12 +101,12 @@ validation:
 
 # Portaria n.º 612/2001 (2.ª série)
 
-Portaria n.º 612/2001 (2.ª série). - Pela [Portaria n.º 222/2001](https://diariodarepublica.pt/dr/detalhe/portaria/222-2001-387647), de 31 de Janeiro, publicada no Diário da República, 2.ª série, de 13 de Fevereiro de 2001, foi nomeada representante do Ministério das Finanças a Dr.ª Paula Alexandra Pombo de Noronha Rabaço na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
+Portaria n.º 612/2001 (2.ª série). - Pela [Portaria n.º 222/2001](https://diariodarepublica.pt/dr/detalhe/portaria/222-2001-387647), de 31 de Janeiro, publicada no Diário da República, 2.ª série, de 13 de Fevereiro de 2001, foi nomeada representante do Ministério das Finanças a Dr.ª [nome] na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
 
 Revelando-se necessário proceder à sua substituição, haverá que alterar a referida Portaria em conformidade.
 
 Assim:
 
-Manda o Governo, pelo Ministro das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passará a integrar a Dr.ª Maria Luís Casanova Morgado Dias de Albuquerque como representante do Ministério das Finanças, que presidirá.
+Manda o Governo, pelo Ministro das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passará a integrar a Dr.ª [nome] como representante do Ministério das Finanças, que presidirá.
 
 19 de Março de 2001. - O Ministro das Finanças, Joaquim Augusto Nunes Pina Moura.

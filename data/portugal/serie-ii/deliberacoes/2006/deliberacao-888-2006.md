@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 888/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi Ângela Paula Marques Paulo Gaspar, assistente hospitalar eventual de imunoalergologia, nomeada, precedendo concurso, assistente hospitalar da carreira médica hospitalar, área funcional de imunoalergologia, escalão 2, índice 130, do Hospital de D. Estefânia.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi [nome], assistente hospitalar eventual de imunoalergologia, nomeada, precedendo concurso, assistente hospitalar da carreira médica hospitalar, área funcional de imunoalergologia, escalão 2, índice 130, do Hospital de D. Estefânia.
 
 25 de Maio de 2006. - Pelo Conselho de Administração, (Assinatura ilegível.)

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611655:por
 title: Portaria n.º 629/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao licenciado José Manuel Silva Mourato
+summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Portaria n.º 629/2011
 
-Louvo o Dr. José Manuel Silva Mourato pelo elevado desempenho, competência e relevantes qualidades pessoais que tem evidenciado no exercício das funções de presidente da comissão paritária de coordenação da execução das operações relativas à rentabilização dos imóveis abrangidos pela [Lei Orgânica n.º 3/2008](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2008-454020), de 8 de Setembro, Lei de Programação das Infra-Estruturas Militares.
+Louvo o Dr. [nome] pelo elevado desempenho, competência e relevantes qualidades pessoais que tem evidenciado no exercício das funções de presidente da comissão paritária de coordenação da execução das operações relativas à rentabilização dos imóveis abrangidos pela [Lei Orgânica n.º 3/2008](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2008-454020), de 8 de Setembro, Lei de Programação das Infra-Estruturas Militares.
 
-A participação do Dr. José Mourato tem constituído uma mais-valia pela sua vasta experiência e especial sensibilidade para as questões relativas às modalidades de gestão e rentabilização do património imobiliário afecto à defesa nacional, contribuindo com grande sucesso e ao seu nível de intervenção.
+A participação do Dr. [nome] tem constituído uma mais-valia pela sua vasta experiência e especial sensibilidade para as questões relativas às modalidades de gestão e rentabilização do património imobiliário afecto à defesa nacional, contribuindo com grande sucesso e ao seu nível de intervenção.
 
-Frontal e determinado, a visão esclarecida e o dinamismo patenteados pelo Dr. José Mourato no permanente e construtivo diálogo que tem vindo a estabelecer e manter com os municípios, tendo em vista definir linhas estratégicas de colaboração para encontrar as soluções mais adequadas no quadro dos objectivos estabelecidos para esta comissão.
+Frontal e determinado, a visão esclarecida e o dinamismo patenteados pelo Dr. [nome] no permanente e construtivo diálogo que tem vindo a estabelecer e manter com os municípios, tendo em vista definir linhas estratégicas de colaboração para encontrar as soluções mais adequadas no quadro dos objectivos estabelecidos para esta comissão.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao Dr. José Manuel Silva Mourato.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao Dr. [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

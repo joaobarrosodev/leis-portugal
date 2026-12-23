@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Considerando que, em cumprimento da determinação do Tribunal Judicial da Comarca de Viana do Castelo a Agência Portuguesa do Ambiente, I. P. (APA, I. P.), procedeu à instrução de um processo, registado sob o n.º 28/2009, visando a delimitação do domínio público hídrico na confrontação com os prédios descritos na Conservatória do Registo Predial de Viana do Castelo sob os n.os 1593/19930114, 1594/19930114, 1595/19930114 e 1597/19930114, todos da freguesia de Afife, concelho de Viana do Castelo, e todos inscritos a favor de E. R. I. - Estudos e Realizações Imobiliárias, Limitada.
 
-Considerando que, na sequência da expropriação por utilidade pública efetuada nos termos do [Despacho n.º 5883/2015](https://diariodarepublica.pt/dr/detalhe/despacho/5883-2015-67374161) do Secretário de Estado do Ambiente, publicado no Diário da República, 2.ª série, n.º 106, de 02.06.2015, dos prédios n.os 1595/19930114 e 1597/19930114 foram desanexadas parcelas que passaram a constituir os prédios descritos na Conservatória do Registo Predial de Viana do Castelo sob os n.os 5347/20160922 e 5348/20160922, ambos da freguesia de Afife e inscritos a favor da Polis Litoral Norte - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A., dos quais apenas o prédio descrito com o n.º 5348/20160922 confronta a poente com a margem das águas do mar.
+Considerando que, na sequência da expropriação por utilidade pública efetuada nos termos do [Despacho n.º 5883/2015](https://diariodarepublica.pt/dr/detalhe/despacho/5883-2015-67374161) do Secretário de Estado do Ambiente, publicado no Diário da República, 2.ª série, n.º 106, de 02.06.2015, dos prédios n.os 1595/19930114 e 1597/19930114 foram desanexadas parcelas que passaram a constituir os prédios descritos na Conservatória do Registo Predial de Viana do Castelo sob os n.os 5347/20160922 e 5348/20160922, ambos da freguesia de Afife e inscritos a favor da [nome] - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A., dos quais apenas o prédio descrito com o n.º 5348/20160922 confronta a poente com a margem das águas do mar.
 
 Compete, nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, alterada e republicada pela [Lei n.º 31/2016](https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439), de 23 de agosto, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, proceder à nomeação da comissão de delimitação.
 
@@ -131,7 +133,7 @@ a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 
 b) Um representante do Ministério da Defesa Nacional;
 
-c) Um representante da Polis Litoral Norte - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A.;
+c) Um representante da [nome] - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A.;
 
 d) Um representante da requerente, E. R. I. - Estudos e Realizações Imobiliárias, Limitada.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 982/2003 (2.ª série)
 
-Edital n.º 982/2003 (2.ª série). - Doutor José Carlos Diogo Marques dos Santos, professor catedrático da Faculdade de Engenharia, da Universidade do Porto, e vice-reitor da mesma Universidade:
+Edital n.º 982/2003 (2.ª série). - Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto, e vice-reitor da mesma Universidade:
 
 Faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de uma vaga de professor associado do Departamento de Engenharia de Minas, área do Departamento de Engenharia de Minas da Faculdade de Engenharia desta Universidade.
 
@@ -142,6 +144,6 @@ IV - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administra
 
 E para constar se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Elsa Maria Lopes Braga, técnica superior da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], técnica superior da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
-10 de Setembro de 2003. - O Vice-Reitor, J. C. D. Marques dos Santos.
+10 de Setembro de 2003. - O Vice-Reitor, [nome].

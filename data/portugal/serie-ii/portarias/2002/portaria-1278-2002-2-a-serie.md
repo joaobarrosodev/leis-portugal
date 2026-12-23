@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,11 +118,11 @@ Quadro de oficiais PA:
 
 Coronel:
 
-TCOR PA ADCN (004017-H) Manuel Neiva Viana - MDN.
+TCOR PA ADCN ([número]) [nome] - MDN.
 
-TCOR PA Q (003564-F) José de Carvalho Fernandes - SAS.
+TCOR PA Q ([número]) [nome] - SAS.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR PA (003993-E) Luís Artur da Silva Vasconcelos Cohen, verificada em 15 de Julho de 2002.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR PA ([número]) [nome], verificada em 15 de Julho de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Julho de 2002.
 

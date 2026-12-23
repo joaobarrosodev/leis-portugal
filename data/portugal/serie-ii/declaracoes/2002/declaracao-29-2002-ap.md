@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 29/2002 - AP
 
-Declaração n.º 29/2002 - AP. - Por meu despacho de 18 de Abril de 2002 e ao abrigo do disposto no n.º l do artigo 40.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeei na categoria de chefe de serviços de administração escolar, em regime de substituição, a assistente de administração principal, Maria Vitória Guerreiro Crispim Fragoso Pires, a partir de 18 de Março de 2002.
+Declaração n.º 29/2002 - AP. - Por meu despacho de 18 de Abril de 2002 e ao abrigo do disposto no n.º l do artigo 40.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeei na categoria de chefe de serviços de administração escolar, em regime de substituição, a assistente de administração principal, [nome], a partir de 18 de Março de 2002.
 
 18 de Março de 2002. - O Presidente do Conselho Executivo, João Paulo Rodrigues Carvalho.

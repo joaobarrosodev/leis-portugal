@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3277063:por
 title: Declaração de Rectificação n.º 2674/2009
 short_title: null
-summary: Rectifica a equiparação a bolseiro fora do País da Doutora Margarida Isabel Cabrita Marques Coelho, inserta no Diário
-  da República, 2.ª série, n.º 139, de 21 de Julho de 2009
+summary: Rectifica a equiparação a bolseiro fora do País da [nome], inserta no Diário da República, 2.ª série, n.º 139, de
+  21 de Julho de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2674/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2009, a p. 28 566, col. 2.ª, despacho (extracto) n.º 16 634/2009, rectifica-se que onde se lê: «Por despacho de 14/10/2008 [...] Doutora Margarida Isabel Cabrita Marques Coelho, [...] de 27/10 a 01/11/2009.» deve ler-se «Por despacho de 14/10/2008 [...] Doutora Margarida Isabel Cabrita Marques Coelho, [...] de 27/10 a 01/11/2008.».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2009, a p. 28 566, col. 2.ª, despacho (extracto) n.º 16 634/2009, rectifica-se que onde se lê: «Por despacho de 14/10/2008 [...] Doutora [nome], [...] de 27/10 a 01/11/2009.» deve ler-se «Por despacho de 14/10/2008 [...] Doutora [nome], [...] de 27/10 a 01/11/2008.».
 
 22 de Outubro de 2009. - A Administradora, Maria de Fátima Moreira Duarte.
 

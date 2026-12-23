@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,13 +136,13 @@ Assembleia Municipal de Almeirim
 
 Deliberação
 
-Carlos Manuel Russo Mota, Primeiro Secretário da Mesa da Assembleia Municipal de Almeirim.
+[nome], Primeiro Secretário da Mesa da Assembleia Municipal de Almeirim.
 
 Certifica que, a Assembleia Municipal reunida em sessão ordinária de vinte de dezembro de dois mil e dezoito, deliberou aprovar por unanimidade e minuta, a proposta da nona alteração ao Plano Diretor Municipal de Almeirim, com vinte e cinco votos a favor. Vinte do grupo do PS, dois da coligação Inovar Almeirim (PPD/PSD.MPT) e três do grupo da CDU.
 
 E por ser verdade e pedida, mandei passar a presente que assino e faço autenticar com o selo branco em uso nesta edilidade.
 
-Almeirim, aos vinte dias de dezembro do ano de dois mil e dezoito. - O Primeiro Secretário, Carlos Manuel Russo Mota.
+Almeirim, aos vinte dias de dezembro do ano de dois mil e dezoito. - O Primeiro Secretário, [nome].
 
 ###### Artigo 6.º — Áreas rurais
 
@@ -194,7 +196,7 @@ A sua instalação deverá sempre prever a criação de cortinas arbóreas e arb
 
 13 - Explorações pecuárias
 
-13.1 - As explorações pecuárias serão interditas nas áreas RAN e REN, com exceção daquelas cuja atividade seja unicamente em regime de produção extensivo da classe 2 do novo REAP (Regime do Exercício da Atividade Pecuária) e com o encabeçamento máximo definido neste diploma legal.
+13.1 - As explorações pecuárias serão interditas nas áreas [nome], com exceção daquelas cuja atividade seja unicamente em regime de produção extensivo da classe 2 do novo REAP (Regime do Exercício da Atividade Pecuária) e com o encabeçamento máximo definido neste diploma legal.
 
 13.2 - ...
 

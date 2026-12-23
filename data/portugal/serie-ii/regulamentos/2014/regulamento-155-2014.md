@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,13 +346,13 @@ d: critério de desincentivo para a edificação de jazigos = 175,00 (euro) (apr
 
 2 - As taxas cobradas por inumações, previstas no anexo i, têm como base de cálculo as seguintes fórmulas:
 
-2.1 - Para inumações no cemitério de Pêro Moniz:
+2.1 - Para inumações no cemitério de [nome]:
 
 TIPM = 1/10 x vmma = 50,00 (euro)
 
 em que:
 
-TIPM: taxa de inumação Pêro Moniz;
+TIPM: taxa de inumação [nome];
 
 vmma: valor médio de manutenção anual = 500,00 (euro)
 
@@ -512,11 +514,11 @@ Serviços Administrativos
 
 ### CAPÍTULO VI — Cemitérios
 
-###### Artigo 1.º — Inumações no cemitério de Pêro Moniz
+###### Artigo 1.º — Inumações no cemitério de [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/04/071000000/1009410098.pdf)
 
-###### Artigo 2.º — Concessão de terrenos no cemitério de Pêro Moniz
+###### Artigo 2.º — Concessão de terrenos no cemitério de [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/04/071000000/1009410098.pdf)
 

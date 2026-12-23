@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203898531:por
 title: Despacho (extrato) n.º 13745/2022
 short_title: null
-summary: Designação do conselheiro de embaixada Miguel Côrte-Real de Brito e Abreu no cargo de chefe de divisão dos Assuntos
-  do Mar, dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho da
-  Direção-Geral de Política Externa
+summary: Designação do conselheiro de embaixada [nome] no cargo de chefe de divisão dos Assuntos do Mar, dos Assuntos Multilaterais
+  Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho da Direção-Geral de Política Externa
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +97,13 @@ validation:
 
 # Despacho (extrato) n.º 13745/2022
 
-1 - Por despacho do Ministro dos Negócios Estrangeiros, de 15 de novembro de 2022, nos termos e ao abrigo das disposições conjugadas dos n.os 5 e 7 do artigo 20.º e da alínea b) do n.º 4 do artigo 21.º do [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), de 29 de dezembro, na sua redação atual, bem como do artigo 10.º do [Despacho n.º 3443/2012](https://diariodarepublica.pt/dr/detalhe/despacho/3443-2012-2539140), publicado no Diário da República, 2.ª série, n.º 49, de 8 de março, alterado e republicado pelo [Despacho n.º 3019/2015](https://diariodarepublica.pt/dr/detalhe/despacho/3019-2015-66837133), publicado no Diário da República, 2.ª série, n.º 59, de 25 de março, foi designado, em regime de comissão de serviço, para exercer o cargo de Chefe de Divisão dos Assuntos do Mar, dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho, integrada na Direção de Serviços das Organizações Económicas Internacionais da Direção-Geral de Política Externa, do Ministério dos Negócios Estrangeiros, o Conselheiro de Embaixada Miguel Côrte-Real de Brito e Abreu, pertencente ao mapa de pessoal diplomático do Ministério dos Negócios Estrangeiros, cujo currículo académico e profissional, anexo ao presente despacho, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional necessárias para o desempenho do cargo em que é investido.
+1 - Por despacho do Ministro dos Negócios Estrangeiros, de 15 de novembro de 2022, nos termos e ao abrigo das disposições conjugadas dos n.os 5 e 7 do artigo 20.º e da alínea b) do n.º 4 do artigo 21.º do [Decreto-Lei n.º 121/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2011-145192), de 29 de dezembro, na sua redação atual, bem como do artigo 10.º do [Despacho n.º 3443/2012](https://diariodarepublica.pt/dr/detalhe/despacho/3443-2012-2539140), publicado no Diário da República, 2.ª série, n.º 49, de 8 de março, alterado e republicado pelo [Despacho n.º 3019/2015](https://diariodarepublica.pt/dr/detalhe/despacho/3019-2015-66837133), publicado no Diário da República, 2.ª série, n.º 59, de 25 de março, foi designado, em regime de comissão de serviço, para exercer o cargo de Chefe de Divisão dos Assuntos do Mar, dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho, integrada na Direção de Serviços das Organizações Económicas Internacionais da Direção-Geral de Política Externa, do Ministério dos Negócios Estrangeiros, o Conselheiro de Embaixada [nome], pertencente ao mapa de pessoal diplomático do Ministério dos Negócios Estrangeiros, cujo currículo académico e profissional, anexo ao presente despacho, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional necessárias para o desempenho do cargo em que é investido.
 
 2 - O referido despacho produz efeitos a 2 de dezembro de 2022.
 
 ## ANEXO — Nota curricular
 
-Miguel Côrte-Real de Brito e Abreu - Nasceu em 24 de maio de 1974, em Oeiras; licenciado em Relações Internacionais pelo Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa; Diplôme d'Études Specialisées em Cooperação para o Desenvolvimento, da Universidade Livre de Bruxelas; aprovado no concurso de admissão aos lugares de adido de embaixada, aberto em 28 de junho de 2004; adido de embaixada, na Secretaria de Estado, em 28 de junho de 2005; terceiro secretário de embaixada, em 12 de setembro de 2007; adjunto no Gabinete da Secretária de Estado dos Assuntos Europeus, em 3 de novembro de 2008; na Representação Permanente de Portugal junto da União Europeia, em Bruxelas, em 2 de outubro de 2009; segundo-secretário de embaixada, em 12 de setembro de 2010; primeiro-secretário de embaixada, em 12 de setembro de 2013: na Embaixada em Maputo, em 25 de agosto de 2014; adjunto no Gabinete do Ministro dos Negócios Estrangeiros, em 15 de setembro de 2018; conselheiro de embaixada, em 3 de fevereiro de 2020; consultor da Casa Civil do Presidente da República, em 10 de janeiro de 2022; na Secretaria-Geral, em 1 de outubro de 2022.
+[…]
 
 16 de novembro de 2022. - O Diretor do Departamento Geral de Administração, Pedro Sousa e Abreu.
 

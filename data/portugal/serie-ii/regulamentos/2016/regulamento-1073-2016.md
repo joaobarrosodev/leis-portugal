@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -537,7 +539,7 @@ Regulamento de liquidação e cobrança de taxas
 
 ## ANEXO II — Fundamentação económica e financeira das taxas da freguesia de oleiros
 
-O presente estudo foi elaborado por Pedro Mota e Costa, e foi disponibilizado no âmbito das ações de formação "Novo Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais - RFALEI) - [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e articulação com a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro". A sua distribuição a terceiros é expressamente proibida e carece de autorização expressa do seu autor, Pedro Mota Costa, http://portugallocal.blogspot.com/. Com o presente estudo visa dar-se cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da Lei
+O presente estudo foi elaborado por [nome], e foi disponibilizado no âmbito das ações de formação "Novo Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais - RFALEI) - [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e articulação com a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro". A sua distribuição a terceiros é expressamente proibida e carece de autorização expressa do seu autor, [nome], http://portugallocal.blogspot.com/. Com o presente estudo visa dar-se cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da Lei
 
 n.º 53-E/2006, de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas.
 
@@ -707,7 +709,7 @@ Regulamento de liquidação e cobrança de taxas
 
 ## ANEXO II — Fundamentação económica e financeira das taxas da Freguesia de Oleiros
 
-O presente estudo foi elaborado por Pedro Mota e Costa, e foi disponibilizado no âmbito das ações de formação "Novo Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais - RFALEI) - [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e articulação com a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro". A sua distribuição a terceiros é expressamente proibida e carece de autorização expressa do seu autor, Pedro Mota Costa, http://portugallocal.blogspot.com/. Com o presente estudo visa dar-se cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas.
+O presente estudo foi elaborado por [nome], e foi disponibilizado no âmbito das ações de formação "Novo Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais - RFALEI) - [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e articulação com a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro". A sua distribuição a terceiros é expressamente proibida e carece de autorização expressa do seu autor, [nome], http://portugallocal.blogspot.com/. Com o presente estudo visa dar-se cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas.
 
 A. ENQUADRAMENTO NORMATIVO
 

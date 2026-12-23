@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 366/2005. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 28 de Fevereiro de 2005:
 
-José Manuel Marques Jesus Pereira - nomeado assistente graduado de ortopedia do quadro de pessoal do Hospital de São Gonçalo, S. A., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e no parecer favorável da comissão de avaliação curricular nomeada para o efeito. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado assistente graduado de ortopedia do quadro de pessoal do Hospital de São Gonçalo, S. A., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e no parecer favorável da comissão de avaliação curricular nomeada para o efeito. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2005. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

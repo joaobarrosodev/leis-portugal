@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do conselho de administração deste Instituto de 27 de Junho de 2006:
 
-Foi autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2006, pelo período de 3 meses, aos enfermeiros-chefes, nível 2, do quadro deste Instituto, António Mendes Coelho, Maria Filomena Ribeiro Monteiro e Maria Helena Alves Pereira.
+Foi autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2006, pelo período de 3 meses, aos enfermeiros-chefes, nível 2, do quadro deste Instituto, [nome], [nome].
 
-Foi autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Julho de 2006, pelo período de 3 meses, ao enfermeiro-chefe, nível 2, do quadro deste Instituto, Jacinto Malva de Oliveira.
+Foi autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Julho de 2006, pelo período de 3 meses, ao enfermeiro-chefe, nível 2, do quadro deste Instituto, [nome].
 
-Foram autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2006, pelo período de 3 meses, os enfermeiros graduados, nível 1, do quadro deste Centro, Andreia Patrícia Soares Barjona Gomes, Gonçalo Alexandre dos Santos Geraldo, Fernando Manuel Trindade Coelho Rego, Isabel Maria Pinto Lopes, Isabel Matos Vilhena Sustelo Rosa, Maria Conceição Brito Estevães, Maria Isabel Martins, Paula Cristina Cabral Esteves e Thea Sheila Charles.
+Foram autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2006, pelo período de 3 meses, os enfermeiros graduados, nível 1, do quadro deste Centro, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

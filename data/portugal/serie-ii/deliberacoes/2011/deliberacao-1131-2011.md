@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1131/2011
 
-Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P. (ITIJ, I. P.), delibera delegar no respectivo presidente, Dr. Bruno Pinheiro de Sousa Rodrigues de Sá e no vogal Eng. Joaquim Vilar Morgado, as seguintes competências:
+Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P. (ITIJ, I. P.), delibera delegar no respectivo presidente, Dr. [nome] e no vogal Eng. [nome], as seguintes competências:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -134,7 +136,7 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 3 - Pela presente delegação o Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I. P., delibera ainda proceder à distribuição das responsabilidades de coordenação genérica e de gestão corrente das diversas unidades orgânicas, nos seguintes termos:
 
-a) Ao Presidente do Conselho Directivo Dr. Bruno Pinheiro de Sousa Rodrigues de Sá fica atribuída a responsabilidade pela coordenação e gestão a área funcional e orgânica das seguintes unidades orgânicas:
+a) Ao Presidente do Conselho Directivo Dr. [nome] fica atribuída a responsabilidade pela coordenação e gestão a área funcional e orgânica das seguintes unidades orgânicas:
 
 i) Departamento de Desenvolvimento de Sistemas de Informação;
 
@@ -146,7 +148,7 @@ iv) Gabinete de Assessoria Jurídica;
 
 v) Gabinete de Inovação Organizacional de Sistemas de Informação;
 
-b) Ao Vogal do Conselho Directivo, Eng. Joaquim Vilar Morgado, fica atribuída a responsabilidade pela coordenação e gestão das seguintes unidades orgânicas:
+b) Ao Vogal do Conselho Directivo, Eng. [nome], fica atribuída a responsabilidade pela coordenação e gestão das seguintes unidades orgânicas:
 
 i) Departamento de Infra-estruturas de Administração de Sistemas;
 

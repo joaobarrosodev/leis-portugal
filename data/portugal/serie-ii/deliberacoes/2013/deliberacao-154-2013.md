@@ -4,7 +4,7 @@ id: pt:dre:2450308:por
 title: Deliberação n.º 154/2013
 short_title: null
 summary: 'Celebrado o contrato de trabalho em funções públicas por tempo indeterminado com efeitos a 11 de dezembro de 2012,
-  com a seguinte trabalhadora: Rosa Maria Oliveira Dias - assistente operacional BM III'
+  com a seguinte trabalhadora: [nome] - assistente operacional BM III'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

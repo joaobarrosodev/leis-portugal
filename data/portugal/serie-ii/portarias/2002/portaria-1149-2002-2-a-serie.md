@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,30 +95,30 @@ validation:
 
 Portaria n.º 1149/2002 (2.ª série). - Manda o Chefe do Estado Maior do Exército promover ao posto de alferes desde 9 de Setembro de 2002, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP C TRANSM.CAV RC (15480695) Américo Lavrador dos Santos.
+ASP C TRANSM.CAV RC ([número]) [nome].
 
-ASP C REC.AML.VBL RC (12662399) Armando Vítor Bártolo Pacheco da Silva.
+ASP C REC.AML.VBL RC ([número]) [nome].
 
-ASP C TRANSM.CAV RC (16886500) Cláudio Miguel Rodrigues Lopes.
+ASP C TRANSM.CAV RC ([número]) [nome].
 
-ASP C REC.AML.VBL RC (03426996) Daniel Ferreira da Silva.
+ASP C REC.AML.VBL RC ([número]) [nome].
 
-ASP SP SECRETARIAD RC (01225499) Filipe Alexandre de Deus Ramos.
+ASP SP SECRETARIAD RC ([número]) [nome].
 
-ASP C REC.AML.VBL RC (07575197) Francisco Seoane Condeço Bento.
+ASP C REC.AML.VBL RC ([número]) [nome].
 
-ASP SP SECRETARIAD RC (04063000) João Martinho da Fonseca Teixeira.
+ASP SP SECRETARIAD RC ([número]) [nome].
 
-ASP SP SECRETARIAD RC (15167399) José Frederico Teixeira.
+ASP SP SECRETARIAD RC ([número]) [nome].
 
-ASP TM EXPLOR.TRAN RC (05219599) Luís Miguel da Silva Resende Mouta.
+ASP TM EXPLOR.[nome] ([número]) [nome].
 
-ASP C REC.AML.VBL RC (09265998) Mauro Alexandre Coelho Martins.
+ASP C REC.AML.VBL RC ([número]) [nome].
 
-ASP AM INTENDENCIA RC (02804698) Norberto Augusto Preto.
+ASP AM INTENDENCIA RC ([número]) [nome].
 
-ASP C REC.AML.VBL RC (10757198) Rui Manuel da Silva Rodrigues.
+ASP C REC.AML.VBL RC ([número]) [nome].
 
-ASP E SAP.ENGENHA RC (03323000) Susana Cristina Alves Ribeiro.
+ASP E SAP.ENGENHA RC ([número]) [nome].
 
-15 de Julho de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-Coronel AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+15 de Julho de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-Coronel AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

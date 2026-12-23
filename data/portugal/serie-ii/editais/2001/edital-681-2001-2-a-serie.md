@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 681/2001 (2.ª série)
 
-Edital n.º 681/2001 (2.ª série). - A directora da Escola Superior de Enfermagem de D. Ana Guedes, por despacho de 8 de Junho de 2001, faz saber que:
+Edital n.º 681/2001 (2.ª série). - A directora da Escola Superior de Enfermagem de [nome], por despacho de 8 de Junho de 2001, faz saber que:
 
 1 - Está aberto, em conformidade com o n.º 1 do artigo 7.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e demais disposições legais em vigor, pelo prazo de 30 dias a partir da publicação do presente edital no Diário da República, concurso de provas públicas para admissão de um professor-adjunto da carreira de pessoal docente do ensino superior politécnico.
 
@@ -102,7 +104,7 @@ Edital n.º 681/2001 (2.ª série). - A directora da Escola Superior de Enfermag
 
 5 - Formalização das candidaturas:
 
-5.1 - As candidaturas deverão ser formalizadas mediante requerimento de admissão ao concurso, dirigido à directora da Escola Superior de Enfermagem de D. Ana Guedes, sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, dele constando os seguintes elementos:
+5.1 - As candidaturas deverão ser formalizadas mediante requerimento de admissão ao concurso, dirigido à directora da Escola Superior de Enfermagem de [nome], sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, dele constando os seguintes elementos:
 
 a) Nome completo;
 
@@ -146,7 +148,7 @@ a) Grau de licenciado na área para a qual o concurso é aberto;
 
 b) Experiência do exercício da docência numa escola superior de enfermagem com, pelo menos, 10 anos;
 
-c) Adequação do candidato ao projecto da Escola Superior de Enfermagem de D. Ana Guedes;
+c) Adequação do candidato ao projecto da Escola Superior de Enfermagem de [nome];
 
 d) Experiência pedagógica nas áreas científicas de Enfermagem Médico-Cirúrgica e Enfermagem de Saúde Mental e Psiquiátrica.
 
@@ -158,22 +160,22 @@ d) Experiência pedagógica nas áreas científicas de Enfermagem Médico-Cirúr
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Maria Teresa Braga Maia, directora da Escola Superior de Enfermagem de D. Ana Guedes.
+Presidente - [nome], directora da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Maria Delminda Pinto da Cunha, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Josefina Maria Froes da Veiga Frade, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-José Luís Nunes Ramos, professor-coordenador da Escola Superior de Enfermagem de Cidade do Porto.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Cidade do Porto.
 
 Vogais suplentes:
 
-Laurinda Augusta Braga de Oliveira Marinho da Rocha, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Maria Júlia Guedes da Silva Lopes Rodrigues, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Bárbara Pereira Gomes, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 19 de Julho de 2001. - Pela Directora, (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 62/2003. - Por deliberação do conselho de administração de 25 de Setembro de 2002:
 
-Luís António Santo Amaro Ferreira, chefe de serviço de gastrenterologia, com o regime de trabalho de tempo completo - autorizado a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Janeiro de 2003.
+[nome], chefe de serviço de gastrenterologia, com o regime de trabalho de tempo completo - autorizado a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Janeiro de 2003.
 
 30 de Dezembro de 2002. - Pela Administração, (Assinatura ilegível.)

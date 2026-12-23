@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 931/2003 (2.ª série). - Por portaria de 1 de Julho de 2003 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o seguinte militar:
 
-COR GRAD CAV 02952479, Luís Manuel Prostes Villa de Brito.
+COR GRAD CAV [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 30 de Julho de 2003, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR CAV 01354980, José Carlos Filipe Antunes Calçada.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR CAV [número], [nome].
 
-2 de Julho de 2003. - O Chefe da Repartição, José Caetano de Almeida e Sousa COR ART.
+2 de Julho de 2003. - O Chefe da Repartição, [nome].

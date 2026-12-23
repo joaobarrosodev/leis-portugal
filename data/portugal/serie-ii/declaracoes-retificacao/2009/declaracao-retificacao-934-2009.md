@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 934/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 54, de 18 de Março de 2009, o [Despacho (extracto) n.º 7803/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7803-2009-1206940) referente ao início de funções com contrato de trabalho em funções publicas por tempo indeterminado como técnico superior Carlos Miguel Lopes de Carvalho Martins Gomes rectifica-se que:
+Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 54, de 18 de Março de 2009, o [Despacho (extracto) n.º 7803/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7803-2009-1206940) referente ao início de funções com contrato de trabalho em funções publicas por tempo indeterminado como técnico superior [nome] rectifica-se que:
 
 Onde se lê «homologação da lista de classificação final em 28 de Novembro de 2009» deve ler-se «homologação da lista de classificação final em 28 de Novembro de 2008».
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,18 +188,18 @@ APG - classificação da actividade profissional e de gestão em institutos supe
 
 13 - O júri designado pelo conselho científico do ISEC terá a seguinte composição:
 
-Presidente - Mestre Maria Filomena Araújo Canova, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Presidente - Mestre [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais efectivos:
 
-Doutor João António Ribeiro Cardoso, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Maria Leonor Almeida Gouveia Alves, professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Mestre Luís Manuel Santos Margalho, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Maria Emília Bigotte de Almeida, professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 17 de Janeiro de 2005. - O Presidente, José Manuel Torres Farinha.

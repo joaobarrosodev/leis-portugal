@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ Sem prejuízo, de outros apoios concedidos pelo Ministério da Educação, o Mun
 
 ###### Artigo 5.º — Normas para atribuição dos auxílios económicos
 
-1 - Os encarregados de educação devem proceder ao preenchimento do requerimento fornecido pelo Agrupamento de Escolas Pedro Alvares Cabral, aquando do período das matrículas ou renovação, nos termos do Anexo 1 ao presente regulamento e que dele faz parte integrante.
+1 - Os encarregados de educação devem proceder ao preenchimento do requerimento fornecido pelo Agrupamento de Escolas [nome], aquando do período das matrículas ou renovação, nos termos do Anexo 1 ao presente regulamento e que dele faz parte integrante.
 
 2 - O requerimento deve vir acompanhado dos seguintes documentos:
 

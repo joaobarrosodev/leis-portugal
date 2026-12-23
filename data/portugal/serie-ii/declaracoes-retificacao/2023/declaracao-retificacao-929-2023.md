@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 929/2023
 
-Por despacho do diretor exarado no dia 24 de novembro, procede-se à retificação do [Despacho n.º 9902/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9902-2023-222068877), publicado no Diário da República no dia 26 de setembro de 2023, na parte referente às competências delegadas no subdiretor, Joaquim Manuel Bispo, suprimindo-se as alíneas f) e j) e retificando-se a alínea e), a qual passa a ter a seguinte redação:
+Por despacho do diretor exarado no dia 24 de novembro, procede-se à retificação do [Despacho n.º 9902/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9902-2023-222068877), publicado no Diário da República no dia 26 de setembro de 2023, na parte referente às competências delegadas no subdiretor, [nome], suprimindo-se as alíneas f) e j) e retificando-se a alínea e), a qual passa a ter a seguinte redação:
 
 «e) Superintender a elaboração dos horários das turmas e docentes.»
 

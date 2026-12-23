@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1369/2003
 
-Deliberação n.º 1369/2003. - A firma Laboratório Normal - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Cefazolina Tyrol Pharma 1 g pó para solução injectável, pó para solução injectável de 1000 mg, concedida em 4 de Dezembro de 2000, consubstanciada na autorização com os registos n.os 3373982, 3379385, 3379484, 3379583, 3379682 e 3379781.
+Deliberação n.º 1369/2003. - A firma Laboratório Normal - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento [nome] 1 g pó para solução injectável, pó para solução injectável de 1000 mg, concedida em 4 de Dezembro de 2000, consubstanciada na autorização com os registos n.os 3373982, 3379385, 3379484, 3379583, 3379682 e 3379781.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Cefazolina Tyrol Pharma 1 g pó para solução injectável, pó para solução injectável de 1000 mg, nas apresentações de frasco para injectáveis de 1, de 5, de 10, de 25, de 50 e de 100 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome] 1 g pó para solução injectável, pó para solução injectável de 1000 mg, nas apresentações de frasco para injectáveis de 1, de 5, de 10, de 25, de 50 e de 100 unidades.
 
-Assim, a pedido da sociedade Laboratório Normal - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cefazolina Tyrol Pharma 1 g pó para solução injectável, pó para solução injectável de 1000 mg, consubstanciada nos registos n.os 3373982, 3379385, 3379484, 3379583, 3379682 e 3379781, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Laboratório Normal - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome] 1 g pó para solução injectável, pó para solução injectável de 1000 mg, consubstanciada nos registos n.os [número], [número]85, 3379484, 3379583, 3379682 e 3379781, e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

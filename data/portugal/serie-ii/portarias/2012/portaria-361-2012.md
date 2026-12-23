@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Manda o Chefe do Estado-Maior do Exército que os oficiais abaixo discriminados,
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/08/154000000/2798927989.pdf)
 
-2 de julho de 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Henrique Augusto Fernandes de Melo Gomes, major-general.
+2 de julho de 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 206304192

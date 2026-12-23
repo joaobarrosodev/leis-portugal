@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 539/2001 - AP. - Por deliberação do conselho de administração de 30 de Novembro de 2000:
 
-Joaquim Artur Fernandes Feteira, chefe de serviço de ortopedia - autorizada a cessação da comissão de serviço como director do serviço de ortopedia, com efeitos a 30 de Novembro de 2000.
+[nome], chefe de serviço de ortopedia - autorizada a cessação da comissão de serviço como director do serviço de ortopedia, com efeitos a 30 de Novembro de 2000.
 
-Amândio José Correia Martins Couceiro, director clínico - autorizada a nomeação como director do serviço de ortopedia, em comissão de serviço, por três anos, com efeitos a 1 de Dezembro de 2000.
+[nome], director clínico - autorizada a nomeação como director do serviço de ortopedia, em comissão de serviço, por três anos, com efeitos a 1 de Dezembro de 2000.
 
 15 de Fevereiro de 2001. - A Administradora-Delegada, Isabel Neves.

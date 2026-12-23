@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -334,9 +336,9 @@ Pelo Empregador Público:
 
 Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional dos Açores.
 
-Durvalino Rosa Azevedo, Presidente da Junta de Freguesia de Ribeira Seca.
+[nome], Presidente da Junta de Freguesia de Ribeira Seca.
 
-Pela Associação Sindical, Benvinda de Fátima Lima Borges Santos e Maria Frederica Ressano Garcia M. Flores, na qualidade de membros da direção e mandatários do STAL.
+Pela Associação Sindical, [nome], na qualidade de membros da direção e mandatários do STAL.
 
 Depositado em 7 de janeiro de 2015, ao abrigo do artigo 365.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho sob o n.º 2/2015, a fls. 33 do Livro n.º 1.
 

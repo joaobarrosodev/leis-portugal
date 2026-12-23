@@ -4,7 +4,7 @@ id: pt:dre:1051076703:por
 title: Declaração de Retificação n.º 132/2026/2
 short_title: null
 summary: Retifica o Despacho (extrato) n.º 14973/2025, publicado no Diário da República, 2.ª série, n.º 242, de 17/12/2025,
-  referente a celebração de contrato de trabalho em funções públicas como assistente convidada com Mariana Soares Romeu Borralho.
+  referente a celebração de contrato de trabalho em funções públicas como assistente convidada com [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 14973/2025](ht
 
 Onde se lê:
 
-«Mariana Soares Romeu Borralho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 366,99 € como Assistente convidado a 30 %, correspondente ao escalão 1, índice 100, pelo período de 17/09/2025 a 13/03/2026, para exercer funções na Escola Superior de Tecnologia do Barreiro.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 366,99 € como Assistente convidado a 30 %, correspondente ao escalão 1, índice 100, pelo período de 17/09/2025 a 13/03/2026, para exercer funções na Escola Superior de Tecnologia do Barreiro.»
 
 deve ler-se:
 
-«Mariana Soares Romeu Borralho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 366,99 € como assistente convidada a 30 %, correspondente ao escalão 1, índice 100, pelo período de 06/10/2025 a 13/03/2026, para exercer funções na Escola Superior de Tecnologia do Barreiro.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 366,99 € como assistente convidada a 30 %, correspondente ao escalão 1, índice 100, pelo período de 06/10/2025 a 13/03/2026, para exercer funções na Escola Superior de Tecnologia do Barreiro.»
 
 9 de fevereiro de 2026. - A Administradora, Dr.ª Célia Costa.
 

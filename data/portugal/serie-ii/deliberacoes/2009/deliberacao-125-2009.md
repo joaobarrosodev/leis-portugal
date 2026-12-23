@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373560:por
 title: Deliberação n.º 125/2009
 short_title: null
-summary: Passagem à situação de mobilidade especial por opção voluntária da licenciada Aura Cristina Rosa da Lança Coelho
+summary: Passagem à situação de mobilidade especial por opção voluntária da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Mobilidade e dos Transportes Terrestres, I. P., de 19 de Dezembro de 2008, foi autorizado, nos termos do n.º 4 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, o pedido de passagem à situação de mobilidade especial por opção voluntária da seguinte funcionária do quadro de pessoal da ex-Direcção-Geral de Viação:
 
-Nome: Aura Cristina Rosa da Lança Coelho
+Nome: [nome]
 
 Vínculo: Nomeação definitiva
 

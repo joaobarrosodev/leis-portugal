@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2203805:por
 title: Deliberação n.º 491/2007
 short_title: null
-summary: Nomeação de Ana Maria Melo Ribeiro da Silva
+summary: Nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 491/2007
 
-Por deliberação do conselho de administração de 15 de Fevereiro de 2007, foi Ana Maria Melo Ribeiro da Silva, técnica de diagnóstico e terapêutica da 2.ª classe, área de análises clínicas e saúde publica, nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 15 de Fevereiro de 2007, foi [nome], técnica de diagnóstico e terapêutica da 2.ª classe, área de análises clínicas e saúde publica, nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 645/2002 - AP
 
-Deliberação n.º 645/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 7 de Dezembro de 2001, foi autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais à enfermeira Idalina Maria Moreira Fontes Dias, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso, pelo período de um ano, com efeitos a 1 de Outubro de 2001.
+Deliberação n.º 645/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 7 de Dezembro de 2001, foi autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais à enfermeira [nome], da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso, pelo período de um ano, com efeitos a 1 de Outubro de 2001.
 
 8 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

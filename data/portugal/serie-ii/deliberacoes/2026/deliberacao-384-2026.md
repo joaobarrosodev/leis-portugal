@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Eunice Maria Costa Pereira dos Santos, Enfermeira Gestora da UCSP de Ferreira do Alentejo, acumulando funções no Instituto Politécnico de Beja;
+[nome], Enfermeira Gestora da UCSP de Ferreira do Alentejo, acumulando funções no Instituto Politécnico de Beja;
 
-Telma Filipa Torres Lopes, Interna Internato Médico - Especialização, exercendo funções na Pediatria, acumulando funções em domicílios a título particular como Terapeuta da Fala;
+[nome], Interna Internato Médico - Especialização, exercendo funções na Pediatria, acumulando funções em domicílios a título particular como Terapeuta da Fala;
 
-Carla Sofia Farinha Pinheiro, Técnica superior especialista áreas diagnóstico e terapeuta, exercendo funções no serviço de Nutrição, acumulando funções na Santa Casa da Misericórdia de Serpa.
+[nome], Técnica superior especialista áreas diagnóstico e terapeuta, exercendo funções no serviço de Nutrição, acumulando funções na Santa Casa da Misericórdia de Serpa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

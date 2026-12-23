@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -79,8 +81,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2463280:por
-  label: "Dá por finda a missão de Miguel Ângelo da Conceição Alves pelo DESP.1196/2000(2ªSÉRIE).1999.12.29.MDN, DR.IIS [14]\
-    \ de 18/Jan/2000\0\0"
+  label: "Dá por finda a missão de [nome] pelo DESP.1196/2000(2ªSÉRIE).1999.12.29.MDN, DR.IIS [14] de 18/Jan/2000\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/1196-2000-2463280
   date: '1999-12-29'
 article_structure:

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2417983:por
 title: Portaria n.º 945/2009
 short_title: null
-summary: Reingresso no QP e reconstituição de carreira do Maj SAM NIM 51085911, José Duarte Simões Moura
+summary: Reingresso no QP e reconstituição de carreira do [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Portaria n.º 945/2009
 
-Por portaria de 28 de Julho de 2008 do Chefe do Estado-Maior do Exército, reingressou no Quadro Permanente do Serviço de Administração Militar o, MAJOR SAM 51085911, José Duarte Simões Moura desde 3 de Janeiro de 1975, data da Portaria do Chefe do Estado-Maior do Exército que o abateu ao quadro permanente, por ter sido considerado desertor, no posto de Major com antiguidade reportada a 06Out72 e à reconstituição de carreira, de acordo com o acórdão de 27 de Maio de 2004 do Tribunal Central Administrativo, competindo-lhe a seguinte antiguidade:
+Por portaria de 28 de Julho de 2008 do Chefe do Estado-Maior do Exército, reingressou no Quadro Permanente do Serviço de Administração Militar o, MAJOR SAM [número], [nome] desde 3 de Janeiro de 1975, data da Portaria do Chefe do Estado-Maior do Exército que o abateu ao quadro permanente, por ter sido considerado desertor, no posto de Major com antiguidade reportada a 06Out72 e à reconstituição de carreira, de acordo com o acórdão de 27 de Maio de 2004 do Tribunal Central Administrativo, competindo-lhe a seguinte antiguidade:
 
 Mantêm a antiguidade de Major reportada a 6 de Outubro de 1972.
 
-Fica intercalado na Lista Geral de Antiguidades do seu serviço, à esquerda do então Major 51120311 - Luís Severino Laje Faria Ribeiro.
+Fica intercalado na Lista Geral de Antiguidades do seu serviço, à esquerda do então Major [número] - [nome].
 
 Tem direitos administrativos desde 22 de Outubro de 1996 (data em que se apresentou e transitou para a situação de reserva, por ter atingido a idade limite do seu posto, nos termos do artigo 167.º, alínea a) E 168.º do EMFAR, aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Ampliação da Escola EB 123 de Alandroal e Edifício Pré-Escolar em mais Duas 
 
 Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Alandroal na sua reunião realizada no dia 27/03/2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia consagrado através do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar a Ampliação da Escola EB 123 de Alandroal e Edifício Pré-Escolar em mais Duas Salas de Actividades Escolares e Uma Sala Polivalente incluindo Serviços de Apoio, como uma acção integrada no eixo prioritário da "Modernização do Parque Escolar" e estabelecer a prioridade deste investimento, nos termos do n.º 5 do artigo 1.º do referido diploma, com vista a seguir-se o procedimento por Ajuste Directo, consignado no seu artigo 5.º
 
-Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 23.04.2009 proceder ao convite das seguintes entidades: Construções Gabriel A.S. Couto, S. A., Aquino Construções, S. A., e Lena Engenharia e Construções Açores, S. A.
+Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 23.04.2009 proceder ao convite das seguintes entidades: [nome], S. A., [nome], S. A., e Lena Engenharia e Construções Açores, S. A.
 
 29 de Abril de 2009. - O Presidente da Câmara, João José Martins Nabais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,6 +128,6 @@ b) Ano económico 2026: 84 010,83 euros.
 
 5 - A presente deliberação produz efeitos a partir da data da sua assinatura.
 
-13/05/2025. - A Presidente da Mesa da Assembleia Geral, Reitora da Universidade de Évora, Prof.ª Doutora Hermínia Maria da Vasconcelos Alves Vilar. - O Vice-Presidente da Mesa da Assembleia Geral, Reitor da Universidade do Algarve, Prof. Doutor Paulo Manuel Roque Águas. - O Secretário da Mesa da Assembleia Geral, Reitor da Universidade Nova de Lisboa, Prof. Doutor João de Deus Santos Sáàgua.
+13/05/2025. - A Presidente da Mesa da Assembleia Geral, Reitora da Universidade de Évora, Prof.ª [nome]. - O Vice-Presidente da Mesa da Assembleia Geral, Reitor da Universidade do Algarve, Prof. [nome]. - O Secretário da Mesa da Assembleia Geral, Reitor da Universidade Nova de Lisboa, Prof. [nome].
 
 319193837

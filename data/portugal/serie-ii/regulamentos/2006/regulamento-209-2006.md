@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ validation:
 
 Preâmbulo
 
-A Biblioteca da Ordem dos Advogados abriu ao público em 1 de Março de 1932, à consulta dos advogados inscritos na Ordem, assim como aos magistrados. O seu acervo documental inicial compreendia cerca de 5000 volumes que lhe foram doados em 1929 pela Associação dos Advogados de Lisboa. O primeiro director da Biblioteca foi o bastonário Vicente Rodrigues Monteiro e seu bibliotecário Theotónio de Malta Jotta, que exerceria tais funções durante mais de quatro décadas.
+A Biblioteca da Ordem dos Advogados abriu ao público em 1 de Março de 1932, à consulta dos advogados inscritos na Ordem, assim como aos magistrados. O seu acervo documental inicial compreendia cerca de 5000 volumes que lhe foram doados em 1929 pela Associação dos Advogados de Lisboa. O primeiro director da Biblioteca foi o bastonário [nome] e seu bibliotecário [nome], que exerceria tais funções durante mais de quatro décadas.
 
-O primeiro Regulamento da Biblioteca data de 1941, tendo sido seu autor o Dr. Fernando Caetano Pereira.
+O primeiro Regulamento da Biblioteca data de 1941, tendo sido seu autor o Dr. [nome].
 
-Nos mandatos do bastonário Adelino da Palma Carlos (1951-1956), a Biblioteca alcançou notável desenvolvimento pela mão do seu então director Dr. Fernando de Abranches Ferrão, transformando-se numa das primeiras bibliotecas jurídicas portuguesas.
+Nos mandatos do bastonário [nome] (1951-1956), a Biblioteca alcançou notável desenvolvimento pela mão do seu então director Dr. [nome], transformando-se numa das primeiras bibliotecas jurídicas portuguesas.
 
 A actividade da Biblioteca viria a ser interrompida entre Junho de 1989 e Fevereiro de 1992, por motivo das extensas obras de beneficiação que, nesse período, tiveram lugar no edifício sede da Ordem dos Advogados.
 
-Desde então, a Biblioteca conheceu um período de ampla remodelação e modernização em várias vertentes, sendo seu director, entre 1993 e 2003, o bastonário António Osório de Castro, salientando-se o aumento crescente e significativo do seu acervo documental, bem como do número de utilizadores, a contratação de técnicos com formação específica na área de ciências documentais, a informatização dos seus serviços e dos diversos procedimentos relacionados com o tratamento documental, oferecendo presentemente aos seus utilizadores um conjunto amplo e diversificado de serviços.
+Desde então, a Biblioteca conheceu um período de ampla remodelação e modernização em várias vertentes, sendo seu director, entre 1993 e 2003, o bastonário [nome], salientando-se o aumento crescente e significativo do seu acervo documental, bem como do número de utilizadores, a contratação de técnicos com formação específica na área de ciências documentais, a informatização dos seus serviços e dos diversos procedimentos relacionados com o tratamento documental, oferecendo presentemente aos seus utilizadores um conjunto amplo e diversificado de serviços.
 
 Por força da entrada em vigor do novo Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, incumbe ao conselho geral a aprovação dos regulamentos necessários à execução deste diploma, designadamente o Regulamento ora em apreço.
 
@@ -155,7 +157,7 @@ a) Monografias, organizadas numericamente e classificadas por ramos do direito;
 
 b) Publicações periódicas - revistas e outros periódicos nacionais e estrangeiros, parte dos quais com assinatura activa;
 
-c) Fundos documentais especiais reservados - Biblioteca Bastonário Adelino da Palma Carlos, Fundo de Livro Antigo, espólios documentais pessoais e manuscritos;
+c) Fundos documentais especiais reservados - Biblioteca Bastonário [nome], Fundo de Livro Antigo, espólios documentais pessoais e manuscritos;
 
 d) Material não-livro - colecção de CD-ROM e disquetes que incluem enciclopédias, dicionários, bases de dados de legislação e jurisprudência, nacional e estrangeira, códigos e tratados internacionais;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1482/2024
 
-Na sequência do Despacho n.º 3582-A/2024, de 02 abril de 2024 do Gabinete do Secretário de Estado da Saúde, pulicado no Diário da República, 2.ª série, n.º 65 de 02 de abril e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., tomada na ata n.º 705 de 31 de outubro de 2024, António Nelson Gomes Rodrigues, assistente graduado de medicina geral e familiar, é nomeado na categoria de assistente graduado sénior de medicina geral e familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
+Na sequência do Despacho n.º 3582-A/2024, de 02 abril de 2024 do Gabinete do Secretário de Estado da Saúde, pulicado no Diário da República, 2.ª série, n.º 65 de 02 de abril e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., tomada na ata n.º 705 de 31 de outubro de 2024, [nome], assistente graduado de medicina geral e familiar, é nomeado na categoria de assistente graduado sénior de medicina geral e familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
 
 5 de novembro de 2024. - A Vogal Executiva do Conselho de Administração, Susana Maria Lopes Cardoso.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,33 +160,33 @@ I - Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Có
 
 O Conselho Diretivo delibera delegar e subdelegar nos diretores executivos dos Agrupamentos de Centros de Saúde (ACES) do SNS da área da Administração Regional de Saúde do Centro, bem como na Presidente do Conselho Clínico do Agrupamento de Centros de Saúde do Pinhal Litoral II, a saber:
 
-ACES Baixo Vouga I - Dr.ª Ana Maria Pires de Oliveira;
+ACES Baixo Vouga I - Dr.ª [nome];
 
-ACES Baixo Vouga II - Dr.ª Maria Fernanda de Jesus Loureiro;
+ACES Baixo Vouga II - Dr.ª [nome];
 
-ACES Baixo Vouga III - Dr. Manuel Duarte de Rezende Pereira Sebe;
+ACES Baixo Vouga III - Dr. [nome];
 
-ACES Cova da Beira - Dr. Manuel Tomás Geraldes;
+ACES Cova da Beira - Dr. [nome];
 
-ACES Baixo Mondego I - Dr.ª Maria Augusta Mota Faria da Conceição;
+ACES Baixo Mondego I - Dr.ª [nome];
 
-ACES Baixo Mondego II - Dr. Rui Miguel Bessone Pereira Resendes do Couto;
+ACES Baixo Mondego II - Dr. [nome];
 
-ACES Baixo Mondego III - Dr. Carlos Alberto Castelo- Branco Ordens;
+ACES Baixo Mondego III - Dr. [nome]- Branco Ordens;
 
-ACES Pinhal Interior Norte I - Dr. António José Costa Sequeira;
+ACES Pinhal Interior Norte I - Dr. [nome];
 
-ACES Pinhal Interior Norte II - Dr.ª Aida Maria Bravo Grilo;
+ACES Pinhal Interior Norte II - Dr.ª [nome];
 
-ACES Pinhal Litoral I - Dr.ª Maria Alexandra Liz Cardoso Tomás Borges;
+ACES Pinhal Litoral I - Dr.ª [nome];
 
-ACES Pinhal Litoral II - Dr.ª Maria Isabel Domingues Poças Santos;
+ACES Pinhal Litoral II - Dr.ª [nome];
 
-ACES Dão Lafões I - Dr. José Carlos Coelho Ferreira de Almeida;
+ACES Dão Lafões I - Dr. [nome];
 
-ACES Dão Lafões II - Dr.ª Mercedes Margarida Carracha Parrado de Figueiredo;
+ACES Dão Lafões II - Dr.ª [nome];
 
-ACES Dão Lafões III - Dr. José Alberto Ramos Craveiro,
+ACES Dão Lafões III - Dr. [nome],
 
 competências para a prática dos seguintes atos no âmbito das respetivas unidades de saúde:
 
@@ -254,6 +256,6 @@ II - Ficam, por este meio, revogados a deliberação n.º 2314/2010, publicada n
 
 III - A presente deliberação produz efeitos desde 8 de outubro de 2011, ficando por este meio ratificados todos os atos que, no âmbito dos poderes ora delegados e subdelegados, tenham sido praticados pelos referidos Diretores Executivos e Presidente do Conselho Clínico do Agrupamento de Centros de Saúde do Pinhal Litoral II.
 
-9 de dezembro de 2011. - O Conselho Diretivo da Administração Regional de Saúde do Centro, I. P.: Dr. José Manuel Azenha Tereso presidente - Dr. Fernando José Ramos Lopes de Almeida, vogal - Dr. Luís Manuel Militão Mendes Cabral, vogal.
+9 de dezembro de 2011. - O Conselho Diretivo da Administração Regional de Saúde do Centro, I. P.: Dr. [nome] presidente - Dr. Fernando José Ramos Lopes de Almeida, vogal - Dr. Luís Manuel Militão Mendes Cabral, vogal.
 
 205569467

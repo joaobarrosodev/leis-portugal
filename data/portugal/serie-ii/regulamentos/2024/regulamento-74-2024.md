@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838325423:por
 title: Regulamento n.º 74/2024
 short_title: null
-summary: Aprova o Regulamento do Museu Histórico-Militar de Almeida
+summary: Aprova o Regulamento do Museu Histórico-Militar [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Regulamento n.º 74/2024
 
-Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 07 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 22 de dezembro de 2023, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento do Museu Histórico-Militar de Almeida, na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 07 de novembro de 2023. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
+Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 07 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 22 de dezembro de 2023, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento do Museu Histórico-Militar [nome], na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 07 de novembro de 2023. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
 
 11 de janeiro de 2024. - O Presidente da Câmara Municipal, Eng.º António José Monteiro Machado.
 
-Regulamento do Museu Histórico-Militar de Almeida
+Regulamento do Museu Histórico-Militar [nome]
 
 Preâmbulo
 
@@ -154,9 +156,9 @@ Esta opção multimédia, computadores com disco ótico interativo, painéis de 
 
 O presente Regulamento é elaborado ao abrigo dos artigos 112.º e 241.º da Constituição da República Portuguesa, conjugado com o artigo 52.º da Lei n.º.47/2004 de 19 de agosto e com o n.º 1 da alínea g) do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro.
 
-Localização: Casamatas - Museu Histórico-Militar de Almeida, situa-se na Rua da Muralha, s/n.º, 6350-239 Almeida.
+Localização: Casamatas - Museu Histórico-Militar [nome], situa-se na Rua da Muralha, s/n.º, 6350-239 Almeida.
 
-Telefone: (+351) 271571229; Correio eletrónico: museu.militar@cm-almeida.pt.
+Telefone: (+351) [número]; Correio eletrónico: museu.militar@cm-almeida.pt.
 
 Sítio na Web: https://apps.squad.pt/MWeb_CMAlmeida
 
@@ -164,7 +166,7 @@ Coordenadas GPS: 40º 43'36"N; 6º 54'15"O
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento, estabelece as normas, procedimentos e organização interna, bem como, o funcionamento do Museu Histórico-Militar de Almeida, adiante designado de forma abreviada por Museu.
+O presente regulamento, estabelece as normas, procedimentos e organização interna, bem como, o funcionamento do Museu Histórico-Militar [nome], adiante designado de forma abreviada por Museu.
 
 ###### Artigo 3.º — Missão
 
@@ -226,7 +228,7 @@ m) Reconhecer o Baluarte de S. João de Deus como uma peça singular do conjunto
 
 ###### Artigo 6.º — Inventário
 
-1 - Todos os bens culturais incorporados no Museu Histórico-Militar de Almeida são objeto de registo individual.
+1 - Todos os bens culturais incorporados no Museu Histórico-Militar [nome] são objeto de registo individual.
 
 2 - O Museu dispõe de um Inventário Geral em livro manuscrito e em suporte informático com software adequado.
 
@@ -236,7 +238,7 @@ O MHMA trabalha e investiga uma área vasta de temáticas a fim de responder efi
 
 1 - Dedica-se particularmente ao estudo da fortificação enquanto peça maior da sua razão de ser, à evolução da arquitetura da Praça-Forte em adequação com táticas e armaria.
 
-2 - De forma mais particular estuda e investiga a conformação do Baluarte de S. João de Deus, suas características e construção, faz estudos comparativos com outras peças semelhantes com vista a um mais completo conhecimento da peça em presença. No âmbito do Baluarte de S. João de Deus ainda estuda as mais diversas autorias dos seus interventores como é o caso do Manoel de Azevedo Fortes, Maximiniano José da Serra, António Anastácio de Souza e Miranda, Jozé Maria Ferreira, Jozé Joaquim da Cunha (responsáveis pelos desenhos e perfis cortadoras do baluarte com cavaleiro e das pontes dormentes da praça), entre outros que o representam.
+2 - De forma mais particular estuda e investiga a conformação do Baluarte de S. João de Deus, suas características e construção, faz estudos comparativos com outras peças semelhantes com vista a um mais completo conhecimento da peça em presença. No âmbito do Baluarte de S. João de Deus ainda estuda as mais diversas autorias dos seus interventores como é o caso do [nome], [nome], [nome], [nome], [nome] (responsáveis pelos desenhos e perfis cortadoras do baluarte com cavaleiro e das pontes dormentes da praça), entre outros que o representam.
 
 Dentro da funcionalidade do edifício, o MHMA estuda práticas militares que se adequem e caibam no MHMA a fim de perceber melhor os seus atributos não documentados.
 
@@ -246,7 +248,7 @@ A investigação abarca ainda a cronologia dos séc. XVII e XVII procurando acom
 
 a) O museu está disponível para colaborar com investigadores externos à instituição, sempre que lhe seja possível. A esses investigadores, quer a título individual ou associados a escolas e universidades, e/ou outras entidades públicas e privadas é-lhes facultado o acesso às coleções e à respetiva documentação. A investigação externa tem como fim último o conhecimento científico do acervo do museu bem como a sua divulgação e fruição por um maior número de pessoas.
 
-b) Normas para a utilização das coleções e documentos: O Museu Histórico-Militar de Almeida faculta sempre que possível aos investigadores que o solicitem as informações (fotográficas e documentais) que possui e que os investigadores desejem utilizar nas suas apresentações públicas ou nas suas publicações. No entanto, é necessário que o investigador o solicite por escrito e que fique explícito o que se pretende consultar ou obter do museu e com que finalidade.
+b) Normas para a utilização das coleções e documentos: O Museu Histórico-Militar [nome] faculta sempre que possível aos investigadores que o solicitem as informações (fotográficas e documentais) que possui e que os investigadores desejem utilizar nas suas apresentações públicas ou nas suas publicações. No entanto, é necessário que o investigador o solicite por escrito e que fique explícito o que se pretende consultar ou obter do museu e com que finalidade.
 
 Caso se verifique o uso indevido e não autorizado de dados pertencentes ao museu, serão acionados os direitos legais segundo o estipulado no Código do direito de autor.
 
@@ -348,7 +350,7 @@ g) As visitas guiadas com escolas obedecem a uma marcação prévia de 5 dias ú
 
 2 - Ao Funcionário cabe a prestação de auxílio e a orientação de visitas destinadas a pessoas com deficiência sempre que seja possível.
 
-3 - O Museu Histórico-Militar de Almeida localiza-se num edifício histórico adaptado, pelo que apresenta alguns constrangimentos relativamente às acessibilidades, mobilidade, conforto e segurança, procurando-se, contudo, que, apesar das condicionantes existentes, o público com deficiência ou mobilidade condicionada possa usufruir dos referidos espaços.
+3 - O Museu Histórico-Militar [nome] localiza-se num edifício histórico adaptado, pelo que apresenta alguns constrangimentos relativamente às acessibilidades, mobilidade, conforto e segurança, procurando-se, contudo, que, apesar das condicionantes existentes, o público com deficiência ou mobilidade condicionada possa usufruir dos referidos espaços.
 
 ### CAPÍTULO IV — Instrumentos de Divulgação
 
@@ -376,7 +378,7 @@ a) A escola vai ao museu - realização de visitas guiadas à exposição do Mus
 
 b) Oficinas educativas. Com o propósito de reforçar a comunicação com os públicos e nomeadamente os mais jovens, a oficina educativa possibilita uma aprendizagem mais direta na ótica do "aprender fazendo", coadjuvando o saber teórico de uma forma mais lúdica e prática.
 
-3 - Utilização destes serviços. Os professores e alunos que pretendam utilizar os serviços mencionados, podem informar-se no museu sobre o programa anual de atividades dirigido à comunidade escolar e dirigir-se pessoalmente, por escrito, telefonicamente, ou por e-mail ao Museu Histórico-Militar de Almeida.
+3 - Utilização destes serviços. Os professores e alunos que pretendam utilizar os serviços mencionados, podem informar-se no museu sobre o programa anual de atividades dirigido à comunidade escolar e dirigir-se pessoalmente, por escrito, telefonicamente, ou por e-mail ao Museu Histórico-Militar [nome].
 
 a) A marcação destes serviços é feita através do serviço educativo do museu, de terça-feira a sexta-feira, durante o horário de expediente.
 
@@ -412,7 +414,7 @@ O Museu Histórico-Militar colabora com outros museus nomeadamente com o Museu M
 
 ###### Artigo 22.º — Voluntariado
 
-O Museu Histórico-Militar de Almeida aceita voluntários maiores de idade que acedam participar, de forma desinteressada e não remunerada, em atividades superiormente definidas pela direção do museu e aprovadas pelo município, em horário a combinar, e integradas no âmbito de projetos, programas e outras formas de intervenção, sempre desenvolvidas sem fins lucrativos, de acordo com o estipulado nos Decretos-Leis n.os [71/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1998-197756), de 3 de novembro, e [389/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-1999-667920) de 30 de setembro.
+O Museu Histórico-Militar [nome] aceita voluntários maiores de idade que acedam participar, de forma desinteressada e não remunerada, em atividades superiormente definidas pela direção do museu e aprovadas pelo município, em horário a combinar, e integradas no âmbito de projetos, programas e outras formas de intervenção, sempre desenvolvidas sem fins lucrativos, de acordo com o estipulado nos Decretos-Leis n.os [71/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1998-197756), de 3 de novembro, e [389/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-1999-667920) de 30 de setembro.
 
 ### CAPÍTULO VI — Taxas e tarifas
 
@@ -426,7 +428,7 @@ O Museu Histórico-Militar de Almeida aceita voluntários maiores de idade que a
 
 ###### Artigo 24.º — Revisão do presente regulamento
 
-1 - Este regulamento é revisto e atualizado sempre que sejam criados novos núcleos museológicos do Museu Histórico-Militar de Almeida e quando exista matéria que justifique essa revisão.
+1 - Este regulamento é revisto e atualizado sempre que sejam criados novos núcleos museológicos do Museu Histórico-Militar [nome] e quando exista matéria que justifique essa revisão.
 
 2 - A responsabilidade da revisão é do responsável pelo Museu com a aprovação do Município de Almeida.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1519312:por
 title: Portaria n.º 706/2010
 short_title: null
-summary: Louvor e concessão de medalha ao MGEN Rui Mendonça
+summary: Louvor e concessão de medalha ao MGEN [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 706/2010
 
-Louvo o major-general, NIM 04794372, Rui António Faria de Mendonça pela forma muito profissional e prestigiante como, desde 1 de Março de 2010, vem desempenhando o cargo de chefe do meu Gabinete, findando a sua derradeira comissão de serviço como militar na situação de activo e culminando uma extensa e distinta carreira de 38 anos de dedicação e abnegação ao Exército, às Forças Armadas e à Defesa Nacional.
+Louvo o major-general, NIM [número], [nome] pela forma muito profissional e prestigiante como, desde 1 de Março de 2010, vem desempenhando o cargo de chefe do meu Gabinete, findando a sua derradeira comissão de serviço como militar na situação de activo e culminando uma extensa e distinta carreira de 38 anos de dedicação e abnegação ao Exército, às Forças Armadas e à Defesa Nacional.
 
-Oficial general muito prestigiado, o major-general Rui Faria de Mendonça tem vindo a desempenhar de forma excepcionalmente competente as muito exigentes e delicadas funções de chefe do Gabinete do Ministro da Defesa Nacional.
+Oficial general muito prestigiado, o major-general [nome] tem vindo a desempenhar de forma excepcionalmente competente as muito exigentes e delicadas funções de chefe do Gabinete do Ministro da Defesa Nacional.
 
-Constatei permanentemente a excelência do nível de desempenho, colaboração e dedicação do major-general Rui Mendonça pela importância, afinco e oportunidade das suas intervenções, seja por sua iniciativa, seja sempre que solicitado a tal, evidenciando permanente bom senso e julgamento prudente, contribuindo para um íntegro e ponderado apoio à decisão do Ministro da Defesa Nacional.
+Constatei permanentemente a excelência do nível de desempenho, colaboração e dedicação do major-general [nome] pela importância, afinco e oportunidade das suas intervenções, seja por sua iniciativa, seja sempre que solicitado a tal, evidenciando permanente bom senso e julgamento prudente, contribuindo para um íntegro e ponderado apoio à decisão do Ministro da Defesa Nacional.
 
-A cordialidade e fino trato relevados pelo major-general Rui Mendonça têm sido notórios, desempenhando um incontornável papel na articulação com os outros Gabinetes do Governo, mas também com os Serviços Centrais de Suporte do Ministério da Defesa Nacional, com o Estado-Maior-General das Forças Armadas e com os ramos.
+A cordialidade e fino trato relevados pelo major-general [nome] têm sido notórios, desempenhando um incontornável papel na articulação com os outros Gabinetes do Governo, mas também com os Serviços Centrais de Suporte do Ministério da Defesa Nacional, com o Estado-Maior-General das Forças Armadas e com os ramos.
 
-Destaca-se, neste particular, o envolvimento do major-general Rui Mendonça nas questões estruturantes para a defesa nacional, em que o profundo conhecimento dos assuntos se traduziu na importante colaboração por si prestada para a concretização dos objectivos estabelecidos.
+Destaca-se, neste particular, o envolvimento do major-general [nome] nas questões estruturantes para a defesa nacional, em que o profundo conhecimento dos assuntos se traduziu na importante colaboração por si prestada para a concretização dos objectivos estabelecidos.
 
-O major-general Rui Faria de Mendonça, dotado de excepcionais qualidades e virtudes pessoais, pela afirmação constante de elevados dotes de carácter, lealdade e um forte espírito de missão, tem-se constituído como um exemplo de consolidada convicção, alicerçada no seu sentido ético e num coerente conjunto de valores.
+O major-general [nome], dotado de excepcionais qualidades e virtudes pessoais, pela afirmação constante de elevados dotes de carácter, lealdade e um forte espírito de missão, tem-se constituído como um exemplo de consolidada convicção, alicerçada no seu sentido ético e num coerente conjunto de valores.
 
-Atento quanto precede, pela elevada competência, notável empenho, alto sentido das responsabilidades, exemplar conduta, apurado bom senso, realismo e grande capacidade de relacionamento, é o major-general Rui António Faria de Mendonça merecedor de público destaque pela forma muito competente e zelosa como tem vindo a desempenhar as funções de meu chefe do Gabinete, e entendo que os serviços por si prestados sejam considerados como extraordinários, muito relevantes e distintíssimos, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional e para o País.
+Atento quanto precede, pela elevada competência, notável empenho, alto sentido das responsabilidades, exemplar conduta, apurado bom senso, realismo e grande capacidade de relacionamento, é o major-general [nome] merecedor de público destaque pela forma muito competente e zelosa como tem vindo a desempenhar as funções de meu chefe do Gabinete, e entendo que os serviços por si prestados sejam considerados como extraordinários, muito relevantes e distintíssimos, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau de ouro, ao major-general Rui António Faria de Mendonça.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau de ouro, ao major-general [nome].
 
 10 de Setembro de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

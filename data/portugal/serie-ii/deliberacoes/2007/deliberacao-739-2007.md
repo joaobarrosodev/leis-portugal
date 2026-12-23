@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Para conhecimento dos interessados e devidos efeitos se publica a lista de class
 
 ... Valores
 
-1.º Cláudia Maria Pereira Pedrosa ... 18,06
+1.º [nome] ... 18,06
 
-2.º Marta Vila Real Magalhães Coelho Maia Gonçalves ... 17,78
+2.º [nome] ... 17,78
 
-3.º Sara Lúcia Almeida Figueiredo Teles Lopes ... 16,80
+3.º [nome] ... 16,80
 
-4.º Márcia Raquel Passos Castro Sousa Ferreira ... 15,88
+4.º [nome] ... 15,88
 
-5.º Maria Fátima Jesus Costa Madruga ... 13,69
+5.º [nome] ... 13,69
 
 A contar da data da publicação do presente aviso, é concedido aos candidatos o prazo de 10 dias úteis para eventuais recursos, a interpor nos termos do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, para o secretário-geral do Ministério da Saúde, que deverão ser entregues no Serviço de Pessoal deste Centro Hospitalar, sito na Rua de Conceição Fernandes, 4434-502 Vila Nova de Gaia, ou enviados pelo correio em carta registada e com aviso de recepção.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1996/2010
 
 Para os devidos efeitos, torna-se pública a alteração da composição do júri do procedimento concursal publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, aviso n.º 13935/2010. Assim, rectifica-se que onde se lê:
 
-«Presidente - Vereador João Fernando Brito Nogueira.
+«Presidente - Vereador [nome].
 
-Vogais efectivos: José António Salazar Bento da Silva e Paula Maria Fernandes Vieira, ambos Coordenadores Técnicos.
+Vogais efectivos: [nome], ambos Coordenadores Técnicos.
 
-Vogais suplentes: Vereadora Sandra Maria Pereira Pontedeira e Maria Lucinda C. Oliveira Malheiro, Assistente Técnico.»
+Vogais suplentes: Vereadora [nome], Assistente Técnico.»
 
 deve ler-se:
 
-«Presidente - chefe de divisão Administrativa e Financeira, Vítor Manuel Passos Pereira.
+«Presidente - chefe de divisão Administrativa e Financeira, [nome].
 
-Vogais efectivos: Carmen de la Salete Oliveira Araújo e Anabela Gonçalves Oliveira, ambas técnicas superiores.
+Vogais efectivos: [nome], ambas técnicas superiores.
 
-Vogais suplentes: coordenador José António Salazar Bento da Silva e Maria Lucinda C. Oliveira Malheiro, assistente técnico.
+Vogais suplentes: coordenador [nome], assistente técnico.
 
 13 de Setembro de 2010. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

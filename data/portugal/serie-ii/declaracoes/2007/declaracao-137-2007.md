@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 137/2007
 
-Por deliberação do conselho de administração de 14 de Fevereiro de 2007, Ana Paula Coutinho Sargaço Mendes, assistente hospitalar de psiquiatria, foi nomeada, em comissão de serviço, directora do serviço ambulatório do Departamento de Psiquiatria e Saúde Mental, e António José Cruz Mesquita Figueiredo, assistente graduado de psiquiatria, foi nomeado, em comissão de serviço, director do serviço de internamento do Departamento de Psiquiatria e Saúde Mental, com efeitos a 14 de Fevereiro de 2007 (cargo não remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+Por deliberação do conselho de administração de 14 de Fevereiro de 2007, [nome], assistente hospitalar de psiquiatria, foi nomeada, em comissão de serviço, directora do serviço ambulatório do Departamento de Psiquiatria e Saúde Mental, e [nome], assistente graduado de psiquiatria, foi nomeado, em comissão de serviço, director do serviço de internamento do Departamento de Psiquiatria e Saúde Mental, com efeitos a 14 de Fevereiro de 2007 (cargo não remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 1 de Junho de 2007. - A Chefe de Secção, Maria Margarida Nogueira Marques.

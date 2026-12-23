@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 953/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Abril de 2000:
 
-Elizabete Pires Gil, enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro do mesmo Hospital, com efeitos a partir de 19 de Abril de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro do mesmo Hospital, com efeitos a partir de 19 de Abril de 2000, por ter sido declarada a urgente conveniência de serviço.
 
 Por deliberação do conselho de administração do Hospital de Santa Marta de 3 de Maio de 2000:
 
-Palmira Júlia Alves e Artur Jorge Gonçalves dos Santos, enfermeiros, nível 1, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeados enfermeiros, nível 1, do quadro do mesmo Hospital, com efeitos a partir de 3 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], enfermeiros, nível 1, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeados enfermeiros, nível 1, do quadro do mesmo Hospital, com efeitos a partir de 3 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço.
 
-Lúcio Lara Almeida da Silva, enfermeiro, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeado enfermeiro, nível 1, do quadro de mesmo Hospital.
+[nome], enfermeiro, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeado enfermeiro, nível 1, do quadro de mesmo Hospital.
 
 Por deliberação do conselho de administração do Hospital de Santa Marta de 10 de Maio de 2000:
 
-Ana Filipa da Silva Dias, enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro de pessoal do mesmo Hospital, com efeitos a partir de 10 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro de pessoal do mesmo Hospital, com efeitos a partir de 10 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço.
 
-Sónia Sofia Poeiras Carlos, enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro do mesmo Hospital.
+[nome], enfermeira, nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeada enfermeira, nível 1, do quadro do mesmo Hospital.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

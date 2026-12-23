@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 569/2003 (2.ª série)
 
-Portaria n.º 569/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o primeiro-sargento QAMAN (61908773) António Augusto Eugénio passe à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Fevereiro de 2003. Fica com a remuneração mensal de Euro 1415,17. Conta 36 anos, 4 meses e 20 dias de serviço, nos termos do artigo 45.º do EMFAR.
+Portaria n.º 569/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o primeiro-sargento QAMAN ([número]) [nome] passe à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Fevereiro de 2003. Fica com a remuneração mensal de Euro 1415,17. Conta 36 anos, 4 meses e 20 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 9 de Abril de 2003. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director, José Manuel Freire Nogueira, major-general.

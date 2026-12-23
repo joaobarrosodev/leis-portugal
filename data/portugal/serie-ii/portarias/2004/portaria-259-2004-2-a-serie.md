@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,33 +87,33 @@ validation:
 
 Portaria n.º 259/2004 (2.ª série). - Por portaria de 12 de Fevereiro de 2004 do GEN CEME, foram graduados ao posto de aspirante a oficial aluno, nos termos do artigo 69.º do EMFAR e do despacho n.º 66/CEME/01, de 14 de Março, os seguintes militares:
 
-1SAR CAV (10569889) Manuel João Pires Cordeiro.
+1SAR CAV ([número]) [nome].
 
-1SAR TM (03200588) José Alexandre Russo Pinto.
+1SAR TM ([número]) [nome].
 
-1SAR CAV (13480588) Paulo José Ferreira Alves.
+1SAR CAV ([número]) [nome].
 
-1SAR TM (12393888) José Luís Mendes Torres.
+1SAR TM ([número]) [nome].
 
-1SAR CAV (01977689) Luís Filipe Rosa Mourão Garcia.
+1SAR CAV ([número]) [nome].
 
-1SAR AM (02687889) Joaquim José da Cunha Roberto.
+1SAR AM ([número]) [nome].
 
-1SAR SMAT (01955989) Osvaldo José Maria.
+1SAR SMAT ([número]) [nome].
 
-1SAR SMAT (05940089) Rui Manuel Gaspar Rodrigues.
+1SAR SMAT ([número]) [nome].
 
-1SAR TM (06954488) Augusto Manuel Andrade Santos.
+1SAR TM ([número]) [nome].
 
-1SAR SMAT (06579890) Mário Fernando dos Santos Constança.
+1SAR SMAT ([número]) [nome].
 
-1SAR AM (02087290) Carlos Alberto Domingos Salgado.
+1SAR AM ([número]) [nome].
 
-1SAR SGE (01254191) Pedro Manuel Miranda Veríssimo.
+1SAR SGE ([número]) [nome].
 
-1SAR AM (03542790) Rui Manuel Caeiro Ramalho.
+1SAR AM ([número]) [nome].
 
-1SAR SMAT (00663589) Paulo Alexandre V. Correia Andrade.
+1SAR SMAT ([número]) [nome].
 
 Contam a graduação no posto de aspirante a oficial aluno desde 27 de Fevereiro de 2004, sem prejuízo do regime remuneratório mais favorável.
 

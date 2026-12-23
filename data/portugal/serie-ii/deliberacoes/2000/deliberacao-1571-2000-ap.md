@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1571/2000 - AP. - Por deliberação do conselho de administração em 18 de Agosto de 2000:
 
-Dr. Manuel José Lemos Gil Marinho, assistente de obstetrícia/ginecologia do quadro de pessoal deste Hospital - autorizada licença sem vencimento até noventa dias, a partir de 2 de Agosto de 2000.
+Dr. [nome], assistente de obstetrícia/ginecologia do quadro de pessoal deste Hospital - autorizada licença sem vencimento até noventa dias, a partir de 2 de Agosto de 2000.
 
 22 de Agosto de 2000. - O Presidente do Conselho de Administração, José Alberto Cardoso Marques.

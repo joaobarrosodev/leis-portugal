@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 1210/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais por três meses, com início em 1 de Maio de 2001, aos seguintes enfermeiros do serviço de bloco operatório central:
 
-Albino Martins Cunha - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Custódia Céu Alves Amorim - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Fátima Jesus Santos Pires - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Idalina Maria Ferreira Araújo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Celeste Fonseca Ferreira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Inês Magalhães Azevedo Reina Dourado - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria José Braga Soares Lopes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Paula Araújo Machado - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Mário Luís Ferreira Santos - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Rodrigo Almeida - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Teresa Jesus Silva Macedo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 30 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

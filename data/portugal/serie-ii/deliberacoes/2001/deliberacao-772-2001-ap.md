@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 772/2001 - AP. - Por despacho de 21 de Fevereiro de 2001 do S
 
 Nome ................................ Data de início
 
-Andrea Maria de Jesus Lopes .......... 13-11-2000
+[nome] .......... 13-11-2000
 
-Graça Maria dos Santos Lucas ......... 13-11-2000
+[nome] ......... 13-11-2000
 
-Sónia Maria Gomes Pereira de Brito ... 27-11-2000
+[nome] ... 27-11-2000
 
 20 de Março de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

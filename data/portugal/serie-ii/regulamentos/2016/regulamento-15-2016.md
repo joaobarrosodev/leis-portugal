@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Considerando que a Direção-Geral da Saúde (DGS) é a entidade competente para
 
 Considerando que o Instituto de Higiene e Medicina Tropical (IHMT) é uma unidade orgânica da Universidade Nova de Lisboa, que se rege por Estatutos homologados pelo [Despacho n.º 13946/2014](https://diariodarepublica.pt/dr/detalhe/despacho/13946-2014-58899004), publicado na 2.ª série do Diário da República, de 17 de novembro de 2014.
 
-Considerando o Protocolo de Cooperação estabelecido entre o Ministério da Saúde e a Universidade Nova de Lisboa, em 16 de julho de 2014, destinado à prestação de apoio, através do IHMT, aos Países de Língua Oficial Portuguesa para reforço das suas Instituições de Saúde e Investigação Aplicada ao setor da saúde, em particular quanto ao estudo e prevenção das doenças tropicais (Programa Francisco Cambournac).
+Considerando o Protocolo de Cooperação estabelecido entre o Ministério da Saúde e a Universidade Nova de Lisboa, em 16 de julho de 2014, destinado à prestação de apoio, através do IHMT, aos Países de Língua Oficial Portuguesa para reforço das suas Instituições de Saúde e Investigação Aplicada ao setor da saúde, em particular quanto ao estudo e prevenção das doenças tropicais (Programa [nome]).
 
 Considerando que na prossecução da sua missão, uma das competências atribuídas ao IHMT consiste na prestação de assistência clínica no domínio da medicina tropical e da medicina do viajante, conforme n.º 6 do artigo 3.º dos respetivos Estatutos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 401/2006. - Por deliberação do Conselho Superior do Ministério Público de 22 de Fevereiro de 2006:
 
-Licenciada Guilhermina Maria Marreiros, procuradora da República, a exercer, em comissão de serviço, as funções de assessora do Gabinete do Procurador-Geral da República - nomeada, em comissão de serviço, inspectora do Ministério Público, sendo o prazo para aceitação da nomeação de cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome], procuradora da República, a exercer, em comissão de serviço, as funções de assessora do Gabinete do Procurador-Geral da República - nomeada, em comissão de serviço, inspectora do Ministério Público, sendo o prazo para aceitação da nomeação de cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Março de 2006. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

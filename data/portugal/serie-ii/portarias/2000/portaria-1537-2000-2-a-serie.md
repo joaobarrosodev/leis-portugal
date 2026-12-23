@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Quadro de oficiais TABST:
 
 ALF GRAD TEN:
 
-TEN TPAA 120311 J, Paulo César Marques Picado - DGMFA.
+TEN TPAA [número] J, [nome] - DGMFA.
 
 Conta a antiguidade desde 1 de Outubro de 2000 e os efeitos administrativos desde 1 de Julho de 2000.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P; no âmbito das competê
 
 Com a extinção da Divisão da Conferência de Serviços integrada na Unidade de Serviços Jurídicos e de Apoio à Administração Local e a subsequente criação da Divisão de Auditoria e Controlo Interno, que funciona na direta dependência do Conselho Diretivo deste Instituto, a alínea c) do n.º 1 do Despacho n.º 5895/2024, publicado na 2.ª série do Diário da República de 24 de maio, na sua atual redação, passa a ter a seguinte nova redação:
 
-«1 - Delegar na Presidente, Maria Teresa Mourão de Almeida, as competências para praticar todos os atos inerentes à prossecução das atribuições e implementação das competências respeitantes às seguintes unidades orgânicas:
+«1 - Delegar na Presidente, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições e implementação das competências respeitantes às seguintes unidades orgânicas:
 
 a) [...];
 

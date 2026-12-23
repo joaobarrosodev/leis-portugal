@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,19 +106,19 @@ Os previstos no n.º 6 do artigo. 37.º do [Decreto-Lei n.º 437/91](https://dia
 
 A constituição do júri é a seguinte:
 
-Presidente - Graça Maria Ceia Carichas, Enfermeira-Chefe do Centro Hospitalar de Torres Vedras;
+Presidente - [nome], Enfermeira-Chefe do Centro Hospitalar de Torres Vedras;
 
 Vogais efectivos:
 
-Luís Gonzaga Martins Quental, Enfermeiro Chefe do Centro Hospitalar de Torres Vedras;
+[nome], Enfermeiro Chefe do Centro Hospitalar de Torres Vedras;
 
-Maria de Fátima Pereira Gomes, Enfermeira Especialista do Centro Hospitalar Lisboa Central - Hospital D. Estefânia;
+[nome], Enfermeira Especialista do Centro Hospitalar Lisboa Central - Hospital D. Estefânia;
 
 Vogais suplentes:
 
-Maria Cecília Ramos Elias, Enfermeira Chefe do Centro Hospitalar de Torres Vedras;
+[nome], Enfermeira Chefe do Centro Hospitalar de Torres Vedras;
 
-Maria Lídia Ferreira Rocha Corado, Enfermeira Especialista do Centro Hospitalar Oeste Norte - Hospital Caldas da Rainha;
+[nome], Enfermeira Especialista do Centro Hospitalar Oeste Norte - Hospital Caldas da Rainha;
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

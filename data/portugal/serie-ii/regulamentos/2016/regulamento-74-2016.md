@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -780,7 +782,7 @@ A liquidação de taxas, preços públicos e de outras receitas previstas no pre
 
 2 - Sempre que a lei ou regulamento o preveja, a autoliquidação das taxas, dos preços públicos e de outras receitas deve ser promovida pelo requerente, a quem compete proceder ao despectivo pagamento.
 
-3 - Para efeitos do disposto na alínea g) do n.º 2 do artigo 3.º do Regime Jurídico da Urbanização e da Edificação, a autoliquidação é feita na Caixa Geral de Depósitos, na conta bancária com o NIB 0035 0360 00001024730 92, em nome do Município da Guarda.
+3 - Para efeitos do disposto na alínea g) do n.º 2 do artigo 3.º do Regime Jurídico da Urbanização e da Edificação, a autoliquidação é feita na Caixa Geral de Depósitos, na conta bancária com o NIB [número], em nome do Município da Guarda.
 
 4 - O requerente deve remeter cópia do pagamento efetuado nos termos do número anterior ao Município aquando da apresentação do requerimento ou do início da atividade sujeita a pagamento da taxa ou receita municipal, consoante a situação.
 
@@ -944,7 +946,7 @@ b) Para salvaguarda do património cultural quando relativas a intervenções de
 
 c) Em matéria de atividade de realização de espetáculos de natureza desportiva e de divertimentos públicos e atividades conexas a esses eventos quando promovidos por entidades oficiais, civis, militares ou religiosas;
 
-d) A utilização do espaço do Auditório da Câmara Municipal, do Auditório do Paço da Cultura, do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares as ações que revelem um manifesto interesse municipal em matérias de desenvolvimento local, educação, cultura, desporto, turismo, ação social ou noutras;
+d) A utilização do espaço do Auditório da Câmara Municipal, do Auditório do [nome], do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares as ações que revelem um manifesto interesse municipal em matérias de desenvolvimento local, educação, cultura, desporto, turismo, ação social ou noutras;
 
 e) Os suportes que exibam mensagens publicitárias de natureza comercial na fachada do edifício, nas áreas regulamentadas nos Capítulos VI e VII do Regulamento de Publicidade, publicado como [Regulamento n.º 19/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/19-2013-800365), no Diário da República, 2.ª série, n.º 7, de 10 de janeiro quando cumpram os critérios comummente aceites, previstos nos artigos 13.º, 16.º, 20.º e 27.º do Regulamento de Publicidade;
 
@@ -1730,7 +1732,7 @@ Estão sujeitos ao pagamento das receitas previstas no Anexo I ao presente Regul
 
 ###### Artigo 95.º — Auditórios Municipais
 
-Em matéria de utilização do espaço do Auditório da Câmara Municipal, do Auditório do Paço da Cultura, do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares, e de serviços prestados nesses equipamentos são devidos os montantes previstos no Anexo I ao presente Regulamento.
+Em matéria de utilização do espaço do Auditório da Câmara Municipal, do Auditório do [nome], do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares, e de serviços prestados nesses equipamentos são devidos os montantes previstos no Anexo I ao presente Regulamento.
 
 ###### Artigo 96.º — Liquidação e Pagamento
 
@@ -2312,7 +2314,7 @@ No que diz respeito aos custos da mão-de-obra foi calculado o somatório dos cu
 
 O custo anual com a amortização de bens móveis e imóveis foi determinado a partir da inventariação dos investimentos realizados por equipamento, fornecido pelos serviços da Câmara Municipal da Guarda, e aplicando a taxa de amortização praticada pelo Município. O custo da amortização de bens foi determinado com base na seguinte fórmula:
 
-Cab = Caa /Tma*TmPa
+Cab = Caa /[nome]
 
 em que:
 
@@ -2320,7 +2322,7 @@ Caa - Custo de amortização anual;
 
 Tma - Número total de minutos trabalhados pelos funcionários afetos e /ou área total;
 
-TmPa - Número total de minutos alocados a cada processo e /ou área afeta.
+[nome] - Número total de minutos alocados a cada processo e /ou área afeta.
 
 3.3 - Método de cálculo do Custo da Outros Custos Diretos (Cocd)
 
@@ -2890,7 +2892,7 @@ Estão isentas do pagamento de taxas previstas neste Regulamento as entidades p�
 
 Em matéria de isenções específicas em matéria de educação, cultura, turismo, tempos livres e desporto, sob condição de fornecerem um exemplar do trabalho realizado ao Município da Guarda, as pessoas singulares que desenvolvam trabalhos de carácter pedagógico e ou científico, estão isentas de taxas de reprodução de documentos escritos ou desenhados, mediante requerimento. Estas isenções são estipuladas como forma de desenvolver o estudo, conhecimento e a investigação no concelho da Guarda e simultaneamente contribuem para o enriquecimento do espólio da Biblioteca Municipal Eduardo Lourenço. Podem beneficiar de isenção de taxas as prestações de serviços e as licenças quando relativas a intervenção de conservação, reconstrução e recuperação de edifícios no Centro Histórico da Guarda, nos imóveis classificados ou em vias de classificação, bem como em zonas de proteção. As isenções fundamentam-se na salvaguarda e valorização do património cultural, como elemento vivificador da identidade cultural do município da Guarda (al. c) do n.º 2 do artigo 78.º da CRP). Podem beneficiar de isenção de taxas os eventos previstos nos números anteriores promovidos por entidades oficiais, civis, militares ou religiosas podem ser isentos destas taxas. Os fundamentos desta isenção são os fins e interesses públicos estatutariamente prosseguidos pelas instituições com estas características. Procura-se dinamizar a via e os espaços públicos municipais, promover a prática desportiva e a realização das demais atividades previstas neste artigo. Algumas dessas atividades integram a memória coletiva dos guardenses. Os suportes que exibam mensagens publicitárias de natureza comercial na fachada do edifício, nas áreas regulamentadas nos Capítulos VI e VII do Regulamento de Publicidade, publicado como [Regulamento n.º 19/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/19-2013-800365), no Diário da República, 2.ª série, n.º 7, de 10 de janeiro estão isentos do pagamento de taxas, quando cumpram os critérios comummente aceites, previstos nos artigos 13.º, 16.º, 20.º e 27.º do Regulamento de Publicidade e a prorrogação ou a renovação anual em matéria de publicidade nessas áreas está isenta do pagamento da taxa, desde que diga respeito a anúncios não luminosos nem iluminados, previstos nos artigos 13.º, 16.º, 20.º e 27.º do Regulamento de Publicidade. A isenção tem por fim não discriminar negativamente os munícipes que publicitam as atividades económicas que exercem em determinadas áreas do concelho, nomeadamente no Centro Histórico da Cidade da Guarda e no Parque Natural da Serra da Estrela, conforme estão definidos no Regulamento de Publicidade, que foi publicado como [Regulamento n.º 19/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/19-2013-800365), no Diário da República, 2.ª série, n.º 7, de 10 de janeiro. A segunda isenção visa incentivar a escolha de suportes publicitários não luminosos nem iluminados nessas áreas, em harmonia com o previsto no Regulamento do Plano Diretor Municipal da Guarda, que foi ratificado pela [Resolução do Conselho de Ministros n.º 55/94](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-1994-296796), publicada no Diário da República, 1.ª série -B, n.º 166, de 20 de julho de 1994 e no capítulo VII do Regulamento do Centro Histórico, publicado em anexo àquela Resolução, na redação que lhe foi dada pelas Declarações n.os 275/2002, de 4 de setembro e 351/2002, de 19 de novembro, respetivamente publicadas nos n.os 204 e 267 da 2.ª série do Diário da República. Os utentes da Biblioteca Municipal Eduardo Lourenço estão isentos do pagamento do valor previsto para o estacionamento no Parque de Estacionamento da Biblioteca Municipal Eduardo Lourenço, durante o período inicial de 10 minutos. A isenção constitui um incentivo à recolha e à entrega de livros, nomeadamente dos constantes no catálogo disponível na página eletrónica da Biblioteca Municipal Eduardo Lourenço satisfazendo, deste modo, as necessidades de informação e de enriquecimento pessoal dos utentes em harmonia com os princípios da continuidade, qualidade e generalidade da prestação dos serviços públicos de biblioteca.
 
-Podem ser isentas do pagamento das taxas pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do Paço da Cultura, do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares as ações que revelem um manifesto interesse municipal em matérias de desenvolvimento local ou noutras. Com estas isenções procura-se dar a conhecer e promover aspetos ou factos relevantes, estudos, documentos, palestras, trabalhos científicos ou comunicações que sejam de manifesto interesse para o município, o concelho ou para as respetivas áreas de intervenção.
+Podem ser isentas do pagamento das taxas pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do [nome], do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares as ações que revelem um manifesto interesse municipal em matérias de desenvolvimento local ou noutras. Com estas isenções procura-se dar a conhecer e promover aspetos ou factos relevantes, estudos, documentos, palestras, trabalhos científicos ou comunicações que sejam de manifesto interesse para o município, o concelho ou para as respetivas áreas de intervenção.
 
 Quanto a isenções específicas em matéria de ordenamento do território e do urbanismo estão isentas do pagamento de taxas devidas pela ocupação da via pública por motivo de obras quando nas obras de conservação de prédios urbanos previstas na alínea f) do artigo 2.º do RJUE bem como nas obras de alteração de interiores se ocupe a via pública por um período inferior a quinze dias. Esta isenção é um incentivo municipal ao cumprimento do dever de conservação dos imóveis por parte dos seus proprietários, legalmente previsto no regime jurídico da urbanização e edificação e no novo regime do arrendamento urbano, sendo simultaneamente um incentivo à não ocupação da via pública por períodos prolongados. As comunicações prévias e os licenciamentos referentes a operações urbanísticas que tenham sido antecedidas de informação prévia favorável, quando proferida nos termos do n.º 2 do artigo 14.º do RJUE, emitida há menos de um ano e que com ela se conformem, beneficiam de uma redução, correspondente ao valor da taxa liquidada na informação prévia, no momento da sua admissão ou deferimento. Esta isenção é um incentivo municipal aos pedidos de informação prévia especialmente nos casos de potenciais adquirentes de imóveis, antes de os adquirirem. As comunicações prévias referentes a operações urbanísticas de edificação em área abrangida por Plano de Pormenor ou Operação de Loteamento em vigor e as operações de loteamento em área abrangida por Plano de Pormenor em vigor, beneficiam de uma redução de 20 % das taxas previstas no presente Capítulo. Esta isenção é um incentivo municipal às operações urbanísticas de edificação nessas áreas que detêm especiais características de ordenamento territorial. Nas situações em que o requerente promove a consulta de todas as entidades externas que devam emitir parecer, autorização ou aprovação nos termos da lei e apresenta os mesmos com o requerimento inicial, ou com a comunicação prévia, no prazo de um ano desde a emissão daqueles, aplica-se uma redução de 10 % das taxas previstas no presente Capítulo. Esta isenção é um contributo municipal para simplificação administrativa e, simultaneamente, é um incentivo à iniciativa dos particulares na curadoria dos seus interesses, nos termos da lei.
 

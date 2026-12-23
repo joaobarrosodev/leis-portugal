@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Na reunião ordinária da Junta de Freguesia, realizada no dia 04 de Dezembro de
 
 "Aprovado o Projecto de Regulamento. Colocar à discussão pública, nos termos do artigo 118.º do Código do Procedimento Administrativo".
 
-Quaisquer reclamações, observações ou sugestões sobre o referido Projecto de Regulamento, poderão ser dirigidas por escritos, ao Presidente da Junta de Freguesia, para a seguinte morada: Largo da Praça s/n, 7900-377 Odivelas FAL, por fax, para 28763012, ou por email, para freguesiaodivelas@hotmail.com, no prazo de 30 dias, contados a partir da data de divulgação no Diário da República.
+Quaisquer reclamações, observações ou sugestões sobre o referido Projecto de Regulamento, poderão ser dirigidas por escritos, ao Presidente da Junta de Freguesia, para a seguinte morada: Largo da Praça s/n, 7900-377 Odivelas FAL, por fax, para [número], ou por email, para [número], no prazo de 30 dias, contados a partir da data de divulgação no Diário da República.
 
 Para constar os devidos efeitos se passou o presente documento e outros de igual teor que vão ser afixados nos lugares de estilo.
 

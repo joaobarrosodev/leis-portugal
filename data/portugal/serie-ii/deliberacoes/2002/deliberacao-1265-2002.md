@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1265/2002
 
-Deliberação n.º 1265/2002. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Wyeth Lederle Portugal (Farma), Lda., de harmonização de datas de autorização de introdução no mercado (AIM) do medicamento Efexor XRd, cápsula dura de libertação modificada, 75 mg e 150 mg, AIM de 28 de Outubro de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a AIM do medicamento indicado será válida até 4 de Outubro de 2002, devendo a empresa Wyeth Lederle Portugal (Farma), Lda., requerer a sua renovação, nos termos do artigo 13.º citado, até 4 de Julho de 2002, sob pena de caducidade.
+Deliberação n.º 1265/2002. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa [nome] (Farma), Lda., de harmonização de datas de autorização de introdução no mercado (AIM) do medicamento Efexor XRd, cápsula dura de libertação modificada, 75 mg e 150 mg, AIM de 28 de Outubro de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a AIM do medicamento indicado será válida até 4 de Outubro de 2002, devendo a empresa [nome] (Farma), Lda., requerer a sua renovação, nos termos do artigo 13.º citado, até 4 de Julho de 2002, sob pena de caducidade.
 
 12 de Julho de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

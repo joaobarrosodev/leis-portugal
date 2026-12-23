@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ b) Remoção do limite legal à liberdade de edificação e à divisão fundiár
 
 A taxa pela realização de infra-estruturas urbanísticas tem sido considerada como contrapartida aos investimentos municipais na construção de infra-estruturas, equipamentos e espaços verdes 1.
 
-1 Jorge Carvalho e Fernanda Paula Oliveira, Breve Reflexão sobre Taxas Urbanísticas em Portugal, 1999, p. 34.
+1 [nome], Breve Reflexão sobre Taxas Urbanísticas em Portugal, 1999, p. 34.
 
 Ao agregar as duas taxas entre si [nomeadamente a parcela b) da taxa pela licença com a taxa pelas infra-estruturas] e ao fazer depender o seu valor dos encargos do promotor com obras de urbanização, atinge-se a igualdade pretendida.
 

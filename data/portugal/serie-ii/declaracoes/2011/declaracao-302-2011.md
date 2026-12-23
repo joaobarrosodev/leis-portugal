@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 302/2011
 
-Declara-se que fica sem efeito a inclusão de Maria Fernanda Fidalgo Rosa, assessora superior de saúde do Hospital Dr. José Maria Grande, no Diário da República, 2.ª série, n.º 167, de 30 de Agosto de 2006 ([Aviso n.º 9212/2006](https://diariodarepublica.pt/dr/detalhe/aviso/9212-2006-1071360)), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assessora superior de saúde do Hospital Dr. José Maria Grande, no Diário da República, 2.ª série, n.º 167, de 30 de Agosto de 2006 ([Aviso n.º 9212/2006](https://diariodarepublica.pt/dr/detalhe/aviso/9212-2006-1071360)), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 2011-11-02. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

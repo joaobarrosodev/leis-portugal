@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1667/2003 - AP. - Por deliberação do conselho de administração, em reunião de 29 de Outubro e 5 de Novembro de 2003, foram nomeados enfermeiros, nível I, da carreira de enfermagem, após concurso interno geral de ingresso, os funcionários a seguir mencionados:
 
-Esmeralda Maria Cardoso Silvestre, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Maria Iolanda Pinto Gomes, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Susana Bernardes Vilabril, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-António Miguel Ribeiro da Cunha, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Sílvia Marta Alves de Sousa, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Ana Cristina Dias França Alves, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Sílvia Maria Tribuzi Correia da Silva, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
-Ana Paula Vieira Moreira da Silva, escalão 1, índice 112.
+[nome], escalão 1, índice 112.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

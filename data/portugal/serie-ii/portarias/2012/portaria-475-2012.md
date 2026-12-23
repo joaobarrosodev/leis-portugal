@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1596792:por
 title: Portaria n.º 475/2012
 short_title: null
-summary: Abate ao quadro permanente do 1Sar SS/MED 20789893 David Geraldes
+summary: Abate ao quadro permanente do 1Sar SS/MED [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 475/2012
 
-Por portaria de 14 de setembro de 2012 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no Diário da República, n.º 21, 2.ª série, de 31 de janeiro de 2011, é abatido aos Quadros Permanentes o 1SAR SS/MED, NIM 20789893, David Amadeu Geraldes, do RI 10, nos termos da alínea d) do n.º 1 do artigo 170.º, do EMFAR, a partir de 1 de setembro de 2012, por o mesmo o ter requerido.
+Por portaria de 14 de setembro de 2012 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no Diário da República, n.º 21, 2.ª série, de 31 de janeiro de 2011, é abatido aos Quadros Permanentes o 1SAR SS/MED, NIM [número], [nome], do RI 10, nos termos da alínea d) do n.º 1 do artigo 170.º, do EMFAR, a partir de 1 de setembro de 2012, por o mesmo o ter requerido.
 
 19 de setembro de 2012. - O Chefe da Repartição, José Domingos Sardinha Dias, coronel de artilharia.
 

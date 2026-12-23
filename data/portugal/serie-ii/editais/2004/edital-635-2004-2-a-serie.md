@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,19 +144,19 @@ Para os efeitos do concurso, é dispensada a apresentação dos documentos const
 
 6 - As candidaturas serão apreciadas pelo júri, constituído por:
 
-Presidente - Doutor Hermano Carmo, professor associado com agregação da Universidade Aberta.
+Presidente - Doutor [nome], professor associado com agregação da Universidade Aberta.
 
 Vogais:
 
-Doutor Manuel Meirinho, professor auxiliar do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor auxiliar do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Mestre José Fontes, assistente da Universidade Aberta.
+Mestre [nome], assistente da Universidade Aberta.
 
 Vogais suplentes:
 
-Doutora Inês Magalhães, assistente da Universidade Aberta.
+Doutora [nome], assistente da Universidade Aberta.
 
-Mestre João Caetano, assistente da Universidade Aberta.
+Mestre [nome], assistente da Universidade Aberta.
 
 Nos termos da legislação em vigor, o primeiro vogal substituirá o presidente nas suas faltas e impedimentos.
 

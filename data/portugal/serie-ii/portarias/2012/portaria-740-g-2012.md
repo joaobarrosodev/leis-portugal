@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2213935:por
 title: Portaria n.º 740-G/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D.
-  Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa,
-  freguesia de São João de Deus, concelho e distrito de Lisboa
+summary: Classifica como monumento de interesse público o Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, na
+  Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia de São
+  João de Deus, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 740-G/2012
 
-O antigo Liceu D. Filipa de Lencastre, situado no bairro social do Arco do Cego, em Lisboa, resulta da adaptação do projeto inicial do arquiteto Jorge Segurado para uma escola primária, e foi inaugurado em 1940, integrando já o Plano dos Centenários.
+O antigo [nome], situado no bairro social do Arco do Cego, em Lisboa, resulta da adaptação do projeto inicial do arquiteto [nome] para uma escola primária, e foi inaugurado em 1940, integrando já o Plano dos Centenários.
 
 O edifício constitui uma peça exemplar do equipamento escolar nacional do século XX, identificando-se com o racionalismo da arquitetura modernista, que é aqui particularmente destacado pelo interessante confronto com a linguagem eclética das construções envolventes.
 
 Do traçado destaca-se a planta estruturada a partir do corpo central (serviços administrativos e salas de aula) disposto em torno do recreio e completado pelo ginásio e corpo de entrada, num projeto integralmente elaborado em função do eixo compositivo do bairro habitacional, em cuja planta se integra de forma irrepreensível.
 
-A classificação do Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D. Filipa de Lencastre, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio do seu criador, a sua conceção arquitetónica e urbanística e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua integridade.
+A classificação do Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio do seu criador, a sua conceção arquitetónica e urbanística e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua integridade.
 
 A zona especial de proteção do bem imóvel agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -117,7 +119,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D. Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia de São João de Deus, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+É classificado como monumento de interesse público o Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia de São João de Deus, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 20 de novembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

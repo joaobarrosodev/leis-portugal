@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,10 +164,10 @@ Presidente - Prof. Doutor João Pedro Barros, presidente do Instituto Politécni
 
 Vogais efectivos:
 
-Prof. Doutor Albano Cordeiro Estrela, professor catedrático da Universidade de Lisboa. Prof.ª Doutora Maria Teresa de Lemos Correia Cordeiro Estrela, professora catedrática da Universidade de Lisboa. Prof.ª Doutora Maria das Dores Formosinho Sanches Simões, professora catedrática da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Universidade de Lisboa. Prof.ª [nome], professora catedrática da Universidade de Lisboa. Prof.ª [nome], professora catedrática da Universidade de Coimbra.
 
 Vogal suplente:
 
-Prof. Doutor António Rodrigues Lopes, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Prof. [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 4 de Novembro de 2002. - O Presidente, João Pedro de Barros.

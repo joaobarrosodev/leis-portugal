@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,9 +150,9 @@ a) Agricultura Urbana - Atividade, praticada em meio urbano, que inclui o cultiv
 
 b) Agricultura Biológica - Modo de produção agrícola sem recurso a fertilizantes e/ou pesticidas químicos de síntese, que tem como principais objetivos a proteção da biodiversidade e dos ecossistemas, a melhoria da qualidade dos solos, e o cultivo de produtos que garantam a proteção da saúde dos consumidores e a sua soberania alimentar;
 
-c) Horta Urbana - Talhão de cultivo, em meio urbano, sujeito a técnicas de produção não mecanizadas e destinado à produção agrícola (doravante também designadas simplesmente por "Hortas".);
+c) [nome] - Talhão de cultivo, em meio urbano, sujeito a técnicas de produção não mecanizadas e destinado à produção agrícola (doravante também designadas simplesmente por "Hortas".);
 
-d) Hortas sociais - Horta Urbana de uso individual ou familiar cuja finalidade é a satisfação de parte das necessidades alimentares do respetivo Utilizador e agregado, servindo, desta forma, de complemento ao seu rendimento familiar;
+d) Hortas sociais - [nome] de uso individual ou familiar cuja finalidade é a satisfação de parte das necessidades alimentares do respetivo Utilizador e agregado, servindo, desta forma, de complemento ao seu rendimento familiar;
 
 e) Parque Hortícola - Conjunto de hortas urbanas integradas numa unidade homogénea e delimitada;
 
@@ -398,7 +400,7 @@ O Horticultor Comunitário:
 
 ___
 
-Pedido de desistência da Horta Comunitária de Torre de Moncorvo
+Pedido de desistência da [nome] de Torre de Moncorvo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/01/008000000/0041000417.pdf)
 

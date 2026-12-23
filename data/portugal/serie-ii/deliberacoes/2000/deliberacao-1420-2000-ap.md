@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1420/2000 - AP. - Por deliberação da Administração Regional de Saúde de Lisboa e Vale do Tejo, datada de 19 de Julho de 2000:
 
-Valdimiro dos Santos, motorista de ligeiros e Maria Paula Garcia de Oliveira Laginha Paraíso, tecnica profissional especialista, do quadro da Faculdade de Ciências Médicas da Universidade Nova de Lisboa - autorizado o pedido de prorrogação de requisição por mais um ano, para o Hospital de D. Estefânia, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 8 de Julho de 2000.
+[nome], motorista de ligeiros e [nome], tecnica profissional especialista, do quadro da Faculdade de Ciências Médicas da Universidade Nova de Lisboa - autorizado o pedido de prorrogação de requisição por mais um ano, para o Hospital de D. Estefânia, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 8 de Julho de 2000.
 
 4 de Agosto de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

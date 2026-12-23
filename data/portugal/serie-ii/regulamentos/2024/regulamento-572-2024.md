@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865330372:por
 title: Regulamento n.º 572/2024
 short_title: null
-summary: Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa «António Vieira, Alexandre Herculano e Pedro
-  Nunes» (com o apoio da Fundação Amélia de Mello).
+summary: Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa «[nome], [nome]» (com o apoio da Fundação
+  [nome]).
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Regulamento n.º 572/2024
 
-A fim de reforçar o elemento de homogeneidade das avaliações dos candidatos aos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello) e, assim, possibilitar o melhor cumprimento dos objetivos de atribuição destes Prémios, a Academia das Ciências de Lisboa altera o Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello) aprovado pelo [Regulamento n.º 577/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/577-2023-213506527), de 25 de maio de 2023.
+A fim de reforçar o elemento de homogeneidade das avaliações dos candidatos aos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome]) e, assim, possibilitar o melhor cumprimento dos objetivos de atribuição destes Prémios, a Academia das Ciências de Lisboa altera o Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome]) aprovado pelo [Regulamento n.º 577/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/577-2023-213506527), de 25 de maio de 2023.
 
 ###### Artigo 1.º
 
-Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello)
+Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome])
 
-Os artigos 2.º, 3.º, 4.º e 7.º Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello) passam a ter a seguinte redação:
+Os artigos 2.º, 3.º, 4.º e 7.º Alteração do Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome]) passam a ter a seguinte redação:
 
 "Artigo 2.º
 
@@ -121,23 +123,23 @@ Os artigos 2.º, 3.º, 4.º e 7.º Alteração do Regulamento dos Prémios da Ac
 
 ###### Artigo 2.º — Republicação
 
-É republicado em anexo, fazendo parte integrante do presente, o Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello), com a sua redação atual.
+É republicado em anexo, fazendo parte integrante do presente, o Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome]), com a sua redação atual.
 
 ###### Artigo 3.º — Entrada em vigor
 
-A presente alteração ao Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello) entra em vigor no dia seguinte ao da sua publicação.
+A presente alteração ao Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome]) entra em vigor no dia seguinte ao da sua publicação.
 
 ## ANEXO
 
-Republicação do Regulamento dos Prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello)
+Republicação do Regulamento dos Prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome])
 
 ###### Artigo 1.º
 
-1 - Os prémios António Vieira, Alexandre Herculano e Pedro Nunes, instituídos pela Academia das Ciências de Lisboa, destinam -se a reconhecer o mérito e a estimular as vocações de alunos do ensino secundário que se destaquem nas disciplinas de Português (Prémio António Vieira), História A (Prémio Alexandre Herculano) e Matemática A (Prémio Pedro Nunes).
+1 - Os prémios [nome], [nome], instituídos pela Academia das Ciências de Lisboa, destinam -se a reconhecer o mérito e a estimular as vocações de alunos do ensino secundário que se destaquem nas disciplinas de Português (Prémio [nome]), História A (Prémio [nome]) e Matemática A (Prémio Pedro Nunes).
 
 2 - Estes prémios são atribuídos anualmente nos termos do presente regulamento.
 
-3 - Os prémios, no valor anual de 3.000 euros cada um, são financiados através de apoio mecenático da Fundação Amélia de Mello.
+3 - Os prémios, no valor anual de 3.000 euros cada um, são financiados através de apoio mecenático da Fundação [nome].
 
 ###### Artigo 2.º
 
@@ -167,7 +169,7 @@ Republicação do Regulamento dos Prémios da Academia das Ciências de Lisboa "
 
 ###### Artigo 6.º
 
-1 - Para cada um dos prémios será nomeado um júri pelo Presidente da Academia das Ciências de Lisboa, dando conhecimento prévio à Fundação Amélia de Mello.
+1 - Para cada um dos prémios será nomeado um júri pelo Presidente da Academia das Ciências de Lisboa, dando conhecimento prévio à Fundação [nome].
 
 2 - Cada júri será composto por um presidente e dois vogais escolhidos entre académicos efetivos ou correspondentes, agregando ainda dois vogais escolhidos entre especialistas não pertencentes à Academia das Ciências de Lisboa.
 

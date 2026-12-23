@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 326/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 28 de Novembro de 2003 e por despacho do vogal do conselho de administração da Administração Regional de Saúde do Norte de 29 de Outubro de 2003:
 
-Joaquim Fernandes Cunha, chefe de repartição do Hospital de São Miguel - autorizada a transferência para este Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de repartição do Hospital de São Miguel - autorizada a transferência para este Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Janeiro de 2004. - O Vogal Executivo do Conselho de Administração, Luís António Castanheira Nunes.

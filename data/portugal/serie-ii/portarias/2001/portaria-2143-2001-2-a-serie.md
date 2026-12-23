@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 2143/2001 (2.ª série)
 
-Portaria n.º 2143/2001 (2.ª série). - Ao abrigo do disposto nos artigos 1.º, n.º 3, alínea a), 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o disposto no artigo 27.º, n.º 3, do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, sob proposta do general Chefe do Estado-Maior da Força Aérea, nomear o MAJ/PILAV 059564-A, António José de Matos Branco, para o cargo "GO KA 005 - Pilot" na NAEW & FCE-3A Component em Geilenkirchen, Alemanha.
+Portaria n.º 2143/2001 (2.ª série). - Ao abrigo do disposto nos artigos 1.º, n.º 3, alínea a), 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o disposto no artigo 27.º, n.º 3, do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, sob proposta do general Chefe do Estado-Maior da Força Aérea, nomear o MAJ/PILAV [número], [nome], para o cargo "GO KA 005 - Pilot" na NAEW & FCE-3A Component em Geilenkirchen, Alemanha.
 
 A presente portaria produz efeitos a partir de 1 de Dezembro de 2001.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 434/2005. - Por deliberação de 18 de Janeiro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Luís Filipe Moura de Oliveira, assistente graduado de cardiologia do quadro público do Hospital Garcia de Orta, S. A. - autorizado o gozo de licença sem vencimento de longa duração, com início em 2 de Maio de 2005, de acordo com o artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], assistente graduado de cardiologia do quadro público do Hospital Garcia de Orta, S. A. - autorizado o gozo de licença sem vencimento de longa duração, com início em 2 de Maio de 2005, de acordo com o artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 10 de Março de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

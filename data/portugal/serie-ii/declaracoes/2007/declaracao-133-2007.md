@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3532299:por
 title: Declaração n.º 133/2007
 short_title: null
-summary: Punição aplicada ao militar da GNR cabo n.º 1950472, Paulo Alexandre Moralha Ramos
+summary: Punição aplicada ao militar da GNR cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 133/2007
 
-Por despacho do Secretário de Estado Adjunto e da Administração Interna de 30 Abril de 2007, foi punido com a pena disciplinar de separação de serviço, por violação dos artigos 13.º, n.º 2, alínea h), e 14.º, n.º 2, alínea l), ambos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 27.º, alínea f), 33.º e 41.º, n.º 2, alínea c), do RDGNR, o cabo n.º 1950472, Paulo Alexandre Moralha Ramos, do Grupo Territorial de Beja, da Brigada Territorial n.º 3, da Guarda Nacional Republicana.
+Por despacho do Secretário de Estado Adjunto e da Administração Interna de 30 Abril de 2007, foi punido com a pena disciplinar de separação de serviço, por violação dos artigos 13.º, n.º 2, alínea h), e 14.º, n.º 2, alínea l), ambos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 27.º, alínea f), 33.º e 41.º, n.º 2, alínea c), do RDGNR, o cabo n.º [número], [nome], do Grupo Territorial de Beja, da Brigada Territorial n.º 3, da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

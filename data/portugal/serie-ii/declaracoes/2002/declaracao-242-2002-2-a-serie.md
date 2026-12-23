@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 242/2002 (2.ª série)
 
-Declaração n.º 242/2002 (2.ª série). - Declara-se, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, que as nomeações, em comissão e por urgente conveniência de serviço, dos assistentes administrativos da Direcção-Geral da Administração da Justiça Ana Teresa Ramalho Lourenço, Ana Cristina Dias Gonçalves, Guida de Jesus Tirolête de Assunção Pereira, Isabel Maria Andrade Silveirinha, Fátima Mussá Nalá Raichande, Isabel Maria Moreira Fontinha e Cristina Manuela Tirolête de Assunção foram convertidas em definitivas, com efeitos a partir de 11 de Junho de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 242/2002 (2.ª série). - Declara-se, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, que as nomeações, em comissão e por urgente conveniência de serviço, dos assistentes administrativos da Direcção-Geral da Administração da Justiça [nome], [nome], [nome], [nome], [nome], [nome] foram convertidas em definitivas, com efeitos a partir de 11 de Junho de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Julho de 2002. - O Subdirector-Geral, Jorge Brandão Pires.

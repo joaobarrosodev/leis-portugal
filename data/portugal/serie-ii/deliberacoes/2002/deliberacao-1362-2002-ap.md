@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1362/2002 - AP
 
-Deliberação n.º 1362/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 28 de Março de 2002, foram nomeados, precedendo concurso interno e por urgente conveniência de serviço, a partir de 1 de Abril de 2002, os seguintes enfermeiros do nível 1: Nuno Manuel Rodrigues Teixeira Costa Eira, Ana Maria Teixeira, Alberto Carlos Bessa Sousa, Sara Madalena Vieira Correia, Verónica Almeida Pereira Pinto, Maria Cristina Miranda Ribeiro Costa, Natália Marisa Teixeira Leite Morais, Ana Cristina Cardoso Almeida, Elisabete Carla Guimarães Cunha, Nélson Dias Claro, Alzira Helena Ribeiro Machado Queirós, Maria Irene Sousa Gonçalves, Paula Cristina Carvalho Magalhães, Elisabeth Pinto Fraga, Maria Lurdes Pinheiro Seixas, Isabel Campos Teixeira, Carlos Manuel da Silva Gonçalves, Cilene Fátima Preto, Dalila Firmina Sousa Pimenta e Cristina Isabel Pereira Pinto. (Não carece de visto nem anotação do Tribunal de Contas.)
+Deliberação n.º 1362/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 28 de Março de 2002, foram nomeados, precedendo concurso interno e por urgente conveniência de serviço, a partir de 1 de Abril de 2002, os seguintes enfermeiros do nível 1: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome]. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 15 de Maio de 2002. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

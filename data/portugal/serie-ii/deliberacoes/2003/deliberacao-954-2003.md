@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Considerando que, em 9 de Abril de 2003, dois inspectores do INFARMED se desloca
 
 Considerando que, no mesmo dia, os inspectores verificaram a existência de novas instalações dos Serviços de Assistência Médico-Social do SAMS, com instalações na Rua de Fialho de Almeida, 21, Lisboa, nas quais funcionam uns serviços de dispensa de medicamentos e foi constatada a existência de um amplo espaço, com aspecto de uma moderna farmácia, onde várias pessoas estavam a ser atendidas;
 
-Considerando que o INFARMED teve acesso a uma nota informativa assinada pelo conselho de gerência do SAMS, com a data de 10 de Abril de 2003, na qual é mencionado que se podem adquirir medicamentos na Rua de Fialho de Almeida, 21, Lisboa;
+Considerando que o INFARMED teve acesso a uma nota informativa assinada pelo conselho de gerência do SAMS, com a data de 10 de Abril de 2003, na qual é mencionado que se podem adquirir medicamentos na Rua [morada], Lisboa;
 
 Considerando que o aviamento de receitas e venda ou entrega de substâncias medicamentosas ao público são actos a exercer exclusivamente nas farmácias, nos termos do artigo 29.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968;
 

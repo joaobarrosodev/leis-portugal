@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2475/2010
 
-Por ter saído com inexactidão o aviso n.º 24120/2010 no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, relativo à publicação do aviso de celebração de contratos de trabalho em funções públicas por tempo indeterminado, rectifica-se que, no respectivo texto, onde se lê «Maria Isabel Ramos Oliveira» deve ler-se «Mariana Isabel Ramos Oliveira».
+Por ter saído com inexactidão o aviso n.º 24120/2010 no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, relativo à publicação do aviso de celebração de contratos de trabalho em funções públicas por tempo indeterminado, rectifica-se que, no respectivo texto, onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de Novembro de 2010. - O Presidente do Conselho de Administração, Jorge Mourão.
 

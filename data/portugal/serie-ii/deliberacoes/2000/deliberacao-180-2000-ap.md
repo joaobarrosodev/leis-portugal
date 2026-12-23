@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 180/2000 - AP. - Por deliberação do conselho de administra�
 
 Nomeados, precedendo concurso, enfermeiros especialistas da carreira de enfermagem:
 
-Elisabete Alves das Dores - área de saúde infantil e pediatria.
+[nome] - área de saúde infantil e pediatria.
 
-Aurinda Fátima Diegues - área de saúde mental e psiquiátrica.
+[nome] - área de saúde mental e psiquiátrica.
 
-Ana Paula Bento Pinto da Rocha Almeida, Custódio Soares Silva e Maria do Céu Cardoso Pinheiro Soares - área de saúde materna e obstétrica.
+[nome], [nome] - área de saúde materna e obstétrica.
 
 (Não carecem de visto nem anotação do Tribunal de Contas.)
 

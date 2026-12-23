@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 266/2005 (2.ª série)
 
-Declaração n.º 266/2005 (2.ª série). - No uso das competências delegadas pela directora-geral da Segurança Social, da Família e da Criança, proferidas pelo despacho n.º 13 968/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 165, de 15 de Julho de 2004, declaro que o acto de nomeação como técnicas superiores de 1.ª classe das licenciadas Ana Mafalda de Magalhães e Menezes Nunes Pereira Kopke Esteves, Teresa Rita Afonso de Almeida Santos e Fernanda Mendes Marques Fernandes, publicado no Diário da República, 2.ª série, de 10 de Janeiro de 2005, despacho (extracto) n.º 571/2005 (2.ª série), foi revogado por despacho de 29 de Novembro de 2005 da directora-geral da Segurança Social, da Família e da Criança.
+Declaração n.º 266/2005 (2.ª série). - No uso das competências delegadas pela directora-geral da Segurança Social, da Família e da Criança, proferidas pelo despacho n.º 13 968/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 165, de 15 de Julho de 2004, declaro que o acto de nomeação como técnicas superiores de 1.ª classe das licenciadas [nome], [nome], publicado no Diário da República, 2.ª série, de 10 de Janeiro de 2005, despacho (extracto) n.º 571/2005 (2.ª série), foi revogado por despacho de 29 de Novembro de 2005 da directora-geral da Segurança Social, da Família e da Criança.
 
 7 de Dezembro de 2005. - A Chefe de Repartição, Maria Celeste Jacinto Monteiro.

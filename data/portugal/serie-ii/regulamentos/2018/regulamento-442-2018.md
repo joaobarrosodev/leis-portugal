@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -203,7 +205,7 @@ f) Formando - Pessoa que frequenta as ações de formação, com vista a adquiri
 
 1 - Qualquer cidadão que resida ou exerça a sua profissão no Concelho de Vila Nova de Gaia pode candidatar-se, através de inscrição, à atribuição de um talhão para cultivar legumes, hortaliças e outras espécies vegetais, preferencialmente para consumo próprio.
 
-2 - A inscrição poderá ser efetuada, nos prazos para o efeito devidamente publicitados, através do sítio http://www.cm-gaia.pt/pt/cidade/ambiente/hortas-urbanas/, presencialmente no Gabinete de Atendimento ao Munícipe, nas respetivas Juntas de Freguesia ou nas instalações do Solar Condes de Resende.
+2 - A inscrição poderá ser efetuada, nos prazos para o efeito devidamente publicitados, através do sítio http://www.cm-gaia.pt/pt/cidade/ambiente/hortas-urbanas/, presencialmente no Gabinete de Atendimento ao Munícipe, nas respetivas Juntas de Freguesia ou nas instalações do Solar [nome].
 
 3 - A seleção dos candidatos à utilização dos talhões disponíveis é feita pela entidade gestora da horta em articulação com a Câmara Municipal de Vila Nova de Gaia, tomando como referência a lista de inscrições e os critérios referidos no número seguinte.
 
@@ -329,36 +331,36 @@ Os casos omissos, as dúvidas suscitadas na aplicação do presente Regulamento,
 
 O presente Regulamento entra em vigor 30 dias após a sua publicitação, nos termos legais.
 
-## ANEXO — Horta do Empreendimento Mário Cal Brandão, Avintes
+## ANEXO — [nome], Avintes
 
-Horta de Avintes, Travessa Venceslau Ramos, Avintes
+[nome], Travessa Venceslau Ramos, Avintes
 
-Hortas no Solar Condes de Resende, Canelas
+Hortas no Solar [nome], Canelas
 
-Horta do Empreendimento Social Padre Américo, Canelas
+[nome] Social [nome], Canelas
 
-Horta de Alvites, Canidelo
+[nome], Canidelo
 
-Horta do Empreendimento Social Dr. Barbosa de Melo, Canidelo
+[nome] Social Dr. [nome], Canidelo
 
-Horta de Santo António, Grijó
+[nome], Grijó
 
-Horta do Alto das Torres, Mafamude
+[nome], Mafamude
 
-Horta do Fial, Mafamude
+[nome], Mafamude
 
-Horta do Empreendimento D. Manuel Martins, Oliveira do Douro
+[nome], Oliveira do Douro
 
-Horta do Colégio Adventista, Oliveira do Douro
+[nome], Oliveira do Douro
 
-Horta de Gervide, Oliveira do Douro
+[nome], Oliveira do Douro
 
-Horta da Guizanda, Santa Marinha
+[nome], Santa Marinha
 
-Horta do Empreendimento Alberto Martins Andrade, S. Félix da Marinha
+[nome], S. Félix da Marinha
 
-Horta da Quinta do Monte Grande, Vilar de Andorinho
+[nome], Vilar de Andorinho
 
-Horta dos Picotes, Vilar de Andorinho
+[nome], Vilar de Andorinho
 
 311466485

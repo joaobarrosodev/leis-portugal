@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Portaria n.º 1362/2001 (2.ª série)
 
-Portaria n.º 1362/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o cadete da classe de técnicos superiores navais em serviço efectivo normal 9100101, Nuno Miguel da Silva Carvalho, no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 15 de Fevereiro de 2001, em conformidade com o previsto no n.º 1 do artigo 46.º do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, e na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do posto, ficando colocado no 1.º escalão.
+Portaria n.º 1362/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o cadete da classe de técnicos superiores navais em serviço efectivo normal [número], [nome], no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 15 de Fevereiro de 2001, em conformidade com o previsto no n.º 1 do artigo 46.º do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, e na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do posto, ficando colocado no 1.º escalão.
 
-Este oficial, após o seu ingresso no regime de contrato, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 9319093, subtenente da classe de técnicos superiores navais, em regime de contrato, Marta da Conceição dos Santos Gabriel. (Anula e substitui a portaria de 26 de Fevereiro de 2001 do ALM CEMA, publicada na OA1 09/28-02-01, no que respeita ao oficial acima mencionado.)
+Este oficial, após o seu ingresso no regime de contrato, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número], subtenente da classe de técnicos superiores navais, em regime de contrato, [nome]. (Anula e substitui a portaria de 26 de Fevereiro de 2001 do ALM CEMA, publicada na OA1 09/28-02-01, no que respeita ao oficial acima mencionado.)
 
 19 de Julho de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

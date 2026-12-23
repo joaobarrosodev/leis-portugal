@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,21 +95,21 @@ Rectifica-se que onde se lê:
 
 «Assistente operacional:
 
-Maria de Lurdes Dias Ferreira - 19,25.
+[nome] - 19,25.
 
-Marta Manuela Marques Amaro - 19,25.»
+[nome] - 19,25.»
 
 deve ler-se:
 
 «Assistente operacional.
 
-Maria de Lurdes Dias Ferreira - 19,25.
+[nome] - 19,25.
 
-Marta Manuela Marques Amaro - 19,25.
+[nome] - 19,25.
 
-Luísa Maria Santos Ramos Bento - 19,00.
+[nome] - 19,00.
 
-Maria Helena de Melo Teixeira Couceiro - 19,00.»
+[nome] - 19,00.»
 
 3 de Novembro de 2009. - A Directora, Maria Manuel Oliveira Fael Gonçalves de Matos.
 

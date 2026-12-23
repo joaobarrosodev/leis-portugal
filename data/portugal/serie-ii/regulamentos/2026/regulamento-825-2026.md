@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Para efeitos do presente regulamento são aplicáveis as seguintes definições,
 
 a) AAN - Autoridade Aeronáutica Nacional;
 
-b) EASA Parte 147 - Anexo IV Parte 147 do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014;
+b) [nome] 147 - Anexo IV Parte 147 do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014;
 
 c) MTO - Entidade de Formação em Manutenção (Maintenance Training Organization);
 
@@ -206,7 +208,7 @@ d) Emitir certificados de formação e de exame.
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-2 de junho de 2026. - A Autoridade Aeronáutica Nacional, Sérgio Roberto Leite da Costa Pereira, General.
+2 de junho de 2026. - A Autoridade Aeronáutica Nacional, [nome], General.
 
 ## ANEXO — Portuguese Military Airworthiness Requirements 147 (PMAR 147)
 
@@ -378,9 +380,9 @@ Para efeitos dos exames, por “ambiente controlado” entende-se um ambiente on
 
 (c) Não obstante as disposições da alínea (b), podem ser aprovadas pequenas alterações ao manual, mediante um procedimento previsto para o efeito (designado por «aprovação indireta»).
 
-(d) No caso da entidade de formação em manutenção ser detentora de uma certificação EASA Parte 147, as partes do respetivo manual de entidade EASA Parte 147 que sejam igualmente aplicáveis para satisfazer os requisitos do PMAR 147, são, regra geral, aceites pela AAN como equivalentes no que respeita ao manual da entidade PMAR 147.
+(d) No caso da entidade de formação em manutenção ser detentora de uma certificação [nome] 147, as partes do respetivo manual de entidade [nome] 147 que sejam igualmente aplicáveis para satisfazer os requisitos do PMAR 147, são, regra geral, aceites pela AAN como equivalentes no que respeita ao manual da entidade PMAR 147.
 
-Neste caso, é permitido que apenas os requisitos de natureza especificamente militar sejam diretamente abordados no manual da entidade PMAR 147. Os requisitos PMAR 147 cobertos por correspondência direta com secções do manual de entidade EASA Parte 147, devem ser identificados juntamente com a referência à respetiva cláusula do manual EASA Part 147.
+Neste caso, é permitido que apenas os requisitos de natureza especificamente militar sejam diretamente abordados no manual da entidade PMAR 147. Os requisitos PMAR 147 cobertos por correspondência direta com secções do manual de entidade [nome] 147, devem ser identificados juntamente com a referência à respetiva cláusula do manual [nome] 147.
 
 147 - A.145 Prerrogativas da entidade de formação em manutenção
 
@@ -722,7 +724,7 @@ Subpart B - Organisational Requirements
 
 (c) The point (b) accommodation environment shall be maintained such that students are able to concentrate on their studies or examination as appropriate, without undue distraction or discomfort.
 
-(d) In the case of a basic training course, basic training workshops and/or maintenance facilities separate from training classrooms shall be provided for practical instruction appropriate to the planned training course. If, however, the organisation is unable to provide such facilities, arrangements may be made with another organisation to provide such workshops and/or maintenance facilities, in which case a written agreement shall be made with such organisation specifying the conditions of access and use thereof. The AAN shall require access to any such contracted organisation and the written agreement shall specify this access.
+(d) In the case of a basic training course, basic training workshops and/or maintenance facilities separate from training classrooms shall be provided for practical instruction appropriate to the planned training course. If, however, the organisation is unable to provide such facilities, arrangements may be made with another organisation to provide such workshops and/or maintenance facilities, in which case a written agreement shall be made with such organisation specifying the conditions of access and use thereof. [nome] shall require access to any such contracted organisation and the written agreement shall specify this access.
 
 (e) In the case of an aircraft type/task training course, access shall be provided to appropriate facilities containing examples of aircraft type as specified in PMAR 147.A.115(d).
 
@@ -810,9 +812,9 @@ The organisation shall keep all student training, examination and assessment rec
 
 (a) The examination staff shall ensure the security of all questions.
 
-(b) Any student found during a knowledge examination to be cheating or in possession of material pertaining to the examination subject other than the examination papers and associated authorised documentation shall be disqualified from taking the examination and may not take any examination for at least 12 months after the date of the incident. The AAN shall be informed of any such incident together with the details of any enquiry within one calendar month.
+(b) Any student found during a knowledge examination to be cheating or in possession of material pertaining to the examination subject other than the examination papers and associated authorised documentation shall be disqualified from taking the examination and may not take any examination for at least 12 months after the date of the incident. [nome] shall be informed of any such incident together with the details of any enquiry within one calendar month.
 
-(c) Any examiner found during a knowledge examination to be providing question answers to any student being examined shall be disqualified from acting as an examiner and the examination declared void. The AAN shall be informed of any such occurrence within one calendar month.
+(c) Any examiner found during a knowledge examination to be providing question answers to any student being examined shall be disqualified from acting as an examiner and the examination declared void. [nome] shall be informed of any such occurrence within one calendar month.
 
 (d) The examination shall be performed in a controlled environment by a training organisation approved under PMAR 147 and described in its maintenance training organisation exposition (MTOE).
 
@@ -850,7 +852,7 @@ For examination purposes, a ‘controlled environment’ means an environment wh
 
 (c) Notwithstanding point (b) minor amendments to the exposition may be approved through an exposition procedure (hereinafter called indirect approval).
 
-(d) Where a maintenance training organisation has an extant EASA Part 147 approval, those parts of the organisation’s EASA Part 147 exposition that are equally applicable to satisfy the PMAR 147 requirements will generally be accepted by the AAN as equivalent in respect of the PMAR 147 exposition. In this case it is permissible that only those requirements that are military specific need be addressed in the PMAR 147 exposition; those requirements covered by read-across of the sections of the EASA exposition document shall be identified and the EASA document clause reference quoted.
+(d) Where a maintenance training organisation has an extant [nome] 147 approval, those parts of the organisation’s [nome] 147 exposition that are equally applicable to satisfy the PMAR 147 requirements will generally be accepted by the AAN as equivalent in respect of the PMAR 147 exposition. In this case it is permissible that only those requirements that are military specific need be addressed in the PMAR 147 exposition; those requirements covered by read-across of the sections of the EASA exposition document shall be identified and the EASA document clause reference quoted.
 
 147 - A.145 Privileges of the Maintenance Training Organisation
 
@@ -884,13 +886,13 @@ For examination purposes, a ‘controlled environment’ means an environment wh
 
 (e) An organisation shall not be approved to conduct examinations unless approved to conduct the corresponding training.
 
-(f) INTENTIONALLY LEFT IN BLANK.
+(f) [nome].
 
 147 - A.150 Changes to the Maintenance Training Organisation
 
 (a) The maintenance training organisation shall notify the AAN of any proposed changes to the organisation that affect the approval before any such change takes place, in order to enable the AAN to determine continued compliance with PMAR 147 and to amend if necessary the maintenance training organisation approval certificate.
 
-(b) The AAN may prescribe the conditions under which the maintenance training organisation may operate during such changes unless the AAN determines that the maintenance training organisation approval must be suspended.
+(b) [nome] may prescribe the conditions under which the maintenance training organisation may operate during such changes unless the AAN determines that the maintenance training organisation approval must be suspended.
 
 (c) Failure to inform the AAN of such changes may result in suspension or revocation of the maintenance training organisation approval certificate backdated to the actual date of the changes.
 
@@ -900,7 +902,7 @@ For examination purposes, a ‘controlled environment’ means an environment wh
 
 1 - The organisation remaining in compliance with PMAR 147, in accordance with the provisions related to the handling of findings as specified under PMAR 147.B.130; and
 
-2 - The AAN being granted access to the organisation to determine continued compliance with PMAR 147; and
+2 - [nome] being granted access to the organisation to determine continued compliance with PMAR 147; and
 
 3 - The certificate not being surrendered or revoked.
 
@@ -980,15 +982,15 @@ This section establishes the administrative requirements to be followed by the A
 
 (a) General
 
-The AAN is the designated National Military Airworthiness Authority with allocated responsibilities for the issuance, continuation, change, suspension or revocation of certificates under PMAR 147. The AAN shall establish documented procedures and an organisational structure.
+[nome] is the designated National Military Airworthiness Authority with allocated responsibilities for the issuance, continuation, change, suspension or revocation of certificates under PMAR 147. [nome] shall establish documented procedures and an organisational structure.
 
 (b) Resources
 
-The AAN shall be appropriately staffed to carry out the requirements of PMAR 147.
+[nome] shall be appropriately staffed to carry out the requirements of PMAR 147.
 
 (c) Procedures
 
-The AAN shall establish procedures detailing how compliance with PMAR 147 is accomplished.
+[nome] shall establish procedures detailing how compliance with PMAR 147 is accomplished.
 
 The procedures shall be reviewed and amended to ensure continued compliance.
 
@@ -1002,7 +1004,7 @@ All staff involved in approvals related to PMAR 147 must:
 
 147 - B.20 Record-keeping
 
-(a) The AAN shall establish a system of record-keeping that allows adequate traceability of the process to issue, renew, continue, change, vary, suspend or revoke each approval.
+(a) [nome] shall establish a system of record-keeping that allows adequate traceability of the process to issue, renew, continue, change, vary, suspend or revoke each approval.
 
 (b) The records for the oversight of maintenance training organisations shall include as a minimum:
 
@@ -1036,7 +1038,7 @@ All staff involved in approvals related to PMAR 147 must:
 
 (b) All exemptions granted in accordence with AAN regulations shall be recorded and retained by the AAN.
 
-Subpart B - Issue Of An Approval
+Subpart B - [nome]
 
 This Subpart provides the requirements to issue or vary the maintenance training organisation approval.
 
@@ -1070,11 +1072,11 @@ The maintenance training organisation approval certificate format shall be as de
 
 (b) Action shall be taken by the AAN to revoke, limit or suspend in whole or part the approval in case of failure to comply within the time scale granted by the AAN in the case of a level 2 finding.
 
-Subpart C - Revocation, Suspension and Limitation of the Maintenance Training Organisation Approval
+Subpart C - Revocation, Suspension and Limitation of the Maintenance Training Organisation [nome]
 
 147 - B.200 Revocation, suspension and limitation of the maintenance training organisation approval
 
-The AAN shall:
+[nome] shall:
 
 (a) Suspend an approval on reasonable grounds in the case of potential safety threat; or
 
@@ -1098,7 +1100,7 @@ The AAN shall:
 
 The minimum duration of the theoretical and practical training of the Military Specific Systems, modules 50 to 55, which constitute extensions to the LMMA pursuant to paragraph (a) and (g) of PMAR 66.A.25, shall be approved by the AAN upon proposal of the applicant.
 
-Appendix II - Maintenance Training Organisation Approval - PMAR Form 11
+Appendix II - Maintenance Training Organisation [nome] - PMAR Form 11
 
 PMAR Form 11
 

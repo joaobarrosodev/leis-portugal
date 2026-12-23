@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -253,19 +255,19 @@ CF = 0,6 AC + 0,4 EPS
 
 20 - Composição do júri:
 
-Presidente - Prof.ª Doutora Maria Isolina de Jesus Curado Quintas Dinis Poeta, vice-reitora para a formação, avaliação, acreditação e qualidade do ensino.
+Presidente - Prof.ª [nome], vice-reitora para a formação, avaliação, acreditação e qualidade do ensino.
 
 Vogais efectivos:
 
-Dr.ª Eliana da Costa Barros, directora de serviços de Recursos Humanos.
+Dr.ª [nome], directora de serviços de Recursos Humanos.
 
-Dr. Baltazar Sousa da Cruz, director de serviços Financeiros e Patrimoniais.
+Dr. [nome], director de serviços Financeiros e Patrimoniais.
 
 Vogais suplentes:
 
-Dr.ª Cristina Maria Lacerda Baptista, técnica superior.
+Dr.ª [nome], técnica superior.
 
-Dr.ª Maria Margarida de Melo Carvalho, directora de serviços de Documentação e Bibliotecas.
+Dr.ª [nome], directora de serviços de Documentação e Bibliotecas.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

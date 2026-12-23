@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,23 +102,23 @@ Capitão:
 
 Quadro de oficiais ENGAER:
 
-TEN ENGAER Q 125345-L, Joana Luiz Torres da Rocha, AFA.
+TEN ENGAER Q [número], [nome], AFA.
 
 Quadro de oficiais ENGEL:
 
-TEN ENGEL Q 125500-C, João Carlos Mateus Farinha, DE.
+TEN ENGEL Q [número], [nome], DE.
 
 Quadro de oficiais MED:
 
-TEN MED Q 131666-E, Ana Rita Ferreira Ambrósio, DS.
+TEN MED Q [número], [nome], DS.
 
 Quadro de oficiais ADMAER:
 
-TEN ADMAER Q 125451-A, Paulo Jorge Fernandes de Sousa, AFA.
+TEN ADMAER Q [número], [nome], AFA.
 
-TEN ADMAER Q 125672-G, Tânia do Espírito Santo Teles Dantas, SA-CLAFA.
+TEN ADMAER Q [número], [nome], SA-CLAFA.
 
-TEN ADMAER Q 125665-D, Paula Sofia Lourenço Pires, BA 11.
+TEN ADMAER Q [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

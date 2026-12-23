@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -496,7 +498,7 @@ Largo João de Deus e Rua Marquês de Pombal (3 parcómetros)
 
 Zona 5
 
-Rua Marquês de Pombal (junto ao Paço da Cultura) e Rua Alves Roçadas (2 parcómetros)
+Rua Marquês de Pombal (junto ao [nome]) e Rua Alves Roçadas (2 parcómetros)
 
 Zona 6
 
@@ -520,7 +522,7 @@ Rua Dr. Francisco de Passos (Torreão) (1 parcómetro)
 
 Zona 11
 
-Praça Dr. Francisco Salgado Zenha (Jardim José Lemos)
+Praça Dr. Francisco Salgado Zenha (Jardim [nome])
 
 Nota. - O número de parcómetros de cada uma das zonas de estacionamento de duração limitada constante na tabela supra é suscetível de ser alterado sem necessidade de revisão do presente Regulamento.
 

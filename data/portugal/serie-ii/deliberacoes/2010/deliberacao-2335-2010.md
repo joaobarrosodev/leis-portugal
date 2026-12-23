@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:900373:por
 title: Deliberação n.º 2335/2010
 short_title: null
-summary: Licença sem remuneração do enfermeiro Floriano
+summary: Licença sem remuneração do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 24/11/2010:
 
-Floriano Santos Gonçalves, Enfermeiro Graduado, em Regime de Contrato Funções Públicas deste Hospital - autorizado a licença sem remuneração por um período de 364 dias, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 03 de Janeiro de 2011.
+[nome], Enfermeiro Graduado, em Regime de Contrato Funções Públicas deste Hospital - autorizado a licença sem remuneração por um período de 364 dias, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 03 de Janeiro de 2011.
 
-6/12/2010. - A Técnica Superior, Jacinta Charneca.
+6/12/2010. - A Técnica Superior, [nome].
 
 204049347

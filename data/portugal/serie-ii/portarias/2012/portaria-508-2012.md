@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,189 +105,189 @@ Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setemb
 
 Infantaria
 
-TEN 19220599 Paulo Alexandre Lourenço da Silva Gomes
+TEN [número] [nome]
 
-TEN 01945601 André Borges Martins
+TEN [número] [nome]
 
-TEN 09282200 Marco André Reis Silva
+TEN [número] [nome]
 
-TEN 02002000 Marco José Neves Sequeira
+TEN [número] [nome]
 
-TEN 02728501 Pedro Henrique Santos França
+TEN [número] [nome]
 
-TEN 06350496 António Manuel Matos Coelho Lopes
+TEN [número] [nome]
 
-TEN 08510798 Sérgio de Almeida Morais
+TEN [número] [nome]
 
-TEN 17367101 André Joaquim Teixeira Valente
+TEN [número] [nome]
 
-TEN 16115201 Nelson Filipe Neves Inácio
+TEN [número] [nome]
 
-TEN 18312799 Helder Clemente Rosa de Brito
+TEN [número] [nome]
 
-TEN 18787601 Duarte Miguel Gouveia Martins
+TEN [número] [nome]
 
-TEN 05082600 Nelson Miguel Gonçalves Ferreira
+TEN [número] [nome]
 
-TEN 15023101 Hugo Leandro Rodrigues Monteiro
+TEN [número] [nome]
 
-TEN 13849501 Miguel Maurício Leonor Fidalgo Pistola
+TEN [número] [nome]
 
-TEN 12892701 Nelson Miguel Oliveira de Sousa
+TEN [número] [nome]
 
-TEN 05054400 Tiago Fonseca Albuquerque
+TEN [número] [nome]
 
-TEN 09827799 Rui Miguel dos Santos Alves
+TEN [número] [nome]
 
-TEN 10020200 David Emanuel Magalhães Gonçalves
+TEN [número] [nome]
 
-TEN 19511399 Daniel Filipe Vasconcelos Pereira de Oliveira
+TEN [número] [nome]
 
-TEN 08580798 Xavier da Costa
+TEN [número] [nome]
 
 Artilharia
 
-TEN 17084001 Filipe Miguel Santos de Oliveira
+TEN [número] [nome]
 
-TEN 14757200 Cristina Maria Costa Pereira
+TEN [número] [nome]
 
-TEN 02194898 António Augusto da Silva de Almeida
+TEN [número] [nome]
 
-TEN 14539099 Carlos Filipe Montezo Casquinha
+TEN [número] [nome]
 
-TEN 09438897 Alexis da Fonseca Vicente
+TEN [número] [nome]
 
-TEN 15433596 Tiago Ramos da Graça Silva Páscoa
+TEN [número] [nome]
 
-TEN 16536297 Carlos Jorge Cid Figueira
+TEN [número] [nome]
 
-TEN 04235401 Bruno Miguel Lucas Machado
+TEN [número] [nome]
 
-TEN 04089999 Patrícia Gonçalves Pires
+TEN [número] [nome]
 
-TEN 04778796 António Joaquim Félix Almeida
+TEN [número] [nome]
 
-TEN 01521300 Telma Cecília Feitais da Silva
+TEN [número] [nome]
 
 Cavalaria
 
-TEN 05613296 Eduardo Jorge Pereira Gomes
+TEN [número] [nome]
 
-TEN 01385996 Flávio de Jesus da Graça Lima
+TEN [número] [nome]
 
-TEN 11718000 Miguel Ângelo da Costa Jorge
+TEN [número] [nome]
 
-TEN 05448998 Gonçalo Nuno Ascenso Silvestre
+TEN [número] [nome]
 
-TEN 18390799 André Filipe Capinha Maio
+TEN [número] [nome]
 
-TEN 11641300 Ricardo Filipe Ferreira Oliveira
+TEN [número] [nome]
 
-TEN 15746001 Gonçalo Nuno M. Carvalho Morais Medeiros
+TEN [número] [nome]
 
 Engenharia
 
-TEN 08284900 Luís Filipe Marques dos Santos Conceição
+TEN [número] [nome]
 
-TEN 09063901 José Pedro Pais de Oliveira Fernandes Basto
+TEN [número] [nome]
 
-TEN 19527999 Nuno Fernando Ramos Hinga Fernandes
+TEN [número] [nome]
 
 Transmissões
 
-TEN 11442101 Luís Filipe Xavier Cavaco de Mendonça Dias
+TEN [número] [nome]
 
-TEN 15506201 Tiago Filipe Abreu Moura Guedes
+TEN [número] [nome]
 
-TEN 04224400 Sílvia Andrea Teixeira Gomes
+TEN [número] [nome]
 
 Material
 
-TEN 04147601 Pedro da Silva Monteiro
+TEN [número] [nome]
 
-TEN 10212501 Júlio Alexandre Couto Carilho
+TEN [número] [nome]
 
-TEN 07670299 Isabel Maria Abreu Madeira de Faria
+TEN [número] [nome]
 
 Medicina
 
-TEN 11436200 Ágata Pimentel Areias
+TEN [número] [nome]
 
-TEN 09302701 Henrique Miguel do Rosário Delgado
+TEN [número] [nome]
 
-TEN 07995101 Clemente Henrique Silva Sousa
+TEN [número] [nome]
 
-TEN 15129399 Miguel Onofre da Maia Domingues
+TEN [número] [nome]
 
-TEN 03018101 Pedro Miguel Tomás Ananias
+TEN [número] [nome]
 
-TEN 14077099 Catarina Alexandra Valente Leitão
+TEN [número] [nome]
 
-TEN 06776101 Luís Marli Araújo Salgueiro Moreno
+TEN [número] [nome]
 
-TEN 06612401 Telmo Vitorino dos Santos Coelho
+TEN [número] [nome]
 
-TEN 01585200 Vitor Emanuel Varela de Freitas
+TEN [número] [nome]
 
-TEN 16549101 Tiago Manuel de Sousa Esteves Dias
+TEN [número] [nome]
 
 Farmácia
 
-TEN 06992101 João Filipe Farias Roseiro
+TEN [número] [nome]
 
-TEN 05640201 Sara Ferreira Santos Batalha
+TEN [número] [nome]
 
 Medicina veterinária
 
-TEN 11557401 Paulo Jorge Frade Morouco
+TEN [número] [nome]
 
-TEN 07637601 Carlos Eduardo de Sousa Alonso
+TEN [número] [nome]
 
 Administração militar
 
-TEN 02953301 Marco Paulo Castro Leite
+TEN [número] [nome]
 
 Técnicos de transportes
 
-TEN 39916691 Pedro Manuel Lourenço Fernandes
+TEN [número] [nome]
 
-TEN 11253490 Paulo Jorge Pereira Martins
+TEN [número] [nome]
 
 Técnicos de pessoal e secretariado
 
-TEN 19854392 Fernando Manuel de Figueiredo Correia
+TEN [número] [nome]
 
-TEN 20948191 Pedro Luís Peralta Carlos Amaro Delicado
+TEN [número] [nome]
 
-TEN 03899592 Carlos Manuel Fernandes Martins
+TEN [número] [nome]
 
-TEN 22734193 José Luís Matos Oliveira
+TEN [número] [nome]
 
-TEN 04271992 Miguel Ângelo Costa Branco
+TEN [número] [nome]
 
-TEN 01622792 Jorge Alexandre Oliveira Malheiro Macedo
+TEN [número] [nome]
 
-TEN 04120391 Vítor Manuel Faria Fernandes
+TEN [número] [nome]
 
-TEN 04639693 Rui Manuel Almeida da Silva Tomaz
+TEN [número] [nome]
 
-TEN 11528990 Luís Manuel Almeida Saraiva
+TEN [número] [nome]
 
-TEN 08598692 Nuno Filipe Franca da Silva Proença
+TEN [número] [nome]
 
 Chefes de banda de música
 
-TEN 15746191 Alexandre Lopes Coelho
+TEN [número] [nome]
 
 Técnicos de enfermagem diagnóstico e terapêutica
 
-TEN 39227392 Augusto Manuel Tavares Gurgo e Cirne
+TEN [número] [nome]
 
-TEN 21388293 Nelson Lopes Alfredo
+TEN [número] [nome]
 
-TEN 21207591 Marcelo de Sousa Vaz
+TEN [número] [nome]
 
-TEN 15824293 Luís Manuel Marques Oliveira
+TEN [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2012, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

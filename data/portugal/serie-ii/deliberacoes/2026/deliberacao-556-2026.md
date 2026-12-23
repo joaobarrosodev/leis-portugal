@@ -4,7 +4,7 @@ id: pt:dre:1118662492:por
 title: Deliberação n.º 556/2026
 short_title: null
 summary: Cessação de comissão de serviço do titular do cargo de diretor da Unidade de Cultura da CCDR Alentejo, I. P., Dr.
-  Luís Orvalho.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 556/2026
 
-Considerando que nos termos previstos pelo n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, na sua redação atual, o exercício de cargos dirigentes em regime de substituição pode cessar a todo o momento, a requerimento do interessado, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo I. P., em reunião de 01/04/2026, deliberou deferir a cessação de funções, a seu pedido, do licenciado Luís Manuel Mendes Orvalho, no cargo de Diretor da Unidade de Cultura, cargo de direção intermédia de 1.º grau para o qual tinha sido designado, em regime de substituição, através da [Deliberação n.º 183/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/183-2024-840368994), publicada no Diário da República, 2.ª série, n.º 26, de 06 de fevereiro, com efeitos a 1 de abril de 2026.
+Considerando que nos termos previstos pelo n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, na sua redação atual, o exercício de cargos dirigentes em regime de substituição pode cessar a todo o momento, a requerimento do interessado, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo I. P., em reunião de 01/04/2026, deliberou deferir a cessação de funções, a seu pedido, do licenciado [nome], no cargo de Diretor da Unidade de Cultura, cargo de direção intermédia de 1.º grau para o qual tinha sido designado, em regime de substituição, através da [Deliberação n.º 183/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/183-2024-840368994), publicada no Diário da República, 2.ª série, n.º 26, de 06 de fevereiro, com efeitos a 1 de abril de 2026.
 
 17 de abril de 2026. - O Presidente do Conselho Diretivo, Ricardo Miguel Furtado Pinheiro.
 

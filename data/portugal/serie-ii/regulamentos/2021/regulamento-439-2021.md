@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:163442101:por
 title: Regulamento n.º 439/2021
 short_title: null
-summary: Regulamento do Prémio Literário Cidade do Funchal, Edmundo Bettencourt
+summary: Regulamento do Prémio Literário Cidade do Funchal, [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,23 +105,23 @@ validation:
 
 # Regulamento n.º 439/2021
 
-Maria Madalena Caetano Sacramento Nunes, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de junho de 2019 e publicitado pelo [Edital n.º 260/2019](https://diariodarepublica.pt/dr/detalhe/edital/260-2019-119420426), da mesma data, vereadora com o pelouro da Cultura e Turismo, torna público que a Câmara Municipal aprovou em reunião ordinária de 25 de março de 2021 e a Assembleia Municipal em sessão ordinária de 30 de abril do corrente ano, o Regulamento do Prémio Literário Cidade do Funchal, Edmundo Bettencourt, cujo teor se publica em anexo.
+Maria Madalena Caetano Sacramento Nunes, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de junho de 2019 e publicitado pelo [Edital n.º 260/2019](https://diariodarepublica.pt/dr/detalhe/edital/260-2019-119420426), da mesma data, vereadora com o pelouro da Cultura e Turismo, torna público que a Câmara Municipal aprovou em reunião ordinária de 25 de março de 2021 e a Assembleia Municipal em sessão ordinária de 30 de abril do corrente ano, o Regulamento do Prémio Literário Cidade do Funchal, [nome], cujo teor se publica em anexo.
 
 3 de maio de 2021. - A Vereadora, Maria Madalena Caetano Sacramento Nunes.
 
-Regulamento do Prémio Literário Cidade do Funchal, Edmundo Bettencourt
+Regulamento do Prémio Literário Cidade do Funchal, [nome]
 
 Preâmbulo
 
-A instituição do Prémio Literário Edmundo Bettencourt, pelo Município do Funchal, foi aprovada por deliberação em 2000 e inseriu-se nas Comemorações da Feira do Livro do Funchal.
+A instituição do Prémio Literário [nome], pelo Município do Funchal, foi aprovada por deliberação em 2000 e inseriu-se nas Comemorações da Feira do Livro do Funchal.
 
-No sentido de homenagear a grande figura das letras, Edmundo Bettencourt, o Município do Funchal decidiu retomar o Prémio Literário com o seu nome, inativo desde 2012. Este prémio, de caráter anual, tem como objetivo genérico promover a produção de originais em língua portuguesa, incentivar o gosto pela criação de textos literários e divulgar o nome do seu honorável patrono.
+No sentido de homenagear a grande figura das letras, [nome], o Município do Funchal decidiu retomar o Prémio Literário com o seu nome, inativo desde 2012. Este prémio, de caráter anual, tem como objetivo genérico promover a produção de originais em língua portuguesa, incentivar o gosto pela criação de textos literários e divulgar o nome do seu honorável patrono.
 
 Importa salientar que a instituição deste prémio decorre do n.º 1 do artigo 78.º da Constituição da República Portuguesa: "todos têm direito à fruição e criação cultural, bem como o dever de preservar, defender e valorizar o património cultural".
 
 Neste seguimento, a [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro vem determinar que todas as pessoas têm direito à fruição dos valores e bens que integram o património cultural, incumbindo às autarquias locais o seu conhecimento, estudo, proteção, valorização e divulgação.
 
-Pretende-se com a aprovação do presente regulamento, atualizar e uniformizar o regulamento do Prémio Edmund Bettencourt com as estruturas dos regulamentos em vigor, atualizando dados, normalizando o valor do prémio, relativamente aos existentes atualmente, clarificando a instrução de candidaturas, os critérios de avaliação e a divulgação das obras vencedoras.
+Pretende-se com a aprovação do presente regulamento, atualizar e uniformizar o regulamento do Prémio [nome] com as estruturas dos regulamentos em vigor, atualizando dados, normalizando o valor do prémio, relativamente aos existentes atualmente, clarificando a instrução de candidaturas, os critérios de avaliação e a divulgação das obras vencedoras.
 
 O prémio a atribuir é acima de tudo justificado pelo reconhecimento que o Município atribui não só à importância da literatura enquanto arte, mas também enquanto atividade de desenvolvimento cultural e cívico.
 
@@ -129,13 +131,13 @@ O presente regulamento tem como legislação habilitante o n.º 7, do artigo 112
 
 ###### Artigo 1.º — Objeto
 
-1 - O Regulamento do "Prémio Literário Cidade do Funchal, Edmundo Bettencourt" tem por objetivo incentivar a produção de obras originais de escritores de língua portuguesa, e destina-se a galardoar uma obra inédita de qualquer estilo literário, que não tenha sido apresentada em nenhum outro concurso, mesmo que com decisão pendente.
+1 - O Regulamento do "Prémio Literário Cidade do Funchal, [nome]" tem por objetivo incentivar a produção de obras originais de escritores de língua portuguesa, e destina-se a galardoar uma obra inédita de qualquer estilo literário, que não tenha sido apresentada em nenhum outro concurso, mesmo que com decisão pendente.
 
 2 - O presente regulamento assume a forma de um concurso.
 
 3 - Anualmente será decidido por despacho do ou da Presidente da Câmara ou do Vereador ou da Vereadora com o pelouro da Cultura o ou os estilos literários a concurso.
 
-4 - O Prémio Literário Cidade do Funchal, Edmundo de Bettencourt é atribuído anualmente podendo a sua periodicidade ser alterada, mediante deliberação da Câmara Municipal do Funchal.
+4 - O Prémio Literário Cidade do Funchal, [nome] é atribuído anualmente podendo a sua periodicidade ser alterada, mediante deliberação da Câmara Municipal do Funchal.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -147,7 +149,7 @@ A dotação orçamental do presente regulamento é definida anualmente no Orçam
 
 ###### Artigo 4.º — Prémio
 
-1 - O Prémio Literário Cidade do Funchal - Edmundo Bettencourt tem o valor de (euro) 3.000 (três mil euros).
+1 - O Prémio Literário Cidade do Funchal - [nome] tem o valor de (euro) 3.000 (três mil euros).
 
 2 - Podem ainda ser atribuídas menções honrosas a outras obras literárias que se notabilizem pela sua especial qualidade através da entrega de um certificado, sem direito a prémio pecuniário.
 
@@ -201,7 +203,7 @@ i) Candidaturas que não cumpram o disposto no n.º 2 do art. 7.º do presente r
 
 ii) Candidaturas submetidas fora de prazo;
 
-iii) Candidaturas de autores ou autoras a quem já tenha sido atribuído o Prémio Literário Cidade do Funchal, Edmundo de Bettencourt.
+iii) Candidaturas de autores ou autoras a quem já tenha sido atribuído o Prémio Literário Cidade do Funchal, [nome].
 
 ### CAPÍTULO II — Concurso
 
@@ -215,7 +217,7 @@ iii) Candidaturas de autores ou autoras a quem já tenha sido atribuído o Prém
 
 ###### Artigo 10.º — Edição da Obra Vencedora
 
-1 - A obra vencedora passará a ostentar a menção "Prémio Literário Cidade do Funchal, Edmundo Bettencourt".
+1 - A obra vencedora passará a ostentar a menção "Prémio Literário Cidade do Funchal, [nome]".
 
 2 - Caberá ao Município do Funchal ficar com 10 % dos exemplares impressos da 1.ª edição da obra literária vencedora.
 

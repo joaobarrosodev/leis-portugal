@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 642/2009
 
-Por ter sido publicado com inexactidão o aviso n.º 21 696/2008 (Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «nascida a 31/07/1969» deve ler-se «nascida a 03/07/1976».
+Por ter sido publicado com inexactidão o aviso n.º 21 696/2008 (Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «nascida a [data]» deve ler-se «nascida a [data]».
 
 20 de Fevereiro de 2009. - Pelo Director Nacional, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal

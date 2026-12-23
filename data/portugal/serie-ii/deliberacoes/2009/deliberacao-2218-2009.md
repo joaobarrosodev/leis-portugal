@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 2218/2009
 
-O Conselho Geral Transitório do Agrupamento de Escolas João Villaret, reunido no dia 11 de Maio de 2009, elegeu para Directora do Agrupamento a professora titular Maria Celina Concha Marques do Adro, nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+O Conselho Geral Transitório do Agrupamento de Escolas [nome], reunido no dia 11 de Maio de 2009, elegeu para Directora do Agrupamento a professora titular [nome], nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
-O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, Joaquim Barbosa, datado de 20-05-2009.
+O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, [nome], datado de 20-05-2009.
 
-A Directora eleita Maria Celina Concha Marques do Adro, tomou posse perante o Conselho Geral Transitório, no dia 28 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+A Directora eleita [nome], tomou posse perante o Conselho Geral Transitório, no dia 28 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
 21 de Julho de 2009. - O Presidente do Conselho Geral Transitório, João Eduardo Gonçalves Gouveia.
 

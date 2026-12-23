@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 768/2001 (2.ª série)
 
-Portaria n.º 768/2001 (2.ª série). - Considerando que a licenciada Maria Rosa Taborda Fradinho, técnica superior principal da carreira técnica superior do quadro de pessoal da ex-Direcção-Geral da Administração Autárquica, se encontra a exercer o cargo de administradora da Comissão de Coordenação da Região de Lisboa e Vale do Tejo;
+Portaria n.º 768/2001 (2.ª série). - Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior do quadro de pessoal da ex-Direcção-Geral da Administração Autárquica, se encontra a exercer o cargo de administradora da Comissão de Coordenação da Região de Lisboa e Vale do Tejo;
 
 Considerando que a mesma reúne os requisitos necessários para o acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
 

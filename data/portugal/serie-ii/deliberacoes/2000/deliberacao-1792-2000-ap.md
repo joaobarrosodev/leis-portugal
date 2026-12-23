@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1792/2000 - AP
 
-Deliberação n.º 1792/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2000 e autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Agosto de 2000, foi autorizada a renovação do contrato a termo certo, por mais seis meses, com a assistente administrativa Ester Duarte Gomes de Oliveira, com efeitos a 1 de Junho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1792/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2000 e autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Agosto de 2000, foi autorizada a renovação do contrato a termo certo, por mais seis meses, com a assistente administrativa [nome], com efeitos a 1 de Junho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2000. - O Administrador-Delegado, Fernando Neto.

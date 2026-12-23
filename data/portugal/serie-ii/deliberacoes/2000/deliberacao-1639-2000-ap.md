@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1639/2000 - AP. - Por deliberação do conselho de administração da Maternidade Dr. Alfredo da Costa, de 25 de Agosto de 2000, proferida por competência própria:
 
-Helena Cristina Precatado Simões, auxiliar de acção médica, escalão 1, índice 132, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de assistente administrativa, escalão 1, índice 191, do NSR da carreira administrativa do mesmo quadro de pessoal, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2000.
+[nome], auxiliar de acção médica, escalão 1, índice 132, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de assistente administrativa, escalão 1, índice 191, do NSR da carreira administrativa do mesmo quadro de pessoal, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2000.
 
-Maria Elisa Alves Cacheira Ambrioso, auxiliar de alimentação, escalão 4, índice 162, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de telefonista, escalão 5, índice 171, do NSR da mesma carreira do quadro de pessoal desta Maternidade, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2000.
+[nome], auxiliar de alimentação, escalão 4, índice 162, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de telefonista, escalão 5, índice 171, do NSR da mesma carreira do quadro de pessoal desta Maternidade, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2000.
 
 31 de Agosto de 2000. - O Administrador-Delegado, Leonel Rodrigues.

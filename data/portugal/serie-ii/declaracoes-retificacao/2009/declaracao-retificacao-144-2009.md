@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 144/2009
 
-No Diário da República, 2.ª Série n.º 250, de 29 de Dezembro de 2008, n.º 30534/2008, saiu com inexactidão a publicação para a nomeação de auxiliares de serviços gerais. Assim onde se lê «Sónia Patrícia Alves da Costa» deve ler-se «Sónia Patrícia Alves da Costa Dias».
+No Diário da República, 2.ª Série n.º 250, de 29 de Dezembro de 2008, n.º 30534/2008, saiu com inexactidão a publicação para a nomeação de auxiliares de serviços gerais. Assim onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de Janeiro de 2009. - O Vice-Presidente da Câmara, Rolando Nunes de Sousa.
 

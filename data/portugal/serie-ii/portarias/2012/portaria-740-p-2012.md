@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 740-P/2012
 
-O atual edifício da Torre do Tombo foi projetado pelo atelier do arquiteto Arsénio Cordeiro e inaugurado em 1990, destinando-se a receber o Arquivo Nacional da Torre do Tombo, cujo vasto espólio se encontrava desde 1757 no edifício do Mosteiro de São Bento da Saúde, hoje Palácio de São Bento. O novo arquivo herdou o nome da torre albarrã do Castelo de São Jorge, onde eram mantidos os documentos do reino desde pelo menos 1378, e até 1755.
+O atual edifício da Torre do Tombo foi projetado pelo atelier do arquiteto [nome] e inaugurado em 1990, destinando-se a receber o Arquivo Nacional da Torre do Tombo, cujo vasto espólio se encontrava desde 1757 no edifício do Mosteiro de São Bento da Saúde, hoje Palácio de São Bento. O novo arquivo herdou o nome da torre albarrã do Castelo de São Jorge, onde eram mantidos os documentos do reino desde pelo menos 1378, e até 1755.
 
 A imponente estrutura da Torre do Tombo, constituída por dois grandes paralelepípedos unidos por um corpo central, assenta sobre um largo embasamento que lhe confere a feição inexpugnável de uma fortaleza ou de um cofre-forte, num conjunto igualmente evocativo dos grandes monumentos históricos construídos para a eternidade, guardiães da memória coletiva.
 
-O edifício pode albergar 140 quilómetros lineares de documentação, e inclui gabinetes técnicos, salas de leitura, auditório e sala de exposições. As fachadas principal e posterior são encimadas por oito gárgulas da autoria do escultor José Aurélio, representando elementos fundamentais da história da humanidade e da missão particular dos arquivos, no passado e no presente.
+O edifício pode albergar 140 quilómetros lineares de documentação, e inclui gabinetes técnicos, salas de leitura, auditório e sala de exposições. As fachadas principal e posterior são encimadas por oito gárgulas da autoria do escultor [nome], representando elementos fundamentais da história da humanidade e da missão particular dos arquivos, no passado e no presente.
 
-A Torre do Tombo guarda mais de dez séculos de história documental portuguesa, incluindo documentos anteriores à fundação da nacionalidade, e outros tão relevantes como a bula Manifestis Probatum, considerada por muitos a «certidão de nascimento de Portugal», bem como a «Carta de Pero Vaz de Caminha», o «Tratado de Tordesilhas» e a coleção «Corpo Cronológico», conjunto composto por cerca de 83.000 documentos, principalmente da época dos descobrimentos portugueses, considerados Memória do Mundo pela UNESCO. Aí estão igualmente mais de 36 mil processos do Tribunal do Santo Ofício, o Arquivo das polícias políticas, em particular da PVDE/PIDE/DGS, e os magníficos exemplares da «Leitura Nova», códices iluminados que retratam a reforma do Estado Português durante o século XVI.
+A Torre do Tombo guarda mais de dez séculos de história documental portuguesa, incluindo documentos anteriores à fundação da nacionalidade, e outros tão relevantes como a bula [nome], considerada por muitos a «certidão de nascimento de Portugal», bem como a «Carta de [nome]», o «Tratado de Tordesilhas» e a coleção «Corpo Cronológico», conjunto composto por cerca de 83.000 documentos, principalmente da época dos descobrimentos portugueses, considerados Memória do Mundo pela UNESCO. Aí estão igualmente mais de 36 mil processos do Tribunal do Santo Ofício, o Arquivo das polícias políticas, em particular da PVDE/PIDE/DGS, e os magníficos exemplares da «Leitura Nova», códices iluminados que retratam a reforma do Estado Português durante o século XVI.
 
 A classificação do Edifício do Arquivo Nacional da Torre do Tombo reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica e urbanística; a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 

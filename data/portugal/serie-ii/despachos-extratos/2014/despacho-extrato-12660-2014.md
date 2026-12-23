@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:58359493:por
 title: Despacho (extrato) n.º 12660/2014
 short_title: null
-summary: Colocação na disponibilidade do Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - José Tadeu
-  da Costa Sousa Soares
+summary: Colocação na disponibilidade do Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Despacho (extrato) n.º 12660/2014
 
-Por despacho do Ministro de Estado dos Negócios Estrangeiros, de 29 de setembro de 2014, nos termos do disposto na alínea a) do n.º 1 do artigo 29.º e na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro, foi determinado que o Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - José Tadeu da Costa Sousa Soares seja colocado na disponibilidade, com efeitos a partir de 8 de outubro de 2014, por atingir nessa data o limite de idade, conforme o fixado no supracitado artigo.
+Por despacho do Ministro de Estado dos Negócios Estrangeiros, de 29 de setembro de 2014, nos termos do disposto na alínea a) do n.º 1 do artigo 29.º e na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro, foi determinado que o Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - [nome] seja colocado na disponibilidade, com efeitos a partir de 8 de outubro de 2014, por atingir nessa data o limite de idade, conforme o fixado no supracitado artigo.
 
 8 de outubro de 2014. - O Diretor do Departamento Geral de Administração, Francisco Vaz Patto.
 

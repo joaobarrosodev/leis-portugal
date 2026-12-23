@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 77/2006. - Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, S. A., de 17 de Novembro de 2005:
 
-Mário João Domingues Antunes, técnico profissional de 2.ª classe do quadro de pessoal deste Hospital - autotizado o gozo de licença sem vencimento de longa duração, com efeitos a 1 de Janeiro de 2006. (Não carece de visto do Tribunal de Conts.)
+[nome], técnico profissional de 2.ª classe do quadro de pessoal deste Hospital - autotizado o gozo de licença sem vencimento de longa duração, com efeitos a 1 de Janeiro de 2006. (Não carece de visto do Tribunal de Conts.)
 
 29 de Dezembro de 2005. - A Vogal Executiva, Isabel Bento.

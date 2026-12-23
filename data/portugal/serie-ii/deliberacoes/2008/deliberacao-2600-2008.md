@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594426:por
 title: Deliberação n.º 2600/2008
 short_title: null
-summary: Autorização de transferência da enfermeira graduada Suzete Maria Gomes Soares
+summary: Autorização de transferência da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2600/2008
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., de 13/08/2008 foi autorizada a transferência a Susete Maria Gomes Soares, Enfermeira Graduada, do quadro de pessoal do Centro Hospitalar de Lisboa Norte, E. P. E. (Hospital de Santa Maria), para o quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. - Centro de Saúde de Benfica, prevista no artigo 4.º e no n.º 1 do artigo 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., de 13/08/2008 foi autorizada a transferência a [nome], Enfermeira Graduada, do quadro de pessoal do Centro Hospitalar de Lisboa Norte, E. P. E. (Hospital de Santa Maria), para o quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. - Centro de Saúde de Benfica, prevista no artigo 4.º e no n.º 1 do artigo 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2008. - O Presidente do Conselho Directivo, António Gomes Branco.

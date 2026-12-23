@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,13 +113,13 @@ validation:
 
 # Regulamento n.º 525/2020
 
-Isaltino Afonso Morais, licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 02, realizada em 12 de maio de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 29 de abril de 2020, o Regulamento do Banco Local de Voluntariado de Oeiras e que seguidamente se transcreve:
+[nome], licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 02, realizada em 12 de maio de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 29 de abril de 2020, o Regulamento do Banco Local de Voluntariado de Oeiras e que seguidamente se transcreve:
 
 Regulamento do Banco Local de Voluntariado de Oeiras
 
 Preâmbulo
 
-Desde 2008 que o Município de Oeiras dispõe do Banco Local de Voluntariado de Oeiras, doravante designado por BLVO, formalizado através da assinatura de Protocolo com o Conselho Nacional para a Promoção do Voluntariado, cujas atribuições se encontram atualmente confiadas à Cooperativa António Sérgio para a Economia Social.
+Desde 2008 que o Município de Oeiras dispõe do Banco Local de Voluntariado de Oeiras, doravante designado por BLVO, formalizado através da assinatura de Protocolo com o Conselho Nacional para a Promoção do Voluntariado, cujas atribuições se encontram atualmente confiadas à Cooperativa [nome] para a Economia Social.
 
 O Município de Oeiras reconhece e valoriza o papel essencial desempenhado pelo Voluntariado no reforço da coesão social, promovendo a cidadania ativa e a solidariedade, expressão de cultura democrática que coloca as pessoas em primeiro lugar.
 
@@ -305,7 +307,7 @@ b) Definir, de acordo com as orientações indicadas pelo BLVO, o Perfil de Post
 
 c) Estabelecer com o voluntário um programa de voluntariado que regule as suas relações mútuas e o conteúdo, natureza e duração do trabalho voluntário a realizar;
 
-d) Solicitar a emissão do cartão de identificação de voluntário à Cooperativa António Sérgio para a Economia Social (CASES), e de o receber e devolver à CASES nos casos de suspensão ou cessação da prestação do trabalho voluntário;
+d) Solicitar a emissão do cartão de identificação de voluntário à Cooperativa [nome] para a Economia Social (CASES), e de o receber e devolver à CASES nos casos de suspensão ou cessação da prestação do trabalho voluntário;
 
 e) Organizar o Manual de Acolhimento do Voluntário, de forma a transmitir a orientação, missão e valores da organização, bem como sobre as funções que estão a oferecer;
 

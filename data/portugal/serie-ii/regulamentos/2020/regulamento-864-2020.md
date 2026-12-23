@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -756,7 +758,7 @@ b) O curso de licenciatura ou mestrado integrado da UTAD em que o candidato foi 
 
 3 - Sem prejuízo do disposto do número seguinte, no ato de matrícula a UTAD pode solicitar aos candidatos os originais da documentação submetida, quando existam dúvidas sobre a sua autenticidade.
 
-4 - Os candidatos residentes nas Regiões Autónomas dos Açores e da Madeira, bem como os estudantes residentes no estrangeiro, colocados em curso de licenciatura ou mestrado integrado da UTAD, podem realizar a matrícula e inscrição por meios eletrónicos, sem prejuízo de posteriormente assinarem presencialmente a documentação devida e necessária, bem como apresentarem a documentação referida no número anterior.
+4 - Os candidatos residentes nas [morada] e da Madeira, bem como os estudantes residentes no estrangeiro, colocados em curso de licenciatura ou mestrado integrado da UTAD, podem realizar a matrícula e inscrição por meios eletrónicos, sem prejuízo de posteriormente assinarem presencialmente a documentação devida e necessária, bem como apresentarem a documentação referida no número anterior.
 
 5 - A colocação apenas tem efeito para o ano letivo da candidatura, pelo que o direito à matrícula e inscrição no curso de licenciatura ou mestrado integrado da UTAD em que o candidato foi colocado caduca com o seu não exercício dentro do prazo fixado por despacho do Diretor-Geral do Ensino Superior.
 

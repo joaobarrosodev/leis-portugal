@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1276/2003
 
-Deliberação n.º 1276/2003. - Delegação de competências. - 1 - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho delega no delegado de Bragança, António das Neves Soares Ferreira, as competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a seguir especificadas, por forma a assegurar a gestão e coordenação da área de jurisdição respeitante à subdelegação de Penafiel:
+Deliberação n.º 1276/2003. - Delegação de competências. - 1 - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho delega no delegado de Bragança, [nome], as competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a seguir especificadas, por forma a assegurar a gestão e coordenação da área de jurisdição respeitante à subdelegação de Penafiel:
 
 1.1 - Adoptar os horários de trabalho mais adequados ao funcionamento do serviço, nos termos do respectivo regulamento;
 
@@ -122,4 +124,4 @@ Deliberação n.º 1276/2003. - Delegação de competências. - 1 - Nos termos e
 
 2 - A presente deliberação produz efeitos desde 20 de Agosto de 2003.
 
-29 de Julho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - Nuno Ângelo Rainho Ataíde das Neves, inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.
+29 de Julho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - [nome], inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1274/2001 - AP. - Por deliberação do conselho de administração do Hopsital de São Teotónio - Viseu de 7 de Junho de 2001:
 
-Fátima Fonseca Lourenço Monteiro, assistente de ortopedia, do quadro de pessoal deste Hospital - nomeada assistente graduada de ortopedia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, nos termos da alínea b) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], assistente de ortopedia, do quadro de pessoal deste Hospital - nomeada assistente graduada de ortopedia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, nos termos da alínea b) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 15 de Junho de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

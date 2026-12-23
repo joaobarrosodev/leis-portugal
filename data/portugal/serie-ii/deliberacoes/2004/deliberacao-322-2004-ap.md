@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 322/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 7 de Janeiro de 2004:
 
-Albino Fernando Azevedo Gomes Ferreira, Emílio Manuel Eusébio Pereira, Fernando Manuel Lopes Almeida, Idalina Gomes Martins Pito Santos e Maria de Lassalete da Silva Cunha Marques António - nomeados, precedendo concurso interno de acesso limitado, para a categoria de assistente administrativo principal da carreira de pessoal administrativo do quadro de pessoal deste Centro Hospitalar, com efeitos a partir de 2 de Janeiro de 2004, ficando exonerados da categoria de que eram detentores. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeados, precedendo concurso interno de acesso limitado, para a categoria de assistente administrativo principal da carreira de pessoal administrativo do quadro de pessoal deste Centro Hospitalar, com efeitos a partir de 2 de Janeiro de 2004, ficando exonerados da categoria de que eram detentores. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

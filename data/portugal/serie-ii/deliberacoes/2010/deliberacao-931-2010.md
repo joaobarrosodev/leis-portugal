@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 931/2010
 
-Na sequência do despacho de homologação datado de 03.03.2010, da lista de classificação final do concurso interno de acesso limitado para o provimento de um lugar na categoria de Técnico Principal, da Carreira de Técnico de Diagnóstico e Terapêutica, na área de Ortóptica, para o Hospital Garcia de Orta, EPE, e concluídos todos os trâmites relativamente ao mesmo, Tiago José Guardado Pereira, transita, em regime de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para a categoria de Técnico Principal da carreira de Técnico de Diagnóstico e Terapêutica da área de Ortóptica."
+Na sequência do despacho de homologação datado de 03.03.2010, da lista de classificação final do concurso interno de acesso limitado para o provimento de um lugar na categoria de Técnico Principal, da Carreira de Técnico de Diagnóstico e Terapêutica, na área de Ortóptica, para o Hospital Garcia de Orta, EPE, e concluídos todos os trâmites relativamente ao mesmo, [nome], transita, em regime de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para a categoria de Técnico Principal da carreira de Técnico de Diagnóstico e Terapêutica da área de Ortóptica."
 
-Data: 17/05/2010. - Nome: Nelson Madeira Baltazar, Cargo: Presidente do Conselho de Administração.
+Data: 17/05/2010. - Nome: [nome]: Presidente do Conselho de Administração.
 
 203265542

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ g) Unidade de Promoção e Desenvolvimento da Cultura (UPDC) - equipa multidisci
 
 2 - As unidades orgânicas podem ser coordenadas por chefes de equipa, técnicos superiores, designados pelo Secretariado Executivo Intermunicipal, de entre os efetivos ao serviço da CIMAC.
 
-3 - Os chefes de equipa da UAD, da UIQ, da UGR, da UGPC, da UTE e da UPDC têm estatuto remuneratório equiparado a chefe de divisão municipal, correspondente a 70 % do montante fixado para os cargos de direção superior de 1.º grau.
+3 - Os chefes de equipa da UAD, da UIQ, da UGR, da UGPC, da [nome] têm estatuto remuneratório equiparado a chefe de divisão municipal, correspondente a 70 % do montante fixado para os cargos de direção superior de 1.º grau.
 
 4 - A UAO é coordenada diretamente pelo Primeiro-Secretário.
 

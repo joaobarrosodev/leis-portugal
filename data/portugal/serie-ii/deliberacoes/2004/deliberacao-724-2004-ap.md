@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 724/2004 - AP. - Por deliberação do conselho de administra�
 
 De 1 de Abril a 30 de Setembro de 2004:
 
-Aldina Manuela Gonçalves Figueiredo.
+[nome].
 
-Helena Maria Leite Sousa Coelho.
+[nome].
 
-Helena Maria Alves Pinheiro Garcia Fernandes Ortiga Carneiro.
+[nome].
 
-Isabel Maria Mesquita Gomes da Costa.
+[nome].
 
-Margarida Maria Nunes Soares da Costa.
+[nome].
 
-Maria da Assunção Gomes Magalhães.
+[nome].
 
-Maria Bernardina da Costa Silva Campos Almeida.
+[nome].
 
-Maria da Conceição Flores Cunha Bompastor.
+[nome].
 
-Maria Fátima Ferreira Lopes Faria.
+[nome].
 
-Maria Goretti Pereira de Magalhães.
+[nome].
 
-Maria Manuela da Cunha Carvalho Santos.
+[nome].
 
-Maria Manuela Padrão da Silva Barbosa Pinho.
+[nome].
 
-Paula Cristina Alexandra Brito.
+[nome].
 
 Período de um ano, com início a 1 de Abril de 2004:
 
-Carlos Alberto Guimarães Almeida Pais.
+[nome].
 
 19 de Março de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

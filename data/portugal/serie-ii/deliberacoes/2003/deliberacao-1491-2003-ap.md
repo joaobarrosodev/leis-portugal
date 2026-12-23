@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1491/2003 - AP. - Por deliberação de 3 de Setembro de 2003 do conselho de administração da Administração Regional de Saúde do Norte, foram autorizados os contratos de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com os elementos abaixo designados:
 
-Centro de Saúde de Arcozelo - RRE da Aguda:
+Centro de Saúde de Arcozelo - [nome]:
 
-Maria Emília Rodrigues Ramadas, auxiliar de apoio e vigilância - início em 28 de Fevereiro de 2003.
+[nome], auxiliar de apoio e vigilância - início em 28 de Fevereiro de 2003.
 
-Centro de Saúde de Rio Tinto - RRE de Fanzeres:
+Centro de Saúde de Rio Tinto - [nome]:
 
-Cristina Maria Jesus Ferreira Soares, auxiliar de apoio e vigilância - início em 24 de Março de 2003.
+[nome], auxiliar de apoio e vigilância - início em 24 de Março de 2003.
 
 30 de Setembro de 2003. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

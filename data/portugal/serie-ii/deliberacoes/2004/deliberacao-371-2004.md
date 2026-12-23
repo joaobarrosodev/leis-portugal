@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ Na sequência das candidaturas apresentadas os membros do júri fixado no referi
 
 Nestas circunstâncias e para cumprimento do disposto nos n.os 40.1 e 41 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 11 de Março, o conselho directivo do INML deliberou, em reunião de 12 de Fevereiro de 2004, que o júri do referido concurso passe a ter a seguinte composição:
 
-Presidente - Prof. Doutor José Manuel Borges do Nascimento Costa, chefe de serviço de medicina interna e presidente do conselho de administração dos Hospitais da Universidade de Coimbra.
+Presidente - Prof. [nome], chefe de serviço de medicina interna e presidente do conselho de administração dos Hospitais da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Prof. Doutor Manuel Fontes Baganha, chefe de serviço de pneumologia e director do Departamento de Ciências Pneumológicas e Alergológicas dos Hospitais da Universidade de Coimbra.
+Prof. [nome], chefe de serviço de pneumologia e director do Departamento de Ciências [nome] da Universidade de Coimbra.
 
-Prof. Doutor Fernando José Martins Serra de Oliveira, chefe de serviço de cirurgia e coordenador da unidade de transplantação dos Hospitais da Universidade de Coimbra.
+Prof. [nome], chefe de serviço de cirurgia e coordenador da unidade de transplantação dos Hospitais da Universidade de Coimbra.
 
-Prof. Doutor João Santos Relvas, chefe de serviço de psiquiatria dos Hospitais da Universidade de Coimbra.
+Prof. [nome], chefe de serviço de psiquiatria dos Hospitais da Universidade de Coimbra.
 
-Prof. Doutor João Manuel Pericão Costa Pimentel, chefe de serviço de medicina intensiva e director do serviço de medicina intensiva dos Hospitais da Universidade de Coimbra.
+Prof. [nome], chefe de serviço de medicina intensiva e director do serviço de medicina intensiva dos Hospitais da Universidade de Coimbra.
 
 Vogais suplentes:
 
-Prof. Doutor Daniel Branco de Sampaio, chefe de serviço de psiquiatria do Hospital de Santa Maria.
+Prof. [nome], chefe de serviço de psiquiatria do Hospital de Santa Maria.
 
-Prof. Doutor Alexandre Álvaro Machado Moreira, chefe de serviço de cirurgia vascular e director clínico do Hospital de Santo António.
+Prof. [nome], chefe de serviço de cirurgia vascular e director clínico do Hospital de Santo António.
 
 O presidente do júri é substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

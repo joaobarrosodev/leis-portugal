@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 171/2003 (2.ª série)
 
-Portaria n.º 171/2003 (2.ª série). - Considerando que o licenciado Paulo Manuel Santos Alhinho, técnico superior principal da carreira técnica superior, do quadro de pessoal do Instituto de Reinserção Social, que exerceu, em comissão de serviço, o cargo de delegado regional do Porto, reúne os requisitos necessários para acesso à categoria de assessor;
+Portaria n.º 171/2003 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal da carreira técnica superior, do quadro de pessoal do Instituto de Reinserção Social, que exerceu, em comissão de serviço, o cargo de delegado regional do Porto, reúne os requisitos necessários para acesso à categoria de assessor;
 
 Considerando o disposto nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

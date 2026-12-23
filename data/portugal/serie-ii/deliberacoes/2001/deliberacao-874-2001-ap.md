@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 874/2001 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 3 Janeiro de 2001 e por ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 14 de Março de 2001:
 
-Dr.ª Margarida Isabel Teixeira Pitarma Sabino - contratada ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistente de medicina do trabalho, por urgente conveniência de serviço, por um período de três meses, com efeitos a 3 de Janeiro de 2001.
+Dr.ª [nome] - contratada ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistente de medicina do trabalho, por urgente conveniência de serviço, por um período de três meses, com efeitos a 3 de Janeiro de 2001.
 
 2 de Abril de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

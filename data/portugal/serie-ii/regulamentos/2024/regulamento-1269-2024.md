@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -886,7 +888,7 @@ hh) O exercício, em geral, de competências que a lei atribua ou venha a atribu
 
 1 - À Divisão de Desporto e Juventude (DDJ), sob a direção da pessoa titular do respetivo cargo de direção intermédia de 2.º grau (Chefe de Divisão Municipal), compete, em geral, nomeadamente:
 
-a) Assegurar a gestão, valorização e monitorização das infraestruturas e equipamentos municipais destinados à prática da atividade física e desportiva, lúdica e de lazer - nomeadamente, Nave Polivalente de Espinho, Pavilhão de Anta (Pavilhão Napoleão Guerra), Piscina Municipal de Espinho, e demais espaços vocacionados para a prática de atividade física e de jogo e recreio propriedade do Município cuja gestão não esteja a cargo de outra unidade orgânica (em função da sua natureza específica e potencialidades em matéria de desenvolvimento estratégico do concelho que assim o justifiquem) -, como instrumentos de desenvolvimento desportivo e de uma sociedade saudável, criando sinergias e rentabilizando os recursos disponíveis, e ainda garantir o bom funcionamento dos espaços abertos ao público e promover a elaboração e aplicação de regulamentos e normas de utilização;
+a) Assegurar a gestão, valorização e monitorização das infraestruturas e equipamentos municipais destinados à prática da atividade física e desportiva, lúdica e de lazer - nomeadamente, Nave Polivalente de Espinho, Pavilhão de Anta (Pavilhão [nome]), Piscina Municipal de Espinho, e demais espaços vocacionados para a prática de atividade física e de jogo e recreio propriedade do Município cuja gestão não esteja a cargo de outra unidade orgânica (em função da sua natureza específica e potencialidades em matéria de desenvolvimento estratégico do concelho que assim o justifiquem) -, como instrumentos de desenvolvimento desportivo e de uma sociedade saudável, criando sinergias e rentabilizando os recursos disponíveis, e ainda garantir o bom funcionamento dos espaços abertos ao público e promover a elaboração e aplicação de regulamentos e normas de utilização;
 
 b) Elaborar, executar e fazer cumprir as obrigações decorrentes de contratos-programa, contratos de desenvolvimento desportivo e acordos de colaboração, celebrados com as entidades desportivas do concelho;
 

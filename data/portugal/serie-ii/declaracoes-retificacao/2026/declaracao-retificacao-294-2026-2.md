@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 60, de 26 de março de 2026, o Despacho n.º 3942/2026, de 9 de março, retifica-se que onde se lê:
 
-«nomeio a licenciada Maria João Farinhas Ruela para exercer funções de assessora no Gabinete do ex-Presidente da República, Prof. Doutor Marcelo Rebelo de Sousa»
+«nomeio a licenciada [nome] para exercer funções de assessora no Gabinete do ex-Presidente da República, Prof. Doutor Marcelo Rebelo de Sousa»
 
 deve ler-se:
 
-«nomeio a Doutora Maria João Farinhas Ruela para exercer funções de assessora no Gabinete do ex-Presidente da República, Prof. Doutor Marcelo Rebelo de Sousa».
+«nomeio a Doutora [nome] para exercer funções de assessora no Gabinete do ex-Presidente da República, Prof. Doutor Marcelo Rebelo de Sousa».
 
 30 de março de 2026. - A Secretária-Geral, Ana Cristina Baptista.
 

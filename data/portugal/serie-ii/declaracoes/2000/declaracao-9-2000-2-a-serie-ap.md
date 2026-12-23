@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 9/2000 (2.ª série) - AP. - Por despacho do conselho de administração de 13 de Março de 2000:
 
-Eurico Ferreira da Cruz Brinca, técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia deste Hospital - autorizada a licença sem vencimento de 90 dias, ao abrigo da alínea a) dos artigos 73.º e 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 16 de Março de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia deste Hospital - autorizada a licença sem vencimento de 90 dias, ao abrigo da alínea a) dos artigos 73.º e 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 16 de Março de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Abril de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

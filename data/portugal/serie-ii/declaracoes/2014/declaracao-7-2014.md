@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de poderes
 
-Aos 20 dias do mês de dezembro de dois mil e treze, pelas nove horas, eu, Rita João de Maya Gomes Sammer, portadora do C. C. n.º 6965983 4ZZ5, Diretora do Agrupamento de Escolas de Madeira Torres, nos termos e para os efeitos do artigo 35.º do CPA e n.º 7 do Artigo 20, do [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527) de 2 de julho, delego as minhas competências próprias e específicas, descritas no n.º 4 do Artigo 20 nas alíneas: g) Planear e assegurar a execução das atividades no domínio da ação social escolar, em conformidade com as linhas orientadoras definidas pelo conselho geral e h) Gerir as instalações, espaços e equipamentos, bem como os outros recursos educativos, na Subdiretora do Agrupamento de Escolas de Madeira Torres, Luísa Maria Antunes Vicente, portadora do C. C. n.º 5533844 5ZZ8.
+Aos 20 dias do mês de dezembro de dois mil e treze, pelas nove horas, eu, [nome], portadora do C. C. n.º [número], Diretora do Agrupamento de Escolas de Madeira Torres, nos termos e para os efeitos do artigo 35.º do CPA e n.º 7 do Artigo 20, do [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527) de 2 de julho, delego as minhas competências próprias e específicas, descritas no n.º 4 do Artigo 20 nas alíneas: g) Planear e assegurar a execução das atividades no domínio da ação social escolar, em conformidade com as linhas orientadoras definidas pelo conselho geral e h) Gerir as instalações, espaços e equipamentos, bem como os outros recursos educativos, na Subdiretora do Agrupamento de Escolas de Madeira Torres, [nome], portadora do C. C. n.º [número].
 
 Nada mais, para que conste, elaborou-se a presente delegação de poderes que de pois de assinada e por corresponder à minha vontade inequívoca, será publicada no Diário da República, nos termos do disposto do n.º 2 do Artigo 37 do CPA.
 

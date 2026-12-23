@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1028/2003 - AP
 
-Deliberação n.º 1028/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Doutor Alfredo da Costa de 11 de Julho de 2003:
+Deliberação n.º 1028/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Doutor [nome] de 11 de Julho de 2003:
 
-Maria Teresa Faria Lopes Fraga, assistente graduada de ginecologia/obstetrícia com nomeação definitiva do quadro de pessoal da Maternidade do Doutor Alfredo da Costa - exonerada, a seu pedido, com produção de efeitos a partir de 9 de Agosto de 2003.
+[nome], assistente graduada de ginecologia/obstetrícia com nomeação definitiva do quadro de pessoal da Maternidade do Doutor [nome] - exonerada, a seu pedido, com produção de efeitos a partir de 9 de Agosto de 2003.
 
 16 de Julho de 2003. - O Administrador-Delegado, Amândio Antunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1673/2006
 
-Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 8 de Novembro de 2006, foi promovido a técnico de análises clínicas e saúde pública principal do quadro do Hospital de Santa Marta, E. P. E., Fernando José de Sousa Zorro, técnico de análises clínicas e saúde pública de 1.ª classe do quadro do mesmo Hospital, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
+Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 8 de Novembro de 2006, foi promovido a técnico de análises clínicas e saúde pública principal do quadro do Hospital de Santa Marta, E. P. E., [nome], técnico de análises clínicas e saúde pública de 1.ª classe do quadro do mesmo Hospital, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
 
 13 de Novembro de 2006. - A Administradora, Laura Silveira.

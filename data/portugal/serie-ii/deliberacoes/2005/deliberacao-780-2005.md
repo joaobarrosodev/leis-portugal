@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 780/2005
 
-Deliberação n.º 780/2005. - Delegação de competências no vice-presidente do conselho directivo, licenciado José Nuno Rangel Cid Proença. - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delega, com poderes de subdelegação, no seu vice-presidente, licenciado José Nuno Rangel Cid Proença, a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente, de 4 de Maio transacto, a competência para, no âmbito do Centro Nacional de Pensões (CNP), coordenar a actividade do mesmo Centro, superintendendo, despachando e decidindo todos os processos e assuntos relativos às atribuições desse serviço do ISS e emitindo as instruções que considerar necessárias à sua boa prossecução, designadamente:
+Deliberação n.º 780/2005. - Delegação de competências no vice-presidente do conselho directivo, licenciado [nome]. - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delega, com poderes de subdelegação, no seu vice-presidente, licenciado [nome], a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente, de 4 de Maio transacto, a competência para, no âmbito do Centro Nacional de Pensões (CNP), coordenar a actividade do mesmo Centro, superintendendo, despachando e decidindo todos os processos e assuntos relativos às atribuições desse serviço do ISS e emitindo as instruções que considerar necessárias à sua boa prossecução, designadamente:
 
 1 - Em matéria de gestão financeira e de gestão em geral:
 

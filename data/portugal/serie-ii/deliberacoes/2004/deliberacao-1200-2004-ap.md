@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1200/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 3 de Junho de 2004:
 
-José António Alexandrino Seabra, assistente graduado de medicina interna, a exercer funções em regime de exclusividade de quarenta e duas horas semanais - autorizada a redução de uma hora semanal, nos termos do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
+[nome], assistente graduado de medicina interna, a exercer funções em regime de exclusividade de quarenta e duas horas semanais - autorizada a redução de uma hora semanal, nos termos do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 
 7 de Junho de 2004. - O Vogal Executivo, António Paraíso Almeida Machado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 O Conselho Diretivo, na sua reunião de 24 de junho de 2026, deliberou, nos termos e para efeitos do disposto na alínea a) do n.º 1, no n.º 5 e na segunda parte do n.º 7 do artigo 37.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre a Proteção de Dados ou RGPD), no n.º 1, na alínea e) do n.º 2 e na primeira parte do n.º 5 do artigo 12.º, conjugados com o n.º 1 do artigo 9.º, da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, e nos artigos 20.º e seguintes do Código do Procedimento Administrativo (CPA):
 
-1 - Designar, pelas suas qualidades profissionais, capacidades de autonomia e independência e elevados conhecimentos técnico-jurídicos e conhecimentos especializados no domínio da matéria de proteção de dados, a Dr.ª Maria João Ramos, técnica superior do mapa de pessoal deste Instituto, como encarregada de proteção de dados (EPD) do Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.), em regime de exclusividade.
+1 - Designar, pelas suas qualidades profissionais, capacidades de autonomia e independência e elevados conhecimentos técnico-jurídicos e conhecimentos especializados no domínio da matéria de proteção de dados, a Dr.ª [nome], técnica superior do mapa de pessoal deste Instituto, como encarregada de proteção de dados (EPD) do Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.), em regime de exclusividade.
 
 2 - Determinar que a presente designação implica continuidade do exercício das funções de EPD do INPI, I. P., incluindo em termos de contactos e sua publicação, exceto quanto ao regime de desempenho dessas mesmas funções no Instituto.
 
-3 - Estabelecer que a EPD do INPI, I. P., exerce as suas funções em estreita ligação com a Vogal do Conselho Diretivo, Dr.ª Margarida Matias, informando diretamente a mesma em todas as matérias respeitantes à Proteção de Dados do Instituto.
+3 - Estabelecer que a EPD do INPI, I. P., exerce as suas funções em estreita ligação com a Vogal do Conselho Diretivo, Dr.ª [nome], informando diretamente a mesma em todas as matérias respeitantes à Proteção de Dados do Instituto.
 
 4 - Determinar que o exercício e o desempenho das funções de EPD do INPI, I. P., nos termos legais aplicáveis e com plenas autonomia técnica e independência funcional face ao responsável pelo tratamento e aos subcontratantes, passem a incluir os respetivos planeamento, monitorização, avaliação e reporte, designadamente, mediante a elaboração e divulgação de planos e relatórios anuais de atividades.
 

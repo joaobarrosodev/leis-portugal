@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 29477/2025/2
 
-Em cumprimento do disposto no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro e nos termos do disposto no n.º 1 do artigo 42.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em articulação com os números 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, foi, por despacho do Excelentíssimo Senhor Presidente da Câmara Municipal em 03 de novembro de 2025, foi designado como Adjunto de Apoio Pessoal à Presidência, o Senhor António José Carvalho Mendes, com efeitos à data do Despacho.
+Em cumprimento do disposto no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro e nos termos do disposto no n.º 1 do artigo 42.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em articulação com os números 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, foi, por despacho do Excelentíssimo Senhor Presidente da Câmara Municipal em 03 de novembro de 2025, foi designado como Adjunto de Apoio Pessoal à Presidência, o Senhor [nome], com efeitos à data do Despacho.
 
 A remuneração do designado será conforme o disposto no n.º 2 do artigo 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
@@ -98,43 +100,7 @@ Para efeitos do disposto no artigo 12.º do [Decreto-Lei n.º 11/2012](https://d
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: António José Carvalho Mendes;
-
-Data de Nascimento: [data];
-
-Habilitação académica: 12.º Ano de Escolaridade;
-
-Curso de Planeamento Civil de Emergência ministrado pelo Conselho Nacional de Planeamento Civil de Emergência no Instituto de Defesa Nacional;
-
-Frequência do 2.º Ano do Curso de Gestão Informática, ministrado no Instituto Politécnico da Guarda.
-
-Experiência profissional:
-
-De 27 de novembro de 20021 a 19 de setembro de 2025, designado Adjunto do Presidente da Câmara Municipal da Guarda;
-
-Colaborador na elaboração do Trilho do Noeme no Município da Guarda (Prestação de Serviços);
-
-Coordenador de projeto dos Passadiços do Mondego no Município da Guarda (Prestação de Serviços);
-
-Organização de Eventos no Município da Guarda (Noite Branca 2017, Sunset 2016 e 2017, Santos do Bairro 2017);
-
-Chefe de Equipa GOEZ NOS Empresas 2015;
-
-Gestor Comercial GOEZ NOS Empresas 2014;
-
-Sócio e Gerente da empresa Área de Restauração de 2007 a 2014;
-
-Adjunto do Governador Civil da Guarda de 2002 a 2005;
-
-Sócio e Gerente da empresa Área Panificação de 1997 a 2000;
-
-Outras Competências:
-
-Criador e Diretor do Jornal - O Guardião;
-
-Organização do Curso de Estudos Políticos Aprofundados da Academia do Poder Local - 2017 e 2018.
+[…]
 
 21 de novembro de 2025. - O Presidente da Câmara Municipal, Sérgio Fernando da Silva Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais ENGEL
 
 Major:
 
-CAP ENGEL Q 111624-L Miguel Almeida Figueiredo DEP
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 111528-G Joana Isabel Tavares de Almeida DMSA
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 105068-A Paulo César Cabedal dos Santos DMSA
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 111618-F Pedro Nuno Pessoa Ferreira Pimentel DEP
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 111627-E Carlos Manuel Raposo Bonito CME
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 099751-L João Manuel Moreira Simões DEP
+CAP ENGEL Q [número] [nome]
 
-CAP ENGEL Q 106833-E Carlos André Rodrigues da Silva Costa Carneiro DEP
+CAP ENGEL Q [número] [nome]
 
 Ocupam vagas em aberto previstas no despacho do CEMFA n.º 68/2010, de 27 de Setembro.
 
@@ -116,6 +118,6 @@ Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 203973126

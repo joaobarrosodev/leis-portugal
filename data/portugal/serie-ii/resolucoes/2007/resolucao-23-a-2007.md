@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1731230:por
-  label: "Exonerado o licenciado José Manuel Macedo Vilaça, pela RES.36/2007.23.08.2007.PCM, DR.IIS [162] de 23.08.2007\0\0"
+  label: "Exonerado o licenciado [nome], pela RES.36/2007.23.08.2007.PCM, DR.IIS [162] de 23.08.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/36-2007-1731230
   date: '2007-08-23'
 - type: amended_by
@@ -126,13 +128,13 @@ Ao abrigo do disposto no n.º 1 do artigo 8.º dos Estatutos da EMA - Empresa de
 
 1 - Nomear, sob proposta do Ministro da Administração Interna e do Ministro de Estado e das Finanças, os seguintes membros do conselho de administração da EMA - Empresa de Meios Aéreos, S. A.:
 
-a) Presidente - José Manuel Macedo Vilaça;
+a) Presidente - [nome];
 
 b) Vogais:
 
-Henrique Manuel Esteves de Valadas Vieira;
+[nome];
 
-Francisco Teixeira Pereira Soares.
+[nome].
 
 2 - Determinar que a presente resolução entra em vigor na data da sua aprovação.
 

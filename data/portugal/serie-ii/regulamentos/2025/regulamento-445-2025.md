@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ c) Ser detentor de nacionalidade portuguesa ou legalmente equiparados;
 
 d) Residir no concelho do Sabugal há mais de um ano, e caso tenha idade superior a 18 anos, estar recenseado no mesmo concelho;
 
-e) Comprovar aproveitamento escolar, no ano letivo anterior, com aprovação em pelo menos 60 % das ECTS (European Credit Transfer System) na frequência do ano letivo anterior à candidatura, sendo que a totalidade das unidades curriculares em atraso não poderá perfazer mais de 40 % do n.º total de créditos desse ano curricular. Caso frequente o 1.º ano do ensino superior, fazer prova da Ficha ENES;
+e) Comprovar aproveitamento escolar, no ano letivo anterior, com aprovação em pelo menos 60 % das ECTS (European Credit Transfer System) na frequência do ano letivo anterior à candidatura, sendo que a totalidade das unidades curriculares em atraso não poderá perfazer mais de 40 % do n.º total de créditos desse ano curricular. Caso frequente o 1.º ano do ensino superior, fazer prova da [nome];
 
 f) Em caso de interrupção dos estudos por motivos de força maior, conforme o n.º 2 do artigo 21 do capítulo III, as situações devidamente justificadas, serão analisadas pela Câmara Municipal;
 
@@ -272,7 +274,7 @@ b) Ter residência no Concelho de Sabugal há mais de um ano;
 
 c) Frequentam um CTeSP (Curso Técnico Superior Profissional), o 1.º ou 2.º Ciclo do Ensino Superior, ou ainda um curso de 3.º Ciclo (Doutoramento), num estabelecimento de ensino superior púbico, não sendo consideradas matrículas em unidades curriculares isoladas;
 
-d) Ter aproveitamento escolar no ano letivo anterior ao da candidatura, tendo por base os critérios de cada estabelecimento de ensino, que o deverá certificar, salvo em caso de interrupção dos estudos por motivos de força maior, conforme n.º 2 do artigo 21 do presente capítulo devidamente justificados, os quais serão apreciados, caso a caso, pela Câmara Municipal ou, em alternativa, caso frequente o 1.º ano do ensino superior, Ficha ENES;
+d) Ter aproveitamento escolar no ano letivo anterior ao da candidatura, tendo por base os critérios de cada estabelecimento de ensino, que o deverá certificar, salvo em caso de interrupção dos estudos por motivos de força maior, conforme n.º 2 do artigo 21 do presente capítulo devidamente justificados, os quais serão apreciados, caso a caso, pela Câmara Municipal ou, em alternativa, caso frequente o 1.º ano do ensino superior, [nome];
 
 e) Não ter beneficiado deste apoio para o mesmo ano curricular. Esta situação aplica-se sempre que se verifique mudança de curso;
 
@@ -298,7 +300,7 @@ a) Dados de identificação de todas as pessoas que compõem o agregado familiar
 
 b) Atestado emitido pela Junta de Freguesia, comprovativo da composição do agregado familiar e com a indicação de que reside há mais de um ano no concelho de Sabugal;
 
-c) Certificado de matrícula do Estabelecimento de Ensino Superior, com menção ao aproveitamento escolar relativamente ao ano anterior, bem como à média obtida. Os alunos que ingressam pela primeira vez no ensino superior deverão entregar a Ficha ENES;
+c) Certificado de matrícula do Estabelecimento de Ensino Superior, com menção ao aproveitamento escolar relativamente ao ano anterior, bem como à média obtida. Os alunos que ingressam pela primeira vez no ensino superior deverão entregar a [nome];
 
 d) Fotocópia da declaração de IRS e demonstração de liquidação do ano anterior ao da candidatura de todas as pessoas que constituem o agregado familiar. Caso não seja apresentada declaração de IRS deverão ser apresentados os seguintes documentos, consoante os casos:
 

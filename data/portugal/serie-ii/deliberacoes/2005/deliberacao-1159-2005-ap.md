@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1159/2005 - AP. - Por deliberação do conselho de administra
 
 Centro Diagnóstico Pneumológico:
 
-Ana Paula Ribeiro Servo - início em 31 de Agosto de 2004.
+[nome] - início em 31 de Agosto de 2004.
 
-Andreia Liliana Mesquita Almeida - início em 1 de Outubro de 2004.
+[nome] - início em 1 de Outubro de 2004.
 
-Fátima Jesus Seixas Cordeiro Amaro - início em 1 de Outubro de 2004.
+[nome] - início em 1 de Outubro de 2004.
 
-Sónia Andreia Fernandes Lamego - início em 1 de Outubro de 2004.
+[nome] - início em 1 de Outubro de 2004.
 
 Centro de Saúde de Valongo e Ermesinde, Unidade de Valongo:
 
-Adelaide Conceição Sousa Loureiro - início em 7 de Setembro de 2004.
+[nome] - início em 7 de Setembro de 2004.
 
 4 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

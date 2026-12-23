@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3621308:por
-  label: "Dada por finda a nomeação do Dr. Eduardo Luís Barreto Ferro Rodrigues, pela RES.12/2011.20.06.2011.PCM, DR.IIS [117]\
-    \ de 20.06.2011\0\0"
+  label: "Dada por finda a nomeação do Dr. [nome], pela RES.12/2011.20.06.2011.PCM, DR.IIS [117] de 20.06.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/12-2011-3621308
   date: '2011-06-20'
 - type: cites
@@ -106,7 +107,7 @@ Resolução n.º 58/2005 (2.ª série). - Portugal é membro fundador da Organiz
 
 É, pois, essencial que o relacionamento directo de Portugal com aquela organização internacional seja assegurado por uma individualidade devidamente habilitada, que alie os conhecimentos técnicos dos assuntos com a experiência de acompanhamento da governação pública, de modo a poder retirar as melhores orientações dos documentos produzidos pela OCDE.
 
-Neste contexto, cumpre atender à circunstância de o actual chefe da delegação permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris, Dr. Basílio Adolfo de Mendonça Horta da França, após desempenhar de forma muito dedicada e competente a sua missão, atingir agora o termo do regular período de exercício de funções diplomáticas.
+Neste contexto, cumpre atender à circunstância de o actual chefe da delegação permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris, Dr. [nome], após desempenhar de forma muito dedicada e competente a sua missão, atingir agora o termo do regular período de exercício de funções diplomáticas.
 
 Assim:
 
@@ -114,7 +115,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição e do n.º 1 do artig
 
 1 - Dar por finda a nomeação efectuada ao abrigo da resolução do Conselho de Ministros n.º 66/2002, de 24 de Julho, publicada no Diário da República, 2.ª série, de 23 de Agosto de 2002.
 
-2 - Nomear, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, o Dr. Eduardo Luís Barreto Ferro Rodrigues chefe da delegação permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris.
+2 - Nomear, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, o Dr. [nome] chefe da delegação permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris.
 
 3 - Determinar que a presente nomeação não implica o provimento de vaga na respectiva categoria da carreira diplomática.
 

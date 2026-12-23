@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,18 +162,18 @@ e) Trabalhos de investigação, técnicos ou didácticos realizados.
 
 13 - O júri terá a seguinte constituição:
 
-Presidente - Professor-coordenador Joaquim Rebelo.
+Presidente - Professor-coordenador [nome].
 
 Vogais efectivos:
 
-1.º Professor-adjunto João Benjamim Pereira.
+1.º Professor-adjunto [nome].
 
-2.º Professor-adjunto Victor Magalhães.
+2.º Professor-adjunto [nome].
 
 Vogais suplentes:
 
-1.º Professor-adjunto Carlos Manuel Moreira.
+1.º Professor-adjunto [nome].
 
-2.º Professor-adjunto Silvino Capitão.
+2.º Professor-adjunto [nome].
 
 23 de Julho de 2002. - O Presidente, José Manuel Torres Farinha.

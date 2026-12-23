@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 759/2005 (2.ª série)
 
-Edital n.º 759/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 14 de Julho de 2005 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança (IPB), sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso documental para recrutamento de três assistentes do 1.º triénio para o exercício de funções docentes nas seguintes áreas científicas:
+Edital n.º 759/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 14 de Julho de 2005 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança (IPB), sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso documental para recrutamento de três assistentes do 1.º triénio para o exercício de funções docentes nas seguintes áreas científicas:
 
 a) Um lugar para a área científica de Enfermagem Comunitária;
 
@@ -204,19 +206,19 @@ f) Três exemplares do curriculum vitae detalhado, dactilografado a dois espaço
 
 17 - O júri tem a seguinte composição:
 
-Presidente - Professora-adjunta Lucília de Lurdes Gonçalves.
+Presidente - Professora-adjunta [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria Inês Rodrigues Antunes Corredeira.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria Gorete Jesus Baptista Martins.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professor-adjunto Leonel São Romão Preto.
+Professor-adjunto [nome].
 
-Assistente do 2.º triénio Adília Maria Pires da Silva Fernandes.
+Assistente do 2.º triénio [nome].
 
 Todos os elementos do júri são da Escola Superior de Saúde do Instituto Politécnico de Bragança.
 

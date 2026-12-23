@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Edital n.º 98/2005 (2.ª série)
 
-Edital n.º 98/2005 (2.ª série). - Está aberto concurso público, a contar da data da publicação no Diário da República e durante 20 dias, para o "Prémio Investigação-Escultura" no valor de Euro 500, a conferir pela Academia Nacional de Belas-Artes, conforme o [Decreto-Lei n.º 42/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-1983-308344), de 25 de Janeiro, e respectivo regulamento, constituídos pela reunião dos Prémios: Soares dos Reis, Luciano Freire e Viscondes de Valmor, publicado no Diário da República, 1.ª série, n.º 30, de 20 de Janeiro de 1983, em que foram criados os "Prémios Investigação e Aquisição", para arquitectura, escultura e pintura, sendo este ano atribuídos os prémios de escultura.
+Edital n.º 98/2005 (2.ª série). - Está aberto concurso público, a contar da data da publicação no Diário da República e durante 20 dias, para o "Prémio Investigação-Escultura" no valor de Euro 500, a conferir pela Academia Nacional de Belas-Artes, conforme o [Decreto-Lei n.º 42/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-1983-308344), de 25 de Janeiro, e respectivo regulamento, constituídos pela reunião dos Prémios: Soares dos Reis, [nome], publicado no Diário da República, 1.ª série, n.º 30, de 20 de Janeiro de 1983, em que foram criados os "Prémios Investigação e Aquisição", para arquitectura, escultura e pintura, sendo este ano atribuídos os prémios de escultura.
 
 O prémio Investigação será atribuído a licenciados pela Faculdade de Belas-Artes de Lisboa e Porto, que, no prazo mínimo de 5 anos e máximo de 10 anos após a licenciatura, tenham mantido actividade criadora nos domínios da escultura.
 
-Os concorrentes devem dirigir o requerimento ao presidente da Academia Nacional de Belas-Artes, Largo da Academia Nacional de Belas-Artes, 1200 Lisboa, acompanhado dos seguintes documentos:
+Os concorrentes devem dirigir o requerimento ao presidente da Academia Nacional de Belas-Artes, Largo [morada] Lisboa, acompanhado dos seguintes documentos:
 
 a) Certidão de habilitações literárias, comprovando a sua licenciatura pelas Faculdades de Belas-Artes de Lisboa e Porto;
 

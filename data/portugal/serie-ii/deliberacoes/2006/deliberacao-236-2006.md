@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 236/2006. - Por deliberação do conselho de administração do Hospital do Centro Hospitalar do Alto Minho, S. A., de 25 de Fevereiro de 2003:
 
-Dr. Paulo Jorge Sanches Afonso e Cunha Trigo, assistente hospitalar de Medicina Física e de Reabilitação da carreira médica hospitalar do quadro do ex-Hospital do Conde de Bertiandos - autorizada a licença sem vencimento de longa duração, nos termos do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Maio de 2003.
+Dr. [nome], assistente hospitalar de Medicina Física e de Reabilitação da carreira médica hospitalar do quadro do ex-Hospital do Conde de Bertiandos - autorizada a licença sem vencimento de longa duração, nos termos do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Maio de 2003.
 
 2 de Fevereiro de 2006. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

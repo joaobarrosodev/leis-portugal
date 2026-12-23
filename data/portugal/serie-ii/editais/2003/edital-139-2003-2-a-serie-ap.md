@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 139/2003 (2.ª série) - AP
 
-Edital n.º 139/2003 (2.ª série) - AP. - Inquérito público. - Plano de Pormenor de D. Maria, Cabeço de Vide. - Dr. Pedro Namorado Lancha, presidente da Câmara Municipal de Fronteira:
+Edital n.º 139/2003 (2.ª série) - AP. - Inquérito público. - Plano de Pormenor de [nome], Cabeço de Vide. - Dr. Pedro Namorado Lancha, presidente da Câmara Municipal de Fronteira:
 
-Torna público, nos termos e para efeitos do disposto no n.º 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontra aberto o período de discussão pública, relativamente ao Plano de Pormenor de D. Maria, Cabeço de Vide, concelho de Fronteira, por um prazo de 60 dias contados a partir dos 15 dias seguintes ao da publicação do presente edital, cujo processo se encontra patente nos Serviços Administrativos da Divisão de Obras e Urbanismo desta Câmara Municipal e na Junta de Freguesia de Cabeço de Vide, nas horas normais de expediente, durante os quais todos os interessados poderão apresentar as suas observações e sugestões, por escrito, devidamente fundamentadas e endereçadas ao presidente da Câmara Municipal de Fronteira, Praça do Município, n.º 1, 7460-110 Fronteira.
+Torna público, nos termos e para efeitos do disposto no n.º 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontra aberto o período de discussão pública, relativamente ao Plano de Pormenor de [nome], Cabeço de Vide, concelho de Fronteira, por um prazo de 60 dias contados a partir dos 15 dias seguintes ao da publicação do presente edital, cujo processo se encontra patente nos Serviços Administrativos da Divisão de Obras e Urbanismo desta Câmara Municipal e na Junta de Freguesia de Cabeço de Vide, nas horas normais de expediente, durante os quais todos os interessados poderão apresentar as suas observações e sugestões, por escrito, devidamente fundamentadas e endereçadas ao presidente da Câmara Municipal de Fronteira, Praça do Município, n.º 1, 7460-110 Fronteira.
 
 Para conhecimento público mandei passar o presente e outros de igual teor, que vão ser afixados nos lugares de estilo.
 

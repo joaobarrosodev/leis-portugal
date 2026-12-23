@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,22 +96,22 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 A) TMMA
 
-ASPOFG TMMA 138282 K, António Miguel Pires Torcato - DMSA.
+ASPOFG TMMA [número] K, [nome] - DMSA.
 
-ASPOFG TMMA 138281 A, Luís Miguel Frade da Rosa - BA6.
+ASPOFG TMMA [número] A, [nome] - BA6.
 
 B) TMMEL
 
-ASPOFG TMMEL 138288 J, Vítor Manuel Oliveira Teixeira - BA4.
+ASPOFG TMMEL [número] J, [nome] - BA4.
 
-ASPOFG TMMEL 138287 L, Heiser Conceição Dias dos Santos - BA4.
+ASPOFG TMMEL [número] L, [nome] - BA4.
 
-ASPOFG TMMEL 138286 B, Tiago Miguel Nunes Abrantes - ER4.
+ASPOFG TMMEL [número] B, [nome] - ER4.
 
 Contam a antiguidade e os efeitos administrativos desde 10 de abril de 2013.
 
 Mantêm a posição remuneratória em que se encontram.
 
-5 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+5 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207193379

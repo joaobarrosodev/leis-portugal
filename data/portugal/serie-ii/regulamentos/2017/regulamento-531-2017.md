@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -636,7 +638,7 @@ b) Recolha seletiva de proximidade em todo o território municipal;
 
 c) Recolha seletiva porta-a-porta em toda a área do Município, sempre que seja solicitada pelos respetivos interessados;
 
-d) Ecocentro para deposição de fluxos específicos de resíduos, localizado na Zona Industrial de Açude Pinto em Oleiros, onde podem ser depositados: madeiras, monos, baterias, pilhas e acumuladores, toneres e tinteiros, lâmpadas, resíduos de equipamentos elétricos e eletrónicos (REEE), papel/cartão, plástico, vidro e metal.
+d) Ecocentro para deposição de fluxos específicos de resíduos, localizado na Zona Industrial de [nome] em Oleiros, onde podem ser depositados: madeiras, monos, baterias, pilhas e acumuladores, toneres e tinteiros, lâmpadas, resíduos de equipamentos elétricos e eletrónicos (REEE), papel/cartão, plástico, vidro e metal.
 
 3 - A recolha seletiva dos resíduos é da responsabilidade da Valnor.
 

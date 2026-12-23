@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ e) A distâncias inferiores a 100 m do nível de pleno armazenamento de albufeir
 
 8 - As direcções regionais de agricultura e do ambiente farão um acompanhamento da aplicação das águas russas na rega de solos agrícolas, cabendo às direcções regionais do ambiente a fiscalização do cumprimento das condições constantes da licença emitida.
 
-9 - Para a monitorização da aplicação das águas russas na rega, os lagares deverão colher amostras de solo e de água russa nas condições a determinar pelas entidades com quem o Gabinete de Planeamento e Política Agro-Alimentar estabeleça protocolos de acompanhamento e de estudo destas acções, nomeadamente com o Instituto Nacional de Investigação Agrária (Laboratório Químico-Agrícola Rebelo da Silva), universidades e outras entidades com competência técnica neste domínio.
+9 - Para a monitorização da aplicação das águas russas na rega, os lagares deverão colher amostras de solo e de água russa nas condições a determinar pelas entidades com quem o Gabinete de Planeamento e Política Agro-Alimentar estabeleça protocolos de acompanhamento e de estudo destas acções, nomeadamente com o Instituto Nacional de Investigação Agrária (Laboratório Químico-Agrícola [nome]), universidades e outras entidades com competência técnica neste domínio.
 
 10 - As condições de aplicação de águas russas na rega de solos agrícolas poderão evoluir e sofrer as adaptações necessárias, que se justifiquem na sequência da análise dos resultados obtidos nos estudos referidos no número anterior.
 

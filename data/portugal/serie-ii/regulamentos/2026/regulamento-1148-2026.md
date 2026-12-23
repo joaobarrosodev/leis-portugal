@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ A atribuição de apoio financeiro tem por objetivo a disponibilização de meio
 
 4 - Sejam titulares de declaração de não dívida às finanças e declaração comprovativa da situação contributiva perante a Segurança Social.
 
-5 - Anualmente por deliberação do Executivo Junta de Freguesia será atribuído um apoio suplementar que se enquadra na participação das Festas da Vila e do Concelho de Vila Pouca de Aguiar, nomeadamente no Arrastão da Pedra e Procissão.
+5 - Anualmente por deliberação do Executivo Junta de Freguesia será atribuído um apoio suplementar que se enquadra na participação das Festas da Vila e do Concelho de Vila Pouca de Aguiar, nomeadamente no [nome].
 
 a) A este apoio podem candidatar-se as diversas Associações/comissões da Freguesia com personalidade jurídica.
 

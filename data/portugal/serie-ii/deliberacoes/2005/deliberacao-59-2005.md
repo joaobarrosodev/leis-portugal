@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 59/2005
 
-Deliberação n.º 59/2005. - Considerando as competências próprias do Instituto de Gestão Financeira da Segurança Social (IGFSS), constantes do respectivo Estatuto, anexo ao [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho directivo delega no licenciado Vítor Manuel Costa Leonardo, director do Departamento de Contribuintes, a competência para a prática dos seguintes actos, no âmbito do referido Departamento e das Secções de Processo:
+Deliberação n.º 59/2005. - Considerando as competências próprias do Instituto de Gestão Financeira da Segurança Social (IGFSS), constantes do respectivo Estatuto, anexo ao [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho directivo delega no licenciado [nome], director do Departamento de Contribuintes, a competência para a prática dos seguintes actos, no âmbito do referido Departamento e das Secções de Processo:
 
 1 - Competências genéricas:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 1149/2001 (2.ª série)
 
-Portaria n.º 1149/2001 (2.ª série). - Tendo sido celebrado em 21 de Fevereiro de 2001 o contrato de empreitada de construção do Palácio da Justiça do Entroncamento, com a empresa João Salvador, Lda., pelo valor de 404 185 801$00, com prazo de 420 dias, após realização de concurso público, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e despacho de adjudicação da secretária-geral do Ministério da Justiça de 13 de Dezembro de 2000;
+Portaria n.º 1149/2001 (2.ª série). - Tendo sido celebrado em 21 de Fevereiro de 2001 o contrato de empreitada de construção do Palácio da Justiça do Entroncamento, com a empresa [nome], Lda., pelo valor de 404 185 801$00, com prazo de 420 dias, após realização de concurso público, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e despacho de adjudicação da secretária-geral do Ministério da Justiça de 13 de Dezembro de 2000;
 
 Sendo o encargo correspondente suportado nos anos económicos de 2001 e de 2002 por verbas do PIDDAC 2001, aprovado por despacho da Ministra do Planeamento de 3 de Janeiro de 2001, no projecto "Construção do Tribunal Judicial do Entroncamento", com a referência n.º 00650058, conforme o mapa XI publicado em anexo à [Lei n.º 30-C/2000](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), de 29 de Dezembro:
 

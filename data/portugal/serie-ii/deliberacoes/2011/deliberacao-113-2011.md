@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:801373:por
 title: Deliberação n.º 113/2011
 short_title: null
-summary: Autorização do pedido de equiparação a bolseiro à enfermeira Helena Maria Goinhas Silvestre Mendes
+summary: Autorização do pedido de equiparação a bolseiro à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 113/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 16 de Dezembro de 2010, foi autorizado o pedido de equiparação a bolseiro, à Enfermeira Helena Maria Goinhas Silvestre Mendes, ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095) de 03 de Agosto, com efeitos a partir de 01 de Janeiro de 2011 até 31 de Março de 2012.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 16 de Dezembro de 2010, foi autorizado o pedido de equiparação a bolseiro, à Enfermeira [nome], ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095) de 03 de Agosto, com efeitos a partir de 01 de Janeiro de 2011 até 31 de Março de 2012.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

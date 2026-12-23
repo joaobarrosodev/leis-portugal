@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Proce
 
 I - Alterar os pontos VIII, XIII e XIX, da deliberação adotada no dia 29 de dezembro de 2025, cujo extrato foi publicado na 2.ª série do Diário da República, n.º 3, de 6 de janeiro de 2026, sob o n.º 16/2026, os quais passam a ter a seguinte redação:
 
-«VIII - Delegar, os seguintes poderes, na Diretora da Unidade da Estrutura Segregada de Auditoria, Teresa Maria Filipe Cruz:
+«VIII - Delegar, os seguintes poderes, na Diretora da Unidade da Estrutura Segregada de Auditoria, [nome]:
 
 a) [...]
 
@@ -115,7 +117,7 @@ d) [...]
 
 e) [...]
 
-XIII - Delegar, na Diretora da Unidade de Simplificação e Interligação, Joana do Ó dos Santos Coradinho, no Diretor da Unidade de Coordenação dos Fundos, Rui Alexandre dos Santos Inácio, na Diretora da Unidade de Certificação e Gestão de Risco, Gisela Rute Ferreira do Coito Rodrigues, no Diretor da Unidade de Política Regional, Nuno Miguel de Oliveira Romão, na Diretora da Unidade de Gestão Financeira, Margarida Maria Coelho Cabral Joanaz de Melo, na Diretora da Unidade de Gestão de Dados, Cristina Maria Rico Farinha, no Diretor da Unidade de Sistemas da Informação, António Manuel da Graça Lopes Miguéns, na Diretora da Unidade de Planeamento Inovação e Qualidade, Ana Paula Figueiredo Duarte, na Diretora da Unidade da Estrutura Segregada de Auditoria, Teresa Maria Filipe Cruz, no diretor da Unidade de Estratégia, Programação e Avaliação, Francisco de Freitas Vala Salvador, no Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, António Manuel Baptista Ribeiro, na Coordenadora do Núcleo de Comunicação Externa, Cláudia Sofia Marques Silva e Costa, na Coordenadora do Núcleo de Gestão de Pessoas, Carla Cristina Florêncio da Rocha Rodrigues, na Coordenadora do Núcleo de Gestão Orçamental, Maria João da Silva Abreu Figueiredo, na Coordenadora do Núcleo de Gestão de Contratos e Património, Leonor Bugalho Lei, os poderes necessários para:
+XIII - Delegar, na Diretora da Unidade de Simplificação e Interligação, Joana do Ó dos [nome], no Diretor da Unidade de Coordenação dos Fundos, [nome], na Diretora da Unidade de Certificação e Gestão de Risco, [nome], no Diretor da Unidade de Política Regional, [nome], na Diretora da Unidade de Gestão Financeira, [nome], na Diretora da Unidade de Gestão de Dados, [nome], no Diretor da Unidade de Sistemas da Informação, [nome], na Diretora da Unidade de Planeamento Inovação e Qualidade, [nome], na Diretora da Unidade da Estrutura Segregada de Auditoria, [nome], no diretor da Unidade de Estratégia, Programação e Avaliação, [nome], no Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, [nome], na Coordenadora do Núcleo de Comunicação Externa, [nome], na Coordenadora do Núcleo de Gestão de Pessoas, [nome], na Coordenadora do Núcleo de Gestão Orçamental, [nome], na Coordenadora do Núcleo de Gestão de Contratos e Património, [nome], os poderes necessários para:
 
 a) [...]
 
@@ -135,11 +137,11 @@ c) [...]
 
 d) [...]
 
-e) A ausência, falta ou impedimento da Diretora da Unidade da Estrutura Segregada de Auditoria, Teresa Maria Filipe Cruz é suprida pelo coordenador do Núcleo de Controlo e Auditoria a Operações 1, Ricardo José Pissareira Valido;
+e) A ausência, falta ou impedimento da Diretora da Unidade da Estrutura Segregada de Auditoria, [nome] é suprida pelo coordenador do Núcleo de Controlo e Auditoria a Operações 1, [nome];
 
 f) [...]
 
-g) A ausência, falta ou impedimento da coordenadora do Núcleo de Gestão Orçamental, Maria João Silva Abreu Figueiredo, é suprida pela coordenadora da Área de Gestão de Projetos de Assistência Técnica, Anabela de Almeida Costa.»
+g) A ausência, falta ou impedimento da coordenadora do Núcleo de Gestão Orçamental, [nome], é suprida pela coordenadora da Área de Gestão de Projetos de Assistência Técnica, [nome].»
 
 II - A presente deliberação entra em vigor a 1 de junho.
 

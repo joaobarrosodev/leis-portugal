@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Declaração de rectificação n.º 1589/2011
 
 Por ter sido publicado com inexactidão o aviso (extracto) n.º 20109/2011, no Diário da República, 2.ª série, n.º 195, de 11 de Outubro de 2011, rectifica-se que onde se lê:
 
-«Presidente - Maria Ana Garcia Barradas, Assistente do ramo Psicologia - ACES Barlavento
+«Presidente - [nome], Assistente do ramo Psicologia - ACES Barlavento
 
 Vogais efectivos:
 
 ...
 
-2.º Maria Clara Sebastião Figueira Freitas May, Assistente do ramo Psicologia - ACES Barlavento»
+2.º [nome], Assistente do ramo Psicologia - ACES Barlavento»
 
 deve ler-se:
 
-«Presidente - Maria Ana Garcia Barradas, assistente principal do ramo Psicologia - ACES Barlavento.
+«Presidente - [nome], assistente principal do ramo Psicologia - ACES Barlavento.
 
 Vogais efectivos:
 
 ...
 
-2.º Maria Clara Sebastião Figueira Freitas, assistente do ramo Psicologia - ACES Barlavento.»
+2.º [nome], assistente do ramo Psicologia - ACES Barlavento.»
 
 11 de Outubro de 2011. - O Presidente do Conselho Directivo, Rui Eugénio Ferreira Lourenço.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 1272/2005 (2.ª série)
 
-Portaria n.º 1272/2005 (2.ª série). - Por portaria de 29 de Novembro de 2005 do general Chefe do Estado-Maior do Exército, foi graduado no posto de capitão, e reconstituída a carreira militar nos diferentes postos, de acordo com a metodologia definida no artigo 213.º do EMFAR, o TEN MED 28880192, Álvaro Miguel Beirão Loureiro.
+Portaria n.º 1272/2005 (2.ª série). - Por portaria de 29 de Novembro de 2005 do general Chefe do Estado-Maior do Exército, foi graduado no posto de capitão, e reconstituída a carreira militar nos diferentes postos, de acordo com a metodologia definida no artigo 213.º do EMFAR, o TEN MED [número], [nome].
 
 Com a aplicação da reconstituição da carreira compete-lhe a correcção da antiguidade, conforme se indica:
 
@@ -97,7 +99,7 @@ Tenente, com a antiguidade de 1 de Outubro de 2001;
 
 Capitão graduado, desde 1 de Outubro de 2005.
 
-Fica intercalado na escala de antiguidade do seu serviço à esquerda do capitão do serviço de saúde, medicina, NIM 07066793, Rafael Antunes Pombo.
+Fica intercalado na escala de antiguidade do seu serviço à esquerda do capitão do serviço de saúde, medicina, NIM [número], [nome].
 
 Mantém-se na situação de quadro, nos termos do artigo 172.º do EMFAR.
 

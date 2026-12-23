@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2390373:por
 title: Deliberação n.º 821/2007
 short_title: null
-summary: Nomeação como assistente de oftalmologia de Luís Miguel Almeida Silva
+summary: Nomeação como assistente de oftalmologia de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 821/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 22 de Março de 2007, foi Luís Miguel Almeida da Silva nomeado assistente de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 2 de Abril de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 22 de Março de 2007, foi [nome] nomeado assistente de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 2 de Abril de 2007.
 
 17 de Abril de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

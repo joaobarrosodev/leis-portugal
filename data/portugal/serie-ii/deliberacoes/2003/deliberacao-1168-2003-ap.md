@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,50 +86,50 @@ validation:
 
 Deliberação n.º 1168/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Junho de 2003, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por um mês, a partir de 1 de Julho de 2003, aos seguintes enfermeiros:
 
-Brigite Lopes Sousa.
+[nome].
 
-Cecília Maria Bento Silva.
+[nome].
 
-Maria Conceição Mendes Feliciano.
+[nome].
 
-José Miguel Jesus Silva.
+[nome].
 
-Mário José Paulo Silva Bem.
+[nome].
 
-Miquelina Ferreira Vicente Quitério.
+[nome].
 
-Natália Ferrador Santos.
+[nome].
 
-Maria Ondina Pinto Ferreira.
+[nome].
 
-Carla Isabel Ferreira Martins.
+[nome].
 
-Ana Rita Lamberto Duarte Cláudio.
+[nome].
 
-Suzanne Marie Ganhão Santos.
+[nome].
 
-Marta Sofia Vieira Batista.
+[nome].
 
-Ireana Lara Moniz Fernandes.
+[nome].
 
-Cármen Leonor Bernardes Veríssimo.
+[nome].
 
-Maria Isabel Inácio Cunha.
+[nome].
 
-Miguela de Oliveira.
+[nome].
 
-Verónica Rita Dias Coutinho.
+[nome].
 
-Maria Fátima Rodrigues Silva.
+[nome].
 
-Maria Graça Rito Almeida Mazarelo.
+[nome].
 
-Maria Ascensão Quinzico Codinha.
+[nome].
 
-Ana Paula Faria Banon Lopes.
+[nome].
 
-Maria Lídia Rocha Corado.
+[nome].
 
-Elsa Maria Santos Antunes Ramos.
+[nome].
 
 11 de Agosto de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

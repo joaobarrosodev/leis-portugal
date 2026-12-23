@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1248-A/2010
 
 Contratação por tempo indeterminado de 47 assistentes operacionais
 
-Para os devidos efeitos se torna público que no n.º 9 do aviso n.º 8225/2010, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, onde se lê «Vogais efectivos - Clara Susete Dias Silva e Ercília Maria Gomes Duarte, ambas técnicas superiores» deve ler-se «Vogais efectivos - Clara Susete Dias Silva e Andreia Daniela Coelho Santos, ambas técnicas superiores» e onde se lê «Vogais suplentes - Maria de Fátima Conceição Valente e Sandra Cadete Oliveira, ambas assistentes técnicas» deve ler-se «Vogais suplentes - Manuel António Pinto Coelho, assistente técnico, e Sara Raquel Teixeira Rocha Baptista Freitas, assistente operacional».
+Para os devidos efeitos se torna público que no n.º 9 do aviso n.º 8225/2010, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, onde se lê «Vogais efectivos - [nome], ambas técnicas superiores» deve ler-se «Vogais efectivos - [nome], ambas técnicas superiores» e onde se lê «Vogais suplentes - [nome], ambas assistentes técnicas» deve ler-se «Vogais suplentes - [nome], assistente técnico, e [nome], assistente operacional».
 
 23 de Junho de 2010. - O Vereador de Administração, Finanças e Desenvolvimento Económico, Celestino Augusto Soares Portela.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Assim:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º dos Estatutos do Instituto Regulador de Águas e Resíduos, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Cidades, Ordenamento do Território e Ambiente, o engenheiro Jaime Fernando de Melo Baptista, presidente do conselho directivo do Instituto Regulador de Águas e Resíduos e o Prof. Doutor engenheiro Rui Jorge Fernandes Ferreira dos Santos e a engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro, vogais daquele conselho directivo.
+1 - Nomear, sob proposta do Ministro das Cidades, Ordenamento do Território e Ambiente, o engenheiro [nome], presidente do conselho directivo do Instituto Regulador de Águas e Resíduos e o Prof. Doutor engenheiro [nome] e a engenheira [nome], vogais daquele conselho directivo.
 
 2 - A presente resolução produz efeitos desde a data da sua aprovação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Portaria n.º 659/2004 (2.ª série)
 
-Portaria n.º 659/2004 (2.ª série). - Louvo a arquitecta Rita Martins Barata Cabral pelo modo como ao longo de três anos e meio desempenhou, com inultrapassável dedicação, eficiência, rigor, inteligência e entusiasmo, as funções de subdirectora do Instituto de Defesa Nacional (IDN) e de directora dos Cursos de Defesa Nacional (CDN) do mesmo.
+Portaria n.º 659/2004 (2.ª série). - Louvo a arquitecta [nome] pelo modo como ao longo de três anos e meio desempenhou, com inultrapassável dedicação, eficiência, rigor, inteligência e entusiasmo, as funções de subdirectora do Instituto de Defesa Nacional (IDN) e de directora dos Cursos de Defesa Nacional (CDN) do mesmo.
 
 As tarefas que lhe foram atribuídas, principalmente da gestão administrativa superior do IDN, do planeamento das suas actividades e do acompanhamento permanente do CDN em Lisboa e no Porto, foram no seu conjunto de grande exigência e de ocupação do tempo com as deslocações semanais à Delegação do Norte.
 
 Houve necessidade de realizar um grande esforço de rigor na gestão administrativo-financeira do Instituto não só pelas exigentes regras a cumprir e a relação indispensável com a SG/MDN e a DGO/MF, mas também pelas dificuldades orçamentais que são conhecidas e que se agravaram a partir de 2002, não deixando o IDN de realizar as suas actividades tradicionais, tendo ainda aumentado o número de cursos, conferências e seminários.
 
-À arquitecta Rita Martins Barata Cabral, na sua condição de subdirectora, são de atribuir algumas concretizações, tais como a obra do parque de estacionamento, com todas as suas implicações, a obra de revisão de toda a rede eléctrica do IDN, bem como a orientação e implementação do anuário dos CDN e do boletim bibliográfico da Biblioteca e também a concretização de uma série de procedimentos ligados à administração financeira.
+À arquitecta [nome], na sua condição de subdirectora, são de atribuir algumas concretizações, tais como a obra do parque de estacionamento, com todas as suas implicações, a obra de revisão de toda a rede eléctrica do IDN, bem como a orientação e implementação do anuário dos CDN e do boletim bibliográfico da Biblioteca e também a concretização de uma série de procedimentos ligados à administração financeira.
 
 Os CDN mereceram também a sua permanente atenção não só no seu planeamento e acompanhamento das conferências, bem como na preparação das viagens e visitas várias de onde são de salientar o TG1, a visita às Regiões Autónomas e a visita à sede das instituições europeias e euro-atlânticas em Bruxelas, tendo ganho a consideração generalizada dos auditores dos quatro cursos que acompanhou.
 
 Detentora de um comportamento individual e profissional sem mácula, pôs todo o seu conhecimento e experiência à disposição do Instituto, fazendo equipa de grande entendimento com o seu director, com enorme discrição e sentido da importância do produto final, coordenando bem os serviços que estiveram sob a sua responsabilidade.
 
-Em época de grandes dificuldades, a estabilidade e as iniciativas do IDN são uma referência de qualidade donde uma elevada parte do mérito pode ser atribuída à arquitecta Rita Cabral.
+Em época de grandes dificuldades, a estabilidade e as iniciativas do IDN são uma referência de qualidade donde uma elevada parte do mérito pode ser atribuída à arquitecta [nome].
 
-Perante todo o trabalho desenvolvido, pelas qualidades e dedicação demonstradas, pelo seu comportamento individual, onde a ética pessoal e o exemplo têm grande significado, merece a arquitecta Rita Cabral ser distinguida pelo Ministro com público louvor, considerando que o seu mérito e capacidades devem ser aproveitados futuramente noutras funções de responsabilidade e considerando os seus serviços de relevantes, extraordinárias e distintos.
+Perante todo o trabalho desenvolvido, pelas qualidades e dedicação demonstradas, pelo seu comportamento individual, onde a ética pessoal e o exemplo têm grande significado, merece a arquitecta [nome] ser distinguida pelo Ministro com público louvor, considerando que o seu mérito e capacidades devem ser aproveitados futuramente noutras funções de responsabilidade e considerando os seus serviços de relevantes, extraordinárias e distintos.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos a arquitecta Rita Martins Barata Cabral.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos a arquitecta [nome].
 
 27 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

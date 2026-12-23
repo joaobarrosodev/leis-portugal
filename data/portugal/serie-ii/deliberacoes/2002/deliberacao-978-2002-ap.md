@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 978/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 26 de Fevereiro de 2002:
 
-Cristina Maria Cunha Oliveira, enfermeira especialista da sala de partos - autorizada a concessão de horário acrescido de quarenta e duas horas semanais, por um período de seis meses, a partir de 1 de Março de 2002.
+[nome], enfermeira especialista da sala de partos - autorizada a concessão de horário acrescido de quarenta e duas horas semanais, por um período de seis meses, a partir de 1 de Março de 2002.
 
 7 de Março de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 1650/2024
 
-Designação da licenciada Ana Maria dos Santos Sério como coordenadora do Centro de Respostas Integradas Lisboa Ocidental
+Designação da licenciada [nome] como coordenadora do Centro de Respostas Integradas Lisboa Ocidental
 
-Considerando que o atual coordenador do Centro de Resposta Integradas Lisboa Ocidental se aposentará com efeitos a 31/12/2024, ficando vago o respetivo lugar, o Conselho Diretivo em reunião de 12/12/2024, deliberou designar como coordenadora do Centro de Respostas Integradas Lisboa Ocidental, para período o de 01/01/2025 a 31/12/2027, a Licenciada Ana Maria dos Santos Sério, termos dos artigos 2.º, n.os 4 e 6 e artigo 5.º n.º 4 alínea b) do [Decreto-Lei n.º 89/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), de 11 de outubro e dos artigos 1.º, n.º 3 e 12.º, n.º 2 da [Portaria n.º 6-A/2024](https://diariodarepublica.pt/dr/detalhe/portaria/6-a-2024-836117858), de 4 de janeiro.
+Considerando que o atual coordenador do Centro de Resposta Integradas Lisboa Ocidental se aposentará com efeitos a 31/12/2024, ficando vago o respetivo lugar, o Conselho Diretivo em reunião de 12/12/2024, deliberou designar como coordenadora do Centro de Respostas Integradas Lisboa Ocidental, para período o de 01/01/2025 a 31/12/2027, a Licenciada [nome], termos dos artigos 2.º, n.os 4 e 6 e artigo 5.º n.º 4 alínea b) do [Decreto-Lei n.º 89/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), de 11 de outubro e dos artigos 1.º, n.º 3 e 12.º, n.º 2 da [Portaria n.º 6-A/2024](https://diariodarepublica.pt/dr/detalhe/portaria/6-a-2024-836117858), de 4 de janeiro.
 
 O currículo e a qualificação da trabalhadora (em anexo à presente deliberação) refletem um perfil adequado para o desempenho das funções em questão.
 
@@ -104,28 +106,6 @@ A presente deliberação produz efeitos a 01/01/2025.
 
 ## ANEXO — Sinopse curricular
 
-Ana Maria dos Santos Sério, nascida a [data].
-
-Licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lisboa;
-
-Curso de “Formação Pedagógica de Formadores”;
-
-Curso de “Terapia Familiar Sistémica”, ministrado pela Sociedade Portuguesa de Terapia Familiar;
-
-Curso de “Sensibilização à Abordagem Sistémica em Terapia Familiar”, ministrado pela Sociedade Portuguesa de Terapia Familiar;
-
-Técnica Superior de Serviço Social no Instituto dos Comportamentos Aditivos e Dependências, ICAD, I. P., desenvolvendo a atividade de Coordenadora da área de missão da Reinserção do CRI Lisboa Ocidental e desempenhando a função de Assistente Social na Equipa Técnica Especializada de Tratamento da Amadora;
-
-Docente na Escola Técnica Psicossocial de Lisboa, ministrando a disciplina “Domínios e Estratégias de Intervenção com adultos”;
-
-Autora e coautora de diversas publicações, no âmbito da Intervenção Social em Comportamentos Aditivos e Dependências;
-
-Participação em diferentes grupos de trabalho, ao nível do planeamento e execução de atividades promotoras de boas práticas intra e interinstitucionais;
-
-Orientação de Estágios académicos, do curso de Licenciatura em Serviço Social, desde o ano de 2004;
-
-Participação em atividades formativas, contribuindo para a literacia em CAD, quer dos parceiros locais que intervêm nesta área quer junto da população que direta ou indiretamente vivencia a problemática das adições;
-
-Oradora em seminários, conferências e congressos relacionados com a intervenção social em CAD.
+[…]
 
 318480575

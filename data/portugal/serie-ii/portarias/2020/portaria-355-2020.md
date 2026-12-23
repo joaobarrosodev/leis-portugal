@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ a) Um efetivo até 10 militares para exercer funções de estado-maior em quart�
 
 b) Uma equipa de 23 militares com a missão de train, advise and assist na Escola de Artilharia Afegã (Artillery Branch School);
 
-c) Uma Companhia de Force Protection, com um efetivo de 154 militares para desempenhar a missão de Quick Reaction Force (QRF), no Hamid Karzai International Airport (HKIA);
+c) Uma Companhia de Force Protection, com um efetivo de 154 militares para desempenhar a missão de Quick Reaction Force (QRF), no [nome] (HKIA);
 
 d) Um National Support Element (NSE) com um efetivo até 16 militares;
 

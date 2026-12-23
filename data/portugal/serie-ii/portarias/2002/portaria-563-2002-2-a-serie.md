@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Portaria n.º 563/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado José Joaquim Gonçalves Antunes, pertencente ao quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, exerceu, desde 2 de Janeiro de 1995 até 31 de Janeiro de 2001, ininterruptamente, em comissão de serviço e em gestão corrente, funções dirigentes e que o mesmo reúne os requisitos legais para o provimento na categoria de inspector superior principal:
+Considerando que o licenciado [nome], pertencente ao quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, exerceu, desde 2 de Janeiro de 1995 até 31 de Janeiro de 2001, ininterruptamente, em comissão de serviço e em gestão corrente, funções dirigentes e que o mesmo reúne os requisitos legais para o provimento na categoria de inspector superior principal:
 
 Manda o Governo, pelos Secretários de Estado da Solidariedade e da Segurança Social, da Administração Pública e da Modernização Administrativa, o seguinte:
 

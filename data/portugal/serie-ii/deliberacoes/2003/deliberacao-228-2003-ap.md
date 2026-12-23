@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 228/2003 - AP. - Por deliberação de 11 de Dezembro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Andreia Moreira Cunha, Dalila Sofia Silva Branco, Márcia Oliveira Reis e Sara Patrícia Coelho Santos, técnicas superiores de 2.ª classe, serviço de âmbito sub-regional - ratificados os contratos de trabalho a termo certo, celebrados pelo período de três meses, em 5 de Fevereiro de 2002, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, em regime de trinta e cinco horas semanais.
+[nome], [nome], [nome], técnicas superiores de 2.ª classe, serviço de âmbito sub-regional - ratificados os contratos de trabalho a termo certo, celebrados pelo período de três meses, em 5 de Fevereiro de 2002, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, em regime de trinta e cinco horas semanais.
 
 16 de Janeiro de 2003. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

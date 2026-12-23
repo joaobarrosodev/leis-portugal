@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Assim, nos termos do disposto no n.º 3 do artigo 7.º do [Decreto-Lei n.º 316-
 
 Manda o Governo, pelo Ministro da Segurança Social e do Trabalho, o seguinte:
 
-1.º É transferido para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, o terreno sito no gaveto da Avenida do Dr. António José de Almeida com a Rua de 21 de Agosto, freguesia do Coração de Jesus, concelho de Viseu, com a área de 4791 m2, omisso na respectiva matriz predial, descrito na Conservatória do Registo Predial de Viseu sob o n.º 1253/20011002, freguesia do Coração de Jesus, e aí inscrito a favor da Caixa de Previdência do Distrito de Viseu.
+1.º É transferido para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, o terreno sito no gaveto da Avenida do Dr. António José de Almeida com a Rua de 21 de Agosto, freguesia do Coração de Jesus, concelho de Viseu, com a área de 4791 m2, omisso na respectiva matriz predial, descrito na Conservatória do Registo Predial de Viseu sob o n.º [número], freguesia do Coração de Jesus, e aí inscrito a favor da Caixa de Previdência do Distrito de Viseu.
 
 2.º A presente portaria é título bastante para a transmissão da propriedade para todos os efeitos legais, incluindo os de registo predial.
 

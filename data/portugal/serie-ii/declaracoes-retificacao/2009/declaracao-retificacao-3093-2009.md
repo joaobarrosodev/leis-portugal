@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,9 +227,9 @@ Senhor Ministro da Administração Interna,
 
 Excelência:
 
-I - O inspector-geral da Administração Interna expôs a V. Ex.ª algumas dúvidas suscitadas pela «questão apresentada pelo Sr. ISP Dr. João Palma, em matéria de justificação de faltas, dadas por razões sindicais específicas e atinentes ao seu exercício como presidente do SMMP», tudo conforme expediente que se anexou, solicitando «qual o entendimento tido por legal no presente caso», relativamente às seguintes questões que se formulam:
+I - O inspector-geral da Administração Interna expôs a V. Ex.ª algumas dúvidas suscitadas pela «questão apresentada pelo Sr. ISP Dr. [nome], em matéria de justificação de faltas, dadas por razões sindicais específicas e atinentes ao seu exercício como presidente do SMMP», tudo conforme expediente que se anexou, solicitando «qual o entendimento tido por legal no presente caso», relativamente às seguintes questões que se formulam:
 
-«a) Constitui fundamento legal a justificação de faltas dadas pelo Exmo. ISP João Palma no exercício da sua actividade sindical, como presidente do SMMP - magistrado que é do MP - ora e aqui no exercício das funções de inspector superior principal nesta IGAI em comissão de serviço?
+«a) Constitui fundamento legal a justificação de faltas dadas pelo Exmo. ISP [nome] no exercício da sua actividade sindical, como presidente do SMMP - magistrado que é do MP - ora e aqui no exercício das funções de inspector superior principal nesta IGAI em comissão de serviço?
 
 b) E se assim é, considera-se também e ainda por apropriada, adequada e conforme à ética profissional, à deontologia e ao respeito devido, que tal justificação de falta seja apresentada e apenas subscrita pelo Sr. Secretário do SMMP?»
 
@@ -239,17 +241,17 @@ II - O expediente referido pelo inspector-geral da Administração Interna é in
 
 Ofício (2) endereçado ao subinspector-geral da Administração Interna, assinado pelo secretário-geral do SMMP, com o seguinte teor:
 
-«A direcção do Sindicato dos Magistrados do Ministério Público (SMMP) vem, nos termos dos artigos 87.º, n.º 3, do Estatuto do Ministério Público e 250.º, n.os 6 e 8, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, comunicar a V. Ex.ª que o presidente desta direcção, João Eduardo R. R. C. Palma, estará ausente ao serviço nos dias 2 e 3 de Julho de 2009, por razões que se prendem com o exercício das suas funções sindicais.
+«A direcção do Sindicato dos Magistrados do Ministério Público (SMMP) vem, nos termos dos artigos 87.º, n.º 3, do Estatuto do Ministério Público e 250.º, n.os 6 e 8, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, comunicar a V. Ex.ª que o presidente desta direcção, [nome], estará ausente ao serviço nos dias 2 e 3 de Julho de 2009, por razões que se prendem com o exercício das suas funções sindicais.
 
 Atenciosamente.»
 
 Sobre esse ofício recaiu o seguinte despacho proferido pelo subinspector-geral do SIF (3):
 
-«Vem o Exmo. Sr. Secretário-Geral do Sindicato dos Magistrados do Ministério Público comunicar ao signatário que o Sr. ISP João Palma não comparecerá ao serviço a que está adstrito na IGAI, nos dias de hoje e amanhã 'por razões que se prendem com o exercício das suas funções sindicais'. Invoca como sustentação normativa da comunicação os artigos 87.º, n.º 3, do Estatuto do Ministério Público e 250.º, n.os 6 e 8, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro (Regulamento).
+«Vem o Exmo. Sr. Secretário-Geral do Sindicato dos Magistrados do Ministério Público comunicar ao signatário que o Sr. ISP [nome] não comparecerá ao serviço a que está adstrito na IGAI, nos dias de hoje e amanhã 'por razões que se prendem com o exercício das suas funções sindicais'. Invoca como sustentação normativa da comunicação os artigos 87.º, n.º 3, do Estatuto do Ministério Público e 250.º, n.os 6 e 8, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro (Regulamento).
 
-Sendo embora certo e sabido que o Sr. ISP João Palma é presidente da direcção do SMMP, dispondo assim de qualidade que o torna beneficiário objectivo do regime de 'créditos de horas' conferido pelo normativo invocado, creio que, neste caso concreto, inexiste sustentação legal para reconhecer o direito a tal benefício.
+Sendo embora certo e sabido que o Sr. ISP [nome] é presidente da direcção do SMMP, dispondo assim de qualidade que o torna beneficiário objectivo do regime de 'créditos de horas' conferido pelo normativo invocado, creio que, neste caso concreto, inexiste sustentação legal para reconhecer o direito a tal benefício.
 
-Com efeito, o Sr. ISP João Palma exerce neste organismo da administração directa do Estado funções estranhas às que são próprias da magistratura do Ministério Público, de que é originário, sendo facto que nesta Inspecção-Geral se encontra em regime de comissão de serviço.
+Com efeito, o Sr. ISP [nome] exerce neste organismo da administração directa do Estado funções estranhas às que são próprias da magistratura do Ministério Público, de que é originário, sendo facto que nesta Inspecção-Geral se encontra em regime de comissão de serviço.
 
 Integrado como está em área de actividade diversa da que respeita à magistratura em causa, não parece que se possa, no âmbito desta Inspecção-Geral, prevalecer da sua condição de dirigente do Sindicato que aos membros do Ministério Público é pertinente.
 
@@ -257,7 +259,7 @@ Creio, deste modo, que não deverá produzir efeitos a comunicação recebida do
 
 Todavia, admitindo que outro poderá ser o melhor entendimento da questão, que é, pelo menos, inusitada, e sendo ainda certo que o signatário não é especialista nesta matéria, ouso sugerir a V. Ex.ª que providencie pela recolha de parecer do Conselho Consultivo da PGR, após solicitação ministerial para tal efeito.»
 
-Um outro adjunto do inspector-geral exprime a sua concordância com tal entendimento, salientando que «a natureza da situação funcional do Sr. Dr. João Palma - exercício de funções inspectivas, em regime de comissão de serviço, em serviço da administração central - é incompatível com a invocação de direitos que só podem ser exercidos no serviço de origem, ou seja, na área de actividade do Sindicato dos Magistrados do Ministério Público».
+Um outro adjunto do inspector-geral exprime a sua concordância com tal entendimento, salientando que «a natureza da situação funcional do Sr. Dr. [nome] - exercício de funções inspectivas, em regime de comissão de serviço, em serviço da administração central - é incompatível com a invocação de direitos que só podem ser exercidos no serviço de origem, ou seja, na área de actividade do Sindicato dos Magistrados do Ministério Público».
 
 No termo do «processo decisório» instaurado, o inspector-geral da Administração Interna, porque se lhe suscita «algumas dúvidas a questão relativa ao pedido de justificação das faltas, ora e aqui em causa», manifesta a sua intenção de sugerir a V. Ex.ª «a audição de S. Ex.ª o Sr. Procurador-Geral da República sobre as questões concretas que aqui se colocam», questões essas que já se enunciaram.
 
@@ -309,7 +311,7 @@ O Regulamento daquele RCTFP, constante do anexo ii da [Lei n.º 59/2008](https:/
 
 As normas sobre liberdade sindical contidas nas citadas disposições do RCTFP e no seu Regulamento são aplicáveis, com as necessárias adaptações, aos trabalhadores que exercem funções públicas na modalidade de nomeação, conforme se estabelece no artigo 8.º, alínea h), da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975).
 
-4 - Segundo Bernardo da Gama Lobo Xavier, a liberdade sindical pode exprimir-se nos seguintes princípios ou corolários que se impõem ao Estado e às empresas privadas:
+4 - Segundo [nome], a liberdade sindical pode exprimir-se nos seguintes princípios ou corolários que se impõem ao Estado e às empresas privadas:
 
 a) Direito dos trabalhadores de constituírem, sem autorização prévia, sindicatos da sua escolha;
 
@@ -323,13 +325,13 @@ As duas primeiras alíneas visam a liberdade sindical no plano individual dos tr
 
 De facto, vem salientando a doutrina, a liberdade sindical projecta-se numa dupla dimensão, na medida em que se reporta às liberdades individuais e às liberdades colectivas. Na primeira dimensão, «o que está em causa é o exercício de direitos dos sujeitos individualmente considerados, enquanto nas liberdades colectivas o que está em presença são as actividades da própria associação sindical, como ente distinto daqueles» (16).
 
-Como escreve António Monteiro Fernandes, «[a] liberdade sindical é uma liberdade individual, porque cada trabalhador é livre de participar na constituição de um sindicato e de se tornar, ou não, sócio de um existente, ou ainda de deixar de ser sindicalizado. Mas é também uma liberdade colectiva: o conjunto dos trabalhadores organizados em sindicatos é livre de o estruturar, de regular o seu funcionamento, de eleger e destituir os seus dirigentes, de associar o sindicato a outros em federações ou uniões, de definir as formas e as finalidades da acção colectiva» (17). Assim, neste domínio, distingue este autor um «feixe de direitos e liberdades individuais de cada trabalhador e um complexo de direitos e liberdades colectivos atribuídos às associações sindicais propriamente ditas, e dos quais ressalta, primordialmente, o reconhecimento da autonomia sindical» (18).
+Como escreve [nome], «[a] liberdade sindical é uma liberdade individual, porque cada trabalhador é livre de participar na constituição de um sindicato e de se tornar, ou não, sócio de um existente, ou ainda de deixar de ser sindicalizado. Mas é também uma liberdade colectiva: o conjunto dos trabalhadores organizados em sindicatos é livre de o estruturar, de regular o seu funcionamento, de eleger e destituir os seus dirigentes, de associar o sindicato a outros em federações ou uniões, de definir as formas e as finalidades da acção colectiva» (17). Assim, neste domínio, distingue este autor um «feixe de direitos e liberdades individuais de cada trabalhador e um complexo de direitos e liberdades colectivos atribuídos às associações sindicais propriamente ditas, e dos quais ressalta, primordialmente, o reconhecimento da autonomia sindical» (18).
 
 5 - No plano das projecções colectivas da liberdade sindical, interessa, na economia deste parecer, atentar na liberdade de organização e regulamentação interna da associação sindical, garantida no artigo 55.º, n.º 2, alínea c), da Constituição.
 
 Encontrando-se aqui «uma vincada expressão da autonomia sindical», esta liberdade «manifesta-se na elaboração dos estatutos - que não estão sujeitos a aprovação administrativa mas apenas a controlo judicial de legalidade [...] -, e também na emissão de regulamentos internos (-) e na independência de gestão face a qualquer tutela externa» (19).
 
-Através da liberdade de organização e regulamentação interna, garante-se, como referem Gomes Canotilho e Vital Moreira, a «liberdade de auto-organização e a liberdade estatutária das associações sindicais, não podendo a lei estabelecer outros limites que não os resultantes da própria Constituição» (20) - os princípios da organização e da gestão democrática - artigo 55.º, n.º 3.
+Através da liberdade de organização e regulamentação interna, garante-se, como referem [nome], a «liberdade de auto-organização e a liberdade estatutária das associações sindicais, não podendo a lei estabelecer outros limites que não os resultantes da própria Constituição» (20) - os princípios da organização e da gestão democrática - artigo 55.º, n.º 3.
 
 A liberdade de organização e regulamentação interna das associações sindicais encontra-se garantida no citado artigo 55.º, n.º 2, alínea c), da Constituição, justificando-se ainda que, a propósito, se convoque o artigo 3.º da Convenção n.º 87 da OIT onde se afirma o direito das organizações dos trabalhadores «de elaborar os seus estatutos e regulamentos administrativos, de eleger livremente os seus representantes, organizar a sua gestão e a sua actividade e formular o seu programa de acção» (n.º 1), vedando-se às autoridades públicas «qualquer intervenção susceptível de limitar esse direito ou entravar o seu exercício legal» (n.º 2).
 
@@ -405,9 +407,9 @@ Por sua vez, a Convenção n.º 151, relativa à protecção do direito de organ
 
 3 - A natureza e a amplitude dessas facilidades devem ser fixadas de acordo com os métodos mencionados no artigo 7.º da presente Convenção ou por quaisquer outros meios adequados.»
 
-3 - Comentando o artigo 55.º da Constituição, referem Gomes Canotilho e Vital Moreira que «[o] direito de protecção legal adequada dos representantes eleitos dos trabalhadores (n.º 6) desdobra-se em duas dimensões: a) a dimensão subjectiva, pois trata-se da consagração de um verdadeiro direito de defesa dos representantes eleitos dos trabalhadores no exercício das suas funções; b) a dimensão objectiva, traduzida na consagração de uma imposição constitucional dirigida ao legislador no sentido de este concretizar as formas de protecção adequadas (cf. Ac. TC n.º 767/96) (30).
+3 - Comentando o artigo 55.º da Constituição, referem [nome] que «[o] direito de protecção legal adequada dos representantes eleitos dos trabalhadores (n.º 6) desdobra-se em duas dimensões: a) a dimensão subjectiva, pois trata-se da consagração de um verdadeiro direito de defesa dos representantes eleitos dos trabalhadores no exercício das suas funções; b) a dimensão objectiva, traduzida na consagração de uma imposição constitucional dirigida ao legislador no sentido de este concretizar as formas de protecção adequadas (cf. Ac. TC n.º 767/96) (30).
 
-Também João Leal Amado considera que a tutela diferenciada e reforçada dos representantes eleitos dos trabalhadores acolhida no n.º 6 do artigo 55.º da Constituição assenta numa «dupla ratio: uma 'dimensão subjectiva, consistente em acautelar a segurança no emprego dos trabalhadores em causa, e uma dimensão objectiva, de molde a criar condições para o efectivo exercício da liberdade sindical e dos direitos colectivos dos trabalhadores' (31).
+Também [nome] considera que a tutela diferenciada e reforçada dos representantes eleitos dos trabalhadores acolhida no n.º 6 do artigo 55.º da Constituição assenta numa «dupla ratio: uma 'dimensão subjectiva, consistente em acautelar a segurança no emprego dos trabalhadores em causa, e uma dimensão objectiva, de molde a criar condições para o efectivo exercício da liberdade sindical e dos direitos colectivos dos trabalhadores' (31).
 
 De entre as formas de protecção especial dos representantes dos trabalhadores merecem destaque a consagração de normas que garantem a observância dos seus direitos em casos de procedimento disciplinar e despedimento e de transferência do local de trabalho» (artigos 410.º e 411.º do Código do Trabalho e 294.º e 295.º do RCTFP).
 
@@ -441,13 +443,13 @@ Faltas
 
 5 - O crédito de horas ou de tempo, figura jurídica que, estando implicada na situação que determinou esta pronúncia, vai merecer especial atenção, pode definir-se como uma «faculdade que a lei concede aos trabalhadores de interromperem a sua prestação de trabalho por períodos de tempo de duração variável, sem prejuízo de qualquer direito ou regalia, para que eles possam exercer determinadas actividades, as quais se entendeu deverem ser especialmente protegidas» (32).
 
-Segundo Jorge Leite, o crédito de tempo remunerado «traduz-se no direito de dispor, sem perda de quaisquer regalias, de uma parte do período normal de trabalho para desempenho das funções de representação» (33).
+Segundo [nome], o crédito de tempo remunerado «traduz-se no direito de dispor, sem perda de quaisquer regalias, de uma parte do período normal de trabalho para desempenho das funções de representação» (33).
 
 O seu fundamento material «confunde-se com o fundamento da própria liberdade sindical ou dela constitui um complemento; o seu reconhecimento corresponde a uma opção no campo da estruturação social (opção pluralista) e significa que a ordem jurídica considera as associações sindicais como indispensáveis centros de referência de determinados interesses - interesses dos trabalhadores que representam e interesses do próprio regime democrático, elevadas que foram a seus agentes essenciais. Porém, estas organizações só agem (só podem agir) por meio de pessoas físicas e, em especial, por meio daquelas que pertencem aos seus órgãos de direcção. São estas, afinal, que produzem os actos - a maior parte dos actos - com que repetidamente se servem os interesses determinantes do reconhecimento da liberdade sindical» (34).
 
 As disposições legais que conferem aos representantes eleitos dos trabalhadores o direito à justificação das faltas dadas ou o direito a crédito de horas podem configurar-se como verdadeiras medidas de garantia do desempenho das suas funções de representação, conexas ao exercício da liberdade sindical.
 
-Neste sentido, como sublinha Jorge Leite, «[a] licitude da ausência, remunerada ou não, é, pois, uma técnica ao serviço da liberdade sindical» (35). Refere ainda o mesmo autor que «a disponibilidade de tempo para o desempeno de funções em que, materialmente, se traduzem aquelas normas, sem o risco de o empregador se prevalecer da inexecução voluntária do contrato para o resolver ou para aplicar qualquer sanção ao trabalhador, surge aqui como uma exigência da liberdade sindical» (36). De facto, como se salienta no parecer do Conselho Consultivo n.º 19/97, «o exercício da liberdade sindical exige [...] o fornecimento de condições reais para a realização do que as associações sindicais se propõem, e que a Constituição lhes comete, em termos genéricos, o que passa pelo reconhecimento de direitos que pode considerar-se instrumental, acessória ou complementar» (37). Entre esses direitos conta-se o direito a facilidades no exercício da acção sindical, onde se compreendem quer o direito à justificação das faltas quer o direito a créditos de tempo remunerado, no quadro dos transcritos artigos 292.º e 293.º do RCTFP, correspondentes aos artigos 408.º e 409.º do Código do Trabalho.
+Neste sentido, como sublinha [nome], «[a] licitude da ausência, remunerada ou não, é, pois, uma técnica ao serviço da liberdade sindical» (35). Refere ainda o mesmo autor que «a disponibilidade de tempo para o desempeno de funções em que, materialmente, se traduzem aquelas normas, sem o risco de o empregador se prevalecer da inexecução voluntária do contrato para o resolver ou para aplicar qualquer sanção ao trabalhador, surge aqui como uma exigência da liberdade sindical» (36). De facto, como se salienta no parecer do Conselho Consultivo n.º 19/97, «o exercício da liberdade sindical exige [...] o fornecimento de condições reais para a realização do que as associações sindicais se propõem, e que a Constituição lhes comete, em termos genéricos, o que passa pelo reconhecimento de direitos que pode considerar-se instrumental, acessória ou complementar» (37). Entre esses direitos conta-se o direito a facilidades no exercício da acção sindical, onde se compreendem quer o direito à justificação das faltas quer o direito a créditos de tempo remunerado, no quadro dos transcritos artigos 292.º e 293.º do RCTFP, correspondentes aos artigos 408.º e 409.º do Código do Trabalho.
 
 Nesta perspectiva, e ainda na opinião do autor que se vem acompanhando, pode afirmar-se que o crédito concedido aos membros da direcção das associações sindicais tem um conteúdo funcional, «no sentido de que as horas correspondentes devem ser 'consumidas' no quadro das atribuições que justificam a sua consagração legal», sendo seu titular, não o trabalhador enquanto sujeito da relação jurídico-laboral, mas «o trabalhador enquanto representante sindical». Trata-se, pois, «de um crédito de exercício vinculado» (38).
 
@@ -611,7 +613,7 @@ Recordando que essa comunicação foi formulada por escrito assinado pelo secret
 
 A ordem ética, ou de comportamento social, «é ditada por razões não essenciais de convivência social, mas por razões de conveniência, de facilitação de relacionamento entre indivíduos em sociedade», sendo que o incumprimento da norma ética «implica reprovação da classe, da colectividade, do grupo. Pode mesmo implicar a rejeição do autor da violação.» (49)
 
-Mas, como pondera Paulo Otero, «[n]o contexto das normas extrajurídicas, para além das normas técnico-científicas, os órgãos administrativos são também chamados a aplicar normas morais, éticas e deontológicas que, comparativamente com aquelas, são caracterizadas por uma maior 'imprecisão' (-) ou 'elasticidade' (-)» (50).
+Mas, como pondera [nome], «[n]o contexto das normas extrajurídicas, para além das normas técnico-científicas, os órgãos administrativos são também chamados a aplicar normas morais, éticas e deontológicas que, comparativamente com aquelas, são caracterizadas por uma maior 'imprecisão' (-) ou 'elasticidade' (-)» (50).
 
 Sem prejuízo da polissemia que o termo «moral» encerra, o mesmo autor, «partindo da identificação entre normas morais e normas éticas (-) e considerando a deontologia como um capítulo da moral particular, que se destina a pautar o exercício da actividade desenvolvida por certos grupos profissionais», dá conta do «processo de juridificação de tais normas no âmbito administrativo», registando algumas manifestações principais de recepção das mesmas pela ordem jurídica (51).
 
@@ -635,7 +637,7 @@ Assim, nos termos desse preceito:
 
 «Constituem infracção disciplinar os factos, ainda que meramente culposos, praticados pelos magistrados do Ministério Público com violação dos deveres profissionais e os actos ou omissões da sua vida pública, ou que nela se repercutam, incompatíveis com o decoro e a dignidade indispensáveis ao exercício das suas funções.»
 
-Na determinação dos deveres cuja violação configura ilícito disciplinar, considera-se, como Paulo Veiga e Moura, «que os únicos deveres cujo incumprimento pode constituir uma infracção disciplinar são apenas os deveres jurídicos e já não do foro moral ou social». Por outro lado, prossegue o mesmo autor, estes deveres jurídicos devem assumir uma «natureza jurídico-funcional, no sentido de estarem intimamente associados à função que o trabalhador exerce» (54).
+Na determinação dos deveres cuja violação configura ilícito disciplinar, considera-se, como [nome], «que os únicos deveres cujo incumprimento pode constituir uma infracção disciplinar são apenas os deveres jurídicos e já não do foro moral ou social». Por outro lado, prossegue o mesmo autor, estes deveres jurídicos devem assumir uma «natureza jurídico-funcional, no sentido de estarem intimamente associados à função que o trabalhador exerce» (54).
 
 5 - A economia do parecer e a urgência que lhe foi fixada dispensam considerações mais desenvolvidas sobre os conceitos que operam no direito disciplinar.
 
@@ -679,9 +681,9 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (3) Com a epígrafe «Assunto: Despacho - Registo de entrada n.º 2889/2009».
 
-(4) Bernardo da Gama Lobo Xavier, Curso de Direito do Trabalho, i, 3.ª ed., 2004, Verbo, p.147.
+(4) [nome], Curso de Direito do Trabalho, i, 3.ª ed., 2004, Verbo, p.147.
 
-(5) V. Acórdãos do Tribunal Constitucional n.os 449/91, de 28 de Novembro (Diário da República, 1.ª série-A, de 16 de Janeiro de 1992), e 445/93, de 14 de Julho (Diário da República, 1.ª série-A, de 13 de Agosto de 1993). Sobre o tema da liberdade sindical, com indicação de vasta jurisprudência constitucional, v. Jorge Miranda e Rui Medeiros, Constituição Portuguesa Anotada, t. i, Coimbra Editora, 2005, pp. 532-549 (anotação ao artigo 55.º). Do Conselho Consultivo, v., de entre outros, os pareceres n.os 27/87, de 9 de Março de 1989 (Diário da República, 2.ª série, n.º 223, de 27 de Setembro de 1989), 60/95, de 23 de Janeiro de 1997, 19/97, de 9 de Novembro de 2000 (Diário da República, 2.ª série, n.º 196, de 24 de Agosto de 2001), 73/98, de 9 de Março de 2000, e 74/99, de 9 de Novembro de 2000.
+(5) V. Acórdãos do Tribunal Constitucional n.os 449/91, de 28 de Novembro (Diário da República, 1.ª série-A, de 16 de Janeiro de 1992), e 445/93, de 14 de Julho (Diário da República, 1.ª série-A, de 13 de Agosto de 1993). Sobre o tema da liberdade sindical, com indicação de vasta jurisprudência constitucional, v. [nome], Constituição Portuguesa Anotada, t. i, Coimbra Editora, 2005, pp. 532-549 (anotação ao artigo 55.º). Do Conselho Consultivo, v., de entre outros, os pareceres n.os 27/87, de 9 de Março de 1989 (Diário da República, 2.ª série, n.º 223, de 27 de Setembro de 1989), 60/95, de 23 de Janeiro de 1997, 19/97, de 9 de Novembro de 2000 (Diário da República, 2.ª série, n.º 196, de 24 de Agosto de 2001), 73/98, de 9 de Março de 2000, e 74/99, de 9 de Novembro de 2000.
 
 (6) Aprovado, para ratificação, pela [Lei n.º 29/78](https://diariodarepublica.pt/dr/detalhe/lei/29-1978-426144), de 12 de Junho.
 
@@ -693,7 +695,7 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (10) Aprovadas, para ratificação, respectivamente, pela [Lei n.º 45/77](https://diariodarepublica.pt/dr/detalhe/lei/45-1977-250462), de 7 de Julho, pelo [Decreto-Lei n.º 45758](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45758-1964-577305), de 12 de Junho de 1964, e pela [Lei n.º 17/80](https://diariodarepublica.pt/dr/detalhe/lei/17-1980-471331), de 15 de Julho.
 
-(11) Mário Pinto, Direito do Trabalho, vol. i, Universidade Católica Editora, 1996, p. 181.
+(11) [nome], Direito do Trabalho, vol. i, Universidade Católica Editora, 1996, p. 181.
 
 (12) Até então, aplicaram-se à função pública, com as necessárias adaptações, as disposições do [Decreto-Lei n.º 215-B/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-1975-345089), mediante a edição de normas de natureza não legislativa.
 
@@ -703,13 +705,13 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (15) Ob. cit., pp. 146-147.
 
-(16) Citámos Luís Gonçalves da Silva, «Sujeitos colectivos», Estudos do Instituto de Direito do Trabalho, vol. iii, Almedina, 2002, pp. 287-388 [p. 294]. Este estudo encontra-se também publicado em Estudos de Homenagem ao Prof. Doutor Raúl Ventura, vol. ii, edição da Faculdade de Direito da Universidade de Lisboa, Coimbra Editora, 2003, pp. 899-990.
+(16) [nome], «Sujeitos colectivos», Estudos do Instituto de Direito do Trabalho, vol. iii, Almedina, 2002, pp. 287-388 [p. 294]. Este estudo encontra-se também publicado em Estudos de Homenagem ao Prof. [nome], vol. ii, edição da Faculdade de Direito da Universidade de Lisboa, Coimbra Editora, 2003, pp. 899-990.
 
-(17) Direito do Trabalho, 12.ª ed., Almedina, 2005, p. 670. Sobre os aspectos individuais e colectivos da liberdade sindical e seu conteúdo fundamental, v. Mário Pinto, ob. cit., pp. 181-190, Pedro Romano Martinez, Direito do Trabalho, 2.ª ed. (reformulada e adaptada ao Código do Trabalho), 2005, pp. 1025-1035, Mário Brochado Coelho, «A liberdade sindical e o quadro estatutário das associações sindicais», A Reforma do Código do Trabalho, org. Centro de Estudos Judiciários e Inspecção-Geral do Trabalho, Coimbra Editora, 2004, pp. 571-587, G. H. Camerlynck e Gérard Lyon-Caen, Droit du Travail, 9(e) édition, Dalloz, 1978, pp. 560-569, e M.-Carlos Palomeque López, Derecho Sindical Español, segunda edicion, Tecnos, 1988, pp. 110-117.
+(17) Direito do Trabalho, 12.ª ed., Almedina, 2005, p. 670. Sobre os aspectos individuais e colectivos da liberdade sindical e seu conteúdo fundamental, v. [nome], ob. cit., pp. 181-190, [nome], Direito do Trabalho, 2.ª ed. (reformulada e adaptada ao Código do Trabalho), 2005, pp. 1025-1035, [nome], «A liberdade sindical e o quadro estatutário das associações sindicais», A Reforma do Código do Trabalho, org. Centro de Estudos Judiciários e Inspecção-Geral do Trabalho, Coimbra Editora, 2004, pp. 571-587, [nome], Droit du Travail, 9(e) édition, Dalloz, 1978, pp. 560-569, e M.-[nome], Derecho Sindical Español, segunda edicion, Tecnos, 1988, pp. 110-117.
 
 (18) Ob. cit., p. 673.
 
-(19) António Monteiro Fernandes, ob. cit., p. 678.
+(19) [nome], ob. cit., p. 678.
 
 (20) Constituição da República Portuguesa Anotada, vol. i, 4.ª ed. revista, Coimbra Editora, 2007, p. 733.
 
@@ -721,15 +723,15 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (23) Designada por Lei Orgânica do Ministério Público, rectificada por declaração publicada no Diário da República, 1.ª série, n.º 263, de 14 de Novembro de 1986. Alterada pelas Leis n.os [2/90](https://diariodarepublica.pt/dr/detalhe/lei/2-1990-333792), de 20 de Janeiro, [23/92](https://diariodarepublica.pt/dr/detalhe/lei/23-1992-259066), de 20 de Agosto, [10/94](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), de 5 de Maio (rectificada pela [Declaração n.º 16/94](https://diariodarepublica.pt/dr/detalhe/declaracao/16-1994-524458), inserta no Diário da República, 1.ª série-A, n.º 279, de 3 de Dezembro de 1994), [33-A/96](https://diariodarepublica.pt/dr/detalhe/lei/33-a-1996-668095), de 26 de Agosto, [60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, que, de entre o mais, procedeu à alteração da sua designação para «Estatuto do Ministério Público» (rectificada pela Declaração n.º 20/98, inserta no Diário da República, 1.ª série-A, n.º 253, de 2 de Novembro de 1998), 42/2005, de 29 de Agosto, e 67/2007, de 31 de Dezembro.
 
-(24) Sobre o tema, v. Jorge Leite, «Magistratura do Ministério Público e liberdade sindical», Justiça, Boletim do Sindicato dos Magistrados do Ministério Público, n.º 4/88, Junho, pp. 39-43.
+(24) Sobre o tema, v. [nome], «Magistratura do Ministério Público e liberdade sindical», Justiça, Boletim do Sindicato dos Magistrados do Ministério Público, n.º 4/88, Junho, pp. 39-43.
 
 (25) Referimo-nos aos artigos 81.º, n.º 1, 87.º, n.º 3, 97.º e 102.º, n.º 2. O primeiro preceito não considera incompatível o desempenho do cargo de magistrado do Ministério Público com o exercício de «funções directivas em organizações representativas da magistratura do Ministério Público». O artigo 87.º, n.º 3, estabelece que não contam como faltas as que, até ao limite de quatro por mês, forem dadas no «exercício de funções directivas em organizações representativas da magistratura do Ministério Público». Os últimos preceitos consagram o direito de audição das «organizações representativas dos magistrados» na atribuição de um subsídio de fixação a magistrados que exerçam funções nas regiões autónomas e na fixação de um subsídio de compensação aos magistrados que não disponham de casa de habitação. Refira-se que na redacção originária da então designada Lei Orgânica do Ministério Público ([Lei n.º 47/86](https://diariodarepublica.pt/dr/detalhe/lei/47-1986-222422), de 15 de Outubro) se utilizava, nos preceitos correspondentes aos mencionados, a expressão «organizações sindicais», a qual foi substituída, na versão conferida pela [Lei n.º 60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, pela expressão, mais abrangente, «organizações representativas». Todavia, não existirão dúvidas de que as associações ou organizações sindicais dos magistrados constituem «organizações representativas» dos mesmos, encontrando-se, assim, abrangidas na previsão dos indicados preceitos.
 
 (26) Artigo 8.º, alínea h), da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975).
 
-(27) Jorge Leite, «O desempenho de funções sindicais e o expediente da suspensão do contrato», Revista de Direito e Economia, anos xvi a xix, 1990 a 1993, pp. 513-537 [519].
+(27) [nome], «O desempenho de funções sindicais e o expediente da suspensão do contrato», Revista de Direito e Economia, anos xvi a xix, 1990 a 1993, pp. 513-537 [519].
 
-(28) Jorge Leite, ob. cit., p. 520.
+(28) [nome], ob. cit., p. 520.
 
 (29) Aprovada, para ratificação, pelo [Decreto n.º 263/76](https://diariodarepublica.pt/dr/detalhe/decreto/263-1976-502787), de 8 de Abril.
 
@@ -737,25 +739,25 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (31) «O estatuto dos representantes dos trabalhadores em matéria de transferência e despedimento», Revista de Legislação e de Jurisprudência, ano 137.º, n.º 3948, Janeiro-Fevereiro de 2008, pp. 151-165 [152].
 
-(32) Mário Pinto, Pedro Furtado Martins e António Nunes de Carvalho, Glossário de Direito do Trabalho e Relações Industriais, Fundação Europeia para a Melhoria das Condições de Vida e de Trabalho, Universidade Católica Editora, 1996, p. 96-97.
+(32) [nome], [nome], Glossário de Direito do Trabalho e Relações Industriais, Fundação Europeia para a Melhoria das Condições de Vida e de Trabalho, Universidade Católica Editora, 1996, p. 96-97.
 
 (33) «Crédito remunerado para desempenho de funções sindicais», Questões Laborais, ano i, n.º 1, 1994, pp. 3-15 [4].
 
-(34) Jorge Leite, ob. e loc. cits. na nota anterior.
+(34) [nome], ob. e loc. cits. na nota anterior.
 
-(35) Idem, p. 5. Para Bernardo Lobo Xavier, o fundamento do crédito de tempo remunerado não estará tanto na liberdade sindical nem no facto de dela poder ser complemento, resultando tão-só de «uma opção legislativa no sentido de apoio ao sindicalismo, fazendo-se correr os encargos por conta das empresas» (ob. cit., p. 211). Sobre a natureza e caracterização do crédito de tempo remunerado, v. Jean-Maurice Verdier, Droit du Travail - Syndicats et Droit Syndical, tome 5, volume ii, Deuxième édition, Dalloz, pp. 296-302, M.-Carlos Palomeque López, Derecho Sindical Español, cit., p. 163, e Tomás Sala Franco, «El crédito de horas laborales retribuídas de los representantes de los trabajadores y de los funcionarios públicos», Poder Judicial, 2.ª época, n.º 36, Diciembre 1994, Consejo General del Poder Judicial, pp. 247-283. Estes direitos de crédito de horas ou de tempo remunerado, tal como o direito a faltas justificadas, entre outras, são designados por Alain Supiot como direitos de saque sociais: «direitos de saque porque o seu exercício depende de uma dupla condição: a constituição de uma 'provisão' suficiente e a decisão de a utilizar, por parte do seu titular. Direitos de saque sociais porque são sociais tanto a forma da sua constituição [...] como os seus objectivos (utilidade social)» (Alain Supiot e outros, Transformações do Trabalho e Futuro do Direito do Trabalho na Europa, Associação de Estudos Laborais (Perspectivas Laborais - I), Coimbra Editora, 2003, pp. 91-92.
+(35) Idem, p. 5. Para [nome], o fundamento do crédito de tempo remunerado não estará tanto na liberdade sindical nem no facto de dela poder ser complemento, resultando tão-só de «uma opção legislativa no sentido de apoio ao sindicalismo, fazendo-se correr os encargos por conta das empresas» (ob. cit., p. 211). Sobre a natureza e caracterização do crédito de tempo remunerado, v. [nome], Droit du Travail - Syndicats et Droit Syndical, tome 5, volume ii, Deuxième édition, Dalloz, pp. 296-302, M.-[nome], Derecho Sindical Español, cit., p. 163, e [nome], «El crédito de horas laborales retribuídas de los representantes de los trabajadores y de los funcionarios públicos», Poder Judicial, 2.ª época, n.º 36, Diciembre 1994, Consejo General del Poder Judicial, pp. 247-283. Estes direitos de crédito de horas ou de tempo remunerado, tal como o direito a faltas justificadas, entre outras, são designados por [nome] como direitos de saque sociais: «direitos de saque porque o seu exercício depende de uma dupla condição: a constituição de uma 'provisão' suficiente e a decisão de a utilizar, por parte do seu titular. Direitos de saque sociais porque são sociais tanto a forma da sua constituição [...] como os seus objectivos (utilidade social)» ([nome] e outros, Transformações do Trabalho e Futuro do Direito do Trabalho na Europa, Associação de Estudos Laborais (Perspectivas Laborais - I), Coimbra Editora, 2003, pp. 91-92.
 
 (36) Ibidem.
 
 (37) O tema do crédito de tempo remunerado é tratado também no parecer n.º 60/95.
 
-(38) Jorge Leite, «Crédito remunerado para desempenho de funções sindicais», Questões Laborais, cit., p. 7.
+(38) [nome], «Crédito remunerado para desempenho de funções sindicais», Questões Laborais, cit., p. 7.
 
-(39) Era este o regime que se previa no artigo 505.º, n.º 2, do Código do Trabalho de 2003, regulamentado no artigo 400.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 27 de Agosto, e que, presentemente, se encontra, nos mesmos moldes, condensado no artigo 468.º do actual Código do Trabalho. Como refere Luís Gonçalves da Silva, em comentário àquele artigo 505.º: «Compreende-se este duplo critério, uma vez que é preciso ter presente, por um lado, a dimensão das empresas por forma que se possa harmonizar a tutela da actividade sindical com a gestão empresarial; por outro, a actividade sindical deve atender também ao número de filiados, pois são muito diversas as exigências de um membro de uma direcção que tem, por exemplo, 10 000 filiados do que tem 100» (Pedro Romano Martinez, Luís Miguel Monteiro, Joana Vasconcelos, Pedro Madeira de Brito, Guilherme Dray e Luís Gonçalves da Silva, Código do Trabalho, anotado, 2.ª ed. revista, 2004, Almedina, 2004, p. 723).
+(39) Era este o regime que se previa no artigo 505.º, n.º 2, do Código do Trabalho de 2003, regulamentado no artigo 400.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 27 de Agosto, e que, presentemente, se encontra, nos mesmos moldes, condensado no artigo 468.º do actual Código do Trabalho. Como refere [nome], em comentário àquele artigo 505.º: «Compreende-se este duplo critério, uma vez que é preciso ter presente, por um lado, a dimensão das empresas por forma que se possa harmonizar a tutela da actividade sindical com a gestão empresarial; por outro, a actividade sindical deve atender também ao número de filiados, pois são muito diversas as exigências de um membro de uma direcção que tem, por exemplo, 10 000 filiados do que tem 100» ([nome], [nome], [nome], [nome], [nome], Código do Trabalho, anotado, 2.ª ed. revista, 2004, Almedina, 2004, p. 723).
 
 (40) Artigo 7.º dos estatutos do SMMP.
 
-(41) Sobre o exercício da actividade sindical na empresa pelos delegados sindicais, v. António Monteiro Fernandes, ob. cit., pp. 694-698.
+(41) Sobre o exercício da actividade sindical na empresa pelos delegados sindicais, v. [nome], ob. cit., pp. 694-698.
 
 (42) Publicados no Boletim do Trabalho e Emprego, n.º 26, de 15 de Julho de 2008.
 
@@ -771,17 +773,17 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (48) De 11 de Julho de 1991 (Diário da República, 2.ª série, n.º 218, de 21 de Setembro de 1992), em considerações retomadas no parecer n.º 79/92, de 1 de Abril de 1993.
 
-(x1) João Seabra, «Deontologia jurídica», Polis, Enciclopédia Verbo da Sociedade e do Estado, vol. 2, p. 106.
+(x1) [nome], «Deontologia jurídica», Polis, [nome] da Sociedade e do Estado, vol. 2, p. 106.
 
-(x2) António Quadros, op. cit. [«Algumas reflexões sobre a deontologia da comunicação social», Democracia e Liberdade, Abril-Maio de 1982], p. 16.
+(x2) [nome], op. cit. [«Algumas reflexões sobre a deontologia da comunicação social», Democracia e Liberdade, Abril-Maio de 1982], p. 16.
 
-(49) Armindo Saraiva Matias, «Códigos e normas de conduta», Direito Bancário - Actas do Congresso Comemorativo do 150.º Aniversário do Banco de Portugal, Revista da Faculdade de Direito da Universidade de Lisboa, Coimbra Editora, 1997, pp. 131-159 [p. 135].
+(49) [nome], «Códigos e normas de conduta», Direito Bancário - Actas do Congresso Comemorativo do 150.º Aniversário do Banco de Portugal, Revista da Faculdade de Direito da Universidade de Lisboa, Coimbra Editora, 1997, pp. 131-159 [p. 135].
 
 (50) Legalidade e Administração Pública - O Sentido da Vinculação Administrativa à Juridicidade, Almedina, 2003, p. 769.
 
 (51) Ibidem.
 
-(52) Paulo Otero, ob. cit., pp. 770-771. Sobre a noção, princípios gerais e níveis de vinculação dos códigos de conduta e sua em Portugal, v. Armindo Saraiva Matias, ob. cit., pp. 138 e segs.
+(52) [nome], ob. cit., pp. 770-771. Sobre a noção, princípios gerais e níveis de vinculação dos códigos de conduta e sua em Portugal, v. [nome], ob. cit., pp. 138 e segs.
 
 (53) [Parecer n.º 113/2005](https://diariodarepublica.pt/dr/detalhe/parecer/113-2005-1837930), de 16 de Fevereiro de 2006 (Diário da República, 2.ª série, n.º 128, de 5 de Julho de 2006).
 
@@ -791,7 +793,7 @@ Este parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral 
 
 (56) Frisado agora.
 
-Fernando José Matos Pinto Monteiro (com declaração de voto em anexo) - Manuel Pereira Augusto de Matos (relator) - José Luís Paquim Pereira Coutinho - Fernando Bento - António Leones Dantas - Maria Manuela Flores Ferreira - José David Pimentel Marcos - Alberto Esteves Remédio - Maria de Fátima da Graça Carvalho.
+[nome] (com declaração de voto em anexo) - [nome] (relator) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Declaração de voto
 
@@ -801,7 +803,7 @@ Não se pode esquecer que se está perante um sindicato de magistrados.
 
 Não se percebe assim como é possível defender a autonomia dos magistrados, estando o presidente do Sindicato vinculado aos deveres e dependência de funcionário que decorrem da lei.
 
-Por outro lado, o específico dever de correcção, que obriga o funcionário administrativo, parece colidir com a forma como a justificação das faltas tem sido feita. - Fernando José Matos Pinto Monteiro.
+Por outro lado, o específico dever de correcção, que obriga o funcionário administrativo, parece colidir com a forma como a justificação das faltas tem sido feita. - [nome].
 
 Este parecer foi homologado por despacho de S. Ex.ª o Ministro da Administração Interna de 30 de Outubro de 2009.
 

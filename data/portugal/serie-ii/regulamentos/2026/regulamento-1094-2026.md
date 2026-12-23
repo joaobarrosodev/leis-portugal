@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,7 +272,7 @@ g) A descrição de bens cedidos ao residente durante a durabilidade do contrato
 
 9 - Para efeitos de outorga do contrato, o Município será representado pelo Presidente da Câmara Municipal, sem prejuízo de eventual delegação de competências no Vereador com o Pelouro da Educação.
 
-###### Artigo 10.º — Saída da RUP
+###### Artigo 10.º — [nome]
 
 1 - A saída da RUP obedece aos seguintes procedimentos:
 

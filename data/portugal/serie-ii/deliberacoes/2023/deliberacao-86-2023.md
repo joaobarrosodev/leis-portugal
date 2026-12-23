@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 86/2023
 
-1 - Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., deliberou delegar na Chefe do Departamento de Acompanhamento de Investimento em Competitividade (DpCO) Maria de Fátima Rodrigues dos Santos, os poderes para a prática dos seguintes atos:
+1 - Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., deliberou delegar na Chefe do Departamento de Acompanhamento de Investimento em Competitividade (DpCO) [nome], os poderes para a prática dos seguintes atos:
 
 a) Celebrar contratos com incentivo aprovado até (euro)1.000.000,00;
 

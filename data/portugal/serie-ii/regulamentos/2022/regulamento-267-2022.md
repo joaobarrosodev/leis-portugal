@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ d) Casa do Idoso do Meio Rural de Faro II (CIMFARO II);
 
 e) Centro Cultural e Social de S. Martinho de Estoi;
 
-f) Centro Cultural e Social de St.ª Bárbara de Nexe;
+f) Centro Cultural e Social de St.ª [nome];
 
 g) Cruz Vermelha Portuguesa - Delegação de Faro/ Loulé;
 

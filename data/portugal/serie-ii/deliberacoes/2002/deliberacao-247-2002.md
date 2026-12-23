@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 247/2002
 
-Deliberação n.º 247/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Laboratórios Galderma, S. A., de harmonização das datas de autorização de introdução no mercado dos medicamentos Benzac 10(marca registada), gele, 100 mg/ml, AIM de 10 de Julho de 1998, Benzac(marca registada), solução cutânea, 100 mg/ml, AIM de 20 de Junho de 1989, Benzac 5(marca registada), gele, 50 mg/ml, AIM de 10 de Julho de 1998, Benzac 5(marca registada), solução cutânea, 50 mg/ml, AIM de 20 de Junho de 1989, Benzac Wash 10(marca registada), gele, 100 mg/g, AIM de 5 de Abril de 2000, e Benzac Wash 5(marca registada), gele, 50 mg/g, AIM de 8 de Dezembro de 1999, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos Benzac 10(marca registada), gele, 100 mg/g, e Benzac 5(marca registada), gele, 50 mg/g, até 10 de Abril de 2003, a qual será válida apenas até 10 de Maio de 2004. A empresa Laboratórios Galderma, S. A., deverá requerer outra renovação para todas as apresentações, nos termos do artigo 13.º citado, até 11 de Fevereiro de 2004, sob pena de caducidade.
+Deliberação n.º 247/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Laboratórios Galderma, S. A., de harmonização das datas de autorização de introdução no mercado dos medicamentos Benzac 10(marca registada), gele, 100 mg/ml, AIM de 10 de Julho de 1998, Benzac(marca registada), solução cutânea, 100 mg/ml, AIM de 20 de Junho de 1989, Benzac 5(marca registada), gele, 50 mg/ml, AIM de 10 de Julho de 1998, Benzac 5(marca registada), solução cutânea, 50 mg/ml, AIM de 20 de Junho de 1989, [nome] 10(marca registada), gele, 100 mg/g, AIM de 5 de Abril de 2000, e [nome] 5(marca registada), gele, 50 mg/g, AIM de 8 de Dezembro de 1999, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos Benzac 10(marca registada), gele, 100 mg/g, e Benzac 5(marca registada), gele, 50 mg/g, até 10 de Abril de 2003, a qual será válida apenas até 10 de Maio de 2004. A empresa Laboratórios Galderma, S. A., deverá requerer outra renovação para todas as apresentações, nos termos do artigo 13.º citado, até 11 de Fevereiro de 2004, sob pena de caducidade.
 
 25 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

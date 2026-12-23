@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração n.º 190/2012
 
-Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 18 de setembro de 2012, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Chaves, aprovou o mapa contendo a identificação das parcelas a expropriar constante da IT n.º I-000882-2012, de 5 de setembro de 2012, da Direção-Geral das Autarquias Locais, cuja expropriação, com caráter urgente, é necessária à execução dos "Acessos à Fundação Nadir Afonso", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.047.12/DMAJ, daquela Direção-Geral, onde podem ser consultados.
+Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 18 de setembro de 2012, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Chaves, aprovou o mapa contendo a identificação das parcelas a expropriar constante da IT n.º I-000882-2012, de 5 de setembro de 2012, da Direção-Geral das Autarquias Locais, cuja expropriação, com caráter urgente, é necessária à execução dos "Acessos à Fundação [nome]", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.047.12/DMAJ, daquela Direção-Geral, onde podem ser consultados.
 
 Mapa de parcelas
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Ao abrigo do disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepubli
 
 No n.º 3, alínea i), onde se lê:
 
-«3 - i) Jorge António Castela Rodrigues, [...]»
+«3 - i) [nome], [...]»
 
 deve ler-se:
 
-«3 - i) José António Castela Rodrigues, [...]»
+«3 - i) [nome], [...]»
 
 6 de julho de 2023. - A Secretária-Geral, Ana Pedroso.
 

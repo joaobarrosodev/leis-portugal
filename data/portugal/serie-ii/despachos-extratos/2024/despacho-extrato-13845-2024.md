@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Celebração de contratos de trabalho em funções públicas
 
-Por despacho da Reitora da Universidade dos Açores, de 4 de junho de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Duarte Nuno Toubarro Tiago, na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 4 de junho de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores, de 4 de junho de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor [nome], na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 4 de junho de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
-Por despacho da Reitora da Universidade dos Açores, de 16 de julho de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Sofia de Amaral Melo Calado, na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 2 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores, de 16 de julho de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome], na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 2 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
-Por despacho da Reitora da Universidade dos Açores, de 13 de agosto de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Nádia Patrícia da Silva Medeiros, na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 2 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores, de 13 de agosto de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome], na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 2 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
-Por despacho da Reitora da Universidade dos Açores, de 4 de setembro de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Raúl Silva Bettencourt, na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 5 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores, de 4 de setembro de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor [nome], na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 5 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
-Por despacho da Reitora da Universidade dos Açores, de 9 de setembro de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor José António Baptista Machado Soares, na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 9 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores, de 9 de setembro de 2024, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor [nome], na categoria de professor auxiliar da carreira docente universitária, do mapa de pessoal da Universidade dos Açores, com efeitos a 9 de setembro de 2024, na sequência de procedimento concursal. A remuneração corresponde ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
 9 de setembro de 2024. - A Administradora, Cíntia Ricardo Reis Machado.
 

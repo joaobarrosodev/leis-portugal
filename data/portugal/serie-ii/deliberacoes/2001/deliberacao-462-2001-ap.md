@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 462/2001 - AP. - O conselho de administração, nos termos da proposta do director clínico de 9 de Janeiro de 2001, deliberou nomear para responsáveis de serviço com funções de direcção, com efeitos a partir de 10 de Janeiro de 2001:
 
-Dr.ª Maria Teresa de Castro Rodrigues, assistente - fisiatria.
+Dr.ª [nome], assistente - fisiatria.
 
-Dr.ª Fernanda José Teixeira Leite, assistente - imuno-hemoterapia.
+Dr.ª [nome], assistente - imuno-hemoterapia.
 
-Dr.ª Maria Helena Barros de Oliveira Rocha Pereira, assistente graduada - bloco operatório.
+Dr.ª [nome], assistente graduada - bloco operatório.
 
-Dr.ª Maria Venília Carvalho Benta, assistente - consulta externa.
+Dr.ª [nome], assistente - consulta externa.
 
-Dr. José António Alexandrino Seabra - urgência.
+Dr. [nome] - urgência.
 
 5 de Fevereiro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

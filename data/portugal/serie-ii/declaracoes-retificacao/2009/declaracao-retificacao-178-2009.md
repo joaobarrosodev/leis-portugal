@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 178/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 1349/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1349-2009-3413507), publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, referente à Dra. Patrícia da Natividade Antunes Paiva, onde se lê "... com efeitos a partir da data da aceitação" deve ler-se "... com efeitos a partir de 22 de Dezembro de 2009 ..."
+Por ter saído com inexactidão o [Despacho (extracto) n.º 1349/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1349-2009-3413507), publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, referente à Dra. [nome], onde se lê "... com efeitos a partir da data da aceitação" deve ler-se "... com efeitos a partir de 22 de Dezembro de 2009 ..."
 
 15 de Janeiro de 2009. - A Administradora, Fernanda Cabanelas Antão.

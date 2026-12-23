@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 392/2000 (2.ª série)
 
-Edital n.º 392/2000 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 392/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto concurso documental, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, para recrutamento de dois assistentes do 1.º triénio para o subgrupo disciplinar de Ciências Económicas, área científica de Economia, caracterizada, designadamente, pelas disciplinas de Macroeconomia, Economia Monetária e Financeira e Economia e Desenvolvimento Regional, para a Escola Superior de Tecnologia e Gestão deste Instituto.
 

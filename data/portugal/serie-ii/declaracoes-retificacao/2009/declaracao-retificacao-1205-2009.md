@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2112632:por
 title: Declaração de Rectificação n.º 1205/2009
 short_title: null
-summary: Rectifica a declaração publicada no Diário da República, 2.ª série, n.º 75, de 17 de Abril de 2009, da Fundação Stela
-  e Oswaldo Bomfim (Fundação Bomfim)
+summary: Rectifica a declaração publicada no Diário da República, 2.ª série, n.º 75, de 17 de Abril de 2009, da Fundação [nome]
+  ([nome])
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Declaração de rectificação n.º 1205/2009
 
-Por ter saído com inexactidão a declaração respeitante ao registo dos estatutos da instituição particular de solidariedade social, a que se refere o acto n.º 301667161, respeitante à Fundação Stela e Oswaldo Bomfim (Fundação Bomfim), rectifica-se que onde se lê «Fundação Stela e Oswaldo Bonfim (Fundação Bonfim)» deve ler-se «Fundação Stela e Oswaldo Bomfim (Fundação Bomfim)».
+Por ter saído com inexactidão a declaração respeitante ao registo dos estatutos da instituição particular de solidariedade social, a que se refere o acto n.º [número], respeitante à Fundação [nome] ([nome]), rectifica-se que onde se lê «Fundação [nome] ([nome])» deve ler-se «Fundação [nome] ([nome])».
 
 27 de Abril de 2009. - Pelo Director-Geral, a Chefe de Secção, Palmira Marques.
 

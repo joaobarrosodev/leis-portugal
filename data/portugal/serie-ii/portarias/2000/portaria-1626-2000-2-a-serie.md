@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Portaria n.º 1626/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do quadro técnicos de manutenção de material e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD 17848587, Manuel José Moura Dias - 16,59.
+ASP OF AL GRAD [número], [nome] - 16,59.
 
-ASP OF AL GRAD 09709486, Jorge Paulo Vieira Silvestre - 14,40.
+ASP OF AL GRAD [número], [nome] - 14,40.
 
-ASP OF AL GRAD 09701983, Manuel Fernando Machado - 14,36.
+ASP OF AL GRAD [número], [nome] - 14,36.
 
-ASP OF AL GRAD 02831387, Rui Manuel Ferreira Lopes - 14,36.
+ASP OF AL GRAD [número], [nome] - 14,36.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

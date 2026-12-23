@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,24 +94,24 @@ validation:
 
 Manda o Chefe do Estado-Maior, ao abrigo do disposto da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), de acordo com o estipulado no n.º 1 do artigo 167.º e no n.º 2 do artigo 222.º do mesmo Estatuto e conforme o estabelecido no artigo 2.º da [Portaria n.º 1129/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1129-2000-599694), de 29 de Novembro, ingressar na classe de técnicos superiores navais os seguintes militares:
 
-913889, STEN GRAD Luís Miguel Nunes Glória Manuel;
+[número], [nome];
 
-804396, 2TEN FZ RC Gil Salvador Peso;
+[número], 2TEN FZ RC [nome];
 
-905789, STEN GRAD João Miguel Louro Marques;
+[número], [nome];
 
-9100401, 2TEN TSN RC Mara Lisa Miranda Saramago;
+[número], 2TEN TSN RC [nome];
 
-9102400, 2TEN TSN RC João Carlos Monteiro Gomes Nobre Rodrigues;
+[número], 2TEN TSN RC [nome];
 
-9101505, STEN TSN RC Sara Sofia Matias Reino;
+[número], [nome];
 
-9102405, STEN TSN RC Luís Alexandre do Carmo Cabrita Branco;
+[número], [nome];
 
 no posto de subtenente, a contar de 1 de Setembro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, ficando colocados no 1.º escalão do novo posto, tendo direito nos casos aplicáveis ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Conforme estipulado no n.º 4 do artigo 167.º do EMFAR, os segundos-tenentes RC ficam graduados no posto de segundo-tenente, sendo-lhes aplicável o previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 9100604, segundo-tenente da classe de técnicos superiores navais Rui Pedro Gonçalves de Deus.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], segundo-tenente da classe de técnicos superiores navais [nome].
 
 11 de Novembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

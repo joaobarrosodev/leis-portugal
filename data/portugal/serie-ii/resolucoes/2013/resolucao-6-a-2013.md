@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:67145396:por
-  label: Demitida Maria Isabel de Jesus da Silva Marques Vicente, nomeada pela presente, pelo(a) Resolução n.º 29/2015 - Diário
-    da República n.º 87/2015, Série II de 2015-05-06
+  label: '[nome], nomeada pela presente, pelo(a) Resolução n.º 29/2015 - Diário da República n.º 87/2015, Série II de 2015-05-06'
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/29-2015-67145396
   date: '2015-05-06'
 - type: cites
@@ -156,7 +157,7 @@ Assim:
 
 Nos termos do n.º 1 do artigo 6.º dos Estatutos da CP - Comboios de Portugal, E.P.E., aprovados pelo [Decreto-Lei n.º 137-A/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-a-2009-140549), de 12 de junho, alterado pelo [Decreto-Lei n.º 59/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2012-553461), de 14 de março, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 -Nomear, sob proposta dos Ministros de Estado e das Finanças e da Economia e do Emprego, para o triénio 2013-2015, Manuel Tomás Cortez Rodrigues Queiró, Cristina Maria dos Santos Pinto Dias, Maria Isabel de Jesus da Silva Marques Vicente e Maria João Semedo Carmelo Rosa Calado Lopes, respetivamente, para os cargos de presidente, vice-presidente e vogais do conselho de administração do CP - Comboios de Portugal, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 -Nomear, sob proposta dos Ministros de Estado e das Finanças e da Economia e do Emprego, para o triénio 2013-2015, [nome], [nome], [nome], respetivamente, para os cargos de presidente, vice-presidente e vogais do conselho de administração do CP - Comboios de Portugal, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 2 -Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -168,7 +169,7 @@ I - Presidente
 
 1 -Dados Pessoais:
 
-Nome: Manuel Tomás Cortez Rodrigues Queiró
+Nome: [nome]
 
 Ano Nascimento: 1954
 
@@ -196,7 +197,7 @@ II - Vice-Presidente
 
 1-Dados Pessoais:
 
-Nome: Cristina Maria dos Santos Pinto Dias
+Nome: [nome]
 
 Ano Nascimento: 1966
 
@@ -236,7 +237,7 @@ III- Vogal
 
 1-Dados Pessoais:
 
-Nome: Maria Isabel de Jesus da Silva Marques Vicente
+Nome: [nome]
 
 Ano Nascimento: 1953
 
@@ -278,7 +279,7 @@ IV - Vogal
 
 1-Dados Pessoais:
 
-Nome: Maria João Semedo Carmelo Rosa Calado Lopes
+Nome: [nome]
 
 Ano Nascimento: 1946
 

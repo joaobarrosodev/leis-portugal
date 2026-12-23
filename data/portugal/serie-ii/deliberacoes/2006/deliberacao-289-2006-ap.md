@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 289/2006 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 17 de Janeiro de 2006:
 
-Dr.ª Cristina Maria Anjos Fernandes Dinis - nomeada definitivamente assessora da carreira técnica superior de saúde (ramo farmácia), com efeitos a 17 de Janeiro de 2006, precedendo concurso, a que corresponde o escalão 1, índice 160. A candidata considera-se exonerada da anterior categoria à data da produção dos efeitos da presente nomeação.
+Dr.ª [nome] - nomeada definitivamente assessora da carreira técnica superior de saúde (ramo farmácia), com efeitos a 17 de Janeiro de 2006, precedendo concurso, a que corresponde o escalão 1, índice 160. A candidata considera-se exonerada da anterior categoria à data da produção dos efeitos da presente nomeação.
 
 17 de Janeiro de 2006. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

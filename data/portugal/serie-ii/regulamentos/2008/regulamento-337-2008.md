@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Proposta de alteração na sinalização de trânsito para a freguesia da Vila d
 
 Santa Catarina
 
-1 - Rua do Século XXI, junto à rotunda que liga Estrada Nacional 360 e Av. da Igreja.
+1 - Rua do Século XXI, junto à rotunda que liga Estrada [morada] e Av. da Igreja.
 
 a) Colocação de um sinal "C3b - Transito proibido a veículos pesados". Justificação: A Rua do Moinho, sendo uma rua larga de inicio vai-se tornando muito estreita, onde se torna impossível a circulação de veículos pesados, que sempre que por engano por ali transitam, são obrigados a recorrer à manobra de marcha a trás.
 
@@ -112,7 +114,7 @@ Visibilidade no sentido de Santa Catarina.
 
 Tendo em conta que o sinal de Cedência de passagem, tem a mesma eficácia do sinal de STOP, no que respeita à prioridade de passagem, mas não obriga à paragem, quando desnecessária.
 
-3 - Cruzamento das Rua 16 de Agosto, Rua da Índia e Estrada 360
+3 - Cruzamento das Rua 16 de Agosto, Rua [morada]
 
 a) Colocação de uma rotunda em substituição do triângulo existente.
 
@@ -280,13 +282,13 @@ a) Transformação em via de sentido único e consequente colocação de um sina
 
 Casal da Marinha
 
-1 - Rua Y94, entroncamento com a Rua Principal
+1 - Rua [morada], entroncamento com a Rua Principal
 
 a) Colocação de um sinal "C1 - Sentido proibido"
 
 Justificação:
 
-A Rua Y94, com cerca de 60 metros de comprimento e três metros de largura, é feito nos dois sentidos. Nesta rua existe uma pecuária e só tem uma moradora. Sempre que um veículo pesado entra naquela rua e se encontra com outro veículo, ainda que ligeiro, transitando em sentido contrário, toma-se necessário que um dos veículos proceda à manobra de marcha atrás, o que além de difícil é sempre perigoso.
+A Rua [morada], com cerca de 60 metros de comprimento e três metros de largura, é feito nos dois sentidos. Nesta rua existe uma pecuária e só tem uma moradora. Sempre que um veículo pesado entra naquela rua e se encontra com outro veículo, ainda que ligeiro, transitando em sentido contrário, toma-se necessário que um dos veículos proceda à manobra de marcha atrás, o que além de difícil é sempre perigoso.
 
 Tendo em conta que a única moradora da rua deseja que a mesma apenas tenha um sentido de trânsito.
 

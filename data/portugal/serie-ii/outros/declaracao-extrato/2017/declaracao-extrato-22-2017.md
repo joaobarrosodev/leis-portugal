@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,7 +425,7 @@ Espaços de desenvolvimento turístico;
 
 Espaços de equipamento;
 
-Espaço urbano e urbanizável identificado na Planta Síntese da Albufeira do Pisco
+Espaço urbano e urbanizável identificado na Planta Síntese da Albufeira [nome]
 
 Espaço rural subdividido em:
 
@@ -481,7 +483,7 @@ Espaços-canais.
 
 4 - ...
 
-5 - No espaço urbano e urbanizável identificado na Planta Síntese da Albufeira do Pisco as ações permitidas devem ser compatíveis com as admissíveis no Capítulo VIII - Albufeira de águas públicas de Santa Águeda e Pisco.
+5 - No espaço urbano e urbanizável identificado na Planta Síntese da Albufeira [nome] as ações permitidas devem ser compatíveis com as admissíveis no Capítulo VIII - Albufeira de águas públicas de Santa Águeda e Pisco.
 
 #### Secção II — Áreas urbanas
 
@@ -895,7 +897,7 @@ ii) Área de intervenção específica do Ponsul.
 
 2 - Os arraiais considerados neste Regulamento são os seguidamente elencados, estando devidamente identificados na planta de síntese:
 
-a) Arraial do Couto do Javiel;
+a) [nome];
 
 b) Arraial dos Pardinhos;
 
@@ -1305,7 +1307,7 @@ Monumentos nacionais:
 
 Cruzeiro de Castelo Branco Largo de São João, Castelo Branco (Decreto de 16 de junho de 1910);
 
-Paço Episcopal, Rua de Bartolomeu da Costa, Castelo Branco (Decreto de 16 de junho de 1910);
+[nome], Rua de Bartolomeu da Costa, Castelo Branco (Decreto de 16 de junho de 1910);
 
 Imóveis de interesse público:
 
@@ -1357,7 +1359,7 @@ Palácio do século XVIII, Rua dos Cavaleiros, 23;
 
 Castelo de Castelo Branco;
 
-Inscrição Máximo da Mata.
+Inscrição [nome].
 
 ###### Artigo 23.º — Edifícios públicos
 
@@ -1395,7 +1397,7 @@ Espaços de desenvolvimento turístico;
 
 Espaços de equipamento;
 
-Espaço urbano e urbanizável identificado na Planta Síntese da Albufeira do Pisco
+Espaço urbano e urbanizável identificado na Planta Síntese da Albufeira [nome]
 
 Espaço rural subdividido em:
 
@@ -1483,7 +1485,7 @@ Outras áreas urbanas;
 
 Área urbanizável de Cebolais/Retaxo.
 
-5 - No espaço urbano e urbanizável identificado na Planta Síntese da Albufeira do Pisco as ações permitidas devem ser compatíveis com as admissíveis no Capítulo VIII - Albufeira de águas públicas de Santa Águeda e Pisco.
+5 - No espaço urbano e urbanizável identificado na Planta Síntese da Albufeira [nome] as ações permitidas devem ser compatíveis com as admissíveis no Capítulo VIII - Albufeira de águas públicas de Santa Águeda e Pisco.
 
 ###### Artigo 29.º — Perímetro Urbano de Castelo Branco
 
@@ -1511,7 +1513,7 @@ Quinta do Dr. Beirão, publicado no Diário da República, 2.ª série, n.º 109
 
 Quinta da Pipa, publicado no Diário da República, 2.ª série, n.º 74, de 28 de março de 1992;
 
-Quinta das Violetas/Dr. Mota publicado no Diário da República, 2.ª série, n.º 47, de 25 de fevereiro de 1992;
+Quinta das Violetas/Dr. [nome] publicado no Diário da República, 2.ª série, n.º 47, de 25 de fevereiro de 1992;
 
 Auto-Mecânica da Beira, publicado no Diário da República, 2.ª série, n.º 133, de 9 de junho de 1992;
 
@@ -2325,7 +2327,7 @@ ii) Área de intervenção específica do Ponsul.
 
 2 - Os arraiais considerados neste Regulamento são os seguidamente elencados, estando devidamente identificados na planta de síntese:
 
-a) Arraial do Couto do Javiel;
+a) [nome];
 
 b) Arraial dos Pardinhos;
 

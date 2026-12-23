@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 11/2006 (2.ª série)
 
-Edital n.º 11/2006 (2.ª série). - 1 - Em conformidade com os artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso de provas públicas para recrutamento de um professor-adjunto, da área científica de Enfermagem na Comunidade, para a Escola Superior de Saúde Dr. Lopes Dias, do Instituto Politécnico de Castelo Branco.
+Edital n.º 11/2006 (2.ª série). - 1 - Em conformidade com os artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso de provas públicas para recrutamento de um professor-adjunto, da área científica de Enfermagem na Comunidade, para a Escola Superior de Saúde Dr. [nome], do Instituto Politécnico de Castelo Branco.
 
 2 - O concurso é válido apenas para o lugar mencionado, caducando com o seu preenchimento.
 
@@ -126,20 +128,20 @@ g) Cinco exemplares do estudo a que se refere a alínea b) do n.º 1 do artigo 2
 
 9 - O júri do concurso terá a constituição que a seguir se refere:
 
-Presidente - Carlos Manuel Leitão Maia, professor-coordenador, director da Escola Superior de Saúde Dr. Lopes Dias, Castelo Branco.
+Presidente - [nome], professor-coordenador, director da Escola Superior de Saúde Dr. [nome], Castelo Branco.
 
 Vogais efectivos:
 
-José Manuel Preto Ribeiro, professor-oordenador da Escola Superior de Saúde Dr. Lopes Dias, Castelo Branco.
+[nome], professor-oordenador da Escola Superior de Saúde Dr. [nome], Castelo Branco.
 
-Maria Filomena Carrajola Marques de Oliveira Martins, professora-adjunta da Escola Superior de Saúde de Portalegre.
+[nome], professora-adjunta da Escola Superior de Saúde de Portalegre.
 
-Maria do Céu Antunes Martins, professora-adjunta da Escola Superior de Saúde Dr. Lopes Dias, Castelo Branco.
+[nome], professora-adjunta da Escola Superior de Saúde Dr. [nome], Castelo Branco.
 
 Vogais suplentes:
 
-Maria Vitória Glória Casas Novas, professora-adjunta da Escola Superior de Enfermagem de Évora.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Évora.
 
-Maria Manuela Narciso Pereira Gonçalves, professora-adjunta da Escola Superior de Saúde de Beja.
+[nome], professora-adjunta da Escola Superior de Saúde de Beja.
 
 12 de Dezembro de 2005. - A Presidente, Ana Maria Batista Oliveira Dias Malva Vaz.

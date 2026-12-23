@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -336,6 +338,6 @@ São revogadas todas as anteriores disposições que regulem sobre a matéria do
 
 O presente regulamento entra em vigor no dia 01 de outubro, exceto o n.º 1 do artigo 5.º, o artigo 6.º, e outras disposições que prevejam um período semanal de trabalho de quarenta horas e diário de oito horas, as quais entrarão em vigor no início da vigência do diploma legal que altera o período normal de trabalho dos trabalhadores em funções públicas para aqueles limites.
 
-16 de outubro de 2013. - O Membro do Conselho de Gestão, Prof. Miguel de Ayala Botto.
+16 de outubro de 2013. - O Membro do Conselho de Gestão, Prof. [nome].
 
 207326989

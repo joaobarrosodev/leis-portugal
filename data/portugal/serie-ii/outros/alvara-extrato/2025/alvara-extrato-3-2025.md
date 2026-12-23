@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -106,11 +108,11 @@ Ordem do Mérito
 
 Comendador
 
-Horácio Carvalho Pereira.
+[nome].
 
 Oficial
 
-Chefe coordenador Carlos Manuel Serrasqueiro Rito.
+Chefe coordenador [nome].
 
 Por alvará de 22 de janeiro de 2025:
 
@@ -140,7 +142,7 @@ Ordem do Infante D. Henrique
 
 Grande-Oficial
 
-Dr. Vasco Ilídio Alves Cordeiro.
+Dr. [nome].
 
 Por alvará de 6 de janeiro de 2025:
 
@@ -148,23 +150,23 @@ Ordem do Infante D. Henrique
 
 Dama
 
-Dr.ª Maria José Barbosa Pinto Bull Guimarães.
+Dr.ª [nome].
 
-Dr.ª Sara Cristina Rosinha Fernandes dos Santos.
+Dr.ª [nome].
 
 Ordem do Mérito
 
 Oficial
 
-Mestre Carla Marisa do Amaral Correia de Brito.
+Mestre [nome].
 
-Clara Maria Lopes Franco.
+[nome].
 
-Helena Beatriz Miranda Maurício Rebelo.
+[nome].
 
-Mónica Alexandra de Sousa Almeida
+[nome]
 
-Teresa Maria de Mira Villas-Boas Potes.
+[nome].
 
 Por alvará de 12 de dezembro de 2024:
 
@@ -172,7 +174,7 @@ Ordem de Camões
 
 Grã-Cruz
 
-Prof. Doutor António Manuel Seixas Sampaio da Nóvoa.
+Prof. [nome].
 
 Por alvará de 25 de novembro de 2024:
 
@@ -180,7 +182,7 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Dr. António Luís Santos da Costa.
+Dr. [nome].
 
 Por alvará de 19 de novembro de 2024:
 
@@ -188,7 +190,7 @@ Ordem da Liberdade
 
 Comendador
 
-Dr. António José Santinho Pacheco.
+Dr. [nome].
 
 Por alvará de 18 de outubro de 2024:
 
@@ -196,7 +198,7 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Procuradora-Geral Adjunta Lucília Maria das Neves Franco Morgadinho Gago.
+[nome].
 
 Por alvará de 24 de julho de 2024:
 
@@ -204,7 +206,7 @@ Ordem da Liberdade
 
 Comendador
 
-Capitão Eugénio Rodrigues Aresta, a título póstumo.
+[nome], a título póstumo.
 
 Por alvará de 1 de julho de 2024:
 
@@ -212,4 +214,4 @@ Ordem da Liberdade
 
 Oficial
 
-Sargento-Chefe Hermenegildo Manuel Almeida Marques, a título póstumo.
+Sargento-Chefe [nome], a título póstumo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,21 +164,21 @@ Assim, nos termos e ao abrigo do disposto nos n.os 3 e 4 do artigo 14.º e no ar
 
 a) Como membros efetivos:
 
-i) Rita Domingues dos Santos da Cunha Leal, membro da Unidade Técnica de Acompanhamento de Projetos e que assumirá as funções de presidente do júri;
+i) [nome], membro da Unidade Técnica de Acompanhamento de Projetos e que assumirá as funções de presidente do júri;
 
-ii) Luís Miguel Silva Brandão, membro da Unidade Técnica de Acompanhamento de Projetos, indicado pelo coordenador da Unidade Técnica;
+ii) [nome], membro da Unidade Técnica de Acompanhamento de Projetos, indicado pelo coordenador da Unidade Técnica;
 
-iii) Inês Rodrigues Esteves Teixeira da Silva Marques, membro da Unidade Técnica de Acompanhamento de Projetos, indicada pelo coordenador da Unidade Técnica;
+iii) [nome], membro da Unidade Técnica de Acompanhamento de Projetos, indicada pelo coordenador da Unidade Técnica;
 
-iv) João Carlos Ligorne Pereira Fernandes, colaborador da Infraestruturas de Portugal, S. A., indicado pelo Secretário de Estado Adjunto e das Infraestruturas;
+iv) [nome], colaborador da Infraestruturas de Portugal, S. A., indicado pelo Secretário de Estado Adjunto e das Infraestruturas;
 
-v) Helena Isabel Andrade de Matos, colaboradora da Infraestruturas de Portugal, S. A., indicada pelo Secretário de Estado Adjunto e das Infraestruturas;
+v) [nome], colaboradora da Infraestruturas de Portugal, S. A., indicada pelo Secretário de Estado Adjunto e das Infraestruturas;
 
 b) Como membros suplentes:
 
-i) Hong Cheng Leong, membro da Unidade Técnica de Acompanhamento de Projetos, indicado pelo coordenador da Unidade Técnica;
+i) [nome], membro da Unidade Técnica de Acompanhamento de Projetos, indicado pelo coordenador da Unidade Técnica;
 
-ii) Maria Margarida Rico Dourado Baptista Veloso, colaboradora da Infraestruturas de Portugal, S. A., indicada pelo Secretário de Estado Adjunto e das Infraestruturas.
+ii) [nome], colaboradora da Infraestruturas de Portugal, S. A., indicada pelo Secretário de Estado Adjunto e das Infraestruturas.
 
 4 - O presente despacho produz efeitos no dia da sua assinatura.
 

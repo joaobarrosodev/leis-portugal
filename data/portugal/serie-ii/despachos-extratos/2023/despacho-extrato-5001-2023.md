@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ validation:
 
 Tendo sido nomeada Inspetora-Geral da Autoridade para as Condições do Trabalho (ACT), cargo de direção superior de 1.º grau, pelo [Despacho n.º 12614/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12614-2022-202753552), de 18 de outubro, publicado no Diário da República, 2.ª série, n.º 209, de 28 de outubro, e por forma a assegurar o normal funcionamento desta Autoridade, nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, conjugados com os n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o n.º 2 do artigo 4.º do Decreto Regulamentar 47/2012, de 31 de julho, atento o disposto na alínea f) do n.º 1 do artigo 14.º e, igualmente, o artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprova o Código dos Contratos Públicos (CCP), todos os diplomas na sua redação atual, delego nos dirigentes em funções nos serviços da ACT, no âmbito das respetivas unidades orgânicas, as competências indicadas nos pontos seguintes, sem prejuízo do poder de avocação:
 
-1 - No Diretor de Serviços de Apoio à Gestão, Nelson Lourenço, com a faculdade de subdelegação, as seguintes competências:
+1 - No Diretor de Serviços de Apoio à Gestão, [nome], com a faculdade de subdelegação, as seguintes competências:
 
 1.1 - Decidir a contratação e autorizar a realização das despesas inerentes aos contratos de locação e aquisição de bens e serviços e empreitadas de obras públicas até ao limite de (euro) 30.000,00 (trinta mil euros), bem como, relativamente a esses contratos, as demais competências atribuídas pelo CCP ao órgão competente para a decisão de contratar;
 
@@ -183,7 +185,7 @@ Tendo sido nomeada Inspetora-Geral da Autoridade para as Condições do Trabalho
 
 1.20 - Autorizar relativamente ao pessoal afeto à Direção de Serviços de Apoio à Gestão, a condução de viaturas por trabalhadores não abrangidos por permissão genérica de condução, nos termos dos n.os 1 e 2 do artigo 2.º do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro.
 
-2 - Na Diretora de Serviços da Direção de Serviços para a Promoção da Segurança e Saúde no Trabalho, Paula Cristina Oliveira de Sousa, com a faculdade de subdelegação, as seguintes competências:
+2 - Na Diretora de Serviços da Direção de Serviços para a Promoção da Segurança e Saúde no Trabalho, [nome], com a faculdade de subdelegação, as seguintes competências:
 
 2.1 - Relativamente ao pessoal afeto à Direção de Serviços para a Promoção da Segurança e Saúde no Trabalho, autorizar as deslocações em serviço no território nacional em transporte fornecido pelos serviços, de acordo com o Regulamento de Uso e Gestão dos Veículos afetos à ACT em vigor;
 
@@ -205,13 +207,13 @@ Tendo sido nomeada Inspetora-Geral da Autoridade para as Condições do Trabalho
 
 2.10 - A verificação prévia da conformidade das qualificações profissionais e autorização para o exercício da profissão de Técnico e de Técnico Superior de Segurança no Trabalho, no caso de declaração prévia à deslocação de nacional de Estado membro da União Europeia ou de Estado não-membro da União Europeia que seja signatário do Acordo sobre o Espaço Económico Europeu, nos termos da [Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779), de 4 de março, e na Portaria n.º 55/2012, de 9 de março.
 
-3 - Na Diretora de Serviços de Apoio à Atividade Inspetiva, Ernestina da Conceição Cancelino da Silva, com a faculdade de subdelegação;
+3 - Na Diretora de Serviços de Apoio à Atividade Inspetiva, [nome], com a faculdade de subdelegação;
 
-No Chefe de Divisão da Divisão de Auditoria e Assuntos Jurídicos, Armando Machado Oliveira.
+No Chefe de Divisão da Divisão de Auditoria e Assuntos Jurídicos, [nome].
 
-Na Chefe de Divisão da Divisão de Informação e Documentação, Maria Paula Lopes Sabino Flor Dias;
+Na Chefe de Divisão da Divisão de Informação e Documentação, [nome];
 
-Na Chefe de Divisão da Divisão de Relações Internacionais, Cláudia dos Santos Matos.
+Na Chefe de Divisão da Divisão de Relações Internacionais, [nome].
 
 3.1 - Autorizar, relativamente ao pessoal afeto às respetivas unidades orgânicas, as deslocações em serviço no território nacional em transporte fornecido pelos serviços, de acordo com o Regulamento de Uso e Gestão dos Veículos afetos à ACT em vigor;
 
@@ -229,61 +231,61 @@ Na Chefe de Divisão da Divisão de Relações Internacionais, Cláudia dos Sant
 
 3.8 - Autorizar relativamente ao pessoal afeto às respetivas unidades orgânicas, a condução de viaturas por trabalhadores não abrangidos por permissão genérica de condução, nos termos dos n.os 1 e 2 do artigo 2.º do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro.
 
-4 - No Diretor do Centro Local do Ave, Alexandre de Aguiar Berbereia Costa;
+4 - No Diretor do Centro Local do Ave, [nome];
 
-Na Diretora do Centro Local do Nordeste Transmontano, Luísa Maria Alves Guerreiro;
+Na Diretora do Centro Local do Nordeste Transmontano, [nome];
 
-Na Diretora do Centro Local do Grande Porto, Maria Luísa Marçal Monteiro de Carvalho;
+Na Diretora do Centro Local do Grande Porto, [nome];
 
-Na Diretora do Centro Local de Entre Douro e Vouga, Vanda Lia de Oliveira Amado Caramelo;
+Na Diretora do Centro Local de Entre Douro e Vouga, [nome];
 
-No Diretor do Centro Local do Alto Minho, Joaquim José Jorge da Silva;
+No Diretor do Centro Local do Alto Minho, [nome];
 
-No Diretor do Centro Local do Douro, José Manuel Pinto Fernandes;
+No Diretor do Centro Local do Douro, [nome];
 
-Na Diretora do Centro Local do Baixo Vouga, Maria Manuela Correia Moreira;
+Na Diretora do Centro Local do Baixo Vouga, [nome];
 
-Na Diretora do Centro Local da Beira Interior, Corina Barreiros Farias;
+Na Diretora do Centro Local da Beira Interior, [nome];
 
-No Diretor do Centro Local do Mondego, Pedro António Soares Marques da Costa;
+No Diretor do Centro Local do Mondego, [nome];
 
-Na Diretora do Centro Local da Beira Alta, Maria de Fátima dos Santos Palos;
+Na Diretora do Centro Local da Beira Alta, [nome];
 
-Na Diretora do Centro Local do Lis, Catarina do Anjo Ganhão Sardinha;
+Na Diretora do Centro Local do Lis, [nome];
 
-Na Diretora do Centro Local da Lezíria e Médio Tejo, Teresa Paula Infante Carreira Manhoso;
+Na Diretora do Centro Local da Lezíria e Médio Tejo, [nome];
 
-Na Diretora do Centro Local de Lisboa Oriental, Maria Isabel Fonseca Monteiro Pinheiro Lima;
+Na Diretora do Centro Local de Lisboa Oriental, [nome];
 
-No Diretor do Centro Local de Lisboa Ocidental, Luís Eduardo Minga Jerónimo;
+No Diretor do Centro Local de Lisboa Ocidental, [nome];
 
-No Diretor do Centro Local do Oeste, Vítor Manuel Araújo Bernardo;
+No Diretor do Centro Local do Oeste, [nome];
 
-No Diretor do Centro Local da Península de Setúbal, Jorge Manuel Maurício Pinhal;
+No Diretor do Centro Local da Península de Setúbal, [nome];
 
-Na Diretora do Centro Local do Alentejo Central, Ana Isabel Respeita Canejo Machado;
+Na Diretora do Centro Local do Alentejo Central, [nome];
 
-No Diretor do Centro Local do Alto Alentejo, David João Cardoso Namorado Neves;
+No Diretor do Centro Local do Alto Alentejo, [nome];
 
-No Diretor do Centro Local de Portimão, Carlos Manuel Simões da Costa Montemor;
+No Diretor do Centro Local de Portimão, [nome];
 
-No Subdiretor da Unidade Local de Braga, Emanuel José Cortes Gomes;
+No Subdiretor da Unidade Local de Braga, [nome];
 
-Na Subdiretora da Unidade Local de Penafiel, Maria Isabel Amorim Gaspar Jorge Vieira;
+Na Subdiretora da Unidade Local de Penafiel, [nome];
 
-No Subdiretor da Unidade Local da Covilhã, Luís Alberto da Conceição Moreira;
+No Subdiretor da Unidade Local da Covilhã, [nome];
 
-Na Subdiretora da Unidade Local de Viseu, Anabela Marques Ferreira;
+Na Subdiretora da Unidade Local de Viseu, [nome];
 
-Na Subdiretora da Unidade Local de Vila Franca de Xira, Ana Patrícia Duarte Machado;
+Na Subdiretora da Unidade Local de Vila Franca de Xira, [nome];
 
-No Subdiretor da Unidade Local do Barreiro, Gonçalo Manuel Pinto Basto San Miguel;
+No Subdiretor da Unidade Local do Barreiro, [nome];
 
-No Subdiretor da Unidade Local de Setúbal, Mário Rui Almeida e Costa;
+No Subdiretor da Unidade Local de Setúbal, [nome];
 
-No Subdiretor da Unidade Local do Litoral e Baixo Alentejo, Carlos Manuel da Fonseca Graça;
+No Subdiretor da Unidade Local do Litoral e Baixo Alentejo, [nome];
 
-Na Subdiretora da Unidade Local de Faro, Maria de Fátima Queijo Fragoso;
+Na Subdiretora da Unidade Local de Faro, [nome];
 
 4.1 - Autorizar as deslocações em serviço, dentro das respetivas áreas de jurisdição, em transporte fornecido pelos serviços, de acordo com o Regulamento de Uso e Gestão dos Veículos afetos à ACT em vigor;
 
@@ -317,11 +319,11 @@ Na Subdiretora da Unidade Local de Faro, Maria de Fátima Queijo Fragoso;
 
 6 - Consideram-se ratificados todos os atos entretanto praticados que se incluam no âmbito da presente delegação de competências.
 
-7 - Consideram-se ainda ratificados todos os atos praticados pela anterior dirigente da Unidade Local de Faro, Maria Teresa Beltran Garrido Costa Marques, até 31 de outubro de 2022, que se incluam no âmbito do ponto 4 da presente delegação de competências.
+7 - Consideram-se ainda ratificados todos os atos praticados pela anterior dirigente da Unidade Local de Faro, [nome], até 31 de outubro de 2022, que se incluam no âmbito do ponto 4 da presente delegação de competências.
 
-8 - Consideram-se ainda ratificados todos os atos praticados pela anterior Diretora de Serviços de Apoio à Gestão, Maria Zélia Moutinho Mendes dos Santos, até 31 de janeiro de 2023, que se incluam no âmbito do ponto 1 da presente delegação de competências.
+8 - Consideram-se ainda ratificados todos os atos praticados pela anterior Diretora de Serviços de Apoio à Gestão, [nome], até 31 de janeiro de 2023, que se incluam no âmbito do ponto 1 da presente delegação de competências.
 
-9 - Consideram-se ainda ratificados todos os atos praticados pelo anterior Chefe da Divisão de Auditoria e Assuntos Jurídicos, Nelson Lourenço, até 31 de janeiro de 2023, que se incluam no âmbito do ponto 3 da presente delegação de competências.
+9 - Consideram-se ainda ratificados todos os atos praticados pelo anterior Chefe da Divisão de Auditoria e Assuntos Jurídicos, [nome], até 31 de janeiro de 2023, que se incluam no âmbito do ponto 3 da presente delegação de competências.
 
 10 de abril de 2023. - A Inspetora-Geral da ACT, Maria Fernanda Ferreira Campos.
 

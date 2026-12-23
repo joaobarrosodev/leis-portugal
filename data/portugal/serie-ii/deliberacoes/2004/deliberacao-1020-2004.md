@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Deliberação n.º 1020/2004. - Por deliberação do conselho de administração
 
 Enfermeiros-chefes:
 
-Camilo Saraiva Meneses Areias.
+[nome].
 
-Maria Manuela Vieira Martins Borges.
+[nome].
 
 26 de Julho de 2004:
 
 Enfermeira especialista:
 
-Elisabete Conde Pinto Moura.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

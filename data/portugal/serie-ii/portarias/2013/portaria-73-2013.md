@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2915088:por
 title: Portaria n.º 73/2013
 short_title: null
-summary: Passagem à situação de reserva do MGEN COG NIM 02007474 Luís Jorge Almeida Duarte
+summary: Passagem à situação de reserva do MGEN COG NIM [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 73/2013
 
-Manda o Chefe do Estado-Maior do Exército que o MGEN COG NIM 02007474 Luís Jorge Almeida Duarte, transite para a situação de reserva nos termos da alínea a) do n.º 1 do Artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 02 de dezembro de 2012.
+Manda o Chefe do Estado-Maior do Exército que o MGEN COG NIM [número] [nome], transite para a situação de reserva nos termos da alínea a) do n.º 1 do Artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 02 de dezembro de 2012.
 
 25 de janeiro de 2013. - Por delegação do Chefe do Estado-Maior do Exército Português, o Comandante do Pessoal do Exército, Luís Miguel de Negreiros Morais de Medeiros, tenente-general.
 

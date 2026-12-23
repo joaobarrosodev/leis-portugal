@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ Alter do Chão desenvolveu-se inicialmente na zona baixa e aplanada onde se loca
 
 Naturalmente, a expansão foi-se realizando em função das principais vias que davam acesso ao aglomerado, principalmente para sul.
 
-As ocupações mais recentes, durante o século XIX e XX fizeram-se de forma estruturada, planeada e equilibrada como se pode observar no Bairro João de Deus a noroeste, na envolvente da Ruas Mabília Freitas Martins e Rua do Comércio, mais recentemente no Bairro junto à Estalagem “Varandas de Alter”.
+As ocupações mais recentes, durante o século XIX e XX fizeram-se de forma estruturada, planeada e equilibrada como se pode observar no Bairro João de Deus a noroeste, na envolvente da Ruas [nome], mais recentemente no Bairro junto à Estalagem “Varandas de Alter”.
 
 A maioria dos equipamentos e espaços públicos estrutura-se ao longo da Avenida da Coudelaria de Alter.
 

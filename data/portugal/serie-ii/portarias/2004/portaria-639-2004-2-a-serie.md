@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Portaria n.º 639/2004 (2.ª série)
 
-Portaria n.º 639/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o curso de bacharelato em Tecnologias Militares Aeronáuticas, na especialidade de Técnicos de Operações de Detecção e Conduta de Intercepção, em 30 de Dezembro de 2003, tenha o posto e ingresso no quadro que lhe vai indicado, desde 31 de Dezembro de 2003, nos termos dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 250.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto:
+Portaria n.º 639/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o curso de bacharelato em Tecnologias Militares Aeronáuticas, na especialidade de Técnicos de Operações de [nome], em 30 de Dezembro de 2003, tenha o posto e ingresso no quadro que lhe vai indicado, desde 31 de Dezembro de 2003, nos termos dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 250.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto:
 
 Quadro de oficiais TODCI:
 
 ALF:
 
-ASPOFG TODCI (066724-C) Jorge Carlos Pocinho dos Santos Rodrigues - COFA.
+ASPOFG TODCI ([número]) [nome] - COFA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Torna público que o executivo camarário, em reunião de 28 de Novembro de 2001
 
 Assim, e nos termos da referida deliberação, são republicadas a Tabelas de Taxas, Tarifas e Preços e demais Regulamentos Municipais em vigor nesta Autarquia, com valores absolutos em unidades de escudos e euros e entrada em vigor no dia 1 de Janeiro de 2002.
 
-E para constar se lavrou o presente edital, o qual vai ser afixado nos lugares de estilo e eu, Manuel Augusto da Silva Barreira, Director do Departamento de Administração Geral, o subscrevi.
+E para constar se lavrou o presente edital, o qual vai ser afixado nos lugares de estilo e eu, [nome], Director do Departamento de Administração Geral, o subscrevi.
 
 28 de Novembro de 2001. - O Presidente da Câmara, Fernando Campos.
 

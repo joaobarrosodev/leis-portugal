@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1138,7 +1140,7 @@ A fiscalização das disposições do presente Regulamento compete à Policia de
 
 Rua Damião de Góis, n.º 31, Loja 6, 4050-225 Porto
 
-Tel.: 225 508 349/Email: cicap@cicap.pt/Web: http://www.cicap.pt
+Tel.: [número]/Email: [número]/Web: http://www.cicap.pt
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios, identificados no sítio da internet da entidade gestora.
 

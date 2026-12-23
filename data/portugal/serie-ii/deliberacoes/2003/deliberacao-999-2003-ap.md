@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 999/2003 - AP. - Por deliberação do conselho de administração de 25 de Junho de 2003:
 
-Maria Adelaide Ferreira Giesteira, assistente hospitalar de medicina interna - autorizada a exercer funções em regime de dedicação exclusiva com efeitos a 1 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de medicina interna - autorizada a exercer funções em regime de dedicação exclusiva com efeitos a 1 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Julho de 2003. - O Administrador-Delegado, Nuno Valença Ferreira.

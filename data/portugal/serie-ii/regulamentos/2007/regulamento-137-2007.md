@@ -4,8 +4,7 @@ id: pt:dre:3451460:por
 title: Regulamento n.º 137/2007
 short_title: null
 summary: Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Curso de Licenciatura
-  em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves (ESEDJTMM) para Maiores
-  de 23 Anos
+  em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM) para Maiores de 23 Anos
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +101,9 @@ validation:
 
 # Regulamento n.º 137/2007
 
-Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves (ESEDJTMM) para Maiores de 23 Anos.
+Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM) para Maiores de 23 Anos.
 
-Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho científico da ESEDJTMM aprova o Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves (ESEDJTMM) para Maiores de 23 Anos, previstas no n.º 5 do artigo 12.º do [Decreto-Lei n.º 48/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1986-196765), de 14 de Outubro, alterado pela [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro, e pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto:
+Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho científico da ESEDJTMM aprova o Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM) para Maiores de 23 Anos, previstas no n.º 5 do artigo 12.º do [Decreto-Lei n.º 48/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1986-196765), de 14 de Outubro, alterado pela [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro, e pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto:
 
 1.º
 
@@ -114,7 +115,7 @@ Podem inscrever-se para a realização das provas os candidatos que completem 23
 
 Condições para requerer a inscrição
 
-1 - A inscrição para a realização das provas é apresentada junto dos serviços administrativos da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+1 - A inscrição para a realização das provas é apresentada junto dos serviços administrativos da Escola Superior de Enfermagem Dr. [nome].
 
 2 - A inscrição será efectuada mediante entrega de requerimento, em modelo próprio, dirigido ao director da Escola, acompanhado dos seguintes documentos:
 

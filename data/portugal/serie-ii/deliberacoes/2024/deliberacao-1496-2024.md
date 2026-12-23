@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:896585470:por
 title: Deliberação n.º 1496/2024
 short_title: null
-summary: Designação de Anabela Nascimento Fernandes Guerreiro Pedro para o cargo de chefe da Equipa de Identificação e Qualificação,
-  do Centro Distrital de Faro.
+summary: Designação de [nome] para o cargo de chefe da Equipa de Identificação e Qualificação, do Centro Distrital de Faro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Chefe da Equipa de Identificação e Qualificação, do Núcleo de Identificação, Qualificação e Gestão de Remunerações, da Unidade de Prestações e Contribuições, do Centro Distrital de Faro, divulgado pelo [Aviso n.º 7040/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7040-2024-858595494), de 2 de abril, tendo o respetivo júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 26 de setembro de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Anabela Nascimento Fernandes Guerreiro Pedro, para o cargo de Chefe da Equipa de Identificação e Qualificação, do Núcleo de Identificação, Qualificação e Gestão de Remunerações, da Unidade de Prestações e Contribuições, do Centro Distrital de Faro, constando em anexo a nota curricular da mesma.
+O Conselho Diretivo deliberou, em 26 de setembro de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], para o cargo de Chefe da Equipa de Identificação e Qualificação, do Núcleo de Identificação, Qualificação e Gestão de Remunerações, da Unidade de Prestações e Contribuições, do Centro Distrital de Faro, constando em anexo a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 26 de setembro de 2024.
 
@@ -105,18 +106,6 @@ A presente Deliberação produz efeitos a 26 de setembro de 2024.
 
 Nota Curricular
 
-Anabela Nascimento Fernandes Guerreiro Pedro, com o 12.º ano de escolaridade, Assistente Técnico, do Mapa de Pessoal do Instituto da Segurança Social, IP.
-
-Desde novembro de 2012: Chefe de Equipa de Identificação e Qualificação do centro Distrital de Faro.
-
-Desde fevereiro de 2010: Chefe de Equipa de Entidades Não Empregadoras, do Centro Distrital de Faro.
-
-Desde 01/01/2008: desempenha funções administrativas na Equipa de Contas Correntes de Entidades não Empregadoras, sendo responsável pela coordenação informal da mesma em regime partilhado.
-
-De 01/03/2000 a 31/12/2007: desempenhou funções administrativas na Equipa de Registo de Remunerações dos Regimes Especiais.
-
-Em 29 de outubro 1997: Ingresso no extinto Centro Regional de Segurança Social do Algarve, desempenhando funções administrativas na Secção de Registo de Remunerações do Regime Geral.
-
-De 01/03/1993 a 28/10/1997: desempenhou funções administrativas na Direção Regional de Educação do Algarve (vinculada à Função Pública através de Concurso Externo como Auxiliar de Ação Educativa em 20 de junho de 1995).
+[…]
 
 318296049

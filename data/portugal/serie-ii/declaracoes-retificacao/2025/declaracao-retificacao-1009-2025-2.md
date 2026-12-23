@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:943915092:por
 title: Declaração de Retificação n.º 1009/2025/2
 short_title: null
-summary: Retificação do Aviso n.º 26436/2025/2, da conclusão do período experimental da técnica superior Amália Sofia Teixeira
-  Mendes Pinto.
+summary: Retificação do Aviso n.º 26436/2025/2, da conclusão do período experimental da técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 1009/2025/2
 
-Por ter sido publicado incorretamente no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, o [Aviso n.º 26436/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26436-2025-941565526), da conclusão do período experimental da técnica superior Amália Sofia Teixeira Mendes Pinto, procede-se à retificação.
+Por ter sido publicado incorretamente no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, o [Aviso n.º 26436/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26436-2025-941565526), da conclusão do período experimental da técnica superior [nome], procede-se à retificação.
 
 Assim, onde se lê:
 
-«[...] torna-se público que a trabalhadora Amália Sofia Teixeira Marques dos Reis, Técnica Superior a exercer funções no Instituto Superior de Contabilidade e Administração de Coimbra do Instituto Politécnico de Coimbra, [...]»
+«[...] torna-se público que a trabalhadora [nome], Técnica Superior a exercer funções no Instituto Superior de Contabilidade e Administração de Coimbra do Instituto Politécnico de Coimbra, [...]»
 
 deve ler-se:
 
-«[...] torna-se público que a trabalhadora Amália Sofia Teixeira Mendes Pinto, técnica superior a exercer funções no Instituto Superior de Contabilidade e Administração de Coimbra do Instituto Politécnico de Coimbra, [...]»
+«[...] torna-se público que a trabalhadora [nome], técnica superior a exercer funções no Instituto Superior de Contabilidade e Administração de Coimbra do Instituto Politécnico de Coimbra, [...]»
 
 27 de outubro de 2025. - O Chefe de Divisão do Departamento de Gestão de Recursos Humanos, João Maria Leitão Montezuma de Carvalho.
 

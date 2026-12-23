@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 677/2007
 
-Por portaria de 20 de Dezembro de 1977, publicada no Diário da República, 2.ª série, n.º 2, de 3 de Janeiro de 1978, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, à Junta de Freguesia de Sarnadas de Ródão do imóvel denominado Antigo Edifício Escolar da Freguesia de Sarnadas de Ródão, sito na mesma freguesia, concelho de Vila Velha de Ródão, distrito de Castelo Branco, inscrito na matriz predial urbana da referida freguesia sob o artigo 922, descrito no livro modelo n.º 26 daquele concelho, sob o n.º 4, e na Conservatória de Registo Predial de Castelo Branco, a favor do Estado, sob os n.os 21 169 e 23 849, respectivamente a fls. 47 v.º e 28 dos livros B-57 e B-64, para o utilizar como sede da citada Junta de Freguesia.
+Por portaria de 20 de Dezembro de 1977, publicada no Diário da República, 2.ª série, n.º 2, de 3 de Janeiro de 1978, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, à Junta de Freguesia de Sarnadas de Ródão do imóvel denominado Antigo Edifício Escolar da Freguesia de Sarnadas de Ródão, sito na mesma freguesia, concelho de Vila Velha de Ródão, distrito de Castelo Branco, inscrito na matriz predial urbana da referida freguesia sob o artigo [número], descrito no livro modelo n.º 26 daquele concelho, sob o n.º 4, e na Conservatória de Registo Predial de Castelo Branco, a favor do Estado, sob os n.os 21 169 e 23 849, respectivamente a fls. 47 v.º e 28 dos livros B-57 e B-64, para o utilizar como sede da citada Junta de Freguesia.
 
 A Junta de Freguesia de Sarnadas de Ródão pretende alterar o fim a dar ao imóvel, destinando-o, agora, a serviços culturais e de saúde na dependência daquela Junta.
 

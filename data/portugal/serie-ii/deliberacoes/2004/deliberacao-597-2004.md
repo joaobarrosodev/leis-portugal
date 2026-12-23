@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 597/2004
 
-Deliberação n.º 597/2004. - A firma Yamanouchi Pharma, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos Flemoxin Solutab, comprimido 125 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os 2233989 e 4695086, Flemoxin Solutab, comprimido 250 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os 2234086 e 4695185, Flemoxin Solutab, comprimido 375 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os 2234185 e 4695284, e Flemoxin Solutab, comprimido 750 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os 2234383 e 4695482, requereu ao INFARMED a revogação dos mesmos conforme ofícios em anexo.
+Deliberação n.º 597/2004. - A firma [nome], Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos [nome], comprimido 125 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os [número] e [número], [nome], comprimido 250 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os [número] e [número], [nome], comprimido 375 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os [número] e [número], e [nome], comprimido 750 mg, concedida em 16 de Junho de 1994, consubstanciada na autorização com os registos n.os [número] e 4695482, requereu ao INFARMED a revogação dos mesmos conforme ofícios em anexo.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

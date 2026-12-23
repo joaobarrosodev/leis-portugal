@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por deliberação da Junta de Freguesia em 9 de Novembro de 2009, foi alterada a
 
 «8 - Júri do concurso:
 
-Presidente - Ricardo Jorge Cordeiro Louçã, presidente da Junta de Freguesia.
+Presidente - [nome], presidente da Junta de Freguesia.
 
-Vogais efectivos: Manuel João Santana Dias, tesoureiro da Junta de Freguesia, que substituirá o presidente, e Maria de Lourdes Lopes da Silva, coordenadora técnica.
+Vogais efectivos: [nome], tesoureiro da Junta de Freguesia, que substituirá o presidente, e [nome], coordenadora técnica.
 
-Vogal suplente - Sandra Manuel Carrasquinho Redondo, assistente técnica.»
+Vogal suplente - [nome], assistente técnica.»
 
 Na sequência da presente alteração o prazo para apresentação das candidaturas é de 10 dias úteis a contar da data da publicação no Diário da República.
 

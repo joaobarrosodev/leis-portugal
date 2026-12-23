@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 16 de dezembro de 2022, delegar, nos termos da alínea o) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. Manuel Luz, Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, todos os poderes necessários para a prática de atos tendo em vista perceção das taxas devidas à Comissão do Mercado de Valores Mobiliários (CMVM), previstas nos artigos 12.º, 31.º e 32.º dos Estatutos da CMVM, a saber:
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 16 de dezembro de 2022, delegar, nos termos da alínea o) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. [nome], Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, todos os poderes necessários para a prática de atos tendo em vista perceção das taxas devidas à Comissão do Mercado de Valores Mobiliários (CMVM), previstas nos artigos 12.º, 31.º e 32.º dos Estatutos da CMVM, a saber:
 
 a) Exigir as informações necessárias, bem como determinar o prazo do seu cumprimento;
 
@@ -115,7 +117,7 @@ g) Extrair certidões de dívida, nomeadamente nos termos dos artigos 88.º, 163
 
 h) Extrair certidões dos documentos por si emitidos no âmbito dos poderes ora delegados.
 
-O Conselho de Administração deliberou ainda, na mesma reunião, delegar no Dr. Manuel Luz, Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, nos termos do artigo 109.º n.º 1 do Código dos Contratos Públicos, alínea n) do artigo 12.º e do n.º 1 do artigo 14.º, ambos dos Estatutos da CMVM, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, os poderes necessários para a prática de determinados atos e formalidades atinentes à contratação pública, a saber:
+O Conselho de Administração deliberou ainda, na mesma reunião, delegar no Dr. [nome], Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, nos termos do artigo 109.º n.º 1 do Código dos Contratos Públicos, alínea n) do artigo 12.º e do n.º 1 do artigo 14.º, ambos dos Estatutos da CMVM, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, os poderes necessários para a prática de determinados atos e formalidades atinentes à contratação pública, a saber:
 
 a) Tomar a decisão de adjudicação, no âmbito de procedimentos de contratação pública nos termos do artigo 76.º n.º 1 do Código dos Contratos Públicos, sujeitos a prévia decisão de abertura pelo Conselho de Administração da CMVM e em que o valor do procedimento seja inferior a 75.000(euro), sem IVA;
 

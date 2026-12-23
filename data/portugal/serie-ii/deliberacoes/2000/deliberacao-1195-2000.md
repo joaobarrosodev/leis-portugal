@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1195/2000
 
-Deliberação n.º 1195/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSIF/181, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia Silva, sita na Calçada de Santo André, 16-A, em Lisboa, formulado em 7 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua de Humberto Delgado, 111-C, Vale de Figueira, freguesia da Sobreda, concelho de Almada, distrito de Setúbal, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
+Deliberação n.º 1195/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSIF/181, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da [nome], sita na Calçada [morada], em Lisboa, formulado em 7 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua de Humberto Delgado, 111-C, Vale de Figueira, freguesia da Sobreda, concelho de Almada, distrito de Setúbal, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
 
 20 de Setembro de 2000. - Pelo Conselho de Administração, o Vogal, Carlos Laranjeira Henriques.

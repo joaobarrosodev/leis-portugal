@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Deliberação n.º 1441/2000. - No uso da competência conferida pelo artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, pelos artigos 35.º e 36.º do Código do Procedimento Administrativo e pelo despacho da Ministra da Saúde n.º 5562/2000, de 4 de Fevereiro, publicado na 2.ª série do Diário da República de 10 de Março de 2000, o conselho de administração do Hospital de Magalhães Lemos deliberou:
 
-1 - Delegar na administradora-delegada, licenciada Maria Isabel de Manique Ferreira Braga Tavares Branco, as seguintes competências:
+1 - Delegar na administradora-delegada, licenciada [nome], as seguintes competências:
 
 1.1 - Autorizar a prorrogação, renovação e rescisão de contratos de pessoal, praticando os actos resultantes da caducidade ou revogação dos mesmos;
 
@@ -178,7 +180,7 @@ Deliberação n.º 1441/2000. - No uso da competência conferida pelo artigo 5.�
 
 2.2 - Autorizar as despesas com seguros, nos termos das alíneas a) e b) do n.º 2 do artigo 19.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-3 - Delegar no director clínico, licenciado José Adriano da Silva Fernandes, as seguintes competências:
+3 - Delegar no director clínico, licenciado [nome], as seguintes competências:
 
 3.1 - Tomar conhecimento e determinar as medidas adequadas sobre as queixas e as reclamações apresentadas pelos utentes;
 
@@ -192,7 +194,7 @@ Deliberação n.º 1441/2000. - No uso da competência conferida pelo artigo 5.�
 
 3.6 - Autorizar a realização de estágios e visitas de estudo no Hospital, no âmbito dos serviços assistenciais.
 
-4 - Delegar no enfermeiro-director, João Teles Pires, as seguintes competências:
+4 - Delegar no enfermeiro-director, [nome], as seguintes competências:
 
 4.1 - Proceder à afectação e movimentação interna do pessoal de enfermagem;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -566,7 +568,7 @@ ANEXO1
 
 Caracterização das instalações desportivas
 
-Pavilhão Municipal dos Desportos Carlos Pinhão: ID SNID - 3004
+Pavilhão Municipal dos Desportos [nome]: ID SNID - 3004
 
 Balneários - 9;
 

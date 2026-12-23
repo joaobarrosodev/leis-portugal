@@ -4,7 +4,7 @@ id: pt:dre:145698871:por
 title: Portaria n.º 612/2020
 short_title: null
 summary: Classifica como monumento de interesse público (MIP) a Igreja do Convento de São Francisco, no Largo do Rossio de
-  Santa Clara, Coimbra, União das Freguesias de Santa Clara e Castelo Viegas, concelho e distrito de Coimbra
+  Santa Clara, Coimbra, União das Freguesias de Santa Clara e [nome], concelho e distrito de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Igreja do Convento de São Francisco, no Largo do Rossio de Santa Clara, Coimbra, União das Freguesias de Santa Clara e Castelo Viegas, concelho e distrito de Coimbra, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificada como monumento de interesse público a Igreja do Convento de São Francisco, no Largo do Rossio de Santa Clara, Coimbra, União das Freguesias de Santa Clara e [nome], concelho e distrito de Coimbra, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 8 de outubro de 2020. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 

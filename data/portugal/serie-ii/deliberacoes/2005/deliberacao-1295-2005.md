@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1295/2005
 
-Deliberação n.º 1295/2005. - Considerando a subdelegação de competências como um instrumento privilegiado de gestão que propicia a redução de circuitos de decisão e permite uma gestão mais célere e desburocratizada, nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no n.º 3 do despacho n.º 15 924/2005 (2.ª série), do Secretário de Estado do Desenvolvimento Rural e das Florestas, publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2005, o conselho administrativo deliberou subdelegar no seu presidente, licenciado em Agronomia Carlos José São Simão de Carvalho, as competências que lhe foram subdelegadas no n.º 3 do despacho acima citado e delegar as previstas nas alíneas a), d), e) f), g), h) e j) do n.º 3 do artigo 9.º do [Decreto-Lei n.º 100/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1997-476774), de 26 de Abril.
+Deliberação n.º 1295/2005. - Considerando a subdelegação de competências como um instrumento privilegiado de gestão que propicia a redução de circuitos de decisão e permite uma gestão mais célere e desburocratizada, nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no n.º 3 do despacho n.º 15 924/2005 (2.ª série), do Secretário de Estado do Desenvolvimento Rural e das Florestas, publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2005, o conselho administrativo deliberou subdelegar no seu presidente, licenciado em [nome], as competências que lhe foram subdelegadas no n.º 3 do despacho acima citado e delegar as previstas nas alíneas a), d), e) f), g), h) e j) do n.º 3 do artigo 9.º do [Decreto-Lei n.º 100/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1997-476774), de 26 de Abril.
 
 A presente deliberação ratifica todos os actos praticados, nos termos do disposto no artigo 137.º do Código do Procedimento Administrativo, no âmbito dos poderes ora subdelegados e delegados, pelo conselho administrativo no seu presidente desde 14 de Março de 2005.
 
-29 de Julho de 2005. - O Conselho Administrativo: Carlos José São Simão de Carvalho - Flávia Manuela dos Santos Ramos Alfarroba - Jaime Torres Vidal Abreu.
+29 de Julho de 2005. - O Conselho Administrativo: [nome] - [nome] - [nome].

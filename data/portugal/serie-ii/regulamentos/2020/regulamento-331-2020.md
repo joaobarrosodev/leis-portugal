@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,11 +198,11 @@ Centro Social e Paroquial de São João de Areias;
 
 Centro Social e Paroquial de São Joaninho;
 
-Centro Social e Paroquial do Couto de Mosteiro;
+Centro Social e Paroquial do [nome];
 
 Centro Social e Paroquial de Treixedo;
 
-Centro de Bem-Estar Social Professor Oliveira e Costa de Pinheiro de Ázere;
+Centro de Bem-Estar Social Professor [nome];
 
 ISS, IP - Centro Distrital de Viseu - Serviço Local de SCD;
 

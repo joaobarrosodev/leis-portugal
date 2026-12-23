@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação (extrato) n.º 1314/2022
 
-Nos termos da deliberação datada de 11.11.2022 do Conselho de Administração da Unidade Local de Saúde de Castelo Branco, E. P. E. e, na sequência do procedimento concursal interno de acesso geral cujo aviso de abertura (Aviso n.º 14954/2022) foi publicado no Diário da República, 2.ª série, n.º 146, de 29 de julho de 2022, é nomeada a Técnica Superior de Saúde - Assistente, Patrícia Carla Lucas Gaspar Bernardo, na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica, com efeitos a 15.11.2022.
+Nos termos da deliberação datada de 11.11.2022 do Conselho de Administração da Unidade Local de Saúde de Castelo Branco, E. P. E. e, na sequência do procedimento concursal interno de acesso geral cujo aviso de abertura (Aviso n.º 14954/2022) foi publicado no Diário da República, 2.ª série, n.º 146, de 29 de julho de 2022, é nomeada a Técnica Superior de Saúde - Assistente, [nome], na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica, com efeitos a 15.11.2022.
 
-22.11 2022. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+22.11 2022. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 315908306

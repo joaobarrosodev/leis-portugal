@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ deve ler-se:
 
 Onde se lê:
 
-«2.º Vogal - Jorge Manuel F. Reis, Coordenador Técnico, do ACES Oeste I - Oeste Norte»
+«2.º Vogal - [nome], Coordenador Técnico, do ACES Oeste I - Oeste Norte»
 
 deve ler-se:
 
-«2.º Vogal - Jorge Manuel F. Reis, coordenador técnico do Centro Hospitalar do Oeste Norte.»
+«2.º Vogal - [nome], coordenador técnico do Centro Hospitalar do Oeste Norte.»
 
 Face ao que antecede, o prazo de abertura do procedimento concursal a que respeita a presente declaração rectificativa, começa a contar no dia seguinte à sua publicação.
 

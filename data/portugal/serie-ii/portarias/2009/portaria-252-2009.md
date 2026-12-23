@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134867:por
 title: Portaria n.º 252/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ADMAER 037802-L, João Carlos Monteiro Pessanha
+summary: Promoção ao posto de TCOR do MAJ ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de Oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER Q 037802-L João carlos Monteiro Pessanha DA
+MAJ ADMAER Q [número] João carlos [nome] DA
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER 076434-F Jorge Manuel dos Santos Lima, verificada em 2 de Setembro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER [número] [nome], verificada em 2 de Setembro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Setembro de 2008.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-2 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Jorge Manuel da Silva Fernandes Leça, MGEN/PILAV.
+2 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

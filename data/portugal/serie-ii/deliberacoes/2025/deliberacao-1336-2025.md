@@ -4,7 +4,7 @@ id: pt:dre:941565477:por
 title: Deliberação n.º 1336/2025
 short_title: null
 summary: Designação em regime de substituição no cargo de diretor executivo do Centro de Educação e Desenvolvimento de Santa
-  Catarina do mestre Francisco Eduardo Durão Carreiro.
+  Catarina do mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Deliberação n.º 1336/2025
 
-Faz-se publicamente saber que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 22/09/2025, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos, aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar o Mestre Francisco Eduardo Durão Carreiro, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 1.º grau; podendo o mesmo optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 15/10/2025.
+Faz-se publicamente saber que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 22/09/2025, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos, aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar o Mestre [nome], no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 1.º grau; podendo o mesmo optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 15/10/2025.
 
 Nota biográfica
 
 1 - Dados pessoais
 
-Francisco Eduardo Durão Carreiro
+[nome]
 
 2 - Habilitações Académicas
 
@@ -111,7 +113,7 @@ De janeiro de 2013 a outubro de 2025 desempenhou funções de Chefia na unidade 
 
 É Docente Universitário - Assistente no ISPA desde 1998, atualmente leciona na Unidade Curricular de Intervenção na Família e na Comunidade do 1.º ano do Mestrado em Psicologia da Educação;
 
-Foi Diretor Técnico da ATLA - Associação de Tempos Livres de Alfama, de setembro de 2006 a 15 de novembro de 2009;
+Foi Diretor Técnico da ATLA - Associação de Tempos Livres [nome], de setembro de 2006 a 15 de novembro de 2009;
 
 Desempenhou funções de Psicólogo, em regime de prestação de serviços, no Ministério da Saúde na UMAP/Unidade Móvel - Projeto de Intervenção para a Prevenção das Doenças Sexualmente Transmissíveis em meio prostitucional, de janeiro de 1998 a dezembro de 2007.
 

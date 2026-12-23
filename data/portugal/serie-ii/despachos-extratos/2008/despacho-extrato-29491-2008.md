@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2793106:por
 title: Despacho (extracto) n.º 29491/2008
 short_title: null
-summary: Renovação do contrato de Diogo Batista Machado do Carmo como equiparado a professor-adjunto para a ESDRM
+summary: Renovação do contrato de [nome] como equiparado a professor-adjunto para a ESDRM
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 29491/2008
 
-Por despacho de 03-09-2008, da Sr.ª Presidente deste Instituto autorizada a renovação do contrato de Diogo Batista Machado do Carmo, como Equiparado a Professor Adjunto, em regime de tempo integral e exclusividade, por urgente conveniência de serviço, para a Escola Superior de Desporto de Rio Maior, com efeitos reportados a 01-09-2008 até 31-07-2010, com a remuneração relativa ao escalão 1, índice 185 da carreira de Pessoal Docente do Ensino Superior Politécnico.
+Por despacho de 03-09-2008, da Sr.ª Presidente deste Instituto autorizada a renovação do contrato de [nome], como Equiparado a Professor Adjunto, em regime de tempo integral e exclusividade, por urgente conveniência de serviço, para a Escola Superior de Desporto de Rio Maior, com efeitos reportados a 01-09-2008 até 31-07-2010, com a remuneração relativa ao escalão 1, índice 185 da carreira de Pessoal Docente do Ensino Superior Politécnico.
 
 7 de Novembro de 2008. - O Administrador, Pedro Maria Nogueira Carvalho.

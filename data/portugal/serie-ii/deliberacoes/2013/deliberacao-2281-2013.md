@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2585978:por
 title: Deliberação n.º 2281/2013
 short_title: null
-summary: Licença sem retribuição da enfermeira Natália Santos
+summary: Licença sem retribuição da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Centro Hospitalar de 21/08/2013:
 
-Natália Maria dos Reis Santos, Enfermeira em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a licença sem retribuição no período de 01/10/2013 a 31/03/2014, ao abrigo do artigo 84 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/03.
+[nome], Enfermeira em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a licença sem retribuição no período de 01/10/2013 a 31/03/2014, ao abrigo do artigo 84 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/03.
 
 25 de novembro de 2013. - A Diretora do Serviço Jurídico e de Gestão de Recursos Humanos, Lídia Regala.
 

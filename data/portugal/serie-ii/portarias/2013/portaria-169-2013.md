@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:966928:por
 title: Portaria n.º 169/2013
 short_title: null
-summary: Classifica como monumento de interesse público as Muralhas Modernas de Moura, em Moura, freguesias de Santo Agostinho
+summary: Classifica como monumento de interesse público as Muralhas Modernas [nome], em Moura, freguesias de Santo Agostinho
   e São João Batista, concelho de Moura, distrito de Beja, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 169/2013
 
-As muralhas modernas de Moura foram erigidas na segunda metade do século XVII, durante as guerras da Restauração, por iniciativa de D. João IV, para obviar à desadequação da tipologia medieval do castelo de Moura, dada a sua importante posição estratégica fronteiriça. A povoação foi envolvida por uma linha de baluartes e revelins adaptada à moderna pirobalística, segundo traçado de 1655, elaborado por Nicolau de Langres. A nova fortificação tinha muro exterior de planta em estrela, com paredes rampantes, fosso e quatro portas de acesso ao interior. Os confrontos e a ocupação espanhola de 1707, seguidos pelo terramoto de 1755 e pelo abandono, no século XIX, da função defensiva das praças militares, contribuíram para a ruína de muitos dos seus elementos.
+As muralhas modernas de Moura foram erigidas na segunda metade do século XVII, durante as guerras da Restauração, por iniciativa de [nome], para obviar à desadequação da tipologia medieval do castelo de Moura, dada a sua importante posição estratégica fronteiriça. A povoação foi envolvida por uma linha de baluartes e revelins adaptada à moderna pirobalística, segundo traçado de 1655, elaborado por [nome]. A nova fortificação tinha muro exterior de planta em estrela, com paredes rampantes, fosso e quatro portas de acesso ao interior. Os confrontos e a ocupação espanhola de 1707, seguidos pelo terramoto de 1755 e pelo abandono, no século XIX, da função defensiva das praças militares, contribuíram para a ruína de muitos dos seus elementos.
 
 Atualmente restam somente os quatro troços desta imponente muralha seiscentista que agora se classificam, cuja construção, embora tipológica e cronologicamente diferenciada, foi determinante para o desenvolvimento do núcleo urbano de Moura.
 
-A classificação das Muralhas Modernas de Moura reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico, ao seu valor estético, técnico e material intrínseco, à sua importância do ponto de vista da investigação histórica e científica e à sua conceção arquitetónica e urbanística.
+A classificação das Muralhas Modernas [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico, ao seu valor estético, técnico e material intrínseco, à sua importância do ponto de vista da investigação histórica e científica e à sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção (ZEP) tem em consideração a salvaguarda do conjunto urbano situado na envolvente das muralhas, de modo a garantir a dignidade do seu enquadramento presente e futuro, e assegurar a visão do conjunto a partir de várias tomadas de vista consideradas significativas para a perceção do objeto em si e da sua inserção na malha urbana.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-São classificadas como monumento de interesse público as Muralhas Modernas de Moura, em Moura, freguesias de Santo Agostinho e São João Batista, concelho de Moura, distrito de Beja, conforme plantas de delimitação constantes do anexo à presente portaria e que desta fazem parte integrante.
+São classificadas como monumento de interesse público as Muralhas Modernas [nome], em Moura, freguesias de Santo Agostinho e São João Batista, concelho de Moura, distrito de Beja, conforme plantas de delimitação constantes do anexo à presente portaria e que desta fazem parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

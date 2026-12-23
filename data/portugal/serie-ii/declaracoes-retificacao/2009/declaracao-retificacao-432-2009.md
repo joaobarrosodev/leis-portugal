@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2714744:por
 title: Declaração de Rectificação n.º 432/2009
 short_title: null
-summary: Rectificação da nomeação de Isabel Maria Batalha Rico
+summary: Rectificação da nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 432/2009
 
-Por ter saído com inexactidão na 2.ª Série do D.R., n.º 21, de 30/01/2009, o despacho (extracto) n.º 3960/2009, relativamente à nomeação de Isabel Maria Batalha Rico, onde se lê:
+Por ter saído com inexactidão na 2.ª Série do D.R., n.º 21, de 30/01/2009, o despacho (extracto) n.º 3960/2009, relativamente à nomeação de [nome], onde se lê:
 
 «Técnica Profissional Especialista de S.S.S.»
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:757711:por
 title: Despacho (extracto) n.º 20119/2008
 short_title: null
-summary: Provimento definitivo da assistente administrativa Rosa Rodrigues Dias Araújo na categoria de técnica
+summary: Provimento definitivo da assistente administrativa [nome] na categoria de técnica
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 20119/2008
 
-Rosa Rodrigues Dias Araújo - assistente administrativa do quadro i do pessoal do Ministério dos Negócios Estrangeiros - pessoal administrativo.
+[nome] - assistente administrativa do quadro i do pessoal do Ministério dos Negócios Estrangeiros - pessoal administrativo.
 
 Despacho do secretário-geral de 19 de Junho de 2008, provendo-a definitivamente, na categoria de técnica.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,11 +136,11 @@ validation:
 
 # Deliberação n.º 936/2022
 
-O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), designado pelo [Despacho n.º 446/2021](https://diariodarepublica.pt/dr/detalhe/despacho/446-2021-153654273), publicado no Diário da República n.º 8/2021, 2.ª série, de 13 de janeiro de 2021, e Despachos n.os 3863-E, 3863-G e 3863-F/2020, publicados no Diário da República n.º 62/2020, 3.º Suplemento, 2.ª série, de 27 de março de 2020, deliberou, ao abrigo no n.º 3 da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, aprovar e determinar a publicação, nos termos do n.º 2 do artigo 47.º e do artigo 159.º do Código do Procedimento Administrativo, do seguinte despacho de subdelegação de competências do Diretor Regional da Direção Regional de Agricultura e Pescas do Algarve (DRAP Algarve), Pedro Monteiro Valadas, de 20 de julho de 2022, anexo à Deliberação n.º 3513/2022, de 28 de julho de 2022:
+O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), designado pelo [Despacho n.º 446/2021](https://diariodarepublica.pt/dr/detalhe/despacho/446-2021-153654273), publicado no Diário da República n.º 8/2021, 2.ª série, de 13 de janeiro de 2021, e Despachos n.os 3863-E, 3863-G e 3863-F/2020, publicados no Diário da República n.º 62/2020, 3.º Suplemento, 2.ª série, de 27 de março de 2020, deliberou, ao abrigo no n.º 3 da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, aprovar e determinar a publicação, nos termos do n.º 2 do artigo 47.º e do artigo 159.º do Código do Procedimento Administrativo, do seguinte despacho de subdelegação de competências do Diretor Regional da Direção Regional de Agricultura e Pescas do Algarve (DRAP Algarve), [nome], de 20 de julho de 2022, anexo à Deliberação n.º 3513/2022, de 28 de julho de 2022:
 
-«Pedro Monteiro Valadas, Diretor Regional da DRAP Algarve, ao abrigo do disposto nos artigos 46.º a 50.º do Código do Procedimento Administrativo (CPA) e no uso das competências que me foram delegadas pelo Conselho Diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), através da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, subdelego ao abrigo do n.º 3 da referida Deliberação:
+«[nome], Diretor Regional da DRAP Algarve, ao abrigo do disposto nos artigos 46.º a 50.º do Código do Procedimento Administrativo (CPA) e no uso das competências que me foram delegadas pelo Conselho Diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), através da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, subdelego ao abrigo do n.º 3 da referida Deliberação:
 
-1 - No Diretor de Serviços de Investimento da DRAP Algarve, Ezequiel de Almeida Pinho, com possibilidade de posterior subdelegação na Chefe de Divisão de Investimentos, Helena Margarida de Jesus Lopes e na Chefe de Divisão de Pescas e Aquicultura, Carla Maria Longuinho Gomes, as competências que me foram delegadas no n.º 1 da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, no âmbito:
+1 - No Diretor de Serviços de Investimento da DRAP Algarve, [nome], com possibilidade de posterior subdelegação na Chefe de Divisão de Investimentos, [nome] e na Chefe de Divisão de Pescas e Aquicultura, [nome], as competências que me foram delegadas no n.º 1 da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), publicada no Diário da República n.º 29/2022, 2.ª série, de 10 de fevereiro de 2022, no âmbito:
 
 a) Do regime de apoio à reestruturação e à reconversão das vinhas (VITIS), ao abrigo da alínea d) do n.º 3 e da alínea d) do n.º 4, ambos do artigo 5.º da Portaria n.º 323/2017 de 26 de outubro:
 

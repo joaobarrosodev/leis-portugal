@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1921/2001 - AP. - Por deliberação do conselho de administração de 17 de Setembro de 2001:
 
-Francisco Manuel Lopes Cruz, enfermeiro nível 1 (graduado), escalão 2, índice 140 do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra - nomeado, enfermeiro nível 1 (graduado), escalão 2, índice 140, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 17 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro nível 1 (graduado), escalão 2, índice 140 do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra - nomeado, enfermeiro nível 1 (graduado), escalão 2, índice 140, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 17 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Outubro de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

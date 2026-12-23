@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ b) Dos sistemas públicos e prediais de recolha, drenagem e tratamento de águas
 
 ###### Artigo 3.º — Âmbito
 
-O presente regulamento aplica-se em toda a área do Munícipio da Povoa de Lanhoso e às atividades de conceção, projeto, construção e exploração dos sistemas públicos e prediais de abastecimento de água e de recolha, drenagem e tratamento de águas residuais urbanas.
+O presente regulamento aplica-se em toda a área do [nome] e às atividades de conceção, projeto, construção e exploração dos sistemas públicos e prediais de abastecimento de água e de recolha, drenagem e tratamento de águas residuais urbanas.
 
 ###### Artigo 4.º — Definições
 

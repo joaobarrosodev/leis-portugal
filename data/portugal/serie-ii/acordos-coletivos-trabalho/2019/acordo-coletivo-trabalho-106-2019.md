@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -380,13 +382,13 @@ Pelas Associações Sindicais:
 
 Pela Federação Nacional dos Médicos:
 
-João Marques Proença, na qualidade de Presidente da Comissão Executiva e Mandatário da Federação Nacional dos Médicos.
+[nome], na qualidade de Presidente da Comissão Executiva e Mandatário da Federação Nacional dos Médicos.
 
 Pelo Sindicato Independente dos Médicos:
 
-Jorge Paulo de Seabra Roque da Cunha, na qualidade de Secretário-Geral e Mandatário do Sindicato Independente dos Médicos; e
+[nome], na qualidade de Secretário-Geral e Mandatário do Sindicato Independente dos Médicos; e
 
-Nuno Santos Rodrigues, na qualidade de Membro do Secretariado Nacional e Mandatário do Sindicato Independente dos Médicos.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário do Sindicato Independente dos Médicos.
 
 Depositado em 7 de outubro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 77/2019, a fl. 13 do Livro n.º 3.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 544/2001 - AP. - Por deliberação do conselho de administração de 25 de Janeiro de 2001:
 
-Ana Paula de Oliveira Estrela - nomeada, a partir de 25 de Janeiro de 2001, na categoria de enfermeiro especialista em enfermagem de saúde materna e obstétrica, da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 153. (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, a partir de 25 de Janeiro de 2001, na categoria de enfermeiro especialista em enfermagem de saúde materna e obstétrica, da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 153. (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

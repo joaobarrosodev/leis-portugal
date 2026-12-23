@@ -4,8 +4,7 @@ id: pt:dre:187368971:por
 title: Declaração de Retificação n.º 713/2022
 short_title: null
 summary: Republicação do anexo do Despacho n.º 6291/2022, de 2 de maio, publicado no Diário da República, 2.ª série, n.º 97,
-  de 19 de maio de 2022, que designa para exercer as funções de técnica especialista do Gabinete a licenciada Cláudia Maria
-  da Cunha Madalena
+  de 19 de maio de 2022, que designa para exercer as funções de técnica especialista do Gabinete a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,40 +99,12 @@ validation:
 
 # Declaração de Retificação n.º 713/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2022, o anexo do [Despacho n.º 6291/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6291-2022-183691097), de 2 de maio, que, em conformidade com o disposto no n.º 5 do mencionado despacho e ao abrigo do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designa para exercer as funções de técnica especialista do Gabinete a licenciada Cláudia Maria da Cunha Madalena, procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2022, o anexo do [Despacho n.º 6291/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6291-2022-183691097), de 2 de maio, que, em conformidade com o disposto no n.º 5 do mencionado despacho e ao abrigo do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designa para exercer as funções de técnica especialista do Gabinete a licenciada [nome], procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
 
 29 de julho de 2022. - O Ministro das Infraestruturas e da Habitação, Pedro Nuno de Oliveira Santos.
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Cláudia Maria da Cunha Madalena.
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas:
-
-Licenciatura em Contabilidade e Auditoria (2004).
-
-Contabilista Certificada, inscrita na Ordem dos Contabilistas Certificados.
-
-Curso de Pós-Graduação em Contabilidade Pública da Universidade Lusófona de Lisboa.
-
-3 - Percurso Profissional:
-
-Entre outubro de 2020 e março de 2022, adjunta do Gabinete do Secretário de Estado das Infraestruturas do XXII Governo Constitucional.
-
-Entre março de 2019 e outubro de 2019, técnica especialista do Gabinete do Secretário de Estado das Infraestruturas do XXI Governo Constitucional.
-
-Entre julho de 2018 e março de 2019, chefe de divisão do Gabinete de Planeamento e Controlo Interno, da Direção-Geral do Orçamento.
-
-Entre janeiro de 2017 e julho de 2018, chefe do Departamento de Recursos Financeiros da Direção de Serviços de Administração de Recursos do Instituto da Mobilidade e dos Transportes, I. P.
-
-Entre agosto de 2011 e dezembro de 2016, inspetora na Inspeção-Geral de Finanças (IGF), tendo desempenhado funções na área do controlo financeiro público;
-
-Entre janeiro de 2009 e 2011, técnica superior no Instituto de Ação Social das Forças Armadas com responsabilidades no apoio à tomada de decisão a nível superior, no domínio financeiro, nomeadamente na obtenção, utilização e controlo dos recursos financeiros do Instituto.
-
-Entre 1998 e 2008, Tenente do Exército Português, com a especialidade de Administração e Finanças, com responsabilidades na área financeira.
+[…]
 
 315585424

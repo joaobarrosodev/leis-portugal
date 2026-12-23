@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Empreitada de Conservação e Ampliação da E.B.1 e J.I da Cortegana
 
 Álvaro Joaquim Gomes Pedro, Presidente da Câmara Municipal de Alenquer, torna pública, nos termos e para os efeitos previstos n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião ordinária, de 6 de Julho de 2009, do teor seguinte:
 
-9. - Empreitada da Obra de Conservação e Ampliação da EB1 JI da Cortegana: - Na sequência da informação número 139, de 17 de Abril transacto, prestada pelo Técnico Superior Eduardo Gavino Silva e Sousa, o Director do Departamento de Fomento e Serviços Urbanos, Dr. Joaquim António Rodrigues Pereira, prestou uma outra com o número 140, datada de 17 do corrente mês de Junho, cujo teor se transcreve:
+9. - Empreitada da Obra de Conservação e Ampliação da EB1 JI da Cortegana: - Na sequência da informação número 139, de 17 de Abril transacto, prestada pelo Técnico Superior [nome], o Director do Departamento de Fomento e Serviços Urbanos, Dr. [nome], prestou uma outra com o número 140, datada de 17 do corrente mês de Junho, cujo teor se transcreve:
 
 «Como é do conhecimento do Senhor Presidente, e na prossecução dos objectivos estratégicos espelhados na Carta Educativa do Concelho de Alenquer, foi elaborado por este Departamento o processo de concurso em apreço e atendendo à informação n.º 139, em anexo, urge abrir-se o procedimento para a realização da empreitada, a qual terá um prazo de execução de 90 (noventa) dias. 1. Preço Base
 
@@ -116,11 +118,11 @@ Constroibrilha, Lda.;
 
 J.C.E., Lda.;
 
-Mário Pereira Cartaxo, Lda.;
+[nome], Lda.;
 
 Daliconstroi, Lda.;
 
-Daniel Pereira João, Lda.;
+[nome], Lda.;
 
 Construaza, Lda.;
 
@@ -154,9 +156,9 @@ a) - Aprovar as peças do procedimento referidas na alínea a) do número1 do ar
 
 b) - Abrir concurso para a execução da obra, adoptando o procedimento de Ajuste Directo, nos termos do número 1 do artigo 5.º do Decreto-Lei número 34/2009, de 6 de Fevereiro;
 
-c) - Designar, nos termos do número 1 do artigo 67.º do citado Código, para júri do concurso, os srs. Jorge Manuel da Cunha Mendes Riso, vereador, que presidirá, Joaquim António Rodrigues Pereira, Director do Departamento de Fomento e Serviços Urbanos, Maria Alexandra Reis Subtil, Jurista, Maria Emília Lima Henriques e Bruno Miguel Carvalho Ribeiro, Técnicos Superiores.
+c) - Designar, nos termos do número 1 do artigo 67.º do citado Código, para júri do concurso, os srs. Jorge Manuel da Cunha Mendes Riso, vereador, que presidirá, [nome], Director do Departamento de Fomento e Serviços Urbanos, [nome], Jurista, [nome], Técnicos Superiores.
 
-O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente do Júri nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Técnicos Superiores Eduardo Gavino Silva e Sousa e Hugo Cardona Cardoso.
+O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente do Júri nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Técnicos Superiores [nome].
 
 d) - Ao abrigo do número 2 do artigo 69.º do referido Código, delegar competência no júri do procedimento para:
 

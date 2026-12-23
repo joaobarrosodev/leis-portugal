@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 352/2006 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 13 de Fevereiro de 2006:
 
-Dr. Fernando Adriano Marques Cardoso dos Santos - nomeado provisoriamente assistente de medicina interna, por urgente conveniência de serviço, com efeitos a 13 de Fevereiro de 2006, a que corresponde o escalão 1, índice 120, de quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, em regime de exclusividade (quarenta e duas horas semanais).
+Dr. [nome] - nomeado provisoriamente assistente de medicina interna, por urgente conveniência de serviço, com efeitos a 13 de Fevereiro de 2006, a que corresponde o escalão 1, índice 120, de quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, em regime de exclusividade (quarenta e duas horas semanais).
 
 14 de Fevereiro de 2006. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

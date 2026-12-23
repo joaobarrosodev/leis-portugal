@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 853/2009
 
-Por ter havido lapso, na publicação no Diário da República, 2.ª série, n.º 249, 3.º suplemento de 26 de Dezembro, do despacho n.º 32639-BC/2008, rectifica-se que onde se lê «Luís Pedro Martins Araújo Ferreira» deve ler-se «Luís Pedro Martins Araújo Correia».
+Por ter havido lapso, na publicação no Diário da República, 2.ª série, n.º 249, 3.º suplemento de 26 de Dezembro, do despacho n.º 32639-BC/2008, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 2 de Janeiro de 2009. - A Presidente, Helena Maria Guimarães Sousa Alves.

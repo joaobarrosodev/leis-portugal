@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,15 +309,15 @@ b) Para os candidatos que se encontrem nas situações descritas no n.º 13.2 - 
 
 24 - Composição e identificação do júri - o júri do presente procedimento concursal tem a seguinte composição:
 
-Presidente - licenciada Lúcia da Conceição Dias Sequeira, chefe de divisão Financeira da Câmara Municipal de Ponta Delgada.
+Presidente - licenciada [nome], chefe de divisão Financeira da Câmara Municipal de Ponta Delgada.
 
-1.º vogal efectivo - licenciada Cristina Maria Macedo de Medeiros Torres, técnica superior que substituirá a presidente nas suas ausências e impedimentos.
+1.º vogal efectivo - licenciada [nome], técnica superior que substituirá a presidente nas suas ausências e impedimentos.
 
-2.º vogal efectivo - João António Gonçalves Costa, coordenador técnico.
+2.º vogal efectivo - [nome], coordenador técnico.
 
-1.º vogal suplente - licenciada Ana Cristina Medeiros Aguiar, técnica superior.
+1.º vogal suplente - licenciada [nome], técnica superior.
 
-2.º vogal suplente - Maria de Lurdes Cabral Almeida, coordenadora técnica.
+2.º vogal suplente - [nome], coordenadora técnica.
 
 25 - Direito de participação - no âmbito do exercício do direito de participação dos interessados, nos termos do Código do Procedimento Administrativo, os candidatos devem obrigatoriamente utilizar o modelo de formulário aprovado por despacho do Ministro de Estado e das Finanças (despacho n.º 11 321/2009, de 29 de Abril, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponível no endereço electrónico e local identificados no n.º 4 do presente aviso.
 

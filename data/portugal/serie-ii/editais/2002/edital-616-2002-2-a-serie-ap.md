@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 Edital n.º 616/2002 (2.ª série) - AP. - Manuel João Fontainhas Condenado, presidente da Câmara Municipal de Vila Viçosa:
 
-Torna público que, no uso da competência referida na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal de Vila Viçosa, na 2.ª sessão ordinária realizada no dia 26 de Abril de 2002, sob proposta de Câmara Municipal de Vila Viçosa, aprovada por unanimidade em reunião ordinária realizada no dia 20 de Fevereiro de 2002, sancionou a alteração ao Regulamento do Prémio Bento de Jesus Caraça.
+Torna público que, no uso da competência referida na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal de Vila Viçosa, na 2.ª sessão ordinária realizada no dia 26 de Abril de 2002, sob proposta de Câmara Municipal de Vila Viçosa, aprovada por unanimidade em reunião ordinária realizada no dia 20 de Fevereiro de 2002, sancionou a alteração ao Regulamento do Prémio [nome].
 
 Para conhecimento geral se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
 24 de Julho de 2002. - O Presidente da Câmara, Manuel João Fontainhas Condenado.
 
-Regulamento do Prémio Bento de Jesus Caraça
+Regulamento do Prémio [nome]
 
 I
 
-Tendo em vista o duplo objectivo de homenagear a vida e a obra de Bento de Jesus Caraça por um lado, e incentivar os alunos de Matemática da Escola Secundária Públia Hortênsia de Castro por outro, a Câmara Municipal de Vila Viçosa decidiu criar o Prémio Bento de Jesus Caraça.
+Tendo em vista o duplo objectivo de homenagear a vida e a obra de [nome] por um lado, e incentivar os alunos de Matemática da Escola Secundária Públia Hortênsia de Castro por outro, a Câmara Municipal de Vila Viçosa decidiu criar o Prémio [nome].
 
 II
 

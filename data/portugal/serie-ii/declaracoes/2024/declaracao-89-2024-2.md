@@ -4,7 +4,7 @@ id: pt:dre:894207840:por
 title: Declaração n.º 89/2024/2
 short_title: null
 summary: Eleição do vice-presidente do Supremo Tribunal Administrativo ― Secção de Contencioso Tributário ― juiz conselheiro
-  Francisco António Pedrosa de Areal Rothes.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por eleição realizada no dia 23 de outubro de 2024:
 
-Dr. Francisco António Pedrosa de Areal Rothes, Juiz Conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
+Dr. [nome], Juiz Conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
 
 24 de outubro de 2024. - A Secretária do Supremo Tribunal Administrativo, Maria Zita Pais Paula.
 

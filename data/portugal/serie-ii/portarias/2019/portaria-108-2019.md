@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 108/2019
 
-Considerando que a CP - Comboios de Portugal, E. P. E., pretende contratar o aluguer de mais quatro automotoras da série 592 à RENFE Alquiler de Material Ferroviario Sociedad Mercantil Estatal, S. A., para a prestação do serviço público de transporte ferroviário nas linhas não eletrificadas por um período de quatro anos;
+Considerando que a CP - Comboios de Portugal, E. P. E., pretende contratar o aluguer de mais quatro automotoras da série 592 à [nome], S. A., para a prestação do serviço público de transporte ferroviário nas linhas não eletrificadas por um período de quatro anos;
 
 Considerando que a partir de 1 de janeiro de 2015, a CP, nos termos do n.º 5 do artigo 2.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051) (LEO), com a redação dada pela republicação da [Lei n.º 41/2014](https://diariodarepublica.pt/dr/detalhe/lei/41-2014-25345907), de 10 de julho, assumiu a natureza de entidade pública reclassificada;
 

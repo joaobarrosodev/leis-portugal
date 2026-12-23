@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -367,7 +369,7 @@ Os membros do CMIMO tomam posse perante o Presidente, na primeira reunião plen�
 
 1 - O Município de Odivelas, com sede na Rua Guilherme Gomes Fernandes, n.º 72, 2675-267 Odivelas, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais, no estrito âmbito das atribuições e competências dos municípios, e em respeito do regime vertido no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho de 27 de abril de 2016 relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e na [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que o executa na ordem jurídica nacional.
 
-2 - As pessoas singulares (titular de dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, Dr.ª Paula Ganchinho, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - As pessoas singulares (titular de dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, Dr.ª [nome], sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso, Urbanização [morada] Odivelas.
 
 3 - Os dados pessoais são recolhidos pelo Município de Odivelas para constituição do Conselho Municipal de Integração dos Migrantes, no âmbito do Plano Municipal para Integração dos Migrantes em Odivelas [2019-2022], aprovado na 11.ª Reunião Ordinária da Câmara Municipal de Odivelas e na 10.º Sessão Extraordinária da Assembleia Municipal 2020, respetivamente, a 15 a junho e a 31 de julho, ao abrigo do Plano Estratégico para as Migrações (PEM) aprovado na Resolução de Conselho de Ministros n.º 12-B/2015 e da [Portaria n.º 156-A/2016](https://diariodarepublica.pt/dr/detalhe/portaria/156-a-2016-74590252) - Diário da República n.º 106/2016, Série I de 2016-06-02, referente ao Fundo para o Asilo, a Migração e a Integração (FAMI).
 

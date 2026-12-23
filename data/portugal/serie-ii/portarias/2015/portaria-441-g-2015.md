@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando que a partir de 1 de janeiro de 2015 a CP, nos termos do n.º 5 do 
 
 Considerando que de acordo com o estabelecido no artigo 45.º da LEO os compromissos que deem origem a encargos plurianuais apenas podem ser assumidos mediante prévia autorização, a conceder por portaria dos membros do Governo da área das Finanças e da tutela setorial.
 
-Considerando que os referidos serviços de manutenção e reparação das Automotoras Quádruplas Elétricas da série 3500 decorrem durante 10 anos, torna-se, assim, necessário proceder à repartição plurianual dos encargos financeiros resultantes do contrato a celebrar nos anos económicos de 2016 a 2026.
+Considerando que os referidos serviços de manutenção e reparação das [nome] da série 3500 decorrem durante 10 anos, torna-se, assim, necessário proceder à repartição plurianual dos encargos financeiros resultantes do contrato a celebrar nos anos económicos de 2016 a 2026.
 
 Considerando que a CP está integrada no perímetro do Orçamento de Estado e como tal impossibilitada de recorrer a financiamentos bancários, pelo que a cobertura das despesas de investimento previstas neste contrato será assegurada pelo acionista Estado pela atribuição de dotações de capital ou empréstimos.
 

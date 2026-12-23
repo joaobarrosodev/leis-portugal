@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,6 +244,6 @@ d) Apoio técnico e/ou preparação e acompanhamento de declarações quando tal
 
 Os casos omissos e não especialmente previstos ou que não impliquem a dependência funcional dos assessores relativamente ao Conselho Superior da Magistratura serão resolvidos por despacho do Juiz Presidente da Comarca.
 
-24 de outubro de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+24 de outubro de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315811787

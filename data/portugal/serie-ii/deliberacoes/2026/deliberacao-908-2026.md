@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ c) Departamento de Supervisão Prudencial;
 
 d) Gabinete do Património e Continuidade de Negócio.
 
-3 - Delegar no Vogal do Conselho de Administração José Diogo Duarte Santos de Alarcão e Silva, com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
+3 - Delegar no Vogal do Conselho de Administração [nome], com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
 
 a) Departamento de Autorizações e Registos;
 
@@ -160,7 +162,7 @@ d) Gabinete de Controlo Interno, com exceção das matérias referidas na alíne
 
 e) Gabinete de Literacia Financeira.
 
-4 - Delegar na Vogal do Conselho de Administração Maria Paula dos Reis Vaz Freire, com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
+4 - Delegar na Vogal do Conselho de Administração [nome], com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
 
 a) Departamento de Compras e Contratação;
 
@@ -170,7 +172,7 @@ c) Departamento de Mediação e Novos Canais;
 
 d) Unidade de Apoio ao Fundo de Acidentes de Trabalho.
 
-5 - Delegar na Vogal do Conselho de Administração Carla Cristina Martins de Sá Pereira, com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
+5 - Delegar na Vogal do Conselho de Administração [nome], com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
 
 a) Departamento de Fundos de Pensões;
 
@@ -180,7 +182,7 @@ c) Gabinete de Inovação Tecnológica;
 
 d) Unidade de Apoio ao Fundo de Garantia Automóvel.
 
-6 - Delegar no Presidente, Gabriel Rodrigo Ribeiro Tavares Bernardino, no Vice-Presidente, Rui Nuno Garcia de Pina Neves Baleiras, no Vogal José Diogo Duarte Santos de Alarcão e Silva, na Vogal Maria Paula dos Reis Vaz Freire e na Vogal Carla Cristina Martins de Sá Pereira os seguintes poderes e competências, previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, que podem ser exercidos por cada um individualmente, e ser objeto de subdelegação:
+6 - Delegar no Presidente, Gabriel Rodrigo Ribeiro Tavares Bernardino, no Vice-Presidente, Rui Nuno Garcia de Pina Neves Baleiras, no Vogal [nome], na Vogal [nome] e na Vogal [nome] os seguintes poderes e competências, previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, que podem ser exercidos por cada um individualmente, e ser objeto de subdelegação:
 
 a) Constituir mandatários da ASF ou dos Fundos por ela geridos, em juízo e fora dele, incluindo a faculdade de substabelecer, ao abrigo da alínea l) do n.º 1, e com respeito pelo disposto no n.º 1 do artigo 50.º dos Estatutos da ASF;
 
@@ -234,7 +236,7 @@ i) Emitir recomendações, ao abrigo da alínea e) do n.º 7;
 
 j) Assegurar a recolha, tratamento e publicação de dados estatísticos sobre a atividade seguradora, resseguradora, de mediação de seguros e de fundos de pensões, bem como de outros elementos informativos necessários para fins estatísticos, ao abrigo da alínea a) do n.º 8.
 
-9 - Os poderes delegados, com a faculdade de subdelegar, no Vogal José Diogo Duarte Santos de Alarcão e Silva abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 3 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
+9 - Os poderes delegados, com a faculdade de subdelegar, no Vogal [nome] abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 3 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
 
 a) Exercer os poderes de direção do pessoal, nos termos da alínea i) do n.º 1;
 
@@ -304,7 +306,7 @@ q) Assegurar a análise, tratamento e resposta às denúncias apresentadas atrav
 
 r) Assegurar a análise, tratamento e resposta às reclamações apresentadas contra a ASF, nos termos do n.º 10.
 
-10 - Os poderes delegados, com a faculdade de subdelegar, na Vogal Maria Paula dos Reis Vaz Freire abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 4 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
+10 - Os poderes delegados, com a faculdade de subdelegar, na Vogal [nome] abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 4 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
 
 a) Exercer os poderes de direção do pessoal, nos termos da alínea i) do n.º 1;
 
@@ -334,7 +336,7 @@ m) Ao abrigo da alínea b) do n.º 9, assegurar a prática pela ASF de todos os 
 
 n) Determinar a abertura de processos de averiguações preliminares, nos termos do artigo 2.º do regime aprovado pelo artigo 3.º da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro.
 
-11 - Os poderes delegados, com a faculdade de subdelegar, na Vogal Carla Cristina Martins de Sá Pereira abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 5 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
+11 - Os poderes delegados, com a faculdade de subdelegar, na Vogal [nome] abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 5 da presente deliberação, e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
 
 a) Exercer os poderes de direção do pessoal, nos termos da alínea i) do n.º 1;
 
@@ -368,13 +370,13 @@ e) Assegurar a representação da ASF no Conselho Consultivo da Comissão do Mer
 
 13 - Delegar no Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras, ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para assegurar a representação da ASF na Organização para a Cooperação e Desenvolvimento Económico (OCDE).
 
-14 - Delegar na Vogal Maria Paula dos Reis Vaz Freire, ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para:
+14 - Delegar na Vogal [nome], ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para:
 
 a) Assegurar a representação da ASF no Conselho Geral da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo (AMLA);
 
 b) Assegurar a representação da ASF na Comissão de Coordenação de Políticas de Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo.
 
-15 - Delegar na Vogal Carla Cristina Martins de Sá Pereira, ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para assegurar a representação da ASF na Associação de Supervisores de Seguros da América Latina (ASSAL).
+15 - Delegar na Vogal [nome], ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para assegurar a representação da ASF na Associação de Supervisores de Seguros da América Latina (ASSAL).
 
 16 - As delegações e subdelegações de competências para a autorização de despesas e pagamentos são objeto de deliberações autónomas.
 
@@ -384,7 +386,7 @@ II - Regras de substituição:
 
 a) Nas situações de falta ou impedimento do Presidente Gabriel Rodrigo Ribeiro Tavares Bernardino, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 1 e do n.º 7 da presente deliberação, é assegurada nos seguintes termos:
 
-i) No que se refere ao Departamento de Análise de Riscos e Solvência, pela Vogal Carla Cristina Martins de Sá Pereira;
+i) No que se refere ao Departamento de Análise de Riscos e Solvência, pela Vogal [nome];
 
 ii) No que se refere ao Departamento de Comunicação, pelo Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras;
 
@@ -402,59 +404,59 @@ ii) No que se refere ao Departamento Financeiro, pelo Presidente Gabriel Rodrigo
 
 iii) No que se refere ao Departamento de Supervisão Prudencial, pelo Presidente Gabriel Rodrigo Ribeiro Tavares Bernardino;
 
-iv) No que se refere ao Gabinete do Património e Continuidade de Negócio, pela Vogal Carla Cristina Martins de Sá Pereira;
+iv) No que se refere ao Gabinete do Património e Continuidade de Negócio, pela Vogal [nome];
 
-c) Nas situações de falta ou impedimento do Vogal José Diogo Duarte Santos de Alarcão e Silva, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 3 e do n.º 9 da presente deliberação, é assegurada nos seguintes termos:
+c) Nas situações de falta ou impedimento do Vogal [nome], a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 3 e do n.º 9 da presente deliberação, é assegurada nos seguintes termos:
 
 i) No que se refere ao Departamento de Autorizações e Registos, pelo Presidente Gabriel Rodrigo Ribeiro Tavares Bernardino;
 
-ii) No que se refere ao Departamento de Desenvolvimento de Recursos Humanos, pela Vogal Maria Paula dos Reis Vaz Freire;
+ii) No que se refere ao Departamento de Desenvolvimento de Recursos Humanos, pela Vogal [nome];
 
-iii) No que se refere ao Departamento de Supervisão da Conduta de Mercado, pela Vogal Maria Paula dos Reis Vaz Freire;
+iii) No que se refere ao Departamento de Supervisão da Conduta de Mercado, pela Vogal [nome];
 
-iv) No que se refere ao Gabinete de Controlo Interno, com exceção das matérias relativas à Auditoria Interna e aos Códigos de Conduta da ASF, pela Vogal Maria Paula dos Reis Vaz Freire;
+iv) No que se refere ao Gabinete de Controlo Interno, com exceção das matérias relativas à Auditoria Interna e aos Códigos de Conduta da ASF, pela Vogal [nome];
 
-v) No que se refere ao Gabinete de Literacia Financeira, a sua substituição é assegurada pela Vogal Carla Cristina Martins de Sá Pereira;
+v) No que se refere ao Gabinete de Literacia Financeira, a sua substituição é assegurada pela Vogal [nome];
 
-d) Nas situações de falta ou impedimento da Vogal Maria Paula dos Reis Vaz Freire, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 4 e do n.º 10 da presente deliberação, é assegurada nos seguintes termos:
+d) Nas situações de falta ou impedimento da Vogal [nome], a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 4 e do n.º 10 da presente deliberação, é assegurada nos seguintes termos:
 
-i) No que se refere ao Departamento de Compras e Contratação, pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+i) No que se refere ao Departamento de Compras e Contratação, pelo Vogal [nome];
 
-ii) No que se refere ao Departamento Jurídico, pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+ii) No que se refere ao Departamento Jurídico, pelo Vogal [nome];
 
-iii) No que se refere ao Departamento de Mediação e Novos Canais, pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+iii) No que se refere ao Departamento de Mediação e Novos Canais, pelo Vogal [nome];
 
-iv) No que se refere à Unidade de Apoio ao Fundo de Acidentes de Trabalho, pela Vogal Carla Cristina Martins de Sá Pereira;
+iv) No que se refere à Unidade de Apoio ao Fundo de Acidentes de Trabalho, pela Vogal [nome];
 
-e) Nas situações de falta ou impedimento da Vogal Carla Cristina Martins de Sá Pereira, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 5 e do n.º 11 da presente deliberação, é assegurada nos seguintes termos:
+e) Nas situações de falta ou impedimento da Vogal [nome], a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 5 e do n.º 11 da presente deliberação, é assegurada nos seguintes termos:
 
 i) No que se refere ao Departamento de Fundos de Pensões, pelo Presidente Gabriel Rodrigo Ribeiro Tavares Bernardino;
 
 ii) No que se refere ao Departamento de Sistemas de Informação, pelo Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras;
 
-iii) No que se refere ao Gabinete de Inovação Tecnológica, pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+iii) No que se refere ao Gabinete de Inovação Tecnológica, pelo Vogal [nome];
 
-iv) No que se refere à Unidade de Apoio ao Fundo de Garantia Automóvel, pela Vogal Maria Paula dos Reis Vaz Freire.
+iv) No que se refere à Unidade de Apoio ao Fundo de Garantia Automóvel, pela Vogal [nome].
 
 18 - Ao abrigo do n.º 3 do artigo 20.º e do n.º 1 do artigo 42.º, ambos do CPA, o Conselho de Administração aprova as seguintes regras especiais de substituição, com natureza regimental:
 
 a) Nas situações de falta ou impedimento do Presidente Gabriel Rodrigo Ribeiro Tavares Bernardino, a sua substituição é assegurada nos seguintes termos:
 
-i) No Conselho de Supervisores da Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), pelo Diretor do Departamento de Supervisão Prudencial, Hugo Miguel Moreira Borginho, para efeitos do disposto no n.º 2 do artigo 40.º do Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
+i) No Conselho de Supervisores da Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), pelo Diretor do Departamento de Supervisão Prudencial, [nome], para efeitos do disposto no n.º 2 do artigo 40.º do Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
 ii) Na Associação Internacional de Supervisores de Seguros (IAIS), pelo Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras;
 
-iii) Na Associação de Supervisores de Seguros Lusófonos (ASEL), pela Vogal Carla Cristina Martins de Sá Pereira;
+iii) Na Associação de Supervisores de Seguros Lusófonos (ASEL), pela Vogal [nome];
 
-b) Nas situações de falta ou impedimento do Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras, a sua substituição na Organização para a Cooperação e Desenvolvimento Económico (OCDE) é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+b) Nas situações de falta ou impedimento do Vice-Presidente Rui Nuno Garcia de Pina Neves Baleiras, a sua substituição na Organização para a Cooperação e Desenvolvimento Económico (OCDE) é assegurada pelo Vogal [nome];
 
-c) Nas situações de falta ou impedimento da Vogal Maria Paula dos Reis Vaz Freire, a sua substituição é assegurada nos seguintes termos:
+c) Nas situações de falta ou impedimento da Vogal [nome], a sua substituição é assegurada nos seguintes termos:
 
-i) No Conselho Geral da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo (AMLA), pelo Diretor do Departamento Jurídico, João Miguel Roberto de Santa Rita Colaço;
+i) No Conselho Geral da Autoridade para o Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo (AMLA), pelo Diretor do Departamento Jurídico, [nome];
 
-ii) Na Comissão de Coordenação de Políticas de Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+ii) Na Comissão de Coordenação de Políticas de Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo, pelo Vogal [nome];
 
-d) Nas situações de falta ou impedimento da Vogal Carla Cristina Martins de Sá Pereira, a sua substituição na Associação de Supervisores de Seguros da América Latina (ASSAL) é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva.
+d) Nas situações de falta ou impedimento da Vogal [nome], a sua substituição na Associação de Supervisores de Seguros da América Latina (ASSAL) é assegurada pelo Vogal [nome].
 
 III - Produção de efeitos, ratificação de atos praticados e publicação:
 

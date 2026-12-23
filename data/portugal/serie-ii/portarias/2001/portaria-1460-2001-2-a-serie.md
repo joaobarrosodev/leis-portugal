@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1460/2001 (2.ª série)
 
-Portaria n.º 1460/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o 10387, primeiro-tenente da classe de médicos navais Fernando Manuel da Rocha Alves (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Janeiro de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 3 do artigo 62.º e para efeitos do n.º 2 do artigo 68.º, ficando supranumerário ao quadro conforme a alínea c) do n.º 2 do artigo 175.º, todos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 1460/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o [número], primeiro-tenente da classe de médicos navais [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Janeiro de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 3 do artigo 62.º e para efeitos do n.º 2 do artigo 68.º, ficando supranumerário ao quadro conforme a alínea c) do n.º 2 do artigo 175.º, todos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do 10186, capitão-tenente da classe de médicos navais Pedro Jorge dos Santos Monteiro Torres, e à direita do 10288, capitão-tenente MN Nuno Manuel de Freitas Lomelino Gomes Machado.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do [número], capitão-tenente da classe de médicos navais [nome], e à direita do [número], capitão-tenente MN [nome].
 
 10 de Agosto de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

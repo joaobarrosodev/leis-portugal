@@ -4,7 +4,7 @@ id: pt:dre:2540360:por
 title: Deliberação n.º 646/2011
 short_title: null
 summary: Nomeação, em regime de substituição, como directora do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira
-  da licenciada Fernanda de Jesus Infante Fialho
+  da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,17 +101,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas;
 
-Considerando que a licenciada Fernanda de Jesus Infante Fialho, técnica superior do mapa de pessoal da Direcção-Geral dos Serviços Prisionais - Ministério da Justiça, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira:
+Considerando que a licenciada [nome], técnica superior do mapa de pessoal da Direcção-Geral dos Serviços Prisionais - Ministério da Justiça, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira:
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Fernanda de Jesus Infante Fialho, Directora do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear a licenciada [nome], Directora do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Biográfica
 
-Fernanda de Jesus Infante Fialho, nascida em [data], no concelho de Moura, assessora principal da carreira técnica superior do quadro da Direcção-Geral dos Serviços Prisionais.
+[nome], nascida em [data], no concelho de Moura, assessora principal da carreira técnica superior do quadro da Direcção-Geral dos Serviços Prisionais.
 
 1 - Habilitações académicas e profissionais:
 
@@ -133,7 +135,7 @@ Curso sobre dinâmica de grupos, da Direcção-Geral da Segurança Social, 1985.
 
 2 - Cargos e funções exercidas:
 
-Directora Executiva do CED Nuno Álvares Pereira, desde Julho de 2007;
+[nome], desde Julho de 2007;
 
 Adjunta da Direcção do Estabelecimento Prisional de Caxias, de 2006 a 2007;
 

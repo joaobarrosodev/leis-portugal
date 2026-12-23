@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Na óptica dos membros, a grande novidade prende-se com a desnecessidade de proc
 
 A temática inerente à intervenção de uma contraparte central, pela densificação de que foi alvo no Código dos Valores Mobiliários, é expurgada do diploma dos mercados, sendo objecto de regulamento próprio.
 
-Assim, ao abrigo do disposto nos artigos 198.º, 216.º, 221.º, n.º 9, 222.º, n.º 3, 224.º, n.º 9, 315.º, n.º 4, 351.º, n.º 1, e artigo 369.º, n.º 1, todos do Código dos Valores Mobiliários, submetido o projecto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I. P., a INTERBOLSA - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia S. A., a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., e a direcção do PEXSETTLE, o conselho directivo da CMVM aprovou o seguinte regulamento:
+Assim, ao abrigo do disposto nos artigos 198.º, 216.º, 221.º, n.º 9, 222.º, n.º 3, 224.º, n.º 9, 315.º, n.º 4, 351.º, n.º 1, e artigo 369.º, n.º 1, todos do Código dos Valores Mobiliários, submetido o projecto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I. P., a INTERBOLSA - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia S. A., a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., e a direcção do PEXSETTLE, o conselho directivo da CMVM aprovou o seguinte regulamento:
 
 ### CAPÍTULO I — Âmbito
 

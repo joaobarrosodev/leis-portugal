@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ validation:
 
 # Deliberação n.º 1331/2001
 
-Deliberação n.º 1331/2001. - Nos termos da alínea b) do n.º 1 do artigo 68.º, dos n.os 1 e 4 do artigo 215.º e do artigo 244.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, foi promovido ao posto de major-general o CORTIR INF 01523065, Norberto Crisante de Sousa Bernardes, conforme deliberação do Conselho de Chefes de Estado-Maior, em 12 de Julho de 2001, confirmada pelo Conselho Superior de Defesa Nacional, em 17 de Julho de 2001, ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com a nova redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho.
+Deliberação n.º 1331/2001. - Nos termos da alínea b) do n.º 1 do artigo 68.º, dos n.os 1 e 4 do artigo 215.º e do artigo 244.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, foi promovido ao posto de major-general o CORTIR INF [número], [nome], conforme deliberação do Conselho de Chefes de Estado-Maior, em 12 de Julho de 2001, confirmada pelo Conselho Superior de Defesa Nacional, em 17 de Julho de 2001, ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com a nova redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho.
 
 Para efeitos da alínea b) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, o oficial general promovido conta a antiguidade do novo posto desde 12 de Julho de 2001, data a partir da qual lhe são devidos os respectivos vencimentos.
 
-Fica colocado imediatamente à esquerda do MGEN 05814064, Manuel Guilherme de Carvalho Figueiredo.
+Fica colocado imediatamente à esquerda do MGEN [número], [nome].
 
 18 de Julho de 2001. - O Director, Eduardo Augusto Carneiro Teixeira, major-general.

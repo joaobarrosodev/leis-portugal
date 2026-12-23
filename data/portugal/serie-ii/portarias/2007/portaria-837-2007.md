@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2574822:por
 title: Portaria n.º 837/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TMMA 064918-L, Francisco Manuel Barra Ludovino Caixinha Beirolas
+summary: Promoção ao posto de MAJ do CAP TMMA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMA:
 
 Major:
 
-CAP TMMA Q 064918-L, Francisco Manuel Barra Ludovino Caixinha Beirolas, CFMTFA.
+CAP TMMA Q [número], [nome], CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMA 059748-B, Fernando Manuel Faria da Silva Carneiro, verificada em 6 de Julho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMA [número], [nome], verificada em 6 de Julho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 6 de Julho de 2007.
 

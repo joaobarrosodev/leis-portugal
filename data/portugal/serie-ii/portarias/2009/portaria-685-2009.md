@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,34 +87,34 @@ validation:
 
 Manda o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14 de Abril de 2009, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 01618401 Susana Rodrigues Melo - CM;
+ASP RC NIM [número] [nome] - CM;
 
-ASP RC NIM 00454799 Andreia Cristina Gonçalves Matias - CCS/Brig Mec;
+ASP RC NIM [número] [nome] - CCS/Brig Mec;
 
-ASP RC NIM 04785498 Nelson Fernando Garcia Tavares - UnAp/ZMA;
+ASP RC NIM [número] [nome] - UnAp/ZMA;
 
-ASP RC NIM 00835601 Aurora Manuela dos Reis Pinto - RC 3;
+ASP RC NIM [número] [nome] - RC 3;
 
-ASP RC NIM 05812499 Lucinda Amorim de Lima - RC 3;
+ASP RC NIM [número] [nome] - RC 3;
 
-ASP RC NIM 07299899 Luís Filipe do Amaral Soares - RI 13;
+ASP RC NIM [número] [nome] - RI 13;
 
-ASP RC NIM 06688499 Marco Alexandre de Sousa Pereira - GAC/Brig Mec;
+ASP RC NIM [número] [nome] - GAC/Brig Mec;
 
-ASP RC NIM 10688901 Marco António Ferraz Afonso - RC 6;
+ASP RC NIM [número] [nome] - RC 6;
 
-ASP RC NIM 07323000 Ricardo Jorge Gonçalves Gomes - ETP;
+ASP RC NIM [número] [nome] - ETP;
 
-ASP RC NIM 08446397 Nelson Marques Cavaco - CR Lisboa;
+ASP RC NIM [número] [nome] - CR Lisboa;
 
-ASP RC NIM 08598402 Fernando Henrique Pires Junior - IMPE;
+ASP RC NIM [número] [nome] - IMPE;
 
-ASP RC NIM 01124200 Catarina Montês Canário Santos - BApSvc/Brig Mec;
+ASP RC NIM [número] [nome] - BApSvc/Brig Mec;
 
-ASP RC NIM 06253400 José Dias Fernandes - RAAA 1;
+ASP RC NIM [número] [nome] - RAAA 1;
 
-ASP RC NIM 02204798 Alexandra Sofia de Vasconcelos Pinto Monteiro - RAAA 1.
+ASP RC NIM [número] [nome] - RAAA 1.
 
-24 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+24 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 202110262

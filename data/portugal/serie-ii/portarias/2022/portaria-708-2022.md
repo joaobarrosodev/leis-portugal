@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202013627:por
 title: Portaria n.º 708/2022
 short_title: null
-summary: Nomeação do Sargento Bruno António dos Santos da Silva para cargo no Allied Land Command, Turquia
+summary: Nomeação do Sargento [nome] para cargo no Allied Land Command, Turquia
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 12801296 SAJ PESSEC Bruno António dos Santos da Silva para o cargo OLC GXDX0040 - Staff Assistant (Administration)", no Allied Land Command, em Izmir, Turquia, em substituição do 00201792 SAJ INF Nuno Miguel Monteiro Pacheco Nascimento, sendo este exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] SAJ PESSEC [nome] para o cargo OLC GXDX0040 - Staff Assistant (Administration)", no Allied Land Command, em Izmir, Turquia, em substituição do [número] SAJ INF [nome], sendo este exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

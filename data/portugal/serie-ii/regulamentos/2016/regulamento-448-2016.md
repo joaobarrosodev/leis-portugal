@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74414947:por
 title: Regulamento n.º 448/2016
 short_title: null
-summary: Regulamento da Utilização do Centro de Alto Rendimento de Surf da Nazaré
+summary: Regulamento da Utilização do Centro de Alto Rendimento de Surf [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ validation:
 
 # Regulamento n.º 448/2016
 
-Torna-se público que, no âmbito dos poderes de gestão do Centro de Alto Rendimento de Surf da Nazaré, aprovados pela Assembleia Municipal da Nazaré, em sessão do dia 29 de dezembro de 2015, formalizados no contrato-programa estabelecido entre a Câmara Municipal da Nazaré e a Nazaré Qualifica, E. M., Unipessoal, Lda., publica-se o Regulamento da Utilização do Centro de Alto Rendimento de Surf da Nazaré, aprovado no dia 18 de março de 2016 em sede da Comissão de Gestão Local do Centro de Alto Rendimento de Surf da Nazaré.
+Torna-se público que, no âmbito dos poderes de gestão do Centro de Alto Rendimento de Surf [nome], aprovados pela Assembleia Municipal da Nazaré, em sessão do dia 29 de dezembro de 2015, formalizados no contrato-programa estabelecido entre a Câmara Municipal da Nazaré e a [nome], E. M., Unipessoal, Lda., publica-se o Regulamento da Utilização do Centro de Alto Rendimento de Surf [nome], aprovado no dia 18 de março de 2016 em sede da Comissão de Gestão Local do Centro de Alto Rendimento de Surf [nome].
 
 Torna-se, ainda, público que o regulamento entra em vigor no dia seguinte após a sua publicação no Diário da República.
 
-2 de maio de 2016. - O Presidente do Conselho de Gerência da Nazaré Qualifica, E. M., Unipessoal, Lda., Walter Manuel Cavaleiro Chicharro.
+2 de maio de 2016. - O Presidente do Conselho de Gerência da [nome], E. M., Unipessoal, Lda., [nome].
 
-Regulamento da Utilização do Centro de Alto Rendimento de Surf da Nazaré (CAR)
+Regulamento da Utilização do Centro de Alto Rendimento de Surf [nome] (CAR)
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente regulamento estabelece as normas gerais e condições de utilização e funcionamento do Centro de Alto Rendimento de Surf da Nazaré (CAR)
+O presente regulamento estabelece as normas gerais e condições de utilização e funcionamento do Centro de Alto Rendimento de Surf [nome] (CAR)
 
 ###### Artigo 2.º — Propriedade e Gestão
 
 1 - O CAR é propriedade da Câmara Municipal da Nazaré.
 
-2 - A gestão do CAR é realizada por uma Comissão de Gestão Local composta por representantes do Município, da Federação Portuguesa de Surf, Instituto Português do Desporto e Juventude, Nazaré Qualifica, E. M. - Unipessoal, Lda., e Clube de Desportos Alternativos da Nazaré.
+2 - A gestão do CAR é realizada por uma Comissão de Gestão Local composta por representantes do Município, da Federação Portuguesa de Surf, Instituto Português do Desporto e Juventude, [nome], E. M. - Unipessoal, Lda., e Clube de Desportos Alternativos [nome].
 
 ###### Artigo 3.º — Infraestruturas
 
@@ -156,7 +158,7 @@ A utilização das instalações desportivas do Centro de Alto Rendimento obedec
 
 a) Federação Portuguesa de Surf;
 
-b) Clube de Desportos Alternativos da Nazaré;
+b) Clube de Desportos Alternativos [nome];
 
 c) Atividades de treino e competição, de Associações e Federações sediadas no Concelho;
 

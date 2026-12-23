@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Na sequência da publicação do [Aviso n.º 14748/2024/2](https://diariodarepub
 
 Onde se lê:
 
-«Andréa Celina Martins Ferreira - 15 valores, Clara Maria Ferreira de Almeida - 15 valores, Cláudia Sofia Silveira Reis - 15 valores, Daniela Costa Serrario - 15 valores, Flávia Cardoso Torcato - 18,400 valores»
+«[nome] - 15 valores, [nome] - 15 valores, [nome] - 15 valores, [nome] - 15 valores, [nome] - 18,400 valores»
 
 deve ler-se:
 
-«Andréa Celina Martins Ferreira - 16,740 valores, Clara Maria Ferreira de Almeida - 16,740 valores, Cláudia Sofia Silveira Reis - 16,740 valores, Daniela Costa Serrario - 16,740 valores, Flávia Cardoso Torcato - 17,940 valores»
+«[nome] - 16,740 valores, [nome] - 16,740 valores, [nome] - 16,740 valores, [nome] - 16,740 valores, [nome] - 17,940 valores»
 
 3 de julho de 2025. - O Diretor Delegado de Administração, Leandro Miguel Gomes de Sousa.
 

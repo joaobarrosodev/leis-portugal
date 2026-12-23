@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,13 +131,13 @@ Assim, pela derrogação da alínea b) do n.º 3 e n.º 6 do artigo 364.º da [L
 
 Pelo Empregador Público:
 
-Pedro Cegonho, Presidente da Junta de Freguesia de Campo de Ourique; e
+[nome], Presidente da Junta de Freguesia de Campo de Ourique; e
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalho Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -539,15 +541,15 @@ Pelo Empregador Público:
 
 Junta de Freguesia de Campo de Ourique, representada por:
 
-Pedro Cegonho, Presidente da Junta de Freguesia de Campo de Ourique.
+[nome], Presidente da Junta de Freguesia de Campo de Ourique.
 
 Pela Associação Sindical:
 
 Sindicato dos Trabalhadores do Município de Lisboa, representado por:
 
-José Vítor dos Reis, na qualidade de Presidente da Direção.
+[nome], na qualidade de Presidente da Direção.
 
-Delfino Navalho Serras, na qualidade de membro da Comissão Executiva.
+[nome], na qualidade de membro da Comissão Executiva.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 281/2015, a fl. 70 do livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 702/2026/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 153, de 10 de agosto de 2026, o [Aviso n.º 19754/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19754-2026-1155135529), referente à consolidação definitiva da mobilidade intercategorias, retifica-se que, onde se lê «Olga Maria Silva Saldanha, carreira/categoria Assistente Técnico, com efeitos a 2 de julho de 2026, posicionada na 2.ª posição, nível 17 da Tabela Remuneratória Única, a que corresponde o valor de 1551,78 €» deve ler-se «Olga Maria Silva Saldanha, carreira/categoria Coordenadora Técnica, com efeitos a 2 de julho de 2026, posicionada na 2.ª posição, nível 17 da Tabela Remuneratória Única, a que corresponde o valor de 1551,78 €»
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 153, de 10 de agosto de 2026, o [Aviso n.º 19754/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19754-2026-1155135529), referente à consolidação definitiva da mobilidade intercategorias, retifica-se que, onde se lê «[nome], carreira/categoria Assistente Técnico, com efeitos a 2 de julho de 2026, posicionada na 2.ª posição, nível 17 da Tabela Remuneratória Única, a que corresponde o valor de 1551,78 €» deve ler-se «[nome], carreira/categoria Coordenadora Técnica, com efeitos a 2 de julho de 2026, posicionada na 2.ª posição, nível 17 da Tabela Remuneratória Única, a que corresponde o valor de 1551,78 €»
 
 10 de agosto de 2026. - A Vereadora, Dr.ª Carla Maria Rodrigues Costa.
 

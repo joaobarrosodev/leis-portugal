@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ b) E, em consequência, julgar improcedente o presente recurso.
 
 Custas pela recorrente, fixando-se a taxa de justiça em 25 unidades de conta, ponderados os critérios referidos no artigo 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro (artigo 6.º, n.º 1, do mesmo diploma).
 
-Lisboa, 13 de março de 2019. - Catarina Sarmento e Castro - Pedro Machete - Fernando Vaz Ventura - Manuel da Costa Andrade.
+Lisboa, 13 de março de 2019. - [nome] - [nome] - [nome] - [nome].
 
 [Acórdão retificado pelo Acórdão n.º 206/19]
 

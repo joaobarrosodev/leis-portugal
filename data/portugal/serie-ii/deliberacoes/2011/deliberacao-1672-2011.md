@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 5 de Julho de 2011:
 
-Mestre Cristina Maria Gomes Cordeiro Santos, cessa as funções de coordenadora do internato médico de medicina legal da Delegação do Centro do INML, I. P., com efeitos a partir de 6 de Julho de 2011.
+Mestre [nome], cessa as funções de coordenadora do internato médico de medicina legal da Delegação do Centro do INML, I. P., com efeitos a partir de 6 de Julho de 2011.
 
-Lic.ª Natividade do Rosário Vale Caveiro Lemos da Silva, nomeada coordenadora do internato médico de medicina legal da Delegação do Centro do INML, I. P., com efeitos a partir de 6 de Julho de 2011, nos termos das disposições conjugadas do n.º 5 do artigo 16.º da Portaria n.º 251/2011, de 24 de Junho e do n.º 1 do artigo 3.º do Regulamento do Internato Médico da Especialidade de Medicinal Legal, aprovado pela Portaria n.º 1002/2007, de 30 de Agosto
+Lic.ª [nome], nomeada coordenadora do internato médico de medicina legal da Delegação do Centro do INML, I. P., com efeitos a partir de 6 de Julho de 2011, nos termos das disposições conjugadas do n.º 5 do artigo 16.º da Portaria n.º 251/2011, de 24 de Junho e do n.º 1 do artigo 3.º do Regulamento do Internato Médico da Especialidade de Medicinal Legal, aprovado pela Portaria n.º 1002/2007, de 30 de Agosto
 
 8 de Agosto de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 150/2002 (2.ª série) - AP
 
-Edital n.º 150/2002 (2.ª série) - AP. - Dr. António Manuel trincho Ribeiro, presidente da Câmara Municipal de Castelo de Vide: Torna público, nos termos do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, que a referida Câmara Municipal, em reunião ordinária realizada no passado dia 6 de Fevereiro aprovou o Regulamento de Inventário e Cadastro do Património Municipal, a que a Assembleia Municipal conferiu beneplácito na sessão realizada no dia 25 de Fevereiro de 2002. Para geral conhecimento se publica este edital e outros de igual teor que vão ser afixados nos locais de estilo.
+Edital n.º 150/2002 (2.ª série) - AP. - Dr. [nome] trincho Ribeiro, presidente da Câmara Municipal de Castelo de Vide: Torna público, nos termos do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, que a referida Câmara Municipal, em reunião ordinária realizada no passado dia 6 de Fevereiro aprovou o Regulamento de Inventário e Cadastro do Património Municipal, a que a Assembleia Municipal conferiu beneplácito na sessão realizada no dia 25 de Fevereiro de 2002. Para geral conhecimento se publica este edital e outros de igual teor que vão ser afixados nos locais de estilo.
 
 4 de Março de 2002. - O Presidente da Câmara, António Manuel Grincho Ribeiro.
 

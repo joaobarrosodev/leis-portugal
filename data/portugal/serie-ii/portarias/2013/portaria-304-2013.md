@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2087471:por
 title: Portaria n.º 304/2013
 short_title: null
-summary: Classifica como sítio de interesse público a Necrópole Megalítica da Rabuje, na Herdade dos Sardos e na Herdade da
-  Rabujem, freguesia e concelho de Monforte, distrito de Portalegre
+summary: Classifica como sítio de interesse público a [nome], na Herdade dos Sardos e na Herdade da Rabujem, freguesia e concelho
+  de Monforte, distrito de Portalegre
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 304/2013
 
-A Necrópole Megalítica da Rabuje inclui uma concentração de monumentos megalíticos que demonstra a evolução arquitetónica e das práticas funerárias entre o 4.º e o 3.º milénios a.C. no sul do país, e particularmente do norte alentejano.
+A [nome] inclui uma concentração de monumentos megalíticos que demonstra a evolução arquitetónica e das práticas funerárias entre o 4.º e o 3.º milénios a.C. no sul do país, e particularmente do norte alentejano.
 
 Constituindo-se como uma necrópole integrada, com estreita relação com o território envolvente, os limites da área classificada envolvem a área de dispersão destes sítios megalíticos. Assim, esta necrópole inclui nove ocorrências, sete sepulcros megalíticos e duas rochas gravadas, refletindo a intensa pesquisa arqueológica desenvolvida em Monforte.
 
@@ -113,7 +115,7 @@ Pelos conhecimentos atuais, a necrópole da Rabuje (também designada como clust
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, as áreas relativas às Antas (ou Monumentos) 1 a 5 são consideradas non aedificandi, ficando toda a restante área sujeita ao estabelecimento pela tutela de medidas de diagnóstico arqueológico prévias a quaisquer trabalhos que impliquem movimentações do subsolo ou alterações do coberto vegetal.
 
-A classificação da Necrópole Megalítica da Rabuje reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e à importância do bem do ponto de vista da investigação arqueológica.
+A classificação da [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e à importância do bem do ponto de vista da investigação arqueológica.
 
 Procedeu-se à audiência escrita dos interessados, nos termos gerais do artigo 101.º do Código do Procedimento Administrativo e de acordo com o previsto no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro.
 
@@ -125,7 +127,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-1 - É classificada como sítio de interesse público a Necrópole Megalítica da Rabuje, na Herdade dos Sardos e na Herdade da Rabujem, freguesia e concelho de Monforte, distrito de Portalegre, conforme plantas constantes do anexo à presente portaria, da qual são parte integrante.
+1 - É classificada como sítio de interesse público a [nome], na Herdade dos Sardos e na Herdade da Rabujem, freguesia e concelho de Monforte, distrito de Portalegre, conforme plantas constantes do anexo à presente portaria, da qual são parte integrante.
 
 2 - Nos termos das alíneas b) e c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Lei n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, as áreas relativas às Antas (ou Monumentos) 1 a 5 são consideradas non aedificandi, ficando toda a restante área sujeita ao estabelecimento pela tutela de medidas de diagnóstico arqueológico prévias a quaisquer trabalhos que impliquem movimentações do subsolo ou alterações do coberto vegetal.
 

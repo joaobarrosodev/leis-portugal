@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:901186265:por
 title: Declaração de Retificação n.º 1118/2024/2
 short_title: null
-summary: Retificação da contratação do Doutor Alaor Carlos Lopes Leite.
+summary: Retificação da contratação do Doutor [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração de Retificação n.º 1118/2024/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 14730/2024, de 12 de dezembro, no Diário da República, 2.ª série, n.º 241, de 12 de dezembro de 2024, que torna pública a contratação do Doutor Alaor Carlos Lopes Leite, procede-se à retificação nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 14730/2024, de 12 de dezembro, no Diário da República, 2.ª série, n.º 241, de 12 de dezembro de 2024, que torna pública a contratação do Doutor [nome], procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 
-«Autorizado o contrato de trabalho em funções públicas por tempo indeterminado tenure, na sequência de procedimento concursal, ao Doutor Alaor Carlos Lopes Leite, em regime de tempo integral, na categoria de professor associado, para o mapa de pessoal docente da Faculdade de Direito da Universidade de Lisboa»
+«Autorizado o contrato de trabalho em funções públicas por tempo indeterminado tenure, na sequência de procedimento concursal, ao Doutor [nome], em regime de tempo integral, na categoria de professor associado, para o mapa de pessoal docente da Faculdade de Direito da Universidade de Lisboa»
 
 deve ler-se:
 
-«Autorizado o contrato de trabalho em funções públicas por tempo indeterminado tenure, na sequência de procedimento concursal, ao Doutor Alaor Carlos Lopes Leite, em regime de tempo integral, na categoria de professor auxiliar, para o mapa de pessoal docente da Faculdade de Direito da Universidade de Lisboa».
+«Autorizado o contrato de trabalho em funções públicas por tempo indeterminado tenure, na sequência de procedimento concursal, ao Doutor [nome], em regime de tempo integral, na categoria de professor auxiliar, para o mapa de pessoal docente da Faculdade de Direito da Universidade de Lisboa».
 
 13 de dezembro de 2024. - O Diretor, Prof. Doutor Eduardo Vera-Cruz Pinto.
 

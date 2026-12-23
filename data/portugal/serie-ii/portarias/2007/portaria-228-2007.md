@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043741:por
 title: Portaria n.º 228/2007
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ENGEL 059471-H, José Augusto Nunes Vicente Passos Morgado
+summary: Promoção ao posto de TCOR do MAJ ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ENGEL:
 
 Tenente-coronel:
 
-MAJ ENGEL Q 059471-H, José Augusto Nunes Vicente Passos Morgado, AFA.
+MAJ ENGEL Q [número], [nome], AFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL 064531-B, Joaquim Pires Martins, verificada em 13 de Dezembro de 2006.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL [número], [nome], verificada em 13 de Dezembro de 2006.
 
 Conta a antiguidade e os efeitos administrativos desde 13 de Dezembro de 2006.
 

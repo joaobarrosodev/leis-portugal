@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O presente Regulamento tem por base as alterações legais efetuadas ao direito 
 
 Nota justificativa
 
-Em conformidade com o artigo 99.º do Código do Procedimento Administrativo" os regulamentos são aprovados com base num projeto, acompanhado de uma nota justificativa fundamentada, que deve incluir uma ponderação dos custos e benefícios das medidas projetadas". Assim, o presente projeto de Regulamento de Funcionamento dos Cemitérios de Pedroso e Seixezelo teve a intenção de:
+Em conformidade com o artigo 99.º do Código do Procedimento Administrativo" os regulamentos são aprovados com base num projeto, acompanhado de uma nota justificativa fundamentada, que deve incluir uma ponderação dos custos e benefícios das medidas projetadas". Assim, o presente projeto de Regulamento de Funcionamento dos Cemitérios de [nome] teve a intenção de:
 
 a) Uniformizar os procedimentos aplicáveis aos cemitérios geridos pela Junta de Freguesia de Pedroso e Seixezelo no respeito pelo princípio da Igualdade dos cidadãos da freguesia na aquisição de direitos e no respeito pelas obrigações inerentes à utilização destes equipamentos públicos;
 
@@ -124,9 +126,9 @@ A implementação do presente Regulamento não prevê encargos nem despesas acre
 
 ###### Artigo 1.º
 
-Os Cemitérios de Pedroso e Seixezelo, destinam-se à inumação dos cadáveres cujo óbito se tenha sido verificado na área territorial desta Freguesia.
+[nome], destinam-se à inumação dos cadáveres cujo óbito se tenha sido verificado na área territorial desta Freguesia.
 
-§ 1.º - Poderão ainda ser inumados nos Cemitérios de Pedroso e Seixezelo, quando for caso disso e observadas as disposições legais e regulamentares:
+§ 1.º - Poderão ainda ser inumados nos Cemitérios de [nome], quando for caso disso e observadas as disposições legais e regulamentares:
 
 a) Os cadáveres cujo óbito se tenha sido verificado fora da área da Freguesia que se destinem a jazigos particulares ou sepulturas perpétuas;
 
@@ -134,7 +136,7 @@ b) Os cadáveres não abrangidos na alínea anterior, mediante autorização do 
 
 ###### Artigo 2.º
 
-1 - Os Cemitérios Paroquiais de Pedroso e Seixezelo terão o seguinte horário de funcionamento:
+1 - [nome] terão o seguinte horário de funcionamento:
 
 a) De 1 de abril a 30 de setembro - de segunda-feira a domingo, das 8 horas às 19 horas, ininterruptamente;
 
@@ -142,7 +144,7 @@ b) De 1 de outubro a 31 de março - de segunda-feira a domingo, das 8 horas às 
 
 2 - Os cadáveres que derem entrada nos Cemitérios fora do horário estabelecido ficarão em depósito, aguardando a inumação dentro das horas regulamentares, salvo casos especiais, em que, com a autorização do Presidente da Junta de Freguesia de Pedroso e Seixezelo, poderão ser imediatamente inumados.
 
-3 - Os horários de funcionamento dos Cemitérios Paroquiais de Pedroso e Seixezelo poderão ser alterados pela Junta de Freguesia de Pedroso e Seixezelo de acordo com as necessidades do serviço.
+3 - Os horários de funcionamento dos Cemitérios Paroquiais de [nome] poderão ser alterados pela Junta de Freguesia de Pedroso e Seixezelo de acordo com as necessidades do serviço.
 
 ###### Artigo 3.º
 
@@ -354,7 +356,7 @@ b) Tratando-se de fetos mortos abandonados ou peças anatómicas.
 
 As sepulturas terão, em planta, a forma retangular, obedecendo às seguintes dimensões:
 
-Cemitério ampliado de Pedroso Comprimento - 2 m
+Cemitério ampliado de [nome] - 2 m
 
 Largura - 0,78 m
 
@@ -554,7 +556,7 @@ c) Indicação das medidas dos tampos, conforme elementos fornecidos pelos servi
 
 Os jazigos ou sepulturas da Junta de Freguesia ou particulares serão compartimentos em células com as seguintes dimensões:
 
-Cemitério ampliado de Pedroso Comprimento - 2 m
+Cemitério ampliado de [nome] - 2 m
 
 Largura - 0,78 m
 

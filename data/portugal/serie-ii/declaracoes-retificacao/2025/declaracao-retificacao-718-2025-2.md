@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 718/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, o Despacho n.º 8665/2025, que delega competências na diretora do Instituto de Investigação Aplicada do Instituto Politécnico de Coimbra, Doutora Carla Margarida Saraiva de Oliveira Henriques, retifica-se que onde se lê:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, o Despacho n.º 8665/2025, que delega competências na diretora do Instituto de Investigação Aplicada do Instituto Politécnico de Coimbra, Doutora [nome], retifica-se que onde se lê:
 
 «3 - Consideram-se ratificados os atos praticados pelo Diretor do INOPOL Academia de Empreendedorismo do Instituto Politécnico de Coimbra, no âmbito dos poderes agora delegados, até à publicação do presente despacho no Diário da República.»
 

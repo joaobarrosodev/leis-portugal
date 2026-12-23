@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 5063/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5063-2025-916353193), publicado no Diário da República, 2.ª série, n.º 83, de 30 de abril de 2025, retifica-se que onde se lê:
 
-«[…] Catarina Alexandra Saleiro Rodrigues, Miguel Ângelo Ferreira da Silva, Marta José Coelho Alves […] Sofia Calder Rocha, Barbosa […]»
+«[…] [nome], [nome], [nome] […] [nome], Barbosa […]»
 
 deve ler-se:
 
-«[…] Catarina Alexandra Saleiro Rodrigues, Miguel Ângelo Pereira da Cruz, Marta José Coelho Alves […] Sofia Calder Rocha Barbosa […]»
+«[…] [nome], [nome], [nome] […] [nome] […]»
 
 7 de maio de 2025. - A Diretora da Direção de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

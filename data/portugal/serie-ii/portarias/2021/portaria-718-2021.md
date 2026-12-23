@@ -4,7 +4,7 @@ id: pt:dre:175330415:por
 title: Portaria n.º 718/2021
 short_title: null
 summary: Autoriza a Agência para o Investimento e Comércio Externo de Portugal, E. P. E. (AICEP, E. P. E.), a assumir os compromissos
-  relativos à aquisição de serviços Montagem e Desmontagem dos Pavilhões de Portugal na Hannover Messe 2022, e Serviços Conexos
+  relativos à aquisição de serviços Montagem e Desmontagem dos Pavilhões de Portugal na [nome] 2022, e Serviços Conexos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 A Agência para o Investimento e Comércio Externo de Portugal, E. P. E. (AICEP, E. P. E.), é uma entidade pública empresarial reclassificada, sob tutela do Secretário de Estado da Internacionalização (conforme Despacho de delegação de competências do Ministro dos Negócios Estrangeiros n.º [12040/2019](https://diariodarepublica.pt/dr/detalhe/despacho/12040-2019-127189466), de 17 de dezembro).
 
-Pretende a AICEP, E. P. E., contratar serviços de Montagem e Desmontagem dos Pavilhões de Portugal na Hannover Messe 2022, e serviços conexos, por um prazo de 171 dias, através do procedimento de concurso público previsto na alínea c) do n.º 1 do artigo 16.º e alínea a) do n.º 1 do artigo 20.º, ambos do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, com um montante global de encargos, estimado em (euro) 854 999,99 (oitocentos e cinquenta e quatro mil, novecentos e noventa e nove euros e noventa e nove cêntimos), acrescido de IVA.
+Pretende a AICEP, E. P. E., contratar serviços de Montagem e Desmontagem dos Pavilhões de Portugal na [nome] 2022, e serviços conexos, por um prazo de 171 dias, através do procedimento de concurso público previsto na alínea c) do n.º 1 do artigo 16.º e alínea a) do n.º 1 do artigo 20.º, ambos do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, com um montante global de encargos, estimado em (euro) 854 999,99 (oitocentos e cinquenta e quatro mil, novecentos e noventa e nove euros e noventa e nove cêntimos), acrescido de IVA.
 
 Considerando que a despesa em apreço dará lugar a encargo orçamental no ano de 2022, a assunção do compromisso plurianual está sujeita a autorização prévia a conferir por portaria conjunta dos Secretários de Estado da Internacionalização e do Orçamento, nos termos do disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho.
 
@@ -122,7 +124,7 @@ Assim, manda o Governo, pelo Secretário de Estado da Internacionalização e pe
 
 ###### Artigo 1.º — Autorização
 
-1 - Fica a Agência para o Investimento e Comércio Externo de Portugal, E. P. E. (AICEP, E. P. E.), autorizada a assumir os compromissos relativos à aquisição de serviços Montagem e Desmontagem dos Pavilhões de Portugal na Hannover Messe 2022, e Serviços Conexos, até ao montante máximo global de (euro) 854 999,99 (oitocentos e cinquenta e quatro mil, novecentos e noventa e nove euros e noventa e nove cêntimos), acrescido de IVA, a repartir da seguinte forma:
+1 - Fica a Agência para o Investimento e Comércio Externo de Portugal, E. P. E. (AICEP, E. P. E.), autorizada a assumir os compromissos relativos à aquisição de serviços Montagem e Desmontagem dos Pavilhões de Portugal na [nome] 2022, e Serviços Conexos, até ao montante máximo global de (euro) 854 999,99 (oitocentos e cinquenta e quatro mil, novecentos e noventa e nove euros e noventa e nove cêntimos), acrescido de IVA, a repartir da seguinte forma:
 
 Ano de 2021: (euro) 42 750,00 ao qual acresce o valor do IVA à taxa legal em vigor;
 

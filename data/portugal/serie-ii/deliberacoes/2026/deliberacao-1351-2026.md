@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Gestão de Pessoas e Recursos, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Maria João Gonçalves Vicente, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Gestão de Pessoas e Recursos.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Gestão de Pessoas e Recursos.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,6 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Maria João Gonçalves Vicente, nascida em Lisboa, em 1974, licenciada em Direito, concluiu a parte curricular do mestrado em Ciências Jurídico-Políticas e detém uma pós-graduação em Direito Administrativo. Participou em várias ações de formação e seminários, destacando-se, entre outros, o Curso de Gestão Pública da Administração Local (GEPAL). Iniciou o seu percurso profissional como bolseira no Gabinete Jurídico do Instituto Nacional de Engenharia e Tecnologia Industrial tendo, posteriormente, exercício funções de jurista em várias entidades públicas, nomeadamente na área da gestão dos recursos humanos. Em 2004 ingressou na Câmara Municipal de Lisboa (CML) no Departamento de Gestão de Recursos Humanos, tendo exercido funções de assessora e adjunta dos gabinetes de apoio aos vereadores com o respetivo pelouro entre 2008 e 2017, ano em que foi designada Diretora do Departamento de Gestão de Recursos Humanos da CML. Foi adjunta da Secretária de Estado da Educação (2019/2020). Exerce as funções de Coordenadora da Área de Gestão de Pessoas do Instituto de Informática, I. P. desde outubro de 2020. Concluiu o Estágio da Ordem dos Advogados e é formadora certificada pelo Instituto do Emprego e Formação Profissional.
+[…]
 
 320066401

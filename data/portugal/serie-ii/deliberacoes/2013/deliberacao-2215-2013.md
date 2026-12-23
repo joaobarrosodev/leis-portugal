@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1955670:por
 title: Deliberação n.º 2215/2013
 short_title: null
-summary: Nomeação, em regime de substituição, da médica Ana Sofia Branco Madeira, para o lugar de diretora da Delegação Regional
-  do Centro
+summary: Nomeação, em regime de substituição, da médica [nome], para o lugar de diretora da Delegação Regional do Centro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +108,13 @@ validation:
 
 # Deliberação n.º 2215/2013
 
-Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, conjugados com o [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro que veio aprovar a Lei Orgânica do Instituto Nacional de Emergência Médica (INEM), I. P. e a Portaria n.º 158/2012, de 22 de maio, que aprovou os seus Estatutos, o Conselho Diretivo nomeia, em regime de substituição, a médica Ana Sofia Branco Madeira, para o lugar de Diretora da Delegação Regional do Centro, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., considerando que esta é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo, como resulta da súmula curricular anexa à presente Deliberação.
+Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, conjugados com o [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro que veio aprovar a Lei Orgânica do Instituto Nacional de Emergência Médica (INEM), I. P. e a Portaria n.º 158/2012, de 22 de maio, que aprovou os seus Estatutos, o Conselho Diretivo nomeia, em regime de substituição, a médica [nome], para o lugar de Diretora da Delegação Regional do Centro, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., considerando que esta é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo, como resulta da súmula curricular anexa à presente Deliberação.
 
 A presente nomeação produz efeitos a 14 de outubro de 2013
 
 Súmula Curricular
 
-Nome: Ana Sofia Branco Madeira
+Nome: [nome]
 
 Data de nascimento: [data]
 
@@ -147,11 +148,11 @@ Desde 2001, Operacional do CODU;
 
 Desde 1999, Operacional de Viatura Médica de Emergência e Reanimação (VMER);
 
-Formadora e Coordenadora de todos os cursos da área de Emergência Médica do INEM, IP, dos quais destaca Suporte Avançado de Vida, Transporte do Doente Crítico e Situações de Exceção, Fisiologia de Voo, Emergências Médicas, Emergências de Trauma e Emergências Pediátricas e Obstétricas;
+Formadora e Coordenadora de todos os cursos da área de Emergência Médica do INEM, IP, dos quais destaca Suporte Avançado de Vida, Transporte do Doente Crítico e Situações de Exceção, Fisiologia de Voo, Emergências Médicas, Emergências de Trauma e Emergências [nome];
 
 Coautora de vários manuais de cursos da área de emergência do INEM, IP, dos quais destaca o Manual de Suporte Avançado de Vida, em vigor;
 
-Frequentou vários cursos na área do Doente Crítico, Urgência, Emergência e Cuidados Intensivos, dos quais destaca Advanced Trauma Life Support for Doctors, Fundamental Critical Care Support, Abordagem e Gestão de Situações de Exceção, Fundamentals of Disaster Management, Evidência na Emergência, Transporte Hospitalar do Doente Crítico, Condução defensiva de VMER, Focused Abdominal Sonography for Trauma, Ecocardiografia e Broncofibroscopia em Cuidados Intensivos, e Curso de Auditoria;
+Frequentou vários cursos na área do Doente Crítico, Urgência, Emergência e Cuidados Intensivos, dos quais destaca Advanced Trauma Life Support for Doctors, Fundamental Critical Care Support, Abordagem e Gestão de Situações de Exceção, Fundamentals of Disaster Management, Evidência na Emergência, Transporte Hospitalar do Doente Crítico, Condução defensiva de VMER, [nome] for Trauma, Ecocardiografia e Broncofibroscopia em Cuidados Intensivos, e Curso de Auditoria;
 
 Participou em mass-gatherings e missões fora do país, designadamente em Timor-Leste como coordenadora da Equipa médica do INEM, para apoio ao Subagrupamento Bravo da GNR em Dili, e em Moçambique como Coordenadora da equipa médica do INEM, para apoio aos X Jogos Pan-Africanos 2011;
 

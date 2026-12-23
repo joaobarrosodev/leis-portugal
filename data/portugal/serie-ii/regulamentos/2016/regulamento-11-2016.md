@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -233,7 +235,7 @@ As instalações dos comercializadores retalhistas são pontuadas individualment
 
 O presente regulamento produz efeitos na data de entrada em vigor do [Decreto-Lei n.º 244/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), de 19 de outubro, conforme o disposto no n.º 1 do seu artigo 8.º
 
-21 de dezembro de 2015. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis, E. P. E.: Paulo Carmona - José Reis.
+21 de dezembro de 2015. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis, E. P. E.: [nome] - [nome].
 
 ## ANEXO I — Gasóleo
 

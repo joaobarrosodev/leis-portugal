@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Regulamento n.º 227/2013
 
-João Pedro de Campos Domingues, vice-presidente da Câmara Municipal de Loures, torna público, no uso da competência delegada e para efeitos do disposto no n.º 8.º do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, com a redação conferida pela [Lei n.º 28/2010](https://diariodarepublica.pt/dr/detalhe/lei/28-2010-344261), de 2 de setembro, dos artigos 53.º e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com a redação atualizada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, no artigo 131.º do Código de Procedimento Administrativo, por deliberação da Assembleia Municipal de Loures, na sua 4.ª sessão extraordinária realizada em 21 de maio de 2013, sob proposta apresentada e aprovada pela Câmara Municipal de Loures, na sua 6.ª Reunião Ordinária realizada em 20 de março de 2013, e após consulta pública ocorrida no período entre 3 de janeiro a 20 de fevereiro de 2013, foi aprovado o Regulamento Municipal dos Estabelecimentos de Alojamento Local da Câmara Municipal de Loures, que a seguir se publica.
+[nome], vice-presidente da Câmara Municipal de Loures, torna público, no uso da competência delegada e para efeitos do disposto no n.º 8.º do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, com a redação conferida pela [Lei n.º 28/2010](https://diariodarepublica.pt/dr/detalhe/lei/28-2010-344261), de 2 de setembro, dos artigos 53.º e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com a redação atualizada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, no artigo 131.º do Código de Procedimento Administrativo, por deliberação da Assembleia Municipal de Loures, na sua 4.ª sessão extraordinária realizada em 21 de maio de 2013, sob proposta apresentada e aprovada pela Câmara Municipal de Loures, na sua 6.ª Reunião Ordinária realizada em 20 de março de 2013, e após consulta pública ocorrida no período entre 3 de janeiro a 20 de fevereiro de 2013, foi aprovado o Regulamento Municipal dos Estabelecimentos de Alojamento Local da Câmara Municipal de Loures, que a seguir se publica.
 
 28 de maio de 2013. - O Vice-Presidente da Câmara, João Pedro Domingues.
 

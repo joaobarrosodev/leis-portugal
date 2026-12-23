@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Resolução n.º 68/2002 (2.ª série)
 
-Resolução n.º 68/2002 (2.ª série). - Por resolução da secção permanente do senado em sua reunião de 10 de Julho de 2002, foi aprovada a criação de um lugar de assessor principal da carreira de jurista, a extinguir quando vagar, no quadro de pessoal não docente da Faculdade de Medicina desta Universidade, constante do regulamento n.º 13/2000, publicado no Diário da República, 2.ª série, n.º 149, de 30 de Junho de 2000, para execução do disposto nos n.os 6 e 7 do artigo 4.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho (Estatuto do Pessoal Dirigente), com vista ao provimento do actual secretário da mesma escola, licenciado Manuel Gaspar de Pinho Sobral Torres.
+Resolução n.º 68/2002 (2.ª série). - Por resolução da secção permanente do senado em sua reunião de 10 de Julho de 2002, foi aprovada a criação de um lugar de assessor principal da carreira de jurista, a extinguir quando vagar, no quadro de pessoal não docente da Faculdade de Medicina desta Universidade, constante do regulamento n.º 13/2000, publicado no Diário da República, 2.ª série, n.º 149, de 30 de Junho de 2000, para execução do disposto nos n.os 6 e 7 do artigo 4.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho (Estatuto do Pessoal Dirigente), com vista ao provimento do actual secretário da mesma escola, licenciado [nome].
 
 8 de Agosto de 2002. - O Reitor, J. Novais Barbosa.

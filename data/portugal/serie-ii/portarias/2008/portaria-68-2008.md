@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1399169:por
 title: Portaria n.º 68/2008
 short_title: null
-summary: Promoção ao posto de CAP do CAPG PILAV (112058-B) Pedro Miguel Costa Alves Pinho
+summary: Promoção ao posto de CAP do CAPG PILAV ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Capitão:
 
 Quadro de oficiais PILAV
 
-CAPG PILAV Q (112058-B) Pedro Miguel Costa Alves Pinho - BA6.
+CAPG PILAV Q ([número]) [nome] - BA6.
 
 É contada a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 
-Fica colocado na respectiva lista de antiguidades à direita do CAP PILAV (112060-D) Bruno Manuel Lopes da Silva Ribeiro, da BA5.
+Fica colocado na respectiva lista de antiguidades à direita do CAP PILAV ([número]) [nome], da BA5.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

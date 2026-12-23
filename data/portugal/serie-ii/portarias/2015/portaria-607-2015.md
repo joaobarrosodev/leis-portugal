@@ -5,8 +5,7 @@ title: Portaria n.º 607/2015
 short_title: null
 summary: Autoriza o Centro Hospitalar de Lisboa Ocidental, EPE, a assumir um encargo plurianual até ao montante máximo de
   EUR 282.161, 10 (duzentos e oitenta e dois mil, cento e sessenta e um euros e dez cêntimos), isentos de IVA, relativo ao
-  contrato de prestação de serviços de Leitura e Relatório de Exames de Tomografia Axial Computorizada de Crânio e Vértebra
-  Medular
+  contrato de prestação de serviços de Leitura e Relatório de Exames de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ validation:
 
 # Portaria n.º 607/2015
 
-Para o desenvolvimento normal da atividade de prestação de cuidados de saúde aos cidadãos, o Centro Hospitalar de Lisboa Ocidental, E. P.E necessita proceder à aquisição de serviços de Leitura e Relatório de Exames de Tomografia Axial Computorizada de Crânio e Vértebra Medular.
+Para o desenvolvimento normal da atividade de prestação de cuidados de saúde aos cidadãos, o Centro Hospitalar de Lisboa Ocidental, E. P.E necessita proceder à aquisição de serviços de Leitura e Relatório de Exames de [nome].
 
 Considerando as economias de escala resultantes de um contrato de média duração, e que tal contrato de aquisição de prestação de serviços dá origem a encargos orçamentais em mais de um ano económico torna-se necessário a autorização para a assunção de compromissos plurianuais.
 
@@ -109,7 +110,7 @@ Assim:
 
 Manda o Governo, pelos Secretários de Estado Adjunto e do Orçamento e da Saúde, ao abrigo do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação, e no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, o seguinte:
 
-1 - Fica o Centro Hospitalar de Lisboa Ocidental, E. P.E autorizado a assumir um encargo plurianual até ao montante máximo de (euro) 282.161,10 (duzentos e oitenta e dois mil, cento e sessenta e um euros e dez cêntimos), isentos de IVA, relativo ao contrato de prestação de serviços de Leitura e Relatório de Exames de Tomografia Axial Computorizada de Crânio e Vértebra Medular.
+1 - Fica o Centro Hospitalar de Lisboa Ocidental, E. P.E autorizado a assumir um encargo plurianual até ao montante máximo de (euro) 282.161,10 (duzentos e oitenta e dois mil, cento e sessenta e um euros e dez cêntimos), isentos de IVA, relativo ao contrato de prestação de serviços de Leitura e Relatório de Exames de [nome].
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 

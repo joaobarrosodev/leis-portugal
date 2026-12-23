@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 # Portaria n.º 465/2012
 
-A Igreja de Santa Maria foi construída na segunda metade do século xx pelo arquiteto barreirense Joaquim Cabeça Padrão, autor de vários outros edifícios do Barreiro. O edifício assume essencialmente a função de centro paroquial, relacionando a igreja com uma série de outras valências dirigidas à comunidade.
+A Igreja de Santa Maria foi construída na segunda metade do século xx pelo arquiteto barreirense [nome], autor de vários outros edifícios do Barreiro. O edifício assume essencialmente a função de centro paroquial, relacionando a igreja com uma série de outras valências dirigidas à comunidade.
 
-O templo impõe-se pelas suas largas dimensões, sendo notoriamente planeado para acompanhar o ritmo de crescimento da nova paróquia. Insere-se na tipologia das igrejas integradas no Movimento de Renovação da Arte Religiosa, ativo nas décadas de 50 e 60, e preconizador de uma arte religiosa de cariz essencialmente pastoral, respeitando já as premissas do Concílio Vaticano II. Os edifícios, o mobiliário e o equipamento são modernistas e funcionais, refletindo o caráter inovador do projeto, igualmente patente na utilização de materiais como o betão armado ou o vidro. A classificação da Igreja de Santa Maria, adro envolvente e antigo edifício dos serviços paroquiais reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco e a sua conceção arquitetónica e urbanística.
+O templo impõe-se pelas suas largas dimensões, sendo notoriamente planeado para acompanhar o ritmo de crescimento da nova paróquia. Insere-se na tipologia das igrejas integradas no Movimento de Renovação da Arte Religiosa, ativo nas décadas de 50 e 60, e preconizador de uma arte religiosa de cariz essencialmente pastoral, respeitando já as premissas do [nome]. Os edifícios, o mobiliário e o equipamento são modernistas e funcionais, refletindo o caráter inovador do projeto, igualmente patente na utilização de materiais como o betão armado ou o vidro. A classificação da Igreja de Santa Maria, adro envolvente e antigo edifício dos serviços paroquiais reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco e a sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção do bem imóvel agora classificado será fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 

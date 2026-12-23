@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2254925:por
 title: Deliberação n.º 973/2009
 short_title: null
-summary: Mobilidade da assistente operacional Maria de Lurdes Beja Marques para o Centro de Saúde de Soure
+summary: Mobilidade da assistente operacional [nome] para o Centro de Saúde de Soure
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 26de Fevereiro de 2009 do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Maria de Lurdes Beja Marques, Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de Soure.
+[nome], Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de Soure.
 
 (Não carece de fiscalização prévia do T.C)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 1225/2026 no Diário da República, 2.ª série, n.º 23, de 3 de fevereiro de 2026, retifica-se que onde se lê:
 
-«Inês Zinho Pereira»
+«[nome]»
 
 deve ler-se:
 
-«Inês Zinho Pinheiro»
+«[nome]»
 
 19 de fevereiro de 2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

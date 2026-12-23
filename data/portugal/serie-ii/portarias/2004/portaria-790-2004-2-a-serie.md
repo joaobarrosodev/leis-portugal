@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,84 +106,84 @@ Alferes:
 
 Oficiais RHL:
 
-ASPOF RHL 131382-H, Sílvia Cristina Vítor Rodrigues da Silva, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 131383-F, Rúben Miguel Claro Martins, AFA.
+ASPOF RHL [número], [nome], AFA.
 
-ASPOF RHL 131381-K, Sandra Lúcia Pereira Maurício, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131384-D, Mário Rui Filipe Santos, BA 11.
+ASPOF RHL [número], [nome], BA 11.
 
-ASPOF RHL 131330-E, Raul de Campos e Lencastre Brito Coelho, BA 6.
+ASPOF RHL [número], [nome], BA 6.
 
-ASPOF RHL 131331-C, Maria Manuela Lopes Fernandes, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
 Oficiais TMMA:
 
-ASPOF TMMA 131358-E, João Carlos dos Santos Guerreiro, BA 11.
+ASPOF TMMA [número], [nome], BA 11.
 
-ASPOF TMMA 131359-C, Carlos Eduardo Borges Vieira, BA 5.
+ASPOF TMMA [número], [nome], BA 5.
 
-ASPOF TMMA 131356-J, João Nuno Mota de Abreu, BA 6.
+ASPOF TMMA [número], [nome], BA 6.
 
-ASPOF TMMA 131357-G, Márcio Alexandre Crespo Maia Queirós, BA 4.
+ASPOF TMMA [número], [nome], BA 4.
 
-ASPOF TMMA 131354-B, João Manuel da Silva Nogueira, BA 11.
+ASPOF TMMA [número], [nome], BA 11.
 
 Oficiais TMMT:
 
-ASPOF TMMT 131346-A, Rogério Filipe Rodrigues Furtado, RT.
+ASPOF TMMT [número], [nome], RT.
 
-ASPOF TMMT 131345-C, Luís Manuel Rodrigues Oriola, BA 6.
+ASPOF TMMT [número], [nome], BA 6.
 
-ASPOF TMMT 131344-E, Sónia Cristina Dias Farinha, DGMFA.
+ASPOF TMMT [número], [nome], DGMFA.
 
-ASPOF TMMT 131343-G, Sérgio Emanuel Ferreira Vasconcelos, CFMTFA.
+ASPOF TMMT [número], [nome], CFMTFA.
 
-ASPOF TMMT 131347-K, Diogo Carlos Almeida Carneiro, BA 11.
+ASPOF TMMT [número], [nome], BA 11.
 
 Oficiais TMMEL:
 
-ASPOF TMMEL 131349-F, Fernando José Duarte Prudêncio Gil, CFMTFA.
+ASPOF TMMEL [número], [nome], CFMTFA.
 
-ASPOF TMMEL 131351-H, Marta Sofia dos Santos Simões Vasques Matos, BA 6.
+ASPOF TMMEL [número], [nome], BA 6.
 
-ASPOF TMMEL 131348-H, Ricardo Jorge Dias Jesus, BA 5.
+ASPOF TMMEL [número], [nome], BA 5.
 
-ASPOF TMMEL 131353-D, Elson Filipe Henriques Ribeiro, BA 4.
+ASPOF TMMEL [número], [nome], BA 4.
 
-ASPOF TMMEL 131350-K, Gonçalo Coimbra Lavado, CFMTFA.
+ASPOF TMMEL [número], [nome], CFMTFA.
 
 Oficiais TMAEQ:
 
-ASPOF TMAEQ 131339-J, Emanuel da Silva Santos, BA 11.
+ASPOF TMAEQ [número], [nome], BA 11.
 
-ASPOF TMAEQ 131340-B, Hélder Alexandre Formas Tavares, BA 6.
+ASPOF TMAEQ [número], [nome], BA 6.
 
-ASPOF TMAEQ 131341-L, Emanuel José Ramos Peixoto Real, DMA/RA.
+ASPOF TMAEQ [número], [nome], DMA/RA.
 
-ASPOF TMAEQ 131389-E, Daniel Rui Vaz Pinto Serrano, DMA/RA.
+ASPOF TMAEQ [número], [nome], DMA/RA.
 
 Oficiais TABST:
 
-ASPOF TABST 131338-L, Pedro Alexandre Melo Jóia Cabete, CFMTFA.
+ASPOF TABST [número], [nome], CFMTFA.
 
-ASPOF TABST 131337-B, Vera Mónica Casimiro Proença, AFA.
+ASPOF TABST [número], [nome], AFA.
 
-ASPOF TABST 131335-F, Pedro Miguel Mira Martins, DGMFA.
+ASPOF TABST [número], [nome], DGMFA.
 
 Oficiais TPAA:
 
-ASPOF TPAA 131332-A, Ângela Maria Tavares Paulino, CFMTFA.
+ASPOF TPAA [número], [nome], CFMTFA.
 
-ASPOF TPAA 131392-E, Vera Lúcia Marques, AFA.
+ASPOF TPAA [número], [nome], AFA.
 
-ASPOF TPAA 131352-F, Tânia Isabel Germano Mota, SA-CLAFA.
+ASPOF TPAA [número], [nome], SA-CLAFA.
 
-ASPOF TPAA 131333-K, Sandra Maria Sanches Folgado, BA 6.
+ASPOF TPAA [número], [nome], BA 6.
 
 Contam a antiguidade e os efeitos administrativos desde 8 de Junho de 2003.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-16 de Julho de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+16 de Julho de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

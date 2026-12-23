@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1568997:por
 title: Deliberação n.º 1888/2008
 short_title: null
-summary: Nomeação de Maria Antonieta Ascenção Correia Nobre Pires na categoria de telefonista
+summary: Nomeação de [nome] na categoria de telefonista
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

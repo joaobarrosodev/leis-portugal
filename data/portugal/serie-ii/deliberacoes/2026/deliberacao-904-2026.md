@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154234902:por
 title: Deliberação n.º 904/2026
 short_title: null
-summary: Delegação de competências na diretora do Centro, Ana Elisa da Silva da Costa Santos.
+summary: Delegação de competências na diretora do Centro, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 904/2026
 
-O Conselho de Administração do CENCAL, ao abrigo do disposto na alínea d), do ponto VII, do protocolo que criou o centro, homologado pela [Portaria n.º 750/87](https://diariodarepublica.pt/dr/detalhe/portaria/750-1987-494851), de 1 de setembro, delibera delegar na Ana Elisa da Silva da Costa Santos, desde o momento da nomeação enquanto Diretora do CENCAL, de acordo com o constante no Despacho n.º 6148/2026, de catorze de maio de dois mil e vinte e seis, a competência para, no âmbito das atribuições do CENCAL, exercer os seguintes poderes:
+O Conselho de Administração do CENCAL, ao abrigo do disposto na alínea d), do ponto VII, do protocolo que criou o centro, homologado pela [Portaria n.º 750/87](https://diariodarepublica.pt/dr/detalhe/portaria/750-1987-494851), de 1 de setembro, delibera delegar na [nome], desde o momento da nomeação enquanto Diretora do CENCAL, de acordo com o constante no Despacho n.º 6148/2026, de catorze de maio de dois mil e vinte e seis, a competência para, no âmbito das atribuições do CENCAL, exercer os seguintes poderes:
 
 1 - Em matéria de gestão corrente:
 
@@ -276,7 +278,7 @@ e) O cumprimento das instruções/deliberações específicas do Conselho de Adm
 
 6 - A presente delegação de competências é de aplicação imediata, considerando-se ratificados, nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, os atos praticados, desde 1 de maio de 2026 até à presente data, que se mostrem em conformidade com os termos da delegação de competências ora efetuada.
 
-7 - É revogada a anterior delegação de competências na Dr.ª Ana Bica, aprovada pela deliberação do Conselho de Administração na 642.ª reunião, realizada aos dezassete dias, do mês de fevereiro do ano dois mil e vinte e cinco.
+7 - É revogada a anterior delegação de competências na Dr.ª [nome], aprovada pela deliberação do Conselho de Administração na 642.ª reunião, realizada aos dezassete dias, do mês de fevereiro do ano dois mil e vinte e cinco.
 
 8 de junho de 2026. - A Presidente do Conselho de Administração, Catarina Isabel Santos Silva Campos.
 

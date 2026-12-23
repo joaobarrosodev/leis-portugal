@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1682/2009
 
-Por ter saído com inexactidão no Diário da República n.º 123, 2.ª Série, de 29 de Junho de 2009, o aviso n.º 11473/2009 para abertura do concurso interno geral de acesso para chefe de serviço hospitalar de imuno-hemoterapia de mapa de pessoal do Centro de Histocompatibilidade do Sul, se rectifica que onde se lê «2.º vogal suplente: Dr.ª Maria Paula Queiroz de Seixas Neto» deve ler-se «2.º vogal suplente: Dr.ª Maria Paula Queiroz de Seiça Neto».
+Por ter saído com inexactidão no Diário da República n.º 123, 2.ª Série, de 29 de Junho de 2009, o aviso n.º 11473/2009 para abertura do concurso interno geral de acesso para chefe de serviço hospitalar de imuno-hemoterapia de mapa de pessoal do Centro de Histocompatibilidade do Sul, se rectifica que onde se lê «2.º vogal suplente: Dr.ª [nome]» deve ler-se «2.º vogal suplente: Dr.ª [nome]».
 
 3 de Julho de 2009. - O Director, Helder Fernando Branco Trindade.
 

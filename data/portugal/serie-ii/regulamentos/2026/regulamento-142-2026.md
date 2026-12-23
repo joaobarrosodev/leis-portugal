@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -345,7 +347,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 | Campo Rugby Natural | Área: 6400 mComprimento: 100 mLargura 64 m | Relvado natural | Rugby e Futebol | 2 postes de rugby |
 | Campo Relvado Sintético | Área: 6400 m2Comprimento: 100 mLargura 64 m | Relvado sintético | Futebol | 2 balizas, gabinete médico, sala de reuniões, bancadas, 2 balneários |
 | Pista de Atletismo Tartan | Área: 400 m6 corredores | Piso tartan | Atletismo | 6 corredores de corrida, caixa de areia, Auditório de apoio à Pista, bancadas, 2 balneários |
-| Campo Areia | Área: 800 m2Comprimento: 40 mLargura: 20 m | Areia | Futebol PraiaVoleibol Praia | 2 balizas |
+| Campo Areia | Área: 800 m2Comprimento: 40 mLargura: 20 m | Areia | Futebol [nome] | 2 balizas |
 | Campo Ténis | Área: 1456 m2Comprimento: 52 mLargura:28 m | Betuminoso | Ténis | 2 campos de ténis, 2 redes, 2 paredes bate-bolas |
 | Campo Relvado Futebol 5 | Área: 684 m2Comprimento: 38 mLargura: 18 m | Relvado sintético | Futebol 5 | 2 balizas |
 
@@ -367,7 +369,7 @@ FICHA RESERVA INSTALAÇÕES DESPORTIVAS
 | Nome Completo: |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | Cartão Cidadão n.º: |  |  | Contribuinte n.º: |  |  |
-| Data de nascimento: ___/___/___ | Telefone/Telemóvel |  |  |  |  |
+| [nome]___ | Telefone/Telemóvel |  |  |  |  |
 | e-mail: |  |  |  |  |  |
 | Assinalar e preencher exclusivamente o campo correspondente à sua situação |  |  |  |  |  |
 | Aluno |  | N.º Mecanográfico |  | Curso: |  |
@@ -375,18 +377,18 @@ FICHA RESERVA INSTALAÇÕES DESPORTIVAS
 | Funcionário |  | N.º Mecanográfico |  | Serviço/unidade: |  |
 | Externo |  | Alumni | Sim | Não | Profissão: |
 | INSTALAÇÕES DESPORTIVAS |  |  |  |  |  |
-| Nave desportos |  |  | Data pretendida: |  |  |
+| [nome] |  |  | Data pretendida: |  |  |
 | Relvado futebol 11 Natural |  | Horário pretendido: |  |  |  |
 | Relvado rugby Natural |  |  | Lista de utilizadores: |  |  |
 | Relvado futebol 11 sintético |  |  |  |  |  |
-| Pista atletismo tartan |  |  |  |  |  |
+| [nome] |  |  |  |  |  |
 | Pista atletismo indoor |  |  |  |  |  |
 | Campo futebol 5 sintético |  |  |  |  |  |
 | Court ténis I |  |  |  |  |  |
 | Court ténis II |  |  |  |  |  |
-| Campo futebol areia |  |  |  |  |  |
+| [nome] |  |  |  |  |  |
 | ESPAÇO RESERVADO AOS SERVIÇOS |  |  |  |  |  |
-| Data: ___/___/___ |  |  | O trabalhador: |  |  |
+| [nome]___ |  |  | O trabalhador: |  |  |
 
 [B] Reserva de Equipamentos Desportivos
 
@@ -395,7 +397,7 @@ FICHA RESERVA EQUIPAMENTOS DESPORTIVOS
 | Nome Completo: |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cartão Cidadão n.º: |  |  | Contribuinte n.º: |  |  |  |  |
-| Data de nascimento: ___/___/___ | Telefone/Telemóvel |  |  |  |  |  |  |
+| [nome]___ | Telefone/Telemóvel |  |  |  |  |  |  |
 | e-mail: |  |  |  |  |  |  |  |
 | Assinalar e preencher exclusivamente o campo correspondente à sua situação |  |  |  |  |  |  |  |
 | Aluno |  | N.º Mecanográfico |  | Curso: |  |  |  |
@@ -409,7 +411,7 @@ FICHA RESERVA EQUIPAMENTOS DESPORTIVOS
 | KIT 4 |  |  |  |  |  |  |  |
 | OUTRO |  |  |  | QUAL? |  |  |  |
 | ESPAÇO RESERVADO AOS SERVIÇOS |  |  |  |  |  |  |  |
-| Data: ___/___/___ |  |  | O trabalhador: |  |  |  |  |
+| [nome]___ |  |  | O trabalhador: |  |  |  |  |
 
 ## ANEXO III — TAXAS
 
@@ -445,7 +447,7 @@ FICHA RESERVA EQUIPAMENTOS DESPORTIVOS
 | Trabalhadores UTAD | 5,00 € |  |
 | Externos | 7,00 € |  |
 
-Acresce IVA à taxa legal em vigor.
+[nome] à taxa legal em vigor.
 
 [B] Equipamentos Desportivos
 
@@ -460,7 +462,7 @@ Acresce IVA à taxa legal em vigor.
 | KIT 4 | Alunos | 50,00 € | 15,00 € | 45,00 € | 90,00 € |
 | Trabalhadores UTAD | 25,00 € | 75,00 € | 150,00 € |  |  |
 
-Acresce IVA a taxa legal em vigor.
+[nome] a taxa legal em vigor.
 
 ## ANEXO IV — DECLARAÇÃO DE UTILIZAÇÃO
 

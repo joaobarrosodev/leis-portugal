@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 1811/2000 (2.ª série)
 
-Portaria n.º 1811/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada condecorar com a medalha militar de ouro de serviços distintos, nos termos do disposto na alínea a) do artigo 23.º, no n.º 2 do artigo 62.º e no n.º 3 do artigo 67.º do Regulamento da Medalha Militar, promulgado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, o Prof. Doutor Adriano Alves Moreira.
+Portaria n.º 1811/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada condecorar com a medalha militar de ouro de serviços distintos, nos termos do disposto na alínea a) do artigo 23.º, no n.º 2 do artigo 62.º e no n.º 3 do artigo 67.º do Regulamento da Medalha Militar, promulgado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, o Prof. [nome].
 
-Há mais de 42 anos que o Prof. Doutor Adriano Alves Moreira vem oferecendo a sua colaboração ao Instituto Superior Naval de Guerra, num primeiro período, de 1958-1968, como conferencista e, a partir daí, como docente.
+Há mais de 42 anos que o Prof. [nome] vem oferecendo a sua colaboração ao Instituto Superior Naval de Guerra, num primeiro período, de 1958-1968, como conferencista e, a partir daí, como docente.
 
-Neste Instituto deu o Professor Adriano Moreira início ao ensino, em Portugal, da disciplina de Política Internacional, curricularmente autonomizada, iniciativa cujo alcance se espelha na significativa elevação do nível de formação dos recipientes desse ensino.
+Neste Instituto deu o Professor [nome] início ao ensino, em Portugal, da disciplina de Política Internacional, curricularmente autonomizada, iniciativa cujo alcance se espelha na significativa elevação do nível de formação dos recipientes desse ensino.
 
 Ciência Política e Relações Internacionais passaram, depois, a constituir campo alargado de transmissão de saber deste professor, desde logo reconhecidas como indispensáveis na formação complementar dos oficiais da Marinha. Numerosas foram as gerações de oficiais que com o mestre insigne aprenderam a interpretar a fenomenologia do relacionamento dos agentes soberanos e não soberanos e a colocar sob indispensável perspectiva a evolução dos acontecimentos internacionais, em cujo quadro se inscreve tantas vezes a utilização das Forças Armadas e da Marinha em especial.
 
@@ -98,10 +100,10 @@ Iluminado por uma rara inteligência e competência, conhecidas na forma como as
 
 Com frequência faz este mestre insigne questão ainda de relevar a sua ligação à Marinha por via de algumas das suas instituições, particularmente o Instituto Superior Naval de Guerra. A memória dos tempos regista também a ocasião em que, fora do País, o seu pensamento privilegiou a mesma afinidade.
 
-Sentimentos de generosidade acompanham pois a valiosíssima colaboração proporcionada pelo professor Adriano Moreira àquele Instituto, que o mesmo é dizer, uma vez mais, à Marinha, considerando que ela se traduz em inestimável apoio para formar os oficiais que nos vários níveis da hierarquia participam no cumprimento da missão de que está incumbida.
+Sentimentos de generosidade acompanham pois a valiosíssima colaboração proporcionada pelo professor [nome] àquele Instituto, que o mesmo é dizer, uma vez mais, à Marinha, considerando que ela se traduz em inestimável apoio para formar os oficiais que nos vários níveis da hierarquia participam no cumprimento da missão de que está incumbida.
 
-O que antecede fundamenta amplamente a decisão de considerar como relevantes, extraordinários e distintíssimos os serviços prestados pelo Prof. Doutor Adriano Alves Moreira ao País, através da Marinha.
+O que antecede fundamenta amplamente a decisão de considerar como relevantes, extraordinários e distintíssimos os serviços prestados pelo Prof. [nome] ao País, através da Marinha.
 
-Nos termos do disposto na alínea a) do artigo 23.º, no n.º 2 do artigo 62.º e no n.º 3 do artigo 67.º do Regulamento da Medalha Militar, promulgado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, concedo a medalha militar de ouro de serviços distintos ao Prof. Doutor Adriano Alves Moreira.
+Nos termos do disposto na alínea a) do artigo 23.º, no n.º 2 do artigo 62.º e no n.º 3 do artigo 67.º do Regulamento da Medalha Militar, promulgado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, concedo a medalha militar de ouro de serviços distintos ao Prof. [nome].
 
 13 de Novembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 796/2004. - O conselho administrativo dos Serviços de Acção Social do Instituto Politécnico de Tomar deliberou, na sua reunião de 7 de Abril de 2004, tendo em conta o disposto no n.º 4 do artigo 11.º do Regulamento Orgânico dos Serviços de Acção Social do Instituto Politécnico de Tomar, aprovado pelo despacho n.º 25 856/99 (2.ª série), do presidente do Instituto Politécnico de Tomar, bem como o disposto nos n.os 1, alínea b), 2, alínea b), e 3, alínea b), do artigo 17.º e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho:
 
-1 - Delegar no administrador dos Serviços de Acção Social do Instituto Politécnico de Tomar, licenciado José Júlio Mendes Martins Filipe, a competência para a prática dos seguintes actos:
+1 - Delegar no administrador dos Serviços de Acção Social do Instituto Politécnico de Tomar, licenciado [nome], a competência para a prática dos seguintes actos:
 
 a) Autorizar despesas com locação e aquisição de bens e serviços, até ao valor de Euro 10 000;
 

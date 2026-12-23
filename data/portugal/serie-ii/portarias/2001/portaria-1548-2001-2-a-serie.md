@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,27 +104,27 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-António Azevedo Barros;
+[nome];
 
-João Paulo Redinha Ferreira;
+[nome];
 
 Representante do Instituto da Conservação da Natureza:
 
-Dr. Manuel Ferreira dos Santos;
+Dr. [nome];
 
 Representantes dos agricultores:
 
-António Orfam dos Santos Viais;
+[nome];
 
-Delmino Azevedo Vitorino;
+[nome];
 
 Autarca de freguesia:
 
-José Simões da Cruz;
+[nome];
 
 Representante dos Serviços Regionais do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas:
 
-Engenheiro Jorge Humberto André Cancela.
+Engenheiro [nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

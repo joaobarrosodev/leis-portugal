@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2027/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar:
 
-Maria Lucinda Campos da Silva Maia, enfermeira graduada - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 30 de Abril a 31 de Outubro de 2002.
+[nome], enfermeira graduada - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 30 de Abril a 31 de Outubro de 2002.
 
 23 de Setembro de 2002. - O Administrador-Delegado, António José Barcelos Monteiro.

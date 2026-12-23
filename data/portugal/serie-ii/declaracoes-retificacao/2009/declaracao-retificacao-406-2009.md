@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter sido publicado com inexactidão na deliberação n.º 3278/2008, publica
 
 Onde se lê: «Por deliberação de 25 de Novembro de 2008, ... para a categoria de técnico profissional principal ...
 
-Ana Clara da Fonseca Mouzinho - Escalão 4, Índice 274.
+[nome] - Escalão 4, Índice 274.
 
 ...»
 
 Deve ler-se: «Por deliberação de 25 de Novembro de 2008, ... para a categoria de técnico profissional principal ...
 
-Ana Clara da Fonseca Mouzinho - Escalão 5, Índice 295.
+[nome] - Escalão 5, Índice 295.
 
 ...»
 

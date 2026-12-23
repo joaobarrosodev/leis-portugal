@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -364,7 +366,7 @@ iv) No polígono L10 é permitido o uso de recreio e lazer associado ao estabele
 
 1 - Os espaços de uso especial delimitados na planta de implantação incluem as seguintes infra-estruturas viárias agrupadas nos seguintes níveis:
 
-a) Estrada Nacional n.º 125 (EN125);
+a) Estrada [morada] (EN125);
 
 b) Vias de distribuição interna;
 

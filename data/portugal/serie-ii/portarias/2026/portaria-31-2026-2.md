@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 31/2026/2
 
-A Capela de Nossa Senhora da Orada, localizada na aldeia da Granja, freguesia de Santiago da Guarda, concelho de Ansião, guarda no seu interior oito imagens sacras, em concreto, Santa Margarida de Antioquia, Virgem com o Menino (vulgo Nossa Senhora da Orada), São Sebastião, Santíssima Trindade, Santiago Peregrino, Cristo crucificado do século xvi, Santa não identificada (vulgo Nossa Senhora da Orada) e Cristo crucificado dos séculos xvii-xviii.
+A Capela de Nossa Senhora da Orada, localizada na aldeia da Granja, freguesia de Santiago da Guarda, concelho de Ansião, guarda no seu interior oito imagens sacras, em concreto, Santa Margarida de Antioquia, Virgem com o Menino (vulgo Nossa Senhora da Orada), São Sebastião, [nome], [nome], Cristo crucificado do século xvi, Santa não identificada (vulgo Nossa Senhora da Orada) e Cristo crucificado dos séculos xvii-xviii.
 
 Trata-se de um conjunto bastante coerente, oriundo de oficinas conimbricenses e do seu aro, que atesta, com bastante propriedade, o esforço realizado pelo Bispado de Coimbra, na transição do século x para o xvi, de dotar condignamente as igrejas rurais do território em que exerciam a sua jurisdição, segundo paradigmas próprios, e já bem estabelecidos, da Devotio Moderna.
 
@@ -112,9 +114,9 @@ b) Virgem com o Menino (vulgo Nossa Senhora da Orada), identificada no anexo ii 
 
 c) São Sebastião, identificada no anexo iii à presente portaria e da qual faz parte integrante;
 
-d) Santíssima Trindade, identificada no anexo iv à presente portaria e da qual faz parte integrante;
+d) [nome], identificada no anexo iv à presente portaria e da qual faz parte integrante;
 
-e) Santiago Peregrino, identificada no anexo v à presente portaria e da qual faz parte integrante;
+e) [nome], identificada no anexo v à presente portaria e da qual faz parte integrante;
 
 f) Cristo crucificado do século xvi, identificada no anexo vi à presente portaria e da qual faz parte integrante;
 
@@ -170,7 +172,7 @@ Pedra de Ançã com vestígios de policromia
 
 Descrição do bem móvel classificado
 
-Santíssima Trindade
+[nome]
 
 Escola portuguesa
 
@@ -184,7 +186,7 @@ Pedra de Ançã policromada
 
 Descrição do bem móvel classificado
 
-Santiago Peregrino
+[nome]
 
 Escola portuguesa
 

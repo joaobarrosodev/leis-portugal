@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ Quadro de Oficiais TOMET
 
 Tenente, o:
 
-TENG TOMET, 132667 J, Daniel Filipe Alves Branco Garrido Zeferino, COFA.
+TENG TOMET, [número] J, [nome], COFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
 Mantém o escalão remuneratório em que se encontra.
 
-13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

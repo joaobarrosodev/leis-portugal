@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1677/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 16 de Agosto de 2000:
 
-Dália Maria Ribeiro Silva, enfermeira especialista do quadro de pessoal deste Hospital - integrada no escalão 3, índice 160, ao abrigo dos n.os 8 a 10 do artigo 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal deste Hospital - integrada no escalão 3, índice 160, ao abrigo dos n.os 8 a 10 do artigo 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 5 de Setembro de 2000. - O Administrador-Delegado, Barcelos Monteiro.

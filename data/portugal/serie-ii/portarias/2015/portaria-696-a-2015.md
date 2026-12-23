@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:70325344:por
 title: Portaria n.º 696-A/2015
 short_title: null
-summary: Autoriza a Direção-Geral do Património Cultural a celebrar contrato destinado à operação de Reabilitação dos Carrilhões
-  e Torres Sineiras do Palácio Nacional de Mafra
+summary: Autoriza a Direção-Geral do Património Cultural a celebrar contrato destinado à operação de Reabilitação dos [nome]
+  Nacional de Mafra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,9 +138,9 @@ Considerando que a concretização deste empreendimento se revela estratégica p
 
 Considerando que a operacionalidade dos carrilhões devolverá ao Palácio Nacional de Mafra o seu papel ímpar a nível mundial no campo dos instrumentos musicais integrados em património arquitetónico, dado que não existe em nenhuma parte do mundo uma basílica com seis órgãos de elevado valor artístico e histórico e com dois carrilhões, para além da sua dimensão e importância histórica;
 
-Considerando que a Direção-Geral do Património Cultural pretende concretizar a empreitada de Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra, mediante a realização de concurso limitado por prévia qualificação, intervenção estimada em 1.900.000,00 (euro), a que acrescerá o IVA à taxa reduzida de 6 %, distribuindo-se por 3 anos económicos;
+Considerando que a Direção-Geral do Património Cultural pretende concretizar a empreitada de Reabilitação dos [nome] Nacional de Mafra, mediante a realização de concurso limitado por prévia qualificação, intervenção estimada em 1.900.000,00 (euro), a que acrescerá o IVA à taxa reduzida de 6 %, distribuindo-se por 3 anos económicos;
 
-Considerando que a Direção-Geral do Património Cultural apresentou uma candidatura ao abrigo do Fundo de Salvaguarda do Património Cultural para a Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra;
+Considerando que a Direção-Geral do Património Cultural apresentou uma candidatura ao abrigo do Fundo de Salvaguarda do Património Cultural para a Reabilitação dos [nome] Nacional de Mafra;
 
 Considerando que o Fundo de Salvaguarda do Património Cultural se destina, designadamente, a financiar medidas de proteção e valorização em relação a Imóveis, conjuntos e sítios integrados na lista do património mundial e Bens culturais classificados, ou em vias de classificação, como de interesse nacional ou de interesse público em risco de destruição, perda ou deterioração;
 
@@ -150,11 +152,11 @@ Nestes termos, em conformidade com o disposto no artigo 22.º do [Decreto-Lei n.
 
 ###### Artigo 1.º
 
-Fica a Direção-Geral do Património Cultural autorizada a celebrar contrato, no valor máximo de 1.900.000,00 (euro), destinado à operação de Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra, a que acresce o IVA à taxa reduzida de 6 %.
+Fica a Direção-Geral do Património Cultural autorizada a celebrar contrato, no valor máximo de 1.900.000,00 (euro), destinado à operação de Reabilitação dos [nome] Nacional de Mafra, a que acresce o IVA à taxa reduzida de 6 %.
 
 ###### Artigo 2.º
 
-Fica o Fundo de Salvaguarda do Património Cultural autorizado a comparticipar nos encargos relativos ao contrato de financiamento a celebrar com a Direção-Geral do Património Cultural, respeitante ao apoio a conceder financeiro destinado às operações Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra, no valor máximo de 1.900.000,00 (euro), destinado à operação de Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra.
+Fica o Fundo de Salvaguarda do Património Cultural autorizado a comparticipar nos encargos relativos ao contrato de financiamento a celebrar com a Direção-Geral do Património Cultural, respeitante ao apoio a conceder financeiro destinado às operações Reabilitação dos [nome] Nacional de Mafra, no valor máximo de 1.900.000,00 (euro), destinado à operação de Reabilitação dos [nome] Nacional de Mafra.
 
 ###### Artigo 3.º
 

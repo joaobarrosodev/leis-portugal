@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1661/2000 - AP. - Por deliberação do conselho de administração do Hospital de Curry Cabral de 2 de Agosto de 2000:
 
-Isabel Maria Fernandes Gonçalves, auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativa, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativa, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
 
 7 de Setembro de 2000. - O Administrador, M. Cassiano Póvoas.

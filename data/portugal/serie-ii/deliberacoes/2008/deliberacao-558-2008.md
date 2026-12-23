@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2041926:por
 title: Deliberação n.º 558/2008
 short_title: null
-summary: Nomeação de Isabel dos Santos Nunes da Silva para a categoria de enfermeira especialista em saúde materna e obstétrica
+summary: Nomeação de [nome] para a categoria de enfermeira especialista em saúde materna e obstétrica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 558/2008
 
-Concurso Interno Geral de Acesso para a Categoria de Enfermeiro Especialista de Saúde Materna e Obstétrica do quadro de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso publicado no Diário da República, 2.ª série n.º 92 de 14 de Maio de 2007.
+Concurso Interno Geral de Acesso para a Categoria de Enfermeiro [nome] do quadro de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso publicado no Diário da República, 2.ª série n.º 92 de 14 de Maio de 2007.
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 08 de Fevereiro de 2007:
 
-Isabel dos Santos Nunes da Silva, Enfermeira Especialista, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal do Hospital Central de Faro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica Hospital Nossa Senhora do Rosário, E. P. E., para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 2, índice 160 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, com produção de efeitos à data da aceitação da nomeação.
+[nome], Enfermeira Especialista, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal do Hospital Central de Faro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica Hospital Nossa Senhora do Rosário, E. P. E., para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 2, índice 160 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, com produção de efeitos à data da aceitação da nomeação.
 
 13 de Fevereiro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

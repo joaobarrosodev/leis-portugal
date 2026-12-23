@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Rectificação do aviso n.º 1074/2011, publicado no Diário da República, 2.ª
 
 Por ter saído com inexactidão, rectifica-se que onde se lê:
 
-«Nos termos da alínea a) do n.º 1 do artigo 37 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, torna-se público que por despacho do Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas de Castro Daire na sequência da Reorganização da Rede Escolar, foi nomeado para Encarregado Operacional do Agrupamento de Escolas de Castro Daire, em regime de mobilidade interna, o Assistente Operacional José Carlos da Rocha Fernandes, com efeitos a 01 de Dezembro de 2010.»
+«Nos termos da alínea a) do n.º 1 do artigo 37 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, torna-se público que por despacho do Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas de Castro Daire na sequência da Reorganização da Rede Escolar, foi nomeado para Encarregado Operacional do Agrupamento de Escolas de Castro Daire, em regime de mobilidade interna, o Assistente Operacional [nome], com efeitos a 01 de Dezembro de 2010.»
 
 deve ler-se:
 
-«Nos termos da alínea a) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna-se público que, por despacho do presidente da comissão administrativa provisória do Agrupamento de Escolas de Castro Daire na sequência da reorganização da rede escolar, foi nomeado para encarregado operacional do Agrupamento de Escolas de Castro Daire, em regime de mobilidade interna, o assistente operacional José Carlos da Rocha Fernandes, com efeitos a 1 de Outubro de 2010.»
+«Nos termos da alínea a) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna-se público que, por despacho do presidente da comissão administrativa provisória do Agrupamento de Escolas de Castro Daire na sequência da reorganização da rede escolar, foi nomeado para encarregado operacional do Agrupamento de Escolas de Castro Daire, em regime de mobilidade interna, o assistente operacional [nome], com efeitos a 1 de Outubro de 2010.»
 
 26 de Janeiro de 2011. - O Presidente da Comissão Administrativa Provisória, Saul Rodrigues Balceiro Ferreira.
 

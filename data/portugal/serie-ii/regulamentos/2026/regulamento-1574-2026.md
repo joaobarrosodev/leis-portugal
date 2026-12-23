@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -805,7 +807,7 @@ O presente regulamento entra em vigor após a sua aprovação pela Assembleia de
 
 Regulamento aprovado pela Junta de Freguesia de Gemeses em 26 de junho de 2024.
 
-O Presidente da Junta de Freguesia, Eduardo Oliveira Maia.
+O Presidente da Junta de Freguesia, [nome].
 
 Regulamento aprovado pela Assembleia de Freguesia em de 26 de setembro de 2024
 

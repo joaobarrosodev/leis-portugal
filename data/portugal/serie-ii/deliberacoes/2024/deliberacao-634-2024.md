@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Designação para o exercício de funções de técnico coordenador dos técnicos superiores de diagnóstico e terapêutica, área de saúde ambiental
 
-Torna-se público que em cumprimento da sentença, já transitada em julgado, proferida no processo que, sob o n.º 414/19.2BEAVR, correu termos no tribunal Administrativo e Fiscal de Aveiro, por despacho de 18 de abril de 2024 do Vogal do Conselho Diretivo em regime de suplência, foi nomeado Coordenador dos Técnicos Superiores de Diagnóstico e Terapêutica - área de Saúde Ambiental, do Agrupamento de Centros de Saúde Baixo Vouga, o TSDT Especialista, José Manuel Ramos Cerdeira, por um período de 4 anos, não prorrogável, com início em 4 de junho de 2018 e termo em 3 de junho de 2022.
+Torna-se público que em cumprimento da sentença, já transitada em julgado, proferida no processo que, sob o n.º 414/19.2BEAVR, correu termos no tribunal Administrativo e Fiscal de Aveiro, por despacho de 18 de abril de 2024 do Vogal do Conselho Diretivo em regime de suplência, foi nomeado Coordenador dos Técnicos Superiores de Diagnóstico e Terapêutica - área de Saúde Ambiental, do Agrupamento de Centros de Saúde Baixo Vouga, o TSDT Especialista, [nome], por um período de 4 anos, não prorrogável, com início em 4 de junho de 2018 e termo em 3 de junho de 2022.
 
 2024-04-19. - O Vogal do Conselho Diretivo da Administração Regional de Saúde do Centro, I. P., em regime de suplência, Mário Manuel Guedes Teixeira Ruivo.
 

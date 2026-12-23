@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 O Conselho de Administração da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E. (SPMS, E. P. E.), designado pela [Resolução do Conselho de Ministros n.º 33/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/33-2026-1057506183), de 12 de fevereiro, publicado no Diário da República, 1.ª série, n.º 37, de 23 de fevereiro de 2026, delibera, em reunião de 25 de fevereiro de 2026, de harmonia com o disposto nos n.os 1 e 2, do artigo 11.º, e das alíneas a) e b), do n.º 1, do artigo 12.º dos respetivos Estatutos, aprovados em anexo ao [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de março, na sua redação atual, e de acordo com o disposto nos artigos 44.º a 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, o seguinte:
 
-1 - Atribuir ao vogal executivo do Conselho de Administração, Joaquim Carlos de Oliveira Pinto Gomes Rodrigues, a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos da SPMS, E. P. E.:
+1 - Atribuir ao vogal executivo do Conselho de Administração, [nome], a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos da SPMS, E. P. E.:
 
 a) Direção Financeira (DF);
 
@@ -118,7 +120,7 @@ g) Acompanhamento do Núcleo de Planeamento, Qualidade e Responsabilidade Social
 
 h) Acompanhamento transversal das questões regulatórias e de conformidade, nomeadamente em matéria de integridade, cibersegurança e do espaço europeu de dados em saúde.
 
-2 - Atribuir à vogal executiva do Conselho de Administração, Isabel Margarida Afonso da Silva Baptista, a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos da SPMS, E. P. E.:
+2 - Atribuir à vogal executiva do Conselho de Administração, [nome], a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos da SPMS, E. P. E.:
 
 a) Direção de Infraestruturas, Redes e Suporte (DIRS);
 
@@ -142,7 +144,7 @@ d) Autorizar a inscrição e participação do pessoal em estágios, reuniões, 
 
 e) Constituir mandatários, em juízo e fora dele, incluindo o poder de substabelecer.
 
-4 - Delegar no vogal executivo do Conselho de Administração, Joaquim Carlos de Oliveira Pinto Gomes Rodrigues, com a faculdade de subdelegar, os poderes para:
+4 - Delegar no vogal executivo do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes para:
 
 a) Autorizar abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 500.000,00 (quinhentos mil euros) e praticar todos os atos subsequentes no âmbito dos respetivos procedimentos de aquisição;
 
@@ -154,7 +156,7 @@ d) Autorizar, em conjunto com um dos membros do Conselho de Administração, o p
 
 e) Outorgar os contratos de mandato administrativo e contratos públicos de aprovisionamento, no âmbito das competências da Central de Compras da Saúde (CCS).
 
-5 - Delegar na vogal executiva do Conselho de Administração, Isabel Margarida Afonso da Silva Baptista, com a faculdade de subdelegar, os poderes para:
+5 - Delegar na vogal executiva do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes para:
 
 a) Autorizar abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 500.000,00 (quinhentos mil euros) e praticar todos os atos subsequentes no âmbito dos respetivos procedimentos de aquisição;
 

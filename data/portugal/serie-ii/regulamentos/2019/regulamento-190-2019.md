@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ validation:
 
 # Regulamento n.º 190/2019
 
-Ao abrigo do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, republicado na sua redação no DL 65/2018 de 16 de agosto, a Escola Superior de Saúde Egas Moniz (ESSEM) torna público a revisão do Regulamento de Creditação de Formação e Competências, publicado no Diário da República n.º 106, de 2 de junho de 2015, 2.ª série ([Aviso n.º 6054/2015](https://diariodarepublica.pt/dr/detalhe/aviso/6054-2015-67374814)) e alterado pelo regulamento n.º 403/2015 publicado a 14 de julho, 2.ª série.
+Ao abrigo do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, republicado na sua redação no DL 65/2018 de 16 de agosto, a Escola Superior de Saúde [nome] (ESSEM) torna público a revisão do Regulamento de Creditação de Formação e Competências, publicado no Diário da República n.º 106, de 2 de junho de 2015, 2.ª série ([Aviso n.º 6054/2015](https://diariodarepublica.pt/dr/detalhe/aviso/6054-2015-67374814)) e alterado pelo regulamento n.º 403/2015 publicado a 14 de julho, 2.ª série.
 
 Ouvidos os órgãos académicos e após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
@@ -143,7 +145,7 @@ Preâmbulo
 
 Com base no princípio do reconhecimento mútuo entre os estabelecimentos de ensino superior, nacionais e estrangeiros, do valor da formação realizada e das competências adquiridas, é assegurada a mobilidade dos estudantes através da aplicação do sistema europeu de transferência e acumulação de créditos (ECTS - European Credit Transfer System), particularmente através do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de fevereiro e do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, bem como do disposto no artigo 13.º da [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto.
 
-Dando cumprimento ao estabelecido no n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro, [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, [63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro e [65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e do disposto e na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar na Escola Superior de Saúde Egas Moniz (ESSEM).
+Dando cumprimento ao estabelecido no n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro, [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, [63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro e [65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e do disposto e na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar na Escola Superior de Saúde [nome] (ESSEM).
 
 ###### Artigo 1.º — Objeto e âmbito
 

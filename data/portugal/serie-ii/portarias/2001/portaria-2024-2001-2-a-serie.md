@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 2024/2001 (2.ª série)
 
-Portaria n.º 2024/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o major de cavalaria (02938481) Jocelino do Nascimento Bragança Rodrigues, para o cargo S02 G3 Ops Offr no quartel-general do ACE Rapid Reaction Corps (QG/ARRC), em Moenchengladbach, República Federal da Alemanha, em substituição do tenente-coronel de cavalaria (14336280) Luís Nunes da Fonseca, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 26 de Janeiro de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 2024/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o major de cavalaria ([número]) Jocelino do Nascimento Bragança Rodrigues, para o cargo S02 G3 Ops Offr no quartel-general do [nome] (QG/ARRC), em Moenchengladbach, República Federal da Alemanha, em substituição do tenente-coronel de cavalaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 26 de Janeiro de 2002. (Isenta de visto do Tribunal de Contas.)
 
 20 de Novembro de 2001. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

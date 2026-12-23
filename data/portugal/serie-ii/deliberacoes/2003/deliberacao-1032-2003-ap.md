@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1032/2003 - AP. - Por deliberação de 11 de Abril de 2003, do conselho de administração da Administração Regional de Saúde do Centro:
 
-Tânia de Fátima Simões Rodrigues, enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 21 de Abril de 2003, para o Centro de Saúde de Penacova.
+[nome], enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 21 de Abril de 2003, para o Centro de Saúde de Penacova.
 
-Teresa Maria Jerónimo Silva, enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 5 de Maio de 2003, para o Centro de Saúde de Penacova.
+[nome], enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 5 de Maio de 2003, para o Centro de Saúde de Penacova.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

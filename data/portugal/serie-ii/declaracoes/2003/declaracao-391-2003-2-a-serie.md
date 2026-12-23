@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 391/2003 (2.ª série)
 
-Declaração n.º 391/2003 (2.ª série). - Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de assistente administrativo, da carreira de assistente administrativo, de dotação global, criado pela [Portaria n.º 1186/95](https://diariodarepublica.pt/dr/detalhe/portaria/1186-1995-573129), de 28 de Setembro, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por aposentação do respectivo titular, Maria Júlia Silveira da Silva Tirapicos.
+Declaração n.º 391/2003 (2.ª série). - Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de assistente administrativo, da carreira de assistente administrativo, de dotação global, criado pela [Portaria n.º 1186/95](https://diariodarepublica.pt/dr/detalhe/portaria/1186-1995-573129), de 28 de Setembro, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por aposentação do respectivo titular, [nome].
 
 10 de Dezembro de 2003. - O Secretário-Geral, João Inácio Simões de Almeida.

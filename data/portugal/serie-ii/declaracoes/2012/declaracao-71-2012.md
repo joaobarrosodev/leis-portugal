@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 71/2012
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 22 de fevereiro de 2012, foi punido com a pena única de suspensão, graduada em 110 dias efetivos, por violação dos deveres funcionais de respeito, dignidade e correção, decorrentes dos artigos 3.º n.º 1; 6.º n.º 1 e 7.º n.º 1 e n.º 2, todos do Código Deontológico do Serviço Policial e especificamente de Proficiência, nos termos dos artigos 8.º, n.os 1, e 2 c) e 11.º, n.º 1, al. a), e n.º 2 als. a) e c); de Correção, nos termos dos artigos 8.º, n.os 1 e 2 f) e 14.º, n.º 1 e n.º 2 als. a) e h); de Aprumo, nos termos dos artigos 8.º, n.os 1 e 2 i) e 17.º, n.º 1 e n.º 2 als. a) e b); de Zelo, nos termos dos artigos 8.º, n.os 1 e 2 d) e 12.º, n.º 1 e n.º 2 al. b), todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 01 de setembro, o Guarda n.º 2030788 - Francisco António Gaspar Rocha, do Comando Territorial de Beja da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 22 de fevereiro de 2012, foi punido com a pena única de suspensão, graduada em 110 dias efetivos, por violação dos deveres funcionais de respeito, dignidade e correção, decorrentes dos artigos 3.º n.º 1; 6.º n.º 1 e 7.º n.º 1 e n.º 2, todos do Código Deontológico do Serviço Policial e especificamente de Proficiência, nos termos dos artigos 8.º, n.os 1, e 2 c) e 11.º, n.º 1, al. a), e n.º 2 als. a) e c); de Correção, nos termos dos artigos 8.º, n.os 1 e 2 f) e 14.º, n.º 1 e n.º 2 als. a) e h); de Aprumo, nos termos dos artigos 8.º, n.os 1 e 2 i) e 17.º, n.º 1 e n.º 2 als. a) e b); de Zelo, nos termos dos artigos 8.º, n.os 1 e 2 d) e 12.º, n.º 1 e n.º 2 al. b), todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 01 de setembro, o Guarda n.º [número] - [nome], do Comando Territorial de Beja da Guarda Nacional Republicana.
 
 (Declaração é feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de setembro)
 

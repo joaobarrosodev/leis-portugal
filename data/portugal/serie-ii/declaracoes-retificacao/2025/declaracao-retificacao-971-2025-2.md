@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração de Retificação n.º 971/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, Despacho n.º 5505/2025, o júri das provas de agregação requeridas pelo Doutor Gonçalo Nuno Figueiredo Dias, Professor Adjunto, Escola Superior de Educação - Instituto Politécnico de Coimbra, retifica-se o seguinte:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, Despacho n.º 5505/2025, o júri das provas de agregação requeridas pelo Doutor [nome], Professor Adjunto, Escola Superior de Educação - Instituto Politécnico de Coimbra, retifica-se o seguinte:
 
 Onde se lê:
 
-«Doutor Manuel João Cerdeira Cunha e Silva, Professor Catedrático, Faculdade de Motricidade Humana, Universidade de Lisboa;»
+«Doutor [nome], Professor Catedrático, Faculdade de Motricidade Humana, Universidade de Lisboa;»
 
 deve ler-se:
 
-«Doutor Manuel João Cerdeira Coelho e Silva, Professor Catedrático, Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra;»
+«Doutor [nome], Professor Catedrático, Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra;»
 
 22 de setembro de 2025. - O Diretor dos Serviços Académicos, Rui Baio Mestre.
 

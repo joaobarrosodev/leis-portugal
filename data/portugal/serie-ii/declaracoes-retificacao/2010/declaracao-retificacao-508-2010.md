@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:988353:por
 title: Declaração de Rectificação n.º 508/2010
 short_title: null
-summary: Rectificação da dispensa da profissionalização do docente Afonso Henrique Veríssimo Murraças
+summary: Rectificação da dispensa da profissionalização do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 508/2010
 
-Por ter sido publicado com inexactidão dados relativos à dispensa da profissionalização em serviço do docente Afonso Henrique Veríssimo Murraças, nos termos do despacho n.º 18040/2008, de 24 de Junho, no aviso n.º 3107/2010, de 9 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão dados relativos à dispensa da profissionalização em serviço do docente [nome], nos termos do despacho n.º 18040/2008, de 24 de Junho, no aviso n.º 3107/2010, de 9 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/03/051000000/1208312083.pdf)
 

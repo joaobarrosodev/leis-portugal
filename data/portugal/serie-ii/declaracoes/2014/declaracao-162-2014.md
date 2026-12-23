@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:56919644:por
 title: Declaração n.º 162/2014
 short_title: null
-summary: Renova a comissão de serviço da Dr.ª Daniela dos Santos Costa Braga de Oliveira como juíza de paz
+summary: Renova a comissão de serviço da Dr.ª [nome] como juíza de paz
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -117,6 +119,6 @@ validation:
 
 # Declaração n.º 162/2014
 
-Dr.ª Daniela dos Santos Costa Braga de Oliveira, Juiz de Paz do Julgado de Paz de Agrupamento de concelhos de Tarouca/Armamar/Castro Daire/Moimenta da Beira/Resende - renovada a sua nomeação como Juiz de Paz, agora por um período de cinco anos, nos termos do n.º 3 do artigo 25.º da Lei n.º 78/2001, na redação da Lei n.º 54/2013, de 31.07, por Deliberação do Conselho dos Julgados de Paz de 9 de setembro de 2014.
+Dr.ª [nome], Juiz de Paz do Julgado de Paz de Agrupamento de concelhos de Tarouca/Armamar/Castro Daire/Moimenta da Beira/Resende - renovada a sua nomeação como Juiz de Paz, agora por um período de cinco anos, nos termos do n.º 3 do artigo 25.º da Lei n.º 78/2001, na redação da Lei n.º 54/2013, de 31.07, por Deliberação do Conselho dos Julgados de Paz de 9 de setembro de 2014.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz de Agrupamento de Concelhos de Tarouca/Armamar/Castro Daire/Moimenta da Beira/Resende.

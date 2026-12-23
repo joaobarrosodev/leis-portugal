@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1388/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 21 de Outubro de 2004:
 
-José António Pereira da Costa, enfermeiro especialista do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, nos períodos compreendidos entre 1 de Novembro de 2004 e 28 de Fevereiro de 2005 e entre 1 de Maio e 31 de Julho de 2005. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiro especialista do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, nos períodos compreendidos entre 1 de Novembro de 2004 e 28 de Fevereiro de 2005 e entre 1 de Maio e 31 de Julho de 2005. (Isento de visto do Tribunal de Contas.)
 
 9 de Novembro de 2004. - O Administrador da Área de Recursos Humanos, Luís Botelho.

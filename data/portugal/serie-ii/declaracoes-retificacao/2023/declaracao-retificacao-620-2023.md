@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 620/2023
 
-Na sequência da publicação do [Aviso n.º 13936/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13936-2023-215998242), no Diário da República, 2.ª série, n.º 141, de 21 de julho de 2023, com a consolidação da mobilidade intercarreira ou intercategoria do trabalhador João Miguel Ribeiro Tomé Bondoso, publica-se o seguinte aviso retificativo.
+Na sequência da publicação do [Aviso n.º 13936/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13936-2023-215998242), no Diário da República, 2.ª série, n.º 141, de 21 de julho de 2023, com a consolidação da mobilidade intercarreira ou intercategoria do trabalhador [nome], publica-se o seguinte aviso retificativo.
 
 Assim, onde se lê «nível 15» deve ler-se «nível 7».
 

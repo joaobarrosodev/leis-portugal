@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 1638/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 16122/2011, publicado no Diário da República, 2.ª série, n.º 158, de 18 de de Agosto de 2011, rectifica-se que onde se lê «Marina Tavares Picão de Sousa Botinas Gago Antão, enfermeira principal» deve ler-se «Marina Tavares Picão de Sousa Botinas Gago Antão, enfermeira-chefe».
+Por ter saído com inexactidão o aviso (extracto) n.º 16122/2011, publicado no Diário da República, 2.ª série, n.º 158, de 18 de de Agosto de 2011, rectifica-se que onde se lê «[nome], enfermeira principal» deve ler-se «[nome], enfermeira-chefe».
 
-26 de Outubro de 2011. - A Delegada Regional, Paula Marujo.
+26 de Outubro de 2011. - A Delegada Regional, [nome].
 
 205286622

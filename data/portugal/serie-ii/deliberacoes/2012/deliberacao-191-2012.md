@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701494:por
 title: Deliberação n.º 191/2012
 short_title: null
-summary: Deliberação do Conselho Diretivo que autoriza a renúncia ao cargo de Diretor Executivo do Dr. Nuno Vaz Ribeiro
+summary: Deliberação do Conselho Diretivo que autoriza a renúncia ao cargo de Diretor Executivo do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 191/2012
 
-Por deliberação de 24 de novembro de 2011, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a renúncia ao cargo de Diretor Executivo do ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso, do Dr. Nuno Vaz Ribeiro, com efeitos a 11 de dezembro de 2011.
+Por deliberação de 24 de novembro de 2011, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a renúncia ao cargo de Diretor Executivo do ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso, do Dr. [nome], com efeitos a 11 de dezembro de 2011.
 
 Não carece de fiscalização prévia. Não são devidos emolumentos.
 

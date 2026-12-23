@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 253/2000 (2.ª série)
 
-Edital n.º 253/2000 (2.ª série). - Luís Miguel Cortez Mesquita de Brito, professor-coordenador e presidente, em exercício, do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 253/2000 (2.ª série). - [nome], professor-coordenador e presidente, em exercício, do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontram abertos, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, concursos de provas públicas para o preenchimento de três vagas de professor-adjunto do quadro de pessoal docente da Escola Superior de Tecnologia e Gestão, aprovado pela [Portaria n.º 376/96](https://diariodarepublica.pt/dr/detalhe/portaria/376-1996-406574), de 20 de Agosto, para os subgrupos disciplinares e respectivas áreas científicas, conforme a seguir se indica:
 
@@ -140,7 +142,7 @@ g) Seis exemplares do estudo a que se refere a alínea b) do n.º 1 do artigo 25
 
 6 - As provas dos concursos são as constantes do artigo 25.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-7 - Os documentos de candidaturas deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim D. Fernando.
+7 - Os documentos de candidaturas deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim [nome].
 
 8 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 
@@ -152,15 +154,15 @@ Presidente - Presidente do Instituto Politécnico de Viana do Castelo.
 
 Vogais:
 
-Doutora Maria Estela Miranda Faustino Malequias Pereira, professora catedrática do Departamento de Física da Universidade de Aveiro.
+Doutora [nome], professora catedrática do Departamento de Física da Universidade de Aveiro.
 
-Doutor Manuel Armando Oliveira Pereira dos Santos, professor catedrático do Departamento de Física da Faculdade de Ciências da Universidade do Minho.
+Doutor [nome], professor catedrático do Departamento de Física da Faculdade de Ciências da Universidade do Minho.
 
-Doutora Maria de Fátima Fernandes Pinheiro, professora associada do Departamento de Física da Faculdade de Ciências da Universidade do Minho.
+Doutora [nome], professora associada do Departamento de Física da Faculdade de Ciências da Universidade do Minho.
 
-Doutor Manuel Joaquim Bastos Marques, professor auxiliar do Departamento de Física da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor auxiliar do Departamento de Física da Faculdade de Ciências da Universidade do Porto.
 
-Doutor Vasco Manuel Pinto Teixeira, professor auxiliar do Departamento de Física da Escola de Ciências da Universidade do Minho.
+Doutor [nome], professor auxiliar do Departamento de Física da Escola de Ciências da Universidade do Minho.
 
 Concurso II
 
@@ -168,15 +170,15 @@ Presidente - Presidente do Instituto Politécnico de Viana do Castelo.
 
 Vogais:
 
-Doutor António Paulo Monteiro Baptista, professor associado do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor associado do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor José Carlos Fernandes Teixeira, professor associado do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor associado do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
 
-Doutor José Gomes Martins, professor associado do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor associado do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
 
-Doutor Fernando Jorge Lino Alves, professor auxiliar do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor auxiliar do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Luís Filipe Canhão Roriz, professor auxiliar do Departamento de Engenharia Mecânica do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor auxiliar do Departamento de Engenharia Mecânica do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
 Concurso III
 
@@ -184,10 +186,10 @@ Presidente - Presidente do Instituto Politécnico de Viana do Castelo.
 
 Vogais:
 
-Doutor António Jorge Tavares Costa de Jesus, professor associado (Departamento de Gestão) da Universidade Fernando Pessoa (Porto).
+Doutor [nome], professor associado (Departamento de Gestão) da Universidade Fernando Pessoa (Porto).
 
-Doutor Carlos Manuel Martins da Costa, professor auxiliar (Departamento de Ciências Sociais) da Universidade de Aveiro.
+Doutor [nome], professor auxiliar (Departamento de Ciências Sociais) da Universidade de Aveiro.
 
-Doutor Paulo Miguel Rasquinho Ferreira Rita, professor auxiliar do Departamento de Gestão do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutor [nome], professor auxiliar do Departamento de Gestão do Instituto Superior de Ciências do Trabalho e da Empresa.
 
 20 de Março de 2000. - A Administradora, Diana Maria Lobo Gonçalves Garrido.

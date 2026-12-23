@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,17 +87,17 @@ validation:
 
 Nos termos do artigo 20.º do Estatuto da Carreira de Investigação Científica, na sua redação atual, tornase público que, por despacho do Magnífico Reitor, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira de 25/06/2022, foi autorizada a abertura de concurso documental internacional para ocupação de um posto de trabalho da carreira de Investigação Científica, na categoria de Investigador Auxiliar, área científica de Engenharia Biomédica (Imagem Médica Multimodal e Ciência dos dados), para o Centro de Imagem Biomédica e Investigação Translacional (CIBIT) - Instituto de Ciências Nucleares Aplicadas à Saúde (ICNAS) desta Universidade, tendo designado os seguintes Investigadores/as e Docentes para constituírem o júri:
 
-Presidente: Doutor Miguel de Sá e Sousa de Castelo Branco, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Presidente: Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
 Vogais:
 
-Doutor Antero José Pena Afonso de Abrunhosa, Investigador Principal do Instituto de Ciências Nucleares Aplicadas à Saúde;
+Doutor [nome], Investigador Principal do Instituto de Ciências Nucleares Aplicadas à Saúde;
 
-Doutora Patrícia Figueiredo, Professora Associada do Instituto Superior Técnico, Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto Superior Técnico, Universidade de Lisboa;
 
-Doutor Augusto Silva, Professor Associado da Universidade de Aveiro;
+Doutor [nome], Professor Associado da Universidade de Aveiro;
 
-Doutor João Filipe Calapez de Albuquerque Veloso, Professor Associado c/ Agregação da Universidade de Aveiro.
+Doutor [nome], Professor Associado c/ Agregação da Universidade de Aveiro.
 
 O Júri reunirá no prazo máximo de 30 dias após publicação no Diário da República, para elaborar o aviso de abertura, nos termos do artigo 24.º do Estatuto da Carreira de Investigação Científica, na sua redação atual.
 

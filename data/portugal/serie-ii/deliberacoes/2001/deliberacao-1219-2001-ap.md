@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1219/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, de 23 de Maio de 2001, no uso das competências delegadas:
 
-Mécia Jesus Martins Pires Dias Teixeira - promovida, precedida de concurso, no lugar de chefe de secção, área de admissão de doentes da carreira de pessoal administrativo do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovida, precedida de concurso, no lugar de chefe de secção, área de admissão de doentes da carreira de pessoal administrativo do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
 
-Renato Ferreira Magalhães - nomeado definitivamente, precedido de concurso, no lugar de técnico superior de informática de 2.ª classe, da carreira técnica superior de informática do quadro de pessoal deste Centro.
+[nome] - nomeado definitivamente, precedido de concurso, no lugar de técnico superior de informática de 2.ª classe, da carreira técnica superior de informática do quadro de pessoal deste Centro.
 
-Maria do Céu Vasconcelos Ribeiro, Maria da Conceição Ferreira Sousa Vicente Catarino Araújo e Maria Manuela Pires Andrade Silva Fernandes - promovidas, precedidas de concurso, no lugar de enfermeiro supervisor do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
+[nome], [nome] - promovidas, precedidas de concurso, no lugar de enfermeiro supervisor do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
 
 25 de Maio de 2001. - A Administradora-Delegada, Elizabete Castela.

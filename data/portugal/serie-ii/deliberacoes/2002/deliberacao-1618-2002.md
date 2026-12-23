@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1618/2002. - Por deliberação do conselho de administração, em sessão realizada no dia 21 de Outubro de 2002, foi autorizado, nos termos do n.º 4 do artigo 14.º e do artigo 21.º da [Portaria n.º 1098/99](https://diariodarepublica.pt/dr/detalhe/portaria/1098-1999-661753), de 31 de Dezembro, reconverter profissionalmente os seguintes trabalhadores:
 
-José Augusto Sabino de Oliveira, técnico, GP2-GD5-BR-19 - com efeitos a partir de 21 de Outubro de 2002.
+[nome], técnico, GP2-GD5-BR-19 - com efeitos a partir de 21 de Outubro de 2002.
 
-António Veríssimo Hilário, marinheiro, GP-5B, GB-5, BR-8 - com efeitos a partir de 1 de Novembro de 2002.
+[nome], marinheiro, GP-5B, GB-5, BR-8 - com efeitos a partir de 1 de Novembro de 2002.
 
 (Não carece de visto do Tribunal de Contas.)
 

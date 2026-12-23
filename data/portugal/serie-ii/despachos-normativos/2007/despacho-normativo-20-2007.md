@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,10 @@ relationships:
 - type: amended_by
   target: pt:dre:2502964:por
   label: "Criada a Linha de Apoio III - Criação e Requalificação de Centros de Congressos (anexo), prorrogado até 2012, para\
-    \ efeitos de apresentação de candidaturas, a vigência das Linhas de Apoio I, II e III do PIT, distribui pelos anos de\
-    \ execução do Programa a dotação orçamental do PIT fixada no n.º 3.1 do presente diploma, bem como alterado o art. 1º\
-    \ do Regulamento da Linha de Apoio I ( na redacção do DN 30/2009, de 25-Ago) e alterado o art. 1º do Regulamento da Linha\
-    \ de Apoio II (na redacção do DN 30/2009, de 25-Ago), pelo DN.15/2010.17.06.2010.SETU-MEID, DR.IIS [116] de 17.06.2010\0\
-    \0"
+    \ efeitos de apresentação de candidaturas, a vigência das Linhas de Apoio I, [nome], distribui pelos anos de execução\
+    \ do Programa a dotação orçamental do PIT fixada no n.º 3.1 do presente diploma, bem como alterado o art. 1º do Regulamento\
+    \ da Linha de Apoio I ( na redacção do DN 30/2009, de 25-Ago) e alterado o art. 1º do Regulamento da Linha de Apoio II\
+    \ (na redacção do DN 30/2009, de 25-Ago), pelo DN.15/2010.17.06.2010.SETU-MEID, DR.IIS [116] de 17.06.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho-normativo/15-2010-2502964
   date: '2010-06-17'
 - type: amended_by

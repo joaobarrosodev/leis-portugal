@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Considerando que se encontram reunidas as condições exigidas pelas disposiçõ
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto para a Gestão das Lojas do Cidadão a adquirir a fracção autónoma designada pela letra A, correspondente ao rés-do-chão dos blocos A e B, as fracções autónomas designadas pelas letras AE, AF e AG, sitas no rés-do-chão do bloco C, e a fracção autónoma designada pela letra AV, correspondente a uma garagem na cave do prédio constituído em propriedade horizontal sito na Rua de Orlando Oliveira, 41-47, da Urbanização Forca-Vouga, inscrito na matriz predial urbana da freguesia de Vera Cruz sob o artigo 4086 e descrito na Conservatória do Registo Predial de Aveiro na ficha n.º 01396/1012096, pela importância de 496 500 000$00, correspondente a 2476531,56 euros.
+Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto para a Gestão das Lojas do Cidadão a adquirir a fracção autónoma designada pela letra A, correspondente ao rés-do-chão dos blocos A e B, as fracções autónomas designadas pelas letras AE, AF e AG, sitas no rés-do-chão do bloco C, e a fracção autónoma designada pela letra AV, correspondente a uma garagem na cave do prédio constituído em propriedade horizontal sito na Rua [morada]-47, da Urbanização Forca-Vouga, inscrito na matriz predial urbana da freguesia de Vera Cruz sob o artigo [número] e descrito na Conservatória do Registo Predial de Aveiro na ficha n.º [número], pela importância de 496 500 000$00, correspondente a 2476531,56 euros.
 
 O pagamento será efectuado da seguinte forma:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 50/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Isabel Maria Martins Portugal de Abreu, técnica superior principal da carreira técnica superior, a exercer o cargo de chefe da Divisão de Produtos Sanitários do Instituto Nacional da Farmácia e do Medicamento desde 12 de Outubro de 1993, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu a criação do respectivo lugar:
+Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior, a exercer o cargo de chefe da Divisão de Produtos Sanitários do Instituto Nacional da Farmácia e do Medicamento desde 12 de Outubro de 1993, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Instituto Nacional da Farmácia e do Medicamento, constante da [Portaria n.º 1114/93](https://diariodarepublica.pt/dr/detalhe/portaria/1114-1993-666174), de 3 de Novembro, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

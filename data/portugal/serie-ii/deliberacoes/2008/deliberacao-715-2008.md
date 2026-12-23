@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2202591:por
 title: Deliberação n.º 715/2008
 short_title: null
-summary: Mobilidade interna recíproca de Esmeralda Maria dos Reis Santos e Cristina Sofia dos Reis Santos
+summary: Mobilidade interna recíproca de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 31 de Janeiro de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro I.P:
 
-Autorizada a mobilidade recíproca da Técnica de 1.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica Esmeralda Maria dos Reis Santos, colocada no Centro de Saúde de Soure, com a Técnica Principal de Saúde Ambiental da mesma carreira Cristina Sofia dos Reis Santos, colocada no Centro de Saúde de Condeixa-a-Nova.
+Autorizada a mobilidade recíproca da Técnica de 1.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica [nome], colocada no Centro de Saúde de Soure, com a Técnica Principal de Saúde Ambiental da mesma carreira [nome], colocada no Centro de Saúde de Condeixa-a-Nova.
 
 (Não carece de fiscalização prévia do T.C.)
 

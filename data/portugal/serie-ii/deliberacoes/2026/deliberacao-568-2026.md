@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,258 +138,258 @@ Assim, deliberou o Conselho Diretivo da AIMA, I. P., em reunião de 14 de abril 
 
 ## ANEXO
 
-Albertina Maria Correia Afonso;
+[nome];
 
-Alberto Gil Silva Santos;
+[nome];
 
-Alexandra Filipa Dias Pinto Ferrador;
+[nome];
 
-Alexandre Daniel Matos Beja Pires de Oliveira;
+[nome];
 
-Alice Maria Moreira Lima;
+[nome];
 
-Ana Cláudia Carvalho Presas;
+[nome];
 
-Ana Isabel Leal Marques;
+[nome];
 
-Ana Maria Afonso Serrano;
+[nome];
 
-Ana Paula Pereira Costa;
+[nome];
 
-Ana Rita Almeida Vieira;
+[nome];
 
-Ana Sofia Borges de Sousa;
+[nome];
 
-Ângela Maria Leal Piteira Alves;
+[nome];
 
-Ângela Maria Silva Barros;
+[nome];
 
-António Abel Faustino Branco;
+[nome];
 
-Ariana Filipa Cruz Fernandes Mina;
+[nome];
 
-Bruna Filipa Prata Daniel;
+[nome];
 
-Carla Michele Silveira Costa;
+[nome];
 
-Carlos André Dias do Vale Pereira;
+[nome];
 
-Carlos Eduardo Pereira Mendes;
+[nome];
 
-Carlos Manuel Cecília Firmino;
+[nome];
 
-Carlos Orlando Sousa Nóbrega;
+[nome];
 
-Catarina Alexandra Reis Simões dos Reis;
+[nome];
 
-Catarina Bastos Neves Santos;
+[nome];
 
-Catarina Susana Pereira Fernandes Pires;
+[nome];
 
-Cícera Karla Dedes Lins;
+[nome];
 
-Clarisse Maria Jesus Silva Pinto;
+[nome];
 
-Cláudia Maria Geitoeira Santos Martins;
+[nome];
 
-Cristina Isabel Marques Fernandes Monsanto;
+[nome];
 
-Cristina Maria Ferreira de Carvalho Mogadouro Teixeira;
+[nome];
 
-Daniel Filipe Moura Marques;
+[nome];
 
-Daniela Patrícia Carvalho Caldas;
+[nome];
 
-Diogo Albertino Costa Silva;
+[nome];
 
-Diana Catarina Fernandes Freitas;
+[nome];
 
-Dora Maria Simões Lopes;
+[nome];
 
-Duarte Nuno Ferreira Martins;
+[nome];
 
-Dulce Maria Graça Neves;
+[nome];
 
-Eliana Adelaide Rodrigues dos Santos;
+[nome];
 
-Elisabete Luís Melchior;
+[nome];
 
-Emanuel Reis Perez;
+[nome];
 
-Estela Verónica Vieira Ferraz da Silva;
+[nome];
 
-Fernanda Maria Brito Silva Fortunato;
+[nome];
 
-Fernanda Maria Dias Antunes;
+[nome];
 
-Fernanda Maria Ribeiro Moreira Ferreira Santos Filipe;
+[nome];
 
-Filipe Santa Bárbara Bettencourt Seabra;
+[nome];
 
-Filomena Maria Dias Cabanas Gaspar;
+[nome];
 
-Filomena Maria Jesus Cabral;
+[nome];
 
-Filomena Maria Marques Mendonça Patrício Marcos;
+[nome];
 
-Francisco José Martins Santos;
+[nome];
 
-Glória Maria Resende Carvalhais;
+[nome];
 
-Graça Maria Marques Parente Sampaio;
+[nome];
 
-Ilda Maria Silva Martins;
+[nome];
 
-Isabel Alexandra Rocha Pinheiro Antunes Varanda;
+[nome];
 
-Isabel Domingos Branco Santos;
+[nome];
 
-Isabel Maria dos Santos Martins;
+[nome];
 
-Isabel Maria Mariano Victor Ribeiro;
+[nome];
 
-Isabel Maria Sousa Silva Costa;
+[nome];
 
-Isabel Martins Lobinho de Sousa e Silva;
+[nome];
 
-Joana Filipa Mendes Gonçalves Santos;
+[nome];
 
-Joana Mónica Silva Moutela;
+[nome];
 
-Jorge Manuel Sobral Antunes;
+[nome];
 
-José António Soares Lomba;
+[nome];
 
-José Guilhermo Santos Godinho;
+[nome];
 
-Lídia Cerdeira Lopes Alves da Silva;
+[nome];
 
-Liliana Andreia Ferreira dos Santos;
+[nome];
 
-Liliana Passos Brochado Pedras;
+[nome];
 
-Lucélia Sofia Pereira Conceição Brito;
+[nome];
 
-Luís Pedro Albuquerque Coimbra;
+[nome];
 
-Madalena Maria Ribeiro Magalhães;
+[nome];
 
-Madalena Sá Reis;
+[nome];
 
-Manuela Maria Gomes Belino;
+[nome];
 
-Maria Alice Pires Belém;
+[nome];
 
-Maria Ângela Vieira Mascarenhas;
+[nome];
 
-Maria Clara O Lemos Carvalho;
+[nome] O [nome];
 
-Maria de Fátima Rodrigues Moniz;
+[nome];
 
-Maria Eduarda Faria Brito da Silva;
+[nome];
 
-Maria Isabel Barajas;
+[nome];
 
-Maria Isabel Vieira Andrade Faria;
+[nome];
 
-Maria José da Rocha Carvalho Martins;
+[nome];
 
-Maria Lurdes Barata Baptista Maria de Lurdes Brito Amaro;
+[nome];
 
-Maria Manuela Barreto Chora Aragão Moura;
+[nome];
 
-Maria Manuela Costa Almeida;
+[nome];
 
-Maria Manuela Pacheco Oliveira Murteira;
+[nome];
 
-Maria Manuela Sousa Rodrigues Pereira Soares;
+[nome];
 
-Maria Maome Jordão Gomes Cravid Smith;
+[nome];
 
-Maria Margarida Gonçalves Januário Pires;
+[nome];
 
-Maria das Neves Varudo Lourenço;
+[nome];
 
-Maria do Rosário Folhas Fonseca Portugal;
+[nome];
 
-Maria Teresa Soeiro Ferreira;
+[nome];
 
-Mariana de Jesus Lopes Pereira;
+[nome];
 
-Mário Leandro Duarte Pereira da Conceição;
+[nome];
 
-Marisa Manuela Silva Lopes Sá;
+[nome];
 
-Miguel Ângelo Barbosa de Araújo Rebelo;
+[nome];
 
-Patrícia Augusto Silva Leitão;
+[nome];
 
-Paula Cristina Gomes Moreira;
+[nome];
 
-Paula Maria Gomes Sequeira Santos Marujo;
+[nome];
 
-Paula Margarida Rodrigues Vaz;
+[nome];
 
-Paulo Jorge Aranha Pedroso;
+[nome];
 
-Paulo Jorge Gamito Costa;
+[nome];
 
-Pureza de Fátima Gomes Nunes;
+[nome];
 
-Regina Maria Cortesão Antunes Silva;
+[nome];
 
-Regina Maria de Almeida Chaves Cardoso;
+[nome];
 
-Ricardo Jorge Ferreira Leite Teixeira;
+[nome];
 
-Ricardo Manuel Machado Rodrigues;
+[nome];
 
-Rita Isabel da Silva Paz;
+[nome];
 
-Rosa Cristina Monteiro Marques Pinto Moreira Costa;
+[nome];
 
-Rosa Maria Fernandes Correia Santos;
+[nome];
 
-Rui Miguel Rego Medeiros;
+[nome];
 
-Salvador dos Santos Amado;
+[nome];
 
-Sandra Cristina Martins Aguiar Branco Ferreira Bordalo;
+[nome];
 
-Sandra Isabel Pinheiro Teixeira;
+[nome];
 
-Sandrina Araújo Moreno;
+[nome];
 
-Sérgio Miguel Alves Silva;
+[nome];
 
-Sofia Tavares de Sousa Melo Lima;
+[nome];
 
-Sónia Alexandra Pedro Oliveira;
+[nome];
 
-Sónia Cristina Freitas dos Santos;
+[nome];
 
-Susana Alexandra Meneses Lessa Alves;
+[nome];
 
-Susana Cristina Branco Peneda;
+[nome];
 
-Teresa Paula Marques Fernandes;
+[nome];
 
-Tetyana Konovalova;
+[nome];
 
-Tiago Abrantes Martins;
+[nome];
 
-Valentina Rosa Espinheiro de Andrade;
+[nome];
 
-Vasylina Sandulyak;
+[nome];
 
-Vera Maria Silva Pereira;
+[nome];
 
-Vera Mónica Santos Santiago;
+[nome];
 
-Victor Manuel Tavares;
+[nome];
 
-Vítor Miguel Andresen Alves Barbosa Fuzeta;
+[nome];
 
-Viviane Oliveira Magalhães.
+[nome].
 
 319996305

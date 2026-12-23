@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ O presente regulamento pretende dar suporte à manutenção e conservação do c
 
 Pretende-se que a realização de obras e eventos respeitem o património existente (construído ou vegetal), e que concorram para boas praticas ambientais, respeitando os usos preferenciais e comummente aceites para parques e jardins, nomeadamente o lazer, sossego e tranquilidade, bem como os serviços de ecossistema, como áreas de infiltração e drenagem, regulação térmica e biodiversidade.
 
-O presente regulamento contém as disposições relativas às normas de utilização dos parques e jardins do concelho que se encontram sob jurisdição da Câmara Municipal do Barreiro, e outros que venham a ser construídos, designadamente o Parque da Cidade, o Parque Catarina Eufémia, o Jardim dos Franceses, o Jardim do Convento da Madre de Deus da Verderena, o Parque Recreativo da Cidade (Polis) e o Jardim da Avenida Bento Gonçalves (Avenida da Praia).
+O presente regulamento contém as disposições relativas às normas de utilização dos parques e jardins do concelho que se encontram sob jurisdição da Câmara Municipal do Barreiro, e outros que venham a ser construídos, designadamente o Parque da Cidade, o Parque Catarina Eufémia, o Jardim dos Franceses, o Jardim do Convento da [nome], o Parque Recreativo da Cidade (Polis) e o Jardim da Avenida Bento Gonçalves (Avenida da Praia).
 
-Os conceitos de "parque" "jardim" utilizados, sustentam-se nos princípios presentes no livro "A estrutura ecológica da paisagem", da autora Manuela Raposo Magalhães (arquiteta paisagista, professora na Universidade de Lisboa/ISA), com as adaptações consideradas adequadas à realidade do território do concelho do Barreiro.
+Os conceitos de "parque" "jardim" utilizados, sustentam-se nos princípios presentes no livro "A estrutura ecológica da paisagem", da autora [nome] (arquiteta paisagista, professora na Universidade de Lisboa/ISA), com as adaptações consideradas adequadas à realidade do território do concelho do Barreiro.
 
 Os espaços verdes do concelho, são classificados pelos critérios abaixo e têm uma utilização mista como áreas de recreio, equipamento e proteção:
 
@@ -140,7 +142,7 @@ Escolas
 
 Cemitérios
 
-Ao longo do documento entende-se como Parque Urbano o espaço livre de superfície considerável, geralmente não abarcável com a vista, constituído fundamentalmente por áreas ajardinadas, entre as quais se intercalam passeios, caramanchões, áreas de repouso e de recreio, miradouros, lagos, tanques, fontes, monumentos comemorativos e construções diversas (pavilhões, estufas, quiosques, pérgolas, etc.) Dentro desta classe podem considerar-se parques vocacionados para determinado tipo de atividades específicas, como é o caso dos parques desportivos; sendo considerado Jardim Público o espaço livre de dimensão e composição muito variada, geralmente abarcáveis com a vista, constituídos por áreas pedonais fragmentadas por áreas ajardinadas geralmente extensas. As áreas ajardinadas são também intercaladas por áreas de recreio com equipamentos de jogos infantis, áreas de repouso com tanques e fontes, quiosques com esplanadas, miradouros vinculados a vistas panorâmicas, tanques com patos, pombais, gaiolas com pássaros, etc. (Fonte: PIC URBAN II Lisboa - Vale de Alcântara Critérios de Avaliação de Projetos de Desenho de Espaço Público)
+Ao longo do documento entende-se como Parque Urbano o espaço livre de superfície considerável, geralmente não abarcável com a vista, constituído fundamentalmente por áreas ajardinadas, entre as quais se intercalam passeios, caramanchões, áreas de repouso e de recreio, miradouros, lagos, tanques, fontes, monumentos comemorativos e construções diversas (pavilhões, estufas, quiosques, pérgolas, etc.) Dentro desta classe podem considerar-se parques vocacionados para determinado tipo de atividades específicas, como é o caso dos parques desportivos; sendo considerado Jardim Público o espaço livre de dimensão e composição muito variada, geralmente abarcáveis com a vista, constituídos por áreas pedonais fragmentadas por áreas ajardinadas geralmente extensas. As áreas ajardinadas são também intercaladas por áreas de recreio com equipamentos de jogos infantis, áreas de repouso com tanques e fontes, quiosques com esplanadas, miradouros vinculados a vistas panorâmicas, tanques com patos, pombais, gaiolas com pássaros, etc. (Fonte: PIC [nome] - Vale de [nome] de Avaliação de Projetos de Desenho de Espaço Público)
 
 Face ao que antecede, e, no uso das competências e atribuições previstas nos artigos 112.º e 241.º da Constituição da República Portuguesa, em execução das atribuições e competências constantes da alínea g), do n.º 1, do artigo 25.º, conjugado com a alínea qq), do n.º 1, do artigo 33.º e alínea k) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, é elaborado o presente Projeto de Regulamento Municipal dos Parques e Jardins do Concelho do Barreiro, o qual irá ser objeto de audiência de interessados e consulta pública, nos termos do disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, por um período de 30 (trinta) dias úteis e subsequente aprovação pela Assembleia Municipal.
 
@@ -150,7 +152,7 @@ O presente Regulamento é elaborado ao abrigo do disposto nos artigos 66.º, n.�
 
 ###### Artigo 2.º — Objeto e âmbito
 
-O presente regulamento contém as disposições relativas às normas de utilização dos parques e jardins do concelho que se encontram sob jurisdição da Câmara Municipal do Barreiro, designadamente do Parque da Cidade, Parque Catarina Eufémia, Jardim dos Franceses, Jardim do Convento da Madre de Deus da Verderena, Parque Recreativo da Cidade (Polis) e do Jardim da Avenida Bento Gonçalves (Avenida da Praia), bem como de outros que venham a ser construídos.
+O presente regulamento contém as disposições relativas às normas de utilização dos parques e jardins do concelho que se encontram sob jurisdição da Câmara Municipal do Barreiro, designadamente do Parque da Cidade, Parque Catarina Eufémia, Jardim dos Franceses, Jardim do Convento da [nome], Parque Recreativo da Cidade (Polis) e do Jardim da Avenida Bento Gonçalves (Avenida da Praia), bem como de outros que venham a ser construídos.
 
 ###### Artigo 3.º — Utentes
 
@@ -304,7 +306,7 @@ O acesso aos parques e jardins municipais é gratuito, com exceção dos locais 
 
 O Parque dos Casquilhos, designado por Parque da Cidade, enquanto parque urbano nasce em 1997, da vontade de melhoria da vida urbana, arquitetando uma paisagem inspirada na ruralidade impregnada em imagens de origem.
 
-O projeto é da responsabilidade do gabinete Ecossistema - Consultores em Engenharia do Ambiente, dos Arquitetos Nuno Cruz de Carvalho e José Luís Faustino.
+O projeto é da responsabilidade do gabinete Ecossistema - Consultores em Engenharia do Ambiente, dos Arquitetos [nome].
 
 Este equipamento surge assim com a preocupação de proporcionar acesso ao lazer e à contemplação da paisagem retribuindo sossego e tranquilidade aos seus utentes.
 
@@ -316,7 +318,7 @@ O presente regulamento tem por objetivo essencial definir e estabelecer um conju
 
 Para efeitos do presente Regulamento considera-se como "Parque da Cidade", o espaço público devidamente delimitado, vedado e sinalizado, com uma área de cerca de 14 ha, constituído por áreas de equipamento coletivo de recreio e lazer afetas ao domínio público municipal com as seguintes valências:
 
-Zonas verdes de enquadramento; áreas de circulação pedonal; parque de estacionamento; elemento de água: curso de água com 400 metros; 4 courts de ténis; parque infantil; espaço radical para bicicletas e skates; minipolidesportivo, tabelas de basquetebol; parede de escalada; cafetaria com esplanada e instalações sanitárias; horto pomar; tenda de eventos, auditório Municipal Augusto Cabrita; edifício Américo Marinho.
+Zonas verdes de enquadramento; áreas de circulação pedonal; parque de estacionamento; elemento de água: curso de água com 400 metros; 4 courts de ténis; parque infantil; espaço radical para bicicletas e skates; minipolidesportivo, tabelas de basquetebol; parede de escalada; cafetaria com esplanada e instalações sanitárias; horto pomar; tenda de eventos, auditório Municipal [nome]; edifício [nome].
 
 ###### Artigo 14.º — Gestão e manutenção
 
@@ -402,7 +404,7 @@ Domingo a 5.ª feira - 7h00 às 24h00
 
 Sextas, sábados e véspera de feriados - 7h00 às 02h00
 
-2 - Auditório Augusto Cabrita
+2 - Auditório [nome]
 
 2.ª feira a 6.ª feira - 9h00/12h30 - 14h00/17h30
 
@@ -426,7 +428,7 @@ Possíveis horários diferentes em função de eventos e atividades durante a se
 
 2 - Para além do previsto no artigo anterior, são ainda aplicáveis ao Parque da Cidade as seguintes normas para autorização de eventos, reuniões de encontros públicos, atividades, locações de prédios e instalações, e outros usos especiais dos parques:
 
-a) A autorização para a realização dos eventos contemplará como primeira prioridade, os espaços pavimentados, adjacentes aos edifícios do AMAC e Américo Marinho, onde o acesso à rede de água, energia existe ou é fácil de instalar (tal como marcado na imagem).
+a) A autorização para a realização dos eventos contemplará como primeira prioridade, os espaços pavimentados, adjacentes aos edifícios do [nome], onde o acesso à rede de água, energia existe ou é fácil de instalar (tal como marcado na imagem).
 
 b) Poderá, em condições a avaliar caso a caso, ser também utilizado o espaço não pavimentado adjacente ao campo de futebol e espaços de workout (tal como marcado na imagem).
 
@@ -448,7 +450,7 @@ Figura 2 - Áreas passíveis de localização de eventos.
 
 As instalações especiais são as seguintes:
 
-1) Auditório Augusto Cabrita - edifício municipal de serviços, exposições e espectáculos;
+1) Auditório [nome] - edifício municipal de serviços, exposições e espectáculos;
 
 2) Edifício Américo Marinho - edifício municipal de serviços e de apoio a organismos e entidades locais;
 
@@ -476,15 +478,15 @@ A vigilância noturna, durante as horas de encerramento ao público, e diurna, q
 
 ###### Artigo 21.º — Caracterização
 
-Situado na União de Freguesia Barreiro Lavradio foi aberto ao público em 1939 e construído a partir de 1935 pelo jardineiro paisagista escocês John McInvoy, que à época trabalhava para a família Bensaúde na recuperação do Parque Terra Nostra na ilha de S. Miguel, nos Açores, foi inicialmente designado por Parque Oliveira Salazar.
+Situado na União de Freguesia Barreiro Lavradio foi aberto ao público em 1939 e construído a partir de 1935 pelo jardineiro paisagista escocês [nome], que à época trabalhava para a família Bensaúde na recuperação do Parque Terra Nostra na ilha de S. Miguel, nos Açores, foi inicialmente designado por Parque Oliveira Salazar.
 
 É um Parque ao estilo do final do período romântico, na transição para os jardins modernistas, com caminhos de deambulação ao redor de canteiros relvados com arbustos e árvores.
 
-Inicialmente com uma área de 15 000 m2, possui atualmente apenas, cerca de 11 000 m2; redução de cerca de 4 000 m2, primeiro, devido à construção de monumento de homenagem ao industrial Alfredo da Silva em 1965, e, posteriormente, em 2009, pela construção do parque de estacionamento subterrâneo do Mercado 1.º de Maio.
+Inicialmente com uma área de 15 000 m2, possui atualmente apenas, cerca de 11 000 m2; redução de cerca de 4 000 m2, primeiro, devido à construção de monumento de homenagem ao industrial [nome] em 1965, e, posteriormente, em 2009, pela construção do parque de estacionamento subterrâneo do Mercado 1.º de Maio.
 
 Possui equipamentos infantis e elemento de água com pequeno tanque curvilíneo e ilha em cimento armado utilizando a técnica fauxbois (madeira falsa), muito utilizada nas construções de jardim do período Arte Nova.
 
-Possui escultura de homenagem a Catarina Eufémia e estátua de Alfredo da Silva, industrial.
+Possui escultura de homenagem a [nome] e estátua de [nome], industrial.
 
 Este equipamento surgiu com a preocupação de proporcionar acesso ao lazer, frescura e ar puro, aos habitantes da sua envolvente, numa época em que a poluição do ar devido a fontes industriais se fazia sentir na povoação.
 
@@ -510,7 +512,7 @@ Para além das disposições gerais constantes dos artigos 5.º a 12.º, são ap
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/01/013000000/0018100196.pdf)
 
-Figura 3 - Localização da área de eventos do parque Catarina Eufémia.
+Figura 3 - Localização da área de eventos do parque [nome].
 
 #### Secção III — Jardim dos Franceses
 
@@ -544,13 +546,13 @@ Para além das disposições gerais constantes dos artigos 5.º a 12.º, são ap
 
 4) É obrigatório proceder à recolha dos dejetos, depositando-os em local adequado para o efeito.
 
-#### Secção IV — Jardim do Convento da Madre de Deus da Verderena
+#### Secção IV — Jardim do Convento da [nome]
 
 ###### Artigo 27.º — Caracterização
 
 Situado na União de freguesias de Alto Seixalinho, Santo André e Verderena, possui biblioteca.
 
-Foi reabilitado em 1995, sendo o autor do projeto o Arquiteto Hipólito Bettencourt e tem uma área aproximada de 6 000 m2.
+Foi reabilitado em 1995, sendo o autor do projeto o Arquiteto [nome] e tem uma área aproximada de 6 000 m2.
 
 Este jardim permite a criação de um ecrã visual que envolve o edifício e a praça central, onde existe um elemento de água com repuxos e uma cascata.
 
@@ -578,9 +580,9 @@ São aplicáveis as disposições gerais de utilização constantes dos artigos 
 
 Parque Recreativo da Avenida Bento Gonçalves (Avenida da Praia)
 
-Situado na União das Freguesias do Barreiro e Lavradio, é um jardim histórico do Barreiro com vistas panorâmicas para Lisboa e Mar da Palha, com desenho linear e percursos de deambulação pelas zonas relvadas de recreio livre e um passeio ribeirinho (Passeio Augusto Cabrita).
+Situado na União das Freguesias do Barreiro e Lavradio, é um jardim histórico do Barreiro com vistas panorâmicas para Lisboa e Mar da Palha, com desenho linear e percursos de deambulação pelas zonas relvadas de recreio livre e um passeio ribeirinho (Passeio [nome]).
 
-Abriu ao público em 1961 sendo projetista o Arquiteto António Viana Barreto e possui uma área total de cerca de 40 000 m2.
+Abriu ao público em 1961 sendo projetista o Arquiteto [nome] e possui uma área total de cerca de 40 000 m2.
 
 Dispõe de Espaços Wall4Sports, parque geriátrico, piscina municipal, bares e cafetarias, Clube de Vela, ciclovia, zona de merendas e wc canino.
 
@@ -592,7 +594,7 @@ Com forma linear, desenvolve-se ao longo do rio Coina e inclui uma área onde o 
 
 Dispõe de uma Praça central, percurso ribeirinho, (com início na caldeira do alemão) e percursos de deambulação (zonas de recreio livre e lazer), bem como de ciclovia.
 
-O projeto é da responsabilidade da ATKINS Portugal, tendo sido coordenador do projeto o arquiteto paisagista Pedro Cardoso.
+O projeto é da responsabilidade da ATKINS Portugal, tendo sido coordenador do projeto o arquiteto paisagista [nome].
 
 ###### Artigo 31.º — Gestão e manutenção
 
@@ -644,7 +646,7 @@ O presente regulamento entra em vigor 15 dias após a sua publicação nos termo
 
 O acesso de viaturas para cargas e descargas é autorizado nas seguintes condições:
 
-O acesso far-se-á pelo caminho pavimentado, entre os edifícios do AMAC e Américo Marinho respeitando a sinalização de transito instalada;
+O acesso far-se-á pelo caminho pavimentado, entre os edifícios do [nome] respeitando a sinalização de transito instalada;
 
 A velocidade de circulação deverá ser de 30 km/h ou inferior, com os cuidados devidos ao facto de ser uma área pedonal, onde crianças, adultos e idosos circulam sem restrições;
 

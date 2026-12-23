@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Andreia Sofia Vieira Cravo, Interna Formação Especifica MGF exercendo funções na USF AlfaBeja, acumulando funções em vários sítios no âmbito da Medicina Desportiva.
+[nome], Interna Formação Especifica MGF exercendo funções na USF AlfaBeja, acumulando funções em vários sítios no âmbito da Medicina Desportiva.
 
-Fátima Maria Pereira Conceição Cano, Enfermeira exercendo funções no serviço de Cirurgia Geral, acumulando funções na ULSBA como Formadora Interna.
+[nome], Enfermeira exercendo funções no serviço de Cirurgia Geral, acumulando funções na ULSBA como Formadora Interna.
 
-Daniela Alexandra Paixão Fernandes, Interna Formação Especifica em MGF exercendo funções na USF AlfaBeja, acumulando funções na DaVita Beja.
+[nome], Interna Formação Especifica em MGF exercendo funções na USF AlfaBeja, acumulando funções na DaVita Beja.
 
-Carina Isabel Martins Rodrigues, Enfermeira Especialista em Saúde materna e obstetrícia, exercendo funções na UCSP Castro Verde, acumulando funções na Escola Superior de Saúde de Beja.
+[nome], Enfermeira Especialista em Saúde materna e obstetrícia, exercendo funções na UCSP Castro Verde, acumulando funções na Escola Superior de Saúde de Beja.
 
-Vitalina São Facundo Inácio Janeiro, Enfermeira exercendo funções no serviço de Cirurgia Geral, acumulando funções na ULSBA como Formadora Interna.
+[nome], Enfermeira exercendo funções no serviço de Cirurgia Geral, acumulando funções na ULSBA como Formadora Interna.
 
-José Luis Miranda Barriga Rosa, Enfermeiro Especialista exercendo funções no serviço de Urgência, acumulando funções na ULSBA como Formador Interno.
+[nome], Enfermeiro Especialista exercendo funções no serviço de Urgência, acumulando funções na ULSBA como Formador Interno.
 
-Mariana José Borrelfo Galado, Enfermeira exercendo funções no serviço de Ulppcira, acumulando funções na ULSBA como Formadora Interna.
+[nome], Enfermeira exercendo funções no serviço de Ulppcira, acumulando funções na ULSBA como Formadora Interna.
 
-José Luis Carocinho Baião Espinho,Enfermeiro exercendo funções no serviço de Ulppcira, acumulando funções na ULSBA como Formadora Interna.
+[nome],Enfermeiro exercendo funções no serviço de Ulppcira, acumulando funções na ULSBA como Formadora Interna.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928504:por
 title: Deliberação n.º 1318/2007
 short_title: null
-summary: Licença sem vencimento de longa duração da assistente graduada de patologia clínica Ana Paula Castanheira da Silva
-  Moutinho Vasco
+summary: Licença sem vencimento de longa duração da assistente graduada de patologia clínica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1318/2007
 
-Por deliberação de 24 de Abril de 2007 do conselho de administração deste Instituto, foi a Ana Paula Castanheira da Silva Moutinho Vasco, assistente graduada de patologia clínica do quadro deste Instituto, autorizada licença sem vencimento de longa duração a partir de 1 de Maio de 2007, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+Por deliberação de 24 de Abril de 2007 do conselho de administração deste Instituto, foi a [nome], assistente graduada de patologia clínica do quadro deste Instituto, autorizada licença sem vencimento de longa duração a partir de 1 de Maio de 2007, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 22 de Maio de 2007. - O Administrador Hospitalar, José Miguel Perpétuo.

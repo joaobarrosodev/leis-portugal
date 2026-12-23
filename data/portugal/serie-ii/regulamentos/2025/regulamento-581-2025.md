@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,7 +208,7 @@ d) Pessoas singulares que se relacionem com o Município de Viseu.
 
 ###### Artigo 3.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento é o Município de Viseu, sito na Praça da República 10, 3514-501 Viseu, contactável através do site https://www.cm-viseu.pt/pt/, via email: geral@cmviseu.pt, telefone: +351 232 427 427, e ainda presencialmente.
+O responsável pelo tratamento é o Município de Viseu, sito na Praça da República 10, 3514-501 Viseu, contactável através do site https://www.cm-viseu.pt/pt/, via email: geral@cmviseu.pt, telefone: +[número], e ainda presencialmente.
 
 ###### Artigo 4.º — Encarregado de Proteção de Dados
 
@@ -1130,9 +1132,9 @@ Direitos que pode exercer (assinalar):
 
 Informações e direitos sobre o tratamento de dados pessoais neste procedimento:
 
-Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
+Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +[número] ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: O exercício pelo titular dos dados dos direitos e pelo responsável do tratamento das obrigações previstas na legislação de proteção de dados pessoais.
 
@@ -1250,9 +1252,9 @@ O(A) Funcionário(a),
 
 ## ANEXO I-C — Informação sobre o Tratamento de Dados e Direitos dos Titulares
 
-Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
+Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +[número] ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1398,9 +1400,9 @@ Contactos eletrónicos com o Município: Os contactos eletrónicos com o Municí
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas atribuições legais.
 
-Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
+Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +[número] ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +351 232 427427 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1432,9 +1434,9 @@ O(A) Titular,
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, no caso da videovigilância todas as pessoas singulares cujas imagens sejam captadas.
 
-Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
+Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +[número] ou presencialmente no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +351 232 427 427 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de proteção de pessoas e bens.
 
@@ -1462,9 +1464,9 @@ O(A) Titular,
 
 ## ANEXO II-A — Cláusula Genérica
 
-Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +351 232 427 427, ou presencialmente, no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
+Responsável pelo tratamento dos dados: Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do website: https://www.cm-viseu.pt/pt/ ou email: geral@cmviseu.pt ou telefone: +[número], ou presencialmente, no horário de atendimento do nosso Gabinete de Atendimento ao Munícipe.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +351 232 427 427, ou presencialmente, na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Viseu, sito na Praça da República, 3514-501 Viseu, contactável através do email: epd.rgpd@cmviseu.pt ou telefone: +[número], ou presencialmente, na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1839/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Setembro de 2001:
 
-Maria Manuela de Figueiredo Pereira, enfermeira do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeira do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
 
-Raquel Soares da Costa Machado, enfermeira do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeira do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
 
-João Rui Duarte Farias Nogueira, enfermeiro do quadro de pessoal do Hospital de São Pedro - Vila Real - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Outubro de 2001.
+[nome], enfermeiro do quadro de pessoal do Hospital de São Pedro - Vila Real - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Outubro de 2001.
 
-António Manuel Costa Fernandes, enfermeiro do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeiro do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 181, de 17 de setembro de 2026, o Despacho n.º 11474/2026, retifica-se que onde se lê:
 
-«Nuno António Fraga Juliano Costa.»
+«[nome].»
 
 deve ler-se:
 
-«Nuno António Fraga Juliano Cota.»
+«[nome].»
 
 22 de setembro de 2026. - A Vice-Reitora, em substituição, da UPL, Prof.ª Maria Carlos Mourato Annes.
 

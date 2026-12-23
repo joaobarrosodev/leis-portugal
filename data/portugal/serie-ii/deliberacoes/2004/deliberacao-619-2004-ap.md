@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,64 +88,64 @@ Deliberação n.º 619/2004 - AP. - Por deliberação de 7 de Janeiro de 2004 do
 
 Centro de Saúde de Aldoar:
 
-João Paulo Lousas Carrilho Gomes - início em 25 de Agosto de 2003.
+[nome] - início em 25 de Agosto de 2003.
 
-Paula Alexandra Fernandes Moreira - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
 Centro de Saúde de Amarante:
 
-Daniela Mafalda Carvalho Marinho Lopes - início em 26 de Agosto de 2003.
+[nome] - início em 26 de Agosto de 2003.
 
-Isabel Maria Andrade Rodrigues - início em 26 de Fevereiro de 2003.
+[nome] - início em 26 de Fevereiro de 2003.
 
-Liliana Alves Tabosa - início em 1 de Setembro de 2003.
+[nome] - início em 1 de Setembro de 2003.
 
-Liliana de Fátima Dinis Maio - início em 1 de Setembro de 2003.
+[nome] - início em 1 de Setembro de 2003.
 
-Tânia Cristina Marques Leitão - início em 15 de Setembro de 2003.
+[nome] - início em 15 de Setembro de 2003.
 
-Tânia Santos Matos - início em 15 de Setembro de 2003.
+[nome] - início em 15 de Setembro de 2003.
 
 Centro de Saúde de Arcozelo:
 
-Maria Teresa Figueiredo Silva Sampaio - início em 27 de Outubro de 2003.
+[nome] - início em 27 de Outubro de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Cristina Maria Alves Teixeira - início em 1 de Setembro de 2003.
+[nome] - início em 1 de Setembro de 2003.
 
-Luzia da Conceição Oliveira Ferreira - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Sandra Isabel Brás - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Sónia Esteves Moreira - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Rute Sofia Pereira Martins - início em 15 de Setembro de 2003.
+[nome] - início em 15 de Setembro de 2003.
 
-Vera Mónica Quaresma Pinho - início em 25 de Agosto de 2003.
+[nome] - início em 25 de Agosto de 2003.
 
-Veronique Aurore Pauseiro Alligier - início em 1 de Setembro de 2003.
+[nome] - início em 1 de Setembro de 2003.
 
 Centro de Diagnóstico Pneumológico:
 
-Ana Isabel Silva Ferraz - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
 Centro de Saúde da Maia:
 
-Cátia Madalena Couto Sanfins - início em 1 de Outubro de 2003.
+[nome] - início em 1 de Outubro de 2003.
 
 Centro de Saúde de Negrelos:
 
-Ana Filipa Silva Leitão - início em 25 de Setembro de 2003.
+[nome] - início em 25 de Setembro de 2003.
 
-Marta Carvalho Abreu - início em 25 de Agosto de 2003.
+[nome] - início em 25 de Agosto de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Andreia Carina Neves Ramos - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Marlene Sofia Silva Terroso - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Marta Alexandra Aires Faria - início em 25 de Agosto de 2003.
+[nome] - início em 25 de Agosto de 2003.
 
 27 de Fevereiro de 2004. - A Coordenadora, (Assinatura ilegível.)

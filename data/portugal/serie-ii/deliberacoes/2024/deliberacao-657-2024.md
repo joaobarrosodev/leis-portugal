@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Identificar as necessidades de alterações/adequações informáticas, em funç
 
 No âmbito de atuação do PRR e no que se refere às matérias de atuação do DDS, integrar todos os grupos de trabalho constituídos para efeitos das novas aplicações/projetos informáticos, de modo a obter ganhos de eficiência na concretização dos respetivos objetivos;
 
-Designar o licenciado Fernando Diniz Correia Chapeiro, Especialista de Informática de grau 1, nível 2, do mapa de pessoal do ISS, I. P., no cargo de Diretor do Núcleo de Apoio, Gestão de Projetos e Informação, do Departamento de Desenvolvimento Social, cessando no dia imediatamente anterior, as funções para que foi designado pela Deliberação 137/2021, de 15 de julho.
+Designar o licenciado [nome], Especialista de Informática de grau 1, nível 2, do mapa de pessoal do ISS, I. P., no cargo de Diretor do Núcleo de Apoio, Gestão de Projetos e Informação, do Departamento de Desenvolvimento Social, cessando no dia imediatamente anterior, as funções para que foi designado pela Deliberação 137/2021, de 15 de julho.
 
 A presente deliberação produz efeitos a 1 de fevereiro de 2023.
 
@@ -120,6 +122,6 @@ A presente deliberação produz efeitos a 1 de fevereiro de 2023.
 
 Nota curricular
 
-Fernando Diniz Correia Chapeiro, licenciado em Gestão e Desenvolvimento Social, pela Universidade Católica Portuguesa, Centro Regional das Beiras, e em Informática de Gestão pela Universidade Católica Portuguesa, Centro Regional das Beiras; concluiu Curso de Alta Direção em Administração Pública (CADAP) e o Diploma de Especialização em Gestão Pública do Instituto Nacional de Administração, I. P. É colaborador do Instituto da Segurança Social, I. P., desde 2002 e, nesse contexto, desempenhou funções como Especialista Informático no Núcleo de Sistemas de Informação, do CDSSS de Viseu; foi colaborador do Instituto de Informática I. P., nas áreas de Acreditação de Aplicações, do Departamento de Arquitetura de Sistemas e Estratégia Tecnológica, e Sistemas Distribuídos e Comunicação, do Departamento de Operações de Sistemas e Apoio a Clientes; integrou a equipa do Gabinete de Gestão de Informação onde exerceu o cargo de Coordenador Nacional de Aplicações no âmbito da Ação Social; desempenhou funções de Diretor do Núcleo de Gestão do Cliente, do Centro Distrital de Viseu; exerceu funções no Núcleo de Apoio à Direção, no Centro Distrital de Viseu; e, até ao momento, exerceu funções como Chefe de Setor da Rede Social, Transversais e Apoio Técnico, no Departamento de Desenvolvimento Social, nos Serviços Centrais do ISS, I. P.
+[…]
 
 316886358

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1780,7 +1782,7 @@ Instituto de Hidráulica e Recursos Hídricos (IHRH);
 
 Instituto de Investigação em Arte, Design e Sociedade da FBAUP (I2ADS);
 
-Instituto de Literatura Comparada Margarida Losa (ILC);
+Instituto de Literatura Comparada [nome] (ILC);
 
 Instituto de Patologia e Imunologia Molecular da Universidade do Porto (IPATIMUP);
 
@@ -1824,9 +1826,9 @@ Agência para a Energia.
 
 Agência Universitária de Francofonia.
 
-Asociacion Ibero-Macaronesica de Jardines Botanico.
+[nome].
 
-Asociación Universitaria Iberoamericana de Postgra.
+[nome].
 
 Associação Atractor - Matemática Interativa.
 
@@ -1894,7 +1896,7 @@ Centro Interdisciplinar de Investigação Marinha e Ambiental.
 
 Centro Internacional de Matemática.
 
-Confederation of Open Acess Repositories.
+Confederation of Open [nome].
 
 Conferência de Reitores das Universidades do Sudoeste da Europa.
 
@@ -1934,7 +1936,7 @@ Fundação Centro de Estudos Euro Regionais.
 
 Fundação da AEP - Associação Empresarial de Portugal.
 
-Fundação Instituto Arquiteto José Marques da Silva.
+Fundação Instituto Arquiteto [nome].
 
 Fundação Portugal-África.
 
@@ -2034,7 +2036,7 @@ Teatro Universitário do Porto.
 
 The European Network os Science Centres and Museums.
 
-The International Group of Ex Libris Users.
+The International Group of [nome].
 
 The International Organisation for Research Information.
 

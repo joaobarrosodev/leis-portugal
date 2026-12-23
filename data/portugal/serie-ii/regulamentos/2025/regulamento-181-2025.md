@@ -35,7 +35,9 @@ entry_into_force:
     das partes se opuser à sua renovação através de comunicação escrita à outra parte com 60
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1136,7 +1138,7 @@ Minuta do Acordo de Cooperação a que se refere a cláusula 23.ª do presente R
 
 Proc.º Colónia n.º ___
 
-Acordo de cooperação no Programa CED Cuidador cooperante
+Acordo de cooperação no Programa [nome] cooperante
 
 Considerando que:
 

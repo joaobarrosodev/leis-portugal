@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1062,7 +1064,7 @@ c) As condições normais de funcionamento, incluindo a pressão de serviço e p
 
 3 - Nos edifícios confinantes com a via ou espaço públicos, as caixas dos contadores devem localizar-se no seu interior, na zona de entrada ou em zonas comuns, consoante nele haja um ou mais utilizadores.
 
-4 - Nos edifícios com logradouros privados, as caixas dos contadores devem localizar-se no logradouro, no muro de vedação, junto à zona de entrada contígua com a via pública e com possibilidade de acesso e leitura pelo exterior, com exceção dos edifícios situados em Zonas Históricas, na Aldeia Histórica de Castelo Rodrigo, em Edifícios Classificados, e outros casos análogos que se considerem arquitetonicamente relevantes, podendo nestes casos as caixas dos contadores localizar-se no interior dos edifícios.
+4 - Nos edifícios com logradouros privados, as caixas dos contadores devem localizar-se no logradouro, no muro de vedação, junto à zona de entrada contígua com a via pública e com possibilidade de acesso e leitura pelo exterior, com exceção dos edifícios situados em Zonas Históricas, na [nome], em Edifícios Classificados, e outros casos análogos que se considerem arquitetonicamente relevantes, podendo nestes casos as caixas dos contadores localizar-se no interior dos edifícios.
 
 5 - Não pode ser imposta pelo Município de Figueira de Castelo Rodrigo aos utilizadores a contratação dos seus serviços para a construção e a instalação de caixas ou nichos destinados à colocação de instrumentos de medição, sem prejuízo da possibilidade do Município de Figueira de Castelo Rodrigo fixar um prazo para a execução de tais obras.
 

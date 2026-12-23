@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:806925:por
 title: Deliberação n.º 2295/2008
 short_title: null
-summary: Licenciada Isabel Maria Pereira da Cruz - reclassificação profissional
+summary: Licenciada [nome] - reclassificação profissional
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P. em sessão de 31 de Julho de 2008, precedendo parecer prévio favorável da Secretaria-Geral do Ministério da Justiça e obtida a concordância do serviço de origem:
 
-Licenciada Isabel Maria Pereira da Cruz - reclassificada, ao abrigo da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19/11, na categoria de assistente, da carreira técnica superior de saúde, ramo de psicologia clínica, do quadro de pessoal único do INML, I.P., para exercer funções na Delegação do Centro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciada [nome] - reclassificada, ao abrigo da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19/11, na categoria de assistente, da carreira técnica superior de saúde, ramo de psicologia clínica, do quadro de pessoal único do INML, I.P., para exercer funções na Delegação do Centro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 6 de Agosto de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

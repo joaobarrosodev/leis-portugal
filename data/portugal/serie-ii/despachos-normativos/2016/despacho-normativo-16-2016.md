@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ e) Desenvolvimento de calendários de eventos com potencial turístico e com imp
 
 a) No caso dos projetos a que se refere a alínea a) do número anterior, devem os mesmos, na sua conceção e implementação, observar as orientações técnicas produzidas pelo Turismo de Portugal, I. P. e disponíveis em www.turismodeportugal.pt, assim como estarem integrados em redes de percursos supramunicipais, nacionais, internacionais ou transfronteiriços;
 
-b) No caso dos projetos da alínea c) do número anterior, os mesmos devem estar integrados em redes de oferta, nomeadamente Aldeias Históricas, Aldeias de Xisto ou Aldeias Vinhateiras, ou integrarem-se em dinâmicas de desenvolvimento integrado das próprias aldeias;
+b) No caso dos projetos da alínea c) do número anterior, os mesmos devem estar integrados em redes de oferta, nomeadamente Aldeias Históricas, Aldeias de Xisto ou [nome], ou integrarem-se em dinâmicas de desenvolvimento integrado das próprias aldeias;
 
 c) No caso dos projetos previstos na alínea e) do número anterior, os calendários de eventos devem, no máximo, incluir 5 eventos por ano e privilegiar as épocas do ano de menor procura turística.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração, de 23 de Dezembro de 2009:
 
-Ana Augusta Moreira, técnica superior de 1.ª classe, serviço social - nomeada, precedendo concurso, técnica superior de 1.ª classe, serviço social, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome], técnica superior de 1.ª classe, serviço social - nomeada, precedendo concurso, técnica superior de 1.ª classe, serviço social, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
 
-Data: 04 de Janeiro de 2010. - Nome: Margarida Madalena Martins França, Cargo: Vogal Executiva.
+Data: 04 de Janeiro de 2010. - Nome: [nome]: Vogal Executiva.
 
 202751727

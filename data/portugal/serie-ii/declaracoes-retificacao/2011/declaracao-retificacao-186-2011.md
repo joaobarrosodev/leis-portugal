@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 186/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 9, de 13 de Janeiro de 2011, o despacho n.º 1154/2011, rectifico que onde se lê «O Presidente da Comissão Directiva do ON.2 - O Novo Norte, Carlos Cardoso Laje.» deve ler-se «O Presidente da Comissão Directiva do ON.2 - O Novo Norte, Carlos Cardoso Lage.».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 9, de 13 de Janeiro de 2011, o despacho n.º 1154/2011, rectifico que onde se lê «O Presidente da Comissão Directiva do ON.2 - O Novo Norte, [nome].» deve ler-se «O Presidente da Comissão Directiva do ON.2 - O Novo Norte, [nome].».
 
 18 de Janeiro de 2011. - A Chefe da Divisão de Organização e Recursos Humanos, Paula Freitas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ XI. Audiência de interessados
 
 XII. Constituição do júri
 
-Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pelo Doutor Fernando Luís Machado, Professor Associado do ISCTE-IUL e Co-Investigador Responsável do projeto, que preside, e pelas Doutoras Sónia Cardoso Pintassilgo, Professora Auxiliar do ISCTE-IUL e Sandra Palma Saleiro, Professora Auxiliar Convidada do ISCTE-IUL.
+Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pelo Doutor [nome], Professor Associado do ISCTE-IUL e Co-Investigador Responsável do projeto, que preside, e pelas [nome], Professora Auxiliar do [nome], Professora Auxiliar Convidada do ISCTE-IUL.
 
 XIII - Política de não discriminação e de igualdade de acesso
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -329,7 +331,7 @@ q) Tomada de posse.
 
 ###### Artigo 10.º — Locais de apoio ao voto eletrónico
 
-1 - Para efeitos do presente capítulo, e sem prejuízo da possibilidade de os eleitores exercerem autonomamente o direito de voto à distância, este pode igualmente ser exercido com apoio presencial, nos locais disponibilizados nos Campi de Gambelas e da Penha e no Pólo de Portimão.
+1 - Para efeitos do presente capítulo, e sem prejuízo da possibilidade de os eleitores exercerem autonomamente o direito de voto à distância, este pode igualmente ser exercido com apoio presencial, nos locais disponibilizados nos Campi de [nome] e no Pólo de Portimão.
 
 2 - Os locais de apoio ao voto eletrónico asseguram a participação no ato eleitoral a todos os membros da comunidade académica, independentemente do colégio eleitoral a que pertençam.
 

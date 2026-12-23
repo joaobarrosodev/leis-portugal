@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Face ao antedito, nos termos do disposto na alínea o) do n.º 1 do artigo 25.º
 
 ###### Artigo 1.º — Alteração
 
-O presente Regulamento procede à alteração da alínea a) do n.º 1 do artigo 3.º do [Regulamento n.º 443/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/443-2024-860753445), de 18 de abril respeitante à idade máxima de candidatura a bolsas UBI Bright Star de estudantes inscritos em ciclos de estudos integrados conducentes ao grau de Mestre, nos seguintes termos:
+O presente Regulamento procede à alteração da alínea a) do n.º 1 do artigo 3.º do [Regulamento n.º 443/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/443-2024-860753445), de 18 de abril respeitante à idade máxima de candidatura a bolsas UBI [nome] de estudantes inscritos em ciclos de estudos integrados conducentes ao grau de Mestre, nos seguintes termos:
 
 «Artigo 3.º
 

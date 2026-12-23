@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 275/2023
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 4684/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4684-2023-208203453) no Diário da República, 2.ª série, n.º 46, de 6 de março, relativo à consolidação da mobilidade na categoria de Maria Isabel Ferreira Camilo Carreira no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), cumpre proceder à respetiva retificação.
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 4684/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4684-2023-208203453) no Diário da República, 2.ª série, n.º 46, de 6 de março, relativo à consolidação da mobilidade na categoria de [nome] no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), cumpre proceder à respetiva retificação.
 
 Onde se lê «nível 7» deve ler-se «nível 8».
 

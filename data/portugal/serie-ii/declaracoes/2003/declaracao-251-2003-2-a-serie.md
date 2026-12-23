@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Aos vinte dias do mês de Dezembro do ano de dois mil e dois, pelas 21 horas e 3
 
 f) Processo n.º 5320/01, freguesia de Valbom - construção de um hotel no lugar das Cavadas - alteração ao plano de urbanização - requerente: 2 BCM - Hotelaria e Turismo Rural, Lda.
 
-Intervieram José Gonçalves, Sérgio Teixeira, Amadeu Sousa, Fernando Cerqueira, Manuel Martins, Álvaro de Sousa e o vice-presidente José Oliveira.
+Intervieram [nome], [nome], [nome], [nome], [nome], [nome] e o vice-presidente [nome].
 
 Aprovada por unanimidade.
 

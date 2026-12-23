@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 2071/2026/2](http
 
 No texto, onde se lê:
 
-«[...] foi autorizada a consolidação da mobilidade na categoria de técnico superior de Liliana Sofia Almeida Ramalho [...]»
+«[...] foi autorizada a consolidação da mobilidade na categoria de técnico superior de [nome] [...]»
 
 deve ler-se:
 
-«[...] foi autorizada a consolidação da mobilidade na categoria de técnico superior de Liliana Sofia Almeida Carvalho [...]»
+«[...] foi autorizada a consolidação da mobilidade na categoria de técnico superior de [nome] [...]»
 
 1 de março de 2026. - A Diretora de Serviços, Susana Ribeiro.
 

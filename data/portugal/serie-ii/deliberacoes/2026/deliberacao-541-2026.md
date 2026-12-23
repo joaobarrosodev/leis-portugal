@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 541/2026
 
-Na sequência do estipulado na proposta deliberada em reunião do Conselho de Administração, de 5 de março de 2026, em que o Conselho de Administração deliberou delegar competências nos seus membros, no âmbito dos Recursos Humanos, o Conselho de Administração deliberou, novamente, na reunião de 2 de abril de 2026 uma nova delegação de competências no Presidente, Prof. Doutor Francisco José Palma Maio de Matos e nos Vogais do Conselho de Administração, Prof.ª Doutora Natália Sofia Cláudio António - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof.ª Doutora Inês Rosendo Carvalho e Silva, Diretora Clínica para a área dos cuidados de saúde primários, Dr. Carlos Manuel Gregório dos Santos - Vogal Executivo para a área financeira, Dra. Célia Maria Ferreira Tavares Cravo - Vogal Executiva e Enf. António Manuel Marques - Enfermeiro Diretor, que autoriza o seguinte:
+Na sequência do estipulado na proposta deliberada em reunião do Conselho de Administração, de 5 de março de 2026, em que o Conselho de Administração deliberou delegar competências nos seus membros, no âmbito dos Recursos Humanos, o Conselho de Administração deliberou, novamente, na reunião de 2 de abril de 2026 uma nova delegação de competências no Presidente, Prof. Doutor [nome] Maio de Matos e nos Vogais do Conselho de Administração, Prof.ª [nome] - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof.ª [nome], Diretora Clínica para a área dos cuidados de saúde primários, Dr. [nome] - Vogal Executivo para a área financeira, Dra. [nome] - Vogal Executiva e Enf. [nome] - Enfermeiro Diretor, que autoriza o seguinte:
 
 1 - O exercício de funções em acumulação com outras funções públicas ou privadas, nos termos do disposto na Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, e demais legislação aplicável, assegurando a inexistência de incompatibilidades, impedimentos ou conflitos de interesses.
 

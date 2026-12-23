@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Propor ao Conselho da Europa a substituição do membro efetivo da Câmara das Regiões Carlos Manuel Martins do Vale César por Vasco Ilídio Alves Cordeiro, Presidente do Governo Regional dos Açores, mantendo-se como membro suplente Rodrigo Vasconcelos de Oliveira, subsecretário regional da Presidência para as Relações Externas, nos termos da proposta formulada pelo Governo Regional dos Açores.
+1 - Propor ao Conselho da Europa a substituição do membro efetivo da Câmara das Regiões [nome] por Vasco Ilídio Alves Cordeiro, Presidente do Governo Regional dos Açores, mantendo-se como membro suplente [nome], subsecretário regional da Presidência para as Relações Externas, nos termos da proposta formulada pelo Governo Regional dos Açores.
 
-2 - Propor ao Conselho da Europa a substituição do membro suplente da Câmara das Regiões João Carlos Cunha e Silva por Conceição Almeida Estudante, secretária regional da Cultura, Turismo e Transportes, nos termos da proposta formulada pelo Governo Regional da Madeira.
+2 - Propor ao Conselho da Europa a substituição do membro suplente da Câmara das Regiões [nome] por [nome], secretária regional da Cultura, Turismo e Transportes, nos termos da proposta formulada pelo Governo Regional da Madeira.
 
 21 de março de 2013. - O Primeiro-Ministro, Pedro Passos Coelho.
 

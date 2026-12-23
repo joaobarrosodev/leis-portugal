@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no 
 
 No sumário, onde se lê:
 
-«Renovação da comissão de serviço do director de finanças de Lisboa, licenciado Vítor da Conceição Negrais»
+«Renovação da comissão de serviço do director de finanças de Lisboa, licenciado [nome]»
 
 deve ler-se:
 
-«Renovação da comissão de serviço do director de finanças do Porto, licenciado Vítor da Conceição Negrais»
+«Renovação da comissão de serviço do director de finanças do Porto, licenciado [nome]»
 
-4 de Janeiro de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+4 de Janeiro de 2010. - O Secretário-Geral, [nome].
 
 202817653

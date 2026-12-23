@@ -4,7 +4,7 @@ id: pt:dre:1027624:por
 title: Deliberação n.º 1891/2012
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com efeitos a partir de 1 de dezembro
-  de 2012 com Maria Adília Nobre Guerreiro
+  de 2012 com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 1891/2012
 
-De acordo com o previsto na alínea b) do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com o n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público, que por minha deliberação, foi autorizada a celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com efeitos a partir de 1 de dezembro de 2012 com Maria Adília Nobre Guerreiro, com vista à ocupação de um posto de trabalho na carreira e categoria de Assistente Técnico, na sequência de procedimento concursal comum, aberto pelo aviso n.º 6227/2012, de 8 de maio de 2012, ficando a trabalhadora a auferir pela 1.ª posição, 5.º nível remuneratório.
+De acordo com o previsto na alínea b) do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com o n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público, que por minha deliberação, foi autorizada a celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com efeitos a partir de 1 de dezembro de 2012 com [nome], com vista à ocupação de um posto de trabalho na carreira e categoria de Assistente Técnico, na sequência de procedimento concursal comum, aberto pelo aviso n.º 6227/2012, de 8 de maio de 2012, ficando a trabalhadora a auferir pela 1.ª posição, 5.º nível remuneratório.
 
 4 de dezembro de 2012. - O Diretor, Joaquim Lopes Nogueira.
 

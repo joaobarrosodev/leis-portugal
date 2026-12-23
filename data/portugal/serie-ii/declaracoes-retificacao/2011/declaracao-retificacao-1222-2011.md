@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Por inexactidão verificada no aviso n.º 15010/2011, publicado no Diário da Re
 
 «4 - Prazo e procedimento de formalização das candidaturas:
 
-a) As candidaturas deverão ser formalizadas, obrigatoriamente, mediante preenchimento de formulário próprio, aprovado pelo despacho n.º 11321/2009, de 8 de Maio, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponibilizado na página da Direcção-Geral da Administração e Emprego Público, em http://www.dgaep.gov.pt, podendo ser obtido junto dos Serviços de Administração Escolar do Agrupamento de Escolas n.º 1 de Portalegre, e entregues no prazo de candidatura, pessoalmente, nos referidos Serviços, ou enviadas pelo correio, para o Agrupamento de Escolas n.º 1 de Portalegre, Ribeiro Baco, Apartado 228, 7300-901 Portalegre, em carta registada com aviso de recepção, dirigida à directora do referido Agrupamento;
+a) As candidaturas deverão ser formalizadas, obrigatoriamente, mediante preenchimento de formulário próprio, aprovado pelo despacho n.º 11321/2009, de 8 de Maio, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponibilizado na página da Direcção-Geral da Administração e Emprego Público, em http://www.dgaep.gov.pt, podendo ser obtido junto dos Serviços de Administração Escolar do Agrupamento de Escolas n.º 1 de Portalegre, e entregues no prazo de candidatura, pessoalmente, nos referidos Serviços, ou enviadas pelo correio, para o Agrupamento de Escolas n.º 1 de Portalegre, [nome], Apartado 228, 7300-901 Portalegre, em carta registada com aviso de recepção, dirigida à directora do referido Agrupamento;
 
 b) As candidaturas devem ser instruídas com os seguintes documentos, sob pena de exclusão do candidato do procedimento, quando a falta desses documentos impossibilite a sua admissão ou avaliação:
 
@@ -103,7 +105,7 @@ deve ler-se:
 
 «4 - Prazo e procedimento de formalização das candidaturas:
 
-a) As candidaturas devem ser apresentadas no prazo de oito dias úteis, contados a partir do fim do prazo de três dias úteis referido no n.º 5 deste aviso, mediante preenchimento de formulário próprio, aprovado pelo despacho n.º 11321/2009, de 8 de Maio, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponibilizado na página da Direcção-Geral da Administração e Emprego Público, em http://www.dgaep.gov.pt, podendo ser obtido junto dos Serviços de Administração Escolar do Agrupamento de Escolas n.º 1 de Portalegre, e entregues no prazo de candidatura, pessoalmente, nos referidos Serviços, ou enviadas pelo correio, para o Agrupamento de Escolas n.º 1 de Portalegre, Ribeiro Baco, Apartado 228, 7300-901 Portalegre, em carta registada com aviso de recepção, dirigida à directora do referido Agrupamento;
+a) As candidaturas devem ser apresentadas no prazo de oito dias úteis, contados a partir do fim do prazo de três dias úteis referido no n.º 5 deste aviso, mediante preenchimento de formulário próprio, aprovado pelo despacho n.º 11321/2009, de 8 de Maio, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponibilizado na página da Direcção-Geral da Administração e Emprego Público, em http://www.dgaep.gov.pt, podendo ser obtido junto dos Serviços de Administração Escolar do Agrupamento de Escolas n.º 1 de Portalegre, e entregues no prazo de candidatura, pessoalmente, nos referidos Serviços, ou enviadas pelo correio, para o Agrupamento de Escolas n.º 1 de Portalegre, [nome], Apartado 228, 7300-901 Portalegre, em carta registada com aviso de recepção, dirigida à directora do referido Agrupamento;
 
 b) As candidaturas devem ser instruídas com os seguintes documentos, sob pena de exclusão do candidato do procedimento, quando a falta desses documentos impossibilite a sua admissão ou avaliação:
 

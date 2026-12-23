@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Portaria n.º 2148/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, os seguintes primeiros-tenentes da classe de engenheiros maquinistas navais (todos no quadro):
 
-22785, José Miguel Gomes da Costa Campos, 22385, Luís Miguel Cadete Sebastião Frias dos Santos, 21885, José Manuel dos Santos Coelho, 21285, Luís Filipe Dinis Feiteira, 25084, Rui Manuel Viveiros da Costa, e 25185, João Miguel Rebelo de Oliveira Pires, que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas nas seguintes datas resultantes de:
+[número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas nas seguintes datas resultantes de:
 
-Promoção ao posto imediato do 305272, CTEN José Manuel Baptista de Oliveira Braz - 28 de Fevereiro de 1999;
+Promoção ao posto imediato do [número], CTEN [nome] - 28 de Fevereiro de 1999;
 
-Promoção ao posto imediato do 816673, CTEN Jaime Batista de Figueiredo - 30 de Junho de 1999;
+Promoção ao posto imediato do [número], CTEN [nome] - 30 de Junho de 1999;
 
-Promoção ao posto imediato do 816973, CTEN Rui Fernando Quaresma de Lemos - 1 de Outubro de 1999;
+Promoção ao posto imediato do [número], CTEN [nome] - 1 de Outubro de 1999;
 
-Promoção ao posto imediato do 53774, CTEN Mário José de Magalhães Macedo - 11 de Outubro de 1999;
+Promoção ao posto imediato do [número], CTEN [nome] - 11 de Outubro de 1999;
 
-Passagem à situação de reserva do 22981, CTEN Manuel de Jesus Carrasqueira - 31 de Outubro de 1999;
+Passagem à situação de reserva do [número], CTEN [nome] - 31 de Outubro de 1999;
 
-Promoção ao posto imediato do 29874, CTEN José Eduardo Goulão Marques - 2 de Novembro de 1999;
+Promoção ao posto imediato do [número], CTEN [nome] - 2 de Novembro de 1999;
 
 ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 25484, capitão-tenente da classe de engenheiros maquinistas navais Milton José Américo.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de engenheiros maquinistas navais [nome].
 
 28 de Novembro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

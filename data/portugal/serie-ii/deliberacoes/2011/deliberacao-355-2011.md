@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:917700:por
 title: Deliberação n.º 355/2011
 short_title: null
-summary: Licença sem remuneração por 350 dias à enfermeira-supervisora Idalina Vilela
+summary: Licença sem remuneração por 350 dias à enfermeira-supervisora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 355/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho, E. P. E. de 23/12/2010, concedida licença sem remuneração ao abrigo do disposto do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, por 350 dias com efeitos a 2/01/2011, a Enfermeira Supervisora Idalina da Conceição dos Santos Peres de Bessa Vilela.
+Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho, E. P. E. de 23/12/2010, concedida licença sem remuneração ao abrigo do disposto do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, por 350 dias com efeitos a 2/01/2011, a Enfermeira [nome].
 
 31 de Janeiro de 2011. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

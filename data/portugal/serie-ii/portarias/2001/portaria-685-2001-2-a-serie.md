@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 685/2001 (2.ª série)
 
-Portaria n.º 685/2001 (2.ª série). - Manda o Governo, pelos Ministros da Defesa Nacional e da Administração Interna, ouvido o Conselho de Chefes de Estado-Maior, nos termos das disposições conjugadas do n.º 1 do artigo 36.º do [Decreto-Lei n.º 231/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1993-267033), de 26 de Junho, dos artigos 52.º, 66.º, n.º 3, e 67.º, n.º 1, do Estatuto do Militar da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, nomear, em comissão normal de serviço, o tenente-general do Exército Rui Antunes Tomaz para o cargo de comandante-geral da Guarda Nacional Republicana.
+Portaria n.º 685/2001 (2.ª série). - Manda o Governo, pelos Ministros da Defesa Nacional e da Administração Interna, ouvido o Conselho de Chefes de Estado-Maior, nos termos das disposições conjugadas do n.º 1 do artigo 36.º do [Decreto-Lei n.º 231/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1993-267033), de 26 de Junho, dos artigos 52.º, 66.º, n.º 3, e 67.º, n.º 1, do Estatuto do Militar da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, nomear, em comissão normal de serviço, o tenente-general do Exército [nome] para o cargo de comandante-geral da Guarda Nacional Republicana.
 
 A presente portaria produz efeitos a partir de 30 de Março de 2001, inclusive.
 

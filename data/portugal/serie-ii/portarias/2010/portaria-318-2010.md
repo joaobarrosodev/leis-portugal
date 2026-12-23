@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 318/2010
 
-A classificação do Edifício do Antigo Quartel da Guarda Nacional Republicana da Bela Vista (antigo Instituto Moderno do Porto), projectado pelo arquitecto José Teixeira Lopes, fundamenta-se nas suas qualidades estéticas e arquitectónicas bastante originais, bem como nas suas características de autenticidade, no seu valor histórico e cultural enquanto edifício construído de raiz para albergar uma escola com um projecto pedagógico inovador no período da I República, realçando-se o facto de ser dos primeiros edifícios da cidade do Porto construídos em betão armado numa solução mista estruturada em colunas de ferro fundido.
+A classificação do Edifício do Antigo Quartel da Guarda Nacional Republicana da Bela Vista (antigo Instituto Moderno do Porto), projectado pelo arquitecto [nome], fundamenta-se nas suas qualidades estéticas e arquitectónicas bastante originais, bem como nas suas características de autenticidade, no seu valor histórico e cultural enquanto edifício construído de raiz para albergar uma escola com um projecto pedagógico inovador no período da I República, realçando-se o facto de ser dos primeiros edifícios da cidade do Porto construídos em betão armado numa solução mista estruturada em colunas de ferro fundido.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo;
 

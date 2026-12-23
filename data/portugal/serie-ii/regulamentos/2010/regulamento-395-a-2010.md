@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1124,7 +1126,7 @@ Nota: As taxas aqui previstas são cumuláveis com as que forem devidas pelo lic
 
 Pela ocupação da via pública com mesas e cadeiras (esplanadas), fixas ou amovíveis, não integradas nos edifícios, funcionando em complementaridade a estabelecimentos comerciais são devidas as taxas seguintes:
 
-3.1.1 - Praça Miguel Bombarda; Esplanada Frutuoso da Silva; Rua Bernardim Sousa; Rua 5 de Outubro (até à Rua Padre Semedo de Azevedo); Travessa 5 de Outubro; Avenida 25 de Abril; Largo Engenheiro Duarte Pacheco; Largo Jacinto D'Ayet; Rua do Pico Alto; Rua Cândido dos Reis; Travessa Cândido dos Reis; Rua Nova; Cais Herculano; Rua da Bateria; Travessa Joaquim de Gouveia; Areias de S. João; Montechoro; Rua João de Deus; Rua S. Gonçalo de Lagos; Travessa dos Arcos; Travessa da Liberdade; Avenida da Liberdade; por m2 ou fracção e por mês - 10,00
+3.1.1 - Praça Miguel Bombarda; Esplanada [nome]; Rua Bernardim Sousa; Rua 5 de Outubro (até à Rua Padre Semedo de Azevedo); Travessa 5 de Outubro; Avenida 25 de Abril; Largo Engenheiro Duarte Pacheco; Largo Jacinto D'Ayet; Rua do Pico Alto; Rua Cândido dos Reis; Travessa Cândido dos Reis; Rua Nova; [nome]; Rua da Bateria; Travessa Joaquim de Gouveia; [nome]; Montechoro; Rua João de Deus; Rua S. Gonçalo de Lagos; Travessa dos Arcos; Travessa da Liberdade; Avenida da Liberdade; por m2 ou fracção e por mês - 10,00
 
 3.1.2 - Nas demais zonas do concelho de Albufeira, por m2 ou fracção e por mês - 5,00
 
@@ -1490,7 +1492,7 @@ Pela ocupação fixa de locais em feiras semanais, cobrar-se-ão as seguintes ta
 
 9.2 - Venda ambulante em local fixo, devidamente delimitado pela Câmara Municipal (conforme Regulamento Municipal da Venda Ambulante), tendo as respectivas bancas a área máxima de 2m2
 
-9.2.1 - Rua Cândido dos Reis; Avenida da Liberdade; Avenida 25 de Abril; Praça dos Pescadores; Esplanada Frutuoso da Silva - 50,00/mês
+9.2.1 - Rua Cândido dos Reis; Avenida da Liberdade; Avenida 25 de Abril; Praça dos Pescadores; Esplanada [nome] - 50,00/mês
 
 9.2.2 - Avenida Sá Carneiro - 35,00/mês
 

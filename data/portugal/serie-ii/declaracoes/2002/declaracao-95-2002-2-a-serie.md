@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 95/2002 (2.ª série)
 
-Declaração n.º 95/2002 (2.ª série). - Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 6, de 8 de Janeiro de 2002, a p. 340, o despacho da nomeação de Elisabete Maria Vasconcelos Rodrigues, rectifica-se que onde se lê "Elisabete Maria Vasconcelos Rodrigues - nomeada provisoriamente" deve ler-se "Elisabete Maria Vasconcelos Rodrigues, auxiliar de acção educativa, do quadro de pessoal da Câmara Municipal de Paços de Ferreira, posicionada no escalão 1, índice 134 - nomeada em comissão de serviço".
+Declaração n.º 95/2002 (2.ª série). - Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 6, de 8 de Janeiro de 2002, a p. 340, o despacho da nomeação de [nome], rectifica-se que onde se lê "[nome] - nomeada provisoriamente" deve ler-se "[nome], auxiliar de acção educativa, do quadro de pessoal da Câmara Municipal de Paços de Ferreira, posicionada no escalão 1, índice 134 - nomeada em comissão de serviço".
 
 21 de Março de 2002. - A Directora de Serviços, Helena Almeida.

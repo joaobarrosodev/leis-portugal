@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Despacho conjunto n.º 897/2001. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que Eduardo Cardeano Monteiro Pereira, técnico superior principal do quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, exerceu ininterruptamente funções de direcção na Administração Pública de Macau, no período compreendido entre 11 de Dezembro de 1989 e 8 de Agosto de 1996;
+Considerando que [nome], técnico superior principal do quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, exerceu ininterruptamente funções de direcção na Administração Pública de Macau, no período compreendido entre 11 de Dezembro de 1989 e 8 de Agosto de 1996;
 
 Considerando que reúne, nos termos do n.º 1 do artigo 2.º e do n.º 1 do artigo 3.º do citado diploma legal, os requisitos exigidos para o provimento na categoria de assessor:
 

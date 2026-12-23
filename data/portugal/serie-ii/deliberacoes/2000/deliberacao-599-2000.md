@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 599/2000. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 27 de Abril de 2000:
 
-Licenciado António José Ribeiro da Cunha, procurador-geral-adjunto, a exercer, em comissão permanente de serviço, as funções de juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, a título definitivo, juiz conselheiro do mesmo Tribunal e Secção, nos termos do artigo 96.º, n.º 1, do ETAF.
+Licenciado [nome], procurador-geral-adjunto, a exercer, em comissão permanente de serviço, as funções de juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, a título definitivo, juiz conselheiro do mesmo Tribunal e Secção, nos termos do artigo 96.º, n.º 1, do ETAF.
 
 2 de Maio de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

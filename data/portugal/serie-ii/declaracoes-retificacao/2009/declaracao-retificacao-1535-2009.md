@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1535/2009
 
-Por ter havido inexactidão no [Despacho (extracto) n.º 11780/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11780-2009-812100), publicado no Diário da República, 2.ª Série, n.º 94, de 15 de Maio de 2009, na página 19167, onde se lê "... Fernanda Manuela Cardoso Marques Ferreira Semedo...", deve ler-se "... Fernanda Manuela Cardoso Marques Ferreira...".
+Por ter havido inexactidão no [Despacho (extracto) n.º 11780/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11780-2009-812100), publicado no Diário da República, 2.ª Série, n.º 94, de 15 de Maio de 2009, na página [número], onde se lê "... [nome]...", deve ler-se "... [nome]...".
 
 29 de Maio de 2009. - A Subdirectora-Geral, Julieta Nunes.
 

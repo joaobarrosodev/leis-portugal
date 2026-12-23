@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos, E. P. E., de 16 de Setembro de 2010:
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 16 de Setembro de 2010 e pelo período de doze meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com os enfermeiros Célia Patrícia Esteves Claro, Ricardo António Gabriel Trigo Dias, Maria Inês Moura Neves e Sara Ramos Dias de Sousa,
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 16 de Setembro de 2010 e pelo período de doze meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com os enfermeiros [nome], [nome], [nome],
 
 e
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Outubro de 2010 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com os assistentes operacionais: Maria João Neves Barbosa Amaral Azevedo, Patrícia Alexandra Amarelo Domingues, Paula Cristina Brtio Morgado Amaral Azevedo, Carolina Eugénia Oliveira Silva Ramalho, Márcio Osvaldo Coelho Miguel, Paulo Jorge Alves Portela, Márcia Antonieta Alves Ferreira Lisboa, Tiago Daniel Alves Ribeiro, Ricardo Miguel Morais Castro e Maria Augusta Moura Lopes Ribeiro.
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Outubro de 2010 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com os assistentes operacionais: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

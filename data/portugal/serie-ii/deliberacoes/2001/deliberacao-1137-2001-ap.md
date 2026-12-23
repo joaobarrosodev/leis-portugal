@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1137/2001 - AP
 
-Deliberação n.º 1137/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta foi autorizado o regime de horário acrescido (quarenta e duas horas semanais) à enfermeira Célia Maria Lopes Oliveira Lopes, com efeitos a 1 de Abril de 2001. (Não carece de visto do Tribunal de Contas.)
+Deliberação n.º 1137/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta foi autorizado o regime de horário acrescido (quarenta e duas horas semanais) à enfermeira [nome], com efeitos a 1 de Abril de 2001. (Não carece de visto do Tribunal de Contas.)
 
 17 de Maio de 2001. - A Chefe de Secção de Administração de Pessoal, Maria Carolina Mestre.

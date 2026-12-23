@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 # Portaria n.º 801/2000 (2.ª série)
 
-Portaria n.º 801/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o major ENGAED (076438-J) Tiago Coelho Marques para o cargo "HC-813-Staff officer air RC South/RC east facilities" no SACLANT, em Norfolk, Estados Unidos da América, em substituição do major ENGAED (071781-K) Carlos José Ferreira Paixão Soares, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2000. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 801/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o major ENGAED ([número]) [nome] para o cargo "HC-813-Staff officer air RC South/RC east facilities" no SACLANT, em Norfolk, Estados Unidos da América, em substituição do major ENGAED ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2000. (Isenta de visto do Tribunal de Contas.)
 
 8 de Maio de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

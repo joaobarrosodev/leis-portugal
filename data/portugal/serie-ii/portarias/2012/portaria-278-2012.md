@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2506582:por
 title: Portaria n.º 278/2012
 short_title: null
-summary: Promoção ao posto de MAJ do CAP PILAV 111452-C, Luís Carlos Frutuoso da Silva
+summary: Promoção ao posto de MAJ do CAP PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais PILAV
 
 Major:
 
-CAP PILAVQ 111452-C Luís Carlos Frutuoso da Silva, BA5.
+CAP PILAVQ [número] [nome], BA5.
 
 Preenche vaga em aberto prevista pelo Despacho do CEMFA n.º 68/2010, de 27 de setembro.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2010.
 
-Fica colocado na respetiva lista de antiguidades à esquerda do MAJ PILAV 119298-B Nuno Goncalo Caseiro Miguel.
+Fica colocado na respetiva lista de antiguidades à esquerda do MAJ PILAV [número] [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-28 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+28 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, [nome], MGEN/PILAV.
 
 206225322

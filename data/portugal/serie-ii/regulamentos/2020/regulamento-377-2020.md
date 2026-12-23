@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O Regulamento e Tabela Geral de Taxas e Licenças da Freguesia de Vila Nova de S
 
 ###### Artigo 5.º — Taxas
 
-1 - A Junta de Freguesia de Vila Nova de Souto D'El-Rei cobra taxas:
+1 - A Junta de Freguesia de Vila Nova de [nome] cobra taxas:
 
 a) Serviços administrativos: emissão de atestados, declarações e confirmações, termos de identidade e justificação administrativa, certificação de fotocópias e outros documentos;
 
@@ -244,7 +246,7 @@ A Junta de Freguesia, sempre que entenda conveniente, poderá propor à Assemble
 
 ###### Artigo 12.º — Pagamento em prestações
 
-1 - Compete à Junta de Freguesia de Vila Nova de Souto D'El-Rei autorizar o pagamento em prestações, desde que se encontrem reunidas as condições para o efeito, designadamente, comprovação da situação económica do requerente, que não lhe permita o pagamento integral da dívida de uma só vez, no prazo estabelecido para pagamento voluntário.
+1 - Compete à Junta de Freguesia de Vila Nova de [nome] autorizar o pagamento em prestações, desde que se encontrem reunidas as condições para o efeito, designadamente, comprovação da situação económica do requerente, que não lhe permita o pagamento integral da dívida de uma só vez, no prazo estabelecido para pagamento voluntário.
 
 2 - Os pedidos de pagamento em prestações devem conter a identificação do requerente, a natureza da dívida e o número de prestações pretendido, bem como os motivos que fundamentam o pedido.
 
@@ -372,6 +374,6 @@ Aprovado em reunião de executivo a 09/12/2019
 
 Aprovado em reunião de assembleia a 21/12/2019
 
-9 de março de 2020. - O Presidente da Junta de Freguesia de Vila Nova de Souto d'El-Rei, Arcílo Jorge de Sousa Lamelas.
+9 de março de 2020. - O Presidente da Junta de Freguesia de Vila Nova de [nome], Arcílo Jorge de Sousa Lamelas.
 
 313112947

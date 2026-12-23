@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,15 +95,15 @@ Quadro técnico de transportes:
 
 ... Valores
 
-ASP OF AL (19229792) Jorge Manuel Antunes Simões ... 15,36
+ASP OF AL ([número]) [nome] ... 15,36
 
-ASP OF AL (02175991) Joaquim Manuel Teixeira Guerreiro ... 14,92
+ASP OF AL ([número]) [nome] ... 14,92
 
-ASP OF AL (11414792) João Manuel Paixão Quirino ... 14,70
+ASP OF AL ([número]) [nome] ... 14,70
 
-ASP OF AL (13241091) Rui António Cordeiro Rodrigues ... 13,95
+ASP OF AL ([número]) [nome] ... 13,95
 
-ASP OF AL (02384490) Firmino António Gomes Vital ... 13,84
+ASP OF AL ([número]) [nome] ... 13,84
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2005, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

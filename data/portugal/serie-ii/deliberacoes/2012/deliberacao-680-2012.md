@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2398326:por
 title: Deliberação n.º 680/2012
 short_title: null
-summary: Autorizada a acumulação de funções ao enfermeiro Jorge Lucindo Saize Batista
+summary: Autorizada a acumulação de funções ao enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 680/2012
 
-Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 18 de abril de 2012, foi autorizada a acumulação de funções a Jorge Lucindo Saize Batista, enfermeiro, no Instituto de Emprego e Formação Profissional de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 18 de abril de 2012, foi autorizada a acumulação de funções a [nome], enfermeiro, no Instituto de Emprego e Formação Profissional de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de maio de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

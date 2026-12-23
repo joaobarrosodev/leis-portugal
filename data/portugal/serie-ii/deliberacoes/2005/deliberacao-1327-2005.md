@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1327/2005. - Por despacho de 29 de Julho de 2005 da Secretária de Estado Adjunta e da Saúde:
 
-Joelle Arlette Claire Boyé, enfermeira graduada, nível 1, do quadro deste Centro - autorizada, nos termos do n.º 2 do artigo 2.º e do n.º 2 do artigo 4.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a prestar serviço em regime de semana de quatro dias, com início em 1 de Julho de 2005, o que se traduz na redução de um dia de trabalho, coincidente com as sextas-feiras. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada, nos termos do n.º 2 do artigo 2.º e do n.º 2 do artigo 4.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a prestar serviço em regime de semana de quatro dias, com início em 1 de Julho de 2005, o que se traduz na redução de um dia de trabalho, coincidente com as sextas-feiras. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Setembro de 2005. - O Administrador Hospitalar, Carlos Gante.

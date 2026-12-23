@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Deliberação n.º 1343/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 10 de Julho de 2000, proferida por competência própria:
 
-Álvaro Lourenço Martins, enfermeiro graduado, escalão 1, índice 120, do NSR com nomeação definitiva do quadro de pessoal do Hospital de Garcia de Orta - nomeado definitivamente enfermeiro especialista, área de saúde infantil e pediátrica, escalão 1, índice 147, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
+[nome], enfermeiro graduado, escalão 1, índice 120, do NSR com nomeação definitiva do quadro de pessoal do Hospital de Garcia de Orta - nomeado definitivamente enfermeiro especialista, área de saúde infantil e pediátrica, escalão 1, índice 147, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
 
-António Manuel da Costa Maurício, Esmeralda Maria Mealha Martins Pereira e Sandra Cristina Santos Temudo Pereira Roque Soares, enfermeiros graduados, escalão 2, índice 137, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeados definitivamente enfermeiros especialistas, área de saúde infantil e pediátrica, escalão 2, índice 157, do NSR do quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
+[nome], [nome], enfermeiros graduados, escalão 2, índice 137, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeados definitivamente enfermeiros especialistas, área de saúde infantil e pediátrica, escalão 2, índice 157, do NSR do quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
 
-Ana Maria Boleto de Brito - renovado o contrato de trabalho a termo certo para o exercício de funções equiparadas a enfermeira, nos termos do disposto no artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos reportados a 4 de Julho de 2000.
+[nome] - renovado o contrato de trabalho a termo certo para o exercício de funções equiparadas a enfermeira, nos termos do disposto no artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos reportados a 4 de Julho de 2000.
 
 12 de Julho de 2000. - O Administrador-Delegado, Leonel Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Rectifica o aviso n.º 22349/2011, publicado no Diário da República, 2.ª sér
 
 O aviso n.º 22349/2011, publicado no Diário da República, 2.ª série, n.º 217, de 11 de Novembro de 2011, saiu com a seguinte inexactidão:
 
-Nestes termos, onde se lê «Ana Catarina Dias Moreira Cabo Ferreiro» deve ler-se «Ana Catarina Dias Moreira Cabo Ferreira».
+Nestes termos, onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Novembro de 2011. - O Presidente, Fernando Filipe Antunes Cunha.
 

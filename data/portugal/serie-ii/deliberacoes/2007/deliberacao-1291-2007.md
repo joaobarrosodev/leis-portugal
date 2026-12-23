@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928156:por
 title: Deliberação n.º 1291/2007
 short_title: null
-summary: Mobilidade interna de Rosa Maria Quintã Monteiro Gomes, telefonista dos Serviços Centrais, para o Centro de Saúde
-  de Viseu 1
+summary: Mobilidade interna de [nome], telefonista dos Serviços Centrais, para o Centro de Saúde de Viseu 1
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1291/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 28 de Maio de 2007, foi a Rosa Maria Quintã Monteiro Gomes, telefonista do quadro de pessoal dos Serviços Centrais da Sub-Região de Saúde de Viseu, autorizada a mobilidade, na mesma categoria, para o quadro de pessoal do Centro de Saúde de Viseu 1, permanecendo no serviço de origem até à extinção da Sub-Região.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 28 de Maio de 2007, foi a [nome], telefonista do quadro de pessoal dos Serviços Centrais da Sub-Região de Saúde de Viseu, autorizada a mobilidade, na mesma categoria, para o quadro de pessoal do Centro de Saúde de Viseu 1, permanecendo no serviço de origem até à extinção da Sub-Região.
 
 13 de Junho de 2007. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

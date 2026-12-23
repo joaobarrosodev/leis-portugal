@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ c) Nos termos das alíneas anteriores a Câmara Municipal de Alpiarça decide an
 
 ###### Artigo 14.º — Cooperação e Responsabilidade
 
-1 - A Câmara Municipal de Alpiarça com a colaboração do Agrupamento de Escolas José Relvas - Alpiarça, decidirá anualmente os recursos humanos a afetar a este serviço.
+1 - A Câmara Municipal de Alpiarça com a colaboração do Agrupamento de Escolas [nome] - Alpiarça, decidirá anualmente os recursos humanos a afetar a este serviço.
 
 2 - A CAF é implementada pela autarquia, mediante acordo com o Agrupamento de Escolas, podendo envolver outras entidades parceiras.
 

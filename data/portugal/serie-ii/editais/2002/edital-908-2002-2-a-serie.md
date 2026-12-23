@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,13 +168,13 @@ e) Formação académica.
 
 9 - O júri do concurso terá a seguinte composição:
 
-Presidente - Doutor José Júlio Esteves Pinheiro, professor-coordenador de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico da Guarda.
+Presidente - Doutor [nome], professor-coordenador de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico da Guarda.
 
 Vogais:
 
-Mestre José Filipe Nunes Pereira Saraiva, professor-adjunto de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico da Guarda.
+Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico da Guarda.
 
-Mestra Ana Margarida Godinho Fonseca, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
 
 10 - Os processos de candidatura podem ser entregues na secção de expediente do Instituto Politécnico da Guarda ou enviados pelo correio, com registo e aviso de recepção, para a Avenida do Dr. Francisco Sá Carneiro, 50, 6300-559 Guarda.
 

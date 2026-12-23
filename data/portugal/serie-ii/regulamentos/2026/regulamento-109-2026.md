@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ f) O cumprimento da legislação relativa à proteção de dados pessoais.
 
 3 - Para efeitos de implementação, gestão e fiscalização dos apoios à Mobilidade CIM do Alto Minho, os operadores devem fornecer à CIM do Alto Minho, ou entidade por esta indicada, bem como a todas as entidades públicas com funções de regulação, auditoria e fiscalização, os dados das vendas e toda a informação pertinente, incluindo informação contabilística analítica, para a monitorização, fiscalização e cálculo rigoroso das compensações financeiras.
 
-4 - Os elementos previstos no número anterior, na parte relativa aos dados de vendas e validações de cada sistema de bilhética, são transmitidos mensalmente pelos operadores à CIM do Alto Minho por via eletrónica e em formato editável e PDF, assinada pelo responsável, e deverá ser enviada para: autoridadetransportes@cim-altominho.pt
+4 - Os elementos previstos no número anterior, na parte relativa aos dados de vendas e validações de cada sistema de bilhética, são transmitidos mensalmente pelos operadores à CIM do Alto Minho por via eletrónica e em formato editável e PDF, assinada pelo responsável, e deverá ser enviada para: [número]
 
 5 - Em caso de omissão, incorreção da informação transmitida após notificação da CIM do Alto Minho ao operador, este dispõe de 10 (dez) dias de calendário para proceder às correções ou aditamentos necessários ou fundamentar as divergências verificadas.
 

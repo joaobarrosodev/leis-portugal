@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,17 +166,17 @@ c) Experiência na área da saúde.
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria José Martins Amaro Barata da Silva, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 Vogais efectivos:
 
-Maria de Fátima Saraiva da Silva Costa Bento, assistente do 2.º triénio do Instituto Politécnico da Guarda.
+[nome], assistente do 2.º triénio do Instituto Politécnico da Guarda.
 
-Ana Maria Jorge, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 Vogal suplente:
 
-Maria de Fátima Pontinha Esteves, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

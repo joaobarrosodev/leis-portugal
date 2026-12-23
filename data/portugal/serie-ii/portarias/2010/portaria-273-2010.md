@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3032680:por
 title: Portaria n.º 273/2010
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais o capitão-de-fragata Milton
-  José Américo
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais o capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o seguinte capitão-de-fragata da classe de Engenheiros Maquinistas Navais:
 
-25484 Milton José Américo
+[número] [nome]
 
-(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 30 de Dezembro de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de Reserva do 20379 capitão-de-mar-e-guerra da classe de Engenheiros Maquinistas Navais Franclim Silva Loução Vítor, ficando colocado no 1.º escalão do novo posto.
+(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 30 de Dezembro de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de Reserva do [número] capitão-de-mar-e-guerra da classe de Engenheiros [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 26384 capitão-de-mar-e-guerra da classe de Engenheiros Maquinistas Navais Nuno António Cavalheiro Pires Rodrigues.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Engenheiros [nome].
 
 Ministério da Defesa Nacional - Marinha, 13-04-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

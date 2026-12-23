@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 1605/2001
 
-Deliberação n.º 1605/2001. - A firma Lilly Farma - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Distobram, solução injectável, 200 mg/2 ml, concedida em 22 de Julho de 1974, consubstanciada na autorização com os registos n.os 8408682, 9408617 e 9408641.
+Deliberação n.º 1605/2001. - A firma [nome] - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Distobram, solução injectável, 200 mg/2 ml, concedida em 22 de Julho de 1974, consubstanciada na autorização com os registos n.os 8408682, 9408617 e 9408641.
 
 A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento Distobram, solução injectável de 200 mg/2 ml, nas apresentações de ampola de 1 unidade, ampola de 3 unidades e ampola de 8 unidades.
 
-Assim, face ao declarado pela firma Lilly Farma - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Distobram, solução injectável, 200 mg/2 ml, consubstanciada nos registos n.os 8408682, 9408617 e 9408641, e anular os respectivos registos no INFARMED.
+Assim, face ao declarado pela firma [nome] - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Distobram, solução injectável, 200 mg/2 ml, consubstanciada nos registos n.os 8408682, 9408617 e 9408641, e anular os respectivos registos no INFARMED.
 
 5 de Setembro de 2001. - Pelo Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

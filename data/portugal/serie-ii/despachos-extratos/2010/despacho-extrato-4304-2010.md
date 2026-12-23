@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2541258:por
 title: Despacho (extracto) n.º 4304/2010
 short_title: null
-summary: Cessação da comissão de serviço do licenciado João Viegas Vilhete d'Abreu
+summary: Cessação da comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extracto) n.º 4304/2010
 
-Para os devidos efeitos torna-se público que, por meu despacho de 30 de Novembro de 2009, o Lic. João Viegas Vilhete d'Abreu, cessou, a seu pedido, a comissão de serviço no cargo de Director do Centro de Informática, com efeitos a 1 de Janeiro de 2010.
+Para os devidos efeitos torna-se público que, por meu despacho de 30 de Novembro de 2009, o Lic. [nome], cessou, a seu pedido, a comissão de serviço no cargo de Director do Centro de Informática, com efeitos a 1 de Janeiro de 2010.
 
 Palácio de S. Bento, 24 de Fevereiro de 2010. - A Secretária-Geral, Adelina Sá Carvalho.
 

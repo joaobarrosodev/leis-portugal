@@ -4,7 +4,7 @@ id: pt:dre:202126964:por
 title: Deliberação n.º 1088/2022
 short_title: null
 summary: Nomeação, na carreira médica, na categoria de assistente graduado sénior da especialidade de anestesiologia, da Dr.ª
-  Rosa Maria Grilo Arantes
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1088/2022
 
-Na sequência do Despacho 5423/2021 do Gabinetes do Ministro de Estado e das Finanças e dos Secretários de Estado da Administração Pública e Adjunto e da Saúde, publicados no Diário da República, 2.ª série, n.º 105 de 31 de maio e n.º 10125-A/2021 do Gabinete do Secretário de Estado Adjunto e da Saúde, publicados no Diário da República, 2.ª série, n.º 202 de 18 outubro e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 22 de setembro de 2022, Dr.ª Rosa Maria Grilo Arantes, assistente graduado de anestesiologia, é nomeado, assistente graduado sénior de anestesiologia, da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
+Na sequência do Despacho 5423/2021 do Gabinetes do Ministro de Estado e das Finanças e dos Secretários de Estado da Administração Pública e Adjunto e da Saúde, publicados no Diário da República, 2.ª série, n.º 105 de 31 de maio e n.º 10125-A/2021 do Gabinete do Secretário de Estado Adjunto e da Saúde, publicados no Diário da República, 2.ª série, n.º 202 de 18 outubro e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 22 de setembro de 2022, Dr.ª [nome], assistente graduado de anestesiologia, é nomeado, assistente graduado sénior de anestesiologia, da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
 
 27 de setembro de 2022. - O Presidente do Conselho de Administração, Dr. António Franklim Ribeiro Ramos.
 

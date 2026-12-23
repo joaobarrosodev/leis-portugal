@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1348/2004 (2.ª série)
 
-Portaria n.º 1348/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação a Alberto dos Santos Rampa, constante da relação adjunta desta portaria e da qual faz parte integrante.
+Portaria n.º 1348/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação a [nome], constante da relação adjunta desta portaria e da qual faz parte integrante.
 
 17 de Dezembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de filantropia e dedicação
 
 Nome ... Serviços prestados
 
-Alberto dos Santos Rampa. ... Tem vindo a prestar de forma exemplar assistência aos banhistas durante as épocas balneares em que tem exercido a actividade de concessionário, sendo de salientar que a sua intervenção não teve por limite a área da sua concessão, onde manteve três nadadores-salvadores, um socorrista e um conjunto de meios materiais muito para além dos requisitos mínimos, estendendo a colaboração e apoio dos seus meios humanos e materiais a acções de socorro e salvamento até às praias de Vila da Costa, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.
+[nome]. ... Tem vindo a prestar de forma exemplar assistência aos banhistas durante as épocas balneares em que tem exercido a actividade de concessionário, sendo de salientar que a sua intervenção não teve por limite a área da sua concessão, onde manteve três nadadores-salvadores, um socorrista e um conjunto de meios materiais muito para além dos requisitos mínimos, estendendo a colaboração e apoio dos seus meios humanos e materiais a acções de socorro e salvamento até às praias de Vila da Costa, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.

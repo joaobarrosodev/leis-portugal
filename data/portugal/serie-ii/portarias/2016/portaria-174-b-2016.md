@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Nos termos do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://d
 
 ###### Artigo 1.º
 
-Fica o Programa Operacional Sustentabilidade e Eficiência no Uso dos Recursos (POSEUR), através da Secretaria-Geral do Ministério do Ambiente, nos termos do disposto no n.º 6 do Mapa IV, do anexo I, da [Resolução do Conselho de Ministros n.º 73-B/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-b-2014-65908879), de 16 de dezembro, autorizado a assumir os encargos orçamentais decorrentes da execução material e financeira dos contratos de aquisição de serviços designados «Acompanhamento no local das operações cofinanciadas pelo Programa Operacional Valorização do Território (POVT)», celebrados com as entidades adjudicatárias PKF & Associados - SROC, Lda. e com o Consórcio Victor José & Associados, SROC, Lda./Auren Auditores & Associados, SROC, S. A., para os Lotes A e B, respetivamente, até ao montante de (euro) 345.141 (trezentos e quarenta e cinco mil cento e quarenta e um euros), acrescido de IVA à taxa legal aplicável de 23 %.
+Fica o Programa Operacional Sustentabilidade e Eficiência no Uso dos Recursos (POSEUR), através da Secretaria-Geral do Ministério do Ambiente, nos termos do disposto no n.º 6 do Mapa IV, do anexo I, da [Resolução do Conselho de Ministros n.º 73-B/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-b-2014-65908879), de 16 de dezembro, autorizado a assumir os encargos orçamentais decorrentes da execução material e financeira dos contratos de aquisição de serviços designados «Acompanhamento no local das operações cofinanciadas pelo Programa Operacional Valorização do Território (POVT)», celebrados com as entidades adjudicatárias PKF & Associados - SROC, Lda. e com o Consórcio [nome] & Associados, SROC, Lda./Auren Auditores & Associados, SROC, S. A., para os Lotes A e B, respetivamente, até ao montante de (euro) 345.141 (trezentos e quarenta e cinco mil cento e quarenta e um euros), acrescido de IVA à taxa legal aplicável de 23 %.
 
 ###### Artigo 2.º
 

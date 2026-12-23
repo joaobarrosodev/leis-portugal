@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 3851/2005 - AP. - Por deliberação de 28 de Setembro de 2005 do conselho de administração deste Instituto, foi autorizada a prorrogação do exercício de horário acrescido, de 1 de Novembro a 31 de Dezembro de 2005, às seguintes enfermeiras:
 
-Fernanda Maria Mendes Costa Nunes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Manuela Baptista Cardoso Ferreira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Rita Maria Inácio Adanjo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Sandra Maria Sancho Pires Abade Carrapiço Meira, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

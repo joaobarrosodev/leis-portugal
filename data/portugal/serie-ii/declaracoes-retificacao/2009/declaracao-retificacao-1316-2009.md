@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ No ponto 12 onde se lê:
 
 Vogais Efectivos:
 
-1.º vogal: Ana Cristina Martins Glória, Técnica de Serviço Social, Técnica Superior de 1.ª Classe da Câmara Municipal de Figueira de Castelo Rodrigo, que substituirá o Presidente do Júri nas suas faltas e impedimentos;
+1.º vogal: [nome], Técnica de Serviço Social, Técnica Superior de 1.ª Classe da Câmara Municipal de Figueira de Castelo Rodrigo, que substituirá o Presidente do Júri nas suas faltas e impedimentos;
 
-2.º vogal: Olga Maria Teixeira Lourenço da Silva, Psicóloga, Técnica Superior Estagiária da Câmara Municipal de Figueira de Castelo Rodrigo."
+2.º vogal: [nome], Psicóloga, Técnica Superior Estagiária da Câmara Municipal de Figueira de Castelo Rodrigo."
 
 deve ler-se:
 
@@ -106,11 +108,11 @@ deve ler-se:
 
 Vogais Efectivos:
 
-1.º vogal: Ana Cristina Martins Glória, Técnica de Serviço Social, Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo, que substituirá o Presidente do Júri nas suas faltas e impedimentos;
+1.º vogal: [nome], Técnica de Serviço Social, Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo, que substituirá o Presidente do Júri nas suas faltas e impedimentos;
 
-2.º vogal: Olga Maria Teixeira Lourenço da Silva, Psicóloga, Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo.
+2.º vogal: [nome], Psicóloga, Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo.
 
-Vogais suplentes: Paulo Jorge Ferreiro dos Santos, Técnico Superior da Câmara Municipal de Figueira de Castelo Rodrigo e Carla Marisa da Silva Jorge, Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo."
+Vogais suplentes: [nome], Técnico Superior da Câmara Municipal de Figueira de Castelo Rodrigo e [nome], Técnica Superior da Câmara Municipal de Figueira de Castelo Rodrigo."
 
 29 de Abril de 2009. - O Presidente da Câmara, António Edmundo Freire Ribeiro.
 

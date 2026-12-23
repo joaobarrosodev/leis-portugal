@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:962543200:por
 title: Deliberação n.º 1510/2025
 short_title: null
-summary: Nomeia, para o exercício de funções em regime de substituição, a licenciada Ana Catarina Guimarães Furtado como diretora
-  de Serviços de Património (DSPAT), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de
-  Administração Geral (DAG), da AIMA, I. P.
+summary: Nomeia, para o exercício de funções em regime de substituição, a licenciada [nome] como diretora de Serviços de Património
+  (DSPAT), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Administração Geral (DAG),
+  da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 28 de outubro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-1 - Proceder à nomeação da licenciada Ana Catarina Guimarães Furtado, em regime de substituição, como Diretora de Serviços de Património (DSPAT), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Administração Geral (DAG), da AIMA, IP.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Património (DSPAT), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Administração Geral (DAG), da AIMA, IP.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -112,18 +114,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 28 de outubro de 2025
 
 Nota curricular
 
-Ana Catarina Guimarães Furtado, nascida em [data], licenciada em Direito (2010), e pós-graduada em Direito da Proteção de Dados pelo Centro de Investigação de Direito Privado da Faculdade de Direito da Universidade de Lisboa (2022), detentora de certificação como Encarregada de Proteção de Dados pela GPA Academy (2019), tendo exercido funções como EPD nos Simas de Oeiras e Amadora.
-
-Exerce desde 15 de janeiro de 2024 funções como Coordenadora da Unidade de Património, Logística e Expediente na Agência para a Integração, Migrações e Asilo, I. P.
-
-Possui experiência profissional relevante nas áreas de Direito Administrativo, Contratação Pública, Proteção de Dados, Recursos Humanos e Logística, tendo desempenhado funções em diversas entidades públicas e privadas, designadamente: Técnica Superior no Núcleo de Contratação do Serviço de Estrangeiros e Fronteiras, realizando a tramitação inerente aos procedimentos concursais, produção de peças restante documentação processual.
-
-Técnica Superior na Divisão de Recursos Humanos dos SIMAS - Oeiras e Amadora com as funções principais de elaboração de pareceres e informações jurídicas, bem como a elaboração de normas e regulamentos internos; elaboração e análise de minutas, contratos e protocolos; Acompanhamento de processos SIADAP; instrução de processos disciplinares.
-
-Assessora Jurídica no Departamento Financeiro e de Recursos Humanos do LEMO, E.I.M -Laboratório de Ensaios de Materiais de Obras, onde elaborou pareceres técnicojurídicos de apoio ao Conselho de Administração; desempenhou funções nas áreas de Recursos Humanos e Logística, designadamente na elaboração de documentação técnica, regulamentos e outros instrumentos, no domínio das áreas de intervenção desenvolveu metodologias de gestão de aprovisionamento e de logística, assim como a elaboração de procedimentos de inventariação e aferição de bens; Criação de regulamentos internos; Planeamento estratégico de gestão de stock´s; Gestão de frota automóvel, incluindo a monitorização do uso das viaturas e verificação do cumprimento das regras de zelo em relação à conservação das mesmas; Assegurar a realização de peritagens.
-
-Gestora de clientes na empresa Nufarm Portugal, empresa cuja principal atividade é a produção e comercialização de produtos fitofarmacêuticos, tendo desenvolvido funções no âmbito do controlo de contratos de créditos e contas de clientes e gestão logística. Consultora de Recursos Humanos na LD-Account-Contabilidade exercendo funções de análise e elaboração de contratos; Processamento salarial; Elaboração de ficheiros de gestão de destacamento de colaboradores e verificação de conformidade para processos de pedidos de vistos e autorizações de residência.
-
-Assessora jurídica na Fundação “O Século” desenvolvendo funções no âmbito dos Recursos Humanos nomeadamente o desenvolvimento de políticas de Recursos Humanos; Processos de seleção e recrutamento e gestão de processos de acidentes de trabalho; Elaboração de pareceres técnico-jurídicos na área dos Recursos Humanos. A formação complementar inclui ações especializadas em Contratação Pública, Código do Procedimento Administrativo, Recursos Humanos, SIADAP, Acesso à Informação Administrativa e Proteção de Dados Pessoais, entre outras.
+[…]
 
 319828172

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Declaração de Retificação n.º 41/2023
 
-Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e nos artigos 5.º e 6.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que o n.º 4 do [Despacho n.º 32/2023](https://diariodarepublica.pt/dr/detalhe/despacho/32-2023-205639881), que designa o licenciado Miguel André Horta Pereira da Silva Pinto, publicado no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2023, saiu com inexatidão que, mediante declaração da entidade emitente, se retifica:
+Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e nos artigos 5.º e 6.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que o n.º 4 do [Despacho n.º 32/2023](https://diariodarepublica.pt/dr/detalhe/despacho/32-2023-205639881), que designa o licenciado [nome], publicado no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2023, saiu com inexatidão que, mediante declaração da entidade emitente, se retifica:
 
 Onde se lê «que produz efeitos desde 12 de dezembro de 2022.» deve ler-se «que produz efeitos desde 2 de dezembro de 2022.»
 

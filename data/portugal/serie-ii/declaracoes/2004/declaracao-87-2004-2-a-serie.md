@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Este Plano foi registado em 10 de Março de 2004, com o n.º 02.05.09.00/01-04.P
 
 Acta n.º 3/2000
 
-Aos 29 dias do mês de Setembro do ano 2000, a Assembleia Municipal da Sertã reuniu, em sessão ordinária, no respectivo salão. Presidiu o Sr. Álvaro dos Santos Aires, que, como não se encontrava presente o 1.º secretário, convidou para a mesa Diamantino Calado Pina e, em substituição do 2.º secretário, António José Lopes Simões. Feita a chamada, concluiu-se faltarem os Srs. Deputados: José Farinha Nunes (PSD), António José Tavares Santos (PSD), José Paulo Barata Farinha (PS), Fernando Alves Pereira (PP) e Manuel António Oliveira Leite (PSD). O Sr. Presidente da Mesa divulgou o expediente recebido, nomeadamente: a) ANMP, com pareceres do comité das regiões; b) Assembleia Municipal de Vila Nova da Barquinha e Assembleia Municipal de Mogadouro, com moções "Modernização e dignificação das assembleias municipais".
+Aos 29 dias do mês de Setembro do ano 2000, a Assembleia Municipal da Sertã reuniu, em sessão ordinária, no respectivo salão. Presidiu o Sr. [nome], que, como não se encontrava presente o 1.º secretário, convidou para a mesa [nome] e, em substituição do 2.º secretário, [nome]. Feita a chamada, concluiu-se faltarem os Srs. Deputados: [nome] (PSD), [nome] (PSD), [nome] (PS), [nome] (PP) e [nome] (PSD). O Sr. Presidente da Mesa divulgou o expediente recebido, nomeadamente: a) ANMP, com pareceres do comité das regiões; b) Assembleia Municipal de Vila Nova da Barquinha e Assembleia Municipal de Mogadouro, com moções "Modernização e dignificação das assembleias municipais".
 
 8) Aprovação do Plano de Pormenor PP1 da Sertã, Cimo da Vila, Sertã.
 
@@ -107,7 +109,7 @@ Todos os regulamentos, Plano de Pormenor e o relatório municipal vão ser arqui
 
 Nada mais havendo a tratar, o Sr. Presidente da Mesa verificou que ninguém do público presente pretendia usar da palavra, deu a sessão por encerrada, cuja acta foi aprovada em minuta.
 
-O Presidente, Álvaro dos Santos Aires. - O 1.º Secretário, Diamantino Calado Pina. - O 2.º Secretário, António José Lopes Simões.
+O Presidente, [nome]. - O 1.º Secretário, [nome]. - O 2.º Secretário, [nome].
 
 Regulamento do Plano de Pormenor PP1 da Sertã
 

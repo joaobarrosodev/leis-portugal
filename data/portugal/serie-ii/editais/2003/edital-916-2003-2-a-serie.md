@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ g) Documento comprovativo de ter cumprido os deveres militares ou de serviço c�
 
 11 - O preceituado nos n.os 4, 5, 7 e 9 encontra fundamento legal nos artigos 42.º, 43.º, 44.º, 47.º, 48.º e no n.º 2 do artigo 49.º, sendo ainda aplicáveis os n.os 2, 3 e 4 do artigo 50.º e os artigos 51.º e 52.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, bem como, com as adaptações inerentes, o [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
 
-12 - O formulário encontra-se disponível nos Serviços Académicos da Universidade da Beira Interior, para onde poderão ser solicitados exemplares de segunda-feira a sexta-feira, das 9 às 17 horas (telefone: 275319737; telefax: 275319737) e, na Internet, no seguinte endereço electrónico: http://www.academicos.ubi.pt, em "Secção Recrutamento de Docentes".
+12 - O formulário encontra-se disponível nos Serviços Académicos da Universidade da Beira Interior, para onde poderão ser solicitados exemplares de segunda-feira a sexta-feira, das 9 às 17 horas (telefone: [número]; telefax: [número]) e, na Internet, no seguinte endereço electrónico: http://www.academicos.ubi.pt, em "Secção Recrutamento de Docentes".
 
 13 - As candidaturas deverão ser apresentadas, durante o prazo de validade do concurso, nos Serviços Académicos da Universidade da Beira Interior (Sector de Concursos e Actos Académicos), Rua do Marquês de Ávila e Bolama, 6201-001 Covilhã, pessoalmente, no horário de atendimento ao público, das 10 horas e 30 minutos às 16 horas, ou pelo correio, em sobrescrito registado com aviso de recepção.
 

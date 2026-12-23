@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1225767:por
 title: Deliberação n.º 992/2011
 short_title: null
-summary: Licença sem remuneração da Doutora Marília Lopes Cravo
+summary: Licença sem remuneração da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 992/2011
 
-Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 18 de Fevereiro de 2010, aprovada em 25 de Fevereiro de 2010, foi autorizada a licença sem remuneração, pelo período de 6 meses, sem prorrogação, apresentado pela Doutora Marília Lopes Cravo, Assistente Graduada, nos termos do artigo 234.º da [Lei n.º 59/2009](https://diariodarepublica.pt/dr/detalhe/lei/59-2009-493991) de 11 de Setembro, com efeitos a 15 de Março de 2010.
+Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 18 de Fevereiro de 2010, aprovada em 25 de Fevereiro de 2010, foi autorizada a licença sem remuneração, pelo período de 6 meses, sem prorrogação, apresentado pela Doutora [nome], Assistente Graduada, nos termos do artigo 234.º da [Lei n.º 59/2009](https://diariodarepublica.pt/dr/detalhe/lei/59-2009-493991) de 11 de Setembro, com efeitos a 15 de Março de 2010.
 
 31 de Março de 2011. - A Vogal Executiva do Conselho de Administração, Maria de Fátima Baptista Pinheiro Nogueira.
 

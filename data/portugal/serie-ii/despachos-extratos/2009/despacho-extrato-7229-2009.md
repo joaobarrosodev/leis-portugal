@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3098751:por
 title: Despacho (extracto) n.º 7229/2009
 short_title: null
-summary: 'Rectificação de actos praticados pelas seguintes titulares de cargos de direcção intermédia: Licenciada Graça Maria
-  Valente Nunes Montalvão Fernandes, licenciada Maria Fernanda Joanaz Silva Martins e licenciada Maria Teresa Vasconcelos
-  Abreu Flor de Morais'
+summary: 'Rectificação de actos praticados pelas seguintes titulares de cargos de direcção intermédia: Licenciada [nome],
+  licenciada [nome] e licenciada [nome]'
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +99,11 @@ validation:
 
 I - Ao abrigo do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto e do disposto nos artigos 35.º, 37.º e 137.º do Código do Procedimento Administrativo, ratifico todos os actos que tenham sido praticados em matéria de assinatura de correspondência, necessária à instrução dos processos que correm pelos serviços sob a respectiva coordenação, pelas seguintes titulares de cargos de direcção Iintermédia:
 
-1 - Licenciada Graça Maria Valente Nunes Montalvão Fernandes, Directora de Serviços de Apoios Financeiros, no período compreendido entre 6 de Agosto de 2007 e 22 de Dezembro de 2008.
+1 - Licenciada [nome], Directora de Serviços de Apoios Financeiros, no período compreendido entre 6 de Agosto de 2007 e 22 de Dezembro de 2008.
 
-2 - Licenciada Maria Fernanda Joanaz Silva Martins, Directora de Serviços de Participações do Estado, no período compreendido entre 20 de Novembro de 2007 e 22 de Dezembro de 2008.
+2 - Licenciada [nome], Directora de Serviços de Participações do Estado, no período compreendido entre 20 de Novembro de 2007 e 22 de Dezembro de 2008.
 
-3 - Licenciada Maria Teresa Vasconcelos Abreu Flor de Morais, Chefe de Divisão de Gestão Financeira e Orçamental, no período compreendido entre 26 de Abril de 2008 e 22 de Dezembro de 2008.
+3 - Licenciada [nome], Chefe de Divisão de Gestão Financeira e Orçamental, no período compreendido entre 26 de Abril de 2008 e 22 de Dezembro de 2008.
 
 II - A presente ratificação é extensível aos actos praticados pelas respectivas chefes de divisão nas ausências e impedimentos das directoras de serviço mencionadas no ponto anterior, durante os períodos referidos.
 

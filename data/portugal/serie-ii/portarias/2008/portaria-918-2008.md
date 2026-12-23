@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, os seguintes segundos-tenentes da classe de Administração Naval:
 
-21497 Jorge Carlos Lopes Ribeiro
+[número] [nome]
 
-21298 Tito Dominguez Dias Paulino
+[número] [nome]
 
-20897 Emanuel Teles Dos Santos
+[número] [nome]
 
-22698 Andreia Augusta Da Silva Corvo
+[número] [nome]
 
-9318996 Luís Miguel Dias Lourenço
+[número] [nome]
 
-24397 Bruno Miguel Moreira De Carvalho
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 21896 primeiro-tenente da classe de Administração Naval Ricardo Miguel Abreu Ribeiro de Melo.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] primeiro-tenente da classe de Administração Naval [nome].
 
 11 de Novembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

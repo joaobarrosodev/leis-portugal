@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Onde se lê:
 
 «12 - Composição e identificação do Júri:
 
-Presidente - Maria Leonor Salgado Lopes Rebelo - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+Presidente - [nome] - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-1.º Vogal Efetivo - Elisabete Simões Martins Ferreira - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+1.º Vogal Efetivo - [nome] - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-2.º Vogal Efetivo - Lídia Margarida Martinho - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;"
+2.º Vogal Efetivo - [nome] - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;"
 
 deve ler-se:
 
 «12 - Composição e identificação do Júri:
 
-Presidente - Maria Leonor Salgado Lopes Rebelo - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+Presidente - [nome] - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-1.º Vogal Efetivo - Sandra Maria Simão Jesus Oliveira Silvério - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+1.º Vogal Efetivo - [nome] - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-2.º Vogal Efetivo - Cláudia Cristina Valente Quaresma - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+2.º Vogal Efetivo - [nome] - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-1.º Vogal Suplente - Frederico Miguel Serra Bragança - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
+1.º Vogal Suplente - [nome] - TSDT de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;
 
-2.º Vogal Suplente - Luís Filipe Carvalho Carrajola Pisco Banha - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;»
+2.º Vogal Suplente - [nome] - TSDT Especialista de Análises Clínicas e Saúde Pública - Serviço de Patologia Clínica do IPOLFG, E. P. E.;»
 
 11 de janeiro de 2023. - A Presidente do Conselho de Administração, Eva Sofia Moço Falcão.
 

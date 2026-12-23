@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Despacho n.º 1196/2000 (2.ª série)
 
-Despacho n.º 1196/2000 (2.ª série). - Considerando que o Gabinete do Alto-Comissário em Darwin adquiriu capacidade para substituir as tarefas realizadas pelo oficial de ligação com as Forças Armadas e colaboração nas acções humanitárias na Austrália, dou por terminada a missão do tenente-coronel da Força Aérea Miguel Ângelo da Conceição Alves a partir de 15 de Janeiro de 2000.
+Despacho n.º 1196/2000 (2.ª série). - Considerando que o Gabinete do Alto-Comissário em Darwin adquiriu capacidade para substituir as tarefas realizadas pelo oficial de ligação com as Forças Armadas e colaboração nas acções humanitárias na Austrália, dou por terminada a missão do tenente-coronel da Força Aérea [nome] a partir de 15 de Janeiro de 2000.
 
 29 de Dezembro de 1999. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Hospital de Magalhães Lemos - 1;
 
 Hospital Geral de Santo António - 1;
 
-Hospital Central e Especializado de Crianças Maria Pia - 1;
+Hospital Central e Especializado de Crianças [nome] - 1;
 
 Unidade Local de Saúde de Matosinhos - 1;
 
@@ -166,17 +168,17 @@ i) Início do curso - 2 de Maio de 2005.
 
 Efectivos:
 
-Bárbara Pereira Gomes, professora-coordenadora - presidente.
+[nome], professora-coordenadora - presidente.
 
-Maria José Vilas Boas Soares de Campos, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Manuela Ferreira Pereira da Silva Martins, professora-coordenadora.
+[nome], professora-coordenadora.
 
 Suplentes:
 
-Cândida Assunção Santos Pinto, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Luísa Maria da Costa Andrade, assistente do 1.º triénio.
+[nome], assistente do 1.º triénio.
 
 13 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem Cidade do Porto.
 

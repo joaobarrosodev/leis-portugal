@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1946/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 18 de Outubro de 2000:
 
-Eduardo Manuel Silva Pinho - nomeado, provisoriamente, precedendo concurso externo, auxiliar de apoio e vigilância, para o lugar do quadro de pessoal deste Hospital, em regime de tempo completo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, provisoriamente, precedendo concurso externo, auxiliar de apoio e vigilância, para o lugar do quadro de pessoal deste Hospital, em regime de tempo completo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Outubro de 2000. - O Director, Carlos Manuel Pinto Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 912/2022
 
-Por ter sido detetado um lapso no âmbito do [Despacho n.º 22/2022](https://diariodarepublica.pt/dr/detalhe/despacho/22-2022-176887979), publicado no Diário da República, 2.ª serie, n.º 1, de 3 de janeiro de 2022, referente à listagem de trabalhadores aos quais foram autorizados a consolidação da mobilidade nos respetivos postos de trabalho, procede-se à retificação do mesmo, devendo ser dado sem efeito a mobilidade da médica Dr.ª Alexandra Paula Rodrigues Luz Silva Santos no ACES do Grande Porto I - Santo Tirso/Trofa.
+Por ter sido detetado um lapso no âmbito do [Despacho n.º 22/2022](https://diariodarepublica.pt/dr/detalhe/despacho/22-2022-176887979), publicado no Diário da República, 2.ª serie, n.º 1, de 3 de janeiro de 2022, referente à listagem de trabalhadores aos quais foram autorizados a consolidação da mobilidade nos respetivos postos de trabalho, procede-se à retificação do mesmo, devendo ser dado sem efeito a mobilidade da médica Dr.ª [nome] no ACES do Grande Porto I - Santo Tirso/Trofa.
 
 25 de outubro de 2022. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1089/2024/2
 
-Torna-se público que o [Aviso n.º 27201/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27201-2024-898867450), publicado no Diário da República, 2.ª série, n.º 235, de 4 de dezembro de 2024, foi publicado com erros e omissão de nomes das trabalhadoras, pelo que vimos pelo presente proceder à sua retificação. Onde se lê «com as seguintes trabalhadoras, Andreia Moreira de Almeida, Elisabete dos Prazeres Teixeira Vieira Carvalho, Sandra Juliana Patrícia da Silva Mendes da Rocha, Eliana Raquel da Silva Mendes da Rocha, Sónia Raquel Ferrás da Silva,» deve ler-se «com as seguintes trabalhadoras, Andreia Moreira de Almeida, Cátia Manuela Monteiro da Costa, Eliana Raquel da Silva Mendes, Elisabete dos Prazeres Teixeira Vieira Carvalho, Juliana Patricia Silva Mendes da Rocha, Marina Cristina Moreira Alves, Sandra Marina Nunes Moreira Barbosa, Sónia Raquel Ferrás da Silva».
+Torna-se público que o [Aviso n.º 27201/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27201-2024-898867450), publicado no Diário da República, 2.ª série, n.º 235, de 4 de dezembro de 2024, foi publicado com erros e omissão de nomes das trabalhadoras, pelo que vimos pelo presente proceder à sua retificação. Onde se lê «com as seguintes trabalhadoras, [nome], [nome], [nome], [nome], [nome],» deve ler-se «com as seguintes trabalhadoras, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome]».
 
 6 de dezembro de 2024. - O Presidente da Câmara Municipal, Alexandre Almeida, Dr.
 

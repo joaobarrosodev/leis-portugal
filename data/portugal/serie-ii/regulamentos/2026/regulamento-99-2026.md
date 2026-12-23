@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ d) Pessoas singulares que se relacionem com o Município de Ferreira do Zêzere.
 
 ###### Artigo 3.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento é o Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do site https://cm-ferreiradozezere.pt/, via email: geral@cm-ferreiradozezere.pt, telefone: +351 249 360 150, e ainda presencialmente.
+O responsável pelo tratamento é o Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do site https://cm-ferreiradozezere.pt/, via email: geral@cm-ferreiradozezere.pt, telefone: +[número], e ainda presencialmente.
 
 ###### Artigo 4.º — Encarregado de Proteção de Dados
 
@@ -1136,9 +1138,9 @@ Direitos que pode exercer (assinalar):
 
 Informações e direitos sobre o tratamento de dados pessoais neste procedimento:
 
-Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente no horário de atendimento.
+Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente no horário de atendimento.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: O exercício pelo titular dos dados dos direitos e pelo responsável do tratamento das obrigações previstas na legislação de proteção de dados pessoais.
 
@@ -1258,9 +1260,9 @@ O(A) Funcionário(a),
 
 ## ANEXO I - C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente no horário de atendimento.
+Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente no horário de atendimento.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1408,9 +1410,9 @@ Contactos eletrónicos com o Município: Os contactos eletrónicos com o Municí
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas atribuições legais.
 
-Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente no horário de atendimento.
+Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente no horário de atendimento.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimentos dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1442,9 +1444,9 @@ O(A) Titular,
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, no caso da videovigilância todas as pessoas singulares cujas imagens sejam captadas.
 
-Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente no horário de atendimento.
+Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente no horário de atendimento.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de proteção de pessoas e bens.
 
@@ -1472,9 +1474,9 @@ O(A) Titular,
 
 ## ANEXO II - A — Cláusula genérica
 
-Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente no horário de atendimento.
+Responsável pelo tratamento dos dados: Município de Ferreira do Zêzere, sita na Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do website: https://cm-ferreiradozezere.pt/ ou email: geral@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente no horário de atendimento.
 
-Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +351 249 360 150 ou presencialmente na morada indicada.
+Encarregado de proteção de dados: Encarregado de Proteção de Dados do Município de Ferreira do Zêzere, sita Praça Dias Ferreira, 38, 2240-341 Ferreira do Zêzere, contactável através do email: dpo@cm-ferreiradozezere.pt ou telefone: +[número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimentos dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1107/2004
 
-Deliberação n.º 1107/2004. - No uso da faculdade que me é conferida pelo n.º 2 do artigo 7.º do [Decreto-Lei n.º 336/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1993-651701), de 29 de Setembro, e pelo artigo 4.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho, e em complemento do despacho n.º 12 601/2002 (2.ª série), delego na Dr.ª Graciela Lopes Valente Simões, assistente graduada da carreira médica de saúde pública, adjunta do delegado regional de saúde para a Sub-Região de Saúde de Lisboa, as seguintes competências, no âmbito da Sub-Região de Saúde de Lisboa:
+Deliberação n.º 1107/2004. - No uso da faculdade que me é conferida pelo n.º 2 do artigo 7.º do [Decreto-Lei n.º 336/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1993-651701), de 29 de Setembro, e pelo artigo 4.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho, e em complemento do despacho n.º 12 601/2002 (2.ª série), delego na Dr.ª [nome], assistente graduada da carreira médica de saúde pública, adjunta do delegado regional de saúde para a Sub-Região de Saúde de Lisboa, as seguintes competências, no âmbito da Sub-Região de Saúde de Lisboa:
 
 De natureza específica:
 

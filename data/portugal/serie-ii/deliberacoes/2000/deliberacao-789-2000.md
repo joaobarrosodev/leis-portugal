@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 789/2000
 
-Deliberação n.º 789/2000. - Delegações e subdelegações de competências. - No uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração concede à administradora-delegada engenheira Maria Alice Azinheiro da Costa Capucho as seguintes delegações, subdelegações e autorizações:
+Deliberação n.º 789/2000. - Delegações e subdelegações de competências. - No uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração concede à administradora-delegada engenheira [nome] as seguintes delegações, subdelegações e autorizações:
 
 1 - Por delegação:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 266/2000 (2.ª série)
 
-Edital n.º 266/2000 (2.ª série). - O Doutor Carlos Manuel Gaspar Leitão, juiz desembargador presidente do Tribunal da Relação de Coimbra e da Comissão de Elaboração das Listas de Gestores e Liquidatários deste distrito judicial, faz saber que foi fixada a data limite de 31 de Dezembro de 2000 para a recepção dos requerimentos a formular os pedidos de candidaturas para gestores e liquidatários judiciais para o ano 2001 por este distrito, nos termos dos artigos 2.º, n.º 2, e 8.º do [Decreto-Lei n.º 254/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1993-389638), de 15 de Julho, a apresentar na Repartição Administrativa do Tribunal da Relação de Coimbra.
+Edital n.º 266/2000 (2.ª série). - O Doutor [nome], juiz desembargador presidente do Tribunal da Relação de Coimbra e da Comissão de Elaboração das Listas de Gestores e Liquidatários deste distrito judicial, faz saber que foi fixada a data limite de 31 de Dezembro de 2000 para a recepção dos requerimentos a formular os pedidos de candidaturas para gestores e liquidatários judiciais para o ano 2001 por este distrito, nos termos dos artigos 2.º, n.º 2, e 8.º do [Decreto-Lei n.º 254/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1993-389638), de 15 de Julho, a apresentar na Repartição Administrativa do Tribunal da Relação de Coimbra.
 
 Mais faz saber que os gestores e liquidatários judiciais que constam das listas publicadas no Diário da República, 2.ª série, n.º 22, de 26 de Janeiro de 1996, deverão requerer a renovação da sua inscrição até à referida data de 31 de Dezembro de 2000, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma.
 

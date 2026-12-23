@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1063/2001 - AP. - Por deliberação do conselho de administração de 27 de Abril de 2001:
 
-Maria Arminda Borges da Silva Costa - nomeada precedendo concurso externo de ingresso da carreira técnica superior de saúde, assistente, ramo de laboratório, escalão 1, índice 120, do quadro de pessoal deste Hospital.
+[nome] - nomeada precedendo concurso externo de ingresso da carreira técnica superior de saúde, assistente, ramo de laboratório, escalão 1, índice 120, do quadro de pessoal deste Hospital.
 
-Maria de Fátima Saavedra Barroso - nomeada precedendo concurso externo de ingresso da carreira técnica de diagnóstico e terapêutica, técnica de 2.ª classe, área de análises clínicas e de saúde pública, escalão 1, índice 110, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse.
+[nome] - nomeada precedendo concurso externo de ingresso da carreira técnica de diagnóstico e terapêutica, técnica de 2.ª classe, área de análises clínicas e de saúde pública, escalão 1, índice 110, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

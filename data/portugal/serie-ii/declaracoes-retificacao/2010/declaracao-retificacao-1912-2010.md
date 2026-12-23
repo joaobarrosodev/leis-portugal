@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Classificação final
 
 Aprovados:
 
-Emanuel dos Santos José - 17 valores»
+[nome] - 17 valores»
 
 deve ler-se:
 
@@ -102,7 +104,7 @@ Classificação final
 
 Aprovados:
 
-Emanuel dos Santos José - 14,4 valores»
+[nome] - 14,4 valores»
 
 6 de Setembro de 2010. - A Vogal do Conselho Directivo, Maria Isabel Vicente.
 

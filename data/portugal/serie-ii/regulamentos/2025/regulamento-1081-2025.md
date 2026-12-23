@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -630,7 +632,7 @@ O residente que incorra em incumprimento, por não pagar a mensalidade, nos term
 
 ### CAPÍTULO VIII — CESSAÇÃO DO CONTRATO
 
-###### Artigo 37.º — Procedimentos na Saída da Residência
+###### Artigo 37.º — Procedimentos na [nome]
 
 1 - O residente deve informar os SASUA que vai sair da Residência, cessando o contrato celebrado com os SASUA, com a antecedência mínima de 15 dias relativamente à data de saída, tendo de desocupar o quarto que lhe foi atribuído até ao último dia do período correspondente ao pagamento efetuado e proceder à entrega do alojamento.
 
@@ -690,28 +692,28 @@ Os casos omissos e duvidosos são resolvidos pelo Reitor, ouvidos os órgãos le
 
 | Edifício | Morada | Destinatário | Blocos | N.º de quartos PMC | N.º de quartos | Tipologia | Espaço de Refeições1 | Lavandaria2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Complexo Residencial de Santiago | Campus Universitário de Santiago, 3810-193 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | Bloco A1 | 53 | 41 | Individual | 3 | 1 |
+| Complexo Residencial [nome] | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | Bloco A1 | 53 | 41 | Individual | 3 | 1 |
 | Bloco B2 |  | 44 | Individual | 1 | 1 |  |  |  |
 | Bloco B3 |  | 44 | Individual | 1 | 1 |  |  |  |
-| Estudantes 3.º ciclo | Bloco B4 |  | 20 | Individual | 1 | 1 |  |  |
-| 2 | Duplos |  |  |  |  |  |  |  |
-| Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | Bloco C5 |  | 44 | Individual | 1 | 1 |  |  |
+| Estudantes 3.º ciclo | [morada] |  | 20 | Individual | 1 | 1 |  |  |
+| 2 | [morada] |  |  |  |  |  |  |  |
+| Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | [morada] |  | 44 | Individual | 1 | 1 |  |  |
 | Bloco C6 |  | 28 | Individual | 1 | 1 |  |  |  |
 | Bloco C7 |  | 36 | Individual | 1 | 1 |  |  |  |
-| 4 | Duplos |  |  |  |  |  |  |  |
+| 4 | [morada] |  |  |  |  |  |  |  |
 | Bloco D8 |  | 38 | Individual | 1 | 1 |  |  |  |
-| 2 | Duplos |  |  |  |  |  |  |  |
-| 2 | Triplos |  |  |  |  |  |  |  |
+| 2 | [morada] |  |  |  |  |  |  |  |
+| 2 | [morada] |  |  |  |  |  |  |  |
 | Bloco D9 |  | 44 | Individual | 1 | 1 |  |  |  |
 | Bloco D10 |  | 44 | Individual | 1 | 1 |  |  |  |
 | Bloco D11 |  | 44 | Individual | 1 | 1 |  |  |  |
 |  |  |  | Bloco E12 |  | 44 | Individual | 1 | 1 |
 | Bloco E13 |  | 44 | Individual | 1 | 1 |  |  |  |
 | Bloco E14 |  | 44 | Individual | 1 | 1 |  |  |  |
-| Estudantes de 3.º ciclo, docentes, TAG e convidados | Bloco 10A |  | 2 | Duplo | 1 | 1 |  |  |
-| Complexo Residencial do Crasto | Campus Universitário de Santiago, Agra do Crasto, 3810-193 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | R2.1A | 1 | 12 | Individual | 1 | 1 |
+| Estudantes de 3.º ciclo, docentes, TAG e convidados | [morada] |  | 2 | Duplo | 1 | 1 |  |  |
+| Complexo Residencial do Crasto | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | R2.1A | 1 | 12 | Individual | 1 | 1 |
 |  | 4 | Duplo |  |  |  |  |  |  |
-|  | R2.1B |  | 16 | Individual | 1 | 1 |  |  |
+|  | [número] |  | 16 | Individual | 1 | 1 |  |  |
 |  |  |  | R2.2A | 1 | 16 | Individual | 1 | 1 |
 |  |  |  | R2.2B |  | 16 | Individual | 1 | 1 |
 |  |  |  | R3.1A | 1 | 16 | Individual | 1 | 1 |
@@ -724,37 +726,37 @@ Os casos omissos e duvidosos são resolvidos pelo Reitor, ouvidos os órgãos le
 |  |  |  | R3.4B | 1 | 16 | Individual | 1 | 1 |
 |  |  |  | R3.TopoA | 1 | 16 | Individual | 1 | 1 |
 |  |  |  | R3.TopoB | 1 | 16 | Individual | 1 | 1 |
-| Residência de Santiago | Praceta Urbanização de Santiago, Bloco D, n.º 3, 3810-144 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 14 | Individual | 7 | 1 |
+| Residência de Santiago | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 14 | Individual | 7 | 1 |
 | -- |  | 20 | Duplo |  |  |  |  |  |
-| Residência Lourenço Peixinho | Avenida Dr. Lourenço Peixinho, n.º 54.º - 6.º Andar, 3800-159 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 3 | Individual | 1 | 1 |
+| Residência [nome] | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 3 | Individual | 1 | 1 |
 | -- |  | 2 | Duplo |  |  |  |  |  |
 | -- |  | 2 | Triplo |  |  |  |  |  |
 | -- |  | 1 | Estúdio 4 |  |  |  |  |  |
-| Residência Mário Sacramento 145 | Rua Mário Sacramento, n.º 145, 3810-106 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 18 | Duplo | 6 | 1 |
+| Residência [nome] 145 | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 18 | Duplo | 6 | 1 |
 | -- |  | 6 | Triplo |  |  |  |  |  |
 | Estudantes de 3.º ciclo | -- |  | 1 | T3 | 1 |  |  |  |
-| Residência Mário Sacramento 62 | Rua Mário Sacramento, n.º 62, 3810-106 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 6 | Individual | 6 | 1 |
+| Residência [nome] 62 | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 6 | Individual | 6 | 1 |
 | -- |  | 24 | Duplo |  |  |  |  |  |
 | Estudantes de 3.º ciclo | -- |  | 1 | T3 | 1 |  |  |  |
-| Residência Casa dos Oficiais | Rua Comandante Pinho e Freitas, n.º 11, 3750-127 Águeda | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | A |  | 1 | Individual | 4 | 1 |
-|  | 15 | Duplo |  |  |  |  |  |  |
+| Residência Casa dos Oficiais | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | A |  | 1 | Individual | 4 | 1 |
+|  | [número] | Duplo |  |  |  |  |  |  |
 |  |  | B |  | 16 | Duplo | 4 |  |  |
-| Residência Casa das 5 Bicas | Rua de São Sebastião, n.º 2, 3810-187 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 1 | Individual | -- | -- |
+| Residência Casa das 5 Bicas | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 1 | Individual | -- | -- |
 |  | 5 | Duplo |  |  |  |  |  |  |
 |  | 1 | Triplo |  |  |  |  |  |  |
-| Residência Aires Barbosa | Rua Aires Barbosa, n.º 67, R/C Direito, 3810-042 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 6 | Individual | 1 | 1 |
-| Residência Aquilino Ribeiro | Rua Aquilino Ribeiro, n.º 8, 2.º Direito, 3810-047 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 2 | Individual | 1 | 1 |
-| Residência Aviação Naval | Rua da Aviação Naval, n.º 7, R/C Direito Trás, 3810-055 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 1 | Individual | 1 | 1 |
+| Residência [nome] | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 6 | Individual | 1 | 1 |
+| Residência Aquilino Ribeiro | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 2 | Individual | 1 | 1 |
+| Residência Aviação Naval | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 1 | Individual | 1 | 1 |
 |  | 1 | Duplo |  |  |  |  |  |  |
-| Residência Calouste Gulbenkian | Rua Calouste Gulbenkian, n.º 26, 3810-074 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados |  | 7 | 19 | T0 | 26 | 1 |
+| Residência Calouste Gulbenkian | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados |  | 7 | 19 | T0 | 26 | 1 |
 | 1 | 5 | T1 | 6 |  |  |  |  |  |
-| Residência de Espinho | Rua de Espinho, n.º 18, 1.º F, 3810-111 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 3 | Individual | 1 | 1 |
-| Residência Travessa do Dispensário | Travessa do Dispensário, n.º 15, 2.º Andar, 3800-140 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 3 | Individual | 1 | 1 |
+| Residência de Espinho | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 3 | Individual | 1 | 1 |
+| Residência Travessa do Dispensário | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 3 | Individual | 1 | 1 |
 |  | 1 | Duplo |  |  |  |  |  |  |
-| Residência de São Martinho | Rua de São Martinho, n.º 53, R/C A, 3810-185 Aveiro | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 3 | Duplo | 1 | 1 |
+| Residência de São Martinho | [morada] | Estudantes 1.º e 2.º ciclos, mestrado integrado ou CTeSP | -- |  | 3 | Duplo | 1 | 1 |
 | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 1 | Individual | 1 | 1 |  |  |
-| 1 | Duplo |  |  |  |  |  |  |  |
-| Residência da Ria | Rua da Pega, n.º 59, 3810-164 Aveiro | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 4 | Individual | 1 | 1 |
+| 1 | [morada] |  |  |  |  |  |  |  |
+| Residência da Ria | [morada] | Estudantes de 3.º ciclo, docentes, TAG e convidados | -- |  | 4 | Individual | 1 | 1 |
 
 1 O espaço de refeições está equipado com placa, forno, frigorífico e micro-ondas.
 

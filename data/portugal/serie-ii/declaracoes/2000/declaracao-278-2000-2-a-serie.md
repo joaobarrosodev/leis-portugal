@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Declaração n.º 278/2000 (2.ª série). - Nos termos do artigo 3.º do [Decret
 
 Escola Desportiva Limiana (EDL), com sede em Ponte de Lima;
 
-Ginásio Clube de Tomar - Associação Gímnica de Trampolins e Desportos Acrobáticos, com sede em Tomar;
+Ginásio Clube de Tomar - Associação [nome], com sede em Tomar;
 
 Juventude Clube Aljezurense, com sede em Aljezur;
 
@@ -100,6 +102,6 @@ Sport Clube da Régua, com sede em Peso da Régua;
 
 Tramagal Sport União, com sede no Tramagal, Abrantes;
 
-Vitória Sport Clube de Barcelinhos, com sede em Barcelinhos, Barcelos.
+[nome] Clube de Barcelinhos, com sede em Barcelinhos, Barcelos.
 
 16 de Agosto de 2000. - O Secretário-Geral, Alexandre Figueiredo.

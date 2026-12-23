@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 5.º» entre os artigos 7.º e 9.º; usado o 8.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ Doenças Auto-Imunes Sistémicas ... 2/15
 
 Auto-Imunidade ... 2/15
 
-Citopénias Auto-Imunes ... 2/15
+[nome] ... 2/15
 
 Imunologia Tumoral ... 2/15
 
@@ -225,7 +227,7 @@ Reacções Medicamentosas ... 1/7,5
 
 Hepatites Medicamentosas ... 0,5/3,5
 
-Síndromes Imunoproliferativos ... 1/7
+[nome] ... 1/7
 
 Métodos Laboratoriais em Alergologia ... 1,5/10,5
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 120/2006. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 23 de Janeiro de 2006:
 
-Dr. Abel Ferreira Atanásio, juiz conselheiro, presidente dos Tribunais Administrativos e Fiscais de Loures e de Leiria - designado para exercer também as funções de presidente do Tribunal Administrativo e Fiscal de Castelo Branco.
+Dr. [nome], juiz conselheiro, presidente dos Tribunais Administrativos e Fiscais de Loures e de Leiria - designado para exercer também as funções de presidente do Tribunal Administrativo e Fiscal de Castelo Branco.
 
-Dr. Jorge Manuel Lopes de Sousa, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - designado para exercer funções de presidente do Tribunal Administrativo e Fiscal de Braga, continuando, porém, a integrar a referida Secção, de que é titular.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - designado para exercer funções de presidente do Tribunal Administrativo e Fiscal de Braga, continuando, porém, a integrar a referida Secção, de que é titular.
 
-Dr. António Políbio Ferreira Henriques, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - designado para exercer as funções de presidente do Tribunal Administrativo e Fiscal de Coimbra, continuando, porém, a integrar a referida Secção, de que é titular.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - designado para exercer as funções de presidente do Tribunal Administrativo e Fiscal de Coimbra, continuando, porém, a integrar a referida Secção, de que é titular.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

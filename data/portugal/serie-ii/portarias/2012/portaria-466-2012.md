@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1897999:por
 title: Portaria n.º 466/2012
 short_title: null
-summary: Classifica como monumento de interesse público a Torre de Aguiar de Sousa, também designada Torre de Sousa ou Castelo
-  de Aguiar de Sousa, no lugar da Vila, freguesia de Aguiar de Sousa, concelho de Paredes, distrito do Porto, e procede à
-  fixação da respetiva zona especial de proteção
+summary: Classifica como monumento de interesse público a [nome], também designada Torre de Sousa ou Castelo de Aguiar de
+  Sousa, no lugar da Vila, freguesia de Aguiar de Sousa, concelho de Paredes, distrito do Porto, e procede à fixação da respetiva
+  zona especial de proteção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 # Portaria n.º 466/2012
 
-A Torre de Aguiar de Sousa é a parte remanescente do castelo homónimo, construído no século x numa elevação sobranceira ao rio Sousa. Palco de disputas constantes entre tropas cristãs e muçulmanas durante a Reconquista Cristã, devido ao seu posicionamento geoestratégico, esta fortaleza tornou-se, depois da segunda metade do século xi, uma peça fundamental na rede defensiva do Julgado de Aguiar de Sousa, um dos mais poderosos da região de Entre Douro e Minho.
+A [nome] é a parte remanescente do castelo homónimo, construído no século x numa elevação sobranceira ao rio [nome]. Palco de disputas constantes entre tropas cristãs e muçulmanas durante a [nome], devido ao seu posicionamento geoestratégico, esta fortaleza tornou-se, depois da segunda metade do século xi, uma peça fundamental na rede defensiva do Julgado de Aguiar de Sousa, um dos mais poderosos da região de Entre Douro e Minho.
 
 Implantada num local de difícil acesso, que revela as preocupações defensivas dos seus edificadores, a torre de planta quadrangular é o que subsiste da estrutura fortificada medieval, ladeada por restos de um contorno de muralha de forma oval. Atualmente, a torre está integrada na Rota do Românico do Vale do Sousa.
 
-A classificação da Torre de Aguiar de Sousa reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: testemunho notável de vivências e factos históricos, valor técnico e conceção arquitetónica.
+A classificação da [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: testemunho notável de vivências e factos históricos, valor técnico e conceção arquitetónica.
 
 A zona especial de proteção (ZEP) teve em consideração o entorno paisagístico, que inclui entre outros elementos vernáculos um conjunto de moinhos de água cuja fundação está certamente relacionada com o próprio castelo.
 
@@ -115,7 +117,7 @@ Sob proposta dos serviços competentes, nos termos do disposto nos artigos 15.º
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Torre de Aguiar de Sousa, também designada Torre de Sousa ou Castelo de Aguiar de Sousa, no lugar da Vila, freguesia de Aguiar de Sousa, concelho de Paredes, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a [nome], também designada Torre de Sousa ou Castelo de Aguiar de Sousa, no lugar da Vila, freguesia de Aguiar de Sousa, concelho de Paredes, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

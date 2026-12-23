@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 29 de Janeiro de 2008:
 
-Maria Josefa Guedes da Costa, Maria José da Costa Martins Leocádio, Maria Emília de Oliveira Carvalho, Maria Augusta Pereira Ribeiro, Maria Adelaide Cerqueira Coelho Correia, Sandra Maria da Costa Fernandes, Júlia Peixoto Amorim, Sónia de Jesus Pereira da Cunha e Alexandra Maria Pereira Machado e Silva - nomeadas provisoriamente, precedendo concurso, na categoria de auxiliar de acção médica, escalão 1, índice 142, da carreira de pessoal dos serviços gerais do quadro de pessoal deste Hospital.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeadas provisoriamente, precedendo concurso, na categoria de auxiliar de acção médica, escalão 1, índice 142, da carreira de pessoal dos serviços gerais do quadro de pessoal deste Hospital.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

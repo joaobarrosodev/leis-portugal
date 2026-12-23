@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1190/2000
 
-Deliberação n.º 1190/2000. - O conselho de administração do Hospital da Senhora da Oliveira - Guimarães delega as suas competências próprias e delegadas durante o período de ausência para férias de 28 de Julho a 17 de Agosto de 2000, no administrador-delegado, Dr. Luís Gonzaga Machado Ferreira, que foi colocado neste Hospital por despacho da Ministra da Saúde de 6 de Julho de 2000.
+Deliberação n.º 1190/2000. - O conselho de administração do Hospital da Senhora da Oliveira - Guimarães delega as suas competências próprias e delegadas durante o período de ausência para férias de 28 de Julho a 17 de Agosto de 2000, no administrador-delegado, Dr. [nome], que foi colocado neste Hospital por despacho da Ministra da Saúde de 6 de Julho de 2000.
 
 A presente deliberação ratifica todos os actos entretanto praticados no âmbito das suas competências próprias e delegadas.
 

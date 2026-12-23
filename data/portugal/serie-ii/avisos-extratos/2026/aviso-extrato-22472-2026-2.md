@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Lista unitária de ordenação final do concurso de técnico superior - Psicólo
 
 Nos termos do disposto no n.º 4 do artigo 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que a lista de ordenação final dos candidatos ao procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Rio Novo do Príncipe, Cacia, Aveiro, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior - Psicólogo(a), aberto pelo Aviso n.º 1/2026, publicitado na Bolsa de Emprego Público sob o código de oferta OE202606/1213, homologada por despacho do Diretor do Agrupamento de Escolas Rio Novo do Príncipe, Cacia, Aveiro de 07 de agosto de 2026, se encontra afixada em local visível e público das instalações da escola sede do Agrupamento de Escolas Rio Novo do Príncipe, Cacia, Aveiro e disponibilizada na respetiva página eletrónica, em https://www.aernpcacia.edu.pt/.
 
-8 de setembro de 2026. - O Diretor do Agrupamento de Escolas Rio Novo do Príncipe, Cacia - Aveiro, José Eugénio Santos Pereira Bartolomeu.
+8 de setembro de 2026. - O Diretor do Agrupamento de Escolas Rio Novo do Príncipe, Cacia - Aveiro, [nome].
 
 320040644

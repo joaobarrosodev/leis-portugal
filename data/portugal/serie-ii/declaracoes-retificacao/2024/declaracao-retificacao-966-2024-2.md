@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,9 +159,9 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio de 20
 | Viseu | Vouzela | Irmandade da Santa Casa da Misericórdia de Vouzela | UMDR | 11 | 94 168,14 € | 93 910,85 € | 93 910,85 € | 319 503,36 € | 318 630,40 € | 318 630,40 € |
 | Coimbra | Montemor-o-Velho | Detalhe Total - Unipessoal, L.da | UMDR | 30 | 256 822,20 € | 256 120,50 € | 256 120,50 € | 871 372,80 € | 868 992,00 € | 868 992,00 € |
 | Coimbra | Cantanhede | Centro Cívico Polivalente O Emigrante da Camarneira | ULDM | 42 | 692 969,76 € | 691 076,40 € | 691 076,40 € | 590 284,80 € | 588 672,00 € | 588 672,00 € |
-| Coimbra | Coimbra | Caritas Diocesana de Coimbra | ULDM | 37 | 610 473,36 € | 608 805,40 € | 608 805,40 € | 520 012,80 € | 518 592,00 € | 518 592,00 € |
+| Coimbra | Coimbra | [nome] | ULDM | 37 | 610 473,36 € | 608 805,40 € | 608 805,40 € | 520 012,80 € | 518 592,00 € | 518 592,00 € |
 | Guarda | Vila Nova de Foz Côa | Centro Social e Paroquial de Freixo de Numão | ULDM | 15 | 247 489,20 € | 246 813,00 € | 246 813,00 € | 210 816,00 € | 210 240,00 € | 210 240,00 € |
-| Coimbra | Coimbra | Cáritas Diocesana de Coimbra - Farol | ULDM | 14 | 230 989,92 € | 230 358,80 € | 230 358,80 € | 196 761,60 € | 196 224,00 € | 196 224,00 € |
+| Coimbra | Coimbra | [nome] - Farol | ULDM | 14 | 230 989,92 € | 230 358,80 € | 230 358,80 € | 196 761,60 € | 196 224,00 € | 196 224,00 € |
 | Coimbra | Miranda do Corvo | Fundação ADFP - Assistência, Desenvolvimento e Formação Profissional | ULDM | 36 | 593 974,08 € | 592 351,20 € | 592 351,20 € | 505 958,40 € | 504 576,00 € | 504 576,00 € |
 | Coimbra | Vila Nova de Poiares | Irmandade de Nossa Senhora das Necessidades da Santa Casa da Misericórdia de Vila Nova de Poiares | ULDM | 55 | 907 460,40 € | 904 981,00 € | 904 981,00 € | 772 992,00 € | 770 880,00 € | 770 880,00 € |
 | Coimbra | Coimbra | PROPRIARMONIA - Unipessoal, L.da | ULDM | 42 | 692 969,76 € | 691 076,40 € | 691 076,40 € | 590 284,80 € | 588 672,00 € | 588 672,00 € |
@@ -199,7 +201,7 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio de 20
 | Évora | Mora | SCM Mora | ULDM | 19 | 313 486,32 € | 312 629,80 € | 312 629,80 € | 267 033,60 € | 266 304,00 € | 266 304,00 € |
 | Portalegre | Ponte de Sor | SCM Ponte de Sor | ULDM | 29 | 478 479,12 € | 477 171,80 € | 477 171,80 € | 407 577,60 € | 406 464,00 € | 406 464,00 € |
 | Faro | Tavira | Cruz Vermelha Portuguesa - Centro Humanitário de Tavira | UMDR | 20 | 171 214,80 € | 170 747,00 € | 170 747,00 € | 580 915,20 € | 579 328,00 € | 579 328,00 € |
-| Faro | Albufeira | CS Albufeira - Fundação António Silva Leal | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
+| Faro | Albufeira | CS Albufeira - Fundação [nome] | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
 | Faro | Silves | SCM Silves | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
 | Faro | Vila Real de Santo António | SCM Vila Real de Santo António | ULDM | 18 | 296 987,04 € | 296 175,60 € | 296 175,60 € | 252 979,20 € | 252 288,00 € | 252 288,00 € |
 

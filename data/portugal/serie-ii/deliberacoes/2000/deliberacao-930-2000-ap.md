@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 930/2000 - AP. - Por deliberação do conselho de administra�
 
 Nomeadas, definitivamente, precedidas de concurso, no lugar de assistente de radiologia, da Clínica Oncológica VII, da carreira médica hospitalar, em regime de dedicação exclusiva, com 42 horas semanais, e tempo completo com 35 horas semanais, do quadro de pessoal deste Centro:
 
-Carla Maria Ferreira Lopes Castro - dedicação exclusiva, 42 horas.
+[nome] - dedicação exclusiva, 42 horas.
 
-Isabel Maria Barreto Ascensão Azevedo - dedicação exclusiva, 42 horas.
+[nome] - dedicação exclusiva, 42 horas.
 
-Julieta do Carmo Marques Gonçalves - tempo completo, 35 horas.
+[nome] - tempo completo, 35 horas.
 
-Maria da Graça de Pinho Fonseca - tempo completo, 35 horas.
+[nome] - tempo completo, 35 horas.
 
-Maria de Lurdes Fernandes Alves Vendeira - dedicação exclusiva, 42 horas.
+[nome] - dedicação exclusiva, 42 horas.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

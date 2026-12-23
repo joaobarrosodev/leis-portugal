@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -432,9 +434,9 @@ Dr. Sérgio Humberto Rocha Ávila, Vice-Presidente do Governo Regional dos Açor
 
 Eng.º Luís Nuno da Ponte Neto de Viveiros, Secretário Regional da Agricultura e Ambiente.
 
-Eng.º Hugo Miguel Ferreira Pacheco, e Sr. António Fernando Silva Goulart Costa, Conselho de Administração da ERSARA, Entidade Reguladora dos Serviços de Águas e Resíduos dos Açores.
+Eng.º [nome], e Sr. [nome], Conselho de Administração da ERSARA, Entidade Reguladora dos Serviços de Águas e Resíduos dos Açores.
 
-Pela associação sindical, Sr. Luís Carlos de Sousa Amaral, na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+Pela associação sindical, Sr. [nome], na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 09 de janeiro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 4/2015, a fls. 33 do livro n.º 1.
 

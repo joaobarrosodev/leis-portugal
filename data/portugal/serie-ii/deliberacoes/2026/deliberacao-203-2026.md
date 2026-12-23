@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1062753079:por
 title: Deliberação n.º 203/2026
 short_title: null
-summary: Designação da bacharela Carla Cristina Silva Marques como coordenadora da Unidade de Desenho e Otimização de Processos
-  que integra o secretariado técnico da Autoridade de Gestão do Programa Temático Demografia, Qualificações e Inclusão (PESSOAS
-  2030).
+summary: Designação da bacharela [nome] como coordenadora da Unidade de Desenho e Otimização de Processos que integra o secretariado
+  técnico da Autoridade de Gestão do Programa Temático Demografia, Qualificações e Inclusão (PESSOAS 2030).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +112,7 @@ Nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](h
 
 Em virtude da necessidade de reforçar o secretariado técnico do PESSOAS 2030, a Comissão Diretiva do PESSOAS 2030, em reunião realizada a 20/02/2026, ao abrigo da competência prevista no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, e da alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, ambos na sua atual redação, delibera o seguinte:
 
-a) Designar a bacharela Carla Cristina Silva Marques, coordenadora da Unidade de Desenho e Otimização de Processos, em comissão de serviço;
+a) Designar a bacharela [nome], coordenadora da Unidade de Desenho e Otimização de Processos, em comissão de serviço;
 
 b) A designação a que se refere o número anterior fundamenta-se na experiência profissional, aptidão e competência técnica da designada para o exercício de funções no respetivo cargo, conforme comprova a nota curricular publicada em anexo à presente deliberação;
 
@@ -121,34 +122,10 @@ d) A presente deliberação produz efeitos a 17 de fevereiro de 2026.
 
 Visto e aprovado em 20 de fevereiro de 2026
 
-23 de fevereiro de 2026. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, Ana Coelho.
+23 de fevereiro de 2026. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, [nome].
 
 ## ANEXO — Nota curricular
 
-1 - Dados Pessoais
-
-Nome: Carla Cristina da Silva Marques
-
-Data de nascimento: [data]
-
-2 - Habilitações académicas
-
-2014 - Programa de Formação em Gestão Pública - FORGEP do INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
-
-1990-1995 - Bacharelato em Engenharia de Produção Agrícola da Escola Superior Agrária do Instituto Politécnico de Castelo Branco.
-
-3 - Experiência Profissional
-
-De julho de 2023 a fevereiro 2026: Secretária Técnica da Unidade de Encerramento 1 do Programa Demografia, Qualificação e Inclusão do PT2030 (2021-2027);
-
-De junho de 2015 a junho de 2023: Secretária Técnica da Unidade de Gestão Operacional I - Formação do Programa Operacional da Inclusão Social e Emprego do PT2020 (2014-2020);
-
-De fevereiro de 2009 a maio de 2015: Coordenadora de Equipa de Projeto para a Área da Qualificação Inicial da Unidade de Análise I do Programa Operacional do Potencial Humano (POPH) do QREN (2007-2013);
-
-De fevereiro de 2006 a janeiro de 2009: Chefe de projeto da estrutura de apoio técnico da Intervenção Operacional da Educação - PRODEP III do QCA III (2000-2006);
-
-De janeiro de 2001 a janeiro de 2006: Técnica da Estrutura de Apoio Técnico Nacional da Intervenção Operacional da Educação - PRODEP III do QCA III (2000-2006);
-
-De setembro de 1995 a dezembro de 2000: Técnica da Unidade de Gestão do Subprograma 1 - Educação (PRODEP II) do QCA II (1994-1999).
+[…]
 
 319967928

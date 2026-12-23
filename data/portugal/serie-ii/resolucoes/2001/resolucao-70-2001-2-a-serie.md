@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Nos termos do disposto no artigo 7.º dos respectivos Estatutos, aprovados pelo 
 
 Assim, ao abrigo do disposto nos artigos 2.º e 5.º do Estatuto dos Gestores Públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro, e nos termos do disposto na alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia, resolve:
 
-1 - Nomear presidente do conselho de administração do IPQ o engenheiro Carlos Joaquim de Carvalho Ganopa.
+1 - Nomear presidente do conselho de administração do IPQ o engenheiro [nome].
 
-2 - Nomear vogal do conselho de administração do IPQ o Prof. Doutor Carlos Alberto Nieto de Castro.
+2 - Nomear vogal do conselho de administração do IPQ o Prof. [nome].
 
-3 - Nomear vogal do conselho de administração do IPQ o Dr. Pedro Jesus da Silva de Pina Manique.
+3 - Nomear vogal do conselho de administração do IPQ o Dr. [nome].
 
 4 - A presente resolução entra em vigor no dia imediatamente a seguir ao da sua publicação.
 

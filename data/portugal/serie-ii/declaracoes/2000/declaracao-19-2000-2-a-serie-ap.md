@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 19/2000 (2.ª série) - AP
 
-Declaração n.º 19/2000 (2.ª série) - AP. - Para os devidos efeitos se publica que, em virtude de Maria Cristina Sampaio Lino, ter apresentado desistência do lugar de assistente de obstetrícia da carreira médica hospitalar, em cujo concurso institucional interno geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 196, de 23 de Agosto de 1999, ficou classificada em 6.º lugar, é a mesma retirada da lista de classificação final.
+Declaração n.º 19/2000 (2.ª série) - AP. - Para os devidos efeitos se publica que, em virtude de [nome], ter apresentado desistência do lugar de assistente de obstetrícia da carreira médica hospitalar, em cujo concurso institucional interno geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 196, de 23 de Agosto de 1999, ficou classificada em 6.º lugar, é a mesma retirada da lista de classificação final.
 
 19 de Junho de 2000. - O Administrador-Delegado, Lino Henrique Soares Mesquita Machado.

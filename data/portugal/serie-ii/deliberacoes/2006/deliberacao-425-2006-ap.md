@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 425/2006 - AP. - Por deliberação de 15 de Março de 2006 do conselho de administração do Hospital do Litoral Alentejano:
 
-Maria Luísa Pinheiro Caldeira, enfermeira graduada do quadro de pessoal do Hospital de Curry Cabral, em comisão de serviço extraordinária no Hospital do Litoral Alentejano - nomeada responsável da formação em serviço de medicina - ala A. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Hospital de Curry Cabral, em comisão de serviço extraordinária no Hospital do Litoral Alentejano - nomeada responsável da formação em serviço de medicina - ala A. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Março de 2006. - A Presidente do Conselho de Administração, Adelaide Belo

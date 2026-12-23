@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262962:por
 title: Portaria n.º 28/2011
 short_title: null
-summary: Promove o major TODCI (042584-C) José Manuel Alves Quintas ao posto de tenente-coronel
+summary: Promove o major TODCI ([número]) [nome] ao posto de tenente-coronel
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ Tenente-coronel:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/01/004000000/0061700617.pdf)
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI 045190-J José Carlos Miranda Lucas, verificada em 21DEZ2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI [número] [nome], verificada em 21DEZ2010.
 
 Conta a antiguidade e os efeitos administrativos desde 21DEZ2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Carlos José Tia TGEN/PILAV.
+Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante [nome]/PILAV.
 
 204128532

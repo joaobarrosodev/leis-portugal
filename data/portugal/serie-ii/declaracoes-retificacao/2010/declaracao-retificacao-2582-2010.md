@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2582/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 23166/2010, publicado no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunta chefe de finanças, de Maria Fernanda Marques de Matos Gomes, no Serviço de Finanças de Loures 4 (Secção de Cobrança), por vacatura do lugar, com efeitos a 1 de Agosto de 2010, rectifica-se que onde se lê «por vacatura do lugar» deve ler-se «por impedimento do titular do cargo».
+Por ter saído com inexactidão o aviso (extracto) n.º 23166/2010, publicado no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunta chefe de finanças, de [nome], no Serviço de Finanças de Loures 4 (Secção de Cobrança), por vacatura do lugar, com efeitos a 1 de Agosto de 2010, rectifica-se que onde se lê «por vacatura do lugar» deve ler-se «por impedimento do titular do cargo».
 
 2 de Dezembro de 2010. - A Directora de Serviços, em substituição, Ângela Santos.
 

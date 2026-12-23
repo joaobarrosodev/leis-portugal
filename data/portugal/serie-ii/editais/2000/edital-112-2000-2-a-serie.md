@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Pedro Henrique Henriques Guedes de Oliveira, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor José Rodrigues Ferreira da Rocha, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor José Carlos da Silva Neves, professor catedrático do Departamento de Electrónica e Telecomunicações da Universidade de Aveiro.
+Doutor [nome], professor catedrático do Departamento de Electrónica e Telecomunicações da Universidade de Aveiro.
 
-Doutor Augusto Afonso de Albuquerque, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Doutor Carlos Eduardo do Rego da Costa Salema, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Nélson Lemos Esteves, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Nunes Leitão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Augusto Júlio Domingues Casaca, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Afonso Manuel dos Santos Barbosa, profesor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], profesor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João José dos Santos Sentieiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

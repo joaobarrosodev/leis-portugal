@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201512013:por
 title: Portaria n.º 687/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Primeiro-Sargento Diogo Miguel Vieira Esteves
+summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Primeiro-Sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 687/2022
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o Primeiro-Sargento, MELECA, NIP 136511-J, Diogo Miguel Vieira Esteves, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos três anos, no exercício das suas funções de técnico de eletrónica na Estação Ibéria NATO (EINATO).
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o Primeiro-Sargento, MELECA, NIP [número], [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos três anos, no exercício das suas funções de técnico de eletrónica na Estação Ibéria NATO (EINATO).
 
-Ao longo de toda a sua comissão na EINATO, o Primeiro-Sargento Diogo Esteves evidenciou ser possuidor de excelente capacidade de trabalho, objetividade, bom senso e um elevado sentido de organização e análise, qualidades fundamentais no cargo de técnico de eletrónica na área «SATellite COMmunications» (SATCOM), sendo-lhe exigido um profundo conhecimento a nível das comunicações de satélite, o que garante com dignidade pessoal e profissional um desempenho de excelência.
+Ao longo de toda a sua comissão na EINATO, o Primeiro-Sargento [nome] evidenciou ser possuidor de excelente capacidade de trabalho, objetividade, bom senso e um elevado sentido de organização e análise, qualidades fundamentais no cargo de técnico de eletrónica na área «SATellite COMmunications» (SATCOM), sendo-lhe exigido um profundo conhecimento a nível das comunicações de satélite, o que garante com dignidade pessoal e profissional um desempenho de excelência.
 
 Militar extremamente metódico, cuidadoso, atento e com uma elevada capacidade de trabalho, durante toda a sua comissão foi considerado um elemento de grande valia para o planeamento e condução das diversas operações da EINATO, destacando-se as vezes que acompanhou as diversas manutenções e a disponibilidade para prestar apoio ao nível das comunicações de satélite, considerando-se assim como um militar muito voluntarioso e muito proativo.
 
 Possuidor de conhecimentos técnicos e inexcedível vontade de bem servir, constituiu-se uma referência para todos os elementos da EINATO.
 
-A conduta do Primeiro-Sargento Diogo Esteves tem representado ainda um exemplo de sã camaradagem, patenteado na forma natural como cultiva e tem mantido as suas relações pessoais promotoras de um ambiente de trabalho saudável, granjeando assim a estima, consideração, respeito, admiração e amizade de todos os que com ele privam.
+A conduta do Primeiro-Sargento [nome] tem representado ainda um exemplo de sã camaradagem, patenteado na forma natural como cultiva e tem mantido as suas relações pessoais promotoras de um ambiente de trabalho saudável, granjeando assim a estima, consideração, respeito, admiração e amizade de todos os que com ele privam.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento ao Primeiro-Sargento Diogo Esteves que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento ao Primeiro-Sargento [nome] que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao Primeiro-Sargento, MELECA, NIP 136511-J, Diogo Miguel Vieira Esteves.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao Primeiro-Sargento, MELECA, NIP [número], [nome].
 
 16 de setembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

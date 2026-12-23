@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 12632/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12632-2022-202786617), publicado no Diário da República, 2.ª série, n.º 209, de 28 de outubro de 2022, procede-se à seguinte retificação:
 
-Onde se lê «a) Presidente: Maria Cristina Coelho Carvalho Azevedo Gomes Santos e Silva - presidente da Escola Superior de Educação de Viseu» deve ler-se «a) Presidente: Eduardo Miguel Teixeira Mendonça Gouveia - presidente da Escola Superior de Tecnologia e Gestão de Viseu».
+Onde se lê «a) Presidente: [nome] - presidente da Escola Superior de Educação de Viseu» deve ler-se «a) Presidente: [nome] - presidente da Escola Superior de Tecnologia e Gestão de Viseu».
 
 28 de outubro de 2022. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

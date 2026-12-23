@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 1672/2001 - AP. - Por deliberação de 7 de Agosto de 2001 do
 
 Autorizada a passagem ao regime de horário acrescido de quarenta e duas horas semanais, ao abrigo dos artigos 54.º e 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, pelo período de um ano, prorrogável até ao limite de três anos, à seguinte enfermeira:
 
-Cármen Maria da Silva Passos Leocádio.
+[nome].
 
 9 de Agosto de 2001. - A Administradora-Delegada, Elizabete Castela.

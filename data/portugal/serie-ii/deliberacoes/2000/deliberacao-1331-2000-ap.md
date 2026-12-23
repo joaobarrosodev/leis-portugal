@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1331/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 6 de Julho de 2000:
 
-Alexandra Cristina Costa Catarino, assistente eventual de pneumologia, colocada no Hospital de Santo André - Leiria, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada definitivamente, precedendo concurso público, assistente de pneumologia da carreira médica hospitalar do quadro de pessoal do Hospital de São Teotónio - Viseu. (Isenta de visto do Tribunal de Contas.)
+[nome], assistente eventual de pneumologia, colocada no Hospital de Santo André - Leiria, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada definitivamente, precedendo concurso público, assistente de pneumologia da carreira médica hospitalar do quadro de pessoal do Hospital de São Teotónio - Viseu. (Isenta de visto do Tribunal de Contas.)
 
 10 de Julho de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

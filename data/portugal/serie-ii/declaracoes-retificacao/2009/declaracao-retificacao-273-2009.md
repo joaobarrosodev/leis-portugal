@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1122495:por
 title: Declaração de Rectificação n.º 273/2009
 short_title: null
-summary: Rectifica o despacho de Inês Cabral Barata Romano Colaço Campos no termo da data para 14 de Julho de 2008
+summary: Rectifica o despacho de [nome] no termo da data para 14 de Julho de 2008
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

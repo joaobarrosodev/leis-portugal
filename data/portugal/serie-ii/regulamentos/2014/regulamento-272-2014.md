@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ validation:
 
 # Regulamento n.º 272/2014
 
-Fernando Manuel Moreno d' Eça Braamcamp, Presidente da Junta de Freguesia de Areeiro, no uso das competências que lhe são atribuídas pela alínea a) do n.º 1 do artigo 18.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, informa que a Assembleia de Freguesia de Areeiro na sua sessão ordinária realizada em 30 de abril de 2014, sob proposta da Junta de Freguesia aprovada por unanimidade na sua reunião ordinária realizada em de 22 de abril de 2014, aprovou o Regulamento e Tabela Geral de Taxas e Preços da Freguesia de Areeiro, entrando o Regulamento em vigor quinze dias após a sua publicação na 2.ª série do Diário da República.
+[nome] d' Eça Braamcamp, Presidente da Junta de Freguesia de Areeiro, no uso das competências que lhe são atribuídas pela alínea a) do n.º 1 do artigo 18.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, informa que a Assembleia de Freguesia de Areeiro na sua sessão ordinária realizada em 30 de abril de 2014, sob proposta da Junta de Freguesia aprovada por unanimidade na sua reunião ordinária realizada em de 22 de abril de 2014, aprovou o Regulamento e Tabela Geral de Taxas e Preços da Freguesia de Areeiro, entrando o Regulamento em vigor quinze dias após a sua publicação na 2.ª série do Diário da República.
 
-3 de junho de 2014. - O Presidente da Junta de Freguesia de Areeiro, Fernando Manuel Moreno d' Eça Braamcamp.
+3 de junho de 2014. - O Presidente da Junta de Freguesia de Areeiro, [nome] d' Eça Braamcamp.
 
 ## ANEXO — Regulamento e Tabela Geral de Taxas e Preços da Freguesia de Areeiro
 

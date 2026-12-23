@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ c) Comissão: Comissão coordenadora da feira anual de outubro.
 
 1 - A Feira anual de outubro tem lugar no Parque urbano de Vila Franca de Xira, em simultâneo com o Salão de artesanato, que decorre no Pavilhão multiusos de Vila Franca de Xira.
 
-2 - O início e termo da realização da FAO, bem como o respetivo horário são definidos por meio de edital que será afixado na Loja do munícipe, sita na Praça Bartolomeu Dias, n.º 9, 2600-076 Vila Franca de Xira e nas juntas de freguesia.
+2 - O início e termo da realização da FAO, bem como o respetivo horário são definidos por meio de edital que será afixado na Loja do munícipe, sita na Praça [morada], [morada] Vila Franca de Xira e nas juntas de freguesia.
 
 3 - O recinto é vedado e vigiado, sendo o acesso público gratuito.
 

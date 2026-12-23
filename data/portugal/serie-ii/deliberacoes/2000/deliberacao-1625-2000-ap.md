@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1625/2000 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Torres Novas de 16 de Agosto de 2000:
 
-Celina das Dores Vital Pires Neto - nomeada, precedendo concurso, técnica especialista de 1.ª classe de cardiopneumologia do quadro de pessoal deste Hospital. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica especialista de 1.ª classe de cardiopneumologia do quadro de pessoal deste Hospital. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Agosto de 2000. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,25 +96,25 @@ Deliberação n.º 1526/2003 - AP. - Por deliberação de sessão de 8 de Janeir
 
 Fisioterapeutas de 2.ª classe:
 
-Anabela Soares Andrade Teixeira Alves - 9 de Janeiro de 2003.
+[nome] - 9 de Janeiro de 2003.
 
-Rita Irene Lopo Pires Barão - 9 de Janeiro de 2003.
+[nome] - 9 de Janeiro de 2003.
 
 Ortopedistas de 2.ª classe:
 
-Catarina Inês Teodoro Trindade - 9 de Janeiro de 2003.
+[nome] - 9 de Janeiro de 2003.
 
-Cláudia da Fonseca Marques - 9 de Janeiro de 2003.
+[nome] - 9 de Janeiro de 2003.
 
 Técnicos de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e de saúde pública:
 
-Alexandra dos Santos Cocharra Balugas - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
-Anabela Dantas de Lima - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
-Cláudia Sofia da Costa Patrocínio - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
-Rute Isabel Marques Moreira - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

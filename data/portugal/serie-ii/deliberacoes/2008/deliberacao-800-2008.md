@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,4 +98,4 @@ Delegar no Presidente do Conselho Superior da Magistratura, com faculdade de sub
 
 A presente deliberação produz efeitos desde 1 de Janeiro de 2008, ficando por este meio ratificado todos os actos praticados até à presente data, no âmbito dos poderes acima delegados.
 
-19 de Fevereiro de 2008. - O Presidente, Luís António Noronha Nascimento. - A Juíza-Secretária, Maria João Vasques de Sousa e Faro.
+19 de Fevereiro de 2008. - O Presidente, Luís António Noronha Nascimento. - A Juíza-Secretária, [nome].

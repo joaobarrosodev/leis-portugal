@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2254922:por
 title: Deliberação n.º 970/2009
 short_title: null
-summary: Mobilidade da assistente operacional Maria Fernanda Neto Antunes Miranda para o Centro de Saúde Fernão de Magalhães
+summary: Mobilidade da assistente operacional [nome] para o Centro de Saúde Fernão de Magalhães
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 26FEV09 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Maria Fernanda Neto Antunes Miranda, Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de Fernão de Magalhães.
+[nome], Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de Fernão de Magalhães.
 
 (Não carece de fiscalização prévia do T.C)
 

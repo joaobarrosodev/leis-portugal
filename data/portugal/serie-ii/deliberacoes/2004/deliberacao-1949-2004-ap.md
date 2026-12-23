@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1949/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Setembro de 2004:
 
-Dr. José Carlos Coelho Ferreira de Almeida - nomeado em regime de substituição para o cargo de director de serviços de saúde da Sub-Região de Saúde de Viseu, com efeitos a 9 de Julho de 2004, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro.
+Dr. [nome] - nomeado em regime de substituição para o cargo de director de serviços de saúde da Sub-Região de Saúde de Viseu, com efeitos a 9 de Julho de 2004, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro.
 
 23 de Setembro de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

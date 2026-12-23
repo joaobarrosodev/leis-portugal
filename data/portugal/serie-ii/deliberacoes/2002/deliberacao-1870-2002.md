@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,90 +90,90 @@ Ratificados os contratos de trabalho a termo certo celebrados por um período de
 
 Centro de Saúde de Amarante:
 
-Carla Alexandra Castro Teixeira - com início em 22 de Agosto de 2001.
+[nome] - com início em 22 de Agosto de 2001.
 
-Paula Alexandra Nóbrega Sales Gomes - com início em 5 de Setembro de 2001.
+[nome] - com início em 5 de Setembro de 2001.
 
 Centro de Saúde de Barão do Corvo:
 
-Marisa Isabel Pinto Marinheiro - com início em 30 de Agosto de 2001.
+[nome] - com início em 30 de Agosto de 2001.
 
 Centro de Saúde da Boa Nova:
 
-Bruno Madureira Lima - com início em 29 de Agosto de 2001.
+[nome] - com início em 29 de Agosto de 2001.
 
 Centro de Saúde de Campanhã:
 
-Paula Isabel Vieira Gomes Azevedo Fonseca - com início em 27 de Agosto de 2001.
+[nome] - com início em 27 de Agosto de 2001.
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Teixeira Rocha - com início em 4 de Setembro de 2001.
+[nome] - com início em 4 de Setembro de 2001.
 
-Magda Cristina Gomes Sousa - com início em 20 de Agosto de 2001.
+[nome] - com início em 20 de Agosto de 2001.
 
-Sílvia Condesso Correia - com início em 12 de Setembro de 2001.
+[nome] - com início em 12 de Setembro de 2001.
 
 Centro de Diagnóstico Pneumológico:
 
-Andreia Catilina Soares Martins - com início em 10 de Setembro de 2001.
+[nome] - com início em 10 de Setembro de 2001.
 
 Centro de Saúde de Felgueiras:
 
-Ana Filipa Santos - com início em 3 de Outubro de 2001.
+[nome] - com início em 3 de Outubro de 2001.
 
-Jacinto Almeida Gomes - com início em 9 de Outubro de 2001.
+[nome] - com início em 9 de Outubro de 2001.
 
-Maria Anjos Pacheco Teixeira - com início em 5 de Setembro de 2001.
+[nome] - com início em 5 de Setembro de 2001.
 
-Vânia Madalena Oliveira Cardoso - com início em 4 de Setembro de 2001.
+[nome] - com início em 4 de Setembro de 2001.
 
-Joana Isabel Machado Osório - com início em 2 de Outubro de 2001.
+[nome] - com início em 2 de Outubro de 2001.
 
 Centro de Saúde de Lousada:
 
-Márcio Costa Bateira - com início em 21 de Setembro de 2001.
+[nome] - com início em 21 de Setembro de 2001.
 
-Susana Teresa Soares Silva - com início em 26 de Setembro de 2001.
+[nome] - com início em 26 de Setembro de 2001.
 
-Olga Gato Salgado - com início em 23 de Outubro de 2001.
+[nome] - com início em 23 de Outubro de 2001.
 
 Centro de Saúde de Paços de Ferreira:
 
-Andrea Cristina Moreira Garcez - com início em 20 de Agosto de 2001.
+[nome] - com início em 20 de Agosto de 2001.
 
-Cristina Morais Neves Viana - com início em 10 de Outubro de 2001.
+[nome] - com início em 10 de Outubro de 2001.
 
-Susana Daniela Carvalho Sousa - com início em 9 de Outubro de 2001.
+[nome] - com início em 9 de Outubro de 2001.
 
 Centro de Saúde de Paranhos:
 
-Isilda Maria Aguiar Matos - com início em 3 de Outubro de 2001.
+[nome] - com início em 3 de Outubro de 2001.
 
 Centro de Saúde de Paredes:
 
-Sandra Cristina Ribeiro Ferreira - com início em 12 de Setembro de 2001.
+[nome] - com início em 12 de Setembro de 2001.
 
-Teófilo Ângelo Dias Sousa - com início em 24 de Setembro de 2001.
+[nome] - com início em 24 de Setembro de 2001.
 
 Centro de Saúde de Penafiel:
 
-João José Soares Faria - com início em 12 de Setembro de 2001.
+[nome] - com início em 12 de Setembro de 2001.
 
 Centro de Saúde de Póvoa de Varzim:
 
-Luciana Alexandra Gomes Amorim Rodrigues Duarte - com início em 4 de Setembro de 2001.
+[nome] - com início em 4 de Setembro de 2001.
 
 Centro de Saúde de São Pedro da Cova:
 
-Marta Isabel Marques Gonçalves - com início em 20 de Agosto de 2001.
+[nome] - com início em 20 de Agosto de 2001.
 
 Centro de Saúde de Soares dos Reis:
 
-Diana Margarida Moreira Sanches - com início em 4 de Setembro de 2001.
+[nome] - com início em 4 de Setembro de 2001.
 
-Sílvia Andreia Oliveira Pereira - com início em 25 de Setembro de 2001.
+[nome] - com início em 25 de Setembro de 2001.
 
-Sónia Nascimento Mendes - com início em 23 de Agosto de 2001.
+[nome] - com início em 23 de Agosto de 2001.
 
 27 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Recursos Humanos, Maria Leonor Eirado.

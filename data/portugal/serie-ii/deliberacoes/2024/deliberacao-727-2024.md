@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,169 +118,169 @@ Aos 30 de outubro de 2023, o Conselho Diretivo, delibera, nos termos do artigo 5
 
 Albufeira
 
-Atendimento: Maria João Ferreira Rendall Piedade
+Atendimento: [nome]
 
-Instrução de processos: Maria Manuela Barreto Chora Aragão Moura
+Instrução de processos: [nome]
 
 Alverca
 
-Atendimento: Maria João Conceição Santos Rodrigues
+Atendimento: [nome]
 
-Instrução de processos: Artur Jorge Rodrigues Amorim Girão
+Instrução de processos: [nome]
 
 Angra Heroísmo
 
-Atendimento: Margarida Varela Baptista Costa
+Atendimento: [nome]
 
-Instrução de processos: António Manuel D’Almeida Pereira
+Instrução de processos: [nome]
 
 Aveiro
 
-Atendimento e instrução de processos: Filomena Maria Jesus Cabral
+Atendimento e instrução de processos: [nome]
 
 Beja
 
-Atendimento: Vlademiro Jorge Fortes Duarte
+Atendimento: [nome]
 
-Instrução de processos: Maria Lurdes Correia Rosa Calado
+Instrução de processos: [nome]
 
 Braga
 
-Atendimento e instrução de processos: Susana Cristina Branco Peneda
+Atendimento e instrução de processos: [nome]
 
 Bragança
 
-Atendimento e instrução de processos: Carlos Alberto Morais
+Atendimento e instrução de processos: [nome]
 
 Cacém
 
-Atendimento: Paulo Jorge Batista Silva Dias
+Atendimento: [nome]
 
-Instrução de processos: Artur Jorge Rodrigues Amorim Girão
+Instrução de processos: [nome]
 
 Cascais
 
-Atendimento e instrução de processos: Sandra Manuela Abreu Bértolo
+Atendimento e instrução de processos: [nome]
 
 Castelo Branco
 
-Atendimento e instrução de processos: Miguel Joaquim Tavares Cebolas
+Atendimento e instrução de processos: [nome]
 
 Coimbra
 
-Atendimento: Maria Manuela Lourenço Oliveira
+Atendimento: [nome]
 
-Instrução de processos: Sónia Alexandra Pedro Oliveira
+Instrução de processos: [nome]
 
 Espinho
 
-Atendimento: Fernanda Maria Oliveira Alves
+Atendimento: [nome]
 
-Instrução de processos: Paulo Jorge Henriques
+Instrução de processos: [nome]
 
 Évora
 
-Atendimento e instrução de processos: João José Pereira Lopes
+Atendimento e instrução de processos: [nome]
 
 Faro
 
-Atendimento: Paula Maria Nunes Medeiros
+Atendimento: [nome]
 
-Instrução de processos: Maria Manuela Barreto Chora Aragão Moura
+Instrução de processos: [nome]
 
 Figueira da Foz
 
-Atendimento e instrução de processos: José João Trindade Bento
+Atendimento e instrução de processos: [nome]
 
 Funchal
 
-Atendimento e instrução de processos: César José Jesus Inácio
+Atendimento e instrução de processos: [nome]
 
 Guarda
 
-Atendimento e instrução de processos: Acácio Patrício Pereira
+Atendimento e instrução de processos: [nome]
 
 Horta
 
-Atendimento: Zélia Maria Dias Garcia
+Atendimento: [nome]
 
-Instrução de processos: António Manuel D’Almeida Pereira
+Instrução de processos: [nome]
 
 Leiria
 
-Atendimento e instrução de processos: Susana Maria Ferreira de Abreu
+Atendimento e instrução de processos: [nome]
 
 Lisboa I
 
-Atendimento e instrução de processos: Artur Jorge Rodrigues Amorim Girão
+Atendimento e instrução de processos: [nome]
 
 Lisboa II
 
-Atendimento: Marlene Viana Trindade Jordão
+Atendimento: [nome]
 
-Instrução de processos: Artur Jorge Rodrigues Amorim Girão
+Instrução de processos: [nome]
 
 Odemira
 
-Atendimento: Lucília da Silva Correia
+Atendimento: [nome]
 
-Instrução de processos: Maria Lurdes Correia Rosa Calado
+Instrução de processos: [nome]
 
 Odivelas
 
-Atendimento e instrução de processos: Clarisse Maria de Jesus Silva Pinto
+Atendimento e instrução de processos: [nome]
 
 Ponta Delgada
 
-Atendimento e instrução de processos: António Manuel D’Almeida Pereira
+Atendimento e instrução de processos: [nome]
 
 Portalegre
 
-Atendimento e instrução de processos: Sónia Cristina Correia Cardoso Barradas
+Atendimento e instrução de processos: [nome]
 
 Portimão
 
-Atendimento: Teresa Paula Moreira Vicente
+Atendimento: [nome]
 
-Instrução de processos: Carlos Manuel Araújo Extreia
+Instrução de processos: [nome]
 
 Porto
 
-Atendimento: Isabel Cristina Nunes Lima de Oliveira
+Atendimento: [nome]
 
-Instrução de processos: Paulo Jorge Silva Henriques
+Instrução de processos: [nome]
 
 Porto Santo
 
-Atendimento: Márcia Patrícia Costa Gouveia
+Atendimento: [nome]
 
-Instrução de processos: César José Jesus Inácio
+Instrução de processos: [nome]
 
 Santarém
 
-Atendimento: Daniel Alexandre Nunes Duarte
+Atendimento: [nome]
 
-Instrução de processos: Telma Maria Fernandes Oliveira
+Instrução de processos: [nome]
 
 Setúbal
 
-Atendimento e instrução de processos: Maria Lurdes Correia Rosa Calado
+Atendimento e instrução de processos: [nome]
 
 Tavira
 
-Atendimento e instrução de processos: Isabel Maria Nunes Grade Cristina Rodrigues
+Atendimento e instrução de processos: [nome]
 
 Viana do Castelo
 
-Atendimento e instrução de processos: Ariana Filipa Cruz Fernandes Mina
+Atendimento e instrução de processos: [nome]
 
 Vila Real
 
-Atendimento e instrução de processos: João Vítor Alves Rodrigues
+Atendimento e instrução de processos: [nome]
 
 Viseu
 
-Atendimento e instrução de processos: Eduardo José Costa Esteves Sá
+Atendimento e instrução de processos: [nome]
 
 2 - Os trabalhadores com funções de atendimento identificados no n.º 1 supra coordenam a atuação dos serviços de atendimento na sua dependência, durante o período de transição das competências do Serviço de Estrangeiros e Fronteiras e do Alto Comissariado para as Migrações, I. P., para a AIMA, I. P.
 

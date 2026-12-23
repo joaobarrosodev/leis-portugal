@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -251,7 +253,7 @@ b) No período da tarde, serão realizadas atividades de cariz sociais e cultura
 
 3 - A partida e chegada dos autocarros efetua-se no seguinte horário e local, salvo decisão em sentido diverso por parte da Junta de Freguesia:
 
-a) Partida às 8:00 horas na Avenida Afonso Costa n.º 4, e pelas 08:10h na Praça de Londres (em frente à Igreja S. João de Deus);
+a) Partida às 8:00 horas na Avenida [morada], e pelas 08:10h na Praça de Londres (em frente à Igreja S. João de Deus);
 
 b) Chegada às 17:00h na Praça de Londres (em frente à Igreja S. João de Deus) e Avenida Afonso Costa n.º 4.
 

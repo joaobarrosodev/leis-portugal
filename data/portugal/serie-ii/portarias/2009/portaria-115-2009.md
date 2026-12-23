@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os subtenentes da classe do Serviço Técnico:
 
-9302794 Ricardo Nuno Martins Gonçalves
+[número] [nome]
 
-6200293 Jorge Barroso Braga
+[número] [nome]
 
-369289 José Manuel Fernandes Santiago Venâncio
+[número] [nome]
 
-404987 Paulo Jorge Nascimento Rosário
+[número] [nome]
 
-907888 Ângelo Miguel da Silva Ramos
+[número] [nome]
 
-162992 Vítor Manuel Martins Dias
+[número] [nome]
 
-901590 Luís Rui Silva Custódia
+[número] [nome]
 
-326588 Hermínio de Carvalho Paulos
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do 9100701 segundo-tenente da classe do Serviço Técnico Luís Miguel Jordão Carvalheiro de Castro Veloso.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 13 de Janeiro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

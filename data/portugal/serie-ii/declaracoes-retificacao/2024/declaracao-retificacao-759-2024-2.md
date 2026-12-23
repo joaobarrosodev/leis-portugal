@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Retifica o [Aviso n.º 18679/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/18679-2024-885605321), publicado no Diário da República, 2.ª série, n.º 164, de 26 de agosto de 2024
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 164, de 26 de agosto de 2024, o [Aviso n.º 18679/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/18679-2024-885605321), no que respeita à categoria da trabalhadora Maria Júlia Costa Sobral de Oliveira Freire, retifica-se o mesmo:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 164, de 26 de agosto de 2024, o [Aviso n.º 18679/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/18679-2024-885605321), no que respeita à categoria da trabalhadora [nome], retifica-se o mesmo:
 
 Onde se lê:
 
-"Assistente Técnico Maria Júlia Costa Sobral de Oliveira Freire."
+"Assistente Técnico [nome]."
 
 deve ler-se:
 
-"Coordenador Técnico Maria Júlia Costa Sobral de Oliveira Freire."
+"Coordenador Técnico [nome]."
 
 27 de agosto de 2024. - A Vereadora, Sara Maria Horta Nogueira Coelho.
 

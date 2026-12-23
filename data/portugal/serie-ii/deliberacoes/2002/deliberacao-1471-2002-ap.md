@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1471/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Maio de 2002:
 
-Maria Goretti Pereira de Oliveira, enfermeira especialista, e Vasco Aurélio Machado Ribeiro, enfermeiro - autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
+[nome], enfermeira especialista, e [nome], enfermeiro - autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
 
 14 de Junho de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1916/2009
 
 Para os devidos efeitos se declara que o despacho n.º 17 600/2009, publicado no Diário da República, 2.ª série, n.º 146, de 30 de Julho, saiu com a seguinte inexactidão, que assim se rectifica:
 
-Onde se lê «António Augusto Rita Candeias» deve ler-se «Augusto António Rita Candeias».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 3 de Agosto de 2009. - A Presidente do Conselho Geral Transitório, Maria Manuela Revés Florêncio.
 

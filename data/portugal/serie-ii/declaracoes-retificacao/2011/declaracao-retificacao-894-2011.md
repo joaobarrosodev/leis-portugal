@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 894/2011
 
-Através do despacho n.º 4737/2011, foi publicada no Diário da República, 2.ª série, n.º 54, de 17 de Março de 2011, a nomeação de Maria Madalena da Costa Gomes para o cargo de chefe do Núcleo de Recolha de Lisboa 6.
+Através do despacho n.º 4737/2011, foi publicada no Diário da República, 2.ª série, n.º 54, de 17 de Março de 2011, a nomeação de [nome] para o cargo de chefe do Núcleo de Recolha de Lisboa 6.
 
 Contudo, constata-se que não foi mencionada a autorização para a nomeada optar pela retribuição da categoria de origem, pelo que no referido despacho acrescenta-se o seguinte texto:
 

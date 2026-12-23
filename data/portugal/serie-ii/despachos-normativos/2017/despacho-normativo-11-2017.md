@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -548,7 +550,7 @@ Elementos heráldicos
 
 A Universidade dos Açores adota elementos heráldicos de acordo com as seguintes memórias descritivas:
 
-a) Brasão de armas - Escudo nacional de prata com açor de púrpura acompanhado em ponta de quatro faixas de azul e prata; Chefe de azul com sol nascente de ouro acompanhado de nove estrelas do mesmo metal, dispostas em semicírculo. No topo do chefe um listel de cor branca com o lema "SICUT AURORA SCIENTIA LUCET". Na base do escudo um listel de cor púrpura com a designação "UNIVERSIDADE DOS AÇORES" inscrita em branco;
+a) Brasão de armas - Escudo nacional de prata com açor de púrpura acompanhado em ponta de quatro faixas de azul e prata; Chefe de azul com sol nascente de ouro acompanhado de nove estrelas do mesmo metal, dispostas em semicírculo. No topo do chefe um listel de cor branca com o lema "[nome]". Na base do escudo um listel de cor púrpura com a designação "UNIVERSIDADE DOS AÇORES" inscrita em branco;
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/08/163000000/1845218456.pdf)
 
@@ -560,7 +562,7 @@ c) Selo branco - escudete a preto e branco como síntese de brasão de armas cir
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/08/163000000/1845218456.pdf)
 
-d) Emblema - De cor preta, branca, azul, prata ou ouro, o seu centro é construído a partir do corpo do Brasão de Armas, limitado por duas circunferências entre as quais se inscrevem o lema "SICUT AURORA SCIENTIA LUCET", na parte superior, e a designação "UNIVERSIDADE DOS AÇORES" na parte inferior.
+d) Emblema - De cor preta, branca, azul, prata ou ouro, o seu centro é construído a partir do corpo do Brasão de Armas, limitado por duas circunferências entre as quais se inscrevem o lema "[nome]", na parte superior, e a designação "UNIVERSIDADE DOS AÇORES" na parte inferior.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/08/163000000/1845218456.pdf)
 

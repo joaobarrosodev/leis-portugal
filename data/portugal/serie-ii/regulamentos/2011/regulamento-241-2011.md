@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 241/2011
 
-João Luís Teixeira Fernandes Dr., Presidente da Câmara Municipal de Murça:
+[nome]., Presidente da Câmara Municipal de Murça:
 
 Torna público, no uso da competência que o Regulamento de Liquidação e Cobrança de Taxas Municipais, Fundamentação Económica e Financeira das Taxas do Município de Murça e Tabela de Taxas e Licenças, do Município de Murça, foi submetido a apreciação pública nos termos do artigo 118.º do Código do Procedimento de Administrativo, aprovado na reunião ordinária do Município de Murça, realizada a 18 de Fevereiro de 2011, e sessão da Assembleia Municipal do dia 25 de Fevereiro de 2011.
 

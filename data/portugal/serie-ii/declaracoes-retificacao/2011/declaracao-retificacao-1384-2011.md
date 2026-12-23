@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1384/2011
 
 Rectifica o aviso n.º 17092/2011, publicado no Diário da República, 2.ª série, n.º 169, de 2 de Setembro de 2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 169, de 2 de Setembro de 2011, o aviso n.º 17092/2011, rectifica-se que onde se lê «Vera Cristina Dias Marques celebrou contrato de trabalho em funções públicas por tempo indeterminado com a ARH do Alentejo, I. P., com inicio a 16 de Abril de 2011» deve ler-se «Vera Cristina Dias Marques celebrou contrato de trabalho em funções públicas por tempo indeterminado com a ARH do Alentejo, I. P., com início em 16 de Março de 2011» e onde se lê «[o] contrato está sujeito a período experimental de 180 dias, com início a 16/04/2011» deve ler-se «[o] contrato está sujeito a período experimental de 180 dias, com início em 16 de Março de 2011».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 169, de 2 de Setembro de 2011, o aviso n.º 17092/2011, rectifica-se que onde se lê «[nome] celebrou contrato de trabalho em funções públicas por tempo indeterminado com a ARH do Alentejo, I. P., com inicio a 16 de Abril de 2011» deve ler-se «[nome] celebrou contrato de trabalho em funções públicas por tempo indeterminado com a ARH do Alentejo, I. P., com início em 16 de Março de 2011» e onde se lê «[o] contrato está sujeito a período experimental de 180 dias, com início a 16/04/2011» deve ler-se «[o] contrato está sujeito a período experimental de 180 dias, com início em 16 de Março de 2011».
 
 2 de Setembro de 2011. - A Vice-Presidente, Rosa Gouveia Catita.
 

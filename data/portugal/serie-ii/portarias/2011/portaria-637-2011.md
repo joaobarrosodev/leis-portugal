@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1452468:por
 title: Portaria n.º 637/2011
 short_title: null
-summary: Concede a medalha da defesa nacional de 1.ª classe ao tenente-general Joaquim Chito Rodrigues
+summary: Concede a medalha da defesa nacional de 1.ª classe ao tenente-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 637/2011
 
-O 51210911, tenente-general Joaquim Chito Rodrigues, tem vindo a exercer ao longo dos últimos oito anos o cargo de presidente da direcção central da Liga dos Combatentes, instituição de utilidade pública administrativa, sem fins lucrativos, de ideal patriótico e de carácter social, desempenhando estas funções de forma exemplar.
+O [número], tenente-general [nome], tem vindo a exercer ao longo dos últimos oito anos o cargo de presidente da direcção central da Liga dos Combatentes, instituição de utilidade pública administrativa, sem fins lucrativos, de ideal patriótico e de carácter social, desempenhando estas funções de forma exemplar.
 
 Sob a sua direcção, a Liga dos Combatentes (LC) tem fomentado, em permanência e em qualquer tempo e circunstâncias, a exaltação do amor à Pátria e a divulgação, em especial entre os jovens, do significado dos símbolos nacionais, bem como a defesa intransigente dos valores morais e históricos de Portugal, e tem, na mesma linha de actuação, assegurado a protecção e o auxílio mútuos e a defesa dos legítimos interesses espirituais, morais e materiais dos seus membros.
 
 Na sequência da sua permanente preocupação em honrar os mortos por Portugal e dignificar os vivos que se bateram ao seu serviço, com risco da própria vida, na sua presidência da LC tem, com êxito, promovido a cultura, o ensino, o trabalho e a solidariedade social em benefício geral do País e dos seus membros.
 
-A LC, sob a coordenação do tenente-general Chito Rodrigues, actuando de modo influente, com grande dinâmica, moderna, e como sempre, no respeito do princípio de honrar os mortos e dignificar os vivos, promoveu e organizou diferentes cerimónias de dignificação de todos aqueles militares que serviram ou servem o País.
+A LC, sob a coordenação do tenente-general [nome], actuando de modo influente, com grande dinâmica, moderna, e como sempre, no respeito do princípio de honrar os mortos e dignificar os vivos, promoveu e organizou diferentes cerimónias de dignificação de todos aqueles militares que serviram ou servem o País.
 
 O desenvolvimento de diversos programas estruturantes, entre os quais o «Conservação das memórias», que tem como objectivo a localização, identificação, concentração e dignificação dos lugares, no mundo inteiro, onde se encontram inumados militares portugueses caídos em missão de serviço, mostra, por si só, a iniciativa louvável da LC.
 
-É pois da mais elementar justiça louvar o tenente-general Joaquim Chito Rodrigues, enquanto presidente da direcção central da Liga dos Combatentes, considerando que o seu desempenho contribuiu decisivamente para a eficiência, o prestígio e o cumprimento da missão do Ministério da Defesa Nacional.
+É pois da mais elementar justiça louvar o tenente-general [nome], enquanto presidente da direcção central da Liga dos Combatentes, considerando que o seu desempenho contribuiu decisivamente para a eficiência, o prestígio e o cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao tenente-general Joaquim Chito Rodrigues.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao tenente-general [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

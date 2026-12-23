@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ O Município de Câmara de Lobos, ao abrigo do artigo 241.º, da Constituição 
 
 ###### Artigo 1.º — Objeto
 
-O presente documento estabelece as normas gerais de funcionamento e utilização dos ginásios do Centro Comunitário "Cidade Viva", em Câmara de Lobos, sito na Rua de São Cândido, Complexo Habitacional Nova Cidade, Bloco E, n.º 2, Fração AD, e do Centro Comunitário "Vila Viva", no Estreito de Câmara de Lobos, sito na Alameda do Mercado, n.º 2-B.
+O presente documento estabelece as normas gerais de funcionamento e utilização dos ginásios do Centro Comunitário "Cidade Viva", em Câmara de Lobos, sito na Rua de São Cândido, Complexo Habitacional Nova Cidade, Bloco E, n.º 2, Fração AD, e do Centro Comunitário "Vila Viva", no Estreito de Câmara de Lobos, sito na Alameda [morada].
 
 ###### Artigo 2.º — Gestão e Manutenção
 

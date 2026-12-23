@@ -4,8 +4,8 @@ id: pt:dre:2628635:por
 title: Declaração de Rectificação n.º 183/2011
 short_title: null
 summary: Rectifica o despacho n.º 373-A/2011, de 6 de Janeiro, que exonera, a seu pedido, do cargo de presidente da Comissão
-  para a Cidadania e a Igualdade de Género (CIG) a Prof.ª Doutora Sara Cristina Falcão Gonçalves Casaca Ferreira, publicado
-  no Diário da República, 2.ª série, n.º 4, suplemento, de 6 de Janeiro de 2011
+  para a Cidadania e a Igualdade de Género (CIG) a Prof.ª [nome], publicado no Diário da República, 2.ª série, n.º 4, suplemento,
+  de 6 de Janeiro de 2011
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

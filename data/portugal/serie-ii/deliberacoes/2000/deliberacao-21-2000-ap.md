@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Deliberação n.º 21/2000 - AP. - Por deliberação de 16 de Outubro de 1999 do
 
 Nomeadas, definitivamente, na categoria de clínico geral da carreira médica de clínico geral, com efeitos a partir de 1 de Novembro de 1999, as seguintes médicas:
 
-Lídia da Silva Madeira Correia.
+[nome].
 
-Maria Emília do Rosário Tomé. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome]. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 26 de Novembro de 1999. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

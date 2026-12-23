@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1898342:por
 title: Deliberação n.º 1835/2011
 short_title: null
-summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com a técnica de ortóptica Ana Carina Teixeira
-  Cardoso
+summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com a técnica de ortóptica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 03 de Maio de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Ortóptica da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Ana Carina Teixeira Cardoso, na categoria de Técnico de 2.ª classe de Ortóptica, do mapa de pessoal do ACES Dão Lafões I, com a remuneração mensal de 991,31 (euro) correspondente Escalão 1 - índice 114, com efeitos a 1 de Junho de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Ortóptica da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Técnico de 2.ª classe de Ortóptica, do mapa de pessoal do ACES Dão Lafões I, com a remuneração mensal de 991,31 (euro) correspondente Escalão 1 - índice 114, com efeitos a 1 de Junho de 2011.
 
 30 de Maio de 2011. - O Presidente do Conselho de Directivo, Dr. João Pedro Pimentel.
 

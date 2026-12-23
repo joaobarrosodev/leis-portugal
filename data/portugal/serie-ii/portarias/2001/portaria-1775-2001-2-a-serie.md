@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais TABST:
 
 ALF:
 
-1SAR SAS (081684-B) José Luís Pimenta Maceira - DA.
+1SAR SAS ([número]) [nome] - DA.
 
-1SAR PA (053986-E) José Fernando Saraiva Costa Machado - BA 11.
+1SAR PA ([número]) [nome] - BA 11.
 
-1SAR SAS (088129-F) Rogério Paulo Rodrigues Martins - BA 5.
+1SAR SAS ([número]) [nome] - BA 5.
 
 Contam a antiguidade desde 1 de Outubro de 2001 e os efeitos administrativos desde 14 de Julho de 2001.
 

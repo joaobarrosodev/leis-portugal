@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1138/2001 - AP
 
-Deliberação n.º 1138/2001 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2001, foi alterada a data de produção de efeitos da deliberação da nomeação de Maria Ivone Vieira Lopes Marques, na categoria de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, publicada no apêndice n.º 58 do Diário da República, 2.ª série, n.º 109, de 11 de Maio de 2001, a qual passa a produzir efeitos a partir desta publicação no Diário da República.
+Deliberação n.º 1138/2001 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2001, foi alterada a data de produção de efeitos da deliberação da nomeação de [nome], na categoria de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, publicada no apêndice n.º 58 do Diário da República, 2.ª série, n.º 109, de 11 de Maio de 2001, a qual passa a produzir efeitos a partir desta publicação no Diário da República.
 
-18 de Maio de 2001. - A Técnica Superior, Elsa Mesquita.
+18 de Maio de 2001. - A Técnica Superior, [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ validation:
 
 # Declaração de Retificação n.º 266/2023
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 50, de 10 de março de 2023, Parte E, pelo [Aviso n.º 5135/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5135-2023-208462389) (p. 113), a composição do júri das provas de doutoramento em Desenvolvimento e Perturbações da Linguagem, especialidade Perturbações da Linguagem, requeridas pela mestre Alexsandra Machado Maffei, e tendo-se verificado alteração do júri aqui publicado, nos termos do despacho de retificação Reitoria n.º 01/2022/2023, de 10 de março, procede-se à sua retificação e republicação:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 50, de 10 de março de 2023, Parte E, pelo [Aviso n.º 5135/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5135-2023-208462389) (p. 113), a composição do júri das provas de doutoramento em Desenvolvimento e Perturbações da Linguagem, especialidade Perturbações da Linguagem, requeridas pela mestre [nome], e tendo-se verificado alteração do júri aqui publicado, nos termos do despacho de retificação Reitoria n.º 01/2022/2023, de 10 de março, procede-se à sua retificação e republicação:
 
-Presidente: Doutora Maria Inês Martins Gomes de Vasconcelos, Pró-Reitora Académica da Universidade Fernando Pessoa.
+Presidente: Doutora [nome], Pró-Reitora Académica da Universidade Fernando Pessoa.
 
-Vogais: Doutora Zélia Ângela Tato de Macedo Teixeira, professora associada da Universidade Fernando Pessoa.
+Vogais: Doutora [nome], professora associada da Universidade Fernando Pessoa.
 
-Doutora Ana Maria Anjos Romba Rodrigues da Costa, professora auxiliar da Universidade Fernando Pessoa.
+Doutora [nome], professora auxiliar da Universidade Fernando Pessoa.
 
-Doutora Susana Barbosa, professora adjunta do Instituto Politécnico do Porto.
+Doutora [nome], professora adjunta do Instituto Politécnico do Porto.
 
-Doutor António Vasco Antunes Neves de Oliveira, professor adjunto convidado do Instituto Politécnico do Porto.
+Doutor [nome], professor adjunto convidado do Instituto Politécnico do Porto.
 
 21 de março de 2023. - O Reitor, Álvaro José Barrigas do Nascimento.
 

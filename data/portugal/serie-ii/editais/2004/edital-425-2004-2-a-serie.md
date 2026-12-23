@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,19 +158,19 @@ g) Experiência profissional na prestação de cuidados.
 
 18 - Composição do júri:
 
-Presidente - Arminda Anes Pinheiro, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais efectivos:
 
-Beatriz Rodrigues de Araújo, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
-Maria Goreti da Silva Ramos Mendes, professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais suplentes:
 
-Maria Fernanda Neves Cardoso, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Cândida Morato Pires Kock, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 19 - No caso de impedimento, a presidente do júri será substituída pelo 1.º vogal efectivo.
 

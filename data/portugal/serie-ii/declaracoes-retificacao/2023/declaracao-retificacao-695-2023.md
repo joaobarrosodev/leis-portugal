@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Assim, onde se lê:
 
-«Presidente - Dr. António Jorge Guerra Jerónimo, chefe de divisão de Educação, Ação Social, Cultura, Desporto e Turismo.
+«Presidente - Dr. [nome], chefe de divisão de Educação, Ação Social, Cultura, Desporto e Turismo.
 
 Vogais efetivos:
 
-1.º vogal efetivo - Eng.º Mário Pedro Figueiredo Daniel, técnico superior.
+1.º vogal efetivo - Eng.º [nome], técnico superior.
 
-2.º vogal efetivo - Dr.ª Ana Margarida Rebelo Marta Búrcio, técnico superior.
+2.º vogal efetivo - Dr.ª [nome], técnico superior.
 
-2.º vogal efetivo - Eng.º Mário Pedro Figueiredo Daniel, técnico superior.
+2.º vogal efetivo - Eng.º [nome], técnico superior.
 
 Vogais suplentes:
 
-1.º vogal suplente - Dr.ª Cristina Catarino Russo, técnico superior.
+1.º vogal suplente - Dr.ª [nome], técnico superior.
 
-2.º vogal suplente - Dr. José Pedro Gil Marra, técnico superior.»
+2.º vogal suplente - Dr. [nome], técnico superior.»
 
 deve ler-se:
 
-«Presidente - Dr. António Jorge Guerra Jerónimo, chefe de divisão de Educação, Ação Social, Cultura, Desporto e Turismo.
+«Presidente - Dr. [nome], chefe de divisão de Educação, Ação Social, Cultura, Desporto e Turismo.
 
 Vogais efetivos:
 
-1.º vogal efetivo - Eng.º Mário Pedro Figueiredo Daniel, técnico superior.
+1.º vogal efetivo - Eng.º [nome], técnico superior.
 
-2.º vogal efetivo - Dr.ª Ana Margarida Rebelo Marta Búrcio, técnico superior.
+2.º vogal efetivo - Dr.ª [nome], técnico superior.
 
 Vogais suplentes:
 
-1.º vogal suplente - Dr.ª Cristina Catarino Russo, técnico superior.
+1.º vogal suplente - Dr.ª [nome], técnico superior.
 
-2.º vogal suplente - Dr. José Pedro Gil Marra, técnico superior.»
+2.º vogal suplente - Dr. [nome], técnico superior.»
 
 31 de agosto de 2023. - O Presidente da Câmara Municipal, Dr. João Paulo Lucas Donas Botto Sousa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1965/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 236, de 12 de Dezembro de 2011, o aviso n.º 23773/2011, rectifica-se que onde se lê «1.º vogal efectivo: João Carlos Gomes Lobato, vice-presidente da Escola Superior de Tecnologia da Saúde de Lisboa» deve ler-se «1.º vogal efectivo: João Carlos Gomes Lobato, presidente da Escola Superior de Tecnologia da Saúde de Lisboa».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 236, de 12 de Dezembro de 2011, o aviso n.º 23773/2011, rectifica-se que onde se lê «1.º vogal efectivo: [nome], vice-presidente da Escola Superior de Tecnologia da Saúde de Lisboa» deve ler-se «1.º vogal efectivo: [nome], presidente da Escola Superior de Tecnologia da Saúde de Lisboa».
 
 15 de Dezembro de 2011. - O Administrador, António José Carvalho Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1377/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2000:
 
-Dr. Daniel Bernardo Rodrigues Seabra Ferreira, chefe de serviço de psiquiatria - nomeado, em comissão de serviço, como director do Departamento de Psiquiatria e Saúde Mental, com início de funções em 1 de Agosto de 2000.
+Dr. [nome], chefe de serviço de psiquiatria - nomeado, em comissão de serviço, como director do Departamento de Psiquiatria e Saúde Mental, com início de funções em 1 de Agosto de 2000.
 
-Dr. Rui de Almeida Serra de Matos, chefe de serviço de urologia - nomeado, em comissão de serviço, como director do serviço de urologia, com início de funções em 1 de Agosto de 2000.
+Dr. [nome], chefe de serviço de urologia - nomeado, em comissão de serviço, como director do serviço de urologia, com início de funções em 1 de Agosto de 2000.
 
 24 de Julho de 2000. - A Administradora-Delegada, Ana Paula Gonçalves.

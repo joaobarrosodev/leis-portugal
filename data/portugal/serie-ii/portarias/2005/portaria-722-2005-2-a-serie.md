@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Portaria n.º 722/2005 (2.ª série). - Considerando o disposto na [Lei n.º 107
 
 Tendo sido cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo;
 
-Considerando que se trata de uma das mais emblemáticas obras de Raul Lino, datada de 1912-1914;
+Considerando que se trata de uma das mais emblemáticas obras de [nome], datada de 1912-1914;
 
 Considerando que neste exemplar notável os aspectos historicístas se casam com o organicismo caraterístico das obras do autor;
 

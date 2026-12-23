@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 758/2019
 
-Paulo Jorge Almeida de Vasconcelos, Presidente da Junta de Freguesia de São Cristóvão de Nogueira:
+[nome], Presidente da Junta de Freguesia de São Cristóvão de Nogueira:
 
 Torna público que, para efeitos do disposto na alínea h) do n.º 1 do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que o projeto de regulamento do cemitério da freguesia de São Cristóvão de Nogueira, publicitado através do Diário da República, 2.ª série, n.º 69, de 08 de abril, sob o Aviso n.º [Aviso n.º 6463/2019](https://diariodarepublica.pt/dr/detalhe/aviso/6463-2019-122050296), após o decurso do prazo para apreciação pública, não se registando qualquer sugestão ou reclamação, foi aprovado por unanimidade, na sessão ordinária da Assembleia de Freguesia de 28 de Junho de 2019, o qual entrará em vigor no dia seguinte à sua publicação no Diário da República.
 

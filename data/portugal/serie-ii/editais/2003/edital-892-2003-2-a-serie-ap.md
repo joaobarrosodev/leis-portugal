@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 892/2003 (2.ª série) - AP. - Desafectação do domínio público municipal para o domínio privado do município, de uma parcela de terreno. - Dr. João Luís Teixeira Fernandes, presidente da Câmara Municipal de Murça:
 
-Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Murça, em sessão ordinária realizada em 30 de Setembro de 2003, mediante proposta da Câmara Municipal de Murça, tomada em sua reunião ordinária de 18 de Julho de 2003, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 270 m2, sita no lugar denominado Cortinha, Rua de Frei Diogo, freguesia de Murça, a confrontar de norte com António José Borges Chaves, poente e sul com a escola primária e piscinas municipais e nascente com arruamento, devidamente identificado na planta que se anexa.
+Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Murça, em sessão ordinária realizada em 30 de Setembro de 2003, mediante proposta da Câmara Municipal de Murça, tomada em sua reunião ordinária de 18 de Julho de 2003, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 270 m2, sita no lugar denominado Cortinha, Rua de Frei Diogo, freguesia de Murça, a confrontar de norte com [nome], poente e sul com a escola primária e piscinas municipais e nascente com arruamento, devidamente identificado na planta que se anexa.
 
 Para constar se torna publico este e outros de igual teor que vão ser afixados nos locais do costume, publicado em jornal da região e na 2.ª série do Diário da República.
 

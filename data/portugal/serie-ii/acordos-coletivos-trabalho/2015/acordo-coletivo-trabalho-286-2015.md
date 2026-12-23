@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -315,7 +317,7 @@ Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos term
 
 Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Sr. Sérgio Oliveira Januário na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr. [nome] na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 17 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 275/2015, a fls. 71 do livro n.º 1.
 

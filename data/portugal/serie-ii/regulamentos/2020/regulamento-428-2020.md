@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ Para efeitos de avaliação e averbamentos de proficiência linguística, seja n
 
 1 - O nível mínimo de proficiência linguística dos pilotos, para efeitos de averbamento na licença, é o nível quatro (operacional), em conformidade com o disposto na alínea b) da norma FCL.055 do Anexo I ao Regulamento (UE) n.º 1178/2011, da Comissão, de 3 de novembro, que estabelece os requisitos e os procedimentos administrativos para as tripulações da aviação civil.
 
-2 - Sempre que um avaliado obtenha um resultado inferior ao nível quatro (operacional) de proficiência linguística, a organização responsável pela avaliação deve, no prazo máximo de 24 horas, comunicar a situação à ANAC, para o endereço de email lpf.atendimento@anac.pt e em conhecimento para lpf.of@anac.pt.
+2 - Sempre que um avaliado obtenha um resultado inferior ao nível quatro (operacional) de proficiência linguística, a organização responsável pela avaliação deve, no prazo máximo de 24 horas, comunicar a situação à ANAC, para o endereço de email [número] e em conhecimento para [número].
 
 ###### Artigo 5.º — Avaliação de proficiência linguística dos pilotos
 
@@ -245,7 +247,7 @@ c) Possuir, no mínimo, um ano de experiência ou formação diretamente relacio
 
 5 - Os avaliadores não podem avaliar pessoas a quem tenham ministrado formação ou treino na língua objeto de avaliação.
 
-6 - Sempre que a organização de avaliação de proficiência linguística proceder a alterações na sua lista de avaliadores deve enviar a referida informação à ANAC no prazo máximo de cinco dias úteis, para o endereço de email lpf.atendimento@anac.pt e em conhecimento a lpf.of@anac.pt, utilizando para o efeito o modelo de ficheiro disponibilizado na página eletrónica da internet desta Autoridade (www.anac.pt).
+6 - Sempre que a organização de avaliação de proficiência linguística proceder a alterações na sua lista de avaliadores deve enviar a referida informação à ANAC no prazo máximo de cinco dias úteis, para o endereço de email [número] e em conhecimento a [número], utilizando para o efeito o modelo de ficheiro disponibilizado na página eletrónica da internet desta Autoridade (www.anac.pt).
 
 7 - Os avaliadores devem frequentar um seminário de refrescamento ou atualização, no mínimo, a cada dois anos.
 

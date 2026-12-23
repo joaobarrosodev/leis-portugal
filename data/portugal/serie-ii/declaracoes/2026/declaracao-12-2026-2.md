@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1515,7 +1517,7 @@ e) Alinhamentos Arbóreos (indicados na Planta - 01 B), que correspondem à cole
 
 1 - Nas Áreas Verdes de Proteção e Valorização Ambiental são permitidas exclusivamente as ações previstas nos n.º 1 e n.º 2 do artigo 18.º do presente regulamento, condicionadas ao Regime Jurídico da Reserve Ecológica Nacional, onde aplicável.
 
-2 - Nos Parques Verdes Urbanos de S.ª Eulália e da Oura:
+2 - Nos Parques Verdes Urbanos de S.ª [nome]:
 
 a) Devem ser promovidas intervenções, estruturadas em projetos de paisagismo, destinadas a permitir o seu usufruto público;
 

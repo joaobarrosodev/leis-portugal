@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 24.º» entre os artigos 24.º e 26.º; usado o 25.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Assim, no sentido de se proceder à atribuição de lotes com o máximo de rigor
 
 ###### Artigo 1.º — Entidade Adjudicante
 
-A entidade adjudicante é a Freguesia de Luz, com sede no Largo 25 de Abril, n.º 12, 7240-100 Luz Mourão, na qualidade de proprietária dos lotes de terrenos urbanos e rústicos, identificados no artigo 2.º do presente Regulamento.
+A entidade adjudicante é a Freguesia de Luz, com sede no Largo 25 de Abril, n.º 12, 7240-100 [nome], na qualidade de proprietária dos lotes de terrenos urbanos e rústicos, identificados no artigo 2.º do presente Regulamento.
 
 ###### Artigo 2.º — Âmbito
 

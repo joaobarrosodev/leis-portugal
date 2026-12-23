@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -825,7 +827,7 @@ Artigo 91.º-J
 
 Áreas sujeitas a exploração extrativa
 
-1 - Nas áreas de Cabeça Veada e de Pé da Pedreira sujeitas a exploração extrativa, recuperadas ou não por projetos específicos e que se encontram delimitadas na planta de ordenamento - regimes de proteção e salvaguarda do Parque Natural das Serras de Aire e Candeeiros, devem ser elaborados planos municipais de ordenamento do território visando o estabelecimento de medidas de compatibilização entre a gestão racional da extração de massas minerais, a recuperação das áreas degradadas e a conservação do património natural existente tendo em conta os valores e a sensibilidade paisagística e ambiental da área envolvente.
+1 - Nas áreas de Cabeça [nome] sujeitas a exploração extrativa, recuperadas ou não por projetos específicos e que se encontram delimitadas na planta de ordenamento - regimes de proteção e salvaguarda do Parque Natural das Serras de Aire e Candeeiros, devem ser elaborados planos municipais de ordenamento do território visando o estabelecimento de medidas de compatibilização entre a gestão racional da extração de massas minerais, a recuperação das áreas degradadas e a conservação do património natural existente tendo em conta os valores e a sensibilidade paisagística e ambiental da área envolvente.
 
 2 - Sem prejuízo do disposto no número anterior, as áreas em causa podem ser abrangidas por projetos integrados, nos termos do [Decreto-Lei n.º 270/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2001-621169), de 6 de outubro, na redação que lhe foi dada pelo [Decreto-Lei n.º 340/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), de 12 de outubro.
 
@@ -1237,13 +1239,13 @@ Edifício e Igreja da Misericórdia ([Decreto n.º 8218](https://diariodarepubli
 
 Fonte das Figueiras (Fonte Mourisca) (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 111, de 15.05.1946);
 
-Igreja do Hospital ou de Jesus Cristo ([Decreto n.º 8627](https://diariodarepublica.pt/dr/detalhe/decreto/8627-1923-326315), de 08.02.1923; Zona de Proteção, Diário do Governo, 2.ª série, n.º 43, de 22.02.1947);
+Igreja do Hospital ou de [nome] ([Decreto n.º 8627](https://diariodarepublica.pt/dr/detalhe/decreto/8627-1923-326315), de 08.02.1923; Zona de Proteção, Diário do Governo, 2.ª série, n.º 43, de 22.02.1947);
 
 Igreja de Santa Clara ([Decreto n.º 3027](https://diariodarepublica.pt/dr/detalhe/decreto/3027-1917-269784), de 14.03.1917; Zona de Proteção, Diário do Governo, 2.ª série, n.º 169, de 23.07.1947);
 
 Igreja de Santa Maria de Marvila ([Decreto n.º 3318](https://diariodarepublica.pt/dr/detalhe/decreto/3318-1917-498315), de 22.08.191; Zona de Proteção, Diário do Governo, 2.ª série, n.º 262, de 11.11.1946);
 
-Igreja da Graça (ou de Santo Agostinho), com os túmulos dos fundadores e o de Pedro Alvares Cabral (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 282, de 14.12.1946);
+Igreja da Graça (ou de Santo Agostinho), com os túmulos dos fundadores e o de [nome] (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 282, de 14.12.1946);
 
 Igreja de Santo Estêvão (Santo Milagre) ([Decreto n.º 3027](https://diariodarepublica.pt/dr/detalhe/decreto/3027-1917-269784) de 14.03.1917; Zona de Proteção, Diário do Governo, 2.ª série, n.º 7, de 09.01.1947);
 
@@ -1255,9 +1257,9 @@ Igreja e claustro do Convento de São Francisco ([Decreto n.º 3027](https://dia
 
 Torre das Cabaças ([Decreto n.º 14985](https://diariodarepublica.pt/dr/detalhe/decreto/14985-1928-650897), de 03.02.1928; Zona de Proteção, Diário do Governo, 2.ª série, n.º 50, de 03.03.1947);
 
-Túmulo de Fernão Rodrigues Redondo, na capela de São Pedro da Igreja de São Nicolau (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 5, de 07.01.1947);
+[nome], na capela de São Pedro da Igreja de São Nicolau (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 5, de 07.01.1947);
 
-Túmulo de João Afonso, na Igreja de São Nicolau (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 5, de 07.01.1947).
+[nome], na Igreja de São Nicolau (Decreto de 16.06.1910; Zona de Proteção, Diário do Governo, 2.ª série, n.º 5, de 07.01.1947).
 
 d) Na freguesia de Santa Iria da Ribeira de Santarém:
 
@@ -1285,9 +1287,9 @@ d) Na cidade de Santarém:
 
 Igreja de Nossa Senhora da Piedade (Decreto n.º 24345, de 11.08.1934; Z.P. D.G., 2.ª série, n.º 10, de 13.01.1960);
 
-Janela Manuelina da casa na Praça Sá da Bandeira (Decreto n.º 027 de 14.03.1917; Z.P. D.G., 2.ª série, n.º 10, de 13.01.1960);
+[nome] da casa na Praça Sá da Bandeira (Decreto n.º 027 de 14.03.1917; Z.P. D.G., 2.ª série, n.º 10, de 13.01.1960);
 
-Paços do Concelho (Palácio de Eugénio Silva);
+Paços do Concelho ([nome]);
 
 Pelourinho de Santarém (fragmentos no Museu Arqueológico);
 
@@ -1295,9 +1297,9 @@ Porta de São Tiago;
 
 Restos da muralha de Santarém;
 
-Tetos de duas salas do Palácio Landal que se encontram na posse do Arquiteto José Lico, seu atual proprietário, na Quinta de Santa Marta, em Benfica do Ribatejo;
+Tetos de duas salas do Palácio Landal que se encontram na posse do Arquiteto [nome], seu atual proprietário, na Quinta de Santa Marta, em Benfica do Ribatejo;
 
-Varanda Renascença na casa da Rua João Afonso ([Decreto n.º 3027](https://diariodarepublica.pt/dr/detalhe/decreto/3027-1917-269784), de 14.03.1917; Zona de Proteção, Diário do Governo, 2.ª série, n.º 240, de 14.10.1948);
+[nome] na casa da Rua João Afonso ([Decreto n.º 3027](https://diariodarepublica.pt/dr/detalhe/decreto/3027-1917-269784), de 14.03.1917; Zona de Proteção, Diário do Governo, 2.ª série, n.º 240, de 14.10.1948);
 
 Vestígios do Paço no edifício do Seminário ([Decreto n.º 3027](https://diariodarepublica.pt/dr/detalhe/decreto/3027-1917-269784), de 14.03.1917; Zona de Proteção, Diário do Governo 2.ª série, n.º 10, de 13.01.1960);
 
@@ -1315,7 +1317,7 @@ Museu Arqueológico de São João de Alporão na cidade de Santarém
 
 Museu Distrital de Santarém
 
-Museu da Biblioteca (Braamcamp Freire) de Santarém
+Museu da Biblioteca ([nome]) de Santarém
 
 Museu Etnográfico de Almoster
 
@@ -1483,7 +1485,7 @@ b) O traçado de linhas de aéreas elétricas deverá respeitar o património cu
 
 c) Não serão permitidas linhas aéreas de condutores nus ou isolados sobre recintos escolares e campos desportivos;
 
-d) O licenciamento nos Aglomerados Rurais de Casais da Charneca, Alcanede e Foros do Colão/Sobral, São Vicente do Paul, ficam sujeitos a parecer prévio da Rede Elétrica Nacional (REN), de forma a garantir as distâncias de segurança definidas, bem como cumprimento do Regulamento Geral do Ruído.
+d) O licenciamento nos Aglomerados Rurais de [nome], Alcanede e Foros do Colão/Sobral, São Vicente do Paul, ficam sujeitos a parecer prévio da Rede Elétrica Nacional (REN), de forma a garantir as distâncias de segurança definidas, bem como cumprimento do Regulamento Geral do Ruído.
 
 ###### Artigo 25.º — Proteção à rede de telecomunicações
 
@@ -2057,7 +2059,7 @@ d) Quando existam edifícios confinantes, a profundidade de empena é a que resu
 
 1 - Os espaços verdes urbanos, constituídos por jardins, espaços ajardinados ou arborizados de proteção ambiental e de integração paisagística, não são suscetíveis de outros usos.
 
-2 - Nos espaços verdes urbanos é permitida a edificação de construções destinadas à sua manutenção, bem como de equipamentos coletivos complementares que favoreçam a fruição destes espaços por parte da população, sem prejuízo do regime da REN e da RAN quando aplicáveis, não podendo a superfície construída coberta ser superior a 15 % da sua área total.
+2 - Nos espaços verdes urbanos é permitida a edificação de construções destinadas à sua manutenção, bem como de equipamentos coletivos complementares que favoreçam a fruição destes espaços por parte da população, sem prejuízo do regime da [nome] quando aplicáveis, não podendo a superfície construída coberta ser superior a 15 % da sua área total.
 
 3 - Para efeito de aplicação do algoritmo de afetação de áreas para espaços verdes constante da [Portaria n.º 1182/92](https://diariodarepublica.pt/dr/detalhe/portaria/1182-1992-624389) só são considerados espaços cuja área contínua seja superior a 200 m2 e apresentem uma configuração que permita a inscrição de uma circunferência com diâmetro igual ou superior a 10 metros.
 
@@ -2919,7 +2921,7 @@ b) A realização de obras de ampliação, alteração e reconstrução das edif
 
 ###### Artigo 91.º-J — Áreas sujeitas a exploração extrativa
 
-1 - Nas áreas de Cabeça Veada e de Pé da Pedreira sujeitas a exploração extrativa, recuperadas ou não por projetos específicos e que se encontram delimitadas na planta de ordenamento - regimes de proteção e salvaguarda do Parque Natural das Serras de Aire e Candeeiros, devem ser elaborados planos municipais de ordenamento do território visando o estabelecimento de medidas de compatibilização entre a gestão racional da extração de massas minerais, a recuperação das áreas degradadas e a conservação do património natural existente tendo em conta os valores e a sensibilidade paisagística e ambiental da área envolvente.
+1 - Nas áreas de Cabeça [nome] sujeitas a exploração extrativa, recuperadas ou não por projetos específicos e que se encontram delimitadas na planta de ordenamento - regimes de proteção e salvaguarda do Parque Natural das Serras de Aire e Candeeiros, devem ser elaborados planos municipais de ordenamento do território visando o estabelecimento de medidas de compatibilização entre a gestão racional da extração de massas minerais, a recuperação das áreas degradadas e a conservação do património natural existente tendo em conta os valores e a sensibilidade paisagística e ambiental da área envolvente.
 
 2 - Sem prejuízo do disposto no número anterior, as áreas em causa podem ser abrangidas por projetos integrados, nos termos do [Decreto-Lei n.º 270/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2001-621169), de 6 de outubro, na redação que lhe foi dada pelo [Decreto-Lei n.º 340/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), de 12 de outubro.
 

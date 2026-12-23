@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -355,7 +357,7 @@ h) Cércea (máxima) - 18.60
 
 Por bloco:
 
-Uso habitacional paralelo e confinante com a Av. Inf. D. Henrique: 3 pisos/10.50 m
+Uso habitacional paralelo e confinante com a Av. Inf. [nome]: 3 pisos/10.50 m
 
 Uso habitacional paralelo ao anterior, para Noroeste: 3 pisos/10.50 m
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 2564/2008
 
-Ao abrigo do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigo 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho de Administração deliberou, em reunião de 31./07./2008, subdelegar na Sra. Administradora Hospitalar, Dra. Teresa Manuela Flores Machado Veríssimo, as seguintes competências:
+Ao abrigo do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigo 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho de Administração deliberou, em reunião de 31./07./2008, subdelegar na Sra. Administradora Hospitalar, Dra. [nome], as seguintes competências:
 
 a) Autorizar a aquisição de bens e serviços previamente adjudicados, desde que não sejam ultrapassados os valores da despesa autorizada em cada um dos procedimentos de aquisição oportunamente abertos para esse efeito;
 

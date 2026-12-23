@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,23 +109,23 @@ validation:
 
 # Regulamento n.º 17/2018
 
-Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009, do artigo n.º 140 n.º 3 de RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452) de 13 de setembro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento das Condições de Acesso e de Ingresso nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação João de Deus.
+Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009, do artigo n.º 140 n.º 3 de RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452) de 13 de setembro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento das Condições de Acesso e de Ingresso nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação [nome].
 
-11 de dezembro de 2017. - O Diretor da Escola Superior de Educação João de Deus, António de Deus Ramos Ponces de Carvalho.
+11 de dezembro de 2017. - O Diretor da Escola Superior de Educação [nome], António de Deus Ramos Ponces de Carvalho.
 
-Regulamento das Condições de Acesso e de Ingresso nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação João de Deus
+Regulamento das Condições de Acesso e de Ingresso nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação [nome]
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento aplica-se aos ciclos de estudos superiores denominados de Cursos Técnicos Superiores Profissionais, a serem ministrados na Escola Superior de Educação João de Deus.
+O presente regulamento aplica-se aos ciclos de estudos superiores denominados de Cursos Técnicos Superiores Profissionais, a serem ministrados na Escola Superior de Educação [nome].
 
 ###### Artigo 2.º — Âmbito
 
-O presente regulamento tem como objetivo estabelecer o regime de acesso e ingresso, nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação João de Deus (ESEJD).
+O presente regulamento tem como objetivo estabelecer o regime de acesso e ingresso, nos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação [nome] (ESEJD).
 
 ###### Artigo 3.º — Condições de Acesso
 
-De acordo com o [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, podem candidatar-se aos Cursos Técnicos Superiores Profissionais (CTeSP) ministrados pela Escola Superior de Educação João de Deus:
+De acordo com o [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, podem candidatar-se aos Cursos Técnicos Superiores Profissionais (CTeSP) ministrados pela Escola Superior de Educação [nome]:
 
 1) Os titulares de um curso de ensino secundário ou de habilitação legalmente equivalente;
 
@@ -133,7 +135,7 @@ De acordo com o [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detal
 
 ###### Artigo 4.º — Ingresso no Ciclo de Estudos conducente ao Diploma de Técnico Superior Profissional
 
-1 - O ingresso nos cursos técnicos superiores profissionais ministrados na Escola Superior de Educação João de Deus rege-se de acordo com a Lei n.º 63/2016, de 13 de setembro, e por este regulamento.
+1 - O ingresso nos cursos técnicos superiores profissionais ministrados na Escola Superior de Educação [nome] rege-se de acordo com a Lei n.º 63/2016, de 13 de setembro, e por este regulamento.
 
 2 - A ESEJD explicita, anualmente, as condições de ingresso de cada curso, através de edital, e divulgado nos locais próprios e no sítio da internet da ESEJD.
 

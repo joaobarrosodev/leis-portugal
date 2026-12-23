@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -486,7 +488,7 @@ Sextas: das 9:00 às 12:00 horas.
 
 Geral: 253 700 400
 
-Telefone do Cidadão: 800 224 820
+Telefone do Cidadão: [número]
 
 ### CAPÍTULO III — Sistema de gestão de resíduos
 

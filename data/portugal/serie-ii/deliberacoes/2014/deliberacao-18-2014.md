@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Para cumprimento do estipulado no n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, se torna público que, por deliberação tomada em reunião da Câmara Municipal de 23 de dezembro de 2013 e em conformidade com o disposto no n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), na atual redação, foi constituída a Equipa Multidisciplinar de Desenvolvimento Organizacional, composta pelos seguintes elementos:
 
-José Manuel Caninhas Figueiredo - Chefe de Equipa;
+[nome] - Chefe de Equipa;
 
-Cristina Isabel de Ascensão Fernandes da Custódia, Elisabete Martins Ramos Robalo, Telma Alexandra Sanches Pombal, Sandra Fernandes Nobre - Técnicos Superiores.
+[nome], [nome], [nome], [nome] - Técnicos Superiores.
 
-Maria Luísa Pereira Vieira - Assistente Técnico.
+[nome] - Assistente Técnico.
 
-Marco Rafael Santos Silva - Técnico de Informática Adjunto
+[nome] - Técnico de Informática Adjunto
 
 27 de dezembro de 2013. - O Presidente, Dr. António Pinto Dias Rocha.
 

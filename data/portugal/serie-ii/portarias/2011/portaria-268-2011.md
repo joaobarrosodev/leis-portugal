@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,134 +94,134 @@ Alferes:
 
 JUR:
 
-ASPOF JUR 137169 L Luísa Dinis Teixeira dos Santos Carvalho DJFA
+ASPOF JUR [número] L [nome]
 
 PSI:
 
-ASPOF PSI 137175 E Raquel Sousa Esteves CPSIFA
+ASPOF PSI [número] E [nome]
 
 RHL-OFI:
 
-ASPOF RHL-OFI 137166 F Vítor Manuel Mesquita Ribeiro CFMTFA
+[nome] [número] F [nome]
 
-ASPOF RHL-OFI 136648 D Diogo Miguel Lourenço Ramos CRFA
+[nome] [número] D [nome]
 
-ASPOF RHL-OFI 137222 L Eric Iadir de Brito Lima AFA
+[nome] [número] L [nome]
 
-ASPOF RHL-OFI 137165 H Amândio Jorge Pereira Costa CFMTFA
+[nome] [número] H [nome]
 
-ASPOF RHL-OFI 137170 D Carla da Conceição Alves de Sousa CZAA
+[nome] [número] D [nome]
 
-ASPOF RHL-OFI 137171 B Ana Isa Ramos Varela CRFA
+[nome] [número] B [nome]
 
-ASPOF RHL-OFI 137223 J Ana Catarina dos Santos Carvalho DINST
+[nome] [número] J [nome]
 
-ASPOF RHL-OFI 137230 A Diogo Miguel de Matos E Pires CRFA
+[nome] [número] A [nome]
 
-ASPOF RHL-OFI 137239 E Ricardo Maio da Nova Monteiro BA11
+[nome] [número] E [nome] BA11
 
-ASPOF RHL-OFI 137163 A Hugo Miguel Peniche Ribeiro CZAA
+[nome] [número] A [nome]
 
-ASPOF RHL-OFI 137167 D Filipe André Gonçalves Pereira DINST
+[nome] [número] D [nome]
 
 TINF:
 
-ASPOF TINF 137130 E Bruno Filipe Silva Dinis DCSI
+ASPOF TINF [número] E [nome]
 
-ASPOF TINF 137124 L Mónica Alexandra Peca Vicente CFMTFA
+ASPOF TINF [número] L [nome]
 
-ASPOF TINF 137125 J Tiago da Fonte Ferreira Carvalho DCSI
+ASPOF TINF [número] J [nome]
 
-ASPOF TINF 137233 F Daniela Alexandra Marques dos Santos BALUM
+ASPOF TINF [número] F [nome]
 
-ASPOF TINF 137131 C Egídio Alberto Ribeiro Mendes DCSI
+ASPOF TINF [número] C [nome]
 
-ASPOF TINF 137129 A Nuno Duarte do Nascimento Silva DCSI
+ASPOF TINF [número] A [nome]
 
-ASPOF TINF 137224 G Luís Miguel Fernandes Cardoso EMGFA
+ASPOF TINF [número] G [nome]
 
-ASPOF TINF 137126 G Gonçalo Baptista Ferreira CFMTFA
+ASPOF TINF [número] G [nome]
 
-ASPOF TINF 137127 E Jorge Miguel Nunes Soares BA11
+ASPOF TINF [número] E [nome] BA11
 
 TMMA:
 
-ASPOF TMMA 137146 A Fernando Brito da Silva CZAA
+ASPOF TMMA [número] A [nome]
 
-ASPOF TMMA 137242 E Marco Paulo Lourenço BA11
+ASPOF TMMA [número] E [nome] BA11
 
-ASPOF TMMA 137140 B Bruno Filipe Mendes Silvestre BA1
+ASPOF TMMA [número] B [nome] BA1
 
-ASPOF TMMA 137154 B Nuno Miguel Marques Brás DMSA
+ASPOF TMMA [número] B [nome]
 
 TMMT:
 
-ASPOF TMMT 137148 H Filipe Alexandre Simões de Araújo BA6
+ASPOF TMMT [número] H [nome] BA6
 
-ASPOF TMMT 137147 K Inês Pais Tenreiro Pereira Bernardes BA11
+ASPOF TMMT [número] K [nome] BA11
 
 TMMEL:
 
-ASPOF TMMEL 137155 L Eduardo Caçador Marçal CFMTFA
+ASPOF TMMEL [número] L [nome]
 
-ASPOF TMMEL 137238 G Joaquim Manuel Simões Guia GAEMFA
+ASPOF TMMEL [número] G [nome]
 
-ASPOF TMMEL 137151 H Daniel Pacheco Machado dos Santos BA4
+ASPOF TMMEL [número] H [nome] BA4
 
-ASPOF TMMEL 137150 K António Pedro Cabral de Lemos BA4
+ASPOF TMMEL [número] K [nome] BA4
 
-ASPOF TMMEL 137152 F Eduardo Manuel Rodrigues Furtado BA5
+ASPOF TMMEL [número] F [nome] BA5
 
 TMAEQ:
 
-ASPOF TMAEQ 137157 G Nuno da Silva Cabaço Mendeiros BA6
+ASPOF TMAEQ [número] G [nome] BA6
 
-ASPOF TMAEQ 137156 J Teresa Maria Gomes Fernandes CFMTFA
+ASPOF TMAEQ [número] J [nome]
 
-ASPOF TMAEQ 137159 C Duarte Nuno Amorim dos Santos BA11
+ASPOF TMAEQ [número] C [nome] BA11
 
-ASPOF TMAEQ 137158 E Ana Alexandra Ramos Moreira da Silva BA5
+ASPOF TMAEQ [número] E [nome] BA5
 
-ASPOF TMAEQ 137160 G Alfa Umaro So CLAFA
+ASPOF TMAEQ [número] G Alfa [nome]
 
 TABST:
 
-ASPOF TABST 136672 G Sérgio Miguel Simões Gonçalo DS
+ASPOF TABST [número] G [nome]
 
-ASPOF TABST 137227 A Daniel Fontan da Silva Vargas CME
+ASPOF TABST [número] A [nome]
 
-ASPOF TABST 137162 C Ricardo José Guerreiro Guilherme BA1
+ASPOF TABST [número] C [nome] BA1
 
 PA-OFI:
 
-ASPOF PA-OFI 137177 A Bruno Miguel da Costa Gomes CA
+ASPOF PA-OFI [número] A [nome]
 
-ASPOF PA-OFI 137221 B Joaquim Miguel Caeiro Chapa CA
+ASPOF PA-OFI [número] B [nome]
 
-ASPOF PA-OFI 137173 J Marta Raquel Correia Nave BA1
+ASPOF PA-OFI [número] J [nome] BA1
 
 TOPS:
 
-ASPOF TOPS 137135 F Hugo da Silva Cabaço Mendeiros BA6
+[nome] [número] F [nome] BA6
 
-ASPOF TOPS 137133 K Cristina Ferreira Teixeira BA5
+[nome] [número] K [nome] BA5
 
-ASPOF TOPS 137134 H Pedro Miguel Ferreira da Silva CZAA
+[nome] [número] H [nome]
 
-ASPOF TOPS 137172 L Ruben Francisco Martins Amaral BA6
+[nome] [número] L [nome] BA6
 
-ASPOF TOPS 137137 B Rogério Filipe dos Santos Godinho BA11
+[nome] [número] B [nome] BA11
 
-ASPOF TOPS 137138 L Bruno Ricardo Costa Sousa BA4
+[nome] [número] L [nome] BA4
 
-ASPOF TOPS 137241 G Tiago José Roque Dias Raposo BA4
+[nome] [número] G [nome] BA4
 
-ASPOF TOPS 137132 A Bruno Filipe Couteiro dos Santos CA
+[nome] [número] A [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Dezembro de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-30 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+30 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204265511

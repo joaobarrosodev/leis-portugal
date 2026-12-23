@@ -4,7 +4,7 @@ id: pt:dre:2292926:por
 title: Despacho (extracto) n.º 10660/2009
 short_title: null
 summary: Nomeia, em comissão de serviço, docente do Centro de Estudos Judiciários, a tempo integral, a procuradora da República
-  Helena de Jesus Fernandes Gonçalves
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por despacho do Secretário de Estado Adjunto e da Justiça, em substituição do Ministro da Justiça, de 30 de Março de 2009:
 
-Licenciada Helena de Jesus Fernandes Gonçalves, Procuradora da República, nomeada em comissão de serviço, pelo período de três anos, para exercer as funções de docente do Centro de Estudos Judiciários, a tempo integral, nos termos dos n.os 1, 2, 3, 4, 6 e 7 do artigo 80.º, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de Janeiro, com efeitos a partir de 1 de Abril de 2009 (autorização prévia por deliberação do Conselho Superior do Ministério Público de 2 de Março de 2009).
+Licenciada [nome], Procuradora da República, nomeada em comissão de serviço, pelo período de três anos, para exercer as funções de docente do Centro de Estudos Judiciários, a tempo integral, nos termos dos n.os 1, 2, 3, 4, 6 e 7 do artigo 80.º, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de Janeiro, com efeitos a partir de 1 de Abril de 2009 (autorização prévia por deliberação do Conselho Superior do Ministério Público de 2 de Março de 2009).
 
 (Não carece de fiscalização prévia do T.C.)
 

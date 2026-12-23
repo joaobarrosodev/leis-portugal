@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 A Secretaria-Geral do Ministério da Administração Interna é a entidade responsável pela execução financeira dos procedimentos adstritos ao [Decreto-Lei n.º 54/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390), de 12 de agosto, que estabelece a programação de infraestruturas e equipamentos das forças de segurança e serviços do Ministério da Administração Interna.
 
-Neste contexto, foi identificada a necessidade de adquirir serviços para elaboração dos projetos de execução para as instalações do Posto Territorial e Subdestacamento de Controlo Costeiro de Aljezur, do Posto Territorial de Santo André, Posto Territorial de Vila Real de Santo António, do Posto Territorial de Figueira de Castelo Rodrigo, da Guarda Nacional Republicana (GNR), e do Edifício Rainha Santa Isabel do Comando Metropolitano do Porto, da Esquadra de S. Roque do Pico e da Esquadra de Cruz de Pau, da Polícia de Segurança Pública (PSP).
+Neste contexto, foi identificada a necessidade de adquirir serviços para elaboração dos projetos de execução para as instalações do Posto Territorial e Subdestacamento de Controlo Costeiro de Aljezur, do Posto Territorial de Santo André, Posto Territorial de Vila Real de Santo António, do Posto Territorial de Figueira de Castelo Rodrigo, da Guarda Nacional Republicana (GNR), e do Edifício Rainha Santa Isabel do Comando Metropolitano do Porto, da Esquadra de S. Roque do Pico e da Esquadra de [nome], da Polícia de Segurança Pública (PSP).
 
 Neste sentido foi desenvolvido o procedimento de contratação n.º 09/DPIE/2015 - Aquisição de serviços para elaboração de projetos de execução para a PSP e GNR, que se previa resultar num encargo orçamental a realizar entre 2019 e 2021, cuja abertura e assunção de encargos plurianuais foram, através do [Despacho n.º 4683/2019](https://diariodarepublica.pt/dr/detalhe/despacho/4683-2019-122260746), de 23 de abril, publicado no Diário da República, 2.ª série, n.º 89, de 9 de maio de 2019, da Secretária de Estado Adjunta e da Administração Interna.
 
@@ -134,7 +136,7 @@ Assim, considerando que a autorização para a assunção de encargos plurianuai
 
 ###### Artigo 1.º
 
-Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao serviço de elaboração dos projetos de execução para as instalações do Posto Territorial e Subdestacamento de Controlo Costeiro de Aljezur, do Posto Territorial de Santo André, Posto Territorial de Vila Real de Santo António, do Posto Territorial de Figueira de Castelo Rodrigo, da Guarda Nacional Republicana, e do Edifício Rainha Santa Isabel do Comando Metropolitano do Porto, da Esquadra de S. Roque do Pico e da Esquadra de Cruz de Pau, da Polícia de Segurança Pública, para os anos de 2019 a 2026, até ao montante máximo de 112 739,05 EUR (cento e doze mil, setecentos e trinta e nove euros e cinco cêntimos), acrescido de IVA nos termos legais.
+Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao serviço de elaboração dos projetos de execução para as instalações do Posto Territorial e Subdestacamento de Controlo Costeiro de Aljezur, do Posto Territorial de Santo André, Posto Territorial de Vila Real de Santo António, do Posto Territorial de Figueira de Castelo Rodrigo, da Guarda Nacional Republicana, e do Edifício Rainha Santa Isabel do Comando Metropolitano do Porto, da Esquadra de S. Roque do Pico e da Esquadra de [nome], da Polícia de Segurança Pública, para os anos de 2019 a 2026, até ao montante máximo de 112 739,05 EUR (cento e doze mil, setecentos e trinta e nove euros e cinco cêntimos), acrescido de IVA nos termos legais.
 
 ###### Artigo 2.º
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -495,9 +497,9 @@ Parque Ribeirinho
 
 Calçada da Av. da República
 
-Jardim Manuel Bivar
+Jardim [nome]
 
-Passeio em torno da Marina de Faro
+Passeio em torno da [nome]
 
 Largo D. Afonso III
 
@@ -1167,7 +1169,7 @@ III - Condicionantes de utilização
 
 Máximo de uma unidade por período de ocupação, para prestação de serviços de restauração ou bebidas.
 
-I - Localização: C.M. 1320 - Areal Gordo D
+I - Localização: C.M. 1320 - [nome] D
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/08/165000000/2700327019.pdf)
 
@@ -1349,13 +1351,13 @@ Localização: Largo Comandante Jacques Ives Cousteau, Praia de Faro - Montenegr
 
 Máximo de 1 unidade por período de ocupação
 
-Localização: Rua 25 de Abril, junto ao Cemitério da Conceição de Faro H
+Localização: Rua 25 de Abril, junto ao Cemitério da [nome] H
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/08/165000000/2700327019.pdf)
 
 Máximo de 4 unidades por período de ocupação
 
-Localização: Rua Estácio Veiga, n.º 1 a n.º 3, junto ao Cemitério de Estoi I
+Localização: Rua [morada] a n.º 3, junto ao Cemitério de Estoi I
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/08/165000000/2700327019.pdf)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ d) Avença de Morador: o utente, que seja pessoa singular, com residência no pe
 
 1 - Têm acesso a estacionamento através da “Avença de Morador”, a título gratuito, as pessoas singulares que com residência permanente do utente (mediante apresentação de certidão de domicílio fiscal), no perímetro designado por Zona A, que compreende as seguintes artérias:
 
-Praça da República, Avenida Dr. José Eduardo Vítor das Neves até ao entroncamento com a Rua de Roberto Ivens, Rua Luís Falcão de Sommer no troço entre a Rua D. Nuno Álvares Pereira e a Avenida Dr. José Eduardo Vítor das Neves, Rua D. João de Castro entre a Rua Luís Falcão de Sommer e o cruzamento com a Rua D. Nuno Álvares Pereira, Rua Dª Inês de Castro, Rua D. Nuno Álvares Pereira no troço entre o cruzamento com a Rua D. João de Castro e o entroncamento com a Rua Latino Coelho, Rua Latino Coelho entre a Rua D. Nuno Álvares Pereira e a Praça da República, Rua António Lucas, Rua Manuel Rodrigues Gameiro, Rua José Pires Dias e a Travessa de Santa Catarina.
+Praça da República, Avenida Dr. José Eduardo Vítor das Neves até ao entroncamento com a Rua de Roberto Ivens, Rua Luís Falcão de Sommer no troço entre a Rua D. Nuno Álvares Pereira e a Avenida Dr. José Eduardo Vítor das Neves, Rua D. João de Castro entre a Rua Luís Falcão de Sommer e o cruzamento com a Rua D. Nuno Álvares Pereira, Rua Dª [nome], Rua D. Nuno Álvares Pereira no troço entre o cruzamento com a Rua D. João de Castro e o entroncamento com a Rua Latino Coelho, Rua Latino Coelho entre a Rua D. Nuno Álvares Pereira e a Praça da República, Rua António Lucas, Rua Manuel Rodrigues Gameiro, Rua José Pires Dias e a Travessa de Santa Catarina.
 
 2 - Os residentes que reúnam os requisitos anteriormente previstos, têm de fazer prova de se encontrarem numa das seguintes situações:
 

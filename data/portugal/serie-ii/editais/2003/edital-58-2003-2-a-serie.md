@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Edital n.º 58/2003 (2.ª série). - A Faculdade de Direito da Universidade Nova
 
 O júri de selecção é constituído por:
 
-Presidente - Prof. Doutor Diogo Freitas do Amaral, presidente do conselho científico desta Faculdade.
+Presidente - Prof. [nome], presidente do conselho científico desta Faculdade.
 
 Vogais efectivos:
 
-Prof. Doutor José João Abrantes, professor auxiliar.
+Prof. [nome], professor auxiliar.
 
-Prof. Doutor Rui Pinto Duarte, professor auxiliar.
+Prof. [nome], professor auxiliar.
 
 Prazo de entrega das candidaturas - 10 dias após a publicação do edital no Diário da República.
 
@@ -106,6 +108,6 @@ Remuneração - Euro 986,49, correspondente ao índice 100 da categoria de estag
 
 Legislação aplicável - [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril.
 
-Os interessados devem dirigir a sua candidatura, por carta, acompanhada do curriculum vitae, ao director da Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa (telefone: 213847429/00).
+Os interessados devem dirigir a sua candidatura, por carta, acompanhada do curriculum vitae, ao director da Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa (telefone: [número]/00).
 
 5 de Dezembro de 2002. - O Director, Carlos Ferreira de Almeida.

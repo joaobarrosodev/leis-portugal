@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o Prof. Doutor José Joaquim da Silva Dias Coelho para desempenhar funções de acompanhamento das políticas, programas e medidas de outros países, especialmente da União Europeia, na área da sociedade da informação, que lhe sejam cometidas.
+1 - Nomear o Prof. [nome] para desempenhar funções de acompanhamento das políticas, programas e medidas de outros países, especialmente da União Europeia, na área da sociedade da informação, que lhe sejam cometidas.
 
 2 - A presente nomeação é feita por urgente conveniência de serviço ficando o nomeado com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e exercendo as suas funções na dependência do Ministro da Ciência e da Tecnologia.
 

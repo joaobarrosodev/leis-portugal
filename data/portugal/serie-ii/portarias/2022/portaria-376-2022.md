@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180830527:por
 title: Portaria n.º 376/2022
 short_title: null
-summary: Concessão da Medalha de Serviços Distintos, grau cobre, ao Sargento-Ajudante Hugo Miguel da Silva Rodrigues
+summary: Concessão da Medalha de Serviços Distintos, grau cobre, ao Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 376/2022
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o 9309798 Sargento-Ajudante ETI Hugo Miguel da Silva Rodrigues, que presta serviço na Equipa de Acompanhamento e Fiscalização (EAF) da execução do contrato de aquisição de dois Navios de Patrulha Oceânicos (NPO), desde 3 de março de 2016.
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o [número] Sargento-Ajudante [nome], que presta serviço na Equipa de Acompanhamento e Fiscalização (EAF) da execução do contrato de aquisição de dois Navios de Patrulha Oceânicos (NPO), desde 3 de março de 2016.
 
-O Sargento-Ajudante Silva Rodrigues desempenha a exigente função de Adjunto do Gestor de Projeto da Área Técnica de Comando, Controlo, Comunicações, Computadores, Informações, Automação e Armamento (C4IA2), o que compreende, no contexto da respetiva área, entre outros, a verificação e aprovação da documentação modificada do Projeto de Engenharia, o acompanhamento exaustivo e rigoroso dos processos construtivos, a receção e fiscalização do material, equipamentos e sistemas instalados nos navios, bem como do navio como um todo.
+O Sargento-Ajudante [nome] desempenha a exigente função de Adjunto do Gestor de Projeto da Área Técnica de Comando, Controlo, Comunicações, Computadores, Informações, Automação e Armamento (C4IA2), o que compreende, no contexto da respetiva área, entre outros, a verificação e aprovação da documentação modificada do Projeto de Engenharia, o acompanhamento exaustivo e rigoroso dos processos construtivos, a receção e fiscalização do material, equipamentos e sistemas instalados nos navios, bem como do navio como um todo.
 
-O Sargento-Ajudante Silva Rodrigues demonstrou possuir uma sólida formação e um importante conjunto de conhecimentos, nomeadamente, nas áreas do Sistema Integrado de Gestão da Plataforma, do Sistema Integrador de Informação e do Sistema Integrado de Navegação que, associado a um profundo sentido de responsabilidade, espírito empreendedor e uma elevada capacidade de organização, foi determinante para a execução, com notável eficiência e eficácia, de todas as ações que lhe foram confiadas. No âmbito do Material de Fornecimento do Estado (MFE), salienta-se o estudo da integração, e subsequente acompanhamento dos trabalhos de instalação a bordo, do Sistema Integrado de Controlo de Comunicações, cuja aquisição ocorreu já depois de iniciado o programa de construção, o que exigiu constantes e assertivas tomadas de decisão, quer na fase de revisão do Projeto de Engenharia, quer durante a respetiva instalação a bordo, o que permitiu mitigar o atraso inicial na entrega destes equipamentos.
+O Sargento-Ajudante [nome] demonstrou possuir uma sólida formação e um importante conjunto de conhecimentos, nomeadamente, nas áreas do Sistema Integrado de Gestão da Plataforma, do Sistema Integrador de Informação e do Sistema Integrado de Navegação que, associado a um profundo sentido de responsabilidade, espírito empreendedor e uma elevada capacidade de organização, foi determinante para a execução, com notável eficiência e eficácia, de todas as ações que lhe foram confiadas. No âmbito do Material de Fornecimento do Estado (MFE), salienta-se o estudo da integração, e subsequente acompanhamento dos trabalhos de instalação a bordo, do Sistema Integrado de Controlo de Comunicações, cuja aquisição ocorreu já depois de iniciado o programa de construção, o que exigiu constantes e assertivas tomadas de decisão, quer na fase de revisão do Projeto de Engenharia, quer durante a respetiva instalação a bordo, o que permitiu mitigar o atraso inicial na entrega destes equipamentos.
 
 É ainda de realçar a forma rigorosa, serena, determinada e proativa com que encarou o desafio de assumir os aspetos relacionados com a gestão da Área Técnica, em apoio direto ao Chefe da EAF, bem como os contributos para a gestão da garantia dos navios, na respetiva Área Técnica, em apoio ao Oficial de Garantia, considerando o elevado número de necessidades de correções, no momento da receção provisória, principalmente do primeiro navio entregue.
 
@@ -98,9 +100,9 @@ Militar de excelente trato, à sua competência técnico-profissional soube aind
 
 Para além das suas qualidades profissionais, são de destacar o seu valor humano, sociabilidade e espírito de cooperação, que contribuíram para a criação de sinergias de trabalho e lhe permitiram granjear a estima, o respeito e consideração, quer dos técnicos do Consórcio Construtor, quer da restante EAF.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento pela excecional dedicação ao serviço, extraordinário desempenho e vasta competência técnico-profissional do Sargento-Ajudante ETI Hugo Miguel da Silva Rodrigues, predicados que tiveram concretização em atos de serviço relevantes, extraordinários e importantes, dos quais resultaram honra e lustre para a Marinha, para a Direção-Geral de Recursos da Defesa Nacional e para o Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento pela excecional dedicação ao serviço, extraordinário desempenho e vasta competência técnico-profissional do Sargento-Ajudante [nome], predicados que tiveram concretização em atos de serviço relevantes, extraordinários e importantes, dos quais resultaram honra e lustre para a Marinha, para a Direção-Geral de Recursos da Defesa Nacional e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau cobre, ao Sargento-Ajudante ETI Hugo Miguel da Silva Rodrigues.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau cobre, ao Sargento-Ajudante [nome].
 
 9 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

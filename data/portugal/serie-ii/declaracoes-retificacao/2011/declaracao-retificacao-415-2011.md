@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Assim, onde se lê:
 
 «16 - Constituição do júri:
 
-Presidente - Eng.º Fernando Marques Sá Marinheiro, Técnico Superior (Engenheiro Civil);
+Presidente - Eng.º [nome], Técnico Superior (Engenheiro Civil);
 
-Vogais efectivos - Dr. Helder Alexandre Vaz Barata Pereira, Técnico Superior (Planeamento);
+Vogais efectivos - Dr. [nome], Técnico Superior (Planeamento);
 
-Arqt.º António José Marques Figueiredo (Arquitecto).»
+Arqt.º [nome] (Arquitecto).»
 
 deve ler-se:
 
 «16 - Constituição do júri:
 
-Presidente - Engenheiro Fernando Marques Sá Marinheiro, técnico superior (engenheiro civil).
+Presidente - Engenheiro [nome], técnico superior (engenheiro civil).
 
 Vogais efectivos:
 
-Dr. Helder Alexandre Vaz Barata Pereira, técnico superior (planeamento).
+Dr. [nome], técnico superior (planeamento).
 
-Arquitecto António José Almeida Guedes e Silva (arquitecto).»
+[nome] (arquitecto).»
 
 7 de Fevereiro de 2011. - O Presidente da Câmara, Manuel da Silva Soares.
 

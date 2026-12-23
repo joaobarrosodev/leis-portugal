@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,20 +146,20 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Prof. Doutor Rodrigo Ferrão de Paiva Martins, professor catedrático da Universidade Nova de Lisboa, Faculdade de Ciências e Tecnologia.
+Prof. [nome], professor catedrático da Universidade Nova de Lisboa, Faculdade de Ciências e Tecnologia.
 
-Prof. Doutor Moisés Simões Piedade, professor catedrático do Instituto Superior Técnico.
+Prof. [nome], professor catedrático do Instituto Superior Técnico.
 
-Prof.ª Doutora Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Prof.ª [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
-Prof. Doutor Carlos Eduardo Meneses Ribeiro, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Professor António Manuel Albuquerque Couto Pinto, professor-adjunto do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-adjunto do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Professora Helena Maria de Sousa Ramos, professora-adjunta do Instituto Superior de Engenharia de Lisboa.
+Professora [nome], professora-adjunta do Instituto Superior de Engenharia de Lisboa.
 
-Professor Fernando Rodrigues Teixeira, professor-adjunto do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-adjunto do Instituto Superior de Engenharia de Lisboa.
 
 26 de Setembro de 2002. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

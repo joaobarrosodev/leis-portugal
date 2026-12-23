@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ No âmbito das suas atribuições, compete ao Instituto do Cinema e do Audiovisu
 
 No âmbito do Acordo Cinematográfico de Coprodução entre Portugal e Itália, assinado em 19 de setembro de 1997, o ICA, I. P., celebrou, em 20 de maio de 2017, o Acordo Bilateral que criou o Fundo de Apoio ao Desenvolvimento de Coprodução de Obras Cinematográficas entre Itália e Portugal e que prevê a atribuição de apoios financeiros a projetos de coprodução luso-italiana;
 
-No âmbito do Convénio de Integração Cinematográfica Ibero-Americana, do Acordo Ibero-Americano de Coprodução Cinematográfica e Programa Ibermedia, é criado o Fundo de Codesenvolvimento de Projetos Cinematográficos e Audiovisuais Luso-Uruguaios, que tem por objeto a atribuição seletiva de subvenções a fundo perdido destinadas a apoiar o desenvolvimento de projetos de coprodução entre coprodutores estabelecidos em Portugal e no Uruguai;
+No âmbito do Convénio de Integração Cinematográfica Ibero-Americana, do Acordo Ibero-Americano de Coprodução Cinematográfica e Programa Ibermedia, é criado o Fundo de [nome], que tem por objeto a atribuição seletiva de subvenções a fundo perdido destinadas a apoiar o desenvolvimento de projetos de coprodução entre coprodutores estabelecidos em Portugal e no Uruguai;
 
 A abertura de procedimentos concursais para o ano de 2024 e correspondente execução dos programas e medidas de apoio previstos no [Decreto-Lei n.º 25/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414), de 24 de abril, bem como da celebração do novo protocolo entre o ICA, I. P., e o Film Fund Luxembourg, prevê a atribuição de apoios financeiros ao desenvolvimento de projetos de coprodução luso-luxemburgueses, os quais darão origem a projetos com execução financeira plurianual;
 

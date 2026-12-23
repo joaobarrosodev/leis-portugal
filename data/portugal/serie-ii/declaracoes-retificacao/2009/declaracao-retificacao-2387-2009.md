@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2387/2009
 
-Por ter havido troca na identificação dos directores executivos dos ACES do Tâmega II - Vale do Sousa Sul e Tâmega III - Vale do Sousa Norte (no sentido da Declaração de Rectificação n.º 32/2009, publicada no Diário da República, 1.ª série, n.º 94, de 15 de Maio de 2009), rectifica-se aquele despacho de 6 de Julho (publicado como despacho n.º 18 441/2009, no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009), sendo que onde se lê «Maria de Fátima Félix Gomes da Silva Gonçalves - ACES do Tâmega II - Vale do Sousa Norte» deve ler-se «Dr.ª Maria de Fátima Félix Gomes da Silva Gonçalves - ACES do Tâmega II - Vale do Sousa Sul» e onde se lê «Dr. Joaquim António da Rocha Moutinho de Carvalho - ACES do Tâmega III - Vale do Sousa Sul» deve ler-se «Dr. Joaquim António da Rocha Moutinho de Carvalho - ACES do Tâmega III - Vale do Sousa Norte».
+Por ter havido troca na identificação dos directores executivos dos ACES do Tâmega II - Vale do Sousa Sul e Tâmega III - Vale do Sousa Norte (no sentido da Declaração de Rectificação n.º 32/2009, publicada no Diário da República, 1.ª série, n.º 94, de 15 de Maio de 2009), rectifica-se aquele despacho de 6 de Julho (publicado como despacho n.º 18 441/2009, no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009), sendo que onde se lê «[nome] - ACES do Tâmega II - Vale do Sousa Norte» deve ler-se «Dr.ª [nome] - ACES do Tâmega II - Vale do Sousa Sul» e onde se lê «Dr. [nome] - ACES do Tâmega III - Vale do Sousa Sul» deve ler-se «Dr. [nome] - ACES do Tâmega III - Vale do Sousa Norte».
 
 15 de Setembro de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Regulamento n.º 61/2006. - Regulamento das provas de admissão para maiores de 23 anos. - Pelo [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, foi revogado o [Decreto-Lei n.º 198/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1979-381171), de 29 de Junho, e o respectivo respectivo regulamento do exame extraordinário de avaliação de capacidade para acesso ao ensino superior e foi definido um novo modelo de acesso ao ensino superior, que entrou em vigor no dia 22 de Março de 2006
 
-Deste modo, nos termos do artigo 14.º do mesmo decreto-lei, torna-se necessário dotar a Escola Superior de Saúde Ribeiro Sanches com o regulamento das provas a prestar pelos candidatos maiores de 23 anos que pretendam frequentar a Escola.
+Deste modo, nos termos do artigo 14.º do mesmo decreto-lei, torna-se necessário dotar a Escola Superior de Saúde [nome] com o regulamento das provas a prestar pelos candidatos maiores de 23 anos que pretendam frequentar a Escola.
 
-Assim, ouvidos os órgãos académicos competentes e nos termos da alínea a) do artigo 11.º e da alínea e) do artigo 17.º dos Estatutos da Escola Superior de Saúde Ribeiro Sanches, o director e o administrador aprovam o seguinte regulamento:
+Assim, ouvidos os órgãos académicos competentes e nos termos da alínea a) do artigo 11.º e da alínea e) do artigo 17.º dos Estatutos da Escola Superior de Saúde [nome], o director e o administrador aprovam o seguinte regulamento:
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente regulamento das provas de admissão à Escola Superior de Saúde Ribeiro Sanches, nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, estabelece os critérios pedagógicos e os procedimentos administrativos para admissão dos candidatos ao ensino superior maiores de 23 anos que se enquadrem na previsão do n.º 5 do artigo 12.º da Lei de Bases do Sistema Educativo, na redacção que lhe foi dada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto.
+1 - O presente regulamento das provas de admissão à Escola Superior de Saúde [nome], nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, estabelece os critérios pedagógicos e os procedimentos administrativos para admissão dos candidatos ao ensino superior maiores de 23 anos que se enquadrem na previsão do n.º 5 do artigo 12.º da Lei de Bases do Sistema Educativo, na redacção que lhe foi dada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto.
 
 2 - Este regulamento aplica-se aos candidatos que pretendam ingressar no próximo ano lectivo de 2006-2007.
 
@@ -132,7 +134,7 @@ A entrevista e a apreciação do currículo do candidato representam, cada uma, 
 
 ###### Artigo 5.º — Composição e forma de nomeação do júri
 
-O júri das provas é composto por um presidente e dois vogais, designados pelo director de entre os professores da Escola Superior de Saúde Ribeiro Sanches.
+O júri das provas é composto por um presidente e dois vogais, designados pelo director de entre os professores da Escola Superior de Saúde [nome].
 
 ###### Artigo 6.º — Recurso das classificações
 
@@ -154,6 +156,6 @@ No prazo de cinco dias úteis, contados da data da publicação dos resultados, 
 
 ###### Artigo 8.º — Casos omissos
 
-Aos casos omissos neste regulamento aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos regulamentos da Escola Superior de Saúde Ribeiro Sanches.
+Aos casos omissos neste regulamento aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos regulamentos da Escola Superior de Saúde [nome].
 
-23 de Março de 2006. - O Director da Escola Superior de Saúde Ribeiro Sanches, Pedro Amores da Silva. - O Administrador da COFAC - Cooperativa de Formação e Animação Cultural, Manuel de Almeida Damásio.
+23 de Março de 2006. - O Director da Escola Superior de Saúde [nome], Pedro Amores da Silva. - O Administrador da COFAC - Cooperativa de Formação e Animação Cultural, Manuel de Almeida Damásio.

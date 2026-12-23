@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Deliberação n.º 2126/2011
 
-Suspensão da Actividade de Distribuição por Grosso de Dispositivos Médicos exercida pela entidade "Biodesinfector - Serviços de Higienização Lda.", NIPC 506401880, e instauração de processo de contra-ordenação social.
+Suspensão da Actividade de Distribuição por Grosso de Dispositivos Médicos exercida pela entidade "Biodesinfector - Serviços de [nome].", NIPC [número], e instauração de processo de contra-ordenação social.
 
 O Conselho Directivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., considerando que:
 
-a) A sociedade comercial "Biodesinfector - Serviços de Higienização Lda.", NIPC 506401880, com sede social no Centro Empresarial Sintra Nascente - Av. Gago Coutinho, Edif. 1, 2710 Sintra, se dedica à actividade de distribuição por grosso de dispositivos médicos;
+a) A sociedade comercial "Biodesinfector - Serviços de [nome].", NIPC [número], com sede social no [morada]. 1, 2710 Sintra, se dedica à actividade de distribuição por grosso de dispositivos médicos;
 
 b) Ao abrigo do disposto nos artigo 36.º e seguintes do [Decreto-Lei n.º 145/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558), de 17 de Junho, o exercício da actividade de distribuição por grosso de dispositivos médicos está sujeito a notificação à autoridade competente e à fiscalização por parte desta nos termos do referido diploma legal;
 

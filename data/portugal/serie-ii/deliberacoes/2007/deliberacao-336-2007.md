@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038182:por
 title: Deliberação n.º 336/2007
 short_title: null
-summary: Autorização de licença sem vencimento por 90 dias da assistente principal de farmácia Helena Maria Milheiro de Mira
-  Galvão
+summary: Autorização de licença sem vencimento por 90 dias da assistente principal de farmácia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 336/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi à assistente principal de farmácia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, Helena Maria Milheiro Mira Galvão autorizada licença sem vencimento por 90 dias, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 2 de Janeiro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi à assistente principal de farmácia do quadro de pessoal do Hospital José [nome], Beja, [nome] autorizada licença sem vencimento por 90 dias, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 2 de Janeiro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

@@ -4,8 +4,8 @@ id: pt:dre:1889492:por
 title: Portaria n.º 719/2012
 short_title: null
 summary: Classifica como monumento de interesse público o Observatório Astronómico da Faculdade de Ciências da Universidade
-  do Porto/Professor Manuel de Barros e respetivas instalações, na Alameda do Monte da Virgem, Vila Nova de Gaia, freguesia
-  de Oliveira do Douro, concelho de Vila Nova de Gaia, distrito do Porto, e fixa a zona especial de proteção do mesmo monumento
+  do Porto/Professor [nome] e respetivas instalações, na Alameda do Monte da Virgem, Vila Nova de Gaia, freguesia de Oliveira
+  do Douro, concelho de Vila Nova de Gaia, distrito do Porto, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Portaria n.º 719/2012
 
-O Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor Manuel de Barros foi fundado em 1948 pelo Professor Manuel de Barros com o objetivo de permitir o estudo prático da Astronomia e a investigação específica nesta área.
+O Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor [nome] foi fundado em 1948 pelo Professor [nome] com o objetivo de permitir o estudo prático da Astronomia e a investigação específica nesta área.
 
 É constituído por um conjunto de construções e instalações dispersas por um vasto terreno, situado na Alameda do Monte da Virgem, criteriosamente implantadas por forma a responderem às diversas valências de formação e investigação, sendo de ressaltar, pela sua relevância arquitetónica, o edifício designado Círculo Meridiano e o edifício especificamente designado como Observatório, onde se instalam os diferentes espaços de trabalho, aulas e biblioteca, bem como todo o espólio laboratorial.
 
-A classificação do Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor Manuel de Barros e respetivas instalações reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: a importância do bem do ponto de vista da investigação histórica ou científica e o valor estético e técnico do bem.
+A classificação do Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor [nome] e respetivas instalações reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: a importância do bem do ponto de vista da investigação histórica ou científica e o valor estético e técnico do bem.
 
 A zona especial de proteção (ZEP) abrange a envolvente do Observatório, num perímetro aproximado de 350 m, tendo como referência o edifício do «meridiano». O limite apoia-se em estruturas físicas estáveis, neste caso arruamentos, e é praticamente coincidente com a zona verde de enquadramento paisagístico prevista no PDM de Gaia. A sua fixação visa salvaguardar a envolvente - mancha vegetal -, que justificou a opção pelo local de implantação e é determinante para uma leitura integrada do Observatório, e protegê-lo da poluição eletromagnética, que prejudicaria a investigação científica que ali decorre.
 
@@ -112,7 +114,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor Manuel de Barros e respetivas instalações, na Alameda do Monte da Virgem, Vila Nova de Gaia, freguesia de Oliveira do Douro, concelho de Vila Nova de Gaia, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o Observatório Astronómico da Faculdade de Ciências da Universidade do Porto/Professor [nome] e respetivas instalações, na Alameda do Monte da Virgem, Vila Nova de Gaia, freguesia de Oliveira do Douro, concelho de Vila Nova de Gaia, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

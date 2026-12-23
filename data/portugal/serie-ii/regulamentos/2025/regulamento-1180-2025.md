@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 A Ordem dos Médicos Dentistas torna público, nos termos do disposto no n.º 1 do artigo 4.º do Estatuto da Ordem dos Médicos Dentistas, artigo 17.º da [Lei n.º 2/2013](https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802) de 12 de dezembro e do n.º 1 do artigo 101.º do Código de Procedimento Administrativo, dar início ao período de consulta pública do projeto de regulamento de quotas e taxas da Ordem dos Médicos Dentistas, pelo período de 30 (trinta) dias úteis contados da data da publicação do presente aviso.
 
-As propostas devem ser remetidas para o seguinte endereço eletrónico: cd@omd.pt.
+As propostas devem ser remetidas para o seguinte endereço eletrónico: [número].
 
 Regulamento de Quotas e Taxas da OMD
 

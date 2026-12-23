@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 881/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 25 de janeiro de 2012, foi autorizada a Maria Angelina Gonçalves Calado, Assistente Graduada Sénior de Pediatria, a redução de uma hora do seu horário semanal (de 38 horas para 37 horas), ao abrigo do n.º 10, do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, com alteração dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de fevereiro, aplicável nos termos do artigo 32.º n.º 3 c), do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), com efeitos a 01 de fevereiro de 2012.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 25 de janeiro de 2012, foi autorizada a [nome], Assistente Graduada Sénior de Pediatria, a redução de uma hora do seu horário semanal (de 38 horas para 37 horas), ao abrigo do n.º 10, do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, com alteração dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de fevereiro, aplicável nos termos do artigo 32.º n.º 3 c), do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), com efeitos a 01 de fevereiro de 2012.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

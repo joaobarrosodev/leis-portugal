@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 655/2004 (2.ª série)
 
-Edital n.º 655/2004 (2.ª série). - 1 - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da publicação do presente edital, para recrutamento de assistentes para a Escola Superior de Estudos Industriais e de Gestão, para a área científica de Ciências e Tecnologias da Documentação e Informação, grupo de disciplinas de Ciências Documentais, variante de Arquivo.
+Edital n.º 655/2004 (2.ª série). - 1 - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da publicação do presente edital, para recrutamento de assistentes para a Escola Superior de Estudos Industriais e de Gestão, para a área científica de Ciências e Tecnologias da Documentação e Informação, grupo de disciplinas de Ciências Documentais, variante de Arquivo.
 
 1.1 - O número de assistentes a admitir dependerá da carga horária total cujo ensino é da responsabilidade da respectiva área.
 

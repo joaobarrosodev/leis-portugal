@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1526/2011
 
-O Dr. Manuel Marques Nogueira dos Santos, vogal do conselho de administração dos Serviços Municipalizados de Electricidade, Água e Saneamento da Câmara Municipal da Maia, faz público que, nos termos do artigo 148.º do Código do Procedimento Administrativo, se rectifica o aviso n.º 19507/2011, publicado no Diário da República, 2.ª série, n.º 188, de 29 de Setembro de 2011, referente à celebração do contrato de trabalho em funções públicas, por tempo indeterminado.
+O Dr. [nome], vogal do conselho de administração dos Serviços Municipalizados de Electricidade, Água e Saneamento da Câmara Municipal da Maia, faz público que, nos termos do artigo 148.º do Código do Procedimento Administrativo, se rectifica o aviso n.º 19507/2011, publicado no Diário da República, 2.ª série, n.º 188, de 29 de Setembro de 2011, referente à celebração do contrato de trabalho em funções públicas, por tempo indeterminado.
 
 Assim, onde se lê «9.ª posição remuneratória e o nível 14 da tabela remuneratória única» deve ler-se «1.ª posição remuneratória e nível 5 da tabela remuneratória única».
 

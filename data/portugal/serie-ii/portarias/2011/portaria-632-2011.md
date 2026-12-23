@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611658:por
 title: Portaria n.º 632/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao licenciado Gonçalo de Saldanha da Bandeira Botelho de Sousa
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 632/2011
 
-Ao cessar as funções de assessor do Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, é de louvar a acção do licenciado Gonçalo de Saldanha da Bandeira Botelho de Sousa pela forma leal, dedicada e competente como exerceu este cargo.
+Ao cessar as funções de assessor do Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, é de louvar a acção do licenciado [nome] pela forma leal, dedicada e competente como exerceu este cargo.
 
 Revelando um domínio absoluto sobre as complexas matérias alvo do seu trabalho de apreciação jurídica, desempenhou as suas funções com total profissionalismo e disponibilidade, além de um grande rigor, revelando-se fundamental para o funcionamento eficaz daquele Gabinete.
 
-Atento quanto precede, expresso o meu público reconhecimento pela forma dedicada como o licenciado Gonçalo de Saldanha da Bandeira Botelho de Sousa desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, expresso o meu público reconhecimento pela forma dedicada como o licenciado [nome] desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao licenciado Gonçalo de Saldanha da Bandeira Botelho de Sousa.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao licenciado [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

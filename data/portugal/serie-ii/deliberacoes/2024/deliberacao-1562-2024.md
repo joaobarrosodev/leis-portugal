@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898480866:por
 title: Deliberação n.º 1562/2024
 short_title: null
-summary: Designação em cargo dirigente de Lúbelia Maria de Melo Figueiredo Chaves.
+summary: Designação em cargo dirigente de [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Bárbara Pereira Torres de Medeiros Chaves, Presidente da Câmara Municipal de V
 
 Considerando que o Regulamento de Organização dos Serviços Municipais da Câmara Municipal de Vila do Porto consta do Despacho n.º 473/2011 publicado na 2.ª série do Diário da República, n.º 5, de 7 de janeiro de 2011, no qual se prevê a unidade orgânica “Divisão Administrativa e Financeira”, conforme artigo 5.º
 
-Designo, em regime de comissão de serviço pelo prazo de três anos para provimento do cargo, como titular do cargo de direção intermédia de 2.º grau, a Dr.ª Lubélia Maria de Melo Figueiredo Chaves, técnica superior do mapa de pessoal do Município, no cargo de Chefe de Divisão Administrativa e Financeira;
+Designo, em regime de comissão de serviço pelo prazo de três anos para provimento do cargo, como titular do cargo de direção intermédia de 2.º grau, a Dr.ª [nome], técnica superior do mapa de pessoal do Município, no cargo de Chefe de Divisão Administrativa e Financeira;
 
 A presente designação funda-se na experiência, formação profissional e no currículo da ora designada cuja síntese curricular consta em Anexo ao presente despacho do qual faz parte integrante.
 
@@ -110,36 +112,6 @@ O presente despacho produz efeitos à data de 1 de novembro de 2024.
 
 Nota curricular
 
-Dados Biográficos:
-
-Nome: Lubélia Maria de Melo Figueiredo Chaves.
-
-Data de Nascimento: [data].
-
-Habilitações: Licenciada em Organização e Gestão de Empresas, Universidade dos Açores;
-
-Membro da Ordem dos Contabilistas Certificados;
-
-Formação Pedagógica de Formadores.
-
-Atividade Profissional:
-
-04/2003 à data atual:
-
-Técnica Superior da Câmara Municipal de Vila do Porto;
-
-Técnica Superior em relação jurídica de emprego público com contrato de trabalho em funções públicas por tempo indeterminado desde 1 de abril de 2003, tendo existido dois períodos intercalares:
-
-De novembro de 2004 a outubro de 2005 com o cargo de deputada regional, com participação nas Comissões de Política Geral (Administração Local e Proteção Civil) e de Acompanhamento do Acordo da Base das Lages.
-
-De 15 de fevereiro de 2006 a 31 de agosto de 2022 em comissão de serviço a exercer as funções de Presidente do Conselho de Administração na Ilhas de Valor SA, com responsabilidade na área económica e financeira necessária ao bom desempenho da empresa pública, de vários investimentos e atividades em diferentes ilhas, nomeadamente de gestão administrativa e financeira com formação na elaboração de orçamentos, relatório de contas, inventários, marketing, gestão estratégica, de pessoal e procedimentos de contratação pública para empreitadas e aquisição de bens e serviços.
-
-De 1 de setembro de 2022 a setembro de 2023 a exercer funções de Técnica Superior no setor de aprovisionamento e contratação pública da Câmara Municipal.
-
-Desde 1 de outubro de 2023 e até à presente data a exercer funções de Chefe de Divisão Administrativa e Financeira, em regime de substituição, na Câmara Municipal de Vila do Porto.
-
-De 04/1998 - 03/2003 - Vogal Administrativa do Conselho de Administração do Centro de Saúde de Vila do Porto.
-
-2000-2002 - Formadora da Escola Profissional da CCIPD.
+[…]
 
 318379763

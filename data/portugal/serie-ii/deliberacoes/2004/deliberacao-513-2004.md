@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 513/2004
 
-Deliberação n.º 513/2004. - Por deliberação do conselho de administração em funções em 19 de Dezembro de 2000, foi autorizada a prorrogação da licença sem vencimento, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, a partir de 1 de Fevereiro de 1999, da técnica de diagnóstico e terapêutica de 2.ª classe de fisioterapia Maria José Goulão Ferreira.
+Deliberação n.º 513/2004. - Por deliberação do conselho de administração em funções em 19 de Dezembro de 2000, foi autorizada a prorrogação da licença sem vencimento, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, a partir de 1 de Fevereiro de 1999, da técnica de diagnóstico e terapêutica de 2.ª classe de fisioterapia [nome].
 
 6 de Abril de 2004. - Pelo Conselho de Administração, Paulo Martins.

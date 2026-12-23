@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1879/2010
 
-Por ter saído com inexactidão o aviso n.º 15 696/2010, respeitante ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público, por tempo indeterminado, para o preenchimento de um posto de trabalho destinado a técnico de diagnóstico e terapêutica, no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, rectifica-se que onde se lê «2.º Vogal efectivo: Maria João Silva Fernandes de Seia, Técnica de 1.ª classe, do ACES Grande Lisboa VII - Amadora» deve ler-se «2.º Vogal efectivo: Helena Paula Santos Natário, Técnica de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central» e onde se lê «2.º Vogal suplente: Helena Paula Santos Natário, Técnica de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central» deve ler-se «2.º Vogal suplente: Maria João Silva Fernandes de Seia, Técnica de 1.ª classe, do ACES Grande Lisboa VII - Amadora».
+Por ter saído com inexactidão o aviso n.º 15 696/2010, respeitante ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público, por tempo indeterminado, para o preenchimento de um posto de trabalho destinado a técnico de diagnóstico e terapêutica, no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, rectifica-se que onde se lê «2.º Vogal efectivo: [nome], Técnica de 1.ª classe, do ACES Grande Lisboa VII - Amadora» deve ler-se «2.º Vogal efectivo: [nome], Técnica de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central» e onde se lê «2.º Vogal suplente: [nome], Técnica de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central» deve ler-se «2.º Vogal suplente: [nome], Técnica de 1.ª classe, do ACES Grande Lisboa VII - Amadora».
 
 9 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

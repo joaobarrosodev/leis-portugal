@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 445/2022
 
-Retificação do [Aviso n.º 2982/2022](https://diariodarepublica.pt/dr/detalhe/aviso/2982-2022-179008842) - Designação em cargo de dirigente de 2.º grau - Ana Maria dos Santos Serol Bigodinho
+Retificação do [Aviso n.º 2982/2022](https://diariodarepublica.pt/dr/detalhe/aviso/2982-2022-179008842) - Designação em cargo de dirigente de 2.º grau - [nome]
 
 Por ter sido publicado com inexatidão o [Aviso n.º 2982/2022](https://diariodarepublica.pt/dr/detalhe/aviso/2982-2022-179008842), no Diário da República, 2.ª série, n.º 30, de 11 de fevereiro de 2022, para os devidos efeitos se torna pública a retificação, pelo que, onde se lê:
 

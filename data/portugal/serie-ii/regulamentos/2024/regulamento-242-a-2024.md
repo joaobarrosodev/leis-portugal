@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -285,7 +287,7 @@ d) Possuir a sua situação contributiva regularizada perante a Autoridade Tribu
 
 ###### Artigo 14.º — Inscrição no RAF
 
-1 - As entidades devem apresentar o seu pedido de inscrição no Gabinete de Cultura do Município da Horta ou por via eletrónica para o endereço RAF@cmhorta.pt, através do respetivo formulário, devidamente preenchido e acompanhado dos seguintes documentos:
+1 - As entidades devem apresentar o seu pedido de inscrição no Gabinete de Cultura do Município da Horta ou por via eletrónica para o endereço [número], através do respetivo formulário, devidamente preenchido e acompanhado dos seguintes documentos:
 
 a) Cópia do Cartão de Identificação de Pessoa Coletiva (NIPC);
 

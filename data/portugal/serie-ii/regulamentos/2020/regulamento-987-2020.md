@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Rua B do Parque Industrial de ambos os lados, com indicação de posição.
 
 3.4 - Trânsito proibido condicionado
 
-Início da Rua André Gomes Pereira e Via P1 e Via P2 a pesados (3,5t) (junto ao entroncamento com a Avenida do Alandroal e junto ao entroncamento da Via U1 e junto ao entroncamento da Rua Eng.º Duarte Pacheco).
+Início da Rua [morada] e Via P2 a pesados (3,5t) (junto ao entroncamento com a Avenida do Alandroal e junto ao entroncamento da Via U1 e junto ao entroncamento da Rua Eng.º Duarte Pacheco).
 
 4 - Sinalização de cedência de passagem
 

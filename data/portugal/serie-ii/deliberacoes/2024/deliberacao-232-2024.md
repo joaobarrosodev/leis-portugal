@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 1.1.9 - A Encarregada de Proteção de Dados (EPD).
 
-1.2 - Ao Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva:
+1.2 - Ao Vogal do Conselho de Administração, Eng.º [nome]:
 
 1.2.1 - A Direção de Conformidade e Controlo de Gestão (DCC);
 
@@ -174,9 +176,9 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 1.2.9 - O Responsável de Cibersegurança Interna (RCI).
 
-1.3 - Na ausência ou impedimento da Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata, as competências nesta delegadas pelo Conselho de Administração têm-se por delegadas no Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva.
+1.3 - Na ausência ou impedimento da Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata, as competências nesta delegadas pelo Conselho de Administração têm-se por delegadas no Vogal do Conselho de Administração, Eng.º [nome].
 
-1.4 - Na ausência ou impedimento do Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva, as competências nele delegadas têm-se por delegadas na Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata.
+1.4 - Na ausência ou impedimento do Vogal do Conselho de Administração, Eng.º [nome], as competências nele delegadas têm-se por delegadas na Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata.
 
 2 - O Conselho de Administração delibera delegar nos seus membros as seguintes competências:
 
@@ -266,7 +268,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 3 - Delegação de competências nos demais membros do Conselho de Administração:
 
-3.1 - No Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva:
+3.1 - No Vogal do Conselho de Administração, Eng.º [nome]:
 
 3.2 - Na área de gestão geral:
 

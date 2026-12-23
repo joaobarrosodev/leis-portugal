@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -257,9 +259,9 @@ b) AAAF de Côja - Município de Arganil;
 
 c) AAAF de S. Martinho da Cortiça- Município de Arganil;
 
-d) AAAF e CAF de Pomares - Cáritas Diocesana de Coimbra;
+d) AAAF e CAF de Pomares - [nome];
 
-e) AAAF e CAF de Pombeiro da Beira - Cáritas Diocesana de Coimbra;
+e) AAAF e CAF de Pombeiro da Beira - [nome];
 
 f) AAAF de Sarzedo - Centro Social e Paroquial do Sarzedo.
 

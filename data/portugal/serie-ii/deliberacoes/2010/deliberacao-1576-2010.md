@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2029032:por
 title: Deliberação n.º 1576/2010
 short_title: null
-summary: Autorizada a renovação de licença especial para exercício de funções em Macau a Hermánio Mesquita dos Santos Sousa
-  - enfermeiro-chefe
+summary: Autorizada a renovação de licença especial para exercício de funções em Macau a [nome] - enfermeiro-chefe
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Joaquim Urbano de 26-08-2010:
 
-Hermínio Mesquita dos Santos Sousa - autorizada, por delegação de competências, a renovação da licença especial para o exercício de funções transitórias na Região Autónoma de Macau, pelo período de um ano, com efeitos a partir de 01-08-2010 (Isento de fiscalização prévia pelo TC)
+[nome] - autorizada, por delegação de competências, a renovação da licença especial para o exercício de funções transitórias na Região Autónoma de Macau, pelo período de um ano, com efeitos a partir de 01-08-2010 (Isento de fiscalização prévia pelo TC)
 
 1 de Setembro de 2010. - O Presidente do Conselho de Administração, Dr. Jorge Mourão.
 

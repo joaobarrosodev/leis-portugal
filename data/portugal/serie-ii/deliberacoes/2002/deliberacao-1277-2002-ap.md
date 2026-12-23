@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,40 +92,40 @@ Deliberação n.º 1277/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a celebração de contratos de trabalho a termo certo, por um período de seis meses, eventualmente renováveis, com início em 1 de Abril de 2002, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os profissionais abaixo indicados, para exercerem funções correspondentes à categoria de auxiliar de acção médica:
 
-Amélia Maria Gomes Ribeiro.
+[nome].
 
-Ângela Maria Casimiro Guimarães.
+[nome].
 
-Ângela Maria Ferreira Sousa.
+[nome].
 
-Daniela Sofia da Cunha Moreira.
+[nome].
 
-Diana Andreia Gonçalves Martins.
+[nome].
 
-Elvira Ribeiro da Costa Silva.
+[nome].
 
-Helena Maria Sampaio da Cunha.
+[nome].
 
-Helga Eliane Oliveira Martins Azevedo.
+[nome].
 
-Joaquim dos Anjos Carneiro da Silva.
+[nome].
 
-Laurinda de Jesus Salgado Freitas.
+[nome].
 
-Laurinda Mendes Garcia Lobo.
+[nome].
 
-Luísa das Dores de Carvalho Cardoso.
+[nome].
 
-Maria Cacilda Pinto Ferreira.
+[nome].
 
-Maria José da Costa Fonseca.
+[nome].
 
-Maria Rosa da Silva Martins.
+[nome].
 
-Olívia Inês Pinto Teixeira.
+[nome].
 
-Sandra Amélia Leite da Silva.
+[nome].
 
-Sónia Maria Cardoso Salgado.
+[nome].
 
 9 de Maio de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

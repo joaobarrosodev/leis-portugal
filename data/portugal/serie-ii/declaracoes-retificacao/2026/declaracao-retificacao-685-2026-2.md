@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Assim:
 
 No sumário, onde se lê:
 
-«Renova as comissões de serviço dos dirigentes intermédios de 1.º grau Ana Mafalda Sardinha de Freitas Caetano Antunes e Álvaro Eduardo da Costa Amaral.»
+«Renova as comissões de serviço dos dirigentes intermédios de 1.º grau [nome].»
 
 deve ler-se:
 
-«Renova as comissões de serviço dos dirigentes intermédios de 1.º grau Ana Mafalda Sardinha de Freitas Caetano Nunes e Álvaro Eduardo da Costa Amaral.»
+«Renova as comissões de serviço dos dirigentes intermédios de 1.º grau [nome].»
 
 Na alínea b), onde se lê:
 
-«b) Ana Mafalda Sardinha de Freitas Caetano Antunes, no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;»
+«b) [nome], no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;»
 
 deve ler-se:
 
-«b) Ana Mafalda Sardinha de Freitas Caetano Nunes, no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;»
+«b) [nome], no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;»
 
 4 de agosto de 2026. - A Vogal do Conselho Diretivo, Sofia Athayde Rodrigues Pereira de Penha Monteiro.
 

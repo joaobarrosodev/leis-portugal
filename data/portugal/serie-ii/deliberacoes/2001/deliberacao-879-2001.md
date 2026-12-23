@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 879/2001. - Por deliberação de 8 de Março de 2001 do conselho de administração:
 
-Sónia Fernandes da Silva, Margarida Bravo dos Mártires Antunes, Carla Maria Almeida Henriques Costa, Sónia Sara Simões Ambrósio e Anabela Simão Pereira Gonçalves, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciarem o regime de horário acrescido de quarenta e duas horas semanais, a partir de 19 de Março de 2001.
+[nome], [nome], [nome], [nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciarem o regime de horário acrescido de quarenta e duas horas semanais, a partir de 19 de Março de 2001.
 
 Por deliberação de 15 de Março de 2001 do conselho de administração:
 
-Alice Maria Guedes Ventura Ferreira, enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 19 de Março de 2001.
+[nome], enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 19 de Março de 2001.
 
-Susana Paulo Costa Ferreira Duro, enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Abril de 2001.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Abril de 2001.
 
 5 de Abril de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

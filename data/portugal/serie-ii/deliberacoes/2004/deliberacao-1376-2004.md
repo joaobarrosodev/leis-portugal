@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1376/2004. - Por deliberação de 19 de Outubro de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Carla Alexandra Lopes Simões, técnica de saúde ambiental de 2.ª classe do Centro de Saúde de Póvoa de Lanhoso - autorizada a equiparação a bolseiro para frequência do 2.º ciclo da licenciatura em Saúde Ambiental, a tempo parcial, de 30 de Setembro de 2004 a 16 de Julho de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], técnica de saúde ambiental de 2.ª classe do Centro de Saúde de Póvoa de Lanhoso - autorizada a equiparação a bolseiro para frequência do 2.º ciclo da licenciatura em Saúde Ambiental, a tempo parcial, de 30 de Setembro de 2004 a 16 de Julho de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 2 de Novembro de 2004. - O Coordenador, Carlos de Carvalho Moreira.

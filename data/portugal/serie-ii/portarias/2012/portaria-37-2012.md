@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701262:por
 title: Portaria n.º 37/2012
 short_title: null
-summary: Nomeação do sargento-mor Francisco Alberto Pires, em substituição do sargento-chefe Vítor Manuel Reis Mineiro
+summary: Nomeação do sargento-mor [nome], em substituição do sargento-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 37/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o sargento-mor (05182182) Francisco Alberto Pires para o cargo «OEA LXX 0060» - Assistant (Administration) no FC HQ Madrid, em Madrid, Reino de Espanha, em substituição do sargento-chefe (1456681) Vítor Manuel Reis Mineiro, que fica exonerado do referido cargo pela presente portaria, na data em que o militar agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o sargento-mor ([número]) [nome] para o cargo «OEA LXX 0060» - Assistant (Administration) no FC HQ Madrid, em Madrid, Reino de Espanha, em substituição do sargento-chefe ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o militar agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

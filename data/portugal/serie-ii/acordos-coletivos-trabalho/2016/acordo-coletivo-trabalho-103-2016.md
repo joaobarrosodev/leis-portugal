@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,11 +123,11 @@ Considerando que a Câmara Municipal de Ovar, empenhada na maior eficácia e efi
 
 Pela Câmara Municipal de Ovar:
 
-O Presidente, Salvador Malheiro Ferreira Silva;
+O Presidente, [nome];
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, Secretário-Geral do SINTAP e José Ribeiro Jacinto dos Santos, na qualidade de Secretario Nacional e mandatário do SINTAP.
+[nome], Secretário-Geral do [nome], na qualidade de Secretario Nacional e mandatário do SINTAP.
 
 Acordo Coletivo de Entidade Empregadora Pública para o Município de Ovar
 
@@ -665,9 +667,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral do SINTAP;
+[nome], na qualidade de Secretário-Geral do SINTAP;
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e Mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e Mandatário do SINTAP.
 
 Depositado em 16 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 431/2015, a fls. 92 do Livro n.º 1.
 

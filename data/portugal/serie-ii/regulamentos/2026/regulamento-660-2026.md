@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,9 +238,9 @@ d) Certificado de navegabilidade da embarcação, quando aplicável;
 
 1 - De acordo com o princípio do utilizador-pagador, pela atribuição da licença é devido o pagamento de uma taxa de utilização privativa de recursos hídricos do domínio público, nos termos do n.º 4.1 do artigo 4.º do Regulamento de Tarifas da marina de Lisboa, cujo valor é revisto anualmente.
 
-2 - Pela utilização das infraestruturas geridas pela APL, S. A., é devida uma taxa de estacionamento das embarcações, em função das características de cada embarcação, nos termos do Regulamento de Tarifas da Marina de Lisboa, cujo valor é revisto anualmente.
+2 - Pela utilização das infraestruturas geridas pela APL, S. A., é devida uma taxa de estacionamento das embarcações, em função das características de cada embarcação, nos termos do Regulamento de Tarifas da [nome], cujo valor é revisto anualmente.
 
-3 - As embarcações que utilizem os pontões que a APL, S. A. afete à atividade da náutica de recreio ficam sujeitas ao pagamento das taxas aplicáveis à náutica de recreio, previstas no Regulamento de Tarifas da Marina de Lisboa.
+3 - As embarcações que utilizem os pontões que a APL, S. A. afete à atividade da náutica de recreio ficam sujeitas ao pagamento das taxas aplicáveis à náutica de recreio, previstas no Regulamento de Tarifas da [nome].
 
 4 - A utilização de infraestruturas da APL, S. A., para efeitos de embarque e desembarque de passageiros, encontra-se sujeita a autorização prévia da APL, S. A., bem como ao pagamento de uma taxa, nos termos do n.º 4.2 do artigo 4.º do Regulamento de Tarifas do Porto de Lisboa.
 

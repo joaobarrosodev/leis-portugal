@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +85,10 @@ validation:
 
 # Declaração n.º 386/2008
 
-Declara-se que fica sem efeito a inclusão de José Eduardo Afonso Anastácio, professor da Escola Secundária C/3.º Ciclo D. Manuel I, no Diário da República, n.º 189, de 29 de Setembro de 2006 (aviso n.º 10 726/2006, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor da Escola Secundária C/3.º Ciclo [nome] I, no Diário da República, n.º 189, de 29 de Setembro de 2006 (aviso n.º 10 726/2006, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Lurdes Ladeira Oliveira Pires Carriço, professora do Agrupamento de Escolas Terras Larus, no Diário da República, n.º 195, de 8 de Outubro de 2008 (aviso n.º 24 760/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas Terras Larus, no Diário da República, n.º 195, de 8 de Outubro de 2008 (aviso n.º 24 760/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Odete Rosalina Clímaco Guarda, ajudante principal do Instituto dos Registos e do Notariado, I. P., no Diário da República, n.º 216, de 6 de Novembro de 2008 (aviso n.º 26 532/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], ajudante principal do Instituto dos Registos e do Notariado, I. P., no Diário da República, n.º 216, de 6 de Novembro de 2008 (aviso n.º 26 532/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 27 de Novembro de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

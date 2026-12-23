@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 29/2004. - Por deliberação de 26 de Novembro de 2003 do conselho de administração deste Centro:
 
-Isabel Maria Gândara Alves, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Dezembro de 2003, pelo período de três meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Dezembro de 2003, pelo período de três meses.
 
 11 de Dezembro de 2003. - O Administrador Hospitalar, Carlos Gante.

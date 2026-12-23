@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Nos termos, foi o presente Regulamento, em cumprimento do disposto no n.º 1 do 
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-1 - O presente regulamento estabelece as regras de administração e gestão dos cemitérios de Pousos, Vidigal, Barreira, Mourã e Cortes.
+1 - O presente regulamento estabelece as regras de administração e gestão dos cemitérios de Pousos, Vidigal, Barreira, [nome].
 
 2 - Fica excluída do âmbito de aplicação deste regulamento, a gestão do cemitério de Leiria, por ser propriedade do Município de Leiria.
 
@@ -228,7 +230,7 @@ As taxas e demais encargos resultantes da aplicação do regulamento constam de 
 
 ###### Artigo 7.º — Âmbito
 
-1 - Os cemitérios de Pousos, Vidigal, Barreira, Mourã e Cortes destinam-se à inumação de cadáveres de indivíduos naturais, falecidos ou residentes, à data do óbito, na área da União de Freguesias.
+1 - Os cemitérios de Pousos, Vidigal, Barreira, [nome] destinam-se à inumação de cadáveres de indivíduos naturais, falecidos ou residentes, à data do óbito, na área da União de Freguesias.
 
 2 - Poderão ainda ser inumados nos referidos cemitérios, observadas as disposições legais, e regulamentares:
 
@@ -672,7 +674,7 @@ Nos termos do disposto na alínea ll) do n.º 1 do artigo 16.º da [Lei n.º 75/
 
 ###### Artigo 55.º — Obras de construção, conservação e restauro
 
-As obras de construção, conservação e restauro a levar a efeito nos cemitérios de Pousos, Vidigal, Barreira, Mourã e Cortes obedecem ao Regime Jurídico da Edificação.
+As obras de construção, conservação e restauro a levar a efeito nos cemitérios de Pousos, Vidigal, Barreira, [nome] obedecem ao Regime Jurídico da Edificação.
 
 ###### Artigo 56.º — Características a que deve obedecer a construção de jazigos
 
@@ -724,7 +726,7 @@ Características a que deve obedecer as sepulturas concessionadas.
 
 1 - As sepulturas concessionadas, a serem revestidas de pedra, terão obrigatoriamente de obedecer às seguintes dimensões:
 
-1.1 - Nos cemitérios de Pousos, Vidigal, Barreira, Mourã e Cortes:
+1.1 - Nos cemitérios de Pousos, Vidigal, Barreira, [nome]:
 
 1.1.1 - Na zona R.I. P. - Pousos:
 
@@ -750,7 +752,7 @@ d) Altura máxima da ornamentação - 1,10 m (não deve exceder);
 
 e) Requerer autorização à J.F. e pagamento de taxa de colocação.
 
-1.3 - Nas restantes zonas (Cemitério dos Pousos, Vidigal, Barreira, Mourã e Cortes):
+1.3 - Nas restantes zonas (Cemitério dos Pousos, Vidigal, Barreira, [nome]):
 
 a) Comprimento - 2,00 m (não deve exceder o comprimento);
 
@@ -830,7 +832,7 @@ As situações não contempladas no presente regulamento, cabe à Junta de Fregu
 
 ###### Artigo 70.º — Norma revogatória
 
-Com a entrada em vigor deste regulamento ficam revogados todos os regulamentos de aplicação aos cemitérios de Pousos, Vidigal, Barreira, Mourã e Cortes.
+Com a entrada em vigor deste regulamento ficam revogados todos os regulamentos de aplicação aos cemitérios de Pousos, Vidigal, Barreira, [nome].
 
 O presente regulamento foi aprovado pela Assembleia de Freguesia da União das Freguesias de Leiria, Pousos, Barreira e Cortes, em sessão de 22 de dezembro de 2025.
 

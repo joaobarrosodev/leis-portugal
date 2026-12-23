@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Prestações Sociais, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Ana Sofia Paulo dos Santos, para exercer, em regime de substituição, o cargo de Diretor da Unidade de Prestações Sociais.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretor da Unidade de Prestações Sociais.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,18 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Ana Sofia Paulo dos Santos, nascida a [data], licenciada em Informática - Matemáticas Aplicadas, pela Universidade Portucalense, do Porto.
-
-Possui formação profissional nas áreas das tecnologias de informação, ciclo de vida de desenvolvimento de sistemas de informação, gestão de projetos e liderança.
-
-De abril de 2013 até maio de 2026, exerceu funções no setor público como Coordenadora da Área de Proteção Social no Instituto de Informática, I. P., sendo responsável pela gestão do ciclo de vida de projetos do Sistema de Informação da Segurança Social, no domínio da proteção social, incluindo prestações de natureza previdencial e social, combate à pobreza e promoção da inclusão social, deficiência, infância e juventude, bem como da cooperação com o setor da economia social. No âmbito destas funções, assegurou a coordenação de equipas multidisciplinares, a manutenção evolutiva e corretiva dos subsistemas em exploração e a gestão da relação com o cliente, bem como a articulação com entidades do setor da Segurança Social e outros organismos parceiros, no contexto da interoperabilidade de sistemas de informação. Os sistemas sob sua responsabilidade integram soluções de elevada criticidade e abrangência nacional.
-
-Destacam-se, entre os subsistemas sob sua responsabilidade, os relativos ao Desemprego, Prestações Familiares, Impedimentos Temporários para o Trabalho, Ação Social, Estatuto do Cuidador Informal, Cooperação, Gestão de Vagas e Gestão de Apoios à Deficiência e Incapacidade.
-
-Entre setembro de 1999 e março de 2013, desempenhou funções de analista funcional e gestora de projeto no Instituto de Informática, I. P., sucessor do Instituto de Informática e Estatística da Solidariedade (IIES), tendo sido responsável por atividades de gestão de projeto, levantamento de requisitos, análise funcional e manutenção evolutiva e corretiva de diversos subsistemas, designadamente o SVI - Sistema de Verificação de Incapacidades, o GesRisP - Gestão de Riscos Profissionais e o RSI - Rendimento Social de Inserção.
-
-Participou em diversos grupos de trabalho de natureza estratégica, envolvendo organismos do setor da Segurança Social e outras entidades, integrando, mais recentemente, um grupo de trabalho para o estudo da despesa com o Subsídio de Doença e um grupo de natureza interministerial para o estudo do Estatuto dos Profissionais da Cultura.
-
-No setor privado, entre junho de 1998 e agosto de 1999, exerceu funções como analista funcional e responsável de projeto na ANO - Sistemas de Informação, Lda.
+[…]
 
 320066376

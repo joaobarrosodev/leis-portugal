@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:856476063:por
 title: Aviso (extrato) n.º 6159/2024/2
 short_title: null
-summary: Consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora Sofia Alexandra
-  Figueiredo Moure Pinha.
+summary: Consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/20
 
 | Nome | Carreira/Categoria | Posição | Nível<br>remuneratório | Data/Efeitos |
 | --- | --- | --- | --- | --- |
-| Sofia Alexandra Figueiredo Moure Pinha | Técnica Superior | 7.ª | 36 | 01/10/2023 |
+| [nome] | Técnica Superior | 7.ª | 36 | 01/10/2023 |
 
 28 de fevereiro de 2024. - O Diretor-Geral do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais, José Carlos Azevedo Pereira.
 

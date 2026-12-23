@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ c) [...]
 
 d) [...]
 
-1.4 - Vogal do Conselho Diretivo, Sónia Maria da Silva Barbosa:
+1.4 - Vogal do Conselho Diretivo, [nome]:
 
 a) Direção de Administração e Recursos Humanos (DARH), no que respeita às competências do Departamento de Recursos Humanos (DRH);
 
@@ -182,19 +184,19 @@ e) [...]
 
 9 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão, será substituído, nas suas ausências e impedimentos, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Vogal, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pela Vogal, Sónia Maria da Silva Barbosa;
+a) O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão, será substituído, nas suas ausências e impedimentos, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Vogal, [nome] e, na ausência ou impedimento deste, pela Vogal, [nome];
 
-b) A Vice-Presidente do Conselho Diretivo, Filipa Viegas Serpa dos Santos, será substituída pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pelo Vogal do Conselho Diretivo, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pela Vogal, Sónia Maria da Silva Barbosa;
+b) A Vice-Presidente do Conselho Diretivo, Filipa Viegas Serpa dos Santos, será substituída pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pelo Vogal do Conselho Diretivo, [nome] e, na ausência ou impedimento deste, pela Vogal, [nome];
 
-c) O Vogal do Conselho Diretivo, Fernando dos Santos Almeida, será substituído pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vogal, Sónia Maria da Silva Barbosa;
+c) O Vogal do Conselho Diretivo, [nome], será substituído pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vogal, [nome];
 
-d) A Vogal do Conselho Diretivo, Sónia Maria da Silva Barbosa, será substituída pelo Vogal, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos.
+d) A Vogal do Conselho Diretivo, [nome], será substituída pelo Vogal, [nome] e, na ausência ou impedimento deste, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos.
 
 10 - [...]
 
 11 - [...]»
 
-2 - A presente deliberação produz efeitos desde o dia 4 de dezembro de 2023, sendo ratificados todos os atos praticados desde essa data pela Vogal do Conselho Diretivo Sónia Maria da Silva Barbosa, bem como os atos praticados pelos Vogal Fernando dos Santos Almeida e Vice-Presidente, Filipa Viegas Serpa dos Santos, na ausência ou impedimento da primeira e do segundo, respetivamente.
+2 - A presente deliberação produz efeitos desde o dia 4 de dezembro de 2023, sendo ratificados todos os atos praticados desde essa data pela Vogal do Conselho Diretivo [nome], bem como os atos praticados pelos Vogal [nome], Filipa Viegas Serpa dos Santos, na ausência ou impedimento da primeira e do segundo, respetivamente.
 
 7 de dezembro de 2023. - O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão.
 

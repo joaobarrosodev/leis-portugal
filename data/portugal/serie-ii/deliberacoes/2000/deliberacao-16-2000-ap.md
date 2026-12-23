@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 16/2000 - AP. - Por deliberação de 25 de Outubro de 1999 do conselho de administração do Hospital Distrital de Lagos:
 
-Anabela Soares Cavadas Chau, técnica superior de 2.ª classe, da carreira técnica superior, regime geral, escalão 1, índice 400 - integrada, no quadro de pessoal do Hospital Distrital de Lagos, em lugar a extinguir quando vagar, nos termos do n.º 4 do artigo 3.º do [Decreto-Lei n.º 89-F/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-f-1998-314459), de 13 de Abril, com efeitos a 6 de Dezembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe, da carreira técnica superior, regime geral, escalão 1, índice 400 - integrada, no quadro de pessoal do Hospital Distrital de Lagos, em lugar a extinguir quando vagar, nos termos do n.º 4 do artigo 3.º do [Decreto-Lei n.º 89-F/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-f-1998-314459), de 13 de Abril, com efeitos a 6 de Dezembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Dezembro de 1999. - O Administrador-Delegado, Vítor Carvalho Mota.

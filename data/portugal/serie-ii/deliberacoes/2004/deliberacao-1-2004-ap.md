@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1/2004 - AP. - Por deliberação de 4 de Novembro de 2003 do conselho de administração da Administração Regional de Saúde do Centro, foi ratificada a renovação do contrato de trabalho a termo certo, com efeitos a 28 de Outubro de 2003, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, autorizada por despacho de 3 de Outubro de 2003 do coordenador sub-regional de Saúde, por delegação do presidente do conselho de administração da Administração Regional de Saúde do Centro, respeitante à profissional abaixo indicada:
 
-Maria da Conceição Alberto Ervedeira, com funções inerentes à categoria de assistente administrativo no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], com funções inerentes à categoria de assistente administrativo no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Novembro de 2003. - O Coordenador, Fernando Lopes de Almeida.

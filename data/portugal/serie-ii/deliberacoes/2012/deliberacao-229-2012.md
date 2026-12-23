@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,29 +102,29 @@ Por deliberação de 30 de dezembro de 2011 do Conselho Diretivo desta Administr
 
 ACES Entre Douro e Vouga I - Feira/Arouca:
 
-Carlos Manuel Monteiro Nujo.
+[nome].
 
 ACES Tâmega I - Baixo Tâmega:
 
-Filipa Andrade Soares.
+[nome].
 
 ACES Cávado III - Barcelos /Esposende:
 
-Cristina Vilar Tavares.
+[nome].
 
 ACES Douro I - Marão e Douro Norte:
 
-Paula Catarina Sanches Letra Alves.
+[nome].
 
 ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso:
 
-Cristiano André Pereira Lopes.
+[nome].
 
-Ana Sofia Correia Barreiro.
+[nome].
 
-Maria do Carmo Costa Magalhães.
+[nome].
 
-Nos termos da alínea a) do artigo 64.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de dezembro, foram abatidos à lista de classificação final, os candidatos Fernanda Rodrigues Andrade Correia e Jaime Filipe Costa Rodrigues, posicionados, respetivamente, em 7.º e 11.º da aludida lista.
+Nos termos da alínea a) do artigo 64.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de dezembro, foram abatidos à lista de classificação final, os candidatos [nome], posicionados, respetivamente, em 7.º e 11.º da aludida lista.
 
 13 de fevereiro de 2012. - O Vogal do Conselho Diretivo, Dr. Ponciano Manuel Castanheira de Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 664/2002
 
-Deliberação n.º 664/2002. - A firma Rhône-Poulenc Rorer, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cisplatyl, pó e solvente para solução injectável de 10 mg/10 ml, concedida em 17 de Agosto de 1987, consubstanciada na autorização com registo n.º 8668202.
+Deliberação n.º 664/2002. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cisplatyl, pó e solvente para solução injectável de 10 mg/10 ml, concedida em 17 de Agosto de 1987, consubstanciada na autorização com registo n.º 8668202.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Cisplatyl, pó e solvente para solução injectável de 10 mg/10 ml, na apresentação de frasco de uma unidade.
 
-Assim, a pedido da sociedade Rhône-Poulenc Rorer, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o concelho de administração do INFARMED delibera revogar a AIM do medicamento Cisplatyl, pó e solvente para solução injectável de 10 mg/10 ml, consubstanciada no registo n.º 8668202, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o concelho de administração do INFARMED delibera revogar a AIM do medicamento Cisplatyl, pó e solvente para solução injectável de 10 mg/10 ml, consubstanciada no registo n.º 8668202, e anular o respectivo registo no INFARMED.
 
 18 de Março de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

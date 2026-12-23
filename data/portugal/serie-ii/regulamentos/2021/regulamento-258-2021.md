@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -801,7 +803,7 @@ Os dados pessoais serão conservados apenas durante o período estritamente nece
 
 12 - Responsável pelo tratamento de dados pessoais:
 
-A Espaço Municipal é a responsável pelos tratamentos dos dados pessoais recolhidos e tratados nos termos da presente informação. A Espaço Municipal tem sede na Rua Dr. Carlos Pires Felgueiras, 181, 4470-157 Maia, e os contactos seguintes: 229438030 (número geral da empresa), 800102000 (linha de apoio gratuita) e geral@espacomunicipal.pt (endereço de correio eletrónico). O representante da Espaço Municipal, nos termos estatutários, é o Senhor Presidente do seu Conselho de Administração. Ao Conselho de Administração da Espaço Municipal cabe proferir as decisões finais e definitivas das pretensões que lhe são dirigidas.
+A Espaço Municipal é a responsável pelos tratamentos dos dados pessoais recolhidos e tratados nos termos da presente informação. A Espaço Municipal tem sede na Rua Dr. Carlos Pires Felgueiras, 181, 4470-157 Maia, e os contactos seguintes: [número] (número geral da empresa), 800102000 (linha de apoio gratuita) e geral@espacomunicipal.pt (endereço de correio eletrónico). O representante da Espaço Municipal, nos termos estatutários, é o Senhor Presidente do seu Conselho de Administração. Ao Conselho de Administração da Espaço Municipal cabe proferir as decisões finais e definitivas das pretensões que lhe são dirigidas.
 
 13 - Subcontratados pela Espaço Municipal que colaboram no tratamento de dados pessoais:
 

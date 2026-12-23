@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Centro de Saúde de Viseu n.º 2
 
 Pessoal técnico superior
 
-Carreira médica de saude pública:
+[nome] médica de saude pública:
 
 Chefe de serviço (1 lugar):
 
@@ -108,7 +110,7 @@ Assistente graduado/assistente (1 lugar):
 
 Assistente graduado:
 
-Maria da Conceição Pinto Casimiro (a).
+[nome] (a).
 
 Carreira médica de clínica geral:
 
@@ -120,47 +122,47 @@ Assistente graduado/assistente (20 lugares) (b):
 
 Assistente graduado:
 
-António Fernando Santos Simões (a).
+[nome] (a).
 
-António Júlio Simões Silva Santos (a).
+[nome] (a).
 
-António Manuel Pessoa de Almeida Ferreira (a).
+[nome] (a).
 
-Armando Ribeiro Martins Mendes (a).
+[nome] (a).
 
-Benedita Maria Amado da Costa N. Santos Laranjeira (a).
+[nome] (a).
 
-Clarinda Tavares Martins do Amaral (a).
+[nome] (a).
 
-Dóris Martins Lopes (a).
+[nome] (a).
 
-Fernando Bettencourt Gaspar (a).
+[nome] (a).
 
-Fernando José Rodrigues Martins (a).
+[nome] (a).
 
-Helena Maria de Oliveira Palma Nunes da Silva (a).
+[nome] (a).
 
-Jorge António Marques Antunes (a).
+[nome] (a).
 
-José Carlos Coelho Ferreira de Almeida (a).
+[nome] (a).
 
-José Esteves Marques Pereira (a).
+[nome] (a).
 
-Julieta Teresa de Melo Gomes Ribeiro (a).
+[nome] (a).
 
-Laura da Conceição Ferreira Marques dos S. Andrade (a).
+[nome] (a).
 
-Maria Conceição Ferreira Bandeira C. Costa Pinheiro (a).
+[nome] (a).
 
-Maria Filomena Costa Seixas Silva Santos (a).
+[nome] (a).
 
 Assistente:
 
-António Miguel Moreira Lopes Pires (a).
+[nome] (a).
 
-Eugénia Costa Melo e Agostinho (a).
+[nome] (a).
 
-Isaías António Sobral Amante (a).
+[nome] (a).
 
 Carreira médica hospitalar:
 
@@ -170,7 +172,7 @@ Assistente graduado/assistente (1 lugar) (c):
 
 Assistente graduado:
 
-António Simões Torres (d).
+[nome] (d).
 
 Carreira técnica superior de saúde:
 
@@ -192,37 +194,37 @@ Carreira de enfermagem:
 
 Enfermeiro-chefe (1 lugar):
 
-Maria Teresa da Cunha Santos Soveral Pinto (a).
+[nome] (a).
 
 Enfermeira especialista (4 lugares) - 3 vagos.
 
-Maria de Lurdes Lopes Gomes (a).
+[nome] (a).
 
 Enfermeiro graduado (7 lugares) - 5 vagos:
 
-Helena Henriques (e).
+[nome] (e).
 
-Paula Maria de Alegria Pinho (a).
+[nome] (a).
 
 Enfermeiro (9 lugares) - 2 vagos:
 
-Agostinha Marques Pereira Batista da Costa (a).
+[nome] (a).
 
-Ana Cristina Rodrigues de Jesus Oliveira (a).
+[nome] (a).
 
-Maria Adelaide Henriques Mota de Sousa (a).
+[nome] (a).
 
-Maria Alcina Fonseca Pereira Tavares (a).
+[nome] (a).
 
-Maria da Cruz Rodrigues Neto Pereira da Costa (f).
+[nome] (f).
 
-Maria Irene dos Santos Almeida Simões (a).
+[nome] (a).
 
-Maria Palmira Marques Pinheiro (a).
+[nome] (a).
 
 Pessoal técnico
 
-Carreira técnica de diagnóstico e terapêutica:
+[nome] técnica de diagnóstico e terapêutica:
 
 Higiene oral:
 
@@ -240,9 +242,9 @@ Técnico especialista de 1.ª classe/especialista/principal/1.ª/
 
 Técnico de 1.ª classe:
 
-Laurentina Fonseca Silva Ferreira (a).
+[nome] (a).
 
-Maria Emília dos Prazeres Caetano Figueiredo (a).
+[nome] (a).
 
 Higiene e saúde ambiental:
 
@@ -252,7 +254,7 @@ Técnico especialista de 1.ª classe/especialista/principal/1.ª/
 
 Técnico de 1.ª classe:
 
-José Carlos Rodrigues Fernandes (a).
+[nome] (a).
 
 Pessoal técnico-profissional
 
@@ -262,7 +264,7 @@ Técnico auxiliar sanitário principal/1.ª/2.ª classe (1 lugar) (c):
 
 Técnico auxiliar sanitário principal:
 
-António da Silva Tomé (a).
+[nome] (a).
 
 Pessoal administrativo
 
@@ -274,57 +276,57 @@ Vago.
 
 Chefe de secção (2 lugares):
 
-Maria Georgina de Andrade Cardoso Batista (a).
+[nome] (a).
 
-Maria Natália Soares Teixeira Neves da Fonseca (a).
+[nome] (a).
 
 Carreira de oficial administrativo:
 
 Oficial administrativo principal (3 lugares):
 
-Carlos José Inês Vaz (a).
+[nome] (a).
 
-Ernesto Ferreira Lopes (a).
+[nome] (a).
 
-Olinda Rosa Ferreira Cardoso (a).
+[nome] (a).
 
 Primeiro-oficial (3 lugares):
 
-Fernando Dias Pedro (g).
+[nome] (g).
 
-Manuel António Gomes Machado Taveira (g).
+[nome] (g).
 
-Maria Arlete de Jesus Silva Martins (a).
+[nome] (a).
 
 Segundo-oficial (5 lugares) - 1 vago:
 
-Maria Amélia Fonseca da Silva Neto (a).
+[nome] (a).
 
-Maria Teresa Duarte Carreira Loureiro (a).
+[nome] (a).
 
-Maria Teresa Pereira da Cunha Sanches (a).
+[nome] (a).
 
-Vasco Correia da Silva (a).
+[nome] (a).
 
 Terceiro-oficial (6 lugares):
 
-Conceição Isabel Rodrigues Silva Ferreira de Almeida (a).
+[nome] (a).
 
-Florinda Maria Neiva da Costa (a).
+[nome] (a).
 
-Margarida Maria Tavares Melo dos Santos Pereira (a).
+[nome] (a).
 
-Maria Fernanda da Fonseca Barros Rodrigues Carreira (a).
+[nome] (a).
 
-Maria de Jesus Nunes Ramos da Silva (a).
+[nome] (a).
 
-Virgínia Maria Moreira Lopes Gomes Pinto (a).
+[nome] (a).
 
 Pessoal auxiliar
 
 Telefonista (1 lugar):
 
-Maria Fernanda Fonseca Gouveia Lopes (a).
+[nome] (a).
 
 Motorista de ligeiros (1 lugar):
 
@@ -332,29 +334,29 @@ Vago.
 
 Auxiliar de apoio e vigilância (7 lugares) - 1 vago:
 
-Aida Maria Pais Ferreira (a).
+[nome] (a).
 
-Almerinda Rodrigues de Figueiredo Duarte (a).
+[nome] (a).
 
-Isabel Maria Oliva Frias (a).
+[nome] (a).
 
-Maria Isabel Nunes Regalo Murtinheira (a).
+[nome] (a).
 
-Maria de Lurdes da Costa Silva Pereira Gonçalves (a).
+[nome] (a).
 
-Maria Regina Ferreira da Cuz Santos (a). (a) Não carecem de fiscalização do Tribunal de Contas. (b) Dois lugares a extinguir quando vagarem. (c) Lugar(es) a extinguir quando vagar(em). (d) Exonerado em 16 de Fevereiro de 1997. (e) Cessou a comissão de serviço extraordinária em 1 de Junho de 1997. (f) Cessou a comissão de serviço extraordinária em 1 de Maio de 1997. (g) Exonerados em 9 de Fevereiro de 1998.
+[nome] (a). (a) Não carecem de fiscalização do Tribunal de Contas. (b) Dois lugares a extinguir quando vagarem. (c) Lugar(es) a extinguir quando vagar(em). (d) Exonerado em 16 de Fevereiro de 1997. (e) Cessou a comissão de serviço extraordinária em 1 de Junho de 1997. (f) Cessou a comissão de serviço extraordinária em 1 de Maio de 1997. (g) Exonerados em 9 de Fevereiro de 1998.
 
 Centro de Saúde de Vouzela
 
 Pessoal técnico superior
 
-Carreira médica de saúde pública:
+[nome] médica de saúde pública:
 
 Assistente graduado/assistente (1 lugar):
 
 Assistente graduado:
 
-Maria Alexandre Martins Portugal de A. Tenreiro Cruz (a).
+[nome] (a).
 
 Carreira médica de clínica geral:
 
@@ -366,27 +368,27 @@ Assistente graduado/assistente (10 lugares):
 
 Assistente graduado:
 
-Ana Isabel Cardoso Pereira Almeida Matos (b).
+[nome] (b).
 
-Carlos Manuel Lobão Alves de Figueiredo (a).
+[nome] (a).
 
-Fernando Manuel Tavares Pereira (a).
+[nome] (a).
 
-Rogério Marques de Almeida Santos (a).
+[nome] (a).
 
 Assistente:
 
-António Manuel Ribeiro Gonçalves (c).
+[nome] (c).
 
-Cecília Jesus Vieira Natividade Rodrigues (a).
+[nome] (a).
 
-David Manuel Gomes de Amorim (a).
+[nome] (a).
 
-João Miguel Vieira Melo Cabral (a).
+[nome] (a).
 
-Maria da Conceição Vidigal Monteiro Marques (a).
+[nome] (a).
 
-Maria Helena da Silva Alexandre e Sousa (a).
+[nome] (a).
 
 Carreira técnica superior de saúde:
 
@@ -402,35 +404,35 @@ Carreira de enfermagem:
 
 Enfermeiro-chefe (1 lugar):
 
-Maria Augusta Marques Almeida Costa (a).
+[nome] (a).
 
 Enfermeira especialista (2 lugares):
 
-Idalina Carvalho Santos Morais (a).
+[nome] (a).
 
-Maria Cordeiro Pereira (a).
+[nome] (a).
 
 Enfermeiro graduado (4 lugares) - 1 vago:
 
-Fernanda Oliveira da Silva Dias (a).
+[nome] (a).
 
-Maria Clarisse Lopes Gomes Madanelo (a).
+[nome] (a).
 
-Maria de Fátima Ribeiro Machado (d).
+[nome] (d).
 
 Enfermeiro (5 lugares) - 1 vago:
 
-Ana Isabel Meneses Ataíde Amaral Bandeira (a).
+[nome] (a).
 
-Lígia Maria dos Santos Tavares (a).
+[nome] (a).
 
-Maria Lopes Moura (a).
+[nome] (a).
 
-Maria de Lurdes Pinheiro Aidos (a).
+[nome] (a).
 
 Pessoal técnico
 
-Carreira técnica de diagnóstico e terapêutica:
+[nome] técnica de diagnóstico e terapêutica:
 
 Higiene oral:
 
@@ -472,7 +474,7 @@ Técnico auxiliar sanitário principal/1.ª/2.ª classe (1 lugar) (e):
 
 Técnico auxiliar sanitário principal:
 
-Manuel Fernandes Nunes (f).
+[nome] (f).
 
 Pessoal administrativo
 
@@ -480,35 +482,35 @@ Coordenação e chefia de serviços:
 
 Chefe de secção (1 lugar):
 
-Luís Manuel Freire Gaspar Viegas (a).
+[nome] (a).
 
 Carreira de oficial administrativo:
 
 Oficial administrativo principal (2 lugares) - 1 vago:
 
-José Manuel Martins Gaspar (a).
+[nome] (a).
 
 Primeiro-oficial (2 lugares) - 1 vago:
 
-Maria Amélia Almeida Dias Gonçalves Barata (a).
+[nome] (a).
 
 Segundo-oficial (3 lugares) - 2 vagos:
 
-Maria José Nogueira Marques Vale Vieira de Almeida (g).
+[nome] (g).
 
 Terceiro-oficial (3 lugares):
 
-Maria Alice Rodrigues Reis Abreu (a).
+[nome] (a).
 
-Maria Emília Laranjeira Ferraz Escada (a).
+[nome] (a).
 
-Maria de Lurdes Laranjeira Pereira de Sousa (a).
+[nome] (a).
 
 Pessoal auxiliar
 
 Telefonista (1 lugar):
 
-Maria do Carmo Santos Cardoso (a).
+[nome] (a).
 
 Motorista de ligeiros (1 lugar):
 
@@ -516,37 +518,37 @@ Vago.
 
 Auxiliar de acção médica (7 lugares) (e):
 
-Alice Rodrigues Simões e Paiva (a).
+[nome] (a).
 
-Claudina Rodrigues de Almeida (a).
+[nome] (a).
 
-Maria Celeste dos Santos Figueiredo Matos (a).
+[nome] (a).
 
-Maria de Fátima Soares da Silva Cardoso (a).
+[nome] (a).
 
-Maria Fernanda Marques Ferreira dos Santos (a).
+[nome] (a).
 
-Maria Helena Pereira Rodrigues da Silva (a).
+[nome] (a).
 
-Rosa Maria Dias Loureiro Marques Pinto (a).
+[nome] (a).
 
 Cozinheiro (1 lugar) (e):
 
-Maria Elizete Teixeira Mendes Cardoso (a).
+[nome] (a).
 
 Auxiliar de alimentação (1 lugar) (e):
 
-Maria dos Prazeres Giestas Cancela Tavares (a).
+[nome] (a).
 
 Operador de lavandaria (1 lugar) (e):
 
-Maria de Fátima de Jesus Serrano Pereira (a).
+[nome] (a).
 
 Auxiliar de apoio e vigilância (8 lugares) - 6 vagos:
 
-Maria Augusta de Jesus Almeida (a).
+[nome] (a).
 
-Maria Celeste de Almeida Simões Pereira (a).
+[nome] (a).
 
 (a) Não carecem de fiscalização do Tribunal de Contas.
 

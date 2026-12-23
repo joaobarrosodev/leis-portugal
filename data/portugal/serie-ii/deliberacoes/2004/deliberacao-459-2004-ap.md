@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 459/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 23 de Dezembro de 2003:
 
-Ana Paula Miranda Moreira, Ana Paula Oliveira Quintão, António Miguel Ferreira Guimarães, Florinda Cristina Oliveira Paredes, Luzia Elisabete Silva Moreira Pimenta e Raul Adérito Guimarães Oliveira - nomeados, precedendo concurso externo de ingresso, para a categoria de auxiliar de apoio e vigilância.
+[nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso externo de ingresso, para a categoria de auxiliar de apoio e vigilância.
 
-Cláudia Sofia Andrade Dias, Liliana Manuela Nunes Pinto, Mónica Susana Silva Gomes e Vera Lúcia Silva Magalhães - nomeadas, precedendo concurso externo de ingresso, para a categoria de auxiliar de alimentação.
+[nome], [nome], [nome] - nomeadas, precedendo concurso externo de ingresso, para a categoria de auxiliar de alimentação.
 
 28 de Janeiro de 2004. - O Administrador Executivo, Carlos Oliveira.

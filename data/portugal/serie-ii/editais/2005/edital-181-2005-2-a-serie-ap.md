@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -944,42 +946,42 @@ Ficha técnica:
 
 Coordenação:
 
-Maria Manuela Ludovino, economista, Gat de Caldas da Rainha.
+[nome], economista, Gat de Caldas da Rainha.
 
 Participação:
 
 Engenheira Teresa Boleixa, vereadora na Câmara Municipal da Nazaré;
 
-Engenheira Filipa Teixeira, engenheira do ambiente da Câmara Municipal da Nazaré;
+Engenheira [nome], engenheira do ambiente da Câmara Municipal da Nazaré;
 
-Engenheira Marta Marques, engenheira civil, chefe da Divisão de Ambiente e Espaços Verdes da Câmara Municipal de Alcobaça;
+Engenheira [nome], engenheira civil, chefe da Divisão de Ambiente e Espaços Verdes da Câmara Municipal de Alcobaça;
 
-Engenheira Cristina Ferreira, engenheira do ambiente da Câmara Municipal de Alcobaça.
+Engenheira [nome], engenheira do ambiente da Câmara Municipal de Alcobaça.
 
-Engenheira Ana Martins, engenheira geóloga da Câmara Municipal do Bombarral.
+Engenheira [nome], engenheira geóloga da Câmara Municipal do Bombarral.
 
-Engenheiro Nuno Ramos, engenheiro do ambiente da Câmara Municipal de Arruda dos Vinhos.
+Engenheiro [nome], engenheiro do ambiente da Câmara Municipal de Arruda dos Vinhos.
 
-José António Sousa da Silva, adjunto do Gabinete de Apoio ao Presidente da Câmara Municipal de Caldas da Rainha.
+[nome], adjunto do Gabinete de Apoio ao Presidente da Câmara Municipal de Caldas da Rainha.
 
-Engenheira Catarina Canha, engenheira do ambiente da Câmara Municipal de Óbidos.
+Engenheira [nome], engenheira do ambiente da Câmara Municipal de Óbidos.
 
-Engenheiro Nuno Carvalho, engenheiro do ambiente da Câmara Municipal de Peniche.
+Engenheiro [nome], engenheiro do ambiente da Câmara Municipal de Peniche.
 
-Vereador Jorge Riso, Câmara Municipal de Alenquer.
+Vereador [nome], Câmara Municipal de Alenquer.
 
-Engenheira Carla Gamboa, Câmara Municipal de Alenquer.
+Engenheira [nome], Câmara Municipal de Alenquer.
 
-Engenheira Sandra Pedro, engenheira do ambiente da Câmara Municipal de Torres Vedras.
+Engenheira [nome], engenheira do ambiente da Câmara Municipal de Torres Vedras.
 
 Colaboração:
 
-Engenheira Margarida Gonçalves, engenheira do ambiente, Instituto de Resíduos;
+Engenheira [nome], engenheira do ambiente, Instituto de Resíduos;
 
-Engenheira Marta Guerreiro, engenheira do ambiente, Resioeste;
+Engenheira [nome], engenheira do ambiente, Resioeste;
 
-Engenheiro Iria, Direcção de Serviços de Monitorização Ambiental da CCDR-LVT.
+Engenheiro [nome], Direcção de Serviços de Monitorização Ambiental da CCDR-LVT.
 
 Secretariado:
 
-Marisa Pereira e Catarina Marim, estagiárias no GAT das Caldas da Rainha do Curso Tecnológico de Administração da Escola Secundária do Bombarral.
+[nome], estagiárias no GAT das Caldas da Rainha do Curso Tecnológico de Administração da Escola Secundária do Bombarral.

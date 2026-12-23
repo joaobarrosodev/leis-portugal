@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:25701747:por
 title: Regulamento n.º 263/2014
 short_title: null
-summary: Regulamento do Estudante Internacional da Escola Superior de Saúde Ribeiro Sanches
+summary: Regulamento do Estudante Internacional da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:122164621:por#art-17'
     detail: O presente Regulamento revoga o [Regulamento n.º 263/2014], publicado na 2.ª série do Diário da República n.º
       120, de 25 de junho de 2014.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ validation:
 
 # Regulamento n.º 263/2014
 
-A Escola Superior de Saúde Ribeiro Sanches procede nos termos do n.º 3 do artigo 14.ª do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, à publicação do Regulamento do Estudante Internacional.
+A Escola Superior de Saúde [nome] procede nos termos do n.º 3 do artigo 14.ª do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, à publicação do Regulamento do Estudante Internacional.
 
 18 de junho de 2014. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Regulamento do Estudante Internacional da Escola Superior de Saúde Ribeiro Sanches
+Regulamento do Estudante Internacional da Escola Superior de Saúde [nome]
 
 No cumprimento do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 março, ouvido o Conselho Pedagógico, foi aprovado pelo Conselho Científico em reunião de 15/05/2014 o presente Regulamento do Estudante Internacional.
 
@@ -201,9 +203,9 @@ A candidatura à matrícula e a inscrição é realizada através do concurso es
 
 ###### Artigo 10.º — Apresentação de candidaturas
 
-1 - As candidaturas são apresentadas diretamente à Escola Superior de Saúde Ribeiro Sanches, em função da prévia definição de fases e prazo de candidatura.
+1 - As candidaturas são apresentadas diretamente à Escola Superior de Saúde [nome], em função da prévia definição de fases e prazo de candidatura.
 
-2 - As fases e o prazo de apresentação da candidatura são anualmente fixados, pelo Conselho Científico, ouvido o Conselho Pedagógico, com a antecedência prevista na legislação aplicável em relação à data de início deste e são comunicados à Direção-Geral do Ensino Superior e divulgados no sítio da internet à Escola Superior de Saúde Ribeiro Sanches.
+2 - As fases e o prazo de apresentação da candidatura são anualmente fixados, pelo Conselho Científico, ouvido o Conselho Pedagógico, com a antecedência prevista na legislação aplicável em relação à data de início deste e são comunicados à Direção-Geral do Ensino Superior e divulgados no sítio da internet à Escola Superior de Saúde [nome].
 
 ###### Artigo 11.º — Seriação dos candidatos
 
@@ -241,7 +243,7 @@ a) Boletim de candidatura;
 
 b) Diploma ou certificado previstos no artigo 6.º, com expressa menção de classificação final obtida e indicação da escala de classificação adotada, bem como que confere ao estudante o direito de se poder candidatar e poder ingressar no ensino superior no país em que lhe foi conferido;
 
-c) Ficha ENES, no caso de serem titulares do ensino secundário português;
+c) [nome], no caso de serem titulares do ensino secundário português;
 
 d) Documentação exigida pela legislação aplicável, no caso de serem titulares de habilitação legalmente equivalente ao ensino secundário;
 
@@ -259,19 +261,19 @@ f) Documento de identificação pessoal (cópia e original).
 
 ###### Artigo 14.º — Emolumentos e propinas
 
-Os emolumentos e propinas são fixados anualmente pelo Conselho de Administração da entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, mediante tabela própria e são divulgados no sítio da internet do Instituto no prazo estabelecido para a apresentação das candidaturas.
+Os emolumentos e propinas são fixados anualmente pelo Conselho de Administração da entidade instituidora da Escola Superior de Saúde [nome], mediante tabela própria e são divulgados no sítio da internet do Instituto no prazo estabelecido para a apresentação das candidaturas.
 
 ###### Artigo 15.º — Reingresso, mudança de curso e transferência
 
-Aos estudantes internacionais admitidos através do regime de reingresso, mudança de curso e transferência aplica-se o Regulamento de Mudança de Curso, Transferência e Reingresso da Escola Superior de Saúde Ribeiro Sanches e o correspondente regime jurídico na parte aplicável.
+Aos estudantes internacionais admitidos através do regime de reingresso, mudança de curso e transferência aplica-se o Regulamento de Mudança de Curso, Transferência e Reingresso da Escola Superior de Saúde [nome] e o correspondente regime jurídico na parte aplicável.
 
 ###### Artigo 16.º — Integração social e cultural
 
-Sempre que for julgado adequado e sem prejuízo de outras atividades destinadas a promover a integração académica e social dos estudantes internacionais, a Escola Superior de Saúde Ribeiro Sanches promoverá a lecionação de cursos livres de língua e cultura portuguesas e disso, em caso de aproveitamento escolar, fará constar no Suplemento ao Diploma do ciclo de estudos obtido pelos estudantes internacionais.
+Sempre que for julgado adequado e sem prejuízo de outras atividades destinadas a promover a integração académica e social dos estudantes internacionais, a Escola Superior de Saúde [nome] promoverá a lecionação de cursos livres de língua e cultura portuguesas e disso, em caso de aproveitamento escolar, fará constar no Suplemento ao Diploma do ciclo de estudos obtido pelos estudantes internacionais.
 
 ###### Artigo 17.º — Informação
 
-A Escola Superior de Saúde Ribeiro Sanches comunica à Direção-Geral do Ensino Superior nos termos e prazos por esta fixados, informação sobre os candidatos admitidos e matriculados e inscritos através do concurso especial de acesso e ingresso para estudantes internacionais.
+A Escola Superior de Saúde [nome] comunica à Direção-Geral do Ensino Superior nos termos e prazos por esta fixados, informação sobre os candidatos admitidos e matriculados e inscritos através do concurso especial de acesso e ingresso para estudantes internacionais.
 
 ###### Artigo 18.º — Aplicação supletiva e interpretação
 

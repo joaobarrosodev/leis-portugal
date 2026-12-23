@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -794,7 +796,7 @@ A presente alteração entra em vigor no dia seguinte ao da sua publicação no 
 
 Entre:
 
-Câmara Municipal de Coruche, adiante designada por CMC, NIPC 506 722422, representada por..., na qualidade de..., em cumprimento do deliberado na sua reunião de .../.../20... como primeiro outorgante,... e o Sr. (a)..., NIF..., residente em XX como segundo outorgante, é celebrado, ao abrigo do “PROGRAMA CASAS COM GENTE” um contrato que se rege pelas normas seguintes.
+Câmara Municipal de Coruche, adiante designada por CMC, NIPC 506 722422, representada por..., na qualidade de..., em cumprimento do deliberado na sua reunião de .../.../20... como primeiro outorgante,... e o Sr. (a)..., NIF..., residente em [morada] como segundo outorgante, é celebrado, ao abrigo do “PROGRAMA CASAS COM GENTE” um contrato que se rege pelas normas seguintes.
 
 Cláusula primeira
 

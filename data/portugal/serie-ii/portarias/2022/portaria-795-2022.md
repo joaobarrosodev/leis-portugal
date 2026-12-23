@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203507026:por
 title: Portaria n.º 795/2022
 short_title: null
-summary: Classifica como monumento de interesse público (MIP) a Fábrica de António Estrella/Júlio Afonso, na Covilhã, União
-  das Freguesias de Covilhã e Canhoso, concelho da Covilhã, distrito de Castelo Branco, e fixa a respetiva zona especial de
-  proteção (ZEP)
+summary: Classifica como monumento de interesse público (MIP) a Fábrica de [nome]/[nome], na Covilhã, União das Freguesias
+  de Covilhã e Canhoso, concelho da Covilhã, distrito de Castelo Branco, e fixa a respetiva zona especial de proteção (ZEP)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +111,13 @@ validation:
 
 # Portaria n.º 795/2022
 
-Situada na Covilhã, coração da indústria nacional de lanifícios desde a Idade Média, e erguida sobre preexistências fabris dos séculos xvii e xviii que constituíam, provavelmente, a primeira manufatura de lã do país, a Fábrica de António Estrella remonta a 1853. O conjunto é indissociável do amplo edificado industrial da cidade, convivendo com as ribeiras da Carpinteira e da Goldra, em grande parte responsáveis pela fixação destes engenhos no local.
+Situada na Covilhã, coração da indústria nacional de lanifícios desde a Idade Média, e erguida sobre preexistências fabris dos séculos xvii e xviii que constituíam, provavelmente, a primeira manufatura de lã do país, a Fábrica de [nome] remonta a 1853. O conjunto é indissociável do amplo edificado industrial da cidade, convivendo com as ribeiras da Carpinteira e da Goldra, em grande parte responsáveis pela fixação destes engenhos no local.
 
 A fábrica, inserida nas designadas «fábricas de pisos», constitui um importante testemunho vivo desta tipologia no âmbito do património industrial português. É composta por vários edifícios distintos e articulados, alguns dos quais resultado da adaptação de estruturas anteriores, conjugados com uma propriedade agrícola e zonas de lazer que permitiam residir no local.
 
-Embora tendo sofrido diversas adaptações ao longo dos anos, a Fábrica de António Estrella, posteriormente adquirida pelo industrial Júlio Afonso, é uma das poucas que chegaram intactas até aos nossos dias, tendo-se mantido em laboração contínua até 2002, conservando ainda a quase totalidade da sua maquinaria.
+Embora tendo sofrido diversas adaptações ao longo dos anos, a Fábrica de [nome], posteriormente adquirida pelo industrial [nome], é uma das poucas que chegaram intactas até aos nossos dias, tendo-se mantido em laboração contínua até 2002, conservando ainda a quase totalidade da sua maquinaria.
 
-A classificação da Fábrica de António Estrella/Júlio Afonso reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação da Fábrica de [nome]/[nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação e a envolvente urbanística e paisagística do bem, situado no vale da ribeira da Carpinteira, centro da cidade da Covilhã, zona estruturadora de toda a malha urbana e da sua relação com o entorno rural.
 
@@ -130,7 +131,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Fábrica de António Estrella/Júlio Afonso, na Travessa do Ranito e na Rua Mateus Fernandes, Covilhã, União das Freguesias de Covilhã e Canhoso, concelho da Covilhã, distrito de Castelo Branco, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificada como monumento de interesse público a Fábrica de [nome]/[nome], na Travessa do Ranito e na Rua Mateus Fernandes, Covilhã, União das Freguesias de Covilhã e Canhoso, concelho da Covilhã, distrito de Castelo Branco, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

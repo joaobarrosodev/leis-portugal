@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:955535:por
 title: Portaria n.º 346/2007
 short_title: null
-summary: Louva e concede ao major-general Fernando Governo dos Santos Maia a medalha de serviços distintos, grau de ouro
+summary: Louva e concede ao major-general [nome] a medalha de serviços distintos, grau de ouro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 346/2007
 
-Louvo o major-general Fernando Governo dos Santos Maia pela forma altamente dedicada e competente como exerceu as importantes funções de director do serviço e posteriormente de director da Polícia Judiciária Militar, por um período de cerca de seis anos.
+Louvo o major-general [nome] pela forma altamente dedicada e competente como exerceu as importantes funções de director do serviço e posteriormente de director da Polícia Judiciária Militar, por um período de cerca de seis anos.
 
 Com a entrada em vigor da Lei Orgânica da Polícia Judiciária Militar, aprovada pelo [Decreto-Lei n.º 200/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2001-388227), de 13 de Julho, foi por intermédio do major-general Governo Maia que se consolidou a reestruturação da Polícia Judiciária Militar, enfrentando os desafios de modernização e reorganização da instituição que superiormente dirigiu e à qual soube emprestar o seu prestígio e exemplo, com serena autoridade e elevada ponderação.
 
@@ -104,6 +106,6 @@ A acção do major-general Governo Maia contribuiu decisivamente para o reforço
 
 Atento quanto precede é pois muito grato ao Ministro da Defesa Nacional conferir este público louvor ao major-general Governo Maia, em reconhecimento da excelência dos serviços por si prestados ao serviço da Polícia Judiciária Militar que classifico como extraordinários, muito relevantes e distintíssimos e dos quais resultou honra e lustre para o Exército, para as Forças Armadas e para o País.
 
-Assim, nos termos dos artigos 13.º, 14.º e atento o disposto no n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau de ouro, ao major-general Fernando Governo dos Santos Maia.
+Assim, nos termos dos artigos 13.º, 14.º e atento o disposto no n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau de ouro, ao major-general [nome].
 
 16 de Março de 2007. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 11 de Julho de 2008:
 
-Alzira Manuela Silva Moreira, Marlene Patrícia Cardoso Oliveira Mota, Rui Filipe Teixeira Gomes, Cristina Mafalda Ildefonso Silva Oliveira, Marta Maria Pinto Ranito Magalhães Silva, Tania Cristina Lima Pedrinho Pereira Castelo e Maria Isabel Barbosa Martins, assistentes administrativas - nomeados definitivamente precedendo concurso, assistentes administrativos principais, do quadro de pessoal deste Hospital.
+[nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativas - nomeados definitivamente precedendo concurso, assistentes administrativos principais, do quadro de pessoal deste Hospital.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

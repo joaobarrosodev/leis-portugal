@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 972/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Dezembro de 1999 e autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 3 de Maio de 2000:
 
-Ratificado o contrato a termo certo, com a categoria de técnica-profissional de 2.ª classe, celebrado com Maria da Conceição Valente Duarte Vieira Pinto, por três meses, com efeitos a 3 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+Ratificado o contrato a termo certo, com a categoria de técnica-profissional de 2.ª classe, celebrado com [nome], por três meses, com efeitos a 3 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Maio de 2000. - O Administrador-Delegado, Fernando Neto.

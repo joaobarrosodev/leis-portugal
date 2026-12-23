@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,7 +322,7 @@ o) Participar no desenvolvimento de iniciativas de promoção ambiental de âmbi
 
 p) Avaliar situações de incomodidade sonora no âmbito das competências da câmara municipal e colaborar com outros serviços no sentido de assegurar o cumprimento do Regulamento Geral do Ruído;
 
-q) Colaborar na fiscalização das áreas de RAN e REN, tendo em vista a sua preservação;
+q) Colaborar na fiscalização das áreas de [nome], tendo em vista a sua preservação;
 
 r) Assegurar a gestão administrativa e operacional dos cemitérios municipais.
 
@@ -380,7 +382,7 @@ d) Coordenar os diferentes setores;
 
 e) Assegurar a construção, manutenção e conservação de todos os espaços verdes, parques e jardins, assim como de parques infantis;
 
-f) Colaborar na fiscalização das áreas de RAN e REN, tendo em vista a sua preservação;
+f) Colaborar na fiscalização das áreas de [nome], tendo em vista a sua preservação;
 
 g) Colaborar no planeamento e construção de zonas verdes;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Localizado junto ao Mosteiro de Santa Maria da Vitória, monumento inscrito na l
 
 O MCCB assume-se como um museu inclusivo, oferecendo de um programa museológico potenciador de experiências únicas e personalizadas. É filosofia deste Museu integrar de forma discreta e efetiva, permitindo que os mesmos recursos e serviços possam ser fruídos por pessoas com ou sem deficiência. Informação em braille e Língua Gestual Portuguesa, trilho tátil, objetos para tocar, mobiliário ergonómico, audioguias, entre outros recursos estão disponíveis a todos os visitantes.
 
-Dar a conhecer a Batalha para além do seu Mosteiro faz parte da missão deste espaço reconhecido a nível nacional e internacional. Ao longo de mais de uma década de atividade, o MCCB recebeu 15 distinções, destacando-se o prémio "Melhor Museu Português", atribuído pela Associação Portuguesa de Museologia (APOM), em 2012 e, no ano seguinte, no Fórum Europeu dos Museus, o conceituado galardão "Kenneth Hudson. Mais recentemente, o museu arrecadou o prémio internacional Ibermuseus, na área da Educação.
+Dar a conhecer a Batalha para além do seu Mosteiro faz parte da missão deste espaço reconhecido a nível nacional e internacional. Ao longo de mais de uma década de atividade, o MCCB recebeu 15 distinções, destacando-se o prémio "Melhor Museu Português", atribuído pela Associação Portuguesa de Museologia (APOM), em 2012 e, no ano seguinte, no Fórum Europeu dos Museus, o conceituado galardão "[nome]. Mais recentemente, o museu arrecadou o prémio internacional Ibermuseus, na área da Educação.
 
 O MCCB pretende ser um museu vivo, onde a cultura e a cidadania se construam todos os dias. Por isso, os programas com as escolas, as atividades com a comunidade e a investigação permanente fazem parte das suas funções, sempre com o intuito de prestar um serviço público.
 
@@ -170,9 +172,9 @@ O presente regulamento é elaborado ao abrigo do poder conferido às autarquias 
 
 2 - Dispõe dos seguintes contactos:
 
-Telefone: 244769878
+Telefone: [número]
 
-Fax: 244769111
+Fax: [número]
 
 Email: geral@museubatalha.com
 
@@ -446,7 +448,7 @@ b) Das 09h00 às 13h00 e das 14h00 às 17h00 (horário de inverno: 1 de outubro 
 
 a) Crianças com idade igual ou inferior a 6 anos;
 
-b) Professores, educadores, animadores e alunos do Agrupamento de Escolas da Batalha e/ou instituições escolares da Batalha;
+b) Professores, educadores, animadores e alunos do Agrupamento de Escolas [nome] e/ou instituições escolares da Batalha;
 
 c) Sócios da Associação Portuguesa de Museologia (APOM) e do Internacional Council of Museums (ICOM);
 
@@ -464,7 +466,7 @@ i) Utentes da ACAPO - Leiria;
 
 j) Alunos, professores e colaboradores do Instituto Politécnico de Leiria em contexto de visita de estudo ou de atividade de parceria;
 
-k) Alunos, utentes, professores e colaboradores no âmbito de programas como "Heróis do Museu" (de parceria com Agrupamento de Escolas da Batalha); de "Visitas Encenadas" (de parceria com o Mosteiro da Batalha e Grupo de Teatro "O Nariz"); "Era uma Vez... Monges, Cavaleiros e Reis... à descoberta do Património da Humanidade do Centro" (de parceria com municípios e Monumentos da DGPC de Batalha, Alcobaça e Tomar e respetivos agrupamentos escolares); "Sentir o Museu" (de parceria com as CERCI regionais);
+k) Alunos, utentes, professores e colaboradores no âmbito de programas como "Heróis do Museu" (de parceria com Agrupamento de Escolas [nome]); de "Visitas Encenadas" (de parceria com o Mosteiro da Batalha e Grupo de Teatro "O Nariz"); "Era uma Vez... Monges, Cavaleiros e Reis... à descoberta do Património da Humanidade do Centro" (de parceria com municípios e Monumentos da DGPC [nome], Alcobaça e Tomar e respetivos agrupamentos escolares); "Sentir o Museu" (de parceria com as CERCI regionais);
 
 l) Colaboradores atuais e aposentados do Município da Batalha;
 

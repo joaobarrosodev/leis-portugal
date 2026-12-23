@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho n.º 5944/2003 (2.ª série)
 
-Despacho n.º 5944/2003 (2.ª série). - 1 - Nos termos da alínea c) do n.º 2 do artigo 20.º, conjugado com o artigo 37.º, ambos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício das funções de coordenadora da Comissão Coordenadora de Promoção e Educação para a Saúde da Prof.ª Doutora Maria Isabel Guedes Loureiro, nomeada pela resolução n.º 139/99, de 22 de Outubro.
+Despacho n.º 5944/2003 (2.ª série). - 1 - Nos termos da alínea c) do n.º 2 do artigo 20.º, conjugado com o artigo 37.º, ambos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício das funções de coordenadora da Comissão Coordenadora de Promoção e Educação para a Saúde da Prof.ª [nome], nomeada pela resolução n.º 139/99, de 22 de Outubro.
 
 2 - O presente despacho produz efeitos a 2 de Janeiro de 2003.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 332/2005 - AP. - Por deliberação do conselho de administração de Administração Regional de Saúde do Centro de 10 de Dezembro de 2004:
 
-Anabela da Silva Cardoso Cunha - autorizada a celebração de um contrato de trabalho a termo certo como enfermeira no Centro de Saúde de Viseu 3, pelo período de três meses, renovável por um único e igual período, a partir de 20 de Dezembro de 2004.
+[nome] - autorizada a celebração de um contrato de trabalho a termo certo como enfermeira no Centro de Saúde de Viseu 3, pelo período de três meses, renovável por um único e igual período, a partir de 20 de Dezembro de 2004.
 
 27 de Dezembro de 2004. - Pelo Coordenador, o Director de Serviços, Gonçalo Barros.

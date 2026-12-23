@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,16 +148,16 @@ Na avaliação profissional será também considerado o método complementar de 
 
 Júri do concurso:
 
-Presidente - Prof.ª Doutora Natália São José Sobral Vieira (professora-coordenadora da ESEV).
+Presidente - Prof.ª Doutora [nome] (professora-coordenadora da ESEV).
 
 Vogais efectivos:
 
-Mestre Joaquim Rodrigues Bento (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
-Mestre João Paulo Rodrigues Balula (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
 Vogal suplente:
 
-Mestre Fernando Alexandre Matos Pereira Lopes (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

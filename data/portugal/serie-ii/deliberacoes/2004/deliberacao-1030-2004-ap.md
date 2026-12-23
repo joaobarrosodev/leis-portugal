@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1030/2004 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 12 de Maio de 2004:
 
-António Manuel Correia dos Santos, enfermeiro especialista - nomeado definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeiro-supervisor do quadro de pessoal deste Hospital, com efeitos a 1 de Junho de 2004, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro especialista - nomeado definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeiro-supervisor do quadro de pessoal deste Hospital, com efeitos a 1 de Junho de 2004, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Maio de 2004. - Pelo Conselho de Administração, (Assinatura ilegível.)

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,7 +189,7 @@ A Campanha «Vale Apoiar o Comércio Local» tem início no dia 1 de julho de 20
 
 6 - Só poderão ser adquiridos no máximo 5Vales por cidadão/adquirente, cuja identificação será feita pelo número de identificação fiscal aquando da aquisição.
 
-7 - O pedido de reembolso será efetuado entre os dias 16 de agosto e 30 de setembro de 2021, pelo comerciante aderente, com a entrega na Loja do Cidadão dos Vales utilizados pelos consumidores e respetivos documentos comprovativos das vendas efetuadas (fatura/recibo com identificação do número de contribuinte). Nestes documentos deverá ser mencionado o número dos Vales utilizados em cada transação.
+7 - O pedido de reembolso será efetuado entre os dias 16 de agosto e 30 de setembro de 2021, pelo comerciante aderente, com a entrega na [nome] utilizados pelos consumidores e respetivos documentos comprovativos das vendas efetuadas (fatura/recibo com identificação do número de contribuinte). Nestes documentos deverá ser mencionado o número dos Vales utilizados em cada transação.
 
 8 - Acompanha a entrega dos documentos referidos no número anterior, um formulário criado para o efeito.
 

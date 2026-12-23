@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73398877:por
 title: Portaria n.º 28/2016
 short_title: null
-summary: Lotação completa e normal da UAM Creoula
+summary: Lotação completa e normal da [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 # Portaria n.º 28/2016
 
-Decorrente do processo de ajustamento organizacional da Marinha e considerando ainda a necessidade de agilizar a afetação de pessoal aos cargos a desempenhar a bordo, atenta a especificidade desta unidade auxiliar classificada como navio de treino de mar, conforme estabelecido pela [Portaria n.º 386/87](https://diariodarepublica.pt/dr/detalhe/portaria/386-1987-421053) (1), de 7 de maio, torna-se necessário alterar a lotação completa e normal da UAM Creoula;
+Decorrente do processo de ajustamento organizacional da Marinha e considerando ainda a necessidade de agilizar a afetação de pessoal aos cargos a desempenhar a bordo, atenta a especificidade desta unidade auxiliar classificada como navio de treino de mar, conforme estabelecido pela [Portaria n.º 386/87](https://diariodarepublica.pt/dr/detalhe/portaria/386-1987-421053) (1), de 7 de maio, torna-se necessário alterar a lotação completa e normal da [nome];
 
 Assim, no uso da competência que me é conferida pelo artigo 17.º da Lei Orgânica de Bases da Organização das Forças Armadas (LOBOFA) (2), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais (RIFUN), determino que:
 
 ###### Artigo Único
 
-1 - A lotação completa e normal da UAM Creoula é a que consta no mapa anexo ao presente despacho e do qual faz parte integrante;
+1 - A lotação completa e normal da [nome] é a que consta no mapa anexo ao presente despacho e do qual faz parte integrante;
 
 2 - É revogado o Despacho do Almirante Chefe do Estado-Maior da Armada n.º 28/11 (3), de 23 de março.
 
 12 de janeiro de 2016. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 
-## ANEXO — Lotação Completa e Normal da UAM Creoula
+## ANEXO — Lotação Completa e Normal da [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/02/022000000/0386203863.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1112,7 +1114,7 @@ São atribuições do GCERC:
 
 São atribuições do CEA:
 
-1) Garantir o funcionamento do Centro de Educação Ambiental da Mata da Machada e Sapal do Rio Coina, como espaço informativo e pedagógico na área do ambiente, assegurando o serviço aí prestado em permanência aos munícipes, podendo criar polos de atividade coordenados com este em outros locais do concelho do Barreiro;
+1) Garantir o funcionamento do Centro de Educação Ambiental da [nome], como espaço informativo e pedagógico na área do ambiente, assegurando o serviço aí prestado em permanência aos munícipes, podendo criar polos de atividade coordenados com este em outros locais do concelho do Barreiro;
 
 2) Dinamizar e coordenar ações de educação e sensibilização ambiental, na vertente ecológica, promovendo as necessárias parcerias com outras entidade e instituições;
 
@@ -1120,7 +1122,7 @@ São atribuições do CEA:
 
 4) Dinamizar e fomentar políticas de conservação da natureza e biodiversidade, promovendo a proteção de habitats, fauna e flora autóctones;
 
-5) Promover, participar, acompanhar e informar sobre planos, estudos, projetos e ações de caráter ambiental com incidência no território da reserva natural do sapal do Rio Coina e Mata da Machada.
+5) Promover, participar, acompanhar e informar sobre planos, estudos, projetos e ações de caráter ambiental com incidência no território da reserva natural do sapal do Rio [nome].
 
 ###### Artigo 39.º — Atribuições do Centro de Recolha Oficial
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1126847:por
 title: Deliberação n.º 134/2012
 short_title: null
-summary: Cessação de funções por motivo de aposentação de Luís Manuel de Andrade Rodrigues Batalau
+summary: Cessação de funções por motivo de aposentação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 134/2012
 
-Nos termos do disposto no artigo 32º conjugado com o n.º 4 do artigo 88º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro e para cumprimento do estatuído no artigo 37.º da mesma Lei, torna-se público que Luís Manuel de Andrade Rodrigues Batalau do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., cessou funções por motivo de aposentação, com efeitos a 01 de janeiro de 2012.
+Nos termos do disposto no artigo 32º conjugado com o n.º 4 do artigo 88º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro e para cumprimento do estatuído no artigo 37.º da mesma Lei, torna-se público que [nome] do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., cessou funções por motivo de aposentação, com efeitos a 01 de janeiro de 2012.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Na sua comunicação aos interessados, para efeitos de apresentação de requeri
 
 3.º
 
-Os requerimentos deverão dar entrada nos serviços administrativos do Conselho, Rua Augusta, 118, 4.º, 1100-054 Lisboa, por apresentação pessoal, correio normal, fax: 213404039 ou por e-mail: conselho.acompanhamentoljulgadosdepaz.mj.pt.
+Os requerimentos deverão dar entrada nos serviços administrativos do Conselho, Rua Augusta, 118, 4.º, 1100-054 Lisboa, por apresentação pessoal, correio normal, fax: [número] ou por e-mail: conselho.acompanhamentoljulgadosdepaz.mj.pt.
 
 4.º
 
@@ -175,4 +177,4 @@ Este regulamento revoga o regulamento publicado no Diário da República, 2.ª s
 
 (Aprovado em reunião do Conselho de Acompanhamento dos Julgados de Paz de 22 de Junho de 2006.)
 
-23 de Junho de 2006. - O Presidente, J. O. Cardona Ferreira.
+23 de Junho de 2006. - O Presidente, [nome].

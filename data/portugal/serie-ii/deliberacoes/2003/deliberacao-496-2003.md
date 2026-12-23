@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 496/2003
 
-Deliberação n.º 496/2003. - 1 - Ao abrigo da autorização que me é conferida pelo n.º 2 do despacho n.º 3506/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2003, do tenente-general comandante geral, subdelego no presidente do conselho administrativo do Centro Clínico, major de administração militar Alvarino Manuel de Jesus Ferreira de Castro, a competência para:
+Deliberação n.º 496/2003. - 1 - Ao abrigo da autorização que me é conferida pelo n.º 2 do despacho n.º 3506/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2003, do tenente-general comandante geral, subdelego no presidente do conselho administrativo do Centro Clínico, major de administração militar [nome], a competência para:
 
 1) Autorizar as despesas que hajam de efectuar-se com empreitadas de obras públicas, aquisição de serviços e bens, até ao limite de Euro 25 000, nos termos da alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

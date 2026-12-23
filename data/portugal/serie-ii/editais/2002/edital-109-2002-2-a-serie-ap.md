@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 109/2002 (2.ª série) - AP. - Parcela de terreno a desafectar do domínio público para o domínio privado. - José Eduardo Alves Valente de Matos, presidente da Câmara Municipal de Estarreja:
 
-Faz saber que, por deliberação da Câmara Municipal de 1 de Outubro de 2001 e aprovação da Assembleia Municipal em reunião de 26 de Novembro do mesmo ano, foi desafectada do domínio público para o domínio privado uma parcela de terreno com a área de 149 m2, denominada parcela 11, que confronta do norte com Maria de Lurdes M. Teixeira, do sul com Rua do Açude, do nascente com António Carreira Monteiro e do poente com arruamento (Estrada de São Filipe).
+Faz saber que, por deliberação da Câmara Municipal de 1 de Outubro de 2001 e aprovação da Assembleia Municipal em reunião de 26 de Novembro do mesmo ano, foi desafectada do domínio público para o domínio privado uma parcela de terreno com a área de 149 m2, denominada parcela 11, que confronta do norte com [nome], do sul com Rua do Açude, do nascente com [nome] e do poente com arruamento (Estrada de São Filipe).
 
 Para conhecimento geral se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicado no jornal mais lido na área do concelho e no Diário da República, 2.ª série.
 

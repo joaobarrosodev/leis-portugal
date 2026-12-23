@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -401,7 +403,7 @@ As remissões para diplomas e normas legais e regulamentares constantes do prese
 
 O presente regulamento entra em vigor decorridos trinta dias úteis sobre a sua publicitação e publicação nos termos legais.
 
-16 de novembro 2015. - O Presidente da União das Freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro), José Paulo Cardoso Teixeira.
+16 de novembro 2015. - O Presidente da União das Freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro), [nome].
 
 ## ANEXO I — Cartão de Identificação de Vendedor Ambulante de Lotarias
 

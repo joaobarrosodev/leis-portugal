@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1827938:por
 title: Deliberação n.º 516/2012
 short_title: null
-summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo vogal Joaquim
-  Luís Esteves Pinto Monteiro
+summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo vogal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +104,7 @@ validation:
 
 # Deliberação n.º 516/2012
 
-Pela [Deliberação n.º 2064/2011](https://diariodarepublica.pt/dr/detalhe/deliberacao/2064-2011-2747134), de 10 de outubro, publicada no Diário da República, 2.ª série, n.º 209, de 31 de outubro de 2011, o Conselho Diretivo do Instituto da Segurança Social, I. P. (ISS, I. P.), delegou competências no respetivo Vogal, licenciado Joaquim Luís Esteves Pinto Monteiro, designadamente, para superintender e despachar todos os processos e assuntos relacionados com as áreas de intervenção e funções do Gabinete de Apoio Técnico, descritas nas várias alíneas do n.º 2 do artigo 22.º dos Estatutos do ISS, I. P. aprovados em anexo à Portaria n.º 638/2007, de 30 de maio, na sua redação atualizada;
+Pela [Deliberação n.º 2064/2011](https://diariodarepublica.pt/dr/detalhe/deliberacao/2064-2011-2747134), de 10 de outubro, publicada no Diário da República, 2.ª série, n.º 209, de 31 de outubro de 2011, o Conselho Diretivo do Instituto da Segurança Social, I. P. (ISS, I. P.), delegou competências no respetivo Vogal, licenciado [nome], designadamente, para superintender e despachar todos os processos e assuntos relacionados com as áreas de intervenção e funções do Gabinete de Apoio Técnico, descritas nas várias alíneas do n.º 2 do artigo 22.º dos Estatutos do ISS, I. P. aprovados em anexo à Portaria n.º 638/2007, de 30 de maio, na sua redação atualizada;
 
 Considerando que essas funções se traduzem essencialmente na concessão de apoio técnico aos serviços centrais e aos centros distritais nos processos da respetiva responsabilidade que impliquem a apreciação de matérias relacionadas com as áreas de engenharia e arquitetura, áreas essas que se encontram intimamente ligadas aos processos de adjudicação de empreitadas de obras públicas;
 

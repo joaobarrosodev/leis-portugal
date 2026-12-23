@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria
 
-Tenente (1930746) Simão Pedro Costa e Silva.
+Tenente ([número]) [nome].
 
-Tenente (1940747) Carlos Alberto Moreira Marcos Pimentel.
+Tenente ([número]) [nome].
 
-Tenente (1930745) António Rodrigues Gomes.
+Tenente ([número]) [nome].
 
-Tenente (1940731) Paulo José Gravelho Martins.
+Tenente ([número]) [nome].
 
-Tenente (1940736) Carlos Alexandre de Matos Maia.
+Tenente ([número]) [nome].
 
 Cavalaria
 
-Tenente (1940745) Hugo Alexandre Soares Barjona Gomes.
+Tenente ([número]) [nome].
 
-Tenente (1940729) Frederico Guilherme Soares Galvão da Silva.
+Tenente ([número]) [nome].
 
 Quadro técnico de pessoal e secretariado
 
-Tenente (1850032) Alfeu José Pires Baptista.
+Tenente ([número]) [nome].
 
 Os oficiais acima referidos contam a antiguidade relativa ao posto de capitão, e têm direito a perceber os vencimentos inerentes àquele posto, desde 1 de Outubro de 2004, data em que reuniram as condições de promoção, em conformidade com o disposto nos artigos 125.º, n.º 1, alínea a), e 133.º, n.º 2, do mencionado Estatuto dos Militares da Guarda Nacional Republicana.
 

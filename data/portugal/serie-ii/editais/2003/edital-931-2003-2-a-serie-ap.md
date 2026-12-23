@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Edital n.º 931/2003 (2.ª série) - AP. - Projecto de Regulamento do Transporte
 
 Os interessados deverão dirigir as suas sugestões, por escrito, à Câmara Municipal, dentro do prazo de 30 dias contados da data desta publicação.
 
-E eu, José Carlos Teixeira dos Santos, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 5 de Novembro de 2003. - O Presidente da Câmara, António José Lima Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Deliberação n.º 402/2004 - AP. - Por deliberação de sessão de 16 de Junho 
 
 Auxiliares de acção médica:
 
-Adelina de Jesus Macedo Figueiredo - 22 de Julho de 2003.
+[nome] - 22 de Julho de 2003.
 
-Leonor Maria Brito Simões - 29 de Julho de 2003.
+[nome] - 29 de Julho de 2003.
 
-Pedro Miguel Fernandes Arranja - 29 de Julho de 2003.
+[nome] - 29 de Julho de 2003.
 
 Auxiliar de apoio e vigilância:
 
-Cristina Manuela Lopes da Silva Maurício - 15 de Julho de 2003.
+[nome] - 15 de Julho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2356895:por
 title: Deliberação n.º 990/2010
 short_title: null
-summary: Nomeação de coordenador técnico Maria Manuela Filipe Rebelo
+summary: Nomeação de coordenador técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 990/2010
 
-Por deliberação de 21.04.2010 do Conselho de Administração do Hospital Garcia de Orta, EPE: Maria Manuela Filipe Rebelo nomeada definitivamente à data de 17 de Março de 2009, precedendo concurso interno de acesso limitado na categoria de Coordenador Técnico, na área de Expediente, Estatística e Arquivo Clínico, do quadro de pessoal deste hospital, nos termos do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+Por deliberação de 21.04.2010 do Conselho de Administração do Hospital Garcia de Orta, EPE: [nome] nomeada definitivamente à data de 17 de Março de 2009, precedendo concurso interno de acesso limitado na categoria de Coordenador Técnico, na área de Expediente, Estatística e Arquivo Clínico, do quadro de pessoal deste hospital, nos termos do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
-Data: 28 de Maio de 2010. - Nome: Nelson Madeira Baltazar. Cargo: Presidente do Conselho de Administração do HGO, EPE.
+Data: 28 de Maio de 2010. - Nome: [nome]. Cargo: Presidente do Conselho de Administração do HGO, EPE.
 
 203323879

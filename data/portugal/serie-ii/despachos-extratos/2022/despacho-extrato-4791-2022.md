@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:182431713:por
 title: Despacho (extrato) n.º 4791/2022
 short_title: null
-summary: Renovação da comissão de serviço da técnica superior Paula Carla do Rio Ferreira no cargo de direção intermédia de
-  2.º grau (chefe de divisão de Administração Geral)
+summary: Renovação da comissão de serviço da técnica superior [nome] no cargo de direção intermédia de 2.º grau (chefe de
+  divisão de Administração Geral)
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho (extrato) n.º 4791/2022
 
-Por meu despacho de 7 de março de 2022, e ao abrigo do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, renovo a comissão de serviço da técnica superior Paula Carla do Rio Ferreira no cargo de direção intermédia de 2.º grau (Chefe de divisão da Divisão de Administração Geral), após análise circunstanciada do respetivo desempenho e dos resultados obtidos, bem expressos no relatório de demonstração das atividades prosseguidas.
+Por meu despacho de 7 de março de 2022, e ao abrigo do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, renovo a comissão de serviço da técnica superior [nome] no cargo de direção intermédia de 2.º grau (Chefe de divisão da Divisão de Administração Geral), após análise circunstanciada do respetivo desempenho e dos resultados obtidos, bem expressos no relatório de demonstração das atividades prosseguidas.
 
 O presente despacho produz efeitos a partir de 7 de maio de 2022.
 

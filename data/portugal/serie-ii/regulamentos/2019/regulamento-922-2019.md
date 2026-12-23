@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2352,7 +2354,7 @@ d) Em qualquer caso, desde que cumpridas as obrigações de notificação prévi
 
 1 - Os litígios de consumo no âmbito dos presentes serviços estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo de Coimbra, com os seguintes contactos: email: geral@centrodearbitragemdecoimbra.pt; telef.: (+351) 239 821 690; morada: Av. Fernão Magalhães, n.º 240, 1.º, 3000-172 Coimbra.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo de Coimbra, com os seguintes contactos: email: geral@centrodearbitragemdecoimbra.pt; telef.: (+351) [número]; morada: Av. [morada], [morada] Coimbra.
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

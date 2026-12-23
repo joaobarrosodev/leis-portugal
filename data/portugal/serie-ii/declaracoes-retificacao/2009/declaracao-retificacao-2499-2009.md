@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Na alínea b) do n.º 8.2 do aviso, onde se lê «Fotocópia legível do bilhete
 
 No n.º 9 do aviso, onde se lê «Para determinação do posicionamento remuneratório, indica-se entre a 2.ª e a 3.ª posição remuneratória e entre o 15.º e 19.º nível remuneratório, correspondente ao valor de (euro) 1 373,13, nos termos do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, podendo ser objecto de negociação, nos termos do disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro» deve ler-se «É objecto de negociação, de acordo com o disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro».
 
-No n.º 10 do aviso, onde se lê «Procedimento concursal A, B e D: Presidente: Vereador Engenheiro José Manuel Leitão dos Santos» deve ler-se «Presidente: engenheiro Carlos Alberto Paula Pereira Franco, chefe da Divisão de Vias e Espaços Públicos» e onde se lê «Dr. Artur Sá da Costa» deve ler-se «Dr. Artur Augusto Sá da Costa», onde se lê «Procedimento concursal C: Presidente: Vereador Dr. Leonel Agostinho Azevedo Rocha» deve ler-se «Presidente: «Engenheiroº Carlos Alberto Paula Pereira Franco, chefe da Divisão de Vias e Espaços Públicos», onde se lê «Dr. Artur Sá da Costa», deve ler-se «Dr. Artur Augusto Sá da Costa».
+No n.º 10 do aviso, onde se lê «Procedimento concursal A, B e D: Presidente: Vereador Engenheiro [nome]» deve ler-se «Presidente: engenheiro [nome], chefe da Divisão de Vias e Espaços Públicos» e onde se lê «Dr. [nome]» deve ler-se «Dr. [nome]», onde se lê «Procedimento concursal C: Presidente: Vereador Dr. [nome]» deve ler-se «Presidente: «Engenheiroº [nome], chefe da Divisão de Vias e Espaços Públicos», onde se lê «Dr. [nome]», deve ler-se «Dr. [nome]».
 
 No n.º 12 do aviso, onde se lê «nos termos do n.º 2 do artigo 53.º», deve ler-se «nos termos do n.º 2 do artigo 53.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro».
 

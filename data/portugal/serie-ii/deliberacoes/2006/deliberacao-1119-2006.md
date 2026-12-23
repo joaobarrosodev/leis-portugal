@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1119/2006
 
-Por deliberação do conselho de administração de 6 de Julho de 2006, a técnica especialista, área de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, Maria Amélia Gonçalves Ferreira foi nomeada, precedendo concurso interno de acesso limitado, após declaração de cabimento da Direcção-Geral do Orçamento, técnica especialista de 1.ª classe, escalão 4, índice 235, com efeitos à data da publicação da nomeação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 6 de Julho de 2006, a técnica especialista, área de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, [nome] foi nomeada, precedendo concurso interno de acesso limitado, após declaração de cabimento da Direcção-Geral do Orçamento, técnica especialista de 1.ª classe, escalão 4, índice 235, com efeitos à data da publicação da nomeação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Julho de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

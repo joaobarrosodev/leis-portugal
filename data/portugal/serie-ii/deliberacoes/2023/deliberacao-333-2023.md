@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ Lista unitária de ordenação final do procedimento concursal de recrutamento c
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 13 de outubro de 2022, do procedimento concursal comum conducente ao preenchimento de um posto de trabalho, na categoria de Enfermeiro Especialista em Enfermagem de Reabilitação, da carreira especial de enfermagem e da carreira de enfermagem do mapa de pessoal do Centro Hospitalar Universitário Cova da Beira, E. P. E., aberto pelo Aviso n.º 11564-B/2022, de 06 de junho, publicado no Diário da República, 2.ª série, n.º 109, página 574-(3).
 
-1.º Gabriel Alexandre Amaro Monteiro - 13,31 valores
+1.º [nome] - 13,31 valores
 
-2.ª Sara Isabel Martins Catana - 12,82 valores
+2.ª [nome] - 12,82 valores
 
 8 de março de 2023. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

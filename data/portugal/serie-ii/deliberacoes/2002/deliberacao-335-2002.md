@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 335/2002
 
-Deliberação n.º 335/2002. - A firma Asta Médica - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Trilisate, comprimido, 750 mg, concedida em 15 de Outubro de 1985, consubstanciada na autorização com os registos n.os 9527523 e 9527531.
+Deliberação n.º 335/2002. - A firma [nome] - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Trilisate, comprimido, 750 mg, concedida em 15 de Outubro de 1985, consubstanciada na autorização com os registos n.os 9527523 e 9527531.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Trilisate, comprimido, 750 mg, nas apresentações de blister de 20 unidades e blister de 60 unidades.
 
-Assim, a pedido da sociedade Asta Médica - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Trilisate, comprimido, 750 mg, consubstanciada nos registos n.os 9527523 e 9527531, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Trilisate, comprimido, 750 mg, consubstanciada nos registos n.os 9527523 e 9527531, e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

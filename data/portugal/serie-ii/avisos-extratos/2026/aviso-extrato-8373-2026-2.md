@@ -4,7 +4,7 @@ id: pt:dre:1084805733:por
 title: Aviso (extrato) n.º 8373/2026/2
 short_title: null
 summary: Conclusão com sucesso do período experimental na categoria e carreira de técnico superior, após procedimento ― referência
-  DRH/TS/10/2023, de Sílvia Maria Barrenho Lagarto.
+  DRH/TS/10/2023, de [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 No cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a trabalhadora abaixo identificada concluiu, com sucesso, o período experimental de função na categoria de assistente técnico, da carreira de assistente técnico, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo [Aviso (extrato) n.º 25240/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25240-2023-835808141), publicado na 2.ª série do Diário da República, de 28 de dezembro - Referência DRH/TS/10/2023:
 
-Sílvia Maria Barrenho Lagarto.
+[nome].
 
 6 de abril de 2026. - O Vice-Presidente do Conselho Diretivo, Telmo Antunes.
 

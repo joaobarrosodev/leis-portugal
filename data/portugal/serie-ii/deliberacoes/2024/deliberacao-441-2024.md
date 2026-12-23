@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Delegação de competências para a remessa de processos a Tribunal de Contas na
 
 Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 03 de dezembro, e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio que aprovaram, respetivamente a Lei Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
-Considerando o [Despacho n.º 1571/2024](https://diariodarepublica.pt/dr/detalhe/despacho/1571-2024-840715789), de 31 de janeiro de 2024, publicado no Diário da República, a 8 de fevereiro de 2024, 2.ª série, n.º 28, que determinou a cessação de funções de Nuno Sanchez Lacasta no cargo de presidente do conselho diretivo da Agência Portuguesa do Ambiente, I. P.;
+Considerando o [Despacho n.º 1571/2024](https://diariodarepublica.pt/dr/detalhe/despacho/1571-2024-840715789), de 31 de janeiro de 2024, publicado no Diário da República, a 8 de fevereiro de 2024, 2.ª série, n.º 28, que determinou a cessação de funções de [nome] no cargo de presidente do conselho diretivo da Agência Portuguesa do Ambiente, I. P.;
 
 Considerando a nova constituição do Conselho Diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.), na sequência da exoneração do Presidente do Conselho Diretivo;
 

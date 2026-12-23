@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Portaria n.º 865/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o sargento em seguida mencionado passe à situação de reserva, a seu pedido, ao abrigo da alínea b) do artigo 153.º do Estatuto dos Militares das Forças Armadas:
 
-Quadro de Sargentos MMA:
+Quadro de [nome]:
 
-1SAR MMA Q 064637-H, Rui Alberto Lousada Ferreira, DA.
+1SAR MMA Q [número], [nome], DA.
 
 Conta esta situação desde 1 de Junho de 2003.
 

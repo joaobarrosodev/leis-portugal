@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 12686/2024, no Diário da República, 2.ª série, n.º 206, de 23 de outubro de 2024, retifica-se que onde se lê:
 
-«Doutora Ana Margarida da Silva do Nascimento David, como Professora Auxiliar Convidada, em regime de tempo parcial a 10 %, […];»
+«Doutora [nome], como Professora Auxiliar Convidada, em regime de tempo parcial a 10 %, […];»
 
 deve ler-se:
 
-«Doutora Ana Margarida da Silva do Nascimento David, como professora auxiliar convidada, em regime de tempo parcial a 60 %, […];»
+«Doutora [nome], como professora auxiliar convidada, em regime de tempo parcial a 60 %, […];»
 
 18 de novembro de 2024. - O Diretor Executivo, Nuno Cavalheiro.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 O ISLA - Instituto Superior de Gestão e Administração de Santarém, procede nos termos do n.º 3 do artigo 14.ª do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, à publicação do Regulamento do Estudante Internacional.
 
-6 de junho de 2014. - O Diretor, Domingos Martinho. - O Gerente, Manuel de Almeida Damásio.
+6 de junho de 2014. - O Diretor, Domingos Martinho. - O Gerente, [nome].
 
 Regulamento do Estudante Internacional
 
@@ -234,7 +236,7 @@ a) Boletim de candidatura;
 
 b) Diploma ou certificado, previstos no artigo 6.º, com expressa menção de classificação final obtida e indicação da escala de classificação adotada, bem como que confere ao estudante o direito de se poder candidatar e poder ingressar no ensino superior no país em que lhe foi conferido;
 
-c) Ficha ENES, no caso de serem titulares do ensino secundário português;
+c) [nome], no caso de serem titulares do ensino secundário português;
 
 d) Documentação exigida pela legislação aplicável, no caso de serem titulares de habilitação legalmente equivalente ao ensino secundário;
 

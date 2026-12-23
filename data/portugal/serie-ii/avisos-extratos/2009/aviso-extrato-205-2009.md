@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1990646:por
 title: Aviso (extracto) n.º 205/2009
 short_title: null
-summary: Nomeação definitiva de Elisabete Maria Rodrigues Mateus na categoria de assessor
+summary: Nomeação definitiva de [nome] na categoria de assessor
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 12 de Dezembro de 2008 do presidente do conselho directivo do Instituto Português da Qualidade:
 
-Elisabete Maria Rodrigues Mateus, técnica superior principal do quadro de pessoal do Instituto Português da Qualidade, I. P. - nomeada definitivamente assessora do mesmo quadro, escalão 1, índice 610.
+[nome], técnica superior principal do quadro de pessoal do Instituto Português da Qualidade, I. P. - nomeada definitivamente assessora do mesmo quadro, escalão 1, índice 610.
 
 15 de Dezembro de 2008. - O Presidente do Conselho Directivo, Jorge Marques dos Santos.

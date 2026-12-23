@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1443/2001
 
-Deliberação n.º 1443/2001. - Delegação de competências. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, são delegadas, por deliberação tomada pelo conselho directivo em sessão de 6 de Julho de 2001, na directora da Delegação do Porto do Instituto Nacional de Medicina Legal, Prof.ª Doutora Teresa Maria Salgado de Magalhães, as seguintes competências, com referência à mesma Delegação e ao pessoal a ela afecto:
+Deliberação n.º 1443/2001. - Delegação de competências. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, são delegadas, por deliberação tomada pelo conselho directivo em sessão de 6 de Julho de 2001, na directora da Delegação do Porto do Instituto Nacional de Medicina Legal, Prof.ª [nome], as seguintes competências, com referência à mesma Delegação e ao pessoal a ela afecto:
 
 1.1 - Instaurar inquéritos e sindicâncias aos serviços, nos termos do disposto no artigo 85.º, e determinar a suspensão preventiva estabelecida no artigo 54.º do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, dando ao conselho directivo conhecimento posterior imediato de tais decisões, e autorizar a prorrogação dos prazos a que se referem o n.º 1 do artigo 45.º e o n.º 2 do artigo 87.º e usar da faculdade estabelecida no n.º 4 do artigo 87.º, todos do referido Estatuto;
 

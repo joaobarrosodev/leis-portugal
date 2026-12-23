@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1038982196:por
 title: Deliberação n.º 125/2026
 short_title: null
-summary: Nomeia a mestre Lyubov Patravchan, em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das
-  Lojas AIMA Sul e Ilhas I (UAGLASI I), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de
-  Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
+summary: Nomeia a mestre [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas AIMA
+  Sul e Ilhas I (UAGLASI I), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços das
+  Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o Conselho Diretivo da AIMA, IP, na sua sessão de 9 de janeiro de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, deliberou:
 
-1 - Proceder à nomeação da mestre Lyubov Patravchan, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas I (UAGLASI I), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da mestre [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas I (UAGLASI I), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,20 +112,6 @@ Assim, o Conselho Diretivo da AIMA, IP, na sua sessão de 9 de janeiro de 2026, 
 
 Nota curricular
 
-Nome: Lyubov Patravchan.
-
-Data de nascimento: [data] Formação académica:
-
-Mestrado em Gestão do Potencial Humano, pelo Instituto Superior de Gestão (ISG).
-
-Licenciatura em Língua e Literatura Romena, com grau académico reconhecido em Portugal pela Direção-Geral do Ensino Superior.
-
-Experiência profissional:
-
-Desde setembro de 2024, exerce funções de Coordenadora dos Técnicos da Agência para a Integração, Migrações e Asilo, I. P. (AIMA), na Estrutura de Missão.
-
-Exerceu anteriormente funções de Técnica Superior na AIMA, com responsabilidade pela instrução e decisão de processos de autorização de residência e pela organização do funcionamento da Loja AIMA Lisboa II.
-
-Entre 2019 e 2023, desempenhou funções de Coordenadora do Gabinete de Acolhimento e Triagem/Núcleo NAIM no Alto Comissariado para as Migrações (ACM, I. P.).
+[…]
 
 319958829

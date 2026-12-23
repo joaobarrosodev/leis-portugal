@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Subdelegação de competências no Diretor de Serviço do Serviço de Gestão de Recursos Humanos do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no Despacho n.º 2105/2025, de 14 de fevereiro, e na Deliberação de 30 de outubro de 2025, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, na qualidade de Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E. (IPO Lisboa), subdelega no Diretor de Serviço do Serviço de Gestão de Recursos Humanos, Dr. Nelson Ricardo Ribeiro Carvalho, a competência para:
+Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no Despacho n.º 2105/2025, de 14 de fevereiro, e na Deliberação de 30 de outubro de 2025, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, na qualidade de Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E. (IPO Lisboa), subdelega no Diretor de Serviço do Serviço de Gestão de Recursos Humanos, Dr. [nome], a competência para:
 
 1 - Relativamente aos trabalhadores afetos ao respetivo serviço, praticar os seguintes atos:
 

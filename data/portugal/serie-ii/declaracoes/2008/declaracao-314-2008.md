@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515935:por
 title: Declaração n.º 314/2008
 short_title: null
-summary: Punição aplicada ao soldado n.º 2060641, Duarte Jorge Sousa Arruda, da Brigada Territorial n.º 2 da Guarda Nacional
-  Republicana
+summary: Punição aplicada ao soldado n.º [número], [nome], da Brigada Territorial n.º 2 da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração n.º 314/2008
 
-Por despacho de SS. Ex.ª o Ministro da Administração Interna, de 04 de Março de 2008, foi punido com a pena disciplinar de 80 (oitenta) dias de suspensão, suspensa na sua execução por um período de um ano, ao abrigo do artigo 44.º, n.º 1 do RDGNR, nos termos do artigo 30.º, n.º 1, com referência ao disposto nos artigos 21.º, n.º 2, al. b), 27.º, al. c), e 41.º, n.º 1, todos do RDGNR, por violação do n.º 2, al. d), do artigo 11, do RDGNR, com referência aos artigos 1.º e 8.º do Código Deontológico do Serviço Policial, aprovado em [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, e determinações relacionadas com a utilização de armas de fogo, designadamente o cumprimento dos requisitos de absoluta necessidade e proporcionalidade, previstos no n.º 1, do artigo 2, e 3.º, ambos do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), o Soldado n.º 2060641 - Duarte Jorge Sousa Arruda, da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
+Por despacho de SS. Ex.ª o Ministro da Administração Interna, de 04 de Março de 2008, foi punido com a pena disciplinar de 80 (oitenta) dias de suspensão, suspensa na sua execução por um período de um ano, ao abrigo do artigo 44.º, n.º 1 do RDGNR, nos termos do artigo 30.º, n.º 1, com referência ao disposto nos artigos 21.º, n.º 2, al. b), 27.º, al. c), e 41.º, n.º 1, todos do RDGNR, por violação do n.º 2, al. d), do artigo 11, do RDGNR, com referência aos artigos 1.º e 8.º do Código Deontológico do Serviço Policial, aprovado em [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, e determinações relacionadas com a utilização de armas de fogo, designadamente o cumprimento dos requisitos de absoluta necessidade e proporcionalidade, previstos no n.º 1, do artigo 2, e 3.º, ambos do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), o Soldado n.º [número] - [nome], da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

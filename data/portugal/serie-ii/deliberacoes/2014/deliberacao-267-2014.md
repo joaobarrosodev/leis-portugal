@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Para os efeitos previstos no n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/200
 
 Membros da Equipa:
 
-Sandra Maria da Costa Coutinho, Técnico Superior, licenciada em Ensino de Educação Visual e Tecnológica;
+[nome], Técnico Superior, licenciada em Ensino de Educação Visual e Tecnológica;
 
-Marisa Maria Carvalho Moreira, Técnico Superior, licenciada em Engenharia Agrária, Ramo Hortícola e Paisagista;
+[nome], Técnico Superior, licenciada em Engenharia Agrária, Ramo Hortícola e Paisagista;
 
-Clara Andreia da Silva Lemos de Jesus, Técnico Superior, licenciada em Arquitetura;
+[nome], Técnico Superior, licenciada em Arquitetura;
 
-Ana Isabel Rego Silva, Técnico Superior, licenciada em Ciências do Ambiente;
+[nome], Técnico Superior, licenciada em Ciências do Ambiente;
 
-Luciana da Silva Lopes, Assistente Operacional;
+[nome], Assistente Operacional;
 
-José Gabriel Guimarães Castelo Branco Ribeiro, Assistente Operacional.
+[nome], Assistente Operacional.
 
-Chefe de Equipa: Maria Manuela Salgado Alves Araújo, Técnico Superior, licenciada em Arquitetura e Eng. Química e mestrado em Tecnologia do Ambiente.
+Chefe de Equipa: [nome], Técnico Superior, licenciada em Arquitetura e Eng. Química e mestrado em Tecnologia do Ambiente.
 
 30 de janeiro de 2014. - O Presidente da Câmara Municipal, Paulo Alexandre Matos Cunha, Dr.
 

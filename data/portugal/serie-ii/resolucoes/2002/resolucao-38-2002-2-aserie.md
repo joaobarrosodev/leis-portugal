@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,12 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2092857:por
-  label: "Exonerado Luís Cirilo Amorim de Campos Carvalho, pela RES.34/2003(2ªSÉRIE).2003.04.03.PCM DR.IIS [99] DE 29/ABR/2003\0\
-    \0"
+  label: "Exonerado [nome], pela RES.34/2003(2ªSÉRIE).2003.04.03.PCM DR.IIS [99] DE 29/ABR/2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/34-2003-2092857
   date: '2003-04-03'
 - type: amended_by
   target: pt:dre:1440968:por
-  label: "Exonerado o Dr. José Pereira Lopes pela RES.40/2003(2ªSÉRIE).2003.06.03.PCM DR.IIS [142] de 23/Jun/2003\0\0"
+  label: "Exonerado o Dr. [nome] pela RES.40/2003(2ªSÉRIE).2003.06.03.PCM DR.IIS [142] de 23/Jun/2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/40-2003-1440968
   date: '2003-06-03'
 - type: amended_by
@@ -134,85 +135,85 @@ Resolução n.º 38/2002 (2.ª série). - Nos termos da alínea a) do artigo 199
 
 1 - Sob proposta do Ministro da Administração Interna, nos termos dos n.os 1 e 2 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar dos cargos de:
 
-Governador civil de Aveiro, o Dr. Rui António Monteiro Gomes de Paiva;
+Governador civil de Aveiro, o Dr. [nome];
 
-Governador civil de Beja, Manuel Joaquim Rodrigues Masseno;
+Governador civil de Beja, [nome];
 
-Governador civil de Braga, o Dr. José Marcelino da Costa Pires;
+Governador civil de Braga, o Dr. [nome];
 
-Governador civil de Bragança, o Prof. Doutor Francisco José Terroso Cepeda;
+Governador civil de Bragança, o Prof. [nome];
 
-Governadora civil de Castelo Branco, a Dr.ª Maria Alzira de Lima Rodrigues Serrasqueiro;
+Governadora civil de Castelo Branco, a Dr.ª [nome];
 
-Governador civil de Coimbra, o Prof. Doutor Horácio André Antunes;
+Governador civil de Coimbra, o Prof. [nome];
 
-Governador civil de Évora, o Dr. Henrique António de Oliveira Troncho;
+Governador civil de Évora, o Dr. [nome];
 
-Governador civil de Faro, Joaquim Américo Fialho Anastácio;
+Governador civil de Faro, [nome];
 
-Governador civil da Guarda, o Dr. António Manuel Martins Batista;
+Governador civil da Guarda, o Dr. [nome];
 
-Governador civil de Leiria, o Prof. Doutor Carlos Manuel Bernardo Ascensão André;
+Governador civil de Leiria, o Prof. [nome];
 
-Governador civil de Lisboa, o Dr. Alberto Manuel Avelino;
+Governador civil de Lisboa, o Dr. [nome];
 
-Governador civil de Portalegre, o Dr. João Galinha Barreto;
+Governador civil de Portalegre, o Dr. [nome];
 
-Governador civil do Porto, o Dr. Joaquim Barbosa Ferreira Couto;
+Governador civil do Porto, o Dr. [nome];
 
-Governadora civil de Santarém, a Dr.ª Maria Antónia Correia Lourenço;
+Governadora civil de Santarém, a Dr.ª [nome];
 
-Governador civil de Setúbal, o Dr. Carlos Eduardo Duarte Rebelo;
+Governador civil de Setúbal, o Dr. [nome];
 
-Governador civil de Viana do Castelo, o Dr. Alberto Marques de Oliveira e Silva;
+Governador civil de Viana do Castelo, o Dr. [nome];
 
-Governador civil de Vila Real, o Dr. Artur João Lourenço Vaz;
+Governador civil de Vila Real, o Dr. [nome];
 
-Governador civil de Viseu, o Dr. João Luís da Inês Vaz;
+Governador civil de Viseu, o Dr. [nome];
 
-Vice-governador civil de Braga, Manuel Ferreira;
+Vice-governador civil de Braga, [nome];
 
-Vice-governador civil de Lisboa, o Dr. António Alberto Almada Guerra;
+Vice-governador civil de Lisboa, o Dr. [nome];
 
-Vice-governador civil do Porto, o Prof. Artur Manuel da Silva Carvalho Borges.
+Vice-governador civil do Porto, o Prof. [nome].
 
 2 - Nos termos das mesmas disposições, e sob proposta do Ministro da Administração Interna, nomear para os cargos de:
 
-Governador civil de Aveiro, José Manuel Milheiro de Pinho Leão;
+Governador civil de Aveiro, [nome];
 
-Governador civil de Beja, o engenheiro João Paulo Assunção Ramoa;
+Governador civil de Beja, o engenheiro [nome];
 
-Governador civil de Braga, Luís Cirilo Amorim de Campos Carvalho;
+Governador civil de Braga, [nome];
 
-Governador civil de Bragança, o Dr. José Manuel Salgado Ruano;
+Governador civil de Bragança, o Dr. [nome];
 
-Governador civil de Castelo Branco, o Dr. José Pereira Lopes;
+Governador civil de Castelo Branco, o Dr. [nome];
 
-Governador civil de Coimbra, o Dr. Fernando dos Santos Antunes;
+Governador civil de Coimbra, o Dr. [nome];
 
-Governador civil de Évora, o engenheiro Luís António Damásio Capoulas;
+Governador civil de Évora, o engenheiro [nome];
 
-Governador civil de Faro, José Valentim Rosado;
+Governador civil de Faro, [nome];
 
-Governador civil da Guarda, Joaquim Cândido Ferreira de Lacerda;
+Governador civil da Guarda, [nome];
 
-Governador civil de Leiria, José António Leitão da Silva;
+Governador civil de Leiria, [nome];
 
-Governadora civil de Lisboa, a Dr.ª Teresa Margarida Figueiredo de Vasconcelos Caeiro;
+Governadora civil de Lisboa, a Dr.ª [nome];
 
-Governador civil de Portalegre, o Dr. Cristóvão da Conceição Ventura Crespo;
+Governador civil de Portalegre, o Dr. [nome];
 
-Governador civil do Porto, o Dr. Manuel Maria Moreira;
+Governador civil do Porto, o Dr. [nome];
 
-Governador civil de Santarém, Mário da Silva Coutinho Albuquerque;
+Governador civil de Santarém, [nome];
 
-Governadora civil de Setúbal, a Dr.ª Maria das Mercês Gomes Borges da Silva Soares;
+Governadora civil de Setúbal, a Dr.ª [nome];
 
-Governador civil de Viana do Castelo, o Dr. António de Carvalho Martins;
+Governador civil de Viana do Castelo, o Dr. [nome];
 
-Governador civil de Vila Real, o engenheiro Elói Franclim Fernandes Ribeiro;
+Governador civil de Vila Real, o engenheiro [nome];
 
-Governador civil de Viseu, João Carlos Azevedo Maia.
+Governador civil de Viseu, [nome].
 
 3 - A presente resolução produz efeitos a partir de 30 de Abril de 2002.
 

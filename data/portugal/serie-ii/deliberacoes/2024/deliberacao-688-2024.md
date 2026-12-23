@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594693:por
 title: Deliberação n.º 688/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Maria Filipa Ferreira Colaço Sabino para o cargo de direção
-  intermédia de 2.º grau de coordenadora do Gabinete da Qualidade.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 2.º grau de coordenadora
+  do Gabinete da Qualidade.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,32 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, a Licenciada Maria Filipa Ferreira Colaço Sabino, Técnica Superior do mapa de pessoal da Direção-Geral da Saúde, é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete da Qualidade da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, a Licenciada [nome], Técnica Superior do mapa de pessoal da Direção-Geral da Saúde, é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete da Qualidade da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Maria Filipa Ferreira Colaço Sabino, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete da Qualidade da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete da Qualidade da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Maria Filipa Ferreira Colaço Sabino
-
-Data nascimento: [data]
-
-Desde outubro de 2021 que é Coordenadora do Gabinete de Qualidade do Instituto Nacional de Emergência Médica (INEM), onde integra funções, nomeadamente, de: Gestora dos Sistemas de Gestão da Qualidade, Ambiente, Segurança e Saúde no Trabalho e Conciliação da vida Profissional, Familiar e Pessoal, pelos referenciais NP EN ISO 9001, NP EN ISO 14001 e NP ISO 45001 e NP 4552, respetivamente; Gestora do Sistema de Gestão Integrado para os referenciais NP EN ISO 9001, NP EN ISO 14001 e NP ISO 45001, NP ISO 21001, ISO IEC 27001 e NP 4552; Gestora do Programa de Auditorias do INEM; Gestora do Programa de Acreditação CODU e Meios do INEM (pelo Manual de Centros ME 2 1_03, com o nível de Bom) da DGS; Membro da Comissão para a Melhoria Contínua (Deliberação 28/2021 de 16 de novembro de 2021); Coordenadora do Grupo de Trabalho - Revisão do Regulamento de Fardamento INEM (Deliberação 6/2022 de 25 de março de 2022); Membro responsável do Canal de Denúncia Interna do Instituto Nacional de Emergência Médica, I. P. (Deliberação n.º 13/2022); Membro Integrante do Comité de Risco e Segurança da Informação do INEM, IP (Deliberação n.º 7/2022 de 3 de maio de 2022). Nos últimos anos exerceu funções em várias áreas: de março de 2018 a outubro 2021 assumiu a Coordenação do Gabinete de Certificação e Acreditação do INEM; de 09/ 2011 a 02/2018 desenvolveu funções como administradora hospitalar, no Departamento da Qualidade em Saúde da Direção-Geral da Saúde (DGS).
-
-Recebeu louvor de equipa do Diretor do Departamento da Qualidade na Saúde da DGS (2018).
-
-É coautora dos seguintes artigos:
-
-Gestora do projecto "Refere and Follow: A Portuguese Integration Care Project", levado ao 46th World Hospital Congress e que recebeu a indicação de "Best Poster Award", Organizado pela International Hospital Federation, o 46th World Hospital Congress foi realizado em Lisboa nos dias 25, 26 e 27 de outubro.
-
-Sabino F., Gonçalves S. Desafios do normativo de conciliação entre a vida profissional, familiar e pessoal no INEM. Segurança Social, Sistema, Proteção, Solidariedade e Sustentabilidade, coordenação Professor Jorge Campino, Professor Nuno Amaro e Professora Suzana Fernandes da Costa. Publicado pela AAFDL Editora, Lisboa 2020;207:228.
-
-Joaquim, J. Vilaverde, L. Barros, I. Diniz, F. Sabino, J. M. Boavida, H. Cardoso. Impacto económico da utilização da bomba infusora de Insulina na diabetes Metillus Tipo II. Congresso Português de Endocrinologia 2016/67.ª Reunião Anual da SPEDM. CO39. RPEDM 2016;11(1):87.
-
-Direção Geral de Saúde (PT). A Saúde dos Portugueses. Perspetiva 2015. Direção Geral Saúde 2015.
-
-Mota I, et al. Abordagem e registo da anafilaxia em Portugal. Acta Medica Portuguesa 2015. NovDec; 28(6):786-796.
+[…]
 
 317684467

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Considerando que a Junta de Freguesia de Espírito Santo está empenhada na maio
 
 Pelo Empregador Público:
 
-A Presidente da Junta de Freguesia de Espírito Santo, Cláudia Isabel da Luz Arsénio.
+A Presidente da Junta de Freguesia de Espírito Santo, [nome].
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de secretário nacional e mandatário:
 
-Joaquim José Grácio Ribeiro.
+[nome].
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -609,11 +611,11 @@ Mértola, 14 de outubro de 2015.
 
 Pelo Empregador Público:
 
-A Presidente da Junta de Freguesia de Espírito Santo, Cláudia Isabel da Luz Arsénio.
+A Presidente da Junta de Freguesia de Espírito Santo, [nome].
 
 Pela Associação Sindical:
 
-Joaquim José Grácio Ribeiro - Secretário Nacional do SINTAP na qualidade de mandatário.
+[nome] - Secretário Nacional do SINTAP na qualidade de mandatário.
 
 Depositado em 09 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 212/2015, a fls. 62 do Livro n.º 1.
 

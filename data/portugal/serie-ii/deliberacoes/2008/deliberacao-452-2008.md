@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,28 +86,28 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 21.11.2007:
 
-Maria José Branco Colaço Alegre, Enfermeira Especialista do Quadro deste Hospital - cessado o regime de horário acrescido a partir de 01.02.2008.
+[nome], Enfermeira Especialista do Quadro deste Hospital - cessado o regime de horário acrescido a partir de 01.02.2008.
 
-Neida Isabel Afonso Isaías da Silva, Enfermeira Especialista do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.10.2007.
+[nome], Enfermeira Especialista do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.10.2007.
 
-Teresa Maria Carrilho Guerreiro, Enfermeira Graduada do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008.
+[nome], Enfermeira Graduada do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008.
 
-Abel António Varela Rebeca, Enfermeiro Graduado do Quadro deste Hospital - prorrogado o regime de horário acrescido com efeitos a partir de 01.12.2007 até avaliação com agência de contratualização.
+[nome], Enfermeiro Graduado do Quadro deste Hospital - prorrogado o regime de horário acrescido com efeitos a partir de 01.12.2007 até avaliação com agência de contratualização.
 
-Maria Manuela Gamelas Cruz e Noémia da Conceição Bernardo Águas Segurado, Enfermeiras Graduadas do Quadro deste Hospital - prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008 até avaliação com agência de contratualização.
+[nome], Enfermeiras Graduadas do Quadro deste Hospital - prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008 até avaliação com agência de contratualização.
 
 Por deliberação do Conselho de administração deste Hospital de 07.12.2007:
 
-Elina Paulos Ribeiro Brito Nunes, Maria Alexandrina Botinas Palma Lima, Maria da Conceição Vieira Ribeiro Santos, Maria da Graça Caetano Mestre, Enfermeiras Especialistas, Francisca Rosa Barbosa Grazina Silva, Olga Maria Cavaco Baltazar, Enfermeiras Graduadas do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008.
+[nome], [nome], [nome], [nome], Enfermeiras Especialistas, [nome], [nome], Enfermeiras Graduadas do Quadro deste Hospital - não prorrogado o regime de horário acrescido com efeitos a partir de 01.01.2008.
 
 Por deliberação do Conselho de administração deste Hospital de 21.12.2007:
 
-José Manuel Cruz Brás, Otília de Jesus Pires, Enfermeiros Supervisores, Abel Fernandes Gonçalves Martins, Ana Paula Bárbara Barroso Sequeira, Ana Vitória Horta Dias, Célio de Jesus Leite Figueira, Ermelinda Maria Cruz Ferreira, Jacinta do Rosário Gonçalves Neves, Josefina do Rosário dos Reis Torrão, Mariana Emília Martins Jones Bicho, Maria da Conceição Figueira Mira Carneirinho, Teresa de Jesus Serrão António, Vasco Gil Vieira Lourenço, Enfermeiros Chefes, Ângela Maria Caliço dos Santos, Lídia de Jesus Cardim Farinha Arrimar, Enfermeiras Especialistas, Ana Clara Machado Bernardes, Cíntia Dulce de Sousa, João Carlos Vilhena Castilho, Lina Maria Godinho Cristina, Maria do Carmo Graça Cordeiro, Maria de Lurdes Lucas Fernandes Herdeiro, Nélia Fernandes Costa, Sílvia Guerreiro Martins Nascimento, Vera Guida Medronho Andrez, Enfermeiros Graduados do Quadro deste Hospital - prorrogado o regime de horário acrescido a partir de 01.01.2008 até reunião com agência de contratualização.
+[nome], [nome], Enfermeiros Supervisores, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Enfermeiros Chefes, [nome], [nome], Enfermeiras Especialistas, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Enfermeiros Graduados do Quadro deste Hospital - prorrogado o regime de horário acrescido a partir de 01.01.2008 até reunião com agência de contratualização.
 
 Por deliberação do Conselho de administração deste Hospital de 03.01.2008:
 
-Paula Cristina Rodrigues de Sousa, Enfermeira Especialista do Quadro deste Hospital - não prorrogado o regime de horário acrescido, tendo o mesmo terminado em 31.12.2007.
+[nome], Enfermeira Especialista do Quadro deste Hospital - não prorrogado o regime de horário acrescido, tendo o mesmo terminado em 31.12.2007.
 
-Ana Paula Murtinheira Saraiva Antunes, Aníbal Marcelo Patrício Silveira, Graça Maria Duarte Monteiro Cunha Nabais, Enfermeiros Graduados do Quadro deste Hospital - prorrogado o regime de horário acrescido a partir de 01.01.2008 até integração de novo elemento.
+[nome], [nome], [nome], Enfermeiros Graduados do Quadro deste Hospital - prorrogado o regime de horário acrescido a partir de 01.01.2008 até integração de novo elemento.
 
 28 de Janeiro de 2008. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

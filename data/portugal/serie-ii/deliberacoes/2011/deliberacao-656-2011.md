@@ -4,7 +4,7 @@ id: pt:dre:2540370:por
 title: Deliberação n.º 656/2011
 short_title: null
 summary: Nomeação, em regime de substituição, como directora do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição
-  da licenciada Ana Mafalda Sardinha Freitas Caetano Nunes
+  da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,33 +101,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas;
 
-Considerando que a licenciada Ana Mafalda Sardinha Freitas Caetano Nunes, docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição:
+Considerando que a licenciada [nome], docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição:
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Ana Mafalda Sardinha Freitas Caetano Nunes, Directora do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro;
+a) Nomear a licenciada [nome], Directora do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro;
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-Ana Mafalda Sardinha Freitas Caetano Nunes
-
-Licenciada em Medicina Veterinária, pela Universidade Técnica de Lisboa.
-
-Frequentou o Mestrado em Relações Interculturais da Universidade Aberta e a Pós-Graduação em Gestão e Administração Escolar da Universidade Nova de Lisboa (2001-2002).
-
-Realizou, com aproveitamento, o Programa de Formação em Gestão Pública (FORGEP) em 2007.
-
-Foi nomeada Directora de Estabelecimento em 30 de Novembro de 1999, precedendo concurso, como Directora do Colégio Nossa Senhora da Conceição. Foi renovada a comissão de serviço em 2002 e em 2005. Em 2008, celebrou contrato de comissão de serviço para o exercício de funções dirigentes como Directora Executiva do CED Nossa Senhora da Conceição, funções que ainda exerce.
-
-Foi Assessora de Direcção do Colégio Nossa Senhora da Conceição entre 1990 e 1999.
-
-Foi nomeada Docente Titular da Casa Pia de Lisboa em Junho de 2008, precedendo concurso.
-
-É docente do Mapa de Pessoal Docente da Casa Pia de Lisboa, Código 230, desde 1987. Neste âmbito, exerceu os cargos de Directora de Turma e de Delegada de Disciplina e participou na elaboração do Programa de Área de Integração, nos módulos de FQ/CN, dos cursos de nível 2.
-
-Foi nomeada em 5 de Janeiro de 2011, Directora Executiva do Centro de Educação e Desenvolvimento de D. Maria Pia, em acumulação com o cargo de Directora Executiva do Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição.
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

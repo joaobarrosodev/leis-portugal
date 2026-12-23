@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ A zona especial de protecção é também uma forma de valorização não só do
 
 ## ANEXO III
 
-A classificação da Capela de Santa Cruz, adro e espaço fronteiro fundamenta-se no valor arquitectónico e artístico do imóvel e na integridade do espaço religioso, incluindo a área fronteira à Capela, onde se realiza a romaria do Bom Jesus e que constitui um espaço de coexistência entre o sagrado e o profano. A zona especial de protecção visa a protecção dos valores devocional, simbólico e sócio-cultural que implicam a envolvente do monumento.
+A classificação da Capela de Santa Cruz, adro e espaço fronteiro fundamenta-se no valor arquitectónico e artístico do imóvel e na integridade do espaço religioso, incluindo a área fronteira à Capela, onde se realiza a romaria do [nome] e que constitui um espaço de coexistência entre o sagrado e o profano. A zona especial de protecção visa a protecção dos valores devocional, simbólico e sócio-cultural que implicam a envolvente do monumento.
 
 ## ANEXO IV — [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/076000000/1760617608.pdf)
 

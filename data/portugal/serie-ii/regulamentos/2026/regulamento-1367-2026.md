@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ O presente Regulamento tem como legislação habilitante os artigos 112.º e 241
 
 2.1 - Zona A - Centro da Cidade de Santana;
 
-2.2 - Zona B - Estacionamento da Rocha do Navio.
+2.2 - Zona B - Estacionamento da [nome].
 
 3 - O presente regulamento aplica-se ainda às zonas de estacionamento de duração limitada com exploração concessionada ou a concessionar a entidades privadas.
 
@@ -284,7 +286,7 @@ i) Os veículos pertencentes a entidades que disponham de lugares privativos dev
 
 8 - O cartão de residente e o cartão de comerciante/empresário poderão ser substituídos por um sistema de monitorização eletrónica individual e devidamente autorizado.
 
-9 - Não serão atribuídos cartões de residente na zona de estacionamento de duração limitada B - Estacionamento da Rocha do Navio.
+9 - Não serão atribuídos cartões de residente na zona de estacionamento de duração limitada B - Estacionamento da [nome].
 
 ###### Artigo 14.º — Características do cartão de residente e do cartão de comerciante/empresário
 
@@ -459,7 +461,7 @@ Zona A - Centro da Cidade de Santana: conforme delimitação constante da planta
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182082150/1182082187.png) |
 | --- |
 
-Zona B - Estacionamento da Rocha do Navio: conforme delimitação constante da planta de localização
+Zona B - Estacionamento da [nome]: conforme delimitação constante da planta de localização
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182082150/1182082188.png) |
 | --- |

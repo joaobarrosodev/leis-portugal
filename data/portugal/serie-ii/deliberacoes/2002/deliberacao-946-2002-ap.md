@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 946/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 13 de Março de 2002:
 
-Bernardino de Senna Fernandes, técnico superior de 2.ª classe (área de instalação e equipamentos) do quadro do Hospital de Santa Marta - promovido a técnico superior de 1.ª classe (área de instalação e equipamentos) do quadro do mesmo Hospital, considerndo-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnico superior de 2.ª classe (área de instalação e equipamentos) do quadro do Hospital de Santa Marta - promovido a técnico superior de 1.ª classe (área de instalação e equipamentos) do quadro do mesmo Hospital, considerndo-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
 
-Maria Manuela Mónica Rodrigues Vicente, assistente principal de farmácia (da carreira de pessoal técnico superior de saúde) do quadro do Hospital de Santa Marta - promovida a assessora de farmácia (da carreira de pessoal técnico superior de saúde) do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente principal de farmácia (da carreira de pessoal técnico superior de saúde) do quadro do Hospital de Santa Marta - promovida a assessora de farmácia (da carreira de pessoal técnico superior de saúde) do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

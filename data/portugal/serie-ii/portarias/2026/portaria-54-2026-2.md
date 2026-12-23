@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1020467737:por
 title: Portaria n.º 54/2026/2
 short_title: null
-summary: Exonera o 092849-G, Coronel ADMAER Nuno Alexandre Cruz dos Santos, do cargo «121.165.001 ― Adido de Defesa», no Gabinete
-  do Adido de Defesa junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia,
-  e em Nouakchott, Mauritânia, e nomeia o 22089, Capitão-de-Mar-e-Guerra M Pedro Miguel Abrantes Viegas, para o mesmo cargo.
+summary: Exonera o [número], Coronel ADMAER [nome], do cargo «121.165.001 ― Adido de Defesa», no Gabinete do Adido de Defesa
+  junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia, e em Nouakchott,
+  Mauritânia, e nomeia o [número], Capitão-de-Mar-e-Guerra M [nome], para o mesmo cargo.
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Secretário de Estado Adjunto e da Defesa Nacional, ao abrigo da competência delegada pelo Ministro da Defesa Nacional, nos termos do disposto na alínea b) do n.º 1 do [Despacho n.º 10899/2025](https://diariodarepublica.pt/dr/detalhe/despacho/10899-2025-935441964), de 16 de setembro, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, atendendo ainda ao disposto na [Portaria n.º 846/2023](https://diariodarepublica.pt/dr/detalhe/portaria/846-2023-807891440), de 20 de dezembro, o seguinte:
 
-1 - Exonerar o 092849-G, Coronel ADMAER Nuno Alexandre Cruz dos Santos, do cargo «121.165.001 - Adido de Defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia, e em Nouakchott, Mauritânia, para o qual foi nomeado pela [Portaria n.º 49/2023](https://diariodarepublica.pt/dr/detalhe/portaria/49-2023-207133066), de 9 de fevereiro.
+1 - Exonerar o [número], Coronel ADMAER [nome], do cargo «121.165.001 - Adido de Defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia, e em Nouakchott, Mauritânia, para o qual foi nomeado pela [Portaria n.º 49/2023](https://diariodarepublica.pt/dr/detalhe/portaria/49-2023-207133066), de 9 de fevereiro.
 
-2 - Nomear o 22089, Capitão-de-Mar-e-Guerra M Pedro Miguel Abrantes Viegas, para o cargo «121.165.001 - Adido de Defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia, e em Nouakchott, Mauritânia.
+2 - Nomear o [número], Capitão-de-Mar-e-Guerra M [nome], para o cargo «121.165.001 - Adido de Defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Rabat, Marrocos, acumulando com idênticas funções em Tunes, Tunísia, e em Nouakchott, Mauritânia.
 
 3 - Fixar a duração da comissão de serviço do referido cargo em três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

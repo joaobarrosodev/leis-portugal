@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70027208:por
 title: Regulamento n.º 567/2015
 short_title: null
-summary: Regulamento do Museu Etnográfico Dr. Louzã Henriques
+summary: Regulamento do Museu Etnográfico Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,25 +132,25 @@ validation:
 
 # Regulamento n.º 567/2015
 
-Nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, torna-se público que a Assembleia Municipal da Lousã reunida a 30 de abril de 2015, aprovou, sob proposta da Câmara Municipal, o Regulamento do Museu Etnográfico Dr. Louzã Henriques, conforme se publica em texto integral.
+Nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, torna-se público que a Assembleia Municipal da Lousã reunida a 30 de abril de 2015, aprovou, sob proposta da Câmara Municipal, o Regulamento do Museu Etnográfico Dr. [nome], conforme se publica em texto integral.
 
 5 de agosto de 2015. - O Presidente da Câmara Municipal da Lousã, Luís Miguel Correia Antunes.
 
-Regulamento do Museu Etnográfico Dr. Louzã Henriques
+Regulamento do Museu Etnográfico Dr. [nome]
 
 Nota Justificativa
 
-O Museu Etnográfico Dr. Louzã Henriques apresenta um espólio etnográfico diversificado, de abrangência nacional, onde se podem encontrar instrumentos relacionados com a agricultura, como alfaias agrícolas e sistemas de atrelagem. Encontra-se dividido por diversos núcleos, como o da matança do porco, da olaria, da cozinha serrana, do pão, do azeite, do ferreiro, do linho e do sapateiro.
+O Museu Etnográfico Dr. [nome] apresenta um espólio etnográfico diversificado, de abrangência nacional, onde se podem encontrar instrumentos relacionados com a agricultura, como alfaias agrícolas e sistemas de atrelagem. Encontra-se dividido por diversos núcleos, como o da matança do porco, da olaria, da cozinha serrana, do pão, do azeite, do ferreiro, do linho e do sapateiro.
 
-O Museu Etnográfico Dr. Louzã Henriques é uma instituição cultural de caráter permanente, sem personalidade jurídica, dotado de uma estrutura organizacional com diferentes valências para proporcionar melhor acesso à cultura, à educação e à fruição de bens culturais nele incorporados, e que se assume como um espaço de reforço de identidade, do território e da história, do envolvimento e construção de cidadania e da prestação permanente de um serviço público. O espólio aqui presente é propriedade do patrono do Museu, Manuel Louzã Henriques.
+O Museu Etnográfico Dr. [nome] é uma instituição cultural de caráter permanente, sem personalidade jurídica, dotado de uma estrutura organizacional com diferentes valências para proporcionar melhor acesso à cultura, à educação e à fruição de bens culturais nele incorporados, e que se assume como um espaço de reforço de identidade, do território e da história, do envolvimento e construção de cidadania e da prestação permanente de um serviço público. O espólio aqui presente é propriedade do patrono do Museu, [nome].
 
-Com o presente Regulamento pretende-se definir o enquadramento, função e gestão do Museu Etnográfico Dr. Louzã Henriques.
+Com o presente Regulamento pretende-se definir o enquadramento, função e gestão do Museu Etnográfico Dr. [nome].
 
 ### CAPÍTULO I — Disposições gerais e vocação do museu
 
 ###### Artigo 1.º — Enquadramento orgânico
 
-O Museu Etnográfico Dr. Louzã Henriques (MELH), é uma instituição hierarquicamente dependente da Secção de Cultura e Turismo da Divisão de Desenvolvimento Social e Económico da Câmara Municipal da Lousã, conforme estatuído no artigo 40.º do [Despacho n.º 9456/2014](https://diariodarepublica.pt/dr/detalhe/despacho/9456-2014-55028599), publicado no Diário da República, 2.ª série, n.º 138, de 21 de julho.
+O Museu Etnográfico Dr. [nome] (MELH), é uma instituição hierarquicamente dependente da Secção de Cultura e Turismo da Divisão de Desenvolvimento Social e Económico da Câmara Municipal da Lousã, conforme estatuído no artigo 40.º do [Despacho n.º 9456/2014](https://diariodarepublica.pt/dr/detalhe/despacho/9456-2014-55028599), publicado no Diário da República, 2.ª série, n.º 138, de 21 de julho.
 
 ###### Artigo 2.º — Leis habilitantes
 
@@ -158,7 +160,7 @@ Constituição da República Portuguesa (artigo 241.º); Código do Procedimento
 
 1 - O MELH localiza-se na Rua João Luso, Lousã, 3200-238 Lousã.
 
-2 - Dispõe dos seguintes contactos: telefone - 239 990 040; e correio eletrónico - museu.etnografico@cm-lousa.pt.
+2 - Dispõe dos seguintes contactos: telefone - [número]; e correio eletrónico - museu.etnografico@cm-lousa.pt.
 
 3 - Sítio oficial na Internet: www.cm-lousa.pt.
 
@@ -172,11 +174,11 @@ Democratização e acessibilidade da cultura, promoção e divulgação do conhe
 
 ###### Artigo 6.º — Denominação
 
-O Museu Etnográfico é constituído pelo espólio Municipal e pelo espólio de Manuel Louzã Henriques, seu proprietário, que o cede ao espaço. O Museu onde se apresenta ao público o espólio etnográfico de Manuel Louzã Henriques, é um equipamento municipal que assume a denominação de Museu Etnográfico Dr. Louzã Henriques.
+O Museu Etnográfico é constituído pelo espólio Municipal e pelo espólio de [nome], seu proprietário, que o cede ao espaço. O Museu onde se apresenta ao público o espólio etnográfico de [nome], é um equipamento municipal que assume a denominação de Museu Etnográfico Dr. [nome].
 
 ###### Artigo 7.º — Regulamento
 
-O Regulamento do Museu Etnográfico Dr. Louzã Henriques, contemplará as matérias constantes do artigo 53.º da atual Lei Quadro dos Museus Portugueses, [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto, podendo o mesmo ser revisto sempre que se revele pertinente para um correto e eficiente funcionamento das suas atribuições museológicas, sem, no entanto, sair do âmbito da legislação em vigor.
+O Regulamento do Museu Etnográfico Dr. [nome], contemplará as matérias constantes do artigo 53.º da atual Lei Quadro dos Museus Portugueses, [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto, podendo o mesmo ser revisto sempre que se revele pertinente para um correto e eficiente funcionamento das suas atribuições museológicas, sem, no entanto, sair do âmbito da legislação em vigor.
 
 ###### Artigo 8.º — Propriedade
 
@@ -222,7 +224,7 @@ n) Promover a investigação e a divulgação de conhecimento etnográfico, hist
 
 ###### Artigo 10.º — Acervo museológico
 
-1 - O acervo patrimonial do MELH é constituído pelas coleções etnográficas do Dr. Manuel Louzã Henriques.
+1 - O acervo patrimonial do MELH é constituído pelas coleções etnográficas do Dr. [nome].
 
 2 - Os objetos do acervo não podem ser objeto de venda, cedência ou de qualquer outra forma de alienação, dada a natureza dos referidos bens; no entanto, podem ser facultados para exposições temporárias conforme n.º 2 do artigo 12.º
 
@@ -516,7 +518,7 @@ i) A entrada de animais dentro dos espaços do museu, exceto no caso de cães-gu
 
 8 - As autorizações são concedidas para uma única utilização.
 
-9 - Os créditos das imagens deverão ser identificados da seguinte forma: "Imagem cedida pelo Museu Etnográfico Dr. Louzã Henriques" ou "Imagem cedida pelo MELH".
+9 - Os créditos das imagens deverão ser identificados da seguinte forma: "Imagem cedida pelo Museu Etnográfico Dr. [nome]" ou "Imagem cedida pelo MELH".
 
 ###### Artigo 27.º — Regras para reprodução de objetos museológicos
 

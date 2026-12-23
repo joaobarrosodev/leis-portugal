@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1198/2000 - AP. - Por deliberação do conselho de administração de 21 de Junho de 2000 (não carece de fiscalização prévia do Tribunal de Contas):
 
-Carminda Rodrigues Ventura Moreira Neto - nomeada, precedendo concurso, para o lugar de telefonista, sendo exonerada do lugar que ocupava a partir da aceitação.
+[nome] - nomeada, precedendo concurso, para o lugar de telefonista, sendo exonerada do lugar que ocupava a partir da aceitação.
 
-Palmira Fernanda Costa Amorim Silva - nomeada, precedendo concurso, para o lugar de técnica principal de farmácia, sendo exonerada do lugar que ocupava a partir da aceitação.
+[nome] - nomeada, precedendo concurso, para o lugar de técnica principal de farmácia, sendo exonerada do lugar que ocupava a partir da aceitação.
 
-Lurdes Conceição Morais - nomeada, precedendo concurso, para o quadro deste Hospital, para o lugar de assistente de pediatria, de dedicação exclusiva de 42 horas semanais, sendo o contrato administrativo de provimento rescindido a partir da posse.
+[nome] - nomeada, precedendo concurso, para o quadro deste Hospital, para o lugar de assistente de pediatria, de dedicação exclusiva de 42 horas semanais, sendo o contrato administrativo de provimento rescindido a partir da posse.
 
 26 de Junho de 2000. - O Administrador-Delegado, Carlos Alberto.

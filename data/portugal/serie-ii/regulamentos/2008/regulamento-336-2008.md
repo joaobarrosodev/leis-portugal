@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -510,7 +512,7 @@ a) Presencialmente.
 
 b) Correio: Biblioteca Municipal de Anadia, Rua das Sobreiras, 3780-297 Anadia.
 
-c) Fax: 231519099.
+c) Fax: [número].
 
 5 - O pedido será analisado pelo técnico responsável pela BMA e o seu deferimento terá em consideração o estado físico dos documentos e a fundamentação apresentada para justificar a consulta.
 
@@ -558,7 +560,7 @@ a) Presencialmente.
 
 b) Correio: Biblioteca Municipal de Anadia, Rua das Sobreiras, 3780-297 Anadia.
 
-c) Fax: 231519099.
+c) Fax: [número].
 
 7 - A BMA analisará a proposta e, de acordo com os princípios consignados no Manifesto da UNESCO sobre Bibliotecas Públicas e objectivos traçados para o serviço, prestará informação técnica que fundamente a recusa ou a aceitação com integração ou encaminhamento da doação ou legado.
 
@@ -640,7 +642,7 @@ Biblioteca Municipal de Anadia
 
 Pedido de Cartão de Utilizador Individual
 
-Utilizador n.º ___ Cartão emitido: Sim [ ] Não [ ]
+Utilizador n.º ___ Cartão emitido: [nome] [ ]
 
 1.ª via [ ] 2.ª via [ ] outras [ ]
 
@@ -686,7 +688,7 @@ Consulta de Colecções Especiais e Reservados
 
 Nome:___
 
-Bilhete de Identidade: ___ Emitido por: ___ Data de Emissão ___ /___ /___
+[nome]: ___ Emitido por: ___ Data de Emissão ___ /___ /___
 
 Morada: ___
 
@@ -714,7 +716,7 @@ Biblioteca Municipal de Anadia
 
 Pedido de Cartão de Utilizador Presencial
 
-Utilizador n.º ___ Cartão emitido: Sim [ ] Não [ ]
+Utilizador n.º ___ Cartão emitido: [nome] [ ]
 
 1.ª via [ ] 2.ª via [ ] outras [ ]
 
@@ -740,7 +742,7 @@ Biblioteca Municipal de Anadia
 
 Pedido de Cartão de Utilizador Colectivo
 
-Utilizador n.º ___ Cartão emitido: Sim [ ] Não [ ]
+Utilizador n.º ___ Cartão emitido: [nome] [ ]
 
 1.ª via [ ] 2.ª via [ ] outras [ ]
 

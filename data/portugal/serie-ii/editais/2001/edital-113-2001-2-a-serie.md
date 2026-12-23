@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,9 +202,9 @@ g) Quatro exemplares do curriculum vitae detalhado, de acordo com o disposto no 
 
 13 - O júri tem a seguinte composição:
 
-Presidente - Rosa Maria Lopes Martins, professora-adjunta e vice-presidente da Escola Superior de Enfermagem de Viseu.
+Presidente - [nome], professora-adjunta e vice-presidente da Escola Superior de Enfermagem de Viseu.
 
-Vogais efectivos - Carlos Manuel Sousa Albuquerque, professor-adjunto da Escola Superior de Enfermagem de Viseu, e Arménio Guardado Cruz, professor-adjunto da Escola Superior de Enfermagem Ângelo da Fonseca.
+Vogais efectivos - [nome], professor-adjunto da Escola Superior de Enfermagem de Viseu, e [nome], professor-adjunto da Escola Superior de Enfermagem [nome].
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 382/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Janeiro de 2004:
 
-Rui Manuel Moura Morim - nomeado, precedendo concurso interno de acesso limitado, para a categoria de operário principal, serralheiro, da carreira de pessoal altamente qualificado do quadro de pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso interno de acesso limitado, para a categoria de operário principal, serralheiro, da carreira de pessoal altamente qualificado do quadro de pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

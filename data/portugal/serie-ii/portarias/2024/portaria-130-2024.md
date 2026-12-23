@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ F) Cloud (projeto referente ao polo de inovação digital/transição climática
 
 O programa de transformação digital do MAA procura: i) acelerar a transição digital e a transição climática do Ministério, fazendo evoluir o seu modelo operativo, modernizando tecnologicamente sistemas e processos, contribuindo para a melhoria da experiência dos utilizadores internos e externos e diminuindo a pegada carbónica; ii) atuar sobre a cultura interna do MAA no sentido de atingir um desempenho organizacional de excelência, e iii) aumentar a relevância dos diferentes serviços do MAA junto de todos os seus públicos-alvo.
 
-Esta solução inovadora será concretizada pela junção dos três primeiros projetos (A, B, C) que definem a Plataforma Tecnológica do MAA e os três últimos (D, E e F) que complementam o programa de transformação digital e visam reforçar as capacidades de cibersegurança dos diferentes organismos do MAA, assim como assegurar a migração para a Cloud das aplicações prioritárias e apoiar a transformação organizacional pela implementação de um programa de gestão de mudança e de uma fábrica de processos.
+Esta solução inovadora será concretizada pela junção dos três primeiros projetos (A, B, C) que definem a Plataforma Tecnológica [nome] e os três últimos (D, E e F) que complementam o programa de transformação digital e visam reforçar as capacidades de cibersegurança dos diferentes organismos do MAA, assim como assegurar a migração para a Cloud das aplicações prioritárias e apoiar a transformação organizacional pela implementação de um programa de gestão de mudança e de uma fábrica de processos.
 
 A sua concretização será realizada através de duas fases:
 

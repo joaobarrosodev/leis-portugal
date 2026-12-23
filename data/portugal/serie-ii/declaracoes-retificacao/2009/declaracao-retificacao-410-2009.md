@@ -4,7 +4,7 @@ id: pt:dre:2908345:por
 title: Declaração de Rectificação n.º 410/2009
 short_title: null
 summary: Rectificação ao aviso n.º 237/2009, publicado no Diário da República, 2.ª série, n.º 3, de 9 de Janeiro de2009 -
-  nomeação em comissão de serviço extraordinária de Ana Sofia Alonso Batalha
+  nomeação em comissão de serviço extraordinária de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ validation:
 
 # Declaração de rectificação n.º 410/2009
 
-Nomeação em comissão de serviço extraordinária de Ana Sofia Alonso Batalha
+Nomeação em comissão de serviço extraordinária de [nome]
 
 Para os devidos efeitos informa-se da rectificação ao aviso n.º 237/2009, publicado no Diário da República, 2.ª série, n.º 3 de 06 de Janeiro de 2009;
 
 Assim onde se lê:
 
-"Nomeação em comissão de serviço De Ana Sofia Alonso Batalha"
+"Nomeação em comissão de serviço De [nome]"
 
 deve ler-se:
 
-"Reclassificação profissional de Ana Sofia Alonso Batalha"
+"Reclassificação profissional de [nome]"
 
 E assim onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 793/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 9 de Dezembro de 2004, e nos termos do n.º 4 do artigo 11.º do [Decreto-Lei n.º 60/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2003-232365), de 1 de Abril, foram nomeadas coordenadoras da Unidade de Gestão Administrativa:
 
-Licenciada Judite Maria Silva de Morais Neves - Centro de Saúde de Aldoar.
+Licenciada [nome] - Centro de Saúde de Aldoar.
 
-Licenciada Albana Guarani Marques Gomes Carneiro da Costa Nata - Centro de Saúde de Soares dos Reis e Oliveira do Douro.
+Licenciada [nome] - Centro de Saúde de Soares dos Reis e Oliveira do Douro.
 
 16 de Fevereiro de 2005. - A Coordenadora, Maria Georgina Cruz.

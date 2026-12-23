@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66538591:por
 title: Portaria n.º 110/2015
 short_title: null
-summary: Determina a passagem ao estado de desarmamento do NRP Afonso Cerqueira para abate a partir de 13 de fevereiro de
-  2015
+summary: Determina a passagem ao estado de desarmamento do NRP [nome] para abate a partir de 13 de fevereiro de 2015
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Portaria n.º 110/2015
 
-O NRP Afonso Cerqueira é uma corveta construída nos estaleiros da Estaleiros Navais de Cartagena em Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 28 de junho de 1975. Em virtude da necessidade de alterar o estado de armamento do navio, tendo em vista o seu posterior abate ao efetivo dos navios de guerra, estão agora criadas as condições para o seu desarmamento.
+O NRP [nome] é uma corveta construída nos estaleiros da Estaleiros Navais de Cartagena em Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 28 de junho de 1975. Em virtude da necessidade de alterar o estado de armamento do navio, tendo em vista o seu posterior abate ao efetivo dos navios de guerra, estão agora criadas as condições para o seu desarmamento.
 
 Assim:
 
@@ -99,7 +100,7 @@ Ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º da [Lei Orgânica 
 
 ###### Artigo único — Passagem ao estado de desarmamento
 
-O NRP Afonso Cerqueira passa ao estado de desarmamento para abate, a partir de 13 de fevereiro de 2015.
+O NRP [nome] passa ao estado de desarmamento para abate, a partir de 13 de fevereiro de 2015.
 
 03-02-2015. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

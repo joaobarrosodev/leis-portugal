@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373558:por
 title: Deliberação n.º 124/2009
 short_title: null
-summary: Passagem à situação de mobilidade especial, por opção voluntária, de Maria do Rosário Teotónio Jacinto
+summary: Passagem à situação de mobilidade especial, por opção voluntária, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Considerando a reestruturação em curso e que o n.º 4 do artigo 11.º da [Lei 
 
 Considerando que uma funcionária solicitou a respectiva colocação em situação de mobilidade especial, ao abrigo do n.º 4 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, por deliberação do Conselho Directivo do Instituto da Construção e do Imobiliário de 19 de Dezembro de 2008, após concordância do Presidente do CD, foi autorizada a colocação em situação de mobilidade especial, por opção voluntária, da seguinte funcionária de nomeação definitiva do quadro do extinto Conselho Superior de Obras Públicas, Transportes e Comunicações:
 
-Nome: Maria do Rosário Teotónio Jacinto;
+Nome: [nome];
 
 Vínculo: Nomeação definitiva;
 

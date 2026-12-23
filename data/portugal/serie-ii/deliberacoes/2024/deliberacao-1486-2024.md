@@ -4,8 +4,7 @@ id: pt:dre:896173224:por
 title: Deliberação n.º 1486/2024
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto do Emprego e da Formação Profissional, I. P., na delegada
-  regional de Lisboa e Vale do Tejo, a mestre Elsa Maria Teixeira Lopes Mano, e do delegado regional do Norte, o licenciado
-  César Manuel Oliveira Ferreira.
+  regional de Lisboa e Vale do Tejo, a mestre [nome], e do delegado regional do Norte, o licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,9 +131,9 @@ validation:
 
 O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na sua redação atual, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, 1. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, bem como das que lhe foram subdelegadas pelo Despacho n.º 2023/2023, de 10 de fevereiro, do Secretário de Estado do Trabalho, em reunião de 1 de outubro, deliberou delegar e subdelegar em cada um dos delegados regionais a seguir indicados:
 
-César Manuel Oliveira Ferreira - Delegação Regional do Norte;
+[nome] - Delegação Regional do Norte;
 
-Elsa Maria Teixeira Lopes Mano - Delegação Regional de Lisboa e Vale do Tejo. Competência para, no âmbito das respetivas delegações regionais, exercerem os seguintes poderes:
+[nome] - Delegação Regional de Lisboa e Vale do Tejo. Competência para, no âmbito das respetivas delegações regionais, exercerem os seguintes poderes:
 
 1 - No âmbito geral:
 

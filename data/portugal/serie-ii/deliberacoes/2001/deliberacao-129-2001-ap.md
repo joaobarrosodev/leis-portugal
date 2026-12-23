@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 129/2001 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 11 de Dezembro de 2000, no uso de competências delegadas:
 
-Manuel António Rodrigues Teixeira - nomeado provisoriamente, precedendo concurso, investigador auxiliar, escalão 1, índice 195, da carreira de investigação científica, em regime de dedicação exclusiva, nos termos do disposto no artigo 51.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
+[nome] - nomeado provisoriamente, precedendo concurso, investigador auxiliar, escalão 1, índice 195, da carreira de investigação científica, em regime de dedicação exclusiva, nos termos do disposto no artigo 51.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 
 12 de Dezembro de 2000. - O Administrador-Delegado, Manuel Andrade.

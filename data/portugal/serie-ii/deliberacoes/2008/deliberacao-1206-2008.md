@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2295175:por
 title: Deliberação n.º 1206/2008
 short_title: null
-summary: Contrato a termo certo com Luís Mariano Dias Perico para a categoria de motorista de ligeiros
+summary: Contrato a termo certo com [nome] para a categoria de motorista de ligeiros
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho da Vogal Executiva do conselho de administração deste hospital, ratificado pelo conselho de administração da ARS do Alentejo, por sua deliberação de 9 de Janeiro de 2007:
 
-Luis Mariano Dias Perico, ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 3 de Dezembro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de motorista de ligeiros.
+[nome], ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 3 de Dezembro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de motorista de ligeiros.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

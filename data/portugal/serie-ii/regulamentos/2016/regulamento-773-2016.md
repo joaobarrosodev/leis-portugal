@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,7 +460,7 @@ Cláusula 4.ª
 
 da CMB: cmb.dasc@cm-barrancos.pt
 
-do bolseiro: aeiou@aeiou.pt (exemplo)
+do bolseiro: [número] (exemplo)
 
 2 - Sem prejuízo do disposto no número anterior, são admissíveis outras formas escritas de comunicação, por correio simples.
 

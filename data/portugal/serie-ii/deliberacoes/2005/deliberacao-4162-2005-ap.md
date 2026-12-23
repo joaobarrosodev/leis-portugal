@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,29 +88,29 @@ Deliberação n.º 4162/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Mirandela:
 
-Maria Helena Afonso Pires Mariano, assistente administrativa - início em 1 de Junho de 2005.
+[nome], assistente administrativa - início em 1 de Junho de 2005.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria José Trigo Borges, assistente administrativa - início em 1 de Junho de 2005.
+[nome], assistente administrativa - início em 1 de Junho de 2005.
 
-Susana Conceição Martins, assistente administrativa - início em 1 de Junho de 2005.
+[nome], assistente administrativa - início em 1 de Junho de 2005.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Cristina Brás Sampaio Tavares, assistente administrativa - início em 14 de Junho de 2005.
+[nome], assistente administrativa - início em 14 de Junho de 2005.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Maria Leonor Vieira Peixeiro, assistente administrativa - início em 15 de Junho de 2005.
+[nome], assistente administrativa - início em 15 de Junho de 2005.
 
 Centro de Saúde de Vila Flor:
 
-Maria do Carmo Firmino Tiago, assistente administrativa - início em 22 de Junho de 2005.
+[nome], assistente administrativa - início em 22 de Junho de 2005.
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Arnaldo António Pinto Pereira, assistente administrativo - início em 22 de Junho de 2005.
+[nome], assistente administrativo - início em 22 de Junho de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

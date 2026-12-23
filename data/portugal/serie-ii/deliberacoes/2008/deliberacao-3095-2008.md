@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1528002:por
 title: Deliberação n.º 3095/2008
 short_title: null
-summary: Prorrogação da requisição de Maria Helena Noriega Machado Gomes Moutinho, enfermeira graduada
+summary: Prorrogação da requisição de [nome], enfermeira graduada
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 3095/2008
 
-Por deliberação das Entidades Competentes, foi autorizada a Prorrogação da Requisição, por mais um ano, a Maria Elena Noriega Machado Gomes Moutinho, Enfermeira, do quadro de pessoal do ex-Hospital do Barlavento Algarvio, para a Direcção-Geral da Saúde, ao abrigo do n.º 4 do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação das Entidades Competentes, foi autorizada a Prorrogação da Requisição, por mais um ano, a [nome], Enfermeira, do quadro de pessoal do ex-Hospital do Barlavento Algarvio, para a Direcção-Geral da Saúde, ao abrigo do n.º 4 do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
 
 14 de Novembro de 2008. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.

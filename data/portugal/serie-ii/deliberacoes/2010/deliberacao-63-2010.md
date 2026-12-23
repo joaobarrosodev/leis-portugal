@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 63/2010
 
-Por deliberação de 15 de Maio de 2009 do conselho de administração do Hospital de Magalhães Lemos, E. P. E., foi autorizado o regime de trabalho, semana de quatro dias, ao assistente graduado hospitalar, António Pedro Borges Teles da Silva Carvalho, ao abrigo do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com efeitos a 1 de Junho de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 15 de Maio de 2009 do conselho de administração do Hospital de Magalhães Lemos, E. P. E., foi autorizado o regime de trabalho, semana de quatro dias, ao assistente graduado hospitalar, [nome], ao abrigo do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com efeitos a 1 de Junho de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Janeiro de 2010. - A Vogal Executiva, Margarida Madalena Martins França.
 

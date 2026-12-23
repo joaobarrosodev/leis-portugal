@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadros de oficiais PA:
 
 Major:
 
-CAP PA Q 043316-A, João Eduardo de Moura Barata Rodrigues da Costa Afonso, BA 1.
+CAP PA Q [número], [nome], BA 1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA 024562-D, Élio José da Silva Santos, verificada em 5 de Julho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA [número], [nome], verificada em 5 de Julho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 5 de Julho de 2004.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do MAJ PA 033960-B, Manuel Moreira Soares.
+Fica colocado na respectiva lista de antiguidade à esquerda do MAJ PA [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

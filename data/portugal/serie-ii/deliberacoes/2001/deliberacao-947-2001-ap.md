@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 947/2001 - AP. - Por deliberações dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo de 2 e 15 de Março de 2001, respectivamente:
 
-Ana Isabel Relvas Laceiras, enfermeira - autorizada a transferência do quadro de pessoal do Hospital de São José, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isentas de visto do Tribunal de Contas.)
+[nome], enfermeira - autorizada a transferência do quadro de pessoal do Hospital de São José, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isentas de visto do Tribunal de Contas.)
 
 12 de Abril de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

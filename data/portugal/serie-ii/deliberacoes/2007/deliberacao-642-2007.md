@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1097418:por
 title: Deliberação n.º 642/2007
 short_title: null
-summary: Nomeação do Dr. Sérgio Vieira Martins para adjunto da direcção clínica
+summary: Nomeação do Dr. [nome] para adjunto da direcção clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 642/2007
 
-Por deliberação do conselho de administração de 15 de Março de 2007, foi autorizada a nomeação do Dr. Sérgio Vieira Martins, assistente graduado de ortopedia, para o cargo de adjunto da direcção clínica na área do internato médico, com efeitos a 15 de Março de 2007.
+Por deliberação do conselho de administração de 15 de Março de 2007, foi autorizada a nomeação do Dr. [nome], assistente graduado de ortopedia, para o cargo de adjunto da direcção clínica na área do internato médico, com efeitos a 15 de Março de 2007.
 
 23 de Março de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

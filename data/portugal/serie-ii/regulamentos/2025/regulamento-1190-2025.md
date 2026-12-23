@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Nos termos da alínea j) do n.º 1 do artigo 59.º do EOMD cabe ao conselho dire
 
 O presente projeto de regulamento foi aprovado pelo conselho diretivo e será colocado, nos termos e para os efeitos do previsto no n.º 1 do artigo 4.º do Estatuto da OMD, artigo 17.º da [Lei n.º 2/2013](https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802) e artigo 101.º do Código de Procedimento Administrativo, em consulta pública, pelo prazo de 30 dias úteis, seguindo-se a aprovação da versão final do regulamento e remetida para aprovação ao conselho de supervisão.
 
-Os comentários e sugestões podem ser enviados por escrito para o seguinte endereço eletrónico: cd@omd.pt
+Os comentários e sugestões podem ser enviados por escrito para o seguinte endereço eletrónico: [número]
 
 ###### Artigo 1.º — Inscrição e exercício da medicina dentária
 

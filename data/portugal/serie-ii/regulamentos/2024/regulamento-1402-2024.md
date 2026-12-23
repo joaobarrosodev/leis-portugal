@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -482,9 +484,9 @@ Sistemas Sócio-Ecológicos e Recursos | Socio-Ecological Systems and Resources.
 
 2 - Clusters ou Grupos de Investigação:
 
-Mar Profundo, Oceano e Ecossistemas de Transição | Deep-Sea, Ocean, and Transitional Ecosystems;
+Mar Profundo, Oceano e Ecossistemas de Transição | Deep-Sea, Ocean, and [nome];
 
-Funções do Solo, Agricultura e Florestas | Soil Functions, Agriculture and Forestry;
+Funções do Solo, Agricultura e Florestas | [nome], Agriculture and Forestry;
 
 Modelação Oceânica e Atmosférica | Ocean and Atmospheric Modelling;
 
@@ -580,7 +582,7 @@ A proteção radiológica tem por objetivo proporcionar um bom nível de proteç
 
 1) Justificação: a introdução de uma prática deve ser justificada pelo facto de assegurar que o benefício resultante dessa prática, para o indivíduo ou para a sociedade, é superior ao prejuízo para a saúde que dela possa resultar;
 
-2) Otimização: a proteção contra radiações das pessoas sujeitas a exposição ocupacional ou a exposição do público deve ser otimizada por forma a manter o valor das doses individuais, a probabilidade de ocorrência das exposições e o número de pessoas expostas, num nível tão baixo quanto razoavelmente possível, tendo em conta o estado atual do conhecimento técnico e fatores económicos e sociais (princípio ALARA - As Low As Reasonably Achievable);
+2) Otimização: a proteção contra radiações das pessoas sujeitas a exposição ocupacional ou a exposição do público deve ser otimizada por forma a manter o valor das doses individuais, a probabilidade de ocorrência das exposições e o número de pessoas expostas, num nível tão baixo quanto razoavelmente possível, tendo em conta o estado atual do conhecimento técnico e fatores económicos e sociais (princípio ALARA - [nome]);
 
 3) Limitação de doses: em situações de exposição planeadas, a soma das doses recebidas por um indivíduo não pode exceder os limites de dose estabelecidos para a exposição ocupacional ou para a exposição.
 

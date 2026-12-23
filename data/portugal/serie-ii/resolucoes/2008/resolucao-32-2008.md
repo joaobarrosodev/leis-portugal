@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Ao abrigo do disposto no n.º 1 do artigo 9.º dos Estatutos da Frente Tejo, S. 
 
 1 - Nomear, em comissão de serviço, como membros do conselho de administração da Frente Tejo, S. A., por um período de três anos:
 
-a) Presidente - João Manuel Lopes Biencard Cruz;
+a) Presidente - [nome];
 
-b) Vogal - Fernanda Maria Rosa do Carmo Julião;
+b) Vogal - [nome];
 
-c) Vogal - Isabel Maria Rodrigues Feijão Ferreira;
+c) Vogal - [nome];
 
-d) Vogal - Rita Martins Barata Cabral.
+d) Vogal - [nome].
 
 2 - Determinar, nos termos dos n.os 1 e 2 do artigo 9.º dos Estatutos da Frente Tejo, S. A., aprovados pelo [Decreto-Lei n.º 117/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2008-456519), de 9 de Julho, que os vogais do conselho de administração agora nomeados exercem funções executivas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 705/2026/2
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20347/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20347-2026-1159035094), no Diário da República, 2.ª série, n.º 158, de 17 de agosto de 2026, relativo à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 20.ª Exposição Internacional de Arquitetura - La Biennale di Venezia 2027, procede-se à respetiva retificação.
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20347/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20347-2026-1159035094), no Diário da República, 2.ª série, n.º 158, de 17 de agosto de 2026, relativo à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 20.ª Exposição Internacional de Arquitetura - [nome] 2027, procede-se à respetiva retificação.
 
 Assim, onde se lê:
 

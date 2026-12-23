@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente do mesmo artigo, manteve-se em exercício de funções no cargo de direção intermédia de 2.º grau, a trabalhadora infra identificada, que cessou funções, com efeitos a 31 de outubro de 2026:
 
-Aurora Santos Silva Almeida, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Viseu.
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Viseu.
 
 24-11-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

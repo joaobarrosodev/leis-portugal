@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Regulamento n.º 244/2011
 
-Dr. Carlos Alexandre Henriques Saldanha, director do Departamento de Administração Geral e Recursos Humanos da Câmara Municipal de Elvas, no uso da subdelegação de competências conferidas por despacho do Senhor Vice-Presidente datado de um de Junho.
+Dr. [nome], director do Departamento de Administração Geral e Recursos Humanos da Câmara Municipal de Elvas, no uso da subdelegação de competências conferidas por despacho do Senhor Vice-Presidente datado de um de Junho.
 
 Faz saber, que de harmonia com o disposto no artigo 118.º do Código do Procedimento Administrativo que a Assembleia Municipal de Elvas em Sessão Ordinária de 28 de Fevereiro de 2011, aprovou sob proposta da Câmara Municipal de Elvas, aprovada em sua reunião realizada no dia 22 de Dezembro de 2010, o Regulamento Municipal de Resíduos Urbanos, Higiene e Limpeza Pública do Município de Elvas.
 

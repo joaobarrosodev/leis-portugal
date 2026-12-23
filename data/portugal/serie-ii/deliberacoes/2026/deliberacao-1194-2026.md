@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ f) O disposto no artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt
 
 Ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de julho, na sua redação atual, no artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na sua redação atual, e na alínea a) do n.º 1 e nos n.os2 a 4 do artigo 26.º dos Estatutos provisórios da Universidade de Leiria e Oeste, bem como na demais legislação financeira e de execução orçamental aplicável, e das normas constantes dos artigos 44.º a 50.º do Código do Procedimento Administrativo, o conselho de gestão da Universidade de Leiria e Oeste, reunido em 1 de setembro de 2026, delibera:
 
-1 - Delegar na administradora da ULO, Paula Marisa Lopes Gomes, a competência para autorizar a aquisição de bens e serviços suscetíveis de ser realizadas por conta do fundo de maneio afeto à gestão central da ULO.
+1 - Delegar na administradora da ULO, [nome], a competência para autorizar a aquisição de bens e serviços suscetíveis de ser realizadas por conta do fundo de maneio afeto à gestão central da ULO.
 
-2 - Delegar no diretor da Escola de Artes e Design, de Caldas da Rainha, Paulo Jorge Soares da Silva, no diretor da Escola de Educação e Ciências Sociais, de Leiria, José Carlos Laranjo Marques, no diretor da Escola de Tecnologia e Gestão, de Leiria, Mário João Gonçalves Antunes, na diretora da Escola de Turismo e Tecnologia do Mar, Teresa Margarida Lopes da Silva Mouga, e no diretor da Escola Superior de Saúde, de Leiria, Rui Manuel da Fonseca Pinto a competência para autorizar despesas com a aquisição de bens e serviços suscetíveis de ser realizadas por conta do fundo de maneio afeto à respetiva escola.
+2 - Delegar no diretor da Escola de Artes e Design, de Caldas da Rainha, [nome], no diretor da Escola de Educação e Ciências Sociais, de Leiria, [nome], no diretor da Escola de Tecnologia e Gestão, de Leiria, [nome], na diretora da Escola de Turismo e Tecnologia do Mar, [nome], e no diretor da Escola Superior de Saúde, de Leiria, [nome] a competência para autorizar despesas com a aquisição de bens e serviços suscetíveis de ser realizadas por conta do fundo de maneio afeto à respetiva escola.
 
 3 - Autorizar a administradora da ULO e os diretores das escolas identificados nos números anteriores a movimentar as contas bancárias tituladas pela Universidade de Leiria e Oeste e afetas aos respetivos fundos de maneio.
 
@@ -130,6 +132,6 @@ Ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 155/92](https://diari
 
 5 - Consideram-se ratificados, nos termos do artigo 164.º do CPA, todos os atos praticados pelos delegados, no âmbito das competências ora delegadas, desde as respetivas tomadas de posse, até à publicação da presente deliberação no Diário da República.
 
-1 de setembro de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - Pedro António Amado de Assunção, vice-reitor - Paula Marisa Lopes Gomes, administradora - Cláudia Andreia Cunha Belém Toneca, Administradora dos Serviços de Ação Social Escolar.
+1 de setembro de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - [nome], vice-reitor - Paula Marisa Lopes Gomes, administradora - [nome], Administradora dos Serviços de Ação Social Escolar.
 
 320054423

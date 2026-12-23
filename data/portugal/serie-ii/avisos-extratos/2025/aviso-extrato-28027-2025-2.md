@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:945197530:por
 title: Aviso (extrato) n.º 28027/2025/2
 short_title: null
-summary: Contratação de José Miguel Cachulo Pereira como professor adjunto da Escola Superior.
+summary: Contratação de [nome] como professor adjunto da Escola Superior.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 28027/2025/2
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, no uso de competência delegada, foi autorizado por despacho de 06/08/2025 da Senhora Vice-Presidente do Instituto Politécnico de Coimbra, Doutora Cristina Isabel Cabral Galhano, na sequência de concurso documental internacional para recrutamento para a área científica de Gestão, Finanças e Marketing, do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra, a contratação de José Miguel Cachulo Pereira, como Professor Adjunto, com contrato de trabalho em funções públicas por tempo indeterminado, na área científica de Gestão, Finanças e Marketing, com efeitos a partir de 01/09/2025.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, no uso de competência delegada, foi autorizado por despacho de 06/08/2025 da Senhora Vice-Presidente do Instituto Politécnico de Coimbra, Doutora Cristina Isabel Cabral Galhano, na sequência de concurso documental internacional para recrutamento para a área científica de Gestão, Finanças e Marketing, do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra, a contratação de [nome], como Professor Adjunto, com contrato de trabalho em funções públicas por tempo indeterminado, na área científica de Gestão, Finanças e Marketing, com efeitos a partir de 01/09/2025.
 
 O posicionamento remuneratório corresponde ao 1.º escalão, índice 185, da tabela remuneratória aplicável aos docentes do ensino superior politécnico.
 

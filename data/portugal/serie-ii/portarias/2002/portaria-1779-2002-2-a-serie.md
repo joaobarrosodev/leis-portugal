@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,27 +114,27 @@ Tenente:
 
 Quadro de oficiais TOCART:
 
-ALF TOCART Q 092137-J, Paulo Alexandre de Oliveira Rodrigues, CFMTFA.
+ALF TOCART Q [número], [nome], CFMTFA.
 
-ALF TOCART Q 120279-A, Alberto Gil Duarte de Pinho, COFA.
+ALF TOCART Q [número], [nome], COFA.
 
 Quadro de oficiais TMMEL:
 
-ALF TMMEL Q 111880-D, Miguel Jorge Morgado Simões, CFMTFA.
+ALF TMMEL Q [número], [nome], CFMTFA.
 
-ALF TMMEL Q 073148-L, Vítor Manuel Maia Couto, CFMTFA.
+ALF TMMEL Q [número], [nome], CFMTFA.
 
 Quadro de oficiais TMAEQ:
 
-ALF TMAEQ Q 059558-G, José Emanuel Camarate Franca dos Santos, BA 4.
+ALF TMAEQ Q [número], [nome], BA 4.
 
-ALF TMAEQ Q 045078-C, Manuel Noval Baptista, BA 1.
+ALF TMAEQ Q [número], [nome], BA 1.
 
 Quadro de oficiais TABST:
 
-ALF TABST Q 081684-B, José Luís Pimenta Maceira, DA.
+ALF TABST Q [número], [nome], DA.
 
-ALF TABST Q 088129-F, Rogério Paulo Rodrigues Martins, BA 5.
+ALF TABST Q [número], [nome], BA 5.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

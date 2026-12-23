@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,11 +208,11 @@ Em que:
 
 V1 - Valor da compensação relativa à edificabilidade;
 
-EA - Edificabilidade Abstracta;
+EA - Edificabilidade [nome];
 
 EC - Edificabilidade Concreta;
 
-(EA-EC)/Imu - Expressão que determina a área de terreno necessária à concretização da edificabilidade resultante da diferença entre as Edificabilidades Abstracta e Concreta.
+(EA-EC)/Imu - Expressão que determina a área de terreno necessária à concretização da edificabilidade resultante da diferença entre as [nome].
 
 Vmt - Preço por m2 de terreno na zona, de acordo com o Anexo I
 
@@ -412,7 +414,7 @@ Determinação do preço por metro quadrado de terreno na zona do Plano de Porme
 
 1 - Introdução
 
-A presente avaliação vai de encontro ao despacho do Vice-Presidente, Sr.º Arqt.º Castanheira Penas, datado de 23-07-2010, o qual recaiu sobre a informação técnica da DOTPU, datada de 22-07-2010.
+A presente avaliação vai de encontro ao despacho do Vice-Presidente, Sr.º Arqt.º [nome], datado de 23-07-2010, o qual recaiu sobre a informação técnica da DOTPU, datada de 22-07-2010.
 
 2 - Valor do solo
 

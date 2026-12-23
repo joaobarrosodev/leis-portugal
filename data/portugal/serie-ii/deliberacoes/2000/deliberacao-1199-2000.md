@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1199/2000
 
-Deliberação n.º 1199/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSIF/181, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia Fontoura de Carvalho, sita na Rua de Santos-o-Velho, 12 a 14, na freguesia de Santos, em Lisboa, formulado em 7 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Urbanização da Quinta da Piedade, fase 2, lote 40, na Póvoa de Santa Iria, freguesia da Póvoa de Santa Iria, concelho de Vila Franca de Xira, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
+Deliberação n.º 1199/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSIF/181, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia [nome], sita na Rua de Santos-o-Velho, 12 a 14, na freguesia de Santos, em Lisboa, formulado em 7 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Urbanização da Quinta da Piedade, fase 2, lote 40, na Póvoa de Santa Iria, freguesia da Póvoa de Santa Iria, concelho de Vila Franca de Xira, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
 
 20 de Setembro de 2000. - Pelo Conselho de Administração, o Vogal, Carlos Laranjeira Henriques.

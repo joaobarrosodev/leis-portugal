@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por despacho do Senhor Director de 7 de Junho de 2011, procede-se à alteração
 
 ###### Artigo 22.º
 
-1 - O Director nomeará um docente da Faculdade para a direcção da biblioteca "Mário Sotto-Mayor Cardia" e de todos os centros de documentação da Faculdade.
+1 - O Director nomeará um docente da Faculdade para a direcção da biblioteca "[nome]" e de todos os centros de documentação da Faculdade.
 
 2 - O Director nomeará, sob proposta do Conselho Científico, um Conselho Consultivo da Biblioteca, representativo das áreas científicas da FCSH, que terá como funções:
 

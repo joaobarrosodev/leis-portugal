@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 22/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 1 de Outubro de 2001:
 
-Florbela Silva Rodrigues - autorizada a renovação da contratação a termo certo com este Hospital, nos termos da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo período de seis meses eventualmente renováveis e com início a 20 de Novembro de 2001, para a categoria de assistente administrativa. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação da contratação a termo certo com este Hospital, nos termos da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo período de seis meses eventualmente renováveis e com início a 20 de Novembro de 2001, para a categoria de assistente administrativa. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Novembro de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

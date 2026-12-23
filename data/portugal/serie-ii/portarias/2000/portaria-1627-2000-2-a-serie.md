@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Portaria n.º 1627/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do quadro técnicos de exploração de transmissões e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD 11669386, João Manuel Guerra Batista - 14,61.
+ASP OF AL GRAD [número], [nome] - 14,61.
 
-ASP OF AL GRAD 11005584, Adérito Augusto Valente da Fonseca - 14,44.
+ASP OF AL GRAD [número], [nome] - 14,44.
 
-ASP OF AL GRAD 00777984, Rui Manuel Oliveira Ferreira - 14,01.
+ASP OF AL GRAD [número], [nome] - 14,01.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

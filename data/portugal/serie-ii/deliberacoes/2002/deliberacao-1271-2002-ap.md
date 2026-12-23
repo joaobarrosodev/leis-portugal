@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1271/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 28 de Fevereiro de 2002:
 
-Maria de Fátima Almiro Viana - celebrado contrato de trabalho a termo certo ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de assistente (ramo farmácia), com remuneração correspoondente ao índice 120 da carreira técnica superior de saúde, com início em 1 de Abril de 2002. (Isenta de visto do Tribunal de Contas.)
+[nome] - celebrado contrato de trabalho a termo certo ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de assistente (ramo farmácia), com remuneração correspoondente ao índice 120 da carreira técnica superior de saúde, com início em 1 de Abril de 2002. (Isenta de visto do Tribunal de Contas.)
 
 10 de Maio de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

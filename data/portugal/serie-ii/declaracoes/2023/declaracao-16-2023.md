@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Declara nula e sem efeito a publicação do [Despacho (extrato) n.º 3969/2017](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/3969-2017-106999611), publicado no Diário da República, 2.ª série, n.º 90, de 10 de maio de 2017, em virtude de ter sido publicada com inexatidão.
 
-17 de janeiro de 2023. - O Diretor do DRH, Dr. Manuel João, Técnico Superior.
+17 de janeiro de 2023. - O Diretor do DRH, Dr. [nome], Técnico Superior.
 
 316081192

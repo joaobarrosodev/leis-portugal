@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 198/2000 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 16 de Dezembro de 1999, no uso das competências delegadas:
 
-Ana Maria Barbosa do Vale e Carla Alexandra Barreira da Costa, enfermeiras graduadas, do quadro de pessoal deste Centro - promovidas, precedidas de concurso, no lugar de enfermeiras especialistas, área de enfermagem de saúde infantil e pediátrica. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
+[nome], enfermeiras graduadas, do quadro de pessoal deste Centro - promovidas, precedidas de concurso, no lugar de enfermeiras especialistas, área de enfermagem de saúde infantil e pediátrica. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 
 28 de Dezembro de 1999. - O Administrador-Delegado, Manuel Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 520/2024/2
 
-Tendo o [Despacho n.º 6836/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6836-2024-869204350), relativo à renovação da comissão de serviço da chefe da Divisão de Educação, Cultura e Ação Social, Maria Cidália Silva Antunes, publicado no Diário da República, 2.ª série, n.º 117, de 19 de junho de 2024, sido publicado com uma incorreção, procede-se à sua retificação, nos seguintes termos:
+Tendo o [Despacho n.º 6836/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6836-2024-869204350), relativo à renovação da comissão de serviço da chefe da Divisão de Educação, Cultura e Ação Social, [nome], publicado no Diário da República, 2.ª série, n.º 117, de 19 de junho de 2024, sido publicado com uma incorreção, procede-se à sua retificação, nos seguintes termos:
 
 Onde se lê:
 

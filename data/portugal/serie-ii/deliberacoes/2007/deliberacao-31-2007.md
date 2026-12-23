@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1790189:por
 title: Deliberação n.º 31/2007
 short_title: null
-summary: Contratação a termo certo de Sandra Sofia Dórdio Gonçalves
+summary: Contratação a termo certo de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 31/2007
 
-Por deliberação do conselho de administração da Administração Regional de Saúde do Alentejo de 31 de Outubro de 2006, foi autorizada a contratação a termo certo de Sandra Sofia Dórdio Gonçalves, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 15 de Novembro de 2006.
+Por deliberação do conselho de administração da Administração Regional de Saúde do Alentejo de 31 de Outubro de 2006, foi autorizada a contratação a termo certo de [nome], pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 15 de Novembro de 2006.
 
 21 de Novembro de 2006. - O Vogal do Conselho de Administração, José Gomes Esteves.
 

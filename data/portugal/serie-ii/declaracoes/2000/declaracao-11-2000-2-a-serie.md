@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 11/2000 (2.ª série)
 
-Declaração n.º 11/2000 (2.ª série). - Para os devidos efeitos, publica-se que em virtude de Sérgio Coelho Gomes, Pedro Jorge Costa Rodrigues Bicho, António Miguel Marinho de Fernandes Mariz, Isabel Maria Fernandes da Costa e João Rui Duarte Farias Nogueira terem apresentado desistência do lugar de enfermeiro, nível 1, da carreira de enfermagem em cujo concurso interno geral de ingresso, aberto por aviso publicado no Diário da República, 2.ª série, n.º 133, de 9 de Junho de 1999, classificados em 1.º, 4.º, 5.º, 11.º e 24.º lugares, respectivamente, são os mesmos retirados da lista de classificação final.
+Declaração n.º 11/2000 (2.ª série). - Para os devidos efeitos, publica-se que em virtude de [nome], [nome], [nome], [nome] terem apresentado desistência do lugar de enfermeiro, nível 1, da carreira de enfermagem em cujo concurso interno geral de ingresso, aberto por aviso publicado no Diário da República, 2.ª série, n.º 133, de 9 de Junho de 1999, classificados em 1.º, 4.º, 5.º, 11.º e 24.º lugares, respectivamente, são os mesmos retirados da lista de classificação final.
 
 27 de Dezembro de 1999. - O Administrador-Delegado, Lino Henrique Soares Mesquita Machado.

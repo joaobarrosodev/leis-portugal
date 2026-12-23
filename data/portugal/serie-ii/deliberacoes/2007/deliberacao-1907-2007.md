@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 14 e 28 de Agosto de 2007:
 
-Sónia Raquel Senra Campelo Monteiro Pereira, interna do 2.º ano da formação específica de medicina interna - autorizada a acumular funções privadas na Clínica LisSaúde.
+[nome], interna do 2.º ano da formação específica de medicina interna - autorizada a acumular funções privadas na Clínica LisSaúde.
 
-Fernando Mendes Roseiro Bento, assistente graduado de ortopedia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E. - autorizado a acumular funções privadas na Clínica da Serrada, na CLINEVES, no Centro Médico de Pombal e no Centro Médico e Enfermagem da Figueira da Foz.
+[nome], assistente graduado de ortopedia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E. - autorizado a acumular funções privadas na Clínica da Serrada, na CLINEVES, no Centro Médico de Pombal e no Centro Médico e Enfermagem da Figueira da Foz.
 
-Vasco Manuel Martins Pereira, assistente graduado de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E. - autorizado a acumular funções privadas na POLIDIAGNÓSTICO, no Consultório de Oftalmologia da Figueira da Foz, na Clínica das Violetas, no Consultório Médico Dentário Nossa Senhora da Conceição, Lda., e no Consultório de Oftalmologia do Fundão.
+[nome], assistente graduado de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E. - autorizado a acumular funções privadas na POLIDIAGNÓSTICO, no Consultório de Oftalmologia da Figueira da Foz, na Clínica das Violetas, no Consultório Médico Dentário Nossa Senhora da Conceição, Lda., e no Consultório de Oftalmologia do Fundão.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

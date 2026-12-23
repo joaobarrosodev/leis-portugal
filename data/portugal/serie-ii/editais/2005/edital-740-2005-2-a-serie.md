@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,13 +162,13 @@ f) Resultado da entrevista, se considerada necessária pelo júri.
 
 12 - O júri do concurso terá a seguinte composição, sendo o presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal:
 
-Presidente - Nuno Miguel Mónica de Oliveira, professor da Escola Naval.
+Presidente - [nome], professor da Escola Naval.
 
 Vogais:
 
-António Luís Parreira Fera, professor-adjunto da ENIDH.
+[nome], professor-adjunto da ENIDH.
 
-Joaquim Henrique Almeida de Oliveira, professor-adjunto da ENIDH.
+[nome], professor-adjunto da ENIDH.
 
 13 - Das decisões do júri não cabe recurso, excepto em caso de vício de forma.
 

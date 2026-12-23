@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Em cumprimento do disposto no n.º 2 do artigo 174.º do Código do Procedimento
 
 Assim, onde se lê:
 
-«José Manuel Alves Novo, cessou no dia 29 de agosto de 2024, as funções de Secretário do Gabinete de Apoio à Presidência, iniciadas em 19 de janeiro de 2023.
+«[nome], cessou no dia 29 de agosto de 2024, as funções de Secretário do Gabinete de Apoio à Presidência, iniciadas em 19 de janeiro de 2023.
 
-João Paulo Sobral do Couto Silva Carapeto, cessou no dia 29 de agosto de 2024, as funções de Chefe de Gabinete de Apoio à Presidência, iniciadas em 16 de novembro de 2023.»
+[nome], cessou no dia 29 de agosto de 2024, as funções de Chefe de Gabinete de Apoio à Presidência, iniciadas em 16 de novembro de 2023.»
 
 deve ler-se:
 
-«Por despacho da presidente da Câmara Municipal de 29 de agosto, foi feito cessar a nomeação de José Manuel Alves Novo como secretário do Gabinete de Apoio à Presidência, iniciada em 19 de janeiro de 2023, com efeitos a 31 de agosto de 2024.
+«Por despacho da presidente da Câmara Municipal de 29 de agosto, foi feito cessar a nomeação de [nome] como secretário do Gabinete de Apoio à Presidência, iniciada em 19 de janeiro de 2023, com efeitos a 31 de agosto de 2024.
 
-Por despacho da presidente da Câmara Municipal de 29 de agosto, foi feito cessar a nomeação de João Paulo Sobral do Couto Silva Carapeto como chefe do Gabinete de Apoio à Presidência, iniciada em 16 de novembro de 2023, com efeitos a 31 de agosto de 2024.»
+Por despacho da presidente da Câmara Municipal de 29 de agosto, foi feito cessar a nomeação de [nome] como chefe do Gabinete de Apoio à Presidência, iniciada em 16 de novembro de 2023, com efeitos a 31 de agosto de 2024.»
 
 7 de novembro de 2024. - A Presidente da Câmara, Dr.ª Maria Manuel Barbosa Cruz.
 

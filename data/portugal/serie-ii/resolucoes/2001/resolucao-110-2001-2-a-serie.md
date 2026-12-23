@@ -29,6 +29,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - Há desconformidade entre o número do diploma que consta no sumário e o que consta no texto respectivo.
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Resolução n.º 110/2001 (2.ª série). - Por despacho do Primeiro-Ministro de 
 
 O objecto do concurso é a realização dos trabalhos de construção da Barragem de Odelouca e dos anexos órgãos hidráulicos de segurança e de exploração, incluindo os acessos definitivos ao coroamento da Barragem e aos restantes órgãos hidráulicos.
 
-Este empreendimento constitui uma das principais obras do aproveitamento hidráulico de Odelouca-Funcho, situa-se no Barlavento Algarvio e tem como objectivo a captação de água bruta da ribeira de Odelouca, fornecendo a água necessária ao sistema multimunicipal de abastecimento de água àquela região até ao ano 2025.
+Este empreendimento constitui uma das principais obras do aproveitamento hidráulico de Odelouca-Funcho, situa-se no [nome] e tem como objectivo a captação de água bruta da ribeira de Odelouca, fornecendo a água necessária ao sistema multimunicipal de abastecimento de água àquela região até ao ano 2025.
 
 Importa decidir quanto à proposta de adjudicação e pedido de autorização de despesa referentes àquele concurso público internacional.
 

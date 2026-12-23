@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:826667:por
 title: Deliberação n.º 1516/2009
 short_title: null
-summary: Acumulação de funções privadas da enfermeira especialista Nilza Fernanda Sena das Neves
+summary: Acumulação de funções privadas da enfermeira especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 20.05.2009:
 
-Nilza Fernanda Sena das Neves, Enfermeira Especialista do mapa de pessoal do Hospital de Faro, E.P.E. - autorizada a acumular funções privadas neste Hospital, E.P.E., a cargo da Empresa Orbisquare, ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/2. (Isento de fiscalização prévia do TC)
+[nome], Enfermeira Especialista do mapa de pessoal do Hospital de Faro, E.P.E. - autorizada a acumular funções privadas neste Hospital, E.P.E., a cargo da Empresa Orbisquare, ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/2. (Isento de fiscalização prévia do TC)
 
-22 de Maio de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+22 de Maio de 2009. - A Técnica Superior de Recursos Humanos, [nome].
 
 201837731

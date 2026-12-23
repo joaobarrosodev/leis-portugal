@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,11 +144,11 @@ Os museus de pequena e média dimensão trabalham em pequenas unidades funcionai
 
 Aos órgãos municipais são atribuídas, pelo [Decreto-Lei n.º 22/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2019-118748849), de 30 de janeiro, na atual redação, as competências de gestão, valorização e conservação do património cultural e dos museus, bem como dos recursos humanos afetos àquele património e instituições.
 
-Este regulamento apresenta uma reestruturação do anterior Museu Regional de Arganil, também conhecido por Museu Regional de Arqueologia de Arganil ou Museu Arqueológico Regional, inaugurado a 14 de novembro de 1980 pelo Professor Doutor João de Castro Nunes, "para guardar os preciosos testemunhos de um passado longínquo e memorável [...]" de Arganil (A Comarca de Arganil, 1981, n.º 8258).
+Este regulamento apresenta uma reestruturação do anterior Museu Regional de Arganil, também conhecido por Museu Regional de Arqueologia de Arganil ou Museu Arqueológico Regional, inaugurado a 14 de novembro de 1980 pelo Professor Doutor [nome], "para guardar os preciosos testemunhos de um passado longínquo e memorável [...]" de Arganil (A Comarca de Arganil, 1981, n.º 8258).
 
 Concebe um Museu de território baseado no conceito de museu polinuclear englobando os vários espaços museológicos da região, o que advém da necessidade de criar uma consistente política museológica que permita acentuar as linhas da sua complementaridade e da sua diferenciação a nível regional e nacional.
 
-Traduzindo estes conceitos em termos práticos, e aplicando-os concretamente à realidade arganilense, do MMA farão parte: o Núcleo Museológico de Arqueologia (NMA), o Núcleo Museológico de Etnografia (NME), o Núcleo Museológico do Piódão (NMP), o Núcleo Museológico de Arte Sacra (NMAS), o Centro Interpretativo de Arte Rupestre (CIAR) e o espaço museológico da Capela de S. Pedro (CSP), enquanto componentes de um único Museu, mais vasto, que cumpre a definição de Museu polinucleado, que visa promover e salvaguardar o Património e Cultura local/regional.
+Traduzindo estes conceitos em termos práticos, e aplicando-os concretamente à realidade arganilense, do MMA farão parte: o Núcleo Museológico de Arqueologia (NMA), o Núcleo Museológico de Etnografia (NME), o Núcleo Museológico do Piódão (NMP), o Núcleo Museológico de Arte Sacra (NMAS), o Centro Interpretativo de Arte Rupestre (CIAR) e o espaço museológico da [nome] (CSP), enquanto componentes de um único Museu, mais vasto, que cumpre a definição de Museu polinucleado, que visa promover e salvaguardar o Património e Cultura local/regional.
 
 Deste modo, a pertinência de um Regulamento que normalize o funcionamento e a ação de um conjunto de instituições de cariz museológico, assume essencial importância na procura de definir e orientar a constituição de museus na sua plenitude e verdadeira aceção do conceito, face à LQMP e, com isso, fazer com que estes se assumam como espaços acessíveis, vivos e abertos a toda a comunidade e se afirmem como verdadeiros agentes culturais e promotores de educação e conhecimento.
 
@@ -210,7 +212,7 @@ d) Núcleo Museológico de Arte Sacra (NMAS);
 
 e) Centro Interpretativo de Arte Rupestre (CIAR)
 
-f) Espaço museológico da Capela de S. Pedro (CSP).
+f) Espaço museológico da [nome] (CSP).
 
 ###### Artigo 5.º — Localização
 
@@ -224,7 +226,7 @@ Avenida das Forças Armadas
 
 3300-011 Arganil
 
-Telefone - 235200137/235200139
+Telefone - [número]/[número]
 
 E-mail - museu.arganil@cm-arganil.pt ou turismo.arganil@cm-arganil.pt
 
@@ -236,7 +238,7 @@ Largo Cónego Manuel Fernandes Nogueira
 
 6285-018 Piódão
 
-Telefone/Fax - 235732787 ou 235 200 137
+Telefone/Fax - [número] ou [número]
 
 E-mail: museu.piodao@cm-arganil.pt
 
@@ -248,7 +250,7 @@ Estrada Municipal M544-1
 
 3300-011 Arganil
 
-Telefone - 235200137/235200139
+Telefone - [número]/[número]
 
 E-mail - museu.arganil@cm-arganil.pt ou turismo.arganil@cm-arganil.pt
 
@@ -260,19 +262,19 @@ Edifício da antiga Escola Primária - Chãs d'Égua
 
 6285-012 Chãs D'Égua
 
-Telefone - 235 732 787 ou 235 200 137
+Telefone - [número] ou [número]
 
 E-mail: rupestre.chas.egua@cm-arganil.pt ou turismo.arganil@cm-arganil.pt
 
 Coordenadas GPS: Latitude: 40.236069/Longitude: -7.802645
 
-6 - O espaço museológico da Capela de S. Pedro (CSP) situa-se em S. Pedro, freguesia de Arganil:
+6 - O espaço museológico da [nome] (CSP) situa-se em S. Pedro, freguesia de Arganil:
 
-Estrada Nacional n.º 342-4, a 1 km de Arganil
+Estrada [morada]-4, a 1 km de Arganil
 
-3300-118 Arganil
+[morada] Arganil
 
-Telefone - 235200137/235200139
+Telefone - [número]/[número]
 
 E-mail - museu.arganil@cm-arganil.pt ou turismo.arganil@cm-arganil.pt
 
@@ -426,7 +428,7 @@ c) A ação de intervenção consiste na execução de medidas que suprimam a ev
 
 3 - Todos os estudos e projetos de investigação devem mencionar o apoio do Município de Arganil e do MMA através dos respetivos logótipos.
 
-4 - Ao MMA reserva-se o direito de condicionar o acesso às instalações das reservas dos bens culturais, por razões de conservação e segurança.
+4 - [nome] reserva-se o direito de condicionar o acesso às instalações das reservas dos bens culturais, por razões de conservação e segurança.
 
 ###### Artigo 18.º — Educação
 
@@ -688,7 +690,7 @@ O valor a pagar pela utilização dos espaços do MMA para eventos ou exposiçõ
 
 ###### Artigo 38.º — Montagem e levantamento das exposições
 
-1 - Os MMA são responsáveis pela montagem, manutenção e levantamento das exposições cuja organização seja do MMA.
+1 - [nome] são responsáveis pela montagem, manutenção e levantamento das exposições cuja organização seja do MMA.
 
 2 - A montagem e levantamento das exposições temporárias externas ao Município de Arganil deverá ser efetuada com o apoio dos funcionários do MMA, quando solicitado com antecedência pelo promotor.
 

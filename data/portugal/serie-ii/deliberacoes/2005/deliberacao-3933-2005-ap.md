@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 3933/2005 - AP. - Por despacho de 30 de Setembro de 2005 da v
 
 Centro de Saúde de Arcozelo e Boa Nova, Unidade de Arcozelo:
 
-Ana Paula Loureiro Vieira - início em 1 de Agosto de 2005.
+[nome] - início em 1 de Agosto de 2005.
 
-Sónia Isabel Cardoso Valente - início em 1 de Agosto de 2005.
+[nome] - início em 1 de Agosto de 2005.
 
 Centro de Saúde dos Carvalhos:
 
-Joaquim Cerqueira Oliveira - início em 28 de Julho de 2005.
+[nome] - início em 28 de Julho de 2005.
 
-Tânia Marlene Conceição Guedes - início em 28 de Julho de 2005.
+[nome] - início em 28 de Julho de 2005.
 
 15 de Novembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

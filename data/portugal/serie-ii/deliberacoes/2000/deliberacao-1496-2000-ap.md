@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1496/2000 - AP. - Por deliberação do conselho de administração de 17 de Julho de 2000:
 
-Laurinda Elisabete Martins Silva, Maria José Gonçalves Moreira Cardoso e Maria Manuela Fernandes Silva Sousa - nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de técnico principal de fisioterapia, sendo exoneradas do lugar que ocupavam a partir da aceitação.
+[nome], [nome] - nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de técnico principal de fisioterapia, sendo exoneradas do lugar que ocupavam a partir da aceitação.
 
-Maria da Conceição Alves Silva - nomeada para o quadro deste Hospital, para o lugar de técnica de 1.ª classe de radiologia, sendo exonerada do lugar que ocupava a partir da aceitação.
+[nome] - nomeada para o quadro deste Hospital, para o lugar de técnica de 1.ª classe de radiologia, sendo exonerada do lugar que ocupava a partir da aceitação.
 
-Luís Artur Dias Fonseca e Pedro Manuel Fernandes do Vale - nomeados, precedendo concurso, para o lugar de assistente principal, ramo de laboratório, sendo exonerados do lugar que ocupavam a partir da aceitação.
+[nome] - nomeados, precedendo concurso, para o lugar de assistente principal, ramo de laboratório, sendo exonerados do lugar que ocupavam a partir da aceitação.
 
 Por deliberação do conselho de administração de 31 de Julho de 2000:
 
-Marília Armanda Oliveira dos Santos - nomeada para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de pediatria médica, não dedicação exclusiva.
+[nome] - nomeada para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de pediatria médica, não dedicação exclusiva.
 
 1 de Agosto de 2000. - O Administrador-Delegado, Carlos Alberto.

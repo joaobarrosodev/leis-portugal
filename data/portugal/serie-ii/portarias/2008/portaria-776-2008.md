@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Anulação da portaria n.º 753/2008 (2.ª série)
 
-Por ter saído com inexactidão no Diário da República, n.º 164, de 26 de Agosto de 2008, a página 37258 - Portaria 753/2008 (2.ª Série), que promoveu a capitão-de-mar-e-guerra o capitão-de-fragata da classe de Marinha Jorge Manuel da Costa e Sousa, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República, n.º 164, de 26 de Agosto de 2008, a página [número] - Portaria 753/2008 (2.ª Série), que promoveu a capitão-de-mar-e-guerra o capitão-de-fragata da classe de Marinha [nome], solicita-se anular e considerar sem efeito a referida portaria.
 
 5 de Setembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

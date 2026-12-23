@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928498:por
 title: Deliberação n.º 1313/2007
 short_title: null
-summary: Nomeação do Dr. Nuno Jorge Mendes Pelicano como assistente hospitalar de cardiologia
+summary: Nomeação do Dr. [nome] como assistente hospitalar de cardiologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1313/2007
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, o Dr. Nuno Jorge Mendes Pelicano foi nomeado assistente hospitalar de cardiologia, escalão 1, índice 120, em regime de trinta e cinco horas, sem dedicação exclusiva.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, o Dr. [nome] foi nomeado assistente hospitalar de cardiologia, escalão 1, índice 120, em regime de trinta e cinco horas, sem dedicação exclusiva.
 
 13 de Junho de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

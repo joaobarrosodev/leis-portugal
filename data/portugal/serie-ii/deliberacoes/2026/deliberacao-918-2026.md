@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -267,7 +269,7 @@ c) Custos com IVA, nos termos da legislação em vigor.
 
 2 - O prazo para a apresentação das candidaturas conforme indicada no n.º 1 do presente artigo, é de 60 (sessenta) dias consecutivos, a contar de data a publicitar no sítio da internet do Turismo de Portugal, I. P.
 
-3 - Em caso da não submissão da candidatura no prazo estipulado, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor deve informar o Turismo de Portugal, I. P., da mesma no prazo de 24h, através do endereço de correio eletrónico startups@turismodeportugal.pt, com indicação da sua identidade e endereço de correio eletrónico pelo qual deva ser notificado, caso seja diverso do utilizado, devendo o Turismo de Portugal, I. P., comunicar no primeiro dia útil seguinte, pelo endereço eletrónico pertinente, o formato através do qual o promotor deve entregar a candidatura.
+3 - Em caso da não submissão da candidatura no prazo estipulado, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor deve informar o Turismo de Portugal, I. P., da mesma no prazo de 24h, através do endereço de correio eletrónico [número], com indicação da sua identidade e endereço de correio eletrónico pelo qual deva ser notificado, caso seja diverso do utilizado, devendo o Turismo de Portugal, I. P., comunicar no primeiro dia útil seguinte, pelo endereço eletrónico pertinente, o formato através do qual o promotor deve entregar a candidatura.
 
 4 - Salvo o disposto no número anterior, não serão aceites as candidaturas apresentadas por quaisquer outras formas (por exemplo, correio postal, correio eletrónico).
 
@@ -323,7 +325,7 @@ C) Contributo para o ecossistema de inovação (40 %).
 
 3 - Nos termos e para efeitos dos artigos 121.º e seguintes do Código do Procedimento Administrativo, o promotor pode transmitir por escrito, via plataforma SGPI, no prazo de 10 (dez) dias úteis a contar da respetiva notificação, o que tiver por conveniente relativamente à proposta de decisão.
 
-4 - A título excecional, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor pode enviar, por escrito e para o endereço de correio eletrónico startups@turismodeportugal.pt, o que tiver por conveniente relativamente à proposta de decisão.
+4 - A título excecional, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor pode enviar, por escrito e para o endereço de correio eletrónico [número], o que tiver por conveniente relativamente à proposta de decisão.
 
 5 - Da pronúncia que ocorra dos interessados, apresentada dentro do prazo de audiência prévia concedido na notificação, haverá lugar à sua análise e, fundamentada nas conclusões desta, promovida a ordenação ﬁnal da classificação das candidaturas, e a sua aprovação definitiva pelo Conselho Diretivo do Turismo de Portugal, I. P.
 
@@ -621,7 +623,7 @@ c) Custos com IVA, nos termos da legislação em vigor.
 
 2 - O prazo para a apresentação das candidaturas conforme indicada no n.º 1 do presente artigo, é de 60 (sessenta) dias consecutivos, a contar de data a publicitar no sítio de internet do Turismo de Portugal, I. P.
 
-3 - Em caso da não submissão da candidatura no prazo estipulado, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor deve informar o Turismo de Portugal, I. P., da mesma no prazo de 24h, através do endereço de correio eletrónico startups@turismodeportugal.pt, com indicação da sua identidade e endereço de correio eletrónico pelo qual deva ser notificado, caso seja diverso do utilizado, devendo o Turismo de Portugal, I. P., comunicar no primeiro dia útil seguinte, pelo endereço eletrónico pertinente, o formato através do qual o promotor deve entregar a candidatura.
+3 - Em caso da não submissão da candidatura no prazo estipulado, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor deve informar o Turismo de Portugal, I. P., da mesma no prazo de 24h, através do endereço de correio eletrónico [número], com indicação da sua identidade e endereço de correio eletrónico pelo qual deva ser notificado, caso seja diverso do utilizado, devendo o Turismo de Portugal, I. P., comunicar no primeiro dia útil seguinte, pelo endereço eletrónico pertinente, o formato através do qual o promotor deve entregar a candidatura.
 
 4 - Salvo o disposto no número anterior, não serão aceites as candidaturas apresentadas por quaisquer outras formas (por exemplo, correio postal, correio eletrónico).
 
@@ -677,7 +679,7 @@ C) Contributo para o ecossistema de inovação (40 %).
 
 3 - Nos termos e para efeitos dos artigos 121.º e seguintes do Código do Procedimento Administrativo, o promotor pode transmitir por escrito, via plataforma SGPI, no prazo de 10 (dez) dias úteis a contar da respetiva notificação, o que tiver por conveniente relativamente à proposta de decisão.
 
-4 - A título excecional, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor pode enviar, por escrito e para o endereço de correio eletrónico startups@turismodeportugal.pt, o que tiver por conveniente relativamente à proposta de decisão.
+4 - A título excecional, por fundamentada indisponibilidade da plataforma eletrónica SGPI, o promotor pode enviar, por escrito e para o endereço de correio eletrónico [número], o que tiver por conveniente relativamente à proposta de decisão.
 
 5 - Da pronúncia que ocorra dos interessados, apresentada dentro do prazo de audiência prévia concedido na notificação, haverá lugar à sua análise e, fundamentada nas conclusões desta, promovida a ordenação ﬁnal da classificação das candidaturas, e a sua aprovação definitiva pelo Conselho Diretivo do Turismo de Portugal, I. P.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Resolução n.º 151/2000 (2.ª série). - Pelo [Decreto-Lei n.º 308/99](https:
 
 Assim, ao abrigo do disposto nos n.os 3 do artigo 2.º, 4 do artigo 3.º, artigo 5.º e 4 e 5 do artigo 7.º do estatuto de gestores públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve, sob proposta do Ministro da Economia:
 
-1 - Nomear vogal do conselho de administração do IFT, o licenciado Albino Manuel Domingos Martins, pertencente ao quadro da Caixa Geral de Depósitos, S. A., instituição bancária a que é requisitado, nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1 - Nomear vogal do conselho de administração do IFT, o licenciado [nome], pertencente ao quadro da Caixa Geral de Depósitos, S. A., instituição bancária a que é requisitado, nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2 - Por força da requisição, é reconhecida ao nomeado a faculdade de optar entre o estatuto remuneratório e demais benefícios do respectivo lugar de origem e a remuneração fixada em despacho conjunto dos Ministros das Finanças e da Economia, nos termos do artigo 13.º dos estatutos do IFT.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 21054/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21054-2025-932875545), publicado na 2.ª série do Diário da República de 22 de agosto de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 2.º grau da Divisão de Planeamento, Avaliação e Educação da Unidade de Planeamento e Desenvolvimento Regional, procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 23 de outubro de 2025.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião,o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada Fernanda Maria de Matos Marques, para o cargo de direção intermédia de 2.º grau- Chefe de Divisão de Planeamento, Avaliação e Educação da Unidade de Planeamento e Desenvolvimento Regional, da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião,o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau- Chefe de Divisão de Planeamento, Avaliação e Educação da Unidade de Planeamento e Desenvolvimento Regional, da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 10 de dezembro de 2025, deliberou por unanimidade, pela designação da Licenciada Fernanda Maria de Matos Marques, para o cargo de direção intermédia de 2.º grau- Chefe de Divisão de Planeamento, Avaliação e Educação da Unidade de Planeamento e Desenvolvimento Regional, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 10 de dezembro de 2025, deliberou por unanimidade, pela designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau- Chefe de Divisão de Planeamento, Avaliação e Educação da Unidade de Planeamento e Desenvolvimento Regional, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -119,14 +121,6 @@ A presente deliberação produz efeitos no dia seguinte à data da sua tomada.
 
 Nota Curricular
 
-Nome: Fernanda Maria de Matos Marques
-
-Data de Nascimento: [data]
-
-Licenciada em Sociologia pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE)
-
-Exerceu, desde 1988, funções na Câmara Municipal de Almada na área do planeamento urbanístico, e, com funções de direção desde 2001, na conceção, coordenação e gestão de programas e candidaturas do Município a financiamentos europeus em intervenções de regeneração urbana, dinamização local, sociedade da informação, turismo e promoção do empreendedorismo de base local.
-
-Desde 2020 exerce funções de Chefe de Divisão na Unidade de Planeamento e Desenvolvimento Regional da CCDRLVT, trabalhando nas áreas da programação de fundos, redes e programas regionais e nacionais, avaliação de programas e projetos e gestão do Programa Escolas - PRR/BEI.
+[…]
 
 319978969

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 584/2024/2
 
-No Aviso, deste Município, n.º 13951/2024/2, publicado no Diário da República, 2.ª série, n.º 129, de 5 de julho de 2024, onde se lê "Stefanie Resende Marques" deve ler-se "Stephanie Resende Marques".
+No Aviso, deste Município, n.º 13951/2024/2, publicado no Diário da República, 2.ª série, n.º 129, de 5 de julho de 2024, onde se lê "[nome]" deve ler-se "[nome]".
 
 5 de julho de 2024. - O Vereador, José Alexandre Coutinho Bastos de Pinho.
 

@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1140235370:por
 title: Deliberação n.º 733/2026
 short_title: null
-summary: Designação, em regime de substituição, do licenciado João Henrique Cordeiro da Silva para o exercício do cargo de
-  diretor do Departamento de Mercados Públicos e do mestre João Vasco Tavares da Luz Soares para o exercício do cargo de diretor
-  do Departamento de Alocação, Operações e Performance, do Instituto de Gestão de Fundos de Capitalização da Segurança Social,
-  I. P. (IGFCSS, I. P.).
+summary: Designação, em regime de substituição, do licenciado [nome] para o exercício do cargo de diretor do Departamento
+  de Mercados Públicos e do mestre [nome] para o exercício do cargo de diretor do Departamento de Alocação, Operações e Performance,
+  do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. (IGFCSS, I. P.).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +110,9 @@ Considerando que será desencadeada a abertura de procedimento concursal para os
 
 Considerando que os ora designados detêm os requisitos previstos para os cargos e possuem a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das funções, determina-se o seguinte:
 
-1 - Ao abrigo das competências conferidas pelas disposições conjugadas das alíneas f) e g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, e da alínea d) do n.º 1 do artigo 7.º e do n.º 2 do artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, é designado, em regime de substituição, o licenciado João Henrique Cordeiro da Silva para o exercício do cargo de direção intermédia de 1.º grau de diretor do Departamento de Mercados Públicos do IGFCSS, I. P., previsto nos Estatutos aprovados pela [Portaria n.º 220/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/220-2026-1120914631), de 13 de maio.
+1 - Ao abrigo das competências conferidas pelas disposições conjugadas das alíneas f) e g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, e da alínea d) do n.º 1 do artigo 7.º e do n.º 2 do artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, é designado, em regime de substituição, o licenciado [nome] para o exercício do cargo de direção intermédia de 1.º grau de diretor do Departamento de Mercados Públicos do IGFCSS, I. P., previsto nos Estatutos aprovados pela [Portaria n.º 220/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/220-2026-1120914631), de 13 de maio.
 
-2 - Ao abrigo das mesmas disposições legais referidas no número anterior, é designado, em regime de substituição, o mestre João Vasco Tavares da Luz Soares para o exercício do cargo de direção intermédia de 1.º grau de diretor do Departamento de Alocação, Operações e Performance do IGFCSS, I. P., previsto nos Estatutos aprovados pela [Portaria n.º 220/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/220-2026-1120914631), de 13 de maio.
+2 - Ao abrigo das mesmas disposições legais referidas no número anterior, é designado, em regime de substituição, o mestre [nome] para o exercício do cargo de direção intermédia de 1.º grau de diretor do Departamento de Alocação, Operações e Performance do IGFCSS, I. P., previsto nos Estatutos aprovados pela [Portaria n.º 220/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/220-2026-1120914631), de 13 de maio.
 
 3 - Para os efeitos do disposto no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente, as notas curriculares dos designados são publicadas em anexo à presente deliberação.
 
@@ -121,12 +122,6 @@ Considerando que os ora designados detêm os requisitos previstos para os cargos
 
 ## ANEXO — Notas Curriculares
 
-João Henrique Cordeiro da Silva
-
-João Henrique Cordeiro da Silva concluiu, em 1996, o Bacharelato em Contabilidade e Administração no Instituto Superior de Contabilidade e Administração do Porto, com a classificação final de 13 valores. Em 1999, obteve a Licenciatura em Administração e Direção de Empresas pela Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa do Porto, com a classificação final de 14 valores. Em 2000, concluiu a Pós-Graduação em Gestão do Risco e Derivados, ministrada pela Universidade Católica Portuguesa em parceria com a então denominada Bolsa de Derivados do Porto, com a classificação final de 15 valores. No plano profissional, realizou um estágio, de 9 meses, na área de Corporate Finance no Banco Português de Investimento, tendo ingressado, em 2001, no Instituto de Gestão de Fundos de Capitalização da Segurança Social, no Departamento de Investimento, atualmente designado de Departamento de Mercados Públicos, onde desempenhou, até dezembro de 2025, funções de técnico na área de fixed income. Desde janeiro de 2026 desempenha funções como Diretor daquele departamento, em regime de substituição. Encontra-se inscrito como Revisor Oficial de Contas, sob o n.º 1764, desde 23 de novembro de 2015, e registado na CMVM com o n.º 20161606.
-
-João Vasco Tavares da Luz Soares
-
-João Vasco Tavares da Luz Soares licenciou -se em 1999 em Economia, pela Faculdade de Economia do Porto, com média final de 14 valores. Na mesma faculdade, concluiu em 2005 o Mestrado em Ciências Empresariais (especialização em Finanças). A tese respetiva, intitulada “Overreaction and Underreaction - Evidência do Mercado Acionista Português”, obteve a classificação de “Muito Bom” e foi premiada pela Comissão de Mercado de Valores Mobiliários no mesmo ano. Em 2018 obteve o direito à designação de CFA (Chartered Financial Analyst) conferida pelo CFA Institute (EUA). Em termos profissionais, depois de um curto estágio profissional na banca (Barclays Bank Plc.) desenvolveu, entre 2000 e 2005, funções no Departamento de Controlo de Gestão no grupo NORS e, entre 2005 e 2007, atuando como consultor em análise macroeconómica. Entre 2008 e 2021, assumiu funções como técnico de research macroeconómico e de mercados no Departamento de Estudos, Planeamento e Controlo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P., na qualidade de analista financeiro. Desde 2021 até ao momento tem vindo a desempenhar as funções de diretor do referido departamento, em regime de substituição. Foi já nessa qualidade que frequentou, em junho de 2024, com aproveitamento, a Formação Avançada para a Administração Pública, FA>AP: Dirigentes Intermédios, tendo obtido igualmente a Pós Graduação em Direção Intermédia na Administração Pública, pelo ISCTE, com a média final de 19,33 valores.
+[…]
 
 320011099

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Despacho n.º 1051/2006 (2.ª série) - AP. - Por despacho de 12 de Maio de 2005 do conselho de administração:
 
-Luciana Alexandra Gomes Amorim Rodrigues Duarte e João Luís Soares Paulo, enfermeiros nível 1, em regime de contrato administrativo de provimento do Hospital de Nossa Senhora da Conceição de Valongo e do Centro Hospitalar de Lisboa, Hospital de São José - nomeados definitivamente, precedendo concurso, enfermeiros, nível 1, do quadro de pessoal do Hospital de Miguel Bombarda, com eficácia a 9 de Maio de 2005, ficando simultaneamente rescindidos os contratos acima referidos à data do início de funções neste Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiros nível 1, em regime de contrato administrativo de provimento do Hospital de Nossa Senhora da Conceição de Valongo e do Centro Hospitalar de Lisboa, Hospital de São José - nomeados definitivamente, precedendo concurso, enfermeiros, nível 1, do quadro de pessoal do Hospital de Miguel Bombarda, com eficácia a 9 de Maio de 2005, ficando simultaneamente rescindidos os contratos acima referidos à data do início de funções neste Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Março de 2006. - A Vogal Executiva do Conselho de Administração, Fernanda Santos.

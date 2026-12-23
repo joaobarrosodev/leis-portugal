@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1111/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Conceição Buisson F. Silva - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
-Fernando Paulo Gonçalves Braga - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
-Luís José Cruz Braga Pires Capela - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde de Santo Tirso:
 
-Maria Esperança Sousa Leal Ferreira - início em 18 de Julho de 2004.
+[nome] - início em 18 de Julho de 2004.
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

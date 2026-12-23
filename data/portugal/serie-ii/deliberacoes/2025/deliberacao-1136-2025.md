@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Homologação da lista unitária de ordenação final relativa ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 19 de agosto de 2025, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro especialista da carreira de enfermagem e especial de enfermagem em enfermagem de saúde mental e psiquiátrica, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 15250/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15250-2025-921941687), publicado na 2.ª série do Diário da República, n.º 117, de 20 de junho.
 
-1 - Filomena Maria Andrade Pereira - 14,65 valores.
+1 - [nome] - 14,65 valores.
 
-2 - Cindy Ludivine Pereira da Silva - 14,30 valores.
+2 - [nome] - 14,30 valores.
 
-3 - Ana Catarina Leal Abalada de Matos Carvalho - 13,65 valores.
+3 - [nome] - 13,65 valores.
 
-4 - Paulo Jorge Nascimento Teixeira - 12,80 valores.
+4 - [nome] - 12,80 valores.
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

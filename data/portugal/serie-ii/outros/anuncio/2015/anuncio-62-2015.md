@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Anúncio n.º 62/2015
 
-Por forma a dar cumprimento ao estabelecido na nova redação do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de setembro pela alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de fevereiro, publica-se a deliberação da Assembleia Municipal de Almeirim de 27 de fevereiro de 2015, que aprovou as alterações pontuais das Plantas Urbanísticas de Fazendas de Almeirim, Benfica do Ribatejo e Cortiçóis, Paço dos Negros e Foros de Benfica do Ribatejo e a alteração ao ponto 3.2.4 do artigo 3.º do Regulamento do Plano Diretor Municipal ratificado pela Resolução de Conselho de Ministros n.º 48/93 e publicado no Diário da República, 1.ª série-B de 1/6/93, assim como a Planta de Ordenamento, as Plantas Urbanísticas referidas e a nova redação do ponto 3.2.4 do artigo 3.º do Regulamento do Plano Diretor Municipal
+Por forma a dar cumprimento ao estabelecido na nova redação do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de setembro pela alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de fevereiro, publica-se a deliberação da Assembleia Municipal de Almeirim de 27 de fevereiro de 2015, que aprovou as alterações pontuais das Plantas Urbanísticas de Fazendas de Almeirim, Benfica do Ribatejo e Cortiçóis, [nome] de Benfica do Ribatejo e a alteração ao ponto 3.2.4 do artigo 3.º do Regulamento do Plano Diretor Municipal ratificado pela Resolução de Conselho de Ministros n.º 48/93 e publicado no Diário da República, 1.ª série-B de 1/6/93, assim como a Planta de Ordenamento, as Plantas Urbanísticas referidas e a nova redação do ponto 3.2.4 do artigo 3.º do Regulamento do Plano Diretor Municipal
 
 6 de março de 2015. - O Presidente da Câmara, Pedro Miguel César Ribeiro.
 
@@ -118,7 +120,7 @@ Raposa
 
 Foros de Benfica
 
-Paço dos Negros
+[nome]
 
 Tapada
 
@@ -170,7 +172,7 @@ h)...
 
 3 - Áreas para equipamentos.
 
-Nos Centros concelhios de 3.ª ordem, Paço dos Negros e Foros de Benfica do Ribatejo, são definidas áreas destinadas de Reserva para Equipamento Coletivo que em conjunto com as áreas de Equipamento preexistentes, respeitam os parâmetros legalmente estabelecidos para o dimensionamento das áreas destinadas a espaços verdes e de utilização coletiva, infraestruturas viárias e equipamentos de utilização coletiva e possibilitam a implantação de outros equipamentos coletivos que se justifiquem.
+Nos Centros concelhios de 3.ª ordem, [nome] de Benfica do Ribatejo, são definidas áreas destinadas de Reserva para Equipamento Coletivo que em conjunto com as áreas de Equipamento preexistentes, respeitam os parâmetros legalmente estabelecidos para o dimensionamento das áreas destinadas a espaços verdes e de utilização coletiva, infraestruturas viárias e equipamentos de utilização coletiva e possibilitam a implantação de outros equipamentos coletivos que se justifiquem.
 
 a) Nestas áreas, o índice máximo de ocupação do solo (relação entre a área coberta das edificações e do lote) será de 0,6 e a altura das construções respeitará a alínea d) do n.º 2 do ponto 3.2.4 do artigo 3.º
 

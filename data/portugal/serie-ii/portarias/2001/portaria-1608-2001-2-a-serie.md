@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1608/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-COR ART (50449411) Manuel Eugénio Duarte Correia, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerando nesta situação desde 8 de Abril de 2001. Fica com a remuneração mensal de 657 575$00. Conta 51 anos, 11 meses e 29 dias de serviço, nos termos do artigo 45.º do EMFAR.
+COR ART ([número]) [nome], nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerando nesta situação desde 8 de Abril de 2001. Fica com a remuneração mensal de 657 575$00. Conta 51 anos, 11 meses e 29 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 21 de Junho de 2001. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

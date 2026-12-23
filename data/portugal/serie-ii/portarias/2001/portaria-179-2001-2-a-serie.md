@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 179/2001 (2.ª série)
 
-Portaria n.º 179/2001 (2.ª série). - Manda o Chefe do Estado-Marior do Exército nomear, nos termos do artigo 233.º do Código de Justiça Militar, juiz do 2.º Tribunal Militar Territorial do Porto o COR INF NIM 06989873, Pedro Manuel Moço Ferreira.
+Portaria n.º 179/2001 (2.ª série). - Manda o Chefe do Estado-Marior do Exército nomear, nos termos do artigo 233.º do Código de Justiça Militar, juiz do 2.º Tribunal Militar Territorial do Porto o COR INF NIM [número], [nome].
 
 Inicia o biénio em 1 de Fevereiro de 2001, com termo a 31 de Janeiro de 2003.
 

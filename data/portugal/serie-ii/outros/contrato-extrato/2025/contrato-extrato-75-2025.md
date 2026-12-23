@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ validation:
 
 # Contrato (extrato) n.º 75/2025
 
-Nos termos e para os efeitos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, entre o Instituto Nacional de Saúde Doutor Ricardo Jorge, IP, representado pelo Presidente do Conselho Diretivo, Dr. Fernando de Almeida e os trabalhadores a seguir indicados, foi celebrado um contrato de trabalho em funções públicas por tempo indeterminado, nos termos referidos:
+Nos termos e para os efeitos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, entre o Instituto Nacional de Saúde Doutor Ricardo [nome], IP, representado pelo Presidente do Conselho Diretivo, Dr. Fernando de Almeida e os trabalhadores a seguir indicados, foi celebrado um contrato de trabalho em funções públicas por tempo indeterminado, nos termos referidos:
 
 Nome - Categoria/ Carreira - Nível Remuneratório - Remuneração Base - Data de Início
 
-Áurea Pereira Mendes - Assistente Técnica - 7 - 979,05 € - 01/04/2025
+[nome] - Assistente Técnica - 7 - 979,05 € - 01/04/2025
 
-Carlos Fernando Negrier Raimundo - Técnico Superior - 16 - 1.442,57 € - 24/03/2025
+[nome] - Técnico Superior - 16 - 1.442,57 € - 24/03/2025
 
-Maria José do Patrocínio Rosado - Assistente Técnica - 7 - 979,05 € - 01/04/2025
+[nome] - Assistente Técnica - 7 - 979,05 € - 01/04/2025
 
-Mariana Conde Carvalho Gonçalves Carneiro - Técnica Superior das Áreas de Diagnóstico e Terapêutica - 1.972,04 € - 28/04/2025
+[nome] - Técnica Superior das Áreas de Diagnóstico e Terapêutica - 1.972,04 € - 28/04/2025
 
-Paulo Jorge Abreu Gonçalves - Assistente Técnico - 10 - 1.126,77 € - 01/04/2025
+[nome] - Assistente Técnico - 10 - 1.126,77 € - 01/04/2025
 
-Pedro Farto Duarte Calado - Assistente Técnico - 7 - 979,05 € - 01/04/2025
+[nome] - Assistente Técnico - 7 - 979,05 € - 01/04/2025
 
-Susana Alexandra Rodrigues Salas de Sousa - Assistente Técnico - 10 - 1.126,77 € - 01/04/2025
+[nome] - Assistente Técnico - 10 - 1.126,77 € - 01/04/2025
 
-Susana Cardoso Correia - Assistente Técnico - 7 - 979,05 € - 01/04/2025
+[nome] - Assistente Técnico - 7 - 979,05 € - 01/04/2025
 
-Verónica Alexandra Castro da Silva Gouveia - Assistente Técnico - 9 - 1.074,14 € - 01/04/2025
+[nome] - Assistente Técnico - 9 - 1.074,14 € - 01/04/2025
 
 23 de maio de 2025. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

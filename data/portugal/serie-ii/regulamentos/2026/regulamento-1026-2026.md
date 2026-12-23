@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ a) Tenham programas de Mentoria/Tutoria Interpares nas suas instituições, que 
 
 b) Tenham subscrito a Carta de Mentoria/Tutoria Interpares diretamente ou através de uma das suas Unidades Orgânicas.
 
-2 - A formalização da adesão à Rede exige o preenchimento do formulário criado para o efeito, o qual deverá ser submetido no site da Rede ou remetido através do endereço de e-mail: redeportuguesa@mentoriatutoria.pt.
+2 - A formalização da adesão à Rede exige o preenchimento do formulário criado para o efeito, o qual deverá ser submetido no site da Rede ou remetido através do endereço de e-mail: [número].
 
 3 - O formulário é acompanhado de uma descrição do programa de Mentoria/Tutoria Interpares da Instituição que pretenda aderir à Rede e cuja apresentação é realizada junto da Direção da Rede.
 

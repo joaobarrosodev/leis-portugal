@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853682:por
 title: Deliberação n.º 1879/2012
 short_title: null
-summary: Renovação da comissão de serviço da procuradora-geral-adjunta licenciada Madalena Gonçalves Robalo
+summary: Renovação da comissão de serviço da procuradora-geral-adjunta licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Deliberação do Conselho Superior do Ministério Público de 3 de dezembro de 2
 
 Renovada por mais três anos, a comissão de serviço que vem exercendo, a seguinte Magistrada:
 
-Licenciada Madalena Gonçalves Robalo - Procuradora-Geral-Adjunta nos Supremos Tribunais, com efeitos a partir de 01/11/2012.
+Licenciada [nome] - Procuradora-Geral-Adjunta nos Supremos Tribunais, com efeitos a partir de 01/11/2012.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

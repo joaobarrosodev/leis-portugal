@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1862/2001. - Por deliberação de 4 de Outubro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-António Miguel Filipe Ramalho - nomeado definitivamente, em resultado de concurso, técnico de radioterapia principal, da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 5 de Outubro de 2001, ficando exonerado da categoria anterior a partir dessa data.
+[nome] - nomeado definitivamente, em resultado de concurso, técnico de radioterapia principal, da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 5 de Outubro de 2001, ficando exonerado da categoria anterior a partir dessa data.
 
 11 de Outubro de 2001. - A Chefe de Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, Ana Luísa Figueiras.

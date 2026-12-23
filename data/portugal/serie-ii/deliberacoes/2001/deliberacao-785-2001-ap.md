@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 785/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 7 de Março de 2001:
 
-Sandra Isabel dos Santos Rodrigues - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe, escalão 1, índice 110, do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada técnica de análises clínicas e de saúde pública de 2.ª classe, escalão 1, índice 110, do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

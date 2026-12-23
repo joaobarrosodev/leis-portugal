@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1261/2003 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, S. A. e da Administração Regional de Saúde do Centro de 22 de Agosto de 2003:
 
-Paula Cristina Pinho Duarte Bernardo Rodrigues, assistente administrativa do quadro do Instituto Português de Oncologia de Francisco Gentil, S. A. - autorizada a transferência para a mesma categoria de quadro da Sub-Região de Saúde de Viseu, Centro de Saúde de Mangualde.
+[nome], assistente administrativa do quadro do Instituto Português de Oncologia de Francisco Gentil, S. A. - autorizada a transferência para a mesma categoria de quadro da Sub-Região de Saúde de Viseu, Centro de Saúde de Mangualde.
 
 3 de Setembro de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

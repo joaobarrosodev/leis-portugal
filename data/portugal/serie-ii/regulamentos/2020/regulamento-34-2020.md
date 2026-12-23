@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -249,7 +251,7 @@ Contacto telefónico.
 
 6 - Os titulares singulares têm direito ao acesso, retificação, oposição e apagamento dos dados fornecidos, bem como apresentar reclamação a uma entidade de controlo.
 
-7 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt) ou contacto telefónico (219320912).
+7 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt) ou contacto telefónico ([número]).
 
 ###### Artigo 10.º — Das Situações Omissas
 

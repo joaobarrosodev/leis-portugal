@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2705/2009
 
-Por deliberação do Conselho de Administração em 16/09/2009, na sequência da homologação, da lista de classificação final do concurso interno geral de acesso para provimento de um lugar na categoria de Chefe de Serviço de Medicina Interna da Carreira Médica Hospitalar para o mapa de pessoal do Hospital do Litoral Alentejano, e concluído todos os trâmites relativamente ao mesmo, Pedro de Albuquerque Matos Moreira, contratado em regime de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na Lei n.º.12-A/2008, de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, na categoria de Chefe de Serviço - 1.º Escalão, índice 175, da Carreira Médica.
+Por deliberação do Conselho de Administração em 16/09/2009, na sequência da homologação, da lista de classificação final do concurso interno geral de acesso para provimento de um lugar na categoria de Chefe de Serviço de Medicina Interna da Carreira Médica Hospitalar para o mapa de pessoal do Hospital do Litoral Alentejano, e concluído todos os trâmites relativamente ao mesmo, [nome], contratado em regime de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na Lei n.º.12-A/2008, de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, na categoria de Chefe de Serviço - 1.º Escalão, índice 175, da Carreira Médica.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

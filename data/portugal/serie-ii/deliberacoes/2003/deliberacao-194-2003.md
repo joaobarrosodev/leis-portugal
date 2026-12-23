@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 194/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 10 de Janeiro de 2003:
 
-Luís Miguel Pais Mota, assistente administrativo do quadro de pessoal deste Hospital - autorizada a licença sem vencimento pelo período de 90 dias, com início a 27 de Janeiro de 2003. (Isento de visto do Tribunal de Contas.)
+[nome], assistente administrativo do quadro de pessoal deste Hospital - autorizada a licença sem vencimento pelo período de 90 dias, com início a 27 de Janeiro de 2003. (Isento de visto do Tribunal de Contas.)
 
 24 de Janeiro de 2003. - O Chefe de Repartição de Pessoal, António Martins da Silva.

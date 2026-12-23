@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 Declaração de rectificação n.º 478/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 14 224/2008, publicado no Diário da República, 2.ª série, n.º 98, de 21 de Maio de 2008, referente à transferência para lugar do quadro de zona pedagógica, rectifica-se onde se lê «Élia Graça Domingues Carmo Alves do grupo 210 do QZP de Leiria código 10 para o QZP da Lezíria e Médio Tejo, código 14» deve ler-se «Élia Graça Domingues Carmo Alves do grupo 210 do QZP do Oeste código 19 para o QZP da Lezíria e Médio Tejo código 14».
+Por ter sido publicado com inexactidão o despacho n.º 14 224/2008, publicado no Diário da República, 2.ª série, n.º 98, de 21 de Maio de 2008, referente à transferência para lugar do quadro de zona pedagógica, rectifica-se onde se lê «[nome] do grupo 210 do QZP de Leiria código 10 para o QZP da Lezíria e Médio Tejo, código 14» deve ler-se «[nome] do grupo 210 do QZP do Oeste código 19 para o QZP da Lezíria e Médio Tejo código 14».
 
 6 de Fevereiro de 2009. - O Presidente do Conselho Executivo, Maria Isabel Saúde Ferreira da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 748/2001 - AP. - Por deliberação do conselho de administração de 28 de Setembro de 2000:
 
-Catarina Isabel Casqueira Cardoso Caneira da Fonseca, Catarina Rodrigues Duarte, Cláudia Teresa Pereira de Carvalho, Luísa Daniela Fernandes Valente de Sousa e Sandra Marina Diniz Corte-Real Martins Pereira - nomeadas, por conveniência urgente de serviço, a partir de 2 de Outubro de 2000, enfermeiras de nível 1 da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento é o correspondente ao escalão 1, índice 107. (Não está sujeita à fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeadas, por conveniência urgente de serviço, a partir de 2 de Outubro de 2000, enfermeiras de nível 1 da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento é o correspondente ao escalão 1, índice 107. (Não está sujeita à fiscalização prévia do Tribunal de Contas.)
 
 28 de Fevereiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

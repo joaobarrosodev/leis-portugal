@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 131/2000 - AP. - Por deliberação de 26 de Agosto de 1999 do conselho de administração do Hospital de São João e despacho de 22 de Novembro de 1999 da coordenadora da Sub-Região de Saúde do Porto:
 
-Susana Rosa Pereira Aguiar, enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 29 de Novembro de 1999, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 29 de Novembro de 1999, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 27 de Dezembro de 1999. - A Directora de Serviços, Maria Elisa F. Silva Nata.

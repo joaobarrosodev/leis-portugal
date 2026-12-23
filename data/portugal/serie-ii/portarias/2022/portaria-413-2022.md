@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181424667:por
 title: Portaria n.º 413/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Dr. Ricardo Jorge Figueiredo Segurado
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 413/2022
 
-Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, o Dr. Ricardo Jorge Figueiredo Segurado, pela forma extraordinariamente competente, leal, profissional e dedicada como desempenhou as exigentes funções de chefe do seu Gabinete.
+Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, o Dr. [nome], pela forma extraordinariamente competente, leal, profissional e dedicada como desempenhou as exigentes funções de chefe do seu Gabinete.
 
 Dotado de vasta experiência profissional e elevada competência, revelou uma permanente disponibilidade e um rigoroso sentido das responsabilidades, adaptando-se rapidamente às suas funções na área da Defesa Nacional, tornando-se um elemento essencial do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional.
 
@@ -94,9 +96,9 @@ O seu desempenho foi determinante na articulação com todas as entidades e serv
 
 As suas qualidades pessoais e profissionais, donde se destacam a sua resiliência, bom senso, argúcia, arreigado sentido de serviço público e trato afável, foram essenciais para a criação de um grupo coeso e eficaz, com notório espírito de equipa entre os restantes membros do Gabinete.
 
-Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelo desempenho e qualidades evidenciados pelo Dr. Ricardo Segurado, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional e para o País.
+Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelo desempenho e qualidades evidenciados pelo Dr. [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no n.º 1 do artigo 13.º, e nos artigos 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao Dr. Ricardo Jorge Figueiredo Segurado.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no n.º 1 do artigo 13.º, e nos artigos 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao Dr. [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

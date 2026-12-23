@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Por deliberação do Conselho de Administração de 04.03.2008, não prorrogado o regime de horário acrescido aos enfermeiros abaixo mencionados, terminando o mesmo a 31.03.2008:
 
-Custódia Maria Teodoro Horta - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Manuela Lurdes da Silva Bento - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Álvaro César Casimiro Borges, Enfermeiro Graduado;
+[nome], Enfermeiro Graduado;
 
-Ana Maria Garcia Rodrigues, Enfermeira Especialista;
+[nome], Enfermeira Especialista;
 
-António Luís Amaro Argel - Enfermeiro Graduado;
+[nome] - Enfermeiro Graduado;
 
-Dora Maria Gonçalves Anica, Enfermeiro Graduada;
+[nome], Enfermeiro Graduada;
 
-Maria Fernanda da Conceição Requejo - Enfermeira Graduada.
+[nome] - Enfermeira Graduada.
 
-7 de Março de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+7 de Março de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

@@ -43,7 +43,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:210543553:por#art-29'
     detail: É revogado o [Regulamento n.º 335/2016], publicado no Diário da República, 2.ª série, de 30 de março, alterado
       e republicado em anexo ao [Regulamento n.º 892/2016], publicado no Diário da República, 2.ª série, de 28 de setembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -498,6 +500,6 @@ Em tudo o que for omisso neste regulamento, devem as Comissões Eleitorais e as 
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República e no sítio eletrónico da Ordem dos Arquitetos.
 
-11 de março de 2016. - O Presidente da Ordem dos Arquitetos, Arqt.º João Santa-Rita.
+11 de março de 2016. - O Presidente da Ordem dos Arquitetos, Arqt.º [nome].
 
 209455839

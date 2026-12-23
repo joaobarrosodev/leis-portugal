@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -131,31 +133,31 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Álvaro Dias Fernandes.
+[nome].
 
-Miguel Gonçalves Pereira.
+[nome].
 
 Representantes dos agricultores:
 
-Agenor Silva Matias.
+[nome].
 
-António da Cruz Forte
+[nome]
 
 > Alterado pelo/a [Portaria n.º 1036/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1036-2009-2325582), publicado em 2009-10-22.
 
 Autarca de freguesia:
 
-Manuel Leal Alves.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Maria João Martins Gonçalves Pinheiro.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1036/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1036-2009-2325582), publicado em 2009-10-22.
 
 Representante das associações de defesa do ambiente:
 
-Sónia Maria Silva Alves.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

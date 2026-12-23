@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,4 +98,4 @@ A titular das AIM vem solicitar o seu cancelamento, uma vez que deixou de comerc
 
 Assim, a pedido da sociedade FARMOZ - Sociedade Técnico-Medicinal, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA o conselho de administração do INFARMED delibera revogar a AIM do medicamento Farmocefe, comprimidos, cápsulas, pó (em carteiras) e suspensão oral, consubstanciadas nos registos n.os 2276590, 2276491, 2276699 e 2276798, e anular os respectivos registos no INFARMED.
 
-20 de Dezembro de 1999. - O Conselho de Administração: O Presidente, J. A. Aranda da Silva. - Os Vogais: Rui Santos Ivo - Maria Armanda Miranda.
+20 de Dezembro de 1999. - O Conselho de Administração: O Presidente, [nome]. - Os Vogais: [nome] - [nome].

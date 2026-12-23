@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais TOCART
 
-ALF GRAD TEN, os: TEN TOCART 132893 L Tiago Alexandre Rebelo de Sousa Pinto COFA
+ALF GRAD TEN, os: TEN TOCART [número] L [nome]
 
-TEN TOCART 132857 D Alexandre José de Sousa Félix CFMTFA
+TEN TOCART [número] D [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 Out 2007.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do TEN/TOCART 128162-D Andreia Alexandra de Carvalho Teles.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do TEN/TOCART [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

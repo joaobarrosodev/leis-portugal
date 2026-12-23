@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2117295:por
 title: Portaria n.º 146/2013
 short_title: null
-summary: Classifica como monumento de interesse público a Janela manuelina do antigo Paço Episcopal da Guarda, na Rua Francisco
-  Passos, 41 a 45, Guarda, freguesia de São Vicente, concelho e distrito da Guarda
+summary: Classifica como monumento de interesse público a Janela manuelina do antigo [nome], na Rua Francisco Passos, 41 a
+  45, Guarda, freguesia de São Vicente, concelho e distrito da Guarda
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 146/2013
 
-A janela de tipologia manuelina da antiga Rua Direita, situada no centro histórico da Guarda, em pleno recinto muralhado da cidade e junto do adro da igreja de S. Vicente, destaca-se na fachada de granito de um edifício austero, talvez o Paço Episcopal medieval que foi palco do assassinato do Bispo D. Álvaro de Chaves, lançado de uma janela pelo seu criado. Ainda que esta associação não esteja comprovada, a janela quinhentista mantém-se no imaginário local como referência irresistível ao célebre episódio. A sua construção terá decorrido em paralelo à última fase das obras da terceira Sé da Guarda, concluída em meados do século XVI. A elegante composição renascentista da janela, com elementos de gosto florentino, possui semelhanças com a molduração do pórtico da Capela dos Pinas na referida Sé, datada do reinado de D. João III.
+A janela de tipologia manuelina da antiga Rua Direita, situada no centro histórico da Guarda, em pleno recinto muralhado da cidade e junto do adro da igreja de S. Vicente, destaca-se na fachada de granito de um edifício austero, talvez o [nome] medieval que foi palco do assassinato do [nome], lançado de uma janela pelo seu criado. Ainda que esta associação não esteja comprovada, a janela quinhentista mantém-se no imaginário local como referência irresistível ao célebre episódio. A sua construção terá decorrido em paralelo à última fase das obras da terceira Sé da Guarda, concluída em meados do século XVI. A elegante composição renascentista da janela, com elementos de gosto florentino, possui semelhanças com a molduração do pórtico da Capela dos Pinas na referida Sé, datada do reinado de [nome].
 
-A classificação da Janela manuelina do antigo Paço Episcopal da Guarda reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse com testemunho de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
+A classificação da Janela manuelina do antigo [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse com testemunho de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 
 A zona especial de proteção do monumento agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -117,7 +119,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Janela manuelina do antigo Paço Episcopal da Guarda, na Rua Francisco Passos, 41 a 45, Guarda, freguesia de São Vicente, concelho e distrito da Guarda, conforme planta constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Janela manuelina do antigo [nome], na Rua Francisco Passos, 41 a 45, Guarda, freguesia de São Vicente, concelho e distrito da Guarda, conforme planta constante do anexo à presente portaria e que desta faz parte integrante.
 
 22 de fevereiro de 2013. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

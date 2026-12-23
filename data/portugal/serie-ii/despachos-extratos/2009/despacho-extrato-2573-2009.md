@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,103 +90,103 @@ Pelo despacho de 09/01/2009, do Subdirector-Geral das Alfândegas e dos Impostos
 
 Precedendo concurso interno de acesso, promovidos a verificador auxiliar aduaneiro de 1.ª classe da carreira de verificador auxiliar aduaneiro, do quadro de pessoal desta Direcção-Geral, com efeitos a partir da data do citado despacho, os trabalhadores a seguir identificados:
 
-Rosa da Conceição Ferradura Baião
+[nome]
 
-Rita Isabel Rodrigues Ruas Ribeiro de Meneses
+[nome]
 
-Maria Manuel Simões Ferreira Santos
+[nome]
 
-Ana Raquel Ferreira Ponciano
+[nome]
 
-Sharmila Regina Monteiro
+[nome]
 
-Nuno Filipe Machado Vieira Pinto
+[nome]
 
-Maria José da Graça Cardoso Duarte
+[nome]
 
-Cláudia Alexandra Ribeiro da Costa Gomes
+[nome]
 
-André Manuel Ferreira Domingues
+[nome]
 
-Maria Clotilde Mónica Chorão
+[nome]
 
-Teresa Maria de Jesus Gaspar
+[nome]
 
-Anabela Marques Santiago
+[nome]
 
-Hugo José Cabral Teixeira
+[nome]
 
-Ana Paula Brites de Carvalho de Paiva
+[nome]
 
-Rosa Maria Ribeiro Gonçalves Durão Guerreiro
+[nome]
 
-Isabel Maria Neves Gomes Maricato
+[nome]
 
-Élia Vasques Alfaia
+[nome]
 
-Maria Madalena Nunes António Alexandre
+[nome]
 
-Maria Manuel Reis Pena Santos Apolónia
+[nome]
 
-Anabela Campos da Silva Costa Catarino
+[nome]
 
-Deolinda Gonçalves Liberato Correia Mendes
+[nome]
 
-Ana Maria Ferreira Fernandes
+[nome]
 
-Maria José da Silva Ouro Rodrigues Anacleto
+[nome]
 
-Hélder José Sampaio de Figueiredo
+[nome]
 
-Susana Carla Fernandes da Silva
+[nome]
 
-Beliza de Fátima Fernandes Carneiro Solano
+[nome]
 
-João Miguel Cristóvão Mota de Sousa Fidalgo
+[nome]
 
-Rui Jorge Lopes Gonçalves Domingues
+[nome]
 
-Rui Miguel Filipe Vieira Rodrigues
+[nome]
 
-Ana Luísa Cabaço Rodrigues Moura
+[nome]
 
-Sandra Marina da Silva Santos
+[nome]
 
-Maria Antonieta de Campos da Cruz Dolores
+[nome]
 
-Anabela Bonvalot Miranda Rodrigues
+[nome]
 
-Maria Rosa Justino Martins e Martins
+[nome]
 
-Marlene Cândido da Silveira Cardoso
+[nome]
 
-Maria Filomena Campos Beringuilho
+[nome]
 
-Adalberto Feliciano de Andrade Gonçalves
+[nome]
 
-Henrique Manuel Morais
+[nome]
 
-Sara Cláudia Lopes Rato
+[nome]
 
-António Pedro Andrade Estanislau
+[nome]
 
-Anabela Amâncio Ferreira Rodrigues
+[nome]
 
-Ilda Maria da Silva Gaspar
+[nome]
 
-Abel António Lopes Leonardo
+[nome]
 
-Artur José Mendes
+[nome]
 
-Luísa Maria Aida Dias Almeida
+[nome]
 
-Anabela Barbosa da Cruz
+[nome]
 
-Isabel Cristina de Sousa Guerreiro Leal
+[nome]
 
-José Rocha Fernandes Salazar
+[nome]
 
-Márcia Maria Castanheira Pimenta Garcias
+[nome]
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

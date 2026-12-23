@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1765/2004 - AP. - Por deliberações de 26 de Abril e de 15 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Norte e do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, respectivamente:
 
-Dinora Fátima Brandão Cruz Bárrios, enfermeira - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde da Costa da Caparica, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde dos Carvalhos.
+[nome], enfermeira - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde da Costa da Caparica, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde dos Carvalhos.
 
 13 de Agosto de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

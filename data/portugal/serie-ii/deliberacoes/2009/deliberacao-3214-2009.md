@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 1 - Nos termos do disposto no no artigo 35.º do Código do Procedimento Administrativo e no número 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de Dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro;
 
-O Conselho de Gestão, em reunião de 5 de Novembro de 2009, deliberou delegar no Presidente da Escola de Arquitectura, Doutor Paulo Jorge de Sousa Cruz, a competência para a prática dos actos a seguir indicados:
+O Conselho de Gestão, em reunião de 5 de Novembro de 2009, deliberou delegar no Presidente da Escola de Arquitectura, Doutor [nome], a competência para a prática dos actos a seguir indicados:
 
 a) Autorizar as despesas com deslocações em serviço ao estrangeiro no âmbito das equiparações a bolseiro de docentes por períodos até 60 dias, desde que os respectivos encargos, caso existam, sejam cabimentados por verbas de formação, intercâmbio ou de receitas próprias, provenientes de PSEC, PSET, I&D, Acções de Formação, Projectos de Ensino Pós-Graduado, colaborações de pessoal docente e FSE;
 

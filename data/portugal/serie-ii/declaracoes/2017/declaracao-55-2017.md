@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107774672:por
 title: Declaração n.º 55/2017
 short_title: null
-summary: Alteração do PDM de Alvito por Adaptação ao Plano de Ordenamento da Albufeira e Odivelas
+summary: Alteração do PDM [nome] por Adaptação ao Plano de Ordenamento da Albufeira e Odivelas
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Deliberação
 
 Alteração do Plano Diretor Municipal de Alvito por Adaptação ao Plano de Ordenamento da Albufeira de Odivelas.
 
-A Câmara Municipal analisou a informação subscrita pela técnica Superior - Arquiteta, Luísa Valério, sobre o assunto supra mencionado, em cumprimento do disposto no n.º 1 do artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio.
+A Câmara Municipal analisou a informação subscrita pela técnica Superior - Arquiteta, [nome], sobre o assunto supra mencionado, em cumprimento do disposto no n.º 1 do artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio.
 
 1 - Enquadramento e procedimentos
 
@@ -119,7 +121,7 @@ A Câmara Municipal analisou a informação subscrita pela técnica Superior - A
 
 2.1 - A proposta de alteração por adaptação do PDM de Alvito consiste num Relatório descritivo e justificativo, acompanhado dos elementos alterados na área de incidência do Plano de Ordenamento da Albufeira de Odivelas, designadamente Planta de Ordenamento, Planta de Condicionantes (outras condicionantes) e Regulamento;
 
-2.2 - Os referidos elementos foram elaborados pela empresa Lugar do Plano - gestão do território e cultura, Lda., responsável pela elaboração da Revisão do PDM de Alvito, de acordo com as orientações técnicas transmitidas pela CCDRA;
+2.2 - Os referidos elementos foram elaborados pela empresa Lugar do Plano - gestão do território e cultura, Lda., responsável pela elaboração da Revisão do PDM [nome], de acordo com as orientações técnicas transmitidas pela CCDRA;
 
 8 de junho de 2017. - O Presidente da Câmara, António João Feio Valério.
 
@@ -241,7 +243,7 @@ e) ...
 
 ###### Artigo 26.º — Construções de apoio às atividades agrícolas, pecuárias e florestais
 
-###### Artigo 27.º — Povoamentos e/ou Espécimes Isolados de Sobreiro e Azinheira
+###### Artigo 27.º — Povoamentos e/ou Espécimes Isolados de [nome]
 
 #### SECÇÃO I — Turismo em solo rural
 

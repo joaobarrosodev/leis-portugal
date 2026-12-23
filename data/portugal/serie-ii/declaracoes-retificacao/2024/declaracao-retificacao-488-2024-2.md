@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 488/2024/2
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, parte E, pelo [Aviso n.º 11036/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11036-2024-865595006), a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre Márcio Carneiro de Mesquita, e tendo-se verificado uma incorreção, procede-se à sua retificação:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, parte E, pelo [Aviso n.º 11036/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11036-2024-865595006), a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre [nome], e tendo-se verificado uma incorreção, procede-se à sua retificação:
 
 Onde se lê:
 
@@ -95,13 +97,13 @@ Onde se lê:
 
 Vogais:
 
-Doutor Armando Manuel Malheiro da Silva, Professor Catedrático da Universidade Fernando Pessoa.
+Doutor [nome], Professor Catedrático da Universidade Fernando Pessoa.
 
-Doutor Manuel Luis Au-Yong Oliveira, Professor Associado com Agregação da Universidade de Aveiro.
+Doutor [nome], Professor Associado com Agregação da Universidade de Aveiro.
 
-Doutor Nuno Jorge Gonçalves de Magalhães Ribeiro, Professor Associado da Universidade Fernando Pessoa.
+Doutor [nome], Professor Associado da Universidade Fernando Pessoa.
 
-Doutor Luis Manuel Borges Gouveia, Professor Catedrático da Universidade Fernando Pessoa (orientador)."
+Doutor [nome], Professor Catedrático da Universidade Fernando Pessoa (orientador)."
 
 deve ler-se:
 
@@ -109,13 +111,13 @@ deve ler-se:
 
 Vogais:
 
-Doutor Armando Manuel Malheiro da Silva, Professor Catedrático da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Universidade do Porto.
 
-Doutor Manuel Luis Au-Yong Oliveira, Professor Associado com Agregação da Universidade de Aveiro.
+Doutor [nome], Professor Associado com Agregação da Universidade de Aveiro.
 
-Doutor Nuno Jorge Gonçalves de Magalhães Ribeiro, Professor Associado da Universidade Fernando Pessoa.
+Doutor [nome], Professor Associado da Universidade Fernando Pessoa.
 
-Doutor Luis Manuel Borges Gouveia, Professor Catedrático da Universidade Fernando Pessoa (orientador)."
+Doutor [nome], Professor Catedrático da Universidade Fernando Pessoa (orientador)."
 
 19 de junho de 2024. - O Reitor, Álvaro José Barrigas do Nascimento.
 

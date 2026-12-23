@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 # Portaria n.º 1204/2001 (2.ª série)
 
-Portaria n.º 1204/2001 (2.ª série). - Louvo o primeiro-sargento do QAMAN do Exército NIM 18264877, Manuel dos Santos Faustino, do Batalhão de Adidos, pelo elevado brio, profissionalismo, competência, zelo, lealdade e dedicação que evidenciou no desempenho das funções de motorista do Secretário de Estado Adjunto do Ministro da Defesa Nacional.
+Portaria n.º 1204/2001 (2.ª série). - Louvo o primeiro-sargento do QAMAN do Exército NIM [número], [nome], do Batalhão de Adidos, pelo elevado brio, profissionalismo, competência, zelo, lealdade e dedicação que evidenciou no desempenho das funções de motorista do Secretário de Estado Adjunto do Ministro da Defesa Nacional.
 
 A sua esmerada educação, conjugada com uma discrição e lealdade a todos os níveis irrepreensíveis, cultivando, em permanência, a sensatez e correcção no relacionamento humano, promoveu um excelente ambiente de trabalho, o que lhe granjeou a estima e admiração de todos quantos com ele tiveram o ensejo de se relacionar.
 
 Militar com excelentes qualidades profissionais e humanas, do qual dou público testemunho da sua excepcional bondade de carácter, elevada estatura moral, enorme capacidade de sacrifício, grande dedicação e permanente disponibilidade para levar a bom termo as suas exigentes funções de motorista.
 
-Assim, é o primeiro-sargento Faustino, pela sua conduta e profissionalismo, digno de ocupar lugares de grande responsabilidade, devendo os serviços por si prestados a este Gabinete ser considerados distintos e de muito mérito.
+Assim, é o primeiro-sargento [nome], pela sua conduta e profissionalismo, digno de ocupar lugares de grande responsabilidade, devendo os serviços por si prestados a este Gabinete ser considerados distintos e de muito mérito.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea d) do n.º 2 do artigo 35.º e do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 4.ª classe o primeiro-sargento do QAMAN NIM 18264877, Manuel dos Santos Faustino, do Exército.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea d) do n.º 2 do artigo 35.º e do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 4.ª classe o primeiro-sargento do QAMAN NIM [número], [nome], do Exército.
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

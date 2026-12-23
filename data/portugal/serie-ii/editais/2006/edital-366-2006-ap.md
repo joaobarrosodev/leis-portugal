@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ Estão isentos de pagamento da respectiva taxa pela utilização do autocarro:
 
 a) Utilizações promovidas pelo município;
 
-b) Utilizações requeridas pelo Agrupamento de Escolas de Pinhel:
+b) Utilizações requeridas pelo Agrupamento de Escolas [nome]:
 
 Pré-escolar, até ao limite global de 10 utilizações por período lectivo;
 

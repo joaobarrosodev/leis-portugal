@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3088535:por
 title: Portaria n.º 622/2008
 short_title: null
-summary: Promoção ao posto de COR dos TCOR TMMT 026002-K, Jorge Manuel de Oliveira e TCOR TMMT 032115-L, José Manuel dos Santos
-  Fazendeiro
+summary: Promoção ao posto de COR dos TCOR TMMT [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de oficiais TMMT:
 
 Coronel:
 
-TCOR TMMT ADCN 026002-K, Jorge Manuel de Oliveira, ESSM.
+TCOR TMMT ADCN [número], [nome], ESSM.
 
-TCOR TMMT Q 032115-L, José Manuel dos Santos Fazendeiro, BA 11.
+TCOR TMMT Q [número], [nome], BA 11.
 
-O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TMMT 002895-K, João José Torres Ferreira, verificada em 20 de Maio de 2008.
+O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TMMT [número], [nome], verificada em 20 de Maio de 2008.
 
 Contam a antiguidade e os efeitos administrativos desde 20 de Maio de 2008.
 

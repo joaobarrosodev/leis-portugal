@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, do ex-Centro de Saúde Mental de Castelo Branco, inscrito na matriz predial urbana da freguesia de Castelo Branco, sob o artigo 9544, descrito na Conservatória do Registo Predial de Castelo Branco na ficha n.º 05086/061197 e registado, a favor do Estado Português, pelas inscrições G-1, G-2, G-3 e G-4.
+1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, do ex-Centro de Saúde Mental de Castelo Branco, inscrito na matriz predial urbana da freguesia de Castelo Branco, sob o artigo [número], descrito na Conservatória do Registo Predial de Castelo Branco na ficha n.º [número] e registado, a favor do Estado Português, pelas inscrições G-1, G-2, G-3 e G-4.
 
 2 - Da presente cessão fica excluída a área de 5193 m2 cedida ao município de Castelo Branco pela portaria n.º 1927/2006, publicada no Diário da República 2.ª série, n.º 246, de 26 de Dezembro de 2006, e ainda não destacada quer do artigo matricial quer da respectiva descrição predial.
 

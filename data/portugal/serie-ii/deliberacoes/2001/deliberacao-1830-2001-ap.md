@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1830/2001 - AP. - Por deliberação do conselho de administração de 19 de Setembro de 2001:
 
-Fernando Lino Ferreira Martins e Isabel Trindade Silva, técnicos de radiologia do Hospital de São Bernardo - Setúbal - autorizada a alteração do horário do regime de acumulação de vinte e cinco horas e dezanove horas semanais, para respectivamente, trinta e uma horas e vinte e cinco horas semanais. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicos de radiologia do Hospital de São Bernardo - Setúbal - autorizada a alteração do horário do regime de acumulação de vinte e cinco horas e dezanove horas semanais, para respectivamente, trinta e uma horas e vinte e cinco horas semanais. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Setembro de 2001. - O Director, Alfredo Lacerda Cabral.

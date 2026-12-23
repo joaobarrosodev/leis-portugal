@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Assim, onde se lê:
 
 | Cédula profissional | Nome do contabilista certificado | N.º processo disciplinar | Aprovado em Sessão CJ |
 | --- | --- | --- | --- |
-| 20937 | Ana Isabel Rodrigues Sequeira | PD-131/22 | 2023/12/21 |
+| [número] | [nome] | PD-131/22 | 2023/12/21 |
 
 deve ler-se:
 
 | Cédula profissional | Nome do contabilista certificado | N.º processo disciplinar | Aprovado em Sessão CJ |
 | --- | --- | --- | --- |
-| 20937 | Armando Agostinho Machado | PD-131/22 | 2023/12/21 |
+| [número] | [nome] | PD-131/22 | 2023/12/21 |
 
 5 de fevereiro de 2024. - O Presidente do Conselho Jurisdicional, Eugénio Lourenço da Silva Faca.
 

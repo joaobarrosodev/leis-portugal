@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Resolução n.º 42/2001 (2.ª série)
 
-Resolução n.º 42/2001 (2.ª série). - Considerando que nos termos do n.º 1 do artigo 2.º e do n.º 3 do artigo 12.º da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, o licenciado José Realinho de Matos foi nomeado gestor da Intervenção Operacional do Emprego, Formação e Desenvolvimento Social do QCA III e coordenador da Intervenção Sectorial Desconcentrada do Emprego, Formação e Desenvolvimento Social incluída na Intervenção Operacional Regional de Lisboa e Vale do Tejo;
+Resolução n.º 42/2001 (2.ª série). - Considerando que nos termos do n.º 1 do artigo 2.º e do n.º 3 do artigo 12.º da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, o licenciado [nome] foi nomeado gestor da Intervenção Operacional do Emprego, Formação e Desenvolvimento Social do QCA III e coordenador da Intervenção Sectorial Desconcentrada do Emprego, Formação e Desenvolvimento Social incluída na Intervenção Operacional Regional de Lisboa e Vale do Tejo;
 
 Atendendo a que a importância destas Intervenção Operacional e Intervenção Sectorial Desconcentrada junto do Ministério do Trabalho e da Solidariedade e demais entidades públicas e privadas ligadas aos sectores do emprego, formação e desenvolvimento social justificam uma dedicação e disponibilidade acrescidas e aconselham a que as referidas funções sejam exercidas em regime de exclusividade;
 
@@ -120,9 +122,9 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o licenciado José Realinho de Matos do cargo de vogal do conselho directivo do Instituto de Gestão do Fundo Social Europeu (IGFSE), com efeitos a partir de 19 de Fevereiro de 2001.
+1 - Exonerar o licenciado [nome] do cargo de vogal do conselho directivo do Instituto de Gestão do Fundo Social Europeu (IGFSE), com efeitos a partir de 19 de Fevereiro de 2001.
 
-2 - O cargo de gestor e coordenador da Intervenção Operacional do Emprego, Formação e Desenvolvimento Social e da Intervenção Sectorial Desconcentrada do Emprego, Formação e Desenvolvimento Social incluída na Intervenção Operacional Regional de Lisboa e Vale do Tejo do licenciado José Realinho de Matos passa, a partir da data referida no número anterior, a ser exercido em regime de exclusividade, com remuneração equiparada à de gestor de empresa pública do grupo A, nível 1.
+2 - O cargo de gestor e coordenador da Intervenção Operacional do Emprego, Formação e Desenvolvimento Social e da Intervenção Sectorial Desconcentrada do Emprego, Formação e Desenvolvimento Social incluída na Intervenção Operacional Regional de Lisboa e Vale do Tejo do licenciado [nome] passa, a partir da data referida no número anterior, a ser exercido em regime de exclusividade, com remuneração equiparada à de gestor de empresa pública do grupo A, nível 1.
 
 3 - A remuneração referida no número anterior é suportada por verba adequada a inscrever para o efeito no orçamento do Instituto do Emprego e Formação Profissional (IEFP).
 

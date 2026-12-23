@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 306/2010
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 21/01/2010, deliberou ratificar o despacho do Presidente da Câmara exarado em 31/12/2009, que decidiu a abertura do procedimento concursal por ajuste directo para a elaboração dos projectos do Edifício da Escola Básica da Ericeira (2.º e 3.º ciclos) e seus arranjos exteriores, com um preço base de 195.000,00 (euro), aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas Vasco da Cunha - Estudos e Projectos (Lisboa), S. A., AS - Arquitectos Associados, Lda., VC - Capital, Lda.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 21/01/2010, deliberou ratificar o despacho do Presidente da Câmara exarado em 31/12/2009, que decidiu a abertura do procedimento concursal por ajuste directo para a elaboração dos projectos do Edifício da Escola Básica da Ericeira (2.º e 3.º ciclos) e seus arranjos exteriores, com um preço base de 195.000,00 (euro), aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas [nome] - Estudos e Projectos (Lisboa), S. A., AS - Arquitectos Associados, Lda., VC - Capital, Lda.
 
 2 de Fevereiro de 2010. - O Presidente da Câmara, José Maria Ministro dos Santos, Eng.º
 

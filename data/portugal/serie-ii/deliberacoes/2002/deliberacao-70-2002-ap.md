@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 70/2002 - AP. - Por deliberação de 17 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Miguel Ângelo Bento Machado - ratificada a renovação do contrato de trabalho a termo certo, por três meses, com início em 3 de Outubro de 2001, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de enfermeiro, nível 1. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome] - ratificada a renovação do contrato de trabalho a termo certo, por três meses, com início em 3 de Outubro de 2001, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de enfermeiro, nível 1. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 21 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

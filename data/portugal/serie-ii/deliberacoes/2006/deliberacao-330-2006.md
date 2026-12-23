@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,6 +112,6 @@ d) A previsão dos artigos 17.º, 27.º e 79.º do [Decreto-Lei n.º 197/99](htt
 
 e) As normas constantes dos artigos 35.º a 41.º do Código de Procedimento Administrativo;
 
-o conselho administrativo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 2 de Março de 2006, deliberou delegar na actual secretária da Escola Superior de Tecnologia e Gestão de Leiria, Maria Teresa Freire Albuquerque Cecílio, no período de 6 a 10 de Março de 2006, a competência para escolha prévia do procedimento e autorizar despesas e pagamentos urgentes, até ao limite legalmente atribuído ao conselho administrativo.
+o conselho administrativo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 2 de Março de 2006, deliberou delegar na actual secretária da Escola Superior de Tecnologia e Gestão de Leiria, [nome], no período de 6 a 10 de Março de 2006, a competência para escolha prévia do procedimento e autorizar despesas e pagamentos urgentes, até ao limite legalmente atribuído ao conselho administrativo.
 
 2 de Março de 2006. - O Conselho Administrativo: Carlos Fernando Couceiro de Sousa Neves, presidente do conselho directivo - João Álvaro Poças Santos, vice-presidente do conselho directivo - Maria Teresa Freire Albuquerque Cecílio, secretária.

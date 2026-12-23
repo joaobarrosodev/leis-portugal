@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 655/2019
 
-A casa onde nasceu Miguel Torga, em São Martinho da Anta, é uma habitação térrea simples, integrada na ambiência urbano-rural da vila, onde se conserva a autenticidade do espaço de intimidade do escritor e do seu processo criativo, plasmada igualmente no acervo mobiliário e decorativo que permanece intocado desde os anos 60 do século xx. Este pequeno universo transmontano, onde Miguel Torga passou largas temporadas da vida e onde escreveu parte da sua obra, é uma chave de leitura dos seus textos e um símbolo da sua personalidade e da sua obra literária, ambas tão influenciadas pelas características e vivências desta terra natal, a que o autor nunca deixou de regressar.
+A casa onde nasceu [nome], em São Martinho da Anta, é uma habitação térrea simples, integrada na ambiência urbano-rural da vila, onde se conserva a autenticidade do espaço de intimidade do escritor e do seu processo criativo, plasmada igualmente no acervo mobiliário e decorativo que permanece intocado desde os anos 60 do século xx. Este pequeno universo transmontano, onde [nome] passou largas temporadas da vida e onde escreveu parte da sua obra, é uma chave de leitura dos seus textos e um símbolo da sua personalidade e da sua obra literária, ambas tão influenciadas pelas características e vivências desta terra natal, a que o autor nunca deixou de regressar.
 
 A classificação da Casa de Miguel Torga reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

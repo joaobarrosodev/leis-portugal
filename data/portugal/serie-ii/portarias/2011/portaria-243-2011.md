@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3179384:por
 title: Portaria n.º 243/2011
 short_title: null
-summary: Nomeação do tenente-coronel de transmissões Alberto Cabreiro Palhau
+summary: Nomeação do tenente-coronel de transmissões [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 243/2011
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel de transmissões (15420584) Alberto Cabreiro Palhau para o cargo TSC FRI 0250 - Staff Officer (Force Planning C2), do Headquarters of Supreme Allied Command Transformation (HQ SACT) em Mons, Reino da Bélgica.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel de transmissões ([número]) [nome] para o cargo TSC FRI 0250 - Staff Officer (Force Planning C2), do Headquarters of Supreme Allied Command Transformation (HQ SACT) em Mons, Reino da Bélgica.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

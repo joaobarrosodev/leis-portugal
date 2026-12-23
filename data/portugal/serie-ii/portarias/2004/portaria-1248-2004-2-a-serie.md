@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Portaria n.º 1248/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais PIL-OFI:
 
-COR PIL-OFI RES-QPE 001718-D, Manuel Coutinho Rodrigues Patrão, CASR.
+COR PIL-OFI RES-QPE [número], [nome], CASR.
 
 Conta esta situação desde 1 de Outubro de 2004. Transita para o ARQC desde a mesma data.
 
-1 de Outubro de 2004. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Victor Manuel Lourenço Morato, MGEN/PILAV.
+1 de Outubro de 2004. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

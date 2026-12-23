@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ O novo Museu Municipal de Vila Franca de Xira estabelece um programa polinuclead
 
 1 - O Museu Municipal de Vila Franca de Xira, também designado por MMVFX, foi criado por deliberação de Câmara de 30 de Dezembro de 1949 e abriu ao público em 7 de Julho de 1951.
 
-2 - É um museu polinucleado e descentralizado no território do município de Vila Franca de Xira e detém os seguintes núcleos museológicos: Núcleo Sede; Núcleo Barco Varino Liberdade; Núcleo do Mártir Santo; Núcleo de Alverca; Núcleo das Reservas Museológicas/Palácio do Sobralinho.
+2 - É um museu polinucleado e descentralizado no território do município de Vila Franca de Xira e detém os seguintes núcleos museológicos: Núcleo Sede; Núcleo Barco [nome]; Núcleo do Mártir Santo; Núcleo de Alverca; Núcleo das Reservas Museológicas/Palácio do Sobralinho.
 
 3 - Tem em desenvolvimento projectos para os futuros núcleos museológicos que se enunciam:
 
@@ -190,15 +192,15 @@ e) Outros núcleos museológicos a criar consoante a programação museológica.
 
 ###### Artigo 2.º — Localização
 
-1 - O Núcleo Sede do MMVFX situa-se na Rua de Serpa Pinto, 65, 2600-263 Vila Franca de Xira, telefone: 263280350, fax: 263280351, e-mail: museumunicipalgcm-vfxira.pt, sítio na web: www//museumunicipalvfxira.org.
+1 - O Núcleo Sede do MMVFX situa-se na Rua de Serpa Pinto, 65, 2600-263 Vila Franca de Xira, telefone: [número], fax: [número], e-mail: museumunicipalgcm-vfxira.pt, sítio na web: www//museumunicipalvfxira.org.
 
-2 - O Núcleo Barco Varino Liberdade do MMVFX situa-se no Cais de Vila Franca de Xira; telefone: 263280350.
+2 - O Núcleo Barco [nome] situa-se no Cais de Vila Franca de Xira; telefone: [número].
 
-3 - O Núcleo do Mártir do Santo do MMVFX localiza-se na Rua do Dr. Miguel Bombarda, Igreja do Mártir Santo São Sebastião, 2600 Vila Franca de Xira; telefone: 263285621.
+3 - O Núcleo do Mártir do Santo do MMVFX localiza-se na Rua do Dr. Miguel Bombarda, Igreja do Mártir Santo São Sebastião, 2600 Vila Franca de Xira; telefone: [número].
 
-4 - O Núcleo de Alverca do MMVFX situa-se na Praça de João Mantas, 2615-101 Alverca do Ribatejo; telefone: 219580451.
+4 - O Núcleo de Alverca do MMVFX situa-se na Praça de João Mantas, 2615-101 Alverca do Ribatejo; telefone: [número].
 
-5 - O Núcleo das Reservas Museológicas do MMVFX situa-se no Palácio do Sobralinho, 2615 Sobralinho; telefone: 219512000.
+5 - O Núcleo das Reservas Museológicas do MMVFX situa-se no Palácio do Sobralinho, 2615 Sobralinho; telefone: [número].
 
 ###### Artigo 3.º — Enquadramento orgânico
 
@@ -248,17 +250,17 @@ p) Estudar, salvaguardar e divulgar todas as colecções museológicas do MMVFX,
 
 q) Estabelecer parcerias com outras instituições tendo em vista o apoio e a colaboração na salvaguarda, estudo e divulgação do património cultural móvel e imóvel, sobretudo do património religioso, através das paróquias do concelho, igreja, militar, colectividades particulares e outras instituições;
 
-r) Divulgar o património histórico e cultural do MMVFX aos diferentes públicos através de exposições de longa duração e temporárias, edições do Museu: catálogos, roteiros de colecções museológicas, colecção de património local, revista Boletim Cultural Cira, sítio na Internet e outros meios a criar;
+r) Divulgar o património histórico e cultural do MMVFX aos diferentes públicos através de exposições de longa duração e temporárias, edições do Museu: catálogos, roteiros de colecções museológicas, colecção de património local, revista Boletim [nome], sítio na Internet e outros meios a criar;
 
 s) Captar e diversificar o maior número de públicos para o Museu;
 
-t) Apoiar, sempre que exista possibilidade, a criação, organização e consolidação de novos núcleos museológicos do MMVFX, ou outros museus da autarquia e muito especificamente o Museu do Neo-Realismo, ou os que existem ao momento de outras tutelas e com parcerias com o MMVFX, como o Museu de Alhandra Casa Museu Dr. Sousa Martins, Casa Museu Mário Coelho, ou os museus a criar na região, ajudando a difundir as boas práticas museológicas.
+t) Apoiar, sempre que exista possibilidade, a criação, organização e consolidação de novos núcleos museológicos do MMVFX, ou outros museus da autarquia e muito especificamente o Museu do Neo-Realismo, ou os que existem ao momento de outras tutelas e com parcerias com o MMVFX, como o Museu de Alhandra Casa Museu Dr. Sousa Martins, Casa Museu Mário [nome], ou os museus a criar na região, ajudando a difundir as boas práticas museológicas.
 
 ###### Artigo 6.º — Colecções
 
 1 - O acervo patrimonial do MMVFX é constituído pelas colecções representativas da história e património cultural da região. Algumas colecções remontam ao antigo Museu-Biblioteca Dr. Vidal Baptista, sendo a maior parte fruto de programas de investigação e recolha, coordenados pelo MMVFX após a sua reabertura ao público, em 1985, já no âmbito da nova orientação programática.
 
-2 - As colecções distribuem-se pelas seguintes temáticas: arqueologia; instrumentos musicais; fotografia; desenho; escultura; etnografia; gravura; documentos; cerâmica; pintura; cartazes; cartazes tauromáquicos; desenhos de Júlio Goes, aguarelas de Júlio Goes, numismática, medalhista, antoniana e Núcleo de Alverca (v. "Política de incorporações do MMVFX - 1 - Colecções").
+2 - As colecções distribuem-se pelas seguintes temáticas: arqueologia; instrumentos musicais; fotografia; desenho; escultura; etnografia; gravura; documentos; cerâmica; pintura; cartazes; cartazes tauromáquicos; desenhos de [nome], aguarelas de [nome], numismática, medalhista, antoniana e Núcleo de Alverca (v. "Política de incorporações do MMVFX - 1 - Colecções").
 
 ### CAPÍTULO II — Orgânica do serviço
 
@@ -280,7 +282,7 @@ a) Direcção - o Museu tem um director, equiparado a chefe de divisão, nomeado
 
 b) A DPM estrutura-se em dois sectores: o Sector de Património e o Sector de Museus;
 
-c) O Sector de Museus tem a seu cargo a gestão dos museus da CMVFX e os museus que estabeleceram parcerias para funcionamento conjunto com a autarquia de Vila Franca de Xira, nomeadamente a Casa Museu Dr. Sousa Martins, em Alhandra, e a Casa Museu Mário Coelho, em Vila Franca de Xira, bem como outras parcerias que venham a criar-se;
+c) O Sector de Museus tem a seu cargo a gestão dos museus da CMVFX e os museus que estabeleceram parcerias para funcionamento conjunto com a autarquia de Vila Franca de Xira, nomeadamente a Casa Museu Dr. Sousa Martins, em Alhandra, e a Casa Museu Mário [nome], em Vila Franca de Xira, bem como outras parcerias que venham a criar-se;
 
 d) O Sector de Museus subdivide-se nas seguintes áreas: investigação; documentação; conservação; exposições; edições; educação e divulgação;
 
@@ -292,7 +294,7 @@ g) A conservação considera a conservação preventiva das colecções museoló
 
 h) As exposições são a forma privilegiada de divulgar as colecções museológicas aos diferentes públicos e incluem as exposições de longa duração, as temporárias e as itinerantes;
 
-i) As edições do Museu Municipal são a revista Boletim Cultural Cira, a colecção património local, os catálogos das exposições de longa duração e temporárias, os roteiros de colecções, as monografias históricas ou de salvaguarda de património de projectos específicos, os roteiros de colecções e museus e os folhetos;
+i) As edições do Museu Municipal são a revista Boletim [nome], a colecção património local, os catálogos das exposições de longa duração e temporárias, os roteiros de colecções, as monografias históricas ou de salvaguarda de património de projectos específicos, os roteiros de colecções e museus e os folhetos;
 
 j) A educação corresponde ao Serviço Educativo do MMVFX, que desenvolve e aplica o programa educativo "O Museu oferece" (dedicado exclusivamente aos públicos infanto-juvenis e seniores), os planos educativos das exposições de longa duração, temporárias e itinerantes, a dinamização das oficinas educativas do MMVFX, a conservação das maletas pedagógicas existentes ou a apresentação de novas e outros projectos específicos preparados em conjunto com agentes educativos externos ao Museu;
 
@@ -304,7 +306,7 @@ m) Estudo, promoção e preservação do património arqueológico concelhio. Co
 
 n) Serviço Administrativo e Secretariado - este serviço efectua o secretariado da direcção do Museu e apoia as diversas actividades de carácter administrativo desenvolvidas pela DPM em articulação com os Serviços Administrativos do DCTAE e da autarquia, nomeadamente a gestão de comunicação telefónica, fax e e-mail, preparação do correio interno para despacho superior, tratamento, recepção e envio de correspondência, organização do arquivo corrente de documentação e a sua tramitação. Superintendem os serviços de recepção e vigilância dos diferentes núcleos museológicos e museus agregados e organizam a gestão financeira e contabilística das lojas do Museu em articulação com o Serviço de Contabilidade e Tesouraria da CMVFX;
 
-o) Serviços de Vigilância e Recepção - constituem-se pelo conjunto de vigilantes/recepcionistas do MMVFX em todos os seus núcleos museológicos e museus agregados de propriedade não autárquica (Casa Dr. Sousa Martins - Museu de Alhandra e Casa Museu Mário Coelho). São responsáveis pelo atendimento ao público quer no acesso à instituição quer à loja do Museu, bem como também pelo atendimento telefónico. Têm por missão assegurar a integridade das colecções museológicas e de todo o património exposto, evitando actos de vandalismo e garantindo por parte dos visitantes o cumprimento das normas regulamentares do Museu. Têm a seu cargo o zelo pelo bom funcionamento dos sistemas de segurança do espaço: alarmes anti-intrusão, anti-incêndio e sistema de videovigilância;
+o) Serviços de Vigilância e Recepção - constituem-se pelo conjunto de vigilantes/recepcionistas do MMVFX em todos os seus núcleos museológicos e museus agregados de propriedade não autárquica (Casa Dr. Sousa Martins - Museu de Alhandra e Casa Museu Mário [nome]). São responsáveis pelo atendimento ao público quer no acesso à instituição quer à loja do Museu, bem como também pelo atendimento telefónico. Têm por missão assegurar a integridade das colecções museológicas e de todo o património exposto, evitando actos de vandalismo e garantindo por parte dos visitantes o cumprimento das normas regulamentares do Museu. Têm a seu cargo o zelo pelo bom funcionamento dos sistemas de segurança do espaço: alarmes anti-intrusão, anti-incêndio e sistema de videovigilância;
 
 p) Serviços de Limpeza - a limpeza e manutenção dos diferentes espaços do Museu são garantidas por pessoal adequado, recorrendo aos serviços de empresas especializadas e certificadas, que zelam para que os diferentes espaços se mantenham correctamente limpos e arrumados.
 
@@ -372,7 +374,7 @@ c) Os respectivos núcleos museológicos encerram alternadamente 15 dias no mês
 
 d) O horário de abertura ao público está afixado no exterior dos núcleos do MMVFX;
 
-e) O Núcleo Barco Varino Liberdade funciona no período do ano e horário que se indicam: todos os dias, excepto nos feriados referidos na alínea b) deste artigo, entre 1 de Maio e 31 de Outubro, entre as 9 horas e 30 minutos e as 17 horas e consoante as marés;
+e) O Núcleo Barco [nome] funciona no período do ano e horário que se indicam: todos os dias, excepto nos feriados referidos na alínea b) deste artigo, entre 1 de Maio e 31 de Outubro, entre as 9 horas e 30 minutos e as 17 horas e consoante as marés;
 
 f) O horário dos Serviços Administrativos é de segunda-feira a sexta-feira, das 9 horas e 30 minutos às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos, incluindo os prestados no Núcleo das Reservas no Palácio do Sobralinho;
 
@@ -394,7 +396,7 @@ i) Os horários dos funcionários do Museu são estipulados de acordo com as reg
 
 ###### Artigo 17.º — Ingresso
 
-1 - O ingresso nos núcleos do MMVFX é gratuito, excepto nas visitas efectuadas ao Núcleo Barco Varino Liberdade, encontrando-se a tabela de preços definida no regulamento e tabela de taxas, tarifas e licenças da CMVFX (v. n.º 2 do artigo 44.º do presente regulamento).
+1 - O ingresso nos núcleos do MMVFX é gratuito, excepto nas visitas efectuadas ao Núcleo Barco [nome], encontrando-se a tabela de preços definida no regulamento e tabela de taxas, tarifas e licenças da CMVFX (v. n.º 2 do artigo 44.º do presente regulamento).
 
 2 - A fixação do valor de ingresso é da responsabilidade da CMVFX.
 
@@ -408,7 +410,7 @@ i) Os horários dos funcionários do Museu são estipulados de acordo com as reg
 
 ###### Artigo 19.º — Acolhimento ao público
 
-1 - A recepção e o acolhimento são feitos nas recepções dos núcleos museológicos, excepto no Barco Varino Liberdade, que é feita no cais de embarque, no rio Tejo, em Vila Franca de Xira.
+1 - A recepção e o acolhimento são feitos nas recepções dos núcleos museológicos, excepto no Barco [nome], que é feita no cais de embarque, no rio Tejo, em Vila Franca de Xira.
 
 2 - Na recepção dos núcleos do MMVFX existem em permanência o livro de honra e sugestões e também o de reclamações. O Centro de Documentação disponibiliza aos seus utentes uma caixa de sugestões e reclamações, com fichas que contribuem para a melhoria dos serviços.
 
@@ -436,11 +438,11 @@ g) Usar telemóveis durante as visitas, quer para manter conversação quer para
 
 2 - Em outras situações de visitas guiadas efectuadas pelos serviços educativos do MMVFX é necessário o cumprimento das seguintes regras:
 
-a) A visita ao Barco Varino Liberdade para os alunos das escolas implica obrigatoriamente o uso dos coletes salva-vidas;
+a) A visita ao Barco [nome] para os alunos das escolas implica obrigatoriamente o uso dos coletes salva-vidas;
 
 b) Nas visitas guiadas ao património do concelho para alunos das escolas efectuadas pelos autocarros camarários é obrigatório o uso do cinto de segurança e não é permitido comer e beber dentro dos mesmos;
 
-c) O número máximo de passageiros por cada visita no Barco Varino Liberdade é de 40 pessoas;
+c) O número máximo de passageiros por cada visita no Barco [nome] é de 40 pessoas;
 
 d) Nas visitas guiadas pelo serviço educativo do Museu, às exposições do MMVFX ou ao património concelhio não é aconselhável que o número de visitantes por grupo exceda os 30 elementos;
 
@@ -738,9 +740,9 @@ A oficina de cerâmica - precedida de uma visita guiada temática (Pré-Históri
 
 A oficina de azulejaria (pintura de azulejo) - poderá ser antecedida por uma visita guiada (percurso pedestre) pela azulejaria da cidade de Vila Franca de Xira ou uma apresentação multimedia sobre azulejaria;
 
-A oficina de pintura - actividade baseada em espólio de artes plásticas exposto no Museu, composição pictórica do pintor João Ribeiro da recepção do Museu.
+A oficina de pintura - actividade baseada em espólio de artes plásticas exposto no Museu, composição pictórica do pintor [nome] da recepção do Museu.
 
-c) Núcleo Barco Varino Liberdade - embarcação tradicional do rio Tejo recuperada pela autarquia. Permite o contacto com o património náutico e natural. Os percursos fluviais no Barco Varino Liberdade são também guiados e devido às condições climatéricas ocorrem anualmente de Maio a Outubro. Os números mínimo e máximo de participantes são entre 20 e 40.
+c) Núcleo Barco [nome] - embarcação tradicional do rio Tejo recuperada pela autarquia. Permite o contacto com o património náutico e natural. Os percursos fluviais no Barco [nome] são também guiados e devido às condições climatéricas ocorrem anualmente de Maio a Outubro. Os números mínimo e máximo de participantes são entre 20 e 40.
 
 d) Núcleo do Mártir Santo - exposição: "Arte e devoção - Formas e olhares". Apresenta de uma forma rotativa as colecções de arte sacra e antoniana do Museu, o património sacro das igrejas do concelho e um pequeno apontamento histórico-arqueológico do local. Possibilita visitas guiadas à exposição, com animação musical e temáticas sobre a conservação e o restauro do espólio exposto. Oficinas educativas - acções de sensibilização para a valorização e protecção do património através de uma pequena oficina de restauro onde se desenvolverão trabalhos de restauro em objectos danificados. Oficina educativa. Teatro de fantoches.
 
@@ -784,7 +786,7 @@ Considerando a importância da comunicação social para a divulgação das acti
 
 ###### Artigo 42.º — Outros museus
 
-O MMVFX colabora com outros museus do concelho de Vila Franca de Xira, nomeadamente com o Museu de Alhandra - Casa Museu Dr. Sousa Martins (MA/CDSM) (protocolo de colaboração entre a CMVFX e a freguesia de Alhandra, de 20 de Outubro de 2004) e a Casa Museu Mário Coelho, sediada em Vila Franca de Xira (protocolo entre a CMVFX, a Junta de Freguesia de Vila Franca de Xira e Mário Coelho Luís, de 23 de Outubro de 2000, e protocolo entre a CMVFX e Mário Coelho, de Julho de 2002).
+O MMVFX colabora com outros museus do concelho de Vila Franca de Xira, nomeadamente com o Museu de Alhandra - Casa Museu Dr. Sousa Martins (MA/CDSM) (protocolo de colaboração entre a CMVFX e a freguesia de Alhandra, de 20 de Outubro de 2004) e a Casa Museu Mário [nome], sediada em Vila Franca de Xira (protocolo entre a CMVFX, a Junta de Freguesia de Vila Franca de [nome], de 23 de Outubro de 2000, e protocolo entre a CMVFX e [nome], de Julho de 2002).
 
 ###### Artigo 43.º — Voluntariado
 

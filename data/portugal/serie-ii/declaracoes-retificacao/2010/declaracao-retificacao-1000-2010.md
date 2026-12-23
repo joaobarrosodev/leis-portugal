@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1000/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8777/2010, inserto no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, referente à alteração do posicionamento remuneratório regra, na tabela publicada não deveria constar: «Filipe Antunes Costa - coordenador técnico - entre a 1.ª e a 2.ª - entre 14 e 17 - 1201,48 - 3.ª - 20 - 1458,94».
+Por ter sido publicado com inexactidão o aviso n.º 8777/2010, inserto no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, referente à alteração do posicionamento remuneratório regra, na tabela publicada não deveria constar: «[nome] - coordenador técnico - entre a 1.ª e a 2.ª - entre 14 e 17 - 1201,48 - 3.ª - 20 - 1458,94».
 
 3 de Maio de 2010. - O Vereador, com competências delegadas, Manuel de Jesus Martins.
 

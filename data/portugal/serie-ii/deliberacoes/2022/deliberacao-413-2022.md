@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181453974:por
 title: Deliberação n.º 413/2022
 short_title: null
-summary: Designação da mestre Margarida Maria Santos Soares da Rocha Gariso, em comissão de serviço pelo período de três anos,
-  renovável, no cargo de delegada distrital de Aveiro
+summary: Designação da mestre [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de delegada distrital
+  de Aveiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Pelo [Aviso n.º 15611/2021](https://diariodarepublica.pt/dr/detalhe/aviso/15611-2021-169832455), de 19 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202108/0443, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Delegado/a Distrital de Aveiro da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a mestre Margarida Maria Santos Soares da Rocha Gariso, em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital de Aveiro da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a mestre [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital de Aveiro da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes; a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -111,42 +113,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Margarida Maria Santos Soares da Rocha Gariso
-
-Data de nascimento: [data]
-
-II - Formação Académica
-
-Pós-Gradução em Coordenador Municipal de Proteção Civil, promovido pelo Instituto Superior de Ciência da Informação e da Administração, concluída em 2020.
-
-Mestrado em Gestão Pública pela Universidade de Aveiro, concluído em 2007.
-
-Licenciatura em Direito pela Universidade Portucalense, concluída em 1991.
-
-III - Formação Profissional
-
-Curso Inovação Estratégica e Inteligência Competitiva, promovido pelo Instituto Nacional de Administração, realizado 2014.
-
-Curso de Alta Direção em Administração Pública, promovido pelo Instituto Nacional de Administração, realizado em 2009.
-
-Curso Programa de Formação em Gestão Pública, promovido pelo Instituto Nacional de Administração, realizado em 2007.
-
-Curso de Estudos Avançados em Gestão Pública - Curso Padre António Vieira - realizado pelo Instituto Nacional de Administração Pública em 2001/2002.
-
-Frequência de Pós-Graduação em Direito Administrativo e Administração Pública, ano letivo 1996/1997, promovido pelo Instituto Superior de Tecnologia Empresarial.
-
-Curso de Engenharia da Qualidade, realizado em 1993/94, pelo CEQUAL, Centro de Formação Profissional para a Qualidade.
-
-IV - Experiência profissional:
-
-Chefe de Departamento da Delegação Distrital de Aveiro, do Instituto da Mobilidade e dos Transportes, I. P., desde janeiro de 2008.
-
-Chefe de Divisão da Delegação Distrital de Aveiro, da extinta Direção Geral de Viação, desde dezembro de 2006.
-
-No dia 1 de agosto de 2002, ingressa nos quadros da Direção Geral da Administração Pública, na carreira de técnica superior, após conclusão do Curso de Estudos Avançados em Gestão Pública, (Curso Padre António Vieira - 2001/2002) realizado pelo Instituto Nacional de Administração Pública, ao abrigo do disposto no [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de abril.
-
-1990/1997 - Responsável pelo Serviço de Gestão da Qualidade, em diversas empresas de transformação de produtos de cortiça, sediadas no concelho de Santa Maria da Feira, do distrito de Aveiro.
+[…]
 
 315116247

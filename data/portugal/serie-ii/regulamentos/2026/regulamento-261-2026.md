@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,11 +133,11 @@ O presente Regulamento estabelece as normas de funcionamento, utilização e ace
 
 a) Piso -1 - Setor Infantil e Juvenil; Ludoteca; Bebeteca; Espaços de Leitura, Exposições e Ateliês e Empréstimo Domiciliário;
 
-b) Piso 0 - Receção e Atendimento; Empréstimo Domiciliário; Leitura de Periódicos; Quiosque de Autoempréstimo e Autodevolução;
+b) Piso 0 - Receção e Atendimento; Empréstimo Domiciliário; Leitura de Periódicos; Quiosque de [nome];
 
 c) Piso 1 - Setor de Adultos; Multimédia e Empréstimo Domiciliário;
 
-d) Piso 2 - Bedeteca; Fanzineteca; Espaço Júnior e Empréstimo Domiciliário.
+d) Piso 2 - Bedeteca; Fanzineteca; Espaço [nome].
 
 3 - A Biblioteca disponibiliza duzentos e dezassete lugares sentados para leitura, consulta e utilização de equipamentos informáticos e audiovisuais.
 
@@ -355,7 +357,7 @@ h) Obras esgotadas;
 
 i) Obras de consulta local;
 
-j) Obras do Fundo Piteira Santos.
+j) Obras do Fundo [nome].
 
 2 - As publicações periódicas e outros documentos similares são passíveis de empréstimo trinta dias após a sua publicação, de acordo com avaliação a efetuar pelo Bibliotecário responsável.
 

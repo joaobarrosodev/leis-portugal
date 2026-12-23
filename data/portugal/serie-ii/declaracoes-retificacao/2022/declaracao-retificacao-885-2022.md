@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «Presidente:
 
-Doutor Pedro Manuel Alves Patrício da Silva, presidente do Departamento de Física do Instituto Superior de Engenharia de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.»
+Doutor [nome], presidente do Departamento de Física do Instituto Superior de Engenharia de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
 «Presidente:
 
-Doutora Catarina Marques Mendes Almeida da Rosa Leal, presidente do Departamento de Física do Instituto Superior de Engenharia de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.»
+Doutora [nome], presidente do Departamento de Física do Instituto Superior de Engenharia de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.»
 
 11 de outubro de 2022. - O Vice-Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

@@ -4,7 +4,7 @@ id: pt:dre:1631870:por
 title: Deliberação n.º 214/2011
 short_title: null
 summary: Declara-se nulo o acto que autorizou a licença sem vencimento para acompanhamento do cônjuge, concedida em 28 de
-  Janeiro de 2010, sobre requerimento da enfermeira graduada Patrícia Alexandra Silva Dias
+  Janeiro de 2010, sobre requerimento da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 214/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 30 de Dezembro de 2010, com fundamento nas alíneas c) do n.º 2 do artigo 133.º e artigo 134.º, n.º 1 e 2 do Código do Procedimento Administrativo, declara-se nulo o acto que autorizou a licença sem vencimento para acompanhamento do cônjuge, concedida em 28 de Janeiro de 2010, sobre requerimento da Enfermeira Graduada Patrícia Alexandra Silva Dias, conforme publicação no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro de 2010.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 30 de Dezembro de 2010, com fundamento nas alíneas c) do n.º 2 do artigo 133.º e artigo 134.º, n.º 1 e 2 do Código do Procedimento Administrativo, declara-se nulo o acto que autorizou a licença sem vencimento para acompanhamento do cônjuge, concedida em 28 de Janeiro de 2010, sobre requerimento da Enfermeira [nome], conforme publicação no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro de 2010.
 
 10 de Janeiro de 2011. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

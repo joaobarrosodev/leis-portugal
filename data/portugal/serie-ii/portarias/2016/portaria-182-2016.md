@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74767021:por
 title: Portaria n.º 182/2016
 short_title: null
-summary: Abate ao efetivo do Navio de Guerra NRP Afonso Cerqueira
+summary: Abate ao efetivo do Navio de Guerra NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Portaria n.º 182/2016
 
-O NRP Afonso Cerqueira é uma corveta construída nos estaleiros da Empresa Nacional Bazan de Construcciones Navales Militares, em Cartagena - Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 28 de junho de 1978. O navio passou ao estado de desarmamento em 13 de fevereiro de 2015, para iniciar o seu processo de abate ao efetivo dos navios de guerra. Estão agora criadas as condições para se concretizar o seu abate.
+O NRP [nome] é uma corveta construída nos estaleiros da Empresa Nacional [nome], em Cartagena - Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 28 de junho de 1978. O navio passou ao estado de desarmamento em 13 de fevereiro de 2015, para iniciar o seu processo de abate ao efetivo dos navios de guerra. Estão agora criadas as condições para se concretizar o seu abate.
 
-Assim, ao abrigo do disposto no n.º 7 do artigo 140.º do [Decreto Regulamentar n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2015-69920322), de 31 de julho, alterado pelo [Decreto Regulamentar n.º 1/2016](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2016-74526739), de 24 de maio, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efetivo dos navios de guerra o NRP Afonso Cerqueira, a partir de 9 de junho de 2016.
+Assim, ao abrigo do disposto no n.º 7 do artigo 140.º do [Decreto Regulamentar n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2015-69920322), de 31 de julho, alterado pelo [Decreto Regulamentar n.º 1/2016](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2016-74526739), de 24 de maio, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efetivo dos navios de guerra o NRP [nome], a partir de 9 de junho de 2016.
 
 7 de junho de 2016. - O Ministro da Defesa Nacional, José Alberto de Azeredo Ferreira Lopes.
 

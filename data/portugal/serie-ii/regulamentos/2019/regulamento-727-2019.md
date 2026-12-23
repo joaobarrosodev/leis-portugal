@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Estava em vigor, até então, o Decreto 48770 de 18 de dezembro do 1968, e que a
 
 A respeito da construção e polícia de Cemitérios regem também as normas, ainda vigentes, do Decreto 44220 de 3 de março de 1962.
 
-Nestes termos, considera-se que o presente regulamento constitui um documento administrativo fundamental para se estabelecer as regras do funcionamento do Cemitério e da Capela Mortuária de Vilarinho.
+Nestes termos, considera-se que o presente regulamento constitui um documento administrativo fundamental para se estabelecer as regras do funcionamento do Cemitério e da [nome].
 
 O presente regulamento tem por lei habilitante o disposto no artigo 241.º da Constituição da República Portuguesa, a alínea h) do n.º 1 do artigo 16.º, a alínea f) do n.º 1 do artigo 9.º e e a alínea d) do n.º 1 do artigo 23.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, o [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106) de 30 de dezembro, na sua atual redação, e o Decreto 48770 de 18 de dezembro de 1968, em tudo o que não contrarie este último diploma legal.
 

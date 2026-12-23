@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1611073:por
 title: Deliberação n.º 863/2012
 short_title: null
-summary: Delegação de competências na mestre Madalena Fernanda Martins Pereira de Fortunato, diretora executiva do Centro
-  de Educação e Desenvolvimento de António Aurélio Costa Ferreira e no licenciado Manuel António Ramalho Ventura, diretor
-  executivo do Centro de Educação e Desenvolvimento de D. Maria Pia
+summary: Delegação de competências na mestre [nome], diretora executiva do Centro de Educação e Desenvolvimento de [nome]
+  e no licenciado [nome], diretor executivo do Centro de Educação e Desenvolvimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +125,7 @@ validation:
 
 # Deliberação n.º 863/2012
 
-Em reunião de 31 de maio de 2012, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, conjugado com a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, alterada e republicada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, deliberou delegar, sem faculdade de subdelegação, na mestre Madalena Fernanda Martins Pereira de Fortunato, Diretora Executiva do Centro de Educação e Desenvolvimento de António Aurélio da Costa Ferreira, e no licenciado Manuel António Ramalho Ventura, Diretor Executivo de Centro de Educação e Desenvolvimento de D. Maria Pia, as seguintes competências:
+Em reunião de 31 de maio de 2012, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, conjugado com a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, alterada e republicada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, deliberou delegar, sem faculdade de subdelegação, na mestre [nome], Diretora Executiva do Centro de Educação e Desenvolvimento de [nome], e no licenciado [nome], Diretor Executivo de Centro de Educação e Desenvolvimento de [nome], as seguintes competências:
 
 1 - No âmbito da gestão administrativa:
 
@@ -178,7 +179,7 @@ Em reunião de 31 de maio de 2012, o Conselho Diretivo da Casa Pia de Lisboa, I.
 
 1.5 - Assinar toda a correspondência de mero expediente, necessária ao normal funcionamento dos serviços, com ressalva da que for dirigida a instâncias hierarquicamente superiores e aos órgãos de soberania.
 
-Declaram-se ratificados todos os atos entretanto praticados pelos Diretores Executivos dos Centros de Educação e Desenvolvimento da CPL, I. P., António Aurélio da Costa Ferreira e D. Maria Pia, desde, respetivamente, 21 de maio e 1 de junho de 2012, que se incluam no âmbito desta delegação de competências.
+Declaram-se ratificados todos os atos entretanto praticados pelos Diretores Executivos dos Centros de Educação e Desenvolvimento da CPL, I. P., [nome], desde, respetivamente, 21 de maio e 1 de junho de 2012, que se incluam no âmbito desta delegação de competências.
 
 4 de junho de 2012. - O Diretor de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

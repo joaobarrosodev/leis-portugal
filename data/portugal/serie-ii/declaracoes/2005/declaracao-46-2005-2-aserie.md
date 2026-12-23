@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,8 +93,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2048541:por
-  label: Confirmado o estatuto de utilidade pública da Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud,
-    pelo DESP.3293/2013.01.03.2013.SEPCM-PCM, DR.IIS [43] de 01.03.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome] e Dr. [nome], pelo DESP.3293/2013.01.03.2013.SEPCM-PCM,
+    DR.IIS [43] de 01.03.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/3293-2013-2048541
   date: '2013-03-01'
 - type: amended_by
@@ -103,8 +105,8 @@ relationships:
   date: '2013-03-07'
 - type: amended_by
   target: pt:dre:116996389:por
-  label: Renovado o estatuto de utilidade pública da Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud
-    pelo(a) Despacho n.º 10607/2018 - Diário da República n.º 221/2018, Série II de 2018-11-16
+  label: Renovado o estatuto de utilidade pública da Fundação [nome] e Dr. [nome] pelo(a) Despacho n.º 10607/2018 - Diário
+    da República n.º 221/2018, Série II de 2018-11-16
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/10607-2018-116996389
   date: '2018-11-16'
 - type: amended_by
@@ -135,13 +137,13 @@ validation:
 
 Declaração n.º 46/2005 (2.ª série). - Em cumprimento do disposto no n.º 2 do artigo 6.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, torna-se público que, no uso da competência que lhe foi delegada pelo despacho n.º 3503/2005, do Primeiro-Ministro, publicado no Diário da República, 2.ª série, n.º 34, de 17 de Fevereiro de 2005, o Ministro Adjunto do Primeiro-Ministro, por despacho de 18 de Fevereiro de 2005, declarou, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, a utilidade pública das seguintes entidades:
 
-Albi Sport Clube, com sede em Castelo Branco;
+[nome], com sede em Castelo Branco;
 
 Associação Cultural, Recreativa e Desportiva de Moselos, com sede em Moselos, Paredes de Coura;
 
 Associação Cultural, Recreativa e Desportiva Melgaço Radical, com sede em Melgaço;
 
-Associação Humanitária dos Bombeiros Voluntários de Marvão, com sede em Outeiros, Marvão;
+Associação Humanitária dos Bombeiros Voluntários [nome], com sede em Outeiros, Marvão;
 
 Associação dos Moradores da Portela, com sede em Portela, Loures;
 
@@ -157,7 +159,7 @@ Associação Pró-Água Recreativa e Cultural da Raiva, com sede em Raiva, Caste
 
 Associação Promotora do Museu do Neo-Realismo, com sede em Vila Franca de Xira;
 
-Associação Recreativa da Banda Marcial Ribeiradiense, com sede Ribeiradio, Oliveira de Frades;
+Associação Recreativa da Banda [nome], com sede Ribeiradio, Oliveira de Frades;
 
 Associação dos Viajantes e Técnicos de Vendas de Guimarães, com sede em Guimarães;
 
@@ -171,9 +173,9 @@ Clube Naval de Leça, com sede em Leça da Palmeira, Matosinhos;
 
 FAPAG - Federação das Associações de Pais do Concelho de Gondomar, com sede em São Cosme, Gondomar;
 
-Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud, com sede em Lisboa;
+Fundação [nome] e Dr. [nome], com sede em Lisboa;
 
-Fundação João Carpinteiro, com sede em Elvas;
+Fundação [nome], com sede em Elvas;
 
 Fundação Portugal Telecom, com sede em Lisboa;
 

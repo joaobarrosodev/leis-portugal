@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Nos termos dos n.os 2 e 6 do artigo 21.º dos Estatutos do ICP - Autoridade Naci
 
 A resolução n.º 59/2006 (2.ª série), de 21 de Junho, procedeu à nomeação, em bloco, de quatro dos cinco membros do conselho de administração do ICP-ANACOM, ao abrigo do artigo 21.º dos respectivos Estatutos.
 
-A vogal do conselho de administração do ICP-ANACOM, Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury, foi nomeada através da resolução n.º 96/2004 (2.ª série), de 28 de Setembro, tendo o seu mandato terminado no passado mês de Setembro.
+A vogal do conselho de administração do ICP-ANACOM, Dr.ª [nome], foi nomeada através da resolução n.º 96/2004 (2.ª série), de 28 de Setembro, tendo o seu mandato terminado no passado mês de Setembro.
 
 Assim, encontrando-se vago o lugar de vogal do conselho de administração do ICP-ANACOM, torna-se necessário nomear o novo membro para o referido conselho.
 
@@ -102,7 +104,7 @@ Assim:
 
 Nos termos dos n.os 2 e 6 do artigo 21.º dos Estatutos do ICP - Autoridade Nacional de Comunicações, aprovados pelo [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Dr. Filipe Alberto da Boa Baptista para o cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Dr. [nome] para o cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

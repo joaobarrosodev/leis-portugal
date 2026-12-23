@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 285/2006 - AP. - Por deliberação do conselho de administração de 26 de Janeiro de 2006:
 
-Maria Idalina Fernandes Coelho Vieira, Maria Judite Costa, Maria da Conceição Gonçalves Magalhães, João de Deus Martins Costa, Armindo Augusto Pereira Rodrigues, Maria Zulmira Teixeira Von Doellinger, Paula Cristina Mendes Pinto e Manuel Jorge Ribeiro Teixeira - nomeados definitivamente na categoria de assistente administrativo especialista, da carreira administrativa, escalão 4, índice 316, e escalão 1, índice 269, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados definitivamente na categoria de assistente administrativo especialista, da carreira administrativa, escalão 4, índice 316, e escalão 1, índice 269, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2006. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

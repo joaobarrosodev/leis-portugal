@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reuni
 
 Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, a seguinte competência:
 
-1 - No Chefe de Divisão de Contabilidade Financeira, Licenciado Carlos Manuel de Jesus Oliveira:
+1 - No Chefe de Divisão de Contabilidade Financeira, Licenciado [nome]:
 
 1.1 - Autorizar o pagamento de despesas que estejam devidamente autorizadas, desde que esteja assegurada a conformidade legal e a regularidade financeira;
 

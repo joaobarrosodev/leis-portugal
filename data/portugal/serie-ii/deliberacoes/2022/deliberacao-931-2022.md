@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Francisco Xavier Aurélio Brito, Assistente Hospitalar de Ortopedia, na Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
+[nome], Assistente Hospitalar de Ortopedia, na Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
 
-Nádia Sofia Romana Brito, Médica Interna de Formação Especifica de Medicina Geral e Familiar, na Kelly Services/Taviclínica em Tavira;
+[nome], Médica Interna de Formação Especifica de Medicina Geral e Familiar, na [nome]/Taviclínica em Tavira;
 
-Manuel António Valente Morgado, Enfermeiro, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita), em Beja;
+[nome], Enfermeiro, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita), em Beja;
 
-Gabriela Mesquita dos Reis, Médica Interna de Formação Especifica de Pediatria, na SerFísio em Braga;
+[nome], Médica Interna de Formação Especifica de Pediatria, na SerFísio em Braga;
 
-Gertrudes Maria Guerreiro Medeiro Garcia Fonseca, Enfermeira, no Laboratório Joaquim Chaves Saúde em Vila Verde de Ficalho;
+[nome], Enfermeira, no Laboratório Joaquim Chaves Saúde em Vila Verde de Ficalho;
 
-Maria de Jesus Rosa da Costa Lobo, Enfermeira, na Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo, S. A.;
+[nome], Enfermeira, na Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo, S. A.;
 
-Renato Alexandre Serra Coelho, Enfermeiro, na Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo, S. A.;
+[nome], Enfermeiro, na Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo, S. A.;
 
-Maria do Céu Seita Monge, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita), em Beja.
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita), em Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

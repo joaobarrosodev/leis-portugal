@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 810/2004. - Por deliberação de 3 de Novembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Ana Cristina Dias da Silva Paiva, enfermeira graduada - autorizada a exoneração com efeitos a partir de 6 de Novembro de 2003.
+[nome], enfermeira graduada - autorizada a exoneração com efeitos a partir de 6 de Novembro de 2003.
 
 6 de Maio de 2004. - Pelo Conselho de Administração, Paulo Martins.

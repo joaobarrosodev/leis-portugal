@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série n.º 31, de 13 de Fevereiro de 2009, [Despacho n.º 5199/2009](https://diariodarepublica.pt/dr/detalhe/despacho/5199-2009-1395224), pág. 6234, rectifica-se onde se lê:
 
-«Considerando que o licenciado António José Lucas Cardoso»
+«Considerando que o licenciado [nome]»
 
 Deve ler-se:
 
-«Considerando que o licenciado José António Martins Lucas Cardoso»
+«Considerando que o licenciado [nome]»
 
 13 de Fevereiro de 2009. - O Secretário-Geral-Adjunto, Vicente Martins.

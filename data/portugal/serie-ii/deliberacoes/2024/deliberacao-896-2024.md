@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917097:por
 title: Deliberação n.º 896/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de José Manuel Ribeiro Sequeira Salgueiro no cargo de chefe da Divisão de Gestão
-  Financeira da Agricultura e do Desenvolvimento Rural, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I.
-  P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Gestão Financeira da Agricultura e
+  do Desenvolvimento Rural, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição José Manuel Ribeiro Sequeira Salgueiro, no cargo de Chefe da Divisão de Gestão Financeira da Agricultura e do Desenvolvimento Rural.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Gestão Financeira da Agricultura e do Desenvolvimento Rural.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -126,46 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: José Manuel Ribeiro Sequeira Salgueiro;
-
-Idade: 52 anos;
-
-Naturalidade: Moçambique.
-
-2 - Habilitações literárias:
-
-1992/1995 - Bacharel em Contabilidade e Gestão de Pessoal, pelo Instituto Politécnico de Castelo Branco (IPCB);
-
-2000/2003 - Licenciado em Contabilidade e Gestão, pelo IPCB; Inscrito na Ordem dos Contabilistas Certificados, com o n.º 74688.
-
-3 - Experiência profissional:
-
-26/09/1995 a 02/04/1996 - Estágio na Direção Regional de Agricultura da Beira Interior (DRABI);
-
-01/05/1996 a 11/05/1997 - Na empresa Bandeira & Mendonça, L.da, sediada em Proença-a-Nova, funções na área da Contabilidade;
-
-12/05/1997 a 31/05/1998 - Na empresa Telepac - Serviços de Telecomunicações, S. A., sediada em Miraflores, Lisboa, funções de Técnico Administrativo, no departamento de Recursos Humanos;
-
-01/06/1998 a 31/01/2001 - Corpo Nacional da Guarda Florestal na Direção-Geral das Florestas;
-
-01/02/2001 a 12/12/2004 - Técnico de Administração na Divisão de Formação e Gestão de Recursos Humanos da DRABI;
-
-13/12/2004 a 18/09/2005 - Técnico de Administração na Divisão de Gestão Financeira e Controlo Orçamental da DRABI;
-
-19/09/2005 a 28/02/2007 - Responsável pela Secção de Património e Viaturas da DRABI;
-
-01/03/2007 a 31/12/2007 - Responsável pela Secção de Património e Viaturas da Direção Regional de Agricultura e Pescas do Centro (DRAP Centro);
-
-01/01/1998 a 18/12/2008 - Técnico de Administração na Divisão de Gestão Financeira e Patrimonial da DRAP Centro;
-
-19/12/2008 a 15/05/2014 - Técnico Superior na Divisão Financeira da DRAP Centro; Desde 16/05/2014 - Chefe de Divisão Financeira da DRAP Centro.
-
-4 - Formação profissional:
-
-Técnico de Programação e Análise; Regime Jurídico da Função Pública; Plano Oficial de Contabilidade Pública; Sistema de Normalização Contabilística; Código de Procedimento
-
-Administrativo; Regime de Férias, Faltas e Licenças; Gestão de Veículos do Estado; Código dos Contratos Públicos; vários cursos de formação na área de Técnico Oficial de Contas e de Informática.
+[…]
 
 317753568

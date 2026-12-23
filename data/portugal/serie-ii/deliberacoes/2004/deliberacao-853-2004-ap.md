@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,115 +86,115 @@ validation:
 
 Deliberação n.º 853/2004 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 15 de Janeiro de 2004, foram nomeados auxiliares de acção médica, escalão 1, com efeitos a partir de 1 de Janeiro de 2004:
 
-Alda Maria Ferreira Rodrigues.
+[nome].
 
-Ana Cristina Rolo Onofre.
+[nome].
 
-Ana Neves Castro.
+[nome].
 
-Ângela Maria Pinto Nogueira Teixeira.
+[nome].
 
-António Jorge Oliveira Cardoso.
+[nome].
 
-António José Pereira Cunha.
+[nome].
 
-Bruno Hélder Ferreira da Silva.
+[nome].
 
-Cármen de Lurdes Reis Pinto Azevedo Fonseca.
+[nome].
 
-Clarinda Conceição Oliveira Magalhães Neves.
+[nome].
 
-Crespim Gilberto Gomes Carvalho.
+[nome].
 
-Emanuela Rute Pereira da Silva.
+[nome].
 
-Emília Cardoso Silva Vieira.
+[nome].
 
-Emília dos Santos Sampaio.
+[nome].
 
-Ester de Fátima Meirinho Raro Rocha.
+[nome].
 
-Joaquim Jorge Neves Resende Almeida.
+[nome].
 
-José Carlos Rodrigues da Mota.
+[nome].
 
-José Manuel Pina.
+[nome].
 
-Laurinda Ribeiro Magalhães Robalo.
+[nome].
 
-Lucília Maria Pereira Custódio dos Santos.
+[nome].
 
-Luís Carlos da Silva Grabulho.
+[nome].
 
-Luís Carlos Ribeiro dos Santos.
+[nome].
 
-Manuel Costa Morais.
+[nome].
 
-Maria Adelaide Marques Barbosa Fernandes.
+[nome].
 
-Maria Adelina Silva Ferreira Pinho.
+[nome].
 
-Maria Alice Pereira da Silva.
+[nome].
 
-Maria Augusta Machado Silva Robalo.
+[nome].
 
-Maria Aurora Gomes Ferreira Nogueira.
+[nome].
 
-Maria Céu Espírito Santo Carvalho.
+[nome].
 
-Maria Dores Oliveira Santos.
+[nome].
 
-Maria Dulce Ferreira Fernandes Tavares.
+[nome].
 
-Maria Dulce Santos Silva.
+[nome].
 
-Maria Eugénia Pinto da Silva Santos.
+[nome].
 
-Maria Fátima Pinto.
+[nome].
 
-Maria Fátima Pinto Pereira da Silva.
+[nome].
 
-Maria Fátima Pires Rebelo.
+[nome].
 
-Maria Fátima Teomoteo Salgueiro Peixoto.
+[nome].
 
-Maria Guilhermina Gomes Pires Baptista.
+[nome].
 
-Maria Isabel Vasconcelos Correia.
+[nome].
 
-Maria La Salete Sousa Cunha Ribeiro.
+[nome].
 
-Maria Madalena Oliveira Silva Gomes.
+[nome].
 
-Maria Manuela Sousa Ferreira.
+[nome].
 
-Maria Margarida Pinto Pereira Silva.
+[nome].
 
-Paula Cristina Morais Ferreira Gonçalves.
+[nome].
 
-Paula Maria Sousa Lopes.
+[nome].
 
-Paulo Jorge Diogo Bulas.
+[nome].
 
-Paulo José Martins Ferreira.
+[nome].
 
-Paulo Sérgio Rocha Salgueiro.
+[nome].
 
-Pedro Manuel Teixeira Vieira Sousa.
+[nome].
 
-Pedro Nuno Moreira Pereira Martins.
+[nome].
 
-Ricardo Jorge Martins Formosinho.
+[nome].
 
-Ricardo Jorge Silva de Jesus.
+[nome].
 
-Rosa Maria Cabral Oliveira Sá.
+[nome].
 
-Suzinda Paula Sobrinho Cardoso Dias.
+[nome].
 
-Teófilo Santos Silva.
+[nome].
 
-Virgínia Rosa Sousa Santos.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

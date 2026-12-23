@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Delegação de competências nos Diretores da Área de Recursos Humanos do Centr
 
 O Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E., reunido em 30 de novembro de 2011, ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativo e do n.º 3 do artigo 7.º dos Estatutos, constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, aplicáveis ao Centro Hospitalar de Lisboa Central, E. P. E. por força do n.º 2 do artigo 1.º do Decreto-Lei n.º 50-A/2007, de 28 de fevereiro, deliberou delegar nos Diretores abaixo indicados, o seguinte:
 
-1 - Sem a faculdade de subdelegar, na Senhora Dra. Maria Teresa Portela Queiroz de Melo e Alvim Poole da Costa, Diretora da Área Administrativa de Recursos Humanos, os poderes necessários, para a prática dos seguintes atos:
+1 - Sem a faculdade de subdelegar, na Senhora Dra. [nome], Diretora da Área Administrativa de Recursos Humanos, os poderes necessários, para a prática dos seguintes atos:
 
 1.1 - No âmbito de competências genéricas:
 
@@ -137,7 +139,7 @@ e) Autorizar a formação profissional e a realização de estágios, outorgando
 
 f) Autorizar a participação em júris de concursos noutras instituições;
 
-2 - Sem a faculdade de subdelegar no Senhor Dr. António Pedro Romano Delgado, Diretor da Área Estratégica de Recursos Humanos, os poderes necessários, para a prática dos seguintes atos:
+2 - Sem a faculdade de subdelegar no Senhor Dr. [nome], Diretor da Área Estratégica de Recursos Humanos, os poderes necessários, para a prática dos seguintes atos:
 
 2.1 - No âmbito de competências genéricas:
 

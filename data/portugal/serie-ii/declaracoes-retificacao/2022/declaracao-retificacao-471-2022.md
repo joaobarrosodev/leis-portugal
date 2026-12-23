@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Por ter saído com inexatidão o [Despacho (extrato) n.º 5048/2022](https://dia
 
 Onde se lê:
 
-«Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado Eurico Brilhante Dias, de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
+«Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado [nome], de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
 
 Chefe do Gabinete:
 
-Mara Alexandra Correia da Costa.»
+[nome].»
 
 deve ler-se:
 
-«Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado Eurico Brilhante Dias, de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
+«Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado [nome], de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
 
 Chefe do Gabinete:
 
-Marta Alexandra Correia da Costa.»
+[nome].»
 
 10 de maio de 2022. - O Secretário-Geral, Albino de Azevedo Soares.
 

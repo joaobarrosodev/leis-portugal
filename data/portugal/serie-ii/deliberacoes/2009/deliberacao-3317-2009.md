@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:908515:por
 title: Deliberação n.º 3317/2009
 short_title: null
-summary: Nomeação dos técnicos de 1ª classe de Análises Clínicas, Sandra Cristina Nogueira da Silva e Helga Cristina Pereira
-  de Jesus Vinhas Gonçalves
+summary: Nomeação dos técnicos de 1ª classe de Análises Clínicas, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,8 +102,8 @@ validation:
 
 Por deliberação de 04.11.2009 do Conselho de Administração deste Hospital:
 
-Sandra Cristina Nogueira da Silva e Helga Cristina Pereira de Jesus Vinhas Gonçalves - nomeadas definitivamente à data de 4 de Novembro de 2009, precedendo concurso interno de acesso limitado na categoria de Técnico 1.ª classe de Análises Clínicas, da carreira de Técnico Diagnóstico e Terapêutica, do quadro de pessoal deste hospital, aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome] - nomeadas definitivamente à data de 4 de Novembro de 2009, precedendo concurso interno de acesso limitado na categoria de Técnico 1.ª classe de Análises Clínicas, da carreira de Técnico Diagnóstico e Terapêutica, do quadro de pessoal deste hospital, aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
-Data: 09 de Dezembro de 2009. - Nome: Nelson Madeira Baltazar, Cargo: Presidente do Conselho de Administração do HGO, EPE.
+Data: 09 de Dezembro de 2009. - Nome: [nome]: Presidente do Conselho de Administração do HGO, EPE.
 
 202670532

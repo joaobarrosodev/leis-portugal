@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 80/2006. - Por despachos da Secretária Regional dos Assuntos Sociais da Região Autónoma da Madeira de 30 de Novembro de 2005 e do Secretário de Estado da Segurança Social de 27 de Dezembro de 2005:
 
-Andrea Carla Bustorff Gião de Andrade, técnica superior de 1.ª classe do quadro de pessoal da Secretaria Regional dos Assuntos Sociais da Região Autónoma da Madeira - transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 85/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1985-325117), de 1 de Abril, produzindo efeitos a 1 de Janeiro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 1.ª classe do quadro de pessoal da Secretaria Regional dos Assuntos Sociais da Região Autónoma da Madeira - transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 85/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1985-325117), de 1 de Abril, produzindo efeitos a 1 de Janeiro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Dezembro de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

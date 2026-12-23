@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,16 +160,16 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenado
 
 Vogais efectivos:
 
-Prof. Doutor Mário Nery Rodrigues Nina, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Professor José Trindade Jorge Duque, professor-coordenador da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
+Professor [nome], professor-coordenador da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
 
-Professor António Manuel Matos Guerra, professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
 
-Professor António Samuel Mirrado Farraia, professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
 
-Professor Rui Pedro Fernandes de Aguiar, professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
 
-Vogal suplente - Professor José Maria Almeida Novais, professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
+Vogal suplente - Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa/Instituto Politécnico de Lisboa.
 
 18 de Agosto de 2003. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

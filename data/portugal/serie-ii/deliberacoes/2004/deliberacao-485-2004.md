@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 485/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 18 de Março de 2004:
 
-Sandra Maria Costa Baptista e Simas, assistente administrativa principal do quadro de pessoal do Instituto de Gestão Financeira da Seguradora Social, sede, a exercer, em comissão de serviço extraordinária, as funções de técnico superior estagiário - reclassificada na categoria de técnico superior de 2.ª classe do mesmo quadro de pessoal, por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, ficando posicionada no escalão 1, índice 400. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal do quadro de pessoal do Instituto de Gestão Financeira da Seguradora Social, sede, a exercer, em comissão de serviço extraordinária, as funções de técnico superior estagiário - reclassificada na categoria de técnico superior de 2.ª classe do mesmo quadro de pessoal, por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, ficando posicionada no escalão 1, índice 400. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Março de 2004. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

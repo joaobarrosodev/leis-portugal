@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 940/2003 (2.ª série) - AP. - Elaboração de Plano de Pormenor. - Joaquim António Ramos, presidente da Câmara Municipal da Azambuja:
 
-Torna público que, nos termos da alínea a) do n.º 3 do artigo 6.º, do n.º 1 do artigo 74.º e do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, por deliberação de 3 de Novembro de 2003 a Câmara Municipal da Azambuja determinou a elaboração de um plano de pormenor para o prédio rústico denominado Zona Nascente de Aveiras de Cima, inscrito na Conservatória do Registo Predial da Azambuja, sob o artigo n.º 10, secção T , confrontando a norte com Joaquim Afonso e serventia, sul e poente com José Camilo Ferraz Canteiro, nascente serventia de águas, com a área de 36 240 m2; e do prédio rústico sito na Horta da Fonte e Bairro, inscrito na Conservatória do Registo Predial da Azambuja, sob o artigo n.º 22, secção P, confrontando a norte com Carril, herdeiros de João Romeu e estrada, a sul com Rio Cafú e Estrada Nacional, a nascente com Regato, Eugénio Canteiro Vidais, Carril, Poente Carril Público, José Felix Mirradinho, herdeiros de Joaquim Manuel Leandro, herdeiros de António Fialho Henriques, António Pinto e Herdeiros de João Romeu, com área de 246 400 m2, adiante abreviadamente designado por "prédio"; abrangendo a área territorial delimitada na planta anexa a este edital que dele faz parte integrante e aqui se dá por inteiramente reproduzida, elaboração essa que terá o prazo de oito meses.
+Torna público que, nos termos da alínea a) do n.º 3 do artigo 6.º, do n.º 1 do artigo 74.º e do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, por deliberação de 3 de Novembro de 2003 a Câmara Municipal da Azambuja determinou a elaboração de um plano de pormenor para o prédio rústico denominado Zona Nascente de Aveiras de Cima, inscrito na Conservatória do Registo Predial da Azambuja, sob o artigo n.º 10, secção T , confrontando a norte com [nome] e serventia, sul e poente com [nome], nascente serventia de águas, com a área de 36 240 m2; e do prédio rústico sito na [nome], inscrito na Conservatória do Registo Predial da Azambuja, sob o artigo n.º [número], secção P, confrontando a norte com Carril, herdeiros de [nome] e estrada, a sul com Rio Cafú e Estrada Nacional, a nascente com Regato, [nome], Carril, Poente Carril Público, [nome], herdeiros de [nome], herdeiros de [nome], [nome], com área de 246 400 m2, adiante abreviadamente designado por "prédio"; abrangendo a área territorial delimitada na planta anexa a este edital que dele faz parte integrante e aqui se dá por inteiramente reproduzida, elaboração essa que terá o prazo de oito meses.
 
 A todos os interessados que desejem formular sugestões, bem como apresentar informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento de elaboração, é fixado um prazo de 30 dias a contar da data da publicação do presente aviso no Diário da República, as quais devem ser apresentadas por escrito, mediante requerimento dirigido ao presidente da Câmara Municipal, a entregar no Departamento de Urbanismo, sito na Rua do Engenheiro Moniz da Maia, 29, 2050 Azambuja, ou através de carta registada.
 

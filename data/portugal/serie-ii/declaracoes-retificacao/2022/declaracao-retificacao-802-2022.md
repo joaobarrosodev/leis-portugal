@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,45 +94,45 @@ No ponto viii, «Júri do concurso», do edital, onde se lê:
 
 «VIII - Júri do concurso:
 
-Presidente: José Pedro Leitão Ferreira, professor catedrático da Universidade de Coimbra.
+Presidente: [nome], professor catedrático da Universidade de Coimbra.
 
 Vogais:
 
-José Manuel Fragoso Alves Diniz, professor catedrático jubilado da Universidade de Lisboa.
+[nome], professor catedrático jubilado da Universidade de Lisboa.
 
-Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Universidade Lusófona de Lisboa.
+[nome], professor catedrático da Universidade Lusófona de Lisboa.
 
-Jorge Augusto Pinto da Silva Mota, professor catedrático da Universidade do Porto.
+[nome], professor catedrático da Universidade do Porto.
 
-António José Rocha Martins da Silva, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-António Fernando Boleto Rosado, professor catedrático da Universidade de Lisboa.
+[nome], professor catedrático da Universidade de Lisboa.
 
-Manuel João Cerdeira Coelho e Silva, professor catedrático da Universidade de Coimbra.
+[nome], professor catedrático da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal Manuel João Cerdeira Coelho e Silva, professor catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor [nome], professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal [nome], professor catedrático da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Luís José Proença de Figueiredo Neves, professor catedrático e vice-reitor da Universidade de Coimbra.
+Presidente: [nome], professor catedrático e vice-reitor da Universidade de Coimbra.
 
 Vogais:
 
-José Manuel Fragoso Alves Diniz, professor catedrático jubilado da Universidade de Lisboa.
+[nome], professor catedrático jubilado da Universidade de Lisboa.
 
-Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Universidade Lusófona de Lisboa.
+[nome], professor catedrático da Universidade Lusófona de Lisboa.
 
-Jorge Augusto Pinto da Silva Mota, professor catedrático da Universidade do Porto.
+[nome], professor catedrático da Universidade do Porto.
 
-António José Rocha Martins da Silva, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-António Fernando Boleto Rosado, professor catedrático da Universidade de Lisboa.
+[nome], professor catedrático da Universidade de Lisboa.
 
-Manuel João Cerdeira Coelho e Silva, professor catedrático da Universidade de Coimbra.
+[nome], professor catedrático da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo vogal Manuel João Cerdeira Coelho e Silva, professor catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo vogal [nome], professor catedrático da Universidade de Coimbra.»
 
 16 de setembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

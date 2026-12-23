@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ Dos sistemas públicos e prediais de recolha, drenagem e tratamento de águas re
 
 ###### Artigo 3.º — Âmbito
 
-O presente Regulamento aplica-se em toda a área do Munícipio da Povoa de Lanhoso e às actividades de concepção, projecto, construção e exploração dos sistemas públicos e prediais de abastecimento de água e de recolha, drenagem e tratamento de águas residuais urbanas.
+O presente Regulamento aplica-se em toda a área do [nome] e às actividades de concepção, projecto, construção e exploração dos sistemas públicos e prediais de abastecimento de água e de recolha, drenagem e tratamento de águas residuais urbanas.
 
 ###### Artigo 4.º — Definições
 
@@ -259,7 +261,7 @@ Da promoção da solidariedade económica e social, do correcto ordenamento do t
 
 ###### Artigo 6.º — Regulamentação técnica
 
-As Normas de Projecto e Obra de Infra-estruturas Municipais de Abastecimento de Águas e de Drenagem de Águas Residuais, adiante designadas por normas técnicas, a que devem obedecer a concepção, o projecto, a construção e exploração do Sistema Público, bem como as respectivas normas de higiene e segurança, são as aprovadas nos termos da legislação em vigor.
+[nome] e de Drenagem de Águas Residuais, adiante designadas por normas técnicas, a que devem obedecer a concepção, o projecto, a construção e exploração do Sistema Público, bem como as respectivas normas de higiene e segurança, são as aprovadas nos termos da legislação em vigor.
 
 ###### Artigo 7.º — Obrigações da Entidade Gestora
 

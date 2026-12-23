@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 441/2003. - Por deliberações do conselho de administração do Hospital Pulido Valente, S. A., de 10 de Janeiro de 2003 e do conselho de administração do Hospital de Santa Marta, S. A., de 29 de Janeiro de 2003:
 
-Carla Alexandra Ferreira Figueiredo, enfermeira do nível I do quadro do Hospital Pulido Valente, S. A. - permutou com a enfermeira do nível I do quadro do Hospital de Santa Marta, S. A., Sandra Isabel Marques Oliveira, com efeitos a partir de 17 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do nível I do quadro do Hospital Pulido Valente, S. A. - permutou com a enfermeira do nível I do quadro do Hospital de Santa Marta, S. A., [nome], com efeitos a partir de 17 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Fevereiro de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

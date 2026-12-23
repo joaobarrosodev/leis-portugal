@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -463,9 +465,9 @@ As úlceras de pressão podem ocorrer não só em doentes geriátricos, mas em t
 
 Apesar da evidência internacional indicar que cerca de 95% das úlceras de pressão são evitáveis através da identificação precoce do grau de risco, é reconhecido que a utilização dessas práticas não é sistemática nas unidades prestadoras de cuidados de saúde.
 
-De acordo com o International Pressure Ulcer Prevalence Survey realizado em 2011, um em cada dez doentes em hospital de agudos desenvolve uma úlcera de pressão. Em unidades de cuidados continuados, o risco aumenta para cerca de um em cada quatro doentes. Neste estudo, a taxa de prevalência global de úlceras de pressão foi de 10,8% e a taxa de prevalência de úlceras associadas aos cuidados de saúde hospitalares foi de 4,5%. Em unidades de cuidados continuados a taxa de prevalência foi de 8,4%. Verificou-se, igualmente, que em doentes com idade igual ou superior a 80 anos de idade, a taxa de prevalência de úlceras adquiridas em hospital ascendeu a 7,3%, e nos doentes com idade igual ou superior a 90 anos, ascendeu para 9,6%.
+De acordo com o International [nome] realizado em 2011, um em cada dez doentes em hospital de agudos desenvolve uma úlcera de pressão. Em unidades de cuidados continuados, o risco aumenta para cerca de um em cada quatro doentes. Neste estudo, a taxa de prevalência global de úlceras de pressão foi de 10,8% e a taxa de prevalência de úlceras associadas aos cuidados de saúde hospitalares foi de 4,5%. Em unidades de cuidados continuados a taxa de prevalência foi de 8,4%. Verificou-se, igualmente, que em doentes com idade igual ou superior a 80 anos de idade, a taxa de prevalência de úlceras adquiridas em hospital ascendeu a 7,3%, e nos doentes com idade igual ou superior a 90 anos, ascendeu para 9,6%.
 
-De acordo com o National Pressure Ulcer Advisory Panel, verifica-se uma variação entre os 400 euros e os 56 mil euros por tratamento de úlcera. Estes custos não incluem, contudo, os custos humanos relativos à dor, à debilidade, à baixa qualidade de vida e, inclusivamente, à própria ameaça de vida.
+De acordo com o [nome], verifica-se uma variação entre os 400 euros e os 56 mil euros por tratamento de úlcera. Estes custos não incluem, contudo, os custos humanos relativos à dor, à debilidade, à baixa qualidade de vida e, inclusivamente, à própria ameaça de vida.
 
 A prevenção de úlceras de pressão é um desafio organizacional, pois requer uma abordagem interdisciplinar e adaptada ao risco específico de cada doente, sendo, também, necessário existir uma cultura organizacional que promova o trabalho em equipa e a comunicação eficaz.
 
@@ -533,7 +535,7 @@ O controlo das infeções associadas aos cuidados de saúde está associado à p
 
 Assim, o antibiótico, essencial para a realização, em segurança, de muitas intervenções e processos de saúde e determinante do aumento da esperança de vida verificado na segunda metade do século XX, passou a estar ameaçado de perda de eficácia. Há que reduzir a pressão antibiótica, prevenindo todas as infeções evitáveis, não usando antibióticos quando não existe infeção bacteriana e reduzindo a duração da terapêutica ao mínimo indispensável para curar a infeção e evitar a recidiva.
 
-De acordo com os dados de vigilância epidemiológica da European Antimicrobial Resistance Surveillance Network (EARS-Net), Portugal apresenta uma taxa elevada de resistência bacteriana aos antimicrobianos, e encontra-se também entre os países europeus com a taxa mais elevada de Staphylococcus aureus resistente à meticilina, de Enterococcus faecium resistente à vancomicina e de Acinetobacter com resistência combinada a antimicrobianos. Nos países do leste e sul da Europa, incluindo Portugal, é crescente a resistência de Klebsiella spp a cefalosporinas de terceira geração e de Escherichia coli a quinolonas.
+De acordo com os dados de vigilância epidemiológica da European [nome] (EARS-Net), Portugal apresenta uma taxa elevada de resistência bacteriana aos antimicrobianos, e encontra-se também entre os países europeus com a taxa mais elevada de Staphylococcus aureus resistente à meticilina, de Enterococcus faecium resistente à vancomicina e de Acinetobacter com resistência combinada a antimicrobianos. Nos países do leste e sul da Europa, incluindo Portugal, é crescente a resistência de Klebsiella spp a cefalosporinas de terceira geração e de Escherichia coli a quinolonas.
 
 A taxa de Enterobacteriaceae resistente a carbapenemes é ainda baixa em Portugal, mas preocupantemente crescente, como decorre dos dados da EARS-Net e também do estudo de prevalência 2011-2012.
 

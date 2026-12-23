@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 513/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 30 de Janeiro de 2001:
 
-Maria Leonor Nunes Neves Almeida, enfermeira especialista - autorizado o regime de horário acrescido (quarenta e duas horas semanais), pelo prazo de três meses, com efeitos a 1 de Fevereiro de 2001.
+[nome], enfermeira especialista - autorizado o regime de horário acrescido (quarenta e duas horas semanais), pelo prazo de três meses, com efeitos a 1 de Fevereiro de 2001.
 
 2 de Fevereiro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

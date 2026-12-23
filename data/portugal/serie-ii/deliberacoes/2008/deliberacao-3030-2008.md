@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1656661:por
 title: Deliberação n.º 3030/2008
 short_title: null
-summary: Enfermeira Chefe Isilda Alves Cordeiro, C S de Coruche, prorrogação do regime de horário acrescido para o período
-  de 1 de Julho de 2008 a 31 de Dezembro de 2008
+summary: Enfermeira [nome], C S de Coruche, prorrogação do regime de horário acrescido para o período de 1 de Julho de 2008
+  a 31 de Dezembro de 2008
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 3030/2008
 
-Isilda Alves Cordeiro, Enfermeira Chefe, a exercer funções no Centro de Saúde de Coruche, por deliberação de 11/10/2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., no uso delegação de competências, autorizada a prorrogação do regime de horário acrescido com início a 01-07-2008 e termo a 31-12-2008.
+[nome], Enfermeira Chefe, a exercer funções no Centro de Saúde de Coruche, por deliberação de 11/10/2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., no uso delegação de competências, autorizada a prorrogação do regime de horário acrescido com início a 01-07-2008 e termo a 31-12-2008.
 
 4 de Novembro de 2008. - O Director de Serviços de Administração Geral, Carlos Manuel Marques Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1305/2004. - Por deliberação de 15 de Setembro de 2004 do conselho de administração:
 
-Maria Nazaré Amado Lima Bessa, enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 10 de Outubro de 2004.
+[nome], enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 10 de Outubro de 2004.
 
-Maria Conceição Veiga Guimarães, enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 13 de Outubro de 2004.
+[nome], enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 13 de Outubro de 2004.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

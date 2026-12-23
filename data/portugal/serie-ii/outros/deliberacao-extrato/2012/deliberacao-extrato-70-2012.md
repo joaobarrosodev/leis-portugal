@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ e) O Departamento de Comunicação.
 
 O Presidente do Conselho Diretivo, além da coordenação direta das áreas acima referidas, assegura a coordenação geral, as relações com o Governo e com entidades no âmbito internacional, para além das responsabilidades que lhe são especificamente atribuídas por lei no domínio da segurança aérea.
 
-1.2 - Ao Vogal do Conselho Diretivo, Comandante Paulo Alexandre Ramos de Figueiredo Soares:
+1.2 - Ao Vogal do Conselho Diretivo, Comandante [nome]:
 
 a) A Direção de Regulação Económica;
 
@@ -145,7 +147,7 @@ b) A Direção de Segurança Operacional; e
 
 c) A Direção de Certificação Médica.
 
-1.3 - Ao Vogal do Conselho Diretivo, Dr. Paulo Jorge Marcelino Baptista de Andrade:
+1.3 - Ao Vogal do Conselho Diretivo, Dr. [nome]:
 
 a) A Direção de Gestão de Recursos; e
 
@@ -153,11 +155,11 @@ b) A Direção de Infraestruturas e Navegação Aérea.
 
 1.4 - Nas faltas e impedimentos observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, Dr. Luís Miguel Pereira Trindade Santos é substituído pelo Vogal, Comandante Paulo Alexandre Ramos de Figueiredo Soares;
+a) O Presidente do Conselho Diretivo, Dr. Luís Miguel Pereira Trindade Santos é substituído pelo Vogal, Comandante [nome];
 
-b) O Vogal do Conselho Diretivo, Comandante Paulo Alexandre Ramos de Figueiredo Soares é substituído pelo Presidente do Conselho Diretivo, Dr. Luís Miguel Pereira Trindade Santos; e
+b) O Vogal do Conselho Diretivo, Comandante [nome] é substituído pelo Presidente do Conselho Diretivo, Dr. Luís Miguel Pereira Trindade Santos; e
 
-c) O Vogal do Conselho Diretivo, Dr. Paulo Jorge Marcelino Baptista de Andrade é substituído por qualquer um outro membro do Conselho Diretivo.
+c) O Vogal do Conselho Diretivo, Dr. [nome] é substituído por qualquer um outro membro do Conselho Diretivo.
 
 2 - O Conselho Diretivo delibera delegar nos seus membros as seguintes competências:
 
@@ -215,7 +217,7 @@ vi) Coordenar a preparação do relatório anual de gestão.
 
 e) As competências enunciadas nas alíneas b), c) e d) do n.º 2.1 podem ser subdelegadas nos dirigentes ou trabalhadores das respetivas áreas.
 
-2.2 - No Vogal do Conselho Diretivo, Comandante Paulo Alexandre Ramos de Figueiredo Soares:
+2.2 - No Vogal do Conselho Diretivo, Comandante [nome]:
 
 a) Na área de gestão geral:
 
@@ -257,7 +259,7 @@ ii) Aprovar programas de inspeção e de fiscalização, determinar inspeções 
 
 e) As competências enunciadas nas alíneas b), c) e d) do n.º 2.2. podem ser subdelegadas nos dirigentes ou trabalhadores das respetivas áreas.
 
-2.3 - No Vogal do Conselho Diretivo, Dr. Paulo Jorge Marcelino Baptista de Andrade:
+2.3 - No Vogal do Conselho Diretivo, Dr. [nome]:
 
 a) Na área de gestão geral:
 

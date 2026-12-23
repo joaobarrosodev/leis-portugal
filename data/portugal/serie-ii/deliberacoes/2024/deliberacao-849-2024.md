@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:870296797:por
 title: Deliberação n.º 849/2024
 short_title: null
-summary: Reconhecimento da qualificação de instalador e/ou reparador de tacógrafos analógicos n.º 101.25.24.6.079 ― Electro
-  Tacodisco Tacógrafos e Alarmes, L.da
+summary: Reconhecimento da qualificação de instalador e/ou reparador de tacógrafos analógicos n.º 101.25.24.6.079 ― [nome],
+  L.da
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Assim:
 
 Ao abrigo das disposições da Portaria n.º 210/2022, de 23 de agosto, determino o seguinte:
 
-1 - É reconhecida a qualificação da entidade Electro Tacodisco Tacógrafos e Alarmes, L.da, com sede na Rua 25 de Abril, n.º 22, Moinhos da Funcheira, 2650-059 Amadora, como Instalador e Reparador de Tacógrafos Analógicos.
+1 - É reconhecida a qualificação da entidade [nome], L.da, com sede na Rua 25 de Abril, n.º 22, Moinhos da Funcheira, 2650-059 Amadora, como Instalador e Reparador de Tacógrafos Analógicos.
 
 2 - A referida entidade deve colocar a respetiva marca própria, conforme anexo ao presente despacho, nos pontos de selagem do(s) órgão(s) reparado(s) previstos no esquema de selagem constante nos respetivos despachos de aprovação de modelo, deixando os instrumentos em funcionamento, e informar o proprietário da viatura que o instrumento de medição deve ser submetido às operações de controlo metrológico legal a realizar por entidade qualificada como Organismo de Verificação Metrológica de Tacógrafos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Portaria n.º 162/2016
 
-O Solar dos Carvalhos, em Sernancelhe, constitui um exemplar bem representativo da arquitetura solarenga setecentista do nordeste da Beira Alta e da região do Douro Sul. A atual casa nobre terá sido erguida na segunda metade do século XVIII pelo Bacharel Manuel António Correia de Carvalho, Comissário do Santo Ofício e abade colado na igreja de São Miguel de Coura, embora a tradição local dite que a construção esteve igualmente ligada à figura de D. Paulo António de Carvalho e Mendonça, irmão do Marquês de Pombal, sendo que a ligação de ambos a Sernancelhe é indiscutível.
+O Solar dos Carvalhos, em Sernancelhe, constitui um exemplar bem representativo da arquitetura solarenga setecentista do nordeste da Beira Alta e da região do Douro Sul. A atual casa nobre terá sido erguida na segunda metade do século XVIII pelo Bacharel [nome], Comissário do Santo Ofício e abade colado na igreja de São Miguel de Coura, embora a tradição local dite que a construção esteve igualmente ligada à figura de [nome], irmão do Marquês de Pombal, sendo que a ligação de ambos a Sernancelhe é indiscutível.
 
-O edifício, de escala imponente e destacada implantação urbanística, a escassos metros da Igreja Matriz da localidade, desenvolve-se em dois pisos, segundo modelo de gosto barroco, com capela e anexos agrícolas voltados para um extenso logradouro. A entrada principal, marcada pela monumental pedra de armas, dá acesso a um átrio com escada nobre e patamar de interessante disposição. Do conjunto arquitetónico destaca-se ainda a capela, com retábulo em talha dourada e pelo menos uma pintura atribuível a Pascoal Parente.
+O edifício, de escala imponente e destacada implantação urbanística, a escassos metros da Igreja Matriz da localidade, desenvolve-se em dois pisos, segundo modelo de gosto barroco, com capela e anexos agrícolas voltados para um extenso logradouro. A entrada principal, marcada pela monumental pedra de armas, dá acesso a um átrio com escada nobre e patamar de interessante disposição. Do conjunto arquitetónico destaca-se ainda a capela, com retábulo em talha dourada e pelo menos uma pintura atribuível a [nome].
 
 A classificação do Solar dos Carvalhos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

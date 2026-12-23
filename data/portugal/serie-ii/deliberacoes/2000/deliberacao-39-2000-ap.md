@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 39/2000 - AP. - Por deliberação do conselho de administração de 2 de Setembro de 1999:
 
-Rodrigo Ricardo da Costa Lopes - contratado, ao abrigo do disposto no n.º 3, artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e acrescentado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de enfermeiro, nível 1, remuneração correspondente ao índice 102, da carreira de enfermagem, com início em 6 de Setembro de 1999, por urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas).
+[nome] - contratado, ao abrigo do disposto no n.º 3, artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e acrescentado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de enfermeiro, nível 1, remuneração correspondente ao índice 102, da carreira de enfermagem, com início em 6 de Setembro de 1999, por urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas).
 
 25 de Novembro de 1999. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 224/2006 - AP. - Por despacho da Secretária de Estado Adjunta e da Saúde de 9 de Novembro de 2005:
 
-Vanda Maria dos Santos Nunes Pereira Cabanas, assistente principal da carreira técnica superior de saúde, ramo de farmácia, do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto do artigo 73.º, conjugado com os artigos 78.º e 79.º, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início em 11 de Janeiro de 2006.
+[nome], assistente principal da carreira técnica superior de saúde, ramo de farmácia, do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto do artigo 73.º, conjugado com os artigos 78.º e 79.º, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início em 11 de Janeiro de 2006.
 
 2 de Janeiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

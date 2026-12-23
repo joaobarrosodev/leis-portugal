@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ c) A Casa Frayões Metellos, localizada na Rua Vaz Pontes, n.º 12, que albergar
 
 d) Os antigos Paços do Concelho, que acolherão, no primeiro piso, o Núcleo Museológico da Liberdade;
 
-e) A antiga adega de António Inácio da Cruz, localizada no Cerrado da Botica, um pequeno Núcleo Museológico, in situ, que foi inaugurado no dia 22 de outubro de 2018.
+e) A antiga adega de [nome], localizada no Cerrado da Botica, um pequeno Núcleo Museológico, in situ, que foi inaugurado no dia 22 de outubro de 2018.
 
 2 - O Museu integra ainda a Olaria de Melides, localizada na rua da Fonte, em Melides, um Núcleo Museológico, in situ, para a preservação do edificado e da memória deste legado tão importante para o concelho.
 
@@ -356,7 +358,7 @@ Recolhas de trabalhos de campo, escavações arqueológicas ou achados fortuitos
 
 ###### Artigo 26.º — Localização
 
-1 - O Centro de Documentação encontra-se instalado no edifício da sede do Museu Municipal Polinucleado de Grândola, localizado na Casa Frayões Metellos, rua Vaz Pontes, n.º 12, 7570-314 Grândola.
+1 - O Centro de Documentação encontra-se instalado no edifício da sede do Museu Municipal Polinucleado de Grândola, localizado na Casa Frayões Metellos, rua [nome], n.º 12, 7570-314 Grândola.
 
 ###### Artigo 27.º — Fundos documentais
 

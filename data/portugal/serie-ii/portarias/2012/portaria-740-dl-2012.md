@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-DL/2012
 
-Construído entre 1875 e 1890, em terrenos que faziam parte da quinta do Duque do Cadaval, o Forte do Alto do Duque faz parte do denominado Campo Entrincheirado de Monsanto, constituído pelo Reduto Circular de Monsanto, pelo Reduto de Montes Claros e pelos fortes do Alto do Duque e do Bom Sucesso.
+Construído entre 1875 e 1890, em terrenos que faziam parte da quinta do Duque do Cadaval, o Forte do Alto do Duque faz parte do denominado Campo Entrincheirado de Monsanto, constituído pelo [nome], pelo Reduto de Montes Claros e pelos fortes do Alto do Duque e do Bom Sucesso.
 
 O forte, de planta pentagonal irregular, encontra-se enterrado, ao nível da cota do terreno, envolvido por fosso. Apresenta volumetria escalonada, com reduto central coberto por cúpula esférica. O complexo compreende o edifício da caserna independente e uma construção interior de planta centralizada, com cisterna de abóbada tornejante.
 

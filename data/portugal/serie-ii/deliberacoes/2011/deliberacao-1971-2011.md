@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2179959:por
 title: Deliberação n.º 1971/2011
 short_title: null
-summary: Celebração de contrato individual de trabalho a termo certo com a enfermeira Delfina da Conceição Castro Borges
+summary: Celebração de contrato individual de trabalho a termo certo com a enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos, E. P. E., de 14 de Julho de 2011:
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Agosto de 2011 e por um período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira Delfina da Conceição Castro Borges.
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Agosto de 2011 e por um período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

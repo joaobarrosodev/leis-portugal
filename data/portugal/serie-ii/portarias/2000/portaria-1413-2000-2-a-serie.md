@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 1413/2000 (2.ª série). - Por portaria de 30 de Agosto de 2000 do GEN CEME, foi promovido ao posto de coronel, nos termos da alínea a) do n.º 1 do artigo 54.º do EMFAR, conjugado com o n.º 1 do artigo 1.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, e do artigo 7.º do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro, por ter sido qualificado deficiente das Forças Armadas com uma desvalorização de 45%, por despacho de 13 de Maio de 1993 do Secretário de Estado da Defesa Nacional, o:
 
-TCOR ART(DFA) 01640463, Victor Manuel Amaro dos Santos.
+TCOR ART(DFA) [número], [nome].
 
 Fica sem efeito a passagem à situação de reforma em 13 de Janeiro de 1992.
 
@@ -107,7 +109,7 @@ Conta a antiguidade do novo posto desde 1 de Janeiro de 1994, data a partir da q
 
 Fica na situação de adido ao respectivo QE, nos termos do n.º 1.º da [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), de 24 de Fevereiro, e da alínea m) do n.º 2 do artigo 174.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ART 03396063, Luís Manuel Ferraz Pinto de Oliveira e à direita do COR ART 04358064, José Domingos Canatário Serafim.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ART [número], [nome] e à direita do COR ART [número], [nome].
 
 Tem direitos administrativos desde 1 de Setembro de 1975, nos termos do artigo 21.º do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro.
 

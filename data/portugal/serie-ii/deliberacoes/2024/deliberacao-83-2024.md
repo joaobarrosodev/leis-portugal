@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Atendendo à existência de um novo órgão executivo, o Conselho Diretivo, e à
 
 Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião realizada em 13/07/2023, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio e com o disposto no artigo 21.º n.º 1 alínea a) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, deliberou proceder à seguinte delegação e subdelegação de poderes, com faculdade de subdelegação e sem prejuízo de posterior avocação:
 
-1 - Na Presidente, Maria Teresa Mourão de Almeida:
+1 - Na Presidente, [nome]:
 
 1.1 - Exercer as competências que estão atribuídas à CCDR Lisboa e Vale do Tejo, l. P., no âmbito da missão e das suas atribuições;
 
@@ -165,7 +167,7 @@ Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião rea
 
 1.10 - Solicitar pareceres ao fiscal único;
 
-1.11 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários da CCDR Lisboa e Vale do Tejo, I. P., sem prejuízo da matéria ora delegada no Vice-Presidente Joaquim Sardinha;
+1.11 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários da CCDR Lisboa e Vale do Tejo, I. P., sem prejuízo da matéria ora delegada no Vice-Presidente [nome];
 
 1.12 - Autorizar a aceitação de doações, heranças e legados;
 
@@ -177,7 +179,7 @@ Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião rea
 
 1.16 - Autorizar, a prática dos atos necessários para a decisão de contratar, no âmbito do artigo 110.º do Código da Contratação Pública;
 
-1.17 - Proferir decisão final em todos os processos referentes às áreas do Ordenamento do Território, Desenvolvimento Regional, Comunicação, Documentação e Recursos Informáticos, sem prejuízo das competências para a realização de despesas ora delegadas no Vice-Presidente Joaquim Sardinha;
+1.17 - Proferir decisão final em todos os processos referentes às áreas do Ordenamento do Território, Desenvolvimento Regional, Comunicação, Documentação e Recursos Informáticos, sem prejuízo das competências para a realização de despesas ora delegadas no Vice-Presidente [nome];
 
 1.18 - Outorgar todos os contratos, protocolos e acordos nomeadamente os de empreitadas, de locação e de aquisição de bens e serviços na sequência de procedimentos e despesas legalmente autorizados;
 
@@ -187,11 +189,11 @@ Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião rea
 
 1.21 - Movimentar as contas tituladas pela CCDR Lisboa e Vale do Tejo, I. P. e, em geral, assinar e praticar os atos necessários à movimentação dessas contas, em conjunto com um Vice-Presidente, sempre que tal seja necessário;
 
-1.22 - Proferir decisão final em todos os processos referentes às áreas do Ordenamento do Território, Desenvolvimento Regional, Comunicação, Documentação e Recursos Informáticos, sem prejuízo das competências para a realização de despesas ora delegadas no Vice-Presidente Joaquim Sardinha;
+1.22 - Proferir decisão final em todos os processos referentes às áreas do Ordenamento do Território, Desenvolvimento Regional, Comunicação, Documentação e Recursos Informáticos, sem prejuízo das competências para a realização de despesas ora delegadas no Vice-Presidente [nome];
 
 1.23 - Exercer as competências ora delegadas nos Vice-Presidentes, nas respetivas ausências e impedimentos;
 
-2 - No Vice-Presidente, Joaquim Francisco da Silva Sardinha:
+2 - No Vice-Presidente, [nome]:
 
 2.1 - Nas áreas de Administração e Recursos Humanos, Patrimoniais e Financeiros:
 
@@ -241,7 +243,7 @@ Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião rea
 
 2.7 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos;
 
-3 - No Vice-Presidente José Manuel Pereira Alho:
+3 - No Vice-Presidente [nome]:
 
 3.1 - Nas matérias da área do Ambiente:
 
@@ -283,7 +285,7 @@ Assim, o Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em reunião rea
 
 3.6 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele no âmbito dos processos integrados na esfera de competências ora delegadas;
 
-3.7 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento do Vice-Presidente Joaquim Francisco da Silva Sardinha.
+3.7 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento do Vice-Presidente [nome].
 
 4 - A presente deliberação produz efeitos a partir de 1 de junho de 2023, ficando ratificados, em conformidade com o disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos praticados pelos referidos membros do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, IP, em conformidade com a lei e no âmbito das competências abrangidas por esta delegação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 14752/2024, no Diário da República, 2.ª série, n.º 242, de 13 de dezembro de 2024, retifica-se o mesmo.
 
-Assim, onde se lê «Susana Alexandra de Almeida Martins, como dirigente intermédio de 1.º grau, no cargo de Diretora de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, do Instituto Nacional de Administração, I. P. pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 1 de janeiro de 2024.» deve ler-se «Susana Alexandra de Almeida Martins, como dirigente intermédio de 1.º grau, no cargo de Diretora de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, do Instituto Nacional de Administração, I. P., pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 1 de janeiro de 2025.».
+Assim, onde se lê «[nome], como dirigente intermédio de 1.º grau, no cargo de Diretora de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, do Instituto Nacional de Administração, I. P. pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 1 de janeiro de 2024.» deve ler-se «[nome], como dirigente intermédio de 1.º grau, no cargo de Diretora de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, do Instituto Nacional de Administração, I. P., pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 1 de janeiro de 2025.».
 
 13 de dezembro de 2024. - A Presidente do Conselho Diretivo, Luísa Neto.
 

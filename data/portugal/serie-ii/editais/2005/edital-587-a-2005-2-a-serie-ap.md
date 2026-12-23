@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Plano de Urbanização de Torres Vedras;
 
 Plano de Urbanização de Santa Cruz/Póvoa de Penafirme/Silveira;
 
-Plano de Pormenor do Casal do Seixo;
+Plano de Pormenor do [nome];
 
 Plano de Pormenor da Foz do Sizandro.
 
@@ -102,6 +104,6 @@ Mais torna público que os termos de referência dos citados Planos estarão exp
 
 Para constar e devidos efeitos, se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Acácio Manuel Carvalhal Cunha, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 14 de Outubro de 2005. - O Presidente da Câmara, Carlos Manuel Soares Miguel.

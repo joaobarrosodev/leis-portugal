@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ O despacho n.º 5306/2012, de 2 de abril, publicado no Diário da República, 2.
 
 1 - Alínea c) do n.º 3 do despacho, onde consta:
 
-«Filipe Serra de Oliveira, professor auxiliar da Faculdade de Ciências e Tecnologia da Educação, da Universidade Nova de Lisboa.»
+«[nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Educação, da Universidade Nova de Lisboa.»
 
 deverá constar:
 
-«Filipe Serra de Oliveira, professor auxiliar da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.»
+«[nome], professor auxiliar da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.»
 
 2 - No que se refere ao n.º 6 do despacho, onde consta:
 
-«A remuneração de Filipe Serra de Oliveira será paga pela Direção-Geral de Educação.»
+«A remuneração de [nome] será paga pela Direção-Geral de Educação.»
 
 deverá constar:
 
-«Ao membro do grupo de trabalho Filipe Serra de Oliveira deve ser concedida redução de 100 % no seu horário, sendo a sua remuneração paga pela Direção-Geral de Educação.»
+«Ao membro do grupo de trabalho [nome] deve ser concedida redução de 100 % no seu horário, sendo a sua remuneração paga pela Direção-Geral de Educação.»
 
 3 - Quanto ao n.º 12 do despacho, onde consta:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,27 +101,27 @@ validation:
 
 # Resolução n.º 14/2008
 
-Considerando que através da [Resolução do Conselho de Ministros n.º 12/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2003-167065) (2.ª série), de 13 de Março de 2003, foram nomeados, respectivamente, para os cargos de presidente e vogais do conselho da Autoridade da Concorrência, o Prof. Doutor Abel Moreira Mateus, o Engenheiro Eduardo Raul Lopes Rodrigues e a Dra. Maria Teresa da Piedade Moreira, e que os respectivos mandatos se encontram findos;
+Considerando que através da [Resolução do Conselho de Ministros n.º 12/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2003-167065) (2.ª série), de 13 de Março de 2003, foram nomeados, respectivamente, para os cargos de presidente e vogais do conselho da Autoridade da Concorrência, o Prof. [nome], o Engenheiro [nome] e a Dra. [nome], e que os respectivos mandatos se encontram findos;
 
 Considerando que nos termos do disposto nos artigo 13.º e 15.º do Estatuto da Autoridade da Concorrência, aprovado pelo [Decreto-Lei n.º 10/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), de 18 de Janeiro, os mandatos dos membros do conselho cessam no termo do respectivo prazo, se não houver lugar à sua renovação, mantendo-se os respectivos titulares no exercício de funções até à sua efectiva substituição;
 
 Verificando-se, como referido, o termo dos mandatos de todos os membros do conselho da Autoridade da Concorrência, torna-se necessário, de acordo com o previsto no artigo 12.º dos Estatutos Autoridade da Concorrência, proceder à nomeação, através de resolução do Conselho de Ministros e sob proposta do Ministro da Economia e da Inovação, ouvidos os Ministros responsáveis pelas áreas das finanças e da justiça, dos novos membros daquele conselho, de entre pessoas de reconhecida competência, com experiência em domínios relevantes para o desempenho das atribuições cometidas à Autoridade;
 
-Considerando que o Prof. Doutor Manuel Ramos de Sousa Sebastião, administrador do Banco de Portugal, nomeado pela [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728) (2.ª série), de 11 de Maio, solicitou a exoneração do seu cargo;
+Considerando que o Prof. [nome], administrador do Banco de Portugal, nomeado pela [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728) (2.ª série), de 11 de Maio, solicitou a exoneração do seu cargo;
 
 Assim:
 
 Nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 10/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), de 18 de Janeiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor Manuel Ramos de Sousa Sebastião do cargo de administrador do Banco de Portugal, nomeado pela [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728) (2.ª série), de 11 de Maio.
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de administrador do Banco de Portugal, nomeado pela [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728) (2.ª série), de 11 de Maio.
 
 2 - Nomear, sob proposta do Ministro da Economia e da Inovação, ouvidos o Ministro de Estado e das Finanças e o Ministro da Justiça, para integrarem o conselho da Autoridade da Concorrência as seguintes personalidades:
 
-a) Presidente - Prof. Doutor Manuel Ramos de Sousa Sebastião;
+a) Presidente - Prof. [nome];
 
-b) Vogal - Licenciado Jaime Serrão Andrez;
+b) Vogal - Licenciado [nome];
 
-c) Vogal - Mestre João Espírito Santo Noronha.
+c) Vogal - Mestre [nome].
 
 3 - Estabelecer, nos termos do n.º 2 do artigo 13.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 10/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), de 18 de Janeiro, a duração dos mandatos dos membros do conselho agora nomeados em cinco anos.
 

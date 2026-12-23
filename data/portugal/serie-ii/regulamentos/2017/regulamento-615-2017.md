@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,23 +131,23 @@ validation:
 
 Regulamento de Creditação de Formações e de Reconhecimento de Experiência Profissional
 
-Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de Julho de 2009, ouvido o Conselho Técnico-Científico no dia 4 de Novembro de 2016 - ata n.º 137 - e ainda nos termos e para os efeitos do disposto no artigo 45.º-A n.º 1 do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de Março na redação que lhe foi conferida pelo Decreto-Lei n.ºº 63/2016 de 13 de Setembro, vem o Diretor da Escola Superior de Educação João de Deus, promover a publicação, na 2.ª série do Diário da República, do Regulamento de Creditação de Formações e de Reconhecimento de Experiência Profissional.
+Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de Julho de 2009, ouvido o Conselho Técnico-Científico no dia 4 de Novembro de 2016 - ata n.º 137 - e ainda nos termos e para os efeitos do disposto no artigo 45.º-A n.º 1 do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de Março na redação que lhe foi conferida pelo Decreto-Lei n.ºº 63/2016 de 13 de Setembro, vem o Diretor da Escola Superior de Educação [nome], promover a publicação, na 2.ª série do Diário da República, do Regulamento de Creditação de Formações e de Reconhecimento de Experiência Profissional.
 
-21 de novembro de 2017. - O Diretor da Escola Superior de Educação João de Deus, António de Deus Ramos Ponces de Carvalho.
+21 de novembro de 2017. - O Diretor da Escola Superior de Educação [nome], António de Deus Ramos Ponces de Carvalho.
 
 Introdução
 
-Na sequência da [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto - alteração à Lei de Bases do Sistema Educativo; do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março - Diploma que aprova o Regime Jurídico dos Graus e Diplomas do Ensino Superior, republicado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro; do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março - Provas Especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência de Ensino Superior dos Maiores de 23 anos; do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), de 23 de maio - Apreciação dos Cursos de Especialização Tecnológica; do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, alterado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro; a Portaria 181-D/2015, de 19 de junho - Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso do Ensino Superior, a Escola Superior de Educação João de Deus (ESEJD) aprova o seu Regulamento de Creditação de Formações e de Reconhecimento de Experiência Profissional.
+Na sequência da [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto - alteração à Lei de Bases do Sistema Educativo; do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março - Diploma que aprova o Regime Jurídico dos Graus e Diplomas do Ensino Superior, republicado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro; do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março - Provas Especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência de Ensino Superior dos Maiores de 23 anos; do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), de 23 de maio - Apreciação dos Cursos de Especialização Tecnológica; do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, alterado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro; a Portaria 181-D/2015, de 19 de junho - Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso do Ensino Superior, a Escola Superior de Educação [nome] (ESEJD) aprova o seu Regulamento de Creditação de Formações e de Reconhecimento de Experiência Profissional.
 
 ###### Artigo 1.º — Objetivo
 
-Este regulamento estabelece as normas relativas aos processos de creditação da Escola Superior de Educação João de Deus, tal como consignado nos Artigos n.os 44.º e 45.º-B do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, Artigo 5.º do [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), Artigos n.os 18.º e 28.º do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), Artigo n.º 13.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), e pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, tendo em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma na Escola Superior de Educação João de Deus (ESEJD).
+Este regulamento estabelece as normas relativas aos processos de creditação da Escola Superior de Educação [nome], tal como consignado nos Artigos n.os 44.º e 45.º-B do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, Artigo 5.º do [Decreto-Lei n.º 197/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), Artigos n.os 18.º e 28.º do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), Artigo n.º 13.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), e pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, tendo em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma na Escola Superior de Educação [nome] (ESEJD).
 
 Este disposto aplica-se às formações administradas pela ESEJD, nomeadamente aos Cursos Técnicos Superiores Profissionais (CTeSP) e aos ciclos de estudo conducentes aos graus de licenciado e de mestre.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - Tendo em vista o prosseguimento de ciclos de estudos na ESEJD para a obtenção do grau académico ou diploma, a Escola Superior de Educação João de Deus:
+1 - Tendo em vista o prosseguimento de ciclos de estudos na ESEJD para a obtenção do grau académico ou diploma, a Escola Superior de Educação [nome]:
 
 a) Credita a formação realizada no âmbito de outros ciclos de estudos superiores em estabelecimentos de ensino superior nacionais e estrangeiros, quer a obtida no quadro da organização decorrente do Processo de Bolonha quer a obtida anteriormente, no mesmo plano de estudos e na mesma ou em distinta instituição;
 
@@ -219,7 +221,7 @@ g) Credita a experiência profissional, devidamente comprovada, adquirida na ár
 
 1 - O pedido de creditação de formação certificada é requerida em impresso específico para esse efeito e deve ser instruído com os documentos, autênticos ou autenticados, que comprovem a classificação, os conteúdos programáticos e cargas horárias das unidades curriculares ou disciplinas realizadas, bem como o respetivo plano de estudos;
 
-2 - Sempre que a formação seja realizada no âmbito de ciclos de estudo que integram a oferta formativa da Escola Superior de Educação João de Deus, não é necessária a apresentação de programas das Unidades Curriculares;
+2 - Sempre que a formação seja realizada no âmbito de ciclos de estudo que integram a oferta formativa da Escola Superior de Educação [nome], não é necessária a apresentação de programas das Unidades Curriculares;
 
 3 - Sempre que a formação seja realizada no âmbito de ciclos de estudo que integram a oferta formativa da Escolas Superiores de Educação congéneres, no âmbito dos mestrados profissionalizantes, não é necessária a apresentação de programas das Unidades Curriculares;
 
@@ -247,6 +249,6 @@ Caso o aluno discorde da decisão do Conselho Técnico-Científico, ou do parece
 
 1 - O presente regulamento entra em vigor após a sua aprovação pelos órgãos competentes.
 
-2 - As dúvidas suscitadas na aplicação ou interpretação do presente regulamento serão resolvidas por despacho do Diretor da Escola Superior de Educação João de Deus e sempre no quadro normativo em vigor.
+2 - As dúvidas suscitadas na aplicação ou interpretação do presente regulamento serão resolvidas por despacho do Diretor da Escola Superior de Educação [nome] e sempre no quadro normativo em vigor.
 
 310941426

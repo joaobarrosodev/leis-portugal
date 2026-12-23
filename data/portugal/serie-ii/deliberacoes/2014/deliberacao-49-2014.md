@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Em conformidade com o estipulado nos artigos 35.º a 40.º do Código do Procedi
 
 1 - Repartir pelos seus membros os pelouros, da seguinte forma:
 
-1.1 - Ao presidente do conselho diretivo, licenciado José Manuel Braga Madeira Serôdio:
+1.1 - Ao presidente do conselho diretivo, licenciado [nome]:
 
 a) Gabinete de Investigação e Desenvolvimento;
 
@@ -122,13 +124,13 @@ b) Unidade de Coordenação e Gestão de Parcerias;
 
 c) Gabinete de Apoio Técnico.
 
-1.2 - À vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller:
+1.2 - À vice-presidente do conselho diretivo, mestre [nome]:
 
 a) Unidade de Investigação, Formação e Desenvolvimento;
 
 b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
-2 - No presidente do conselho diretivo, Licenciado José Manuel Braga Madeira Serôdio, e na vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
+2 - No presidente do conselho diretivo, Licenciado [nome], e na vice-presidente do conselho diretivo, mestre [nome], para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
 
 2.1 - Emitir orientações e diretrizes específicas nas áreas do INR, I. P., cujo pelouro lhe tenha sido atribuído pelo conselho diretivo;
 
@@ -164,7 +166,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 2.13 - Autorizar a atribuição de apoios no âmbito do financiamento ao movimento associativo.
 
-3 - No presidente do conselho diretivo, Licenciado José Manuel Braga Madeira Serôdio:
+3 - No presidente do conselho diretivo, Licenciado [nome]:
 
 3.1 - Assinar os contratos previstos em plano de atividades objeto de aprovação ministerial ou de homologação;
 
@@ -172,7 +174,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 3.3 - Representação do INR, I. P., em todos os atos públicos que este intervenha.
 
-4 - Na vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller:
+4 - Na vice-presidente do conselho diretivo, mestre [nome]:
 
 4.1 - Assinar ordens de pagamento e de recebimento;
 
@@ -218,9 +220,9 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6 - Nas suas faltas e impedimentos:
 
-6.1 - A vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, substitui o presidente do conselho diretivo, licenciado José Manuel Braga Madeira Serôdio;
+6.1 - A vice-presidente do conselho diretivo, mestre [nome], substitui o presidente do conselho diretivo, licenciado [nome];
 
-6.2 - O presidente do conselho diretivo, licenciado José Manuel Braga Madeira Serôdio, substitui a vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller.
+6.2 - O presidente do conselho diretivo, licenciado [nome], substitui a vice-presidente do conselho diretivo, mestre [nome].
 
 7 - A presente deliberação produz efeitos à data de 1 de Janeiro de 2014, ficando ratificados todos os atos entretanto praticados no âmbito dos poderes ora delegados, nos termos do artigo 137.º do Código do Procedimento Administrativo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Tal implica a passagem de 3.343,06 m2 de "Espaços Florestais de Produção" par
 
 Para efeitos do disposto dos n.os 2 e 3 do artigo 122.º do RJIGT e para efeitos de eficácia, publicam-se as correções materiais aqui identificadas, as quais foram previamente comunicadas à Assembleia Municipal de Sernancelhe e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Norte.
 
-Mais torna público que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a sexta correção material do PDMS fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial, através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Município, sito na rua Dr. Oliveira Serrão, Sernancelhe.
+Mais torna público que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a sexta correção material do PDMS fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial, através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Município, sito na rua Dr. [nome], Sernancelhe.
 
 A sexta correção material do PDMS entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 

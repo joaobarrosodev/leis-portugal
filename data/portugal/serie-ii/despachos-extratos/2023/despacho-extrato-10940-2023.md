@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223317419:por
 title: Despacho (extrato) n.º 10940/2023
 short_title: null
-summary: Renovação da comissão de serviço das oficiais de justiça Ana Paula de Bastos Varela, Lúcia Maria Sarmento de Oliveira
-  e Maria João Antero Novo Maia de Loureiro
+summary: Renovação da comissão de serviço das oficiais de justiça [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 10940/2023
 
-Por meu despacho de 9 de outubro de 2023 e obtida a necessária autorização, são renovadas as comissões de serviço da escrivã-auxiliar Ana Paula de Bastos Silva Varela, da escrivã-adjunta Lúcia Maria Sarmento de Oliveira e da técnica de justiça adjunta Maria João Antero Novo Maia de Loureiro, do mapa de pessoal da Direcção-Geral da Administração da Justiça, a exercer funções no Departamento Central de Investigação e Ação Penal (DCIAP) da Procuradoria-Geral da República, com efeitos a 1 de outubro de 2023, pelo período de três anos.
+Por meu despacho de 9 de outubro de 2023 e obtida a necessária autorização, são renovadas as comissões de serviço da escrivã-auxiliar [nome], da escrivã-adjunta [nome] e da técnica de justiça adjunta [nome], do mapa de pessoal da Direcção-Geral da Administração da Justiça, a exercer funções no Departamento Central de Investigação e Ação Penal (DCIAP) da Procuradoria-Geral da República, com efeitos a 1 de outubro de 2023, pelo período de três anos.
 
 9 de outubro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente, procuradora-geral adjunta.
 

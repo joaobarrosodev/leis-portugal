@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,9 +115,9 @@ Assim, torna-se público que os interessados, querendo, devem dirigir as suas su
 
 e-mail: presidencia@cm-sintra.pt
 
-Fax: 21 923 85 93
+Fax: 21 [número]
 
-Entrega presencial: Lgº Dr. Virgílio Horta, em Sintra.
+Entrega presencial: Lgº Dr. [nome], em Sintra.
 
 20 de Dezembro de 2007. - O Presidente da Câmara, Fernando Jorge Loureiro de Roboredo Seara.
 

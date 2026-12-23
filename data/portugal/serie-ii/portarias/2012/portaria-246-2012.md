@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais PILAV
 
 Alferes, os:
 
-ASPOFG 134602 E Rui Miguel Rodrigues de Andrade - AFA.
+ASPOFG [número] E [nome] - AFA.
 
-ASPOFG 134564 J Tiago Manuel dos Santos Oliveira - AFA.
+ASPOFG [número] J [nome] - AFA.
 
-ASPOFG 134524 K João Carlos Romano Almeida - AFA.
+ASPOFG [número] K [nome] - AFA.
 
-ASPOFG 134559 B João Carlos Borges Carvalho - AFA.
+ASPOFG [número] B [nome] - AFA.
 
-ASPOFG 134568 A Pedro Tiago Rosa dos Santos - AFA.
+ASPOFG [número] A [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 

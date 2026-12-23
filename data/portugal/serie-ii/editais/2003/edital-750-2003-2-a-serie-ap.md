@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 750/2003 (2.ª série) - AP. - Defensor Oliveira Moura, presidente d
 
 Torna-se público que a Assembleia Municipal de Viana do Castelo, por deliberação tomada em sua sessão de 30 de Abril findo, por solicitação da Câmara Municipal de Viana do Castelo, em cumprimento da deliberação camarária de 9 do mesmo mês de Abril, declarou a utilidade pública e urgência da expropriação da parcela de terreno adiante mencionada e da planta cadastral constante do processo, necessária à obra de alargamento da via lateral norte do viaduto do Hospital de Santa Luzia:
 
-Parcela de terreno sita na Avenida de 25 de Abril, freguesia de Santa Maria Maior, da cidade de Viana do Castelo, com a área de 68,73 m2, a desanexar do prédio urbano inscrito na respectiva matriz predial sob o artigo 1192.º e descrito na conservatória do registo predial sob o n.º 68 979, a fl. 112 v.º do livro n.º B174.
+Parcela de terreno sita na Avenida de 25 de Abril, freguesia de Santa Maria Maior, da cidade de Viana do Castelo, com a área de 68,73 m2, a desanexar do prédio urbano inscrito na respectiva matriz predial sob o artigo 1192.º e descrito na conservatória do registo predial sob o n.º [número] 979, a fl. 112 v.º do livro n.º B174.
 
 A referida deliberação foi tomada ao abrigo do disposto no artigo 14.º, n.º 2, conjugado com os artigos 10.º e 15.º, todos do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro.
 

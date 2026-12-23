@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 874/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-MGEN (50021711) Victor Manuel Domingos - passagem à situação de reserva, nos termos da alínea a) do artigo 167.º do EMFAR, aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, devendo ser considerado nesta situação desde 6 de Janeiro de 1998. Fica com a remuneração mensal de 647 780$00. Conta 45 anos e 11 meses de serviço, nos termos do artigo 47.º do EMFAR.
+MGEN ([número]) [nome] - passagem à situação de reserva, nos termos da alínea a) do artigo 167.º do EMFAR, aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, devendo ser considerado nesta situação desde 6 de Janeiro de 1998. Fica com a remuneração mensal de 647 780$00. Conta 45 anos e 11 meses de serviço, nos termos do artigo 47.º do EMFAR.
 
 7 de Fevereiro de 2001. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,20 +138,20 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Doutor Aníbal Traça Carvalho de Almeida, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís António Serralva Vieira de Sá, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Elmano da Fonseca Margato, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Doutor Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Doutor José Américo Dias Pinto, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Doutor Pedro António Amado de Assunção, professor-coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Doutor [nome], professor-coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Doutor Sérgio Manuel Maciel de Faria, professor-coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Doutor [nome], professor-coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
 2 de Fevereiro de 2004. - O Presidente, José Manuel Torres Farinha.

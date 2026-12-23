@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853391:por
 title: Portaria n.º 726/2012
 short_title: null
-summary: Passagem à situação de reforma do TCOR ENGAED ADCN-e 086017-E, Luís Antunes da Silva Reis
+summary: Passagem à situação de reforma do TCOR ENGAED ADCN-e [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais ENGAED
 
-TCOR ENGAED ADCN-e 086017-E Luís Antunes da Silva Reis - DGAIED
+TCOR ENGAED ADCN-e [número] [nome] - DGAIED
 
 Conta esta situação desde 21 de novembro de 2012.
 
 Transita para o ARQC desde a mesma data.
 
-29 de novembro de 2012. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+29 de novembro de 2012. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 206569777

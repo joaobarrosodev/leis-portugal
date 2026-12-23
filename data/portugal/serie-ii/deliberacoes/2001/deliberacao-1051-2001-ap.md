@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1051/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 2 de Maio de 2001, no uso das competências delegadas:
 
-Francisco José Pereira Alves - promovido, precedido de concurso, no lugar de chefe de serviço de pneumologia da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de chefe de serviço de pneumologia da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
-Ana Isabel Rego Rodrigues - nomeada provisoriamente, precedida de concurso, no lugar de técnica de próteses dentárias de 2.ª classe da carreira de técnica de diagnóstico e terapêutica do quadro de pessoal deste Centro.
+[nome] - nomeada provisoriamente, precedida de concurso, no lugar de técnica de próteses dentárias de 2.ª classe da carreira de técnica de diagnóstico e terapêutica do quadro de pessoal deste Centro.
 
-Paulo Alexandre Mendes Gouveia - nomeado, em comissão de serviço, precedido de concurso, no lugar de motorista de ligeiros da carreira de pessoal auxiliar do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
+[nome] - nomeado, em comissão de serviço, precedido de concurso, no lugar de motorista de ligeiros da carreira de pessoal auxiliar do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

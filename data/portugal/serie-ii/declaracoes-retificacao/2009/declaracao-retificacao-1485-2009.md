@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Por ter sido publicado com inexactidão o despacho (extracto) n.º 21983/2008, i
 
 Por despacho do Reitor da Universidade de Évora de 7 de Maio de 2008:
 
-Doutora Maria do Rosário Fernandes Félix - assistente, admitida como professora auxiliar, através de contrato administrativo de provimento, por conveniência urgente de serviço, válido pelo período de cinco anos, com efeitos a 21 de Junho de 2008, considerando-se rescindido o contrato anterior a partir da mesma data.
+Doutora [nome] - assistente, admitida como professora auxiliar, através de contrato administrativo de provimento, por conveniência urgente de serviço, válido pelo período de cinco anos, com efeitos a 21 de Junho de 2008, considerando-se rescindido o contrato anterior a partir da mesma data.
 
 4 de Junho de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

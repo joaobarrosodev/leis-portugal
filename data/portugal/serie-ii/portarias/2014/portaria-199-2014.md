@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1343565:por
 title: Portaria n.º 199/2014
 short_title: null
-summary: Passagem à situação de reserva do MAJ SGE 05551880, José da Silva Clemente
+summary: Passagem à situação de reserva do MAJ SGE [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 ###### Artigo único
 
-Manda o Chefe do Estado-Maior do Exército que o Maj SGE NIM 05551880 José da Silva Clemente, transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do Artigo 3.º do DL-166/05 de 23 set, conjugado com a alínea e) do n.º 2 do Artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 16 de dezembro de 2013.
+Manda o Chefe do Estado-Maior do Exército que o [nome] [número] [nome], transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do Artigo 3.º do DL-166/05 de 23 set, conjugado com a alínea e) do n.º 2 do Artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 16 de dezembro de 2013.
 
-31 de janeiro de 2014. - Por subdelegação do Vice-Chefe do Estado- -Maior do Exército, após delegação do Chefe do Estado-Maior do Exército, o Major-General Diretor de Administração de Recursos Humanos, José António da Fonseca e Sousa, major-general.
+31 de janeiro de 2014. - Por subdelegação do Vice-Chefe do Estado- -Maior do Exército, após delegação do Chefe do Estado-Maior do Exército, o Major-General Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 207668047

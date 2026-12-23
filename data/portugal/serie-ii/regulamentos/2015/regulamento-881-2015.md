@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ d) A CEU - Cooperativa de Ensino Universitário, CRL será, adiante, denominada 
 
 3 - A Provedoria tem por âmbito específico apreciar todas as questões que envolvam os estudantes e que lhe sejam suscitadas por eles, pelos órgãos de governo da UAL ou pela Entidade Instituidora, com vista à defesa dos direitos e interesses legítimos dos estudantes da UAL.
 
-4 - A Provedoria exerce a sua atividade junto da Direção da CEU e da Reitoria da UAL, órgãos a quem formula recomendações e emite pareceres ou informações, respetivamente nos domínios de âmbito disciplinar ou das atividades pedagógicas e de investigação.
+4 - A Provedoria exerce a sua atividade junto da Direção da [nome], órgãos a quem formula recomendações e emite pareceres ou informações, respetivamente nos domínios de âmbito disciplinar ou das atividades pedagógicas e de investigação.
 
 ###### Artigo 2.º — Funções
 
@@ -280,7 +282,7 @@ c) Constate haverem já sido reparadas as injustiças, ilegalidades ou irregular
 
 1 - Das decisões sobre as reclamações ou queixas que proferir, incluindo as de indeferimento liminar ou de arquivamento, dará o Provedor conhecimento aos seus autores e destinatários, bem como às Direção da CEU, Reitoria da UAL e Associação Académica.
 
-2 - As recomendações do Provedor são vinculativas para os órgãos ou serviços da CEU e da UAL, após homologação pela Direção da CEU ou pela Reitoria da UAL, consoante, respetivamente, se reportem a questões de natureza disciplinar ou de atividade não docente ou às atividades docentes e de investigação, assim como respetiva qualidade e eficiência.
+2 - As recomendações do Provedor são vinculativas para os órgãos ou serviços da [nome], após homologação pela Direção da CEU ou pela Reitoria da UAL, consoante, respetivamente, se reportem a questões de natureza disciplinar ou de atividade não docente ou às atividades docentes e de investigação, assim como respetiva qualidade e eficiência.
 
 ### CAPÍTULO V — Disposições finais e transitórias
 

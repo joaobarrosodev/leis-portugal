@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ validation:
 
 # Deliberação n.º 1666/2003
 
-Deliberação n.º 1666/2003. - No dia 9 de Outubro de 2003, pelas 17 horas, na sede da Comisão de Coordenação e Desenvolvimento Regional do Algarve, reuniu o conselho administrativo, presidido pelo engenheiro José António de Campos Correia, presidente desta CCDR, engenheira Maria Valentina Filipe Coelho Calixto, vice-presidente desta CCDR, convocada face à ausência do vice-presidente Dr. Álvaro Viegas, designado para integrar o conselho administrativo, e Dr.ª Teresa Maria das Dores Ventura de Almeida Marques, administradora da ex-CCR Algarve, com a seguinte ordem de trabalho:
+Deliberação n.º 1666/2003. - No dia 9 de Outubro de 2003, pelas 17 horas, na sede da Comisão de Coordenação e Desenvolvimento Regional do Algarve, reuniu o conselho administrativo, presidido pelo engenheiro [nome], presidente desta CCDR, engenheira [nome], vice-presidente desta CCDR, convocada face à ausência do vice-presidente Dr. [nome], designado para integrar o conselho administrativo, e Dr.ª [nome], administradora da ex-CCR Algarve, com a seguinte ordem de trabalho:
 
 Ponto 1 - Validação dos pagamentos no homebanking;
 
 Ponto 2 - Atribuição dos fundos de maneio.
 
-Analisado e ponderado o assunto, incluído no ponto 1, deliberou o conselho administrativo, ao abrigo do n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, delegar no presidente desta CCDR, engenheiro José António de Campos Correia, competências para validação dos pagamentos no homebanking, com a faculdade de subdelegar nos funcionários com cargos dirigentes.
+Analisado e ponderado o assunto, incluído no ponto 1, deliberou o conselho administrativo, ao abrigo do n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, delegar no presidente desta CCDR, engenheiro [nome], competências para validação dos pagamentos no homebanking, com a faculdade de subdelegar nos funcionários com cargos dirigentes.
 
 Com referência ao assunto constante do ponto 2, o conselho administrativo deliberou, ao abrigo do disponto na alínea g) do n.º 4 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, e no artigo 32.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, conjugado com o artigo 16.º do [Decreto-Lei n.º 54/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2003-233303), de 28 de Março, aprovar a constituição dos seguintes fundos de maneio:
 
-Gabinete de Apoio Técnico de Faro, no valor de Euro 3500, sendo por ele responsável o director do GAT, arquitecto paisagista José Alberto Simões de Brito;
+Gabinete de Apoio Técnico de Faro, no valor de Euro 3500, sendo por ele responsável o director do GAT, arquitecto paisagista [nome];
 
-Gabinete Técnico de Tavira, no valor de Euro 3500, sendo por ele respnsável a directora do GAT, Dr.ª Ana Paula Neto Ferreira;
+Gabinete Técnico de Tavira, no valor de Euro 3500, sendo por ele respnsável a directora do GAT, Dr.ª [nome];
 
-Tesouraria, no valor de Euro 750, sendo por ele responsável a tesoureira Maria Paula do Carmo Russo da Silva;
+Tesouraria, no valor de Euro 750, sendo por ele responsável a tesoureira [nome];
 
-Eurogabinete, no valor de Euro 100, sendo por ele responsável o Dr. António Joaquim Correia Vairinhos.
+Eurogabinete, no valor de Euro 100, sendo por ele responsável o Dr. [nome].
 
 Nada mais havendo a tratar, encerrou-se a sessão, pelas 18 horas, de que se lavrou a presente acta que vai ser assinada por todos os membros presentes.
 

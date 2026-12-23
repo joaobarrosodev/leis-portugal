@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1184/2001
 
-Deliberação n.º 1184/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 14 de Março de 2001 (acta n.º 8/CA/2001), analizando a proposta DOLI/203, de 22 de Janeiro de 2001, da Comissão de Transferências, relativa ao pedido de transferência da Farmácia Fonseca, sita em Atouguia, freguesia de Atouguia, concelho de Ourém, distrito de Santarém, formulado em 10 de Julho de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera indeferir o pedido de transferência da Farmácia Fonseca para a Cova da Iria, Avenida do Beato Nuno, 73, freguesia de Fátima, concelho de Ourém, distrito de Santarém, ao abrigo do n.º 16.º, n.os 4 e 6, da Portaria n.º 938-A/99, de 22 de Outubro, conjugado com o artigo 50.º, n.º 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, na medida em que a farmácia é única na localidade, e existir na mesma uma extensão do Centro de Saúde, pelo que se colocam questões de cobertura farmacêutica. Acresce o facto de a Câmara Municipal competente ter emitido parecer desfavorável ao pedido.
+Deliberação n.º 1184/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 14 de Março de 2001 (acta n.º 8/CA/2001), analizando a proposta DOLI/203, de 22 de Janeiro de 2001, da Comissão de Transferências, relativa ao pedido de transferência da [nome], sita em Atouguia, freguesia de Atouguia, concelho de Ourém, distrito de Santarém, formulado em 10 de Julho de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera indeferir o pedido de transferência da [nome] para a Cova da Iria, Avenida [morada], freguesia de Fátima, concelho de Ourém, distrito de Santarém, ao abrigo do n.º 16.º, n.os 4 e 6, da Portaria n.º 938-A/99, de 22 de Outubro, conjugado com o artigo 50.º, n.º 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, na medida em que a farmácia é única na localidade, e existir na mesma uma extensão do Centro de Saúde, pelo que se colocam questões de cobertura farmacêutica. Acresce o facto de a Câmara Municipal competente ter emitido parecer desfavorável ao pedido.
 
 28 de Junho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

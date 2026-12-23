@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 51/2004 - AP. - Por despacho do conselho de administração da Administração Regional de Saúde do Norte de 29 de Outubro de 2003:
 
-André Soares Pereira - autorizada a ratificação do contrato de trabalho a termo certo pelo período de três meses, renovável por igual período, até ao limite de três meses, a partir de 1 de Outubro de 2003, para o exercício das funções de auxiliar de acção médica, escalão 1, índice 139.
+[nome] - autorizada a ratificação do contrato de trabalho a termo certo pelo período de três meses, renovável por igual período, até ao limite de três meses, a partir de 1 de Outubro de 2003, para o exercício das funções de auxiliar de acção médica, escalão 1, índice 139.
 
 26 de Novembro de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 762/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 11 de Janeiro de 2001:
 
-Maria Cília Marques Almeida, enfermeira - celebrado contrato administrativo de provimento, ao abrigo do disposto no n.º 2 do artigo 14.º, no n.º 1 do artigo 15.º e no artigo 16.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, artigo 66.º, nos seus n.os 15 a 22, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por conveniência de serviço, com início de funções a 15 de Janeiro de 2001, pelo período de um ano, considerando-se tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamento denunciado. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - celebrado contrato administrativo de provimento, ao abrigo do disposto no n.º 2 do artigo 14.º, no n.º 1 do artigo 15.º e no artigo 16.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, artigo 66.º, nos seus n.os 15 a 22, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por conveniência de serviço, com início de funções a 15 de Janeiro de 2001, pelo período de um ano, considerando-se tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamento denunciado. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 76/2009
 
-Por ter sido publicado com inexactidão no despacho (extracto) n.º 7494/2008, publicado no Diário da República, 2.ª série, n.º 52 de 13 de Março de 2008, relativo à homologação de contratos administrativos de serviço docente referente ao ano lectivo 2006-2007, rectifica-se que onde se lê «Sónia Fernando Monteiro Madeira» deve ler-se «José Fernando Monteiro Madeira».
+Por ter sido publicado com inexactidão no despacho (extracto) n.º 7494/2008, publicado no Diário da República, 2.ª série, n.º 52 de 13 de Março de 2008, relativo à homologação de contratos administrativos de serviço docente referente ao ano lectivo 2006-2007, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Dezembro de 2008. - A Presidente do Conselho Executivo, Maria Cândida Marques Brito.

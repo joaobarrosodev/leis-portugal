@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2404567:por
 title: Deliberação n.º 2201/2010
 short_title: null
-summary: Delegação de competências do conselho administrativo dos SASUTAD na administradora dos SASUTAD, Elsa Rocha Sousa
-  Justino
+summary: Delegação de competências do conselho administrativo dos SASUTAD na administradora dos SASUTAD, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +84,10 @@ validation:
 
 # Deliberação n.º 2201/2010
 
-Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho Administrativo, deliberou delegar na Dr.ª Elsa Rocha de Sousa Justino, Administradora dos SASUTAD, a competência para autorizar despesas com empreitadas de obras públicas e com a aquisição de bens móveis e serviços até ao montante de (euro) 5 000,00 (cinco mil euros), designadamente através do ajuste directo, autorizando os respectivos pagamentos, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos e praticar todos os actos a eles inerentes.
+Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho Administrativo, deliberou delegar na Dr.ª [nome], Administradora dos SASUTAD, a competência para autorizar despesas com empreitadas de obras públicas e com a aquisição de bens móveis e serviços até ao montante de (euro) 5 000,00 (cinco mil euros), designadamente através do ajuste directo, autorizando os respectivos pagamentos, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos e praticar todos os actos a eles inerentes.
 
 A presente delegação de competências produz efeitos à data da sua publicação no Diário da República, e, nos termos do n.º 1 do artigo 137.º do Código do Procedimento Administrativo, consideram-se ratificados todos os actos que, no âmbito dos poderes ora delegados, tenham sido entretanto praticados desde 23 de Julho de 2010.
 
-Serviços de Acção Social da Universidade de Trás-os-Montes e Alto Douro, 22 de Novembro de 2010. - O Conselho Administrativo dos SASUTAD: Carlos Alberto Sequeira - Elsa Justino - Isabel Pimenta.
+Serviços de Acção Social da Universidade de Trás-os-Montes e Alto Douro, 22 de Novembro de 2010. - O Conselho Administrativo dos SASUTAD: [nome] - [nome] - [nome].
 
 203972592

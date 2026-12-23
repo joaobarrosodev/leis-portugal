@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ Estão isentas do pagamento das taxas referentes à emissão das correspondentes
 
 Os interessados deverão apresentar as suas sugestões, por escrito, na Secção de Expediente e Serviços Gerais, dirigidas ao presidente da Câmara, dentro do prazo supra-indicado e nas horas de normal expediente.
 
-E eu, Verónia de Brito Castro, técnica superior principal, o subscrevi.
+E eu, [nome], técnica superior principal, o subscrevi.
 
 2 de Março de 2006. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.

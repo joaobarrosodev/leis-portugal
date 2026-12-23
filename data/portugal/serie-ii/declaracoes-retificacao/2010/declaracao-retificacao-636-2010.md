@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,6 +107,6 @@ Por ter saído com inexactidão, republica-se a listagem n.º 46/2010, publicada
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/03/063000000/1673316733.pdf)
 
-23 de Março de 2010. - A Alta-Comissária, Rosário Farmhouse.
+23 de Março de 2010. - A Alta-Comissária, [nome].
 
 203070356

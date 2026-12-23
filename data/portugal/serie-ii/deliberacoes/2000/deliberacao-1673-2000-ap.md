@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1673/2000 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2000:
 
-Dr.ª Isabel Maria dos Santos Redondo, assistente de gastrenterologia, escalão 1, índice 120, do quadro do Hospital de Reynaldo dos Santos, Vila Franca de Xira - nomeada, precedendo concurso, assistente de gastrenterologia, escalão 1, índice 120, em regime de dedicação exclusiva (quarenta e duas horas), do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a 1 de Agosto de 2000, por ter sido declarada a urgente conveniência de serviço, ficando exonerada do anterior lugar desde a mesma data.
+Dr.ª [nome], assistente de gastrenterologia, escalão 1, índice 120, do quadro do Hospital de Reynaldo dos Santos, Vila Franca de Xira - nomeada, precedendo concurso, assistente de gastrenterologia, escalão 1, índice 120, em regime de dedicação exclusiva (quarenta e duas horas), do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a 1 de Agosto de 2000, por ter sido declarada a urgente conveniência de serviço, ficando exonerada do anterior lugar desde a mesma data.
 
 13 de Setembro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

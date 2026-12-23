@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
 1 - O ponto 1. da Portaria nº 678/2007 (2.ª série) passa a ter a seguinte redacção:
 
-" 1 - Autorizar, nos termos do artigo 1º do Decreto-Lei nº 97/70, de 13 de Março, a cessão a título definitivo, ao Município da Nazaré, de uma parcela de terreno com a área de 296 394 m2, a destacar do prédio inscrito na matriz predial rústica da Nazaré sob o artigo 1 - Secção U1 a U19, descrito na Conservatória do Registo Predial da Nazaré na ficha nº 470/19860407/Nazaré e registado, a favor do Estado, pela inscrição G-1".
+" 1 - Autorizar, nos termos do artigo 1º do Decreto-Lei nº 97/70, de 13 de Março, a cessão a título definitivo, ao Município da Nazaré, de uma parcela de terreno com a área de 296 394 m2, a destacar do prédio inscrito na matriz predial rústica da Nazaré sob o artigo [número] - Secção U[número] a U19, descrito na Conservatória do Registo Predial [nome] na ficha nº [número]/Nazaré e registado, a favor do Estado, pela inscrição G-1".
 
 2 - O prazo de 90 dias para a celebração do auto de cessão a título definitivo e oneroso a que alude o n.º 5 da Portaria nº 678/2007 (2.ª série) inicia-se após a publicação da presente portaria.
 

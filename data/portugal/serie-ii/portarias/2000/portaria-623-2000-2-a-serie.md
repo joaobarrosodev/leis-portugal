@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 623/2000 (2.ª série)
 
-Portaria n.º 623/2000 (2.ª série). - Considerando que em 26 de Novembro de 1998 a licenciada Maria Manuela da Silva Aguiar Viana de Freitas cessou o exercício de funções dirigentes no cargo de directora de serviços do Departamento de Actividades Económicas da Câmara Municipal de Cascais;
+Portaria n.º 623/2000 (2.ª série). - Considerando que em 26 de Novembro de 1998 a licenciada [nome] cessou o exercício de funções dirigentes no cargo de directora de serviços do Departamento de Actividades Económicas da Câmara Municipal de Cascais;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, em conjugação com o disposto no n.º 1 do artigo 1.º do [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro:
 

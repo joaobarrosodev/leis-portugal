@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886514212:por
 title: Deliberação n.º 1175/2024
 short_title: null
-summary: Delegação de competências no diretor do Centro, Dr. Paulo José Gomes Langrouva.
+summary: Delegação de competências no diretor do Centro, Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de Competências
 
-O Conselho de Administração (CA), sem prejuízo do direito de avocação, ao abrigo do disposto na alínea d), cláusula VIII, capítulo I, do Protocolo que cria o Centro de Formação Profissional dos Trabalhadores de Escritório, Comércio, Serviços e Novas Tecnologias (CITEFORMA), homologado e publicado em anexo à [Portaria n.º 764/87](https://diariodarepublica.pt/dr/detalhe/portaria/764-1987-494867), de 3 de setembro, e da qual faz parte integrante, delibera delegar no Diretor, Mestre Paulo José Gomes Langrouva, nomeado por despacho do Senhor Secretário de Estado do Trabalho, de 28 de agosto de 2023, competências para, no âmbito das atribuições do CITEFORMA, exercer os seguintes poderes:
+O Conselho de Administração (CA), sem prejuízo do direito de avocação, ao abrigo do disposto na alínea d), cláusula VIII, capítulo I, do Protocolo que cria o Centro de Formação Profissional dos Trabalhadores de Escritório, Comércio, Serviços e Novas Tecnologias (CITEFORMA), homologado e publicado em anexo à [Portaria n.º 764/87](https://diariodarepublica.pt/dr/detalhe/portaria/764-1987-494867), de 3 de setembro, e da qual faz parte integrante, delibera delegar no Diretor, Mestre [nome], nomeado por despacho do Senhor Secretário de Estado do Trabalho, de 28 de agosto de 2023, competências para, no âmbito das atribuições do CITEFORMA, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

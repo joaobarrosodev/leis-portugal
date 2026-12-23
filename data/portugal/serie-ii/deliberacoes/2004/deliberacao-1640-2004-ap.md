@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1640/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 9 de Julho de 2004:
 
-Francisco José Nogueira Câncio, técnico de informática de grau 1, nível 2, do quadro do Hospital de D. Estefânia - nomeado, precedendo concurso, técnico de informática de grau 2, nível 1, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], técnico de informática de grau 1, nível 2, do quadro do Hospital de D. Estefânia - nomeado, precedendo concurso, técnico de informática de grau 2, nível 1, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 23 de Julho de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

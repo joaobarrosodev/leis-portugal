@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -784,7 +786,7 @@ b) A existência de tantas assembleias de voto como futuras delegações regiona
 
 3 - Os mandatos dos titulares dos órgãos eleitos em eleições extraordinárias cessam com a tomada de posse dos titulares eleitos para o respectivo órgão nas eleições ordinárias a realizar posteriormente.
 
-28 de Dezembro de 2009. - Presidente da Comissão Instaladora, Telmo Ventura Mourinho Baptista.
+28 de Dezembro de 2009. - Presidente da Comissão Instaladora, [nome].
 
 ## ANEXO I — Áreas correspondentes às delegações regionais
 

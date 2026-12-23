@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 33/2007
 
-Considerando que a licenciada Maria Rosa Flores Santos Silva, clínica geral, da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar no quadro de pessoal do Hospital Distrital de Faro, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Algarve, onde exerce funções no Centro de Saúde de Faro;
+Considerando que a licenciada [nome], clínica geral, da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar no quadro de pessoal do Hospital Distrital de Faro, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Algarve, onde exerce funções no Centro de Saúde de Faro;
 
 Considerando que, nos termos do disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi conferida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, a transferência para outro serviço de funcionários nomeados em lugar a extinguir quando vagar faz-se mediante a criação de lugar, a extinguir quando vagar, no quadro de pessoal do serviço ou organismo do destino:
 

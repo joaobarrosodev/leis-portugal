@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Declaração n.º 93/2008
 
-Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal da Covilhã, na sessão ordinária de 14 de Dezembro de 2007, com base na resolução da Câmara Municipal da Covilhã de 19 de Outubro de 2007, e tendo em vista a concretização do Plano de Pormenor da Zona da Estação, que se tornou eficaz com a publicação da [Portaria n.º 691/93](https://diariodarepublica.pt/dr/detalhe/portaria/691-1993-346738) de 22 de Julho, no Diário da República, 1.ª série B, n.º 170, da mesma data, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta anexa, com a área de 849,80 m2, localizada em Pedrógão, próximo da Estação do Caminho de Ferro que faz parte do prédio inscrito na matriz predial rústica sob o artigo 102º e descrito na Conservatória do Registo Predial sob o n.º 00629/21052004, da freguesia de S. Pedro, Concelho da Covilhã, necessária e destinada à concretização da obra de Requalificação Urbana da Zona da Estação para construção de novo arruamento urbano.
+Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal da Covilhã, na sessão ordinária de 14 de Dezembro de 2007, com base na resolução da Câmara Municipal da Covilhã de 19 de Outubro de 2007, e tendo em vista a concretização do Plano de Pormenor da Zona da Estação, que se tornou eficaz com a publicação da [Portaria n.º 691/93](https://diariodarepublica.pt/dr/detalhe/portaria/691-1993-346738) de 22 de Julho, no Diário da República, 1.ª série B, n.º 170, da mesma data, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta anexa, com a área de 849,80 m2, localizada em Pedrógão, próximo da Estação do Caminho de Ferro que faz parte do prédio inscrito na matriz predial rústica sob o artigo [número]º e descrito na Conservatória do Registo Predial sob o n.º [número], da freguesia de S. Pedro, Concelho da Covilhã, necessária e destinada à concretização da obra de Requalificação Urbana da Zona da Estação para construção de novo arruamento urbano.
 
 A previsão do montante dos encargos a suportar com a expropriação de acordo com o relatório de avaliação efectuado pelo perito é de (euro) 36.874,15.
 
-São proprietários da parcela Maria Isabel Vaz Crespo de Carvalho e Maria Clara Vaz Crespo de Carvalho.
+São proprietários da parcela [nome].
 
 A expropriação limita-se ao necessário para a realização do seu fim, ou seja, à execução da obra de Requalificação Urbana da Zona da Estação para construção de novo arruamento urbano.
 

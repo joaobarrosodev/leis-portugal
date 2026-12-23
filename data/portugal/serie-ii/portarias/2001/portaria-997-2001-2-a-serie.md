@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Portaria n.º 997/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
-1 - A lotação completa e normal do NRP Schultz Xavier é a que consta do mapa anexo à presente portaria, da qual faz parte integrante.
+1 - A lotação completa e normal do NRP [nome] é a que consta do mapa anexo à presente portaria, da qual faz parte integrante.
 
 2 - É revogada a portaria do almirante Chefe do Estado-Maior da Armada, n.º 1007/97 (2.ª série), de 13 de Novembro, alterada pela portaria n.º 743/99 (2.ª série), de 13 de Julho.
 
 23 de Maio de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 
-## ANEXO — Lotação completa e normal do NRP Schultz Xavier
+## ANEXO — Lotação completa e normal do NRP [nome]
 
 Oficiais:
 

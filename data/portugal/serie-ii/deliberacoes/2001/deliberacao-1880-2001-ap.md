@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1880/2001 - AP. - Por deliberação do conselho de administração de 28 de Setembro de 2001:
 
-Lina Rosa da Silva Dias - nomeada definitivamente após concurso interno geral de acesso técnica principal de farmácia do quadro deste hospital, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome] - nomeada definitivamente após concurso interno geral de acesso técnica principal de farmácia do quadro deste hospital, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
-Eduardo Jorge Pena de Oliveira - autorizada a renovação do contrato de trabalho a termo certo como auxiliar de acção médica, pelo período de seis meses, com efeitos a partir de 8 de Novembro de 2001.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo como auxiliar de acção médica, pelo período de seis meses, com efeitos a partir de 8 de Novembro de 2001.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

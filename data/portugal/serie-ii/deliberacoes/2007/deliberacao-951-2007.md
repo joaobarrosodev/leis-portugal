@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2383475:por
 title: Deliberação n.º 951/2007
 short_title: null
-summary: Contrato a termo certo da enfermeira Ana Catarina de Oliveira Antunes
+summary: Contrato a termo certo da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Contrato a termo certo
 
-Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 12 de Abril de 2007, foi ratificado o contrato de trabalho a termo certo de Ana Catarina de Oliveira Antunes, por três meses, eventualmente renováveis por um único igual período, para o exercício de funções na categoria de enfermeira, ao abrigo do n.º 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e posteriormente pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com efeitos a 26 de Março de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 12 de Abril de 2007, foi ratificado o contrato de trabalho a termo certo de [nome], por três meses, eventualmente renováveis por um único igual período, para o exercício de funções na categoria de enfermeira, ao abrigo do n.º 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e posteriormente pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com efeitos a 26 de Março de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Maio de 2007. - A Administradora, Margarida Jordão.
 

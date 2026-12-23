@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 745/2003 (2.ª série)
 
-Portaria n.º 745/2003 (2.ª série). - Pela portaria n.º 608/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 74, de 28 de Março de 2001, foi autorizada a cessão, a título definitivo, à Câmara Municipal de Oliveira de Azeméis da antiga Escola Preparatória de Bento Carqueja, sita na freguesia e concelho de Oliveira de Azeméis, distrito de Aveiro, para instalação de uma academia de música e de um instituto de línguas.
+Portaria n.º 745/2003 (2.ª série). - Pela portaria n.º 608/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 74, de 28 de Março de 2001, foi autorizada a cessão, a título definitivo, à Câmara Municipal de Oliveira de Azeméis da antiga Escola Preparatória de [nome], sita na freguesia e concelho de Oliveira de Azeméis, distrito de Aveiro, para instalação de uma academia de música e de um instituto de línguas.
 
 A Câmara Municipal de Oliveira de Azeméis pretende agora que o referido imóvel seja utilizado para actividades educativas e culturais ou de interesse municipal, finalidades que se consideram, também, de interesse público.
 

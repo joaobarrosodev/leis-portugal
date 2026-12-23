@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2149956:por
 title: Portaria n.º 52/2010
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TOCC 062162-F, António Jorge dos Santos Pereira Henriques, e do MAJ TOCC 057394-K,
-  António José Mendes Nunes
+summary: Promoção ao posto de TCOR dos MAJ TOCC [número], [nome], e do MAJ TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,18 +102,18 @@ Quadro de Oficiais TOCC
 
 Tenente-coronel:
 
-MAJ TOCCADCN062162-F António Jorge dos Santos Pereira Henriques, EMGFA
+MAJ TOCCADCN062162-F [nome], EMGFA
 
-MAJ TOCCQ 057394-K António José Mendes Nunes, CA
+MAJ TOCCQ [número] [nome], CA
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCC 049891-C Valdemar José Barcoso Lourenço, verificada em 10DEZ09.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCC [número] [nome], verificada em 10DEZ09.
 
 Contam a antiguidade e os efeitos administrativos desde 10DEZ09.
 
-Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TOCC 062163-D Luís Manuel Pimentão Viana.
+Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TOCC [número] [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-Ministério da Defesa Nacional, 14 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 14 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202780109

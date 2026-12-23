@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1166/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 21 de Junho de 2004:
 
-Silvina Maria Sousa Santos Cunha - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de assistente administrativo no Centro de Saúde de Gouveia, com início a 12 de Fevereiro de 2004, correspondendo-lhe o escalão 1, índice 199.
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de assistente administrativo no Centro de Saúde de Gouveia, com início a 12 de Fevereiro de 2004, correspondendo-lhe o escalão 1, índice 199.
 
-Marco António Mota Martinho - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de auxiliar de acção médica no Centro de Saúde de Gouveia, com início a 1 de Junho de 2004, correspondendo-lhe o escalão 1, índice 142.
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de auxiliar de acção médica no Centro de Saúde de Gouveia, com início a 1 de Junho de 2004, correspondendo-lhe o escalão 1, índice 142.
 
-Carlos Alberto Albuquerque dos Santos - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de auxiliar de acção médica no Centro de Saúde de Gouveia, com início a 1 de Junho de 2004, correspondendo-lhe o escalão 1, índice 142.
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde ([Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março), para exercer funções equivalentes à categoria de auxiliar de acção médica no Centro de Saúde de Gouveia, com início a 1 de Junho de 2004, correspondendo-lhe o escalão 1, índice 142.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

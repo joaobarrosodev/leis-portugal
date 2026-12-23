@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (C
 
 A) A prática de decisões expressas de não oposição e ainda de decisões de oposição fundamentadas na falta ou insuficiência de documentos instrutórios relativos a comunicações prévias sujeitas a oposição da CMVM previstas no Regime Geral dos Organismos de Investimento Coletivo, aprovado pelo [Decreto-Lei n.º 16/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), de 24 de fevereiro de 2015, na sua redação atual (RGOIC), no Regime Jurídico da Titularização de Créditos, aprovado pelo [Decreto-Lei n.º 453/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/453-1999-693810), de 5 de novembro, na sua versão atual (RJTC), e no Regime das Empresas de Investimento, aprovado pelo [Decreto-Lei n.º 109-H/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), de 10 de dezembro (REI), nas pessoas e com respeito às comunicações específicas a seguir identificadas:
 
-1) No Dr. Rui Pinto, vogal do Conselho de Administração:
+1) No Dr. [nome], vogal do Conselho de Administração:
 
 a) Aquisição potencial de participação qualificada em sociedades gestoras de organismos de investimento coletivo (SGOIC) autorizadas a gerir OICVM, tal como prevista no artigo 71.º-W do RGOIC;
 
@@ -135,7 +137,7 @@ f) Designação ou intenção de designação de membros do órgão de administr
 
 g) Alterações substanciais ao contrato de sociedade em matéria de denominação social e redução do capital social, relativos a EI, tal como previstas no artigo 15.º, n.º 4, do REI;
 
-2) Nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dr.ª Carla Rodrigues da Mãe e Dr.ª Florbela Razina, individualmente:
+2) Nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dr.ª [nome].ª [nome], individualmente:
 
 a) Alterações relevantes aos documentos constitutivos de organismos de investimento coletivo (OIC) regulados pelo RGOIC, tal como previstas no artigo 25.º, n.º 2, do RGOIC;
 
@@ -159,7 +161,7 @@ j) Alterações subsequentes às condições da autorização de STC, excluindo 
 
 k) Alterações substanciais aos requisitos da autorização da EI, nomeadamente aos elementos apresentados nos termos da regulamentação da União relativa à autorização de EI, excluindo as alterações respeitantes ao contrato de sociedade em matéria de denominação social e redução do capital social, tal como previstas no artigo 15.º, n.º 4, do REI;
 
-B) A prática dos atos a seguir enumerados, nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dr.ª Carla Rodrigues da Mãe e Dr.ª Florbela Razina, individualmente:
+B) A prática dos atos a seguir enumerados, nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dr.ª [nome].ª [nome], individualmente:
 
 1) A emissão de certidões nos termos do Regime de Acesso à Informação Administrativa e Ambiental e de Reutilização dos Documentos Administrativos («RAIA»), aprovado pela [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto;
 

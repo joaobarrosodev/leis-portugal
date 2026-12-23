@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Declaração de rectificação n.º 1104/2009
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 71, de 13 de Abril de 2009, a deliberação n.º 1102/2009, rectifica-se que onde se lê, na pág. 14912:
 
-"... Licenciada Margarida Maria Dias Pereira Lopes Bastos, Procuradora da República no Tribunal Administrativo e Fiscal de Sintra - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Évora, como auxiliar;
+"... Licenciada [nome], Procuradora da República no Tribunal Administrativo e Fiscal de Sintra - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Évora, como auxiliar;
 
-Licenciada Filomena de Jesus Marques de Oliveira, Procuradora da República na área de jurisdição criminal de Lisboa - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Lisboa, como auxiliar;
+Licenciada [nome], Procuradora da República na área de jurisdição criminal de Lisboa - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Lisboa, como auxiliar;
 
-Licenciado António Augusto Vara Freire, Procurador da República no Tribunal Tributário de Lisboa - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
+Licenciado [nome], Procurador da República no Tribunal Tributário de Lisboa - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
 
-Licenciado Manuel Pinho Martins, Procurador da República no Tribunal Administrativo e Fiscal do Porto - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
+Licenciado [nome], Procurador da República no Tribunal Administrativo e Fiscal do Porto - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
 
-Licenciado Firmino Ramos Falcão, Procurador da República no Tribunal Administrativo e Fiscal de Castelo Branco - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;..."
+Licenciado [nome], Procurador da República no Tribunal Administrativo e Fiscal de Castelo Branco - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;..."
 
 Deve ler-se:
 
-"... Licenciada Margarida Maria Dias Pereira Lopes Bastos, Procuradora da República no Tribunal Administrativo e Fiscal de Sintra - promovida a Procuradora-Geral Adjunta e colocada no Tribunal Central Administrativo Sul, como auxiliar;
+"... Licenciada [nome], Procuradora da República no Tribunal Administrativo e Fiscal de Sintra - promovida a Procuradora-Geral Adjunta e colocada no Tribunal Central Administrativo Sul, como auxiliar;
 
-Licenciada Filomena de Jesus Marques de Oliveira, Procuradora da República na área de jurisdição criminal de Lisboa - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Lisboa, como auxiliar;
+Licenciada [nome], Procuradora da República na área de jurisdição criminal de Lisboa - promovida a Procuradora-Geral Adjunta e colocada na Procuradoria-Geral Distrital de Lisboa, como auxiliar;
 
-Licenciado António Augusto Vara Freire, Procurador da República no Tribunal Tributário de Lisboa - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
+Licenciado [nome], Procurador da República no Tribunal Tributário de Lisboa - promovido a Procurador-Geral Adjunto e colocado no Tribunal Central Administrativo Sul, como auxiliar;
 
-Licenciado Manuel Pinho Martins, Procurador da República no Tribunal Administrativo e Fiscal do Porto - promovido a Procurador-Geral Adjunto e colocado, por conveniência de serviço, no Tribunal Central Administrativo Norte, em regime de destacamento, como auxiliar;
+Licenciado [nome], Procurador da República no Tribunal Administrativo e Fiscal do Porto - promovido a Procurador-Geral Adjunto e colocado, por conveniência de serviço, no Tribunal Central Administrativo Norte, em regime de destacamento, como auxiliar;
 
-Licenciado Firmino Ramos Falcão, Procurador da República no Tribunal Administrativo e Fiscal de Castelo Branco - promovido a Procurador-Geral Adjunto e colocado na Procuradoria-Geral Distrital de Évora, como auxiliar;..."
+Licenciado [nome], Procurador da República no Tribunal Administrativo e Fiscal de Castelo Branco - promovido a Procurador-Geral Adjunto e colocado na Procuradoria-Geral Distrital de Évora, como auxiliar;..."
 
 13 de Abril de 2009. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

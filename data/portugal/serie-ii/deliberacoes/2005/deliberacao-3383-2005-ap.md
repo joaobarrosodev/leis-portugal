@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3383/2005 - AP. - Por deliberação de 18 de Agosto de 2005 da Comissão Instaladora do Hospital do Litoral Alentejano:
 
-Maria Virgínia de Matos Salema, técnica principal de radiologia - autorizada a equiparação a bolseiro a tempo parcial (50%) para frequentar o 2.º ciclo dos cursos bietápicos de licenciatura em Radiologia, excepto no período das pausas lectivas, a partir de 12 de Setembro de 2005, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal de radiologia - autorizada a equiparação a bolseiro a tempo parcial (50%) para frequentar o 2.º ciclo dos cursos bietápicos de licenciatura em Radiologia, excepto no período das pausas lectivas, a partir de 12 de Setembro de 2005, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

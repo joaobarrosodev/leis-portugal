@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 388/2007
 
-Por deliberação de 1 de Fevereiro de 2007 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, Paula Cristina Martins da Mónica e Valéria Cristina Brito Ramos, técnicas de 1.ª classe de diagnóstico e terapêutica, área de cardiopneumologia, foram nomeadas, precedendo concurso, técnicas principais de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 1 de Fevereiro de 2007 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, [nome], técnicas de 1.ª classe de diagnóstico e terapêutica, área de cardiopneumologia, foram nomeadas, precedendo concurso, técnicas principais de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Fevereiro de 2007. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

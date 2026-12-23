@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Onde se lê:
 | Municípios | Nome dos profissionais | Carreira/categoria | Nível remuneratório | Data produção efeitos |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| Alcanena | Paulo Alexandre Costa Fonseca | Assistente operacional | 5 | 01/10/2023 |
-| Almada | Ana Paula Silva Figueiredo | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Ana Maria Luz Candeias Santos | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Almada | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
 | [...] | [...] | [...] | [...] | [...] |
 
 deve ler-se:
@@ -104,8 +106,8 @@ deve ler-se:
 | Municípios | Nome dos profissionais | Carreira/categoria | Nível remuneratório | Data produção efeitos |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| Alcanena | Paulo Alexandre Costa Fonseca | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Ana Maria Luz Candeias Santos | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
 | [...] | [...] | [...] | [...] | [...] |
 
 23 de julho de 2025. - A Vice-Presidente do Conselho Diretivo da ARSLVT, IP, Laura Silveira.

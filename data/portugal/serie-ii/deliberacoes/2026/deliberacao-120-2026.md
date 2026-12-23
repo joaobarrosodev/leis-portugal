@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 120/2026
 
-Ao abrigo do n.º 3 do artigo 17.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Viseu e do artigo 42.º do Código de Procedimento Administrativo, torna-se pública a designação, por parte do Presidente da Escola Superior de Tecnologia e Gestão de Viseu, Professor Doutor Eduardo Miguel Teixeira Mendonça Gouveia, do Sr. Vice-Presidente, Professor Doutor Paulo Joaquim Antunes Vaz, para substituição nas suas ausências, faltas, impedimentos e incapacidades temporárias.
+Ao abrigo do n.º 3 do artigo 17.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Viseu e do artigo 42.º do Código de Procedimento Administrativo, torna-se pública a designação, por parte do Presidente da Escola Superior de Tecnologia e Gestão de Viseu, Professor Doutor [nome], do Sr. Vice-Presidente, Professor Doutor [nome], para substituição nas suas ausências, faltas, impedimentos e incapacidades temporárias.
 
 13 de janeiro de 2026. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

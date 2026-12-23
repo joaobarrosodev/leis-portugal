@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1718/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 9 de Agosto de 2001:
 
-Ana Cristina Vieira Troca Fernandes, Ana Cristina Pires Gonçalves, José Manuel Peres Barros, Maria Helena Oliveira Leal Reis Barbosa, Rui José Antunes Cariano, Lucília Cristina Marta dos Santos Pereira, José Martins de Andrade, Helena Maria Vieira da Costa Silva, Ilda da Conceição Prata Marques Valente, Maria Fernanda Teixeira Amaro, Paula Cristina dos Santos Dias, Deolinda Maria Fernandes dos Santos Pires, Maria Augusta dos Santos Escaleira, Maria Irene Mota Garcia Marcos, Maria Judite Martins dos Santos, Maria Amália Silvério Santos, Maria de Fátima Purificação Borrego Frade, Maria Goretti Alpendre Elias, Teresa Margarida Almeida Fernandes Lopes, Nuno Ricardo Brites Ramos, António José Amaral, Célia de Jesus, Vítor Miguel Nascimento Pires e Joaquim de Jesus Ferreira - nomeados provisoriamente, por urgente conveniência de serviço, com efeitos a 16 de Agosto de 2001, precedendo concurso, para a categoria de auxiliar de acção médica do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos dos Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 1, índice 134, nos termos do decreto-lei de execução orçamental para o ano de 2001.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados provisoriamente, por urgente conveniência de serviço, com efeitos a 16 de Agosto de 2001, precedendo concurso, para a categoria de auxiliar de acção médica do quadro de pessoal do Hospital de Sousa [nome], Guarda, nos termos dos Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 1, índice 134, nos termos do decreto-lei de execução orçamental para o ano de 2001.
 
 3 de Setembro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

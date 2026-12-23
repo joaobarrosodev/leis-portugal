@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 948/2022
 
-Por ter sido publicado com inexatidão o [Aviso n.º 19201/2022](https://diariodarepublica.pt/dr/detalhe/aviso/19201-2022-201913357), publicado no Diário da República, 2.ª série, parte C, n.º 194, de 7 de outubro, retifica-se que onde se lê «Marco André Lourenço Rodrigues» deve ler-se «Marco André Loureiro Rodrigues».
+Por ter sido publicado com inexatidão o [Aviso n.º 19201/2022](https://diariodarepublica.pt/dr/detalhe/aviso/19201-2022-201913357), publicado no Diário da República, 2.ª série, parte C, n.º 194, de 7 de outubro, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 2 de novembro de 2022. - O Diretor, Júlio Dias dos Santos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Declaração n.º 29/2000 (2.ª série). - Ao terminar no dia 3 de Janeiro de 20
 
 Nestes termos, reconhecemos publicamente a colaboração prestada pelos seguintes dirigentes:
 
-Dr. António Faria Vaz.
+Dr. [nome].
 
-Dr. António Melo Gouveia.
+Dr. [nome].
 
-Dr. Carlos Reis.
+Dr. [nome].
 
-Dr.ª Emília Alves.
+Dr.ª [nome].
 
-Dr.ª Fátima Neutel.
+Dr.ª [nome].
 
-Dr.ª Graça Ferreira.
+Dr.ª [nome].
 
-Dr. Eduardo Mesquita da Cruz.
+Dr. [nome].
 
-Dr.ª Isabel Abreu.
+Dr.ª [nome].
 
-Dr.ª Maria de Jesus Rosa.
+Dr.ª [nome].
 
-Dr.ª Maria José Pinto Lopes.
+Dr.ª [nome].
 
-Dr.ª Raquel Basto.
+Dr.ª [nome].
 
-Dr.ª Teresa Isidoro.
+Dr.ª [nome].
 
 30 de Dezembro de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - Rui Santos Ivo, vogal - Maria Armanda Miranda, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de Oficiais TMMEL
 
 Coronel:
 
-TCOR TMMEL ADCN 018012-C, José Claudino Domingues, EMGFA.
+TCOR TMMEL ADCN [número], [nome], EMGFA.
 
-TCOR TMMEL ADCN 036495-K, José António Paulino Gabriel, IASFA.
+TCOR TMMEL ADCN [número], [nome], IASFA.
 
-TCOR TMMEL Q 036505-L, Joaquim José da Silva Ferreira, COFA.
+TCOR TMMEL Q [número], [nome], COFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR TMMEL 018008-E Simão António Rebotim Rosado, verificada em 23OUT08.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR TMMEL [número] [nome], verificada em 23OUT08.
 
 Contam a antiguidade e os efeitos administrativos desde 23OUT08.
 

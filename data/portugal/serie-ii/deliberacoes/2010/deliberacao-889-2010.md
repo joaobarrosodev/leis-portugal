@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2236133:por
 title: Deliberação n.º 889/2010
 short_title: null
-summary: Prorrogação da situação de mobilidade - técnica superior Maria da Graça Cunha Torres Silva
+summary: Prorrogação da situação de mobilidade - técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho de Administração da ARSLVT de 26 de Março de 2010:
 
-Nos termos do n.º 2 do artigo 58.º e do n.º 1 do artigo 61 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, conjugados com o [Decreto-Lei n.º 269/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2009-491222), de 30 de Setembro, foi prorrogada a mobilidade interna da Técnica Superior, Maria da Graça Cunha Torres Silva, com efeitos reportados a 01 de Janeiro de 2010.
+Nos termos do n.º 2 do artigo 58.º e do n.º 1 do artigo 61 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, conjugados com o [Decreto-Lei n.º 269/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2009-491222), de 30 de Setembro, foi prorrogada a mobilidade interna da Técnica Superior, [nome], com efeitos reportados a 01 de Janeiro de 2010.
 
-Maternidade Dr. Alfredo da Costa, 06 de Maio de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, Mestre.
+Maternidade Dr. Alfredo da Costa, 06 de Maio de 2010. - A Vogal Executiva do Conselho de Administração, [nome], Mestre.
 
 203238886

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -259,7 +261,7 @@ Para efeito do presente Regulamento consideram-se as seguintes definições:
 
 8) "Bocas-de-incêndio" - órgão destinado ao combate a incêndio localizado, geralmente, numa fachada, muro, em marco próprio ou no passeio.
 
-9) "Marcos de Água" - órgão destinado ao combate a incêndio, vulgarmente designado como marco de incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio.
+9) "[nome]" - órgão destinado ao combate a incêndio, vulgarmente designado como marco de incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio.
 
 10) "Condutas" - tubagem, em geral enterrada, destinada a assegurar a distribuição de água.
 

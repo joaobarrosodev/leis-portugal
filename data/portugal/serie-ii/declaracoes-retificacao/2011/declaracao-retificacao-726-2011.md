@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 726/2011
 
-Por impossibilidade superveniente de um dos membros do júri do procedimento concursal para o provimento do cargo de direcção intermédia do 2.º grau, chefe da Divisão de Gestão de Recursos Financeiros, da Direcção de Serviços de Gestão de Recursos Internos, do Instituto Geográfico Português, conforme o aviso n.º 4801/2011, publicitado no Diário da República, 2.ª série, n.º 33, de 16 de Fevereiro de 2011, rectifica-se que onde se lê «Dr.ª Sandra Ferreira, Chefe de Divisão de Gestão Financeira e Patrimonial da Autoridade Florestal Nacional», deve ler-se «Dr. Pedro Nobre, director do Departamento de Finanças e Gestão Administrativa do Instituto da Conservação da Natureza e da Biodiversidade, I. P.».
+Por impossibilidade superveniente de um dos membros do júri do procedimento concursal para o provimento do cargo de direcção intermédia do 2.º grau, chefe da Divisão de Gestão de Recursos Financeiros, da Direcção de Serviços de Gestão de Recursos Internos, do Instituto Geográfico Português, conforme o aviso n.º 4801/2011, publicitado no Diário da República, 2.ª série, n.º 33, de 16 de Fevereiro de 2011, rectifica-se que onde se lê «Dr.ª [nome], Chefe de Divisão de Gestão Financeira e Patrimonial da Autoridade Florestal Nacional», deve ler-se «Dr. [nome], director do Departamento de Finanças e Gestão Administrativa do Instituto da Conservação da Natureza e da Biodiversidade, I. P.».
 
 6 de Abril de 2011. - O Director-Geral, Carlos Manuel Mourato Nunes, tenente-general.
 

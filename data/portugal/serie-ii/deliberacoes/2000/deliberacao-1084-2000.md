@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1084/2000. - Por deliberação do conselho de administração de 2 de Agosto de 2000, foi homologada a classificação final do internato complementar de radiologia, nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, do médico abaixo mencionado, conferindo-lhe o grau da especialidade na referida área desde 12 de Julho de 2000:
 
-José António Gonçalves Sebastião - 15 valores.
+[nome] - 15 valores.
 
 7 de Agosto de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

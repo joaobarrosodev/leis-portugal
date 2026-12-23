@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:63456855:por
 title: Declaração n.º 216/2014
 short_title: null
-summary: Correção material do Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil
+summary: Correção material do Plano de Pormenor do Sítio da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ validation:
 
 # Declaração n.º 216/2014
 
-Correção Material ao Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil
+Correção Material ao Plano de Pormenor do Sítio da [nome]
 
-Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, nos termos do previsto no artigo 97.º-A do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de setembro, na redação dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de setembro, pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de fevereiro, pelo [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), de 7 de agosto e pelo [Decreto-Lei n.º 2/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), de 6 de janeiro, torna público que, a Câmara Municipal de Faro, em reunião ordinária pública realizada em 25 de setembro de 2014, deliberou aprovar a Correção Material ao Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil, que consiste na correção da área e delimitação do prédio original, e, consequentemente, da dimensão e delimitação do lote 13 proposto. As referidas correções alteram o n.º 2 do artigo 47.º e o n.º 2 do artigo 48.º e os anexos IV e V do Regulamento.
+Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, nos termos do previsto no artigo 97.º-A do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de setembro, na redação dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de setembro, pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de fevereiro, pelo [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), de 7 de agosto e pelo [Decreto-Lei n.º 2/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), de 6 de janeiro, torna público que, a Câmara Municipal de Faro, em reunião ordinária pública realizada em 25 de setembro de 2014, deliberou aprovar a Correção Material ao Plano de Pormenor do Sítio da [nome], que consiste na correção da área e delimitação do prédio original, e, consequentemente, da dimensão e delimitação do lote 13 proposto. As referidas correções alteram o n.º 2 do artigo 47.º e o n.º 2 do artigo 48.º e os anexos IV e V do Regulamento.
 
 Mais foi deliberado comunicar o conteúdo da suprarreferida deliberação à Assembleia Municipal de Faro e à Comissão de Coordenação e Desenvolvimento Regional do Algarve, em dando, assim, cumprimento ao estabelecido no n.º 3 do artigo 97.º-A do Regime Jurídico dos Instrumentos de Gestão Territorial.
 
 28 de outubro de 2014. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 
-Extrato do Regulamento do Plano de Pormenor do Sitio da Má Vontade e Pontes de Marchil
+Extrato do Regulamento do Plano de Pormenor do Sitio da [nome]
 
 ###### Artigo 47.º — Índice médio de utilização
 

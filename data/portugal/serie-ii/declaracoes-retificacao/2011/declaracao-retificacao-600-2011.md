@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 600/2011
 
-Para os devidos efeitos se torna público que no aviso desta Câmara Municipal com o n.º 3854/2011, publicado no Diário da República, 2.ª série, n.º 25, de 4 de Fevereiro de 2011, a p. 6760, onde se lê «1.º Joaquim Virgílio Magalhães Santos Lopes - 14,06 Valores (Quota de reserva para candidatos portadores de deficiência).» deve ler-se «1.º Joaquim Virgílio Moreira Santos Lopes - 14,06 valores (quota de reserva para candidatos portadores de deficiência).»
+Para os devidos efeitos se torna público que no aviso desta Câmara Municipal com o n.º 3854/2011, publicado no Diário da República, 2.ª série, n.º 25, de 4 de Fevereiro de 2011, a p. 6760, onde se lê «1.º [nome] - 14,06 Valores (Quota de reserva para candidatos portadores de deficiência).» deve ler-se «1.º [nome] - 14,06 valores (quota de reserva para candidatos portadores de deficiência).»
 
 2 de Março de 2011. - A Vereadora, com competências delegadas, Susana Paula Barbosa Oliveira.
 

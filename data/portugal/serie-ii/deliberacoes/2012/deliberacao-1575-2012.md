@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Delegação de competências
 
 Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a nova redação dada pelo decreto lei n.º 6/96, de 31 de janeiro, e do disposto no n.º 4 do artigo 5.º do decreto lei n.º 216/2007, de 29 de maio, na redação que lhe foi dada pelo decreto lei n.º 39/2011, de 21 de março, o conselho diretivo do instituto de gestão de fundos de capitalização da segurança social, I. P. (IGFCSS, I. P.) delibera:
 
-Delegar no seu vice-presidente, Mestre António Henrique da Silva Cruz, a competência para conferir aos Bancos que prestam serviços de custódia aos fundos geridos pelo Instituto, poderes para os representar no âmbito das diligências junto das administrações fiscais dos países de origem dos rendimentos gerados pelos investimentos dos referidos Fundos, necessárias à recuperação de impostos ao abrigo de acordos de dupla tributação celebrados com a República Portuguesa e demais legislação que lhe for aplicável.
+Delegar no seu vice-presidente, Mestre [nome], a competência para conferir aos Bancos que prestam serviços de custódia aos fundos geridos pelo Instituto, poderes para os representar no âmbito das diligências junto das administrações fiscais dos países de origem dos rendimentos gerados pelos investimentos dos referidos Fundos, necessárias à recuperação de impostos ao abrigo de acordos de dupla tributação celebrados com a República Portuguesa e demais legislação que lhe for aplicável.
 
 A presente deliberação produz efeitos a partir do dia da sua assinatura.
 

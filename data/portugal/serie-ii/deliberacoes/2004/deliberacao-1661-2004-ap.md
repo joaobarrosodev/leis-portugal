@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1661/2004 - AP. - Por deliberação do conselho de administração de 8 de Julho de 2004:
 
-Amélia Figueira Vaz e Natália Maria Antunes Trindade Campos - nomeadas, após concurso interno de ingresso, chefes de repartição do quadro deste Hospital, com efeitos à data do despacho autorizador, nos termos do artigo 127.º do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, após concurso interno de ingresso, chefes de repartição do quadro deste Hospital, com efeitos à data do despacho autorizador, nos termos do artigo 127.º do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 193/2004 - AP. - Por deliberação de 7 de Janeiro de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Sónia Sara da Silva Mota Bartolomeu e Vera Leonor Vaz Pinto Cruz - autorizada a nomeação definitiva como técnicas superiores de 1.ª classe da carreira técnica superior, nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril,com efeitos a partir de 2 de Setembro e de 3 de Outubro de 2003, respectivamente.
+[nome] - autorizada a nomeação definitiva como técnicas superiores de 1.ª classe da carreira técnica superior, nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril,com efeitos a partir de 2 de Setembro e de 3 de Outubro de 2003, respectivamente.
 
 12 de Janeiro de 2004. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

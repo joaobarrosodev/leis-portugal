@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Portaria n.º 1422/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, as subtenentes da classe de técnicos superiores navais em regime de contrato:
 
-9100699, Sofia Maria Fernandes Rebelo e 9100799, Inês Maria Penha Ferreira de Lacerda e Megre de Abreu Novais, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 7 de Agosto de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+[número], [nome] e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 7 de Agosto de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estas oficiais, uma vez promovidas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9100399, segundo-tenente da classe de técnicos superiores navais em regime de contrato, Isabel Cristina dos Santos Gonçalves.
+Estas oficiais, uma vez promovidas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de técnicos superiores navais em regime de contrato, [nome].
 
 11 de Setembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

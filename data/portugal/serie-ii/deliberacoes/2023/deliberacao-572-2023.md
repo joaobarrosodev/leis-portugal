@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,9 +189,9 @@ d) Administrar e gerir o Registo Português de Licenças de Emissão (RPLE) inte
 
 a) Assegurar o acompanhamento dos desenvolvimentos, a preparação das posições nacionais e europeias e a participação nas negociações a nível internacional no âmbito da Convenção Quadro das Nações Unidas para as Alterações Climáticas e do Acordo de Paris, bem como assegurar o apoio técnico às atividades do Fundo Ambiental, no âmbito dos projetos de cooperação na área das alterações climáticas.
 
-4 - Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau do mestre Paulo Diogo Silva Ferreira Pacheco Lourenço, técnico superior do mapa de pessoal da APA, I. P., no cargo de Chefe da Divisão de Políticas de Mitigação (DPM), do Departamento de Alterações Climáticas (DCLIMA), considerando que o designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
+4 - Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau do mestre [nome], técnico superior do mapa de pessoal da APA, I. P., no cargo de Chefe da Divisão de Políticas de Mitigação (DPM), do Departamento de Alterações Climáticas (DCLIMA), considerando que o designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
-5 - Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau da licenciada Ana Rita Ferreira Branco, técnica superior do mapa de pessoal da APA, I. P., no cargo de Chefe da Divisão de Inventários e Comércio de Emissões (DICE), do Departamento de Alterações Climáticas (DCLIMA), considerando que a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
+5 - Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau da licenciada [nome], técnica superior do mapa de pessoal da APA, I. P., no cargo de Chefe da Divisão de Inventários e Comércio de Emissões (DICE), do Departamento de Alterações Climáticas (DCLIMA), considerando que a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
 6 - Determinar a reafetação dos trabalhadores afetos às reestruturadas Divisões conforme Tabela anexa à presente deliberação e que da mesma faz parte integrante.
 
@@ -203,70 +205,6 @@ Tabela de afetação de trabalhadores a que se refere o Ponto 7 da presente Deli
 
 Nota curricular
 
-Dados pessoais:
-
-Nome: Paulo Diogo Silva Ferreira Pacheco Lourenço
-
-Data de nascimento: [data]
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas:
-
-Mestrado Integrado em Engenharia do Ambiente, pela Faculdade de Ciências e Tecnologias (FCT) - Universidade Nova de Lisboa, concluído em 2014;
-
-Formação profissional relevante
-
-Formação de Preparação da Presidência Portuguesa na UE, pelo Centro de Formação do MNE/Instituto Diplomático, 2020;
-
-Pós Graduação em Engenharia e Gestão de Energias Renováveis, pelo Instituto Superior de Engenharia de Lisboa (ISEL), concluído em 2016.
-
-Atividade profissional:
-
-Desde 2021: técnico do Departamento de Alterações Climáticas, na área da mitigação e mercados de carbono, responsável pelo acompanhamento da implementação de políticas nacionais e comunitárias de mitigação, com destaque para a revisão do Roteiro para a Neutralidade Carbónica (RNC2050) e do Plano Nacional Energia Clima (PNEC2030); cumprimento das regras de planeamento, reporte e monitorização que derivam do Regulamento relativo à Governação da União da Energia e da Ação Climática; acompanhamento das reuniões do Comité das Alterações Climáticas (CCC), respetivo Working Group 2, e Comité da União da Energia e Ação Climática; acompanhamento e preparação da posição nacional no âmbito do pacote "Fit for 55 %", nomeadamente sobre o novo Mecanismo de Ajuste Fronteiriço de Carbono (MAFC).
-
-Responsável pelo acompanhamento e preparação da posição nacional relativa à negociação da proposta de Regulamento sobre a certificação de remoções de carbono; representante nacional do grupo de peritos sobre remoções de carbono, com vista a apoiar os trabalhos da Comissão Europeia previstos na suprarreferida proposta de Regulamento.
-
-Responsável pela preparação da proposta de decreto-lei que cria e regula o Mercado Voluntário de Carbono a nível nacional.
-
-Apoio na preparação das novas obrigações e instrumentos em matéria de ação climática, designadamente na área da mitigação das alterações climáticas, decorrentes da Lei de Bases do Clima.
-
-Coordenação do grupo de peritos da União Europeia relativo a Mecanismos de Mercado (IG MEX) durante a Presidência Portuguesa do Conselho da União Europeia (1.º semestre 2021), a presidência Eslovena do Conselho da União Europeia (2.º semestre 2021) e a presidência Francesa do Conselho da União Europeia (1.º semestre 2022); acompanhamento e apoio aos trabalhos do mesmo grupo de peritos durante a Presidência Croata do Conselho da União Europeia (2.º semestre 2022) e a Presidência Sueca do Conselho da União Europeia (1.º semestre 2023).
-
-Continuação do acompanhamento técnico dos setores cimentos e cal, cerâmica e química no âmbito do regime CELE.
-
-2016-2020: técnico do Departamento de Alterações Climáticas, na área do regime do Comércio Europeu de Licenças de Emissão (CELE), colaborando na sua implementação em Portugal e na negociação Comunitária deste dossiê; representante nacional do Grupo de Trabalho Técnico Comunitário de Monitorização e Comunicação de Emissões; acompanhamento da aplicação do regime CELE aos setores dos Cimentos e Cal, bem como algumas instalações do setor Cerâmico e Químico, através da emissão e atualização de Títulos de Emissão de Gases com Efeito de Estufa (TEGEE), análise de Relatórios de Emissões Anuais (REA), análise de Relatórios de Melhoria, análise de dados de atividade e atribuição de Licenças de Emissão gratuitas; recolha e tratamento da informação recolhida por forma a ser refletida no INERPA; Elaboração de pareceres técnicos e prestação de esclarecimentos relativos à aplicação do regime CELE; apoio nos procedimentos associados ao ciclo de cumprimento anual e participação no desenvolvimento dos trabalhos respeitantes à aplicação das novas regras CELE para o período 2013-2020, nomeadamente através da análise de formulários de recolha de dados (avaliação de cessações parciais) e de acessos à reserva para novos operadores; elaboração de pareceres técnicos sobre abrangência de instalações, preparação de documentos de orientação e procedimentos para implementação e operacionalização do regime CELE; Colaboração no desenvolvimento da plataforma IT CELE para as instalações e operadores de aeronave; apoio à equipa informática da APA para resolução de problemas da supracitada plataforma IT; apoio à geração de ficheiro XML para reporte comunitário das emissões verificadas das instalações abrangidas pelo regime CELE; extração e análise de dados da Plataforma IT CELE para fins estatísticos.
-
-Nota curricular
-
-Dados pessoais:
-
-Nome: Ana Rita Ferreira Branco
-
-Data de nascimento: [data]
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas:
-
-Licenciatura em Engenharia do Ambiente, pelo Instituto Superior Técnico (IST) - Universidade Técnica de Lisboa, concluída em 2005.
-
-Formação profissional relevante:
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP), pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, concluído em 2017.
-
-Atividade profissional:
-
-Desde fevereiro de 2020: técnica do Departamento de Alterações Climáticas, na Divisão de Financiamento Sustentável e Adaptação, responsável pela coordenação técnica das matérias de financiamento sustentável na vertente clima: Implementação dos instrumentos de financiamento do Comércio Europeu de Licenças de Emissão, sendo ponto focal do programa NER300, bem como do Fundo de Inovação, no qual acompanha os convites à apresentação das propostas (para projetos de larga escala e pequena escala). Constitui ainda ponto focal nacional do subprograma de mitigação e adaptação às alterações climáticas do programa LIFE e é membro do Comité LIFE. Responsável pelo acompanhamento comunitário e nacional dos leilões de licenças de emissão no âmbito do CELE. Acompanhamento do lançamento da Taxonomia da União Europeia, focando-se nos objetivos climáticos (adaptação e mitigação).
-
-Apoio técnico na implementação do regime de Gases Fluorados, nomeadamente no módulo do formulário de gases fluorados para o Sistema Integrado de Licenciamento do Ambiente (Siliamb) da APA.
-
-Apoio técnico na implementação e desenvolvimento das políticas nacionais de adaptação às alterações climáticas, promovendo o seu acompanhamento e monitorização, nomeadamente da Estratégia de Adaptação às Alterações Climáticas e no cumprimento dos compromissos nacionais em termos de relatórios comunitários. Participação na coordenação do projeto do Roteiro Nacional para a Adaptação 2100.
-
-De 2007 a 2020: técnica do Departamento de Alterações Climáticas, na Divisão de Mitigação e Mercados de Carbono, desempenhou funções na área do regime do Comércio Europeu de Licenças de Emissão, sendo responsável pela sua co-coordenação técnica, com destaque para a metodologia de atribuição de licenças de emissão a título gratuito. Colaborou no desenvolvimento da plataforma CELE no siliamb para submissão de relatórios pelos operadores abrangidos por este regime. Foi representante nacional no Comité das Alterações Climáticas (CCC) e respetivo Working Group 3 da Comissão Europeia e diversos Grupos de Trabalho Técnicos Comunitários, designadamente, Benchmark e Monitorização e Comunicação de Emissões.
-
-Integrando a equipa responsável pela gestão e implementação a nível nacional e comunitário do regime CELE, foi responsável pela operacionalização do ciclo anual do CELE de instalações pertencentes ao setor elétrico, cogeração, refinação, siderurgia, têxtil e agroalimentar, através da emissão e atualização de Títulos de Emissão de Gases com Efeito de Estufa (TEGEE), análise de Relatórios de Emissões Anuais (REA), análise de dados de atividade e atribuição de Licenças de Emissão; Formadora nos encontros de verificadores CELE bem como em Seminários direcionados para os operadores CELE.
-
-Iniciou a sua atividade profissional em 2006, através de dois estágios profissionais em empresas, constituindo o seu primeiro contato com o meio industrial - Cimpor - Indústria de Cimentos S. A. (sede) e na Central Termoelétrica do Carregado da EDP - Gestão de Produção de Energia, S. A. Teve ainda a oportunidade de colaborar com a Ageneal - Agência de Energia de Almada no projeto europeu Eco n' Home "Como reduzir o consumo de energia numa habitação", na elaboração de diagnósticos energéticos.
+[…]
 
 316441301

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Procedimento concursal de seleção internacional para a contratação de um/a D
 
 Por meu despacho de 13/05/2024, torno público que se encontra aberto, pelo prazo de dez dias úteis a contar da data de publicação do presente Aviso, um procedimento concursal de âmbito internacional para a contratação de um/a Doutorado/a Equiparado/a a Investigador/a Auxiliar para o exercício de atividades de investigação nas áreas Ciências da Saúde ou áreas afins, ao abrigo do contrato-programa de financiamento plurianual de unidades de I&D 2020-2023, referência UIDB/04378/2020 e UIDP/04378/2020, estabelecido entre a FCT e a UCIBIO/FFUP, financiado pela Fundação para a Ciência e a Tecnologia (FCT).
 
-Pelo mesmo despacho, nos termos do disposto na alínea r), do n.º 1 do artigo 17.º dos Estatutos da Faculdade de Farmácia da Universidade do Porto, homologados pelo Despacho n.º 9163/2019, publicado na 2.ª série do D.R., n.º 195, de 10 de outubro, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora Doutora Georgina Lopes Correia da Silva, Professora Associada do Laboratório de Bioquímica da Faculdade de Farmácia da Universidade do Porto e Investigadora da UCIBIO, a competência para presidir ao júri do presente procedimento concursal.
+Pelo mesmo despacho, nos termos do disposto na alínea r), do n.º 1 do artigo 17.º dos Estatutos da Faculdade de Farmácia da Universidade do Porto, homologados pelo Despacho n.º 9163/2019, publicado na 2.ª série do D.R., n.º 195, de 10 de outubro, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora [nome], Professora Associada do Laboratório de Bioquímica da Faculdade de Farmácia da Universidade do Porto e Investigadora da UCIBIO, a competência para presidir ao júri do presente procedimento concursal.
 
 O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), sítio eletrónico do Euraxess em https://euraxess.ec.europa.eu e, no sítio da FFUP em https://sigarra.up.pt/ffup/pt/noticias_geral.lista_noticias
 

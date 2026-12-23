@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-tenentes da classe de Engenheiros Navais:
 
-21286 João Nuno Ferreira de Carvalho (no quadro)
+[número] [nome] (no quadro)
 
-23286 Paulo Jorge Barbosa Rodrigues (no quadro)
+[número] [nome] (no quadro)
 
-22786 João Manuel Alves Marques da Costa (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-23385 João Pedro da Veiga Ventura Pericão de Almeida (no quadro)
+[número] [nome] (no quadro)
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Janeiro de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas resultantes de alteração do quadro.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 20686 capitão-de-fragata da classe de Engenheiros Navais João Hernâni Andrade Santos.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-fragata da classe de Engenheiros Navais [nome].
 
 2 de Março de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-CF/2012
 
-O Mercado Municipal de Santa Maria da Feira foi edificado em 1959, com projeto da autoria do Arquiteto Fernando Távora, e a participação do Arquiteto Álvaro Siza que concebeu os mosaicos que decoram o edifício.
+O Mercado Municipal de Santa Maria da Feira foi edificado em 1959, com projeto da autoria do Arquiteto [nome], e a participação do Arquiteto [nome] que concebeu os mosaicos que decoram o edifício.
 
 A forma como a organização do espaço, com as diversas bancas e lojas, se organiza em torno de um largo com fonte, ao mesmo tempo que cria uma frente urbana de lojas voltadas à rua, confere ao edifício um equilíbrio que explora e permite a valorização do local.
 

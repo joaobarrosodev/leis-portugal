@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1030/2006
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 22 de Junho de 2006, foi o Dr. Fernando Arruda Soares nomeado no cargo de director de serviços de gastrenterologia, com efeitos a partir de 1 de Junho de 2006.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 22 de Junho de 2006, foi o Dr. [nome] nomeado no cargo de director de serviços de gastrenterologia, com efeitos a partir de 1 de Junho de 2006.
 
 26 de Junho de 2006. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

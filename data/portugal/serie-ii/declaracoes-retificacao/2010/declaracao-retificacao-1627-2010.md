@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3265725:por
 title: Declaração de Rectificação n.º 1627/2010
 short_title: null
-summary: Rectifica o despacho de nomeação em regime de substituição do licenciado José Henrique Ferreira Matos, publicado
-  no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010
+summary: Rectifica o despacho de nomeação em regime de substituição do licenciado [nome], publicado no Diário da República,
+  2.ª série, n.º 145, de 28 de Julho de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1627/2010
 
-Tendo sido publicado com inexactidão o despacho de nomeação em regime de substituição do licenciado José Henrique Ferreira Matos, no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010, sob o despacho n.º 12 139/2010, rectifica-se que onde se lê:
+Tendo sido publicado com inexactidão o despacho de nomeação em regime de substituição do licenciado [nome], no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010, sob o despacho n.º 12 139/2010, rectifica-se que onde se lê:
 
 «A presente nomeação fundamenta-se na reconhecida aptidão, competência técnica, experiência profissional e formação do nomeado, conforme resulta da nota curricular publicada em anexo ao presente despacho, do qual faz parte integrante.
 

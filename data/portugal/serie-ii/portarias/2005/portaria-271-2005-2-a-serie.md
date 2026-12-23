@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Quadro de oficiais MED:
 
 Capitão:
 
-CAPG MED 130884-L Q, Sara Maria Jardim dos Santos Ferreira Maroco Moura, BA5.
+[nome] [número] Q, [nome], BA5.
 
-CAPG MED 130883-B Q, Maria Isabel Correia Pinto da Rocha Sousa, BA11.
+[nome] [número] Q, [nome], BA11.
 
-CAPG MED 130890-E Q, Rui Nuno Nóbrega Gouveia, DS.
+[nome] [número] Q, [nome], DS.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

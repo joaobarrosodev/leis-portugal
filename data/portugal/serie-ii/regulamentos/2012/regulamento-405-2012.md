@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,13 +156,13 @@ a) Pavilhão Desportivo Municipal de Loulé;
 
 b) Pavilhão Desportivo Municipal de Boliqueime;
 
-c) Pavilhão Desportivo Municipal Prof. Carlos Gravata;
+c) Pavilhão Desportivo Municipal Prof. [nome];
 
 d) Complexo Desportivo do Parque Municipal de Loulé que é composto pelas Piscinas Municipais, Polidesportivo Municipal, Campos de Ténis Municipais e Campo n.º 3;
 
 e) Complexo Desportivo de Quarteira que é composto pelas Piscinas Municipais, Pista de Atletismo, Estádio Municipal, Campo n.º 2, Skate Park e Pista de Desportos Radicais;
 
-f) Palácio Gama Lobos - Loulé (Ginásio "Os Espanhóis");
+f) Palácio Gama Lobos - [nome] (Ginásio "Os Espanhóis");
 
 g) Estádio Municipal de Loulé;
 
@@ -180,7 +182,7 @@ n) Campo de Alte;
 
 o) Campo de Vale de Lobo - Almancil;
 
-p) Pista de B. M. X. de Loulé, Skate Park e Pista de Auto Cross;
+p) Pista de [nome], Skate Park e Pista de Auto Cross;
 
 q) Complexo Desportivo do Parragil - São Sebastião.
 
@@ -766,11 +768,11 @@ h) Bar de apoio;
 
 i) Sede de clube.
 
-##### SUBSECÇÃO III — Pavilhão Desportivo Municipal Professor Carlos Gravata
+##### SUBSECÇÃO III — Pavilhão Desportivo Municipal Professor [nome]
 
 ###### Artigo 47.º — Componentes
 
-1 - O Pavilhão Desportivo Municipal Prof. Carlos Gravata, em Quarteira, é uma instalação constituída pelas seguintes áreas distintas:
+1 - O Pavilhão Desportivo Municipal Prof. [nome], em Quarteira, é uma instalação constituída pelas seguintes áreas distintas:
 
 1.1 - Nave Principal, com uma área útil de 43 m x 22 m;
 
@@ -870,7 +872,7 @@ s) A utilização de qualquer tipo de fralda.
 
 5 - A utilização destes equipamentos não é indicada para pessoas com problemas de saúde, sendo aconselhável consultar um médico.
 
-##### SUBSECÇÃO I — Piscinas Municipais de Loulé
+##### SUBSECÇÃO I — Piscinas Municipais [nome]
 
 ###### Artigo 53.º — Componentes
 
@@ -934,7 +936,7 @@ r) Sala de reunião;
 
 ###### Artigo 54.º — Funcionamento
 
-1 - As Piscinas Municipais de Loulé funcionam durante todo o ano em dois períodos distintos:
+1 - [nome] funcionam durante todo o ano em dois períodos distintos:
 
 a) Período de inverno - Apenas as piscinas cobertas e aquecidas;
 
@@ -972,7 +974,7 @@ c) Os casos excecionais serão apresentados ao diretor técnico das piscinas mun
 
 11 - Em caso de extravio ou perca do cartão, será cobrada a emissão das segundas vias dos mesmos, de acordo com o Regulamento e Tabela de Taxas e Licenças da Câmara Municipal de Loulé.
 
-12 - Os utentes das Piscinas Municipais de Loulé devem ainda observar as seguintes regras:
+12 - Os utentes das Piscinas Municipais [nome] devem ainda observar as seguintes regras:
 
 a) Não utilizar fatos de banho que desbotem na água, que não estejam devidamente limpos e tenham aspeto andrajoso ou impróprio para ser utilizado nas piscinas;
 
@@ -1414,7 +1416,7 @@ c) Bancada com 64 lugares sentados.
 
 Os Campos de Ténis aos quais se aplica o presente regulamento são os seguintes:
 
-a) Complexo Desportivo de Ténis de Loulé;
+a) Complexo Desportivo de Ténis [nome];
 
 b) Complexo Desportivo de Ténis de Quarteira.
 
@@ -1422,9 +1424,9 @@ b) Complexo Desportivo de Ténis de Quarteira.
 
 ###### Artigo 82.º
 
-Complexo de Ténis de Loulé
+Complexo de Ténis [nome]
 
-O Complexo de Ténis de Loulé é uma instalação desportiva constituída por:
+O Complexo de Ténis [nome] é uma instalação desportiva constituída por:
 
 a) Cinco campos de ténis com piso sintético;
 

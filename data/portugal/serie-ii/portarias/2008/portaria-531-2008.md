@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2391929:por
 title: Portaria n.º 531/2008
 short_title: null
-summary: Alteração de datas de promoção por reconstituição de carreira do tenente-coronel 05549863, Esmeraldo Joaquim Delgado
-  Pardal
+summary: Alteração de datas de promoção por reconstituição de carreira do tenente-coronel [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Portaria n.º 531/2008
 
-Por Portaria de 16 de Abril de 2008, S. Exa. o chefe do Estado-Maior do Exército, manda corrigir as antiguidades nos diferentes postos até Major, por se encontrar abrangido pelo artigo 1.º e alínea b) do artigo 2.º, da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 08 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 07 de Novembro, o TCOR INF REF, NIM 05549863, Esmeraldo Joaquim Delgado Pardal.
+Por Portaria de 16 de Abril de 2008, S. Exa. o chefe do Estado-Maior do Exército, manda corrigir as antiguidades nos diferentes postos até Major, por se encontrar abrangido pelo artigo 1.º e alínea b) do artigo 2.º, da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 08 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 07 de Novembro, o TCOR INF REF, NIM [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -104,7 +105,7 @@ Capitão, com a antiguidade de 03 de Dezembro de 1970;
 
 Major, com a antiguidade de 15 de Agosto de 1981.
 
-Fica intercalado na escala de antiguidade da sua Arma (LGA de 1982) à esquerda do então MAJ INF NIM 35034755, José Eduardo de Almeida e Silva e à direita do então MAJ INF NIM 06268565, Maximino Cardoso Chaves.
+Fica intercalado na escala de antiguidade da sua Arma (LGA de 1982) à esquerda do então MAJ INF NIM [número], [nome] e à direita do então MAJ INF NIM [número], [nome].
 
 Os efeitos financeiros da presente correcção produzem-se de acordo com o artigo 4 da lei 15/2000.
 

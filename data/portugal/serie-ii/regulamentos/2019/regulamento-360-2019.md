@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ O preço das refeições é fixado anualmente por despacho dos membros do govern
 
 ###### Artigo 10.º — Dietas ou Ementas Especiais
 
-1 - Para além do prato do dia, existem refeições de dieta, bem como refeições individuais adequadas a casos especiais, as quais só serão consideradas mediante a apresentação prévia da respetiva prescrição médica, que deverá ser entregue no ato de inscrição no serviço de refeições, ou presencialmente, na unidade orgânica da autarquia responsável pela Educação, sita no Paço de Tavarede, ou através do email: educacao.faturacao@cm-figfoz.pt.
+1 - Para além do prato do dia, existem refeições de dieta, bem como refeições individuais adequadas a casos especiais, as quais só serão consideradas mediante a apresentação prévia da respetiva prescrição médica, que deverá ser entregue no ato de inscrição no serviço de refeições, ou presencialmente, na unidade orgânica da autarquia responsável pela Educação, sita no [nome], ou através do email: educacao.faturacao@cm-figfoz.pt.
 
 2 - Em caso de restrições alimentares, por motivos de ordem religiosa, o fornecimento de refeição adequada carece de validação do Município, tendo em conta a viabilidade de resposta por parte do fornecedor de refeições.
 
@@ -217,7 +219,7 @@ O acompanhamento local do funcionamento do Serviço de Refeições e a fiscaliza
 
 ###### Artigo 13.º — Desmarcações de refeições
 
-1 - A desmarcação das refeições deverá ser efetuada, preferencialmente, na Plataforma online ou telefonicamente para a unidade orgânica da autarquia responsável pela Educação, através dos contactos telefónicos 968 517 598 ou 233 401 860, nos seguintes moldes:
+1 - A desmarcação das refeições deverá ser efetuada, preferencialmente, na Plataforma online ou telefonicamente para a unidade orgânica da autarquia responsável pela Educação, através dos contactos telefónicos [número] ou [número], nos seguintes moldes:
 
 a) Nas situações de faltas previstas a desmarcação deverá ser efetuada com maior antecedência possível no horário normal de funcionamento da unidade orgânica da autarquia responsável pela Educação.
 

@@ -4,7 +4,7 @@ id: pt:dre:2570532:por
 title: Declaração de Rectificação n.º 1394/2011
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 10931/2011, do regresso ao serviço e celebração de contrato de trabalho em funções
-  públicas por tempo indeterminado com Alda Pereira Henriques
+  públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1394/2011
 
-Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 170, de 5 de Setembro de 2011, despacho (extracto) n.º 10931/2011, a p. 35978, referente à escriturária Alda Pereira Henriques, rectifica-se que onde se lê «posto de trabalho previsto no mapa de pessoal da Conservatória do Registo Civil de Lisboa» deve ler-se «posto de trabalho previsto no mapa de pessoal da Conservatória do Registo Civil de Moscavide».
+Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 170, de 5 de Setembro de 2011, despacho (extracto) n.º 10931/2011, a p. [número], referente à escriturária [nome], rectifica-se que onde se lê «posto de trabalho previsto no mapa de pessoal da Conservatória do Registo Civil de Lisboa» deve ler-se «posto de trabalho previsto no mapa de pessoal da Conservatória do Registo Civil de Moscavide».
 
 5 de Setembro de 2011. - A Vice-Presidente, Catarina Veiga.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 766/2009
 
-No Diário da República, 2.ª Série, n.º 9, de 14 de Janeiro de 2009, foi publicado com inexactidão as nomeações das tesoureiras especialistas do grupo de pessoal administrativo, Maria Aliete Mestre Rosa Martins, Maria Gabriela Homem Lopes Tomás, Maria Madalena Afonso Cabrita Jordão e Maria José Ladeira de Figueiredo Barreto Ramalhete Jerónimo, assim onde se lê "As candidatas nomeadas deverão aceitar a nomeação no prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República" deve ler-se " Estas nomeações produzem efeitos a partir de 31 de Dezembro de 2008".
+No Diário da República, 2.ª Série, n.º 9, de 14 de Janeiro de 2009, foi publicado com inexactidão as nomeações das tesoureiras especialistas do grupo de pessoal administrativo, [nome], [nome], [nome], assim onde se lê "As candidatas nomeadas deverão aceitar a nomeação no prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República" deve ler-se " Estas nomeações produzem efeitos a partir de 31 de Dezembro de 2008".
 
 16 de Fevereiro de 2009. - Por delegação do Presidente da Câmara, o Vereador, Manuel Possolo Morgado Viegas.
 

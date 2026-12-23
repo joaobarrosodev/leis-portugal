@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2021/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro, de 12 de Setembro de 2002, e por despacho do Secretário de Estado da Administração Educativa, de 1 de Agosto de 2002, com a concordância do conselho de administração do Centro Hospitalar de Caldas da Rainha, na sua deliberação de 31 de Janeiro de 2002:
 
-Maria Celeste Pinto Marques Ramalho, educadora de infância - autorizada a requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início de funções a 1 de Setembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], educadora de infância - autorizada a requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início de funções a 1 de Setembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

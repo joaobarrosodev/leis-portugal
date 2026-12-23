@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,47 +87,47 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 14.09.2021, foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com a categoria de Professore Adjunto Convidado, para a Escola Superior de Tecnologia da Saúde de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico, pelo período de 01.09.2021 a 31.08.2022, dos seguintes docentes:
 
-Andreia Filipa Jesus Carvalho - em regime de tempo parcial a 20 %;
+[nome] - em regime de tempo parcial a 20 %;
 
-Carla Sofia Cláudio Martinho Neto - em regime de tempo parcial a 50 %;
+[nome] - em regime de tempo parcial a 50 %;
 
-Ana Sofia Pinheiro Fraústo da Silva - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-Fernando Miguel Reis Ribeiro - em regime de tempo parcial a 30 %;
+[nome] - em regime de tempo parcial a 30 %;
 
-Paulo Jorge Ruivo Fernandes - em regime de tempo parcial a 15 %;
+[nome] - em regime de tempo parcial a 15 %;
 
-Ricardo Filipe Rodrigues Batista - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-Ana Teresa Abreu Bernardes - em regime de tempo parcial a 30 %;
+[nome] - em regime de tempo parcial a 30 %;
 
-Raquel Maria Sousa e Silva Ascenção - em regime de tempo parcial a 50 %;
+[nome] - em regime de tempo parcial a 50 %;
 
-João Paulo Pedrosa Branco da Cunha - em regime de tempo parcial a 15 %;
+[nome] - em regime de tempo parcial a 15 %;
 
-Susana Catarina Monteiro Valente - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-João Tiago Isidro Teixeira Coelho - em regime de tempo parcial a 20 %;
+[nome] - em regime de tempo parcial a 20 %;
 
-Maria Adelaide Seara Almeida - em regime de tempo parcial a 30 %;
+[nome] - em regime de tempo parcial a 30 %;
 
-Álvaro Nunes Jorge - em regime de tempo parcial a 30 %;
+[nome] - em regime de tempo parcial a 30 %;
 
-João Pedro Almeida Santos - em regime de tempo parcial a 50 %;
+[nome] - em regime de tempo parcial a 50 %;
 
-João Carlos Lopes Palma - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-Sérgio Santos Gaspar da Cunha - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-Telmo de Jesus Severo Barroso - em regime de tempo parcial a 25 %;
+[nome] - em regime de tempo parcial a 25 %;
 
-Bela Cristina Correia Ferreira - em regime de tempo parcial a 50 %;
+[nome] - em regime de tempo parcial a 50 %;
 
-Alice Maria Batista José Nunes - em regime de tempo parcial a 30 %;
+[nome] - em regime de tempo parcial a 30 %;
 
-Filipe Martins Garcia Cidade de Moura - em regime de tempo parcial a 20 %;
+[nome] - em regime de tempo parcial a 20 %;
 
-Carla Alexandra Almeida Martins Cortês Ramos - em regime de tempo parcial a 25 %.
+[nome] - em regime de tempo parcial a 25 %.
 
 14.01.2022. - O Vice-Presidente, António da Cruz Belo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,18 +174,18 @@ f) Curriculum vitae detalhado, datado e assinado, donde constem graus académico
 
 9 - As candidaturas serão apreciadas pelo júri, constituído pelos seguintes docentes desta Faculdade, devendo a presidente ser substituída pela 1.ª vogal efectiva nas suas faltas e impedimentos:
 
-Presidente - Doutora Teresa Margarida Marcão Barata Salgueiro, professora catedrática da FLUL.
+Presidente - Doutora [nome], professora catedrática da FLUL.
 
 Vogais efectivos:
 
-1.º Doutora Maria Lucinda Cruz dos Santos Fonseca, professora associada com agregação da FLUL.
+1.º Doutora [nome], professora associada com agregação da FLUL.
 
-2.º Doutor José Manuel Henriques Simões, professor associado com agregação da FLUL.
+2.º Doutor [nome], professor associado com agregação da FLUL.
 
 Vogais suplentes:
 
-1.º Doutora Isabel Margarida de Almeida André, professora associada da FLUL.
+1.º Doutora [nome], professora associada da FLUL.
 
-2.º Doutor Mário Adriano Ferreira do Vale, professor associado da FLUL.
+2.º Doutor [nome], professor associado da FLUL.
 
 15 de Março de 2006. - O Presidente do Conselho Directivo, Álvaro Pina.

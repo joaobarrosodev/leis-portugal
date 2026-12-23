@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Portaria n.º 933/2013
 
-Esta casa, situada na Rua do Cabecinho, constitui uma das mais monumentais e singulares casas em estilo Arte Nova da região de Ílhavo, destacando-se pela peculiar exuberância arquitetónica e coerência construtiva, pela qualidade dos materiais, pelo admirável conjunto de motivos decorativos e pelos sumptuosos interiores burgueses. A sua evidente filiação estilística não invalida a presença de elementos típicos da «casa portuguesa» preconizada por Raul Lino, refletindo o ecletismo que presidiu à formulação da arquitetura nacional no início do século xx.
+Esta casa, situada na Rua do Cabecinho, constitui uma das mais monumentais e singulares casas em estilo Arte Nova da região de Ílhavo, destacando-se pela peculiar exuberância arquitetónica e coerência construtiva, pela qualidade dos materiais, pelo admirável conjunto de motivos decorativos e pelos sumptuosos interiores burgueses. A sua evidente filiação estilística não invalida a presença de elementos típicos da «casa portuguesa» preconizada por [nome], refletindo o ecletismo que presidiu à formulação da arquitetura nacional no início do século xx.
 
 Da propriedade fazem ainda parte os jardins e o muro envolvente, em cujas contracurvas e ornamentos geometrizantes ecoam os desenhos das moldurações e dos motivos decorativos do edifício.
 

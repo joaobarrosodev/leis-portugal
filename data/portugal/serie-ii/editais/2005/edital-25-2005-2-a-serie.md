@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 25/2005 (2.ª série)
 
-Edital n.º 25/2005 (2.ª série). - Rui Alberto Martins Teixeira, professor-adjunto e vice-presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 25/2005 (2.ª série). - [nome], professor-adjunto e vice-presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, concurso documental para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Educação, aprovado pela [Portaria n.º 366/96](https://diariodarepublica.pt/dr/detalhe/portaria/366-1996-406705), de 19 de Agosto, para o grupo disciplinar de Expressões Artísticas, disciplina de Técnicas Plásticas.
 
@@ -130,7 +132,7 @@ f) Três exemplares do curriculum vitae.
 
 É dispensada a apresentação dos documentos referidos nas alíneas b), c) e d) do n.º 4 aos candidatos que declarem nos respectivos requerimentos, em alíneas separadas, sob compromisso de honra, a situação em que se encontram relativamente ao conteúdo de cada uma daquelas alíneas.
 
-7 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de D. Fernando, apartado 51, 4901-909 Viana do Castelo.
+7 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de [nome], apartado 51, 4901-909 Viana do Castelo.
 
 8 - O presente concurso considera-se extinto com o preenchimento da vaga em referência.
 
@@ -140,12 +142,12 @@ f) Três exemplares do curriculum vitae.
 
 11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor José Manuel Figueiredo da Silva Melo, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
 Vogais:
 
-Doutora Anabela da Silva Moura Correia, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+Doutora [nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
-Mestre Eugénia Maria da Silva Moura Vigny, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+Mestre [nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
 20 de Dezembro de 2004. - O Vice-Presidente, Rui Alberto Martins Teixeira.

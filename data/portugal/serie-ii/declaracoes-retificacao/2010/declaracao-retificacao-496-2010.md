@@ -4,7 +4,7 @@ id: pt:dre:1338959:por
 title: Declaração de Rectificação n.º 496/2010
 short_title: null
 summary: Por não ter sido junto ao despacho n.º 3195/2010, inserto no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro
-  de 2010, a p. 7639, publica-se a nota curricular referente ao coronel António Manuel Rosa Salvado
+  de 2010, a p. 7639, publica-se a nota curricular referente ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,26 +87,12 @@ validation:
 
 Declaração de rectificação n.º 496/2010
 
-Por não ter sido junto ao despacho n.º 3195/2010, inserto no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, a p, 7639, publica-se a nota curricular referente ao coronel António Manuel Rosa Salvado.
+Por não ter sido junto ao despacho n.º 3195/2010, inserto no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, a p, 7639, publica-se a nota curricular referente ao coronel [nome].
 
 1 de Março de 2010. - O Secretário-Geral, José de Barros.
 
 Nota curricular
 
-Nome: António Manuel Rosa Salvado.
-
-Nascido em Lisboa a [data].
-
-Coronel de transmissões desde 2004.
-
-Licenciado em Engenharia de Sistemas e Computadores no Instituto Superior Técnico.
-
-Ingressou na Academia Militar em 1977.
-
-Prestou serviço como oficial de transmissões na Escola Prática de Transmissões, na Zona Militar da Madeira, na Direcção dos Serviços de Transmissões e no Regimento e Transmissões, onde foi 2.º Comandante.
-
-No âmbito dos sistemas e tecnologias de informação, foi administrador de sistemas e posteriormente director do Centro de Informática do Exército entre 2004 e 2006.
-
-É director-adjunto do Sistema Integrado de Gestão desde Maio de 2006.
+[…]
 
 203001968

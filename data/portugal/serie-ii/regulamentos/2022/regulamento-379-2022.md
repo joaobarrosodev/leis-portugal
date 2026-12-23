@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Regulamento do Concurso Artes em Diálogo - Prémio Instituto Confúcio
 
-O Instituto Confúcio da Universidade de Aveiro (IC-UA) tem como principais missões apoiar e promover o ensino da língua e da cultura chinesas em Portugal, reforçar a cooperação no domínio educativo entre a China e Portugal e contribuir para melhorar a compreensão mútua e amizade entre a China e Portugal.
+O Instituto Confúcio da Universidade de Aveiro (IC-UA) tem como principais missões apoiar e promover o ensino da língua e da cultura chinesas em Portugal, reforçar a cooperação no domínio educativo entre a [nome] e contribuir para melhorar a compreensão mútua e amizade entre a [nome].
 
 No âmbito das missões supra descritas é instituído o Concurso Artes em Diálogo - Prémio Instituto Confúcio, que se destina a reconhecer e a incentivar a prática artística e do design como fator de divulgação e desenvolvimento da cultura chinesa.
 
@@ -116,7 +118,7 @@ A realização do concurso Artes em Diálogo - Prémio Instituto Confúcio visa 
 
 ###### Artigo 1.º — Objetivo
 
-O concurso Artes em Diálogo - Prémio Instituto Confúcio é uma iniciativa do Instituto Confúcio da Universidade de Aveiro (IC-UA) que tem por objetivo promover o diálogo intercultural e designadamente melhorar a compreensão mútua e a amizade entre a China e Portugal, através do reconhecimento e apoio de trabalhos inspirados nas culturas chinesa e portuguesa.
+O concurso Artes em Diálogo - Prémio Instituto Confúcio é uma iniciativa do Instituto Confúcio da Universidade de Aveiro (IC-UA) que tem por objetivo promover o diálogo intercultural e designadamente melhorar a compreensão mútua e a amizade entre a [nome], através do reconhecimento e apoio de trabalhos inspirados nas culturas chinesa e portuguesa.
 
 ###### Artigo 2.º — Temas
 
@@ -186,7 +188,7 @@ a) Um representante do Instituto do Confúcio, que preside;
 
 b) Três representantes da Universidade de Aveiro;
 
-c) Três representantes da Universidade de Línguas Estrangeiras de Dalian (RP China).
+c) Três representantes da Universidade de Línguas Estrangeiras de Dalian (RP [nome]).
 
 2 - O júri avalia as candidaturas em observação do disposto no aviso de abertura do concurso e no presente Regulamento.
 

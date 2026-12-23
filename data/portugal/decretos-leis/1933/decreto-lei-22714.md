@@ -100,7 +100,7 @@ Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da C
 
 Artigo 1.º Fica autorizada a 2.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer, independentemente de quaisquer formalidades, em conta da verba de 5:500.000$ inscrita no n.º 1) do artigo 380.º do capítulo 25.º do orçamento do Ministério das Finanças em vigor no ano económico de 1932-1933 os seguintes encargos:
 
-a) Ajudas de custo e transportes em via ordinária aos engenheiros do Ministério das Obras Públicas e Comunicações, Rugério Vargas Moniz, Luiz Ferreira Pinto Basto e Fernando Chaves de Oliveira Sarmento, que procederam, nos dias 15, 16 e 17 de Fevereiro e 12, 13, 14 e 15 de Abril de 1932, às avaliações dos maquinismos penhorados à Companhia Industrial e Mineira do Cabo Mondego | 1.008$00
+a) Ajudas de custo e transportes em via ordinária aos engenheiros do Ministério das Obras Públicas e Comunicações, [nome], [nome] e [nome], que procederam, nos dias 15, 16 e 17 de Fevereiro e 12, 13, 14 e 15 de Abril de 1932, às avaliações dos maquinismos penhorados à Companhia Industrial e Mineira do Cabo Mondego | 1.008$00
 
 b) Despesas com a manutenção do automóvel da Presidência do Govêrno nos meses de Março a Junho de 1932 | 5.348$60
 

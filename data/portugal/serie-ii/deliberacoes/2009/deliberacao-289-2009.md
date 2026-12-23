@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852890:por
 title: Deliberação n.º 289/2009
 short_title: null
-summary: Progressão na categoria de assistente graduado de ginecologia/obstetrícia do Dr. João Claudemiro Vicente de Brito
-  Tristão
+summary: Progressão na categoria de assistente graduado de ginecologia/obstetrícia do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 289/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 31 de Dezembro de 2008, João Claudemiro Vicente de Brito Tristão - homologada a acta de comissão de avaliação curricular, com informação de aprovado, à progressão à categoria de Assistente Graduado de Ginecologia/Obstetrícia, nos termos do disposto no artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 06/03 e artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/06, com efeitos a partir de 28 de Dezembro de 2001, data a partir da qual completou 8 anos de antiguidade na categoria de Assistente.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 31 de Dezembro de 2008, [nome] - homologada a acta de comissão de avaliação curricular, com informação de aprovado, à progressão à categoria de Assistente Graduado de Ginecologia/Obstetrícia, nos termos do disposto no artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 06/03 e artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/06, com efeitos a partir de 28 de Dezembro de 2001, data a partir da qual completou 8 anos de antiguidade na categoria de Assistente.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

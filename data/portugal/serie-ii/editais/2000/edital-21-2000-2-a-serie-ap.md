@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 21/2000 (2.ª série) - AP
 
-Edital n.º 21/2000 (2.ª série) - AP. - Dr. Fernando Jorge dos Santos Ferreira Torres, vice-presidente da Câmara de Marco de Canaveses:
+Edital n.º 21/2000 (2.ª série) - AP. - Dr. Fernando Jorge dos Santos Ferreira Torres, vice-presidente da Câmara de [nome]:
 
 Torna público que, em reunião ordinária desta Câmara Municipal realizada a 13 de Dezembro de 1999, foi deliberado aprovar uma errata à tabela de taxas e licenças deste concelho, que se encontra para apreciação pública no edifício dos Paços do Concelho, nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e com a alteração introduzida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, pelo período de 30 dias úteis, a partir da data da publicação no Diário da República, devendo os interessados dirigir por escrito as suas sugestões à Câmara Municipal de Marco de Canaveses, dentro do prazo acima referido.
 

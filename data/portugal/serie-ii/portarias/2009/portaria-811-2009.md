@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2623093:por
 title: Portaria n.º 811/2009
 short_title: null
-summary: Promoção do subtenente Artur Guilherme Torrão da Luz Neto a segundo-tenente
+summary: Promoção do subtenente [nome] a segundo-tenente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, o seguinte subtenente da classe de Serviço Técnico:
 
-9102604 STEN GRAD 2TEN STESP Artur Guilherme Torrão da Luz Neto
+[número] [nome] 2TEN STESP [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 30 de Junho de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) don.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classes, à esquerda do 326588 segundo-tenente da classe de Serviço Técnico Hermínio de Carvalho Paulos.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classes, à esquerda do [número] segundo-tenente da classe de Serviço Técnico [nome].
 
 31 de Julho de 2009. - O Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, Rui Cardoso de Telles Palhinha, vice-almirante.
 

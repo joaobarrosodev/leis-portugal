@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -718,9 +720,9 @@ Mais delibera o Conselho Diretivo, ao abrigo do disposto no n.º 6 do artigo 21.
 
 a) Ao Presidente do Conselho Diretivo, Carlos Manuel Sales Abade, a direção, orientação e coordenação do Departamento de Comunicação e Imagem Institucional (DCII);
 
-b) À Vogal do Conselho Diretivo, Lídia Maria Alves Guedes Monteiro, a direção, orientação e coordenação do Departamento de Relações Internacionais (DERI);
+b) À Vogal do Conselho Diretivo, [nome], a direção, orientação e coordenação do Departamento de Relações Internacionais (DERI);
 
-c) À Vogal do Conselho Diretivo, Catarina Manuela Paiva dos Santos Pimenta Sirgado Silva Paiva, a direção, orientação e coordenação do Departamento de Auditoria Interna (DEAI), mantendo-se, no restante, os exatos termos da delegação de competências aprovada pelo Conselho Diretivo através da [Deliberação n.º 742/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/742-2023-215988838), publicada no Diário da República, 2.ª série, de 21 de julho, considerando-se, para efeitos da referida Deliberação, que:
+c) À Vogal do Conselho Diretivo, [nome], a direção, orientação e coordenação do Departamento de Auditoria Interna (DEAI), mantendo-se, no restante, os exatos termos da delegação de competências aprovada pelo Conselho Diretivo através da [Deliberação n.º 742/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/742-2023-215988838), publicada no Diário da República, 2.ª série, de 21 de julho, considerando-se, para efeitos da referida Deliberação, que:
 
 a) A área de Gestão do Conhecimento corresponde à atual área de Estratégia e Gestão do Conhecimento;
 

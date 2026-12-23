@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,6 +112,6 @@ validation:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/05/092000000/0010900204.pdf)
 
-30 de março de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+30 de março de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 314122296

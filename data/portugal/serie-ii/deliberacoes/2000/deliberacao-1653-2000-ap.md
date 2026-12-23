@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1653/2000 - AP. - Por deliberação de 20 de Julho de 2000 do
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 14 de Julho de 2000 até 14 de Julho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-José Manuel Gil Pinto Ferreira.
+[nome].
 
-Maria Amélia Guimarães Bragança Rebelo.
+[nome].
 
-Maria Hermínia Sil Monteiro.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 15 de Julho de 2000 até 15 de Julho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Elisabete Maria Sousa Valério.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 19 de Julho de 2000 até 19 de Julho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Maria Antónia Rodrigues Machado Correia.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 24 de Julho de 2000 até 24 de Julho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Maria José de Oliveira Gomes Pinho da Costa Nóbrega.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

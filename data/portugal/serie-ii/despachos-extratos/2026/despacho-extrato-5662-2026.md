@@ -4,7 +4,7 @@ id: pt:dre:1101709692:por
 title: Despacho (extrato) n.º 5662/2026
 short_title: null
 summary: Renovação das comissões de serviço, no Departamento Central de Investigação e Ação Penal, pelo período de um ano,
-  com efeitos a 1 de abril de 2026, dos inspetores da Polícia Judiciária, Mara Patrícia Faria Pereira e Mário João Neves Esteves.
+  com efeitos a 1 de abril de 2026, dos inspetores da Polícia Judiciária, [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 5662/2026
 
-1 - Na sequência do Despacho n.º 5083/2025, de 2 de maio, publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2025, atento o pedido formalizado, em 27 de fevereiro de 2026, pela Procuradoria-Geral da República (cf. Ofício n.º 141116.26), a respetiva fundamentação, o interesse revelado pela visada e a anuência da Direção Nacional da Polícia Judiciária, expressa no ofício n.º 189, de 30 de março de 2026, foi autorizado por despachos de Sua Excelência a Ministra da Justiça de 13.04.2026, nos termos do disposto no n.º 5 do artigo 60.º do Estatuto do Ministério Público, aprovado pela Lei n.º 68/2029, de 27 de agosto, na sua redação atual, a inspetora Mara Patrícia Faria Pereira e o Inspetor Mário João Neves Esteves ao exercício de funções no Departamento Central de Investigação e Ação Penal, em comissão de serviço, pelo período de um ano, com efeitos a 1 de abril de 2026.
+1 - Na sequência do Despacho n.º 5083/2025, de 2 de maio, publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2025, atento o pedido formalizado, em 27 de fevereiro de 2026, pela Procuradoria-Geral da República (cf. Ofício n.º 141116.26), a respetiva fundamentação, o interesse revelado pela visada e a anuência da Direção Nacional da Polícia Judiciária, expressa no ofício n.º 189, de 30 de março de 2026, foi autorizado por despachos de Sua Excelência a Ministra da Justiça de 13.04.2026, nos termos do disposto no n.º 5 do artigo 60.º do Estatuto do Ministério Público, aprovado pela Lei n.º 68/2029, de 27 de agosto, na sua redação atual, a inspetora [nome] e o Inspetor [nome] ao exercício de funções no Departamento Central de Investigação e Ação Penal, em comissão de serviço, pelo período de um ano, com efeitos a 1 de abril de 2026.
 
 2 - Comunique-se à PGR e dê-se conhecimento à PJ.
 

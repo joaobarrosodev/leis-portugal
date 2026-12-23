@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 822/2022
 
-Por ter sido publicado com inexatidão o [Despacho n.º 8125/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8125-2022-185656707) no Diário da República, 2.ª série, n.º 128, de 5 de julho de 2022, dados referentes à homologação da classificação profissional dos docentes António Nascimento Neves do Rosário e Rita Dias Mendes de Brito, na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que onde se lê «ano escolar 2020/2021» deve ler-se «ano escolar 2019/2020».
+Por ter sido publicado com inexatidão o [Despacho n.º 8125/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8125-2022-185656707) no Diário da República, 2.ª série, n.º 128, de 5 de julho de 2022, dados referentes à homologação da classificação profissional dos docentes [nome], na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que onde se lê «ano escolar 2020/2021» deve ler-se «ano escolar 2019/2020».
 
 8 de julho de 2022. - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3452862:por
 title: Declaração de Rectificação n.º 1042/2011
 short_title: null
-summary: Declaração de rectificação relativa ao Doutor António Camilo Teles Nascimento Cunha
+summary: Declaração de rectificação relativa ao Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1042/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, a p. 45303, a dispensa de serviço docente (sabática) do Doutor António Camilo Teles Nascimento Cunha, professor auxiliar com agregação, rectifica-se que onde se lê «com início em 01-09-2010» deve ler-se «com início em 01-03-2011».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, a p. [número], a dispensa de serviço docente (sabática) do Doutor [nome], professor auxiliar com agregação, rectifica-se que onde se lê «com início em 01-09-2010» deve ler-se «com início em 01-03-2011».
 
 16 de Junho de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

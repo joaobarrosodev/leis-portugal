@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2669239:por
 title: Deliberação n.º 754/2011
 short_title: null
-summary: Ratificação do procedimento para adjudicação da empreitada do Centro Educativo de Campo (D. Elvira Câmara Lopes)
+summary: Ratificação do procedimento para adjudicação da empreitada do Centro Educativo de Campo ([nome])
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,27 +96,27 @@ validation:
 
 # Deliberação n.º 754/2011
 
-Ratificação do procedimento para adjudicação da empreitada do Centro Educativo de Campo (D. Elvira Câmara Lopes)
+Ratificação do procedimento para adjudicação da empreitada do Centro Educativo de Campo ([nome])
 
 Manuel José Torcato Soares Baptista, na qualidade de Presidente da Câmara Municipal da Póvoa de Lanhoso, torna pública, nos termos e para efeitos do disposto no n.º 1 do artigo 2.º do Decreto -[Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407), de 6 de Fevereiro, a seguinte deliberação tomada pelo Executivo Municipal na sua reunião ordinária de 28/02/2011:
 
 A Educação assume-se como uma prioridade estratégica, pelo que a Autarquia pretende cumprir todos os projectos previstos na Carta Educativa Municipal, homologada a 29 de Maio de 2007.
 
-A construção e equipamento (as duas componentes do projecto) do Centro Escolar D. Elvira Câmara Lopes (Campo), (numa perspectiva de rentabilização de infra-estruturas, e integração dos estabelecimentos do 1.º Ciclo e de Pré-Escolar) pressupõe, conforme previsto na Carta Educativa Municipal, o encerramento de quatro escolas: Santo Emilião (EB 1/JI), Campo (EB 1/JI), Louredo (EB 1) e Vilela (EB1/JI) (EB 1/JI). Neste sentido, podemos afirmar que a construção do Centro Escolar D. Elvira Câmara Lopes, abarcará as crianças de quatro freguesias.
+A construção e equipamento (as duas componentes do projecto) do Centro Escolar D. Elvira Câmara [nome] (Campo), (numa perspectiva de rentabilização de infra-estruturas, e integração dos estabelecimentos do 1.º Ciclo e de Pré-Escolar) pressupõe, conforme previsto na Carta Educativa Municipal, o encerramento de quatro escolas: Santo Emilião (EB 1/JI), Campo (EB 1/JI), Louredo (EB 1) e Vilela (EB1/JI) (EB 1/JI). Neste sentido, podemos afirmar que a construção do Centro Escolar D. Elvira Câmara [nome], abarcará as crianças de quatro freguesias.
 
 Cumprindo as medidas governamentais, estas escolas foram já ou serão encerradas por não cumprirem requisitos fundamentais, nomeadamente ao nível das instalações de construção precária que estão desadequadas às novas exigências educativas.
 
 Torna-se, assim, imperioso criar melhores condições para a comunidade escolar de acordo, por um lado, com as exigências do Ministério da Educação e, por outro, com as exigências decorrentes da antiguidade e consequente degradação dos edifícios, da falta de funcionalidade e do exíguo espaço para garantir a satisfação de todos.
 
-O Centro Escolar D. Elvira Câmara Lopes, foi candidatado ao Programa Operacional da Região Norte e aprovado no âmbito do Eixo Prioritário: III - "Valorização e Qualificação Ambiental e Territorial", com o Objectivo Específico: "Qualificação dos Serviços Colectivos Territoriais de Proximidade" e no Domínio: "Requalificação da Rede Escolar do 1.º Ciclo do Ensino Básico e da Educação Pré-Escolar".
+O Centro Escolar D. Elvira Câmara [nome], foi candidatado ao Programa Operacional da Região Norte e aprovado no âmbito do Eixo Prioritário: III - "Valorização e Qualificação Ambiental e Territorial", com o Objectivo Específico: "Qualificação dos Serviços Colectivos Territoriais de Proximidade" e no Domínio: "Requalificação da Rede Escolar do 1.º Ciclo do Ensino Básico e da Educação Pré-Escolar".
 
 Assim, a obra em questão, de acordo com a fundamentação acima aduzida, enquadra-se no eixo prioritário "Modernização do parque escolar", nos termos da alínea a) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.
 
 Assim, a Câmara Municipal delibera:
 
-1 - Ratificar todo o procedimento de ajuste directo seguido para adjudicação da empreitada do Centro Educativo de Campo (D. Elvira Câmara Lopes), com efeitos à data do seu início, incluindo os despachos proferidos pelo Presidente da Câmara a 6 de Abril de 2010 e 10 de Novembro de 2010, bem como a despesa realizada.
+1 - Ratificar todo o procedimento de ajuste directo seguido para adjudicação da empreitada do Centro Educativo de Campo ([nome]), com efeitos à data do seu início, incluindo os despachos proferidos pelo Presidente da Câmara a 6 de Abril de 2010 e 10 de Novembro de 2010, bem como a despesa realizada.
 
-2 - Que, com efeitos à data de início do procedimento (6 de Abril de 2010) seja estabelecida como prioridade, de acordo com a fundamentação acima aduzida, no âmbito do eixo prioritário "Modernização do Parque Escolar", a Construção do Centro Escolar D. Elvira Câmara Lopes.
+2 - Que, com efeitos à data de início do procedimento (6 de Abril de 2010) seja estabelecida como prioridade, de acordo com a fundamentação acima aduzida, no âmbito do eixo prioritário "Modernização do Parque Escolar", a Construção do Centro Escolar D. Elvira Câmara [nome].
 
 3 - Que, com efeitos à data de início do procedimento (6 de Abril de 2010) seja aprovada a abertura do procedimento, por ajuste directo, ao abrigo do n.º 2 do artigo 1.º e do n.º 1 do artigo 5.º, ambos do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, para a referida construção, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 29/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653) de 1 de Abril.
 

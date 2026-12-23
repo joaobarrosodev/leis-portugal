@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1509/2000 - AP. - Por deliberação do conselho de administração de 2 de Junho de 2000:
 
-Eunice Maria de Oliveira Flamínio e José Manuel Rodrigues de Gonzaga Machado - nomeados definitivamente, por urgente conveniência de serviço, enfermeiros de nível 1, do quadro deste Hospital, após concurso externo geral de ingresso.
+[nome] - nomeados definitivamente, por urgente conveniência de serviço, enfermeiros de nível 1, do quadro deste Hospital, após concurso externo geral de ingresso.
 
-André Dias Ferreira, Andreia Cátia Jorge Silva, Eunice Carla de Jesus Filipe Ramusga, José António Pereira Fortunato, Lina Maria Ferreira dos Santos, Maria Augusta dos Santos Silvério Cruz Oliveira, Marta Martin Rodriguez, Pedro Garcia Alvarez, Pilar Maria Lucas Macias, Raul Gomez Soto e Vanessa Alexandra Gameiro da Costa - nomeados provisoriamente, por urgente conveniência de serviço, enfermeiros de nível 1 do quadro deste Hospital, após concurso externo geral de ingresso.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Pilar [nome], [nome] - nomeados provisoriamente, por urgente conveniência de serviço, enfermeiros de nível 1 do quadro deste Hospital, após concurso externo geral de ingresso.
 
-Ana Maria Marques Freire, enfermeira, de nível 1 do quadro do Hospital Distrital de Faro - nomeada definitivamente enfermeira de nível 1 do quadro deste Hospital, após concurso externo geral de ingresso, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], enfermeira, de nível 1 do quadro do Hospital Distrital de Faro - nomeada definitivamente enfermeira de nível 1 do quadro deste Hospital, após concurso externo geral de ingresso, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
-Ana Cristina Santos Rodrigues Ferreira e Cláudia Isabel Guerreiro Sobral, enfermeiras do quadro do Hospital de São Bernardo - Setúbal - nomeadas definitivamente, por urgente conveniência de serviço, enfermeiras do quadro deste Hospital, após concurso externo geral de ingresso, ficando exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], enfermeiras do quadro do Hospital de São Bernardo - Setúbal - nomeadas definitivamente, por urgente conveniência de serviço, enfermeiras do quadro deste Hospital, após concurso externo geral de ingresso, ficando exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,7 +157,7 @@ Garantir a qualidade de serviço e segurança das redes de acordo com os níveis
 
 Gerir e promover a actualização dos equipamentos de comunicações ao nível físico e lógico.
 
-Chefe de equipa: licenciado João Manuel da Conceição Domingues, com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
+Chefe de equipa: licenciado [nome], com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
 
 b) Equipa multidisciplinar "Sistemas de informação", com a duração de dois anos e com as competências e chefe de equipa seguintes:
 
@@ -169,7 +171,7 @@ Gerir as bases de dados de informação, garantindo colaboração na definição
 
 Gerir contratos e fornecedores no âmbito das atribuições previstas no modelo de governação dos sistemas e tecnologias de informação da sua competência;
 
-Chefe de equipa: mestre Carlos Jorge Rodrigues da Silva, com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
+Chefe de equipa: mestre [nome], com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
 
 1.2 - Na área da simplificação administrativa e regulatória:
 
@@ -189,7 +191,7 @@ Promover o envolvimento de novas entidades no Balcão Único, aumentando a infor
 
 Desenvolvimento de simulador online de refinamento de pesquisa multi-critério e comparação entre diversos municípios, adicionando a funcionalidade ao Balcão Único;
 
-Chefe de equipa: mestre Sónia Cristina da Assunção Ferreira Santos, com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
+Chefe de equipa: mestre [nome], com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
 
 b) Equipa multidisciplinar "Programas Simplex", com a duração de dois anos e com as competências e chefe de equipa seguintes:
 
@@ -215,7 +217,7 @@ Monitorizar e acompanhar a execução global do Programa;
 
 Avaliar o impacto das medidas de simplificação, especialmente de medidas orientadas para o cumprimento do compromisso assumido pelo Estado Português de redução de 25 % de encargos administrativos até 2012.
 
-Chefe de equipa: mestre Ana Sofia Figueiredo, com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
+Chefe de equipa: mestre [nome], com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau;
 
 c) Equipa multidisciplinar "Sistema de informação do regime de exercício da actividade industrial", com a duração de dois anos e com as competências e chefe de equipa seguintes:
 
@@ -229,7 +231,7 @@ Propor melhorias ao sistema de informação e coordenar o desenvolvimento das qu
 
 Coordenar o processo de diagnóstico, actualização e adaptação dos sistemas de informação das diversas entidades com intervenção no processo de licenciamento industrial, por forma a permitir a sua futura interligação sistema de informação do REAI através da Plataforma de Interoperabilidade;
 
-Chefe de equipa: licenciado Gonçalo José Semedo Ávila Trindade, com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau.
+Chefe de equipa: licenciado [nome], com o estatuto remuneratório equiparado a cargo de direcção intermédia de 2.º grau.
 
 2 - A presente deliberação produz efeitos a partir da presente data.
 

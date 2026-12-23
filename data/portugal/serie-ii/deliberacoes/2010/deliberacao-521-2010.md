@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1339809:por
 title: Deliberação n.º 521/2010
 short_title: null
-summary: Autorizada a mobilidade interna da técnica especialista de fisioterapia Maria de Jesus Prego Moita Pereira Marques
-  Guilhoto
+summary: Autorizada a mobilidade interna da técnica especialista de fisioterapia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 521/2010
 
-Por deliberação de 2 de Fevereiro de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, EPE, foi autorizada a mobilidade interna da Técnica Especialista de Fisioterapia da Carreira de Técnico de Diagnóstico e Terapêutica - Maria de Jesus Prego Moita Pereira Marques Guilhoto, do mapa de afectação do Hospital de S. Paulo - Serpa para o mapa de afectação do Centro de Saúde de Moura, com efeitos a 1 de Março de 2010.
+Por deliberação de 2 de Fevereiro de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, EPE, foi autorizada a mobilidade interna da Técnica Especialista de Fisioterapia da Carreira de Técnico de Diagnóstico e Terapêutica - [nome], do mapa de afectação do Hospital de S. Paulo - Serpa para o mapa de afectação do Centro de Saúde de Moura, com efeitos a 1 de Março de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

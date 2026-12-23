@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201512014:por
 title: Portaria n.º 688/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Cabo-Mor Carlos José de Freitas Fidalgo Lagarto
+summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Cabo-Mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Portaria n.º 688/2022
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 328288, Cabo-Mor, L, Carlos José de Freitas Fidalgo Lagarto, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas ao longo dos últimos dois anos no exercício das suas funções no âmbito do cargo de encarregado de secretaria na Estação Ibéria NATO (EINATO).
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Cabo-Mor, L, [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas ao longo dos últimos dois anos no exercício das suas funções no âmbito do cargo de encarregado de secretaria na Estação Ibéria NATO (EINATO).
 
-Ao longo de toda a sua comissão EINATO, o Cabo-Mor Carlos Lagarto evidenciou ser possuidor de excelente capacidade de trabalho, objetividade, bom senso e um elevado sentido de organização e análise, qualidades fundamentais no cargo de encarregado de secretaria. Destaca-se o modo como auxiliou no apoio à administração da Estação Ibéria NATO em todo o serviço administrativo e logístico, organizando e coadjuvando o técnico de abastecimento no reabastecimento de material e no serviço de secretaria necessários à atividade da Estação, contribuindo de forma significativa para o seu adequado e eficiente funcionamento.
+Ao longo de toda a sua comissão EINATO, o Cabo-Mor [nome] evidenciou ser possuidor de excelente capacidade de trabalho, objetividade, bom senso e um elevado sentido de organização e análise, qualidades fundamentais no cargo de encarregado de secretaria. Destaca-se o modo como auxiliou no apoio à administração da Estação Ibéria NATO em todo o serviço administrativo e logístico, organizando e coadjuvando o técnico de abastecimento no reabastecimento de material e no serviço de secretaria necessários à atividade da Estação, contribuindo de forma significativa para o seu adequado e eficiente funcionamento.
 
 No serviço diário da secretaria, revelou um desempenho superlativo e elevados dotes de carácter que lhe permitiram granjear o respeito de todos os que consigo privaram, promovendo e assegurando um saudável ambiente de trabalho com reflexos evidentes para o serviço.
 
 As capacidades evidenciadas no âmbito técnico-profissional contribuíram para uma excelente cooperação com os técnicos das diferentes áreas e permitiram otimizar, de maneira significativa, a aplicação dos recursos logísticos, não esquecendo o apoio e a disponibilidade sempre presentes em todos os eventos organizados pela Estação Ibéria NATO.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento ao Cabo-Mor Carlos Lagarto que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento ao Cabo-Mor [nome] que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao 328288, Cabo-Mor, L, Carlos José de Freitas Fidalgo Lagarto.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao [número], Cabo-Mor, L, [nome].
 
 16 de setembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

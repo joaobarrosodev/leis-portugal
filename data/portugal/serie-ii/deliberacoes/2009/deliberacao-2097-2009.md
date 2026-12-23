@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ O Júri do procedimento foi nomeado por deliberação do Executivo em 30/09/2008
 
 As empresas a convidar são as seguintes:
 
-1 - SOMAGUE - Engenharia, S. A.; Rua Eng.º Ferreira Dias, n.º 161 - 2.º; 4100-247 Porto
+1 - SOMAGUE - Engenharia, S. A.; Rua [morada] - 2.º; [morada] Porto
 
-2 - Oliveiras, S.A; Santo Antão; 2440-053 Batalha
+2 - Oliveiras, S.A; Santo Antão; [morada] Batalha
 
-3 - OIKOS - Construções, S. A.,; Praceta Viscondessa dos Olivais, n.º 10; 1800-379 Lisboa
+3 - OIKOS - Construções, S. A.,; Praceta [morada]; [morada] Lisboa
 
 4 - Chupas e Morrão - Construtores de Obras Públicas, S. A., Bairro de Santa Luzia; 6420-132 Trancoso
 
-5 - Manuel Rodrigues Gouveia, S. A.; Urbanização Alto do Sol, Lote
+5 - [nome], S. A.; Urbanização Alto do Sol, Lote
 
 4 - Alto da Relvinha; Apartado 8045; 3025-028 Coimbra
 
-6 - NELCIVIL - Construções Civis de Nelas, Lda.; Chão do Pisco, 3520 Nelas
+6 - NELCIVIL - Construções Civis de Nelas, Lda.; [nome], 3520 Nelas
 
 9 de Junho de 2009. - A Presidente da Câmara, Isaura Pedro.
 

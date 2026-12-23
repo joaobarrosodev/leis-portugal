@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,14 +150,14 @@ Os candidatos que sejam docentes do Instituto Superior Politécnico de Viseu est
 
 10 - Júri do concurso:
 
-Presidente - Prof.ª Doutora Maria Isolina de Jesus Curado Quintas Dinis Poeta, professora catedrática do Departamento de Economia e Sociologia da Universidade de Trás-os-Montes e Alto Douro.
+Presidente - Prof.ª [nome], professora catedrática do Departamento de Economia e Sociologia da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais efectivos:
 
-Doutora Carlota Maria de Carvalho Lemos Borges, professora-adjunta da Escola Superior Agrária do Instituto Superior Politécnico de Viseu, área científica de Matemática e Economia.
+Doutora [nome], professora-adjunta da Escola Superior Agrária do Instituto Superior Politécnico de Viseu, área científica de Matemática e Economia.
 
-Engenheiro António de Fátima de Melo Antunes Pinto, professor-adjunto da Escola Superior Agrária do Instituto Superior Politécnico de Viseu, área científica de Produção Vegetal.
+Engenheiro [nome], professor-adjunto da Escola Superior Agrária do Instituto Superior Politécnico de Viseu, área científica de Produção Vegetal.
 
-Vogal suplente - Paula Maria dos Reis Correia, professora-adjunta do Departamento de Engenharia das Indústrias Agro-Alimentares.
+Vogal suplente - [nome], professora-adjunta do Departamento de Engenharia das Indústrias Agro-Alimentares.
 
 23 de Outubro de 2002. - O Presidente, João Pedro de Barros.

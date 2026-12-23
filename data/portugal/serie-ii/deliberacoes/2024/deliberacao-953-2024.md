@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052474:por
 title: Deliberação n.º 953/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Gil Duarte Leitão Feio no cargo de chefe da Divisão de Desenvolvimento Rural,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Desenvolvimento Rural, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Gil Duarte Leitão Feio, no cargo de Chefe da Divisão de Desenvolvimento Rural.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Desenvolvimento Rural.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,66 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Gil Duarte Leitão Feio;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia Agropecuária, pela Escola Superior Agrária de Coimbra, em dezembro de 2003; Formação complementar
-
-Pós-graduação do Mestrado em Agricultura Biológica, pela Universidade de Évora, em janeiro de 2007;
-
-Pós-graduação em Estudos europeus em Economia, pela Faculdade de Direito da Universidade de Coimbra, em julho de 2008; Outra formação relevante:
-
-New Plant Health Regime, Course on the EU internal plant movement regime, pela Comissão Europeia - BTSF ACADEMY, em maio de 2023;
-
-Sustainable Use of Pesticides with Special Focus on Integrated Pest Manegement, pela Comissão Europeia - BTSF ACADEMY, em maio de 2021;
-
-Inspetor de Qualidade de Semente, pela Direção Geral de Alimentação e Veterinária, em junho de 2021
-
-Inspetor Fitossanitário, pela Direção Geral de Alimentação e Veterinária, em dezembro de 2020;
-
-Distribuição, comercialização e aplicação de produtos fitofarmacêuticos pela CONFAGRI, em outubro de 2013;
-
-Software de gestão da qualidade, pela Índice Consultores, L.da, em setembro de 2009;
-
-Formação Pedagógica Inicial de Formadores, pela Fundação para a Divulgação das Tecnologias de Informação, em janeiro de 2007;
-
-Análise socioeconómica e de género, pela PROFIFORMA (em colaboração com a FAO), em julho de 2002
-
-Medidas agro ambientais, pela CNA (Confederação Nacional da Agricultura) em março de 2002
-
-Competitividade do sistema agrícola pelo ICADR (Inovação, Competitividade Agrícola e Desenvolvimento Rural) em junho de 2001
-
-3 - Experiência profissional:
-
-Coordenador de projeto do polo de inovação de Coimbra, desde outubro de 2022 (Despacho n.º DP/38/2022)
-
-Coordenador do centro experimental do Baixo Mondego, desde abril de 2021 (Despacho n.º DP/22/2021)
-
-Técnico superior, na Direção de Serviços de Desenvolvimento Agroalimentar, Rural e licenciamento, Divisão de Apoio à agricultura e pescas Direção Regional de Agricultura e Pescas do Centro, desde novembro de 2019;
-
-Técnico superior, na Divisão de Ambiente e Serviços Urbanos, na Câmara Municipal de Condeixa-a-Nova de maio de 2010 até novembro de 2019;
-
-Docente convidado na Escola Superior Agrária de Coimbra, de outubro de 2009 a julho de 2010;
-
-Diretor de obra na Viaplanta, Sociedade Comercial de Limpezas e Ajardinamentos, de janeiro de 2009 a abril de 2010;
-
-Bolseiro de Investigação Científica no Instituto Ambiente e Vida (IAV) - Departamento de Zoologia da Universidade de Coimbra de junho de 2007 a julho de 2008;
-
-Bolseiro de Investigação Científica, no CERNAS - Centro de Estudos de Recursos Naturais, Ambiente e Sociedade, na Escola Superior Agrária de Coimbra (ESAC) - Instituto Politécnico de Coimbra (IPC) desde fevereiro de 2004 a setembro de 2006;
-
-Monitor do Ensino Superior Politécnico, na Escola Superior Agrária de Coimbra, de fevereiro de 2003 a dezembro de 2003;
-
-Formador em dezenas de cursos de formação profissional na área da agropecuária, desde 2015;
-
-Conferências e publicações:
-
-Participação em dezenas de "Workshops", congressos, seminários, conferências e simpósios a nível nacional e internacional nas áreas da sua especialização;
-
-Autor e coautor de várias publicações, com arbitragem, posters e comunicações orais apresentados a nível a nacional e internacional;
+[…]
 
 317753251

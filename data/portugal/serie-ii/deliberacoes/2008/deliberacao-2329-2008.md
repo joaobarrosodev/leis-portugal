@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1503062:por
 title: Deliberação n.º 2329/2008
 short_title: null
-summary: Nomeação de Ana Paula Abranches da Costa como chefe de serviço - radiologia
+summary: Nomeação de [nome] como chefe de serviço - radiologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 2329/2008
 
-Em cumprimento do disposto da alínea a) do n.º 1, do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, se publica que, por deliberação de 19 de Agosto de 2008 do Conselho de Administração do Hospital Nossa Senhora da Assunção-Seia, Ana Paula Abranches da Costa nomeada, na sequência de Concurso Interno Geral de Provimento, para a categoria de Chefe de Serviço - Radiologia do quadro de pessoal deste hospital, Escalão 1, Índice 175 e após confirmação de cabimento orçamental nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), ficando exonerada da categoria anteriormente à data da tomada de posse. (Isento de Fiscalização prévia do Tribunal de Contas)
+Em cumprimento do disposto da alínea a) do n.º 1, do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, se publica que, por deliberação de 19 de Agosto de 2008 do Conselho de Administração do Hospital Nossa Senhora da Assunção-Seia, [nome] nomeada, na sequência de Concurso Interno Geral de Provimento, para a categoria de Chefe de Serviço - Radiologia do quadro de pessoal deste hospital, Escalão 1, Índice 175 e após confirmação de cabimento orçamental nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), ficando exonerada da categoria anteriormente à data da tomada de posse. (Isento de Fiscalização prévia do Tribunal de Contas)
 
 19 de Agosto de 2008. - O Presidente do Conselho de Administração, Eduardo Martins Alves da Silva.

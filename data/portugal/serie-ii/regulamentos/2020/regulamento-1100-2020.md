@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Nota Introdutória
 
 O Regulamento de Taxas, Licenças e Prestação de Serviços do Município de Almeida foi aprovado em reunião ordinária da Câmara de 02 de fevereiro de 2010 e na sessão ordinária da Assembleia Municipal de 26 de fevereiro de 2010, tendo sido publicado no DR n.º 47, 2.ª série, de 09 de março de 2010. Em 2019 foi executada uma adenda, que foi aprovada em Reunião de Câmara de 19 de novembro de 2019 e na sessão ordinária da Assembleia Municipal de 28 de fevereiro de 2020, tendo sido publicada no DR n.º 235, 2.ª série, de 06 de dezembro de 2019.
 
-Verifica-se, ainda, a necessidade de incluir, no Regulamento em vigor e numa ótica de consolidação, algumas taxas/tarifas relativas a serviços prestados, nomeadamente no Picadeiro D'El Rey e pela disponibilização da Balança, pelo que se apresenta a presente proposta de Adenda ao referido regulamento.
+Verifica-se, ainda, a necessidade de incluir, no Regulamento em vigor e numa ótica de consolidação, algumas taxas/tarifas relativas a serviços prestados, nomeadamente no [nome] e pela disponibilização da Balança, pelo que se apresenta a presente proposta de Adenda ao referido regulamento.
 
 Foram, então, incluídos os capítulos XXVII e XXVIII que estabelecem os valores a cobrar pela utilização dos serviços antes referidos.
 

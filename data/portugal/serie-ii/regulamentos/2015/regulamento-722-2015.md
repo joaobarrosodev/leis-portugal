@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,7 +294,7 @@ b) Apoio na aquisição de outros bens móveis.
 
 5 - Só podem fazer parte do processo de candidatura as atividades que se realizam no ano civil a que se reporta o apoio.
 
-6 - As candidaturas devem ser formalizadas pessoalmente, no edifício da Câmara Municipal de Santa Cruz, ou expedidas por correio registado, com aviso de receção, para a Câmara Municipal de Santa Cruz, sita à praça Dr. João Abel de Freitas, 9100 -157 Santa Cruz, nos prazos previstos no presente regulamento, instruídas com os seguintes documentos:
+6 - As candidaturas devem ser formalizadas pessoalmente, no edifício da Câmara Municipal de Santa Cruz, ou expedidas por correio registado, com aviso de receção, para a Câmara Municipal de Santa Cruz, sita à praça Dr. [nome], 9100 -157 Santa Cruz, nos prazos previstos no presente regulamento, instruídas com os seguintes documentos:
 
 a) Preenchimento do formulário de apoio a que se candidata, disponível no site do município;
 

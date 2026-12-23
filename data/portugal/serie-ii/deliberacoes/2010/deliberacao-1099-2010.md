@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Nos Termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diario
 
 Para os devidos efeitos foi igualmente autorizada a consulta às seguintes empresas:
 
-DST - Domingos da Silva Teixeira, S. A.
+DST - [nome], S. A.
 
-ACF - Arlindo Correia & Filhos, S. A.
+ACF - [nome] & Filhos, S. A.
 
-ABB - Alexandre Barbosa Borges, S. A.
+ABB - [nome], S. A.
 
 Matosinhos, 07 de Junho de 2010. - O Presidente da Câmara, Dr. Guilherme Pinto.
 

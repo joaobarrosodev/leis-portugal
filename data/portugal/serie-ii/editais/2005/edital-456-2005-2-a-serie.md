@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,20 +156,20 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenado
 
 Vogais efectivos:
 
-Doutor José Fernando Alves da Silva, professor associado com agregação do Instituto Superior Técnico.
+Doutor [nome], professor associado com agregação do Instituto Superior Técnico.
 
-Doutor José Henriques Querido Maia, professor-coordenador da Escola Superior de Tecnologia de Setúbal.
+Doutor [nome], professor-coordenador da Escola Superior de Tecnologia de Setúbal.
 
-Doutor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Elmano da Fonseca Margato, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José Carlos Lourenço Quadrado, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Licenciado Constantino Vital Sopa Soares, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Mestre Fernando Manuel Fernandes Melício, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 3 de Março de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

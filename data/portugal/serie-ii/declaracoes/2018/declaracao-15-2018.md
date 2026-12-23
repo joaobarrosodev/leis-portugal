@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Declaração n.º 15/2018
 
-Visto o disposto nos artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; artigo 8 n.º 1 a) do Regulamento Geral do Conselho dos Julgados de Paz; e artigos 3 n.º 1 da Portaria 253/2014, de 02.12 e artigo 3 n.º 1 proémio e alínea b) do Regulamento aprovado por aquela Portaria; tendo em atenção a informação da DGPJ de cabimento de verbas para o efeito; e considerando que se trata de ato urgente; o Conselho dos Julgados de Paz nomeia o Sr. Dr. Carlos Manuel Encarnação Ferreira, da "bolsa" de Concursados, a título provisório, Juiz de Paz auxiliar do Julgado de Paz de Lisboa. Posse no dia 12 deste mês, às 10H30, no Conselho dos Julgados de Paz, seguida do começo do exercício de funções. Publique-se na 2.ª série do Diário da República.
+Visto o disposto nos artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; artigo 8 n.º 1 a) do Regulamento Geral do Conselho dos Julgados de Paz; e artigos 3 n.º 1 da Portaria 253/2014, de 02.12 e artigo 3 n.º 1 proémio e alínea b) do Regulamento aprovado por aquela Portaria; tendo em atenção a informação da DGPJ de cabimento de verbas para o efeito; e considerando que se trata de ato urgente; o Conselho dos Julgados de Paz nomeia o Sr. Dr. [nome], da "bolsa" de Concursados, a título provisório, Juiz de Paz auxiliar do Julgado de Paz de Lisboa. Posse no dia 12 deste mês, às 10H30, no Conselho dos Julgados de Paz, seguida do começo do exercício de funções. Publique-se na 2.ª série do Diário da República.
 
-12 de abril de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+12 de abril de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311272668

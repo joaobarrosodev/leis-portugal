@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183691108:por
 title: Deliberação n.º 601/2022
 short_title: null
-summary: Cessação de funções de cargo de direção intermédia de 2.º grau do licenciado André Filipe Barata Pereira Gonçalves
+summary: Cessação de funções de cargo de direção intermédia de 2.º grau do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 601/2022
 
-Nos termos do disposto no n.º 6 do artigo 27.º, em conjugação com a alínea d) do n.º 1 do artigo 7.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., deliberou, em 06 de abril de 2022, a cessação de funções do licenciado André Filipe Barata Pereira Gonçalves como Chefe do Departamento Infraestruturas, Aplicações e Arquiteturas (DIAA), cargo de direção intermédia de 2.º grau, com efeitos a 06 de abril de 2022.
+Nos termos do disposto no n.º 6 do artigo 27.º, em conjugação com a alínea d) do n.º 1 do artigo 7.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., deliberou, em 06 de abril de 2022, a cessação de funções do licenciado [nome] como Chefe do Departamento Infraestruturas, Aplicações e Arquiteturas (DIAA), cargo de direção intermédia de 2.º grau, com efeitos a 06 de abril de 2022.
 
 3 de maio de 2022. - O Presidente do Conselho Diretivo, Fernando Miguel dos Santos Batista.
 

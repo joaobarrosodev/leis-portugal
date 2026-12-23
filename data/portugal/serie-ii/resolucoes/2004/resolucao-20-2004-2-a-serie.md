@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Resolução n.º 20/2004 (2.ª série). - O [Decreto-Lei n.º 54-A/2000](https:/
 
 A gestão técnica, administrativa e financeira de cada uma das intervenções operacionais sectoriais incluídas no QCA III incumbe a um gestor, apoiado por uma unidade de gestão.
 
-Considerando que o Prof. Doutor Pedro António Martins Mendes foi nomeado gestor da Intervenção Operacional da Ciência, Tecnologia, Inovação (IOCTI), pela [Resolução do Conselho de Ministros n.º 41/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-2003-232953), de 13 de Junho;
+Considerando que o Prof. [nome] foi nomeado gestor da Intervenção Operacional da Ciência, Tecnologia, Inovação (IOCTI), pela [Resolução do Conselho de Ministros n.º 41/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-2003-232953), de 13 de Junho;
 
-Considerando que em 28 de Janeiro de 2004 o Prof. Doutor Pedro António Martins Mendes foi empossado no cargo de vice-presidente do Laboratório Nacional de Engenharia Civil;
+Considerando que em 28 de Janeiro de 2004 o Prof. [nome] foi empossado no cargo de vice-presidente do Laboratório Nacional de Engenharia Civil;
 
 Considerando a importância e o impacte da intervenção pública em matéria de dinamização das actividades desenvolvidas e a desenvolver no domínio do sistema científico e tecnológico nacional, e bem assim o grau de exigência que a sua condução implica, importa designar um novo gestor para assegurar a gestão da mencionada Intervenção Operacional.
 
@@ -124,7 +126,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta da Ministra da Ciência e do Ensino Superior, gestor da Intervenção Operacional da Ciência, Tecnologia e Inovação (IOCTI) o engenheiro Francisco Maria Burguete de Sousa Soares, nos termos do n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, alterado, por apreciação parlamentar, pela [Lei n.º 20/2000](https://diariodarepublica.pt/dr/detalhe/lei/20-2000-339845), de 10 de Agosto, e pelo [Decreto-Lei n.º 122/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2001-164205), de 17 de Abril.
+1 - Nomear, sob proposta da Ministra da Ciência e do Ensino Superior, gestor da Intervenção Operacional da Ciência, Tecnologia e Inovação (IOCTI) o engenheiro [nome], nos termos do n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, alterado, por apreciação parlamentar, pela [Lei n.º 20/2000](https://diariodarepublica.pt/dr/detalhe/lei/20-2000-339845), de 10 de Agosto, e pelo [Decreto-Lei n.º 122/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2001-164205), de 17 de Abril.
 
 2 - Atribuir ao gestor da IOCTI a remuneração correspondente à de presidente do conselho de administração de empresa pública do grupo B, nível 1.
 
@@ -136,74 +138,4 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-Nome: Francisco Maria Burguete de Sousa Soares.
-
-Data de nascimento: [data].
-
-1 - Formação e qualificação profissional:
-
-Licenciado em Engenharia Civil (Universidade de Louvain, Bélgica), 1981, com o grau de Distinção;
-
-Curso de Planeamento Portuário (IPER - Le Havre, França), 1982;
-
-Curso de Pós-Graduação em Gestão (ISCTE), Lisboa 1986, com a classificação de Bom;
-
-Curso de pós-graduação em Estudos Europeus (ISCSP), Lisboa, 1987, com a classificação de Bom;
-
-Membro sénior da Ordem dos Engenheiros (1988).
-
-2 - Cargos profissionais desempenhados:
-
-Bastonário da Ordem dos Engenheiros (1998-2004);
-
-Administrador da ELESA - Empresa Lisbonense de Empreitadas (2001-);
-
-Director de projectos da Parque Expo'98 (1993-1998);
-
-Administrador da PORTSINES - Terminal Multipurpose de Sines, S. A. (1990-1993);
-
-Administrador da TERTIS - Terminal Fruteiro de Lisboa (1991-1994);
-
-Director do SPC - Serviço Português de Contentores (1991-1993);
-
-Director do Grupo Orey e Antunes (1990-1991);
-
-Direcção Comercial da Companhia Europeia de Seguros (1987-1990);
-
-Engenheiro projectista e chefe de projecto da PROMAN (1981-1987).
-
-3 - Outros cargos:
-
-Membro do Conselho Económico e Social (2003-);
-
-Presidente do Conselho Geral da Caixa de Previdência dos Engenheiros (1998);
-
-Consultor da BRISA - Auto-Estradas de Portugal (1986 e 2000);
-
-Conselho directivo da região sul da Ordem dos Engenheiros (1985-1998);
-
-Autarca em freguesia de Lisboa (1982-1985).
-
-4 - Livros e artigos publicados:
-
-Internacionalização e Descentralização, (Novembro de 2003);
-
-"As Reformas do Ensino Superior e as Competências Profissionais", 22 de Setembro de 2003, jornal Público;
-
-"Gente Qualificada a Assinar Projectos", 28 de Junho de 2003, Diário de Notícias;
-
-Qualidade do Ensino e Qualificação Profissional, Junho de 2002;
-
-"Por uma Cultura de Responsabilização", 21 de Agosto de 2001, jornal Expresso;
-
-"Engenheiros e Cidadania", 25 de Março de 2000, jornal Expresso;
-
-"Ética e Deontologia", 1997, jornal Expresso;
-
-"A Qualidade na Engenharia", 1996, jornal Expresso;
-
-"O Desafio de Lisboa", 1995, Diário Económico;
-
-Porto de Sines - Que Futuro?, 1982;
-
-Metro - "Hotel des Monnaies", Bruxelas, 1981.
+[…]

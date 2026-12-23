@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ A Câmara Municipal de Leiria, no uso das competências conferidas pela alínea 
 
 2 - O AML tem as competências definidas nos artigos 34.º e 194.º, alíneas u) a w), do Regulamento da Organização dos Serviços Municipais.
 
-3 - Ao AML compete ainda:
+3 - [nome] compete ainda:
 
 a) Acompanhar o tratamento arquivístico aplicado nos diferentes serviços municipais;
 
@@ -266,7 +268,7 @@ d) Passagem de certidão pelos serviços competentes.
 
 ###### Artigo 19.º — Período e local de atendimento
 
-1 - O AML de Leiria tem os seguintes períodos de atendimento ao público:
+1 - O [nome] tem os seguintes períodos de atendimento ao público:
 
 a) O sector de arquivo administrativo está aberto de segunda-feira a sexta-feira, das 9 horas às 15 horas e 30 minutos;
 

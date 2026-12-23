@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 223/2006 - AP. - Por deliberação da comissão de gestão do Centro Psiquiátrico de Recuperação de Arnes, foi autorizado o exercício de funções em regime de horário acrescido de quarenta e duas horas semanais, pelo prazo de seis meses, aos seguintes enfermeiros e a partir das datas indicadas:
 
-Maria Clara Marques Peixoto Martins, enfermeira especialista - a partir de 1 de Julho de 2005.
+[nome], enfermeira especialista - a partir de 1 de Julho de 2005.
 
-Álvaro Ferreira Isidoro, enfermeiro graduado - a partir de 1 de Agosto de 2005.
+[nome], enfermeiro graduado - a partir de 1 de Agosto de 2005.
 
 10 de Janeiro de 2006. - O Vogal Executivo, José Luís Cardoso Prazeres Pais.

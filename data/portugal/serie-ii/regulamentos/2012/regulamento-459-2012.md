@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Projeto de Regulamento da Rede Municipal de Percursos do Concelho de Vila Pouca 
 
 ###### Artigo 2.º
 
-1 - A Rede Municipal de Percursos Pedestres inclui 14 percursos, sendo 6 deles integrantes de uma rede de interpretação de espaços naturais - Aguiar Nature - que integram território abrangido pela Rede Natura 2000.
+1 - A Rede Municipal de Percursos Pedestres inclui 14 percursos, sendo 6 deles integrantes de uma rede de interpretação de espaços naturais - [nome] - que integram território abrangido pela Rede Natura 2000.
 
 2 - Estes percursos caraterizam-se pela existência de infraestruturas de interpretação de espaços naturais, aplicando-se tudo o disposto relativamente aos restantes percursos.
 
@@ -124,7 +126,7 @@ Os trilhos estão sinalizados de acordo com a sinalética internacional de pedes
 
 1 - Para cada percurso, encontra-se publicado um topoguia desdobrável, contendo: ficha técnica do percurso, cartografia, regulamento, perfil altimétrico e uma breve descrição do património cultural e natural ao longo do trilho.
 
-2 - Os 6 percursos integrantes da Rede Aguiar Nature possuem ainda painéis interpretativos e postos de observação da fauna e flora.
+2 - Os 6 percursos integrantes da Rede [nome] possuem ainda painéis interpretativos e postos de observação da fauna e flora.
 
 ###### Artigo 6.º
 

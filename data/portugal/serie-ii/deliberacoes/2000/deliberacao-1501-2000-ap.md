@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 Deliberação n.º 1501/2000 - AP. - Por deliberação de 7 de Agosto de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo ao [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, foram nomeados, definitivamente, com efeitos a partir de 1 e de 8 de Agosto de 2000, nas categorias de assistente hospitalar de anestesiologia e reumatologia, respectivamente, os assistentes hospitalares da carreira médica hospitalar:
 
-Miguel Afonso Neto de Avelar Chira.
+[nome].
 
-Maria José Parreira Santos.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, e do artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 

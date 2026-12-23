@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1528351:por
 title: Declaração de Rectificação n.º 2902/2009
 short_title: null
-summary: Nomeação de Paula Maria Aleixo Silva Faustino como secretária pessoal do Ministro de Estado e dos Negócios Estrangeiros
+summary: Nomeação de [nome] como secretária pessoal do Ministro de Estado e dos Negócios Estrangeiros
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Para os devidos efeitos se rectifica o despacho n.º 24578/2009, publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, a p. 45564, col. 2.ª, pelo que onde se lê:
 
-«1 - Ao abrigo do disposto nos artigos 2.º, 4.º e 5.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para exercer funções de minha secretária pessoal Paula Maria Aleixo Silva Faustino.»
+«1 - Ao abrigo do disposto nos artigos 2.º, 4.º e 5.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para exercer funções de minha secretária pessoal [nome].»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto nos artigos 2.º, 4.º e 5.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio Paula Maria Aleixo Silva Faustino, assistente técnica do quadro de pessoal do Serviço de Estrangeiros e Fronteiras, para exercer funções de minha secretária pessoal, em regime de comissão de serviço, através de acordo de cedência de interesse público.»
+«1 - Ao abrigo do disposto nos artigos 2.º, 4.º e 5.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio [nome], assistente técnica do quadro de pessoal do Serviço de Estrangeiros e Fronteiras, para exercer funções de minha secretária pessoal, em regime de comissão de serviço, através de acordo de cedência de interesse público.»
 
 18 de Novembro de 2009. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado.
 

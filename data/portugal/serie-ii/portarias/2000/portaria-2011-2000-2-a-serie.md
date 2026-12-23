@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Quadro de oficiais TOMET
 
 Major:
 
-CAP TOMET ADCN 043705-A, Rui Alfredo Faustino Campos - EMFADI.
+CAP TOMET ADCN [número], [nome] - EMFADI.
 
-CAP TOMET Q 004951-E, Nélson Martins Tomás - COFA.
+CAP TOMET Q [número], [nome] - COFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOMET 004975-B, Armando Martins, verificada em 15 de Novembro de 2000.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOMET [número], [nome], verificada em 15 de Novembro de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Novembro de 2000.
 

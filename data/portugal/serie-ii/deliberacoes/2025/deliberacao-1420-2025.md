@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,11 +152,11 @@ d) As competências cometidas à Equipa de Planeamento e Gestão;
 
 e) As competências cometidas à Equipa de Marketing e Comunicação.
 
-2 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal Mónica Letra e no Vogal do Conselho Diretivo, João Carlos Roque Fernandes, as competências cometidas à Equipa Multidisciplinar de Apoio ao Conselho Diretivo, e decidir de forma articulada sobre as mesmas.
+2 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal [nome] e no Vogal do Conselho Diretivo, [nome], as competências cometidas à Equipa Multidisciplinar de Apoio ao Conselho Diretivo, e decidir de forma articulada sobre as mesmas.
 
-3 - Delegar no Presidente Manuel Inácio Veladas Dias e no Vogal do Conselho Diretivo, João Carlos Roque Fernandes, as competências cometidas à Equipa de Relações Internacionais, e decidir de forma articulada sobre as mesmas.
+3 - Delegar no Presidente Manuel Inácio Veladas Dias e no Vogal do Conselho Diretivo, [nome], as competências cometidas à Equipa de Relações Internacionais, e decidir de forma articulada sobre as mesmas.
 
-4 - Delegar no Vogal do Conselho Diretivo João Carlos Roque Fernandes, as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
+4 - Delegar no Vogal do Conselho Diretivo [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
 
 a) As competências cometidas à Direção de Infraestruturas Tecnológicas;
 
@@ -240,7 +242,7 @@ f) A fiscalização do cumprimento das regras do [Decreto-Lei n.º 49/2024](http
 
 8 - No âmbito do artigo 42.º do Código do Procedimento Administrativo, nas ausências, faltas e impedimentos do Presidente do Conselho Diretivo ou da Vogal sua substituta legal, Mónica Catarina Pinheiro Letra, o Conselho Diretivo mais delibera que a respetiva suplência, quando solicitada é assegurada pelo dirigente intermédio de primeiro grau mais antigo na ARTE, I. P.
 
-9 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo designa como secretário Francisco Jorge Gonçalves, Diretor do Gabinete Jurídico, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
+9 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo designa como secretário [nome], Diretor do Gabinete Jurídico, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
 
 10 - Todas as delegações de competência do Conselho Diretivo nos seus membros são subdelegáveis.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Deliberação n.º 957/2004 - AP. - Por deliberação do conselho de administra�
 
 Nomeadas definitivamente, precedendo concurso, para a categoria de encarregada de sector da carreira de pessoal dos serviços gerais do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos do Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808) de 16 de Outubro, e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro:
 
-Maria de Fátima Carvalho Tavares Gonçalves - escalão 1, índice 244.
+[nome] - escalão 1, índice 244.
 
-Graça Maria Lopes Marques Morgado - escalão 1, índice 244.
+[nome] - escalão 1, índice 244.
 
 As candidatas considerar-se-ão exoneradas da anterior categoria à data da aceitação do novo lugar.
 

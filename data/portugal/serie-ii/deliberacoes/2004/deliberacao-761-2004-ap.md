@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 761/2004 - AP. - Por deliberação do conselho de administração de 10 de Março de 2004:
 
-Zaida Gabriela Morais Costa Fernandes e Maria Alice Gonçalves Lameiras - autorizadas as nomeações para o exercício de funções de secretariado, nos termos do n.º 1 do artigo 35.º do [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 15 de Julho, a partir de 1 de Novembro de 2003.
+[nome] - autorizadas as nomeações para o exercício de funções de secretariado, nos termos do n.º 1 do artigo 35.º do [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 15 de Julho, a partir de 1 de Novembro de 2003.
 
 17 de Março de 2004. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

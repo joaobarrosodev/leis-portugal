@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -321,12 +323,12 @@ Joaquim José Pinto Moreira, na qualidade de Presidente da Câmara Municipal de 
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Telmo Ricardo Fernandes Morais Teixeira, na qualidade de Mandatário e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
+[nome], na qualidade de Mandatário e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
 
-Ermelinda Ferreira de Sousa Ferreira, na qualidade de Mandatária e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
+[nome], na qualidade de Mandatária e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 117/ 2015, a fls. 50 do livro n.º 1.
 
-28 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro, Sílvia Cristina Palma Jesus Gonçalves Esteves.
+28 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro, [nome].
 
 209067573

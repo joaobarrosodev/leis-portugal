@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 312/2002 (2.ª série)
 
-Portaria n.º 312/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes graduados em aspirante da classe de fuzileiros em regime de voluntariado Manuel Augusto da Costa e Sousa (9600501), Bruno Daniel Maio Guerrilhas (9600201), Nuno Manuel Alves Gomes (9601401), Duarte Fernando Martins Correia (9600301), Daniel José Silva Picado (9600101), Hugo Miguel dos Santos Faísca (9601101), João Henrique Cardoso da Silva (9601301), Filipe Rodolfo Monteiro Rosa (9601501), Pedro Amaro Valadares (9600401), Sílvio António Piña Geraldes (9600901) e André Filipe de Castro Santos (9303200), que concluíram com aproveitamento a instrução militar complementar, a contar de 27 de Julho de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
+Portaria n.º 312/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes graduados em aspirante da classe de fuzileiros em regime de voluntariado [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]) e [nome] ([número]), que concluíram com aproveitamento a instrução militar complementar, a contar de 27 de Julho de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
 
 4 de Fevereiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1463819:por
 title: Declaração n.º 344/2009
 short_title: null
-summary: Pune com a pena disciplinar de separação de serviço, o cabo na reforma n.º 1826260 - Joanino Miranda Patrício Barbas
-  Valente, adstrito ao Comando Territorial de Évora
+summary: Pune com a pena disciplinar de separação de serviço, o cabo na reforma n.º [número] - [nome], adstrito ao Comando
+  Territorial de Évora
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 344/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do dever consignado no artigo 8.º, n.º 3.º, e do Dever de Correcção, previsto no artigo 14.º, n.º 1 e n.º 2, alíneas a), ambos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo na Reforma n.º 1826260 - Joanino Miranda Patrício Barbas Valente, adstrito ao Comando Territorial de Évora da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do dever consignado no artigo 8.º, n.º 3.º, e do Dever de Correcção, previsto no artigo 14.º, n.º 1 e n.º 2, alíneas a), ambos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo na Reforma n.º [número] - [nome], adstrito ao Comando Territorial de Évora da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

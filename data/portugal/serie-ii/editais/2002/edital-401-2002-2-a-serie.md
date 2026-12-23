@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,11 +134,11 @@ g) Certificado narrativo, tanto do mestrado como da licenciatura.
 
 9 - O júri terá a seguinte constituição:
 
-Prof. Doutor Arlindo de Oliveira.
+Prof. [nome].
 
-Prof. Doutor João Paulo Silva.
+Prof. [nome].
 
-Professor-adjunto Fernando Sérgio Rodrigues de Brito da Mota Barbosa.
+Professor-adjunto [nome].
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

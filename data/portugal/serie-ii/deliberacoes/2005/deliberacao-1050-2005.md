@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1050/2005. - A firma Alpharma APS, titular da autorização de introdução no mercado (AIM) do medicamento:
 
-Atracurium Alphafarma 10 mg/ml Solução injectável, Solução injectável 10 mg/ml, concedida em 27 de Julho de 2000, consubstanciada na autorização com os registos n.os 3254687 e 3254588;
+[nome] 10 mg/ml Solução injectável, Solução injectável 10 mg/ml, concedida em 27 de Julho de 2000, consubstanciada na autorização com os registos n.os 3254687 e 3254588;
 
 requereu ao INFARMED a revogação da mesma.
 

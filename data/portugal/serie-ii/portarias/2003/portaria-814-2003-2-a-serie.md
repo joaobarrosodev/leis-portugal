@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TPAA:
 
 Major:
 
-CAP TPAA Q 045227-A, Jorge Manuel Simão Abelho - BA 1.
+CAP TPAA Q [número], [nome] - BA 1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA 009489-H, Manuel de Jesus Duarte, verificada em 12 de Maio de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA [número], [nome], verificada em 12 de Maio de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 12 de Maio de 2003.
 

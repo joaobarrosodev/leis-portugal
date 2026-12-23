@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1622/2000 - AP. - Por deliberação do conselho de administração de 26 de Julho de 2000:
 
-Maria Zulmira da Cruz Ramalho Correia, Maria Helena da Costa Alegria Figueiredo e Maria Helena Carmo Malhante Paula - renovados os contratos de trabalho a termo certo, por urgente conveniência de serviço, como auxiliares de acção médica, pelo período de um ano, com efeitos a partir respectivamente de 13, 14 e 27 de Setembro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - renovados os contratos de trabalho a termo certo, por urgente conveniência de serviço, como auxiliares de acção médica, pelo período de um ano, com efeitos a partir respectivamente de 13, 14 e 27 de Setembro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-28 de Agosto 2000. - A Enfermeira-Directora, Olga Ferreira.
+28 de Agosto 2000. - A Enfermeira-Directora, [nome].

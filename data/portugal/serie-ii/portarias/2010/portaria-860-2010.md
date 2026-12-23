@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,17 +87,17 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, os subtenentes da classe de Fuzileiros em Regime de Contrato:
 
-9600606 Bruno Joel Farto de Magalhães
+[número] [nome]
 
-9600206 Paulo Alexandre Nunes Carinhas
+[número] [nome]
 
-9600806 Nuno Tiago Ribeiro Pacheco
+[número] [nome]
 
-9600706 Ricardo André Morgado Pereira Fernandes
+[número] [nome]
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 1 de Setembro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocadas na lista de antiguidade do seu posto e classe, à esquerda do 9601005 segundo-tenente da classe de Fuzileiros em Regime de Contrato Nuno Miguel dos Anjos Fragoso.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocadas na lista de antiguidade do seu posto e classe, à esquerda do [número] segundo-tenente da classe de Fuzileiros em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 12 de Novembro de 2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

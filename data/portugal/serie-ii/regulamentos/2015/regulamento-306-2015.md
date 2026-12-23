@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:67401175:por
 title: Regulamento n.º 306/2015
 short_title: null
-summary: Regulamento Municipal de utilização da Área Desportiva do Campo de Futebol D. Aurélia Moura, em Vila Nova de Tazem
+summary: Regulamento Municipal de utilização da Área Desportiva do Campo de Futebol [nome], em Vila Nova de Tazem
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Luís Manuel Tadeu Marques, Presidente da Câmara Municipal de Gouveia:
 
-Faz público que, a Assembleia Municipal de Gouveia, na sua sessão ordinária realizada em 29 de abril de 2015, aprovou, nos termos do disposto nas alíneas k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, ambas do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, sob proposta aprovada pela Câmara Municipal em reunião ordinária realizada em 9 de abril de 2015, após o decurso do prazo para apreciação pública nos termos do artigo 118.º do Código de Procedimento Administrativo, não se tendo registado quaisquer sugestões ou reclamações, o "Regulamento de Utilização da Área Desportiva do campo de Futebol D. Aurélia Moura, em Vila Nova de Tazem".
+Faz público que, a Assembleia Municipal de Gouveia, na sua sessão ordinária realizada em 29 de abril de 2015, aprovou, nos termos do disposto nas alíneas k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, ambas do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, sob proposta aprovada pela Câmara Municipal em reunião ordinária realizada em 9 de abril de 2015, após o decurso do prazo para apreciação pública nos termos do artigo 118.º do Código de Procedimento Administrativo, não se tendo registado quaisquer sugestões ou reclamações, o "Regulamento de Utilização da Área Desportiva do campo de Futebol [nome], em Vila Nova de Tazem".
 
 25 de maio de 2015. - O Presidente da Câmara, Luís Manuel Tadeu Marques.
 
-Regulamento de Utilização da Área Desportiva do Campo de Futebol D. Aurélia Moura, em Vila Nova de Tazem
+Regulamento de Utilização da Área Desportiva do Campo de Futebol [nome], em Vila Nova de Tazem
 
 Preâmbulo
 
-A área desportiva do Campo de Futebol D. Aurélia Moura em Vila Nova de Tazem foi objeto de intervenção física, com obras de remodelação e colocação de relvado sintético, através da obra pública de que foi dono de obra o Município de Gouveia.
+A área desportiva do Campo de Futebol [nome] em Vila Nova de Tazem foi objeto de intervenção física, com obras de remodelação e colocação de relvado sintético, através da obra pública de que foi dono de obra o Município de Gouveia.
 
 As instalações são propriedade do Clube Futebol Os Vilanovenses, pelo que, para que pudesse ser possível a intervenção pública e o recurso a comparticipação, foi necessária a constituição do direito de superfície da área desportiva em favor do Município de Gouveia, razão que sustenta a sua competência de utilização e gestão do espaço e justifica o presente regulamento.
 
@@ -108,17 +110,17 @@ O presente projeto de regulamento é elaborado com base nas disposições consta
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece as normas gerais e as condições de cedência e de utilização do Campo de Futebol D. Aurélia Moura em Vila Nova de Tazem.
+O presente Regulamento estabelece as normas gerais e as condições de cedência e de utilização do Campo de Futebol [nome] em Vila Nova de Tazem.
 
 ###### Artigo 2.º — Instalações Desportivas
 
-a) O Campo de Futebol D. Aurélia Moura em Vila Nova de Tazem inclui a área desportiva e bancada envolvente, instalação que se encontra diretamenteafeta ao objeto do presente Regulamento.
+a) O Campo de Futebol [nome] em Vila Nova de Tazem inclui a área desportiva e bancada envolvente, instalação que se encontra diretamenteafeta ao objeto do presente Regulamento.
 
 b) As instalações administrativas que englobam os balneários, sanitários, arrecadações e anexos não se enquadram no objeto do direito de superfície, pelo que, a sua utilização designadamente a dos balneários e sanitários, terá integração indireta no presente regulamento, por acordo a protocolar entre o Município de Gouveia e o Clube Futebol Os Vilanovenses.
 
 ###### Artigo 3.º — Gestão e administração
 
-A área desportiva do Campo de Futebol D. Aurélia Moura em Vila Nova de Tazem é gerida e administrada pela Câmara Municipal de Gouveia, conjuntamente com a direção do Clube Futebol Os Vilanovenses, nos seguintes moldes:
+A área desportiva do Campo de Futebol [nome] em Vila Nova de Tazem é gerida e administrada pela Câmara Municipal de Gouveia, conjuntamente com a direção do Clube Futebol Os Vilanovenses, nos seguintes moldes:
 
 a) A gestão geral diária de funcionamento, manutenção e limpeza é da responsabilidade do Clube Futebol Os Vilanovenses, admitindo-se a supervisão dos serviços do Município de Gouveia;
 
@@ -142,7 +144,7 @@ O horário de utilização será das 09.00 horas às 22.00 horas, devendo a aber
 
 ###### Artigo 5.º — Ordem de Prioridades
 
-1 - Na gestão do Campo de Futebol D. Aurélia Moura em Vila Nova de Tazem, procurar-se-á servir todos os interessados, no sentido de rentabilizar a sua utilização, de acordo com a seguinte ordem de prioridades:
+1 - Na gestão do Campo de Futebol [nome] em Vila Nova de Tazem, procurar-se-á servir todos os interessados, no sentido de rentabilizar a sua utilização, de acordo com a seguinte ordem de prioridades:
 
 1.º - Atividades da Câmara Municipal de Gouveia;
 
@@ -208,21 +210,21 @@ As instalações desportivas só podem ser utilizadas pelas entidades para tal a
 
 ###### Artigo 9.º — Policiamento e Autorizações
 
-As entidades utilizadoras são responsáveis pelo policiamento do Campo de Futebol D. Aurélia Moura durante a realização de eventos que o determinem, assim como pela obtenção de licenças ou autorizações necessárias à realização de determinadas iniciativas.
+As entidades utilizadoras são responsáveis pelo policiamento do Campo de Futebol [nome] durante a realização de eventos que o determinem, assim como pela obtenção de licenças ou autorizações necessárias à realização de determinadas iniciativas.
 
-###### Artigo 10.º — Cancelamento de Autorização de Utilização do Campo de Futebol D. Aurélia Moura
+###### Artigo 10.º — Cancelamento de Autorização de Utilização do Campo de Futebol [nome]
 
-A autorização de utilização do Campo de Futebol D. Aurélia Moura será cancelada quando se verifiquem as seguintes situações:
+A autorização de utilização do Campo de Futebol [nome] será cancelada quando se verifiquem as seguintes situações:
 
 a) Não pagamento das taxas de utilização no prazo previsto;
 
-b) Danos produzidos no Campo de Futebol D. Aurélia Moura ou em quaisquer equipamentos ou materiais nele integrado, no decurso da sua utilização;
+b) Danos produzidos no Campo de Futebol [nome] ou em quaisquer equipamentos ou materiais nele integrado, no decurso da sua utilização;
 
 c) Utilização para fins diversos daqueles para que foi concedida a autorização;
 
 d) Utilização por entidades ou utentes estranhos aos que foram autorizados;
 
-###### Artigo 11.º — Normas genéricas de utilização do Campo de Futebol D. Aurélia Moura
+###### Artigo 11.º — Normas genéricas de utilização do Campo de Futebol [nome]
 
 De forma a manter o relvado em boas condições, todos os utilizadores e particularmente os técnicos devem cumprir e fazer cumprir as seguintes normas:
 

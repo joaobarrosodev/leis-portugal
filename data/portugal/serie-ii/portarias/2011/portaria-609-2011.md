@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285562:por
 title: Portaria n.º 609/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe a Eunice Andreia Baptista da Silva Matias de Mello de Sampayo
+summary: Concessão da medalha da defesa nacional de 2.ª classe a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 609/2011
 
-Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo Eunice Andreia Baptista da Silva Matias de Mello de Sampayo pelo profissionalismo, competência e dedicação com que desempenhou as funções de assessora de imprensa no meu Gabinete.
+Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo [nome] pelo profissionalismo, competência e dedicação com que desempenhou as funções de assessora de imprensa no meu Gabinete.
 
 No passado, em vários ministérios, já tinha tido oportunidade de contar com a sua característica discrição, rigor e sobriedade na comunicação pública e com o seu relacionamento adulto e sereno com todos os órgãos de comunicação social, sem qualquer excepção ou preferência. Mas poucos ministérios haverá como o da Defesa Nacional em que tais qualidades sejam mais necessárias e mais úteis; e por isso quero aqui, mais uma vez, expressar-lhe público agradecimento e louvor.
 
-Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como Eunice Andreia Baptista da Silva Matias de Mello de Sampayo desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como [nome] desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe a Eunice Andreia Baptista da Silva Matias de Mello de Sampayo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe a [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

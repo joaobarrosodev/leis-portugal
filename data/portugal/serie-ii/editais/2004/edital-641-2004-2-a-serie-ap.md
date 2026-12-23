@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,7 +316,7 @@ f) Os utentes, comprovadamente do mesmo agregado familiar, terão um desconto, s
 
 g) Os utentes do grupo etário sénior (> 59 anos) terão um desconto de 30% sobre os preços praticados de acesso à piscina (mensalidade e ou senha);
 
-h) Os alunos da EB 2 e 3 Fernão do Pó e da Escola Secundária terão um desconto de 45% sobre o valor da natação livre (senha), exclusivamente durante o período de aulas;
+h) Os alunos da EB 2 e 3 [nome] e da Escola Secundária terão um desconto de 45% sobre o valor da natação livre (senha), exclusivamente durante o período de aulas;
 
 i) Caso o utente não utilize, por qualquer motivo, os serviços pagos respeitantes a um determinado mês, não será possível transferir esse pagamento para qualquer um dos meses seguintes.
 

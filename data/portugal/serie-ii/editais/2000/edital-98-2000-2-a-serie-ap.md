@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Edital n.º 98/2000 (2.ª série) - AP. - Engenheiro Francisco Ivo de Lima Porte
 
 Torna público que, ao abrigo do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pela [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de Janeiro, e do artigo 84.º do [Decreto-Lei n.º 100/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1984-661715), de 29 de Março, se encontra submetido à apreciação pública, pelo prazo de 30 dias, contados da data da presente publicitação, um projecto de alteração à tabela de taxas e licenças da Câmara Municipal de Tábua.
 
-E eu, José de Melo Afonso, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 E para constar se fez este e outros de igual teor que vão ser afixados nos locais públicos do costume.
 

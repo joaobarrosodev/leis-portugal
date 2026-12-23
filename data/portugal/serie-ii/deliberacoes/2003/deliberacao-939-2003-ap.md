@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 939/2003 - AP. - Por deliberação de 28 de Maio de 2003 do c
 
 Serviço de âmbito sub-regional:
 
-Nuno Filipe Amorim Costa - início em 11 de Fevereiro de 2003.
+[nome] - início em 11 de Fevereiro de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Corina Tavares Oliveira - início em 24 de Fevereiro de 2003.
+[nome] - início em 24 de Fevereiro de 2003.
 
-Maria Célia Ramos Almeida - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
 Centro de Saúde de Paranhos:
 
-Maria Clara Miranda Silva Pereira - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
-Teresa Manuela Correia Alves - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
-Zulmira Aurora Miranda de Oliveira Gomes - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
 Centro de Saúde de Rebordosa:
 
-Ana Maria Gonçalves Barbosa - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
-Maria Filomena Barbosa Ferreira Silva - início em 17 de Fevereiro de 2003.
+[nome] - início em 17 de Fevereiro de 2003.
 
 11 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

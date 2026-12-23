@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2096057:por
 title: Portaria n.º 88/2011
 short_title: null
-summary: Graduação em coronel do tenente-coronel SAR NIM 17250178, Jorge Matos
+summary: Graduação em coronel do tenente-coronel SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por portaria de 30 de Dezembro de 2010 de SExa o General Chefe do Estado-Maior do Exército, foi graduado no posto de Coronel titular, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421) de 23 de Setembro, o:
 
-Tenente-coronel SAR, 17250178, Jorge Manuel Marques de Matos.
+Tenente-coronel SAR, [número], [nome].
 
 Conta a graduação no posto de Coronel titular desde 30 de Dezembro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

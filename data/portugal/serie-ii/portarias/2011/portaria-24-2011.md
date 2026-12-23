@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de Oficiais TMMA
 
 MAJOR:
 
-CAP TMMA Q 073082-D, Miguel Alves Corticeiro Neves IGFA
+CAP TMMA Q [número], [nome]
 
-CAP TMMA Q 076235-A, Fernando Manuel Gomes Miranda BA6
+CAP TMMA Q [número], [nome] BA6
 
-CAP TMMA Q 080027-K, Rui Norberto Alves dos Santos Rosa BA6
+CAP TMMA Q [número], [nome] BA6
 
 Preenchem as vagas em aberto no respectivo quadro especial, criadas pelo Despacho n.º 82/2010 de 06DEZ2010, do CEMFA.
 
@@ -108,6 +110,6 @@ Contam a antiguidade e os efeitos administrativos desde 06DEZ2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 204127885

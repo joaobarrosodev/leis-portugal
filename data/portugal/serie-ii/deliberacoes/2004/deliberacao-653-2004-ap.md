@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 653/2004 - AP. - Por deliberação do conselho de administração de 18 de Fevereiro de 2004:
 
-Teresa Maria Tavares Vieira da Costa Tavares - nomeada assistente de nefrologia pediátrica do quadro de pessoal médico deste Hospital, escalão 2, índice 130, por urgente conveniência de serviço, com efeitos a 1 de Março de 2004, ficando exonerada da situação anterior, com efeitos àquela data. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente de nefrologia pediátrica do quadro de pessoal médico deste Hospital, escalão 2, índice 130, por urgente conveniência de serviço, com efeitos a 1 de Março de 2004, ficando exonerada da situação anterior, com efeitos àquela data. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Fevereiro de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

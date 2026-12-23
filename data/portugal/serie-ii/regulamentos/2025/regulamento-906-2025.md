@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ Preâmbulo
 
 A Biblioteca Municipal de Peniche, doravante designada por BMP, foi criada a 1 de março de 1979, no edifício das antigas instalações da repartição de Finanças, no Largo do Município, onde esteve a funcionar até finais de 1997.
 
-A criação da BMP resultou da vontade da Câmara Municipal de Peniche de instalar a Biblioteca Municipal Pedro António Monteiro e a Biblioteca Fixa N.º 162 da Rede da Fundação Calouste Gulbenkian, em edifício próprio e com melhores condições. Mais tarde, a BMP passou para novas instalações, oficialmente inauguradas a 2 de abril de 1998, na Rua Luís de Camões, n.º 2, no antigo edifício do Cartório Notarial.
+A criação da BMP resultou da vontade da Câmara Municipal de Peniche de instalar a Biblioteca Municipal Pedro António [nome] e a Biblioteca Fixa N.º 162 da Rede da Fundação Calouste Gulbenkian, em edifício próprio e com melhores condições. Mais tarde, a BMP passou para novas instalações, oficialmente inauguradas a 2 de abril de 1998, na Rua Luís de Camões, n.º 2, no antigo edifício do Cartório Notarial.
 
-O contributo do Dr. Pedro António Monteiro, figura marcante da comunidade local, é inegável para o surgimento de uma biblioteca pública em Peniche. Em testamento datado de 20 de abril de 1929, o Dr. Pedro António Monteiro cedeu à Câmara Municipal todos os seus livros para que com eles se iniciasse uma biblioteca pública.
+O contributo do Dr. [nome], figura marcante da comunidade local, é inegável para o surgimento de uma biblioteca pública em Peniche. Em testamento datado de 20 de abril de 1929, o Dr. [nome] cedeu à Câmara Municipal todos os seus livros para que com eles se iniciasse uma biblioteca pública.
 
 Já na década de 60, do século XX, a Biblioteca Itinerante da Fundação Calouste Gulbenkian começou a deslocar-se a Peniche e, em colaboração com a Câmara Municipal, criou uma biblioteca fixa numa das dependências da Associação de Educação Física, Cultural e Recreativa Penichense.
 
-Atualmente a BMP está localizada no Centro Cívico e Intergeracional Professor Rogério Cação, antigo edifício da Central Elétrica de Peniche, inaugurado no dia 10 de julho de 2024.
+Atualmente a BMP está localizada no Centro Cívico e Intergeracional Professor [nome], antigo edifício da Central Elétrica de Peniche, inaugurado no dia 10 de julho de 2024.
 
 A BMP pertence à Rede Nacional de Bibliotecas Públicas (RNBP) e à Rede Intermunicipal de Bibliotecas do Oeste (RIBO).
 
@@ -141,7 +143,7 @@ O presente Regulamento é elaborado de acordo com o n.º 8 do artigo 112.º e 24
 
 ###### Artigo 2.º — NATUREZA
 
-1 - A Biblioteca Municipal de Peniche, doravante designada por BMP, consiste num serviço público do Município de Peniche instalada na Central - Centro Cívico Intergeracional Professor Rogério Cação.
+1 - A Biblioteca Municipal de Peniche, doravante designada por BMP, consiste num serviço público do Município de Peniche instalada na Central - Centro Cívico Intergeracional Professor [nome].
 
 2 - A BMP é uma biblioteca pública com um acervo generalista. Tendo em conta que está localizada em Peniche, tenderá a criar um acervo específico dedicado à temática “Mar”, elemento marcante na nossa identidade comunitária.
 
@@ -177,7 +179,7 @@ i) Participar em redes e projetos de âmbito regional e nacional que tenham como
 
 ###### Artigo 5.º — Localização
 
-A BMP localiza-se no edifício da Central - Centro Cívico Intergeracional Professor Rogério Cação, na Rua Dr. Francisco Sá Carneiro n.º 1, freguesia de Peniche, em Peniche.
+A BMP localiza-se no edifício da Central - Centro Cívico Intergeracional Professor [nome], na Rua Dr. Francisco Sá Carneiro n.º 1, freguesia de Peniche, em Peniche.
 
 ###### Artigo 6.º — Horário
 

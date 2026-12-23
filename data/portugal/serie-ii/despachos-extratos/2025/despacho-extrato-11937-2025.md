@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 240/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Hisis Benu Franco | 03/02/1994 |
-| Lorena Bianca Oliveira da Paixao | 13/04/1989 |
-| Francisco Geison de Sousa Pereira | 14/10/1985 |
-| Joana Carla Costa da Silva | 14/04/1981 |
-| Celia Regina Gonçalves Cardoso | 28/07/1967 |
-| Luiz Fernando da Silva Athaide | 17/08/1990 |
-| Luiz Ricardo Rodrigues Brust | 29/06/1988 |
-| Everton Bueno Tidres | 17/06/1988 |
-| Eduardo Agra de Carvalho | 13/10/1966 |
-| Andressa Daianne Brazão da Silva | 11/06/1999 |
-| Arthur Vitor Santos Rocha | 02/02/1997 |
-| Claudio Lacerda Montenegro Chaves | 12/10/1967 |
-| Pamela Caminha Percilia | 09/05/1991 |
-| Maciel Viana de Sena | 21/08/1972 |
-| Marcelo Vasconcelos dos Santos | 19/01/1984 |
-| Karla Jeane Matos de Carvalho | 06/06/1971 |
-| Luciano José da Silva | 04/12/1975 |
-| Guilherme Pereira Gomes de Almeida | 25/03/2002 |
-| Heber Rodrigo dos Reis Leal | 14/03/1986 |
-| Altieles Souza Braz | 19/12/1993 |
-| Thiago Gomes Martins | 30/07/1996 |
-| Mayara Cristina Gomes | 30/06/1989 |
-| Leticia Maria dos Santos | 15/07/1998 |
-| Lucas dos Santos Rosario | 14/06/1989 |
-| Marineuza Muniz da Silva | 27/12/1977 |
-| Luara Mendes Cruz | 19/09/1996 |
-| Carla Valeria de Vasconcellos Moreira | 25/11/1965 |
-| Rosemary Vidoto Antinnori Moreira | 20/05/1975 |
-| Karen Stefany Sousa Oliveira | 18/02/1994 |
-| Bianca Aparecida Antunes Mariano | 05/03/2000 |
-| Bimael Teles Pinto | 14/04/1980 |
-| Polianna Marques de Souza | 13/09/1991 |
-| Giselle Silva de Souza | 21/06/2004 |
-| Luiz Fernando Miranda da Silva | 16/06/1974 |
-| Alice Carvalho Moreira | 07/11/2001 |
-| Elvo Vasconcelos da Costa | 10/02/1967 |
-| Cássio Nomura Humgria | 09/10/1989 |
-| Daniel Alves Lima | 26/12/1984 |
-| Giselle Conceição Hinterholz | 08/11/1979 |
-| Flávio Melo da Silva | 07/01/1998 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

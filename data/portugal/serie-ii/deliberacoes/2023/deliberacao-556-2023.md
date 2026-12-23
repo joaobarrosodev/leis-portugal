@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:213532586:por
 title: Deliberação n.º 556/2023
 short_title: null
-summary: Nomeação, em regime de substituição, da Prof.ª Doutora Isabel Maria Mexia Esteves da Rosa para o cargo de diretora
-  da Direção Financeira, de Estudos e Estratégia do IMPIC, I. P.
+summary: Nomeação, em regime de substituição, da Prof.ª [nome] para o cargo de diretora da Direção Financeira, de Estudos
+  e Estratégia do IMPIC, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 556/2023
 
-Por deliberação aprovada em reunião do Conselho Diretivo de 27 de abril de 2023, foi designada, em regime de substituição, para o cargo de Diretora da Direção Financeira, de Estudos e Estratégia, cargo de direção intermédia de 1.º grau, a Prof.ª Doutora Isabel Maria Mexia Esteves da Rosa, com efeitos a 1 de maio de 2023, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
+Por deliberação aprovada em reunião do Conselho Diretivo de 27 de abril de 2023, foi designada, em regime de substituição, para o cargo de Diretora da Direção Financeira, de Estudos e Estratégia, cargo de direção intermédia de 1.º grau, a Prof.ª [nome], com efeitos a 1 de maio de 2023, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
 A nomeada possui o perfil, a experiência e conhecimentos adequados à prossecução das atribuições e objetivos da unidade em causa e é dotada da necessária competência e aptidão para o exercício do cargo, conforme evidenciado na nota curricular anexa à presente deliberação.
 
@@ -97,66 +99,6 @@ A nomeada tem direito às remunerações e demais abonos e regalias atribuídos 
 
 Nota Curricular
 
-Dados pessoais:
-
-Nascimento: Lisboa, 31 de janeiro de 1966.
-
-Habilitações académicas:
-
-2018 - doutoramento em Engenharia e Gestão, Instituto Superior Técnico.
-
-1988 - licenciatura em Matemáticas Aplicadas, Universidade Lusíada.
-
-Experiência profissional:
-
-De 19-09-2022 a 30-04-2023 - Vice-presidente do conselho diretivo do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.
-
-De 01-05-2022 a 18-09-2022 - Técnica superior na SG do Ministério da Defesa Nacional - Desenho do Plano Estratégico para as Compras Públicas do Ministério da Defesa Nacional.
-
-De 01-05-2016 a 30-04-2022 - Policy Officer - perita nacional destacada com a coordenação da equipa de Contratação Publica Digital, na Direção-Geral do Mercado Interno (Comissão Europeia).
-
-De 21-11-2012 a 30-04-2016 - Diretora da Direção de Qualificação e Licenciamento e Coordenadora da Equipa de Contratação Pública Eletrónica, no Instituto dos Mercados Públicos, Imobiliário e Construção).
-
-De 11-07-2009 a 20-11-2012 - Diretora do Gabinete de Sistemas de Informação, no Instituto da Construção e Imobiliário (atual IMPIC).
-
-De 11-07-2006 a 10-07-2009 - Secretária-geral adjunta, no Ministério das Obras Públicas, Transportes e Comunicações.
-
-De 16-02-2004 a 11-07-2006 - Diretora de Serviços de Organização e Informática, no Ministério das Obras Públicas, Transportes e Comunicações.
-
-De 02-10-2000 a 15-02-2004 - Chefe da Divisão de Sistemas de Informação, na Secretaria-Geral do Ministério da Defesa Nacional
-
-De 04-01-1999 a 02-10-2000 - Especialista de informática, na Secretaria-Geral do Ministério da Defesa Nacional
-
-De 22/1/1997 a 20/9/1998 - Técnica superior assessora, no Instituto de Habitação de Macau, e Chefe do Departamento de Estudos e Planeamento, em regime de substituição, de 22/1/1997 até 1/6/1997.
-
-De 22/1/1991 a 21/10/1997 - Chefe da Divisão de Informática, no Instituto de Habitação de Macau.
-
-De março de 1990 a janeiro de 1991 - Técnica superior de informática, no Centro de Informática do Leal Senado de Macau.
-
-De novembro 1989 a março 1990 - Especialista de informática nos CCT de Portugal.
-
-Experiência de ensino e formação:
-
-Desde 2015 - Professora convidada do módulo «Electronic Public Procurement» do mestrado «International Master in Public Procurement Management» da Universidade de Roma Tor Vergata.
-
-Desde 2018 - Professora convidada do módulo «Electronic Public Procurement» do mestrado «International Master in Public Procurement Management» da Universidade de Direito de Belgrado.
-
-Desde 2020 - Oradora convidada da Academy of European Law em múltiplas formações sobre Contratação Pública Digital
-
-Habilitações complementares:
-
-2007 - CAGEP «Curso Avançado de Gestão Pública», INA
-
-2003 - Diploma do Curso de Defesa Nacional, IDN
-
-1997 - Diploma em Administração e Gestão Pública, Instituto Politécnico de Macau.
-
-Atividades complementares:
-
-2016-2022: participação em múltiplos eventos internacionais, nomeadamente os organizados pela OCDE, Banco Mundial e Organização Mundial de Comércio, enquanto perita da área da contratação pública digital, na Comissão Europeia. Coordenação de 2 grupos de trabalho europeus na mesma área.
-
-2009-2016: representação de Portugal em grupos de trabalho europeus na área da contratação pública digital; Ponto de contacto em Portugal para a Plataforma Europeia eCERTIS; Presidente da Comissão de Ética e Fiscalização do InCI; gestora do Plano de Gestão de Riscos do InCI. Formadora na área da Administração Pública, no INA.
-
-2006-2009: presidente da Comissão das Tecnologias de Informação e Comunicações (TIC) do Ministério das Obras Públicas, Transportes e Comunicações (MOPTC); Representante do Ministério das Obras Públicas, Transportes e Comunicações na «Comissão para Promoção de Políticas de Família».
+[…]
 
 316428975

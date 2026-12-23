@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,17 +132,17 @@ d) Resultado da entrevista, onde se apreciarão as motivações dos candidatos, 
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Mestre Eugénio Manuel Carvalho Pina de Almeida, director da Escola Superior de Tecnologia de Abrantes.
+Presidente - Mestre [nome], director da Escola Superior de Tecnologia de Abrantes.
 
 Vogais efectivos:
 
-Doutor engenheiro António Jorge Martins de Araújo Gomes, professor-adjunto da Escola Superior de Tecnologia de Castelo Branco.
+Doutor engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia de Castelo Branco.
 
-Mestre Luís Manuel da Silva Ferreira, professor-adjunto da Escola Superior de Tecnologia de Abrantes.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia de Abrantes.
 
 Vogal suplente:
 
-Mestra Maria Helena Morgado Monteiro, professora-coordenadora da Escola Superior de Tecnologia de Abrantes.
+[nome], professora-coordenadora da Escola Superior de Tecnologia de Abrantes.
 
 11 - Menção a que se refere o despacho conjunto n.º 373/2000, de 1 de Março: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

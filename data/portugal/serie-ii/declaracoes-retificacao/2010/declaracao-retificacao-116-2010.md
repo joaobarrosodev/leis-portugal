@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -193,19 +195,19 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, I. P., s�
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Célia Cláudia Lourenço Rodrigues, técnica principal de fisioterapia do Centro de Saúde de Mangualde do ACES do Dão Lafões III.
+Presidente - [nome], técnica principal de fisioterapia do Centro de Saúde de Mangualde do ACES do Dão Lafões III.
 
 Vogais efectivos:
 
-Paulo Jorge Cordeiro Gomes Pereira, técnico principal de fisioterapia do Centro de Saúde de Viseu III do ACES do Dão Lafões I, que substituirá a presidente nas suas faltas e impedimentos.
+[nome], técnico principal de fisioterapia do Centro de Saúde de Viseu III do ACES do Dão Lafões I, que substituirá a presidente nas suas faltas e impedimentos.
 
-Francisco Manuel Esperança Dias Monteiro Vaz, técnico de 1.ª classe de fisioterapia do Centro de Saúde de Viseu I do ACES do Dão Lafões II.
+[nome], técnico de 1.ª classe de fisioterapia do Centro de Saúde de Viseu I do ACES do Dão Lafões II.
 
 Vogais suplentes:
 
-Irene Maria Antunes Alves Dias, técnica de 2.ª classe de fisioterapia do Centro de Saúde do Carregal do Sal do ACES do Dão Lafões III.
+[nome], técnica de 2.ª classe de fisioterapia do Centro de Saúde do Carregal do Sal do ACES do Dão Lafões III.
 
-Pedro Manuel Marques Dias Casaquinha, técnico de 2.ª classe de fisioterapia do Centro de Saúde de Viseu I do ACES do Dão Lafões I.
+[nome], técnico de 2.ª classe de fisioterapia do Centro de Saúde de Viseu I do ACES do Dão Lafões I.
 
 30 de Dezembro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.»
 

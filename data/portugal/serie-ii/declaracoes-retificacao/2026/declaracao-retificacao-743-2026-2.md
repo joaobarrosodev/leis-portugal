@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 No sumário do [Aviso n.º 19792/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19792-2026-1155718968), publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto de 2026, onde se lê:
 
-«Cessação de funções por denúncia de contrato de Maria de Fátima Pinto Saraiva Martins, técnica superior, com efeitos a 1 de setembro de 2026.»
+«Cessação de funções por denúncia de contrato de [nome], técnica superior, com efeitos a 1 de setembro de 2026.»
 
 deve ler-se:
 
-«Cessação de funções por denúncia de contrato de Maria de Fátima Pinto Saraiva Martins, professora auxiliar, com efeitos a 1 de setembro de 2026.»
+«Cessação de funções por denúncia de contrato de [nome], professora auxiliar, com efeitos a 1 de setembro de 2026.»
 
 18 de agosto de 2026. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

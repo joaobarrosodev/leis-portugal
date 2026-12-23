@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 467/2025
 
-Regulamento Municipal de Funcionamento do Espaço Aquilio Ribeiro - Carregal
+Regulamento Municipal de Funcionamento do Espaço [nome] - Carregal
 
 Carlos Manuel Ramos dos Santos, Presidente da Câmara Municipal de Sernancelhe, nos termos do disposto na alínea t), do n.º 1, do artigo 35.º conjugado com o artigo 56.º do anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal em sessão extraordinária de 24 de março de 2025, sob proposta da Câmara Municipal, aprovada em reunião no dia 14 de março de 2025, deliberou aprovar o Regulamento Municipal de Funcionamento do Espaço Aquilino Ribeiro - Carregal, cujo teor se dá por integralmente reproduzido.
 
@@ -114,11 +116,11 @@ O referido regulamento entra em vigor no dia seguinte à sua publicação, na 2.
 
 Preâmbulo
 
-Instalado no espaço envolvente à casa onde nasceu Aquilino Ribeiro, situada no Pórtico dos Sanhudos na freguesia do Carregal. Também a zona onde se insere este espaço, serviu de inspiração a Aquilino para escrever o livro ”Cinco Reis de Gente”.
+Instalado no espaço envolvente à casa onde nasceu Aquilino Ribeiro, situada no Pórtico dos Sanhudos na freguesia do Carregal. Também a zona onde se insere este espaço, serviu de inspiração a Aquilino para escrever o livro ”Cinco [nome]”.
 
-É neste contexto que surge a ideia de espaço. O Espaço onde Aquilino cresceu, onde se inspirou e onde o visitante vai poder ter uma experiência imersiva na obra do autor.
+É neste contexto que surge a ideia de espaço. O Espaço onde [nome] cresceu, onde se inspirou e onde o visitante vai poder ter uma experiência imersiva na obra do autor.
 
-O Espaço Aquilino está pensado para ser um espaço auto visitável, ou seja, o visitante não necessitará de visita guiada para interpretar as diferentes temáticas, pretende-se mesmo que seja um momento de descoberta do escritor.
+O [nome] está pensado para ser um espaço auto visitável, ou seja, o visitante não necessitará de visita guiada para interpretar as diferentes temáticas, pretende-se mesmo que seja um momento de descoberta do escritor.
 
 O visitante ou a população local pode encontrar neste espaço, o seu refúgio para a reflexão, para o descanso ou para simplesmente desfrutar, bem como conhecer a vida e obra do escritor.
 
@@ -166,7 +168,7 @@ O objeto deste regulamento consiste no estabelecimento das normas de funcionamen
 
 1 - O Espaço encontra-se dividido em vários espaços:
 
-a) Piso 0 - dedicado à vida de ”Aquilino Ribeiro”, o visitante tem acesso ao Espaço Aquilino através de uma porta que dará de frente para uma grande rocha à volta da qual foi construída a casa. Esta rocha certamente ”viu” o menino Aquilino, um ”Cinco reis de gente” a brincar no pátio, é esta mesma rocha que servirá de mote para conhecer as diferentes caras de Aquilino.
+a) Piso 0 - dedicado à vida de ”Aquilino Ribeiro”, o visitante tem acesso ao [nome] através de uma porta que dará de frente para uma grande rocha à volta da qual foi construída a casa. Esta rocha certamente ”viu” o menino [nome], um ”Cinco reis de gente” a brincar no pátio, é esta mesma rocha que servirá de mote para conhecer as diferentes caras de Aquilino.
 
 Piso1 - Tem o nome “A sua Obra” - Está dividido em duas áreas:
 
@@ -186,9 +188,9 @@ Câmara Municipal de Sernancelhe
 
 3640-240 Sernancelhe
 
-Telefone: 254 598 300
+Telefone: [número]
 
-Telemóvel: 968 992 073/4
+Telemóvel: [número]/4
 
 E-mail: geral@cm-sernancelhe.pt e sasc@cm-sernancelhe.pt
 
@@ -248,7 +250,7 @@ c) Fumar.
 
 ###### Artigo 11.º — Parceiros de dinamização e valorização do Centro
 
-1 - Câmara Municipal de Sernancelhe é a entidade gestora e responsável pela gestão administrativa e executiva da parceria com a Junta de Freguesia do Carregal, ATA - Associação do Turismo de Aldeia e a CIMDouro, Escola Profissional de Sernancelhe, Escola Básica e Secundária Padre João Rodrigues de Sernancelhe e Biblioteca Municipal de Sernancelhe.
+1 - Câmara Municipal de Sernancelhe é a entidade gestora e responsável pela gestão administrativa e executiva da parceria com a Junta de Freguesia do Carregal, ATA - Associação do Turismo de Aldeia e a CIMDouro, Escola Profissional de Sernancelhe, Escola Básica e Secundária Padre João [nome] e Biblioteca Municipal de Sernancelhe.
 
 ###### Artigo 12.º — Programa de apoio
 

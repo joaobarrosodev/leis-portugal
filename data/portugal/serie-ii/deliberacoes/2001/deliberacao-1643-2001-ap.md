@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1643/2001 - AP. - Por deliberação do conselho de administração de 2 de Agosto de 2001:
 
-Maria Filomena Coelho Sousa da Mota, assistente graduada de psiquiatria - concedida licença sem vencimento por noventa dias, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir da data da deliberação, 2 de Agosto de 2001.
+[nome], assistente graduada de psiquiatria - concedida licença sem vencimento por noventa dias, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir da data da deliberação, 2 de Agosto de 2001.
 
 9 de Agosto de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

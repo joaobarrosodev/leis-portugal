@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 1913/2001 - AP. - Por deliberação do conselho de administra
 
 De 1 de Julho a 30 de Setembro de 2001:
 
-Ana Cristina Ferreira Gones - enfermeira.
+[nome] - enfermeira.
 
-Ana Maria Gonçalves Canavarro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria da Conceição Oliveira Pereira - enfermeira.
+[nome] - enfermeira.
 
 De 1 de Outubro de 2001 a 31 de Março de 2002:
 
-Ana Olívia Salgueiro Eusébio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Fernanda Maria Gomes Pereira da Silva - enfermeira.
+[nome] - enfermeira.
 
-Maria Ester Sampaio de Matos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Rosa Maria Maio Pereira de Novais - enfermeira.
+[nome] - enfermeira.
 
 De 1 de Outubro a 31 de Dezembro de 2001:
 
-Maria da Conceição Mesquita Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria da Conceição Silva Oliveira Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fernanda Torres Costa Mariz - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 10 de Outubro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

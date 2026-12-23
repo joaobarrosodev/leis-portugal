@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 71/2001 (2.ª série)
 
-Portaria n.º 71/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos dos n.os 1 e 2 do artigo 233.º do Código de Justiça Militar, nomear o TCOR QEO (NIM 08971168), Ramiro da Conceição Tavares, juiz do Tribunal Militar Territorial de Elvas, para o biénio com início em 2 de Janeiro de 2001 e termo em 1 de Janeiro de 2003.
+Portaria n.º 71/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos dos n.os 1 e 2 do artigo 233.º do Código de Justiça Militar, nomear o TCOR QEO (NIM [número]), [nome], juiz do Tribunal Militar Territorial de Elvas, para o biénio com início em 2 de Janeiro de 2001 e termo em 1 de Janeiro de 2003.
 
 27 de Dezembro de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

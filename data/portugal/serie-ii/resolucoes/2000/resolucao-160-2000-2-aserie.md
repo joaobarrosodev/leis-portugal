@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Resolução n.º 160/2000 (2.ª série)
 
-Resolução n.º 160/2000 (2.ª série). - Considerando que o Instituto Politécnico de Beja solicitou, em cumprimento do disposto no [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, autorização para adquirir, mediante prévia celebração de um contrato-promessa de compra e venda com eficácia real, o prédio rústico sito na Horta dos Frades e do Calvário e parte do prédio misto sito em São Sebastião, ambos da freguesia de Santiago Maior, município de Beja, destinados ao Centro Experimental da Escola Superior Agrária de Beja;
+Resolução n.º 160/2000 (2.ª série). - Considerando que o Instituto Politécnico de Beja solicitou, em cumprimento do disposto no [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, autorização para adquirir, mediante prévia celebração de um contrato-promessa de compra e venda com eficácia real, o prédio rústico sito na [nome] e parte do prédio misto sito em São Sebastião, ambos da freguesia de Santiago Maior, município de Beja, destinados ao Centro Experimental da Escola Superior Agrária de Beja;
 
 Considerando que a Escola Superior Agrária de Beja utiliza há alguns anos estes prédios quer para ensaios agrícolas quer para aulas práticas e que os referidos prédios são essenciais para o desenvolvimento da correspondente prática inerente aos cursos da área agrícola que ministram;
 
@@ -113,9 +115,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, em conformidade com o disposto no artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto Politécnico de Beja, mediante prévia celebração de um contrato-promessa de compra e venda com eficácia real, o prédio rústico situado na Horta dos Frades e Calvário, freguesia de Santiago Maior, município de Beja, descrito na Conservatória do Registo Predial de Beja sob o n.º 20 835, a fl. 139 do livro B-56, inscrito na matriz predial rústica da referida freguesia sob o artigo 144 da secção A e parte do prédio misto situado em São Sebastião, freguesia de Santiago Maior, município de Beja, descrito na Conservatória do Registo predial de Beja sob o n.º 8441, a fl. 58 v.º do livro B-22, inscrito na matriz predial urbana sob o artigo 2296 e sob parte do artigo rústico 183 da secção A.
+1 - Autorizar, em conformidade com o disposto no artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto Politécnico de Beja, mediante prévia celebração de um contrato-promessa de compra e venda com eficácia real, o prédio rústico situado na [nome], freguesia de Santiago Maior, município de Beja, descrito na Conservatória do Registo Predial de Beja sob o n.º [número] 835, a fl. 139 do livro B-56, inscrito na matriz predial rústica da referida freguesia sob o artigo [número] da secção A e parte do prédio misto situado em São Sebastião, freguesia de Santiago Maior, município de Beja, descrito na Conservatória do Registo predial de Beja sob o n.º [número], a fl. 58 v.º do livro B-22, inscrito na matriz predial urbana sob o artigo [número] e sob parte do artigo rústico [número] da secção A.
 
-2 - A parte urbana do último prédio referido no número anterior é constituída por um núcleo rural (composto de casa de habitação com a área de 100 m2, armazém com a área coberta de 166 m2, instalações do pessoal com a área de 269 m2, celeiro com área coberta de 102 m2, arrecadações com a área coberta de 179 m2, depósito de máquinas e oficinas, com a área coberta de 586 m2 e alpendre com a área de 106 m2, com a área total de 1924 m2) e a parte rústica pelo prédio rústico que ficará delimitado a sul pela Estrada Nacional n.º 206 e que não compreenderá a área de 17 626 m2, correspondente ao logradouro do silo de Beja.
+2 - A parte urbana do último prédio referido no número anterior é constituída por um núcleo rural (composto de casa de habitação com a área de 100 m2, armazém com a área coberta de 166 m2, instalações do pessoal com a área de 269 m2, celeiro com área coberta de 102 m2, arrecadações com a área coberta de 179 m2, depósito de máquinas e oficinas, com a área coberta de 586 m2 e alpendre com a área de 106 m2, com a área total de 1924 m2) e a parte rústica pelo prédio rústico que ficará delimitado a sul pela Estrada [morada] e que não compreenderá a área de 17 626 m2, correspondente ao logradouro do silo de Beja.
 
 3 - Esta aquisição é efectuada pela importância de 130 743 600$00, equivalente a 652 146,33 euros e será paga da seguinte forma:
 

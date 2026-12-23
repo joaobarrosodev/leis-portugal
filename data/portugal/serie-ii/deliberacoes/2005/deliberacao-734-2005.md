@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 734/2005. - Por deliberações do conselho de administração
 
 De 21 de Março de 2005:
 
-Clementina Maria Atanásio Varelas, assessora, ramo de farmácia, da carreira técnica superior de saúde do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2005, pelo período de um ano.
+[nome], assessora, ramo de farmácia, da carreira técnica superior de saúde do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2005, pelo período de um ano.
 
 De 30 de Março de 2005:
 
-António Mendes Coelho e Maria Filomena Ribeiro Monteiro, enfermeiros-chefes, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de um ano.
+[nome], enfermeiros-chefes, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de um ano.
 
-António Alfonso Rodrigues Tavares e Maria João Tocantins Pais Figueiredo, enfermeiros especialistas, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
+[nome], enfermeiros especialistas, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
 
-Isabel Maria Pinto Lopes, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
 
-Anunciação Ferreira Dionísio, Dina Teresa Andrade Baião, Gonçalo Alexandre dos Santos Geraldo, Isaura Silva Pereira Rangel, Maria Isabel Matos Vilhena Sustelo Rosa, Natividade Alves Ferreira e Pauta Cristina Cabral Esteves, enfermeiros graduados, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de três meses.
 
-Maria Emília Fernandes, técnica de 2.ª classe de anatomia patológica, citológica e tanatológica da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de cinco meses.
+[nome], técnica de 2.ª classe de anatomia patológica, citológica e tanatológica da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de cinco meses.
 
 De 12 de Abril de 2005:
 
-Maria Luisete Brites Monteiro Folques Alves, técnica especialista de análises clínica e saúde pública da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de um ano.
+[nome], técnica especialista de análises clínica e saúde pública da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2005, pelo período de um ano.
 
 19 de Abril de 2005. - O Administrador Hospitalar, Carlos Gante.

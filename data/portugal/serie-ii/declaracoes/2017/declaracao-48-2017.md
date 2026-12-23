@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de Utilidade Pública e Posse Administrativa
 
 José João Henriques Coelho, Presidente da Assembleia Municipal de Coruche, torna público que a Assembleia Municipal de Coruche, por deliberação datada de 30 de junho de 2017, e a requerimento da Câmara Municipal de Coruche, declarou:
 
-A utilidade pública da expropriação com carácter de urgência de uma parcela de terreno com a área de 5610 m2 do prédio descrito na Conservatória do Registo Predial de Coruche sob o n.º 6324/20050111 e inscrito na matriz predial rústica sob o artigo 13.º , secção EEE1 da freguesia da União de Freguesias de Coruche, Fajarda e Erra., sito na Herdade do Monte da Barca, propriedade da Casa Agrícola Cecílio, Lda., a qual é identificada na planta anexa.
+A utilidade pública da expropriação com carácter de urgência de uma parcela de terreno com a área de 5610 m2 do prédio descrito na Conservatória do Registo Predial de Coruche sob o n.º [número] e inscrito na matriz predial rústica sob o artigo [número].º , secção EEE1 da freguesia da União de Freguesias de Coruche, Fajarda e Erra., sito na Herdade do Monte da Barca, propriedade da Casa Agrícola Cecílio, Lda., a qual é identificada na planta anexa.
 
 Que a expropriação da referida parcela tem como objetivo a execução do Plano de Pormenor da Zona Industrial do Monte da Barca - Norte, através da "empreitada de execução das obras de urbanização da Zona Industrial do Monte da Barca Norte - 1.ª Fase/Área Empresarial do Sorraia" sendo a utilidade pública declarada com base no interesse público municipal para a execução do Plano supra mencionado.
 

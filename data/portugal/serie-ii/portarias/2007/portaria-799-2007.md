@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982037:por
 title: Portaria n.º 799/2007
 short_title: null
-summary: Promoção ao posto de MAJ dos MAJG PILAV 095493-E, Luís Miguel Pinto Morais, MAJG PILAV 095498-F, João Miguel Ribeiro
-  Conde, e MAJG PILAV 095472-B, João Miguel Vicente Carita
+summary: Promoção ao posto de MAJ dos MAJG PILAV [número], [nome], MAJG PILAV [número], [nome], e MAJG PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,17 +102,17 @@ Quadro de oficiais PILAV:
 
 Major:
 
-MAJG PILAV095493-E, Luís Miguel Pinto Morais - BA 5.
+MAJG PILAV095493-E, [nome] - BA 5.
 
-MAJG PILAV095498-F, João Miguel Ribeiro Conde - AFA.
+MAJG PILAV095498-F, [nome] - AFA.
 
-MAJG PILAV095472-B, João Miguel Vicente Carita - BA 6.
+MAJG PILAV095472-B, [nome] - BA 6.
 
 Preenchem vagas em aberto no respectivo quadro especial.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 
-Ficam colocados na respectiva lista de antiguidades, por esta ordem, à esquerda da MAJ PILAV 096680-A, Diná Joana Ferreira Gonçalves de Azevedo.
+Ficam colocados na respectiva lista de antiguidades, por esta ordem, à esquerda da MAJ PILAV [número], [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

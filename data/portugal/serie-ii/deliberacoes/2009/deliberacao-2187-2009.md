@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2187/2009
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Manteigas na sua reunião realizada no dia 08 de Julho de 2009, deliberou ratificar o despacho do Sr. Vice-Presidente da Câmara, datado de 14/05/2009, que decidiu a abertura do procedimento concursal por ajuste directo para o Aproveitamento Hidroeléctrico da Fábrica do Rio - Manteigas, com um preço base de 315.000,00 euros, aprovando o projecto de execução, caderno de encargos e ofício convite respectivos e a lista de entidades a convidar, constituída pelas empresas Energytop - Instalações Eléctricas e Topografia, Lda., com sede na Maia, Líder Tâmega -Sociedade Construções, Lda. com sede em Amarante e Mário Pereira Cartaxo, Lda. com sede na Vermelha.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Manteigas na sua reunião realizada no dia 08 de Julho de 2009, deliberou ratificar o despacho do Sr. [nome], datado de 14/05/2009, que decidiu a abertura do procedimento concursal por ajuste directo para o Aproveitamento Hidroeléctrico da Fábrica do Rio - Manteigas, com um preço base de 315.000,00 euros, aprovando o projecto de execução, caderno de encargos e ofício convite respectivos e a lista de entidades a convidar, constituída pelas empresas Energytop - Instalações Eléctricas e Topografia, Lda., com sede na Maia, [nome] -Sociedade Construções, Lda. com sede em [nome], Lda. com sede na Vermelha.
 
 8 de Julho de 2009. - O Vereador, em exercício, José Quaresma Pinheiro.
 

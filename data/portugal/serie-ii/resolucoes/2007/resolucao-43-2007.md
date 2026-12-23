@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1503903:por
-  label: "Exonerada a governadora civil de Setúbal, Eurídice Maria de Sousa Pereira, nomeada pela presente resolução, pela\
-    \ RES.16/2009.25.08.2009.PCM, DR.IIS [164] de 25.08.2009\0\0"
+  label: "Exonerada a governadora civil de Setúbal, [nome], nomeada pela presente resolução, pela RES.16/2009.25.08.2009.PCM,\
+    \ DR.IIS [164] de 25.08.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/16-2009-1503903
   date: '2009-08-25'
 - type: cites
@@ -102,9 +104,9 @@ validation:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, do cargo de governadora civil do distrito de Setúbal, a arquitecta Maria Teresa Mourão de Almeida.
+1 - Exonerar, a seu pedido, do cargo de governadora civil do distrito de Setúbal, a arquitecta [nome].
 
-2 - Nomear para o cargo de governadora civil do distrito de Setúbal a Dr.ª Eurídice Maria de Sousa Pereira, sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro.
+2 - Nomear para o cargo de governadora civil do distrito de Setúbal a Dr.ª [nome], sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro.
 
 3 - Estabelecer que a presente resolução produz efeitos desde 19 de Setembro de 2007.
 

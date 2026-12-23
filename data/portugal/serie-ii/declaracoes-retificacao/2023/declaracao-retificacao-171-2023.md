@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,45 +90,45 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 14169/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14169-2022-204502048), publicado no Diário da República, 2.ª série, n.º 236, de 9 de dezembro de 2022, retifica-se que onde se lê:
 
-«Presidente: Armando Rodrigues Nascimento Correia Rosa, Professor Coordenador da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+«Presidente: [nome], Professor Coordenador da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Maria da Conceição Pitta Azinhais Mendes, Professora Coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa;
+[nome], Professora Coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa;
 
-Olívia Marques da Silva, Professora Coordenadora da Escola Superior de Media Artes e Design do Instituto Politécnico do Porto;
+[nome], Professora Coordenadora da Escola Superior de Media Artes e Design do Instituto Politécnico do Porto;
 
-Avelino Fernando Pinheiro Bento, Professor Coordenador Jubilado da Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Portalegre;
+[nome], Professor Coordenador Jubilado da Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Portalegre;
 
-Pedro Miguel Alves Felício Seco da Costa, Professor Associado do ISCTE - Instituto Universitário de Lisboa.
+[nome], Professor Associado do ISCTE - Instituto Universitário de Lisboa.
 
 Vogais Suplentes:
 
-Maria Alexandra Lopes, Professora Associada da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
+[nome], Professora Associada da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
 
-Christine Mathilde Thérèse Zurbach, Professora Catedrática Aposentada da Escola de Artes da Universidade de Évora.»
+[nome], Professora Catedrática Aposentada da Escola de Artes da Universidade de Évora.»
 
 deve ler-se:
 
-«Presidente: Armando Rodrigues Nascimento Correia Rosa, Professor Coordenador da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+«Presidente: [nome], Professor Coordenador da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Maria da Conceição Pitta Azinhais Mendes, Professora Coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa;
+[nome], Professora Coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa;
 
-Olívia Marques da Silva, Professora Coordenadora da Escola Superior de Media Artes e Design do Instituto Politécnico do Porto;
+[nome], Professora Coordenadora da Escola Superior de Media Artes e Design do Instituto Politécnico do Porto;
 
-Avelino Fernando Pinheiro Bento, Professor Coordenador Jubilado da Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Portalegre;
+[nome], Professor Coordenador Jubilado da Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Portalegre;
 
-Pedro Miguel Alves Felício Seco da Costa, Professor Associado do ISCTE - Instituto Universitário de Lisboa.
+[nome], Professor Associado do ISCTE - Instituto Universitário de Lisboa.
 
-Maria Alexandra Lopes, Professora Associada da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
+[nome], Professora Associada da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
 
 Vogais Suplentes:
 
-Joaquim Miguel Freitas Falcão, Professor Coordenador da Escola Superior de Educação de Lisboa, do Instituto Politécnico de Lisboa;
+[nome], Professor Coordenador da Escola Superior de Educação de Lisboa, do Instituto Politécnico de Lisboa;
 
-Christine Mathilde Thérèse Zurbach, Professora Catedrática Aposentada da Escola de Artes da Universidade de Évora.»
+[nome], Professora Catedrática Aposentada da Escola de Artes da Universidade de Évora.»
 
 24 de fevereiro de 2023. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

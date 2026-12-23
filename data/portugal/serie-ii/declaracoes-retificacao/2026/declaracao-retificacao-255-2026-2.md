@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1080130498:por
 title: Declaração de Retificação n.º 255/2026/2
 short_title: null
-summary: Retifica o Despacho n.º 3509/2026, de 19 de março, que nomeia o Sargento-Chefe da Guarda Nacional Republicana Nelson
-  Norberto Plácido Carapeto para o exercício funções no Ponto Único de Contacto para a Cooperação Policial Internacional.
+summary: Retifica o Despacho n.º 3509/2026, de 19 de março, que nomeia o Sargento-Chefe da Guarda Nacional [nome] para o exercício
+  funções no Ponto Único de Contacto para a Cooperação Policial Internacional.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,19 +105,19 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 No sumário, onde se lê:
 
-«Nomeia o Sargento-Chefe da Guarda Nacional Republicana Nelson Roberto Plácido Carapeto para o exercício funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
+«Nomeia o Sargento-Chefe da Guarda Nacional [nome] para o exercício funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
 
 deve ler-se:
 
-«Nomeia o Sargento-Chefe da Guarda Nacional Republicana Nelson Norberto Plácido Carapeto para o exercício funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
+«Nomeia o Sargento-Chefe da Guarda Nacional [nome] para o exercício funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
 
 e onde se lê:
 
-«1 - Nos termos das disposições conjugadas dos n.os1, 3 e 6 do artigo 23.º-A da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, dos n.os1 e 5 do artigo 2.º e dos n.os1, 2 e 6 do artigo 5.º ambos do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, na sua redação atual, e mediante proposta que me foi dirigida pelo comandante-geral da Guarda Nacional Republicana, nomeio o Sargento-Chefe da Guarda Nacional Republicana, Nelson Roberto Plácido Carapeto, para exercer funções no Ponto Único de Contacto para a Cooperação Policial Internacional, em regime de comissão de serviço pelo período de três anos, renovável, mantendo a remuneração devida na situação jurídico-funcional de origem e todos os direitos inerentes ao respetivo posto ou lugar de origem.»
+«1 - Nos termos das disposições conjugadas dos n.os1, 3 e 6 do artigo 23.º-A da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, dos n.os1 e 5 do artigo 2.º e dos n.os1, 2 e 6 do artigo 5.º ambos do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, na sua redação atual, e mediante proposta que me foi dirigida pelo comandante-geral da Guarda Nacional Republicana, nomeio o Sargento-Chefe da Guarda Nacional Republicana, [nome], para exercer funções no Ponto Único de Contacto para a Cooperação Policial Internacional, em regime de comissão de serviço pelo período de três anos, renovável, mantendo a remuneração devida na situação jurídico-funcional de origem e todos os direitos inerentes ao respetivo posto ou lugar de origem.»
 
 deve ler-se:
 
-«1 - Nos termos das disposições conjugadas dos n.os1, 3 e 6 do artigo 23.º-A da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, dos n.os1 e 5 do artigo 2.º e dos n.os1, 2 e 6 do artigo 5.º ambos do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, na sua redação atual, e mediante proposta que me foi dirigida pelo comandante-geral da Guarda Nacional Republicana, nomeio o Sargento-Chefe da Guarda Nacional Republicana, Nelson Norberto Plácido Carapeto, para exercer funções no Ponto Único de Contacto para a Cooperação Policial Internacional, em regime de comissão de serviço pelo período de três anos, renovável, mantendo a remuneração devida na situação jurídico-funcional de origem e todos os direitos inerentes ao respetivo posto ou lugar de origem.»
+«1 - Nos termos das disposições conjugadas dos n.os1, 3 e 6 do artigo 23.º-A da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, dos n.os1 e 5 do artigo 2.º e dos n.os1, 2 e 6 do artigo 5.º ambos do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, na sua redação atual, e mediante proposta que me foi dirigida pelo comandante-geral da Guarda Nacional Republicana, nomeio o Sargento-Chefe da Guarda Nacional Republicana, [nome], para exercer funções no Ponto Único de Contacto para a Cooperação Policial Internacional, em regime de comissão de serviço pelo período de três anos, renovável, mantendo a remuneração devida na situação jurídico-funcional de origem e todos os direitos inerentes ao respetivo posto ou lugar de origem.»
 
 24 de março de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

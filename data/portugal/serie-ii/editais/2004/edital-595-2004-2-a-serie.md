@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Edital n.º 595/2004 (2.ª série)
 
-Edital n.º 595/2004 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 11 de Maio de 2004, proferido por delegação de competência conferida pelo despacho RT-31/02, de 22 de Julho, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2002, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre, requerido pelo licenciado Francisco Duarte Barbosa Teixeira e Melo, os seguintes professores:
+Edital n.º 595/2004 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 11 de Maio de 2004, proferido por delegação de competência conferida pelo despacho RT-31/02, de 22 de Julho, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2002, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre, requerido pelo licenciado [nome], os seguintes professores:
 
-Presidente - Doutor João Luís Marques Pereira Monteiro, professor associado com agregação do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
+Presidente - Doutor [nome], professor associado com agregação do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
 
 Vogais:
 
-Doutor Paulo José Guimarães Garrido, professor associado com agregação do Departamento de Electrónica Industrial da Universidade do Minho.
+Doutor [nome], professor associado com agregação do Departamento de Electrónica Industrial da Universidade do Minho.
 
-Doutor Paulo Alexandre Cardoso Salgado, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
 11 de Maio de 2004. - O Presidente, António Sérgio Pouzada.

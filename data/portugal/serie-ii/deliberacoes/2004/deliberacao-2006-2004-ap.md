@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2006/2004 - AP. - Por deliberação de 9 de Junho de 2004 do 
 
 Centro de Saúde de Felgueiras:
 
-Patrícia Angelina Azevedo Sousa Ferreira - início em 26 de Março de 2004.
+[nome] - início em 26 de Março de 2004.
 
 Centro de Saúde de Paredes e Rebordosa/unidade da Rebordosa:
 
-Cláudia Sofia Coutinho dos Santos Ferreira - início em 24 de Março de 2004.
+[nome] - início em 24 de Março de 2004.
 
 15 de Setembro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

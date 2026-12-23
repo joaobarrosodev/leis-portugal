@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115868798:por
 title: Regulamento n.º 502/2018
 short_title: null
-summary: Regulamento do Centro Cívico Edmundo Pedro
+summary: Regulamento do Centro Cívico [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ validation:
 
 # Regulamento n.º 502/2018
 
-Regulamento do Centro Cívico Edmundo Pedro
+Regulamento do Centro Cívico [nome]
 
-No uso da competência prevista na [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, torna-se público que na reunião do Executivo da Junta de Freguesia de Alvalade de 4 de junho de 2018 e na Sessão da Assembleia de Freguesia de Alvalade de 7 de junho de 2018, foi aprovado o Regulamento do Centro Cívico Edmundo Pedro, que a seguir se transcreve:
+No uso da competência prevista na [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, torna-se público que na reunião do Executivo da Junta de Freguesia de Alvalade de 4 de junho de 2018 e na Sessão da Assembleia de Freguesia de Alvalade de 7 de junho de 2018, foi aprovado o Regulamento do Centro Cívico [nome], que a seguir se transcreve:
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento define a gestão, organização e funcionamento do Centro Cívico Edmundo Pedro, bem como as obrigações das entidades e organismos utentes do mesmo, nos termos da alínea v) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+1 - O presente Regulamento define a gestão, organização e funcionamento do Centro Cívico [nome], bem como as obrigações das entidades e organismos utentes do mesmo, nos termos da alínea v) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 2 - São utentes do Centro Cívico as entidades e organismos que prossigam fins de interesse público e tenham ou queiram ter expressão no território da freguesia.
 
 ###### Artigo 2.º — Critérios de seleção
 
-1 - São elegíveis como utentes do Centro Cívico Edmundo Pedro as entidades que, prosseguindo fins de interesse público, tenham ou queiram ter expressão no território da freguesia, e manifestem interesse em que lhes seja afeto um espaço instruindo esse pedido com uma descrição das atividades e projetos para a freguesia.
+1 - São elegíveis como utentes do Centro Cívico [nome] as entidades que, prosseguindo fins de interesse público, tenham ou queiram ter expressão no território da freguesia, e manifestem interesse em que lhes seja afeto um espaço instruindo esse pedido com uma descrição das atividades e projetos para a freguesia.
 
 2 - Para efeitos de atribuição de espaço no centro cívico será considerado:
 
@@ -123,7 +125,7 @@ e) Não contrariedade entre os objetivos dos projetos ou atividades propostas e 
 
 ###### Artigo 3.º — Instalações
 
-1 - O Centro Cívico Edmundo Pedro compõe-se de um auditório, um anfiteatro, salas de reunião, um espaço multiúsos, salas e cacifos para uso privativo das entidades referidas no n.º 2 do artigo 1.º do presente Regulamento.
+1 - O Centro Cívico [nome] compõe-se de um auditório, um anfiteatro, salas de reunião, um espaço multiúsos, salas e cacifos para uso privativo das entidades referidas no n.º 2 do artigo 1.º do presente Regulamento.
 
 2 - Os equipamentos descritos no ponto anterior são servidos por uma zona de copa de uso comum.
 
@@ -133,7 +135,7 @@ e) Não contrariedade entre os objetivos dos projetos ou atividades propostas e 
 
 ###### Artigo 4.º — Gestão
 
-1 - A gestão do Centro Cívico Edmundo Pedro é da responsabilidade da Junta de Freguesia de Alvalade, cabendo-lhe, designadamente:
+1 - A gestão do Centro Cívico [nome] é da responsabilidade da Junta de Freguesia de Alvalade, cabendo-lhe, designadamente:
 
 a) Assegurar o desenvolvimento e acompanhamento da utilização das instalações;
 
@@ -149,17 +151,17 @@ e) Assegurar a limpeza das partes de utilização comum.
 
 ###### Artigo 5.º — Segurança
 
-1 - A cada entidade utilizadora do Centro Cívico Edmundo Pedro será facultada, contra a assinatura de um termo de entrega, uma chave de acesso ao Centro Cívico Edmundo Pedro, uma chave de acesso à sala ou cacifo de utilização privativa que lhe esteja atribuído e um código de alarme.
+1 - A cada entidade utilizadora do Centro Cívico [nome] será facultada, contra a assinatura de um termo de entrega, uma chave de acesso ao Centro Cívico [nome], uma chave de acesso à sala ou cacifo de utilização privativa que lhe esteja atribuído e um código de alarme.
 
 2 - Poderá ser facultado um maior número de chaves e códigos de alarme, de acordo com as necessidades da entidade utilizadora, até ao máximo de cinco.
 
-3 - É expressamente proibida a reprodução e a cedência a terceiros da chave de acesso ao Centro Cívico Edmundo Pedro e dos códigos de alarme, salvo autorização escrita da Junta de Freguesia de Alvalade e, sempre, contra a assinatura de um termo de entrega.
+3 - É expressamente proibida a reprodução e a cedência a terceiros da chave de acesso ao Centro Cívico [nome] e dos códigos de alarme, salvo autorização escrita da Junta de Freguesia de Alvalade e, sempre, contra a assinatura de um termo de entrega.
 
 4 - O último utilizador a deixar as instalações deve certificar-se que está nestas condições, assegurar-se que o alarme se encontra acionado e que a porta de acesso ao Centro Cívico se encontra devidamente trancada.
 
 ###### Artigo 6.º — Finalidades de utilização
 
-1 - As instalações do Centro Cívico Edmundo Pedro serão utilizadas, exclusivamente, com vista ao desenvolvimento das atividades previamente autorizadas.
+1 - As instalações do Centro Cívico [nome] serão utilizadas, exclusivamente, com vista ao desenvolvimento das atividades previamente autorizadas.
 
 2 - Pretendendo utilizar equipamentos integrados no Centro Cívico para fins diversos dos autorizados, as entidades utilizadoras poderão submeter pedido de autorização à Junta de Freguesia de Alvalade, designadamente, ao abrigo do Regulamento de Atribuição de Apoios pela Junta de Freguesia de Alvalade.
 
@@ -183,7 +185,7 @@ g) Utilizar aparelhos ruidosos ou qualquer outro tipo de objetos que prejudiquem
 
 h) Incorrer em qualquer comportamento suscetível de perturbar o regular funcionamento do Centro Cívico e as atividades desenvolvidas pelos demais utentes;
 
-i) Cobrar ingressos ou qualquer outra prestação pecuniária no contexto de eventos e/ou atividades desenvolvidas nas instalações do Centro Cívico Edmundo Pedro, salvo casos excecionais, devidamente fundamentados, previamente autorizados pela Junta de Freguesia de Alvalade;
+i) Cobrar ingressos ou qualquer outra prestação pecuniária no contexto de eventos e/ou atividades desenvolvidas nas instalações do Centro Cívico [nome], salvo casos excecionais, devidamente fundamentados, previamente autorizados pela Junta de Freguesia de Alvalade;
 
 j) Aceder ao espaço reservado ao secretariado e atendimento ao público da Junta de Freguesia de Alvalade.
 
@@ -191,11 +193,11 @@ j) Aceder ao espaço reservado ao secretariado e atendimento ao público da Junt
 
 ###### Artigo 8.º — Obrigações
 
-1 - Incumbe aos utilizadores das instalações do Centro Cívico Edmundo Pedro, nomeadamente:
+1 - Incumbe aos utilizadores das instalações do Centro Cívico [nome], nomeadamente:
 
 a) Fazer um uso prudente dos equipamentos cuja utilização lhes esteja cedida, sob pena de ficarem onerados com a obrigação de indemnizar a Freguesia pelo valor dos danos causados;
 
-b) Garantir que as pessoas a quem, no desenvolvimento da sua atividade, facultem o acesso às instalações do Centro Cívico Edmundo Pedro cumprem todas as normas de utilização em vigor, sob pena de ficarem onerados com a obrigação de indemnizar a Freguesia pelo valor dos danos por estas causados;
+b) Garantir que as pessoas a quem, no desenvolvimento da sua atividade, facultem o acesso às instalações do Centro Cívico [nome] cumprem todas as normas de utilização em vigor, sob pena de ficarem onerados com a obrigação de indemnizar a Freguesia pelo valor dos danos por estas causados;
 
 c) Manter a copa e instalações sanitárias em perfeito estado de asseio após a sua utilização;
 
@@ -213,7 +215,7 @@ i) Divulgar o apoio da Junta de Freguesia de Alvalade nos suportes gráficos, ou
 
 ###### Artigo 9.º — Equipamentos de uso não privativo
 
-1 - A utilização dos equipamentos de uso não privativo que integram o Centro Cívico Edmundo Pedro pelas entidades autorizadas a nele desenvolver a sua atividade, nomeadamente salas de reunião, auditório, anfiteatro ou sala multiúsos, está condicionada à disponibilidade dos mesmos.
+1 - A utilização dos equipamentos de uso não privativo que integram o Centro Cívico [nome] pelas entidades autorizadas a nele desenvolver a sua atividade, nomeadamente salas de reunião, auditório, anfiteatro ou sala multiúsos, está condicionada à disponibilidade dos mesmos.
 
 2 - Caso o equipamento pretendido esteja disponível, havendo pedidos de várias entidades utilizadoras do Centro Cívico para datas e horas coincidentes, será o mesmo atribuído à entidade cujo pedido de reserva tenha dado entrada nos serviços da Junta de Freguesia de Alvalade em primeiro lugar.
 
@@ -227,7 +229,7 @@ i) Divulgar o apoio da Junta de Freguesia de Alvalade nos suportes gráficos, ou
 
 ###### Artigo 11.º — Manuseamento de equipamentos técnicos
 
-1 - Os equipamentos existentes nas instalações do Centro Cívico Edmundo Pedro, designadamente audiovisual, sonoro e informático, apenas poderão ser manuseados, mediante requisição, por técnicos que não sejam da Junta de Freguesia em casos expressamente autorizados e mediante a apresentação de certificado de habilitações próprio, currículo vitae ou carta de recomendação de entidade e ou pessoa reconhecida pela Junta de Freguesia de Alvalade, sendo obrigatório para este efeito a assinatura de um termo de responsabilidade pelo uso destes equipamentos.
+1 - Os equipamentos existentes nas instalações do Centro Cívico [nome], designadamente audiovisual, sonoro e informático, apenas poderão ser manuseados, mediante requisição, por técnicos que não sejam da Junta de Freguesia em casos expressamente autorizados e mediante a apresentação de certificado de habilitações próprio, currículo vitae ou carta de recomendação de entidade e ou pessoa reconhecida pela Junta de Freguesia de Alvalade, sendo obrigatório para este efeito a assinatura de um termo de responsabilidade pelo uso destes equipamentos.
 
 2 - A instalação de equipamentos necessários à realização de eventos, será feita por pessoa devidamente habilitada, de modo a acautelar que não sejam causados danos no espaço ou equipamentos aí existentes, correndo todos os encargos com a aquisição destes bens e/ou serviços por conta dos utilizadores do Centro Cívico.
 
@@ -245,15 +247,15 @@ c) Verificar, com técnico da Junta de Freguesia de Alvalade, antes e após o ev
 
 ###### Artigo 13.º — Participação de incumprimento
 
-Qualquer trabalhador ou colaborador da Junta de Freguesia de Alvalade que tome conhecimento do incumprimento das normas de utilização do Centro Cívico Edmundo Pedro deve, de imediato, participar os comportamentos em causa à Chefia da Divisão Administrativa, que, sendo caso disso, deles dará conhecimento ao Presidente da Junta de Freguesia de Alvalade com conhecimento dos vogais responsáveis pela cedência do referido equipamento ou protocolo de utilização deste equipamento, para os efeitos previstos em protocolo ou regulamento.
+Qualquer trabalhador ou colaborador da Junta de Freguesia de Alvalade que tome conhecimento do incumprimento das normas de utilização do Centro Cívico [nome] deve, de imediato, participar os comportamentos em causa à Chefia da Divisão Administrativa, que, sendo caso disso, deles dará conhecimento ao Presidente da Junta de Freguesia de Alvalade com conhecimento dos vogais responsáveis pela cedência do referido equipamento ou protocolo de utilização deste equipamento, para os efeitos previstos em protocolo ou regulamento.
 
 ###### Artigo 14.º — Gestão ordinária
 
-1 - Todas as decisões de gestão ordinária atinentes ao regular funcionamento do Centro Cívico Edmundo Pedro incumbem à Chefia da Divisão Administrativa da Junta de Freguesia de Alvalade.
+1 - Todas as decisões de gestão ordinária atinentes ao regular funcionamento do Centro Cívico [nome] incumbem à Chefia da Divisão Administrativa da Junta de Freguesia de Alvalade.
 
 2 - São decisões de gestão ordinária todas as necessárias ao cumprimento das presentes normas de utilização, com exceção das seguintes:
 
-a) As que resolvam dúvidas e omissões relativas às regras de utilização das instalações do Centro Cívico Edmundo Pedro, que incumbem ao Presidente da Junta de Freguesia;
+a) As que resolvam dúvidas e omissões relativas às regras de utilização das instalações do Centro Cívico [nome], que incumbem ao Presidente da Junta de Freguesia;
 
 b) A decisão de interromper o funcionamento do Centro Cívico por motivo de força maior, prevista no ponto 2.2, que incumbe ao Presidente da Junta de Freguesia;
 
@@ -267,13 +269,13 @@ e) As que autorizem a cobrança de ingressos ou qualquer outra prestação pecun
 
 1 - A Junta de Freguesia de Alvalade não responde por quaisquer objetos ou valores perdidos no interior ou exterior circundante das instalações do Centro Cívico.
 
-2 - Os utilizadores do Centro Cívico Edmundo Pedro indemnizarão a Freguesia de Alvalade pelos danos que resultem do incumprimento culposo, ainda que meramente negligente, das presentes normas de utilização.
+2 - Os utilizadores do Centro Cívico [nome] indemnizarão a Freguesia de Alvalade pelos danos que resultem do incumprimento culposo, ainda que meramente negligente, das presentes normas de utilização.
 
 ###### Artigo 16.º — Comunicações
 
-1 - Todas as comunicações dos utilizadores do Centro Cívico Edmundo Pedro relativas ao seu funcionamento deverão ser feitas, por via eletrónica, para o endereço geral@jf-alvalade.pt.
+1 - Todas as comunicações dos utilizadores do Centro Cívico [nome] relativas ao seu funcionamento deverão ser feitas, por via eletrónica, para o endereço geral@jf-alvalade.pt.
 
-2 - Todas as comunicações dirigidas aos utilizadores do Centro Cívico Edmundo Pedro relativas ao seu funcionamento serão feitas, por via eletrónica, para os endereços facultados, expressa ou tacitamente, para o efeito.
+2 - Todas as comunicações dirigidas aos utilizadores do Centro Cívico [nome] relativas ao seu funcionamento serão feitas, por via eletrónica, para os endereços facultados, expressa ou tacitamente, para o efeito.
 
 ###### Artigo 17.º — Publicação
 

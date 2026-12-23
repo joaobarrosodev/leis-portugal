@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1459/2009
 
-Por ter sido publicado com inexactidão o despacho (texto integral) n.º 7 502/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 51 de 13 de Março 2009, a p. 9743, rectifica-se que onde se lê «primeiro-grumete MS RC (9812207) Telmo Patrício dos Santos Sousa» deve ler-se «primeiro-grumete MS RC (9312207) Telmo Patrício dos Santos Sousa».
+Por ter sido publicado com inexactidão o despacho (texto integral) n.º 7 502/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 51 de 13 de Março 2009, a p. 9743, rectifica-se que onde se lê «primeiro-grumete MS RC ([número]) [nome]» deve ler-se «primeiro-grumete MS RC ([número]) [nome]».
 
 3 de Junho de 2009. - O Chefe da Repartição, interino, José Cardoso da Cruz Gomes, capitão-de-fragata.
 

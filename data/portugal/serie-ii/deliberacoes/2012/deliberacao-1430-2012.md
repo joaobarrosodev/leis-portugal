@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1458317:por
 title: Deliberação n.º 1430/2012
 short_title: null
-summary: Autoriza a acumulação de funções públicas à enfermeira Rosa Maria Ramalho da Silva
+summary: Autoriza a acumulação de funções públicas à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1430/2012
 
-Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 4 de outubro de 2012, foi autorizada a acumulação de funções públicas a Rosa Maria Ramalho da Silva, enfermeira, como formadora no Instituto de Emprego e Formação Profissional de Aljustrel. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 4 de outubro de 2012, foi autorizada a acumulação de funções públicas a [nome], enfermeira, como formadora no Instituto de Emprego e Formação Profissional de Aljustrel. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de outubro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

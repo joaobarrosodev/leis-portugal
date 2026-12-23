@@ -4,7 +4,7 @@ id: pt:dre:1782114:por
 title: Deliberação n.º 2351/2008
 short_title: null
 summary: Subdelegação de competências relativas à Estrutura Sectorial do Ambiente do Fundo de Coesão II delegadas na Comissão
-  Directiva do POVT na vogal executiva da Comissão Directiva do POVT, Ana Maria dos Santos Barata da Silva
+  Directiva do POVT na vogal executiva da Comissão Directiva do POVT, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Programa Operacional Valorização do Território - Deliberação da Comissão D
 
 Ao abrigo da alínea aa) do artigo 45.º do Decreto-Lei n.0 312/2007, de 17 de Setembro, na redacção dada pelo Decreto-Lei n.0 74/2008, de 22 de Abril, e ao abrigo do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), publicado na 2.ª série do DR de 8 de Julho de 2008, do Senhor Ministro das Obras Públicas, Transportes e Comunicações, a Comissão Directiva do Programa Operacional Valorização do Território (POVT) deliberou em 10 de Julho de 2008, o seguinte:
 
-1 - Subdelegar todas as competências relativas à Estrutura Sectorial do Ambiente do Fundo de Coesão II delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, na Vogal Executiva da Comissão Directiva, Ana Maria dos Santos Barata da Silva, e na sua ausência ou impedimento, na Presidente da Comissão Directiva, Helena Pinheiro Azevedo;
+1 - Subdelegar todas as competências relativas à Estrutura Sectorial do Ambiente do Fundo de Coesão II delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, na Vogal Executiva da Comissão Directiva, [nome], e na sua ausência ou impedimento, na Presidente da Comissão Directiva, [nome];
 
 2 - O Controlo de 1.º Nível da Estrutura Sectorial do Ambiente do Fundo de Coesão II reporta à Presidente da Comissão Directiva do POVT, por forma a acautelar o princípio da segregação de funções, podendo esta designar um Secretário Técnico do POVT para a coordenação executiva desta área, em termos a designar por despacho, que assegure as exigências específicas de segregação de funções;
 

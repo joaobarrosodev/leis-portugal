@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Inscrição e Renovação
 
 1 - A inscrição e renovação da inscrição são efetuadas anualmente e decorrerão, em regra, durante o mês de maio, em datas a definir pelos serviços e publicado com a antecedência mínima de 10 dias úteis sobre o início do prazo das inscrições;
 
-2 - A ficha de inscrição/renovação será disponibilizada em formato digital no site do Município, no período definido para inscrições/renovações. As inscrições/renovações são preenchidas online e enviadas para o e-mail inscricoes.oficina@m-alcacerdosal.pt, dentro do prazo definido;
+2 - A ficha de inscrição/renovação será disponibilizada em formato digital no site do Município, no período definido para inscrições/renovações. As inscrições/renovações são preenchidas online e enviadas para o e-mail [número], dentro do prazo definido;
 
 3 - A renovação apenas será considerada se não existir mensalidades injustificadamente em atraso;
 
@@ -238,7 +240,7 @@ Regras de Funcionamento
 
 Cláusula 7.ª
 
-Entrada e Saída das Crianças
+Entrada e [nome]
 
 1 - As crianças só podem sair da Oficina da Criança devidamente acompanhadas. No caso das crianças que frequentam a Oficina da Criança pela primeira vez, o/a encarregado/a de educação e um/a adulto/a de referência de cada criança, devem inserir os seus dados biométricos no sistema instalado na Oficina da Criança, bem como a respetiva autorização para a recolha desses mesmos dados, a fim de poderem aceder às instalações do espaço. Em situações pontuais, o/a encarregado/a de educação poderá contactar a Oficina da Criança e indicar outra pessoa da sua confiança para ir buscar o/a seu/sua educando/a;
 

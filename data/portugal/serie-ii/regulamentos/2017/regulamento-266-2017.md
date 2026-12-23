@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2584,7 +2586,7 @@ d) Fornecimento e colocação de painéis adicionais, por m2 ou fração - 12,44
 
 ###### Artigo 127.º-A — Visitas guiadas
 
-1 - Por visitante em visita guiada ao Mosteiro de S. Dinis e S. Bernardo (Mosteiro de Odivelas), é devido o seguinte valor por hora - 1,50
+1 - Por visitante em visita guiada ao Mosteiro de S. Dinis e [nome] (Mosteiro de Odivelas), é devido o seguinte valor por hora - 1,50
 
 2 - Pela inscrição e participação, em "Roteiros Temáticos de Odivelas", são devidos os valores de:
 
@@ -2676,7 +2678,7 @@ c) Odivelas: Um Mosteiro Cisterciense (Coleção Patrimónios) - 7,06
 
 d) Diálogo de Gerações (Coleção Patrimónios) - 7,06
 
-e) António Lino (1914-1996): Catálogo de exposição - 9,41
+e) [nome] (1914-1996): Catálogo de exposição - 9,41
 
 ### CAPÍTULO V — Consultório Veterinário Municipal e Médico Veterinário Municipal
 
@@ -3550,7 +3552,7 @@ c.3) Por vinte e quatro horas - 4.000,00
 
 Pela frequência de aulas em ginásio do Pavilhão Multiúsos, por utilizador, são devidos os seguintes valores:
 
-1 - Ballet, Hip Hop e Aulas de Grupo, pagamento mensal:
+1 - Ballet, [nome] de Grupo, pagamento mensal:
 
 1 x Semana - 20,00
 
@@ -3566,7 +3568,7 @@ Pela prática de modalidades de combate em ginásio do Pavilhão Multiúsos, por
 
 1 - Karaté, 3 x por semana, pagamento mensal - 30,00
 
-2 - Kickboxing, Judo e Jiu Jitsu/ MMA, pagamento mensal:
+2 - Kickboxing, [nome]/ MMA, pagamento mensal:
 
 a) 2 x por semana - 20,00
 

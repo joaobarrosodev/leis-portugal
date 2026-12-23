@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ Assim, nos termos do disposto no artigo 12.º da [Lei n.º 3/2004](https://diari
 
 3 - Aprovar a reestruturação das unidades orgânicas de segundo nível dos serviços centrais e territorialmente desconcentrados do ICNF, I. P. e as respetivas competências, nos termos constantes do anexo à presente, da qual constitui parte integrante.
 
-4 - Delegar nas Diretoras Regionais da Conservação da Natureza e Florestas do Norte e do Centro, Dra. Sandra Albertina da Silva Nogueira Rodrigues Vinhais Sarmento e Eng.ª Maria de Fátima Ferreira Araújo Afonso Reis, a competência para definir, respetivamente no âmbito da direção regional que dirigem, a delimitação da área geográfica de competências da Divisão de Gestão Florestal do Norte Litoral, da Divisão de Gestão Florestal do Norte Interior, da Divisão de Gestão Florestal do Centro Litoral, da Divisão de Gestão Florestal do Centro Interior, e assegurar a divulgação no sítio da Internet do ICNF, I. P.
+4 - Delegar nas Diretoras Regionais da Conservação da Natureza e Florestas do Norte e do Centro, Dra. [nome].ª [nome], a competência para definir, respetivamente no âmbito da direção regional que dirigem, a delimitação da área geográfica de competências da Divisão de Gestão Florestal do Norte Litoral, da Divisão de Gestão Florestal do Norte Interior, da Divisão de Gestão Florestal do Centro Litoral, da Divisão de Gestão Florestal do Centro Interior, e assegurar a divulgação no sítio da Internet do ICNF, I. P.
 
 5 - Revogar a [Deliberação n.º 789/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/789-2019-123255878), alterada pela [Deliberação (extrato) n.º 1218/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1218-2020-149948262), do Conselho Diretivo do ICNF, I. P., publicadas, respetivamente, no Diário da República, 2.ª série, n.º 135, de 17 de julho de 2019, e n.º 233, de 30 de novembro de 2020.
 

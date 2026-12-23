@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 27/2015
 
-O presente acordo coletivo de empregador público é celebrado entre a Secretaria de Estado da Administração Pública, representada pelo Secretário de Estado da Administração Pública, Dr. José Leite Martins, o Município de Baião, representado pelo seu Presidente, Dr. José Luís Carneiro, a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba o Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos - SINTAP e o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação - STAEE) e o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte (STFPSN), neste ato representados, respetivamente, por Jorge Nobre dos Santos na qualidade de Secretário-geral e José Joaquim Abraão na qualidade de Vice-secretário geral, ambos da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba SINTAP e STAEE) e Orlando Sérgio Machado Gonçalves, na qualidade de Mandatário e membro da Direção do STFPSN, mandatários nos termos dos respetivos Estatutos.
+O presente acordo coletivo de empregador público é celebrado entre a Secretaria de Estado da Administração Pública, representada pelo Secretário de Estado da Administração Pública, Dr. José Leite Martins, o Município de Baião, representado pelo seu Presidente, Dr. [nome], a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba o Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos - SINTAP e o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação - STAEE) e o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte (STFPSN), neste ato representados, respetivamente, por [nome] na qualidade de Secretário-geral e [nome] na qualidade de Vice-secretário geral, ambos da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba SINTAP e STAEE) e [nome], na qualidade de Mandatário e membro da Direção do STFPSN, mandatários nos termos dos respetivos Estatutos.
 
 Acordo coletivo de empregador público para o município de Baião
 
@@ -559,13 +561,13 @@ Pelas Associações Sindicais:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba o SINTAP e o STAEE):
 
-Sr. Jorge Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+Sr. [nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
-Sr. José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+Sr. [nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte (STFPSN):
 
-Sr. Orlando Sérgio Machado Gonçalves, na qualidade de Mandatário e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
+Sr. [nome], na qualidade de Mandatário e membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
 
 Depositado em 06 de julho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 24/2015, a fls. 36 do livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Delegação de competências
 
-I - No uso da faculdade conferida pelo n.º.4 do artigo 5.º do Decreto-Lei n.º.22/2012, de 30 de janeiro, no Despacho n.º.12729/2011, publicado no Diário da República, 2.ª série, n.º.184, de 23 de Setembro de 2011, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar e subdelegar em cada um dos seus membros, no Presidente, Mestre José Alberto Noronha Marques Robalo, no Vogal, Licenciado António Marciano Graça Lopes, e na Vogal, Mestre Paula Alexandra Ângelo Ribeiro Marques, as competências para a prática dos seguintes atos:
+I - No uso da faculdade conferida pelo n.º.4 do artigo 5.º do Decreto-Lei n.º.22/2012, de 30 de janeiro, no Despacho n.º.12729/2011, publicado no Diário da República, 2.ª série, n.º.184, de 23 de Setembro de 2011, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar e subdelegar em cada um dos seus membros, no Presidente, Mestre [nome], no Vogal, Licenciado [nome], e na Vogal, Mestre [nome], as competências para a prática dos seguintes atos:
 
 II - Delegação:
 

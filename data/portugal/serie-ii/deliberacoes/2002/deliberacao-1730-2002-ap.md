@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1730/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 6 de Julho de 2002:
 
-Carla Isabel Esteves Baleiras Duarte Reis, assistente eventual do Hospital de São Francisco Xavier - nomeada, precedendo concurso assistente hospitalar de ginecologia/obstetrícia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia com efeitos a 26 de Julho de 2002.
+[nome], assistente eventual do Hospital de São Francisco Xavier - nomeada, precedendo concurso assistente hospitalar de ginecologia/obstetrícia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia com efeitos a 26 de Julho de 2002.
 
 1 de Agosto de 2002. - Pelo Conselho de Administração, (Assinatura ilegível.)

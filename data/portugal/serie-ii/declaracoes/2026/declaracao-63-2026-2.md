@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ validation:
 
 Primeira alteração por adaptação à segunda revisão do Plano Diretor Municipal de Arouca
 
-Margarida Maria de Sousa Correia Belém, Presidente da Câmara Municipal de Arouca declara nos termos da alínea b) do n.º 1 do artigo 121.º, do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que por deliberação da Câmara Municipal, de 7 de julho de 2026, foi aprovada a alteração por adaptação da 2.ª Revisão do Plano Diretor Municipal (PDM) de Arouca, do seu regulamento no âmbito dos processos de designação da Zona Especial de Conservação Serra da Freita e Arada, da Zona Especial de Conservação Rio Paiva, e da Zona Especial de Conservação da Serra do Montemuro, publicados pelos Decretos-Leis n.os 29/2026, de 30 de janeiro, 89/2026, de 23 de abril e 90/2026, de 23 de abril, respetivamente e seus planos de gestão da Zona Especial de Conservação (ZEC) Serra da Freita e Arada (PTCON0047), da Zona Especial de Conservação (ZEC) Rio Paiva (PTCON0059), da Zona Especial de Conservação (ZEC) Serra de Montemuro (PTCON0025), publicados pelas Portarias n.º 89-H/2026/1, de 23 de fevereiro, 238-B/2026/1, de 27 de maio e 229-A/2026/1 de 22 de maio, respetivamente.
+Margarida Maria de Sousa Correia Belém, Presidente da Câmara Municipal de Arouca declara nos termos da alínea b) do n.º 1 do artigo 121.º, do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que por deliberação da Câmara Municipal, de 7 de julho de 2026, foi aprovada a alteração por adaptação da 2.ª Revisão do Plano Diretor Municipal (PDM) de Arouca, do seu regulamento no âmbito dos processos de designação da Zona Especial de Conservação Serra da Freita e Arada, da Zona Especial de Conservação [nome], e da Zona Especial de Conservação da Serra do Montemuro, publicados pelos Decretos-Leis n.os 29/2026, de 30 de janeiro, 89/2026, de 23 de abril e 90/2026, de 23 de abril, respetivamente e seus planos de gestão da Zona Especial de Conservação (ZEC) Serra da Freita e Arada (PTCON0047), da Zona Especial de Conservação (ZEC) [nome] (PTCON0059), da Zona Especial de Conservação (ZEC) Serra de Montemuro (PTCON0025), publicados pelas Portarias n.º 89-H/2026/1, de 23 de fevereiro, 238-B/2026/1, de 27 de maio e 229-A/2026/1 de 22 de maio, respetivamente.
 
-As adaptações ao regulamento, incidem no estabelecimento das medidas de ordenamento do território a aplicar em cada uma das três Zonas Especiais de Conservação (ZEC) presentes no território concelhio (PTCON0047 - Serras da Freita e Arada; PTCON0025 - Serra de Montemuro; e PTCON0059 - Rio Paiva), assim como das respetivas medidas de gestão.
+As adaptações ao regulamento, incidem no estabelecimento das medidas de ordenamento do território a aplicar em cada uma das três Zonas Especiais de Conservação (ZEC) presentes no território concelhio (PTCON0047 - [nome]; PTCON0025 - Serra de Montemuro; e PTCON0059 - [nome]), assim como das respetivas medidas de gestão.
 
 As disposições do Regulamento da 2.ª revisão do PDM de Arouca alterados e/ou acrescentadas, recaíram na alteração dos artigos 5.º, 24.º e 36.º e do anexo VI. Foi ainda aditado ao regulamento da 2.ª revisão do PDM de Arouca, o Capítulo VII e, ainda, três artigos 78.º-A, 78.º-B e 78.º-C e a renumeração do Capítulo VII para VIII.
 
@@ -142,7 +144,7 @@ Divisão de Administração Geral e Recursos Humanos
 
 Certidão
 
-Paula Brandão Pinto, Chefe da Divisão de Administração Geral e Recursos Humanos da Câmara Municipal de Arouca:
+[nome], Chefe da Divisão de Administração Geral e Recursos Humanos da Câmara Municipal de Arouca:
 
 Certifico que esta Câmara Municipal, em reunião de 7 de julho último, tomou a seguinte deliberação:
 
@@ -226,9 +228,9 @@ DISPOSIÇÕES GERAIS
 
 ### CAPÍTULO VII — REGIME DE SALVAGUARDA DAS ÁREAS INTEGRADAS NA REDE NATURA 2000 (RN2000)
 
-###### Artigo 78.º-A — Áreas da RN2000 abrangidas pela ZEC Serras da Freita e Arada
+###### Artigo 78.º-A — Áreas da RN2000 abrangidas pela [nome]
 
-1 - Nas áreas da RN2000 abrangidas pela ZEC Serras da Freita e Arada são interditos os seguintes atos e atividades:
+1 - Nas áreas da RN2000 abrangidas pela [nome] são interditos os seguintes atos e atividades:
 
 a) A edificação em solo rústico, incluindo estruturas amovíveis, com exceção:
 
@@ -302,9 +304,9 @@ ii) Das instaladas sobre infraestruturas ou edificações licenciadas; e
 
 iii) Das unidades de produção para autoconsumo (UPAC) que configurem obras de escassa relevância urbanística nos termos da alínea g) do n.º 1 do artigo 6.º-A do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na sua redação atual.
 
-###### Artigo 78.º-C — Áreas da RN2000 abrangidas pela ZEC Rio Paiva
+###### Artigo 78.º-C — Áreas da RN2000 abrangidas pela [nome]
 
-1 - Nas áreas da RN2000 abrangidas pela ZEC Rio Paiva são interditos os seguintes atos e atividades:
+1 - Nas áreas da RN2000 abrangidas pela [nome] são interditos os seguintes atos e atividades:
 
 a) A edificação em solo rústico, incluindo estruturas amovíveis, com exceção:
 
@@ -348,11 +350,11 @@ iii) Das unidades de produção para autoconsumo (UPAC) que configurem obras de 
 
 (a que se referem os artigos 24.º e 36.º)
 
-I. ZEC Serras da Freita e Arada (PTCON0047)
+[nome] (PTCON0047)
 
-As interdições e condicionamentos aos usos do solo na área abrangida pela ZEC Serras da Freita e Arada constam do artigo 78.º-A, configurando a transposição dos números 2 e 3 do artigo 3.º do [Decreto-Lei n.º 29/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2026-1029684059), de 30 de janeiro.
+As interdições e condicionamentos aos usos do solo na área abrangida pela [nome] constam do artigo 78.º-A, configurando a transposição dos números 2 e 3 do artigo 3.º do [Decreto-Lei n.º 29/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2026-1029684059), de 30 de janeiro.
 
-As medidas de gestão para a ZEC Serras da Freita e Arada são as que constam do [Decreto-Lei n.º 29/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2026-1029684059), de 4 de 30 de janeiro, e nomeadamente do seu artigo 4.º
+As medidas de gestão para a [nome] são as que constam do [Decreto-Lei n.º 29/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2026-1029684059), de 4 de 30 de janeiro, e nomeadamente do seu artigo 4.º
 
 Adicionalmente, aplicam-se as medidas estabelecidas no plano de gestão que integra o anexo à [Portaria n.º 89-H/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/89-h-2026-1058800988), de 23 de fevereiro, que materializa o disposto no n.º 2 do artigo 1.º do referido decreto-lei.
 
@@ -360,15 +362,15 @@ II. ZEC Serra de Montemuro (PTCON0025)
 
 As interdições e condicionamentos aos usos do solo na área abrangida pela ZEC Serra de Montemuro constam do artigo 78.º-B, configurando a transposição dos números 2 e 3 do artigo 3.º do [Decreto-Lei n.º 90/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2026-1088732650), de 23 de abril.
 
-As medidas de gestão para a ZEC Rio Paiva são as que constam do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril, e nomeadamente do seu artigo 4.º
+As medidas de gestão para a [nome] são as que constam do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril, e nomeadamente do seu artigo 4.º
 
 Adicionalmente, aplicam-se as medidas estabelecidas no plano de gestão que integra o anexo à [Portaria n.º 229-A/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2026-1125726083), de 22 de maio, que materializa o disposto no n.º 2 do artigo 1.º do referido decreto-lei.
 
-III. ZEC Rio Paiva (PTCON0059)
+III. [nome] (PTCON0059)
 
-As interdições e condicionamentos aos usos do solo na área abrangida pela ZEC Rio Paiva constam do artigo 78.º-C, configurando a transposição dos números 2 e 3 do artigo 3.º do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril.
+As interdições e condicionamentos aos usos do solo na área abrangida pela [nome] constam do artigo 78.º-C, configurando a transposição dos números 2 e 3 do artigo 3.º do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril.
 
-As medidas de gestão para a ZEC Rio Paiva são as que constam do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril, e nomeadamente do seu artigo 4.º
+As medidas de gestão para a [nome] são as que constam do [Decreto-Lei n.º 89/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2026-1088732649), de 23 de abril, e nomeadamente do seu artigo 4.º
 
 Adicionalmente, aplicam-se as medidas estabelecidas no plano de gestão que integra o anexo à [Portaria n.º 234-B/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/234-b-2026-1127477514), de 27 de maio, que materializa o disposto no n.º 2 do artigo 1.º do referido decreto-lei.
 

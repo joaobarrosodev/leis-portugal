@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos e para os efeitos do disposto no artigos 139.º e 140.º do CPA, publ
 
 Para constar se publica o presente na 2.ª série do Diário da República, cujo teor será também publicado na página do Município de Matosinhos na internet em www.cm-matosinhos.pt.
 
-E eu, Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, o subscrevi.
+E eu, [nome], Diretora do Departamento Jurídico, o subscrevi.
 
 15 de dezembro de 2025. - A Presidente da Câmara Municipal, Dr.ª Luísa Salgueiro.
 

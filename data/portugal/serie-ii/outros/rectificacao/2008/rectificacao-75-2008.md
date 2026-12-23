@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,13 +113,13 @@ Regulamento - Maio de 2006 (Versão Final)
 
 O Plano de Pormenor da Zona de Expansão Sul-Nascente de Sines, adiante designado por Plano, tem por objectivo definir e regulamentar em detalhe a ocupação, o uso e a transformação do uso do solo, na área do PDM de Sines classificada como Espaço Urbano ou Urbanizável. A área do Plano encontra-se delimitada com as seguintes confrontações:
 
-Norte-Nascente - Estrada da ZIL 2
+Norte-Nascente - Estrada [morada]
 
 Sul-Poente - a Arriba e a Estrada Marginal,
 
 Nascente - Terreno Livre a Nascente da Escola Secundária,
 
-Poente - o Bairro da Quinta dos Passarinhos, a Quinta do Meio, a Urbanização das Caritas e Urbanização de Santa Catarina.
+Poente - o Bairro da Quinta dos Passarinhos, a Quinta do Meio, a Urbanização das [nome] de Santa Catarina.
 
 ###### Artigo 2º — (Conteúdo documental)
 

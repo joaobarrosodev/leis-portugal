@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ A avaliação é expressa de acordo com os níveis de Elevado, Bom, Suficiente, 
 
 12 - Composição do júri do concurso por despacho do presidente da Câmara de 4 de Fevereiro de 2010:
 
-Presidente - Renato Jorge Ramos Neves, técnico superior.
+Presidente - [nome], técnico superior.
 
 Vogais efectivos:
 
-- Ana Luísa Alferes Pinto Soares, técnica superior.
+- [nome], técnica superior.
 
-- Mário Inocêncio Santana Nunes, encarregado operacional.
+- [nome], encarregado operacional.
 
 Vogais suplentes:
 
-- Marina Isabel Nunes Martins dos Mártires Perna, técnica superior.
+- [nome], técnica superior.
 
-- José Augusto de Jesus Freitas, encarregado operacional.
+- [nome], encarregado operacional.
 
 O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos.»
 

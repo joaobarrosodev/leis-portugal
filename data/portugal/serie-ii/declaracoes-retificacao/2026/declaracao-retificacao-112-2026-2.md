@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexatidão o Edital n.º 113/2026, no Diário da Rep
 
 Onde se lê:
 
-«O júri é presidido, por delegação da Reitora do Iscte, pelo Doutor José Miguel Sales Dias, Professor Catedrático do Iscte - Instituto Universitário de Lisboa e tem como vogais os seguintes professores:»
+«O júri é presidido, por delegação da Reitora do Iscte, pelo Doutor [nome], Professor Catedrático do Iscte - Instituto Universitário de Lisboa e tem como vogais os seguintes professores:»
 
 deve ler-se:
 
-«O júri é presidido, por delegação da reitora do Iscte, pela Prof.ª Doutora Joana Martinho de Almeida Costa Pardal, diretora da Escola de Tecnologias Digitais Aplicadas, e tem como vogais os seguintes professores.»
+«O júri é presidido, por delegação da reitora do Iscte, pela Prof.ª [nome], diretora da Escola de Tecnologias Digitais Aplicadas, e tem como vogais os seguintes professores.»
 
 4 de fevereiro de 2026. - A Reitora do Iscte - Instituto Universitário de Lisboa, Maria de Lurdes Rodrigues.
 

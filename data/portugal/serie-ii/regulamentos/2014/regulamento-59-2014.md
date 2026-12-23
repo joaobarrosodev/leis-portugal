@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -255,7 +257,7 @@ a) Os eventos de exposição e de amostra, ainda que nos mesmos se realizem vend
 
 b) Os eventos, exclusiva ou predominantemente destinados à participação de agentes económicos titulares de estabelecimentos, que procedam a vendas ocasionais e esporádicas fora dos seus estabelecimentos;
 
-c) As mostras de artesanato, predominantemente destinadas à participação de artesãos, designadamente a "Feira Antiga de Manteigas" e a "Mostra de Atividades e Feira de Artesanato Expo Estrela";
+c) As mostras de artesanato, predominantemente destinadas à participação de artesãos, designadamente a "Feira Antiga [nome]" e a "Mostra de Atividades e Feira de Artesanato [nome]";
 
 d) O mercado municipal regulado pelo [Decreto-Lei n.º 340/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1982-396530), de 25 de agosto;
 
@@ -837,9 +839,9 @@ c) O manuseamento de pastelaria, pão e produtos afins deve efetuar-se com instr
 
 a) Rua 1.º de Maio, em Manteigas;
 
-b) Estrada Nacional 232, em Sameiro;
+b) Estrada [morada], em Sameiro;
 
-c) Estrada Nacional 232, em Vale de Amoreira.
+c) Estrada [morada], em Vale de Amoreira.
 
 2 - Os veículos automóveis utilizados como unidades móveis de venda devem possuir balcão e estantes apropriados ao acondicionamento e exposição de produtos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 541/2002. - Por deliberação de 15 de Março de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Paulo Jorge Cruz Tavares Saraiva Parracho - nomeado, precedendo concurso, inspector superior de 1.ª classe da carreira de inspecção de navios do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, inspector superior de 1.ª classe da carreira de inspecção de navios do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Manuel Nogueira da Costa Matos - nomeada, precedendo concurso, assessora da carreira de engenheiro civil do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assessora da carreira de engenheiro civil do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Júlio Portela Bernardino - nomeado, precedendo concurso, técnico superior de 1.ª classe da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, técnico superior de 1.ª classe da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Luísa Fernandes de Sousa - nomeada, precedendo concurso, técnica superior de 1.ª classe da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, técnica superior de 1.ª classe da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

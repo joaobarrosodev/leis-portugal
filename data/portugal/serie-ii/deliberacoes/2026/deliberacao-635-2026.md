@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 24458/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24458-2025-937675927), publicado na 2.ª série do Diário da República de 03 de outubro de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 2.º grau da Divisão do Património Cultural da Unidade de Cultura., procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 23 de abril de 2026.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação do Licenciado José Carlos Cruz dos Santos, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão do Património Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação do Licenciado [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão do Património Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 19 de maio de 2026, deliberou por unanimidade, pela designação do Licenciado José Carlos Cruz dos Santos, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão do Património Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 19 de maio de 2026, deliberou por unanimidade, pela designação do Licenciado [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão do Património Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -119,22 +121,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-José Carlos Cruz dos Santos, nascido em Lisboa em 1976, é licenciado em Arquitetura de Gestão Urbanística pela Faculdade de Arquitetura da Universidade Técnica de Lisboa e pós-graduado em Gestão e Avaliação Imobiliária pelo Instituto Superior de Economia e Gestão.
-
-Exerceu, desde fevereiro de 2022 até à data, funções de Chefe da Divisão de Projetos Estratégicos da Câmara Municipal de Sintra, assegurando a coordenação da unidade orgânica responsável pelo desenvolvimento e execução de projetos estratégicos municipais, designadamente nas áreas da habitação municipal e equipamentos públicos, requalificação urbana e valorização do património cultural municipal, destacando-se nesse âmbito as intervenções de reabilitação e valorização de imóveis e espaços de elevado valor patrimonial, paisagístico e cultural integrados na Paisagem Cultural de Sintra, bem inscrito na Lista do Património Mundial da UNESCO desde 1995.
-
-De novembro de 2019 a fevereiro de 2022 exerceu funções de técnico especialista no Gabinete da Secretária de Estado do Património Cultural do XXII Governo Constitucional, assegurando assessoria técnica no âmbito das políticas públicas de salvaguarda, valorização e gestão do património cultural. No exercício dessas funções acompanhou procedimentos de classificação de imóveis de interesse cultural e de definição das respetivas zonas de proteção, bem como outros instrumentos de salvaguarda do património, designadamente coordenando a elaboração da proposta técnica e termos de referência para lançamento do Programa Especial do Parque Arqueológico do Vale do Côa. Participou ainda na conceção e planeamento da componente Cultura do Plano de Recuperação e Resiliência, relativa ao investimento RE-C04-i02 - Património Cultural, dirigido à requalificação de museus, monumentos, palácios e sítios arqueológicos.
-
-Desempenhou anteriormente funções na Assembleia Municipal de Lisboa, entre julho de 2015 e novembro de 2019, como assessor para as áreas do ordenamento do território, urbanismo, reabilitação urbana, habitação e obras municipais, transportes e mobilidade.
-
-Entre maio de 2011 e junho de 2015 exerceu funções de Chefe da Divisão Oriental da Câmara Municipal de Lisboa, assegurando a direção da unidade orgânica responsável pela gestão integrada das freguesias de Marvila e Beato, nas componentes de urbanismo de proximidade, fiscalização de operações urbanísticas, requalificação e manutenção do espaço público e gestão dos programas municipais de reabilitação de edifícios degradados, promovendo iniciativas de qualificação urbana precursoras dos processos de regeneração e valorização territorial da zona oriental de Lisboa.
-
-Exerceu funções de técnico superior arquiteto na Câmara Municipal de Lisboa entre março de 2009 e maio de 2011, na Divisão de Equipamentos Públicos e Licenciamentos Especiais e posteriormente na Divisão de Equipamentos Escolares. Neste âmbito foi responsável pela apreciação de operações urbanísticas promovidas por entidades públicas e empreendimentos abrangidos por regimes especiais de licenciamento, bem como pela elaboração e coordenação de projetos de reabilitação e modernização de equipamentos escolares municipais.
-
-Entre janeiro de 2008 e março de 2009 integrou o grupo de trabalho responsável pela auditoria técnico-jurídica aos processos de licenciamento urbanístico na sequência da sindicância realizada aos serviços de urbanismo do município de Lisboa.
-
-Desenvolveu ainda atividade como profissional liberal entre 2000 e 2007, nas áreas da arquitetura, planeamento e gestão urbanística.
-
-É arquiteto inscrito na Ordem dos Arquitetos desde outubro de 2000.
+[…]
 
 320006558

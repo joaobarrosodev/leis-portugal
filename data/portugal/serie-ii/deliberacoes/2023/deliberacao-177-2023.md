@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207540048:por
 title: Deliberação n.º 177/2023
 short_title: null
-summary: Transição para o horário de 40 horas semanais da Dr.ª Maria Socorro Epifânia Rodrigues
+summary: Transição para o horário de 40 horas semanais da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 177/2023
 
-Por deliberação do Conselho de Administração do Hospital Professor Doutor Fernando Fonseca E. P. E., de 01 de fevereiro de 2023, foi autorizada a transitar para o regime de trabalho a que correspondem 40 horas semanais, nos termos do n.º 3 do artigo 5.º do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430) de 31 de dezembro, com efeitos a partir de 01-02-2023, a Dr.ª Maria Socorro Epifânia Rodrigues, assistente graduada de ortopedia, inserida na carreira especial médica, do mapa de pessoal do Hospital Professor Doutor Fernando Fonseca, E. P. E..
+Por deliberação do Conselho de Administração do Hospital Professor Doutor Fernando Fonseca E. P. E., de 01 de fevereiro de 2023, foi autorizada a transitar para o regime de trabalho a que correspondem 40 horas semanais, nos termos do n.º 3 do artigo 5.º do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430) de 31 de dezembro, com efeitos a partir de 01-02-2023, a Dr.ª [nome], assistente graduada de ortopedia, inserida na carreira especial médica, do mapa de pessoal do Hospital Professor Doutor Fernando Fonseca, E. P. E..
 
 2 de fevereiro de 2023. - A Presidente do Conselho de Administração, Joana Chêdas.
 

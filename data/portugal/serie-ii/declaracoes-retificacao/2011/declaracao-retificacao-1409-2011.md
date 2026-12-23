@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1409/2011
 
-Para os devidos efeitos se rectifica a composição do júri do concurso documental para professor associado da área disciplinar de Engenharia Química da Faculdade de Engenharia da Universidade do Porto, aberto pelo edital n.º 101/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, na sequência do óbito do Prof. Doutor Fernando Manuel Ramôa Cardoso Ribeiro, que foi professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa e vogal do júri do referido concurso, tendo em vista o cumprimento do princípio da externalidade na composição dos júris dos concursos, preceituado no artigo 46.º, n.º 1, alínea d), do Estatuto da Carreira Docente Universitária (na redacção que lhe foi dado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de Agosto, alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de Maio), nos seguintes termos:
+Para os devidos efeitos se rectifica a composição do júri do concurso documental para professor associado da área disciplinar de Engenharia Química da Faculdade de Engenharia da Universidade do Porto, aberto pelo edital n.º 101/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, na sequência do óbito do Prof. [nome], que foi professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa e vogal do júri do referido concurso, tendo em vista o cumprimento do princípio da externalidade na composição dos júris dos concursos, preceituado no artigo 46.º, n.º 1, alínea d), do Estatuto da Carreira Docente Universitária (na redacção que lhe foi dado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de Agosto, alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de Maio), nos seguintes termos:
 
 Onde se lê:
 
@@ -98,23 +100,23 @@ Onde se lê:
 
 Vogais:
 
-Prof.ª Doutora Maria Margarida Lopes Figueiredo - Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof.ª [nome] - Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof. Doutor Pedro Manuel Tavares Lopes de Andrade Saraiva - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof. [nome] - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof. Doutor Fernando Manuel Ramôa Cardoso Ribeiro - Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Prof. [nome] - Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Prof. Doutor João Paulo Serejo Goulão Crespo - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Prof. [nome] - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Prof. Doutor Armando da Costa Duarte - Professor Catedrático da Faculdade de Engenharia Universidade de Aveiro;
+Prof. [nome] - Professor Catedrático da Faculdade de Engenharia Universidade de Aveiro;
 
-Professor Doutor Alírio Egídio Rodrigues, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Professor Doutor José Luís Cabral da Conceição Figueiredo, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Professor Doutor Luís Manuel Ferreira de Melo, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Professor Doutor Romualdo Luís Ribera Salcedo, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto.»
+Professor Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto.»
 
 deve ler-se:
 
@@ -122,19 +124,19 @@ deve ler-se:
 
 Vogais:
 
-Prof.ª Doutora Maria Margarida Lopes Figueiredo, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof.ª [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof. Doutor Pedro Manuel Tavares Lopes de Andrade Saraiva, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof. Doutor João Paulo Serejo Goulão Crespo, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Prof. Doutor Armando da Costa Duarte, professor catedrático da Faculdade de Engenharia da Universidade de Aveiro.
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade de Aveiro.
 
-Prof. Doutor Alírio Egídio Rodrigues, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Prof. Doutor José Luís Cabral da Conceição Figueiredo, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Prof. Doutor Luís Manuel Ferreira de Melo, professor catedrático da Faculdade de Engenharia da Universidade do Porto.»
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.»
 
 8 de Setembro de 2011. - O Reitor, José C. D. Marques dos Santos.
 

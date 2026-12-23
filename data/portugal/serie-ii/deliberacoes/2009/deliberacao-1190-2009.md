@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Delegação de competências
 
 Considerando:
 
-a) A ausência dos Vice-Presidentes, Professor João Paulo dos Santos Marques e Professor Nuno André Oliveira Mangas Pereira, nos dias 6 a 8 de Abril de 2009, por motivo de férias;
+a) A ausência dos Vice-Presidentes, Professor [nome], nos dias 6 a 8 de Abril de 2009, por motivo de férias;
 
-b) A ausência da Administradora, Dra. Eugénia Maria Lucas Ribeiro, nos dias 8 a 16 de Abril de 2009, por motivos de férias;
+b) A ausência da Administradora, Dra. [nome], nos dias 8 a 16 de Abril de 2009, por motivos de férias;
 
 c) A necessidade de assegurar a gestão corrente do Instituto Politécnico de Leiria durante esse período; assim como,
 

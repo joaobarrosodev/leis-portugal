@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 103/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série, n.º 200, de 15 de Outubro de 2008, o despacho (extracto) n.º 25 853/2008, referente ao Licenciado Francisco José Alvarez Perez, onde se lê «no período compreendido entre 31 de Agosto e 7 de Setembro de 2008» deve ler-se «no período compreendido entre 23 e 26 de Agosto de 2008».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série, n.º 200, de 15 de Outubro de 2008, o despacho (extracto) n.º 25 853/2008, referente ao Licenciado [nome], onde se lê «no período compreendido entre 31 de Agosto e 7 de Setembro de 2008» deve ler-se «no período compreendido entre 23 e 26 de Agosto de 2008».
 
 5 de Janeiro de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ c) Trabalhadores de entidades públicas ou privadas, profissionais liberais e es
 
 ###### Artigo 8.º — Localização e características da IEG
 
-1 - A IEG está localizada no Largo do Município, 6040-102 Gavião, da União das Freguesias de Gavião e Atalaia, concelho de Gavião.
+1 - A IEG está localizada no Largo [morada]-102 Gavião, da União das Freguesias de Gavião e Atalaia, concelho de Gavião.
 
 2 - A IEG dispõe de uma área total de 3,100 m2, encontra-se dividida em dois pisos, compostos por várias salas e polos passíveis de divisão, consoante as necessidades.
 

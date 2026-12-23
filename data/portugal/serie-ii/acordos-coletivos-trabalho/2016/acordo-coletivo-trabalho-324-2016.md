@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -517,15 +519,15 @@ Pelo Empregador Público:
 
 Área Metropolitana do Porto:
 
-Lino Joaquim Ferreira, na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana do Porto.
+[nome], na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana do Porto.
 
 Pela Associação Sindical:
 
 Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente.
+[nome], na qualidade de Presidente.
 
-Cláudia Eugénia Jorge Ferreira, na qualidade de Dirigente mandatada pela Direção.
+[nome], na qualidade de Dirigente mandatada pela Direção.
 
 Depositado em 06 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 180/2016, a fls. 29 do Livro n.º 2.
 

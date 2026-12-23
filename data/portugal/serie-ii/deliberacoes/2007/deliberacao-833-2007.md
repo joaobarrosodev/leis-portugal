@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,23 +84,23 @@ validation:
 
 # Deliberação n.º 833/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Março de 2007, foi autorizada a acumulação de funções privadas aos seguintes funcionários do quadro de pessoal do Hospital José Joaquim Fernandes, Beja:
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Março de 2007, foi autorizada a acumulação de funções privadas aos seguintes funcionários do quadro de pessoal do Hospital José [nome], Beja:
 
-Ana Maria Neves Martins Luís, enfermeira especialista, no Centro Paroquial de Ervidel.
+[nome], enfermeira especialista, no Centro Paroquial de Ervidel.
 
-Vanda Maria Sousa Seromenho, enfermeira graduada, na ALENTO.
+[nome], enfermeira graduada, na ALENTO.
 
-Mariana José Borrelfo Galado Valente, enfermeira graduada em profissão liberal, na área de formação profissional.
+[nome], enfermeira graduada em profissão liberal, na área de formação profissional.
 
-Maria da Conceição Graça Monteiro Louro Hilário, enfermeira graduada em profissão liberal, como empresária agrícola.
+[nome], enfermeira graduada em profissão liberal, como empresária agrícola.
 
-Paula Cristina Sacramento Bentes, enfermeira graduada, na SOMINCOR - Sociedade Mineira de Neves Corvo, S. A.
+[nome], enfermeira graduada, na SOMINCOR - Sociedade Mineira de [nome], S. A.
 
-Maria Antónia Mendes Soares Rodrigues, técnica de 1.ª classe de terapia da fala, no Centro de Paralisia Cerebral de Beja.
+[nome], técnica de 1.ª classe de terapia da fala, no Centro de Paralisia Cerebral de Beja.
 
-Maria José Soledade Camões Fialho, técnica de 1.ª classe de secretária-recepcionista, na CARDIBEJA.
+[nome], técnica de 1.ª classe de secretária-recepcionista, na CARDIBEJA.
 
-Elisabete Conceição Paias Pilrito, técnica de 1.ª classe de secretária de serviços de saúde, na CARDIBEJA.
+[nome], técnica de 1.ª classe de secretária de serviços de saúde, na CARDIBEJA.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

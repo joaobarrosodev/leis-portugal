@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ A vias de circulação automóvel e pedonal na área do projecto urbano PPMS-PUQ
 
 1 - A Estrada dos Marmeleiros, integrada na Rede de Distribuição Principal, sendo considerada de nível 2 na hierarquia da Estrutura Viária do Concelho. Serve de ligação entre o centro da cidade e a freguesia do Monte
 
-2 - A Rua da Levada de Santa Luzia, integrada na Rede de Proximidade, sendo considerada de nível 4 na hierarquia da Estrutura Viária do Concelho. Liga transversalmente a o vale da Ribeira de Santa Luzia ao vale da Ribeira de João Gomes numa cota alta, sobranceira à cidade.
+2 - A Rua da Levada de Santa Luzia, integrada na Rede de Proximidade, sendo considerada de nível 4 na hierarquia da Estrutura Viária do Concelho. Liga transversalmente a o vale da Ribeira de Santa Luzia ao vale da Ribeira de [nome] numa cota alta, sobranceira à cidade.
 
 3 - O Caminho dos Saltos, integrado na Rede de Proximidade, sendo considerada de nível 4 na hierarquia da Estrutura Viária do Concelho. È um troço da antiga ligação entre o centro da cidade e o Monte, antes da existência da Estrada dos Marmeleiros.
 

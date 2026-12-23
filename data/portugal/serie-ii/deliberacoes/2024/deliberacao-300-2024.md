@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:854546323:por
 title: Deliberação n.º 300/2024
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Cristina Maria Delgado Gomes Caetano no cargo de diretora dos Serviços
-  de Cultura.
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora dos Serviços de Cultura.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ Considerando que, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 
 
 Atendendo a que foi entregue o relatório de demonstração das atividades prosseguidas e verificando-se que os objetivos definidos foram devidamente cumpridos;
 
-Torna-se público que o Conselho Diretivo deste Instituto deliberou, na sua reunião de 26 de janeiro de 2024, proceder à renovação da comissão de serviço, pelo período de três anos, da licenciada Cristina Maria Delgado Gomes Caetano, técnica superior do mapa de pessoal deste Instituto, no cargo de Diretora de Serviços de Cultura, com efeitos a 24 de fevereiro de 2024.
+Torna-se público que o Conselho Diretivo deste Instituto deliberou, na sua reunião de 26 de janeiro de 2024, proceder à renovação da comissão de serviço, pelo período de três anos, da licenciada [nome], técnica superior do mapa de pessoal deste Instituto, no cargo de Diretora de Serviços de Cultura, com efeitos a 24 de fevereiro de 2024.
 
 12 de fevereiro de 2024. - A Presidente do Conselho Diretivo, Ana Fernandes.
 

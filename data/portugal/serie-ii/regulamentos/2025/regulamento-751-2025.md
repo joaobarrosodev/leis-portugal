@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Regulamento da Feira Medieval de Silves
 
 Preâmbulo
 
-A Feira Medieval de Silves constitui um evento cultural da responsabilidade do Município de Silves, que ocorre anualmente, com o propósito de proporcionar a todos aqueles que vivem na cidade de Silves ou que simplesmente a visitem, desde os mais jovens aos mais idosos, uma visão do que ela terá sido outrora e da sua importância incontornável na história do Gharb Al-Andalus, para além de promover o território municipal e potenciar o turismo, apresentando Silves como um destino diferenciador pela sua história e património, numa região onde o turismo de sol e praia tem predominado.
+A Feira Medieval de Silves constitui um evento cultural da responsabilidade do Município de Silves, que ocorre anualmente, com o propósito de proporcionar a todos aqueles que vivem na cidade de Silves ou que simplesmente a visitem, desde os mais jovens aos mais idosos, uma visão do que ela terá sido outrora e da sua importância incontornável na história do [nome], para além de promover o território municipal e potenciar o turismo, apresentando Silves como um destino diferenciador pela sua história e património, numa região onde o turismo de sol e praia tem predominado.
 
 O historial do certame, a dimensão alcançada, o prestígio granjeado e o seu impacto social, cultural e económico, fazem da Feira Medieval de Silves uma referência incontornável a nível nacional em eventos desta natureza, e, consequentemente, um instrumento de promoção turística e cultural do concelho de Silves a nível regional, nacional e internacional, mediante a divulgação da sua história e património, e de dinamização da economia local.
 
@@ -964,7 +966,7 @@ Por conseguinte, conclui-se que a determinação dos valores das taxas da Feira 
 
 2 - Fundamentação de Isenções e Redução de Taxas da Feira Medieval de Silves
 
-A Feira Medieval de Silves constitui um evento cultural da responsabilidade do Município de Silves, que ocorre anualmente, com o propósito de proporcionar a todos aqueles que vivem na cidade de Silves ou que simplesmente a visitem, desde os mais jovens aos mais idosos, uma visão do que ela terá sido outrora e da sua importância incontornável na história do Gharb Al-Andalus, para além de promover o território municipal e potenciar o turismo, apresentando Silves como um destino diferenciador pela sua história e património, numa região onde o turismo de sol e praia tem predominado.
+A Feira Medieval de Silves constitui um evento cultural da responsabilidade do Município de Silves, que ocorre anualmente, com o propósito de proporcionar a todos aqueles que vivem na cidade de Silves ou que simplesmente a visitem, desde os mais jovens aos mais idosos, uma visão do que ela terá sido outrora e da sua importância incontornável na história do [nome], para além de promover o território municipal e potenciar o turismo, apresentando Silves como um destino diferenciador pela sua história e património, numa região onde o turismo de sol e praia tem predominado.
 
 O historial do certame, a dimensão alcançada, o prestígio granjeado e o seu impacto social, cultural e económico, fazem da Feira Medieval de Silves uma referência a nível nacional em eventos desta natureza, e, consequentemente, um instrumento de promoção turística e cultural do concelho de Silves a nível regional, nacional e internacional, mediante a divulgação da sua história e património, e de dinamização da economia local.
 

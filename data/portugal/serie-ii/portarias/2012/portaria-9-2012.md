@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2630101:por
 title: Portaria n.º 9/2012
 short_title: null
-summary: Passagem à situação de reforma do CAP TMMEL RES-QPfe 031804-D, António Emitério Correia Ratinho
+summary: Passagem à situação de reforma do CAP TMMEL RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais TMMEL
 
-CAPTMMEL RES-QPfe031804-D António Emitério Correia Ratinho - MOB
+CAPTMMEL RES-QPfe031804-D [nome] - MOB
 
 Conta esta situação desde 31 de dezembro de 2011.
 
 Transita para o ARQC desde a mesma data.
 
-2 de janeiro de 2012. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor Interino, José Alberto Fangueiro da Mata, COR/PILAV.
+2 de janeiro de 2012. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor Interino, [nome], COR/PILAV.
 
 205617491

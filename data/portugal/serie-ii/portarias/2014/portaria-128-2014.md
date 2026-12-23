@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2138467:por
 title: Portaria n.º 128/2014
 short_title: null
-summary: Passagem à situação de reforma do COR MED RES-QPfe 018584-B, Fernando Alberto Mendonça Costa da Cruz
+summary: Passagem à situação de reforma do COR MED RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 1 - Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado passe à situação de reforma, nos termos da alínea a) do n.º 1 do Artigo 159.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30 de agosto e pelo Decreto-Lei n.º 166/05, de 23 de setembro, tendo em consideração as disposições transitórias previstas no Artigo 3.º do último diploma e a norma interpretativa estatuída no Artigo 2 do Decreto-Lei n.º 239/06, de 22 de dezembro:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-CORMED RES-QPfe 018584-B Fernando Alberto Mendonça Costa da Cruz - MOB.
+CORMED RES-QPfe [número] [nome] - MOB.
 
 2 - Conta esta situação desde 25 de janeiro de 2014.
 
 3 - Transita para o ARQC desde a mesma data.
 
-27 de janeiro de 2014. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+27 de janeiro de 2014. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207603992

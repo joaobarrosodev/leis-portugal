@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 932/2003
 
-Deliberação n.º 932/2003. - Acta n.º 14. - Aos 21 dias de Julho de 2000, pelas 10 horas e 30 minutos, na Avenida dos Aliados, 133, 3.º, Porto, reuniu, na sua sede social, a assembleia geral da sociedade Metro do Porto, S. A., pessoa colectiva n.º 503278602, registada na Conservatória do Registo Comercial do Porto sob o n.º 51 498, com o capital social de 1 000 000 000$, em segunda sessão da assembleia geral iniciada em 7 de Julho de 2000, na sequência da suspensão dos trabalhos ali deliberada.
+Deliberação n.º 932/2003. - Acta n.º 14. - Aos 21 dias de Julho de 2000, pelas 10 horas e 30 minutos, na Avenida [morada], Porto, reuniu, na sua sede social, a assembleia geral da sociedade Metro do Porto, S. A., pessoa colectiva n.º 503278602, registada na Conservatória do Registo Comercial do Porto sob o n.º 51 498, com o capital social de 1 000 000 000$, em segunda sessão da assembleia geral iniciada em 7 de Julho de 2000, na sequência da suspensão dos trabalhos ali deliberada.
 
 [...]
 
@@ -94,13 +96,13 @@ Foi, então, submetida à votação e aprovada pela unanimidade dos presentes a 
 
 Conselho de administração
 
-Presidente - Prof. José Vieira de Carvalho, presidente da junta metropolitana do Porto.
+Presidente - Prof. [nome], presidente da junta metropolitana do Porto.
 
 Vogais:
 
-Prof. Manuel de Oliveira Marques.
+Prof. [nome].
 
-Dr. Alberto Fernando de Paiva Amorim Pereira.
+Dr. [nome].
 
 Major Valentim dos Santos Loureiro, presidente da Câmara Municipal de Gondomar.
 
@@ -110,7 +112,7 @@ Dr. Manuel José de Faria Seabra Monteiro, presidente da Câmara Municipal de Ma
 
 Mais se deliberou por unanimidade - apesar de inicialmente ter havido insistências no sentido de ser encontrado desde já o 7.º elemento a integrar o conselho de administração - que o mesmo será designado em momento ulterior, vindo a completar o conselho.
 
-O administrador ora eleito, Doutor Alberto Fernando de Paiva Amorim Pereira, explicou aos presentes as circunstâncias concretas em que se encontra no domínio da actividade profissional, nomeadamente as que se prendem com os seus deveres de patrocínio enquanto advogado e a sua participação nos seguintes órgãos sociais:
+O administrador ora eleito, Doutor [nome], explicou aos presentes as circunstâncias concretas em que se encontra no domínio da actividade profissional, nomeadamente as que se prendem com os seus deveres de patrocínio enquanto advogado e a sua participação nos seguintes órgãos sociais:
 
 Cervejas de Nampula, S. A. R. L., com sede em Nampula, Moçambique, presidente da mesa da assembleia geral;
 
@@ -122,7 +124,7 @@ CICER - Cervejas da Guiné Bissau, S. A. R. L., com sede em Alto Bandim/Bissau, 
 
 M. P. Portfolio - Sociedade Gestora de Patrimónios, S. A., com sede na Rua da Saudade, 132, 8.º, Porto, presidente da mesa da assembleia geral;
 
-Fábrica Jerónimo Pereira Campos, Filhos, S. A., com sede em Viana do Castelo, presidente da mesa da assembleia geral;
+Fábrica [nome], Filhos, S. A., com sede em Viana do Castelo, presidente da mesa da assembleia geral;
 
 Banco Totta & Açores, S. A., com sede na Rua do Ouro, Lisboa, vice-presidente da mesa da assembleia geral;
 
@@ -134,4 +136,4 @@ Os accionistas presentes tomaram conhecimento e acolheram favoravelmente a expli
 
 Por nada mais haver a tratar, o Sr. Presidente da Mesa da Assembleia Geral deu por encerrada a sessão, da qual foi lavrada a presente acta, que vai assinada por ele mesmo e pelo secretário.
 
-21 de Julho de 2000. - Mário Hermenegildo Moreira de Almeida - José Macedo Vieira.
+21 de Julho de 2000. - [nome] - [nome].

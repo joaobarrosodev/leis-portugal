@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,18 +160,18 @@ c) O requerimento deverá ser acompanhado dos seguintes documentos:
 
 9 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem de Bissaya Barreto:
 
-Presidente - Maria da Graça Campos de Oliveira Branco, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Fernando Manuel Dias Henriques, professor-adjunto.
+[nome], professor-adjunto.
 
-Maria Paula Assis de Almeida Cordeiro, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-António José Pinto de Morais, professor-adjunto.
+[nome], professor-adjunto.
 
-Virgílio da Cruz Conceição, professor-adjunto.
+[nome], professor-adjunto.
 
 12 de Julho de 2001. - A Presidente do Conselho Directivo, Delmina dos Anjos Moreira.

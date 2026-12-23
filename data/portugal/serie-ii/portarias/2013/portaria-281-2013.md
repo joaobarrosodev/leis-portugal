@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 A Ponte da Carvalha, sobre a ribeira da Sertã, constitui a mais antiga ponte do concelho, destacando-se pelo seu harmonioso enquadramento paisagístico. Construída durante o domínio filipino, no início do século xvii, provavelmente em substituição de uma ponte anterior, é igualmente conhecida como Ponte Romana, Ponte Velha ou Ponte da Varge ou Várzea.
 
-Embora a estrutura original seja em granito, o seu restauro oitocentista foi realizado com pedras de xisto aproveitadas da Porta Celina do Castelo da Sertã, cujas ruínas foram desmanteladas na mesma época. O tabuleiro, em cavalete pouco pronunciado e pavimento em calçada de xisto, assenta sobre seis arcos redondos em alvenaria de pedra, reforçados por cinco talha-mares triangulares a jusante. Está atualmente limitada a travessias pedonais.
+Embora a estrutura original seja em granito, o seu restauro oitocentista foi realizado com pedras de xisto aproveitadas da Porta [nome], cujas ruínas foram desmanteladas na mesma época. O tabuleiro, em cavalete pouco pronunciado e pavimento em calçada de xisto, assenta sobre seis arcos redondos em alvenaria de pedra, reforçados por cinco talha-mares triangulares a jusante. Está atualmente limitada a travessias pedonais.
 
 A classificação da Ponte da Carvalha reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

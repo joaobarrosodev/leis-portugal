@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 166, 
 
 «[...]
 
-Licenciada Iva Carina Pinto Vieira da Rocha, Procuradora da República, auxiliar em Aveiro - TAF, colocada em Lisboa - TTRIB/TAC, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar em Aveiro - TAF, colocada em Lisboa - TTRIB/TAC, auxiliar;
 
-Licenciado Luís Pedro Figueira Lourenço Fresta, Procurador da República, efetivo na comarca de Lisboa, colocado em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
+Licenciado [nome], Procurador da República, efetivo na comarca de Lisboa, colocado em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
 
-Licenciado Rosário Gil Monteiro de Óscar Ferreira, Procuradora da República, auxiliar na comarca de Lisboa, colocado em Lisboa - Instrução Criminal - DIAP, comarca de Lisboa, auxiliar;
+Licenciado [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocado em Lisboa - Instrução Criminal - DIAP, comarca de Lisboa, auxiliar;
 
 [...]»
 
@@ -102,9 +104,9 @@ deve ler-se:
 
 «[...]
 
-Licenciada Iva Carina Pinto Vieira da Rocha, Procuradora da República, auxiliar em Aveiro - TAF, colocada em Lisboa - TTRIB/TAC, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar em Aveiro - TAF, colocada em Lisboa - TTRIB/TAC, auxiliar;
 
-Licenciado Rosário Gil Monteiro de Óscar Ferreira, Procuradora da República, auxiliar na comarca de Lisboa, colocado em Lisboa - Instrução Criminal - DIAP, comarca de Lisboa, auxiliar;
+Licenciado [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocado em Lisboa - Instrução Criminal - DIAP, comarca de Lisboa, auxiliar;
 
 [...]»
 
@@ -112,11 +114,11 @@ Onde se lê:
 
 «[...]
 
-Licenciada Joana Maria Piloto da Silva, Procuradora da República, auxiliar na comarca de Lisboa, colocada em Póvoa de Varzim - Central Cível - Local Cível, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocada em Póvoa de Varzim - Central Cível - Local Cível, comarca do Porto, auxiliar;
 
-Licenciada Sara da Conceição Caiado Lopes Sá Fernandes, Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
 
-Licenciado Tiago Manuel Costa de Matos Franco, Procurador da República, auxiliar na comarca de Lisboa Oeste, colocado em Oeiras - Local Criminal - DIAP, comarca de Lisboa Oeste, efetivo, em comissão de serviço no DCIAP;
+Licenciado [nome], Procurador da República, auxiliar na comarca de Lisboa Oeste, colocado em Oeiras - Local Criminal - DIAP, comarca de Lisboa Oeste, efetivo, em comissão de serviço no DCIAP;
 
 [...]»
 
@@ -124,9 +126,9 @@ deve ler-se:
 
 «[...]
 
-Licenciada Joana Maria Piloto da Silva, Procuradora da República, auxiliar na comarca de Lisboa, colocada em Póvoa de Varzim - Central Cível - Local Cível, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocada em Póvoa de Varzim - Central Cível - Local Cível, comarca do Porto, auxiliar;
 
-Licenciado Tiago Manuel Costa de Matos Franco, Procurador da República, auxiliar na comarca de Lisboa Oeste, colocado em Oeiras - Local Criminal - DIAP, comarca de Lisboa Oeste, efetivo, em comissão de serviço no DCIAP;
+Licenciado [nome], Procurador da República, auxiliar na comarca de Lisboa Oeste, colocado em Oeiras - Local Criminal - DIAP, comarca de Lisboa Oeste, efetivo, em comissão de serviço no DCIAP;
 
 [...]»
 
@@ -134,15 +136,15 @@ Onde se lê:
 
 «[...]
 
-Licenciado Tito Alexandre Hungria dos Santos Nascimento, Procurador da República, auxiliar em Lisboa - QC, colocado em Lisboa - QC, auxiliar;
+Licenciado [nome], Procurador da República, auxiliar em Lisboa - QC, colocado em Lisboa - QC, auxiliar;
 
-Licenciada Ana Margarida Godinho da Silva, Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - TTRIB/TAC, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - TTRIB/TAC, auxiliar;
 
-Licenciada Maria de Fátima da Silva Costa, Procuradora da República, auxiliar na comarca do Porto, colocada na Maia - Local Criminal - Local Cível - DIAP, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca do Porto, colocada na Maia - Local Criminal - Local Cível - DIAP, comarca do Porto, auxiliar;
 
-Licenciada Lídia Raquel Nunes Ferreira Dionísio, Procuradora da República, efetiva na comarca de Lisboa Norte, colocada em Vila Franca de Xira - Família e Menores - Local Cível, comarca de Lisboa Norte, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa Norte, colocada em Vila Franca de Xira - Família e Menores - Local Cível, comarca de Lisboa Norte, auxiliar;
 
-Licenciada Cláudia Alexandra Teixeira Ferreira de Brito, Procuradora da República, efetiva na comarca de Braga, colocada em Vila Nova de Gaia - Local Criminal - DIAP, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Braga, colocada em Vila Nova de Gaia - Local Criminal - DIAP, comarca do Porto, auxiliar;
 
 [...]»
 
@@ -150,19 +152,19 @@ deve ler-se:
 
 «[...]
 
-Licenciado Tito Alexandre Hungria dos Santos Nascimento, Procurador da República, auxiliar em Lisboa - QC, colocado em Lisboa - QC, auxiliar;
+Licenciado [nome], Procurador da República, auxiliar em Lisboa - QC, colocado em Lisboa - QC, auxiliar;
 
-Licenciado Luís Pedro Figueira Lourenço Fresta, Procurador da República, efetivo na comarca de Lisboa, colocado em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
+Licenciado [nome], Procurador da República, efetivo na comarca de Lisboa, colocado em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
 
-Licenciada Ana Margarida Godinho da Silva, Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - TTRIB/TAC, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - TTRIB/TAC, auxiliar;
 
-Licenciada Maria de Fátima da Silva Costa, Procuradora da República, auxiliar na comarca do Porto, colocada na Maia - Local Criminal - Local Cível - DIAP, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca do Porto, colocada na Maia - Local Criminal - Local Cível - DIAP, comarca do Porto, auxiliar;
 
-Licenciada Lídia Raquel Nunes Ferreira Dionísio, Procuradora da República, efetiva na comarca de Lisboa Norte, colocada em Vila Franca de Xira - Família e Menores - Local Cível, comarca de Lisboa Norte, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa Norte, colocada em Vila Franca de Xira - Família e Menores - Local Cível, comarca de Lisboa Norte, auxiliar;
 
-Licenciada Sara da Conceição Caiado Lopes Sá Fernandes, Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa, colocada em Lisboa - Central Criminal - Militares, comarca de Lisboa, auxiliar;
 
-Licenciada Cláudia Alexandra Teixeira Ferreira de Brito, Procuradora da República, efetiva na comarca de Braga, colocada em Vila Nova de Gaia - Local Criminal - DIAP, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Braga, colocada em Vila Nova de Gaia - Local Criminal - DIAP, comarca do Porto, auxiliar;
 
 [...]»
 
@@ -170,7 +172,7 @@ Onde se lê:
 
 «[...]
 
-Licenciada Sara Freitas de Sá Lalanda Grácio, Procuradora da República, efetiva na comarca de Lisboa Oeste, colocada em Lisboa - Local Criminal - Pequena Criminalidade, comarca de Lisboa, efetiva, em comissão de serviço na SEIVD de Lisboa - NAP;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa Oeste, colocada em Lisboa - Local Criminal - Pequena Criminalidade, comarca de Lisboa, efetiva, em comissão de serviço na SEIVD de Lisboa - NAP;
 
 [...]»
 
@@ -178,7 +180,7 @@ deve ler-se:
 
 «[...]
 
-Licenciada Sara Freitas de Sá Lalanda Grácio, Procuradora da República, efetiva na comarca de Lisboa Oeste, colocada em Lisboa - Local Criminal - Pequena Criminalidade, comarca de Lisboa, efetiva;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Lisboa Oeste, colocada em Lisboa - Local Criminal - Pequena Criminalidade, comarca de Lisboa, efetiva;
 
 [...]»
 
@@ -186,7 +188,7 @@ Onde se lê:
 
 «[...]
 
-Licenciada Liliana Luísa Ivo Martins, Procuradora da República, efetiva na comarca de Faro, colocada em Torres Vedras - Local Cível - Local Criminal - DIAP, comarca de Lisboa Norte, efetiva, em comissão de serviço na SEIVD do Seixal - NAP;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Faro, colocada em Torres Vedras - Local Cível - Local Criminal - DIAP, comarca de Lisboa Norte, efetiva, em comissão de serviço na SEIVD do Seixal - NAP;
 
 [...]»
 
@@ -194,7 +196,7 @@ deve ler-se:
 
 «[...]
 
-Licenciada Liliana Luísa Ivo Martins, Procuradora da República, efetiva na comarca de Faro, colocada em Torres Vedras - Local Cível - Local Criminal - DIAP, comarca de Lisboa Norte, efetiva;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Faro, colocada em Torres Vedras - Local Cível - Local Criminal - DIAP, comarca de Lisboa Norte, efetiva;
 
 [...]»
 
@@ -202,7 +204,7 @@ Onde se lê:
 
 «[...]
 
-Licenciada Inês Soares de Castro, Procuradora da República, auxiliar na comarca de Beja, colocada em Évora - Local Cível - Local Criminal - DIAP, comarca de Évora, efetiva, em comissão de serviço na SEIVD do Seixal - NAP;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Beja, colocada em Évora - Local Cível - Local Criminal - DIAP, comarca de Évora, efetiva, em comissão de serviço na SEIVD do Seixal - NAP;
 
 [...]»
 
@@ -210,7 +212,7 @@ deve ler-se:
 
 «[...]
 
-Licenciada Inês Soares de Castro, Procuradora da República, auxiliar na comarca de Beja, colocada em Évora - Local Cível - Local Criminal - DIAP, comarca de Évora, efetiva;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Beja, colocada em Évora - Local Cível - Local Criminal - DIAP, comarca de Évora, efetiva;
 
 [...]»
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201394397:por
 title: Deliberação n.º 1034/2022
 short_title: null
-summary: Torna público que Lucília da Silva Correia concluiu com sucesso o período experimental
+summary: Torna público que [nome] concluiu com sucesso o período experimental
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Conclusão com sucesso do período experimental
 
 Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que concluiu com sucesso o período experimental, conforme descrição abaixo e cuja classificação final homologuei em 18 julho, no âmbito do procedimento concursal comum [Aviso n.º 9890/2021](https://diariodarepublica.pt/dr/detalhe/aviso/9890-2021-164090083), de 26 de maio, na carreira e categoria de técnico superior do mapa de pessoal do Alto Comissariado para as Migrações, I. P.:
 
-Lucília da Silva Correia - 17 valores.
+[nome] - 17 valores.
 
 08-09-2022. - O Vogal do Conselho Diretivo, José Reis.
 

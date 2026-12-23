@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 41/2009
 
 Nos números do Diário da República a seguir indicados devem ser consideradas as seguintes rectificações:
 
-Por ter saído com inexactidão o aviso n.º 1181/2007, publicado no Diário da República, 2.ª série, n.º 18, de 25 de Janeiro de 2007, rectifica-se que, a p. 2 079, onde se lê «Vítor José Pereira Augusto, professora,» deve ler-se «Vítor José Pereira Augusto, professor,».
+Por ter saído com inexactidão o aviso n.º 1181/2007, publicado no Diário da República, 2.ª série, n.º 18, de 25 de Janeiro de 2007, rectifica-se que, a p. 2 079, onde se lê «[nome], professora,» deve ler-se «[nome], professor,».
 
-Por ter saído com inexactidão o aviso n.º 26 532/2008, publicado no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, rectifica-se que, a p. 45 606, onde se lê «Humberto Pedroso Martins, técnico da administração tributária, nível 1,» deve ler-se «Humberto Pedroso Martins, técnico da administração tributária, nível 2,»; e, a p. 45 611, onde se lê «Maria Rosário Abrantes Silva Fernandes, auxiliar de laboratório,» deve ler-se «Maria Rosário Abrantes Silva Fernandes, chefe de secção,».
+Por ter saído com inexactidão o aviso n.º 26 532/2008, publicado no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, rectifica-se que, a p. 45 606, onde se lê «[nome], técnico da administração tributária, nível 1,» deve ler-se «[nome], técnico da administração tributária, nível 2,»; e, a p. 45 611, onde se lê «[nome], auxiliar de laboratório,» deve ler-se «[nome], chefe de secção,».
 
 30 de Dezembro de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

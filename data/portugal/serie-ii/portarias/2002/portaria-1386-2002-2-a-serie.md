@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,27 +106,27 @@ Alferes:
 
 Oficiais RHL RC:
 
-ASPOF RHL-OFI 129996 E, Ana Rita Brito dos Santos e Silva - GCEMFA.
+[nome] [número] E, [nome] - GCEMFA.
 
-ASPOF RHL-OFI 130005 K, Jorge Manuel Barroso Patrão - BA 1.
+[nome] [número] K, [nome] - BA 1.
 
-ASPOF RHL-OFI 130003 C, Alexandre Miguel Fazendas Borges Leite - CLAFA.
+[nome] [número] C, [nome] - CLAFA.
 
-ASPOF RHL-OFI 129999 K, Raul do Carmo Cabral Gonçalves Ribeiro - CRM.
+[nome] [número] K, [nome] - CRM.
 
-ASPOF RHL-OFI 130004 A, Anabela Pereira Brandão - GCEMFA.
+[nome] [número] A, [nome] - GCEMFA.
 
-ASPOF RHL-OFI 129997 C, Nuno Filipe Batista de Lima Figueiredo Ribeiro - GCEMFA.
+[nome] [número] C, [nome] - GCEMFA.
 
-ASPOF RHL-OFI 129998 A, Carina Garcia de Almeida - CRM.
+[nome] [número] A, [nome] - CRM.
 
-ASPOF RHL-OFI 129993 L, Sónia Cristina Magalhães Matos - SJD.
+[nome] [número] L, [nome] - SJD.
 
-ASPOF RHL-OFI 130026 B, Vanda Manuela Guerreiro Nogueira Aires Relvas - CZAA.
+[nome] [número] B, [nome] - CZAA.
 
-ASPOF RHL-OFI 129994 J, Rita Susana Resende Vieira Cruz Coelho - CRM.
+[nome] [número] J, [nome] - CRM.
 
-ASPOF RHL-OFI 129995 G, Pedro Miguel Lopes Camilo - AT 1.
+[nome] [número] G, [nome] - AT 1.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Novembro de 2001.
 

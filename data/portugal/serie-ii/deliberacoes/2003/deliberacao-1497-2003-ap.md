@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,34 +90,34 @@ Ratificados os contratos de trabalho a termo certo, celebrados pelo período de 
 
 Centro de Saúde de Águas Santas:
 
-Cristina Isabel Sousa Teixeira - início em 5 de Junho de 2003.
+[nome] - início em 5 de Junho de 2003.
 
 Centro de Saúde de Arcozelo:
 
-Maria Manuela Ferreira Guimarães - início em 2 de Junho de 2003.
+[nome] - início em 2 de Junho de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Carla Diamantina Sousa Osório - início em 28 de Abril de 2003.
+[nome] - início em 28 de Abril de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Conceição Coelho Buisson Fernandes Silva - início em 2 de Junho de 2003.
+[nome] - início em 2 de Junho de 2003.
 
-Centro de Saúde de Gondomar - RRE Sete Caminhos:
+Centro de Saúde de Gondomar - [nome]:
 
-Carla Isabel Neves Martins - início em 2 de Junho de 2003.
+[nome] - início em 2 de Junho de 2003.
 
-Fernanda Maria Santos Neves Oliveira - início em 2 de Junho de 2003.
+[nome] - início em 2 de Junho de 2003.
 
 Centro de Saúde de Paranhos:
 
-Chirstiane Alessandra Ramos Ferreira - início em 26 de Maio de 2003.
+[nome] - início em 26 de Maio de 2003.
 
-Paula Fernanda Moura Oliveira - início em 26 de Maio de 2003.
+[nome] - início em 26 de Maio de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Maria José Silva Augusto - início em 2 de Maio de 2003.
+[nome] - início em 2 de Maio de 2003.
 
 13 de Outubro de 2003. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

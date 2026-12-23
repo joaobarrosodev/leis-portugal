@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,17 +85,17 @@ validation:
 
 # Declaração n.º 6/2026/2
 
-Considerando a indisponibilidade manifestada pelo Doutor Fernando Manuel dos Santos Ramos, Professor Catedrático Aposentado do Departamento de Comunicação e Arte da Universidade de Aveiro, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri nomeado por despacho de 5 de dezembro de 2019, do concurso documental, de âmbito internacional, para recrutamento de um posto de trabalho de Professor Associado, na área disciplinar de Estudos Curriculares e Tecnologia Educativa do Instituto de Educação da Universidade do Minho, relativo ao Edital n.º 1532/2019, publicado no Diário da República, 2.ª série, n.º 239, de 20 de dezembro de 2019, o qual passa a ter a seguinte composição:
+Considerando a indisponibilidade manifestada pelo Doutor [nome], Professor Catedrático Aposentado do Departamento de Comunicação e Arte da Universidade de Aveiro, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri nomeado por despacho de 5 de dezembro de 2019, do concurso documental, de âmbito internacional, para recrutamento de um posto de trabalho de Professor Associado, na área disciplinar de Estudos Curriculares e Tecnologia Educativa do Instituto de Educação da Universidade do Minho, relativo ao Edital n.º 1532/2019, publicado no Diário da República, 2.ª série, n.º 239, de 20 de dezembro de 2019, o qual passa a ter a seguinte composição:
 
-Doutora Ana Amélia Costa da Conceição Amorim Soares de Carvalho, Professora Catedrática na Faculdade de Psicologia e de Ciências da Educação da Universidade do Coimbra;
+Doutora [nome], Professora Catedrática na Faculdade de Psicologia e de Ciências da Educação da Universidade do Coimbra;
 
-Doutora Maria Amélia da Costa Lopes, Professora Catedrática do Departamento de Educação da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
+Doutora [nome], Professora Catedrática do Departamento de Educação da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
 
-Doutor José Augusto de Brito Pacheco, Professor Catedrático Aposentado do Departamento de Estudos Curriculares e Tecnologia Educativa, do Instituto de Educação da Universidade do Minho;
+Doutor [nome], Professor Catedrático Aposentado do Departamento de Estudos Curriculares e Tecnologia Educativa, do Instituto de Educação da Universidade do Minho;
 
-Doutor Fernando Ribeiro Gonçalves, Professor Catedrático Aposentado do Departamento de Ciências da Educação E Sociologia, da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve;
+Doutor [nome], Professor Catedrático Aposentado do Departamento de Ciências da Educação E Sociologia, da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve;
 
-Doutora Jesus Maria Sousa, Professora Catedrática Aposentada do Departamento de Ciências da Educação, da Faculdade de Ciências Sociais da Universidade da Madeira.
+[nome], Professora Catedrática Aposentada do Departamento de Ciências da Educação, da Faculdade de Ciências Sociais da Universidade da Madeira.
 
 16 de janeiro de 2026. - O Reitor da Universidade do Minho, Pedro Miguel Ferreira Martins Arezes.
 

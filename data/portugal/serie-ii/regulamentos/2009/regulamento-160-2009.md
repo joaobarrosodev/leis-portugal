@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 160/2009
 
-Nos termos e para os efeitos do disposto no artigo 118.º do CPA ([Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro), a Câmara Municipal da Guarda, deliberou na reunião ordinária de 28 de Janeiro de 2009, submeter a proposta do Projecto do Regulamento da Biblioteca Municipal Eduardo Lourenço da Guarda, e submetê-lo a apreciação pública, durante o período de 30 dias, a contar da data da publicação do projecto no Diário da República, para recolha de sugestões e através de editais afixados nos lugares do costume.
+Nos termos e para os efeitos do disposto no artigo 118.º do CPA ([Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro), a Câmara Municipal da Guarda, deliberou na reunião ordinária de 28 de Janeiro de 2009, submeter a proposta do Projecto do Regulamento da Biblioteca Municipal Eduardo [nome], e submetê-lo a apreciação pública, durante o período de 30 dias, a contar da data da publicação do projecto no Diário da República, para recolha de sugestões e através de editais afixados nos lugares do costume.
 
 Durante aquele período os interessados poderão formular por escrito as sugestões ou observações tidas por convenientes sobre este projecto de regulamento.
 
@@ -112,13 +114,13 @@ Regulamento
 
 ###### Artigo 1.º — Definição
 
-A Biblioteca Municipal Eduardo Lourenço é um serviço público, que tem como finalidade facilitar o acesso à informação, cultura, educação e lazer, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
+A Biblioteca Municipal Eduardo [nome] é um serviço público, que tem como finalidade facilitar o acesso à informação, cultura, educação e lazer, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
 
 ###### Artigo 2.º — Objectivos gerais
 
-1 - São objectivos gerais da Biblioteca Municipal Eduardo Lourenço contribuir para o pleno desenvolvimento de valores humanos fundamentais e o exercício dos direitos democráticos e de cidadania. Assim, proporciona o livre acesso à cultura e à informação a todos os munícipes, independentemente das suas idades, sexos, raças, níveis culturais, credos religiosos ou opções políticas. Para isso facilita o acesso da população ao uso de equipamentos de tecnologias de informação e comunicação, à consulta/leitura de livros, periódicos, documentos audiovisuais, multimédia e electrónicos, adquirindo-os, organizando-os e disponibilizando-os para, deste modo, dar resposta às necessidades de informação, cultura, lazer e educação permanente das pessoas, no pleno respeito pela diversidade de gostos e escolhas, segundo os princípios definidos pelo Manifesto da UNESCO para as Bibliotecas Públicas.
+1 - São objectivos gerais da Biblioteca Municipal Eduardo [nome] contribuir para o pleno desenvolvimento de valores humanos fundamentais e o exercício dos direitos democráticos e de cidadania. Assim, proporciona o livre acesso à cultura e à informação a todos os munícipes, independentemente das suas idades, sexos, raças, níveis culturais, credos religiosos ou opções políticas. Para isso facilita o acesso da população ao uso de equipamentos de tecnologias de informação e comunicação, à consulta/leitura de livros, periódicos, documentos audiovisuais, multimédia e electrónicos, adquirindo-os, organizando-os e disponibilizando-os para, deste modo, dar resposta às necessidades de informação, cultura, lazer e educação permanente das pessoas, no pleno respeito pela diversidade de gostos e escolhas, segundo os princípios definidos pelo Manifesto da UNESCO para as Bibliotecas Públicas.
 
-2 - Para atingir estes objectivos são atribuídas à Biblioteca Municipal Eduardo Lourenço as seguintes funções:
+2 - Para atingir estes objectivos são atribuídas à Biblioteca Municipal Eduardo [nome] as seguintes funções:
 
 a) Difundir informação útil e actualizada, em diversos suportes, recorrendo à utilização das novas tecnologias;
 
@@ -142,7 +144,7 @@ j) Respeitar os princípios do Manifesto da UNESCO para a Leitura Pública.
 
 ###### Artigo 3.º — Actividades
 
-Com vista à concretização dos seus objectivos gerais, a Biblioteca Municipal Eduardo Lourenço, também designada neste documento por BMEL, desenvolverá diversas actividades preferencialmente integradas nestes objectivos, podendo no entanto abrir os seus espaços a outras desde que não concorrentes com as seguintes:
+Com vista à concretização dos seus objectivos gerais, a Biblioteca Municipal Eduardo [nome], também designada neste documento por BMEL, desenvolverá diversas actividades preferencialmente integradas nestes objectivos, podendo no entanto abrir os seus espaços a outras desde que não concorrentes com as seguintes:
 
 a) Actualização permanente dos recursos informativos e tecnológicos, bem como do fundo documental, de forma a que possam satisfazer as necessidades e expectativas dos utilizadores;
 
@@ -164,7 +166,7 @@ Acesso público
 
 a) Átrio - zona de recepção e acolhimento por excelência, onde se concentra todo o movimento de entrada e saída do edifício. É dotado de um balcão de atendimento onde, para além de funcionar o Serviço de Informação e Referência, se centra o serviço de Empréstimo Domiciliário da BMEL. Disponibiliza ainda um espaço informal de leitura com sofás e mesas de apoio e ainda espaço para pequenas exposições temáticas;
 
-b) Sala de Adultos com o nome "Nau de Ícaro" - espaço dotado de livros, publicações periódicas e computadores para consulta de CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos e CD's, e ainda sistema de som para audição de música, com uso de auscultadores. Esta sala tem uma zona destinada ao fundo bibliográfico oferecido pelo Professor Doutor Eduardo Lourenço;
+b) Sala de Adultos com o nome "[nome]" - espaço dotado de livros, publicações periódicas e computadores para consulta de CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos e CD's, e ainda sistema de som para audição de música, com uso de auscultadores. Esta sala tem uma zona destinada ao fundo bibliográfico oferecido pelo Professor Doutor [nome];
 
 c) Sala Infanto-Juvenil com o nome "Nós como futuro" - espaço dotado de bibliografia, publicações periódicas, computadores para consulta de CD's, CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos, e equipamento apropriado à idade, com especial atenção para a Sala do Conto destinada a actividades de animação da leitura;
 
@@ -222,7 +224,7 @@ d) A informação sobre as existências do fundo documental da Biblioteca (livro
 
 e) Os documentos estão dispostos nas estantes por assuntos, segundo a CDU - Classificação Decimal Universal;
 
-f) As etiquetas com a CDU - Classificação Decimal Universal têm uma barra colorida de acordo com as 9 classes: 0 Generalidades - azul claro, 1 Filosofia - salmão, 2 Religião - violeta, 3 Ciências Sociais - amarelo, 5 Ciências Exactas - verde claro, 6 Medicina e Ciências aplicadas - cinza, 7 Artes e Desporto - rosa, 8 Literatura e Linguística - azul escuro, 9 História e Geografia - cor de laranja e ainda o Fundo Eduardo Lourenço - verde escuro e o Fundo Local - vermelho;
+f) As etiquetas com a CDU - Classificação Decimal Universal têm uma barra colorida de acordo com as 9 classes: 0 Generalidades - azul claro, 1 Filosofia - salmão, 2 Religião - violeta, 3 Ciências Sociais - amarelo, 5 Ciências Exactas - verde claro, 6 Medicina e Ciências aplicadas - cinza, 7 Artes e Desporto - rosa, 8 Literatura e Linguística - azul escuro, 9 História e Geografia - cor de laranja e ainda o Fundo [nome] - verde escuro e o Fundo Local - vermelho;
 
 g) Os livros e outros documentos retirados das estantes para consulta, devem ser deixados sobre as mesas para posterior contagem estatística e arrumação;
 
@@ -272,7 +274,7 @@ e) Dependendo dos recursos disponíveis, nos casos reportados anteriormente e me
 
 f) São aceites devoluções de documentos por outros que não o utilizador requisitante, ainda que a este continue a caber a responsabilidade de tal acto, pressupondo-se que isso ocorre com o seu conhecimento e autorização;
 
-g) Estão disponíveis para empréstimo domiciliário todos os documentos, com excepção das obras de referência (dicionários, enciclopédias, etc.), publicações periódicas, obras raras ou em mau estado de conservação, Fundo Antigo, Fundo local, Fundo Eduardo Lourenço e outras obras devidamente identificadas com um sinal de cor vermelha junto à etiqueta da cota;
+g) Estão disponíveis para empréstimo domiciliário todos os documentos, com excepção das obras de referência (dicionários, enciclopédias, etc.), publicações periódicas, obras raras ou em mau estado de conservação, Fundo Antigo, Fundo local, Fundo [nome] e outras obras devidamente identificadas com um sinal de cor vermelha junto à etiqueta da cota;
 
 h) O leitor deverá consultar a base bibliográfica para saber se o documento que pretende requisitar está disponível para empréstimo ou se o seu estado é de leitura de presença ou acesso condicionado;
 
@@ -502,7 +504,7 @@ a) Sempre que usar informação retirada do CD-ROM ou da Internet, o utilizador 
 
 b) Cada utilizador é responsável por toda e qualquer actividade que seja efectuada com os recursos informáticos que lhe forem disponibilizados;
 
-c) A Biblioteca Municipal Eduardo Lourenço não se responsabiliza por eventuais infracções praticadas pelos utilizadores no acesso a sites da Internet.
+c) A Biblioteca Municipal Eduardo [nome] não se responsabiliza por eventuais infracções praticadas pelos utilizadores no acesso a sites da Internet.
 
 ###### Artigo 9.º — Penalizações por má utilização
 

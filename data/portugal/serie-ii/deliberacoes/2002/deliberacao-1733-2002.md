@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1733/2002
 
-Deliberação n.º 1733/2002. - Por deliberação do conselho directivo do Instituto de Solidariedade e Segurança Social de 17 de Outubro de 2002, foi anulado o despacho n.º 22 066/2002 (2.ª série), publicado no Diário da República, n.º 237, de 14 de Outubro de 2002, respeitante à transferência do técnico superior de 1.ª classe do quadro de pessoal da Administração Regional de Saúde do Alentejo Francisco Augusto Batista Chalaça para lugar idêntico do quadro de pessoal do ex-Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização do Tribunal de Contas.)
+Deliberação n.º 1733/2002. - Por deliberação do conselho directivo do Instituto de Solidariedade e Segurança Social de 17 de Outubro de 2002, foi anulado o despacho n.º 22 066/2002 (2.ª série), publicado no Diário da República, n.º 237, de 14 de Outubro de 2002, respeitante à transferência do técnico superior de 1.ª classe do quadro de pessoal da Administração Regional de Saúde do Alentejo [nome] para lugar idêntico do quadro de pessoal do ex-Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização do Tribunal de Contas.)
 
-3 de Dezembro de 2002. - A Adjunta do Administrador-Delegado Regional, Andreia Pires.
+3 de Dezembro de 2002. - A Adjunta do Administrador-Delegado Regional, [nome].

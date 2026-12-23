@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração n.º 170/2000 (2.ª série). - Torna-se público que, por despacho do Ministro da Justiça de 10 de Maio de 2000, ao abrigo do disposto nos artigos 14.º e 15.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, foi declarada a utilidade pública, com carácter de urgência, da expropriação de duas parcelas de terreno para a construção dos acessos e arranjos envolventes ao Palácio da Justiça de Matosinhos, conforme planta em anexo e a seguir identificadas:
 
-Parcela designada por zona 1 e 2 (ABCDEF), com a área de 874,25 m2, a destacar do prédio descrito na Conservatória do Registo Predial sob o n.º 1563 e inscrito na matriz predial da freguesia de Matosinhos sob o artigo 133, pertencente a herdeiros de Domingos dos Santos Conceição;
+Parcela designada por zona 1 e 2 (ABCDEF), com a área de 874,25 m2, a destacar do prédio descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz predial da freguesia de Matosinhos sob o artigo [número], pertencente a herdeiros de [nome];
 
-Parcela designada por zona 3 (CDFGHI), com a área de 1228,71 m2, a destacar do prédio descrito na Conservatória do Registo Predial sob o n.º 1401 e inscrito na matriz predial da freguesia de Matosinhos sob o artigo 121, pertencente a António Martins da Silva e Manuel Martins da Luz Silva.
+Parcela designada por zona 3 (CDFGHI), com a área de 1228,71 m2, a destacar do prédio descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz predial da freguesia de Matosinhos sob o artigo [número], pertencente a [nome].
 
 10 de Maio de 2000. - O Secretário-Geral, Luís Maria Vaz das Neves.
 

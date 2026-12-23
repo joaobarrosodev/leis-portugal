@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ validation:
 
 # Portaria n.º 740-EV/2012
 
-O Centro Comercial do Restelo, projetado pelo arquiteto Raul Chorão Ramalho, foi construído entre 1949 e 1956 por iniciativa camarária, destinando-se a suprir a falta de estabelecimentos comerciais no Bairro do Restelo, que desde o início dos anos 40 vinha crescendo com a construção de moradias unifamiliares de estética tradicionalista.
+O Centro Comercial do Restelo, projetado pelo arquiteto [nome], foi construído entre 1949 e 1956 por iniciativa camarária, destinando-se a suprir a falta de estabelecimentos comerciais no Bairro do Restelo, que desde o início dos anos 40 vinha crescendo com a construção de moradias unifamiliares de estética tradicionalista.
 
-Embora a construção de uma zona comercial estivesse prevista no plano do bairro, já existindo arruamentos a ela destinados, Chorão Ramalho quis romper com a tipologia e a estética demasiado conservadora das moradias. Apresentando-se como um projeto icónico do modernismo português, o primeiro centro comercial ao ar livre do país inicia um novo ciclo de produção arquitetónica no Bairro do Restelo. A sua notável inserção urbana revela a grande sensibilidade do arquiteto às questões de escala, equilíbrio e contextualização urbanística, cuidados que se refletem em todos os pormenores construtivos, com destaque para os largos passeios que acompanham as lojas. A conceção estrutural e volumétrica e a organização espacial dos quatro blocos construídos formam aqui um todo coerente e uniforme, com qualidade própria, e que responde de forma notável ao programa exigido e à relação com o sítio, embora assumindo uma linguagem arquitetónica contemporânea.
+Embora a construção de uma zona comercial estivesse prevista no plano do bairro, já existindo arruamentos a ela destinados, [nome] quis romper com a tipologia e a estética demasiado conservadora das moradias. Apresentando-se como um projeto icónico do modernismo português, o primeiro centro comercial ao ar livre do país inicia um novo ciclo de produção arquitetónica no Bairro do Restelo. A sua notável inserção urbana revela a grande sensibilidade do arquiteto às questões de escala, equilíbrio e contextualização urbanística, cuidados que se refletem em todos os pormenores construtivos, com destaque para os largos passeios que acompanham as lojas. A conceção estrutural e volumétrica e a organização espacial dos quatro blocos construídos formam aqui um todo coerente e uniforme, com qualidade própria, e que responde de forma notável ao programa exigido e à relação com o sítio, embora assumindo uma linguagem arquitetónica contemporânea.
 
-Constituído por dois blocos simétricos de cada lado da rua, delineando a frente urbana de um quarteirão, o Centro Comercial do Restelo conjuga os espaços de habitação dos pisos superiores com galerias comerciais abertas à circulação pedonal, ritmadas pela sucessão de pilares assentes em plataformas horizontais independentes do arruamento e separadas do passeio por placas ajardinadas. Estes espaços verdes, bem como os logradouros das habitações, mantêm uma certa continuidade com o resto do bairro, prolongando o conceito das moradias cercadas por pequenos jardins. A zona pedonal é animada pela decoração das fachadas ao nível das galerias, entregue a Querubim Lapa, que optou pela repetição alternada de dois tipos de azulejos de padrão verdes e castanhos, da Fábrica Viúva Lamego.
+Constituído por dois blocos simétricos de cada lado da rua, delineando a frente urbana de um quarteirão, o Centro Comercial do Restelo conjuga os espaços de habitação dos pisos superiores com galerias comerciais abertas à circulação pedonal, ritmadas pela sucessão de pilares assentes em plataformas horizontais independentes do arruamento e separadas do passeio por placas ajardinadas. Estes espaços verdes, bem como os logradouros das habitações, mantêm uma certa continuidade com o resto do bairro, prolongando o conceito das moradias cercadas por pequenos jardins. A zona pedonal é animada pela decoração das fachadas ao nível das galerias, entregue a [nome], que optou pela repetição alternada de dois tipos de azulejos de padrão verdes e castanhos, da Fábrica Viúva Lamego.
 
 O conjunto do Centro Comercial do Restelo é indubitavelmente uma das obras mais significativas do Movimento Moderno em Portugal, sendo o seu valor arquitetónico e urbanístico reconhecido como «caso de estudo» a nível nacional.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1348/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeados provisoriamente, precedidos de concurso, nos lugares de técnicos de radiologia de 2.ª classe da carreira técnica de diagnóstico e terapêutica do quadro de pessoal deste Centro:
 
-Luís Miguel Alves Ferreira.
+[nome].
 
-Nuno Manuel Félix Teixeira.
+[nome].
 
-Teresa Luísa Vila Real Ramalho Castro.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

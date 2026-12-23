@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1132/2005. - Por deliberação de 1 de Julho de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a equiparação a bolseiro para frequência do curso de pós-graduação em Enfermagem de Emergência, a tempo parcial, de 11 de Julho de 2005 a 3 de Março de 2006, à enfermeira graduada a seguir mencionada:
 
-Centro de Saúde de Celorico de Basto - Carla Maria Cunha Marinho. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Centro de Saúde de Celorico de Basto - [nome]. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 26 de Julho de 2005. - O Coordenador, José Agostinho Dias de Castro e Freitas.

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,69 +95,69 @@ Por portaria de 9 de Novembro de 2006 do tenente-general ajudante-general do Ex�
 
 Técnico de exploração de transmissões (TEXPTM)
 
-Alferes (12986491) Paulo Jorge Martins da Silva.
+Alferes ([número]) [nome].
 
 Técnico de manutenção de transmissões (TMANTM)
 
-Alferes (06866290) Sérgio Filipe Campos da Costa.
+Alferes ([número]) [nome].
 
 Técnico de manutenção de material (TMANMAT)
 
-Alferes (17049392) Pedro José Gago de Brito.
+Alferes ([número]) [nome].
 
-Alferes (00913492) Ricardo José Ribeiro Fernandes.
+Alferes ([número]) [nome].
 
-Alferes (20648093) Ana Cristina Barroso Cardoso F. Vestia.
+Alferes ([número]) [nome].
 
-Alferes (02753992) Miguel Nuno Tavares de Almeida Agostinho.
+Alferes ([número]) [nome].
 
-Alferes (04878089) José Augusto Pulido Catelas.
+Alferes ([número]) [nome].
 
 Técnico de pessoal e secretariado (TPESSECR)
 
-Alferes (16504991) Vítor Miguel Martins de Jesus.
+Alferes ([número]) [nome].
 
-Alferes (16575992) Jorge Manuel da Silva Ferreira.
+Alferes ([número]) [nome].
 
-Alferes (00050192) José António Saraiva Guimarães Carvalho.
+Alferes ([número]) [nome].
 
-Alferes (35434093) Bento Ragageles Paulino Dinis.
+Alferes ([número]) [nome].
 
-Alferes (01840989) António Manuel Cardoso Osório.
+Alferes ([número]) [nome].
 
-Alferes (15566690) António Joaquim Braz Cunha.
+Alferes ([número]) [nome].
 
-Alferes (03385992) Artur Manuel Trindade Mimoso.
+Alferes ([número]) [nome].
 
-Alferes (00424291) Eduardo Vital da Cunha Vilarinho.
+Alferes ([número]) [nome].
 
-Alferes (01862291) Paulo Jorge Henriques Figueira.
+Alferes ([número]) [nome].
 
-Alferes (04978193) Paula Cristina Gonçalves Branco.
+Alferes ([número]) [nome].
 
-Alferes (01048789) José António Reis Costa.
+Alferes ([número]) [nome].
 
-Alferes (03988791) David José Valente Ramos Silva.
+Alferes ([número]) [nome].
 
-Alferes (05662790) Cármen Dolores Faria Santos.
+Alferes ([número]) [nome].
 
-Alferes (14674090) José Manuel dos Santos Rosa.
+Alferes ([número]) [nome].
 
-Alferes (02048291) António José Rego Estopa.
+Alferes ([número]) [nome].
 
-Alferes (15694293) Rita Maria Antunes Pereira Nobre.
+Alferes ([número]) [nome].
 
 Técnico de transportes (TTRANS)
 
-Alferes (19229792) Jorge Manuel Antunes Simões.
+Alferes ([número]) [nome].
 
-Alferes (02175991) Joaquim Manuel Teixeira Guerreiro.
+Alferes ([número]) [nome].
 
-Alferes (11414792) João Manuel Paixão Quirino.
+Alferes ([número]) [nome].
 
-Alferes (13241091) Rui António Cordeiro Rodrigues.
+Alferes ([número]) [nome].
 
-Alferes (02384490) Firmino António Gomes Vital.
+Alferes ([número]) [nome].
 
 A estes oficiais é contada a antiguidade do novo posto desde 1 de Outubro de 2006, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidades do seu quadro especial, nos termos do n.º 2 do artigo 177.º do EMFAR.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1062/2010
 
-Para os devidos efeitos se rectifica o aviso n.º 435/2009, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2009, na linha n.º 9, onde se lê «escalão 1, índice 222.» deve ler-se «escalão 1, índice 222, e o funcionário José Pontes Gonçalves, detentor da categoria de auxiliar técnico de turismo, escalão 1, índice 199, para integração na carreira de assistente administrativo, escalão 1, índice 199».
+Para os devidos efeitos se rectifica o aviso n.º 435/2009, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2009, na linha n.º 9, onde se lê «escalão 1, índice 222.» deve ler-se «escalão 1, índice 222, e o funcionário [nome], detentor da categoria de auxiliar técnico de turismo, escalão 1, índice 199, para integração na carreira de assistente administrativo, escalão 1, índice 199».
 
 20 de Maio de 2010. - O Presidente da Câmara, Mário de Almeida.
 

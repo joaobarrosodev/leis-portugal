@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:980569:por
 title: Portaria n.º 433/2012
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau prata, ao marinheiro do cacilheiro Sintrense da Transtejo
-  José Manuel Januário
+summary: Concede a medalha de coragem, abnegação e humanidade, grau prata, ao marinheiro do cacilheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 433/2012
 
-Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, em harmonia com a proposta do Diretor do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau prata, ao marinheiro do cacilheiro Sintrense, José Manuel Januário, pelo relevante serviço prestado na salvação de náufragos, aquando do salvamento da Maria Julieta Lúcia Roda que, a 9 de dezembro de 2010, caiu ao rio Tejo quanto desembarcava do Cacilheiro.
+Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, em harmonia com a proposta do Diretor do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau prata, ao marinheiro do cacilheiro Sintrense, [nome], pelo relevante serviço prestado na salvação de náufragos, aquando do salvamento da [nome] que, a 9 de dezembro de 2010, caiu ao rio Tejo quanto desembarcava do Cacilheiro.
 
 06-09-2012. - O Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

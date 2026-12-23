@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ I. Na Planta de Ordenamento-Qualificação do Espaço Urbano, onde se representa
 
 II. Na Planta de Ordenamento-Qualificação do Espaço Urbano, no troço que confina com a Rua Gonçalo Mendes da Maia, onde se representa a qualificação de Espaço de Uso Especial de Infraestruturas Consolidado deve representar-se no troço da Linha do Norte, entre o quilómetro 5,100 e o 5,900, até ao limite do Domínio Público Ferroviário, a qualificação de Espaço de Atividades Económicas a consolidar e a qualificação Espaço de Uso Especial de Equipamentos a consolidar.
 
-Lisboa, 28 de março de 2018. - Câmara Municipal de Lisboa, o Vereador, Manuel Sande e Castro Salgado.
+Lisboa, 28 de março de 2018. - Câmara Municipal de Lisboa, o Vereador, [nome].
 
 Identificadores das imagens e respetivos endereços do sítio do SNIT
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Portaria n.º 701/2000 (2.ª série). - A Câmara Municipal de Matosinhos solicitou a cedência de um terreno com a área de 660 m2, sito no lugar de Picoutos, freguesia de São Mamede de Infesta, concelho de Matosinhos, a desanexar dos prédios rústicos a seguir discriminados:
 
-Do prédio rústico com a área de 1525 m2, descrito na Conservatória do Registo Predial de Matosinhos sob o n.º 1762/241195 e inscrito, a favor do Estado, pela inscrição G-1, será desanexada a área de 513 m2;
+Do prédio rústico com a área de 1525 m2, descrito na Conservatória do Registo Predial de Matosinhos sob o n.º [número] e inscrito, a favor do Estado, pela inscrição G-1, será desanexada a área de 513 m2;
 
-Do prédio rústico com a área de 914 m2, descrito na Conservatória do Registo Predial de Matosinhos sob o n.º 1600/090295 e inscrito, a favor do Estado, pela inscrição G-1, será desanexada a área de 147 m2.
+Do prédio rústico com a área de 914 m2, descrito na Conservatória do Registo Predial de Matosinhos sob o n.º [número] e inscrito, a favor do Estado, pela inscrição G-1, será desanexada a área de 147 m2.
 
 Assim:
 

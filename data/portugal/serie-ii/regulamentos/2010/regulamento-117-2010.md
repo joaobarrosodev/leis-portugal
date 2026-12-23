@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3165564:por
 title: Regulamento n.º 117/2010
 short_title: null
-summary: Publicação da alteração do Plano de Urbanização do Morgado da Lameira
+summary: Publicação da alteração do Plano de Urbanização do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,11 +148,11 @@ validation:
 
 # Regulamento n.º 117/2010
 
-Maria Isabel Fernandes Silva Soares, presidente da Câmara Municipal de Silves, torna público que a Assembleia Municipal de Silves deliberou, em 28 de Dezembro de 2009, aprovar a alteração do Plano de Urbanização do Núcleo de Desenvolvimento Turístico do Morgado da Lameira, ratificado pela Resolução de Conselho de Ministros n.º 48/2003, de 29 de Março (adiante PUML).
+Maria Isabel Fernandes Silva Soares, presidente da Câmara Municipal de Silves, torna público que a Assembleia Municipal de Silves deliberou, em 28 de Dezembro de 2009, aprovar a alteração do Plano de Urbanização do Núcleo de Desenvolvimento Turístico do [nome], ratificado pela Resolução de Conselho de Ministros n.º 48/2003, de 29 de Março (adiante PUML).
 
-A localização e delimitação do Núcleo de Desenvolvimento Turístico (NDT) do Morgado da Lameira, dentro do perímetro da Área de Aptidão Turística n.º 1 - Lameira, demarcada na planta de ordenamento e referida nos artigos 23.º a 26.º do Regulamento do Plano Director Municipal de Silves, ratificado pela [Resolução do Conselho de Ministros n.º 161/95](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/161-1995-626391), de 4 de Dezembro (PDM de Silves), foram decididas por deliberação municipal de 17 de Outubro de 1997.
+A localização e delimitação do Núcleo de Desenvolvimento Turístico (NDT) do [nome], dentro do perímetro da Área de Aptidão Turística n.º 1 - [nome], demarcada na planta de ordenamento e referida nos artigos 23.º a 26.º do Regulamento do Plano Director Municipal de Silves, ratificado pela [Resolução do Conselho de Ministros n.º 161/95](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/161-1995-626391), de 4 de Dezembro (PDM de Silves), foram decididas por deliberação municipal de 17 de Outubro de 1997.
 
-Pela mesma deliberação foi decidido atribuir ao NDT do Morgado da Lameira uma dotação de 1187 camas, correspondente a uma quota da dotação total das 1300 camas atribuídas no Plano Director Municipal de Silves à AAT da Lameira, bem como mandar elaborar o Plano de Urbanização para o NDT, o qual veio a ser aprovado, sob proposta da Câmara Municipal, por deliberação de 26 de Outubro de 2001 da Assembleia Municipal de Silves.
+Pela mesma deliberação foi decidido atribuir ao NDT do [nome] uma dotação de 1187 camas, correspondente a uma quota da dotação total das 1300 camas atribuídas no Plano Director Municipal de Silves à AAT da Lameira, bem como mandar elaborar o Plano de Urbanização para o NDT, o qual veio a ser aprovado, sob proposta da Câmara Municipal, por deliberação de 26 de Outubro de 2001 da Assembleia Municipal de Silves.
 
 Volvidos cinco anos desde a ratificação do PUML, e em face dos baixos níveis de execução das soluções estabelecidas no mesmo, o município deliberou, em 9 de Abril de 2008, proceder à alteração do plano com os objectivos de redireccionar a oferta turística, adaptando-a à recente conjuntura sócio-económica, optimizar a utilização do solo, diversificar, qualificar e dinamizar o tecido económico do concelho e efectuar acertos cartográficos.
 
@@ -158,7 +160,7 @@ Na economia do PUML, as alterações agora preconizadas assumem um carácter par
 
 Sem prejuízo, aproveitou-se a oportunidade para introduzir no Plano e no seu Regulamento um conjunto de outras alterações que, não interferindo com as opções estruturantes do mesmo, os actualizam, qualificando-os. Tais actualizações decorreram quer da execução do plano, quer de alterações legislativas entretanto ocorridas, quer de correcções de lacunas que foram detectadas. No que toca ao Regulamento, entendeu-se oportuno alterar a respectiva estrutura interna, o que, a par das alterações e actualizações introduzidas, levou à opção pela substituição integral do mesmo.
 
-A elaboração da alteração do Plano de Urbanização do Morgado da Lameira decorreu nos termos do Regime Jurídico dos Instrumentos de Gestão Territorial - RJIGT ([Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, nas suas redacções dadas pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, rectificado pela [Declaração de Rectificação n.º 104/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), de 6 de Novembro e pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro), tendo cumprido todas as formalidades legais, designadamente quanto à discussão pública prevista no artigo 77.º do citado diploma legal.
+A elaboração da alteração do Plano de Urbanização do [nome] decorreu nos termos do Regime Jurídico dos Instrumentos de Gestão Territorial - RJIGT ([Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, nas suas redacções dadas pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, rectificado pela [Declaração de Rectificação n.º 104/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), de 6 de Novembro e pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro), tendo cumprido todas as formalidades legais, designadamente quanto à discussão pública prevista no artigo 77.º do citado diploma legal.
 
 No âmbito do processo de elaboração do plano emitiram parecer as seguintes entidades: Comissão de Coordenação e Desenvolvimento Regional do Algarve, Comissão Regional de Reserva Agrícola do Algarve, Direcção Regional de Agricultura e Pescas do Algarve, Turismo de Portugal, I. P. e Administração da Região Hidrográfica do Algarve, I. P.
 
@@ -170,11 +172,11 @@ No que toca ao PDM de Silves, a presente alteração altera a planta de condicio
 
 A planta de zonamento e a planta de condicionantes do PUML são substituídas pelas que integram a presente alteração e o respectivo regulamento é substituído pelo Regulamento que se publica em seguida.
 
-Nos termos da alínea d) do n.º 4 do artigo 148.º do RJIGT, publica-se o Plano de Urbanização do Morgado da Lameira.
+Nos termos da alínea d) do n.º 4 do artigo 148.º do RJIGT, publica-se o Plano de Urbanização do [nome].
 
 15, de Fevereiro de 2010. - A Presidente da Câmara, Maria Isabel Fernandes Silva Soares.
 
-Regulamento do Plano de Urbanização do Morgado da Lameira
+Regulamento do Plano de Urbanização do [nome]
 
 ## TÍTULO I — Disposições gerais
 
@@ -182,7 +184,7 @@ Regulamento do Plano de Urbanização do Morgado da Lameira
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente Regulamento estabelece as regras a que deve obedecer a ocupação, uso e transformação do solo na área abrangida pelo Plano de Urbanização do Morgado da Lameira, adiante designado por PUML.
+1 - O presente Regulamento estabelece as regras a que deve obedecer a ocupação, uso e transformação do solo na área abrangida pelo Plano de Urbanização do [nome], adiante designado por PUML.
 
 2 - É objectivo do PUML definir uma organização para o meio urbano e áreas de protecção, estabelecendo designadamente o perímetro urbano, a concepção geral da forma urbana, os parâmetros urbanísticos, o destino das construções, os valores naturais e patrimoniais a proteger, os locais destinados à instalação de equipamentos, os espaços livres e o traçado esquemático da rede viária e das infra-estruturas principais.
 
@@ -230,7 +232,7 @@ c) Extracto do Regulamento e da Carta Síntese 1 do PROF Algarve;
 
 d) Extractos do Regulamento, da planta de ordenamento (1d) e da planta de condicionantes (2c) do Plano de Director Municipal de Silves;
 
-e) Extractos do Regulamento, da planta de zonamento e da planta de condicionantes do Plano de Urbanização do Núcleo de Desenvolvimento Turístico do Morgado da Lameira;
+e) Extractos do Regulamento, da planta de zonamento e da planta de condicionantes do Plano de Urbanização do Núcleo de Desenvolvimento Turístico do [nome];
 
 f) Planta da situação existente;
 
@@ -624,7 +626,7 @@ Centro de manutenção
 
 1 - As instalações do CM coincidem com um conjunto de edificações preexistentes, que poderão ser alvo de intervenções de conservação e adaptação, destinadas a integrar os serviços de manutenção técnica do campo de golfe.
 
-2 - Este equipamento localiza-se em solos de RAN e REN, pelo que as intervenções que aí ocorram deverão ser compatibilizadas com os referidos regimes.
+2 - Este equipamento localiza-se em solos de [nome], pelo que as intervenções que aí ocorram deverão ser compatibilizadas com os referidos regimes.
 
 Artigo 36.º
 

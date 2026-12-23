@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 5382/2025, no Diário da 
 
 Onde se lê:
 
-«1 - Designo, sob proposta da diretora-geral da DGDEI, o mestre João Pereira Saraiva Gil Antunes, em regime de comissão de serviço, no cargo de consultor da DGDEI do Ministério dos Negócios Estrangeiros, com efeitos a 1 de maio de 2025.»
+«1 - Designo, sob proposta da diretora-geral da DGDEI, o mestre [nome], em regime de comissão de serviço, no cargo de consultor da DGDEI do Ministério dos Negócios Estrangeiros, com efeitos a 1 de maio de 2025.»
 
 deve ler-se:
 
-«1 - Designo, sob proposta da diretora-geral da DGDEI, o mestre João Pereira Saraiva Gil Antunes, em regime de comissão de serviço, no cargo de consultor da DGDEI do Ministério dos Negócios Estrangeiros, com efeitos a 1 de julho de 2025.»
+«1 - Designo, sob proposta da diretora-geral da DGDEI, o mestre [nome], em regime de comissão de serviço, no cargo de consultor da DGDEI do Ministério dos Negócios Estrangeiros, com efeitos a 1 de julho de 2025.»
 
 18 de agosto de 2025. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel.
 

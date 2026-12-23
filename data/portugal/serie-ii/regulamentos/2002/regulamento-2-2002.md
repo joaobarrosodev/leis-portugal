@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ b) A totalidade das contribuições efectuadas pelos associados e pelos particip
 
 ### CAPÍTULO III — Procedimentos de pagamento
 
-6 - O montante apurado de acordo com o previsto na alínea a) no n.º 2 da presente norma deve ser depositado em duas prestações, a serem efectuadas durante os meses de Janeiro e de Julho de cada ano, com referência ao semestre imediatamente anterior, na conta n.º 0697801705626, da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal".
+6 - O montante apurado de acordo com o previsto na alínea a) no n.º 2 da presente norma deve ser depositado em duas prestações, a serem efectuadas durante os meses de Janeiro e de Julho de cada ano, com referência ao semestre imediatamente anterior, na conta n.º [número], da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal".
 
 7 - Da mesma forma, mas separadamente, o montante apurado de acordo com o previsto na alínea b) no n.º 2 da presente norma deve ser depositado, em duas prestações, a serem efectuadas durante os meses de Janeiro e Julho de cada ano, com referência ao semestre imediatamente anterior, na conta referida no n.º 6.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:809898:por
 title: Deliberação n.º 885/2010
 short_title: null
-summary: Licença sem remuneração de longa duração de Lucinda Margarida Pereira Neves
+summary: Licença sem remuneração de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 885/2010
 
-Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, I. P., de 07/08/2009, foi autorizada Licença sem remuneração de longa duração com efeitos a 1 de Outubro de 2009, ao abrigo dos artigos 234.º e 235.º do Regime, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, à trabalhadora Lucinda Margarida Pereira Neves, com a categoria de Chefe de Serviço Hospitalar.
+Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, I. P., de 07/08/2009, foi autorizada Licença sem remuneração de longa duração com efeitos a 1 de Outubro de 2009, ao abrigo dos artigos 234.º e 235.º do Regime, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, à trabalhadora [nome], com a categoria de Chefe de Serviço Hospitalar.
 
-Data: 04/05/2010. - Nome: Dr. Adelino Vale Ferreira, Cargo: Delegado da Delegação Regional do Norte do IDT, I. P.
+Data: 04/05/2010. - Nome: [nome]: Delegado da Delegação Regional do Norte do IDT, I. P.
 
 203232704

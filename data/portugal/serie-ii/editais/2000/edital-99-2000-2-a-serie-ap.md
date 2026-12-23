@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Edital n.º 99/2000 (2.ª série) - AP
 
-Edital n.º 99/2000 (2.ª série) - AP. - João António Grave Castro, presidente da Junta de Freguesia supra torna público, o Regulamento de Registo e Tabela de Taxas e Licenças de Canídeos, o Regulamento de Liquidação de Taxas e o Regulamento para Utilização do Fotocopiador, todos aprovados em reunião ordinária de 30 de Novembro de 1999 e pela Assembleia de Freguesia em sessão extraordinária do dia 28 de Janeiro de 2000, que a seguir se transcrevem.
+Edital n.º 99/2000 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia supra torna público, o Regulamento de Registo e Tabela de Taxas e Licenças de Canídeos, o Regulamento de Liquidação de Taxas e o Regulamento para Utilização do Fotocopiador, todos aprovados em reunião ordinária de 30 de Novembro de 1999 e pela Assembleia de Freguesia em sessão extraordinária do dia 28 de Janeiro de 2000, que a seguir se transcrevem.
 
 Os referidos regulamentos foram precedidos de apreciação pública, na fase de projecto, nos termos do artigo 118.º do Código do Procedimento Administrativo.
 

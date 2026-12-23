@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 400/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 16 de Março de 2000:
 
-Custódio Ludovino Grenho, Maria Luísa Feijão Piteira Ferro e Maria Emília Correia Resende Lázaro Godinho, operadores de sistema de 2.ª classe do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, operadores de sistema de 1.ª classe do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], operadores de sistema de 2.ª classe do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, operadores de sistema de 1.ª classe do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

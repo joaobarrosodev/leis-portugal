@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -660,7 +662,7 @@ a) A Eclusa (incluindo o tanque e as duas comportas da Eclusa propriamente dita)
 
 b) As três Comportas do Canal de S. Roque, designadas por «Comporta Sul» junto à Ponte de Carcavelos, «Comporta Central» e «Comporta Norte»;
 
-c) A Comporta do Canal do Paraíso.
+c) A Comporta do Canal [nome].
 
 2 - Os equipamentos referidos no número anterior constam da planta de localização identificada no Anexo II ao presente regulamento, do qual faz parte integrante.
 
@@ -1114,7 +1116,7 @@ f) A altura máxima, medida a partir do nível da água, será de 4,0 m;
 
 g) Assegurar a instalação das infraestruturas básicas e a execução de todos os trabalhos necessários para a ligação às redes públicas, sem que as mesmas agravem as condições de salubridade ou provoquem impactos visuais negativos.
 
-2 - A instalação de estruturas de apoio às embarcações, nomeadamente, moirões, cais e trapiches, bem como as condições de utilização dessas mesmas estruturas, deverão ser objeto de regulamento municipal e obedecer a projeto tipo a aprovar pela Câmara, tendo como referência os trabalhos desenvolvidos no âmbito da POLIS Cidade. O projeto a aprovar pela Câmara Municipal deverá, ainda, considerar os seguintes princípios e orientações básicas:
+2 - A instalação de estruturas de apoio às embarcações, nomeadamente, moirões, cais e trapiches, bem como as condições de utilização dessas mesmas estruturas, deverão ser objeto de regulamento municipal e obedecer a projeto tipo a aprovar pela Câmara, tendo como referência os trabalhos desenvolvidos no âmbito da [nome]. O projeto a aprovar pela Câmara Municipal deverá, ainda, considerar os seguintes princípios e orientações básicas:
 
 a) A instalação de novos moirões e trapiches poderá ser de iniciativa pública e/ou privada;
 

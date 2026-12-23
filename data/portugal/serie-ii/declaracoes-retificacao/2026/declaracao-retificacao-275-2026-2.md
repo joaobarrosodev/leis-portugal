@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Onde se lê:
 
 Lista de classificação final:
 
-Dr. Rui Manuel Carvalho de Matos - 16,46 valores.»
+Dr. [nome] - 16,46 valores.»
 
 deve ler-se:
 
@@ -107,7 +109,7 @@ deve ler-se:
 
 Lista de classificação final:
 
-Dr. Rui Manuel Carvalho de Matos - 17,03 valores.»
+Dr. [nome] - 17,03 valores.»
 
 18 de dezembro de 2025. - O Presidente do Conselho de Administração, Dr. Luís Filipe Henriques Pombo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -299,15 +301,15 @@ Presidente: Professora Doutora Maria de Fátima de Sousa Basto Vieira, Vice-Reit
 
 Vogais:
 
-Doutora Maria do Rosário Oliveira Martins, Professora Catedrática do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa;
 
-Doutora Maria Isabel Guedes Loureiro - Professora Catedrática da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa
+Doutora [nome] - Professora Catedrática da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa
 
-Doutora Sónia Maria Ferreira Dias - Professora Catedrática da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa
+Doutora [nome] - Professora Catedrática da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa
 
-Doutor Altamiro Manuel Rodrigues da Costa Pereira - Professor Catedrático da Faculdade de Medicina da Universidade do Porto
+Doutor [nome] - Professor Catedrático da Faculdade de Medicina da Universidade do Porto
 
-Doutora Carla Maria de Moura Lopes - Professora catedrática da Faculdade de Medicina da Universidade do Porto.
+Doutora [nome] - Professora catedrática da Faculdade de Medicina da Universidade do Porto.
 
 9 - Outras Disposições
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 18/2005 (2.ª série) - AP:
 
-Maria Leonor da Silva Lopes Gaspar, auxiliar de acção educativa do quadro de vinculação de pessoal não docente do distrito de Coimbra em exercício de funções, em regime de substituição, como encarregada de pessoal auxiliar de acção educativa - nomeada em comissão de serviço a partir de 5 de Agosto de 2004 na categoria de encarregada de coordenação do pessoal auxiliar de acção educativa, ao abrigo do disposto no artigo 55.º do [Decreto-Lei n.º 184/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396), de 29 de Julho.
+[nome], auxiliar de acção educativa do quadro de vinculação de pessoal não docente do distrito de Coimbra em exercício de funções, em regime de substituição, como encarregada de pessoal auxiliar de acção educativa - nomeada em comissão de serviço a partir de 5 de Agosto de 2004 na categoria de encarregada de coordenação do pessoal auxiliar de acção educativa, ao abrigo do disposto no artigo 55.º do [Decreto-Lei n.º 184/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396), de 29 de Julho.
 
 12 de Outubro de 2005. - A Presidente do Conselho Executivo, Fátima Maria Vaz Gomes de Jesus Simões.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,20 +105,20 @@ Assim:
 
 Ao abrigo do artigo 7.º do [Decreto-Lei n.º 262/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1995-664121), de 4 de Outubro, e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, sob proposta do presidente da Câmara Municipal de Lisboa, com efeitos imediatos, o presidente do conselho administrativo do Gabinete de Reconversão do Casal Ventoso, licenciado Cipriano de São José dos Santos Oliveira.
+1 - Exonerar, sob proposta do presidente da Câmara Municipal de Lisboa, com efeitos imediatos, o presidente do conselho administrativo do Gabinete de Reconversão do Casal Ventoso, licenciado [nome].
 
 2 - Exonerar, a seu pedido, os vogais do conselho administrativo do Gabinete de Reconversão do Casal Ventoso, com efeitos imediatos:
 
-a) Engenheiro Francisco José Machado Norton Brandão;
+a) Engenheiro [nome];
 
-b) Licenciada Ana Maria Branco dos Santos Alves Gouveia.
+b) Licenciada [nome].
 
 3 - Nomear para os substituir e completar o mandato:
 
-a) Para presidente do conselho administrativo do Gabinete de Reconversão do Casal Ventoso, sob proposta do presidente da Câmara Municipal de Lisboa, o licenciado Álvaro Dinis de Araújo e Castro;
+a) Para presidente do conselho administrativo do Gabinete de Reconversão do Casal Ventoso, sob proposta do presidente da Câmara Municipal de Lisboa, o licenciado [nome];
 
-b) Para vogal do mesmo concelho administrativo, por designação do presidente da Câmara Municipal de Lisboa, a licenciada Maria do Carmo Silva Gonçalves;
+b) Para vogal do mesmo concelho administrativo, por designação do presidente da Câmara Municipal de Lisboa, a licenciada [nome];
 
-c) Para vogal não executiva do mesmo conselho administrativo, por designação do presente da Câmara Municipal de Lisboa, a licenciada Maria Clara Duarte de Almeida Frexes.
+c) Para vogal não executiva do mesmo conselho administrativo, por designação do presente da Câmara Municipal de Lisboa, a licenciada [nome].
 
 2 de Maio de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

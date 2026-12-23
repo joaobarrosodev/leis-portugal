@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 383/2005 (2.ª série)
 
-Portaria n.º 383/2005 (2.ª série). - Louvo o coronel de infantaria tirocinado Raul Miguel Socorro Folques pela forma exemplar, notável, competente e dedicada como ao longo de cerca de 45 anos desenvolveu uma excepcional e brilhante carreira militar ao serviço do Exército, da instituição militar e do País, conforme consta da sua exemplar folha de serviços e dos muitos louvores com que foi contemplado.
+Portaria n.º 383/2005 (2.ª série). - Louvo o coronel de infantaria tirocinado [nome] pela forma exemplar, notável, competente e dedicada como ao longo de cerca de 45 anos desenvolveu uma excepcional e brilhante carreira militar ao serviço do Exército, da instituição militar e do País, conforme consta da sua exemplar folha de serviços e dos muitos louvores com que foi contemplado.
 
 Oficial de reconhecida competência, aliada a uma invulgar nobreza de carácter, de que se destacam uma inquestionável probidade, frontalidade, uma ética irrepreensível e grande espírito de camaradagem. Este conjunto de qualidades constituiu o traço mais forte de sua personalidade, levando a que qualquer missão ou empenhamento que lhe fosse atribuído o desempenhasse com elevado pragmatismo e manifesta dignidade.
 
@@ -110,6 +112,6 @@ Colocado na Inspecção-Geral da Defesa Nacional como inspector-director da Insp
 
 No momento em que por imperativos de consciência solicitou deixar de exercer funções na defesa nacional e, consequentemente, nas Forças Armadas, é de elementar justiça o reconhecimento de todas as suas qualidades excepcionais de homem e de militar, expressando desta forma o meu profundo respeito e a minha homenagem a tão brilhante oficial do Exército, e considero como extraordinários, relevantes e distintíssimos os serviços por si prestados, dos quais resultou honra e lustre para as Forças Armadas e para a Pátria.
 
-Assim, atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do artigo 14.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o coronel de infantaria tirocinado, NIM 501403611, Raul Miguel Socorro Folques.
+Assim, atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do artigo 14.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o coronel de infantaria tirocinado, NIM [número], [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

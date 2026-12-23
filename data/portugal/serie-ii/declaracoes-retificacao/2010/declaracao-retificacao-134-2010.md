@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,19 +174,19 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, I. P., s�
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Maria Helena de Melo Teixeira Lopes Pais Borges, técnica principal de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra.
+Presidente - [nome], técnica principal de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra.
 
 Vogais efectivos:
 
-Maria Odete Canas Vieira Rodrigues, técnica principal de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra, que substituirá a presidente nas suas faltas e impedimentos.
+[nome], técnica principal de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra, que substituirá a presidente nas suas faltas e impedimentos.
 
-Paula Maria Simões Pereira, técnica de 1.ª classe de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra.
+[nome], técnica de 1.ª classe de análises clínicas e de saúde pública do Laboratório de Saúde Pública da ARSC, I. P. - Coimbra.
 
 Vogais suplentes:
 
-Ana Luísa Estêvão Basílio, técnica principal de análises clínicas e de saúde Pública do Centro de Diagnóstico Pneumológico de Coimbra.
+[nome], técnica principal de análises clínicas e de saúde Pública do Centro de Diagnóstico Pneumológico de Coimbra.
 
-Maria Júlia Coelho Paes dos Santos, técnica de 1.ª classe de análises clínicas e de saúde pública do Centro de Diagnóstico Pneumológico de Coimbra.
+[nome], técnica de 1.ª classe de análises clínicas e de saúde pública do Centro de Diagnóstico Pneumológico de Coimbra.
 
 30 de Dezembro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

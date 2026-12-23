@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,39 +99,39 @@ No n.º 2, onde se lê:
 
 "2 - O grupo de trabalho referido no número anterior terá a seguinte composição:
 
-a) António Fernando Correia de Campos, professor universitário reformado e atual provedor do associado e do cliente do SUCH, que coordena;
+a) [nome], professor universitário reformado e atual provedor do associado e do cliente do SUCH, que coordena;
 
-b) Ana Rita Lopes Mendes Aleluia, diretora da Direção de Recursos Humanos, Financeiros e Patrimoniais, INFARMED - Autoridade Nacional do Medicamento e Produtos da Saúde, I. P.;
+b) [nome], diretora da Direção de Recursos Humanos, Financeiros e Patrimoniais, INFARMED - Autoridade Nacional do Medicamento e Produtos da Saúde, I. P.;
 
-c) Cláudia Sofia Coelho Fernandes Monteiro, diretora da Direção de Serviços de Gestão, Informação, Relações Públicas e Arquivo, Secretaria-Geral do Ministério da Saúde;
+c) [nome], diretora da Direção de Serviços de Gestão, Informação, Relações Públicas e Arquivo, Secretaria-Geral do Ministério da Saúde;
 
-d) Cristiana Teixeira Lopes Soares Calheiros, técnica superior, adjunta do conselho de administração, Serviço de Utilização Comum dos Hospitais (SUCH);
+d) [nome], técnica superior, adjunta do conselho de administração, Serviço de Utilização Comum dos Hospitais (SUCH);
 
-e) Jorge Manuel Firmo Poole da Costa, administrador hospitalar, Unidade Local de Saúde de São José, E. P. E.;
+e) [nome], administrador hospitalar, Unidade Local de Saúde de São José, E. P. E.;
 
-f) Sandra Isabel Neto Baía de Almeida, técnica superior, Instituto Português do Sangue e da Transplantação, I. P.;
+f) [nome], técnica superior, Instituto Português do Sangue e da Transplantação, I. P.;
 
-g) Sara dos Santos Magalhães, diretora do Departamento de Gestão e Administração Geral, Administração Central do Sistema de Saúde, I. P."
+g) [nome], diretora do Departamento de Gestão e Administração Geral, Administração Central do Sistema de Saúde, I. P."
 
 deve ler-se:
 
 "2 - O grupo de trabalho referido no número anterior terá a seguinte composição:
 
-a) António Fernando Correia de Campos, professor universitário reformado e atual provedor do associado e do cliente do SUCH, que coordena;
+a) [nome], professor universitário reformado e atual provedor do associado e do cliente do SUCH, que coordena;
 
-b) Ana Rita Lopes Mendes Aleluia, diretora da Direção de Recursos Humanos, Financeiros e Patrimoniais, INFARMED - Autoridade Nacional do Medicamento e Produtos da Saúde, I. P.;
+b) [nome], diretora da Direção de Recursos Humanos, Financeiros e Patrimoniais, INFARMED - Autoridade Nacional do Medicamento e Produtos da Saúde, I. P.;
 
-c) Cláudia Sofia Coelho Fernandes Monteiro, diretora da Direção de Serviços de Gestão, Informação, Relações Públicas e Arquivo, Secretaria-Geral do Ministério da Saúde;
+c) [nome], diretora da Direção de Serviços de Gestão, Informação, Relações Públicas e Arquivo, Secretaria-Geral do Ministério da Saúde;
 
-d) Cristiana Teixeira Lopes Soares Calheiros, técnica superior, adjunta do conselho de administração, Serviço de Utilização Comum dos Hospitais (SUCH);
+d) [nome], técnica superior, adjunta do conselho de administração, Serviço de Utilização Comum dos Hospitais (SUCH);
 
-e) Jorge Manuel Firmo Poole da Costa, administrador hospitalar, Unidade Local de Saúde de São José, E. P. E.;
+e) [nome], administrador hospitalar, Unidade Local de Saúde de São José, E. P. E.;
 
-f) Sandra Isabel Neto Baía de Almeida, técnica superior, Instituto Português do Sangue e da Transplantação, I. P.;
+f) [nome], técnica superior, Instituto Português do Sangue e da Transplantação, I. P.;
 
-g) Sara dos Santos Magalhães, diretora do Departamento de Gestão e Administração Geral, Administração Central do Sistema de Saúde, I. P.;
+g) [nome], diretora do Departamento de Gestão e Administração Geral, Administração Central do Sistema de Saúde, I. P.;
 
-h) Vítor Miguel Rodrigues Braz, Direção Executiva do Serviço Nacional de Saúde, I. P."
+h) [nome], Direção Executiva do Serviço Nacional de Saúde, I. P."
 
 7 de março de 2024. - A Secretária-Geral do Ministério da Saúde, Ana Pedroso.
 

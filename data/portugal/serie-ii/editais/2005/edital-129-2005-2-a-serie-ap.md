@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim, estabelecem-se no presente documento as regras de cedência e utilizaçã
 
 2.º O locatário será responsável pelo equipamento desde o momento que lhe é entregue até à sua devolução.
 
-3.º O pedido deverá ser efectuado para o fax n.º 262839721, com uma antecedência de oito dias, a fim de poder garantir disponibilidade de equipamento.
+3.º O pedido deverá ser efectuado para o fax n.º [número], com uma antecedência de oito dias, a fim de poder garantir disponibilidade de equipamento.
 
 4.º É imperativo que os materiais sejam devolvidos na data acordada para se poder cumprir com outras calendarizações.
 

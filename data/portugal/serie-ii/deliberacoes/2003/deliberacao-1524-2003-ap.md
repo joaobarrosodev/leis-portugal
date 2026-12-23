@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,24 +90,24 @@ validation:
 
 Deliberação n.º 1524/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 1 de Outubro de 2003, publica-se a lista dos funcionários do quadro de pessoal deste Hospital, inseridos nos grupos profissionais identificados, que transitam para as novas categorias por força da aplicação do disposto do n.º 2 do artigo 3.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro:
 
-Grupo/carreira/nome ... Categoria anterior ... Categoria a 1 deJulho de 2000 Carlota da Conceição Barros Rodrigues Correia Silva ... Ajudante de enfermaria ... Auxiliar de acção médica.
+Grupo/carreira/nome ... Categoria anterior ... Categoria a 1 deJulho de 2000 [nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Felisbela Coelho Gonçalves Rodrigues ... Ajudante de enfermaria ... Auxiliar de acço médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acço médica.
 
-Maria do Rosário Bernardino ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Maria Urbana Silva Ladeira ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Ludovina Mendes Ré Coelho ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Maria Augusta Pereira Almeida Monteiro ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Maria Cândida Martins Miguel ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Isaura Coelho Vasconcelos ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Maria Irene Monteiro Rita Pinto ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
-Maria da Conceição Gonçalves Moreira Duarte ... Ajudante de enfermaria ... Auxiliar de acção médica.
+[nome] ... Ajudante de enfermaria ... Auxiliar de acção médica.
 
 16 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

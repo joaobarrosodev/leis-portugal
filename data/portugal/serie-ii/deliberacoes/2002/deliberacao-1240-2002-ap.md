@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1240/2002 - AP. - Por deliberação do conselho de administração de 2 de Abril de 2002:
 
-Aida Maria Janeiro Blanco Santos, enfermeira, nível 1, em regime de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeada provisoriamente, precedendo concurso, enfermeira, nível 1, escalão 1, índice 110, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira, nível 1, em regime de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeada provisoriamente, precedendo concurso, enfermeira, nível 1, escalão 1, índice 110, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Maio de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

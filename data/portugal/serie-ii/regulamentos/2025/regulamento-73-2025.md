@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1160,7 +1162,7 @@ j) Promover o turismo;
 
 k) Apoiar a atividade de agentes externos que operam na área do Município no âmbito das atribuições da Divisão;
 
-l) Gerir todos os equipamentos e infraestruturas que resultem diretamente das suas funções: biblioteca, arquivo, Centro Interpretativo do Castro de S. Caetano, Ecopista, Cine Teatro João Verde, Museu Alvarinho, Loja Interativa de Turismo, Torre de Lapela, Museu Monção & Memórias e Alto Minho 4D - Rota dos Castros;
+l) Gerir todos os equipamentos e infraestruturas que resultem diretamente das suas funções: biblioteca, arquivo, Centro Interpretativo do Castro de S. Caetano, Ecopista, [nome], Museu Alvarinho, Loja Interativa de Turismo, Torre de Lapela, Museu Monção & Memórias e Alto Minho 4D - Rota dos Castros;
 
 m) Exercer as demais funções que, superiormente, lhe forem delegadas.
 

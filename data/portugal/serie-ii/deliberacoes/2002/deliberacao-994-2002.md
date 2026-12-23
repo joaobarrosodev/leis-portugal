@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 994/2002
 
-Deliberação n.º 994/2002. - A empresa Gambro Lundia, AB, é titular da autorização de introdução no mercado (AIM) do medicamento Gambrosol 10 Hb, solução para diálise peritoneal, consubstanciada na autorização com os registos n.os 2542389, 2542488, 2542587, 2542686, 2542785, 2859189, 2542884, 2542983, 2543080, 2543189, 2543288, 2543387, 2543486, 2873982, 2543585, 2543684, 2543783, 2874089, 2543882, 2543981, 2544088 e 2874188, concedida em 2 de Julho de 1997.
+Deliberação n.º 994/2002. - A empresa [nome], AB, é titular da autorização de introdução no mercado (AIM) do medicamento Gambrosol 10 Hb, solução para diálise peritoneal, consubstanciada na autorização com os registos n.os 2542389, 2542488, 2542587, 2542686, 2542785, 2859189, 2542884, 2542983, 2543080, 2543189, 2543288, 2543387, 2543486, 2873982, 2543585, 2543684, 2543783, 2874089, 2543882, 2543981, 2544088 e 2874188, concedida em 2 de Julho de 1997.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo da autorização.
 

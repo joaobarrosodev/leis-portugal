@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Os bens culturais móveis, de propriedade privada, podem ser objecto de classificação de interesse público com base no respectivo valor estético, técnico ou material intrínseco do bem e, ainda, caso a respectiva exportação definitiva possa trazer um dano grave para o património cultural do país.
 
-O bem móvel cuja classificação se determina na presente portaria encontra-se em território nacional há mais de 50 anos e possui um valor inestimável para o património cultural do país. Trata-se de uma peça invulgar e de rara qualidade e impressionantes dimensões, de possível produção holandesa e de provável autoria de Wilhelm de Rots, cujo interesse cultural para o Estado Português ficou expressamente demarcado pela protecção que lhe foi conferida através do [Decreto-Lei n.º 38906](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38906-1952-671600), de 10 de Setembro de 1952, publicado no Diário do Governo, 2.ª série, n.º 224, de 26 de Setembro de 1955.
+O bem móvel cuja classificação se determina na presente portaria encontra-se em território nacional há mais de 50 anos e possui um valor inestimável para o património cultural do país. Trata-se de uma peça invulgar e de rara qualidade e impressionantes dimensões, de possível produção holandesa e de provável autoria de [nome], cujo interesse cultural para o Estado Português ficou expressamente demarcado pela protecção que lhe foi conferida através do [Decreto-Lei n.º 38906](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38906-1952-671600), de 10 de Setembro de 1952, publicado no Diário do Governo, 2.ª série, n.º 224, de 26 de Setembro de 1955.
 
 Foram cumpridas as formalidades legais relativas à audiência prévia de interessados, prevista no n.º 1 do artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, e no artigo 100.º do Código do Procedimento Administrativo.
 

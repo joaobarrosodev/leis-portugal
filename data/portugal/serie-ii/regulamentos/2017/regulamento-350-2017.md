@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107617679:por
 title: Regulamento n.º 350/2017
 short_title: null
-summary: Regulamento do Programa «Macedo Habitar»
+summary: Regulamento do Programa «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Regulamento n.º 350/2017
 
-Manuel Duarte Fernandes Moreno, Presidente da Câmara Municipal de Macedo de Cavaleiros, torna público, nos termos e para os efeitos das disposições conjugadas na alínea t), n.º 1, artigos 35.º e 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 19 de setembro e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Regulamento Municipal do Programa Macedo Habitar aprovado pela Assembleia Municipal em 28 de abril de 2017, sob proposta da Câmara Municipal aprovada na reunião de 3 de abril de 2017, depois de submetido a consulta pública.
+Manuel Duarte Fernandes Moreno, Presidente da Câmara Municipal de Macedo de Cavaleiros, torna público, nos termos e para os efeitos das disposições conjugadas na alínea t), n.º 1, artigos 35.º e 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 19 de setembro e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Regulamento Municipal do Programa [nome] aprovado pela Assembleia Municipal em 28 de abril de 2017, sob proposta da Câmara Municipal aprovada na reunião de 3 de abril de 2017, depois de submetido a consulta pública.
 
 O presente Regulamento entra em vigor no dia seguinte à sua publicação no Diário da República.
 
@@ -138,7 +140,7 @@ Também a nível nacional, enquanto direito fundamental, o direito à habitaçã
 
 Porém, não basta reconhecer, respeitar ou até proteger o direito à habitação, é necessário realizar esse direito.
 
-O Município de Macedo de Cavaleiros, através do Regulamento Municipal do Programa Macedo Habitar, pretende contribuir para realizar, a nível concelhio, o direito à habitação:
+O Município de Macedo de Cavaleiros, através do Regulamento Municipal do Programa [nome], pretende contribuir para realizar, a nível concelhio, o direito à habitação:
 
 i) Disciplinando e fixando os critérios de atribuição das habitações sociais, definindo as condições de acesso e os critérios de seleção ao arrendamento em regime apoiado dessas habitações;
 
@@ -160,7 +162,7 @@ O presente Regulamento Municipal é elaborado ao abrigo da Constituição da Rep
 
 ###### Artigo 2.º — Objeto e âmbito
 
-1 - O presente Regulamento Municipal cria e regulamenta o Programa denominado "Macedo Habitar", o qual visa:
+1 - O presente Regulamento Municipal cria e regulamenta o Programa denominado "[nome]", o qual visa:
 
 a) Estabelecer o regime de atribuição e gestão do parque de habitação social propriedade do Município de Macedo de Cavaleiros (MMC), nomeadamente:
 

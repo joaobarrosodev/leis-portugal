@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 22/2010
 
-Por ter saído com inexactidão o aviso n.º 22021/2009, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. 49584, onde se lê «José Faustino Silveira [...] (euro) 546,72,» deve ler-se «José Faustino Silveira [...] (euro) 562,57,».
+Por ter saído com inexactidão o aviso n.º 22021/2009, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. [número], onde se lê «[nome] [...] (euro) 546,72,» deve ler-se «[nome] [...] (euro) 562,57,».
 
 29 de Dezembro de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

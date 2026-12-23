@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,7 +286,7 @@ Rua 14. - 1 - No troço compreendido entre as Ruas 15 e 62 é estabelecido o sen
 
 5 - Nos troços compreendidos entre as Ruas 15 e 62 é estabelecido parque à esquerda, conforme sinalização colocada no local.
 
-6 - No troço compreendido entre a Rua 15 e a Rua 17 (Travessa da Rua 62) é proibido o estacionamento nos dois sentidos.
+6 - No troço compreendido entre a Rua 15 e a Rua 17 (Travessa [morada]) é proibido o estacionamento nos dois sentidos.
 
 Rua 15. - No troço compreendido entre as Ruas 30 e 8 é estabelecido o sentido único nascente-poente.
 
@@ -406,17 +408,17 @@ Rua 64. - É estabelecido o sentido único sul-norte.
 
 Rua 66. - É estabelecido o sentido único norte-sul.
 
-V - Travessas. - Travessa da Rua 5. - É estabelecido o sentido único poente-nascente e proibido o estacionamento.
+V - Travessas. - Travessa [morada]. - É estabelecido o sentido único poente-nascente e proibido o estacionamento.
 
-Travessa da Rua 21. - É proibido o estacionamento do lado nascente.
+Travessa [morada]. - É proibido o estacionamento do lado nascente.
 
-Travessa da Rua 62 ou Rua 17. - É estabelecido o sentido único nascente-poente e proibido o estacionamento.
+Travessa [morada] ou Rua 17. - É estabelecido o sentido único nascente-poente e proibido o estacionamento.
 
 Travessa do Campo de Futebol ou Rua 37-A. - É estabelecido o sentido único nascente-poente e proibido o estacionamento.
 
 Travessa de Sequeira Lopes. - É proibido o estacionamento.
 
-Travessa da Avenida 8. - É proibido o estacionamento.
+Travessa [morada]. - É proibido o estacionamento.
 
 ## ANEXO 2.º — Praças de táxis
 
@@ -430,7 +432,7 @@ c) Na zona do hospital/centro de saúde com capacidade para um lugar, conforme s
 
 2 - A praça de táxis da zona hospital/centro de saúde não implica um novo lugar do contingente e funciona como praça livre condicionada para todos os táxis do concelho, entre as 8 e as 20 horas.
 
-3 - Deve sempre ser assegurada, em regime de escala rotativa, a presença de veículos de aluguer na Praça da Rua 19, entre as 8 e as 22 horas.
+3 - Deve sempre ser assegurada, em regime de escala rotativa, a presença de veículos de aluguer na Praça [morada], entre as 8 e as 22 horas.
 
 ## ANEXO 3.º — Alterações à regra da prioridade - Colocação de STOP
 

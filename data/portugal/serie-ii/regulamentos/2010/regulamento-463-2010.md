@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Regulamento de liquidação e cobrança de taxas e outras receitas municipais e 
 
 José Fernando Carneiro Pereira, Presidente da Câmara Municipal de Castro Daire, torna público, no uso das competências conferidas pela alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal deste município, na sua sessão ordinária de 30 de Abril de 2010, aprovou, sob proposta da Câmara Municipal, aprovada na reunião extraordinária de 16 de Março de 2010, o "Regulamento de Liquidação e Cobrança de Taxas e Outras Receitas Municipais e Respectiva Tabela", cujo projecto foi, nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado e republicado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no Jornal "Notícias de Castro Daire", n.º 460, de 30 de Março de 2010 e no Diário da República, 2.ª série, n.º 59, de 25 de Março de 2010.
 
-E eu, Leonel Marques Ferreira, Chefe da Divisão Administrativa, o subscrevi.
+E eu, [nome], Chefe da Divisão Administrativa, o subscrevi.
 
 Paços do Município de Castro Daire, 30 de Abril de 2010. - O Presidente da Câmara, José Fernando Carneiro Pereira.
 
@@ -378,7 +380,7 @@ Anexo II - Fundamentação económico-financeira relativa ao valor das taxas
 
 ## ANEXO II — Fundamentação económica e financeira das taxas do município de Castro Daire
 
-O presente estudo foi elaborado por Pedro Mota e Costa em estreita colaboração com os serviços do Município de Castro Daire e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de Dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
+O presente estudo foi elaborado por [nome] em estreita colaboração com os serviços do Município de Castro Daire e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de Dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
 
 A. Enquadramento normativo
 
@@ -642,7 +644,7 @@ Assim, no apuramento do custo da contrapartida de uma inumação em sepultura te
 
 Licenciamentos Diversos (Tipo I)
 
-Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, Eléctricas e Electromecânicas de Diversão, Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
+Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, [nome], Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
 
 Como suporte à fundamentação do valor das taxas fixadas em contrapartida dos actos e licenciamentos referidos foi tido em conta, sobretudo, o custo da contrapartida, designadamente os custos inerentes à actividade de apreciação e licenciamento. Nalguns casos, devidamente identificados no anexo, foi ainda fixado um coeficiente de desincentivo conducente a desincentivar actividades que gerassem externalidades negativas.
 

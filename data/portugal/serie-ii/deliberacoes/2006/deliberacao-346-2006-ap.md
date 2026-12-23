@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 346/2006 - AP. - Por despacho de 6 de Janeiro de 2006 do vogal do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Paulo Jorge Baptista Feio, especialista de informática de nível 2, grau 2, do quadro de pessoal do Hospital de D. Estefânia, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizada a requisição para a Santa Casa da Misericórdia de Lisboa, cessando a comissão de serviço extraordinária à data do início de funções de 16 de Janeiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], especialista de informática de nível 2, grau 2, do quadro de pessoal do Hospital de D. Estefânia, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizada a requisição para a Santa Casa da Misericórdia de Lisboa, cessando a comissão de serviço extraordinária à data do início de funções de 16 de Janeiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Janeiro de 2006. - O Presidente da Comissão Instaladora, Luís Duarte.

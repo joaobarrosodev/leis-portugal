@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 985/2002 (2.ª série)
 
-Portaria n.º 985/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto n.º A-244/86-X, de 17 de Novembro, dos Ministros de Estado e da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea Portuguesa e da USAF, nomear, com efeitos a partir de 3 de Junho de 2002, o MAJ/PILAV 076446-k, Carlos Alberto Serralheiro Marques, para o cargo de instructor pilot F-16 em Luke Air Force Base, nos Estados Unidos da América.
+Portaria n.º 985/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto n.º A-244/86-X, de 17 de Novembro, dos Ministros de Estado e da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea Portuguesa e da USAF, nomear, com efeitos a partir de 3 de Junho de 2002, o MAJ/PILAV [número]-k, [nome], para o cargo de instructor pilot F-16 em [nome], nos Estados Unidos da América.
 
 3 de Maio de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas. - O Ministro dos Negócios Estrangeiros, António Manuel de Mendonça Martins da Cruz.

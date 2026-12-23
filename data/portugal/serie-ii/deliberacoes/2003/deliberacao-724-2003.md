@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 724/2003. - Por deliberações do conselho de administração do Hospital de Santa Marta, S. A., de 19 de Março de 2003:
 
-Manuel António Pina de Carvalho, chefe de serviço de patologia clínica do quadro do Hospital de Santa Marta, S. A. - autorizada a licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 22 de Março de 2003.
+[nome], chefe de serviço de patologia clínica do quadro do Hospital de Santa Marta, S. A. - autorizada a licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 22 de Março de 2003.
 
-Rosaly Maria de Ledo Pinto Ribeiro, enfermeira do nível I do quadro do Hospital de Santa Marta, S. A. - autorizada a renovação da licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 10 de Julho de 2003.
+[nome], enfermeira do nível I do quadro do Hospital de Santa Marta, S. A. - autorizada a renovação da licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 10 de Julho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 361/2001. - Por deliberação de 23 de Janeiro de 2001 do conselho directivo do Centro Regional de Segurança Social do Centro, ao abrigo do despacho conjunto dos Ministros das Finanças, do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública de 17 de Maio de 2000, foi celebrado contrato administrativo de provimento, ao abrigo do n.º 1 do artigo 3.º do [Decreto-Lei n.º 27-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-a-2000-157600), de 3 de Março, e do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, na categoria de técnico superior de 2.ª classe de serviço social, com:
 
-Anabela Bastos do Nascimento Bolsa - com efeitos desde 15 de Dezembro de 2000. (Isento do visto do Tribunal de Contas.)
+[nome] - com efeitos desde 15 de Dezembro de 2000. (Isento do visto do Tribunal de Contas.)
 
 7 de Fevereiro de 2001. - O Director, José António de Sousa Alves.

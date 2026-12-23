@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Nomeados em Comissão de Serviço como Adjuntos da Direção de Enfermagem a partir de 1 de maio de 2012, os seguintes enfermeiros:
 
-António Neto Cavaco
+[nome]
 
-Cristina Maria Alves Palma
+[nome]
 
-Joaquim Manuel Castanho Brissos
+[nome]
 
-Maria de Fátima Palma da Cruz Cercas Pinheiro
+[nome]
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

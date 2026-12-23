@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -227,10 +229,10 @@ K, o valor do fator de carga, por tipo de navio.
 |  |  |  |  |
 | Navios-Tanque... | K = 1,34 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,397 4 (euro) * GT |
 | TUP/Navio = 0,137 8 (euro) * GT + 0,193 4 (euro) * QT |  |  |  |
-| Porta-Contentores... | K= 1,2 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,385 3 (euro) * GT<br>TUP/Navio = 0,123 2 (euro) * GT + 0,218 1 (euro) * QT |
-| Navios-Ro-Ro... | K= 1,19 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,216 0 (euro) * GT<br>TUP/Navio = 0,064 0 (euro) * GT + 0,127 5 (euro) * QT |
+| Porta-Contentores... | K= 1,2 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,385 3 (euro) * [nome]/Navio = 0,123 2 (euro) * GT + 0,218 1 (euro) * QT |
+| Navios-Ro-Ro... | K= 1,19 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,216 0 (euro) * [nome]/Navio = 0,064 0 (euro) * GT + 0,127 5 (euro) * QT |
 | Navios de Passageiros... | N/ aplicável | N/ aplicável | TUP/Navio = 0,077 0 (euro) * GT |
-| Restantes Embarcações ou Navios... | K = 1,13 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,385 3 (euro) * GT<br>TUP/Navio = 0,123 2 (euro) * GT + 0,231 7 (euro) * QT |
+| Restantes Embarcações ou Navios... | K = 1,13 | Se R (maior ou igual que) K<br>Se 0 (menor que) R (menor que) K | TUP/Navio = 0,385 3 (euro) * [nome]/Navio = 0,123 2 (euro) * GT + 0,231 7 (euro) * QT |
 
 2 - Se R = 0 será cobrada a TUP/Navio calculada nos termos dos números 09,10,11 e 12 seguintes, consoante os casos aplicáveis.
 

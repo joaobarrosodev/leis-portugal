@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -375,13 +377,13 @@ b) Para candidatos titulares de cursos não portugueses, legalmente equivalentes
 | Portugal | Estados Unidos da América | Reino Unido | Malta |
 | 200 | 3,9-4,0/A+/98-100 | – | - |
 | 190 | 3,7-3,8/A/96-98 | – | - |
-| 180 | 3,5-3,6/A-/90-95 | 1/70-100 % | Escala A: Category I/Summa Cum LaudeEscala B: First Class Honours/1/Summa Cum Laude |
+| 180 | 3,5-3,6/A-/90-95 | 1/70-100 % | Escala A: Category I/[nome] B: First Class [nome]/1/[nome] |
 | 170 | 3,2-3,4/B+/87-89 | – | - |
-| 160 | 2,9-3,1/B/83-86 | 2.1/60-69 % | Escala A: Category IIA/Magna Cum LaudeEscala B: Second Class Honours/2.1/Magna Cum Laude |
+| 160 | 2,9-3,1/B/83-86 | 2.1/60-69 % | Escala A: Category IIA/[nome] B: Second Class [nome]/2.1/[nome] |
 | 150 | 2,6-2,8/B-/80-82 | – | - |
-| 140 | 2,3-2,5/C+/77-79 | 2.2/50-59 % | Escala A: Category IIB/Cum LaudeEscala B: First Class Honours Lower Division/2.2/Cum Laude |
+| 140 | 2,3-2,5/C+/77-79 | 2.2/50-59 % | Escala A: Category IIB/[nome] B: [nome]/2.2/[nome] |
 | 130 | 2,0-2,2/C/73-76 | – | - |
-| 120 | 1,6-1,9/C-/70-72 | 3/40-49 % | Escala A: Category III/Bene ProbatusEscala B: Third Class Honours/3/Bene Probatus |
+| 120 | 1,6-1,9/C-/70-72 | 3/40-49 % | Escala A: Category III/[nome] B: Third Class [nome]/3/[nome] |
 | 110 | 1,2-1,5/D+/67-69 | – | - |
 | 100 | 1,0-1,1/D/61-66 | – | - |
 
@@ -637,7 +639,7 @@ a) Preenchimento do boletim de candidatura online, de acordo com o modelo em vig
 
 b) Apresentação de fotocópia consentida dos documentos de identificação civil e fiscal;
 
-c) Entrega da Ficha ENES (Exames Nacionais do Ensino Secundário) do ano da candidatura: documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os cursos a que concorre.
+c) Entrega da [nome] (Exames Nacionais do Ensino Secundário) do ano da candidatura: documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os cursos a que concorre.
 
 2 - O processo de candidatura deve ser igualmente instruído, quando aplicável, com:
 
@@ -653,11 +655,11 @@ iii) Residir legalmente em Portugal há mais de dois anos, de forma ininterrupta
 
 iv) Ser beneficiário, em 1 de janeiro do ano em que pretendem ingressar no ensino superior, de estatuto de igualdade de direitos e deveres atribuído ao abrigo de tratado internacional outorgado entre o Estado Português e o Estado de que é nacional.
 
-3 - Para efeitos do disposto na alínea c) do n.º 1, os candidatos podem apresentar a ficha ENES com as provas de ingresso que se encontrem válidas, tendo a mesma que ser emitida no ano de apresentação da candidatura, pela escola secundária onde os exames finais nacionais foram realizados. A Ficha ENES é válida apenas no ano em que é emitida, podendo ser utilizada em todas as fases de candidaturas para ingresso nesse ano.
+3 - Para efeitos do disposto na alínea c) do n.º 1, os candidatos podem apresentar a ficha ENES com as provas de ingresso que se encontrem válidas, tendo a mesma que ser emitida no ano de apresentação da candidatura, pela escola secundária onde os exames finais nacionais foram realizados. A [nome] é válida apenas no ano em que é emitida, podendo ser utilizada em todas as fases de candidaturas para ingresso nesse ano.
 
 4 - Os candidatos que, nos termos do artigo 20.º-A do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de setembro, na sua redação atual, pretendam substituir as provas de ingresso por provas finais de cursos não portugueses legalmente equivalentes ao ensino secundário português devem ainda instruir a candidatura com:
 
-a) Em substituição da Ficha ENES, documento emitido pela entidade legalmente competente do país a que respeita a habilitação do ensino secundário não português indicando:
+a) Em substituição da [nome], documento emitido pela entidade legalmente competente do país a que respeita a habilitação do ensino secundário não português indicando:
 
 i) A classificação final do curso;
 
@@ -671,7 +673,7 @@ a) Documento comprovativo da situação de emigrante, de seu familiar ou de luso
 
 b) Quando concorrem com a titularidade do ensino secundário português:
 
-i) Ficha ENES do ano da candidatura;
+i) [nome] do ano da candidatura;
 
 ii) Documento comprovativo de conclusão do curso de ensino secundário;
 
@@ -1643,7 +1645,7 @@ e) Comprovativo do conhecimento da(s) língua(s) em que o curso a que se candida
 
 f) Ficha pré-requisitos do ano da candidatura, quando aplicável: documento comprovativo da satisfação dos pré-requisitos correspondente a declaração médica, sob a forma de resposta a um questionário, nos termos do Anexo III da Deliberação da CNAES n.º 266-A/2019, de 12 de março.
 
-3 - Os candidatos que concorrem com a titularidade de um diploma do ensino secundário português, para além dos documentos descritos no número anterior, deverão ainda anexar à sua candidatura a Ficha ENES do ano da candidatura.
+3 - Os candidatos que concorrem com a titularidade de um diploma do ensino secundário português, para além dos documentos descritos no número anterior, deverão ainda anexar à sua candidatura a [nome] do ano da candidatura.
 
 4 - Os candidatos que concorrem com a titularidade de um diploma do ensino secundário estrangeiro, para além dos documentos descritos no n.º 1, deverão ainda anexar à sua candidatura:
 
@@ -1767,7 +1769,7 @@ f) Documento comprovativo da qualificação académica específica exigida no â
 
 3 - Os candidatos provenientes de estabelecimento de ensino superior estrangeiro devem ainda instruir a candidatura com:
 
-a) Em substituição da Ficha ENES, documento emitido pela entidade legalmente competente do país a que respeita a habilitação do ensino secundário não português indicando:
+a) Em substituição da [nome], documento emitido pela entidade legalmente competente do país a que respeita a habilitação do ensino secundário não português indicando:
 
 i) A classificação final do curso;
 

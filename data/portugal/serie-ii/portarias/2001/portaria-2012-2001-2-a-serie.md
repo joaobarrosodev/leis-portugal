@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 2012/2001 (2.ª série)
 
-Portaria n.º 2012/2001 (2.ª série). - O Clube Náutico dos Oficiais e Cadetes da Armada - CNOCA, fundado em 1888 por Decreto de 7 de Junho de Sua Majestad El Rei D. Carlos, com a designação de Clube dos Aspirantes de Marinha, adoptou em 1927 a designação de Clube Náutico dos Oficiais e Aspirantes da Armada, a qual foi de novo alterada em 1938 para a actual.
+Portaria n.º 2012/2001 (2.ª série). - O Clube Náutico dos Oficiais e Cadetes da Armada - CNOCA, fundado em 1888 por Decreto de 7 de Junho de Sua Majestad El Rei [nome], com a designação de Clube dos Aspirantes de Marinha, adoptou em 1927 a designação de Clube Náutico dos Oficiais e [nome], a qual foi de novo alterada em 1938 para a actual.
 
 Ao longo da sua centenária história, mantendo uma viva ligação com a Marinha, fonte exclusiva dos seus associados, tem desempenhado um papel activo na formação marinheira dos oficiais e cadetes, graças à estreita ligação entre o Clube e a Escola Naval, cujos alunos desde cedo se habituam a deslocar-se às instalações do CNOCA no âmbito das actividades escolares, com reflexos extremamente positivos no desempenho do serviço por aqueles prestado a bordo dos navios.
 

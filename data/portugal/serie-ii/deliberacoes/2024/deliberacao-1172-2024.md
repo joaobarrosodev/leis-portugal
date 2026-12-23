@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de Competências do Conselho Nacional no Conselho de Secretários da Ordem dos Médicos
 
-1 - Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º, n.º 1 do artigo 57.º e do n.º 3 do artigo do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, em virtude da recomposição do Conselho de Secretários da Ordem dos Médicos, órgão adjunto do Conselho Nacional, por cessação de funções da Dra. Sandra Pereira e da sua substituição neste órgão pelo Dr. João Dias Ferreira, delibera o Conselho Nacional da Ordem dos Médicos manter a delegação de competências que consta da [Deliberação n.º 419/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/419-2024-857832016), publicada no Diário da República, 2.ª série, de 28 de março de 2024, atribuindo ao órgão, na sua nova composição com os membros, Dr.ª Patrícia Pacheco, Dr. Marques Neves, Dr. Augusto Magalhães, Dr. Henrique Cabral e Dr. João Dias Ferreira, a competência para a prática dos seguintes atos:
+1 - Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º, n.º 1 do artigo 57.º e do n.º 3 do artigo do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, em virtude da recomposição do Conselho de Secretários da Ordem dos Médicos, órgão adjunto do Conselho Nacional, por cessação de funções da Dra. [nome] e da sua substituição neste órgão pelo Dr. [nome], delibera o Conselho Nacional da Ordem dos Médicos manter a delegação de competências que consta da [Deliberação n.º 419/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/419-2024-857832016), publicada no Diário da República, 2.ª série, de 28 de março de 2024, atribuindo ao órgão, na sua nova composição com os membros, Dr.ª [nome], Dr. [nome], Dr. [nome], Dr. [nome]. [nome], a competência para a prática dos seguintes atos:
 
 a) Designar os júris nacionais, sob proposta dos respetivos Colégios de Especialidades;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 900/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 10 de Abril de 2002:
 
-Isaltina da Conceição Morais de Carvalho Casimiro, auxiliar de acção médica principal, do quadro do Hospital de Júlio de Matos - nomeada auxiliar de acção médica principal, do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome], auxiliar de acção médica principal, do quadro do Hospital de Júlio de Matos - nomeada auxiliar de acção médica principal, do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
-Ana Paula Vieira Sobral, Maria de Fátima Ferreira Bartolomeu, Silvana Maria Xavier Perre Anselmo, Maria da Conceição Cerqueira de Sousa Mendes, Maria da Graça da Silva Pereira, Ana Cristina Covas Monteiro, Susana Maria Silva Pedroso, Carla Maria Castelo David das Neves, Carla Alexandra Bragança Nogueira e Paula Cristina Vieira de Oliveira Carvalho, auxiliares de acção médica em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeadas auxiliares de acção médica do quadro do mesmo Hospital.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeadas auxiliares de acção médica do quadro do mesmo Hospital.
 
-Teresa Fernandes Vasques Vilarinho Almeida, Maria Anabela Galvão Esteves e Ana Maria da Silva Almeida - nomeadas auxiliares de acção médica do quadro do Hospital de Santa Marta.
+[nome], [nome] - nomeadas auxiliares de acção médica do quadro do Hospital de Santa Marta.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

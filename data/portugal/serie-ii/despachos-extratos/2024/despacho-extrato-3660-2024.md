@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:859210307:por
 title: Despacho (extrato) n.º 3660/2024
 short_title: null
-summary: Autoriza a renovação da comissão de serviço com Paula Cristina Mendes Ramos.
+summary: Autoriza a renovação da comissão de serviço com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Despacho (extrato) n.º 3660/2024
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 05.03.2024, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 08.04.2024, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502) de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157) de 3 de setembro, com Paula Cristina Mendes Ramos, Dirigente de nível intermédio de grau 4 no Departamento de Gestão Financeira, dos Serviços da Presidência do Instituto Politécnico de Lisboa, Unidade Orgânica deste Instituto.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 05.03.2024, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 08.04.2024, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502) de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157) de 3 de setembro, com [nome], Dirigente de nível intermédio de grau 4 no Departamento de Gestão Financeira, dos Serviços da Presidência do Instituto Politécnico de Lisboa, Unidade Orgânica deste Instituto.
 
 07-03-2024. - O Vice-Presidente do IPL, Prof. Doutor Manuel Matos.
 

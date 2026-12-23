@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 264/2000. - Delegação de competências. - Considerando a autonomia funcional recentemente conferida à área de recursos humanos e tendo presente o objectivo de possibilitar a operacionalidade e o regular funcionamento da mesma, de acordo com o disposto no artigo 35.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que aprovou o Código do Procedimento Administrativo, na redacção conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho directivo deliberou:
 
-1 - Delegar no Dr. Rui Manuel de Freitas Corrêa de Mello, assessor do conselho directivo, as competências da referida área de recursos humanos abaixo discriminadas:
+1 - Delegar no Dr. [nome], assessor do conselho directivo, as competências da referida área de recursos humanos abaixo discriminadas:
 
 1.1 - Assinar termos de aceitação de pessoal;
 
@@ -122,7 +124,7 @@ Deliberação n.º 264/2000. - Delegação de competências. - Considerando a au
 
 1.12 - Autorizar a realização de despesas inerentes à participação de funcionários e trabalhadores em acções de formação, até ao limite de 1000 contos;
 
-1.13 - Autorizar a aposição do selo branco em uso no Instituto sobre a assinatura do Dr. Rui Manuel de Freitas Corrêa de Mello.
+1.13 - Autorizar a aposição do selo branco em uso no Instituto sobre a assinatura do Dr. [nome].
 
 2 - São revogados os n.os 3.1.7 a 3.1.16 da deliberação n.º 386/98, publicada no Diário da República, 2.ª série, n.º 168, de 23 de Julho de 1998.
 

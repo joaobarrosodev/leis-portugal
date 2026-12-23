@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,16 +168,16 @@ Presidente - Luís Miguel Salvador Machado Gomes, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Maria Fernanda Mendes Rebelo Teixeira Ferreira Ramos, professora-coordenadora da Escola Superior de Enfermagem Francisco Gentil.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Francisco Gentil.
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Rosa Maria Carvalhal da Silva, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 Vogais suplentes:
 
-Maria Amélia Meireles Lima da Costa Peres Correia, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Nélia de Fátima Pinheiro Vaz, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 23 de Novembro de 2004. - O Presidente do Conselho Directivo, Luís Miguel Salvador Machado Gomes.

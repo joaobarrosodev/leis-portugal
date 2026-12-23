@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Edital n.º 271/2001 (2.ª série) - AP. - José Joaquim Gameiro de Sousa Gomes, presidente da Câmara Municipal de Almeirim:
 
-Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, se encontra em fase de inquérito público, pelo prazo de 30 dias, a contar da data de publicação do presente edital no Diário da República, o projecto de Regulamento para Venda de Lotes de Terreno no Loteamento de Paço dos Negros aprovado em reunião de Câmara de 19 de Abril de 2001.
+Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, se encontra em fase de inquérito público, pelo prazo de 30 dias, a contar da data de publicação do presente edital no Diário da República, o projecto de Regulamento para Venda de Lotes de Terreno no Loteamento de [nome] aprovado em reunião de Câmara de 19 de Abril de 2001.
 
 O aludido Regulamento pode ser consultado nos Serviços Administrativos desta Câmara, às horas normais de expediente.
 
 4 de Maio de 2001. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 
-Projecto de Regulamento para a Venda de Lotes de Terreno no Loteamento de Paço dos Negros
+Projecto de Regulamento para a Venda de Lotes de Terreno no Loteamento de [nome]
 
 1.ª
 

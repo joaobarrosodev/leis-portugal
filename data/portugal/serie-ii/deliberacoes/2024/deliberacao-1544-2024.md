@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:898201707:por
 title: Deliberação n.º 1544/2024
 short_title: null
-summary: Cessação da comissão de serviço do licenciado Jonas David Marinho Batista e nomeação da licenciada Susana Alexandra
-  Coelho Duarte como diretora de serviços de Comunicação, Marketing e Assessoria de Imprensa.
+summary: Cessação da comissão de serviço do licenciado [nome] e nomeação da licenciada [nome] como diretora de serviços de
+  Comunicação, Marketing e Assessoria de Imprensa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o Conselho Diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 10 de outubro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º, do anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Dar por finda a comissão de serviço do licenciado Jonas David Marinho Batista, no cargo de Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM), com efeitos a 17 de novembro de 2024.
+1 - Dar por finda a comissão de serviço do licenciado [nome], no cargo de Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM), com efeitos a 17 de novembro de 2024.
 
-2 - Proceder à nomeação da licenciada Susana Alexandra Coelho Duarte, em regime de substituição, como Diretora de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM).
+2 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM).
 
 3 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM), o cargo de dirigente intermédio de 2.º grau.
 
@@ -113,32 +115,6 @@ Assim, o Conselho Diretivo da Agência para a Integração, Migrações e Asilo,
 
 ## ANEXO — Síntese curricular
 
-Nome: Susana Alexandra Coelho Duarte
-
-Data de nascimento: [data]
-
-Nacionalidade: Portuguesa
-
-Naturalidade: Lisboa, Avenidas Novas
-
-Habilitações académicas:
-
-2021/2022 - Pós-graduação em Imagem, Protocolo e Organização de Eventos (16 valores)
-
-2007/2010 - Mestrado em Relações Diplomáticas e Cooperação (16 valores)
-
-2002/2006 - Licenciatura em Relações Internacionais (15 valores)
-
-Experiência Profissional relevante para função:
-
-Chefe do Gabinete de Marketing e Comunicação e Gestora de Eventos da idD Portugal Defence (outubro 2023/novembro 2024)
-
-Técnica de Relações Internacionais na ASAE (maio 2021/setembro 2023)
-
-Chefe do Gabinete de Imagem e Relações-Públicas da EID (outubro 2018/maio 2019)
-
-Responsável pelas Relações Institucionais da Embaixada das Filipinas em Portugal (outubro 2014/março 2016)
-
-Oficial da Marinha Portuguesa - área do Protocolo e organização de eventos (maio 2007/maio 2013)
+[…]
 
 318366851

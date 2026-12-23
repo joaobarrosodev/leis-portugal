@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ i) Planta de Enquadramento, à escala 1:350.000;
 
 ii) Extracto da Planta de Ordenamento do PDM de Redondo, à escala 1:25.000;
 
-iii) Extracto da Planta de Condicionantes do PDM de Redondo, à escala 1: 25.000;
+iii) [nome], à escala 1: 25.000;
 
 iv) Planta de Apresentação, à escala 1: 5 000;
 
@@ -340,7 +342,7 @@ f) Faixas de protecção e zonas de estradas.
 
 2 - O património edificado corresponde a:
 
-a) Monte da Palheta e Ermida S. Barnabé
+a) Monte da [nome]
 
 3 - O património arqueológico corresponde a:
 
@@ -486,7 +488,7 @@ e) Espaços de Recreio, Lazer e Serviços:
 
 a) Mata de Protecção I;
 
-b) Mata Ribeirinha e Matos Ripícolas I
+b) [nome] I
 
 c) Outras Áreas de Protecção;
 
@@ -990,7 +992,7 @@ Com o fim de salvaguardar a qualidade urbanística, arquitectónica e paisagíst
 
 ### CAPÍTULO VI — Disposições finais
 
-###### Artigo 44.º — Alteração do PDM do Redondo
+###### Artigo 44.º — Alteração do PDM [nome]
 
 1 - A Planta de Implantação do PPHP altera a Planta de Ordenamento do Plano Director Municipal do Redondo, nos termos do número seguinte.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Para conhecimento da interessada torna-se pública, após deliberação tomada n
 
 Lista de classificação final:
 
-1 - Dra. Maria José Fialho Barata Enes Gaião Silva - 19,7 valores (dezanove valores e sete centésimas).
+1 - Dra. [nome] - 19,7 valores (dezanove valores e sete centésimas).
 
 7 de abril de 2026. - A Vogal Executiva do Conselho de Administração, Lúcia da Silva Marinho.
 

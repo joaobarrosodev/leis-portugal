@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:69846818:por
 title: Regulamento n.º 435/2015
 short_title: null
-summary: Regulamento do Prémio Literário «Alves Redol»
+summary: Regulamento do Prémio Literário «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Regulamento n.º 435/2015
 
-Nos termos do artigo 139.º, conjugado com o n.º 1 do artigo 8.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o Regulamento do Prémio Literário "Alves Redol", aprovado pela assembleia municipal na sua sessão de ordinária de 2015/06/25, mediante proposta da câmara municipal, aprovada na sua reunião ordinária de 2015/04/08, conforme consta do edital n.º 323/2015, datado de 2015/07/01.
+Nos termos do artigo 139.º, conjugado com o n.º 1 do artigo 8.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o Regulamento do Prémio Literário "[nome]", aprovado pela assembleia municipal na sua sessão de ordinária de 2015/06/25, mediante proposta da câmara municipal, aprovada na sua reunião ordinária de 2015/04/08, conforme consta do edital n.º 323/2015, datado de 2015/07/01.
 
-Regulamento do Prémio Literário "Alves Redol"
+Regulamento do Prémio Literário "[nome]"
 
-1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "Alves Redol", prestando, desta forma, homenagem à memória do grande romancista vila-franquense, através do incentivo à criatividade literária nos géneros de conto e romance.
+1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "[nome]", prestando, desta forma, homenagem à memória do grande romancista vila-franquense, através do incentivo à criatividade literária nos géneros de conto e romance.
 
 2 - As modalidades literárias aceites neste Prémio são:
 
@@ -126,7 +128,7 @@ Departamento de Cultura e Educação
 
 Biblioteca Municipal de Vila Franca de Xira/Fábrica das Palavras
 
-Prémio Literário "Alves Redol"
+Prémio Literário "[nome]"
 
 Largo Mário Magalhães Infante, 14
 
@@ -136,11 +138,11 @@ Cais de Vila Franca de Xira
 
 11 - O júri será constituído por três elementos:
 
-Miguel Real/escritor e crítico literário
+[nome]/escritor e crítico literário
 
-Manuel Frias Martins/Representante da Associação Portuguesa de Críticos Literários
+[nome]/Representante da Associação Portuguesa de Críticos Literários
 
-Ana Cristina Silva/escritora vila-franquense e representante do município de Vila Franca de Xira
+[nome]/escritora vila-franquense e representante do município de Vila Franca de Xira
 
 12 - Serão atribuídos os seguintes prémios em cada uma das modalidades:
 
@@ -168,7 +170,7 @@ Ana Cristina Silva/escritora vila-franquense e representante do município de Vi
 
 18 - A Câmara Municipal de Vila Franca de Xira poderá apoiar a edição dos trabalhos premiados, através de uma eventual aquisição de um determinado número de exemplares, devidamente ponderada em momento próprio.
 
-18.1 - Para efeitos do apoio à edição, a editora terá de obrigatoriamente incluir no corpo gráfico da obra a menção do Prémio Literário Alves Redol, bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas e Documentação.
+18.1 - Para efeitos do apoio à edição, a editora terá de obrigatoriamente incluir no corpo gráfico da obra a menção do Prémio Literário [nome], bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas e Documentação.
 
 19 - As obras não premiadas poderão ser levantadas pelos autores na Biblioteca Municipal de Vila Franca de Xira, até dois meses após a divulgação dos prémios, não assumindo a Câmara Municipal de Vila Franca de Xira qualquer responsabilidade findo o prazo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Despacho (extrato) n.º 364/2024](https://diar
 
 Onde se lê:
 
-«Rúben Casquinha de Lima»
+«[nome]»
 
 deve ler-se:
 
-«Rúben Casquinha de Lima - com efeitos a partir do dia 1 de dezembro de 2023».
+«[nome] - com efeitos a partir do dia 1 de dezembro de 2023».
 
 18 de janeiro de 2024. - O Secretário-Geral, Albino de Azevedo Soares.
 

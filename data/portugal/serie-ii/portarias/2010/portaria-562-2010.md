@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:760468:por
 title: Portaria n.º 562/2010
 short_title: null
-summary: Concessão da medalha de mérito militar, de 1.ª classe, ao coronel Carlos Marcelino Nunes Leitão
+summary: Concessão da medalha de mérito militar, de 1.ª classe, ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 562/2010
 
-Louvo o coronel TABST NIP 016572-H, Carlos Marcelino Nunes Leitão, pelas excepcionais qualidades pessoais, militares e profissionais evidenciadas ao longo dos últimos três anos em que prestou serviço no Centro de Apoio Social de Oeiras (CAS Oeiras), do Instituto de Acção Social das Forças Armadas, I. P. (IASFA).
+Louvo o coronel TABST NIP [número], [nome], pelas excepcionais qualidades pessoais, militares e profissionais evidenciadas ao longo dos últimos três anos em que prestou serviço no Centro de Apoio Social de Oeiras (CAS Oeiras), do Instituto de Acção Social das Forças Armadas, I. P. (IASFA).
 
 Neste período, desempenhando as funções de subdirector, revelou inexcedível entusiasmo e excelente capacidade de trabalho ao dirigir de forma determinada e muito eficiente o Serviço de Apoio Social (SASOC), o Serviço de Apoio Habitacional (SAHAB), o Gabinete de Segurança e o Gabinete de Informática do CAS Oeiras por delegação do director, tendo sido notórios os resultados alcançados.
 
@@ -94,13 +96,13 @@ Em acções de apoio ao director, coordenou, designadamente, a elaboração da p
 
 Planeou e dirigiu de forma muito eficaz e ponderada a reformulação do Serviço de Alimentação aquando das obras de reestruturação, garantindo a qualidade e o mínimo de transtorno aos beneficiários, tendo sido relevante a sua acção para o êxito desta operação, a qual mereceu os mais rasgados elogios dos utentes, o que em muito prestigiou o Instituto.
 
-Denotando uma inexcedível dedicação ao serviço e um elevado espírito de missão em todas as acções de planeamento, quer de cerimónias públicas, quer de outras relativas à vida interna e diária do CAS Oeiras, o coronel Marcelino Leitão sempre se distinguiu pela excelência do trabalho realizado, contribuindo assim para a dignificação das suas funções de subdirector.
+Denotando uma inexcedível dedicação ao serviço e um elevado espírito de missão em todas as acções de planeamento, quer de cerimónias públicas, quer de outras relativas à vida interna e diária do CAS Oeiras, o coronel [nome] sempre se distinguiu pela excelência do trabalho realizado, contribuindo assim para a dignificação das suas funções de subdirector.
 
 Merecem especial destaque a ponderação, equilíbrio, solidez de princípios e sentido das realidades, sempre patentes na formulação de propostas e pareceres, e ainda pela postura aberta, dialogante, franca, serena e firme com que orientou as acções e tarefas dos seus subordinados, promovendo um saudável ambiente de trabalho e espírito de equipa.
 
-Em toda a sua actividade, o coronel Carlos Marcelino Nunes Leitão revelou, ainda, uma sólida formação militar, elevados dotes de carácter, lealdade, abnegação, grande capacidade de liderança e elevado sentido do dever, espírito de sacrifício e de obediência, o que se reflectiu de forma muito positiva no cumprimento da missão do CAS Oeiras, tornando-se merecedor que os serviços por si prestados sejam considerados extraordinários, relevantes e de elevadíssimo mérito.
+Em toda a sua actividade, o coronel [nome] revelou, ainda, uma sólida formação militar, elevados dotes de carácter, lealdade, abnegação, grande capacidade de liderança e elevado sentido do dever, espírito de sacrifício e de obediência, o que se reflectiu de forma muito positiva no cumprimento da missão do CAS Oeiras, tornando-se merecedor que os serviços por si prestados sejam considerados extraordinários, relevantes e de elevadíssimo mérito.
 
-Assim, pela competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 20.º, na alínea a) do artigo 22.º e no n.º 2 do artigo 23.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar, de 1.ª classe, ao coronel TABST Carlos Marcelino Nunes Leitão.
+Assim, pela competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 20.º, na alínea a) do artigo 22.º e no n.º 2 do artigo 23.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar, de 1.ª classe, ao coronel TABST [nome].
 
 12 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

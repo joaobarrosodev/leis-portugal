@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,36 +102,36 @@ Lista n.º 428/2024
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Alessandra Pinheiro da Silva | 03/05/1981 |
-| Bianca Cardoso da Silva | 04/08/1996 |
-| Davi Ferreira Lopes | 18/11/1992 |
-| Dayse Lino Batista Franco | 29/03/1987 |
-| Débora Cristina Felix Bilizario de Paula | 28/10/1992 |
-| Douglas Nogueira da Silva | 02/03/1993 |
-| Eduarda Barreto de Souza | 16/06/1998 |
-| Fabiúla da Hora Silva | 19/04/2002 |
-| Francisca Soraya Pereira Boto de Sena Silva | 17/12/1972 |
-| Graziele de Oliveira Silva | 06/11/1989 |
-| Guilherme Benaduce da Costa | 17/06/1990 |
-| Gustavo Furtado de Araujo | 01/06/1982 |
-| Jenifer Esther Ferreira Gonçalves Nascimento | 28/11/1997 |
-| João Cicero Pinheiro dos Santos | 22/10/1988 |
-| Joao Victor Carapina de Souza | 25/10/2000 |
-| João Vitor de Paula | 28/11/1982 |
-| Jonatas Aurelio da Silva | 29/06/1985 |
-| José Alonso de Andrade | 05/10/1977 |
-| Juliana Poncio Eliseu | 15/10/1980 |
-| Marcelo Yugo Utsunomiya Tonossu | 14/03/1993 |
-| Marcio Siqueira | 09/07/1976 |
-| Maria Clea Vieira Lima | 30/06/1950 |
-| Mariana Gomes Sell | 18/11/1994 |
-| Marilza Aparecida de Jesus | 14/01/1962 |
-| Naiara Alves da Silva | 09/03/1988 |
-| Poliani Gomes Torres | 03/02/1997 |
-| Renata Costa de Mattos | 04/03/1986 |
-| Richard Alexandre Silva | 22/06/1975 |
-| Rodrigo Gramelisch do Nascimento | 12/08/1988 |
-| Ronaldo Pessoa Pinto | 14/11/1995 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 26 de dezembro de 2024. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

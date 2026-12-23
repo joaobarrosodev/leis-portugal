@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,17 +162,17 @@ Presidente - Prof. Doutor Jorge Alberto Guerra Justino, presidente do Instituto 
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria Antónia Miranda Rebelo Botelho Alfaro Velez, professora-coordenadora da Escola Superior de Enfermagem Francisco Gentil de Lisboa.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Enfermagem Francisco Gentil de Lisboa.
 
-Professora Maria Fernanda Gaspar Brites, professora-coordenadora da Escola Superior de Enfermagem Maria Fernanda Resende de Lisboa.
+Professora [nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
-Professora Maria Vitória Barros de Castro Parreira, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+Professora [nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Professora Ana Maria Batista Oliveira Dias Malva Vaz, professora-coordenadora e vice-presidente do Instituto Politécnico de Castelo Branco.
+Professora [nome], professora-coordenadora e vice-presidente do Instituto Politécnico de Castelo Branco.
 
-Professor Manuel José Lopes, professor-coordenador da Escola Superior de Enfermagem São João de Deus - Évora.
+Professor [nome], professor-coordenador da Escola Superior de Enfermagem São João de Deus - Évora.
 
 15 - Nos termos do n.º 3 do artigo 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o presidente do Instituto Politécnico de Santarém poderá delegar a presidência do júri.
 

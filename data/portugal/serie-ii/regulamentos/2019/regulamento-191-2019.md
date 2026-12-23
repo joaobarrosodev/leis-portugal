@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -398,7 +400,7 @@ j) Outros usos não especificados: 35 %.
 
 4 - Para efeitos da determinação do montante das taxas devidas, remete-se para o Regulamento Municipal de Taxas (RTTL);
 
-5 - O depósito dos montantes das taxas devidas poderá ser efetuado na conta IBAN PT50 0035 0543 00000099630 96 da Caixa Geral de Depósitos a favor do Município de Óbidos.
+5 - O depósito dos montantes das taxas devidas poderá ser efetuado na conta IBAN [número] 96 da Caixa Geral de Depósitos a favor do Município de Óbidos.
 
 ### Capítulo III — Procedimentos e casos especiais
 

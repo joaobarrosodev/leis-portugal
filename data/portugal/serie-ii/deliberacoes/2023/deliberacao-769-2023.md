@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:216769579:por
 title: Deliberação n.º 769/2023
 short_title: null
-summary: Cessação de funções, a seu pedido, do licenciado Pedro Miguel da Silva Abreu no cargo de chefe da Divisão do Gabinete
-  de Avaliação e Auditoria
+summary: Cessação de funções, a seu pedido, do licenciado [nome] no cargo de chefe da Divisão do Gabinete de Avaliação e Auditoria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +112,7 @@ validation:
 
 # Deliberação n.º 769/2023
 
-1 - Ao abrigo do disposto na alínea i) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, 64/11, de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, cessa funções, a seu pedido, no cargo de Chefe de Divisão do Gabinete de Avaliação e Auditoria, o licenciado Pedro Miguel da Silva Abreu, para o qual havia sido designado, em regime de substituição, através da [Deliberação n.º 1275/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1275-2021-176128953), publicada no Diário da República, 2.ª série, n.º 244, de 20 de dezembro de 2021.
+1 - Ao abrigo do disposto na alínea i) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, 64/11, de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, cessa funções, a seu pedido, no cargo de Chefe de Divisão do Gabinete de Avaliação e Auditoria, o licenciado [nome], para o qual havia sido designado, em regime de substituição, através da [Deliberação n.º 1275/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1275-2021-176128953), publicada no Diário da República, 2.ª série, n.º 244, de 20 de dezembro de 2021.
 
 2 - A referida cessação de funções produz efeitos a 30 de junho de 2023.
 

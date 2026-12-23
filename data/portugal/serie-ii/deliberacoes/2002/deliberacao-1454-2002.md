@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1454/2002. - Por deliberação do conselho de administração deste Hospital de 18 de Setembro de 2002, foi homologada a lista de classificação final do concurso interno de ingresso para provimento de um lugar de assistente de anestesiologia da carreira médica hospitalar:
 
-1.º Lúcia de Fátima Fraga Martins Crisóstomo - 17,6 valores.
+1.º [nome] - 17,6 valores.
 
-2.º Maria Manuela Simões Ramos dos Santos - 15,6 valores.
+2.º [nome] - 15,6 valores.
 
 Da presente homologação há direito a recurso, nos termos do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro.
 

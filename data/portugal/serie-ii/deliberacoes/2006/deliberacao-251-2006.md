@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 251/2006. - Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, E. P. E., de 4 de Janeiro de 2006:
 
-Cláudia Maria Batista Domingos, assistente administrativa deste Centro Hospitalar - exonerada da função pública, nos termos do artigo 16.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa deste Centro Hospitalar - exonerada da função pública, nos termos do artigo 16.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Fevereiro de 2006. - O Vogal do Conselho de Administração, João Maria Roxo Vaz Rico.

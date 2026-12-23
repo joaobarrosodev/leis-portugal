@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,15 +115,15 @@ Considerando que a deliberação da Comissão Directiva do Programa Operacional 
 
 Assim, nos termos das competências próprias definidas na alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e pelo [Decreto-Lei n.º 99/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2009-607729), de 28 de Abril, e ao abrigo da faculdade de subdelegação prevista no Despacho do Ministro das Obras Públicas, Transportes e Comunicações n.º 6028/2009, de 13 de Fevereiro, a Comissão Directiva do POVT deliberou, a 7 de Maio de 2009, o seguinte:
 
-1 - Subdelegar todas as competências relativas ao Programa Operacional das Acessibilidades e Transportes e à gestão da Estrutura Sectorial dos Transportes do Fundo de Coesão II, previstas no acima indicado [Despacho n.º 6028/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6028-2009-3172799) do Ministro das Obras Públicas, Transportes e Comunicações, no Vogal Executivo da Comissão Directiva do POVT, Germano Farias Martins, com excepção das referidas no ponto 3 da presente deliberação.
+1 - Subdelegar todas as competências relativas ao Programa Operacional das Acessibilidades e Transportes e à gestão da Estrutura Sectorial dos Transportes do Fundo de Coesão II, previstas no acima indicado [Despacho n.º 6028/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6028-2009-3172799) do Ministro das Obras Públicas, Transportes e Comunicações, no Vogal Executivo da Comissão Directiva do POVT, [nome], com excepção das referidas no ponto 3 da presente deliberação.
 
-Nas ausências, faltas ou impedimentos do Vogal Executivo da Comissão Directiva do POVT, Germano Farias Martins, deve ser substituído pela Presidente da Comissão Directiva do POVT, Helena da Conceição Pinheiro Lourenço de Azevedo, no exercício das competências previstas neste número;
+Nas ausências, faltas ou impedimentos do Vogal Executivo da Comissão Directiva do POVT, [nome], deve ser substituído pela Presidente da Comissão Directiva do POVT, [nome], no exercício das competências previstas neste número;
 
-2 - No âmbito das competências subdelegadas no Vogal Executivo Germano Farias Martins compete-lhe designadamente validar a despesa a apresentar ao Instituto Financeiro do Desenvolvimento Regional (IFDR), remetendo-lhe as respectivas propostas de certificação de despesa elegível do Programa Operacional das Acessibilidades e Transportes e os pedidos de pagamento relativos à Estrutura Sectorial dos Transportes Fundo de Coesão II e autorizar os pagamentos relativos a despesa elegível validada aos beneficiários dos financiamentos;
+2 - No âmbito das competências subdelegadas no Vogal Executivo [nome] compete-lhe designadamente validar a despesa a apresentar ao Instituto Financeiro do Desenvolvimento Regional (IFDR), remetendo-lhe as respectivas propostas de certificação de despesa elegível do Programa Operacional das Acessibilidades e Transportes e os pedidos de pagamento relativos à Estrutura Sectorial dos Transportes Fundo de Coesão II e autorizar os pagamentos relativos a despesa elegível validada aos beneficiários dos financiamentos;
 
-3 - Subdelegar as competências relativas ao exercício das funções da área do Controlo de 1.º Nível do Programa Operacional das Acessibilidades e Transportes e da Estrutura Sectorial dos Transportes Fundo de Coesão II, de modo a acautelar o princípio da segregação de funções desta área, na Presidente da Comissão Directiva do POVT, Helena da Conceição Pinheiro Lourenço de Azevedo;
+3 - Subdelegar as competências relativas ao exercício das funções da área do Controlo de 1.º Nível do Programa Operacional das Acessibilidades e Transportes e da Estrutura Sectorial dos Transportes Fundo de Coesão II, de modo a acautelar o princípio da segregação de funções desta área, na Presidente da Comissão Directiva do POVT, [nome];
 
-4 - O Chefe de Projecto da Estrutura de Apoio Técnico do Programa Operacional das Acessibilidades e Transportes, Duarte Paulo de Abreu Ladeira, reporta directamente ao Vogal Executivo da Comissão Directiva do POVT, Germano Farias Martins.
+4 - O Chefe de Projecto da Estrutura de Apoio Técnico do Programa Operacional das Acessibilidades e Transportes, [nome], reporta directamente ao Vogal Executivo da Comissão Directiva do POVT, [nome].
 
 5 - A subdelegação de competências previstas nas alíneas d), e) e f) do n.º 2 do acima referido [Despacho n.º 6028/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6028-2009-3172799) fica limitada à realização de despesas de valor igual ou inferior a 25.000(euro) (vinte e cinco mil euros), acrescido de IVA à taxa legal em vigor;
 

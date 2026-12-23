@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ O presente relatório visa cumprir o estipulado no artigo 8.º, n.º 2, do RGTAL
 
 2 - Bases teóricas da fundamentação
 
-A fundamentação económico-financeira das taxas municipais é uma temática que nunca atraiu de forma significativa a atenção dos economistas em Portugal. Com efeito, quando se consulta a literatura especializada sobre finanças públicas e sobre finanças locais, não são muitos os trabalhos que se encontram sobre esta matéria. Os trabalhos desenvolvidos/coordenados pelo José Silva Costa (professor catedrático da Faculdade de Economia da Universidade do Porto) em meados da década de 90 constituem uma excepção nesta matéria, servindo hoje como referência para este tipo de trabalho (1).
+A fundamentação económico-financeira das taxas municipais é uma temática que nunca atraiu de forma significativa a atenção dos economistas em Portugal. Com efeito, quando se consulta a literatura especializada sobre finanças públicas e sobre finanças locais, não são muitos os trabalhos que se encontram sobre esta matéria. Os trabalhos desenvolvidos/coordenados pelo [nome] (professor catedrático da Faculdade de Economia da Universidade do Porto) em meados da década de 90 constituem uma excepção nesta matéria, servindo hoje como referência para este tipo de trabalho (1).
 
 Analisando a bibliografia existente sobre a fundamentação económico-financeira das taxas municipais, imediatamente se conclui que existe uma enorme diversidade de tipologias de taxas municipais. O mesmo acontece com os referenciais de fixação dessas taxas, que em certos casos é o custo da contrapartida, mas em muitos outros é o benefício, o custo de oportunidade, a capacidade económica, as externalidades negativas ou, mesmo, o mercado. Os Quadro 2.1 a 2.8 procuram sintetizar as principais tipologias de taxas municipais e os seus referenciais de fixação.
 
@@ -1313,9 +1315,9 @@ Para o efeito, considerou-se o disposto no n.º 1 do artigo 4.º do RGTAL, que c
 
 O contexto do seu desenvolvimento correspondeu, em larga medida, a um exercício simultâneo de fundamentação e de revisão/actualização da tabela pré-existente. Assim, mais do que fundamentar a tabela existente, procurou-se fundamentar uma «nova» tabela, aspecto que permitiu que as taxas a adoptar pelo município tenham vindo a aproximar em muitos casos às taxas teóricas por nós apuradas. Percorrendo o capítulo de fundamentação propriamente dita (capítulo 4), verifica-se assim que a generalidade das taxas a aplicar no município de Penafiel cumprem o princípio da proporcionalidade.
 
-(1) Costa, José S. (1995), «Uma Proposta de Metodologia de Revisão da Tabela de Taxas dos Municípios Portugueses», Revista de Administração Local, n.º 146.
+(1) Costa, [nome] (1995), «Uma Proposta de Metodologia de Revisão da Tabela de Taxas dos Municípios Portugueses», Revista de Administração Local, n.º 146.
 
-Costa, José S., Mário R. Silva, Joaquim S. Carvalho e Armando D. Gomes (1998), Taxas e Tarifas Municipais, ISFEP (Estudo elaborado para a Comissão de Coordenação da Região Norte).
+Costa, [nome], [nome], [nome] (1998), Taxas e Tarifas Municipais, ISFEP (Estudo elaborado para a Comissão de Coordenação da Região Norte).
 
 1 de Março de 2010. - O Presidente da Câmara, Alberto Santos.
 

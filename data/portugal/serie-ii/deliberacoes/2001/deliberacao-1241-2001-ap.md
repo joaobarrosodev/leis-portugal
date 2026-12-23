@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1241/2001 - AP. - Por deliberações do conselho de administração de 31 de Maio de 2001:
 
-Jaime Milheiro de Oliveira Barbosa - renovada a comissão de serviço no cargo de director do departamento de psiquiatria com efeitos a 2 de Maio de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovada a comissão de serviço no cargo de director do departamento de psiquiatria com efeitos a 2 de Maio de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Junho de 2001. - O Chefe de Repartição, Domingos Moreira Lopes.

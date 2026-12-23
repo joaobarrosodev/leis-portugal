@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 804/2003 (2.ª série)
 
-Edital n.º 804/2003 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia da área científica de Engenharia Matemática, grupo de disciplinas de Álgebra e Análise, aberto pelo edital n.º 359/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, é o seguinte:
+Edital n.º 804/2003 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia da área científica de Engenharia Matemática, grupo de disciplinas de Álgebra e Análise, aberto pelo edital n.º 359/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, é o seguinte:
 
 Vogais:
 
-Helmuth Robert Malonek, professor catedrático do Departamento de Matemática da Universidade de Aveiro.
+[nome], professor catedrático do Departamento de Matemática da Universidade de Aveiro.
 
-Isabel Maria Narra de Figueiredo, professora associada com agregação do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professora associada com agregação do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-José Rodrigues Santos de Sousa Ramos, professor associado do Departamento de Matemática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+[nome], professor associado do Departamento de Matemática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Ilídio Adérito Barreiras Fonseca, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Maria Helena Pereira de Almeida Ferreira Vieira da Silva, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 30 de Junho de 2003. - O Presidente, Luís J. S. Soares.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515684:por
 title: Deliberação n.º 1622/2010
 short_title: null
-summary: Trabalho a tempo parcial da Dr.ª Maria Teresa Magalhães Colaço, assistente graduada de pediatria
+summary: Trabalho a tempo parcial da Dr.ª [nome], assistente graduada de pediatria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E. de 16 de Março de 2010.
 
-Maria Teresa Magalhães Colaço, Assistente Graduada de Pediatria, foi autorizada a praticar o regime de trabalho a tempo parcial com a redução do seu horário para 28 horas semanais, ao abrigo do artigo 142.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a partir de 1 de Julho de 2010. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Assistente Graduada de Pediatria, foi autorizada a praticar o regime de trabalho a tempo parcial com a redução do seu horário para 28 horas semanais, ao abrigo do artigo 142.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a partir de 1 de Julho de 2010. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Setembro de 2010. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

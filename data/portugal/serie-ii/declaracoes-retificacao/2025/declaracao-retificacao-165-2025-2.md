@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ Por ter saído com inexatidão o Despacho n.º 14765/2024, publicado no Diário 
 
 «Por escolha, à categoria de subchefe do grupo 2 - PEM do QPMM, nos termos do disposto no n.º 7, do [Decreto-Lei n.º 376/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1985-176991), de 26 de setembro, em virtude da alteração do [Decreto-Lei n.º 191/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1984-386424), de 8 de junho, que veio dar nova redação ao n.º 4 do artigo 10.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, o seguinte guarda de 1.ª classe do grupo 2 - PEM:
 
-32000494, Carlos Fernando Almeida Veiga que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c) e d) do n.º 2.º e na alínea e) do n.º 4.º do grupo 2 - PEM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, em consequência da promoção do 32000290 subchefe da PEM Joaquim Pedro Dias Martins Fornelos, a contar de 1 de outubro de 2023, data a partir da qual lhe conta a respetiva antiguidade.»
+[número], [nome] que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c) e d) do n.º 2.º e na alínea e) do n.º 4.º do grupo 2 - PEM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, em consequência da promoção do [número] subchefe da PEM [nome], a contar de 1 de outubro de 2023, data a partir da qual lhe conta a respetiva antiguidade.»
 
 deve ler-se:
 
 «Por escolha, à categoria de subchefe do grupo 2 - PEM do QPMM, nos termos do disposto no n.º 7, do [Decreto-Lei n.º 376/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1985-176991), de 26 de setembro, em virtude da alteração do [Decreto-Lei n.º 191/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1984-386424), de 8 de junho, que veio dar nova redação ao n.º 4 do artigo 10.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, o seguinte guarda de 1.ª classe do grupo 2 - PEM:
 
-32000494, Carlos Fernando Almeida Veiga, que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c) e d) do n.º 2.º e na alínea e) do n.º 4.º do grupo 2 - PEM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, em consequência da promoção do 32000290, subchefe da PEM Joaquim Pedro Dias Martins Fornelos, a contar de 1 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade.»
+[número], [nome], que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c) e d) do n.º 2.º e na alínea e) do n.º 4.º do grupo 2 - PEM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, em consequência da promoção do [número], subchefe da PEM [nome], a contar de 1 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade.»
 
 5 de fevereiro de 2025. - O Chefe da Repartição de Militarizados e Civis, Paulo Jorge Mateus.
 

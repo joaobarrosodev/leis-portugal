@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ As entidades enumeradas no artigo 1.º procedem ao envio do reporte da informaç
 
 1 - O reporte da informação é remetido ao Banco de Portugal com uma periodicidade trimestral, até aos dias 12 de maio, 11 de agosto, 11 de outubro e 11 de fevereiro relativamente a cada trimestre do ano, respetivamente.
 
-2 - O quadro 40.1 constante no Anexo Ido Regulamento (UE) n.º 2015/534 do Banco Central Europeu de 17 de março de 2015, a que se refere o Anexo I do presente Aviso, é enviado com uma periodicidade anual, até ao dia 11 de fevereiro.
+2 - O quadro 40.1 constante no Anexo [nome] (UE) n.º 2015/534 do Banco Central Europeu de 17 de março de 2015, a que se refere o Anexo I do presente Aviso, é enviado com uma periodicidade anual, até ao dia 11 de fevereiro.
 
 3 - Quando a data limite para envio do reporte terminar em dia não útil, transfere-se o seu termo para o primeiro dia útil seguinte.
 

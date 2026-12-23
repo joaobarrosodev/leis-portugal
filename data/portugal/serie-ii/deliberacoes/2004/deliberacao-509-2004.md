@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 509/2004
 
-Deliberação n.º 509/2004. - Por deliberação do conselho de administração em funções em 22 de Março de 2001, foi autorizada, a seu pedido, a exoneração da enfermeira Maria Céu Santos Oliveira Simões, a partir de 9 de Abril de 2001.
+Deliberação n.º 509/2004. - Por deliberação do conselho de administração em funções em 22 de Março de 2001, foi autorizada, a seu pedido, a exoneração da enfermeira [nome], a partir de 9 de Abril de 2001.
 
 5 de Abril de 2004. - Pelo Conselho de Administração, Paulo Martins.

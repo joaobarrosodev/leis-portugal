@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 994/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 22 de Abril de 2000:
 
-Cristina da Conceição Marinho Gonçalves, José Filipe Jesus Carvalho, Maria Natália Teixeira Ribeiro Sampaio e Paulo Jorge Soares Ferreira - nomeados, precedendo concurso, assistentes administrativos, da carreira administrativa, por urgente conveniência de serviço, a partir de 22 de Maio de 2000. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome], [nome], [nome] - nomeados, precedendo concurso, assistentes administrativos, da carreira administrativa, por urgente conveniência de serviço, a partir de 22 de Maio de 2000. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 23 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

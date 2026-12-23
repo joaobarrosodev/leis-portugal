@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181065807:por
 title: Deliberação n.º 384/2022
 short_title: null
-summary: Designação do licenciado Pedro Jorge Salgado em comissão de serviço, pelo período de três anos, renovável, no cargo
-  de delegado distrital de Leiria
+summary: Designação do licenciado [nome] em comissão de serviço, pelo período de três anos, renovável, no cargo de delegado
+  distrital de Leiria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Pelo aviso n.º 15611/2021, de 19 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202108/0427, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Delegado/a Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o licenciado Pedro Jorge Salgado, em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes;
 
@@ -105,32 +107,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Pedro Jorge Salgado
-
-Data de nascimento: [data]
-
-II - Habilitações Académicas
-
-Mestrado em Engenharia Mecânica - Especialização na área de Sistemas de Produção - Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
-
-III - Formação complementar
-
-Curso de Formação em Gestão Pública - FORGEP, INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas
-
-Curso de Pós-graduação em Regulação Pública e Concorrência - Especialização na área de Regulação Pública da Saúde e Regulação Pública do Medicamento - CEDIPRE - Centro de Estudos de Direito Público e Regulação da Faculdade de Direito da Universidade de Coimbra
-
-IV - Experiência profissional
-
-Desde 01.07.2019 até ao presente, exerceu funções como Coordenador do Núcleo de Veículos da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo - Instituto da Mobilidade e dos Transportes, I. P.
-
-De 15.03.2012 a 28.06.2019, exerceu funções como Técnico Superior na área de engenharia no Núcleo de Veículos da Direção Regional da Mobilidade e dos Transportes do Centro - Instituto da Mobilidade e dos Transportes, I. P.
-
-De 01.06.2005 a 14.03.2012, foi responsável pela manutenção, instalação, conservação e reparação de equipamentos eletromecânicos, instalados em edifícios de tribunais. Para além disso, colaborou na adaptação e projeto de novas instalações e novas soluções a implementar em tribunais na Divisão de Infraestruturas, da Direção Geral da Administração da Justiça - Ministério da Justiça.
-
-V - Formação profissional
-
-No decurso da sua atividade adquiriu formação específica na área de veículos e áreas da administração pública, designadamente: Regulamento Geral sobre a Proteção de Dados, Falsificação de Cartas de Condução e Tráfico e Viciação de Veículos, SIADAP - Sistema Integrado de Avaliação de Desempenho da Administração Pública, Lei Geral do Trabalho em Funções Públicas, Contratação Pública, Lei-Quadro das Autoridades Reguladoras, Oportunidades de Financiamento através de Programas da União Europeia e de âmbito mais alargado, Formação Pedagógica Inicial de Formadores, Empreendedorismo de Base Tecnológica, Análise e Investigação de Acidentes Rodoviários, Tacógrafos e Tempos de Condução e Repouso, Gestão da Qualidade, Código do Procedimento Administrativo.
+[…]
 
 315136108

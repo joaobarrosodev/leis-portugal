@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1436452:por
 title: Portaria n.º 671/2011
 short_title: null
-summary: Promove o capitão TMI (096796-D) Florindo Miguel de Matos Canas a major
+summary: Promove o capitão TMI ([número]) [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de oficiais TMI
 
 Major:
 
-CAP - TMI - Q - 096796-D - Florindo Miguel de Matos Canas - DI.
+CAP - TMI - Q - [número] - [nome] - DI.
 
 Ao abrigo do n.º 5 do artigo 165.º do EMFAR, ocupa transitoriamente a vaga de COR TMI em aberto no quadro especial.
 
@@ -104,6 +106,6 @@ Conta a antiguidade e os efeitos administrativos desde 01OUT2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204965636

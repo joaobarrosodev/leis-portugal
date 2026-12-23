@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -435,7 +437,7 @@ t.NR - taxa Não Recenseado
 
 ###### Artigo 11.º — Loja Solidária
 
-1 - A Loja Solidária Recicl(Arte) assenta em princípios de cidadania ativa e responsabilidade social, pretendendo ser uma resposta da comunidade para a comunidade, numa ótica de subsistência do espaço.
+1 - A [nome](Arte) assenta em princípios de cidadania ativa e responsabilidade social, pretendendo ser uma resposta da comunidade para a comunidade, numa ótica de subsistência do espaço.
 
 2 - Os bens adquiridos poderão ter um valor mínimo de 0,50(euro) (cinquenta cêntimos) por peça e um valor máximo de 6,00(euro) (seis euros), conforme a tabela afixada na Loja Solidária.
 

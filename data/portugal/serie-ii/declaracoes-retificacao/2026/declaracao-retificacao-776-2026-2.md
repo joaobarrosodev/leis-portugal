@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ No quadro, onde se lê:
 
 | Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Ana Rita Neves Ascensão | Técnico superior | 3.ª posição, 26.º nível | 01/04/2026 |
+| [nome] | Técnico superior | 3.ª posição, 26.º nível | 01/04/2026 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Ana Rita Neves Ascensão | Técnico superior | 1.ª posição, 16.º nível | 01/04/2026 |
+| [nome] | Técnico superior | 1.ª posição, 16.º nível | 01/04/2026 |
 
 1 de setembro de 2026. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 

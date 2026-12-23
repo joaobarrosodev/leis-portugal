@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Por deliberação do Conselho de Administração de 29.08.2008, prorrogado o regime de horário acrescido às enfermeiras abaixo mencionadas, terminando o mesmo a 31.12.2008:
 
-Ana Paula Santos Ferreira Marques Lucas - Enfermeira Especialista
+[nome] - Enfermeira Especialista
 
-Cidália Maria Martins Cavaco - Enfermeira Graduada
+[nome] - Enfermeira Graduada
 
-Maria Antonieta Vicente Mendes Murcho - Enfermeira Especialista
+[nome] - Enfermeira Especialista
 
-Maria de Fátima Figueiredo Brito - Enfermeira Especialista
+[nome] - Enfermeira Especialista
 
-Maria de Fátima Serra Fernandes Nunes - Enfermeira Graduada
+[nome] - Enfermeira Graduada
 
-Maria de Lurdes Tiago do Carmo - Enfermeira Especialista
+[nome] - Enfermeira Especialista
 
-Maria Manuela Mamede da Palma - Enfermeira Especialista
+[nome] - Enfermeira Especialista
 
-3 de Setembro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+3 de Setembro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

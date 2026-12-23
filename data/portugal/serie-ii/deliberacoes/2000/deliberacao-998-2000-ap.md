@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Deliberação n.º 998/2000 - AP. - Por deliberações do conselho de administra
 
 Autorizada a transição, nos termos do n.º 2 do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, para a categoria de enfermeiro graduado, com efeitos a partir das datas indicadas:
 
-António Carlos Amaral - 3 de Janeiro de 2000.
+[nome] - 3 de Janeiro de 2000.
 
-Ermelinda Leitão Bordalo - 5 de Abril de 2000.
+[nome] - 5 de Abril de 2000.
 
-Maria Goreti Correia Nogueira Fernandes - 1 de Maio de 2000.
+[nome] - 1 de Maio de 2000.
 
 25 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

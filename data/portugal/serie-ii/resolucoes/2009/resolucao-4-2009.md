@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,17 +118,17 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 1 - Nomear, ao abrigo do disposto no n.º 1 do artigo 5.º do [Decreto-Lei n.º 104/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1997-476739), de 29 de Abril, na redacção conferida pelo [Decreto-Lei n.º 141/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2008-454338), de 22 de Julho, e nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, sob proposta do Ministro de Estado e das Finanças e do Ministro das Obras Públicas, Transportes e Comunicações, os seguintes membros do conselho de administração da REFER - Rede Ferroviária Nacional, E. P. E.:
 
-a) Presidente - Luís Filipe Melo e Sousa Pardal;
+a) Presidente - [nome];
 
-b) Vice-presidente - Alfredo Vicente Pereira;
+b) Vice-presidente - [nome];
 
 c) Vogais:
 
-Romeu Costa Reis;
+[nome];
 
-Alberto José Engenheiro Castanho Ribeiro;
+[nome];
 
-Carlos Alberto João Fernandes.
+[nome].
 
 2 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
 

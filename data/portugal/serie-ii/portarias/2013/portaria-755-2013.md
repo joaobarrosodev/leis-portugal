@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Nestes termos e em conformidade com o disposto no artigo 22.º do [Decreto-Lei n
 
 Manda o Governo, pela Ministra de Estado e das Finanças e pelo Ministro da Administração Interna, o seguinte:
 
-1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Alandroal, com vista à reabilitação do prédio urbano inscrito na matriz predial sob o artigo 1290 da freguesia de Alandroal (Nossa Senhora da Conceição) e descrito na Conservatória do registo predial sob o n.º 238/19890123 até ao montante global de (euro) 593.409,39, o qual inclui o IVA nos termos legais.
+1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Alandroal, com vista à reabilitação do prédio urbano inscrito na matriz predial sob o artigo [número] da freguesia de Alandroal (Nossa Senhora da Conceição) e descrito na Conservatória do registo predial sob o n.º [número] até ao montante global de (euro) 593.409,39, o qual inclui o IVA nos termos legais.
 
 2.º O encargo orçamental resultante da execução do presente diploma não poderá, em cada ano económico, exceder as seguintes importâncias:
 

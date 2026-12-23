@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,59 +97,59 @@ Na página 16697 coluna 2.ª Onde se lê
 
 Júri B
 
-José Carlos Lopes, Procurador-Geral-Adjunto, Presidente;
+[nome], Procurador-Geral-Adjunto, Presidente;
 
-Francisco António Pedrosa Areal Rhotes, Juiz Desembargador;
+[nome], Juiz Desembargador;
 
-José António Sousa Gomes, Inspector Tributário;
+[nome], Inspector Tributário;
 
-Luís Pereira Coutinho, Professor Universitário;
+[nome], Professor Universitário;
 
-Maria Augusta Antunes, Advogada.
+[nome], Advogada.
 
 Suplentes:
 
-Afonso Nunes Figueiredo Patrão, Docente Universitário;
+[nome], Docente Universitário;
 
-António Ferreira Gonçalves, Procurador da República;
+[nome], Procurador da República;
 
-Armando Manuel Luz Cordeiro, Juiz de Direito;
+[nome], Juiz de Direito;
 
-Carlos Medeiros, Docente Universitário;
+[nome], Docente Universitário;
 
-Francisco Pereira Coutinho, Docente Universitário;
+[nome], Docente Universitário;
 
-José António da Costa Alves, Chefe de Divisão.»
+[nome], Chefe de Divisão.»
 
 Deve ler-se
 
 «Júri B
 
-José Carlos Lopes, Procurador-Geral-Adjunto, Presidente;
+[nome], Procurador-Geral-Adjunto, Presidente;
 
-Francisco António Pedrosa Areal Rhotes, Juiz Desembargador;
+[nome], Juiz Desembargador;
 
-José António Sousa Gomes, Inspector Tributário;
+[nome], Inspector Tributário;
 
-Luís Pereira Coutinho, Professor Universitário;
+[nome], Professor Universitário;
 
-Maria Augusta Antunes, Advogada.
+[nome], Advogada.
 
 Suplentes:
 
-Afonso Nunes Figueiredo Patrão, Docente Universitário;
+[nome], Docente Universitário;
 
-António Ferreira Gonçalves, Procurador da República;
+[nome], Procurador da República;
 
-Armando Manuel Luz Cordeiro, Juiz de Direito;
+[nome], Juiz de Direito;
 
-Carlos Medeiros, Docente Universitário;
+[nome], Docente Universitário;
 
-Francisco Pereira Coutinho, Docente Universitário;
+[nome], Docente Universitário;
 
-José António da Costa Alves, Chefe de Divisão;
+[nome], Chefe de Divisão;
 
-Rui Belfo Pereira, Juiz Desembargador.»
+[nome], Juiz Desembargador.»
 
 7 de Maio de 2009. - O Director-Adjunto, em substituição da Directora, José António Branco.
 

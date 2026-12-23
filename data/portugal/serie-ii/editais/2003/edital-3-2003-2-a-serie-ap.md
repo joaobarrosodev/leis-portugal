@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 3/2003 (2.ª série) - AP. - Elaboração de Plano de Pormenor - Joaquim António Ramos, presidente da Câmara Municipal de Azambuja:
 
-Torna público que, nos termos da alínea a) do n.º 3 do artigo 6.º, do n.º 1 do artigo 74.º e do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, por deliberação de 19 de Setembro de 2002 a Câmara Municipal da Azambuja determinou a elaboração de um plano de pormenor com vista à implantação de um núcleo de desenvolvimento turístico para o prédio rústico denominado Quinta da Ferraria, descrito na Conservatória do Registo Predial da Azambuja sob o n.º 00761, da freguesia de Alcoentre, e inscrita na matriz predial rústica sob o artigo 1 da Secção AV-AV1, e omissa a parte urbana, abrangendo a área territorial delimitada na planta anexa a este edital que dele faz parte integrante e aqui se dá por inteiramente reproduzida, elaboração essa que terá o prazo de oito meses.
+Torna público que, nos termos da alínea a) do n.º 3 do artigo 6.º, do n.º 1 do artigo 74.º e do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, por deliberação de 19 de Setembro de 2002 a Câmara Municipal da Azambuja determinou a elaboração de um plano de pormenor com vista à implantação de um núcleo de desenvolvimento turístico para o prédio rústico denominado Quinta da Ferraria, descrito na Conservatória do Registo Predial da Azambuja sob o n.º [número], da freguesia de Alcoentre, e inscrita na matriz predial rústica sob o artigo [número] da Secção AV-AV[número], e omissa a parte urbana, abrangendo a área territorial delimitada na planta anexa a este edital que dele faz parte integrante e aqui se dá por inteiramente reproduzida, elaboração essa que terá o prazo de oito meses.
 
 A todos os interessados que desejem formular sugestões, bem como apresentar informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento de elaboração, é fixado um prazo de 30 dias a contar da data da publicação do presente aviso no Diário da República, as quais devem ser apresentadas por escrito, mediante requerimento dirigido ao presidente da Câmara Municipal, a entregar no Departamento de Urbanismo, sito na Travessa da Rainha, 7, 2050-343 Azambuja, ou através de carta registada.
 

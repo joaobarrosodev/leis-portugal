@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Regulamento n.º 129/2006
 
-Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Saúde Egas Moniz dos maiores de 23 anos
+Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Saúde [nome] dos maiores de 23 anos
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito
 
-1 - O presente regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos cursos da Escola Superior de Saúde Egas Moniz (ESSEM) dos maiores de 23 anos, adiante designadas por provas, conforme o estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
+1 - O presente regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos cursos da Escola Superior de Saúde [nome] (ESSEM) dos maiores de 23 anos, adiante designadas por provas, conforme o estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
 
 2 - Este regulamento contempla um edital, a publicar anualmente, que estipulará o número de vagas disponíveis, os prazos de candidatura e as datas de realização das provas, reclamação, propinas, matrícula e inscrição.
 

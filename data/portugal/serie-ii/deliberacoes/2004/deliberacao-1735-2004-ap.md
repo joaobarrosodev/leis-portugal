@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1735/2004 - AP
 
-Deliberação n.º 1735/2004 - AP. - Por deliberação de 7 de Julho de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a atribuição do regime de horário acrescido, para o Centro de Saúde de São Sebastião, em conformidade com a quota fixada, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro de 1992, à profissional Lénea Matos Candeias, enfermeira graduada, com efeitos de 17 de Julho a 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1735/2004 - AP. - Por deliberação de 7 de Julho de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a atribuição do regime de horário acrescido, para o Centro de Saúde de São Sebastião, em conformidade com a quota fixada, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro de 1992, à profissional [nome], enfermeira graduada, com efeitos de 17 de Julho a 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Agosto de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

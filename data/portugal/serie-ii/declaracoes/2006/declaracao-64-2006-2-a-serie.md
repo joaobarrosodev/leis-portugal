@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Declaração n.º 64/2006 (2.ª série). - Declara-se que nos termos do artigo 18.º do despacho n.º 10 631/99, de 28 de Março (Estatutos da Escola Superior de Educação de Lisboa), foi eleito o conselho directivo da Escola Superior de Educação do Instituto Politécnico de Lisboa, cujos resultados foram homologados em 10 de Março de 2006, e que passa a ter a seguinte constituição:
 
-Presidente - Maria de Lurdes Marquês Serrazina, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vice-presidentes:
 
-Laurence Volhgemuth, professora-adjunta.
+[nome], professora-adjunta.
 
-Mário José Baptista Maia, professor-adjunto.
+[nome], professor-adjunto.
 
-Representante do pessoal não docente - Maria de Fátima Almeida Tomás.
+Representante do pessoal não docente - [nome].
 
-Representante dos discentes - Rita Andreia Bernardo Brites Lázaro Correia.
+Representante dos discentes - [nome].
 
 (Não carece de fiscalização prévia.)
 

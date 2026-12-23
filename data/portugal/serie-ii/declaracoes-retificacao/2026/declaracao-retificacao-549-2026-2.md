@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 105, de 1 de junho de 2026, o [Despacho (extrato) n.º 6924/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6924-2026-1128419955), de 1 de junho, cumpre proceder à respetiva retificação, nos termos do disposto no artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, devendo ser dada sem efeito a seguinte menção:
 
-| Carlos Alberto Silva Gonçalves | Consulado-Geral de Portugal em Paris | 31/03/2025 | Técnico Superior | Artigo 289.º, n.º 1, alínea d) |
+| [nome] | Consulado-Geral de Portugal em Paris | 31/03/2025 | Técnico Superior | Artigo 289.º, n.º 1, alínea d) |
 | --- | --- | --- | --- | --- |
 
 19 de junho de 2026. - A Diretora do Departamento Geral de Administração, Maria da Luz Andrade.

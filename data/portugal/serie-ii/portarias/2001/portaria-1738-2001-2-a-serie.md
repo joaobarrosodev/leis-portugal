@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 1738/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto de coronel, sendo corrigidas as antiguidades nos diferentes postos por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, considerando a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-TCOR PILAV (falecido) 000277-B, Mário Silveira Marques Pinheiro.
+TCOR PILAV (falecido) [número], [nome].
 
 Com a aplicação do referido diploma legal, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -108,7 +110,7 @@ Tenente-coronel, com a antiguidade de 6 de Outubro de 1976;
 
 Coronel, com a antiguidade de 22 de Dezembro de 1982.
 
-Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então COR/PILAV 000192-K, Rolando da Cunha Moreira Santos, e à direita do então COR/PILAV 000194-F, João Carlos Pires de Aguiar e Silva.
+Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então COR/PILAV [número], [nome], e à direita do então COR/PILAV [número], [nome].
 
 Tem direito à remuneração pelo seu posto, com 4+AC (diuturnidades).
 

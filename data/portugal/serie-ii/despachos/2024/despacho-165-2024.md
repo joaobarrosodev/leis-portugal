@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Atento o disposto no n.º 2 e alínea r) do n.º 3 do artigo 14.º da Lei de Def
 
 Na operação JO POSEIDON, de 24 de janeiro de 2024 até 22 de janeiro de 2025. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de 15 (quinze) elementos, duas embarcações com capacidade para assegurar a realização de patrulhas marítimas e de uma viatura de vigilância costeira;
 
-Na operação JO THEMIS, de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de sete elementos e uma embarcação para execução de patrulhas marítimas;
+Na operação [nome], de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de sete elementos e uma embarcação para execução de patrulhas marítimas;
 
 Na Rapid Reaction Equipment Pool, designada por categoria 4, no ano operacional de 2024. Esta participação é realizada, sob a direção da Agência FRONTEX, através do empenhamento de dois elementos, num período inferior a quatro meses no ano operacional de 2024.
 

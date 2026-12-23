@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 Júri do concurso:
 
-Presidente - Mestre António de Fátima de Melo Antunes Pinto, professor-adjunto da Escola Superior Agrária de Viseu.
+Presidente - Mestre [nome], professor-adjunto da Escola Superior Agrária de Viseu.
 
 Vogais efectivos:
 
-Prof.ª Doutora Laura Monteiro Torres, professora associada com agregação da Universidade de Trás-os-Montes e Alto Douro.
+Prof.ª [nome], professora associada com agregação da Universidade de Trás-os-Montes e Alto Douro.
 
-Prof. Doutor António Maria Marques Mexia, professor associado do Instituto Superior de Agronomia.
+Prof. [nome], professor associado do Instituto Superior de Agronomia.
 
 15 de Maio de 2001. - O Presidente, João Pedro de Barros.

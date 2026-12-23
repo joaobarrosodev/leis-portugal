@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 81/2026/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 15545/2025, no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2025, que delega competências no diretor da Escola Superior de Gestão, Hotelaria e Turismo, Prof. Doutor Luís Miguel Soares Nobre de Noronha e Pereira, procede-se à devida retificação daquele despacho.
+Por ter sido publicado com inexatidão o Despacho n.º 15545/2025, no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2025, que delega competências no diretor da Escola Superior de Gestão, Hotelaria e Turismo, Prof. [nome], procede-se à devida retificação daquele despacho.
 
 Onde se lê:
 

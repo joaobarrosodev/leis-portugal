@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:148963882:por
 title: Regulamento n.º 1036/2020
 short_title: null
-summary: Regulamento de Gestão das Instalações Desportivas Municipais da Nazaré
+summary: Regulamento de Gestão das Instalações Desportivas Municipais [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 1036/2020
 
-Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 25 de setembro de 2020, conforme proposta da Câmara Municipal, aprovada em reunião ordinária do dia 24 de agosto de 2020, aprovar o Regulamento de Gestão das Instalações Desportivas Municipais da Nazaré, que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, agora se publica.
+Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 25 de setembro de 2020, conforme proposta da Câmara Municipal, aprovada em reunião ordinária do dia 24 de agosto de 2020, aprovar o Regulamento de Gestão das Instalações Desportivas Municipais [nome], que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, agora se publica.
 
 O presente regulamento foi, previamente à sua aprovação, objeto de período de consulta pública, que teve início no dia 5 de junho de 2020 e fim em 21 de julho de 2020.
 
@@ -116,7 +118,7 @@ Torna-se, ainda, público que o presente Regulamento entra em vigor no 1.º dia 
 
 6 de novembro de 2020. - O Presidente da Câmara Municipal da Nazaré, Walter Manuel Cavaleiro Chicharro.
 
-Regulamento de Gestão das Instalações Desportivas Municipais da Nazaré
+Regulamento de Gestão das Instalações Desportivas Municipais [nome]
 
 Nota justificativa
 
@@ -128,7 +130,7 @@ A atual Lei de Bases da Atividade Física e do Desporto reiterou a exigência qu
 
 Pretende-se, ainda, promover os princípios de respeito mútuo, sã camaradagem, desportivismo e boa educação no comportamento dos praticantes e dos espectadores das várias modalidades desportivas.
 
-Com estes objetivos em mira e tendo em consideração a publicação de legislação especifica sobre a matéria, torna-se necessário proceder à criação de um Regulamento de Gestão das Instalações Desportivas Municipais da Nazaré e adaptá-lo às novas regras em vigor.
+Com estes objetivos em mira e tendo em consideração a publicação de legislação especifica sobre a matéria, torna-se necessário proceder à criação de um Regulamento de Gestão das Instalações Desportivas Municipais [nome] e adaptá-lo às novas regras em vigor.
 
 Numa lógica de custo/benefício indissociável da entrada em vigor do presente Regulamento, e considerando que a sua natureza jurídica é, exclusivamente, executória e subordinada ao regime jurídico em vigor, importa, aqui, destacar que a latitude das medidas nele consagradas têm como objetivo central a devida clarificação e operacionalização do conjunto de conceitos e ou soluções procedimentais, legalmente consagradas, clarificação essa que irá, seguramente, beneficiar a simplificação da aprovação e execução dos procedimentos em causa.
 
@@ -136,7 +138,7 @@ Na componente do Regulamento que objetiva o custo das medidas projetadas, as mes
 
 Tudo isto, pese embora se reconheça que o presente Regulamento acaba por determinar e ou disciplinar um conjunto de condutas que deve ser adotado pelos seus destinatários - entidades públicas e privadas -, nas diferentes fases do processo nele reguladas.
 
-Assim, em conformidade com as disposições conjugadas do n.º 7 do artigo 112.º e do artigo 241.º da Constituição da República Portuguesa, da alínea f) do n.º 2 do artigo 23.º e da alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual e após o início do procedimento ter sido publicitado na Internet, no sítio institucional da Câmara Municipal, sem que, decorrido o prazo concedido para o efeito, tenha ocorrido a constituição de interessados no procedimento e a apresentação de quaisquer contributos, e decorrido que foi o prazo de consulta pública, em sessão da Assembleia Municipal de 25 de setembro de 2020 e sob proposta da Câmara Municipal de 24 de agosto de 2020, após parecer favorável do Conselho Municipal de Desporto da Nazaré, obtido em reunião do dia 18 de fevereiro de 2020, é aprovado o Regulamento de Gestão das Instalações Desportivas Municipais da Nazaré com a seguinte redação integral:
+Assim, em conformidade com as disposições conjugadas do n.º 7 do artigo 112.º e do artigo 241.º da Constituição da República Portuguesa, da alínea f) do n.º 2 do artigo 23.º e da alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual e após o início do procedimento ter sido publicitado na Internet, no sítio institucional da Câmara Municipal, sem que, decorrido o prazo concedido para o efeito, tenha ocorrido a constituição de interessados no procedimento e a apresentação de quaisquer contributos, e decorrido que foi o prazo de consulta pública, em sessão da Assembleia Municipal de 25 de setembro de 2020 e sob proposta da Câmara Municipal de 24 de agosto de 2020, após parecer favorável do Conselho Municipal de Desporto da Nazaré, obtido em reunião do dia 18 de fevereiro de 2020, é aprovado o Regulamento de Gestão das Instalações Desportivas Municipais [nome] com a seguinte redação integral:
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -734,11 +736,11 @@ b) Os responsáveis pela utilização devem pedir auxílio aos funcionários da 
 
 8 - Toda a publicidade móvel das instalações dos Pavilhões Municipais carece de autorização prévia.
 
-###### Artigo 27.º — Estádio do Viveiro - Jordan Santos
+###### Artigo 27.º — Estádio do Viveiro - [nome]
 
-1 - O Estádio do Viveiro - Jordan Santos está afeto à realização de competições, treinos e aulas das modalidades de Praia, tais como Futebol de Praia, Andebol de Praia, Voleibol de Praia, Futvolei, entre outros.
+1 - O Estádio do Viveiro - [nome] está afeto à realização de competições, treinos e aulas das modalidades de Praia, tais como Futebol de Praia, Andebol de Praia, Voleibol de Praia, Futvolei, entre outros.
 
-2 - A utilização do Estádio do Viveiro - Jordan Santos deverá ser devidamente justificada, quando se tratar de atividade desportiva e/ou outras, diferente daquela a que o mesmo se destina, e só será autorizado, após a avaliação do tipo, duração e período de utilização.
+2 - A utilização do Estádio do Viveiro - [nome] deverá ser devidamente justificada, quando se tratar de atividade desportiva e/ou outras, diferente daquela a que o mesmo se destina, e só será autorizado, após a avaliação do tipo, duração e período de utilização.
 
 3 - A utilização desta IDM está sujeita às seguintes condicionantes:
 
@@ -750,7 +752,7 @@ c) No número de utilizações, referido no ponto anterior, não está contempla
 
 d) Interdição devido a condições climatéricas muito adversas;
 
-e) O Estádio do Viveiro - Jordan Santos poderá, ainda, ser interdito por motivo de degradação ou trabalhos de manutenção.
+e) O Estádio do Viveiro - [nome] poderá, ainda, ser interdito por motivo de degradação ou trabalhos de manutenção.
 
 4 - O manuseamento de material desportivo é da responsabilidade dos utilizadores, sendo que os espaços devem permanecer organizados, salvaguardando-se o seguinte:
 
@@ -780,29 +782,29 @@ c) Parques de Skate;
 
 d) Ciclovias.
 
-###### Artigo 29.º — Nazaré Fit&Well
+###### Artigo 29.º — [nome]&Well
 
-1 - O Nazaré Fit&Well é um projeto que visa a promoção e criação de estilos de vida saudáveis na população em geral, sendo constituído por diversas atividades.
+1 - O [nome]&Well é um projeto que visa a promoção e criação de estilos de vida saudáveis na população em geral, sendo constituído por diversas atividades.
 
 2 - Atividades desenvolvidas:
 
 a) A assistência às atividades é condicionada pelas normas da IDM onde estas decorrerem;
 
-b) As atividades da Nazaré Fit&Well, poderão apresentar durações distintas, podendo ter 30, 45, 60, 75, 90 e 120 minutos;
+b) As atividades da [nome]&Well, poderão apresentar durações distintas, podendo ter 30, 45, 60, 75, 90 e 120 minutos;
 
 c) Os encarregados de educação ou tutores devem responsabilizar-se pelos seus educandos antes e depois das atividades;
 
-d) Quando as atividades do Nazaré Fit&Well decorrerem fora das IDM, os encarregados de educação ou tutores deverão manter-se nos locais das atividades até estas terminarem.
+d) Quando as atividades do [nome]&Well decorrerem fora das IDM, os encarregados de educação ou tutores deverão manter-se nos locais das atividades até estas terminarem.
 
 3 - Avaliações da condição física:
 
-a) As avaliações da Condição Física têm duração de 60 minutos e acessíveis a todos os utentes dos SSAFD e da USN da Câmara Municipal da Nazaré;
+a) As avaliações da Condição Física têm duração de 60 minutos e acessíveis a todos os utentes dos [nome] Municipal da Nazaré;
 
 b) A avaliação da Condição Física é composta por testes que avaliam o estado de saúde em geral, estilo de vida, hábitos de prática desportiva, hábitos alimentares e o nível da condição física;
 
 c) O agendamento desta avaliação é realizado de acordo com a disponibilidade do utente.
 
-d) Se o utente falhar a dois agendamentos sem justificação, os serviços do Nazaré Fit&Well não voltarão a contactar o utente em questão.
+d) Se o utente falhar a dois agendamentos sem justificação, os serviços do [nome]&Well não voltarão a contactar o utente em questão.
 
 4 - Consultas de nutrição:
 
@@ -810,7 +812,7 @@ a) As consultas de nutrição têm a duração de 45 minutos;
 
 b) A consulta de nutrição só está acessível aos utentes que realizem a avaliação da condição física e cujos resultados dessa avaliação assim o justifique;
 
-c) O agendamento da consulta é realizado de acordo com a disponibilidade do utente. Se o utente falhar a dois agendamentos sem justificação, os serviços do Nazaré Fit&Well não voltarão a contactar o utente em questão.
+c) O agendamento da consulta é realizado de acordo com a disponibilidade do utente. Se o utente falhar a dois agendamentos sem justificação, os serviços do [nome]&Well não voltarão a contactar o utente em questão.
 
 ### CAPÍTULO III — Disposições finais
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1918396:por
 title: Portaria n.º 479/2010
 short_title: null
-summary: Classifica a Ermida de Nossa Senhora da Assunção de Messejana, sita na freguesia de Messejana, concelho de Aljustrel,
-  distrito de Beja, como monumento de interesse público e fixa a respectiva zona especial de protecção
+summary: Classifica a Ermida de Nossa Senhora da [nome], sita na freguesia de Messejana, concelho de Aljustrel, distrito de
+  Beja, como monumento de interesse público e fixa a respectiva zona especial de protecção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 479/2010
 
-Esta ermida do século xviii, situada nos arredores de Messejana, foi construída no local onde anteriormente já existia um templo de menores dimensões, Nossa Senhora de Entre-as-Vinhas, e tem sido ao longo dos tempos um importante local de peregrinação do Alentejo. A sua reconstrução, pós-Terramoto de 1755, liga-se a Diogo Tavares de Brito, que utilizou um programa construtivo simultaneamente conservador quanto à tipologia da planta e assumidamente barroco no que diz respeito ao exterior, onde a preocupação de movimento, de contrastes de luz e sombra se encontra patente desde a escadaria à fachada. Na fachada, destacam-se as torres que a ladeiam, colocadas de forma oblíqua, numa atitude rara na arquitectura portuguesa. A zona especial de protecção é também uma forma de valorização não só do conjunto, mas da zona envolvente.
+Esta ermida do século xviii, situada nos arredores de Messejana, foi construída no local onde anteriormente já existia um templo de menores dimensões, Nossa Senhora de Entre-as-Vinhas, e tem sido ao longo dos tempos um importante local de peregrinação do Alentejo. A sua reconstrução, pós-Terramoto de 1755, liga-se a [nome], que utilizou um programa construtivo simultaneamente conservador quanto à tipologia da planta e assumidamente barroco no que diz respeito ao exterior, onde a preocupação de movimento, de contrastes de luz e sombra se encontra patente desde a escadaria à fachada. Na fachada, destacam-se as torres que a ladeiam, colocadas de forma oblíqua, numa atitude rara na arquitectura portuguesa. A zona especial de protecção é também uma forma de valorização não só do conjunto, mas da zona envolvente.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 
@@ -107,7 +109,7 @@ Manda o Governo, pela Ministra da Cultura, o seguinte:
 
 ###### Artigo 1.º
 
-É classificada como monumento de interesse público (MIP) a Ermida de Nossa Senhora da Assunção de Messejana, situada na freguesia de Messejana, concelho de Aljustrel, distrito de Beja.
+É classificada como monumento de interesse público (MIP) a Ermida de Nossa Senhora da [nome], situada na freguesia de Messejana, concelho de Aljustrel, distrito de Beja.
 
 ###### Artigo 2.º
 

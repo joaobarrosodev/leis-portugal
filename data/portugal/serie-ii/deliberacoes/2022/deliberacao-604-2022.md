@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183757592:por
 title: Deliberação n.º 604/2022
 short_title: null
-summary: Designação da mestre Ana Carla Martins Correia para exercer, em regime de substituição, o cargo de chefe de divisão
-  do Gabinete de Planeamento, Programação e Estatística
+summary: Designação da mestre [nome] para exercer, em regime de substituição, o cargo de chefe de divisão do Gabinete de Planeamento,
+  Programação e Estatística
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística encontra-se vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o regular e eficiente funcionamento daquela unidade orgânica;
 
-Considerando que a mestre Ana Carla Martins Correia possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 4 de abril de 2022, deliberou:
+Considerando que a mestre [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 4 de abril de 2022, deliberou:
 
-1 - Designar a mestre Ana Carla Martins Correia, técnica superior do Ministério dos Negócios Estrangeiros, para exercer, em regime de substituição, o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística.
+1 - Designar a mestre [nome], técnica superior do Ministério dos Negócios Estrangeiros, para exercer, em regime de substituição, o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística.
 
 2 - A presente designação produz efeitos a 01 maio de 2022.
 
@@ -101,28 +103,6 @@ Considerando que a mestre Ana Carla Martins Correia possui mais de quatro anos d
 
 Nota Curricular
 
-Ana Correia, licenciada e mestre em Relações Internacionais, em 2001, pelo Instituto Superior de Ciências Sociais e Políticas (ISCSP).
-
-Ingressou, em 1995, na Direção Geral da Indústria afeta ao Gabinete do Diretor Geral com funções na área dos assuntos europeus.
-
-De 1998 a 2005 exerceu funções de Desk Officer para os assuntos multilaterais (CPLP e Cimeira Ibero-Americana) e bilaterais (Moçambique), no Instituto Português da Cooperação/Ministério dos Negócios Estrangeiros.
-
-De 2006 a 2008, colocada no setor da Cooperação na Embaixada de Portugal em Bissau, como coordenadora de projetos de Cooperação.
-
-De 2008 a 2010 integrou a Direção de Serviços de Assuntos Comunitários e Multilaterais no Instituto Português de Apoio ao Desenvolvimento (IPAD/MNE).
-
-De 2011 a 2012 exerceu funções de Desk Officer de Cabo Verde e Países não lusófonos no IPAD. Entre 2012 e 2014 exerceu funções de Desk officer para a Ucrânia, Moldova, Bielorrússia, Rússia, Santa Sé e Ordem de Malta, na Direção Geral de Política Externa do Ministério dos Negócios Estrangeiros.
-
-Desde 2014, é Chefe de Divisão de Cooperação da Direção de Serviços da Coordenação das Relações Internacionais na Direção Geral da Saúde.
-
-Nomeada em 2020, Conselheira da Comissão para a Igualdade e Contra a Discriminação Racial do Alto Comissariado para as Migrações.
-
-Entre 2019-2021 foi vogal da Direção Nacional da Cruz Vermelha Portuguesa.
-
-Participou ativamente na organização de seminários e conferências, nomeadamente, Cimeira UE-África (2007), Reunião dos Países Menos Avançados (2010) e na Iniciativa "Os Dias do Desenvolvimento (2009 e 2010).
-
-Foi Coordenadora local do MNE no 31.º Festival Internacional de Cultura de Arzila, Marrocos, agosto 2009.
-
-Entre 2001 e 2006, assistente universitária nos mestrados do ISCSP nas disciplinas de cooperação e desenvolvimento.
+[…]
 
 315306687

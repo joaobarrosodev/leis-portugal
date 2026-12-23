@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 18/2011
 
 Procedimento concursal comum para constituição de relação jurídica de emprego público - recrutamento para ocupação de um posto de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado, na área de engenharia florestal
 
-Em virtude de o aviso n.º 27426/2010, publicado no Diário da República, n.º 250, de 28 de Dezembro de 2010, referente ao procedimento concursal mencionado em epígrafe, sair com uma incorrecção no nome do candidato classificado em 1.º lugar, rectifica-se que onde se lê «1 - Tiago Gil Ventura da Silva - 13,075 valores» deve ler-se «1 - Tiago Gil Ventura da Veiga - 13,075 valores».
+Em virtude de o aviso n.º 27426/2010, publicado no Diário da República, n.º 250, de 28 de Dezembro de 2010, referente ao procedimento concursal mencionado em epígrafe, sair com uma incorrecção no nome do candidato classificado em 1.º lugar, rectifica-se que onde se lê «1 - [nome] - 13,075 valores» deve ler-se «1 - [nome] - 13,075 valores».
 
 28 de Dezembro de 2010. - O Presidente da Câmara, Augusto Fernando Andrade.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ Para cumprimento do disposto no artigo 159.º do Código do Procedimento Adminis
 
 Onde se lê:
 
-‘Eng. José Paulo Silva Pereira’
+‘Eng. [nome]’
 
 deve ler-se:
 
-‘Eng. José Paulo Pinto Pereira’»
+‘Eng. [nome]’»
 
 24 de fevereiro de 2026. - A Presidente da Câmara Municipal, Júlia Maria Caridade Rodrigues Fernandes, Dr.ª
 

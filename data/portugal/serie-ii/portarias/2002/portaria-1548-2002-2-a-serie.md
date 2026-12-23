@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Portaria n.º 1548/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais MED:
 
-MGEN MED Q 001435-E, Pedro Manuel Pecheco Jorge Barreiros - CPESFA.
+MGEN MED Q [número], [nome] - CPESFA.
 
 Conta esta situação desde 14 de Agosto de 2002.
 
-14 de Agosto de 2002. - O Chefe do Estado-Maior da Força Aérea, em exercício, António José Frias Vasques Osório, TGEN/PILAV.
+14 de Agosto de 2002. - O Chefe do Estado-Maior da Força Aérea, em exercício, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 
 
 1 - As Distinções Honoríficas a atribuir pelo Município de Borba são as seguintes:
 
-a) Medalha de Ouro da Cidade de Borba;
+a) Medalha de Ouro da Cidade [nome];
 
 b) Medalha de Mérito Cultural;
 
@@ -124,7 +126,7 @@ f) Medalha de Comportamento Exemplar.
 
 1 - A atribuição das distinções honoríficas do Município de Borba é deliberada pela Câmara Municipal, sob proposta fundamentada do Presidente ou de um Vereador.
 
-2 - A atribuição da Medalha de Ouro da Cidade de Borba carece de aprovação pela Assembleia Municipal.
+2 - A atribuição da Medalha de Ouro da Cidade [nome] carece de aprovação pela Assembleia Municipal.
 
 3 - Qualquer grupo partidário que integre a Assembleia Municipal ou um terço dos membros deste órgão pode propor à Câmara Municipal, em documento escrito fundamentado, a atribuição de qualquer distinção honorífica do Município de Borba.
 
@@ -138,21 +140,21 @@ A cada agraciado com uma distinção honorífica é entregue o respetivo diploma
 
 As distinções honoríficas serão entregues ao galardoado ou ao seu representante, em cerimónia pública e solene.
 
-### Capítulo II — Medalha de Ouro da Cidade de Borba
+### Capítulo II — Medalha de Ouro da Cidade [nome]
 
 ###### Artigo 5.º — Atribuição
 
-A Medalha de Ouro da Cidade de Borba pode ser atribuída a personalidades de alto prestígio, conquistado por invulgares qualidades de inteligência, ação ou mérito, bem como a instituições merecedoras de especial reconhecimento ou homenagem, que tenham prestado serviços considerados excecionais e que tenham projetado, a nível nacional ou internacional, o nome da cidade ou do país.
+A Medalha de Ouro da Cidade [nome] pode ser atribuída a personalidades de alto prestígio, conquistado por invulgares qualidades de inteligência, ação ou mérito, bem como a instituições merecedoras de especial reconhecimento ou homenagem, que tenham prestado serviços considerados excecionais e que tenham projetado, a nível nacional ou internacional, o nome da cidade ou do país.
 
 ###### Artigo 6.º
 
 ## Título
 
-A atribuição da Medalha de Ouro da Cidade confere ao galardoado o título de "CIDADÃO HONORÍFICO DA CIDADE DE BORBA".
+A atribuição da Medalha de Ouro da Cidade confere ao galardoado o título de "CIDADÃO HONORÍFICO DA CIDADE [nome]".
 
 ###### Artigo 7.º — Descrição
 
-A Medalha de Ouro da Cidade de Borba tem 40 mm de diâmetro, apresentando, numa face, ao centro, o brasão da cidade de Borba e, na outra, as palavras "MEDALHA DE OURO DA CIDADE DE BORBA", e é acompanhada de uma fivela com fita da cor da Bandeira do Município.
+A Medalha de Ouro da Cidade [nome] tem 40 mm de diâmetro, apresentando, numa face, ao centro, o brasão da cidade de Borba e, na outra, as palavras "MEDALHA DE OURO DA CIDADE [nome]", e é acompanhada de uma fivela com fita da cor da Bandeira do Município.
 
 ### CAPÍTULO III — Medalha de Mérito Cultural
 
@@ -162,7 +164,7 @@ A Medalha de Mérito Cultural destina-se a distinguir indivíduos ou entidades q
 
 ###### Artigo 9.º — Descrição
 
-A Medalha de Mérito Cultural tem o formato da Medalha de Ouro da Cidade de Borba, apresentando, numa face, o brasão da cidade de Borba e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO CULTURAL".
+A Medalha de Mérito Cultural tem o formato da Medalha de Ouro da Cidade [nome], apresentando, numa face, o brasão da cidade de Borba e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO CULTURAL".
 
 ### CAPÍTULO IV — Medalha de Mérito Desportivo
 
@@ -172,7 +174,7 @@ A Medalha de Mérito Desportivo destina-se a equipas ou atletas vencedores de pr
 
 ###### Artigo 11.º — Descrição
 
-A Medalha de Mérito Desportivo tem o formato da Medalha de Ouro da Cidade de Borba, apresentando, numa face, o brasão da cidade de Borba e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO DESPORTIVO".
+A Medalha de Mérito Desportivo tem o formato da Medalha de Ouro da Cidade [nome], apresentando, numa face, o brasão da cidade de Borba e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO DESPORTIVO".
 
 ### CAPÍTULO V — Medalha de Mérito Empresarial
 
@@ -182,7 +184,7 @@ A Medalha de Mérito Empresarial destina-se a distinguir indivíduos ou entidade
 
 ###### Artigo 13.º — Descrição
 
-A Medalha de Mérito Empresarial tem o formato da Medalha de Ouro da Cidade de Borba, apresentando, numa face, o brasão da cidade de Borba, e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO EMPRESARIAL".
+A Medalha de Mérito Empresarial tem o formato da Medalha de Ouro da Cidade [nome], apresentando, numa face, o brasão da cidade de Borba, e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "MÉRITO EMPRESARIAL".
 
 ### Capítulo VI — Medalha de Mérito de Solidariedade Social
 
@@ -192,7 +194,7 @@ A Medalha de Mérito da Solidariedade Social destina-se a homenagear publicament
 
 ###### Artigo 15.º — Descrição
 
-A Medalha de Mérito da Solidariedade Social tem o formato da Medalha de Ouro da Cidade de Borba, apresentando, numa face, o brasão da cidade de Borba, e, na outra, um círculo partido com uma cercadura de carvalho e louro no semicírculo inferior, ao centro a menção "Medalha de Mérito", e no semicírculo superior a expressão "Solidariedade Social".
+A Medalha de Mérito da Solidariedade Social tem o formato da Medalha de Ouro da Cidade [nome], apresentando, numa face, o brasão da cidade de Borba, e, na outra, um círculo partido com uma cercadura de carvalho e louro no semicírculo inferior, ao centro a menção "Medalha de Mérito", e no semicírculo superior a expressão "Solidariedade Social".
 
 ### Capítulo VII — Medalha de Comportamento Exemplar
 
@@ -202,7 +204,7 @@ A Medalha de Comportamento Exemplar destina-se a agraciar os cidadãos ou os tra
 
 ###### Artigo 17.º — Descrição
 
-A Medalha de Comportamento Exemplar tem o formato da Medalha de Ouro da Cidade de Borba, apresentando, numa face, o brasão da cidade de Borba, e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "COMPORTAMENTO EXEMPLAR".
+A Medalha de Comportamento Exemplar tem o formato da Medalha de Ouro da Cidade [nome], apresentando, numa face, o brasão da cidade de Borba, e, na outra, uma cercadura de carvalho e louro e, no centro desta, a expressão "COMPORTAMENTO EXEMPLAR".
 
 ### CAPÍTULO VIII — Disposições Finais
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretora do Departame
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Accountability e Compliance, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Célia Maria Pereira de Vasconcelos, para exercer, em regime de substituição, o cargo de Diretora do Departamento de Accountability e Compliance.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora do Departamento de Accountability e Compliance.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,12 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Célia Maria Pereira de Vasconcelos, licenciada em Política Social (especialização em Proteção Social e Segurança Social) pelo Instituto Superior de Ciências Sociais e Políticas e pós graduada em Desenvolvimento, Diversidades Locais, Desafios Mundiais - Análise e Gestão pelo ISCTE, detém as certificações PMP (PMI), ITIL v3 (EXIN), Lead Auditor ISO/IEC 27001 (Behaviour Group) e certificado do CNCS que a habilita a efetuar auditorias no âmbito do Esquema de Certificação do QNRCS.
-
-Exerce funções de Coordenação da Área de Qualidade e Auditoria do Instituto de Informática desde outubro de 2015, assegurando a governação, monitorização e melhoria contínua do Sistema Integrado de Gestão, incluindo a manutenção da certificação em quatro normas de referência (ISO 9001, ISO/IEC 20000 1, ISO/IEC 27001 e NP 4552), a coordenação de auditorias internas e externas, a implementação de um gabinete de gestão de projetos.
-
-No âmbito da sua atuação, tem responsabilidades diretas em gestão do risco, planeamento, gestão de portefólio, programas e projetos, avaliação e reporte de desempenho, verificação de conformidade legal e normativa, suportando a tomada de decisão e a prestação de contas.
-
-Possui experiência consolidada na Administração Pública nas áreas de TIC, auditoria, risco e gestão de projetos, com percurso profissional ligado ao ecossistema da Segurança Social desde 2001.
+[…]
 
 320065576

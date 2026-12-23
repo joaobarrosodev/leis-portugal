@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:75771089:por
 title: Portaria n.º 441/2016
 short_title: null
-summary: Autoriza o Hospital da Senhora da Oliveira Guimarães, E. P. E., a assumir um encargo até ao montante de 427.760,00
-  EUR, a que acresce IVA à taxa legal em vigor, referente à aquisição de material de consumo hoteleiro
+summary: Autoriza o Hospital da Senhora da [nome], E. P. E., a assumir um encargo até ao montante de 427.760,00 EUR, a que
+  acresce IVA à taxa legal em vigor, referente à aquisição de material de consumo hoteleiro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 441/2016
 
-O Hospital da Senhora da Oliveira Guimarães, E. P. E., pretende proceder à aquisição de material de consumo hoteleiro, celebrando para o efeito um contrato pelo período de três anos, pelo que é necessária autorização para a assunção de compromissos plurianuais.
+O Hospital da Senhora da [nome], E. P. E., pretende proceder à aquisição de material de consumo hoteleiro, celebrando para o efeito um contrato pelo período de três anos, pelo que é necessária autorização para a assunção de compromissos plurianuais.
 
 Assim:
 
 Manda o Governo, pelos Secretários de Estado do Orçamento e da Saúde, ao abrigo do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação, e no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, o seguinte:
 
-1 - Fica o Hospital da Senhora da Oliveira Guimarães, E. P. E., autorizado a assumir um encargo até ao montante de 427.760,00 EUR (quatrocentos e vinte e sete mil, setecentos e sessenta euros), a que acresce IVA à taxa legal em vigor, referente à aquisição de material de consumo hoteleiro.
+1 - Fica o Hospital da Senhora da [nome], E. P. E., autorizado a assumir um encargo até ao montante de 427.760,00 EUR (quatrocentos e vinte e sete mil, setecentos e sessenta euros), a que acresce IVA à taxa legal em vigor, referente à aquisição de material de consumo hoteleiro.
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 
@@ -117,7 +119,7 @@ Manda o Governo, pelos Secretários de Estado do Orçamento e da Saúde, ao abri
 
 3 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado no ano anterior.
 
-4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Hospital da Senhora da Oliveira Guimarães, E. P. E.
+4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Hospital da Senhora da [nome], E. P. E.
 
 10 de novembro de 2016. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 4 de março de 2016. - O Secretário de Estado da Saúde, Manuel Martins dos Santos Delgado.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,13 +125,13 @@ validation:
 
 O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP) designado pelo [Despacho n.º 4160/2012](https://diariodarepublica.pt/dr/detalhe/despacho/4160-2012-3416881), de 14 de março de 2012 publicado no Diário da República, 2.ª série, n.º 58, de 21 de março de 2012, com efeitos a partir de 12 de março de 2012, no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a última alteração introduzida pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de março, e em conformidade com o previsto nos artigos 35.º a 40.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a última alteração introduzida pela [Lei n.º 30/2008](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), de 10 de julho, deliberou, na sua reunião de 13 de julho de 2012, o seguinte:
 
-1 - Delegar no Diretor do Departamento Financeiro, João Luís da Costa Rito Dias Martins, para aplicação no âmbito estrito do respetivo Departamento, as competências para movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com Fernando José Ribeiro Correia, Filipe Tiago Pereira Morais, Sandra Maria França Canhoto e Virgílio Neves da Silva, de acordo com as seguintes regras:
+1 - Delegar no Diretor do Departamento Financeiro, [nome], para aplicação no âmbito estrito do respetivo Departamento, as competências para movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com [nome], [nome], [nome], de acordo com as seguintes regras:
 
 a) Assinatura, por dois elementos referidos no n.º 1 da presente deliberação, para valor igual ou inferior a (euro) 15.000,00, inclusive;
 
-b) Assinatura, por João Luís da Costa Rito Dias Martins e por um dos elementos referidos no n.º 1 da presente deliberação, para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
+b) Assinatura, por [nome] e por um dos elementos referidos no n.º 1 da presente deliberação, para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
 
-c) Assinatura, por João Luís da Costa Rito Dias Martins e por um membro do conselho diretivo, de cheques ou ordens de transferência de valor superior a (euro)50.000,00;
+c) Assinatura, por [nome] e por um membro do conselho diretivo, de cheques ou ordens de transferência de valor superior a (euro)50.000,00;
 
 2 - Cessar a vigência da alínea d), do n.º 1.2.2., da [Deliberação n.º 889/2012](https://diariodarepublica.pt/dr/detalhe/deliberacao/889-2012-1453342), publicada no Diário da República, 2.ª série, n.º 126, de 02 de julho, com efeitos a partir da data da publicação da presente deliberação.
 

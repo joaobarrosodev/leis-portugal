@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033241:por
 title: Portaria n.º 453/2022
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Coronel José António da Silva Vieira
+summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 453/2022
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 18941587, Coronel de Transmissões José António da Silva Vieira, pelas funções que exerceu, desde novembro de 2020 até dezembro de 2021, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Coronel de Transmissões [nome], pelas funções que exerceu, desde novembro de 2020 até dezembro de 2021, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
 
-O Coronel José Vieira mostrou ser detentor de uma ampla experiência militar, muito consolidada, e de uma notável inteligência emocional, conjugada com relevantes qualidades pessoais e profissionais, das quais se destacam a determinação, o autodomínio, a integridade de carácter e uma permanente defesa dos princípios da Defesa Nacional e dos valores militares.
+O Coronel [nome] mostrou ser detentor de uma ampla experiência militar, muito consolidada, e de uma notável inteligência emocional, conjugada com relevantes qualidades pessoais e profissionais, das quais se destacam a determinação, o autodomínio, a integridade de carácter e uma permanente defesa dos princípios da Defesa Nacional e dos valores militares.
 
 Estas qualidades e o seu valioso conhecimento da NATO e das instituições europeias deram um significativo contributo para o desenvolvimento da capacidade de ciberdefesa nacional, no âmbito do Comité de Monitorização da Ciberdefesa (CMCD), do projeto Cyber Academia and Innovation Hub (CAIH), nas suas dimensões nacional e europeia, enquanto projeto da cooperação estruturada permanente em matéria de defesa da União Europeia, bem como na preparação e execução de eventos ciber da Defesa Nacional, durante a Presidência Portuguesa do Conselho da União Europeia no primeiro semestre de 2021 (PPUE2021).
 
@@ -104,7 +106,7 @@ Recentemente, viu reforçado o reconhecimento das suas elevadas competências pe
 
 Pelas razões expostas, manifesto o meu reconhecimento público pelo importante e distinto serviço que o oficial prestou, engrandecido pelas relevantes qualidades e competências pessoais e profissionais evidenciadas, no âmbito técnico-profissional, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão da Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao 18941587, Coronel de Transmissões José António da Silva Vieira.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao [número], Coronel de Transmissões [nome].
 
 29 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

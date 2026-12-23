@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,167 +90,167 @@ Deliberação n.º 874/2006. - Por deliberação do conselho de administração 
 
 Enfermeiros-chefes:
 
-Fátima Cristina Oliveira Silva Pinho.
+[nome].
 
-Laurentina Silva Ferreira.
+[nome].
 
-Lúcia Graça Fernandes Pinto.
+[nome].
 
-Luísa Maria Pires Cunha.
+[nome].
 
-Maria Amélia Dias Ferreira.
+[nome].
 
-Maria Conceição Marques Ferreira.
+[nome].
 
-Maria Fátima Sousa Campos.
+[nome].
 
-Maria Helena Ferreira Vieira Domingues.
+[nome].
 
-Maria Teresa Valente Matos.
+[nome].
 
-Paula Maria Carmo Peixoto Cardoso Fonseca.
+[nome].
 
-Renato António Gomes Pinto.
+[nome].
 
 Enfermeira-supervisora:
 
-Maria Manuela Vieira Martins Borges.
+[nome].
 
 Enfermeiros especialistas:
 
-Ana Cândida Silva Ferreira Alves.
+[nome].
 
-Ana Paula Macedo Camilo Teixeira.
+[nome].
 
-Ana Paula Marques.
+[nome].
 
-Cristina Maria Lopes Ferreira Coelho.
+[nome].
 
-Elisabete Conde Pinto Moura.
+[nome].
 
-Eugénia Maria Barbosa Oliveira.
+[nome].
 
-Fernanda Maria Jesus Mourão.
+[nome].
 
-Madalena Martins Dias Costa.
+[nome].
 
-Maria Alexandra Gomes Costa.
+[nome].
 
-Maria Alzira Vale Martins Morais.
+[nome].
 
-Maria Margarida Neves Torres.
+[nome].
 
-Maria Nazaré Amado Lima Bessa.
+[nome].
 
-Maria Praxedes Lopes Pinto Januário.
+[nome].
 
-Paula Cristina Bernardo Carneiro.
+[nome].
 
-Porfírio Silva Santos.
+[nome].
 
-Rosa Maria Pereira Vilarinho Assunção Reis.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Alexandra Ferreira Santos Estêvão.
+[nome].
 
-Ana Paula Barbosa Ferreira Cardoso Figueiredo.
+[nome].
 
-Ana Paula Trindade Sequeira.
+[nome].
 
-António Manuel Ganhão Marques Freitas.
+[nome].
 
-Margarida Paula Andrade Amaral Santos.
+[nome].
 
-Maria Helena Silva Festas Maia.
+[nome].
 
-Paula Alexandra Rodrigues Gonçalves.
+[nome].
 
-Paula Maria Coelho Xavier Sampaio Correia.
+[nome].
 
-Rosa Maria Romão Jesus Jacinto.
+[nome].
 
-Stela Marina Marques Benídio.
+[nome].
 
 2 de Abril de 2006:
 
 Enfermeira especialista:
 
-Maria Fernanda Alves Branco Miguel.
+[nome].
 
 8 de Abril de 2006:
 
 Enfermeira especialista:
 
-Maria Clara Rodrigues Morais.
+[nome].
 
 9 de Abril de 2006:
 
 Enfermeira-chefe:
 
-Maria Paula Sousa Rajão Moren.º
+[nome].º
 
 28 de Abril de 2006:
 
 Enfermeira especialista:
 
-Maria Fátima Oliveira Martins Fangueiro.
+[nome].
 
 Enfermeira graduada:
 
-Rosa Tavares Jesus Costa Resende.
+[nome].
 
 1 de Maio de 2006:
 
 Enfermeira-chefe:
 
-Maria Amélia Maia Pereira de Carvalho Tomás.
+[nome].
 
 Enfermeiras especialistas:
 
-Alda Rosa Alves Rodrigues.
+[nome].
 
-Maria Fátima Carvalho Silva Terra.
+[nome].
 
-Maria Graça Magalhães Farelo.
+[nome].
 
-Maria Manuela Valente Pereira de Oliveira.
+[nome].
 
 Enfermeira graduada:
 
-Maria Judite Fernandes Castro.
+[nome].
 
 2 de Maio de 2006:
 
 Enfermeira graduada:
 
-Maria Conceição Oliveira Osório.
+[nome].
 
 6 de Maio de 2006:
 
 Enfermeiros-chefes:
 
-Fernanda Cremilde Sousa Pinto.
+[nome].
 
-Luís Manuel Pombeiro Barriga Negra.
+[nome].
 
-Maria Albertina Almeida Pereira Canastra.
+[nome].
 
-Maria Fernanda Vale Ferreira.
+[nome].
 
-Maria Isabel Carmo Feliciano.
+[nome].
 
 10 de Maio de 2006:
 
 Enfermeira especialista:
 
-Sílvia Cristina Sá Moutinho.
+[nome].
 
 17 de Maio de 2006:
 
 Enfermeira especialista:
 
-Ângela Carla Silva Nogueira Pontes Santos.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

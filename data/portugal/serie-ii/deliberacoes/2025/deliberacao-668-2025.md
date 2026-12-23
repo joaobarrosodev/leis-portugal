@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Subdelegação de competências na Diretora de Serviços do Serviço de Gestão Hoteleira do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no Despacho n.º 2105/2025, de 14 de fevereiro, e na Deliberação de 24 de abril de 2025, Luís Miguel Fernandes Fausto da Costa, na qualidade de Vogal Executivo do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão Hoteleira, Eng. Gisela Pestana, a competência para, quanto aos trabalhadores afetos ao respetivo serviço, praticar os seguintes atos:
+Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no Despacho n.º 2105/2025, de 14 de fevereiro, e na Deliberação de 24 de abril de 2025, [nome], na qualidade de Vogal Executivo do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão Hoteleira, Eng. [nome], a competência para, quanto aos trabalhadores afetos ao respetivo serviço, praticar os seguintes atos:
 
 a) Elaborar e submeter a aprovação superior horários de trabalho;
 

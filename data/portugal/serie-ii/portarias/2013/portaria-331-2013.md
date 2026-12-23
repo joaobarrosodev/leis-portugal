@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, ingressem na especialidade Técnicos de Informática da categoria de Oficiais do regime de contrato, no posto de Aspirante a Oficial, de acordo com o estabelecido na alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por terem concluído com aproveitamento, em 3 de maio de 2013, a Instrução Complementar.
 
-ASPOFG, TINF, 138272-B, Celso Filipe Lage de Sousa, DCSI
+ASPOFG, TINF, [número], [nome], DCSI
 
-ASPOFG, TINF, 138273-L, Raquel Borges Rocha, DGMFA
+ASPOFG, TINF, [número], [nome], DGMFA
 
-ASPOFG, TINF,138274-J, Diogo dos Santos Pereira Goncalves, EMGFA
+ASPOFG, TINF,[número], [nome], EMGFA
 
 Contam a antiguidade e os efeitos administrativos desde 10 de abril de 2013.
 
 Mantêm a posição remuneratória em que se encontram.
 
-23 de maio de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+23 de maio de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207017462

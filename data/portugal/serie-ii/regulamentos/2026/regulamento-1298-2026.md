@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Para cumprimento desta obrigação, tornou-se necessário proceder à elaboraç�
 
 A competência para a elaboração do Regulamento do Conselho Fiscal da Região Centro, de acordo com o n.º 3 do artigo 130.º do EOE, pertence ao próprio órgão, sendo posteriormente aprovado pela respetiva Assembleia Regional, após a verificação da conformidade legal e estatutária pelo conselho de supervisão.
 
-A presente versão, aprovada na reunião do Conselho Fiscal de 15 de julho de 2026, está acessível no portal da Ordem dos Engenheiros (Região Centro) para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consulta.publica@centro.oep.pt.
+A presente versão, aprovada na reunião do Conselho Fiscal de 15 de julho de 2026, está acessível no portal da Ordem dos Engenheiros (Região Centro) para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 Projeto de Regulamento de Funcionamento do Conselho Fiscal da Região Centro
 

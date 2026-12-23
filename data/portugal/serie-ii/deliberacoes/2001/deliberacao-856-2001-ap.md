@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Deliberação n.º 856/2001 - AP. - Por deliberação do conselho de administra�
 
 Celebrado contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º e do n.º 5 do artigo 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de um mês, eventualmente renovável até ao limite de um ano, com a assistente administrativa abaixo mencionada, a partir da data que a seguir se indica:
 
-Maria de Fátima Santos Costa - a partir de 25 de Janeiro de 2001. (Isento de visto do Tribunal de Contas.)
+[nome] - a partir de 25 de Janeiro de 2001. (Isento de visto do Tribunal de Contas.)
 
 20 de Março de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

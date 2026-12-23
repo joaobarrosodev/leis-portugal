@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Regulamento de tabela de taxas e licenças (para vigorar em 2017)
 
-Afonso Lourenço Correia da Costa, vem na qualidade de Presidente da união das Freguesias de Alverca do Ribatejo e Sobralinho e no âmbito das competências que lhe são atribuídas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, alínea f) do n.º 1 do artigo 18.º, fazer público que se encontra em exposição para consulta pública, pelo período de 30 dias a contar da data da publicação, no Diário da República, do Regulamento e Tabela de Taxas elaborados no âmbito da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro e suas alterações de forma a dar cumprimento ao preceituado no artigo 13.º da mesma Lei, assim como ao artigo 101 do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+[nome], vem na qualidade de Presidente da união das Freguesias de Alverca do Ribatejo e Sobralinho e no âmbito das competências que lhe são atribuídas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, alínea f) do n.º 1 do artigo 18.º, fazer público que se encontra em exposição para consulta pública, pelo período de 30 dias a contar da data da publicação, no Diário da República, do Regulamento e Tabela de Taxas elaborados no âmbito da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro e suas alterações de forma a dar cumprimento ao preceituado no artigo 13.º da mesma Lei, assim como ao artigo 101 do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 13 de julho de 2016. - O Presidente da União das Freguesias de Alverca do Ribatejo e Sobralinho, Afonso Costa.
 

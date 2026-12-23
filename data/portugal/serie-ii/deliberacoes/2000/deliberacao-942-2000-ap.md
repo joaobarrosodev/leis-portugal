@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 942/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 18 de Maio de 2000:
 
-Aida Rosalina Silva Sousa - nomeada técnica principal, área de audiologia, escalão 1.
+[nome] - nomeada técnica principal, área de audiologia, escalão 1.
 
-Isabel Maria da Silva Dias Meireles - nomeada assistente, ramo de nutrição, escalão 1.
+[nome] - nomeada assistente, ramo de nutrição, escalão 1.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

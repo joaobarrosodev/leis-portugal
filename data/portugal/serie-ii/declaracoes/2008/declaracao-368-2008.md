@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,7 +227,7 @@ e) Reserva Ecológica Nacional;
 
 f) Imóveis Classificados de Interesse Público (Mosteiro de Refoios do Lima, Capela de Santa Eulália, Torre de Malheiros);
 
-g) Imóvel de Interesse Municipal (Sepultura num Penedo e outros vestígios romanos na Bouça de S. Simão);
+g) Imóvel de Interesse Municipal (Sepultura num Penedo e outros vestígios romanos na [nome]);
 
 h) Escola 1.º Ciclo do Ensino Básico;
 
@@ -397,7 +399,7 @@ c) Torre de Malheiros.
 
 3 - O Património Arqueológico Classificado, como Imóvel de Interesse Municipal, corresponde ao seguinte:
 
-a) Sepultura num penedo e outros vestígios romanos na Bouça de S. Simão
+a) Sepultura num penedo e outros vestígios romanos na [nome]
 
 ###### Artigo 22.º — Valores Arquitectónicos e Arqueológicos
 

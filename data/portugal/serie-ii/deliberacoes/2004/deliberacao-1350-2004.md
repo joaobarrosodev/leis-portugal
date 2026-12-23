@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1350/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 4 de Novembro de 2004:
 
-Dr.ª Maria Manuela Beirão Amaral de Oliveira e Dr. José Augusto Correia Mendes de Matos, assistentes de dermatologia da carreira médica hospitalar do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados assistentes graduados de dermatologia do quadro do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de visto do Tribunal de Contas.)
+Dr.ª [nome]. [nome], assistentes de dermatologia da carreira médica hospitalar do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados assistentes graduados de dermatologia do quadro do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de visto do Tribunal de Contas.)
 
 5 de Novembro de 2004. - O Administrador de Recursos Humanos, Luís Botelho.

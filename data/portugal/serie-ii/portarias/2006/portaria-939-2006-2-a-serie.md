@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,60 +96,60 @@ Portaria n.º 939/2006 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 TINF:
 
-ASPOFG TINF 133389-F, Carlos Jorge Mazaroto Pombeiro, DINFA.
+ASPOFG TINF [número], [nome], DINFA.
 
 TOMET:
 
-ASPOFG TOMET 133493-L, Ana Elisabete Correia dos Santos, COFA.
+ASPOFG TOMET [número], [nome], COFA.
 
-ASPOFG TOMET 133551-A, Telmo Filipe Fernandes de Frias, COFA.
+ASPOFG TOMET [número], [nome], COFA.
 
-ASPOFG TOMET 133434-E, Maria Manuela Fernandes Mendonça, COFA.
+ASPOFG TOMET [número], [nome], COFA.
 
 TOCC:
 
-ASPOFG TOCC 133506-F, Filipa Isabel Carneiro Ferreira, COFA.
+ASPOFG TOCC [número], [nome], COFA.
 
-ASPOFG TOCC 133507-D, Francisco Miguel Simões Valles, DGMFA.
+ASPOFG TOCC [número], [nome], DGMFA.
 
-ASPOFG TOCC 133519-H, Marco Paulo da Vasa Morais Ferreira, BA6.
+ASPOFG TOCC [número], [nome], BA6.
 
-ASPOFG TOCC 133526-L, Susana Cristina Lopes Cabaço, CTA.
+ASPOFG TOCC [número], [nome], CTA.
 
-ASPOFG TOCC 133540-F, Luísa Oliveira Grazina Marques, BA4.
+ASPOFG TOCC [número], [nome], BA4.
 
 TABST:
 
-ASPOFG TABST 133520-A, Hélder Francisco de Almeida e Paiva, CFMTFA.
+ASPOFG TABST [número], [nome], CFMTFA.
 
-ASPOFG TABST 133522-H, Ricardo Jorge Ramos Pina Pinto, DA.
+ASPOFG TABST [número], [nome], DA.
 
-ASPOFG TABST 133521-K, Jorge Mendes Rodrigues Gomes, DGMFA.
+ASPOFG TABST [número], [nome], DGMFA.
 
-ASPOFG TABST 133550-C, Pedro Tiago da Silva Alves, CPSIFA.
+ASPOFG TABST [número], [nome], CPSIFA.
 
-ASPOFG TABST 133518-K, Lino Filipe Cochicho Vestia, GAEMFA.
+ASPOFG TABST [número], [nome], GAEMFA.
 
-ASPOFG TABST 133524-D, Renato Daniel Ruivo Morais, BA6.
+ASPOFG TABST [número], [nome], BA6.
 
-ASPOFG TABST 133523-F, Ricardo João da Conceição Lopes, AFA.
+ASPOFG TABST [número], [nome], AFA.
 
 TPAA:
 
-ASPOFG TPAA 133528-G, Nuno Rodrigo Sebastião da Cruz, DP.
+ASPOFG TPAA [número], [nome], DP.
 
-ASPOFG TPAA 133530-J, Goreti Manuela Mendes Lopes, GEAFA.
+ASPOFG TPAA [número], [nome], GEAFA.
 
-ASPOFG TPAA 133531-G, Beatriz Almeida Dias, CRM.
+ASPOFG TPAA [número], [nome], CRM.
 
-ASPOFG TPAA 133515-E, João Paulo Henriques Veiga, DFFA.
+ASPOFG TPAA [número], [nome], DFFA.
 
-ASPOFG TPAA 133527-J, Ana Eduarda Gonçalves Leite, GAEMFA.
+ASPOFG TPAA [número], [nome], GAEMFA.
 
-ASPOFG TPAA 133548-A, Carla Sofia dos Santos Melo, AFA.
+ASPOFG TPAA [número], [nome], AFA.
 
-ASPOFG TPAA 133549-K, Marisa Alexandra Duarte Rodrigues, BA11.
+ASPOFG TPAA [número], [nome], BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Julho de 2005.
 
-18 de Abril de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes da Silva, TGEN/PILAV.
+18 de Abril de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

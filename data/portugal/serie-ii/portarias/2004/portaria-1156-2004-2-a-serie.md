@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1156/2004 (2.ª série)
 
-Portaria n.º 1156/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement, assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea portuguesa e da USAF, nomear, com efeitos a partir de 20 de Dezembro de 2004, o MAJ PILAV 082138-B, Luís Manuel Nunes Serôdio, para o cargo de instructor pilot F-16 em Luke Air Force Base nos EUA, em substituição do MAJ PILAV 076446-K, Carlos Alberto Serralheiro Marques, que fica exonerado do referido cargo desde a mesma data.
+Portaria n.º 1156/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement, assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea portuguesa e da USAF, nomear, com efeitos a partir de 20 de Dezembro de 2004, o MAJ PILAV [número], [nome], para o cargo de instructor pilot F-16 em [nome] Base nos EUA, em substituição do MAJ PILAV [número], [nome], que fica exonerado do referido cargo desde a mesma data.
 
 21 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas. - Pelo Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, Henrique José Praia da Rocha de Freitas, Secretário de Estado dos Negócios Estrangeiros e da Cooperação.

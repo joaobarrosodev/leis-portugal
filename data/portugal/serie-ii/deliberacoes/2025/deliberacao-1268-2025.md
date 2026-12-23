@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:938000229:por
 title: Deliberação n.º 1268/2025
 short_title: null
-summary: Homologação da eleição do Doutor Paulo de Carvalho Pereira para Reitor da Universidade Nova de Lisboa.
+summary: Homologação da eleição do Doutor [nome] para Reitor da Universidade Nova de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1268/2025
 
-Homologação da eleição do Doutor Paulo de Carvalho Pereira para Reitor da Universidade Nova de Lisboa.
+Homologação da eleição do Doutor [nome] para Reitor da Universidade Nova de Lisboa.
 
-Em reunião realizada a 24 de setembro de 2025, e após adequada apreciação da documentação referente ao processo eleitoral respetivo, remetida pelo Conselho Geral, o Conselho de Curadores deliberou, ao abrigo da alínea c) do artigo 9.º dos Estatutos da Fundação Universidade Nova de Lisboa, publicados em anexo ao [Decreto-Lei n.º 20/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2017-106499600), de 21 de fevereiro, por unanimidade, homologar a eleição do Senhor Doutor Paulo de Carvalho Pereira para Reitor da Universidade Nova de Lisboa.
+Em reunião realizada a 24 de setembro de 2025, e após adequada apreciação da documentação referente ao processo eleitoral respetivo, remetida pelo Conselho Geral, o Conselho de Curadores deliberou, ao abrigo da alínea c) do artigo 9.º dos Estatutos da Fundação Universidade Nova de Lisboa, publicados em anexo ao [Decreto-Lei n.º 20/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2017-106499600), de 21 de fevereiro, por unanimidade, homologar a eleição do Senhor [nome] para Reitor da Universidade Nova de Lisboa.
 
 24 de setembro de 2025. - A Presidente do Conselho de Curadores da Fundação da Universidade Nova de Lisboa, Dr.ª Maria Estela Barbot.
 

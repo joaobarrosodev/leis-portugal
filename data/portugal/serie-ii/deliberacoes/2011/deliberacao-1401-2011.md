@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1401/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 30 de Abril de 2011, e de acordo com o n.º 2 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de Agosto, foi autorizada a cessação do regime de dedicação exclusiva (42 horas semanais), a Jorge Marques Machado Correia, Assistente Graduado Sénior de Oftalmologia, com efeitos a 01 de Maio de 2011.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 30 de Abril de 2011, e de acordo com o n.º 2 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de Agosto, foi autorizada a cessação do regime de dedicação exclusiva (42 horas semanais), a [nome], Assistente Graduado Sénior de Oftalmologia, com efeitos a 01 de Maio de 2011.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

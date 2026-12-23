@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -586,6 +588,6 @@ São revogados o artigo 215.º e o n.º 3 do artigo 274.º do Regulamento de Rel
 
 3 - A regulamentação que integra os documentos previstos no presente regulamento, já aprovados pela ERSE, mantém-se em vigor até à aprovação de novos documentos que os venham substituir, devendo-se, na sua aplicação, ter em conta as disposições do presente regulamento.
 
-1 de abril de 2019. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+1 de abril de 2019. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 312207975

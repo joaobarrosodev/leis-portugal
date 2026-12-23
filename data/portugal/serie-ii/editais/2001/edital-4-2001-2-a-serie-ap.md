@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,7 +440,7 @@ e) Transferência de arma de defesa, por cada arma, taxa da Câmara - 2000$ - 9.
 
 f) Transferência de arma de caça, por cada arma, taxa da Câmara - 1500$ - 7.482 euros;
 
-g) Pela passagem de 2.as vias de licença de uso e porte de arma, taxa da Câmara - 1400$ - 6.984 euros;
+g) Pela passagem de 2.as vias de licença de uso e porte de arma, taxa da Câmara - [número]$ - 6.984 euros;
 
 h) Pela concessão de autorizações de detenção de arma no domicílio, taxa da Câmara - 1400$ - 6.984 euros;
 

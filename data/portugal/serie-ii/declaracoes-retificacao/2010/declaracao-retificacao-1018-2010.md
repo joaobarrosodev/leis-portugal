@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1176395:por
 title: Declaração de Rectificação n.º 1018/2010
 short_title: null
-summary: Declaração de rectificação do pedido de acumulação de funções de José Carlos
+summary: Declaração de rectificação do pedido de acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 A publicação inserta no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, a p. 12 822, saiu com uma incorrecção, que deste modo se rectifica:
 
-Onde se lê «José Carlos, Assistente Operacional (Operador de Central) [...] autorizado a acumular funções públicas na Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra, no ano lectivo 2010/2011, ao abrigo do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02.» deve ler-se «José Carlos, assistente operacional (operador de central) [...] autorizado a acumular funções públicas na Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra, no ano lectivo 2009-2010, ao abrigo do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.».
+Onde se lê «[nome], Assistente Operacional (Operador de Central) [...] autorizado a acumular funções públicas na Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra, no ano lectivo 2010/2011, ao abrigo do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02.» deve ler-se «[nome], assistente operacional (operador de central) [...] autorizado a acumular funções públicas na Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra, no ano lectivo 2009-2010, ao abrigo do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.».
 
 18 de Maio de 2010. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.
 

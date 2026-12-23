@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838135744:por
 title: Regulamento n.º 60/2024
 short_title: null
-summary: Aprova o Regulamento do Concurso «A Universalidade de Eduardo Lourenço»
+summary: Aprova o Regulamento do Concurso «A Universalidade de [nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Regulamento n.º 60/2024
 
-Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 07 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 22 de dezembro de 2023, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento do Concurso - "A Universalidade de Eduardo Lourenço", na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 07 de novembro de 2023. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
+Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 07 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 22 de dezembro de 2023, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento do Concurso - "A Universalidade de [nome]", na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 07 de novembro de 2023. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
 
 11 de janeiro de 2024. - O Presidente da Câmara Municipal, António José Monteiro Machado.
 
-Regulamento do Concurso - "A Universalidade de Eduardo Lourenço"
+Regulamento do Concurso - "A Universalidade de [nome]"
 
 ###### Artigo 1.º — Âmbito
 
@@ -100,9 +102,9 @@ Regulamento do Concurso - "A Universalidade de Eduardo Lourenço"
 
 ###### Artigo 2.º — Objetivo
 
-1 - O seu objetivo é incentivar a criatividade, artística e a produção literária em poesia ou prosa, contribuindo para a defesa e enriquecimento da língua portuguesa assim como para homenagear o professor, filósofo, escritor, crítico literário e ensaísta, Eduardo Lourenço, um dos pensadores mais proeminentes da cultura portuguesa.
+1 - O seu objetivo é incentivar a criatividade, artística e a produção literária em poesia ou prosa, contribuindo para a defesa e enriquecimento da língua portuguesa assim como para homenagear o professor, filósofo, escritor, crítico literário e ensaísta, [nome], um dos pensadores mais proeminentes da cultura portuguesa.
 
-2 - Tendo por mote, "A Universalidade de Eduardo Lourenço", pretende-se dar aos concorrentes a oportunidade de desenvolverem a sua imaginação.
+2 - Tendo por mote, "A Universalidade de [nome]", pretende-se dar aos concorrentes a oportunidade de desenvolverem a sua imaginação.
 
 ###### Artigo 3.º — Destinatários, Temas e Participação
 
@@ -138,11 +140,11 @@ c) Todos os trabalhos a concurso, devem estar devidamente identificados, com o n
 
 d) São admitidas a concurso as candidaturas que preencherem o formulário, disponível em his://www.cm-almeida.pt/, enviarem o trabalho em formato digital e entregarem em suporte material.
 
-A entrega dos trabalhos pode ser feita presencialmente na sede de Biblioteca Municipal Maria Natércia Ruivo ou por correio (At. Concurso - "A Universalidade de Eduardo Lourenço", Biblioteca Municipal Maria Natércia Ruivo, Rua Conselheiro Hitze Ribeiro, n.º 10, 6350-125 Almeida).
+A entrega dos trabalhos pode ser feita presencialmente na sede de Biblioteca Municipal Maria Natércia Ruivo ou por correio (At. Concurso - "A Universalidade de [nome]", Biblioteca Municipal Maria Natércia Ruivo, Rua Conselheiro Hitze Ribeiro, n.º 10, 6350-125 Almeida).
 
 ###### Artigo 5.º — Júri e Processo de decisão
 
-1 - A avaliação das candidaturas será feita por um júri independente, constituído para o efeito, formado por um membro do Município de Almeida, um membro do CEI e um elemento da Comissão Científica do Centenário de Eduardo Lourenço.
+1 - A avaliação das candidaturas será feita por um júri independente, constituído para o efeito, formado por um membro do Município de Almeida, um membro do CEI e um elemento da Comissão Científica do [nome].
 
 2 - O júri é soberano, decidindo em total autonomia sobre todas as matérias, desde a sua organização interna até à decisão sobre o mérito absoluto e relativo das candidaturas.
 
@@ -172,6 +174,6 @@ c) Certificado de Participação aos alunos, professores e a todas as escolas qu
 
 ###### Artigo 8.º — Disposições finais
 
-Quaisquer dúvidas respeitantes ao Concurso poderão ser esclarecidas junto da Biblioteca Municipal Maria Natércia Ruivo, através do seguinte contacto: geral.biblioteca@cm-almeida.pt ou pelo telefone: 271571700.
+Quaisquer dúvidas respeitantes ao Concurso poderão ser esclarecidas junto da Biblioteca Municipal Maria Natércia Ruivo, através do seguinte contacto: geral.biblioteca@cm-almeida.pt ou pelo telefone: [número].
 
 317242749

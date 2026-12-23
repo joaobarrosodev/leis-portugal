@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Declaração n.º 184/2005 (2.ª série)
 
-Declaração n.º 184/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão de Manuel Godinho Rebocho, segundo-sargento n.º 11447268, do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 73, de 27 de Março de 1992, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 184/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], segundo-sargento n.º [número], do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 73, de 27 de Março de 1992, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Luís Jorge Valério Palma, escrivão de direito do 5.º Juízo Cível de Lisboa, no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 1997, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], escrivão de direito do 5.º Juízo Cível de Lisboa, no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 1997, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Joaquim Conceição Costa Cordeiro, secretário judicial da ex-Direcção-Geral dos Serviços Judiciários, no Diário da República, 2.ª série, n.º 126, de 31 de Maio de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], secretário judicial da ex-Direcção-Geral dos Serviços Judiciários, no Diário da República, 2.ª série, n.º 126, de 31 de Maio de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de José Czolgosz Guedes Bacelar, assistente graduado da Direcção de Administração e Mobilização do Pessoal do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 101, de 29 de Abril de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente graduado da Direcção de Administração e Mobilização do Pessoal do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 101, de 29 de Abril de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Vítor Domingos Silva Rocha, guarda prisional da Direcção-Geral dos Serviços Prisionais, no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], guarda prisional da Direcção-Geral dos Serviços Prisionais, no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 17 de Agosto de 2005. - O Administrador, António Manuel Maldonado Gonelha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,7 +77,7 @@ subjects:
 relationships:
 - type: amends
   target: pt:dre:3027370:por
-  label: "Exonera António Artur Pinto Bastos nomeado pela Port 133/99(2ªsÉRIE) de 2-Fev, DR.IIS [38] de 15/Fev/1999.\0\0"
+  label: "Exonera [nome] nomeado pela Port 133/99(2ªsÉRIE) de 2-Fev, DR.IIS [38] de 15/Fev/1999.\0\0"
   source: null
   date: '1999-02-15'
 - type: cites
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1085/2001 (2.ª série)
 
-Portaria n.º 1085/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-mar-e-guerra M (55368) Américo Artur Pinto Bastos para o cargo "130 - Chefe da Secção de Tecnologia da Informação e Segurança" do Estado-Maior da União Europeia, em Bruxelas, Reino da Bélgica, sendo exonerado do cargo "Staff Officer" na Secção de Comunicações da Célula de Planeamento da UEO, cargo para o qual fora nomeado pela portaria n.º 133/99 (2.ª série), de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999.
+Portaria n.º 1085/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-mar-e-guerra M ([número]) [nome] para o cargo "130 - Chefe da Secção de Tecnologia da Informação e Segurança" do Estado-Maior da União Europeia, em Bruxelas, Reino da Bélgica, sendo exonerado do cargo "Staff Officer" na Secção de Comunicações da Célula de Planeamento da UEO, cargo para o qual fora nomeado pela portaria n.º 133/99 (2.ª série), de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999.
 
 A presente portaria produz efeitos de 5 de Março de 2001 a 31 de Março de 2002. (Isenta de visto do Tribunal de Contas.)
 

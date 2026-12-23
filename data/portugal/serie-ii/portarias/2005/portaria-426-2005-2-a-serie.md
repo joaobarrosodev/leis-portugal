@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 426/2005 (2.ª série). - Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 
-Considerando que a arquitecta Maria Isabel Cabeçadas Arsénio Nunes ocupa um lugar de assessor principal no quadro de pessoal do Ministério da Educação, a extinguir quando vagar, e requereu a sua transferência para o quadro da Direcção-Geral dos Impostos:
+Considerando que a arquitecta [nome] ocupa um lugar de assessor principal no quadro de pessoal do Ministério da Educação, a extinguir quando vagar, e requereu a sua transferência para o quadro da Direcção-Geral dos Impostos:
 
 Ao abrigo do disposto no n.º 2 do artigo 24.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, manda o Governo, pelo Ministro das Finanças e da Administração Pública, que seja criado no quadro de pessoal da Direcção-Geral dos Impostos, constante da [Portaria n.º 663/94](https://diariodarepublica.pt/dr/detalhe/portaria/663-1994-299463), de 19 de Julho, um lugar de assessor principal da carreira de arquitecto, a extinguir quando vagar.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181453935:por
 title: Deliberação n.º 406/2022
 short_title: null
-summary: Nomeação em regime de substituição do licenciado Tiago Fonte Santa Caló Gonçalves como coordenador da Unidade de
-  Compras e Logística
+summary: Nomeação em regime de substituição do licenciado [nome] como coordenador da Unidade de Compras e Logística
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +106,7 @@ Com a vacatura do cargo de Coordenador da Unidade de Compras e Logística, torna
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 17 de março, deliberou:
 
-1 - Nomear em regime de substituição o licenciado Tiago Fonte Santa Caló Gonçalves no cargo de Coordenador da Unidade de Compras e Logística da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição o licenciado [nome] no cargo de Coordenador da Unidade de Compras e Logística da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 21 de março de 2022.
 
@@ -113,40 +114,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 ## ANEXO — Nota Curricular
 
-I - Dados pessoais:
-
-Tiago Fonte Santa Caló Gonçalves.
-
-Data de nascimento: [data].
-
-Naturalidade: Setúbal.
-
-II - Habilitações literárias:
-
-Frequência do Programa Geral de Gestão na Católica Lisbon School of Business & Economics (desde 2021).
-
-Frequência do IX Curso de Pós-Graduação em Contratação Pública na Faculdade de Direito da Universidade de Coimbra (2017).
-
-Mestrado em Direito Fiscal na Faculdade de Direito da Universidade Católica Portuguesa (2012-2014).
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa (2008-2012).
-
-III - Experiência profissional relevante:
-
-De fevereiro de 2020 a março de 2022 - Adjunto no Gabinete do Secretário de Estado da Administração Pública do XXII Governo Constitucional.
-
-De maio de 2018 a outubro de 2019 - Técnico especialista no Gabinete da Secretária de Estado Adjunta e da Educação do XXI Governo Constitucional.
-
-De setembro de 2017 a maio de 2018 - Técnico superior na Junta de Freguesia de Alvalade (Lisboa).
-
-De abril de 2016 a agosto de 2017 - Prestador de serviços jurídicos, em regime de avença, no âmbito do Gabinete Jurídico da Junta de Freguesia de Alvalade (Lisboa).
-
-De novembro de 2015 a março de 2016 - Advogado estagiário na Rogério Fernandes Ferreira & Associados - Sociedade de Advogados, RL.
-
-De fevereiro de 2014 a outubro de 2015 - Prestador de serviços de assessoria técnica nas áreas organizacional e de gestão na Junta de Freguesia de Alvalade (Lisboa).
-
-De janeiro de 2013 a janeiro de 2014 - Colaborador da consultora PwC: estagiário no âmbito do desenvolvimento da base de dados Inforfisco (entre janeiro e julho de 2013) e consultor assistente na área de Tax - Financial Services (entre setembro de 2013 e janeiro de 2014).
-
-Advogado, atualmente com inscrição suspensa a seu pedido.
+[…]
 
 315151158

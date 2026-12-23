@@ -4,7 +4,7 @@ id: pt:dre:2459025:por
 title: Deliberação n.º 426/2009
 short_title: null
 summary: Regresso ao serviço, após licença sem vencimento por um ano, da interna de formação específica de patologia clínica,
-  Filipa Cardoso Ramos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 16 de Dezembro de 2008:
 
-Filipa Cardoso Ramos, interna de formação específica de patologia clínica deste Hospital - autorizado o regresso ao serviço em 1 de Janeiro de 2009, após licença sem vencimento por um ano, em que se encontrava desde 1 de Julho de 2008.
+[nome], interna de formação específica de patologia clínica deste Hospital - autorizado o regresso ao serviço em 1 de Janeiro de 2009, após licença sem vencimento por um ano, em que se encontrava desde 1 de Julho de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1068097006:por
 title: Deliberação n.º 240/2026
 short_title: null
-summary: Cessação do regime de substituição do mestre Aquilino Paulo da Silva Antunes no cargo de coordenador do Gabinete
-  Jurídico da ACSS, I. P.
+summary: Cessação do regime de substituição do mestre [nome] no cargo de coordenador do Gabinete Jurídico da ACSS, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 26 de fevereiro de 2026, deliberou:
 
-1 - Determinar, a seu pedido, a cessação de funções em regime de substituição do mestre Aquilino Paulo da Silva Antunes, no cargo de Coordenador do Gabinete Jurídico da ACSS, I. P.
+1 - Determinar, a seu pedido, a cessação de funções em regime de substituição do mestre [nome], no cargo de Coordenador do Gabinete Jurídico da ACSS, I. P.
 
 2 - A presente deliberação produz efeitos a partir a 16 de março de 2026.
 

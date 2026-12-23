@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ O presente Regulamento é aplicável aos factos geradores de obrigação tribut�
 
 As receitas provenientes da cobrança das taxas e serviços previstos no presente Regulamento, constituem receitas do município, não recaindo qualquer adicional para o Estado, a não ser nos casos legalmente previstos.
 
-###### Artigo 5.º — Aplicação do IVA e do Imposto de Selo
+###### Artigo 5.º — Aplicação do [nome]
 
 Às taxas e outras receitas do Município previstas no presente Regulamento acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos.
 
@@ -1354,7 +1356,7 @@ Mercados Municipais
 
 1.1.1 - Ocupação de lojas - 472,00 (euro)
 
-1.1.2 - Utilização de bancada de Peixe Fresco - cada - 215,25 (euro)
+1.1.2 - Utilização de bancada de [nome] - cada - 215,25 (euro)
 
 1.1.3 - Utilização de bancada de Frutas e Legumes - 215,25 (euro)
 
@@ -1626,7 +1628,7 @@ QUADRO XXVII
 
 Pavilhão Gimnodesportivo Municipal
 
-1 - Actividades Desportivas ou culturais da Escola EB 2,3 C/SEC José Falcão
+1 - Actividades Desportivas ou culturais da Escola EB 2,3 C/SEC [nome]
 
 1.1 - Preço por hora - Diurna - Protocolo
 
@@ -2438,7 +2440,7 @@ A partir da divisão dos CF anuais por 12 meses, e tendo em conta o número de u
 
 2.3.2 - Método de apuramento dos custos variáveis
 
-Em relação ao apuramento dos custos fundamentais para o cálculo da componente volumétrica, consideraram-se todos os custos variáveis associados ao funcionamento, por cada um dos três tipos de serviços referidos, nomeadamente: Custos com a Manutenção e Conservação (CMAN); Custos de Operação (COPER) - por exemplo: Energia, Produtos Químicos, Análise Regulares da Água; Custos com Equipamento de Transporte (CET); e Fornecimentos e Serviços Externos (FSE) - encargos suportados pela Autarquia com os prestadores dos serviços em alta relativos a água adquirida à Águas do Mondego, a águas residuais descarregadas nas ETAR da PLA e da Águas do Mondego, e aos RSU entregues à ERSUC.
+Em relação ao apuramento dos custos fundamentais para o cálculo da componente volumétrica, consideraram-se todos os custos variáveis associados ao funcionamento, por cada um dos três tipos de serviços referidos, nomeadamente: Custos com a Manutenção e Conservação (CMAN); Custos de Operação (COPER) - por exemplo: Energia, Produtos Químicos, Análise Regulares da Água; Custos com Equipamento de Transporte (CET); e Fornecimentos e Serviços Externos (FSE) - encargos suportados pela Autarquia com os prestadores dos serviços em alta relativos a água adquirida à Águas do Mondego, a águas residuais descarregadas nas [nome], e aos RSU entregues à ERSUC.
 
 Assim, a fórmula geral utilizada para o cálculo dos custos variáveis (CV) de cada um dos serviços de águas e resíduos foi:
 

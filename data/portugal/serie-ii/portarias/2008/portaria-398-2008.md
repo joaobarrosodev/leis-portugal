@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Quadro de Oficiais TPAA
 
 ALF, o:
 
-1SAR SAS 106920-K Maria Antónia Mestre - BA5
+1SAR SAS [número] [nome] - BA5
 
 ALF GRAD TEN, o:
 
-TEN TPAA 118941-H Célia Maria Gonçalves Matos - AFA
+TEN TPAA [número] [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 

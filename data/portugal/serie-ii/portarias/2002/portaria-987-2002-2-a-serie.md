@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 987/2002 (2.ª série)
 
-Portaria n.º 987/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea condecorar com a medalha de mérito aeronáutico de 1.ª classe o general de brigada D. Gabriel Diaz de Villegas y Herreria, nos termos do artigo 1.º, conjugado com os n.os 1, 2, alínea a), 3, alínea a), e 4, alínea b), do artigo 3.º do [Decreto-Lei n.º 399/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/399-1985-178475), de 11 de Outubro.
+Portaria n.º 987/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea condecorar com a medalha de mérito aeronáutico de 1.ª classe o general de brigada [nome], nos termos do artigo 1.º, conjugado com os n.os 1, 2, alínea a), 3, alínea a), e 4, alínea b), do artigo 3.º do [Decreto-Lei n.º 399/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/399-1985-178475), de 11 de Outubro.
 
 31 de Maio de 2002. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

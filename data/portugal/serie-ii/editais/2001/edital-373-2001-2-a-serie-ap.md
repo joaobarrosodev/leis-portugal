@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Edital n.º 373/2001 (2.ª série) - AP. - Dr. Agostinho Peixoto Fernandes, presidente da Câmara Municipal de Vila Nova de Famalicão:
 
-Torna público que a Câmara Municipal deliberou por unanimidade, em reunião de 4 de Junho de 2001, submeter, nos termos do artigo 118.º do Código do Procedimento Administrativo, a inquérito público, pelo prazo de 30 dias a contar da publicação do presente edital, o projecto do Regulamento do Prémio Municipal de Arquitectura Januário Godinho, que a seguir se publica na íntegra.
+Torna público que a Câmara Municipal deliberou por unanimidade, em reunião de 4 de Junho de 2001, submeter, nos termos do artigo 118.º do Código do Procedimento Administrativo, a inquérito público, pelo prazo de 30 dias a contar da publicação do presente edital, o projecto do Regulamento do Prémio Municipal de Arquitectura [nome], que a seguir se publica na íntegra.
 
 O referido documento encontra-se à disposição do público para consulta, nos serviços de atendimento no edifício dos Paços do Concelho e no Departamento de Urbanismo e Habitação durante as horas normais de expediente.
 
 27 de Junho de 2001. - O Presidente da Câmara, Agostinho Peixoto Fernandes.
 
-Prémio Municipal de Arquitectura Januário Godinho
+Prémio Municipal de Arquitectura [nome]
 
 Preâmbulo
 
-No âmbito do preceituado na alínea a) do n.º 2 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, a Câmara Municipal de Vila Nova de Famalicão promove o lançamento do Prémio Municipal de Arquitectura Januário Godinho, com o objectivo de valorizar a actividade de concepção dos objectos arquitectónicos que farão parte do quotidiano de todos, aumentando a sensibilidade quanto aos cuidados a ter no modo de intervir no território e desta forma contribuir para a elevação da qualidade de vida da população assegurando marcadamente o seu legado cultural.
+No âmbito do preceituado na alínea a) do n.º 2 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, a Câmara Municipal de Vila Nova de Famalicão promove o lançamento do Prémio Municipal de Arquitectura [nome], com o objectivo de valorizar a actividade de concepção dos objectos arquitectónicos que farão parte do quotidiano de todos, aumentando a sensibilidade quanto aos cuidados a ter no modo de intervir no território e desta forma contribuir para a elevação da qualidade de vida da população assegurando marcadamente o seu legado cultural.
 
 A memória de um povo, a sua história e as suas bases culturais, estão indubitavelmente ligadas à arquitectura encarando-se esta como um forte laço de ligação entre a comunidade e o território.
 
 A consciencialização da população em geral e as motivações dos autores dos projectos de arquitectura são fundamentais, para que o exercício desta disciplina adquira uma dimensão técnica, artística, cultural e social com vista a melhorar a qualidade arquitectónica dos edifícios e a sua relação com os sítios.
 
-Tendo em vista estes objectivos, e com uma atitude que se pretende principalmente pedagógica, considera-se dever fazer incidir este prémio que terá a designação de Januário Godinho, sobre o objecto arquitectónico e seus principais geradores que naturalmente são o arquitecto e o dono da obra.
+Tendo em vista estes objectivos, e com uma atitude que se pretende principalmente pedagógica, considera-se dever fazer incidir este prémio que terá a designação de [nome], sobre o objecto arquitectónico e seus principais geradores que naturalmente são o arquitecto e o dono da obra.
 
 Regulamento
 
@@ -150,4 +152,4 @@ ASPA - Associação para a Defesa, Estudo e Divulgação do Património Cultural
 
 13 - Os prémios serão entregues pelo presidente da Câmara Municipal de Vila Nova de Famalicão na abertura da exposição dos projectos de obras admitidos a concurso, a realizar anualmente no dia 1 de Julho ou em data a ser publicada pela Câmara Municipal.
 
-14 - A Câmara Municipal de Vila Nova de Famalicão reserva-se o direito de não devolver os elementos referidos no n.º 5 e de os expor e ou publicar, no todo ou em parte, a fim de promover os fins que levaram à criação do Prémio Januário Godinho.
+14 - A Câmara Municipal de Vila Nova de Famalicão reserva-se o direito de não devolver os elementos referidos no n.º 5 e de os expor e ou publicar, no todo ou em parte, a fim de promover os fins que levaram à criação do Prémio [nome].

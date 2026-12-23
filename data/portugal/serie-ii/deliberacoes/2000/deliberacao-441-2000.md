@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 441/2000
 
-Deliberação n.º 441/2000. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 10 de Fevereiro de 2000, foi homologada a classificação final de 18,7 valores atribuída à Dr.ª Maria Cristina Fidalgo Fernandes Sequeira, aprovada, nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, na avaliação final do internato complementar em 10 de Fevereiro de 2000, tendo obtido o grau de assistente de medicina interna.
+Deliberação n.º 441/2000. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 10 de Fevereiro de 2000, foi homologada a classificação final de 18,7 valores atribuída à Dr.ª [nome], aprovada, nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, na avaliação final do internato complementar em 10 de Fevereiro de 2000, tendo obtido o grau de assistente de medicina interna.
 
 22 de Março de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

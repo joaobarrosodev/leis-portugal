@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ José Manuel Vaz Carpinteira, presidente da Câmara Municipal de Valença:
 
 Torna público, em cumprimento do disposto no n.º 1 do artigo 98.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que no seguimento da deliberação tomada por esta Câmara Municipal, em sua reunião de 09 de março corrente, foi desencadeado o procedimento administrativo de discussão publica do projeto de alteração da Tabela de Taxas e Licenças no que se refere ao quadro XXII prestação de serviços na piscina municipal do concelho de Valença, para a incorporação de dois novos serviços, hidrobike e natação para bebés.
 
-Mais torna público que os interessados poderão apresentar quaisquer sugestões dirigidas à Câmara Municipal de Valença por escrito através de correio postal ou do endereço de correio eletrónico para piscinavalenca@gmail.com, devendo os interessados identificar, expressamente, no assunto "Contributos para o projeto de alteração à Tabela de Taxas da Piscina Municipal", no prazo de 30 dias a contar da data da publicação do presente projeto do Regulamento na 2.ª série do Diário da República, nos termos da mencionada disposição legal.
+Mais torna público que os interessados poderão apresentar quaisquer sugestões dirigidas à Câmara Municipal de Valença por escrito através de correio postal ou do endereço de correio eletrónico para [número], devendo os interessados identificar, expressamente, no assunto "Contributos para o projeto de alteração à Tabela de Taxas da Piscina Municipal", no prazo de 30 dias a contar da data da publicação do presente projeto do Regulamento na 2.ª série do Diário da República, nos termos da mencionada disposição legal.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/04/071000000/0039200393.pdf)
 
 Por último, torna público que o presente projeto de alteração à Tabela de Taxas e Licenças", no que se refere ao quadro XXII prestação de serviços na piscina municipal do concelho de Valença, para a incorporação de dois novos serviços, hidrobike e natação para bebés" para além de ser publicado na 2.ª série do Diário da República e na página do Município, também será afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 16 de março de 2023. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

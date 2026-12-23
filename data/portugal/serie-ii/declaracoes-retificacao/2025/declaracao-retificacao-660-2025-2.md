@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,79 +94,79 @@ Assim, onde se lê:
 
 «Lista unitária de ordenação final
 
-Ana Mafalda de Bettencourt Mantas - 16,85 valores
+[nome] - 16,85 valores
 
-Rute Neto Duque Santa Comba - 16,35 valores
+[nome] - 16,35 valores
 
-Mariana Nobre Máximo - 15,65 valores
+[nome] - 15,65 valores
 
-Sérgio Manuel Oliveira Gonçalves Bacelo - 15,50 valores
+[nome] - 15,50 valores
 
-Ana Rita Costa Ferreira Santos - 15,40 valores
+[nome] - 15,40 valores
 
-Raquel Dias Solipa - 15,05 valores
+[nome] - 15,05 valores
 
-Cecília Isabel Franco Dias - 14,55 valores
+[nome] - 14,55 valores
 
-Lara Fabiana Santiago Ribeiro - 14,00 valores
+[nome] - 14,00 valores
 
-João Manuel Paiva Leitão - 14,00 valores
+[nome] - 14,00 valores
 
-Tatiana de Andrade Morais - 13,85 valores
+[nome] - 13,85 valores
 
-Steven Antunes Monteiro - 13,60 valores
+[nome] - 13,60 valores
 
-Patrícia da Silva Ribeiro - 12,35 valores
+[nome] - 12,35 valores
 
-Vanessa Andreia Magalhães Carvalho de Freitas - 12,30 valores
+[nome] - 12,30 valores
 
-Madalena Figueiredo Navega - 12,25 valores
+[nome] - 12,25 valores
 
-Catarina Carrilho do Carmo - 11,75 valores
+[nome] - 11,75 valores
 
-Beatriz Lopes Domingues - 11,10 valores
+[nome] - 11,10 valores
 
-Soraia Isabel da Costa Rodrigues - 10,35 valores»
+[nome] - 10,35 valores»
 
 deve ler-se:
 
 «Lista unitária de ordenação final
 
-Ana Mafalda de Bettencourt Mantas - 16,85 valores
+[nome] - 16,85 valores
 
-Rute Neto Duque Santa Comba - 16,35 valores
+[nome] - 16,35 valores
 
-Mariana Nobre Máximo - 15,65 valores
+[nome] - 15,65 valores
 
-Sérgio Manuel Oliveira Gonçalves Bacelo - 15,50 valores
+[nome] - 15,50 valores
 
-Ana Rita Costa Ferreira Santos - 15,40 valores
+[nome] - 15,40 valores
 
-Raquel Dias Solipa - 15,05 valores
+[nome] - 15,05 valores
 
-Cecília Isabel Franco Dias - 14,55 valores
+[nome] - 14,55 valores
 
-Lara Fabiana Santiago Ribeiro - 14,00 valores
+[nome] - 14,00 valores
 
-João Manuel Paiva Leitão - 14,00 valores
+[nome] - 14,00 valores
 
-Tatiana de Andrade Morais - 13,85 valores
+[nome] - 13,85 valores
 
-Steven Antunes Monteiro - 13,60 valores
+[nome] - 13,60 valores
 
-Sandra Maria Oliveira Viana - 13,15 valores
+[nome] - 13,15 valores
 
-Patrícia da Silva Ribeiro - 12,35 valores
+[nome] - 12,35 valores
 
-Vanessa Andreia Magalhães Carvalho de Freitas - 12,30 valores
+[nome] - 12,30 valores
 
-Madalena Figueiredo Navega - 12,25 valores
+[nome] - 12,25 valores
 
-Catarina Carrilho do Carmo - 11,75 valores
+[nome] - 11,75 valores
 
-Beatriz Lopes Domingues - 11,10 valores
+[nome] - 11,10 valores
 
-Soraia Isabel da Costa Rodrigues - 10,35 valores»
+[nome] - 10,35 valores»
 
 15 de julho de 2025. - A Diretora do Serviço de Recursos Humanos, Dr.ª Maria Teresa Alvim.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1213/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Setembro de 2004:
 
-Dr.ª Maria Isabel São Pedro Soeiro, juíza desembargadora, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocada, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
+Dr.ª [nome], juíza desembargadora, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocada, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
 
-Dr. João Beato Oliveira de Sousa, juiz desembargador, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocado, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
+Dr. [nome], juiz desembargador, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocado, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
 
-Dr.ª Ana Paula Soares Leites Martins Portela, juíza desembargadora, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocada, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
+Dr.ª [nome], juíza desembargadora, a exercer funções na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - deslocada, transitoriamente, para o Tribunal Central Administrativo Sul, ficando sem distribuição no Tribunal Central Norte, mas devendo assegurar, se necessário, a formação de julgamento neste último Tribunal.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

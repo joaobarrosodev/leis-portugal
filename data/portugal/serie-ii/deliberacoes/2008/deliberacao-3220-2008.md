@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 1.ª/2008 deliberação da Secção Permanente de Coordenação Estatística
 
-Actualização da norma ISO Alpha 2 para utilização no âmbito do Sistema Estatístico Nacional e aprovação de futuras alterações por procedimento escrito
+Actualização da norma ISO [nome] 2 para utilização no âmbito do Sistema Estatístico Nacional e aprovação de futuras alterações por procedimento escrito
 
-Considerando que a Nomenclatura de Países - "Norma ISO Alpha 2" foi aprovada para utilização no âmbito do Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE, tendo sido publicada no Diário da República (Diário da República, n.º 280/2000, de 5 de Dezembro, 2.ª série).
+Considerando que a Nomenclatura de Países - "Norma [nome] 2" foi aprovada para utilização no âmbito do Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE, tendo sido publicada no Diário da República (Diário da República, n.º 280/2000, de 5 de Dezembro, 2.ª série).
 
 Considerando que a nível internacional a responsabilidade de efectuar alterações a esta Nomenclatura é assegurada pela International Standard Organization (ISO), sendo necessário proceder posteriormente às respectivas actualizações para utilização no âmbito do Sistema Estatístico Nacional (SEN).
 
@@ -110,14 +112,14 @@ Considerando que das referidas actualizações deverá, na sequência da sua apr
 
 A Secção Permanente de Coordenação Estatística, nos termos das competências conferidas pela 2.ª/2008 Deliberação do CSE, Anexo B, número 2, alínea h), delibera na sua reunião de 20 de Novembro de 2008:
 
-a) Aprovar, com efeitos a 1 de Janeiro de 2009, as seguintes alterações a introduzir à Nomenclatura de Países - Norma ISO Alpha 2:
+a) Aprovar, com efeitos a 1 de Janeiro de 2009, as seguintes alterações a introduzir à Nomenclatura de Países - Norma [nome] 2:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/12/238000000/4953249533.pdf)
 
-b) Adoptar o procedimento escrito, nos termos do artigo 24.º do Regulamento Interno do Conselho, para aprovação das futuras deliberações que actualizem a Nomenclatura de Países - Norma ISO Alpha 2 para uso no SEN, em consequência de alterações introduzidas pela International Standard Organization.
+b) Adoptar o procedimento escrito, nos termos do artigo 24.º do Regulamento Interno do Conselho, para aprovação das futuras deliberações que actualizem a Nomenclatura de Países - Norma [nome] 2 para uso no SEN, em consequência de alterações introduzidas pela International Standard Organization.
 
 c) Divulgar, nos termos da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237) de 13 de Maio e do Regulamento Interno do CSE, estas deliberações através de publicitação no Diário da República.
 
-A versão integral actualizada da Nomenclatura de Países - Norma ISO Alpha 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em www.ine.pt, a partir de 1 de Janeiro de 2009.
+A versão integral actualizada da Nomenclatura de Países - Norma [nome] 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em www.ine.pt, a partir de 1 de Janeiro de 2009.
 
 20 de Novembro de 2008. - O Presidente da Secção, João Cadete de Matos. - A Secretária do CSE, Maria da Graça Fernandes Caeiro Bento.

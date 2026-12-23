@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ b) Carlos Alberto Pinto, presidente da Câmara Municipal da Covilhã;
 
 c) Joaquim de Almeida Barreto, presidente da Câmara Municipal de Cabeceiras de Basto;
 
-d) Armando Vieira, presidente da Junta de Freguesia de Oliveirinha.
+d) [nome], presidente da Junta de Freguesia de Oliveirinha.
 
 2 - Câmara dos Poderes Locais - substitutos:
 
@@ -111,7 +113,7 @@ a) Silvino Sequeira, presidente da Câmara Municipal de Rio Maior;
 
 b) Fernando Costa, presidente da Câmara Municipal das Caldas da Rainha;
 
-c) Cândido Moreira, presidente da Junta de Freguesia de Padronelo.
+c) [nome], presidente da Junta de Freguesia de Padronelo.
 
 3 - Câmara das Regiões - titulares:
 

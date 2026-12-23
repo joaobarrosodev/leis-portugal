@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1982/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 18 de Outubro de 2000, no uso de competências delegadas:
 
-António Rui Correia Teixeira - promovido, precedido de concurso, no lugar de electricista principal, da carreira de pessoal altamente qualificado, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de electricista principal, da carreira de pessoal altamente qualificado, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
 
-António Joaquim Pereira Teixeira, Fernando Vieira dos Santos e Reinaldo dos Santos Alves - nomeados definitivamente, precedendo concurso, no lugar de auxiliar de apoio e vigilância do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação do novo lugar.
+[nome], [nome] - nomeados definitivamente, precedendo concurso, no lugar de auxiliar de apoio e vigilância do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação do novo lugar.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

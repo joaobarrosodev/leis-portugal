@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2607043:por
 title: Resolução n.º 122/2001 (2.ª série)
 short_title: null
-summary: Nomeia o comandante João Armando Capela Ruivo para vogal do conselho de administração do Instituto Nacional de Aviação
-  Civil
+summary: Nomeia o comandante [nome] para vogal do conselho de administração do Instituto Nacional de Aviação Civil
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +106,13 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como vogal do conselho de administração o comandante João Armando Capela Ruivo.
+1 - Nomear como vogal do conselho de administração o comandante [nome].
 
 2 - A presente nomeação produz efeitos a partir da data da sua aprovação.
 
 20 de Setembro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
-Resumo da actividade curricular de João Armando Capela Ruivo
+Resumo da actividade curricular de [nome]
 
 Data de nascimento - [data].
 
@@ -127,7 +128,7 @@ Residência - [morada].
 
 1965 - Cumulativamente com o serviço militar, no ano lectivo de 1965-1966 exerceu a actividade de professor do ensino técnico na Escola Técnica de Torres Novas.
 
-1966 (Dezembro)-1971 (Fevereiro) - actividade na indústria, na empresa METALOFABRIL, grupo C. Santos, onde desempenhou as funções de chefe do Serviço de Preparação de Trabalho e chefe do Serviço de Controlo de Qualidade.
+1966 (Dezembro)-1971 (Fevereiro) - actividade na indústria, na empresa METALOFABRIL, grupo [nome], onde desempenhou as funções de chefe do Serviço de Preparação de Trabalho e chefe do Serviço de Controlo de Qualidade.
 
 1971 (Março) - curso de pilotagem na Flight Safety School, EUA, Florida, onde obteve:
 

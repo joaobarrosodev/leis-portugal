@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -311,7 +313,7 @@ d) Comodoro - idêntica à do contra-almirante, tendo por diferença uma brica n
 
 ###### Artigo 24.º — Brasão de armas da Marinha
 
-A Marinha tem por brasão de armas um escudo de azul com um golfinho de prata, encimado por coroa naval de ouro e listéis com o grito de guerra «SÃO JORGE» e o mote «TALANT DE BIEN FAIRE» (fig. 8).
+A Marinha tem por brasão de armas um escudo de azul com um golfinho de prata, encimado por coroa naval de ouro e listéis com o grito de guerra «SÃO JORGE» e o mote «[nome]» (fig. 8).
 
 ##### Subsecção III — Da ordenação das bandeiras heráldicas
 

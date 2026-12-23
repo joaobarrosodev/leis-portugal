@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de Retificação aos Avisos n.º 4034/2025/2 e n.º 4035/2025/2
 
-Para os devidos efeitos, observado o disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, na redação atual, por terem saído com inexatidão os Avisos n.º 4034/2025/2 e n.º 4035/2025/2, publicados no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025, quanto à integração no júri como vogal suplente César Augusto Meira de Sá, professor coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo, o qual deveria ter sido considerado como último vogal, procede-se à sua retificação, nos seguintes termos: onde se lê «Vogais Suplentes: César Augusto Meira de Sá, Professor Coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo» deve ler-se «Vogais: (na última posição de vogal) César Augusto Meira de Sá, Professor Coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo».
+Para os devidos efeitos, observado o disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, na redação atual, por terem saído com inexatidão os Avisos n.º 4034/2025/2 e n.º 4035/2025/2, publicados no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025, quanto à integração no júri como vogal suplente [nome], professor coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo, o qual deveria ter sido considerado como último vogal, procede-se à sua retificação, nos seguintes termos: onde se lê «Vogais Suplentes: [nome], Professor Coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo» deve ler-se «Vogais: (na última posição de vogal) [nome], Professor Coordenador, da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo».
 
 19 de fevereiro de 2025. - O Presidente, José Alexandre da Silva Pinto.
 

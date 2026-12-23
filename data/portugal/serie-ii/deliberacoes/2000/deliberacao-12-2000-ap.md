@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 12/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Outubro de 1999:
 
-Dr. José Carlos Barreto Bandeira Costa, assistente hospitalar de neurologia, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizado a acumular as referidas funções com o Hospital de Santa Marta, em 19 horas semanais, com efeitos a partir de 8 de Novembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar de neurologia, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizado a acumular as referidas funções com o Hospital de Santa Marta, em 19 horas semanais, com efeitos a partir de 8 de Novembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Novembro de 1999. - A Administradora-Delegada, Isabel Pinto Monteiro.

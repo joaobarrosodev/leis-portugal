@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ validation:
 
 Deliberação n.º 520/2000. - Por deliberação de 20 de Março de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-Maria Helena Ribeiro Nunes Simão, Anabela Maria Veras Nunes e Ana Maria Ferreira Cardetas - nomeadas provisoriamente (artigo 6.º, n.º 1, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro), na categoria de educador de infância, nos termos do artigo 45.º do [Decreto-Lei n.º 542/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/542-1979-230889), dos n.os 1 e 2 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, do n.º 1 do artigo 17.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [35/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1998-209662), de 4 de Fevereiro, [409/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1989-673392), de 18 de Novembro, e [139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril. (Isenta do visto do Tribunal de Contas.)
+[nome], [nome] - nomeadas provisoriamente (artigo 6.º, n.º 1, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro), na categoria de educador de infância, nos termos do artigo 45.º do [Decreto-Lei n.º 542/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/542-1979-230889), dos n.os 1 e 2 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, do n.º 1 do artigo 17.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [35/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1998-209662), de 4 de Fevereiro, [409/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1989-673392), de 18 de Novembro, e [139-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-a-1990-411815), de 28 de Abril. (Isenta do visto do Tribunal de Contas.)
 
 3 de Abril de 2000. - O Director, José António de Sousa Alves.

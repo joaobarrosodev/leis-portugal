@@ -4,8 +4,8 @@ id: pt:dre:3032445:por
 title: Declaração de Rectificação n.º 775/2010
 short_title: null
 summary: Rectifica o despacho n.º 2575/2010, de 9 de Fevereiro, da Presidência do Conselho de Ministros, que determina a afectação
-  ao Gabinete da Secretária de Estado da Igualdade de Maria Olinda Nunes Calado para prestar apoio administrativo, publicado
-  no Diário da República, 2.ª série, n.º 27, de 9 de Fevereiro de 2010
+  ao Gabinete da Secretária de Estado da Igualdade de [nome] para prestar apoio administrativo, publicado no Diário da República,
+  2.ª série, n.º 27, de 9 de Fevereiro de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Ao abrigo da alínea h) do n.º 1 e do n.º 2 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, declara-se que o despacho n.º 2575/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 27, de 9 de Fevereiro de 2010, saiu com a seguinte inexactidão, que, mediante declaração da entidade emitente, assim se rectifica:
 
-No n.º 1, onde se lê «[...] Maria Olinda Nunes Calado, assistente operacional da Secretaria-Geral da Presidência do Conselho de Ministros, [...]» deve ler-se «[...] Maria Olinda Nunes Calado, assistente técnica da Secretaria-Geral da Presidência do Conselho de Ministros, [...]».
+No n.º 1, onde se lê «[...] [nome], assistente operacional da Secretaria-Geral da Presidência do Conselho de Ministros, [...]» deve ler-se «[...] [nome], assistente técnica da Secretaria-Geral da Presidência do Conselho de Ministros, [...]».
 
 15 de Abril de 2010. - A Directora-Adjunta, Alexandra Leitão.
 

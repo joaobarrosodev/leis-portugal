@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,35 +87,35 @@ validation:
 
 Por deliberação do Conselho de Administração de 23-09-2026 foram nomeadas as seguintes Juntas Médicas de Avaliação de Incapacidades (JMAI) da Unidade Local de Saúde de Viseu Dão Lafões E. P. E.
 
-I Presidente - Dra. Sara Raquel Pereira Dias - Assistente Graduada de Saúde Pública;
+I Presidente - Dra. [nome] - Assistente Graduada de Saúde Pública;
 
-1.º Vogal Efetivo - Dr. Carlos Filipe Lemos Ferreira de Almeida - Assistente de Saúde Pública que substitui a Presidente nas suas ausências e impedimentos;
+1.º Vogal Efetivo - Dr. [nome] - Assistente de Saúde Pública que substitui a Presidente nas suas ausências e impedimentos;
 
-2.º Vogal Efetivo - Dra. Liliana Campos - Assistente de Saúde Pública;
+2.º Vogal Efetivo - Dra. [nome] - Assistente de Saúde Pública;
 
-1.º Vogal Suplente - Dra. Cristina Andreia Mendes dos Santos - Assistente de Saúde Pública;
+1.º Vogal Suplente - Dra. [nome] - Assistente de Saúde Pública;
 
-2.º Vogal Suplente - Dr. Tomás de Castro e Sousa Pereira da Costa - Assistente de Saúde Pública.
+2.º Vogal Suplente - Dr. [nome] - Assistente de Saúde Pública.
 
-II Presidente - Dr. Pedro José Vicente Leite Filipe Morais - Assistente Graduado Sénior de Saúde Pública;
+II Presidente - Dr. [nome] - Assistente Graduado Sénior de Saúde Pública;
 
-1.º Vogal Efetivo - Dr. Jorge Manuel Bordalo Monteiro - Assistente Graduado de Saúde Pública que substitui o Presidente nas suas ausências e impedimentos;
+1.º Vogal Efetivo - Dr. [nome] - Assistente Graduado de Saúde Pública que substitui o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal Efetivo - Dr. Tomás de Castro e Sousa Pereira da Costa - Assistente de Saúde Pública;
+2.º Vogal Efetivo - Dr. [nome] - Assistente de Saúde Pública;
 
-1.º Vogal Suplente - Dr. Carlos Filipe Lemos Ferreira de Almeida - Assistente de Saúde Pública;
+1.º Vogal Suplente - Dr. [nome] - Assistente de Saúde Pública;
 
-2.º Vogal Suplente - Dr. António Manuel Tavares Almeida Henriques - Assistente Graduado de Saúde Pública.
+2.º Vogal Suplente - Dr. [nome] - Assistente Graduado de Saúde Pública.
 
-III Presidente - Dra. Isabela Maria França e Silva de Almeida - Assistente Graduada Sénior de Saúde Pública;
+III Presidente - Dra. [nome] - Assistente Graduada Sénior de Saúde Pública;
 
-1.º Vogal Efetivo - Dra. Joana de Jesus Cardoso - Assistente Graduada de Saúde Pública que substitui a Presidente nas suas ausências e impedimentos;
+1.º Vogal Efetivo - Dra. [nome] - Assistente Graduada de Saúde Pública que substitui a Presidente nas suas ausências e impedimentos;
 
-2.º Vogal Efetivo - Dra. Cristina Andreia Mendes dos Santos - Assistente de Saúde Pública;
+2.º Vogal Efetivo - Dra. [nome] - Assistente de Saúde Pública;
 
-1.º Vogal Suplente - Dra. Liliana Campos - Assistente de Saúde Pública;
+1.º Vogal Suplente - Dra. [nome] - Assistente de Saúde Pública;
 
-2.º Vogal Suplente - Dr. António Manuel Tavares Almeida Henriques - Assistente Graduado de Saúde Pública.
+2.º Vogal Suplente - Dr. [nome] - Assistente Graduado de Saúde Pública.
 
 01-10-2026. - O Presidente do Conselho de Administração, Dr. António José Costa Sequeira.
 

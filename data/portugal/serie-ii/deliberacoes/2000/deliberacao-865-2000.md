@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 865/2000. - Por despacho de 19 de Junho de 2000 do vogal do conselho directivo, proferido por delegação:
 
-Maria do Céu Maurício Alves Pereira - nomeada definitivamente, precedendo concurso, na categoria de técnica superior de 2.ª classe da carreira técnica superior, área funcional de contabilidade, gestão financeira e patrimonial, para o quadro de pessoal deste Centro Regional, com efeitos reportados à data de início de estágio (12 de Fevereiro de 1999), nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. A presente deliberação revoga e substitui a deliberação do conselho directivo de 9 de Fevereiro de 1999, publicada no Diário da República, 2.ª série, n.º 61, de 13 de Março de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, precedendo concurso, na categoria de técnica superior de 2.ª classe da carreira técnica superior, área funcional de contabilidade, gestão financeira e patrimonial, para o quadro de pessoal deste Centro Regional, com efeitos reportados à data de início de estágio (12 de Fevereiro de 1999), nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. A presente deliberação revoga e substitui a deliberação do conselho directivo de 9 de Fevereiro de 1999, publicada no Diário da República, 2.ª série, n.º 61, de 13 de Março de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de Poderes
 
-A Comissão Diretiva do Sistema de Indemnização aos Investidores (SII), deliberou, em reunião de 31 de outubro de 2023, delegar, nos termos do n.º 1 do artigo 22.º da [Portaria n.º 1266/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1266-2001-595103), de 6 de novembro, conjugado com os números 1 e 4 do artigo 44.º do Código do Procedimento Administrativo (CPA), na Professora Dr.ª Inês Drumond, Presidente da Comissão Diretiva do SII, o poder de autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP).
+A Comissão Diretiva do Sistema de Indemnização aos Investidores (SII), deliberou, em reunião de 31 de outubro de 2023, delegar, nos termos do n.º 1 do artigo 22.º da [Portaria n.º 1266/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1266-2001-595103), de 6 de novembro, conjugado com os números 1 e 4 do artigo 44.º do Código do Procedimento Administrativo (CPA), na Professora Dr.ª [nome], Presidente da Comissão Diretiva do SII, o poder de autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP).
 
 A presente deliberação produz efeitos a partir da data da sua publicação.
 

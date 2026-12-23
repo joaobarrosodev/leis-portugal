@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Aurélio José Lourenço Oliveira da Silva, assistente graduado de Urologia, no centro Hospitalar e Universitário Lisboa Norte, E. P. E.
+[nome], assistente graduado de Urologia, no centro Hospitalar e Universitário Lisboa Norte, E. P. E.
 
-Maria Cristina Milheiro de Mira Galvão, assistente graduada de Medicina Geral e Familiar, formadora na ULSBA e na Faculdade de Ciências da Saúde e Enfermagem da Universidade Católica Portuguesa.
+[nome], assistente graduada de Medicina Geral e Familiar, formadora na ULSBA e na Faculdade de Ciências da Saúde e Enfermagem da Universidade Católica Portuguesa.
 
-Maria José Raposo Espanhol de Brito, Enfermeira Especialista em Saúde Materna e Obstetrícia, no Instituto Politécnico de Beja.
+[nome], Enfermeira Especialista em Saúde Materna e Obstetrícia, no Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

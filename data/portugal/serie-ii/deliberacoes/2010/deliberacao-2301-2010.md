@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:851963:por
 title: Deliberação n.º 2301/2010
 short_title: null
-summary: Prorrogação por tempo parcial da enfermeira Shaina Cassamo
+summary: Prorrogação por tempo parcial da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 18/11/2010:
 
-Shaina Murad Ali Cassamo, Enfermeira Graduada, em regime contrato de trabalho funções públicas deste Hospital, autorizado a prorrogação do tempo parcial ao abrigo dos artigos 55 e 57 [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02, a partir de 03 de Novembro de 2010.
+[nome], Enfermeira Graduada, em regime contrato de trabalho funções públicas deste Hospital, autorizado a prorrogação do tempo parcial ao abrigo dos artigos 55 e 57 [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02, a partir de 03 de Novembro de 2010.
 
-25/11/2010. - A Técnica Superior, Jacinta Charneca.
+25/11/2010. - A Técnica Superior, [nome].
 
 204019563

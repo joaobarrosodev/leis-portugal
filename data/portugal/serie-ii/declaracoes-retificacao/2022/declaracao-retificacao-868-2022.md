@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos, torna-se público que, por ter saído com incorreção o [Aviso n.º 18101/2022](https://diariodarepublica.pt/dr/detalhe/aviso/18101-2022-201195648), publicado no Diário da República, 2.ª série, n.º 181, parte H, de 19 de setembro de 2022, retifica-se o seguinte:
 
-Onde se lê «Gyorgy Florinel» deve ler-se «Florinel Gyorgy».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de setembro de 2022. - A Presidente da Câmara, Rosa Cristina Gonçalves da Palma.
 

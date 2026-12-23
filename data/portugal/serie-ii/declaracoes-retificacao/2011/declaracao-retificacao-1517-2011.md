@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1517/2011
 
-Rectifica-se o aviso n.º 16636/2011, publicado no Diário da República, 2.ª série, n.º 163, de 25 de Agosto de 2011, respeitante ao procedimento concursal de selecção para provimento do cargo de direcção intermédia de 2.º grau, chefe da Divisão de Formação e do Desenvolvimento do Serviço de Gestão de Recursos Humanos, do Centro de Serviços Comuns, da Administração da Universidade de Coimbra, pelo que onde se lê «Vogais efectivos: Dr. Paulo Cipriano Soares de Almeida, Director do Departamento de Administração Geral e Recursos Humanos, da Câmara Municipal de Coimbra» deve ler-se «Vogais efectivos: Dr. Paulo Cipriano Soares de Almeida, director de Recursos Humanos, da Câmara Municipal de Coimbra».
+Rectifica-se o aviso n.º 16636/2011, publicado no Diário da República, 2.ª série, n.º 163, de 25 de Agosto de 2011, respeitante ao procedimento concursal de selecção para provimento do cargo de direcção intermédia de 2.º grau, chefe da Divisão de Formação e do Desenvolvimento do Serviço de Gestão de Recursos Humanos, do Centro de Serviços Comuns, da Administração da Universidade de Coimbra, pelo que onde se lê «Vogais efectivos: Dr. [nome], Director do Departamento de Administração Geral e Recursos Humanos, da Câmara Municipal de Coimbra» deve ler-se «Vogais efectivos: Dr. [nome], director de Recursos Humanos, da Câmara Municipal de Coimbra».
 
 30/09/2011. - O Vice-Reitor, Henrique Santos do Carmo Madeira.
 

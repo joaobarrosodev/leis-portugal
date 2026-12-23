@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2587301:por
 title: Portaria n.º 967/2010
 short_title: null
-summary: Promoção a major do capitão NIM 00741083, Fernando Lousa
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 18 de Outubro de 2010 de S. Exa. o Chefe do Estado-Maior do Exército foi promovido ao posto de Major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-Cap TEDT 00741083, Fernando Manuel Gaspar Lousa.
+Cap TEDT [número], [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 01 de Outubro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

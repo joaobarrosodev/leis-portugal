@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 70/2005 - AP. - Por deliberação do conselho de administração de 26 de Novembro de 2004:
 
-Maria da Graça Pinto dos Santos Carvalho, assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento de longa duração, com efeitos a 29 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento de longa duração, com efeitos a 29 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Novembro de 2004. - O Vogal Executivo, Nuno Valença Ferreira.

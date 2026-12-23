@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1272/2000 - AP. - Autorizadas as nomeações dos seguintes adjuntos do director clínico, com efeitos à data da deliberação de 29 de Março de 2000:
 
-Dr.ª Bárbara Maria Rodrigues Xavier, assistente hospitalar de medicina interna-adjunta, com funções de directora, para a área do banco de urgência.
+Dr.ª [nome], assistente hospitalar de medicina interna-adjunta, com funções de directora, para a área do banco de urgência.
 
-Dr. Abílio Manuel Veiga de Oliveira, chefe de serviço de cirurgia geral-adjunto, com funções de director, para a área do bloco operatório.
+Dr. [nome], chefe de serviço de cirurgia geral-adjunto, com funções de director, para a área do bloco operatório.
 
-Dr. António Bastos Marques Rodrigues, assistente de patologia clínica-adjunto, com funções de director, para a área do internato médico.
+Dr. [nome], assistente de patologia clínica-adjunto, com funções de director, para a área do internato médico.
 
-Dr. Fernando Manuel Magano Canha, assistente graduado de gastrenterologia-adjunto, com funções de director, para a área da consulta externa.
+Dr. [nome], assistente graduado de gastrenterologia-adjunto, com funções de director, para a área da consulta externa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 467/2004 (2.ª série)
 
-Portaria n.º 467/2004 (2.ª série). - Considerando que a licenciada Margarida Maria Neto Lopes Nascimento, clínica geral da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar no quadro de pessoal da administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Santo Condestável, em licença sem vencimento de longa duração desde 1991, requereu, nos termos do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a cessação da sua licença para regressar ao serviço activo no quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Odivelas.
+Portaria n.º 467/2004 (2.ª série). - Considerando que a licenciada [nome], clínica geral da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar no quadro de pessoal da administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Santo Condestável, em licença sem vencimento de longa duração desde 1991, requereu, nos termos do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a cessação da sua licença para regressar ao serviço activo no quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Odivelas.
 
 Assim:
 

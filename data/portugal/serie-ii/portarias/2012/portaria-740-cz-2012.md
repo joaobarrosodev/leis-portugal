@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 # Portaria n.º 740-CZ/2012
 
-A Igreja e Vestígios do Convento do Carmo constituem tudo o que resta do antigo Convento de São Gregório Magno, fundado em 1558 por D. Jaime de Lencastre, bispo de Ceuta, primaz de África e prior das quatro freguesias de Torres Novas, na sequência da doação de uma ermida da invocação de São Gregório à Ordem dos Carmelitas Calçados.
+A Igreja e Vestígios do Convento do Carmo constituem tudo o que resta do antigo Convento de São Gregório Magno, fundado em 1558 por [nome], bispo de Ceuta, primaz de África e prior das quatro freguesias de Torres Novas, na sequência da doação de uma ermida da invocação de São Gregório à Ordem dos Carmelitas Calçados.
 
-A Igreja de Nossa Senhora do Carmo ou do Monte Carmelo é o maior templo da cidade. A sua estrutura quinhentista sofreu grandes alterações na centúria seguinte, bem visíveis na fachada barroca, recordando o frontispício do templo de São Vicente de Abrantes, rasgada por portal onde se pode ler a data de 1689. O espaço interior amplo e unificado, de interpretação pós-Tridentina, desenvolve-se numa linguagem clássica erudita. Do recheio destacam-se os painéis de azulejos seiscentistas da Capela do Senhor dos Aflitos, o retábulo rococó da capela-mor, em estuque marmoreado, guardando as imagens de Nossa Senhora do Carmo e de São José, as arquetas-sarcófagos de João Ruiz de Novais e de sua mulher, patrocinadores das obras seiscentistas, e uma pintura a óleo representando a Fuga para o Egito.
+A Igreja de Nossa Senhora do Carmo ou do Monte Carmelo é o maior templo da cidade. A sua estrutura quinhentista sofreu grandes alterações na centúria seguinte, bem visíveis na fachada barroca, recordando o frontispício do templo de São Vicente de Abrantes, rasgada por portal onde se pode ler a data de 1689. O espaço interior amplo e unificado, de interpretação pós-Tridentina, desenvolve-se numa linguagem clássica erudita. Do recheio destacam-se os painéis de azulejos seiscentistas da Capela do Senhor dos Aflitos, o retábulo rococó da capela-mor, em estuque marmoreado, guardando as imagens de Nossa Senhora do Carmo e de São José, as arquetas-sarcófagos de [nome] e de sua mulher, patrocinadores das obras seiscentistas, e uma pintura a óleo representando a Fuga para o Egito.
 
 Depois da extinção das ordens religiosas, convento e igreja passaram a integrar o património da Santa Casa da Misericórdia de Torres Novas, que em 1882 transformou o espaço conventual num hospital, herdeiro do Real Hospital quatrocentista da cidade, em funcionamento no local até 2000. Embora as obras de adaptação tenham conduzido à perda da maior parte da estrutura original, considera-se que a sua ligação indissociável com a Igreja do Carmo, bem como a dimensão e a importância urbanística do complexo, justificam que os vestígios ainda existentes do Convento do Carmo sejam igualmente considerados na classificação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1206/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Abril de 2002:
 
-Olindo Gomes do Amaral, assistente graduado de urologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado, precedendo concurso público, chefe de serviço de urologia, da carreira médica hospitalar, do quadro de pessoal do mesmo Hospital, com efeitos reportados a 11 de Abril de 2002, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduado de urologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado, precedendo concurso público, chefe de serviço de urologia, da carreira médica hospitalar, do quadro de pessoal do mesmo Hospital, com efeitos reportados a 11 de Abril de 2002, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 19 de Abril de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,42 +90,42 @@ validation:
 
 Portaria n.º 452/2002 (2.ª série). - Manda o Chefe do Estado-Maior, ao abrigo do disposto da alínea c) do n.º 1 do artigo 68.º do EMFAR, de acordo com o estipulado no n.º 1 do artigo 168.º e no n.º 2 do artigo 223.º do mesmo Estatuto e conforme o estabelecido no artigo 2.º e no artigo 4.º da portaria n.º 1129/2000, de 29 de Novembro, ingressar os seguintes oficiais:
 
-416485, CAB GRAD STEN Carlos Manuel Baptista Valentim;
+[número], [nome];
 
-9100393, 2TEN TSN RC Sara de Jesus de Vidigal e Almada Lobo;
+[número], 2TEN TSN RC [nome];
 
-9100593, 2TEN TSN RC Carla Maria Rodrigues Rolo;
+[número], 2TEN TSN RC [nome];
 
-9319093, STEN TSN RC Marta da Conceição dos Santos Gabriel;
+[número], [nome];
 
-9102593, 2TEN TSN RC Sandra Maria Ribeiro Henriques;
+[número], 2TEN TSN RC [nome];
 
-9101195, 2TEN TSN RC Otília Maria Costa Pereira;
+[número], 2TEN TSN RC [nome];
 
-9100793, 2TEN TSN RC Maria de Fátima Martins Cosme Leston;
+[número], 2TEN TSN RC [nome];
 
-9101193, 2TEN TSN RC Cidália Maria Baião Policarpo Anjos;
+[número], 2TEN TSN RC [nome];
 
-9100496, 2TEN TSN RC Filipe José dos Santos Coutinho;
+[número], 2TEN TSN RC [nome];
 
-9101793, 2TEN TSN RC Diocleciano Manuel Branco Batista;
+[número], 2TEN TSN [nome];
 
-9100898, STEN TSN RC Sara Abrantes Guerreiro de Aguiar Faria;
+[número], [nome];
 
-9101795, 2TEN TSN RC João António dos Santos do Carmo;
+[número], 2TEN TSN RC [nome];
 
-9101893, 2TEN TSN RC João Carlos Barreiro Rodrigues Vacas;
+[número], 2TEN TSN RC [nome];
 
-9100996, 2TEN TSN RC Isabel Cristina Salgueiro da Cruz;
+[número], 2TEN TSN RC [nome];
 
-9100998, STEN TSN RC Alexandra Maria de Sousa Fernandes Lima;
+[número], [nome];
 
-9101098, STEN TSN RC Ernestina Maria Santos Silva;
+[número], [nome];
 
 na classe de técnico superior naval, no posto de subtenente, a contar de 1 de Setembro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, ficando colocados no 1.º escalão do novo posto e tendo, nos casos aplicáveis, direito ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Estes oficiais, uma vez ingressados, deverão ser inscritos na lista de antiguidade do seu posto e classe tal como vão ordenados.
 
-Conforme estipulado no n.º 4 do artigo 168.º do EMFAR, os segundos-tenentes 9100393, Sara de Jesus de Vidigal e Almada Lobo, 9100593, Carla Maria Rodrigues Rolo, 9102593, Sandra Maria Ribeiro Henriques, 9101195, Otília Maria Costa Pereira, 9100793, Maria de Fátima Martins Cosme Leston, 9101193, Cidália Maria Baião Policarpo Anjos, 9100496, Filipe José dos Santos Coutinho, 9101793, Diocleciano Manuel Branco Batista, 9101795, João António dos Santos do Carmo, 9101893, João Carlos Barreiro Rodrigues Vacas, e 9100996, Isabel Cristina Salgueiro da Cruz, ficam graduados no posto de segundo-tenente, tendo direito ao diferencial remuneratório previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Conforme estipulado no n.º 4 do artigo 168.º do EMFAR, os segundos-tenentes [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], ficam graduados no posto de segundo-tenente, tendo direito ao diferencial remuneratório previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 1 de Março de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

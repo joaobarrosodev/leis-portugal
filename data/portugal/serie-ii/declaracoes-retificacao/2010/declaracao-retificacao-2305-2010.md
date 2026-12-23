@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2305/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 209, de 27 de Outubro de 2010, a lista provisória dos candidatos admitidos ao concurso, acresce-se a candidata Joana Patrícia Oliveira Pinho, que não está mencionada na lista publicada, encontrando-se a mesma com os requisitos necessários para ser incluída no procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado, para o preenchimento de nove postos de trabalho destinados a enfermeiros, da carreira de enfermagem, categoria de enfermeiro, para o Agrupamento de Centros de Saúde da Grande Lisboa V - Odivelas, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 150, no aviso de abertura n.º 15441/2010, de 4 de Agosto.
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 209, de 27 de Outubro de 2010, a lista provisória dos candidatos admitidos ao concurso, acresce-se a candidata [nome], que não está mencionada na lista publicada, encontrando-se a mesma com os requisitos necessários para ser incluída no procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado, para o preenchimento de nove postos de trabalho destinados a enfermeiros, da carreira de enfermagem, categoria de enfermeiro, para o Agrupamento de Centros de Saúde da Grande Lisboa V - Odivelas, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 150, no aviso de abertura n.º 15441/2010, de 4 de Agosto.
 
 4 de Novembro de 2010. - A Presidente do Júri do Concurso, Margarida Rosa Coutinho Lopes dos Santos.
 

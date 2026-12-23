@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2624/2009
 
-Por ter havido inexactidão no despacho (extracto) n.º 21865/2009, publicado no Diário da República, 2.ª série, n.º 190, de 30 de Setembro de 2009, rectifica-se que onde se lê «Micaela dos Santos Abrantes Durão» deve ler-se «Micaela Abrantes dos Santos Durão».
+Por ter havido inexactidão no despacho (extracto) n.º 21865/2009, publicado no Diário da República, 2.ª série, n.º 190, de 30 de Setembro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 16 de Outubro de 2009. - O Director, Jorge Manuel Portugal Peixoto Rodrigues.
 

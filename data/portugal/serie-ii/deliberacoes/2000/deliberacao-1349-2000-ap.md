@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1349/2000 - AP. - Por deliberação do conselho de administra
 
 Promovidas, precedidas de concurso, nos lugares de técnicas principais de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, ficando exoneradas dos lugares anteriores à data de aceitação nos novos lugares:
 
-Ana Bela Garganta Duarte.
+[nome].
 
-Regina Augusta Alves Pereira da Silva.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

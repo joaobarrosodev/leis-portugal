@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:165950547:por
 title: Regulamento n.º 585/2021
 short_title: null
-summary: Regulamento Municipal de Funcionamento da Biblioteca Municipal de Lagos, Dr. Júlio Dantas
+summary: Regulamento Municipal de Funcionamento da Biblioteca Municipal de Lagos, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 # Regulamento n.º 585/2021
 
-Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. Júlio Dantas
+Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. [nome]
 
 Hugo Miguel Marreiros Henrique Pereira, Presidente da Câmara Municipal de Lagos:
 
 Faz público, que:
 
-A Assembleia Municipal de Lagos, na 1.ª reunião da sua Sessão Ordinária de fevereiro/2021, realizada no dia 22/02/2021, sob proposta da Câmara Municipal tomada em reunião de 7 de outubro de 2020, aprovou o Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. Júlio Dantas, em anexo ao presente edital.
+A Assembleia Municipal de Lagos, na 1.ª reunião da sua Sessão Ordinária de fevereiro/2021, realizada no dia 22/02/2021, sob proposta da Câmara Municipal tomada em reunião de 7 de outubro de 2020, aprovou o Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. [nome], em anexo ao presente edital.
 
 Mais torna público que, em cumprimento do disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, foi o respetivo projeto de regulamento submetido a consulta pública, através do [Edital n.º 177/2020](https://diariodarepublica.pt/dr/detalhe/edital/177-2020-128728525), de 8 de outubro e [Aviso (extrato) n.º 17467/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/17467-2020-146925111), publicado no Diário da República, 2.ª série, n.º 211, de 29 de outubro.
 
@@ -128,15 +130,15 @@ E para geral conhecimento, se publica o presente e outros de igual teor, que vã
 
 25 de maio de 2021. - O Presidente da Câmara, Hugo Miguel Marreiros Henrique Pereira.
 
-Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. Júlio Dantas
+Regulamento de Funcionamento da Biblioteca Municipal de Lagos, Dr. [nome]
 
 Nota Justificativa
 
 As bibliotecas públicas desempenham um papel essencial na garantia do acesso e difusão da informação nas suas diversas formas e meios, assim como contribuem para elevar o nível cultural e a qualidade de vida dos cidadãos. Por isso, a existência e o crescimento do número de fontes de informação, consentâneo com o aparecimento e desenvolvimentos de novos interesses e exigências sociais, obrigam as bibliotecas a desafios e atualizações constantes, por forma a satisfazer as necessidades de informação dos seus utilizadores em tempo útil.
 
-A Biblioteca Municipal de Lagos Júlio Dantas tem construído ao longo da sua existência, desde 1 de novembro de 1991, esse caminho cultural e informativo juntamente com os seus utilizadores e público em geral, através de uma adaptação sistemática dos seus serviços aos novos contextos, e de uma programação literária de difusão do livro e da leitura, e de divulgação de autores e criadores nacionais e internacionais, consistente e persistente, contribuindo, assim, para satisfazer novos anseios e novas realidades surgentes. Apresenta no seu historial vários projetos concebidos de raiz, que desenvolveu tanto de forma autónoma como partilhada com outras entidades, como escolas, bibliotecas, associações culturais e recreativas, e particulares. A Biblioteca Municipal de Lagos Júlio Dantas integra a RIBTI (Rede interconcelhia de Bibliotecas das Terras do Infante), a BIBAL (Rede de Bibliotecas do Algarve), a RNBP (Rede Nacional de Bibliotecas Públicas), e mantém estreita relação com a DGLAB (Direção Geral do Livro, dos Arquivos e das Bibliotecas), organismo governamental que esteve na origem da sua construção e apetrechamento inicial, material e bibliográfico, aquando da decisão do governo português de construção de uma Rede de Bibliotecas Publicas a nível nacional nos anos 80 do século passado.
+A Biblioteca Municipal de Lagos [nome] tem construído ao longo da sua existência, desde 1 de novembro de 1991, esse caminho cultural e informativo juntamente com os seus utilizadores e público em geral, através de uma adaptação sistemática dos seus serviços aos novos contextos, e de uma programação literária de difusão do livro e da leitura, e de divulgação de autores e criadores nacionais e internacionais, consistente e persistente, contribuindo, assim, para satisfazer novos anseios e novas realidades surgentes. Apresenta no seu historial vários projetos concebidos de raiz, que desenvolveu tanto de forma autónoma como partilhada com outras entidades, como escolas, bibliotecas, associações culturais e recreativas, e particulares. A Biblioteca Municipal de Lagos [nome] integra a RIBTI (Rede interconcelhia de Bibliotecas das Terras [nome]), a BIBAL (Rede de Bibliotecas do Algarve), a RNBP (Rede Nacional de Bibliotecas Públicas), e mantém estreita relação com a DGLAB (Direção Geral do Livro, dos Arquivos e das Bibliotecas), organismo governamental que esteve na origem da sua construção e apetrechamento inicial, material e bibliográfico, aquando da decisão do governo português de construção de uma Rede de Bibliotecas Publicas a nível nacional nos anos 80 do século passado.
 
-Considerando que a atividade das bibliotecas públicas em geral, e da Biblioteca Municipal de Lagos em particular, implica um constante relacionamento entre serviços e utilizadores, e sendo um equipamento de utilização coletiva, impõe-se a criação de normas que regulem aquela interação, nomeadamente no que diz respeito ao acesso à Biblioteca, consulta e utilização de documentos, requisição domiciliária e, entre outros, os direitos e deveres dos utilizadores. Dado que também é garantido o livre acesso não só ao fundo bibliográfico mas também a meios audiovisuais e informáticos, importa pois estabelecer regras específicas e apropriadas capazes de garantir a todos os interessados um acesso e utilização regulares das coleções e suportes informativos disponíveis. Assim, o presente instrumento, de natureza regulamentar, estabelece as normas destinadas a regular o funcionamento e a utilização da Biblioteca Municipal de Lagos Júlio Dantas, bem como dos Polos de Leitura de Barão de S. João, Bensafrim, Luz e Odiáxere, tendo como destinatários, em especial medida, os residentes e não residentes no concelho, na qualidade de leitores e utilizadores desses equipamentos.
+Considerando que a atividade das bibliotecas públicas em geral, e da Biblioteca Municipal de Lagos em particular, implica um constante relacionamento entre serviços e utilizadores, e sendo um equipamento de utilização coletiva, impõe-se a criação de normas que regulem aquela interação, nomeadamente no que diz respeito ao acesso à Biblioteca, consulta e utilização de documentos, requisição domiciliária e, entre outros, os direitos e deveres dos utilizadores. Dado que também é garantido o livre acesso não só ao fundo bibliográfico mas também a meios audiovisuais e informáticos, importa pois estabelecer regras específicas e apropriadas capazes de garantir a todos os interessados um acesso e utilização regulares das coleções e suportes informativos disponíveis. Assim, o presente instrumento, de natureza regulamentar, estabelece as normas destinadas a regular o funcionamento e a utilização da Biblioteca Municipal de Lagos [nome], bem como dos Polos de Leitura de Barão de S. João, Bensafrim, Luz e Odiáxere, tendo como destinatários, em especial medida, os residentes e não residentes no concelho, na qualidade de leitores e utilizadores desses equipamentos.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -146,11 +148,11 @@ O presente Regulamento é elaborado pelo Município de Lagos no uso das atribui�
 
 ###### Artigo 2.º — Definição
 
-A Biblioteca Municipal de Lagos Júlio Dantas (BML) representa um serviço público de caráter cultural, informativo, educativo e lúdico da Câmara Municipal de Lagos.
+A Biblioteca Municipal de Lagos [nome] (BML) representa um serviço público de caráter cultural, informativo, educativo e lúdico da Câmara Municipal de Lagos.
 
 ###### Artigo 3.º — Âmbito
 
-O presente Regulamento aplica-se ao funcionamento e utilização da Biblioteca Municipal de Lagos Júlio Dantas, abrangendo os Polos de Leitura de Barão de S. João, Bensafrim, Luz e Odiáxere, assim como a todos os seus utilizadores.
+O presente Regulamento aplica-se ao funcionamento e utilização da Biblioteca Municipal de Lagos [nome], abrangendo os Polos de Leitura de Barão de S. João, Bensafrim, Luz e Odiáxere, assim como a todos os seus utilizadores.
 
 ###### Artigo 4.º — Missão e Objetivos Gerais
 
@@ -444,7 +446,7 @@ iv) Cinco CD-Áudio, por um período de 30 dias;
 
 2 - Os custos relacionados com o empréstimo deverão ser suportados na íntegra pelo leitor que o solicita.
 
-3 - Para beneficiar do empréstimo interbibliotecas, o interessado deverá contactar a Biblioteca Municipal de Lagos Júlio Dantas indicando os títulos que necessita
+3 - Para beneficiar do empréstimo interbibliotecas, o interessado deverá contactar a Biblioteca Municipal de Lagos [nome] indicando os títulos que necessita
 
 ### CAPÍTULO V — Integração de ofertas
 
@@ -498,7 +500,7 @@ As dúvidas e omissões resultantes da aplicação do presente regulamento serã
 
 ###### Artigo 26.º — Revisão
 
-O presente regulamento poderá ser revisto sempre que se revele pertinente para um correto e eficiente funcionamento da Biblioteca Municipal de Lagos Júlio Dantas e respetivos Pólos de Leitura.
+O presente regulamento poderá ser revisto sempre que se revele pertinente para um correto e eficiente funcionamento da Biblioteca Municipal de Lagos [nome] e respetivos Pólos de Leitura.
 
 ###### Artigo 27.º — Entrada em vigor
 

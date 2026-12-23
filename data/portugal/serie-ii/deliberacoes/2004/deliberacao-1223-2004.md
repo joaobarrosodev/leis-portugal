@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 1223/2004
 
-Deliberação n.º 1223/2004. - Por deliberação do conselho directivo de 16 de Setembro de 2004, foi o licenciado José Emanuel Macedo Pita da Silva nomeado coordenador do Gabinete Médico-Legal do Funchal, com efeitos à data da entrada em funcionamento do respectivo Gabinete Médico-Legal. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1223/2004. - Por deliberação do conselho directivo de 16 de Setembro de 2004, foi o licenciado [nome] nomeado coordenador do Gabinete Médico-Legal do Funchal, com efeitos à data da entrada em funcionamento do respectivo Gabinete Médico-Legal. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Setembro de 2004. - O Vice-Presidente, Bernardes Tralhão.

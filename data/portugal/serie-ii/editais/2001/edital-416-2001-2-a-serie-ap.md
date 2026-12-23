@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Para os devidos efeitos informa-se que a publicação do Regulamento das Piscina
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu Amélia de Matos Tavares Gomes, chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu [nome], chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 14 de Setembro de 2001. - O Presidente da Câmara, António José de Oliveira Fonseca.

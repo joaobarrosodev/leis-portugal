@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 764/2000
 
-Deliberação n.º 764/2000. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida pela deliberação do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil de 25 de Maio de 2000, subdelego no Dr. José Manuel Rosa Dionísio Guerreiro, director de serviços de Gestão de Recursos Humanos, a competência para a prática dos seguintes actos:
+Deliberação n.º 764/2000. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida pela deliberação do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil de 25 de Maio de 2000, subdelego no Dr. [nome], director de serviços de Gestão de Recursos Humanos, a competência para a prática dos seguintes actos:
 
 1 - No âmbito das competências que me foram delegadas:
 

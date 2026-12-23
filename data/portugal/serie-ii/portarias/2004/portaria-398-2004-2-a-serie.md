@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 398/2004 (2.ª série)
 
-Portaria n.º 398/2004 (2.ª série). - Considerando que, a 27 de Abril de 2000, a licenciada Graciete Eugénia Correia de Sousa Ferreira, assessora da carreira de médico veterinário, cessou a comissão de serviço no cargo de chefe de divisão na Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, mantendo-se em regime de gestão corrente até ao dia 1 de Julho de 2000;
+Portaria n.º 398/2004 (2.ª série). - Considerando que, a 27 de Abril de 2000, a licenciada [nome], assessora da carreira de médico veterinário, cessou a comissão de serviço no cargo de chefe de divisão na Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, mantendo-se em regime de gestão corrente até ao dia 1 de Julho de 2000;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

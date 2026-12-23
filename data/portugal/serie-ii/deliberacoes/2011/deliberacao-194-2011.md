@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,30 +92,30 @@ Por deliberação do Conselho de Administração do Hospital de Faro, E. P. E. d
 
 Reabilitação:
 
-Maria Fernanda Rosa Fernandes Lourenço Guerreiro.
+[nome].
 
-Vítor Manuel Ponces Pereira.
+[nome].
 
 Médico-Cirúrgica:
 
-Cristina Maria Silva Cópio de Oliveira.
+[nome].
 
-Manuel António Henriques da Silva.
+[nome].
 
-Marco Fernando Costa Piedade.
+[nome].
 
-Sílvia Correia Firmino.
+[nome].
 
 Saúde Infantil e Pediátrica:
 
-Maria José da Silva Moreira Afonso.
+[nome].
 
 Saúde Mental e Psiquiatria:
 
-Álvaro César Casimiro Borges.
+[nome].
 
-Silvestre Manuel de Carvalho de Campos Pereira.
+[nome].
 
-10.01.2011. - A Técnica Superior, Maria Jacinta Matos Charneca.
+10.01.2011. - A Técnica Superior, [nome].
 
 204204445

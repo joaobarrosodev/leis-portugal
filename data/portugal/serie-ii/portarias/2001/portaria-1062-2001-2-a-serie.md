@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,40 +106,40 @@ Alferes:
 
 Oficiais TINF:
 
-ASPOF TINF 129239-A Bruno Miguel Mergulhão da Silva Santos - DINFA.
+ASPOF TINF [número] [nome] - DINFA.
 
-ASPOF TINF 128646-D Carlos Eduardo Correia de Passos - DINFA.
+ASPOF TINF [número] [nome] - DINFA.
 
-ASPOF TINF 129233-B Nuno Alberto Pires Nunes Teixeira Gomes - CFMTFA.
+ASPOF TINF [número] [nome] - CFMTFA.
 
-ASPOF TINF 129241-C Pedro Filipe Ribeiro Pereira - BA5.
+ASPOF TINF [número] [nome] - BA5.
 
-ASPOF TINF 129216-B Ricardo Filipe Monteiro da Silva Ferreira - BA1.
+ASPOF TINF [número] [nome] - BA1.
 
-ASPOF TINF 123564-J Bruno Manuel Lavoura da Silva - CTA.
+ASPOF TINF [número] [nome] - CTA.
 
-ASPOF TINF 129212-K Vanessa Sofia Barroca dos Reis - BA11.
+ASPOF TINF [número] [nome] - BA11.
 
 Oficiais TOCART:
 
-ASPOF TOCART 129223-E Nuno Ricardo Moreira Garcês - BA5.
+ASPOF TOCART [número] [nome] - BA5.
 
-ASPOF TOCART 129234-L Bruno Emanuel de Magalhães Diogo - BA6.
+ASPOF TOCART [número] [nome] - BA6.
 
-ASPOF TOCART 129217-L Óscar Luís Soeiro Frias - BA5.
+ASPOF TOCART [número] [nome] - BA5.
 
-ASPOF TOCART 129231-F Rui Filipe Gomes Rodrigues - BA6.
+ASPOF TOCART [número] [nome] - BA6.
 
-ASPOF TOCART 129235-J André Alexandre Barros Casimiro - AM1.
+ASPOF TOCART [número] [nome] - AM1.
 
-ASPOF TOCART 129214-F Alexandre José dos Santos Moço - BA11.
+ASPOF TOCART [número] [nome] - BA11.
 
-ASPOF TOCART 129222-G Hélder Miguel Godinho Pinto Lopes da Silva - BA4.
+ASPOF TOCART [número] [nome] - BA4.
 
-ASPOF TOCART 128828-J Sandra Raquel Rodrigues Correia - BA4.
+ASPOF TOCART [número] [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Março de 2001.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-2 de Maio de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+2 de Maio de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 282/2000 - AP. - Por deliberação do conselho de administração de 4 de Janeiro de 2000 do Hospital de Garcia de Orta:
 
-Autorizada a licença sem vencimento, por um ano, ao abrigo do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à assistente eventual de psiquiatria, Marisa Cavaleiro Real Correia Dias, com efeitos a partir de 1 de Janeiro de 2000.
+Autorizada a licença sem vencimento, por um ano, ao abrigo do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à assistente eventual de psiquiatria, [nome], com efeitos a partir de 1 de Janeiro de 2000.
 
 14 de Janeiro de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,16 +130,16 @@ i) Seis exemplares de cada um dos trabalhos científicos e ou pedagógicos refer
 
 9 - O júri terá a constituição que a seguir se refere:
 
-Presidente - Valter Victorino Lemos, professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
+Presidente - [nome], professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
 
 Vogais:
 
-António Francisco Cachapuz, professor catedrático do Departamento de Didáctica e Tecnologias Educativas da Universidade de Aveiro.
+[nome], professor catedrático do Departamento de Didáctica e Tecnologias Educativas da Universidade de Aveiro.
 
-João José Félix M. Praia, professor associado da Faculdade de Ciências da Universidade do Porto.
+[nome], professor associado da Faculdade de Ciências da Universidade do Porto.
 
-Vítor Manuel de Sousa Trindade, professor catedrático do Departamento de Ciências da Educação da Universidade de Évora.
+[nome], professor catedrático do Departamento de Ciências da Educação da Universidade de Évora.
 
-Maria Luísa Ferreira Cabral dos Santos Veiga, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Coimbra.
+[nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Coimbra.
 
 8 de Maio de 2003. - O Presidente, Valter Victorino Lemos.

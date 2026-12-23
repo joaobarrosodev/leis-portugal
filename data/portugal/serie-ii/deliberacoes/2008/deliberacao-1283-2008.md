@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2610852:por
 title: Deliberação n.º 1283/2008
 short_title: null
-summary: Contrato a termo certo com Edgar Filipe Bico Santa e João Manuel Ferreira Martins para a categoria de assistente
-  administrativo
+summary: Contrato a termo certo com [nome] para a categoria de assistente administrativo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por despacho da vogal executiva do conselho de administração deste hospital, de 19 de Julho de 2006 e ratificado pelo conselho de administração da ARS do Alentejo, por sua deliberação de 12 de Setembro de 2006:
 
-Edgar Filipe Bico Santa e João Manuel Ferreira Martins, ratificação dos contratos de trabalho a termo certo, por um período de três meses, com início em 4 de Agosto de 2006, nos termos do n.º 3 do artigo 18º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de assistente administrativo, da carreira do pessoal administrativo.
+[nome], ratificação dos contratos de trabalho a termo certo, por um período de três meses, com início em 4 de Agosto de 2006, nos termos do n.º 3 do artigo 18º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de assistente administrativo, da carreira do pessoal administrativo.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

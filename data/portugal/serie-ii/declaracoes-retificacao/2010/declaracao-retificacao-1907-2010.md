@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1907/2010
 
-Para os devidos efeitos se torna público que o aviso n.º 16675/2010, publicado na 2.ª série do Diário da República, n.º 162, de 20 de Agosto de 2010, saiu com inexactidão, assim, rectifica-se que onde se lê «António Rafael Silva - [...] 29 de Junho de 2010» deve ler-se «António Rafael Silva - [...] 30 de Junho de 2010», onde se lê «Fernando Francisco Batista Viana - [...] - 29 de Junho de 2010» deve ler-se «Fernando Francisco Batista Viana - [...] - 21 de Julho de 2010», onde se lê «Jorge Alexandre Alves Pacheco - [...] - 29 de Junho de 2010» deve ler-se «Jorge Alexandre Alves Pacheco - [...] - 30 de Junho de 2010», onde se lê «José Manuel Fernandes - [...] - 29 de Junho de 2010» deve ler-se «José Manuel Fernandes - [...] - 5 de Julho de 2010», onde se lê «Manuel Diogo Candeias - [...] - 29 de Junho de 2010» deve ler-se «Manuel Diogo Candeias - [...] - 30 de Junho de 2010» e onde se lê «Paulo Alexandre Marques Ventura - [...] - 29 de Junho de 2010» deve ler-se «Paulo Alexandre Marques Ventura - [...] - 5 de Julho de 2010».
+Para os devidos efeitos se torna público que o aviso n.º 16675/2010, publicado na 2.ª série do Diário da República, n.º 162, de 20 de Agosto de 2010, saiu com inexactidão, assim, rectifica-se que onde se lê «[nome] - [...] 29 de Junho de 2010» deve ler-se «[nome] - [...] 30 de Junho de 2010», onde se lê «[nome] - [...] - 29 de Junho de 2010» deve ler-se «[nome] - [...] - 21 de Julho de 2010», onde se lê «[nome] - [...] - 29 de Junho de 2010» deve ler-se «[nome] - [...] - 30 de Junho de 2010», onde se lê «[nome] - [...] - 29 de Junho de 2010» deve ler-se «[nome] - [...] - 5 de Julho de 2010», onde se lê «[nome] - [...] - 29 de Junho de 2010» deve ler-se «[nome] - [...] - 30 de Junho de 2010» e onde se lê «[nome] - [...] - 29 de Junho de 2010» deve ler-se «[nome] - [...] - 5 de Julho de 2010».
 
 1 de Setembro de 2010. - O Presidente da Câmara, José Manuel Velhinho Amarelinho.
 

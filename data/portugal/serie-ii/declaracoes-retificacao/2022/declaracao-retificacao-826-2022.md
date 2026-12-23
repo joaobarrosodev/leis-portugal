@@ -4,7 +4,7 @@ id: pt:dre:201679070:por
 title: Declaração de Retificação n.º 826/2022
 short_title: null
 summary: Retifica o Aviso (extrato) n.º 16952/2022, publicado no Diário da República, 2.ª série, n.º 168, de 31 de agosto
-  de 2022, relativo à conclusão do período experimental de Alice Maria Meneses Martins
+  de 2022, relativo à conclusão do período experimental de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 826/2022
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 16952/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16952-2022-200477399), do Diário da República, 2.ª série, n.º 168, de 31 de agosto de 2022, relativo à conclusão do período experimental de Alice Maria Meneses Martins, na categoria de técnico superior das áreas de diagnóstico e terapêutica, cumpre proceder à respetiva retificação, nos termos que se segue:
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 16952/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16952-2022-200477399), do Diário da República, 2.ª série, n.º 168, de 31 de agosto de 2022, relativo à conclusão do período experimental de [nome], na categoria de técnico superior das áreas de diagnóstico e terapêutica, cumpre proceder à respetiva retificação, nos termos que se segue:
 
 Onde se lê:
 

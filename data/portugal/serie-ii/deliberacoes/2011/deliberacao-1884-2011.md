@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1815046:por
 title: Deliberação n.º 1884/2011
 short_title: null
-summary: Subdelegação de competências na Dr.ª Teresa Isabel Bento Pinto
+summary: Subdelegação de competências na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Subdelegação de competências
 
-Ao abrigo do disposto nos artigos 35.º e 37.º do Código de Procedimento Administrativo e do preceituado nos artigos 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração do Hospital de Faro, EPE, datada de 02 de Setembro de 2009, subdelego na Dra. Teresa Isabel Bento Pinto, Responsável pela Gestão Operacional da Consulta Externa, à excepção das especialidades de Psiquiatria e Oncologia, competências para a prática dos seguintes actos no que se refere à gestão dos recursos humanos afectos à referida área funcional:
+Ao abrigo do disposto nos artigos 35.º e 37.º do Código de Procedimento Administrativo e do preceituado nos artigos 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração do Hospital de Faro, EPE, datada de 02 de Setembro de 2009, subdelego na Dra. [nome], Responsável pela Gestão Operacional da Consulta Externa, à excepção das especialidades de Psiquiatria e Oncologia, competências para a prática dos seguintes actos no que se refere à gestão dos recursos humanos afectos à referida área funcional:
 
 Quanto aos Assistentes Técnicos e Operacionais afectos ao P.A. C. E.:
 

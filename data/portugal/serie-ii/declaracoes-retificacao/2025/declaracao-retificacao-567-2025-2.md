@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Contrato (extrato) n.º 75/2025](https://diariodarepublica.pt/dr/detalhe/contrato-extrato/75-2025-919866501), de 30 de maio, inserto no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2025, retifica-se que onde se lê:
 
-«Carlos Fernando Negrier Raimundo - Técnico Superior - 16 - 1.442,57 € - 24/03/2025»
+«[nome] - Técnico Superior - 16 - 1.442,57 € - 24/03/2025»
 
 deve ler-se:
 
-«Carlos Fernando Negrier Raimundo - Técnico Superior - 16 - 1.442,57 € - 11/03/2025»
+«[nome] - Técnico Superior - 16 - 1.442,57 € - 11/03/2025»
 
 6 de junho de 2025. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

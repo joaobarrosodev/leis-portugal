@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ O Regulamento de Quotas e outros Encargos, previsto no artigo 131.º do EOE, est
 
 Por último, a presente alteração consagra expressamente, no artigo 12.º-A, os elementos de instrução dos pedidos de declaração de exercício profissional de ato específico, definindo a sua finalidade, sem prejuízo das garantias de proteção de dados pessoais, em conformidade com o princípio da legalidade e com os princípios da proporcionalidade e da minimização dos dados.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Quotas
 

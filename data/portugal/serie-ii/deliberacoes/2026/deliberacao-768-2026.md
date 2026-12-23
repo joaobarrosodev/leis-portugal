@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Composição do Conselho de Gestão da Universidade de Aveiro
 
-No exercício da competência consagrada na alínea e) do artigo 9.º dos Estatutos da Fundação, publicados em Anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de abril, e em decorrência da cessação de funções, a 30 de junho de 2026, do Administrador da Universidade de Aveiro, Dr. Mário Luís Dias Forte Pelaio, o Conselho de Curadores aprovou, por maioria qualificada de quatro quintos, no cumprimento do disposto no n.º 2 do artigo 10.º dos mesmos Estatutos, a proposta de alteração de composição do Conselho de Gestão, passando este a ter a seguinte composição:
+No exercício da competência consagrada na alínea e) do artigo 9.º dos Estatutos da Fundação, publicados em Anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de abril, e em decorrência da cessação de funções, a 30 de junho de 2026, do Administrador da Universidade de Aveiro, Dr. [nome], o Conselho de Curadores aprovou, por maioria qualificada de quatro quintos, no cumprimento do disposto no n.º 2 do artigo 10.º dos mesmos Estatutos, a proposta de alteração de composição do Conselho de Gestão, passando este a ter a seguinte composição:
 
 Prof. Doutor Artur Manuel Soares da Silva, Reitor da Universidade de Aveiro, que preside, de acordo com o n.º 1 do artigo 25.º dos Estatutos;
 
 Prof. Doutor Luís Filipe Pinheiro de Castro, Vice-Reitor;
 
-Dr. Pedro Xavier Freitas de Jesus, Administrador da Universidade, nomeado conforme Despacho n.º 48-REIT/2026;
+Dr. [nome], Administrador da Universidade, nomeado conforme Despacho n.º 48-REIT/2026;
 
-Dr.ª Cidalina Martins da Costa, Diretora dos Serviços Financeiros.
+Dr.ª [nome], Diretora dos Serviços Financeiros.
 
 25 de junho de 2026. - O Presidente do Conselho de Curadores, Prof. Doutor António Correia de Campos.
 

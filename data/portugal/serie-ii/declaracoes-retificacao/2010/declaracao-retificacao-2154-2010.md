@@ -4,8 +4,8 @@ id: pt:dre:3293000:por
 title: Declaração de Rectificação n.º 2154/2010
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 14 863/2010, de 28 de Setembro, publicado no Diário da República, n.º 189, 2.ª
-  série, de 28 de Setembro de 2010, que dá por finda a comissão de serviço da técnica de apoio do CEGER Albertina Mariana
-  Abreu Rebelo Pedroso, com efeitos a 1 de Outubro de 2010
+  série, de 28 de Setembro de 2010, que dá por finda a comissão de serviço da técnica de apoio do CEGER [nome], com efeitos
+  a 1 de Outubro de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim:
 
 Ao abrigo do disposto no n.º 4 do artigo 27.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), 17 de Dezembro, conjugado com o artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o licenciado Francisco José Cardoso dos Reis, o Mestre José Salomão Coelho Benoliel, o licenciado Paulo José da Silva Magina, o Prof. Doutor Nuno Alexandre Baltazar de Sousa Moreira e o licenciado Ricardo Manuel da Silva Monteiro Bexiga, respectivamente para os cargos de presidente e vogais do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o licenciado [nome], o Mestre [nome], o licenciado [nome], o Prof. [nome] e o licenciado [nome], respectivamente para os cargos de presidente e vogais do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

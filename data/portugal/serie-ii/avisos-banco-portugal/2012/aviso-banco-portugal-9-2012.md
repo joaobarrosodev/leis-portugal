@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ b) Através do sistema BPnet, criado pela Instrução n.º 30/2002, publicada no
 
 2 - Em caso de força maior ou de inoperacionalidade técnica do sistema BPnet, podem as instituições, excecionalmente, utilizar o correio eletrónico para o envio do RPB, devendo para o efeito:
 
-a) Solicitar previamente ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço das.saa@bportugal.pt;
+a) Solicitar previamente ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço [número];
 
 b) Proceder ao envio do ficheiro preenchido para o endereço de correio eletrónico referido na alínea anterior.
 
@@ -194,7 +196,7 @@ c) Inserção na estrutura organizacional;
 
 d) Elenco de funções cometidas.
 
-2 - A comunicação das alterações previstas no número anterior deve ser efetuada por envio de mensagem de correio eletrónico, para o endereço das.saa@bportugal.pt.
+2 - A comunicação das alterações previstas no número anterior deve ser efetuada por envio de mensagem de correio eletrónico, para o endereço [número].
 
 ###### Artigo 5.º — Regime sancionatório
 
@@ -202,7 +204,7 @@ A violação do disposto no presente Aviso é punível nos termos previstos no C
 
 ###### Artigo 6.º — Apoio informativo
 
-Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, através do endereço de correio eletrónico das.aia@bportugal.pt.
+Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, através do endereço de correio eletrónico [número].
 
 ###### Artigo 7.º — Norma transitória
 
@@ -628,13 +630,13 @@ j) Data prevista para a correção da deficiência.
 
 12.1 - Com referência (i) ao período compreendido entre 1 de janeiro e 31 de maio do período de referência anterior ao do presente RPB, (ii) ao período compreendido entre 1 de janeiro do período de referência anterior ao do presente RPB e 31 de dezembro do período de referência do presente RPB e (iii) ao período compreendido entre 1 de janeiro e 31 de maio do período de referência do presente RPB, informação sobre:
 
-a) Contravalor em euros das operações de compra - efetuadas com clientes - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+a) Contravalor em euros das operações de compra - efetuadas com clientes - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-b) Contravalor em euros das operações de venda - efetuadas com clientes - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+b) Contravalor em euros das operações de venda - efetuadas com clientes - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-c) Contravalor em euros das operações de compra - efetuadas com o sistema financeiro - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+c) Contravalor em euros das operações de compra - efetuadas com o sistema financeiro - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-d) Contravalor em euros das operações de venda - efetuadas com o sistema financeiro - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas.
+d) Contravalor em euros das operações de venda - efetuadas com o sistema financeiro - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas.
 
 13 - Informação específica sobre operações de envio de fundos realizadas por instituições de pagamento, por agências de câmbio que atuem na qualidade de agentes de instituições de pagamento nacionais ou estrangeiras e por outras entidades que prestem serviços financeiros:
 

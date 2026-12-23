@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -341,7 +343,7 @@ g) Espaço animação/diversão.
 
 1 - Os espaços destinados à gastronomia serão orientados pelos elementos responsáveis e participantes neste setor que os dinamizarão de acordo com as regras de funcionalidade, higiene e segurança estabelecidas pela Comissão Organizadora.
 
-2 - A Mostra de Gastronomia tem como principal objetivo promover a gastronomia do Concelho de Vila Nova de Poiares, implicando a apresentação nas respetivas ementas dos pratos de gastronomia local, constando obrigatoriamente a Chanfana de Vila Nova de Poiares. Para além da Chanfana de Vila Nova de Poiares, outros pratos gastronómicos com tradição no concelho, devem ser alvo de atenção como é o caso do Arroz de Bucho, os Negalhos, as Trouxas Cabreiras e os Poiaritos.
+2 - A Mostra de Gastronomia tem como principal objetivo promover a gastronomia do Concelho de Vila Nova de Poiares, implicando a apresentação nas respetivas ementas dos pratos de gastronomia local, constando obrigatoriamente a Chanfana de Vila Nova de Poiares. Para além da Chanfana de Vila Nova de Poiares, outros pratos gastronómicos com tradição no concelho, devem ser alvo de atenção como é o caso do Arroz de Bucho, os Negalhos, as [nome] e os Poiaritos.
 
 3 - A Mostra de Gastronomia - Tasquinhas, destina-se, prioritariamente, à participação de Associações e Coletividades Locais.
 
@@ -435,7 +437,7 @@ g) Espaço animação/diversão.
 
 ###### Artigo 24.º — Análise das Propostas do Concurso
 
-1 - A análise das propostas dos espaços referidos no artigo anterior serão abertas pelos elementos da Comissão Organizadora, a realizar no Salão Nobre da Câmara Municipal de Vila Nova de Poiares, em data definida pela Câmara Municipal.
+1 - A análise das propostas dos espaços referidos no artigo anterior serão abertas pelos elementos da Comissão Organizadora, a realizar no Salão [nome] Municipal de Vila Nova de Poiares, em data definida pela Câmara Municipal.
 
 ###### Artigo 25.º — Exclusão das Candidaturas
 

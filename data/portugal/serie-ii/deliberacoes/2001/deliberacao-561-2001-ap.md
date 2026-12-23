@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 561/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu, de 25 de Janeiro de 2001:
 
-Maria João Amaral Peixoto Albuquerque e Paulo Alexandre Garcia de Sá - nomeados, precedendo concurso público, assistentes administrativos da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Fevereiro de 2001, por conveniência de serviço. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados, precedendo concurso público, assistentes administrativos da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Fevereiro de 2001, por conveniência de serviço. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 15 de Fevereiro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1739/2001 - AP. - Por deliberação do conselho de administração de 9 de Maio de 2001:
 
-Maria Zulmira Fernandes Velho, Maria Teresa Rodrigues Malheiro Lima, Elisabeth Maria da Costa Morgado Pires e Francisco José Martins Ferreira, enfermeiros-chefes - autorizados a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos reportados a 1 de Maio de 2001, por urgente conveniência de serviço, por um período de seis meses.
+[nome], [nome], [nome], enfermeiros-chefes - autorizados a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos reportados a 1 de Maio de 2001, por urgente conveniência de serviço, por um período de seis meses.
 
-21 de Agosto de 2001. - A Enfermeira-Directora do Serviço de Enfermagem, Maria Manuela de Magalhães Pontes.
+21 de Agosto de 2001. - A Enfermeira-Directora do Serviço de Enfermagem, [nome].

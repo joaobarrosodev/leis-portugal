@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Para conhecimento dos interessados torna-se pública, após deliberação tomada
 
 Lista de classificação final:
 
-1 - Dr.ª Sílvia Dora de Melo Malheiro - 19,50 valores (dezanove valores e cinquenta centésimas);
+1 - Dr.ª [nome] - 19,50 valores (dezanove valores e cinquenta centésimas);
 
-2 - Sandra Margarida Pereira dos Reis Vieira - 17,80 valores (dezassete valores e oitenta centésimas);
+2 - [nome] - 17,80 valores (dezassete valores e oitenta centésimas);
 
-3 - Ricardo Alberto Mendes Ponte da Luz - 17,50 valores (dezassete valores e cinquenta centésimas);
+3 - [nome] - 17,50 valores (dezassete valores e cinquenta centésimas);
 
-4 - Maria Manuela Almeida Rocha - 16,50 valores (dezasseis valores e cinquenta centésimas).
+4 - [nome] - 16,50 valores (dezasseis valores e cinquenta centésimas).
 
 6 de agosto de 2026. - A Vogal Executiva do Conselho de Administração, Lúcia da Silva Marinho.
 

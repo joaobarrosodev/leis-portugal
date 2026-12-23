@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Considerando que a Junta de Freguesia da Encosta do Sol, demonstra o seu empenho
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
-Pelo Empregador Público: Junta de Freguesia de Encosta do Sol, devidamente representada pelo seu Presidente, Armando Jorge Paulino Domingos, e
+Pelo Empregador Público: Junta de Freguesia de Encosta do Sol, devidamente representada pelo seu Presidente, [nome], e
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Sr. Mário Henriques dos Santos, na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP;
+Sr. [nome], na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP;
 
-Sr. Pedro Manuel Dias Salvado, na qualidade de Mandatário e dirigente sindical do SINTAP.
+Sr. [nome], na qualidade de Mandatário e dirigente sindical do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -569,13 +571,13 @@ Resolução de conflitos coletivos
 
 Pelo Empregador Público:
 
-Armando Jorge Paulino Domingos, Presidente da Junta de Freguesia de Encosta do Sol.
+[nome], Presidente da Junta de Freguesia de Encosta do Sol.
 
 Pela Associação Sindical:
 
 Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos - SINTAP.
 
-Mário Henriques dos Santos e Pedro Manuel Dias Salvado, na qualidade de mandatários.
+[nome], na qualidade de mandatários.
 
 Depositado em 10 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 234/2015, a fl. 65 do livro n.º 1.
 

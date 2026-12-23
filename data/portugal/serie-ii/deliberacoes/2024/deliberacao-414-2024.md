@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ validation:
 
 Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, em conjugação com a alínea l) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e no uso das competências que foram subdelegadas pelo [Despacho n.º 626/2023](https://diariodarepublica.pt/dr/detalhe/despacho/626-2023-206038901), do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, de 12 de janeiro de 2023, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), em reunião do dia 31 de janeiro de 2024, de acordo com o previsto nos n.º 2 e 3 do artigo 5.º do [Decreto-Lei n.º 35/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2012-543026), de 15 de fevereiro, na sua redação atual, delibera proceder à subdelegação de competências, nos seguintes termos:
 
-1 - No âmbito da gestão interna da ACSS, I. P., no Presidente do Conselho Diretivo, Victor Emanuel Marnoto Herdeiro e na Vogal do Conselho Diretivo, Sandra Isabel Baptista Brás, as seguintes competências:
+1 - No âmbito da gestão interna da ACSS, I. P., no Presidente do Conselho Diretivo, Victor Emanuel Marnoto Herdeiro e na Vogal do Conselho Diretivo, [nome], as seguintes competências:
 
 a) Praticar todos os atos decisórios relacionados com a realização e autorização de despesas com empreitadas de obras públicas e com locação ou aquisição de bens móveis e aquisição de serviços, nos termos conjugados das disposições aplicáveis do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprova o Código dos Contratos Públicos, na sua redação atual, e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, até aos montantes referidos na alínea c) do n.º 1 e na alínea c) do n.º 3 do seu artigo 17.º, incluindo a competência a que se refere o n.º 1 do seu artigo 22.º, bem como a competência para a decisão de contratar e as demais competências atribuídas, nos termos do disposto nos n.os1 e 3 do artigo 109.º do Código dos Contratos Públicos;
 
@@ -165,7 +167,7 @@ g) Autorizar a utilização de avião em deslocações no continente, a título 
 
 h) Autorizar, em casos excecionais de representação, que os encargos com o alojamento e alimentação inerentes a deslocações em serviço público possam ser satisfeitos contradocumento comprovativo das despesas efetuadas, não havendo, nesse caso, lugar ao abono de ajudas de custo, nos termos legais aplicáveis.
 
-3 - No âmbito da gestão dos recursos humanos do Serviço Nacional de Saúde, na Vogal do Conselho Diretivo, Sandra Isabel Baptista Brás, as seguintes competências:
+3 - No âmbito da gestão dos recursos humanos do Serviço Nacional de Saúde, na Vogal do Conselho Diretivo, [nome], as seguintes competências:
 
 a) Reconhecer a idoneidade formativa dos estabelecimentos de saúde, nos termos do disposto nos artigos 26.º e 27.º do Regulamento do Internato Médico, aprovado pela Portaria n.º 79/2018, de 16 de março, e no n.º 4 do artigo 6.º do [Decreto-Lei n.º 13/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2018-114766032), de 26 de fevereiro, na sua redação atual;
 

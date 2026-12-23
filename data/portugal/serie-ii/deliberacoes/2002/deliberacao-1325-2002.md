@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,9 +196,9 @@ Ano ... Sem. ... Disciplina ... T/P ... H/S ... UC
 
 3 ... 1 ... História dos Descobrimentos e da Expansão Portuguesa I ... T/P ... 4 ... 2
 
-3 ... 2 ... História da Arte do Barroco e Rococó (Geral) ... T/P ... 4 ... 2
+3 ... 2 ... História da Arte do [nome] (Geral) ... T/P ... 4 ... 2
 
-3 ... 2 ... História da Arte do Barroco e Rococó em Portugal ... T/P ... 4 ... 2
+3 ... 2 ... História da Arte do [nome] em Portugal ... T/P ... 4 ... 2
 
 3 ... 2 ... Opção ... T/P ... 4 ... 2
 
@@ -234,7 +236,7 @@ Ano ... Sem. ... Disciplina ... T/P ... H/S ... UC
 
 1 ... 2 ... Arte das Sociedades Camponesas ... T/P ... 4 ... 2
 
-1 ... 2 ... Mosaística e Pintura no Ocidente Romano ... T/P ... 4 ... 2
+1 ... 2 ... Mosaística e Pintura no [nome] ... T/P ... 4 ... 2
 
 2 ... 2 ... Introdução à Museologia ... T/P ... 4 ... 2
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Batalhão do Serviço de Saúde ... Coimbra.
 
 Centro de Classificação e Selecção do Porto ... Porto.
 
-Destacamento de Águeda da Academia Militar ... Águeda.
+Destacamento de [nome] Militar ... Águeda.
 
 Escola Prática de Administração Militar ... Póvoa do Varzim.
 
@@ -205,13 +207,13 @@ Regimento de Cavalaria n.º 4 ... Santa Margarida.
 
 Regimento de Infantaria Mecanizada ... Santa Margarida.
 
-Comando das Tropas Aerotransportadas ... Tancos.
+Comando das [nome] ... Tancos.
 
 Batalhão de Comando e Serviços/AMSJ ... Aveiro.
 
-Centro de Saúde do Comando das Tropas Aerotransportadas ... Tancos.
+Centro de Saúde do Comando das [nome] ... Tancos.
 
-Fanfarra Militar do Comando das Tropas Aerotransportadas ... Tancos.
+Fanfarra Militar do Comando das [nome] ... Tancos.
 
 Unidades/órgãos de comandos de zona ... Zona Militar da Madeira:
 

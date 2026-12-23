@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2021464:por
 title: Deliberação n.º 358/2009
 short_title: null
-summary: Regresso ao serviço após licença sem vencimento de longa duração da enfermeira graduada Maria Cândida da Conceição
-  Gomes
+summary: Regresso ao serviço após licença sem vencimento de longa duração da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação de 30 de Dezembro de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Maria Cândida da Conceição Gomes, Enfermeira Graduada, autorizada a regressar ao serviço, após licença sem vencimento de longa duração, ao abrigo do Artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31/03, com colocação no Centro de Saúde de Fernão de Magalhães, a partir de 4 de Fevereiro de 2009.
+[nome], Enfermeira Graduada, autorizada a regressar ao serviço, após licença sem vencimento de longa duração, ao abrigo do Artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31/03, com colocação no Centro de Saúde de Fernão de Magalhães, a partir de 4 de Fevereiro de 2009.
 
 (Não carece de fiscalização prévia do T.C)
 

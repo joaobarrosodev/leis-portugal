@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Procede -se no presente ACEP à adoção do regime semanal do período normal de
 
 O ACEP dispõe ainda de um conjunto de normas que regulamenta a matéria da segurança, higiene e saúde no trabalho.
 
-Assim, entre a União das Freguesias de Pedroso e Seixezelo, representado pelo Presidente da Junta, Dr. Filipe da Silva Lopes, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
+Assim, entre a União das Freguesias de Pedroso e Seixezelo, representado pelo Presidente da Junta, Dr. Filipe da Silva Lopes, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome], na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -495,11 +497,11 @@ Cláusula 22.ª
 
 Princípios gerais
 
-1 - Constitui dever da União das Freguesias e Pedroso e Seixezelo instalar os trabalhadores em boas condições nos locais de trabalho, nomeadamente no que diz respeito à segurança, saúde no trabalho e prevenção de doenças profissionais.
+1 - Constitui dever da União das Freguesias e [nome] instalar os trabalhadores em boas condições nos locais de trabalho, nomeadamente no que diz respeito à segurança, saúde no trabalho e prevenção de doenças profissionais.
 
-2 - A União das Freguesias e Pedroso e Seixezelo obriga-se a criar e manter responsáveis pelo exato cumprimento no disposto no número anterior, de acordo com as disposições legais aplicáveis.
+2 - A União das Freguesias e [nome] obriga-se a criar e manter responsáveis pelo exato cumprimento no disposto no número anterior, de acordo com as disposições legais aplicáveis.
 
-3 - A União das Freguesias e Pedroso e Seixezelo obriga-se a cumprir a legislação em vigor em matéria de prevenção da segurança e saúde no trabalho e manter os trabalhadores informados sobre as normas correspondentes.
+3 - A União das Freguesias e [nome] obriga-se a cumprir a legislação em vigor em matéria de prevenção da segurança e saúde no trabalho e manter os trabalhadores informados sobre as normas correspondentes.
 
 4 - Os demais princípios referentes à segurança e saúde no trabalho deverão estar expressos em regulamento próprio e no cumprimento da legislação em vigor.
 
@@ -507,7 +509,7 @@ Cláusula 23.ª
 
 Deveres específicos da Freguesia
 
-A União das Freguesias e Pedroso e Seixezelo é obrigada a:
+A União das Freguesias e [nome] é obrigada a:
 
 a) Manter os edifícios, instalações, equipamentos e locais de trabalho em condições de higiene e segurança, conforme as disposições legais em vigor, para que os trabalhadores se encontrem protegidos contra riscos de acidentes e doenças profissionais;
 
@@ -535,7 +537,7 @@ Obrigações dos trabalhadores
 
 1 - Constituem obrigações dos trabalhadores:
 
-a) Cumprir as prescrições de segurança e saúde no trabalho estabelecidas nas disposições legais ou convencionais aplicáveis e as instruções determinadas com esse fim pela União das Freguesias e Pedroso e Seixezelo;
+a) Cumprir as prescrições de segurança e saúde no trabalho estabelecidas nas disposições legais ou convencionais aplicáveis e as instruções determinadas com esse fim pela União das Freguesias e [nome];
 
 b) Zelar pela sua segurança e saúde, bem como pela segurança e saúde das outras pessoas que possam ser afetadas pelas suas ações ou omissões no trabalho;
 
@@ -553,7 +555,7 @@ f) Em caso de perigo grave e iminente, não sendo possível estabelecer contacto
 
 4 - As medidas e atividades relativas à segurança e saúde no trabalho não implicam encargos financeiros para os trabalhadores, sem prejuízo da responsabilidade disciplinar e civil emergente do incumprimento culposo das respetivas obrigações.
 
-5 - As obrigações dos trabalhadores no domínio da segurança e saúde nos locais de trabalho não excluem a responsabilidade da União das Freguesias e Pedroso e Seixezelo pela segurança e a saúde daqueles em todos os aspetos relacionados com o trabalho.
+5 - As obrigações dos trabalhadores no domínio da segurança e saúde nos locais de trabalho não excluem a responsabilidade da União das Freguesias e [nome] pela segurança e a saúde daqueles em todos os aspetos relacionados com o trabalho.
 
 ### CAPÍTULO IV — Disposições Finais
 
@@ -577,7 +579,7 @@ Comissão Paritária
 
 8 - As reuniões da Comissão Paritária podem ser convocadas por qualquer das partes, com antecedência não inferior a 15 dias, com indicação do dia, hora, agenda pormenorizada dos assuntos a serem tratados e respetiva fundamentação.
 
-9 - As reuniões da Comissão Paritária realizam-se nas instalações da União das Freguesias e Pedroso e Seixezelo, em local designado para o efeito.
+9 - As reuniões da Comissão Paritária realizam-se nas instalações da União das Freguesias e [nome], em local designado para o efeito.
 
 10 - Das reuniões da Comissão Paritária são lavradas atas, as quais são assinadas na reunião seguinte pelos presentes.
 
@@ -601,9 +603,9 @@ Cláusula 28.ª
 
 Participação dos trabalhadores
 
-1 - A União das Freguesias e Pedroso e Seixezelo compromete-se a reunir sempre que se justifique com as associações sindicais subscritoras do acordo para análise e discussão de aspetos que digam respeito aos trabalhadores.
+1 - A União das Freguesias e [nome] compromete-se a reunir sempre que se justifique com as associações sindicais subscritoras do acordo para análise e discussão de aspetos que digam respeito aos trabalhadores.
 
-2 - Os delegados sindicais têm direito, nos termos da lei, a afixar no interior do órgão, serviço ou na página da intranet, em local e área apropriada, para o efeito reservado pela União das Freguesias e Pedroso e Seixezelo, textos, convocatórias, comunicações ou informações relativos à vida sindical e aos interesses socioprofissionais dos trabalhadores, bem como proceder à sua distribuição, mas sem prejuízo, em qualquer dos casos do funcionamento normal do órgão ou serviços.
+2 - Os delegados sindicais têm direito, nos termos da lei, a afixar no interior do órgão, serviço ou na página da intranet, em local e área apropriada, para o efeito reservado pela União das Freguesias e [nome], textos, convocatórias, comunicações ou informações relativos à vida sindical e aos interesses socioprofissionais dos trabalhadores, bem como proceder à sua distribuição, mas sem prejuízo, em qualquer dos casos do funcionamento normal do órgão ou serviços.
 
 Cláusula 29.ª
 
@@ -623,7 +625,7 @@ Pela Associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 18 de julho de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 232/ 2016, a fl. 36 do livro n.º 2.
 

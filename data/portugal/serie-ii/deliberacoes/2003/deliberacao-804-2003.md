@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 804/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 14 de Maio de 2003:
 
-Ana Rosa de Freitas Ribeiro, estagiária da carreira de técnico superior de serviço social, em comissão de serviço, no Hospital de Santa Marta, S. A. - nomeada técnica superior de 2.ª classe de serviço social, do quadro do Hospital de Santa Marta, S. A. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], estagiária da carreira de técnico superior de serviço social, em comissão de serviço, no Hospital de Santa Marta, S. A. - nomeada técnica superior de 2.ª classe de serviço social, do quadro do Hospital de Santa Marta, S. A. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Maio de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

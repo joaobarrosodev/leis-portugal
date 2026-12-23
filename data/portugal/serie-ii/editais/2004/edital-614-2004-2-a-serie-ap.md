@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,27 +112,27 @@ validation:
 
 Edital n.º 614/2004 (2.ª série) - AP. - José Macário Correia, presidente da Câmara Municipal de Tavira:
 
-Torna público que a Assembleia Municipal, em sessão ordinária de 28 de Junho de 2004, deliberou, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 2 de Junho de 2004, aprovar o projecto de Regulamento da Biblioteca Municipal de Tavira Álvaro de Campos.
+Torna público que a Assembleia Municipal, em sessão ordinária de 28 de Junho de 2004, deliberou, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 2 de Junho de 2004, aprovar o projecto de Regulamento da Biblioteca Municipal de Tavira [nome].
 
 De acordo com o disposto no artigo 118.º do Código do Procedimento Administrativo, o referido projecto de Regulamento encontra-se em fase de apreciação pública.
 
 Para tanto, devem os interessados dirigir, por escrito, a esta Câmara Municipal, as suas sugestões no prazo de 30 dias úteis a contar da data da publicação no Diário da República, 2.ª série.
 
-O projecto de Regulamento da Biblioteca Municipal de Tavira Álvaro de Campos entrará em vigor no dia útil imediatamente a seguir ao término do referido prazo de 30 dias úteis, se nenhuma sugestão de alteração for apresentada e aprovada.
+O projecto de Regulamento da Biblioteca Municipal de Tavira [nome] entrará em vigor no dia útil imediatamente a seguir ao término do referido prazo de 30 dias úteis, se nenhuma sugestão de alteração for apresentada e aprovada.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares do estilo e em todas as freguesias do concelho.
 
 16 de Agosto de 2004. - O Presidente da Câmara, José Macário Correia.
 
-Projecto de Regulamento da Biblioteca Municipal de Tavira Álvaro de Campos
+Projecto de Regulamento da Biblioteca Municipal de Tavira [nome]
 
 Nota justificativa
 
-Sendo a Biblioteca Municipal de Tavira Álvaro de Campos um equipamento municipal ao serviço da população, cumprirá tanto mais eficiente e eficazmente a sua missão quanto melhor for utilizada, dinamizada e frequentada.
+Sendo a Biblioteca Municipal de Tavira [nome] um equipamento municipal ao serviço da população, cumprirá tanto mais eficiente e eficazmente a sua missão quanto melhor for utilizada, dinamizada e frequentada.
 
 A perspectiva de qualidade dos serviços prestados, conjugada com a necessidade de preservação e conservação do património bibliográfico, torna indispensável o estabelecimento de um conjunto de normas regulamentares que garantam e salvaguardem a convivência destes dois princípios.
 
-Os serviços da Biblioteca Municipal de Tavira Álvaro de Campos estão abertos a todos quantos deles pretendam usufruir, visando-se o desenvolvimento da qualidade de vida dos munícipes em termos culturais, informativos, educativos e de lazer.
+Os serviços da Biblioteca Municipal de Tavira [nome] estão abertos a todos quantos deles pretendam usufruir, visando-se o desenvolvimento da qualidade de vida dos munícipes em termos culturais, informativos, educativos e de lazer.
 
 Com este Regulamento pretende-se definir o correcto funcionamento da biblioteca, criando um sistema aberto de prestação de informação, lazer e cultura, dando cumprimento às recomendações existentes para as bibliotecas públicas e satisfação do interesse dos leitores.
 
@@ -142,11 +144,11 @@ Consulta nos termos do artigo 117.º do Código do Procedimento Administrativo -
 
 ###### Artigo 1.º — Definição
 
-A Biblioteca Municipal de Tavira Álvaro de Campos é um serviço público, de natureza informativa, educativa e cultural da Câmara Municipal de Tavira, bem como um centro, que permite a investigação e o aproveitamento de tempos livres, regendo-se o seu funcionamento pelas normas definidas no presente Regulamento.
+A Biblioteca Municipal de Tavira [nome] é um serviço público, de natureza informativa, educativa e cultural da Câmara Municipal de Tavira, bem como um centro, que permite a investigação e o aproveitamento de tempos livres, regendo-se o seu funcionamento pelas normas definidas no presente Regulamento.
 
 ###### Artigo 2.º — Objectivos gerais
 
-São objectivos gerais da Biblioteca Municipal de Tavira Álvaro de Campos:
+São objectivos gerais da Biblioteca Municipal de Tavira [nome]:
 
 a) Permitir o acesso, através do empréstimo domiciliário ou consulta local, a livros, periódicos, documentos audiovisuais e outro tipo de suportes documentais, indo ao encontro das necessidades de informação, educação e lazer da população, no pleno respeito pela diversidade de gostos e opções culturais, segundo os princípios definidos no Manifesto da UNESCO para bibliotecas públicas;
 

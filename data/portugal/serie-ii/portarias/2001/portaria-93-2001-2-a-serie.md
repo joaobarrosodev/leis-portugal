@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 93/2001 (2.ª série)
 
-Portaria n.º 93/2001 (2.ª série). - Considerando que, em 1 de Janeiro de 2000, o licenciado António Manuel Pereira Plácido cessou o exercício de funções dirigentes, à data chefe de divisão na Direcção-Geral das Autarquias Locais;
+Portaria n.º 93/2001 (2.ª série). - Considerando que, em 1 de Janeiro de 2000, o licenciado [nome] cessou o exercício de funções dirigentes, à data chefe de divisão na Direcção-Geral das Autarquias Locais;
 
 Considerando que o mesmo reúne os requisitos necessários para o acesso à categoria de assessor principal;
 

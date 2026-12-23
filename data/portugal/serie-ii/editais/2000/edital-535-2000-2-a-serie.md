@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José António Simões Cortez, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Manuel Maria Godinho, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Manuel Serrano Pinto, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor Diamantino Freitas Gomes Durão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Maria de Lurdes Sadler Simões Gonçalves, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís António Aires Barros, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Altino Jansen Verdades Dinis da Gama, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Henrique Garcia Pereira, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Maria José Correia Martins Matias, professora associada do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

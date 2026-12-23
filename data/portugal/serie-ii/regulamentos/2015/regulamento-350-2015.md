@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ A definição dos Padrões de Qualidade dos Cuidados de Enfermagem Especializado
 
 Dados atuais e tendências
 
-Formadas em Warm Springs, nos EUA, entre 1963 e 1964, as primeiras especialistas em Enfermagem de Reabilitação foram as responsáveis pelo início do Curso de Especialização em Enfermagem de Reabilitação em Portugal, em 1965. Este curso, que foi inovador no conceito de cuidar, cobria todos os grupos etários e impunha que a ação iniciada na fase aguda fosse continuada em tratamento ambulatório na comunidade. Os conteúdos programáticos centravam-se na aquisição de conhecimentos dirigidos ao todo do cliente, na perspetiva de reduzir os riscos de complicações inerentes à situação clínica e desenvolvendo ao mesmo tempo todo o potencial remanescente. Assente no conceito de cuidar e valorizando a funcionalidade, foi sendo reconhecida a especificidade dos cuidados de Enfermagem de Reabilitação e a sua influência na melhoria da qualidade dos cuidados de Enfermagem, bem como na promoção de uma sociedade inclusiva, onde as pessoas com deficiência são consideradas cidadãos de pleno direito.
+Formadas em [nome], nos EUA, entre 1963 e 1964, as primeiras especialistas em Enfermagem de Reabilitação foram as responsáveis pelo início do Curso de Especialização em Enfermagem de Reabilitação em Portugal, em 1965. Este curso, que foi inovador no conceito de cuidar, cobria todos os grupos etários e impunha que a ação iniciada na fase aguda fosse continuada em tratamento ambulatório na comunidade. Os conteúdos programáticos centravam-se na aquisição de conhecimentos dirigidos ao todo do cliente, na perspetiva de reduzir os riscos de complicações inerentes à situação clínica e desenvolvendo ao mesmo tempo todo o potencial remanescente. Assente no conceito de cuidar e valorizando a funcionalidade, foi sendo reconhecida a especificidade dos cuidados de Enfermagem de Reabilitação e a sua influência na melhoria da qualidade dos cuidados de Enfermagem, bem como na promoção de uma sociedade inclusiva, onde as pessoas com deficiência são consideradas cidadãos de pleno direito.
 
 No nosso país, como no resto da Europa e outros países em desenvolvimento, o aumento da esperança de vida e o consequente envelhecimento da população, acabam por traduzir-se num maior número de pessoas com problemas de saúde e dependências. Entre 1960 e 2004, a população idosa portuguesa duplicou em valores absolutos e prevê-se que em 2050 este grupo represente cerca de 32 % da população total. O índice de dependência de idosos aumentou de igual forma no mesmo período, e as estimativas para as próximas décadas são de que as necessidades de cuidados de saúde à pessoa idosa aumentem, já que é igualmente previsível o aumento da prevalência de doenças de evolução prolongada com graus de dependência elevados (1). Por outro lado, com o avanço da tecnologia e do conhecimento na área da Saúde, cada vez mais pessoas sobrevivem a lesões potencialmente fatais (os acidentes de viação e de trabalho, entre outros) e as pessoas com doença crónica vivem mais anos. A necessidade de cuidados de Reabilitação nestas populações está em expansão e constitui um desafio para os enfermeiros especialistas em Enfermagem de Reabilitação.
 
@@ -288,7 +290,7 @@ São elementos importantes face à organização dos cuidados de Enfermagem de R
 
 Association of Rehabilitation Nurses. Health policy and advocacy. [em linha] www.rehabnurse.org (acedido em 12 de maio 2011)
 
-Bednar, D. Developing clinical guidelines: an interview with Ada Jacox. ANNA Journal 20(2), 121-126
+Bednar, D. Developing clinical guidelines: an interview with [nome]. [nome] 20(2), 121-126
 
 Duchene, P. M (2003). Gestão da Qualidade Total e Avaliação de Resultados, In Hoeman, S. - Enfermagem de reabilitação: aplicação e processo. Editora Lusociencia. Loures, p. 97-109 e p.765-769. ISBN 972-8383-13-4.
 
@@ -328,7 +330,7 @@ Royal College of Nursing (2009). Role of the reabilitation nurse: RCN guidance. 
 
 (6) Artigo 2.º da [Lei n.º 38/2004](https://diariodarepublica.pt/dr/detalhe/lei/38-2004-480708), de 18 de agosto - Regime Jurídico da Prevenção, Habilitação, Reabilitação e Participação da Pessoa com Deficiência
 
-(7) Bednar, D. Developing clinical guidelines: an interview with Ada Jacox, ANNA Journal 20(2), 121-126
+(7) Bednar, D. Developing clinical guidelines: an interview with [nome], [nome] 20(2), 121-126
 
 (8) Grimshaw, J; Russel, I - Achieving health gain through clinical guidelines. Developing scientifically valid guidelines. Quality in health care 2, 243-248
 

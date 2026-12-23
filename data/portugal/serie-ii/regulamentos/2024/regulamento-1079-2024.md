@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,7 +272,7 @@ c) Que a(s) pessoa (s) requerente(s) do direito ao apoio resida(m) e se encontre
 
 d) Que a criança resida efetivamente com a(s) pessoa(s) requerente(s);
 
-e) Que a pessoa requerente não tenha, à data da candidatura, quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+e) Que a pessoa requerente não tenha, à data da candidatura, quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 f) Que a pessoa requerente não tenha, à data da candidatura, quaisquer dívidas para com a Autoridade Tributária e a Segurança Social.
 
@@ -296,7 +298,7 @@ f) Declaração de Não Dívida à Autoridade Tributária;
 
 g) Declaração de Não Dívida à Segurança Social;
 
-h) Declaração, sob compromisso de honra, em como não possui qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+h) Declaração, sob compromisso de honra, em como não possui qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 i) Cópia da certidão de nascimento ou documento comprovativo do registo da criança;
 
@@ -392,7 +394,7 @@ c) Sejam apresentados todos os documentos solicitados para comprovar a situaçã
 
 d) Que a(s) pessoa(s) requerente(s) do presente apoio resida(m) e se encontre(m) recenseada(s) no concelho da Nazaré, no mínimo há 2 (dois) anos contínuos;
 
-e) Que a pessoa requerente declare, sob compromisso de honra, não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+e) Que a pessoa requerente declare, sob compromisso de honra, não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 f) Que a pessoa requerente não tenha à data da candidatura quaisquer dívidas para com a Autoridade Tributária e para com a Segurança Social.
 
@@ -430,7 +432,7 @@ e) Declaração de Não Dívida à Autoridade Tributária;
 
 f) Declaração de Não Dívida à Segurança Social;
 
-g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 2 - Após entrada e registo do pedido em sistema interno, a pessoa requerente será notificada pelos serviços técnicos do Gabinete de Ação Social, para a instrução do processo de estudo de avaliação socioeconómica.
 
@@ -493,7 +495,7 @@ a) O agregado familiar ter um rendimento per capita igual ou inferior a 50 % do 
 
 b) Que a(s) pessoa (s) requerente(s) do presente apoio resida(m) e se encontre recenseada(s) no concelho da Nazaré, no mínimo há 2 (dois) anos contínuos;
 
-c) Que a(s) pessoa (s) requerente do apoio declare, sob compromisso de honra, não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+c) Que a(s) pessoa (s) requerente do apoio declare, sob compromisso de honra, não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 d) Que a pessoa requerente não tenha, à data da candidatura, quaisquer dívidas para com a Autoridade Tributária e a Segurança Social;
 
@@ -519,7 +521,7 @@ e) Declaração de Não Dívida à Autoridade Tributária;
 
 f) Declaração de Não Dívida à Segurança Social;
 
-g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 2 - Após entrada e registo do pedido em sistema interno, a pessoa requerente será notificada pelos serviços técnicos do Gabinete de Ação Social, para a instrução do processo de estudo de avaliação socioeconómica.
 
@@ -545,7 +547,7 @@ b) Outros documentos que sejam solicitados e que comprovem a necessidade de atri
 
 2 - Os documentos comprovativos da realização de despesa mencionados no número anterior, devem ser apresentados no GAS, no prazo máximo de 10 dias úteis, desde a data de atribuição do valor.
 
-### CAPÍTULO V — ATRIBUIÇÃO DE PRESTAÇÃO PECUNIÁRIA DE CARÁTER EVENTUAL NO ÂMBITO DO SERVIÇO DE ATENDIMENTO DE ACOMPANHAMENTO SOCIAL DO MUNICÍPIO DA NAZARÉ - SAAS NAZARÉ
+### CAPÍTULO V — ATRIBUIÇÃO DE PRESTAÇÃO PECUNIÁRIA DE CARÁTER EVENTUAL NO ÂMBITO DO SERVIÇO DE ATENDIMENTO DE ACOMPANHAMENTO SOCIAL DO MUNICÍPIO DA NAZARÉ - [nome]
 
 ###### Artigo 27.º — Objeto
 
@@ -581,9 +583,9 @@ e) As pessoas detentoras de Número de Identificação da Segurança Social - NI
 
 ###### Artigo 30.º — Formalização do pedido
 
-O pedido deve ser apresentado no Serviço de Atendimento e Acompanhamento Social do Município da Nazaré, adiante designado por SAAS Nazaré, mediante:
+O pedido deve ser apresentado no Serviço de Atendimento e Acompanhamento Social do Município da Nazaré, adiante designado por SAAS [nome], mediante:
 
-a) Agendamento de atendimento com a Equipa Técnica do SAAS Nazaré;
+a) Agendamento de atendimento com a Equipa Técnica do SAAS [nome];
 
 b) Apresentação de dados pessoais e da composição do agregado familiar.
 
@@ -609,7 +611,7 @@ h) Declaração sob compromisso de honra em como a pessoa requerente não benefi
 
 i) Declaração de Consentimento RGPD - a disponibilizar pelos Serviços.
 
-2 - O SAAS Nazaré reserva-se o direito de solicitar outros documentos e/ou elementos complementares que julgue necessários, para uma melhor avaliação do pedido de apoio económico/social apresentado.
+2 - O SAAS [nome] reserva-se o direito de solicitar outros documentos e/ou elementos complementares que julgue necessários, para uma melhor avaliação do pedido de apoio económico/social apresentado.
 
 ###### Artigo 32.º — Condições de atribuição
 
@@ -639,19 +641,19 @@ c) Apresentar comprovativo das despesas para as quais o apoio foi concedido.
 
 ###### Artigo 33.º — Processo e análise dos pedidos
 
-1 - O processo e análise dos pedidos de apoio económico é da competência dos/as técnicos/as afetos/as ao SAAS Nazaré.
+1 - O processo e análise dos pedidos de apoio económico é da competência dos/as técnicos/as afetos/as ao SAAS [nome].
 
-2 - Os/as técnicos/as afetos/as ao SAAS Nazaré podem, sempre que se considerar necessário, realizar todas as diligências que necessárias se tornem para a avaliação e confirmação da situação, designadamente, entrevistas, visitas domiciliárias, bem como, consulta a outras entidades.
+2 - Os/as técnicos/as afetos/as ao SAAS [nome] podem, sempre que se considerar necessário, realizar todas as diligências que necessárias se tornem para a avaliação e confirmação da situação, designadamente, entrevistas, visitas domiciliárias, bem como, consulta a outras entidades.
 
 ###### Artigo 34.º — Coordenação técnica
 
-Compete ao/à Coordenador/a do SAAS Nazaré proceder à análise do processo familiar e emitir parecer sobre a proposta de apoio económico, desde que seja efetuado o respetivo cabimento orçamental.
+Compete ao/à Coordenador/a do SAAS [nome] proceder à análise do processo familiar e emitir parecer sobre a proposta de apoio económico, desde que seja efetuado o respetivo cabimento orçamental.
 
 ###### Artigo 35.º — Apoio económico e decisão do pedido
 
-1 - O/a técnico/a do SAAS Nazaré é o/a responsável pela correta instrução do Processo Familiar, procedendo à caracterização individual e familiar, à elaboração do diagnóstico social e à elaboração da proposta que fundamente a necessidade de atribuição do apoio económico.
+1 - O/a técnico/a do SAAS [nome] é o/a responsável pela correta instrução do Processo Familiar, procedendo à caracterização individual e familiar, à elaboração do diagnóstico social e à elaboração da proposta que fundamente a necessidade de atribuição do apoio económico.
 
-2 - A proposta a que se refere o número anterior é enviada para o/a Coordenador/a do SAAS Nazaré, para emissão de parecer a submeter ao/a Presidente de Câmara Municipal ou Vereador/a com competências delegadas, para decisão.
+2 - A proposta a que se refere o número anterior é enviada para o/a Coordenador/a do SAAS [nome], para emissão de parecer a submeter ao/a Presidente de Câmara Municipal ou Vereador/a com competências delegadas, para decisão.
 
 3 - A decisão é comunicada à pessoa requerente nos prazos e pelas formas previstas na lei.
 
@@ -721,7 +723,7 @@ a) Que a pessoa e/ou o agregado familiar possua um rendimento per capita igual o
 
 b) Que a pessoa requerente do presente apoio resida efetivamente no Concelho da Nazaré, no mínimo há 1 (um) ano contínuo, situação que deverá ser devidamente comprovada;
 
-c) Que a pessoa requerente não possua, à data da candidatura, quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+c) Que a pessoa requerente não possua, à data da candidatura, quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 d) Que a pessoa não tenha, à data da candidatura, quaisquer dívidas para com a Autoridade Tributária e Segurança Social;
 
@@ -749,7 +751,7 @@ e) Declaração de Não Dívida à Autoridade Tributária;
 
 f) Declaração de Não Dívida à Segurança Social;
 
-g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Empresa Municipal “Nazaré Qualifica”;
+g) Declaração, sob compromisso de honra, em que declare não possuir qualquer dívida à Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal “[nome]”;
 
 2 - Após entrada e registo do pedido em sistema interno, a pessoa requerente será notificada pelos serviços técnicos do Gabinete de Ação Social, para a instrução do processo de estudo de avaliação socioeconómica.
 
@@ -801,7 +803,7 @@ b) grau de emergência e risco associado à situação;
 
 c) encaminhamento feito por outros serviços do Município;
 
-d) encaminhamento feito por entidades parceiras do CLAS Nazaré.
+d) encaminhamento feito por entidades parceiras do CLAS [nome].
 
 3 - A pessoa requerente, que seja colocada em lista de espera por ausência de disponibilidade de técnico/a, deve ser informada do tempo estimado para o início do apoio e de respostas alternativas existentes.
 

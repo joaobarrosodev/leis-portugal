@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1139/2000 - AP. - Por deliberação do conselho de administra
 
 Promovidos, precedidos de concurso, no lugar de assistente principal, ramo de laboratório, da carreira de técnico superior de saúde, do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação do novo lugar:
 
-Carlos Alberto Palmeira de Sousa.
+[nome].
 
-Rui Manuel de Medeiros Melo Silva.
+[nome].
 
-Maria Clara de Melo Oliveira - promovida, precedida de concurso, no lugar de cozinheira principal, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovida, precedida de concurso, no lugar de cozinheira principal, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Delegação de competências do conselho de gestão na administradora dos Serviços de Ação Social
 
-Considerando nomeação da Licenciada Cláudia Andreia da Cunha Belém Toneca, como Administradora dos Serviços de Ação Social do Instituto Politécnico de Leiria (Politécnico de Leiria) e, consequentemente:
+Considerando nomeação da Licenciada [nome], como Administradora dos Serviços de Ação Social do Instituto Politécnico de Leiria (Politécnico de Leiria) e, consequentemente:
 
 A caducidade da anterior delegação de competências operada por força da mudança do titular do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA);
 
@@ -126,7 +128,7 @@ As normas constantes dos artigos 44.º a 50.º do CPA,
 
 O Conselho de Gestão do Politécnico de Leiria, reunido em 13 de abril de 2023, delibera:
 
-1 - Delegar na Administradora dos Serviços de Ação Social, Cláudia Andreia da Cunha Belém Toneca, as seguintes competências:
+1 - Delegar na Administradora dos Serviços de Ação Social, [nome], as seguintes competências:
 
 1.1 - No âmbito da gestão patrimonial:
 

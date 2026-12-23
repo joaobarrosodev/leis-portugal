@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 No Aviso n.º 16423/2025/02, publicado em 3 de julho de 2025, retifica-se o nome do diretor do Agrupamento de Escolas Cego do Maio:
 
-Onde se lê «Arlindo Fernando Ferreira Pereira» deve ler-se «Arlindo Fernando Pereira Ferreira».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de julho de 2025. - A Presidente do Conselho Geral, Mónica da Conceição dos Santos Nunes Marques.
 

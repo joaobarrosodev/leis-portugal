@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1543/2002 - AP. - Por deliberação do conselho de administração deste Centro de 14 de Maio de 2002:
 
-Maria Margarida Paiva Cardoso Teixeira Pimparel - assistente hospitalar de oncologia médica do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de dedicação exclusiva de quarenta e duas horas, a partir de 1 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - assistente hospitalar de oncologia médica do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de dedicação exclusiva de quarenta e duas horas, a partir de 1 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Junho de 2002. - O Administrador-Delegado, Carlos Manuel Gregório dos Santos.

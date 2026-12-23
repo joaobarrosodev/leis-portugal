@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,17 +106,17 @@ Aprovar a Abertura do procedimento de Ajuste Directo ao abrigo dos n.º 2 do art
 
 Aprovar a seguinte lista de empresas a convidar:
 
-A. Baptista de Almeida, Lda.
+[nome], Lda.
 
-Ramos Catarino, S. A.
+[nome], S. A.
 
 Casais - Engenharia e Construções, S. A.
 
 Lena - Construções Atlântico, S. A.
 
-Construções Soares da Costa, S. A.
+Construções [nome], S. A.
 
-Teixeira Duarte, Engenharia e Construções, S. A.
+[nome], Engenharia e Construções, S. A.
 
 Eusébio & Filhos, S. A.
 
@@ -124,7 +126,7 @@ MRG - Engenharia e Construção, S. A.
 
 Conduril, Construções Duriense, S. A.
 
-JFS - João Fernandes Silva, S. A.
+JFS - [nome], S. A.
 
 Coimbra, 02 de Dezembro de 2009. - O Presidente da Câmara Municipal, Dr. Carlos Manuel de Sousa Encarnação.
 

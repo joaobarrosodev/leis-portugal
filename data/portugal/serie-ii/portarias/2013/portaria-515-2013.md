@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1740251:por
 title: Portaria n.º 515/2013
 short_title: null
-summary: Passagem à situação de reforma do MGEN PILAV RES-QPfe 019772-G, Vítor Fernando Anacleto Valério Fragoso
+summary: Passagem à situação de reforma do MGEN PILAV RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais PILAV
 
-MGEN PILAV RES-QPfe 019772-G, Vítor Fernando Anacleto Valério Fragoso - MOB.
+MGEN PILAV RES-QPfe [número], [nome] - MOB.
 
 Conta esta situação desde 19 de junho de 2013.
 

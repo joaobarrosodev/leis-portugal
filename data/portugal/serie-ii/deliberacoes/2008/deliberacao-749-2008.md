@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2122683:por
 title: Deliberação n.º 749/2008
 short_title: null
-summary: Nomeação de Maria da Conceição Ferreira da Silva Ponte como enfermeira especialista de saúde materna e obstétrica
-  do quadro de pessoal da Maternidade do Dr. Alfredo da Costa
+summary: Nomeação de [nome] como enfermeira especialista de saúde materna e obstétrica do quadro de pessoal da Maternidade
+  do Dr. Alfredo da Costa
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Concurso interno geral de acesso para a categoria de enfermeiro especialista de 
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 21 de Fevereiro de 2008:
 
-Maria da Conceição Ferreira da Silva Ponte, Enfermeira Graduada, escalão 5 - índice 180 do NSR, com nomeação definitiva do quadro de pessoal da Sub-Região de Saúde de Setúbal, Centro de Saúde da Quinta da Lomba - Barreiro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 4 - índice 190 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, com produção de efeitos à data da aceitação.
+[nome], Enfermeira Graduada, escalão 5 - índice 180 do NSR, com nomeação definitiva do quadro de pessoal da Sub-Região de Saúde de Setúbal, Centro de Saúde da Quinta da Lomba - Barreiro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 4 - índice 190 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, com produção de efeitos à data da aceitação.
 
 27 de Fevereiro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1145074604:por
 title: Regulamento n.º 862/2026
 short_title: null
-summary: Regulamento do Polidesportivo da Mata da Madre de Deus.
+summary: Regulamento do Polidesportivo da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Regulamento n.º 862/2026
 
-Regulamento do Polidesportivo da Mata da Madre de Deus
+Regulamento do Polidesportivo da [nome]
 
 Preâmbulo
 
 A prática de atividades desportivas e de lazer constitui um importante fator de equilíbrio, bem-estar e desenvolvimento da sociedade, com inegáveis benefícios para a saúde da população.
 
-O Polidesportivo da Mata da Madre de Deus constitui património da Câmara Municipal de Lisboa, sob gestão da Junta de Freguesia do Beato ao abrigo do Auto de efetivação da transferência de competência n.º 1/JFBEA/2014, e visa promover e apoiar a prática de atividade física regular organizada pela autarquia, mas também pelas entidades aqui sediadas, nomeadamente o Movimento Associativo, escolas e/ou outras entidades que tenham intervenção na atividade e no desenvolvimento desportivo na freguesia.
+O Polidesportivo da [nome] constitui património da Câmara Municipal de Lisboa, sob gestão da Junta de Freguesia do Beato ao abrigo do Auto de efetivação da transferência de competência n.º 1/JFBEA/2014, e visa promover e apoiar a prática de atividade física regular organizada pela autarquia, mas também pelas entidades aqui sediadas, nomeadamente o Movimento Associativo, escolas e/ou outras entidades que tenham intervenção na atividade e no desenvolvimento desportivo na freguesia.
 
 O funcionamento do Polidesportivo deve respeitar as considerações descritas no [Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho, na redação em vigor, sobre as instalações desportivas abertas ao público.
 
@@ -118,7 +120,7 @@ Pela importância que o funcionamento do Polidesportivo assume na divulgação e
 
 Pretende-se, ainda, estipular de forma clara e objetiva, quais os tipos de utilização que este espaço desportivo pode ter, bem como definir regras de utilização e de cedência do mesmo a entidades terceiras, criando um sistema que se visa igualitário e que conferirá preferência ao desenvolvimento da prática desportiva, em detrimento, de outros tipos de usos.
 
-Assim, cabe ao Executivo da Junta de Freguesia, em colaboração com outras entidades, promover, estimular, orientar e apoiar as atividades desportivas e de lazer, pelo que se impõe estabelecer normas referentes à gestão, utilização e funcionamento das instalações do Polidesportivo da Mata da Madre de Deus, situado no Largo da Madre de Deus, garantindo uma correta gestão e manutenção deste equipamento de interesse público.
+Assim, cabe ao Executivo da Junta de Freguesia, em colaboração com outras entidades, promover, estimular, orientar e apoiar as atividades desportivas e de lazer, pelo que se impõe estabelecer normas referentes à gestão, utilização e funcionamento das instalações do Polidesportivo da [nome], situado no Largo da Madre de Deus, garantindo uma correta gestão e manutenção deste equipamento de interesse público.
 
 ### CAPÍTULO I — INSTALAÇÕES DESPORTIVAS
 
@@ -126,9 +128,9 @@ Assim, cabe ao Executivo da Junta de Freguesia, em colaboração com outras enti
 
 1 - Entende-se por instalação desportiva o espaço edificado ou conjunto de espaços resultantes de construção fixa e permanente, organizados para a prática de atividades desportivas, que incluem as áreas de prática e anexas para os serviços de apoio e instalações complementares.
 
-2 - O Polidesportivo da Mata da Madre de Deus é uma infraestrutura aberta com cobertura, vocacionada para a realização de atividades desportivas e que é adaptado, recorrentemente, para o desenvolvimento de atividades culturais, sociais, recreativas e/ou de lazer.
+2 - O Polidesportivo da [nome] é uma infraestrutura aberta com cobertura, vocacionada para a realização de atividades desportivas e que é adaptado, recorrentemente, para o desenvolvimento de atividades culturais, sociais, recreativas e/ou de lazer.
 
-3 - São parte integrante do Polidesportivo da Mata da Madre de Deus, todas as edificações atuais e futuras, destinadas à realização das atividades descritas no n.º 1 do presente artigo, nomeadamente:
+3 - São parte integrante do Polidesportivo da [nome], todas as edificações atuais e futuras, destinadas à realização das atividades descritas no n.º 1 do presente artigo, nomeadamente:
 
 a) Campo com piso sintético (17,50 m de comprimento/38,00 m de largura);
 
@@ -140,13 +142,13 @@ d) Instalações de Apoio.
 
 ###### Artigo 2.º — Gestão, Administração e Manutenção
 
-1 - Ao abrigo do Auto de efetivação da transferência de competência n.º 1/JFBEA/2014, e nos termos da alínea j) do artigo 12.º da [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro, é competência própria desta Junta de Freguesia gerir, conservar e reparar equipamentos desportivos de âmbito local, designadamente, o Polidesportivo da Mata da Madre de Deus.
+1 - Ao abrigo do Auto de efetivação da transferência de competência n.º 1/JFBEA/2014, e nos termos da alínea j) do artigo 12.º da [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro, é competência própria desta Junta de Freguesia gerir, conservar e reparar equipamentos desportivos de âmbito local, designadamente, o Polidesportivo da [nome].
 
 2 - A Junta de Freguesia tem a responsabilidade da abertura e fecho das instalações, limpeza das mesmas, controlo do seu funcionamento e de fazer cumprir as regras de utilização do Polidesportivo (anexo).
 
 ###### Artigo 3.º — Horário de Funcionamento
 
-1 - O Polidesportivo da Mata da Madre de Deus poderá ser utilizado todos os dias (de segunda a domingo), de forma livre, no período compreendido entre as oito (08h00) e as vinte horas (20h00).
+1 - O Polidesportivo da [nome] poderá ser utilizado todos os dias (de segunda a domingo), de forma livre, no período compreendido entre as oito (08h00) e as vinte horas (20h00).
 
 2 - As marcações (regulares ou ocasionais) podem ser efetuadas no horário compreendido entre as oito (08h00) e as vinte e três horas (23h00).
 
@@ -154,7 +156,7 @@ d) Instalações de Apoio.
 
 ###### Artigo 4.º — Utilização e Cedência das Instalações
 
-1 - O Polidesportivo da Mata da Madre de Deus é uma instalação desportiva, para utilização da população em geral, bem como das seguintes entidades:
+1 - O Polidesportivo da [nome] é uma instalação desportiva, para utilização da população em geral, bem como das seguintes entidades:
 
 a) Escolas da Freguesia;
 
@@ -186,7 +188,7 @@ ii) A entidade utente regular poderá abdicar da ocupação do espaço que havia
 
 c) Utilização Ocasional, com marcações pontuais:
 
-i) Caso o objetivo seja uma utilização por parte de uma pessoa ou grupo restrito, é necessário proceder a uma marcação prévia (de acordo com o Regulamento de Taxas e Preços da Freguesia do Beato e respetiva Tabela de Preços do Polidesportivo da Mata da Madre de Deus).
+i) Caso o objetivo seja uma utilização por parte de uma pessoa ou grupo restrito, é necessário proceder a uma marcação prévia (de acordo com o Regulamento de Taxas e Preços da Freguesia do Beato e respetiva Tabela de Preços do Polidesportivo da [nome]).
 
 4 - Condições especiais para a Utilização Regular e para a Utilização Ocasional:
 
@@ -236,7 +238,7 @@ iv) O incumprimento no pagamento de tarifas;
 
 b) A desistência da utilização do espaço por parte da entidade ou pessoa requisitante deve ser comunicada à Junta assim que a mesma tenha esse conhecimento;
 
-c) A Junta de Freguesia reserva-se o direito de cancelar ou suspender quaisquer atividades agendadas por verificação de atos de incumprimento das normas de utilização do Polidesportivo da Mata da Madre de Deus;
+c) A Junta de Freguesia reserva-se o direito de cancelar ou suspender quaisquer atividades agendadas por verificação de atos de incumprimento das normas de utilização do Polidesportivo da [nome];
 
 d) O cancelamento nos termos referidos acima (em a. e b. do ponto 4) não dá direito a qualquer indemnização.
 
@@ -294,7 +296,7 @@ h) Utilizar os materiais e equipamentos unicamente para os fins a que se destina
 
 i) Proceder ao pagamento de taxas, quando devidas e respeitar e cumprir o procedimento de reserva para utilização do espaço;
 
-2 - As entidades que utilizem o Polidesportivo da Mata da Madre de Deus, para a realização das suas iniciativas, são responsáveis por garantir o policiamento, o seguro de acidentes pessoais ou outro tipo de seguro necessário, bem como licenças, autorizações, certidões ou outro tipo de documentação obrigatória.
+2 - As entidades que utilizem o Polidesportivo da [nome], para a realização das suas iniciativas, são responsáveis por garantir o policiamento, o seguro de acidentes pessoais ou outro tipo de seguro necessário, bem como licenças, autorizações, certidões ou outro tipo de documentação obrigatória.
 
 3 - Os utilizadores do Polidesportivo são civilmente responsáveis por quaisquer danos causados no interior do mesmo, nomeadamente, a atletas (acidentes pessoais), a materiais e equipamentos, aquando da utilização do Polidesportivo e/ou quando os mesmos resultem do seu uso indevido ou da sequência de conduta imprópria.
 
@@ -326,7 +328,7 @@ i) Proceder ao pagamento de taxas, quando devidas e respeitar e cumprir o proced
 
 ###### Artigo 9.º — Proibições
 
-No Polidesportivo da Mata da Madre de Deus não é permitido:
+No Polidesportivo da [nome] não é permitido:
 
 1) O uso de calçado inapropriado no espaço destinado à prática desportiva;
 
@@ -376,7 +378,7 @@ No Polidesportivo da Mata da Madre de Deus não é permitido:
 
 ###### Artigo 11.º — Casos omissos e outras disposições
 
-1 - A utilização do Polidesportivo da Mata da Madre de Deus pressupõe o conhecimento integral e a aceitação do conjunto de normas apresentadas no presente Regulamento.
+1 - A utilização do Polidesportivo da [nome] pressupõe o conhecimento integral e a aceitação do conjunto de normas apresentadas no presente Regulamento.
 
 2 - Os casos omissos, bem como, as dúvidas suscitadas na interpretação das presentes normas, serão resolvidas pelo Executivo da Junta de Freguesia, sem prejuízo das disposições legais em vigor.
 
@@ -394,9 +396,9 @@ Aprovado em Sessão Ordinária da Assembleia de Freguesia do Beato e sua reuniã
 
 2 de junho de 2026. - O Presidente da Freguesia de Beato, Silvino Esteves Correia.
 
-## ANEXO — Regras de Utilização do Polidesportivo da Mata da Madre de Deus
+## ANEXO — Regras de Utilização do Polidesportivo da [nome]
 
-1 - No Polidesportivo da Mata da Madre de Deus não é permitido:
+1 - No Polidesportivo da [nome] não é permitido:
 
 a) O uso de calçado inapropriado no espaço destinado à prática desportiva;
 
@@ -456,7 +458,7 @@ h) Utilizar os materiais e equipamentos unicamente para os fins a que se destina
 
 i) Proceder ao pagamento de taxas, quando devidas e respeitar e cumprir o procedimento de reserva para utilização do espaço;
 
-j) As entidades que utilizem o Polidesportivo da Mata da Madre de Deus, para a realização das suas iniciativas, são responsáveis por garantir o policiamento, o seguro de acidentes pessoais ou outro tipo de seguro necessário, bem como licenças, autorizações, certidões ou outro tipo de documentação obrigatória.
+j) As entidades que utilizem o Polidesportivo da [nome], para a realização das suas iniciativas, são responsáveis por garantir o policiamento, o seguro de acidentes pessoais ou outro tipo de seguro necessário, bem como licenças, autorizações, certidões ou outro tipo de documentação obrigatória.
 
 k) Os utilizadores do Polidesportivo são civilmente responsáveis por quaisquer danos causados no interior do mesmo, nomeadamente, a atletas (acidentes pessoais), a materiais e equipamentos, aquando da utilização do Polidesportivo e/ou quando os mesmos resultem do seu uso indevido ou da sequência de conduta imprópria.
 
@@ -468,6 +470,6 @@ b) É permitida a utilização individual das instalações desde que tal não p
 
 c) A utilização coletiva das instalações só é permitida desde que os utentes estejam acompanhados por pessoa responsável, reconhecida pela entidade requisitante.
 
-6 - A cedência de instalações implica a aceitação pelos utilizadores das disposições do Regulamento Interno do Polidesportivo da Mata da Madre de Deus.
+6 - A cedência de instalações implica a aceitação pelos utilizadores das disposições do Regulamento Interno do Polidesportivo da [nome].
 
 320008925

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 3755/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Outubro de 2005, foi ratificada a renovação do contrato de trabalho a termo certo ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes enfermeiros e às datas indicadas:
 
-Hermínia Galvan Romero - 26 de Julho de 2005.
+[nome] - 26 de Julho de 2005.
 
-Maria Angeles Luque Madueno - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Vanda Isabel Moreirinha Zacarias - 24 de Setembro de 2005.
+[nome] - 24 de Setembro de 2005.
 
 27 de Outubro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

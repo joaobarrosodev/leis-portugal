@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 213/2002 - AP. - Por deliberação de 24 de Maio de 2001 do c
 
 Cessação dos contratos de trabalho a termo certo em 31 de Maio de 2001, dos assistentes administrativos:
 
-Maria Manuela Robalo Cavaca Marcos, Célia Maria Gomes Rodrigues, Alexandra Isabel Freitas Baptista da Silva Gatões, Clara Isabel Pereira Pinto e Pedro Maria Almeida Rainha de Oliveira Simões, por nomeação provisória, precedida de concurso externo de ingresso para assistentes administrativos, da carreira de assistente administrativo, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Junho de 2001, ao abrigo da alínea a), do n.º 2, do artigo 128.º do Código do Procedimento Administrativo. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], por nomeação provisória, precedida de concurso externo de ingresso para assistentes administrativos, da carreira de assistente administrativo, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Junho de 2001, ao abrigo da alínea a), do n.º 2, do artigo 128.º do Código do Procedimento Administrativo. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Dezembro de 2001. - A Presidente, Maria da Luz Vaz Patto.

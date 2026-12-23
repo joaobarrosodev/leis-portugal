@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 205/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Fevereiro de 2002:
 
-Dr. Pedro Manuel de Pinho de Gouveia e Melo, juiz conselheiro, jubilado - nomeado, em comissão de serviço e pelo período, renovável, de um ano, nos termos do artigo 3.º da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março, aplicável por força do artigo 13.º do ETAF em vigor, para exercer funções no pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo, com vista à eliminação de pendências acumuladas.
+Dr. [nome], juiz conselheiro, jubilado - nomeado, em comissão de serviço e pelo período, renovável, de um ano, nos termos do artigo 3.º da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março, aplicável por força do artigo 13.º do ETAF em vigor, para exercer funções no pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo, com vista à eliminação de pendências acumuladas.
 
 26 de Fevereiro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

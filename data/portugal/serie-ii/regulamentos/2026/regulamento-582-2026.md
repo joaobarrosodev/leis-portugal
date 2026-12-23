@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1233,7 +1235,7 @@ B) Contrato de Bolsa de Iniciação à Investigação/Investigação/Investigaç
 
 Entre:
 
-Primeiro: Universidade do Porto, fundação pública com regime de direito privado, pessoa coletiva com o NIPC 501413197 e o NISS 20008871411, através da sua unidade orgânica, da Universidade do Porto, com autonomia administrativa, com sede em (morada), com o NIPC ___, representada neste ato por Professor/a Doutor/a ___, na qualidade de Diretor/a da UO, adiante designada por “Primeiro Outorgante”,
+Primeiro: Universidade do Porto, fundação pública com regime de direito privado, pessoa coletiva com o NIPC 501413197 e o NISS [número], através da sua unidade orgânica, da Universidade do Porto, com autonomia administrativa, com sede em (morada), com o NIPC ___, representada neste ato por Professor/a Doutor/a ___, na qualidade de Diretor/a da UO, adiante designada por “Primeiro Outorgante”,
 
 Segundo: Nome completo, portador/a do cartão de cidadão/passaporte n.º ___, do n.º de contribuinte ___ e beneficiário/a da Segurança Social n.º ___, residente na ___ (morada), adiante designado por “Segundo Outorgante”,
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 106/2014
 
-1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra, em reunião de 16 de janeiro de 2014, delibera delegar na Comissão de Gestão do Instituto de Investigação Aplicada do IPC, ora constituída, composta pelo diretor do Instituto de Investigação Aplicada Prof. Doutor Carlos José Dias Pereira, pela Prof.ª Doutora Célia Maria Dias Ferreira e pela técnica superior Dr.ª Marisa Isabel Roseiro Pimentel, a competência para gerir o orçamento atribuído ao Instituto de Investigação Aplicada, com as mesmas competências que estão atribuídas aos conselhos administrativos das escolas para a gestão dos seus orçamentos.
+1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra, em reunião de 16 de janeiro de 2014, delibera delegar na Comissão de Gestão do Instituto de Investigação Aplicada do IPC, ora constituída, composta pelo diretor do Instituto de Investigação Aplicada Prof. [nome], pela Prof.ª [nome] e pela técnica superior Dr.ª [nome], a competência para gerir o orçamento atribuído ao Instituto de Investigação Aplicada, com as mesmas competências que estão atribuídas aos conselhos administrativos das escolas para a gestão dos seus orçamentos.
 
 2 - O Conselho de Gestão do IPC delega, ainda, em cada um dos membros da Comissão de Gestão, a competência para autorização de despesas, no âmbito do orçamento atribuído ao Instituto de Investigação Aplicada, até ao montante máximo de (euro) 5000.
 

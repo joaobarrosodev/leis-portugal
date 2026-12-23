@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 83, de 29 de abril de 2026, o [Aviso n.º 9847/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/9847-2026-1095232869), retifica-se o seguinte:
 
-Nelson Gonçalves Miguel Soares - onde se lê grupo «420» deve ler-se «430»;
+[nome] - onde se lê grupo «420» deve ler-se «430»;
 
-Sofia Adelaide Pereira Monteiro - onde se lê grupo «420» deve ler-se «430».
+[nome] - onde se lê grupo «420» deve ler-se «430».
 
 8 de junho de 2026. - O Diretor, Francisco Manuel Mateus Domingos Conde Soares.
 

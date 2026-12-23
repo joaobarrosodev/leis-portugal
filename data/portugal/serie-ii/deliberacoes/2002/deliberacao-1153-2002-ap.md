@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1153/2002 - AP. - Por deliberação de 2 de Maio de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Eunice Cristina Lopes Bergeron e Abreu Duarte Ferreira, assistente administrativa do quadro de pessoal dos Serviços Centrais desta Sub-Região - autorizada a reclassificação, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de técnica superior de 2.ª classe, para o mesmo quadro.
+[nome], assistente administrativa do quadro de pessoal dos Serviços Centrais desta Sub-Região - autorizada a reclassificação, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de técnica superior de 2.ª classe, para o mesmo quadro.
 
 15 de Maio de 2002. - O Coordenador, João Alberto Martins Sobral.

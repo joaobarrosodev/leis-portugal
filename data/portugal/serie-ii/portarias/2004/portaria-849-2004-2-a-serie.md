@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Portaria n.º 849/2004 (2.ª série). - Nos termos do n.º 1 do artigo 145.º do
 
 A acção dos oficiais de ligação tem um papel de decisiva importância na luta contra o crime organizado de natureza transnacional.
 
-O inspector-chefe, licenciado Manuel do Nascimento Pimentel, foi nomeado oficial de ligação da Polícia Judiciária na República de Cabo Verde através de portaria de 6 de Março de 2001.
+O inspector-chefe, licenciado [nome], foi nomeado oficial de ligação da Polícia Judiciária na República de Cabo Verde através de portaria de 6 de Março de 2001.
 
 Decorre do preceituado no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, que é permitida a prorrogação da comissão de serviço do referido oficial de ligação, havendo para o efeito a considerar que o mesmo adquiriu uma formação específica que o habilita a elevados níveis de desempenho, tendo assumido também uma atitude altamente profissional no exercício das suas funções.
 
-Assim, mandam as Ministras dos Negócios Estrangeiros e das Comunidades Portuguesas e da Justiça que, ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, seja prorrogada até 31 de Julho de 2004 a comissão de serviço do inspector-chefe, licenciado Manuel do Nascimento Pimentel, como oficial de ligação da Polícia Judiciária na República de Cabo Verde.
+Assim, mandam as Ministras dos Negócios Estrangeiros e das Comunidades Portuguesas e da Justiça que, ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, seja prorrogada até 31 de Julho de 2004 a comissão de serviço do inspector-chefe, licenciado [nome], como oficial de ligação da Polícia Judiciária na República de Cabo Verde.
 
 16 de Julho de 2004. - A Ministra dos Negócios Estrangeiros e das Comunidades Portuguesas, Maria Teresa Pinto Basto Gouveia. - A Ministra da Justiça, Maria Celeste Ferreira Lopes Cardona.

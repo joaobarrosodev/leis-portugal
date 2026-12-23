@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3064/2009
 
-Por ter saído com inexactidão o despacho n.º 26 506/2009, publicado no Diário da República, 2.ª série, n.º 236, de 7 de Dezembro de 2009, rectifica-se que onde se lê «foi indigitada para o exercício das funções de Professor Bibliotecário da Escola EB1 de Dume, a docente Maria Cândida Machado Sousa Antunes (Grupo 300)» deve ler-se «foi nomeada para o exercício das funções de professor bibliotecário da Escola EB1 de Dume a docente Maria Cândida Machado Sousa Antunes, do grupo 300».
+Por ter saído com inexactidão o despacho n.º 26 506/2009, publicado no Diário da República, 2.ª série, n.º 236, de 7 de Dezembro de 2009, rectifica-se que onde se lê «foi indigitada para o exercício das funções de Professor Bibliotecário da Escola EB1 de Dume, a docente [nome] (Grupo 300)» deve ler-se «foi nomeada para o exercício das funções de professor bibliotecário da Escola EB1 de Dume a docente [nome], do grupo 300».
 
 15 de Dezembro de 2009. - O Director, José Costa Guimarães Antunes.
 

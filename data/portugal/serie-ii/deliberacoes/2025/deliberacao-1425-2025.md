@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -299,7 +301,7 @@ Os fabricantes devem dispor de sistemas adequados de rastreabilidade e recolha d
 
 1 - Sem prejuízo da aplicação do disposto no artigo 60.º e no n.º 5 do artigo 202.º, ambos do [Decreto-Lei n.º 176/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387), de 30 de agosto, na sua redação atual, as atividades de produção industrial, nomeadamente de transferência da substância ativa ou gás medicinal de uma cisterna dedicada ao transporte de um gás medicinal para as instalações onde se realiza o enchimento, ou diretamente para os tanques afetos a outros estabelecimentos, são exercidas sob a responsabilidade técnica do diretor técnico do fabricante.
 
-2 - As funções de diretor técnico do fabricante são assumidas por farmacêutico especialista em indústria farmacêutica, inscrito na Ordem dos Farmacêuticos e sujeito aos deveres resultantes do [Decreto-Lei n.º 288/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2001-607724), de 10 de novembro, na sua redação atual.
+2 - As funções de diretor técnico do fabricante são assumidas por farmacêutico especialista em indústria farmacêutica, inscrito na Ordem dos Farmacêuticos e sujeito aos deveres resultantes do [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2001-607724), de 10 de novembro, na sua redação atual.
 
 3 - O diretor técnico do fabricante é responsável:
 

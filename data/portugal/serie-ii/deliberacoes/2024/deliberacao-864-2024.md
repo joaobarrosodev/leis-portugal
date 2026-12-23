@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:870653225:por
 title: Deliberação n.º 864/2024
 short_title: null
-summary: Cessação do exercício de funções do licenciado Luís Filipe de Noronha e Távora no cargo de chefe da Divisão de Atendimento
-  da Agência Portuguesa do Ambiente, I. P. (APA, I. P.).
+summary: Cessação do exercício de funções do licenciado [nome] no cargo de chefe da Divisão de Atendimento da Agência Portuguesa
+  do Ambiente, I. P. (APA, I. P.).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Deliberação n.º 864/2024
 
-Cessação do exercício de funções do Licenciado Luís Filipe de Noronha e Távora no cargo de Chefe da Divisão de Atendimento da Agência Portuguesa do Ambiente, I. P. (APA, I. P.),
+Cessação do exercício de funções do Licenciado [nome] no cargo de Chefe da Divisão de Atendimento da Agência Portuguesa do Ambiente, I. P. (APA, I. P.),
 
-Considerando o pedido nesse sentido apresentado pelo dirigente em questão, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., delibera, nos termos do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, aceitar a cessação do exercício de funções dirigentes, pelo Licenciado Luís Filipe de Noronha e Távora, Chefe da Divisão de Atendimento da Agência Portuguesa do Ambiente, I. P., para o qual havia sido designado, em regime de comissão de serviço, pela Deliberação n.º 6873/2015, publicada no Diário da República, 2.ª série, n.º 118, de 19 de junho, renovada com efeitos a 8 de junho de 2024.
+Considerando o pedido nesse sentido apresentado pelo dirigente em questão, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., delibera, nos termos do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, aceitar a cessação do exercício de funções dirigentes, pelo Licenciado [nome], Chefe da Divisão de Atendimento da Agência Portuguesa do Ambiente, I. P., para o qual havia sido designado, em regime de comissão de serviço, pela Deliberação n.º 6873/2015, publicada no Diário da República, 2.ª série, n.º 118, de 19 de junho, renovada com efeitos a 8 de junho de 2024.
 
 O exercício de funções cessará a 30 de abril de 2024.
 

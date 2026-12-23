@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1019913950:por
 title: Deliberação n.º 74/2026
 short_title: null
-summary: Nomeia o licenciado Rui Pedro Patrão Carneiro, em regime de substituição, como diretor dos Serviços de Infraestruturas,
-  Comunicações e Operação (DICO), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas
-  de Informação (DSI), da AIMA, I. P.
+summary: Nomeia o licenciado [nome], em regime de substituição, como diretor dos Serviços de Infraestruturas, Comunicações
+  e Operação (DICO), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação
+  (DSI), da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 22 de dezembro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-1 - Proceder à nomeação do licenciado Rui Pedro Patrão Carneiro, em regime de substituição, como Diretor de Serviços de Infraestruturas, Comunicações e Operação (DICO), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação (DSI), da AIMA, IP.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor de Serviços de Infraestruturas, Comunicações e Operação (DICO), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação (DSI), da AIMA, IP.
 
 2 - O nomeado possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,12 +112,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 22 de dezembro de 202
 
 Nota curricular
 
-Rui Pedro Patrão Carneiro, nascido em [data], licenciado em Matemática/Informática pela Universidade da Beira Interior, possuindo pós-graduação em Sistemas e Tecnologias de Informação pela Universidade Independente e pós-graduação em Gestão e Estratégia Empresarial pelo ISLA - Instituto Superior de Línguas e Administração, tendo ainda frequentado a componente letiva do mestrado em Empreendedorismo e Gestão de PME.
-
-Desempenha funções na área das tecnologias de informação desde 1998. Desde março de 2025 exerce funções de Administrador de Sistemas na Agência para a Integração, Migrações e Asilo, I. P. (AIMA), com responsabilidades na gestão de aplicações, infraestruturas em cloud, monitorização de sistemas, apoio a processos de migração tecnológica e gestão de dados.
-
-Exerceu funções, entre abril de 1998 e março de 2025, no Instituto de Informática, I. P., da Segurança Social, como Administrador de Sistemas e Servidores Aplicacionais, tendo sido responsável pela administração e monitorização de plataformas críticas, automação de processos de deployment, gestão de ambientes containerizados e coordenação de equipas técnicas, assim como funções de docência universitária no Instituto Piaget em unidades curriculares da área das tecnologias de informação.
-
-Possui formação complementar nas áreas de segurança da informação, auditoria ISO 27001, ITIL e administração de sistemas.
+[…]
 
 319948656

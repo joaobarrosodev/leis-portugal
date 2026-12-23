@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Beneficiação da EN 13 - 1.º lanço, quilómetro 68,600 - quilómetro 70,475
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/07/174096000/0009700099.pdf)
 
-Indemnização autónoma Cardona Auto, Lda. - Rua de Monserrate, 393, rés-do-chão, 4900-355 Viana do Castelo
+Indemnização autónoma Cardona Auto, Lda. - Rua [morada], rés-do-chão, [morada] Viana do Castelo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/07/174096000/0009700099.pdf)
 

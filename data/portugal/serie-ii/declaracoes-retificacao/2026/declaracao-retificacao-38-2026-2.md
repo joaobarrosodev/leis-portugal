@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ No n.º 2 onde se lê:
 
 deve ler-se:
 
-«Ref.ª H - Candidatos com licenciatura em Gestão de Recursos Humanos (devendo a licenciatura enquadrar-se na área de educação e formação 345 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 1 (um) posto de trabalho;»
+«Ref.ª H - Candidatos com licenciatura em Gestão de Recursos Humanos (devendo a licenciatura enquadrar-se na área de educação e formação 345 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 1 (um) posto de trabalho;»
 
 No n.º 4 onde se lê:
 

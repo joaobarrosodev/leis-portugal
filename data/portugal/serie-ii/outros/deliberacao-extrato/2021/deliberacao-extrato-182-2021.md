@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ iv) Assegurar a articulação da comunicação institucional da Agência, IP;
 
 v) Assegurar o acompanhamento e a articulação de auditorias externas, bem como o acompanhamento do tratamento de denúncias no âmbito dos Fundos de Política de Coesão;
 
-4 - Designar, em regime de substituição, como coordenadora do NACD, a Licenciada Ana Paula Figueiredo Duarte.
+4 - Designar, em regime de substituição, como coordenadora do NACD, a Licenciada [nome].
 
-5 - Designar, em regime de substituição, como coordenador do Núcleo de Auditoria FSE, o Licenciado Ricardo José Pissarreira Valido.
+5 - Designar, em regime de substituição, como coordenador do Núcleo de Auditoria FSE, o Licenciado [nome].
 
 6 - A presente deliberação produz efeitos ao dia 21 de janeiro de 2021
 

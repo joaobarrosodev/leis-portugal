@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202641378:por
 title: Deliberação n.º 1161/2022
 short_title: null
-summary: Redução de horário (35 h/semana) ao assistente graduado hospitalar de cirurgia geral Manuel Filipe Oliveira Serra
-  Fonseca Colaço
+summary: Redução de horário (35 h/semana) ao assistente graduado hospitalar de cirurgia geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1161/2022
 
-Por deliberação de 31 de março de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar da especialidade em Cirurgia Geral, Manuel Filipe Oliveira Serra Fonseca Colaço, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E., a redução de uma hora do seu horário semanal, com efeitos a 17/05/2022 (passando para 35 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 31 de março de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar da especialidade em Cirurgia Geral, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E., a redução de uma hora do seu horário semanal, com efeitos a 17/05/2022 (passando para 35 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2022-09-19. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

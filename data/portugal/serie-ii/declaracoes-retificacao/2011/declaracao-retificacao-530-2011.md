@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Declaração de rectificação n.º 530/2011
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 455/2011 no Diário da República, 2.ª série, n.º 33, de 16 de Fevereiro de 2011, a p. 8250, referente à nomeação, em regime de substituição, da licenciada Maria Luísa Baptista Ribeiro Pereira, especialista de informática, para o cargo de directora do Departamento de Planeamento, Auditoria e Qualidade, rectifica-se que onde se lê:
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 455/2011 no Diário da República, 2.ª série, n.º 33, de 16 de Fevereiro de 2011, a p. 8250, referente à nomeação, em regime de substituição, da licenciada [nome], especialista de informática, para o cargo de directora do Departamento de Planeamento, Auditoria e Qualidade, rectifica-se que onde se lê:
 
-«Maria Luísa Baptista Ribeiro Pereira, nascida a [data], de nacionalidade portuguesa, Licenciada em Economia, pelo Instituto Superior de Economia tendo concluído em Março de 2008»
+«[nome], nascida a [data], de nacionalidade portuguesa, Licenciada em Economia, pelo Instituto Superior de Economia tendo concluído em Março de 2008»
 
 deve ler-se:
 
-«Maria Luísa Baptista Ribeiro Pereira, nascida em [data], de nacionalidade portuguesa, licenciada em Economia pelo Instituto Superior de Economia, tendo concluído em Agosto de 1978»
+«[nome], nascida em [data], de nacionalidade portuguesa, licenciada em Economia pelo Instituto Superior de Economia, tendo concluído em Agosto de 1978»
 
 2 de Março de 2011. - O Vogal do Conselho Directivo, Carlos Augusto Clamote.
 

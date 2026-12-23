@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1900/2011
 
-Por ter saído com inexactidão o despacho n.º 15884/2011, publicado no Diário da República, 2.ª série, n.º 224, de 22 de Novembro de 2011, rectifica-se que onde se lê «com Flávio Correia, como Assistente Operacional, na sequência de procedimento concursal» deve ler-se «com Flávio Corrêa, como assistente operacional, do mapa de pessoal dos Serviços de Acção Social, na sequência de procedimento concursal» e onde se lê «O Administrador, José Manuel Gomes» deve ler-se «O Administrador dos SAS, Antero de Figueiredo Marques Teixeira».
+Por ter saído com inexactidão o despacho n.º 15884/2011, publicado no Diário da República, 2.ª série, n.º 224, de 22 de Novembro de 2011, rectifica-se que onde se lê «com [nome], como Assistente Operacional, na sequência de procedimento concursal» deve ler-se «com [nome], como assistente operacional, do mapa de pessoal dos Serviços de Acção Social, na sequência de procedimento concursal» e onde se lê «O Administrador, [nome]» deve ler-se «O Administrador dos SAS, [nome]».
 
 29 de Novembro de 2011. - O Administrador dos SAS, Antero de Figueiredo Marques Teixeira.
 

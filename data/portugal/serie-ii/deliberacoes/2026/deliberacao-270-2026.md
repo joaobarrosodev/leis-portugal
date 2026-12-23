@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1071481473:por
 title: Deliberação n.º 270/2026
 short_title: null
-summary: Designação da licenciada Teresa Paula Mota Raimundo como consultora, em regime de comissão de serviço, do Programa
-  Temático Demografia, Qualificações e Inclusão (PESSOAS 2030).
+summary: Designação da licenciada [nome] como consultora, em regime de comissão de serviço, do Programa Temático Demografia,
+  Qualificações e Inclusão (PESSOAS 2030).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Em conformidade com as disposições conjugadas do n.º 4 do artigo 13.º do [De
 
 Nestes termos, atendendo ao disposto no artigo 9.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, no n.º 9 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na sua redação atual, conjugado com o disposto nas alíneas a) e b) do n.º 20 e com os limites previstos na alínea c) do mesmo artigo da RCM n.º 14/2023, de 10 de fevereiro, na sua redação atual, e face à necessidade de garantir que o secretariado técnico da Autoridade de Gestão assegura os perfis, experiência, conhecimentos e competências necessários para o seu regular funcionamento, delibera a Comissão Diretiva do PESSOAS 2030 o seguinte:
 
-1 - Designar, como consultora do PESSOAS 2030, a licenciada Teresa Paula Mota Raimundo, em regime de comissão de serviço, com remuneração fixada de acordo com a sua experiência e conhecimentos, nomeadamente no que respeita a gestão de recursos humanos, o nível remuneratório 58 da Tabela Remuneratória Única, na sua versão atualizada para 2026;
+1 - Designar, como consultora do PESSOAS 2030, a licenciada [nome], em regime de comissão de serviço, com remuneração fixada de acordo com a sua experiência e conhecimentos, nomeadamente no que respeita a gestão de recursos humanos, o nível remuneratório 58 da Tabela Remuneratória Única, na sua versão atualizada para 2026;
 
 2 - A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do PESSOAS 2030 e é dotada da necessária competência e aptidão para o exercício das funções, conforme é evidenciado pela nota curricular anexa à presente deliberação;
 
@@ -108,54 +110,10 @@ Nestes termos, atendendo ao disposto no artigo 9.º da Lei Geral do Trabalho em 
 
 Visto e aprovado em 25 de fevereiro de 2026.
 
-25-02-2026. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Coelho.
+25-02-2026. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 ## ANEXO — Nota Curricular
 
-1 - Dados Pessoais:
-
-Nome: Teresa Paula Mota Raimundo.
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas:
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade Clássica de Lisboa.
-
-3 - Experiência Profissional:
-
-Entre setembro de 2022 e setembro de 2025 - Vogal permanente da CReSAP, no âmbito da área governativa do Trabalho, Solidariedade e Segurança Social;
-
-2022 - Concluiu o Curso Avançado em Gestão Pública (CAGEP), ministrado pelo ISCTE;
-
-Entre junho de 2021 e fevereiro de 2025 - Vogal do conselho diretivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.;
-
-Entre novembro de 2019 e junho de 2021-Chefe do gabinete do Secretário de Estado da Segurança Social;
-
-Entre dezembro de 2015 e outubro de 2019 - Técnica especialista no Gabinete da Secretária de Estado da Segurança Social com atribuições, designadamente, nas áreas dos recursos humanos, orçamento, despesa pública e património imobiliário, além de outras matérias na esfera de intervenção do gabinete;
-
-Entre 1 de novembro e 6 de dezembro de 2015 - Técnica superior no Departamento de Recursos Humanos do Instituto dos Registos e do Notariado, I. P.;
-
-Entre 1 de novembro de 2014 e 30 de outubro de 2015 - Técnica superior no Departamento de Gestão da Dívida - Direção de Revitalização Empresarial, do IGFSS;
-
-Entre 12 de maio de 2012 e 31 outubro de 2014 - Diretora de recursos humanos do IGFSS;
-
-Entre abril de 2002 e maio de 2012 - Coordenadora do núcleo de assessoria aos órgãos estatutários do IGFSS, no âmbito do qual foi, nomeadamente, responsável pela assessoria técnico-jurídica ao conselho diretivo do Instituto;
-
-Até 30 de outubro de 2014 - Secretária do conselho coordenador da avaliação do IGFSS;
-
-Até maio de 2012 - Secretária do conselho de gestão do fundo de garantia salarial;
-
-2009 - Concluiu o Programa de Formação em Gestão Pública (FORGEP), ministrado pelo INA;
-
-Participou em diversos grupos de trabalho e projetos diversos no IGFSS, de carácter transversal, conducentes à implementação do SIADAP no IGFSS (2004), à participação do IGFSS no Estudo das Melhores Empresas para Trabalhar (2008 e 2009), dinamizado pelo Great Place to Work Institute, à obtenção do reconhecimento Recognised for Excellence (menção 5 estrelas) da European Foundation for Quality Management (2009), e no âmbito do Comité de Responsabilidade Social do IGFSS;
-
-Desde 2000 - Técnica superior do mapa de postos de trabalho do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS);
-
-1999 - ingresso no IGFSS no âmbito de um estágio profissional;
-
-1998 - frequentou o curso de formação profissional na área da segurança social, ministrado pelo PROFISSS;
-
-Estágio em advocacia, na Sociedade de Advogados Pedroso de Lima e Associados, tendo obtido inscrição na Ordem dos Advogados.
+[…]
 
 319972475

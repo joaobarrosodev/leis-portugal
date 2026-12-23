@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 1:
 
-1.1 - Na Presidente, Ana Paula Mecheiro de Almeida Martins Silvestre Correia:
+1.1 - Na Presidente, [nome]:
 
 1.1.1 - Área de Internacionalização e Cooperação.
 
@@ -127,7 +129,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 1.1.8 - Serviço Social e Gabinete do Cidadão.
 
-1.1.9 - Parque de Saúde Pulido Valente.
+1.1.9 - Parque de Saúde [nome].
 
 1.2 - E, ainda:
 
@@ -149,7 +151,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 2:
 
-2.1 - No Vogal executivo e Diretor Clínico, Rui António Rocha Tato Marinho:
+2.1 - No Vogal executivo e Diretor Clínico, [nome]:
 
 2.1.1 - Direção Clínica.
 
@@ -239,7 +241,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 3:
 
-3.1 - No Vogal executivo e Enfermeiro Diretor, José Alexandre dos Santos Abrantes:
+3.1 - No Vogal executivo e Enfermeiro Diretor, [nome]:
 
 3.1.1 - Direção de Enfermagem.
 
@@ -279,7 +281,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 4:
 
-4.1 - Na Vogal executiva, Catarina Duarte Galhardo Baptista:
+4.1 - Na Vogal executiva, [nome]:
 
 4.1.1 - Área de Contratualização Interna/externa e Controlo de Gestão.
 
@@ -371,11 +373,11 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 4.2.1.2.10 - Autorizar a participação de trabalhadores em júris de concursos noutras instituições;
 
-4.2.1.2.11 - Substituir o Vogal André Filipe de Sousa da Trindade Ferreira, nas suas ausências e impedimentos.
+4.2.1.2.11 - Substituir o Vogal [nome], nas suas ausências e impedimentos.
 
 5:
 
-5.1 - No Vogal executivo, André Filipe de Sousa da Trindade Ferreira:
+5.1 - No Vogal executivo, [nome]:
 
 5.1.1 - Área dos Planos de Investimento.
 
@@ -421,7 +423,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 5.2.1.14 - Autorizar a assistência médica de grande especialização no estrangeiro, nos termos da legislação em vigor;
 
-5.2.1.15 - Substituir a Vogal Catarina Duarte Galhardo Baptista, nas suas ausências e impedimentos.
+5.2.1.15 - Substituir a Vogal [nome], nas suas ausências e impedimentos.
 
 5.2.2 - Relativamente às áreas e serviços sob a sua gestão:
 
@@ -443,7 +445,7 @@ I - O Conselho de Administração do Centro Hospitalar Universitário Lisboa Nor
 
 8 - As competências acima delegadas compreendem os poderes para representar o CHULN na outorga dos respetivos contratos, quando a estes houver lugar, nos termos dos artigos 76.º e 71.º, n.º 2, ambos do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto.
 
-9 - As competências da presidente do conselho de administração, nas suas ausências ou impedimentos, são exercidas pelo vogal e diretor clínico, Rui António Rocha Tato Marinho, pelo vogal e enfermeiro diretor, José Alexandre dos Santos Abrantes, pela vogal executiva, Catarina Duarte Galhardo Baptista, e pelo vogal executivo, André Filipe de Sousa da Trindade Ferreira, por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
+9 - As competências da presidente do conselho de administração, nas suas ausências ou impedimentos, são exercidas pelo vogal e diretor clínico, [nome], pelo vogal e enfermeiro diretor, [nome], pela vogal executiva, [nome], e pelo vogal executivo, [nome], por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
 
 10 - A presente deliberação produz efeitos à data de 01 de fevereiro de 2023, ficando por este meio ratificados todos os atos praticados no âmbito das competências ora delegadas, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo.
 

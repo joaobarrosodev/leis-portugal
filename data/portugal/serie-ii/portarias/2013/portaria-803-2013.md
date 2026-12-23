@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1273452:por
 title: Portaria n.º 803/2013
 short_title: null
-summary: Ingresso no quadro de oficiais MED do ALFG MED 133792-A, Fábio Miguel dos Santos Mendes
+summary: Ingresso no quadro de oficiais [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 1 - Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o Curso de Mestrado em Aeronáutica Militar, da especialidade de Medicina, tenha o posto de Alferes e ingresse no quadro que lhe vai indicado, desde 8 de novembro de 2013, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 249.º, do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-ALFG MED 133792 A Fábio Miguel dos Santos Mendes AFA
+[nome] [número] A [nome]
 
 2 - Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -104,6 +106,6 @@ ALFG MED 133792 A Fábio Miguel dos Santos Mendes AFA
 
 4 - Mantém a posição remuneratória em que se encontra.
 
-8 de novembro de 2013. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Carlos José Tia, TGEN/PILAV.
+8 de novembro de 2013. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.
 
 207396113

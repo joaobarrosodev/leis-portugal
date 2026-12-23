@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 1671/2003 - AP. - Por deliberação de 3 de Outubro de 2003 do conselho de administração do Hospital do Conde do Bracial, ratificado por deliberação de 22 de Outubro de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Teresa Isabel Pereira Matias Candeias, técnica de 2.ª classe de fisioterapia, contratada a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 7 de Outubro de 2003.
+[nome], técnica de 2.ª classe de fisioterapia, contratada a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 7 de Outubro de 2003.
 
-Benedita Maria Caeiro Coelho Afonso, técnica de 2.ª classe de análises clínicas e saúde pública, contratada a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 9 de Outubro de 2003.
+[nome], técnica de 2.ª classe de análises clínicas e saúde pública, contratada a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 9 de Outubro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

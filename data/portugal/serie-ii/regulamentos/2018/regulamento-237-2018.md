@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115145827:por
 title: Regulamento n.º 237/2018
 short_title: null
-summary: 'Regulamento Figueira ABEM: Rede Solidária do Medicamento'
+summary: 'Regulamento [nome]: Rede Solidária do Medicamento'
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ validation:
 
 # Regulamento n.º 237/2018
 
-João Albino Rainho Ataíde das Neves, Presidente da Câmara Municipal da Figueira da Foz, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor integral do Regulamento Figueira ABEM: Rede Solidária do Medicamento, aprovado pela Assembleia Municipal da Figueira da Foz na sua sessão ordinária de 27 de fevereiro de 2018, sob proposta da Câmara Municipal deliberada em reunião ordinária de 19 de fevereiro de 2018.
+João Albino Rainho Ataíde das Neves, Presidente da Câmara Municipal da Figueira da Foz, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor integral do Regulamento [nome]: Rede Solidária do Medicamento, aprovado pela Assembleia Municipal da Figueira da Foz na sua sessão ordinária de 27 de fevereiro de 2018, sob proposta da Câmara Municipal deliberada em reunião ordinária de 19 de fevereiro de 2018.
 
 6 de março de 2018. - O Presidente da Câmara Municipal, João Albino Rainho Ataíde das Neves.
 
-Regulamento Figueira Abem: Rede Solidária do Medicamento
+Regulamento [nome]: Rede Solidária do Medicamento
 
 Preâmbulo
 
@@ -119,7 +121,7 @@ Os casos em que as pessoas se vêm obrigadas a escolher entre a compra de medica
 
 Que uma das preocupações basilares do Município da Figueira da Foz está associada ao acesso dos/as munícipes aos cuidados de saúde primários, procurando minimizar as situações de fragilidade social de todos/as aqueles/as que apresentam baixos recursos e que não conseguem suportar os custos financeiros associados à aquisição da medicação.
 
-O Município da Figueira da Foz, tendo por objetivo criar respostas adequadas em benefício da população mais vulnerável, entendeu protocolar com a Associação Dignitude a implementação do Programa abem: Rede Solidária do Medicamento, criando para o efeito o Figueira Abem: Rede Solidária do Medicamento, doravante designado por Figueira Abem, proporcionando o apoio na aquisição de medicamentos aos/às munícipes do Concelho da Figueira da Foz, no sentido de melhorar a sua qualidade de vida.
+O Município da Figueira da Foz, tendo por objetivo criar respostas adequadas em benefício da população mais vulnerável, entendeu protocolar com a Associação Dignitude a implementação do Programa abem: Rede Solidária do Medicamento, criando para o efeito o [nome]: Rede Solidária do Medicamento, doravante designado por [nome], proporcionando o apoio na aquisição de medicamentos aos/às munícipes do Concelho da Figueira da Foz, no sentido de melhorar a sua qualidade de vida.
 
 Este programa pretende criar condições para uma maior autonomia das pessoas com insuficiência económica, proporcionando-lhes uma vida saudável, ativa e gratificante, promovendo deste modo a valorização da sua autoestima e tem como missão permitir que todos/as os/as munícipes tenham acesso aos medicamentos que lhes são prescritos, com total dignidade.
 
@@ -131,7 +133,7 @@ Por outro lado, compete à Câmara Municipal elaborar e submeter à aprovação 
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento visa implementar o Figueira Abem, bem como estabelecer e definir as condições e os procedimentos aplicáveis na atribuição de uma comparticipação nas despesas com a aquisição de medicamentos, pelo Município da Figueira da Foz.
+O presente Regulamento visa implementar o [nome], bem como estabelecer e definir as condições e os procedimentos aplicáveis na atribuição de uma comparticipação nas despesas com a aquisição de medicamentos, pelo Município da Figueira da Foz.
 
 ###### Artigo 2.º — Âmbito
 
@@ -143,17 +145,17 @@ b) Prescritos por médico/a registado/a na Ordem dos Médicos.
 
 ###### Artigo 3.º — Objetivo
 
-O Figueira Abem tem como objetivo apoiar a aquisição de medicamentos por parte dos/as residentes no Município da Figueira da Foz, que se encontrem em situação de comprovada insuficiência económica, nos termos do presente Regulamento.
+O [nome] tem como objetivo apoiar a aquisição de medicamentos por parte dos/as residentes no Município da Figueira da Foz, que se encontrem em situação de comprovada insuficiência económica, nos termos do presente Regulamento.
 
 ###### Artigo 4.º — Organização e coordenação
 
-A organização e coordenação do Figueira Abem são da competência do Município da Figueira da Foz, através dos Serviços de Ação Social da Câmara Municipal.
+A organização e coordenação do [nome] são da competência do Município da Figueira da Foz, através dos Serviços de Ação Social da Câmara Municipal.
 
 ### CAPÍTULO II — Condições de atribuição
 
 ###### Artigo 5.º — Destinatários/as
 
-1 - São destinatários/as do Figueira Abem os/as munícipes em comprovada situação de insuficiência económica.
+1 - São destinatários/as do [nome] os/as munícipes em comprovada situação de insuficiência económica.
 
 2 - Considera-se munícipe em situação de insuficiência económica aquele/a cujo rendimento mensal per capita é igual ou inferior a 50 % do valor do Indexante aos Apoios Sociais (IAS), definido anualmente de acordo com Portaria publicada no Diário da República.
 
@@ -383,19 +385,19 @@ c) Sempre que se verifique alguma situação anómala durante a concessão do ap
 
 No âmbito do presente Regulamento, constituem deveres do Município da Figueira da Foz:
 
-a) Acompanhar e avaliar a implementação do Figueira Abem;
+a) Acompanhar e avaliar a implementação do [nome];
 
-b) Definir anualmente o valor da verba destinada ao Figueira Abem, em função da sua disponibilidade financeira;
+b) Definir anualmente o valor da verba destinada ao [nome], em função da sua disponibilidade financeira;
 
 c) Proceder à análise das candidaturas, através dos Serviços de Ação Social, com vista à avaliação dos requisitos de acesso ao Programa e autorizar apenas a integração dos/as munícipes que os preencham;
 
 d) Apoiar financeiramente a Associação Dignitude, no âmbito do Programa abem: Rede Solidária do Medicamento, nos termos definidos em Protocolo próprio.
 
-e) Elaborar e facultar à Associação Dignitude, a listagem dos/as beneficiários/as do Figueira Abem;
+e) Elaborar e facultar à Associação Dignitude, a listagem dos/as beneficiários/as do [nome];
 
 f) Manter atualizada a listagem dos/as beneficiários/as e o registo da conta corrente dos/as mesmos/as, mediante comunicação da Associação Dignitude;
 
-g) Divulgar pelos meios adequados o Figueira Abem e prestar todos os esclarecimentos necessários sobre o mesmo.
+g) Divulgar pelos meios adequados o [nome] e prestar todos os esclarecimentos necessários sobre o mesmo.
 
 ### CAPÍTULO V — Cessação e regime sancionatório
 

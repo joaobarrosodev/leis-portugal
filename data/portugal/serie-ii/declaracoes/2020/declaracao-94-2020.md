@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ validation:
 
 # Declaração n.º 94/2020
 
-Vítor Manuel Pinheiro Pereira, presidente da Câmara Municipal da Covilhã, torna público, nos termos do n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial - RJIGT - aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Câmara Municipal da Covilhã deliberou, em sessão ordinária realizada no dia 5 de junho de 2020, aprovar por declaração a alteração por adaptação do Plano Diretor Municipal da Covilhã (publicado no Diário da República - 1.ª série-B - N.º 248 de 23 de outubro de 1999 através da Resolução de Conselho de Ministros n.º 124/99, com as alterações introduzidas pelo [Edital n.º 908/2009](https://diariodarepublica.pt/dr/detalhe/edital/908-2009-2623697) publicado no Diário da República, 2.ª série - N.º 159 de 18 de agosto de 2009 e pelo [Aviso n.º 16850/2019](https://diariodarepublica.pt/dr/detalhe/aviso/16850-2019-125560131), publicado no Diário da República, 2.ª série - N.º 203 de 22 de outubro de 2019) que transpõe o conteúdo do Plano de Ordenamento do Parque Natural da Serra da Estrela - POPNSE, (publicado no Diário da República, 1.ª série - N.º 175 de 9 de setembro de 2009, através da Resolução de Conselho de Ministros n.º 83/2009) e do Plano de Ordenamento da Albufeira da Cova do Viriato - POACV (publicado no Diário da República, 1.ª série-B - N.º 77 de 31 de março de 2004 através da Resolução de Conselho de Ministros n.º 42/2004).
+Vítor Manuel Pinheiro Pereira, presidente da Câmara Municipal da Covilhã, torna público, nos termos do n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial - RJIGT - aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Câmara Municipal da Covilhã deliberou, em sessão ordinária realizada no dia 5 de junho de 2020, aprovar por declaração a alteração por adaptação do Plano Diretor Municipal da Covilhã (publicado no Diário da República - 1.ª série-B - N.º 248 de 23 de outubro de 1999 através da Resolução de Conselho de Ministros n.º 124/99, com as alterações introduzidas pelo [Edital n.º 908/2009](https://diariodarepublica.pt/dr/detalhe/edital/908-2009-2623697) publicado no Diário da República, 2.ª série - N.º 159 de 18 de agosto de 2009 e pelo [Aviso n.º 16850/2019](https://diariodarepublica.pt/dr/detalhe/aviso/16850-2019-125560131), publicado no Diário da República, 2.ª série - N.º 203 de 22 de outubro de 2019) que transpõe o conteúdo do Plano de Ordenamento do Parque Natural da Serra da Estrela - POPNSE, (publicado no Diário da República, 1.ª série - N.º 175 de 9 de setembro de 2009, através da Resolução de Conselho de Ministros n.º 83/2009) e do Plano de Ordenamento da Albufeira da [nome] - POACV (publicado no Diário da República, 1.ª série-B - N.º 77 de 31 de março de 2004 através da Resolução de Conselho de Ministros n.º 42/2004).
 
 De acordo com o previsto no n.º 4 do artigo 121.º do RJIGT, foi dado conhecimento à Assembleia Municipal da Covilhã, na reunião de 30 de junho de 2020.
 
@@ -175,9 +177,9 @@ A referida alteração por adaptação poderá ser consultada na Página de inte
 
 Deliberação
 
-A Câmara deliberou, com a abstenção do Senhor Vereador Adolfo Miguel Batista Mesquita Nunes:
+A Câmara deliberou, com a abstenção do Senhor [nome]:
 
-a) Aprovar por declaração a alteração por adaptação do Plano Diretor Municipal da Covilhã, que transpõe o conteúdo do POPNSE - Plano de Ordenamento do Parque Natural da Serra da Estrela e o POACV - Plano de Ordenamento da Albufeira da Cova do Viriato, nos termos do n.º 3 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que aprova a revisão do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT);
+a) Aprovar por declaração a alteração por adaptação do Plano Diretor Municipal da Covilhã, que transpõe o conteúdo do POPNSE - Plano de Ordenamento do Parque Natural da Serra da Estrela e o POACV - Plano de Ordenamento da Albufeira da [nome], nos termos do n.º 3 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que aprova a revisão do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT);
 
 b) Transmitir a declaração de aprovação da alteração do PDM da Covilhã à Assembleia Municipal, nos termos do n.º 4 do artigo 121.º do RJIGT;
 
@@ -199,11 +201,11 @@ A Lei de Bases Gerais da Política Pública de Solos, de Ordenamento do Territó
 
 A presente alteração por adaptação do Plano Diretor Municipal da Covilhã, que se enquadra na alínea a) do n.º 1 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio (RJIGT) não envolve atos de planeamento mas apenas a transposição das normas vinculativas dos particulares constantes nos planos especiais para os planos municipais, e tem por objetivo dar cumprimento ao disposto no artigo 78.º da LBPPSOTU por remissão do n.º 1 do artigo 198.º do RJIGT.
 
-O concelho da Covilhã é abrangido por dois planos especiais, designadamente, Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e o Plano de Ordenamento da Albufeira da Cova do Viriato (POACV).
+O concelho da Covilhã é abrangido por dois planos especiais, designadamente, Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e o Plano de Ordenamento da Albufeira da [nome] (POACV).
 
 De acordo com o disposto no n.º 2 do artigo 78.º da LBPPSOTU, a Comissão de Coordenação e Desenvolvimento Regional do Centro dentro do prazo legal de um ano que dispunha para o efeito, procedeu à identificação das normas relativas aos regimes de salvaguarda de recursos territoriais e valores naturais diretamente vinculativos dos particulares que deviam ser integrados no PDM da Covilhã. A presente alteração por adaptação está sustentada em termos metodológicos, nas orientações comunicadas pela Comissão de Coordenação e Desenvolvimento Regional do Centro nos termos dos n.os 2 e 3 do artigo 78.º da LBPPSOTU, pelo Instituto da Conservação da Natureza e Florestas, I. P. e pela Agência Portuguesa do Ambiente, nos pareceres emitidos.
 
-A transposição cartográfica das plantas de ordenamento dos PEOT e da planta de condicionantes do POACV para o PDM da Covilhã resultou num desdobramento da Planta de Ordenamento e de condicionantes do PDM pelas correspondentes áreas territoriais, designadamente, Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da Cova do Viriato.
+A transposição cartográfica das plantas de ordenamento dos PEOT e da planta de condicionantes do POACV para o PDM da Covilhã resultou num desdobramento da Planta de Ordenamento e de condicionantes do PDM pelas correspondentes áreas territoriais, designadamente, Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da [nome].
 
 Foram ajustados os perímetros urbanos na Planta de Ordenamento do Zonamento do Parque Natural da Serra da Estrela, aos perímetros urbanos definidos nos Planos Municipais de Ordenamento do Território, designadamente, PDMC e Plano de Pormenor das Penhas da Saúde - Zona Sul, uma vez que no âmbito da revisão do POPNSE, que veio a ser publicada no Diário da República pela RCM n.º 83/2009, de 09 de setembro de 2009, a transposição dos perímetros urbanos definidos no PDM da Covilhã para esse Plano Especial não foi efetuada corretamente, conforme reconhecido pelo Instituto da Conservação da Natureza e Florestas, I. P. na reunião realizada a 20-06-2012.
 
@@ -219,7 +221,7 @@ Natureza jurídica e força vinculativa
 
 1 - [...].
 
-2 - Quaisquer ações de iniciativa pública, privada ou cooperativa, a realizar na área de intervenção do PDM, respeitarão obrigatoriamente disposições e indicações do presente Regulamento, da carta de ordenamento e das cartas de condicionantes, à escala de 1:25 000, anexa a este diploma e dele fazendo parte integrante, incluindo de forma dessegregada, a Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela à escala 1:25.000, a Planta de Ordenamento - Zona da Albufeira da Cova do Viriato, à escala 1:10.000, e a Planta de Condicionantes - Albufeira da Cova do Viriato, à escala 1:10 000.
+2 - Quaisquer ações de iniciativa pública, privada ou cooperativa, a realizar na área de intervenção do PDM, respeitarão obrigatoriamente disposições e indicações do presente Regulamento, da carta de ordenamento e das cartas de condicionantes, à escala de 1:25 000, anexa a este diploma e dele fazendo parte integrante, incluindo de forma dessegregada, a Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela à escala 1:25.000, a Planta de Ordenamento - Zona da Albufeira da [nome], à escala 1:10.000, e a Planta de Condicionantes - Albufeira da [nome], à escala 1:10 000.
 
 3 - [...].
 
@@ -255,7 +257,7 @@ k) [...];
 
 l) [...];
 
-m) Ilhas - toda a área de terreno, rodeada de água (no caso concreto da Albufeira da Cova do Viriato, acima da cota do NPA - 1557 m);
+m) Ilhas - toda a área de terreno, rodeada de água (no caso concreto da Albufeira da [nome], acima da cota do NPA - 1557 m);
 
 n) Margens - faixa de terreno, contígua ou sobranceira à linha que limita o leito das águas. A margem das Albufeiras de Águas Públicas tem uma largura de 30 m, medida na horizontal a partir do NPA; a margem dos cursos de águas não navegáveis nem flutuáveis tem largura de 10 m, medida na horizontal a partir da linha da crista do talude que limita o leito;
 
@@ -265,7 +267,7 @@ p) Plano de água - toda a área passível de ser ocupada pela albufeira corresp
 
 q) Zona de proteção da albufeira - faixa terrestre de proteção à albufeira com uma largura máxima de 500 m, medidos na horizontal, a partir do NPA;
 
-r) Zona reservada - faixa marginal à albufeira compreendida na zona de proteção, medida na horizontal a partir da linha que limita o leito das águas ao NPA. No caso da Albufeira de Cova do Viriato a zona de proteção tem uma largura máxima de 50 m.
+r) Zona reservada - faixa marginal à albufeira compreendida na zona de proteção, medida na horizontal a partir da linha que limita o leito das águas ao NPA. No caso da Albufeira de [nome] a zona de proteção tem uma largura máxima de 50 m.
 
 s) Aglomerados rurais - áreas sociais rurais, consolidadas ou não, constituídas por um conjunto de edifícios contíguos ou vizinhos, com designação própria, que não se encontram integrados nos perímetros urbanos definidos nos planos municipais e que se encontram delimitados na Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela.
 
@@ -281,7 +283,7 @@ Artigo 5.º
 
 Identificação dos espaços
 
-Os espaços referidos na secção II deste capítulo, que se encontram delimitados na carta de ordenamento, devidamente identificados na respetiva legenda, incluindo as desagregadas com o zonamento da Albufeira da Cova do Viriato e o zonamento do Parque Natural da Serra da Estrela, são os seguintes:
+Os espaços referidos na secção II deste capítulo, que se encontram delimitados na carta de ordenamento, devidamente identificados na respetiva legenda, incluindo as desagregadas com o zonamento da Albufeira da [nome] e o zonamento do Parque Natural da Serra da Estrela, são os seguintes:
 
 a) [...];
 
@@ -311,7 +313,7 @@ h.2) [...];
 
 i) Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela;
 
-ii) Zona de proteção da Albufeira da Cova do Viriato;
+ii) Zona de proteção da Albufeira da [nome];
 
 h.3) [...];
 
@@ -373,13 +375,13 @@ Espaços naturais e culturais
 
 1 - [...].
 
-2 - Nestes espaços, onde se privilegia a proteção e a conservação dos valores presentes, incluem-se as áreas de proteção e valorização ambiental, as áreas especiais de proteção (Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e Zona de proteção da Albufeira da Cova do Viriato) e ainda as áreas de proteção a património arquitetónico e arqueológico classificado.
+2 - Nestes espaços, onde se privilegia a proteção e a conservação dos valores presentes, incluem-se as áreas de proteção e valorização ambiental, as áreas especiais de proteção (Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e Zona de proteção da Albufeira da [nome]) e ainda as áreas de proteção a património arquitetónico e arqueológico classificado.
 
 3 - As áreas de proteção e valorização ambiental, tal como delimitadas na carta de síntese de ordenamento, correspondem a áreas abrangidas pelos diversos ecossistemas, onde vigora o estipulado no Regime Jurídico da Reserva Ecológica Nacional.
 
-4 - Nas áreas especiais de proteção (áreas incluídas no perímetro do Parque Natural da Serra da Estrela), nomeadamente, as Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e a Zona de proteção da Albufeira da Cova do Viriato, estão definidas, respetivamente, na Planta de ordenamento - zonamento do Parque Natural da Serra da Estrela e na Planta de ordenamento - zonamento da Albufeira da Cova do Viriato.
+4 - Nas áreas especiais de proteção (áreas incluídas no perímetro do Parque Natural da Serra da Estrela), nomeadamente, as Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e a Zona de proteção da Albufeira da [nome], estão definidas, respetivamente, na Planta de ordenamento - zonamento do Parque Natural da Serra da Estrela e na Planta de ordenamento - zonamento da Albufeira da [nome].
 
-5 - O licenciamento de todo e qualquer uso para as áreas incluídas no perímetro do PNSE e para a área abrangida pela zona de proteção da Albufeira da Cova do Viriato carece de parecer das entidades competentes, estando os seus regimes estabelecidos, respetivamente, no capítulo III e Capítulo IV, do presente regulamento.
+5 - O licenciamento de todo e qualquer uso para as áreas incluídas no perímetro do PNSE e para a área abrangida pela zona de proteção da Albufeira da [nome] carece de parecer das entidades competentes, estando os seus regimes estabelecidos, respetivamente, no capítulo III e Capítulo IV, do presente regulamento.
 
 6 - [...].
 
@@ -449,7 +451,7 @@ Artigo 22.º
 
 Servidões administrativas e restrições de utilidade pública
 
-1 - Para além do que se estabelece no presente Regulamento para os espaços-canais referidos no artigo 18.º, bem como para as ocorrências patrimoniais referidas no artigo 17.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas nas cartas de condicionantes (RAN, REN, outras condicionantes e de forma dessegregada da Albufeira da Cova do Viriato), para as quais vigora o estipulado na lei:
+1 - Para além do que se estabelece no presente Regulamento para os espaços-canais referidos no artigo 18.º, bem como para as ocorrências patrimoniais referidas no artigo 17.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas nas cartas de condicionantes (RAN, REN, outras condicionantes e de forma dessegregada da Albufeira da [nome]), para as quais vigora o estipulado na lei:
 
 a) [...];
 
@@ -539,9 +541,9 @@ Aplicação cumulativa de normas
 
 1 - (Anterior n.º 4 do artigo 2.º).
 
-2 - Nas situações em que se verifique a existência de incongruências entre a Carta de Ordenamento e as Plantas dessegregadas (Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela, Planta de Ordenamento - Zonamento da Albufeira da Cova do Viriato, e Planta de Condicionantes - Albufeira da Cova do Viriato) prevalecem as últimas, designadamente quanto ao limite do Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da Cova do Viriato.
+2 - Nas situações em que se verifique a existência de incongruências entre a Carta de Ordenamento e as Plantas dessegregadas (Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela, Planta de Ordenamento - Zonamento da Albufeira da [nome], e Planta de Condicionantes - Albufeira da [nome]) prevalecem as últimas, designadamente quanto ao limite do Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da [nome].
 
-3 - Sem prejuízo do disposto no número anterior, as normas transpostas dos planos especiais de ordenamento do território, constantes dos Capítulos III e IV, nomeadamente, do Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e do Plano de Ordenamento da Albufeira da Cova do Viriato (POACV), vigoram cumulativamente com as restantes normas do PDM, prevalecendo as que contenham uma disciplina mais restritiva.
+3 - Sem prejuízo do disposto no número anterior, as normas transpostas dos planos especiais de ordenamento do território, constantes dos Capítulos III e IV, nomeadamente, do Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e do Plano de Ordenamento da Albufeira da [nome] (POACV), vigoram cumulativamente com as restantes normas do PDM, prevalecendo as que contenham uma disciplina mais restritiva.
 
 CAPÍTULO III
 
@@ -925,7 +927,7 @@ e) Estudo geotécnico.
 
 CAPÍTULO IV
 
-Albufeira da Cova do Viriato
+Albufeira da [nome]
 
 SECÇÃO I
 
@@ -951,7 +953,7 @@ a) A mobilização do solo das encostas adjacentes segundo linhas que não estej
 
 b) A constituição de depósitos de terras soltas em áreas declivosas e sem dispositivos que evitem o seu arrastamento.
 
-3 - A zona reservada, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, destina-se à preservação e regeneração natural do coberto florestal, ao controlo de emissão de substâncias passíveis da diminuição da qualidade da água e à minimização dos processos erosivos nas faixas adjacentes ao plano de água.
+3 - A zona reservada, assinalada na planta de ordenamento - zonamento da Albufeira da [nome], destina-se à preservação e regeneração natural do coberto florestal, ao controlo de emissão de substâncias passíveis da diminuição da qualidade da água e à minimização dos processos erosivos nas faixas adjacentes ao plano de água.
 
 4 - Inserindo-se na zona de proteção, aplica-se à zona reservada o disposto no número anterior, ao qual acresce a seguinte disposição:
 
@@ -961,11 +963,11 @@ a) Não são permitidas mobilizações do terreno, à exceção das que sejam de
 
 a) A construção, com exceções de infraestruturas de apoio à utilização da albufeira, nos termos do presente Regulamento;
 
-b) A abertura de novos caminhos, à exceção dos assinalados na planta de ordenamento - zonamento da Albufeira da Cova do Viriato;
+b) A abertura de novos caminhos, à exceção dos assinalados na planta de ordenamento - zonamento da Albufeira da [nome];
 
 c) A construção de vedações perpendiculares à margem que impeçam a livre circulação em torno da albufeira.
 
-6 - A zona de proteção à captação superficial para produção de água para consumo humano, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, abrange uma área com um raio de proteção de 100 m em torno da captação de água, no qual são aplicáveis os condicionamentos decorrentes da legislação em vigor.
+6 - A zona de proteção à captação superficial para produção de água para consumo humano, assinalada na planta de ordenamento - zonamento da Albufeira da [nome], abrange uma área com um raio de proteção de 100 m em torno da captação de água, no qual são aplicáveis os condicionamentos decorrentes da legislação em vigor.
 
 SECÇÃO II
 
@@ -997,7 +999,7 @@ Artigo 42.º
 
 Zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira
 
-1 - A zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira encontra-se demarcada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato e destina-se à preservação da segurança da utilização da zona e a garantir a segurança de pessoas e bens.
+1 - A zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira encontra-se demarcada na planta de ordenamento - zonamento da Albufeira da [nome] e destina-se à preservação da segurança da utilização da zona e a garantir a segurança de pessoas e bens.
 
 2 - Para além do disposto no artigo 38.º, nesta zona é proibida a edificação, com exceção das construções necessárias ao funcionamento da barragem e do sistema de abastecimento.
 
@@ -1005,7 +1007,7 @@ Artigo 43.º
 
 Ilha
 
-1 - A ilha corresponde à zona de terra emersa quando a albufeira se encontra ao NPA, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato.
+1 - A ilha corresponde à zona de terra emersa quando a albufeira se encontra ao NPA, assinalada na planta de ordenamento - zonamento da Albufeira da [nome].
 
 2 - Para além do disposto no artigo 38.º, na ilha não é permitido qualquer tipo de construção, sendo o espaço classificado como zona non aedificandi.
 
@@ -1019,7 +1021,7 @@ Espaço de recreio e lazer da albufeira da Cova do Viriato
 
 ###### Artigo 45.º — Espaço de Proteção Total
 
-Este espaço, assinalado na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, que integra as áreas que do ponto vista da conservação da natureza se consideram de grande relevância, é regulado em Programa Especial.»
+Este espaço, assinalado na planta de ordenamento - zonamento da Albufeira da [nome], que integra as áreas que do ponto vista da conservação da natureza se consideram de grande relevância, é regulado em Programa Especial.»
 
 ###### Artigo 3.º — Alterações sistemáticas ao Regulamento do PDM da Covilhã
 
@@ -1031,7 +1033,7 @@ b) As alíneas d), e), f) e g) do n.º 1 do artigo 22.º passam respetivamente p
 
 c) É aditado o Capítulo III com a epígrafe «Parque Natural da Serra da Estrela»;
 
-d) É aditado o Capítulo IV com a epígrafe «Albufeira da Cova do Viriato»;
+d) É aditado o Capítulo IV com a epígrafe «Albufeira da [nome]»;
 
 e) O Capítulo III com a epígrafe «Disposições finais» passa para Capítulo V com a mesma epígrafe;
 
@@ -1045,13 +1047,13 @@ São aditadas as seguintes plantas à Carta de Ordenamento do PDM da Covilhã:
 
 a) Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela, à escala 1:25 000.
 
-b) Planta de Ordenamento - Zona da Albufeira da Cova do Viriato, à escala 1:10 000;
+b) Planta de Ordenamento - Zona da Albufeira da [nome], à escala 1:10 000;
 
 ###### Artigo 5.º — Aditamento às Cartas de Condicionantes do PDM da Covilhã
 
 É aditada a seguinte planta às Cartas de Condicionantes do PDM da Covilhã:
 
-a) Planta de Condicionantes - Albufeira da Cova do Viriato, à escala 1:10 000.
+a) Planta de Condicionantes - Albufeira da [nome], à escala 1:10 000.
 
 ###### Artigo 6.º — Norma Transitória
 
@@ -1077,7 +1079,7 @@ O Plano Diretor Municipal da Covilhã, adiante designado por PDM ou por Plano, c
 
 1 - O Plano reveste a natureza de regulamento administrativo.
 
-2 - Quaisquer ações de iniciativa pública, privada ou cooperativa, a realizar na área de intervenção do PDM, respeitarão obrigatoriamente disposições e indicações do presente Regulamento, da carta de ordenamento e das cartas de condicionantes, à escala de 1:25 000, anexa a este diploma e dele fazendo parte integrante, incluindo de forma dessegregada, a Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela à escala 1:25.000, a Planta de Ordenamento - Zonamento da Albufeira da Cova do Viriato, à escala 1:10.000 e a Planta de Condicionantes - Albufeira da Cova do Viriato, à escala 1:10 000.
+2 - Quaisquer ações de iniciativa pública, privada ou cooperativa, a realizar na área de intervenção do PDM, respeitarão obrigatoriamente disposições e indicações do presente Regulamento, da carta de ordenamento e das cartas de condicionantes, à escala de 1:25 000, anexa a este diploma e dele fazendo parte integrante, incluindo de forma dessegregada, a Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela à escala 1:25.000, a Planta de Ordenamento - Zonamento da Albufeira da [nome], à escala 1:10.000 e a Planta de Condicionantes - Albufeira da [nome], à escala 1:10 000.
 
 3 - Na ausência de instrumentos de planeamento de hierarquia inferior, as orientações e disposições do Plano são de aplicação direta.
 
@@ -1085,9 +1087,9 @@ O Plano Diretor Municipal da Covilhã, adiante designado por PDM ou por Plano, c
 
 1 - Nas situações em que se verifique conflito entre as servidões e condicionantes previstas na lei e os usos previstos neste Plano prevalecem as primeiras.
 
-2 - Nas situações em que se verifique a existência de incongruências entre a Carta de Ordenamento e as Plantas dessegregadas (Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela, Planta de Ordenamento - Zonamento da Albufeira da Cova do Viriato, e Planta de Condicionantes - Albufeira da Cova do Viriato) prevalecem as últimas, designadamente quanto ao limite do Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da Cova do Viriato.
+2 - Nas situações em que se verifique a existência de incongruências entre a Carta de Ordenamento e as Plantas dessegregadas (Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela, Planta de Ordenamento - Zonamento da Albufeira da [nome], e Planta de Condicionantes - Albufeira da [nome]) prevalecem as últimas, designadamente quanto ao limite do Parque Natural da Serra da Estrela e Zona de Proteção da Albufeira da [nome].
 
-3 - Sem prejuízo do disposto no número anterior, as normas transpostas dos planos especiais de ordenamento do território, constantes dos Capítulos III e IV, nomeadamente, do Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e do Plano de Ordenamento da Albufeira da Cova do Viriato (POACV), vigoram cumulativamente com as restantes normas do PDM, prevalecendo as que contenham uma disciplina mais restritiva.
+3 - Sem prejuízo do disposto no número anterior, as normas transpostas dos planos especiais de ordenamento do território, constantes dos Capítulos III e IV, nomeadamente, do Plano de Ordenamento do Parque Natural da Serra da Estrela (POPNSE) e do Plano de Ordenamento da Albufeira da [nome] (POACV), vigoram cumulativamente com as restantes normas do PDM, prevalecendo as que contenham uma disciplina mais restritiva.
 
 ###### Artigo 3.º — Prazo de vigência
 
@@ -1123,7 +1125,7 @@ k) Eixo TCT - eixo rodoviário de estruturação urbana, orientado a sudoeste-no
 
 l) [Anterior alínea m) - revogada].
 
-m) Ilhas - toda a área de terreno, rodeada de água (no caso concreto da Albufeira da Cova do Viriato, acima da cota do NPA - 1557 m);
+m) Ilhas - toda a área de terreno, rodeada de água (no caso concreto da Albufeira da [nome], acima da cota do NPA - 1557 m);
 
 n) Margens - faixa de terreno, contígua ou sobranceira à linha que limita o leito das águas. A margem das Albufeiras de Águas Públicas tem uma largura de 30 m, medida na horizontal a partir do NPA; a margem dos cursos de águas não navegáveis nem flutuáveis tem largura de 10 m, medida na horizontal a partir da linha da crista do talude que limita o leito;
 
@@ -1133,7 +1135,7 @@ p) Plano de água - toda a área passível de ser ocupada pela albufeira corresp
 
 q) Zona de proteção da albufeira - faixa terrestre de proteção à albufeira com uma largura máxima de 500 m, medidos na horizontal, a partir do NPA;
 
-r) Zona reservada - faixa marginal à albufeira compreendida na zona de proteção, medida na horizontal a partir da linha que limita o leito das águas ao NPA. No caso da Albufeira de Cova do Viriato a zona de proteção tem uma largura máxima de 50 m.
+r) Zona reservada - faixa marginal à albufeira compreendida na zona de proteção, medida na horizontal a partir da linha que limita o leito das águas ao NPA. No caso da Albufeira de [nome] a zona de proteção tem uma largura máxima de 50 m.
 
 s) Aglomerados rurais - áreas sociais rurais, consolidadas ou não, constituídas por um conjunto de edifícios contíguos ou vizinhos, com designação própria, que não se encontram integrados nos perímetros urbanos definidos nos planos municipais e que se encontram delimitados na Planta de Ordenamento - Zonamento do Parque Natural da Serra da Estrela.
 
@@ -1143,7 +1145,7 @@ s) Aglomerados rurais - áreas sociais rurais, consolidadas ou não, constituíd
 
 ###### Artigo 5.º — Identificação dos espaços
 
-Os espaços referidos na secção II deste capítulo, que se encontram delimitados na carta de ordenamento, devidamente identificados na respetiva legenda, incluindo as desagregadas com o zonamento da Albufeira da Cova do Viriato e o zonamento do Parque Natural da Serra da Estrela, são os seguintes:
+Os espaços referidos na secção II deste capítulo, que se encontram delimitados na carta de ordenamento, devidamente identificados na respetiva legenda, incluindo as desagregadas com o zonamento da Albufeira da [nome] e o zonamento do Parque Natural da Serra da Estrela, são os seguintes:
 
 a) Espaços urbanos;
 
@@ -1173,7 +1175,7 @@ h.2) Áreas especiais de proteção (PNSE);
 
 i) Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela;
 
-ii) Zona de proteção da Albufeira da Cova do Viriato;
+ii) Zona de proteção da Albufeira da [nome];
 
 h.3) Áreas de proteção a património arquitetónico e arqueológico classificado;
 
@@ -1675,13 +1677,13 @@ g) Para além do disposto no n.º 5 do artigo 5.ºC, admite-se uma exceção ao 
 
 1 - Os espaços naturais e culturais incluem todas as áreas ou ocorrências pontuais que evidenciam uma maior sensibilidade ecológica, paisagística ou ambiental ou onde se encontrem presentes valores patrimoniais de especial relevância.
 
-2 - Nestes espaços, onde se privilegia a proteção e a conservação dos valores presentes, incluem-se as áreas de proteção e valorização ambiental, as áreas especiais de proteção (Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e Zona de proteção da Albufeira da Cova do Viriato) e ainda as áreas de proteção a património arquitetónico e arqueológico classificado.
+2 - Nestes espaços, onde se privilegia a proteção e a conservação dos valores presentes, incluem-se as áreas de proteção e valorização ambiental, as áreas especiais de proteção (Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e Zona de proteção da Albufeira da [nome]) e ainda as áreas de proteção a património arquitetónico e arqueológico classificado.
 
 3 - As áreas de proteção e valorização ambiental, tal como delimitadas na carta de síntese de ordenamento, correspondem a áreas abrangidas pelos diversos ecossistemas, onde vigora o estipulado no Regime Jurídico da Reserva Ecológica Nacional.
 
-4 - Nas áreas especiais de proteção (áreas incluídas no perímetro do Parque Natural da Serra da Estrela), nomeadamente, as Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e a Zona de proteção da Albufeira da Cova do Viriato, estão definidas, respetivamente, na Planta de ordenamento - zonamento do Parque Natural da Serra da Estrela e na Planta de ordenamento - zonamento da Albufeira da Cova do Viriato.
+4 - Nas áreas especiais de proteção (áreas incluídas no perímetro do Parque Natural da Serra da Estrela), nomeadamente, as Áreas de proteção e de intervenção do Parque Natural da Serra da Estrela e a Zona de proteção da Albufeira da [nome], estão definidas, respetivamente, na Planta de ordenamento - zonamento do Parque Natural da Serra da Estrela e na Planta de ordenamento - zonamento da Albufeira da [nome].
 
-5 - O licenciamento de todo e qualquer uso para as áreas incluídas no perímetro do PNSE e para a área abrangida pela zona de proteção da Albufeira da Cova do Viriato carece de parecer das entidades competentes, estando os seus regimes estabelecidos, respetivamente, no capítulo III e Capítulo IV, do presente regulamento.
+5 - O licenciamento de todo e qualquer uso para as áreas incluídas no perímetro do PNSE e para a área abrangida pela zona de proteção da Albufeira da [nome] carece de parecer das entidades competentes, estando os seus regimes estabelecidos, respetivamente, no capítulo III e Capítulo IV, do presente regulamento.
 
 6 - Consideram-se áreas de proteção a património arquitetónico os locais assinalados na carta de ordenamento, nos quais se considera uma zona de proteção de 50 m em redor dos limites da ocorrência, e ainda o centro histórico da cidade da Covilhã, bem como os núcleos histórico-tradicionais de todos os aglomerados urbanos assinalados na carta de ordenamento e referidos no artigo 6.º do presente Regulamento, conforme definidos enquanto unidades operativas de planeamento (artigo 21.º), para as quais se determina a necessidade de elaboração dos planos de pormenor adequados.
 
@@ -1823,7 +1825,7 @@ UOP 20 - área de intervenção específica da Torre.
 
 ###### Artigo 22.º — Servidões administrativas e restrições de utilidade pública
 
-1 - Para além do que se estabelece no presente Regulamento para os espaços-canais referidos no artigo 18.º, bem como para as ocorrências patrimoniais referidas no artigo 17.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas nas cartas de condicionantes (RAN, REN, outras condicionantes e de forma dessegregada da Albufeira da Cova do Viriato), para as quais vigora o estipulado na lei:
+1 - Para além do que se estabelece no presente Regulamento para os espaços-canais referidos no artigo 18.º, bem como para as ocorrências patrimoniais referidas no artigo 17.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas nas cartas de condicionantes (RAN, REN, outras condicionantes e de forma dessegregada da Albufeira da [nome]), para as quais vigora o estipulado na lei:
 
 a) REN - Reserva Ecológica Nacional;
 
@@ -2243,7 +2245,7 @@ e) Estudo geotécnico.
 
 3 - A construção de infra -estruturas, o alargamento de estradas e a limpeza de taludes em zonas adjacentes às linhas de água não podem ser realizados através do aterro ou destruição das linhas de água e da vegetação aí existente nas áreas de ocorrência das espécies Chioglossa lusitanica, Galemys pyrenaicus e Lacerta shreiberi.
 
-### CAPÍTULO IV — Albufeira da Cova do Viriato
+### CAPÍTULO IV — Albufeira da [nome]
 
 #### SECÇÃO I — Disposições gerais
 
@@ -2265,7 +2267,7 @@ a) A mobilização do solo das encostas adjacentes segundo linhas que não estej
 
 b) A constituição de depósitos de terras soltas em áreas declivosas e sem dispositivos que evitem o seu arrastamento.
 
-3 - A zona reservada, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, destina-se à preservação e regeneração natural do coberto florestal, ao controlo de emissão de substâncias passíveis da diminuição da qualidade da água e à minimização dos processos erosivos nas faixas adjacentes ao plano de água.
+3 - A zona reservada, assinalada na planta de ordenamento - zonamento da Albufeira da [nome], destina-se à preservação e regeneração natural do coberto florestal, ao controlo de emissão de substâncias passíveis da diminuição da qualidade da água e à minimização dos processos erosivos nas faixas adjacentes ao plano de água.
 
 4 - Inserindo-se na zona de proteção, aplica-se à zona reservada o disposto no número anterior, ao qual acresce a seguinte disposição:
 
@@ -2275,11 +2277,11 @@ a) Não são permitidas mobilizações do terreno, à exceção das que sejam de
 
 a) A construção, com exceções de infraestruturas de apoio à utilização da albufeira, nos termos do presente Regulamento;
 
-b) A abertura de novos caminhos, à exceção dos assinalados na planta de ordenamento - zonamento da Albufeira da Cova do Viriato;
+b) A abertura de novos caminhos, à exceção dos assinalados na planta de ordenamento - zonamento da Albufeira da [nome];
 
 c) A construção de vedações perpendiculares à margem que impeçam a livre circulação em torno da albufeira.
 
-6 - A zona de proteção à captação superficial para produção de água para consumo humano, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, abrange uma área com um raio de proteção de 100 m em torno da captação de água, no qual são aplicáveis os condicionamentos decorrentes da legislação em vigor.
+6 - A zona de proteção à captação superficial para produção de água para consumo humano, assinalada na planta de ordenamento - zonamento da Albufeira da [nome], abrange uma área com um raio de proteção de 100 m em torno da captação de água, no qual são aplicáveis os condicionamentos decorrentes da legislação em vigor.
 
 #### SECÇÃO II — Disposições especiais para a área de intervenção
 
@@ -2301,13 +2303,13 @@ d) O espaço de proteção total.
 
 ###### Artigo 42.º — Zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira
 
-1 - A zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira encontra-se demarcada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato e destina-se à preservação da segurança da utilização da zona e a garantir a segurança de pessoas e bens.
+1 - A zona de respeito da barragem e dos órgãos de segurança e utilização da albufeira encontra-se demarcada na planta de ordenamento - zonamento da Albufeira da [nome] e destina-se à preservação da segurança da utilização da zona e a garantir a segurança de pessoas e bens.
 
 2 - Para além do disposto no artigo 38.º, nesta zona é proibida a edificação, com exceção das construções necessárias ao funcionamento da barragem e do sistema de abastecimento.
 
 ###### Artigo 43.º — Ilha
 
-1 - A ilha corresponde à zona de terra emersa quando a albufeira se encontra ao NPA, assinalada na planta de ordenamento - zonamento da Albufeira da Cova do Viriato.
+1 - A ilha corresponde à zona de terra emersa quando a albufeira se encontra ao NPA, assinalada na planta de ordenamento - zonamento da Albufeira da [nome].
 
 2 - Para além do disposto no artigo 38.º, na ilha não é permitido qualquer tipo de construção, sendo o espaço classificado como zona non aedificandi.
 
@@ -2319,7 +2321,7 @@ d) O espaço de proteção total.
 
 ###### Artigo 45.º — Espaço de Proteção Total
 
-Este espaço, assinalado na planta de ordenamento - zonamento da Albufeira da Cova do Viriato, que integra as áreas que do ponto vista da conservação da natureza se consideram de grande relevância, é regulado em Programa Especial.
+Este espaço, assinalado na planta de ordenamento - zonamento da Albufeira da [nome], que integra as áreas que do ponto vista da conservação da natureza se consideram de grande relevância, é regulado em Programa Especial.
 
 ### CAPÍTULO V — Disposições finais
 

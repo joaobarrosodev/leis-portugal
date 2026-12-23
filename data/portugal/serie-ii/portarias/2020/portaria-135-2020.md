@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Neste contexto, torna-se necessário proceder à reprogramação dos encargos pl
 
 Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o previsto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, manda o Governo, pelo Secretário de Estado do Orçamento e pelo Secretário de Estado da Segurança Social, o seguinte:
 
-1.º Os encargos orçamentais decorrentes da execução do contrato de aquisição de serviços de desenvolvimento de software para as iniciativas planeadas no âmbito dos Projetos Contraordenações e Fundo de Garantia Salarial, celebrado em 13 de abril de 2018, com o Agrupamento Altranportugal, S. A., constituído pela Altranportugal, S. A., e pela Altran Innovacion, SL, no valor global de (euro)659 050,00 (seiscentos e cinquenta e nove mil e cinquenta euros), autorizados pela [Portaria n.º 226/2017](https://diariodarepublica.pt/dr/detalhe/portaria/226-2017-107988687), de 17 de julho, publicada no Diário da República, 2.ª série, n.º 154, de 10 de agosto de 2017, são repartidos da seguinte forma (todos os valores infra são acrescidos de IVA à taxa legal em vigor):
+1.º Os encargos orçamentais decorrentes da execução do contrato de aquisição de serviços de desenvolvimento de software para as iniciativas planeadas no âmbito dos Projetos Contraordenações e Fundo de Garantia Salarial, celebrado em 13 de abril de 2018, com o Agrupamento Altranportugal, S. A., constituído pela Altranportugal, S. A., e pela [nome], SL, no valor global de (euro)659 050,00 (seiscentos e cinquenta e nove mil e cinquenta euros), autorizados pela [Portaria n.º 226/2017](https://diariodarepublica.pt/dr/detalhe/portaria/226-2017-107988687), de 17 de julho, publicada no Diário da República, 2.ª série, n.º 154, de 10 de agosto de 2017, são repartidos da seguinte forma (todos os valores infra são acrescidos de IVA à taxa legal em vigor):
 
 2018: (euro)178 571,89 (cento e setenta e oito mil, quinhentos e setenta e um euros e oitenta e nove cêntimos);
 

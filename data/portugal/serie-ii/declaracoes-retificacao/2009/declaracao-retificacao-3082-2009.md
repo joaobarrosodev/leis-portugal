@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Declaração de rectificação n.º 3082/2009
 
 O aviso n.º 20297/2009, publicado no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2009, tornou públicas as listas unitárias de candidatos admitidos no âmbito do procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente técnico (aviso n.º 13000-E/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009). Por terem sido verificadas algumas inexactidões, procede-se à respectiva rectificação, como segue.
 
-1 - No Agrupamento de Escolas Terras de Larus, onde se lê «Adelaide de Jesus Ripado Esteves» deve ler-se «Adelaide de Jesus Ripado Estevens».
+1 - No Agrupamento de Escolas Terras de Larus, onde se lê «[nome]» deve ler-se «[nome]».
 
 2 - No Agrupamento de Escolas de Vialonga, onde se lê:
 
-«Maria Ofélia Henrique Fonte Neves
+«[nome]
 
-Sandra Paula Ventura Marques
+[nome]
 
-Sônia Helena Guerra Correia»
+[nome]»
 
 deve ler-se:
 
-«Sandra Paula Ventura Marques
+«[nome]
 
-Sônia Helena Guerra Correia»
+[nome]»
 
 3 - No Agrupamento de Escolas Luís de Camões, onde se lê:
 
-«Mónica Sofia da Silva Cruz
+«[nome]
 
-Paula Cristina Paiva Rodrigues C. Ferreira»
+[nome]»
 
 deve ler-se:
 
-«Mónica Sofia da Silva Cruz»
+«[nome]»
 
 26 de Novembro de 2009. - O Director Regional, José Joaquim Machado Courinha Leitão.
 

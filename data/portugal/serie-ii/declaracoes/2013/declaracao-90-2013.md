@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2316193:por
 title: Declaração n.º 90/2013
 short_title: null
-summary: Conclusão do período experimental na carreira/categoria de assistente técnico da trabalhadora Paula Alexandra Vieira
-  de Assunção Castanha Pires
+summary: Conclusão do período experimental na carreira/categoria de assistente técnico da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração n.º 90/2013
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do Ministério da Defesa Nacional, a trabalhadora Paula Alexandra Vieira de Assunção Castanha Pires concluiu, com sucesso, o respetivo período experimental na carreira/categoria de assistente técnico.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do Ministério da Defesa Nacional, a trabalhadora [nome] concluiu, com sucesso, o respetivo período experimental na carreira/categoria de assistente técnico.
 
 16 de abril de 2013. - O Secretário-Geral, Gustavo André Esteves Alves Madeira.
 

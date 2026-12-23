@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ b) 42 ECTS pela realização de um Trabalho de Projeto.
 
 1 - Para obter o grau de mestre, os alunos terão que desenvolver um Trabalho de Projeto.
 
-2 - Estão disponíveis 3 formatos de Trabalho de Projeto: Field Lab, Directed Research e Directed Internship.
+2 - Estão disponíveis 3 formatos de Trabalho de Projeto: Field Lab, Directed Research e [nome].
 
 3 - No desenvolvimento do trabalho de projeto, a cada aluno será atribuído um Professor que terá o papel de Orientador.
 
@@ -201,7 +203,7 @@ b) 42 ECTS pela realização de um Trabalho de Projeto.
 
 ###### Artigo 13.º — Regras sobre a Apresentação e Entrega do Trabalho de Projeto e sua Apreciação
 
-1 - Os Professores apresentam as propostas de tema dos Trabalhos de Projeto nos seus diferentes formatos (Field Lab, Directed Research e Directed Internship). Os alunos escolhem o seu tema de Trabalho de Projeto de entre estas propostas de tema.
+1 - Os Professores apresentam as propostas de tema dos Trabalhos de Projeto nos seus diferentes formatos (Field Lab, Directed Research e [nome]). Os alunos escolhem o seu tema de Trabalho de Projeto de entre estas propostas de tema.
 
 2 - O relatório final do Trabalho de Projeto deve ser entregue pelo candidato ao Diretor de Programa, acompanhado de requerimento a solicitar a sua defesa.
 

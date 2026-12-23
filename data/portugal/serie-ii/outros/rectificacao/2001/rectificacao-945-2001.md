@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,4 +91,4 @@ validation:
 
 Rectificação n.º 945/2001. - Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 79, de 3 de Abril de 2001, rectifica-se o número do regulamento da CMVM, pelo que onde se lê "Regulamento da CMVM n.º 5/2001" deve ler-se "Regulamento da CMVM n.º 1/2001".
 
-3 de Abril de 2001. - Pelo Conselho Directivo: Fernando Teixeira dos Santos (presidente) - Luís Lopes Laranjo (vice-presidente).
+3 de Abril de 2001. - Pelo Conselho Directivo: [nome] (presidente) - [nome] (vice-presidente).

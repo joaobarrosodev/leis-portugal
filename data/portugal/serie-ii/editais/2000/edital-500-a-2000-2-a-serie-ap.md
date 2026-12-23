@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Edital n.º 500-A/2000 (2.ª série) - AP
 
-Edital n.º 500-A/2000 (2.ª série) - AP. - Rectificação ao edital n.º 332/2000. - Plano de Pormenor da ex-MAGUE, Alverca do Ribatejo - abertura de inquérito administrativo. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira, rectifica o edital n.º 332/2000, de 6 de Dezembro, no sentido de nele passar a constar que o respectivo processo pode ser consultado na Junta de Freguesia de Alverca do Ribatejo, sita na Rua do Dr. Miguel Bombarda, 23, ou no Serviço de Expediente e Arquivo do Departamento de Habitação e Urbanismo, sito na Travessa do Curral, 24, em Vila Franca de Xira.
+Edital n.º 500-A/2000 (2.ª série) - AP. - Rectificação ao edital n.º 332/2000. - Plano de Pormenor da ex-MAGUE, Alverca do Ribatejo - abertura de inquérito administrativo. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira, rectifica o edital n.º 332/2000, de 6 de Dezembro, no sentido de nele passar a constar que o respectivo processo pode ser consultado na Junta de Freguesia de Alverca do Ribatejo, sita na Rua [morada], ou no Serviço de Expediente e Arquivo do Departamento de Habitação e Urbanismo, sito na Travessa [morada], em Vila Franca de Xira.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicado na 2.ª série do Diário da República, bem como nos órgãos de comunicação social.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 18 de Dezembro de 2000. - A Presidente da Câmara, Maria da Luz Rosinha.

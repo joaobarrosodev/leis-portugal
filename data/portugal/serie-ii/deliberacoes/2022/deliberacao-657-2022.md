@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 657/2022
 
-Em reunião realizada a 9 de maio de 2022, e após a adequada apreciação da documentação referente ao processo eleitoral respetivo, remetida pelo Conselho Geral a 2 de maio de 2022, ao abrigo do n.º 1 do artigo 12.º do Regulamento para a Eleição do Reitor da Universidade de Aveiro, publicado no Diário da República n.º 222, 2.ª série, de 16 de novembro, o Conselho de Curadores deliberou, no exercício da competência consagrada na alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade de Aveiro, publicados em anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de abril, por unanimidade dos membros presentes, e no cumprimento do disposto no n.º 2 do artigo 10.º dos mesmos Estatutos, homologar a eleição do Senhor Professor Doutor Paulo Jorge dos Santos Gonçalves Ferreira para Reitor da Universidade de Aveiro.
+Em reunião realizada a 9 de maio de 2022, e após a adequada apreciação da documentação referente ao processo eleitoral respetivo, remetida pelo Conselho Geral a 2 de maio de 2022, ao abrigo do n.º 1 do artigo 12.º do Regulamento para a Eleição do Reitor da Universidade de Aveiro, publicado no Diário da República n.º 222, 2.ª série, de 16 de novembro, o Conselho de Curadores deliberou, no exercício da competência consagrada na alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade de Aveiro, publicados em anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de abril, por unanimidade dos membros presentes, e no cumprimento do disposto no n.º 2 do artigo 10.º dos mesmos Estatutos, homologar a eleição do Senhor Professor Doutor [nome] para Reitor da Universidade de Aveiro.
 
 Produz efeitos nos termos do n.º 6 do artigo 34.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro.
 

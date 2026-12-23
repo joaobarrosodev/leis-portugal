@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ Depois de lido e aprovado vai o presente contrato de execução ser assinado pel
 
 1 - Lista de pessoal não docente com relação laboral ao ME, à Câmara Municipal e às escolas, em exercício de funções, em Junho de 2008, nos estabelecimentos de educação e ensino do município:
 
-I. AE António Feijó
+[nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/10/200000000/4178741791.pdf)
 

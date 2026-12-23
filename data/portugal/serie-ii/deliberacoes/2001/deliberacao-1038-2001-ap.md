@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1038/2001 - AP. - Por deliberação de 4 de Abril de 2001 do conselho de administração:
 
-Ana Fátima Lemos Almeida Pinto Dias - celebrado contrato de trabalho a termo certo em 6 de Abril de 2001, por urgente conveniência de serviço, por quatro meses, eventualmente renovável, ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções idênticas às de auxiliar de acção médica.
+[nome] - celebrado contrato de trabalho a termo certo em 6 de Abril de 2001, por urgente conveniência de serviço, por quatro meses, eventualmente renovável, ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções idênticas às de auxiliar de acção médica.
 
 26 de Abril de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

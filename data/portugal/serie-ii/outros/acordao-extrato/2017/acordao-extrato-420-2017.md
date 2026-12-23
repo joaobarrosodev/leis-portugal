@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ b) Em consequência, conceder provimento ao recurso, ordenando-se a reforma da d
 
 Sem custas.
 
-Lisboa, 13 de julho de 2017. - Maria de Fátima Mata-Mouros - João Pedro Caupers - Claudio Monteiro - José Teles Pereira - Manuel da Costa Andrade.
+Lisboa, 13 de julho de 2017. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

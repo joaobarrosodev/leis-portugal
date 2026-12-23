@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ o) Um representante da restauração do concelho, devidamente legitimado;
 
 p) Um representante da Rota dos Vinhos do Marco, devidamente legitimado;
 
-q) Um representante da Confraria do Anho Assado com Arroz de Forno, devidamente legitimado;
+q) Um representante da [nome] com Arroz de Forno, devidamente legitimado;
 
 r) Um representante dos Presidentes das Juntas de Freguesia do concelho, a nomear pela Assembleia Municipal.
 

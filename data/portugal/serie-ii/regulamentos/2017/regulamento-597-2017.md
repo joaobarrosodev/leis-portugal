@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Regulamento de Gestão, Utilização e Funcionamento do Estádio Municipal de Ca
 
 Nota justificativa
 
-«A atividade física e o Desporto são para o Homem formas de expressão, que para além de contribuir para o seu aperfeiçoamento, são um meio de aceder ao seu conhecimento e à sua descoberta. Atualmente, o desporto possui um conjunto de valor que lhe promove uma autêntica dimensão da cultura humana, na medida em que o seu progresso resulta da atividade criadora do homem e da ação modeladora da sociedade» (Ferreira e Nery, 1996).
+«A atividade física e o Desporto são para o Homem formas de expressão, que para além de contribuir para o seu aperfeiçoamento, são um meio de aceder ao seu conhecimento e à sua descoberta. Atualmente, o desporto possui um conjunto de valor que lhe promove uma autêntica dimensão da cultura humana, na medida em que o seu progresso resulta da atividade criadora do homem e da ação modeladora da sociedade» ([nome], 1996).
 
 Sem dúvida alguma que o desporto é um fenómeno social total uma vez que interage com os vários sistemas que compõem a vida moderna, nomeadamente a tecnologia, a cultura, a economia, a sociedade e também a política. Desta forma podemos afirmar que a prática de atividades desportivas constitui um importante fator de equilíbrio, bem-estar e desenvolvimento da sociedade, com indubitáveis benefícios para a saúde dos cidadãos, e que mereceu consagração constitucional no artigo 79.º da Constituição da República Portuguesa.
 

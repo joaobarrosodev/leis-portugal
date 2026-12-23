@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1756/2002 - AP. - Por deliberação de 30 de Julho de 2002 do conselho de administração deste Hospital:
 
-Sofia Alexandra Mendonça Fatela Pinto, técnica de 2.ª classe de fisioterapia do quadro de pessoal do Hospital de São José - nomeada definitivamente, precedendo concurso, técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
+[nome], técnica de 2.ª classe de fisioterapia do quadro de pessoal do Hospital de São José - nomeada definitivamente, precedendo concurso, técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
 
-Ana Paula Botelho de Sequeira, Isabel Alexandra Antunes da Silva e Ricardo Luís Marques Paulino - nomeados provisoriamente, precedendo concurso, técnicos de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], [nome] - nomeados provisoriamente, precedendo concurso, técnicos de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

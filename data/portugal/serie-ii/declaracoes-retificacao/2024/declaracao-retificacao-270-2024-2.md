@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Assim, onde se lê:
 
-"Amílcar Peralta Ribeiro, Situação a 31 de outubro de 2023, Escalão 3, Índice 500, Nível Remuneratório da TRU 25, Remuneração base 1 807,04€, e Situação a 1 de novembro de 2023, Posição Remuneratória Entre 1.ª e 2.ª, Nível Remuneratório da TRU Entre 24 e 28, Remuneração base 1 807,04€,"
+"[nome], Situação a 31 de outubro de 2023, Escalão 3, Índice 500, Nível Remuneratório da TRU 25, Remuneração base 1 807,04€, e Situação a 1 de novembro de 2023, Posição Remuneratória Entre 1.ª e 2.ª, Nível Remuneratório da TRU Entre 24 e 28, Remuneração base 1 807,04€,"
 
 deve ler-se:
 
-"Amílcar Peralta Ribeiro, Situação a 31 de outubro de 2023, Escalão 4, Índice 540, Nível Remuneratório da TRU Entre 27 e 28, Remuneração base 1947,39 €, e Situação a 1 de novembro de 2023, Posição Remuneratória Entre 1.ª e 2.ª, Nível Remuneratório da TRU Entre 24 e 28, Remuneração base 1947,39 €"
+"[nome], Situação a 31 de outubro de 2023, Escalão 4, Índice 540, Nível Remuneratório da TRU Entre 27 e 28, Remuneração base 1947,39 €, e Situação a 1 de novembro de 2023, Posição Remuneratória Entre 1.ª e 2.ª, Nível Remuneratório da TRU Entre 24 e 28, Remuneração base 1947,39 €"
 
 22 de março de 2024. - O Secretário-Geral da Educação e Ciência, Raul Capaz Coelho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 1793/2001 - AP. - Por deliberação de 24 de Agosto de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Paula Monteiro Duarte - nomeada definitivamente, em resultado de concurso, assessora do ramo de farmácia da carreira de técnico superior de saúde do quadro deste Centro, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeada definitivamente, em resultado de concurso, assessora do ramo de farmácia da carreira de técnico superior de saúde do quadro deste Centro, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Miguel Leite - prorrogada a nomeação como chefe da Secção de Movimentação de Pessoal, em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 18 de Agosto de 2001.
+[nome] - prorrogada a nomeação como chefe da Secção de Movimentação de Pessoal, em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 18 de Agosto de 2001.
 
-Ana Luísa Simões Figueiras dos Santos - prorrogada a nomeação como chefe da Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 1 de Setembro de 2001.
+[nome] - prorrogada a nomeação como chefe da Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 1 de Setembro de 2001.
 
 13 de Setembro de 2001. - A Chefe da Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, Ana Luísa Figueiras.

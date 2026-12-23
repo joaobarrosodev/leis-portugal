@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1403/2006
 
-Por deliberação de 28 de Abril de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a prorrogação do regime de horário acrescido à técnica superior de saúde, ramo de laboratório, Manuela Maria Neves Coelho Cardoso, pelo período de um ano e com efeitos a partir de 5 de Fevereiro de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por deliberação de 28 de Abril de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a prorrogação do regime de horário acrescido à técnica superior de saúde, ramo de laboratório, [nome], pelo período de um ano e com efeitos a partir de 5 de Fevereiro de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 13 de Julho de 2006. - O Coordenador, José Agostinho Dias de Castro de Freitas.

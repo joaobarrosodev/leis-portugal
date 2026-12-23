@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:876111420:por
 title: Deliberação n.º 1048/2024
 short_title: null
-summary: Renovação da comissão de serviço da dirigente intermédia de 2.º grau Paula Alexandra da Cunha Almeida.
+summary: Renovação da comissão de serviço da dirigente intermédia de 2.º grau [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1048/2024
 
-Renovação da comissão de serviço da dirigente intermédia de 2.º grau Paula Alexandra da Cunha Almeida
+Renovação da comissão de serviço da dirigente intermédia de 2.º grau [nome]
 
 1 - Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do pessoal dirigente dos serviços e organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, dá-se adequada publicidade à deliberação do Conselho Diretivo deste Instituto de 11/7/2024, exarada no ponto 6 da ata n.º 68.
 
-2 - Nessa conformidade foi renovada a comissão de serviço da Mestre Paula Alexandra da Cunha Almeida, por mais três anos, como Chefe da Divisão de Sistemas de Informação e Comunicações (DivSI), com efeitos a 3/10/2024.
+2 - Nessa conformidade foi renovada a comissão de serviço da Mestre [nome], por mais três anos, como Chefe da Divisão de Sistemas de Informação e Comunicações (DivSI), com efeitos a 3/10/2024.
 
 17 de julho de 2024. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

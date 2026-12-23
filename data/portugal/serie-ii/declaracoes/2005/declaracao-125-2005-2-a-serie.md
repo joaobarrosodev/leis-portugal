@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 125/2005 (2.ª série)
 
-Declaração n.º 125/2005 (2.ª série). - Para os devidos efeitos se declara que Elisabete da Conceição Leitão Galhardas, 45.ª classificada na lista de classificação final dos candidatos aprovados no concurso interno geral de ingresso na categoria de enfermeiro, da carreira de enfermagem, publicado no Diário da República, 2.ª série, n.º 242, de 18 de Outubro de 2003, declarou não estar interessada em ocupar o referido lugar, pelo que se abate à lista de classificação final publicada no Diário da República, 2.ª série, n.º 260, de 5 de Novembro de 2004, conforme alínea a) do n.º 2 do artigo 41.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
+Declaração n.º 125/2005 (2.ª série). - Para os devidos efeitos se declara que [nome], 45.ª classificada na lista de classificação final dos candidatos aprovados no concurso interno geral de ingresso na categoria de enfermeiro, da carreira de enfermagem, publicado no Diário da República, 2.ª série, n.º 242, de 18 de Outubro de 2003, declarou não estar interessada em ocupar o referido lugar, pelo que se abate à lista de classificação final publicada no Diário da República, 2.ª série, n.º 260, de 5 de Novembro de 2004, conforme alínea a) do n.º 2 do artigo 41.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
 
 27 de Abril de 2005. - O Administrador Executivo, Francisco Guerreiro.

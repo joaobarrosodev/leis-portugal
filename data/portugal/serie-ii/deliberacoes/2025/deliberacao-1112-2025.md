@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:933552643:por
 title: Deliberação n.º 1112/2025
 short_title: null
-summary: Delegação de competências na diretora da Área de Gestão de Doentes, Dr.ª Ana Margarida Vaz da Cunha Lopes.
+summary: Delegação de competências na diretora da Área de Gestão de Doentes, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído nos Estatutos das Unidades Locais de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde de São José, E. P. E. (ULS São José), deliberou delegar:
 
-1 - Na Diretora da Área de Gestão de Doentes, Dra. Ana Margarida Vaz da Cunha Lopes, sem a faculdade de subdelegar, à exceção da alínea g), os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
+1 - Na Diretora da Área de Gestão de Doentes, Dra. [nome], sem a faculdade de subdelegar, à exceção da alínea g), os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
 
 a) Autorizar deslocações em serviço, do pessoal sob sua coordenação, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, tendo como limite de despesa o valor de duzentos e cinquenta euros;
 

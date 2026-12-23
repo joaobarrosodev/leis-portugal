@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2534388:por
 title: Deliberação n.º 1951/2008
 short_title: null
-summary: Autorizada a atribuição do regime de horário acrescido ao enfermeiro-chefe António Santos da Conceição Machado
+summary: Autorizada a atribuição do regime de horário acrescido ao enfermeiro-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1951/2008
 
-Por deliberação de 26/06/2008, do conselho directivo da Administra Regional de Saúde do Norte, I. P, foi autorizada a António Santos da Conceição Machado, enfermeira-chefe, a atribuição do regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, com efeitos a 2008/06/01.
+Por deliberação de 26/06/2008, do conselho directivo da Administra Regional de Saúde do Norte, I. P, foi autorizada a [nome], enfermeira-chefe, a atribuição do regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, com efeitos a 2008/06/01.
 
 14 de Julho de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

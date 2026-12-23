@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Edital n.º 6/2016
 
-Paulo Alexandre Homem de Oliveira Fonseca, Presidente da Câmara Municipal de Ourém, torna público que, nos termos do artigo 56.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, do n.º 2, do artigo 47.º, do Código do Procedimento Administrativo, do n.º 2 do artigo 36.º da Lei supra mencionada e em cumprimento da deliberação camarária tomada em reunião de 30 de outubro de 2015, foi delegada no Senhor Vereador Nazareno José Menitra do Carmo, com faculdade de subdelegação, a competência para a direção dos procedimentos administrativos referentes a pedidos de indemnização civil, por danos causados em veículos, em vias sob a jurisdição do Município de Ourém
+Paulo Alexandre Homem de Oliveira Fonseca, Presidente da Câmara Municipal de Ourém, torna público que, nos termos do artigo 56.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, do n.º 2, do artigo 47.º, do Código do Procedimento Administrativo, do n.º 2 do artigo 36.º da Lei supra mencionada e em cumprimento da deliberação camarária tomada em reunião de 30 de outubro de 2015, foi delegada no Senhor [nome], com faculdade de subdelegação, a competência para a direção dos procedimentos administrativos referentes a pedidos de indemnização civil, por danos causados em veículos, em vias sob a jurisdição do Município de Ourém
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos de estilo.
 

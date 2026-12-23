@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,182 +88,182 @@ Deliberação n.º 1085/2000 - AP. - Por deliberação de 23 de Março de 2000 d
 
 Nomeados, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeiros, do quadro deste Centro, com efeitos a 27 de Março de 2000:
 
-Aldina Maria Pacheco Vasconcelos Silva Casimiro.
+[nome].
 
-Alice Maria Santos Miranda.
+[nome].
 
-Alexandra Alves Braga.
+[nome].
 
-Alexandra Cristina Gonçalves Loureiro.
+[nome].
 
-Ana Bela Anjos Anfonso.
+[nome].
 
-Ana Belén Blanco Valcarce.
+[nome].
 
-Ana Catarina Patrocínio Sequeira.
+[nome].
 
-Ana Lúcia Moura Caseiro Morais.
+[nome].
 
-Ana Maria Marques Pires.
+[nome].
 
-Ana Margarida Cruz Santos.
+[nome].
 
-Ana Maria Almeida Carvalho Loureiro.
+[nome].
 
-Ana Patrícia Pais Miranda.
+[nome].
 
-Ana Raquel Carvalho Eira Marques Branco.
+[nome].
 
-António Manuel Coisinha Gonçalves.
+[nome].
 
-Carina Lopes José.
+[nome].
 
-Carla Maria Almeida Henriques Costa.
+[nome].
 
-Carlos Daniel Silva Ventura.
+[nome].
 
-Carlos Manuel Bandeira Rodrigues.
+[nome].
 
-Carla Patrícia Sousa Andrade.
+[nome].
 
-Carmen Rute Sousa Cardoso.
+[nome].
 
-Carmo Joana Correia Brito Reis.
+[nome].
 
-Cesário Manuel Pimenta Pires.
+[nome].
 
-Cláudia Sofia Jesus Rocha.
+[nome].
 
-Cláudia Sofia Silva Branco.
+[nome].
 
-Cristina Alexandra Sousa e Silva.
+[nome].
 
-Edite Sofia Faísca Bento.
+[nome].
 
-Eduardo Carlos Almeida Portugal.
+[nome].
 
-Elisabete Oliveira Ferreira Amoedo.
+[nome].
 
-Fátima Conceição Costa Penim.
+[nome].
 
-Filipa Eduarda Rodrigues Vasconcelos Branquinho Almeida.
+[nome].
 
-Filipa Rosário Abreu Viúla Monteiro.
+[nome].
 
-Francisco Javier Martinez Lores.
+[nome].
 
-Francisco José Alves Martins.
+[nome].
 
-Francisco José Liranzo Fernandez.
+[nome].
 
-Helena Maria Hino Mila.
+[nome].
 
-Helena Sofia Azevedo Oliveira Magalhães.
+[nome].
 
-Idília Silva Barata Moreira Garrido.
+[nome].
 
-Inês Santos Estevinho Fronteira.
+[nome].
 
-Isabel Maria Mera Garcia.
+[nome].
 
-Joana Maria Esteves Coimbra Gramacho.
+[nome].
 
-Laura Montes Carábias.
+[nome].
 
-Lisete Céu Pereira Camões Portugal.
+[nome].
 
-Luís António Gomes Duarte.
+[nome].
 
-Luís Jorge Cunha Rodrigues Pires.
+[nome].
 
-Manuel António Lopes Rodrigues.
+[nome].
 
-Margarida Bravo Mártires Antunes Cerveira.
+[nome].
 
-Margarida Maria Vieira Dias Antunes.
+[nome].
 
-Magda Cátia Santos Melo Soares.
+[nome].
 
-Maria de Las Nieves Escudero Casquero.
+[nome].
 
-Maria Elisabete Pires Gaspar.
+[nome].
 
-Maria Isabel Fatuarte Albarrán.
+[nome].
 
-Maria José Esteves Pereira Mendes.
+[nome].
 
-Maria Margarida Mouta Lopes.
+[nome].
 
-Maria Olga Gosendo Vidal.
+[nome].
 
-Marta Gonçalves Rodrigues Silva.
+[nome].
 
-Marta Isabel Silveira Mendes Esteves.
+[nome].
 
-Marta Sofia Carvalho Ribeiro.
+[nome].
 
-Michelle André Cruz.
+[nome].
 
-Mónica Alexandra Neves Canhoto.
+[nome].
 
-Mónica Manuel Silva.
+[nome].
 
-Mónica Sofia Domingues Martins.
+[nome].
 
-Olga Regina Fernandes Duarte Ribeiro.
+[nome].
 
-Patrícia Maria Fernandes Rosa.
+[nome].
 
-Paula Cristina Dias Esteves.
+[nome].
 
-Paula Cristina Ratola Barranho Mata Medeiros.
+[nome].
 
-Paulo Jorge Mendes Cunha.
+[nome].
 
-Pedro Miguel Varanda Queiroz.
+[nome].
 
-Rafael German Bérmudez Garcia.
+[nome].
 
-Raquel Mota Baía Sacarrão.
+[nome].
 
-Regina Raquel Pereira Rodrigues.
+[nome].
 
-Sandra Chambino Pires.
+[nome].
 
-Sandra Isabel Seguro Baptista Godinho.
+[nome].
 
-Sara Alexandra Bruno Moncarcha.
+[nome].
 
-Sílvia Maria Gonçalves Silva.
+[nome].
 
-Sofia Alexandra Ribeiro Simão.
+[nome].
 
-Sónia Alexandra Simões Costa.
+[nome].
 
-Sónia Fernandes Silva.
+[nome].
 
-Sónia Rute Silva Palmela.
+[nome].
 
-Sónia Sara Simões Ambrósio.
+[nome].
 
-Susana Sofia Abreu Miguel.
+[nome].
 
-Teresa Sofia Nabais Pena.
+[nome].
 
-Vanda Cristina Silva Jorge.
+[nome].
 
-Vanessa Saraiva Cesário Borges Costa.
+[nome].
 
-Vasco Miguel Carvalho d'Oliveira.
+[nome].
 
-Gentileza Amélia Menezes Gomes Silva - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 28 de Março de 2000.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 28 de Março de 2000.
 
-Madalena Isabel Batanete Cabral - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 3 de Abril de 2000.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 3 de Abril de 2000.
 
-Alberto Alonso Pereiras e Marta Miguelez Liébana - nomeados, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeiros, do quadro deste Centro, com efeitos a 5 de Abril de 2000.
+[nome] - nomeados, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeiros, do quadro deste Centro, com efeitos a 5 de Abril de 2000.
 
-Mónica Alexandra Gonçalves Mota - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 7 de Abril de 2000.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 7 de Abril de 2000.
 
-Maria Amélia Sobral Hernandez - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 13 de Abril de 2000.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, precedendo concurso, enfermeira, do quadro deste Centro, com efeitos a 13 de Abril de 2000.
 
 29 de Maio de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

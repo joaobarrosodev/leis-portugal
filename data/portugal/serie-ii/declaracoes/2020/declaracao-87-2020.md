@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:145131872:por
 title: Declaração n.º 87/2020
 short_title: null
-summary: Declara que o assistente operacional, com a categoria de manobrador, Márcio Gabriel Bento Serras concluiu com sucesso
-  o seu período experimental
+summary: Declara que o assistente operacional, com a categoria de manobrador, [nome] concluiu com sucesso o seu período experimental
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração n.º 87/2020
 
-Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, alterada pela [Lei n.º 84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, declara-se que o trabalhador Márcio Gabriel Bento Serras, contratado por esta Câmara Municipal em regime de contrato de trabalho em funções públicas por tempo indeterminado, por contrato celebrado em 16 de março de 2020, concluiu com sucesso o seu período experimental em 15 de junho de 2020, na carreira de Assistente Operacional, na categoria de Manobrador, com 14,02 valores, de acordo com o processo de avaliação, elaborado nos termos do disposto nos artigos 45.º e 46.º da LTFP, que se encontra arquivado no seu processo individual, sendo o tempo de duração do período experimental, contado para efeitos da atual carreira e categoria.
+Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, alterada pela [Lei n.º 84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, declara-se que o trabalhador [nome], contratado por esta Câmara Municipal em regime de contrato de trabalho em funções públicas por tempo indeterminado, por contrato celebrado em 16 de março de 2020, concluiu com sucesso o seu período experimental em 15 de junho de 2020, na carreira de Assistente Operacional, na categoria de Manobrador, com 14,02 valores, de acordo com o processo de avaliação, elaborado nos termos do disposto nos artigos 45.º e 46.º da LTFP, que se encontra arquivado no seu processo individual, sendo o tempo de duração do período experimental, contado para efeitos da atual carreira e categoria.
 
 15 de setembro de 2020. - O Presidente da Câmara, António Miguel Cabedal Borges.
 

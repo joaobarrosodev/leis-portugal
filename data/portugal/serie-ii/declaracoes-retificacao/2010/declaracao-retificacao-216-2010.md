@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,25 +103,25 @@ e, onde se lê:
 
 «Lista unitária de classificação final
 
-Pedro Manuel Lobo Rocha - 18,68
+[nome] - 18,68
 
-Carlos Alberto Abraços Albano - 12,88»
+[nome] - 12,88»
 
 deve ler-se:
 
 «Lista de classificação final
 
-Pedro Manuel Lobo Rocha - 18,68
+[nome] - 18,68
 
-Carlos Alberto Abraços Albano - 12,88
+[nome] - 12,88
 
 Candidatos excluídos:
 
-Filipe Manuel de Oliveira Garcia *
+[nome] *
 
-Manuel António Rosa Lopes Baptista **
+[nome] **
 
-Paulo Jorge Vaz Rodrigues **
+[nome] **
 
 Legenda:
 

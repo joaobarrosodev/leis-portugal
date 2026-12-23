@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1532/2002 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 6 de Junho de 2002:
 
-Drs. Augusto Manuel de Almeida Lourenço, Eliseu Augusto Matias Silva e Paulo Manuel Alexandre Costa Correia - nomeados assistentes graduados de cirurgia geral, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de cirurgia geral, com efeitos a 13 de Maio de 2002.
+Drs. [nome], [nome] - nomeados assistentes graduados de cirurgia geral, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de cirurgia geral, com efeitos a 13 de Maio de 2002.
 
 11 de Junho de 2002. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

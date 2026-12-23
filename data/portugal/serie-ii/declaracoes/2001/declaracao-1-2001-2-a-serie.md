@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Declaração n.º 1/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-
 
 Associação Académica de Santarém, com sede em Santarém.
 
-Associação Cultural e Recreativa Jograis de Gogim, com sede em São Martinho das Chãs, Armamar.
+Associação Cultural e Recreativa [nome], com sede em São Martinho das Chãs, Armamar.
 
 Associação Comercial e Industrial de Bragança, com sede em Bragança.
 
 Associação IN LOCO, com sede em Faro.
 
-Banda de Música de Mateus, com sede em Mateus, Vila Real.
+Banda de Música [nome], com sede em Mateus, Vila Real.
 
 Clube Desportivo do Furadouro, com sede em Ovar.
 

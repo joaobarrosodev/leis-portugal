@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 507/2004 (2.ª série) - AP. - Manuel João Fontainhas Condenado, presidente da Câmara Municipal de Vila Viçosa:
 
-Faz público, que a Assembleia Municipal de Vila Viçosa, na 3.ª sessão ordinária realizada a 18 de Junho de 2004, aprovou a proposta de Regulamento de Atribuição do Prémio Bento de Jesus Caraça, a qual, sob forma de projecto, foi publicada no apêndice n.º 31 ao Diário da República, 2.ª série, n.º 53, de 3 de Março de 2004, e objecto de apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro.
+Faz público, que a Assembleia Municipal de Vila Viçosa, na 3.ª sessão ordinária realizada a 18 de Junho de 2004, aprovou a proposta de Regulamento de Atribuição do Prémio [nome], a qual, sob forma de projecto, foi publicada no apêndice n.º 31 ao Diário da República, 2.ª série, n.º 53, de 3 de Março de 2004, e objecto de apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro.
 
 Para constar e legais efeitos se faz público o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 

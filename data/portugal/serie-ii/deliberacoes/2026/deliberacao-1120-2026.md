@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ O conselho diretivo do ICAD, I. P., em reunião realizada em 23 de setembro de 2
 
 1 - Distribuição de pelouros
 
-1.1 - À Presidente do conselho diretivo, Professora Doutora Joana de Almeida Caçador Teixeira Carvalho Guerra, é atribuída a responsabilidade pela coordenação e gestão dos seguintes órgãos, unidades orgânicas/serviços e áreas:
+1.1 - À Presidente do conselho diretivo, Professora [nome], é atribuída a responsabilidade pela coordenação e gestão dos seguintes órgãos, unidades orgânicas/serviços e áreas:
 
 a) Departamento de Intervenção Integrada (DII) e Unidade de Referência e Cuidados Integrados (URCI) sem prejuízo do ponto 1.2 alínea a);
 
@@ -147,7 +149,7 @@ c) Gabinete de Relações Internacionais e Cooperação (GRIC);
 
 d) Unidade de Controlo e Auditoria Internos (UCAI);
 
-e) Unidades de Intervenção Local em Comportamentos Aditivos e Dependências (UIL-CAD) e núcleos de intervenção regional, sem prejuízo das competências atribuídas à Vogal Ana Sofia Roseira da Silva Albuquerque Franco, em matéria de prevenção e de redução de riscos e minimização de danos (RRMD), bem como das competências atribuídas ao Vogal Marco António Garcia da Silva em matéria de recursos humanos, gestão financeira, patrimonial e tecnológica, e ainda das demais competências que o Conselho Diretivo venha a distribuir pelos seus membros.
+e) Unidades de Intervenção Local em Comportamentos Aditivos e Dependências (UIL-CAD) e núcleos de intervenção regional, sem prejuízo das competências atribuídas à Vogal [nome], em matéria de prevenção e de redução de riscos e minimização de danos (RRMD), bem como das competências atribuídas ao Vogal [nome] em matéria de recursos humanos, gestão financeira, patrimonial e tecnológica, e ainda das demais competências que o Conselho Diretivo venha a distribuir pelos seus membros.
 
 f) Comissão de Ética;
 
@@ -159,7 +161,7 @@ i) Assessoria ao Coordenador Nacional para os Comportamentos Aditivos e as Depen
 
 j) Articulação com o Conselho Clínico e acompanhamento da governação clínica.
 
-1.2 - À Vogal do conselho diretivo, Mestre Ana Sofia Roseira da Silva Albuquerque Franco, é atribuída a responsabilidade pela coordenação e gestão dos seguintes serviços/unidades orgânicas:
+1.2 - À Vogal do conselho diretivo, Mestre [nome], é atribuída a responsabilidade pela coordenação e gestão dos seguintes serviços/unidades orgânicas:
 
 a) Unidade de Prevenção e Promoção da Saúde (UPPS);
 
@@ -169,7 +171,7 @@ c) Gabinete de Coordenação da Intervenção em Dissuasão (GCID) e comissões 
 
 d) Unidades de Intervenção Local em Comportamentos Aditivos e Dependências (UIL-CAD) e núcleos de intervenção regional, no que respeita às matérias de prevenção e de redução de riscos e minimização de danos (RRMD)
 
-1.3 - Ao Vogal do conselho diretivo, Licenciado Marco António Garcia da Silva, é atribuída a responsabilidade pela coordenação e gestão dos seguintes serviços/unidades orgânicas:
+1.3 - Ao Vogal do conselho diretivo, Licenciado [nome], é atribuída a responsabilidade pela coordenação e gestão dos seguintes serviços/unidades orgânicas:
 
 a) Departamento de Administração de Recursos (DAR), Unidade de Recursos Financeiros (URF) e Unidade de Recursos Humanos (URH);
 
@@ -183,7 +185,7 @@ c) Unidades de Intervenção Local em Comportamentos Aditivos e Dependências (U
 
 Ao abrigo do disposto no n.º 5 do artigo 5.º do [Decreto-Lei n.º 89/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2023-222645049), de 11 de outubro, no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e no artigo 44.º do Código do Procedimento Administrativo, o conselho diretivo delega:
 
-2.1 - Na Presidente, Professora Doutora Joana de Almeida Caçador Teixeira Carvalho Guerra, a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
+2.1 - Na Presidente, Professora [nome], a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
 
 2.1.1 - Relativamente às áreas, departamentos, unidades e serviços sob a sua gestão:
 
@@ -215,7 +217,7 @@ ii) Autorizar o pagamento das despesas de deslocação dos vogais do Conselho Cl
 
 e) Ordenar a instauração de processos de inquérito e de sindicância, nos termos da Lei Geral do Trabalho em Funções Públicas.
 
-2.2 - Na Vogal, Mestre Ana Sofia Roseira da Silva Albuquerque Franco, a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
+2.2 - Na Vogal, Mestre [nome], a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
 
 2.2.1 - Relativamente às áreas, unidades e serviços/unidades orgânicas sob a sua gestão:
 
@@ -235,7 +237,7 @@ f) Conceder licenças sem remuneração e autorizar o regresso ao serviço, nos 
 
 a) Fixar, sob proposta do presidente de cada comissão, o horário de funcionamento das comissões para a dissuasão da toxicodependência, nos termos do artigo 33.º do [Decreto-Lei n.º 130-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-a-2001-475755), de 23 de abril, na sua redação atual.
 
-2.3 - No Vogal, Licenciado Marco António Garcia da Silva, a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
+2.3 - No Vogal, Licenciado [nome], a direção, gestão e coordenação dos pelouros que lhe estão afetos, incluindo a competência para:
 
 2.3.1 - Relativamente às áreas, departamentos, unidades e serviços sob a sua gestão:
 
@@ -283,7 +285,7 @@ l) Autorizar a constituição, a reconstituição e a liquidação de fundos de 
 
 Ao abrigo do disposto no artigo 46.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo Despacho n.º 828/2026, de 26 de janeiro, da Secretária de Estado da Saúde, o conselho diretivo subdelega:
 
-3.1 - Na Presidente, Professora Doutora Joana de Almeida Caçador Teixeira Carvalho Guerra:
+3.1 - Na Presidente, Professora [nome]:
 
 3.1.1 - Relativamente às áreas, departamentos, unidades e serviços sob a sua gestão:
 
@@ -291,7 +293,7 @@ a) Autorizar a ultrapassagem dos limites fixados à prestação de trabalho supl
 
 b) Autorizar a inscrição e a participação dos trabalhadores em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que ocorram fora do território nacional, nos termos da legislação aplicável e com observância do Despacho n.º 6411/2015, de 29 de maio, publicado no Diário da República, 2.ª série, n.º 111, de 9 de junho de 2015 e do n.º 2, alínea b), do Despacho n.º 828/2026, de 26 de janeiro.
 
-3.2 - Na Vogal, Mestre Ana Sofia Roseira da Silva Albuquerque Franco:
+3.2 - Na Vogal, Mestre [nome]:
 
 3.2.1 - Relativamente às áreas, departamentos, unidades e serviços sob a sua gestão:
 
@@ -319,7 +321,7 @@ h) Efetuar a coordenação das comissões na articulação com os outros serviç
 
 i) Assegurar a instrução dos processos em matéria disciplinar relativamente aos membros das comissões.
 
-3.3 - No Vogal, Licenciado Marco António Garcia da Silva:
+3.3 - No Vogal, Licenciado [nome]:
 
 3.3.1 - Relativamente às áreas, departamentos, unidades e serviços sob a sua gestão:
 
@@ -337,7 +339,7 @@ c) Autorizar, nos termos do n.º 2, alínea f), do Despacho n.º 828/2026, de 26
 
 3.4 - Mantêm-se no conselho diretivo as demais competências subdelegadas pelo Despacho n.º 828/2026, de 26 de janeiro, designadamente a autorização de despesas de valor superior ao fixado na alínea a) do n.º 2.3.2, a assunção de encargos plurianuais nos termos do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e as competências previstas nas alíneas c), d), e) e g) do n.º 2 daquele despacho.
 
-3.5 - Compete ao Vogal Licenciado Marco António Garcia da Silva, com a colaboração dos demais membros, elaborar o relatório-síntese semestral previsto no n.º 4 do Despacho n.º 828/2026, de 26 de janeiro, para aprovação pelo conselho diretivo.
+3.5 - Compete ao Vogal Licenciado [nome], com a colaboração dos demais membros, elaborar o relatório-síntese semestral previsto no n.º 4 do Despacho n.º 828/2026, de 26 de janeiro, para aprovação pelo conselho diretivo.
 
 4 - Competências próprias da Presidente
 
@@ -351,7 +353,7 @@ A presente deliberação não prejudica as competências próprias da Presidente
 
 6 - Substituição da Presidente
 
-Nos termos do n.º 3 do artigo 19.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, a Presidente indica a Vogal Mestre Ana Sofia Roseira da Silva Albuquerque Franco para a substituir nas suas faltas e impedimentos e, na falta desta, o vogal financeiro.
+Nos termos do n.º 3 do artigo 19.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, a Presidente indica a Vogal Mestre [nome] para a substituir nas suas faltas e impedimentos e, na falta desta, o vogal financeiro.
 
 7 - Avocação, revogação e menção da qualidade
 

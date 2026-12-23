@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -372,173 +374,173 @@ Uma das seguintes provas:
 
 Prova de Língua Portuguesa
 
-Presidente - Carlos da Costa Assunção, professor catedrático.
+Presidente - [nome], professor catedrático.
 
 Vogais:
 
-Manuel Gonçalo de Sá Fernandes, professor auxiliar.
+[nome], professor auxiliar.
 
-Maria Helena Pessoa Santos, professora auxiliar.
+[nome], professora auxiliar.
 
 Provas específicas
 
 Português, Literatura Portuguesa, Filosofia, História, Geografia, Sociologia e Psicologia
 
-Presidente da área - Carlos da Costa Assunção, professor catedrático.
+Presidente da área - [nome], professor catedrático.
 
 Português
 
-Presidente - Carlos da Costa Assunção, professor catedrático.
+Presidente - [nome], professor catedrático.
 
 Vogais:
 
-Manuel Gonçalo de Sá Fernandes, professor auxiliar.
+[nome], professor auxiliar.
 
-Maria Helena Pessoa Santos, professora auxiliar.
+[nome], professora auxiliar.
 
 Literatura Portuguesa
 
-Presidente - Maria da Assunção Fernandes Morais Monteiro, professor catedrático.
+Presidente - [nome], professor catedrático.
 
 Vogais:
 
-Henriqueta Maria de Almeida Gonçalves, professora associada com agregação.
+[nome], professora associada com agregação.
 
-Maria Luísa Castro Soares, professora auxiliar.
+[nome], professora auxiliar.
 
 Filosofia
 
-Presidente - Maria da Conceição Fidalgo Guimarães Costa Azevedo, professora catedrática.
+Presidente - [nome], professora catedrática.
 
 Vogais:
 
-Cristiana Maria Machado Abranches Soveral Paszkiewicz, professora associada.
+[nome], professora associada.
 
-Manuel Barroso Magalhães, assistente convidado.
+[nome], assistente convidado.
 
 História
 
-Presidente - Maria da Assunção Fernandes Morais Monteiro, professora catedrática.
+Presidente - [nome], professora catedrática.
 
 Vogais:
 
-José Barbosa Machado, professor auxiliar.
+[nome], professor auxiliar.
 
-Maria José Gomes, licenciada.
+[nome], licenciada.
 
 Geografia
 
-Presidente - Maria da Assunção Fernandes Morais Monteiro, professora catedrática.
+Presidente - [nome], professora catedrática.
 
 Vogais:
 
-José Fernando Bessa Ribeiro, professor auxiliar.
+[nome], professor auxiliar.
 
-António Manuel de Sousa Pires, assistente convidado.
+[nome], assistente convidado.
 
 Sociologia
 
-Presidente - Maria Manuela Macedo Ribeiro, professora associada.
+Presidente - [nome], professora associada.
 
 Vogais:
 
-Telmo Humberto Lapa Caria, professor associado.
+[nome], professor associado.
 
-José Fernando Bessa Ribeiro, professor auxiliar.
+[nome], professor auxiliar.
 
 Psicologia
 
-Presidente - José Jacinto Branco Vasconcelos Raposo, professor catedrático.
+Presidente - [nome], professor catedrático.
 
 Vogais:
 
-Rosângela Bertelli, professora auxiliar.
+[nome], professora auxiliar.
 
-Pedro Jorge da Silva Coelho Nobre, professor auxiliar.
+[nome], professor auxiliar.
 
 Economia, Matemática, Física, Química, Biologia, Geometria Descritiva, Desenho e Geologia
 
-Presidente da área - Carlos da Costa Assunção, professor catedrático.
+Presidente da área - [nome], professor catedrático.
 
 Economia
 
-Presidente - João Fernandes Rebelo, professor catedrático.
+Presidente - [nome], professor catedrático.
 
 Vogais:
 
-Alexandre Manuel da Silva Dinis Poeta, professor associado.
+[nome], professor associado.
 
-Francisco José Lopes de Sousa Diniz, professor associado.
+[nome], professor associado.
 
 Matemática
 
-Presidente - Emília Joaquina Giraldes Soares, professora associada.
+Presidente - [nome], professora associada.
 
 Vogais:
 
-Elza Maria Alves de Sousa Amaral, professora auxiliar.
+[nome], professora auxiliar.
 
-Isabel Alexandra Ferreira da Silva Vaz Nicolau, professora auxiliar.
+[nome], professora auxiliar.
 
 Física
 
-Presidente - José Manuel Salgueiro Gomes Ferreira, professor associado com agregação.
+Presidente - [nome], professor associado com agregação.
 
 Vogais:
 
-José Manuel Marques Martins de Almeida, professor associado com agregação.
+[nome], professor associado com agregação.
 
-Joaquim Manuel da Silva Anacleto, professor auxiliar.
+[nome], professor auxiliar.
 
 Química
 
-Presidente - Luís Herculano Melo de Carvalho, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais:
 
-Verónica Cortês de Zea Bermudez, professora associada.
+[nome], professora associada.
 
-Lucinda Vaz dos Reis, professora associada.
+[nome], professora associada.
 
 Biologia
 
-Presidente - Rui Manuel Bezerra, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais:
 
-Jorge Ventura Ferreira Cardoso, professor auxiliar.
+[nome], professor auxiliar.
 
-Artur Salgado, licenciado.
+[nome], licenciado.
 
 Geometria Descritiva
 
-Presidente - Maria Eunice da Costa Salavessa, professora auxiliar.
+Presidente - [nome], professora auxiliar.
 
 Vogais:
 
-Domingos José Moreira Guimarães, assistente convidado.
+[nome], assistente convidado.
 
-Licínio Dias Azenha Jorge, assistente convidado.
+[nome], assistente convidado.
 
 Desenho
 
-Presidente - Maria Eunice da Costa Salavessa, professora auxiliar.
+Presidente - [nome], professora auxiliar.
 
 Vogais:
 
-Domingos José Moreira Guimarães, assistente convidado.
+[nome], assistente convidado.
 
-Licínio Dias Azenha Jorge, assistente convidado.
+[nome], assistente convidado.
 
 Geologia
 
-Presidente - Maria Alice de Sousa Macedo Fontes da Costa, professora catedrática.
+Presidente - [nome], professora catedrática.
 
 Vogais:
 
-Maria Elisa Preto Gomes, professora associada.
+[nome], professora associada.
 
-Carlos Jorge Madeira Coke, professor auxiliar.
+[nome], professor auxiliar.
 
 Documentação para candidatura ao exame extraordinário de avaliação de capacidade para acesso ao ensino superior
 

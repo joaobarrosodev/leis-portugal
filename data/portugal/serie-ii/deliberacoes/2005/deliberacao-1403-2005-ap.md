@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1403/2005 - AP. - Por deliberação de 9 de Fevereiro de 2005 do conselho de administração da Administração Regional de Saúde do Centro, ratificada pela mesma deliberação:
 
-Mónica Catarina Martins Tavares, enfermeira - autorizada a renovação, por um período de três meses, com efeitos a 12 de Janeiro de 2005, do contrato de trabalho a termo certo, celebrado em 12 de Outubro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a renovação, por um período de três meses, com efeitos a 12 de Janeiro de 2005, do contrato de trabalho a termo certo, celebrado em 12 de Outubro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Março de 2005. - O Coordenador, Luiz Miguel Santiago.

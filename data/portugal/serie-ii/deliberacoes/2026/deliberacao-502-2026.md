@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -435,7 +437,7 @@ i) As regras previstas no Regulamento de utilização de telemóveis para utiliz
 
 2 - Em geral, são competências exclusivas do Conselho de Administração todas as matérias relacionadas com a gestão patrimonial e as instalações que se reflitam transversamente no funcionamento ou atividade das estruturas e serviços da ULS Alentejo Central.
 
-## III. Competências e atribuições do presidente do conselho de administração, Dr. Carlos António Mateus Gomes
+## III. Competências e atribuições do presidente do conselho de administração, Dr. [nome]
 
 12 - Esfera de competências
 
@@ -675,7 +677,7 @@ e) Assinar ou visar a correspondência relacionada com a atividade do Serviço G
 
 3 - As competências previstas no número anterior são suscetíveis de subdelegação na Direção do Serviço de Gestão Hoteleira, nos termos, limites e condições a definir e a aprovar pelo Conselho de Administração.
 
-## IV. Competências e atribuições da diretora clínica para a área dos cuidados de saúde hospitalares, Dr.ª Maria Teresa Dias Piteira Borges De Avelar
+## IV. Competências e atribuições da diretora clínica para a área dos cuidados de saúde hospitalares, Dr.ª [nome]
 
 22 - Esfera de competências
 
@@ -887,7 +889,7 @@ b) Decidir sobre pedidos de estágios de pessoal médico noutros estabelecimento
 
 2 - As competências previstas no número anterior podem ser delegadas ou subdelegadas, conforme os casos, nos adjuntos da Direção Clínica para os CSH ou nas direções das estruturas intermédias de gestão e serviços sob a sua tutela e coordenação, nos termos, condições e pressupostos a aprovar pelo Conselho de Administração.
 
-## V. Competências e atribuições da diretora clínica para a área dos cuidados de saúde primários, Dr.ª Maria Helena Ferreira Gonçalves
+## V. Competências e atribuições da diretora clínica para a área dos cuidados de saúde primários, Dr.ª [nome]
 
 31 - Esfera de competências
 
@@ -1043,7 +1045,7 @@ g) Propor a designação dos representantes da área dos cuidados de saúde prim
 
 3 - As competências previstas nos números anteriores podem ser delegadas ou subdelegadas em adjuntos da Direção Clínica para os CSP, nos coordenadores das unidades de saúde familiar (USF’s) ou outros titulares de cargos de direção ou chefia por si expressamente indicados, nos termos, condições e pressupostos a aprovar pelo Conselho de Administração.
 
-## VI. competências e atribuições do enfermeiro diretor, enfermeiro Emanuel António zambujo Boieiro
+## VI. competências e atribuições do enfermeiro diretor, enfermeiro [nome] zambujo Boieiro
 
 38 - Esfera de competências
 
@@ -1159,7 +1161,7 @@ e) Designar, quando previsto, os elementos de enfermagem para integrarem grupos 
 
 2 - As competências previstas nos números anteriores podem ser subdelegadas, conforme os casos, nos adjuntos da Direção de Enfermagem, em vogais dos conselhos diretivos das unidades autónomas de gestão, direções dos serviços sob a tutela do Enfermeiro Diretor ou em profissionais por si designados para o efeito, nos termos, condições e pressupostos a aprovar pelo Conselho de Administração.
 
-## VII. Competências e atribuições da vogal executiva, Dr.ª Sónia Piedade Martins
+## VII. Competências e atribuições da vogal executiva, Dr.ª [nome]
 
 45 - Esfera de competências
 
@@ -1337,7 +1339,7 @@ h) Decidir sobre a atribuição e utilização de telemóveis institucionais, co
 
 2 - Outras competências delegadas ou subdelegadas pelo Conselho de Administração.
 
-## VIII. Competências e atribuições da vogal executiva, Dr.ª Élia Janes Quintas
+## VIII. Competências e atribuições da vogal executiva, Dr.ª [nome]
 
 1 - De acordo com a repartição de pelouros do Conselho de Administração, compete à Vogal Executiva designada sob proposta da Comunidade Intermunicipal do Alentejo Central para integrar o Conselho de Administração da ULS Alentejo Central:
 

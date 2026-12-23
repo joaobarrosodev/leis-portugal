@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ a) Desconto de 50 % em todas as taxas e licenças camarárias;
 
 b) Desconto de 50 % nos eventos culturais, sociais, recreativos e desportivos promovidos pelo Município;
 
-c) Desconto de 50 % na aquisição de bilhetes para acesso a equipamentos do Município de Mora (tais como, Fluviário de Mora e Museu Interativo do Megalitismo de Mora);
+c) Desconto de 50 % na aquisição de bilhetes para acesso a equipamentos do Município de Mora (tais como, [nome]);
 
 d) Desconto de 25 % nas Piscinas Municipais (seja na frequência de aulas, como nas entradas no equipamento durante a Época Balnear);
 

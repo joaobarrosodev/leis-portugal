@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2012/2000 - AP. - Por deliberação do conselho de administração de 13 de Setembro de 2000:
 
-Hélder José Gonçalves Agostinho - contratado, por urgente conveniência de serviço, como electricista, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis até ao limite máximo de dois anos, com efeitos a partir de 9 de Outubro de 2000. (Isento de fiscallização prévia do Tribunal de Contas.)
+[nome] - contratado, por urgente conveniência de serviço, como electricista, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis até ao limite máximo de dois anos, com efeitos a partir de 9 de Outubro de 2000. (Isento de fiscallização prévia do Tribunal de Contas.)
 
 26 de Outubro de 2000. - O Director, Alfredo Lacerda Cabral.

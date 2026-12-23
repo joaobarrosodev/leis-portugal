@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:216643632:por
 title: Regulamento n.º 848/2023
 short_title: null
-summary: Aprova o Regulamento de Projetos Financiados no Âmbito da Parceria entre a Fundação Belmiro de Azevedo e a Fundação
-  para a Ciência e a Tecnologia, I. P.
+summary: Aprova o Regulamento de Projetos Financiados no Âmbito da Parceria entre a Fundação [nome] e a Fundação para a Ciência
+  e a Tecnologia, I. P.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Aprova o Regulamento de Projetos Financiados no Âmbito da Parceria entre a FBA 
 
 Nota justificativa
 
-A Fundação Belmiro de Azevedo (FBA) é uma instituição de direito privado, fundada em 1991, que tem por finalidade, entre outras, a promoção da educação e a formação profissional, podendo, ainda, apoiar iniciativas de solidariedade social, incluindo solidariedade intergeracional que garantam um horizonte sustentável para as novas gerações, através da conservação e restauro da Biodiversidade e geração de conhecimento nesta área.
+A Fundação [nome] (FBA) é uma instituição de direito privado, fundada em 1991, que tem por finalidade, entre outras, a promoção da educação e a formação profissional, podendo, ainda, apoiar iniciativas de solidariedade social, incluindo solidariedade intergeracional que garantam um horizonte sustentável para as novas gerações, através da conservação e restauro da Biodiversidade e geração de conhecimento nesta área.
 
 Por sua vez, a Fundação para a Ciência e a Tecnologia, I. P. (FCT) reveste-se da natureza jurídica de Instituto Público, e tem como missão promover o avanço do conhecimento científico e tecnológico em Portugal, explorando oportunidades que se revelem em todos os domínios científicos e tecnológicos por forma a atingir os mais elevados padrões nacionais e internacionais na criação de conhecimento e no estímulo à sua difusão.
 
@@ -205,7 +207,7 @@ c) Viabilidade do programa de trabalhos, potencial impacto e razoabilidade orça
 
 5 - Caberá ao Júri, após realizar a avaliação como referida nos números anteriores do presente artigo, seriar as candidaturas.
 
-6 - Após decorrer o processo de avaliação e depois de seriado(s) o(s) candidato(s) a concurso, o Júri transmite a sua proposta à FCT e à FBA, a quem compete a decisão final na atribuição do(s) Prémio(s) Fundação Belmiro de Azevedo, até ao montante global de financiamento de (euro) 500.000,00 (quinhentos mil euros). O montante máximo a atribuir por cada Apoio é de (euro) 250.000,00 (duzentos e cinquenta mil euros) e o mínimo de (euro) 100.000,00 (cem mil euros). À FCT e à FBA reserva-se o direito de não escolher nenhuma das propostas apresentadas.
+6 - Após decorrer o processo de avaliação e depois de seriado(s) o(s) candidato(s) a concurso, o Júri transmite a sua proposta à FCT e à FBA, a quem compete a decisão final na atribuição do(s) Prémio(s) Fundação [nome], até ao montante global de financiamento de (euro) 500.000,00 (quinhentos mil euros). O montante máximo a atribuir por cada Apoio é de (euro) 250.000,00 (duzentos e cinquenta mil euros) e o mínimo de (euro) 100.000,00 (cem mil euros). À FCT e à FBA reserva-se o direito de não escolher nenhuma das propostas apresentadas.
 
 7 - Para efeitos de determinação dos montantes dos Apoios a cada Entidade Selecionada, dever-se-ão seguir as seguintes regras:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 177/2006 (2.ª série)
 
-Edital n.º 177/2006 (2.ª série). - 1 - Faz-se público que, por despacho de 21 de Fevereiro de 2006 da presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, sob proposta do conselho científico e em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, para reserva de recrutamento para um lugar da categoria de professor-coordenador, da carreira de pessoal docente do ensino superior politécnico.
+Edital n.º 177/2006 (2.ª série). - 1 - Faz-se público que, por despacho de 21 de Fevereiro de 2006 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico e em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, para reserva de recrutamento para um lugar da categoria de professor-coordenador, da carreira de pessoal docente do ensino superior politécnico.
 
 2 - O concurso é aberto na área científica de Ciências Pedagógicas de Enfermagem e áreas científicas afins, nomeadamente Ciências de Enfermagem da Saúde Ocupacional.
 
@@ -124,7 +126,7 @@ e) Dirigir, desenvolver e realizar actividades de investigação científica e d
 
 8 - Formalização das candidaturas:
 
-8.1 - As candidaturas deverão ser formalizadas mediante requerimento, elaborado segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão a concurso, identificando o número do aviso e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, Rua do Professor Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na secção de pessoal ou remetido pelo correio em carta registada com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
+8.1 - As candidaturas deverão ser formalizadas mediante requerimento, elaborado segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão a concurso, identificando o número do aviso e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], Rua do Professor Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na secção de pessoal ou remetido pelo correio em carta registada com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
 
 a) Nome completo;
 
@@ -180,22 +182,22 @@ j) Cinco exemplares do curriculum vitae detalhado e quaisquer documentos que fac
 
 15 - O júri terá a seguinte composição:
 
-Presidente - Wilson Jorge Correia Pinto de Abreu, vice-presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes.
+Presidente - [nome], vice-presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
-Paulo Joaquim Pina Queirós, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Maria Teresa Calvário Antunes Martins, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
 Vogais suplentes:
 
-Manuel José Lopes, professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
 
-Margarida Maria Silva Vieira, professora-coordenadora da Escola Superior de Enfermagem de Imaculada Conceição.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Maria de Guadalupe Picareta Mestrinho, professora-coordenadora da Escola Superior de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Calouste Gulbenkian.
 
 13 de Março de 2006. - A Presidente do Conselho Directivo, Maria Teresa Braga Maia.

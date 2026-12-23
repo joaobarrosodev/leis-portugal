@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3120434:por
 title: Portaria n.º 751/2008
 short_title: null
-summary: Condecoração do TenCor Paulo Jorge Ramos C. Farrajota Ralheta
+summary: Condecoração do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 751/2008
 
-Louvo o tenente-coronel de administração militar NIM 15478784, Paulo Jorge Ramos Cecília Farrajota Ralheta, pela forma excepcionalmente dedicada, altamente competente e empenhado zelo que vem revelando, nos últimos quatro anos, nas funções que exerce na Central de Compras do Ministério da Defesa Nacional.
+Louvo o tenente-coronel de administração militar NIM [número], [nome], pela forma excepcionalmente dedicada, altamente competente e empenhado zelo que vem revelando, nos últimos quatro anos, nas funções que exerce na Central de Compras do Ministério da Defesa Nacional.
 
 Oficial dotado de excelentes qualidades militares, de carácter, de lealdade, de abnegação, de espírito de sacrifício e de excepcional competência profissional, soube interpretar, com perfeição, rigor e determinação, uma conjuntura de mudança e inovação, optimizando os recursos disponíveis e conseguindo resultados de gestão muito positivos e de grande importância para a Defesa Nacional.
 
 Tendo-lhe sido cometida, desde Novembro de 2005, a responsabilidade pela coordenação de todas as actividades da Central de Compras, conseguiu, num curto espaço de tempo, desenvolver um conjunto de iniciativas e de projectos fundamentais para a concretização dos objectivos superiormente estabelecidos e que visaram, essencialmente, a normalização das metodologias e processos de aquisição centralizados na Defesa, com os consequentes benefícios em eficiência e economia de recursos públicos.
 
-Militar íntegro, frontal, disciplinado e disciplinador, pautando sempre a sua conduta pela prática das virtudes militares e da ética profissional, a par de um comprovado sentido das responsabilidades, o tenente-coronel Paulo Ralheta conseguiu prestigiar os serviços que dirige, aos quais têm sido reconhecidos, no domínio público nacional e internacional, como uma referência a seguir.
+Militar íntegro, frontal, disciplinado e disciplinador, pautando sempre a sua conduta pela prática das virtudes militares e da ética profissional, a par de um comprovado sentido das responsabilidades, o tenente-coronel [nome] conseguiu prestigiar os serviços que dirige, aos quais têm sido reconhecidos, no domínio público nacional e internacional, como uma referência a seguir.
 
-Pelas excepcionais qualidades militares e humanas, elevado espírito de sacrifício e de missão, inexcedível colaboração e capacidade de trabalho e ainda pelos extraordinários dotes de lealdade, obediência, honestidade e sentido de camaradagem, o tenente-coronel Paulo Ralheta dignificou a instituição a que pertence e é justamente merecedor que os serviços por si prestados, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional, sejam considerados de extraordinários, relevantes e distintos.
+Pelas excepcionais qualidades militares e humanas, elevado espírito de sacrifício e de missão, inexcedível colaboração e capacidade de trabalho e ainda pelos extraordinários dotes de lealdade, obediência, honestidade e sentido de camaradagem, o tenente-coronel [nome] dignificou a instituição a que pertence e é justamente merecedor que os serviços por si prestados, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional, sejam considerados de extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no n.º 1 do artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de administração militar NIM 15478784, Paulo Jorge Ramos Cecília Farrajota Ralheta.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no n.º 1 do artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de administração militar NIM [número], [nome].
 
 31 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.a

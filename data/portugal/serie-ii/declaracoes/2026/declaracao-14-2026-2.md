@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -602,7 +604,7 @@ O Plano tem como objetivos:
 
 2) O enquadramento do objeto de operações de reabilitação urbana;
 
-3) O enquadramento dos projetos/ações do Programa Polis Albufeira decorrentes do objetivo principal e dos eixos estratégicos definidos no âmbito do plano estratégico Polis, e que são:
+3) O enquadramento dos projetos/ações do Programa [nome] decorrentes do objetivo principal e dos eixos estratégicos definidos no âmbito do plano estratégico Polis, e que são:
 
 a) Objetivo principal - reforçar e valorizar Albufeira como principal centro de animação urbano-turística do Algarve;
 
@@ -1054,7 +1056,7 @@ e) Núcleo Arqueológico da Praça da República;
 
 f) Solar Águas;
 
-g) Antiga Central Elétrica de Albufeira/Galeria de Arte Pintor Samora Barros;
+g) Antiga Central Elétrica de Albufeira/Galeria de Arte [nome];
 
 h) Túnel na Rua 5 de Outubro.
 
@@ -1090,7 +1092,7 @@ j) Furna do Xorino;
 
 l) Furnas da Praia;
 
-m) Antiga Ermida de Santana;
+m) Antiga [nome];
 
 n) Praia dos Pescadores;
 
@@ -1102,7 +1104,7 @@ q) São João Baptista;
 
 r) Albufeira (Paleolítico);
 
-s) Edifício do antigo Paço do Concelho de Albufeira.
+s) Edifício do antigo [nome] de Albufeira.
 
 2 - Os elementos referenciados de a) a i) no número anterior deverão ser objeto de valorização através da realização de obras de conservação e recuperação.
 
@@ -1314,7 +1316,7 @@ b) Para vias com um único sentido de trânsito - 5,5 m, incluindo uma faixa de 
 
 1 - Os meios mecânicos de elevação correspondem a infraestruturas de circulação cujo objetivo é a mais fácil transposição entre zonas com desnível acentuado.
 
-2 - Propõe-se a implantação de três destes meios mecânicos na frente de mar da cidade de Albufeira, considerados principais, conforme indicação na planta de zonamento, correspondendo dois deles a meios complementares das escadarias atualmente existentes, junto ao Largo do Pau da Bandeira e no Passeio de Frutuoso da Silva, junto à praia do Peneco. O terceiro meio mecânico proposto localiza-se junto ao porto de abrigo.
+2 - Propõe-se a implantação de três destes meios mecânicos na frente de mar da cidade de Albufeira, considerados principais, conforme indicação na planta de zonamento, correspondendo dois deles a meios complementares das escadarias atualmente existentes, junto ao Largo do Pau da Bandeira e no Passeio de [nome], junto à praia do Peneco. O terceiro meio mecânico proposto localiza-se junto ao porto de abrigo.
 
 3 - Os outros dois meios mecânicos de elevação propostos, considerados secundários, encontram-se indicados na planta de zonamento. Um deles tem por objetivo melhorar a acessibilidade pedonal entre a zona alta do Cerro de Malpique e a zona baixa e central da cidade, neste caso funcionando como complemento às escadarias que atualmente constituem esta ligação. O outro tem por objetivo a acessibilidade da zona baixa - Avenida da Liberdade - aos moinhos e zona alta do Cerro de Malpique.
 
@@ -1364,7 +1366,7 @@ a) SUOPG 1 - Cerro do Castelo;
 
 b) SUOPG 2 - Eixo do Largo do Engenheiro Duarte Pacheco, Avenida de 25 de Abril e Praça de 25 de Abril;
 
-c) SUOPG 3 - Conjunto urbano - Largo de Jacinto d’Ayet, esplanada Dr. Frutuoso da Silva, Rua de Miguel Bombarda;
+c) SUOPG 3 - Conjunto urbano - Largo de Jacinto d’Ayet, esplanada Dr. [nome], Rua de Miguel Bombarda;
 
 d) SUOPG 4 - Rua de 5 de Outubro;
 
@@ -1558,7 +1560,7 @@ c) São permitidas janelas de sacada, que não deverão possuir uma saliência r
 
 6 - As infraestruturas de circulação pedonal e mista integrante desta SUOPG devem ser objeto de um projeto de arranjo de espaço público tendo em vista a sua requalificação urbanística e funcional.
 
-#### SECÇÃO II — SUOPG 2 - EIXO DO LARGO DO ENGENHEIRO DUARTE PACHECO, AVENIDA DE 25 DE ABRIL E PRAÇA DE 25 DE ABRIL
+#### SECÇÃO II — SUOPG 2 - EIXO DO LARGO DO ENGENHEIRO [nome], AVENIDA DE 25 DE ABRIL E PRAÇA DE 25 DE ABRIL
 
 ###### Artigo 67.º — Objetivos
 
@@ -1580,7 +1582,7 @@ a) Remodelação da Praça do Engenheiro Duarte Pacheco, integrando ou articulan
 
 b) Remodelação da Avenida de 25 de Abril;
 
-c) Remodelação da Praça dos Pescadores/Cais Herculano.
+c) Remodelação da Praça dos Pescadores/[nome].
 
 2 - O projeto ou projetos resultantes do número anterior devem seguir as seguintes orientações programáticas de desenho urbano:
 
@@ -1594,13 +1596,13 @@ O mobiliário urbano a utilizar deverá ser de desenho contemporâneo e depurado
 
 b) Remodelação da Avenida de 25 de Abril - tratando-se de um espaço misto, deve utilizar-se o desenho de pavimento para fazer a distinção de funções entre o viário e o pedonal, privilegiando este último, e integrar o sistema de drenagem superficial. Os materiais a utilizar deverão ser idênticos aos da Praça do Engenheiro Duarte Pacheco para manter uma ligação visual com esta, o mesmo se propondo em relação à vegetação e mobiliário urbano a aplicar;
 
-c) Remodelação da Praça dos Pescadores/Cais Herculano - zona pedonal de circulação intensa e de confluência de acessos, deverá manter a mesma leitura que os espaços anteriores mas criando uma abertura no tecido urbano, que deverá utilizar-se como praça urbana estruturada por elementos de água e vegetação, como forma de dotar o espaço de interesse plástico e conforto microclimático. Pela sua dimensão e localização, este espaço deverá ter um carácter polivalente. O arranjo deste espaço deve articular-se com o tratamento da arriba adjacente, integrando o meio mecânico de elevação proposto, bem como a estação elevatória de esgoto existente.
+c) Remodelação da Praça dos Pescadores/[nome] - zona pedonal de circulação intensa e de confluência de acessos, deverá manter a mesma leitura que os espaços anteriores mas criando uma abertura no tecido urbano, que deverá utilizar-se como praça urbana estruturada por elementos de água e vegetação, como forma de dotar o espaço de interesse plástico e conforto microclimático. Pela sua dimensão e localização, este espaço deverá ter um carácter polivalente. O arranjo deste espaço deve articular-se com o tratamento da arriba adjacente, integrando o meio mecânico de elevação proposto, bem como a estação elevatória de esgoto existente.
 
-##### SUBSECÇÃO I — PLANO DE PORMENOR DA PRAÇA DOS PESCADORES/CAIS HERCULANO
+##### SUBSECÇÃO I — PLANO DE PORMENOR DA PRAÇA DOS PESCADORES/[nome]
 
 ###### Artigo 69.º — Âmbito
 
-1 - O plano de pormenor da Praça dos Pescadores/Cais Herculano, adiante designado por PP, enquadra-se no [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, e deverá determinar a conceção geral do espaço através de um projeto urbano nas vertentes a seguir indicadas:
+1 - O plano de pormenor da Praça dos Pescadores/[nome], adiante designado por PP, enquadra-se no [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, e deverá determinar a conceção geral do espaço através de um projeto urbano nas vertentes a seguir indicadas:
 
 a) Espaço público;
 
@@ -1760,11 +1762,11 @@ b) Elementos/conjuntos de interesse urbanístico e arquitetónico:
 
 Conjunto na Praça do Engenheiro Duarte Pacheco;
 
-Conjunto junto ao Cais Herculano.
+Conjunto junto ao [nome].
 
 c) Edifícios, elementos e áreas de interesse arqueológico:
 
-(12) Antiga Ermida de Santana;
+(12) Antiga [nome];
 
 (13) Praia dos Pescadores;
 
@@ -1774,7 +1776,7 @@ c) Edifícios, elementos e áreas de interesse arqueológico:
 
 d) Património a classificar:
 
-(g) Antiga Central Elétrica de Albufeira/Galeria de Arte Pintor Samora Barros.
+(g) Antiga Central Elétrica de Albufeira/Galeria de Arte [nome].
 
 2 - Os edifícios e elementos de interesse histórico e arquitetónico devem ser objeto de obras de conservação. A chaminé deverá integrar-se na solução arquitetónica do edifício a construir. O telheiro deverá integrar o arranjo do espaço público circundante.
 
@@ -1802,7 +1804,7 @@ As infraestruturas de circulação e estacionamento da SUOPG 2 correspondem a in
 
 4 - O parque de estacionamento referido no número anterior está sujeito aos parâmetros estabelecidos para o espaço urbanizado de renovação R1 (artigo 73.º do presente Regulamento) e destina-se preferencialmente a residentes na zona de acesso controlado.
 
-5 - O meio de elevação mecânica principal tem por objetivo a ligação entre a Praça de 25 de Abril e o Largo do Pau da Bandeira e deverá ser integrado no plano de pormenor para a Praça dos Pescadores/Cais Herculano.
+5 - O meio de elevação mecânica principal tem por objetivo a ligação entre a Praça de 25 de Abril e o Largo do Pau da Bandeira e deverá ser integrado no plano de pormenor para a Praça dos Pescadores/[nome].
 
 6 - A intervenção nas infraestruturas de circulação pedonal e mistas está sujeita ao disposto no artigo 68.º do presente Regulamento.
 
@@ -1814,13 +1816,13 @@ As infraestruturas de circulação e estacionamento da SUOPG 2 correspondem a in
 
 3 - A unidade de gestão de resíduos sólidos a implementar será a que se mostrar mais adequada de acordo com o estudo de resíduos sólidos urbanos.
 
-#### SECÇÃO III — SUOPG 3 - CONJUNTO URBANO - LARGO DE JACINTO D’AYET, ESPLANADA DO DR. FRUTUOSO DA SILVA, RUA DE MIGUEL BOMBARDA
+#### SECÇÃO III — SUOPG 3 - CONJUNTO URBANO - LARGO DE [nome], ESPLANADA DO DR. FRUTUOSO DA SILVA, RUA DE [nome]
 
 ###### Artigo 81.º — Objetivos
 
 Os objetivos de intervenção para a SUOPG 3 são os seguintes:
 
-a) A requalificação do espaço público, com valorização dos percursos pedonais, com destaque para o Passeio do Dr. Frutuoso da Silva;
+a) A requalificação do espaço público, com valorização dos percursos pedonais, com destaque para o Passeio do Dr. [nome];
 
 b) A valorização dos elementos patrimoniais (em vias de classificação) aqui localizados;
 
@@ -1836,7 +1838,7 @@ f) O reforço da componente verde urbana.
 
 1 - Tendo em vista a valorização do espaço público no seu conjunto, devem ser elaborados os seguintes programas de intervenção:
 
-a) Esplanada do Dr. Frutuoso da Silva (com prolongamento até ao Largo do Rossio, até ao fim da Rua de Latino Coelho);
+a) Esplanada do Dr. [nome] (com prolongamento até ao Largo do Rossio, até ao fim da Rua de Latino Coelho);
 
 b) Restante espaço pedonal e misto, incluindo os adros das igrejas;
 
@@ -1844,7 +1846,7 @@ c) Recuperação de edifício e instalação de equipamento cultural.
 
 2 - Os projetos referidos no número anterior devem seguir as seguintes orientações programáticas de desenho urbano:
 
-a) Esplanada do Dr. Frutuoso da Silva (com prolongamento até ao Largo do Rossio, até ao fim da Rua de Latino Coelho) - percurso pavimentado utilizando pedra natural ou artificial que garanta resistência ao desgaste causado pelo uso intenso, com desenho de pavimento que deve diferenciar as diversas funções (restauração, atividades culturais e estada) e ainda integrar o sistema de drenagem superficial. Recuperação do gradeamento existente;
+a) Esplanada do Dr. [nome] (com prolongamento até ao Largo do Rossio, até ao fim da Rua de Latino Coelho) - percurso pavimentado utilizando pedra natural ou artificial que garanta resistência ao desgaste causado pelo uso intenso, com desenho de pavimento que deve diferenciar as diversas funções (restauração, atividades culturais e estada) e ainda integrar o sistema de drenagem superficial. Recuperação do gradeamento existente;
 
 b) Restante espaço pedonal e misto, incluindo os adros das igrejas:
 
@@ -1852,7 +1854,7 @@ Zona pavimentada cujo desenho faz a distinção entre os usos pedonal e viário 
 
 A vegetação arbórea a propor deverá assegurar o ensombramento ao longo da Rua de Miguel Bombarda e da Rua do 1. o de Dezembro, proporcionando melhores condições de conforto climático nestes percursos;
 
-c) Espaço verde de lazer junto ao Passeio do Dr. Frutuoso da Silva:
+c) Espaço verde de lazer junto ao Passeio do Dr. [nome]:
 
 Criação de um local de estada ensombrado por um estrato arbóreo com espécies adaptadas ao clima da região. Associados às esplanadas, deverão existir espaços verdes de enquadramento cujo plano de plantação deverá privilegiar a utilização de espécies mediterrânicas;
 
@@ -1884,7 +1886,7 @@ c) Estrutura verde secundária.
 
 1 - Na SUOPG 3, os espaços urbanizados consolidados destinam-se essencialmente a habitação, alojamento turístico, comércio, restauração, serviços e equipamentos de carácter cultural.
 
-2 - Permite-se a alteração do uso existente, privilegiando as funções de alojamento turístico, restauração, comércio, serviços e equipamentos de carácter cultural, com exceção da Esplanada Dr. Frutuoso da Silva e Rua Bernardino de Sousa em que é permitido ainda bebidas, desde que sejam salvaguardados os impactes de ruído resultantes da mudança de uso, nomeadamente face à proximidade de edifícios residenciais ou espaços de alojamento turístico existentes e desde que o novo uso se integre no previsto no n.º 1 deste artigo.
+2 - Permite-se a alteração do uso existente, privilegiando as funções de alojamento turístico, restauração, comércio, serviços e equipamentos de carácter cultural, com exceção da Esplanada Dr. [nome] em que é permitido ainda bebidas, desde que sejam salvaguardados os impactes de ruído resultantes da mudança de uso, nomeadamente face à proximidade de edifícios residenciais ou espaços de alojamento turístico existentes e desde que o novo uso se integre no previsto no n.º 1 deste artigo.
 
 3 - A alteração de uso de apenas parte de um edifício pressupõe a realização de obras de beneficiação do edifício preferencialmente no seu todo. O tipo de obras e a sua abrangência deverão ser definidas por comum acordo entre o requerente e os proprietários; a definição acordada é reduzida a escrito, assinada pelas partes intervenientes e pelo técnico responsável pelo projeto e constará do processo camarário.
 
@@ -1986,7 +1988,7 @@ d) Equipamento de apoio ao lazer - proposto, integrado em área verde de lazer, 
 
 a) Património a classificar, constituído pela Igreja Matriz de Albufeira, Igreja de São Sebastião, Igreja de Sant’Ana e Solar Águas, sujeito ao disposto no artigo 35.º do presente Regulamento;
 
-b) Elementos e conjuntos de interesse urbanístico e arquitetónico localizados no Largo de Jacinto D’Ayet, na Rua de Miguel Bombarda-Rua de Bernardino de Sousa e na esplanada do Dr. Frutuoso da Silva, sujeitos ao disposto nos artigos 38.º a 47.º do presente Regulamento.
+b) Elementos e conjuntos de interesse urbanístico e arquitetónico localizados no Largo de Jacinto D’Ayet, na Rua de Miguel Bombarda-Rua de Bernardino de Sousa e na esplanada do Dr. [nome], sujeitos ao disposto nos artigos 38.º a 47.º do presente Regulamento.
 
 2 - É permitida a alteração do uso atual, privilegiando-se as funções de restauração, comércio, serviços e equipamentos de carácter cultural, desde que sejam salvaguardados os impactes de ruído resultantes da mudança de uso face, nomeadamente, à proximidade de edifícios residenciais ou espaços de alojamento turístico existentes e desde que o novo uso se integre nos previstos no n.º 1 do artigo 85.º
 
@@ -2006,7 +2008,7 @@ b) Elementos e conjuntos de interesse urbanístico e arquitetónico localizados 
 
 5 - No Largo de Jacinto d’Ayet a valorização do espaço público assenta essencialmente no redimensionamento dos passeios, facilitando as acessibilidades e permitindo a instalação de alinhamentos arbóreos e reforço da mancha verde local.
 
-6 - Propõe-se a construção de um meio mecânico de elevação, complementar às escadarias existentes, para articulação pedonal entre o Passeio do Dr. Frutuoso da Silva e a praia do Peneco, conforme localização indicativa na planta de zonamento.
+6 - Propõe-se a construção de um meio mecânico de elevação, complementar às escadarias existentes, para articulação pedonal entre o Passeio do Dr. [nome] e a praia do Peneco, conforme localização indicativa na planta de zonamento.
 
 #### SECÇÃO IV — SUOPG 4 - RUA DE 5 DE OUTUBRO
 
@@ -2752,7 +2754,7 @@ Os objetivos de intervenção para a SUOPG 10 são os seguintes:
 
 a) Melhoria das condições de circulação rodoviária;
 
-b) Melhoria e reforço dos espaços pedonais no prolongamento do Passeio do Dr. Frutuoso da Silva;
+b) Melhoria e reforço dos espaços pedonais no prolongamento do Passeio do Dr. [nome];
 
 c) Contenção da densificação populacional e residencial do Bairro;
 
@@ -2878,15 +2880,15 @@ As infraestruturas de circulação e de estacionamento da SUOPG 10 correspondem 
 
 1 - As infraestruturas de circulação rodoviária existentes poderão ser alvo de alterações pontuais de maneira a possibilitarem a compatibilização com os espaços pedonais e mistos propostos.
 
-2 - As infraestruturas de circulação pedonal e mista proposta deverão integrar o projeto de arranjo urbano a elaborar para o percurso pedonal - esplanada do Dr. Frutuoso da Silva - Rua de Latino Coelho ― Largo do Rossio, podendo ser individualizadas em cinco áreas com características específicas:
+2 - As infraestruturas de circulação pedonal e mista proposta deverão integrar o projeto de arranjo urbano a elaborar para o percurso pedonal - esplanada do Dr. [nome] - Rua de Latino Coelho ― Largo do Rossio, podendo ser individualizadas em cinco áreas com características específicas:
 
-a) Troço pedonal da Rua de Latino Coelho - espaço de utilização exclusivamente pedonal. Este arruamento deverá permitir o acesso rodoviário eventual à esplanada do Dr. Frutuoso da Silva;
+a) Troço pedonal da Rua de Latino Coelho - espaço de utilização exclusivamente pedonal. Este arruamento deverá permitir o acesso rodoviário eventual à esplanada do Dr. [nome];
 
 b) Troço misto da Rua de Latino Coelho e Travessa do Coronel Águas - espaço com carácter maioritariamente pedonal, devendo integrar corredor para circulação automóvel condicionada para acesso às áreas pedonalizadas, destinado exclusivamente a residentes, viaturas de serviço e emergências. O troço da Rua de Latino Coelho a poente do Largo do Rossio deverá integrar estacionamento longitudinal ao longo da via destinado a residentes;
 
 c) Largo do Rossio - espaço com carácter exclusivamente pedonal. Este espaço deverá apresentar boas condições para permanência e observação da paisagem, através da instalação de mobiliário urbano e estrutura de ensombramento.
 
-3 - O alinhamento arbóreo proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal - esplanada do Dr. Frutuoso da Silva - Rua de Latino Coelho - Largo do Rossio. A solução deverá proporcionar ao peão boas condições de estada e atravessamento, assim como uma boa integração paisagística desta área.
+3 - O alinhamento arbóreo proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal - esplanada do Dr. [nome] - Rua de Latino Coelho - Largo do Rossio. A solução deverá proporcionar ao peão boas condições de estada e atravessamento, assim como uma boa integração paisagística desta área.
 
 #### SECÇÃO XI — SUOPG 11 - ZONA DO CEMITÉRIO
 
@@ -2986,11 +2988,11 @@ As infraestruturas de circulação e de estacionamento correspondem na SUOPG 11 
 
 2 - O espaço pedonal proposto deverá ser objeto de um projeto de arranjo urbano e paisagístico tendo em conta a sua utilização pedonal como percurso e espaço de permanência e observação da paisagem.
 
-3 - O espaço misto proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal esplanada do Dr. Frutuoso da Silva - Rua de Latino Coelho - Largo do Rossio.
+3 - O espaço misto proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal esplanada do Dr. [nome] - Rua de Latino Coelho - Largo do Rossio.
 
 4 - O parque de estacionamento proposto encontra-se indicado na planta de zonamento. Este parque de estacionamento deverá ser de utilização pública, devendo prever alguns lugares de estacionamento destinados a residentes do Bairro de Rossio, em número a encontrar em estudo próprio (plano de circulação e estacionamento para a cidade de Albufeira). A sua execução deverá ser articulada com a ocupação da área onde se localiza, que deverá equacionar a sua implantação, capacidade e conceção gerais, de acordo com o estabelecido neste Regulamento nos artigos que incidem sobre esta área.
 
-5 - O elemento de contínuo verde proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal esplanada do Dr. Frutuoso da Silva-Rua de Latino Coelho-Largo do Rossio. A solução deverá proporcionar ao peão boas condições de estada e atravessamento, assim como uma boa integração paisagística desta área.
+5 - O elemento de contínuo verde proposto deverá ser integrado no projeto de arranjo urbanístico a elaborar para o percurso pedonal esplanada do Dr. [nome]. A solução deverá proporcionar ao peão boas condições de estada e atravessamento, assim como uma boa integração paisagística desta área.
 
 #### SECÇÃO XII — SUOPG 12 - Porto de pesca
 
@@ -3244,7 +3246,7 @@ d) Este espaço público deve integrar equipamentos de apoio ao lazer;
 
 e) O edifício de estacionamento pode integrar espaços de restauração/bebidas e comerciais, aproveitando as diferenças de cota do terreno.
 
-#### SECÇÃO XV — SUOPG 15 - AVENIDA DO INFANTE D. HENRIQUE/INATEL
+#### SECÇÃO XV — SUOPG 15 - AVENIDA DO [nome]/INATEL
 
 ###### Artigo 186.º — Objetivos
 
@@ -3920,6 +3922,6 @@ b) É permitida a realização de obras de construção de ETAR, desde que compr
 
 Identificadores das imagens e respetivos endereços do sítio do SNIT (conforme o disposto no artigo 14.º da Portaria n.º 245/2011)
 
-85486 - [https://ssaigt.dgterritorio.pt/i/PZon_85486_PUFMCA_ZON_ARPSI.jpg](https://ssaigt.dgterritorio.pt/i/PZon_85486_PUFMCA_ZON_ARPSI.jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PZon_[número]_[nome].jpg](https://ssaigt.dgterritorio.pt/i/PZon_85486_PUFMCA_ZON_ARPSI.jpg)
 
 619943176

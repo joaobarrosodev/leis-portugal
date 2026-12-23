@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 711/2007
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2004, a p. 570, a portaria n.º 106/2004 (2.ª série), que promoveu por diuturnidade ao posto de segundo-tenente o subtenente da classe de músicos Délio Alexandre Coelho Gonçalves, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2004, a p. 570, a portaria n.º 106/2004 (2.ª série), que promoveu por diuturnidade ao posto de segundo-tenente o subtenente da classe de músicos [nome], solicita-se anular e considerar sem efeito a referida portaria.
 
 20 de Julho de 2007. - O Chefe do Gabinete, José Alfredo Monteiro Montenegro, contra-almirante.

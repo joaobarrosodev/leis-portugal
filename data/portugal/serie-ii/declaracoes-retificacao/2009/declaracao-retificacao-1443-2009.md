@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ a) No índice, onde se lê «[Acórdão n.º 1/2009](https://diariodarepublica.p
 
 b) Na p. 21511, l. 10, onde se lê «[Acórdão n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/acordao/1-2009-826335)» deve ler-se «Acórdão n.º 154/2009».
 
-29 de Maio de 2009. - A Assessora Principal do Núcleo de Apoio Documental e Informação Jurídica, Manuela Baptista Lopes.
+29 de Maio de 2009. - A Assessora Principal do Núcleo de Apoio Documental e Informação Jurídica, [nome].
 
 201863302

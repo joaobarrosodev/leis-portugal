@@ -4,7 +4,7 @@ id: pt:dre:1201987104:por
 title: Deliberação n.º 1391/2026
 short_title: null
 summary: Nomeação em regime de comissão de serviço para o cargo de diretor(a) do Serviço de Gestão de Produção da Unidade
-  Local de Saúde de Braga, E. P. E., da Dr.ª Cristina Maria dos Santos Calado Farinha.
+  Local de Saúde de Braga, E. P. E., da Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1391/2026
 
-Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 19/11/2026, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse - Área de Gestão Organizacional - diretor(a) do Serviço de Gestão de Produção, aberto pelo [Aviso (extrato) n.º 25057/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25057-2026-1179331146), publicado no Diário da República, 2.ª série, n.º 197, de 12 de outubro, tendo sido nomeada a Dr.ª Cristina Maria dos Santos Calado Farinha, em regime de comissão de serviço, como Diretora do Serviço de Gestão de Produção, com efeitos a 01 dezembro de 2026.
+Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 19/11/2026, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse - Área de Gestão Organizacional - diretor(a) do Serviço de Gestão de Produção, aberto pelo [Aviso (extrato) n.º 25057/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25057-2026-1179331146), publicado no Diário da República, 2.ª série, n.º 197, de 12 de outubro, tendo sido nomeada a Dr.ª [nome], em regime de comissão de serviço, como Diretora do Serviço de Gestão de Produção, com efeitos a 01 dezembro de 2026.
 
 19 de novembro de 2026. - O Presidente do Conselho de Administração, Américo dos Santos Afonso.
 

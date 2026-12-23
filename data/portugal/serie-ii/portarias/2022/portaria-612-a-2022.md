@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,13 +132,13 @@ validation:
 
 # Portaria n.º 612-A/2022
 
-Uma parcela significativa do financiamento do PRR - Plano de Recuperação e Resiliência é concretizada através de empréstimos provenientes da União Europeia e concedidos ao Estado Português, previstos no «Recovery and Resilience Facility Loan Agreement», assinado entre a Comissão Europeia e a República Portuguesa.
+Uma parcela significativa do financiamento do PRR - Plano de Recuperação e Resiliência é concretizada através de empréstimos provenientes da União Europeia e concedidos ao Estado Português, previstos no «Recovery and [nome]», assinado entre a Comissão Europeia e a República Portuguesa.
 
 Nesse contexto, visando o estímulo ao crescimento sustentável da economia e à redução do défice estrutural de capitalização do tecido empresarial, o [Decreto-Lei n.º 63/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2021-168475292), de 28 de julho, procedeu à criação do Fundo de Capitalização e Resiliência, com uma dotação de até 1,3 mil milhões de euros a realizar através do IAPMEI - Agência para a Competitividade e Inovação, I. P. (IAPMEI, I. P.), com verbas com origem nos empréstimos que lhe são concedidos pelo Estado Português no âmbito do PRR.
 
 Para tanto, ao abrigo do n.º 2 do artigo 3.º da [Portaria n.º 193/2021](https://diariodarepublica.pt/dr/detalhe/portaria/193-2021-171362456), de 15 de setembro, do n.º 1 do artigo 166.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro, do artigo 58.º da Lei de Enquadramento Orçamental, aprovada em anexo à [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro, e do despacho do Ministro das Finanças, de 26 de janeiro de 2022, foi autorizada a celebração de um contrato de empréstimo entre a Direção-Geral do Tesouro e Finanças e o IAPMEI, I. P., ao qual compete dotar financeiramente o referido Fundo de Capitalização e Resiliência.
 
-Importa, agora, autorizar o IAPMEI, I. P., a assumir os encargos plurianuais na modalidade de reembolsos do capital e respetivos juros, por um período temporal em conformidade com o quadro cronológico previsto no «Recovery and Resilience Facility Loan Agreement», celebrado entre o Estado Português e a Comissão Europeia.
+Importa, agora, autorizar o IAPMEI, I. P., a assumir os encargos plurianuais na modalidade de reembolsos do capital e respetivos juros, por um período temporal em conformidade com o quadro cronológico previsto no «Recovery and [nome]», celebrado entre o Estado Português e a Comissão Europeia.
 
 Assim:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1469/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 101, de 26 de Maio de 2009, a p. 20 995, o despacho n.º 12 470/2009, rectifica-se que onde se lê «Doutor Amílcar Pinto Martins» deve ler-se «Doutor Amílcar Manuel do Rosário Oliveira».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 101, de 26 de Maio de 2009, a p. 20 995, o despacho n.º 12 470/2009, rectifica-se que onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 29 de Maio de 2009. - A Administradora, Maria Helena Fonseca Agostinho Freixinho.
 

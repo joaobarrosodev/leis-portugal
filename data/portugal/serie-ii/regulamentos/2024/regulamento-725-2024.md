@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ O presente regulamento tem por objeto, em complemento ao já definido no Regulam
 
 A Harmonização Orofacial, enquanto conceito, fundamenta-se na aplicabilidade de um conjunto de procedimentos clínicos, que em simbiose com todas as especialidades e áreas da medicina dentária visam proporcionar equilíbrio entre a morfofuncionalidade das estruturas orais e crânio-cervico-faciais.
 
-A Harmonização Orofacial inicia o seu percurso noutras áreas das Ciências da Saúde, que não as Ciências Dentárias, tais como: a biologia molecular, a imunohistoquímica e citogenética, a farmacologia ou a medicina. O século XX determinou parte da sua trajetória inicial, com a identificação no humor vítreo bovino de ácido D-glicurônico e D-N-acetilglicosamina, por Karl Mayer e John Palmer em 1934, que daria início a um longo caminho investigacional, para que o Ácido Hialurónico pudesse ser usado em contexto clínico.
+A Harmonização Orofacial inicia o seu percurso noutras áreas das Ciências da Saúde, que não as Ciências Dentárias, tais como: a biologia molecular, a imunohistoquímica e citogenética, a farmacologia ou a medicina. O século XX determinou parte da sua trajetória inicial, com a identificação no humor vítreo bovino de ácido D-glicurônico e D-N-acetilglicosamina, por [nome] em 1934, que daria início a um longo caminho investigacional, para que o Ácido Hialurónico pudesse ser usado em contexto clínico.
 
 Segue-se a investigação em toxina botulínica em 1949 e a sua aplicação em contexto médico algumas décadas mais tarde. A aprovação pela FDA estende-se a toda a área anatómica crânio-cervico-facial. As recomendações, indicações e vantagens da sua aplicação na musculatura da mímica e da mastigação, e por isso diretamente relacionada com a prática clínica de Medicina Dentária, surge nos inícios do século XXI.
 
@@ -178,7 +180,7 @@ f) A avaliação dos requisitos de acesso de cada candidato.
 
 a) Técnicas de preenchimento com Ácido Hialurónico, para correção de assimetrias, otimização de proporções faciais, redefinição de contornos e revitalização dos tecidos orofaciais;
 
-b) Aplicação de Toxina Botulínica para fins terapêuticos e estéticos, para controlo ou atenuação da dor orofacial ou promoção de relaxamento muscular;
+b) Aplicação de [nome] para fins terapêuticos e estéticos, para controlo ou atenuação da dor orofacial ou promoção de relaxamento muscular;
 
 c) Aplicação de agregados leuco-plaquetários autólogos;
 

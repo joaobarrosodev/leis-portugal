@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:840689114:por
 title: Declaração de Retificação n.º 109/2024
 short_title: null
-summary: Retifica o Despacho n.º 12222/2023, de 30 de novembro, que designa o licenciado Fernando Samuel Soares Gomes Barreira
-  como adjunto do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros
+summary: Retifica o Despacho n.º 12222/2023, de 30 de novembro, que designa o licenciado [nome] como adjunto do Gabinete do
+  Secretário de Estado da Presidência do Conselho de Ministros
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](htt
 
 Na nota curricular, onde se lê:
 
-«Nome: Fernando Samuel Soares Gomes Barreira.
+«Nome: [nome].
 
 Data de nascimento: [data].
 
@@ -163,7 +165,7 @@ Reorganização e controlo de receita do Mercado Quinzenal de Santarém.»
 
 deve ler-se:
 
-«Nome: Fernando Samuel Soares Gomes Barreira.
+«Nome: [nome].
 
 Data de nascimento: [data].
 

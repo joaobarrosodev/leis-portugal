@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1459550:por
 title: Deliberação n.º 1981/2011
 short_title: null
-summary: Subdelegação de competências - Ana Paula Soares Paiva
+summary: Subdelegação de competências - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Subdelegação de competências
 
-Ao abrigo do disposto nos arts. 35.º e 37.º do Código de Procedimento Administrativo e do preceituado nos arts. 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo despacho da Sr.ª Presidente do Conselho de Administração do Hospital de Faro, EPE, datada de 30 de Setembro de 2011, subdelego na Dra. Ana Paula Soares Paiva, Coordenadora do Serviço de Pessoal, competências para a prática dos seguintes actos:
+Ao abrigo do disposto nos arts. 35.º e 37.º do Código de Procedimento Administrativo e do preceituado nos arts. 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo despacho da Sr.ª Presidente do Conselho de Administração do Hospital de Faro, EPE, datada de 30 de Setembro de 2011, subdelego na Dra. [nome], Coordenadora do Serviço de Pessoal, competências para a prática dos seguintes actos:
 
 Quanto aos Assistentes Técnicos afectos ao Serviço de Pessoal:
 
@@ -112,6 +114,6 @@ Quanto aos Assistentes Técnicos afectos ao Serviço de Pessoal:
 
 A presente subdelegação de competências produz efeitos a partir de 01/10/2011, ficando por este meio ratificados todos os actos praticados no âmbito dos poderes agora subdelegados.
 
-30 de Setembro de 2011. - A Técnica Superior de Recursos Humanos, Maria Jacinta de Matos Charneca.
+30 de Setembro de 2011. - A Técnica Superior de Recursos Humanos, [nome].
 
 205223474

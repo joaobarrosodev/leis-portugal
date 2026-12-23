@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2040/2002 - AP
 
-Deliberação n.º 2040/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Julho de 2002, foi ratificado o contrato a termo certo, pelo período de três meses renováveis uma única vez, com a técnica superior de serviço social Maria Clara Pina Almeida Gueidão, com efeitos a partir de 1 de Junho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2040/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Julho de 2002, foi ratificado o contrato a termo certo, pelo período de três meses renováveis uma única vez, com a técnica superior de serviço social [nome], com efeitos a partir de 1 de Junho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2002. - O Administrador-Delegado, Jorge Nobre Mourão.

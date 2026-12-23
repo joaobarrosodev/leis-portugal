@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1190/2001
 
-Deliberação n.º 1190/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 28 de Junho de 2001 (acta n.º 27/CA/2001), analisada a proposta/DOLI/202, de 22 de Janeiro de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Saião, sita na Avenida da Portela, 53, na freguesia de Santa Maria, concelho de Setúbal, distrito de Setúbal, formulado em 22 de Dezembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro:
+Deliberação n.º 1190/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 28 de Junho de 2001 (acta n.º 27/CA/2001), analisada a proposta/DOLI/202, de 22 de Janeiro de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Saião, sita na Avenida [morada], na freguesia de Santa Maria, concelho de Setúbal, distrito de Setúbal, formulado em 22 de Dezembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro:
 
 Considerando que:
 

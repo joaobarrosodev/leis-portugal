@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,16 +218,16 @@ Presidente - Ana Maria Lobato de Andrade dos Santos Martins Pacheco, presidente 
 
 Vogais efectivos:
 
-Margarida Vieira, Professora Doutora da Escola Superior de Enfermagem da Imaculada Conceição.
+[nome], Professora Doutora da Escola Superior de Enfermagem da [nome].
 
-Maria Filomena Pereira Gomes, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
-Arminda Anes Pinheiro, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais suplentes:
 
-Maria Manuela Martins, Professora Doutora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], Professora Doutora da Escola Superior de Enfermagem Cidade do Porto.
 
-Maria de Oliveira Carvalho Rito, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 21 de Dezembro de 2004. - A Presidente do Conselho Directivo, Ana Maria Lobato de Andrade dos Santos Martins Pacheco.

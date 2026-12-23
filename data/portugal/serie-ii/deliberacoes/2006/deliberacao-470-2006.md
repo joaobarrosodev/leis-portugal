@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 470/2006. - Devidamente homologada por deliberação de 8 de Março de 2006 do conselho de administração da Unidade Local de Saúde de Matosinhos, E. P. E., publica-se para os devidos efeitos a classificação final do internato complementar de medicina interna (época de Fevereiro) do médico:
 
-Jorge Humberto Araújo Adolf Herbert - 18,7 valores.
+[nome] - 18,7 valores.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

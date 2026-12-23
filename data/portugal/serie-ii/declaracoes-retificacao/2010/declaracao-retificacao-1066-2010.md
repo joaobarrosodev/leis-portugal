@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1066/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 72, de 13 de Abril de 2010, (p. 18895), o despacho (extracto) n.º 6548/2010, rectifica-se que onde se lê «Dr.ª Felicidade Olímpia Vaz Ramos Camacho, assistente graduada da carreira médica de medicina geral e familiar» deve ler-se «Dr.ª Felicidade Olímpia Vaz Ramos Camacho, chefe de serviço de clínica geral».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 72, de 13 de Abril de 2010, (p. [número]), o despacho (extracto) n.º 6548/2010, rectifica-se que onde se lê «Dr.ª [nome], assistente graduada da carreira médica de medicina geral e familiar» deve ler-se «Dr.ª [nome], chefe de serviço de clínica geral».
 
 30 de Abril de 2010. - O Director-Geral, Francisco George.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-1-2001 ... Centro Social e Paroquial da Freguesia de Santa Ovaia ... 2 900
 
-29-1-2001 ... Associação de Amigos da Criança e da Família Chão de Meninos ... 3 288
+29-1-2001 ... Associação de Amigos da Criança e da Família [nome] ... 3 288
 
 29-1-2001 ... Santa Casa da Misericórdia de Reguengos de Monsaraz ... 5 100
 
@@ -127,9 +129,9 @@ Data ... Entidade promotora ... Montante (em contos)
 
 26-2-2001 ... Casa do Povo de Ester ... 4 500
 
-26-2-2001 ... Casa de Formação Cristã Rainha Santa ... 3 700
+26-2-2001 ... Casa de Formação [nome] ... 3 700
 
-26-2-2001 ... Centro Social Dr.ª Leonilda Aurora Silva Matos ... 5 000
+26-2-2001 ... Centro Social Dr.ª [nome] ... 5 000
 
 26-2-2001 ... Santa Casa da Misericórdia de Vidigueira ... 7 316
 
@@ -159,7 +161,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 24-4-2001 ... Centro Comunitário da Quinta do Conde ... 7 000
 
-26-4-2001 ... Fundação Obra do Padre Luís ... 2 500
+26-4-2001 ... Fundação Obra do [nome] ... 2 500
 
 26-4-2001 ... Associação Progressiva de Santo António do Alva ... 2 643
 
@@ -187,7 +189,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 26-6-2001 ... Sociedade Filarmónica Gualdim Pais ... 15 000
 
-18-5-2001 ... Associação do Centro Sagrado Coração de Maria do Ferro ... 5 000
+18-5-2001 ... Associação do Centro Sagrado Coração de [nome] ... 5 000
 
 22-5-2001 ... Centro Social de Santa Joana Princesa ... 4 000
 
@@ -195,7 +197,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 22-5-2001 ... Centro de Bem-Estar Social de Vale de Figueira ... 5 000
 
-23-5-2001 ... Instituto das Religiosas de Maria Imaculada ... 8 000
+23-5-2001 ... Instituto das Religiosas de [nome] ... 8 000
 
 28-5-2001 ... Centro Social e Paroquial de Penaverde ... 10 000
 
@@ -233,11 +235,11 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 25-1-2001 ... Centro Soc. Paroq. S. Martinho de Candoso ... 10 000
 
-25-1-2001 ... Assoc. Solid. Soc. S.tª Maria de Lamaçães ... 5 000
+25-1-2001 ... Assoc. Solid. Soc. S.tª [nome] ... 5 000
 
 25-1-2001 ... Casa Criança Mirandesa - Sendim ... 3 500
 
-25-1-2001 ... Assoc. Fernão Mendes Pinto - Montemor-o-Velho ... 7 000
+25-1-2001 ... Assoc. [nome] - Montemor-o-Velho ... 7 000
 
 25-1-2001 ... Santa Casa Misericórdia Montemor-o-Velho ... 12 000
 
@@ -289,13 +291,13 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 2-3-2001 ... Centro Soc. Paroq. de Lago ... 8 000
 
-2-3-2001 ... Centro Soc. Paroq. N.ª Sr.ª Esperança ... 5 500
+2-3-2001 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 5 500
 
 2-3-2001 ... CEERIA - Centro Educ. Especial Recup. Infantil de Alcobaça ... 24 000
 
 2-3-2001 ... Centro Soc. Paroq. Ribeirão ... 15 000
 
-2-3-2001 ... Centro Soc. Paroq. S.tº António dos Arcos ... 4 300
+2-3-2001 ... Centro Soc. Paroq. S.tº [nome] ... 4 300
 
 2-3-2001 ... Centro Soc. Paroq. Vieira do Minho ... 5 000
 
@@ -321,7 +323,7 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 23-4-2001 ... Centro Solidariedade Soc. Algodres ... 2 390
 
-23-4-2001 ... Centro Soc. Paroq. N.ª Sr.ª Rosário de S. Pedro do Corval ... 8 970
+23-4-2001 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 8 970
 
 23-4-2001 ... Assoc. Cult. Desp. Humanit. Rec. Pousafoles do Bispo ... 11 946
 
@@ -331,7 +333,7 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 23-4-2001 ... Lar Santo António ... 8 000
 
-23-4-2001 ... Centro Soc. Paroq. N.ª Sr.ª Assunção ... 3 200
+23-4-2001 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 3 200
 
 23-4-2001 ... Gabinete de Reconversão do Casal Ventoso ... 32 000
 
@@ -371,9 +373,9 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 31-5-2001 ... Centro Soc. Paroq. Vilar de Perdizes ... 8 800
 
-31-5-2001 ... Centro Soc. João Paulo II ... 15 000
+31-5-2001 ... Centro Soc. [nome] ... 15 000
 
-31-5-2001 ... Asilo Luís Vicente ... 17 000
+31-5-2001 ... Asilo [nome] ... 17 000
 
 31-5-2001 ... Casa Povo Milhazes ... 4 000
 
@@ -383,13 +385,13 @@ Data do despacho ... Entidade beneficiária ... Montante (em contos)
 
 31-5-2001 ... Santa Casa Misericórdia de Paços de Ferreira ... 3 000
 
-12-6-2001 ... Soc. Beneficência Damas Portuguesas Caracas ... 5 000
+12-6-2001 ... Soc. Beneficência [nome] ... 5 000
 
 21-6-2001 ... Santa Casa Misericórdia Mirandela ... 3 000
 
 21-6-2001 ... Venerável Ordem Ter. São Francisco ... 6 500
 
-21-6-2001 ... Assoc. Beneficência Augusto Gil ... 10 000
+21-6-2001 ... Assoc. Beneficência [nome] ... 10 000
 
 21-6-2001 ... Santa Casa Misericórdia Mogadouro ... 6 000
 
@@ -435,7 +437,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-5-2001 ... Liga Profilaxia do Alcoolismo e Toxicomanias ... 8 000
 
-3-1-2001 ... Caritas Paroquial de Coruche ... 4 620
+3-1-2001 ... [nome] ... 4 620
 
 8-1-2001 ... Associação de Desenvolvimento Pinhal Maior ... 3 000
 

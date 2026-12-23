@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Delegação de competências. - Ao abrigo do disposto no n.º 1 do artigo 17.º do Regulamento do Concurso Público para o licenciamento de um serviço de programas de âmbito nacional, generalista, de acesso não condicionado livre, aberto pela [Portaria n.º 1239/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1239-2008-439102), de 31 de Outubro, publicada no Diário da República, 1.ª Série, n.º 212, de 31 de Outubro de 2008, rectificado pela [Declaração de Rectificação n.º 68/2008](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/68-2008-439834), publicada no Diário da República, 1.ª Série, n.º 224, de 18 de Novembro de 2008, o Conselho Regulador delega a prática dos actos previstos no artigo 10.º do mesmo Regulamento na Comissão, constituída pelos seguintes colaboradores da ERC:
 
-- Rui Mouta, que presidirá;
+- [nome], que presidirá;
 
-- Carlos Landim;
+- [nome];
 
-- Tânia de Morais Soares;
+- [nome];
 
-- Telmo Gonçalves.
+- [nome].
 
-7 de Janeiro de 2009. - O Conselho Regulador: José Alberto de Azeredo Lopes - Elísio Cabral de Oliveira - Maria Estrela Serrano Caleiro - Rui Assis Ferreira.
+7 de Janeiro de 2009. - O Conselho Regulador: [nome] - [nome] - [nome] - [nome].

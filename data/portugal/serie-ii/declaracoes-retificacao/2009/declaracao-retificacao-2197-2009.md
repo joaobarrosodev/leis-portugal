@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2197/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 158, de 17 de Agosto de 2009, a p. 33473, o despacho (extracto) n.º 19023/2009, relativo à nomeação do júri das provas para a obtenção do título de agregado requeridas pelo Doutor Fernando Manuel Pestana da Costa, rectifica-se que onde se lê "Fernando Manuel da Costa Pestana" deve ler-se "Fernando Manuel Pestana da Costa".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 158, de 17 de Agosto de 2009, a p. 33473, o despacho (extracto) n.º 19023/2009, relativo à nomeação do júri das provas para a obtenção do título de agregado requeridas pelo Doutor [nome], rectifica-se que onde se lê "[nome]" deve ler-se "[nome]".
 
 25 de Agosto de 2009. - O Reitor, Carlos António Alves dos Reis.
 

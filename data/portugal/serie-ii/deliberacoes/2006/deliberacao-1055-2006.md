@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ Tópicos de Interpretação ... Semestral ... 3 ... 6 ... 2 ... Literatura.
 
 Uma de duas:
 
-Literatura LEA I ... Semestral ... 3 ... 6 ... 2 ... Literatura.
+[nome] I ... Semestral ... 3 ... 6 ... 2 ... Literatura.
 
 Sociologia da Comunicação e dos Media ... Semestral ... 3 ... 6 ... 2 ... Sociologia.
 
@@ -174,7 +176,7 @@ Uma de duas:
 
 Análise do Discurso Mediático ... Semestral ... 4 ... 6 ... 2 ... Linguística.
 
-Literatura LEA II ... Semestral ... 3 ... 6 ... 2 ... Literatura.
+Literatura [nome] ... Semestral ... 3 ... 6 ... 2 ... Literatura.
 
 Uma de duas:
 

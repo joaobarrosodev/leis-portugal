@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1198020:por
 title: Regulamento n.º 505/2012
 short_title: null
-summary: Regulamento do Serviço de Saneamento de Águas Residuais Urbanas Redondo
+summary: Regulamento do Serviço de Saneamento de Águas Residuais [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1238,7 +1240,7 @@ Número de matriz/fração:
 
 Nome:
 
-Contatos:
+[nome]:
 
 Funções:
 

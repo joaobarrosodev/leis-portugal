@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Lista 341/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Nathalia Gabrielle Travasso da Silva | 13/07/1991 |
-| Aline da Silva Costa | 15/02/1980 |
-| Daniela Cardoso Carniel dos Santos | 29/04/1986 |
-| Hellen Eveline Silva Reis | 10/01/1982 |
-| Nathalia Gabrielle Travasso da Silva | 13/07/1991 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 30 de dezembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

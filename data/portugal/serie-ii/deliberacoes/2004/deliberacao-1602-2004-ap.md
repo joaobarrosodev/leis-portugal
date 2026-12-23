@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 1602/2004 - AP. - Por deliberação do conselho de administra
 
 Sub-Região de Saúde de Bragança:
 
-Maria Helena Vales Cortinhas Parente - início em 6 de Maio de 2004.
+[nome] - início em 6 de Maio de 2004.
 
 Centro de Saúde de Vimioso:
 
-Ana Maria Carvalho Martins Forneiro - início em 6 de Maio de 2004.
+[nome] - início em 6 de Maio de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Olívia Fernanda Estácio Araújo Rodrigues - início em 4 de Maio de 2004.
+[nome] - início em 4 de Maio de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

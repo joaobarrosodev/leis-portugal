@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 1451/2002 (2.ª série)
 
-Portaria n.º 1451/2002 (2.ª série). - O engenheiro Jorge Manuel Ramos Azedo passou a ser, em 1990, o interlocutor da PETROGAL, S. A., junto da Marinha e, em particular, da Direcção de Abastecimento, para os assuntos de natureza logística, administrativo-financeira e técnica, na área dos combustíveis, lubrificantes e outros produtos químicos.
+Portaria n.º 1451/2002 (2.ª série). - O engenheiro [nome] passou a ser, em 1990, o interlocutor da PETROGAL, S. A., junto da Marinha e, em particular, da Direcção de Abastecimento, para os assuntos de natureza logística, administrativo-financeira e técnica, na área dos combustíveis, lubrificantes e outros produtos químicos.
 
-Desde logo e ao longo de todo o tempo em que desempenhou esse cargo, imprimiu o engenheiro Jorge Azedo ao seu relacionamento com a Marinha um alto sentido de compreensão dos problemas, elevado empenhamento, dedicação e disponibilidade assinaláveis, reveladores de um profissionalismo exemplar e de qualidades pessoais dignas do maior realce.
+Desde logo e ao longo de todo o tempo em que desempenhou esse cargo, imprimiu o engenheiro [nome] ao seu relacionamento com a Marinha um alto sentido de compreensão dos problemas, elevado empenhamento, dedicação e disponibilidade assinaláveis, reveladores de um profissionalismo exemplar e de qualidades pessoais dignas do maior realce.
 
 Ressalta da sua actuação o acompanhamento em permanência, com prejuízo do seu descanso e das suas férias, de todas as acções que envolveram a preparação dos meios navais para a operação de recolha de cidadãos nacionais na República da Guiné-Bissau, disponibilizando combustíveis e lubrificantes requeridos para aquele apoio num curto período de tempo com sucessivos feriados.
 
-Mais recentemente, a acção do engenheiro Jorge Azedo, no estilo que lhe é habitual, sempre disponível e empenhado, contribuiu em muito para que se concluíssem com pleno êxito, em termos de custos e de prazos previstos, os protocolos assinados entre a PETROGAL, S. A., e a Marinha, respeitantes à remodelação de um edifício para sede da Direcção de Transportes, à construção de um parque de viaturas pesadas e estação de serviço na Base Naval de Lisboa e à construção de uma estação de lavagem de viaturas ligeiras na doca da Marinha.
+Mais recentemente, a acção do engenheiro [nome], no estilo que lhe é habitual, sempre disponível e empenhado, contribuiu em muito para que se concluíssem com pleno êxito, em termos de custos e de prazos previstos, os protocolos assinados entre a PETROGAL, S. A., e a Marinha, respeitantes à remodelação de um edifício para sede da Direcção de Transportes, à construção de um parque de viaturas pesadas e estação de serviço na Base Naval de Lisboa e à construção de uma estação de lavagem de viaturas ligeiras na doca da Marinha.
 
-Assim sendo, é da maior justiça dar público testemunho do elevado mérito da actividade desenvolvida pelo engenheiro Jorge Azedo como ponto de contacto entre a Marinha e a PETROGAL, S. A., demonstrando elevada competência, extraordinário empenho e relevantes qualidades pessoais e contribuindo significativamente para que a Direcção de Abastecimento e consequentemente a Marinha tivessem beneficiado, na área dos combustíveis, de uma mais-valia em termos de eficiência e do melhor cumprimento da sua missão pelo que, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, lhe concedo a medalha da cruz naval de 2.ª classe.
+Assim sendo, é da maior justiça dar público testemunho do elevado mérito da actividade desenvolvida pelo engenheiro [nome] como ponto de contacto entre a Marinha e a PETROGAL, S. A., demonstrando elevada competência, extraordinário empenho e relevantes qualidades pessoais e contribuindo significativamente para que a Direcção de Abastecimento e consequentemente a Marinha tivessem beneficiado, na área dos combustíveis, de uma mais-valia em termos de eficiência e do melhor cumprimento da sua missão pelo que, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, lhe concedo a medalha da cruz naval de 2.ª classe.
 
 16 de Setembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

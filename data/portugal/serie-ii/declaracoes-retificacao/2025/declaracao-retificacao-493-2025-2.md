@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Onde se lê:
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Matriz/Freguesia | Descrição predial - Freguesia |  |  |  |  |  |  |
 | Rústica - Secção - Freguesia | Urbana |  |  |  |  |  |  |
-| 20.1 | Norberto Martins RasteiroVerónica SerafimHerança de Henrique da Luz MartinsFrancisco Eduardo Lourenço | Retiro, A-dos-Cunhados | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1664 | Norte - José Faustino Miranda PauloSul - PróprioPoente - José Faustino Miranda PauloNascente - Estrada |
-| 20.2 | Norberto Martins RasteiroVerónica SerafimHerança de Henrique da Luz MartinsFrancisco Eduardo Lourenço | Retiro, A-dos-Cunhados | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1523 | Norte - PróprioSul - Herdeiros de Silvino SilvestrePoente - EstradaNascente - Maria de Graça Estevão Bernardes |
-| 25 | Os Linos - Transportes, SA. | Rua do Parque, n.º 2, Palhagueiras, A-dos-Cunhados |  | 6098 - União das Freguesias de A-dos-Cunhados e Maceira | 6437 - A-dos-Cunhados | 10685 | Norte - PróprioSul - PróprioPoente - Idalina Maria da Cunha Ferreira Santos e outrosNascente - Sandra Cristina Miranda Baião Rodrigues e outro |
-| 33 | Hugo André Franco Frutuoso Teodoro | Vale de Lamas, A-dos-Cunhados | 13 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 6075 - A-dos-Cunhados | 4374 | Norte - PróprioSul - PróprioPoente - Brígida Sofia Leal Henriques Matias Rodrigues e outroNascente - Carlos Francisco Franco Frutuoso Teodoro |
-| 34 | Carlos Francisco Franco Frutuoso Teodoro | Cova da Rata, A-dos-Cunhados | 14 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 4215 - A-dos-Cunhados | 3703 | Norte - PróprioSul - PróprioPoente - Hugo André Franco Frutuoso TeodoroNascente - Vale de Custas - Agro-Pecuária, L.da |
-| 35 | Vale de Custas - Agro-Pecuária, L.da | Casal de Santa Maria, A-dos-Cunhados | 29 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 933 - A-dos-Cunhados | 10242 | Norte - PróprioSul - PróprioPoente - Carlos Francisco Franco Frutuoso TeodoroNascente - Próprio |
-| 36 | Vale de Custas - Agro-Pecuária, L.da | Vale de Lamas, A-dos-Cunhados | 19 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 1810 - A-dos-Cunhados | 6733 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Soc. Agricola Quinta da Freiria, SA |
-| 37 | Vale de Custas - Agro-Pecuária, L.da | Casal de Santa Maria, A-dos-Cunhados | 18 - BBB - união das freguesias de A-dos-Cunhados e Maceira |  | 2485 - A-dos-Cunhados | 1695 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Próprio |
-| 45 | Primores do Oeste, S. A. | Casal da Figueira, A-dos-Cunhados | 3 - AA - União das freguesias de A-dos-Cunhados e Maceira |  | 1983 - Torres Vedras (S. Pedro e Santiago) | 14771 | Norte - PrópriosSul - Eugénia Maria Carvalho Jorge Margaça e outrosPoente - PrópriosNascente - António Raúl Mira de Brito Pais e outros |
+| 20.1 | [nome] | [morada] | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1664 | Norte - [nome] - PróprioPoente - [nome] - Estrada |
+| 20.2 | [nome] | [morada] | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1523 | Norte - PróprioSul - Herdeiros de [nome] - EstradaNascente - [nome] |
+| 25 | Os Linos - Transportes, SA. | [morada] |  | 6098 - União das Freguesias de A-dos-Cunhados e Maceira | 6437 - A-dos-Cunhados | 10685 | Norte - PróprioSul - PróprioPoente - [nome] e outrosNascente - [nome] e outro |
+| 33 | [nome] | [morada] | 13 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 6075 - A-dos-Cunhados | 4374 | Norte - PróprioSul - PróprioPoente - [nome] e outroNascente - [nome] |
+| 34 | [nome] | [morada] | 14 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 4215 - A-dos-Cunhados | 3703 | Norte - PróprioSul - PróprioPoente - [nome] - Vale de Custas - Agro-Pecuária, L.da |
+| 35 | Vale de Custas - Agro-Pecuária, L.da | [morada] | 29 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 933 - A-dos-Cunhados | 10242 | Norte - PróprioSul - PróprioPoente - [nome] - Próprio |
+| 36 | Vale de Custas - Agro-Pecuária, L.da | [morada] | 19 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 1810 - A-dos-Cunhados | 6733 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Soc. Agricola Quinta da Freiria, SA |
+| 37 | Vale de Custas - Agro-Pecuária, L.da | [morada] | 18 - BBB - união das freguesias de A-dos-Cunhados e Maceira |  | 2485 - A-dos-Cunhados | 1695 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Próprio |
+| 45 | Primores do Oeste, S. A. | [morada] | 3 - AA - União das freguesias de A-dos-Cunhados e Maceira |  | 1983 - Torres Vedras (S. Pedro e Santiago) | 14771 | Norte - PrópriosSul - [nome] e outrosPoente - PrópriosNascente - [nome] e outros |
 
 deve ler-se:
 
@@ -112,15 +114,15 @@ deve ler-se:
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Matriz/Freguesia | Descrição predial - Freguesia |  |  |  |  |  |  |
 | Rústica - Secção - Freguesia | Urbana |  |  |  |  |  |  |
-| 20.1 | Norberto Martins RasteiroVerónica SerafimHerança de Henrique da Luz Martins | Retiro, A-dos-Cunhados | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1664 | Norte - José Faustino Miranda PauloSul - PróprioPoente - José Faustino Miranda PauloNascente - Estrada |
-| 20.2 | Norberto Martins RasteiroVerónica SerafimHerança de Henrique da Luz Martins | Retiro, A-dos-Cunhados | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1523 | Norte - PróprioSul - Herdeiros de Silvino SilvestrePoente - EstradaNascente - Maria de Graça Estevão Bernardes |
-| 25 | Os Linos - Transportes, SA.Caixa Geral de Depósitos, S. A.I.G.F.S.S. - Instituto de Gestão Financeira da Segurança Social, I. P.Fazenda Nacional | Rua do Parque, n.º 2, Palhagueiras, A-dos-Cunhados |  | 6098 - União das freguesias de A-dos-Cunhados e Maceira | 6437 - A-dos-Cunhados | 10685 | Norte - PróprioSul - PróprioPoente - Idalina Maria da Cunha Ferreira Santos e outrosNascente - Sandra Cristina Miranda Baião Rodrigues e outro |
-| 33 | Hugo André Franco Frutuoso TeodoroCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Vale de Lamas, A-dos-Cunhados | 13 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 6075 - A-dos-Cunhados | 4374 | Norte - PróprioSul - PróprioPoente - Brígida Sofia Leal Henriques Matias Rodrigues e outroNascente - Carlos Francisco Franco Frutuoso Teodoro |
-| 34 | Carlos Francisco Franco Frutuoso TeodoroCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Cova da Rata, A-dos-Cunhados | 14 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 4215 - A-dos-Cunhados | 3703 | Norte - PróprioSul - PróprioPoente - Hugo André Franco Frutuoso TeodoroNascente - Vale de Custas - Agro-Pecuária, L.da |
-| 35 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Casal de Santa Maria, A-dos-Cunhados | 29 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 933 - A-dos-Cunhados | 10242 | Norte - PróprioSul - PróprioPoente - Carlos Francisco Franco Frutuoso TeodoroNascente - Próprio |
-| 36 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Vale de Lamas, A-dos-Cunhados | 19 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 1810 - A-dos-Cunhados | 6733 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Soc. Agricola Quinta da Freiria, SA |
-| 37 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Casal de Santa Maria, A-dos-Cunhados | 18 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 2485 - A-dos-Cunhados | 1695 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Próprio |
-| 45 | Primores do Oeste, S. A.Caixa de Crédito Agrícola Mútuo de Torres Vedras CRL | Casal da Figueira, A-dos-Cunhados | 4 - AA - União das freguesias de A-dos-Cunhados e Maceira |  | 6860 - A-dos-Cunhados | 14771 | Norte - PrópriosSul - Eugénia Maria Carvalho Jorge Margaça e outrosPoente - PrópriosNascente - António Raúl Mira de Brito Pais e outros |
+| 20.1 | [nome] | [morada] | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1664 | Norte - [nome] - PróprioPoente - [nome] - Estrada |
+| 20.2 | [nome] | [morada] | 24 - YY - União das freguesias de A-dos-Cunhados e Maceira |  | 5522 - A-dos-Cunhados | 1523 | Norte - PróprioSul - Herdeiros de [nome] - EstradaNascente - [nome] |
+| 25 | Os Linos - Transportes, SA.Caixa Geral de Depósitos, S. A.I.G.F.S.S. - Instituto de Gestão Financeira da Segurança Social, I. P.Fazenda Nacional | [morada] |  | 6098 - União das freguesias de A-dos-Cunhados e Maceira | 6437 - A-dos-Cunhados | 10685 | Norte - PróprioSul - PróprioPoente - [nome] e outrosNascente - [nome] e outro |
+| 33 | [nome] de Torres Vedras CRL | [morada] | 13 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 6075 - A-dos-Cunhados | 4374 | Norte - PróprioSul - PróprioPoente - [nome] e outroNascente - [nome] |
+| 34 | [nome] de Torres Vedras CRL | [morada] | 14 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 4215 - A-dos-Cunhados | 3703 | Norte - PróprioSul - PróprioPoente - [nome] - Vale de Custas - Agro-Pecuária, L.da |
+| 35 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | [morada] | 29 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 933 - A-dos-Cunhados | 10242 | Norte - PróprioSul - PróprioPoente - [nome] - Próprio |
+| 36 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | [morada] | 19 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 1810 - A-dos-Cunhados | 6733 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Soc. Agricola Quinta da Freiria, SA |
+| 37 | Vale de Custas - Agro-Pecuária, L.daCaixa de Crédito Agrícola Mútuo de Torres Vedras CRL | [morada] | 18 - BBB - União das freguesias de A-dos-Cunhados e Maceira |  | 2485 - A-dos-Cunhados | 1695 | Norte - PróprioSul - PróprioPoente - PróprioNascente - Próprio |
+| 45 | Primores do Oeste, S. A.Caixa de Crédito Agrícola Mútuo de Torres Vedras CRL | [morada] | 4 - AA - União das freguesias de A-dos-Cunhados e Maceira |  | 6860 - A-dos-Cunhados | 14771 | Norte - PrópriosSul - [nome] e outrosPoente - PrópriosNascente - [nome] e outros |
 
 12 de maio de 2025. - A Presidente da Câmara Municipal, Laura Maria Jesus Rodrigues.
 

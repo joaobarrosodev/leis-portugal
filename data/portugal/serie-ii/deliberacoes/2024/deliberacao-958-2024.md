@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179979:por
 title: Deliberação n.º 958/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Orlindo Balcão Vicente no cargo de chefe da Divisão Sub-Regional da Guarda,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão Sub-Regional da Guarda, da Comissão de
+  Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Orlindo Balcão Vicente, no cargo de Chefe da Divisão Sub-Regional da Guarda.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão Sub-Regional da Guarda.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,36 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Orlindo Balcão Vicente, natural de Vilar Formoso;
-
-Data de Nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciado em Economia e Mestre em Estudos Europeus;
-
-Outras Formações Relevantes:
-
-Curso de Formação em Gestão Pública (FORGEP); Curso de Qualificação em Ciências da Educação.
-
-3 - Experiência profissional:
-
-Desde 2007 - Chefe de Divisão da Divisão Sub-Regional da Guarda da CCDRC;
-
-De 2001 a 2009 - Foi Vereador da Câmara Municipal de Almeida;
-
-De 2002 a 2007 - Exerceu funções docentes e foi Vice-presidente do Conselho Executivo do Agrupamento de Escolas de Vilar Formoso;
-
-De 2000 a 2002 - Integrou o Gabinete de Apoio do Sr. Governador Civil do Distrito da Guarda, tendo exercido funções de Chefe de Gabinete;
-
-De 1990 a 2000 - Exerceu funções docentes no ensino público e ministrou cursos de Formação Profissional para várias empresas;
-
-Participou em diversos Grupos de trabalho, Seminários, Colóquios e Congressos;
-
-Participou na elaboração de projetos de investimento;
-
-Economista, inscrito na Ordem dos Economistas.
+[…]
 
 317753349

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,38 +87,38 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14Abr09, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 03214898 Ana Rita Alpendre Diogo - UnAp/ZMM;
+ASP RC NIM [número] [nome] - UnAp/ZMM;
 
-ASP RC NIM 02723100 Carla Sofia Mendes Pereira - UnAp/ZMM;
+ASP RC NIM [número] [nome] - UnAp/ZMM;
 
-ASP RC NIM 19440298 José Manuel Sobreirinho Jácome - CR Porto;
+ASP RC NIM [número] [nome] - CR Porto;
 
-ASP RC NIM 09291899 João Paulo Veloso Sampaio - RG 3;
+ASP RC NIM [número] [nome] - RG 3;
 
-ASP RC NIM 01205100 Nuno Fernando Pereira Moutinho - RG 3;
+ASP RC NIM [número] [nome] - RG 3;
 
-ASP RC NIM 14554800 Pedro Virgílio Costa Martins - RG 3;
+ASP RC NIM [número] [nome] - RG 3;
 
-ASP RC NIM 04972401 Susana José de Sousa Ornelas - RG 3;
+ASP RC NIM [número] [nome] - RG 3;
 
-ASP RC NIM 14381502 Nuno Miguel de Deus Espada - EPA;
+ASP RC NIM [número] [nome] - EPA;
 
-ASP RC NIM 06656300 Ricardo António Filipe Ferreira - UnAp/BrigMec;
+ASP RC NIM [número] [nome] - UnAp/BrigMec;
 
-ASP RC NIM 03386500 Sérgio Filipe Ferreira Louro - GCSel Porto;
+ASP RC NIM [número] [nome] - GCSel Porto;
 
-ASP RC NIM 18953099 Bruno Ricardo Oliveira e Sousa - UnAp/ZMA;
+ASP RC NIM [número] [nome] - UnAp/ZMA;
 
-ASP RC NIM 16822199 José Manuel Gouveia Monteiro - EPC;
+ASP RC NIM [número] [nome] - EPC;
 
-ASP RC NIM 02073299 Nicole Costa Nobre - EPC;
+ASP RC NIM [número] [nome] - EPC;
 
-ASP RC NIM 15668099 Rui André Duarte Da Silva Marques - EPC;
+ASP RC NIM [número] [nome] - EPC;
 
-ASP RC NIM 14045998 Bruno Filipe Araújo Alves Monteiro - RE 3;
+ASP RC NIM [número] [nome] - RE 3;
 
-ASP RC NIM 00553799 Argentina Márcia Tavares de Almeida Abreu Freire - DJD.
+ASP RC NIM [número] [nome] - DJD.
 
-6 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+6 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, [nome], COR INF.
 
 202110238

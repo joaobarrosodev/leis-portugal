@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 91/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta n.º 4974/2001, de 26 de Novembro, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia São Bento, considerando que:
 
-Pela deliberação n.º 1590/2001, publicada no Diário da República, 2.ª série, n.º 232, de 6 de Outubro de 2001, foi autorizada a transferência da Farmácia São Bento, sita na Rua dos Poiais de São Bento, 73, Lisboa, para a Rua de Ana de Castro Osório, 11-B, Amora, Seixal, Setúbal;
+Pela deliberação n.º 1590/2001, publicada no Diário da República, 2.ª série, n.º 232, de 6 de Outubro de 2001, foi autorizada a transferência da Farmácia São Bento, sita na Rua [morada], Lisboa, para a Rua [morada], Amora, Seixal, Setúbal;
 
 A referida autorização enferma de lapso, na medida em que deveria deferir o pedido para o n.º 10-A da mesma rua, localidade, freguesia, concelho e distrito:
 
-delibera rectificar a autorização de transferência da Farmácia São Bento concedida pela mencionada deliberação n.º 1590/2001, por forma que dela passe a constar a Rua de Ana de Castro Osório, 10-A, Amora, Seixal, Setúbal.
+delibera rectificar a autorização de transferência da Farmácia São Bento concedida pela mencionada deliberação n.º 1590/2001, por forma que dela passe a constar a Rua [morada], Amora, Seixal, Setúbal.
 
 15 de Janeiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

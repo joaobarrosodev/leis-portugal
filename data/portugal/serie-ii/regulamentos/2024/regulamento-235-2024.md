@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Regulamento de Atribuição de Cheque Veterinário
 
 Nota Justificativa
 
-A União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã (adiante designada por UFO), reconhece cada vez mais a importância dos animais de companhia na vida dos nossos fregueses, sabendo que eles são um dos fatores de melhoria da qualidade vida dos seus detentores, nomeadamente ao nível de estabilidade emocional.
+A União das Freguesias de Ovar, São João, Arada e São Vicente de [nome] (adiante designada por UFO), reconhece cada vez mais a importância dos animais de companhia na vida dos nossos fregueses, sabendo que eles são um dos fatores de melhoria da qualidade vida dos seus detentores, nomeadamente ao nível de estabilidade emocional.
 
 Pretende-se com este Regulamento chegar àqueles que não tenham condições financeiras (devidamente comprovadas) promovendo a detenção responsável, evitar o abandono de animais e salvaguardar o seu bem-estar e cuidados que a lei determina.
 
@@ -117,7 +119,7 @@ Neste contexto, o apoio social que se pretende conceder está ao abrigo da compe
 
 À luz do atualmente disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, na redação que lhe foi conferida pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública, dado que se afigura evidente que a Junta de Freguesia não pretende deixar do lado dos particulares, (nem, tão pouco, lhes impõe sanções ou deveres de caráter geral e abstrato) a definição ou discussão dos apoios que pode ou entenda, como liberalidade, conferir.
 
-Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido na alínea f) do n.º 1 do artigo 9.º e na alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã, propõe à Assembleia de Freguesia a aprovação do presente "Regulamento de Atribuição de Cheque Veterinário da União de Freguesias de Ovar, S. João, Arada e S. Vicente de Pereira Jusã.
+Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido na alínea f) do n.º 1 do artigo 9.º e na alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a União das freguesias de Ovar, São João, Arada e São Vicente de [nome], propõe à Assembleia de Freguesia a aprovação do presente "Regulamento de Atribuição de Cheque Veterinário da União de Freguesias de Ovar, S. João, [nome].
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -125,7 +127,7 @@ O presente Regulamento é elaborado ao abrigo do disposto nos artigos 112.º, n.
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece os termos e as condições de disponibilização de Cheques Veterinários a atribuir a famílias carenciadas residentes na UFO e que sejam, simultaneamente, detentoras de cães e/ou gatos de estimação.
+O presente Regulamento estabelece os termos e as condições de disponibilização de Cheques Veterinários a atribuir a famílias carenciadas residentes na [morada] e que sejam, simultaneamente, detentoras de cães e/ou gatos de estimação.
 
 ###### Artigo 3.º — Âmbito
 
@@ -143,7 +145,7 @@ Para efeitos do presente Regulamento, considera-se que existe uma situação de 
 
 ###### Artigo 6.º — Beneficiários
 
-1 - São beneficiários do Cheque Veterinário as famílias economicamente carenciadas, residentes na UFO, há pelo menos um ano, que sejam detentores de cães e gatos de estimação.
+1 - São beneficiários do Cheque Veterinário as famílias economicamente carenciadas, residentes na [morada], há pelo menos um ano, que sejam detentores de cães e gatos de estimação.
 
 2 - Cada beneficiário poderá usufruir de dois cheques veterinário com o limite máximo de aplicação em três animais domésticos por agregado familiar.
 

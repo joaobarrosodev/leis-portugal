@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,23 +93,23 @@ validation:
 
 Nos termos do previsto no artigo 73.º do [Decreto-Lei n.º 5/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080), de 12 de Janeiro, e por decisão do Conselho Administrativo de 23 de Junho de 2008, a Academia das Ciências de Lisboa vem publicitar os Regulamentos em anexo, para atribuição em 2008, dos seguintes Prémios:
 
-1. Prémio Agostinho da Silva
+1. Prémio [nome]
 
-2. Prémio Alexandre Herculano
+2. Prémio [nome]
 
-3. Prémio Jorge Alvares
+3. Prémio [nome]
 
-4. Prémio Padre António Vieira
+4. Prémio [nome]
 
 5. Prémio Pedro Nunes
 
 24 de Junho de 2008. - O Presidente, Adriano Moreira.
 
-Regulamento especial do prémio Agostinho da Silva
+Regulamento especial do prémio [nome]
 
 ###### Artigo 1.º
 
-1 - O prémio Agostinho da Silva, instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades nacionais ou estrangeiras, tendo por objecto a problemática interna e externa da Comunidade dos Países da Língua Portuguesa (CPLP) ou das comunidades da diáspora portuguesa, e será atribuído anualmente, nos termos deste regulamento.
+1 - O prémio [nome], instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades nacionais ou estrangeiras, tendo por objecto a problemática interna e externa da Comunidade dos Países da Língua Portuguesa (CPLP) ou das comunidades da diáspora portuguesa, e será atribuído anualmente, nos termos deste regulamento.
 
 2 - O prémio, no valor anual de Euros 7.500, é financiado pelo mecenato do Sindicato Nacional dos Quadros e Técnicos Bancários.
 
@@ -123,7 +125,7 @@ O prémio será atribuído anualmente e, havendo igualdade, o júri poderá repa
 
 ###### Artigo 4.º
 
-O júri para atribuição do prémio será organizado pelo Instituto de Altos Estudos e proposto ao Presidente da Academia das Ciências de Lisboa, e composto por um presidente e quatro vogais escolhidos entre académicos de número ou correspondentes. O Presidente da Academia poderá agregar ao júri um vogal especialista indicado pelo Sindicato Nacional dos Quadros e Técnicos Bancários, e outro pela Associação Agostinho da Silva.
+O júri para atribuição do prémio será organizado pelo Instituto de Altos Estudos e proposto ao Presidente da Academia das Ciências de Lisboa, e composto por um presidente e quatro vogais escolhidos entre académicos de número ou correspondentes. O Presidente da Academia poderá agregar ao júri um vogal especialista indicado pelo Sindicato Nacional dos Quadros e Técnicos Bancários, e outro pela Associação [nome].
 
 ###### Artigo 5.º
 
@@ -141,13 +143,13 @@ O primeiro concurso dirá respeito ao ano lectivo de 2008-2009, devendo os conco
 
 Nos casos omissos, aplicar-se-á o Regulamento Geral dos Prémios da Academia.
 
-O Presidente, Adriano Moreira.
+O Presidente, [nome].
 
-Regulamento especial do prémio Alexandre Herculano
+Regulamento especial do prémio [nome]
 
 ###### Artigo 1.º
 
-1 - O prémio Alexandre Herculano, instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular as vocações de alunos do ensino secundário para o estudo da história. Este prémio será atribuído anualmente, nos termos deste regulamento.
+1 - O prémio [nome], instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular as vocações de alunos do ensino secundário para o estudo da história. Este prémio será atribuído anualmente, nos termos deste regulamento.
 
 2 - O prémio, no valor anual de Euros 5.000, é financiado pelo mecenato dos Bancos BPI e Banco Popular, que em conjunto se associaram a esta iniciativa.
 
@@ -191,15 +193,15 @@ O primeiro concurso dirá respeito ao ano lectivo de 2007-2008, devendo os conco
 
 Nos casos omissos, aplicar-se-á o Regulamento Geral dos Prémios da Academia.
 
-O Presidente, Adriano Moreira.
+O Presidente, [nome].
 
-Regulamento especial do prémio Jorge Alvares
+Regulamento especial do prémio [nome]
 
 ###### Artigo 1.º
 
-1 - O prémio Jorge Alvares, instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades nacionais ou estrangeiras, tendo por objecto a relação de Portugal com a Republica Popular da China, incluindo Macau, e será atribuído anualmente, nos termos deste regulamento.
+1 - O prémio [nome], instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades nacionais ou estrangeiras, tendo por objecto a relação de Portugal com a Republica Popular [nome], incluindo Macau, e será atribuído anualmente, nos termos deste regulamento.
 
-2 - O prémio, no valor anual de Euros 5.000, é financiado pelo mecenato da Fundação Jorge Alvares.
+2 - O prémio, no valor anual de Euros 5.000, é financiado pelo mecenato da Fundação [nome].
 
 ###### Artigo 2.º
 
@@ -221,7 +223,7 @@ O concurso será aberto, após a publicação deste regulamento no Diário da Re
 
 ###### Artigo 6.º
 
-O prémio será entregue em sessão pública da Academia pelos representantes da Fundação Jorge Alvares que apoia e garante a sua manutenção.
+O prémio será entregue em sessão pública da Academia pelos representantes da Fundação [nome] que apoia e garante a sua manutenção.
 
 ###### Artigo 7.º
 
@@ -231,13 +233,13 @@ O primeiro concurso dirá respeito ao ano lectivo de 2008-2009, devendo os conco
 
 Nos casos omissos, aplicar-se-á o Regulamento Geral dos Prémios da Academia.
 
-O Presidente, Adriano Moreira.
+O Presidente, [nome].
 
-Regulamento especial do prémio Padre António Vieira
+Regulamento especial do prémio [nome]
 
 ###### Artigo 1.º
 
-1 - O prémio Padre António Vieira, instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular as vocações de alunos do ensino secundário para o estudo da língua portuguesa. Este prémio será atribuído anualmente, nos termos deste regulamento.
+1 - O prémio [nome], instituído na Academia das Ciências de Lisboa em 2008, por intermédio do Instituto de Altos Estudos, destina-se a estimular as vocações de alunos do ensino secundário para o estudo da língua portuguesa. Este prémio será atribuído anualmente, nos termos deste regulamento.
 
 2 - O prémio, no valor anual de Euros 5.000, é financiado pelo mecenato dos Bancos BPI e Popular que em conjunto se associaram a esta iniciativa.
 
@@ -281,7 +283,7 @@ O primeiro concurso dirá respeito ao ano lectivo de 2007-2008, devendo os conco
 
 Nos casos omissos, aplicar-se-á o Regulamento Geral dos Prémios da Academia.
 
-O Presidente, Adriano Moreira.
+O Presidente, [nome].
 
 Regulamento especial do prémio Pedro Nunes
 
@@ -331,4 +333,4 @@ O primeiro concurso dirá respeito ao ano lectivo de 2007-2008, devendo os conco
 
 Nos casos omissos, aplicar-se-á o Regulamento Geral dos Prémios da Academia.
 
-O Presidente, Adriano Moreira.
+O Presidente, [nome].

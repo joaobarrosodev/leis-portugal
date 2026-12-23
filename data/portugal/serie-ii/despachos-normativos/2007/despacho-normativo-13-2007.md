@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Estatutos da Escola Superior de Enfermagem de Lisboa
 
 ###### Artigo 1.º — Designação
 
-A Escola Superior de Enfermagem de Lisboa, adiante designada por ESEL, é uma instituição pública, não integrada, de ensino superior politécnico, resultante da fusão das Escolas Superiores de Enfermagem de Artur Ravara, de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de Maria Fernanda Resende, adiante designadas por ex-escolas, todas com sede em Lisboa, por aplicação do [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), de 21 de Julho.
+A Escola Superior de Enfermagem de Lisboa, adiante designada por ESEL, é uma instituição pública, não integrada, de ensino superior politécnico, resultante da fusão das Escolas Superiores de Enfermagem de [nome], de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de [nome], adiante designadas por ex-escolas, todas com sede em Lisboa, por aplicação do [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), de 21 de Julho.
 
 ###### Artigo 2.º — Natureza jurídica
 
@@ -958,7 +960,7 @@ As posições assumidas pelas ex-escolas nos contratos celebrados com pessoal qu
 
 ###### Artigo 64.º — Referências legais
 
-As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de Artur Ravara, de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de Maria Fernanda Resende entendem-se feitas à ESEL.
+As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de [nome], de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de [nome] entendem-se feitas à ESEL.
 
 ###### Artigo 65.º — Entrada em vigor
 

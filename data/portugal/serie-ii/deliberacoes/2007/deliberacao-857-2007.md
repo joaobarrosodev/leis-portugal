@@ -4,7 +4,7 @@ id: pt:dre:1178988:por
 title: Deliberação n.º 857/2007
 short_title: null
 summary: Pedido de cessação de funções de coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde
-  de Fafe da enfermeira-chefe Manuela Maria Morais Rodrigues
+  de Fafe da enfermeira-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 857/2007
 
-Por deliberação de 28 de Fevereiro de 2007 do conselho de administração da Administração Regional de Saúde do Norte, I. P., foi dada por finda, a seu pedido, a comissão de serviço da enfermeira-chefe Manuela Maria Morais Rodrigues como coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Fafe, com efeitos a 1 de Março de 2007.
+Por deliberação de 28 de Fevereiro de 2007 do conselho de administração da Administração Regional de Saúde do Norte, I. P., foi dada por finda, a seu pedido, a comissão de serviço da enfermeira-chefe [nome] como coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Fafe, com efeitos a 1 de Março de 2007.
 
 23 de Abril de 2007. - O Coordenador, José Agostinho Dias de Castro e Freitas.

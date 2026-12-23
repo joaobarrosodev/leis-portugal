@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ Os alunos que não concluam a parte escolar do programa em dois semestres lectiv
 
 Em tudo o que este regulamento é omisso, aplica-se o disposto no [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, no Regulamento de Estudos Pós-Graduados da Universidade de Lisboa e no Regulamento de Estudos Pós-Graduados da Faculdade de Letras.
 
-18 de Agosto de 2003. - O Vice-Reitor, J.Sousa Lopes.
+18 de Agosto de 2003. - O Vice-Reitor, J.[nome].
 
 ## ANEXO I — Plano de estudos
 

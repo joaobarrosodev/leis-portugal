@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Regulamento da CMVM n.º 2/2003. - Altera o artigo 68.º do regulamento da CMVM 
 
 Com este objectivo, os intermediários financeiros - instituições de crédito ou empresas de investimento - devem disponibilizar aos clientes os valores devidos por operações relativas a valores mobiliários no próprio dia da liquidação da operação, excepto se as regras do sistema de liquidação o não permitirem, caso em que se admite a liquidação até ao dia útil seguinte.
 
-Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidas a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem e a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento, o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
+Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidas a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades [nome] e a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento, o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
 
 ###### Artigo 1.º
 

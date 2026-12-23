@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ deve ler-se:
 
 «Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, por deliberação de 6 de Abril de 2009 do conselho directivo da ARS do Norte, IP, foram nomeados os médicos abaixo identificados, como presidentes dos conselhos clínicos dos ACES que se seguem, por um período de três anos, cujos efeitos retroagem àquela mesma data, atendendo a que os profissionais detêm o perfil e as qualificações adequadas ao exercício do referido cargo. Designadamente:
 
-ACES de Entre Douro e Vouga II - Aveiro Norte - Dr.ª Ondina Emília Santos Pereira, chefe de serviço de clínica geral.
+ACES de Entre Douro e Vouga II - Aveiro Norte - Dr.ª [nome], chefe de serviço de clínica geral.
 
-ACES do Grande Porto III - Valongo - Dr. José João Caldeira, assistente graduado de clínica geral.»
+ACES do Grande Porto III - Valongo - Dr. [nome], assistente graduado de clínica geral.»
 
 23 de Março de 2010. - A Directora, Maria Judite de Castro Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 170/2000 - AP. - Por deliberação do conselho de administração de 3 de Dezembro de 1999:
 
-Ana Paula Silva Orelha e Timorete Noronha Gomes Silva Raimundo - autorizada a renovação do contrato de trabalho a termo certo, como auxiliares de acção médica, pelo período de um ano, com efeitos, respectivamente, a 10 e 15 de Janeiro de 2000.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como auxiliares de acção médica, pelo período de um ano, com efeitos, respectivamente, a 10 e 15 de Janeiro de 2000.
 
-Fernanda Maria Fernandes da Silva - contratada, por urgente conveniência de serviço, como auxiliar de acção médica, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis, até ao limite máximo de dois anos, com efeitos a partir de 13 de Dezembro de 1999.
+[nome] - contratada, por urgente conveniência de serviço, como auxiliar de acção médica, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis, até ao limite máximo de dois anos, com efeitos a partir de 13 de Dezembro de 1999.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

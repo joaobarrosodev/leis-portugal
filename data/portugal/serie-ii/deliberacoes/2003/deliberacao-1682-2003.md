@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1682/2003. - Por deliberação de 30 de Setembro de 2003 do conselho de administração deste Centro:
 
-António Alfonso Rodrigues Tavares e Maria João Tocantins Pais Figueiredo, enfermeiros especialistas, nível 2, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
+[nome], enfermeiros especialistas, nível 2, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
 
-Anunciação Ferreira Dionísio, Cristina Maria Ramos Oliveira, Isabel Maria Pinto Lopes, Maria Isabel Matos Vilhena Sustelo Rosa, Natividade Alves Ferreira e Thea Sheila Charles, enfermeiras graduadas, nível 1, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], enfermeiras graduadas, nível 1, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
 
-Andreia Patrícia Soares Barjona Gomes, enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
+[nome], enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2003, pelo período de três meses.
 
 14 de Outubro de 2003. - O Administrador Hospitalar, Carlos Gante.

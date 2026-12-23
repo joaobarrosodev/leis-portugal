@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 176/2026, de 23 de dezembro, publicado no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2026, retifica-se que onde se lê:
 
-«24803 Rogério Gonçalo e Castello-Branco dos Santos (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 23 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 20993 Capitão-de-fragata da classe de Marinha João Paulo Nogueira Madaleno Galocha.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 23 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Capitão-de-fragata da classe de Marinha [nome].»
 
 deve ler-se:
 
-«24803 Rogério Gonçalo e Castello-Branco dos Santos (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 18 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 9322998 Capitão-de-Fragata da classe de Marinha Luís Filipe Cardoso Nunes dos Santos.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 18 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] Capitão-de-Fragata da classe de Marinha [nome].»
 
 7 de janeiro de 2026. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

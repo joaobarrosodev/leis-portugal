@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Onde se lê:
 
 | Nome | Carreira | Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Situação jurídica funcional | Nota |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cláudia Maria Pereira Marques Martins | Técnico Superior | Técnico Superior | 1.ª | 16 | CTFP TI |  |  |
-| Elsa Maria Antunes Ferreira Lopes | Técnico Superior | Técnico Superior | – | – | CTFP TI |  | " |
+| [nome] | Técnico Superior | Técnico Superior | 1.ª | 16 | CTFP TI |  |  |
+| [nome] | Técnico Superior | Técnico Superior | – | – | CTFP TI |  | " |
 
 deve ler-se:
 
@@ -103,8 +105,8 @@ deve ler-se:
 
 | Nome | Carreira | Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Situação<br>jurídica funcional | Nota |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cláudia Maria Pereira Marques Martins | Técnico Superior | Técnico Superior | Entre a 1.ª e 2.ª | 20 | CTFP TI |  |  |
-| Elsa Maria Antunes Ferreira Lopes | Técnico Superior | Técnico Superior | 4.ª | 30 | CTFP TI |  | " |
+| [nome] | Técnico Superior | Técnico Superior | Entre a 1.ª e 2.ª | 20 | CTFP TI |  |  |
+| [nome] | Técnico Superior | Técnico Superior | 4.ª | 30 | CTFP TI |  | " |
 
 24 de maio de 2024. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

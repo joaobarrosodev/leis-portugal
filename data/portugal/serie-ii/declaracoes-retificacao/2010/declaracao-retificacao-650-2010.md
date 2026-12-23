@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 650/2010
 
 Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho de 2008, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado e republicado pelo despacho normativo n.º 13/2009, de 19 de Março de 2009, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, declara-se que, por conter uma inexactidão, se rectifica o despacho n.º 4916/2010, de 5 de Março, publicado no Diário da República, 2.ª série, n.º 55, de 19 de Março de 2010, a p. 13516.
 
-Assim, onde se lê «Ana Catarina Coelho Rua Dias Soares» deve ler-se «Ana Catarina Coelho Ruas Dias Soares».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
-25 de Março de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+25 de Março de 2010. - O Secretário-Geral, [nome].
 
 203084912

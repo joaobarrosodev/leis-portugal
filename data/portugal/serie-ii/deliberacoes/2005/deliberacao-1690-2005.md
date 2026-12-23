@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1690/2005
 
-Deliberação n.º 1690/2005. - Nos termos das disposições legais em vigor, o conselho de administração aprovou a delegação de competências do administrador executivo Dr. António Duarte Araújo, na directora do serviço de aprovisionamento Dr.ª Leonilde Cavalheiro:
+Deliberação n.º 1690/2005. - Nos termos das disposições legais em vigor, o conselho de administração aprovou a delegação de competências do administrador executivo Dr. [nome], na directora do serviço de aprovisionamento Dr.ª [nome]:
 
 1 - Assinar a correspondência ou expediente respeitante ao serviço de aprovisionamento necessária à execução das decisões proferidas nos procedimentos para contratação pública, com excepção da endereçada aos órgãos de soberania e gabinetes ministeriais.
 
@@ -110,6 +112,6 @@ Deliberação n.º 1690/2005. - Nos termos das disposições legais em vigor, o 
 
 9 - Passar certidões e declarações dos elementos constantes dos procedimentos para contratação pública em geral, a pedido dos interessados.
 
-A presente delegação de competências produz efeitos desde 1 de Junho de 2005, ficando por este meio ratificados todos os actos que no âmbito dos poderes delegadas tenham sido praticados pela Dr.ª Leonilde Cavalheiro.
+A presente delegação de competências produz efeitos desde 1 de Junho de 2005, ficando por este meio ratificados todos os actos que no âmbito dos poderes delegadas tenham sido praticados pela Dr.ª [nome].
 
-29 de Junho de 2005. - Pelo Conselho de Administração: José Eduardo Guimarães, presidente - Pedro de Brito Esteves, administrador executivo - Duarte Araújo, administrador executivo - António Ferreira, director clínico - Eurídice Portela, enfermeira-directora.
+29 de Junho de 2005. - Pelo Conselho de Administração: José Eduardo Guimarães, presidente - Pedro de Brito Esteves, administrador executivo - Duarte Araújo, administrador executivo - [nome], director clínico - [nome], enfermeira-directora.

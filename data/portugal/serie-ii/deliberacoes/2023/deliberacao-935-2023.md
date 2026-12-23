@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 7 de setembro 2023, do Procedimento Concursal para ocupação de um posto de trabalho, na categoria de Assistente Principal, da carreira Técnico Superior de Saúde - Psicologia Clínica, do Centro Hospitalar do Tâmega e Sousa, EPE., de acordo com o aviso n.º 9719/2023, publicado no Diário da República n.º 96, 2.ª série, de 18 de maio de 2023 e declaração de retificação n.º 443/2023, publicada no Diário da República n.º 115, 2.ª série, de 15 de junho de 2023:
 
-1.º e única - Catarina Varejão Pinto - 17,92 valores.
+1.º e única - [nome] - 17,92 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

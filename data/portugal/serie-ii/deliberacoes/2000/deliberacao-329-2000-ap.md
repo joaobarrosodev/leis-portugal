@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 329/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 30 de Novembro de 1999 e autorização da Ministra da Saúde de 14 de Outubro de 1999:
 
-Celebrado, nos termos do Estatuto do Serviço Nacional de Saúde, contrato de trabalho a termo certo, pelo período de seis meses, eventualmente renovável por iguais períodos, com Ester Duarte Oliveira, para as funções de assistente administrativa, com início a 1 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+Celebrado, nos termos do Estatuto do Serviço Nacional de Saúde, contrato de trabalho a termo certo, pelo período de seis meses, eventualmente renovável por iguais períodos, com [nome], para as funções de assistente administrativa, com início a 1 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2000. - O Administrador-Delegado, Fernando Neto.

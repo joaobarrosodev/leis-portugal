@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 202/2003. - Por deliberação de 10 de Dezembro de 2002 do conselho de administração deste Hospital:
 
-Carla Cecília Cerqueira Silva Mendes, Márcia Doriza Machado Lemos, Marisa João Fernandes, Sandra Conceição Nunes Bessa e Vítor Manuel Gonçalves Domingues, enfermeiros do serviço de anestesia - autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Janeiro de 2003.
+[nome], [nome], [nome], [nome], enfermeiros do serviço de anestesia - autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Janeiro de 2003.
 
 22 de Janeiro de 2003. - O Presidente do Conselho de Administração, António Pinheiro.

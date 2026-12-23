@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 682/2011
 
-Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado e republicado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 19 de Março, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, declara-se que, por conter duas inexactidões, rectifica-se o despacho n.º 5298/2011, de 28 de Março, publicado no Diário da República, 2.ª série n.º 61, de 28 de Março de 2011, a p. 14 383. Assim, onde se lê «Inês Pires Santos» deve ler-se «Inês Santos Pires» e onde se lê «23 de Fevereiro de 2010» deve ler-se «23 de Fevereiro de 2011».
+Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado e republicado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 19 de Março, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, declara-se que, por conter duas inexactidões, rectifica-se o despacho n.º 5298/2011, de 28 de Março, publicado no Diário da República, 2.ª série n.º 61, de 28 de Março de 2011, a p. 14 383. Assim, onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «23 de Fevereiro de 2010» deve ler-se «23 de Fevereiro de 2011».
 
 1 de Abril de 2011. - A Secretária-Geral, Teresa Maria Caldeira Temudo Nunes.
 

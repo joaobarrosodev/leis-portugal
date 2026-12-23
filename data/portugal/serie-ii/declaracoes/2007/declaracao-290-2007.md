@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3230380:por
 title: Declaração n.º 290/2007
 short_title: null
-summary: Pena disciplinar do cabo de infantaria 1800727, Domingos António Gomes Diz
+summary: Pena disciplinar do cabo de infantaria [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 290/2007
 
-Por despacho do Ministro da Administração Interna de 25 de Setembro de 2007, foi punido com a pena disciplinar de separação de serviço, por violação do artigo 8.º, n.º 2, previsto e punido pelo n.º 1 do artigo 379.º do Código Penal e do artigo 14.º, n.os 1 e 2, alíneas a) e l) do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 27.º, n.º 1, alínea f), e 33.º, conjugados com os artigos 41.º, n.º 2, alínea c), 42.º, n.º 2, e 43.º, todos do RDGNR, o cabo de infantaria 1800727, Domingos António Gomes Diz, da Brigada n.º 4 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
+Por despacho do Ministro da Administração Interna de 25 de Setembro de 2007, foi punido com a pena disciplinar de separação de serviço, por violação do artigo 8.º, n.º 2, previsto e punido pelo n.º 1 do artigo 379.º do Código Penal e do artigo 14.º, n.os 1 e 2, alíneas a) e l) do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 27.º, n.º 1, alínea f), e 33.º, conjugados com os artigos 41.º, n.º 2, alínea c), 42.º, n.º 2, e 43.º, todos do RDGNR, o cabo de infantaria [número], [nome], da Brigada n.º 4 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
 
 2 de Outubro de 2007. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

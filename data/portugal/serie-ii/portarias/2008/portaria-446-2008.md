@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 30-10-2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 16603396 - Hélio Marcos Abelha Arraial António - RI 1;
+ASP RC - NIM [número] - [nome] - RI 1;
 
-ASP RC - NIM 17143297 - Peter Manuel Kronenberg;
+ASP RC - NIM [número] - [nome];
 
-ASP RC - NIM 12625898 - Paulo César Rodrigues Felício -EPI.
+ASP RC - NIM [número] - [nome] -EPI.
 
-7 de Fevereiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+7 de Fevereiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

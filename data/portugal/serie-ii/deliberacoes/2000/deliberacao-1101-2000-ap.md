@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,98 +90,98 @@ Autorizada a prorrogação, por mais um ano, do regime de horário acrescido, ao
 
 Com efeitos a 1 de Julho de 2000:
 
-Albertina Maria Soares Rocha Moreira.
+[nome].
 
-Alfredo Manuel Pavão Ramalho Oliveira.
+[nome].
 
-Ana Luzia Vale Gonçalves.
+[nome].
 
-Ana Maria Pinto Saraiva.
+[nome].
 
-Armando Manuel Gomes Ribeiro.
+[nome].
 
-Arsénia Maria Fernandes Ferreira.
+[nome].
 
-Carla Celeste Silva Ribeiro Oliveira.
+[nome].
 
-Carlota Teixeira Costa Vasconcelos.
+[nome].
 
-Cristina Maria Montenegro Pereira Pinto.
+[nome].
 
-Diva Maria Conceição Cardoso Madureira.
+[nome].
 
-Elisabete Maria Melo Morais.
+[nome].
 
-Elsa Maria Sanches Silva.
+[nome].
 
-Fernanda Conceição Borges Castro.
+[nome].
 
-Georgina Rosa Dias Bento.
+[nome].
 
-Irene Conceição Lago Teixeira.
+[nome].
 
-Isabel Maria Magalhães Vieira.
+[nome].
 
-Joaquim Fernando Borges Alves.
+[nome].
 
-Joaquina Campos Carreira Correia.
+[nome].
 
-Júlia Maria Rodrigues Fernandes Seixas.
+[nome].
 
-Laura Maria Santos Félix.
+[nome].
 
-Lília Maria Neves Santos.
+[nome].
 
-Luís Miguel Dias Monteiro.
+[nome].
 
-Luísa Maria Vilhena Silva Pires.
+[nome].
 
-Madalena Maria Barbosa Silva Ferreira.
+[nome].
 
-Maria Conceição Castro Baptista.
+[nome].
 
-Maria Conceição Leite Ferreira A. Castro.
+[nome].
 
-Maria Conceição Rocha Moutela.
+[nome].
 
-Maria Isabel Espírito Santo Carvalho Silva.
+[nome].
 
-Maria José Carvalho Martins Ferreira.
+[nome].
 
-Maria Leonor Costa Oliveira Amaral.
+[nome].
 
-Maria Luísa Ferreira Garcia.
+[nome].
 
-Maria Luísa Mendes Ferreira Pires Travanca.
+[nome].
 
-Maria Margarida Alves Soares.
+[nome].
 
-Maria do Rosário Magalhães Antunes Santos.
+[nome].
 
-Marieta Pinto Jales Ferreira.
+[nome].
 
-Miguel Alexandre Guardão Vale.
+[nome].
 
-Paula Cristina Gouveia Soares Santos Silva.
+[nome].
 
-Paulo Miguel Ribeiro Sousa.
+[nome].
 
-Pedro Hugo Pereira Silva.
+[nome].
 
-Raquel Maria Ribeiro Ferreira Lapa.
+[nome].
 
-Rosa Maria Sousa Carvalho Monteiro.
+[nome].
 
-Susana Margarida Morais Carvalho.
+[nome].
 
-Susana Maria Neves Pereira Moura.
+[nome].
 
 Com efeitos a 8 de Julho de 2000:
 
-Susana Maria Costa Leite Correia Silva.
+[nome].
 
 Com efeitos a 29 de Julho de 2000:
 
-Maria Alberta Fernandes Pacheco Aguiar.
+[nome].
 
 5 de Junho de 2000. - O Presidente do Conselho de Administração, António J. Sousa e Silva.

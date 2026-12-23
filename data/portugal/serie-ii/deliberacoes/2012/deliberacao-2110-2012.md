@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1276530:por
 title: Deliberação n.º 2110/2012
 short_title: null
-summary: Nomeado o chefe do serviço de medicina interna, Dr. Carlos Alberto Rodrigues Monteverde, como diretor do Departamento
-  de Especialidades Médicas
+summary: Nomeado o chefe do serviço de medicina interna, Dr. [nome], como diretor do Departamento de Especialidades Médicas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 2 de maio de 2012:
 
-Carlos Alberto Rodrigues Monteverde, Chefe de Serviço de Medicina Interna, nomeado em Comissão de Serviço como Diretor do Departamento de Especialidades Médicas, com efeitos a partir de 1 de abril de 2012. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Chefe de Serviço de Medicina Interna, nomeado em Comissão de Serviço como Diretor do Departamento de Especialidades Médicas, com efeitos a partir de 1 de abril de 2012. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de dezembro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

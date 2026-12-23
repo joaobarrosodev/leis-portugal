@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1453/2002 (2.ª série)
 
-Portaria n.º 1453/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida, a título póstumo, a medalha de cobre de coragem, abnegação e humanidade a Álvaro Barros Pereira, constante da relação adjunta que faz parte integrante desta portaria.
+Portaria n.º 1453/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida, a título póstumo, a medalha de cobre de coragem, abnegação e humanidade a [nome], constante da relação adjunta que faz parte integrante desta portaria.
 
 23 de Setembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Álvaro Barros Pereira ...Pela decisão, coragem, abegação e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Lagoa, Póvoa de Varzim, em 12 de Abril, quando, atendendo ao pedido de socorro de um banhista que se encontrava a ser arrastado pela corrente para o largo, se lançou ao mar nadando sozinho e enfrentando com risco pessoal fortes correntes, ter conseguido alcançar o banhista e trazê-lo para terra com grande custo, caindo inanimado no areal após esta acção de salvamento e sendo levado ao hospital por ter falecido devido a um ataque cardíaco, constituindo a acção de salvamento um importante serviço na salvação de náufragos.
+[nome] ...Pela decisão, coragem, abegação e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Lagoa, Póvoa de Varzim, em 12 de Abril, quando, atendendo ao pedido de socorro de um banhista que se encontrava a ser arrastado pela corrente para o largo, se lançou ao mar nadando sozinho e enfrentando com risco pessoal fortes correntes, ter conseguido alcançar o banhista e trazê-lo para terra com grande custo, caindo inanimado no areal após esta acção de salvamento e sendo levado ao hospital por ter falecido devido a um ataque cardíaco, constituindo a acção de salvamento um importante serviço na salvação de náufragos.

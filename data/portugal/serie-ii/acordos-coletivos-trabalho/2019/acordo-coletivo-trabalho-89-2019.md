@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -743,39 +745,39 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Manuel Carvalho da Costa Pereira, membro da Direção Nacional e Mandatário e Ludovina Maria Gomes de Sousa, membro da Direção Nacional e Mandatária;
+[nome], membro da Direção Nacional e Mandatário e [nome], membro da Direção Nacional e Mandatária;
 
 Pelo STTS - Sindicato dos Trabalhadores e Técnicos de Serviços do Norte:
 
-Mário Rui Alves Domingos Cunha, Secretário-geral do Sindicato, na qualidade de Mandatário;
+[nome], Secretário-geral do Sindicato, na qualidade de Mandatário;
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Cláudia Isabel Leite Monteiro Lima, membro dirigente do STFPSN, na qualidade de Mandatária e Aurora Maria Ferreira Gomes, membro dirigente do STFPSN, na qualidade de Mandatária;
+[nome], membro dirigente do STFPSN, na qualidade de Mandatária e [nome], membro dirigente do STFPSN, na qualidade de Mandatária;
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de Mandatário;
+[nome], Vice-Secretário Geral, na qualidade de Mandatário;
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, Presidente do SNBP e na qualidade de Mandatário e Ricardo Manuel Soares Fernandes, Secretário Coordenador do SNBP e na qualidade de Mandatário;
+[nome], Presidente do SNBP e na qualidade de Mandatário e [nome], Secretário Coordenador do SNBP e na qualidade de Mandatário;
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente do Sindicato e Cláudia Eugénia Jorge Ferreira, dirigente na qualidade de Mandatária;
+[nome], na qualidade de Presidente do Sindicato e [nome], dirigente na qualidade de Mandatária;
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte:
 
-Humberto Jorge Anjos Salgado Melo, Membro da Direção, na qualidade de mandatário;
+[nome], Membro da Direção, na qualidade de mandatário;
 
 Pelo SINDEL - Sindicato Nacional da Indústria e da Energia:
 
-José Emílio Rocha Antunes Viana, na qualidade de Mandatário;
+[nome], na qualidade de Mandatário;
 
 Pelo SATAE - Sindicato dos Agentes Técnicos de Arquitetura e Engenharia:
 
-Sebastião António Silva Alves, na qualidade de Mandatário.
+[nome], na qualidade de Mandatário.
 
 Depositado em 2 de abril de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 37/2019, a fls. 6 do Livro n.º 3.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 842/2009
 
-Por ter saído com inexactidão o despacho de rectificação n.º 686/2009 publicado no Diário da República, 2.ª série, n.º 44 de 4 de Março de 2009 a pp. 8375, rectifica-se, onde se lê "João José Teixeira Pires na categoria de Técnico Superior Principal" deve ler-se "João José Teixeira Pires na categoria de Assessor".
+Por ter saído com inexactidão o despacho de rectificação n.º 686/2009 publicado no Diário da República, 2.ª série, n.º 44 de 4 de Março de 2009 a pp. 8375, rectifica-se, onde se lê "[nome] na categoria de Técnico Superior Principal" deve ler-se "[nome] na categoria de Assessor".
 
 4 de Março de 2009. - A Directora de Serviços, Isabel Azevedo.

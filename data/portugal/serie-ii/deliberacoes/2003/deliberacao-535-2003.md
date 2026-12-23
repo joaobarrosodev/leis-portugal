@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 535/2003. - Por deliberações do conselho de administração
 
 De 25 de Março de 2003:
 
-João Miguel Figueira Coelho e Anabela Nunes Oliveira - nomeados provisoriamente assistentes administrativos, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeados provisoriamente assistentes administrativos, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Odete Santos Caetano e Patrícia Margarida Araújo de Carvalho - nomeadas provisoriamente, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2003, assistentes administrativas, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeadas provisoriamente, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2003, assistentes administrativas, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
 De 1 de Abril de 2003:
 
-Sílvia Patrícia Alves Cruz - nomeada provisoriamente assistente administrativa, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente assistente administrativa, da carreira de assistente administrativo, escalão 1, índice 195, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

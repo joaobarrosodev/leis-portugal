@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Nos termos do n.º 1 do artigo 5.º da [Lei Orgânica n.º 4/2019](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2019-124680587), de 13 de setembro, declara-se que, em sessão plenária realizada em 17 de janeiro de 2023, foram eleitos pelo Plenário do Tribunal Constitucional os Membros da Entidade para a Transparência:
 
-Presidente: Prof.ª Doutora Ana Raquel Gonçalves Moniz
+Presidente: Prof.ª [nome]
 
-Vogal: Doutora Mónica Maria Bessa Correia
+Vogal: Doutora [nome]
 
-Vogal: Dr. Pedro Miguel da Silva Esteves Ribeiro Mascarenhas Nunes
+Vogal: Dr. [nome]
 
 3 de fevereiro de 2023. - O Presidente do Tribunal Constitucional, João Caupers.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,21 +95,21 @@ Onde se lê:
 
 «Referência A2 - Imuno-hemoterapia
 
-1.º Vogal Suplente - Dr.ª Maria Lopes Lima Alves, Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A8 - Psiquiatria:
 
-2.º Vogal Efetivo - Professor Doutor Joaquim Filipe Candeias Sousa Gago, Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;»
+2.º Vogal Efetivo - Professor Doutor [nome], Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;»
 
 deve ler-se:
 
 «Referência A2 - Imuno-hemoterapia
 
-1.º Vogal Suplente - Dr.ª Maria Susana Resende Gusmão Alves Fevereiro Fonseca Ribeiro, Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.
 
 Referência A8 - Psiquiatria:
 
-2.º Vogal Efetivo - Dr. Ricardo Manuel Caetano Silva, Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.»
+2.º Vogal Efetivo - Dr. [nome], Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.»
 
 (Isento de fiscalização do Tribunal de Contas.)
 

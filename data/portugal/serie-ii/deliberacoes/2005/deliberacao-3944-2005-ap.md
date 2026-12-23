@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 3944/2005 - AP. - Por deliberação do conselho de administração de 26 de Setembro de 2005:
 
-António Patrício Ribeiro Esteves e Maria da Luz Vingadas Oliveira, enfermeiros, nível 1, Maria Manuela Pires Monteiro Lima, Maria Augusta Gonçalves Alves Rua e Nísia Maria Bernardo Duarte Pinto Matos, enfermeiras graduadas, e Cristina Paula Sousa Araújo Batista, enfermeira especialista - autorizadas a acumular funções privadas na Santa Casa da Misericórdia de Tarouca.
+[nome], enfermeiros, nível 1, [nome], [nome], enfermeiras graduadas, e [nome], enfermeira especialista - autorizadas a acumular funções privadas na Santa Casa da Misericórdia de Tarouca.
 
-Deolinda do Carmo Coelho Pinto Costa Rodrigues, enfermeira graduada - autorizada a acumular funções privadas no Laboratório de Análises Santos Monteiro.
+[nome], enfermeira graduada - autorizada a acumular funções privadas no Laboratório de Análises [nome].
 
 17 de Novembro de 2005. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

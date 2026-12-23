@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Edital n.º 194/2001 (2.ª série) - AP
 
-Edital n.º 194/2001 (2.ª série) - AP. - Sara Maria Alves da Rosa Santos Pereira, presidente, em exercício, da Câmara Municipal das Lajes do Pico:
+Edital n.º 194/2001 (2.ª série) - AP. - [nome], presidente, em exercício, da Câmara Municipal das Lajes do Pico:
 
 Faz saber que, de harmonia com a deliberação da Câmara Municipal das Lajes do Pico, tomada em reunião de 29 de Março de 2001, está aberto inquérito público ao projecto de Regulamento Municipal do Transporte Público de Aluguer em Veículos Automóveis Ligeiros de Passageiros - Transportes em Táxi, por um período de 30 dias úteis, com início no primeiro dia após publicação no Diário da República e da sua divulgação pelas juntas de freguesia.
 

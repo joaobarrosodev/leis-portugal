@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 2169/2000 - AP. - Por deliberação de 31 de Outubro de 2000 do conselho de administração do Centro:
 
-António João Mendes Moreira, enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
 
-Alda Mendes Peça, Armando Jorge Santos Vaz, Luís Manuel das Neves Veloso e Maria da Conceição Jasmins Pereira Lopes dos Santos, enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
+[nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
 
-António dos Santos Pereira, António José Alves Magalhães, Carla Patrícia Arribança Rato, Jorge Ramalho de Oliveira Simões, Marlene João Soares Bernardes, Paula Manuela Pires Marques Miguel Batista, Raquel Sofia Macieira Nogueira e Rui Alberto Carvalho Diz, enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
 
-Cláudia Loureiro Santos e Maria Odete Godinho Borges, enfermeiros, nível 1, em regime de C. A. P. neste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
+[nome], enfermeiros, nível 1, em regime de C. A. P. neste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de três meses.
 
 15 de Novembro de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

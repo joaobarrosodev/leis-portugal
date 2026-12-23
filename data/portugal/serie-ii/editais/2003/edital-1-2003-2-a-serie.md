@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,263 +86,263 @@ validation:
 
 Edital n.º 1/2003 (2.ª série). - Por despacho da subdirectora-geral de 16 de Dezembro de 2002, por delegação de competências do director-geral dos Impostos, foram nomeados, precedendo concurso interno de acesso misto, na categoria de assistente administrativo especialista, do grupo de pessoal administrativo do quadro de pessoal da Direcção-Geral dos Impostos, ficando colocados nos respectivos quadros de contingentação, os seguintes funcionários:
 
-Maria Carmo Santos Alves.
+[nome].
 
-Maria Camila Nascimento Ferreira Salvador.
+[nome].
 
-Doroteia Silva Rodrigues.
+[nome].
 
-Sérgio Moreira Silva.
+[nome].
 
-Maria Lurdes Alves Lopes Ferreira.
+[nome].
 
-Ana Sara Costa Marques Cruz.
+[nome].
 
-Angelina Maria Costa Santos.
+[nome].
 
-Maria Emília Fernandes Piñeiro Lopes Simões.
+[nome].
 
-Maria Cândida Vieira Cunha.
+[nome].
 
-Maria Graça Eugénio.
+[nome].
 
-Florinda Maria Marques Casal Santos Luzio.
+[nome].
 
-Fernanda Maria Massi Guia Lopes.
+[nome].
 
-Ema Sousa Gabriel Alves Rodrigues.
+[nome].
 
-Maria José Sampaio Franco.
+[nome].
 
-Helena Fernandes Rodrigues Costa.
+[nome].
 
-Maria José Durão Peixoto Trigo Santos.
+[nome].
 
-Ana Maria Rodrigues Alves.
+[nome].
 
-Joaquina Maria Oleirinha Ventinhas Barroso Silva.
+[nome].
 
-Dulce Isabel Rodrigues Félix Alves.
+[nome].
 
-Maria Domitila Salgueiro Miranda Fernandes.
+[nome].
 
-Maria Isabel Cabral Carvalho.
+[nome].
 
-Manuel Alberto Cordeiro Martins Valente.
+[nome].
 
-José Henrique Fernandes Neiva.
+[nome].
 
-Maria José Gonçalves Sousa.
+[nome].
 
-Anabela Baeta Santos Inglês.
+[nome].
 
-Maria Fernanda Cláudio Godinho Ferreira Dias.
+[nome].
 
-Maria Fernanda Céu Mimoso Rosa.
+[nome].
 
-Maria Prazeres Rodrigues Vieira.
+[nome].
 
-António José Costa Lafayette.
+[nome].
 
-Maria Teresa Cruz Ascensão Rosado Lopes.
+[nome].
 
-Maria Goreti Amaral Silveira.
+[nome].
 
-Irene Conceição Matias Novo Martins.
+[nome].
 
-Ana Paula Costa Raposo Vilhena.
+[nome].
 
-Vítor Manuel Cabaça Silva.
+[nome].
 
-Maria Helena Santos Cruz Oliveira André.
+[nome].
 
-Maria Manuela Vilaça Silva.
+[nome].
 
-Anabela Almeida Gonzaga Martins.
+[nome].
 
-Maria Céu Morais Braz Pires.
+[nome].
 
-Maria Manuela Silva Monteiro Franco Beirão.
+[nome].
 
-Isabel Maria Martins Pinto.
+[nome].
 
-Mário Ribeiro Teixeira.
+[nome].
 
-Teresa Maria Jesus Gaspar.
+[nome].
 
-Isilda Gomes Valente Mendes Silva.
+[nome].
 
-Fernando Serra Almeida.
+[nome].
 
-Luísa Jesus Pinto Sá.
+[nome].
 
-Idalina Augusta Carlão.
+[nome].
 
-Maria Armanda Simões Rodrigues Gonçalves Rodrigues.
+[nome].
 
-Maria José Tavares Prata.
+[nome].
 
-Maria Helena Antunes Dias Sequeira.
+[nome].
 
-Ana Paula Calaixo.
+[nome].
 
-Maria Luz Borges Soares Sousa.
+[nome].
 
-Maria Adelaide Caseiro Balsa Silva Lima.
+[nome].
 
-Maria Glória Bermudes Alvar.
+[nome].
 
-Maria Luísa Valentim Neves Matos.
+[nome].
 
-Maria Manuela Andrade Pinto Oliveira.
+[nome].
 
-Ana Maria Ferreira Correia.
+[nome].
 
-Maria Olinda Almeida Pereira Alves.
+[nome].
 
-Alberto Manuel Pitrez Almeida Pereira.
+[nome].
 
-José Santos Nunes.
+[nome].
 
-Maria Isabel Silva Ribeiro.
+[nome].
 
-Ana Paula Alexandre Lopes Soares.
+[nome].
 
-Francisco Assis Peixoto.
+[nome].
 
-João Alberto Borges Evangelista.
+[nome].
 
-Isaura Maria Trindade Parente.
+[nome].
 
-Maria Vitória Araújo Queiroz.
+[nome].
 
-Maria Cesaltina Ruivo Fernandes Serrasqueiro.
+[nome].
 
-Maria José Macedo Barreto.
+[nome].
 
-António Luís Ramos.
+[nome].
 
-Norberto Cardoso Pinto.
+[nome].
 
-Maria Isabel Marques Dinis.
+[nome].
 
-António João Arez Labiza.
+[nome].
 
-Conceição Jesus Augusto.
+[nome].
 
-Maria José Virgínia Mendes.
+[nome].
 
-Rosa Conceição Carvalhal Capacete.
+[nome].
 
-Custódia Maria Brazão Mendonça Diogo Oliveira.
+[nome].
 
-Maria Adelina Ferreira Silva Conde.
+[nome].
 
-Maria Alice Campos Simões.
+[nome].
 
-Maria Leonor Pereira Silva Durão.
+[nome].
 
-Noélia Almeida Rodrigues Silva.
+[nome].
 
-Maria Alice Fonseca Martins Machuco.
+[nome].
 
-Fom Gen.
+[nome].
 
-Ilda Maria Oliveira Barreiro Sousa.
+[nome].
 
-Dora Alice Barbosa Vieira Afonso.
+[nome].
 
-Maria Judite Duarte Henriques.
+[nome].
 
-Isabel Maria Taborda Duarte Fitas Monteiro.
+[nome].
 
-Irene Maria Rodrigues Almeida Sim-Sim.
+[nome].
 
-Orlanda Manuela Loureiro Teixeira.
+[nome].
 
-Sara Amaral.
+[nome].
 
-Amélia Ferreira Pires Rocha.
+[nome].
 
-Maria Couteira Francisco Alves Fardilha.
+[nome].
 
-Maria José Vilela Faria.
+[nome].
 
-Carlota Maria Rocha Peixoto Moura.
+[nome].
 
-Saquina Samji Mamade.
+[nome].
 
-António Gomes Rocha.
+[nome].
 
-Maria Isabel Sousa Alves Vaz Carvalho.
+[nome].
 
-Vítor Manuel Abreu Couto Hydalgo Pinto.
+[nome].
 
-Irene Maria Barros.
+[nome].
 
-Maria Lurdes Camelo.
+[nome].
 
-Maria Abreu.
+[nome].
 
-Ana Maria Freitas Arruda.
+[nome].
 
-Isabel Maria Baptista Pereira.
+[nome].
 
-João Pedro Antunes Osório.
+[nome].
 
-António Francisco Guerreiro Rosário.
+[nome].
 
-Carolina Silva Feliz.
+[nome].
 
-Rui Vítor Matos Coelho Campos.
+[nome].
 
-Maria Fátima Agostinho Alexandre.
+[nome].
 
-Elisabete Conceição Ascensão Antão Silva.
+[nome].
 
-Luís Manuel Franco Azevedo Alves.
+[nome].
 
-Maria José Calheiros Veiga Silva Amaral.
+[nome].
 
-Maria Luísa Rosário Antunes Gaspar Dias.
+[nome].
 
-António José Alves Ambrósio.
+[nome].
 
-Noémia Cristina Costa Martins.
+[nome].
 
-Maria Aurélia Leitão Fradigano.
+[nome].
 
-Ercília Maria Nascimento Rodrigues Martins.
+[nome].
 
-Maria Alexandra Paz Alves Silva Moura.
+[nome].
 
-Maria Lurdes Cardoso Quintas Moreira.
+[nome].
 
-Sara Neri Ribeiro Gonçalves Campos.
+[nome].
 
-Álvaro José Lopes Barria Maio.
+[nome] Maio.
 
-Rui Manuel Fernandes Palmela.
+[nome].
 
-Joaquim Marques Rodrigues.
+[nome].
 
-Maria Alice Conceição Pinto Silva.
+[nome].
 
-Maria Antonieta Paz Marreiros Rondam.
+[nome].
 
-Luís Alberto Jesus Gameira.
+[nome].
 
-Paulo Almeno Costa Veloso Martins.
+[nome].
 
-José Carlos Ferreira Silva.
+[nome].
 
-Ricardo Ribeiro Oliveira.
+[nome].
 
-Fernando Manuel Moreira Sá Monteiro.
+[nome].
 
-Maria Augusta Piedade Pedro Rodrigues.
+[nome].
 
-Maria Carmo Ribeiro Cristão.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

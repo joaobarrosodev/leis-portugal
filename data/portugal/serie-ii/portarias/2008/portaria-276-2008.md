@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3150371:por
 title: Portaria n.º 276/2008
 short_title: null
-summary: Portaria de ingresso na especialidade MED da ALFG MED Sandra Maria de Almeida e Sousa Marques
+summary: Portaria de ingresso na especialidade [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o Estágio Técnico-Militar da especialidade de Médicos em 31 de Julho de 2006, tenha o posto e ingresse no quadro que lhes vai indicado, desde 01 de Agosto de 2006, nos termos do artigo 166º do D. L. n.º 236/99 de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto e do n.º 4, do artigo 279º, do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 ALFERES, o:
 
-ALFG MED 134048-E, Sandra Maria de Almeida e Sousa Marques, BA11
+[nome] [número], [nome], BA11
 
 Conta a antiguidade desde 01 de Outubro de 2002 e os efeitos administrativos desde 28 de Novembro de 2005.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174º do EMFAR.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda da TEN/MED 133233-D Helena Gonçalves Ribeiro.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda da TEN/MED [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do D. L. n.º 328/99, de 18 de Agosto.
 

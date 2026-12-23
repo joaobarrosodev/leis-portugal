@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Subdelegação de competências
 
 Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, e do preceituado nos artigos 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração do Hospital de Faro, E. P. E., datada de 02 de Setembro de 2009, subdelego nos responsáveis dos serviços adiante enunciados, competências para a prática dos seguintes actos:
 
-1 - Na Técnica Superior, Maria Jacinta de Matos Charneca, Responsável pelo Serviço de Gestão de Recursos Humanos:
+1 - Na Técnica Superior, [nome], Responsável pelo Serviço de Gestão de Recursos Humanos:
 
 1.1 - Praticar todos os actos subsequentes à abertura de concursos e à celebração dos respectivos contratos, de contratos individuais de trabalho, de contratos a termo certo e de prestação de serviços, bem como os actos resultantes da prorrogação, renovação, rescisão, caducidade ou revogação dos mesmos;
 
@@ -110,7 +112,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 1.9 - Autorizar despesas com aquisições de bens de consumo corrente que, necessários ao funcionamento dos serviços, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental.
 
-2 - Na Técnica Superior, Maria Noémia Sequeira Santos, Responsável pelo Serviço de Administração de Pessoal:
+2 - Na Técnica Superior, [nome], Responsável pelo Serviço de Administração de Pessoal:
 
 2.1 - Autorizar o pagamento do trabalho efectuado pelos profissionais contratados no âmbito do Plano de Verão;
 
@@ -136,7 +138,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 2.12 - Autorizar despesas com aquisições de bens de consumo corrente que, necessários ao funcionamento dos serviços, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental.
 
-3 - No Responsável pelo Serviço de Aprovisionamento, Dr. Paulo Jorge Santos Alves:
+3 - No Responsável pelo Serviço de Aprovisionamento, Dr. [nome]:
 
 3.1 - Autorizar, até ao montante de (euro) 25.000,00, as despesas com aquisições de bens de consumo corrente, assim como a escolha prévia do procedimento a adoptar em cada caso;
 
@@ -156,7 +158,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 3.9 - Autorizar, ao pessoal afecto à área da sua responsabilidade, todos os actos relativos à protecção da maternidade e paternidade, nos termos da lei.
 
-4 - Na Responsável pelos Serviços Farmacêuticos, Dr.ª Carminda Martins:
+4 - Na Responsável pelos Serviços Farmacêuticos, Dr.ª [nome]:
 
 4.1 - Autorizar a emissão de notas de encomenda fraccionadas relativas a concursos já sujeitos a adjudicação, bem como as despesas com aquisições de produtos farmacêuticos até ao montante de (euro) 25.000,00.
 

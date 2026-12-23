@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ A Freguesia de Alvarães dispõe de diversos espaços de interesse comunitário,
 
 1 - O presente Regulamento estabelece as condições de utilização, funcionamento e cedência dos seguintes espaços:
 
-a) Azenha d’Almerinda;
+a) [nome];
 
 b) Antiga Escola da Costeira;
 
@@ -259,11 +261,11 @@ A autorização concedida é pessoal e intransmissível, não podendo ser cedida
 
 ### CAPÍTULO IV — NORMAS ESPECÍFICAS DOS ESPAÇOS
 
-#### SECÇÃO I — AZENHA D’ALMERINDA
+#### SECÇÃO I — [nome]
 
 ###### Artigo 10.º — Utilização
 
-1) A Azenha d’Almerinda poderá ser utilizada de forma pontual e destina-se prioritariamente:
+1) A [nome] poderá ser utilizada de forma pontual e destina-se prioritariamente:
 
 a) Ao lazer e convívio;
 

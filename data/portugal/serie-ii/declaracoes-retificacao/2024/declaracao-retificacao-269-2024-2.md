@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,16 +97,16 @@ Nos termos do disposto no artigo 11.º do Regulamento de Publicação de Atos no
 
 | Nome | Posições remuneratórias/níveis<br>remuneratórios da tabela única<br>(na carreira de assistente operacional) | Transição para a nova carreira<br>especial/categoria | Posições remuneratórias/níveis<br>remuneratórios da tabela única (na carreira especial de técnico auxiliar de saúde) |
 | --- | --- | --- | --- |
-| Dalila Ahmade | Onde se lê "1/5" deve ler-se "3/7" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "3/8" |
-| Elisabete Maria dos Santos Antunes Jacinto | Onde se lê "3/7" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "3/8" deve ler-se "4/9" |
-| Maria Inês Guedes Figueiredo Caseiro | Onde se lê "1/5" deve ler-se "2/6" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "2/7" |
-| Maria Lúcia da Fonseca Sequeira | Onde se lê "1/5" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "4/9" |
-| Maria Lucília Baptista Duarte Esperança | Onde se lê "2/6" deve ler-se "3/7" | Técnico auxiliar de saúde | Onde se lê "2/7" deve ler-se "3/8" |
-| Maria Manuela Gonçalves de Oliveira Batista | Onde se lê "5/9" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "5/10" deve ler-se "4/9" |
-| Mariana Guerreiro Rosa Valente | Onde se lê "3/7" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "3/8" deve ler-se "4/9" |
-| Rui Miguel Salgueiro Nunes Gomes | Onde se lê "2/6" deve ler-se "1/5" | Técnico auxiliar de saúde | Onde se lê "2/7" deve ler-se "1/6" |
-| Susana Isabel Mendes Eiras | Onde se lê "4/8" deve ler-se "1/5" | Técnico auxiliar de saúde | Onde se lê "4/9" deve ler-se "1/6" |
-| Teresa Maria de Jesus Alves Pinto | Onde se lê "1/5" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "4/9" |
+| [nome] | Onde se lê "1/5" deve ler-se "3/7" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "3/8" |
+| [nome] | Onde se lê "3/7" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "3/8" deve ler-se "4/9" |
+| [nome] | Onde se lê "1/5" deve ler-se "2/6" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "2/7" |
+| [nome] | Onde se lê "1/5" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "4/9" |
+| [nome] | Onde se lê "2/6" deve ler-se "3/7" | Técnico auxiliar de saúde | Onde se lê "2/7" deve ler-se "3/8" |
+| [nome] | Onde se lê "5/9" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "5/10" deve ler-se "4/9" |
+| [nome] | Onde se lê "3/7" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "3/8" deve ler-se "4/9" |
+| [nome] | Onde se lê "2/6" deve ler-se "1/5" | Técnico auxiliar de saúde | Onde se lê "2/7" deve ler-se "1/6" |
+| [nome] | Onde se lê "4/8" deve ler-se "1/5" | Técnico auxiliar de saúde | Onde se lê "4/9" deve ler-se "1/6" |
+| [nome] | Onde se lê "1/5" deve ler-se "4/8" | Técnico auxiliar de saúde | Onde se lê "1/6" deve ler-se "4/9" |
 
 19 de março de 2024. - O Diretor do Hospital das Forças Armadas, Comodoro Francisco Manuel Gamito Ferreira Quaresma Guerreiro.
 

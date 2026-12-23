@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -431,7 +433,7 @@ Das 16.30 às 20 horas Margem móvel para saída Três horas e trinta minutos.
 
 Pelas Associações Sindicais:
 
-Pela Federação Nacional dos Sindicatos da Função Pública, Paulo José Vieira da Cunha Taborda - Luís Pedro Correia Pesca.
+Pela Federação Nacional dos Sindicatos da Função Pública, [nome] - [nome].
 
 Depositado em 31 de maio de 2012, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 2/2012, a fls. 4 do Livro n.º 1.
 

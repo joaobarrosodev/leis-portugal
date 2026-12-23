@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências do Conselho Científico
 
-1 - Ao abrigo do disposto no n.º 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da Faculdade de Farmácia da Universidade do Porto, na sua reunião de 26 de novembro de 2025, deliberou delegar na sua Presidente, Professora Doutora Anabela Cordeiro da Silva, com possibilidade de subdelegação na Vice-Presidente, Professora Doutora Maria Emília da Silva Pereira de Sousa, a competência para pronúncia sobre as propostas de abertura de procedimentos concursais para contratação, a termo, de pessoal de investigação.
+1 - Ao abrigo do disposto no n.º 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da Faculdade de Farmácia da Universidade do Porto, na sua reunião de 26 de novembro de 2025, deliberou delegar na sua Presidente, Professora [nome], com possibilidade de subdelegação na Vice-Presidente, Professora [nome], a competência para pronúncia sobre as propostas de abertura de procedimentos concursais para contratação, a termo, de pessoal de investigação.
 
 2 - Consideram-se ratificados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos entretanto praticados no âmbito dos poderes delegados.
 

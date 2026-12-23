@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 1 - Nos termos do disposto no n.º 2 do artigo 249.º do Regulamento Académico da Universidade de Coimbra (RAUC), publicado no Diário da República, 2.ª série, n.º 145, de 30 de julho de 2025, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Científico da Faculdade de Letras da Universidade de Coimbra (FLUC), em reunião de 23 de outubro de 2025, deliberou:
 
-a) Delegar na Subdiretora da FLUC, Professora Doutora Adélia de Jesus Nobre Nunes, a competência para avaliar requerimentos de creditação, nos termos previstos no n.º 1 do artigo 245.º do RAUC, com exceção dos pedidos que ocorram no momento de candidatura;
+a) Delegar na Subdiretora da FLUC, Professora [nome], a competência para avaliar requerimentos de creditação, nos termos previstos no n.º 1 do artigo 245.º do RAUC, com exceção dos pedidos que ocorram no momento de candidatura;
 
 b) Delegar no(s)/a(s) Diretor(es)/(as) de ciclo de estudos/curso a competência para avaliar requerimentos de creditação, nos termos previstos no n.º 1 do artigo 245.º do RAUC, que ocorram no momento de candidatura e para estabelecer planos de transição, quando necessários.
 

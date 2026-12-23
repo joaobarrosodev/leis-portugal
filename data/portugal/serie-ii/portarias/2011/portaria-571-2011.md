@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1705477:por
 title: Portaria n.º 571/2011
 short_title: null
-summary: Ingresso do TOCART 129235 J, André Alexandre Barros Casimiro
+summary: Ingresso do TOCART [número] J, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TOCART
 
 ALF GRAD TEN, o:
 
-TEN TOCART 129235 J, André Alexandre Barros Casimiro - BA5
+TEN TOCART [número] J, [nome] - BA5
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TOCART 132856-F Catarina Teodoro Abalada de Carvalho.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TOCART [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

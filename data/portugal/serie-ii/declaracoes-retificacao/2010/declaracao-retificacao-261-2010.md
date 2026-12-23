@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 261/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 2514/2010, inserto no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2010, rectifica-se que onde se lê «7.º Maria Fernanda Pinheiro ...3,45» deve ler-se «7.º Maria Fernanda Pinheiro...1,20».
+Por ter sido publicado com inexactidão o aviso n.º 2514/2010, inserto no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2010, rectifica-se que onde se lê «7.º [nome] ...3,45» deve ler-se «7.º [nome]...1,20».
 
 4 de Fevereiro de 2010. - O Director, Rui Manuel Torrado Valente.
 

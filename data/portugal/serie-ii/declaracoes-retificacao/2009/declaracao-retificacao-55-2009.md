@@ -4,7 +4,7 @@ id: pt:dre:3411160:por
 title: Declaração de Rectificação n.º 55/2009
 short_title: null
 summary: Rectifica o aviso (extracto) n.º 29768/2008, publicado no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro
-  de 2008, a p. 50428, referente a Rui Dinis de Melo Martins
+  de 2008, a p. [número], referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 Por ter saído com inexactidão o [Aviso (extracto) n.º 29768/2008](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/29768-2008-3656501) a.p. 50428, publicado em D.R. II Série n.º 243 de 17 de Dezembro de 2008 rectifica-se:
 
-onde se lê: "foi autorizada a transferência ..., do técnico superior de 2ª classe Rui Dinis de Melo Martins, com afectação à Direcção de Finanças de Aveiro."
+onde se lê: "foi autorizada a transferência ..., do técnico superior de 2ª classe [nome], com afectação à Direcção de Finanças de Aveiro."
 
-deve ler-se: "foi autorizada a transferência ..., do técnico de 2ª classe Rui Dinis de Melo Martins, com afectação à Direcção de Finanças de Aveiro."
+deve ler-se: "foi autorizada a transferência ..., do técnico de 2ª classe [nome], com afectação à Direcção de Finanças de Aveiro."
 
 19 de Dezembro de 2008. - O Director de Serviços, Laudelino Pinheiro.

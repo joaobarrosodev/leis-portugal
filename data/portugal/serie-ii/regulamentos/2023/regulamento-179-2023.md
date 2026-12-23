@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ d) Dirigentes eleitos da Associação Académica do ISEC Lisboa.
 
 ###### Artigo 2.º — Requisitos para instrução do pedido
 
-1 - O estatuto é requerido presencialmente ao balcão dos Serviços Académico ou através do e-mail academicos@iseclisboa.pt, para o ano letivo a que se refere.
+1 - O estatuto é requerido presencialmente ao balcão dos Serviços Académico ou através do e-mail [número], para o ano letivo a que se refere.
 
 2 - O trabalhador-estudante por conta de outrem deve instruir o requerimento com uma declaração comprovativa da entidade para a qual efetua os descontos (com os descontos atualizados).
 

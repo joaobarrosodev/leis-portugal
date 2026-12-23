@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -345,7 +347,7 @@ f) Realizar estudos que sejam solicitados pelo Reitor e restantes Órgãos de Go
 
 1 - O Gabinete de Planeamento Estratégico e Participações Empresariais (PEPE) tem como principal função garantir o apoio técnico aos Órgãos de Gestão da U.Porto, no âmbito do planeamento estratégico e operacional, bem como da observação e avaliação dos resultados obtidos.
 
-2 - Ao PEPE compete:
+2 - [nome] compete:
 
 a) Apoiar o processo de elaboração do plano estratégico da U.Porto;
 

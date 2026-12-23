@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ b) Apoio à sustentabilidade da área associada à atividade pecuária, muito im
 
 c) Criação de condições propícias para um maior cumprimento das regras de saúde pública e saúde animal, mas também do bem-estar dos animais e das boas condições agrícolas e ambientais;
 
-d) Promoção e valorização da raça ovina Bordaleira Serra da Estrela e Churra Mondegueira autóctone da Região.
+d) Promoção e valorização da raça ovina Bordaleira Serra da [nome] autóctone da Região.
 
 Disposições Gerais
 
@@ -174,7 +176,7 @@ h) Terem sido anualmente cumpridas, nos seus efetivos animais, todas as obrigaç
 
 2 - No que respeita ao incentivo destinado aos produtores de raças autóctones e de leite Serra da Estrela deverá o beneficiário ainda reunir, cumulativamente, os seguintes requisitos especiais:
 
-a) Estarem inscritos nos Livros Genealógicos da Raça ovina Churra Mondegueira ou da Raça ovina Bordaleira Serra da Estrela (apenas os candidatos à ajuda referida na alínea a) do Artigo 8.º);
+a) Estarem inscritos nos Livros Genealógicos da Raça ovina Churra [nome] ou da Raça ovina Bordaleira Serra da Estrela (apenas os candidatos à ajuda referida na alínea a) do Artigo 8.º);
 
 b) Possuir documentos comprovativos (faturação) de produção de leite Serra da Estrela e que o mesmo é laborado/transformado em queijarias sediadas no concelho de Mangualde;
 
@@ -206,9 +208,9 @@ e) Declaração de não dívida à administração fiscal e segurança social.
 
 a) O animal elegível ovino/caprino terá de ter idade igual ou superior a 12 meses.
 
-b) Ovina Serra da Estrela - animal aderente ao programa de conservação e melhoramento da raça, inscrito no livro genealógico da raça Ovina Bordadeira Serra da Estrela e ou Churra Mondegueira;
+b) Ovina Serra da Estrela - animal aderente ao programa de conservação e melhoramento da raça, inscrito no livro genealógico da raça Ovina Bordadeira Serra da Estrela e ou Churra [nome];
 
-6 - Para efeitos do presente Regulamento, entende-se por Leite Serra da Estrela aquele que é proveniente de fêmeas ovinas Bordaleira Serra da Estrela e ou Churra Mondegueira inscritas no livro genealógico da raça.
+6 - Para efeitos do presente Regulamento, entende-se por Leite Serra da Estrela aquele que é proveniente de fêmeas ovinas Bordaleira Serra da Estrela e ou Churra [nome] inscritas no livro genealógico da raça.
 
 7 - A Câmara Municipal de Mangualde poderá solicitar os elementos complementares que considere necessários para efeitos de admissão e de apreciação dos pedidos de apoio, os quais deverão ser fornecidos pelo candidato no prazo máximo de 10 dias, sob pena de inviabilização da atribuição dos apoios.
 
@@ -220,7 +222,7 @@ Concluído o processo de candidatura elaborado pelo Gabinete de Apoio ao Agricul
 
 O montante anual do apoio a atribuir pela Câmara Municipal de Mangualde aos produtores de ovinos e caprinos, por animal, será calculado da seguinte forma:
 
-a) Incentivo à manutenção do efetivo pecuário reprodutor das explorações existentes, no valor de 5 (euro) (cinco euros) por cada animal para ovinos da Raça Bordaleira Serra da Estrela, e ou Churra Mondegueira;
+a) Incentivo à manutenção do efetivo pecuário reprodutor das explorações existentes, no valor de 5 (euro) (cinco euros) por cada animal para ovinos da Raça Bordaleira Serra da Estrela, e ou Churra [nome];
 
 b) Ovinos e Caprinos (raças indeterminadas): 2,50 (euro) (dois euros e meio) por cada animal;
 

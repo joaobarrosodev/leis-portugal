@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 Deliberação n.º 2250/2004 - AP. - Por deliberação de 1 de Outubro de 2004 da comissão instaladora do Hospital do Litoral Alentejano, foi autorizada a transição para o Hospital do Litoral Alentejano dos enfermeiros abaixo indicados pertencentes ao Hospital do Conde do Bracial com contrato administrativo de provimento, nos termos estipulados do artigo 5.º do [Decreto-Lei n.º 172/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2003-652281), de 1 de Agosto:
 
-Álvaro da Silva Mendes Tojinha.
+[nome].
 
-Anabela Carapinha Saúde da Silva.
+[nome].
 
-Elsa Maria Sobral Gonçalves.
+[nome].
 
-Jorge Ribeiro Manso.
+[nome].
 
-Sónia Alexandra Graça Simão Tojinha.
+[nome].
 
-Vanessa Sofia Migueis Gomes.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

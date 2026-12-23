@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180270912:por
 title: Despacho (extrato) n.º 2998/2022
 short_title: null
-summary: Regresso ao serviço do juiz desembargador do Tribunal da Relação de Évora Dr. Carlos Alberto Gameiro de Campos Lobo
+summary: Regresso ao serviço do juiz desembargador do Tribunal da Relação de Évora Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Despacho (extrato) n.º 2998/2022
 
-Por despacho do Exmo. Senhor Vice-Presidente do Conselho Superior da Magistratura, de 16 de fevereiro de 2022, foi autorizado o regresso ao serviço no Tribunal da Relação de Évora, do Exmo. Senhor Juiz Desembargador Dr. Carlos Alberto Gameiro de Campos Lobo, após gozo de licença especial na Região Administrativa Especial de Macau, com efeitos a 23 de fevereiro de 2022.
+Por despacho do Exmo. Senhor Vice-Presidente do Conselho Superior da Magistratura, de 16 de fevereiro de 2022, foi autorizado o regresso ao serviço no Tribunal da Relação de Évora, do Exmo. Senhor Juiz Desembargador Dr. [nome], após gozo de licença especial na Região Administrativa Especial de Macau, com efeitos a 23 de fevereiro de 2022.
 
-23 de fevereiro de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+23 de fevereiro de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315058332

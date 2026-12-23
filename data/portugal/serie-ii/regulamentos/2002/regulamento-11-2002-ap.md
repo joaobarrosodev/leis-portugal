@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Regulamento n.º 11/2002 - AP. - Jorge Manuel Bettencourt Machado Carrilho, presidente da Câmara Municipal de Sousel:
 
-Torna público que, em 22 de Maio de 2002, a Câmara Municipal deliberou, nos termos do artigo 118.º do CPA (Código do Procedimento Administrativo), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, submeter a inquérito público proposta para Regulamento Municipal para a Atribuição de Lotes e Proposta de Regulamento de Construção no "Loteamento da Tapada do Poço Largo, em Casa Branca", durante o qual poderá ser consultado na Secção de Obras desta Câmara Municipal, edifício sito na Praça da República, durante as horas normais de expediente, e nas Juntas de Freguesia de Casa Branca, sita na Rua do Posto, de Cano, sita na Praça da República, de Sousel, sita no Largo do Jardim, e de Santo Amaro, sita na Rua Nova, 67, pelo período de 30 dias a contar da publicação do presente edital no Diário da República, e sobre eles serem formuladas, por escrito, as observações tidas por convenientes, dirigidas à Câmara Municipal de Sousel.
+Torna público que, em 22 de Maio de 2002, a Câmara Municipal deliberou, nos termos do artigo 118.º do CPA (Código do Procedimento Administrativo), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, submeter a inquérito público proposta para Regulamento Municipal para a Atribuição de Lotes e Proposta de Regulamento de Construção no "Loteamento da Tapada do Poço Largo, em Casa Branca", durante o qual poderá ser consultado na Secção de Obras desta Câmara Municipal, edifício sito na Praça da República, durante as horas normais de expediente, e nas Juntas de Freguesia de Casa Branca, sita na Rua do Posto, de Cano, sita na Praça da República, de Sousel, sita no Largo do Jardim, e de Santo Amaro, sita na Rua [morada], pelo período de 30 dias a contar da publicação do presente edital no Diário da República, e sobre eles serem formuladas, por escrito, as observações tidas por convenientes, dirigidas à Câmara Municipal de Sousel.
 
 Este inquérito tem como objectivo a recolha de observações ou sugestões relevantes que os interessados queiram formular sobre o conteúdo dos presentes Regulamentos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 713/2011
 
-A publicação da listagem (extracto) n.º 67/2011, inserta no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15 916, saiu com a seguinte incorrecção, pelo que onde se lê «4.º Fernanda Rodrigues de Assunção - 13,10» deve ler-se «4.º Maria Fernanda Rodrigues de Assunção - 13,10.».
+A publicação da listagem (extracto) n.º 67/2011, inserta no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15 916, saiu com a seguinte incorrecção, pelo que onde se lê «4.º [nome] - 13,10» deve ler-se «4.º [nome] - 13,10.».
 
 6 de Abril de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

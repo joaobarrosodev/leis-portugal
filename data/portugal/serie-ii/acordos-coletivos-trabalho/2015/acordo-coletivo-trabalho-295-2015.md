@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Considerando que a Junta de Freguesia de Soure, empenhada na maior eficácia e e
 
 É estabelecido, neste contexto, o presente acordo coletivo de empregador público, entre os seguintes outorgantes:
 
-Pela Junta de Freguesia de Soure, José Manuel Coelho Bernardes, Presidente da Junta de Freguesia de Soure:
+Pela Junta de Freguesia de Soure, [nome], Presidente da Junta de Freguesia de Soure:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Aníbal Eduardo Silvério Pinto Martins e Fernando José Tavares Moitas, membros da Direção Nacional mandatados para o efeito.
+[nome], membros da Direção Nacional mandatados para o efeito.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -325,13 +327,13 @@ Soure, 16 de novembro de 2015.
 
 Pelo Empregador Público:
 
-José Manuel Coelho Bernardes, Presidente da Junta de Freguesia de Soure.
+[nome], Presidente da Junta de Freguesia de Soure.
 
 Pela Associação Sindical:
 
-Fernando José Tavares Moitas, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
-Aníbal Eduardo Silvério Pinto Martins, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 296/2015, a fls. 73 do Livro n.º 1.
 

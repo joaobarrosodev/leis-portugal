@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 764/2004 - AP. - Por deliberação do conselho de administração de 17 de Dezembro de 2003:
 
-Paula Alexandra Machado Costa, assistente de cirurgia geral da carreira médica hospitalar deste Hospital - autorizado o regime de dedicação exclusiva de quarenta e duas horas semanais, com efeitos a 1 de Janeiro de 2004.
+[nome], assistente de cirurgia geral da carreira médica hospitalar deste Hospital - autorizado o regime de dedicação exclusiva de quarenta e duas horas semanais, com efeitos a 1 de Janeiro de 2004.
 
 17 de Março de 2004. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

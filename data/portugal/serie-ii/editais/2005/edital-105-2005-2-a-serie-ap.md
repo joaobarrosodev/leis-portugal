@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Edital n.º 105/2005 (2.ª série) - AP. - Desafectação do domínio público para o domínio privado do município. - Berta Maria Correia de Almeida de Melo Cabral, presidente da Câmara Municipal de Ponta Delgada:
 
-Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 27 de Abril de 2004, mediante proposta da Câmara Municipal aprovada em sua reunião ordinária 12 de Abril de 2004, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 17 200 m2, sito na Estrada Regional, freguesia de Fenais da Luz, a confrontar a norte com Barrocas do Mar, a sul com caminho, a nascente com José Moniz de Lima e a poente com Canada, a desanexar da ficha 485 da freguesia de Fenais da Luz, devidamente identificado na planta que se anexa.
+Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 27 de Abril de 2004, mediante proposta da Câmara Municipal aprovada em sua reunião ordinária 12 de Abril de 2004, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 17 200 m2, sito na Estrada Regional, freguesia de Fenais da Luz, a confrontar a norte com Barrocas do Mar, a sul com caminho, a nascente com [nome] e a poente com Canada, a desanexar da ficha 485 da freguesia de Fenais da Luz, devidamente identificado na planta que se anexa.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicado na 2.ª série do Diário da República.
 
-E eu, Lúcia da Conceição Dias Sequeira, chefe da Divisão Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Financeira, o subscrevi.
 
 3 de Janeiro de 2005. - A Presidente da Câmara, Berta Maria Correia de Almeida de Melo Cabral.
 

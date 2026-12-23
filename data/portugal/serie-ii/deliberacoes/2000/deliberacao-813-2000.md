@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 813/2000. - Por deliberação de 15 de Fevereiro de 2000 do conselho directivo:
 
-Maria Salomé Pereira Ferreira, estagiária da carreira técnica superior - nomeada, após o estágio, definitivamente e por urgente conveniência de serviço, técnica superior de 2.ª classe da mesma carreira, ao abrigo do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do quadro de pessoal deste Centro Regional, com efeitos a partir de 19 de Outubro de 1998. (Não carece de visto do Tribunal de Contas.)
+[nome], estagiária da carreira técnica superior - nomeada, após o estágio, definitivamente e por urgente conveniência de serviço, técnica superior de 2.ª classe da mesma carreira, ao abrigo do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do quadro de pessoal deste Centro Regional, com efeitos a partir de 19 de Outubro de 1998. (Não carece de visto do Tribunal de Contas.)
 
 9 de Junho de 2000. - Pelo Conselho Directivo, Zélia Brito.

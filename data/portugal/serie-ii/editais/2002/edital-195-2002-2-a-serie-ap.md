@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Para consulta, o documento, encontra-se nas sedes das juntas de freguesia, no Ce
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Elvira de Matos Gomes, servindo de chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], servindo de chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 21 de Março de 2002. - O Presidente da Câmara, Eduardo Manuel Martins Coelho.
 

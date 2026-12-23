@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,333 +98,333 @@ Nos termos do n.º 2 do artigo 33.º do Decreto-Lei nº 437/91, de 8 de Novembro
 
 Candidatos admitidos:
 
-Adelaide Maria Lopes Bento.
+[nome].
 
-Adriana Maria Lourenço Ribeiro.
+[nome].
 
-Aida Isabel Teles Nunes Lopes Rufino.
+[nome].
 
-Alexandra Margarida Duarte Pereira Teixeira.
+[nome].
 
-Alexandra Maria Santos Alves.
+[nome].
 
-Ana Carreira Batista.
+[nome].
 
-Ana Cristina dos Santos Fernandes.
+[nome].
 
-Ana Margarida Simões Pereira.
+[nome].
 
-Ana Paula Branquinho Oliveira Ferreira.
+[nome].
 
-Ana Paula Morais.
+[nome].
 
-Ana Raquel Ribeiro Echevarría Cioc.
+[nome].
 
-Anabela Aguiar Rodrigues.
+[nome].
 
-Anabela Brites Gaspar.
+[nome].
 
-Anabela de Castro Valente.
+[nome].
 
-Anabela de Jesus Barreira.
+[nome].
 
-Anabela Teixeira da Rocha.
+[nome].
 
-Aníbal José Nabuco Rufino.
+[nome].
 
-António Manuel Teixeira Poeira.
+[nome].
 
-Aura Maria Silva Branco Rodrigues Lourenço.
+[nome].
 
-Beatriz Leonor Pereira Valente.
+[nome].
 
-Bélita da Soledade Miranda Mora.
+[nome].
 
-Carina Alexandra Domingues Antunes.
+[nome].
 
-Carla Alexandra Lopes dos Santos.
+[nome].
 
-Carla Cristina Alcaide Pereira.
+[nome].
 
-Carla Isabel Cardoso Reis.
+[nome].
 
-Clara Marisa da Silva Correia.
+[nome].
 
-Carla Patrícia Lopes da Costa.
+[nome].
 
-Carlos Jorge Neto Rodrigues Pereira.
+[nome].
 
-Carlos Manuel Cadinha Ferreira.
+[nome].
 
-Carlos Manuel dos Santos Fernandes.
+[nome].
 
-Catarina Isabel Correia Simões.
+[nome].
 
-Célia Maria Figueiredo dos Santos.
+[nome].
 
-Célia Maria Nunes Arsénio Costa.
+[nome].
 
-Célia Maria Rodrigues dos Santos.
+[nome].
 
-Cláudia Alexandra Fonseca Martins.
+[nome].
 
-Cláudia Sofia dos Santos Vieira.
+[nome].
 
-Cláudia Teresa da Silva Rodrigues Estanqueiro.
+[nome].
 
-Cristina Maria Ramos Crespo de Carvalho.
+[nome].
 
-Custódia Maria Teodoro Horta.
+[nome].
 
-Dulce Maria da Silva Lopes.
+[nome].
 
-Élia Margarida Filipe do Vale.
+[nome].
 
-Elisa do Céu Almeida Dias.
+[nome].
 
-Elisa Raquel Ferreira Francisco.
+[nome].
 
-Elisabete Pereira Rodrigues Vieira.
+[nome].
 
-Elsa Cristina Morais Figueiredo dos Santos.
+[nome].
 
-Fátima Maria Nolasco de Oliveira Pinto.
+[nome].
 
-Fernanda Maria Nunes e Silva Ferreira.
+[nome].
 
-Gisélia Maria Ferreira Fernandes.
+[nome].
 
-Helga Catarina de Oliveira Ribeiro.
+[nome].
 
-Inês Maria Tavares Proença Andrade do Nascimento.
+[nome].
 
-Irene Maria dos Santos da Fonseca.
+[nome].
 
-Isabel Cristina Martins Coelho.
+[nome].
 
-Isabel Luísa Costa Oliveira.
+[nome].
 
-João Daniel da Silva Folhas Balhau.
+[nome].
 
-José Carlos Martins Fazendeiro.
+[nome].
 
-José Samuel Pereira Martins.
+[nome].
 
-Juliana Muxagata Paciência.
+[nome].
 
-Liliana Margarida Mendes de Jesus.
+[nome].
 
-Lina Maria Costa Nogueira.
+[nome].
 
-Luís Miguel Marques Ribeiro.
+[nome].
 
-Luísa Erse Marques Ribeiro de Carvalho.
+[nome].
 
-Luísa Isabel de Almeida Santos.
+[nome].
 
-Manuela das Dores Sousa Moreira Silva Pereira.
+[nome].
 
-Marco Filipe Esperança Duarte.
+[nome].
 
-Maria Adélia Folhas de Carvalho e Silva.
+[nome].
 
-Maria da Luz Marques dos Santos Reis.
+[nome].
 
-Maria de Fátima Rodrigues dos Santos.
+[nome].
 
-Maria Elisabete Domingues Carrasqueira.
+[nome].
 
-Maria Filomena Clemente Maltez.
+[nome].
 
-Maria Filomena Rodrigues Gonçalves.
+[nome].
 
-Maria Helena Pedro de Oliveira.
+[nome].
 
-Maria Helena Lopes Rodrigues.
+[nome].
 
-Maria Irene Freixiela Gomes.
+[nome].
 
-Maria Isabel Ferreira Trindade.
+[nome].
 
-Maria João Medeiros Vidigal Caldeira Pais.
+[nome].
 
-Maria Lúcia Gonçalves Faria.
+[nome].
 
-Maria Lucília Morgado Lopes Gomes.
+[nome].
 
-Maria Madalena Estrela Galinha.
+[nome].
 
-Maria Manuela Cruz Nunes Domingos.
+[nome].
 
-Maria Teresa Viseu Simões Nabo Lima.
+[nome].
 
-Mónica Alexandra Silva Santos Pinheiro.
+[nome].
 
-Mónica Maria da Silveira Cordeiro Horta Bettencourt.
+[nome].
 
-Nuno Miguel Pereira Branco.
+[nome].
 
-Olga Maria Proença Morgado.
+[nome].
 
-Patrícia Maria Menezes Pinto.
+[nome].
 
-Patrícia Rolo da Silva.
+[nome].
 
-Paula Cristina Mendes Brito.
+[nome].
 
-Paulo Jorge Freire Calado.
+[nome].
 
-Paulo Jorge Simões Bessa.
+[nome].
 
-Pedro Óscar Simões Pandeirada.
+[nome].
 
-Ricardo Jorge dos Santos Veiga.
+[nome].
 
-Rita Marisa dos Santos Batista Alves.
+[nome].
 
-Rosa Ana Alcalde Vela.
+[nome].
 
-Rosa de Lurdes Alvarez Perez.
+[nome].
 
-Rosa Maria Ferreira Seabra.
+[nome].
 
-Rosa Maria Raimundo Ramos.
+[nome].
 
-Rui Manuel Domingues Cavaleiro.
+[nome].
 
-Salomé Maria de Oliveira Belinha.
+[nome].
 
-Sandra Cristina Ferreira Veloso Morgado.
+[nome].
 
-Sandra Cristina Lopes dos Santos.
+[nome].
 
-Sandra Isabel Batista Sobreiro.
+[nome].
 
-Sara Cristina de Pinho Godinho.
+[nome].
 
-Sérgio Miguel Duarte de Carvalho.
+[nome].
 
-Sílvia Amado Venda.
+[nome].
 
-Sílvia Leal Miranda.
+[nome].
 
-Sílvia Margarida Almeida Carvalho.
+[nome].
 
-Sofia Maria Barros da Cruz.
+[nome].
 
-Sónia Maria Godinho Marques Lopes.
+[nome].
 
-Sónia Marisa Marques Correia Maurício.
+[nome].
 
-Susana Margarida Ferreira Nina dos Santos.
+[nome].
 
-Susana Margarida Nogueira Rosa.
+[nome].
 
-Susana Maria Ponciano dos Santos Leal.
+[nome].
 
-Tânia de Fátima Simões Rodrigues.
+[nome].
 
-Teresa Cristina Ferreira da Silva.
+[nome].
 
-Teresa Margarida Antunes Portela Mendes.
+[nome].
 
-Teresa Maria Rodrigues dos Santos.
+[nome].
 
-Vânia Filipa Moleirinho dos Santos.
+[nome].
 
-Vera Mónica da Cunha Lima.
+[nome].
 
-Vera Mónica Nunes Valério Batista.
+[nome].
 
-Virgínia da Conceição Ferreira Rufino Fernandes.
+[nome].
 
 Candidatos excluídos:
 
-Ana Cristina de Jesus Oliveira a)
+[nome] a)
 
-Ana Cristina Silva Carvalho a)
+[nome] a)
 
-Ana Gracinda Oliveira Lopes de Figueiredo a)
+[nome] a)
 
-Ana Luísa Almeida Fernandes a)
+[nome] a)
 
-Ana Teresa Lourenço dos Santos Ruivo Martins a)
+[nome] a)
 
-Andrea Sofia Gonçalves Alçada a)
+[nome] a)
 
-Andreia Sofia Mota Mendes a)
+[nome] a)
 
-Carla Susana Pereira Sala a)
+[nome] a)
 
-Carlos Alberto Jesus Mota b)
+[nome] b)
 
-Carlos André Nunes Agostinho a)
+[nome] a)
 
-Célio Tiago Xavier Roma a)
+[nome] a)
 
-Cristina Manuela Martins Nunes Gaspar Pereira a)
+[nome] a)
 
-Daniela Filipa Ramos Furet a)
+[nome] a)
 
-Diana Maria Campos Pinto Torres Cibrão a)
+[nome] a)
 
-Eliana Micael Silva Carvalho a)
+[nome] a)
 
-Elisabete Sofia de Almeida Cioga a)
+[nome] a)
 
-Fátima Daniela Penso Teixeira a)
+[nome] a)
 
-Fernanda Maria Alves Ribeiro Guimarães Castro a)
+[nome] a)
 
-Filipa da Fonseca Cruz a)
+[nome] a)
 
-Filomena Berta da Rocha Pinto Abreu Ramos a)
+[nome] a)
 
-Hugo Miguel Fernandes Paula a)
+[nome] a)
 
-Joana Clara Rasteiro da Fonseca a)
+[nome] a)
 
-Joana Patrícia da Rocha Nora a)
+[nome] a)
 
-João Paulo Vicente Figueira a)
+[nome] a)
 
-Laura Maria Amaral Costa a)
+[nome] a)
 
-Lília Carina Rodrigues Pereira a)
+[nome] a)
 
-Liliana Alexandra Veloso dos Santos Reis a)
+[nome] a)
 
-Liliana Isabel Esteves Martins a)
+[nome] a)
 
-Madalena Aparício dos Santos a)
+[nome] a)
 
-Madalena do Carmo Figueiredo a)
+[nome] a)
 
-Mafalda de Almeida Lopes Fernandes a)
+[nome] a)
 
-Margarida Oliveira Lopes a)
+[nome] a)
 
-Maria Helena Batista Mendes Correia Leite c)
+[nome] c)
 
-Mariana Silva Teixeira a)
+[nome] a)
 
-Patrícia Cottim Dias Domingues da Silva a)
+[nome] a)
 
-Renato Armando Joaquim Teixeira a)
+[nome] a)
 
-Rui Fernando Fernandes Pires a)
+[nome] a)
 
-Sandra Isabel Mendes dos Reis a)
+[nome] a)
 
-Susana Isabel Barros Pereira a)
+[nome] a)
 
-Susana Raquel Rodrigues da Silva a)
+[nome] a)
 
-Vânia de Melo Viveiros a)
+[nome] a)
 
-Vera Mónica Pessoa Mendes a)
+[nome] a)
 
-Zélia Gomes Ferreira a)
+[nome] a)
 
 a) Por não apresentar comprovativo de vínculo à Função Pública em regime de contrato de trabalho em funções públicas por tempo indeterminado;
 

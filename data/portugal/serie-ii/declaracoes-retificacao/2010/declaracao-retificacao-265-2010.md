@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 265/2010
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 3137/2009 no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2009, rectifica-se que onde se lê «Ricardo Augusto Torres Martins Correia» deve ler-se «Ricardo Augusto Torres Martins Conceição». (Isento de fiscalização do Tribunal de Contas.)
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 3137/2009 no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]». (Isento de fiscalização do Tribunal de Contas.)
 
 4 de Fevereiro de 2010. - A Vogal Executiva do Conselho de Administração, Maria Celeste Silva.
 

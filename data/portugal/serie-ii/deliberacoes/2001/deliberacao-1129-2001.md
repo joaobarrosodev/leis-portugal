@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ validation:
 
 Deliberação n.º 1129/2001. - 1 - Por deliberação de 9 de Julho de 2001, do conselho directivo:
 
-Licenciado António Manuel Valente Lopes Dias - nomeado director do Departamento Distrital de Contribuintes Devedores e Ilícitos Criminais da Delegação do Porto;
+Licenciado [nome] - nomeado director do Departamento Distrital de Contribuintes Devedores e Ilícitos Criminais da Delegação do Porto;
 
-Licenciada Maria teresa Palha de Araújo Pestana - nomeada directora do Departamento Distrital de Patrimómio da Delegação do Porto;
+[nome] teresa [nome] - nomeada directora do Departamento Distrital de Patrimómio da Delegação do Porto;
 
-Licenciado Fernando Mesquita Seixas - nomeado director da Direcção de Inspecção de Contribuintes da Delegação do Porto;
+Licenciado [nome] - nomeado director da Direcção de Inspecção de Contribuintes da Delegação do Porto;
 
-Licenciada Maria do Céu Sousa Moreira Soutinho Verde - nomeada directora da Direcção de Contabilidade Orçamental, Patrimonial e de Controlo Interno da Delegação do Porto;
+Licenciada [nome] - nomeada directora da Direcção de Contabilidade Orçamental, Patrimonial e de Controlo Interno da Delegação do Porto;
 
-Licenciado Alexandre Viana Rodrigues - nomeado director da Direcção Técnica Administrativa do Departamento Distrital de Património da Delegação do Porto;
+Licenciado [nome] - nomeado director da Direcção Técnica Administrativa do Departamento Distrital de Património da Delegação do Porto;
 
-Licenciada Graciana Conceição Vieira da Silva - nomeada directora do Serviço de Contas Correntes de Contribuintes e Cobrança de Contribuições da Delegação do Porto.
+Licenciada [nome] - nomeada directora do Serviço de Contas Correntes de Contribuintes e Cobrança de Contribuições da Delegação do Porto.
 
 2 - As presentes nomeações produzem efeitos a 22 de Junho de 2001, à excepção da nomeação da directora da Direcção de Contabilidade Orçamental, Patrimonial e de Controlo interno, a qual produz efeitos à data de 22 de Maio de 2001.
 

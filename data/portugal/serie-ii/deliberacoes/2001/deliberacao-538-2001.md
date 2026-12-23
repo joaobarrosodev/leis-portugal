@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 538/2001
 
-Deliberação n.º 538/2001. - A firma Merck Sharp & Dohme, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Mevinacor, comprimidos 10 mg, concedida em 3 de Agosto de 1988, consubstanciada na autorização com os registos n.os 9683722 e 9683730.
+Deliberação n.º 538/2001. - A firma [nome] & Dohme, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Mevinacor, comprimidos 10 mg, concedida em 3 de Agosto de 1988, consubstanciada na autorização com os registos n.os 9683722 e 9683730.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Mevinacor, comprimidos 10 mg, nas apresentações blister 20 unidades e blister 60 unidades.
 
-Assim, a pedido da sociedade Merck Sharp & Dohme, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Mevinacor, comprimido 10 mg, consubstanciada nos registos n.os 9683722 e 9683730 e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] & Dohme, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Mevinacor, comprimido 10 mg, consubstanciada nos registos n.os 9683722 e 9683730 e anular os respectivos registos no INFARMED.
 
 14 de Março de 2001. - O Conselho de Administração: (Assinaturas ilegíveis.)

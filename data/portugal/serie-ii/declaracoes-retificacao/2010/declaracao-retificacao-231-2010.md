@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:918637:por
 title: Declaração de Rectificação n.º 231/2010
 short_title: null
-summary: Licença sem remuneração de Maria Filomena Mendes Ferreira de Carvalho
+summary: Licença sem remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 231/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 1669/2010, publicado no Diário da República, 2.ª série, n.º 16, de 25 de Janeiro de 2010, desta autarquia. Assim, onde se lê «Maria Filomena Cruz Correia de Carvalho» deve ler-se «Maria Filomena Mendes Ferreira de Carvalho».
+Para os devidos efeitos, rectifica-se o aviso n.º 1669/2010, publicado no Diário da República, 2.ª série, n.º 16, de 25 de Janeiro de 2010, desta autarquia. Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Janeiro de 2010. - O Vereador, com competências delegadas, Paulo Caetano Abrantes Jorge.
 

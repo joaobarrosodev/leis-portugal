@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 2 de abril de 2013, foram eleitos pelo Plenário do Tribunal Constitucional os Membros da Entidade das Contas e Financiamentos Políticos:
 
-Presidente: Prof.ª Doutora Maria Margarida do Rego da Costa Salema d'Oliveira Martins.
+Presidente: Prof.ª [nome].
 
-Vogal: Licenciado José Paulo Magalhães Gamito Carrilho.
+Vogal: Licenciado [nome].
 
-Vogal: Licenciado Leonel M. Dias Vicente (Revisor Oficial de Contas).
+Vogal: Licenciado [nome] (Revisor Oficial de Contas).
 
 3 de abril de 2013. - O Presidente, Joaquim de Sousa Ribeiro.
 

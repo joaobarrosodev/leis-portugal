@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1319/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 2 de Setembro de 2005:
 
-Ana Catarina Barros Vieira, enfermeira especialista na área de saúde mental e psiquiatria - autorizado o regresso da licença sem vencimento de longa duração nos termos do disposto no artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Setembro de 2005.
+[nome], enfermeira especialista na área de saúde mental e psiquiatria - autorizado o regresso da licença sem vencimento de longa duração nos termos do disposto no artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Setembro de 2005.
 
 15 de Setembro de 2005. - O Director de Gestão de Recursos Humanos, Amadeu Martins M. Antas.

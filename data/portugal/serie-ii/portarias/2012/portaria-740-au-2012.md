@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 A Calçadinha de São Brás de Alportel, que se desenvolve numa extensão total de 1480m, é uma antiga via, também designada, desde meados do século XX, por Estrada Velha ou Estada de Portugal. A "Calçadinha" foi gradualmente abandonada, a partir de 1860, na sequência da construção da estrada moderna, sendo apenas usada como caminho rural. Tradicionalmente é-lhe associada uma origem romana.
 
-A estrutura denota a presença de várias épocas, evidenciadas por vestígios de diversas técnicas construtivas. Verifica-se a existência de dois troços: o segmento A, com evidências de calcetamentos, que poderão remontar às obras promovidas pelo Bispo Dom Francisco Gomes do Avelar, em inícios do século XIX, e o segmento B, que, aparentemente, manteve a sua estrutura original, possivelmente romana. A origem desta via está relacionada com o Itinerário XXI Antonino que refere a presença de uma estrada, entre a principal cidade do Algarve e sede de civitas - Ossonoba (Faro) e a capital conventual - Pax Iulia (Beja), estrada que é considerada uma das mais importantes vias romanas do sul da antiga província da Lusitânia. A Calçadinha manteve um papel estruturante no povoamento algarvio, desde a sua possível origem romana, e durante a época medieval, até à época contemporânea.
+A estrutura denota a presença de várias épocas, evidenciadas por vestígios de diversas técnicas construtivas. Verifica-se a existência de dois troços: o segmento A, com evidências de calcetamentos, que poderão remontar às obras promovidas pelo [nome], em inícios do século XIX, e o segmento B, que, aparentemente, manteve a sua estrutura original, possivelmente romana. A origem desta via está relacionada com o Itinerário [nome] que refere a presença de uma estrada, entre a principal cidade do Algarve e sede de civitas - Ossonoba (Faro) e a capital conventual - [nome] (Beja), estrada que é considerada uma das mais importantes vias romanas do sul da antiga província da Lusitânia. A Calçadinha manteve um papel estruturante no povoamento algarvio, desde a sua possível origem romana, e durante a época medieval, até à época contemporânea.
 
 A classificação da Calçadinha de São Brás de Alportel reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho notável de vivências ou factos históricos; a concepção arquitectónica, urbanística e paisagística; a importância do bem do ponto de vista da investigação histórica ou científica.
 

@@ -4,7 +4,7 @@ id: pt:dre:123059467:por
 title: Portaria n.º 424/2019
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato da empreitada
-  de «Modernização do troço Mira Sintra-Meleças-Torres Vedras (excl.), da Linha do Oeste»
+  de «Modernização do troço [nome] (excl.), da Linha do Oeste»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 424/2019
 
-Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a empreitada de «Modernização do troço Mira Sintra-Meleças-Torres Vedras (excl.), da Linha do Oeste»;
+Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a empreitada de «Modernização do troço [nome] (excl.), da Linha do Oeste»;
 
 Considerando que o artigo 2.º da Lei de Enquadramento Orçamental (LEO), na sua redação atual, determina que o Orçamento do Estado abrange os orçamentos do subsector da administração central, incluindo os serviços e organismos que não dispõem de autonomia administrativa e financeira, os serviços e fundos autónomos e a segurança social;
 
@@ -103,7 +105,7 @@ Considerando que, nos termos do n.º 4 do artigo 2.º da LEO, na redação da [L
 
 Considerando que as Entidades Públicas Reclassificadas (EPR) a que se refere o n.º 5 do artigo 2.º da LEO integram o Orçamento do Estado, tendo sido listadas no anexo i da Circular, série A, n.º 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento, encontrando-se integradas no mesmo Orçamento do Estado como serviços e fundos autónomos nos respetivos ministérios de tutela e considerando que a Infraestruturas de Portugal, S. A., é uma das EPR que constam dessa lista;
 
-Considerando que a empreitada de «Modernização do troço Mira Sintra-Meleças-Torres Vedras (excl.), da Linha do Oeste» tem execução financeira plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
+Considerando que a empreitada de «Modernização do troço [nome] (excl.), da Linha do Oeste» tem execução financeira plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
 
 Considerando que o procedimento em causa tem um preço base de (euro) 68.500.000,00;
 
@@ -111,7 +113,7 @@ Considerando que o início desta prestação de serviços ainda não ocorreu e q
 
 Nestes termos, e em conformidade com o disposto nos termos conjugados da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pelos Secretários de Estado do Orçamento e das Infraestruturas, ao abrigo da competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato da empreitada de «Modernização do troço Mira Sintra-Meleças-Torres Vedras (excl.), da Linha do Oeste», até ao montante global de (euro) 68.500.000,00, na condição de ter financiamento europeu com candidatura aprovada, sujeita a contrapartida máxima nacional de (euro) 42.000.000,00 e contrapartida europeia mínima de 38 %.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato da empreitada de «Modernização do troço [nome] (excl.), da Linha do Oeste», até ao montante global de (euro) 68.500.000,00, na condição de ter financiamento europeu com candidatura aprovada, sujeita a contrapartida máxima nacional de (euro) 42.000.000,00 e contrapartida europeia mínima de 38 %.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

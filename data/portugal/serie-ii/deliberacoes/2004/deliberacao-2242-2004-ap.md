@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,57 +94,57 @@ Pessoal técnico superior - médico hospitalar:
 
 Anestesiologia:
 
-Ana Maria Pereira Teixeira de Aragão, do Hospital do Santo Espírito - Angra do Heroísmo - chefe de serviço.
+[nome], do Hospital do Santo Espírito - Angra do Heroísmo - chefe de serviço.
 
 Cirurgia geral:
 
-António Manuel Gameiro Augusto Folgado, do Hospital de Garcia de Orta, S. A., Almada - assistente graduado.
+[nome], do Hospital de Garcia de Orta, S. A., Almada - assistente graduado.
 
 Gastrenterologia:
 
-Ricardo Manuel Neves Lopes, do Centro Hospitalar de Lisboa (Zona Central) - assistente graduado.
+[nome], do Centro Hospitalar de Lisboa (Zona Central) - assistente graduado.
 
 Patologia clínica:
 
-Maria Margarida de Oliveira Graça, do Hospital do Espírito Santo - Évora - assistente graduada.
+[nome], do Hospital do Espírito Santo - Évora - assistente graduada.
 
 Informática:
 
-Paulo Jorge Baptista Feio, nível 2, grau 2 do Hospital de Dona Estefânia, Lisboa - especialista de informática.
+[nome], nível 2, grau 2 do Hospital de Dona Estefânia, Lisboa - especialista de informática.
 
 Enfermagem:
 
-Maria de Jesus Bernardino Palminha Gonçalves, do Hospital de Santa Maria, Lisboa - enfermeira-chefe.
+[nome], do Hospital de Santa Maria, Lisboa - enfermeira-chefe.
 
-Teresa Maria Ribeiro da Silva, do Hospital de Pulido Valente, Lisboa, e Maria Teresa Banza Fura, do Hospital Distrital de Faro - enfermeiras graduadas.
+[nome], do Hospital de Pulido Valente, Lisboa, e [nome], do Hospital Distrital de Faro - enfermeiras graduadas.
 
-Ana Rita Gago Martins da Silva, do Centro Hospitalar de Lisboa (Zona Central), Aníbal Miguel Amor Figueiredo, do Hospital de Dona Estefânia, Lisboa, Corina Andreia Carvalho Pires, do Centro Hospitalar de Lisboa (Zona Central), e Maria do Carmo Costa Almeida, do Hospital de Dona Estefânia, Lisboa - enfermeiros.
+[nome], do Centro Hospitalar de Lisboa (Zona Central), [nome], do Hospital de Dona Estefânia, Lisboa, [nome], do Centro Hospitalar de Lisboa (Zona Central), e [nome], do Hospital de Dona Estefânia, Lisboa - enfermeiros.
 
 Pessoal técnico de diagnóstico e terapêutica:
 
 Análises clínicas:
 
-Ana Cristina de Castro Rosa Rendeiro, do Hospital de Nossa Senhora do Rosário, S. A., Barreiro - técnica de 1.ª classe.
+[nome], do Hospital de Nossa Senhora do Rosário, S. A., Barreiro - técnica de 1.ª classe.
 
-Nuno Miguel Gameiro da Silva Gonçalves de Assunção, do Hospital José Joaquim Fernandes, S. A., Beja, e Vera Lúcia Calado Pereira, do Hospital de Nossa Senhora do Rosário, S.A., Barreiro - técnicos de 2.ª classe.
+[nome], do Hospital José [nome], S. A., Beja, e [nome], do Hospital de Nossa Senhora do Rosário, S.A., Barreiro - técnicos de 2.ª classe.
 
 Anatomia patológica, citológica e tanatológica:
 
-Maria Helena Lucas Marques Guedes, do Hospital de São Teotónio, S. A., Viseu - técnica especialista de 1.ª classe.
+[nome], do Hospital de São Teotónio, S. A., Viseu - técnica especialista de 1.ª classe.
 
 Pessoal técnico:
 
-António João Vinagre Louro, Hospital do Barlavento Algarvio, S. A., Portimão - técnico de 2.ª classe.
+[nome], Hospital do Barlavento Algarvio, S. A., Portimão - técnico de 2.ª classe.
 
 Pessoal auxiliar de acção médica:
 
-Beatriz Candeias Henriques, do Hospital de Garcia de Orta, S. A., Almada, e Bruno Filipe Calado Pereira Marrocate, do Hospital de Garcia de Orta, S. A., Almada - auxiliares de acção médica.
+[nome], do Hospital de Garcia de Orta, S. A., Almada, e [nome], do Hospital de Garcia de Orta, S. A., Almada - auxiliares de acção médica.
 
 Pessoal em regime de contrato administrativo de provimento pertencente a outras instituições e a exercer funções no Hospital do Litoral Alentejano:
 
 Enfermagem:
 
-Ana Lúcia Calado Mendes Bica, do Hospital de Garcia de Orta, S. A., Almada.
+[nome], do Hospital de Garcia de Orta, S. A., Almada.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

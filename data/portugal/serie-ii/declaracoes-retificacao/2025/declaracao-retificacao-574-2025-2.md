@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Sumário: Abertura de procedimento concursal internacional para ocupação de do
 
 No parágrafo respeitante à designação do júri, onde se lê:
 
-«Iñaki Martin Viso, Professor Titular na Universidade de Salamanca, Espanha»
+«[nome], Professor Titular na Universidade de Salamanca, Espanha»
 
 deve ler-se:
 
-«Iñaki Martin Viso, Professor Catedrático na Universidade de Salamanca, Espanha.»
+«[nome], Professor Catedrático na Universidade de Salamanca, Espanha.»
 
 13 de junho de 2025. - A Chefe de Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques.
 

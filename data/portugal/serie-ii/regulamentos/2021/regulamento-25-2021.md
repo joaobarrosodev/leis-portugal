@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,7 +406,7 @@ c) Criar o Balcão do Investidor para dinamizar a economia local, qualquer que s
 
 d) Promover, no Balcão do Investidor, informação concreta de como criar uma empresa, como licenciar a atividade, onde e como aceder aos apoios disponíveis, de forma a disponibilizar toda a informação necessária à concretização do investimento;
 
-e) Desenvolver ações para a criação de Incubadora de Empresas, em Almeida e Vilar Formoso, bem como a criação de regulamentos específicos;
+e) Desenvolver ações para a criação de Incubadora de Empresas, em [nome], bem como a criação de regulamentos específicos;
 
 f) Acompanhar programas de pré-incubação - desenvolvimento do plano de negócios através de tutorias com profissionais especializados, formação específica e eventos de networking;
 
@@ -936,7 +938,7 @@ b) Planear e promover a execução de ações locais de defesa da floresta contr
 
 c) Acompanhar as ações previstas, considerando a intervenção municipal, na legislação em matéria do sistema de defesa da floresta contra incêndios;
 
-d) De acordo com determinações superiores, assegurar o relacionamento do Município com a Associação Humanitária dos Bombeiros Voluntários de Almeida e com a Delegação da Cruz Vermelha Portuguesa de Vilar Formoso;
+d) De acordo com determinações superiores, assegurar o relacionamento do Município com a Associação Humanitária dos Bombeiros Voluntários [nome] e com a Delegação da Cruz Vermelha Portuguesa de [nome];
 
 e) Elaborar cartas de risco de incêndio;
 
@@ -1274,7 +1276,7 @@ m) Implementar e apoiar projetos que contribuam para a prevenção de comportame
 
 n) Participar na elaboração e execução de programas de prevenção da saúde juvenil;
 
-o) Gerir os Pavilhões Gimnodesportivos de Almeida e Vilar Formoso, bem como o Pavilhão Multiúsos de Vilar Formoso, as Piscinas Municipais de Almeida e Vilar Formoso, o Picadeiro e outros equipamentos desportivos;
+o) Gerir os Pavilhões [nome], bem como o Pavilhão Multiúsos de [nome], as Piscinas Municipais de [nome], o Picadeiro e outros equipamentos desportivos;
 
 p) Organizar e dinamizar a participação do Orçamento Participativo Jovem;
 
@@ -1376,7 +1378,7 @@ f) Estruturar e constituir um serviço educativo, prestando apoio a grupos escol
 
 g) Efetuar a receção e acompanhamento dos visitantes;
 
-h) Implementação do plano estratégico das fortificações de Almeida e Ciudad Rodrigo;
+h) Implementação do plano estratégico das fortificações de [nome];
 
 i) Promover a normalização e desmaterialização do atendimento no Balcão Único, nas áreas das suas competências.
 
@@ -1388,9 +1390,9 @@ i) Promover a normalização e desmaterialização do atendimento no Balcão Ún
 
 2 - A Divisão é dirigida por um Chefe de Divisão, a quem incumbe, nomeadamente:
 
-a) Gerir os postos de turismo de Almeida, Vilar Formoso e Castelo Mendo;
+a) Gerir os postos de turismo de Almeida, [nome] e Castelo Mendo;
 
-b) Gerir o polo Museológico de Vilar Formoso;
+b) Gerir o polo Museológico de [nome];
 
 c) Gerir as termas da Fonte Santa;
 
@@ -1434,7 +1436,7 @@ j) Quantificar e qualificar as segmentações de mercado, serviços e atividades
 
 k) Promover a normalização e desmaterialização do atendimento no Balcão Único, nas áreas das suas competências;
 
-l) Implementar o plano estratégico das fortificações de Almeida e Ciudad Rodrigo no âmbito das atividades turísticas.
+l) Implementar o plano estratégico das fortificações de [nome] no âmbito das atividades turísticas.
 
 ### CAPÍTULO V — Entrada em Vigor
 

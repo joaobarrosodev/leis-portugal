@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,6 +189,6 @@ i) [Decreto-Lei n.º 243/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 3 - ...
 
-4 - Na área representada na planta de ordenamento como "zona de intervenção da EXPO", os parâmetros urbanísticos referidos no n.º 2 do presente artigo assumirão como valores máximos os constantes do Plano de Urbanização da Zona de Intervenção da EXPO 98, publicado no Diário da República de 15 de Julho de 1994, pela [Portaria n.º 640/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-1994-298836), de 15 de Julho, e constantes do Plano de Pormenor da Zona de Intervenção da EXPO 98 PP 4 - Zona Norte, Beirolas, publicado no Diário da República de 6 de Outubro de 1995, pela [Portaria n.º 1210/95](https://diariodarepublica.pt/dr/detalhe/portaria/1210-1995-664336), de 6 de Outubro.
+4 - Na área representada na planta de ordenamento como "zona de intervenção da EXPO", os parâmetros urbanísticos referidos no n.º 2 do presente artigo assumirão como valores máximos os constantes do Plano de Urbanização [morada], publicado no Diário da República de 15 de Julho de 1994, pela [Portaria n.º 640/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-1994-298836), de 15 de Julho, e constantes do Plano de Pormenor da Zona de Intervenção da EXPO 98 PP 4 - Zona Norte, Beirolas, publicado no Diário da República de 6 de Outubro de 1995, pela [Portaria n.º 1210/95](https://diariodarepublica.pt/dr/detalhe/portaria/1210-1995-664336), de 6 de Outubro.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2000/04/087000000/0683606840.pdf)

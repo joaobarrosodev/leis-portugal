@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Resolução n.º 7/2005 (2.ª série)
 
-Resolução n.º 7/2005 (2.ª série). - Sob proposta do reitor, ao abrigo da alínea i) do n.º 2 do artigo 21.º dos Estatutos da Universidade do Minho, o Senado Universitário, em sessão plenária de 24 de Janeiro de 2005, aprovou a mudança de designação da Biblioteca de Leitura Pública de Braga para Biblioteca Lúcio Craveiro da Silva.
+Resolução n.º 7/2005 (2.ª série). - Sob proposta do reitor, ao abrigo da alínea i) do n.º 2 do artigo 21.º dos Estatutos da Universidade do Minho, o Senado Universitário, em sessão plenária de 24 de Janeiro de 2005, aprovou a mudança de designação da Biblioteca de Leitura Pública de Braga para Biblioteca [nome].
 
 24 de Janeiro de 2005. - O Presidente, A. Guimarães Rodrigues.

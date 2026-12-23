@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915864474:por
 title: Deliberação n.º 590/2025
 short_title: null
-summary: Ratificação dos atos praticados pela licenciada Susana Teresa Rego da Silva Santos Rosa, enquanto diretora do Centro
-  Nacional de Pensões.
+summary: Ratificação dos atos praticados pela licenciada [nome], enquanto diretora do Centro Nacional de Pensões.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 590/2025
 
-Nos termos do [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, que aprova a Orgânica do Instituto da Segurança Social, I. P., do artigo 20.º da Portaria n.º 135/2012, de 8 de maio, que aprova os Estatutos do Instituto da Segurança Social, I. P., em conjugação com o disposto no artigo 164.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Diretivo do Instituto da Segurança Social, I. P. delibera ratificar os atos praticados pela Diretora do Centro Nacional de Pensões, licenciada Susana Teresa Rego da Silva Santos Rosa, no período compreendido entre 1 de março de 2023 e 5 de novembro de 2024, no âmbito das seguintes competências e no que respeita aos trabalhadores afetos ao Centro Nacional de Pensões:
+Nos termos do [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, que aprova a Orgânica do Instituto da Segurança Social, I. P., do artigo 20.º da Portaria n.º 135/2012, de 8 de maio, que aprova os Estatutos do Instituto da Segurança Social, I. P., em conjugação com o disposto no artigo 164.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Diretivo do Instituto da Segurança Social, I. P. delibera ratificar os atos praticados pela Diretora do Centro Nacional de Pensões, licenciada [nome], no período compreendido entre 1 de março de 2023 e 5 de novembro de 2024, no âmbito das seguintes competências e no que respeita aos trabalhadores afetos ao Centro Nacional de Pensões:
 
 1 - Em matéria de gestão em geral:
 

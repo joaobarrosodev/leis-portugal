@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Regulamento de Eleições e Referendos
 
 Por deliberação do Conselho Diretivo Nacional, reunido em sessão de 28 de janeiro de 2017, proferida tendo em conta o disposto no n.º 3 do artigo 5.º da [Lei n.º 157/2015](https://diariodarepublica.pt/dr/detalhe/lei/157-2015-70300343), de 17 de setembro, foi aprovado para posterior submissão à aprovação da Assembleia de Representantes, o projeto de Regulamento de Eleições e Referendos, que se publica para submissão a consulta pública.
 
-No âmbito da consulta pública, efetuada nos termos do artigo 101.º do Código de Procedimento Administrativo, as sugestões de alteração ao projeto devem ser enviadas para o endereço de correio eletrónico consultapublica@oet.pt, no prazo de 30 dias a contar da presente publicação no Diário da República.
+No âmbito da consulta pública, efetuada nos termos do artigo 101.º do Código de Procedimento Administrativo, as sugestões de alteração ao projeto devem ser enviadas para o endereço de correio eletrónico [número], no prazo de 30 dias a contar da presente publicação no Diário da República.
 
 Regulamento de Eleições e Referendos
 

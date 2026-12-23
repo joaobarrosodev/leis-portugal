@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,9 +170,9 @@ validation:
 
 # Regulamento n.º 526/2021
 
-José Manuel Alves da Silva, Presidente da Câmara Municipal do Corvo, torna público que em 11 de maio de 2021, a Câmara Municipal do Corvo deliberou em reunião aprovar a proposta de Regulamento do Serviço de Abastecimento de Água do Corvo e proceder à abertura de um período de discussão pública, nos termos e para os efeitos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397) de 7 de janeiro, na sua atual redação, por um período de 30 dias úteis, a contar da data de publicação do presente aviso no Diário da República.
+José Manuel Alves da Silva, Presidente da Câmara Municipal do Corvo, torna público que em 11 de maio de 2021, a Câmara Municipal do Corvo deliberou em reunião aprovar a proposta de Regulamento do Serviço de Abastecimento de Água [nome] e proceder à abertura de um período de discussão pública, nos termos e para os efeitos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397) de 7 de janeiro, na sua atual redação, por um período de 30 dias úteis, a contar da data de publicação do presente aviso no Diário da República.
 
-Durante este período, os interessados poderão consultar a proposta de Regulamento do Serviço de Abastecimento de Água do Corvo durante o horário normal de expediente, entre as 8h00 às 17h00, nos serviços administrativos do Município do Corvo.
+Durante este período, os interessados poderão consultar a proposta de Regulamento do Serviço de Abastecimento de Água [nome] durante o horário normal de expediente, entre as 8h00 às 17h00, nos serviços administrativos do Município do Corvo.
 
 Os interessados poderão apresentar os seus pedidos de esclarecimento, observações ou sugestões, por escrito remetidas pelo correio ou entregues no local acima referido, ou ainda através de endereço eletrónico para geral@cm-corvo.pt.
 

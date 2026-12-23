@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ A origem da acção social nas Forças Armadas remonta aos finais do século XVI
 
 Ao longo da sua história e no âmbito de sucessivas reorganizações, foi integrando todos os órgãos e serviços sociais existentes nos ramos, em virtude de se ter reconhecido a necessidade de institucionalizar e desenvolver, de forma coordenada, as actividades no âmbito do apoio social, complementares às medidas de segurança social que o Estado procurava proporcionar.
 
-Considerando que o IASFA é o legítimo herdeiro das instituições sociais existentes ao longo do tempo nas Forças Armadas, integradas nos então chamados Serviços Sociais das Forças Armadas, como a Acção Social da Armada, Obra Social do Exército e da Aeronáutica, Cofre de Previdência dos Oficiais do Exército Metropolitano, Cofre dos Sargentos de Terra e Mar, Asilo dos Veteranos Militares e Comissão Administrativa das Casas de Renda Económica, às quais se juntaram, aquando da criação do actual Instituto, o Cofre de Previdência das Forças Armadas, o Lar de Veteranos de Runa, o Complexo Social das Forças Armadas e o Centro Social Médico e Educativo do Alfeite;
+Considerando que o IASFA é o legítimo herdeiro das instituições sociais existentes ao longo do tempo nas Forças Armadas, integradas nos então chamados Serviços Sociais das Forças Armadas, como a Acção Social da Armada, Obra Social do Exército e da Aeronáutica, Cofre de Previdência dos Oficiais do Exército Metropolitano, Cofre dos Sargentos de Terra e Mar, Asilo dos Veteranos Militares e Comissão Administrativa das Casas de Renda Económica, às quais se juntaram, aquando da criação do actual Instituto, o Cofre de Previdência das Forças Armadas, o Lar de [nome], o Complexo Social das Forças Armadas e o Centro Social Médico e Educativo do Alfeite;
 
 Considerando o carácter humanístico da acção social desenvolvida desde o início, de que se salienta o reconhecimento de um justo direito de um repouso merecido aos inválidos militares, a necessidade de apoiar na doença e na morte os seus familiares, através da concessão de subsídios monetários, bem como possibilidade de acesso a habitações de preço social;
 

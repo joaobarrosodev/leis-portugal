@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1371/2003
 
-Deliberação n.º 1371/2003. - A firma Biochemie, G. M. B. H., é titular da autorização de introdução no mercado (AIM) do medicamento Amoxicilina+Ácido Clavulânico Biocheme de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, concedida em 17 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3100682, 3100781, 4424685, 3100880, 3100989, 3101086 e 3101185.
+Deliberação n.º 1371/2003. - A firma Biochemie, G. M. B. H., é titular da autorização de introdução no mercado (AIM) do medicamento Amoxicilina+Ácido [nome] de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, concedida em 17 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3100682, 3100781, 4424685, 3100880, 3100989, 3101086 e 3101185.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Amoxicilina+Ácido Clavulânico Biocheme de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, nas apresentações de blister de 10, de 12, de 15, de 16, de 20, de 30 e de 100 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Amoxicilina+Ácido [nome] de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, nas apresentações de blister de 10, de 12, de 15, de 16, de 20, de 30 e de 100 unidades.
 
-Assim, a pedido da sociedade Biochemie, G. M. B. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Amoxicilina+Ácido Clavulânico Biocheme de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, consubstanciada nos registos n.os 3100682, 3100781, 4424685, 3100880, 3100989, 3101086 e 3101185, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Biochemie, G. M. B. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Amoxicilina+Ácido [nome] de 500 e 125 mg, comprimido revestido de 400 mg+125 mg, consubstanciada nos registos n.os [número], [número], [número], 3100880, 3100989, 3101086 e 3101185, e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

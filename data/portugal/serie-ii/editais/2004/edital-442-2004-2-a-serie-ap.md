@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,9 +144,9 @@ a) Nas ribeiras das Meãs (2000 m a montante da sua foz), Aradas (2000 m a monta
 
 b) A restante zona concessionada está dividida em cinco lotes:
 
-Lote 1 - desde a confluência da ribeira das Meãs com a ribeira de Aradas até à ponte António Almeida Alves em Unhais-o-Velho, com uma extensão de 651,5 m;
+Lote 1 - desde a confluência da ribeira das Meãs com a ribeira de Aradas até à ponte [nome] em Unhais-o-Velho, com uma extensão de 651,5 m;
 
-Lote 2 - desde a ponte António Almeida Alves em Unhais-o-Velho até ao açude dos Mogos, com uma extensão de 695 m;
+Lote 2 - desde a ponte [nome] em Unhais-o-Velho até ao açude dos Mogos, com uma extensão de 695 m;
 
 Lote 3 - desde o açude dos Mogos até ao açude do Ervidal, com uma extensão de 844 m;
 

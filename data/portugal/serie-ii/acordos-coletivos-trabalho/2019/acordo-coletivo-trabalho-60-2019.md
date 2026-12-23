@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designa
 
 Atendendo às especificidades dos serviços que o Município de Vendas Novas presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções.
 
-Assim, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o Município de Vendas Novas, representado pelo Presidente da Câmara Municipal, Luís Carlos Piteira Dias, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por Vitor Manuel Carrasco e José Manuel Baptista Leitão.
+Assim, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o Município de Vendas Novas, representado pelo Presidente da Câmara Municipal, Luís Carlos Piteira Dias, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -916,9 +918,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vitor Manuel Carrasco, na qualidade de membro da Direcção Nacional e mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
+[nome], na qualidade de membro da Direcção Nacional e mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
 
-José Manuel Baptista Leitão, na qualidade de membro da Direcção Nacional e mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
+[nome], na qualidade de membro da Direcção Nacional e mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
 
 Depositado em 21 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 17/2019, a fls. 3 do Livro n.º 3.
 

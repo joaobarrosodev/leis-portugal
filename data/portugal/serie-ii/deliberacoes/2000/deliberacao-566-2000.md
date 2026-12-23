@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,4 +134,4 @@ Deliberação n.º 566/2000. - Ao abrigo do disposto nos n.os 2 e 5 do despacho 
 
 6 - A presente deliberação ratifica todos os actos praticados, no âmbito das competências e dos poderes subdelegados e delegados, pelo presidente do conselho administrativo entre 21 de Dezembro de 1999 e a data da publicação da presente deliberação.
 
-3 de Abril de 2000. - O Conselho Administrativo: Rui Pedro de Sousa Barreiro - Pedro Nuno Pimenta Braz - José Manuel Fernandes Duarte - Victor Manuel Nobre Joaquim.
+3 de Abril de 2000. - O Conselho Administrativo: Rui Pedro de Sousa Barreiro - [nome] - [nome] - [nome].

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -705,6 +707,6 @@ Justificação Económica das Taxas, Licenças E Serviços
 | Locais de venda (para flores/velas) | 2,5 | 15 | 7 | 55,00 | - 5,00 | 50,00 |
 | Ocupação ocasional | 0,1 | 15 | 7 | 2,2 | - 0,20 | 2,00 |
 
-26.04.2024. - O Presidente da União das Freguesias de Pedroso e Seixezelo, Dr. Filipe Silva Lopes.
+26.04.2024. - O Presidente da União das Freguesias de Pedroso e Seixezelo, Dr. [nome].
 
 317882228

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181065558:por
 title: Aviso (extrato) n.º 6269/2022
 short_title: null
-summary: Conclusão do período experimental dos trabalhadores Alexandra Pinto Braz e Sérgio Fernando Henrique Nunes na carreira
-  e categoria de técnico superior
+summary: Conclusão do período experimental dos trabalhadores [nome] na carreira e categoria de técnico superior
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 6269/2022
 
-Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova em anexo a Lei Geral do Trabalho em Funções Públicas (LTFP), conjugado com o n.º 1 do artigo 45.º, do artigo 46.º e n.º 1 do artigo 51.º da LTFP, torna-se público que, na sequência de procedimento concursal comum para constituição de vínculo de emprego público por tempo indeterminado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, por meu despacho de 07 de março de 2022, foi homologada, após conclusão com sucesso, a avaliação final do período experimental da Licenciada Alexandra Pinto Braz e do Mestre Sérgio Fernando Henrique Nunes, na carreira e categoria de técnico superior, passando a integrar o mapa de pessoal desta Secretaria-Geral da Educação e Ciência, sendo a remuneração correspondente à 2.ª posição remuneratória e nível remuneratório 15 da tabela remuneratória única.
+Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova em anexo a Lei Geral do Trabalho em Funções Públicas (LTFP), conjugado com o n.º 1 do artigo 45.º, do artigo 46.º e n.º 1 do artigo 51.º da LTFP, torna-se público que, na sequência de procedimento concursal comum para constituição de vínculo de emprego público por tempo indeterminado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, por meu despacho de 07 de março de 2022, foi homologada, após conclusão com sucesso, a avaliação final do período experimental da Licenciada [nome], na carreira e categoria de técnico superior, passando a integrar o mapa de pessoal desta Secretaria-Geral da Educação e Ciência, sendo a remuneração correspondente à 2.ª posição remuneratória e nível remuneratório 15 da tabela remuneratória única.
 
 7 de março de 2022. - O Secretário-Geral da Educação e Ciência, Raúl Capaz Coelho.
 

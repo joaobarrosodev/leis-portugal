@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 536/2025/2
 
-Marilyn Zacarias Figueiredo, com competências delegadas pelo Despacho n.º DC01/2021 de 19/10/2021, torna público que no Diário da República, 2.ª série, n.º 94, de 16 de maio de 2025, foi publicado com inexatidão o [Aviso n.º 12647/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12647-2025-918366119), relativo ao concurso interno de acesso geral para preenchimento de um posto de trabalho de adjunto técnico de comandante dos Bombeiros Municipais de Loulé.
+[nome], com competências delegadas pelo Despacho n.º DC01/2021 de 19/10/2021, torna público que no Diário da República, 2.ª série, n.º 94, de 16 de maio de 2025, foi publicado com inexatidão o [Aviso n.º 12647/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12647-2025-918366119), relativo ao concurso interno de acesso geral para preenchimento de um posto de trabalho de adjunto técnico de comandante dos Bombeiros Municipais [nome].
 
 Assim, no ponto n.º 7.2 da página n.º 1 do referido aviso, onde se lê:
 

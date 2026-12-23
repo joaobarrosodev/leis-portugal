@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O ISLA - Santarém, Educação e Cultura, Unipessoal, L.da entidade instituidora
 
 O presente Regulamento foi aprovado pelo Presidente através do Despacho n.º 24/2025 de 12 de maio, ouvidos os órgãos do ISLA Santarém - Instituto Politécnico estatutariamente competentes.
 
-2 de junho de 2025. - A Gerência, Manuel de Almeida Damásio.
+2 de junho de 2025. - A Gerência, [nome].
 
 Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso
 
@@ -238,7 +240,7 @@ b) Cópia do documento de identificação, válido em Portugal;
 
 c) Certidão de habilitações do ensino superior ou declaração de matrícula;
 
-d) Ficha ENES ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
+d) [nome] ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
 
 e) Comprovativo de satisfação dos pré-requisitos, quando aplicável.
 

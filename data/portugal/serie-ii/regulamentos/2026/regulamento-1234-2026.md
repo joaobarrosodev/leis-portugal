@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ o) Um representante da Associação Empresarial do Minho;
 
 p) Um representante da Associação Portuguesa de Apoio à Vítima;
 
-q) Um representante da Cáritas Arquidiocesana de Braga;
+q) Um representante da [nome];
 
 r) Um representante da União Distrital das Instituições Particulares de Solidariedade Social (UDIPSS) de Braga;
 
@@ -218,9 +220,9 @@ x) Um representante da Cruz Vermelha Portuguesa - Delegação Braga;
 
 y) Um representante da Comissão de Proteção de Crianças e Jovens (CPCJ);
 
-z) Um representante do Agrupamento de Escolas Francisco Sanches;
+z) Um representante do Agrupamento de Escolas [nome];
 
-aa) Um representante do Colégio Dom Diogo de Sousa;
+aa) Um representante do Colégio [nome];
 
 bb) Um representante do Museu dos Biscainhos/ Museus e Monumentos de Portugal, EPE;
 

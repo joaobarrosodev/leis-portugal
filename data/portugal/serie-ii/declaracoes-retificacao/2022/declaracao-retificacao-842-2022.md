@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo-se detetado um lapso no [Despacho n.º 8397/2022](https://diariodarepublic
 
 Onde se lê:
 
-«Doctor José Ramón Montem Gibert, catedrático emérito da Universidade Autónoma de Madrid;»
+«[nome], catedrático emérito da Universidade Autónoma de Madrid;»
 
 deve ler-se:
 
-«Doctor José Ramón Montero Gibert, catedrático emérito da Universidade Autónoma de Madrid;»
+«[nome], catedrático emérito da Universidade Autónoma de Madrid;»
 
 14 de setembro de 2022. - O Reitor, Luís Manuel dos Anjos Ferreira.
 

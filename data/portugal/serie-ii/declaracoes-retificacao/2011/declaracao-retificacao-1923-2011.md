@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1923/2011
 
 Para os devidos efeitos, proceda-se à rectificação do aviso n.º 23330/2011, publicado no Diário da República, 2.ª série, n.º 230, de 30 de Novembro de 2011.
 
-Assim, onde se lê «1 - Técnico superior na área de gestão de espaços verdes para a SOFJARD (Sónia Maria Caeiro dos Prazeres) com a remuneração de 1.2081,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» deve ler-se «1 - Técnico superior na área de gestão de espaços verdes para a SOFJARD (Sónia Maria Caeiro dos Prazeres) com a remuneração de 1.201,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» e onde se lê «1 - Técnico superior - direito para DJN (Cláudia Sofia Gamelas Ferreira) com a remuneração de 1.2081,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» deve ler -se «1 - Técnico superior - direito para DJN (Cláudia Sofia Gamelas Ferreira) com a remuneração de 1.201,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única».
+Assim, onde se lê «1 - Técnico superior na área de gestão de espaços verdes para a SOFJARD ([nome]) com a remuneração de 1.2081,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» deve ler-se «1 - Técnico superior na área de gestão de espaços verdes para a SOFJARD ([nome]) com a remuneração de 1.201,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» e onde se lê «1 - Técnico superior - direito para DJN ([nome]) com a remuneração de 1.2081,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única» deve ler -se «1 - Técnico superior - direito para DJN ([nome]) com a remuneração de 1.201,48 (euro), correspondente à 2.ª posição remuneratória e ao nível remuneratório 15.º da tabela remuneratória única».
 
 30 de Novembro de 2011. - O Vice-Presidente da Câmara Municípal de Elvas, Dr. Nuno Miguel Fernandes Mocinha.
 

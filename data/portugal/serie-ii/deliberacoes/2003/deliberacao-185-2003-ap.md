@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 185/2003 - AP. - Por deliberação de 14 de Novembro de 2002 
 
 Autorizada a concessão do horário acrescido de quarenta e duas horas semanais, por um período de dois meses, com início em 2 de Dezembro de 2002, aos seguintes enfermeiros do serviço de medicina mulheres:
 
-Ana Crisália Silva Fernandes.
+[nome].
 
-Carolina Maria Pereira Martinho.
+[nome].
 
-Isabel Cristina Barreira Gomes.
+[nome].
 
-Maria Graciosa Costa Ribeiro.
+[nome].
 
-Susana Isabel Batista Sousa Lobo.
+[nome].
 
 10 de Dezembro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

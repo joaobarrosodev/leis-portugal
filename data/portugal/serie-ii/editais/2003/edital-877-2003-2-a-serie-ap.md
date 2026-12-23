@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Edital n.º 877/2003 (2.ª série) - AP. - João Manuel Rocha da Silva, presiden
 
 Torna público, no uso da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e de acordo com o disposto no artigo 17.º, n.º 1, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, que a Assembleia Municipal de Serpa, na sessão de 29 de Setembro de 2003, sob proposta da Câmara Municipal, na reunião de 3 de Setembro de 2003, deliberou, por maioria dos membros em efectividade de funções, com cinco votos contra e duas abstenções, aprovar a declaração de utilidade pública da expropriação da parcela de terreno, localizada na zona poente de Serpa, necessária à realização das obras da Circular Interna de Serpa, 2.ª fase, e implantação do nó viário, cuja concretização está prevista no Plano Director Municipal de acordo com planta em anexo, onde se encontra assinalada a referida parcela a expropriar, em conformidade com o disposto nos artigos 10.º, 12.º e n.os 2 e 3 do artigo 14.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro.
 
-A parcela de terreno é desanexada do prédio rústico inscrito na matriz sob o artigo 101.º, secção E, freguesia de Santa Maria, descrito na Conservatória do Registo Predial de Serpa sob o n.º 742/130193, propriedade da Casa Agrícola Gavião Peixoto, Lda., com a área de, sensivelmente, 600 m2, de forma praticamente rectangular, dimensões à volta de 60 m de comprimento e 10 m de largura, é plana e está sobre-elevada em relação às ruas adjacentes (2 m a sul e 4 m a norte) e, de acordo com o Regulamento do Plano Director Municipal, está fora do perímetro que limita o Centro Histórico mas dentro do perímetro urbano, em área classificada como Espaço Urbano - Área Verde de Protecção.
+A parcela de terreno é desanexada do prédio rústico inscrito na matriz sob o artigo [número].º, secção E, freguesia de Santa Maria, descrito na Conservatória do Registo Predial de Serpa sob o n.º [número], propriedade da Casa Agrícola Gavião Peixoto, Lda., com a área de, sensivelmente, 600 m2, de forma praticamente rectangular, dimensões à volta de 60 m de comprimento e 10 m de largura, é plana e está sobre-elevada em relação às ruas adjacentes (2 m a sul e 4 m a norte) e, de acordo com o Regulamento do Plano Director Municipal, está fora do perímetro que limita o Centro Histórico mas dentro do perímetro urbano, em área classificada como Espaço Urbano - Área Verde de Protecção.
 
 Nos termos do artigo 15.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, atendendo a que se trata de uma obra de interesse público e, tendo em conta o plano de trabalhos aprovados, é atribuído o carácter de urgência à referida expropriação.
 

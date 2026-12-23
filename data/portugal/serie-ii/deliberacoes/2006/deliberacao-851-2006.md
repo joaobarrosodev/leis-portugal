@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 851/2006. - Pelo aviso n.º 8051/2005, publicado no Diário d
 
 "12 - O júri tem a seguinte composição:
 
-Presidente - Dr.ª Maria Cristina Pereira Andrade Monteiro, chefe de serviço de clínica geral do Centro de Saúde de Viseu 1.
+Presidente - Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde de Viseu 1.
 
 Vogais efectivos:
 
-1.º Dr.ª Maria da Encarnação Folhas Girão Coelho, chefe de serviço de clínica geral do Centro de Saúde de Cantanhede.
+1.º Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde de Cantanhede.
 
-2.º Dr. António Luís Castro Pereira, chefe de serviço de clíncia geral do Centro de Saúde de Arouca.
+2.º Dr. [nome], chefe de serviço de clíncia geral do Centro de Saúde de Arouca.
 
 Vogais suplentes:
 
-1.º Dr. António Augusto Barbosa Pires, chefe de serviço de clínica geral do Centro de Saúde da Guarda.
+1.º Dr. [nome], chefe de serviço de clínica geral do Centro de Saúde da Guarda.
 
-2.º Dr.ª Maria Ivone Pereira da Cruz, chefe de serviço de clínica geral do Centro de Saúde Dr. Gorjão Henriques.
+2.º Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde Dr. Gorjão Henriques.
 
 O 1.º vogal efectivo substitui o presidente nas suas ausências ou impedimentos."
 

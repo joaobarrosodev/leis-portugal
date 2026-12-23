@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Portaria n.º 1497/2000 (2.ª série)
 
-Portaria n.º 1497/2000 (2.ª série). - A necessidade de promover a aquisição de serviços de manutenção e apoio técnico do sistema "Nautos", instalado nas fragatas da classe "V. Gama", exige a celebração de um contrato com a Siemens, S. A., que dará origem a encargos orçamentais em mais de um ano económico.
+Portaria n.º 1497/2000 (2.ª série). - A necessidade de promover a aquisição de serviços de manutenção e apoio técnico do sistema "Nautos", instalado nas fragatas da classe "[nome]", exige a celebração de um contrato com a Siemens, S. A., que dará origem a encargos orçamentais em mais de um ano económico.
 
 Nestes termos, e em conformidade com o n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho:
 
 Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e das Finanças, o seguinte:
 
-1.º É autorizado o conselho administrativo da Direcção de Navios a celebrar contratos de aquisição de serviços, com vista à manutenção e apoio técnico do sistema "Nautos" instalado nas fragas da classe "V. Gama", até ao montante de 112 000 000$00, acrescido do IVA à taxa em vigor.
+1.º É autorizado o conselho administrativo da Direcção de Navios a celebrar contratos de aquisição de serviços, com vista à manutenção e apoio técnico do sistema "Nautos" instalado nas fragas da classe "[nome]", até ao montante de 112 000 000$00, acrescido do IVA à taxa em vigor.
 
 2.º Os encargos orçamentais resultantes da assinatura dos contratos a que se refere o número anterior não poderão exceder, em cada ano, as seguintes importâncias:
 

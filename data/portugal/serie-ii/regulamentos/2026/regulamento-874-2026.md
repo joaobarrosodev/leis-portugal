@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -251,7 +253,7 @@ b) Classe energética A ou A+.
 
 4 - No caso de intervenções em caixas de estore, as soluções a instalar devem ter um valor de Rw igual ou superior a 40 dB, evidenciado na respetiva ficha técnica de produto, quando aplicável.
 
-5 - As soluções utilizadas no reforço do isolamento de coberturas e fachadas devem ter um coeficiente de condutibilidade térmica inferior a 0,065W/(m.ºC), evidenciado na respetiva ficha técnica de produto ou, no caso de Sistemas External Thermal Insulation Composite System (ETICS), devem apresentar a respetiva Avaliação Técnica Europeia (ETA) ou, quando disponível, a etiqueta CLASSE+ Isolamentos.
+5 - As soluções utilizadas no reforço do isolamento de coberturas e fachadas devem ter um coeficiente de condutibilidade térmica inferior a 0,065W/(m.ºC), evidenciado na respetiva ficha técnica de produto ou, no caso de Sistemas [nome] System (ETICS), devem apresentar a respetiva Avaliação Técnica Europeia (ETA) ou, quando disponível, a etiqueta CLASSE+ Isolamentos.
 
 6 - Os instaladores e, sempre que possível, os fabricantes ou fornecedores das soluções apoiadas, quer sejam empresas societárias, quer sejam técnicos em nome individual, devem ser titulares de alvará ou certificado de empreiteiro de obras, declaração ou outro documento aplicável que os habilite e legitime legalmente a proceder à intervenção em causa, devendo igualmente estar inscritos no Portal casA+ (https://portalcasamais.pt/) e, no caso da tipologia de intervenção consistente na substituição ou reforço de janelas e caixilharias, também no portal CLASSE+ (www.classemais.pt).
 
@@ -529,9 +531,9 @@ Av Antero de Quental, Bairro da Chepsi, Póvoa de Santa Iria
 
 Av Casal da Serra, Casal da Serra, Póvoa de Santa Iria
 
-Av D Vicente Afonso Valente, Póvoa de Santa Iria
+Av D [nome], Póvoa de Santa Iria
 
-Av D Vicente Afonso Valente, Quinta da Piedade - 1.ª Fase, Póvoa de Santa Iria
+Av D [nome], Quinta da Piedade - 1.ª Fase, Póvoa de Santa Iria
 
 Av Eduardo Veiga Araújo, Bairro dos Quintais, Póvoa de Santa Iria
 
@@ -557,13 +559,13 @@ EN 10, Póvoa de Santa Iria
 
 EN 10, Beco, Póvoa de Santa Iria
 
-EN 10, Grupo Amélia, Póvoa de Santa Iria
+EN 10, Grupo [nome], Póvoa de Santa Iria
 
-EN 10, Grupo Ana Maria, Póvoa de Santa Iria
+EN 10, Grupo [nome], Póvoa de Santa Iria
 
-EN 10, Grupo Maria Amélia, Póvoa de Santa Iria
+EN 10, Grupo [nome], Póvoa de Santa Iria
 
-EN 10, Grupo Maria de Lurdes, Póvoa de Santa Iria
+EN 10, Grupo [nome], Póvoa de Santa Iria
 
 EN 10, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -581,9 +583,9 @@ Lg MFA, 1.ª fase, Forte da Casa
 
 Lg Paz, 2.ª fase, Forte Da Casa
 
-Lg Ribeiro Santos, Bairro das Bragadas, Póvoa de Santa Iria
+[nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-Pc Arquimedes Silva Santos, Quinta da Piedade, Póvoa de Santa Iria
+[nome], Quinta da Piedade, Póvoa de Santa Iria
 
 Pc dos Lagares, Bairro Pretas do Morgado, Póvoa de Santa Iria
 
@@ -591,51 +593,51 @@ Pc Eça de Queirós, 2.ª Fase, Forte da Casa
 
 Pc Flores, 2.ª Fase, Forte da Casa
 
-Pc José António Veríssimo, Quinta da Piedade, Póvoa de Santa Iria
+[nome], Quinta da Piedade, Póvoa de Santa Iria
 
-Pct Alfredo Ferreira da Cunha, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Amélia Rey Colaço, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Aníbal Faustino, Póvoa de Santa Iria, Póvoa de Santa Iria
+Pct [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Pct Aquilino Ribeiro, Caniços, Póvoa de Santa Iria
 
-Pct Ary dos Santos, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Bernardo da Costa Macedo, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
 Pct Caniços, Caniços, Póvoa de Santa Iria
 
 Pct dos Autarcas, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Fernando Namora, Bairro da Chepsi, Póvoa de Santa Iria
+Pct [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
-Pct Francisco Ferreira da Silva, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Gen Norton de Matos, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-Pct Ivone Silva, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct João Villaret, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct José Fontana, Bairro da Chepsi, Póvoa de Santa Iria
+Pct [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
-Pct Laura Alves, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Manuel Martins Duarte, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
 Pct Olival, 2.ª Fase, Forte da Casa
 
-Pct Oliveira Martins, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-Pct Poetas da Póvoa, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+Pct [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
-Pct Ramalho Ortigão, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 Pct Sacadura Cabral, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-Qta Anabique, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R 1 de Dezembro, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -651,19 +653,19 @@ R 28 de Setembro, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R 5 de Outubro, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Abel Manta, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R Actor António Silva, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Adriano Correia de Oliveira, Forte da Casa, Forte da Casa
+R [nome], Forte da Casa, Forte da Casa
 
-R Afonso de Albuquerque, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Alberto Sanches de Castro, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
-R Alcino de Oliveira e Silva, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Alm Cândido dos Reis, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Alm Gago Coutinho, Quinta da Piedade, Póvoa de Santa Iria
 
@@ -671,41 +673,41 @@ R Almeida Garrett, Bairro das Bragadas, Póvoa de Santa Iria
 
 R Almeida Garrett, Bragadas Grandes, Póvoa de Santa Iria
 
-R Almirante Reis, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Álvaro Guerra, Bragadas Grandes, Póvoa de Santa Iria
+R [nome], Bragadas Grandes, Póvoa de Santa Iria
 
-R Alves Redol, 1.ª Fase, Forte da Casa
+R [nome], 1.ª Fase, Forte da Casa
 
-R Alves Redol, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Alves Redol, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Alviela, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R Amália Rodrigues, Morgado Santo António Bolonha, Póvoa de Santa Iria
+R [nome], [nome], Póvoa de Santa Iria
 
-R Amália Rodrigues, Urbanização Colina do Tejo, Forte da Casa
+R [nome], Urbanização Colina do Tejo, Forte da Casa
 
-R Amílcar Cabral, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-R António Aleixo, Caniços, Póvoa de Santa Iria
+R [nome], Caniços, Póvoa de Santa Iria
 
-R António França Borges, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R António Gonçalves Correia, Urbanização Solar das Marinhas, Póvoa de Santa Iria
+R [nome], Urbanização Solar das Marinhas, Póvoa de Santa Iria
 
-R António Sérgio, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
-R Ator António Silva, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Augusto Toscano Batalha, Bairro da Chepsi, Póvoa de Santa Iria
+R [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
-R Baptista Pereira, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria
 
-R Baptista Pereira, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
-R Baptista Pereira, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
 R Bélgica, Bairro Soda Póvoa, Forte da Casa
 
@@ -717,17 +719,17 @@ R Caniços, 2.ª Fase, Forte da Casa
 
 R Capitães de Abril, Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Carlos Marques, Bairro Pretas Do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas Do Morgado, Póvoa de Santa Iria
 
-R Catarina Eufémia, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Cesária Évora, Quinta da Piedade, Póvoa de Santa Iria
 
-R Che Guevara, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Comércio, Bairro dos Quintais, Póvoa de Santa Iria
 
-R D Dinis, Bairro Soda Póvoa, Forte da Casa
+R D [nome], Bairro Soda Póvoa, Forte da Casa
 
 R D Nuno Álvares Pereira, Bairro das Bragadas, Póvoa de Santa Iria
 
@@ -747,67 +749,67 @@ R do Regueirão do Adrião, Bairro Pretas do Morgado, Póvoa de Santa Iria
 
 R Dr Francisco Sá Carneiro, Urbanização Tágides Parque, Póvoa de Santa Iria
 
-R Dr Miguel Bombarda, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Dr [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Eça de Queirós, Bairro da Bolonha, Póvoa de Santa Iria
 
-R Eduardo Veiga de Araújo Júnior, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Eduardo Veiga de Araújo Júnior, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-R Eng Afonso Morgenstern, Quinta da Piedade, Póvoa de Santa Iria
+R Eng [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-R Ester de Bettencourt Duarte, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Estevão Bessa, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
 R Fernando Pessoa, 2.ª Fase, Forte da Casa
 
 R Fernando Pessoa, Caniços, Póvoa de Santa Iria
 
-R Ferreira de Castro, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
 R Flores, Bairro das Bragadas, Póvoa de Santa Iria
 
-R Francisco Pereira Júnior, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
 R Grémio, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Guerra Junqueiro, Bairro Da Bolonha, Póvoa de Santa Iria
 
-R João da Silva Vitoriano, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R João Lopes, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R João Villaret, Bairro Soda Póvoa, Forte da Casa
+R [nome], Bairro Soda Póvoa, Forte da Casa
 
-R Joaquim Correia Bessa, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R José Afonso, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-R Jose António Veríssimo, Forte da Casa, Forte da Casa
+R [nome], Forte da Casa, Forte da Casa
 
-R José Cardoso Pires, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R José Gomes da Silva, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R José Isidro dos Santos, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R José Maria Duarte, Casal da Serra, Póvoa de Santa Iria
+R [nome], Casal da Serra, Póvoa de Santa Iria
 
-R José Nogueira Vaz, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Jose Régio, Urbanização 1° Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1° Fase [nome], Póvoa de Santa Iria
 
-R José Saramago, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Júlio Dinis, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria
 
 R Juventude, Bairro da Bolonha, Póvoa de Santa Iria
 
-R Karl Marx, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-R Laura Alves, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
 R Lezírias, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -819,27 +821,27 @@ R Luís de Camões, Bairro das Bragadas, Póvoa de Santa Iria
 
 R Luís de Camões, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Luís Sá, Urbanização Tágides Parque, Póvoa de Santa Iria
+R [nome], Urbanização Tágides Parque, Póvoa de Santa Iria
 
 R Lusíadas, Bairro da Bolonha, Póvoa de Santa Iria
 
 R Lusíadas, Forte da Casa, Forte da Casa
 
-R Manuel Infante, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R Maria Carlota de Oliveira, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
 R Marinheiros, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Miguel Torga, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Morgado da Póvoa, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Mq de Pombal, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Natércia Freire, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria
 
-R Natércia Freire, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
 R Nsa Sr.ª da Sebonha, Urbanização Tágides Parque, Póvoa de Santa Iria
 
@@ -849,11 +851,11 @@ R Olival, 2.ª Fase, Forte da Casa
 
 R Olival, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Olívia de Morais, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Padre Manuel Duarte, Quinta da Piedade 1.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Padre Manuel Duarte, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Poço, Bairro dos Quintais, Póvoa de Santa Iria
 
@@ -863,19 +865,19 @@ R Prof Dr Egas Moniz, Bairro da Bolonha, Póvoa de Santa Iria
 
 R Prof Egas Moniz, 2.ª Fase, Forte da Casa
 
-R Prof Maria Helena, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Prof [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Prof Maria Luisa Lucena, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Prof [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Prof Vitor Manuel Morais, Quinta da Piedade, Póvoa de Santa Iria
+R Prof [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Quinta da Fervença, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Quinta da Piedade, Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Ramada Curto, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-R Raúl Alves, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Regueirão do Adrião, Bairro Pretas do Morgado, Póvoa de Santa Iria
 
@@ -883,33 +885,33 @@ R Sacadura Cabral, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Salgueiro Maia, Bairro do Casal Da Serra, Póvoa de Santa Iria
 
-R Salvador Allende, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Santo António da Bolonha, Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Soda Póvoa, Bairro Soda Póvoa, Forte da Casa
+R [nome], Bairro Soda Póvoa, Forte da Casa
 
-R Soeiro Pereira Gomes, Caniços, Póvoa de Santa Iria
+R [nome], Caniços, Póvoa de Santa Iria
 
-R St.º António da Bolonha, Urbanização Casal da Serra, Póvoa de Santa Iria
+R St.º [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
 R Tejo, Quinta da Piedade, Póvoa de Santa Iria
 
 R Telhal, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Tiago da Silva Santos, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Urbano Tavares Rodrigues, Bairro do Casal da Serra, Póvoa de Santa Iria
+R Urbano [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
 R Vasco da Gama, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Vitorino Nemésio, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-R Vitorino Nemésio, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Vladimir Ilitch Lenine, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-Tv Carvalho Araújo, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv da Igreja, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -917,9 +919,9 @@ Tv Escola, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv Igreja, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-Tv Luís De Camões, Bairro dos Quintais, Póvoa de Santa Iria
+[nome], Bairro dos Quintais, Póvoa de Santa Iria
 
-Tv Marquês de Abrantes, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv Mercado, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -931,21 +933,21 @@ Arruamentos - Vialonga
 
 Av Carlos Arrojado, Quinta da Maranhota, Cabo de Vialonga, Vialonga
 
-Bc Baeta, Cabo de Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga
 
 Bc Casal do Mau, Cabo de Vialonga, Vialonga
 
-Bc Catarina, Vialonga
+[nome], Vialonga
 
 Bc da Estudantina, Vialonga
 
-Bc Machado, Boca da Lapa, Vialonga
+[nome], Boca da Lapa, Vialonga
 
 Cc Moira, Cabo de Vialonga, Vialonga
 
 Estr da Alfarrobeira, Cabo de Vialonga, Vialonga
 
-Estr Quinta do Buraco, Cabo de Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga
 
 Lg do Convento, Vialonga
 
@@ -953,17 +955,17 @@ Lg Fonte, Boca da Lapa, Vialonga
 
 Lg Largo do Convento, Vialonga
 
-Pc Maria Lamas, Urbanização Casal da Aboboreira, Vialonga
+[nome], Urbanização Casal da Aboboreira, Vialonga
 
 Pct da Escola, Urbanização Quinta D. Cândida, Vialonga
 
 Pct de Moçambique, Bairro Nascente, Cabo de Vialonga
 
-Pct do Miradouro do Casal do Freixo, Casal do Freixo, Vialonga
+Pct do [nome], Casal do Freixo, Vialonga
 
-Pct José Gil Ormonde Coelho, Cabo de Vialonga, Vialonga
+Pct [nome], Cabo de Vialonga, Vialonga
 
-Pto Gonçalves, Cabo de Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga
 
 R 1 de Abril, Gentil, Vialonga
 
@@ -981,9 +983,9 @@ R 25 de Abril, Gentil, Cabo de Vialonga
 
 R Aboboreira, Vialonga
 
-R Alexandre Herculano, Casal do Freixo, Vialonga
+R [nome], Casal do Freixo, Vialonga
 
-R António Sequinho Mocho, Vialonga
+R [nome], Vialonga
 
 R Bairro Nascente, Bairro Nascente, Cabo de Vialonga
 
@@ -991,17 +993,17 @@ R Branca, Casal do Freixo, Vialonga
 
 R Calouste Gulbenkian, Cabo de Vialonga
 
-R Carlos Alberto Fernandes Braga, Cabo de Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga
 
-R Carlos Arrojado, Cabo de Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga
 
 R Combatentes da Grande Guerra, Vialonga
 
 R Convento de Nossa Sr.ª dos Poderes, Urbanização Quinta de Troia, Vialonga
 
-R D. Brites Castelo Branco, Urbanização Quinta de Troia, Vialonga
+R [nome], Urbanização Quinta de Troia, Vialonga
 
-R D. Pedro V, Bairro Nascente, Cabo de Vialonga
+R [nome] V, Bairro Nascente, Cabo de Vialonga
 
 R da Aboboreira, Vialonga
 
@@ -1009,7 +1011,7 @@ R da Guiné, Bairro Nascente, Cabo de Vialonga
 
 R da Hortinha, Casal do Freixo, Vialonga
 
-R Damião de Góis, Vialonga
+R [nome], Vialonga
 
 R de Angola, Bairro Nascente, Cabo de Vialonga
 
@@ -1023,31 +1025,31 @@ R do Olival Santo, Cabo de Vialonga, Vialonga
 
 R do Pinguinhas, Boca da Lapa, Vialonga
 
-R Fernando Farinha Urbanização, Olival da Porta, Cabo de Vialonga
+R [nome], Olival da Porta, Cabo de Vialonga
 
 R Gentil, Urbanização do Gentil, Cabo de Vialonga
 
-R Infante D. Pedro, Cabo de Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga
 
-R João de Deus, Vialonga
+R [nome], Vialonga
 
-R João de Deus, Gentil, Vialonga
+R [nome], Gentil, Vialonga
 
-R José Dias Coelho, Cabo de Vialonga
+R [nome], Cabo de Vialonga
 
-R Luís Sá, Urbanização do Gentil, Cabo de Vialonga
+R [nome], Urbanização do Gentil, Cabo de Vialonga
 
-R Luís Sá, Urbanização do Gentil, Cabo de Vialonga
+R [nome], Urbanização do Gentil, Cabo de Vialonga
 
-R Manuel Inácio Braga, Cabo de Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga
 
-R Maria do Rosário, Olival Santo, Cabo de Vialonga
+R [nome], Olival Santo, Cabo de Vialonga
 
-R Maria Helena Nunes Moreira, Urbanização Quinta D. Cândida, Vialonga
+R [nome], Urbanização Quinta D. Cândida, Vialonga
 
-R Miguel Serrano, Olival Santo, Cabo de Vialonga
+R [nome], Olival Santo, Cabo de Vialonga
 
-R Miguel Torga, Quinta da Maranhota, Cabo de Vialonga, Vialonga
+R [nome], Quinta da Maranhota, Cabo de Vialonga, Vialonga
 
 R Miradouro da Serra, Casal do Freixo, Vialonga
 
@@ -1065,11 +1067,11 @@ R Salgueiro Maia, Urbanização da Maranhota, Cabo de Vialonga
 
 R São Jorge, Cabo de Vialonga
 
-R Sidónio Pais, Casal do Freixo, Vialonga
+R [nome], Casal do Freixo, Vialonga
 
-R Tito Morais, Urbanização do Gentil, Cabo de Vialonga
+R [nome], Urbanização do Gentil, Cabo de Vialonga
 
-R Varela Silva, Bairro Nascente, Cabo de Vialonga
+R [nome], Bairro Nascente, Cabo de Vialonga
 
 R Vasco da Gama, Casal do Freixo, Vialonga
 
@@ -1081,11 +1083,11 @@ Tv do Sequinho, Vialonga
 
 Tv Freiras, Vialonga
 
-Tv Machado, Cabo de Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga
 
 Tv S. Maria, Vialonga
 
-Vl Lucas, Cabo de Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga
 
 Programa Menos Ruído - Níveis de Ruído Ln Igual ou Superior a 45 dB(A)
 
@@ -1099,23 +1101,23 @@ Csl Orfãos, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
 Escnh Jardim, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
-R Alberto Costa Pereira, Areias, Alverca do Ribatejo, Alverca do Ribatejo
+R [nome], Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
-R Alípio dos Santos, Areias, Alverca do Ribatejo, Alverca do Ribatejo
+R [nome], Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
 R da Colina das Areias, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
-R Dr. José Feria Theotonio, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
+R Dr. [nome], A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
-R Francisco dos Santos, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
+R [nome], A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
 R Heróis de Portugal, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
 R Jardim, Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
-R José Rafael Pinto, Areias, Alverca do Ribatejo, Alverca do Ribatejo
+R [nome], Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
-R José Theotonio Féria, A-dos-Potes, Alverca do Ribatejo
+R [nome], A-dos-Potes, Alverca do Ribatejo
 
 R Lages, Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
@@ -1127,13 +1129,13 @@ R Rio Seco, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
 R Rio Seco, Pinhal das Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
-R Salvador de Almeida Santos, Areias, Alverca do Ribatejo, Alverca do Ribatejo
+R [nome], Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
-Tv Custódio José Bispa, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
+[nome], A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
 Tv Jardim, A-dos-Potes, Alverca do Ribatejo, Alverca do Ribatejo
 
-Tv João Vale, Areias, Alverca do Ribatejo, Alverca do Ribatejo
+[nome], Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
 Tv Parque Infantil, Areias, Alverca do Ribatejo, Alverca do Ribatejo
 
@@ -1177,13 +1179,13 @@ En 10, Póvoa de Santa Iria
 
 En 10, Beco, Póvoa de Santa Iria
 
-En 10, Grupo Amélia, Póvoa de Santa Iria
+En 10, Grupo [nome], Póvoa de Santa Iria
 
-En 10, Grupo Ana Maria, Póvoa de Santa Iria
+En 10, Grupo [nome], Póvoa de Santa Iria
 
-En 10, Grupo Maria Amélia, Póvoa de Santa Iria
+En 10, Grupo [nome], Póvoa de Santa Iria
 
-En 10, Grupo Maria de Lurdes, Póvoa de Santa Iria
+En 10, Grupo [nome], Póvoa de Santa Iria
 
 En 10, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1201,19 +1203,19 @@ Lg Estação, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Lg Forte da Casa, 1.ª Fase, Forte da Casa
 
-Lg Luís De Camões, 1.ª Fase, Forte da Casa
+[nome], 1.ª Fase, Forte da Casa
 
 Lg MFA, 1.ª Fase, Forte da Casa
 
 Lg Paz, 2.ª Fase, Forte da Casa
 
-Lg Ribeiro Santos, Bairro das Bragadas, Póvoa de Santa Iria
+[nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 Lg Sagrado Coração de Jesus, 1.ª Fase, Forte da Casa
 
 Pc 5 de Outubro, 1.ª Fase, Forte da Casa
 
-Pc Arquimedes Silva Santos, Quinta da Piedade, Póvoa de Santa Iria
+[nome], Quinta da Piedade, Póvoa de Santa Iria
 
 Pc dos Lagares, Bairro Pretas do Morgado, Póvoa de Santa Iria
 
@@ -1221,73 +1223,73 @@ Pc Eça de Queirós, 2.ª Fase, Forte da Casa
 
 Pc Flores, 2.ª Fase, Forte da Casa
 
-Pc José António Veríssimo, Quinta da Piedade, Póvoa de Santa Iria
+[nome], Quinta da Piedade, Póvoa de Santa Iria
 
 Pct 1 de Maio, 1.ª Fase, Forte da Casa
 
 Pct 25 de Abril, 1.ª Fase, Forte da Casa
 
-Pct Alexandre Herculano, Terras da Pastoria, Forte da Casa
+Pct [nome], Terras da Pastoria, Forte da Casa
 
 Pct Alfarrobeira, Casal do Pocinho, Forte da Casa
 
-Pct Alfredo Ferreira da Cunha, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Amélia Rey Colaço, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Aníbal Faustino, Póvoa de Santa Iria, Póvoa de Santa Iria
+Pct [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Pct Aquilino Ribeiro, Caniços, Póvoa de Santa Iria
 
 Pct Aquilino Ribeiro, Terras da Pastoria, Forte da Casa
 
-Pct Ary dos Santos, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Bernardo da Costa Macedo, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
 Pct Caniços, Caniços, Póvoa de Santa Iria
 
 Pct dos Autarcas, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Dr António Macedo, Terras da Pastoria, Forte da Casa
+Pct Dr [nome], Terras da Pastoria, Forte da Casa
 
-Pct Fernando Namora, Bairro da Chepsi, Póvoa de Santa Iria
+Pct [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
 Pct Forte, 1.ª Fase, Forte da Casa
 
-Pct Francisco Ferreira da Silva, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-Pct Gen Norton de Matos, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-Pct Ivone Silva, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct João Villaret, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct José Cardoso Pires, Olival dos Currais, Forte da Casa
+Pct [nome], Olival dos Currais, Forte da Casa
 
-Pct José Fontana, Bairro da Chepsi, Póvoa de Santa Iria
+Pct [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
-Pct Laura Alves, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-Pct Manuel da Fonseca, Terras da Pastoria, Forte da Casa
+Pct [nome], Terras da Pastoria, Forte da Casa
 
-Pct Manuel Martins Duarte, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
 Pct Olival, 2.ª Fase, Forte da Casa
 
-Pct Oliveira Martins, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-Pct Palmira Bastos, Olival dos Currais, Forte da Casa
+Pct [nome], Olival dos Currais, Forte da Casa
 
-Pct Poetas da Póvoa, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+Pct [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
-Pct Ramalho Ortigão, Quinta da Piedade, Póvoa de Santa Iria
+Pct [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 Pct Sacadura Cabral, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-Pct Zeca Afonso, Terras da Pastoria, Forte da Casa
+Pct [nome], Terras da Pastoria, Forte da Casa
 
-Qta Anabique, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R 1 de Dezembro, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1311,69 +1313,69 @@ R 31 de Janeiro, 1.ª Fase, Forte da Casa
 
 R 5 de Outubro, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Abel Manta, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R Actor António Silva, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Adriano Correia de Oliveira, Forte da Casa, Forte da Casa
+R [nome], Forte da Casa, Forte da Casa
 
-R Afonso de Albuquerque, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Alberto Sanches de Castro, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
-R Alcino de Oliveira e Silva, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Alm Cândido dos Reis, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Alm Gago Coutinho, Quinta da Piedade, Póvoa de Santa Iria
 
 R Almeida Garrett, Bairro das Bragadas, Póvoa de Santa Iria
 
-R Almirante Reis, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Álvaro Guerra, Bragadas Grandes, Póvoa de Santa Iria
+R [nome], Bragadas Grandes, Póvoa de Santa Iria
 
-R Álvaro Guerra, Terras da Pastoria, Forte da Casa
+R [nome], Terras da Pastoria, Forte da Casa
 
-R Alves Redol, 1.ª Fase, Forte da Casa
+R [nome], 1.ª Fase, Forte da Casa
 
-R Alves Redol, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Alves Redol, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Alviela, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R Amália Rodrigues, Morgado Santo António Bolonha, Póvoa de Santa Iria
+R [nome], [nome], Póvoa de Santa Iria
 
-R Amália Rodrigues, Urbanização Colina do Tejo, Forte da Casa
+R [nome], Urbanização Colina do Tejo, Forte da Casa
 
-R Amílcar Cabral, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Antero de Quental, 2.ª Fase, Forte da Casa
 
-R António Aleixo, Caniços, Póvoa de Santa Iria
+R [nome], Caniços, Póvoa de Santa Iria
 
-R António Aleixo, Olival dos Currais, Forte da Casa
+R [nome], Olival dos Currais, Forte da Casa
 
-R António França Borges, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R António Gedeão, Olival dos Currais, Forte da Casa
+R [nome], Olival dos Currais, Forte da Casa
 
-R António Gonçalves Correia, Urbanização Solar das Marinhas, Póvoa de Santa Iria
+R [nome], Urbanização Solar das Marinhas, Póvoa de Santa Iria
 
-R António Sérgio, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
 R Aquilino Ribeiro, Terra da Pastoria, Forte da Casa
 
-R Arlindo Vicente, Terras da Pastoria, Forte da Casa
+R [nome], Terras da Pastoria, Forte da Casa
 
-R Ator António Silva, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
-R Augusto Toscano Batalha, Bairro da Chepsi, Póvoa de Santa Iria
+R [nome], Bairro da Chepsi, Póvoa de Santa Iria
 
-R Baptista Pereira, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
-R Baptista Pereira, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
 R Bélgica, Bairro Soda Póvoa, Forte da Casa
 
@@ -1387,25 +1389,25 @@ R Caniços, 2.ª Fase, Forte da Casa
 
 R Capitães de Abril, Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Capitão Salgueiro Maia, Terras da Pastoria, Forte da Casa
+R Capitão [nome], Terras da Pastoria, Forte da Casa
 
-R Carlos Arrojado, Casal do Pocinho, Forte da Casa
+R [nome], Casal do Pocinho, Forte da Casa
 
-R Carlos Marques, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
 R Casal do Pocinho, Casal do Pocinho, Forte da Casa
 
-R Catarina Eufémia, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Cesária Évora, Quinta da Piedade, Póvoa de Santa Iria
 
-R Che Guevara, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Combatentes, 1.ª Fase, Forte da Casa
 
 R Comércio, Bairro dos Quintais, Póvoa de Santa Iria
 
-R D. Dinis, Bairro Soda Póvoa, Forte da Casa
+R [nome], Bairro Soda Póvoa, Forte da Casa
 
 R D. Nuno Álvares Pereira, Bairro das Bragadas, Póvoa de Santa Iria
 
@@ -1429,29 +1431,29 @@ R Dr Francisco Sá Carneiro, Terras da Pastoria, Forte da Casa
 
 R Dr Francisco Sá Carneiro, Urbanização Tágides Parque, Póvoa de Santa Iria
 
-R Dr Magalhães Godinho, Terras da Pastoria, Forte da Casa
+R Dr [nome], Terras da Pastoria, Forte da Casa
 
-R Dr Miguel Bombarda, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Dr [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Dr Sousa Martins, Terras da Pastoria, Forte da Casa
+R Dr [nome], Terras da Pastoria, Forte da Casa
 
 R Eça de Queirós, Bairro da Bolonha, Póvoa de Santa Iria
 
-R Eduardo Veiga de Araújo Júnior, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Eng Afonso Morgenstern, Quinta da Piedade, Póvoa de Santa Iria
+R Eng [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Escola, 1.ª Fase, Forte da Casa
 
-R Ester de Bettencourt Duarte, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Estevão Bessa, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
 R Fernando Pessoa, 2.ª Fase, Forte da Casa
 
 R Fernando Pessoa, Caniços, Póvoa de Santa Iria
 
-R Ferreira de Castro, Bairro da Bolonha, Póvoa de Santa Iria
+R [nome], Bairro da Bolonha, Póvoa de Santa Iria
 
 R Florbela Espanca, 2.ª Fase, Forte da Casa
 
@@ -1459,9 +1461,9 @@ R Flores, Bairro das Bragadas, Póvoa de Santa Iria
 
 R Forte da Abrunheira, Olival dos Currais, Forte da Casa
 
-R Francisco Pereira Júnior, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
-R Gen Humberto Delgado, 1.ª Fase, Forte da Casa
+R [nome], 1.ª Fase, Forte da Casa
 
 R Grémio, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1469,39 +1471,39 @@ R Guerra Junqueiro, Bairro da Bolonha, Póvoa de Santa Iria
 
 R Igreja, Terras da Pastoria, Forte da Casa
 
-R João da Silva Vitoriano, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
 
-R João Lopes, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R João Villaret, Bairro Soda Póvoa, Forte da Casa
+R [nome], Bairro Soda Póvoa, Forte da Casa
 
-R Joaquim Correia Bessa, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Joaquim Jose Bernardino Mira, Casal do Pocinho, Forte da Casa
+R [nome], Casal do Pocinho, Forte da Casa
 
-R José Afonso, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
-R José António Veríssimo, Forte da Casa, Forte da Casa
+R [nome], Forte da Casa, Forte da Casa
 
-R José Cardoso Pires, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R José Gomes da Silva, Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta da Piedade - 2.ª Fase, Póvoa de Santa Iria
 
-R José Isidro dos Santos, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R José Maria Duarte, Casal da Serra, Póvoa de Santa Iria
+R [nome], Casal da Serra, Póvoa de Santa Iria
 
-R Jose Régio, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
-R José Saramago, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Júlio Dinis, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria
 
 R Juventude, Bairro da Bolonha, Póvoa de Santa Iria
 
-R Karl Marx, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-R Laura Alves, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
 R Lezírias, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1515,27 +1517,27 @@ R Luís de Camões, Bairro das Bragadas, Póvoa de Santa Iria
 
 R Luís de Camões, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Luís Sá, Urbanização Tágides Parque, Póvoa de Santa Iria
+R [nome], Urbanização Tágides Parque, Póvoa de Santa Iria
 
 R Lusíadas, Bairro da Bolonha, Póvoa de Santa Iria
 
 R Lusíadas, Forte da Casa, Forte da Casa
 
-R Manuel Infante, Bairro Pretas do Morgado, Póvoa de Santa Iria
+R [nome], Bairro Pretas do Morgado, Póvoa de Santa Iria
 
-R Maria Carlota de Oliveira, Urbanização Casal da Serra, Póvoa de Santa Iria
+R [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
 R Marinheiros, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Mártires da Guerra Colonial, Terras da Pastoria, Forte da Casa
+R [nome], Terras da Pastoria, Forte da Casa
 
-R Miguel Torga, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Morgado da Póvoa, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Mq de Pombal, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Natércia Freire, Urbanização 1.ª Fase Morgado Santo António, Póvoa de Santa Iria
+R [nome], Urbanização 1.ª Fase [nome], Póvoa de Santa Iria
 
 R Nsa Srª da Sebonha, Urbanização Tágides Parque, Póvoa de Santa Iria
 
@@ -1545,13 +1547,13 @@ R Olival, 2.ª Fase, Forte da Casa
 
 R Olival, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Olívia de Morais, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Padre Américo, 2.ª Fase, Forte da Casa
+R [nome], 2.ª Fase, Forte da Casa
 
-R Padre José Rota, Bairro do PER, Forte da Casa
+R [nome], Bairro do PER, Forte da Casa
 
-R Padre Manuel Duarte, Quinta da Piedade, Póvoa de Santa Iria
+R [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Poço, Bairro dos Quintais, Póvoa de Santa Iria
 
@@ -1561,19 +1563,19 @@ R Prof Dr Egas Moniz, Bairro da Bolonha, Póvoa de Santa Iria
 
 R Prof Egas Moniz, 2.ª Fase, Forte da Casa
 
-R Prof Maria Helena, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Prof [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Prof Maria Luísa Lucena, Póvoa de Santa Iria, Póvoa de Santa Iria
+R Prof [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Prof Vítor Manuel Morais, Quinta da Piedade, Póvoa de Santa Iria
+R Prof [nome], Quinta da Piedade, Póvoa de Santa Iria
 
 R Quinta da Fervença, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Quinta da Piedade, Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Ramada Curto, Quinta Da Piedade, Póvoa De Santa Iria
+R [nome], Quinta Da Piedade, Póvoa De Santa Iria
 
-R Raúl Alves, Póvoa de Santa Iria, Póvoa de Santa Iria
+R [nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Regueirão do Adrião, Bairro Pretas do Morgado, Póvoa de Santa Iria
 
@@ -1585,35 +1587,35 @@ R Sacadura Cabral, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 R Salgueiro Maia, Bairro do Casal Da Serra, Póvoa de Santa Iria
 
-R Salvador Allende, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
 R Santo António da Bolonha, Urbanização Casal da Serra, Póvoa de Santa Iria
 
-R Soda Póvoa, Bairro Soda Póvoa, Forte da Casa
+R [nome], Bairro Soda Póvoa, Forte da Casa
 
-R Soeiro Pereira Gomes, Caniços, Póvoa de Santa Iria
+R [nome], Caniços, Póvoa de Santa Iria
 
-R St.º António da Bolonha, Urbanização Casal da Serra, Póvoa de Santa Iria
+R St.º [nome], Urbanização Casal da Serra, Póvoa de Santa Iria
 
 R Tejo, Quinta da Piedade, Póvoa de Santa Iria
 
 R Telhal, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Tiago da Silva Santos, Quinta da Piedade 2.ª Fase, Póvoa de Santa Iria
+R [nome], Quinta [morada].ª Fase, Póvoa de Santa Iria
 
 R Timor Leste, Casal do Pocinho, Forte da Casa
 
-R Urbano Tavares Rodrigues, Bairro do Casal da Serra, Póvoa de Santa Iria
+R Urbano [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
 R Vasco da Gama, Póvoa de Santa Iria, Póvoa de Santa Iria
 
-R Vitorino Nemésio, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-R Vitorino Nemésio, Bairro do Casal da Serra, Póvoa de Santa Iria
+R [nome], Bairro do Casal da Serra, Póvoa de Santa Iria
 
-R Vladimir Ilitch Lenine, Bairro das Bragadas, Póvoa de Santa Iria
+R [nome], Bairro das Bragadas, Póvoa de Santa Iria
 
-Tv Carvalho Araújo, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv da Igreja, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1623,7 +1625,7 @@ Tv Igreja, Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv Luís de Camões, Bairro dos Quintais, Póvoa de Santa Iria
 
-Tv Marquês de Abrantes, Póvoa de Santa Iria, Póvoa de Santa Iria
+[nome], Póvoa de Santa Iria, Póvoa de Santa Iria
 
 Tv Mercado, Póvoa de Santa Iria, Póvoa de Santa Iria
 
@@ -1637,11 +1639,11 @@ Arruamentos - Vialonga
 
 Av Carlos Arrojado, Quinta da Maranhota, Cabo de Vialonga, Vialonga, Vialonga
 
-Bc Baeta, Cabo de Vialonga, Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga, Vialonga
 
 Bc Casal do Mau, Cabo de Vialonga, Vialonga, Vialonga
 
-Bc Catarina, Vialonga, Vialonga
+[nome], Vialonga, Vialonga
 
 Bc da Estudantina, A, Vialonga, Vialonga
 
@@ -1651,7 +1653,7 @@ Bc do Grilo, Vialonga, Vialonga
 
 Bc dos Ferreiros, Vialonga, Vialonga
 
-Bc Machado, Boca da Lapa, Vialonga, Vialonga
+[nome], Boca da Lapa, Vialonga, Vialonga
 
 Cc Fonte do Vale, Vialonga, Vialonga
 
@@ -1661,7 +1663,7 @@ Csl da Ribeirinha, Cabo de Vialonga, Vialonga, Vialonga
 
 Estr da Alfarrobeira, Cabo de Vialonga, Vialonga, Vialonga
 
-Estr Quinta do Buraco, Cabo de Vialonga, Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga, Vialonga
 
 Lg da República, Vialonga, Vialonga
 
@@ -1673,23 +1675,23 @@ Lg Fonte, Boca da Lapa, Vialonga, Vialonga
 
 Lg Largo do Convento, Vialonga, Vialonga
 
-Lg Maria de Lourdes Pintasilgo, Vialonga, Vialonga
+[nome], Vialonga, Vialonga
 
-Pc Maria Lamas, Urbanização Casal da Aboboreira, Gentil, Vialonga
+[nome], Urbanização Casal da Aboboreira, Gentil, Vialonga
 
-Pct D. Cândida, Urbanização Quinta Dona Cândida, Vialonga, Vialonga
+Pct [nome], Urbanização Quinta Dona Cândida, Vialonga, Vialonga
 
 Pct de Moçambique, Bairro Nascente, CabodDe Vialonga, Vialonga
 
-Pct do Miradouro do Casal do Freixo, Casal do Freixo, Vialonga, Vialonga
+Pct do [nome], Casal do Freixo, Vialonga, Vialonga
 
-Pct José Gil Ormonde Coelho, Cabo de Vialonga, Vialonga, Vialonga
+Pct [nome], Cabo de Vialonga, Vialonga, Vialonga
 
 Pct Quinta da Gaia, Urbanização Quinta da Gaia, Vialonga, Vialonga
 
 Pct Quinta do Limarejo, Vialonga, Vialonga
 
-Pto Gonçalves, Cabo de Vialonga, Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga, Vialonga
 
 R 1 de Abril, Gentil, Vialonga, Vialonga
 
@@ -1703,17 +1705,17 @@ R 25 de Abril, Gentil, Cabo de Vialonga, Vialonga
 
 R 28 de Setembro, Pátio, Vialonga, Vialonga
 
-R Adelaide Cabete, Urbanização Quinta da Gaia, Vialonga, Vialonga
+R [nome], Urbanização Quinta da Gaia, Vialonga, Vialonga
 
-R Alexandre Herculano, Casal do Freixo, Vialonga, Vialonga
+R [nome], Casal do Freixo, Vialonga, Vialonga
 
 R Alto do Castelo, Vialonga, Vialonga
 
-R Alves Redol, Vialonga, Vialonga
+R [nome], Vialonga, Vialonga
 
-R António Macedo, Urbanização Casal dos Estanques, Vialonga, Vialonga
+R [nome], Urbanização Casal dos Estanques, Vialonga, Vialonga
 
-R António Sequinho Mocho, Vialonga, Vialonga
+R [nome], Vialonga, Vialonga
 
 R Bairro Nascente, Bairro Nascente, Cabo de Vialonga, Vialonga
 
@@ -1725,11 +1727,11 @@ R Branca, Casal do Freixo, Vialonga, Vialonga
 
 R Calouste Gulbenkian, Gentil, Cabo de Vialonga, Vialonga
 
-R Carlos Alberto Fernandes Braga, Cabo de Vialonga, Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga, Vialonga
 
-R Carlos Arrojado, Cabo de Vialonga, Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga, Vialonga
 
-R Casal dos Mortais, Urbanização Cotrim e Mortais, Vialonga, Vialonga
+R Casal dos Mortais, Urbanização [nome], Vialonga, Vialonga
 
 R Castelo, Vialonga, Vialonga
 
@@ -1739,9 +1741,9 @@ R Convento de Nossa Sr.ª dos Poderes, Urbanização Quinta de Troia, Vialonga, 
 
 R Cravos, Urbanização Casal dos Estanques, Vialonga, Vialonga
 
-R D. Brites Castelo Branco, Urbanização Quinta de Troia, Vialonga, Vialonga
+R [nome], Urbanização Quinta de Troia, Vialonga, Vialonga
 
-R D. Pedro V, Bairro Nascente, Cabo de Vialonga, Vialonga
+R [nome] V, Bairro Nascente, Cabo de Vialonga, Vialonga
 
 R da Aboboreira, Vialonga, Vialonga
 
@@ -1755,7 +1757,7 @@ R da Hortinha, Casal do Freixo, Vialonga, Vialonga
 
 R da Terra da Serralheira, Vialonga, Vialonga
 
-R Damião de Gois,, Vialonga, Vialonga
+R [nome],, Vialonga, Vialonga
 
 R de Angola, Bairro Nascente, Cabo de Vialonga, Vialonga
 
@@ -1777,41 +1779,41 @@ R do Pinguinhas, Boca da Lapa, Vialonga, Vialonga
 
 R dos Cravos, Urbanização Casal dos Estanques, Vialonga, Vialonga
 
-R Dr Sousa Martins, Urbanização Fonte do Vale, Vialonga, Vialonga
+R Dr [nome], Urbanização Fonte do Vale, Vialonga, Vialonga
 
-R Fernando Farinha, Urbanização Olival da Porta, Cabo de Vialonga, Vialonga
+R [nome], Urbanização Olival da Porta, Cabo de Vialonga, Vialonga
 
 R Freixo, Casal do Freixo, Vialonga, Vialonga
 
 R Gentil, Urbanização do Gentil, Cabo de Vialonga, Vialonga
 
-R Hermínia Silva, Urbanização Casal dos Estanques, Vialonga, Vialonga
+R [nome], Urbanização Casal dos Estanques, Vialonga, Vialonga
 
 R Humberto Delgado, Casal do Freixo, Vialonga, Vialonga
 
-R Infante D. Pedro, Cabo de Vialonga, Vialonga, Vialonga
+R [nome], Cabo de Vialonga, Vialonga, Vialonga
 
-R João de Deus, Gentil, Vialonga, Vialonga
+R [nome], Gentil, Vialonga, Vialonga
 
-R José Dias Coelho, Gentil, Cabo de Vialonga, Vialonga
+R [nome], Gentil, Cabo de Vialonga, Vialonga
 
-R José Saramago, Vialonga, Vialonga
+R [nome], Vialonga, Vialonga
 
-R Luis Sá, Urbanização do Gentil, Cabo de Vialonga, Vialonga
+R [nome], Urbanização do Gentil, Cabo de Vialonga, Vialonga
 
-R Manuel Inácio Braga, Boca da Lapa, Cabo de Vialonga, Vialonga
+R [nome], Boca da Lapa, Cabo de Vialonga, Vialonga
 
-R Manuel Inácio Braga, Olival Santo, Cabo de Vialonga, Vialonga, Vialonga
+R [nome], Olival Santo, Cabo de Vialonga, Vialonga, Vialonga
 
-R Maria Barradas, Urbanização Cotrim e Mortais, Vialonga, Vialonga
+R [nome], Urbanização [nome], Vialonga, Vialonga
 
-R Maria do Rosário, Olival Santo, Cabo de Vialonga, Vialonga
+R [nome], Olival Santo, Cabo de Vialonga, Vialonga
 
-R Maria Helena Nunes Moreira, Urbanização Quinta D. Cândida, Vialonga, Vialonga
+R [nome], Urbanização Quinta D. Cândida, Vialonga, Vialonga
 
-R Miguel Serrano, Olival Santo, Cabo de Vialonga, Vialonga
+R [nome], Olival Santo, Cabo de Vialonga, Vialonga
 
-R Miguel Torga, Urbanização da Maranhota, Cabo de Vialonga, Vialonga
+R [nome], Urbanização da Maranhota, Cabo de Vialonga, Vialonga
 
 R Miradouro da Serra, Casal do Freixo, Vialonga, Vialonga
 
@@ -1831,9 +1833,9 @@ R Quinta da Gaia, Urbanização Quinta da Gaia, Vialonga, Vialonga
 
 R Rua Dr.ª Laura Ayres, Urbanização Quinta da Gaia, Vialonga, Vialonga
 
-R Stª Maria de Troia, Urbanização Quinta de Troia, Vialonga, Vialonga
+R Stª [nome], Urbanização Quinta de Troia, Vialonga, Vialonga
 
-R S. Tomé e Príncipe, Urbanização Cotrim e Mortais, Vialonga, Vialonga
+R [nome], Urbanização [nome], Vialonga, Vialonga
 
 R Salgueiro Maia, Urbanização da Maranhota, Cabo de Vialonga, Vialonga
 
@@ -1841,13 +1843,13 @@ R São Jorge, Cabo de Vialonga, Vialonga
 
 R São Jorge, Quinta dos Palheiros, Cabo de Vialonga, Vialonga
 
-R Sidónio Pais, Casal do Freixo, Vialonga, Vialonga
+R [nome], Casal do Freixo, Vialonga, Vialonga
 
 R Terra das Figueiras, Urbanização Fonte do Vale, Vialonga, Vialonga
 
-R Tito Morais, Urbanização do Gentil, Cabo De Vialonga, Vialonga
+R [nome], Urbanização do Gentil, Cabo De Vialonga, Vialonga
 
-R Varela Silva, Bairro Nascente, Cabo de Vialonga, Vialonga
+R [nome], Bairro Nascente, Cabo de Vialonga, Vialonga
 
 R Vasco da Gama, Casal do Freixo, Vialonga, Vialonga
 
@@ -1857,13 +1859,13 @@ Tv do Novais, Boca da Lapa, Vialonga, Vialonga
 
 Tv Freiras, Vialonga, Vialonga
 
-Tv Machado, Cabo de Vialonga, Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga, Vialonga
 
-Tv Stª Maria, Vialonga, Vialonga
+Tv Stª [nome], Vialonga, Vialonga
 
-Tv Sequinho, Gentil, Vialonga, Vialonga
+[nome], Gentil, Vialonga, Vialonga
 
-Vl Lucas, Cabo de Vialonga, Vialonga, Vialonga
+[nome], Cabo de Vialonga, Vialonga, Vialonga
 
 Programa Menos Ruído - Níveis de Ruído Ln Igual ou Superior a 45 dB(A)
 

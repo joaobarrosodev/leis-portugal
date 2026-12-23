@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 103/2001. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 13 de Dezembro de 2000:
 
-Umbelina Maria Caldeira Durão - contratada a termo certo por seis meses, eventualmente renovável por igual período, com início em 15 de Dezembro de 2000, para o exercício de funções de técnica superior de 2.ª classe - área de serviço social. (Isento de visto do Tribunal de Contas.)
+[nome] - contratada a termo certo por seis meses, eventualmente renovável por igual período, com início em 15 de Dezembro de 2000, para o exercício de funções de técnica superior de 2.ª classe - área de serviço social. (Isento de visto do Tribunal de Contas.)
 
 29 de Dezembro de 2000. - O Presidente do Conselho Directivo, José Eliseu Pinto.

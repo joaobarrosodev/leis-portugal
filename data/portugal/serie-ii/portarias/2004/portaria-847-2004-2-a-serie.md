@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 847/2004 (2.ª série)
 
-Portaria n.º 847/2004 (2.ª série). - Considerando que a licenciada Helena Maria José Alves Borges exerceu funções dirigentes de 2 de Agosto de 1999 até 26 de Novembro de 2002, inicialmente como chefe da Divisão de Justiça Administrativa, na área de justiça tributária, e, à data da cessação, como directora de finanças-adjunta, da 2.ª Direcção de Finanças de Lisboa;
+Portaria n.º 847/2004 (2.ª série). - Considerando que a licenciada [nome] exerceu funções dirigentes de 2 de Agosto de 1999 até 26 de Novembro de 2002, inicialmente como chefe da Divisão de Justiça Administrativa, na área de justiça tributária, e, à data da cessação, como directora de finanças-adjunta, da 2.ª Direcção de Finanças de Lisboa;
 
 Considerando que esta funcionária, técnica de administração tributária principal do grupo de pessoal de administração tributária do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos necessários para o aceso à categoria de técnica de administração tributária assessora e requereu a criação do respectivo lugar;
 

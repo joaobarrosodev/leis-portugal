@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,36 +102,36 @@ Lista n.º 460/2024
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| Paulo Luiz Pinto Gonçalves | 08/03/1968 |
-| Maria Glauciane Ferreira Melo | 06/11/1983 |
-| Mitri Jarih El Ferzoli | 14/12/1991 |
-| Jessica Lucia de Brito Fredericce Silva | 10/08/1991 |
-| Andre Luis Fredericce Silva | 12/03/1988 |
-| Janyele Nunes Louredo | 01/01/1996 |
-| Wallace Cabral Dias | 24/02/1993 |
-| Rafaela da Silva Figueiredo | 15/04/1995 |
-| Vanessa Alves de Oliveira | 14/10/1989 |
-| Jonathan Cardoso | 27/11/1992 |
-| Wesleane da Silva Costa | 04/01/1991 |
-| Maria Eduarda Santana de Brito Lima | 29/03/2000 |
-| Brendo Ricardo Klinger Sanches | 30/11/1999 |
-| William Carlos Pereira de Souza | 28/07/1979 |
-| Tais Carili Pereira dos Santos | 22/02/1989 |
-| Victor Schumann Macário | 26/11/1998 |
-| Conrado Gonze de Oliveira Oldemburg | 05/07/1988 |
-| Thaynna Wanderley Vergete Marques | 19/10/1994 |
-| Bruna Cristina Reis Oldemburg | 16/02/1993 |
-| Ivanete Soares Gomes | 25/06/1988 |
-| Girlandson Tabosa de Araujo | 23/11/1985 |
-| Mario Felipe Kopp de Souza | 10/04/1992 |
-| Joao Vitor Ribeiro Vieira | 20/09/1996 |
-| Paulo Rogerio Coelho | 18/08/1984 |
-| Renata Pereira dos Santos | 13/10/1986 |
-| Adriana Reis Rosa de Mello | 24/06/2002 |
-| Anderson Monteiro da Silva | 30/11/1999 |
-| Guilherme Alves da Silva | 19/12/1999 |
-| Gabriela de Paula Rodrigues Soares | 13/04/1995 |
-| Bruno Tiago Jesus da Mata | 02/04/1990 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 22 de janeiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

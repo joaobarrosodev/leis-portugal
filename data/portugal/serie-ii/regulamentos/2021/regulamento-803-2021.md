@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:170322633:por
 title: Regulamento n.º 803/2021
 short_title: null
-summary: Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios de Almeida
+summary: Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, tor
 
 19 de julho de 2021. - O Presidente da Câmara Municipal, Eng.º António José Monteiro Machado.
 
-Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios de Almeida
+Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios [nome]
 
 ###### Artigo 1.º — Âmbito Territorial
 
-O Plano Municipal de Defesa da Floresta Contra Incêndios de Almeida, adiante designado por PMDFCI - Almeida ou plano, de âmbito municipal, na sua área de abrangência, contêm as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, inclui a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
+O Plano Municipal de Defesa da Floresta Contra Incêndios [nome], adiante designado por PMDFCI - Almeida ou plano, de âmbito municipal, na sua área de abrangência, contêm as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, inclui a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
 
 ###### Artigo 2.º — Enquadramento
 

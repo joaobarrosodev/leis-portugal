@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Torna público que sob proposta da Câmara Municipal, aprovada em reunião de 9 
 
 Para constar e devidos efeitos se publica o presente edital que vai ser afixado em local próprio, no edifício dos Paços do Município.
 
-E eu, Manuela Ferreira Bessa, chefe de repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], chefe de repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 2 de Julho de 2004. - O Presidente da Câmara, Valentim dos Santos de Loureiro.

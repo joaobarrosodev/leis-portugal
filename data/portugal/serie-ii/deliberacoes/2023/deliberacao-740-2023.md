@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 740/2023
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., de 01/06/2023, nomeia-se Rui Miguel Costa Ventura para o cargo de Diretor do Serviço de Gestão de Pessoas, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor(a) de Serviço de Gestão de Pessoas, com a Ref.ª Serviço de Gestão de Pessoas/2022, aberto por Deliberação do Conselho de Administração de 02/02/2022, com efeitos ao dia 1 de junho de 2023. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., de 01/06/2023, nomeia-se [nome] para o cargo de Diretor do Serviço de Gestão de Pessoas, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor(a) de Serviço de Gestão de Pessoas, com a Ref.ª Serviço de Gestão de Pessoas/2022, aberto por Deliberação do Conselho de Administração de 02/02/2022, com efeitos ao dia 1 de junho de 2023. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 07/06/2023. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

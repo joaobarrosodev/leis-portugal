@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,65 +122,65 @@ Assim, ao abrigo do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://dia
 
 A) Carreira de Técnico
 
-Técnica Superior Maria de Lourdes Sousa Lobo Governa;
+Técnica Superior [nome];
 
-Técnico Superior Jorge Manuel Miranda de Freitas;
+Técnico Superior [nome];
 
-Técnico Superior Hélder Fernando Pereira Pinheiro;
+Técnico Superior [nome];
 
-Técnico Superior Isidro Mendes Nunes;
+Técnico Superior [nome];
 
-Técnico Superior Luís Manuel Garcia Ribeiro Ferreira;
+Técnico Superior [nome];
 
-Técnica Superior Ana Cristina Pais;
+Técnica Superior [nome];
 
-Técnica Superior Sandra Guerreiro Almeida Lewes;
+Técnica Superior [nome];
 
-Técnica Superior Susana Maria de Sousa Brites;
+Técnica Superior [nome];
 
-Técnico Superior Carlos Manuel Fernandes Gomes;
+Técnico Superior [nome];
 
-Técnico Superior Paulo Sérgio Carletis Martins;
+Técnico Superior [nome];
 
-Técnica Superior Susana Cristina Oliveira Pereira da Cruz;
+Técnica Superior [nome];
 
-Técnico Superior José Carlos de Araújo Vilaça Queiroz
+Técnico Superior [nome]
 
-Técnico Superior Sylvia Christina Mateus Pereira Teixeira Lins;
+Técnico Superior [nome];
 
 B) Carreira de Técnico
 
-Técnica Ana Teresa Simeão L. L. Soares Albergaria;
+Técnica [nome];
 
-Técnico Sérgio Neto Abrantes Alcobia;
+Técnico [nome];
 
-Técnica Carla Sofia de Carvalho Rodrigues Pinto.
+Técnica [nome].
 
 C) Carreira de Técnico Especialista
 
-Técnico Especialista Maria Fernanda E. S. Castro Gonçalves;
+Técnico [nome];
 
-Técnico Especialista Maria Margarida Sousa de Fonseca;
+Técnico [nome];
 
-Técnico Especialista Lígia Maria da Mota Nogueira;
+Técnico [nome];
 
-Técnico Especialista Maria Helena Domingos Caldas;
+Técnico [nome];
 
-Técnico Especialista José Domingos Rodrigues Bairinhas;
+Técnico [nome];
 
-Técnico Especialista Maria Manuel dos Santos Lameiro;
+Técnico [nome];
 
-Técnico Especialista Vasco Miguel Correia Hofaker de Moser;
+Técnico [nome];
 
-Técnico Especialista Maria Manuela Vicente Virtuoso;
+Técnico [nome];
 
-Técnico Especialista Paula Cristina Marques Pereira Custódio.
+Técnico [nome].
 
 D) Carreira de Apoio Geral
 
-António Lopes Anastácio;
+[nome];
 
-Maria Manuela dos Santos Reis Martins.
+[nome].
 
 Ao abrigo do n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, a presente deliberação e o parecer emitido pelo Conselho Coordenador da Avaliação, em 10.11.2008, deverão ser publicados na 2.ª série do Diário da República e na página electrónica do INAC, I. P.
 

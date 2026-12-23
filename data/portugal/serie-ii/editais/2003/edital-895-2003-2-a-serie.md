@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,18 +184,18 @@ C é igual à classificação obtida através do n.º 4, alíneas c), d) e e), r
 
 12 - O júri designado pelo conselho científico do ISEC terá a seguinte composição:
 
-Presidente - Doutor Fernando Pedro Lopes Boavida Fernandes, professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente - Doutor [nome], professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Doutor Jorge Fernandes Rodrigues Bernardino, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre João Carlos Faria da Cunha, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Mestre Fernando Pereira da Silva, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Maria Armanda Gaspar Marques Correia, professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 29 de Julho de 2003. - O Presidente, José Manuel Torres Farinha.

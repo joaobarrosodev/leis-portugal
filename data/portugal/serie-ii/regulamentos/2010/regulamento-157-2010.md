@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -400,7 +402,7 @@ O presente Regulamento é aplicável aos factos geradores de obrigação tribut�
 
 As receitas provenientes da cobrança das taxas e serviços previstos na Tabela anexa ao presente Regulamento, constituem receitas do município, não recaindo qualquer adicional para o Estado, a não ser nos casos legalmente previstos.
 
-###### Artigo 8.º — Aplicação do IVA e do Imposto de Selo
+###### Artigo 8.º — Aplicação do [nome]
 
 Às taxas e outras receitas do Município previstas no presente Regulamento e Tabela de Taxas acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos.
 

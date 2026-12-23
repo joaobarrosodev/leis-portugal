@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Declaração n.º 404/2000 (2.ª série)
 
-Declaração n.º 404/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.14.18.00/02.00.PP., em 13 de Novembro de 2000, uma alteração ao Plano de Pormenor da Estrada da Serra-UOPG4, rectificado pela [Portaria n.º 112/94](https://diariodarepublica.pt/dr/detalhe/portaria/112-1994-516228), de 18 de Fevereiro, publicada no Diário da República, 1.ª série-B, n.º 41, de 18 de Fevereiro de 1994.
+Declaração n.º 404/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.14.18.00/02.00.PP., em 13 de Novembro de 2000, uma alteração ao Plano de Pormenor da Estrada [morada], rectificado pela [Portaria n.º 112/94](https://diariodarepublica.pt/dr/detalhe/portaria/112-1994-516228), de 18 de Fevereiro, publicada no Diário da República, 1.ª série-B, n.º 41, de 18 de Fevereiro de 1994.
 
 Trata-se de uma alteração sujeita a regime simplificado que incide apenas sobre os artigos 8.º e 9.º do Regulamento, publicando-se em anexo a esta declaração, nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a deliberação da Assembleia Municipal de Tomar de 14 de Abril de 2000 que aprovou esta alteração, bem como a nova redacção dos artigos 8.º e 9.º do Regulamento do Plano de Pormenor.
 

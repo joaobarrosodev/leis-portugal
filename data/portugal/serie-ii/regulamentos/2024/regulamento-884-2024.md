@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1747,7 +1749,7 @@ Sem prejuízo dos objetivos gerais constantes do presente Regulamento, as normas
 
 ###### Artigo 104.º — Depósito de taxas
 
-O depósito do montante da(s) taxa(s) devida(s) deve ser efetuado a favor do Município de Loulé, por intermédio da conta bancária da Caixa Geral de Depósitos, cujo número de identificação (IBAN) é PT50 0035 0399 00000740330 77, ou outro a fixar por Edital ou a disponibilizar na página da internet da Câmara Municipal de Loulé.
+O depósito do montante da(s) taxa(s) devida(s) deve ser efetuado a favor do Município de Loulé, por intermédio da conta bancária da Caixa Geral de Depósitos, cujo número de identificação (IBAN) é [número] 77, ou outro a fixar por Edital ou a disponibilizar na página da internet da Câmara Municipal de Loulé.
 
 ###### Artigo 105.º — Disposições legais posteriores
 
@@ -2419,7 +2421,7 @@ jj) "Xerófita" - planta adaptada a locais secos de regiões com acentuados per�
 
 ## ANEXO 11 — Utilização eficiente dos recursos naturais
 
-O presente anexo visa concretizar um conjunto de orientações relacionadas com a adaptação às alterações climáticas, explanadas na Estratégia Municipal de Adaptação às Alterações Climáticas de Loulé, no âmbito utilização eficiente dos recursos naturais.
+O presente anexo visa concretizar um conjunto de orientações relacionadas com a adaptação às alterações climáticas, explanadas na Estratégia Municipal de Adaptação às Alterações Climáticas [nome], no âmbito utilização eficiente dos recursos naturais.
 
 1 - Eficiência energética
 

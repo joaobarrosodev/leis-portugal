@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1588078:por
 title: Deliberação n.º 2591/2008
 short_title: null
-summary: Renovação das comissões de serviço da licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto e do licenciado
-  Fernando Manuel Rodrigues dos Santos Vieira
+summary: Renovação das comissões de serviço da licenciada [nome] e do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,8 +94,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P. (INML, I.P.) em sessão de 18/7/2007:
 
-Licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto - autorizada a renovação da comissão de serviço no cargo de director do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., a partir de 1 de Outubro de 2007, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Licenciada [nome] - autorizada a renovação da comissão de serviço no cargo de director do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., a partir de 1 de Outubro de 2007, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
-Licenciado Fernando Manuel Rodrigues dos Santos Vieira - autorizada a renovação da comissão de serviço no cargo de director do Serviço de Clínica Forense da Delegação do Sul do INML, I. P., a partir de 1 de Outubro de 2007, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Licenciado [nome] - autorizada a renovação da comissão de serviço no cargo de director do Serviço de Clínica Forense da Delegação do Sul do INML, I. P., a partir de 1 de Outubro de 2007, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 19 de Setembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

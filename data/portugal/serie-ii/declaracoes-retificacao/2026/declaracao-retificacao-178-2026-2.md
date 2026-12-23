@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Unidade Local de Saúde (ULS) da Arrábida, E. P. E:
 
 [...]
 
-Inês Mateus da Cunha, Assistente de Saúde Pública, com efeitos a 1 de janeiro de 2024;»
+[nome], Assistente de Saúde Pública, com efeitos a 1 de janeiro de 2024;»
 
 deve ler-se:
 
@@ -105,7 +107,7 @@ Unidade Local de Saúde (ULS) da Arrábida, E. P. E.:
 
 [...]
 
-Inês Mateus da Cunha, assistente de saúde pública, com efeitos a 12 de novembro de 2024;»
+[nome], assistente de saúde pública, com efeitos a 12 de novembro de 2024;»
 
 2:
 
@@ -115,7 +117,7 @@ Unidade Local de Saúde (ULS) da Arrábida, E. P. E:
 
 [...]
 
-Katy Gisela de Jesus de Barros, Assistente de Saúde Pública, com efeitos a 1 de janeiro de 2024;»
+[nome], Assistente de Saúde Pública, com efeitos a 1 de janeiro de 2024;»
 
 deve ler-se:
 
@@ -123,7 +125,7 @@ deve ler-se:
 
 [...]
 
-Katy Gisela de Jesus de Barros, assistente de saúde pública, com efeitos a 1 de janeiro de2024;»
+[nome], assistente de saúde pública, com efeitos a 1 de janeiro de2024;»
 
 25 de fevereiro de 2026. - A Diretora-Geral da Saúde, Rita Sá Machado.
 

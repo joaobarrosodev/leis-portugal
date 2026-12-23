@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:225353927:por
 title: Portaria n.º 764/2023
 short_title: null
-summary: Nomeação da Sargento-Ajudante Ana Luísa de Sousa de Borba para o cargo «OAC OIOO 0120 - Staff Assistant (Collection,
-  Coordination and Intelligence Requeriments Management)», no AIRCOM, em Ramstein, Alemanha
+summary: Nomeação da Sargento-Ajudante [nome] para o cargo «OAC OIOO 0120 - Staff Assistant (Collection, Coordination and
+  Intelligence Requeriments Management)», no AIRCOM, em Ramstein, Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear a 131608-H SAJ OPRDET Ana Luísa de Sousa de Borba para o cargo «OAC OIOO 0120 - Staff Assistant (Collection, Coordination and Intelligence Requeriments Management)», no AIRCOM, em Ramstein, Alemanha, em substituição do 105009-F SAJ ABST Rui Filipe de Sousa Gomes, que é exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
+1 - Nomear a [número] SAJ OPRDET [nome] para o cargo «OAC OIOO 0120 - Staff Assistant (Collection, Coordination and Intelligence Requeriments Management)», no AIRCOM, em Ramstein, Alemanha, em substituição do [número] SAJ ABST [nome], que é exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Ao abrigo do disposto no artigo 10.º e no n.º 1 do artigo 12.º do [Decreto-Lei n.º 127/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2009-494213), de 27 de Maio, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta da Ministra da Saúde, para o cargo de presidente do conselho directivo da Entidade Reguladora da Saúde, o Prof. Doutor Jorge Manuel Trigo de Almeida Simões.
+1 - Nomear, sob proposta da Ministra da Saúde, para o cargo de presidente do conselho directivo da Entidade Reguladora da Saúde, o Prof. [nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a partir de 30 de Setembro de 2010.
 

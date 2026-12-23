@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 952/2002 - AP. - Por deliberação do conselho de administração de 21 de Março de 2002, foi autorizada a prática do regime acrescido, quarenta e duas horas semanais, pelo período de quatro meses, com início a 1 de Abril de 2002, às enfermeiras a seguir mencionadas:
 
-Ana Luísa de Carvalho Fernandes Coutinho.
+[nome].
 
-Carla Isabel Monteiro Ramos.
+[nome].
 
-Cecília do Rosário Martins Santos.
+[nome].
 
-Dina Maria Lopes dos Santos Nunes.
+[nome].
 
-Júlia Maria Almeida Pacheco.
+[nome].
 
-Maria Isabel Martins Costa Miranda.
+[nome].
 
-Maria Lúcia Veloso Fonseca.
+[nome].
 
-Maria Manuela Amaral Bastos.
+[nome].
 
-Teresa Emília Ferreira Soares Cruz.
+[nome].
 
 2 de Abril de 2002. - A Administradora-Delegada, Maria Regina Vieira.

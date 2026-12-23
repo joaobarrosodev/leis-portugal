@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 No número do Diário da República a seguir indicado deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o Aviso n.º 4941/2024/2, publicado no Diário da República, 2.ª série, n.º 48, de 7 de março de 2024, retifica-se que, a p. 18, onde se lê "Maria Amélia Carva Rodrigues Nóbrega - assistente operacional - Universidade Trás-Montes e Alto Douro" deve ler-se "Maria Amélia Carva Rodrigues Nóbrega - assistente operacional - Serviços Sociais da Universidade de Trás-Montes e Alto Douro".
+Por ter saído com inexatidão o Aviso n.º 4941/2024/2, publicado no Diário da República, 2.ª série, n.º 48, de 7 de março de 2024, retifica-se que, a p. 18, onde se lê "[nome] - assistente operacional - Universidade Trás-Montes e Alto Douro" deve ler-se "[nome] - assistente operacional - Serviços Sociais da Universidade de Trás-Montes e Alto Douro".
 
 28 de março de 2024. - O Diretor Central, Vasco Sérgio Costa.
 

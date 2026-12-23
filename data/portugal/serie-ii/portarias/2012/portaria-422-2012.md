@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3135988:por
 title: Portaria n.º 422/2012
 short_title: null
-summary: Promoção do tenente Joaquim Apolónia Pereira a coronel
+summary: Promoção do tenente [nome] a coronel
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 422/2012
 
-Manda o Chefe do Estado-Maior do Exército ingressar no quadro permanente, na Arma de Infantaria, o Tenente MIL INF (DFA) 01516865 Joaquim Apolónia Pereira, com efeitos desde 4 de julho de 1996, data da declaração que apresentou de opção pelo serviço ativo em regime que dispense plena validez, em virtude da sua qualificação como deficiente das Forças Armadas, no posto de Alferes e com a antiguidade nesse posto reportada a 1 de novembro de 1965, ao abrigo do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de maio, e para execução do Acórdão de 11/12/2001 do Supremo Tribunal Administrativo, conjugado com o Acórdão de 23/2/2012 do Tribunal Central Administrativo Sul, ficando intercalado na lista de antiguidades da sua Arma à esquerda do então Alferes INF 42072962 José Rui Borges da Costa, promovido com a mesma antiguidade.
+Manda o Chefe do Estado-Maior do Exército ingressar no quadro permanente, na Arma de Infantaria, o Tenente MIL INF (DFA) [número] [nome], com efeitos desde 4 de julho de 1996, data da declaração que apresentou de opção pelo serviço ativo em regime que dispense plena validez, em virtude da sua qualificação como deficiente das Forças Armadas, no posto de Alferes e com a antiguidade nesse posto reportada a 1 de novembro de 1965, ao abrigo do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de maio, e para execução do Acórdão de 11/12/2001 do Supremo Tribunal Administrativo, conjugado com o Acórdão de 23/2/2012 do Tribunal Central Administrativo Sul, ficando intercalado na lista de antiguidades da sua Arma à esquerda do então [nome] [número] [nome], promovido com a mesma antiguidade.
 
 A respetiva carreira é reconstituída, de acordo com a alínea a) do n.º 1 do artigo 54.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, conjugado o artigo 18.º do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de janeiro, e a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), de 24 de fevereiro, com a promoção aos seguintes postos:
 
@@ -116,7 +118,7 @@ Tenente-Coronel, com a antiguidade de 1 de setembro de 1986;
 
 Coronel, com a antiguidade de 13 de outubro de 1995.
 
-Fica intercalado na lista de antiguidade da sua Arma à esquerda do então Coronel INF 01523065 Norberto Crisante de Sousa Bernardes, promovido com a mesma antiguidade e que lhe serve de referência para efeitos de promoção a esse posto.
+Fica intercalado na lista de antiguidade da sua Arma à esquerda do então Coronel INF [número] [nome], promovido com a mesma antiguidade e que lhe serve de referência para efeitos de promoção a esse posto.
 
 Tem direitos administrativos desde 4 de julho de 1996, data em que apresentou o requerimento de opção pelo serviço ativo em regime que dispense plena validez, em conformidade com o despacho de 27 de março de 2002 de S. Ex.ª o Ministro da Defesa Nacional, conjugado com o disposto no [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de janeiro.
 

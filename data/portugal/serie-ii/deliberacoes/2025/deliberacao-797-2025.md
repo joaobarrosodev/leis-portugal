@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Delegação de poderes de autorização de realização de despesa
 
-Ao abrigo do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde (SNS), o Conselho de Administração da Unidade Local do Tâmega e Sousa, E. P. E., deliberou em reunião n.º 16 de 22 de maio de 2025, proceder à delegação de poderes, na Vogal Executiva, Valentina Alexandra Maia Borges, a competência para autorizar a realização de despesas decorrentes das competências que lhe foram delegadas, até ao montante de 5.000,00€ (cinco mil euros).
+Ao abrigo do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde (SNS), o Conselho de Administração da Unidade Local do Tâmega e Sousa, E. P. E., deliberou em reunião n.º 16 de 22 de maio de 2025, proceder à delegação de poderes, na Vogal Executiva, [nome], a competência para autorizar a realização de despesas decorrentes das competências que lhe foram delegadas, até ao montante de 5.000,00€ (cinco mil euros).
 
 A presente deliberação produz efeitos desde 22 de maio de 2025, ficando ratificados todos os atos entretanto praticados que se incluam no âmbito desta delegação de poderes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,37 +99,37 @@ Deliberação n.º 1552/2001. - Na sequência da homologação, pelo Secretário
 
 1 - Na Delegação de Viseu, com efeitos reportados a 1 de Julho, à excepção das nomeações referidas nas alíneas c) e d):
 
-a) Inspecção de Contribuintes - director, licenciado Leonel António Rodrigues Carvalho;
+a) Inspecção de Contribuintes - director, licenciado [nome];
 
-b) Núcleo das Contas Correntes, Cobranças e Enquadramento de Contribuintes Devedores - coordenadora, Maria do Carmo Ramos Trindade Martins;
+b) Núcleo das Contas Correntes, Cobranças e Enquadramento de Contribuintes Devedores - coordenadora, [nome];
 
-c) Núcleo dos Serviços Jurídico-Contenciosos, Contra-Ordenações e Ilícitos Criminais - coordenadora, licenciada Carla Alexandra Monteiro Martins Marcelino, com efeitos a partir de 1 de Setembro;
+c) Núcleo dos Serviços Jurídico-Contenciosos, Contra-Ordenações e Ilícitos Criminais - coordenadora, licenciada [nome], com efeitos a partir de 1 de Setembro;
 
-d) Secção de Processo - coordenador, licenciado António Manuel de Figueiredo Almeida, com efeitos a partir de 18 de Agosto;
+d) Secção de Processo - coordenador, licenciado [nome], com efeitos a partir de 18 de Agosto;
 
-e) Direcção Distrital de Apoio e Logística - directora, bacharel Maria Salete Cruz Mateus Esteves Teixeira;
+e) Direcção Distrital de Apoio e Logística - directora, bacharel [nome];
 
-f) Núcleo dos Recursos Humanos - coordenadora, licenciada Alda dos Santos Caetano;
+f) Núcleo dos Recursos Humanos - coordenadora, licenciada [nome];
 
-g) Núcleo de Administração e Contabilidade - coordenador, bacharel Alfredo Almeida Moita.
+g) Núcleo de Administração e Contabilidade - coordenador, bacharel [nome].
 
 2 - Na Delegação de Viana do Castelo, com efeitos reportados a 1 de Julho, à excepção da nomeação referida na alínea b):
 
-a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - directora, licenciada Maria Amélia Costa Maciel Lima Catarino;
+a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - directora, licenciada [nome];
 
-b) Direcção Distrital de Apoio e Logística - directora, licenciada Cristina Gonçalves Rodrigues Oliveira, cuja nomeação produzirá efeitos à data da sua transição para o quadro da Delegação do IGFSS;
+b) Direcção Distrital de Apoio e Logística - directora, licenciada [nome], cuja nomeação produzirá efeitos à data da sua transição para o quadro da Delegação do IGFSS;
 
-c) Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenadora, licenciada Maria Fátima Rodrigues Távora Coutinho;
+c) Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenadora, licenciada [nome];
 
-d) Secção de Processo - coordenadora, licenciada Maria Filomena Dias Fernandes.
+d) Secção de Processo - coordenadora, licenciada [nome].
 
 3 - Na Delegação de Évora, com efeitos a partir de 1 de Setembro:
 
-a) Direcção Distrital de Apoio e Logística - director, mestre José António Felipe Santos;
+a) Direcção Distrital de Apoio e Logística - director, mestre [nome];
 
-b) Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado Francisco José Orelhas Galhoz;
+b) Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado [nome];
 
-c) Núcleo de Organização e Informática - coordenador, licenciado Joaquim António Respeita Serra.
+c) Núcleo de Organização e Informática - coordenador, licenciado [nome].
 
 4 - Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

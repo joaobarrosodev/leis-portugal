@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Deliberação n.º 188/2003 - AP. - Por deliberação de 17 de Setembro de 2002 do conselho de administração deste Centro:
 
-Maria Isabel Martins Vidal Correia Santos, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o Regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2002, pelo período de um ano.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o Regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2002, pelo período de um ano.
 
-Cláudia Conceição Lopes Saraiva Carvalho, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 18 de Setembro de 2002 pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 18 de Setembro de 2002 pelo período de seis meses.
 
 Por deliberação de 8 de Outubro de 2002 do conselho de administração deste Centro:
 
-Ana Cristina Vicente Seabra Cardoso Teles, assistente principal da carreira técnica superior de saúde - ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de um ano.
+[nome], assistente principal da carreira técnica superior de saúde - ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de um ano.
 
 Por deliberação de 22 de Outubro de 2002 do conselho de administração deste Centro:
 
-Carlos Manuel Videira Correia Góis e Maria Helena Alves Pereira, enfermeiros especialistas, nível 2, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de um ano.
+[nome], enfermeiros especialistas, nível 2, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de um ano.
 
 Por deliberação de 30 de Outubro de 2002 do conselho de administração deste Centro:
 
-Maria João de Oliveira Nunes, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2002, pelo período de seis meses.
 
-Maria Margarida Pacheco Rocha Ferreira Mendes, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Novembro de 2002, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Novembro de 2002, pelo período de seis meses.
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Novembro de 2002, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Novembro de 2002, pelo período de seis meses.
 
 26 de Novembro de 2002. - O Administrador Hospitalar, Carlos Luís Neves Gante Ribeiro.

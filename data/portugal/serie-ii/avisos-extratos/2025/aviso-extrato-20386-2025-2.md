@@ -4,7 +4,7 @@ id: pt:dre:928660103:por
 title: Aviso (extrato) n.º 20386/2025/2
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado de um trabalhador na carreira/categoria
-  de assistente técnico ― Jorge Tiago Oliveira Vieira.
+  de assistente técnico ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Aviso (extrato) n.º 20386/2025/2
 
-Celebração de contrato de trabalho em funções públicas por tempo indeterminado de um trabalhador na carreira/categoria de assistente técnico Jorge Tiago Oliveira Vieira
+Celebração de contrato de trabalho em funções públicas por tempo indeterminado de um trabalhador na carreira/categoria de assistente técnico [nome]
 
-Em cumprimento do disposto na alínea b), do n.º 1, do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público a aprovação da Candidatura ao Emprego Apoiado em Mercado Aberto ([Decreto-Lei n.º 290/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685) de 12 de outubro na sua atual redação) sendo celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos ao dia 01.08.2025, com o trabalhador, Jorge Tiago Oliveira Vieira na carreira/categoria de Assistente Técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05€, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.
+Em cumprimento do disposto na alínea b), do n.º 1, do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público a aprovação da Candidatura ao Emprego Apoiado em Mercado Aberto ([Decreto-Lei n.º 290/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685) de 12 de outubro na sua atual redação) sendo celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos ao dia 01.08.2025, com o trabalhador, [nome] na carreira/categoria de Assistente Técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05€, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.
 
 1 de agosto de 2025. - A Vereadora do Ordenamento do Território, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

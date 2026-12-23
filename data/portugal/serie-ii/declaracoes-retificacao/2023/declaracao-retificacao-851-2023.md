@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicaç
 
 No texto do despacho, no n.º 1, alínea i), onde se lê:
 
-«Superintender a avaliação de todos os projetos do Agrupamento em colaboração com o adjunto Joaquim Luís Silva Teixeira»
+«Superintender a avaliação de todos os projetos do Agrupamento em colaboração com o adjunto [nome]»
 
 deve ler-se:
 
-«Superintender a avaliação de todos os projetos do Agrupamento em colaboração com o adjunto Miguel Pedro Cardoso Madureira»
+«Superintender a avaliação de todos os projetos do Agrupamento em colaboração com o adjunto [nome]»
 
 20 de setembro de 2023. - O Diretor, Salvador da Costa Ferreira.
 

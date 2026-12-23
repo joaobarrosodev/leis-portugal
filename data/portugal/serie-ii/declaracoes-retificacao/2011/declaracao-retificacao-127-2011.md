@@ -4,7 +4,7 @@ id: pt:dre:1271341:por
 title: Declaração de Rectificação n.º 127/2011
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 17 665/2010, publicado no Diário da República, 2.ª série, n.º 229, de 25 de Novembro
-  de 2010, relativo a Paulo Fernando Estrela Soares
+  de 2010, relativo a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 127/2011
 
-Por ter saído com inexactidão, na 2.ª série do Diário da República, n.º 229, de 25 de Novembro de 2010, o despacho (extracto) n.º 17 665/2010, relativo a Paulo Fernando Estrela Soares, rectifica-se que onde se lê «Assistente Graduado da Carreira Médica de Clínica Geral» deve ler-se «assistente graduado sénior de medicina geral e familiar».
+Por ter saído com inexactidão, na 2.ª série do Diário da República, n.º 229, de 25 de Novembro de 2010, o despacho (extracto) n.º 17 665/2010, relativo a [nome], rectifica-se que onde se lê «Assistente Graduado da Carreira Médica de Clínica Geral» deve ler-se «assistente graduado sénior de medicina geral e familiar».
 
 17 de Dezembro de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

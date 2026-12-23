@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 A presente portaria procede à classificação como monumentos de interesse público do Chalet Faial (incluindo toda a área de terraços e muros) e do Palácio Palmela, em Cascais, e à fixação da zona especial de proteção (ZEP) dos monumentos em causa e do Forte de Nossa Senhora da Conceição (restos das muralhas), classificado como imóvel de interesse público pelo [Decreto n.º 129/77](https://diariodarepublica.pt/dr/detalhe/decreto/129-1977-278706), de 29 de setembro.
 
-O Chalet Faial foi desenhado por José Luís Monteiro, em 1896, para os marqueses do Faial e duques de Palmela, sendo considerado uma das primeiras e mais significativas residências de veraneio construídas em Cascais.
+O Chalet Faial foi desenhado por [nome], em 1896, para os marqueses do Faial e duques de Palmela, sendo considerado uma das primeiras e mais significativas residências de veraneio construídas em Cascais.
 
 O edifício denuncia o revivalismo em voga nos finais do século XIX, sendo evidente a importância da sua localização, uma vez que cada pormenor arquitectónico tira partido do enquadramento paisagístico envolvente. A casa apresenta uma multiplicidade de fachadas, em aparelho rústico, rematadas por telhados de duas águas com águas furtadas. No interior, organiza-se a partir de um corredor central de distribuição dos espaços.
 
@@ -117,7 +119,7 @@ A classificação do Chalet Faial (incluindo toda a área de terraços e muros) 
 
 O palácio dos duques de Palmela, construído nos terrenos do Forte de Nossa Senhora da Conceição (restos das muralhas), classificado como IIP, e beneficiando de enquadramento paisagístico ímpar, assume-se como uma importante memória de Cascais entre o final do século XIX e o início da centúria seguinte, quando a vila se tornou na estância de veraneio da família real e da corte portuguesa.
 
-Desenhado em 1871-72 por Thomas Henry Wyatt, arquiteto inglês de renome, o Palácio Palmela deve ser entendido no contexto da cultura internacional da terceira duquesa, D. Maria de Sousa e Holstein, principal impulsionadora da obra. As linhas arquitectónicas deste luxuoso chalet rústico, inscritas no neogótico vitoriano, repetir-se-ão de resto no vizinho palácio dos marqueses do Faial, herdeiros dos duques de Palmela.
+Desenhado em 1871-72 por [nome], arquiteto inglês de renome, o Palácio Palmela deve ser entendido no contexto da cultura internacional da terceira duquesa, [nome], principal impulsionadora da obra. As linhas arquitectónicas deste luxuoso chalet rústico, inscritas no neogótico vitoriano, repetir-se-ão de resto no vizinho palácio dos marqueses do Faial, herdeiros dos duques de Palmela.
 
 No Palácio Palmela, o primeiro desta qualidade a ser construído em Cascais, deve realçar-se a preocupação com o aproveitamento do magnífico enquadramento paisagístico, patente na profusão de janelas e mirantes, bem como o desenvolvimento orgânico da planta, muito ao gosto do romantismo de raiz inglesa, complementado com a utilização de materiais da região.
 

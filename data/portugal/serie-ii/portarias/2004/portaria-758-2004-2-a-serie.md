@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A nascente: colector de Monte Redondo e canal I;
 
 A poente: colector do Boco.
 
-2 - É declarada a fixação das bases do projecto de emparcelamento do subperímetro II do vale do Lis, abrangendo terrenos das freguesias de Amor, Barosa, Marrazes, Monte Real, Ortigosa e Regueira de Pontes, do concelho de Leiria, com as seguintes delimitações:
+2 - É declarada a fixação das bases do projecto de emparcelamento do subperímetro II do vale do Lis, abrangendo terrenos das freguesias de Amor, Barosa, Marrazes, Monte Real, [nome], do concelho de Leiria, com as seguintes delimitações:
 
 A norte: colector das Várzeas;
 

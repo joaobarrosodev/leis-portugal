@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Nos termos do n.º 2 do artigo 9.º do Regulamento da Publicação de Actos no D
 
 No n.º 19, segundo parágrafo, in fine, onde se lê «que substituirá a Presidente» deve ler-se «que substituirá o presidente».
 
-No mesmo n.º 19, in fine, onde se lê «Licenciada Cristina Fresco Guedes, Chefe de Divisão de Factores de Competitividade técnica superior da DGAE» deve ler-se «Licenciada Cristina Fresco Guedes, chefe de divisão de Factores de Competitividade da DGAE».
+No mesmo n.º 19, in fine, onde se lê «Licenciada [nome], Chefe de Divisão de Factores de Competitividade técnica superior da DGAE» deve ler-se «Licenciada [nome], chefe de divisão de Factores de Competitividade da DGAE».
 
 25 de Junho de 2010. - O Director-Geral, Mário Lobo.
 

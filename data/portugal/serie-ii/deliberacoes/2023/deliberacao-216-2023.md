@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Presidente: Jorge Miguel Alberto de Miranda, Professor Catedrático e Presidente
 
 Vogais:
 
-Professor Doutor José Manuel Vicente Rebordão, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Professor Doutor Pedro Manuel Alberto de Miranda, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Professora Doutora Vanda Costa Brotas Gonçalves, Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Professora [nome], Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Professora Doutora Ester A. Serrão, Professora Catedrática da Universidade do Algarve;
+Professora [nome], Professora Catedrática da Universidade do Algarve;
 
-Professora Doutora Maria Leonor Cancela da Fonseca, Professora Catedrática da Universidade do Algarve;
+Professora [nome], Professora Catedrática da Universidade do Algarve;
 
-Professor Doutor João Carlos Marques, Professor Catedrático da Universidade de Coimbra;
+Professor Doutor [nome], Professor Catedrático da Universidade de Coimbra;
 
-Professor Doutor José António Mestre Prates, Professor Catedrático da Faculdade de Medicina Veterinária da Universidade de Lisboa.
+Professor Doutor [nome], Professor Catedrático da Faculdade de Medicina Veterinária da Universidade de Lisboa.
 
 9 de fevereiro de 2023. - O Presidente do Conselho Diretivo, Jorge Miguel Alberto de Miranda.
 

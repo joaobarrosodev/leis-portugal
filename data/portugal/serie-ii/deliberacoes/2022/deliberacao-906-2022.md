@@ -4,7 +4,7 @@ id: pt:dre:187258577:por
 title: Deliberação n.º 906/2022
 short_title: null
 summary: Deliberação do conselho de administração da Entidade Reguladora da Saúde de delegação de competências na presidente,
-  Prof.ª Doutora Sofia Nogueira da Silva
+  Prof.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 906/2022
 
-Deliberação do Conselho de Administração da Entidade Reguladora da Saúde de delegação de competências na Presidente, Professora Doutora Sofia Nogueira da Silva
+Deliberação do Conselho de Administração da Entidade Reguladora da Saúde de delegação de competências na Presidente, Professora [nome]
 
 Nos termos das disposições conjugadas do n.º 1 do artigo 44.º do Código de Procedimento Administrativo e do n.º 6 do artigo 40.º dos Estatutos da Entidade Reguladora da Saúde, aprovados pelo [Decreto-Lei n.º 126/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2014-56304800), de 22 de agosto, o Conselho de Administração delibera delegar na Presidente do Conselho de Administração, Professora Doutora Sofia Nogueira da Silva, com a faculdade de subdelegar, a competência para a prática dos atos previstos nos artigos 15.º e 22.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos se torna público que o [Aviso (extrato) n.º 22942/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22942-2022-204119885), desta Câmara Municipal, publicado no Diário da República, 2.ª série, n.º 231, de 30 de novembro de 2022, referente à Conclusão do período experimental de vários trabalhadores, saiu com algumas inexatidões.
 
-Assim, onde se lê «Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): Inês Manuela Moreira Lisboa.» deve ler-se «assistente operacional/assistente operacional (telefonista): Inês Manuela Moreira Lisboa.».
+Assim, onde se lê «Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): [nome].» deve ler-se «assistente operacional/assistente operacional (telefonista): [nome].».
 
 30 de novembro de 2022. - A Vereadora dos Recursos Humanos, Dr.ª Susana Paula Barbosa Oliveira.
 

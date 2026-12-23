@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 12419/2023](https://diariodarepublica.pt/dr/detalhe/aviso/12419-2023-214957820), publicado no Diário da República, 2.ª série, n.º 125, parte G, de 29 de junho de 2023, retifica-se que onde se lê:
 
-«Presidente - Maria de Jesus Capela e Capela - Técnica Superior das áreas de diagnostico e terapêutica, na profissão de Higiene Oral, da Unidade local de Saúde do Baixo Alentejo. E. P. E.
+«Presidente - [nome] - Técnica Superior das áreas de diagnostico e terapêutica, na profissão de Higiene Oral, da Unidade local de Saúde do Baixo Alentejo. E. P. E.
 
-1.ª Vogal Efetiva - Delmira Gertrudes Simões Regra - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
+1.ª Vogal Efetiva - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
 
-2.ª Vogal Efetiva - Sandrina Vicente Paulo - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade local de Saúde do Baixo Alentejo. E. P. E.
+2.ª Vogal Efetiva - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade local de Saúde do Baixo Alentejo. E. P. E.
 
 Suplentes:
 
-1.ª Vogal Suplente - Ana do Céu Martins Cristóvão Bastos - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Administração Regional do Algarve, I. P.
+1.ª Vogal Suplente - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Administração Regional do Algarve, I. P.
 
-2.ª Vogal Suplente - Sílvia Leandra Zambujo Caeiro - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, do ACES Alentejo Central, I. P.»
+2.ª Vogal Suplente - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, do ACES Alentejo Central, I. P.»
 
 deve ler-se:
 
-«Presidente - Maria de Jesus Capela e Capela - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
+«Presidente - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
 
-1.ª Vogal Efetiva - Delmira Gertrudes Simões Regra - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
+1.ª Vogal Efetiva - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
 
-2.ª Vogal Efetiva - Sandrina Vicente Paulo - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
+2.ª Vogal Efetiva - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica, na profissão de Higiene Oral, da Unidade Local de Saúde do Baixo Alentejo. E. P. E.
 
 Suplentes:
 
-1.ª Vogal Suplente - Ana do Céu Martins Cristóvão Bastos - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Administração Regional do Algarve, I. P.
+1.ª Vogal Suplente - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, da Administração Regional do Algarve, I. P.
 
-2.ª Vogal Suplente - Sílvia Leandra Zambujo Caeiro - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, do ACES Alentejo Central, I. P.»
+2.ª Vogal Suplente - [nome] - Técnica Superior das áreas de diagnóstico e terapêutica especialista, na profissão de Higiene Oral, do ACES Alentejo Central, I. P.»
 
 3 de julho de 2023. - O Diretor de Serviço de Recursos Humanos, Vítor Paixão.
 

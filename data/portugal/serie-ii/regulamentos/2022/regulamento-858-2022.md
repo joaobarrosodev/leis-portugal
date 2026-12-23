@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O presente regulamento estabelece as normas de funcionamento, cedência e utiliz
 
 ###### Artigo 2.º — Constituição
 
-O Pavilhão da Freguesia, sita Av. Doutor Luís de Almeida, 6430-051 Coriscada, é uma estrutura sociocultural da Junta de Freguesia de Coriscada, sem fins lucrativos.
+O Pavilhão da Freguesia, sita Av. [morada]-051 Coriscada, é uma estrutura sociocultural da Junta de Freguesia de Coriscada, sem fins lucrativos.
 
 É composto pelas seguintes dependências:
 

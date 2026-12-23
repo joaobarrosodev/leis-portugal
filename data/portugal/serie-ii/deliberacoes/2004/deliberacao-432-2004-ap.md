@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,51 +96,51 @@ Deliberação n.º 432/2004 - AP. - Por deliberação de sessão de 23 de Abril 
 
 Auxiliares de acção médica:
 
-Alzira Fátima Fernandes Gonçalves - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Ana Maria Oliveira de Sousa Cruz - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Ana Rita Abrantes Guerreiro - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Belmira Nunes da Costa Gomes - 21 de Maio de 2003.
+[nome] - 21 de Maio de 2003.
 
-Helena Maria Guedes da Silva Durão Fernandes - 8 de Maio de 2003.
+[nome] - 8 de Maio de 2003.
 
-Joana Maria Prates Mota - 7 de Maio de 2003.
+[nome] - 7 de Maio de 2003.
 
-Jorge Emanuel Salema Ventura - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Maria Antónia Chaparro Prazeres Cipriano - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Maria de Fátima Domingues Vaz - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Maria do Céu Sequeira - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Mariazinha da Graça Monteiro - 12 de Maio de 2003.
+[nome] - 12 de Maio de 2003.
 
-Marília Gonçalves Batista Rebelo - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Paulo Jorge Alves da Cruz - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Regina Maria Ferreira Padinha Cera - 21 de Maio de 2003.
+[nome] - 21 de Maio de 2003.
 
-Ricardo Filipe Raposo Sequeira - 5 de Maio de 2003.
+[nome] - 5 de Maio de 2003.
 
-Rosa Maria dos Santos Evaristo - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Sandra da Cruz Vieira - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Sandra Sofia Mendes Fernandes - 7 de Maio de 2003.
+[nome] - 7 de Maio de 2003.
 
-Sónia Alexandra Silva Marques - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Anabela Antunes Salvado - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Anabela Esteves Durão - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Guida Maria Bernardes Ventura Bruno - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
-Raul Alberto Ferreira de Moura - 27 de Maio de 2003.
+[nome] - 27 de Maio de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

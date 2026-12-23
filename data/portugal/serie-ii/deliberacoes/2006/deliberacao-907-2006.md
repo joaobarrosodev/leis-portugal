@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 907/2006
 
-Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 8 de Maio de 2006, foram nomeadas Maria Aida Magalhães Ferreira Batista e Maria Cristina Torres Fernandes assessoras, ramo de farmácia, 1.ª escalão, índice 160, com efeitos a 8 de Maio de 2006. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 8 de Maio de 2006, foram nomeadas [nome] assessoras, ramo de farmácia, 1.ª escalão, índice 160, com efeitos a 8 de Maio de 2006. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 24 de Maio de 2006. - O Presidente do Conselho de Administração, João António do Vale Ferreira.

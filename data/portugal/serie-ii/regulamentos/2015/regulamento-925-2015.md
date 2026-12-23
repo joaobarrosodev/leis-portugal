@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Razões e fundamentos
 
 O turismo enquanto atividade humana exerce pressão sobre os recursos e, por essa via, exige medidas que possam minimizar o seu impacto num momento em que as questões ambientais ganham terreno e importância em qualquer política de desenvolvimento sustentado e sustentável.
 
-O uso excessivo de recursos naturais, o consumismo e a produção de resíduos, são marcas de degradação ambiental e a sua quantificação tornou-se possível com a técnica desenvolvida por William Rees e Mathis Wackernagel, em 1996, e com a criação do conceito de Pegada Ecológica.
+O uso excessivo de recursos naturais, o consumismo e a produção de resíduos, são marcas de degradação ambiental e a sua quantificação tornou-se possível com a técnica desenvolvida por [nome], em 1996, e com a criação do conceito de Pegada Ecológica.
 
 O conceito de Pegada Ecológica permite perceber a quantidade de recursos naturais que são utilizados para manter um determinado estilo de vida, usando para tal parâmetros como os transportes utilizados, as atividades desenvolvidas, os produtos consumidos. Ou seja, a Pegada Ecológica permite avaliar o impacto no meio ambiente do estilo de vida de uma determinada população, fixa ou flutuante.
 

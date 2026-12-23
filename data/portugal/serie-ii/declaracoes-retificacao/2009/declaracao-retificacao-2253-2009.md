@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,35 +95,35 @@ Para os devidos efeitos informa-se que por meu despacho de 14 de Agosto de 2009,
 
 Assim onde se lê:
 
-«Presidente: Dr.ª Maria Helena Almeida Vieira Pouzada Gonçalves Henriques - Directora do Departamento da Educação.
+«Presidente: Dr.ª [nome] - Directora do Departamento da Educação.
 
 Vogais efectivos:
 
-1.º Drª. Dina Lúcia Gomes Ribeiro - Chefe de Divisão de Desenvolvimento Curricular Educativo.
+1.º Drª. [nome] - Chefe de Divisão de Desenvolvimento Curricular Educativo.
 
-2.º Carla Susana Moita Arrifana - Chefe da Divisão de Gestão de Pessoal que substitui o presidente nas suas faltas e impedimentos;
+2.º [nome] - Chefe da Divisão de Gestão de Pessoal que substitui o presidente nas suas faltas e impedimentos;
 
 Vogais suplentes:
 
-1.º Dr.ª Ana Raquel Antunes Oliveira da Silva, técnica superior da Divisão de Gestão da Rede Escolar.
+1.º Dr.ª [nome], técnica superior da Divisão de Gestão da Rede Escolar.
 
-2.º Dr.ª Gália Nyssanbaeva, técnica superior da Divisão de Gestão de Pessoal.»
+2.º Dr.ª [nome], técnica superior da Divisão de Gestão de Pessoal.»
 
 deve ler-se:
 
-«Presidente: Dr.ª Dina Lúcia Gomes Ribeiro, Chefe de Divisão do Desenvolvimento Curricular Educativo.
+«Presidente: Dr.ª [nome], Chefe de Divisão do Desenvolvimento Curricular Educativo.
 
 Vogais efectivos:
 
-1.º Dr. Fernando Alexandre Matos Tavares Teodoro, Técnico Superior do Departamento de Recursos Humanos, que substitui a presidente nas suas faltas e impedimentos.
+1.º Dr. [nome], Técnico Superior do Departamento de Recursos Humanos, que substitui a presidente nas suas faltas e impedimentos.
 
-2.º Dr.ª Sandra Nunes Bernardo, técnica superior da Divisão de Acção Social escolar.
+2.º Dr.ª [nome], técnica superior da Divisão de Acção Social escolar.
 
 Vogais suplentes:
 
-1.º Dr.ª Alexandra Marina Amorim Pestana Costa, técnica superior da Divisão de Acção Social escolar.
+1.º Dr.ª [nome], técnica superior da Divisão de Acção Social escolar.
 
-2.º Dr.ª Maria do Carmo Lucinda Martins Silva, técnica superior da Divisão de Gestão de Pessoal.»
+2.º Dr.ª [nome], técnica superior da Divisão de Gestão de Pessoal.»
 
 20 de Agosto de 2009. - Por delegação de competências do Presidente da Câmara, o Vereador do Departamento de Recursos Humanos, António Pereira.
 

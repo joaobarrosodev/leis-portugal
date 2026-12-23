@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ A celebração de um Acordo que introduza o necessário ajustamento dos período
 
 Pelo Empregador Público, Área Metropolitana de Lisboa:
 
-Demétrio Carlos Alves, na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana; Pela Associação Sindical, Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
+[nome], na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana; Pela Associação Sindical, Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Alcides Manuel Pacheco da Rocha Teles e Luísa Catarina Corado Simão, na qualidade de membros da direção
+[nome], na qualidade de membros da direção
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -436,15 +438,15 @@ Pelo Empregador Público:
 
 Área Metropolitana de Lisboa
 
-Demétrio Carlos Alves, Primeiro-Secretário Metropolitano
+[nome], Primeiro-Secretário Metropolitano
 
 Pela Associação Sindical
 
 STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas
 
-Alcides Manuel Pacheco da Rocha Teles, Membro da Direção
+[nome], Membro da Direção
 
-Luísa Catarina Corado Simão, Membro da Direção
+[nome], Membro da Direção
 
 Depositado em 28 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 189/2016, a fls. 30 do livro n.º 2.
 

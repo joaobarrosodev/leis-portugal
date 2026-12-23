@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 7/2004 (2.ª série)
 
-Edital n.º 7/2004 (2.ª série). - Faz-se saber que, por despacho de 17 de Dezembro de 2003 da subdirectora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, sob proposta do conselho científico:
+Edital n.º 7/2004 (2.ª série). - Faz-se saber que, por despacho de 17 de Dezembro de 2003 da subdirectora da Escola Superior de Enfermagem do Dr. [nome], sob proposta do conselho científico:
 
 1 - Está aberto concurso de provas públicas pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 6.º, 15.º, 16.º, 19.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, para provimento de sete vagas para a categoria de professor-coordenador da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal desta Escola.
 
@@ -102,7 +104,7 @@ Edital n.º 7/2004 (2.ª série). - Faz-se saber que, por despacho de 17 de Deze
 
 5 - O conteúdo funcional é o descrito no n.º 5 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-6 - Dos requerimentos de admissão ao concurso, dirigidos à subdirectora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075 Coimbra, deverão constar os seguintes elementos:
+6 - Dos requerimentos de admissão ao concurso, dirigidos à subdirectora da Escola Superior de Enfermagem do Dr. [nome], Avenida de Bissaya Barreto, 3000-075 Coimbra, deverão constar os seguintes elementos:
 
 a) Nome completo;
 
@@ -178,19 +180,19 @@ c) Avaliação da dissertação e da sua discussão.
 
 11 - Composição do júri:
 
-Presidente - Maria Teresa Calvário Antunes Martins, professora-coordenadora e subdirectora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora e subdirectora da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais:
 
-Manuel Alves Rodrigues, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
-Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
-António de Jesus Couto, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
-Águeda da Assunção Gonçalves, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
-Wilson Jorge Correia Pinto de Abreu, professor-coordenador da Escola Superior de Enfermagem D. Ana Guedes.
+[nome], professor-coordenador da Escola Superior de Enfermagem [nome].
 
 12 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal considerar necessário.
 

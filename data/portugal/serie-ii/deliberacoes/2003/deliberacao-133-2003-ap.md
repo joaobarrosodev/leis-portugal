@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 133/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Outubro de 2002:
 
-Pedro Miguel Gomes Loureiro Ferreira - autorizada a renovação por mais três meses, a partir de 1 de Outubro de 2002, do contrato de trabalho a termo certo, celebrado, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, na categoria de técnico de 2.ª classe de radiologia, que terminará em 31 de Dezembro de 2002.
+[nome] - autorizada a renovação por mais três meses, a partir de 1 de Outubro de 2002, do contrato de trabalho a termo certo, celebrado, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, na categoria de técnico de 2.ª classe de radiologia, que terminará em 31 de Dezembro de 2002.
 
 18 de Dezembro de 2002. - O Director, Pedro dos Reis Pedroso de Lima.

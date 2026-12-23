@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 955/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 6 de Junho de 2003:
 
-Berta Maria Henriques Mergulhão Mateus, enfermeira especialista, do quadro de pessoal do Centro Hospitalar de Torres Vedras - autorizado o regime de acumulação de funções públicas por um ano, eventualmente renovável, na base das doze horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e do artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 2 de Junho de 2003.
+[nome], enfermeira especialista, do quadro de pessoal do Centro Hospitalar de Torres Vedras - autorizado o regime de acumulação de funções públicas por um ano, eventualmente renovável, na base das doze horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e do artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 2 de Junho de 2003.
 
 17 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

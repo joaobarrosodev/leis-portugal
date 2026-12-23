@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 181/2002
 
-Deliberação n.º 181/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisado o parecer GJC/625, de 31 de Dezembro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da Farmácia Délio, considerando que:
+Deliberação n.º 181/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisado o parecer GJC/625, de 31 de Dezembro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da [nome], considerando que:
 
-Pela deliberação n.º 815/2001, publicada no Diário da República, 2.ª série, n.º 109, de 11 de Maio de 2001, foi autorizada a transferência da Farmácia Délio, sita na Rua dos Açores, 32, em Lisboa, freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, para a Rua do Trevo, 18, na Quinta do Rouxinol, freguesia de Corroios, concelho do Seixal, distrito de Setúbal;
+Pela deliberação n.º 815/2001, publicada no Diário da República, 2.ª série, n.º 109, de 11 de Maio de 2001, foi autorizada a transferência da [nome], sita na Rua [morada], em Lisboa, freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, para a Rua [morada], na Quinta do Rouxinol, freguesia de Corroios, concelho do Seixal, distrito de Setúbal;
 
-A referida loja autorizada situa-se numa esquina, confrontando com duas ruas e tendo duas entradas, a da Rua do Trevo, 18, e a da Avenida de Luís de Camões, 2, sendo esta última a entrada principal, que permitirá o atendimento ao público;
+A referida loja autorizada situa-se numa esquina, confrontando com duas ruas e tendo duas entradas, a da Rua [morada], e a da Avenida de Luís de Camões, 2, sendo esta última a entrada principal, que permitirá o atendimento ao público;
 
-delibera rectificar a autorização de transferência da Farmácia Délio, concedida pela mencionada deliberação n.º 815/2001, por forma que dela passe a constar a Avenida de Luís de Camões, 2, sita na Quinta do Rouxinol, freguesia de Corroios, concelho do Seixal, distrito de Setúbal.
+delibera rectificar a autorização de transferência da [nome], concedida pela mencionada deliberação n.º 815/2001, por forma que dela passe a constar a Avenida de Luís de Camões, 2, sita na Quinta do Rouxinol, freguesia de Corroios, concelho do Seixal, distrito de Setúbal.
 
 15 de Fevereiro de 2002. - Pelo Conselho de Administração, o Vice-Presidente, Rogério Gaspar.

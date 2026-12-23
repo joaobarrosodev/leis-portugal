@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ Anexo X - Relatório de conformidade legal
 
 Preâmbulo
 
-A Freguesia de João Antão, freguesia do concelho da Guarda, sita na zona norte do distrito da Guarda, no exercício do poder regulamentar constitucionalmente reconhecido às autarquias locais, dispõe de competência para aprovar regulamentos internos e para submeter à assembleia de freguesia os projetos de regulamentos externos da freguesia, nos termos do artigo 241.º da Constituição da República Portuguesa e da alínea h) do n.º 1 do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+A Freguesia de [nome], freguesia do concelho da Guarda, sita na zona norte do distrito da Guarda, no exercício do poder regulamentar constitucionalmente reconhecido às autarquias locais, dispõe de competência para aprovar regulamentos internos e para submeter à assembleia de freguesia os projetos de regulamentos externos da freguesia, nos termos do artigo 241.º da Constituição da República Portuguesa e da alínea h) do n.º 1 do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 No exercício da sua atividade administrativa, a Freguesia encontra-se vinculada aos princípios da legalidade, da prossecução do interesse público, da igualdade, da proporcionalidade, da justiça, da imparcialidade, da boa-fé, da transparência, da boa administração e da proteção dos direitos fundamentais, incluindo o direito à reserva da intimidade da vida privada e à proteção de dados pessoais. Esses princípios impõem uma cultura institucional de integridade, prestação de contas, prevenção de riscos e confiança pública.
 
@@ -228,7 +230,7 @@ Do mesmo modo, o regime aplicável aos titulares de cargos políticos e altos ca
 
 O protótipo facultado evidencia já a necessidade de um documento único que reúna ética profissional, prevenção do assédio, ofertas, conflitos de interesses, sigilo, denúncias e proteção de dados. Contudo, a sua sistemática beneficia de revisão, para eliminar repetições, reforçar a articulação com a lei habilitante, depurar remissões e ajustar a terminologia à técnica normativa usada em regulamentos administrativos portugueses.
 
-Assim, ao abrigo das normas legais habilitantes aplicáveis, e sem prejuízo dos regimes imperativos de fonte legal ou europeia que prevaleçam sobre este instrumento, é aprovado o presente Código Autárquico Integrado de Ética, Conduta, Integridade, Transparência, Proteção de Dados e Prevenção da Corrupção, destinado a vincular os eleitos locais, trabalhadores e demais colaboradores da Freguesia de João Antão, bem como a estabelecer orientações internas de relacionamento com cidadãos, entidades públicas e privadas e demais terceiros.
+Assim, ao abrigo das normas legais habilitantes aplicáveis, e sem prejuízo dos regimes imperativos de fonte legal ou europeia que prevaleçam sobre este instrumento, é aprovado o presente Código Autárquico Integrado de Ética, Conduta, Integridade, Transparência, Proteção de Dados e Prevenção da Corrupção, destinado a vincular os eleitos locais, trabalhadores e demais colaboradores da Freguesia de [nome], bem como a estabelecer orientações internas de relacionamento com cidadãos, entidades públicas e privadas e demais terceiros.
 
 ## TÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -236,7 +238,7 @@ Assim, ao abrigo das normas legais habilitantes aplicáveis, e sem prejuízo dos
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento estabelece o regime interno integrado da Freguesia de João Antão em matéria de ética, conduta, integridade institucional, boa administração, transparência administrativa, prevenção da corrupção e infrações conexas, conflitos de interesses, proteção de denunciantes, proteção de dados pessoais, utilização de recursos e sistemas de informação e relacionamento com terceiros.
+1 - O presente Regulamento estabelece o regime interno integrado da Freguesia de [nome] em matéria de ética, conduta, integridade institucional, boa administração, transparência administrativa, prevenção da corrupção e infrações conexas, conflitos de interesses, proteção de denunciantes, proteção de dados pessoais, utilização de recursos e sistemas de informação e relacionamento com terceiros.
 
 2 - O presente Regulamento integra, harmoniza e substitui, sempre que legalmente admissível, os instrumentos internos autónomos relativos a código de ética e conduta, código de boa administração, código de conduta para prevenção da corrupção e infrações conexas, política de conflitos de interesses, regras de utilização de recursos e sistemas, código de conduta em matéria de proteção de dados e normas de integridade e transparência administrativa.
 
@@ -246,7 +248,7 @@ Assim, ao abrigo das normas legais habilitantes aplicáveis, e sem prejuízo dos
 
 O presente Regulamento visa:
 
-a) Reforçar a prossecução do interesse público e a confiança dos cidadãos na atuação da Freguesia de João Antão.
+a) Reforçar a prossecução do interesse público e a confiança dos cidadãos na atuação da Freguesia de [nome].
 
 b) Prevenir riscos de corrupção, infrações conexas, irregularidades administrativas, violações de deveres funcionais e utilizações indevidas de recursos públicos.
 
@@ -260,9 +262,9 @@ e) Instituir mecanismos de prevenção, deteção, reporte, tratamento e monitor
 
 1 - O presente Regulamento aplica-se, com as adaptações decorrentes da natureza do vínculo e da função exercida:
 
-a) Aos membros da Junta Freguesia de João Antão;
+a) Aos membros da Junta Freguesia de [nome];
 
-b) Aos membros da assembleia de Freguesia de João Antão, na medida compatível com o respetivo estatuto;
+b) Aos membros da assembleia de Freguesia de [nome], na medida compatível com o respetivo estatuto;
 
 c) Aos trabalhadores em funções públicas, independentemente da modalidade de vínculo;
 
@@ -326,13 +328,13 @@ c) Das orientações internas aprovadas pelos órgãos competentes da Freguesia,
 
 ###### Artigo 8.º — Princípio da legalidade
 
-1 - A Freguesia de João Antão e todos os abrangidos pelo presente Regulamento atuam nos termos da Constituição, da lei e do direito da União Europeia aplicável.
+1 - A Freguesia de [nome] e todos os abrangidos pelo presente Regulamento atuam nos termos da Constituição, da lei e do direito da União Europeia aplicável.
 
 2 - Nenhuma ordem, instrução, prática ou costume interno prevalece sobre normas legais imperativas.
 
 ###### Artigo 9.º — Prossecução do interesse público
 
-1 - A atividade da Freguesia de João Antão orienta-se exclusivamente pela prossecução do interesse público legalmente definido.
+1 - A atividade da Freguesia de [nome] orienta-se exclusivamente pela prossecução do interesse público legalmente definido.
 
 2 - É proibida a utilização do cargo, função, informação, influência ou recursos institucionais para benefício privado indevido.
 
@@ -344,7 +346,7 @@ c) Das orientações internas aprovadas pelos órgãos competentes da Freguesia,
 
 ###### Artigo 11.º — Transparência e prestação de contas
 
-1 - A Freguesia de João Antão promove uma cultura de transparência, compreensibilidade, registo e fundamentação dos atos praticados.
+1 - A Freguesia de [nome] promove uma cultura de transparência, compreensibilidade, registo e fundamentação dos atos praticados.
 
 2 - Quem exerça funções públicas deve poder justificar, a todo o tempo, a legalidade, necessidade, adequação e rastreabilidade da atuação adotada.
 
@@ -462,7 +464,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 22.º — Relações internas e proibição de assédio
 
-1 - A Freguesia de João Antão promove um ambiente de trabalho respeitador da dignidade da pessoa humana, da urbanidade, da cooperação e da confiança institucional.
+1 - A Freguesia de [nome] promove um ambiente de trabalho respeitador da dignidade da pessoa humana, da urbanidade, da cooperação e da confiança institucional.
 
 2 - É proibida qualquer prática de assédio no trabalho, em contexto interno ou externo, quando relacionada com o exercício de funções, independentemente de ocorrer presencialmente, por via eletrónica ou por qualquer outro meio de comunicação.
 
@@ -480,7 +482,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 24.º — Dever de denúncia e tramitação
 
-1 - Qualquer pessoa abrangida pelo presente Regulamento que tenha conhecimento de factos suscetíveis de integrar assédio deve comunicá-los, sem demora, por escrito, ao superior hierárquico competente, ao presidente da Junta de Freguesia de João Antão ou através do canal interno de denúncia.
+1 - Qualquer pessoa abrangida pelo presente Regulamento que tenha conhecimento de factos suscetíveis de integrar assédio deve comunicá-los, sem demora, por escrito, ao superior hierárquico competente, ao presidente da Junta de Freguesia de [nome] ou através do canal interno de denúncia.
 
 2 - A denúncia deve conter, sempre que possível, a descrição dos factos, a indicação de data, hora, local, intervenientes e os meios de prova disponíveis.
 
@@ -498,7 +500,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 26.º — Responsabilidade e medidas preventivas
 
-1 - A Freguesia de João Antão, enquanto entidade empregadora pública, assegura a prevenção do assédio através de formação, sensibilização, canais internos de comunicação de irregularidades, divulgação do presente Regulamento e promoção de uma cultura de respeito e cooperação.
+1 - A Freguesia de [nome], enquanto entidade empregadora pública, assegura a prevenção do assédio através de formação, sensibilização, canais internos de comunicação de irregularidades, divulgação do presente Regulamento e promoção de uma cultura de respeito e cooperação.
 
 2 - Os dirigentes e responsáveis funcionais devem agir preventivamente sempre que detetem conflitos interpessoais, indícios de intimidação ou padrões de comportamento compatíveis com assédio.
 
@@ -514,7 +516,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 28.º — Prestação imediata de serviços
 
-1 - Os serviços da Freguesia de João Antão devem, sempre que a natureza do pedido o permita, assegurar resposta imediata e adequada ao requerente.
+1 - Os serviços da Freguesia de [nome] devem, sempre que a natureza do pedido o permita, assegurar resposta imediata e adequada ao requerente.
 
 2 - Quando a resposta imediata não seja possível, o serviço deve informar o requerente sobre o motivo da limitação e o procedimento aplicável.
 
@@ -560,11 +562,11 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 1 - É proibida a intervenção em atos, decisões, propostas, pareceres, procedimentos de recrutamento, contratação, aquisição, atribuição de apoios ou avaliação que beneficiem ou possam beneficiar familiar, afim, pessoa em união de facto, convivente, sócio, cliente habitual ou pessoa com quem exista relação de proximidade suscetível de comprometer a imparcialidade.
 
-2 - A Freguesia de João Antão adota medidas organizativas de prevenção de nepotismo, incluindo segregação funcional, dupla validação e registo reforçado em áreas de risco.
+2 - A Freguesia de [nome] adota medidas organizativas de prevenção de nepotismo, incluindo segregação funcional, dupla validação e registo reforçado em áreas de risco.
 
 ###### Artigo 35.º — Registo de interesses
 
-1 - A Freguesia de João Antão mantém registo interno de interesses relevante para efeitos de prevenção, controlo e auditoria, sem prejuízo dos regimes públicos de publicidade legalmente previstos.
+1 - A Freguesia de [nome] mantém registo interno de interesses relevante para efeitos de prevenção, controlo e auditoria, sem prejuízo dos regimes públicos de publicidade legalmente previstos.
 
 2 - O registo deve ser atualizado no início de funções, sempre que ocorra alteração relevante e, pelo menos, uma vez por ano para titulares de posições de maior risco.
 
@@ -572,7 +574,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 4 - A declaração, registo ou informação relevante sobre interesses deve ser atualizada sempre que ocorra alteração superveniente materialmente relevante.
 
-5 - As funções de risco elevado estão sujeitas a reavaliação periódica, nos termos definidos pela Freguesia de João Antão.
+5 - As funções de risco elevado estão sujeitas a reavaliação periódica, nos termos definidos pela Freguesia de [nome].
 
 ## TÍTULO V — OFERTAS, HOSPITALIDADES E BENEFÍCIOS
 
@@ -600,15 +602,15 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 39.º — Ofertas institucionais
 
-1 - As ofertas recebidas em nome da Freguesia de João Antão e cuja recusa seja suscetível de ser interpretada como quebra grave de cortesia institucional devem ser entregues à guarda da Freguesia.
+1 - As ofertas recebidas em nome da Freguesia de [nome] e cuja recusa seja suscetível de ser interpretada como quebra grave de cortesia institucional devem ser entregues à guarda da Freguesia.
 
-2 - O destino final das ofertas cabe à Junta Freguesia de João Antão, que delibera sobre a sua devolução, afetação ao património da Freguesia, utilização institucional, exposição, arquivo ou entrega a entidade sem fins lucrativos, conforme a natureza do bem.
+2 - O destino final das ofertas cabe à Junta Freguesia de [nome], que delibera sobre a sua devolução, afetação ao património da Freguesia, utilização institucional, exposição, arquivo ou entrega a entidade sem fins lucrativos, conforme a natureza do bem.
 
 ###### Artigo 40.º — Hospitalidade, convites, viagens e patrocínios
 
 1 - A aceitação de convites para eventos, refeições, deslocações, alojamento ou iniciativas com custos associados só é admissível quando exista interesse institucional direto, representação funcional adequada e inexistência de risco de condicionamento.
 
-2 - As deslocações, estadias ou inscrições suportadas por terceiros carecem de autorização prévia do presidente da junta de Freguesia de João Antão ou do órgão competente e de registo obrigatório.
+2 - As deslocações, estadias ou inscrições suportadas por terceiros carecem de autorização prévia do presidente da junta de Freguesia de [nome] ou do órgão competente e de registo obrigatório.
 
 3 - É proibida a aceitação de patrocínios ou benefícios que possam comprometer a independência institucional ou criar relação de dependência indevida.
 
@@ -616,7 +618,7 @@ e) Colaboração nos procedimentos de auditoria, monitorização e controlo inte
 
 ###### Artigo 41.º — Política de tolerância zero
 
-1 - A Freguesia de João Antão adota política de tolerância zero relativamente a corrupção, peculato, participação económica em negócio, tráfico de influência, recebimento indevido de vantagem, concussão, abuso de poder, favorecimento, fraude, branqueamento de capitais e demais infrações conexas.
+1 - A Freguesia de [nome] adota política de tolerância zero relativamente a corrupção, peculato, participação económica em negócio, tráfico de influência, recebimento indevido de vantagem, concussão, abuso de poder, favorecimento, fraude, branqueamento de capitais e demais infrações conexas.
 
 2 - A qualificação jurídico-penal dos factos rege-se exclusivamente pela lei penal e demais regimes legais aplicáveis.
 
@@ -646,13 +648,13 @@ i) Reforço documental e de rastreabilidade em pagamentos, inventários e gestã
 
 1 - A deteção de irregularidades pode resultar de auditorias, denúncias, controlos internos, análise documental, cruzamento de informação, monitorização digital, inspeções ou comunicação de entidades externas.
 
-2 - Verificados indícios bastantes, a Freguesia de João Antão adota as medidas cautelares, procedimentais e participativas legalmente adequadas, incluindo comunicação às entidades competentes.
+2 - Verificados indícios bastantes, a Freguesia de [nome] adota as medidas cautelares, procedimentais e participativas legalmente adequadas, incluindo comunicação às entidades competentes.
 
 ## TÍTULO VII — CANAL DE DENÚNCIAS E PROTEÇÃO DE DENUNCIANTES
 
 ###### Artigo 44.º — Canal de denúncias
 
-1 - A Freguesia de João Antão assegura a existência de canal interno de denúncias, autónomo, seguro, confidencial e acessível.
+1 - A Freguesia de [nome] assegura a existência de canal interno de denúncias, autónomo, seguro, confidencial e acessível.
 
 2 - O canal admite denúncias escritas e verbais, identificadas ou anónimas, nos termos da lei aplicável.
 
@@ -686,7 +688,7 @@ i) Reforço documental e de rastreabilidade em pagamentos, inventários e gestã
 
 ###### Artigo 48.º — Princípios gerais
 
-1 - O tratamento de dados pessoais pela Freguesia de João Antão obedece aos princípios da licitude, lealdade, transparência, limitação das finalidades, minimização, exatidão, limitação da conservação, integridade, confidencialidade e responsabilidade demonstrada.
+1 - O tratamento de dados pessoais pela Freguesia de [nome] obedece aos princípios da licitude, lealdade, transparência, limitação das finalidades, minimização, exatidão, limitação da conservação, integridade, confidencialidade e responsabilidade demonstrada.
 
 2 - Todos os serviços devem assegurar proteção de dados desde a conceção e por defeito, em cada procedimento, sistema, formulário, plataforma ou operação de tratamento.
 
@@ -698,7 +700,7 @@ i) Reforço documental e de rastreabilidade em pagamentos, inventários e gestã
 
 ###### Artigo 50.º — Direitos dos titulares
 
-1 - A Freguesia de João Antão assegura mecanismos adequados para exercício dos direitos de informação, acesso, retificação, apagamento, limitação, oposição e, quando aplicável, portabilidade.
+1 - A Freguesia de [nome] assegura mecanismos adequados para exercício dos direitos de informação, acesso, retificação, apagamento, limitação, oposição e, quando aplicável, portabilidade.
 
 2 - O exercício de direitos é apreciado dentro dos prazos legais e com fundamentação bastante em caso de limitação ou recusa.
 
@@ -706,7 +708,7 @@ i) Reforço documental e de rastreabilidade em pagamentos, inventários e gestã
 
 1 - Os dados pessoais são conservados apenas pelo período necessário às finalidades do tratamento ou ao cumprimento de obrigações legais.
 
-2 - A Freguesia de João Antão adota medidas técnicas e organizativas adequadas à proteção de dados, incluindo controlo de acessos, gestão de perfis, pseudonimização quando adequada, cópias de segurança, cifragem, registo de operações, políticas de palavra-passe e formação de utilizadores.
+2 - A Freguesia de [nome] adota medidas técnicas e organizativas adequadas à proteção de dados, incluindo controlo de acessos, gestão de perfis, pseudonimização quando adequada, cópias de segurança, cifragem, registo de operações, políticas de palavra-passe e formação de utilizadores.
 
 3 - A subcontratação de operações de tratamento depende de contrato escrito com cláusulas de proteção de dados e garantias suficientes de segurança e conformidade.
 
@@ -714,7 +716,7 @@ i) Reforço documental e de rastreabilidade em pagamentos, inventários e gestã
 
 1 - Qualquer utilizador que detete ou suspeite de violação de dados pessoais deve comunicá-la imediatamente ao Encarregado de Proteção de Dados e ao responsável interno designado.
 
-2 - A Freguesia de João Antão adota procedimento interno de avaliação, contenção, registo, notificação e mitigação de violações de dados pessoais.
+2 - A Freguesia de [nome] adota procedimento interno de avaliação, contenção, registo, notificação e mitigação de violações de dados pessoais.
 
 3 - A notificação à CNPD e a comunicação aos titulares são efetuadas quando legalmente exigidas.
 
@@ -732,7 +734,7 @@ As transferências de dados para fora do espaço juridicamente permitido ou para
 
 ###### Artigo 55.º — Princípios de utilização
 
-1 - Os recursos e sistemas da Freguesia de João Antão destinam-se prioritariamente ao exercício de funções públicas e à prossecução das atribuições da autarquia.
+1 - Os recursos e sistemas da Freguesia de [nome] destinam-se prioritariamente ao exercício de funções públicas e à prossecução das atribuições da autarquia.
 
 2 - A utilização pessoal residual apenas é admissível quando expressamente autorizada, socialmente adequada, sem custo relevante, sem interferência com o serviço e sem comprometer a segurança, a produtividade ou a imagem institucional.
 
@@ -804,13 +806,13 @@ As transferências de dados para fora do espaço juridicamente permitido ou para
 
 ###### Artigo 64.º — Competências internas
 
-1 - Compete à Junta Freguesia de João Antão assegurar a execução, monitorização e revisão do presente Regulamento.
+1 - Compete à Junta Freguesia de [nome] assegurar a execução, monitorização e revisão do presente Regulamento.
 
 2 - O presidente da junta coordena a implementação operacional, sem prejuízo das competências próprias do Encarregado de Proteção de Dados, do responsável pelo controlo interno e de outros responsáveis funcionalmente designados.
 
 ###### Artigo 65.º — Auditorias, monitorização e relatórios
 
-1 - A Freguesia de João Antão promove auditorias internas periódicas e outras ações de controlo adequadas às áreas de risco.
+1 - A Freguesia de [nome] promove auditorias internas periódicas e outras ações de controlo adequadas às áreas de risco.
 
 2 - São elaborados relatórios periódicos de execução, incluindo indicadores de formação, denúncias, conflitos de interesses, ofertas registadas, incidentes de segurança, violações de dados e medidas corretivas.
 
@@ -820,7 +822,7 @@ As transferências de dados para fora do espaço juridicamente permitido ou para
 
 1 - O presente Regulamento é objeto de avaliação anual quanto à sua execução e adequação material.
 
-2 - A avaliação considera alterações legislativas, recomendações de autoridades, evolução tecnológica, resultados de auditoria, incidentes ocorridos e necessidades específicas da Freguesia de João Antão.
+2 - A avaliação considera alterações legislativas, recomendações de autoridades, evolução tecnológica, resultados de auditoria, incidentes ocorridos e necessidades específicas da Freguesia de [nome].
 
 ## TÍTULO XII — RESPONSABILIDADE E SANÇÕES
 
@@ -852,7 +854,7 @@ Sempre que a gravidade, natureza ou enquadramento legal dos factos o imponham, a
 
 ###### Artigo 71.º — Articulação com outros instrumentos internos
 
-1 - O presente Regulamento articula-se com o plano de prevenção de riscos de corrupção e infrações conexas, com o sistema de controlo interno, com as políticas de segurança da informação, com o regulamento de organização dos serviços e com os demais instrumentos internos da Freguesia de João Antão.
+1 - O presente Regulamento articula-se com o plano de prevenção de riscos de corrupção e infrações conexas, com o sistema de controlo interno, com as políticas de segurança da informação, com o regulamento de organização dos serviços e com os demais instrumentos internos da Freguesia de [nome].
 
 2 - Em caso de conflito entre instrumentos internos, prevalece o presente Regulamento, salvo se outro instrumento concretizar exigência legal especial imperativa.
 
@@ -866,7 +868,7 @@ Sempre que a gravidade, natureza ou enquadramento legal dos factos o imponham, a
 
 1 - O presente Regulamento é divulgado internamente por meios adequados, disponibilizado no sítio institucional quando legalmente exigido ou adequado e integrado nos processos de acolhimento e formação dos destinatários.
 
-2 - A Freguesia de João Antão assegura ações de formação inicial e contínua sobre o conteúdo do presente Regulamento.
+2 - A Freguesia de [nome] assegura ações de formação inicial e contínua sobre o conteúdo do presente Regulamento.
 
 ###### Artigo 74.º — Norma revogatória interna
 
@@ -896,7 +898,7 @@ Contacto institucional:
 
 Eu, abaixo assinado/a, na qualidade supra identificada, declaro, sob compromisso de honra, que:
 
-a) Tomei conhecimento integral do Código Autárquico Integrado de Ética, Conduta, Integridade, Transparência, Proteção de Dados e Prevenção da Corrupção da Freguesia de João Antão;
+a) Tomei conhecimento integral do Código Autárquico Integrado de Ética, Conduta, Integridade, Transparência, Proteção de Dados e Prevenção da Corrupção da Freguesia de [nome];
 
 b) Li e compreendi os deveres, princípios e regras nele previstos;
 
@@ -1179,7 +1181,7 @@ O presente relatório acompanha o projeto de regulamento e visa demonstrar a sua
 
 2 - Conformidade orgânica
 
-A competência regulamentar da freguesia encontra respaldo no artigo 241.º da Constituição e, ao nível legal, na competência da Junta Freguesia de João Antão para aprovar regulamentos internos e para elaborar e submeter à aprovação da assembleia de freguesia projetos de regulamentos externos da freguesia.
+A competência regulamentar da freguesia encontra respaldo no artigo 241.º da Constituição e, ao nível legal, na competência da Junta Freguesia de [nome] para aprovar regulamentos internos e para elaborar e submeter à aprovação da assembleia de freguesia projetos de regulamentos externos da freguesia.
 
 3 - Conformidade material
 
@@ -1187,7 +1189,7 @@ O projeto densifica internamente deveres de conduta, mecanismos de prevenção e
 
 O projeto acomoda a obrigação de utilização do modelo legal de declaração de inexistência de conflitos de interesses, tendo em conta que a entrada em vigor da [Portaria n.º 185/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-2024-877061176) foi diferida para 14 de agosto de 2026 pela [Portaria n.º 287-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/287-a-2025-932179904).
 
-O projeto desenvolve ainda o núcleo já presente no protótipo facultado pela Freguesia de João Antão, mas corrige insuficiências de sistemática, de delimitação subjetiva, de articulação entre regimes e de densificação procedimental.
+O projeto desenvolve ainda o núcleo já presente no protótipo facultado pela Freguesia de [nome], mas corrige insuficiências de sistemática, de delimitação subjetiva, de articulação entre regimes e de densificação procedimental.
 
 4 - Limites materiais e reservas de lei
 

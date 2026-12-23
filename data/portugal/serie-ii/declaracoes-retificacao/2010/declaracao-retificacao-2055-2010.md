@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2055/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 14 908/2010, inserido no Diário da República, 2.ª série, n.º 189, de 28 de Setembro de 2010, a p. 48 544, rectifica-se que onde se lê «Por despacho de 17 de Setembro de 2010, do Presidente do Instituto Politécnico de Santarém, foi autorizada a mobilidade interna intercarreiras da Coordenadora Técnica, da Escola Superior Agrária, deste Instituto, Maria da Conceição Silva Neto» deve ler-se «Por despacho de 17 de Setembro de 2010, do presidente do Instituto Politécnico de Santarém, foi autorizada a mobilidade interna intercarreiras da coordenadora técnica, da Escola Superior Agrária, deste Instituto, Maria da Conceição Silva Neto Azevedo».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 14 908/2010, inserido no Diário da República, 2.ª série, n.º 189, de 28 de Setembro de 2010, a p. 48 544, rectifica-se que onde se lê «Por despacho de 17 de Setembro de 2010, do Presidente do Instituto Politécnico de Santarém, foi autorizada a mobilidade interna intercarreiras da Coordenadora Técnica, da Escola Superior Agrária, deste Instituto, [nome]» deve ler-se «Por despacho de 17 de Setembro de 2010, do presidente do Instituto Politécnico de Santarém, foi autorizada a mobilidade interna intercarreiras da coordenadora técnica, da Escola Superior Agrária, deste Instituto, [nome]».
 
 30 de Setembro de 2010. - O Administrador, Pedro Maria Nogueira Carvalho.
 

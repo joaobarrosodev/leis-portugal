@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,27 +112,27 @@ Fixação de um prazo de vigência do contrato a celebrar de 300 dias;
 
 Opção pelo critério de adjudicação do mais baixo preço.
 
-5 - Relativamente à tramitação procedimental, e de acordo com o despacho do Sr. Vereador Dr. Domingos Bragança, datado de 20/7/2009, serão convidadas as seguintes entidades: Casais - Engenharia e Construção, S. A.; COMBITUR - Construções Imobiliárias e Turísticas, S. A. e Costeira Empreiteiros - Soc. de Construções, S. A.
+5 - Relativamente à tramitação procedimental, e de acordo com o despacho do Sr. Vereador Dr. [nome], datado de 20/7/2009, serão convidadas as seguintes entidades: Casais - Engenharia e Construção, S. A.; COMBITUR - Construções Imobiliárias e Turísticas, S. A. e Costeira Empreiteiros - Soc. de Construções, S. A.
 
 6 - Para a condução do procedimento propõe-se a designação do seguinte júri:
 
 Efectivos:
 
-a) Presidente: Joaquim Josias Silva Antunes Almeida de Carvalho - Director do Departamento de Obras Municipais
+a) Presidente: [nome] - Director do Departamento de Obras Municipais
 
-b) Vogal: Vitor Manuel Abreu Fernandes - Director do Departamento de Projectos e Planeamento Urbanístico;
+b) Vogal: [nome] - Director do Departamento de Projectos e Planeamento Urbanístico;
 
-c) Vogal - Elsa Maria Ferreira Cordeiro de Almeida - Chefe de Divisão Administrativa.
+c) Vogal - [nome] - Chefe de Divisão Administrativa.
 
 Suplentes:
 
-a) Vogal: Maria Fernanda Fernandes Castro - Chefe de Divisão de Empreitadas;
+a) Vogal: [nome] - Chefe de Divisão de Empreitadas;
 
-b) Vogal: Maria Joana Rangel da Gama Lobo Xavier - Directora do Departamento de Administração Geral.
+b) Vogal: [nome] - Directora do Departamento de Administração Geral.
 
 É designado para secretariar o júri:
 
-Silvana Leite Torres Peixoto - Coordenadora Técnica do Departamento de Obras Municipais.
+[nome] - Coordenadora Técnica do Departamento de Obras Municipais.
 
 7 - Para aprovação de Erros e Omissões propõe-se que o Júri do Procedimento tenha competências para a sua aprovação, desde que não seja alterado o preço base e o prazo de execução.
 

@@ -4,7 +4,7 @@ id: pt:dre:1204135675:por
 title: Deliberação n.º 1410/2026
 short_title: null
 summary: Altera, por erro material, o Despacho n.º 977/2024, de 25 de janeiro, relativamente à situação jurídica funcional
-  da trabalhadora Esmeralda das Neves Figueiredo.
+  da trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +85,11 @@ validation:
 
 # Deliberação n.º 1410/2026
 
-Por deliberação de 02-11-2026, do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., foi ratificada a decisão de autorização de retificação da lista nominativa dos trabalhadores reafetados à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., publicada através do Despacho n.º 977/2024 no Diário da República, 2.ª série, n.º 18, de 25 de janeiro de 2024, por ter ocorrido um erro material, procedendo-se, ao abrigo do disposto no artigo 174.º do Código do Procedimento Administrativo, à retificação da linha da referida lista correspondente à trabalhadora Esmeralda das Neves Figueiredo, a qual passa a ter a seguinte redação:
+Por deliberação de 02-11-2026, do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., foi ratificada a decisão de autorização de retificação da lista nominativa dos trabalhadores reafetados à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., publicada através do Despacho n.º 977/2024 no Diário da República, 2.ª série, n.º 18, de 25 de janeiro de 2024, por ter ocorrido um erro material, procedendo-se, ao abrigo do disposto no artigo 174.º do Código do Procedimento Administrativo, à retificação da linha da referida lista correspondente à trabalhadora [nome], a qual passa a ter a seguinte redação:
 
 | « | Nome | Carreira | Categoria | Posição remuneratória | Nível remuneratório | Situação jurídica funcional | Unidade orgânica de reafetação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Esmeralda das Neves. Figueiredo | Assistente operacional | Assistente operacional | – | – | CTFP por tempo indeterminado a tempo parcial | Unidade de Cultura. | » |
+| [nome]. [nome] | Assistente operacional | Assistente operacional | – | – | CTFP por tempo indeterminado a tempo parcial | Unidade de Cultura. | » |
 
 A presente deliberação produz efeitos retroativos a 1 de janeiro de 2024, data de produção de efeitos do ato alterado.
 

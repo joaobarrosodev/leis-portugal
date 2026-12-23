@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Juízo de Instância Criminal de Grândola/Juízo de Instância Criminal de Alc�
 
 Juízo de competência genérica de Odemira - 1.
 
-20 de Maio de 2009. - A Juíza-Secretária, Maria João Sousa e Faro.
+20 de Maio de 2009. - A Juíza-Secretária, [nome].
 
 201818842

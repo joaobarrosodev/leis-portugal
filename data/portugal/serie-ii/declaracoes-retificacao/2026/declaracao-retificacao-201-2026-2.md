@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 27, de 9 de fevereiro de 2026, o Edital n.º 136/2026, retifica-se que onde se lê:
 
-«Professora Doutora Ana Maria Grego Dias Sobral Canhestro - Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Beja.»
+«Professora [nome] - Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Beja.»
 
 deve ler-se:
 
-«Prof.ª Doutora Ana Maria Grego Dias Sobral Canhestro - professora coordenadora da Escola Superior de Saúde do Instituto Politécnico de Beja.»
+«Prof.ª [nome] - professora coordenadora da Escola Superior de Saúde do Instituto Politécnico de Beja.»
 
 E onde se lê:
 
-«Professora Doutora Alexandre Andrade Martins dos Ramos, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Setúbal.»
+«Professora [nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Setúbal.»
 
 deve ler-se:
 
-«Prof. Doutor Lino Alexandre Andrade Martins dos Ramos, professor coordenador da Escola Superior de Saúde do Instituto Politécnico de Setúbal.»
+«Prof. [nome], professor coordenador da Escola Superior de Saúde do Instituto Politécnico de Setúbal.»
 
 3 de março de 2026. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

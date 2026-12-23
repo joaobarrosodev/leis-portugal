@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,8 +76,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2166707:por
-  label: "Exonerado Armando Abel Castelo Trigo de Abreu pela RES.74/97(2ªSÉRIE).1997.07.24.PCM DR.IIS [180] de 06/Ago/1997\0\
-    7\0"
+  label: "Exonerado [nome] pela RES.74/97(2ªSÉRIE).1997.07.24.PCM DR.IIS [180] de 06/Ago/1997\07\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/74-1997-2166707
   date: '1997-07-24'
 - type: corrected_by

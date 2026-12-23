@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Edital n.º 405/2001 (2.ª série). - Por despacho da presidente do conselho directivo do ISCA da UA de 14 de Maio de 2001, no uso de competência delegada:
 
-Professor-adjunto João Carlos Lopes Batista - concedida a equiparação a bolseiro fora do País no período que decorre entre 18 e 25 de Maio de 2001, a fim de se deslocar a Toronto, Canadá.
+Professor-adjunto [nome] - concedida a equiparação a bolseiro fora do País no período que decorre entre 18 e 25 de Maio de 2001, a fim de se deslocar a Toronto, Canadá.
 
 14 de Maio de 2001. - A Presidente do Conselho Directivo, Elda Guimarães.

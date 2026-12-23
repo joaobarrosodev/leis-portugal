@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,17 +172,17 @@ g) Um representante do agrupamento de escolas e jardins-de-infância do concelho
 
 h) Um representante dos apoios educativos;
 
-i) Um representante do 2.º ciclo do EB do Externato Irene Lisboa;
+i) Um representante do 2.º ciclo do [nome];
 
-j) Um representante do 3.º ciclo do EB do Externato Irene Lisboa;
+j) Um representante do 3.º ciclo do [nome];
 
-k) Um representante do ensino secundário do Externato Irene Lisboa;
+k) Um representante do ensino secundário do [nome];
 
-l) Um representante da Associação de Estudantes do Externato Irene Lisboa;
+l) Um representante da Associação de Estudantes do [nome];
 
 m) Um representante da Associação de Pais e Encarregados de Educação da Escola do 1.º Ciclo do Ensino Básico do concelho de Arruda dos Vinhos;
 
-n) Um representante da Associação de Pais dos Alunos do Externato Irene Lisboa;
+n) Um representante da Associação de Pais dos Alunos do [nome];
 
 o) Um representante da IPSS (Santa Casa da Misericórdia);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 642/2003 - AP. - Por despacho do conselho de administração do Centro Hospitalar de Coimbra de 1 de Abril de 2003:
 
-Carlos Manuel Fortunato Pires, assistente administrativo - nomeação provisória nos termos dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, exonerado do quadro de pessoal desta Instituição, com efeitos àquela data, nos termos do n.º 10 do artigo 6.º do referido decreto-lei.
+[nome], assistente administrativo - nomeação provisória nos termos dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, exonerado do quadro de pessoal desta Instituição, com efeitos àquela data, nos termos do n.º 10 do artigo 6.º do referido decreto-lei.
 
 15 de Maio de 2003. - O Director do Serviço de Pessoal, João Tomé Fèteira.

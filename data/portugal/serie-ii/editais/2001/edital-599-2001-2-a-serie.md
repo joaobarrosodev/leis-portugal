@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Artur Fernando Arede Correia Cristóvão, professor catedrático de Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático de Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Pedro Manuel Teixeira Botelho Hespanha, professor associado da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor Manuel Carlos Ferreira da Silva, professor associado do Instituto de Ciências Sociais da Universidade do Minho.
+Doutor [nome], professor associado do Instituto de Ciências Sociais da Universidade do Minho.
 
-Doutor João Pinto Guerreiro, professor associado da Faculdade de Economia da Universidade do Algarve.
+Doutor [nome], professor associado da Faculdade de Economia da Universidade do Algarve.
 
-Doutor Joaquim da Silva Lourenço, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Francisco Xavier Miranda de Avillez, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Fernando Silva Oliveira Baptista, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Fernando Belo Moreira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor João Lemos de Castro Caldas, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Carlos José de Almeida Noème, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Raul da Fonseca Fernandes Jorge, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

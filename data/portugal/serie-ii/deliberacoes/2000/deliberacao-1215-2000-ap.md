@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1215/2000 - AP. - Por deliberação do conselho de administração de 26 de Abril de 2000:
 
-Sandra Cristina Brito Correia Alves - nomeada, provisoriamente, pelo período probatório de um ano e por urgente conveniência de serviço, desde 1 de Maio de 2000, precedendo concurso, técnica de 2.ª classe de farmácia do quadro deste Hospital, escalão 1, índice 110. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, provisoriamente, pelo período probatório de um ano e por urgente conveniência de serviço, desde 1 de Maio de 2000, precedendo concurso, técnica de 2.ª classe de farmácia do quadro deste Hospital, escalão 1, índice 110. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Junho de 2000. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

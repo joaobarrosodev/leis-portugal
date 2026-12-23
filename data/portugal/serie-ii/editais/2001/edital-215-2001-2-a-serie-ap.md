@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Edital n.º 215/2001 (2.ª série) - AP. - Dr. Agostinho Peixoto Fernandes, presidente da Câmara Municipal de Vila Nova de Famalicão:
 
-Torna público que a Câmara Municipal deliberou, por unanimidade, em reunião de 29 de Março de 2001, submeter, nos termos do artigo 118.º do Código do Procedimento Administrativo, a inquérito público, pelo prazo de 30 dias a contar da publicação do presente edital, a proposta do projecto do Regulamento do Arquivo Municipal Alberto Sampaio, que a seguir se publica na íntegra.
+Torna público que a Câmara Municipal deliberou, por unanimidade, em reunião de 29 de Março de 2001, submeter, nos termos do artigo 118.º do Código do Procedimento Administrativo, a inquérito público, pelo prazo de 30 dias a contar da publicação do presente edital, a proposta do projecto do Regulamento do Arquivo Municipal [nome], que a seguir se publica na íntegra.
 
 O referido documento encontra-se à disposição do público, para consulta, nos serviços de atendimento no edifício dos Paços do Concelho, durante as horas normais de expediente.
 
 5 de Abril de 2001. - O Presidente da Câmara, Agostinho Peixoto Fernandes.
 
-Projecto do Regulamento do Arquivo Municipal Alberto Sampaio
+Projecto do Regulamento do Arquivo Municipal [nome]
 
 Nota introdutória
 
@@ -108,7 +110,7 @@ O presente Regulamento é elaborado no uso da competência prevista no artigo 53
 
 Nota descritiva
 
-A elaboração do Regulamento do Arquivo Municipal Alberto Sampaio resulta da necessidade de se estabelecer normas e critérios de organização dos arquivos dos diferentes órgãos e serviços da Câmara Municipal de Vila Nova de Famalicão, tendo em vista a sua gestão integrada. Este objectivo surge da necessidade de adequar a regulamentação do arquivo à estrutura orgânica da Câmara Municipal, vigente desde 1992.
+A elaboração do Regulamento do Arquivo Municipal [nome] resulta da necessidade de se estabelecer normas e critérios de organização dos arquivos dos diferentes órgãos e serviços da Câmara Municipal de Vila Nova de Famalicão, tendo em vista a sua gestão integrada. Este objectivo surge da necessidade de adequar a regulamentação do arquivo à estrutura orgânica da Câmara Municipal, vigente desde 1992.
 
 Por outro lado, trata-se de lidar com o aumento de volume documental que se tem vindo a verificar, originado pela constante evolução da actividade municipal, que obriga a uma sistematização e metodologia dos procedimentos, tanto a nível administrativo, como a nível técnico, para tratamento da documentação.
 
@@ -122,7 +124,7 @@ Regulamento
 
 ###### Artigo 1.º
 
-O presente Regulamento estabelece normas gerais de funcionamento do Arquivo Municipal Alberto Sampaio, designado abreviadamente por AMAS, entendido como um dos serviços da Câmara Municipal de Vila Nova de Famalicão com atribuições nas áreas de apoio técnico e administrativo, na dependência do Departamento Administrativo e Financeiro através da Divisão de Arquivos e Logística.
+O presente Regulamento estabelece normas gerais de funcionamento do Arquivo Municipal [nome], designado abreviadamente por AMAS, entendido como um dos serviços da Câmara Municipal de Vila Nova de Famalicão com atribuições nas áreas de apoio técnico e administrativo, na dependência do Departamento Administrativo e Financeiro através da Divisão de Arquivos e Logística.
 
 ###### Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1195/2009
 
 Por ter saído com inexactidão no Diário da República, n.º 78, 2.ª Série, de 22 Abril de 2009, despacho n.º 10477/2009, rectifica-se o seguinte:
 
-Onde se lê "a assistente Principal Maria Georgina Pinto de Figueiredo, com efeitos a 23/12/2009, motivada pela nomeação definitiva" Deve ler-se "a assistente Principal Maria Georgina Pinto de Figueiredo, com efeitos a 23/12/2008, motivada pela nomeação definitiva".
+Onde se lê "a assistente Principal [nome], com efeitos a 23/12/2009, motivada pela nomeação definitiva" Deve ler-se "a assistente Principal [nome], com efeitos a 23/12/2008, motivada pela nomeação definitiva".
 
 27 de Abril de 2009. - A Presidente do Conselho Executivo, Margarida Amélia da Silva Violante.
 

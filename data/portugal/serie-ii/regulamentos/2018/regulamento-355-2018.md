@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ A taxa anual devida à CAAJ pelos agentes de execução e sociedades de agentes 
 
 ###### Artigo 5.º — Liquidação e pagamento
 
-1 - As quantias devidas pelos atos e serviços prestados pela CAAJ, referidos no artigo 3.º, do presente regulamento, são liquidadas e pagas no momento da apresentação do pedido, a efetuar através do e-mail caaj@caaj.pt, conforme estabelecido no n.º 2 do artigo 8.º da Portaria n.º 90/2015, de 25 de março.
+1 - As quantias devidas pelos atos e serviços prestados pela CAAJ, referidos no artigo 3.º, do presente regulamento, são liquidadas e pagas no momento da apresentação do pedido, a efetuar através do e-mail [número], conforme estabelecido no n.º 2 do artigo 8.º da Portaria n.º 90/2015, de 25 de março.
 
 2 - O prazo para pagamento da taxa a que se refere o n.º 1 do artigo 2.º do presente Regulamento, devida pelos administradores judiciais, é de 30 (trinta) dias subsequentes à notificação da nomeação, conforme previsto no artigo 5.º da Portaria n.º 90/2015, de 25 de março.
 
@@ -155,9 +157,9 @@ A taxa anual devida à CAAJ pelos agentes de execução e sociedades de agentes 
 
 3 - Os procedimentos administrativos necessários à transferência para a CAAJ do produto da taxa de acompanhamento, fiscalização e disciplina dos agentes de execução são objeto de protocolo entre a CAAJ e a Ordem dos Solicitadores e dos Agentes de Execução, conforme previsto no n.º 4 do artigo 6.º da Portaria n.º 90/2015, de 25 de março.
 
-4 - O pagamento das quantias devidas à CAAJ pelos atos e serviços previstos nos n.os 1 e 2 do artigo 7.º da Portaria n.º 90/2015, de 25 de março, é efetuado através de transferência bancária para o IBAN (International Bank Account Number) PT50 0781 0112 9112000003476, considerando-se existir boa cobrança após a respetiva consignação, a verificar através da identificação do ato, do serviço, do número de processos e de verbas, consoante os casos, devendo para o efeito enviar para o e-mail caaj@caaj.pt, quando do pedido da prática dos atos e ou serviços pretendidos, o comprovativo de pagamento, bem como a identificação profissional.
+4 - O pagamento das quantias devidas à CAAJ pelos atos e serviços previstos nos n.os 1 e 2 do artigo 7.º da Portaria n.º 90/2015, de 25 de março, é efetuado através de transferência bancária para o IBAN (International Bank Account Number) [número], considerando-se existir boa cobrança após a respetiva consignação, a verificar através da identificação do ato, do serviço, do número de processos e de verbas, consoante os casos, devendo para o efeito enviar para o e-mail [número], quando do pedido da prática dos atos e ou serviços pretendidos, o comprovativo de pagamento, bem como a identificação profissional.
 
-5 - O pagamento da taxa referida no artigo 4.º do presente regulamento, é efetuado através de transferência bancária para o IBAN (International Bank Account Number) PT50 0781 0112 9112 0000 0367 0, considerando-se existir boa cobrança após a respetiva consignação, devendo para o efeito enviar para o e-mail caaj@caaj.pt o comprovativo de pagamento com a respetiva identificação profissional.
+5 - O pagamento da taxa referida no artigo 4.º do presente regulamento, é efetuado através de transferência bancária para o IBAN (International Bank Account Number) [número], considerando-se existir boa cobrança após a respetiva consignação, devendo para o efeito enviar para o e-mail [número] o comprovativo de pagamento com a respetiva identificação profissional.
 
 ###### Artigo 8.º — Falta de pagamento no prazo
 

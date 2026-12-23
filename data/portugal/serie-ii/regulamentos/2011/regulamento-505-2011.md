@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,7 +292,7 @@ c) A contar da data da disponibilização da bolsa, para proceder ao pagamento d
 
 2 - A Universidade da Madeira pode celebrar acordos institucionais fixando condições especiais na determinação do montante de propinas devido por estes alunos, desde que em regime de reciprocidade.
 
-3 - Os alunos em regime de mobilidade ao abrigo dos programas Erasmus, Almeida Garret e Vasco da Gama, entre outros, estão abrangidos por acordos específicos e têm os direitos previstos nos respectivos programas.
+3 - Os alunos em regime de mobilidade ao abrigo dos programas Erasmus, [nome], entre outros, estão abrangidos por acordos específicos e têm os direitos previstos nos respectivos programas.
 
 ###### Artigo 15.º — Aluno a tempo parcial
 

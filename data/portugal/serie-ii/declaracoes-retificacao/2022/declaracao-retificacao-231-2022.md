@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 10 de fevereiro de 2022, deliberou:
 
-1 - Determinar a cessação de funções do licenciado Nuno Miguel Capela Fragoso no cargo de Coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição [...]»
+1 - Determinar a cessação de funções do licenciado [nome] no cargo de Coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição [...]»
 
 deve ler-se:
 
 «Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 10 de fevereiro de 2022, deliberou:
 
-1 - Determinar a seu pedido a cessação de funções do licenciado Nuno Miguel Capela Fragoso no cargo de coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição [...]»
+1 - Determinar a seu pedido a cessação de funções do licenciado [nome] no cargo de coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição [...]»
 
 16 de março de 2022. - O Presidente do Conselho Diretivo, Victor Herdeiro.
 

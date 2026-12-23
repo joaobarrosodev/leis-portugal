@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1187561977:por
 title: Declaração n.º 62/2026/2
 short_title: null
-summary: Eleição do juiz conselheiro António José dos Santos Oliveira Abreu como vice-presidente do Supremo Tribunal de Justiça.
+summary: Eleição do juiz conselheiro [nome] como vice-presidente do Supremo Tribunal de Justiça.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração n.º 62/2026/2
 
-Eleição do Juiz Conselheiro António José dos Santos Oliveira Abreu como Vice-Presidente do Supremo Tribunal de Justiça
+Eleição do Juiz Conselheiro [nome] como Vice-Presidente do Supremo Tribunal de Justiça
 
-Por eleição realizada no dia 20 de outubro de 2026, foi o Excelentíssimo Senhor Juiz Conselheiro António José dos Santos Oliveira Abreu eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do n.º 2 do artigo 63.º e n.º 1 do artigo 59.º, da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
+Por eleição realizada no dia 20 de outubro de 2026, foi o Excelentíssimo Senhor [nome] eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do n.º 2 do artigo 63.º e n.º 1 do artigo 59.º, da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
 
 20 de outubro de 2026. - O Presidente do Supremo Tribunal de Justiça, João Cura Mariano.
 

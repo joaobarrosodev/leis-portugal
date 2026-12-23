@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o Prof. Doutor António Costa Pinto para coordenar e executar um programa de comemorações dos 30 anos do 25 de Abril de 1974 que inclua a realização de 30 eventos a desenvolver no território nacional, em que todas as gerações participem e se sintam envolvidas.
+1 - Nomear o Prof. [nome] para coordenar e executar um programa de comemorações dos 30 anos do 25 de Abril de 1974 que inclua a realização de 30 eventos a desenvolver no território nacional, em que todas as gerações participem e se sintam envolvidas.
 
 2 - Atribuir à criação deste programa uma verba global de 1 milhão de euros, destinada a satisfazer os encargos financeiros decorrentes da preparação e da realização das acções integradas nas comemorações do 30.º aniversário do 25 de Abril de 1974.
 
-3 - Estabelecer que o Prof. Doutor António Costa Pinto seja equiparado a director-geral para todos os efeitos legais, sendo todos os encargos remuneratórios decorrentes dessa equiparação suportados pela verba referida no número anterior.
+3 - Estabelecer que o Prof. [nome] seja equiparado a director-geral para todos os efeitos legais, sendo todos os encargos remuneratórios decorrentes dessa equiparação suportados pela verba referida no número anterior.
 
 4 - Determinar que a Secretaria-Geral da Presidência do Conselho de Ministros preste o apoio logístico e administrativo adicional necessário à criação do programa referido no n.º 1 da presente resolução.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 356/2003
 
-Deliberação n.º 356/2003. - Deliberação de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., a favor de Sobral FM - Sociedade de Comunicação Unipessoal, Lda. - 1 - Em 6 de Setembro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., na frequência de 106,4 MHz, do concelho de Sobral de Monte Agraço, a favor de Sobral FM - Sociedade de Comunicação Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 356/2003. - Deliberação de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., a favor de [nome] - Sociedade de Comunicação Unipessoal, Lda. - 1 - Em 6 de Setembro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., na frequência de 106,4 MHz, do concelho de Sobral de Monte Agraço, a favor de [nome] - Sociedade de Comunicação Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, os seguintes documentos:
 
@@ -108,7 +110,7 @@ c) Cópia do alvará para o exercício da actividade de radiodifusão sonora no 
 
 d) Cópia da licença radioeléctrica para o serviço de radiodifusão sonora passada pelo Instituto das Comunicações de Portugal, para emitir em FM, na frequência de 106,4 MHz;
 
-2.2 - Da entidade adquirente, Sobral FM - Sociedade de Comunicação Unipessoal, Lda.:
+2.2 - Da entidade adquirente, [nome] - Sociedade de Comunicação Unipessoal, Lda.:
 
 a) Cópia dos estatutos;
 
@@ -124,22 +126,22 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos conclui-se que:
 
-3.1 - A Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., deseja transmitir o seu alvará, que detém há mais de três anos, para a Sobral FM - Sociedade de Comunicação Unipessoal, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
+3.1 - A Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., deseja transmitir o seu alvará, que detém há mais de três anos, para a [nome] - Sociedade de Comunicação Unipessoal, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
 
-3.2 - A Sobral FM - Sociedade de Comunicação Unipessoal, Lda., é uma pessoa colectiva, satisfazendo, assim, o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido;
+3.2 - A [nome] - Sociedade de Comunicação Unipessoal, Lda., é uma pessoa colectiva, satisfazendo, assim, o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido;
 
-3.3 - A Sobral FM - Sociedade de Comunicação Unipessoal, Lda., e a sócia única não detêm participação em mais de quatro operadores de radiodifusão, respeitando, assim, o referido no n.º 1 do artigo 3.º do citado decreto-lei;
+3.3 - A [nome] - Sociedade de Comunicação Unipessoal, Lda., e a sócia única não detêm participação em mais de quatro operadores de radiodifusão, respeitando, assim, o referido no n.º 1 do artigo 3.º do citado decreto-lei;
 
-3.4 - A Sobral FM - Sociedade de Comunicação Unipessoal, Lda., propõe-se emitir vinte e quatro horas diárias e, de acordo com as linhas gerais de programação divulgadas, esta inclui informação local e regional, espaços recreativos, musicais, culturais e desportivos;
+3.4 - A [nome] - Sociedade de Comunicação Unipessoal, Lda., propõe-se emitir vinte e quatro horas diárias e, de acordo com as linhas gerais de programação divulgadas, esta inclui informação local e regional, espaços recreativos, musicais, culturais e desportivos;
 
 3.5 - A grelha de programas que se propõe emitir, as linhas gerais de programação e o respectivo horário são ajustados a este tipo de operador;
 
-3.6 - De acordo com o estatuto editorial, a Sobral FM - Sociedade de Comunicação Unipessoal, Lda., assume-se como uma emissora independente, pautando-se por parâmetros de deontologia e ética, promovendo o rigor, a isenção e o pluralismo informativos, defendendo os interesses da comunidade onde se insere;
+3.6 - De acordo com o estatuto editorial, a [nome] - Sociedade de Comunicação Unipessoal, Lda., assume-se como uma emissora independente, pautando-se por parâmetros de deontologia e ética, promovendo o rigor, a isenção e o pluralismo informativos, defendendo os interesses da comunidade onde se insere;
 
 3.7 - Perante o estudo de viabilidade económico-financeiro apresentado, verifica-se que satisfaz as condições mínimas tidas como necessárias à emissão de parecer favorável por esta Alta Autoridade.
 
-4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., a favor de Sobral FM - Sociedade de Comunicação Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, autorizar a transmissão do referido alvará, do concelho de Sobral de Monte Agraço, que emite em FM, na frequência de 106,4 MHz, por se terem como satisfeitos os requisitos legais para o efeito exigíveis e no entendimento de que a ora adquirente e sua sócia única não eram detentores de participações em mais de quatro rádios.
+4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Rádio Oásis - Cooperativa de Radiodifusão, Cultura e Recreio, C. R. L., a favor de [nome] - Sociedade de Comunicação Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, autorizar a transmissão do referido alvará, do concelho de Sobral de Monte Agraço, que emite em FM, na frequência de 106,4 MHz, por se terem como satisfeitos os requisitos legais para o efeito exigíveis e no entendimento de que a ora adquirente e sua sócia única não eram detentores de participações em mais de quatro rádios.
 
-Esta deliberação foi aprovada por unanimidade com votos de Manuela Matos (relatora), Armando Torres Paulo (presidente), Artur Portela, Sebastião Lima Rego, José Garibaldi (vice-presidente), Maria de Lurdes Monteiro e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos de [nome] (relatora), [nome] (presidente), [nome], [nome], [nome] (vice-presidente), [nome].
 
 12 de Fevereiro de 2003. - O Presidente, Armando Torres Paulo.

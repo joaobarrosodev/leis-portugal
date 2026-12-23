@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2524/2009
 
-Para os devidos efeitos se rectifica que, no aviso n.º 12 505/2009, publicado no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2009, a p. 27 966, relativo ao Doutor Julian Alejandro Perelman, onde se lê «contrato de trabalho em funções públicas» deve ler-se «contrato de trabalho em funções públicas, por tempo indeterminado, por um período experimental de cinco anos».
+Para os devidos efeitos se rectifica que, no aviso n.º 12 505/2009, publicado no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2009, a p. [número], relativo ao Doutor [nome], onde se lê «contrato de trabalho em funções públicas» deve ler-se «contrato de trabalho em funções públicas, por tempo indeterminado, por um período experimental de cinco anos».
 
 6 de Outubro de 2009. - O Director, Constantino Theodor Sakellarides.
 

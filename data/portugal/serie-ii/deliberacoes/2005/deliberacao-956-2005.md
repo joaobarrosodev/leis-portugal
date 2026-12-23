@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 956/2005. - Por deliberação do Conselho Superior do Ministério Público de 21 de Junho de 2005:
 
-Licenciado Luís Armando Bilro Verão, magistrado, procurador-geral distrital de Évora - renovada por mais três anos, com efeitos a partir de 8 de Julho, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], magistrado, procurador-geral distrital de Évora - renovada por mais três anos, com efeitos a partir de 8 de Julho, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Julho de 2005. - O Secretário-Geral da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

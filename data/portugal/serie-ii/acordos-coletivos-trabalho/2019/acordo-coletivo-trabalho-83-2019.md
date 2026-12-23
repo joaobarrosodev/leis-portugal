@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,15 +406,15 @@ Pela Freguesia de Alvito:
 
 Sr. Dinis Manuel Pinto, na qualidade de Presidente da Junta de Freguesia de Alvito.
 
-Sr.ª Raquel Sofia Beiçudo Piteira, na qualidade de Secretária da Junta de Freguesia de Alvito. Sr. António José Barão Lascas, na qualidade de Tesoureiro da Junta de Freguesia de Alvito.
+Sr.ª [nome], na qualidade de Secretária da Junta de Freguesia de Alvito. Sr. [nome], na qualidade de Tesoureiro da Junta de Freguesia de Alvito.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Sr. Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Sr. Delmiro Aureliano Neves Ramos Palma, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Sr. [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 21 de março de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 33/2019, a fls. 6 do Livro n.º 3.
 

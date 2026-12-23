@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 198/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 21 de Novembro de 2001, proferida por subdelegação do Secretário de Estado da Saúde:
 
-Carla Isabel Santos Oliveira - ratificada a celebração de contrato de trabalho a termo certo, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, renováveis por igual período, para o exercício de funções equiparadas a técnica superior do regime geral, área de serviço social, com produção de efeitos reportada a 1 de Outubro de 2001. (Processo isento de fiscalização do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - ratificada a celebração de contrato de trabalho a termo certo, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, renováveis por igual período, para o exercício de funções equiparadas a técnica superior do regime geral, área de serviço social, com produção de efeitos reportada a 1 de Outubro de 2001. (Processo isento de fiscalização do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 4 de Dezembro de 2001. - O Administrador-Delegado, Leonel Rodrigues.

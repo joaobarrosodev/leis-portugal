@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 328/2009
 
 No uso da competência que me foi delegada através do Despacho n.º 18886, de 25.20.2005, rectifica-se o aviso n.º 30152/2008, publicado no D. R., 2.ª série, n.º 245, de 19.12.2008, nos seguintes termos:
 
-Na linha 31 onde se lê "Inês Bento Lopes..." deve ler-se "Inês Neto Bento...".
+Na linha 31 onde se lê "[nome]..." deve ler-se "[nome]...".
 
 31 de Dezembro de 2008. - Por delegação de competências do Presidente da Câmara, o Vereador, Sérgio Paulo Matias Galvão.
 

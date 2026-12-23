@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Portaria n.º 1628/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do quadro técnicos de manutenção de transmissões e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD 01676584, Armando Tavares Agostinho - 16,12.
+ASP OF AL GRAD [número], [nome] - 16,12.
 
-ASP OF AL GRAD 10789787, Carlos Manuel Martins Prada - 14,58.
+ASP OF AL GRAD [número], [nome] - 14,58.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ Para os devidos efeitos se declara que o [Anúncio (extracto) n.º 1791/2009](ht
 
 Onde se lê «Dois - A direcção é composta por um presidente, um secretário e um vogal.» deve ler-se «Dois - A mesa da Assembleia Geral é composta por um presidente, um secretário e um vogal.»
 
-20 de Março de 2009. - Por delegação de poderes da Notária, Maria da Luz Marques Andrade.
+20 de Março de 2009. - Por delegação de poderes da Notária, [nome].
 
 301566973

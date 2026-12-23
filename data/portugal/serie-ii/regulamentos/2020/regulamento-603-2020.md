@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ c) Componente de Apoio à Família (CAF) destinada a alunos do 1.º ciclo de ens
 
 2 - As AAAF e as CAF apenas entram em funcionamento, se, a 1 de setembro de cada ano, estiverem inscritos o mínimo dez alunos por estabelecimento de ensino.
 
-3 - A comunicação entre os pais ou encarregados de educação e a Câmara Municipal, em matéria de SAF, é efetuada através do setor da educação, usando, preferencialmente, o correio eletrónico educacao@cm-arruda.pt ou o telefone 263977000.
+3 - A comunicação entre os pais ou encarregados de educação e a Câmara Municipal, em matéria de SAF, é efetuada através do setor da educação, usando, preferencialmente, o correio eletrónico educacao@cm-arruda.pt ou o telefone [número].
 
 ###### Artigo 4.º — Procedimentos de contratualização
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Lista de nomes dos medicamentos veterinários contendo benzilpenicilina benzatí
 
 A benzilpenicilina é um antibiótico bactericida com um espectro de acção contra a maioria das bactérias gram-positivas, cocos gram-negativos e algumas outras bactérias gram-negativas, espiroquetas e actinomicetes. A benzilpenicilina não é activa contra as estirpes produtoras de penicilinase. As concentrações inibitórias mínimas da benzilpenicilina são, na generalidade, baixas. As CIM in vitro de organismos sensíveis situam-se entre 0,06 mg/ml e 0,125 mg/ml. As bactérias gram-positivas são mais susceptíveis do que as gram-negativas. A acção bactericida da benzilpenicilina é dependente do tempo (independente da concentração). Por esse motivo, os níveis séricos superiores à concentração mínima eficaz devem ser mantidos durante uma proporção significativa do intervalo posológico.
 
-No dia 3 de Outubro de 2001, o Irish Medicines Board desencadeou o procedimento previsto no artigo 20.º da Directiva n.º 81/851/CEE, do Conselho, com a última redacção que lhe foi dada, referente às autorizações de introdução no mercado para todos os medicamentos veterinários contendo formulações injectáveis de benzilpenicilina benzatínica para administração a espécies animais destinadas à produção de alimentos. Na sequência da decisão do Irish Medicines Board de suspender as autorizações de introdução no mercado de preparações injectáveis contendo benzilpenicilina benzatínica de libertação lenta na Irlanda, por ter sido demonstrado que os resíduos de (benzil)penicilina em quantidades superiores ao limite máximo de resíduos permanecem nos tecidos (locais de injecção) dos animais tratados, para além do intervalo de segurança, foi solicitado o parecer ao CVMP relativamente à extensão do intervalo de segurança, de modo a garantir a protecção dos consumidores numa perspectiva do interesse comunitário, tendo em conta os dados de deplecção de resíduos e a literatura publicada disponível relativamente à eliminação dos resíduos de benzilpenicilina benzatínica, quando administrada por via injectável.
+No dia 3 de Outubro de 2001, o [nome] desencadeou o procedimento previsto no artigo 20.º da Directiva n.º 81/851/CEE, do Conselho, com a última redacção que lhe foi dada, referente às autorizações de introdução no mercado para todos os medicamentos veterinários contendo formulações injectáveis de benzilpenicilina benzatínica para administração a espécies animais destinadas à produção de alimentos. Na sequência da decisão do [nome] de suspender as autorizações de introdução no mercado de preparações injectáveis contendo benzilpenicilina benzatínica de libertação lenta na Irlanda, por ter sido demonstrado que os resíduos de (benzil)penicilina em quantidades superiores ao limite máximo de resíduos permanecem nos tecidos (locais de injecção) dos animais tratados, para além do intervalo de segurança, foi solicitado o parecer ao CVMP relativamente à extensão do intervalo de segurança, de modo a garantir a protecção dos consumidores numa perspectiva do interesse comunitário, tendo em conta os dados de deplecção de resíduos e a literatura publicada disponível relativamente à eliminação dos resíduos de benzilpenicilina benzatínica, quando administrada por via injectável.
 
 2 - Determinação do limite máximo de resíduos para a penicilina
 

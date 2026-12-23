@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,92 +96,92 @@ Lista dos funcionários que por força do estabelecido no n.º 3 do artigo 3.º 
 
 Nome ... Categoria resultante da transição ... Escalão ... Índice
 
-Agostinho Caetano Queirós ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Alzira Ladeira Tenda ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Armando Conceição Seco ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Armindo Loureiro Correia Silva ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Carminda Pinho Tavares Vieira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Emília Oliveira Costa Silva Freitas ... Auxiliar de acção médica principal ... 1 ... 171
+[nome] ... Auxiliar de acção médica principal ... 1 ... 171
 
-Gaspar Nogueira Silva ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Isabel Maria Rocha Martinho ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Isabel Mendes Barão Ribeiro ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Joaquim Augusto S. Castro ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-José Carlos O. Resende ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-José Manuel Caetano Queirós ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Laura Rodrigues Mesquita da Silva ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Manuel Martins Oliveira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Augusta Freire Barbas Moreira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Cândida Ferreira Santos Dias ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Celeste Silva G. Pereira Silva ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Clélia Dias Gapo ... Auxiliar de acção médica principal ... 2 ... 181
+[nome] ... Auxiliar de acção médica principal ... 2 ... 181
 
-Maria Conceição Arantes Loureiro ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Conceição Pinto Pereira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Conceição M. A. Marques ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Estrela Fontoura ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Graça Ferreira Neves ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Isabel Benites de Carvalho ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria José Pinto Salvador Rocha ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Júlia Faria Alves Esteves ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Lassalete Pinto Matos ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Lassalete Silva Santos ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Leonor Lopes Pereira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Lina Pinto Salvador Teixeira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Luísa dos Santos Moreira ... Auxiliar de acção médica principal ... 1 ... 171
+[nome] ... Auxiliar de acção médica principal ... 1 ... 171
 
-Maria Manuela Fernandes Freire ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Oliveira ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Purificação Tavares Caravela ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Rosa Mota Dias ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Maria Simões Almeida ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Marília Lopes G. Monteiro ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Rosa Maria Jesus Correia ... Auxiliar de acção médica principal ... 3 ... 195
+[nome] ... Auxiliar de acção médica principal ... 3 ... 195
 
-Rosa Ramos Gonçalves ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Silvina Fernandes Silva Gonçalves ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Silvina Ferreira Carvalho Dunas ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Teresa Barros Costa Ribeiro ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Teresa Sameiro Arantes Loureiro Silva ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
-Zulmira Almeida Zagalo ... Auxiliar de acção médica principal ... 4 ... 215
+[nome] ... Auxiliar de acção médica principal ... 4 ... 215
 
 24 de Abril de 2002. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

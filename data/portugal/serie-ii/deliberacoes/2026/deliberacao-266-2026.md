@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., deliberou alterar a distribuição de pelouros, constante da [Deliberação n.º 452/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/452-2025-912469953), de 26 de março de 2025, e nesses termos:
 
-1 - Delegar no Vice-Presidente, Nuno Gonçalves, as competências para decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidas pelas seguintes unidades orgânicas: Direção de Empreendedorismo e Inovação (DEM), Departamento de Eficiência Coletiva Inovação e Competitividade (DpEC) e Departamento de Capacitação e Valorização Empresarial (DpCE);
+1 - Delegar no Vice-Presidente, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidas pelas seguintes unidades orgânicas: Direção de Empreendedorismo e Inovação (DEM), Departamento de Eficiência Coletiva Inovação e Competitividade (DpEC) e Departamento de Capacitação e Valorização Empresarial (DpCE);
 
-2 - Delegar no Vogal do Conselho Diretivo, Paulo Mauritti, as competências para decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidas pelo Departamento de Empreendedorismo e Financiamento (DpEF).
+2 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidas pelo Departamento de Empreendedorismo e Financiamento (DpEF).
 
 3 - A presente deliberação produz efeitos a partir de 1 de março de 2026.
 

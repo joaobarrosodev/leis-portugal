@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 386/2005 (2.ª série)
 
-Portaria n.º 386/2005 (2.ª série). - Louvo o coronel ENGAED (NIP 035202-A) José Manuel Camisa pela forma altamente dedicada, eficiente e competente como tem vindo a exercer as funções atribuídas ao longo de cerca de seis anos, incluindo as de chefia da Divisão de Infra-Estruturas, da Direcção-Geral de Infra-Estruturas, desde 30 de Março de 2001.
+Portaria n.º 386/2005 (2.ª série). - Louvo o coronel ENGAED (NIP [número]) [nome] pela forma altamente dedicada, eficiente e competente como tem vindo a exercer as funções atribuídas ao longo de cerca de seis anos, incluindo as de chefia da Divisão de Infra-Estruturas, da Direcção-Geral de Infra-Estruturas, desde 30 de Março de 2001.
 
 Exercendo a actividade numa área exclusivamente dedicada à preparação e execução de projectos de construção civil e electromecânica nas infra-estruturas NATO localizadas em território nacional, com características muito específicas dada a necessidade de conciliar requisitos técnicos e procedimentos da Aliança com a legislação nacional, o coronel Camisa demonstrou inteligência e perspicácia, elevado espírito de missão, apurado sentido das responsabilidades, do dever e de bem servir, bem como uma assinalável capacidade de organização assente em sólidos conhecimentos técnico-profissionais.
 
-É de relevar a forma esclarecida como sempre conduziu todos os contactos com as autoridades pertinentes da NATO, tanto na fase de execução dos vários e muitos projectos como durante as inspecções finais de aceitação dos respectivos trabalhos e nas inspecções de manutenção, sempre em estreita colaboração e sintonia com os ramos das Forças Armadas, em que revelou experiência, espírito de iniciativa e bom senso na busca de soluções que melhor defendessem os interesses nacionais e, simultaneamente, contribuíssem para o fortalecimento da boa imagem do País face aos diferentes parceiros da Aliança Atlântica, como aconteceu, a título de exemplo, com a execução das empreitadas associadas à instalação em Monsanto do Joint Analysis Lessons Learned Center (JALLC), concretizadas em tempo muitíssimo curto, para cumprimento de prazos estabelecidos, e com muita qualidade.
+É de relevar a forma esclarecida como sempre conduziu todos os contactos com as autoridades pertinentes da NATO, tanto na fase de execução dos vários e muitos projectos como durante as inspecções finais de aceitação dos respectivos trabalhos e nas inspecções de manutenção, sempre em estreita colaboração e sintonia com os ramos das Forças Armadas, em que revelou experiência, espírito de iniciativa e bom senso na busca de soluções que melhor defendessem os interesses nacionais e, simultaneamente, contribuíssem para o fortalecimento da boa imagem do País face aos diferentes parceiros da Aliança Atlântica, como aconteceu, a título de exemplo, com a execução das empreitadas associadas à instalação em Monsanto do Joint [nome] Center (JALLC), concretizadas em tempo muitíssimo curto, para cumprimento de prazos estabelecidos, e com muita qualidade.
 
 Oficial discreto e muito educado, praticando em elevado grau virtudes militares de carácter, lealdade e sã camaradagem, soube transmitir aos seus colaboradores o exemplo e as orientações necessárias para o eficiente cumprimento das respectivas tarefas, o que, por um lado, garantiu um funcionamento estável e de excelente nível da Divisão e, por outro, permitiu a preparação de informação de apoio à tomada de decisões que se têm mostrado ajustadas aos interesses nacionais.
 
-Pelas qualidades pessoais e profissionais evidenciadas e pela excepcional qualidade do trabalho desenvolvido e concretizado, apraz-me considerar os serviços prestados pelo coronel José Camisa como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para o País.
+Pelas qualidades pessoais e profissionais evidenciadas e pela excepcional qualidade do trabalho desenvolvido e concretizado, apraz-me considerar os serviços prestados pelo coronel [nome] como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para o País.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o coronel ENGAED (NIP 035202-A) José Manuel Camisa com a medalha de prata de serviços distintos.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o coronel ENGAED (NIP [número]) [nome] com a medalha de prata de serviços distintos.
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Considerando as permissões legais, como medidas de simplificação, eficiência
 
 Ao abrigo do disposto no n.º 3 do artigo 27.º dos Estatutos da Escola Superior de Educação e Ciências Sociais (ESECS), homologados pelo [Despacho n.º 7692/2016](https://diariodarepublica.pt/dr/detalhe/despacho/7692-2016-74658863), publicado na 2.ª série do Diário da República, n.º 111, de 9 de junho, o Conselho Pedagógico (C.P.), reunido em 6 de abril de 2022, delibera, por unanimidade, o seguinte:
 
-1 - Ao abrigo do n.º 4 do artigo 44.º CPA, delegar no seu presidente, Hugo Alexandre Lopes Menino, a competência para a prática de atos ao abrigo da alínea e) do n.º 1 do artigo 27.º dos Estatutos da ESECS e alínea c) do artigo 2.º do Regimento do C.P., bem como do disposto no n.º 5 do artigo 9.º do Regulamento de Avaliação do Desempenho dos Docentes do Politécnico de Leiria, em conformidade, ainda, com a deliberação do C.P. constante do ponto 5 da 1.ª reunião ordinária deste órgão colegial tomada a 2 de abril de 2019, e sempre que o exijam circunstâncias excecionais e urgentes e não seja possível reunir extraordinariamente o C.P. ou a respetiva comissão permanente.
+1 - Ao abrigo do n.º 4 do artigo 44.º CPA, delegar no seu presidente, [nome], a competência para a prática de atos ao abrigo da alínea e) do n.º 1 do artigo 27.º dos Estatutos da ESECS e alínea c) do artigo 2.º do Regimento do C.P., bem como do disposto no n.º 5 do artigo 9.º do Regulamento de Avaliação do Desempenho dos Docentes do Politécnico de Leiria, em conformidade, ainda, com a deliberação do C.P. constante do ponto 5 da 1.ª reunião ordinária deste órgão colegial tomada a 2 de abril de 2019, e sempre que o exijam circunstâncias excecionais e urgentes e não seja possível reunir extraordinariamente o C.P. ou a respetiva comissão permanente.
 
 2 - A prática dos atos ao abrigo da referida delegação de competência é efetuada sem prejuízo dos poderes de avocação e superintendência, devendo, nos atos praticados fazer-se menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 

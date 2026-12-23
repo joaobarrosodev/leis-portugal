@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,25 +95,25 @@ validation:
 
 Portaria n.º 1018/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 6 de Fevereiro de 1999, nos termos dos artigos 395.º e 396.º , n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP AM ADM. FINANÇAS RC (31944493) Adriana Sampaio de Lemos.
+ASP AM ADM. FINANÇAS RC ([número]) [nome].
 
-ASP I ATIRADOR RC (37502293) António da Costa Pinheiro.
+ASP I ATIRADOR RC ([número]) [nome].
 
-ASP EF ED. FÍSICA RC (18471495) António José de Sousa Pinto.
+ASP EF ED. FÍSICA RC ([número]) [nome].
 
-ASP I ATIRADOR RC (16289595) António Manuel Capaz Ferreira.
+ASP I ATIRADOR RC ([número]) [nome].
 
-ASP EF ED. FÍSICA RC (03870196) Humberto de Nóbrega Rodrigues.
+ASP EF ED. FÍSICA RC ([número]) [nome].
 
-ASP C PE RC (25304991) João Horácio Afonseca Fernandes.
+ASP C PE RC ([número]) [nome].
 
-ASP SC TOPO E CARTOGR. RC (16523095) Nuno Miguel Franco Bray.
+ASP SC TOPO E CARTOGR. RC ([número]) [nome].
 
-ASP AM INTENDÊNCIA RC (29890493) Patrícia Sofia Ferreira Damásio de Campos.
+ASP AM INTENDÊNCIA RC ([número]) [nome].
 
-ASP SM TÉCN. MERE. ELECT. RC (21797091) Pedro Luís Santos Mira.
+ASP SM TÉCN. MERE. ELECT. RC ([número]) [nome].
 
-ASP C PE RC (26323391) Romeu Araújo da Silva.
+ASP C PE RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

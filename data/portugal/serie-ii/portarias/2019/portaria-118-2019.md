@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Portaria n.º 118/2019
 
-O Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, mediante a [Portaria n.º 16/2018](https://diariodarepublica.pt/dr/detalhe/portaria/16-2018-114466527), publicada no Diário da República, 2.ª série, n.º 4, de 5 de janeiro, foi autorizado a assumir no período de 2017 a 2018 um encargo plurianual decorrente da expansão da sua capacidade, através da reabilitação do edifício, projeto com a duração prevista de dois anos.
+O Centro de Medicina de Reabilitação da Região Centro - [nome], mediante a [Portaria n.º 16/2018](https://diariodarepublica.pt/dr/detalhe/portaria/16-2018-114466527), publicada no Diário da República, 2.ª série, n.º 4, de 5 de janeiro, foi autorizado a assumir no período de 2017 a 2018 um encargo plurianual decorrente da expansão da sua capacidade, através da reabilitação do edifício, projeto com a duração prevista de dois anos.
 
 Diversas vicissitudes contratuais determinaram a impossibilidade de se iniciar as obras de reabilitação do edifício no escalonamento previsto, pelo que se torna necessário autorizar o reescalonamento dos encargos plurianuais anteriormente autorizados, de forma a ajustá-los ao período real de execução da empreitada, transferindo a sua vigência para o período de 2019 a 2020.
 
@@ -126,7 +128,7 @@ Manda o Governo, pelos Secretários de Estado do Orçamento e Adjunto e da Saúd
 
 1 - São alterados os n.os 1 a 4 da [Portaria n.º 16/2018](https://diariodarepublica.pt/dr/detalhe/portaria/16-2018-114466527), publicada no Diário da República, 2.ª série, n.º 4, de 5 de janeiro, que passam a ter a redação seguinte:
 
-«1 - Fica o Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, autorizado a proceder à repartição de encargos decorrentes da expansão da sua capacidade, através da reabilitação do edifício até ao montante de 2.887.360,00 EUR (dois milhões oitocentos e oitenta e sete mil trezentos e sessenta euros), a que acresce IVA à taxa legal em vigor.
+«1 - Fica o Centro de Medicina de Reabilitação da Região Centro - [nome], autorizado a proceder à repartição de encargos decorrentes da expansão da sua capacidade, através da reabilitação do edifício até ao montante de 2.887.360,00 EUR (dois milhões oitocentos e oitenta e sete mil trezentos e sessenta euros), a que acresce IVA à taxa legal em vigor.
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 
@@ -136,7 +138,7 @@ Manda o Governo, pelos Secretários de Estado do Orçamento e Adjunto e da Saúd
 
 3 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado do ano anterior.
 
-4 - Os encargos objeto da presente portaria serão satisfeitos por verbas adequadas do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, ficando a autorização condicionada à obtenção do financiamento comunitário, com financiamento nacional máximo de 1.460.452,80 EUR.»
+4 - Os encargos objeto da presente portaria serão satisfeitos por verbas adequadas do Centro de Medicina de Reabilitação da Região Centro - [nome], ficando a autorização condicionada à obtenção do financiamento comunitário, com financiamento nacional máximo de 1.460.452,80 EUR.»
 
 2 - A presente Portaria produz efeitos a contar da data da sua publicação.
 

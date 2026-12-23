@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 13/10/2022, foi homologada a lista de classificação final do candidato único ao procedimento concursal para preenchimento de um posto de trabalho da categoria de farmacêutico assessor sénior, das carreiras farmacêutica e especial farmacêutica, aberto pelo [Aviso (extrato) n.º 12846/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12846-2022-185335294), publicado no Diário da República, n.º 123, 2.ª série, de 28 de junho de 2022:
 
-Dr. Armando João Alcobia Silva Martins, com a classificação final de 19,33 valores (dezanove valores e trinta e três centésimas).
+Dr. [nome], com a classificação final de 19,33 valores (dezanove valores e trinta e três centésimas).
 
-Nos termos da mesma deliberação, o farmacêutico assessor sénior, Armando João Alcobia Silva Martins, é provido na categoria de Farmacêutico Assessor Sénior, 1.ª posição, nível remuneratório 42, com efeitos a 01 de janeiro de 2023.
+Nos termos da mesma deliberação, o farmacêutico assessor sénior, [nome], é provido na categoria de Farmacêutico Assessor Sénior, 1.ª posição, nível remuneratório 42, com efeitos a 01 de janeiro de 2023.
 
 09/03/2023. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

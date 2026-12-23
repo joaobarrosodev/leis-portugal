@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ Nota Justificativa
 
 O [Decreto-Lei n.º 140/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2019-124793102) de 18 de setembro determina que todos os terminais e interfaces de transporte público possuam um regulamento que defina as condições de utilização desses espaços e as regras que regulam as operações no interior dos mesmos. Entre os requisitos previstos no referido diploma, destacam-se a definição das regras de programação da repartição da capacidade do terminal, a determinação das condições de admissão ao terminal ou interface e aos respetivos serviços, bem como a elaboração de uma listagem detalhada de todos os serviços prestados no terminal e os preços praticados para cada serviço.
 
-A criação deste regulamento para o Terminal Rodoviário da Nazaré visa, assim, assegurar que o Terminal esteja em conformidade com a legislação vigente, proporcionando um ambiente organizado e eficiente para a circulação de passageiros e a operação de serviços de transporte público. Além disso, o regulamento permitirá a transparência nas relações entre os operadores e os utilizadores, garantindo que todos os serviços prestados sejam devidamente catalogados, com informações claras sobre os preços e a disponibilidade dos serviços.
+A criação deste regulamento para o Terminal Rodoviário [nome] visa, assim, assegurar que o Terminal esteja em conformidade com a legislação vigente, proporcionando um ambiente organizado e eficiente para a circulação de passageiros e a operação de serviços de transporte público. Além disso, o regulamento permitirá a transparência nas relações entre os operadores e os utilizadores, garantindo que todos os serviços prestados sejam devidamente catalogados, com informações claras sobre os preços e a disponibilidade dos serviços.
 
-A clara definição das regras e normas no regulamento será fundamental para evitar possíveis conflitos entre os operadores e para garantir que o Terminal Rodoviário da Nazaré seja utilizado de forma eficiente e justa, beneficiando tanto os operadores quanto os utentes do serviço.
+A clara definição das regras e normas no regulamento será fundamental para evitar possíveis conflitos entre os operadores e para garantir que o Terminal Rodoviário [nome] seja utilizado de forma eficiente e justa, beneficiando tanto os operadores quanto os utentes do serviço.
 
-Portanto, a elaboração de um regulamento específico para o Terminal Rodoviário da Nazaré é, não apenas, uma exigência legal, mas uma medida essencial para promover a boa gestão do Terminal, a transparência nas operações e a melhoria da qualidade dos serviços de transporte público na região.
+Portanto, a elaboração de um regulamento específico para o Terminal Rodoviário [nome] é, não apenas, uma exigência legal, mas uma medida essencial para promover a boa gestão do Terminal, a transparência nas operações e a melhoria da qualidade dos serviços de transporte público na região.
 
 Numa lógica de custo/benefício indissociável da entrada em vigor do presente Regulamento, e considerando que a sua natureza jurídica é, exclusivamente, executória e subordinada ao regime jurídico em vigor, importa, aqui, destacar que a latitude das medidas nele consagradas têm como objetivo central a devida clarificação e operacionalização do conjunto de conceitos e ou soluções procedimentais, legalmente consagradas, clarificação essa que irá, seguramente, beneficiar a simplificação da aprovação e execução dos procedimentos administrativos em causa.
 
@@ -188,7 +190,7 @@ j) «Utente»: os passageiros dos serviços de transporte disponibilizados no Te
 
 2 - Para os efeitos previstos no presente Regulamento, os contactos do Gestor de Terminal são os seguintes:
 
-a) Morada: Interface de Transporte de Passageiros, Rua António Gordinho Trindade, 2450-108 Nazaré
+a) Morada: Interface de Transporte de Passageiros, Rua [morada]-108 Nazaré
 
 b) Endereço eletrónico: geral@sm-nazare.pt
 

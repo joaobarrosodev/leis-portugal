@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais PA
 
 Coronel:
 
-TCOR PA ADCN 018041-G, João Nunes Sanches, IGDN.
+TCOR PA ADCN [número], [nome], IGDN.
 
-TCOR PA ADCN 032130-D, José António dos Reis Mendonça, DGPDN.
+TCOR PA ADCN [número], [nome], DGPDN.
 
-TCOR PA ADCN 032143-F, Jorge Bernardes Gonçalves, EMGFA.
+TCOR PA ADCN [número], [nome], EMGFA.
 
-Mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupam a vaga deixada em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR PA 032139-H Fernando Marques do Nascimento Rijo, verificada em 15SET08.
+Mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupam a vaga deixada em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR PA [número] [nome], verificada em 15SET08.
 
 Contam a antiguidade e os efeitos administrativos desde 15SET08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-15 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Carlos Manuel Freitas de Castro Leal, TGEN/PILAV.
+15 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

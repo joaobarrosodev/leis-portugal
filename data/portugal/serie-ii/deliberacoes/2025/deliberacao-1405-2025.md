@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Ao abrigo do disposto nos n.os1 e 2 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, na sua redação atual, da [Portaria n.º 139/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/139-2024-859210656), de 4 de abril, e nos termos e para os efeitos do disposto no artigo 164.º, conjugado com nos n.os1 e 2 do artigo 44.º e no artigo 46.º, e artigos 168.º e 169.º do Código do Procedimento Administrativo, no uso das suas atribuições e competências, o Conselho Diretivo do Instituto Nacional de Emergência Médica, I. P., deliberou, em reunião de 30 de outubro de 2025, ratificar os atos praticados no período compreendido entre 19 de julho de 2024 e 30 de outubro de 2025:
 
-1 - Pelo Presidente do Conselho Diretivo Sérgio Agostinho Dias Janeiro e pela Vogal do Conselho Diretivo Alexandra Isabel Castanheira Afonso Alves Ferreira no âmbito das atribuições específicas da gestão das delegações regionais, departamentos, unidades orgânicas e áreas funcionais,
+1 - Pelo Presidente do Conselho Diretivo [nome] Janeiro e pela Vogal do Conselho Diretivo [nome] no âmbito das atribuições específicas da gestão das delegações regionais, departamentos, unidades orgânicas e áreas funcionais,
 
 2 - No âmbito do Sistema Integrado de Gestão e Avaliação do Desempenho na Administração Pública - SIADAP, pelos Responsáveis das delegações regionais e departamentos,
 

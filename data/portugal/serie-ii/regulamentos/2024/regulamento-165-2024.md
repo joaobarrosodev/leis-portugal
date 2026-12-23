@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,15 +300,15 @@ ___
 | Jardim de Infância de São Vicente de Telheiras... | 3 |
 | Jardim de Infância da Escola Básica do Lumiar (Alto da Faia)... | 3 |
 | Jardim de Infância da Escola Dr. Nuno Cordeiro Ferreira... | 3 |
-| Jardim de Infância Padre José Manuel Rocha e Melo... | 3 |
+| Jardim de Infância [nome]... | 3 |
 | Escola Básica Quinta dos Frades ... | 4 |
 | Escola Básica de Telheiras... | 4 |
 | Escola Básica de São Vicente de Telheiras... | 4 |
 | Escola Básica Dr. Nuno Cordeiro Ferreira... | 4 |
-| Escola Básica Padre José Manuel Rocha e Melo... | 4 |
+| Escola Básica Padre José [nome]... | 4 |
 | Escola Básica do Lumiar (Alto da Faia)... | 4 |
 | Escola Básica 2+3 Lindley Cintra ... | 5 |
-| Escola Básica 2+3 Telheiras 1 (Mário Chicó) ... | 5 |
+| Escola Básica 2+3 Telheiras 1 ([nome]) ... | 5 |
 | Escola Básica 2+3 São Vicente de Telheiras... | 5 |
 | Escola Básica 2+3 D. José I ... | 5 |
 | Escola Secundária do Lumiar ... | 6 |

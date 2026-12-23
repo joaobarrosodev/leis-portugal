@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Deliberação n.º 1547/2005
 
-Deliberação n.º 1547/2005. - A firma Laboratórios Atral, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 1547/2005. - A firma Laboratórios [nome], S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Ecamais, Comprimido, 20 mg+25 mg, concedida em 4 de Abril de 2002, consubstanciada na autorização com os registos n.os 3941796, 3941895 e 3941994;
+Ecamais, Comprimido, 20 mg+25 mg, concedida em 4 de Abril de 2002, consubstanciada na autorização com os registos n.os 3941796, 3941895 e [número];
 
-Piperacilina Atral, Pó e solvente para solução injectável, 1000 mg/2 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475192;
+[nome], Pó e solvente para solução injectável, 1000 mg/2 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Piperacilina Atral, Pó e solvente para solução injectável, 2000 mg/10 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475598;
+[nome], Pó e solvente para solução injectável, 2000 mg/10 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Piperacilina Atral, Pó e solvente para solução injectável, 1000 mg/5 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475390;
+[nome], Pó e solvente para solução injectável, 1000 mg/5 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Piperacilina Atral, Pó e solvente para solução injectável, 2000 mg/4 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475291;
+[nome], Pó e solvente para solução injectável, 2000 mg/4 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Piperacilina Atral, Pó e solvente para solução injectável, 4000 mg/20 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475499;
+[nome], Pó e solvente para solução injectável, 4000 mg/20 ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2475499;
 
 requereu ao INFARMED a revogação do mesmo, conforme ofício de 6 de Outubro de 2005.
 

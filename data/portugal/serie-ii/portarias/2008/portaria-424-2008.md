@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2069733:por
 title: Portaria n.º 424/2008
 short_title: null
-summary: Passagem à situação de reforma do CAP MED 127826-G Carla Sofia dos Santos Rodrigues Antonione Sereno
+summary: Passagem à situação de reforma do CAP MED [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que a militar em seguida mencionada passe à situação de reforma, nos termos da alínea a) do n.º 3 do artigo 159.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30AGO e pelo Decreto-Lei n.º 166/05, de 23SET:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-CAP MED Q-e 127826-G Carla Sofia dos Santos Rodrigues Antonione Sereno - DS
+CAP MED Q-e [número] [nome] - DS
 
 Conta esta situação desde 19DEZ2007
 
 Transita para o ARQC desde a mesma data
 
-21 de Janeiro de 2008. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+21 de Janeiro de 2008. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

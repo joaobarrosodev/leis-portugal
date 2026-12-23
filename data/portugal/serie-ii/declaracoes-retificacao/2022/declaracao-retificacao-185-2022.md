@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 28, de 9 de fevereiro de 2022, o [Despacho (extrato) n.º 1617/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1617-2022-178882449), referente à delegação de competências para a prática dos atos de emissão de atestados médicos a cidadãos portadores de deficiência que implique acompanhamento por terceira pessoa, tendo em vista o exercício do seu direito de voto no ato eleitoral de 30 de janeiro de 2022, incluindo no modo de exercício do direito de voto antecipado em mobilidade em território nacional no dia 23 de janeiro de 2022, retifica-se que, onde se lê:
 
-«b) Ana Cristina Ferreira Pecante, delegada de saúde coordenadora do ACES Oeste Norte, delega na Médica Mariia Melnikova, médica interna da formação especializada, área de saúde pública;»
+«b) [nome], delegada de saúde coordenadora do ACES Oeste Norte, delega na Médica [nome], médica interna da formação especializada, área de saúde pública;»
 
 deve ler-se:
 
-«b) Ana Cristina Ferreira Pecante, delegada de saúde coordenadora do ACES Oeste Norte, delega nos médicos Mariia Melnikova, médica interna da formação especializada, área de saúde pública, e João Tomás Morgado, médico interno da formação especializada, área de saúde pública;»
+«b) [nome], delegada de saúde coordenadora do ACES Oeste Norte, delega nos médicos [nome], médica interna da formação especializada, área de saúde pública, e [nome], médico interno da formação especializada, área de saúde pública;»
 
 21 de fevereiro de 2022. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

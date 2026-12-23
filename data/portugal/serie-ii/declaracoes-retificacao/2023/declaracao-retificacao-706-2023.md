@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,21 +93,21 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 169, 
 
 «[...]
 
-Licenciada Ana Catarina Cabete de Oliveira Ribeiro, Procuradora da República, auxiliar na comarca de Lisboa, colocada em Lamego - Local, comarca de Viseu, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocada em Lamego - Local, comarca de Viseu, auxiliar;
 
-Licenciada Ana Sofia Magalhães Rodrigues de Lemos Triunfante, Procuradora da República, auxiliar na comarca de Santarém, colocada em Vila Nova de Gaia - Local, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Santarém, colocada em Vila Nova de Gaia - Local, comarca do Porto, auxiliar;
 
-Licenciada Carla Patrícia Marques da Silva, Procuradora da República, auxiliar na comarca de Lisboa Norte, colocada em Guimarães - Local, comarca de Braga, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa Norte, colocada em Guimarães - Local, comarca de Braga, auxiliar;
 
-Licenciada Catarina Agostinho Roriz Ferreira Fernandes, Procuradora da República, efetiva na comarca de Santarém, colocada em Viana do Castelo - Local, comarca de Viana do Castelo, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Santarém, colocada em Viana do Castelo - Local, comarca de Viana do Castelo, auxiliar;
 
-Licenciada Ludovina Glória da Costa Ferreira, Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar;
 
-Licenciada Maria João dos Anjos Estelita de Mendonça, Procuradora da República, auxiliar na comarca de Viseu, colocada em Estarreja, comarca de Aveiro, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Viseu, colocada em Estarreja, comarca de Aveiro, auxiliar;
 
-Licenciado Pedro Miguel Ribeiro Pereira, Procurador da República, auxiliar na comarca de Aveiro, colocado em Santa Maria da Feira - Local, comarca de Aveiro, auxiliar;
+Licenciado [nome], Procurador da República, auxiliar na comarca de Aveiro, colocado em Santa Maria da Feira - Local, comarca de Aveiro, auxiliar;
 
-Licenciada Sara Emanuela da Ribeira Avelar e Marques Andrade, Procuradora da República, efetiva na comarca de Bragança, colocada na Maia - Local, comarca do Porto, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Bragança, colocada na Maia - Local, comarca do Porto, auxiliar;
 
 [...]»
 
@@ -113,21 +115,21 @@ deve ler-se:
 
 «[...]
 
-Licenciada Ana Catarina Cabete de Oliveira Ribeiro, Procuradora da República, auxiliar na comarca de Lisboa, colocada em Lisboa - Família e Menores, comarca de Lisboa, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa, colocada em Lisboa - Família e Menores, comarca de Lisboa, auxiliar;
 
-Licenciada Ana Sofia Magalhães Rodrigues de Lemos Triunfante, Procuradora da República, auxiliar na comarca de Santarém, colocada em Oliveira do Bairro - Família e Menores, comarca de Aveiro, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Santarém, colocada em Oliveira do Bairro - Família e Menores, comarca de Aveiro, auxiliar;
 
-Licenciada Carla Patrícia Marques da Silva, Procuradora da República, auxiliar na comarca de Lisboa Norte, colocada em Bragança - Local, comarca de Bragança, efetiva;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Lisboa Norte, colocada em Bragança - Local, comarca de Bragança, efetiva;
 
-Licenciada Catarina Agostinho Roriz Ferreira Fernandes, Procuradora da República, efetiva na comarca de Santarém, colocada em Ílhavo, comarca de Aveiro, efetiva;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Santarém, colocada em Ílhavo, comarca de Aveiro, efetiva;
 
-Licenciada Ludovina Glória da Costa Ferreira, Procuradora da República, efetiva na comarca de Leiria, colocada em Guimarães - Local, comarca de Braga, efetiva;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Leiria, colocada em Guimarães - Local, comarca de Braga, efetiva;
 
-Licenciada Maria João dos Anjos Estelita de Mendonça, Procuradora da República, auxiliar na comarca de Viseu, colocada no Funchal - Central Cível, comarca da Madeira, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Viseu, colocada no Funchal - Central Cível, comarca da Madeira, auxiliar;
 
-Licenciado Pedro Miguel Ribeiro Pereira, Procurador da República, auxiliar na comarca de Aveiro, colocado em Setúbal - DIAP, comarca de Setúbal, efetivo;
+Licenciado [nome], Procurador da República, auxiliar na comarca de Aveiro, colocado em Setúbal - DIAP, comarca de Setúbal, efetivo;
 
-Licenciada Sara Emanuela da Ribeira Avelar e Marques Andrade, Procuradora da República, efetiva na comarca de Bragança, colocada na Bragança - Local, comarca de Bragança, efetiva;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Bragança, colocada na Bragança - Local, comarca de Bragança, efetiva;
 
 [...]»
 

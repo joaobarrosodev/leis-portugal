@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração n.º 230/2002 (2.ª série)
 
-Declaração n.º 230/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 25 de Junho de 2002, foi registado o Plano de Pormenor da Horta dos Pardais, no município de Faro, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 230/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 25 de Junho de 2002, foi registado o Plano de Pormenor da [nome], no município de Faro, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se em anexo a esta declaração a deliberação da Assembleia Municipal de Faro de 13 de Julho de 2001, que aprovou o Plano.
 
@@ -107,17 +109,17 @@ Assembleia Municipal de Faro
 
 Deliberação
 
-Em 13 de Julho de 2001, a Assembleia Municipal de Faro, reunida em sessão extraordinária, no Salão Nobre dos Paços do Município, deliberou, por unanimidade, nos termos das alíneas a) e b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, aprovar o Plano de Pormenor da Horta dos Pardais, conforme proposto no ofício n.º 11 840, de 5 de Julho de 2001, da Câmara Municipal de Faro.
+Em 13 de Julho de 2001, a Assembleia Municipal de Faro, reunida em sessão extraordinária, no Salão Nobre dos Paços do Município, deliberou, por unanimidade, nos termos das alíneas a) e b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, aprovar o Plano de Pormenor da [nome], conforme proposto no ofício n.º 11 840, de 5 de Julho de 2001, da Câmara Municipal de Faro.
 
 13 de Julho de 2001. - O Presidente da Assembleia Municipal, (Assinatura ilegível.) - O Primeiro-Secretário, (Assinatura ilegível.) - O Segundo-Secretário, (Assinatura ilegível.)
 
-Regulamento do Plano de Pormenor da Horta dos Pardais
+Regulamento do Plano de Pormenor da [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objecto do Plano
 
-O Plano de Pormenor da Horta dos Pardais, em Faro, adiante designado por Plano, é um plano municipal de ordenamento do território que visa disciplinar o uso, ocupação e transformação do solo na sua área de aplicação, delimitada na planta de implantação.
+O Plano de Pormenor da [nome], em Faro, adiante designado por Plano, é um plano municipal de ordenamento do território que visa disciplinar o uso, ocupação e transformação do solo na sua área de aplicação, delimitada na planta de implantação.
 
 ###### Artigo 2.º — Âmbito territorial
 
@@ -137,9 +139,9 @@ a) Qualificar a renovação urbana, criando regras de edificação;
 
 b) Apontar alternativas de melhoramento do funcionamento do sistema de circulação e estacionamento na zona;
 
-c) Criar ligações viárias entre o futuro empreendimento da Horta dos Pardais e a rede viária existente;
+c) Criar ligações viárias entre o futuro empreendimento da [nome] e a rede viária existente;
 
-d) Desenvolver um desenho urbano de qualidade, na Horta dos Pardais com espaços verdes e de lazer que tornem atractivo à estadia no interior deste;
+d) Desenvolver um desenho urbano de qualidade, na [nome] com espaços verdes e de lazer que tornem atractivo à estadia no interior deste;
 
 e) Coordenar a intervenção urbana com as orientações paisagísticas, nomeadamente no que respeita aos espaços livres, vistas do terreno, drenagens, etc.;
 

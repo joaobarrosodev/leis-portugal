@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ Tecnologia Mecânica III ... 2.º semestre ... 3 ... 4,5
 
 Circuitos Lógicos ... 1.º semestre ... 3 ... 5
 
-Concepção e Fabrico Assis./Computador ... 1.º semestre ... 2,5 ... 5
+Concepção e [nome]./Computador ... 1.º semestre ... 2,5 ... 5
 
 Estatística Industrial ... 1.º semestre ... 2,5 ... 5
 

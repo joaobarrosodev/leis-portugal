@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 295/2000 - AP
 
-Deliberação n.º 295/2000 - AP. - Maria Armanda Batista Sobreira - nomeada, em comissão de serviço, precedendo concurso, para a categoria de telefonista do quadro de pessoal deste Hospital, nos termos do n.º 4 do artigo 6.º e alínea c) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, n.º 2 do artigo 26.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 8, índice 220.
+Deliberação n.º 295/2000 - AP. - [nome] - nomeada, em comissão de serviço, precedendo concurso, para a categoria de telefonista do quadro de pessoal deste Hospital, nos termos do n.º 4 do artigo 6.º e alínea c) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, n.º 2 do artigo 26.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 8, índice 220.
 
 Esta nomeação converter-se-á em definitiva ao fim do período probatório, o qual tem a duração de um ano.
 

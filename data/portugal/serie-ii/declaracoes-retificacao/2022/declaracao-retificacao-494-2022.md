@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Elenice Alves Leão - Consolidação definitiva da mobilidade na categoria com efeitos a 01 de fevereiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria com efeitos a 01 de fevereiro de 2022»
 
 deve ler-se:
 
-«Elenice Alves Leão - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de fevereiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de fevereiro de 2022»
 
 Onde se lê:
 
-«Lídia Caliça da Rocha Sousa Monteiro - Consolidação definitiva da mobilidade na categoria com efeitos a 01 de fevereiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria com efeitos a 01 de fevereiro de 2022»
 
 deve ler-se:
 
-«Lídia Caliça da Rocha Sousa Monteiro - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de fevereiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de fevereiro de 2022»
 
 Onde se lê:
 
-«Teresa Maria Pinto Marques - Consolidação definitiva da mobilidade na categoria com efeitos a 25 de janeiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria com efeitos a 25 de janeiro de 2022»
 
 deve ler-se:
 
-«Teresa Maria Pinto Marques - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 25 de janeiro de 2022»
+«[nome] - Consolidação definitiva da mobilidade na categoria de assistente técnico, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 25 de janeiro de 2022»
 
 17 de maio de 2022. - A Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Ana Sofia Côrte-Real de Matos Tomaz.
 

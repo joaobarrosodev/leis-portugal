@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 9201/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9201-2023-221386818), de 7 de setembro, publicado no Diário da República, 2.ª série, n.º 174, retifica-se, que onde se lê:
 
-«[...] com a Doutora Ângela Maria Franco Martins Coelho de Paiva Balça, na categoria de professora associada com agregação, com direito à remuneração correspondente ao escalão 2, índice 245 [...]»;
+«[...] com a Doutora [nome], na categoria de professora associada com agregação, com direito à remuneração correspondente ao escalão 2, índice 245 [...]»;
 
 deve ler-se:
 
-«[...] com a Doutora Ângela Maria Franco Martins Coelho de Paiva Balça, na categoria de professora associada com agregação, com direito à remuneração correspondente ao escalão 1, índice 245 [...]».
+«[...] com a Doutora [nome], na categoria de professora associada com agregação, com direito à remuneração correspondente ao escalão 1, índice 245 [...]».
 
 08/09/2023. - A Administradora da Universidade de Évora, Cristina Centeno.
 

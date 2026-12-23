@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ Onde se lê:
 
 Com efeitos a partir do dia 21 de Julho de 2011
 
-Maria de Fátima Martins Lopes Hipólito Samouqueiro
+[nome]
 
-Maria Manuela Apolinário Craveiro Moreira
+[nome]
 
-Joana Santa Marta de Faria Leal
+[nome]
 
-Francisco José da Silva Chapelas
+[nome]
 
 Com efeitos a partir do dia 27 de Julho de 2011
 
-Licenciada Marina Samúdio Resende
+Licenciada [nome]
 
 25 de Julho de 2011. - A Secretária-Geral, Adelina Sá Carvalho.»
 
@@ -115,17 +117,17 @@ deve ler-se:
 
 Com efeitos a partir do dia 21 de Junho de 2011:
 
-Maria de Fátima Martins Lopes Hipólito Samouqueiro.
+[nome].
 
-Maria Manuela Apolinário Craveiro Moreira.
+[nome].
 
-Joana Santa Marta de Faria Leal.
+[nome].
 
-Francisco José da Silva Chapelas.
+[nome].
 
 Com efeitos a partir do dia 27 de Junho de 2011:
 
-Licenciada Marina Samúdio Resende.
+Licenciada [nome].
 
 25 de Julho de 2011. - A Secretária-Geral, Adelina Sá Carvalho.»
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107117236:por
 title: Declaração n.º 34/2017
 short_title: null
-summary: Correção Material do Plano de Pormenor da Aldeia da Estrela
+summary: Correção Material do Plano de Pormenor da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ validation:
 
 # Declaração n.º 34/2017
 
-Correção Material do Plano de Pormenor da Aldeia da Estrela
+Correção Material do Plano de Pormenor da [nome]
 
-Torna-se público que, nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Moura deliberou, na sua reunião de 10 de agosto de 2016, aprovar por unanimidade a correção material do Plano de Pormenor da Aldeia da Estrela, que se publica em anexo.
+Torna-se público que, nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Moura deliberou, na sua reunião de 10 de agosto de 2016, aprovar por unanimidade a correção material do Plano de Pormenor da [nome], que se publica em anexo.
 
 Mais torna público que a Assembleia Municipal de Moura, na sua sessão ordinária de 25 de novembro de 2016, tomou conhecimento da correção material ao Plano de Pormenor, a qual foi igualmente comunicada à Comissão de Coordenação e Desenvolvimento Regional do Alentejo, em cumprimento do n.º 3 do artigo 122.º do RJIGT.
 
 10 de maio de 2017. - O Presidente da Câmara, Santiago Augusto Ferreira Macias.
 
-## ANEXO — Correção Material do Regulamento do Plano de Pormenor da Aldeia da Estrela
+## ANEXO — Correção Material do Regulamento do Plano de Pormenor da [nome]
 
-O Plano de Pormenor da Aldeia da Estrela, aprovado através do [Aviso n.º 11222/2012](https://diariodarepublica.pt/dr/detalhe/aviso/11222-2012-1758762), publicado no Diário da República n.º 162, 2.ª série, de 22 de agosto, apresenta pontualmente algumas incorreções materiais no Regulamento que importa clarificar, no que respeita às obras de melhoria de habitabilidade e à alteração de utilização, que, ao abrigo do n.º 1 do mencionado artigo 122.º, assim se corrige:
+O Plano de Pormenor da [nome], aprovado através do [Aviso n.º 11222/2012](https://diariodarepublica.pt/dr/detalhe/aviso/11222-2012-1758762), publicado no Diário da República n.º 162, 2.ª série, de 22 de agosto, apresenta pontualmente algumas incorreções materiais no Regulamento que importa clarificar, no que respeita às obras de melhoria de habitabilidade e à alteração de utilização, que, ao abrigo do n.º 1 do mencionado artigo 122.º, assim se corrige:
 
 No artigo 57.º do regulamento, sob epígrafe «Obras de Melhoria de Habitabilidade», onde se lê:
 

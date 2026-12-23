@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,19 +207,19 @@ IX - Júri do concurso
 
 IX.1 - Nos termos do disposto nos artigos 45.º e 46.º do ECDU, conjugado com o artigo 14.º do Regulamento, e nos termos do Despacho RT 85/2022, de 21 de novembro, o júri é composto pelos seguintes membros:
 
-Presidente, por delegação do Reitor: Doutor José Joaquim Lopes Morais, Professor Catedrático da Escola de Ciências e Tecnologia da Universidade de Trás-os-Montes e Alto Douro;
+Presidente, por delegação do Reitor: Doutor [nome], Professor Catedrático da Escola de Ciências e Tecnologia da Universidade de Trás-os-Montes e Alto Douro;
 
 Vogais:
 
-Doutor Alfredo Emílio Silveira de Borba, Professor Catedrático, Faculdade de Ciências Agrárias e do Ambiente, Universidade dos Açores;
+Doutor [nome], Professor Catedrático, Faculdade de Ciências Agrárias e do Ambiente, Universidade dos Açores;
 
-Doutor Rui Manuel de Vasconcelos e Horta Caldeira, Professor Catedrático, Faculdade de Medicina Veterinária, Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, Faculdade de Medicina Veterinária, Universidade de Lisboa;
 
-Doutora Rita Maria Payan Carreira, Professora Catedrática, Departamento de Medicina Veterinária, Universidade de Évora;
+Doutora [nome], Professora Catedrática, Departamento de Medicina Veterinária, Universidade de Évora;
 
-Doutora Graça Maria Leitão Ferreira Dias, Professora Catedrática, Faculdade de Medicina Veterinária, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Faculdade de Medicina Veterinária, Universidade de Lisboa;
 
-Doutora Maria Dulce Cordeiro Madeira, Professora Catedrática, Faculdade de Medicina, Universidade do Porto.
+Doutora [nome], Professora Catedrática, Faculdade de Medicina, Universidade do Porto.
 
 IX.2 - Caso o Presidente do Júri não pertença à área ou domínio científico para o qual é aberto o presente concurso, deve, antes do conhecimento da identidade dos candidatos e dos seus curricula, definir os critérios de que se vai socorrer se, eventualmente, for chamado a exercer a competência de desempate em sede de ordenação final, sendo que, caso não o faça, usará os seguintes critérios de desempate pela ordem a seguir indicada até conseguir o desempate:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,19 +101,19 @@ Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 1
 
 Na lista de classificação final, onde se lê:
 
-«Andreia Sofia Sousa Botelho Trindade Veiga - 19,85 valores - Aprovada
+«[nome] - 19,85 valores - Aprovada
 
-Bárbara Cristina Moreira da Cruz Teixeira Pinto Rodrigues - 19,85 valores - Aprovada Cristina
+[nome] - 19,85 valores - [nome]
 
-Miranda Cruz - 19,85 valores - Aprovada»
+[nome] - 19,85 valores - Aprovada»
 
 deve ler-se:
 
-«Andreia Sofia Sousa Botelho Trindade Veiga - 19,85 valores - Aprovada
+«[nome] - 19,85 valores - Aprovada
 
-Bárbara Cristina Moreira da Cruz Teixeira Pinto Rodrigues - 19,85 valores - Aprovada
+[nome] - 19,85 valores - Aprovada
 
-Cristina Miranda Cruz - 19,85 valores - Aprovada».
+[nome] - 19,85 valores - Aprovada».
 
 23 de outubro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

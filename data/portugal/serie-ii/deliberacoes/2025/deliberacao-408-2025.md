@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 408/2025
 
-O Conselho Diretivo da Entidade de Serviços Partilhados da Administração Pública, I. P., composto pelo seu Presidente, Dr. César Pestana, pela Vice-Presidente, Eng.ª Teresa Girbal, e pelos Vogais, Dr. Eugénio Antunes, Dr. Tiago Joanaz de Melo, Eng.ª Sara Carrasqueiro e Dr. Filipe Pontes, deliberou aprovar a seguinte distribuição de pelouros e delegação de competências em cada um dos seus membros, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, e da deliberação de 06.03.2025:
+O Conselho Diretivo da Entidade de Serviços Partilhados da Administração Pública, I. P., composto pelo seu Presidente, Dr. [nome], pela Vice-Presidente, Eng.ª [nome], e pelos Vogais, Dr. [nome], Dr. [nome], Eng.ª [nome]. [nome], deliberou aprovar a seguinte distribuição de pelouros e delegação de competências em cada um dos seus membros, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, e da deliberação de 06.03.2025:
 
 1 - Delegar no Presidente do Conselho Diretivo, César Augusto Gundersen Pestana, as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
 
@@ -123,17 +125,17 @@ a) Nas funções de negócio de serviços partilhados, as competências cometida
 
 b) Nas funções de negócio de processos e serviços de suporte administrativo, as competências cometidas à Direção de Processos e Serviços de Cibersegurança e Gestão de Centro de Dados.
 
-3 - Delegar no Vogal do Conselho Diretivo, Eugénio Manuel de Lima Antunes, as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
+3 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
 
 a) Nas funções de negócio de serviços partilhados, as competências cometidas à Direção de Serviços Partilhados de Recursos Humanos;
 
 b) Nas funções de negócio de processos e serviços de suporte administrativo, as competências cometidas à Direção de Processos e Serviços de Suporte Recursos Humanos.
 
-4 - Delegar no Vogal do Conselho Diretivo, Tiago Luís Dias Joanaz de Melo, as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
+4 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
 
 a) Nas funções de negócio de serviços partilhados, as competências cometidas à Direção de Serviços Partilhados de Finanças.
 
-5 - Delegar na Vogal do Conselho Diretivo, Sara Maria Pinto Carrasqueiro, as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
+5 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
 
 a) Nas funções de negócio de serviços partilhados, as competências cometidas à Direção de Serviços de Gestão e Atendimento de Serviços Partilhados;
 
@@ -141,7 +143,7 @@ b) Nas funções de negócio de processos e serviços de suporte administrativo,
 
 c) Nas funções corporativas, as competências cometidas à Direção de Transformação Organizacional e Melhoria Contínua.
 
-6 - Delegar no Vogal do Conselho Diretivo, Filipe Osório de Almeida Pontes, as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
+6 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às seguintes áreas de missão e de atividade da ESPAP, I. P.:
 
 a) Nas funções de negócio de processos e serviços de suporte administrativo, as competências cometidas à Direção de Processos e Serviços de Suporte de Finanças;
 
@@ -181,7 +183,7 @@ b) Autorizar a libertação/liberação de cauções, prestadas sob qualquer for
 
 12 - As delegações de competências do Conselho Diretivo nos seus membros são subdelegáveis.
 
-13 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da Lei-Quadros dos Institutos Públicos, o Conselho Diretivo designa como secretário, a Diretora Jurídica e de Contratação, Rita Maria Ribeiro Rosa-Limpo, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
+13 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da Lei-Quadros dos Institutos Públicos, o Conselho Diretivo designa como secretário, a Diretora Jurídica e de Contratação, [nome], a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
 
 14 - A presente deliberação produz efeitos no dia seguinte ao da sua publicação.
 

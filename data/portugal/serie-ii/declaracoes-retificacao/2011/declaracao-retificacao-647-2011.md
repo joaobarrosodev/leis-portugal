@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ Assim, onde se lê:
 
 «13- Composição do Júri do concurso:
 
-Presidente: António Francisco Matado Evaristo
+Presidente: [nome]
 
-Vogais efectivos: Drª. Ana Luísa dos Santos Malveiro, Manuel Nascimento Pereira Martins e Anabela de Guadalupe Ferreira Rebocho Inácio.
+Vogais efectivos: Drª. [nome], [nome].
 
-Vogais suplentes: Maria de Lurdes Malveiro Monteiro Ramos; Maria do Rosário Ataíde Carrasco Filipe e José António Catarino Rodrigues...»
+Vogais suplentes: [nome]; [nome]...»
 
 deve ler-se:
 
-«13 - Presidente - António Francisco Matado Evaristo, tesoureiro da freguesia do Salvador.
+«13 - Presidente - [nome], tesoureiro da freguesia do Salvador.
 
 Vogais efectivos:
 
-Dr.ª Ana Luísa dos Santos Malveiro, técnica superior (Direito) do município de Serpa.
+Dr.ª [nome], técnica superior (Direito) do município de Serpa.
 
-Maria de Lurdes Malveiro Monteiro Ramos, assistente técnica da freguesia do Salvador.
+[nome], assistente técnica da freguesia do Salvador.
 
 Vogais suplentes:
 
-Manuel Nascimento Pereira Martins, presidente da assembleia de freguesia.
+[nome], presidente da assembleia de freguesia.
 
-Anabela de Guadalupe Ferreira Rebocho Inácio, vogal da assembleia de freguesia.»
+[nome], vogal da assembleia de freguesia.»
 
 25 de Março de 2011. - O Presidente, José António Malveiro Monteiro.
 

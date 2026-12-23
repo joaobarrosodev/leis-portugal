@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 214/2000 - AP. - Por deliberação da administradora-delegada do Hospital de Santa Marta de 30 de Novembro de 1999:
 
-Dora Cristina Ferreira Salvador, técnica de análises clínicas de 2.ª classe, do quadro do Instituto Português do Sangue, em regime de requisição no Hospital de Santa Marta - concedida a passagem ao regime de horário acrescido, 42 horas semanais, pelo período de um ano, com efeitos a partir de 1 de Janeiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de análises clínicas de 2.ª classe, do quadro do Instituto Português do Sangue, em regime de requisição no Hospital de Santa Marta - concedida a passagem ao regime de horário acrescido, 42 horas semanais, pelo período de um ano, com efeitos a partir de 1 de Janeiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

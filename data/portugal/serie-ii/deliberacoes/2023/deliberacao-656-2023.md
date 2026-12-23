@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Ao abrigo do disposto na alínea a) do n.º 9 do artigo 16.º e no artigo 18.º,
 
 I.
 
-Delegar nos quatro membros do Conselho de Administração da ASF, Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, Maria Adelaide Rodrigues Marques Cavaleiro, José Diogo Duarte Santos de Alarcão e Silva e Manuel de Herédia Caldeira Cabral, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA):
+Delegar nos quatro membros do Conselho de Administração da ASF, [nome], [nome], [nome], nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA):
 
 1 - Os poderes para decidir e satisfazer a reparação dos danos causados por responsável desconhecido ou isento da obrigação de seguro em razão do veículo em si mesmo, ou por responsável incumpridor da obrigação de seguro de responsabilidade civil automóvel, e para pagar as indemnizações que caibam ao FGA decorrentes de acidentes rodoviários, nos termos dos artigos 47.º
 
@@ -153,7 +155,7 @@ m) Plafom para despesas de gestão: somatório dos valores das ordens de pagamen
 
 II.
 
-Delegar no Administrador José Diogo Duarte Santos de Alarcão e Silva, com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA):
+Delegar no Administrador [nome], com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA):
 
 12 - Os poderes para assegurar a prática pela ASF de todos os atos necessários no âmbito da gestão do Fundo de Garantia Automóvel, representando o mesmo, designadamente em juízo, e exercer os seus direitos e obrigações;
 
@@ -163,7 +165,7 @@ Delegar no Administrador José Diogo Duarte Santos de Alarcão e Silva, com a fa
 
 III.
 
-Delegar na responsável pelo Departamento Financeiro (DFI) Carla Maria Marques Pereira Ferreira os seguintes poderes:
+Delegar na responsável pelo Departamento Financeiro (DFI) [nome] os seguintes poderes:
 
 a) Para autorizar ou proceder a pagamentos de indemnizações, de despesas de gestão e de despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente delegação, e após verificar a legalidade do documento de suporte da despesa e a existência de disponibilidade orçamental e de tesouraria;
 

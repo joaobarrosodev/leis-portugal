@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 456/2001. - Nos termos do disposto no artigo 11.º, n.º 3, do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, nos artigos 35.º, n.os 1 e 2, e 36.º do Código do Procedimento Administrativo e fazendo uso da autorização contida no despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde (publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000), o administrador-delegado do Hospital de Sousa Martins, Guarda, delega e subdelega as suas competências:
 
-1 - Do administrador-delegado para o chefe de repartição de Pessoal e Expediente, José Dias Lopes Miragaia:
+1 - Do administrador-delegado para o chefe de repartição de Pessoal e Expediente, [nome]:
 
 1.1 - Assinar a correspondência respeitante à Repartição, com excepção da endereçada a órgãos de soberania, gabinetes ministeriais ou direcções-gerais;
 
@@ -126,7 +128,7 @@ Deliberação n.º 456/2001. - Nos termos do disposto no artigo 11.º, n.º 3, d
 
 1.16 - O presente despacho produz efeitos desde 25 de Outubro de 1999, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados.
 
-2 - Do administrador-delegado para a chefe de repartição de Aprovisionamento, Laura Maria Rato Duarte de Almeida:
+2 - Do administrador-delegado para a chefe de repartição de Aprovisionamento, [nome]:
 
 2.1 - Distribuir os funcionários afectos à área de aprovisionamento pelos respectivos sectores e cometer-lhes as necessárias missões funcionais;
 

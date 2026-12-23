@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Como uma onda que inicia lentamente a sua formação, atinge o seu auge e se esp
 
 Hoje, ao concluir um ciclo de existência (nove anos de rigor, iniciativa, perseverança) festejamos o trabalho realizado e as metas alcançadas.
 
-Ao concretizá-lo sentimos valorizado o caminho feito! Não o podemos fazer sem enaltecer a entrega e o desempenho profissional do Dr. Cândido Mota que nos deixa para abraçar outras funções, assim como a D. Eugénia Sacramento que, em pouco tempo, engrandeceu o seu contributo para que os objetivos do AVO fossem conseguidos.
+Ao concretizá-lo sentimos valorizado o caminho feito! Não o podemos fazer sem enaltecer a entrega e o desempenho profissional do Dr. [nome] que nos deixa para abraçar outras funções, assim como a [nome] que, em pouco tempo, engrandeceu o seu contributo para que os objetivos do AVO fossem conseguidos.
 
-A toda a comunidade, mas ao Dr. Cândido Mota e à D. Eugénia Sacramento de forma particular, o Diretor do Agrupamento Vertical de Olival agradece o acolhimento, o acompanhamento sistemático e o apoio que devotaram a todas as suas ações enquanto augura continuar a contar com a energia e a tenacidade dos seus colaboradores na senda das melhores soluções para o sucesso e realização de todos os seus alunos.
+A toda a comunidade, mas ao Dr. [nome] e à [nome] de forma particular, o Diretor do Agrupamento Vertical de Olival agradece o acolhimento, o acompanhamento sistemático e o apoio que devotaram a todas as suas ações enquanto augura continuar a contar com a energia e a tenacidade dos seus colaboradores na senda das melhores soluções para o sucesso e realização de todos os seus alunos.
 
 29/06/2012. - O Diretor, Carlos Manuel Moreira da Silva.
 

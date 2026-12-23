@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:764527:por
-  label: "Exonerado Mário José Vieira de Oliveira pela PORT.785/2003(2ªSÉRIE).2003.05.30.MDN, DR.IIS [146] de 27/Jun/2003\0\
-    \0"
+  label: "Exonerado [nome] pela PORT.785/2003(2ªSÉRIE).2003.05.30.MDN, DR.IIS [146] de 27/Jun/2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/785-2003-764527
   date: '2003-05-30'
 - type: cites
@@ -101,7 +102,7 @@ validation:
 
 # Portaria n.º 1345/2000 (2.ª série)
 
-Portaria n.º 1345/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-tenente M (21679) Mário José Vieira de Oliveira para o cargo "AFJ OMX 0030 - Staff officer, military cooperation" no JHQ Southwest, em Madrid, Espanha.
+Portaria n.º 1345/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-tenente M ([número]) [nome] para o cargo "[nome] 0030 - Staff officer, military cooperation" no JHQ Southwest, em Madrid, Espanha.
 
 A presente portaria produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de Contas.)
 

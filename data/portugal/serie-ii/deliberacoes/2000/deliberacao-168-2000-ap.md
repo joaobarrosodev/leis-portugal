@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ Autorizados a praticar o regime de horário acrescido aos seguintes enfermeiros:
 
 Com efeitos a 1 de Dezembro de 1999:
 
-Ana Paula Martins Silva.
+[nome].
 
-Arito Miguel Esteves Pereira.
+[nome].
 
-Carla Alexandra Silva Ferreira.
+[nome].
 
-Carla Marina Cruz Ribeiro Terceiro.
+[nome].
 
-Carla Susana Freitas da Costa.
+[nome].
 
-Edviges Maria Pinto Pereira.
+[nome].
 
-Isménia Fernanda Almeida Esteves.
+[nome].
 
-Maria da Luz Andrade Machado.
+[nome].
 
-Marisa Maria Marques Barbosa da Silva.
+[nome].
 
-Paula Fernanda Matos Olaio.
+[nome].
 
-Raquel Maria Pires Silva.
+[nome].
 
-Sónia Marisa Carvalho Elias.
+[nome].
 
 Com efeitos a 1 de Janeiro de 2000:
 
-Mário Nunes dos Santos.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

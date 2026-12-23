@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1597779:por
 title: Portaria n.º 700/2010
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao motorista de embarcação salva-vidas Adriano
-  Esteves Martins Vinagre e ao marinheiro de embarcação salva-vidas António Fernando Gomes Oliveira
+summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao motorista de embarcação salva-vidas [nome] e
+  ao marinheiro de embarcação salva-vidas [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 700/2010
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau cobre, aos 11524608 motorista de embarcação salva-vidas Adriano Esteves Martins Vinagre e 11521199 marinheiro de embarcação salva-vidas António Fernando Gomes Oliveira, tripulantes da embarcação salva-vidas "SR 28", pelo importante serviço prestado na salvação de náufragos, quando do salvamento da jovem, de quinze anos, que se encontrava inanimada a cerca de quatro metros de profundidade, em frente à praia Internacional, em Matosinhos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau cobre, aos [número] motorista de embarcação salva-vidas [nome] e [número] marinheiro de embarcação salva-vidas [nome], tripulantes da embarcação salva-vidas "SR 28", pelo importante serviço prestado na salvação de náufragos, quando do salvamento da jovem, de quinze anos, que se encontrava inanimada a cerca de quatro metros de profundidade, em frente à praia Internacional, em Matosinhos.
 
 Ministério da Defesa Nacional - Marinha, 09-09-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

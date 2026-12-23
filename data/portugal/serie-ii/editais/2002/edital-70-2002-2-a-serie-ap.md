@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1933,7 +1935,7 @@ O presente Regulamento entra em vigor, depois de aprovado pela Assembleia Munici
 
 Para constar e devidos efeitos se publica o presente edital que vai ser afixado nos lugares públicos do costume.
 
-E eu, Maria Paula Coelho Soares, chefe da Divisão de Gestão Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão de Gestão Financeira, o subscrevi.
 
 31 de Dezembro de 2001. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.
 

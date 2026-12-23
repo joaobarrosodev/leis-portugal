@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,26 +86,26 @@ validation:
 
 Deliberação n.º 40/2004. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 10 de Dezembro de 2003, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo periodo de três meses, a partir das datas adiante mencionadas:
 
-Mercedes Gallego Bilbao de Carvalho - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Susana Maria Vieira Ramos - 2 de Janeiro de 2004.
+[nome] - 2 de Janeiro de 2004.
 
-Paula Maria Pereira Santos - 6 de Janeiro de 2004.
+[nome] - 6 de Janeiro de 2004.
 
-Edite Pedro Nobre Diniz - 8 de Janeiro de 2004.
+[nome] - 8 de Janeiro de 2004.
 
-Isidro Francisco Lutas Faustino - 8 de Janeiro de 2004.
+[nome] - 8 de Janeiro de 2004.
 
-Maria Isabel Coelho Jorge - 8 de Janeiro de 2004.
+[nome] - 8 de Janeiro de 2004.
 
-Marília de Fátima dos Santos Feteira - 12 de Janeiro de 2004.
+[nome] - 12 de Janeiro de 2004.
 
-João Luís Brito Lobato - 1 de Fevereiro de 2004
+[nome] - 1 de Fevereiro de 2004
 
-Lucinda Maria Valério Pacheco - 1 de Fevereiro de 2004.
+[nome] - 1 de Fevereiro de 2004.
 
-Mónica Alexandra Miranda Pereira - 1 de Fevereiro de 2004.
+[nome] - 1 de Fevereiro de 2004.
 
-Anabela David Caetano Madaleno - 13 de Fevereiro de 2004.
+[nome] - 13 de Fevereiro de 2004.
 
 15 de Dezembro de 2003. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2115014:por
 title: Portaria n.º 419/2007
 short_title: null
-summary: Reconhecimento da Fundação António José Nogueira Lipari Garcia
+summary: Reconhecimento da Fundação [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 Nos termos do disposto no n.º 2 do artigo 158.º do Código Civil, conjugado com o artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho n.º 10 493/2005 (2.ª série), de 24 de Abril, de delegação de competências, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005:
 
-Manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação António José Nogueira Lipari Garcia.
+Manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação [nome].
 
 31 de Março de 2007. - O Subsecretário de Estado da Administração Interna, Fernando António Portela Rocha de Andrade.

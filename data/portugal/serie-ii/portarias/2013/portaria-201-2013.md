@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Igreja de Santa Clara terá sido erguida em finais do século XVI, com campanhas decorativas que se estenderam pelos séculos XVII e XVIII. Trata-se de um exemplar típico de arquitetura maneirista do aro eborense, seguindo o formulário da arquitetura chã de execução vernacular, evidenciada na simplicidade clássica da estrutura tardo-quinhentista (filipina).
 
-O interior conserva painéis de azulejos policromos alusivos à Paixão de Cristo nas paredes da nave, e profusa decoração barroca na capela-mor, dominada por uma representação do Calvário concordante com a temática azulejar. Merecem particular destaque a abóbada da nave, inteiramente coberta por pinturas murais seiscentistas de cromatismo cuidado e desenho ingénuo mas vigoroso, e o interessante conjunto de frescos da cúpula da capela-mor, com motivos geométricos de inspiração clássica.
+O interior conserva painéis de azulejos policromos alusivos à [nome] nas paredes da nave, e profusa decoração barroca na capela-mor, dominada por uma representação do Calvário concordante com a temática azulejar. Merecem particular destaque a abóbada da nave, inteiramente coberta por pinturas murais seiscentistas de cromatismo cuidado e desenho ingénuo mas vigoroso, e o interessante conjunto de frescos da cúpula da capela-mor, com motivos geométricos de inspiração clássica.
 
 A classificação da Igreja de Santa Clara do Sabugueiro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

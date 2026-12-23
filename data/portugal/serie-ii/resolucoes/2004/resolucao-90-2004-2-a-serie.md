@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar a actual gestora da Intervenção Operacional da Saúde, licenciada Cármen Madalena da Costa Pignatelli.
+1 - Exonerar a actual gestora da Intervenção Operacional da Saúde, licenciada [nome].
 
-2 - Nomear para o cargo de gestor da Intervenção Operacional da Saúde, nos termos do artigo 5.º do anexo à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, a mestre Maria Hermínia Cabral de Oliveira.
+2 - Nomear para o cargo de gestor da Intervenção Operacional da Saúde, nos termos do artigo 5.º do anexo à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, a mestre [nome].
 
 3 - O prazo para a execução da missão corresponde ao período de vigência da Intervenção Operacional da Saúde XXI, nos termos previstos no n.º 14 da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 
@@ -120,7 +122,7 @@ Curriculum vitae abreviado
 
 1 - Dados pessoais:
 
-1.1 - Maria Hermínia Cabral de Oliveira;
+1.1 - [nome];
 
 1.2 - Natural de Luanda (Angola), portuguesa, nascida em [data].
 
@@ -168,10 +170,10 @@ Curriculum vitae abreviado
 
 5 - Trabalhos/artigos publicados:
 
-5.2 - Cabral, Maria Hermínia (1998), "Cabinda e a unidade política de Angola", in Cadernos de Economia (45), Outubro/Dezembro, pp. 85-88;
+5.2 - [nome], [nome] (1998), "Cabinda e a unidade política de Angola", in Cadernos de Economia (45), Outubro/Dezembro, pp. 85-88;
 
-5.3 - Cabral, Maria Hermínia; Borges, João Melo (1998), Cabinda, Lisboa, Edições do Grupo Espírito Santo;
+5.3 - [nome], [nome]; Borges, [nome] (1998), Cabinda, Lisboa, Edições do Grupo Espírito Santo;
 
-5.4 - Ferreira Taveira, Elisa; Vasconcelos, Fernando; Cabral, Maria Hermínia (1987), O Subsector Algodoeiro - Caracterização e Análise do Seu Impacte Ambiental: o Caso do Vale do Ave, Porto, CCRN;
+5.4 - [nome], Elisa; Vasconcelos, Fernando; [nome], [nome] (1987), O Subsector Algodoeiro - Caracterização e Análise do Seu Impacte Ambiental: o Caso do Vale do Ave, Porto, CCRN;
 
-5.5 - Cabral de Oliveira, Maria Hermínia (1986), O Sector das Pescas na Região Norte: Caracterização e Linhas de Estratégia para o Desenvolvimento da Pesca e Aquicultura, Porto, CCRN.
+5.5 - [nome], [nome] (1986), O Sector das Pescas na Região Norte: Caracterização e Linhas de Estratégia para o Desenvolvimento da Pesca e Aquicultura, Porto, CCRN.

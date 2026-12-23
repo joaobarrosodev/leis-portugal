@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Portaria n.º 704/2013
 
-Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de outubro de 2013, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), os seguintes aspirantes do Curso "Padre Fernando Oliveira":
+Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de outubro de 2013, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), os seguintes aspirantes do Curso "[nome]":
 
-23808, Marco André Nobre Antunes
+[número], [nome]
 
-23508, Tiago Miguel Paiva Ribeiro Carretas Passinhas
+[número], [nome]
 
-22508, Hugo Daniel Cruz Simões
+[número], [nome]
 
-21708, Márcia Filipa Ganança do Carmo
+[número], [nome]
 
-25008, Adhil Esmail Marcos Ahmad
+[número], [nome]
 
-22308, Adriano Ernesto Loureiro Augusto
+[número], [nome]
 
-25007, Pedro Idris Sabali
+[número], [nome]
 
-20408, João António Palhinha da Cunha Salgueiro
+[número], [nome]
 
-25207, Fábio Jorge de Jesus
+[número], [nome]
 
 O ingresso produz efeitos remuneratórios a contar de 1 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 23207 guarda-marinha da classe de Engenheiros Navais Patrícia Margarida Soeiro Neto.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 10-10-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

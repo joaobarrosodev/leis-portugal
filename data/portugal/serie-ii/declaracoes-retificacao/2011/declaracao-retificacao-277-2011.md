@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter sido publicado com inexactidão o regulamento n.º 16/2011, relativo ao 
 
 Ao abrigo da alínea o) do n.º 1 do artigo 92.º da Lei n..º62/2007, de 10 de Setembro, e alínea n) do n.º 2 do artigo 27.º dos Estatutos do IPS, aprovo o Regulamento do Programa SOCRATES/ERASMUS - Mobilidade de Outgoing de Estudantes do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
 
-Regulamento do Programa de SOCRATES/ERASMUS Mobilidade de Outgoing de Estudantes
+Regulamento do Programa de SOCRATES/[nome]
 
 Preâmbulo
 
-A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos em todos os ciclos da sua formação, quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/Subprograma ERASMUS, procurar-se-á incrementar a mobilidade de estudantes, de modo a possibilitar-lhes realizarem períodos de formação em instituições estrangeiras, com as quais as Escolas do IPS têm acordos bilaterais de envio e recepção de alunos.
+A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos em todos os ciclos da sua formação, quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/[nome], procurar-se-á incrementar a mobilidade de estudantes, de modo a possibilitar-lhes realizarem períodos de formação em instituições estrangeiras, com as quais as Escolas do IPS têm acordos bilaterais de envio e recepção de alunos.
 
 Assim, com o objectivo de se efectuar a necessária harmonização de processos em todas as Escolas do Instituto, bem como promover com transparência e equidade do próprio processo, este documento pretende regular as condições de candidatura e selecção dos estudantes candidatos a bolsas de mobilidade ERASMUS. Procura-se, deste modo, reconhecer a mobilidade como factor essencial do processo de aquisição de competências e de preparação para a vida activa por parte do estudante e contribuir para a melhoria da qualidade do ensino ministrado nas Escolas do Instituto, uma vez que se promove uma melhor inserção da instituição, no espaço europeu de ensino superior e no espírito e modelo reflectidos nos documentos decorrentes da Declaração de Bolonha.
 
@@ -105,7 +107,7 @@ Assim, com o objectivo de se efectuar a necessária harmonização de processos 
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente regulamento define as regras gerais de funcionamento da Acção ERASMUS do Programa de Aprendizagem ao Longo da Vida - adiante designado Programa - no que respeita exclusivamente à mobilidade dos estudantes pertencentes ao Instituto Politécnico de Santarém.
+1 - O presente regulamento define as regras gerais de funcionamento da Acção [nome] ao Longo da Vida - adiante designado Programa - no que respeita exclusivamente à mobilidade dos estudantes pertencentes ao Instituto Politécnico de Santarém.
 
 2 - Os princípios nele contidos, bem como as regras enunciadas são aplicáveis a todas as Escolas do Instituto.
 
@@ -117,9 +119,9 @@ Assim, com o objectivo de se efectuar a necessária harmonização de processos 
 
 2 - O Gabinete de Mobilidade e Cooperação Internacional, adiante designado GMCI assegura a execução dos actos que no âmbito daquela gestão vierem a ser praticados.
 
-3 - Em cada Escola, a gestão do Programa é assegurada por um docente, designado "Coordenador ERASMUS", cabendo a sua nomeação ao órgão que nos respectivos Estatutos para tal for competente.
+3 - Em cada Escola, a gestão do Programa é assegurada por um docente, designado "[nome]", cabendo a sua nomeação ao órgão que nos respectivos Estatutos para tal for competente.
 
-4 - A nomeação do "Coordenador ERASMUS" bem como a sua eventual substituição, devem ser comunicadas ao GMCI.
+4 - A nomeação do "[nome]" bem como a sua eventual substituição, devem ser comunicadas ao GMCI.
 
 ###### Artigo 3.º — Atribuições das Escolas na Gestão do Programa
 
@@ -135,7 +137,7 @@ d) Enviar ao GMCI a lista dos candidatos a quem foi concedida mobilidade e a que
 
 e) Informar os estudantes que foram seleccionados e definir com eles os procedimentos necessários para executarem a mobilidade, bem como os planos de estudos que serão realizados na instituição de acolhimento.
 
-f) A elaboração e assinatura do Learning Agreement por parte do Coordenador ERASMUS.
+f) A elaboração e assinatura do Learning Agreement por parte do [nome].
 
 g) A remessa do Learning Agreement à instituição de acolhimento, após ter recolhido a assinatura do coordenador institucional.
 
@@ -157,7 +159,7 @@ Comprovativo do NIB;
 
 Learning Agreement;
 
-Carta do Estudante ERASMUS;
+Carta do [nome];
 
 ii) Após o regresso do período de mobilidade
 
@@ -243,7 +245,7 @@ Idade.
 
 1 - Em cada escola serão divulgadas previamente ao início do concurso e a titulo condicional, o número de bolsas de mobilidade ERASMUS a atribuir.
 
-2 - O descrito no ponto anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros estudantes com estatuto de "Estudante ERASMUS"que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de plafond para o efeito.
+2 - O descrito no ponto anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros estudantes com estatuto de "[nome]"que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de plafond para o efeito.
 
 3 - O montante das bolsas de mobilidade é fixado anualmente e é variável consoante o país de acolhimento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Ao abrigo da competência que me é atribuída nos termos da alínea f), do n.º
 
 Preâmbulo
 
-O ensino médico em Portugal iniciou-se em Coimbra, no ano de 1132. Era então ministrado no Mosteiro de Santa Cruz, Faculdade que viria a participar na fundação da Universidade concretizada em 1290, durante o reinado de D. Dinis.
+O ensino médico em Portugal iniciou-se em Coimbra, no ano de 1132. Era então ministrado no Mosteiro de Santa Cruz, Faculdade que viria a participar na fundação da Universidade concretizada em 1290, durante o reinado de [nome].
 
 Coimbra tem assim uma antiga tradição no âmbito do ensino da medicina, o qual foi ministrado na cidade ao longo dos séculos, assumindo-se e consolidando-se progressivamente como centro de referência do ensino médico em Portugal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,15 +154,15 @@ Experiência na docência.
 
 9 - Constituição do júri:
 
-Presidente - Dr.ª Maria de Fátima Pontinha Esteves, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+Presidente - Dr.ª [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 Vogais:
 
-1.º Dr. Luís Manuel Capelo Martins, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+1.º Dr. [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-2.º Dr. Abílio Madeira Figueiredo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+2.º Dr. [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-Vogal suplente - Dr. Ezequiel Martins Carrondo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+Vogal suplente - Dr. [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 10 - As candidaturas deverão ser entregues pessoalmente ou pelo correio, registado com aviso de recepção, para a Escola Superior de Enfermagem da Guarda, na Avenida da Rainha D. Amélia, sem número, 6300 Guarda.
 

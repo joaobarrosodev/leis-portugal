@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de Oficiais PILAV
 
 ALF, os:
 
-ALFG PILAV 131907 J, Pedro Miguel Ribeiro dos Reis - AFA.
+ALFG PILAV [número] J, [nome] - AFA.
 
-ALFG PILAV 131941 J, Rodrigo José Fonseca Serra e Silva - AFA.
+ALFG PILAV [número] J, [nome] - AFA.
 
-ALFG PILAV 132123 E, Romeu José de Azevedo Rocha - AFA.
+ALFG PILAV [número] E, [nome] - AFA.
 
-ALFG PILAV 132142 A, Augusto Miguel Agreiro Figueiredo - AFA.
+ALFG PILAV [número] A, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 

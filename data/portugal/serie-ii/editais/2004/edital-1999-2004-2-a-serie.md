@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,19 +238,19 @@ Experiência profissional comprovada.
 
 16 - A constituição do júri será a seguinte:
 
-Presidente - Luís Carlos Magalhães Pires, assistente de 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
+Presidente - [nome], assistente de 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
 
 Vogais efectivos:
 
-Luís Manuel Silvestre, especialista de informática, grau 2, do Instituto Politécnico de Bragança.
+[nome], especialista de informática, grau 2, do Instituto Politécnico de Bragança.
 
-João Ricardo Baptista Oliveira, especialista de informática, grau 1, do Instituto Politécnico de Bragança.
+[nome], especialista de informática, grau 1, do Instituto Politécnico de Bragança.
 
 Vogais suplentes:
 
-Pedro Miguel Lopes Bastos, assistente de 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
+[nome], assistente de 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
 
-Nuno Gonçalves Rodrigues, equiparado a assistente de 2.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+[nome], equiparado a assistente de 2.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Nos termos do disposto na alínea g) do artigo 3.º do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a FCO/Fundação Convento da Orada Fundação para Salvaguarda e Reabilitação do Património Arquitectónico, Entidade Instituidora da ESG/Escola Superior Gallaecia de Ensino Superior Universitário, vem publicar o Regulamento para Atribuição do Título de Especialista da Escola Superior Gallaecia (ESG).
 
-22 de abril de 2015. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+22 de abril de 2015. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 Regulamento para Atribuição do Título de Especialista da Escola Superior Gallaecia
 
@@ -248,7 +250,7 @@ Pode ser autorizada a utilização de idiomas estrangeiros na redação dos docu
 
 ###### Artigo 17.º — Depósito legal
 
-1 - O trabalho a que se refere a alínea b) do artigo 4.º está sujeito a depósito legal de um exemplar em papel e em formato digital na Biblioteca Delmira Calado da ESG.
+1 - O trabalho a que se refere a alínea b) do artigo 4.º está sujeito a depósito legal de um exemplar em papel e em formato digital na Biblioteca [nome].
 
 2 - O depósito é da responsabilidade da ESG, enquanto entidade instrutora.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,11 +252,11 @@ e) Instalações sanitárias para utilização dos/as funcionários/as e para os
 
 2 - A equipa técnica do SAASFZZ é constituída por 3 elementos:
 
-Célia Pires - Coordenadora - Licenciatura em Psicologia;
+[nome] - Coordenadora - Licenciatura em Psicologia;
 
-Dina Caldeira - Técnica - Licenciatura em Ciências Sociais;
+[nome] - Técnica - Licenciatura em Ciências Sociais;
 
-Sofia Silva - Técnica - Licenciatura Serviço Social;
+[nome] - Técnica - Licenciatura Serviço Social;
 
 ###### Artigo 15.º — Competências da Equipa Técnica
 

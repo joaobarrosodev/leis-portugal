@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 569/2010
 
 Rectificação do aviso n.º 3430/2010, publicado no Diário da República, 2.ª série, n.º 32, de 16 de Fevereiro de 2010
 
-Faz-se público que onde se lê «Carlos Alberto Correia Arnêdo - 15,75 valores, José Manuel dos Santos Marreiros - 14,00 valores» deve ler-se «Carlos Alberto Correia Arnêdo - 15,78 valores, José Manuel dos Santos Marreiros - 14,20 valores».
+Faz-se público que onde se lê «[nome] - 15,75 valores, [nome] - 14,00 valores» deve ler-se «[nome] - 15,78 valores, [nome] - 14,20 valores».
 
 9 de Março de 2010. - O Presidente, José Manuel dos Santos Marreiros.
 

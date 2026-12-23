@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ No Diário da República, 2.ª série, n.º 153, de 9 de agosto de 2022, foi pub
 
 Assim, retifica-se que onde se lê:
 
-«Alexandra Isabel Coimbra Figueira, carreira e categoria de assistente operacional para exercer funções no Serviço de Educação da Divisão de Ação Social, Saúde e Educação de Ambiente e Serviços Urbanos, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
+«[nome], carreira e categoria de assistente operacional para exercer funções no Serviço de Educação da Divisão de Ação Social, Saúde e Educação de Ambiente e Serviços Urbanos, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
 
 [...]»
 
 deve ler-se:
 
-«Alexandra Isabel Coimbra Figueira, carreira e categoria de assistente operacional para exercer funções na Divisão de Educação, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
+«[nome], carreira e categoria de assistente operacional para exercer funções na Divisão de Educação, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
 
 [...]»
 
 e onde se lê:
 
-«Lília Catrina de Oliveira Roque Correia Dias, carreira e categoria de assistente operacional para exercer funções no Serviço de Educação da Divisão de Ação Social, Saúde e Educação de Ambiente e Serviços Urbanos, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
+«[nome], carreira e categoria de assistente operacional para exercer funções no Serviço de Educação da Divisão de Ação Social, Saúde e Educação de Ambiente e Serviços Urbanos, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
 
 O contrato teve início no dia 24 de julho de 2022.
 
@@ -110,7 +112,7 @@ O contrato teve início no dia 24 de julho de 2022.
 
 deve ler-se:
 
-«Lília Catarina de Oliveira Roque Correia Dias, carreira e categoria de assistente operacional para exercer funções na Divisão de Educação, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
+«[nome], carreira e categoria de assistente operacional para exercer funções na Divisão de Educação, com a remuneração correspondente à 4.ª posição remuneratória e nível 4 da TRU (705 (euro)).
 
 O contrato teve início no dia 24 de junho de 2022.
 

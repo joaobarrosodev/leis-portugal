@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O Cartão Jovem Municipal (E.Y.C.) será emitido pela Movijovem e terá um custo
 
 a) 10 % de desconto na compra do FEIRA CARD (não acumulável com outras promoções);
 
-b) 20 % de desconto na compra de um bilhete para o Cine Teatro António Lamoso (não acumulável com outras promoções);
+b) 20 % de desconto na compra de um bilhete para o [nome] (não acumulável com outras promoções);
 
 c) 20 % de desconto na entrada nas Piscinas Municipais (não acumulável com outras promoções);
 

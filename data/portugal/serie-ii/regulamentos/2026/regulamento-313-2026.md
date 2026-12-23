@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -826,7 +828,7 @@ c) Promover a salvaguarda, valorização e divulgação do património históric
 
 d) Apoiar a recuperação e valorização das atividades artesanais e das manifestações etnográficas de interesse local;
 
-e) Assegurar a valorização, dinamização e promoção do Castro d’Ovil, a organização ou acompanhamento de trabalhos arqueológicos, e garantindo condições para a realização de visitas turísticas, educativas e científicas;
+e) Assegurar a valorização, dinamização e promoção do [nome], a organização ou acompanhamento de trabalhos arqueológicos, e garantindo condições para a realização de visitas turísticas, educativas e científicas;
 
 f) Avaliar o interesse municipal na aceitação de doações, heranças ou legados de natureza histórica, cultural ou museológica;
 
@@ -860,7 +862,7 @@ r) O exercício, em geral, de competências que a lei atribua ou venha a atribui
 
 À Divisão Municipal de Desporto e Atividade Física, sob a direção da pessoa titular do respetivo cargo de direção intermédia de 2.º grau (Chefe de Divisão Municipal), compete:
 
-a) Assegurar a gestão, valorização e monitorização das infraestruturas e equipamentos municipais destinados à prática da atividade física e desportiva, lúdica e de lazer, nomeadamente, Nave Polivalente de Espinho, Pavilhão de Anta (Pavilhão Napoleão Guerra), Piscina Municipal de Espinho, e demais espaços vocacionados para a prática de atividade física e de jogo e recreio propriedade do Município cuja gestão não esteja a cargo de outra unidade orgânica (em função da sua natureza específica e potencialidades em matéria de desenvolvimento estratégico do concelho que assim o justifiquem), como instrumentos de desenvolvimento desportivo e de uma sociedade saudável, criando sinergias e rentabilizando os recursos disponíveis, e ainda garantir o bom funcionamento dos espaços abertos ao público e promover a elaboração e aplicação de regulamentos e normas de utilização;
+a) Assegurar a gestão, valorização e monitorização das infraestruturas e equipamentos municipais destinados à prática da atividade física e desportiva, lúdica e de lazer, nomeadamente, Nave Polivalente de Espinho, Pavilhão de Anta (Pavilhão [nome]), Piscina Municipal de Espinho, e demais espaços vocacionados para a prática de atividade física e de jogo e recreio propriedade do Município cuja gestão não esteja a cargo de outra unidade orgânica (em função da sua natureza específica e potencialidades em matéria de desenvolvimento estratégico do concelho que assim o justifiquem), como instrumentos de desenvolvimento desportivo e de uma sociedade saudável, criando sinergias e rentabilizando os recursos disponíveis, e ainda garantir o bom funcionamento dos espaços abertos ao público e promover a elaboração e aplicação de regulamentos e normas de utilização;
 
 b) Promover e apoiar ações de divulgação da atividade lúdica e desportiva junto da população escolar e com as entidades diretamente relacionadas;
 

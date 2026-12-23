@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,29 +98,29 @@ Quadro de Oficiais ENGEL
 
 Desde 21 de dezembro de 2012, Alferes, o:
 
-ALFG ENGEL 134643 B André Filipe Costa da Silva DI
+ALFG ENGEL [número] B [nome]
 
 Desde 5 de janeiro de 2013, Alferes, o:
 
-ALFG ENGEL 134646 G Ricardo Manuel Rodrigo Antunes DCSI
+ALFG ENGEL [número] G [nome]
 
 Desde 23 de janeiro de 2013, Alferes, o:
 
-ALFG ENGEL 134604 A Pedro Filipe de Resende Silva Rodrigues DEP
+ALFG ENGEL [número] A [nome]
 
 Desde 5 de janeiro de 2013, Alferes, o:
 
-ALFG ENGEL 134640 H Miguel José Ferreira Fernandes DCSI
+ALFG ENGEL [número] H [nome]
 
 Desde 31 de janeiro de 2013, Alferes, a:
 
-ALFG ENGEL 133806 E Ana Sofia Rodrigues Prieto DEP
+ALFG ENGEL [número] E [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Os dois primeiros militares preenchem vaga em aberto no respetivo Quadro, e os restantes ficam na situação de supranumerários, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TENG/ENGEL 133145-A Ricardo Godinho Soares Vieira.
+São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TENG/ENGEL [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

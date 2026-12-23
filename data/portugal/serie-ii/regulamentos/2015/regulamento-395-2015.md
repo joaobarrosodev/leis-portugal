@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 No exercício da competência que me é atribuída pela alínea n) do n.º 1 do artigo 39.º dos Estatutos da ENIDH, aprovados pelo [Despacho Normativo n.º 40/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/40-2008-3264798), de 18 de agosto, de S. Ex.ª, o Ministro da Ciência, Tecnologia e Ensino Superior, de 7 de agosto de 2008, publicado no Jornal Oficial, o Diário da República, 2.ª serie, n.º 158 de 18 de agosto, e da alínea o) do n.º 1 do artigo 92.º da Lei 62/2007, de 10 de setembro, que aprovou o Regime Jurídico das Instituições do Ensino Superior, aprovo o Regulamento de Funcionamento dos Cursos.
 
-Paço de Arcos, Escola Superior Náutica Infante D. Henrique, ENIDH, aos dois dias do mês de julho do ano dois mil e quinze. - O Presidente, Prof. Doutor Luís Filipe Baptista.
+Paço de Arcos, Escola Superior Náutica Infante D. Henrique, ENIDH, aos dois dias do mês de julho do ano dois mil e quinze. - O Presidente, Prof. [nome].
 
 Regulamento de Funcionamento dos Cursos da Escola Superior Náutica Infante D. Henrique
 

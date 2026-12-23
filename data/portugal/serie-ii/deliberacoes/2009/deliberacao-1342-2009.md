@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1284409:por
 title: Deliberação n.º 1342/2009
 short_title: null
-summary: Designo o licenciado José Manuel Vera Cruz Félix presidente do conselho clínico do Agrupamento de Centros de Saúde
-  Baixo Vouga III
+summary: Designo o licenciado [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Baixo Vouga III
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +95,13 @@ validation:
 
 Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Baixo Vouga III o Licenciado José Manuel Vera Cruz Félix, Assistente Graduado de Medicina Geral e Familiar, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Baixo Vouga III o Licenciado [nome], Assistente Graduado de Medicina Geral e Familiar, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
 17 de Abril de 2009. - O Conselho Directivo: João Pedro Pimentel, presidente - Rosa Reis Marques, vice-presidente - Joaquim Gomes da Silva, vogal - Mário Rui Ferreira, vogal.
 
-José Manuel Vera-Cruz Félix, nasceu em Aveiro a 23 de Novembro de 1954.
+[nome], nasceu em Aveiro a [data].
 
 Licenciatura em Medicina pela Faculdade de Medicina da Universidade do Porto em Julho de 1978.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 919/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 5 de Maio de 2000:
 
-Mónica Maria de Carvalho Pereira - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica de 2.ª classe, área de terapia ocupacional. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica de 2.ª classe, área de terapia ocupacional. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 5 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

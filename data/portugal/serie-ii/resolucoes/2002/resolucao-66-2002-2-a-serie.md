@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Resolução n.º 66/2002 (2.ª série). - Nos termos da alínea g) do artigo 199.º da Constituição e do n.º 1 do artigo 42.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de Fevereiro, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o Dr. Basílio Adolfo de Mendonça Horta da França chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE) em Paris.
+1 - Nomear, sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o Dr. [nome] chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE) em Paris.
 
 2 - A presente nomeação não implica o provimento de vaga na respectiva categoria da carreira diplomática.
 

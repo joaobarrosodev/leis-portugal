@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Torna público que a Assembleia Municipal, na sua sessão ordinária de 30 de Se
 
 Para constar se publica este e outros de igual teor, que vão ser afixados nos lugares do costume.
 
-E eu, Maria Paula Coelho Soares, directora do Departamento de Administração Financeira, o subscrevo.
+E eu, [nome], directora do Departamento de Administração Financeira, o subscrevo.
 
 27 de Outubro de 2004. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.

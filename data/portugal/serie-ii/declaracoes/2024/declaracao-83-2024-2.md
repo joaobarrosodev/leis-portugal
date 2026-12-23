@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Alteração por adaptação do PDM de Águeda por força da entrada em vigor do 
 
 Jorge Henrique Fernandes de Almeida, Presidente da Câmara Municipal de Águeda, declara, nos termos da alínea b) do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial ([Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual) que por deliberação da Câmara Municipal, de 04/07/2024, foi aprovada a Alteração por adaptação do Plano Diretor Municipal de Águeda por força da entrada em vigor do Plano de Gestão dos Riscos de Inundações do Vouga, Mondego e Lis publicado pela [Resolução do Conselho de Ministros n.º 63/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2014-58728913), de 22 de abril de 2024.
 
-As adaptações incidem sobre a áreas de risco potencial significativo de inundações (ARPSI) do Rio Águeda, suas classes de perigosidade e ações permitidas, condicionadas ou interditas a transpor para o para o Plano Diretor Municipal de Águeda. A alteração por adaptação recai sobre os seguintes documentos do plano: Planta de Ordenamento - Risco de Cheias e Inundações (folhas 186-3, 197-1 e 197-2); Regulamento: novo artigo 13.ºB - Plano de Gestão dos Riscos de Inundações do Vouga Mondego e Lis (PGRI) e Áreas de Risco Potencial Significativo de Inundações do Rio Águeda (ARPSI); novo Anexo III - Disposições para efeito de Compatibilização do PDM com o PGRI e ARPSI do Rio Águeda, a que diz respeito o artigo 13.ºB.
+As adaptações incidem sobre a áreas de risco potencial significativo de inundações (ARPSI) do [nome], suas classes de perigosidade e ações permitidas, condicionadas ou interditas a transpor para o para o Plano Diretor Municipal de Águeda. A alteração por adaptação recai sobre os seguintes documentos do plano: Planta de Ordenamento - Risco de Cheias e Inundações (folhas 186-3, 197-1 e 197-2); Regulamento: novo artigo 13.ºB - Plano de Gestão dos Riscos de Inundações do [nome] (PGRI) e Áreas de Risco Potencial Significativo de Inundações do [nome] (ARPSI); novo Anexo III - Disposições para efeito de Compatibilização do PDM com o [nome], a que diz respeito o artigo 13.ºB.
 
 Nos termos do n.º 4 do artigo 121.º do mesmo diploma, a presente declaração foi previamente transmitida à Assembleia Municipal de Águeda e à Comissão de Coordenação e Desenvolvimento Regional do Centro.
 
@@ -114,7 +116,7 @@ Jorge Henrique Fernandes de Almeida, Presidente da Câmara Municipal de Águeda,
 
 2) No âmbito do referido no número anterior aprovar:
 
-i) A atualização da Planta de Ordenamento - Risco de Cheias e Inundações (folhas 186-3, 197-1 e 197-2, que seguem em anexo à presente proposta), resultante da transposição da ARPSI do Rio Águeda e respetivas classes de perigosidade de inundação definidas pelo PGRI;
+i) A atualização da Planta de Ordenamento - Risco de Cheias e Inundações (folhas 186-3, 197-1 e 197-2, que seguem em anexo à presente proposta), resultante da transposição da [nome] e respetivas classes de perigosidade de inundação definidas pelo PGRI;
 
 ii) A alteração do Regulamento do PDM de Águeda, com a introdução do artigo 13.º-B e do Anexo III, que seguem em anexo à proposta, por forma a sanar as disposições do PDM de Águeda identificadas como incompatíveis com o PGRI;
 
@@ -132,7 +134,7 @@ Alteração por Adaptação do Regulamento do Plano Diretor Municipal de Águeda
 
 "Artigo 13.º-B
 
-Plano de Gestão dos Riscos de Inundações do Vouga Mondego e Lis (PGRI) e Áreas de Risco Potencial Significativo de Inundações do Rio Águeda (ARPSI)
+Plano de Gestão dos Riscos de Inundações do [nome] (PGRI) e Áreas de Risco Potencial Significativo de Inundações do [nome] (ARPSI)
 
 1 - Nas zonas inundáveis inseridas em APSI aplicam-se, cumulativamente às disposições constantes do artigo anterior, as disposições definidas pelo PGRI relativas às ações permitidas, condicionadas ou interditas, estabelecidas em função das classes de perigosidade da inundação e dos objetivos estabelecidos pelo PGRI.
 
@@ -146,7 +148,7 @@ Plano de Gestão dos Riscos de Inundações do Vouga Mondego e Lis (PGRI) e Áre
 
 "ANEXO III
 
-Disposições para efeito de Compatibilização do PDM com o PGRI e ARPSI do Rio Águeda, a que diz respeito o artigo 13.º-B
+Disposições para efeito de Compatibilização do PDM com o [nome], a que diz respeito o artigo 13.º-B
 
 | Classes de perigosidade<br>T = 100 anos | Norma |
 | --- | --- |

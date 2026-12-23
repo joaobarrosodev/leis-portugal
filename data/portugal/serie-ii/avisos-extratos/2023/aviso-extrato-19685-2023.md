@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Aviso (extrato) n.º 19685/2023
 
-Na sequência do procedimento concursal aberto pelo [Aviso (extrato) n.º 20831/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20831-2020-152173171), publicado no Diário da República, 2.ª série, n.º 69, de 7 de abril de 2022 e por despacho do Conselho de Administração do Centro Hospitalar Lisboa Ocidental, E. P. E., de 20 de setembro de 2023, são promovidas na categoria de técnicas superiores das áreas de diagnóstico e terapêutica especialistas de radiologia, ficando posicionadas no intervalo remuneratório 33, com o horário de 35 horas semanais, mediante Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, aprovado pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de Junho, as seguintes profissionais: Ana Isabel Carvalho Varela Felicio, Ana Sofia Pedro Ventura de Carvalho, Isabel Nunes Matos, Paula Cristina Carvalho Ribeiro, Sónia da Luz Silva Freitas Tirapicos, com produção de efeitos a 20 de setembro de 2023 e mediante Contrato Individual de Trabalho por Tempo Indeterminado, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a redação dada pela [Lei n.º 13/2023](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), de 3 de Abril, as seguintes profissionais: Maria Helena Santana Felix e Telma Sofia Viveiros Nascimento Lima, com produção de efeitos a 20 de setembro de 2023. (Isento de fiscalização do Tribunal de Contas)
+Na sequência do procedimento concursal aberto pelo [Aviso (extrato) n.º 20831/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20831-2020-152173171), publicado no Diário da República, 2.ª série, n.º 69, de 7 de abril de 2022 e por despacho do Conselho de Administração do Centro Hospitalar Lisboa Ocidental, E. P. E., de 20 de setembro de 2023, são promovidas na categoria de técnicas superiores das áreas de diagnóstico e terapêutica especialistas de radiologia, ficando posicionadas no intervalo remuneratório 33, com o horário de 35 horas semanais, mediante Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, aprovado pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de Junho, as seguintes profissionais: [nome], [nome], [nome], [nome], [nome], com produção de efeitos a 20 de setembro de 2023 e mediante Contrato Individual de Trabalho por Tempo Indeterminado, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a redação dada pela [Lei n.º 13/2023](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), de 3 de Abril, as seguintes profissionais: [nome], com produção de efeitos a 20 de setembro de 2023. (Isento de fiscalização do Tribunal de Contas)
 
 25 de setembro de 2023. - O Vogal Executivo do Conselho de Administração, Dr. Pedro Alexandre.
 

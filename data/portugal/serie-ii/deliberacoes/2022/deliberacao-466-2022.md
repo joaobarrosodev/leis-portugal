@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Ângela Maria de Jesus Soares Martins, Enfermeira, no Lar da Santa Casa da Misericórdia de Almodôvar;
+[nome], Enfermeira, no Lar da Santa Casa da Misericórdia de Almodôvar;
 
-Carla Sofia Farinha Pinheiro, Técnico Superior de Diagnóstico e Terapêutica - Área de Dietética e Nutrição, na Santa Casa da Misericórdia de Serpa;
+[nome], Técnico Superior de Diagnóstico e Terapêutica - Área de Dietética e Nutrição, na Santa Casa da Misericórdia de Serpa;
 
-Carina Isabel Martins Rodrigues, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Maria de Jesus Fialho Caeiro, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Carla Maria Jacinto Estanque, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita);
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita);
 
-Maria José Mestre Cardador, Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Imagiologia do Baixo Alentejo;
+[nome], Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Imagiologia do Baixo Alentejo;
 
-Sónia da Conceição Mestre Jacob, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita);
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita);
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de Medicina Geral e Familiar, na Escola Superior de Saúde, do Instituto Politécnico de Beja e na Escola Superior de Saúde Dr. Lopes Dias, do Instituto Politécnico de Castelo Branco;
+[nome], Assistente Graduada de Medicina Geral e Familiar, na Escola Superior de Saúde, do Instituto Politécnico de Beja e na Escola Superior de Saúde Dr. [nome], do Instituto Politécnico de Castelo Branco;
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

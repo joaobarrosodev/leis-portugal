@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,17 +126,17 @@ Mais deliberou, tratando-se de um edifício destinado a integrar o Parque Escola
 
 7.5) Edivisa;
 
-7.6) J. Coutinho;
+7.6) [nome];
 
 7.7) Obrecol;
 
-7.8) Ramos Catarino;
+7.8) [nome];
 
-7.9) J. Cabral.
+7.9) [nome].
 
 Finalmente, deliberou nomear o seguinte Júri que conduzirá o procedimento:
 
-Presidente: Eng.ª Paula Gomes; Vogal Efectivo: Eng. Eduardo Fiúza, que substituirá o Presidente; Vogal Efectivo: Arq. Filipe Matos; Vogal Suplente: Arq. Carlos Graça.
+Presidente: Eng.ª [nome]; Vogal Efectivo: Eng. [nome], que substituirá o Presidente; Vogal Efectivo: Arq. [nome]; Vogal Suplente: Arq. [nome].
 
 Esta deliberação, para efeitos de execução imediata, foi aprovada em minuta.
 

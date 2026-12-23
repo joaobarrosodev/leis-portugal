@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1048,7 +1050,7 @@ Com vista a um desenvolvimento ordenado do território municipal e para efeitos 
 
 1) Costa de Sesimbra, que inclui a Lagoa de Albufeira e que corresponde a um espaço natural a preservar;
 
-2) Concha de Sesimbra, que inclui a vila de Sesimbra e um espaço natural de enquadramento;
+2) [nome], que inclui a vila de Sesimbra e um espaço natural de enquadramento;
 
 3) Parque Natural da Arrábida, a parte incluída no concelho de Sesimbra e que corresponde na sua maior parte a um espaço natural;
 
@@ -1134,9 +1136,9 @@ Reserva botânica e de recreio da Mata Nacional dos Medos;
 
 Zona de caça associativa - Herdade da Mesquita;
 
-Programa CORINE Biótopo - Cabo Espichel;
+Programa [nome] - Cabo Espichel;
 
-Programa CORINE Biótopo - Lagoa de Albufeira;
+Programa [nome] - Lagoa de Albufeira;
 
 Lagoa de Albufeira - plano;
 
@@ -1164,9 +1166,9 @@ Capela do Espírito Santo dos Mareantes - Sesimbra;
 
 Conjunto da Igreja da Nossa Senhora do Cabo Espichel, Casa dos Círios e Terreiro;
 
-Monumento Megalítico da Roça do Casal do Meio - Calhariz;
+Monumento [nome] - Calhariz;
 
-Estação Arqueológica da Lapa do Fumo - Pinheirinhos.
+Estação Arqueológica da [nome] - Pinheirinhos.
 
 5) Equipamentos - escolas;
 
@@ -1378,7 +1380,7 @@ b) Programa: conforme T1 (artigo 105.º), a implementar na Área Crítica de Rec
 
 c) Nas áreas abrangidas por regimes de proteção e salvaguarda de recursos e valores naturais, aplica-se o disposto nos Capítulos X e XI.
 
-#### SECÇÃO 2 — Concha de Sesimbra
+#### SECÇÃO 2 — [nome]
 
 ###### Artigo 24.º — Classes de espaço
 
@@ -1962,7 +1964,7 @@ Espaço agrícola.
 
 a) Área: 97 ha;
 
-b) Programa: zonas verdes e de lazer, com equipamentos de apoio sem prejuízo da legislação da REN e da RAN; inclui núcleo náutico, a nordeste.
+b) Programa: zonas verdes e de lazer, com equipamentos de apoio sem prejuízo da legislação da [nome]; inclui núcleo náutico, a nordeste.
 
 2 - Espaço E62:
 
@@ -2072,7 +2074,7 @@ j) Os equipamentos que sejam grandes consumidores de água, como os campos de go
 
 k) A faixa de propriedade marginal a estradas nacionais e municipais, numa largura de 100 m, deverá ser totalmente arborizada, não podendo ter qualquer outro tipo de ocupação, salvo portaria e via de acesso.
 
-7 - Para além do definido nos pontos anteriores, a implantação das construções deverá respeitar as condicionantes biofísicas e paisagísticas do local, de acordo com a REN e RAN, a pormenorizar caso a caso.
+7 - Para além do definido nos pontos anteriores, a implantação das construções deverá respeitar as condicionantes biofísicas e paisagísticas do local, de acordo com a [nome], a pormenorizar caso a caso.
 
 8 - Nesta área é proibido:
 
@@ -2898,7 +2900,7 @@ b) 300 m2.
 
 1 - É permitida a construção de apoio à atividade agroflorestal, ou de empreendimentos turísticos, devendo obedecer às prescrições definidas nos artigos seguintes.
 
-2 - As edificações permitidas não poderão ocupar áreas da REN e da RAN.
+2 - As edificações permitidas não poderão ocupar áreas da [nome].
 
 3 - O disposto no n.º 1 não se aplica nas faixas de proteção costeira da zona terrestre de proteção da orla costeira oeste e nas áreas de proteção da orla costeira sul.
 
@@ -3116,13 +3118,13 @@ d) Na zona da Quinta do Conde:
 
 A área central da Quinta do Conde (plano de pormenor);
 
-Os loteamentos clandestinos das Fontainhas e do Casal do Sapo (plano de urbanização);
+Os loteamentos clandestinos das [nome] (plano de urbanização);
 
 O loteamento industrial das Courelas da Brava, incluindo o ninho de empresas.
 
 ###### Artigo 123.º — Aplicação de parâmetros urbanísticos em loteamentos e edificações
 
-1 - Para a área abrangida pelo PPU da Quinta do Conde, aprovado e publicado no Diário da República, 2.ª série, de 22 de novembro de 1986, serão respeitados os índices urbanísticos por ele definidos.
+1 - Para a área abrangida pelo [nome], aprovado e publicado no Diário da República, 2.ª série, de 22 de novembro de 1986, serão respeitados os índices urbanísticos por ele definidos.
 
 2 - Para os locais que não disponham de plano de pormenor, serão aplicados os índices e demais condicionantes definidos neste Regulamento conforme secção 1 do Capítulo VI.
 
@@ -4276,7 +4278,7 @@ O presente capítulo transpõe para o Plano os regimes de proteção e salvaguar
 
 1 - As normas previstas no presente capítulo aplicam-se à área do Parque Natural da Arrábida identificada na Planta de Ordenamento 0.1C.
 
-2 - São abrangidas pelo Parque Natural da Arrábida as Unidades Operativas de Planeamento e Gestão da Costa de Sesimbra, da Concha de Sesimbra, do Parque Natural da Arrábida, de Santana e da Azoia.
+2 - São abrangidas pelo Parque Natural da Arrábida as Unidades Operativas de Planeamento e Gestão da Costa de Sesimbra, da [nome], do Parque Natural da Arrábida, de Santana e da Azoia.
 
 3 - O presente capítulo estabelece os regimes de salvaguarda de recursos e valores naturais e fixa os usos e o regime de gestão com vista a garantir a manutenção e a valorização das características das paisagens naturais e seminaturais, a preservação dos valores geológicos e geomorfológicos, e a diversidade biológica da área do Parque Natural da Arrábida.
 

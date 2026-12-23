@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,79 +102,13 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 4.º e 5.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional de Lisboa e Vale do Tejo, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, os seguintes trabalhadores, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidenciam as respetivas notas curriculares em anexo:
 
-A licenciada, Dora Gaspar Bernardino Ribeiro, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Alcobaça, com efeitos a 10 de agosto de 2026;
+A licenciada, [nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Alcobaça, com efeitos a 10 de agosto de 2026;
 
-A licenciada, Sónia Pereira Cardiga, no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional das Caldas da Rainha, com efeitos a 10 de agosto de 2026.
+A licenciada, [nome], no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional das Caldas da Rainha, com efeitos a 10 de agosto de 2026.
 
 Notas Curriculares
 
-Dora Gaspar Bernardino Ribeiro
-
-Data de nascimento: [data].
-
-1 - Habilitações académicas e formação complementar:
-
-Licenciatura em Economia (1991), pela Universidade Lusíada - Lisboa.
-
-Frequência da Pós-graduação em Estudos Europeus - vertente económica, na Universidade Católica Portuguesa - Lisboa.
-
-Curso do FORGEP ministrado pelo INA, 2014.
-
-Certificado de aptidão pedagógica de formador, 1999.
-
-Membro da Ordem dos Economistas, Colégio de especialidade Economia Política.
-
-2 - Experiência profissional:
-
-Desde julho de 2024, diretora do Centro de Emprego de Oeste Norte.
-
-De fevereiro a julho de 2024, técnica superior no Departamento de Planeamento, Gestão e Controlo do IEFP, IP afeta à Direção de Serviços de Estudos, Planeamento e Controlo de Gestão.
-
-De fevereiro de 2016 a fevereiro de 2024, técnica superior no Centro de Emprego de Oeste Norte, afeta ao Serviço de Emprego de Alcobaça.
-
-Entre abril de 2015 e fevereiro de 2016, diretora adjunta do Centro de Emprego de Oeste Norte.
-
-De novembro de 2012 a abril de 2015, diretora do Centro de Emprego de Oeste Norte.
-
-Entre agosto de 2005 e novembro de 2012, técnica superior no Centro de Emprego de Caldas da Rainha.
-
-Entre junho de 2002 e agosto de 2005 diretora do Centro de Emprego de Alcobaça.
-
-De abril de 2001 a junho de 2002, chefe de divisão da Estrutura de Projeto de Gestão e Análise da Intervenção Setorial Desconcentrada do Emprego, Formação e Desenvolvimento Social, do Programa Operacional da Região de Lisboa e Vale do Tejo.
-
-Entre agosto de 1997 e abril de 2001, coordenadora do Núcleo de Análise de Processos na Unidade Técnica de Análise da Região de Lisboa e Vale do Tejo, da Estrutura do Programa Operacional de Formação Profissional e Emprego - PESSOA, QCA II.
-
-Entre março de 1992 e agosto de 1997, técnica superior na Direção de Serviços de Análise e Acompanhamento de Projetos - Delegação Regional de Lisboa e Vale do Tejo, do IEFP, I. P.
-
-Participante em vários grupos de trabalho em representação do IEFP, I. P.
-
-Oradora em Workshops promovidos por diversas entidades a nível local e regional, em representação do IEFP, I. P.
-
-Representante do IEFP, I. P., no Conselho Local de Ação Social de 2002 a 2005, dos Municípios de Alcobaça e Nazaré, e dos Municípios de Caldas da Rainha, Óbidos, Bombarral, Peniche e Cadaval, desde agosto de 2024.
-
-Representante do IEFP, I. P., no Conselho Municipal de Educação dos Municípios de Caldas da Rainha, Óbidos, Bombarral, Peniche e Cadaval, desde agosto de 2024.
-
-Representante do IEFP, I. P. na Comissão alargada da CPCJ do concelho de Alcobaça de 2002 a 2005, do Bombarral desde 2025 e Nazaré desde janeiro de 2026.
-
-Sónia Pereira Cardiga
-
-Nascida a [data].
-
-Licenciada em Economia pela Universidade de Évora.
-
-Técnica Superior dos Quadros do IEFP, I. P. desde 8 de março de 2000.
-
-De março de 2000 a abril de 2004, exerceu funções nas áreas do Emprego e Reabilitação/Inserção Profissional, no Centro de Emprego de Alcobaça.
-
-De abril de 2004 a janeiro de 2010, como Coordenadora do Núcleo de Gestão no Centro de Emprego de Alcobaça, onde desenvolveu atividades no âmbito das áreas administrativa, financeira e planeamento e controlo.
-
-De fevereiro de 2010 a novembro de 2012, exerceu funções de Chefe de Serviços da Unidade de Gestão e Desenvolvimento do Emprego, em regime de substituição, no Centro de Emprego de Alcobaça.
-
-De novembro de 2012 a fevereiro de 2016, a exercer funções de Gestora de Oferta no Serviço de Emprego de Alcobaça - Centro de Emprego Oeste Norte.
-
-Em 24 de janeiro de 2014 foi nomeada Presidente da Comissão de Fiscalização Centro de Formação Profissional para a Indústria Cerâmica (CENCAL, em Caldas da Rainha), mantendo-se no cargo.
-
-Desde 22 de fevereiro de 2016, a exercer funções de Diretora-Adjunta do Centro de Emprego de Oeste Norte.
+[…]
 
 2026-08-25. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

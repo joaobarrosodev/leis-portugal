@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1500/2001 - AP. - Por deliberação de 4 de Julho de 2001 do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil:
 
-Ângela Maria de Sousa Peixoto de Almeida Silvestre, técnica especialista de anatomia patológica - autorizada a passagem ao regime de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica especialista de anatomia patológica - autorizada a passagem ao regime de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 11 de Julho de 2001. - A Administradora-Delegada, Elizabete Castela.

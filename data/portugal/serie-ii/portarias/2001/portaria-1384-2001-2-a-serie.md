@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de oficiais TS:
 
 ALF:
 
-1SAR SS (040383-A) António José Cunha Correia - HFA.
+1SAR SS ([número]) [nome] - HFA.
 
-1SAR SS (072065-J) Amândio Manuel Carvalho de Almeida - BA5.
+1SAR SS ([número]) [nome] - BA5.
 
 Contam a antiguidade desde 1 de Outubro de 2000 e os efeitos administrativos desde 15 de Dezembro de 2000.
 

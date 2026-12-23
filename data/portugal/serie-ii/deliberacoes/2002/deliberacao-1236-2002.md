@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1236/2002
 
-Deliberação n.º 1236/2002. - Relativamente ao pedido formulado em 2 de Dezembro de 1999 ao INFARMED pelo proprietário e director técnico da Farmácia Martins Pedro, sita em São Miguel de Poiares, Coimbra, de transferência da mesma Farmácia para o centro de Vila Nova de Poiares, nos termos da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, considerando que:
+Deliberação n.º 1236/2002. - Relativamente ao pedido formulado em 2 de Dezembro de 1999 ao INFARMED pelo proprietário e director técnico da Farmácia [nome], sita em São Miguel de Poiares, Coimbra, de transferência da mesma Farmácia para o centro de Vila Nova de Poiares, nos termos da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, considerando que:
 
 A disparidade existente entre os valores constantes das diversas certidões juntas ao processo (486 m, 497 m e 507,70 m, respectivamente) não permite concluir com rigor se o local proposto respeita a distância mínima regulamentar de 500 m à farmácia mais próxima [n.º 2.º, n.º 1, alínea b), da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro];
 
@@ -98,7 +100,7 @@ Questionada sobre a existência de centro de saúde ou extensão na freguesia de
 
 Foram pedidos novos pareceres à Câmara Municipal e à ARS alertando para o facto de, no caso de a transferência vir a concretizar-se, a freguesia de São Miguel ficar sem assistência farmacêutica;
 
-A Câmara Municipal remeteu o seu parecer por intermédio do requerente, tendo sido este que requereu a sua junção ao processo, dizendo-se naquele que a Câmara concorda com a transferência, onde ficará instalada num prédio novo em construção, e que o local dista mais de 500 m da Farmácia Santos Albuquerque (julga-se que Farmácia Santo André) e mais de 100 m do Centro de Saúde;
+A Câmara Municipal remeteu o seu parecer por intermédio do requerente, tendo sido este que requereu a sua junção ao processo, dizendo-se naquele que a Câmara concorda com a transferência, onde ficará instalada num prédio novo em construção, e que o local dista mais de 500 m da Farmácia [nome] (julga-se que Farmácia Santo André) e mais de 100 m do Centro de Saúde;
 
 A Sub-Região de Saúde emitiu parecer desfavorável à transferência, considerando a população afectada (1485 habitantes), a cobertura médica (quinzenal), a distância à sede de concelho e a escassez de transportes públicos porque a transferência para o local proposto "irá prejudicar a acessibilidade daquela população a serviços farmacêuticos";
 
@@ -106,6 +108,6 @@ O facto de a farmácia ser única na freguesia de São Miguel, que dispõe de Ex
 
 Ocorrem, por isso, razões de comodidade das populações e de cobertura farmacêutica, nos termos do artigo 50.º, n.º 2, do Decreto n.º 48 547, de 27 de Agosto de 1968, e do n.º 1.º, n.º 4, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, que aconselham o indeferimento do pedido:
 
-deliberou indeferir o pedido de transferência da Farmácia Martins Pedro, nos termos do artigo 50.º, n.º 2, do Decreto n.º 48 547, de 27 de Agosto de 1968, e do n.º 1.º, n.º 4, do n.º 2.º, n.º 1, alínea b), e do n.º 16.º, n.º 6, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+deliberou indeferir o pedido de transferência da Farmácia [nome], nos termos do artigo 50.º, n.º 2, do Decreto n.º 48 547, de 27 de Agosto de 1968, e do n.º 1.º, n.º 4, do n.º 2.º, n.º 1, alínea b), e do n.º 16.º, n.º 6, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 11 de Julho de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

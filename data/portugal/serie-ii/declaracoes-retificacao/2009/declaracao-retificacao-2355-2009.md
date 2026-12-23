@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Onde se lê:
 
 «Técnico superior
 
-Ercília Maria Jordão Vieira Cordeiro»
+[nome]»
 
 deve ler-se:
 
 «Assistente técnico
 
-Ercíla Maria Jordão Vieira Cordeiro»
+[nome]»
 
 16 de Setembro de 2009. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

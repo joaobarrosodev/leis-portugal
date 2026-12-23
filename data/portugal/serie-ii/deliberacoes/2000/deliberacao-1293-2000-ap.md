@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1293/2000 - AP. - Por deliberação de 18 de Abril de 2000 do conselho de administração do Centro Hospitalar de Vila Nova de Gaia, e por despacho de 27 de Junho de 2000 da chefe da Divisão de Gestão de Recursos Humanos, no uso de competência subdelegada:
 
-João Leandro Monteiro Gomes, enfermeiro especialista de reabilitação - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 3 de Julho de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde dos Carvalhos, em regime de dezoito horas semanais, escalão 7, da carreira de enfermagem.
+[nome], enfermeiro especialista de reabilitação - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 3 de Julho de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde dos Carvalhos, em regime de dezoito horas semanais, escalão 7, da carreira de enfermagem.
 
 11 de Julho de 2000. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

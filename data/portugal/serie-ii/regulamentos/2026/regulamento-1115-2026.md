@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Regulamento do Parque de Estacionamento do Centro de Saúde de Fátima
 
 Preâmbulo
 
-Considerando que a Junta de Freguesia de Fátima é proprietária e responsável pela gestão do Parque de Estacionamento do Centro de Saúde, localizado em Rua Jacinta Marto, 2495-450 Fátima.
+Considerando que a Junta de Freguesia de Fátima é proprietária e responsável pela gestão do Parque de Estacionamento do Centro de Saúde, localizado em Rua [morada]-450 Fátima.
 
 Considerando que compete às autarquias locais promover a adequada organização do espaço público e garantir condições de mobilidade e estacionamento à população;
 

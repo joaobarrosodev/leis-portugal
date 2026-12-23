@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos do artigo 43.º do [Decreto-Lei n.º 316-A/2000](https://diariodarepu
 
 2 - O mandato da equipa de projecto tem a duração de três anos, extinguindo-se após o decurso desse período.
 
-3 - Para a prossecução dos seus objectivos, compete à equipa de projecto, em articulação com os serviços competentes do ISSS, sob a direcção nacional e na directa dependência do vice-presidente deste conselho directivo, Dr. Luís Manuel de Carvalho Carito:
+3 - Para a prossecução dos seus objectivos, compete à equipa de projecto, em articulação com os serviços competentes do ISSS, sob a direcção nacional e na directa dependência do vice-presidente deste conselho directivo, Dr. [nome]:
 
 a) Promover os estudos necessários à instalação e organização das lojas de solidariedade e segurança social;
 
@@ -127,7 +129,7 @@ g) Promover a contratação, gerir e fiscalizar, em todas as suas fases, a execu
 
 h) Elaborar e propor medidas que viabilizem uma actuação eficaz dos serviços de atendimento ao cidadão;
 
-i) Criar uma comissão de acompanhamento das lojas de solidariedade e segurança social, presidida pelo vice-presidente deste conselho directivo, Dr. Luís Manuel de Carvalho Carito, e composta por um representante do Instituto de Gestão Financeira da Segurança Social, um representante do Instituto de Informática e Estatística da Solidariedade e, ainda, por representantes de outros organismos da solidariedade e segurança social ou da Administração Pública em geral cuja participação nesta comissão se venha a mostrar de interesse;
+i) Criar uma comissão de acompanhamento das lojas de solidariedade e segurança social, presidida pelo vice-presidente deste conselho directivo, Dr. [nome], e composta por um representante do Instituto de Gestão Financeira da Segurança Social, um representante do Instituto de Informática e Estatística da Solidariedade e, ainda, por representantes de outros organismos da solidariedade e segurança social ou da Administração Pública em geral cuja participação nesta comissão se venha a mostrar de interesse;
 
 j) Solicitar opiniões e pareceres aos serviços competentes, sempre que necessário;
 
@@ -143,7 +145,7 @@ n) Promover a realização de campanhas de marketing e publicidade.
 
 5 - Este projecto é dirigido na dependência do referido vice-presidente do ISSS por um coordenador, um coordenador-adjunto e um coordenador-adjunto de recurso humanos, sem prejuízo de vir a ser integrado pelo demais pessoal que ali venha a exercer funções e que não ultrapassará o número de 15 elementos.
 
-6 - O conselho directivo do ISSS delega, sem possibilidade de subdelegação, todas as suas competências necessárias à prossecução dos objectivos da equipa de projecto, previstas no n.º 3, alíneas a) a n), no vice-presidente, Dr. Luís Manuel de Carvalho Carito, designadamente para autorizar a despesa e contratar até às competências legais ou delegadas no conselho directivo, a aquisição e aluguer de bens móveis e imóveis e de obras de adaptação e de serviços e, ainda, a nomeação do coordenador da equipa de projecto, do coordenador-adjunto e do coordenador-adjunto de recursos humanos, bem como os elementos que devem integrar essa equipa.
+6 - O conselho directivo do ISSS delega, sem possibilidade de subdelegação, todas as suas competências necessárias à prossecução dos objectivos da equipa de projecto, previstas no n.º 3, alíneas a) a n), no vice-presidente, Dr. [nome], designadamente para autorizar a despesa e contratar até às competências legais ou delegadas no conselho directivo, a aquisição e aluguer de bens móveis e imóveis e de obras de adaptação e de serviços e, ainda, a nomeação do coordenador da equipa de projecto, do coordenador-adjunto e do coordenador-adjunto de recursos humanos, bem como os elementos que devem integrar essa equipa.
 
 7 - O coordenador da equipa de projecto, para efeitos remuneratórios, é equiparado a adjunto do administrador-delegado regional e o coordenador-adjunto e o coordenador-adjunto de recursos humanos são equiparados, para efeitos remuneratórios, a director de área ou de departamento e director de unidade, respectivamente, com as remunerações que vierem a ser fixadas para estes cargos.
 

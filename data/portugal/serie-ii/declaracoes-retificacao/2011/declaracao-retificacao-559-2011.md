@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Declaração de rectificação n.º 559/2011
 
 Por ter sido mandada publicar com inexactidão a deliberação n.º 447/2011 no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, rectifica-se que onde se lê «Por deliberação do Conselho de Administração deste Hospital de 24.2.2010:» deve ler-se «Por deliberação do conselho de administração deste Hospital de 24 de Fevereiro de 2010 e deliberação do conselho directivo da Administração Regional de Saúde do Algarve, I. P., de 24 de Março de 2010, no uso das competências subdelegadas:».
 
-3 de Março de 2011. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+3 de Março de 2011. - A Técnica Superior de Recursos Humanos, [nome].
 
 204449009

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Proposta de aprovação
 
 Face à informação n.º 713/09, do D. O. M, em anexo, que faz parte integrante desta proposta, propõe-se:
 
-Que a Câmara delibere, nos termos e para os efeitos do disposto nos n.os 1.ª), 2, 3, 5 e 7 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro e ainda do n.º 2 do artigo 5.º e do artigo 6.º, também do mesmo diploma legal: estabelecer como enquadrável no eixo prioritário "Modernização do Parque Escolar" o investimento denominado - "Escola EB1+JI n.º 9 do Alto de Seixalinho" e adopte o procedimento de ajuste directo para a realização da respectiva empreitada com convite às seguintes oito empresas: NOVOPCA; HABIPAX; GEFIS; CONSTROPE; OPWAY; Ramos Catarino; VIBEIRAS; COMPROJECTO.
+Que a Câmara delibere, nos termos e para os efeitos do disposto nos n.os 1.ª), 2, 3, 5 e 7 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro e ainda do n.º 2 do artigo 5.º e do artigo 6.º, também do mesmo diploma legal: estabelecer como enquadrável no eixo prioritário "Modernização do Parque Escolar" o investimento denominado - "Escola EB1+JI n.º 9 do Alto de Seixalinho" e adopte o procedimento de ajuste directo para a realização da respectiva empreitada com convite às seguintes oito empresas: NOVOPCA; HABIPAX; GEFIS; CONSTROPE; OPWAY; [nome]; VIBEIRAS; COMPROJECTO.
 
 A aprovação das peças do procedimento (convite e caderno de encargos) anexas à presente informação, as quais deverão ser acompanhadas do projecto de execução já aprovado.
 
-A designação do júri de procedimento composto pela Sra. Engenheira Ana Correia, como presidente, Srs. Arqt.º Nuno Reis e Dr. Nelson Marques como vogais, e Sra. Engenheira Nélia Graça e Dra. Élia Mouro como suplentes.
+A designação do júri de procedimento composto pela Sra. Engenheira [nome], como presidente, Srs. Arqt.º [nome]. [nome] como vogais, e Sra. Engenheira [nome]. [nome] como suplentes.
 
 A publicação no Diário da República da presente Deliberação, para efeitos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.
 

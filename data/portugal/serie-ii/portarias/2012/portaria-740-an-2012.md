@@ -4,8 +4,8 @@ id: pt:dre:2213756:por
 title: Portaria n.º 740-AN/2012
 short_title: null
 summary: Classifica como monumento de interesse público a Casa Mariz Sarmento e Capela de São Caetano, no Largo da Igreja,
-  Água de Revés e Castro, freguesia de Água de Revés e Castro, concelho de Valpaços, distrito de Vila Real, e fixa a zona
-  especial de proteção do mesmo monumento
+  Água de [nome], freguesia de Água de Revés e Castro, concelho de Valpaços, distrito de Vila Real, e fixa a zona especial
+  de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A Capela de São Caetano, de estrutura imponente, destaca-se no conjunto. A fach
 
 A classificação da Casa Mariz Sarmento e Capela de São Caetano reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro: o valor estético e técnico do bem; a conceção arquitetónica.
 
-A zona especial de protecção (ZEP) tem em consideração a relação dos imóveis com a envolvente e o seu enquadramento urbano-rural, nomeadamente o "Pelourinho de Agua Revés", classificado como imóvel de interesse público pelo [Decreto n.º 39175](https://diariodarepublica.pt/dr/detalhe/decreto/39175-1953-528063), de 17 de abril de 1953. A sua fixação visa garantir a qualidade das futuras intervenções.
+A zona especial de protecção (ZEP) tem em consideração a relação dos imóveis com a envolvente e o seu enquadramento urbano-rural, nomeadamente o "[nome]", classificado como imóvel de interesse público pelo [Decreto n.º 39175](https://diariodarepublica.pt/dr/detalhe/decreto/39175-1953-528063), de 17 de abril de 1953. A sua fixação visa garantir a qualidade das futuras intervenções.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, e nos artigos 25.º e 45.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-São classificadas como monumento de interesse público a Casa Mariz Sarmento e Capela de São Caetano, no Largo da Igreja, Agua de Revés e Castro, freguesia de Agua de Revés e Castro, concelho de Valpaços, distrito de Vila Real, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+São classificadas como monumento de interesse público a Casa Mariz Sarmento e Capela de São Caetano, no Largo da Igreja, Agua de [nome], freguesia de Agua de Revés e Castro, concelho de Valpaços, distrito de Vila Real, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

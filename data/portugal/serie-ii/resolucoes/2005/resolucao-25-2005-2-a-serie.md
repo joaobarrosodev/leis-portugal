@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2282245:por
-  label: "Confirmada a comissão de serviço do licenciado José Manuel Reboredo Pinto Leite, pelo DESP.27042/2009.16.12.2009.MAOT,\
-    \ DR.IIS [242] de 16.12.2009\0\0"
+  label: "Confirmada a comissão de serviço do licenciado [nome], pelo DESP.27042/2009.16.12.2009.MAOT, DR.IIS [242] de 16.12.2009\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/27042-2009-2282245
   date: '2009-12-16'
 - type: amended_by
@@ -115,7 +117,7 @@ validation:
 
 # Resolução n.º 25/2005 (2.ª série)
 
-Resolução n.º 25/2005 (2.ª série). - Pela resolução do Conselho de Ministros n.º 58/2000 (2.ª série), de 16 de Maio, foi definida uma estrutura de dinamização e acompanhamento do Programa Polis Programa de Requalificação Urbana e Valorização Ambiental das Cidades, aprovado pela [Resolução do Conselho de Ministros n.º 26/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/26-2000-274224), de 15 de Maio.
+Resolução n.º 25/2005 (2.ª série). - Pela resolução do Conselho de Ministros n.º 58/2000 (2.ª série), de 16 de Maio, foi definida uma estrutura de dinamização e acompanhamento do Programa [nome] Urbana e Valorização Ambiental das Cidades, aprovado pela [Resolução do Conselho de Ministros n.º 26/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/26-2000-274224), de 15 de Maio.
 
 Naquela primeira resolução procedeu-se, ainda, à nomeação e definição das competências do coordenador do Programa Polis para o período de 2000 a 2003, cujas funções cessaram em 31 de Dezembro de 2003.
 
@@ -127,9 +129,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o licenciado João Manuel Pereira Teixeira do cargo de coordenador do Programa Polis - Programa de Requalificação Urbana e Valorização Ambiental das Cidades, para o qual havia sido nomeado pela resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março.
+1 - Exonerar o licenciado [nome] do cargo de coordenador do Programa Polis - Programa de Requalificação Urbana e Valorização Ambiental das Cidades, para o qual havia sido nomeado pela resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março.
 
-2 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o licenciado José Manuel Reboredo Pinto Leite para exercer o cargo de coordenador do Programa Polis, nos termos do disposto na resolução do Conselho de Ministros n.º 58/2000 (2.ª série), de 16 de Maio, na redacção conferida pela resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março, e atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), 15 de Janeiro, sendo-lhe atribuída a remuneração fixada no n.º 2 da referida resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março.
+2 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o licenciado [nome] para exercer o cargo de coordenador do Programa Polis, nos termos do disposto na resolução do Conselho de Ministros n.º 58/2000 (2.ª série), de 16 de Maio, na redacção conferida pela resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março, e atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), 15 de Janeiro, sendo-lhe atribuída a remuneração fixada no n.º 2 da referida resolução do Conselho de Ministros n.º 17/2004 (2.ª série), de 16 de Março.
 
 3 - Determinar que o chefe da equipa de projecto a que se reportam os n.os 6 e 9 da resolução do Conselho de Ministros n.º 58/2000, (2.ª série), de 16 de Maio, tenha estatuto remuneratório idêntico ao de subdirector-geral, nele incluindo-se as despesas de representação.
 

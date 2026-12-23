@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 169/2014
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 06 de junho de 2014, o Tenente-Coronel de Infantaria n.º 1876010 João Nuno Alberto dos Santos Faria, da Unidade de Apoio Geral/CARI, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mestre Atirador com que foi agraciado pela Federação Portuguesa de Tiro.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 06 de junho de 2014, o Tenente-Coronel de Infantaria n.º [número] [nome], da Unidade de Apoio Geral/CARI, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mestre Atirador com que foi agraciado pela Federação Portuguesa de Tiro.
 
 2 de setembro de 2014. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

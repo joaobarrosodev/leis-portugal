@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,9 +254,9 @@ United Nations Security Council Consolidated List;
 
 EU Financial Sanctions Database;
 
-OFAC Specially Designated Nationals and Blocked Persons List; ou
+[nome] and [nome]; ou
 
-HM Treasury Financial Sanctions Targets.
+[nome].
 
 Sistema de classificação do nível de risco PBCFT (Campo 8): Campo que identifica se a entidade dispõe de um sistema de classificação de nível de risco BCFT para todos os clientes e, em caso afirmativo, se considera separadamente o risco de BC e o risco de FT, sendo preenchido com um dos seguintes códigos:
 

@@ -4,7 +4,7 @@ id: pt:dre:173593652:por
 title: Portaria n.º 503/2021
 short_title: null
 summary: Autoriza a Polícia de Segurança Pública a assumir os encargos orçamentais relativos à aquisição de serviços de manutenção
-  dos suportes de informação no servidor ISéries/AS400 - GIVeRH, SAD e Portal Social da Polícia de Segurança Pública
+  dos suportes de informação no servidor ISéries/AS400 - GIVeRH, [nome] Social da Polícia de Segurança Pública
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-Fica a Polícia de Segurança Pública autorizada a assumir os encargos orçamentais relativos à aquisição de serviços de manutenção evolutiva, corretiva e preventiva, acompanhamento e suporte técnico das aplicações residentes no servidor ISéries/AS400 - GIVeRH, SAD e Portal Social da Polícia de Segurança Pública, nos anos de 2022, 2023 e 2024, até ao montante máximo de 742 520,00 (euro), acrescido do IVA nos termos legais.
+Fica a Polícia de Segurança Pública autorizada a assumir os encargos orçamentais relativos à aquisição de serviços de manutenção evolutiva, corretiva e preventiva, acompanhamento e suporte técnico das aplicações residentes no servidor ISéries/AS400 - GIVeRH, [nome] Social da Polícia de Segurança Pública, nos anos de 2022, 2023 e 2024, até ao montante máximo de 742 520,00 (euro), acrescido do IVA nos termos legais.
 
 ###### Artigo 2.º
 

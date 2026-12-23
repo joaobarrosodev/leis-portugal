@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ K, o valor do fator de carga, por tipo de navio.
 
 | Tipo de navio | Valor de K | Condição | Cálculo da TUP/navio |
 | --- | --- | --- | --- |
-| Navios-Tanque | K = 1,0 | Se R ☐ = KSe 0 < R ☐ K | TUP/Navio = 0,6380€ * GT TUP/ Navio = 0,2184€ * GT + 0,4221€ * QT |
+| Navios-Tanque | K = 1,0 | Se R ☐ = KSe 0 < R ☐ K | TUP/Navio = 0,6380€ * [nome]/ Navio = 0,2184€ * GT + 0,4221€ * QT |
 | Porta-Contentores | N/ aplicável | N/ aplicável | TUP/Navio = 1,2168€ * (GT/10) * n.º de dias |
 | Navios-Ro-Ro | N/ aplicável | N/ aplicável | TUP/Navio = 0,6084€ * (GT/10) * n.º de dias |
 | Navios de Passageiros | N/ aplicável | N/ aplicável | TUP/Navio = 0,9128€ * (GT/10) * n.º de dias |

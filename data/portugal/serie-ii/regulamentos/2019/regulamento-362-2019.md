@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,6 +246,6 @@ São revogados os n.os 8, 9, 10 e 11 do artigo 28.º do Regulamento de Acesso à
 
 (1) Adequar conforme o caso de cada Regulamento.
 
-1 de abril de 2019. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+1 de abril de 2019. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 312207942

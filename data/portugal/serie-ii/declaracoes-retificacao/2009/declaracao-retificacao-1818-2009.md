@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:756615:por
 title: Declaração de Rectificação n.º 1818/2009
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 16 278/2009, de 16 de Julho, referente a Hugo Manuel Santos Marçal de Belém
+summary: Rectifica o despacho (extracto) n.º 16 278/2009, de 16 de Julho, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1818/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 136, de 16 de Julho de 2009, o despacho (extracto) n.º 16278/2009, rectifica-se que, onde se lê "Hugo Manuel dos Santos Marçal Belém", deve ler-se "Hugo Manuel Santos Marçal de Belém".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 136, de 16 de Julho de 2009, o despacho (extracto) n.º 16278/2009, rectifica-se que, onde se lê "[nome]", deve ler-se "[nome]".
 
 21 de Julho de 2009. - A Directora de Serviços, Maria Isabel Lopes Afonso Pereira Leitão.
 

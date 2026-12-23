@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 936/2000 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 24 de Março de 2000:
 
-João Augusto Rocha de Carvalho, enfermeiro graduado, do quadro de pessoal do Centro Hospitalar de Coimbra - autorizada a acumulação de funções de 18 horas semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, Centro de Atendimento de Toxicodependentes de Coimbra, com efeitos à data de início de funções.
+[nome], enfermeiro graduado, do quadro de pessoal do Centro Hospitalar de Coimbra - autorizada a acumulação de funções de 18 horas semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, Centro de Atendimento de Toxicodependentes de Coimbra, com efeitos à data de início de funções.
 
 7 de Abril de 2000. - A Presidente, Maria da Luz Vaz Patto.

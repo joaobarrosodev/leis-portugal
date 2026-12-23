@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,11 +166,11 @@ Orientação e supervisão de alunos;
 
 Presidente - professor-coordenador Jorge Alberto Guerra Justino, presidente do Instituto Politécnico de Santarém.
 
-1.º vogal - professor catedrático João Filipe Coutinho Mendes.
+1.º vogal - professor catedrático [nome].
 
-2.º vogal - professor catedrático Manuel Armando Valeriano Madeira.
+2.º vogal - professor catedrático [nome].
 
-3.º vogal - professor associado Francisco Manuel Souto Gonçalves de Abreu.
+3.º vogal - professor associado [nome].
 
 17 - Nos termos do n.º 3 do artigo 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o presidente do Instituto Politécnico de Santarém poderá delegar a presidência do júri.
 

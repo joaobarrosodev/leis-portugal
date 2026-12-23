@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Tavira Natação Clube, NIPC 507385349, referente ao ano 2016, por despacho de 0
 
 Futebol Clube Infesta, NIPC 501189432, referente ao ano 2017, por despacho de 02/11/2017;
 
-Coral Fides-Orfeão de Valbom, NIPC 502647280, referente ao ano 2017, por despacho de 02/11/2017;
+[nome], NIPC [número], referente ao ano 2017, por despacho de 02/11/2017;
 
 Famalicense Atlético Clube, NIPC 500903670, referente ao ano 2017, por despacho de 02/11/2017;
 
 Clube Desportivo da Póvoa, NIPC 500065136, referente ao ano 2017, por despacho de 07/11/2017;
 
-Gil Vicente Futebol Clube, NIPC 501228802, referente ao ano 2017, por despacho de 07/11/2017;
+[nome], NIPC [número], referente ao ano 2017, por despacho de 07/11/2017;
 
 Sport Clube Melgacense, NIPC 900250240, referente ao ano 2017, por despacho de 07/11/2017;
 
@@ -116,13 +118,13 @@ Sport Clube do Porto, NIPC 500843074, referente ao ano 2017, por despacho de 07/
 
 Guifões Sport Clube, NIPC 501745408, referente ao ano 2017, por despacho de 09/11/2017;
 
-Associação Cultural e Recreativa de Roriz, NIPC 502591811, referente ao ano 2018, por despacho de 09/11/2017;
+Associação Cultural e Recreativa [nome], NIPC [número], referente ao ano 2018, por despacho de 09/11/2017;
 
 Associação Desportiva da Taboeira, NIPC 501128433, referente ao ano 2018, por despacho de 22/12/2017;
 
 Associação Desportiva da Taboeira, NIPC 501128433, referente ao ano 2017, por despacho de 22/12/2017;
 
-Sport Clube Maria da Fonte, NIPC 501441654, referente ao ano 2017, por despacho de 22/12/2017;
+Sport Clube [nome], NIPC [número], referente ao ano 2017, por despacho de 22/12/2017;
 
 Amigos da Montanha - Associação de Montanhismo de Barcelinhos, NIPC 504628550, referente ao ano 2018, por despacho de 22/12/2017;
 

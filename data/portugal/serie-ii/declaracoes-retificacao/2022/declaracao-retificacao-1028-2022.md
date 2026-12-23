@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Por ter saído com inexatidão a composição do júri do concurso interno de pr
 
 Vogais:
 
-Doutora Ana Bela Cruzeiro, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor João Filipe Cortez Rodrigues Queiró, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor João Pedro Mendes da Ponte, Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
 
-Doutor Jorge Orestes Lasbarrères Cerdeira, Professor Catedrático do Departamento de Matemática da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade NOVA de Lisboa;
 
-Doutor Luís Filipe Pinheiro de Castro, Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
 
-Doutora Maria Paula Macedo Rocha Malonek, Professora Catedrática da Faculdade de Engenharia da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Engenharia da Universidade do Porto;
 
-Doutora Maria Teresa Reis Pedroso de Lima Oliveira, Professora Catedrática da Faculdade de Economia da Universidade de Coimbra.»
+Doutora [nome], Professora Catedrática da Faculdade de Economia da Universidade de Coimbra.»
 
 deve ler-se:
 
@@ -112,17 +114,17 @@ deve ler-se:
 
 Vogais:
 
-Doutora Ana Bela Cruzeiro, professora catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], professora catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor João Pedro Mendes da Ponte, professor catedrático do Instituto de Educação da Universidade de Lisboa;
+Doutor [nome], professor catedrático do Instituto de Educação da Universidade de Lisboa;
 
-Doutor Jorge Orestes Lasbarrères Cerdeira, professor catedrático do Departamento de Matemática da Universidade NOVA de Lisboa;
+Doutor [nome], professor catedrático do Departamento de Matemática da Universidade NOVA de Lisboa;
 
-Doutor Luís Filipe Pinheiro de Castro, professor catedrático do Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], professor catedrático do Departamento de Matemática da Universidade de Aveiro;
 
-Doutora Maria Paula Macedo Rocha Malonek, professora catedrática da Faculdade de Engenharia da Universidade do Porto;
+Doutora [nome], professora catedrática da Faculdade de Engenharia da Universidade do Porto;
 
-Doutora Maria Teresa Reis Pedroso de Lima Oliveira, professora catedrática da Faculdade de Economia da Universidade de Coimbra.»
+Doutora [nome], professora catedrática da Faculdade de Economia da Universidade de Coimbra.»
 
 18 de novembro de 2022. - O Reitor, Emídio Ferreira dos Santos Gomes.
 

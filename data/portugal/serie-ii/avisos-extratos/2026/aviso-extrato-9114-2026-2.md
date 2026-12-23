@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1087907772:por
 title: Aviso (extrato) n.º 9114/2026/2
 short_title: null
-summary: Torna público a extinção do vínculo de emprego público, por exoneração, da docente Maria do Carmo Ribeiro Novais.
+summary: Torna público a extinção do vínculo de emprego público, por exoneração, da docente [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Extinção do vínculo de emprego público, por exoneração a pedido do trabalhador
 
-Em cumprimento da alínea b) do n.º 1, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LGTFP), torna-se público que, por meu despacho de 16/04/2026, foi declarado extinto o vínculo de emprego público, por exoneração, requerido a pedido da docente Maria do Carmo Ribeiro Novais, de acordo com a alínea d) do n.º 1 do artigo 289.º e do artigo 305.º da LGTFP, com efeitos a 01/09/2026.
+Em cumprimento da alínea b) do n.º 1, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LGTFP), torna-se público que, por meu despacho de 16/04/2026, foi declarado extinto o vínculo de emprego público, por exoneração, requerido a pedido da docente [nome], de acordo com a alínea d) do n.º 1 do artigo 289.º e do artigo 305.º da LGTFP, com efeitos a 01/09/2026.
 
 16 de abril de 2026. - O Diretor, Humberto Jorge Dias da Silva Bento.
 

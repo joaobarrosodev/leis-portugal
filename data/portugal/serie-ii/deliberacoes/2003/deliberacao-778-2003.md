@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Deliberação n.º 778/2003
 
-Deliberação n.º 778/2003. - Considerando que o dispositivo médico Focus DAILIES Toric, lentes de contacto hidrófilas de uso diário tem como responsável pela colocação no mercado a firma Ciba Vision UK, Ltd., com sede em Flanders Road, Hedge End, Southampton, SO30 2LG;
+Deliberação n.º 778/2003. - Considerando que o dispositivo médico [nome], lentes de contacto hidrófilas de uso diário tem como responsável pela colocação no mercado a firma Ciba Vision UK, Ltd., com sede em [nome], [nome], Southampton, SO30 2LG;
 
 Considerando que o representante em Portugal da firma Ciba Vision UK, Ltd., é a firma Ciba Vision A Novartis Company, com sede na Rua do Centro Empresarial, edifício 8, Quinta da Beloura, 2710-444 Sintra;
 
-Considerando que o dispositivo médico Focus DAILIES Toric lentes de contacto hidrófilas de uso diário é classificado como dispositivo médico de classe IIa;
+Considerando que o dispositivo médico [nome] lentes de contacto hidrófilas de uso diário é classificado como dispositivo médico de classe IIa;
 
-Considerando que as firmas Ciba Vision UK, Ltd., e Ciba Vision A Novartis Company comunicaram ao INFARMED a existência de um problema de qualidade no dispositivo médico Focus DAILIES Toric, lentes de contacto hidrófilas de uso diário, baseado no facto de que a rotulagem deste dispositivo médico indicar que as lentes de contacto possuem um eixo de potência cilíndrica de 90º, mas resultados provenientes de investigações feitas pela firma indicam que 5% das lentes de contacto possuem um eixo de potência cilíndrica de 180º;
+Considerando que as firmas Ciba Vision UK, Ltd., e Ciba Vision A Novartis Company comunicaram ao INFARMED a existência de um problema de qualidade no dispositivo médico [nome], lentes de contacto hidrófilas de uso diário, baseado no facto de que a rotulagem deste dispositivo médico indicar que as lentes de contacto possuem um eixo de potência cilíndrica de 90º, mas resultados provenientes de investigações feitas pela firma indicam que 5% das lentes de contacto possuem um eixo de potência cilíndrica de 180º;
 
 Considerando que o defeito de qualidade foi verificado nos lotes n.os 2298508, 2298512, 2304513, 2298509, 2304510, 2304512, 2304522, 2298510, 2298475, 2298481, 2298497, 2304509, 2304519, 2304529, 2298480, 2298485, 2298502, 2304523, 2304533, 2298476, 2298482, 2298498, 2304520, 2304530, 2298479, 2298484, 2298501, 2298511, 2304532, 2298478, 2298483, 2298499, 2304511, 2304521, 2304531;
 
 Considerando que a firma Ciba Vision UK, Ltd., decidiu proceder à recolha voluntária do mercado nacional dos lotes mencionados:
 
-Em face do exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera ordenar a retirada imediata do mercado de todas as embalagens dos lotes mencionados de Focus DAILIES Toric, lentes de contacto hidrófilas de uso diário.
+Em face do exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera ordenar a retirada imediata do mercado de todas as embalagens dos lotes mencionados de [nome], lentes de contacto hidrófilas de uso diário.
 
 A presente deliberação deve ser notificada à sociedade Ciba Vision A Novartis Company.
 

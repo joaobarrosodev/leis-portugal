@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1704/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Julho de 2000:
 
-Ana Cristina Osório Almeida Pina Albuquerque - contratada, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de auxiliar de acção médica, remuneração correspondente ao índice 132 do grupo de pessoal auxiliar, com início em 18 de Julho de 2000, por urgente conveniência de serviço. (Isento de visto do Tribunal de Contas.)
+[nome] - contratada, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de auxiliar de acção médica, remuneração correspondente ao índice 132 do grupo de pessoal auxiliar, com início em 18 de Julho de 2000, por urgente conveniência de serviço. (Isento de visto do Tribunal de Contas.)
 
 12 de Setembro de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

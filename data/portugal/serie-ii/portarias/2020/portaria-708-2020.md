@@ -4,7 +4,7 @@ id: pt:dre:149417783:por
 title: Portaria n.º 708/2020
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  «Linha do Douro - Caíde - Marco Supressão de Passagem de Nível KM 50+274, 51+145 e 56+527 - Execução»
+  «Linha do Douro - Caíde - [nome] de Nível KM 50+274, 51+145 e 56+527 - Execução»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

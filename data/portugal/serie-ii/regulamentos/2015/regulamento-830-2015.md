@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72797281:por
 title: Regulamento n.º 830/2015
 short_title: null
-summary: Regulamento do Cartão Júnior Municipal - 1.ª Alteração
+summary: Regulamento do Cartão [nome] - 1.ª Alteração
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 830/2015
 
-Regulamento do Cartão Júnior Municipal - 1.ª Alteração
+Regulamento do Cartão [nome] - 1.ª Alteração
 
 Nota justificativa
 
@@ -96,27 +98,27 @@ Tal como na generalidade dos concelhos do interior, o de Manteigas tem assistido
 
 Inverter esta situação é uma aposta e um desafio que requer especial atenção por parte dos responsáveis autárquicos.
 
-Neste sentido, e considerando a necessidade de promover medidas de apoio aos jovens residentes no Concelho de Manteigas, de contribuir para uma participação cívica mais ativa na vida social, desportiva e cultural concelhia e de fomentar a sua atração e fixação, contrariando, assim, a realidade demográfica acima retratada, a Câmara Municipal de Manteigas pretende implementar o Cartão Júnior Municipal, possibilitando aos jovens o acesso aos benefícios expostos no regulamento que se segue.
+Neste sentido, e considerando a necessidade de promover medidas de apoio aos jovens residentes no Concelho de Manteigas, de contribuir para uma participação cívica mais ativa na vida social, desportiva e cultural concelhia e de fomentar a sua atração e fixação, contrariando, assim, a realidade demográfica acima retratada, a Câmara Municipal de Manteigas pretende implementar o Cartão [nome], possibilitando aos jovens o acesso aos benefícios expostos no regulamento que se segue.
 
 Em face da recente alteração do Código do Procedimento Administrativo que vem exigir a inclusão de uma ponderação dos custos e benefícios que subjazem à elaboração ou alteração dos Regulamentos Municipais, torna-se imperiosa a indicação de que a alteração subjudice é uma alteração meramente pontual resultante da mais recente alteração à Lei das Autarquias Locais pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro. Deste modo, procede-se tão-somente à alteração daquela que constitui a Lei habilitante do presente Regulamento Municipal.
 
-Atendendo às atribuições dos Municípios e competências dos Órgãos Municipais, no que diz respeito à promoção e desenvolvimentos locais, atualmente previstos nos artigos 23.º, n.º 2, alínea f) e atual alínea u) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Câmara Municipal submeteu à aprovação da Assembleia Municipal, o Regulamento do Cartão Júnior Municipal, nos termos do disposto no artigo 33.º, n.º 1, alínea k), conjugado com o artigo 25.º, n.º 1, alínea g) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e artigos 100.º, 101.º e 139.º e seguintes do Código do Procedimento Administrativo.
+Atendendo às atribuições dos Municípios e competências dos Órgãos Municipais, no que diz respeito à promoção e desenvolvimentos locais, atualmente previstos nos artigos 23.º, n.º 2, alínea f) e atual alínea u) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Câmara Municipal submeteu à aprovação da Assembleia Municipal, o Regulamento do Cartão [nome], nos termos do disposto no artigo 33.º, n.º 1, alínea k), conjugado com o artigo 25.º, n.º 1, alínea g) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e artigos 100.º, 101.º e 139.º e seguintes do Código do Procedimento Administrativo.
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento estabelece as condições de acesso ao Cartão Júnior Municipal e o âmbito da sua aplicação.
+O presente regulamento estabelece as condições de acesso ao Cartão [nome] e o âmbito da sua aplicação.
 
 ###### Artigo 2.º — Objetivo
 
-O Cartão Júnior Municipal visa contribuir para a fixação e atração de jovens ao Concelho de Manteigas, proporcionando-lhes, através de benefícios concretos, as condições necessárias ao seu bem-estar, realização pessoal e à sua plena participação cívica.
+O Cartão [nome] visa contribuir para a fixação e atração de jovens ao Concelho de Manteigas, proporcionando-lhes, através de benefícios concretos, as condições necessárias ao seu bem-estar, realização pessoal e à sua plena participação cívica.
 
 ###### Artigo 3.º — Beneficiários
 
-Podem beneficiar do Cartão Júnior Municipal, os cidadãos residentes no Concelho de Manteigas há mais de 3 anos, com idades compreendidas entre os 12 e os 30 anos.
+Podem beneficiar do Cartão [nome], os cidadãos residentes no Concelho de Manteigas há mais de 3 anos, com idades compreendidas entre os 12 e os 30 anos.
 
 ###### Artigo 4.º — Processo de candidatura
 
-1 - O pedido de adesão ao Cartão Júnior Municipal é efetuado no Gabinete de Ação Social da Câmara de Manteigas, mediamente preenchimento de requerimento próprio para o efeito.
+1 - O pedido de adesão ao Cartão [nome] é efetuado no Gabinete de Ação Social da Câmara de Manteigas, mediamente preenchimento de requerimento próprio para o efeito.
 
 2 - O requerimento, referido no ponto 1, deve ser acompanhado pelos seguintes documentos:
 
@@ -128,7 +130,7 @@ c) Atestado de residência (há mais de 3 anos), emitido pela respetiva Junta de
 
 ###### Artigo 5.º — Formas de apoio
 
-Os titulares do Cartão Júnior Municipal beneficiam dos seguintes apoios:
+Os titulares do Cartão [nome] beneficiam dos seguintes apoios:
 
 1 - Apoios de âmbito cultural, desportivo e tempos livres:
 
@@ -160,29 +162,29 @@ c) Atribuição dos Prémios Escolares para os melhores alunos do 6.º, 9.º e 1
 
 4 - Acesso ao programa de apoio às empresas, ao emprego e ao investimento.
 
-5 - A possibilidade de reduções em compras efetuadas nas empresas, casas comerciais e instituições do Concelho, aderentes ao Cartão Júnior Municipal como parceiros, nas percentagens previstas nos respetivos protocolos a celebrar com a Câmara Municipal.
+5 - A possibilidade de reduções em compras efetuadas nas empresas, casas comerciais e instituições do Concelho, aderentes ao Cartão [nome] como parceiros, nas percentagens previstas nos respetivos protocolos a celebrar com a Câmara Municipal.
 
 (As empresas e estabelecimentos comerciais interessados em aderir e, por isso, fidelizar clientela jovem, concedendo descontos, serão contactados para o efeito pelo Gabinete de Ação Social da Câmara Municipal de Manteigas).
 
 6 - De outros apoios que venham a ser que venham a ser objeto de deliberação dentro das competências da Câmara Municipal.
 
-7 - Todos os portadores do Cartão Júnior Municipal farão parte de uma base de dados que possibilitará a informação atualizada, inclusive por correio eletrónico, de todas as atividades da Câmara Municipal vocacionadas para a juventude, salvaguardando-se, no entanto, as questões legais de constituição da base de dados.
+7 - Todos os portadores do Cartão [nome] farão parte de uma base de dados que possibilitará a informação atualizada, inclusive por correio eletrónico, de todas as atividades da Câmara Municipal vocacionadas para a juventude, salvaguardando-se, no entanto, as questões legais de constituição da base de dados.
 
 ###### Artigo 6.º — Condições de atualização
 
-1 - O Cartão Júnior Municipal é emitido em nome do titular, sendo pessoal e intransmissível.
+1 - O Cartão [nome] é emitido em nome do titular, sendo pessoal e intransmissível.
 
 Não pode, em caso algum, ser emprestado, visto as mensagens concedidas se destinarem a uso exclusivo do titular do cartão.
 
-2 - As empresas e estabelecimentos comerciais, junto dos quais é válido o Cartão Júnior Municipal, devem solicitar a exibição de um documento de identificação do seu portador.
+2 - As empresas e estabelecimentos comerciais, junto dos quais é válido o Cartão [nome], devem solicitar a exibição de um documento de identificação do seu portador.
 
-3 - Em caso de utilização fraudulenta do Cartão Júnior Municipal, as empresas ou outras entidades aderentes podem reter o título, comunicando de imediato o facto ao Gabinete de Ação Social da Câmara.
+3 - Em caso de utilização fraudulenta do Cartão [nome], as empresas ou outras entidades aderentes podem reter o título, comunicando de imediato o facto ao Gabinete de Ação Social da Câmara.
 
 4 - As fraudes deliberadamente cometidas pelos beneficiários implicarão interdição de acesso ao cartão e aos seus benefícios, por um período de 2 anos.
 
 ###### Artigo 7.º — Validade
 
-O Cartão Júnior Municipal é válido a partir do momento em que é adquirido e caduca no dia em que o titular completar 31 anos.
+O Cartão [nome] é válido a partir do momento em que é adquirido e caduca no dia em que o titular completar 31 anos.
 
 ###### Artigo 8.º — Omissões do Regulamento
 

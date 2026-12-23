@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ O preço base do presente procedimento é estabelecido em 3.011.523,00(euro) (tr
 | --- | --- | --- |
 |  |  |  |
 | Lote 1 - Seguro de Acidentes de Trabalho e Seguro de Responsabilidade Civil Geral da Universidade do Minho... | 355.178,00 | 1.065.534,00 |
-| Lote 2 - Seguro de Multirriscos...<br>a) Edifícios e outras construções da UMinho;<br>b) Edifícios SASUM propriedade da UMinho;<br>c) Edifício Largo do Paço (apenas cobertura de incêndio, raio e explosão);<br>d) Edifício e recheio do Museu Nogueira da Silva;<br>e) Edifício e recheio da Casa-Museu de Monção. | 340.000,00 | 1.020.000,00 |
+| Lote 2 - Seguro de Multirriscos...<br>a) Edifícios e outras construções da UMinho;<br>b) Edifícios SASUM propriedade da UMinho;<br>c) Edifício Largo do Paço (apenas cobertura de incêndio, raio e explosão);<br>d) Edifício e recheio do Museu [nome];<br>e) Edifício e recheio da Casa-Museu de Monção. | 340.000,00 | 1.020.000,00 |
 | Lote 3 - Seguro Acidentes Pessoais e Assistência em Viagem...<br>a) Escolar dos Estudantes da Universidade do Minho;<br>b) Bolseiros da Universidade do Minho. | 308.663,00 | 925.989,00 |
 
 Considerando que:
@@ -119,7 +121,7 @@ c) À luz do disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](h
 
 d) Conforme estabelece o n.º 7 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua atual redação, o exercício da competência delegada nos termos do n.º 6 deve observar, com as devidas adaptações, o disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e revestir a forma de despacho sujeito a publicação no Diário da República;
 
-e) O Despacho conjunto.º 8350/2022, do Ministro da Finanças, Fernando Medina Maciel Almeida Carreira, de 09 de junho e da Ministra da Ciência, Tecnologia e Ensino Superior, Elvira Maria Correia Fortunato, de 29 de junho, publicado na 2.ª série do Diário da República, n.º 131, de 08 de julho de 2022, delega nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
+e) O Despacho conjunto.º 8350/2022, do Ministro da Finanças, Fernando Medina Maciel Almeida Carreira, de 09 de junho e da Ministra da Ciência, Tecnologia e Ensino Superior, [nome], de 29 de junho, publicado na 2.ª série do Diário da República, n.º 131, de 08 de julho de 2022, delega nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
 
 f) Urge proceder à repartição plurianual dos encargos financeiros decorrentes do referido processo de contratação nos anos económicos de 2024, 2025 e 2026;
 

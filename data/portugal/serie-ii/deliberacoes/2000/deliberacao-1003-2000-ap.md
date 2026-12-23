@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1003/2000 - AP. - Por deliberação de 10 de Abril de 2000 do
 
 Prorrogado, desde 17 de Abril até 31 de Maio de 2000, o horário acrescido concedido aos seguintes enfermeiros do serviço de urgência/OBS:
 
-Alexandra Maria Calheiros Sepúlveda Almeida Barreira Oliveira.
+[nome].
 
-António Manuel Coutinho Varela.
+[nome].
 
-Valentim Coutinho Pereira.
+[nome].
 
 25 de Maio de 2000. - O Administrador-Delegado, Neto Parra.

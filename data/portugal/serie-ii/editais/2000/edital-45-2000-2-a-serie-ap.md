@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 45/2000 (2.ª série) - AP
 
-Edital n.º 45/2000 (2.ª série) - AP. - Regulamento de Liquidação e Cobrança da Taxa pela Exploração de Inertes no Município do Cartaxo. - José Manuel Vieira Conde Rodrigues, licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
+Edital n.º 45/2000 (2.ª série) - AP. - Regulamento de Liquidação e Cobrança da Taxa pela Exploração de Inertes no Município do Cartaxo. - [nome], licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
 
 Faz saber e torna público que, no uso da competência que lhe confere a alínea u) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, cumprida a fase de inquérito público prevista na lei, a Assembleia Municipal do Cartaxo, em sessão de 21 de Dezembro de 1999, deliberou aprovar o Regulamento de Liquidação e Cobrança da Taxa pela Exploração de Inertes no Município do Cartaxo, cujo projecto foi previamente publicado no apêndice n.º 12 ao Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 1999, que entrará em vigor com a sua publicação no Diário da República.
 

@@ -4,7 +4,7 @@ id: pt:dre:1708436:por
 title: Declaração de Rectificação n.º 1361/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 4060/2009, publicado no Diário da República, 2.ª série, n.º 22, de 2 de Fevereiro
-  de 2008, Noémia Fernandes da Costa Fonte
+  de 2008, [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexactidão o despacho (extracto) n.º 4060/2009 no 
 
 Onde se lê
 
-Noémia Fernandes da Costa Fontes
+[nome]
 
 Deve ler-se
 
-Noémia Fernandes da Costa Fonte
+[nome]
 
 19 de Maio de 2009. - A Subdirectora-Geral, Idalete Gonçalves.
 

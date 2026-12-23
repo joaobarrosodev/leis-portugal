@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3392505:por
 title: Portaria n.º 424/2013
 short_title: null
-summary: Classifica como sítio de interesse público a Cidade Romana de Eburobrittium, na Quinta das Janelas, freguesia de
-  Gaeiras, concelho de Óbidos, distrito de Leiria, e fixa a zona especial de proteção do referido sítio
+summary: Classifica como sítio de interesse público a Cidade [nome], na Quinta das Janelas, freguesia de Gaeiras, concelho
+  de Óbidos, distrito de Leiria, e fixa a zona especial de proteção do referido sítio
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ A par do fórum regista-se a existência de um conjunto termal de apreciável mo
 
 O espólio recolhido no sítio é relativamente abundante, dele constando fragmentos cerâmicos, especialmente de terra sigillata sud-gálica e hispânica, alguns profusamente decorados, a par de peças metálicas e de outras executadas com pasta de vidro, permitindo assumir que a cidade faria parte das rotas das importações do Império.
 
-À luz dos dados recolhidos até ao momento, é possível afirmar que a Cidade Romana de Eburobrittium teria sido construída ex-novo, provavelmente na época de Augusto, sendo posteriormente promovida a município e mantendo-se ocupada até à segunda metade do século V.
+À luz dos dados recolhidos até ao momento, é possível afirmar que a Cidade [nome] teria sido construída ex-novo, provavelmente na época de Augusto, sendo posteriormente promovida a município e mantendo-se ocupada até à segunda metade do século V.
 
 A importância e extensão das ruínas postas a descoberto até ao momento permite uma leitura da cidade que, embora provisória, é bem reveladora da importância e valor patrimonial deste conjunto urbanístico, cuja localização, junto à Lagoa de Óbidos, lhe permitiu funcionar como porto comercial, ponto de escoamento dos produtos agrícolas e minerais locais, testemunho da distribuição do povoamento romano nesta faixa do litoral português e o desenvolvimento da região no contexto do Império Romano peninsular.
 
-A classificação da Cidade Romana de Eburobrittium reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica e arqueológica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
+A classificação da Cidade [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica e arqueológica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, são fixadas restrições.
 
@@ -132,7 +134,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - É classificada como sítio de interesse público a Cidade Romana de Eburobrittium, na Quinta das Janelas, freguesia de Gaeiras, concelho de Óbidos, distrito de Leiria, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É classificada como sítio de interesse público a Cidade [nome], na Quinta das Janelas, freguesia de Gaeiras, concelho de Óbidos, distrito de Leiria, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos das alíneas b) e c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Lei n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, são fixadas as seguintes restrições:
 

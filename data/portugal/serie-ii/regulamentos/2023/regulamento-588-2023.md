@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -409,7 +411,7 @@ g) O requerente comunique a desistência do apoio.
 
 a) A atribuição de um adiantamento à primeira prestação do apoio ao arrendamento, além desta, até ao máximo da comparticipação a que o mesmo tenha direito de acordo com o previsto no presente Regulamento.
 
-b) A atribuição de um montante de apoio superior ao definido no n.º 2 do artigo 10.º do presente Regulamento, correspondente a 100 % do Limite Máximo de Preço de Renda a apoiar por Tipologia, previsto no Anexo A do presente Regulamento.
+b) A atribuição de um montante de apoio superior ao definido no n.º 2 do artigo 10.º do presente Regulamento, correspondente a 100 % do Limite [nome] a apoiar por Tipologia, previsto no Anexo A do presente Regulamento.
 
 2 - Entende-se por grave carência económica a total ausência de rendimentos dos elementos do agregado familiar, comprovada por documento emitido pelo ISS, I. P., onde conste informação relativa a pensões, subsídios, complementos, suplementos, prestações e registo de remunerações.
 
@@ -437,7 +439,7 @@ Todos os dados constantes dos processos individuais dos candidatos e beneficiár
 
 O presente Regulamento entra em vigor no 1.º dia útil seguinte ao da sua publicação no Diário da República.
 
-## ANEXO A — Composição do Agregado Familiar e Limite Máximo de Preço de Renda a apoiar por Tipologia
+## ANEXO A — Composição do Agregado Familiar e Limite [nome] a apoiar por Tipologia
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/05/102000000/0040600415.pdf)
 

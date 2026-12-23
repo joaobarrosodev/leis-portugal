@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1432/2009
 
-Para os devidos efeitos se rectifica que, no [Aviso n.º 10051/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10051-2009-1177281), publicado no Diário da República, 2.ª série, n.º 100, de 25 de Maio de 2009, a p. 20866, relativo à Doutora Ana Lisa Mónica Lopes Almeida Silva, onde se lê "Ana Lisa Mónica Lopes Almeida Silva" deve ler-se "Analiza Mónica Lopes Almeida Silva".
+Para os devidos efeitos se rectifica que, no [Aviso n.º 10051/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10051-2009-1177281), publicado no Diário da República, 2.ª série, n.º 100, de 25 de Maio de 2009, a p. [número], relativo à Doutora [nome], onde se lê "[nome]" deve ler-se "[nome]".
 
 28 de Maio de 2009. - O Director, Constantino Theodor Sakellarides.
 

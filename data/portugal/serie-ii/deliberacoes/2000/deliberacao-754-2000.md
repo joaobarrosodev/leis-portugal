@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 # Deliberação n.º 754/2000
 
-Deliberação n.º 754/2000. - I - Nos termos do disposto no artigo 15.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pela Ministra da Saúde no despacho n.º 5562/2000, de 4 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Subgrupo Hospitalar dos Capuchos e Desterro deliberou delegar no administrador-delegado, Dr. Manuel Martins dos Santos Delgado, as seguintes delegações, subdelegações e autorizações:
+Deliberação n.º 754/2000. - I - Nos termos do disposto no artigo 15.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pela Ministra da Saúde no despacho n.º 5562/2000, de 4 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Subgrupo Hospitalar dos Capuchos e Desterro deliberou delegar no administrador-delegado, Dr. [nome], as seguintes delegações, subdelegações e autorizações:
 
 1 - Delegações:
 
@@ -210,13 +212,13 @@ No âmbito da gestão orçamental:
 
 II - 1 - Subdelegar a competência para autorizar a inscrição e participação de funcionários em estágios, congressos, reuniões, seminários, colóquios, cursos de formação e outras iniciativas semelhantes realizadas em território nacional, nos seguintes elementos:
 
-No que respeita às carreiras médicas, no director do Hospital, Dr. Carlos Fernando Pereira Alves, e no director clínico do Hospital, Dr. José Júlio Rocha Martins, ficando ratificados todos os actos praticados pelo Dr. José Júlio Rocha Martins no âmbito da matéria aqui referida até à publicação da presente deliberação;
+No que respeita às carreiras médicas, no director do Hospital, Dr. [nome], e no director clínico do Hospital, Dr. [nome], ficando ratificados todos os actos praticados pelo Dr. [nome] no âmbito da matéria aqui referida até à publicação da presente deliberação;
 
-No que respeita à carreira de administração hospitalar e técnicos superiores, no administrador-delegado, Dr. Manuel Martins dos Santos Delgado;
+No que respeita à carreira de administração hospitalar e técnicos superiores, no administrador-delegado, Dr. [nome];
 
-No que respeita à carreira de enfermagem, na enfermeira-directora, Maria Amália Silva Baptista Bonzinho;
+No que respeita à carreira de enfermagem, na enfermeira-directora, [nome];
 
-No que respeita às restantes carreiras, na administradora do Serviço de Gestão de Recursos Humanos, Dr.ª Maria Teresa Lopes Ribeiro Maurício.
+No que respeita às restantes carreiras, na administradora do Serviço de Gestão de Recursos Humanos, Dr.ª [nome].
 
 2 - Subdelegar nos mesmos elementos e relativamente às mesmas carreiras a competência para autorizar a participação nas actividades referidas no n.º 1 quando realizadas no estrangeiro.
 

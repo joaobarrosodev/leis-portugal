@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 184/2006. - Por deliberação de 12 de Dezembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foram autorizadas as equiparações a bolseiro para frequência do curso de pós-licenciatura em Enfermagem de Saúde Infantil e Pediatria, a tempo parcial, quinze horas semanais, de 28 de Novembro de 2005 a 14 de Julho de 2006, às enfermeiras e enfermeira graduada do Centro de Saúde de Guimarães a seguir mencionadas:
 
-Ana Isabel Fernandes Guerra.
+[nome].
 
-Cristina Maria Sousa Antunes.
+[nome].
 
-Rosa Maria Mendes Mota Guimarães.
+[nome].
 
 (Não carecem de fiscalização prévia. Não são devidos emolumentos.)
 

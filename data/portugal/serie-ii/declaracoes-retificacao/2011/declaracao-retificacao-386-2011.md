@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2360578:por
 title: Declaração de Rectificação n.º 386/2011
 short_title: null
-summary: Rectificação à publicação da profissionalização em serviço do docente Rui José Fernandes Moreira
+summary: Rectificação à publicação da profissionalização em serviço do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 386/2011
 
-Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2007, no despacho n.º 13557/2007, dados referentes ao docente Rui Manuel Gomes Rodrigues, que realizou a profissionalização em serviço ao abrigo do disposto no despacho n.º 6365/2005, de 7 de Março, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Abril de 2005, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2007, no despacho n.º 13557/2007, dados referentes ao docente [nome], que realizou a profissionalização em serviço ao abrigo do disposto no despacho n.º 6365/2005, de 7 de Março, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Abril de 2005, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/032000000/0803608036.pdf)
 

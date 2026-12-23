@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1148259745:por
 title: Deliberação n.º 782/2026
 short_title: null
-summary: Subdelega competências temporariamente, na vogal do conselho diretivo Paula Braz Machado, na semana de 13 a 17 de
-  julho de 2026 inclusive.
+summary: Subdelega competências temporariamente, na vogal do conselho diretivo [nome], na semana de 13 a 17 de julho de 2026
+  inclusive.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ d) Nos termos dos pontos 6, 7 e 11 da referida deliberação, foram-me delegadas
 
 Ao abrigo do disposto nos artigos 46.º e 47.º n.º 1 do Código do Procedimento Administrativo aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e da faculdade de subdelegação expressamente prevista na [Deliberação n.º 264/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/264-2026-1070761682), de 5 de março, determino o seguinte:
 
-1 - Subdelegar na Vogal do Conselho de Administração, Paula Braz Machado, durante o período compreendido entre 13 e 17 de julho de 2026, inclusive, as competências que me foram delegadas pelo Conselho de Administração da AMT constantes dos pontos 6, 7 e 11 da [Deliberação n.º 264/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/264-2026-1070761682), de 5 de março, que alterou a [Deliberação n.º 994/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/994-2025-927366452), de 17 de julho.
+1 - Subdelegar na Vogal do Conselho de Administração, [nome], durante o período compreendido entre 13 e 17 de julho de 2026, inclusive, as competências que me foram delegadas pelo Conselho de Administração da AMT constantes dos pontos 6, 7 e 11 da [Deliberação n.º 264/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/264-2026-1070761682), de 5 de março, que alterou a [Deliberação n.º 994/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/994-2025-927366452), de 17 de julho.
 
 2 - A presente subdelegação compreende a prática dos atos necessários ao exercício das competências referidas no número anterior, incluindo a assinatura da correspondência oficial, decisões, despachos e demais documentos inerentes ao respetivo exercício.
 

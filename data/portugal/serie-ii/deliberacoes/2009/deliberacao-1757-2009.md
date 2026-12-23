@@ -4,7 +4,7 @@ id: pt:dre:1752466:por
 title: Deliberação n.º 1757/2009
 short_title: null
 summary: 'Declaram-se nulas as deliberações de 23 de Maio de 2008 e 10 de Julho de 2008, que colocaram na situação de mobilidade
-  especial: Luísa Maria Machado Lousada Soares e Maria Teresa Seabra Coelho Fragoso Comandeur'
+  especial: [nome]'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1757/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E.P.E. de 28 de Maio de 2009, conforme determinação da ACSS - Administração Central do Sistema de Saúde, declaram-se nulas as deliberações deste Conselho de Administração de 23 de Maio de 2008 e 10 de Julho de 2008, que, respectivamente, colocaram na situação de mobilidade especial: Luísa Maria Machado Lousada Soares e Maria Teresa Seabra Coelho Fragoso Comandeur, publicadas em D.R., 2.ª série n.º 121 de 25 de Junho de 2008 e n.º 145 de 29 de Julho de 2008, respectivamente.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E.P.E. de 28 de Maio de 2009, conforme determinação da ACSS - Administração Central do Sistema de Saúde, declaram-se nulas as deliberações deste Conselho de Administração de 23 de Maio de 2008 e 10 de Julho de 2008, que, respectivamente, colocaram na situação de mobilidade especial: [nome], publicadas em D.R., 2.ª série n.º 121 de 25 de Junho de 2008 e n.º 145 de 29 de Julho de 2008, respectivamente.
 
 9 de Junho de 2009. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais TMAEQ:
 
 ALF GRAD TEN:
 
-TEN TMAEQ 111892 H, Nuno Filipe Vieira Vila Chã Neiva - DMA/RA.
+TEN TMAEQ [número] H, [nome] - DMA/RA.
 
-TEN TMAEQ 120314 C, Paulo Alexandre do Sacramento - CTA.
+TEN TMAEQ [número] C, [nome] - CTA.
 
 ALF:
 
-ASPOFG TMAEQ 066451 A, Amândio Ricardo Leiria Besteiro - DMA/RA.
+ASPOFG TMAEQ [número] A, [nome] - DMA/RA.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 

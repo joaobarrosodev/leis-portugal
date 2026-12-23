@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2313/2002 - AP. - Por deliberação do conselho de administração de 28 de Outubro de 2002:
 
-Dr. Carlos Manuel Machado Correia - autorizada a recondução como director do serviço de anestesiologia, para o próximo triénio, com efeitos a partir de 14 de Outubro de 2002.
+Dr. [nome] - autorizada a recondução como director do serviço de anestesiologia, para o próximo triénio, com efeitos a partir de 14 de Outubro de 2002.
 
 8 de Novembro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

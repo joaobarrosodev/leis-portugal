@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,19 +215,19 @@ g) A apresentação dos documentos comprovativos das situações previstas no n.
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Maria Zita Caetano dos Santos Gomes, enfermeira-chefe do ACES do Baixo Mondego I.
+Presidente - [nome], enfermeira-chefe do ACES do Baixo Mondego I.
 
 Vogais efectivos:
 
-Maria de Lurdes Anastácio dos Santos, enfermeira-chefe do ACES do Pinhal Interior Norte I, que substituirá a presidente nas suas faltas e impedimentos.
+[nome], enfermeira-chefe do ACES do Pinhal Interior Norte I, que substituirá a presidente nas suas faltas e impedimentos.
 
-Matilde Correia das Neves, enfermeira-chefe do ACES do Baixo Mondego II.
+[nome], enfermeira-chefe do ACES do Baixo Mondego II.
 
 Vogais suplentes:
 
-Idálio de Oliveira Estanislau, enfermeiro-chefe do ACES do Baixo Mondego III.
+[nome], enfermeiro-chefe do ACES do Baixo Mondego III.
 
-Maria Olinda Mendes da Silva, enfermeira-chefe do ACES do Pinhal Interior Norte I.
+[nome], enfermeira-chefe do ACES do Pinhal Interior Norte I.
 
 12 - Mantêm-se válidas as candidaturas entretanto apresentadas.
 

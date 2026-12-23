@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1230/2003
 
-Deliberação n.º 1230/2003. - Considerando que o medicamento Clavapen DT, comprimidos revestidos, lotes S4399 (validade 11/2004) e S0169 (validade 01/2005) tem como titular da autorização de introdução no mercado (AIM) a firma Labesfal - Laboratórios Almiro, S. A., com sede em Campo de Besteiros, 3465-051 Campo de Besteiros;
+Deliberação n.º 1230/2003. - Considerando que o medicamento Clavapen DT, comprimidos revestidos, lotes S4399 (validade 11/2004) e S0169 (validade 01/2005) tem como titular da autorização de introdução no mercado (AIM) a firma Labesfal - [nome], S. A., com sede em Campo de Besteiros, 3465-051 Campo de Besteiros;
 
 Considerando que foram detectadas no mercado embalagens dos referidos lotes do medicamento em que os alvéolos, dos blisters de comprimidos, apresentam rugosidades na selagem das duas folhas de alumínio;
 
@@ -102,6 +104,6 @@ Considerando que o defeito de qualidade foi verificado nos lotes S4399 (validade
 
 Em face do exposto, e estando em causa a saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 15.º, n.º 1, alínea d), e do artigo 15.º, n.º 6, do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada imediata do mercado de todas as embalagens de Clavapen DT, comprimidos revestidos, lotes S4399 (validade 11/2004) e S0169 (validade 01/2005).
 
-A presente deliberação deve ser notificada à firma Labesfal - Laboratórios Almiro, S. A.
+A presente deliberação deve ser notificada à firma Labesfal - [nome], S. A.
 
 18 de Julho de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

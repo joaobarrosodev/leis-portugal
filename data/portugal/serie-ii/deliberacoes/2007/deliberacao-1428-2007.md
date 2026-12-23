@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 3 de Maio de 2007:
 
-Foram Maria de Jesus Alves Rodrigues Seabra, Eusébia Celeste Pereira da Silva Branco, Irene Maria Figueiredo Oliveira Ferreira, Gabriela Maria Ferreira Peixoto, Alexandra Isabel Oliveira Pinho Silva e Isabel Maria Pinho Silva nomeadas assistentes administrativas especialistas, 1.º escalão, índice 269, com efeitos a 3 de Maio de 2007.
+Foram [nome], [nome], [nome], [nome], [nome] nomeadas assistentes administrativas especialistas, 1.º escalão, índice 269, com efeitos a 3 de Maio de 2007.
 
-Foram Isabel Maria Rodrigues Oliveira Marques e Maria de Lurdes Matos Loureiro nomeadas assistentes administrativas especialistas, 3.º escalão, índice 295, com efeitos a 3 de Maio de 2007.
+Foram [nome] nomeadas assistentes administrativas especialistas, 3.º escalão, índice 295, com efeitos a 3 de Maio de 2007.
 
 7 de Maio de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

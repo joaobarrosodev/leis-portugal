@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-CL/2012
 
-Situada no centro histórico de Alter do Chão, a igreja do Senhor Jesus do Outeiro, construída na 2.ª metade do século XVIII, é um caso exemplar da qualidade da arquitetura regional alentejana, evidenciada tanto na composição da fachada, com a disposição invulgar da torre sineira a eixo, como no desenho elegante do portal marmóreo, em solução erudita de lançamento convexo e irrepreensível execução escultórica. No interior do templo, o recheio evidencia grande unidade estilística: painéis de azulejos azuis e brancos de molduras policromas com cenas da Paixão, estuques pintados e retábulos de talha partilham o mesmo gosto rocaille, característico da época.
+Situada no centro histórico de Alter do Chão, a igreja do Senhor [nome], construída na 2.ª metade do século XVIII, é um caso exemplar da qualidade da arquitetura regional alentejana, evidenciada tanto na composição da fachada, com a disposição invulgar da torre sineira a eixo, como no desenho elegante do portal marmóreo, em solução erudita de lançamento convexo e irrepreensível execução escultórica. No interior do templo, o recheio evidencia grande unidade estilística: painéis de azulejos azuis e brancos de molduras policromas com cenas da Paixão, estuques pintados e retábulos de talha partilham o mesmo gosto rocaille, característico da época.
 
 A classificação da Igreja do Senhor Jesus do Outeiro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

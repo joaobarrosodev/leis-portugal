@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:809946:por
 title: Deliberação n.º 887/2010
 short_title: null
-summary: Licença sem vencimento de longa duração do assistente hospitalar de urologia Gilberto Pires Rosa
+summary: Licença sem vencimento de longa duração do assistente hospitalar de urologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 10/02/2010:
 
-Gilberto Pires Rosa, Assistente Hospitalar de Urologia, deste Hospital - autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, com efeitos a 01 de Maio de 2010 de acordo com a deliberação do Conselho de Administração de 28/04/2010.
+[nome], Assistente Hospitalar de Urologia, deste Hospital - autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, com efeitos a 01 de Maio de 2010 de acordo com a deliberação do Conselho de Administração de 28/04/2010.
 
-03/05/2010. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+03/05/2010. - A Técnica Superior, [nome].
 
 203230517

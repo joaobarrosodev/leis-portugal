@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 507/2001
 
-Deliberação n.º 507/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no âmbito de competência que lhe é própria nos termos do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugada com o [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, e da que lhe foi delegada pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital de D. Estefânia, por deliberação de 21 de Fevereiro de 2001, delega e subdelega no director clínico, Dr. Mário António Correia de Melo Coelho, as seguintes competências relativamente ao pessoal da carreira médica hospitalar e da carreira de técnico superior de saúde:
+Deliberação n.º 507/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no âmbito de competência que lhe é própria nos termos do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugada com o [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, e da que lhe foi delegada pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital de D. Estefânia, por deliberação de 21 de Fevereiro de 2001, delega e subdelega no director clínico, Dr. [nome], as seguintes competências relativamente ao pessoal da carreira médica hospitalar e da carreira de técnico superior de saúde:
 
 1 - Por delegação:
 

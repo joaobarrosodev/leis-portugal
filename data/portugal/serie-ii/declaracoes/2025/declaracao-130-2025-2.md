@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ Foi aditado o Capítulo VII relativo às áreas de risco potencial significativo
 
 ###### Artigo 46.º-A — Âmbito e Identificação
 
-1) O presente Capítulo procede à integração no PUENCS das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Zonamento, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1) O presente Capítulo procede à integração no PUENCS das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Zonamento, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2) As normas transpostas do PGRI, constantes do presente Capítulo, vigoram cumulativamente com as do PUENCS, prevalecendo as mais restritivas.
 
@@ -1064,7 +1066,7 @@ Adotam-se os parâmetros de dimensionamento de estacionamento constantes do RPDM
 
 ###### Artigo 46.º-A — Âmbito e Identificação
 
-1 - O presente Capítulo procede à integração no PUENCS das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Zonamento, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1 - O presente Capítulo procede à integração no PUENCS das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Zonamento, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2 - As normas transpostas do PGRI, constantes do presente Capítulo, vigoram cumulativamente com as do PUENCS, prevalecendo as mais restritivas.
 

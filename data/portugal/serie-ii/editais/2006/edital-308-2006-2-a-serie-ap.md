@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1776,7 +1778,7 @@ c) O catálogo em fichas informatizadas de tipo uniforme.
 
 2 - O Museu Marítimo de Ílhavo conta com quatro exposições permanentes, todas elas de temática marítima:
 
-a) Exposição Faina Maior/Cap. Francisco Marques, dedicada à pesca do bacalhau à linha com dóris;
+a) Exposição Faina Maior/Cap. [nome], dedicada à pesca do bacalhau à linha com dóris;
 
 b) Exposição da ria, dedicada às fainas agro-marítimas da ria de Aveiro;
 
@@ -1838,7 +1840,7 @@ De Julho a Setembro - das 10 às 19 horas.
 
 ###### Artigo 22.º — Espaços livres e espaços sujeitos a pagamento
 
-1 - No Museu, o acesso à Biblioteca, cafetaria, auditório e sala de exposições temporárias é livre, não estando por isso sujeito à aquisição de qualquer bilhete de ingresso. O acesso às salas de exposição permanente - Sala da Faina/Cap. Francisco Marques, Sala da Ria e Sala dos Mares - obriga ao pagamento de taxas, salvo as excepções previstas no presente Regulamento.
+1 - No Museu, o acesso à Biblioteca, cafetaria, auditório e sala de exposições temporárias é livre, não estando por isso sujeito à aquisição de qualquer bilhete de ingresso. O acesso às salas de exposição permanente - Sala da Faina/Cap. [nome], Sala da Ria e Sala dos Mares - obriga ao pagamento de taxas, salvo as excepções previstas no presente Regulamento.
 
 2 - No Navio-Museu Santo André, todo o acesso fica sujeito ao pagamento de taxas, salvas as excepções previstas no presente Regulamento.
 
@@ -1992,11 +1994,11 @@ O Centro de Documentação sobre a Pesca do Bacalhau (CDPB) tem a missão de pes
 
 Constituem fundos documentais do CDPB:
 
-a) O arquivo histórico da Comissão Reguladora do Comércio do Bacalhau (CRCB) (em depósito legal);
+a) O arquivo histórico da Comissão Reguladora do Comércio [nome] (CRCB) (em depósito legal);
 
 b) O fundo documental da Parceria Geral de Pescarias;
 
-c) O fundo documental do Estaleiro Manuel Maria Bolais Mónica;
+c) O fundo documental do Estaleiro [nome];
 
 d) O fundo documental da EPA - Empresa de Pesca de Aveiro;
 
@@ -2004,7 +2006,7 @@ e) O fundo documental da IAP - Indústria Aveirense de Pesca;
 
 f) O fundo documental da ADAPLA - Associação dos Armadores da Pesca Longínqua;
 
-g) O fundo documental da Empresa de Pesca Brites & Vaz, Lda.
+g) O fundo documental da Empresa de [nome] & Vaz, Lda.
 
 ###### Artigo 34.º — Utilizadores
 

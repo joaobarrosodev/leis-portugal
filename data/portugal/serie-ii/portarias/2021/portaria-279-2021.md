@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Em novembro de 2016, a Organização do Tratado Atlântico Norte (OTAN) estabeleceu a Operação Sea Guardian com o objetivo de contribuir para a promoção de um ambiente marítimo seguro e protegido na região do Mediterrâneo, através do reforço da consciência situacional marítima, da luta contra o terrorismo e da capacidade de segurança no mar Mediterrâneo.
 
-A operação Sea Guardian executa tarefas da Operação de Segurança Marítima (MSO) da OTAN, concorrendo também para a colaboração com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia EUNAVFORMED IRINI, além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
+A operação Sea Guardian executa tarefas da Operação de Segurança Marítima (MSO) da OTAN, concorrendo também para a colaboração com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia [nome], além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
 
 Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais para a manutenção da paz, prosseguindo assim na Operação Sea Guardian.
 
@@ -114,7 +116,7 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e nas alíneas f) e n) do
 
 1.º Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e a sustentar, como contributo de Portugal para a Operação da OTAN designada Sea Guardian, em 2021:
 
-a) Um submarino, com um efetivo de 33 militares, por um período de 67 dias (incluindo trânsitos), com possibilidade de emprego simultâneo na EUNAVFOR MED - Operação IRINI;
+a) Um submarino, com um efetivo de 33 militares, por um período de 67 dias (incluindo trânsitos), com possibilidade de emprego simultâneo na [nome] - Operação IRINI;
 
 b) Uma aeronave de patrulhamento marítimo P-3C e respetiva tripulação até 13 militares, para uma missão de oito horas de voo (8HV), de dois em dois meses até um ano.
 

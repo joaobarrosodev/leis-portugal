@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Portaria n.º 64/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR), conjugado com o n.º 3 do artigo 69.º e a alínea c) do n.º 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os cadetes da classe de fuzileiros em regime de contrato que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 18 de Novembro de 2005, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9600805, CAD FZ RC Pedro Chaves Martins Januário.
+[número], CAD FZ RC [nome].
 
-9600505, CAD FZ RC Cândido Alexandre dos Santos Henriques.
+[número], CAD FZ RC [nome].
 
-9601005, CAD FZ RC Nuno Miguel dos Anjos Fragoso.
+[número], CAD FZ RC [nome].
 
 20 de Dezembro de 2005. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

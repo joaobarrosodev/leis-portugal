@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3090698:por
 title: Despacho (extracto) n.º 15491/2009
 short_title: null
-summary: Posse do cargo de directora da Escola Secundária de Pedro Alexandrino - Maria do Rosário Ferreira
+summary: Posse do cargo de directora da Escola Secundária de Pedro Alexandrino - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 15491/2009
 
-Ao abrigo do despacho do Senhor Director Regional Adjunto de 18 de Maio de 2009, exarado na informação proposta n.º 895/EMPAAGGA, de 15 de Maio de 2009, declaro que tomou posse do cargo Directora da Escola Secundária de Pedro Alexandrino, a professora Maria Rosário Carvalho Pato Silva Ferreira, em reunião do Conselho Geral Transitório, no dia 27 de Maio de 2009, conforme previsto no n.º 1 do artigo 24.º do Decreto-Lei n.º. 75/2008, de 22 de Abril.
+Ao abrigo do despacho do Senhor Director Regional Adjunto de 18 de Maio de 2009, exarado na informação proposta n.º 895/EMPAAGGA, de 15 de Maio de 2009, declaro que tomou posse do cargo Directora da Escola Secundária de Pedro Alexandrino, a professora [nome], em reunião do Conselho Geral Transitório, no dia 27 de Maio de 2009, conforme previsto no n.º 1 do artigo 24.º do Decreto-Lei n.º. 75/2008, de 22 de Abril.
 
 2 de Julho de 2009. - O Presidente do Conselho Transitório, João Carlos Leal Calca.
 

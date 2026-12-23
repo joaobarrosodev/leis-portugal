@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 231/2006 - AP. - Por deliberação de 22 de Dezembro de 2005 do conselho de administração deste Hospital, foi autorizada a renovação do horário em regime de tempo acrescido, a partir de 1 de Janeiro de 2006 e por um período de seis meses, aos enfermeiros especialistas do serviço de obstetrícia abaixo indicados:
 
-Luís Filipe Moutinho Bento.
+[nome].
 
-Maria Clara dos Santos Leitão Antunes Batista.
+[nome].
 
-Maria Helena Mendes Ferreira Nunes Fradique.
+[nome].
 
-Maria da Luz Silva Batista.
+[nome].
 
-Maria Nazaré Belo Afonso.
+[nome].
 
-Rosa da Conceição Soares.
+[nome].
 
 28 de Dezembro de 2005. - A Vogal Executiva, Maria do Céu Madeira.

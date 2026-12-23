@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ Candidatura 2026-2027 - Pré-Requisitos
 | 7240 Escola Superior de Enfermagem de Coimbra da Universidade de Coimbra |  |  |
 | 7250 Escola Superior de Enfermagem de Lisboa da Universidade de Lisboa |  |  |
 | 7270 Escola Superior de Enfermagem do Porto da Universidade do Porto |  |  |
-| 4106 Escola Superior de Saúde Egas Moniz |  |  |
+| 4106 Escola Superior de Saúde [nome] |  |  |
 | 1320 Escola Superior de Saúde da Universidade da Madeira |  |  |
 | 7092 Escola Superior de Saúde da Universidade dos Açores - Angra do Heroísmo |  |  |
 | 7093 Escola Superior de Saúde da Universidade dos Açores - Ponta Delgada |  |  |
@@ -232,10 +234,10 @@ Candidatura 2026-2027 - Pré-Requisitos
 | 2218 Escola de Enfermagem de Lisboa da Universidade Católica Portuguesa |  |  |
 | 2219 Escola de Enfermagem do Porto da Universidade Católica Portuguesa |  |  |
 | 9085 Enfermagem Veterinária |  |  |
-| 4106 Escola Superior de Saúde Egas Moniz |  |  |
+| 4106 Escola Superior de Saúde [nome] |  |  |
 | 9504 Fisioterapia |  |  |
 | 4460 ISAVE - Instituto Superior de Saúde |  |  |
-| 4106 Escola Superior de Saúde Egas Moniz |  |  |
+| 4106 Escola Superior de Saúde [nome] |  |  |
 | 7035 Escola Superior de Saúde da Universidade do Algarve |  |  |
 | 4097 Escola Superior de Saúde de Santa Maria |  |  |
 | 9813 Medicina |  |  |
@@ -260,7 +262,7 @@ Candidatura 2026-2027 - Pré-Requisitos
 | 4260 Instituto Universitário Egas Moniz |  |  |
 | 4126 Escola Universitária Vasco da Gama |  |  |
 | 9791 Prótese Dentária |  |  |
-| 4106 Escola Superior de Saúde Egas Moniz |  |  |
+| 4106 Escola Superior de Saúde [nome] |  |  |
 | 9219 Psicologia |  |  |
 | 4260 Instituto Universitário Egas Moniz |  |  |
 | 9807 Tradução e Interpretação em Língua Gestual Portuguesa |  |  |
@@ -287,7 +289,7 @@ Candidatura 2026-2027 - Pré-Requisitos
 | 4096 Enfermagem S. Francisco das Misericórdias |  |  |
 | 4098 Enfermagem de São José de Cluny |  |  |
 | 4590 Saúde Atlântica (a) |  |  |
-| 7020 Saúde Dr. Lopes Dias do I. P. de Castelo Branco |  |  |
+| 7020 Saúde Dr. [nome] de Castelo Branco |  |  |
 | 4089 Saúde Norte da Cruz Vermelha Portuguesa |  |  |
 | 4105 Saúde do Alcoitão (a) |  |  |
 | 4091 Saúde da Cruz Vermelha Portuguesa - Lisboa (b) |  |  |
@@ -319,7 +321,7 @@ Candidatura 2026-2027 - Pré-Requisitos
 |  |  |  |
 | 9652 Comunicação e Relações Públicas0150 Faculdade de Ciências Sociais e Humanas da Universidade dos Açores |  |  |
 |  |  |  |
-| 9563 Desporto3081 Escola Superior de Educação e Comunicação da Universidade do Algarve3022 Escola Superior de Educação do I. P. de Beja3125 Escola Superior de Biociências de Elvas do I. P. de Portalegre3036 Escola Superior de Desporto, Bem-Estar e Sistemas Biomédicos do I. P. Cávado e do Ave |  |  |
+| 9563 Desporto3081 Escola Superior de Educação e Comunicação da Universidade do Algarve3022 Escola Superior de Educação do I. P. de Beja3125 Escola Superior de Biociências de Elvas do I. P. de Portalegre3036 Escola Superior de Desporto, Bem-Estar e Sistemas [nome] |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -813,7 +815,7 @@ Execução conforme regulamento técnico.
 
 V.3.I - Descrição detalhada dos testes de Atletismo/Aptidão Física
 
-Todas as provas abaixo descritas serão realizadas com base no protocolo de testes de aptidão física do Brockport Physical Fitness Test Manual - A Health -Related Assessment For Youngsters With Disabilities (Winnick & Short, 2014).
+Todas as provas abaixo descritas serão realizadas com base no protocolo de testes de aptidão física do Brockport Physical Fitness Test Manual - A Health -[nome] (Winnick & Short, 2014).
 
 a) Capacidade Aeróbia
 
@@ -849,7 +851,7 @@ Tabela 1 - Valores mínimos para a realização com êxito das provas de atletis
 | Dinamometría (Kg) | - | - | > 49 | > 29 | > 49 | > 29 | > 49 | > 29 | > 49 | > 29 |
 | Senta e alcança | 20 cm | 30 cm | - | - | - | - | 20 cm | 30 cm | 20 cm | 30 cm |
 
-Adaptado de: Brockport Physical Fitness Test Manual -A Health-Related Assessment For Youngsters With Disabilities (Winnick & Short, 2014)
+Adaptado de: Brockport Physical Fitness Test Manual -A [nome] (Winnick & Short, 2014)
 
 ## ANEXO X — Candidatura ao Ensino Superior
 

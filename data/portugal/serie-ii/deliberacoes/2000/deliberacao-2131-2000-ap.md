@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2131/2000 - AP. - Por deliberação do conselho de administração de 15 de Setembro de 2000:
 
-Celebrado contrato de trabalho a termo certo com Paula Cristina Martins de Oliveira, para exercer funções correspondentes a auxiliar de acção médica, em regime de substituição, nos termos do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com início em 13 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+Celebrado contrato de trabalho a termo certo com [nome], para exercer funções correspondentes a auxiliar de acção médica, em regime de substituição, nos termos do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com início em 13 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Novembro de 2000. - A Administradora-Delegada, Maria Regina Vieira.

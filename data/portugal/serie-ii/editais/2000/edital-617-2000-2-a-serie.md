@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor João Alberto Sousa Andrade, professor catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor José da Silva Costa, professor catedrático da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Porto.
 
-Doutor Diogo Homem de Lucena, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutora Maria Margarida Santos Proença de Almeida, professora catedrática da Faculdade de Economia da Universidade do Minho.
+Doutora [nome], professora catedrática da Faculdade de Economia da Universidade do Minho.
 
-Doutor Eduardo de Sousa Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor António Francisco Espinho Romão, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Américo Henrique Rodrigues Ramos dos Santos, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Adelino Augusto Torres Guimarães, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Manuel Victor Moreira Martins, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João Martins Ferreira do Amaral, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Azevedo Henriques dos Santos, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Manuel Brandão Vasconcelos Alves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor José Luís Miranda Cardoso, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

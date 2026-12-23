@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Nos termos das competências que me foram delegadas na qualidade de presidente do conselho directivo da ESTeSL pelo presidente do IPL através dos seus despachos n.os 17 255/2006, publicado no Diário da República, 2.ª série, n.º 164, de 25 de Agosto de 2006, e 3367/2005, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2005, com expressa remissão para o artigo 36.º, n.º 2, do Código do Procedimento Administrativo, subdelego:
 
-1 - No actual vice-presidente do conselho directivo, Prof. Doutor Paulo Jorge Leitão Pessoa Guerreiro, as competências para:
+1 - No actual vice-presidente do conselho directivo, Prof. [nome], as competências para:
 
 1.1 - Autorizar os pedidos de abono de vencimento de exercício e o respectivo processamento nos termos da lei;
 
@@ -167,7 +169,7 @@ Gabinete de Logística;
 
 1.5 - Autorizar a realização das despesas com a locação e aquisição de bens e serviços até ao montante de Euro 100 000, no âmbito das competências que lhe estão legalmente cometidas.
 
-2 - No vice-presidente, professor-coordenador João Carlos Gomes Lobato, as competências para:
+2 - No vice-presidente, professor-coordenador [nome], as competências para:
 
 2.1 - Promover o desenvolvimento das actividades científicas e pedagógicas da ESTeSL - alínea a) do artigo 26.º dos Estatutos;
 
@@ -193,7 +195,7 @@ Investigação;
 
 2.5 - Autorizar a utilização de viatura própria nas deslocações em serviço que decorram em território nacional, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 50/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1978-447101), de 28 de Março, assim como o pagamento dos respectivos abonos, antecipados ou não, que forem devidos.
 
-3 - No vice-presidente do conselho directivo, Prof. Doutor Paulo Jorge Leitão Pessoa Guerreiro, as competências para:
+3 - No vice-presidente do conselho directivo, Prof. [nome], as competências para:
 
 3.1 - Homologar os mapas de distribuição de serviço docente - alínea i) do artigo 26.º dos Estatutos;
 
@@ -231,7 +233,7 @@ Gabinete de Apoio Técnico e de Secretariado aos Órgãos;
 
 3.11 - Autorizar a utilização de viatura própria nas deslocações em serviço que decorram em território nacional nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 50/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1978-447101), de 28 de Março, assim como o pagamento dos respectivos abonos, antecipados ou não, que forem devidos.
 
-4 - Na secretária da Escola, Dr.ª Maria Manuela Madureira, sem prejuízo das competências próprias estabelecidas no n.º 3 do artigo 2.º do [Decreto-Lei n.º 129/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1997-347306), de 24 de Maio, com referência ao artigo 34.º da [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, as competências para:
+4 - Na secretária da Escola, Dr.ª [nome], sem prejuízo das competências próprias estabelecidas no n.º 3 do artigo 2.º do [Decreto-Lei n.º 129/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1997-347306), de 24 de Maio, com referência ao artigo 34.º da [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, as competências para:
 
 4.1 - Propor a contratação de pessoal não docente;
 
@@ -259,10 +261,10 @@ Considerando que os artigos 28.º, n.º 1, alínea d), e 40.º da [Lei n.º 54/9
 
 O conselho administrativo delega:
 
-1 - No vice-presidente do conselho directivo, professor-coordenador Paulo Jorge Leitão Pessoa Guerreiro, a competência para a verificação da regularidade das despesas autorizadas pelo conselho directivo e para autorização do seu pagamento.
+1 - No vice-presidente do conselho directivo, professor-coordenador [nome], a competência para a verificação da regularidade das despesas autorizadas pelo conselho directivo e para autorização do seu pagamento.
 
-2 - Na secretária, Dr.ª Maria Manuela Madureira, a competência para autorizar a realização de despesas e o respectivo pagamento por conta do fundo de maneio, de acordo com a lei.
+2 - Na secretária, Dr.ª [nome], a competência para autorizar a realização de despesas e o respectivo pagamento por conta do fundo de maneio, de acordo com a lei.
 
-3 - Na responsável pela Divisão de Gestão Financeira, Maria Zélia Moutinho Mendes Santos, a competência para assumir as funções de supervisor do home banking, introduzindo no sistema informático, em representação da Escola, as pessoas designadas por operadores e autorizar estes a efectuar apenas as seguintes operações e outros actos materiais: carregamento de dados, impressão de extractos e verificação de rejeitados ou dependentes.
+3 - Na responsável pela Divisão de Gestão Financeira, [nome], a competência para assumir as funções de supervisor do home banking, introduzindo no sistema informático, em representação da Escola, as pessoas designadas por operadores e autorizar estes a efectuar apenas as seguintes operações e outros actos materiais: carregamento de dados, impressão de extractos e verificação de rejeitados ou dependentes.
 
 21 de Maio de 2007. - O Presidente do Conselho Directivo, Manuel de Almeida Correia.

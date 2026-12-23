@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Declaração de Retificação n.º 448/2023
 
-Autorização de condução de veículos do Município pela trabalhadora Beatriz Garcia
+Autorização de condução de veículos do Município pela trabalhadora [nome]
 
 Para os devidos efeitos se torna público que o [Aviso n.º 7071/2023](https://diariodarepublica.pt/dr/detalhe/aviso/7071-2023-211443219), publicado no Diário da República, 2.ª série, n.º 68, de 5 de abril de 2023, foi publicado com inexatidão, que assim se retifica:
 
 Onde se lê:
 
-«Beatriz Maria Ventura Garcia»
+«[nome]»
 
 deve ler-se:
 
-«Beatriz Maria Ventura Gouveia»
+«[nome]»
 
 25 de maio de 2023. - O Presidente do Município, Pedro Miguel César Ribeiro.
 

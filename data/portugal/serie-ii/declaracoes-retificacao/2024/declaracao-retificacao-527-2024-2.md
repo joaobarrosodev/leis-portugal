@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 10374/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/10374-2024-864846483), no Diário da República, 2.ª série, n.º 94, de 15 de maio de 2024, retifica-se que onde se lê:
 
-"Por meu despacho datado de 01 de janeiro de 2024 se procedeu à mobilidade intercarreiras de Ana Margarida Valente Lajas de Assistente Operacional para a Carreira de Assistente Técnico, com efeitos a 01 de janeiro de 2024."
+"Por meu despacho datado de 01 de janeiro de 2024 se procedeu à mobilidade intercarreiras de [nome] de Assistente Operacional para a Carreira de Assistente Técnico, com efeitos a 01 de janeiro de 2024."
 
 deve ler-se:
 
-"Por meu despacho datado de 1 de janeiro de 2024 se procedeu à mobilidade intercarreiras de Ana Maria Valente Lajas de assistente operacional para a carreira de assistente técnico, com efeitos a 1 de janeiro de 2024."
+"Por meu despacho datado de 1 de janeiro de 2024 se procedeu à mobilidade intercarreiras de [nome] de assistente operacional para a carreira de assistente técnico, com efeitos a 1 de janeiro de 2024."
 
 17 de maio de 2024. - O Presidente da Câmara, Dr. João Carlos Ferreira Valério.
 

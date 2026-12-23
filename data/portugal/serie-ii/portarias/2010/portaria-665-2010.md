@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:979880:por
 title: Portaria n.º 665/2010
 short_title: null
-summary: Concessão de medalha à subtenente Fátima Loureiro
+summary: Concessão de medalha à subtenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 665/2010
 
-Louvo a subtenente TSN RC, NII 9103406, Fátima Alexandra Castro Loureiro, pela forma muito empenhada e competente como, durante cerca de dois anos, vem exercendo as funções de ajudante de ordens do director do Instituto de Estudos Superiores Militares (IESM).
+Louvo a subtenente TSN RC, NII [número], [nome], pela forma muito empenhada e competente como, durante cerca de dois anos, vem exercendo as funções de ajudante de ordens do director do Instituto de Estudos Superiores Militares (IESM).
 
-Perfeitamente integrada nos valores culturais da organização militar, a sua acção foi determinante no melhoramento do funcionamento e estruturação do gabinete do director, designadamente através da adequada organização do arquivo e da utilização de uma aplicação informática para processamento da correspondência, de que a subtenente Fátima Loureiro foi pioneira e entusiasta, contribuindo muito significativamente para a sua efectiva implementação. Desenvolveu ainda uma base de dados parametrizada para efeitos de protocolo e distribuição de informação e correspondência tendo tido uma actuação relevante nos diversos eventos envolvendo questões de protocolo.
+Perfeitamente integrada nos valores culturais da organização militar, a sua acção foi determinante no melhoramento do funcionamento e estruturação do gabinete do director, designadamente através da adequada organização do arquivo e da utilização de uma aplicação informática para processamento da correspondência, de que a subtenente [nome] foi pioneira e entusiasta, contribuindo muito significativamente para a sua efectiva implementação. Desenvolveu ainda uma base de dados parametrizada para efeitos de protocolo e distribuição de informação e correspondência tendo tido uma actuação relevante nos diversos eventos envolvendo questões de protocolo.
 
 Executou e coordenou tarefas de secretariado, ao mesmo tempo que a sua atitude e polivalência lhe permitiram exercer algumas das funções equivalentes às de chefe de gabinete, enquanto este não foi nomeado. No âmbito externo, relacionou-se com os seus pares em outros organismos de uma forma muito eficiente e contributiva de uma excelente imagem do Instituto.
 
-Licenciada em Comunicação Empresarial, a subtenente Loureiro utilizou com eficácia os conhecimentos que decorrem da sua formação profissional, tornando-se numa conselheira indispensável na área das relações públicas, desenvolvendo, ainda e por sua iniciativa, uma página de divulgação das actividades mensais do IESM, a IESM@news, que tem causado uma receptividade muito favorável aos diversos leitores.
+Licenciada em Comunicação Empresarial, a subtenente [nome] utilizou com eficácia os conhecimentos que decorrem da sua formação profissional, tornando-se numa conselheira indispensável na área das relações públicas, desenvolvendo, ainda e por sua iniciativa, uma página de divulgação das actividades mensais do IESM, a IESM@news, que tem causado uma receptividade muito favorável aos diversos leitores.
 
 De fino trato, disciplinada, com gosto por assumir responsabilidades e desbravar novos caminhos, nunca regateando esforços, manifestou-se extremamente cuidadosa e empenhada com os assuntos de serviço, conquistando muito naturalmente a confiança dos subdirectores, do chefe de serviços de apoio e de outros colaboradores, que passaram a ter disponível informação sobre o processamento dos diversos assuntos, com evidentes vantagens para o serviço.
 
-Pelas excelentes qualidades técnico-profissionais e pessoais evidenciadas e a sua extraordinária dedicação ao serviço, a subtenente Fátima Alexandra Castro Loureiro é digna de destaque e os serviços de elevado mérito por si prestados considerados como tendo contribuído significativamente para a eficiência, prestígio e cumprimentos da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Pelas excelentes qualidades técnico-profissionais e pessoais evidenciadas e a sua extraordinária dedicação ao serviço, a subtenente [nome] é digna de destaque e os serviços de elevado mérito por si prestados considerados como tendo contribuído significativamente para a eficiência, prestígio e cumprimentos da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
 Assim:
 
-Nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e do disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 3.ª classe, à subtenente TSN RC Fátima Alexandra Castro Loureiro.
+Nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e do disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 3.ª classe, à subtenente TSN RC [nome].
 
 24 de Agosto de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

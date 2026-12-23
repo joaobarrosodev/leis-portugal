@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Edital n.º 83/2000 (2.ª série) - AP
 
-Edital n.º 83/2000 (2.ª série) - AP. - Engenheiro António Gonçalves Bragança Fernandes, vice-presidente da Câmara Muncipal da Maia:
+Edital n.º 83/2000 (2.ª série) - AP. - Engenheiro [nome], vice-presidente da Câmara Muncipal da Maia:
 
 Torna público o Regulamento Municipal de Publicidade para o Concelho da Maia, aprovado na reunião ordinária desta Câmara Municipal realizada no dia 25 de Novembro de 1999 e homologado pela Assembleia Municipal na sua 2.ª reunião da 5.ª sessão ordinária que teve lugar no dia 6 de Janeiro do corrente ano, após ter sido previamente publicitado a inquérito público durante 30 dias através do edital publicado no Diário da República, 2.ª série, n.º 221/99, apêndice n.º 123, de 21 de Setembro do mesmo ano de 1999, não tendo sido deduzido contra o mesmo qualquer reclamação ou pedido de informação.
 

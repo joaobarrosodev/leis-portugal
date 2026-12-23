@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Cláusula 1.ª
 
 Âmbito da aplicação
 
-1 - O presente Acordo Coletivo de Entidade Empregadora Pública, adiante designado por ACEEP, obriga, por um lado, o Município de Vila Viçosa adiante designado por Entidade Empregadora Pública (EEP), representado pelo Presidente da Câmara Municipal, Manuel João Fontainhas Condenado e por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP, representado pelos mandatados para o efeito, Vítor Manuel Carrasco e José Manuel Batista Leitão no momento do início de vigência do presente ACEEP.
+1 - O presente Acordo Coletivo de Entidade Empregadora Pública, adiante designado por ACEEP, obriga, por um lado, o Município de Vila Viçosa adiante designado por Entidade Empregadora Pública (EEP), representado pelo Presidente da Câmara Municipal, Manuel João Fontainhas Condenado e por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP, representado pelos mandatados para o efeito, [nome] no momento do início de vigência do presente ACEEP.
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º do n.º 2 do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculado, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -326,9 +328,9 @@ Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por:
 
-Vítor Manuel Carrasco, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-José Manuel Batista Leitão, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 27 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 338/2015, a fls. 79 do livro n.º 1.
 

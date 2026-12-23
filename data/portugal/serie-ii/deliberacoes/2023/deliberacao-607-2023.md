@@ -4,7 +4,7 @@ id: pt:dre:214476419:por
 title: Deliberação n.º 607/2023
 short_title: null
 summary: Designação, em regime de substituição, para exercer o cargo de direção intermédia de 1.º grau correspondente a diretora
-  do Departamento de Apoio às Instituições, da doutorada Vanessa de Jesus Sergeira
+  do Departamento de Apoio às Instituições, da doutorada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,40 +89,12 @@ validation:
 
 # Deliberação n.º 607/2023
 
-Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 1 do artigo 27.º, que os cargos dirigentes podem ser exercidos em regime de substituição, em caso de vacatura do lugar, deliberou o Conselho Diretivo em reunião de 27 de abril de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 1.º grau correspondente a Diretora do Departamento de Apoio às Instituições, com efeitos a 1 de maio de 2023, a doutorada Vanessa de Jesus Sergeira, que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
+Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 1 do artigo 27.º, que os cargos dirigentes podem ser exercidos em regime de substituição, em caso de vacatura do lugar, deliberou o Conselho Diretivo em reunião de 27 de abril de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 1.º grau correspondente a Diretora do Departamento de Apoio às Instituições, com efeitos a 1 de maio de 2023, a doutorada [nome], que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
 
 19 de maio de 2023. - O Vogal do Conselho Diretivo, António Bob Santos.
 
 Nota Curricular
 
-1 - Elementos de Identificação
-
-Nome: Vanessa de Jesus Sergeira
-
-Data de Nascimento: [data]
-
-2 - Formação Académica
-
-Doutoramento em Políticas Públicas, Instituto Universitário de Lisboa - ISCTE-IUL, 2022;
-
-Mestrado em Biotecnologia, Universidade Nova de Lisboa, 2009;
-
-Licenciatura em Engenharia Química e Bioquímica, Instituto Politécnico de Tomar, 2007, tendo frequentado a Universitá degli Studi della Basilicata (Itália) ao abrigo do Programa Europeu Sócrates-Erasmus.
-
-3 - Experiência Profissional
-
-De junho de 2012 à presente data, primeiramente como bolseira e desde dezembro de 2018 como Técnica Superior na área de Gestão de Ciência e Tecnologia, desempenhando funções no âmbito de vários instrumentos de financiamento da Fundação para a Ciência e a Tecnologia, I. P.;
-
-Entre dezembro de 2011 e abril de 2012, Engenheira Química na Luxobril, Química de Manutenção Industrial, Lda., com funções de planeamento, coordenação, controlo de qualidade, gestão de reclamações, investigação e desenvolvimento de produto;
-
-Entre abril de 2011 e novembro de 2011, Engenheira Química na Valente & Ribeiro, Lda., com funções de planeamento, coordenação, controlo de qualidade, gestão de reclamações, investigação e desenvolvimento de produto;
-
-Entre dezembro de 2009 e abril de 2011, Engenheira Química na Diversey Inc. (antiga Johnson Diversey Portugal S. A.), com funções de Regulatory Affairs and Technical Specialist;
-
-Entre outubro de 2008 e setembro de 2009, estudante de mestrado no Laboratório de Farmacocinética e Análise Biofarmacêutica do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa, com funções de investigação;
-
-Entre julho de 2008 e setembro de 2008, estágio IAESTE-International Association for the Exchange of Students for Technical Experience na Univerity of Applied Sciences of Emden, Germany, com funções de investigação.
-
-No âmbito das funções exercidas na Fundação para a Ciência e a Tecnologia, I. P., ao longo de 11 anos de experiência profissional na área de gestão de Ciência e Tecnologia, desenvolveu sólidos conhecimentos ao nível do planeamento, gestão e acompanhamento dos vários instrumentos de financiamento da Fundação para a Ciência e a Tecnologia, I. P., em todos os domínios científicos e tecnológicos, nomeadamente nos Projetos de I&D, Investigador FCT, Programas Doutorais, Bolsas de Doutoramento e Pós-Doutoramento, Unidades de I&D, Estímulo ao Emprego Científico, entre outros, com particular incidência no lançamento dos concursos públicos; verificação do cumprimento dos requisitos de admissibilidade das candidaturas; constituição e acompanhamento dos painéis de avaliação de candidaturas; análise de audiências prévias; análise de reclamações e avaliação dos relatórios científicos finais.
+[…]
 
 316489977

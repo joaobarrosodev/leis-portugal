@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,7 +272,7 @@ m) Do Largo do Rossio até a confluência da Rua de Treixedo/Avenida do Dr. Sá 
 
 n) Rua de Nossa Senhora da Ascensão;
 
-o) Rua do Casal, troço entre as Ruas de Lauro Gonçalves e Humberto Delgado, sentido nascente/poente;
+o) Rua do Casal, troço entre as Ruas de [nome], sentido nascente/poente;
 
 p) Na Avenida do Dr. Sá Carneiro, a veículos pesados, no troço da bifurcação sul do parque de estacionamento (frente ao quartel dos Bombeiros) e o Largo do Município;
 
@@ -296,7 +298,7 @@ a) Na estrada Vila Dianteira/Guarita, em ambos os sentidos, a veículos de tonel
 
 6) Freguesia de Treixedo:
 
-a) Na variante que une a Rua da Corredora à Rua do Outeiro de Cima, em Treixedo, junto à casa de António Dias, no sentido descendente;
+a) Na variante que une a Rua da Corredora à Rua do Outeiro de Cima, em Treixedo, junto à casa de [nome], no sentido descendente;
 
 b) Idem na Rua do Outeiro de Baixo, sentido descendente;
 
@@ -314,7 +316,7 @@ Sem prejuízo do disposto nos artigos 29.º, 30.º, 31.º e 32.º do Código da 
 
 1) Das vias que atravessam mais do que os limites de uma freguesia:
 
-a) Na EM 629, em toda a sua extensão, desde a rotunda da GNR, ao limite do concelho (Santa Comba Dão-Couto do Mosteiro-São Joaninho);
+a) Na EM 629, em toda a sua extensão, desde a rotunda da GNR, ao limite do concelho (Santa Comba Dão-[nome]);
 
 b) Na EN2 e suas variantes, desde o seu início no Chamadouro até à ponte sobre o rio Dão/IP3 dentro e fora das localidades (Chamadouro, Lameiras, Rojão Grande e Vimieiro);
 
@@ -332,9 +334,9 @@ h) Idem das Lameiras (bombas gasolina) à rotunda do Coreto em Pinheiro de Àzer
 
 i) Na estrada de acesso Treixedo/Nagosela, desde o cruzamento de Treixedo na EN2, até ao Largo do Milénio em Nagosela e deste ao limite do concelho;
 
-j) Na EM de acesso Rojão Grande-Póvoa dos Mosqueiros-São João de Areias;
+j) Na EM de acesso [nome];
 
-k) Na EM de Pinheirinho ao cruzamento na Póvoa dos Mosqueiros, com a EM Rojão Grande-Póvoa;
+k) Na EM de Pinheirinho ao cruzamento na Póvoa dos Mosqueiros, com a EM Rojão [nome];
 
 l) Pretendam entrar na estrada de Treixedo-Granjal-Santa Comba Dão (trajecto, Treixedo-capela do Granjal - variante à esquerda - e sua continuação até ao nó do IP3 em Santa Comba Dão).
 
@@ -354,7 +356,7 @@ f) Idem na Rua de Amaro da Costa;
 
 g) Pretendam entrar na Estrada das Fontaínhas, desde o cruzamento da EN234 (B. S. Domingos) ao Largo da Capela das Fontaínhas;
 
-h) Pretendam entrar nos troços das Ruas de 15 de Agosto, Dr. Estêvão de Faria e sua continuação até à estrada de ligação do B. S. Domingos-Fontaínhas;
+h) Pretendam entrar nos troços das Ruas de 15 de Agosto, Dr. [nome] e sua continuação até à estrada de ligação do B. S. Domingos-Fontaínhas;
 
 i) Pretendam entrar na Rua de Alexandre Herculano;
 
@@ -372,13 +374,13 @@ o) Pretendam entrar na Rua Principal do Coval.
 
 3) Freguesia do Couto do Mosteiro:
 
-a) Pretendam entrar na EM1561, em toda a sua extensão desde a EM629 (Avenida de César Anjo/Avenida de N. Sr.ª Fátima) em Vila de Barba até à EN2 na Cruz da Pedrosa;
+a) Pretendam entrar na EM1561, em toda a sua extensão desde a EM629 (Avenida de César Anjo/Avenida de N. Sr.ª [nome]) em Vila de Barba até à EN2 na [nome];
 
 b) Pretendam entrar na estrada de ligação da EM629 (Igreja do Couto) à EM1561 no Pregoínho;
 
 c) Pretendam entrar na Estrada de Tanque dos Mortos à EM1561, frente ao cemitério, no Pregoínho;
 
-d) Pretendam entrar na estrada Vila de Barba-Casal Vidona, desde a Bloqueira de Salgueiral, em Vila de Barba ao cruzamento de Casal Vidona/Casal Maria/EN2;
+d) Pretendam entrar na estrada Vila de Barba-Casal [nome], desde a Bloqueira de Salgueiral, em Vila de Barba ao cruzamento de [nome]/[nome]/EN2;
 
 e) Pretendam entrar na Estrada de Casal Vidona/Casal de Maria, desde a EN2 (Telheiro) até à EM629, em Casal de Maria, (cruzamento do Largo da Feira);
 
@@ -416,11 +418,11 @@ g) Os veículos que saindo de qualquer zona do terrado da feira de Óvoa, preten
 
 6) Freguesia de Pinheiro de Àzere:
 
-a) Pretendam entrar na Avenida do Marechal Carmona e sua continuação pelas Ruas do Prof. Oliveira e Costa/António Pinto/até ao cruzamento com a Avenida do Dr. António de Oliveira Salazar;
+a) Pretendam entrar na Avenida do Marechal Carmona e sua continuação pelas Ruas do Prof. Oliveira e Costa/[nome]/até ao cruzamento com a Avenida do Dr. António de Oliveira Salazar;
 
 b) Pretendam entrar na Estrada da Nossa Senhora da Ribeira, desde o seu início no Largo da Portela, até à capela da Senhora da Ribeira;
 
-c) Pretendam entrar na estrada de Pinheiro de Àzere-Rojão Pequeno, nos troços/rotunda do Largo de António Viegas e Costa à rotunda de ligação Pinheirinho-Àzere/e desta a Pinheirinho, Rojão Pequeno, até ao cruzamento com a estrada (Venda do Sebo-Pinheiro de Àzere);
+c) Pretendam entrar na estrada de [nome], nos troços/rotunda do Largo de António Viegas e Costa à rotunda de ligação Pinheirinho-Àzere/e desta a Pinheirinho, Rojão Pequeno, até ao cruzamento com a estrada (Venda do [nome]);
 
 7) Freguesia de São Joaninho:
 
@@ -452,7 +454,7 @@ a) No Rojão Grande pretendam entrar na estrada interior de ligação do cruzame
 
 b) Pretendam entrar na estrada CM1567 de ligação da EN234 no Rojão Grande (cemitério) até ao cruzamento com a ex. EN2, localizada no alçado poente do edifício da ex. fornecedora farinhas;
 
-c) Pretendam entrar na estrada CM 1565 Vimieiro-Vale Vilão, desde o seu início (CM1567) até ao seu término;
+c) Pretendam entrar na estrada CM 1565 [nome], desde o seu início (CM1567) até ao seu término;
 
 d) Pretendam entrar na Estrada Vimieiro-Quinta do Seixal desde o cruzamento com o CM1567 no Vimieiro até ao seu término;
 

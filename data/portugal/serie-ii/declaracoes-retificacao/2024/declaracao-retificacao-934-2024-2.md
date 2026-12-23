@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,31 +86,31 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 12279/2024, publicado no Diário da República, 2.ª série, n.º 202, de 17 de outubro de 2024, retifica-se que onde se lê:
 
-"Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no n.º 3 do artigo 166.º do Regulamento da Escola Naval, aprovado pela Portaria n.º 21/2014, de 31 de janeiro, graduar no posto de guarda-marinha, os aspirantes do Curso ‘Fernão de Magalhães’, da classe de Médicos Navais:
+"Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no n.º 3 do artigo 166.º do Regulamento da Escola Naval, aprovado pela Portaria n.º 21/2014, de 31 de janeiro, graduar no posto de guarda-marinha, os aspirantes do Curso ‘[nome]’, da classe de Médicos Navais:
 
-20119 Ivan Martins
+[número] [nome]
 
-20519 João Alexandre Costa e Silva
+[número] [nome]
 
-20619 Vicente Rocha Lé Moura
+[número] [nome]
 
-20719 Mariana Inês Araújo Ferreira
+[número] [nome]
 
-20819 Pedro Miguel Nicau Martins."
+[número] [nome]."
 
 deve ler-se:
 
-"Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no n.º 3 do artigo 166.º do Regulamento da Escola Naval, aprovado pela Portaria n.º 21/2014, de 31 de janeiro, graduar no posto de guarda-marinha, os aspirantes do Curso ‘Fernão de Magalhães’, da classe de Médicos Navais:
+"Manda o Almirante Chefe do Estado-Maior da Armada, pelo disposto no n.º 3 do artigo 166.º do Regulamento da Escola Naval, aprovado pela Portaria n.º 21/2014, de 31 de janeiro, graduar no posto de guarda-marinha, os aspirantes do Curso ‘[nome]’, da classe de Médicos Navais:
 
-20819 Pedro Miguel Nicau Martins
+[número] [nome]
 
-20719 Mariana Inês Araújo Ferreira
+[número] [nome]
 
-20519 João Alexandre Costa e Silva
+[número] [nome]
 
-20119 Ivan Martins
+[número] [nome]
 
-20619 Vicente Rocha Lé Moura."
+[número] [nome]."
 
 25 de outubro de 2024. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

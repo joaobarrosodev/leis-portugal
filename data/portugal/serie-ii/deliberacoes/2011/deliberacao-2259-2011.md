@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2588485:por
 title: Deliberação n.º 2259/2011
 short_title: null
-summary: Subdelegação de competências no presidente do conselho administrativo da ESTGV engenheiro Paulo Miguel Ferreira de
-  Castro Mendes
+summary: Subdelegação de competências no presidente do conselho administrativo da ESTGV engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 2259/2011
 
-Ao abrigo da deliberação n.º 2179/2011, de 18 de Outubro, do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 222, de 18 de Novembro, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 21 de Novembro, subdelegar no seu Presidente Sr. Eng. Paulo Miguel Ferreira de Castro Mendes a autorização de despesas relativas à locação e aquisição de bens e serviços até 5 000 (euro).
+Ao abrigo da deliberação n.º 2179/2011, de 18 de Outubro, do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 222, de 18 de Novembro, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 21 de Novembro, subdelegar no seu Presidente Sr. Eng. [nome] a autorização de despesas relativas à locação e aquisição de bens e serviços até 5 000 (euro).
 
 Consideram-se ratificados todos os actos praticados pelo Presidente do Conselho Administrativo desde 21 de Novembro, no âmbito dos poderes ora subdelegados.
 

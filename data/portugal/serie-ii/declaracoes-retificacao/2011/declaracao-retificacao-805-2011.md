@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração de rectificação n.º 805/2011
 
-Tendo sido publicada com inexactidão a deliberação n.º 1093/2011, publicada na 2.ª série do Diário da República, de 2 de Maio de 2011, que procede à abertura de procedimento concursal para o provimento do cargo de direcção intermédia de 1.º grau, de direcção do centro de educação e desenvolvimento (CED) de D. Maria Pia, procede-se agora à sua rectificação.
+Tendo sido publicada com inexactidão a deliberação n.º 1093/2011, publicada na 2.ª série do Diário da República, de 2 de Maio de 2011, que procede à abertura de procedimento concursal para o provimento do cargo de direcção intermédia de 1.º grau, de direcção do centro de educação e desenvolvimento (CED) de [nome], procede-se agora à sua rectificação.
 
-Assim, no n.º 2 da referida deliberação, onde se lê «A área de actuação do cargo a prover é a prevista nos Estatutos da Casa Pia de Lisboa, IP, aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro, para o CED Pina Manique, classificado como CED tipo 2» deve ler-se «A área de actuação do cargo a prover é a prevista nos estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A/2007, de 31 de Dezembro, para o CED D. Maria Pia, classificado como CED tipo 2».
+Assim, no n.º 2 da referida deliberação, onde se lê «A área de actuação do cargo a prover é a prevista nos Estatutos da Casa Pia de Lisboa, IP, aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro, para o [nome], classificado como CED tipo 2» deve ler-se «A área de actuação do cargo a prover é a prevista nos estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A/2007, de 31 de Dezembro, para o [nome], classificado como CED tipo 2».
 
 2 de Maio de 2011. - O Director de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

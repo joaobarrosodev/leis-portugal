@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Deliberação n.º 392/2001. - Sob proposta do Departamento de Estudos Anglísti
 
 Preâmbulo
 
-Considerando que já existem inúmeros licenciados em cursos de Línguas e Literaturas Modernas ministrados na Região Autónoma da Madeira, iniciados há cerca de 20 anos no Centro de Apoio e continuados na Universidade da Madeira, cursos (variantes de I/A, I/F, I/P e LL-Anglo-Germanísticos) que incluem nos seus planos de estudos as disciplinas de Cultura e Literatura Inglesas e Norte-Americanas, achamos que chegou o momento de facultar a esses licenciados, entre outros, a oportunidade de fazerem um mestrado na Universidade da Madeira nas áreas de especialização de Cultura e Literatura Inglesas e Norte-Americanas. O mestrado aqui proposto tem por objectivo central dotar os mestrandos de um aparelho teórico-crítico, incentivando o rigor conceptual e terminológico, e desenvolver a capacidade de leitura de texto, bem como o aprofundamento de temas culturais (históricos, políticos, sociais e religiosos), nomeadamente prevendo um estudo apurado das muitas relações sócio-culturais que há séculos existem entre a Madeira e os súbditos britânicos.
+Considerando que já existem inúmeros licenciados em cursos de Línguas e Literaturas Modernas ministrados na Região Autónoma da Madeira, iniciados há cerca de 20 anos no Centro de Apoio e continuados na Universidade da Madeira, cursos (variantes de I/A, I/F, I/P e LL-Anglo-Germanísticos) que incluem nos seus planos de estudos as disciplinas de Cultura e Literatura [nome], achamos que chegou o momento de facultar a esses licenciados, entre outros, a oportunidade de fazerem um mestrado na Universidade da Madeira nas áreas de especialização de Cultura e Literatura [nome]. O mestrado aqui proposto tem por objectivo central dotar os mestrandos de um aparelho teórico-crítico, incentivando o rigor conceptual e terminológico, e desenvolver a capacidade de leitura de texto, bem como o aprofundamento de temas culturais (históricos, políticos, sociais e religiosos), nomeadamente prevendo um estudo apurado das muitas relações sócio-culturais que há séculos existem entre a Madeira e os súbditos britânicos.
 
 Regulamento
 

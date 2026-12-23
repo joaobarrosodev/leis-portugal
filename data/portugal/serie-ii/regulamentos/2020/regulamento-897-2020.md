@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ O projeto de regulamento foi objeto de consulta pública nos termos previstos no
 
 As disposições do presente Regulamento e Tabela de Preços (Anexo I) entram em vigor no dia seguinte após a sua publicação no Diário da República.
 
-Mais se torna público que o referido Regulamento e Tabela de Preços estão disponíveis, em versão integral, no sitio eletrónico da freguesia (www.freguesiadelavos@sapo.pt).
+Mais se torna público que o referido Regulamento e Tabela de Preços estão disponíveis, em versão integral, no sitio eletrónico da freguesia ([número]).
 
 1 de outubro de 2020. - A Presidente da Junta de Freguesia, Maria Lucília dos Santos Pedrosa Marinho da Cunha.
 

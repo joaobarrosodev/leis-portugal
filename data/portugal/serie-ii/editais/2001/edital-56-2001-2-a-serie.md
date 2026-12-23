@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 56/2001 (2.ª série)
 
-Edital n.º 56/2001 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de um lugar de professor-coordenador da Escola Superior de Educação na área científica de Ciências Humanas e Sociais, na especialidade de Literatura Moderna e Contemporânea, aberto pelo edital n.º 801/2000, publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2000, é constituído por:
+Edital n.º 56/2001 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de um lugar de professor-coordenador da Escola Superior de Educação na área científica de Ciências Humanas e Sociais, na especialidade de Literatura Moderna e Contemporânea, aberto pelo edital n.º 801/2000, publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2000, é constituído por:
 
-Presidente - Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Vítor Manuel Pires Aguiar e Silva, professor catedrático da Universidade do Minho.
+[nome], professor catedrático da Universidade do Minho.
 
-Salvato Vilaverde Pires Trigo, professor associado da Faculdade de Letras da Universidade do Porto.
+[nome], professor associado da Faculdade de Letras da Universidade do Porto.
 
-Maria de Fátima Aires Pereira Marinho Saraiva, professora associada da Faculdade de Letras da Universidade do Porto.
+[nome], professora associada da Faculdade de Letras da Universidade do Porto.
 
 18 de Janeiro de 2001. - O Presidente, Luís J. S. Soares.

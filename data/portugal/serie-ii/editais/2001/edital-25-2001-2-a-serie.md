@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,13 +150,13 @@ i) Resultado da entrevista, onde se apreciarão as motivações dos candidatos e
 
 9 - O júri de selecção terá a seguinte composição:
 
-Presidente - Dr. António Pedro Loureiro Manique, professor-coordenador da Escola Superior de Educação de Santarém.
+Presidente - Dr. [nome], professor-coordenador da Escola Superior de Educação de Santarém.
 
 Vogais:
 
-Dr. João Manuel Grossinho Sebastião, professor-adjunto da Escola Superior de Educação de Santarém.
+Dr. [nome], professor-adjunto da Escola Superior de Educação de Santarém.
 
-Dr. Joaquim Fernandes Brigas, professor-adjunto da Escola Superior de Educação da Guarda.
+Dr. [nome], professor-adjunto da Escola Superior de Educação da Guarda.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

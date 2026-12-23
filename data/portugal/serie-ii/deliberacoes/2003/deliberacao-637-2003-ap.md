@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 637/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte, datado de 9 de Abril de 2003:
 
-Isabel Leonor Ramada Magalhães - ratificada a renovação do contrato de trabalho a termo certo, celebrado pelo período de três meses com a Administração Regional de Saúde do Porto, para o Centro de Saúde de Santo Tirso, em 35 horas semanais, com efeitos a partir de 16 de Dezembro de 2002.
+[nome] - ratificada a renovação do contrato de trabalho a termo certo, celebrado pelo período de três meses com a Administração Regional de Saúde do Porto, para o Centro de Saúde de Santo Tirso, em 35 horas semanais, com efeitos a partir de 16 de Dezembro de 2002.
 
 15 de Maio de 2003. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

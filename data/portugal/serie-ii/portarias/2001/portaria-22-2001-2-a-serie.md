@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,54 +92,54 @@ Portaria n.º 22/2001 (2.ª série). - Por portaria de 13 de Dezembro de 2000 (i
 
 Infantaria:
 
-Aspirante (950909) Luís Manuel Martins Candeias.
+Aspirante ([número]) [nome].
 
-Aspirante (940746) José Luís dos Santos Alves.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (940732) Jorge Manuel Lobato Barradas.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (950879) Nuno Miguel Casado Alberto.
+Aspirante ([número]) [nome].
 
-Aspirante (950877) Pedro Emanuel de Jesus Gonçalves.
+Aspirante ([número]) [nome].
 
-Aspirante (940744) Rui Miguel Russa Ferreira da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (950888) Armando Manuel das Neves Videira.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (940741) Luís Filipe Cardoso Lourenço.
+Aspirante ([número]) [nome].
 
-Aspirante (950892) António José Dornelas Quadrado.
+Aspirante ([número]) [nome].
 
-Aspirante (940738) António Duarte Rodrigues Lobo de Carvalho.
+Aspirante ([número]) [nome].
 
-Aspirante (950894) Paulo Miguel Lopes de Barros Poiares.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (940733) Marco Reinaldo Henriques.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (950884) Ricardo Jorge Amaral Bessa.
+Aspirante ([número]) [nome].
 
-Aspirante (950878) Paulo Sérgio de Oliveira Gomes.
+Aspirante ([número]) [nome].
 
 Cavalaria:
 
-Aspirante (940730) Diogo Almeida e Brito Moreira Dores.
+Aspirante ([número]) [nome].
 
-Aspirante (950883) Mauro Justiniano Martins Ferreira.
+Aspirante ([número]) [nome].
 
-Aspirante (940739) André Martins Santos.
+Aspirante ([número]) [nome].
 
-Aspirante (950898) Marco Paulo Pereira Nunes.
+Aspirante ([número]) [nome].
 
 Serviço de administração militar:
 
-Aspirante (950906) Maria Cristina Afonso Pereira.
+Aspirante ([número]) [nome].
 
-Aspirante (940742) Idalina da Graça Duarte Bispo.
+Aspirante ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Sarg. ajud. grad. asp. (860068) António Miguel Pereira Martinho.
+Sarg. ajud. grad. asp. ([número]) [nome].
 
-Sarg. ajud. grad. asp. (850037) Carlos Alberto Lopes Lameiras.
+Sarg. ajud. grad. asp. ([número]) [nome].
 
 20 de Dezembro de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

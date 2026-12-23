@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 655/2006. - Por deliberação do conselho de administração de 28 de Abril de 2006:
 
-Isabel Maria de Barros Ferreira Ribeiro, técnica coordenadora da unidade de fisioterapia, e João Paulo Lopes Pedrosa Pereira, técnico coordenador do laboratório de análises clínicas, ambos do Hospital Ortopédico Sant'Iago do Outão - autorizado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica coordenadora da unidade de fisioterapia, e [nome], técnico coordenador do laboratório de análises clínicas, ambos do Hospital Ortopédico Sant'[nome] - autorizado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Maio de 2006. - O Vogal do Conselho de Administração, Ricardo Silva Santos.

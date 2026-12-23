@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ c) Imposto sobre o rendimento das pessoas singulares descontado aos mesmos tripu
 
 2 - Para efeitos de cálculo do valor de subsídio a que se candidata, o armador deve utilizar o Modelo «InvEst 2012», disponível em www.imarpor.pt, opção «Informações - Áreas de Intervenção - Marinha de Comércio».
 
-3 - O modelo referido no número anterior, depois de devidamente preenchido, é entregue no IPTM, I. P., em suporte informático, ou enviado por correio eletrónico, para o endereço piddac.dtm@imarpor.pt, passando a ser parte integrante do processo de candidatura.
+3 - O modelo referido no número anterior, depois de devidamente preenchido, é entregue no IPTM, I. P., em suporte informático, ou enviado por correio eletrónico, para o endereço [número], passando a ser parte integrante do processo de candidatura.
 
 4 - O requerimento deve ainda ser acompanhado dos seguintes elementos:
 

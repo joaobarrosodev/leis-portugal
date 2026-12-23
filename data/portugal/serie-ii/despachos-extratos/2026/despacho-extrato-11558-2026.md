@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1172208520:por
 title: Despacho (extrato) n.º 11558/2026
 short_title: null
-summary: Cessação, a seu pedido, da comissão de serviço, em regime de substituição, da licenciada Maria José Loureiro Simões,
-  para o exercício de funções de diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial,
-  e da Agricultura e Mar.
+summary: Cessação, a seu pedido, da comissão de serviço, em regime de substituição, da licenciada [nome], para o exercício
+  de funções de diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura
+  e Mar.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -30,6 +30,8 @@ legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -111,7 +113,7 @@ De acordo com o Estatuto do Pessoal Dirigente, aprovado pela Lei n.º 2/2004 de 
 
 Por força do disposto na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, na sua atual redação, devem ser publicados na 2.ª série do Diário da República, por extrato, os atos de cessação das comissões de serviço.
 
-Assim, nos termos do disposto na alínea d) do n.º 1 do artigo 7.º e nos artigos 25.º e 27.º da Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, e por meu despacho de 2 de setembro de 2026, determino a cessação da comissão de serviço, em substituição, do exercício de funções de Diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar, a seu pedido e com efeitos a 31 de outubro de 2026, da licenciada Maria José Loureiro Simões, para as quais foi designada pelo Despacho n.º 6385/2025, publicado na 2.ª série do Diário da República n.º 109, de 6 de junho.
+Assim, nos termos do disposto na alínea d) do n.º 1 do artigo 7.º e nos artigos 25.º e 27.º da Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, e por meu despacho de 2 de setembro de 2026, determino a cessação da comissão de serviço, em substituição, do exercício de funções de Diretora do Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar, a seu pedido e com efeitos a 31 de outubro de 2026, da licenciada [nome], para as quais foi designada pelo Despacho n.º 6385/2025, publicado na 2.ª série do Diário da República n.º 109, de 6 de junho.
 
 > Retificado pelo/a [Declaração de Retificação n.º 903/2026/2 - Diário da República n.º 205/2026, Série II de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/903-2026-1184128922), com efeitos a partir de 2026-09-21.
 

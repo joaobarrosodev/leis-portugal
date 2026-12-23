@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 452/2012
 
-As atuais Casa e Capela da Quinta das Corujeiras são fruto da reedificação, datada do primeiro quartel de Seiscentos, de um primitivo solar já referido em documentação do século xii. O conjunto revela evidentes características maneiristas, bem visíveis na depuração das linhas e na regularidade dos alçados da casa. A capela, situada a curta distância da habitação principal e com risco atribuído a Nicolau Nasoni, denuncia já a linguagem própria do período barroco.
+As atuais Casa e Capela da Quinta das Corujeiras são fruto da reedificação, datada do primeiro quartel de Seiscentos, de um primitivo solar já referido em documentação do século xii. O conjunto revela evidentes características maneiristas, bem visíveis na depuração das linhas e na regularidade dos alçados da casa. A capela, situada a curta distância da habitação principal e com risco atribuído a [nome], denuncia já a linguagem própria do período barroco.
 
-Ao interesse do conjunto edificado vêm juntar-se o notável enquadramento paisagístico e as características históricas do local, nas proximidades de Vila Nova das Infantas, local de residência das filhas de D. Sancho I e que esteve mais tarde ligado às Guerras Liberais por via da ação política do último morgado das Corujeiras.
+Ao interesse do conjunto edificado vêm juntar-se o notável enquadramento paisagístico e as características históricas do local, nas proximidades de Vila Nova das Infantas, local de residência das filhas de [nome] I e que esteve mais tarde ligado às Guerras Liberais por via da ação política do último morgado das Corujeiras.
 
 A classificação da Casa e Capela da Quinta das Corujeiras reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco e a sua conceção arquitetónica, urbanística e paisagística.
 

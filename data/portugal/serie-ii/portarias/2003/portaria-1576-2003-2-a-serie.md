@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,19 +118,19 @@ Capitão:
 
 Quadro de oficiais PILAV:
 
-TEN PILAV 091845-J, Paulo Jorge Moleiro Soeiro - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-TEN PILAV 108132-C, Miguel José Kol Rodrigues - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-TEN PILAV 090006-A, Jorge Flávio da Silva Gonçalves - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-TEN PILAV 111335-G, Pedro Miguel Correia Rodrigues - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-TEN PILAV 111404-C, Paula Alexandra Baptista Salvador Bento - BA1.
+TEN PILAV [número], [nome] - BA1.
 
-TEN PILAV 111440-K, Hugo Miguel Pereira Cipriano - BA1.
+TEN PILAV [número], [nome] - BA1.
 
-TEN PILAV 111408-F, Natalino José Rodrigues Pereira - BA11.
+TEN PILAV [número], [nome] - BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

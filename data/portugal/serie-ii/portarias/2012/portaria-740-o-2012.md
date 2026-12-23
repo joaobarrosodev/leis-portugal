@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 740-O/2012
 
-O Liceu de Pedro Nunes, em Lisboa, foi inaugurado em 1911, no terreno da antiga Quinta da Estrela, numa zona cujo traçado atual só ficaria concluído nos Anos 30 com a abertura da Avenida Álvares Cabral. O projeto original, do arquiteto Ventura Terra, foi completado por uma segunda campanha de obras realizada entre 1957 e 1961.
+O Liceu de Pedro Nunes, em Lisboa, foi inaugurado em 1911, no terreno da antiga Quinta da Estrela, numa zona cujo traçado atual só ficaria concluído nos Anos 30 com a abertura da Avenida Álvares Cabral. O projeto original, do arquiteto [nome], foi completado por uma segunda campanha de obras realizada entre 1957 e 1961.
 
 O edifício apresenta-se na vanguarda dos equipamentos escolares da época, primando pelo encontro entre a funcionalidade e o equilíbrio dos espaços e refletindo as exigências do moderno programa escolar que lhe deu origem. Do traçado destaca-se ainda a implantação no terreno, que vence com destreza o desnível entre a rua e o plano de acesso às salas de aulas.
 

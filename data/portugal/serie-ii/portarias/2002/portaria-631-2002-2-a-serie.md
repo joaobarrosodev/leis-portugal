@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Portaria n.º 631/2002 (2.ª série). - Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi conferida pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e no n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro;
 
-Considerando que a licenciada Francisca Maria Hortênsia Sombreiro Pina, clínica geral da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Alijó, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, sede:
+Considerando que a licenciada [nome], clínica geral da carreira médica de clínica geral, nomeada em lugar a extinguir quando vagar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Alijó, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, sede:
 
 Manda o Governo, pelos Ministros das Finanças, da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, sede, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, posteriormente alterado pela Portaria n.º 325/98, de 1 de Junho, um lugar de clínico geral, da carreira médica de clínica geral, a extinguir quando vagar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos da alínea x) do artigo 49.º e do n.º 2 do artigo 26.º, ambos dos 
 
 Preâmbulo
 
-O Centro de Documentação 25 de Abril foi criado pelo Despacho reitoral 9/R/84 e é o depositário do acervo documental relativo à história portuguesa da segunda metade do século xx, incluindo sobre os acontecimentos de 25 de Abril de 1974, seus antecedentes e consequências, constituindo uma das unidades de extensão cultural e de apoio à formação da Universidade de Coimbra que, a par com o Arquivo da Universidade de Coimbra, a Biblioteca Geral da Universidade de Coimbra e outras bibliotecas setoriais, encerra uma riquíssima documentação produzida e recebida pela instituição fundada em 1290 por D. Dinis - o Studium Generale - que é hoje a Universidade de Coimbra.
+O Centro de Documentação 25 de Abril foi criado pelo Despacho reitoral 9/R/84 e é o depositário do acervo documental relativo à história portuguesa da segunda metade do século xx, incluindo sobre os acontecimentos de 25 de Abril de 1974, seus antecedentes e consequências, constituindo uma das unidades de extensão cultural e de apoio à formação da Universidade de Coimbra que, a par com o Arquivo da Universidade de Coimbra, a Biblioteca Geral da Universidade de Coimbra e outras bibliotecas setoriais, encerra uma riquíssima documentação produzida e recebida pela instituição fundada em 1290 por [nome] - o [nome] - que é hoje a Universidade de Coimbra.
 
 Nesta conformidade, torna-se fundamental adaptar a estrutura e a organização do Centro de Documentação 25 de Abril às múltiplas funções e atividades desempenhadas, bem como aos novos desafios que a modernidade lhe impõe, com um perfil orgânico especificamente adequado, publicamente reconhecido e aceite, num instrumento jurídico que é o regulamento orgânico.
 

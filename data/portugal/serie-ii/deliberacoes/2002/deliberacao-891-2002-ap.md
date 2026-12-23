@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 891/2002 - AP
 
-Deliberação n.º 891/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Março de 2002 e a requerimento da interessada Ana Paula Ribeiro Teixeira Veiga Coelho, assistente administrativa principal do quadro deste Centro Hospitalar, a gozar licença sem vencimento de 90 dias desde 2 de Janeiro de 2002, foi autorizado o regresso a partir de 16 de Março de 2002.
+Deliberação n.º 891/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Março de 2002 e a requerimento da interessada [nome], assistente administrativa principal do quadro deste Centro Hospitalar, a gozar licença sem vencimento de 90 dias desde 2 de Janeiro de 2002, foi autorizado o regresso a partir de 16 de Março de 2002.
 
 18 de Março de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

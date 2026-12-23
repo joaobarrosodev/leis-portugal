@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais TMMT
 
 Major:
 
-CAP TMMT Q 036614-F, João Manuel Batista Cabral - BA6.
+CAP TMMT Q [número], [nome] - BA6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMT 002837-B, Ilídio de Seiça Cortesão, verificada em 26 de Abril de 2000.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMT [número], [nome], verificada em 26 de Abril de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 26 de Abril de 2000.
 

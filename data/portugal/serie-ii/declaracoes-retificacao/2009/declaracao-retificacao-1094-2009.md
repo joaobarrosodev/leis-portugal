@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3047546:por
 title: Declaração de Rectificação n.º 1094/2009
 short_title: null
-summary: Alteração da data de regresso ao serviço da trabalhadora Maria João Carvalho Oliveira, publicado no Diário da República,
-  2.ª série, n.º 32, de 16 de Fevereiro de 2009, o aviso n.º 3713/2009, a p. 6372
+summary: Alteração da data de regresso ao serviço da trabalhadora [nome], publicado no Diário da República, 2.ª série, n.º
+  32, de 16 de Fevereiro de 2009, o aviso n.º 3713/2009, a p. 6372
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1094/2009
 
 Por ter saído com inexactidão no Diário da República, n.º 32, 2.ª série, de 16 de Fevereiro de 2009, o aviso n.º 3713/2009, a página 6372, rectifica-se o teor do mesmo:
 
-Onde se lê "Por despacho de [...] Maria João Carvalho Oliveira [...] com efeitos a 15 de Fevereiro de 2009." deve ler-se "Por despacho de [...] Maria João Carvalho Oliveira [...] com efeitos a 18 de Fevereiro de 2009".
+Onde se lê "Por despacho de [...] [nome] [...] com efeitos a 15 de Fevereiro de 2009." deve ler-se "Por despacho de [...] [nome] [...] com efeitos a 18 de Fevereiro de 2009".
 
 1 de Abril de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ Quadro de Oficiais PA
 
 ALF GRAD TEN, o:
 
-TEN PA 133509 L, Cláudio Filipe Carvalho Marques - GAEMFA
+TEN PA [número] L, [nome] - GAEMFA
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/PA 128112-H Rita Olímpia Parada da Silva Parreira.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/PA [número] [nome].
 
 ALF, o:
 
-ALF TOCART 135270 K, Rodrigo Alexandre Marques Ferreira - BA1
+ALF TOCART [número] K, [nome] - BA1
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/PA 127693-L Ricardo Manuel Marques Rodrigues.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/PA [número] [nome].
 
 ALF GRAD TEN, a:
 
-TEN RHL-OFI 132687 C, Júlia Carvalho de Sousa Pinto - CFMTFA
+TEN RHL-OFI [número] C, [nome] - CFMTFA
 
-É colocada na respetiva lista de antiguidade imediatamente à esquerda do TENG/PA 131005-E Nelson Manuel Nunes Cardoso.
+É colocada na respetiva lista de antiguidade imediatamente à esquerda do TENG/PA [número] [nome].
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 

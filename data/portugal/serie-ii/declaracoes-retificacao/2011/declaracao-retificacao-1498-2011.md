@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1498/2011
 
-Por se ter procedido à publicação em duplicado do aviso de conclusão do período experimental, com sucesso, de Maria de Fátima Dias Escada, técnica superior da carreira técnica superior, é declarado sem efeito o aviso n.º 19215/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011.
+Por se ter procedido à publicação em duplicado do aviso de conclusão do período experimental, com sucesso, de [nome], técnica superior da carreira técnica superior, é declarado sem efeito o aviso n.º 19215/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011.
 
 28 de Setembro de 2011. - O Coordenador da Unidade Funcional da Secretaria do Conselho, Jorge Gonçalves.
 

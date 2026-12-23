@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ Por ter sido publicado com inexactidões o aviso n.º 10 083/2010, publicado no 
 
 Onde se lê
 
-«Cármen Martin Munoz Santos - 15,26 valores.
+«[nome] - 15,26 valores.
 
-Ana Cristina Gonçalves Almeida Ramos - 13,79 valores.
+[nome] - 13,79 valores.
 
-Andreia Carina Fontinha de Oliveira 10,43 - valores.»
+[nome] 10,43 - valores.»
 
 deve ler-se:
 
-«Cármen Martin Munoz Santos - 15,48 valores.
+«[nome] - 15,48 valores.
 
-Ana Cristina Gonçalves Almeida Ramos - 14,45 valores.
+[nome] - 14,45 valores.
 
-Andreia Carina Fontinha de Oliveira - 10,90 valores.»
+[nome] - 10,90 valores.»
 
 21 de Maio de 2010. - O Director-Geral, José Manuel Valadas Revez.
 

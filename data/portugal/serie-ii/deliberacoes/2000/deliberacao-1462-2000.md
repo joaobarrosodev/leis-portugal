@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1462/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo e por despacho do director regional de Educação do Alentejo de 14 de Abril e de 6 de Março de 2000, respectivamente:
 
-Maria Madalena Janeiro Henriques Miranda, assistente administrativo do quadro único do Ministério da Educação - transferida para idêntico lugar do quadro do Centro Regional de Segurança Social do Alentejo, com efeitos a partir de 22 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo do quadro único do Ministério da Educação - transferida para idêntico lugar do quadro do Centro Regional de Segurança Social do Alentejo, com efeitos a partir de 22 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Novembro de 2000. - O Presidente do Conselho Directivo, José Eliseu Pinto.

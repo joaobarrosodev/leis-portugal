@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1004/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Março de 2001:
 
-Francisco José Gonçalves Etelvino, operador de lavandaria - autorizado a renovar a licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 8 de Janeiro de 2001.
+[nome], operador de lavandaria - autorizado a renovar a licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 8 de Janeiro de 2001.
 
 11 de Abril de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

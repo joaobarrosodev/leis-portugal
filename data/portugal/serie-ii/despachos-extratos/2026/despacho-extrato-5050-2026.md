@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 70/2026
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Silvia Rosemara de Oliveira Reis Manuel | 28/02/1969 |
-| Marcos Antonio Alves | 25/08/1964 |
-| Adriano Mateus Flores Barros Montenegro Beltrao | 20/04/1995 |
-| Ana Luzia Alquires Cirilo | 13/03/1996 |
-| Juliana Ramos dos Santos | 28/07/1988 |
-| Michael Douglas Borges | 23/07/1998 |
-| Juliana Ferreira Nina | 25/09/1983 |
-| Mizael Leite Praxedes | 11/10/1995 |
-| João Castelli Miranda | 13/03/1995 |
-| Gabriel Henrique Santos de Moura | 03/09/2004 |
-| Liliam Mara do Nascimento Araujo | 19/05/1988 |
-| Sione Maria de Jesus do Nascimento | 16/08/1982 |
-| Eberton Oliveira da Rosa | 22/05/1981 |
-| Vanusa Moreira Silvestre | 16/08/1972 |
-| Erika Haber da Silva Batalha | 04/03/1992 |
-| Brunei Mourao Siqueira | 03/02/1985 |
-| Natalia Loyola Cruz | 05/12/1981 |
-| Alexandre de Albuquerque Belem | 28/06/1976 |
-| Gabriel Cares de Jesus Lopes | 09/08/1996 |
-| Moacir Pereira dos Reis | 04/12/1965 |
-| Robson Luiz Ratier Martinez | 07/08/1999 |
-| Alex Fonseca da Cruz | 30/07/1978 |
-| Thales Marcel Santos e Santos | 28/04/1994 |
-| Miquele Almeida Oliveira | 28/11/1990 |
-| Catarina Marques Cecilio | 16/09/1986 |
-| Natalia Fernanda Ferreira Rodrigues | 14/02/1995 |
-| Thiago Wesley da Silva | 14/12/1984 |
-| Allan Alves de Souza | 08/12/1977 |
-| Eduardo Renícius Rodrigues Costa | 25/08/1992 |
-| Pedro João Carvalho Almeida | 15/07/1987 |
-| Henrique Von Weidebach | 17/09/1986 |
-| Patricia do Nascimento Ribeiro | 12/09/1982 |
-| Madson Araujo da Silva | 25/09/1982 |
-| Alessandra de Andrade Sousa | 27/06/1971 |
-| Simone Pereira Moreira de Oliveira | 28/05/1973 |
-| Jhoni de Oliveira | 04/03/1990 |
-| Waldemar Nogueira de Abreu Neto | 27/07/1989 |
-| Glauciete dos Santos | 13/03/1980 |
-| Mayara Monique Lima Dantas Lira | 03/05/1992 |
-| Darlon Souza da Silva Junior | 11/12/1994 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 13 de abril de 2026. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

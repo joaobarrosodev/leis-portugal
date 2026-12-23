@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1417/2010
 
-Em 18 de Novembro de 2009, foi publicado no Diário da República, 2.ª série, com inexactidão o aviso n.º 20 894/2009, referente à confirmação do provimento da comissão de serviço do licenciado Leonel José Miguel da Silva, pelo período de tempo que falte para completar a sua comissão de serviço, como director municipal (n.º 2 do artigo 9.º-B, conjugado com o n.º 1 do artigo 8.º-A do [Decreto-Lei n.º 104/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2006-345539), de 7 de Junho).
+Em 18 de Novembro de 2009, foi publicado no Diário da República, 2.ª série, com inexactidão o aviso n.º 20 894/2009, referente à confirmação do provimento da comissão de serviço do licenciado [nome], pelo período de tempo que falte para completar a sua comissão de serviço, como director municipal (n.º 2 do artigo 9.º-B, conjugado com o n.º 1 do artigo 8.º-A do [Decreto-Lei n.º 104/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2006-345539), de 7 de Junho).
 
 Assim, onde se lê «como director municipal (30 de Julho de 2008 a 30 de Julho de 2011)» deve-se ler «como director municipal (25 de Outubro de 2008 a 25 de Outubro de 2011)», conforme deliberação da Câmara Municipal de Loulé de 19 de Maio de 2010, que aprovou a rectificação à proposta do presidente da Câmara de 28 de Outubro de 2009.
 

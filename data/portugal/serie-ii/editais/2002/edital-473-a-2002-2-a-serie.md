@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -406,7 +408,7 @@ j) U é o coeficiente relacionado com a utilização prevista para a(s) unidade(
 
 l) L é o coeficiente que traduz a influência da localização da operação urbanística em áreas geográficas diferenciadas, o qual tomará os seguintes valores:
 
-1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio Tinto e Valbom;
+1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio [nome];
 
 0,75 - nas freguesias de Jovim e São Pedro da Cova;
 
@@ -488,7 +490,7 @@ I=0,75 nas zonas industriais ou de armazenagem;
 
 L o coeficiente que traduz a influência da localização da operação urbanística em áreas geográficas diferenciadas, o qual tomará os seguintes valores:
 
-1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio Tinto e Valbom;
+1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio [nome];
 
 0,75 - nas freguesias de Jovim e São Pedro da Cova;
 

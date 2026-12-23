@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1633/2005
 
-Deliberação n.º 1633/2005. - A firma Alpharma ApS, titular da autorização de introdução no mercado (AIM) do medicamento Fenofibrato Alpharma, Cápsulas a 200mg, concedida em 10 de Abril de 2005, consubstanciada na autorização com os registos n.os 5358486, 5358585, 5358684 e 5358783, requereu ao INFARMED a revogação da mesma, conforme ofício de 14 de Outubro de 2005.
+Deliberação n.º 1633/2005. - A firma Alpharma ApS, titular da autorização de introdução no mercado (AIM) do medicamento [nome], Cápsulas a 200mg, concedida em 10 de Abril de 2005, consubstanciada na autorização com os registos n.os [número], [número]85, 5358684 e 5358783, requereu ao INFARMED a revogação da mesma, conforme ofício de 14 de Outubro de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular o respectivo registo no INFARMED.
 

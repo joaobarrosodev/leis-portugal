@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Assim, onde se lê «Licenciatura em Fisiatria» deve-se ler «Licenciatura em F
 
 As normas contendo as condições de admissão e outras informações podem ser obtidas nos seguintes locais:
 
-Centro de Recrutamento da Armada, Instalações Navais de Alcântara, Praça da Armada, 1350-027 Lisboa, telefone: 213945469; fax: 213945566;
+Centro de Recrutamento da Armada, Instalações Navais [nome], Praça da Armada, 1350-027 Lisboa, telefone: [número]; fax: [número];
 
 Número Verde: 800204635 (chamada grátis a partir da rede fixa);
 
 Candidatura online disponível em www.marinha.pt;
 
-E-mail: cra@marinha.pt;
+E-mail: [número];
 
-Gabinete de Divulgação e Informação da Marinha, Praça do Comércio, 1100-048 Lisboa, telefone: 213429408;
+Gabinete de Divulgação e Informação da Marinha, Praça do Comércio, 1100-048 Lisboa, telefone: [número];
 
 Capitanias e delegações marítimas;
 

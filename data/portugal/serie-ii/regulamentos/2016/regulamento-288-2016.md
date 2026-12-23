@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:73894962:por
 title: Regulamento n.º 288/2016
 short_title: null
-summary: Regulamento que prevê a atribuição do "Prémio Comendadores Nunes Corrêa" aos melhores alunos finalistas que frequentem
-  das Escolas Secundárias Públicas situadas na freguesia de Avenidas Novas
+summary: Regulamento que prevê a atribuição do "Prémio [nome]" aos melhores alunos finalistas que frequentem das Escolas Secundárias
+  Públicas situadas na freguesia de Avenidas Novas
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ validation:
 
 # Regulamento n.º 288/2016
 
-Ao abrigo do artigo 139.º do Código do Procedimento Administrativo aprovado em anexo ao Decreto -[Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, torna-se público que, por deliberações tomadas nas reuniões de Junta de Freguesia e na Assembleia de Freguesia realizadas em 2 de dezembro e 17 de dezembro de 2015, respetivamente, foi aprovada, por unanimidade, a alteração ao texto do Regulamento do Geral do Prémio Comendadores Nunes Corrêa, nos termos constantes do anexo que fazem parte integrante do presente Aviso.
+Ao abrigo do artigo 139.º do Código do Procedimento Administrativo aprovado em anexo ao Decreto -[Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, torna-se público que, por deliberações tomadas nas reuniões de Junta de Freguesia e na Assembleia de Freguesia realizadas em 2 de dezembro e 17 de dezembro de 2015, respetivamente, foi aprovada, por unanimidade, a alteração ao texto do Regulamento do Geral do Prémio [nome], nos termos constantes do anexo que fazem parte integrante do presente Aviso.
 
 9 de março de 2016. - O Presidente da Junta de Freguesia de Avenidas Novas, Daniel da Conceição da Silva Gonçalves.
 
-Alteração ao Regulamento Geral do Prémio Comendadores Nunes Corrêa
+Alteração ao Regulamento Geral do Prémio [nome]
 
 Propõe-se a revogação do artigo 3.º e a alteração aos artigos 1.º, 2.º, 4.º e 5.º que passam a ter a seguinte redação:
 
@@ -122,7 +124,7 @@ Propõe-se a revogação do artigo 3.º e a alteração aos artigos 1.º, 2.º, 
 
 Âmbito
 
-1 - O "Prémio Nunes Corrêa", a seguir designado simplesmente por Prémio, será atribuído, no decorrer do mês de outubro de cada ano, ao melhor aluno finalista que frequente uma das duas Escolas Secundárias Públicas situadas na freguesia de Avenidas Novas e que tenha completado, no mês de julho/setembro desse mesmo ano, o 12.º (décimo segundo) ano de escolaridade.
+1 - O "Prémio [nome]", a seguir designado simplesmente por Prémio, será atribuído, no decorrer do mês de outubro de cada ano, ao melhor aluno finalista que frequente uma das duas Escolas Secundárias Públicas situadas na freguesia de Avenidas Novas e que tenha completado, no mês de julho/setembro desse mesmo ano, o 12.º (décimo segundo) ano de escolaridade.
 
 2 - Será ainda atribuída uma menção honrosa ao(s) segundo(s) melhor(es) aluno(s) finalista(s), desde que a diferença entre a classificação deste(s) e a do melhor aluno finalista seja inferior a 2 (dois) pontos percentuais.
 
@@ -152,7 +154,7 @@ Atribuição
 
 Após apreciação da documentação entregue, o Prémio será atribuído pelo Executivo da Junta de Freguesia ao(s) aluno(s) melhor(es) classificado(s), nos termos definidos no presente regulamento.»
 
-Nestas circunstâncias, o Regulamento Geral do Prémio Comendadores Nunes Corrêa, passa a ter a seguinte redação em sede de republicação:
+Nestas circunstâncias, o Regulamento Geral do Prémio [nome], passa a ter a seguinte redação em sede de republicação:
 
 Preâmbulo
 
@@ -166,19 +168,19 @@ Não obstante, a [Lei n.º 81/2013](https://diariodarepublica.pt/dr/detalhe/lei/
 
 Por esse motivo, e de modo a assegurar e até promover a aproximação do poder local aos cidadãos, não poderá esta Junta de Freguesia ignorar o trabalho desenvolvido pelas suas antecessoras, conjugando-o com as atribuições que lhe foram atribuídas, nomeadamente, as dos domínios da educação e ação social, uma vez que compete à Junta de Freguesia «promover e executar projetos de intervenção comunitária nas áreas da ação social, cultura e desporto» e «apoiar atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para a freguesia» (artigos 7, alíneas c) e f), e 16.º, n.º 1 alíneas v) e t), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de dezembro).
 
-Ora, no seguimento de um legado oferecido pelo Comendador Manuel Nunes Corrêa e com o objetivo de honrar a sua memória e da sua mulher, a Comendadora Maria Eva Martins Lage de Matos Nunes, a Junta de Freguesia de S. Sebastião da Pedreira instituiu um prémio a favor dos melhores estudantes finalistas que frequentassem as escolas de ensino secundário dessa freguesia.
+Ora, no seguimento de um legado oferecido pelo [nome] e com o objetivo de honrar a sua memória e da sua mulher, a [nome], a Junta de Freguesia de S. Sebastião da Pedreira instituiu um prémio a favor dos melhores estudantes finalistas que frequentassem as escolas de ensino secundário dessa freguesia.
 
 Considera a Junta de Freguesia de Avenidas Novas que esta iniciativa deveria transitar para a freguesia de Avenidas Novas, por poder funcionar como um importante apoio e estímulo ao estudo e à educação dos adolescentes que frequentam as instituições de ensino localizadas nesta freguesia.
 
-Por outro lado, e atendendo a que a atribuição deste prémio - "Prémio Comendadores Nunes Corrêa" - apenas foi possível graças à generosidade dos Comendadores faz todo o sentido manter aquela denominação, não apenas para honrar os seus benfeitores, mas também para não deixar que o seu papel caia no esquecimento.
+Por outro lado, e atendendo a que a atribuição deste prémio - "Prémio [nome]" - apenas foi possível graças à generosidade dos Comendadores faz todo o sentido manter aquela denominação, não apenas para honrar os seus benfeitores, mas também para não deixar que o seu papel caia no esquecimento.
 
-Face ao exposto, e ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa e artigo 9.º, n.º 1, alínea f), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é aprovado o presente Regulamento "Prémio Comendadores Nunes Corrêa".
+Face ao exposto, e ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa e artigo 9.º, n.º 1, alínea f), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é aprovado o presente Regulamento "Prémio [nome]".
 
 Regulamento
 
 ###### Artigo 1.º — Âmbito
 
-1 - O "Prémio Comendadores Nunes Corrêa", a seguir designado simplesmente por Prémio, será atribuído, no decorrer do mês de outubro de cada ano, ao melhor aluno finalista que frequente uma das duas Escolas Secundárias Públicas situadas na freguesia de Avenidas Novas e que tenha completado, no mês de julho/setembro desse mesmo ano, o 12.º (décimo segundo) ano de escolaridade.
+1 - O "Prémio [nome]", a seguir designado simplesmente por Prémio, será atribuído, no decorrer do mês de outubro de cada ano, ao melhor aluno finalista que frequente uma das duas Escolas Secundárias Públicas situadas na freguesia de Avenidas Novas e que tenha completado, no mês de julho/setembro desse mesmo ano, o 12.º (décimo segundo) ano de escolaridade.
 
 2 - Será ainda atribuída uma menção honrosa ao(s) segundo(s) melhor(es) aluno(s) finalista(s), desde que a diferença entre a classificação deste(s) e a do melhor aluno finalista seja inferior a 2 (dois) pontos percentuais.
 

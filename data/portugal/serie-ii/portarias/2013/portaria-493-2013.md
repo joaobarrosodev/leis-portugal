@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais ENGEL
 
 Coronel:
 
-TCOR ENGEL ADCN 076433 H, Luís Manuel Fernandes Pereira - IGDN
+TCOR ENGEL ADCN [número] H, [nome] - IGDN
 
-TCOR ENGEL Q 077210 A, Fernando Gabriel da Conceição Carmo - EMFA
+TCOR ENGEL Q [número] A, [nome] - EMFA
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, o segundo preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGEL 062288-F Hélio Soares Fernandes, ocorrida em 14 de dezembro de 2012.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, o segundo preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGEL [número] [nome], ocorrida em 14 de dezembro de 2012.
 
 Contam a antiguidade desde 14 de dezembro de 2012.
 

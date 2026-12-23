@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1671/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 6 de Setembro de 2000:
 
-Maria da Conceição Pinto Galveia, técnica profissional de 2.ª classe - autorizada a prorrogação do contrato de trabalho a termo certo por mais seis meses, a partir de 6 de Outubro de 2000, ao abrigo dos artigos 18.º e 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1989-619722), de 17 de Julho.
+[nome], técnica profissional de 2.ª classe - autorizada a prorrogação do contrato de trabalho a termo certo por mais seis meses, a partir de 6 de Outubro de 2000, ao abrigo dos artigos 18.º e 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1989-619722), de 17 de Julho.
 
 15 de Setembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

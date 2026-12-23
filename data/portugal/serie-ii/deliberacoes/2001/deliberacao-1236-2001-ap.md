@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 1236/2001 - AP. - Por deliberação de conselho de administra
 
 Celebrados os contratos de trabalho a termo certo, nos termos da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo período de seis meses, entre este Centro Hospitalar e os seguintes administradores hospitalares de 3.ª classe:
 
-Luís Miguel Garcia Martins - de 1 de Junho a 30 de Novembro de 2001.
+[nome] - de 1 de Junho a 30 de Novembro de 2001.
 
-Sandra Maria Nunes Duarte - de 1 de Junho a 30 de Novembro de 2001.
+[nome] - de 1 de Junho a 30 de Novembro de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 290/2001 (2.ª série)
 
-Portaria n.º 290/2001 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, a António Francisco Silvestre Ferreira, os prédios rústicos denominados "Vale Bom", sitos na freguesia de Peroguarda, do município de Ferreira do Alentejo, e inscritos na respectiva matriz cadastral sob os artigos 39 (com 4,1250 ha), 47 (com 3,6250 ha), 76 (com 1,2750 ha) e 93 (com 1,3750 ha), todos da secção A1, num total de 10,4000 ha.
+Portaria n.º 290/2001 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, a [nome], os prédios rústicos denominados "Vale Bom", sitos na freguesia de Peroguarda, do município de Ferreira do Alentejo, e inscritos na respectiva matriz cadastral sob os artigos 39 (com 4,1250 ha), 47 (com 3,6250 ha), 76 (com 1,2750 ha) e 93 (com 1,3750 ha), todos da secção A1, num total de 10,4000 ha.
 
 Na sequência do pedido de reversão formulado pelo sujeito passivo da expropriação, ao abrigo dos n.os 1 e 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado o respectivo processo, no decurso do qual se verificou que os prédios acima referidos haviam já regressado à posse e exploração do requerente.
 

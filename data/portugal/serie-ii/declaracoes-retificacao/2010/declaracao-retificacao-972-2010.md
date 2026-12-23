@@ -4,7 +4,7 @@ id: pt:dre:2400068:por
 title: Declaração de Rectificação n.º 972/2010
 short_title: null
 summary: Rectifica o aviso n.º 8185/2010, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, respeitante
-  ao júri das provas de doutoramento em Física requeridas por Cláudia Maria Pacheco Firmino Fernandes Serrano
+  ao júri das provas de doutoramento em Física requeridas por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 972/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8185/2010, inserto no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, respeitante à constituição do júri das provas de doutoramento em Física requeridas por Cláudia Maria Pacheco Firmino Fernandes Serrano, rectifica-se que onde se lê «Doutor Pedro Miguel Matos Soares, professor adjunto do Instituto Superior de Engenharia de Lisboa» deve ler-se «Doutor Pedro Miguel Matos Soares, investigador auxiliar do Instituto Dom Luiz da Faculdade de Ciências da Universidade de Lisboa».
+Por ter sido publicado com inexactidão o aviso n.º 8185/2010, inserto no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, respeitante à constituição do júri das provas de doutoramento em Física requeridas por [nome], rectifica-se que onde se lê «Doutor [nome], professor adjunto do Instituto Superior de Engenharia de Lisboa» deve ler-se «Doutor [nome], investigador auxiliar do Instituto Dom Luiz da Faculdade de Ciências da Universidade de Lisboa».
 
 10 de Maio de 2010. - A Directora, Margarida Cabral.
 

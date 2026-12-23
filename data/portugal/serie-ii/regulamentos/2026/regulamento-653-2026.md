@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Regulamento das Normas Provisórias (Matos da Picota) no âmbito do processo de 
 
 2 - Na área a que se refere o número anterior, com a entrada em vigor das presentes normas provisórias, fica suspensa a aplicação das disposições constantes nos artigos 33.º e 40.º do regulamento do PDM de Loulé em vigor.
 
-3 - As normas provisórias têm como objetivo evitar a alteração das circunstâncias e das condições de facto existentes que possam limitar a liberdade de planeamento ou comprometer ou tomar mais oneroso o procedimento de revisão do PDM Loulé, em curso, para a área em causas.
+3 - As normas provisórias têm como objetivo evitar a alteração das circunstâncias e das condições de facto existentes que possam limitar a liberdade de planeamento ou comprometer ou tomar mais oneroso o procedimento de revisão do PDM [nome], em curso, para a área em causas.
 
 ###### Artigo 2.º — Âmbito material
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:108004237:por
 title: Declaração n.º 67/2017
 short_title: null
-summary: Fica nulo e sem efeito a inclusão de Sérgio Ricardo Portela Cardoso Lima, publicada no Diário da República, n.º 85,
-  2.ª série, de 3 de maio de 2017
+summary: Fica nulo e sem efeito a inclusão de [nome], publicada no Diário da República, n.º 85, 2.ª série, de 3 de maio de
+  2017
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,8 +93,8 @@ validation:
 
 # Declaração n.º 67/2017
 
-Declara-se nos termos do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que fica nulo e sem efeito a inclusão de Sérgio Ricardo Portela Cardoso Lima, publicada no Diário da República, n.º 85, 2.ª série, de 3 de maio de 2017 ([Despacho n.º 3713/2017](https://diariodarepublica.pt/dr/detalhe/despacho/3713-2017-106958817)) em virtude de ter sido anulado administrativamente o ato que admitiu o candidato ao procedimento concursal em causa.
+Declara-se nos termos do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que fica nulo e sem efeito a inclusão de [nome], publicada no Diário da República, n.º 85, 2.ª série, de 3 de maio de 2017 ([Despacho n.º 3713/2017](https://diariodarepublica.pt/dr/detalhe/despacho/3713-2017-106958817)) em virtude de ter sido anulado administrativamente o ato que admitiu o candidato ao procedimento concursal em causa.
 
-24 de julho de 2017. - O Chefe do Departamento de Recursos Humanos do HFAR, Fernando José Teixeira Rocha, Tenente-Coronel de Infantaria.
+24 de julho de 2017. - O Chefe do Departamento de Recursos Humanos do HFAR, [nome], Tenente-Coronel de Infantaria.
 
 310664722

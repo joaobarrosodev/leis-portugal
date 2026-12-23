@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,7 +179,7 @@ b) Participação na sessão pública;
 
 c) Votação presencial ou Votação eletrónica (via SMS ou através do Portal do OP);
 
-d) Solicitação de esclarecimentos: através do Portal do OP (https://op.cm-vfxira.pt/), do e-mail op@cm-vfxira.pt ou do telefone 263 285 600.
+d) Solicitação de esclarecimentos: através do Portal do OP (https://op.cm-vfxira.pt/), do e-mail op@cm-vfxira.pt ou do telefone [número].
 
 3 - A diversificação de mecanismos de participação deverá assegurar que todos os que possam e queiram participar tenham ao seu dispor os meios adequados e o apoio necessário para o efeito.
 
@@ -399,9 +401,9 @@ a) Através do Portal OP http://op.cm-vfxira.pt;
 
 b) Correio eletrónico: op@cm-vfxira.pt;
 
-c) Presencialmente na Loja do Munícipe: Praça Bartolomeu Dias, n.º 9 - Quinta da Mina - Vila Franca de Xira;
+c) Presencialmente na Loja do Munícipe: Praça [morada] - Quinta da Mina - Vila Franca de Xira;
 
-d) Via CTT para a seguinte morada: Loja do Munícipe, Praça Bartolomeu Dias, n.º 9 - Quinta da Mina 2600-076 Vila Franca de Xira;
+d) Via CTT para a seguinte morada: Loja do Munícipe, Praça [morada] - Quinta [morada] Vila Franca de Xira;
 
 e) No caso do OPJ poderão também ser submetidas através das direções dos agrupamentos de escolas e escola não agrupada.
 

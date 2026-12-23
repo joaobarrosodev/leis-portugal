@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:862563202:por
 title: Regulamento n.º 457/2024
 short_title: null
-summary: Aprova o Regulamento do Concurso Literário Municipal Infantojuvenil Maria Aurora.
+summary: Aprova o Regulamento do Concurso Literário Municipal Infantojuvenil [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Regulamento n.º 457/2024
 
-Maria Cristina Andrade Pedra Costa, Presidente, torna público que a Câmara Municipal, em reunião ordinária de 14 de março de 2024 e a Assembleia Municipal em sessão extraordinária de 2 de abril de 2024, aprovaram o Regulamento do Concurso Literário Municipal Infantojuvenil Maria Aurora, cujo teor se publica em anexo.
+Maria Cristina Andrade Pedra Costa, Presidente, torna público que a Câmara Municipal, em reunião ordinária de 14 de março de 2024 e a Assembleia Municipal em sessão extraordinária de 2 de abril de 2024, aprovaram o Regulamento do Concurso Literário Municipal Infantojuvenil [nome], cujo teor se publica em anexo.
 
 2 de abril de 2024. - A Presidente, Maria Cristina Andrade Pedra Costa.
 
-Concurso Literário Municipal Infantojuvenil Maria Aurora
+Concurso Literário Municipal Infantojuvenil [nome]
 
 Regulamento
 
@@ -109,13 +111,13 @@ A prática regular de atividades como a leitura e a escrita é um fator primordi
 
 O concurso literário infantil e juvenil destina-se ainda fomentar hábitos de leitura nas camadas jovens da comunidade do Município, promover a escrita criativa valorizando assim a expressão literária e premiar e divulgar textos inéditos dos géneros líricos e narrativos dos estudantes do Município.
 
-Neste âmbito, a Câmara Municipal do Funchal promove o Concurso Literário Municipal Infantojuvenil Maria Aurora que se destina a homenagear a escritora Maria Aurora Augusta Figueiredo Carvalho Homem (1937-2010), uma das mais populares e marcantes figura da cultura madeirense. Maria Aurora, licenciada em Filologia Românica pela Universidade de Coimbra, exerceu a atividade de docente do Ensino Secundário e foi jornalista, animadora cultura, poeta e escritora, com interesse especial pelo conto. Ao longo de décadas, foi uma incansável promotora do livro e da leitura.
+Neste âmbito, a Câmara Municipal do Funchal promove o Concurso Literário Municipal Infantojuvenil [nome] que se destina a homenagear a escritora [nome] (1937-2010), uma das mais populares e marcantes figura da cultura madeirense. [nome], licenciada em Filologia Românica pela Universidade de Coimbra, exerceu a atividade de docente do Ensino Secundário e foi jornalista, animadora cultura, poeta e escritora, com interesse especial pelo conto. Ao longo de décadas, foi uma incansável promotora do livro e da leitura.
 
 O presente regulamento é elaborado ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º, ambos da Constituição da República Portuguesa, conjugado com a alínea d) do n.º 2 do artigo 23.º, a alínea g) do n.º 1 e k) do n.º 2.º do artigo 25.º e a alínea k) e u) do n.º 1 do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação.
 
 ###### Artigo 1.º — Objetivos
 
-1 - Os objetivos do Concurso Literário Municipal Infantojuvenil Maria Aurora, promovido pela Câmara Municipal do Funchal são:
+1 - Os objetivos do Concurso Literário Municipal Infantojuvenil [nome], promovido pela Câmara Municipal do Funchal são:
 
 a) Fomentar o gosto pela leitura e escrita nas camadas mais jovens do Município;
 
@@ -169,7 +171,7 @@ g) O rodapé de cada página deve conter o título do conto.
 
 1 - Os trabalhos deverão ser acompanhados do respetivo Boletim de Candidatura, devidamente preenchido e assinado pelo encarregado de educação, no caso de o candidato ser menor de idade.
 
-2 - Os trabalhos de texto deverão ser entregues em formato digital, pdf não editável, enviado por email para premioliterariomariaaurora@funchal.pt, com o assunto “Concurso Literário Municipal Infantojuvenil Maria Aurora”.
+2 - Os trabalhos de texto deverão ser entregues em formato digital, pdf não editável, enviado por email para [número], com o assunto “Concurso Literário Municipal Infantojuvenil [nome]”.
 
 3 - Os participantes poderão concorrer em duas modalidades, tendo em conta o nível de ensino, mas apenas com um trabalho em cada uma delas.
 
@@ -253,7 +255,7 @@ Com a apresentação das candidaturas, os participantes autorizam a utilização
 
 ###### Artigo 11.º — Norma revogatória
 
-É revogado o Regulamento relativo ao Concurso para a Igualdade de Género Cidade do Funchal - Prémio Municipal Maria Aurora.
+É revogado o Regulamento relativo ao Concurso para a Igualdade de Género Cidade do Funchal - Prémio Municipal Maria [nome].
 
 ###### Artigo 12.º — Entrada em vigor
 

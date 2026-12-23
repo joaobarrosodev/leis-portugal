@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 123/2004 (2.ª série)
 
-Portaria n.º 123/2004 (2.ª série). - Por acórdão do tribunal arbital de 15 de Outubro de 2001, o Instituto da Água (INAG) foi condenado a pagar ao Consórcio Odeleite, composto pelas sociedades comerciais Mota & Companhia, S. A., Engil - Sociedade de Construção Civil, S. A., Construtora do Tâmega, S. A., e Setal Degrémont - Tratamento de Água, Lda., uma indemnização por prejuízos sofridos por estes no âmbito da empreitada de obra pública designada por execução da barragem de Odeleite, do túnel Odeleite-Beliche, da adução Beliche-Estação de Tratamento de Águas de Tavira e das redes de rega, redes de enxugo e caminhos agrícolas.
+Portaria n.º 123/2004 (2.ª série). - Por acórdão do tribunal arbital de 15 de Outubro de 2001, o Instituto da Água (INAG) foi condenado a pagar ao Consórcio Odeleite, composto pelas sociedades comerciais Mota & Companhia, S. A., Engil - Sociedade de Construção Civil, S. A., Construtora do Tâmega, S. A., e [nome] - Tratamento de Água, Lda., uma indemnização por prejuízos sofridos por estes no âmbito da empreitada de obra pública designada por execução da barragem de Odeleite, do túnel Odeleite-Beliche, da adução [nome] e das redes de rega, redes de enxugo e caminhos agrícolas.
 
 Por indisponibilidade do orçamento do INAG no corrente ano, não será possível efectuar o pagamento do montante em dívida.
 
@@ -106,7 +108,7 @@ Nestes termos e em conformidade com o artigo 25.º do [Decreto-Lei n.º 155/92](
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e das Cidades, Ordenamento do Território e Ambiente, o seguinte:
 
-1.º Fica o Instituto da Água autorizado a celebrar um acordo com o Consórcio Odeleite composto pelas sociedades comerciais Mota & Companhia, S. A., ENGIL - Sociedade de Construção Civil, S. A., Construtora do Tâmega, S. A., e Setal Degrémont - Tratamento de Água, Lda., com vista ao pagamento da indemnização que lhes é devida na sequência de acórdão arbitral de 15 de Outubro de 2001, comprometendo-se a efectuar o pagamento em três prestações anuais e sucessivas nos seguintes montantes e vencimentos:
+1.º Fica o Instituto da Água autorizado a celebrar um acordo com o Consórcio Odeleite composto pelas sociedades comerciais Mota & Companhia, S. A., ENGIL - Sociedade de Construção Civil, S. A., Construtora do Tâmega, S. A., e [nome] - Tratamento de Água, Lda., com vista ao pagamento da indemnização que lhes é devida na sequência de acórdão arbitral de 15 de Outubro de 2001, comprometendo-se a efectuar o pagamento em três prestações anuais e sucessivas nos seguintes montantes e vencimentos:
 
 a) A primeira prestação no valor de Euro 3 280 000, com vencimento em 15 de Março de 2004;
 

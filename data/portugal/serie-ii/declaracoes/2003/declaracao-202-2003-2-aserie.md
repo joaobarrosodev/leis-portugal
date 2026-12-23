@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,11 +183,11 @@ O Plano foi registado com o n.º 01.17.14.00/05-03.PP, em 20 de Maio de 2003.
 
 Certidão
 
-Maria Elisabete Ferreira Correia de Matos, 1.º secretário da mesa da Assembleia Municipal de Vila Real, no uso da competência referida no artigo 55.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro:
+[nome], 1.º secretário da mesa da Assembleia Municipal de Vila Real, no uso da competência referida no artigo 55.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro:
 
 Certifico que, na sessão extraordinária da Assembleia Municipal realizada no dia 14 de Março de 2003, consta, entre outros, o assunto seguinte:
 
-Apreciar e deliberar sobre a aprovação do Plano de Pormenor de Tourinhas, no âmbito do Programa POLIS Vila Real, nos termos do n.º 1 do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 19 de Fevereiro de 2003).
+Apreciar e deliberar sobre a aprovação do Plano de Pormenor de Tourinhas, no âmbito do Programa [nome], nos termos do n.º 1 do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 19 de Fevereiro de 2003).
 
 Deliberação - aprovado, por maioria.
 
@@ -565,7 +567,7 @@ b) Alteração do Plano, nos termos do [Decreto-Lei n.º 380/99](https://diariod
 
 ###### Artigo 32.º — Consulta
 
-O Plano, incluindo todos os seus elementos, pode ser consultado pelos interessados na Sociedade Polis Vila Real, S. A., na Câmara Municipal de Vila Real e na Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano, dentro das horas normais de expediente.
+O Plano, incluindo todos os seus elementos, pode ser consultado pelos interessados na Sociedade [nome], S. A., na Câmara Municipal de Vila Real e na Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano, dentro das horas normais de expediente.
 
 ###### Artigo 33.º — Entrada em vigor
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1312/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Março de 2002:
 
-Ana Catarina de Assunção Almeida Moreira, técnica principal da área funcional de dietética, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Junho de 2002.
+[nome], técnica principal da área funcional de dietética, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Junho de 2002.
 
 23 de Maio de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

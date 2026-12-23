@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1345959:por
 title: Deliberação n.º 1856/2007
 short_title: null
-summary: Designa a mestra Cristina Maria Gomes Cordeiro Santos secretária do conselho médico-legal do INML, I. P.
+summary: Designa a mestra [nome] secretária do conselho médico-legal do INML, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1856/2007
 
-Por deliberação do conselho directivo do INML, I. P., de 17 de Maio de 2007, ao abrigo do disposto na alínea e) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril, foi designada secretária do conselho médico-legal a assistente eventual e docente universitária de medicina legal mestra Cristina Maria Gomes Cordeiro Santos.
+Por deliberação do conselho directivo do INML, I. P., de 17 de Maio de 2007, ao abrigo do disposto na alínea e) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril, foi designada secretária do conselho médico-legal a assistente eventual e docente universitária de medicina legal mestra [nome].
 
 1 de Agosto de 2007. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

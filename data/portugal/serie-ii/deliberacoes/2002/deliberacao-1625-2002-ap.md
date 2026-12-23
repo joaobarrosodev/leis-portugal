@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1625/2002 - AP. - Por deliberação do conselho de administração deste Centro de 23 de Abril de 2002:
 
-José dos Santos Chelinho, estagiário de técnico de informática, da carreira de técnico de informática, em comissão de serviço - reclassificado na categoria de técnico de informática, grau I, nível 1, escalão 320, da carreira de técnica de informática, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 23 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], estagiário de técnico de informática, da carreira de técnico de informática, em comissão de serviço - reclassificado na categoria de técnico de informática, grau I, nível 1, escalão 320, da carreira de técnica de informática, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 23 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2002. - O Administrador-Delegado, Carlos Manuel Gregório Santos.

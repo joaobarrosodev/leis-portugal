@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 O conselho directivo do Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), ao abrigo do disposto no artigo 5.º, n.º 4, da respectiva Lei Orgânica, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, delibera proceder à atribuição:
 
-1) Dos pelouros médico e da formação técnica em emergência médica, comunicação e imagem ao seu Presidente, coronel-médico Abílio António Ferreira Gomes;
+1) Dos pelouros médico e da formação técnica em emergência médica, comunicação e imagem ao seu Presidente, coronel-médico [nome];
 
-2) Dos pelouros dos transportes, telecomunicações e informática, ao vogal licenciado José Pedro Lopes;
+2) Dos pelouros dos transportes, telecomunicações e informática, ao vogal licenciado [nome];
 
-3) Dos pelouros do planeamento e controlo de gestão, de gestão administrativa, financeira, da qualidade e auditoria recursos humanos e jurídico, ao vogal licenciado Altino Armelim Sá de Almeida.
+3) Dos pelouros do planeamento e controlo de gestão, de gestão administrativa, financeira, da qualidade e auditoria recursos humanos e jurídico, ao vogal licenciado [nome].
 
 A presente produz efeitos reportados a 31 de Março de 2008 ficando, desde já ratificados todos os actos que, dentro do respectivo âmbito, hajam entretanto sido praticados.
 

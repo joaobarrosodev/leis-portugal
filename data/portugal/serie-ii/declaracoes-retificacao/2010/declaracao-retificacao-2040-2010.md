@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2040/2010
 
 Cessação de comissões de serviço de titulares de cargos de direcção intermédia
 
-Torna-se público que, no aviso n.º 10 462/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, foi incorrectamente mencionado a cessação da comissão de serviço do chefe da Divisão Administrativa João Manuel Nazário Lucas.
+Torna-se público que, no aviso n.º 10 462/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, foi incorrectamente mencionado a cessação da comissão de serviço do chefe da Divisão Administrativa [nome].
 
 7 de Junho de 2010. - O Presidente da Câmara, Paulo Jorge Marques Inácio.
 

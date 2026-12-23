@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1216/2002 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 18 de Abril de 2002, no uso das competências delegadas:
 
-Luís Manuel Medeiros Teixeira, promovido, precedido de concurso, no lugar de chefe de serviço de estomatologia, da carreira médica hospitalar, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isento de delegação de conformidade do Tribunal de Contas.)
+[nome], promovido, precedido de concurso, no lugar de chefe de serviço de estomatologia, da carreira médica hospitalar, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isento de delegação de conformidade do Tribunal de Contas.)
 
-29 de Abril de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+29 de Abril de 2002. - O Administrador Hospitalar, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,9 +186,9 @@ validation:
 
 Deliberação n.º 1087/2004. - Deliberação de delegação e subdelegação de competências do conselho de administração de 1 de Junho de 2004. - Nos termos e ao abrigo das disposições conjugadas do n.º 1 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002, e tendo presente a distribuição de pelouros pelos seus membros constante da deliberação n.º 21/CA/2002 e o disposto na deliberação n.º 83/2004, de 16 de Dezembro de 2003, publicada no Diário da República, 2.ª série, de 24 de Janeiro de 2004, relativa à adaptação à publicação do novo Regulamento Interno do INFARMED, homologado pela portaria n.º 271/2003, de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, deliberou:
 
-1 - Delegar com a faculdade de subdelegar, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e artigo 35.º do CPA, no seu presidente, Dr. Rui Santos Ivo, ou na sua vogal, Dr.ª Alexandra Bordalo, a competência para dirigir a instrução dos processos relativos aos pedidos de comparticipação de medicamentos e propô-los para decisão.
+1 - Delegar com a faculdade de subdelegar, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e artigo 35.º do CPA, no seu presidente, Dr. [nome], ou na sua vogal, Dr.ª [nome], a competência para dirigir a instrução dos processos relativos aos pedidos de comparticipação de medicamentos e propô-los para decisão.
 
-2 - Delegar com a faculdade de subdelegar, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, no seu presidente, Dr. Rui Santos Ivo:
+2 - Delegar com a faculdade de subdelegar, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, no seu presidente, Dr. [nome]:
 
 2.1 - Todas as competências conferidas por lei e pelo Regulamento Interno do INFARMED, homologado pela portaria n.º 271/2003, de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, relativamente à esfera de intervenção da Direcção de Informação, Comunicação e Assuntos Externos, do Gabinete Jurídico e de Contencioso, e da Direcção de Inspecção e Licenciamentos e, em especial, quanto a esta, os poderes para a prática dos seguintes actos:
 
@@ -208,7 +210,7 @@ h) Exercer todas as demais competências conferidas por lei e pelo Regulamento I
 
 2.2 - A competência para a prática dos actos delegados no vice-presidente e nos vogais do conselho de administração.
 
-3 - Subdelegar com a faculdade de subdelegar no seu presidente, Dr. Rui Santos Ivo, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215,de 17 de Setembro de 2002, relativamente ao pessoal sujeito ao regime da função pública ou com relação jurídica de emprego privado, a competência para a prática dos seguintes actos:
+3 - Subdelegar com a faculdade de subdelegar no seu presidente, Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215,de 17 de Setembro de 2002, relativamente ao pessoal sujeito ao regime da função pública ou com relação jurídica de emprego privado, a competência para a prática dos seguintes actos:
 
 a) Autorizar pedidos de equiparação a bolseiro no País ou no estrangeiro, nos termos dos Decretos-Leis n.os [272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, e [282/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1988-376841), de 28 de Agosto;
 
@@ -216,7 +218,7 @@ b) Autorizar as deslocações de representantes do Ministério e de peritos dest
 
 c) Autorizar a inscrição e a participação de funcionários em estágios, congressos, reuniões, seminários, colóquios, cursos de formação e noutras iniciativas semelhantes que ocorram fora do território nacional, bem como as comissões gratuitas de serviço, previstas no n.º 3.º do despacho n.º 23/87, de 25 de Novembro, publicado no Diário da República, 2.ª série, n.º 7, de 9 de Janeiro de 1988.
 
-4 - Delegar com a faculdade de subdelegar no seu vice-presidente Dr. António Faria Vaz, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, a competência para a prática dos seguintes actos:
+4 - Delegar com a faculdade de subdelegar no seu vice-presidente Dr. [nome], nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, a competência para a prática dos seguintes actos:
 
 a) Autorizar a introdução no mercado, o fabrico e a importação de medicamentos veterinários, com excepção dos imunológicos;
 
@@ -236,7 +238,7 @@ h) Exercer as competências de coordenador de Investigação & Desenvolvimento;
 
 i) Exercer todas as demais competências conferidas por lei e pelo Regulamento Interno do INFARMED homologado pela [Portaria n.º 271/2003](https://diariodarepublica.pt/dr/detalhe/portaria/271-2003-231526), de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, relativamente à esfera de Área de Coordenação de Avaliação e Vigilância de Medicamentos e Produtos de Saúde e da Direcção de Comprovação da Qualidade, bem como à Comissão de Avaliação de Medicamentos, Comissão de Dispositivos Médicos para Diagnóstico in Vitro e Comissão Técnico-Científica de Cosmetologia.
 
-5 - Subdelegar com a faculdade de subdelegar no seu vice-presidente Dr. António Faria Vaz, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002:
+5 - Subdelegar com a faculdade de subdelegar no seu vice-presidente Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002:
 
 a) Autorizar a introdução no mercado de medicamentos de uso humano e renová-las, bem como suspendê-las e revogá-las por razões que não de saúde pública, nos termos do regime aprovado pelo [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção dada pelos Decretos-Leis n.os [249/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1993-380317), de 9 de Julho, [272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, [291/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-1998-241415), de 17 de Setembro, e [242/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2000-560266), de 26 de Setembro, [249/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2003-481731), de 11 de Outubro, [90/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2004-223427), de 20 de Abril, [95/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2004-223251), de 22 de Abril, e [97/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2004-223178), de 23 de Abril;
 
@@ -250,7 +252,7 @@ e) Suspender a autorização de introdução de medicamentos de uso humano inclu
 
 f) Autorizar, a título excepcional, a utilização de dispositivos médicos para diagnóstico in vitro, nos termos do disposto no [Decreto-Lei n.º 306/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-1997-688063), de 11 de Novembro.
 
-6 - Delegar com a faculdade de subdelegar no seu vogal, Dr. Manuel Martins das Neves Dias, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, no âmbito da gestão de recursos humanos sujeitos ao regime geral da função pública ou com relação jurídica de emprego privado e sem prejuízo dos poderes delegados e subdelegados nos dirigentes, a competência para a prática dos seguintes actos:
+6 - Delegar com a faculdade de subdelegar no seu vogal, Dr. [nome], nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, no âmbito da gestão de recursos humanos sujeitos ao regime geral da função pública ou com relação jurídica de emprego privado e sem prejuízo dos poderes delegados e subdelegados nos dirigentes, a competência para a prática dos seguintes actos:
 
 a) Autorizar o gozo e acumulação de férias e aprovar o respectivo plano anual;
 
@@ -268,7 +270,7 @@ g) Homologar os resultados da avaliação de desempenho;
 
 h) Exercer todas as demais competências conferidas por lei e pelo Regulamento Interno do INFARMED do Regulamento Interno do INFARMED, homologado pela portaria n.º 271/2003, de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, relativamente à esfera de intervenção da Direcção Financeira e Patrimonial, da Direcção Administrativa e de Recursos Humanos e do Sector de Planeamento e Controlo de Gestão.
 
-7 - Subdelegar com a faculdade de subdelegar no seu vogal Dr. Manuel Martins das Neves Dias, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002, relativamente a todos os funcionários do INFARMED com relação jurídica de emprego público:
+7 - Subdelegar com a faculdade de subdelegar no seu vogal Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho n.º 20 322/2002 (2.ª série), de 16 de Agosto, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002, relativamente a todos os funcionários do INFARMED com relação jurídica de emprego público:
 
 a) Conceder licenças sem vencimento por um ano ou de longa duração, bem como autorizar o regresso dos funcionários à actividade, nos termos do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março;
 
@@ -280,7 +282,7 @@ d) Autorizar a prestação e o pagamento de trabalho em dias de descanso semanal
 
 e) Autorizar a atribuição de horário acrescido, bem como fazê-lo cessar, nos termos dos regimes legais das carreiras.
 
-8 - Delegar com a faculdade de subdelegar na sua vogal, Dr.ª Maria Alexandra Barbosa Bordalo, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, todas as competências conferidas por lei e pelo Regulamento Interno do INFARMED, homologado pela portaria n.º 271/2003, de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, relativamente à esfera de intervenção da Direcção de Economia do Medicamento e Produtos de Saúde, da Direcção de Tecnologias e Sistemas de Informação, da Assessoria de Gestão da Qualidade e da Comissão de Farmacoeconomia.
+8 - Delegar com a faculdade de subdelegar na sua vogal, Dr.ª [nome], nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, todas as competências conferidas por lei e pelo Regulamento Interno do INFARMED, homologado pela portaria n.º 271/2003, de 3 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003, relativamente à esfera de intervenção da Direcção de Economia do Medicamento e Produtos de Saúde, da Direcção de Tecnologias e Sistemas de Informação, da Assessoria de Gestão da Qualidade e da Comissão de Farmacoeconomia.
 
 9 - Delegar com a faculdade de subdelegar, em cada membro do conselho de administração, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do CPA, a competência para autorizar despesas até ao limite de Euro 24 939,90.
 

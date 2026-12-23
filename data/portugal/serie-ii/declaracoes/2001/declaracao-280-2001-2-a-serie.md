@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Declaração n.º 280/2001 (2.ª série)
 
-Declaração n.º 280/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro, em exercício, Guilherme d'Oliveira Martins, declarou de utilidade pública, por despacho de 6 de Setembro de 2001, o Clube de Ténis de Évora, com sede em Évora.
+Declaração n.º 280/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro, em exercício, [nome], declarou de utilidade pública, por despacho de 6 de Setembro de 2001, o Clube de Ténis de Évora, com sede em Évora.
 
 13 de Setembro de 2001. - O Secretário-Geral, Alexandre Figueiredo.

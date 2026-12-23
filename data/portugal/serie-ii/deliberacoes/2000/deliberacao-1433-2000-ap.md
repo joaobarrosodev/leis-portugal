@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1433/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 6 de Julho de 2000:
 
-Teófilo Ângelo Carrasqueiro, enfermeiro graduado do quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido, por um ano, com efeitos a partir de 1 de Julho de 2000.
+[nome], enfermeiro graduado do quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido, por um ano, com efeitos a partir de 1 de Julho de 2000.
 
 26 de Julho de 2000. - O Administrador-Delegado, António Manuel Ascenso de Sousa Gomes.

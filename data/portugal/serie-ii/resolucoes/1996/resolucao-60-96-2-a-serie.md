@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2037717:por
-  label: "Prorrogada a nomeação de José António Moya Ribera pela RES.38/97(2ªSÉRIE).1997.05.21.PCM, DR.IIS [140] de 1997.06.20\0\
-    \0"
+  label: "Prorrogada a nomeação de [nome] pela RES.38/97(2ªSÉRIE).1997.05.21.PCM, DR.IIS [140] de 1997.06.20\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/38-1997-2037717
   date: '1997-05-21'
 article_structure:

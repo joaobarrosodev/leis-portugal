@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Torna-se público que no aviso n.º 16 829/2009, publicado no Diário da Repúbl
 
 «2.4.5 - Composição e identificação do júri:
 
-Presidente - chefe da Divisão Administrativa em regime de substituição, Dr. Rúben Filipe Fournier Costa Pereira;
+Presidente - chefe da Divisão Administrativa em regime de substituição, Dr. [nome];
 
-Vogais - técnica superior Dr.ª Sandra Patrícia Vieira Costa, que substituirá o presidente nas suas faltas e impedimentos, e coordenadora técnica da STLAM Regina Fátima Rocha Dias Cardoso;
+Vogais - técnica superior Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos, e coordenadora técnica da STLAM [nome];
 
-Vogais suplentes - assistente técnica Maria Luísa da Costa Espínola Brasil e técnica superior Jesuína Maria Barcelos Costa.»
+Vogais suplentes - assistente técnica [nome] e técnica superior [nome].»
 
 29 de Setembro de 2009. - A Presidente da Câmara, em exercício, Maria Luísa Cardoso Flores Brasil.
 

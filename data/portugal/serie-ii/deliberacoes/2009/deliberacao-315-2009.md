@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação de 30 de Dezembro de 2008 do Conselho Directivo do Instituto Portuário e dos Transportes Marítimos, I. P.:
 
-Frederico José de Freitas Soares - nomeado, precedendo concurso, Técnico de Informática Grau 3 Nível 1, da carreira de informática, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico de Informática Grau 3 Nível 1, da carreira de informática, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria José de Melo Brandão - nomeada, precedendo concurso, Técnico de Informática Grau 2 Nível 1, da carreira de informática, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, Técnico de Informática Grau 2 Nível 1, da carreira de informática, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2102194:por
 title: Deliberação n.º 1741/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Dr. Oleksandr Saychuk, na categoria
-  de assistente de medicina legal da carreira médica de medicina legal
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Dr. [nome], na categoria de
+  assistente de medicina legal da carreira médica de medicina legal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 10 de Novembro de 2009:
 
-Na sequência da homologação da lista de classificação final do processo de recrutamento de médicos, com a especialidade de medicina legal, que concluíram o respectivo internato médico na 1.ª época de 2009, no INML, I. P. para exercer funções na Delegação do Sul, aberto pelo aviso n.º 12773/2009, publicado no DR, n.º 139, 2.ª série, de 21 de Julho, torna-se público que se procedeu, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, à celebração de contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 31 de Outubro de 2009, com o Lic. Oleksandr Saychuk, na categoria de assistente de medicina legal, escalão 1, índice 120, da carreira médica, em regime de tempo completo, a que corresponde a remuneração mensal de 1.853,95(euro). (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
+Na sequência da homologação da lista de classificação final do processo de recrutamento de médicos, com a especialidade de medicina legal, que concluíram o respectivo internato médico na 1.ª época de 2009, no INML, I. P. para exercer funções na Delegação do Sul, aberto pelo aviso n.º 12773/2009, publicado no DR, n.º 139, 2.ª série, de 21 de Julho, torna-se público que se procedeu, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, à celebração de contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 31 de Outubro de 2009, com o Lic. [nome], na categoria de assistente de medicina legal, escalão 1, índice 120, da carreira médica, em regime de tempo completo, a que corresponde a remuneração mensal de 1.853,95(euro). (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 
 2 de Setembro de 2010. - O Director do Departamento de Administração Geral, Carlos Dias.
 

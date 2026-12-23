@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 38/2002 (2.ª série) - AP
 
-Declaração n.º 38/2002 (2.ª série) - AP. - Para os efeitos necessários, nos termos dos artigos 128.º, 133.º e 134.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, se declara que os actos de nomeação de Rosa Maria Dinis Capitão Oliveira e Cristina Maria Espregueira de Carvalho Sales Gomes, na categoria de enfermeiro-supervisor, são nulos, enquanto actos consequentes dos actos de homologação da lista de classificação final revogada por despacho do Ministro da Saúde de 20 de Maio de 2002, em sede de recurso contencioso interposto, respeitante às publicações insertas no Diário da República, 2.ª série, n.º 60, de 12 de Março de 2002, apêndice n.º 27.
+Declaração n.º 38/2002 (2.ª série) - AP. - Para os efeitos necessários, nos termos dos artigos 128.º, 133.º e 134.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, se declara que os actos de nomeação de [nome], na categoria de enfermeiro-supervisor, são nulos, enquanto actos consequentes dos actos de homologação da lista de classificação final revogada por despacho do Ministro da Saúde de 20 de Maio de 2002, em sede de recurso contencioso interposto, respeitante às publicações insertas no Diário da República, 2.ª série, n.º 60, de 12 de Março de 2002, apêndice n.º 27.
 
 25 de Outubro de 2002. - O Administrador-Delegado, Fernando M. Marques.

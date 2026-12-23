@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,49 +111,49 @@ Assim:
 
 Tendo em conta o perfil pretendido para os lugares de director de departamento dos serviços centrais a prover, o conselho directivo delibera, ao abrigo do disposto na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomear, em regime de comissão de serviço, previsto no Código do Trabalho, em conformidade com o artigo 16.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, pelo período de três anos:
 
-No cargo de director de departamento de Emprego o licenciado António Regalheiro Charana, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de departamento de Emprego o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de director de departamento de Formação Profissional o licenciado José Alberto das Neves Leitão, ao serviço deste Instituto em regime de requisição;
+No cargo de director de departamento de Formação Profissional o licenciado [nome], ao serviço deste Instituto em regime de requisição;
 
-No cargo de director do Departamento Financeiro e de Controlo de Gestão o licenciado António Maximino Gomes Oliveira, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director do Departamento Financeiro e de Controlo de Gestão o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de director de departamento de Desenvolvimento Organizacional e Estratégico a licenciada Sara Maria Murta Ribeiro Lopes, técnica superior assessora do quadro de pessoal deste Instituto;
+No cargo de director de departamento de Desenvolvimento Organizacional e Estratégico a licenciada [nome], técnica superior assessora do quadro de pessoal deste Instituto;
 
-No cargo de director da Assessoria Jurídica e de Auditoria, equiparado a director de departamento, o licenciado Luís Filipe Paulo Brandão, técnico superior do quadro pessoal do Tribunal de Contas;
+No cargo de director da Assessoria Jurídica e de Auditoria, equiparado a director de departamento, o licenciado [nome], técnico superior do quadro pessoal do Tribunal de Contas;
 
-No cargo de director da Assessoria de Sistemas de Informação, equiparado a director de departamento, o licenciado Pedro Miguel Marques Fontes, técnico superior do quadro pessoal deste Instituto.
+No cargo de director da Assessoria de Sistemas de Informação, equiparado a director de departamento, o licenciado [nome], técnico superior do quadro pessoal deste Instituto.
 
 Tendo em conta o perfil pretendido para os lugares de directores de serviços dos serviços centrais a prover, o conselho directivo delibera, nos termos dos artigos 20.º, 21.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomear, em regime de substituição:
 
-No cargo de directora de serviços do Gabinete de Estudos e Avaliação a licenciada Ana Cristina Pereira Alves de Sousa Faro, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços do Gabinete de Estudos e Avaliação a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços do Gabinete de Comunicação a licenciada Maria de Fátima Amaral Cerqueira, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços do Gabinete de Comunicação a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços do Gabinete de Instalações a licenciada Branca Isabel Rodrigues Branco Ferreira, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços do Gabinete de Instalações a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Informação e Orientação Profissional a licenciada Hélia Margarida Pereira Lourenço de Moura, conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Informação e Orientação Profissional a licenciada [nome], conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Promoção do Emprego o licenciado Alexandre Mata de Oliveira, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Promoção do Emprego o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Colocação a licenciada Maria Alice Coelho da Cunha Brandão, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Colocação a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Organização da Formação a licenciada Ana Paula Dias Mota Filipe, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Organização da Formação a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Coordenação da Oferta Formativa a licenciada Adélia Maria Ferreira da Costa, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Coordenação da Oferta Formativa a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços do Centro Nacional de Qualificação de Formadores a mestre Ana Cristina Carvalho Paulo, ao serviço deste Instituto em regime de requisição;
+No cargo de directora de serviços do Centro Nacional de Qualificação de Formadores a mestre [nome], ao serviço deste Instituto em regime de requisição;
 
-No cargo de directora dos Serviços Administrativos a licenciada Sandra Maria da Silva Alves, técnica superior assessora do quadro de pessoal deste Instituto;
+No cargo de directora dos Serviços Administrativos a licenciada [nome], técnica superior assessora do quadro de pessoal deste Instituto;
 
-No cargo de directora dos Serviços Financeiros a licenciada Ana Cristina Gaspar da Silva Alves, técnica superior consultora do quadro de pessoal deste Instituto, sem prejuízo da sua afectação à Assessoria Jurídica e de Auditoria aquando da cessação de funções no cargo;
+No cargo de directora dos Serviços Financeiros a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto, sem prejuízo da sua afectação à Assessoria Jurídica e de Auditoria aquando da cessação de funções no cargo;
 
-No cargo de director de serviços de Controlo de Gestão o licenciado Mário Rui Pinheiro Martins, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Controlo de Gestão o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Organização e Implementação de Processos a licenciada Clarisse Maria Patrício Tomé, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Organização e Implementação de Processos a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Pessoal a licenciada Isabel Maria de Araújo Flor Brites Lopes, técnica superior assessora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Pessoal a licenciada [nome], técnica superior assessora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Desenvolvimento de Competências a licenciada Ana Cristina da Costa de Almeida Mendes Pinto, técnica superior assessora do quadro de pessoal deste Instituto.
+No cargo de directora de serviços de Desenvolvimento de Competências a licenciada [nome], técnica superior assessora do quadro de pessoal deste Instituto.
 
 A presente deliberação produz efeitos nesta data.
 

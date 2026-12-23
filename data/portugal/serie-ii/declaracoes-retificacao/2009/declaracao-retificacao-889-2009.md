@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3366466:por
 title: Declaração de Rectificação n.º 889/2009
 short_title: null
-summary: Declaração de rectificação referente ao Prof. Doutor José Justino de Matos Barros Gomes
+summary: Declaração de rectificação referente ao Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 889/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, n.º 39, de 25 de Fevereiro de 2008, o [Despacho (extracto) n.º 5008/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/5008-2008-1039737) (2.ª Série), referente ao Professor Auxiliar Convidado, Doutor José Justino de Matos Barros Gomes, rectifica-se que onde se Lê: "com efeitos a partir de 23 de Setembro de 2008" deve ler-se "com efeitos a partir de 23 de Setembro de 2007"
+Por ter saído com inexactidão a publicação inserta no Diário da República, n.º 39, de 25 de Fevereiro de 2008, o [Despacho (extracto) n.º 5008/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/5008-2008-1039737) (2.ª Série), referente ao Professor Auxiliar Convidado, Doutor [nome], rectifica-se que onde se Lê: "com efeitos a partir de 23 de Setembro de 2008" deve ler-se "com efeitos a partir de 23 de Setembro de 2007"
 
 18 de Março de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.

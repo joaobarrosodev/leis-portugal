@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 468/2012
 
-A Quinta de Macieira de Sarnes foi edificada no século xvii, por patrocínio de Jerónimo de Távora Noronha e Cernache, num terreno constituído como vínculo pela sua família desde 1577.
+A Quinta de Macieira de Sarnes foi edificada no século xvii, por patrocínio de [nome], num terreno constituído como vínculo pela sua família desde 1577.
 
 A casa, de planta retangular, conjuga-se com a capela e respetiva sacristia, formando um conjunto que se dispõe em L. Trata-se de um edifício solarengo, com o ritmo dos alçados marcado pela disposição regular dos vãos, moldurados de acordo com a sua distribuição hierárquica pelas diferentes fachadas. O espaço interior original, que seguia o modelo típico da arquitetura civil seiscentista, foi muito alterado nos finais do século xix. A casa está implantada numa grande área verde, com zona agrícola, mata, jardim de buxo e um terreiro que precede o edifício.
 

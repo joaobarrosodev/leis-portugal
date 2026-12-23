@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Situada na Herdade da Represa, referenciada desde 1217, a Igreja de Nossa Senhora da Purificação da Represa é datável do início do século XVI, ainda que a sua feição quinhentista tenha sido alterada por uma importante campanha de obras barroca.
 
-Embora constitua um singelo templo rural, de tipologia comum no aro de Évora, destaca-se no seu interior um conjunto de património integrado de grande interesse, composto pelo revestimento azulejar do primeiro terço do século XVII, com padrões florais e geométricos, articulado com a talha dourada dos altares e com um acervo de pintura mural setecentista, contemporâneo do reinado de D. João V. Estas composições pictóricas, de temática profana e carácter ingénuo, cobrem os alçados laterais do coro baixo, narrando cenas da vida quotidiana rural que se distinguem pela sua raridade e valor documental.
+Embora constitua um singelo templo rural, de tipologia comum no aro de Évora, destaca-se no seu interior um conjunto de património integrado de grande interesse, composto pelo revestimento azulejar do primeiro terço do século XVII, com padrões florais e geométricos, articulado com a talha dourada dos altares e com um acervo de pintura mural setecentista, contemporâneo do reinado de [nome] composições pictóricas, de temática profana e carácter ingénuo, cobrem os alçados laterais do coro baixo, narrando cenas da vida quotidiana rural que se distinguem pela sua raridade e valor documental.
 
 A capela-mor conserva ainda um retábulo barroco de talha dourada e policromada, de transição do estilo nacional para o joanino.
 

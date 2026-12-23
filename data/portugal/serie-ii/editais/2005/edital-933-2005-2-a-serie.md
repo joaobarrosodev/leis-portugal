@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,17 +146,17 @@ Edital n.º 933/2005 (2.ª série). - Concurso documental para o provimento de u
 
 11 - Composição do júri:
 
-Presidente - Professora-coordenadora Maria Gabriela do Nascimento Martins Cavaco Calado.
+Presidente - Professora-coordenadora [nome].
 
-1.ª vogal efectiva - Professora-adjunta Gertrudes Maria Carola Silva, que substituirá a presidente nas suas faltas e impedimentos.
+1.ª vogal efectiva - Professora-adjunta [nome], que substituirá a presidente nas suas faltas e impedimentos.
 
-2.ª vogal efectiva - Professora-adjunta Maria Antonieta Pereira Carvalho de Palma Medeiros.
+2.ª vogal efectiva - Professora-adjunta [nome].
 
 Vogais suplentes:
 
-1.º Professor-coordenador João Manuel Galhanas Mendes.
+1.º Professor-coordenador [nome].
 
-2.º Professora-coordenadora Felismina Rosa Parreira Mendes.
+2.º Professora-coordenadora [nome].
 
 12 - As candidaturas devem ser formalizadas mediante requerimento, elaborado em papel normalizado, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de São João de Deus, entregue nos Serviços Administrativos ou enviado, registado com aviso de recepção, até ao termo do prazo, para Largo do Senhor da Pobreza, 7000-811 Évora. Do requerimento deverá constar:
 

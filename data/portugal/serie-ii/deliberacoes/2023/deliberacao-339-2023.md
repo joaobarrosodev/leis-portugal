@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 8 de março 2023, do procedimento concursal para ocupação de um posto de trabalho, na categoria de assessor, da carreira Técnico Superior de Saúde - Ramo Nutrição, do Centro Hospitalar do Tâmega e Sousa, E. P. E., de acordo com o [Aviso n.º 23116/2022](https://diariodarepublica.pt/dr/detalhe/aviso/23116-2022-204311792), publicado no Diário da República n.º 233, 2.ª série, de 5 de dezembro de 2022 e [Declaração de Retificação n.º 1063/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1063-2022-205103215), publicado no Diário da República n.º 245, 2.ª série, de 22 de dezembro de 2022:
 
-1.º Isabel Maria Correia Gomes - 18,00 valores.
+1.º [nome] - 18,00 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

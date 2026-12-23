@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ A concessão da medalha municipal de mérito é atribuída por deliberação tom
 
 A medalha municipal de mérito tem a seguinte constituição:
 
-1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie do Conde D. Henrique, a legenda "Medalha Municipal de Mérito", o nome do galardoado e a data da atribuição do galardão;
+1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie do [nome], a legenda "Medalha Municipal de Mérito", o nome do galardoado e a data da atribuição do galardão;
 
 2) Será provida de argola de suspensão, fivela e fita apropriada com 3 cm de largura no padrão de três faixas iguais, em pala, com as cores do município de Mangualde, sendo a central amarela, canevão ou alfinete, quando de trate de pessoas singulares, e de argola de suspensão, fita e fivela, quando se trate de entidades colectivas;
 
@@ -302,7 +304,7 @@ A concessão da medalha municipal de valor e altruísmo é atribuída por delibe
 
 A medalha municipal de valor e altruísmo tem a seguinte constituição:
 
-1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie de D. Teresa e a legenda "Medalha Municipal de Valor e Altruísmo", o nome do galardoado e a data da atribuição do galardão;
+1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie de [nome] e a legenda "Medalha Municipal de Valor e Altruísmo", o nome do galardoado e a data da atribuição do galardão;
 
 2) Será, ainda, constituída de argola de suspensão, fivela e fita apropriada com 3 cm de largura no padrão de quatro faixas iguais, em pala, com as cores do município de Mangualde e com alfinete;
 
@@ -328,7 +330,7 @@ A entrega desta condecoração será feita em sessão solene, de preferência no
 
 A medalha municipal de distinção tem a seguinte constituição:
 
-1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie de Gil Vicente e a legenda "Medalha Municipal de Distinção", o nome do galardoado e a data da atribuição do galardão;
+1) Módulo com 4 cm de diâmetro e 0,1 cm de espessura em prata. No anverso figurará o brasão do município de Mangualde e no reverso a efígie de [nome] e a legenda "Medalha Municipal de Distinção", o nome do galardoado e a data da atribuição do galardão;
 
 2) Será constituída de argola de suspensão, fivela e fita apropriada, com 3 cm de largura no padrão de cinco faixas iguais, em pala, com as cores do município de Mangualde;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 835/2023
 
-Por ter sido publicado, com inexatidão, no [Despacho n.º 10320/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10320-2023-222514935), inserto no Diário da República, 2.ª série, n.º 195, de 9 outubro de 2023, dado referente à homologação da classificação profissional da docente Maria Dolores Silvério Diogo na sequência da conclusão do curso de profissionalização em serviço, retifica-se que, na col. «Classificação profissional», onde se lê «14,5 (catorze, cinco) valores» deve ler-se «15,5 (quinze, cinco) valores».
+Por ter sido publicado, com inexatidão, no [Despacho n.º 10320/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10320-2023-222514935), inserto no Diário da República, 2.ª série, n.º 195, de 9 outubro de 2023, dado referente à homologação da classificação profissional da docente [nome] na sequência da conclusão do curso de profissionalização em serviço, retifica-se que, na col. «Classificação profissional», onde se lê «14,5 (catorze, cinco) valores» deve ler-se «15,5 (quinze, cinco) valores».
 
 17 de outubro de 2023. - A Diretora-Geral da Administração Escolar, Susana Maria Godinho Barreira Castanheira Lopes.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2809697:por
 title: Deliberação (extracto) n.º 2638/2008
 short_title: null
-summary: Nomeação como técnico principal de terapia da fala de Pedro Manuel Aires de Sousa
+summary: Nomeação como técnico principal de terapia da fala de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extracto
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Lisboa Norte, EPE de 29 de Julho de 2008, nomeado técnico especialista de terapia da fala nos termos dos artigos 6.º e 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21.12:
 
-Pedro Manuel Aires de Sousa, técnico de 1.ª classe de terapia da fala, nomeado definitivamente, precedendo concurso, técnico principal de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação.
+[nome], técnico de 1.ª classe de terapia da fala, nomeado definitivamente, precedendo concurso, técnico principal de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação.
 
 17 de Setembro de 2008. - O Director do Serviço de Recursos Humanos, Jorge Alves.

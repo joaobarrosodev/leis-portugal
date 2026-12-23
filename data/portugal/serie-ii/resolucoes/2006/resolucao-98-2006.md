@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 # Resolução n.º 98/2006
 
-Clarinda da Silva Lage, Fernando Joaquim Lage Barros e mulher, Maria José da Ascensão Moutinho Barros, intentaram no Tribunal Administrativo e Fiscal do Porto providência cautelar, requerendo a suspensão da eficácia do acto administrativo correspondente à declaração de utilidade pública e a intimação para abstenção de conduta por parte da administração com pedido de decretamento provisório, processo n.º 2179/06.9 BEPRT-A na pendência da acção administrativa especial de pretensão conexa com acto administrativo, correndo tal processo no mencionado Tribunal sob o n.º 2179/06.9BEPRT.
+[nome], [nome] e mulher, [nome], intentaram no Tribunal Administrativo e Fiscal do Porto providência cautelar, requerendo a suspensão da eficácia do acto administrativo correspondente à declaração de utilidade pública e a intimação para abstenção de conduta por parte da administração com pedido de decretamento provisório, processo n.º 2179/06.9 BEPRT-A na pendência da acção administrativa especial de pretensão conexa com acto administrativo, correndo tal processo no mencionado Tribunal sob o n.º 2179/06.9BEPRT.
 
 Considerando:
 
 Que pelo despacho SEAOP n.º 18 352-B/2004 (2.ª série), de 10 de Agosto de 2004, publicado no Diário da República, 2.ª série, n.º 205, de 31 de Agosto de 2004, praticado no uso da delegação de competências ao abrigo do artigo 161.º do Estatuto das Estradas Nacionais, aprovado pela [Lei n.º 2037](https://diariodarepublica.pt/dr/detalhe/lei/2037-1949-264568), de 19 de Agosto de 1949, foi declarada a utilidade pública, com carácter de urgência, da expropriação de um conjunto de parcelas de terreno necessárias à execução da obra SCUT do Grande Porto - A 4-IP 4 - sublanço Via Norte - Águas Santas (do quilómetro 0+000 ao quilómetro 3+297);
 
-Que entre as parcelas abrangidas pela mencionada declaração de utilidade pública da expropriação encontra-se a parcela n.º 37, terreno com a área total de 21 461 m2, inscrito na matriz predial de Leça do Balio sob o artigo 60-R e descrito na Conservatória do Registo Predial do Concelho de Matosinhos sob o n.º 01993/130799, correspondendo a uma expropriação total;
+Que entre as parcelas abrangidas pela mencionada declaração de utilidade pública da expropriação encontra-se a parcela n.º 37, terreno com a área total de 21 461 m2, inscrito na matriz predial de Leça do Balio sob o artigo [número]R e descrito na Conservatória do Registo Predial do Concelho de Matosinhos sob o n.º [número], correspondendo a uma expropriação total;
 
 Que a urgência das expropriações dos bens imóveis para a execução desta obra se fundamenta no disposto no artigo 161.º do Estatuto das Estradas Nacionais, aprovado pela [Lei n.º 2037](https://diariodarepublica.pt/dr/detalhe/lei/2037-1949-264568), de 19 de Agosto de 1949, e no n.º 1 da base XXII do [Decreto-Lei n.º 189/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-2002-173758), de 28 de Agosto;
 

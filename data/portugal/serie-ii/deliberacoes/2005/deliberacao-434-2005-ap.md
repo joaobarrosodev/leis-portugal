@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,63 +96,63 @@ Deliberação n.º 434/2005 - AP. - Por deliberação de sessão de 3 de Maio de
 
 Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de enfermeiro nível 1, com efeitos às datas abaixo indicadas:
 
-Alexandra Maria Fernandes de Jesus - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Ana Maria Pereira de Almeida Santos - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Ana Matilde Ferreira dos Reis Barreto Quintas - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Ana Paula Ramalho Padilha Moreira - 13 de Setembro de 2004.
+[nome] - 13 de Setembro de 2004.
 
-Babita Surykant - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Cátia Sofia Conceição Carvalho Sena - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Célia Regina Marques Pereira - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
-Cristina Maria Bento Gordo - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Cristina Maria Dominguez - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Filipa Andreia Gomes dos Santos - 7 de Setembro de 2004.
+[nome] - 7 de Setembro de 2004.
 
-Isabel Maria Barreira Curto - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Isabel Maria de Sousa Koch Fritz - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-José Gregório Gonçalves Oliveira - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Liliana Pereira da Silva - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Lino Daniel Correia Dias - 1 de Agosto de 2004.
+[nome] - 1 de Agosto de 2004.
 
-Luís Filipe Félix Tomás - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Márcia Isabel Sardinha Carranca - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Marco Paulo Lopes de Oliveira - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Marta Alexandra Ramos Fonseca - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
-Marta Alexandra Ribeiro Brites - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Patrícia Sofia Jerónimo Duarte - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Pedro Miguel Barroqueiro Martins - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Raquel Alexandra Bruno Robalo - 9 de Agosto de 2004.
+[nome] - 9 de Agosto de 2004.
 
-Sandra Maria Monteiro Henriques - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Sílvia Margarida Gregório Vasconcelos - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Sónia Patrícia da Costa Semedo - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Susana Barreiros Franco - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
-Susana Isabel Fernandes Amado - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Vera Mónica Cuco Magarreiro - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

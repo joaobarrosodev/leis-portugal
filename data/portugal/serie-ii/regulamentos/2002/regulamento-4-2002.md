@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ O Instituto de Seguros de Portugal emite, ao abrigo do disposto no artigo 4.º d
 
 ### CAPÍTULO III — Procedimentos de pagamento
 
-3 - O montante devido aos governos civis deverá ser depositado, no prazo previsto no n.º 4, na conta n.º 0697801822226 da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal - CRC".
+3 - O montante devido aos governos civis deverá ser depositado, no prazo previsto no n.º 4, na conta n.º [número] da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal - CRC".
 
 ### CAPÍTULO IV — Envio de informação
 

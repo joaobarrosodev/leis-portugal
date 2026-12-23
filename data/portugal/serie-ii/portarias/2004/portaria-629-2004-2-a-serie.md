@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de oficiais TPAA:
 
 ALF:
 
-ASPOFG TPAA (060375-K) Orlando Lopes Antunes Peres, DP.
+ASPOFG TPAA ([número]) [nome], DP.
 
-ASPOFG TPAA (057506-C) João Manuel dos Santos Quintas, GAEMFA.
+ASPOFG TPAA ([número]) [nome], GAEMFA.
 
 ALF GRAD TEN:
 
-TEN TPAA (120308-J) Dora Maria Moreira Soares, DP.
+TEN TPAA ([número]) [nome], DP.
 
 ALF:
 
-ASPOFG TPAA (078659-E) António Manuel Peva Soares, BA 4.
+ASPOFG TPAA ([número]) [nome], BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

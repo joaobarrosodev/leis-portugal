@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções na Escola Superior Dr. Lopes Dias - Instituto Politécnico de Castelo Branco, na Universidade Católica Portuguesa e na Universidade de Évora.
+[nome], Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções na Escola Superior Dr. Lopes Dias - Instituto Politécnico de Castelo Branco, na Universidade Católica Portuguesa e na Universidade de Évora.
 
-António Miguel Valente Vasques, Enfermeiro exercendo funções na UCSP de Serpa, acumulando funções no Hospital São Paulo Serpa.
+[nome], Enfermeiro exercendo funções na UCSP de Serpa, acumulando funções no Hospital São Paulo Serpa.
 
-Isabel Maria Sevinate Espinho, Técnica Superior de Serviço Social exercendo funções no serviço social, acumulando funções no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia - Beja
+[nome], Técnica Superior de Serviço Social exercendo funções no serviço social, acumulando funções no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia - Beja
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

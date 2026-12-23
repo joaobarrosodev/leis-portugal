@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 559/2004 (2.ª série). - Por portaria do GEN CEME de 7 de Abril de 2004, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea d) do artigo 217.º e no artigo 241.º do referido Estatuto, o seguinte militar:
 
-MAJ ART 01406885, António Joaquim Olivença Galindro.
+MAJ ART [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Março de 2004, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR ART 17815284, João Paulo da Costa Salgado.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR ART [número], [nome].
 
 22 de Abril de 2004. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

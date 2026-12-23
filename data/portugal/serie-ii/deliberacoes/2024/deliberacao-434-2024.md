@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 434/2024
 
-O Conselho de Administração (CA), sem prejuízo do direito de avocação, ao abrigo da alínea f) da cláusula VIII do protocolo que criou o Centro de Formação Profissional para o Comércio e Afins - CECOA (adiante designado por Centro), homologado pela portaria n.º 510/86, publicado no Diário da República de 10 de setembro, delega na Diretora, Sandra Maria do Carmo Dias, competência para exercer os seguintes poderes:
+O Conselho de Administração (CA), sem prejuízo do direito de avocação, ao abrigo da alínea f) da cláusula VIII do protocolo que criou o Centro de Formação Profissional para o Comércio e Afins - CECOA (adiante designado por Centro), homologado pela portaria n.º 510/86, publicado no Diário da República de 10 de setembro, delega na Diretora, [nome], competência para exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 
@@ -158,11 +160,11 @@ d) O aluguer temporário de espaços para formação deverá ser efetuado no res
 
 e) É expressamente vedada a aquisição de bens sumptuários ou supérfluos.
 
-3.2 - As contas bancárias abertas só poderão ser movimentadas mediante duas assinaturas, sendo uma a da Dr.ª Sandra Maria do Carmo Dias.
+3.2 - As contas bancárias abertas só poderão ser movimentadas mediante duas assinaturas, sendo uma a da Dr.ª [nome].
 
 3.3 - A presente delegação de competências torna-se eficaz e produz efeitos a partir da data da sua publicação e pode ser subdelegada com conhecimento prévio do CA.
 
-3.4 - Consideram-se ratificados todos os atos praticados por Sandra Maria do Carmo Dias, enquanto Diretora deste Centro, desde a sua nomeação, até à data de produção de efeitos desta Delegação de Competências, que se mostrem conformes a esta subdelegação de competências.
+3.4 - Consideram-se ratificados todos os atos praticados por [nome], enquanto Diretora deste Centro, desde a sua nomeação, até à data de produção de efeitos desta Delegação de Competências, que se mostrem conformes a esta subdelegação de competências.
 
 2 de fevereiro de 2024. - A Presidente do Conselho de Administração, Elsa Maria Dinis dos Santos.
 

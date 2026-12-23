@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:73160828:por
 title: Regulamento n.º 45/2016
 short_title: null
-summary: Regulamento de Atribuição e Gestão da Habitação Social da Figueira Domus - Empresa Municipal de Gestão de Habitação
-  da Figueira da Foz, E. M.
+summary: Regulamento de Atribuição e Gestão da Habitação Social da [nome] - Empresa Municipal de Gestão de Habitação da Figueira
+  da Foz, E. M.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,23 +201,23 @@ A política social de habitação a prosseguir pelo município da Figueira da Fo
 
 Em matéria de habitação, a [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562) de 14 de setembro, atribuiu às câmaras municipais competência para fomentar e gerir o parque habitacional de arrendamento social.
 
-Posteriormente, e no que ao Concelho da Figueira da Foz concerne, na sequência das deliberações de Câmara de 17.03.2000 e da Assembleia Municipal 19.04.2000, foi criada a Figueira Domus, E. M. ao abrigo do disposto na alínea a) do n.º 1 e n.º 3 do artigo 4.º da [Lei n.º 58/98](https://diariodarepublica.pt/dr/detalhe/lei/58-1998-437233), de 18 de agosto e da alínea 1) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro com as alterações introduzidas peja Lei n.º, 5-A/2002, de 11 de janeiro.
+Posteriormente, e no que ao Concelho da Figueira da Foz concerne, na sequência das deliberações de Câmara de 17.03.2000 e da Assembleia Municipal 19.04.2000, foi criada a [nome], E. M. ao abrigo do disposto na alínea a) do n.º 1 e n.º 3 do artigo 4.º da [Lei n.º 58/98](https://diariodarepublica.pt/dr/detalhe/lei/58-1998-437233), de 18 de agosto e da alínea 1) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro com as alterações introduzidas peja Lei n.º, 5-A/2002, de 11 de janeiro.
 
 Por delegação da Câmara Municipal da Figueira da Foz a Empresa Municipal de Habitação, E. M., tem por objeto, o desenvolvimento da habitação social no concelho da Figueira da Foz e a gestão e exploração do parque habitacional propriedade da Câmara Municipal da Figueira da Foz e dos fogos de que a empresa é proprietária.
 
-Consagrando o princípio Constitucional de que todos têm direito para si e para a sua família, a uma habitação de dimensão adequada, em condições de higiene e conforto e que preserve a intimidade pessoal e a privacidade familiar, a Câmara Municipal da Figueira da Foz e a Figueira Domus, E. M. têm promovido a construção de habitações a custos controlados, que deverão ser habitadas por famílias, comprovadamente de reduzidos recursos financeiros, pois à Administração deverá caber apenas uma função supletiva e não interventora no mercado habitacional.
+Consagrando o princípio Constitucional de que todos têm direito para si e para a sua família, a uma habitação de dimensão adequada, em condições de higiene e conforto e que preserve a intimidade pessoal e a privacidade familiar, a Câmara Municipal da Figueira da Foz e a [nome], E. M. têm promovido a construção de habitações a custos controlados, que deverão ser habitadas por famílias, comprovadamente de reduzidos recursos financeiros, pois à Administração deverá caber apenas uma função supletiva e não interventora no mercado habitacional.
 
 A atribuição de um fogo não é a finalização do processo de melhoria de condições habitacionais, mas sim o início de um processo de socialização e de melhoria da qualidade habitacional dos munícipes.
 
-Neste sentido, cabendo à Figueira Domus, E. M. a gestão de todos os fogos destinados à habitação social do Concelho da Figueira da Foz, aprova-se o presente Regulamento que define o quadro normativo dos direitos e deveres dos candidatos à habitação e as regras de residência e de utilização das habitações.
+Neste sentido, cabendo à [nome], E. M. a gestão de todos os fogos destinados à habitação social do Concelho da Figueira da Foz, aprova-se o presente Regulamento que define o quadro normativo dos direitos e deveres dos candidatos à habitação e as regras de residência e de utilização das habitações.
 
 Pretende-se, assim, assegurar um melhor e mais justo apoio às famílias carenciadas, mas também exigir do cidadão ou candidato apoiado uma maior consciência e responsabilidade, nomeadamente na boa gestão.
 
 Em face dos reiterados comportamentos de incumprimento, de práticas de conduta pouco disciplinadas e um histórico de generalizado sentimento de impunidade, a presente alteração regulamentar consagra a implementação de medidas concretas de reposição da legalidade com o fito de pugnar por um maior cumprimento dos deveres Legais e Regulamentares.
 
-Foram abolidas as disposições relativas a coimas e contraordenações, passando a ser levados a cabo procedimentos de fiscalização e reposição imediata da legalidade pelos serviços da Figueira Domus, E. M., e sempre que necessário com o recurso a outras autoridades.
+Foram abolidas as disposições relativas a coimas e contraordenações, passando a ser levados a cabo procedimentos de fiscalização e reposição imediata da legalidade pelos serviços da [nome], E. M., e sempre que necessário com o recurso a outras autoridades.
 
-Sendo certo que, a gestão deste parque habitacional, se concretiza através da prática pela Figueira Domus, E. M. de todos os atos, previstos nos respetivos Estatutos, necessários para o efeito, designadamente, através da celebração de contratos de arrendamento de fogos devolutos, da cobrança de rendas e sua atualização, da resolução de contratos de arrendamento, da execução de obras de reparação, beneficiação e conservação e da promoção das ações administrativas necessárias para execução dos contratos de arrendamento celebrados.
+Sendo certo que, a gestão deste parque habitacional, se concretiza através da prática pela [nome], E. M. de todos os atos, previstos nos respetivos Estatutos, necessários para o efeito, designadamente, através da celebração de contratos de arrendamento de fogos devolutos, da cobrança de rendas e sua atualização, da resolução de contratos de arrendamento, da execução de obras de reparação, beneficiação e conservação e da promoção das ações administrativas necessárias para execução dos contratos de arrendamento celebrados.
 
 Ora, o Regulamento de Habitação Social em vigor, aprovado pela Câmara da Figueira da Foz, em 18.12.2012 e em Assembleia Municipal de 28 de dezembro de 2012, encontra-se desatualizado, face à evolução legislativa, nomeadamente com a entrada em vigor da Lei n.º 81/ 2014, de 19 de dezembro que estabelece o novo regime do arrendamento apoiado para a habitação.
 
@@ -229,15 +231,15 @@ Após consulta pública, nos termos do artigo 101.º do Código de Procedimento 
 
 ###### Artigo 1.º — Leis habilitantes
 
-Este Regulamento tem como legislação habilitante, os artigos 65.º e 241.º da Constituição da República Portuguesa, a alínea k), n.º 1 do artigo 33.º e a alínea g), n.º 1, do artigo 25.º ambos do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o [Decreto-Lei n.º 797/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/797-1976-407338), de 6 de novembro, regulamentado pelo [Decreto Regulamentar n.º 50/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/50-1977-255250), de 1 de agosto, a [Portaria n.º 288/83](https://diariodarepublica.pt/dr/detalhe/portaria/288-1983-310450), de 17 de março, a [Lei n.º 6/2006](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853) de 27 de fevereiro, com as alterações introduzidas pela [Lei n.º 31/2012](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), de 14 de agosto e pela [Lei n.º 79/2014](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851) de 19 de dezembro, a [Lei n.º 53-B/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-b-2006-197489), de 29 de dezembro, [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro, [Lei n.º 42/2014](https://diariodarepublica.pt/dr/detalhe/lei/42-2014-25345899), de 11 de julho e [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397) de 7 de janeiro bem como o protocolo celebrado entre a Município da Figueira da Foz e a Empresa Municipal Figueira Domus, E. M., aprovado em reunião de Câmara Municipal de 03 de fevereiro de 2014 e em sessão de Assembleia Municipal de 28 de fevereiro de 2014.
+Este Regulamento tem como legislação habilitante, os artigos 65.º e 241.º da Constituição da República Portuguesa, a alínea k), n.º 1 do artigo 33.º e a alínea g), n.º 1, do artigo 25.º ambos do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o [Decreto-Lei n.º 797/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/797-1976-407338), de 6 de novembro, regulamentado pelo [Decreto Regulamentar n.º 50/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/50-1977-255250), de 1 de agosto, a [Portaria n.º 288/83](https://diariodarepublica.pt/dr/detalhe/portaria/288-1983-310450), de 17 de março, a [Lei n.º 6/2006](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853) de 27 de fevereiro, com as alterações introduzidas pela [Lei n.º 31/2012](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), de 14 de agosto e pela [Lei n.º 79/2014](https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851) de 19 de dezembro, a [Lei n.º 53-B/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-b-2006-197489), de 29 de dezembro, [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro, [Lei n.º 42/2014](https://diariodarepublica.pt/dr/detalhe/lei/42-2014-25345899), de 11 de julho e [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397) de 7 de janeiro bem como o protocolo celebrado entre a Município da Figueira da Foz e a Empresa Municipal [nome], E. M., aprovado em reunião de Câmara Municipal de 03 de fevereiro de 2014 e em sessão de Assembleia Municipal de 28 de fevereiro de 2014.
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento define e estabelece o regime jurídico, regras e condições aplicáveis à gestão do parque habitacional de arrendamento social propriedade do Município da Figueira da Foz e da Figueira Domus, E. M.
+O presente Regulamento define e estabelece o regime jurídico, regras e condições aplicáveis à gestão do parque habitacional de arrendamento social propriedade do Município da Figueira da Foz e da [nome], E. M.
 
 ###### Artigo 3.º — Âmbito
 
-1 - O presente Regulamento visa disciplinar os critérios de atribuição e gestão das habitações que integram todo o património de habitação social municipal e da Figueira Domus, E. M., através de procedimento concursal, designadamente definindo as condições de acesso e critérios de seleção para arrendamento social, em regime de arrendamento apoiado dessas habitações e aplica-se a toda a circunscrição territorial do Município da Figueira da Foz.
+1 - O presente Regulamento visa disciplinar os critérios de atribuição e gestão das habitações que integram todo o património de habitação social municipal e da [nome], E. M., através de procedimento concursal, designadamente definindo as condições de acesso e critérios de seleção para arrendamento social, em regime de arrendamento apoiado dessas habitações e aplica-se a toda a circunscrição territorial do Município da Figueira da Foz.
 
 2 - O presente Regulamento tem como objeto estabelecer regras a que obedecem as relações de utilização das habitações sociais do Município da Figueira da Foz.
 
@@ -251,13 +253,13 @@ O presente Regulamento define e estabelece o regime jurídico, regras e condiç�
 
 1 - A atribuição do direito à habitação efetiva-se mediante a apreciação e classificação dos pedidos de habitação, apresentados pelos interessados, nos termos do presente Regulamento e da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
 
-2 - O Conselho de Administração da Empresa Municipal Figueira Domus, E. M. pode deliberar excecionalmente a atribuição de uma habitação de acordo com o estatuído no artigo 20.º do presente Regulamento.
+2 - O Conselho de Administração da Empresa Municipal [nome], E. M. pode deliberar excecionalmente a atribuição de uma habitação de acordo com o estatuído no artigo 20.º do presente Regulamento.
 
 3 - A competência para acionar a atribuição de habitação referida no número anterior é do Conselho de Administração.
 
 4 - Residência Partilhada - alguns fogos de tipologia superior poderão ser atribuídos, sempre que possível, a famílias isoladas, combatendo a exclusão social, solidão e permitindo a partilha de despesas e a libertação de fogos tipologia T1 para famílias jovens que dela necessitem para o início de vida e não reúnam condições para outra candidatura alternativa mais adequada combatendo a exclusão social, a solidão, e permitindo a partilha de despesas e a "libertação" de fogos.
 
-5 - A Figueira Domus, E. M., pode ceder fogos a entidades que prossigam fins sociais (Instituições Particulares de Solidariedade Social e outras) no âmbito de protocolos e projetos que visam promover apoios e soluções a situações consideradas urgentes nomeadamente, violência doméstica, apoio a residência hospitalar, entre outras.
+5 - A [nome], E. M., pode ceder fogos a entidades que prossigam fins sociais (Instituições Particulares de Solidariedade Social e outras) no âmbito de protocolos e projetos que visam promover apoios e soluções a situações consideradas urgentes nomeadamente, violência doméstica, apoio a residência hospitalar, entre outras.
 
 ###### Artigo 5.º — Critérios de atribuição
 
@@ -275,13 +277,13 @@ c) Número de elementos no agregado familiar com idade igual ou superior a 65 an
 
 d) Número de dependentes no agregado;
 
-e) Data mais antiga de entrada do pedido comprovada pelo registo do formulário no sistema de gestão documental da Figueira Domus, E. M..
+e) Data mais antiga de entrada do pedido comprovada pelo registo do formulário no sistema de gestão documental da [nome], E. M..
 
 ###### Artigo 6.º — Adequação das habitações
 
 1 - A habitação deve ser adequada à dimensão, estrutura e características do agregado familiar, de modo a evitar situações de sub ocupação ou sobre ocupação, tendo em conta a tabela em Anexo III, junta ao presente Regulamento.
 
-2 - A tipologia da habitação a atribuir pode ser a imediatamente superior à mínima prevista na tabela referida no número anterior, se tal se justificar mediante análise e prévio parecer técnico dos serviços da Figueira Domus, E. M..
+2 - A tipologia da habitação a atribuir pode ser a imediatamente superior à mínima prevista na tabela referida no número anterior, se tal se justificar mediante análise e prévio parecer técnico dos serviços da [nome], E. M..
 
 3 - São fundamentos elegíveis para o parecer técnico, razões materiais, patologias físicas e psíquicas devidamente comprovadas.
 
@@ -323,7 +325,7 @@ c) Tenha beneficiado de indemnização em alternativa à atribuição de uma hab
 
 2 - As situações previstas nas alíneas a) e b) do número anterior podem não constituir impedimento, se até à data da celebração do contrato em regime de arrendamento apoiado, for feita a prova da sua cessação.
 
-3 - Ainda no respeitante à alínea a) do número anterior, sempre que seja invocado e comprovado que o prédio ou fração não está em condições de satisfazer o fim habitacional, ou que o direito relativo ao mesmo é detido ou adquirido apenas em parte por membros do agregado familiar, cabe à Figueira Domus, E. M. avaliar a situação e decidir sobre a possibilidade de acesso deste agregado à atribuição de habitação ou à manutenção do arrendamento, consoante for o caso.
+3 - Ainda no respeitante à alínea a) do número anterior, sempre que seja invocado e comprovado que o prédio ou fração não está em condições de satisfazer o fim habitacional, ou que o direito relativo ao mesmo é detido ou adquirido apenas em parte por membros do agregado familiar, cabe à [nome], E. M. avaliar a situação e decidir sobre a possibilidade de acesso deste agregado à atribuição de habitação ou à manutenção do arrendamento, consoante for o caso.
 
 4 - Fica impedido de aceder a uma habitação no regime de arrendamento apoiado por um período de 2 anos:
 
@@ -333,7 +335,7 @@ b) O arrendatário ou o elemento do agregado familiar do arrendatário que ceda 
 
 c) A pessoa que tenha ocupado ilicitamente ou tenha sido sujeita a despejo de uma habitação social detida por entidades das administrações direta e indireta do Estado, das regiões autónomas, das autarquias locais, do setor público empresarial e dos setores empresariais regionais, intermunicipais e municipais, que por elas sejam arrendadas ou subarrendadas com rendas calculadas em função dos rendimentos dos agregados familiares a que se destinam.
 
-5 - O arrendatário deve comunicar à Figueira Domus, E. M., a existência de uma situação de impedimento, no seu caso ou relativo a qualquer membro do seu agregado familiar, no prazo máximo de 30 dias a contar da data da ocorrência.
+5 - O arrendatário deve comunicar à [nome], E. M., a existência de uma situação de impedimento, no seu caso ou relativo a qualquer membro do seu agregado familiar, no prazo máximo de 30 dias a contar da data da ocorrência.
 
 6 - O impedimento relativo a um dos membros do agregado familiar é extensivo a todos os seus membros.
 
@@ -343,9 +345,9 @@ c) A pessoa que tenha ocupado ilicitamente ou tenha sido sujeita a despejo de um
 
 1 - A inscrição do candidato formaliza-se pela entrega de formulário adequado devidamente preenchido.
 
-2 - O formulário é elaborado pelos serviços competentes da Figueira Domus, E. M., e aprovado pelo Conselho de Administração.
+2 - O formulário é elaborado pelos serviços competentes da [nome], E. M., e aprovado pelo Conselho de Administração.
 
-3 - O formulário encontra-se disponível na página da Figueira Domus, E. M. em www.figueiradomus.pt, em suporte digital e na sede da Empresa, em suporte papel
+3 - O formulário encontra-se disponível na página da [nome], E. M. em www.figueiradomus.pt, em suporte digital e na sede da Empresa, em suporte papel
 
 4 - O formulário de inscrição deve obrigatoriamente ser acompanhado dos seguintes documentos:
 
@@ -397,29 +399,29 @@ a) O candidato deve comprovar a sua situação socioprofissional, bem como dos r
 
 17) "Informação escrita não relativa a Prédios", emitida junto da Conservatória do Registo Predial, onde conste a informação relativa a inexistência de bens imóveis, quando não seja possível o acesso aos dados por outros meios legalmente consagrados.
 
-5 - A Figueira Domus, E. M. pode, a todo o tempo, solicitar aos candidatos e demais elementos do agregado esclarecimentos complementares, para a instrução ou atualização dos respetivos processos.
+5 - A [nome], E. M. pode, a todo o tempo, solicitar aos candidatos e demais elementos do agregado esclarecimentos complementares, para a instrução ou atualização dos respetivos processos.
 
 ###### Artigo 12.º — Veracidade ou falsidade das declarações
 
 1 - A prestação de falsas declarações, a omissão dolosa de informação ou a utilização de meio fraudulento por parte dos candidatos e agregado familiar no âmbito ou para efeito do procedimento de atribuição de uma habitação, determina a exclusão da candidatura ou o cancelamento da inscrição, por um período de dois anos, sem prejuízo de outras sanções legalmente aplicáveis.
 
-2 - Os candidatos serão notificados da exclusão da candidatura ou do cancelamento da inscrição por carta registada, ou por anúncio quando o número de interessados for superior a 50, a ser publicado no sítio oficial na internet e na sede da Figueira Domus, E. M..
+2 - Os candidatos serão notificados da exclusão da candidatura ou do cancelamento da inscrição por carta registada, ou por anúncio quando o número de interessados for superior a 50, a ser publicado no sítio oficial na internet e na sede da [nome], E. M..
 
 3 - Os candidatos excluídos ou cuja inscrição tenha sido cancelada nos termos do artigo anterior, dispõem de um prazo não inferior a 10 dias para se pronunciarem em sede de audiência de interessados.
 
 ###### Artigo 13.º — Confirmação, atualização das declarações
 
-1 - Para efeito da apreciação do pedido referido no artigo 11.º, a Figueira Domus, E. M., pode a qualquer momento, exigir ao candidato e respetivo agregado familiar a apresentação de documentos comprovativos das declarações prestadas.
+1 - Para efeito da apreciação do pedido referido no artigo 11.º, a [nome], E. M., pode a qualquer momento, exigir ao candidato e respetivo agregado familiar a apresentação de documentos comprovativos das declarações prestadas.
 
 2 - O candidato é notificado para o fazer, no prazo máximo de 10 dias úteis, através de carta registada, sob pena de deserção do procedimento.
 
 3 - Considera-se regularmente notificado o interessado, cuja notificação enviada para o domicílio do requerente, não seja por ele reclamada.
 
-4 - Os dados respeitantes ao candidato e respetivo agregado podem ainda e a todo o tempo, ser confirmados pela Figueira Domus, E. M., junto de qualquer entidade pública ou privada, nomeadamente nos termos do exarado no n.º 1 do artigo 31.º e do n.º 2 do artigo 33.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
+4 - Os dados respeitantes ao candidato e respetivo agregado podem ainda e a todo o tempo, ser confirmados pela [nome], E. M., junto de qualquer entidade pública ou privada, nomeadamente nos termos do exarado no n.º 1 do artigo 31.º e do n.º 2 do artigo 33.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
 
-5 - Sempre que entenda necessário, a Figueira Domus, E. M., procede a inquérito sobre a situação habitacional, social e económica dos candidatos com o fito de consubstanciar os processos de análise com vista à atribuição de fogos.
+5 - Sempre que entenda necessário, a [nome], E. M., procede a inquérito sobre a situação habitacional, social e económica dos candidatos com o fito de consubstanciar os processos de análise com vista à atribuição de fogos.
 
-6 - Durante a vigência do processo de atribuição ou sempre que se verifiquem alterações supervenientes de residência, composição do agregado familiar ou do valor dos seus rendimentos, é obrigação do candidato informar a Figueira Domus, E. M., dos dados atualizados, através de formulário adequado, disponível na página da empresa em www.figueiradomus.pt em suporte digital, ou na empresa em suporte de papel.
+6 - Durante a vigência do processo de atribuição ou sempre que se verifiquem alterações supervenientes de residência, composição do agregado familiar ou do valor dos seus rendimentos, é obrigação do candidato informar a [nome], E. M., dos dados atualizados, através de formulário adequado, disponível na página da empresa em www.figueiradomus.pt em suporte digital, ou na empresa em suporte de papel.
 
 7 - O preenchimento de todas as condições de admissibilidade é, até ao ato de atribuição, condição essencial e obrigatória ao processo de seleção das famílias ou indivíduos na atribuição de habitação social.
 
@@ -435,13 +437,13 @@ a) O candidato deve comprovar a sua situação socioprofissional, bem como dos r
 
 1 - A atribuição de uma habitação em regime de arrendamento apoiado, efetua-se mediante concurso por inscrição.
 
-2 - O concurso por inscrição tem por objeto a oferta das habitações que são identificadas, em cada momento, pela Figueira Domus, E. M., para atribuição em regime de arrendamento apoiado aos candidatos que, de entre os que se encontram, à altura, inscritos em listagem própria, estejam melhor classificados, em função dos critérios de hierarquização e de ponderação estabelecidos para o efeito.
+2 - O concurso por inscrição tem por objeto a oferta das habitações que são identificadas, em cada momento, pela [nome], E. M., para atribuição em regime de arrendamento apoiado aos candidatos que, de entre os que se encontram, à altura, inscritos em listagem própria, estejam melhor classificados, em função dos critérios de hierarquização e de ponderação estabelecidos para o efeito.
 
 3 - As habitações sociais que sejam desocupadas devem, sempre que possível, ser atribuídas no prazo máximo de 30 dias úteis contados a partir do momento em que estas disponham de condições de habitabilidade.
 
 ###### Artigo 15.º — Critérios Preferenciais
 
-Ao abrigo do artigo 11.º da Lei n.º 81/ 2014 de 19 de dezembro, a Figueira Domus, E. M., define como preferenciais para efeito de classificação:
+Ao abrigo do artigo 11.º da Lei n.º 81/ 2014 de 19 de dezembro, a [nome], E. M., define como preferenciais para efeito de classificação:
 
 Famílias monoparentais;
 
@@ -457,7 +459,7 @@ Maior tempo de residência efetiva no Concelho da Figueira da Foz, usando para o
 
 ###### Artigo 16.º — Publicitação da oferta das habitações
 
-1 - A Figueira Domus, E. M., deve publicitar no sítio da Internet da empresa, www.figueiradomus.pt e na sede da empresa, sem prejuízo de poder igualmente ser publicitado noutros meios que considere adequados, informação sobre a listagem das habitações disponíveis, as condições de inscrição na mesma, a forma, local e horário para consulta das habitações em oferta e o resultado da última classificação com exclusão de qualquer menção a dados pessoais.
+1 - A [nome], E. M., deve publicitar no sítio da Internet da empresa, www.figueiradomus.pt e na sede da empresa, sem prejuízo de poder igualmente ser publicitado noutros meios que considere adequados, informação sobre a listagem das habitações disponíveis, as condições de inscrição na mesma, a forma, local e horário para consulta das habitações em oferta e o resultado da última classificação com exclusão de qualquer menção a dados pessoais.
 
 2 - O concurso pode ainda ser publicitado mediante afixação, no prédio em que a habitação se integra, de anúncio do concurso ou de informação de que a habitação está disponível para arrendamento.
 
@@ -475,13 +477,13 @@ Maior tempo de residência efetiva no Concelho da Figueira da Foz, usando para o
 
 ###### Artigo 18.º — Informação da classificação
 
-1 - Tendo em conta a pontuação obtida, a Figueira Domus, E. M., delibera e informa os candidatos da classificação obtida por meio de edital a publicar no sítio oficial na internet e na sede da empresa.
+1 - Tendo em conta a pontuação obtida, a [nome], E. M., delibera e informa os candidatos da classificação obtida por meio de edital a publicar no sítio oficial na internet e na sede da empresa.
 
 2 - O candidato, na sua qualidade de interessado, pode, nos termos do n.º 2 do artigo 100.º do Código de Procedimento Administrativo, exercer o direito de ser ouvido quanto ao procedimento, designadamente reclamando da pontuação que lhe foi atribuída, no prazo de 10 dias úteis contados da data da comunicação da pontuação obtida.
 
 3 - Consideram-se interessados, para efeitos do presente artigo, todos os candidatos que tenham apresentado um pedido que não tenha sido considerado liminarmente improcedente, nos termos das pertinentes disposições insertas no presente Regulamento e na Lei n.º 81/ 2014, de 19 de dezembro.
 
-4 - A reclamação deve ser remetida por escrito ao Presidente do Conselho de Administração da Figueira Domus, E. M..
+4 - A reclamação deve ser remetida por escrito ao Presidente do Conselho de Administração da [nome], E. M..
 
 5 - A deliberação do Conselho de Administração é proferida no prazo de 15 dias úteis, findo o prazo dado para período de reclamações.
 
@@ -507,13 +509,13 @@ d) Os que dolosamente prestem declarações falsas ou inexatas ou usem de qualqu
 
 1 - Têm acesso à atribuição de habitações em regime de arrendamento apoiado os indivíduos e os agregados familiares que se encontrem em situação de necessidade habitacional urgente e ou temporária, designadamente decorrente de desastres naturais e calamidades ou de outras situações de vulnerabilidade e emergência social e perigo físico ou moral para as pessoas, incluindo as relativas a violência doméstica, não sendo aplicado o procedimento de atribuição adotado como regime regra.
 
-2 - Nos casos previstos no número anterior, as condições de adequação e de utilização das habitações são definidas pelo Conselho de Administração da Figueira Domus, E. M., em função da situação de necessidade habitacional que determina a respetiva atribuição.
+2 - Nos casos previstos no número anterior, as condições de adequação e de utilização das habitações são definidas pelo Conselho de Administração da [nome], E. M., em função da situação de necessidade habitacional que determina a respetiva atribuição.
 
 ### CAPÍTULO VII — Da formalização da aceitação
 
 ###### Artigo 21.º — Contrato
 
-1 - A formalização da aceitação do fogo é efetuada por contrato de arrendamento para fim habitacional, escrito e assinado pelas partes (Figueira Domus, E. M., Beneficiário de Habitação Social e Município da Figueira da Foz).
+1 - A formalização da aceitação do fogo é efetuada por contrato de arrendamento para fim habitacional, escrito e assinado pelas partes ([nome], E. M., Beneficiário de Habitação Social e Município da Figueira da Foz).
 
 2 - O contrato é assinado em triplicado ficando um exemplar para cada uma das partes.
 
@@ -531,7 +533,7 @@ e) e) Menção ao valor real da renda sem o apoio;
 
 f) Menção expressa às causas de resolução do contrato;
 
-g) Menção expressa de que o arrendatário toma conhecimento do teor do Regulamento de Atribuição e Gestão da Habitação Social da Empresa Municipal Figueira Domus, E. M. e que se compromete ao seu cumprimento, bem como da demais legislação;
+g) Menção expressa de que o arrendatário toma conhecimento do teor do Regulamento de Atribuição e Gestão da Habitação Social da Empresa Municipal [nome], E. M. e que se compromete ao seu cumprimento, bem como da demais legislação;
 
 h) A data da sua celebração e prazo de arrendamento;
 
@@ -555,13 +557,13 @@ k) Menção da existência de Regulamento do condomínio, nos casos aplicáveis.
 
 3 - Sem prejuízo do disposto no número seguinte no que concerne à renovação do contrato, qualquer das partes pode opor-se à renovação deste, desde que o comunique à contraparte com a antecedência de 240 a 180 dias relativamente ao termo do contrato ou à sua renovação, respetivamente.
 
-4 - A Figueira Domus, E. M., só pode opor-se à renovação do contrato quando, nos três anos que antecedem o termo do contrato ou a sua renovação, se verifiquem cumulativamente as seguintes condições:
+4 - A [nome], E. M., só pode opor-se à renovação do contrato quando, nos três anos que antecedem o termo do contrato ou a sua renovação, se verifiquem cumulativamente as seguintes condições:
 
 a) O arrendatário esteja a pagar uma renda igual ou superior à renda máxima em regime de arrendamento apoiado, de acordo com o n.º 2 do artigo 22.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
 
 b) A renda máxima, corresponda a uma taxa de esforço igual ou inferior a 15 % do rendimento mensal corrigido do agregado familiar do arrendatário.
 
-5 - Para efeitos do número anterior a Figueira Domus, E. M., deve enviar comunicação ao arrendatário nos termos e nos prazos previstos no NRAU.
+5 - Para efeitos do número anterior a [nome], E. M., deve enviar comunicação ao arrendatário nos termos e nos prazos previstos no NRAU.
 
 ### CAPÍTULO VIII — Da gestão das habitações e do arrendamento
 
@@ -609,57 +611,57 @@ g) "Rendimento mensal corrigido" (RMC), o rendimento mensal bruto deduzido da qu
 
 3 - O valor da renda em regime de arrendamento apoiado não pode ser inferior a 1,5 % sobre o Indexante dos Apoios Sociais (IAS) vigente a cada momento.
 
-4 - O valor da renda em regime de arrendamento apoiado não pode exceder o valor da renda máxima aplicável aos contratos de arrendamento para fim habitacional em regime de renda condicionada, sem prejuízo da possibilidade da Figueira Domus, E. M., por razões de planeamento e desde que as características do fogo de habitação social o permitam, aplicar às rendas no seu parque habitacional uma renda máxima de valor superior, correspondente a uma taxa de esforço a aplicar ao rendimento mensal corrigido dos agregados familiares, não podendo, porém daí resultar uma renda de valor superior a 25 % do rendimento mensal corrigido do agregado familiar, devendo ser aplicado neste caso o faseamento previsto nos n.os 2 a 4 do artigo 37.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
+4 - O valor da renda em regime de arrendamento apoiado não pode exceder o valor da renda máxima aplicável aos contratos de arrendamento para fim habitacional em regime de renda condicionada, sem prejuízo da possibilidade da [nome], E. M., por razões de planeamento e desde que as características do fogo de habitação social o permitam, aplicar às rendas no seu parque habitacional uma renda máxima de valor superior, correspondente a uma taxa de esforço a aplicar ao rendimento mensal corrigido dos agregados familiares, não podendo, porém daí resultar uma renda de valor superior a 25 % do rendimento mensal corrigido do agregado familiar, devendo ser aplicado neste caso o faseamento previsto nos n.os 2 a 4 do artigo 37.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro.
 
 5 - A renda condicionada é calculada de acordo com regime da [Lei n.º 80/2014](https://diariodarepublica.pt/dr/detalhe/lei/80-2014-65949852), de 19 de dezembro, bem como de acordo com o previsto em legislação complementar.
 
-6 - Em caso de ausência total de rendimentos, aplica-se o valor da renda mínima, devendo a Figueira Domus, E. M., proceder ao encaminhamento da situação para as entidades de assistência e ação social competentes.
+6 - Em caso de ausência total de rendimentos, aplica-se o valor da renda mínima, devendo a [nome], E. M., proceder ao encaminhamento da situação para as entidades de assistência e ação social competentes.
 
 ###### Artigo 24.º — Vencimento e pagamento da renda
 
 1 - A primeira renda vence-se no primeiro dia útil do mês a que respeita, vencendo-se cada uma das restantes no primeiro dia útil de cada mês subsequente.
 
-2 - O pagamento da renda é efetuado na tesouraria da Figueira Domus, E. M., por transferência ou crédito na conta bancária da Figueira Domus, E. M., nos primeiros 20 dias de cada mês.
+2 - O pagamento da renda é efetuado na tesouraria da [nome], E. M., por transferência ou crédito na conta bancária da [nome], E. M., nos primeiros 20 dias de cada mês.
 
 3 - Quando a renda não for paga no prazo estabelecido no n.º 2 do presente artigo, o arrendatário dispõe até ao final do mês de para efetuar o seu pagamento, acrescido de 15 %, sobre o respetivo montante.
 
 4 - Decorrido o prazo do número anterior, o arrendatário encontra-se em situação de incumprimento do pagamento da renda, ficando obrigado a pagar além da renda, uma indemnização igual a 50 % do valor da renda.
 
-5 - Existindo incumprimento do pagamento da renda por período igual ou superior a dois meses, a Figueira Domus, E. M. encontra-se no direito de fazer operar a resolução do contrato de arrendamento apoiado e efetuar a correspondente comunicação ao arrendatário, nos termos legais.
+5 - Existindo incumprimento do pagamento da renda por período igual ou superior a dois meses, a [nome], E. M. encontra-se no direito de fazer operar a resolução do contrato de arrendamento apoiado e efetuar a correspondente comunicação ao arrendatário, nos termos legais.
 
 6 - Quando o pagamento da renda seja efetuado por transferência ou débito em conta bancária de um dos elementos do agregado familiar, o comprovativo do respetivo movimento é equiparado a recibo para todos os efeitos legais.
 
-7 - O previsto no n.º 5 do presente artigo, não se efetiva quando o não pagamento das rendas resulte, ou de decréscimo abrupto nos rendimentos do agregado familiar, ou por razões comprovadas que provoquem um aumento significativo de despesas com cuidados básicos de saúde e alimentação e, se prove uma relação direta entre os factos e a incapacidade de pagamento, sem prescindir da obrigação de prévia comunicação à Figueira Domus, E. M., no prazo de 30 dias a contar da data da ocorrência.
+7 - O previsto no n.º 5 do presente artigo, não se efetiva quando o não pagamento das rendas resulte, ou de decréscimo abrupto nos rendimentos do agregado familiar, ou por razões comprovadas que provoquem um aumento significativo de despesas com cuidados básicos de saúde e alimentação e, se prove uma relação direta entre os factos e a incapacidade de pagamento, sem prescindir da obrigação de prévia comunicação à [nome], E. M., no prazo de 30 dias a contar da data da ocorrência.
 
 ###### Artigo 25.º — Atualização e Revisão da Renda
 
 1 - Além da atualização anual prevista no n.º 2 do artigo n.º 2 do artigo 1077.º do Código Civil, há lugar a revisão da renda a pedido do arrendatário, nas seguintes situações:
 
-a) Alteração na composição ou nos rendimentos do agregado familiar, devendo o arrendatário comunicar o facto à Figueira Domus, E. M., no prazo de 30 dias a contar da data da ocorrência;
+a) Alteração na composição ou nos rendimentos do agregado familiar, devendo o arrendatário comunicar o facto à [nome], E. M., no prazo de 30 dias a contar da data da ocorrência;
 
 b) Aplicação da correção prevista na alínea g) do artigo 23.º do presente Regulamento, em caso de superveniência de situações de incapacidade igual ou superior a 60 % ou de idade igual ou superior a 65 anos, relativas a qualquer elemento do agregado familiar;
 
 c) A aplicação da alínea a) no que concerne à atualização da composição do agregado familiar deverá produzir efeitos de atualização no fator de capitação, conforme a alínea f) do n.º 2 do artigo 23.º do presente Regulamento.
 
-2 - A revisão por iniciativa da Figueira Domus, E. M., com os fundamentos indicados no número anterior pode ocorrer a todo o tempo.
+2 - A revisão por iniciativa da [nome], E. M., com os fundamentos indicados no número anterior pode ocorrer a todo o tempo.
 
-3 - A reavaliação pela Figueira Domus, E. M., das circunstâncias que determinam o valor da renda, realiza-se com periodicidade ordinária anual.
+3 - A reavaliação pela [nome], E. M., das circunstâncias que determinam o valor da renda, realiza-se com periodicidade ordinária anual.
 
-4 - Para efeitos do consagrado no presente artigo, a Figueira Domus, E. M., pode, a todo o tempo, solicitar ao arrendatário os documentos, informações e elementos que se mostrem adequados e necessários à verificação das circunstâncias que determinam a revisão da renda, devendo todos os documentos solicitados ser entregues no prazo máximo de 30 dias, a contar da correspondente notificação.
+4 - Para efeitos do consagrado no presente artigo, a [nome], E. M., pode, a todo o tempo, solicitar ao arrendatário os documentos, informações e elementos que se mostrem adequados e necessários à verificação das circunstâncias que determinam a revisão da renda, devendo todos os documentos solicitados ser entregues no prazo máximo de 30 dias, a contar da correspondente notificação.
 
 5 - A apresentação mencionada no número anterior pode ser dispensada relativamente a documentos administrativos, desde que o arrendatário preste o seu consentimento para que estes possam ser consultados, nos termos do artigo 28.º A do [Decreto-Lei n.º 135/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1999-534640), de 22 de abril, na redação que lhe foi dada pelo [Decreto-Lei n.º 73/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2014-25343691), de 13 de maio.
 
-6 - O incumprimento do disposto nos números 4.º e 5.º anterior do presente artigo, por falta de apresentação dos documentos solicitados ou por falsas declarações de rendimentos, confere à Figueira Domus, E. M., o direito de exigir ao arrendatário o pagamento do montante correspondente ao dobro da diferença entre a renda paga e a renda que seria devida, desde a data da alteração, quando da sua revisão resulte um aumento.
+6 - O incumprimento do disposto nos números 4.º e 5.º anterior do presente artigo, por falta de apresentação dos documentos solicitados ou por falsas declarações de rendimentos, confere à [nome], E. M., o direito de exigir ao arrendatário o pagamento do montante correspondente ao dobro da diferença entre a renda paga e a renda que seria devida, desde a data da alteração, quando da sua revisão resulte um aumento.
 
 7 - A prestação de falsas declarações implica para além das consequências previstas no presente Regulamento, as demais decorrentes da Lei, nomeadamente para efeitos de responsabilidade criminal do declarante.
 
-8 - A renda atualizada ou revista, nos termos dos números anteriores é devida no segundo mês subsequente ao da data da receção, pelo arrendatário, da comunicação pela Figueira Domus, E. M. com o respetivo valor.
+8 - A renda atualizada ou revista, nos termos dos números anteriores é devida no segundo mês subsequente ao da data da receção, pelo arrendatário, da comunicação pela [nome], E. M. com o respetivo valor.
 
-9 - A não atualização ou a não revisão da renda por motivo imputável à Figueira Domus, E. M., impossibilita-a de recuperar os montantes que lhe seriam devidos a esse título.
+9 - A não atualização ou a não revisão da renda por motivo imputável à [nome], E. M., impossibilita-a de recuperar os montantes que lhe seriam devidos a esse título.
 
 ###### Artigo 26.º — Transmissão da titularidade do direito ao arrendamento
 
-1 - A titularidade do direito ao arrendamento do fogo só poderá ser objeto de transmissão mediante autorização escrita da Figueira Domus, E. M. e formaliza-se pela outorga de um novo contrato de arrendamento apoiado.
+1 - A titularidade do direito ao arrendamento do fogo só poderá ser objeto de transmissão mediante autorização escrita da [nome], E. M. e formaliza-se pela outorga de um novo contrato de arrendamento apoiado.
 
 2 - Transmissão da titularidade por morte do primitivo arrendatário é feita a favor de:
 
@@ -679,17 +681,17 @@ e) A quem com ele viva há mais de um ano, em economia comum, em condições an�
 
 a) Obtido o divórcio ou a separação judicial de pessoas e bens, o direito ao arrendamento transmite-se, por meio de novo contrato a favor do conjugue do arrendatário por decisão do tribunal nesse sentido.
 
-b) A transferência do direito ao arrendamento para o cônjuge do arrendatário, por efeito de decisão judicial terá de ser devidamente comprovada e comunicada à Figueira Domus, E. M.
+b) A transferência do direito ao arrendamento para o cônjuge do arrendatário, por efeito de decisão judicial terá de ser devidamente comprovada e comunicada à [nome], E. M.
 
 c) Opera-se igualmente transmissão em caso de união de facto, nos termos previstos na Lei, em casos de cessação da união de facto.
 
-5 - Para reconhecimento das situações descritas nos números anteriores, é necessário realizar prova documental das circunstâncias invocadas, as quais serão objeto de apreciação por parte da Figueira Domus, E. M. e por deliberação do Conselho de Administração.
+5 - Para reconhecimento das situações descritas nos números anteriores, é necessário realizar prova documental das circunstâncias invocadas, as quais serão objeto de apreciação por parte da [nome], E. M. e por deliberação do Conselho de Administração.
 
-6 - O requerimento e respetiva prova documental devem ser enviados pelo interessado à Figueira Domus, E. M. até 90 dias após a data dos factos e acontecimentos invocados para a transmissão da titularidade do direito ao arrendamento.
+6 - O requerimento e respetiva prova documental devem ser enviados pelo interessado à [nome], E. M. até 90 dias após a data dos factos e acontecimentos invocados para a transmissão da titularidade do direito ao arrendamento.
 
 7 - Serão aceites como prova dos factos invocados, os documentos que por impossibilidade legal ou de mora dos serviços públicos, sejam emitidos ultrapassando o prazo estabelecido no número anterior, desde que se cumpram as seguintes condições cumulativas:
 
-a) O requerimento tenha sido enviado à Figueira Domus, E. M. até 90 dias após da data dos factos e acontecimentos invocados;
+a) O requerimento tenha sido enviado à [nome], E. M. até 90 dias após da data dos factos e acontecimentos invocados;
 
 b) A solicitação dos meios documentais de prova seja feita até 90 dias após da data dos factos e acontecimentos invocados.
 
@@ -697,7 +699,7 @@ b) A solicitação dos meios documentais de prova seja feita até 90 dias após 
 
 ###### Artigo 27.º — Transferência de Habitação e Mobilidade
 
-1 - A transferência para outra habitação social pode ser expressamente solicitada através de formulário adequado dirigido à Figueira Domus, E. M. disponível na página da empresa em www.figueiradomus.pt, em suporte digital, ou na sede em suporte papel, nos seguintes casos:
+1 - A transferência para outra habitação social pode ser expressamente solicitada através de formulário adequado dirigido à [nome], E. M. disponível na página da empresa em www.figueiradomus.pt, em suporte digital, ou na sede em suporte papel, nos seguintes casos:
 
 a) Transferências para fogos de tipologia idêntica - somente justificável em casos de doença grave ou crónica e deficiências, devidamente comprovadas pelo médico assistente;
 
@@ -723,19 +725,19 @@ a) Existência de fogos disponíveis para atribuir;
 
 b) À inexistência de outras famílias mais carenciadas que urja alojar prioritariamente nos fogos eventualmente existentes;
 
-c) À inexistência de dívidas provenientes de rendas ou de incumprimento de acordo, excecionando os casos de transferência por iniciativa e em benefício do parque habitacional da Figueira Domus, E. M.
+c) À inexistência de dívidas provenientes de rendas ou de incumprimento de acordo, excecionando os casos de transferência por iniciativa e em benefício do parque habitacional da [nome], E. M.
 
-3 - As situações não previstas no n.º 1 do presente artigo, que possam ser apresentadas à Figueira Domus, E. M., devem ser analisadas e decididas pelo Conselho de Administração.
+3 - As situações não previstas no n.º 1 do presente artigo, que possam ser apresentadas à [nome], E. M., devem ser analisadas e decididas pelo Conselho de Administração.
 
-4 - Após audição do interessado, a Figueira Domus, E. M., pode resolver o contrato e atribuir outra habitação ao arrendatário, nos casos de desadequação superveniente da habitação ao agregado familiar ou de necessidade de desocupação da mesma por razões de gestão do seu parque habitacional, nomeadamente para efeitos de reabilitação do edificado.
+4 - Após audição do interessado, a [nome], E. M., pode resolver o contrato e atribuir outra habitação ao arrendatário, nos casos de desadequação superveniente da habitação ao agregado familiar ou de necessidade de desocupação da mesma por razões de gestão do seu parque habitacional, nomeadamente para efeitos de reabilitação do edificado.
 
-5 - A comunicação da Figueira Domus, E. M. relativa à resolução do contrato é feita nos termos do n.º 7 do artigo 9.º ou do n.º 5 do artigo 10.º do NRAU, com a identificação da morada da nova habitação, menção da obrigação de desocupação, prazo fixado para o efeito, nunca inferior a 90 dias, bem como a referência à consequência de não cumprimento da obrigação.
+5 - A comunicação da [nome], E. M. relativa à resolução do contrato é feita nos termos do n.º 7 do artigo 9.º ou do n.º 5 do artigo 10.º do NRAU, com a identificação da morada da nova habitação, menção da obrigação de desocupação, prazo fixado para o efeito, nunca inferior a 90 dias, bem como a referência à consequência de não cumprimento da obrigação.
 
 6 - A recusa ou falta de resposta do arrendatário à comunicação referida no número anterior no prazo fixado torna exigível a desocupação e entrega da habitação, constituindo aquela comunicação fundamento para o despejo.
 
 ###### Artigo 28.º — Adequação da tipologia
 
-1 - Nos casos em que a Figueira Domus, E. M., considere que existem fogos sub ocupados, os respetivos moradores são transferidos para outras habitações de tipologia adequada à dimensão do agregado, exceto se:
+1 - Nos casos em que a [nome], E. M., considere que existem fogos sub ocupados, os respetivos moradores são transferidos para outras habitações de tipologia adequada à dimensão do agregado, exceto se:
 
 a) O arrendatário, o cônjuge ou equiparado tenha idade igual ou superior a 65 anos e padeça de incapacidade física devidamente atestada pelos serviços competentes;
 
@@ -757,9 +759,9 @@ b) Ao mesmo bairro.
 
 ###### Artigo 29.º — Limitações ao Uso e Fruição das Habitações para Arrendamento
 
-1 - As frações dos imóveis que fazem parte do parque habitacional social geridas pela Figueira Domus, E. M., destinam-se exclusivamente à habitação permanente do arrendatário de acordo com o artigo 9.º do presente Regulamento.
+1 - As frações dos imóveis que fazem parte do parque habitacional social geridas pela [nome], E. M., destinam-se exclusivamente à habitação permanente do arrendatário de acordo com o artigo 9.º do presente Regulamento.
 
-2 - Excecionam-se as frações dos imóveis detidos pela Figueira Domus, E. M., que se encontrem licenciadas para outros fins (lojas, garagens e frações cedidas para prossecução de interesse público nos termos do n.º 5 do artigo 4.º do presente Regulamento).
+2 - Excecionam-se as frações dos imóveis detidos pela [nome], E. M., que se encontrem licenciadas para outros fins (lojas, garagens e frações cedidas para prossecução de interesse público nos termos do n.º 5 do artigo 4.º do presente Regulamento).
 
 3 - Um arrendatário beneficiário de habitação social só pode arrendar uma garagem, parqueamento ou loja se o valor da renda apoiada relativa ao fogo atribuído, for igual ou superior a uma vez e meia ao valor da renda da garagem, parqueamento ou loja.
 
@@ -767,7 +769,7 @@ b) Ao mesmo bairro.
 
 5 - É expressamente proibido no fogo:
 
-a) A permanência de qualquer pessoa que não faça parte do agregado familiar autorizado sem prévia autorização escrita da Figueira Domus, E. M.;
+a) A permanência de qualquer pessoa que não faça parte do agregado familiar autorizado sem prévia autorização escrita da [nome], E. M.;
 
 b) A permanência de animal ou animais quando não cumpridas as disposições insertas no artigo 30.º do presente Regulamento;
 
@@ -801,31 +803,31 @@ p) Estacionar veículos fora das zonas destinadas aos mesmos.
 
 6 - Para efeitos da alínea a) do ponto 5 do presente artigo estabelece-se como:
 
-a) Visita pontual - Permanência de pessoa que, com prévia autorização da Figueira Domus, E. M., se encontra em regime de visita por um período não superior a 30 dias. A situação referida não terá impacto no cálculo de renda.
+a) Visita pontual - Permanência de pessoa que, com prévia autorização da [nome], E. M., se encontra em regime de visita por um período não superior a 30 dias. A situação referida não terá impacto no cálculo de renda.
 
-b) Permanência temporária - Permanência de pessoa, com prévia autorização escrita concedida pela Figueira Domus, E. M. por períodos superiores a 30 dias. Esta permanência tem como limite máximo o período de 6 meses, podendo este ser renovado por deliberação do Conselho de Administração, implicando o ajustamento e recálculo correspondente no valor de renda.
+b) Permanência temporária - Permanência de pessoa, com prévia autorização escrita concedida pela [nome], E. M. por períodos superiores a 30 dias. Esta permanência tem como limite máximo o período de 6 meses, podendo este ser renovado por deliberação do Conselho de Administração, implicando o ajustamento e recálculo correspondente no valor de renda.
 
-c) Após a receção do pedido pelo requerente indicando o período previsional de permanência e respetivos motivos, a empresa Figueira Domus, E. M. obriga-se a responder no período máximo de 15 dias, podendo solicitar informação ou documentação adicional que julgue importante para dar despacho ao pedido.
+c) Após a receção do pedido pelo requerente indicando o período previsional de permanência e respetivos motivos, a empresa [nome], E. M. obriga-se a responder no período máximo de 15 dias, podendo solicitar informação ou documentação adicional que julgue importante para dar despacho ao pedido.
 
 d) No caso de despacho favorável, o requerente deverá informar o dia em que a visita ou pessoa com autorização temporária irá iniciar a sua estadia.
 
-e) A qualquer momento podem os técnicos da Figueira Domus, E. M. realizar verificação do cumprimento de prazos. Caso se verifique que a permanência do(s) autorizado(s) ultrapassa o prazo inicialmente previsto e autorizado, procede-se à aplicação das regras da alínea b) do ponto 6 do presente artigo, nomeadamente o recálculo de renda e aplicação das correspondentes sanções legais e regulamentares.
+e) A qualquer momento podem os técnicos da [nome], E. M. realizar verificação do cumprimento de prazos. Caso se verifique que a permanência do(s) autorizado(s) ultrapassa o prazo inicialmente previsto e autorizado, procede-se à aplicação das regras da alínea b) do ponto 6 do presente artigo, nomeadamente o recálculo de renda e aplicação das correspondentes sanções legais e regulamentares.
 
-f) Nos casos previstos na alínea anterior, caberá à Figueira Domus, E. M. avaliar o impacto do incumprimento, assim como verificar a existência de condições materiais e a possibilidade ou impossibilidade para fazer o recálculo de renda, nomeadamente de períodos de curta duração que ultrapassem o prazo previamente aprovado.
+f) Nos casos previstos na alínea anterior, caberá à [nome], E. M. avaliar o impacto do incumprimento, assim como verificar a existência de condições materiais e a possibilidade ou impossibilidade para fazer o recálculo de renda, nomeadamente de períodos de curta duração que ultrapassem o prazo previamente aprovado.
 
-g) Eventuais necessidades de prorrogação de prazo de estadia serão avaliadas casuisticamente pela Figueira Domus, E.M em procedimento similar ao indicado na alínea c) do presente ponto, sendo o pedido avaliado no prazo máximo de 5 dias úteis se corretamente fundamentado.
+g) Eventuais necessidades de prorrogação de prazo de estadia serão avaliadas casuisticamente pela [nome], E.M em procedimento similar ao indicado na alínea c) do presente ponto, sendo o pedido avaliado no prazo máximo de 5 dias úteis se corretamente fundamentado.
 
-h) O prazo estipulado na alínea anterior pode ser prorrogado única e exclusivamente por iniciativa da Figueira Domus, E. M. nos casos em que seja necessário suportar a decisão com documentação ou informação externa.
+h) O prazo estipulado na alínea anterior pode ser prorrogado única e exclusivamente por iniciativa da [nome], E. M. nos casos em que seja necessário suportar a decisão com documentação ou informação externa.
 
 7 - Consideram-se atividades estranhas ao fim habitacional inerente ao imóvel, referidas na alínea c) do n.º 5 designadamente, a utilização no todo ou em parte para funcionamento de discoteca ou similar, hospedaria, sociedade, clube, sede associativa, casa de jogo ou semelhante
 
-8 - As atividades ilegais referidas na alínea e) do n.º 5 devem revestir-se de relevo penal ou no mínimo de relevo contraordenacional grave e devem ser referenciadas pela Figueira Domus, E. M. às autoridades policiais, no âmbito das suas atribuições.
+8 - As atividades ilegais referidas na alínea e) do n.º 5 devem revestir-se de relevo penal ou no mínimo de relevo contraordenacional grave e devem ser referenciadas pela [nome], E. M. às autoridades policiais, no âmbito das suas atribuições.
 
 9 - É expressamente proibida a permuta temporária ou definitiva de fogos entre arrendatários por iniciativa destes.
 
 ###### Artigo 30.º — Animais Domésticos
 
-1 - Só é admitida a permanência de animais domésticos nas habitações sob gestão da Figueira Domus, E. M., nos termos permitidos por Lei, e quando a mesma se coadune com as características do fogo e seja compatível com as condições de habitabilidade deste.
+1 - Só é admitida a permanência de animais domésticos nas habitações sob gestão da [nome], E. M., nos termos permitidos por Lei, e quando a mesma se coadune com as características do fogo e seja compatível com as condições de habitabilidade deste.
 
 2 - A permanência de animais no fogo não pode ser suscetível de provocar incómodo para os vizinhos, qualquer tipo de danos na habitação ou qualquer risco para a salubridade privada e pública.
 
@@ -833,7 +835,7 @@ h) O prazo estipulado na alínea anterior pode ser prorrogado única e exclusiva
 
 4 - Cumprindo o estatuído nos números anteriores, é admitida apenas a permanência de animais domésticos e sua detenção dentro da habitação, sendo proibida a sua manutenção nas partes comuns do edifício assim como a sua circulação sem estarem acompanhados dos seus responsáveis.
 
-5 - A manutenção do animal doméstico nos fogos sob gestão da Figueira Domus, E. M., está dependente da existência de condições estruturais do fogo adequadas à permanência destes bem como à sua manutenção em condições de higiene e saúde.
+5 - A manutenção do animal doméstico nos fogos sob gestão da [nome], E. M., está dependente da existência de condições estruturais do fogo adequadas à permanência destes bem como à sua manutenção em condições de higiene e saúde.
 
 6 - Os animais domésticos deverão estar devidamente registados, desparasitados e vacinados, cumprindo as exigências veterinárias e sanitárias nos termos da legislação em vigor.
 
@@ -847,31 +849,31 @@ b) Conservar o fogo em bom estado, dando-lhe uma utilização prudente, zelando 
 
 c) Conservar as instalações de luz elétrica, água, gás, esgotos e todas as canalizações;
 
-d) Proceder à instalação e ligação da água, gás, eletricidade e telecomunicações através de entidades certificadas previamente autorizadas pela Figueira Domus, E. M., assumindo o arrendatário a responsabilidade do pagamento destas despesas, bem como dos consumos;
+d) Proceder à instalação e ligação da água, gás, eletricidade e telecomunicações através de entidades certificadas previamente autorizadas pela [nome], E. M., assumindo o arrendatário a responsabilidade do pagamento destas despesas, bem como dos consumos;
 
-e) Não realizar, sem prévia autorização escrita da Figueira Domus, E. M., quaisquer obras ou instalações que modifiquem as condições de utilização da habitação ou do respetivo logradouro à data da realização do contrato;
+e) Não realizar, sem prévia autorização escrita da [nome], E. M., quaisquer obras ou instalações que modifiquem as condições de utilização da habitação ou do respetivo logradouro à data da realização do contrato;
 
-f) Solicitar autorização por escrito à Figueira Domus, E. M., sempre que pretenda a promoção de reparações, substituições ou reabilitações, indicando a natureza das intervenções e as empresas que as vão realizar para obtenção de autorização prévia;
+f) Solicitar autorização por escrito à [nome], E. M., sempre que pretenda a promoção de reparações, substituições ou reabilitações, indicando a natureza das intervenções e as empresas que as vão realizar para obtenção de autorização prévia;
 
-g) Comunicar à Figueira Domus, E. M., por escrito, quaisquer deficiências detetadas ou arranjos que devam ser executados pela mesma, bem como avisar de qualquer facto suscetível de causar danos ao fogo ou colocar em perigo pessoas e bens;
+g) Comunicar à [nome], E. M., por escrito, quaisquer deficiências detetadas ou arranjos que devam ser executados pela mesma, bem como avisar de qualquer facto suscetível de causar danos ao fogo ou colocar em perigo pessoas e bens;
 
 h) Preservar a caixa de correio atribuída;
 
-i) Entregar, sempre que solicitado, à Figueira Domus, E. M., a fotocópia da declaração dos rendimentos relativos ao ano anterior;
+i) Entregar, sempre que solicitado, à [nome], E. M., a fotocópia da declaração dos rendimentos relativos ao ano anterior;
 
-j) Comunicar, por escrito, à Figueira Domus, E. M., no prazo máximo de 30 dias, qualquer alteração na composição ou nos rendimentos do agregado familiar;
+j) Comunicar, por escrito, à [nome], E. M., no prazo máximo de 30 dias, qualquer alteração na composição ou nos rendimentos do agregado familiar;
 
 k) Não permitir a coabitação de pessoas estranhas ao agregado familiar, tendo em conta a disciplina prevista na alínea a) do n.º 5, do artigo 29.º do presente Regulamento;
 
 l) Em caso de desocupação, restituir a casa devidamente limpa e em bom estado de conservação, com portas, armários, roupeiros, chaves, janelas, vidros, estores, paredes, canalizações e seus acessórios ou dispositivos de utilização, sem qualquer deterioração, salvo as inerentes ao seu uso normal;
 
-m) Indemnizar a Figueira Domus, E. M., nos montantes por ela despendidos para repor os fogos em estado de habitabilidade, sempre que aplicável;
+m) Indemnizar a [nome], E. M., nos montantes por ela despendidos para repor os fogos em estado de habitabilidade, sempre que aplicável;
 
 n) Responsabilizar-se pelas perdas e danos que advierem da violação das disposições deste Regulamento, bem como pelos danos causados por pessoal que seja contratado ao seu serviço em qualquer circunstância;
 
-o) Facultar, sempre que lhes for solicitado, a visita/inspeção da habitação e colaborar em inquéritos/estudos que os serviços da Figueira Domus, E. M., possam realizar;
+o) Facultar, sempre que lhes for solicitado, a visita/inspeção da habitação e colaborar em inquéritos/estudos que os serviços da [nome], E. M., possam realizar;
 
-p) Utilizar a habitação em permanência, não se ausentando nem o próprio nem o seu agregado familiar, por um período seguido superior a 6 meses, exceto nas situações previstas no artigo 1072.º do Código Civil, comunicadas e comprovadas, por escrito, junto da Figueira Domus, E. M., no prazo máximo de 6 meses a contar do início do facto que determinou a ausência;
+p) Utilizar a habitação em permanência, não se ausentando nem o próprio nem o seu agregado familiar, por um período seguido superior a 6 meses, exceto nas situações previstas no artigo 1072.º do Código Civil, comunicadas e comprovadas, por escrito, junto da [nome], E. M., no prazo máximo de 6 meses a contar do início do facto que determinou a ausência;
 
 q) Cumprir com os demais deveres legalmente consagrados, na qualidade de arrendatário ou morador, designadamente na [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro e no Código Civil.
 
@@ -887,11 +889,11 @@ d) Substituição de vidros partidos;
 
 e) Pinturas interiores.
 
-3 - O arrendatário não se pode opor à realização das obras de conservação ou reparação por parte da Figueira Domus, E. M., que se afigurem necessárias à melhoria da habitabilidade do fogo/imóvel que impliquem situações tendentes à ocorrência de danos ou degradação estética e funcional de outros fogos, contíguos ou não, ou do imóvel.
+3 - O arrendatário não se pode opor à realização das obras de conservação ou reparação por parte da [nome], E. M., que se afigurem necessárias à melhoria da habitabilidade do fogo/imóvel que impliquem situações tendentes à ocorrência de danos ou degradação estética e funcional de outros fogos, contíguos ou não, ou do imóvel.
 
-4 - Caso as obras a realizar pela Figueira Domus, E. M., referidas no número anterior, sejam devidas ao uso incorreto do locado pelo arrendatário, incumbe-lhe indemnizar a Figueira Domus, E. M.
+4 - Caso as obras a realizar pela [nome], E. M., referidas no número anterior, sejam devidas ao uso incorreto do locado pelo arrendatário, incumbe-lhe indemnizar a [nome], E. M.
 
-5 - Atento o disposto nos n.º 3 do presente artigo o arrendatário terá de aceitar o fogo alternativo disponibilizado pela Figueira Domus, E. M. se a circunstância da obra implicar realojamento temporário.
+5 - Atento o disposto nos n.º 3 do presente artigo o arrendatário terá de aceitar o fogo alternativo disponibilizado pela [nome], E. M. se a circunstância da obra implicar realojamento temporário.
 
 6 - Aquando da entrega do fogo o arrendatário deverá entregá-lo conforme foi entregue, incluindo benfeitorias realizadas.
 
@@ -927,7 +929,7 @@ l) Estruturas e equipamentos de utilização coletiva e demais coisas e áreas q
 
 ###### Artigo 33.º — Competência de gestão de partes de uso comum
 
-A administração e gestão das partes de uso comum dos imóveis compete à Figueira Domus, E. M., podendo a mesma ser delegada conforme as modalidades de gestão adotadas nos termos do artigo 47.º do presente Regulamento.
+A administração e gestão das partes de uso comum dos imóveis compete à [nome], E. M., podendo a mesma ser delegada conforme as modalidades de gestão adotadas nos termos do artigo 47.º do presente Regulamento.
 
 ###### Artigo 34.º — Deveres dos arrendatários em relação às partes de uso comum
 
@@ -941,7 +943,7 @@ c) Colocar nelas utensílios, mobiliário ou equipamentos, tais como bicicletas,
 
 d) Deixar deambular e permanecer animais domésticos pelas escadas ou zonas de uso comum, incluindo zonas exteriores, sendo que estes, quando saiam da habitação, devem estar sempre acompanhados de pessoa responsável e cumprir com o disposto no artigo 30.º deste Regulamento bem como o artigo 13.º do Regulamento de Salubridade e Recolha de Resíduos na área do Município, aprovado em Assembleia Municipal de 27 de dezembro de 2001;
 
-e) O acesso à cobertura ou ao telhado, exceto nas situações devidamente autorizadas pela Figueira Domus, E. M.;
+e) O acesso à cobertura ou ao telhado, exceto nas situações devidamente autorizadas pela [nome], E. M.;
 
 f) A execução de ações que produzam emissão de fumos, nomeadamente fazer assados com carvão ou queimadas de lixo, exceto em locais apropriados e que estejam providos dos adequados meios de exaustão de fumos e que claramente não prejudiquem os demais habitantes;
 
@@ -971,27 +973,27 @@ a) Manter as escadas, patamares e os pátios limpos e em condições de higiene 
 
 b) Manter a porta do edifício fechada, por razões de segurança e de modo a que o acesso seja restringido apenas aos moradores do prédio;
 
-c) Não ocupar os espaços de uso comuns dos edifícios, escadas, átrio, corredores e outros, com objetos pessoais, embora o embelezamento com vasos de plantas seja permitido desde que, sob avaliação dos serviços da Figueira Domus, E. M., não interfira com a circulação das pessoas e bens;
+c) Não ocupar os espaços de uso comuns dos edifícios, escadas, átrio, corredores e outros, com objetos pessoais, embora o embelezamento com vasos de plantas seja permitido desde que, sob avaliação dos serviços da [nome], E. M., não interfira com a circulação das pessoas e bens;
 
-d) Avisar a Figueira Domus, E. M. sempre que existam danos no espaço comum do imóvel.
+d) Avisar a [nome], E. M. sempre que existam danos no espaço comum do imóvel.
 
 ###### Artigo 35.º — Colocação de Antenas
 
 1 - Não é permitida a montagem individual e indiscriminada de antenas para captação de rádio, televisão, ou qualquer outro meio de comunicação em qualquer parte exterior ou comum dos edifícios.
 
-2 - Nos casos em que por razões técnicas de receção e distribuição de sinal não seja possível a colocação das antenas referidas nos pontos 3 e 4, por solicitação do requerente, pode a Figueira Domus, E. M. autorizar provisoriamente a colocação ou permanência destas antenas, obrigando-se o requerente a remover as mesmas, repondo as condições originais nas zonas afetadas aquando da existência de condições técnicas e materiais por expressa indicação da Figueira Domus, E. M.
+2 - Nos casos em que por razões técnicas de receção e distribuição de sinal não seja possível a colocação das antenas referidas nos pontos 3 e 4, por solicitação do requerente, pode a [nome], E. M. autorizar provisoriamente a colocação ou permanência destas antenas, obrigando-se o requerente a remover as mesmas, repondo as condições originais nas zonas afetadas aquando da existência de condições técnicas e materiais por expressa indicação da [nome], E. M.
 
-3 - A colocação de uma antena recetora de sinal terrestre, por edifício, é da responsabilidade da Figueira Domus, E. M.
+3 - A colocação de uma antena recetora de sinal terrestre, por edifício, é da responsabilidade da [nome], E. M.
 
 4 - A colocação de antena de receção e distribuição de outros sinais não terrestres (como por exemplo parabólicas), por edifício, são da responsabilidade do condomínio ou do conjunto total dos moradores.
 
-5 - A manutenção das antenas descritas no pontos 3 e 4 é efetuada por empresa da especialidade, contratada pela Figueira Domus, E. M., ou do condomínio quando existente, sendo os respetivos custos suportados pelos arrendatários ou condóminos do imóvel.
+5 - A manutenção das antenas descritas no pontos 3 e 4 é efetuada por empresa da especialidade, contratada pela [nome], E. M., ou do condomínio quando existente, sendo os respetivos custos suportados pelos arrendatários ou condóminos do imóvel.
 
 6 - Nos edifícios onde existam normas específicas em sede de Regulamento de condomínio as mesmas têm de ser cumpridas.
 
-7 - A colocação de antenas descritas no n.º 3 terá obrigatoriamente de ser previamente autorizada pela Figueira Domus, E. M. por solicitação dos requerentes, com a exceção do previsto no artigo anterior.
+7 - A colocação de antenas descritas no n.º 3 terá obrigatoriamente de ser previamente autorizada pela [nome], E. M. por solicitação dos requerentes, com a exceção do previsto no artigo anterior.
 
-8 - A montagem e colocação em serviço de quaisquer antenas emissoras só é permitida depois de autorizada pela Figueira Domus, E. M., e acompanhada pela documentação legalmente exigida a atestar a não interferência com outros sinais, devendo o condomínio ser chamado a pronunciar-se.
+8 - A montagem e colocação em serviço de quaisquer antenas emissoras só é permitida depois de autorizada pela [nome], E. M., e acompanhada pela documentação legalmente exigida a atestar a não interferência com outros sinais, devendo o condomínio ser chamado a pronunciar-se.
 
 ### CAPÍTULO XI — Da cessação do contrato de arrendamento
 
@@ -1001,7 +1003,7 @@ Causas de cessação do contrato de arrendamento apoiado.
 
 O contrato de arrendamento apoiado cessa por:
 
-a) Resolução pela Figueira Domus, E. M.;
+a) Resolução pela [nome], E. M.;
 
 b) Renúncia pelo arrendatário;
 
@@ -1011,9 +1013,9 @@ d) As demais causas previstas na Lei e no presente Regulamento.
 
 ###### Artigo 37.º — Resolução
 
-1 - Constituem causas de resolução do contrato de arrendamento apoiado pela Figueira Domus, E. M., além das demais causas previstas na Lei:
+1 - Constituem causas de resolução do contrato de arrendamento apoiado pela [nome], E. M., além das demais causas previstas na Lei:
 
-a) O conhecimento pela Figueira Domus, E. M. da existência de uma das seguintes situações de impedimento, designadamente quando o arrendatário ou qualquer membro do agregado familiar:
+a) O conhecimento pela [nome], E. M. da existência de uma das seguintes situações de impedimento, designadamente quando o arrendatário ou qualquer membro do agregado familiar:
 
 1) Seja proprietário, usufrutuário, arrendatário ou detentor a outro título de prédio urbano ou de fração autónoma de prédio urbano destinado a habitação;
 
@@ -1029,11 +1031,11 @@ a) O conhecimento pela Figueira Domus, E. M. da existência de uma das seguintes
 
 b) A prestação de falsas declarações por qualquer elemento do agregado familiar do arrendatário, de forma expressa ou por omissão, sobre os rendimentos ou sobre factos e requisitos determinantes para o acesso ou manutenção do arrendamento;
 
-c) A permanência na habitação, por pessoa que não pertença ao agregado familiar, sem autorização prévia escrita da Figueira Domus, E. M.
+c) A permanência na habitação, por pessoa que não pertença ao agregado familiar, sem autorização prévia escrita da [nome], E. M.
 
-d) A realização de obras na habitação sem prévia autorização da Figueira Domus, E. M.;
+d) A realização de obras na habitação sem prévia autorização da [nome], E. M.;
 
-e) O não uso da habitação em permanência, ausentando-se o próprio ou o agregado familiar por um período seguido superior a 6 meses, exceto nas situações previstas no artigo 1072.º do Código Civil, comunicadas e comprovadas à Figueira Domus, E. M., no prazo máximo de 6 meses a contar do início do facto que determinou a situação de ausência.
+e) O não uso da habitação em permanência, ausentando-se o próprio ou o agregado familiar por um período seguido superior a 6 meses, exceto nas situações previstas no artigo 1072.º do Código Civil, comunicadas e comprovadas à [nome], E. M., no prazo máximo de 6 meses a contar do início do facto que determinou a situação de ausência.
 
 2 - É fundamento de resolução o incumprimento que, pela sua gravidade ou consequências, torne inexigível à outra parte a manutenção do arrendamento, designadamente:
 
@@ -1047,15 +1049,15 @@ d) A cessão, total ou parcial, temporária ou permanente e onerosa ou gratuita,
 
 e) A violação reiterada e grave dos deveres dos arrendatários e moradores do fogo que recaiam nos termos gerais da Lei e dos demais resultantes do presente Regulamento.
 
-3 - A Figueira Domus, E. M., pode resolver o contrato de arrendamento apoiado, em caso de incumprimento igual ou superior a 2 meses no pagamento da renda, encargos ou despesas que corram por conta do arrendatário ou de oposição por este à realização de obra ordenada por autoridade pública, sem prejuízo do disposto no n.º 3 a 5 do artigo 1084.º do Código Civil e nos demais casos previstos na Lei.
+3 - A [nome], E. M., pode resolver o contrato de arrendamento apoiado, em caso de incumprimento igual ou superior a 2 meses no pagamento da renda, encargos ou despesas que corram por conta do arrendatário ou de oposição por este à realização de obra ordenada por autoridade pública, sem prejuízo do disposto no n.º 3 a 5 do artigo 1084.º do Código Civil e nos demais casos previstos na Lei.
 
-4 - A resolução do contrato de arrendamento pela Figueira Domus, E. M., efetua-se mediante comunicação desta ao arrendatário, onde fundamentadamente invoque a respetiva causa, após audição do interessado.
+4 - A resolução do contrato de arrendamento pela [nome], E. M., efetua-se mediante comunicação desta ao arrendatário, onde fundamentadamente invoque a respetiva causa, após audição do interessado.
 
-5 - Na comunicação referida no número anterior, a Figueira Domus, E. M., deve fixar o prazo, no mínimo de 60 dias, para a desocupação e entrega voluntária da habitação, não caducando o seu direito à resolução do contrato ainda que o arrendatário ponha fim à causa que a fundamentou.
+5 - Na comunicação referida no número anterior, a [nome], E. M., deve fixar o prazo, no mínimo de 60 dias, para a desocupação e entrega voluntária da habitação, não caducando o seu direito à resolução do contrato ainda que o arrendatário ponha fim à causa que a fundamentou.
 
-6 - Para efeitos do presente artigo, a Figueira Domus, E. M., por regra ordena a cessação do arrendamento apoiado e respetivo direito de ocupação do fogo ao arrendatário e respetivo agregado, sem prejuízo de poder determinar essa cessação apenas a um dos elementos do agregado familiar, quando assim se justificar e demonstrar como proporcional e adequado, ficando esse elemento destituído do direito de ocupar e utilizar a habitação.
+6 - Para efeitos do presente artigo, a [nome], E. M., por regra ordena a cessação do arrendamento apoiado e respetivo direito de ocupação do fogo ao arrendatário e respetivo agregado, sem prejuízo de poder determinar essa cessação apenas a um dos elementos do agregado familiar, quando assim se justificar e demonstrar como proporcional e adequado, ficando esse elemento destituído do direito de ocupar e utilizar a habitação.
 
-7 - A Figueira Domus, E. M., pode ainda fazer operar a resolução do arrendamento nos casos expressamente previstos no n.º 4 a 6 artigo 27.º do presente Regulamento, seguindo-se o regime aí fixado.
+7 - A [nome], E. M., pode ainda fazer operar a resolução do arrendamento nos casos expressamente previstos no n.º 4 a 6 artigo 27.º do presente Regulamento, seguindo-se o regime aí fixado.
 
 8 - Sem prescindir do plasmado na alínea e) do n.º 1 do presente artigo o contrato de arrendamento apoiado não será resolvido, se o não uso da habitação for por período inferior a um (1) ano e for motivada por detenção em estabelecimento prisional, exceto tratando-se de reincidência, consubstanciada em condenação judicial transitada em julgado.
 
@@ -1065,13 +1067,13 @@ e) A violação reiterada e grave dos deveres dos arrendatários e moradores do 
 
 ###### Artigo 38.º — Renúncia e revogação
 
-1 - Os contratos de arrendamento de habitação social da Figueira Domus, E. M., poderão ser a todo o tempo, objeto de renúncia por escrito.
+1 - Os contratos de arrendamento de habitação social da [nome], E. M., poderão ser a todo o tempo, objeto de renúncia por escrito.
 
 2 - Nos termos do artigo 26.º da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro, considera-se haver renúncia do arrendatário ao arrendamento da habitação quando esta não seja usada por ele ou pelo agregado familiar por período seguido superior a seis meses a contar da data da primeira comunicação feita pela Empresa Municipal, de entre as referidas na alínea a) do número seguinte.
 
 3 - Sem prejuízo da alínea e) do n.º 1 do artigo 37.º do presente Regulamento, considera-se não uso da habitação a situação em que, dentro do período mínimo de seis meses, se verifiquem cumulativamente as seguintes condições:
 
-a) Tenham sido realizadas pelo menos três tentativas, com intervalo mínimo de duas semanas entre cada uma delas, de entrega de comunicação na pessoa do arrendatário ou de elemento do agregado familiar, consoante for o caso, por representante da Figueira Domus, E. M. devidamente identificado e a entrega tenha resultado impossível por ausência dos mesmos;
+a) Tenham sido realizadas pelo menos três tentativas, com intervalo mínimo de duas semanas entre cada uma delas, de entrega de comunicação na pessoa do arrendatário ou de elemento do agregado familiar, consoante for o caso, por representante da [nome], E. M. devidamente identificado e a entrega tenha resultado impossível por ausência dos mesmos;
 
 b) Tenha sido afixado aviso na porta da entrada da habitação, pelo período mínimo de 30 dias, de conteúdo idêntico ao da comunicação;
 
@@ -1085,7 +1087,7 @@ b) Que o não uso da habitação por período superior a seis meses a contar da 
 
 c) O prazo, no mínimo de 30 dias, de que o arrendatário e os demais elementos do seu agregado familiar dispõem, após o decurso dos seis meses, para procederem à desocupação e entrega voluntária da habitação, livre de pessoas e bens.
 
-5 - A cessação do arrendamento por renúncia opera no termo do prazo de seis meses a contar da data da primeira tentativa de contacto pessoal referida na alínea a) do n.º 3 do presente artigo e confere à Figueira Domus, E. M., o direito de tomar posse do locado e de considerar abandonados a seu favor os bens móveis neles existentes, após o decurso do prazo de 30 dias referido na alínea c) do número anterior.
+5 - A cessação do arrendamento por renúncia opera no termo do prazo de seis meses a contar da data da primeira tentativa de contacto pessoal referida na alínea a) do n.º 3 do presente artigo e confere à [nome], E. M., o direito de tomar posse do locado e de considerar abandonados a seu favor os bens móveis neles existentes, após o decurso do prazo de 30 dias referido na alínea c) do número anterior.
 
 6 - Os contratos de arrendamento dos fogos de habitação social poderão ser objeto de revogação mediante mútuo acordo das partes, por escrito, o qual pode ser realizado a todo o tempo.
 
@@ -1105,27 +1107,27 @@ c) O prazo, no mínimo de 30 dias, de que o arrendatário e os demais elementos 
 
 ###### Artigo 40.º — Danos na habitação
 
-Se, aquando do acesso à habitação pela Figueira Domus, E. M., subsequente a qualquer caso de cessação do contrato de arrendamento, houver evidência de danos na habitação, de realização de obras não autorizadas ou de não realização das obras exigidas ao arrendatário, nos termos da Lei ou do contrato, a Empresa Municipal tem o direito de exigir o pagamento das despesas por si efetuadas com a realização das obras necessárias para reposição da habitação nas condições iniciais, acrescidas de 25 %.
+Se, aquando do acesso à habitação pela [nome], E. M., subsequente a qualquer caso de cessação do contrato de arrendamento, houver evidência de danos na habitação, de realização de obras não autorizadas ou de não realização das obras exigidas ao arrendatário, nos termos da Lei ou do contrato, a Empresa Municipal tem o direito de exigir o pagamento das despesas por si efetuadas com a realização das obras necessárias para reposição da habitação nas condições iniciais, acrescidas de 25 %.
 
 ###### Artigo 41.º — Despejo
 
-1 - Caso não seja cumprida voluntariamente a obrigação de desocupação e entrega da habitação à Figueira Domus, E. M. cabendo a esta ordenar e mandar executar o despejo, pode para o efeito, requisitar as autoridades policiais competentes, nos termos do artigo 28.º da Lei 81/ 2014, de 19 de dezembro.
+1 - Caso não seja cumprida voluntariamente a obrigação de desocupação e entrega da habitação à [nome], E. M. cabendo a esta ordenar e mandar executar o despejo, pode para o efeito, requisitar as autoridades policiais competentes, nos termos do artigo 28.º da Lei 81/ 2014, de 19 de dezembro.
 
 2 - São da competência dos dirigentes máximos, do Conselho de Administração, as decisões relativas ao despejo, sem prejuízo da possibilidade de delegação.
 
 3 - Quando o despejo tenha por fundamento a falta de pagamento de rendas, encargos ou despesas, a decisão de promoção da correspondente execução deve ser tomada em simultâneo com a decisão do despejo.
 
-4 - Quaisquer bens móveis deixados na habitação, após qualquer forma de cessação do contrato de arrendamento e tomada de posse pela Figueira Domus, E. M., são considerados abandonados a favor desta, que deles pode dispor de forma onerosa ou gratuita, sem direito a qualquer compensação por parte do arrendatário.
+4 - Quaisquer bens móveis deixados na habitação, após qualquer forma de cessação do contrato de arrendamento e tomada de posse pela [nome], E. M., são considerados abandonados a favor desta, que deles pode dispor de forma onerosa ou gratuita, sem direito a qualquer compensação por parte do arrendatário.
 
 ###### Artigo 42.º — Ocupação sem título
 
-1 - São consideradas sem título as situações de ocupação, total ou parcial, de habitações sob gestão da Figueira Domus, E. M., por quem não detém contrato ou documento de atribuição ou de autorização que a fundamente.
+1 - São consideradas sem título as situações de ocupação, total ou parcial, de habitações sob gestão da [nome], E. M., por quem não detém contrato ou documento de atribuição ou de autorização que a fundamente.
 
-2 - No caso previsto no número anterior o ocupante está obrigado a desocupar a habitação e a entregá-la, livre de pessoas e bens, até ao termo do prazo que lhe for fixado na comunicação feita pela Figueira Domus, E. M., da qual deve constar ainda o fundamento da obrigação de entrega da habitação.
+2 - No caso previsto no número anterior o ocupante está obrigado a desocupar a habitação e a entregá-la, livre de pessoas e bens, até ao termo do prazo que lhe for fixado na comunicação feita pela [nome], E. M., da qual deve constar ainda o fundamento da obrigação de entrega da habitação.
 
 3 - Caso não seja cumprida voluntariamente a obrigação de desocupação e entrega da habitação nos termos do número anterior há lugar a despejo nos termos do artigo 41.º do presente Regulamento.
 
-4 - A Figueira Domus, E. M., executará, com caráter de urgência, a desocupação, o despejo e a tomada de posse administrativos dos fogos e espaços municipais que se apresentem abusivamente ocupados por quaisquer pessoas e bens.
+4 - A [nome], E. M., executará, com caráter de urgência, a desocupação, o despejo e a tomada de posse administrativos dos fogos e espaços municipais que se apresentem abusivamente ocupados por quaisquer pessoas e bens.
 
 ###### Artigo 43.º — Recurso
 
@@ -1135,7 +1137,7 @@ Das deliberações ou decisões tomadas ao abrigo do artigo 41.º cabe recurso p
 
 ###### Artigo 44.º — Exercício da atividade de fiscalização
 
-1 - A Figueira Domus, E. M., exerce a sua atividade de fiscalização nos termos legalmente estatuídos, nos fogos e espaços públicos que gere sendo a mesma desenvolvida pelo Serviço de Fiscalização, bem como pelas demais autoridades policiais no âmbito das respetivas atribuições e sempre que solicitada colaboração por parte desta empresa.
+1 - A [nome], E. M., exerce a sua atividade de fiscalização nos termos legalmente estatuídos, nos fogos e espaços públicos que gere sendo a mesma desenvolvida pelo Serviço de Fiscalização, bem como pelas demais autoridades policiais no âmbito das respetivas atribuições e sempre que solicitada colaboração por parte desta empresa.
 
 2 - Os elementos do serviço de fiscalização fazem-se acompanhar obrigatoriamente de cartão de identificação, que exibem sempre que solicitado.
 
@@ -1157,11 +1159,11 @@ Das deliberações ou decisões tomadas ao abrigo do artigo 41.º cabe recurso p
 
 ###### Artigo 47.º — Modelos de gestão de espaços comuns
 
-1 - Nos prédios em que a Figueira Domus, E. M., seja proprietária da totalidade das frações, a gestão e administração dos espaços comuns será realizada diretamente pela Figueira Domus, E. M., delegada, preferencialmente, ao gestor de porta, de acordo com o artigo 48.º do presente Regulamento.
+1 - Nos prédios em que a [nome], E. M., seja proprietária da totalidade das frações, a gestão e administração dos espaços comuns será realizada diretamente pela [nome], E. M., delegada, preferencialmente, ao gestor de porta, de acordo com o artigo 48.º do presente Regulamento.
 
-2 - Nos prédios onde a Figueira Domus, E. M., é apenas proprietária de algumas frações, sejam estas minoritárias, igualitárias ou maioritárias, existindo condomínio formado, a Figueira Domus, E. M., far-se-á representar no condomínio para cumprir com todos os direitos e obrigações decorrentes.
+2 - Nos prédios onde a [nome], E. M., é apenas proprietária de algumas frações, sejam estas minoritárias, igualitárias ou maioritárias, existindo condomínio formado, a [nome], E. M., far-se-á representar no condomínio para cumprir com todos os direitos e obrigações decorrentes.
 
-3 - Nos prédios onde a Figueira Domus, E. M., é apenas proprietária de algumas frações, sejam estas minoritárias, igualitárias ou maioritárias, não existindo condomínio formado, a Figueira Domus, E. M., avaliará em conjunto com os proprietários, a melhor modalidade de gestão e administração dos espaços comuns tendo em conta a racionalidade económica e a legislação vigente.
+3 - Nos prédios onde a [nome], E. M., é apenas proprietária de algumas frações, sejam estas minoritárias, igualitárias ou maioritárias, não existindo condomínio formado, a [nome], E. M., avaliará em conjunto com os proprietários, a melhor modalidade de gestão e administração dos espaços comuns tendo em conta a racionalidade económica e a legislação vigente.
 
 ###### Artigo 48.º — Gestor de porta
 
@@ -1169,29 +1171,29 @@ Das deliberações ou decisões tomadas ao abrigo do artigo 41.º cabe recurso p
 
 2 - Nas situações onde a empresa municipal não tem a totalidade das frações do prédio e não exista condomínio formado, deverá ser adotado o procedimento decorrente do n.º 3 do artigo anterior do presente Regulamento.
 
-3 - A designação do gestor de porta é feita mediante nomeação, em reunião realizada para o efeito e sempre com a presença de um elemento da Figueira Domus, E. M.. Todos os arrendatários serão convocados a estarem presentes para se pronunciarem sobre a nomeação e demais assuntos relacionados com a gestão e administração dos espaços comuns, por escrito, até 8 dias antes da referida reunião.
+3 - A designação do gestor de porta é feita mediante nomeação, em reunião realizada para o efeito e sempre com a presença de um elemento da [nome], E. M.. Todos os arrendatários serão convocados a estarem presentes para se pronunciarem sobre a nomeação e demais assuntos relacionados com a gestão e administração dos espaços comuns, por escrito, até 8 dias antes da referida reunião.
 
 4 - A designação do gestor de porta é feita para vigorar por um período de 6 meses com caráter de rotatividade por todos os arrendatários, ou nos casos aplicáveis incluindo proprietários, devendo a mesma ser feita até ao dia 30 de novembro e 30 de maio, respetivamente, garantindo assim, que os nomeados desempenhem as suas funções de janeiro a junho e de julho a dezembro.
 
-5 - A renúncia do cargo de gestor de porta, será feita através de formulário próprio na Figueira Domus, E. M., onde o renunciante explica os motivos da sua renúncia e entrega toda a documentação que tenha em sua posse relativa ao prédio bem como o material que lhe tenha sido entregue para desempenho do seu cargo.
+5 - A renúncia do cargo de gestor de porta, será feita através de formulário próprio na [nome], E. M., onde o renunciante explica os motivos da sua renúncia e entrega toda a documentação que tenha em sua posse relativa ao prédio bem como o material que lhe tenha sido entregue para desempenho do seu cargo.
 
-6 - Havendo renúncia ao cargo, faltando mais de dois meses para a reunião ordinária para votação de gestor de porta, convocar-se-á reunião extraordinária para nomeação de um novo gestor de porta, ficando no período entre este dois atos a gestão a cargo da Figueira Domus, E. M., podendo esta delegar esta função em quem entender.
+6 - Havendo renúncia ao cargo, faltando mais de dois meses para a reunião ordinária para votação de gestor de porta, convocar-se-á reunião extraordinária para nomeação de um novo gestor de porta, ficando no período entre este dois atos a gestão a cargo da [nome], E. M., podendo esta delegar esta função em quem entender.
 
 7 - Durante o período do mandato o gestor de porta está isento do pagamento do valor percentual a título de gestão e administração de espaços comuns, aplicado sobre o valor da renda condicionada.
 
 8 - São competências do gestor de porta pugnar pelo interesse coletivo dos arrendatários e, nos casos aplicáveis os proprietários, em cumprimento e observância das normas do presente Regulamento no que respeita às partes de uso comum dos edifícios, competindo-lhe em especial:
 
-a) Representar a entrada e o respetivo conjunto de moradores perante a Figueira Domus, E. M., servindo de mediador de comunicação e relacionamento, entre estes e os serviços da Figueira Domus, E. M.;
+a) Representar a entrada e o respetivo conjunto de moradores perante a [nome], E. M., servindo de mediador de comunicação e relacionamento, entre estes e os serviços da [nome], E. M.;
 
 b) Transmitir aos moradores as informações e indicações dadas pela Empresa Municipal, no que respeita à utilização e funcionamento da entrada da habitação, bem como de todo o edifício;
 
 c) Elaborar registo das decisões tomadas nas reuniões de moradores, devendo estas realizarem-se trimestralmente, assim como, tomar a seu cuidado a documentação respeitante à reunião;
 
-d) Assegurar a gestão das tarefas de limpeza, conservação e reparação das partes comuns, em articulação com os moradores do respetivo prédio e comunicar aos serviços da Figueira Domus, E. M., situações anómalas no âmbito do funcionamento e manutenção dos espaços comuns;
+d) Assegurar a gestão das tarefas de limpeza, conservação e reparação das partes comuns, em articulação com os moradores do respetivo prédio e comunicar aos serviços da [nome], E. M., situações anómalas no âmbito do funcionamento e manutenção dos espaços comuns;
 
-e) Substituir as lâmpadas dos espaços comuns do edifício, sendo-lhe facultado pela Figueira Domus, E. M. no início do processo um Kit de lâmpadas que serão repostas à medida das necessidades e por troca direta entre novas e avariadas.
+e) Substituir as lâmpadas dos espaços comuns do edifício, sendo-lhe facultado pela [nome], E. M. no início do processo um Kit de lâmpadas que serão repostas à medida das necessidades e por troca direta entre novas e avariadas.
 
-9 - Nos casos em que por qualquer motivo o sistema de gestão de porta acima descrito não se mostre exequível compete à Figueira Domus, E. M., decidir qual o modelo alternativo a implementar.
+9 - Nos casos em que por qualquer motivo o sistema de gestão de porta acima descrito não se mostre exequível compete à [nome], E. M., decidir qual o modelo alternativo a implementar.
 
 ###### Artigo 49.º — Despesas de manutenção relativas aos espaços comuns
 
@@ -1199,19 +1201,19 @@ Todos os arrendatários têm obrigatoriedade de pagar mensalmente um valor de 5 
 
 ###### Artigo 50.º — Das limpezas nos espaços comuns
 
-1 - Nos casos em que a totalidade das frações do prédio sejam geridas pela Figueira Domus, E. M., as limpezas serão sempre asseguradas pelos arrendatários do prédio, ficando deliberado na ata de reunião em que é aprovado o gestor de porta, qual o sistema de limpezas a adotar durante o seu mandato, ficando o controlo destas a cargo do gestor de porta, de entre as opções descritas nas alíneas abaixo:
+1 - Nos casos em que a totalidade das frações do prédio sejam geridas pela [nome], E. M., as limpezas serão sempre asseguradas pelos arrendatários do prédio, ficando deliberado na ata de reunião em que é aprovado o gestor de porta, qual o sistema de limpezas a adotar durante o seu mandato, ficando o controlo destas a cargo do gestor de porta, de entre as opções descritas nas alíneas abaixo:
 
 a) Os moradores de cada andar limpam semanalmente o seu patamar e o vão da escada adjacente ao mesmo;
 
 b) As limpezas são asseguradas semanalmente em regime de rotatividade, por cada agregado existindo uma escala de limpezas exposta na entrada do prédio;
 
-c) Poderá ser adotado outro sistema para assegurar as limpezas nos espaços comuns por acordo entre os moradores, com prévia autorização da Figueira Domus, E. M., por apresentação de proposta escrita e assinada por todos os arrendatários de cada fração do prédio.
+c) Poderá ser adotado outro sistema para assegurar as limpezas nos espaços comuns por acordo entre os moradores, com prévia autorização da [nome], E. M., por apresentação de proposta escrita e assinada por todos os arrendatários de cada fração do prédio.
 
-2 - Nos casos em que a Figueira Domus, E. M., não é proprietária da totalidade das frações do prédio, as limpezas deverão ser asseguradas de acordo com o que vier a ser estipulado pelo modelo adotado decorrente do n.º 3 do artigo 47.º do presente Regulamento.
+2 - Nos casos em que a [nome], E. M., não é proprietária da totalidade das frações do prédio, as limpezas deverão ser asseguradas de acordo com o que vier a ser estipulado pelo modelo adotado decorrente do n.º 3 do artigo 47.º do presente Regulamento.
 
 ###### Artigo 51.º — Sanções por incumprimento das regras relativas ao uso dos espaços comuns e violação dos limites de uso e fruição
 
-1 - Verificando-se a violação das normas por parte dos arrendatários ou de qualquer dos membros do agregado familiar, relativas a quaisquer deveres plasmados no presente Regulamento e da Lei, a Figueira Domus, E. M., tomará de imediato as diligências necessárias à regularização dos incumprimentos.
+1 - Verificando-se a violação das normas por parte dos arrendatários ou de qualquer dos membros do agregado familiar, relativas a quaisquer deveres plasmados no presente Regulamento e da Lei, a [nome], E. M., tomará de imediato as diligências necessárias à regularização dos incumprimentos.
 
 2 - A diligência inicia-se com a notificação ao arrendatário, via postal, presencial ou correio eletrónico dando um prazo de 10 dias úteis para alteração comportamental ou início da reposição das condições originais.
 
@@ -1221,25 +1223,25 @@ c) Poderá ser adotado outro sistema para assegurar as limpezas nos espaços com
 
 5 - Os danos provocados por animais serão imputados aos respetivos donos ou a quem os detenha a seu cuidado, nomeadamente os que resultem do não cumprimento do estatuído no artigo 30.º do presente Regulamento.
 
-6 - A Figueira Domus, E. M., procederá sempre que possível à comunicação junto das entidades ou autoridades competentes, aquando a violação regulamentar coincida com a violação de outras normas legais.
+6 - A [nome], E. M., procederá sempre que possível à comunicação junto das entidades ou autoridades competentes, aquando a violação regulamentar coincida com a violação de outras normas legais.
 
 ### CAPÍTULO XIV — Dos comportamentos de desobediência
 
 ###### Artigo 52.º — Reincidência por comportamentos de desobediência
 
-A repetição de comportamentos de desobediência que violem quaisquer deveres dos arrendatários, enumerados ao longo do presente Regulamento e que vão contra as disposições regulamentares relativas às Limitações de Uso e Fruição das Habitações, conferem à Figueira Domus, E. M., a faculdade de resolver o contrato de arrendamento apoiado nos termos do artigo 37.º do presente Regulamento ou, em alternativa, determinar essa cessação apenas a um dos elementos do agregado familiar, quando assim se justificar e demonstrar como proporcional e adequado, ficando esse elemento destituído do direito de ocupar e utilizar a habitação nos termos do n.º 6 do artigo 37.º do presente Regulamento.
+A repetição de comportamentos de desobediência que violem quaisquer deveres dos arrendatários, enumerados ao longo do presente Regulamento e que vão contra as disposições regulamentares relativas às Limitações de Uso e Fruição das Habitações, conferem à [nome], E. M., a faculdade de resolver o contrato de arrendamento apoiado nos termos do artigo 37.º do presente Regulamento ou, em alternativa, determinar essa cessação apenas a um dos elementos do agregado familiar, quando assim se justificar e demonstrar como proporcional e adequado, ficando esse elemento destituído do direito de ocupar e utilizar a habitação nos termos do n.º 6 do artigo 37.º do presente Regulamento.
 
 ### CAPÍTULO XV — Disposições finais
 
 ###### Artigo 53.º — Encaminhamento para as redes de apoio social
 
-Todas as situações consideradas socialmente graves, que sejam do conhecimento da Figueira Domus, E. M., no âmbito do presente Regulamento e cuja resolução não seja da sua exclusiva competência, são encaminhadas para as entidades competentes de forma a promover a sua resolução em parceria com a rede social.
+Todas as situações consideradas socialmente graves, que sejam do conhecimento da [nome], E. M., no âmbito do presente Regulamento e cuja resolução não seja da sua exclusiva competência, são encaminhadas para as entidades competentes de forma a promover a sua resolução em parceria com a rede social.
 
 ###### Artigo 54.º — Excecionalidade de não efetivação de entrega de fogo atribuído
 
-1 - A título excecional e invocando motivos devidamente fundamentados, a Figueira Domus, E. M., na prossecução do interesse público e por deliberação expressa do Conselho de Administração, poderá não fazer a atribuição imediata de fogo conforme a hierarquização de prioridade na lista publicada advinda do procedimento concursal, nos casos onde se verifiquem circunstâncias que permitam antecipar com elevado grau de certeza a ocorrência de situações de conflito, que pela sua gravidade ponham em causa a segurança e paz social e possam colocar em perigo a integridade física dos diretamente envolvidos e demais habitantes no bairro.
+1 - A título excecional e invocando motivos devidamente fundamentados, a [nome], E. M., na prossecução do interesse público e por deliberação expressa do Conselho de Administração, poderá não fazer a atribuição imediata de fogo conforme a hierarquização de prioridade na lista publicada advinda do procedimento concursal, nos casos onde se verifiquem circunstâncias que permitam antecipar com elevado grau de certeza a ocorrência de situações de conflito, que pela sua gravidade ponham em causa a segurança e paz social e possam colocar em perigo a integridade física dos diretamente envolvidos e demais habitantes no bairro.
 
-2 - Caberá neste caso à Figueira Domus, E. M., de acordo com a disponibilidade do seu parque habitacional, proceder à entrega de um fogo, no menor período de tempo possível, onde estejam salvaguardadas as questões que determinaram o impedimento da entrega do fogo previamente destinado ao abrigo do procedimento concursal.
+2 - Caberá neste caso à [nome], E. M., de acordo com a disponibilidade do seu parque habitacional, proceder à entrega de um fogo, no menor período de tempo possível, onde estejam salvaguardadas as questões que determinaram o impedimento da entrega do fogo previamente destinado ao abrigo do procedimento concursal.
 
 ###### Artigo 55.º — Aplicação no tempo
 
@@ -1251,7 +1253,7 @@ Sem prejuízo da legislação aplicável, a interpretação e os casos omissos a
 
 ###### Artigo 57.º — Norma revogatória
 
-É expressamente revogado o Regulamento de Habitação Social da Figueira Domus, E. M., aprovado em Reunião de Câmara de 18 dezembro 2012 e em Assembleia Municipal de 28 de dezembro 2012, e todas as disposições e procedimentos de caráter interorgânico que contrariem o disposto neste Regulamento.
+É expressamente revogado o Regulamento de Habitação Social da [nome], E. M., aprovado em Reunião de Câmara de 18 dezembro 2012 e em Assembleia Municipal de 28 de dezembro 2012, e todas as disposições e procedimentos de caráter interorgânico que contrariem o disposto neste Regulamento.
 
 15 de dezembro de 2015. - O Presidente, António da Silva Ribeiro Tavares. - O Administrador Executivo, Nuno Miguel Gaspar Marques Gonçalves.
 
@@ -1287,11 +1289,11 @@ Adotados e tutelados pelo requerente ou qualquer dos elementos do agregado famil
 
 Agregado inicial - Agregado ao qual é atribuída a habitação e que o compõe aquando da atribuição do fogo.
 
-Agregado autorizado - Agregado composto pelos elementos que integrem o agregado, na sequência de autorização de permanência dada pela Figueira Domus, E. M., posterior ao momento de atribuição do fogo.
+Agregado autorizado - Agregado composto pelos elementos que integrem o agregado, na sequência de autorização de permanência dada pela [nome], E. M., posterior ao momento de atribuição do fogo.
 
-Visita pontual - Pessoa que se encontra no agregado com prévia autorização escrita da Figueira Domus, E. M., por um período não superior a 30 dias. A situação referida não terá impacto no cálculo de renda.
+Visita pontual - Pessoa que se encontra no agregado com prévia autorização escrita da [nome], E. M., por um período não superior a 30 dias. A situação referida não terá impacto no cálculo de renda.
 
-Autorização de permanência - Autorização prévia e escrita, concedida pela Figueira Domus, E. M., a pedido do(s)interessados, para períodos superiores a 30 dias. Esta permanência terá como limite máximo o período de 6 meses, podendo este ser renovado por deliberação de Conselho de Administração, implicando o ajustamento correspondente no valor da renda.
+Autorização de permanência - Autorização prévia e escrita, concedida pela [nome], E. M., a pedido do(s)interessados, para períodos superiores a 30 dias. Esta permanência terá como limite máximo o período de 6 meses, podendo este ser renovado por deliberação de Conselho de Administração, implicando o ajustamento correspondente no valor da renda.
 
 Dependente - O elemento do agregado familiar que seja menor ou, tendo idade inferior a 26 anos, frequente estabelecimento de ensino e não aufira rendimento mensal bruto superior ao indexante dos apoios sociais;
 
@@ -1335,7 +1337,7 @@ Condições de habitabilidade - incluem-se neste conceito, e por definição, se
 
 Salubridade - componente essencial nas condições de habitabilidade é o estado em que a mesma edificação se encontra em termos dos fatores que poderão influenciar o ambiente em que se vive, desde a segurança estrutural da edificação, passando pelo seu estado de conservação até aos fatores higrométricos que ditam graus de humidade, temperatura, ventilações e iluminação que potenciem favoravelmente as condições de desenvolvimento de microrganismos capazes de influenciar a saúde dos utilizadores dos espaços.
 
-Verificação das condições de habitabilidade/salubridade - a sua verificação é da responsabilidade da Figueira Domus, E. M., que elabora ou manda elaborar no caso de entidade externa, relatório técnico que consubstancie as vistorias e inspeções realizadas para observação destas condições.
+Verificação das condições de habitabilidade/salubridade - a sua verificação é da responsabilidade da [nome], E. M., que elabora ou manda elaborar no caso de entidade externa, relatório técnico que consubstancie as vistorias e inspeções realizadas para observação destas condições.
 
 Variável: Tempo de Residência no Concelho (Matriz)
 

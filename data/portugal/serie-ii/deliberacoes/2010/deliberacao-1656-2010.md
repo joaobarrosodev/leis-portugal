@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1317195:por
 title: Deliberação n.º 1656/2010
 short_title: null
-summary: Interrupção do internato médico - Dr. Augusto António Mendonça
+summary: Interrupção do internato médico - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1656/2010
 
-Por deliberação das entidades competentes, foi autorizado o pedido de prolongamento da interrupção do Internato Médico, ao Dr. Augusto António Mendonça, Interno do Internato Médico da Especialidade de Medicina Interna, ao abrigo do n.º 2, do artigo 17.º do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703), de 18 de Agosto, por um período de 9 meses, com início a 4 de Junho de 2010.
+Por deliberação das entidades competentes, foi autorizado o pedido de prolongamento da interrupção do Internato Médico, ao Dr. [nome], Interno do Internato Médico da Especialidade de Medicina Interna, ao abrigo do n.º 2, do artigo 17.º do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703), de 18 de Agosto, por um período de 9 meses, com início a 4 de Junho de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

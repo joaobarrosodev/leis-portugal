@@ -4,8 +4,8 @@ id: pt:dre:213586126:por
 title: Portaria n.º 240/2023
 short_title: null
 summary: Altera a delimitação, revê a classificação e redenomina para «Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo
-  a antiga Vivenda Rosalina, jardim e horta, e o antigo Royal Cine» a classificação do «Bairro Estrela d'Ouro», em Lisboa,
-  e fixa a respetiva zona especial de proteção (ZEP)
+  a antiga [nome], jardim e horta, e o antigo Royal Cine» a classificação do «Bairro Estrela d'Ouro», em Lisboa, e fixa a
+  respetiva zona especial de proteção (ZEP)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,15 +110,15 @@ O Bairro Estrela d'Ouro, com entrada pela Rua Senhora do Monte, 14, e a Rua da G
 
 Construído no início do século xx pelo industrial Agapito Serra Fernandes, em terrenos que detinha na zona lisboeta da Graça, o Bairro Estrela d'Ouro destinava-se a alojar trabalhadores com menor poder económico. Caracteriza-se pela qualidade do espaço urbano, pelas engenhosas soluções arquitetónicas, que garantem condições de habitabilidade dignas e modernas, e, igualmente, pelo carácter introspetivo e autónomo do desenho em relação à cidade envolvente.
 
-O Estrela d'Ouro é composto por três vilas, com casas em banda de um, dois ou três pisos, formando quarteirões, com escadas e galerias exteriores em ferro que dão acesso direto para a rua. Este esquema foi, alguns anos mais tarde, complementado pela Vivenda Rosalina, habitação privada da família Serra Fernandes, com capela privada, jardim, lago e horta, e, finalmente, pelo cinema Royal Cine. Os elementos mais simbólicos do bairro são, porém, os painéis de azulejo que decoram as duas entradas e identificam o bairro e o seu proprietário, e a composição central da Rua Rosalina, recriando um fontanário público.
+O [nome] é composto por três vilas, com casas em banda de um, dois ou três pisos, formando quarteirões, com escadas e galerias exteriores em ferro que dão acesso direto para a rua. Este esquema foi, alguns anos mais tarde, complementado pela [nome], habitação privada da família Serra Fernandes, com capela privada, jardim, lago e horta, e, finalmente, pelo cinema Royal Cine. Os elementos mais simbólicos do bairro são, porém, os painéis de azulejo que decoram as duas entradas e identificam o bairro e o seu proprietário, e a composição central da Rua Rosalina, recriando um fontanário público.
 
-O conjunto habitacional, que conserva a planimetria original desenvolvida entre 1907 e 1930, tem sido atribuído a Norte Júnior, embora a sua autoria não esteja ainda comprovada. No entanto, o projeto da Vivenda Rosalina, com uma interessante decoração de estuques e azulejos, está muito próximo da obra coetânea deste arquiteto que, ademais, assina a proposta eclética do Royal Cine, no qual se estreou o cinema sonoro em Portugal.
+O conjunto habitacional, que conserva a planimetria original desenvolvida entre 1907 e 1930, tem sido atribuído a Norte Júnior, embora a sua autoria não esteja ainda comprovada. No entanto, o projeto da [nome], com uma interessante decoração de estuques e azulejos, está muito próximo da obra coetânea deste arquiteto que, ademais, assina a proposta eclética do Royal Cine, no qual se estreou o cinema sonoro em Portugal.
 
-A área a incluir na classificação respeita a estrutura matricial original, as suas relações materiais e funcionais e, igualmente, a relativa independência das partes constituintes, nomeadamente, o conjunto habitacional, a antiga Vivenda Rosalina, com o seu jardim e horta, e o antigo Royal Cine.
+A área a incluir na classificação respeita a estrutura matricial original, as suas relações materiais e funcionais e, igualmente, a relativa independência das partes constituintes, nomeadamente, o conjunto habitacional, a antiga [nome], com o seu jardim e horta, e o antigo Royal Cine.
 
 Assim, pela presente portaria, procede-se à alteração da delimitação do conjunto classificado, à revisão da classificação, com a consequente fixação das restrições julgadas convenientes, de acordo com a legislação em vigor, à redenominação da classificação e à fixação da respetiva zona especial de proteção (ZEP).
 
-A alteração e revisão da classificação, bem como a redenominação para Bairro Estrela d'Ouro, incluindo a antiga Vivenda Rosalina, jardim e horta, e o antigo Royal Cine, refletem os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A alteração e revisão da classificação, bem como a redenominação para Bairro Estrela d'Ouro, incluindo a antiga [nome], jardim e horta, e o antigo Royal Cine, refletem os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A ZEP tem em consideração a envolvente urbanística do conjunto, bem como a relativa independência deste em relação àquela, procurando sobretudo defender o sistema de vistas a partir do bairro.
 
@@ -132,7 +134,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 1 - É alterada a delimitação e revista a classificação do conjunto de interesse público (CIP) denominado «Bairro Estrela d'Ouro», em Lisboa, classificado pela [Portaria n.º 740-EC/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-ec-2012-1810322), publicada no Diário da República, 2.ª série, n.º 252, 2.º suplemento, de 31 de dezembro de 2012, conforme plantas constantes dos anexos i e ii à presente portaria, da qual fazem parte integrante.
 
-2 - É redenominada a classificação para «Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga Vivenda Rosalina, jardim e horta, e o antigo Royal Cine», situado na Rua Senhora do Monte, 14, e Rua da Graça, 22, Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.
+2 - É redenominada a classificação para «Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga [nome], jardim e horta, e o antigo Royal Cine», situado na Rua Senhora do Monte, 14, e Rua da Graça, 22, Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.
 
 ###### Artigo 2.º — Restrições
 
@@ -148,7 +150,7 @@ São criados quatro zonamentos, conforme planta constante do anexo i à presente
 
 Zona 1 (correspondente ao Núcleo residencial do Bairro Estrela d'Ouro);
 
-Zona 2 (correspondente à antiga Vivenda Rosalina, jardim e horta);
+Zona 2 (correspondente à antiga [nome], jardim e horta);
 
 Zona 3 (correspondente ao antigo Royal Cine);
 
@@ -166,7 +168,7 @@ O edifício da Rua da Graça, 22 a 26, esquina com a Rua Virgínia, 1, deve ser 
 
 4) Na Zona 2:
 
-Admitem-se obras de alteração no interior da Vivenda Rosalina, no sentido de otimizar o seu uso, na condição de se preservarem os elementos originais que subsistem;
+Admitem-se obras de alteração no interior da [nome], no sentido de otimizar o seu uso, na condição de se preservarem os elementos originais que subsistem;
 
 Na horta e jardim, as construções de apoio existentes podem ser objeto de alteração ou substituição, na condição de não haver aumento de implantação e volumetria;
 
@@ -186,7 +188,7 @@ ii) Devem ser preservados:
 
 2) Na Zona 2:
 
-No que respeita à fachada principal da Vivenda Rosalina, apenas se admitem obras de conservação ou reposição das características originais;
+No que respeita à fachada principal da [nome], apenas se admitem obras de conservação ou reposição das características originais;
 
 3) Na Zona 3:
 

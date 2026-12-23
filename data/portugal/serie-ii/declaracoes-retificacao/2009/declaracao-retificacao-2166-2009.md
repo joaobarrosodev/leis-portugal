@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2166/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, o [Despacho n.º 18241/2009](https://diariodarepublica.pt/dr/detalhe/despacho/18241-2009-1364660), rectifica-se que onde se lê «Etelvina Maria Rodrigues Chuva Almeida Morgado» deve ler-se «Elvira Maria Rodrigues Chuva Almeida Morgado».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, o [Despacho n.º 18241/2009](https://diariodarepublica.pt/dr/detalhe/despacho/18241-2009-1364660), rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Agosto de 2009. - O Director, Fernando da Costa Figueiral.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1203143184:por
 title: Deliberação n.º 1402/2026
 short_title: null
-summary: Designa Maria Manuel de Frias e Gouveia Cabral, em regime de substituição, para o cargo de chefe de Divisão de Programação,
-  Formação e Certificação.
+summary: Designa [nome], em regime de substituição, para o cargo de chefe de Divisão de Programação, Formação e Certificação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão de Programação, Formação e Certificação se encontra vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a mestre Maria Manuel de Frias e Gouveia Cabral detém os requisitos previstos para o cargo e possui a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das funções, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 29 de outubro de 2026, deliberou:
+Considerando que a mestre [nome] detém os requisitos previstos para o cargo e possui a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das funções, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 29 de outubro de 2026, deliberou:
 
-1 - Designar a mestre Maria Manuel de Frias e Gouveia Cabral, pertencente à carreira técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Programação, Formação e Certificação.
+1 - Designar a mestre [nome], pertencente à carreira técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Programação, Formação e Certificação.
 
 2 - A presente designação produz efeitos a 1 de novembro de 2026.
 
@@ -101,32 +102,6 @@ Considerando que a mestre Maria Manuel de Frias e Gouveia Cabral detém os requi
 
 Nota curricular
 
-Dados Pessoais
-
-Nome: Maria Manuel de Frias e Gouveia Cabral
-
-Data e local de nascimento: 25 de março de 1988, Lisboa.
-
-Formação Académica
-
-Licenciatura em Estudos Portugueses, pela Faculdade de Letras da Universidade de Lisboa.
-
-Mestrado em Crítica Textual, pela Faculdade de Letras da Universidade de Lisboa.
-
-Mestrado em Ensino de Português no 3.º Ciclo do Ensino Básico e no Ensino Secundário, pela Faculdade de Ciências Sociais e Humanas na Universidade Nova de Lisboa.
-
-Experiência Profissional
-
-Técnica Superior no Núcleo de Educação e Juventude da Junta de Freguesia do Lumiar, com funções de Coordenação das Componentes de Apoio à Família, assegurando a execução dos projetos pedagógicos e a gestão das equipas multidisciplinares.
-
-Gestão de projetos nos Agrupamentos de Escolas Lindley Cintra, Alto do Lumiar e Vergílio Ferreira, nomeadamente, na área da cidadania com a Assembleia das Crianças de Lisboa, com as parcerias com a Associação de Paralisia Cerebral de Lisboa (APCL) e o Centro Comunitário de Telheiras.
-
-Exercício de funções em mobilidade no Instituto Camões em setembro de 2022, desempenhando funções na categoria de Técnica Superior da Divisão de Programação, Formação e Certificação da Divisão de Serviços da Língua.
-
-Entre as suas tarefas, destacam-se o apoio à Certificação Camões Júnior e Certificação EPE, na aplicação de exames, na gestão das plataformas e no apoio a alunos e professores.
-
-É também responsável pelo acompanhamento dos Planos de Promoção e Divulgação da Língua Portuguesa das Coordenações de Ensino Português no Estrangeiro, bem como pela monitorização de assuntos relacionados com a gestão de protocolos de cooperação e atividades no âmbito de diversos projetos e parcerias internacionais.
-
-No ano letivo de 2024/2025, realizou a Prática de Ensino Supervisionada no âmbito do Mestrado de Ensino. Acompanhou e lecionou em acumulação, no ensino secundário, as disciplinas de Português e de Português Língua Não Materna, na Escola Secundária de Camões.
+[…]
 
 320068789

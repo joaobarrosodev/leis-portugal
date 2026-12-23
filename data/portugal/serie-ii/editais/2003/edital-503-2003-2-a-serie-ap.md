@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Edital n.º 503/2003 (2.ª série) - AP
 
-Edital n.º 503/2003 (2.ª série) - AP. - Projecto de Regulamento da Marina de Salvaterra de Magos. - Em cumprimento da deliberação tomada pela Câmara Municipal de Salvaterra de Magos, em reunião ordinária realizada em 15 de Abril de 2003, e para os efeitos do prescrito no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, torna-se público que se encontra em apreciação pública, pelo prazo de 30 dias contados da data de publicação deste anúncio na 2.ª série do Diário da República, o Projecto de Regulamento da Marina de Salvaterra de Magos a seguir transcrito, o qual poderá ser consultado nos serviços da Câmara Municipal de Salvaterra de Magos, dentro das horas de expediente dos mesmos, devendo os interessados dirigir, por escrito, as suas sugestões à Câmara Municipal de Salvaterra de Magos, Praça da República, 2120-072 Salvaterra de Magos.
+Edital n.º 503/2003 (2.ª série) - AP. - Projecto de Regulamento da [nome]. - Em cumprimento da deliberação tomada pela Câmara Municipal de Salvaterra de Magos, em reunião ordinária realizada em 15 de Abril de 2003, e para os efeitos do prescrito no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, torna-se público que se encontra em apreciação pública, pelo prazo de 30 dias contados da data de publicação deste anúncio na 2.ª série do Diário da República, o Projecto de Regulamento da [nome] a seguir transcrito, o qual poderá ser consultado nos serviços da Câmara Municipal de Salvaterra de Magos, dentro das horas de expediente dos mesmos, devendo os interessados dirigir, por escrito, as suas sugestões à Câmara Municipal de Salvaterra de Magos, Praça da República, 2120-072 Salvaterra de Magos.
 
 14 de Abril de 2003. - A Presidente da Câmara Municipal, Ana Cristina Ribeiro.
 
-Projecto de Regulamento da Marina de Salvaterra de Magos
+Projecto de Regulamento da [nome]
 
 Preâmbulo
 
@@ -112,7 +114,7 @@ O presente Regulamento justifica-se pela necessidade de estabelecer normas gerai
 
 ###### Artigo 1.º — Objecto
 
-1 - A utilização do porto de recreio denominado Marina de Salvaterra de Magos, adiante designada por Marina, localizada na Vala Real, na freguesia de Salvaterra de Magos, propriedade do município de Salvaterra de Magos, rege-se pelo disposto no presente Regulamento.
+1 - A utilização do porto de recreio denominado [nome], adiante designada por Marina, localizada na Vala Real, na freguesia de Salvaterra de Magos, propriedade do município de Salvaterra de Magos, rege-se pelo disposto no presente Regulamento.
 
 2 - O Regulamento não prejudica a aplicação de normas de carácter geral e do exercício de outras entidades, nomeadamente as autoridades marítimas e fiscais.
 

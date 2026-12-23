@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,17 +106,17 @@ deve ler-se:
 
 E onde se lê:
 
-«Composição do Júri: Presidente: Francisco José Pereira Crisanto (Subdirector).
+«Composição do Júri: Presidente: [nome] (Subdirector).
 
-Vogais: Carlos de Jesus Miguel (Adjunto) e Maria Alda Henriques António Duarte Antunes (Chefe dos Serviços Administrativos).»
+Vogais: [nome] (Adjunto) e [nome] (Chefe dos Serviços Administrativos).»
 
 deve ler-se:
 
-«Composição do Júri: Presidente: Francisco José Pereira Crisanto (Subdirector).
+«Composição do Júri: Presidente: [nome] (Subdirector).
 
-Vogais: Carlos de Jesus Miguel (Adjunto) e Abilina Santos Reis Rodrigues (Encarregada Operacional).
+Vogais: [nome] (Adjunto) e [nome] (Encarregada Operacional).
 
-Suplentes: Maria Margarida Marques Veloso Ameal (Adjunta) e José Gomes Pedrosa (Assistente Operacional).»
+Suplentes: [nome] (Adjunta) e [nome] (Assistente Operacional).»
 
 7 de Outubro de 2009. - A Directora, Ana Paula Guimarães Simões Carrito.
 

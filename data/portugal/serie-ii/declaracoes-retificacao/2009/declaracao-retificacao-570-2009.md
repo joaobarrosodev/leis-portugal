@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ Torna-se público que se procede à rectificação do aviso n.º 2696/2009 publi
 
 Assim:
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Chefe de Secção de Contabilidade e Património - Divisão Financeira: Maria Emília Martins Tomás Rolão, para a categoria de Coordenador Técnico, posição remuneratória entre a 1.ª e 2.ª e o nível remuneratório entre o 14 e 17;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Chefe de Secção de Contabilidade e Património - Divisão Financeira: [nome], para a categoria de Coordenador Técnico, posição remuneratória entre a 1.ª e 2.ª e o nível remuneratório entre o 14 e 17;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Técnico Superior de Serviço Social Principal Maria de Fátima Sousa Lopes, para a categoria de Técnico Superior, posição remuneratória entre a 4.ª e 5.ª e o nível remuneratório entre o 23 e 27;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Técnico Superior de Serviço Social Principal [nome], para a categoria de Técnico Superior, posição remuneratória entre a 4.ª e 5.ª e o nível remuneratório entre o 23 e 27;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de assistente administrativo especialista: Isabel Maria Vieira Pereira, para a categoria de Assistente Técnico, posição remuneratória entre a 4.ª e 5.ª e o nível remuneratório entre o 9 e 10;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de assistente administrativo especialista: [nome], para a categoria de Assistente Técnico, posição remuneratória entre a 4.ª e 5.ª e o nível remuneratório entre o 9 e 10;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 4 lugares na categoria de Operador de Estação Elevatória de Tratamento ou Depuradora Principal: Edgar Martinho Silvério, Paulo Jorge de Abreu Gonçalves e Paulo Fernando Rodrigues Pedro para a posição e nível remuneratórios entre o 7 e 8 e, José António Marques Neves para a posição e nível remuneratórios entre o 8 e 9 da categoria de Assistente Operacional;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 4 lugares na categoria de Operador de Estação Elevatória de Tratamento ou Depuradora Principal: [nome], [nome] para a posição e nível remuneratórios entre o 7 e 8 e, [nome] para a posição e nível remuneratórios entre o 8 e 9 da categoria de Assistente Operacional;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 4 lugares na categoria de Canalizador Principal: Manuel José Ferreira da Costa, Adelino Alexandrino Francisco Inácio, Libório Augusto Aires e Joaquim Almeida Gregório, para a categoria de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 4 lugares na categoria de Canalizador Principal: [nome], [nome], [nome], para a categoria de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Pedreiro Principal: Salvador Gonçalves Rosa, para a categoria de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Pedreiro Principal: [nome], para a categoria de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Serralheiro Civil Principal: Rui Manuel Santos Geraldes, para a carreira de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
+Referente ao Concurso Interno de Acesso Limitado para provimento de 1 lugar na categoria de Serralheiro Civil Principal: [nome], para a carreira de Assistente Operacional, para a posição e nível remuneratórios entre o 5 e 6;
 
-Referente ao Concurso Interno de Acesso Limitado para provimento de 2 lugares na categoria de Técnico de Informática de Grau 3: Carlos Alberto Rodrigues Teixeira, Paula Hermínia Neves Velez, para a carreira de Técnico de Informática de Grau 3, Nível 1; Escalão 1, Índice 580.
+Referente ao Concurso Interno de Acesso Limitado para provimento de 2 lugares na categoria de Técnico de Informática de Grau 3: [nome], [nome], para a carreira de Técnico de Informática de Grau 3, Nível 1; Escalão 1, Índice 580.
 
 13 de Fevereiro de 2009. - O Vogal do Conselho de Administração, Jorge Manuel Firmino Baptista.
 

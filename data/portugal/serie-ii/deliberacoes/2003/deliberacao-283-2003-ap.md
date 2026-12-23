@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 283/2003 - AP. - Por deliberação do conselho de administração de 13 de Dezembro de 2002:
 
-Maria do Rosário da Costa Lino Moura, enfermeira do quadro deste Hospital - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Fevereiro a 31 de Dezembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do quadro deste Hospital - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Fevereiro a 31 de Dezembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de Janeiro de 2003. - O Director, Alfredo Lacerda Cabral.

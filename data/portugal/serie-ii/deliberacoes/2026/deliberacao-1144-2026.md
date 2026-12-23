@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1178262438:por
 title: Deliberação n.º 1144/2026
 short_title: null
-summary: Renovação das comissões de serviço de Jorge Manuel da Silva Frias e Paula Cristina Liques da Silva, em cargos de
-  direção intermédia de 3.º grau.
+summary: Renovação das comissões de serviço de [nome], em cargos de direção intermédia de 3.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +94,9 @@ validation:
 
 O Conselho Diretivo da Casa Pia de Lisboa, I. P., deliberou, nos termos do n.º 2 do artigo 23.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do n.º 5 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio:
 
-1 - Na reunião de 3 de setembro de 2026, renovar a comissão de serviço do Mestre Jorge Manuel da Silva Frias, no cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de Pina Manique, cargo de direção intermédia de 3.º grau, por um período de três anos, com efeitos a 28 de setembro de 2026.
+1 - Na reunião de 3 de setembro de 2026, renovar a comissão de serviço do Mestre [nome], no cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de [nome], cargo de direção intermédia de 3.º grau, por um período de três anos, com efeitos a 28 de setembro de 2026.
 
-2 - Na reunião de 10 de setembro de 2026, renovar a comissão de serviço da Licenciada Paula Cristina Liques da Silva, no cargo de Diretora Técnica do Centro de Educação e Desenvolvimento António Aurélio da Costa Ferreira, cargo de direção intermédia de 3.º grau, por um período de três anos, com efeitos a 19 de novembro de 2026.
+2 - Na reunião de 10 de setembro de 2026, renovar a comissão de serviço da Licenciada [nome], no cargo de Diretora Técnica do Centro de Educação e Desenvolvimento [nome], cargo de direção intermédia de 3.º grau, por um período de três anos, com efeitos a 19 de novembro de 2026.
 
 25 de setembro de 2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 

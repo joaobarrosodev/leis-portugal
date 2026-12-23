@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 340/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérci
 
 Passagem à situação de reserva:
 
-SAJ INF (19688179) José Maria Lapa Mendes, nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 31 de Dezembro de 1999, fica com a remuneração mensal de 160 093$00, conta 25 anos, 4 meses e 26 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SAJ INF ([número]) [nome], nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 31 de Dezembro de 1999, fica com a remuneração mensal de 160 093$00, conta 25 anos, 4 meses e 26 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 31 de Janeiro de 2000. - O Director, por subdelegação, António Luciano Fontes Ramos, major-general.

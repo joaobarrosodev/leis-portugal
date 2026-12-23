@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:980789:por
 title: Deliberação n.º 1238/2012
 short_title: null
-summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com Rosa Maria Oliveira Dias, na categoria
-  de assistente operacional, da carreira de assistente operacional, do mapa de pessoal do ACES Baixo Mondego I
+summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de assistente
+  operacional, da carreira de assistente operacional, do mapa de pessoal do ACES Baixo Mondego I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP, de 10 de maio de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente Operacional, da carreira de Assistente Operacional, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Rosa Maria Oliveira Dias, na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Mondego I da Administração Regional do Centro, IP, posicionada na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 1 de julho de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente Operacional, da carreira de Assistente Operacional, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Mondego I da Administração Regional do Centro, IP, posicionada na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 1 de julho de 2012.
 
 5 de setembro de 2012. - O Presidente do Conselho Diretivo, Dr. José Manuel Azenha Tereso.
 

@@ -4,7 +4,7 @@ id: pt:dre:203216115:por
 title: Deliberação n.º 1213/2022
 short_title: null
 summary: Delegação de competências do conselho de administração do Hospital Distrital de Santarém, E. P. E., na vogal executiva
-  Dr.ª Ana Vanda de Fátima Alambre de Almeida Nunes de Matos
+  Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1213/2022
 
-O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 13 de outubro de 2022, delibera acrescentar à sua [Deliberação n.º 903/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/903-2022-187212923), de 21 de julho de 2022, publicada no DRE, 2.ª série, de 09 de agosto, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delegar na Vogal Executiva Dr.ª Ana Vanda de Fátima Alambre de Almeida Nunes de Matos, a qualificação dos acidentes em serviço, assim como autorizar as despesas deles resultantes, de acordo com a lei vigente, com efeitos à data desta deliberação.
+O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 13 de outubro de 2022, delibera acrescentar à sua [Deliberação n.º 903/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/903-2022-187212923), de 21 de julho de 2022, publicada no DRE, 2.ª série, de 09 de agosto, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delegar na Vogal Executiva Dr.ª [nome], a qualificação dos acidentes em serviço, assim como autorizar as despesas deles resultantes, de acordo com a lei vigente, com efeitos à data desta deliberação.
 
 26 de outubro de 2022. - A Presidente do Conselho de Administração, Dr.ª Ana Infante.
 

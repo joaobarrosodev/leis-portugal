@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Paquife e virol de azul e de ouro;
 
 Timbre, um dragão de prata, linguado de vemelho, segurando na garra dextra um anelete do escudo;
 
-Divisa, num listel de prata, ondulado, sotoposto ao escudo, em letras de negro, maiúsculas, de estilo elvezir "ATTENTE ET PRÆVIDERE";
+Divisa, num listel de prata, ondulado, sotoposto ao escudo, em letras de negro, maiúsculas, de estilo elvezir "[nome]";
 
 b) Simbologia:
 
@@ -135,9 +137,9 @@ O azul do campo, ao recordar a transparência do espaço, alude ao zelo e rigor 
 
 O semeado de aneletes, representa Argo, que, segundo a lenda, tinha 100 olhos, 50 dos quais estavam sempre abertos e por isso se tornou um símbolo de vigilância; é, pois, uma referência à diversidade dos objectivos fixados à Inspecção-Geral da Defesa Nacional;
 
-O dragão, ao lembrar a Serpe alada, timbre das armas nacionais desde D. João I, é a referência à fidelidade do órgão aos princípios definidos por lei;
+O dragão, ao lembrar a Serpe alada, timbre das armas nacionais desde [nome] I, é a referência à fidelidade do órgão aos princípios definidos por lei;
 
-A divisa "ATTENTE ET PRÆVIDERE" exorta a uma postura atenta de forma a prevenir.
+A divisa "[nome]" exorta a uma postura atenta de forma a prevenir.
 
 Os esmaltes significam:
 

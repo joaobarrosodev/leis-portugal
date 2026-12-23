@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1752247:por
 title: Deliberação n.º 1740/2009
 short_title: null
-summary: Nomeação da Dra. Maria José Ribas de Albuquerque e Castro como presidente do conselho clínico do Agrupamento de Centros
-  de Saúde do Grande Porto VI - Porto Ocidental
+summary: Nomeação da Dra. [nome] como presidente do conselho clínico do Agrupamento de Centros de Saúde do Grande Porto VI
+  - Porto Ocidental
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 1740/2009
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., de 2009-04-22, foi nomeada Presidente do Conselho Clínico do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Ocidental, a Assistente Graduada de Clínica Geral, Dr.ª Maria José Ribas de Albuquerque e Castro, com efeitos a 2009-06-01, nos termos do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., de 2009-04-22, foi nomeada Presidente do Conselho Clínico do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Ocidental, a Assistente Graduada de Clínica Geral, Dr.ª [nome], com efeitos a 2009-06-01, nos termos do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro.
 
 15 de Junho de 2009. - O Vice Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

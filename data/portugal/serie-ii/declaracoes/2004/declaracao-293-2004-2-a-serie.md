@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 293/2004 (2.ª série)
 
-Declaração n.º 293/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 04.15.05.00/01-04.PU, em 25 de Outubro de 2004, o Plano de Urbanização da UNOR 3 - Carvalhal e Lagoas Travessa e Formosa, no município de Grândola, ratificado pela [Resolução do Conselho de Ministros n.º 143/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2004-576720), publicada no Diário da República, 1.ª série-B, n.º 246, de 19 de Outubro de 2004.
+Declaração n.º 293/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 04.15.05.00/01-04.PU, em 25 de Outubro de 2004, o Plano de Urbanização [morada] - [nome], no município de Grândola, ratificado pela [Resolução do Conselho de Ministros n.º 143/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2004-576720), publicada no Diário da República, 1.ª série-B, n.º 246, de 19 de Outubro de 2004.
 
 29 de Outubro de 2004. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

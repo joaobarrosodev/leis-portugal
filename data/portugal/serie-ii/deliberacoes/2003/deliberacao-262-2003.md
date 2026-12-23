@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 262/2003
 
-Deliberação n.º 262/2003. - Por deliberação do conselho directivo do Centro Nacional de Protecção contra os Riscos Profissionais de 29 de Janeiro de 2003, com despacho de concordância prévia do Instituto de Solidariedade e Segurança Social de 15 de Janeiro de 2003, proferido por delegação do director do Centro Nacional de Pensões, pelo adjunto do director Clemente Galvão:
+Deliberação n.º 262/2003. - Por deliberação do conselho directivo do Centro Nacional de Protecção contra os Riscos Profissionais de 29 de Janeiro de 2003, com despacho de concordância prévia do Instituto de Solidariedade e Segurança Social de 15 de Janeiro de 2003, proferido por delegação do director do Centro Nacional de Pensões, pelo adjunto do director [nome]:
 
-Maria Vitória Praias Torres Silva Costa, técnica superior de 1.ª classe do quadro de pessoal do Instituto de Solidariedade e Segurança Social, Centro Nacional de Pensões - transferida, com idêntica categoria, para o quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 1.ª classe do quadro de pessoal do Instituto de Solidariedade e Segurança Social, Centro Nacional de Pensões - transferida, com idêntica categoria, para o quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Janeiro de 2003. - O Presidente do Conselho Directivo, José Clemente Geraldes.

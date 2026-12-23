@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -514,7 +516,7 @@ Câmara Municipal do Sabugal
 
 Praça da República, 6324-007 Sabugal
 
-Tel.: +351 271 751 040
+Tel.: +[número]
 
 Endereço eletrónico: visit@cm-sabugal.pt/presidencia@cm-sabugal.pt
 
@@ -988,7 +990,7 @@ Fatores acidentais, como incêndios, vandalismo e catástrofes.
 
 Conhecer a organização interna do Museu é também algo a ter em atenção: no que diz respeito ao quadro de pessoal e às suas habilitações, à existência ou não de um plano de combate a incêndios, inundações e quais os planos de ação em caso de roubo e vandalismo. É também de extrema importância, a informação disponível para visitantes e funcionários, o espaço físico onde se encontra a coleção, aspetos técnicos de construção e também o contexto onde se insere.
 
-A Conservação Preventiva, permite que a atuação sobre as peças seja mínima - o princípio da intervenção mínima definido por Catherine Antomarchi (ICCROM) - permitindo a salvaguarda da autenticidade das mesmas.
+A Conservação Preventiva, permite que a atuação sobre as peças seja mínima - o princípio da intervenção mínima definido por [nome] (ICCROM) - permitindo a salvaguarda da autenticidade das mesmas.
 
 Caracterização do museu e envolvente
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 629/2000 (2.ª série)
 
-Portaria n.º 629/2000 (2.ª série). - Louvo o coronel-engenheiro do Serviço de Material NIM 03445763, José Manuel Adão Pereira, pela forma digna, eficiente e entusiasta como tem desempenhado, há cerca de três anos, as missões de que tem sido incumbido na Inspecção-Geral das Forças Armadas.
+Portaria n.º 629/2000 (2.ª série). - Louvo o coronel-engenheiro do Serviço de Material NIM [número], [nome], pela forma digna, eficiente e entusiasta como tem desempenhado, há cerca de três anos, as missões de que tem sido incumbido na Inspecção-Geral das Forças Armadas.
 
 Ao ser colocado na IGFAR, foi destinado à Inspecção de Administração dos Meios Materiais, onde desempenhou as funções de adjunto durante cerca de 18 meses e, em qualquer das missões, a sua conduta foi extraordinariamente responsável e de elevado nível técnico, o que o credenciou como um óptimo inspector.
 
@@ -93,10 +95,10 @@ Tendo posteriormente sido nomeado inspector-director responsável por esta área
 
 Oficial muito inteligente, de trato afável, de uma lealdade inexcedível, pautou toda a sua actuação na IGFAR pelo espírito de bem servir, tendo sempre como luz orientadora do seu trabalho a missão que lhe estava atribuída.
 
-Pelas qualidades humanas e profissionais demonstradas, o seu relacionamento correcto e afável e pela competência profissional evidenciada em quase três anos de permanência na IGFAR, o coronel Adão Pereira é merecedor deste público louvor e os seus serviços, que trouxeram lustre e honra para a IGFAR e para as Forças Armadas, deverão ser considerados extraordinários, relevantes e distintos.
+Pelas qualidades humanas e profissionais demonstradas, o seu relacionamento correcto e afável e pela competência profissional evidenciada em quase três anos de permanência na IGFAR, o coronel [nome] é merecedor deste público louvor e os seus serviços, que trouxeram lustre e honra para a IGFAR e para as Forças Armadas, deverão ser considerados extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos a alínea a) do artigo 25.º do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel-engenheiro do Serviço de Material NIM 03445763, José Manuel Adão Pereira.
+Manda o Ministro da Defesa Nacional, nos termos a alínea a) do artigo 25.º do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel-engenheiro do Serviço de Material NIM [número], [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

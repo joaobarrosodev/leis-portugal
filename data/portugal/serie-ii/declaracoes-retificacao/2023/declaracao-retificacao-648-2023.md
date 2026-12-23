@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ ii) Na secção referente aos poderes subdelegados na chefe da Unidade de Recurs
 
 Procede-se, ao abrigo dos n.os 2 a 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, à sua retificação e republicação integral, nos seguintes termos:
 
-1 - Nos termos do artigo 21.º dos Estatutos da Autoridade da Concorrência (AdC), aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, e dos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, Nuno Cunha Rodrigues, presidente, Miguel Moura e Silva, vogal do conselho, e Ana Sofia Rodrigues, vogal do conselho, considerando:
+1 - Nos termos do artigo 21.º dos Estatutos da Autoridade da Concorrência (AdC), aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, e dos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, [nome], presidente, [nome], vogal do conselho, e [nome], vogal do conselho, considerando:
 
 i) A delegação de poderes no domínio da gestão económico-financeira e patrimonial, previstos no n.º 3 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos termos definidos no ponto 1 do [Despacho n.º 5518/2023](https://diariodarepublica.pt/dr/detalhe/despacho/5518-2023-212983370), publicado no Diário da República, 2.ª série, n.º 92, de 12 de maio de 2023;
 
@@ -132,7 +134,7 @@ vi) A autorização para a subdelegação na diretora do Departamento de Prátic
 
 vii) A autorização para a subdelegação no diretor do Departamento de Controlo de Concentrações e no diretor-adjunto do Departamento de Controlo de Concentrações de poderes de atuação no âmbito do regime jurídico da concorrência, previstos no n.º 1 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos termos definidos no ponto 7 do [Despacho n.º 5518/2023](https://diariodarepublica.pt/dr/detalhe/despacho/5518-2023-212983370), publicado no Diário da República, 2.ª série, n.º 92, de 12 de maio de 2023.
 
-2 - Subdelegam na chefe da Unidade de Recursos Financeiros e Patrimoniais da Autoridade da Concorrência, Dr.ª Maria Cristina Chora Fernandes, poderes no domínio da gestão económico-financeira e patrimonial, previstos no n.º 3 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
+2 - Subdelegam na chefe da Unidade de Recursos Financeiros e Patrimoniais da Autoridade da Concorrência, Dr.ª [nome], poderes no domínio da gestão económico-financeira e patrimonial, previstos no n.º 3 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
 
 i) Aprovar as alterações orçamentais de receita e despesa, no âmbito da gestão flexível, excluindo o aumento da dotação global do orçamento de despesa, bem como a redução nos subagrupamentos de despesas com pessoal;
 
@@ -158,19 +160,19 @@ xi) Subscrever adesões e protocolos que permitam a obtenção de benefícios es
 
 xii) A subdelegação de poderes para a autorização de despesas constantes das alíneas ii) e iii) do n.º 2 do presente Despacho abrangem, nos termos e para os efeitos dos n.os 1 e 3 do artigo 109.º do CCP, sempre que aplicável, a delegação de competências para a respetiva decisão de contratar e para a prática dos demais atos, em cada procedimento, cuja competência seja atribuída ao órgão competente para a decisão de contratar por aquele diploma ou pelas peças do procedimento.
 
-3 - Subdelegam no chefe da Unidade de Recursos Humanos da Autoridade da Concorrência, Dr. Pedro Jorge Silva, poderes no domínio da gestão de recursos humanos, previstos no n.º 2 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
+3 - Subdelegam no chefe da Unidade de Recursos Humanos da Autoridade da Concorrência, Dr. [nome], poderes no domínio da gestão de recursos humanos, previstos no n.º 2 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
 
 i) Autorização do Mapa anual de Férias;
 
 ii) Praticar os atos de gestão dos colaboradores da AdC, com exceção dos dirigentes, correspondentes ao gozo de férias, justificação de faltas e realização de trabalho suplementar e noturno.
 
-4 - Subdelegam na diretora do Departamento de Práticas Restritivas da Concorrência, Dr.ª Ana Margarida Palhavã Cristóvão Amante, no chefe da Unidade Anticartel, Dr. Jorge Miguel de Lumiar Ramos Fernandes Ferreira, e no chefe da Unidade de Práticas Restritivas I, Dr. André Filipe Ferreira Catarino Matos Forte, poderes de atuação, individualmente, no âmbito do regime jurídico da concorrência, previstos no n.º 1 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
+4 - Subdelegam na diretora do Departamento de Práticas Restritivas da Concorrência, Dr.ª [nome], no chefe da Unidade Anticartel, Dr. [nome], e no chefe da Unidade de Práticas Restritivas I, Dr. [nome], poderes de atuação, individualmente, no âmbito do regime jurídico da concorrência, previstos no n.º 1 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
 
 i) Designar, mediante despacho, os instrutores e escrivães de processos de contraordenação ou de supervisão instaurados por decisão do conselho de administração, nos termos do n.º 1 do artigo 17.º e do n.º 1 do artigo 61.º da [Lei n.º 19/2012](https://diariodarepublica.pt/dr/detalhe/lei/19-2012-553391), de 8 de maio;
 
 ii) Emitir as credenciais para efeitos do previsto nos artigos 18.º e 64.º da [Lei n.º 19/2012](https://diariodarepublica.pt/dr/detalhe/lei/19-2012-553391), de 8 de maio.
 
-5 - Subdelegam no diretor do Departamento de Controlo de Concentrações, Dr. Paulo Sérgio Quinaz Gonçalves, e no diretor-adjunto do Departamento de Controlo de Concentrações, Dr. Alípio Ricardo Codinha, poderes de atuação, individualmente, no âmbito do regime jurídico da concorrência, previstos no n.º 1 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
+5 - Subdelegam no diretor do Departamento de Controlo de Concentrações, Dr. [nome], e no diretor-adjunto do Departamento de Controlo de Concentrações, Dr. [nome], poderes de atuação, individualmente, no âmbito do regime jurídico da concorrência, previstos no n.º 1 do artigo 19.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 125/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2014-56152680), de 18 de agosto, nos seguintes termos:
 
 i) Designar, mediante despacho, os instrutores e escrivães de procedimentos de controlo de concentrações, de processos sancionatórios relativos a operações de concentração e de processos de supervisão, instaurados por decisão do conselho de administração, nos termos dos artigos 42.º e seguintes e artigos 58.º e seguintes da [Lei n.º 19/2012](https://diariodarepublica.pt/dr/detalhe/lei/19-2012-553391), de 8 de maio;
 

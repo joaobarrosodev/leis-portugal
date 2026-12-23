@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Procedimento concursal para constituição de reservas de recrutamento
 
 No aviso n.º 14964/2009, publicado no Diário da República, 2.ª série, n.º 163, de 24 de Agosto de 2009, relativo ao procedimento concursal para constituição de reserva de recrutamento, no n.º 19, onde se lê:
 
-«Vogais efectivos: Carlos Fernando dos Santos Dinis Simões - Chefes de Divisão»
+«Vogais efectivos: [nome] - Chefes de Divisão»
 
 deve ler-se:
 
 «Vogais efectivos:
 
-Carlos Fernando dos Santos Dinis Simões e Maria Otília Caronho Paulo Rato Pina, chefes de divisão;»
+[nome], chefes de divisão;»
 
 4 de Fevereiro de 2010. - O Presidente da Câmara, Amândio Manuel Ferreira Melo.
 

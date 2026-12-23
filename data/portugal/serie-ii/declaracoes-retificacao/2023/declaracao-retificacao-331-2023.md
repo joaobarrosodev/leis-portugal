@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 6600/2023](https://diarioda
 
 Onde se lê:
 
-«Sónia Raquel Ceia da Silva, como Assistente Convidada em regime de tempo parcial (59 %), pelo período de 01 de outubro de 2022 a 31 de agosto de 2023. auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
+«[nome], como Assistente Convidada em regime de tempo parcial (59 %), pelo período de 01 de outubro de 2022 a 31 de agosto de 2023. auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
 
 deve ler-se:
 
-«Sónia Isabel Carvalhinho Monteiro, como Assistente Convidada em regime de tempo parcial (59 %), pelo período de 01 de outubro de 2022 a 31 de agosto de 2023, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
+«[nome], como Assistente Convidada em regime de tempo parcial (59 %), pelo período de 01 de outubro de 2022 a 31 de agosto de 2023, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
 
 13 de abril de 2023. - O Administrador, José Manuel Gomes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ Ratificados os contratos de trabalho a termo certo, por um período de três mes
 
 Centro de Saúde de Aldoar:
 
-Daniela Alexandra Braga Coelho Mota - início em 22 de Outubro de 2001.
+[nome] - início em 22 de Outubro de 2001.
 
-Luísa Catarina Faria Almeida - início em 22 de Outubro de 2001.
+[nome] - início em 22 de Outubro de 2001.
 
 9 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

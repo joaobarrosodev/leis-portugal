@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,8 +104,8 @@ Deliberação n.º 230/2003. - Deliberação do conselho administrativo. - Torna
 
 1 - Delegar no presidente do conselho administrativo, professor-adjunto Fernando Augusto Monteiro Correia, as competências que lhe estão atribuídas para a prática de todos os actos decisórios no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-2 - Delegar no vice-presidente do conselho administrativo, equiparado a professor-adjunto, Wander Manuel Gaspar Brás de Carvalho a competência para autorizar a realização de despesas com aquisições de bens e serviços até ao montante de Euro 2500.
+2 - Delegar no vice-presidente do conselho administrativo, equiparado a professor-adjunto, [nome] a competência para autorizar a realização de despesas com aquisições de bens e serviços até ao montante de Euro 2500.
 
-3 - Delegar na chefe de repartição da RAF, Cristina Maria Abrantes Marques, a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao montante de Euro 2500.
+3 - Delegar na chefe de repartição da RAF, [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao montante de Euro 2500.
 
 19 de Dezembro de 2002. - O Presidente do Conselho Administrativo, Fernando Augusto Monteiro Correia.

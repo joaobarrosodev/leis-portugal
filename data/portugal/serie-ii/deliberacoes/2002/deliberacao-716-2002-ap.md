@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,96 +90,96 @@ Ratificados os contratos de trabalho a termo certo, pelo período de três meses
 
 Centro de Saúde de Amarante:
 
-Maria Isabel Lourenço Alves - início em 23 de Julho de 2001.
+[nome] - início em 23 de Julho de 2001.
 
-Sónia Margarida Ferreira Lopes - início em 13 de Agosto de 2001.
+[nome] - início em 13 de Agosto de 2001.
 
 Centro de Saúde de Baião:
 
-Elisa Cláudia Nogueira Leite - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
-Inês Gonçalves Esteves - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
-Sandra Maria Pereira Batista - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
 Centro de Saúde de Barão do Corvo:
 
-Catarina Alexandra Costa Oliveira - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
-Hélder António Moreira Pinto Lopes - início em 14 de Agosto de 2001.
+[nome] - início em 14 de Agosto de 2001.
 
-Pedro Miguel Almeida Melo - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
-Sandra Alexandra Martins Almeida - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
 Centro de Saúde da Batalha:
 
-Carla Alexandra Loureiro Gonçalo - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
-Cristina Fátima Magalhães Sousa - início em 14 de Agosto de 2001.
+[nome] - início em 14 de Agosto de 2001.
 
-Laureana Artur Fortuna - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
-Nuno Edgar Carones Esteves - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
 Centro de Diagnóstico Pneumológico:
 
-Natália Maria Gonçalves Machado - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
 Centro de Saúde de Felgueiras:
 
-Natércia Inês Ferreira Castro - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
-Pedro Nuno Cruz Coelho Silva - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
-Sandra Maria Pinheiro Silva - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
 Centro de Saúde de Foz do Douro:
 
-Cristina Susana Alves Silva - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
-Paula Cristina Martins Meireles - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
-Zita Patrícia Bastos Silva - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
 Centro de Saúde de Lousada:
 
-Ana Marcela Coelho Ferreira Oliveira - início em 7 de Agosto de 2001.
+[nome] - início em 7 de Agosto de 2001.
 
-Joaquim Barros Brasileiro - início em 2 de Agosto de 2001.
+[nome] - início em 2 de Agosto de 2001.
 
-Sofia Maria Ferreira Sousa - início em 13 de Agosto de 2001.
+[nome] - início em 13 de Agosto de 2001.
 
-Susana Maria Nascimento Monteiro - início em 13 de Agosto de 2001.
+[nome] - início em 13 de Agosto de 2001.
 
 Centro de Saúde da Maia:
 
-Ana Patrícia Teles Carmo - início em 6 de Agosto de 2001.
+[nome] - início em 6 de Agosto de 2001.
 
-Lia Raquel Fernandes Domingues - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
-Marlene Cristina Pereira Marques - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
-Vera Mónica Azevedo Lagoa - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
 Centro de Saúde de Marco de Canaveses:
 
-Albino Elídio Ferreira Barros - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
-Maria Teresa Ferreira Monteiro - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
-Odile Silva Moreira - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
-Vera Mónica Sousa Teixeira - início em 9 de Agosto de 2001.
+[nome] - início em 9 de Agosto de 2001.
 
 Centro de Saúde de Oliveira do Douro:
 
-Ana Luísa Oliveira Rodrigues Bezerra - início em 20 de Agosto de 2001.
+[nome] - início em 20 de Agosto de 2001.
 
-Marta Luís Pimentel Silva - início em 8 de Agosto de 2001.
+[nome] - início em 8 de Agosto de 2001.
 
 Centro de Saúde de Paços de Ferreira:
 
-Ana Margarida Fernandes Pires - início em 16 de Agosto de 2001.
+[nome] - início em 16 de Agosto de 2001.
 
 19 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115620379:por
 title: Regulamento n.º 398/2018
 short_title: null
-summary: Regulamento de Atribuição dos Prémios NOVA Young Talent Awards da Universidade Nova de Lisboa
+summary: Regulamento de Atribuição dos Prémios NOVA [nome] da Universidade Nova de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +103,15 @@ Considerando que não se trata de matéria que afete de modo direto e imediato d
 
 22 de maio de 2018. - O Reitor, Professor Doutor João Sàágua.
 
-Regulamento de Atribuição dos Prémios "NOVA Young Talent Awards" da Universidade Nova de Lisboa
+Regulamento de Atribuição dos Prémios "NOVA [nome]" da Universidade Nova de Lisboa
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento tem por objeto a atribuição dos prémios "NOVA Young Talent Awards", da Universidade Nova de Lisboa.
+O presente regulamento tem por objeto a atribuição dos prémios "NOVA [nome]", da Universidade Nova de Lisboa.
 
 ###### Artigo 2.º — Âmbito
 
-1 - Os prémios "NOVA Young Talent Awards" distinguem anualmente os melhores estudantes do 1.º ano curricular das licenciaturas e mestrados integrados da Universidade Nova de Lisboa.
+1 - Os prémios "NOVA [nome]" distinguem anualmente os melhores estudantes do 1.º ano curricular das licenciaturas e mestrados integrados da Universidade Nova de Lisboa.
 
 2 - São abrangidos pelo presente Regulamento os estudantes que, no ano a que respeita o prémio cumpram, cumulativamente, os seguintes requisitos:
 
@@ -121,27 +123,27 @@ c) No ano letivo de ingresso, tenham obtido aprovação em todas as unidades cur
 
 d) Tenham obtido média ponderada igual ou superior a 14 (após arredondamento), calculada sobre as unidades curriculares referidas na alínea anterior.
 
-###### Artigo 3.º — "NOVA Young Talent Awards"
+###### Artigo 3.º — "NOVA [nome]"
 
-1 - Os prémios"NOVA Young Talent Awards" têm a natureza de uma prestação pecuniária, de valor equivalente ao montante da propina máxima anual fixada para o ensino superior público, em vigor no ano letivo em que os prémios são atribuídos.
+1 - Os prémios"NOVA [nome]" têm a natureza de uma prestação pecuniária, de valor equivalente ao montante da propina máxima anual fixada para o ensino superior público, em vigor no ano letivo em que os prémios são atribuídos.
 
-2 - Os prémios "NOVA Young Talent Awards" são integralmente suportados pelo orçamento da Reitoria da UNL.
+2 - Os prémios "NOVA [nome]" são integralmente suportados pelo orçamento da Reitoria da UNL.
 
-###### Artigo 4.º — Atribuição dos prémios "NOVA Young Talent Awards"
+###### Artigo 4.º — Atribuição dos prémios "NOVA [nome]"
 
-1 - Os prémios "NOVA Young Talent Awards" são atribuídos aos estudantes da UNL que, cumprindo os requisitos previstos no n.º 2 do artigo 2.º deste Regulamento, tenham obtido a média (referida na alínea d) do mesmo ponto) mais elevada, nos seguintes termos:
+1 - Os prémios "NOVA [nome]" são atribuídos aos estudantes da UNL que, cumprindo os requisitos previstos no n.º 2 do artigo 2.º deste Regulamento, tenham obtido a média (referida na alínea d) do mesmo ponto) mais elevada, nos seguintes termos:
 
 a) A média é considerada até à segunda casa decimal;
 
 b) O critério de desempate é a média de ingresso no ensino superior mais elevada.
 
-###### Artigo 5.º — Número de prémios "NOVA Young Talent Awards" a atribuir
+###### Artigo 5.º — Número de prémios "NOVA [nome]" a atribuir
 
 1 - Anualmente é atribuído um prémio por cada ciclo de estudos de Licenciatura e de Mestrado Integrado.
 
 2 - Se num ano letivo e num ciclo de estudos nenhum estudante obtiver média igual ou superior a 14 valores (nos termos da alínea d) do n.º 2 do artigo 2.º deste Regulamento), nesse ano e ciclo de estudos não será atribuído prémio.
 
-###### Artigo 6.º — Procedimento de atribuição dos prémios "NOVA Young Talent Awards"
+###### Artigo 6.º — Procedimento de atribuição dos prémios "NOVA [nome]"
 
 1 - Cabe ao órgão legal e estatutariamente competente de cada Unidade Orgânica da UNL informar a Reitoria da UNL dos estudantes que reúnem condições para receber os prémios.
 
@@ -151,15 +153,15 @@ b) O critério de desempate é a média de ingresso no ensino superior mais elev
 
 4 - Os resultados são homologados por despacho reitoral e divulgados através do site da UNL www.unl.pt.
 
-5 - Os prémios "NOVA Young Talent Awards" são entregues em cerimónia promovida pela Reitoria da UNL.
+5 - Os prémios "NOVA [nome]" são entregues em cerimónia promovida pela Reitoria da UNL.
 
-###### Artigo 7.º — Pagamento dos prémios "NOVA Young Talent Awards"
+###### Artigo 7.º — Pagamento dos prémios "NOVA [nome]"
 
-Os prémios "NOVA Young Talent Awards" são pagos aos estudantes diretamente pela Reitoria da UNL, numa só prestação, por transferência bancária.
+Os prémios "NOVA [nome]" são pagos aos estudantes diretamente pela Reitoria da UNL, numa só prestação, por transferência bancária.
 
 ###### Artigo 8.º — Reclamações
 
-Eventuais reclamações devem ser dirigidas à Unidade Orgânica do estudante, até um mês após a cerimónia de entrega dos prémios "NOVA Young Talent Awards".
+Eventuais reclamações devem ser dirigidas à Unidade Orgânica do estudante, até um mês após a cerimónia de entrega dos prémios "NOVA [nome]".
 
 ###### Artigo 9.º — Entrada em vigor
 

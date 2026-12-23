@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2283419:por
 title: Declaração de Rectificação n.º 2601/2010
 short_title: null
-summary: Rectifica o nome da trabalhadora desta Faculdade Paula Cristina Soares Coelho
+summary: Rectifica o nome da trabalhadora desta Faculdade [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2601/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, rectifica-se que onde se lê «Paula Sofia Soares Coelho» deve ler-se «Paula Cristina Soares Coelho». (Não carece de fiscalização prévia do Tribunal de Contas).
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]». (Não carece de fiscalização prévia do Tribunal de Contas).
 
 9 de Dezembro de 2010. - O Presidente da Faculdade, Manuel Jorge Couceiro da Costa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,31 +95,31 @@ Por ter saído com inexactidão o aviso n.º 17 177/2010, respeitante ao procedi
 
 Presidente - Luís Gabriel Gago Horta, Presidente da Autoridade Antidopagem de Portugal (ADoP).
 
-Vogal Efectivo - Maria João de Oliveira Moniz e Silva, Técnica Principal de Análises Clínicas e Saúde Pública, da carreira Técnica de Diagnóstico e Terapêutica da ADoP, que substituirá o Presidente do Júri nas suas faltas e impedimentos.
+Vogal Efectivo - [nome], Técnica Principal de Análises Clínicas e Saúde Pública, da carreira Técnica de Diagnóstico e Terapêutica da ADoP, que substituirá o Presidente do Júri nas suas faltas e impedimentos.
 
-Vogal Efectivo - Ana Sofia Rodrigues Tavares, Técnica de 1.ª classe de Análises Clínicas e Saúde Pública, da carreira Técnica de Diagnóstico e Terapêutica da ADoP.
+Vogal Efectivo - [nome], Técnica de 1.ª classe de Análises Clínicas e Saúde Pública, da carreira Técnica de Diagnóstico e Terapêutica da ADoP.
 
-Vogal Suplente - Ana Maria Lopes Xistra Nunes, Técnica de 1.ª classe de Radiologia, da carreira Técnica de Diagnóstico e Terapêutica do DMD - Lisboa.
+Vogal Suplente - [nome], Técnica de 1.ª classe de Radiologia, da carreira Técnica de Diagnóstico e Terapêutica do DMD - Lisboa.
 
-Vogal Suplente - José Luís Parelho Vergas Rocha, Técnico de 1.ª Classe de Fisioterapia da carreira Técnica de Diagnóstico e Terapêutica do DMD - Lisboa»
+Vogal Suplente - [nome], Técnico de 1.ª Classe de Fisioterapia da carreira Técnica de Diagnóstico e Terapêutica do DMD - Lisboa»
 
 deve ler-se:
 
 «10 - Composição do júri - o júri do presente concurso, nos termos dos artigos 39.º e 40.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, é composto por um presidente e quatro vogais efectivos, a saber:
 
-Presidente - Maria João de Oliveira Moniz e Silva, técnica principal de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica da ADoP.
+Presidente - [nome], técnica principal de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica da ADoP.
 
 Vogais efectivos:
 
-Ana Sofia Rodrigues Tavares, técnica de 1.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica da ADoP, que substituirá a presidente do júri nas suas faltas e impedimentos.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica da ADoP, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-Ana Isabel Rodrigues Peixeiro Fortunato, técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.
 
 Vogais suplentes:
 
-Guida Maria Guerreiro Silva, técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.
 
-Ana Paula Gomes Pereira, técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.»
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública, do serviço de patologia clínica da Maternidade do Dr. Alfredo da Costa.»
 
 8 de Setembro de 2010. - O Vice-Presidente, José Eduardo Fanha Vieira.
 

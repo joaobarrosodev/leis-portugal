@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ No aviso n.º 13 286/2010, onde se lê«Código 150794» deve ler-se «Código 1
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/07/143000000/4000540006.pdf)
 
-19 de Julho 2010. - O Director, Joaquim Carlos Silva Neto Costa.
+19 de Julho 2010. - O Director, [nome].
 
 203503025

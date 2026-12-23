@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1482601:por
 title: Deliberação n.º 1434/2011
 short_title: null
-summary: Suspensão de licença sem retribuição de Ana Goela
+summary: Suspensão de licença sem retribuição de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 06/07/2011:
 
-Ana Isabel da Luz Goela, Enfermeira em RCTFP deste Hospital - autorizada a suspensão da licença sem remuneração, a partir de 01/08/2011.
+[nome], Enfermeira em RCTFP deste Hospital - autorizada a suspensão da licença sem remuneração, a partir de 01/08/2011.
 
-1/08/2011. - A Técnica Superior dos Recursos Humanos, Jacinta Charneca.
+1/08/2011. - A Técnica Superior dos Recursos Humanos, [nome].
 
 204990057

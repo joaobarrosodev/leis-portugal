@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1165/2004 - AP. - Por deliberação de 21 de Maio de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-José Morais da Costa Figueiredo, auxiliar administrativo, do quadro de pessoal civil da Polícia Judiciária Militar, Delegação de Coimbra - autorizada a transferência para um lugar nunca provido do quadro de pessoal da Administração Regional de Saúde do Centro Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, para os serviços de âmbito sub-regional. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar administrativo, do quadro de pessoal civil da Polícia Judiciária Militar, Delegação de Coimbra - autorizada a transferência para um lugar nunca provido do quadro de pessoal da Administração Regional de Saúde do Centro Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, para os serviços de âmbito sub-regional. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2004. - O Coordenador, Luiz Miguel Santiago.

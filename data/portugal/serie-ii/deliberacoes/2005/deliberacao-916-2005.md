@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 916/2005. - Por deliberação de 14 de Junho de 2005 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Maria Manuela Rodrigues Afonso Alves Pereira Braga, assistente graduada de pediatria médica, da carreia médica hospitalar, do quadro público do Hospital Garcia de Orta, S. A. - autorizada a redução do horário de trabalho em regime de dedicação exclusiva (quarenta e duas horas semanais) para regime de tempo parcial (vinte e uma horas semanais), ao abrigo da alínea a) do n.º 1 do artigo 80.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, com efeitos a partir de 21 de Junho de 2005.
+[nome], assistente graduada de pediatria médica, da carreia médica hospitalar, do quadro público do Hospital Garcia de Orta, S. A. - autorizada a redução do horário de trabalho em regime de dedicação exclusiva (quarenta e duas horas semanais) para regime de tempo parcial (vinte e uma horas semanais), ao abrigo da alínea a) do n.º 1 do artigo 80.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, com efeitos a partir de 21 de Junho de 2005.
 
 20 de Junho de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836524295:por
 title: Portaria n.º 14/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Soldado Susana Cancela Simões
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Soldado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 14/2024
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, a 09885416, Soldado de Serviços Gerais Susana Cancela Simões, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo de quatro anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, a [número], Soldado de Serviços Gerais [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo de quatro anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-Como elemento das Equipas de Divulgação do Dia da Defesa Nacional, a Soldado Susana Simões demonstrou extraordinárias qualidades de trabalho, total dedicação para o serviço, permanente vontade de bem servir, elevada competência e brio profissional, o que, associado a excelentes qualidades pedagógicas, contribuiu decisivamente para o cumprimento integral e sem falhas das importantes tarefas que lhe foram confiadas.
+Como elemento das Equipas de Divulgação do Dia da Defesa Nacional, a Soldado [nome] demonstrou extraordinárias qualidades de trabalho, total dedicação para o serviço, permanente vontade de bem servir, elevada competência e brio profissional, o que, associado a excelentes qualidades pedagógicas, contribuiu decisivamente para o cumprimento integral e sem falhas das importantes tarefas que lhe foram confiadas.
 
-A militar tem evidenciado ser uma profissional extremamente bem formada, de elevado aprumo, demonstrando em todas as circunstâncias uma inquestionável lealdade e conduta irrepreensível, um excecional sentido do dever, tendo, inclusive, na sua relação com os pares, dado provas de uma sã camaradagem, qualidades que apontam a Soldado Susana Simões como um exemplo de referência.
+A militar tem evidenciado ser uma profissional extremamente bem formada, de elevado aprumo, demonstrando em todas as circunstâncias uma inquestionável lealdade e conduta irrepreensível, um excecional sentido do dever, tendo, inclusive, na sua relação com os pares, dado provas de uma sã camaradagem, qualidades que apontam a Soldado [nome] como um exemplo de referência.
 
-Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades evidenciadas no desempenho das suas funções pela Soldado Susana Simões que têm contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades evidenciadas no desempenho das suas funções pela Soldado [nome] que têm contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, à 09885416, Soldado de Serviços Gerais Susana Cancela Simões.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, à [número], Soldado de Serviços Gerais [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

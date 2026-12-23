@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -432,7 +434,7 @@ Resolução de conflitos coletivos
 
 2 - As partes comprometem-se a usar de boa-fé na condução e participação nas diligências de resolução de conflitos coletivos, designando com prontidão os seus representantes e comparecendo em todas as reuniões que para o efeito forem marcadas.
 
-8 de maio de 2014. - Pela Entidade Empregadora Pública: Sérgio Humberto Rocha de Ávila, vice-presidente do Governo Regional dos Açores - Luis Nuno da Ponte Neto de Viveiros, Secretário Regional dos Recursos Naturais - Anabela de Miranda Isidoro, Diretora Regional dos Recursos Florestais. - Pela Associação Sindical: Duarte Manuel Carreiro Machado, na qualidade de mandatário do SETAA, Sindicato da Agricultura, Alimentação e Florestas.
+8 de maio de 2014. - Pela Entidade Empregadora Pública: Sérgio Humberto Rocha de Ávila, vice-presidente do Governo Regional dos Açores - [nome], Secretário Regional dos Recursos Naturais - [nome], Diretora Regional dos Recursos Florestais. - Pela Associação Sindical: [nome], na qualidade de mandatário do SETAA, Sindicato da Agricultura, Alimentação e Florestas.
 
 Depositado em 29 de maio de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 78/2014, a fls. 19 do Livro n.º 1.
 

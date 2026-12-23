@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 121/2002 - AP. - Por deliberação do conselho de administração de 7 de Novembro de 2001:
 
-Maria Helena da Silva Porfírio, assistente de pediatria do quadro de pessoal deste Hospital - concedido, ao abrigo da alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, o regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a 1 de Dezembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de pediatria do quadro de pessoal deste Hospital - concedido, ao abrigo da alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, o regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a 1 de Dezembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2001. - O Administrador-Delegado, José Albino e Silva.

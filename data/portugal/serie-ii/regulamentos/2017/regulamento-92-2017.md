@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -295,7 +297,7 @@ c) Grupo C - Entre as 6 e as 5 horas; com exceção dos sábados que poderão es
 
 d) Grupo D - Eventualidade de funcionamento permanente;
 
-2 - Durante o período compreendido entre 01 de junho a 15 de setembro poderão estar abertos até às 3 horas do dia seguinte todos os estabelecimentos identificados no n.º 3 do artigo 6.º deste Regulamento e até às 6 horas do dia seguinte os estabelecimentos identificados no n.º 4 do artigo 6.º do mesmo Regulamento; e nos dias 25, 26 e 31 de dezembro e 1 de janeiro; no sábado, domingo e segunda-feira de Carnaval; no sábado e domingo de Páscoa, no Dia do Corpo de Deus e no dia 31 de outubro (Dia das Bruxas), poderão estar abertos até às 4 horas do dia seguinte. Neste mesmo período os clubes, cabarés, boîtes, dancings, casas de fado, estabelecimentos de bebidas com espaço de dança, discotecas e estabelecimentos análogos, poderão estar abertos até às 6 horas do dia seguinte.
+2 - Durante o período compreendido entre 01 de junho a 15 de setembro poderão estar abertos até às 3 horas do dia seguinte todos os estabelecimentos identificados no n.º 3 do artigo 6.º deste Regulamento e até às 6 horas do dia seguinte os estabelecimentos identificados no n.º 4 do artigo 6.º do mesmo Regulamento; e nos dias 25, 26 e 31 de dezembro e 1 de janeiro; no sábado, domingo e segunda-feira de Carnaval; no sábado e domingo de Páscoa, no Dia do Corpo [nome] e no dia 31 de outubro (Dia das Bruxas), poderão estar abertos até às 4 horas do dia seguinte. Neste mesmo período os clubes, cabarés, boîtes, dancings, casas de fado, estabelecimentos de bebidas com espaço de dança, discotecas e estabelecimentos análogos, poderão estar abertos até às 6 horas do dia seguinte.
 
 3 - Durante o período em que é aplicado o horário de encerramento até às 6 horas aos estabelecimentos identificados no n.º 4 do artigo 6.º deste Regulamento, estes apenas poderão abrir a partir das 12 horas.
 

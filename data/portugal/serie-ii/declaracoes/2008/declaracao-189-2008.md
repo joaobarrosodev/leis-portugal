@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 189/2008
 
-Por ter saído com inexactidão no Diário da República n.º 47, de 06 de Março de 2008, a página 9472, portaria 232/2008 (2.ª Série), que promoveu a capitão-tenente os primeiros-tenentes da classe de Serviço Especial Tito Manuel Carvalho e Helder Gil Galrinho, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República n.º 47, de 06 de Março de 2008, a página 9472, portaria 232/2008 (2.ª Série), que promoveu a capitão-tenente os primeiros-tenentes da classe de Serviço Especial [nome], solicita-se anular e considerar sem efeito a referida portaria.
 
 29 de Abril de 2008. - O Chefe do Gabinete, José Montenegro, contra-almirante.

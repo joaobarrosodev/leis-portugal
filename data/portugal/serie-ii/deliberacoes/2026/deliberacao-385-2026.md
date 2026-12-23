@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ Considerando ainda, a criação da Divisão de Apoio à Presidência, que funcio
 
 Importa dotar desde já a referida divisão com o dirigente intermédio de 2.º grau, que a chefiará, tudo no sentido de se operacionalizar imediatamente a divisão, assegurando-se, assim, a prossecução das competências que se lhe encontram conferidas.
 
-Este conselho diretivo, é conhecedor bastante das competências detidas pelo técnico superior Rui Manuel Palmeiro dos Santos, que desempenhou funções de dirigente superior neste Instituto desde 15 de janeiro de 2024, e em organismos e gabinetes ministeriais vários.
+Este conselho diretivo, é conhecedor bastante das competências detidas pelo técnico superior [nome], que desempenhou funções de dirigente superior neste Instituto desde 15 de janeiro de 2024, e em organismos e gabinetes ministeriais vários.
 
 O seu percurso profissional é, pois, amplamente conhecido por este conselho diretivo, demonstrando reunir o perfil e as condições adequados para o exercício do cargo de chefe da Divisão de Apoio à Presidência, que funciona na direta dependência da Presidência do Conselho Diretivo.
 
-Assim, e para o preenchimento e exercício do lugar de chefe de divisão, cargo de direção intermédia de 2.º grau, da Divisão de Apoio à Presidência, depois de lido e ponderado o curriculum do licenciado Rui Manuel Palmeiro dos Santos, o Conselho Diretivo, em reunião datada de 23 de fevereiro de 2026 deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de chefe de divisão, cargo de direção intermédia de 2.º grau, da Divisão de Apoio à Presidência, depois de lido e ponderado o curriculum do licenciado [nome], o Conselho Diretivo, em reunião datada de 23 de fevereiro de 2026 deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 Esta nomeação em regime de substituição é determinada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -129,36 +131,6 @@ A presente deliberação produz efeitos no dia 02 de março de 2026.
 
 Nota Curricular
 
-Rui Palmeiro dos Santos é licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra e detém uma Pós-Graduado em Direito do Ordenamento, do Urbanismo e do Ambiente, da mesma faculdade.
-
-Iniciou a sua atividade profissional como advogado e posteriormente jurista na Câmara Municipal do Cartaxo. Atualmente integrado no mapa de pessoal como Técnico Superior na Agência para o Desenvolvimento e Coesão.
-
-Em 2000 transitou para o Ministério da Cultura, onde trabalhou como Chefe de Projeto para a área de gestão de programas e projetos na Intervenção Operacional da Cultura, no âmbito do III Quadro Comunitário de Apoio.
-
-Foi adjunto e chefe do gabinete, de gabinetes ministeriais, na área da Justiça, Presidência do Conselho de Ministro, Cultura e Coesão Territorial, retomando posteriormente funções, quer como Técnico quer como Dirigente, na área da gestão de projetos financiados pelos fundos estruturais com enfoque no ambiente, sustentabilidade e mobilidade (QREN e PT 2020).
-
-Em 2020, assumiu a função de Subdiretor-Geral do Património Cultural, com competência delegada na área administrativa, financeira, recursos humanos e gestão de projetos EEA Grants. Foi membro da comissão diretiva do Fundo de Salvaguarda do Património Cultural.
-
-De janeiro de 2024 a fevereiro de 2026, exerceu o cargo de Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, com competências delegadas área da Cultura, da inovação e tecnologias de Informação.
-
-Formação Complementar:
-
-Regime de Contratação Pública, CONPRO.
-
-Curso Principais Aspetos a ter em conta na Contratação Pública, face às alterações no CCP,IMPIC
-
-LOE - Impacto na GRH da Administração Pública, IGAP.
-
-Curso Indicators, Monitoring and Evaluation in ESIF Programe and Project Management, The Legal Publisher Lexxion
-
-Curso Ética e Conduta na Gestão Pública: Prevenção da Fraude e Corrupção,Tribunal de Contas
-
-Curso Technical Assistance for European Structural and Investiment Funds, European Academy em Berlim
-
-Curso Preparing for Closure of the Operational Programmes, European Academy em Berlim
-
-Curso Using Financial Instruments In The Current Generation Of Programmes, European Academy em Berlim.
-
-Seminário Effective Communication and Visibility Plan of Projects Funded by the European Union, EIPA - European Institute of Public Administration
+[…]
 
 319973134

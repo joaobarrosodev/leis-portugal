@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 869/2002 - AP. - Menções de mérito excepcional. - Por deliberação do executivo da Junta de Freguesia de Unhos em reunião de Junta no dia 26 de Fevereiro de 2002 e ratificada pela Assembleia de Freguesia de Unhos na 1.ª sessão extraordinária realizada no dia 8 de Março de 2002, foi atribuída menção de mérito excepcional, nos termos do n.º 5 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, tendo como efeito o estipulado na alínea a) do n.º 4 do artigo 30.º do mesmo decreto-lei, - redução do tempo de serviço para efeitos de progressão, pelas elevadas qualidades de trabalho e notável competência profissional, aos seguintes funcionários:
 
-Maria Teresa Menúria Marchante e Silva - assistente administrativo especialista.
+[nome] - assistente administrativo especialista.
 
-Maria Amélia Oliveira Alves - cantoneiro de limpeza.
+[nome] - cantoneiro de limpeza.
 
-Angelino Jesus Carvalho Nóbrega - operário qualificado, pedreiro.
+[nome] - operário qualificado, pedreiro.
 
 12 de Março de 2002. - O Presidente da Junta, António José Coelho Varela.

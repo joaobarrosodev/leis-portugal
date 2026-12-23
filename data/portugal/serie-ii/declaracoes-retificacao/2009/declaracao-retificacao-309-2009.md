@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 309/2009
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 18, de 27 de Janeiro de 2009, na página 4057, o despacho (extracto) n.º 3490/2009, relativo à nomeação da técnica superior de 2.ª classe do mapa de pessoal deste Instituto, Sandra Maria Teixeira Dias de Moura Cosme, rectifica-se:
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 18, de 27 de Janeiro de 2009, na página 4057, o despacho (extracto) n.º 3490/2009, relativo à nomeação da técnica superior de 2.ª classe do mapa de pessoal deste Instituto, [nome], rectifica-se:
 
 Onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 880/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 3 de Março de 2004, foram autorizadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde com os profissionais abaixo mencionados e com efeitos às datas que se indicam:
 
-Maria Clara Morais, técnica superior de saúde - 1 de Janeiro de 2004.
+[nome], técnica superior de saúde - 1 de Janeiro de 2004.
 
-Maria da Conceição Moreira Oliveira Rodrigues, enfermeira - 15 de Janeiro de 2004.
+[nome], enfermeira - 15 de Janeiro de 2004.
 
-António Sousa Moreira, carpinteiro - 3 de Fevereiro de 2004.
+[nome], carpinteiro - 3 de Fevereiro de 2004.
 
-Carla Cristina Pinto Alves Oliveira, auxiliar de acção médica - 10 de Fevereiro de 2004.
+[nome], auxiliar de acção médica - 10 de Fevereiro de 2004.
 
-Irina Rosa Salazar, enfermeira - 26 de Fevereiro de 2004.
+[nome], enfermeira - 26 de Fevereiro de 2004.
 
-Marco Ulisses Gonçalves Tavares Silva Moura, enfermeiro - 1 de Março de 2004.
+[nome], enfermeiro - 1 de Março de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

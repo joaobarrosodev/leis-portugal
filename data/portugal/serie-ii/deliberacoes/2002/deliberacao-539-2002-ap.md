@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ validation:
 
 Deliberação n.º 539/2002 - AP. - Por deliberação do conselho de administração da ARS - Norte de 16 de Janeiro de 2002:
 
-Anabela Pereira Leão - renovado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com efeitos reportados a 4 de Dezembro de 2002, por um período de seis meses, para exercer funções correspondentes a técnica superior de saúde.
+[nome] - renovado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com efeitos reportados a 4 de Dezembro de 2002, por um período de seis meses, para exercer funções correspondentes a técnica superior de saúde.
 
-Vítor João Gomes da Silva - renovado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com efeitos reportados a 3 de Janeiro de 2002, por um período de seis meses, para exercer funções correspondentes a auxiliar de apoio e vigilância.
+[nome] - renovado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com efeitos reportados a 3 de Janeiro de 2002, por um período de seis meses, para exercer funções correspondentes a auxiliar de apoio e vigilância.
 
 28 de Janeiro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

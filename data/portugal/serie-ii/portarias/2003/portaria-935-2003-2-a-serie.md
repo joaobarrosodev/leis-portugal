@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim, nos termos do disposto no artigo 2.º e no n.º 3 do artigo 7.º do [Decr
 
 Manda o Governo, pelo Ministro da Segurança Social e do Trabalho, o seguinte:
 
-1.º São transferidos para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, os prédios urbanos situados no Largo do Castelo, em Sousel, inscritos na matriz respectiva sob os artigos 465 e 1207, descritos na Conservatória de Registo Predial de Sousel respectivamente sob as fichas n.os 1722 e 1721, da freguesia de Sousel, com inscrição de aquisição a favor do Centro Regional de Segurança Social do Alentejo.
+1.º São transferidos para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, os prédios urbanos situados no Largo do Castelo, em Sousel, inscritos na matriz respectiva sob os artigos [número], descritos na Conservatória de Registo Predial de Sousel respectivamente sob as fichas n.os 1722 e 1721, da freguesia de Sousel, com inscrição de aquisição a favor do Centro Regional de Segurança Social do Alentejo.
 
 2.º A presente portaria constitui, para todos os efeitos legais, título bastante para a transmissão da propriedade dos identificados imóveis, incluindo os de registo predial.
 

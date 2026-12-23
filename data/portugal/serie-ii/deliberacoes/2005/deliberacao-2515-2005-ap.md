@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2515/2005 - AP. - Por deliberação de 30 de Março de 2005 do presidente do conselho de administração da Administração Regional de Saúde do Norte:
 
-Zeferino Costa Oliveira, assistente graduado de clínica geral do Centro de Saúde de Famalicão - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, a partir de 2 de Maio de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente graduado de clínica geral do Centro de Saúde de Famalicão - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, a partir de 2 de Maio de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 8 de Junho de 2005. - O Coordenador, Carlos de Carvalho Moreira.

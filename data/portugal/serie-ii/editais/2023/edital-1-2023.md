@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Pronúncia dos proprietários dos lotes. Pedido de alteração ao lote n.º 22 titulado pelo alvará de loteamento n.º 2/98
 
-Maria de Fátima Pereira Fernandes Alves, Presidente da Câmara Municipal de Montalegre, torna público que, em cumprimento do disposto do n.º 3 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro e suas alterações, decorrerá um período de pronúncia, com a duração de 10 dias e com início no dia seguinte à publicação do presente edital no Diário da República, relativamente ao pedido registado na Câmara Municipal de Montalegre sob o n.º 677/22, em 27 de setembro de 2022, em nome de Maria Gorete Brito da Silva Martins, a incidir sobre o lote n.º 22, de que é proprietária e integrante do loteamento titulado pelo alvará 2/98, em nome de EDP - Eletricidade de Portugal, S. A., situado em Vila Nova, na freguesia de Ferral, do Município de Montalegre.
+Maria de Fátima Pereira Fernandes Alves, Presidente da Câmara Municipal de Montalegre, torna público que, em cumprimento do disposto do n.º 3 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro e suas alterações, decorrerá um período de pronúncia, com a duração de 10 dias e com início no dia seguinte à publicação do presente edital no Diário da República, relativamente ao pedido registado na Câmara Municipal de Montalegre sob o n.º [número], em 27 de setembro de 2022, em nome de [nome], a incidir sobre o lote n.º 22, de que é proprietária e integrante do loteamento titulado pelo alvará 2/98, em nome de EDP - Eletricidade de Portugal, S. A., situado em Vila Nova, na freguesia de Ferral, do Município de Montalegre.
 
 Para os devidos efeitos, o projeto de alteração do loteamento, acompanhado da informação técnica elaborada pelos serviços municipais, estará à disposição para quem o pretenda consultar, no Núcleo de Serviços Urbanísticos e Licenciamentos desta Câmara Municipal.
 

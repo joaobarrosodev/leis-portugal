@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de Retificação ao [Aviso n.º 31425/2025/2](https://diariodarepub
 
 Na sequência do [Aviso n.º 31425/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/31425-2025-992430427), publicado no Diário da República, 2.ª série, n.º 248, de 26 de dezembro de 2025, e por ter sido publicitado com inexatidão, torna-se pública a seguinte retificação:
 
-Onde se lê «foi renovada a comissão de serviço, pelo período de 3 anos, do Técnico Superior Viriato Semião Ferreira Aguilar no cargo de Chefe da Divisão de Compras Públicas, a partir de 1 de fevereiro de 2025» deve ler-se «foi renovada a comissão de serviço, pelo período de três anos, do técnico superior Viriato Semião Ferreira Aguilar no cargo de chefe da Divisão de Compras Públicas, a partir de 1 de fevereiro de 2026».
+Onde se lê «foi renovada a comissão de serviço, pelo período de 3 anos, do Técnico Superior [nome] no cargo de Chefe da Divisão de Compras Públicas, a partir de 1 de fevereiro de 2025» deve ler-se «foi renovada a comissão de serviço, pelo período de três anos, do técnico superior [nome] no cargo de chefe da Divisão de Compras Públicas, a partir de 1 de fevereiro de 2026».
 
 9 de janeiro de 2026. - O Diretor do Departamento de Recursos Humanos, Carlos Moreira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 276/2009
 
-Declara-se que fica sem efeito a inclusão de Judite Fernandes, telefonista da Câmara Municipal de Palmela, no Diário da República, n.º 67, de 6 de Abril de 2009 (aviso n.º 7 514/2009, 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], telefonista da Câmara Municipal de Palmela, no Diário da República, n.º 67, de 6 de Abril de 2009 (aviso n.º 7 514/2009, 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 30 de Julho de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

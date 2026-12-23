@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão no Diário da República 2.ª série, n.º 236, 
 
 Assim, onde se lê:
 
-«1.º cabo RC '01 - Campanha' NIM 13798704 - Fábio Alves, antiguidade desde 13 de Novembro de 2011.»
+«1.º cabo RC '01 - Campanha' NIM [número] - [nome], antiguidade desde 13 de Novembro de 2011.»
 
 deve ler-se:
 
-«1.º cabo RC '01 - Campanha' NIM 13798704 - Fábio Alves, antiguidade desde 13 de Novembro de 2010.»
+«1.º cabo RC '01 - Campanha' NIM [número] - [nome], antiguidade desde 13 de Novembro de 2010.»
 
 14 de Dezembro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

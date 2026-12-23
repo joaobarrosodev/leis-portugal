@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de Oficiais TPAA
 
 ALF GRAD TEN, o:
 
-TEN TPAA 131826 J Tânia Alexandra Marques dos Santos BA6
+TEN TPAA [número] J [nome] BA6
 
 ALF, o:
 
-ALF TPAA 133141 J Ana Rita Cardoso Silveira Lopes DS
+ALF TPAA [número] J [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 
 Preenchem as vagas em aberto no respectivo quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do TEN/TPAA 118941-H Célia Maria Gonçalves Matos.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do TEN/TPAA [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

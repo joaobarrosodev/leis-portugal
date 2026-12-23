@@ -4,7 +4,7 @@ id: pt:dre:330006:por
 title: Decreto-Lei n.º 31357
 short_title: null
 summary: Insere várias disposições atinentes à execução do decreto n.º 21258, que autorizou o Govêrno a aceitar diversos títulos
-  da dívida pública de 6 1/2 por cento, ouro, de 1923, doados ao Estado pelo benemérito Manuel da Rocha Melo, a fim de, com
+  da dívida pública de 6 1/2 por cento, ouro, de 1923, doados ao Estado pelo benemérito [nome], a fim de, com
   os juros, sustentar duas cantinas, uma na escola de Bustelo e outra na de Novelas
 jurisdiction: portugal
 territory: null
@@ -100,7 +100,7 @@ validation:
 
 > Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14900/05700570.pdf)
 
-Pelo decreto n.º 21:258, de 19 de Maio de 1932, foi autorizado o Govêrno a aceitar a quantia de £ 2:600 em títulos da dívida pública de 6 1/2 por cento, ouro, de 1923, doada ao Estado pelo benemérito Manuel da Rocha Melo, a fim de, com os juros, sustentar duas cantinas, uma na escola de Bustelo e outra na de Novelas.
+Pelo decreto n.º 21:258, de 19 de Maio de 1932, foi autorizado o Govêrno a aceitar a quantia de £ 2:600 em títulos da dívida pública de 6 1/2 por cento, ouro, de 1923, doada ao Estado pelo benemérito [nome], a fim de, com os juros, sustentar duas cantinas, uma na escola de Bustelo e outra na de Novelas.
 
 Oportunamente foram entregues £ 1:300 daqueles títulos, que foram convertidos num certificado de renda perpétua, com destino à manutenção da cantina de Novelas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,39 +98,13 @@ validation:
 
 # Deliberação n.º 850/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta da Diretora Executiva, Dr.ª Maria Albertina Adrega Cardoso do ACES Douro II - Douro Sul, por deliberação de 29 de abril de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data de 7 de abril de 2022, atentos os fundamentos apresentados e conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta da Diretora Executiva, Dr.ª [nome] - Douro Sul, por deliberação de 29 de abril de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data de 7 de abril de 2022, atentos os fundamentos apresentados e conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/145000000/0013100131.pdf)
 
 Nota Curricular
 
-Vera Adelaide de Jesus Cardoso Santos, de nacionalidade Portuguesa, nascida a [data], médica Assistente de Medicina Geral e Familiar, com a cédula profissional n.º 59643.
-
-Experiência Profissional
-
-Assistente de Medicina Geral e Familiar, na UCSP Lamego [Atual].
-
-Médica Interna de Formação Específica, na USF Almedina - Lamego [01/01/2017-16/11/2021].
-
-Médica Interna de Ano Comum, no Centro Hospitalar Trás-os-Montes e Alto Douro [01/01/2016-31/12/2016].
-
-Farmacêutica Adjunta, na Farmácia Avenida, em Lamego [01/04/2004-01/11/2010].
-
-Farmacêutica Voluntária, em São Tomé e Príncipe no Hospital de Neves [01/12/2003-01/03/2004].
-
-Farmacêutica Hospitalar, no Centro Hospitalar Trás-os-Montes e Alto Douro [19/05/2003-18/11/2003].
-
-Educação e Formação
-
-Internato Médico de Medicina Geral e Familiar, na USF Almedina em Lamego [01/01/2017-16/11/2021]. Classificação final: 18,78 valores.
-
-Pós-Graduação em Intervenção Clínica em Cuidados Paliativos, no Instituto Português de Psicologia, em Viseu [01/03/2017-13/02/2018]. Classificação final: 17 valores.
-
-Mestrado Integrado em Medicina, no Instituto de Ciências Biomédicas Abel Salazar [01/09/2010-31/07/2015]. Classificação final: 16 valores.
-
-Mestrado Integrado em Ciências Farmacêuticas na Faculdade de Farmácia da Universidade de Coimbra. Classificação final: 15 valores.
-
-Licenciatura em Ciências Farmacêuticas, na Faculdade de Farmácia da Universidade de Coimbra [01/09/1997-05/05/2003]. Classificação final: 15 valores.
+[…]
 
 13/07/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

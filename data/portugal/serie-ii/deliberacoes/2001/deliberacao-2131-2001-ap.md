@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2131/2001 - AP. - Por deliberação de 24 de Outubro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Maria Helena Ribeiro Gonçalves Pereira Pinto, enfermeira - concedida a prorrogação da licença especial, por mais um ano, a partir de 4 de Dezembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - concedida a prorrogação da licença especial, por mais um ano, a partir de 4 de Dezembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 29 de Outubro de 2001. - O Vogal Executivo, Pedro Esteves.

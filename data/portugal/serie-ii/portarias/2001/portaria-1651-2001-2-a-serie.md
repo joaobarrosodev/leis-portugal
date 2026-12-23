@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1651/2001 (2.ª série)
 
-Portaria n.º 1651/2001 (2.ª série). - Considerando que o licenciado Manuel José Costa Doce Salsinha, chefe de divisão da Direcção-Geral de Transportes Terrestres, requereu a criação do lugar de assessor principal da carreira técnica superior, nos termos legais permitidos;
+Portaria n.º 1651/2001 (2.ª série). - Considerando que o licenciado [nome], chefe de divisão da Direcção-Geral de Transportes Terrestres, requereu a criação do lugar de assessor principal da carreira técnica superior, nos termos legais permitidos;
 
 Considerando que o referido dirigente, na pendência do exercício de funções dirigentes, ascendeu, por concurso, à categoria de técnico superior principal;
 

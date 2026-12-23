@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Que, decorrido que foi o período de apreciação pública e contempladas as sug
 
 Que, estando cumpridos todos os requisitos necessários, se publica na integra o mencionado Regulamento Municipal de Edificação e Urbanização, que entra em vigor 15 dias após a sua publicação no Diário da República.
 
-E eu, José Tiago Almeida, técnico superior de 1.ª classe, o subscrevi.
+E eu, [nome], técnico superior de 1.ª classe, o subscrevi.
 
 11 de Agosto de 2003. - O Presidente da Câmara, Rui Miguel da Silva.
 

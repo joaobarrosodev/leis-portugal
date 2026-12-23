@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 173/2001 (2.ª série)
 
-Portaria n.º 173/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o aspirante da classe de técnico superior naval, em regime de voluntariado, graduado em subtenente, 4400199, João Guilherme Manaia Tadeia, no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 6 de Janeiro de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade, e lhe são devidos os vencimentos do posto ficando colocado no 1.º escalão.
+Portaria n.º 173/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o aspirante da classe de técnico superior naval, em regime de voluntariado, graduado em subtenente, [número], [nome], no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 6 de Janeiro de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade, e lhe são devidos os vencimentos do posto ficando colocado no 1.º escalão.
 
-Este oficial, após o seu ingresso no regime de contrato, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do 9101099, subtenente da classe de técnico superior naval, em regime de contrato, Rui Manuel Gonçalves Paulo.
+Este oficial, após o seu ingresso no regime de contrato, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do [número], subtenente da classe de técnico superior naval, em regime de contrato, [nome].
 
 29 de Janeiro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

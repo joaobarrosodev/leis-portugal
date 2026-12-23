@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -289,7 +291,7 @@ d) Interditar a realização de atividades que perturbem os utilizadores do Cent
 
 e) Fornecer um cartão identificativo de estacionamento aos proprietários/titulares das embarcações acostadas ou amarradas na plataforma do Centro Náutico.
 
-### CAPÍTULO III — Entrada, Permanência e Saída do Centro Náutico
+### CAPÍTULO III — Entrada, Permanência e [nome]
 
 #### Secção I — Estacionamento das embarcações
 

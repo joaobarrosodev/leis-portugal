@@ -4,7 +4,7 @@ id: pt:dre:2934437:por
 title: Declaração de Rectificação n.º 1949/2009
 short_title: null
 summary: Rectifica o despacho de nomeação, em regime de substituição, no cargo de adjunto de chefe do Serviço de Finanças
-  de S. Brás Alportel - Sebastião Manuel Quinta Coelho
+  de S. Brás Alportel - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1949/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 11 958/2009, publicado no Diário da República, 2.ª série, n.º 129, de 7 de Julho de 2009, relativo à nomeação, em regime de substituição, de Sebastião Manuel Quinta Coelho, no Serviço de Finanças de S. Brás de Alportel, rectifica-se que onde se lê «Sebastião Manuel Quinta Coelho, no cargo de adjunto de chefe do Serviço de Finanças de S. Brás de Alportel, por vacatura do lugar, com efeitos a 15.06.09» deve ler-se «Sebastião Manuel Quinta Coelho, no cargo de chefe de finanças do Serviço de Finanças de S. Brás de Alportel, por vacatura do lugar, com efeitos a 15.06.09».
+Por ter saído com inexactidão o aviso (extracto) n.º 11 958/2009, publicado no Diário da República, 2.ª série, n.º 129, de 7 de Julho de 2009, relativo à nomeação, em regime de substituição, de [nome], no Serviço de Finanças de S. Brás de Alportel, rectifica-se que onde se lê «[nome], no cargo de adjunto de chefe do Serviço de Finanças de S. Brás de Alportel, por vacatura do lugar, com efeitos a 15.06.09» deve ler-se «[nome], no cargo de chefe de finanças do Serviço de Finanças de S. Brás de Alportel, por vacatura do lugar, com efeitos a 15.06.09».
 
 28 de Julho de 2009. - A Chefe de Divisão, Ângela Santos.
 

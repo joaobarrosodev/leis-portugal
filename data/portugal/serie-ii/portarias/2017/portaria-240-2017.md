@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Recentemente foi publicada a [Lei n.º 9/2017](https://diariodarepublica.pt/dr/d
 
 As notificações eletrónicas estão consideradas no Plano Nacional de Reformas 2017-2020, na medida Estratégia TIC 2020, no âmbito da Modernização do Estado e enquadrado no eixo de ação I - Integração e Interoperabilidade, perspetivando-se o início do serviço público de notificações eletrónicas ainda no decorrer de 2017.
 
-Para o efeito caberá à AMA I. P. a contratação dos bens e serviços para o desenvolvimento, implementação e manutenção da plataforma informática de suporte à gestão do serviço público de notificações eletrónicas associado à morada única digital bem como a gestão do processo de adesão a esta última e sua administração futura.
+Para o efeito caberá à [nome] a contratação dos bens e serviços para o desenvolvimento, implementação e manutenção da plataforma informática de suporte à gestão do serviço público de notificações eletrónicas associado à morada única digital bem como a gestão do processo de adesão a esta última e sua administração futura.
 
 O contrato a celebrar terá uma duração máxima de 4 anos, considerando um período inicial para o desenvolvimento da Plataforma de Notificações Eletrónicas e o fornecimento da infraestrutura necessária ao seu funcionamento e 36 meses, contados da aceitação da mesma, para serviços de manutenção quer da infraestrutura, quer da plataforma desenvolvida, garantindo assim a continuidade do serviço especializado que o contrato requer e níveis de serviço associados.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223206467:por
 title: Regulamento n.º 1141/2023
 short_title: null
-summary: Aprova o Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato
+summary: Aprova o Regulamento da Escola de Olaria - [nome] - do Município do Crato
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +108,15 @@ validation:
 
 # Regulamento n.º 1141/2023
 
-Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato
+Regulamento da Escola de Olaria - [nome] - do Município do Crato
 
-Joaquim Bernardo dos Santos Diogo, Presidente da Câmara Municipal do Crato, torna público que a Assembleia Municipal do Crato, em reunião ordinária realizada em 22 de setembro de 2023, aprovou, sob proposta da Câmara Municipal, o Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato, cujo texto foi objeto de apreciação pública, nos termos do artigo 101.º do Código do Procedimento Administrativo.
+Joaquim Bernardo dos Santos Diogo, Presidente da Câmara Municipal do Crato, torna público que a Assembleia Municipal do Crato, em reunião ordinária realizada em 22 de setembro de 2023, aprovou, sob proposta da Câmara Municipal, o Regulamento da Escola de Olaria - [nome] - do Município do Crato, cujo texto foi objeto de apreciação pública, nos termos do artigo 101.º do Código do Procedimento Administrativo.
 
-Estando assim cumpridos todos os requisitos legais, a seguir se publica o "Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato".
+Estando assim cumpridos todos os requisitos legais, a seguir se publica o "Regulamento da Escola de Olaria - [nome] - do Município do Crato".
 
 4 de outubro de 2023. - O Presidente da Câmara Municipal, Joaquim Bernardo dos Santos Diogo.
 
-Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato
+Regulamento da Escola de Olaria - [nome] - do Município do Crato
 
 Preâmbulo
 
@@ -126,7 +128,7 @@ O artesanato é o resultado da união entre a criatividade popular, o experiment
 
 "Arte é um continuum, com propósitos que podem ser puramente estéticos num extremo e fins absolutamente utilitários no outro, mas que este não deve ser tomado como um esquema rígido. O artista e o artesão coexistem nesse continuum, valorizando, respetivamente em maior ou menor grau cada um desses extremos Nesta perspetiva Arte é interpretar ou criar um objeto e Artesanato é reproduzir ou copiar um objeto." (1)
 
-A Escola de Olaria Barros Flor da Rosa, propriedade do Município, foi inaugurada a 03-12-1988, e, desde então, tem desenvolvido vários cursos de formação nesta arte, em parceria com o IEFP de Portalegre.
+A Escola de Olaria [nome], propriedade do Município, foi inaugurada a 03-12-1988, e, desde então, tem desenvolvido vários cursos de formação nesta arte, em parceria com o IEFP de Portalegre.
 
 O Município do Crato organiza atividades em articulação com o Agrupamento de Escolas do Crato, de forma a incutir, desde cedo, nas crianças e jovens do concelho, a experiência e o contacto com esta arte de riqueza popular e valor inquestionável.
 
@@ -138,7 +140,7 @@ O presente Regulamento procura operacionalizar, de forma objetiva, coerente e ef
 
 São deveres de todos os elementos da estrutura orgânica da Escola de Olaria, conhecer, divulgar e promover empenhadamente o cumprimento do Regulamento, bem como, criar as condições para garantir a plena concretização das suas finalidades.
 
-Assim, ao abrigo e nos termos do artigo 241.º da Constituição da República Portuguesa, dos artigos 99.º e seguintes do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do [Decreto-Lei n.º 39/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), de 7 de março, da [Lei n.º 66/2021](https://diariodarepublica.pt/dr/detalhe/lei/66-2021-170083315), de 24 de agosto, em conformidade com a [Portaria n.º 1320/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1320-2008-439845), de 17 de novembro, de acordo com as alíneas k), m) e n), do n.º 2, do artigo 23.º e na alínea g), do n.º 1 do artigo 25.º, conjugado com as alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, toda a legislação e normativos referidos na sua redação atual, é elaborado o Regulamento da Escola de Olaria - Barros de Flor da Rosa - do Município do Crato.
+Assim, ao abrigo e nos termos do artigo 241.º da Constituição da República Portuguesa, dos artigos 99.º e seguintes do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do [Decreto-Lei n.º 39/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), de 7 de março, da [Lei n.º 66/2021](https://diariodarepublica.pt/dr/detalhe/lei/66-2021-170083315), de 24 de agosto, em conformidade com a [Portaria n.º 1320/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1320-2008-439845), de 17 de novembro, de acordo com as alíneas k), m) e n), do n.º 2, do artigo 23.º e na alínea g), do n.º 1 do artigo 25.º, conjugado com as alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, toda a legislação e normativos referidos na sua redação atual, é elaborado o Regulamento da Escola de Olaria - [nome] - do Município do Crato.
 
 Inicio do procedimento, Projeto de Regulamento e abertura do período de consulta pública aprovado pela Câmara Municipal do Crato, através da deliberação n.º 147, inserta na Ata n.º 9/2023, de 3 de maio.
 
@@ -156,9 +158,9 @@ O presente regulamento é aprovado ao abrigo do disposto no artigo 241.º da Con
 
 ###### Artigo 2.º — Âmbito e objeto
 
-1 - O presente Regulamento estabelece as normas gerais e as condições de funcionamento, cedência e utilização da Escola de Olaria Barros Flor da Rosa.
+1 - O presente Regulamento estabelece as normas gerais e as condições de funcionamento, cedência e utilização da Escola de Olaria [nome].
 
-2 - A Escola de Olaria Barros Flor da Rosa é um equipamento cultural propriedade do Município do Crato, e tem como objetivo:
+2 - A Escola de Olaria [nome] é um equipamento cultural propriedade do Município do Crato, e tem como objetivo:
 
 a) Promover, divulgar, apoiar e colaborar na salvaguarda e no estudo da olaria de Flor da Rosa;
 
@@ -166,7 +168,7 @@ b) Estabelecer parcerias com outras instituições com o propósito de promover 
 
 c) Estabelecer parcerias com o Agrupamento de Escolas do Crato com o intuito de promover o gosto e o interesse pela olaria nas suas crianças/alunos.
 
-3 - O funcionamento e utilização da Escola de Olaria Barros Flor da Rosa ficam subordinados ao disposto no presente Regulamento.
+3 - O funcionamento e utilização da Escola de Olaria [nome] ficam subordinados ao disposto no presente Regulamento.
 
 ###### Artigo 3.º — Definições
 
@@ -188,7 +190,7 @@ f) Ateliê - espaço onde se realiza algum tipo de trabalho artístico ou de art
 
 ###### Artigo 4.º — Horário
 
-1 - A Escola de Olaria Barros Flor da Rosa funciona de segunda a domingo no seguinte horário:
+1 - A Escola de Olaria [nome] funciona de segunda a domingo no seguinte horário:
 
 a) 09:00h-12:30h/14:00h-17:30h
 
@@ -202,7 +204,7 @@ a) 1 de dezembro; 25 de dezembro; 1 de janeiro; 1 de maio; Sexta-feira Santa, Do
 
 São visitáveis os seguintes espaços:
 
-a) Sala da exposição atual referente à história dos Barros de Flor da Rosa;
+a) Sala da exposição atual referente à história dos [nome];
 
 b) Oficina;
 
@@ -220,7 +222,7 @@ Dados a recolher: Nacionalidade e idade.
 
 ###### Artigo 8.º — Acolhimento ao público
 
-Na Escola de Olaria Barros Flor da Rosa devem existir, em regime de permanência, funcionários destinados a fazer a receção ao visitante e fornecer as informações solicitadas.
+Na Escola de Olaria [nome] devem existir, em regime de permanência, funcionários destinados a fazer a receção ao visitante e fornecer as informações solicitadas.
 
 ###### Artigo 9.º — Regras da visita
 
@@ -250,7 +252,7 @@ g) Fotografar ou filmar, sem autorização prévia.
 
 ## Livro de sugestões e livro de reclamações
 
-1 - A Escola de Olaria Barros Flor da Rosa deve dispor de um livro de sugestões e de um livro de reclamações, anunciados de forma visível na receção.
+1 - A Escola de Olaria [nome] deve dispor de um livro de sugestões e de um livro de reclamações, anunciados de forma visível na receção.
 
 2 - Os visitantes podem livremente inscrever sugestões e opiniões sobre o funcionamento deste equipamento.
 
@@ -304,19 +306,19 @@ A Talha.
 
 ###### Artigo 13.º — Documentos informativos
 
-1 - Toda a documentação respeitante à Escola de Olaria Barros Flor da Rosa, nomeadamente, folhetos, guias, etc., deve conter o seu logótipo.
+1 - Toda a documentação respeitante à Escola de Olaria [nome], nomeadamente, folhetos, guias, etc., deve conter o seu logótipo.
 
 2 - Deve, ainda, incluir, sempre, uma referência à tutela, designadamente a Câmara Municipal do Crato, e ainda, outros dados relevantes para o conhecimento e identificação deste equipamento municipal.
 
 ###### Artigo 14.º — Divulgação por meios digitais
 
-A Escola de Olaria Barros Flor da Rosa divulga a sua atividade através do website do Município, redes sociais ou outros congéneres. A informação é atualizada com frequência, de modo, a que, a sua consulta por parte dos utilizadores constitua um incentivo a visitar e utilizar as suas instalações.
+A Escola de Olaria [nome] divulga a sua atividade através do website do Município, redes sociais ou outros congéneres. A informação é atualizada com frequência, de modo, a que, a sua consulta por parte dos utilizadores constitua um incentivo a visitar e utilizar as suas instalações.
 
 ###### Artigo 15.º — Atividades económicas
 
 A principal atividade económica é a produção de peças de barro.
 
-1 - A loja da Escola de Olaria Barros Flor da Rosa está aberta durante o horário de funcionamento ao público.
+1 - A loja da Escola de Olaria [nome] está aberta durante o horário de funcionamento ao público.
 
 2 - As peças produzidas e destinadas a venda estão sujeitas a preçário a aprovar pela Câmara Municipal do Crato.
 
@@ -324,11 +326,11 @@ A principal atividade económica é a produção de peças de barro.
 
 4 - As receitas serão entregues na Câmara Municipal do Crato ou depositadas em conta bancária do Município, semanalmente, mediante emissão de documento de receita.
 
-5 - Os produtos expostos devem privilegiar a produção artística local, assim como, outros produtos executados por oleiros e ceramistas cujo trabalho se enquadre nos objetivos da Escola de Olaria Barros Flor da Rosa.
+5 - Os produtos expostos devem privilegiar a produção artística local, assim como, outros produtos executados por oleiros e ceramistas cujo trabalho se enquadre nos objetivos da Escola de Olaria [nome].
 
 6 - A título excecional, é admitida a venda de produtos em regime de consignação.
 
-7 - Os produtos em regime de consignação têm de estar relacionados com as coleções da Escola de Olaria Barros Flor da Rosa.
+7 - Os produtos em regime de consignação têm de estar relacionados com as coleções da Escola de Olaria [nome].
 
 8 - Os Workshops de olaria e pintura cerâmica estão disponíveis, apenas, por marcação prévia e estão sujeitos a disponibilidade, podendo ter lugar diariamente, nos seguintes horários:
 
@@ -386,7 +388,7 @@ d) Apresentar atestado de residência emitido pela Junta de Freguesia correspond
 
 e) Fazer o agendamento prévio, para utilização do espaço, confirmando disponibilidade, através dos seguintes contactos:
 
-Telefone: 245 009 300
+Telefone: [número]
 
 Email: olaria@cm-crato.pt
 
@@ -416,13 +418,13 @@ d) Limpar adequadamente as instalações e os equipamentos, no final da sua util
 
 ###### Artigo 16.º — Serviço educativo
 
-A Escola de Olaria Barros Flor da Rosa desenvolve, através do serviço educativo, programas e atividades educativas relacionadas com a olaria e a pintura cerâmica.
+A Escola de Olaria [nome] desenvolve, através do serviço educativo, programas e atividades educativas relacionadas com a olaria e a pintura cerâmica.
 
 ###### Artigo 17.º — Visitas guiadas e programas
 
 1 - Todos os visitantes têm direito a um acolhimento explicativo sobre o espaço e a história da olaria de Flor da Rosa.
 
-2 - As visitas mais orientadas para grupos estão dependentes de marcação prévia, com uma antecedência mínima de 15 dias, com os serviços da Escola de Olaria Barros de Flor da Rosa.
+2 - As visitas mais orientadas para grupos estão dependentes de marcação prévia, com uma antecedência mínima de 15 dias, com os serviços da Escola de Olaria [nome].
 
 3 - As visitas guiadas podem apresentar duas tipologias diferentes, a saber:
 
@@ -440,9 +442,9 @@ b) Visitas guiadas com ateliês temáticos (1 hora de duração).
 
 ###### Artigo 18.º — Estrutura orgânica dos serviços da Escola de Olaria
 
-1 - A orgânica da Escola de Olaria Barros de Flor da Rosa integra a Divisão de Desenvolvimento Social, Setor de Ação Cultural, Equipamentos e Juventude.
+1 - A orgânica da Escola de Olaria [nome] integra a Divisão de Desenvolvimento Social, Setor de Ação Cultural, Equipamentos e Juventude.
 
-2 - O Presidente da Câmara determina o número de funcionários que fazem parte do serviço da Escola de Olaria Barros Flor da Rosa.
+2 - O Presidente da Câmara determina o número de funcionários que fazem parte do serviço da Escola de Olaria [nome].
 
 3 - A Câmara Municipal do Crato pode estabelecer acordos com instituições públicas ou privadas para reforçar, pontualmente, o exercício das suas funções, de acordo com as suas necessidades específicas.
 
@@ -454,7 +456,7 @@ A Câmara Municipal do Crato pode delegar num dos seus membros todas as competê
 
 ###### Artigo 20.º — Alterações de Preços
 
-A Câmara Municipal é competente, nos termos da alínea e), n.º 1, artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, para alterar qualquer dos preços da tabela, constante em anexo I ao Regulamento da Escola de Olaria Barros Flor da Rosa.
+A Câmara Municipal é competente, nos termos da alínea e), n.º 1, artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, para alterar qualquer dos preços da tabela, constante em anexo I ao Regulamento da Escola de Olaria [nome].
 
 ###### Artigo 21.º — Casos omissos e dúvidas de interpretação
 

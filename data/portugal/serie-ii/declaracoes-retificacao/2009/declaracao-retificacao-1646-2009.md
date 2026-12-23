@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3090707:por
 title: Declaração de Rectificação n.º 1646/2009
 short_title: null
-summary: Rectificação do código de grupo referente à docente Rosinda de Jesus Neves Fernandes
+summary: Rectificação do código de grupo referente à docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1646/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, de 14 de Maio de 2009, o [Despacho n.º 11670/2009](https://diariodarepublica.pt/dr/detalhe/despacho/11670-2009-2883823), rectifica-se que onde se lê "Rosinda de Jesus Neves Fernandes" e "Código 330" deve ler-se "Rosinda de Jesus Neves Fernandes" e "Código 230".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, de 14 de Maio de 2009, o [Despacho n.º 11670/2009](https://diariodarepublica.pt/dr/detalhe/despacho/11670-2009-2883823), rectifica-se que onde se lê "[nome]" e "Código 330" deve ler-se "[nome]" e "Código 230".
 
 2 de Julho de 2009. - A Presidente do Conselho Executivo, Isabel Maria Lopes Garcia Freitas.
 

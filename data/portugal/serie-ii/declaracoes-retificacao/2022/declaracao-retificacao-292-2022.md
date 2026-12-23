@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 292/2022
 
-Para os devidos efeitos, declara-se que o [Aviso n.º 5854/2022](https://diariodarepublica.pt/dr/detalhe/aviso/5854-2022-180719941), de 21 de março, «Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora Paula Cristina Cerqueira Vaz», publicado no Diário da República, 2.ª série, n.º 56, de 21 de março de 2022, saiu com a seguinte incorreção, que assim se retifica:
+Para os devidos efeitos, declara-se que o [Aviso n.º 5854/2022](https://diariodarepublica.pt/dr/detalhe/aviso/5854-2022-180719941), de 21 de março, «Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora [nome]», publicado no Diário da República, 2.ª série, n.º 56, de 21 de março de 2022, saiu com a seguinte incorreção, que assim se retifica:
 
 Onde se lê «1.ª posição, 5.º nível da tabela remuneratória única do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506) de 31 de julho, da carreira de Técnico Superior» deve ler-se «1.ª posição, 5.º nível da tabela remuneratória única do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de julho, da carreira de assistente técnico».
 

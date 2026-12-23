@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 259/2025
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| André Vitor Nascimento da Silva | 17/02/2001 |
-| Amanda Cristina Almeida Simões | 23/12/1988 |
-| Jenyffer Loriane Gomes da Silva | 09/07/2001 |
-| Brenda Santos Soares Ferreira | 27/08/1999 |
-| Lucenilde Batista Pereira | 10/06/1993 |
-| Gabriel da Silva Anunciação | 07/05/1995 |
-| Rosa Maria de Oliveira Guimarães | 13/01/1967 |
-| Wagner Guimarães | 22/09/1960 |
-| Debora Maria Cordeiro Watanabe | 12/10/1983 |
-| Italo Julio da Costa Lima | 01/01/1988 |
-| Rennan Cattem Dias Miranda | 01/05/1991 |
-| Joaquim Halquemann Monteiro Fernandes | 07/03/1994 |
-| Maria Eduarda da Silva | 24/02/1998 |
-| Ieda Alves da Silva | 17/05/1989 |
-| Juliana Gonçalves Batuira Sevasteli | 14/03/1989 |
-| Alexandre Teixeira Kiraly | 15/10/1987 |
-| Alexandre dos Santos Jesus | 30/08/1975 |
-| Fabiana Lindalva de Lima Coelho | 24/07/1978 |
-| Arthur Matos dos Santos | 15/10/1991 |
-| Reginaldo Jorge de Oliveira | 09/03/1981 |
-| Jamila Patricia dos Santos Machado | 23/10/1994 |
-| Edineia Moreira Teles | 01/08/1979 |
-| Joao Marcelo da Paixao Uchoa | 18/06/2003 |
-| Edna Ramalho Calasans | 04/06/1995 |
-| Ricardo Oliveira Francisco | 11/11/1992 |
-| Rayane Passos Ferreira | 22/06/2000 |
-| Karolyne Ferraz Fernandes | 27/09/1985 |
-| Ivonete de Lima Alves | 20/03/1970 |
-| Alexandre Renato Kosmalski da Silva | 23/12/1989 |
-| Edson Rodrigues Machado Filho | 06/07/1983 |
-| Andressa Bernardes Machado | 30/09/1981 |
-| David da Silva Cordeiro | 21/05/1981 |
-| Rosilene Gomes Oliveira de Deus | 21/07/1971 |
-| Lucio Mauro da Silva | 12/08/1973 |
-| Denise Silva Cirino | 19/02/1982 |
-| Rafael Lira de Amorim | 09/11/1992 |
-| Hyago Jose Leite de Menezes | 28/10/1992 |
-| Trays Aguilla Fernandes Cunha | 16/07/1996 |
-| Eliana Lopes da Silva Gonçalves | 18/04/1979 |
-| Aparecida Rodrigues Marques Luiz | 16/09/1991 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

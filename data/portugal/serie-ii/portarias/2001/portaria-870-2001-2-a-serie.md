@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA ADCN 010571-G, Joaquim Ferreira Mendes - SPJM.
+MAJ TPAA ADCN [número], [nome] - SPJM.
 
-MAJ TPAA Q 038637-F, António José Sousa Barata - CPSIFA.
+MAJ TPAA Q [número], [nome] - CPSIFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR e o segundo, ao abrigo do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de COR TPAA em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA 020576-B, José António de Jesus Gonçalves do Canto, verificada em 24 de Janeiro de 2001.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR e o segundo, ao abrigo do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de COR TPAA em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA [número], [nome], verificada em 24 de Janeiro de 2001.
 
 Contam a antiguidade e os efeitos administrativos desde 24 de Janeiro de 2001.
 

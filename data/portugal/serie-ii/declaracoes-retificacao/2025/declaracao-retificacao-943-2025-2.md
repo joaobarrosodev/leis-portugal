@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração de Retificação n.º 943/2025/2
 
-Ao abrigo do disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que a renovação da nomeação do técnico superior Jorge Manuel Rento Pereira, em comissão de serviço, para o cargo de coordenador municipal de Proteção Civil (CMPC), publicada no Diário da República, 2.ª série, n.º 177, de 15 de setembro de 2025, [Aviso n.º 22779/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/22779-2025-935306835), saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim de retifica:
+Ao abrigo do disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que a renovação da nomeação do técnico superior [nome], em comissão de serviço, para o cargo de coordenador municipal de Proteção Civil (CMPC), publicada no Diário da República, 2.ª série, n.º 177, de 15 de setembro de 2025, [Aviso n.º 22779/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/22779-2025-935306835), saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim de retifica:
 
 No primeiro parágrafo, onde se lê:
 

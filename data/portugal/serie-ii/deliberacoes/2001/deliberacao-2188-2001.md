@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Deliberação n.º 2188/2001. - Na sequência da ampla reestruturação interna 
 
 A nível da estrutura central da sede:
 
-Departamento de Contribuintes - director licenciado Vítor Manuel Pinto Lima, com efeitos a 1 de Junho de 2001.
+Departamento de Contribuintes - director licenciado [nome], com efeitos a 1 de Junho de 2001.
 
 Na Delegação de Bragança:
 
-Direcção Distrital de Apoio e Logística - director licenciado João dos Santos Rodrigues Diz, com efeitos a 1 de Dezembro de 2001.
+Direcção Distrital de Apoio e Logística - director licenciado [nome], com efeitos a 1 de Dezembro de 2001.
 
 29 de Novembro de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203677931:por
 title: Deliberação n.º 1263/2022
 short_title: null
-summary: Delega competências na diretora do Departamento de Gestão e Organização, Ana Cláudia Carvalho
+summary: Delega competências na diretora do Departamento de Gestão e Organização, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1263/2022
 
-Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, da [Deliberação n.º 382/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/382-2017-107009550), de 21 de abril, e ainda, do [Aviso n.º 15154/2022](https://diariodarepublica.pt/dr/detalhe/aviso/15154-2022-186942606), publicado no Diário da República, n.º 148, 2.ª série, Parte C, em 2 de agosto de 2022, o Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P. (LNEG, I. P.), reunido em 7 de setembro de 2022, deliberou delegar na Diretora do Departamento de Gestão e Organização do LNEG, I. P., Ana Cláudia Feio Ferro de Carvalho, com poderes de subdelegação, a competência para autorizar despesas até ao montante de Euros 1 000, realizadas por todas as unidades do LNEG, I. P.
+Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, da [Deliberação n.º 382/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/382-2017-107009550), de 21 de abril, e ainda, do [Aviso n.º 15154/2022](https://diariodarepublica.pt/dr/detalhe/aviso/15154-2022-186942606), publicado no Diário da República, n.º 148, 2.ª série, Parte C, em 2 de agosto de 2022, o Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P. (LNEG, I. P.), reunido em 7 de setembro de 2022, deliberou delegar na Diretora do Departamento de Gestão e Organização do LNEG, I. P., [nome], com poderes de subdelegação, a competência para autorizar despesas até ao montante de Euros 1 000, realizadas por todas as unidades do LNEG, I. P.
 
 A presente deliberação produz efeitos a 10 de setembro de 2020, ficando ratificados todos os atos, entretanto praticados no âmbito da presente delegação.
 

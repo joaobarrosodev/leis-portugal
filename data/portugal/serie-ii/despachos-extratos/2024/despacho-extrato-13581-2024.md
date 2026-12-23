@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Em cumprimento do disposto na alínea b) do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torna-se pública a conclusão, com sucesso, do período experimental, na sequência de procedimento concursal, na categoria e carreira de Técnico Superior, das seguintes trabalhadoras:
 
-Ana Laura Martins Fernandes Madeira,
+[nome],
 
-Elisa da Palma Alves e
+[nome]
 
-Vera Lúcia Picamilho Fernandes, ficando posicionadas na 1.ª posição remuneratória, nível 16.
+[nome], ficando posicionadas na 1.ª posição remuneratória, nível 16.
 
 5 de novembro de 2024. - O Diretor do Departamento Financeiro e de Recursos Humanos, Pedro Marques.
 

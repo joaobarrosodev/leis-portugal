@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 964/2009
 
 Por lapso, através do despacho (extracto) n.º 8118/2009 (Diário da República, 2.ª Série, n.º 56, de 20 de Março de 2009, a p. 10798), foi publicado a nomeação sem constar o nome da nomeada.
 
-Assim, onde se lê «convertida em definitiva a nomeação como Investigador Principal, a partir de 15 de Fevereiro de 2009» deve ler-se «convertida em definitiva a nomeação de Júlia Carvalho Costa como Investigadora Principal, a partir de 15 de Fevereiro de 2009».
+Assim, onde se lê «convertida em definitiva a nomeação como Investigador Principal, a partir de 15 de Fevereiro de 2009» deve ler-se «convertida em definitiva a nomeação de [nome] como Investigadora Principal, a partir de 15 de Fevereiro de 2009».
 
 20 de Março de 2009. - O Director, José Artur Martinho Simões.
 

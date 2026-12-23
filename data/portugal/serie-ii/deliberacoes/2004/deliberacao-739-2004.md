@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 739/2004
 
-Deliberação n.º 739/2004. - Considerando o disposto no n.º 1 do artigo 25.º dos Estatutos da Universidade de Coimbra e no artigo 33.º do Regulamento da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, o conselho administrativo da FCTUC reunido em sessão de 23 de Abril de 2004 deliberou, nos termos dos artigos 35.º a 42.º do Código do Procedimento Administrativo, delegar a competência para autorização de pagamento de despesas até ao montante de Euro 1000, através do fundo de maneio constituído, no vice-presidente do conselho directivo, Prof. Doutor João Gabriel Monteiro Carvalho e Silva.
+Deliberação n.º 739/2004. - Considerando o disposto no n.º 1 do artigo 25.º dos Estatutos da Universidade de Coimbra e no artigo 33.º do Regulamento da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, o conselho administrativo da FCTUC reunido em sessão de 23 de Abril de 2004 deliberou, nos termos dos artigos 35.º a 42.º do Código do Procedimento Administrativo, delegar a competência para autorização de pagamento de despesas até ao montante de Euro 1000, através do fundo de maneio constituído, no vice-presidente do conselho directivo, Prof. [nome].
 
 Consideram-se ratificados os actos que hajam sido praticados pelo vice-presidente do conselho directivo acima indicado que, no âmbito das matérias atrás referidas, hajam sido praticados entre o dia 2 de Janeiro de 2004 e a data de publicação da presente deliberação.
 

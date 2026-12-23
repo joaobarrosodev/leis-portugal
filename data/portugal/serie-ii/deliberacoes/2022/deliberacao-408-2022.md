@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ validation:
 
 # Deliberação n.º 408/2022
 
-1 - Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações em vigor, os membros do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., o seu Presidente, Dr. Paulo José Dias Morgado, e os seus Vogais, Mestre Josélia Maria Gomes Mestre Gonçalves e Dr. Francisco José Malveiro Martins, deliberam, em reunião datada de 22.12.2021, subdelegar nos seguintes dirigentes:
+1 - Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações em vigor, os membros do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., o seu Presidente, Dr. [nome], e os seus Vogais, Mestre [nome]. [nome], deliberam, em reunião datada de 22.12.2021, subdelegar nos seguintes dirigentes:
 
-a) Dr.ª Cristina Maria Ruivinho Silvestre Madeira, como diretora do Departamento de Gestão e Administração Geral (cargo de direção intermédia de 1.º grau);
+a) Dr.ª [nome], como diretora do Departamento de Gestão e Administração Geral (cargo de direção intermédia de 1.º grau);
 
-b) Dr. Jorge Martins Lami leal, como diretor do Departamento de Contratualização (cargo de direção intermédia de 1.º grau);
+b) Dr. [nome] leal, como diretor do Departamento de Contratualização (cargo de direção intermédia de 1.º grau);
 
-c) Dr.ª Ana Cristina Marques Guerreiro, como diretora do Departamento de Saúde Pública e Planeamento (cargo de direção intermédia de 1.º grau);
+c) Dr.ª [nome], como diretora do Departamento de Saúde Pública e Planeamento (cargo de direção intermédia de 1.º grau);
 
-d) Dr.ª Cláudia de Albuquerque Borges e Maia, como coordenadora da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências (cargo de direção intermédia de 2.º grau);
+d) Dr.ª [nome], como coordenadora da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências (cargo de direção intermédia de 2.º grau);
 
-e) Dr.ª Teresa Alexandra Caliço Santos, como coordenadora da Unidade de Compras e Logística (cargo de direção intermédia de 2.º grau);
+e) Dr.ª [nome], como coordenadora da Unidade de Compras e Logística (cargo de direção intermédia de 2.º grau);
 
-f) Eng.º Ilídio do Rosário Rodrigues Cavaco, como coordenador do Gabinete de Instalações e Equipamentos (cargo de direção intermédia de 2.º grau);
+f) Eng.º [nome], como coordenador do Gabinete de Instalações e Equipamentos (cargo de direção intermédia de 2.º grau);
 
 as seguintes competências em relação aos respetivos serviços e aos trabalhadores a eles afetos:
 

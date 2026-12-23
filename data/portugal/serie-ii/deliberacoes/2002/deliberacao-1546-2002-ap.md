@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1546/2002 - AP. - Por deliberação de 5 de Junho de 2002 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria do Rosário Oliveira Nobre Vicente Valsassina e Paula Alexandra Martins Pereira Correia - nomeadas definitivamente, em resultado de concurso, assistentes de radioterapia, da carreira médica hospitalar, do quadro deste Centro, com efeitos reportados a 11 de Junho de 2002.
+[nome] - nomeadas definitivamente, em resultado de concurso, assistentes de radioterapia, da carreira médica hospitalar, do quadro deste Centro, com efeitos reportados a 11 de Junho de 2002.
 
-João Oliveira Baptista Geraldes Freire - nomeado definitivamente, em resultado de concurso, assistente de oncologia médica, da carreira médica hospitalar, do quadro deste Centro.
+[nome] - nomeado definitivamente, em resultado de concurso, assistente de oncologia médica, da carreira médica hospitalar, do quadro deste Centro.
 
-Alexandra Maria Oliveira Reis Borges - nomeada definitivamente, em resultado de concurso, assistente de radiologia, da carreira médica hospitalar, do quadro deste Centro.
+[nome] - nomeada definitivamente, em resultado de concurso, assistente de radiologia, da carreira médica hospitalar, do quadro deste Centro.
 
 6 de Maio de 2002. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

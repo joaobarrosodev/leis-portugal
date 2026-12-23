@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Homologação da lista de ordenação final - Assistentes Operacionais
 
 Nos termos e para os efeitos do n.º 5 do artigo 28.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por meu por meu [Despacho n.º 12/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12-2023-205489758), de 2 de outubro de 2023, foi homologada, a lista unitária de ordenação final dos candidatos, referente ao procedimento concursal para a contratação de onze Assistentes Operacionais, com contrato de trabalho em funções pública, a termo certo e a tempo parcial, publicado na Bolsa de Emprego Público com o código OE202308/0448 e no Diário da República n.º 160, de 18/08/2023 com o [Aviso (extrato) n.º 15513/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15513-2023-220059140).
 
-A lista unitária de ordenação final homologada foi publicitada na página eletrónica da Escola Profissional Agrícola Eng.º Silva Nunes, Molares, Celorico de Basto, escolaprofissionaldefermil.pt e encontra-se afixada em local visível e público, nas instalações da Escola.
+A lista unitária de ordenação final homologada foi publicitada na página eletrónica da Escola Profissional Agrícola Eng.º [nome], Molares, Celorico de Basto, escolaprofissionaldefermil.pt e encontra-se afixada em local visível e público, nas instalações da Escola.
 
 Nesta mesma data, por [Despacho n.º 12/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12-2023-205489758), foram nomeados os seis primeiros candidatos.
 

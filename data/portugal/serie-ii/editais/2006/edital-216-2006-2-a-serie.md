@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,13 +140,13 @@ Presidente - Professor Luciano Rodrigues de Almeida, presidente do Instituto Pol
 
 Vogais efectivos:
 
-Professora Maria Gertrudes Pereira Monteiro Ildefonso Ramalho, professora-adjunta de nomeação definitiva do Instituto Politécnico de Beja.
+Professora [nome], professora-adjunta de nomeação definitiva do Instituto Politécnico de Beja.
 
-Professor Júlio Alberto Silva Coelho, professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Professor [nome], professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
-Professora Ana Sofia da Costa Viana, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Professora [nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
-Professor José Maria de Jesus Carreira, professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia e Gestão, do Instituto Politécnico de Leiria.
+Professor [nome], professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia e Gestão, do Instituto Politécnico de Leiria.
 
 14 - Na sua ausência ou impedimento o presidente do júri será substituído nos termos legais.
 

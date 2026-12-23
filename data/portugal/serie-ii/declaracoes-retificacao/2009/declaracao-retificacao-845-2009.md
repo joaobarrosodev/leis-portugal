@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2308155:por
 title: Declaração de Rectificação n.º 845/2009
 short_title: null
-summary: Rectificação da designação de júri para provas de agregação do Doutor Paulo José Tente da Rocha Santos Osório
+summary: Rectificação da designação de júri para provas de agregação do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Declaração de rectificação n.º 845/2009
 
-Por ter saído com inexactidão a publicação inserta na 2.ª série do Diário da República, n.º 40 de 26-02-2009, [Despacho (extracto) n.º 6451/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6451-2009-1804686), referente à nomeação do júri para provas de agregação, requeridas pelo Doutor Paulo José Tente da Rocha Santos Osório, rectifica-se que onde se lê:
+Por ter saído com inexactidão a publicação inserta na 2.ª série do Diário da República, n.º 40 de 26-02-2009, [Despacho (extracto) n.º 6451/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6451-2009-1804686), referente à nomeação do júri para provas de agregação, requeridas pelo Doutor [nome], rectifica-se que onde se lê:
 
-«... Doutora Maria Teresa Rijo Fonseca Lino, professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
+«... Doutora [nome], professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
 
-- Doutor Moisés Adão de Lemos Martins, professor catedrático da Universidade do Minho
+- Doutor [nome], professor catedrático da Universidade do Minho
 
-- Doutor José Carlos Gaspar Venâncio, professor catedrático da Universidade da Beira Interior...»
+- Doutor [nome], professor catedrático da Universidade da Beira Interior...»
 
 deve ler-se:
 
-«... Doutora Maria Teresa Rijo Fonseca Lino, professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
+«... Doutora [nome], professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
 
-- Doutor José Carlos Gaspar Venâncio, professor catedrático da Universidade da Beira Interior...»
+- Doutor [nome], professor catedrático da Universidade da Beira Interior...»
 
 27 de Fevereiro de 2009. - O Reitor, Manuel José dos Santos Silva.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2179293:por
 title: Portaria n.º 742/2011
 short_title: null
-summary: Nomeação do tenente-coronel piloto aviador Armando José Bispo dos Santos
+summary: Nomeação do tenente-coronel piloto aviador [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 742/2011
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da portaria n.º 606/2009 (2.ª série), de 17 de Março de 2008, nomear o tenente-coronel piloto aviador (074378-L) Armando José Bispo dos Santos para o cargo de adjunto da Força Aérea no Estado-Maior da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do coronel piloto aviador (074389-F) Paulino José da Silva Honrado, que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da portaria n.º 606/2009 (2.ª série), de 17 de Março de 2008, nomear o tenente-coronel piloto aviador ([número]) [nome] para o cargo de adjunto da Força Aérea no Estado-Maior da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do coronel piloto aviador ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

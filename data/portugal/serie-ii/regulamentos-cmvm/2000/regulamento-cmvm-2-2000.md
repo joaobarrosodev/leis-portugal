@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -146,7 +148,7 @@ O regulamento fixa o montante anual a suportar por cada entidade participante pa
 
 Finalmente, são definidas as condições e procedimentos para a participação e exclusão do Sistema das empresas de investimento e instituições de crédito com sede em território de outro Estado membro da Comunidade Europeia relativamente aos créditos decorrentes de operações de investimento efectuadas pelas suas sucursais em Portugal quando manifestem interesse em nele participarem, em complemento da indemnização prevista no país de origem.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 5.º, no artigo 18.º e no n.º 3 do artigo 23.º do Decreto-Lei n.º 222/99, de 22 de Junho, que cria o Sistema de Indemnização aos Investidores, e ouvidos o Banco de Portugal, a comissão directiva do Sistema de Indemnização aos Investidores, a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem, o conselho directivo da Comissão do Mercado de Valores Mobiliários (adiante designada por CMVM) aprovou o seguinte regulamento:
+Assim, ao abrigo do disposto no n.º 3 do artigo 5.º, no artigo 18.º e no n.º 3 do artigo 23.º do Decreto-Lei n.º 222/99, de 22 de Junho, que cria o Sistema de Indemnização aos Investidores, e ouvidos o Banco de Portugal, a comissão directiva do Sistema de Indemnização aos Investidores, a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades [nome], o conselho directivo da Comissão do Mercado de Valores Mobiliários (adiante designada por CMVM) aprovou o seguinte regulamento:
 
 ###### Artigo 1.º — Âmbito
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,10 +170,10 @@ Presidente - Prof. Doutor João Pedro Barros, presidente do Instituto Politécni
 
 Vogais efectivos:
 
-Prof.ª Doutora Dolors Poch-Olivé, professora catedrática de Linguística Geral da Universidade Autónoma de Barcelona, Espanha.
+Prof.ª [nome], professora catedrática de Linguística Geral da Universidade Autónoma de Barcelona, Espanha.
 
-Prof. Doutor Bernard Harmegnies, professor associado e director do Instituto de Linguística da Universidade de Mons, Hainaut, Bélgica.
+Prof. [nome], professor associado e director do Instituto de Linguística da Universidade de Mons, Hainaut, Bélgica.
 
-Prof.ª Doutora Ana Maria Roza d'Oliveira Henriques de Oliveira, professora-coordenadora da Escola Superior de Educação de Viseu.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
 19 de Abril de 2000. - Pelo Presidente, (Assinatura ilegível.)

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Além dos valores arquitetónicos e artísticos em presença, a classificação 
 
 A classificação do Santuário do Senhor de Perafita reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 
-Tendo em vista a necessidade de salvaguardar o conjunto, e nos termos do ponto i) da alínea d) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, os imóveis abrangidos pela classificação (Igreja, Torre Sineira, Casa dos Milagres e Capela do Senhor dos Milagres) devem ser preservados integralmente.
+Tendo em vista a necessidade de salvaguardar o conjunto, e nos termos do ponto i) da alínea d) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, os imóveis abrangidos pela classificação (Igreja, [nome], Casa dos Milagres e Capela do Senhor dos Milagres) devem ser preservados integralmente.
 
 A zona especial de proteção (ZEP) tem em consideração a estreita relação histórica, funcional e paisagística entre o conjunto a classificar e a povoação de Perafita, e a sua fixação visa salvaguardar todo este contexto e as perspetivas visuais a ele associadas, reconhecendo e incluindo o percurso de peregrinação circular que percorre toda a parte central da aldeia. Nos termos do ponto iv) da alínea c) do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, os imóveis abrangidos pela ZEP ficam isentos de suscitar o exercício do direito de preferência em caso de venda ou dação em pagamento.
 
@@ -128,7 +130,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 1 - É classificado como conjunto de interesse público o Santuário do Senhor de Perafita, em Perafita, freguesia de Vila Verde, concelho de Alijó, distrito de Vila Real, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
-2 - Nos termos do ponto i) da alínea d) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, os imóveis abrangidos pela classificação (Igreja, Torre Sineira, Casa dos Milagres e Capela do Senhor dos Milagres) devem ser preservados integralmente.
+2 - Nos termos do ponto i) da alínea d) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, os imóveis abrangidos pela classificação (Igreja, [nome], Casa dos Milagres e Capela do Senhor dos Milagres) devem ser preservados integralmente.
 
 ###### Artigo 2.º — Zona especial de proteção
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Deliberação n.º 697/2003. - Nos termos do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 1 do artigo 14.º dos Estatutos do Instituto Portuário e dos Transportes Marítimos (IPTM) anexos ao [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), de 22 de Novembro, o conselho de administração deliberou o seguinte:
 
-1 - Delegar no seu presidente, Dr. Eduardo da Silva Martins, a competência para a prática dos seguintes actos:
+1 - Delegar no seu presidente, Dr. [nome], a competência para a prática dos seguintes actos:
 
 a) Exercer os poderes de licenciamento, de autorização e de certificação, e emitir os respectivos títulos;
 
@@ -156,9 +158,9 @@ o) Mandar proceder à remoção de materiais quando, terminada a obra, a remoç�
 
 p) Aplicar multas contratuais, nos termos legalmente previstos.
 
-1.2 - Nos casos de ausência, falta ou impedimento do presidente do conselho de administração, o exercício das competências nele delegadas cabe ao vogal Dr. Sérgio Rua Machado.
+1.2 - Nos casos de ausência, falta ou impedimento do presidente do conselho de administração, o exercício das competências nele delegadas cabe ao vogal Dr. [nome].
 
-2 - Delegar nos vogais do conselho de administração Dr. Sérgio Rua Machado, engenheiro João do Nascimento Pereira da Mota, engenheiro António Mimoso Rodrigues Lopes, Dr. Joaquim Manuel Barros de Sousa, engenheiro David de Oliveira Assoreira e engenheiro Francisco Manuel Lopes a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
+2 - Delegar nos vogais do conselho de administração Dr. [nome], engenheiro [nome], engenheiro [nome], Dr. [nome], engenheiro [nome] e engenheiro [nome] a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
 
 a) Aprovar os planos de férias do pessoal;
 

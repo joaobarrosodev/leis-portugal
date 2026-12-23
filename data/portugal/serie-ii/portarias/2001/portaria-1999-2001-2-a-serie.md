@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1999/2001 (2.ª série)
 
-Portaria n.º 1999/2001 (2.ª série). - Considerando que em 11 de Agosto de 1998 cessou funções dirigentes a licenciada Madalena Enes da Lage Raposo Braz Teixeira, à data directora do Museu Nacional do Traje, cargo equiparado a directora de serviços, e reúne os requisitos necessários para o acesso à categoria de assessor principal;
+Portaria n.º 1999/2001 (2.ª série). - Considerando que em 11 de Agosto de 1998 cessou funções dirigentes a licenciada [nome], à data directora do Museu Nacional do Traje, cargo equiparado a directora de serviços, e reúne os requisitos necessários para o acesso à categoria de assessor principal;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

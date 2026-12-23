@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1256,7 +1258,7 @@ e) Acompanhar a execução das iniciativas e programas, garantindo avaliação, 
 
 f) Apoiar e dinamizar o Conselho Cultural, assegurando a sua preparação, funcionamento e acompanhamento, incluindo convocatórias, ordem de trabalhos, atas e arquivo do respetivo processo.
 
-g) Assegurar a articulação institucional e a participação do Município na gestão e funcionamento da Biblioteca Lúcio Craveiro da Silva (BLCS), promovendo a coordenação de linhas programáticas, projetos estruturantes e integração em redes e iniciativas nacionais pertinentes.
+g) Assegurar a articulação institucional e a participação do Município na gestão e funcionamento da Biblioteca [nome] (BLCS), promovendo a coordenação de linhas programáticas, projetos estruturantes e integração em redes e iniciativas nacionais pertinentes.
 
 h) Coordenar a atividade cultural municipal para além da programação expositiva e da gestão de equipamentos, incluindo a programação cultural geral, a coordenação de agendas e a articulação entre projetos, equipas e parceiros.
 
@@ -1298,7 +1300,7 @@ b) Coordenar iniciativas transversais que envolvam programação, públicos, edu
 
 c) Promover a cooperação com entidades externas e redes setoriais, quando aplicável, nas matérias da sua competência;
 
-d) Assegurar a articulação institucional com a Biblioteca Lúcio Craveiro da Silva (BLCS), promovendo a coordenação de linhas programáticas, projetos estruturantes e integração em redes e iniciativas nacionais pertinentes;
+d) Assegurar a articulação institucional com a Biblioteca [nome] (BLCS), promovendo a coordenação de linhas programáticas, projetos estruturantes e integração em redes e iniciativas nacionais pertinentes;
 
 e) Promover a articulação com a Divisão de Arquivos e Memória e com o Gabinete de Museologia quando estejam em causa projetos de valorização de património documental e coleções, acesso, reprodução, disponibilização pública de conteúdos e iniciativas com incidência editorial;
 
@@ -1312,7 +1314,7 @@ i) Definir e acompanhar critérios de edição, reedição, coedição e apoio e
 
 j) Promover a disseminação, circulação e acessibilidade das edições municipais, incluindo estratégias de distribuição, divulgação, disponibilização digital quando aplicável, e integração em redes, circuitos e parcerias relevantes;
 
-k) Assegurar a continuidade, coordenação editorial e qualificação das publicações municipais periódicas de referência, designadamente a revista Bracara Augusta.
+k) Assegurar a continuidade, coordenação editorial e qualificação das publicações municipais periódicas de referência, designadamente a revista [nome].
 
 4 - O Departamento de Cultura e Património inclui o Gabinete de Produção e Programação, sem equiparação a cargo dirigente, que detém as seguintes atribuições
 

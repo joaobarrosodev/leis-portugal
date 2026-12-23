@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3748/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Setembro de 2005:
 
-Isabel Maria Pereira Monteiro, assessora do ramo de nutrição - autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Aldoar, pelo período de um ano, com efeitos a 1 de Setembro de 2005.
+[nome], assessora do ramo de nutrição - autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Aldoar, pelo período de um ano, com efeitos a 1 de Setembro de 2005.
 
 31 de Outubro de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

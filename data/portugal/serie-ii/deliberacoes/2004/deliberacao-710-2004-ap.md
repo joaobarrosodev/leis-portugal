@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 710/2004 - AP. - Por deliberação de 18 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Adelina Ferreira Martins Maia - autorizada a renovação do contrato de trabalho a termo certo como assistente administrativo, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, a partir de 5 de Março de 2004.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo como assistente administrativo, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, a partir de 5 de Março de 2004.
 
 19 de Março de 2004. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203746734:por
 title: Aviso (extrato) n.º 22305/2022
 short_title: null
-summary: Manutenção do contrato de trabalho do Doutor Afonso Nunes Figueiredo Patrão para o exercício de funções na Faculdade
-  de Direito da Universidade de Coimbra
+summary: Manutenção do contrato de trabalho do Doutor [nome] para o exercício de funções na Faculdade de Direito da Universidade
+  de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 22305/2022
 
-Por despacho exarado a 10/11/2022, pelo Magnífico Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso de competência própria, foi autorizada, a partir de 10/02/2022, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor Afonso Nunes Figueiredo Patrão, como Professor Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Direito, nos termos do n.º 2 e do n.º 3 do artigo 7.º do [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e do n.º 1 do artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de verificação do Tribunal de Contas.)
+Por despacho exarado a 10/11/2022, pelo Magnífico Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso de competência própria, foi autorizada, a partir de 10/02/2022, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor [nome], como Professor Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Direito, nos termos do n.º 2 e do n.º 3 do artigo 7.º do [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e do n.º 1 do artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de verificação do Tribunal de Contas.)
 
 14/11/2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

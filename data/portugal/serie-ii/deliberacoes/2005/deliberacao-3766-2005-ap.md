@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3766/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 28 de Setembro de 2005:
 
-Júlio César Félix Teixeira, assistente administrativo do quadro de pessoal do Hospital de Conde de São Bento - autorizada a prorrogação da requisição por um ano, com efeitos a 1 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo do quadro de pessoal do Hospital de Conde de São Bento - autorizada a prorrogação da requisição por um ano, com efeitos a 1 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Setembro de 2005. - O Vogal Executivo, Nuno Valença Ferreira.

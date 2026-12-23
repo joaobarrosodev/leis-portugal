@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ O presente regulamento foi elaborado ao abrigo do disposto no artigo 241.º da C
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente regulamento estabelece o regime de organização, funcionamento e utilização do Parque de Skate de Ponte de Lima, sito na Praceta Fernão de Magalhães, n.º 101, 4990-066 Ponte de Lima.
+O presente regulamento estabelece o regime de organização, funcionamento e utilização do Parque de Skate de Ponte de Lima, sito na Praceta [morada], [morada] Ponte de Lima.
 
 ###### Artigo 3.º — Competência e Administração
 

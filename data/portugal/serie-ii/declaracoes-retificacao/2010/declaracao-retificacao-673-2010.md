@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -295,15 +297,15 @@ A lista unitária de ordenação final dos candidatos, após homologação do di
 
 18 - Composição e identificação do júri:
 
-Presidente - Maria Manuela Gaspar, investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
+Presidente - [nome], investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
 
-1.º vogal efectivo - Sandra Isabel Dias Simões, investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
+1.º vogal efectivo - [nome], investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
 
-2.º vogal efectivo - Carla Vânia Eleutério, técnica superior de 2.ª classe da Faculdade de Farmácia da Universidade de Lisboa.
+2.º vogal efectivo - [nome], técnica superior de 2.ª classe da Faculdade de Farmácia da Universidade de Lisboa.
 
-1.º vogal suplente - Maria Luísa Corvo, investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
+1.º vogal suplente - [nome], investigadora auxiliar da Faculdade de Farmácia da Universidade de Lisboa.
 
-2.º vogal suplente - Manuela Colla Carvalheiro, assistente de investigação da Faculdade de Farmácia da Universidade de Lisboa.
+2.º vogal suplente - [nome], assistente de investigação da Faculdade de Farmácia da Universidade de Lisboa.
 
 O presidente do júri será substituído nas suas faltas ou impedimentos pelo vogal que lhe suceder na ordem supra referida.
 

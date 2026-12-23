@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265923:por
 title: Portaria n.º 29/2008
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 74442173, Sérgio Alexandre Brandão Freire Falcão
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por Portaria de 12 de Dezembro de 2007 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR ART 74442173 - Sérgio Alexandre Brandão Freire Falcão.
+TCOR ART [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 01 de Junho de 2005, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 Fica na situação de supranumerário, nos termos da alínea c) do n.º 2 do artigo 174.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR ART 03395682 - Rui Manuel Carlos Clero e à direita do COR ART 03246380 - Luís Alberto Meneres Sancho.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR ART [número] - [nome] e à direita do COR ART [número] - [nome].
 
 17 de Dezembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1173/2005
 
-Deliberação n.º 1173/2005. - Em reunião de 15 de Fevereiro do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncololgia de Lisboa, S. A., foi deliberado autorizar o pedido de licença sem vencimento de longa duração apresentado pela telefonista Maria Teresa Leitão de Carvalho, que produzirá efeitos a 1 de Agosto de 2005.
+Deliberação n.º 1173/2005. - Em reunião de 15 de Fevereiro do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncololgia de Lisboa, S. A., foi deliberado autorizar o pedido de licença sem vencimento de longa duração apresentado pela telefonista [nome], que produzirá efeitos a 1 de Agosto de 2005.
 
 28 de Julho de 2005. - O Administrador Executivo, António Ribeiro de Queiroz.

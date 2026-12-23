@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por ter sido publicado com inexactidão o nome da diretora da Escola Secundária du Bocage, no Diário da República, 2.ª série, n.º 135, de 14 de julho de 2022, procede-se a retificação do Aviso n.º 13999/2022.
 
-Assim, onde se lê «Raquel de Abreu Vargues Polainas» deve ler-se «Raquel de Abreu Freire Vargues Polainas».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de julho de 2022. - O Presidente do Conselho Geral, Carlos Manuel dos Santos Bico.
 

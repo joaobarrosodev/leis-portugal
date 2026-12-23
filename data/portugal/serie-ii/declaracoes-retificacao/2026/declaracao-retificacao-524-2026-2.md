@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 Onde se lê:
 
-«III - António Aníbal Borges d’Almeida, António Carlos Carvalho Nogueira Leitão, Domingos António de Sousa Coutinho, Raimundo, Fernando António Cerqueira da Silva Paes, Francisco Manuel Vieira Rebelo de Andrade, Francisco Valadas Jr., Frederico da Cunha Paredes, Hélder de Sousa Martins, Henrique de Sampaio e Castro Pereira da Cunha da Silveira, João Vicente de Freitas Branco Sassetti, Joaquim Mascarenhas de Fiúza, Jorge de Paiva, José Gil de Gouveia Beltrão, José Mouzinho d’Albuquerque, Luís Cardoso de Menezes, Luís Falcão de Mena e Silva, Mário López da Vasa César Alves de Noronha e Paulo Vicente Pereira d’Eça Albuquerque Leal.»
+«III - [nome], [nome], [nome], Raimundo, [nome], [nome], [nome]., [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].»
 
 deve ler-se:
 
-«III - António Aníbal Borges d’Almeida, António Carlos Carvalho Nogueira Leitão, Domingos António de Sousa Coutinho, Raimundo, Fernando António Cerqueira da Silva Paes, Francisco Manuel Vieira Rebelo de Andrade, Francisco Valadas Jr., Frederico da Cunha Paredes, Hélder de Sousa Martins, Henrique de Sampaio e Castro Pereira da Cunha da Silveira, João Vicente de Freitas Branco Sassetti, Joaquim Mascarenhas de Fiúza, Jorge de Paiva, Jorge Ivayr Rodrigues da Fonseca, José Gil de Gouveia Beltrão, José Mouzinho d’Albuquerque, Luís Cardoso de Menezes, Luís Falcão de Mena e Silva, Mário López da Vasa César Alves de Noronha e Paulo Vicente Pereira d’Eça Albuquerque Leal.»
+«III - [nome], [nome], [nome], Raimundo, [nome], [nome], [nome]., [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].»
 
 9 de junho de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

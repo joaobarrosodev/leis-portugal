@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberação do Conselho de Administração de 04 de Março de 2010:
 
-Luís Miguel Pereira da Silva, enfermeiro graduado a exercer funções neste Hospital, em regime de contrato de trabalho em funções públicas, por tempo indeterminado - autorizada a passagem à situação de licença sem remuneração, pelo período de um mês, com efeitos a 08 de Março de 2010.
+[nome], enfermeiro graduado a exercer funções neste Hospital, em regime de contrato de trabalho em funções públicas, por tempo indeterminado - autorizada a passagem à situação de licença sem remuneração, pelo período de um mês, com efeitos a 08 de Março de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 
-Data: 09 de Março de 2010. - Nome: Margarida Madalena Martins França, Cargo: Vogal Executiva.
+Data: 09 de Março de 2010. - Nome: [nome]: Vogal Executiva.
 
 203007476

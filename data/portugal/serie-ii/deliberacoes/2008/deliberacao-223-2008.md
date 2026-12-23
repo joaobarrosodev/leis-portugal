@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1122570:por
 title: Deliberação n.º 223/2008
 short_title: null
-summary: Conferido a Fernanda Maria Farinha Mateus o reconhecimento como técnica em modo de produção biológico
+summary: Conferido a [nome] o reconhecimento como técnica em modo de produção biológico
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Reconhecimento de técnico em modo de produção biológico
 
-Para os devidos efeitos se torna público que foi conferido a Fernanda Maria Farinha Mateus o reconhecimento como Técnico em Modo de Produção Biológico, na área da Produção Vegetal nos termos do Regulamento para o Reconhecimento das Organizações de Agricultores em Modo de Produção Biológico e dos Técnicos em Modo de Produção Biológico, aprovado pela [Portaria n.º 180/2002](https://diariodarepublica.pt/dr/detalhe/portaria/180-2002-254791), de 28 de Fevereiro, com a última redacção dada pela [Portaria n.º 422/2003](https://diariodarepublica.pt/dr/detalhe/portaria/422-2003-541389), de 22 de Maio.
+Para os devidos efeitos se torna público que foi conferido a [nome] o reconhecimento como Técnico em Modo de Produção Biológico, na área da Produção Vegetal nos termos do Regulamento para o Reconhecimento das Organizações de Agricultores em Modo de Produção Biológico e dos Técnicos em Modo de Produção Biológico, aprovado pela [Portaria n.º 180/2002](https://diariodarepublica.pt/dr/detalhe/portaria/180-2002-254791), de 28 de Fevereiro, com a última redacção dada pela [Portaria n.º 422/2003](https://diariodarepublica.pt/dr/detalhe/portaria/422-2003-541389), de 22 de Maio.
 
 O reconhecimento produz efeitos a partir do dia imediato ao da sua publicação na 2.ª série do Diário da República.
 

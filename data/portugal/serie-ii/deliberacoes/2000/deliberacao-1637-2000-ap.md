@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Deliberação n.º 1637/2000 - AP. - Por deliberação de 18 de Agosto de 2000 d
 
 Prorrogados por mais seis meses os contratos de trabalho a termo certo, celebrados ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com os seguintes profissionais para o exercício de funções correspondentes à categoria de enfermeira nível 1:
 
-Aldina Maria Pereira Silva - 9 de Agosto de 2000 a 8 de Fevereiro de 2001.
+[nome] - 9 de Agosto de 2000 a 8 de Fevereiro de 2001.
 
-Cláudia Margarida Amado Cardoso - 23 de Agosto de 2000 a 22 de Fevereiro de 2001.
+[nome] - 23 de Agosto de 2000 a 22 de Fevereiro de 2001.
 
 23 de Agosto de 2000. - O Presidente do Conselho de Administração, José Alberto Cardoso Marques.

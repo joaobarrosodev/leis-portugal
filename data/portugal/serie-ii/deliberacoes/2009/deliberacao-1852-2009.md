@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1852/2009
 
-Fernando Henrique de Jesus Dias, Director do Agrupamento Vertical Dr. Francisco Gonçalves Carneiro, nomeia para o cargo de Subdirector, ao abrigo do disposto no artigo 24.º do Decreto-Lei n.º. 75/2008 de 22 de Abril, o professor Francisco Junqueira dos Santos e como Adjuntos a educadora Lígia Maria Esteves Macedo da Costa Teixeira e as professoras, Maria Florinda Fontoura Carneiro, Anair Maria Borges Lopes Leite, com início no dia 09 de Junho de 2009.
+[nome], Director do Agrupamento Vertical Dr. [nome], nomeia para o cargo de Subdirector, ao abrigo do disposto no artigo 24.º do Decreto-Lei n.º. 75/2008 de 22 de Abril, o professor [nome] e como Adjuntos a educadora [nome] e as professoras, [nome], [nome], com início no dia 09 de Junho de 2009.
 
 23 de Junho de 2009. - O Director, Fernando Henrique de Jesus Dias.
 

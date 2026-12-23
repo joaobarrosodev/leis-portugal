@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2856042:por
 title: Despacho (extrato) n.º 1586/2013
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Alexandra Rute Pires Costa
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -108,4 +110,4 @@ validation:
 
 # Despacho (extrato) n.º 1586/2013
 
-Por meu despacho de 28 de dezembro de 2012 e de acordo com o previsto na alínea b) do n.º 1 do artigo 37.º, da Lei n.º 12-A/2008, de 27 de fevereiro, conjugado com o n.º 3 do artigo 17.º, da Lei n.º 59/2008, de 11 de setembro, faz-se público que, na sequência de procedimento concursal comum para ocupação de posto de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Biblioteca Nacional de Portugal, aberto através do Aviso n.º 4751/2012, publicado no Diário da República 2.ª série, n.º 64, de 29 de março de 2012, se procedeu à celebração de contrato de trabalho em funções públicas por tempo indeterminado, com a trabalhadora Alexandra Rute Pires Costa, com efeitos a 14 de janeiro de 2013, auferindo a remuneração base correspondente entre a 6.ª e 7.ª posição remuneratória e o nível remuneratório entre 31 e 35 da carreira de técnico superior da tabela remuneratória única, nos termos do disposto no n.º 1 do artigo 20.º, da Lei n.º 64-B/2011, de 30 de dezembro.
+Por meu despacho de 28 de dezembro de 2012 e de acordo com o previsto na alínea b) do n.º 1 do artigo 37.º, da Lei n.º 12-A/2008, de 27 de fevereiro, conjugado com o n.º 3 do artigo 17.º, da Lei n.º 59/2008, de 11 de setembro, faz-se público que, na sequência de procedimento concursal comum para ocupação de posto de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Biblioteca Nacional de Portugal, aberto através do Aviso n.º 4751/2012, publicado no Diário da República 2.ª série, n.º 64, de 29 de março de 2012, se procedeu à celebração de contrato de trabalho em funções públicas por tempo indeterminado, com a trabalhadora [nome], com efeitos a 14 de janeiro de 2013, auferindo a remuneração base correspondente entre a 6.ª e 7.ª posição remuneratória e o nível remuneratório entre 31 e 35 da carreira de técnico superior da tabela remuneratória única, nos termos do disposto no n.º 1 do artigo 20.º, da Lei n.º 64-B/2011, de 30 de dezembro.

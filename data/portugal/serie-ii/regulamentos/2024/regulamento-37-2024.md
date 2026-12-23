@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -183,9 +185,9 @@ Desta feita, entende a Jurisprudência (2) que "A taxa pode definir-se como uma 
 
 A distinção entre o imposto e a taxa reside, deste modo, no facto de o segundo tributo assentar numa relação sinalagmática, isto é, a cobrança da taxa encontra a sua justificação numa contraprestação prestada ao contribuinte (3).
 
-Neste desidrato, bem se compreende a alegação de José Manuel M. Cardoso da Costa (4) de que as taxas "são preços autoritariamente estabelecidos pagos pela utilização individual de bens semi-públicos" e "têm a sua contrapartida numa atividade do Estado especialmente dirigida ao respetivo interessado".
+Neste desidrato, bem se compreende a alegação de [nome] (4) de que as taxas "são preços autoritariamente estabelecidos pagos pela utilização individual de bens semi-públicos" e "têm a sua contrapartida numa atividade do Estado especialmente dirigida ao respetivo interessado".
 
-A este propósito ensinam J.J. Gomes Canotilho e Vital Moreira (5) que "O imposto distingue-se designadamente da taxa, que é igualmente uma receita pública unilateralmente estabelecida pelo poder público, mas que, ao contrário do imposto, consiste na contrapartida de um serviço específico prestado pelo Estado (ou outra pessoa coletiva pública, ou dotada de poderes públicos) ou vantagem decorrente da utilização individual de um bem público ou do prejuízo causado a um bem coletivo, devendo haver uma correlação material entre o custo ou o valor da prestação individualmente recebida (ou benefício individualmente conferido ou do prejuízo individualmente causado) e o montante da taxa devida, não podendo este exceder substancialmente aquele (mas podendo corresponder apenas a uma parte do valor ou do custo)".
+A este propósito ensinam J.[nome] (5) que "O imposto distingue-se designadamente da taxa, que é igualmente uma receita pública unilateralmente estabelecida pelo poder público, mas que, ao contrário do imposto, consiste na contrapartida de um serviço específico prestado pelo Estado (ou outra pessoa coletiva pública, ou dotada de poderes públicos) ou vantagem decorrente da utilização individual de um bem público ou do prejuízo causado a um bem coletivo, devendo haver uma correlação material entre o custo ou o valor da prestação individualmente recebida (ou benefício individualmente conferido ou do prejuízo individualmente causado) e o montante da taxa devida, não podendo este exceder substancialmente aquele (mas podendo corresponder apenas a uma parte do valor ou do custo)".
 
 No mesmo sentido, sublinha o Supremo Tribunal Administrativo (6), "Essa relação sinalagmática, como se sublinha no Acórdão Tribunal Constitucional 365/03 «há-de ter um caráter substancial ou material, e não meramente formal; isso não implica, porém, que se exija uma equivalência económica rigorosa entre ambos, não sendo incompatível com a natureza sinalagmática da taxa o facto de o seu montante ser "superior (e, porventura, até consideravelmente superior) ao custo do serviço prestado»". O que não pode é ocorrer uma «desproporção intolerável» (Acórdão do Tribunal Constitucional n.º 1140/96, in DR 2.ª série, de 10/2/97)", ou seja, "manifesta" e comprometedora, "de modo inequívoco, da correspetividade pressuposta na relação sinalagmática", sendo certo que a sua aferição há-de tomar em conta, não apenas o valor da quantia a pagar, mas também a utilidade do serviço prestado»".
 
@@ -195,7 +197,7 @@ Nesta senda, prevê o n.º 2 do artigo 4.º da lei geral tributária (doravante,
 
 Do citado decorre que a contraprestação poderá ter como fundamento (i) a prestação de um serviço público, (ii) a utilização de um bem do domínio público ou (iii) a remoção de um obstáculo jurídico. Apenas com sustento em um dos mencionados fundamentos poderá ser peticionado o pagamento de uma taxa.
 
-Sobre a competência para regulamentação das taxas, esclarece José Manuel M. Cardoso da Costa que "[...] é que seria, na verdade, não só despropositado, como inteiramente inviável, pretender que fosse a Assembleia da República a estabelecer e definir todas e cada uma das taxas a exigir pela prestação de serviços ou utilização de bens públicos (ou, mesmo, que tivesse só de credenciá-las através de casuísticas autorizações legislativas). Essa, por sua natureza, haverá de ser antes uma tarefa governamental [...] ou dos órgãos dos entes autárquicos (estamos a pensar antes de mais, naturalmente, nas autarquias territoriais), no âmbito da autonomia administrativa e financeira que a este seja constitucional e legalmente reconhecia" (8).
+Sobre a competência para regulamentação das taxas, esclarece [nome] que "[...] é que seria, na verdade, não só despropositado, como inteiramente inviável, pretender que fosse a Assembleia da República a estabelecer e definir todas e cada uma das taxas a exigir pela prestação de serviços ou utilização de bens públicos (ou, mesmo, que tivesse só de credenciá-las através de casuísticas autorizações legislativas). Essa, por sua natureza, haverá de ser antes uma tarefa governamental [...] ou dos órgãos dos entes autárquicos (estamos a pensar antes de mais, naturalmente, nas autarquias territoriais), no âmbito da autonomia administrativa e financeira que a este seja constitucional e legalmente reconhecia" (8).
 
 Desta feita, a reserva relativa da competência legislativa atribuída à Assembleia da República em matérias de taxas reside, nos termos da alínea i) do n.º 1 do artigo 165.º da CRP, apenas sobre a criação de um regime geral das taxas.
 
@@ -203,15 +205,15 @@ Como esclarece a Doutrina "A LC n.º 1/97 alargou a reserva relativa da AR ao re
 
 Por via da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro foi aprovado o Regime Geral das Taxas das Autarquias Locais (RGTAL), a qual estabelece as regras inerentes às relações jurídico-tributárias geradoras da obrigação de pagamento de taxas às autarquias.
 
-De destacar que, nas palavras de J.J. Gomes Canotilho e Vital Moreira "No nosso sistema constitucional, que assenta no princípio da descentralização territorial (art. 6.ª), não é somente o Estado que é detentor do poder tributário, ou seja, do poder de criar e lançar tributos e impostos. Além do Estado, também as regiões autónomas e as autarquias locais dispõem de poderes tributários próprios, embora nos termos de lei estadual" (10)
+De destacar que, nas palavras de J.[nome] "No nosso sistema constitucional, que assenta no princípio da descentralização territorial (art. 6.ª), não é somente o Estado que é detentor do poder tributário, ou seja, do poder de criar e lançar tributos e impostos. Além do Estado, também as regiões autónomas e as autarquias locais dispõem de poderes tributários próprios, embora nos termos de lei estadual" (10)
 
 A atribuição de competências às Autarquias Locais para cobrança de taxas encontra o seu sustento nos artigos 238.º da CRP e 1.º do RGTAL.
 
 Sob a epígrafe "Património e finanças locais", estabelece o n.º 1 do artigo 238.º da CRP que "As autarquias locais têm património e finanças próprios", acrescentando o n.º 3 que "As receitas próprias das autarquias locais incluem obrigatoriamente as provenientes da gestão do seu património e as cobradas pela utilização dos seus serviços". Mais conclui o n.º 4 que "As autarquias locais podem dispor de poderes tributários, nos casos e nos termos previstos na lei".
 
-Em anotação ao citado, elucidam J.J. Gomes Canotilho e Vital Moreira (11) que "Entre as receitas próprias das autarquias, as indicadas no n.º 3 - receitas patrimoniais e produto das taxas de utilização e de tarifas e preços de serviços - são apenas as receitas obrigatórias, que não podem ser legalmente retiradas às autarquias locais (cf., também, quanto aos municípios, o artigo 254.º)".
+Em anotação ao citado, elucidam J.[nome] (11) que "Entre as receitas próprias das autarquias, as indicadas no n.º 3 - receitas patrimoniais e produto das taxas de utilização e de tarifas e preços de serviços - são apenas as receitas obrigatórias, que não podem ser legalmente retiradas às autarquias locais (cf., também, quanto aos municípios, o artigo 254.º)".
 
-A este ensejo, esclarece José Casalta Nabais (12) que "Olhando paras as taxas que os municípios podem criar, dispõem as mesmas, nos termos dos n.os 1 e 2 do art. 6.º do RGTAL, de uma ampla incidência objetiva, seja no respeitante às taxas em geral, seja no concernente às taxas com intuitos ambientais, estando estas, como já referimos, ao serviço do princípio da promoção da sustentabilidade local".
+A este ensejo, esclarece [nome] (12) que "Olhando paras as taxas que os municípios podem criar, dispõem as mesmas, nos termos dos n.os 1 e 2 do art. 6.º do RGTAL, de uma ampla incidência objetiva, seja no respeitante às taxas em geral, seja no concernente às taxas com intuitos ambientais, estando estas, como já referimos, ao serviço do princípio da promoção da sustentabilidade local".
 
 Pois bem, no caso concreto da TOS já se pronunciou o Supremo Tribunal Administrativo (13) no sentido de que "É de qualificar como taxa a quantia a pagar como contrapartida pela utilização do subsolo com tubos e condutas uma vez que o seu montante se destina a pagar a utilização do subsolo onde as mesmas foram colocadas".
 
@@ -245,15 +247,15 @@ Pois bem, pretendendo-se aplicar esta redução já em 2024, não é compatível
 
 Destarte, e por tudo quanto foi exposto, resulta cristalino que a dispensa de audiência dos interessados se deverá considerar devidamente justificada, para efeitos do n.º 4 do artigo 100.º do CPA, em razão não só da manifesta urgência da redução da TOS, como também em virtude dos prejuízos que a sua realização comportaria, considerando o hiato temporal em causa.
 
-(1) Cfr. Suzana Tavares da Silva, "O Contencioso das Taxas", in Temas de Direito Tributário 2017 - Insolvência, Taxas, Jurisprudência do TEDH e do TJ, Centro de Estudos Judiciários, novembro 2017, pág. 31.
+(1) Cfr. [nome], "O Contencioso das Taxas", in Temas de Direito Tributário 2017 - Insolvência, Taxas, Jurisprudência do TEDH e do TJ, Centro de Estudos Judiciários, novembro 2017, pág. 31.
 
 (2) Cfr. Ac. do TCAS, proferido no âmbito do processo n.º 06971/13, de 14.11.2013, disponível em www.dgsi.pt
 
-(3) Neste sentido, admite António Malheiro Magalhães que "Nesta perspetiva jurídico-financeira, conclui-se, pois, que a distinção entre as duas figuras jurídico-tributárias [imposto e taxa] reside, pois, no caráter bilateral das taxas e no caráter unilateral dos impostos. Em geral, as «taxas têm como correspetivo uma atividade do Estado dirigida ao respetivo obrigado, uma qualquer vantagem ou utilidade" - in O Regime Jurídico dos Preços Municipais, Almedina, 2012, págs. 18 e 19.
+(3) Neste sentido, admite [nome] que "Nesta perspetiva jurídico-financeira, conclui-se, pois, que a distinção entre as duas figuras jurídico-tributárias [imposto e taxa] reside, pois, no caráter bilateral das taxas e no caráter unilateral dos impostos. Em geral, as «taxas têm como correspetivo uma atividade do Estado dirigida ao respetivo obrigado, uma qualquer vantagem ou utilidade" - in O Regime Jurídico dos Preços Municipais, Almedina, 2012, págs. 18 e 19.
 
 (4) In Curso de Direito Fiscal, 2.ª Edição, Almedina, Coimbra, 1972, pág. 11.
 
-(5) Cfr. J.J. Gomes Canotilho e Vital Moreira, "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. I, pág. 1094.
+(5) Cfr. J.[nome], "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. I, pág. 1094.
 
 No mesmo sentido, afirma o STA que "[...] a distinção constitucional entre imposto e taxa assenta na unilateralidade ou bilateralidade dos tributos pois que enquanto o imposto tem estrutura unilateral, a taxa caracteriza-se pelo seu caráter bilateral e sinalagmático assumindo tal diferenciação quer a doutrina quer a jurisprudência" - cf. Ac. STA, proferido no âmbito o processo n.º 0650/04, de 17.11.2004, disponível em www.dgsi.pt.
 
@@ -261,13 +263,13 @@ No mesmo sentido, afirma o STA que "[...] a distinção constitucional entre imp
 
 (7) Importa, a este respeito, ter presente que, como bem afirma o TCAS, "Mas, ainda que dentro dos contornos que se acabam de referenciar, a verdade é que a taxa pressupõe inelutavelmente, a verificação da sua natureza sinalagmática (sendo que mesmo a criação de uma taxa, com um montante exigível desproporcionado das utilidades de uso e fruição ao seu abrigo permitidos, não passa disso mesmo: da exigência de uma prestação desproporcionada, desequilibrada entre o montante pago e a utilidade recebida, não passando por tal efeito a qualificar-se de imposto) e só quando assim não suceda, isto é, quando estejamos perante receitas públicas coativamente impostas que não assumam a dita característica de «contraprestação», elas têm que ser qualificadas como impostos ou, pelo menos, como contribuições especiais" (Cfr. Ac. do TCAS, proferido no âmbito do processo n.º 05312/01, de 01.07.2003, disponível em www.dgsi.pt). Neste sentido, exige-se a existência de uma relação sinalagmática, sendo que a desproporção do valor, não implica a perda da natureza de taxa.
 
-(8) Cfr. José Manuel M. Cardoso da Costa, Sobre o princípio da legalidade das «taxas» (e demais contribuições financeiras»), 2006, pág. 798.
+(8) Cfr. [nome], Sobre o princípio da legalidade das «taxas» (e demais contribuições financeiras»), 2006, pág. 798.
 
-(9) Cfr. J.J. Gomes Canotilho e Vital Moreira, Constituição da República Portuguesa Anotada, Coimbra Editora, 4.ª Edição revista, Vol. II, pág. 330.
+(9) Cfr. J.[nome], Constituição da República Portuguesa Anotada, Coimbra Editora, 4.ª Edição revista, Vol. II, pág. 330.
 
-(10) Cfr. J.J. Gomes Canotilho e Vital Moreira, "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. I, pág. 1090.
+(10) Cfr. J.[nome], "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. I, pág. 1090.
 
-(11) Cfr. J.J. Gomes Canotilho e Vital Moreira, "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. II, pág. 731.
+(11) Cfr. J.[nome], "Constituição da República Portuguesa Anotada", Coimbra Editora, 4.ª Edição Revista, Vol. II, pág. 731.
 
 (12) In A Autonomia Financeira das Autarquias Locais, Almedina, outubro 2007, pág. 48.
 

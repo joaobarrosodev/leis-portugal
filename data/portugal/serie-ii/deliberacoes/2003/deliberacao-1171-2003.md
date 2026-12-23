@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1171/2003. - Por deliberação do conselho de administração de 27 de Fevereiro de 2003:
 
-Ana Carolina Duesca Fernandes, assistente de gastrenterologia do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a 19 de Março de 2003.
+[nome], assistente de gastrenterologia do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a 19 de Março de 2003.
 
-10 de Julho de 2003. - Pela Administração, Vítor Morais.
+10 de Julho de 2003. - Pela Administração, [nome].

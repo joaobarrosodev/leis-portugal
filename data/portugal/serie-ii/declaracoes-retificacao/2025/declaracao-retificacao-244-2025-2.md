@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Retifica o [Aviso n.º 3347/2025/2](https://diariodarepublica.pt/dr/detalhe/avis
 
 Por ter sido publicado com inexatidão o [Aviso n.º 3347/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3347-2025-906179360), no Diário da República, 2.ª série, n.º 25, de 5 de fevereiro de 2025, relativo à publicitação da lista unitária de ordenação final do procedimento concursal para a categoria e carreira de técnico superior, a afetar ao Centro Distrital de Vila Real ― referência DRH/TS/12/2023, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo [Aviso (extrato) n.º 3039/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3039-2024-840598920), no Diário da República, 2.ª série, n.º 154, de 7 de fevereiro de 2024, cumpre proceder à respetiva retificação.
 
-Onde se lê «Patrícia Pedro da Conceição Magalhães Cavalheiro Pedro» deve ler-se «Patrícia da Conceição Magalhães Cavalheiro Pedro».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de fevereiro de 2025. - O Presidente do Conselho Diretivo, Octávio Félix de Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 517/2004 (2.ª série)
 
-Portaria n.º 517/2004 (2.ª série). - Considerando que o licenciado José Clemente Geraldes, técnico superior de 2.ª classe do quadro de pessoal da extinta Direcção-Geral da Acção Social, desempenhou, em comissão de serviço, desde 20 de Dezembro de 1999 até 14 de Abril de 2003, funções dirigentes e reúne as condições para ser provido na categoria de técnico superior de 1.ª classe;
+Portaria n.º 517/2004 (2.ª série). - Considerando que o licenciado [nome], técnico superior de 2.ª classe do quadro de pessoal da extinta Direcção-Geral da Acção Social, desempenhou, em comissão de serviço, desde 20 de Dezembro de 1999 até 14 de Abril de 2003, funções dirigentes e reúne as condições para ser provido na categoria de técnico superior de 1.ª classe;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1450/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 15 de Julho de 2001 a 27 de Janeiro de 2002, aos seguintes técnicos superiores de saúde, laboratório:
 
-Ana Cristina Santos Moreira.
+[nome].
 
-Maria de Jesus Pinheiro Silva Paulino.
+[nome].
 
-Maria Odete Pereira Dinis Baroso.
+[nome].
 
 11 de Julho de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

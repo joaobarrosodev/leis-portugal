@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1251/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Julho de 2003:
 
-Carlos Jorge Alves Rosa, técnico especialista da carreira de engenheiro técnico, escalão 2, índice 475, do NSR, com nomeção definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado técnico especialista principal da carreira de engenheiro técnico, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+[nome], técnico especialista da carreira de engenheiro técnico, escalão 2, índice 475, do NSR, com nomeção definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado técnico especialista principal da carreira de engenheiro técnico, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Luísa da Conceição Rodrigues Grencho Cristóvão, técnica superior de 1.ª classe do regime geral, área financeira, escalão 2, índice 475, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada técnica superior principal do regime geral, área financeira, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+[nome], técnica superior de 1.ª classe do regime geral, área financeira, escalão 2, índice 475, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada técnica superior principal do regime geral, área financeira, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Maria Isabel Sequeira Pereira Bastos, técnica superior de 1.ª classe do regime geral, área de aprovisionamento, escalão 2, índice 475, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada técnica superior do regime geral, área de aprovisionamento, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+[nome], técnica superior de 1.ª classe do regime geral, área de aprovisionamento, escalão 2, índice 475, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada técnica superior do regime geral, área de aprovisionamento, escalão 1, índice 510, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
 28 de Julho de 2003. - O Administrador-Delegado, Amândio Antunes.

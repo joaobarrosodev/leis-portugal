@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049413:por
 title: Portaria n.º 928/2022
 short_title: null
-summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Capitão-de-Mar-e-Guerra Rui Miguel Marcelo Correia
+summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 928/2022
 
-Tendo sido nomeado para assumir as funções de Comandante da Força Naval da União Europeia, no Quartel-General Embarcado (FHQ), no oceano Índico, o Capitão-de-Mar-e-Guerra Rui Miguel Marcelo Correia esteve embarcado na fragata do Reino de Espanha ESPS Numancia, que se constituiu como navio-almirante da Task Force 465, no período de comando nacional da Força. O Comandante Marcelo Correia assumiu desde a sua designação para o cargo a iniciativa plena, através duma liderança dinâmica e coesiva.
+Tendo sido nomeado para assumir as funções de Comandante da Força Naval da União Europeia, no Quartel-General Embarcado (FHQ), no oceano Índico, o Capitão-de-Mar-e-Guerra [nome] esteve embarcado na fragata do Reino de [nome], que se constituiu como navio-almirante da Task Force 465, no período de comando nacional da Força. O Comandante [nome] assumiu desde a sua designação para o cargo a iniciativa plena, através duma liderança dinâmica e coesiva.
 
 Durante a execução da missão, demonstrou um robusto conhecimento e experiência de operações marítimas, identificando problemas e promovendo a sua solução atempada com excecional iniciativa e ponderação. No exercício das suas funções, demonstrou possuir qualidades e virtudes pessoais e profissionais exemplares para trabalhar num ambiente multinacional, considerando cuidadosamente e valorizando a diversidade, a experiência acumulada e os antecedentes profissionais e culturais dos membros do Estado-Maior.
 
-Face ao exposto, e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao 23586 CMG Rui Miguel Marcelo Correia.
+Face ao exposto, e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao [número] CMG [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

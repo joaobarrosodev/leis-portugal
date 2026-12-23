@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3282014:por
 title: Portaria n.º 635/2012
 short_title: null
-summary: Abate nos quadros permanentes do QP 1SAR MAT 13858403, José António Ramos Rosa
+summary: Abate nos quadros permanentes do QP 1SAR MAT [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 635/2012
 
-Por portaria de 18 de outubro de 2012, do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2767/2012](https://diariodarepublica.pt/dr/detalhe/despacho/2767-2012-3597349) de 08 de fevereiro de 2012, de S. Ex.ª o GEN CEME, inserto no DR 2.ª série n.º 41, de 27 de fevereiro de 2012, é abatido aos Quadros Permanentes, o 1SAR MAT, NIM 13858403, José António Ramos Rosa, nos termos do artigo 4.º do [Decreto-Lei n.º 173/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-1991-611318), de 11 de maio, que a partir de 01 de outubro de 2012, ingressou no Quadro Permanente, da Guarda Nacional Republicana.
+Por portaria de 18 de outubro de 2012, do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2767/2012](https://diariodarepublica.pt/dr/detalhe/despacho/2767-2012-3597349) de 08 de fevereiro de 2012, de S. Ex.ª o GEN CEME, inserto no DR 2.ª série n.º 41, de 27 de fevereiro de 2012, é abatido aos Quadros Permanentes, o 1SAR MAT, NIM [número], [nome], nos termos do artigo 4.º do [Decreto-Lei n.º 173/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-1991-611318), de 11 de maio, que a partir de 01 de outubro de 2012, ingressou no Quadro Permanente, da Guarda Nacional Republicana.
 
 23 de outubro de 2012. - O Chefe da Repartição, José Domingos Sardinha Dias, COR ART.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais NAV:
 
 Tenente-coronel:
 
-MAJ NAV ADCN 039505-G, Tito Raposo Escobar de Magalhães, JHQL.
+MAJ NAV ADCN [número], [nome], JHQL.
 
-MAJ NAV ADCN 035205-F, Mário José Pola Santos, EMGFA.
+MAJ NAV ADCN [número], [nome], EMGFA.
 
-MAJ NAV Q 037797-L, Jorge Manuel Ferreira Pimenta, BA 1.
+MAJ NAV Q [número], [nome], BA 1.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV 037796-B, Arménio Fernandes de Sá, verificada em 23 de Setembro de 2005.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV [número], [nome], verificada em 23 de Setembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 23 de Setembro de 2005.
 

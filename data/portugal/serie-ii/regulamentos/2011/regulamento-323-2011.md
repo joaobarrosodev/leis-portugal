@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2230941:por
 title: Regulamento n.º 323/2011
 short_title: null
-summary: Publique-se o Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. José Timoteo Montalvão
-  Machado (ESEDJTMM) - Chaves
+summary: Publique-se o Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM)
+  - Chaves
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ validation:
 
 # Regulamento n.º 323/2011
 
-Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. [nome]
 
 Face ao disposto no artigo 29.º-A do [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490) de 31 de Agosto (Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico - ECPDESP), cabe a cada Instituição aprovar os regulamentos necessários à execução do Estatuto designadamente o relativo à prestação de serviço dos docentes, nos termos do artigo 38.º do citado diploma.
 
-Nos termos do artigo 92.º, n.º 1, alínea o) da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, que estabelece o Regime Jurídico das Instituições de Ensino Superior (RJIES) e alínea b), do ponto 2, do artigo 12.º dos Estatutos da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEJTMM), publicadas no Diário da República, 2.ª série, n.º 196, [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604), de 9 de Outubro, é da competência do Presidente do Conselho de Direcção aprovar e fazer cumprir as normas regulamentares do funcionamento da ESEDJTMM.
+Nos termos do artigo 92.º, n.º 1, alínea o) da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, que estabelece o Regime Jurídico das Instituições de Ensino Superior (RJIES) e alínea b), do ponto 2, do artigo 12.º dos Estatutos da Escola Superior de Enfermagem Dr. [nome] (ESEJTMM), publicadas no Diário da República, 2.ª série, n.º 196, [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604), de 9 de Outubro, é da competência do Presidente do Conselho de Direcção aprovar e fazer cumprir as normas regulamentares do funcionamento da ESEDJTMM.
 
 Depois de ouvidos o Conselho Técnico-Científico da Escola e promovida a discussão do presente regulamento, de acordo com o previsto no artigo 110.º, n.º 3, do RJIES, foi aprovado o Regulamento de Prestação de Serviço Docente ESEDJTMM, que se publica em anexo.
 
-Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento de Prestação de Serviço Docente da Escola Superior de Enfermagem Dr. [nome]
 
 Princípios gerais
 
@@ -141,7 +143,7 @@ b) Permitir que os docentes possam, a seu pedido, participar noutras instituiç�
 
 ###### Artigo 2.º — Princípios
 
-1 - O pessoal docente a exercer funções na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEJTMM) goza de liberdade de orientação e de opinião científica na leccionação das matérias, sem prejuízo de se encontrar vinculado ao cumprimento dos programas das unidades curriculares fixados pelo Conselho Técnico-Científico.
+1 - O pessoal docente a exercer funções na Escola Superior de Enfermagem Dr. [nome] (ESEJTMM) goza de liberdade de orientação e de opinião científica na leccionação das matérias, sem prejuízo de se encontrar vinculado ao cumprimento dos programas das unidades curriculares fixados pelo Conselho Técnico-Científico.
 
 2 - É garantida aos docentes a propriedade intelectual dos materiais pedagógicos produzidos no exercício das suas funções, sem prejuízo das utilizações lícitas dos mesmos, designadamente, a sua livre utilização, sem quaisquer ónus, no processo de ensino pelas, e o respeito pelas normas de partilha e livre disponibilização de recursos pedagógicos que a ESEJTMM decida subscrever e, nos direitos de propriedade industrial gerados no exercício das suas funções, a aplicação do regime definido no artigo 59.º do Estatuto de Carreira de Investigação Científica (ECIC) aprovado pelo [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996) de 20 de Abril.
 

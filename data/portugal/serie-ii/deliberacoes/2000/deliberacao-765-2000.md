@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 765/2000
 
-Deliberação n.º 765/2000. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da subdelegação de competências que me foi conferida pelo despacho de 26 de Maio de 2000 do administrador-delegado do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, subdelego na chefe de secção Zuilda Maria Cordeiro Avelino Fernandes, actualmente no exercício de funções de chefe de repartição de pessoal, em regime de substituição, a competência para a prática dos seguintes actos:
+Deliberação n.º 765/2000. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da subdelegação de competências que me foi conferida pelo despacho de 26 de Maio de 2000 do administrador-delegado do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, subdelego na chefe de secção [nome], actualmente no exercício de funções de chefe de repartição de pessoal, em regime de substituição, a competência para a prática dos seguintes actos:
 
 1.1 - Autorizar o abono do vencimento de exercício perdido, nos termos do n.º 6 do artigo 29.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr
 
 A requerente exerce funções de juíza de paz desde 18/03/2004. O serviço prestado pela requerente no último quinquénio, no Julgado de Paz de Sintra, foi objeto de recente avaliação, tendo sido reconhecida a sua aptidão para o exercício das funções de juíza de paz ([Deliberação n.º 9/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/9-2021-152945102)).
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª Maria Gabriela Gonçalves da Cunha como juíza de paz no Julgado de Paz de Sintra com efeitos reportados a 18/03/2021.
+Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª [nome] como juíza de paz no Julgado de Paz de Sintra com efeitos reportados a 18/03/2021.
 
 Sem necessidade de nova posse.
 

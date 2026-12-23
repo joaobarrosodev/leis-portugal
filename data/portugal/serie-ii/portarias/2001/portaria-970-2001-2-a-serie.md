@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Portaria n.º 970/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada condecorar com a medalha da cruz naval de 4.ª classe, nos termos do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, os civis seguintes:
 
-17901778, piloto-mor António Manuel Matos Lopes.
+[número], piloto-mor [nome].
 
-17901172, piloto-geral José Alves Capelos.
+[número], piloto-geral [nome].
 
-17900865, piloto de 1.ª classe Alfredo do Nascimento Martins.
+[número], piloto de 1.ª classe [nome].
 
-33014372, piloto de 2.ª classe Hermínio Mário André.
+[número], piloto de 2.ª classe [nome].
 
 14 de Maio de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

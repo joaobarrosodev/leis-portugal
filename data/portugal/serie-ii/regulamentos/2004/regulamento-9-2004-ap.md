@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ b) Memória descritiva e justificativa esclarecendo devidamente a pretensão, fa
 
 c) Fotocópia não certificada de plantas de localização a extrair das cartas do PMOT aplicável;
 
-d) Fotocópia não certificada de extracto da planta da RAN e da REN, no caso de o imóvel se encontrar localizado, total ou parcialmente, em área exterior ao perímetro urbano;
+d) Fotocópia não certificada de extracto da planta da [nome], no caso de o imóvel se encontrar localizado, total ou parcialmente, em área exterior ao perímetro urbano;
 
 e) Peças desenhadas que caracterize graficamente a obra, designadamente a relação da obra pretendida com as restantes construções existente no lote ou parcela de terreno;
 

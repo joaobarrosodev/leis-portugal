@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV ADCN 048177-H, António José de Carvalho Roque, JHQL.
+MAJ PILAV ADCN [número], [nome], JHQL.
 
-MAJ PILAV Q 062314-J, Carlos Manuel Gomes de Oliveira, AFA.
+MAJ PILAV Q [número], [nome], AFA.
 
-O oficial militar mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV 039516-B, Luís António Flôr Ruivo, verificada em 9 de Fevereiro de 2005.
+O oficial militar mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV [número], [nome], verificada em 9 de Fevereiro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Fevereiro de 2005.
 

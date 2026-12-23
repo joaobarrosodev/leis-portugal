@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 # Portaria n.º 740-DM/2012
 
-A Igreja e Convento de Santa Cruz, da ordem de Santo Agostinho, foram fundados no início do século XVI por iniciativa de D. Margarida de Jesus, madre do mosteiro de religiosas agostinhas de Santa Mónica de Évora, sob mecenato de D. Teodósio II, Duque de Bragança. A obra foi iniciada no segundo quartel de Quinhentos, estando o edifício conventual capaz de receber a comunidade de religiosas em 1530.
+A Igreja e Convento de Santa Cruz, da ordem de Santo Agostinho, foram fundados no início do século XVI por iniciativa de [nome], madre do mosteiro de religiosas agostinhas de Santa Mónica de Évora, sob mecenato de [nome], Duque de Bragança. A obra foi iniciada no segundo quartel de Quinhentos, estando o edifício conventual capaz de receber a comunidade de religiosas em 1530.
 
-O conjunto é composto pela igreja e pelo edifício conventual, desenvolvido em torno do claustro de dois pisos. O templo, de dimensões modestas, é uma obra quinhentista de linhas depuradas e eruditas, evocando o gosto clássico de raiz tratadística que despontou durante o reinado de D. João III. No interior, de nave única, destacam-se os painéis de azulejos seiscentistas azuis e brancos e o retábulo-mor, de talha dourada e policromada, com embasamento em mármore da região. A zona dos dormitórios contígua ao templo é mais tardia, tendo sido edificado em meados do século XVII, e sofrendo ainda alterações posteriores.
+O conjunto é composto pela igreja e pelo edifício conventual, desenvolvido em torno do claustro de dois pisos. O templo, de dimensões modestas, é uma obra quinhentista de linhas depuradas e eruditas, evocando o gosto clássico de raiz tratadística que despontou durante o reinado de [nome]. No interior, de nave única, destacam-se os painéis de azulejos seiscentistas azuis e brancos e o retábulo-mor, de talha dourada e policromada, com embasamento em mármore da região. A zona dos dormitórios contígua ao templo é mais tardia, tendo sido edificado em meados do século XVII, e sofrendo ainda alterações posteriores.
 
 Apesar do alargamento da cerca nas centúrias que se seguiram à sua edificação, o complexo da Igreja e Convento de Santa Cruz demonstra uma perfeita integração urbanística no traçado do centro histórico da vila ducal.
 

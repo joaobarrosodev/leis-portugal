@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ O presente regulamento enquadra-se ao abrigo do n.º 7 do artigo 112.º e artigo
 
 ###### Artigo 2.º — Casas Mortuárias
 
-A Freguesia de Aljustrel é proprietária de duas Casas Mortuárias situadas nas localidades de Aljustrel e Corte Vicente Anes.
+A Freguesia de Aljustrel é proprietária de duas Casas Mortuárias situadas nas localidades de [nome].
 
 ###### Artigo 3.º — Objeto
 

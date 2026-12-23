@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:899911259:por
 title: Deliberação (extrato) n.º 1615/2024
 short_title: null
-summary: Nomeação do licenciado João Carlos Trindade Magéssi como coordenador do Núcleo de Administração, Vendas e Pré-Contencioso.
+summary: Nomeação do licenciado [nome] como coordenador do Núcleo de Administração, Vendas e Pré-Contencioso.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,31 +96,13 @@ validation:
 
 # Deliberação (extrato) n.º 1615/2024
 
-Após cumpridas todas as formalidades legais inerentes ao procedimento concursal de recrutamento e seleção para o provimento do cargo de direção intermédia de 2.º grau, correspondente a Coordenador da Secção de Processo Executivo de Bragança constante do [Aviso n.º 10891/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10891-2022-184054387) publicado no Diário da República n.º 103, 2.ª série, de 27 de maio, o Conselho Diretivo do IGFSS, I. P., em reunião ordinária de 28 de novembro de 2024, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, bem como do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de agosto, na atual redação, deliberou nomear no cargo de Coordenador do Núcleo de Administração, Vendas e Pré-Contencioso, integrado na Direção de Gestão de Imóveis-Sul do Departamento do Património Imobiliário, em comissão de serviço, pelo período de três anos, o licenciado João Carlos Trindade Magéssi cuja nota curricular abaixo se publica.
+Após cumpridas todas as formalidades legais inerentes ao procedimento concursal de recrutamento e seleção para o provimento do cargo de direção intermédia de 2.º grau, correspondente a Coordenador da Secção de Processo Executivo de Bragança constante do [Aviso n.º 10891/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10891-2022-184054387) publicado no Diário da República n.º 103, 2.ª série, de 27 de maio, o Conselho Diretivo do IGFSS, I. P., em reunião ordinária de 28 de novembro de 2024, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, bem como do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de agosto, na atual redação, deliberou nomear no cargo de Coordenador do Núcleo de Administração, Vendas e Pré-Contencioso, integrado na Direção de Gestão de Imóveis-Sul do Departamento do Património Imobiliário, em comissão de serviço, pelo período de três anos, o licenciado [nome] cuja nota curricular abaixo se publica.
 
 A presente deliberação produz efeitos a 2 de dezembro de 2024.
 
 Nota curricular
 
-João Carlos Trindade Magéssi, Licenciado em Informática de Gestão pela Universidade Lusófona em Lisboa.
-
-Concluiu o curso FORGEP - Programa de Formação em Gestão Pública em dezembro de 2016.
-
-Admitido no Instituto de Gestão Financeira da Segurança Social em setembro de 2001.
-
-De setembro de 2001 a outubro de 2008 desempenhou funções como técnico especializado no Departamento de Gestão da Dívida na Secção de Processo de Castelo Branco e de Secção de Processo de Lisboa.
-
-De novembro de 2008 a janeiro de 2010 desempenhou funções como técnico superior no Departamento de Gestão da Dívida - Secção de Processo de Lisboa II.
-
-De janeiro de 2010 a dezembro de 2012 desempenhou funções como Técnico Superior no Núcleo de Titularização e Monitorização do Departamento de Gestão da Dívida.
-
-De janeiro de 2013 a dezembro de 2015 exerceu funções como Técnico Superior na Presidência do Conselho de Ministros - Agência para a Modernização Administrativa.
-
-De janeiro de 2016 a 13 de janeiro de 2020 exerceu funções como Coordenador no Instituto de Gestão Financeira da Segurança Social - Departamento de Gestão da Dívida na Secção de Processo 100 e Lisboa I.
-
-Desde 14 de janeiro de 2020 exerce funções como Coordenador no Instituto de Gestão Financeira da Segurança Social, I. P. - Departamento de Património Imobiliário - Direção de Gestão de Imóveis Sul.
-
-Participou em várias ações de formação, nomeadamente, Sistema de Execuções Fiscais, Iniciação ao notariado privativo e registo predial, O regime Jurídico da Penhora e Venda de Bens em Processo de Execução Fiscal, Inovação e Criatividade, Formulação e Monitorização da Estratégia, POWER BI - Elaboração de Dashboards - E-learning Auditoria Interna, Automação De Processos Robóticos (RPA), Prática Notarial e Registral, Estratégia de Inteligência Artificial na Administração Pública.
+[…]
 
 4 de dezembro de 2024. - A Diretora da Direção de Recursos Humanos, Cidália Pereira.
 

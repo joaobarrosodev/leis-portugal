@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Por deliberação do Conselho de Administração deste Hospital de 12.03.2009, a
 
 Enfermeiros Graduados:
 
-Maria Dulce de Campos Vicente - 1 hora;
+[nome] - 1 hora;
 
-Mariana Alexandra da Silva Leonor Messias - 1 hora;
+[nome] - 1 hora;
 
 Enfermeiros:
 
-Andreina Gonçalves Tavares - 1 hora;
+[nome] - 1 hora;
 
-Joana Margarida da Silva Jacinto - 1 hora.
+[nome] - 1 hora.
 
-29 de Outubro de 2009. - A Técnica Superior, Maria Noémia R. S. Santos.
+29 de Outubro de 2009. - A Técnica Superior, [nome].
 
 202544731

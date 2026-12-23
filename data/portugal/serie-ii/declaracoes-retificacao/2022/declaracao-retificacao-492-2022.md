@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Ao abrigo do disposto no n.º 2 do artigo 12.º do Regulamento de Publicação d
 
 Onde se lê:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como técnico especialista do meu Gabinete, para exercer funções na área da sua especialidade, o licenciado Luís Miguel da Rocha Silvestre, com efeitos a 30 de março de 2022.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como técnico especialista do meu Gabinete, para exercer funções na área da sua especialidade, o licenciado [nome], com efeitos a 30 de março de 2022.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como técnico especialista do meu Gabinete, para exercer funções na área da sua especialidade, Luís Miguel da Rocha Silvestre, com efeitos a 30 de março de 2022.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como técnico especialista do meu Gabinete, para exercer funções na área da sua especialidade, [nome], com efeitos a 30 de março de 2022.»
 
 No Anexo onde se lê:
 

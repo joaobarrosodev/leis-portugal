@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Por portaria de 3 de Outubro de 2011 de SExa o Chefe do Estado-Maior do Exército, após Despacho de 3 de Outubro de 2011 de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente do Serviço de Administração Militar no posto de Alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 09659304, Tiago Emanuel Roxo Moreno - 14,53
+Aspirante [número], [nome] - 14,53
 
-Aspirante 03517806, Miguel Fitas Ferreira - 14,12
+Aspirante [número], [nome] - 14,12
 
-Aspirante 07179505, Pedro Daniel Ferreira Da Silva - 13,92
+Aspirante [número], [nome] - 13,92
 
-Aspirante 10273406, Pedro Filipe Rosa Pires - 13,91
+Aspirante [número], [nome] - 13,91
 
-Aspirante 04088305, Sílvia Alejandra Moreira Da Torre - 13,78
+Aspirante [número], [nome] - 13,78
 
-Aspirante 18214604, Ema Aurora Nobre Monteiro Saraiva Gonçalves - 13,76
+Aspirante [número], [nome] - 13,76
 
-Aspirante 14090901, Rui Pedro Das Neves Dias - 13,66
+Aspirante [número], [nome] - 13,66
 
-Aspirante 04082206, Margarida Ana Maçães Da Silva - 13,49
+Aspirante [número], [nome] Da [nome] - 13,49
 
-Aspirante 18784605, André Filipe Loureiro Rodrigues - 13,34
+Aspirante [número], [nome] - 13,34
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

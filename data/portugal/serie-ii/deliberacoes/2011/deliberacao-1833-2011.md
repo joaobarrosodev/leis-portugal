@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1898340:por
 title: Deliberação n.º 1833/2011
 short_title: null
-summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com a licenciada Paula Maria Nunes Alves
-  Castanheira Costa na categoria de assistente da carreira técnica superior de saúde, ramo de farmácia
+summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com a licenciada [nome] na categoria de
+  assistente da carreira técnica superior de saúde, ramo de farmácia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 17 de Maio de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente, da carreira dos Técnicos Superiores de Saúde/Ramo Farmácia, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Paula Maria Nunes Alves Castanheira Costa, na categoria de Assistente da carreira dos Técnicos Superiores de Saúde/Ramo Farmácia, do mapa de pessoal da ARSC,IP - ACES Pinhal Interior Norte I, com a remuneração mensal de 1623,21 (euro) correspondente ao Escalão 1 - Índice 120, com efeitos a 1 de Junho de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente, da carreira dos Técnicos Superiores de Saúde/Ramo Farmácia, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Assistente da carreira dos Técnicos Superiores de Saúde/Ramo Farmácia, do mapa de pessoal da ARSC,IP - ACES Pinhal Interior Norte I, com a remuneração mensal de 1623,21 (euro) correspondente ao Escalão 1 - Índice 120, com efeitos a 1 de Junho de 2011.
 
 30 de Maio de 2011. - O Presidente do Conselho de Directivo, Dr. João Pedro Pimentel.
 

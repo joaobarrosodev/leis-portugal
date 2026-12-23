@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2582879:por
 title: Deliberação n.º 3205/2008
 short_title: null
-summary: Acumulação de funções de Joel David Valente Guerreiro, especialista de informática
+summary: Acumulação de funções de [nome], especialista de informática
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 3205/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 22/10/2008, Joel David Valente Guerreiro, Especialista de Informática, do quadro de pessoal do Ex-Hospital do Barlavento Algarvio, foi autorizada a exercer funções, na Universidade do Algarve e no Instituto Superior Manuel Teixeira Gomes, em regime de acumulação de funções, com horário de trabalho de 7 horas semanais, ao abrigo dos artigos 31.º e 32.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07/12, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento [nome], de 22/10/2008, [nome], Especialista de Informática, do quadro de pessoal do Ex-Hospital do [nome], foi autorizada a exercer funções, na Universidade do Algarve e no Instituto Superior Manuel Teixeira Gomes, em regime de acumulação de funções, com horário de trabalho de 7 horas semanais, ao abrigo dos artigos 31.º e 32.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07/12, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

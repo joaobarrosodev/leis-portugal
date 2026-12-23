@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743674:por
 title: Deliberação n.º 615/2008
 short_title: null
-summary: Mobilidade definitiva da assistente graduada Maria da Luz Nogueira Ferreira Fernandes
+summary: Mobilidade definitiva da assistente graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 10-01-08, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Maria da Luz Nogueira Ferreira Fernandes, Assistente Graduada de Clínica Geral do quadro de pessoal da Sub-Região de Saúde de Viseu -Centro de Saúde de Mortágua - autorizada a mobilidade definitiva, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Cantanhede, em lugar deixado vago por aposentação de Bernardino Correia Gonçalves, com efeitos a 01FEV2008. (Não carece de fiscalização prévia do TC)
+[nome], Assistente Graduada de Clínica Geral do quadro de pessoal da Sub-Região de Saúde de Viseu -Centro de Saúde de Mortágua - autorizada a mobilidade definitiva, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Cantanhede, em lugar deixado vago por aposentação de [nome], com efeitos a 01FEV2008. (Não carece de fiscalização prévia do TC)
 
 29 de Janeiro de 2008. - O Presidente do Conselho Directivo, João Pedro Pimentel.

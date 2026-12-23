@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de março de 2026 - Delegação de competências do Conselho de Gestão na Diretora do Museu da Ciência da Universidade de Coimbra
 
-Ao abrigo do disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 14.º e no artigo 53.º dos Estatutos da Universidade de Coimbra (UC), na redação conferida pelo [Despacho Normativo n.º 2/2026](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2026-1047219765), de 12 de fevereiro, o Conselho de Gestão delega, com possibilidade de subdelegação, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, na Diretora do Museu da Ciência da Universidade de Coimbra, Dra. Catarina Schreck Carmo dos Reis, no que ao âmbito da unidade diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Ao abrigo do disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 14.º e no artigo 53.º dos Estatutos da Universidade de Coimbra (UC), na redação conferida pelo [Despacho Normativo n.º 2/2026](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2026-1047219765), de 12 de fevereiro, o Conselho de Gestão delega, com possibilidade de subdelegação, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, na Diretora do Museu da Ciência da Universidade de Coimbra, Dra. [nome], no que ao âmbito da unidade diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 

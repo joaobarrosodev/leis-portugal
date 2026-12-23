@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -124,15 +126,15 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º O Conselho Cinegético Municipal de Arraiolos é constituído pelos seguintes vogais:
 
-Representantes dos caçadores - Josué Gregório Martins Freixa Manuel Maria Goulão Santos.
+Representantes dos caçadores - [nome].
 
-Representantes dos agricultores - António Mira Duarte Silva João Jerónimo Baionetas Chotas.
+Representantes dos agricultores - [nome].
 
-Representante das associações de defesa do ambiente - Henrique Manuel Ferreira Velez.
+Representante das associações de defesa do ambiente - [nome].
 
-Autarca de freguesia - Caetano António Fanico Alfaiate.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - Viriato Pascoal Lopes Alves.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1043/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1043-2009-2325589), publicado em 2009-10-22.
 

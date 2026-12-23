@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3612299:por
 title: Declaração de Rectificação n.º 633/2009
 short_title: null
-summary: Rectificação do nome Maria José Rodrigues Ferreira Leite Guerra
+summary: Rectificação do nome [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 633/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 5968/2009, publicado no Diário da República, 2.ª Série n.º 36 de 20 de Fevereiro de 2009, p. 7223, solicita-se que onde se lê «Maria José Rodrigues Ferreira Leite» deve ler-se «Maria José Rodrigues Ferreira Leite Guerra».
+Por ter saído com inexactidão o despacho (extracto) n.º 5968/2009, publicado no Diário da República, 2.ª Série n.º 36 de 20 de Fevereiro de 2009, p. 7223, solicita-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 20 de Fevereiro de 2009. - O Secretário, Luís Waldyr Menezes Barbosa Vicente.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,63 +112,63 @@ Tenente:
 
 RHL-OFI:
 
-ALF RHL-OFI 136382 E, Mónica Sofia Cruz Fonseca, DP-HFAR
+ALF RHL-OFI [número] E, [nome], DP-HFAR
 
-ALF RHL-OFI 136390 F, Sónia Patrícia Moreira Fernandes, BA6
+ALF RHL-OFI [número] F, [nome], BA6
 
-ALF RHL-OFI 133002 A, Ricardo Botelho Correia, DAT
+ALF RHL-OFI [número] A, [nome], DAT
 
-ALF RHL-OFI 133005 F, Tiago Miguel Rodrigues Martins, CRFA
+ALF RHL-OFI [número] F, [nome], CRFA
 
-ALF RHL-OFI 135573 C, Lígia Maria Bizarro Fernandes, GVCEMFA
+ALF RHL-OFI [número] C, [nome], GVCEMFA
 
-ALF RHL-OFI 136394 J, Eduardo Luís Pereira Tavares, CRFA
+ALF RHL-OFI [número] J, [nome], CRFA
 
-ALF RHL-OFI 135897 K, Ivan Emanuel Lopes dos Santos, CRFA
+ALF RHL-OFI [número] K, [nome], CRFA
 
-ALF RHL-OFI 133019 F, José do Carmo Cândido de Brito, CFMTFA
+ALF RHL-OFI [número] F, [nome], CFMTFA
 
 TOPS:
 
-ALF TOPS 133011 L, Pedro Filipe da Silva Morais, CA
+ALF TOPS [número] L, [nome], CA
 
-ALF TOPS 134062 L, Mário Jorge Ferraz da Cunha, AM1
+ALF TOPS [número] L, [nome], AM1
 
-ALF TOPS 136399 K, Bruno Gomes Romão Lavado Brotas, BA6
+ALF TOPS [número] K, [nome], BA6
 
-ALF TOPS 133016 A, Bruno Miguel Monteiro Moita, AT1
+ALF TOPS [número] A, [nome], AT1
 
-ALF TOPS 136401 E, Pedro Filipe Quental Nunes Caetano, CA
+ALF TOPS [número] E, [nome], CA
 
-ALF TOPS 134459 F, Patrícia Cristina Esteves Fernandes, CZAA
+ALF TOPS [número] F, [nome], CZAA
 
-ALF TOPS 133015 C, Joel Filipe da Cunha Gonçalves, BA1
+ALF TOPS [número] C, [nome], BA1
 
-ALF TOPS 133014 E, Ana Catarina Santos Silva, CFMTFA
+ALF TOPS [número] E, [nome], CFMTFA
 
 TMMA:
 
-ALF TMMA 133009 J, Duarte Maia Correia, BA5
+ALF TMMA [número] J, [nome], BA5
 
 TMMT:
 
-ALF TMMT 136383 C, Cristiano Henrique Lobo de Freitas, CFMTFA
+ALF TMMT [número] C, [nome], CFMTFA
 
 TMMEL:
 
-ALF TMMEL 136381 G, Pedro Miguel Coimbra Peixoto Amorim, BA6
+ALF TMMEL [número] G, [nome], BA6
 
-ALF TMMEL 136396 E, Nuno Filipe Teixeira Ramos, AM1
+ALF TMMEL [número] E, [nome], AM1
 
-ALF TMMEL 136397 C, Óscar Fernando Lopes Franco, DGMFA
+ALF TMMEL [número] C, [nome], DGMFA
 
 TMAEQ:
 
-ALF TMAEQ 133006 D, Miguel Alexandre Mendes Sobreira, BA11
+ALF TMAEQ [número] D, [nome], BA11
 
-ALF TMAEQ 136398 A, Cláudia de Vasconcelos Freitas, DMSA
+ALF TMAEQ [número] A, [nome], DMSA
 
-ALF TMAEQ 133007 B, Vítor Bruno da Costa Pereira, BA11
+ALF TMAEQ [número] B, [nome], BA11
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções técnicas e de apoio em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -176,6 +178,6 @@ ALF TMAEQ 133007 B, Vítor Bruno da Costa Pereira, BA11
 
 5 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-20 de dezembro de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+20 de dezembro de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207486972

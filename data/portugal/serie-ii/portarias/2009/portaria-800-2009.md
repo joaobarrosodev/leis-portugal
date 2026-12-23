@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3188695:por
 title: Portaria n.º 800/2009
 short_title: null
-summary: Concessão de medalha defesa nacional ao cabo CCT Leontino José Alves dos Santos Grilo
+summary: Concessão de medalha defesa nacional ao cabo CCT [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 800/2009
 
-Louvo o 302279, cabo CCT Leontino Alves Grilo, pela forma exemplar, extraordinariamente competente e dedicada como, durante mais de seis anos, exerceu funções de operador de comunicações no Centro de Mensagens do Ministério da Defesa Nacional.
+Louvo o [número], cabo CCT [nome], pela forma exemplar, extraordinariamente competente e dedicada como, durante mais de seis anos, exerceu funções de operador de comunicações no Centro de Mensagens do Ministério da Defesa Nacional.
 
-Militar dotado de elevado espírito de cooperação, competência profissional e aprumo militar, o cabo Grilo demonstrou, em todas as circunstâncias, uma grande disponibilidade e vontade para bem servir, com elevado profissionalismo, sentido de responsabilidade e espírito de equipa.
+Militar dotado de elevado espírito de cooperação, competência profissional e aprumo militar, o cabo [nome] demonstrou, em todas as circunstâncias, uma grande disponibilidade e vontade para bem servir, com elevado profissionalismo, sentido de responsabilidade e espírito de equipa.
 
-As qualidades técnico-profissionais e humanas evidenciadas pelo cabo Grilo tornaram-no um elemento chave na actividade do Centro de Mensagens, pautando a sua conduta por uma grande honestidade e lealdade, granjeando a estima e consideração de todos os que com ele privaram. Constitui-se como um excelente exemplo e contribuiu, como resultado da sua acção, de forma muito positiva para o bom funcionamento do serviço.
+As qualidades técnico-profissionais e humanas evidenciadas pelo cabo [nome] tornaram-no um elemento chave na actividade do Centro de Mensagens, pautando a sua conduta por uma grande honestidade e lealdade, granjeando a estima e consideração de todos os que com ele privaram. Constitui-se como um excelente exemplo e contribuiu, como resultado da sua acção, de forma muito positiva para o bom funcionamento do serviço.
 
-Tendo cessado as suas funções impõe-se pois, como elementar dever de justiça, que exprima o meu público reconhecimento pelas qualidades evidenciadas pelo cabo Grilo, porquanto dedicou todo o seu empenho e dedicação em benefício do serviço, tendo-se revelado um militar íntegro, discreto e diligente, qualidades que se reflectiram na execução rigorosa e consistente das tarefas que lhe foram atribuídas no Centro de Mensagens do Ministério da Defesa Nacional.
+Tendo cessado as suas funções impõe-se pois, como elementar dever de justiça, que exprima o meu público reconhecimento pelas qualidades evidenciadas pelo cabo [nome], porquanto dedicou todo o seu empenho e dedicação em benefício do serviço, tendo-se revelado um militar íntegro, discreto e diligente, qualidades que se reflectiram na execução rigorosa e consistente das tarefas que lhe foram atribuídas no Centro de Mensagens do Ministério da Defesa Nacional.
 
-Atento quanto precede, considero que as relevantes qualidades pessoais, militares, a elevada competência técnico-profissional e o extraordinário desempenho do 302279, cabo CCT Leontino José Alves dos Santos Grilo, contribuíram de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e consequentemente do Ministério da Defesa Nacional.
+Atento quanto precede, considero que as relevantes qualidades pessoais, militares, a elevada competência técnico-profissional e o extraordinário desempenho do [número], cabo CCT [nome], contribuíram de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e consequentemente do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao 302279, cabo CCT Leontino José Alves dos Santos Grilo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao [número], cabo CCT [nome].
 
 30 de Julho de 2009. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

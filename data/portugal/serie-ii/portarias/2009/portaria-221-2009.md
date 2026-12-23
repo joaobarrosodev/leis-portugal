@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,29 +102,29 @@ Quadro de Oficiais ENGEL:
 
 Coronel:
 
-TCOR ENGEL ADCN 064582-G, Diogo Nuno Trigueiros Garcia de Lemos Martel - DGIE.
+TCOR ENGEL ADCN [número], [nome] - DGIE.
 
-TCOR ENGEL ADCN 064531-B, Joaquim Pires Martins - DGAED.
+TCOR ENGEL ADCN [número], [nome] - DGAED.
 
-TCOR ENGEL ADCN 064532-L, Vítor Manuel Santana Maia Pita - IGDN.
+TCOR ENGEL ADCN [número], [nome] - IGDN.
 
-TCOR ENGEL ADCN 071772-L, José Fernando de Oliveira Henriques - DGAED.
+TCOR ENGEL ADCN [número], [nome] - DGAED.
 
-TCOR ENGEL ADCN 070956-F, Deodato dos Santos Azevedo Cardoso - OGMA, S. A.
+TCOR ENGEL ADCN [número], [nome] - OGMA, S. A.
 
-TCOR ENGEL ADCN 071769-L, José Luís Morgado Pereira - DGIE.
+TCOR ENGEL ADCN [número], [nome] - DGIE.
 
-TCOR ENGEL ADCN 071770-D, Sérgio Manuel de Carvalho Jacob - NCSA.
+TCOR ENGEL ADCN [número], [nome] - NCSA.
 
-TCOR ENGEL ADCN 029398-K, José Manuel dos Santos Vicêncio - IASFA.
+TCOR ENGEL ADCN [número], [nome] - IASFA.
 
-TCOR ENGEL ADCN 076431-A, Sérgio Nolasco Bastos da Cruz Martins - IESM.
+TCOR ENGEL ADCN [número], [nome] - IESM.
 
-TCOR ENGEL ADCN 076432-K, João Bernardes Mira - NAPMA.
+TCOR ENGEL ADCN [número], [nome] - NAPMA.
 
-TCOR ENGEL Q 076429-K, José Celestino Vicente Barroso - EMFA.
+TCOR ENGEL Q [número], [nome] - EMFA.
 
-Os primeiros 10 oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o décimo primeiro oficial ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL 062288-F, Hélio Soares Fernandes, verificada em 01AGO08.
+Os primeiros 10 oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o décimo primeiro oficial ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL [número], [nome], verificada em 01AGO08.
 
 Contam a antiguidade e os efeitos administrativos desde 01AGO08.
 

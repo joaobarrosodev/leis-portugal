@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 904/2024/2
 
-Declaração de retificação do aviso de abertura de procedimento concursal comum da Freguesiade Gandra para o preenchimento de dois postos de trabalho presentes no mapa de pessoal da Freguesia de Gandra em regime de contrato de trabalho em funções públicas por tempo indeterminado.
+Declaração de retificação do aviso de abertura de procedimento concursal comum da [nome] para o preenchimento de dois postos de trabalho presentes no mapa de pessoal da Freguesia de Gandra em regime de contrato de trabalho em funções públicas por tempo indeterminado.
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 202, de 17 de outubro de 2024, o Aviso n.º 23084/2024/2, relativo à abertura de procedimento concursal comum para recrutamento na mobilidade de vínculo de emprego público por tempo indeterminado de dois assistentes operacionais, retifica-se o seguinte:
 

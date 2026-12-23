@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1245582:por
 title: Deliberação n.º 1048/2010
 short_title: null
-summary: Delegação de poderes na directora-adjunta de segurança social do Centro Distrital de Lisboa, Maria José Fradique
+summary: Delegação de poderes na directora-adjunta de segurança social do Centro Distrital de Lisboa, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1048/2010
 
-Nos termos do disposto no artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na sua actual redacção, delego na mestre Maria José Martins Mendes Caldeira Fradique, directora adjunta de segurança social do Centro Distrital de Lisboa, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de actuação desse serviço do ISS e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do conselho directivo sobre as matérias, praticar os seguintes actos:
+Nos termos do disposto no artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na sua actual redacção, delego na mestre [nome], directora adjunta de segurança social do Centro Distrital de Lisboa, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de actuação desse serviço do ISS e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do conselho directivo sobre as matérias, praticar os seguintes actos:
 
 1 - Em matéria de gestão em geral e de gestão financeira:
 
@@ -160,6 +162,6 @@ Nos termos do disposto no artigo 35.º, n.º 1 do Código do Procedimento Admini
 
 4 - Mais delibera, ao abrigo do artigo 137.º do Código do Procedimento Administrativo, ratificar todos os actos entretanto praticados pela referida dirigente desde o dia 1 de Abril do ano em curso que se inscrevam no âmbito de aplicação da presente delegação de competências, que é de aplicação imediata.
 
-Data: 28.Abril.2010. - Nome: Edmundo Martinho, cargo: Presidente, Pelo Conselho Directivo.
+Data: 28.Abril.2010. - Nome: [nome], cargo: Presidente, Pelo Conselho Directivo.
 
 203361479

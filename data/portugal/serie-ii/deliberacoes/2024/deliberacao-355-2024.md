@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, 
 
 As matérias dos recursos e meios informáticos e a eficácia e segurança das aplicações informáticas, assumem, nas CCDR, I. P. enquanto balcão único dos pedidos de licenciamento, importância primordial, pelo que importa dotar a mencionada unidade com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Ricardo Carlos Madeira Simões, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Sistemas e Tecnologias de Informação da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, deste instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Sistemas e Tecnologias de Informação da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, deste instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe da Divisão de Sistemas e Tecnologias de Informação da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, cargo de direção intermédia de 2.º grau, depois de ponderado o curriculum e desempenho do Mestre em Ordenamento do Território e Planeamento Ambiental e licenciado em Geografia e Planeamento Regional, Ricardo Carlos Madeira Simões, o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe da Divisão de Sistemas e Tecnologias de Informação da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, cargo de direção intermédia de 2.º grau, depois de ponderado o curriculum e desempenho do Mestre em Ordenamento do Território e Planeamento Ambiental e licenciado em Geografia e Planeamento Regional, [nome], o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
@@ -121,62 +123,6 @@ A nota curricular consta em anexo.
 
 Nota Curricular
 
-1 - Dados pessoais
-
-Nome: Ricardo Carlos Madeira Simões
-
-Data de nascimento: [data]
-
-2 - Habilitações Académicas:
-
-Curso de Mestrado em Ordenamento do Território e Planeamento Ambiental - FCT - UNL
-
-Licenciatura do Curso de Geografia e Planeamento Regional da FCSH-UNL
-
-3 - Formação Profissional especializada de média e longa duração:
-
-2020 Introdução à ISO 27001:2020
-
-2020 15.º Curso Geral de Cibersegurança - numa perspetiva Whole of Society
-
-2018 Curso de Primeiros Socorros
-
-2017 - Cibersegurança no Local de Trabalho (CNCS)
-
-2017 - Competências em Cibersegurança (CNCS)
-
-2015 - Inglês Avançado
-
-2013 - Curso de Gestão Pública na Administração Local (GEPAL)
-
-2010 - INA - Indicadores de Gestão numa Abordagem por Processos
-
-2010 - INA - Gestão da Segurança Informática (ISO 17799 E 27001)
-
-2008 - CAP - Certificado Habilitação Profissional - Formação
-
-2004 - MCSA - Microsoft Certified Systems Administrator - Formação em Windows 2003, Widows XP, NetWorking, Exchange 2003 (120 horas) na Rumos
-
-4 - Atividade profissional:
-
-Desde 1 de abril de 2023 - Especialista de Sistemas e Tecnologias de Informação na CCDR LVT, I. P.;
-
-2011-2022 - Comissão de Serviços como Chefe de Divisão Municipal, na Câmara Municipal da Amadora (CMA), na Divisão de Sistemas e Tecnologias de Informação;
-
-Técnico Superior de Informática/Especialista de informática na DRAOT-LVT e CCDR-LVT, entre junho de 1997 e março de 2011.
-
-2004-2008 - Coordenação do Projeto SIG (Sistema de Informação Geográfica) da CCDR-LVT
-
-5 - Outras participações relevantes:
-
-2022 - Elaboração de Artigo para a Revista IT Insight - rubrica CIO2CIO, que pretende dar a conhecer o papel e a estratégia de um CIO no âmbito da organização;
-
-2021 - Pareceria com a revista IT Security, participação em Mesa-redonda, Entrevista e artigo relativo à Segurança de Informação e Cibersegurança;
-
-2014-2016 - Processo de Implementação da norma 27001:2013 no Município da Amadora, sendo assim o segundo município do país com essa certificação
-
-2017-2019 - CIBERSEGURANÇA/COMPACT - Projeto Cofinanciado pela UE
-
-Responsável pela participação do Município da Amadora no Projeto Cibersegurança COMPACT, que consistiu criar condições em informar monitorizar e sensibilizar os diversos das organizações participantes de 5 países (Alemanha, Bélgica, Itália, Espanha e Portugal) e assim promover proteção da segurança da informação, facultando formação aos utilizadores que lidam com os recursos e informação/dados, redes sociais e todo o tipo de interação, através da INTERNET, correio eletrónico e equipamentos que interagem nestes meios ou “ativos de informações” (telemóveis, computadores, portáteis, dispositivos de armazenamento de dados, entre outros.
+[…]
 
 317415319

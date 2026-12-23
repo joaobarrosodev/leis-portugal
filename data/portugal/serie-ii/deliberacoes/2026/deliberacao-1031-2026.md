@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Na sequência da alteração da composição do Conselho de Administração, dec
 
 Assim, ao abrigo do disposto no n.º 6 do artigo 21.º da Lei-Quadro das Entidades Reguladoras, aprovada pela [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, nos artigos 24.º a 26.º dos Estatutos da Entidade Reguladora dos Serviços de Águas e Resíduos (ERSAR), aprovados pela [Lei n.º 10/2014](https://diariodarepublica.pt/dr/detalhe/lei/10-2014-572143), de 6 de março e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e, em matéria de contratação pública, no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, e sem prejuízo das competências próprias da Presidente do Conselho de Administração previstas no artigo 25.º dos Estatutos da ERSAR, o Conselho de Administração, em sessão ordinária de 19 de agosto de 2026, deliberou proceder à distribuição de pelouros e à delegação de competências nos seguintes termos:
 
-1 - Atribuir à Presidente do Conselho de Administração, Vera Cordeiro Pereira de Sousa Eiró Diniz Vieira, que também usa o nome abreviado de Vera Eiró, a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
+1 - Atribuir à Presidente do Conselho de Administração, Vera Cordeiro Pereira de Sousa Eiró Diniz Vieira, que também usa o nome abreviado de [nome], a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
 
 a) Núcleo de Apoio ao Conselho de Administração (NACA);
 
@@ -187,7 +189,7 @@ cc) Aprovar e supervisionar a execução do plano anual de formação;
 
 dd) Autorizar a realização de despesas, por cada ato, até ao montante de 20 000 EUR, não incluindo o imposto sobre o valor acrescentado (IVA), bem como, dentro do mesmo limite, exercer a competência para a decisão de contratar e as demais competências atribuídas pelo Código dos Contratos Públicos (CCP) ao órgão competente para a decisão de contratar, com exceção das aquisições de serviços de consultoria, estudos e pareceres de montante superior a cinco mil euros (5 000 euros), incluindo o imposto sobre o valor acrescentado (IVA), e da assunção de compromissos plurianuais, matérias cuja decisão permanece no Conselho de Administração.
 
-3 - Atribuir ao Vogal do Conselho de Administração, Miguel Nuno Ramos Nunes, que também usa o nome abreviado de Miguel Nunes, a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
+3 - Atribuir ao Vogal do Conselho de Administração, [nome], que também usa o nome abreviado de [nome], a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
 
 a) Departamento de Sistemas de Águas (DSA);
 
@@ -201,7 +203,7 @@ e) Monitorização da execução orçamental da ERSAR;
 
 f) Gestão do cumprimento dos objetivos da ERSAR.
 
-4 - Delegar no Vogal do Conselho de Administração Miguel Nunes, relativamente aos pelouros, áreas e estruturas orgânicas referidos no número anterior, os poderes necessários para:
+4 - Delegar no Vogal do Conselho de Administração [nome], relativamente aos pelouros, áreas e estruturas orgânicas referidos no número anterior, os poderes necessários para:
 
 a) Coordenar e decidir os respetivos assuntos, com exceção do exercício das competências previstas nas alíneas b), c) e j) do n.º 1 do artigo 24.º dos Estatutos da ERSAR, que permanecem reservadas ao Conselho de Administração;
 
@@ -237,7 +239,7 @@ p) Autorizar a condução de viaturas da ERSAR, bem como a utilização de viatu
 
 q) Autorizar a realização de despesas, por cada ato, até ao montante de 20 000 EUR, não incluindo o imposto sobre o valor acrescentado (IVA), bem como, dentro do mesmo limite, exercer a competência para a decisão de contratar e as demais competências atribuídas pelo Código dos Contratos Públicos (CCP) ao órgão competente para a decisão de contratar, com exceção das aquisições de serviços de consultoria, estudos e pareceres de montante superior a cinco mil euros (5 000 euros), incluindo o imposto sobre o valor acrescentado (IVA), e da assunção de compromissos plurianuais, matérias cuja decisão permanece no Conselho de Administração.
 
-5 - Atribuir ao Vogal do Conselho de Administração, João Pedro Cortez Moraes Rodrigues, que também usa o nome abreviado de João Pedro Rodrigues, a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
+5 - Atribuir ao Vogal do Conselho de Administração, [nome], que também usa o nome abreviado de [nome], a responsabilidade pela gestão, direção e supervisão dos seguintes pelouros, áreas e estruturas orgânicas da ERSAR:
 
 a) Departamento da Qualidade (DQ);
 
@@ -245,7 +247,7 @@ b) Departamento de Sistemas de Resíduos (DSR);
 
 c) Departamento de Gestão de Tecnologias de Informação (DGTI).
 
-6 - Delegar no Vogal do Conselho de Administração João Pedro Rodrigues, relativamente aos pelouros, áreas e estruturas orgânicas referidos no número anterior, os poderes necessários para:
+6 - Delegar no Vogal do Conselho de Administração [nome], relativamente aos pelouros, áreas e estruturas orgânicas referidos no número anterior, os poderes necessários para:
 
 a) Coordenar e decidir os respetivos assuntos, com exceção do exercício das competências previstas nas alíneas b), c) e j) do n.º 1 do artigo 24.º dos Estatutos da ERSAR, que permanecem reservadas ao Conselho de Administração;
 
@@ -291,7 +293,7 @@ u) Coordenar o acompanhamento das situações de incumprimento dos valores param
 
 v) Coordenar a apreciação pela ERSAR da avaliação de risco a que se refere o n.º 3 do artigo 13.º do [Decreto-Lei n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533), de 21 de agosto.
 
-7 - Sem prejuízo das competências em matéria de autorização de despesas e contratação pública delegadas nos termos dos n.os 2 e 4, delegar ainda na Presidente do Conselho de Administração, quanto à área dos recursos humanos, e no Vogal Miguel Nunes, quanto às matérias administrativas e financeiras, cada um no âmbito das matérias compreendidas no respetivo pelouro relativo ao DAFRH, os poderes necessários para:
+7 - Sem prejuízo das competências em matéria de autorização de despesas e contratação pública delegadas nos termos dos n.os 2 e 4, delegar ainda na Presidente do Conselho de Administração, quanto à área dos recursos humanos, e no Vogal [nome], quanto às matérias administrativas e financeiras, cada um no âmbito das matérias compreendidas no respetivo pelouro relativo ao DAFRH, os poderes necessários para:
 
 a) Processar todas as despesas devidamente autorizadas e efetuar o respetivo pagamento;
 
@@ -319,11 +321,11 @@ i) Assegurar o carregamento e a atualização das bases de dados inerentes às a
 
 11 - Em matéria de substituição dos membros do Conselho de Administração:
 
-a) A Presidente do Conselho de Administração indica, para efeitos do disposto no n.º 2 do artigo 25.º dos Estatutos da ERSAR, o Vogal Miguel Nunes para a substituir nas suas faltas e impedimentos e, nas faltas ou impedimentos deste, o Vogal João Pedro Rodrigues;
+a) A Presidente do Conselho de Administração indica, para efeitos do disposto no n.º 2 do artigo 25.º dos Estatutos da ERSAR, o Vogal [nome] para a substituir nas suas faltas e impedimentos e, nas faltas ou impedimentos deste, o Vogal [nome];
 
-b) Nas faltas ou impedimentos do Vogal Miguel Nunes, os poderes neste delegados pelo Conselho de Administração têm-se por delegados na Presidente do Conselho de Administração e, nas faltas ou impedimentos desta, no Vogal João Pedro Rodrigues;
+b) Nas faltas ou impedimentos do Vogal [nome], os poderes neste delegados pelo Conselho de Administração têm-se por delegados na Presidente do Conselho de Administração e, nas faltas ou impedimentos desta, no Vogal [nome];
 
-c) Nas faltas ou impedimentos do Vogal João Pedro Rodrigues, os poderes neste delegados pelo Conselho de Administração têm-se por delegados na Presidente do Conselho de Administração e, nas faltas ou impedimentos desta, no Vogal Miguel Nunes.
+c) Nas faltas ou impedimentos do Vogal [nome], os poderes neste delegados pelo Conselho de Administração têm-se por delegados na Presidente do Conselho de Administração e, nas faltas ou impedimentos desta, no Vogal [nome].
 
 12 - A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados, nos termos dos n.os 3 e 5 do artigo 164.º do Código do Procedimento Administrativo, todos os atos compreendidos no âmbito das competências ora delegadas que tenham sido praticados desde 27 de julho de 2026.
 

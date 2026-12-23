@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 622/2003 - AP. - Por deliberação de 10 de Março de 2003 do conselho de administração da Administração Regional de Saúde do Centro, foram ratificados os CTTC, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, autorizados por despacho de 13 de Janeiro de 2003 do coordenador sub-regional de Saúde, por delegação do presidente do conselho de administração da Administração Regional de Saúde do Centro, respeitantes às auxiliares de apoio e vigilância do Centro de Saúde da Figueira da Foz abaixo indicadas:
 
-Márcia Sofia Marques Machado Marcelino.
+[nome].
 
-Preciosa Ferreira da Cruz.
+[nome].
 
-Sandra Mariana Morais Ladeira Rodrigues.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

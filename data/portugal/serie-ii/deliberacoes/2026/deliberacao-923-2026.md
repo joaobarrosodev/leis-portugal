@@ -4,8 +4,8 @@ id: pt:dre:1156669624:por
 title: Deliberação n.º 923/2026
 short_title: null
 summary: Cessação do exercício, em regime de substituição, do cargo de coordenadora da extinta Área Financeira e Administrativa
-  do igualmente extinto Departamento de Organização e Gestão de Pessoas, pela licenciada Catarina Filipa Silva Martins, cargo
-  de direção intermédia de 2.º grau.
+  do igualmente extinto Departamento de Organização e Gestão de Pessoas, pela licenciada [nome], cargo de direção intermédia
+  de 2.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 923/2026
 
-Considerando o disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o preceituado no artigo 4.º do [Decreto-Lei n.º 39/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2026-1049254411), de 13 de fevereiro, que procede à reestruturação do Instituto de Informática, I. P., o conselho diretivo através da deliberação n.º 16/2026 fez cessar o exercício de funções, em gestão corrente, da licenciada Catarina Filipa Silva Martins no cargo de Coordenadora da extinta Área Financeira e Administrativa do também extinto Departamento de Organização e Gestão de Pessoas, com efeitos a 31 de maio de 2026.
+Considerando o disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o preceituado no artigo 4.º do [Decreto-Lei n.º 39/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2026-1049254411), de 13 de fevereiro, que procede à reestruturação do Instituto de Informática, I. P., o conselho diretivo através da deliberação n.º 16/2026 fez cessar o exercício de funções, em gestão corrente, da licenciada [nome] no cargo de Coordenadora da extinta Área Financeira e Administrativa do também extinto Departamento de Organização e Gestão de Pessoas, com efeitos a 31 de maio de 2026.
 
 Agradece-se o empenho e o profissionalismo demonstrados durante o exercício de funções no cargo cujo exercício agora cessa.
 

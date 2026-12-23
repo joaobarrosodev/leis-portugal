@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,43 +89,43 @@ Por ter sido publicado com inexatidão o Despacho (extrato) n.º 11709/2023, div
 
 Onde se lê:
 
-«Tânia Patrícia dos Reis - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de assistente técnica, com um período experimental de 120 dias, para exercer funções no Instituto Politécnico de Setúbal, com a remuneração de 869,84 (euro), situada na 1.ª posição e no nível 7 da tabela remuneratória única, na sequência de procedimento concursal, com efeitos a 01/09/2023.
+«[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de assistente técnica, com um período experimental de 120 dias, para exercer funções no Instituto Politécnico de Setúbal, com a remuneração de 869,84 (euro), situada na 1.ª posição e no nível 7 da tabela remuneratória única, na sequência de procedimento concursal, com efeitos a 01/09/2023.
 
 O júri do período experimental é o seguinte:
 
-Presidente: João Miguel Lemos Chasqueira Nabais, Professor Adjunto e Subdiretor da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+Presidente: [nome], Professor Adjunto e Subdiretor da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
 Vogais Efetivos:
 
-Raquel Ferreira Pereira, Professora Adjunta e Subdiretora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+[nome], Professora Adjunta e Subdiretora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-Sónia Alexandra Costa Matos, Técnica Superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+[nome], Técnica Superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
 Vogais Suplentes:
 
-Pedro Nuno Coelho Palhão Bicho Pardal, Professor Adjunto e Diretor da Escola de Ciências Empresariais do Instituto Politécnico de Setúbal;
+[nome], Professor Adjunto e Diretor da Escola de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-Luísa Maria Cordeiro, Técnica Superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
+[nome], Técnica Superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
 
 deve ler-se:
 
-«Tânia Patrícia dos Reis Jacinto - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de assistente técnica, com um período experimental de 120 dias, para exercer funções no Instituto Politécnico de Setúbal, com a remuneração de 869,84 (euro), situada na 1.ª posição e no nível 7 da tabela remuneratória única, na sequência de procedimento concursal, com efeitos a 1 de setembro de 2023.
+«[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de assistente técnica, com um período experimental de 120 dias, para exercer funções no Instituto Politécnico de Setúbal, com a remuneração de 869,84 (euro), situada na 1.ª posição e no nível 7 da tabela remuneratória única, na sequência de procedimento concursal, com efeitos a 1 de setembro de 2023.
 
 O júri do período experimental é o seguinte:
 
-Presidente: João Miguel Lemos Chasqueira Nabais, professor adjunto e subdiretor da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+Presidente: [nome], professor adjunto e subdiretor da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
 Vogais efetivos:
 
-Raquel Ferreira Pereira, professora adjunta e subdiretora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+[nome], professora adjunta e subdiretora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
-Sónia Alexandra Costa Matos, técnica superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+[nome], técnica superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
 Vogais suplentes:
 
-Pedro Nuno Coelho Palhão Bicho Pardal, professor adjunto e diretor da Escola de Ciências Empresariais do Instituto Politécnico de Setúbal.
+[nome], professor adjunto e diretor da Escola de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
-Luísa Maria Cordeiro, técnica superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
+[nome], técnica superior da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
 
 22 de novembro de 2023. - A Administradora, Doutora Lurdes Pedro.
 

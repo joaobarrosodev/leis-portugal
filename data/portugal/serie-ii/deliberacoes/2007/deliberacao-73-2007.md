@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ No uso da faculdade conferida pelos despachos da Secretária de Estado Adjunta d
 
 1 - Distribuir pelo presidente do conselho de administração e seus vogais a coordenação das áreas de gestão do Hospital Distrital do Montijo, de acordo com o abaixo indicado:
 
-1.1 - Ao presidente do conselho de administração, Dr. José Augusto d'Almeida Gonçalves, a coordenação das áreas de acção médica, de diagnóstico e terapêutica e do serviço social e, na ausência ou impedimento do vogal executivo, a responsabilidade por todas as áreas e serviços do Hospital.
+1.1 - Ao presidente do conselho de administração, Dr. [nome], a coordenação das áreas de acção médica, de diagnóstico e terapêutica e do serviço social e, na ausência ou impedimento do vogal executivo, a responsabilidade por todas as áreas e serviços do Hospital.
 
-1.2 - Ao vogal executivo, Dr. Serafim Maximiano Machado e Sousa, a responsabilidade relativa a todas as áreas e serviços do Hospital e a coordenação dos órgãos de apoio técnico, das áreas dos serviços financeiros, pessoal, aprovisionamento, farmácia, formação, dos sectores de informação para a gestão e contencioso, dos serviços de gestão de doentes, hoteleiros e de instalações e equipamentos.
+1.2 - Ao vogal executivo, Dr. [nome], a responsabilidade relativa a todas as áreas e serviços do Hospital e a coordenação dos órgãos de apoio técnico, das áreas dos serviços financeiros, pessoal, aprovisionamento, farmácia, formação, dos sectores de informação para a gestão e contencioso, dos serviços de gestão de doentes, hoteleiros e de instalações e equipamentos.
 
-2 - No presidente do conselho de administração, Dr. José Augusto d'Almeida Gonçalves, fica delegada a competência para a prática dos seguintes actos:
+2 - No presidente do conselho de administração, Dr. [nome], fica delegada a competência para a prática dos seguintes actos:
 
 2.1 - Autorizar o início das férias e o seu gozo interpolado, bem como a sua acumulação parcial por interesse do serviço, de acordo com o mapa de férias aprovado, bem como as respectivas alterações.
 
@@ -146,7 +148,7 @@ No uso da faculdade conferida pelos despachos da Secretária de Estado Adjunta d
 
 2.9 - Distribuir o pessoal médico.
 
-3 - No vogal executivo, Dr. Serafim Maximiano Machado e Sousa, fica delegada a competência para prática dos seguintes actos:
+3 - No vogal executivo, Dr. [nome], fica delegada a competência para prática dos seguintes actos:
 
 3.1 - Autorizar a abertura dos concursos de pessoal aprovados, designar o júri, com excepção do pessoal médico e de enfermagem e fixar o prazo de validade dos mesmos.
 
@@ -220,7 +222,7 @@ No uso da faculdade conferida pelos despachos da Secretária de Estado Adjunta d
 
 4.4 - Autorizar deslocações em serviço, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não.
 
-5 - Na vogal não executiva, Dr.ª Maria Fernanda Cabrita Lopes Lima Duarte, directora clínica, fica delegada a competência para a prática dos seguintes actos:
+5 - Na vogal não executiva, Dr.ª [nome], directora clínica, fica delegada a competência para a prática dos seguintes actos:
 
 5.1 - Aprovar a constituição das equipas do serviço de urgência e respectivas alterações, desde que destas não resultem acréscimos de despesas.
 
@@ -244,7 +246,7 @@ No uso da faculdade conferida pelos despachos da Secretária de Estado Adjunta d
 
 5.11 - Nos termos do artigo 36.º do Código do Procedimento Administrativo, fica a directora clínica autorizada a subdelegar as competências atribuídas em todos os níveis de pessoal dirigente ou de chefia, bem como nos seus adjuntos.
 
-6 - Na vogal não executiva, enfermeira Luísa de Jesus Barbosa Viegas da Silva, enfermeira-directora, fica delegada a competência para a prática dos seguintes actos:
+6 - Na vogal não executiva, enfermeira [nome], enfermeira-directora, fica delegada a competência para a prática dos seguintes actos:
 
 6.1 - Autorizar a realização de estágios e visitas de estudo no Hospital a enfermeiros em formação, cujas escolas o solicitem.
 

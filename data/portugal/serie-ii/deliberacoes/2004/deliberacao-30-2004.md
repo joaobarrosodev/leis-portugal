@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 30/2004. - Por deliberação de 26 de Novembro de 2003 do conselho de administração deste Centro:
 
-José Alberto Fonseca Moutinho, assistente graduado de ginecologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 30 dias, dividida em dois períodos, de 1 a 15 de Dezembro de 2003 e de 1 a 15 de Janeiro de 2004, nos termos da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], assistente graduado de ginecologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 30 dias, dividida em dois períodos, de 1 a 15 de Dezembro de 2003 e de 1 a 15 de Janeiro de 2004, nos termos da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 17 de Dezembro de 2003. - O Administrador Hospitalar, Carlos Gante.

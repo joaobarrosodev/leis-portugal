@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3413206:por
 title: Declaração de Rectificação n.º 83/2009
 short_title: null
-summary: Rectificação do despacho referente à mestre Maria Helena Godinho Vieira Monteiro
+summary: Rectificação do despacho referente à mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 83/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 31318/2008, inserto no Diário da República, 2.ª série, n.º 236 de 5 de Dezembro de 2008, rectifica-se que onde se lê «Mestre Maria Helena Vieira Monteiro» deve ler-se «Mestre Maria Helena Godinho Vieira Monteiro».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 31318/2008, inserto no Diário da República, 2.ª série, n.º 236 de 5 de Dezembro de 2008, rectifica-se que onde se lê «Mestre [nome]» deve ler-se «Mestre [nome]».
 
 29 de Dezembro de 2008. - O Administrador, Rui Manuel Gonçalves Pingo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1088/2000
 
-Deliberação n.º 1088/2000. - Na minha ausência, por gozo de férias no período de 17 de Agosto a 3 de Setembro de 2000, e no uso da competência própria, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, designo a vogal do conselho de direcção Rosa Maria Serieiro Bicho da Costa Peças minha substituta legal.
+Deliberação n.º 1088/2000. - Na minha ausência, por gozo de férias no período de 17 de Agosto a 3 de Setembro de 2000, e no uso da competência própria, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, designo a vogal do conselho de direcção [nome] minha substituta legal.
 
 9 de Agosto de 2000. - O Presidente do Conselho de Direcção, José Augusto Castro Correia.

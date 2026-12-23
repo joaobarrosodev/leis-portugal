@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Nos termos do n.º 2 do artigo 11.º do Regulamento de Publicação de Atos no D
 
 No n.º 1, onde se lê:
 
-«Delegam e subdelega, com a faculdade de subdelegação, no presidente da Escola Superior Náutica Infante D. Henrique, Prof. Adjunto Vítor Manuel dos Reis Franco Correia, a competência para a prática dos atos enumerados nas alíneas seguintes, desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental.»
+«Delegam e subdelega, com a faculdade de subdelegação, no presidente da Escola Superior Náutica Infante D. Henrique, Prof. [nome], a competência para a prática dos atos enumerados nas alíneas seguintes, desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental.»
 
 deve ler-se:
 
-«Delegam e subdelega, com a faculdade de subdelegação, no presidente da Escola Superior Náutica Infante D. Henrique, professor coordenador Vítor Manuel dos Reis Franco Correia, a competência para a prática dos atos enumerados nas alíneas seguintes, desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental.»
+«Delegam e subdelega, com a faculdade de subdelegação, no presidente da Escola Superior Náutica Infante D. Henrique, professor coordenador [nome], a competência para a prática dos atos enumerados nas alíneas seguintes, desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental.»
 
 Na alínea c) do n.º 1, onde se lê:
 

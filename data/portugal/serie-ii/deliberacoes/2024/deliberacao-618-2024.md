@@ -4,7 +4,7 @@ id: pt:dre:863762300:por
 title: Deliberação n.º 618/2024
 short_title: null
 summary: Nomeação para o exercício de funções de técnica superior diretora da TSDT especialista e coordenadora, área de farmácia,
-  em regime de comissão de serviço, Paula Alexandra Taveira Domingues Vaz Fernandes.
+  em regime de comissão de serviço, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nomeação para o exercício de funções de técnica superior diretora
 
-Nos termos e para efeitos do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, artigo 13.º e 14.º, torna-se público que, por deliberação do Conselho de Administração de 15 de março de 2024, foi nomeada Técnica Superior Diretora a TSDT Especialista e Coordenadora da área de Farmácia, Paula Alexandra Taveira Domingues Vaz Fernandes, em regime de Comissão de Serviço, por um período de 3 anos, renováveis, com efeitos a 01/04/2024.
+Nos termos e para efeitos do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, artigo 13.º e 14.º, torna-se público que, por deliberação do Conselho de Administração de 15 de março de 2024, foi nomeada Técnica Superior Diretora a TSDT Especialista e Coordenadora da área de Farmácia, [nome], em regime de Comissão de Serviço, por um período de 3 anos, renováveis, com efeitos a 01/04/2024.
 
 2024-05-02. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

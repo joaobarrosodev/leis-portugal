@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1683/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 23 de Julho de 2001:
 
-Jorge Alberto Queirós Miranda, assistente graduado de estomatologia da carreira médica hospitalar - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 3 de Setembro de 2001.
+[nome], assistente graduado de estomatologia da carreira médica hospitalar - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 3 de Setembro de 2001.
 
 28 de Agosto de 2001. - Pelo Coordenador Sub-Regional, a Chefe de Divisão de Gestão de Recursos Humanos, Maira Leonor Eirado.

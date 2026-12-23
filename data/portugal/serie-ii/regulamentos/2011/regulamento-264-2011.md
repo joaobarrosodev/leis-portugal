@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ O prémio abrange as Escolas EB1 fixadas na área geográfica da Freguesia e des
 
 1 - Em cada estabelecimento de ensino será criado um júri a quem compete a avaliação e decisão do(a) estudante a premiar;
 
-2 - O Júri de Escola será composto por um representante do Agrupamento Vertical de Escolas de Moura; um representante da Junta de Freguesia de Santo Agostinho; o(a) Coordenador(a) do Estabelecimento de Ensino, três docentes e um representante dos Pais, a indicar pelo Coordenador de Estabelecimento;
+2 - O Júri de Escola será composto por um representante do Agrupamento Vertical de Escolas [nome]; um representante da Junta de Freguesia de Santo Agostinho; o(a) Coordenador(a) do Estabelecimento de Ensino, três docentes e um representante dos Pais, a indicar pelo Coordenador de Estabelecimento;
 
 3 - O Coordenador do Estabelecimento de Ensino preside ao Júri.
 

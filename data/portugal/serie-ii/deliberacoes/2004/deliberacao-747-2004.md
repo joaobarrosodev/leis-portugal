@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 747/2004. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 5 de Maio de 2004, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas indicadas:
 
-Maria Clara da Silva Oliveira Vital - 21 de Maio de 2004.
+[nome] - 21 de Maio de 2004.
 
-Maria da Graça Quaresma Pessoa - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Mário Alberto Matos Duque - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Armandina do Carmo Antunes Lopes - 10 de Junho de 2004.
+[nome] - 10 de Junho de 2004.
 
 8 de Maio de 2004. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

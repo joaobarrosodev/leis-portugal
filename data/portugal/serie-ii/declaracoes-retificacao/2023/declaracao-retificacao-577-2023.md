@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retifica o [Aviso n.º 13007/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13007-2023-215269834), publicado no Diário da República, 2.ª série, n.º 130 de 6 de julho de 2023
 
-Por ter sido publicado com inexatidão, retifica-se o [Aviso n.º 13007/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13007-2023-215269834), publicado no Diário da República, 2.ª série, n.º 130, de 6 de julho de 2023, para que onde se lê «Maria Rita Carneiro Pacheco Marques Tito» deve ler-se «Maria Rita Carneiro Pacheco Marques Guedes Tito Fontes».
+Por ter sido publicado com inexatidão, retifica-se o [Aviso n.º 13007/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13007-2023-215269834), publicado no Diário da República, 2.ª série, n.º 130, de 6 de julho de 2023, para que onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de julho de 2023. - A Diretora do Departamento de Recursos Humanos, Fátima de Almeida.
 

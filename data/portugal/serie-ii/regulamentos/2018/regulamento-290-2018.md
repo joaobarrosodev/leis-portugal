@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115353055:por
 title: Regulamento n.º 290/2018
 short_title: null
-summary: Regulamento do Prémio Regional «Maria Veleda»
+summary: Regulamento do Prémio Regional «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Regulamento n.º 290/2018
 
-Regulamento do Prémio Regional «Maria Veleda»
+Regulamento do Prémio Regional «[nome]»
 
 ###### Artigo 1.º
 
-O Prémio Regional Maria Veleda é uma iniciativa da Direção Regional de Cultura do Algarve. Com esta distinção propõe-se destacar e reconhecer o mérito de personalidades algarvias cujo longo percurso cultural e cívico as tenha revelado como protagonistas de intervenções particularmente relevantes e inovadoras na Região. O Prémio é também um contributo para o reconhecimento da importância da temática da Igualdade de Género, Cidadania e não Descriminação.
+O Prémio Regional [nome] é uma iniciativa da Direção Regional de Cultura do Algarve. Com esta distinção propõe-se destacar e reconhecer o mérito de personalidades algarvias cujo longo percurso cultural e cívico as tenha revelado como protagonistas de intervenções particularmente relevantes e inovadoras na Região. O Prémio é também um contributo para o reconhecimento da importância da temática da Igualdade de Género, Cidadania e não Descriminação.
 
-Assim, o Prémio Regional Maria Veleda enquadra projetos e atividades que se destaquem:
+Assim, o Prémio Regional [nome] enquadra projetos e atividades que se destaquem:
 
 a) No âmbito da cidadania e igualdade de género, ou no combate à exclusão social;
 
@@ -124,23 +126,23 @@ f) No desenvolvimento de projetos multidisciplinares, multiculturais e, ainda, p
 
 1 - A decisão sobre a atribuição do Prémio será da competência do Júri, constituído pelas seguintes individualidades, com mandato de dois (2) anos:
 
-Alexandra Rodrigues Gonçalves - Diretora Regional da DRC Algarve;
+[nome] - Diretora Regional da DRC Algarve;
 
-Gonçalo Pescada - Professor de Música;
+[nome] - Professor de Música;
 
-João Guerreiro - Professor Universitário
+[nome] - Professor Universitário
 
-José Gameiro - Diretor Científico do Museu de Portimão
+[nome] - Diretor Científico do Museu de Portimão
 
-Manuel Brito - Editor
+[nome] - Editor
 
-Margarida Tengarrinha - Artista Plástica e Professora
+[nome] - Artista Plástica e Professora
 
-Maria Augusta Casaca - Jornalista
+[nome] - Jornalista
 
-Natividade Monteiro - Professora e Investigadora
+[nome] - Professora e Investigadora
 
-Pedro Ferré - Professor Universitário
+[nome] - Professor Universitário
 
 ###### Artigo 4.º
 
@@ -168,7 +170,7 @@ Aos membros do júri é interdita a apresentação de propostas de candidatura. 
 
 ###### Artigo 7.º
 
-O Prémio Regional «Maria Veleda» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
+O Prémio Regional «[nome]» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
 
 9 de maio de 2018. - A Diretora Regional, Alexandra Rodrigues Gonçalves.
 

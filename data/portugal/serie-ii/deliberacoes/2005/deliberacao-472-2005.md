@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 472/2005. - Delegação de competências. - Ao abrigo do disposto no n.º 1 do artigo 35.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Nossa Senhora da Conceição de Valongo deliberou, em sua reunião de 7 de Abril de 2004, o seguinte:
 
-1 - Delegar na presidente do conselho de administração, Dr.ª Maria do Céu Castro Oliveira, e na vogal executiva, Dr.ª Maria Regina Vieira, as seguintes competências:
+1 - Delegar na presidente do conselho de administração, Dr.ª [nome], e na vogal executiva, Dr.ª [nome], as seguintes competências:
 
 1.1 - Assegurar a regularidade de cobrança das receitas e da realização e pagamento da despesa do Hospital, permitindo-lhe declarar as suas dívidas como incobráveis, mediante critérios a definir por despacho do Ministro da Saúde;
 

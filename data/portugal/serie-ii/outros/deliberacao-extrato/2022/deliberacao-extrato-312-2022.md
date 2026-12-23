@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Nos termos do disposto no artigo 20.º, n.º 1, do [Decreto-Lei n.º 124/99](htt
 
 Barragens (1 posto de trabalho):
 
-Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, Laura Maria Mello Saraiva Caldeira.
+Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, [nome].
 
 Vogais:
 
-Professor Associado Augusto Martins Gomes, IST/UL;
+Professor Associado [nome], IST/UL;
 
-Professor Associado Corneliu Cismasiu, FCT/UNL;
+Professor Associado [nome], FCT/UNL;
 
-Investigador Principal com Habilitação António Lopes Batista, DBB/ LNEC;
+Investigador Principal com Habilitação [nome], DBB/ LNEC;
 
-Investigador Principal António Luís Henriques Tavares de Castro, DBB/ LNEC.
+Investigador Principal [nome], DBB/ LNEC.
 
 Engenharia de Recursos Hídricos e Obras Hidráulicas (1 posto de trabalho):
 
-Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, Laura Maria Mello Saraiva Caldeira;
+Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, [nome];
 
 Vogais:
 
-Professor Associado Rui Lage Ferreira, IST/UL;
+Professor Associado [nome], IST/UL;
 
-Professora Associada Rita Maurício, FCT/UNL;
+Professora Associada [nome], FCT/UNL;
 
-Investigadora Principal com Habilitação Maria Helena Veríssimo Colaço Alegre, DHA/ LNEC;
+Investigadora Principal com Habilitação [nome], DHA/ LNEC;
 
-Investigadora Principal com Habilitação Teresa Barbosa Eira Leitão de Lobo Ferreira, DHA/ LNEC.
+Investigadora Principal com Habilitação [nome], DHA/ LNEC.
 
 Mecânica dos Solos (2 postos de trabalho):
 
-Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, Laura Maria Mello Saraiva Caldeira.
+Presidente: Investigadora Coordenadora, Presidente do Conselho Diretivo do LNEC, [nome].
 
 Vogais:
 
-Professor Associado com Agregação Paulo José da Venda Oliveira, FCT/UC;
+Professor Associado com Agregação [nome], FCT/UC;
 
-Professor Associado Nuno Manuel da Costa Guerra, FCT/UNL;
+Professor Associado [nome], FCT/UNL;
 
-Investigador Principal com Habilitação João Manuel Marcelino Mateus da Silva, DG/LNEC;
+Investigador Principal com Habilitação [nome], DG/LNEC;
 
-Investigador Principal com Habilitação João Paulo Bilé Serra, DG/LNEC.
+Investigador Principal com Habilitação [nome], DG/LNEC.
 
 2022-02-21. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

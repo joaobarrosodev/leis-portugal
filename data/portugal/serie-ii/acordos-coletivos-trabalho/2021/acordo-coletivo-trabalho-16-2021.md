@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -483,15 +485,15 @@ Pelo Empregador Público:
 
 Pela Freguesia de Cardosas:
 
-Fábio Alexandre Santos Amorim, Presidente da Junta de Freguesia de Cardosas.
+[nome], Presidente da Junta de Freguesia de Cardosas.
 
 Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário; e
+[nome], na qualidade de Secretário Nacional e Mandatário; e
 
-João Ramos Gonçalves Roque dos Santos, na qualidade de Mandatário.
+[nome], na qualidade de Mandatário.
 
 Depositado em 20 de julho de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 26/2020, a fls. 21 do Livro n.º 3.
 

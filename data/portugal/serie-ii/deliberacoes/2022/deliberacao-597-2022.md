@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183641280:por
 title: Deliberação n.º 597/2022
 short_title: null
-summary: Delegação de competências na diretora do Serviço de Compras e Logística, Dr.ª Ana Lúcia Martins Amaral
+summary: Delegação de competências na diretora do Serviço de Compras e Logística, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 597/2022
 
-Nos termos conjugados do artigo 44.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 3 do artigo 7.º dos Estatutos dos Hospitais, E. P. E. aprovados em anexo ao [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro, o Conselho de Administração delibera delegar na Diretora do Serviço de Compras e Logística, Dr.ª Ana Lúcia Martins Amaral, com faculdade de subdelegação, as competências para a prática dos seguintes atos:
+Nos termos conjugados do artigo 44.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 3 do artigo 7.º dos Estatutos dos Hospitais, E. P. E. aprovados em anexo ao [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro, o Conselho de Administração delibera delegar na Diretora do Serviço de Compras e Logística, Dr.ª [nome], com faculdade de subdelegação, as competências para a prática dos seguintes atos:
 
 a) Autorizar despesas com aquisição de bens móveis de consumo corrente, nomeadamente, material de consumo clínico, outro material de consumo corrente, material de manutenção e conservação e produtos farmacêuticos, até ao montante de (euro) 74.999,99, acrescido de IVA, bem como, para os mesmos efeitos, e ao abrigo do artigo 109.º do Código dos Contratos Públicos, as competências legalmente atribuídas ao órgão competente para a decisão de contratar, designadamente, escolher o critério de adjudicação, aprovar as peças do procedimento, proceder à retificação dos erros e omissões, prorrogar prazos de apresentação de propostas ou candidaturas, designar ou, quando for o caso, dispensar o júri, nomear comissões de análises ou peritos, adjudicar, aprovar a minuta do contrato ou, quando for o caso, dispensar a redução a escrito do contrato, e proceder, em representação do Hospital Prof. Doutor Fernando Fonseca, E. P. E., à outorga dos contratos;
 

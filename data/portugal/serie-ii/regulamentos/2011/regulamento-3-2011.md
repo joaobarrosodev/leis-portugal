@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1621278:por
 title: Regulamento n.º 3/2011
 short_title: null
-summary: Regulamento de Taxas pela Utilização Privativa dos Quiosques do Miradouro da Portela
+summary: Regulamento de Taxas pela Utilização Privativa dos Quiosques do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 3/2011
 
-Regulamento de Taxas pela Utilização Privativa dos Quiosques do Miradouro da Portela
+Regulamento de Taxas pela Utilização Privativa dos Quiosques do [nome]
 
 Emanuel Sabino Vieira Gomes, Presidente da Câmara Municipal de Machico:
 
@@ -116,7 +118,7 @@ Para constar se lavrou este e outros de igual teor, que vão ser afixados nos lo
 
 Paços do Concelho de Machico, 15 de Dezembro de 2010. - O Presidente da Câmara, Emanuel Sabino Vieira Gomes.
 
-Regulamento de Taxas pela Utilização Privativa dos Quiosques do Miradouro da Portela
+Regulamento de Taxas pela Utilização Privativa dos Quiosques do [nome]
 
 Nota justificativa
 
@@ -138,7 +140,7 @@ O presente Regulamento tem como lei habilitante a [Lei n.º 53-E/2006](https://d
 
 ###### Artigo 2.º — Objecto e âmbito de aplicação
 
-O presente Regulamento visa disciplinar a atribuição da exploração dos quiosques localizados no Miradouro da Portela, Estrada Regional n.º 102, sob gestão da Câmara Municipal de Machico.
+O presente Regulamento visa disciplinar a atribuição da exploração dos quiosques localizados no Miradouro da Portela, Estrada [morada], sob gestão da Câmara Municipal de Machico.
 
 ###### Artigo 3.º — Atribuição dos direitos de exploração
 

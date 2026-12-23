@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,14 +150,14 @@ j) Cinco exemplares da tese de doutoramento ou da dissertação a que se refere 
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Professor-coordenador licenciado António Mário Menéres Correia Barbosa, da Escola Superior de Música de Lisboa, ao qual preside.
+Presidente - Professor-coordenador licenciado [nome], da Escola Superior de Música de Lisboa, ao qual preside.
 
 Vogais efectivos:
 
-Professor catedrático Doutor João Pedro Oliveira, da Universidade de Aveiro.
+Professor catedrático [nome], da Universidade de Aveiro.
 
-Professor catedrático Doutor Mário Vieira de Carvalho, da Universidade Nova de Lisboa.
+Professor catedrático [nome], da Universidade Nova de Lisboa.
 
-Professor-coordenador licenciado Jorge Moyano Marques, da Escola Superior de Música de Lisboa.
+Professor-coordenador licenciado [nome], da Escola Superior de Música de Lisboa.
 
 15 de Outubro de 2004. - A Directora, Cremilde Rosado Fernandes.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1063935596:por
 title: Regulamento n.º 199/2026
 short_title: null
-summary: Proposta de política de incorporações do Museu de Arqueologia e Etnografia de Elvas António Tomás Pires.
+summary: Proposta de política de incorporações do Museu de Arqueologia e Etnografia de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Regulamento n.º 199/2026
 
-José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público para efeitos de consulta Pública e de acordo com o Artigo 100.º e 101° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro, a Proposta de Política de Incorporações Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, aprovado pela Câmara Municipal em reunião ordinária do Órgão realizada em 11 de fevereiro de 2026, podendo as sugestões e/ou propostas de alteração ser apresentadas, no prazo de 30 (trinta) dias úteis após a respetiva publicação no Diário da República e site www.cm-elvas.pt, os interessados devem se dirigir ao Presidente da Câmara Municipal de Elvas, por escrito e durante o período de consulta pública, as suas sugestões para a morada: Câmara Municipal de Elvas, Rua Isabel Maria Picão, Apartado 70, 7350-953 Elvas ou entrega-las no Balcão de Atendimento (balcão único) da Câmara Municipal de Elvas, ou enviá-las através do correio eletrónico: geral@cm-elvas.pt
+José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público para efeitos de consulta Pública e de acordo com o Artigo 100.º e 101° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro, a Proposta de Política de Incorporações Museu de Arqueologia e Etnografia de [nome], aprovado pela Câmara Municipal em reunião ordinária do Órgão realizada em 11 de fevereiro de 2026, podendo as sugestões e/ou propostas de alteração ser apresentadas, no prazo de 30 (trinta) dias úteis após a respetiva publicação no Diário da República e site www.cm-elvas.pt, os interessados devem se dirigir ao Presidente da Câmara Municipal de Elvas, por escrito e durante o período de consulta pública, as suas sugestões para a morada: Câmara Municipal de Elvas, Rua Isabel Maria Picão, Apartado 70, 7350-953 Elvas ou entrega-las no Balcão de Atendimento (balcão único) da Câmara Municipal de Elvas, ou enviá-las através do correio eletrónico: geral@cm-elvas.pt
 
 18 de fevereiro de 2026. - O Presidente da Câmara Municipal de Elvas, José António Rondão Almeida.
 
 Política de Incorporações
 
-Museu de Arqueologia e Etnografia de Elvas António Tomás Pires
+Museu de Arqueologia e Etnografia de [nome]
 
 Preâmbulo
 
@@ -114,9 +116,9 @@ A Política de Incorporações do Museu de Arqueologia e Etnografia de Elvas (do
 
 ###### Artigo 2.º — Enquadramento Histórico
 
-O Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, atualmente instalado no antigo edifício da Manutenção Militar de Elvas, foi fundado em 1880, na sequência de uma proposta apresentada em reunião de câmara a 22 de junho desse ano, que visava a criação de uma Secção de Arqueologia e Numismática no edifício da Biblioteca Municipal de Elvas, inaugurada a 10 de junho. Esta secção tinha como objetivo conservar objetos históricos descobertos ou dispersos pelo concelho, assumindo desde então um papel essencial na salvaguarda do património cultural local.
+O Museu de Arqueologia e Etnografia de [nome], atualmente instalado no antigo edifício da Manutenção Militar de Elvas, foi fundado em 1880, na sequência de uma proposta apresentada em reunião de câmara a 22 de junho desse ano, que visava a criação de uma Secção de Arqueologia e Numismática no edifício da Biblioteca Municipal de Elvas, inaugurada a 10 de junho. Esta secção tinha como objetivo conservar objetos históricos descobertos ou dispersos pelo concelho, assumindo desde então um papel essencial na salvaguarda do património cultural local.
 
-A 19 de agosto de 1919, esta secção passou a designar-se Museu Arqueológico e Etnográfico António Tomás Pires, em homenagem à relevante atividade desenvolvida por António Tomás Pires em prol da salvaguarda do património cultural do concelho de Elvas. Em 2004, na sequência da integração da Biblioteca Municipal na Rede Nacional de Bibliotecas Públicas, o Museu foi encerrado ao público, ficando as suas coleções salvaguardadas em reserva museológica. A 1 de junho de 2021, o Museu reabriu ao público num edifício reabilitado e devidamente adaptado à sua função, reafirmando a sua missão de preservar, estudar e divulgar o património arqueológico e etnográfico do concelho de Elvas.
+A 19 de agosto de 1919, esta secção passou a designar-se Museu Arqueológico e Etnográfico [nome], em homenagem à relevante atividade desenvolvida por [nome] em prol da salvaguarda do património cultural do concelho de Elvas. Em 2004, na sequência da integração da Biblioteca Municipal na Rede Nacional de Bibliotecas Públicas, o Museu foi encerrado ao público, ficando as suas coleções salvaguardadas em reserva museológica. A 1 de junho de 2021, o Museu reabriu ao público num edifício reabilitado e devidamente adaptado à sua função, reafirmando a sua missão de preservar, estudar e divulgar o património arqueológico e etnográfico do concelho de Elvas.
 
 ###### Artigo 3.º — Contextualização Histórica das Incorporações
 
@@ -148,7 +150,7 @@ Sala do Artesanato (“Bonecos de Estremoz”, cantis, azeitoneiros, caixas de a
 
 Sala da Cerâmica (bens culturais em faiança e porcelana dos séculos XV a XX, espólio do Club Elvense, entre outras tipologias que, embora não pertencendo à categoria de cerâmica, foram inseridas neste núcleo);
 
-Sala Capela e Silva (bonecos esculpidos em pau de buxo representativos da vida rural);
+Sala [nome] (bonecos esculpidos em pau de buxo representativos da vida rural);
 
 Sala da Música (com instrumentos musicais e outros objetos ligados à produção e emissão de som);
 

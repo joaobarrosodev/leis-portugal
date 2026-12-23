@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1858/2001 - AP. - Por deliberação de 29 de Agosto de 2001 d
 
 Autorizada a atribuição do regime de horário acrescido, de quarenta e duas horas semanais, pelo período de um ano, aos enfermeiros abaixo mencionados, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Arcozelo:
 
-Anabela Sineiro Barbedo, enfermeira graduada - início em 1 de Outubro de 2001.
+[nome], enfermeira graduada - início em 1 de Outubro de 2001.
 
-Cristina Francisca Gonçalves Silva, enfermeira graduada - início em 1 de Outubro de 2001.
+[nome], enfermeira graduada - início em 1 de Outubro de 2001.
 
-Maria José Pereira Sá Fernandes, enfermeira especialista - início em 1 de Outubro de 2001.
+[nome], enfermeira especialista - início em 1 de Outubro de 2001.
 
-Nuno Ricardo Pereira do Couto, enfermeiro - início em 15 de Outubro de 2001.
+[nome], enfermeiro - início em 15 de Outubro de 2001.
 
 4 de Outubro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

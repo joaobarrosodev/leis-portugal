@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 956/2004 - AP. - Por deliberação do conselho de administração de 4 de Fevereiro de 2004:
 
-Francisco José Barbas Rodrigues - nomeado, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2004, precedendo concurso externo de ingresso, para a categoria de técnico de 2.ª classe de análises clínicas e saúde pública do quadro de pessoal deste Hospital, a que corresponde o índice 114, escalão 1, da estrutura remuneratória da referida carreira.
+[nome] - nomeado, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2004, precedendo concurso externo de ingresso, para a categoria de técnico de 2.ª classe de análises clínicas e saúde pública do quadro de pessoal deste Hospital, a que corresponde o índice 114, escalão 1, da estrutura remuneratória da referida carreira.
 
 2 de Abril de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra, em reunião de 18 de julho de 2013, deliberou:
 
-a) Delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. Doutor Rui Jorge da Silva Antunes, pelo Vice-Presidente do IPC, Prof. Paulo Alexandre Monteiro Gouveia Sanches, e pelo Administrador do IPC, Dr. Manuel Filipe Mateus dos Reis, a competência para gerir o orçamento atribuído aos Serviços da Presidência, com as mesmas competências que estão atribuídas aos Conselhos Administrativos das Escolas para a gestão dos seus orçamentos;
+a) Delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. [nome], pelo Vice-Presidente do IPC, Prof. [nome], e pelo Administrador do IPC, Dr. [nome], a competência para gerir o orçamento atribuído aos Serviços da Presidência, com as mesmas competências que estão atribuídas aos Conselhos Administrativos das Escolas para a gestão dos seus orçamentos;
 
 b) Delegar nos Conselhos Administrativos das Unidades Orgânicas a competência para gerir o orçamento atribuído à respetiva Unidade Orgânica até à aprovação dos Planos de Atividades pelo Conselho Geral do IPC.
 

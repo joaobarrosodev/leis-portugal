@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Por eleição realizada no dia 14 de Dezembro de 2011:
 
-Dr. Alberto Augusto Andrade de Oliveira, juiz conselheiro da Secção de Contencioso Administrativo - eleito vice-presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 2, 19.º, n.º 2, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo - eleito vice-presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 2, 19.º, n.º 2, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
 
 14 de Dezembro de 2011. - O Presidente do Supremo Tribunal Administrativo, António Francisco de Almeida Calhau.
 

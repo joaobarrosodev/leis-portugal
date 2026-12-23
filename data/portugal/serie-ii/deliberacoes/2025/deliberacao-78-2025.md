@@ -4,8 +4,7 @@ id: pt:dre:903136155:por
 title: Deliberação n.º 78/2025
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, como investigadoras
-  auxiliares, de Ana Rita Lopes dos Santos, na área científica de Tecnologia e Física das Construções, e de Ana Isabel Mera
-  Marques, na área científica de Estruturas.
+  auxiliares, de [nome], na área científica de Tecnologia e Física das Construções, e de [nome], na área científica de Estruturas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Deliberação n.º 78/2025
 
-Por deliberação de 2024-12-20, do Conselho Diretivo do LNEC, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, como investigadoras auxiliares, Ana Rita Lopes dos Santos, na área científica de tecnologia e física das construções, e Ana Isabel Mera Marques, na área científica de estruturas, com o escalão 1, índice 195, entre o nível 53 e 54, da tabela remuneratória única (TRU), com efeitos a 2025-01-01, data da assinatura dos contratos, na sequência de aprovação nos concursos externos de seleção internacional para recrutamento de duas investigadores auxiliares.
+Por deliberação de 2024-12-20, do Conselho Diretivo do LNEC, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, como investigadoras auxiliares, [nome], na área científica de tecnologia e física das construções, e [nome], na área científica de estruturas, com o escalão 1, índice 195, entre o nível 53 e 54, da tabela remuneratória única (TRU), com efeitos a 2025-01-01, data da assinatura dos contratos, na sequência de aprovação nos concursos externos de seleção internacional para recrutamento de duas investigadores auxiliares.
 
 8 de janeiro de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Deliberação n.º 15/2004. - Delegação e subdelegação de competências. - 1
 
 1.8 - Qualificar como acidente em serviço os sofridos por funcionários e agentes e autorizar o processamento das respectivas despesas, até aos limites legais.
 
-2 - No vogal do conselho de administração, Dr. Paulo Jorge Nazaré Correia:
+2 - No vogal do conselho de administração, Dr. [nome]:
 
 2.1 - Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo Hospital, designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
 
@@ -172,7 +174,7 @@ Deliberação n.º 15/2004. - Delegação e subdelegação de competências. - 1
 
 2.22 - Qualificar como acidente em serviço os sofridos por funcionários e agentes e autorizar o processamento das respectivas despesas, até aos limites legais.
 
-3 - No enfermeiro director, António Fernando Guedes Taveira (no que respeita ao pessoal de enfermagem):
+3 - No enfermeiro director, [nome] (no que respeita ao pessoal de enfermagem):
 
 3.1 - Justificar e injustificar faltas, nos termos do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, e legislação complementar;
 

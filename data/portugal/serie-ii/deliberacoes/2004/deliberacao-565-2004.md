@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 565/2004
 
-Deliberação n.º 565/2004. - 1 - Ao abrigo do disposto nos artigos 35.º, 36 e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 23 de Agosto, publicado no Diário da Republica, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delibera delegar e subdelegar no director clínico Dr. Armando Ary Nogueira Catarino competência para a prática dos actos abaixo indicados:
+Deliberação n.º 565/2004. - 1 - Ao abrigo do disposto nos artigos 35.º, 36 e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 23 de Agosto, publicado no Diário da Republica, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delibera delegar e subdelegar no director clínico Dr. [nome] competência para a prática dos actos abaixo indicados:
 
 1.1 - Aprovar a constituição das equipas do serviço de urgência e respectivas alterações, desde que destas não resultem acréscimos de despesas;
 
@@ -122,4 +124,4 @@ Deliberação n.º 565/2004. - 1 - Ao abrigo do disposto nos artigos 35.º, 36 e
 
 3 - A presente deliberação produz efeitos a 22 de Março de 2004 e com ela ficam ratificados todos os actos que, no uso dos poderes ora delegados e subdelegados, tenham sido praticados pelo director clínico.
 
-6 de Abril de 2004. - O Conselho de Administração: Guimarães da Rocha, presidente - Francisco Oliveira, vogal - Joaquim Pinto de Matos, vogal - Eduína Cabral de Melo, enfermeira-directora.
+6 de Abril de 2004. - O Conselho de Administração: Guimarães da Rocha, presidente - Francisco Oliveira, vogal - Joaquim Pinto de Matos, vogal - [nome], enfermeira-directora.

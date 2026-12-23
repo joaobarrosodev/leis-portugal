@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ O presente projeto de regulamento é elaborado e aprovado ao abrigo do poder reg
 
 1 - O presente regulamento aplica-se a toda a área geográfica da Freguesia de Tonda, tendo por objetivo a atribuição de apoios e benefícios sociais especialmente direcionado à natalidade, adoção e apoio às famílias.
 
-2 - Este Regulamento aplica-se a todas as crianças nascidas e residentes em Tonda no que respeita à natalidade e adoção, assim como a todas as crianças, residentes ou não, que frequentem o Jardim de Infância e a Escola Básica da Freguesia.
+2 - Este Regulamento aplica-se a todas as crianças nascidas e residentes em [morada] no que respeita à natalidade e adoção, assim como a todas as crianças, residentes ou não, que frequentem o Jardim de Infância e a Escola Básica da Freguesia.
 
 ### CAPÍTULO II — Beneficiários
 

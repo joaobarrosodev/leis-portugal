@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ Presidente - Reitor da Universidade do Minho.
 
 Vogais:
 
-Doutor Martim Eduardo Côrte-Real de Albuquerque, professor catedrático jubilado da Faculdade de Direito da Universidade de Lisboa.
+Doutor [nome], professor catedrático jubilado da Faculdade de Direito da Universidade de Lisboa.
 
-Doutor Francisco Puy Muñoz, professor catedrático emérito da Faculdade de Direito da Universidade de Santiago de Compostela.
+Doutor [nome], professor catedrático emérito da Faculdade de Direito da Universidade de Santiago de Compostela.
 
-Doutor Paulo Jorge Fonseca Ferreira da Cunha, professor catedrático da Faculdade de Direito da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade do Porto.
 
-Doutor José Adelino Eufrásio de Campos Maltez, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutora Maria Ángeles López Moreno, professora catedrática da Faculdade de Direito da Universidade Complutense de Madrid.
+Doutora [nome], professora catedrática da Faculdade de Direito da Universidade Complutense de Madrid.
 
-Doutora Milagros Otero Parga, professora catedrática da Faculdade de Direito da Universidade de Santiago de Compostela.
+Doutora [nome], professora catedrática da Faculdade de Direito da Universidade de Santiago de Compostela.
 
 3.2 - As deliberações são tomadas por maioria absoluta dos votos dos membros do júri, presentes à reunião, não sendo permitidas abstenções.»
 

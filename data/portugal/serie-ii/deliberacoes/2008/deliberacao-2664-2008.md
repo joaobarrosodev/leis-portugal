@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Por deliberação do conselho directivo de 25 de Setembro de 2008:
 
-Autorizada a nomeação, após concurso interno de acesso limitado, para a categoria de enfermeiro-chefe, da carreira de enfermagem, do quadro de pessoal transitório do Instituto da Droga e da Toxicodependência, aprovado pela [Portaria n.º 658-A/2006](https://diariodarepublica.pt/dr/detalhe/portaria/658-a-2006-273829), de 30 de Junho, ao abrigo do n.º 3 do artigo 11.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, na nova redacção dada pelo [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Novembro, dos funcionários Leonel Júlio Alves e Marina Tavares Picão de Sousa Botins Gago Antão.
+Autorizada a nomeação, após concurso interno de acesso limitado, para a categoria de enfermeiro-chefe, da carreira de enfermagem, do quadro de pessoal transitório do Instituto da Droga e da Toxicodependência, aprovado pela [Portaria n.º 658-A/2006](https://diariodarepublica.pt/dr/detalhe/portaria/658-a-2006-273829), de 30 de Junho, ao abrigo do n.º 3 do artigo 11.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, na nova redacção dada pelo [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Novembro, dos funcionários [nome].
 
 29 de Setembro de 2008. - O Presidente do Conselho Directivo, João Castel-Branco Goulão.

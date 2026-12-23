@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ O Regulamento Orgânico dos Serviços Administrativos e dos Serviços Técnicos 
 
 1 - O cumprimento dos objetivos operacionais e estratégicos do Instituto Superior de Agronomia (ISA) da Universidade de Lisboa (ULisboa) relativamente aos vários vetores que correspondem à missão da Escola, nomeadamente as atividades de ensino e o apoio ao estudante, as estruturas de investigação e inovação, as unidades de apoio tecnológico e o serviço à sociedade, assim como a gestão dos espaços e elementos próprios do campus da Tapada da Ajuda e do Jardim Botânico da Ajuda, exige um modelo organizacional talhado com diferentes níveis de competência e de responsabilidade.
 
-2 - A ação dos Serviços Administrativos e dos Serviços Técnicos do ISA deve basear-se na combinação da eficácia com a eficiência na gestão de recursos e na qualidade para dar resposta às necessidades, múltiplas e diversas, da comunidade académica, devendo a sua atuação pautar-se por princípios da responsabilidade, da legalidade, do interesse público e da transparência, em harmonia com os valores éticos do ISA e da Universidade de Lisboa.
+2 - A ação dos Serviços Administrativos e dos Serviços Técnicos do ISA deve basear-se na combinação da eficácia com a eficiência na gestão de recursos e na qualidade para dar resposta às necessidades, múltiplas e diversas, da comunidade académica, devendo a sua atuação pautar-se por princípios da responsabilidade, da legalidade, do interesse público e da transparência, em harmonia com os valores éticos do [nome].
 
 3 - Os Serviços Administrativos e os Serviços Técnicos trabalham de forma coordenada e colaborativa, de acordo com as respetivas especificidades funcionais.
 
@@ -141,13 +143,13 @@ O Regulamento Orgânico dos Serviços Administrativos e dos Serviços Técnicos 
 
 1 - O Diretor Executivo exerce as competências previstas no Regime Jurídico das Instituições de Ensino Superior (RJIES) e no Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública
 
-2 - Compete ao Diretor Executivo dar execução às decisões do Presidente do ISA e do Conselho de Gestão, coordenar e superintender o funcionamento dos Serviços Administrativos, e dos Serviços Técnicos que lhe sejam atribuídos, de acordo com o n.º 5 do artigo 13.º e o artigo 24.º-A dos Estatutos do ISA e providenciar a execução das decisões dos Vice-Presidentes do ISA em resultado do n.º 6 do artigo 12.º dos Estatutos do ISA.
+2 - Compete ao Diretor Executivo dar execução às decisões do Presidente do [nome] de Gestão, coordenar e superintender o funcionamento dos Serviços Administrativos, e dos Serviços Técnicos que lhe sejam atribuídos, de acordo com o n.º 5 do artigo 13.º e o artigo 24.º-A dos Estatutos do ISA e providenciar a execução das decisões dos Vice-Presidentes do ISA em resultado do n.º 6 do artigo 12.º dos Estatutos do ISA.
 
 3 - O Diretor Executivo exerce ainda as competências que lhe forem delegadas ou subdelegadas pelo Presidente do ISA ou pelo Conselho de Gestão.
 
 4 - O Diretor Executivo será substituído, nas suas faltas, ausências ou impedimentos, por dirigente por ele designado com o acordo do Presidente do ISA.
 
-5 - O Diretor Executivo do ISA é equiparado para efeitos remuneratórios nos termos previstos na alínea a) do artigo 6.º do Anexo I dos Estatutos da ULisboa, ao cargo de direção superior de 2.° grau.
+5 - O Diretor Executivo [nome] é equiparado para efeitos remuneratórios nos termos previstos na alínea a) do artigo 6.º do Anexo I dos Estatutos da ULisboa, ao cargo de direção superior de 2.° grau.
 
 6 - O Diretor Executivo é livremente nomeado e exonerado pelo Presidente do ISA.
 
@@ -225,7 +227,7 @@ f) Gabinete de Inovação e Valorização do Conhecimento (GIVC).
 
 2 - A Divisão Financeira e de Contratação (DFC) integra o Núcleo de Orçamento, Contabilidade e Faturação (NOCF), o Núcleo de Contratação e Património (NCP) e o Núcleo de Gestão de Projetos (NGP).
 
-3 - A Divisão Financeira e de Contratação (DFC) é dirigida por um Coordenador equiparado a Chefe de Divisão, que reporta hierarquicamente ao Diretor Executivo do ISA.
+3 - A Divisão Financeira e de Contratação (DFC) é dirigida por um Coordenador equiparado a Chefe de Divisão, que reporta hierarquicamente ao Diretor Executivo [nome].
 
 ###### Artigo 9.º — Núcleo de Orçamento, Contabilidade e Faturação
 
@@ -307,7 +309,7 @@ f) Acompanhar as ações de auditoria e fiscalização dos estudos e projetos.
 
 2 - A Divisão de Recursos Humanos (DRH) integra o Núcleo de Pessoal e Desenvolvimento Profissional (NPDP) e o Núcleo de Processamento de Vencimentos (NPV).
 
-3 - A Divisão de Recursos Humanos (DRH) é dirigida por um Coordenador, equiparado a Chefe de Divisão, que reporta hierarquicamente ao Diretor Executivo do ISA.
+3 - A Divisão de Recursos Humanos (DRH) é dirigida por um Coordenador, equiparado a Chefe de Divisão, que reporta hierarquicamente ao Diretor Executivo [nome].
 
 ###### Artigo 13.º — Núcleo de Pessoal e Desenvolvimento Profissional
 
@@ -491,7 +493,7 @@ f) Disponibilizar informação e efetuar relatórios de monitorização e avalia
 
 g) Promover o desenvolvimento da estratégia internacional de ensino, investigação e transferência de conhecimento do ISA assegurando e fomentando, ativamente, a concretização da cooperação internacional da Escola com instituições congéneres;
 
-h) Publicar o Relatório Anual dos Indicadores de Mobilidade e Relações Externas Académicas do ISA;
+h) Publicar o Relatório Anual dos Indicadores de Mobilidade e Relações Externas Académicas [nome];
 
 2 - O Núcleo de Mobilidade e Relações Externas Académicas (NMREA) é dirigido por um Coordenador, equiparado a cargo de direção intermédia de 3.º grau, que reporta hierarquicamente ao Coordenador de Divisão.
 
@@ -571,13 +573,13 @@ e) Gerir os cortes e abates da vegetação, bem como, a recolha e entrega para p
 
 f) Apoiar os serviços equivalentes no Jardim Botânico da Ajuda, em articulação com as orientações do seu Coordenador;
 
-g) Apoiar os programas de educação ambiental em conservação da natureza, biodiversidade e outros desenvolvidos nos espaços verdes do campus da Tapada da Ajuda, nos quais se incluem o Parque Botânico da Tapada da Ajuda e a Reserva Botânica Professor António Xavier Pereira Coutinho.
+g) Apoiar os programas de educação ambiental em conservação da natureza, biodiversidade e outros desenvolvidos nos espaços verdes do campus da Tapada da Ajuda, nos quais se incluem o Parque Botânico da Tapada da Ajuda e a Reserva Botânica Professor [nome].
 
 3 - O Núcleo de Espaços Verdes (NEV) é dirigido por um Coordenador, equiparado a cargo de direção intermédia de 3.º grau, que reporta ao Coordenador de Divisão.
 
 ###### Artigo 24.º — Núcleo de Gestão de Eventos e Residências
 
-1 - O Núcleo de Gestão de Eventos e Residências (NGER) tem por missão coordenar e gerir o desenvolvimento das várias tipologias de eventos no ISA e a oferta de residências no campus da Tapada da Ajuda do ISA.
+1 - O Núcleo de Gestão de Eventos e Residências (NGER) tem por missão coordenar e gerir o desenvolvimento das várias tipologias de eventos no ISA e a oferta de residências no campus da [nome].
 
 2 - Compete ao Núcleo de Gestão de Eventos e Residências (NGER):
 
@@ -675,11 +677,11 @@ e) Garantir a aplicação do Regulamento de Empréstimo e de Doações da Biblio
 
 f) Garantir a implementação da política de proteção da propriedade intelectual dos autores de artigos científicos, teses e outras publicações e dar suporte à implementação da Política de Ciência Aberta e de Gestão de Dados de Investigação em articulação com as Unidades de I&D
 
-g) Dinamizar e assegurar o desenvolvimento do ISAPress, garantindo o registo das publicações com a chancela do ISA e da Universidade de Lisboa e assegurando a edição de publicações de interesse científico, académico e cultural;
+g) Dinamizar e assegurar o desenvolvimento do ISAPress, garantindo o registo das publicações com a chancela do [nome] e assegurando a edição de publicações de interesse científico, académico e cultural;
 
 h) Apoiar o desenvolvimento e manutenção do sistema de arquivo geral do ISA de acordo com as normas legais aplicáveis e boas práticas, designadamente definindo orientações e regras para a seleção, organização e manutenção;
 
-i) Conservar e divulgar o acervo histórico do ISA em articulação com o técnico, docente ou investigador responsável pelo Espaço Museológico do ISA, nomeado pelo Presidente do ISA;
+i) Conservar e divulgar o acervo histórico do ISA em articulação com o técnico, docente ou investigador responsável pelo Espaço Museológico [nome], nomeado pelo Presidente do ISA;
 
 j) Apoiar ou estimular as atividades culturais e de defesa do património do ISA;
 
@@ -731,7 +733,7 @@ b) Proceder à avaliação de riscos, identificando-os, analisando as suas orige
 
 c) Elaborar, propor e monitorizar o Plano de Gestão de Riscos de Corrupção e Infrações Conexas e o Manual de Gestão e Avaliação de Riscos;
 
-d) Colaborar na elaboração, divulgação e aplicação do “Manual de Procedimentos dos Processos de Gestão e Processos Críticos do ISA” e organizar e manter atualizadas, de forma sistematizada e acessível, outras normas gerais e internas;
+d) Colaborar na elaboração, divulgação e aplicação do “Manual de Procedimentos dos Processos de Gestão e Processos Críticos [nome]” e organizar e manter atualizadas, de forma sistematizada e acessível, outras normas gerais e internas;
 
 e) Apoiar a definição do sistema de gestão e controlo interno, avaliar e acompanhar a sua implementação;
 
@@ -759,7 +761,7 @@ b) Fomentar a translação de conhecimento entre o ISA e a sociedade para a cria
 
 c) Apoiar o desenvolvimento coordenado das Unidades de Apoio Tecnológico (UAT) do ISA, incluindo as ações de consultoria, candidaturas a projetos I&D e formação profissional;
 
-d) Apoiar os procedimentos associados à propriedade industrial, nomeadamente marcas e patentes, considerando os regulamentos da Propriedade Intelectual do ISA e da Universidade de Lisboa;
+d) Apoiar os procedimentos associados à propriedade industrial, nomeadamente marcas e patentes, considerando os regulamentos da Propriedade Intelectual do [nome];
 
 e) Dinamizar, em articulação e convergência com as restantes estruturas do ISA, a promoção do conceito de Laboratório Vivo alinhado com a rede europeia de laboratórios vivos (European Network of Living Labs - ENOLL), incluindo o reporte de atividades;
 
@@ -837,7 +839,7 @@ Para efeitos do disposto na alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-## ANEXO I — Mapa de Cargos Dirigentes do ISA
+## ANEXO I — Mapa de Cargos Dirigentes [nome]
 
 | Designação | N.º de lugares |
 | --- | --- |

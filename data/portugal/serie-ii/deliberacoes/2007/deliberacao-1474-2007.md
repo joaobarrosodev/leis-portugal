@@ -4,7 +4,7 @@ id: pt:dre:759238:por
 title: Deliberação n.º 1474/2007
 short_title: null
 summary: Lista de classificação final do candidato admitido ao concurso de ingresso para assistente hospitalar de patologia
-  clínica, Dr. Jorge Manuel Canotilho Grácio
+  clínica, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 4 de Julho de 2007, torna-se pública a lista de classificação final do candidato admitido ao concurso externo de ingresso para assistente hospitalar de patologia clínica, cujo aviso foi publicado no Diário da República 2.ª série, n.º 239, de 14 de Dezembro de 2006:
 
-Dr. Jorge Manuel Canotilho Grácio - 8,81 valores.
+Dr. [nome] - 8,81 valores.
 
 Da homologação cabe recurso nos termos da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro.
 

@@ -41,7 +41,9 @@ legal_status_basis:
   - status: not_in_force
     provenance: 'cláusula de vigência: art-11'
     detail: até dia 31/12/2021
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ f) Nenhum dos elementos do agregado familiar poderá ser proprietário, compropr
 
 g) Nenhum dos elementos do agregado familiar poderá estar a usufruir de apoios financeiros públicos para fins habitacionais;
 
-h) Nenhum dos elementos do agregado familiar poderá ter dívidas à Câmara Municipal da Amadora, ao SIMAS de Oeiras e Amadora, à Autoridade Tributária e Aduaneira e à Segurança Social.
+h) Nenhum dos elementos do agregado familiar poderá ter dívidas à Câmara Municipal da Amadora, ao [nome] e Amadora, à Autoridade Tributária e Aduaneira e à Segurança Social.
 
 ### CAPÍTULO III — Procedimento
 

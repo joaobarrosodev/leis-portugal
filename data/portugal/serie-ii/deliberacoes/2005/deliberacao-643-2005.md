@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Deliberação n.º 643/2005. - Por deliberação do conselho de administração de 13 de Agosto de 2004, foi nomeada a comissão de avaliação curricular, área de ortopedia, ao abrigo do n.º 3 do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, constituída pelos seguintes elementos:
 
-Presidente - Dr. Fernando Alberto Gonçalves Pereira, director do serviço de ortopedia.
+Presidente - Dr. [nome], director do serviço de ortopedia.
 
 Vogais:
 
-Dr. Carlos António Amaral Aguiar de Melo, chefe do serviço de ortopedia.
+Dr. [nome], chefe do serviço de ortopedia.
 
-Dr. Joaquim Artur Fernandes Feteira, chefe do serviço de ortopedia.
+Dr. [nome], chefe do serviço de ortopedia.
 
 21 de Março de 2005. - O Vogal Executivo, Pedro Roldão.

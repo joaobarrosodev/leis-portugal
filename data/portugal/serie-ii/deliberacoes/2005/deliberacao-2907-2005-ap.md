@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Deliberação n.º 2907/2005 - AP. - Por deliberação do presidente do conselho
 
 Auxiliares de acção médica:
 
-Maria Luísa de Jesus Ramos Soares - 5 de Março de 2005.
+[nome] - 5 de Março de 2005.
 
-Maria de Fátima Pereira Pinheiro Osório - 18 de Março de 2005.
+[nome] - 18 de Março de 2005.
 
 Assistentes administrativos:
 
-Álvaro André Teixeira Rodrigues - 8 de Março de 2005.
+[nome] - 8 de Março de 2005.
 
-Teresa Maria Simões Duarte - 10 de Março de 2005.
+[nome] - 10 de Março de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

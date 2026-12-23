@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2125/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 8 de Novembro de 2000:
 
-Manuel Gundersen Marques, assistente hospitalar graduado de pediatria médica do quadro do Hospital de D. Estefânia - nomeado, em regime de substituição, director do serviço de genética do quadro do mesmo Hospital, com efeitos a 8 de Novembro de 2000.
+[nome], assistente hospitalar graduado de pediatria médica do quadro do Hospital de D. Estefânia - nomeado, em regime de substituição, director do serviço de genética do quadro do mesmo Hospital, com efeitos a 8 de Novembro de 2000.
 
 22 de Novembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

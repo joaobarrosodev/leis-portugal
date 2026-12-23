@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ O valor do apoio será pago por cheque ou transferência bancária ao aluno ou r
 
 ###### Artigo 5.º — Candidatura
 
-A candidatura deve ser efetuada na Junta de Freguesia de Moldes, pessoalmente, ou através do e-mail freguesiademoldes@gmail.com acompanhada dos seguintes elementos:
+A candidatura deve ser efetuada na Junta de Freguesia de Moldes, pessoalmente, ou através do e-mail [número] acompanhada dos seguintes elementos:
 
 a) Formulário de candidatura, disponível nos serviços da Junta de Freguesia, devidamente preenchido
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 6836/2025, no Diário da República, 2.ª série, n.º 120, de 25 de junho de 2025, deve proceder-se à sua retificação e, assim, onde se lê:
 
-«Por despacho de 17 de junho de 2024 do Presidente do IPP, ao abrigo do disposto no n.º 1, do artigo 280.º da LTFP, foi autorizada a licença sem remuneração da professora adjunta Cristina Martins Ferreira Major, iniciada em 01 de outubro de 2024 até 01 de setembro de 2025.»
+«Por despacho de 17 de junho de 2024 do Presidente do IPP, ao abrigo do disposto no n.º 1, do artigo 280.º da LTFP, foi autorizada a licença sem remuneração da professora adjunta [nome], iniciada em 01 de outubro de 2024 até 01 de setembro de 2025.»
 
 deve ler-se:
 
-«Por despacho de 17 de junho de 2024 do Presidente do IPP, ao abrigo do disposto no n.º 1, do artigo 280.º da LTFP, foi autorizada a licença sem remuneração da professora adjunta Helena Cristina Martins Ferreira Major, iniciada em 01 de outubro de 2024 até 01 de setembro de 2025.»
+«Por despacho de 17 de junho de 2024 do Presidente do IPP, ao abrigo do disposto no n.º 1, do artigo 280.º da LTFP, foi autorizada a licença sem remuneração da professora adjunta [nome], iniciada em 01 de outubro de 2024 até 01 de setembro de 2025.»
 
 27 de junho de 2025. - O Administrador, José Manuel Gomes.
 

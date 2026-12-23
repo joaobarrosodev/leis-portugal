@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1177/2000 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 2 de Junho de 2000:
 
-Maria João Correia Vargas Pinheiro, assistente da carreira médica de clínica geral, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva de 42 horas semanais, com início a 2 de Junho de 2000.
+[nome], assistente da carreira médica de clínica geral, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva de 42 horas semanais, com início a 2 de Junho de 2000.
 
 20 de Junho de 2000. - A Presidente, Maria da Luz Vaz Patto.

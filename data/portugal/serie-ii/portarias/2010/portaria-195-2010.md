@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2224233:por
 title: Portaria n.º 195/2010
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 17131684, Artur Castanha
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 23 de Novembro de 2009 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR INF 17131684 - Artur José Lima Castanha.
+TCOR INF [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 30 de Julho de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF 01144182 - João Luís da Silva Loureiro.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF [número] - [nome].
 
 DARH, em Porto 11 de Dezembro de 2009. - O Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
 

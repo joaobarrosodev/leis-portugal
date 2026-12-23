@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1205164766:por
 title: Deliberação n.º 1429/2026
 short_title: null
-summary: Designação, em regime de substituição, de Miriana Francisco Alves como coordenadora de Núcleo de Apoio ao Contribuinte
-  de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida.
+summary: Designação, em regime de substituição, de [nome] como coordenadora de Núcleo de Apoio ao Contribuinte de Viseu, integrado
+  na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,41 +117,13 @@ O cargo de Coordenador de Núcleo de Apoio ao Contribuinte de Viseu, integrado n
 
 O Conselho Diretivo, em reunião ordinária de 26 de novembro de 2026, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação conjugado com o disposto no artigo 16.º e no artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, até à conclusão do procedimento concursal para o recrutamento e provimento do titular para o cargo de direção respetivo, ao abrigo da organização interna dos seus serviços, em conformidade com o disposto na [Portaria n.º 217/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/217-2026-1119818251), de 12 de maio, conjugada com a Deliberação de CD n.º 18/2026, de 21 de maio de 2026, delibera:
 
-1 - Designar, em regime de substituição, Miriana Francisco Alves, como coordenadora de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação.
+1 - Designar, em regime de substituição, [nome], como coordenadora de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação.
 
 2 - A presente deliberação produz efeitos a 1 de dezembro de 2026.
 
 Nota curricular
 
-Miriana Francisco Alves
-
-Licenciada em Direito, em 1997, pela Universidade Internacional de Lisboa.
-
-Frequentou o curso de Pós-Graduação em Direito Notarial e Registral pela Faculdade de Direito de Coimbra em 2004.
-
-Exerceu Solicitadoria de 1998 a 2001.
-
-Integrou o quadro do Instituto de Gestão Financeira da Segurança Social (IGFSS), I. P., desde 2001, com vínculo como Técnica Superior desde 2005. Exerceu funções como instrutora de processo no Núcleo de Investigação Criminal de Viseu (Unidade de Fiscalização do Centro do Instituto da Segurança Social) de janeiro a julho de 2016.
-
-Exerceu funções de Coordenadora da Secção de Processo Executivo e Tributário de Vila Real - Departamento de Gestão da Dívida do IGFSS, IP desde 1 de agosto de 2016.
-
-Exerceu funções como Secretária no Gabinete de Apoio à Presidência (GAP) da Câmara Municipal de Vila Nova de Paiva de 16 de agosto de 2006 a 7 de junho de 2009.
-
-Foi Presidente da Comissão de Proteção de Crianças e Jovens em Risco (CPCJ) de Vila Nova de Paiva, de novembro de 2007 a junho de 2009.
-
-Exerceu funções como Adjunta no Gabinete de Apoio à Presidência (GAP) da Câmara Municipal de Vila Nova de Paiva de 1 de novembro de 2021 a 7 de maio de 2024.
-
-Exerceu funções como Vereadora a tempo inteiro e Vice-Presidente da Câmara Municipal de Vila Nova de Paiva de 8 de maio de 2024 a 18 de agosto de 2024.
-
-Exerceu funções de técnico superior no núcleo de apoio ao contribuinte do Porto 1 do Departamento de Gestão de Contribuições e Divida, Unidade de Gestão e apoio ao Contribuinte do IGFSS, IP de 15/10/2025 a 30/09/2026.
-
-Atualmente exerce funções de técnico superior no núcleo de apoio ao contribuinte de Viseu do Departamento de Gestão de Contribuições e Divida, Unidade de Gestão e apoio ao Contribuinte II, do IGFSS, IP.
-
-Concluiu em junho de 2017 o curso FORGEP - Programa de Formação em Gestão Pública.
-
-Possui formação em diversas áreas designadamente, regime das execuções fiscais, atendimento, tramitação concursal da administração pública, regime jurídico da verificação e graduação de créditos, garantias dos particulares face à administração pública, análise financeira e análise da viabilidade, arte de influenciar e negociar com sucesso, SIADAP e objetivos de desempenho, insolvências e recuperação de empresas, programa CAPITALIZAR, vendas e reversão no âmbito do processo de execução fiscal e participação em diversos seminários, conferências e colóquios.
-
-Com formação em Liderança & Comunicação Política e protocolo autárquico.
+[…]
 
 30 de novembro de 2026. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

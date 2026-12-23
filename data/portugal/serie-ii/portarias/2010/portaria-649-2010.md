@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3136741:por
 title: Portaria n.º 649/2010
 short_title: null
-summary: Concessão de medalha da defesa nacional ao COR José Brito da Silva
+summary: Concessão de medalha da defesa nacional ao COR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 649/2010
 
-Atento o louvor concedido pelo inspector-geral da Defesa Nacional, em 8 de Junho de 2010, ao coronel de artilharia, NIM 08055776, José Álvaro Raposo Brito da Silva, considero que o seu desempenho nas funções de inspector-coordenador e de chefe de equipa multidisciplinar na Inspecção-Geral da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo inspector-geral da Defesa Nacional, em 8 de Junho de 2010, ao coronel de artilharia, NIM [número], [nome], considero que o seu desempenho nas funções de inspector-coordenador e de chefe de equipa multidisciplinar na Inspecção-Geral da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao coronel de artilharia José Álvaro Raposo Brito da Silva.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao coronel de artilharia [nome].
 
 18 de Agosto de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

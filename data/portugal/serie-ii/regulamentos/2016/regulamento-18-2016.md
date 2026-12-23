@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,6 +330,6 @@ Declaração
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/004000000/0061000614.pdf)
 
-11 de novembro de 2015. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Diretor do Departamento, Carlos Santos.
+11 de novembro de 2015. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Diretor do Departamento, [nome].
 
 209216418

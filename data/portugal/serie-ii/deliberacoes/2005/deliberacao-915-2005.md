@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 915/2005
 
-Deliberação n.º 915/2005. - Por deliberação de 26 de Abril de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de trinta e cinco horas semanais para o regime de semana dos quatro dias, de acordo com o [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a produzir efeitos a 1 de Junho de 2005, ao assistente de gastrenterologia Vítor Manuel Filipe Pereira Fernandes.
+Deliberação n.º 915/2005. - Por deliberação de 26 de Abril de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de trinta e cinco horas semanais para o regime de semana dos quatro dias, de acordo com o [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a produzir efeitos a 1 de Junho de 2005, ao assistente de gastrenterologia [nome].
 
 20 de Junho de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

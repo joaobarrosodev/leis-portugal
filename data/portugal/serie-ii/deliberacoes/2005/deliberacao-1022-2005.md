@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1022/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 11 de Julho de 2005:
 
-Dr.ª Isabel Jovita Loureiro dos Santos Macedo, juíza em comissão permanente de serviço na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo e a exercer o mandato de presidente do Tribunal Administrativo e Fiscal de Lisboa e, em acumulação, do Tribunal Administrativo e Fiscal de Almada - provida, a título definitivo, como juíza conselheira do referido Supremo Tribunal e Secção, sem prejuízo do mandato em que está investida. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], juíza em comissão permanente de serviço na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo e a exercer o mandato de presidente do Tribunal Administrativo e Fiscal de Lisboa e, em acumulação, do Tribunal Administrativo e Fiscal de Almada - provida, a título definitivo, como juíza conselheira do referido Supremo Tribunal e Secção, sem prejuízo do mandato em que está investida. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2005. - O Presidente, Manuel Fernando dos Santos Serra.

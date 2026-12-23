@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1547/2011
 
 Para os devidos efeitos, torna-se público que no aviso n.º 19715/2011, publicado no Diário da República, 2.ª série, n.º 190, de 3 de Outubro de 2011, referente ao procedimento concursal comum de recrutamento para o preenchimento de um posto de trabalho para a carreira/categoria de técnico superior (design e multimédia), foi publicado com um erro de escrita.
 
-Assim, no parágrafo 1, onde se lê «foi celebrado contrato de trabalho por tempo indeterminado com Maria Daniela Moreno Arroz Cristóvão, com efeitos a partir de 1 de Outubro de dois mil e onze» deve ler-se «foi celebrado contrato de trabalho por tempo indeterminado com Maria Daniela Moreno Arroz Cristóvão, com efeitos a partir de 3 de Outubro de dois mil e onze» e, ainda, no parágrafo 5, onde se lê «O período experimental que terá início a 1 de Outubro de 2011» deve ler-se «O período experimental que terá início a 3 de Outubro de 2011».
+Assim, no parágrafo 1, onde se lê «foi celebrado contrato de trabalho por tempo indeterminado com [nome], com efeitos a partir de 1 de Outubro de dois mil e onze» deve ler-se «foi celebrado contrato de trabalho por tempo indeterminado com [nome], com efeitos a partir de 3 de Outubro de dois mil e onze» e, ainda, no parágrafo 5, onde se lê «O período experimental que terá início a 1 de Outubro de 2011» deve ler-se «O período experimental que terá início a 3 de Outubro de 2011».
 
 3 de Outubro de 2011. - O Presidente da Câmara, Joaquim Morão.
 

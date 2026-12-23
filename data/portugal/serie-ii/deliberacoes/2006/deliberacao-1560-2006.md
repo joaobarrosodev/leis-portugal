@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Por despachos do director da Faculdade, proferidos por delegação:
 
 De 24 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País à Doutora Maria de Lurdes Campos Santos, assistente convidada a 40%, no período de 13 a 16 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País à Doutora [nome], assistente convidada a 40%, no período de 13 a 16 de Novembro de 2006.
 
 De 25 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País à Doutora Deolinda Maria Valente Alves Lima Teixeira, professora catedrática, no período de 18 a 23 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País à Doutora [nome], professora catedrática, no período de 18 a 23 de Novembro de 2006.
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor José Manuel Pereira Dias de Castro Lopes, professor associado, nos períodos de 2 a 5 e de 20 a 25 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor associado, nos períodos de 2 a 5 e de 20 a 25 de Novembro de 2006.
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor Mário Alberto Espiga de Macedo, professor auxiliar, no período de 27 a 30 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor auxiliar, no período de 27 a 30 de Novembro de 2006.
 
 25 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

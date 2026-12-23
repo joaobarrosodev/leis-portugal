@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,46 +214,46 @@ Total ... 250 ... 16,66
 
 ## ANEXO II — Comissão coordenadora
 
-Pela Faculdade de Letras da UP - Prof. Doutor António Barros Cardoso; pela Escola Superior de Biotecnologia da Universidade Católica - Prof. Doutor Tim Hogg, e pela LASVIN - Prof. Doutor Daniel Serrão, da Faculdade de Medicina do Porto.
+Pela Faculdade de Letras da UP - Prof. [nome]; pela Escola Superior de Biotecnologia da Universidade Católica - Prof. [nome], e pela LASVIN - Prof. [nome], da Faculdade de Medicina do Porto.
 
 Docentes
 
-Prof. Doutor António Barros Cardoso, da Faculdade de Letras da Universidade do Porto - Departamento de História.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de História.
 
-Prof. Doutor Carlos Alberto Brochado, da Faculdade de Letras da Universidade do Porto - Departamento de Ciências e Técnicas do Património.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de Ciências e Técnicas do Património.
 
-Prof. Doutor Daniel Serrão, da Faculdade de Medicina do Porto e presidente do conselho científico-cultural da LASVIN.
+Prof. [nome], da Faculdade de Medicina do Porto e presidente do conselho científico-cultural da LASVIN.
 
-Prof. Doutor Francisco Ribeiro da Silva, da Faculdade de Letras da Universidade do Porto - Departamento de História.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de História.
 
-Prof. Doutor Gaspar Martins Pereira, da Faculdade de Letras da Universidade do Porto - Departamento de História.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de História.
 
-Prof. Doutor Hélder Trigo Gomes Marques, da Faculdade de Letras da Universidade do Porto - Departamento de Geografia.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de Geografia.
 
-Prof. Doutor Henrique de Barros, director de serviços de Epidemiologia da Faculdade de Medicina do Porto (Hospital de São João).
+Prof. [nome], director de serviços de Epidemiologia da Faculdade de Medicina do Porto (Hospital de São João).
 
-Prof. Doutor Hipólito Reis, professor jubilado da Faculdade de Medicina do Porto e membro do conselho científico-cultural da LASVIN.
+Prof. [nome], professor jubilado da Faculdade de Medicina do Porto e membro do conselho científico-cultural da LASVIN.
 
-Dr.ª Isabel Augusto, da Faculdade de Letras da Universidade do Porto.
+Dr.ª [nome], da Faculdade de Letras da Universidade do Porto.
 
-Prof.ª Doutora Isabel Azevedo, directora de serviços do Instituto de Farmacologia e Terapêutica da Faculdade de Medicina do Porto e membro do conselho científico-cultural da LASVIN.
+Prof.ª [nome], directora de serviços do Instituto de Farmacologia e Terapêutica da Faculdade de Medicina do Porto e membro do conselho científico-cultural da LASVIN.
 
-Prof. Doutor José António Couto, da Escola Superior de Biotecnologia da Universidade Católica - Porto.
+Prof. [nome], da Escola Superior de Biotecnologia da Universidade Católica - Porto.
 
-Prof.ª Doutora Lúcia Rosas, da Faculdade de Letras da Universidade do Porto - Departamento de Ciências e Técnicas do Património.
+Prof.ª [nome], da Faculdade de Letras da Universidade do Porto - Departamento de Ciências e Técnicas do Património.
 
-Prof. Doutor Luís Miguel Duarte, da Faculdade de Letras da Universidade do Porto - Departamento de História.
+Prof. [nome], da Faculdade de Letras da Universidade do Porto - Departamento de História.
 
-Dr.ª Maria Helena Mesquita Pina, da Faculdade de Letras da Universidade do Porto - Departamento de Geografia.
+Dr.ª [nome], da Faculdade de Letras da Universidade do Porto - Departamento de Geografia.
 
-Prof. Doutor Martinez de Oliveira, da Faculdade de Medicina do Porto e secretário-geral do conselho científico-cultural da LASVIN.
+Prof. [nome], da Faculdade de Medicina do Porto e secretário-geral do conselho científico-cultural da LASVIN.
 
-Prof.ª Doutora Paula Guedes de Pinho, da Escola Superior de Biotecnologia da Universidade Católica - Porto.
+Prof.ª [nome], da Escola Superior de Biotecnologia da Universidade Católica - Porto.
 
-Prof. Doutor Tim Hogg, professor e director da Escola Superior de Biotecnologia e director da LASVIN.
+Prof. [nome], professor e director da Escola Superior de Biotecnologia e director da LASVIN.
 
-Dr. Álvaro de Carvalho, médico psiquiatra, director do Departamento de Saúde Mental do Hospital de São Francisco Xavier (Lisboa).
+Dr. [nome], médico psiquiatra, director do Departamento de Saúde Mental do Hospital de São Francisco Xavier (Lisboa).
 
-Dr. Emílio Peres, médico endocrinologista e membro do conselho científico-cultural da LASVIN.
+Dr. [nome], médico endocrinologista e membro do conselho científico-cultural da LASVIN.
 
-Dr. José Barrias, presidente da INALCO (Instituto de Alcoologia) e membro do conselho científico-cultural da LASVIN.
+Dr. [nome], presidente da INALCO (Instituto de Alcoologia) e membro do conselho científico-cultural da LASVIN.

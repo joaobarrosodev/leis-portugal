@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 272/2006 - AP. - Por deliberação do conselho de administração dos Hospitais da Universidade de Coimbra de 18 de Janeiro de 2006:
 
-Prof. Doutor Abel Fernando Queiroz e Nascimento - nomeado director do serviço de ortopedia dos Hospitais da Universidade de Coimbra com efeitos a partir de 25 de Janeiro de 2006, nos termos do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Prof. [nome] - nomeado director do serviço de ortopedia dos Hospitais da Universidade de Coimbra com efeitos a partir de 25 de Janeiro de 2006, nos termos do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2006. - A Directora do Serviço de Pessoal, Maria Helena Reis Marques.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1593182:por
 title: Deliberação n.º 2722/2009
 short_title: null
-summary: Mobilidade interna intercarreiras - Jorge Manuel Morais da Silva
+summary: Mobilidade interna intercarreiras - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 13/03/2009:
 
-Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - Jorge Manuel Morais da Silva, em regime de contrato de trabalho em funções públicas por tempo indeterminado com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Especialista de Informática, índice 420, escalão 1, da carreira de Especialista de Informática de Grau 1, Nível 1, ao qual corresponde a remuneração mensal de 1.441,78 (euro), a que actualmente corresponde um nível remuneratório entre o 19 e o 20, com efeitos reportados a 13 de Março de 2009 e pelo período de um ano.
+Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Especialista de Informática, índice 420, escalão 1, da carreira de Especialista de Informática de Grau 1, Nível 1, ao qual corresponde a remuneração mensal de 1.441,78 (euro), a que actualmente corresponde um nível remuneratório entre o 19 e o 20, com efeitos reportados a 13 de Março de 2009 e pelo período de um ano.
 
-1 de Setembro de 2009. - O Delegado Regional, Adelino Vale Ferreira.
+1 de Setembro de 2009. - O Delegado Regional, [nome].
 
 202338068

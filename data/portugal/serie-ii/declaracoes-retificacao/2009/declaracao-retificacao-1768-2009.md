@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1768/2009
 
 Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 136, de 16 de Julho de 2009, a p. 28133, o louvor n.º 456/2009, rectifica-se para a seguinte redacção:
 
-No momento em que cesso funções como Presidente do Conselho Executivo do Agrupamento Vertical de Escolas D. Paio Peres Correia presto público reconhecimento e louvor à Chefe de Serviços de Administração Escolar, Teresa Martins Lourenço Dias pela sua lealdade, dedicação, empenho e responsabilidade que caracterizam o seu eficiente desempenho ao serviço da educação neste Agrupamento.
+No momento em que cesso funções como Presidente do Conselho Executivo do Agrupamento Vertical de Escolas [nome] presto público reconhecimento e louvor à Chefe de Serviços de Administração Escolar, [nome] pela sua lealdade, dedicação, empenho e responsabilidade que caracterizam o seu eficiente desempenho ao serviço da educação neste Agrupamento.
 
 17 de Julho de 2009. - A Presidente do Conselho Executivo, Maria Anunciação Guerreiro Fialho Simões.
 

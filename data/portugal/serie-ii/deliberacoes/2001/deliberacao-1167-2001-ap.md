@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1167/2001 - AP. - Por deliberação do conselho de administração de 3 de Abril de 2001:
 
-Dr.ª Ana Maria Pereira Cordeiro, assistente de radiologia, do quadro do Centro Hospitalar das Caldas da Rainha, na situação de licença sem vencimento de interesse público - nomeada, precedendo concurso, assistente de radiologia, escalão 2, índice 130, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 3 de Abril de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente de radiologia, do quadro do Centro Hospitalar das Caldas da Rainha, na situação de licença sem vencimento de interesse público - nomeada, precedendo concurso, assistente de radiologia, escalão 2, índice 130, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 3 de Abril de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

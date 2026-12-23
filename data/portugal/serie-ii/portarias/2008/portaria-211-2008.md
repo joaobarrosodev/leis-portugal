@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038431:por
 title: Portaria n.º 211/2008
 short_title: null
-summary: Nomeia o capitão-de-fragata José Miguel Gomes da Costa Campos para o cargo de chefe da Inspecção de Reparação de
-  Submarinos
+summary: Nomeia o capitão-de-fragata [nome] para o cargo de chefe da Inspecção de Reparação de Submarinos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +92,6 @@ validation:
 
 # Portaria n.º 211/2008
 
-Manda o Chefe do Estado-Maior da Armada, nos termos do estabelecido no artigo 2.º do [Decreto-Lei n.º 523/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/523-1980-457581), de 05 de Novembro, conjugado com a alínea a) do n.º 4 da [Portaria n.º 1227/91](https://diariodarepublica.pt/dr/detalhe/portaria/1227-1991-402553), de 31 de Dezembro, nomear o 22785 Capitão-de-fragata da classe de Engenheiros Maquinistas Navais José Miguel Gomes da Costa Campos para o cargo de Chefe da Inspecção de Reparação de Submarinos, em comissão de serviço, em lugar além do quadro do pessoal do Arsenal do Alfeite, com início em 17 de Outubro de 2007.
+Manda o Chefe do Estado-Maior da Armada, nos termos do estabelecido no artigo 2.º do [Decreto-Lei n.º 523/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/523-1980-457581), de 05 de Novembro, conjugado com a alínea a) do n.º 4 da [Portaria n.º 1227/91](https://diariodarepublica.pt/dr/detalhe/portaria/1227-1991-402553), de 31 de Dezembro, nomear o [número] Capitão-de-fragata da classe de Engenheiros [nome] para o cargo de Chefe da Inspecção de Reparação de Submarinos, em comissão de serviço, em lugar além do quadro do pessoal do Arsenal do Alfeite, com início em 17 de Outubro de 2007.
 
 31 de Janeiro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

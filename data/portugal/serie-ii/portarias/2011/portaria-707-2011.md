@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ Situação de reserva:
 
 Nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, conjugado com o n.º 2 do artigo 3.º do Decreto-Lei n.º 166/05, de 23 de Setembro, devendo ser considerados nesta situação na data que cada um se indica:
 
-TCOR INF NIM 03401681, Jorge Manuel Santos da Silveira - 1 de Julho de 2011.
+TCOR INF NIM [número], [nome] - 1 de Julho de 2011.
 
-TCOR INF NIM 19338886, Raul Manuel Alves Maia - 8 de Julho de 2011.
+TCOR INF NIM [número], [nome] - 8 de Julho de 2011.
 
 2 de Agosto de 2011. - Por delegação do Chefe do Estado-Maior do Exército Português, o Comandante do Pessoal do Exército, Luís Miguel de Negreiros Morais de Medeiros, tenente-general.
 

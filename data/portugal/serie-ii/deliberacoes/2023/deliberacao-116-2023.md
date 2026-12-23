@@ -4,7 +4,7 @@ id: pt:dre:206696306:por
 title: Deliberação n.º 116/2023
 short_title: null
 summary: Designação, em regime de substituição, para o cargo de coordenador da Área de Infraestruturas do Departamento de
-  Administração e Sistemas do licenciado Nuno Alexandre Veloso Ferrer Zulmiro
+  Administração e Sistemas do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,41 +89,13 @@ validation:
 
 # Deliberação n.º 116/2023
 
-Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 12 de janeiro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designado em regime de substituição, para o cargo de Coordenador da Área de Infraestruturas do Departamento de Administração e Sistemas, o licenciado Nuno Alexandre Veloso Ferrer Zulmiro, cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
+Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 12 de janeiro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designado em regime de substituição, para o cargo de Coordenador da Área de Infraestruturas do Departamento de Administração e Sistemas, o licenciado [nome], cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
 
 A presente deliberação produz efeitos a 01 de março de 2023, inclusive.
 
 Nota Curricular
 
-Dados Pessoais:
-
-Nuno Alexandre Veloso Ferrer Zulmiro, nascido a [data].
-
-Habilitações académicas:
-
-Licenciatura em Informática
-
-Curso ISO/IEC 27001 - Foundation Examination
-
-Curso Segurança da Informação: Gestão de Risco de TI
-
-Curso FORGEP - Programa de Formação em Gestão Pública
-
-Curso ITIL Essentials for IT
-
-Service Management; Curso: ITIL - Bridge
-
-Experiência Profissional:
-
-Desde novembro de 2012: Coordenador do Núcleo de Administração de Sistemas e Redes, do Departamento de Serviços de Suporte Tecnológico, designação em regime de substituição, no Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
-
-De março de 2012 a novembro de 2012: Técnico Superior, no Departamento de Infraestruturas e Administração de Sistemas, do ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De março de 2009 a fevereiro de 2012: Chefe de Equipa de Projeto «Organização e Administração de Sistemas», do Departamento de Infraestruturas e Administração de Sistemas, no ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De janeiro 2009 a fevereiro de 2009: Técnico Superior com Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, do Departamento de Infraestruturas e Administração de Sistemas, do ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De maio de 2006 a dezembro de 2008: Especialista, da carreira de Especialista, com Contrato Individual de Trabalho, do Quadro Específico do ex Instituto das Tecnologias de Informação na Justiça, I. P.
+[…]
 
 23 de janeiro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Portaria n.º 1330/2004 (2.ª série)
 
-Portaria n.º 1330/2004 (2.ª série). - O major de infantaria, NIM 11957487, Jorge Manuel dos Reis Gamito Torres desempenhou durante o último ano as exigentes funções de meu ajudante de campo no Ministério da Defesa Nacional.
+Portaria n.º 1330/2004 (2.ª série). - O major de infantaria, NIM [número], [nome] desempenhou durante o último ano as exigentes funções de meu ajudante de campo no Ministério da Defesa Nacional.
 
-Ao longo deste período, o major Torres acompanhou-me em diversas visitas de Estado, cerimónias militares e eventos protocolares de elevada exposição e sensibilidade. Em todas elas foi notória a sua permanente disponibilidade, exclusiva dedicação e avisado conselho com que me apoiou como ajudante de campo.
+Ao longo deste período, o major [nome] acompanhou-me em diversas visitas de Estado, cerimónias militares e eventos protocolares de elevada exposição e sensibilidade. Em todas elas foi notória a sua permanente disponibilidade, exclusiva dedicação e avisado conselho com que me apoiou como ajudante de campo.
 
-As suas características pessoais, realçadas no decorrer deste período, conotam o major Torres como um militar dotado de extraordinárias qualidades humanas, elevados conhecimentos profissionais e extremamente organizado no serviço.
+As suas características pessoais, realçadas no decorrer deste período, conotam o major [nome] como um militar dotado de extraordinárias qualidades humanas, elevados conhecimentos profissionais e extremamente organizado no serviço.
 
 Estas suas características, aliadas a um relacionamento fácil e agradável com todos os assessores, membros dos diversos gabinetes do Governo e outras entidades civis e militares, nacionais e estrangeiras, permitiram superar de forma exemplar as dificuldades inerentes ao funcionamento sob a tensão que a este tipo de trabalho é inerente, conseguindo sempre manter um desempenho eficiente e agradável.
 
 Militar dotado de elevado sentido da responsabilidade, revelando em permanência elevados dotes de carácter e sentido de abnegação, cedo conquistou a estima e a confiança de todos que com ele trabalharam, resultando numa imagem de bem servir o Estado Português e de excelência deste Ministério.
 
-Pelo que foi expresso, é da mais elementar justiça louvar o major Jorge Gamito Torres, e assim dar público testemunho do meu apreço, gratidão e amizade, pelos elevados serviços prestados como meu ajudante de campo, reiterando a forma competente, leal e de extrema dedicação com que sempre pautou o seu desempenho, resultando honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como de muito e elevado mérito.
+Pelo que foi expresso, é da mais elementar justiça louvar o major [nome], e assim dar público testemunho do meu apreço, gratidão e amizade, pelos elevados serviços prestados como meu ajudante de campo, reiterando a forma competente, leal e de extrema dedicação com que sempre pautou o seu desempenho, resultando honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como de muito e elevado mérito.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 20.º e 22.º e dos n.os 2 do artigo 23.º e 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o major Jorge Manuel dos Reis Gamito Torres com a medalha de mérito militar de 2.ª classe.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 20.º e 22.º e dos n.os 2 do artigo 23.º e 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o major [nome] com a medalha de mérito militar de 2.ª classe.
 
 20 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1294320:por
 title: Deliberação n.º 1132/2011
 short_title: null
-summary: Deliberação do conselho directivo que autoriza a nomeação da enfermeira-chefe, Ana Isabel Antunes Lopes da Silva,
-  para integrar a lista de enfermeiros avaliadores da A. R. S. do Norte, I. P.
+summary: Deliberação do conselho directivo que autoriza a nomeação da enfermeira-chefe, [nome], para integrar a lista de enfermeiros
+  avaliadores da A. R. S. do Norte, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1132/2011
 
-Por deliberação do Conselho Directivo, datada de 2011-04-20, foi autorizada a nomeação da enfermeira chefe, Ana Isabel Antunes Lopes da Silva, do Agrupamento de Centros de Saúde do Tâmega III - Vale do Sousa Norte, para integrar a lista dos enfermeiros avaliadores da Administração Regional de Saúde do Norte, I. P.
+Por deliberação do Conselho Directivo, datada de 2011-04-20, foi autorizada a nomeação da enfermeira chefe, [nome], do Agrupamento de Centros de Saúde do Tâmega III - Vale do Sousa Norte, para integrar a lista dos enfermeiros avaliadores da Administração Regional de Saúde do Norte, I. P.
 
 28/04/2011. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

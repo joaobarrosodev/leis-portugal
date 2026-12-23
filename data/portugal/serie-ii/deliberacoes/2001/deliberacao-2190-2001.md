@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2190/2001. - Por deliberação de 29 de Novembro de 2001 do conselho directivo:
 
-Maria Gabriela Malva Martins e António Manuel J. Paiva Furtado, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados assistentes administrativos principais do mesmo quadro, remunerados, respectivamente, pelo escalão 6, índice 240, e escalão 5, índice 230, ficando com a presente nomeação posicionados, respectivamente, no escalão 5, índice 260, e escalão 4, índice 245, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados assistentes administrativos principais do mesmo quadro, remunerados, respectivamente, pelo escalão 6, índice 240, e escalão 5, índice 230, ficando com a presente nomeação posicionados, respectivamente, no escalão 5, índice 260, e escalão 4, índice 245, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar.
 
-Adriana Luísa Garcias Paulo Rodrigues, assistente administrativa do quadro de pessoal do Hospital de Curry Cabral - nomeada assistente administrativa principal do quadro de pessoal deste Instituto, remunerada pelo escalão 1, índice 191, ficando com a presente nomeação posicionada no escalão 1, índice 215, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal do Hospital de Curry Cabral - nomeada assistente administrativa principal do quadro de pessoal deste Instituto, remunerada pelo escalão 1, índice 191, ficando com a presente nomeação posicionada no escalão 1, índice 215, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-5 de Dezembro de 2001. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+5 de Dezembro de 2001. - O Assessor do Conselho Directivo, [nome].

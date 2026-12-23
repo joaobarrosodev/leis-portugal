@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3581648:por
 title: Declaração de Rectificação n.º 1121/2009
 short_title: null
-summary: Rectificação de reclassificações de Maria Isabel Pedrosa Correia Simões e Susana Maria Estriga dos Santos Branco
+summary: Rectificação de reclassificações de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter saído publicado com inexactidão no D.R. 2.ª série n.º 20, de 29 de 
 
 Onde se lê:
 
-Maria Isabel Pedrosa Correia Simões e Susana Maria Estriga dos Santos Branco, auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente técnico, do mapa de pessoal deste Instituto, ficando posicionadas no nível 5 da tabela remuneratória única.
+[nome], auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente técnico, do mapa de pessoal deste Instituto, ficando posicionadas no nível 5 da tabela remuneratória única.
 
 Deve ler-se:
 
-Maria Isabel Pedrosa Correia Simões e Susana Maria Estriga dos Santos Branco, auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde, em 2008.12.30 - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente administrativo, do quadro de pessoal deste Instituto, com efeitos à data do parecer.
+[nome], auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde, em 2008.12.30 - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente administrativo, do quadro de pessoal deste Instituto, com efeitos à data do parecer.
 
 25 de Fevereiro de 2009. - O Vogal do Conselho Directivo, José Mendes Ribeiro.
 

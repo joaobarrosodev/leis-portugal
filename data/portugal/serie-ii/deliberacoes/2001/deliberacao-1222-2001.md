@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1222/2001
 
-Deliberação n.º 1222/2001. - A firma Schering - Plough Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Renpress, comprimido 6 mg, concedida em 3 de Agosto de 1996, consubstanciada na autorização com os registos n.os 2433498 e 2433597.
+Deliberação n.º 1222/2001. - A firma Schering - [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Renpress, comprimido 6 mg, concedida em 3 de Agosto de 1996, consubstanciada na autorização com os registos n.os 2433498 e 2433597.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Renpress, comprimido 6 mg, nas apresentações de blister - 15 unidades e blister - 30 unidades.
 
-Assim, a pedido da sociedade Schering - Plough Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Renpress, comprimido 6 mg, consubstanciada nos registos n.os 2433498 e 2433597, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Schering - [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Renpress, comprimido 6 mg, consubstanciada nos registos n.os 2433498 e 2433597, e anular os respectivos registos no INFARMED.
 
 12 de Julho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

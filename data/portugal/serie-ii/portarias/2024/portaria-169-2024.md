@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:839796297:por
 title: Portaria n.º 169/2024
 short_title: null
-summary: Nomeação do Capitão-Tenente Philippe Dias para o cargo «OSO EOS 0020 - Course Director/Instructor» no NATO Special
-  Operations Headquarters (NSHQ), em Mons, Bélgica
+summary: Nomeação do Capitão-Tenente [nome] para o cargo «[nome] 0020 - Course Director/Instructor» no NATO Special Operations
+  Headquarters (NSHQ), em Mons, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 23400, CTEN FZ Philippe Dias, para o cargo «OSO EOS 0020 - Course Director/Instructor» no NATO Special Operations Headquarters (NSHQ), em Mons, Bélgica, em substituição do 08119398, TCOR INF Paulo Alexandre Martins Cardoso Soares, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], CTEN FZ [nome], para o cargo «[nome] 0020 - Course Director/Instructor» no NATO Special Operations Headquarters (NSHQ), em Mons, Bélgica, em substituição do [número], TCOR INF [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

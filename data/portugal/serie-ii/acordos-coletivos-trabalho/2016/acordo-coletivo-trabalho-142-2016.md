@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,11 +320,11 @@ Santo André, 17 de janeiro de 2014.
 
 Pela Entidade Empregadora Pública:
 
-Pela Junta de Freguesia de Santo André, o Presidente da Junta de Freguesia, Jaime António Pereira Pires de Cáceres.
+Pela Junta de Freguesia de Santo André, o Presidente da Junta de Freguesia, [nome].
 
 Pela Associação Sindical:
 
-Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, José Paulo Caetano Gonçalves, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, [nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 4 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 7/2016, a fls. 2 do Livro n.º 2.
 

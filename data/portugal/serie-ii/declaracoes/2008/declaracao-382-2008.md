@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2406285:por
 title: Declaração n.º 382/2008
 short_title: null
-summary: Punição aplicada a militar da GNR, soldado n.º 1980600, Valter Luís da Rosa Alves Gomes, da Brigada de Trânsito
+summary: Punição aplicada a militar da GNR, soldado n.º [número], [nome], da Brigada de Trânsito
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho do Secretário de Estado da Administração Interna de 9 de Outubro de 2008.
 
-Foi punido com a pena disciplinar de cento e oitenta (180) dias de suspensão agravada, suspensa pelo período de três (3) anos nos termos do n.º 1, do artigo 44.º, do RDGNR, por violação do artigo 9.º, n.º 1 e n.º 2, alínea a), do artigo 12.º, n.º 1 e n.º 2, alíneas i) e l), do artigo 13.º, n.º 1 e n.º 2, alínea a), do artigo 14.º, n.º 1 e n.º 2, alíneas a) e l), e do artigo 17.º, n.º 1 e n.º 2, alínea b), o soldado n.º 1980600 - Valter Luís da Rosa Alves Gomes, da Brigada de Trânsito da Guarda Nacional Republicana.
+Foi punido com a pena disciplinar de cento e oitenta (180) dias de suspensão agravada, suspensa pelo período de três (3) anos nos termos do n.º 1, do artigo 44.º, do RDGNR, por violação do artigo 9.º, n.º 1 e n.º 2, alínea a), do artigo 12.º, n.º 1 e n.º 2, alíneas i) e l), do artigo 13.º, n.º 1 e n.º 2, alínea a), do artigo 14.º, n.º 1 e n.º 2, alíneas a) e l), e do artigo 17.º, n.º 1 e n.º 2, alínea b), o soldado n.º [número] - [nome], da Brigada de Trânsito da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

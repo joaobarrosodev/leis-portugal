@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,7 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:numero:resolucao:30/94
-  label: EXONERADO JOÃO MIGUEL BRAZ FRADE, PELA RES 30/94IIS DE 09-DEZ DA PCM DR.IIS [296] DE 24/DEZ/1994
+  label: EXONERADO [nome], PELA RES 30/94IIS DE 09-DEZ DA PCM DR.IIS [296] DE 24/DEZ/1994
   source: null
   date: '1994-12-24'
 article_structure:

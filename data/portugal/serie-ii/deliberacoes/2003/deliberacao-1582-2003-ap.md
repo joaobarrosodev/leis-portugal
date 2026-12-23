@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1582/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Outubro de 2003, com o parecer favorável das instituições intervenientes:
 
-Isabel Fernanda Campos Teixeira, enfermeira do nível 1 - autorizada a transferência do quadro de pessoal do Hospital São Gonçalo, S. A., para lugar idêntico do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
+[nome], enfermeira do nível 1 - autorizada a transferência do quadro de pessoal do Hospital São Gonçalo, S. A., para lugar idêntico do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
 
 27 de Outubro de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

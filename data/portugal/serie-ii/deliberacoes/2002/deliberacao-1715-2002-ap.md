@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1715/2002 - AP. - Por deliberação de 23 de Julho de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Marco Adriano Sousa Silva - deliberado celebrar contrato de trabalho a termo certo como assistente administrativo, pelo período de três meses, trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos reportados a 23 de Julho de 2002.
+[nome] - deliberado celebrar contrato de trabalho a termo certo como assistente administrativo, pelo período de três meses, trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos reportados a 23 de Julho de 2002.
 
 29 de Julho de 2002. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

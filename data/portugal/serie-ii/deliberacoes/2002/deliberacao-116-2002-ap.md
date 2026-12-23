@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 116/2002 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido pelo período de um ano, com início em 1 de Outubro de 2001, aos seguintes enfermeiros:
 
-Ângelo Alves Vinhas.
+[nome].
 
-Maria Celina Tavares Pinto.
+[nome].
 
-Rosalina Maria Pinto Lopes Garcia.
+[nome].
 
-Sara Maria Silva Pinheiro.
+[nome].
 
 21 de Novembro de 2001. - O Administrador-Delegado, Carlos Alberto.

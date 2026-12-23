@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 876/2004 - AP. - Por deliberação do conselho de administração do Hospital de Joaquim Urbano de 30 de Março de 2004:
 
-Maria do Carmo Cardoso Baptista Amaral e Maria Margarida Peixoto dos Santos - nomeadas definitivamente, precedendo concurso interno de ingresso, auxiliares de acção médica, escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas definitivamente, precedendo concurso interno de ingresso, auxiliares de acção médica, escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Abril de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

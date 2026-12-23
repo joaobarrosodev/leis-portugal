@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2913313:por
 title: Declaração de Rectificação n.º 336/2011
 short_title: null
-summary: Rectificação do nome do Dr. Eduardo Magalhães
+summary: Rectificação do nome do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 336/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 2480/2011 (2.ª série), no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, rectifica-se que onde se lê «João Eduardo Folque Sousa Magalhães» deve ler-se «Eduardo Folque de Sousa Magalhães».
+Por ter saído com inexactidão o despacho (extracto) n.º 2480/2011 (2.ª série), no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
-3 de Fevereiro de 2011. - O Juiz-Secretário, Luís Miguel Vaz da Fonseca Martins.
+3 de Fevereiro de 2011. - O Juiz-Secretário, [nome].
 
 204306546

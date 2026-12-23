@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1503032:por
 title: Deliberação n.º 2325/2008
 short_title: null
-summary: Licenciada Maria Regina Limão de Andrade - reinício de funções a titulo transitório
+summary: Licenciada [nome] - reinício de funções a titulo transitório
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 15 de Julho de 2008:
 
-Licenciada Maria Regina Limão de Andrade - com a categoria de assessor principal, da carreira técnica superior, reinicia funções a título transitório, nos termos do n.º 1 do artigo 27.º e n.º 1 do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, no Instituto Nacional de Medicina Legal, I. P. - Delegação do Sul - a partir de 28 de Julho de 2008, na carreira, categoria, escalão e índice que detinha no serviço de origem à data da colocação em situação de mobilidade especial, na sequência de procedimento registado no Portal Sigame, com o código de oferta n.º P20083496. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciada [nome] - com a categoria de assessor principal, da carreira técnica superior, reinicia funções a título transitório, nos termos do n.º 1 do artigo 27.º e n.º 1 do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, no Instituto Nacional de Medicina Legal, I. P. - Delegação do Sul - a partir de 28 de Julho de 2008, na carreira, categoria, escalão e índice que detinha no serviço de origem à data da colocação em situação de mobilidade especial, na sequência de procedimento registado no Portal Sigame, com o código de oferta n.º P20083496. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 7 de Agosto de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Para os devidos efeitos, declara-se que o [Aviso n.º 2043/2024](https://diariod
 
 Onde se lê:
 
-"Nos termos e em cumprimento do disposto na alínea d), do n.º 1, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que o leitor João Miguel Ribeirete Lopes Rodrigues, a exercer funções na Coordenação de Ensino Português no Estrangeiro na Argentina, cessou a sua comissão de serviço a 18 de setembro de 2023."
+"Nos termos e em cumprimento do disposto na alínea d), do n.º 1, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que o leitor [nome], a exercer funções na Coordenação de Ensino Português no Estrangeiro na Argentina, cessou a sua comissão de serviço a 18 de setembro de 2023."
 
 deve ler-se:
 
-"Nos termos e em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que o leitor João Miguel Ribeirete Lopes Rodrigues, a exercer funções em Buenos Aires, cessou a sua comissão de serviço a 18 de setembro de 2023."
+"Nos termos e em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que o leitor [nome], a exercer funções em [nome], cessou a sua comissão de serviço a 18 de setembro de 2023."
 
 4 de junho de 2024. - A Vogal do Conselho Diretivo, Paula Pedro Loureiro.
 

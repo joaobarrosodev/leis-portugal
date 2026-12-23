@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho Conjunto n.º 706/2005
 
-Despacho conjunto n.º 706/2005. - Considerando que, ao abrigo dos n.os 1 e 2 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril, e pelo despacho n.º 15 045/2005, publicado no Diário da República, 2.ª série, de 11 de Julho de 2005, foi Sónia Cristina Campos Ferreira afecta ao quadro transitório criado na Direcção-Geral da Administração Pública;
+Despacho conjunto n.º 706/2005. - Considerando que, ao abrigo dos n.os 1 e 2 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril, e pelo despacho n.º 15 045/2005, publicado no Diário da República, 2.ª série, de 11 de Julho de 2005, foi [nome] afecta ao quadro transitório criado na Direcção-Geral da Administração Pública;
 
 Considerando o interesse manifestado pelo Instituto do Emprego e Formação Profissional, I. P., Delegação Regional do Norte, na integração da referida funcionária no seu quadro de pessoal;
 

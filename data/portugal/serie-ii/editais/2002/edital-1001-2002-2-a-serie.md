@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,18 +156,18 @@ b) Possuir experiência profissional no ensino superior politécnico.
 
 Júri do concurso:
 
-Presidente - Mestre José Luís Meneses Correia (professor-adjunto da ESEV).
+Presidente - Mestre [nome] (professor-adjunto da ESEV).
 
 Vogais efectivos:
 
-Prof.ª Doutora Ana Paula de Oliveira Cardoso (professora-adjunta da ESEV).
+Prof.ª [nome] (professora-adjunta da ESEV).
 
-Mestre António Augusto Gaspar Ribeiro (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
-Fernando Baltazar Moreira Duarte (professor-adjunto da ESTV).
+[nome] (professor-adjunto da ESTV).
 
 Vogal suplente:
 
-Mestre Cecília Maria Martins Agostinho (professora-adjunta da ESTV).
+Mestre [nome] (professora-adjunta da ESTV).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

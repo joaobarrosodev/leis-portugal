@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração n.º 3/2004 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Coimbra, por deliberação de 29 de Dezembro de 2003, a pedido da Câmara Municipal de Coimbra, declarou a utilidade pública da expropriação, com carácter urgente, e autorizou a posse administrativa das parcelas de terreno a seguir identificadas e assinaladas na planta anexa:
 
-Parcela B - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 7533 m2, pertencente a [nome], residente na [morada];
+Parcela B - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo [número], sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 7533 m2, pertencente a [nome], residente na [morada];
 
-Parcela C - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 2924 m2, pertencente a [nome], residente na [morada].
+Parcela C - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo [número], sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 2924 m2, pertencente a [nome], residente na [morada].
 
 A expropriação tem por fim a construção da Circular Externa de Coimbra - ligação Portela/Quinta da Fonte.
 

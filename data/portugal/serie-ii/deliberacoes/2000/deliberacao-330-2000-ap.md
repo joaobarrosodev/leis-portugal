@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 330/2000 - AP. - Por deliberação de 19 de Janeiro de 2000 do conselho de administração deste Hospital:
 
-Maria Elisabete de Castro Resende Correia e Maria da Graça Feliz dos Santos e Silva de Sousa, enfermeiras graduadas, com nomeação definitiva em lugar do quadro de pessoal - autorizada a concessão de licença sem vencimento de longa duração, com início a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras graduadas, com nomeação definitiva em lugar do quadro de pessoal - autorizada a concessão de licença sem vencimento de longa duração, com início a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Fevereiro de 2000. - O Administrador-Delegado, Fernando Neto.

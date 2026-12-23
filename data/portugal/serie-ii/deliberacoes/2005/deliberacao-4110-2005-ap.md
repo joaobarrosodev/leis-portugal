@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4110/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 11 de Novembro de 2005:
 
-Ana Isabel Mota Roboredo Amante - autorizada a renovação de um contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 2, pelo período de três meses, a partir de 17 de Novembro de 2005.
+[nome] - autorizada a renovação de um contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 2, pelo período de três meses, a partir de 17 de Novembro de 2005.
 
 28 de Novembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

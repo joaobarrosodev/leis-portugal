@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Oficiais RHL RC:
 
 Tenentes:
 
-ALF RHL 109162-L, Cláudio Manuel Ribeiro Pina Fernandes - CPSIFA.
+ALF RHL [número], [nome] - CPSIFA.
 
-ALF RHL 109152-C, Paula Alexandra Lopes da Rocha - CPSIFA.
+ALF RHL [número], [nome] - CPSIFA.
 
-ALF RHL 111967-C, Luís Filipe André Gonçalves - CAVFA.
+ALF RHL [número], [nome] - CAVFA.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 1999.
 

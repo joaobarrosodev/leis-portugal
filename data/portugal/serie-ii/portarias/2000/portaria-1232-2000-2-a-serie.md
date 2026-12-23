@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Portaria n.º 1232/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais TMMEL - major:
 
-CAP TMMEL Q (045162-C) Carlos Alberto Marques Gonçalves - BA4.
+CAP TMMEL Q ([número]) [nome] - BA4.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TMMEL (008832-D) Manuel João Martins Carvalho, verificada em 30 de Abril de 2000.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TMMEL ([número]) [nome], verificada em 30 de Abril de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 30 de Abril de 2000.
 

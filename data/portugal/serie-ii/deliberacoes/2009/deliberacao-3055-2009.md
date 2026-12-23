@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2546583:por
 title: Deliberação n.º 3055/2009
 short_title: null
-summary: Delegação de competências na licenciada Carla Irene Costa Farto
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, o Conselho Directivo delibera:
 
-1 - Delegar na Licenciada Carla Irene da Costa Farto as competências inerentes à Secção de Processo Executivo Lisboa I, nos termos da [Deliberação n.º 1601/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/1601-2008-1183551), de 22 de Maio de 2008, publicada no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2008, alterada pela deliberação n.º 538/2009, de 5 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro;
+1 - Delegar na Licenciada [nome] as competências inerentes à Secção de Processo Executivo Lisboa I, nos termos da [Deliberação n.º 1601/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/1601-2008-1183551), de 22 de Maio de 2008, publicada no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2008, alterada pela deliberação n.º 538/2009, de 5 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro;
 
 2 - A presente delegação de competências produz efeitos a 15 de Abril de 2009.
 
-7 de Maio de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco.
+7 de Maio de 2009. - O Conselho Directivo: [nome] - [nome] - [nome].
 
 202537214

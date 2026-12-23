@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Portaria n.º 1131/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes subtenentes da classe de técnicos superiores navais:
 
-9100195, STEN TSN GRAD 2TEN Mónica Sofia de Sousa Maymone.
+[número], [nome] 2TEN [nome].
 
-9100894, STEN TSN GRAD 2TEN Mariana Cirne de Vasconcelos Araújo de Brito.
+[número], [nome] 2TEN [nome].
 
 Satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Setembro de 2004, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 9101000, segundo-tenente da classe de técnicos superiores navais Nuno Alexandre Mendes Flores.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número], segundo-tenente da classe de técnicos superiores navais [nome].
 
 18 de Outubro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

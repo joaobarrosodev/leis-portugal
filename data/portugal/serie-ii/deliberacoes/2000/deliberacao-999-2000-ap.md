@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 999/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Abril de 2000:
 
-Sandra Cristina Duarte de Almeida Pombo e Almiro Lopes Pombo, certo, neste Hospital - nomeados, por urgente conveniência de serviço, enfermeiros, nível 1, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 14 de Abril de 2000, cessando nesta data os referidos contratos. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], certo, neste Hospital - nomeados, por urgente conveniência de serviço, enfermeiros, nível 1, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 14 de Abril de 2000, cessando nesta data os referidos contratos. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,27 +96,27 @@ O preço base é de 4.380.770,82(euro) (quatro milhões trezentos e oitenta mil 
 
 Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, as entidades convidadas a apresentar proposta são as seguintes:
 
-Ramos Catarino, S. A.
+[nome], S. A.
 
-A. Baptista de Almeida, S. A.
+[nome], S. A.
 
-Teixeira Duarte, Engenharia e Construções, S. A.
+[nome], Engenharia e Construções, S. A.
 
 H.C.T. - Construções, S. A.
 
 Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo D.L 18/2008, de 29 de Janeiro, foi designado o seguinte Júri:
 
-Eng.ª Maria Águeda Simões de Almeida Matos
+Eng.ª [nome]
 
-Eng.º António Manuel André Paredes da Silva
+Eng.º [nome]
 
-Eng.ª Teresa Dinora Ferreira Cardoso
+Eng.ª [nome]
 
 Suplentes:
 
-Sónia Alexandra Simões Mota dos Santos Vidal
+[nome]
 
-Dr.ª Maria da Rosário Ferreira da Silva Eulálio
+Dr.ª [nome]
 
 Foi também aprovada a delegação de competências no júri, ao abrigo do artigo 69.º, do CCP para a prática de actos e operações materiais necessários ao respectivo procedimento.
 

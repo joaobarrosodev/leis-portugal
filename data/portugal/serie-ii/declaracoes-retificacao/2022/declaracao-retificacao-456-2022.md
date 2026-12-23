@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Declaração de Retificação n.º 456/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 8568/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8568-2022-182605556), publicado no Diário da República, 2.ª série, n.º 81, de 27 de abril de 2022, relativo à notificação de início da instrução do processo disciplinar n.º 01/2022/DAGRH-AJ ao trabalhador Sérgio Luís Casaca Antunes, retifica-se, nos termos do artigo 174.º do Código do Procedimento Administrativo, que onde se lê «que na sequência do despacho de 04/03/2019, no uso da competência delegada» deve ler-se «que na sequência do despacho de 04/03/2022, no uso da competência delegada».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 8568/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8568-2022-182605556), publicado no Diário da República, 2.ª série, n.º 81, de 27 de abril de 2022, relativo à notificação de início da instrução do processo disciplinar n.º 01/2022/DAGRH-AJ ao trabalhador [nome], retifica-se, nos termos do artigo 174.º do Código do Procedimento Administrativo, que onde se lê «que na sequência do despacho de 04/03/2019, no uso da competência delegada» deve ler-se «que na sequência do despacho de 04/03/2022, no uso da competência delegada».
 
-27 de abril de 2022. - O Instrutor, Luís Miguel da Silva Benavente.
+27 de abril de 2022. - O Instrutor, [nome].
 
 315303024

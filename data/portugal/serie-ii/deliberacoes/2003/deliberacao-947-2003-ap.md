@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 947/2003 - AP. - Por deliberação do conselho de administração de 9 de Julho de 2003:
 
-Flávio Guimarães Videira - nomeado, precedendo concurso, para a categoria de assistente de cirurgia geral, do quadro do pessoal do Centro Hospitalar da Póvoa de Varzim/ Vila do Conde, com efeitos a 20 de Agosto de 2003, ficando exonerado do lugar que ocupava no Hospital Distrital de Lamego, a partir da referida data.
+[nome] - nomeado, precedendo concurso, para a categoria de assistente de cirurgia geral, do quadro do pessoal do Centro Hospitalar da Póvoa de Varzim/ Vila do Conde, com efeitos a 20 de Agosto de 2003, ficando exonerado do lugar que ocupava no Hospital Distrital de Lamego, a partir da referida data.
 
 16 de Julho de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

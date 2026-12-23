@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1669287:por
 title: Deliberação n.º 1620/2012
 short_title: null
-summary: Dr.ª Natividade do Rosário Vale Caveiro Lemos da Silva - mobilidade interna na categoria
+summary: Dr.ª [nome] - mobilidade interna na categoria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.), em sessão de 30 de dezembro de 2011:
 
-Dr.ª Natividade do Rosário Vale Caveiro Lemos da Silva, assistente de medicina legal - autorizada a mobilidade interna na categoria para a Delegação do Centro do INML, I. P., com efeitos a partir de 3 de janeiro de 2012, ao abrigo do disposto nos artigos 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro.
+Dr.ª [nome], assistente de medicina legal - autorizada a mobilidade interna na categoria para a Delegação do Centro do INML, I. P., com efeitos a partir de 3 de janeiro de 2012, ao abrigo do disposto nos artigos 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro.
 
 (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Para os devidos efeitos torna-se público que o aviso n.º 4905/2011, publicado 
 
 «Candidatos aprovados:
 
-(*) Albina Purificação Pereira A. Lourenço - 16,53 valores
+(*) [nome] - 16,53 valores
 
-(*) Lucinda Fortunato Gamito - 15,13 valores
+(*) [nome] - 15,13 valores
 
-Sandra Júlia Farias Gonçalves Camarão - 17,73 valores
+[nome] - 17,73 valores
 
 (*) Candidatos em Mobilidade Especial»
 
@@ -100,63 +102,63 @@ Deve ler-se:
 
 Candidatos aprovados:
 
-(*) 1.º Albina Purificação Pereira A. Lourenço - 16,53 valores.
+(*) 1.º [nome] - 16,53 valores.
 
-(*) 2.º Lucinda Fortunato Gamito - 15,13 valores.
+(*) 2.º [nome] - 15,13 valores.
 
-3.º Sandra Júlia Farias Gonçalves Camarão - 17,73 valores.
+3.º [nome] - 17,73 valores.
 
-4.º Vitorina Maria Ricardo de Sousa Godinho - 17,30 valores.
+4.º [nome] - 17,30 valores.
 
-5.º Cátia Sofia da Silva Azevedo - 17,30 valores.
+5.º [nome] - 17,30 valores.
 
-6.º Maria Luísa da Conceição R. Gonçalves - 17,30 valores.
+6.º [nome] - 17,30 valores.
 
-7.º Vânia Sofia Ramos da Palma - 17,00 valores.
+7.º [nome] - 17,00 valores.
 
-8.º Isabel Marina Pereira de Campos Lopes - 16,50 valores.
+8.º [nome] - 16,50 valores.
 
-9.º Maria Isabel Martins dos Santos - 15,75 valores.
+9.º [nome] - 15,75 valores.
 
-10.º Susete da Conceição Mira do Rosário - 15,25 valores.
+10.º [nome] - 15,25 valores.
 
-11.º Ana Glória Veiga Custódio - 15,25 valores.
+11.º [nome] - 15,25 valores.
 
-12.º Paulo Alexandre Rodrigues Lopes - 15,25 valores.
+12.º [nome] - 15,25 valores.
 
-13.º Galina Ivanovna Grinina - 15,25 valores.
+13.º [nome] - 15,25 valores.
 
-14.º Noélia Isabel Ferreira Duarte Setério - 14,93 valores.
+14.º [nome] - 14,93 valores.
 
-15.º Cármen Isabel Caetano Rocha Freitas - 14,50 valores.
+15.º [nome] - 14,50 valores.
 
-16.º Patrícia Maria Gonçalves Pereira - 14,50 valores.
+16.º [nome] - 14,50 valores.
 
-17.º Isabel Marta Alves Queiroz - 14,25 valores.
+17.º [nome] - 14,25 valores.
 
-18.º Maria Cecília Mendes Cavaco Rosa - 14,25 valores.
+18.º [nome] - 14,25 valores.
 
-19.º Magda Alexandra da P. C. S. Gonçalves - 14,10 valores.
+19.º [nome] - 14,10 valores.
 
-20.º Ana Cristina da Silva Matos - 13,80 valores.
+20.º [nome] - 13,80 valores.
 
-21.º Estela Sofia Brissos Domingos Messias - 13,50 valores.
+21.º [nome] - 13,50 valores.
 
-22.º Maria Silvéria Soares da Costa Beja Vilhena - 13,00 valores.
+22.º [nome] - 13,00 valores.
 
-23.º Anabela Ruivinho dos Santos Braz - 12,75 valores.
+23.º [nome] - 12,75 valores.
 
-24.º Tânia Cristina Campos Guerreiro - 12,00 valores.
+24.º [nome] - 12,00 valores.
 
-25.º Cristina Manuela Nunes Silva - 11,78 valores.
+25.º [nome] - 11,78 valores.
 
-26.º Marisa Alexandra Neves Gonçalves - 11,75 valores.
+26.º [nome] - 11,75 valores.
 
-27.º Rute Isabel Cruz Silva Gonçalves - 11,50 valores.
+27.º [nome] - 11,50 valores.
 
-28.º Telma Alexandra da Silva Guerreiro - 11,25 valores.
+28.º [nome] - 11,25 valores.
 
-29.º Vitalina M.ª de Assunção Branquinho Leite - 10,25 valores.
+29.º Vitalina M.ª de [nome] - 10,25 valores.
 
 (*) Candidatos em mobilidade especial.
 

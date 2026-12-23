@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Declaração de rectificação n.º 999/2009
 
 Para os devidos efeitos se rectifica a deliberação (extracto) 802/2009, inserida no Diário da República, 2.ª Série, n.º 57, de 23 de Março de 2009, na página 10906, no n.º 3:
 
-Onde se lê "De Abrantes, Constância, Mação e Sardoal - Licenciado Fernando José Siborro de Azevedo" deve ler-se "De Abrantes, Constância e Sardoal - Licenciado Fernando José Siborro de Azevedo";
+Onde se lê "De Abrantes, Constância, Mação e Sardoal - Licenciado [nome]" deve ler-se "De Abrantes, [nome] - Licenciado [nome]";
 
-Onde se lê "De Ferreira do Zêzere - Licenciado Luís Araújo de Carvalho" deve ler-se "De Ferreira do Zêzere - Licenciado Rafael Sanchez Alvarez";
+Onde se lê "De Ferreira do Zêzere - Licenciado [nome]" deve ler-se "De Ferreira do Zêzere - Licenciado [nome]";
 
-Onde se lê "De Torres Novas - Licenciada Ana Maria Garcia Luzio Mendes" deve ler-se "De Torres Novas - Licenciada Ana Marta Garcia Luzio Mendes;
+Onde se lê "De Torres Novas - Licenciada [nome]" deve ler-se "De Torres Novas - Licenciada [nome];
 
-É aditado "De Mação - Licenciado António José de Novais Tavares"
+É aditado "De Mação - Licenciado [nome]"
 
 26 de Março de 2009. - O Presidente do Conselho Directivo, Rui Gentil de Portugal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 202/2000. - Por deliberação da comissão directiva do INOFOR - Instituto para a Inovação na Formação de 31 de Janeiro de 2000, precedida de despacho autorizador do secretário-geral do Ministério da Economia de 4 de Fevereiro de 2000:
 
-Francelino Nunes, técnico superior de 2.ª classe do quadro de pessoal da Secretaria-Geral do Ministério da Economia - transferido para lugar de idêntica categoria do quadro de pessoal do INOFOR, com efeitos a 1 de Fevereiro de 2000, ficando, a partir desta data, desvinculado do lugar anterior. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 2.ª classe do quadro de pessoal da Secretaria-Geral do Ministério da Economia - transferido para lugar de idêntica categoria do quadro de pessoal do INOFOR, com efeitos a 1 de Fevereiro de 2000, ficando, a partir desta data, desvinculado do lugar anterior. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-14 de Fevereiro de 2000. - Pela Comissão Directiva, a Vice-Presidente, Maria Engrácia Cardim.
+14 de Fevereiro de 2000. - Pela Comissão Directiva, a Vice-Presidente, [nome].

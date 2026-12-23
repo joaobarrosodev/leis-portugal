@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1829548:por
 title: Portaria (extrato) n.º 274/2012
 short_title: null
-summary: Concede a Medalha Naval de Vasco da Gama, ao Professor Doutor Mário Júlio Brito de Almeida Costa
+summary: Concede a Medalha Naval de Vasco da Gama, ao Professor Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Portaria (extrato) n.º 274/2012
 
-O Senhor Professor Doutor Mário Júlio Brito de Almeida Costa desempenha as funções de membro da Comissão do Domínio Público Marítimo, na qualidade de individualidade de reconhecido mérito, desde agosto de 1995.
+O Senhor Professor Doutor [nome] desempenha as funções de membro da Comissão do Domínio Público Marítimo, na qualidade de individualidade de reconhecido mérito, desde agosto de 1995.
 
-No decurso deste dilatado período de cerca de 17 anos, o Senhor Professor Doutor Almeida Costa, pessoa de fino trato e genuíno sentido de humor, evidenciou de forma marcante a sua sólida formação jurídica, reconhecida no âmbito nacional e internacional, para além de uma larga experiência no tratamento de questões do foro jurídico, com intervenções muito oportunas e respeitadas pelos restantes membros da Comissão do Domínio Público Marítimo, junto dos quais granjeou elevada consideração e estima.
+No decurso deste dilatado período de cerca de 17 anos, o Senhor Professor Doutor [nome], pessoa de fino trato e genuíno sentido de humor, evidenciou de forma marcante a sua sólida formação jurídica, reconhecida no âmbito nacional e internacional, para além de uma larga experiência no tratamento de questões do foro jurídico, com intervenções muito oportunas e respeitadas pelos restantes membros da Comissão do Domínio Público Marítimo, junto dos quais granjeou elevada consideração e estima.
 
-Para além da sua inestimável riqueza humana no que respeita às qualidades morais, profissionais, sociais e elevada elegância no relacionamento, há a sublinhar no Senhor Professor Doutor Almeida Costa a sua permanente disponibilidade e satisfação pessoal - bastas vezes por si referida - para contribuir com as suas sempre oportunas e judiciosas intervenções nas sessões plenárias da Comissão, decerto fruto da sua longa e variadíssima experiência e saber de conceituado jurista, procurando sempre gerar consensos nas questões eminentemente do foro jurídico que, naturalmente, por vezes, suscitam vivo debate entre os membros da Comissão.
+Para além da sua inestimável riqueza humana no que respeita às qualidades morais, profissionais, sociais e elevada elegância no relacionamento, há a sublinhar no Senhor Professor Doutor [nome] a sua permanente disponibilidade e satisfação pessoal - bastas vezes por si referida - para contribuir com as suas sempre oportunas e judiciosas intervenções nas sessões plenárias da Comissão, decerto fruto da sua longa e variadíssima experiência e saber de conceituado jurista, procurando sempre gerar consensos nas questões eminentemente do foro jurídico que, naturalmente, por vezes, suscitam vivo debate entre os membros da Comissão.
 
-De realçar ainda, a assiduidade e pontualidade do Senhor Professor Doutor Almeida Costa às sessões plenárias da Comissão, algumas vezes privando-o do convívio e assistência familiar, que lhe é requerida, o que revela o seu altíssimo sentido de missão e de serviço público.
+De realçar ainda, a assiduidade e pontualidade do Senhor Professor Doutor [nome] às sessões plenárias da Comissão, algumas vezes privando-o do convívio e assistência familiar, que lhe é requerida, o que revela o seu altíssimo sentido de missão e de serviço público.
 
-Pelo exposto, é de elementar justiça enaltecer o elevado padrão de qualidades morais, profissionais, reconhecidas qualificações académico-jurídicas e relevante dedicação à causa pública, exuberantemente demonstradas pelo Senhor Professor Doutor Almeida Costa, enquanto membro da Comissão do Domínio Público Marítimo na qualidade de individualidade de reconhecido mérito, considerando que os seus relevantes serviços contribuíram significativamente para a eficiência e eficácia da Comissão do Domínio Público Marítimo e, consequentemente, para o prestígio da Marinha no plano académico-jurídico.
+Pelo exposto, é de elementar justiça enaltecer o elevado padrão de qualidades morais, profissionais, reconhecidas qualificações académico-jurídicas e relevante dedicação à causa pública, exuberantemente demonstradas pelo Senhor Professor Doutor [nome], enquanto membro da Comissão do Domínio Público Marítimo na qualidade de individualidade de reconhecido mérito, considerando que os seus relevantes serviços contribuíram significativamente para a eficiência e eficácia da Comissão do Domínio Público Marítimo e, consequentemente, para o prestígio da Marinha no plano académico-jurídico.
 
-Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de "Vasco da Gama" ao Professor Doutor Mário Júlio Brito de Almeida Costa.
+Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de "Vasco da Gama" ao Professor Doutor [nome].
 
 03-05-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

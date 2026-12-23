@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743661:por
 title: Deliberação n.º 611/2008
 short_title: null
-summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., no vogal José Manuel Pinheiro
-  da Silva e Sá
+summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., no vogal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +110,7 @@ Com efeito, tendo transitado para a esfera de responsabilidades do ISS, I. P. as
 
 Ficaram, assim, alterados os pressupostos em que assentou a afectação inicial das áreas de intervenção deste organismo pelos membros do conselho directivo. Daí a necessidade de se proceder à redistribuição dessas áreas de actuação, facto que veio a suceder pela deliberação n.º 87/2007, de 16 de Agosto, do conselho directivo, amplamente divulgada pela Intranet deste organismo.
 
-1 - Sendo certo que o dirigente em causa é responsável por duas grandes áreas de actuação a que correspondem outros tantos departamentos que irão assumir gradualmente a natureza de serviços comuns ou partilhados por todos os outros serviços do ISS, designados por áreas de administração geral pela nova orgânica do ISS, I. P., o Conselho Directivo delibera delegar no Vogal José Manuel Pinheiro da Silva e Sá, com a faculdade de subdelegação, ao abrigo das normas constantes do artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do artigo 5.º, n.º 4 da Lei Orgânica do ISS, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, a competência para, no âmbito dos artigos 13.º e 14.º do mesmo diploma, coordenar as áreas de gestão financeira e de administração e património, para superintender na respectiva actividade, propondo as orientações técnicas que achar por boas e adequadas à sua prossecução e emitindo as instruções relativas às matérias com ela relacionadas, para despachar e decidir todos os processos e assuntos relativos às matérias descritas naqueles artigos, respeitado que seja o alcance e os limites das delegações de competências que vierem a ser conferidos pela mesma via ao Centro Nacional de Pensões (CNP) e aos centros distritais, designadamente:
+1 - Sendo certo que o dirigente em causa é responsável por duas grandes áreas de actuação a que correspondem outros tantos departamentos que irão assumir gradualmente a natureza de serviços comuns ou partilhados por todos os outros serviços do ISS, designados por áreas de administração geral pela nova orgânica do ISS, I. P., o Conselho Directivo delibera delegar no Vogal [nome], com a faculdade de subdelegação, ao abrigo das normas constantes do artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do artigo 5.º, n.º 4 da Lei Orgânica do ISS, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, a competência para, no âmbito dos artigos 13.º e 14.º do mesmo diploma, coordenar as áreas de gestão financeira e de administração e património, para superintender na respectiva actividade, propondo as orientações técnicas que achar por boas e adequadas à sua prossecução e emitindo as instruções relativas às matérias com ela relacionadas, para despachar e decidir todos os processos e assuntos relativos às matérias descritas naqueles artigos, respeitado que seja o alcance e os limites das delegações de competências que vierem a ser conferidos pela mesma via ao Centro Nacional de Pensões (CNP) e aos centros distritais, designadamente:
 
 1.1 - Gerir os recursos financeiros e patrimoniais e autorizar, nos termos legais, as despesas inerentes ao funcionamento dos serviços do ISS;
 

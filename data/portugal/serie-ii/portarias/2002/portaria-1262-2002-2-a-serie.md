@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de oficiais TINF:
 
 ALF GRAD TEN:
 
-TEN TINF 102351-K, António Jorge de Brito Valente - DINFA.
+TEN TINF [número], [nome] - DINFA.
 
-TEN TINF 106877-G, Fernanda Maria Alves Paulo - DINFA.
+TEN TINF [número], [nome] - DINFA.
 
-TEN TINF 102346-C, Pedro Miguel da Silva Simões - DINFA.
+TEN TINF [número], [nome] - DINFA.
 
-TEN TINF 106854-H, Lucília de Fátima Graça Vieira - DINFA.
+TEN TINF [número], [nome] - DINFA.
 
 ALF:
 
-ASPOFG TINF 107584-F, Maria Cristina de Lacerda Sotta - DINFA.
+ASPOFG TINF [número], [nome] - DINFA.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 

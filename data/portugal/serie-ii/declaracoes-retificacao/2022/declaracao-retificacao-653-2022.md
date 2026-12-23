@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 653/2022
 
-Por ter saído com inexatidão o [Aviso n.º 14132/2022](https://diariodarepublica.pt/dr/detalhe/aviso/14132-2022-186145574), publicado no Diário da República, 2.ª série, n.º 136, de 15 de julho de 2022, retifica-se que onde se lê «Cristina Amado Vasco» deve ler-se «Cristiana Amado Vasco».
+Por ter saído com inexatidão o [Aviso n.º 14132/2022](https://diariodarepublica.pt/dr/detalhe/aviso/14132-2022-186145574), publicado no Diário da República, 2.ª série, n.º 136, de 15 de julho de 2022, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de julho de 2022. - A Diretora do Departamento de Recursos Humanos, Fátima de Almeida.
 

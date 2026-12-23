@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 279/2004 - AP. - Por deliberação do conselho de administração de 27 de Novembro de 2003, ratificada pelo conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 29 de Dezembro de 2003:
 
-João Pedro Garcia Martins - contratado em regime de contrato de trabalho a termo certo como auxiliar de apoio e vigilância, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 2 de Dezembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratado em regime de contrato de trabalho a termo certo como auxiliar de apoio e vigilância, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 2 de Dezembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Janeiro de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

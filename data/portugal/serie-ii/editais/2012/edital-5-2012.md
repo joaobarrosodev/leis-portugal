@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,23 +215,23 @@ Presidente: Prof. Doutor Jorge Manuel Moreira Gonçalves, Vice-Reitor da Univers
 
 Vogais:
 
-Prof. Doutor Luís Carlos Gama Pereira, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof. Doutor António Manuel Nunes Mateus, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Prof. Doutor João José Cardoso Pais, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Prof.ª Doutora Graciette Tavares, Professora Catedrática da Universidade do Minho;
+Prof.ª [nome], Professora Catedrática da Universidade do Minho;
 
-Prof. Doutor Eduardo Anselmo Ferreira da Silva, Professor Catedrático da Universidade de Aveiro;
+Prof. [nome], Professor Catedrático da Universidade de Aveiro;
 
-Prof. Doutor César Freire de Andrade, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Prof.ª Doutora Ana Margarida Ribeiro Neiva, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof.ª [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof. Doutor Fernando Manuel Pereira de Noronha, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Prof.ª Doutora Deolinda Maria dos Santos Flores Marcelo da Fonseca, Professora Catedrática da Faculdade de Ciências da Universidade do Porto.
+Prof.ª [nome], Professora Catedrática da Faculdade de Ciências da Universidade do Porto.
 
 VIII - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

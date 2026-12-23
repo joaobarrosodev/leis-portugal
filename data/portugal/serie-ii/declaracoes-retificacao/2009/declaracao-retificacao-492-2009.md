@@ -4,8 +4,7 @@ id: pt:dre:1696737:por
 title: Declaração de Rectificação n.º 492/2009
 short_title: null
 summary: Rectifica o despacho n.º 285/2009, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2009, que
-  determinou a reclassificação profissional da docente Arabela Branca Baptista Seixal, ao abrigo de Decreto-Lei n.º 314/2007,
-  de 17 de Setembro
+  determinou a reclassificação profissional da docente [nome], ao abrigo de Decreto-Lei n.º 314/2007, de 17 de Setembro
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

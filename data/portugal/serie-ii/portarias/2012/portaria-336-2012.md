@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3388229:por
 title: Portaria n.º 336/2012
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente graduado em segundo-tenente Maurício
-  Filipe Teixeira Pinto (no quadro)
+summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente graduado em segundo-tenente [nome]
+  (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, cessar a demora na promoção, de acordo com o previsto no n.º 3 do artigo 62.º, e promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo estatuto, o subtenente graduado em segundo-tenente da classe do Serviço Técnico:
 
-9103305 Maurício Filipe Teixeira Pinto
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 21 de julho de 2010, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, deixando de estar graduado no posto de segundo-tenente, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9101703 segundo-tenente da classe do Serviço Técnico Miguel Neno de Almeida e à direita do 116297 segundo-tenente da classe do Serviço Técnico António Luís Prates Lopes.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome] e à direita do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 27-07-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

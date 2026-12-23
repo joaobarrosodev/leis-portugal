@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Em face do exposto e de acordo com o previsto na LTFP, é estabelecido o present
 
 A Freguesia da Penha de França, pessoa coletiva de direito público n.º 510.833.454, com sede na Travessa do Calado, n.º 2, 1170-070 Lisboa, através do seu órgão executivo, Junta de Freguesia da Penha de França, neste ato representada pela sua Presidente, Sofia Oliveira Dias, adiante designada por Empregador Público; e
 
-O Sindicato dos Trabalhadores do Município de Lisboa, neste ato representado pelo Presidente da Direção, José Vítor dos Reis, e pelo membro da Comissão Executiva, Delfino Navalho Serras, adiante abreviadamente designado por STML.
+O Sindicato dos Trabalhadores do Município de Lisboa, neste ato representado pelo Presidente da Direção, [nome], e pelo membro da Comissão Executiva, [nome], adiante abreviadamente designado por STML.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -582,9 +584,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa - STML:
 
-José Vítor Reis, Presidente da Direção do STML
+[nome], Presidente da Direção do STML
 
-Delfino Navalha Serras, Membro da Comissão Executiva
+[nome], Membro da Comissão Executiva
 
 Depositado em 3 de agosto de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 130/2018, a fls. 92 do Livro n.º 2.
 

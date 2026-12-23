@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 970/2000 - AP. - Por deliberação dos conselhos de administração das Administrações Regionais de Saúde de Lisboa e Vale do Tejo e do Centro de 21 Outubro de 1999 e 3 de Março de 2000, respectivamente:
 
-Autorizada a transferência da técnica de cardiopneumografia de 2.ª classe, Fernanda Margarida de Carvalho Azevedo Neto, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Santarém, para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 1999. (Não carece de visto do Tribunal de Contas.)
+Autorizada a transferência da técnica de cardiopneumografia de 2.ª classe, [nome], do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Santarém, para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 1999. (Não carece de visto do Tribunal de Contas.)
 
 22 de Maio de 2000. - O Administrador-Delegado, José Albino e Silva.

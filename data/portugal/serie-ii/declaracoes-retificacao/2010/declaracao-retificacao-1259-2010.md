@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1259/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 9480/2010, publicado no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, a p. 30 898, acto com referência n.º 203312213, rectifica-se que onde se lê «23-09-2009, CTFPTRI Marta Susana de Jesus dos Reis Batista Gameiro» deve ler-se «22-09-2009 CTFPTRI Marta Susana de Jesus dos Reis Batista Gameiro» e ainda, onde se lê «22-09-2009 CTFPTRI Maria de Fátima da Costa Teixeira», deve ler-se «23-09-2009 CTFPTRI Maria de Fátima da Costa Teixeira».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 9480/2010, publicado no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, a p. 30 898, acto com referência n.º 203312213, rectifica-se que onde se lê «23-09-2009, CTFPTRI [nome]» deve ler-se «22-09-2009 CTFPTRI [nome]» e ainda, onde se lê «22-09-2009 CTFPTRI [nome]», deve ler-se «23-09-2009 CTFPTRI [nome]».
 
 21 de Junho de 2010. - A Directora, Maria Manuela de Jesus Faustino Prata.
 

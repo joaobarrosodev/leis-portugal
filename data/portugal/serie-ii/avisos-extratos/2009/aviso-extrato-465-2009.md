@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1798219:por
 title: Aviso (extracto) n.º 465/2009
 short_title: null
-summary: Nomeação definitiva de Maria da Luz Claro na categoria de assessor principal
+summary: Nomeação definitiva de [nome] na categoria de assessor principal
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 2008-12-15 do Presidente do Conselho Directivo do Instituto Português da Qualidade:
 
-Maria da Luz Claro, Técnica Superior Principal do quadro de pessoal do Instituto Português da Qualidade, IP - nomeada definitivamente Assessora Principal do mesmo quadro, Escalão 1, Índice 710.
+[nome], Técnica Superior Principal do quadro de pessoal do Instituto Português da Qualidade, IP - nomeada definitivamente Assessora Principal do mesmo quadro, Escalão 1, Índice 710.
 
 18 de Dezembro de 2008. - O Presidente do Conselho Directivo, Jorge Marques dos Santos.

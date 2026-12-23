@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1590/2003. - Por deliberações Secretária Regional dos Assuntos Sociais da Região Autónoma da Madeira e do conselho de administração do Hospital Distrital da Figueira da Foz, S. A., 12 de Dezembro e de 10 de Outubro de 2002, respectivamente, e por despacho autorizador do Secretário de Estado Adjunto do Ministro da Saúde de 27 de Agosto de 2003:
 
-Gorete Pereira da Silva, assistente administrativa especialista do Centro de Segurança Social da Madeira - autorizada a transferência para idêntico lugar do quadro de pessoal deste Hospital, com efeitos reportados a 12 de Dezembro de 2002.
+[nome], assistente administrativa especialista do Centro de Segurança Social da Madeira - autorizada a transferência para idêntico lugar do quadro de pessoal deste Hospital, com efeitos reportados a 12 de Dezembro de 2002.
 
 30 de Setembro de 2003. - O Administrador, Vítor Morais.

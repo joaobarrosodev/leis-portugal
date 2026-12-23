@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2337/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 6 de Maio de 2005:
 
-Sílvia Firmino Lopes Queta, enfermeira de nível 1, do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de 90 dias, com início a 2 de Junho e terminus a 30 de Agosto de 2005 nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 Agosto.
+[nome], enfermeira de nível 1, do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de 90 dias, com início a 2 de Junho e terminus a 30 de Agosto de 2005 nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 Agosto.
 
 31 de Maio de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

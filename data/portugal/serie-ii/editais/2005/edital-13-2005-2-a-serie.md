@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,18 +180,18 @@ AAG - classificação da actividade de apoio à gestão no ensino superior.
 
 11 - O júri, designado pelo conselho científico do Instituto Superior de Engenharia de Coimbra, terá a seguinte composição:
 
-Presidente - Doutor Joaquim dos Santos Rebelo, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Presidente - Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais efectivos:
 
-Doutor Carlos Manuel da Cruz Moreira, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Licenciado Jorge da Fonseca Lourenço, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Licenciado [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Mestre António Manuel Cristóvão Santana e Silva, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Joaquim José Oliveira Sousa, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 14 de Dezembro de 2004. - O Presidente, José Manuel Torres Farinha.

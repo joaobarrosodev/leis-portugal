@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Têm sido várias as iniciativas desenvolvidas e relacionadas com a promoção d
 
 Promove-se, assim, a qualificação dos trabalhadores e dirigentes da Administração Pública, através do acesso a formação em áreas como Gestão, Finanças, Comunicação, Liderança e Economia.
 
-Em termos de benefícios, elencam-se aqueles, por exemplo, que se encontram elencados, ao nível da produtividade na saúde, bemestar, segurança e participação cívica, em Introdução ao Estudo - Benefícios do Ensino Superior, Fundação Francisco Manuel dos Santos, Novembro 2017, disponível em https://fronteirasxxi.pt/wp-content/uploads/2018/08/beneficios-do-ensino-superior-introducao-1.pdf, acedido em 11 de junho de 2022
+Em termos de benefícios, elencam-se aqueles, por exemplo, que se encontram elencados, ao nível da produtividade na saúde, bemestar, segurança e participação cívica, em Introdução ao Estudo - Benefícios do Ensino Superior, Fundação [nome], Novembro 2017, disponível em https://fronteirasxxi.pt/wp-content/uploads/2018/08/beneficios-do-ensino-superior-introducao-1.pdf, acedido em 11 de junho de 2022
 
 Em termos de custos, a avaliação orçamental implica que os custos com o eventual programa poderão ascender a cem mil euros, o que, no contexto do orçamento do IRN I. P. (cerca de 370.000.000) corresponde a um valor negligenciável em termos de produtividade adquirida.
 

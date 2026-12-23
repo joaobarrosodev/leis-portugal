@@ -4,7 +4,7 @@ id: pt:dre:979002:por
 title: Deliberação n.º 1722/2011
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a técnica de 2.ª classe de cardiopneumologia
-  Helena Cristina Lopes Tavares
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, I. P., de 21 de Junho de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Cardiopneumologia da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Helena Cristina Lopes Tavares, na categoria de Técnico de 2.ª classe de Cardiopneumologia, do mapa de pessoal do ACES Dão Lafões I, com a remuneração mensal de 991,31(euro) correspondente Escalão 1, índice 114.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Cardiopneumologia da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Técnico de 2.ª classe de Cardiopneumologia, do mapa de pessoal do ACES Dão Lafões I, com a remuneração mensal de 991,31(euro) correspondente Escalão 1, índice 114.
 
 2 de Setembro de 2011. - O Presidente do Conselho de Directivo, Dr. João Pedro Pimentel.
 

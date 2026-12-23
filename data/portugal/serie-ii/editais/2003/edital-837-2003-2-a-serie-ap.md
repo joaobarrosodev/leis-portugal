@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,15 +226,15 @@ c) A contrato, em função de acordo reduzido a escrito por prazo não inferior 
 
 1 - Na área do município de Figueiró dos Vinhos são permitidos os seguintes locais de estacionamento fixo:
 
-a) Freguesia de Figueiró dos Vinhos - Praça do Município (Praça dos Táxis), Bairrão e Aldeia Ana de Aviz;
+a) Freguesia de Figueiró dos Vinhos - Praça do Município (Praça dos Táxis), [nome];
 
 b) Freguesia de Aguda - Largo de D. Sancho II, em Almofala de Baixo, Ribeira de Alge e Cercal;
 
-c) Freguesia de Arega - Castanheira de Arega e Arega;
+c) Freguesia de Arega - [nome];
 
 d) Freguesia das Bairradas - Casal de Santo António e Retiro;
 
-e) Freguesia de Campelo - Fontão Fundeiro.
+e) Freguesia de Campelo - [nome].
 
 2 - Pode a Câmara Municipal, no uso das suas competências próprias em matéria de ordenação do trânsito, alterar, dentro da área para que os contingentes são fixados, os locais onde os veículos podem estacionar, quer no regime de estacionamento condicionado quer no regime de estacionamento fixo.
 

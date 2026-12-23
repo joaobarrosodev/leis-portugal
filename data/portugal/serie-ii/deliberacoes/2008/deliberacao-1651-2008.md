@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1189977:por
 title: Deliberação n.º 1651/2008
 short_title: null
-summary: Autorizada a semana de quatro dias - Dr.ª Maria Cristina Estibeiro Santos Cunha
+summary: Autorizada a semana de quatro dias - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberações do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 10/04/08:
 
-Maria Cristina Estibeiro Santos da Cunha, Assistente Graduada de Cirurgia Plástica e Reconstrutiva - autorizada a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/05/2008.
+[nome], Assistente Graduada de Cirurgia Plástica e Reconstrutiva - autorizada a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/05/2008.
 
 4 de Junho de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

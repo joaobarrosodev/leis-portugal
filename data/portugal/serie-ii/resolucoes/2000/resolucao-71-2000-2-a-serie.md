@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Urge, por isso, proceder à designação de um responsável pela prossecução d
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear a mestre Maria Rosália Vargas Esteves Lopes da Mota encarregada de missão para, junto do Ministro da Ciência e da Tecnologia, proceder à promoção, coordenação e acompanhamento das iniciativas do Ministério da Ciência e da Tecnologia na área da divulgação científica e tecnológica.
+1 - Nomear a mestre [nome] encarregada de missão para, junto do Ministro da Ciência e da Tecnologia, proceder à promoção, coordenação e acompanhamento das iniciativas do Ministério da Ciência e da Tecnologia na área da divulgação científica e tecnológica.
 
 2 - A nomeada é equiparada, para efeitos remuneratórios, incluindo despesas de representação, a director-geral, sendo os respectivos encargos suportados pelo orçamento da Fundação para a Ciência e a Tecnologia.
 

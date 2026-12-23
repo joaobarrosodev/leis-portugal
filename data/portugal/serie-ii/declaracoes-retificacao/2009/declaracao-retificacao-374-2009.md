@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de rectificação n.º 374/2009
 
-Para os devidos efeitos, se rectifica o aviso publicado com o n.º 29728/2008, na II serie do Diário da República, n.º 242 de 16 de Dezembro de 2008, onde se lê:"que foram nomeados definitivamente mediante processo de reclassificação profissional, os seguintes funcionários: Hugo Miguel Esteves Fernandes, Auxiliar de Serviços Gerais, escalão 1 índice 128, em Leitor Cobrador de Consumos, escalão 1 índice 175, Maria Trindade Marques Churro Pires, Assistente Administrativa Especialista, escalão 2 indicie 280 em Tesoureira do Grupo de Pessoal Administrativa, Carreira e Categoria de Tesoureiro, escalão 6 índice 290 e Nuno Miguel Magalhães de Jesus, Leitor Cobrador de Consumos, escalão para as seguintes categorias respectivamente alínea a) delegadas em matéria de recursos humanos.", deve ler-se:"
+Para os devidos efeitos, se rectifica o aviso publicado com o n.º 29728/2008, na II serie do Diário da República, n.º 242 de 16 de Dezembro de 2008, onde se lê:"que foram nomeados definitivamente mediante processo de reclassificação profissional, os seguintes funcionários: [nome], Auxiliar de Serviços Gerais, escalão 1 índice 128, em Leitor Cobrador de Consumos, escalão 1 índice 175, [nome], Assistente Administrativa Especialista, escalão 2 indicie 280 em Tesoureira do Grupo de Pessoal Administrativa, Carreira e Categoria de Tesoureiro, escalão 6 índice 290 e [nome], Leitor Cobrador de Consumos, escalão para as seguintes categorias respectivamente alínea a) delegadas em matéria de recursos humanos.", deve ler-se:"
 
 foram reclassificados ao abrigo do disposto na alínea e), do artigo 2.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708), de 9 de Setembro, que aplicou o [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, à Administração Local, os seguintes funcionários:
 
-Hugo Miguel Esteves Fernandes, Auxiliar de Serviços Gerais, posicionado no escalão 1, índice 128, em Leitor Cobrador de Consumos, escalão 1 índice 175.
+[nome], Auxiliar de Serviços Gerais, posicionado no escalão 1, índice 128, em Leitor Cobrador de Consumos, escalão 1 índice 175.
 
-Maria Trindade Marques Churro Pires, Assistente Administrativa Especialista, posicionada no escalão 2, indicie 280, em Tesoureira, escalão 6 índice 290.
+[nome], Assistente Administrativa Especialista, posicionada no escalão 2, indicie 280, em Tesoureira, escalão 6 índice 290.
 
-Nuno Miguel Magalhães de Jesus, Leitor Cobrador de Consumos, posicionado no escalão 1, índice 175, para Fiscal de Obras, Escalão 3, índice 175."
+[nome], Leitor Cobrador de Consumos, posicionado no escalão 1, índice 175, para Fiscal de Obras, Escalão 3, índice 175."
 
 30 de Janeiro de 2009. - O Presidente da Câmara, João José de Carvalho Taveira Pinto.
 

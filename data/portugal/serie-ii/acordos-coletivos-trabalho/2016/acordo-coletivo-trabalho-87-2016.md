@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Considerando que o Município de Cantanhede, empenhado na maior eficácia e efic
 
 Pelo Empregador Público: Município de Cantanhede, NIF 506 087 000 - João Carlos Vidaurre Pais de Moura, Presidente da Câmara Municipal de Cantanhede;
 
-Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - José Joaquim de Miranda Correia e Aníbal Eduardo Silvério Pinto Martins, membros da Direção Nacional mandatados para o efeito;
+Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - [nome], membros da Direção Nacional mandatados para o efeito;
 
-Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - Carlos Manuel Garção Ramos Bogalho e José Ribeiro Jacinto dos Santos, na qualidade de Secretários Nacionais e mandatários do SINTAP;
+Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - [nome], na qualidade de Secretários Nacionais e mandatários do SINTAP;
 
-Pelo STFPSCentro - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro - Carlos Manuel Fontes e Rosa Dulce Neves e Costa, na qualidade de membros da Direção e mandatários do STFPSC.
+Pelo STFPSCentro - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro - [nome], na qualidade de membros da Direção e mandatários do STFPSC.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -590,21 +592,21 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Joaquim de Miranda Correia, membro da Direção Nacional mandatado para o efeito;
+[nome], membro da Direção Nacional mandatado para o efeito;
 
-Aníbal Eduardo Silvério Pinto Martins, membro da Direção Nacional mandatado para o efeito
+[nome], membro da Direção Nacional mandatado para o efeito
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Manuel Garção Ramos Bogalho, na qualidade de Secretário Nacional e mandatário.
+[nome], na qualidade de Secretário Nacional e mandatário.
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário.
+[nome], na qualidade de Secretário Nacional e mandatário.
 
 Pelo STFPSCentro - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro:
 
-Carlos Manuel Fontes, na qualidade de membro da Direção e mandatário.
+[nome], na qualidade de membro da Direção e mandatário.
 
-Rosa Dulce Neves e Costa, na qualidade de membro da Direção e mandatária.
+[nome], na qualidade de membro da Direção e mandatária.
 
 Depositado em 23 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 464/2015, a fls. 96 do Livro n.º 1.
 

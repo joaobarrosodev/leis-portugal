@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 1036/2005 (2.ª série)
 
-Portaria n.º 1036/2005 (2.ª série). - O Conselho de Segurança das Nações Unidas, pela Resolução n.º 1551 (2004), adoptada em 9 de Julho de 2004, aprovou a permanência de uma força multinacional na Bósnia Herzegovina, estendendo a missão da SFOR e transferindo a liderança da NATO para a União Europeia, com a finalidade de continuar o processo de estabilização da paz e evitar o reacender do conflito.
+Portaria n.º 1036/2005 (2.ª série). - O Conselho de Segurança das Nações Unidas, pela Resolução n.º 1551 (2004), adoptada em 9 de Julho de 2004, aprovou a permanência de uma força multinacional na [nome], estendendo a missão da SFOR e transferindo a liderança da NATO para a União Europeia, com a finalidade de continuar o processo de estabilização da paz e evitar o reacender do conflito.
 
 A União Europeia constituiu uma força europeia (EUFOR) e aprovou o plano para a designada "Operação Althea", tendo o DSACEUR sido nomeado comandante da mesma, com o seu quartel-general (QG) sediado no SHAPE.
 

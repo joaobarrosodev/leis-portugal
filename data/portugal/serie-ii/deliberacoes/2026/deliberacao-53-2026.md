@@ -4,8 +4,7 @@ id: pt:dre:1009134429:por
 title: Deliberação n.º 53/2026
 short_title: null
 summary: Delegação de competências na presidente do Conselho de Ética, Prof.ª Doutora Maria Cecília Lemos Pinto Estrela Leão,
-  no provedor institucional, Prof. Doutor João Álvaro Brandão Soares de Carvalho, e na provedora do estudante, Prof.ª Doutora
-  Rosa Maria Castro Fernandes Vasconcelos.
+  no provedor institucional, Prof. [nome], e na provedora do estudante, Prof.ª Doutora Rosa Maria Castro Fernandes Vasconcelos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +103,7 @@ Considerando os Estatutos da Fundação da Universidade do Minho, em anexo ao [D
 
 Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º, artigo 70.º, artigos 128.º a 130.º, dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, na redação atual, o Conselho de Gestão, em reunião de 18 de dezembro de 2025, deliberou, por unanimidade:
 
-1 - Delegar no Presidente do Conselho de Ética, Professora Doutora Maria Cecília Lemos Pinto Estrela Leão, no Provedor Institucional, Professor Doutor João Álvaro Brandão Soares de Carvalho e na Provedora do Estudante, Professora Doutora Rosa Maria Castro Fernandes Vasconcelos, a competência para a prática dos atos a seguir indicados:
+1 - Delegar no Presidente do Conselho de Ética, Professora Doutora Maria Cecília Lemos Pinto Estrela Leão, no Provedor Institucional, Professor Doutor [nome] e na Provedora do Estudante, Professora Doutora Rosa Maria Castro Fernandes Vasconcelos, a competência para a prática dos atos a seguir indicados:
 
 a) Autorizar a realização de chamadas telefónicas internacionais;
 

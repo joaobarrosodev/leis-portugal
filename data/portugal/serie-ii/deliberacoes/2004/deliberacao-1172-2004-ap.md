@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1172/2004 - AP. - Por deliberações de 12 de Maio e de 8 de Janeiro de 2004 dos conselhos de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e da Administração Regional de Saúde do Algarve, respectivamente, no uso da competência subdelegada, foi autorizada a transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, da profissional pertencente ao quadro do Hospital do Barlavento Algarvio, S. A., para o quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde de Almada:
 
-Jacinta da Piedade Martins Pimentel, enfermeira graduada. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Maio de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

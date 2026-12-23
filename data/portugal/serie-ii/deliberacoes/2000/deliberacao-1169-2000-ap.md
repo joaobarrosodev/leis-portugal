@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 1169/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizada a renovação de regime de horário acrescido, por mais seis meses, com início em 1 de Junho de 2000, para as seguintes enfermeiras:
 
-Ana Maria Silva Cerqueira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Fernanda Maria Guimarães Dias Pereira - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Maria Fátima Linhares Sendim Passos - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Teresa Maria Salvado Correia Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Cristina Santos Jesus Pinheiro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

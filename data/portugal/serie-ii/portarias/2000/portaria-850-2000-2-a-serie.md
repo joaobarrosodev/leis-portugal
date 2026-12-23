@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Portaria n.º 850/2000 (2.ª série)
 
-Portaria n.º 850/2000 (2.ª série). - A Câmara Municipal de Bragança solicitou a cessão de uma parcela de terreno com a área de 367,50 m2, a destacar do Quartel da Guarda Nacional Republicana, que se encontra inscrito na matriz predial urbana da freguesia da Sé sob o artigo 1865 e descrito na Conservatória do Registo Predial de Bragança sob o n.º 36 572, a fl. 84 v.º do livro B-89.
+Portaria n.º 850/2000 (2.ª série). - A Câmara Municipal de Bragança solicitou a cessão de uma parcela de terreno com a área de 367,50 m2, a destacar do Quartel da Guarda Nacional Republicana, que se encontra inscrito na matriz predial urbana da freguesia da Sé sob o artigo [número] e descrito na Conservatória do Registo Predial de Bragança sob o n.º [número] 572, a fl. 84 v.º do livro B-89.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Bragança, de uma parcela de terreno com a área de 367,50 m2, situada na Mãe d'Água, freguesia da Sé, concelho de Bragança, a destacar do Quartel da Guarda Nacional Republicana.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Bragança, de uma parcela de terreno com a área de 367,50 m2, situada na [nome], freguesia da Sé, concelho de Bragança, a destacar do Quartel da Guarda Nacional Republicana.
 
 2.º Reconhecer a utilidade pública da cessão, em virtude de a parcela de terreno se destinar à execução do arruamento de acesso ao Bairro da Mãe d'Água.
 

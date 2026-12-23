@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 De acordo com o regime transitório previsto no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, que estabelece o regime da titularidade dos recursos hídricos.
 
-Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com um prédio sito no lugar de Vitória, freguesia de São Martinho, concelho do Funchal, requerida por João Francisco Fernandes Correia e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4511/05.
+Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com um prédio sito no lugar de Vitória, freguesia de São Martinho, concelho do Funchal, requerida por [nome] e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4511/05.
 
 Assim:
 
@@ -125,7 +127,7 @@ Manda o Governo, pelo Secretário de Estado do Ambiente, no uso das competência
 
 ###### Artigo 1.º — Comissão de Delimitação
 
-Na sequência do Parecer n.º 6208, de 4 de junho de 2009, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um prédio sito no lugar de Vitória, freguesia de São Martinho, concelho do Funchal, requerida por João Francisco Fernandes Correia e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4511/05, com a seguinte composição:
+Na sequência do Parecer n.º 6208, de 4 de junho de 2009, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um prédio sito no lugar de Vitória, freguesia de São Martinho, concelho do Funchal, requerida por [nome] e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4511/05, com a seguinte composição:
 
 a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1205164765:por
 title: Deliberação n.º 1428/2026
 short_title: null
-summary: Cessação da designação, em regime de substituição, a seu pedido, de Alain Rodrigues Machado, no cargo de coordenador
-  de núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento
-  de Gestão de Contribuições e Dívida.
+summary: Cessação da designação, em regime de substituição, a seu pedido, de [nome], no cargo de coordenador de núcleo de
+  Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de
+  Contribuições e Dívida.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Considerando que:
 
-Por Deliberação n.º 20/2026, do Conselho Diretivo, de 21 de maio, publicada pela [Deliberação n.º 704/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/704-2026-1138713400), no Diário da República, 2.ª série, n.º 121, de 25 de junho, foi designado em regime de substituição no cargo de Coordenador de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, Alain Rodrigues Machado, com efeitos a 1 de junho de 2026;
+Por Deliberação n.º 20/2026, do Conselho Diretivo, de 21 de maio, publicada pela [Deliberação n.º 704/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/704-2026-1138713400), no Diário da República, 2.ª série, n.º 121, de 25 de junho, foi designado em regime de substituição no cargo de Coordenador de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, [nome], com efeitos a 1 de junho de 2026;
 
 O referido dirigente, por requerimento de 16 de outubro, vem apresentar pedido de cessação de funções, por motivos pessoais, com efeitos a 30 de novembro de 2026;
 
@@ -106,7 +108,7 @@ O regime de exercício de funções se encontra previsto nos termos do artigo 27
 
 Nos termos do n.º 6 do supracitado artigo “a substituição pode ainda cessar, a qualquer momento, por decisão da entidade competente ou a pedido do substituto, logo que deferido.”
 
-O Conselho Diretivo do IGFSS, I. P. em reunião ordinária de 26 de novembro de 2026, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação e em conjugação com os artigos 25.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delibera aceitar o pedido apresentado e cessar a designação, em regime de substituição, de Alain Rodrigues Machado, no cargo de Coordenador de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, com efeitos 30 de novembro de 2026.
+O Conselho Diretivo do IGFSS, I. P. em reunião ordinária de 26 de novembro de 2026, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação e em conjugação com os artigos 25.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delibera aceitar o pedido apresentado e cessar a designação, em regime de substituição, de [nome], no cargo de Coordenador de Núcleo de Apoio ao Contribuinte de Viseu, integrado na Unidade de Gestão e Apoio ao Contribuinte II, do Departamento de Gestão de Contribuições e Dívida, com efeitos 30 de novembro de 2026.
 
 30 de novembro de 2026. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -428,9 +430,9 @@ Luiz Manuel Fagundes Duarte, Secretário Regional da Educação, Ciência e Cult
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Helena da Conceição Costa de Brito e Rui Jorge Ferreira, na qualidade de mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 5 de agosto de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 107/2014, a fl. 23 do Livro n.º 1.
 

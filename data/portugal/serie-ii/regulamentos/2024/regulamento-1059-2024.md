@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ d) A média das classificações do ensino secundário, ser igual ou superior a 
 
 ###### Artigo 5.º — Seleção dos candidatos
 
-1 - Para os alunos da Escola Secundária da Lousã (cursos científico-humanísticos e cursos profissionais), a seleção do(s) melhor(es) aluno(s) compete exclusivamente ao Agrupamento de Escolas da Lousã.
+1 - Para os alunos da Escola Secundária da Lousã (cursos científico-humanísticos e cursos profissionais), a seleção do(s) melhor(es) aluno(s) compete exclusivamente ao Agrupamento de Escolas [nome].
 
 2 - Para os alunos da Escola Profissional da Lousã - Status, a seleção do(s) melhor(es) aluno(s) cabe exclusivamente àquela Escola;
 
@@ -196,7 +198,7 @@ c) Participação em voluntariado/ações/projetos relevantes para a comunidade.
 
 a) Aluno mais novo contado em meses e dias.
 
-3 - Até ao último dia de setembro de cada ano, o Agrupamento de Escolas da Lousã e a Escola Profissional da Lousã - Status, devem identificar os alunos propostos, indicando entre outros elementos pertinentes, o nome completo, o ano, a turma e/ou curso, morada completa, número de telefone, email e registo de avaliação.
+3 - Até ao último dia de setembro de cada ano, o Agrupamento de Escolas [nome] e a Escola Profissional da Lousã - Status, devem identificar os alunos propostos, indicando entre outros elementos pertinentes, o nome completo, o ano, a turma e/ou curso, morada completa, número de telefone, email e registo de avaliação.
 
 ###### Artigo 7.º — Resultados e Divulgação
 

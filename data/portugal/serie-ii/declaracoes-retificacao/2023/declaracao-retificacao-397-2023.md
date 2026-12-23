@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão, retifica-se o [Despacho n.º 3727/2023](https://
 
 Assim, no referido [Despacho n.º 3727/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3727-2023-210543506), onde se lê:
 
-«c) Dora Maria Vaz, Assistente Graduada Sénior, com efeitos a 24 de outubro de 2022, na jurisdição do ACES Lisboa Cascais;»
+«c) [nome], Assistente Graduada Sénior, com efeitos a 24 de outubro de 2022, na jurisdição do ACES Lisboa Cascais;»
 
 deve ler-se:
 
-«c) Dora Maria Vaz, Assistente Graduada Sénior, com efeitos a 24 de outubro de 2022, na jurisdição do ACES Cascais;».
+«c) [nome], Assistente Graduada Sénior, com efeitos a 24 de outubro de 2022, na jurisdição do ACES Cascais;».
 
 19 de abril de 2023. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

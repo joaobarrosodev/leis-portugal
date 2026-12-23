@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,27 +143,27 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 1 - Delegar nos dirigentes do IFAP, I. P., a seguir discriminados:
 
-a) Gonçalo Nuno Amorim Caetano Nunes, Diretor do Gabinete de Planeamento Estratégico (GPE);
+a) [nome], Diretor do Gabinete de Planeamento Estratégico (GPE);
 
-b) Débora Carina Fernandes Silva Flor Chinita, Diretora do Gabinete de Auditoria (GAU);
+b) [nome], Diretora do Gabinete de Auditoria (GAU);
 
-c) Maria Isabel Sacadura Monteiro, Diretora do Departamento de Ajudas Diretas (DAD);
+c) [nome], Diretora do Departamento de Ajudas Diretas (DAD);
 
-d) António José de Brito Moita Brites, Diretor do Departamento de Apoios ao Investimento (DAI);
+d) [nome], Diretor do Departamento de Apoios ao Investimento (DAI);
 
-e) Maria Fernanda Dionísio Ricardo Almeida, Diretora do Departamento de Apoios de Mercado (DAM);
+e) [nome], Diretora do Departamento de Apoios de Mercado (DAM);
 
-f) Manuel Gonçalves Cortes Simões, Diretor do Departamento de Controlo (DCO);
+f) [nome], Diretor do Departamento de Controlo (DCO);
 
-g) Maria de Fátima Lisboa Leitão, Diretora do Departamento de Gestão e Controlo Integrado (DGI);
+g) [nome], Diretora do Departamento de Gestão e Controlo Integrado (DGI);
 
-h) Fausto Manuel das Neves Portugal, Diretor do Departamento de Sistemas de Informação (DSI);
+h) [nome], Diretor do Departamento de Sistemas de Informação (DSI);
 
-i) Paulo Alexandre Oliveira de Sousa, Diretor do Departamento Financeiro (DFI);
+i) [nome], Diretor do Departamento Financeiro (DFI);
 
-j) Abel Costa Bravo, Diretor do Departamento Jurídico (DJU);
+j) [nome], Diretor do Departamento Jurídico (DJU);
 
-k) Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, Diretor do Departamento de Administração e Gestão de Recursos (DGR), para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
+k) [nome], Diretor do Departamento de Administração e Gestão de Recursos (DGR), para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
 
 1.1 - Competências gerais de gestão para aplicação no âmbito estrito das respetivas unidades orgânicas, para:
 
@@ -253,13 +255,13 @@ h) Determinar, conjuntamente com um responsável de unidade, preferencialmente o
 
 1.3.5 - No Diretor do DFI, para:
 
-a) Autorizar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), Sandra Maria França Canhoto, o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, I. P., bem como a emissão de declarações de liquidação de dívida;
+a) Autorizar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), [nome], o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, I. P., bem como a emissão de declarações de liquidação de dívida;
 
-b) Assinar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), Sandra Maria França Canhoto, credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
+b) Assinar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), [nome], credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
 
-c) Autorizar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), Sandra Maria França Canhoto, pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
+c) Autorizar, conjuntamente com a Chefe da Unidade de Gestão Financeira (UGEF), [nome], pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
 
-d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, I. P., para sacar, emitir e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim, conjuntamente com os Chefes da Unidade de Contabilidade (UCON), da Unidade de Gestão Financeira (UGEF), a Coordenadora do Núcleo de Contas Comunitárias (NCOM), respetivamente, Filipe Tiago Pereira Morais, Sandra Maria França Canhoto, Maria José Valente Pereira Carrajola, ou do trabalhador José Manuel Silva Patrício Nunes, de acordo com as seguintes regras:
+d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, I. P., para sacar, emitir e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim, conjuntamente com os Chefes da Unidade de Contabilidade (UCON), da Unidade de Gestão Financeira (UGEF), a Coordenadora do Núcleo de Contas Comunitárias (NCOM), respetivamente, [nome], [nome], [nome], ou do trabalhador [nome], de acordo com as seguintes regras:
 
 i) Para valores inferiores ou iguais a € 15.000,00, mediante as assinaturas de dois dos colaboradores referidos em d);
 
@@ -341,31 +343,31 @@ l) Assinar protocolos com empresas cujo objetivo é o da divulgação de benefí
 
 2 - Designar os seguintes substitutos dos dirigentes identificados no n.º 1:
 
-a) O Diretor do GPE, Gonçalo Nuno Amorim Caetano Nunes é substituído nas suas ausências e impedimentos pela Chefe da Área de Planeamento Estratégico e Projetos (APEP), Luísa Gomes Leote;
+a) O Diretor do GPE, [nome] é substituído nas suas ausências e impedimentos pela Chefe da Área de Planeamento Estratégico e Projetos (APEP), [nome];
 
-b) A Diretora do GAU, Débora Carina Fernandes Silva Flor Chinita, é substituída nas suas ausências e impedimentos pela Chefe da Área de Auditoria ao Investimento e às Funções Delegadas (AAIF), Ana Carlos Costa de Lopes Faria;
+b) A Diretora do GAU, [nome], é substituída nas suas ausências e impedimentos pela Chefe da Área de Auditoria ao Investimento e às Funções Delegadas (AAIF), [nome];
 
-c) A Diretora do DAD, Maria Isabel Sacadura Monteiro, é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Pagamentos Diretos (UPAD), António Manuel Radich Rego;
+c) A Diretora do DAD, [nome], é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Pagamentos Diretos (UPAD), [nome];
 
-d) O Diretor do DAI, António José de Brito Moita Brites, é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Gestão Operacional (UGOP), Francisco Paulo Falcão Beja da Costa;
+d) O Diretor do DAI, [nome], é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Gestão Operacional (UGOP), [nome];
 
-e) A Diretora do DAM, Maria Fernanda Dionísio Ricardo Almeida, é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Medidas de Intervenção em Mercados (UMIM), Paulo Jorge Ferreira Lafuente Oliveira;
+e) A Diretora do DAM, [nome], é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Medidas de Intervenção em Mercados (UMIM), [nome];
 
-f) O Diretor do DCO, Manuel Gonçalves Cortes Simões é substituído nas suas ausências e impedimentos pelo Chefe da Unidade Operacional de Controlo (UOPC), António Pedro Mateus Nobre Carvalho;
+f) O Diretor do DCO, [nome] é substituído nas suas ausências e impedimentos pelo Chefe da Unidade Operacional de Controlo (UOPC), [nome];
 
-g) A Diretora do DGI, Maria de Fátima Lisboa Leitão, é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Identificação Parcelar (UIPA), João Gualberto Egydo Nobre Falcão Carvalho;
+g) A Diretora do DGI, [nome], é substituída nas suas ausências e impedimentos pelo Chefe da Unidade de Identificação Parcelar (UIPA), [nome];
 
-h) O Diretor do DSI, Fausto Manuel das Neves Portugal, é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Desenvolvimento de Aplicações e Dados (UDAD), Pedro Filipe Fernandes;
+h) O Diretor do DSI, [nome], é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Desenvolvimento de Aplicações e Dados (UDAD), [nome];
 
-i) O Diretor do DFI, Paulo Alexandre Oliveira de Sousa, é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Contabilidade (UCON), Filipe Tiago Pereira Morais;
+i) O Diretor do DFI, [nome], é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Contabilidade (UCON), [nome];
 
-j) O Diretor do DJU, Abel da Costa Bravo, é substituído nas suas ausências e impedimentos pela Chefe da Unidade Jurídica (UJRD), Paula Cristina Carvalho Gaspar Simões Raposo;
+j) O Diretor do DJU, [nome], é substituído nas suas ausências e impedimentos pela Chefe da Unidade Jurídica (UJRD), [nome];
 
-k) O Diretor do DGR, Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Gestão de Compras e Património (UGCP), Rui Filipe Batista Reis.
+k) O Diretor do DGR, [nome], é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Gestão de Compras e Património (UGCP), [nome].
 
 3 - Determinar que as competências que pela presente deliberação são delegadas podem ser subdelegadas, mediante proposta dos dirigentes identificados no n.º 1 dirigida ao conselho diretivo.
 
-4 - Delegar na Secretária do conselho diretivo, Isabel Maria da Mota Veiga e Neta, as competências específicas para:
+4 - Delegar na Secretária do conselho diretivo, [nome], as competências específicas para:
 
 a) Assinar correspondência e documentos de divulgação junto das unidades orgânicas do Instituto, dos extratos das atas das deliberações tomadas pelo conselho diretivo, de acordo com as suas orientações e instruções;
 

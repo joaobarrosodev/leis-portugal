@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Assim, os termos da alínea b) do n.º 1 do artigo 197.º e da alínea g) do art
 
 2 - Atribuir à Comissão poderes de negociação no âmbito da revisão do referido instrumento internacional, sem prejuízo do disposto na [Resolução do Conselho de Ministros n.º 17/88](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-1988-373459), de 11 de Maio.
 
-3 - A Comissão é constituída pelo embaixador Pedro Ribeiro de Menezes, representante de Portugal junto da Santa Sé, pelo Dr. Luís Serradas Tavares, adjunto jurídico do Gabinete, em representação do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, e pelo Dr. Gil Manuel Galvão, director do Gabinete de Relações Internacionais, da Europa e da Cooperação, do Ministério da Justiça, em representação do respectivo Ministro, sendo presidida pelo primeiro.
+3 - A Comissão é constituída pelo embaixador [nome], representante de Portugal junto da Santa Sé, pelo Dr. [nome], adjunto jurídico do Gabinete, em representação do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, e pelo Dr. [nome], director do Gabinete de Relações Internacionais, da Europa e da Cooperação, do Ministério da Justiça, em representação do respectivo Ministro, sendo presidida pelo primeiro.
 
 4 - A Comissão será apoiada logística e administrativamente pelos serviços do Ministério dos Negócios Estrangeiros.
 

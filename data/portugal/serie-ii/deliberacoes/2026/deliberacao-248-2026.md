@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:1068900241:por
 title: Deliberação n.º 248/2026
 short_title: null
-summary: Delegação na vice-presidente do conselho de administração da Comissão do Mercado de Valores Mobiliários (CMVM), Inês
-  Drumond, dos poderes para praticar todos os atos necessários à emissão do parecer de completude formal relativo à autorização
-  de prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas a) e b) do n.º 3 do artigo
-  6.º da Lei n.º 69/2025, de 22 de dezembro.
+summary: Delegação na vice-presidente do conselho de administração da Comissão do Mercado de Valores Mobiliários (CMVM), [nome],
+  dos poderes para praticar todos os atos necessários à emissão do parecer de completude formal relativo à autorização de
+  prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas a) e b) do n.º 3 do artigo 6.º
+  da Lei n.º 69/2025, de 22 de dezembro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

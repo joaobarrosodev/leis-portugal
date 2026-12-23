@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,4 +114,4 @@ A presente deliberação deve ser notificada à sociedade Caldeira e Metelo, Lda
 
 A presente deliberação deve ainda ser objecto de publicação na 2.ª série do Diário da República.
 
-28 Fevereiro de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.
+28 Fevereiro de 2003. - O Conselho de Administração: [nome], presidente - [nome], vice-presidente - [nome], vice-presidente - [nome], vogal - [nome], vogal.

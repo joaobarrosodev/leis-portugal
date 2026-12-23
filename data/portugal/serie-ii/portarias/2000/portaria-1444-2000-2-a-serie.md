@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Portaria n.º 1444/2000 (2.ª série). - O Regimento de Guarnição n.º 3 tem d
 
 Herdeiro das honrosas tradições e serviços de campanha do Regimento de Infantaria do Funchal e do Grupo de Artilharia de Guarnição n.º 3, onde serviram, com distinção e brilho, oficiais, sargentos e praças do Exército Português naturais da Madeira ou oriundos do continente ou de outros territórios que integravam Portugal, espelhadas com sobranceria no notável e extraordinário esforço no apoio à guerra no Ultramar, organizando, instruindo, treinando e comandando um número muito significativo de batalhões e companhias que se haviam de distinguir em actos e feitos de bravura praticados em campanha, na Índia e em África, tem o Regimento de Guarnição n.º 3 sabido manter e dignificar os valores e a cultura de serviço daquelas unidades, o que o torna perene a que aqueles que as serviram nele se continuem a rever e a orgulhar.
 
-Sediado nas anteriores instalações do Regimento de Infantaria do Funchal e da Bataria de Artilharia de Costa, constituídos não apenas pelas matrizes de origem mas enriquecidos nas suas infra-estruturas pelo empenho e labor de sucessivos comandantes e guarnições, também nesta área de actividades tem continuado, com lucidez e oportunidade, a exercer esforços no sentido de corresponder a novas necessidades e a aprimorar o existente.
+Sediado nas anteriores instalações do Regimento de [nome], constituídos não apenas pelas matrizes de origem mas enriquecidos nas suas infra-estruturas pelo empenho e labor de sucessivos comandantes e guarnições, também nesta área de actividades tem continuado, com lucidez e oportunidade, a exercer esforços no sentido de corresponder a novas necessidades e a aprimorar o existente.
 
 Cumprindo com entusiasmo, rigor e aptidão as tarefas cometidas na área da instrução e os exercícios dos seus encargos operacionais, quer ao nível do exército quer conjuntos com forças ou meios de outros ramos, tem ainda apoiado, sempre que necessário, outras unidades da zona militar, da zona marítima e meios e tripulações do Destacamento Aéreo da Madeira.
 

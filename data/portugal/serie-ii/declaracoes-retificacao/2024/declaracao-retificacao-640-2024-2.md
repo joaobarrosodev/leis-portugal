@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 640/2024/2
 
-Por ter sido alterado o posicionamento remuneratório dos docentes infracitados, com efeitos a 1 de janeiro de 2024, torna-se necessário proceder à retificação do [Despacho (extrato) n.º 4369/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4369-2024-862562973), publicado no Diário da República, 2.ª série, n.º 79, de 22 de abril de 2024, no que diz respeito ao escalão e índice dos Doutores João Pedro Barrigana Ramos da Costa, António João Nunes Serrador e Pedro Manuel de Almeida Carvalho Vieira, devendo considerar-se que onde se lê "com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024" deve ler-se "com a remuneração mensal correspondente ao escalão 2, índice 230, com início a 01.04.2024".
+Por ter sido alterado o posicionamento remuneratório dos docentes infracitados, com efeitos a 1 de janeiro de 2024, torna-se necessário proceder à retificação do [Despacho (extrato) n.º 4369/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4369-2024-862562973), publicado no Diário da República, 2.ª série, n.º 79, de 22 de abril de 2024, no que diz respeito ao escalão e índice dos Doutores [nome], [nome], devendo considerar-se que onde se lê "com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024" deve ler-se "com a remuneração mensal correspondente ao escalão 2, índice 230, com início a 01.04.2024".
 
 29 de julho de 2024. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto do Nascimento.
 

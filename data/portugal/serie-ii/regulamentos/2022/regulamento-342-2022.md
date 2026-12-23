@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181568463:por
 title: Regulamento n.º 342/2022
 short_title: null
-summary: Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas
+summary: Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 342/2022
 
-Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas
+Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas
 
 Preâmbulo
 
@@ -94,13 +96,13 @@ Nos termos da alínea m) do n.º 2 do artigo 23.º da [Lei n.º 75/2013](https:/
 
 Entendeu o Município promover a realização de investimentos públicos neste domínio, considerando que a atração de investimento será a via mais eficaz para promover o emprego, a fixação das pessoas e agentes económicos e captação de áreas de negócio para o território, potenciando e alavancando assim o desenvolvimento económico local.
 
-Nesse sentido, o Município efetuou uma candidatura ao Programa Operacional Regional do Alentejo 2020, tendo a mesma sido aprovada e contemplada com uma comparticipação financeira do FEDER, e consistindo a operação na requalificação do edifício da antiga Pré-Primária de Alvito com o propósito de criar um equipamento de apoio à atividade empresarial, o qual se entendeu designar por Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas.
+Nesse sentido, o Município efetuou uma candidatura ao Programa Operacional Regional do Alentejo 2020, tendo a mesma sido aprovada e contemplada com uma comparticipação financeira do FEDER, e consistindo a operação na requalificação do edifício da antiga Pré-Primária de Alvito com o propósito de criar um equipamento de apoio à atividade empresarial, o qual se entendeu designar por Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas.
 
 Assim, importa possuir um instrumento que regulamente o funcionamento e as condições de acesso ao citado equipamento, de modo a que o mesmo possa atingir os propósitos e os objetivos para que foi criado.
 
 Nos termos do artigo 99.º do Código do Procedimento Administrativo (CPA), foram ponderados os custos e benefícios das medidas projetadas, os quais, embora não possam ser quantificados em sede financeira, é consensual que estas em muito contribuirão para o desenvolvimento económico e social deste Município.
 
-Em consequência, ao abrigo do uso da competência regulamentar conferida pelo artigo 241.º da Constituição da República Portuguesa, foi elaborada e aprovada pelo Órgão Executivo a respetiva proposta de Projeto de Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas e, nos termos do artigo 101.º do CPA, foi a mesma publicada no Diário da República e na Internet, no sítio institucional do Município, com o objetivo de ser submetida a consulta pública, pelo período de 30 dias úteis, para recolha de sugestões dos interessados.
+Em consequência, ao abrigo do uso da competência regulamentar conferida pelo artigo 241.º da Constituição da República Portuguesa, foi elaborada e aprovada pelo Órgão Executivo a respetiva proposta de Projeto de Regulamento Municipal de Utilização e Funcionamento do Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas e, nos termos do artigo 101.º do CPA, foi a mesma publicada no Diário da República e na Internet, no sítio institucional do Município, com o objetivo de ser submetida a consulta pública, pelo período de 30 dias úteis, para recolha de sugestões dos interessados.
 
 Findo o prazo de consulta, supramencionado, constatou-se que não foram apresentadas quaisquer sugestões e/ou contributos tendo em vista a sua ponderação na redação final do respetivo Regulamento.
 
@@ -110,11 +112,11 @@ Por conseguinte, após aprovação pelo órgão executivo municipal em reunião 
 
 ###### Artigo 1.º — Natureza
 
-O Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas, sito na Rua do Outeiro das Peles, n.º 17-A - 7920-056 Alvito, constitui-se enquanto infraestrutura de incubação de empresas, destinado a estimular a atividade empreendedora no Município de Alvito. O Núcleo disponibiliza no mesmo espaço físico, áreas individualizadas e serviços comuns, com o objetivo de promover e acolher empreendedores e empresas com projetos e ideias inovadoras, com elevado potencial de crescimento.
+O Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas, sito na Rua [morada] - [morada] Alvito, constitui-se enquanto infraestrutura de incubação de empresas, destinado a estimular a atividade empreendedora no Município de Alvito. O Núcleo disponibiliza no mesmo espaço físico, áreas individualizadas e serviços comuns, com o objetivo de promover e acolher empreendedores e empresas com projetos e ideias inovadoras, com elevado potencial de crescimento.
 
 ###### Artigo 2.º — Objeto
 
-O Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas, adiante designado por NIC, apresenta como missão a dinamização da atividade económica através do apoio à constituição, instalação e desenvolvimento de ideias de empreendedores, micro e pequenas empresas na sua fase embrionária e de consolidação, proporcionando-lhes condições físicas e técnicas para o seu crescimento e reafirmação no território, bem como incentivar empresas já constituídas para desenvolvimento de novos produtos ou serviços.
+O Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas, adiante designado por NIC, apresenta como missão a dinamização da atividade económica através do apoio à constituição, instalação e desenvolvimento de ideias de empreendedores, micro e pequenas empresas na sua fase embrionária e de consolidação, proporcionando-lhes condições físicas e técnicas para o seu crescimento e reafirmação no território, bem como incentivar empresas já constituídas para desenvolvimento de novos produtos ou serviços.
 
 Constituem-se como objetivos primordiais do NIC:
 
@@ -370,7 +372,7 @@ Anexo C - Tabela de Preços
 
 ###### Artigo 1.º — Pontuação Final
 
-A pontuação final das candidaturas será determinada pela soma ponderada das pontuações parcelares obtidas para cada um dos critérios referidos no n.º 1, do Artigo 6.º, do Regulamento de Funcionamento do Viveiro de Empresas de Alvito - Núcleo de Indústrias Criativas (NIC), através da aplicação da fórmula seguinte:
+A pontuação final das candidaturas será determinada pela soma ponderada das pontuações parcelares obtidas para cada um dos critérios referidos no n.º 1, do Artigo 6.º, do Regulamento de Funcionamento do Viveiro de Empresas [nome] - Núcleo de Indústrias Criativas (NIC), através da aplicação da fórmula seguinte:
 
 Mérito da Candidatura (MC) = 0,05 A + 0,20 B + 0,25 C + 0,05 D + 0,15 E + 0,2 F + 0,1 G
 

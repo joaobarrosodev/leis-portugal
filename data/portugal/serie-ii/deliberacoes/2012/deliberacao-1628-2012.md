@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1669348:por
 title: Deliberação n.º 1628/2012
 short_title: null
-summary: Autoriza a licença sem remuneração pelo período de 10 anos a Danielle Elizabeth Barbara Loureiro
+summary: Autoriza a licença sem remuneração pelo período de 10 anos a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1628/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 10 de agosto de 2012, foi autorizada a licença sem remuneração a Danielle Elizabeth Barbara Loureiro, Enfermeira, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de setembro, pelo período de dez anos, com efeitos a 03 de setembro de 2012. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 10 de agosto de 2012, foi autorizada a licença sem remuneração a [nome], Enfermeira, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de setembro, pelo período de dez anos, com efeitos a 03 de setembro de 2012. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de novembro de 2012. - O Vogal do Conselho de Administração, Dr. Francisco José de Matos Viegas Gouveia Coutinho.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2530740:por
 title: Deliberação n.º 1822/2011
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a licenciada Cláudia Joana Dias
-  Andrade para a categoria de técnica superior, para o mapa de pessoal da ARSC, I. P.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a licenciada [nome] para a categoria
+  de técnica superior, para o mapa de pessoal da ARSC, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 06 de Setembro de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico Superior, da carreira Técnica Superior, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Cláudia Joana Dias Andrade, na categoria de Técnico Superior, da carreira de técnica superior - área de serviço social, do mapa de pessoal da ARSC, IP, posicionada na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração 1201,48 (euro), desde 7 de Setembro de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico Superior, da carreira Técnica Superior, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Técnico Superior, da carreira de técnica superior - área de serviço social, do mapa de pessoal da ARSC, IP, posicionada na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração 1201,48 (euro), desde 7 de Setembro de 2011.
 
 7 de Setembro de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

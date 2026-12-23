@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -449,8 +451,8 @@ QUADRO N.º 2
 | Maritime Security/Segurança Marítima | CSC | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 | Natural Marine Resources and the Ocean Economy/Os Recursos Naturais Marinhos e a Economia do Mar | ECN | 1.º | Semestral | 168,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 | Ocean Policies/Políticas do Mar | DRT | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
-| Opção Restrita/Restricted Choice | DRT/ECN/GST | 1.º | Semestral | 504,0 | 0,0 | 118,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 118,0 | 18,0 |  |
-| Opção Restrita/Restricted Choice | CSC | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
+| Opção Restrita/[nome] | DRT/ECN/GST | 1.º | Semestral | 504,0 | 0,0 | 118,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 118,0 | 18,0 |  |
+| Opção Restrita/[nome] | CSC | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 | Dissertação, Trabalho de Projeto ou Estágio/Dissertation, Project Work or Internship | DRT/ECN/GST | 2.º | Anual | 1680,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | 15,0 | 60,0 |  |
 
 Unidades curriculares opcionais
@@ -508,7 +510,7 @@ QUADRO N.º 3
 | Direito Internacional Humanitário/International Humanitarian Law | DRT | 6,0 | Direito Internacional Humanitário/International Humanitarian Law | DRT | 6,0 | Opção Restrita |
 | O Mar e a Identidade Marítima/The Sea and Maritime Identity | CSC | 4,0 | O Mar e a Identidade Marítima/The Sea and Maritime Identity | CSC | 4,0 | Opção Restrita |
 | Governação do Oceano/Ocean Governance | CSC | 4,0 | Governação do Oceano/Ocean Governance | CSC | 4,0 | Opção Restrita |
-| Unidade Curricular realizada na FCSH no âmbito da Cátedra Jean Monet*/Course Unit completed at the FCSH within the Jean Monet* Chair | CSC | 6,0 | A Europa e o Mar no Tempo e no Espaço/ Europe and the Sea in Time and Space | CSC | 10,0 | Opção Restrita |
+| Unidade Curricular realizada na FCSH no âmbito da [nome]*/Course Unit completed at the FCSH within the [nome] | CSC | 6,0 | A Europa e o Mar no Tempo e no Espaço/ Europe and the Sea in Time and Space | CSC | 10,0 | Opção Restrita |
 | Metodologia da Investigação Jurídica/Methodology of Legal Research | Em qualquer área | Com 6 ou 8 | Metodologia da Investigação Jurídica/Methodology of Legal Research | DRT | 6,0 | Opção Restrita |
 | Tecnologias emergentes: governação e regulação/Emerging Technologies: governance and regulation | DRT | 4,0 | Tecnologias emergentes: governação e regulação/Emerging Technologies: governance and regulation | DRT | 4,0 | Opção Livre |
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207177609:por
 title: Deliberação n.º 137/2023
 short_title: null
-summary: Cessação de funções da licenciada Marta João Mesquita Pereira Domingues Nunes no cargo de diretora do Departamento
-  de Planeamento e Gestão de Recursos Humanos na Saúde
+summary: Cessação de funções da licenciada [nome] no cargo de diretora do Departamento de Planeamento e Gestão de Recursos
+  Humanos na Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 137/2023
 
-O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, prevê que a designação em substituição pode cessar, a qualquer momento, por decisão da entidade competente para o efeito. Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na sua reunião de 20 de janeiro de 2023, deliberou determinar, a seu pedido, a cessação de funções da licenciada Marta João Mesquita Pereira Domingues Nunes no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde, em regime de substituição. A presente deliberação produz efeitos a partir de 23 de janeiro de 2023.
+O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, prevê que a designação em substituição pode cessar, a qualquer momento, por decisão da entidade competente para o efeito. Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na sua reunião de 20 de janeiro de 2023, deliberou determinar, a seu pedido, a cessação de funções da licenciada [nome] no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde, em regime de substituição. A presente deliberação produz efeitos a partir de 23 de janeiro de 2023.
 
 25 de janeiro de 2023. - O Presidente do Conselho Diretivo, Victor Herdeiro.
 

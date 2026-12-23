@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,40 +87,40 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 07 de Setembro de 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 01168201, Mariana Silva Branco de Andrade - RAAA 1;
+Asp RC NIM [número], [nome] - RAAA 1;
 
-Asp RC NIM 15602801, Rui Pedro do Coito Nunes - RAAA 1;
+Asp RC NIM [número], [nome] - RAAA 1;
 
-Asp RC NIM 05266802, Carla Alexandra Martins Fernandes - RAAA 1;
+Asp RC NIM [número], [nome] - RAAA 1;
 
-Asp RC NIM 04473299, Eduardo Ferreira da Silva - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 09521401, Dário Miguel Vasconcelos Vicente - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 00093303, Sérgio Hugo da Silva Serrão - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 15996199, Manuel Jorge Estudante Ventura - RG 2;
+Asp RC NIM [número], [nome] - RG 2;
 
-Asp RC NIM 06606400, Gonçalo Teodoro de Almeida Lino - DORH;
+Asp RC NIM [número], [nome] - DORH;
 
-Asp RC NIM 01995502, Alexandra Isabel Coimbra Figueira - CR Porto;
+Asp RC NIM [número], [nome] - CR Porto;
 
-Asp RC NIM 07283199, Inti Nuno Moreira Diaz - BApSvc/BrigMec;
+Asp RC NIM [número], [nome] - BApSvc/BrigMec;
 
-Asp RC NIM 12443404, Letícia Charlene Tavares de Melo - UnAp/CmdPess;
+Asp RC NIM [número], [nome] - UnAp/CmdPess;
 
-Asp RC NIM 13210602, João Paulo do Nascimento Pereira - UnAp/CID;
+Asp RC NIM [número], [nome] - UnAp/CID;
 
-Asp RC NIM 02452001, Ângela Manuela Mota Castro - UnAp/CID;
+Asp RC NIM [número], [nome] - UnAp/CID;
 
-Asp RC NIM 16774199, Pedro Celso Madeira Rafael - RI 1;
+Asp RC NIM [número], [nome] - RI 1;
 
-Asp RC NIM 06689400, Alexandra Sofia Ruivo Mota Marquês Saraiva - GCC/BrigMec;
+Asp RC NIM [número], [nome] - GCC/BrigMec;
 
-Asp RC NIM 15234401, Luís Gonzaga da Silva - 2BIMec/BrigMec;
+Asp RC NIM [número], [nome] - 2BIMec/BrigMec;
 
-Asp RC NIM 10437601, Nelson Couto Pereira - 2BIMec/BrigMec.
+Asp RC NIM [número], [nome] - 2BIMec/BrigMec.
 
-Ministério da Defesa Nacional, 21 de Setembro de 2010. - Por subdelegação do Exmo. MGEN DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Exa. o GEN CEME, o Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
+Ministério da Defesa Nacional, 21 de Setembro de 2010. - Por subdelegação do Exmo. MGEN DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Exa. o GEN CEME, o Chefe da Repartição, [nome], COR CAV.
 
 203791962

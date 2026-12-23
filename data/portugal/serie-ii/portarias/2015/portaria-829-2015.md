@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Portaria n.º 829/2015
 
-A Igreja e o respetivo Convento de Nossa Senhora da Piedade foram fundados em 1606 por D. Teodósio II de Bragança, sendo o espaço consagrado em 1610. A ampla cerca conventual é característica dos conventos capuchos, abrangendo zonas agrícolas.
+A Igreja e o respetivo Convento de Nossa Senhora da Piedade foram fundados em 1606 por [nome], sendo o espaço consagrado em 1610. A ampla cerca conventual é característica dos conventos capuchos, abrangendo zonas agrícolas.
 
 O templo, de planta longitudinal, apresenta nave única antecedida por nártex e capela-mor retangular, à qual se encontra adossada a sala da tribuna. As dependências conventuais organizam-se em torno do claustro quadrangular, sendo que as posteriores são já setecentistas.
 

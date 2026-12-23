@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Torna público que, para efeitos de apreciação pública em conformidade com o 
 
 Os interessados poderão apresentar sugestões, por escrito, a esta Câmara Municipal, que as apreciará, não sendo consideradas as que forem entregues fora do prazo acima estabelecido.
 
-E, eu Maria Paula Coelho Soares, chefe da Divisão de Gestão Financeira, o subscrevi.
+E, eu [nome], chefe da Divisão de Gestão Financeira, o subscrevi.
 
 17 de Fevereiro de 2003. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.
 

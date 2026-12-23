@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 244/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 3 de Dezembro de 2004, no uso da sua competência:
 
-Raquel da Costa Januário Barros Marques, enfermeira graduada do quadro de pessoal do Centro Hospitalar das Caldas da Rainha - autorizada a equiparação a bolseiro, com efeitos a 1 de Janeiro de 2005, com dispenssa total do exercício de funções, excepto no período de férias escolares, para frequência do curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar das Caldas da Rainha - autorizada a equiparação a bolseiro, com efeitos a 1 de Janeiro de 2005, com dispenssa total do exercício de funções, excepto no período de férias escolares, para frequência do curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
 
 5 de Janeiro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

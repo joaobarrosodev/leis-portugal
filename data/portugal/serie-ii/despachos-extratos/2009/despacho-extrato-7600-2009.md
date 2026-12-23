@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,65 +89,65 @@ validation:
 
 # Despacho (extracto) n.º 7600/2009
 
-Por despacho de 04 de Março de 2009, do vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I. P. Dr. Pimenta Marinho, e, precedendo concurso interno geral de âmbito sub-regional para preenchimento de 20 lugares para a categoria de assistente da carreira médica de clínica geral, aberto por aviso n.º 15188/2008, publicado na 2.ª série do DR, n.º 95, de 16 de Maio, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na Lei 59/2008, de 11 de Setembro, com os seguintes profissionais e para os locais de trabalho a seguir mencionados:
+Por despacho de 04 de Março de 2009, do vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I. P. Dr. [nome], e, precedendo concurso interno geral de âmbito sub-regional para preenchimento de 20 lugares para a categoria de assistente da carreira médica de clínica geral, aberto por aviso n.º 15188/2008, publicado na 2.ª série do DR, n.º 95, de 16 de Maio, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na Lei 59/2008, de 11 de Setembro, com os seguintes profissionais e para os locais de trabalho a seguir mencionados:
 
 Centro de Saúde de Amares:
 
-Cláudia Maria Ferreira Melo
+[nome]
 
 Centro de Saúde de Barcelinhos:
 
-Jorge Fernandez Devesa
+[nome]
 
-Helena Maria Correia Albuquerque Saraiva
+[nome]
 
-Ana Maria Dores Monteiro Marcolino Aleixo Palma
+[nome]
 
 Centro de Saúde de Barcelos:
 
-Teresa Luísa Pinheiro Lomelino Velosa
+[nome]
 
 Centro de Saúde de Braga I:
 
-Ana Margarida Carmo Grohmann
+[nome]
 
-Susana Silva Gomes Oliveira
+[nome]
 
 Centro de Saúde de Braga II:
 
-Samuel David Pedreira Currás
+[nome]
 
-Maria José Alves Antunes Saraiva Menezes
+[nome]
 
 Centro de Saúde de Braga III:
 
-Ana Maria Correia Oliveira Gomes
+[nome]
 
-Mário Rui Portilha Antunes Cunha
+[nome]
 
 Centro de Saúde de Cabeceiras de Basto:
 
-Nuno Filipe Mendes Almeida Costa Oliveira
+[nome]
 
 Centro de Saúde de Celorico de Basto:
 
-Hermitério Moreno Santos Neto
+[nome]
 
 Centro de Saúde de Póvoa de Lanhoso:
 
-Helena Maria Silva Ferreira Oliveira
+[nome]
 
 Centro de Saúde de Vila Nova de Famalicão I:
 
-Isabel Maria Castro Campos Pereira
+[nome]
 
-Mónica Cecília Fortuna Correia
+[nome]
 
 Centro de Saúde de Vila Nova de Famalicão II:
 
-Susana Azevedo Pereira
+[nome]
 
-Tânia Vanessa leite Costa Barreira
+[nome] leite Costa Barreira
 
 (Não carecem de fiscalização prévia. Não são devidos emolumentos.)
 

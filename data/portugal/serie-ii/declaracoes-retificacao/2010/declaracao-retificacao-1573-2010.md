@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Por ter saído com inexactidão o aviso n.º 15039/2010 no Diário da República
 
 Assim, onde se lê:
 
-«Carla Maria Carvalho Araújo - 15,95 valores
+«[nome] - 15,95 valores
 
-Patrícia Flora Araújo Carvalho - 15,95 valores»
+[nome] - 15,95 valores»
 
 deve ler-se:
 
-«Carla Maria Carvalho Araújo - 15,95 valores
+«[nome] - 15,95 valores
 
-Hélder Jorge da Vinha Vasco Ferreira - 15,95 valores
+[nome] - 15,95 valores
 
-Patrícia Flora Araújo Carvalho - 15,95 valores»
+[nome] - 15,95 valores»
 
 e em anexo republica-se o aviso na íntegra.
 
@@ -114,31 +116,31 @@ e em anexo republica-se o aviso na íntegra.
 
 Lista unitária de ordenação final dos candidatos
 
-Carla Maria Carvalho Araújo - 15,95 valores.
+[nome] - 15,95 valores.
 
-Hélder Jorge da Vinha Vasco Ferreira - 15,95 valores.
+[nome] - 15,95 valores.
 
-Patrícia Flora Araújo Carvalho - 15,95 valores.
+[nome] - 15,95 valores.
 
-Helga Mariana Pinto Coelho - 15,6 valores.
+[nome] - 15,6 valores.
 
-Natália Maria da Silva Costa - 15,6 valores.
+[nome] - 15,6 valores.
 
-Bruno Alberto Ferreira Lomba - 14,15 valores.
+[nome] - 14,15 valores.
 
-Sílvia Lucinda Faria Igreja Sá - 14,03 valores.
+[nome] - 14,03 valores.
 
-Eliana Cristina Araújo Correia - 13,85 valores.
+[nome] - 13,85 valores.
 
-Sílvia Maria da Silva Ribeiro* - 13,8 valores.
+[nome]* - 13,8 valores.
 
-Carla Sofia Araújo de Carvalho - 13,5 valores.
+[nome] - 13,5 valores.
 
-Sandra Maria da Silva Martins - 13,5 valores.
+[nome] - 13,5 valores.
 
-José Luís Antunes Moutinho de Sousa - 13,38 valores.
+[nome] - 13,38 valores.
 
-Maria de Fátima da Silva Pereira - 12,45 valores.
+[nome] - 12,45 valores.
 
 * Possui uma relação jurídica de emprego público por tempo indeterminado.
 

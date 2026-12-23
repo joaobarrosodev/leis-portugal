@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Portaria n.º 1344/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais TOCART:
 
-CAP TOCART RES-QPfe 005103-K, Francisco Leopoldo Bilro Caldeira - CRMOB.
+CAP TOCART RES-QPfe [número], [nome] - CRMOB.
 
 Conta esta situação desde 1 de Agosto de 2002.
 
 Transita para o ARQC desde a mesma data.
 
-2 de Agosto de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+2 de Agosto de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, [nome], MGEN/PILAV.

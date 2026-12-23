@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 165/2024](https://diariodarepublica.pt/dr/detalhe/despacho/165-2024-836371897), de 30 de novembro de 2023, publicado no Diário da República, 2.ª série, n.º 7, de 10 de janeiro de 2024, retifica-se que onde se lê:
 
-"Na operação JO THEMIS, de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de sete elementos e uma embarcação para execução de patrulhas marítimas;"
+"Na operação [nome], de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de sete elementos e uma embarcação para execução de patrulhas marítimas;"
 
 deve ler-se:
 
-"Na operação JO THEMIS, de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de nove elementos e uma embarcação para execução de patrulhas marítimas;"
+"Na operação [nome], de 12 de junho até 4 de setembro de 2024. A participação é realizada sob a direção da Agência FRONTEX, através do empenhamento, em permanência de nove elementos e uma embarcação para execução de patrulhas marítimas;"
 
 26 de março de 2024. - O Secretário de Estado da Defesa Nacional, Carlos Alberto Raheb Lopes Pires.
 

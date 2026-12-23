@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2087465:por
 title: Deliberação n.º 1164/2013
 short_title: null
-summary: Alteração do regime de horário de trabalho de Edmeia Teresa dos Santos Monteiro
+summary: Alteração do regime de horário de trabalho de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1164/2013
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 03 de outubro de 2012, foi autorizada a Edmeia Teresa dos Santos Monteiro, Assistente Graduada Hospitalar de Neurologia, a alteração do regime de horário de trabalho de 42 horas para 35 horas, de acordo com o n.º 3, do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, com efeitos a 01 de novembro de 2012.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 03 de outubro de 2012, foi autorizada a [nome], Assistente Graduada Hospitalar de Neurologia, a alteração do regime de horário de trabalho de 42 horas para 35 horas, de acordo com o n.º 3, do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, com efeitos a 01 de novembro de 2012.
 
 15 de maio de 2013. - O Vogal do Conselho de Administração, Dr. Francisco José de Matos Viegas Gouveia Coutinho.
 

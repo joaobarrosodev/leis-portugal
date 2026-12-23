@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ validation:
 
 Resolução n.º 73/2003 (2.ª série). - A [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril, alterada pela [Resolução do Conselho de Ministros n.º 117/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-2002-644709), de 2 de Outubro, constituiu uma equipa de missão designada por Gabinete do Metro Sul do Tejo, para, em nome do Estado Português, proceder à coordenação e verificação dos objectivos definidos no contrato de concessão da rede de metropolitano ligeiro da margem sul do Tejo, até à entrada do funcionamento da 1.ª fase da rede.
 
-Pelo despacho de 9 de Outubro de 2003 do Ministro das Obras Públicas, Transportes e Habitação, ao abrigo do disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o engenheiro Luís Manuel de Oliveira Gama Prazeres cessou as funções de encarregado de missão do Gabinete do Metro Sul do Tejo, para que havia sido nomeado pela [Resolução do Conselho de Ministros n.º 76/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-2002-303382) (2.ª série), de 5 de Novembro, importando agora proceder à nomeação do novo encarregado de missão.
+Pelo despacho de 9 de Outubro de 2003 do Ministro das Obras Públicas, Transportes e Habitação, ao abrigo do disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o engenheiro [nome] cessou as funções de encarregado de missão do Gabinete do Metro Sul do Tejo, para que havia sido nomeado pela [Resolução do Conselho de Ministros n.º 76/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-2002-303382) (2.ª série), de 5 de Novembro, importando agora proceder à nomeação do novo encarregado de missão.
 
 Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado Vítor Manuel do Espírito Santo Marques para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
+1 - Nomear o licenciado [nome] para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
 
 2 - Nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, o nomeado mantém o actual estatuto remuneratório e regalias complementares que detém no Metropolitano de Lisboa, E. P., acrescidas de despesas de representação correspondentes a presidente do conselho de administração de empresa pública do grupo C, nível 1.
 

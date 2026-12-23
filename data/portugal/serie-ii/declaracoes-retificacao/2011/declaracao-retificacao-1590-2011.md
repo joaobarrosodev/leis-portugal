@@ -4,7 +4,7 @@ id: pt:dre:1251832:por
 title: Declaração de Rectificação n.º 1590/2011
 short_title: null
 summary: Rectifica a deliberação (extracto) n.º 1947/2011, publicada no Diário da República, 2.ª série, n.º 196, de 12 de
-  Outubro de 2011, referente à prorrogação de licença sem vencimento da técnica Marta Mesquita
+  Outubro de 2011, referente à prorrogação de licença sem vencimento da técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1590/2011
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 1947/2011, inserta no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2011, referente à prorrogação de licença sem vencimento, rectifica-se que onde se lê «Em reunião de 29 de Setembro de 2011, o Conselho de Administração, deliberou autorizar, por onze meses, ao abrigo do n.º 1 do artigo 234.º do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a prorrogação da licença sem vencimento, com efeitos a 01 de Dezembro de 2011, da técnica de Anatomia Patológica Citológica e Tanatológica, Marta Catarina Piedade Sirgado Mesquita, atendendo a que o Director do Serviço de Anatomia Patológica nada tem a opor a tal renovação e por se entender que se mantêm as circunstâncias de interesse público que justificaram a sua concessão.» deve ler-se «Em reunião de 29 de Setembro de 2011, o conselho de administração deliberou autorizar, por 11 meses, ao abrigo do n.º 1 do artigo 234.º do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a prorrogação da licença sem vencimento, com efeitos a 1 de Novembro de 2011, da técnica de anatomia patológica citológica e tanatológica Marta Catarina Piedade Sirgado Mesquita, atendendo a que o director do Serviço de Anatomia Patológica nada tem a opor a tal renovação e por se entender que se mantêm as circunstâncias de interesse público que justificaram a sua concessão.»
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 1947/2011, inserta no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2011, referente à prorrogação de licença sem vencimento, rectifica-se que onde se lê «Em reunião de 29 de Setembro de 2011, o Conselho de Administração, deliberou autorizar, por onze meses, ao abrigo do n.º 1 do artigo 234.º do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a prorrogação da licença sem vencimento, com efeitos a 01 de Dezembro de 2011, da técnica de Anatomia Patológica Citológica e Tanatológica, [nome], atendendo a que o Director do Serviço de Anatomia Patológica nada tem a opor a tal renovação e por se entender que se mantêm as circunstâncias de interesse público que justificaram a sua concessão.» deve ler-se «Em reunião de 29 de Setembro de 2011, o conselho de administração deliberou autorizar, por 11 meses, ao abrigo do n.º 1 do artigo 234.º do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, a prorrogação da licença sem vencimento, com efeitos a 1 de Novembro de 2011, da técnica de anatomia patológica citológica e tanatológica [nome], atendendo a que o director do Serviço de Anatomia Patológica nada tem a opor a tal renovação e por se entender que se mantêm as circunstâncias de interesse público que justificaram a sua concessão.»
 
 18 de Outubro de 2011. - A Vogal Executiva do Conselho de Administração, Maria de Fátima Baptista Pinheiro Nogueira.
 

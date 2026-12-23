@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Por ter sido publicado com inexatidão o Aviso (extrato) n.º 22022/2024/2, no D
 
 Onde se lê:
 
-"Jacinta Rosa Vidigal Paulino, por despacho emitido pelo Presidente da Câmara INT_MOURAO/2024/1833 17 de setembro de 2024, consolidou a mobilidade intercarreiras, na carreira/categoria de Assistente Técnica, integrado na Unidade de Sustentabilidade Social, Cultura, Educação, Saúde e Desporto - USCED - , do mapa de pessoal da Autarquia, com efeitos a 01/01/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única;"
+"[nome], por despacho emitido pelo Presidente da Câmara [nome]/2024/1833 17 de setembro de 2024, consolidou a mobilidade intercarreiras, na carreira/categoria de Assistente Técnica, integrado na Unidade de Sustentabilidade Social, Cultura, Educação, Saúde e Desporto - USCED - , do mapa de pessoal da Autarquia, com efeitos a 01/01/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única;"
 
 deve ler-se:
 
-"Jacinta Rosa Vidigal Paulino, por despacho emitido pelo presidente da Câmara INT_MOURAO/2024/1833 17 de setembro de 2024, consolidou a mobilidade intercarreiras, na carreira/categoria de assistente técnica, integrado na Unidade de Sustentabilidade Social, Cultura, Educação, Saúde e Desporto - USCED - , do mapa de pessoal da Autarquia, com efeitos a 01/03/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única;"
+"[nome], por despacho emitido pelo presidente da Câmara [nome]/2024/1833 17 de setembro de 2024, consolidou a mobilidade intercarreiras, na carreira/categoria de assistente técnica, integrado na Unidade de Sustentabilidade Social, Cultura, Educação, Saúde e Desporto - USCED - , do mapa de pessoal da Autarquia, com efeitos a 01/03/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única;"
 
 Onde se lê:
 
-"Carlos Manuel Aleixo Medinas, por despacho emitido pelo Presidente da Câmara INT_MOURAO/2024/1710 de 02 de setembro de 2024, consolidou a mobilidade interna entre órgãos, passando a integrar o mapa de pessoal do Município de Mourão, na carreira/categoria de Assistente Técnico, integrado Divisão Administrativo Financeira e de Desenvolvimento Económico - DAFDE - , com efeitos a 01/08/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única."
+"[nome], por despacho emitido pelo Presidente da Câmara [nome]/2024/1710 de 02 de setembro de 2024, consolidou a mobilidade interna entre órgãos, passando a integrar o mapa de pessoal do Município de Mourão, na carreira/categoria de Assistente Técnico, integrado Divisão Administrativo Financeira e de Desenvolvimento Económico - DAFDE - , com efeitos a 01/08/2024, auferindo a remuneração correspondente à 1.ª posição, nível remuneratório 7, da carreira/categoria de Assistente Técnico, previsto na tabela remuneratória única."
 
 deve ler-se:
 
-"Carlos Manuel Aleixo Medinas, por despacho emitido pelo presidente da Câmara INT_MOURAO/2024/1710 de 2 de setembro de 2024, consolidou a mobilidade interna entre órgãos, passando a integrar o mapa de pessoal do Município de Mourão, na carreira/categoria de assistente técnico, integrado Divisão Administrativo Financeira e de Desenvolvimento Económico - DAFDE - , com efeitos a 01/08/2024, auferindo a remuneração correspondente à 2.ª posição, nível remuneratório 8, da carreira/categoria de assistente técnico, previsto na tabela remuneratória única."
+"[nome], por despacho emitido pelo presidente da Câmara [nome]/2024/1710 de 2 de setembro de 2024, consolidou a mobilidade interna entre órgãos, passando a integrar o mapa de pessoal do Município de Mourão, na carreira/categoria de assistente técnico, integrado Divisão Administrativo Financeira e de Desenvolvimento Económico - DAFDE - , com efeitos a 01/08/2024, auferindo a remuneração correspondente à 2.ª posição, nível remuneratório 8, da carreira/categoria de assistente técnico, previsto na tabela remuneratória única."
 
 25 de outubro de 2024. - O Presidente da Câmara Municipal, João Filipe Cardoso Fernandes Fortes, Dr.
 

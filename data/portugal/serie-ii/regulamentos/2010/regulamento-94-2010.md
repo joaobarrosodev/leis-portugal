@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -534,6 +536,6 @@ Fundamentação económica e financeira do valor das taxas e outras receitas da 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/02/028000000/0650206507.pdf)
 
-Data: 18 de Dezembro de 2009. - Nome: João Joaquim do Carmo Ganchas, Cargo: Presidente.
+Data: 18 de Dezembro de 2009. - Nome: [nome]: Presidente.
 
 202880088

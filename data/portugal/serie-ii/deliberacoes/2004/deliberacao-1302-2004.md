@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1302/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 14 de Outubro de 2004:
 
-Elisabete Ferreira Antunes do Carmo Ervilha, assistente administrativa especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - reclassificada, por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de tesoureiro do mesmo quadro de pessoal, dispensada do período probatório após parecer favorável da Secretaria-Geral do Ministério da Segurança Social, da Família e da Criança, ficando com a presente nomeação posicionada no escalão 5, índice 332. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - reclassificada, por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de tesoureiro do mesmo quadro de pessoal, dispensada do período probatório após parecer favorável da Secretaria-Geral do Ministério da Segurança Social, da Família e da Criança, ficando com a presente nomeação posicionada no escalão 5, índice 332. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Outubro de 2004. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

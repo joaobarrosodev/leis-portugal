@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 91/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 03 de março de 2015, o Sargento-Ajudante de Administração Militar n.º 1920770 José Luís Pardal Dentinho, do Comando Territorial de Santarém, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 03 de março de 2015, o Sargento-Ajudante de Administração Militar n.º [número] [nome], do Comando Territorial de Santarém, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-27 de março de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+27 de março de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 208583144

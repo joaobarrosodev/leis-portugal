@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão a [Deliberação n.º 1127/2024](https://
 
 Assim, onde se lê:
 
-"[...] por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira Especialista Elisabete Garcia da Cunha dos Santos, na categoria de Enfermeira Gestora, com produção de efeitos a 07-06-2024."
+"[...] por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira [nome], na categoria de Enfermeira Gestora, com produção de efeitos a 07-06-2024."
 
 deve ler-se:
 
-"[...] por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira Especialista Maria Clara Granja Silva Sousa Rocha, na categoria de Enfermeira Gestora, com produção de efeitos a 07-06-2024."
+"[...] por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira [nome], na categoria de Enfermeira Gestora, com produção de efeitos a 07-06-2024."
 
 26/08/2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,15 +203,15 @@ e) Três exemplares do curriculum vitae, contendo uma descrição das atividades
 
 19 - Constituição do júri:
 
-Presidente: Maria Marta Gericota e Alvim Rodrigues - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
+Presidente: [nome] - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
 
-Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Teresa Maria Dias Costa de Miranda Baptista Fernandes - Assessora Superior, ramo de laboratório, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: [nome] - Assessora Superior, ramo de laboratório, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
-Vogal Efetivo: Maria Isabel Pacheco Vieira Soares de Albergaria - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
+Vogal Efetivo: [nome] - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
 
-Vogal Suplente: Cláudia de Matos Júlio - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
+Vogal Suplente: [nome] - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
 
-Vogal Suplente: Rita Isabel Graça Ferreira Matos Fonseca - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
+Vogal Suplente: [nome] - Assistente Principal, ramo de laboratório, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
 
 Qualquer informação adicional poderá ser obtida através de correio eletrónico para o endereço: recursos.humanos@chln.min-saude.pt.
 

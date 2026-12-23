@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,14 +170,14 @@ Presidente - Professor Doutor José Bayolo Pacheco de Amorim, presidente do Inst
 
 Vogais efectivos:
 
-Prof. Doutor Manuel Carlos Lopes Porto, professor catedrático da Faculdade de Direito da Universidade de Coimbra.
+Prof. Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor José Carlos Vieira de Andrade, professor associado com agregação da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor associado com agregação da Faculdade de Direito da Universidade de Coimbra.
 
-Professor-coordenador Manuel Baeta Neves, professor da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
+Professor-coordenador [nome], professor da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
 
-Vogal suplente - Prof. Doutor José Francisco Faria Costa, professor associado com agregação da Faculdade de Direito da Universidade de Coimbra.
+Vogal suplente - Prof. [nome], professor associado com agregação da Faculdade de Direito da Universidade de Coimbra.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda a forma de discriminação.
 
-12 de Agosto de 2003. - O Vice-Presidente, Rui da Costa Marques Sant' Ovaia.
+12 de Agosto de 2003. - O Vice-Presidente, [nome]' Ovaia.

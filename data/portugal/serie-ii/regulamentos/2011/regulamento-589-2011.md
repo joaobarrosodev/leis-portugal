@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1690,7 +1692,7 @@ A utilização da contentorização subterrânea deve prever um contentor para R
 
 ###### Artigo 5.º — Manutenção do arvoredo e arbustos plantados em caso de penúria de água
 
-1 - Caso ocorram situações de penúria de água nos meses de Primavera e Verão, devem efectuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
+1 - Caso ocorram situações de penúria de água nos meses de [nome], devem efectuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
 
 2 - A dotação de água deve ser, aproximadamente, de 50 litros por árvore, devendo as caldeiras, abertas no começo da Primavera, manter-se cobertas com casca de pinheiro de forma a conservar a humidade.
 
@@ -1700,7 +1702,7 @@ A utilização da contentorização subterrânea deve prever um contentor para R
 
 ###### Artigo 6.º — Sachas e mondas
 
-1 - As zonas arbustivo-herbáceas devem ser periodicamente sachadas e mondadas sobretudo durante a Primavera e Outono.
+1 - As zonas arbustivo-herbáceas devem ser periodicamente sachadas e mondadas sobretudo durante a [nome].
 
 2 - A operação de monda é feita à mão ou com um sacho e consiste na eliminação de toda e qualquer erva daninha, de forma a evitar a concorrência com as plantas cultivadas, não sendo permitida a existência de infestantes numa percentagem superior a 5 %/m2.
 
@@ -1738,7 +1740,7 @@ O revestimento que se desenvolve sob o coberto arbóreo, tipo bosque, deve ser l
 
 ###### Artigo 11.º — Herbáceas e Arbustos
 
-1 - Anualmente, devem fazer-se duas adubações de cobertura com adubo composto, doseando cada uma 75 g/m2, no início da Primavera e do Outono.
+1 - Anualmente, devem fazer-se duas adubações de cobertura com adubo composto, doseando cada uma 75 g/m2, no início da [nome].
 
 2 - Após a monda e sacha do terreno, a incorporação do adubo deve ser feita por distribuição superficial, com rega imediatamente posterior ou por distribuição directa junto à terra, entre os pés do material vegetal.
 
@@ -1786,7 +1788,7 @@ Anualmente, no início da Primavera deve ser efectuada uma adubação com adubo 
 
 2 - As peladas existentes no relvado devem ser ressemeadas, ainda que advenientes de obras nas canalizações ou do uso incontrolado dos mesmos (sobrepisoteio), nos termos adequados.
 
-3 - A ressementeira dos relvados deve efectuar-se em condições climatéricas frescas ou húmidas naturais (Primavera e Outono) ou artificiais (rega) para que o relvado possa recuperar rapidamente, devendo ocorrer logo a seguir ao corte da relva.
+3 - A ressementeira dos relvados deve efectuar-se em condições climatéricas frescas ou húmidas naturais ([nome]) ou artificiais (rega) para que o relvado possa recuperar rapidamente, devendo ocorrer logo a seguir ao corte da relva.
 
 4 - O lote de sementes a utilizar deve seguir o respectivo plano de sementeira.
 
@@ -1798,7 +1800,7 @@ Das operações de manutenção de prados
 
 1 - As zonas de prado constituídas maioritariamente por trevo devem ser anualmente sujeitas a 1 ou 2 cortes.
 
-2 - As zonas de prado com maior diversidade florística e revestimento natural devem ser sujeitas a 4 ou 5 cortes anuais, concentrados no período da Primavera e Verão.
+2 - As zonas de prado com maior diversidade florística e revestimento natural devem ser sujeitas a 4 ou 5 cortes anuais, concentrados no período da [nome].
 
 3 - Com uma periodicidade anual mínima de 3 vezes, deve ser efectuado o corte do rebordo das zonas de prado, com pá francesa ou máquina apropriada, para evitar a invasão deste pelos caminhos e canteiros adjacentes, mantendo o seu aspecto limpo e cuidado.
 
@@ -1806,7 +1808,7 @@ Das operações de manutenção de prados
 
 1 - As peladas existentes no prado, mesmo que resultem de obras, devem ser semeadas de imediato.
 
-2 - Os trabalhos de ressementeira dos prados devem efectuar-se em condições climatéricas frescas e húmidas naturais (Primavera e Outono) ou artificiais (rega), utilizando-se o lote de sementes de acordo com o respectivo plano de sementeira, com densidade igual a 30g/m2.
+2 - Os trabalhos de ressementeira dos prados devem efectuar-se em condições climatéricas frescas e húmidas naturais ([nome]) ou artificiais (rega), utilizando-se o lote de sementes de acordo com o respectivo plano de sementeira, com densidade igual a 30g/m2.
 
 #### SECÇÃO V — Outros Procedimentos de Manutenção
 
@@ -1936,7 +1938,7 @@ a) adubo composto NPK, doseando no mínimo 12-12-17, além de 2 % de Mg e 6 % de
 
 b) Adubo composto de libertação lenta doseando pelo menos 20-10-5 para além de outros micronutrientes, tipo Agriform, para adubação de árvores.
 
-c) Adubo composto de libertação lenta tipo Scotts Sierrablen, para adubações de manutenção de relvado;
+c) Adubo composto de libertação lenta tipo [nome], para adubações de manutenção de relvado;
 
 d) Correctivo orgânico, doseando cerca de 50 % de matéria orgânica bem estabilizada, tipo Campoverde;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assembleia Municipal de Tomar 3.ª Sessão Ordinária, de 30 de Junho de 2008
 
 Minuta de deliberação
 
-Entrando no Ponto Três da Ordem de Trabalhos - Discussão e votação da deliberação de Câmara, tomada em reunião de 17 de Julho de 2008 e 27 de Julho de 2008 sobre o "Plano de Pormenor da Estrada da Serra - UOPG4", ao abrigo, do n.º 1, do artigo 79.º, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua actual redacção, o Senhor Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Presidente da Câmara Municipal; Bruno Vítor Domingos Graça, da Coligação Democrática Unitária; Luís José da Silva Ferreira, do Partido Socialista; Presidente da Câmara Municipal de Tomar (2.ª intervenção); Vereador Pedro Alexandre Ramos Marques; Américo da Conceição Pereira, dos Independentes por Tomar; José Pedro Gomes Correia de Vasconcelos; Luís José da Silva Ferreira, do Partido Socialista (2.ª intervenção) e José Pedro Gomes Correia de Vasconcelos, dos Independentes por Tomar (2.ª intervenção).
+Entrando no Ponto Três da Ordem de Trabalhos - Discussão e votação da deliberação de Câmara, tomada em reunião de 17 de Julho de 2008 e 27 de Julho de 2008 sobre o "Plano de Pormenor da Estrada da Serra - UOPG4", ao abrigo, do n.º 1, do artigo 79.º, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua actual redacção, o Senhor Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Presidente da Câmara Municipal; [nome], da Coligação Democrática Unitária; [nome], do Partido Socialista; Presidente da Câmara Municipal de Tomar (2.ª intervenção); Vereador [nome]; [nome], dos Independentes por Tomar; [nome]; [nome], do Partido Socialista (2.ª intervenção) e [nome], dos Independentes por Tomar (2.ª intervenção).
 
 Não havendo mais inscrições, o senhor Presidente da Assembleia Municipal passou à votação, tendo sido aprovada com vinte e um votos a favor do Partido Social Democrata, dos Independentes por Tomar e do Senhor Deputado Municipal não inscrito e seis abstenções do Partido Socialista.
 

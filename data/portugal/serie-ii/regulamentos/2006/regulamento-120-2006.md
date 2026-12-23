@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Regulamento do Concurso Especial de Acesso e Ingresso no Ensino Superior dos Mai
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente Regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos cursos do Instituto Superior de Ciências da Saúde Egas Moniz (ISCSEM) dos maiores de 23 anos, adiante designadas por provas, conforme o estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
+1 - O presente Regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos cursos do Instituto Superior de Ciências da Saúde [nome] (ISCSEM) dos maiores de 23 anos, adiante designadas por provas, conforme o estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
 
 2 - As provas têm como objectivo facultar o acesso às licenciaturas do ISCSEM aos indivíduos maiores de 23 anos que, não estando habilitados com um curso do ensino secundário ou equivalente, façam prova, especialmente adequada, de capacidade para a sua frequência.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 944/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 28 de Março de 2002:
 
-Maria Alberta Fernandes Pacheco Aguiar - nomeada enfermeira-supervisora - 6.º escalão.
+[nome] - nomeada enfermeira-supervisora - 6.º escalão.
 
-Teresa Assunção Correia Trigo - nomeada enfermeira-supervisora - 6.º escalão.
+[nome] - nomeada enfermeira-supervisora - 6.º escalão.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

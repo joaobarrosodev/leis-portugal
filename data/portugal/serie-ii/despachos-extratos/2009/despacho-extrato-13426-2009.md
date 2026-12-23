@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2943256:por
 title: Despacho (extracto) n.º 13426/2009
 short_title: null
-summary: Prorrogação do contrato administrativo de provimento como assistente convidada da mestra Cristina Maria Neves Pereira
-  Campos
+summary: Prorrogação do contrato administrativo de provimento como assistente convidada da mestra [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por despacho do Presidente do Conselho Directivo da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa, de 2007/10/25 proferido por delegação de competências publicado no D.R. 2.ª série n.º 163 de 2005/08/25.
 
-- Mestre Cristina Maria Neves Pereira Campos - autorizada a prorrogação do contrato administrativo de provimento, como assistente, a partir de 25 de Outubro de 2007, até à realização das provas de Doutoramento. (Não carece de anotação do T.C.)
+- Mestre [nome] - autorizada a prorrogação do contrato administrativo de provimento, como assistente, a partir de 25 de Outubro de 2007, até à realização das provas de Doutoramento. (Não carece de anotação do T.C.)
 
 1 de Junho de 2009. - O Secretário, João Mendes Jacinto.
 

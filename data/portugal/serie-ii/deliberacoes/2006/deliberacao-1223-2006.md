@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,34 +90,34 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Nossa Senhora do Rosário, E. P. E., Barreiro, de 24 de Maio de 2006, e nos termos do n.º 5 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, cessam os regimes de horário acrescido os enfermeiros do quadro deste Hospital que a seguir se indicam, com efeitos a partir de 31 de Agosto de 2006:
 
-Elsa Maria Oliveira Cabeças do Rosário.
+[nome].
 
-Fernando Manuel Teixeira.
+[nome].
 
-Maria do Rosário Rodrigues.
+[nome].
 
-Hélder Gil Costa Ratão.
+[nome].
 
-Paulo Jorge Pavão Madaleno.
+[nome].
 
-Maria João Costa Neves Godinho Pires.
+[nome].
 
-Judite de Jesus Campos Pinto.
+[nome].
 
-Paula Cristina Simas Niza.
+[nome].
 
-Maria Margarida Gomes Ferreira.
+[nome].
 
-Carla Sofia Pereira Lopes Alves.
+[nome].
 
-Célia Cristina Tareco Pereira.
+[nome].
 
-Cidália Maria Patacas Castro.
+[nome].
 
-Luísa Maria Magalhães Gonçalves.
+[nome].
 
-Fernando Manuel Fernandes.
+[nome].
 
-Paulo José Paulino Ramires.
+[nome].
 
 30 de Agosto de 2006. - A Administradora Executiva, Izabel Pinto Monteiro.

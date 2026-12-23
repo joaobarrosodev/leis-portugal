@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 804/2004 - AP. - Por deliberação de 24 de Março de 2004 do conselho de administração:
 
-Licenciado Luís Miguel Pires Pereira - nomeado coordenador da Unidade de Gestão Administrativa do Centro de Saúde de Guimarães, com efeitos a 5 de Abril de 2004. (Isento de fiscalização prévia. Não são devidos emolumentos.)
+Licenciado [nome] - nomeado coordenador da Unidade de Gestão Administrativa do Centro de Saúde de Guimarães, com efeitos a 5 de Abril de 2004. (Isento de fiscalização prévia. Não são devidos emolumentos.)
 
 7 de Abril de 2004. - O Coordenador, Carlos de Carvalho Moreira.

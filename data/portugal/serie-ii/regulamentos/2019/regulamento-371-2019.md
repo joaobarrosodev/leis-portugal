@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ f) Os trabalhadores afetos ao serviço de higiene, limpeza e apoio;
 
 g) Os trabalhadores afetos ao Desporto, designadamente, o Pavilhão Municipal, as Piscinas Municipais e o Estádio Municipal;
 
-h) Os trabalhadores afetos às escolas, designadamente, à Escola Básica de Maçãs de Dona Maria e à Escola Básica de Alvaiázere;
+h) Os trabalhadores afetos às escolas, designadamente, à Escola Básica de Maçãs de Dona [nome] e à Escola Básica de Alvaiázere;
 
 i) Os trabalhadores afetos ao Museu Municipal;
 
@@ -522,7 +524,7 @@ d) Pavilhão Gimnodesportivo Municipal;
 
 e) Museu Municipal;
 
-f) Escolas básicas de Alvaiázere e de Maçãs de D. Maria;
+f) Escolas básicas de [nome];
 
 g) Casa da Cultura;
 

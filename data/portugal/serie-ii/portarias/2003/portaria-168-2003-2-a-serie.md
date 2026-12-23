@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,31 +96,31 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Tenente (920813) Mário José Machado Guedelha.
+Tenente ([número]) [nome].
 
-Tenente (920816) José Pedro Lima de Sá.
+Tenente ([número]) [nome].
 
-Tenente (980812) Paulo Jorge Macedo Gonçalves.
+Tenente ([número]) [nome].
 
-Tenente (920819) Vítor Jorge Mendes Assunção.
+Tenente ([número]) [nome].
 
-Tenente (920810) Carlos Alexandre Quatorze Pereira.
+Tenente ([número]) [nome].
 
-Tenente (920818) Paulo Jorge Soares dos Santos.
+Tenente ([número]) [nome].
 
 Cavalaria:
 
-Tenente (920815) João Carlos Marques Fonseca.
+Tenente ([número]) [nome].
 
-Tenente (920811) João Miguel Alves Esteves Marques dos Santos.
+Tenente ([número]) [nome].
 
-Tenente (920817) Jaselino Gouveia Seabra Ferreira.
+Tenente ([número]) [nome].
 
 Serviço de administração militar:
 
-Tenente (920821) Norberto António Costa do Nascimento.
+Tenente ([número]) [nome].
 
-Tenente (920820) Rui Jorge Ferreira Lima Letras.
+Tenente ([número]) [nome].
 
 2.º Os oficiais acima referidos contam a antiguidade relativa ao posto de capitão e têm direito a perceber os vencimentos inerentes àquele posto, desde 1 de Outubro de 2002, data em que reuniram as condições de promoção, em conformidade com o disposto no n.º 2 do artigo 125.º e no n.º 2 do artigo 133.º, ambos do mencionado Estatuto dos Militares da Guarda Nacional Republicana.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,105 +92,105 @@ Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo
 
 Infantaria:
 
-Alferes (2000911) Abel Arcanjo de Sousa Adriano.
+Alferes ([número]) [nome].
 
-Alferes (2000917) Pedro Miguel Dias Ramos.
+Alferes ([número]) [nome].
 
-Alferes (1991063) Fernando Carlos Dias Alves.
+Alferes ([número]) [nome].
 
-Alferes (1991075) João Fernando Reis Amorim.
+Alferes ([número]) [nome].
 
-Alferes (2000908) Miguel António Gomes.
+Alferes ([número]) [nome].
 
-Alferes (2000928) Pedro Alexandre Cabral Almeida.
+Alferes ([número]) [nome].
 
-Alferes (2000927) Pedro Miguel Falcão Raposo.
+Alferes ([número]) [nome].
 
-Alferes (2000916) Rui Miguel da Silva Pereira.
+Alferes ([número]) [nome].
 
-Alferes (2000926) Gonçalo Nuno Correia Zambujo Serrão.
+Alferes ([número]) [nome].
 
-Alferes (2000913) Rui Valente Cipriano Alfaro Pereira.
+Alferes ([número]) [nome].
 
-Alferes (2000918) Nélson José Rodrigues Santana.
+Alferes ([número]) [nome].
 
-Alferes (2000933) Ana Sofia de Sousa Guedes Vaz.
+Alferes ([número]) [nome].
 
-Alferes (2000929) Bruno Vicente de Barros Cardoso Ribeiro.
+Alferes ([número]) [nome].
 
-Alferes (2000910) Pedro Miguel Afonso dos Reis.
+Alferes ([número]) [nome].
 
-Alferes (2000921) Bruno Miguel Passos Baraças.
+Alferes ([número]) [nome].
 
-Alferes (2000934) Ana Patrícia Cardoso Lopes.
+Alferes ([número]) [nome].
 
-Alferes (2000923) Jorge Luiz Rebelo Gil.
+Alferes ([número]) [nome].
 
-Alferes (2000922) Pedro Miguel de Oliveira Gomes.
+Alferes ([número]) [nome].
 
-Alferes (2000915) Tiago Miguel Gonçalves da Silva.
+Alferes ([número]) [nome].
 
-Alferes (1991037) Clara Cristina Machado Lopes.
+Alferes ([número]) [nome].
 
-Alferes (2000925) Flávio de Jesus Sá.
+Alferes ([número]) [nome].
 
-Alferes (1991064) Ricardo Miguel Ramos Bailote.
+Alferes ([número]) [nome].
 
-Alferes (2000912) Bruno Miguel Chaves Antunes.
+Alferes ([número]) [nome].
 
-Alferes (2000930) Nuno Filipe da Silva Lopes.
+Alferes ([número]) [nome].
 
-Alferes (2000909) Luís Filipe Afonso dos Reis.
+Alferes ([número]) [nome].
 
-Alferes (2000919) Daniel Filipe Roque Gomes.
+Alferes ([número]) [nome].
 
-Alferes (2000932) Gisela da Silva Pinto.
+Alferes ([número]) [nome].
 
-Alferes (1991054) Paulo Sérgio de Oliveira Vieira.
+Alferes ([número]) [nome].
 
 Cavalaria:
 
-Alferes (2000931) Mafalda de Jesus Gomes de Almeida.
+Alferes ([número]) [nome].
 
-Alferes (2000924) Romeu Carvalho Martins.
+Alferes ([número]) [nome].
 
-Alferes (2000914) João Pedro Augusto da Costa Garcia.
+Alferes ([número]) [nome].
 
-Alferes (2000907) Adriano José Sousa Fortes.
+Alferes ([número]) [nome].
 
-Alferes (2000906) Vítor Manuel Gomes Romualdo.
+Alferes ([número]) [nome].
 
-Alferes (1991072) Filipe Miguel Mateus Tomé.
+Alferes ([número]) [nome].
 
-Alferes (1991046) Cláudio Gonçalves Saraiva.
+Alferes ([número]) [nome].
 
-Alferes (2000905) Henrique Fernando de Oliveira Faria.
+Alferes ([número]) [nome].
 
-Alferes (1991050) Hélder João Leal Vaz Nobre.
+Alferes ([número]) [nome].
 
 Serviço de administração militar:
 
-Alferes (2000936) Paulo Roberto Pires Silveiro.
+Alferes ([número]) [nome].
 
-Alferes (2000935) Cláudio Alexandre Sousa Cruz.
+Alferes ([número]) [nome].
 
-Alferes (2000920) César da Cunha Carvalho.
+Alferes ([número]) [nome].
 
-Alferes (2000937) Ana Filipa Meleiro Bernardo.
+Alferes ([número]) [nome].
 
 Quadro técnico de pessoal e secretariado:
 
-Alferes (1880448) José Carlos Galante Nogueira.
+Alferes ([número]) [nome].
 
-Alferes (1900131) Pedro Miguel Farinha Freire Rodrigues.
+Alferes ([número]) [nome].
 
-Alferes (1920326) José Luís Marques Lourenço.
+Alferes ([número]) [nome].
 
-Alferes (1860590) António Joaquim Pinto Cardoso.
+Alferes ([número]) [nome].
 
-Alferes (1910588) José Manuel Freire Vieira.
+Alferes ([número]) [nome].
 
-Alferes (1920160) Joaquim Sesinando Ferreira Silvestre.
+Alferes ([número]) [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de tenente desde 1 de Outubro de 2006, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

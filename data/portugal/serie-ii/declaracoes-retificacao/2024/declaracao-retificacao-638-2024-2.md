@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 638/2024/2
 
-Por ter sido alterado o posicionamento remuneratório do docente, com efeitos a 1 de janeiro de 2024, torna-se necessário proceder à retificação do [Despacho (extrato) n.º 5194/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5194-2024-864389479), publicado no Diário da República, 2.ª série, n.º 91, de 10 de maio de 2024, no que diz respeito ao escalão e índice do Doutor Luís Manuel Ferreira da Silva, devendo considerar-se que onde se lê "com a remuneração mensal correspondente ao escalão 2, índice 255, com início a 28.03.2024" deve ler-se "com a remuneração mensal correspondente ao escalão 3, índice 265, com início a 28.03.2024".
+Por ter sido alterado o posicionamento remuneratório do docente, com efeitos a 1 de janeiro de 2024, torna-se necessário proceder à retificação do [Despacho (extrato) n.º 5194/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5194-2024-864389479), publicado no Diário da República, 2.ª série, n.º 91, de 10 de maio de 2024, no que diz respeito ao escalão e índice do Doutor [nome], devendo considerar-se que onde se lê "com a remuneração mensal correspondente ao escalão 2, índice 255, com início a 28.03.2024" deve ler-se "com a remuneração mensal correspondente ao escalão 3, índice 265, com início a 28.03.2024".
 
 29 de julho de 2024. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto do Nascimento.
 

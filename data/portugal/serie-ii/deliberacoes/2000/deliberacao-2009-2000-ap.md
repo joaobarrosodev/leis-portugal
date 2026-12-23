@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2009/2000 - AP. - Por deliberação do conselho de administração de 12 de Outubro de 2000:
 
-Dr.ªs Maria Helena de Sousa Barracoso Castanheira Silva e Maria Teresa Marques Rodrigues Borralho Araújo, assistentes hospitalares de medicina interna do Hospital do Infante D. Pedro - Aveiro - nomeadas chefes de equipa de urgência, nos termos do artigo 45.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ªs [nome], assistentes hospitalares de medicina interna do Hospital do Infante D. Pedro - Aveiro - nomeadas chefes de equipa de urgência, nos termos do artigo 45.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Outubro de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

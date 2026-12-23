@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 81/2005 (2.ª série). - Por portaria de 17 de Novembro de 2004 do GEN CEME, foi promovido ao posto de capitão, nos termos do n.º 1 do artigo 184.º e da alínea d) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea b), e 240.º do referido estatuto, o seguinte militar:
 
-TEN SGE 04998373, Manuel João Diegues.
+TEN SGE [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Outubro de 1996, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

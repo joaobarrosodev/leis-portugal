@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 O Conselho Pedagógico da Escola Superior de Tecnologia e Gestão (ESTG) do Instituto Politécnico do Porto (IPP), considerando a necessidade de proceder à atualização do seu regimento vigente, de forma a possibilitar que as reuniões ordinárias e extraordinárias do Plenário tenham lugar por meios de comunicação à distância, reunido em vinte e seis de outubro de dois mil e vinte e dois, elaborou e aprovou por unanimidade o presente Regimento, nos termos, conjugados, do artigo 20.º, n.º 3 do Código do Procedimento Administrativo (CPA), da alínea a) do artigo 61.º dos Estatutos do IPP, homologados pelo Despacho normativo n.º 5/2009, de 02/02, alterados pelo [Despacho Normativo n.º 6/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-2016-75076033), de 20 de julho e [Despacho Normativo n.º 17/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2019-122609762), de 19 de junho, e da alínea b), n.º 1 do artigo 25.º dos Estatutos da ESTG, homologados pelo [Despacho n.º 9618/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9618-2019-125602955), de 23 de outubro, o qual foi submetido a audiência dos interessados, tendo em vista a recolha de sugestões, pelo prazo de 30 dias úteis contado da data de publicação do projeto, de acordo com o previsto no artigo 110.º, n.º 3, do Regime Jurídico das Instituições de Ensino Superior - [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10/09, do artigo 8.º, n.º 6, dos Estatutos da ESTG e do artigo 100.º, n.º 1 do Código do Procedimento Administrativo (CPA - [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01).
 
-14 de dezembro de 2022. - O Presidente do Conselho Pedagógico da ESTG|IPP, Prof. Doutor Rui Soares.
+14 de dezembro de 2022. - O Presidente do Conselho Pedagógico da ESTG|IPP, Prof. [nome].
 
 Regimento do Conselho Pedagógico da Escola Superior de Tecnologia e Gestão do Instituto Politécnico do Porto
 

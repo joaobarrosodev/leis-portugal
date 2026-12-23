@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por se encontrar com erros materiais, e após aprovação em reunião camarária
 
 Assim, onde se lê:
 
-«(**) Acresce IVA à taxa legal em vigor.»
+«(**) [nome] à taxa legal em vigor.»
 
 deve ler-se:
 
-«(**) Inclui IVA à taxa legal em vigor.»
+«(**) [nome] à taxa legal em vigor.»
 
 23 de maio de 2023. - O Presidente da Câmara, Luís Miguel Albuquerque.
 

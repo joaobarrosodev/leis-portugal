@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 147,
 
 Onde se lê:
 
-1.1 - A nível nacional, ao Director do Núcleo de Recursos Humanos do Porto, Licenciado Antero Joaquim Moreira Ribeiro Cunha:
+1.1 - A nível nacional, ao Director do Núcleo de Recursos Humanos do Porto, Licenciado [nome]:
 
 Deve ler-se:
 
-1.1 - A nível nacional, ao Director do Núcleo do Departamento de Recursos Humanos no Porto, Licenciado Antero Joaquim Moreira Ribeiro Cunha:
+1.1 - A nível nacional, ao Director do Núcleo do Departamento de Recursos Humanos no Porto, Licenciado [nome]:
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

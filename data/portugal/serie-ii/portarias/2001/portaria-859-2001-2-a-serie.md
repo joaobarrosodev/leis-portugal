@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de oficiais TMMA:
 
 Tenente-coronel:
 
-MAJ TMMA Q 041966-E, João Manuel Salvador Oliveira - DINST.
+MAJ TMMA Q [número], [nome] - DINST.
 
-Preenche a vaga de TCOR TMMA que, nos termos do n.º 5 do artigo 166.º do EMFAR, se encontrava transitoriamente ocupada pelo MAJ TMMA 037744-K, Fernando Manuel Estêvão Torcato, o qual passa a ocupar a vaga de MAJ aberta por esta promoção.
+Preenche a vaga de TCOR TMMA que, nos termos do n.º 5 do artigo 166.º do EMFAR, se encontrava transitoriamente ocupada pelo MAJ TMMA [número], [nome], o qual passa a ocupar a vaga de MAJ aberta por esta promoção.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TCOR TMMA 041895-B, Ismael Gomes Alves.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TCOR TMMA [número], [nome].
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Março de 2001.
 

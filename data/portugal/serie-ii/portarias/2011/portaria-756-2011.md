@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1459228:por
 title: Portaria n.º 756/2011
 short_title: null
-summary: Abate ao QP do capitão NIM 07509196, Paulo Santos
+summary: Abate ao QP do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 756/2011
 
-Por Portaria de 03 de Outubro de 2011 de SExa o Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 Jan 11 de S. Ex.ª o GEN CEME, inserto no DR n.º 21 - 2.ª série - de 31 Jan 11, foi abatido aos Quadros Permanentes o CAP TM (Eng) NIM 07509196 Paulo Miguel Ramires dos Santos, da EPT, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 01 de Outubro de 2011, por o ter requerido.
+Por Portaria de 03 de Outubro de 2011 de SExa o Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 Jan 11 de S. Ex.ª o GEN CEME, inserto no DR n.º 21 - 2.ª série - de 31 Jan 11, foi abatido aos Quadros Permanentes o CAP TM (Eng) NIM [número] [nome], da EPT, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 01 de Outubro de 2011, por o ter requerido.
 
 10 de Outubro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

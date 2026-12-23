@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2548429:por
 title: Portaria n.º 983/2007
 short_title: null
-summary: Atribuição de medalha dos serviços distintos a João Manuel Vargas Inácio
+summary: Atribuição de medalha dos serviços distintos a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 983/2007
 
-Atento o louvor concedido pelo secretário-geral do Ministério da Defesa Nacional ao tenente-coronel de administração aeronáutica NIP M070945-L, João Manuel Vargas Inácio, em 5 de Setembro de 2006;
+Atento o louvor concedido pelo secretário-geral do Ministério da Defesa Nacional ao tenente-coronel de administração aeronáutica NIP M070945-L, [nome], em 5 de Setembro de 2006;
 
-Considerando que os serviços prestados pelo tenente-coronel de administração aeronáutica João Manuel Vargas Inácio satisfazem os requisitos expressos na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo tenente-coronel de administração aeronáutica [nome] satisfazem os requisitos expressos na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do secretário-geral do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto no n.º 1 do artigo 13.º do mesmo diploma, a medalha de serviços distintos, grau prata, ao tenente-coronel de administração aeronáutica NIP M070945-L, João Manuel Vargas Inácio.
+Concedo, sob proposta do secretário-geral do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto no n.º 1 do artigo 13.º do mesmo diploma, a medalha de serviços distintos, grau prata, ao tenente-coronel de administração aeronáutica NIP M070945-L, [nome].
 
 20 de Julho de 2007. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

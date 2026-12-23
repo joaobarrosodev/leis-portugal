@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 259/2006 (2.ª série) - AP
 
-Edital n.º 259/2006 (2.ª série) - AP. - Regulamento e tabela e de taxas e licenças e outras receitas municipais - entrada no museu - alteração. - Célia de Fátima da Assunção Correia, directora do Departamento de Administração Geral, faz público que a Assembleia Municipal de Lagos, na sua sessão extraordinária de Março de 2006, (2.ª reunião - 6 de Abril de 2006), aprovou a alteração que abaixo se indica ao regulamento e tabela de taxas e licenças e outras receitas municipais, a qual entra em vigor no dia 1 de Maio de 2006:
+Edital n.º 259/2006 (2.ª série) - AP. - Regulamento e tabela e de taxas e licenças e outras receitas municipais - entrada no museu - alteração. - [nome], directora do Departamento de Administração Geral, faz público que a Assembleia Municipal de Lagos, na sua sessão extraordinária de Março de 2006, (2.ª reunião - 6 de Abril de 2006), aprovou a alteração que abaixo se indica ao regulamento e tabela de taxas e licenças e outras receitas municipais, a qual entra em vigor no dia 1 de Maio de 2006:
 
 ... "Valor em euros
 

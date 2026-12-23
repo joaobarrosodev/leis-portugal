@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Deliberação n.º 1529/2002
 
-Deliberação n.º 1529/2002. - Por deliberação do plenário do senado, em reunião de 9 de Outubro de 2002, foi aprovado o Regulamento do Prémio Doutor Jayme Rios de Sousa, da Faculdade de Ciências da Universidade do Porto, que seguidamente se transcreve:
+Deliberação n.º 1529/2002. - Por deliberação do plenário do senado, em reunião de 9 de Outubro de 2002, foi aprovado o Regulamento do Prémio Doutor [nome], da Faculdade de Ciências da Universidade do Porto, que seguidamente se transcreve:
 
-Regulamento do Prémio Doutor Jayme Rios de Sousa
+Regulamento do Prémio Doutor [nome]
 
 1.º
 
-Por disposição testamentária do Doutor Jayme Eduardo Rios de Sousa, é instituído na Faculdade de Ciências da Universidade do Porto
+Por disposição testamentária do Doutor [nome], é instituído na Faculdade de Ciências da Universidade do Porto
 
-um prémio anual intitulado "Prémio Doutor Jayme Rios de Sousa", constituído por metade do rendimento anual do fundo depositado para o efeito na Caixa Económica de Lisboa anexa ao Montepio Geral, pelo prazo que garanta a mais elevada taxa de juro.
+um prémio anual intitulado "Prémio Doutor [nome]", constituído por metade do rendimento anual do fundo depositado para o efeito na Caixa Económica de Lisboa anexa ao Montepio Geral, pelo prazo que garanta a mais elevada taxa de juro.
 
 2.º
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 464/2012
 
-O Theatro Club da Póvoa de Lanhoso, mandado construir pelo benemérito local António Ferreira Lopes, foi inaugurado em 1905, sendo considerado um projeto relevante pela sua simplicidade e elegância, inscrevendo-se num conjunto de alterações ocorridas desde o final do século xix, que modificaram consideravelmente o seu traçado urbano.
+O Theatro Club da Póvoa de Lanhoso, mandado construir pelo benemérito local [nome], foi inaugurado em 1905, sendo considerado um projeto relevante pela sua simplicidade e elegância, inscrevendo-se num conjunto de alterações ocorridas desde o final do século xix, que modificaram consideravelmente o seu traçado urbano.
 
 A fachada do teatro, totalmente revestida por azulejos monocromáticos, impõe-se pelas suas dimensões e traço de gosto classicista. A sala de espetáculos, de grande qualidade estética, é profusamente decorada com composições alusivas às artes performativas e retratos de dramaturgos portugueses, destacando-se o pano de boca de cena original, pintado a óleo sobre tela.
 

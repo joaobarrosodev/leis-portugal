@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 560/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 7 de Abril de 2003, proferida por competência própria:
 
-Álvaro Eduardo Poças Cohen, Ana Isabel Pereira Machado, Ana Paula Marques Maia, Ana Teresa Ferreira Martins Pereira dos Penedos, Isaura Maria Nunes Martins de Gouveia Andrade, Maria de Fátima Cavaco Palma, Maria Isabel Bajão Nogueira Pedro e Teresa Paula Monteiro Gomes, assistentes eventuais de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento, celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24 de Abril - nomeados definitivamente assistentes de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, daquele quadro de pessoal, precedendo concurso de provimento, com produção de efeitos à data da publicação da presente nomeação.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes eventuais de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento, celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24 de Abril - nomeados definitivamente assistentes de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, daquele quadro de pessoal, precedendo concurso de provimento, com produção de efeitos à data da publicação da presente nomeação.
 
 24 de Fevereiro de 2003. - O Administrador-Delegado, Leonel Rodrigues.

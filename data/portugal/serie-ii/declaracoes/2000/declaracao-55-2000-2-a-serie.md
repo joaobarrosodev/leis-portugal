@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 55/2000 (2.ª série)
 
-Declaração n.º 55/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Montemor-o-Velho, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno sita em Montemor-o-Velho com a área de 1047 m2, inscrita na matriz predial rústica sob o n.º 3374, que confronta a norte com rua, a sul com vala, a nascente com caminho e a poente com António Simões Teixeira, omissa no registo predial, pertencente a Isabel Maria Anachoreta Freire Matoso Pupo Correia e seu marido, Mário Manuel de Almeida Pupo Correia, e que se encontra assinalada na planta anexa.
+Declaração n.º 55/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Montemor-o-Velho, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno sita em Montemor-o-Velho com a área de 1047 m2, inscrita na matriz predial rústica sob o n.º [número], que confronta a norte com rua, a sul com vala, a nascente com caminho e a poente com [nome], omissa no registo predial, pertencente a [nome] e seu marido, [nome], e que se encontra assinalada na planta anexa.
 
 A expropriação destina-se à execução de arranjo urbanístico da Rua de Fernão Mendes Pinto, no concelho de Montemor-o-Velho.
 

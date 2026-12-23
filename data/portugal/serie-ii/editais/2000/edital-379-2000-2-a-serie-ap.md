@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ g) Um representante dos 2.º e 3.º ciclos do ensino básico, eleito de entre os
 
 h) Um representante do ensino secundário, eleito de entre os órgãos de gestão das escolas ou agrupamentos do concelho que leccionam este tipo de ensino;
 
-i) Um representante do Centro de Formação José Pereira Tavares;
+i) Um representante do Centro de Formação [nome];
 
 j) O reitor da Universidade de Aveiro ou um representante, por ele designado;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 855/2025
 
-Anabela Fernandes da Graça, Vereadora com funções atribuídas em matéria de cultura e equipamentos culturais, conforme Despacho n.º 24/2022, de 4 de março, publicitado pelo Edital n.º 34/2022, de 7 de março, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 27 de junho de 2025, no uso da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 11 de junho de 2025, o Regulamento do Centro de Artes Villa Portela, com o teor que se segue.
+Anabela Fernandes da Graça, Vereadora com funções atribuídas em matéria de cultura e equipamentos culturais, conforme Despacho n.º 24/2022, de 4 de março, publicitado pelo Edital n.º 34/2022, de 7 de março, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 27 de junho de 2025, no uso da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 11 de junho de 2025, o Regulamento do Centro de Artes Villa [nome], com o teor que se segue.
 
 Mais torna público que este regulamento municipal entra em vigor no dia seguinte ao da sua publicação no Diário da República, podendo também ser consultado na Internet, no sítio institucional do Município de Leiria, em www.cm-leiria.pt.
 
@@ -120,41 +122,41 @@ Neste quadro, o n.º 3 do artigo 3.º da Lei de Bases do Património Cultural es
 
 Em consonância, os municípios dispõem de atribuições nos domínios do património e da cultura, conforme preceituado na alínea e) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, competindo, em particular, às câmaras municipais assegurar a administração, manutenção, recuperação e divulgação do património cultural da respetiva circunscrição territorial e gerir instalações e equipamentos integrados no património municipal, por força do disposto nas alíneas t) e ee), todas do n.º 1 do artigo 33.º do Anexo I à mesma Lei.
 
-Neste contexto, reconhecendo que o imóvel Villa Portela, classificado como Monumento de Interesse Municipal em 2019, representa um bem de valor cultural relevante para o concelho de Leiria, nos domínios histórico e arquitetónico, o Município de Leiria entendeu destiná-lo a um espaço cultural municipal, designado por Centro de Artes Villa Portela, prosseguindo, deste modo, as suas atribuições em matéria de cultura e património cultural.
+Neste contexto, reconhecendo que o imóvel [nome], classificado como Monumento de Interesse Municipal em 2019, representa um bem de valor cultural relevante para o concelho de Leiria, nos domínios histórico e arquitetónico, o Município de Leiria entendeu destiná-lo a um espaço cultural municipal, designado por Centro de Artes Villa [nome], prosseguindo, deste modo, as suas atribuições em matéria de cultura e património cultural.
 
-O Centro de Artes Villa Portela assume particular importância por se tratar de um espaço vocacionado para a criação artística e promoção da Arte Contemporânea, permitindo a realização de exposições, residências artísticas e outras atividades que revelem criatividade e experimentação artísticas e culturais.
+O Centro de Artes Villa [nome] assume particular importância por se tratar de um espaço vocacionado para a criação artística e promoção da Arte Contemporânea, permitindo a realização de exposições, residências artísticas e outras atividades que revelem criatividade e experimentação artísticas e culturais.
 
 Do ponto de vista estratégico, este Centro de Artes prossegue o objetivo assumido pelo Município de Leiria de criação de novos espaços de exposição e experimentação artística, bem como de valorização de ativos patrimoniais para fins culturais e artísticos, encontrando-se integrado no Plano Estratégico Municipal da Cultura para o Concelho de Leiria, em particular no Eixo II, intitulado “Leiria Artística e Criativa”, que, por sua vez, integra o Plano de Ação 2021-2030.
 
-Por esta ordem de razões, o Município de Leiria ao reconhecer o papel fundamental que este espaço cultural assumirá para a prossecução das políticas públicas de desenvolvimento cultural, admite, por isso, indispensável a elaboração do Regulamento do Centro de Artes Villa Portela, de modo a estabelecer as regras de funcionamento deste equipamento, incidindo particularmente sobre a sua missão e os seus objetivos, a gestão, a orgânica, os recursos humanos, o acesso público, a realização de atividades, a cedência de utilização e as residências artísticas. Nestes termos, por deliberação da Câmara Municipal de Leiria, tomada em sua reunião ordinária de 18 de fevereiro de 2025, foi dado início ao procedimento de elaboração do presente regulamento que, nos termos e para os efeitos do disposto no n.º 1 do artigo 98.º do Código do Procedimento Administrativo, foi publicitado através do Edital n.º 38/2025, de 20 de fevereiro. Decorrido o prazo de 10 dias úteis, não se constituíram interessados nem foram apresentados quaisquer contributos para a elaboração do presente regulamento.
+Por esta ordem de razões, o Município de Leiria ao reconhecer o papel fundamental que este espaço cultural assumirá para a prossecução das políticas públicas de desenvolvimento cultural, admite, por isso, indispensável a elaboração do Regulamento do Centro de Artes Villa [nome], de modo a estabelecer as regras de funcionamento deste equipamento, incidindo particularmente sobre a sua missão e os seus objetivos, a gestão, a orgânica, os recursos humanos, o acesso público, a realização de atividades, a cedência de utilização e as residências artísticas. Nestes termos, por deliberação da Câmara Municipal de Leiria, tomada em sua reunião ordinária de 18 de fevereiro de 2025, foi dado início ao procedimento de elaboração do presente regulamento que, nos termos e para os efeitos do disposto no n.º 1 do artigo 98.º do Código do Procedimento Administrativo, foi publicitado através do Edital n.º 38/2025, de 20 de fevereiro. Decorrido o prazo de 10 dias úteis, não se constituíram interessados nem foram apresentados quaisquer contributos para a elaboração do presente regulamento.
 
-No que diz respeito à ponderação dos custos e benefícios das medidas projetadas, embora se trate de matéria não quantificável, verifica-se que a regulamentação dos aspetos atinentes ao funcionamento do Centro de Artes Villa Portela se traduz em benefícios potencialmente superiores aos custos administrativos gerados, na medida em que assegura a transparência e eficácia da sua gestão e organização.
+No que diz respeito à ponderação dos custos e benefícios das medidas projetadas, embora se trate de matéria não quantificável, verifica-se que a regulamentação dos aspetos atinentes ao funcionamento do Centro de Artes Villa [nome] se traduz em benefícios potencialmente superiores aos custos administrativos gerados, na medida em que assegura a transparência e eficácia da sua gestão e organização.
 
-Assim, ao abrigo do artigo 241.º da Constituição da República Portuguesa e no exercício das competências previstas na alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas k) e ee) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal elaborou o projeto de Regulamento do Centro de Artes Villa Portela, o qual foi aprovado na sua reunião ordinária de 11 de junho de 2025 e, de seguida, submetido à Assembleia Municipal que, em sua sessão ordinária de 27 de junho de 2025, o aprovou como Regulamento do Centro de Artes Villa Portela.
+Assim, ao abrigo do artigo 241.º da Constituição da República Portuguesa e no exercício das competências previstas na alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas k) e ee) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal elaborou o projeto de Regulamento do Centro de Artes Villa [nome], o qual foi aprovado na sua reunião ordinária de 11 de junho de 2025 e, de seguida, submetido à Assembleia Municipal que, em sua sessão ordinária de 27 de junho de 2025, o aprovou como Regulamento do Centro de Artes Villa [nome].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Legislação habilitante
 
-No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e ao abrigo do disposto na alínea e) do n.º 2 do artigo 23.º e na alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas k) e ee) do n.º 1 do artigo 33.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o Regulamento do Centro de Artes Villa Portela.
+No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e ao abrigo do disposto na alínea e) do n.º 2 do artigo 23.º e na alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas k) e ee) do n.º 1 do artigo 33.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o Regulamento do Centro de Artes Villa [nome].
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento estabelece a missão, os objetivos e o funcionamento em geral do Centro de Artes Villa Portela, incidindo particularmente sobre a gestão, a orgânica, os recursos humanos, o acesso público, a realização de atividades, a cedência de utilização e as residências artísticas.
+O presente regulamento estabelece a missão, os objetivos e o funcionamento em geral do Centro de Artes Villa [nome], incidindo particularmente sobre a gestão, a orgânica, os recursos humanos, o acesso público, a realização de atividades, a cedência de utilização e as residências artísticas.
 
 ###### Artigo 3.º — Âmbito de aplicação
 
-O presente regulamento é aplicável aos visitantes do Centro de Artes Villa Portela, bem como ao pessoal com intervenção nas atividades ali desenvolvidas, designadamente promotores, artistas e técnicos.
+O presente regulamento é aplicável aos visitantes do Centro de Artes Villa [nome], bem como ao pessoal com intervenção nas atividades ali desenvolvidas, designadamente promotores, artistas e técnicos.
 
 ###### Artigo 4.º — Caracterização
 
-1 - O Centro de Artes Villa Portela caracteriza-se por ser um equipamento cultural municipal, com caráter permanente, aberto ao público e vocacionado para o fomento de manifestações artísticas contemporâneas e a difusão da cultura local, nacional e internacional, permitindo a partilha, discussão crítica e produção de conhecimento com objetivos artísticos, culturais e pedagógicos.
+1 - O Centro de Artes Villa [nome] caracteriza-se por ser um equipamento cultural municipal, com caráter permanente, aberto ao público e vocacionado para o fomento de manifestações artísticas contemporâneas e a difusão da cultura local, nacional e internacional, permitindo a partilha, discussão crítica e produção de conhecimento com objetivos artísticos, culturais e pedagógicos.
 
-2 - O Centro de Artes Villa Portela integra a rede de equipamentos culturais do Município de Leiria.
+2 - O Centro de Artes Villa [nome] integra a rede de equipamentos culturais do Município de Leiria.
 
 ###### Artigo 5.º — Localização e composição
 
-O Centro de Artes Villa Portela localiza-se no Largo República, em Leiria, sendo composto pelas seguintes instalações:
+O Centro de Artes Villa [nome] localiza-se no Largo República, em Leiria, sendo composto pelas seguintes instalações:
 
 a) Edifício A - Centro de Artes, que integra:
 
@@ -186,11 +188,11 @@ d) Jardim e anfiteatro.
 
 ###### Artigo 6.º — Missão
 
-O Centro de Artes Villa Portela assume como missão promover e difundir a oferta cultural de arte contemporânea na cidade e na região de Leiria, procurando ainda valorizar o território, atrair novos públicos e oferecer formação educativa através da realização de ações, programas e iniciativas promotoras da criação, cocriação e difusão de práticas artísticas contemporâneas, com o envolvimento de agentes, parceiros e entidades ligados à arte contemporânea, incluindo artistas, curadores, críticos de arte, instituições de ensino e colecionadores públicos e privados.
+O Centro de Artes Villa [nome] assume como missão promover e difundir a oferta cultural de arte contemporânea na cidade e na região de Leiria, procurando ainda valorizar o território, atrair novos públicos e oferecer formação educativa através da realização de ações, programas e iniciativas promotoras da criação, cocriação e difusão de práticas artísticas contemporâneas, com o envolvimento de agentes, parceiros e entidades ligados à arte contemporânea, incluindo artistas, curadores, críticos de arte, instituições de ensino e colecionadores públicos e privados.
 
 ###### Artigo 7.º — Objetivos
 
-Constituem objetivos do Centro de Artes Villa Portela:
+Constituem objetivos do Centro de Artes Villa [nome]:
 
 a) Incentivar a criação e a fruição da arte contemporânea e a reflexão sobre os seus contextos de produção;
 
@@ -208,7 +210,7 @@ g) Promover parcerias e colaborações com instituições de ensino, sociais, cu
 
 h) Estimular a criatividade artística, capaz de potenciar a criação de empresas associadas às indústrias criativas com relevância significativa para a criação de riqueza e de emprego na região;
 
-i) Proteger e salvaguardar os espaços verdes, envolventes aos edifícios do Centro de Artes Villa Portela, através da promoção de ações de valorização e preservação ambiental;
+i) Proteger e salvaguardar os espaços verdes, envolventes aos edifícios do Centro de Artes Villa [nome], através da promoção de ações de valorização e preservação ambiental;
 
 j) Valorar a produção de documentação e de produção artística associada à fotografia, ao vídeo e às media arts, incluindo a arte digital, arte sonora, realidade virtual e aumentada, arte web, videojogos, robótica, cinema, bio arte e outras.
 
@@ -216,7 +218,7 @@ j) Valorar a produção de documentação e de produção artística associada �
 
 ###### Artigo 8.º — Instrumentos de gestão
 
-1 - Constituem instrumentos de gestão do Centro de Artes Villa Portela:
+1 - Constituem instrumentos de gestão do Centro de Artes Villa [nome]:
 
 a) O plano anual de atividades, no qual é definida a programação das atividades a realizar, em linha com o Plano Estratégico Municipal da Cultura para o Concelho de Leiria e outros documentos de referência associados à política cultural municipal, regional e nacional;
 
@@ -230,27 +232,27 @@ c) O orçamento, no qual são previstas as atividades a realizar e os respetivos
 
 ###### Artigo 9.º — Enquadramento orgânico
 
-1 - O Centro de Artes Villa Portela depende técnica, administrativa e financeiramente do Município de Leiria.
+1 - O Centro de Artes Villa [nome] depende técnica, administrativa e financeiramente do Município de Leiria.
 
-2 - A gestão corrente do Centro de Artes Villa Portela compete à unidade orgânica do Município de Leiria à qual seja atribuída essa competência, nos termos da estrutura orgânica dos serviços municipais.
+2 - A gestão corrente do Centro de Artes Villa [nome] compete à unidade orgânica do Município de Leiria à qual seja atribuída essa competência, nos termos da estrutura orgânica dos serviços municipais.
 
 ###### Artigo 10.º — Recursos humanos
 
-Os recursos humanos do Centro de Artes Villa Portela são trabalhadores municipais, de entre aqueles que possuam carreira, categoria e conteúdo funcional adequados a assegurar o funcionamento do equipamento e de acordo com as necessidades deste e a disponibilidade do Município de Leiria, podendo haver lugar à contratação de serviços externos, nos termos legais.
+Os recursos humanos do Centro de Artes Villa [nome] são trabalhadores municipais, de entre aqueles que possuam carreira, categoria e conteúdo funcional adequados a assegurar o funcionamento do equipamento e de acordo com as necessidades deste e a disponibilidade do Município de Leiria, podendo haver lugar à contratação de serviços externos, nos termos legais.
 
 ###### Artigo 11.º — Atividades
 
-1 - No âmbito da atividade desenvolvida no Centro de Artes Villa Portela, o dirigente da unidade orgânica a que se refere o n.º 2 do artigo 9.º assegura, designadamente, as seguintes atividades:
+1 - No âmbito da atividade desenvolvida no Centro de Artes Villa [nome], o dirigente da unidade orgânica a que se refere o n.º 2 do artigo 9.º assegura, designadamente, as seguintes atividades:
 
-a) Prosseguir a missão e os objetivos do Centro de Artes Villa Portela;
+a) Prosseguir a missão e os objetivos do Centro de Artes Villa [nome];
 
-b) Representar tecnicamente o Centro de Artes Villa Portela em reuniões científicas e congressos, sem prejuízo das competências de representação do Município cometidas ao Presidente da Câmara Municipal;
+b) Representar tecnicamente o Centro de Artes Villa [nome] em reuniões científicas e congressos, sem prejuízo das competências de representação do Município cometidas ao Presidente da Câmara Municipal;
 
 c) Propor e coordenar a execução dos instrumentos de gestão a que se refere o n.º 1 do artigo 8.º;
 
-d) Acompanhar a programação do Centro de Artes Villa Portela;
+d) Acompanhar a programação do Centro de Artes Villa [nome];
 
-e) Assegurar o bom funcionamento do Centro de Artes Villa Portela;
+e) Assegurar o bom funcionamento do Centro de Artes Villa [nome];
 
 f) Promover a realização de visitas orientadas e de outras atividades regulares;
 
@@ -258,7 +260,7 @@ g) Fomentar ações e estratégias para a diversificação de públicos, incluin
 
 h) Promover, organizar e acompanhar a edição de catálogos, folhetos e outros materiais de divulgação.
 
-2 - Os recursos humanos afetos ao Centro de Artes Villa Portela asseguram:
+2 - Os recursos humanos afetos ao Centro de Artes Villa [nome] asseguram:
 
 a) Os serviços gerais, neles se incluindo as seguintes atividades:
 
@@ -266,7 +268,7 @@ i) Propor e acompanhar o programa curatorial das exposições;
 
 ii) Propor e acompanhar o programa complementar às exposições;
 
-iii) Elaborar textos científicos de apoio a toda a atividade do Centro de Artes Villa Portela;
+iii) Elaborar textos científicos de apoio a toda a atividade do Centro de Artes Villa [nome];
 
 iv) Propor e implementar programas de aproximação à arte contemporânea, envolvendo a participação de agentes diversos do meio artístico, bem como da comunidade;
 
@@ -282,11 +284,11 @@ iii) Organizar e planificar as iniciativas associadas ao serviço educativo e me
 
 iv) Prestar apoio administrativo ao dirigente da unidade orgânica a que se refere o n.º 2 do artigo 9.º;
 
-v) Preparar a mailing list para divulgação das atividades a realizar no Centro de Artes Villa Portela;
+v) Preparar a mailing list para divulgação das atividades a realizar no Centro de Artes Villa [nome];
 
 c) Os serviços de receção e vigilância, neles se incluindo as seguintes atividades:
 
-i) Garantir a acessibilidade ao Centro de Artes Villa Portela e a segurança das instalações, incluindo das exposições patentes;
+i) Garantir a acessibilidade ao Centro de Artes Villa [nome] e a segurança das instalações, incluindo das exposições patentes;
 
 ii) Garantir o bom acolhimento dos visitantes;
 
@@ -296,7 +298,7 @@ iv) Registar os montantes associados à receita, quando tal houver lugar;
 
 v) Garantir o controlo de bilheteira;
 
-vi) Zelar pela regular manutenção das instalações que compõem o Centro de Artes Villa Portela, bem como das exposições;
+vi) Zelar pela regular manutenção das instalações que compõem o Centro de Artes Villa [nome], bem como das exposições;
 
 d) O serviço educativo, responsável pelo desenvolvimento e promoção de um conjunto de ações dirigidas a diferentes públicos, a fim de consolidar e ampliar leituras e relações relativas a obras ou ao programa curatorial da exposição, contextualizando-os, designadamente através das seguintes atividades:
 
@@ -312,19 +314,19 @@ iv) Promover encontros com artistas, curadores, críticos, pensadores, investiga
 
 ###### Artigo 12.º — Horário
 
-1 - O horário de funcionamento do Centro de Artes Villa Portela é definido pela Câmara Municipal, garantindo a sua abertura sete dias por semana, durante o período mínimo de seis horas diárias.
+1 - O horário de funcionamento do Centro de Artes Villa [nome] é definido pela Câmara Municipal, garantindo a sua abertura sete dias por semana, durante o período mínimo de seis horas diárias.
 
-2 - O Centro de Artes Villa Portela encerra anualmente nos dias de Páscoa, Natal e Ano Novo.
+2 - O Centro de Artes Villa [nome] encerra anualmente nos dias de Páscoa, Natal e Ano Novo.
 
-3 - Em casos devidamente fundamentados, a Câmara Municipal pode determinar o encerramento pontual do Centro de Artes Villa Portela em dias para além dos previstos no número anterior.
+3 - Em casos devidamente fundamentados, a Câmara Municipal pode determinar o encerramento pontual do Centro de Artes Villa [nome] em dias para além dos previstos no número anterior.
 
-4 - A Câmara Municipal reserva-se o direito de restringir temporariamente o acesso público ao Centro de Artes Villa Portela quando ali se realizem iniciativas de caráter especial ou em virtude de circunstâncias supervenientes e imprevisíveis.
+4 - A Câmara Municipal reserva-se o direito de restringir temporariamente o acesso público ao Centro de Artes Villa [nome] quando ali se realizem iniciativas de caráter especial ou em virtude de circunstâncias supervenientes e imprevisíveis.
 
 ###### Artigo 13.º — Ingresso
 
-1 - O ingresso no Centro de Artes Villa Portela é gratuito.
+1 - O ingresso no Centro de Artes Villa [nome] é gratuito.
 
-2 - Sem prejuízo do disposto no número anterior, o ingresso é limitado à lotação estabelecida para o Centro de Artes Villa Portela, podendo estar sujeito ao levantamento prévio de bilhete ou a reserva.
+2 - Sem prejuízo do disposto no número anterior, o ingresso é limitado à lotação estabelecida para o Centro de Artes Villa [nome], podendo estar sujeito ao levantamento prévio de bilhete ou a reserva.
 
 ###### Artigo 14.º — Condições de acesso ao público
 
@@ -334,19 +336,19 @@ iv) Promover encontros com artistas, curadores, críticos, pensadores, investiga
 
 3 - O Município de Leiria não se responsabiliza pelos bens dos visitantes, com exceção dos que tenham sido entregues para guarda no bengaleiro, devidamente declarados e identificados.
 
-4 - Durante a permanência dos visitantes no interior do Centro de Artes Villa Portela não lhes é permitido:
+4 - Durante a permanência dos visitantes no interior do Centro de Artes Villa [nome] não lhes é permitido:
 
 a) Fazer-se acompanhar de guarda-chuvas, mochilas, sacos, malas e outros objetos volumosos;
 
 b) Fumar;
 
-c) Comer ou beber, exceto em situações devidamente autorizadas pelos colaboradores do Centro de Artes Villa Portela;
+c) Comer ou beber, exceto em situações devidamente autorizadas pelos colaboradores do Centro de Artes Villa [nome];
 
 d) A entrada de animais nas instalações interiores, exceto cães-guias quando acompanhem pessoas portadoras de deficiência visual;
 
-e) Fotografar ou filmar sem autorização expressa do pessoal do Centro de Artes Villa Portela;
+e) Fotografar ou filmar sem autorização expressa do pessoal do Centro de Artes Villa [nome];
 
-f) Entrar em zonas reservadas sem prévia autorização e acompanhamento pelos colaboradores afetos ao Centro de Artes Villa Portela;
+f) Entrar em zonas reservadas sem prévia autorização e acompanhamento pelos colaboradores afetos ao Centro de Artes Villa [nome];
 
 g) Praticar quaisquer atos que perturbem o normal funcionamento do equipamento.
 
@@ -356,9 +358,9 @@ g) Praticar quaisquer atos que perturbem o normal funcionamento do equipamento.
 
 ###### Artigo 15.º — Exposições e outras atividades
 
-1 - O Centro de Artes Villa Portela é vocacionado para o acolhimento de exposições que representem manifestações artísticas contemporâneas.
+1 - O Centro de Artes Villa [nome] é vocacionado para o acolhimento de exposições que representem manifestações artísticas contemporâneas.
 
-2 - Sem prejuízo do disposto no número anterior, o Centro de Artes Villa Portela pode acolher:
+2 - Sem prejuízo do disposto no número anterior, o Centro de Artes Villa [nome] pode acolher:
 
 a) Exposições e atividades culturais temporárias, mediante convite dirigido a artistas ou a entidades culturais e artísticas, em função do programa artístico e curatorial;
 
@@ -366,15 +368,15 @@ b) Excecionalmente, exposições ocasionais e temporárias de outra natureza, de
 
 ###### Artigo 16.º — Divulgação
 
-1 - Os conteúdos associados à promoção das exposições e de outras atividades a concretizar no Centro de Artes Villa Portela devem ser facultados aos serviços com a antecedência de 90 dias relativamente à data da realização da exposição ou atividade.
+1 - Os conteúdos associados à promoção das exposições e de outras atividades a concretizar no Centro de Artes Villa [nome] devem ser facultados aos serviços com a antecedência de 90 dias relativamente à data da realização da exposição ou atividade.
 
 2 - O artista ou a entidade disponibiliza todos os elementos necessários à produção do evento e à elaboração dos suportes de divulgação, designadamente uma listagem das obras, fotografias com qualidade para impressão gráfica, currículo(s) e memória descritiva da exposição/atividade.
 
 ###### Artigo 17.º — Comunicação
 
-1 - O Centro de Artes Villa Portela promove a publicação de catálogos das exposições e de outros materiais promocionais que podem ser comercializados ou distribuídos gratuitamente.
+1 - O Centro de Artes Villa [nome] promove a publicação de catálogos das exposições e de outros materiais promocionais que podem ser comercializados ou distribuídos gratuitamente.
 
-2 - As publicações ficam disponíveis para o público no Centro de Artes Villa Portela e noutros locais que se considerem adequados, nomeadamente nas plataformas digitais.
+2 - As publicações ficam disponíveis para o público no Centro de Artes Villa [nome] e noutros locais que se considerem adequados, nomeadamente nas plataformas digitais.
 
 ###### Artigo 18.º — Seguro das obras
 
@@ -382,13 +384,13 @@ O Município de Leiria assume os encargos do seguro das obras durante o período
 
 ###### Artigo 19.º — Receção e devolução das obras
 
-1 - É da responsabilidade do Centro de Artes Villa Portela a recolha, transporte e devolução das obras de arte ou materiais a integrar os eventos constantes no plano anual de atividades.
+1 - É da responsabilidade do Centro de Artes Villa [nome] a recolha, transporte e devolução das obras de arte ou materiais a integrar os eventos constantes no plano anual de atividades.
 
 2 - A receção das obras de arte é formalizada mediante um auto de receção reduzido a escrito, elaborado em duplicado, sendo um dos exemplares entregue ao artista ou ao representante da entidade.
 
 3 - A devolução das obras de arte, após a realização da exposição ou da atividade, implica a entrega pelo artista ou entidade, de um exemplar do auto de receção a que se refere o número anterior.
 
-4 - A entrega, acondicionamento e devolução das obras decorre no horário de funcionamento do Centro de Artes Villa Portela, sendo feitos na presença do artista ou da pessoa por ele designada ou do representante da entidade designado, sob pena do Município de Leiria não se responsabilizar por eventuais danos nas obras.
+4 - A entrega, acondicionamento e devolução das obras decorre no horário de funcionamento do Centro de Artes Villa [nome], sendo feitos na presença do artista ou da pessoa por ele designada ou do representante da entidade designado, sob pena do Município de Leiria não se responsabilizar por eventuais danos nas obras.
 
 ###### Artigo 20.º — Higiene, segurança, conservação e vigilância
 
@@ -398,7 +400,7 @@ O Município de Leiria assume os encargos do seguro das obras durante o período
 
 ###### Artigo 21.º — Incorporação de obras
 
-Podem ser incorporadas no acervo patrimonial do Município de Leiria obras de arte destinadas ao Centro de Artes Villa Portela, desde que respeitem a sua missão e os seus objetivos, designadamente coleções, grupos ou objetos singulares que:
+Podem ser incorporadas no acervo patrimonial do Município de Leiria obras de arte destinadas ao Centro de Artes Villa [nome], desde que respeitem a sua missão e os seus objetivos, designadamente coleções, grupos ou objetos singulares que:
 
 a) Se relacionem com as manifestações artísticas contemporâneas;
 
@@ -410,11 +412,11 @@ c) Resultem de legados ou doações, desde que comprovado o seu interesse e enqu
 
 ###### Artigo 22.º — Cedência
 
-Podem ser objeto de cedência temporária a artistas ou entidades legalmente constituídas a área expositiva, bem como outros espaços que compreendem o Centro de Artes Villa Portela, para a realização de iniciativas artísticas e programas que se enquadrem na missão e nos objetivos deste equipamento.
+Podem ser objeto de cedência temporária a artistas ou entidades legalmente constituídas a área expositiva, bem como outros espaços que compreendem o Centro de Artes Villa [nome], para a realização de iniciativas artísticas e programas que se enquadrem na missão e nos objetivos deste equipamento.
 
 ###### Artigo 23.º — Pedido
 
-1 - O pedido de cedência de utilização dos espaços do Centro de Artes Villa Portela é apresentado mediante requerimento escrito, dirigido ao Presidente da Câmara Municipal de Leiria, através de formulário próprio disponibilizado para o efeito na Internet, no sítio institucional do Município.
+1 - O pedido de cedência de utilização dos espaços do Centro de Artes Villa [nome] é apresentado mediante requerimento escrito, dirigido ao Presidente da Câmara Municipal de Leiria, através de formulário próprio disponibilizado para o efeito na Internet, no sítio institucional do Município.
 
 2 - O pedido deve ser instruído com os seguintes elementos:
 
@@ -454,7 +456,7 @@ k) Documento comprovativo de que o requerente se encontra em situação regulari
 
 ###### Artigo 24.º — Análise e avaliação
 
-1 - A análise dos pedidos é efetuada pela unidade orgânica competente pela gestão corrente do Centro de Artes Villa Portela, no prazo de 20 dias seguidos após a sua apresentação, devendo constar de informação técnica devidamente fundamentada com proposta de decisão.
+1 - A análise dos pedidos é efetuada pela unidade orgânica competente pela gestão corrente do Centro de Artes Villa [nome], no prazo de 20 dias seguidos após a sua apresentação, devendo constar de informação técnica devidamente fundamentada com proposta de decisão.
 
 2 - Os pedidos são analisados e avaliados de acordo com o disposto nos artigos 6.º e 7.º
 
@@ -464,11 +466,11 @@ Constituem causas de indeferimento do pedido de cedência de utilização:
 
 a) A indisponibilidade de agenda;
 
-b) A inadaptação da iniciativa artística ou do programa à missão ou aos objetivos a prosseguir pelo Centro de Artes Villa Portela;
+b) A inadaptação da iniciativa artística ou do programa à missão ou aos objetivos a prosseguir pelo Centro de Artes Villa [nome];
 
-c) A incompatibilidade dos meios técnicos necessários com os espaços do Centro de Artes Villa Portela;
+c) A incompatibilidade dos meios técnicos necessários com os espaços do Centro de Artes Villa [nome];
 
-d) A iniciativa que seja suscetível de colocar em risco a integridade física das pessoas ou as condições físicas dos espaços do Centro de Artes Villa Portela.
+d) A iniciativa que seja suscetível de colocar em risco a integridade física das pessoas ou as condições físicas dos espaços do Centro de Artes Villa [nome].
 
 ###### Artigo 26.º — Decisão
 
@@ -480,17 +482,17 @@ d) A iniciativa que seja suscetível de colocar em risco a integridade física d
 
 1 - É da inteira e exclusiva responsabilidade dos promotores o pagamento de impostos, taxas e demais encargos devidos ao Estado ou outras entidades públicas ou privadas, bem como requerer os necessários licenciamentos à Câmara Municipal de Leiria e aos demais organismos competentes para o efeito, tendo em vista a realização das iniciativas.
 
-2 - O promotor da iniciativa é civilmente responsável pelos danos causados nos espaços e equipamentos cedidos do Centro de Artes Villa Portela, bem como pelos causados a pessoas que participem em eventos nos locais cedidos ou que sejam meros visitantes desses locais.
+2 - O promotor da iniciativa é civilmente responsável pelos danos causados nos espaços e equipamentos cedidos do Centro de Artes Villa [nome], bem como pelos causados a pessoas que participem em eventos nos locais cedidos ou que sejam meros visitantes desses locais.
 
 ### CAPÍTULO VII — RESIDÊNCIAS ARTÍSTICAS
 
 ###### Artigo 28.º — Enquadramento
 
-As residências artísticas visam proporcionar condições de pesquisa, criação, cocriação e maturação do trabalho dos artistas, inserindo-se na programação do Centro de Artes Villa Portela de forma complementar a outros projetos e atividades.
+As residências artísticas visam proporcionar condições de pesquisa, criação, cocriação e maturação do trabalho dos artistas, inserindo-se na programação do Centro de Artes Villa [nome] de forma complementar a outros projetos e atividades.
 
 ###### Artigo 29.º — Objetivos
 
-Constituem objetivos das residências artísticas a desenvolver no Centro de Artes Villa Portela:
+Constituem objetivos das residências artísticas a desenvolver no Centro de Artes Villa [nome]:
 
 a) Incentivar a criação artística, garantindo os recursos e o conhecimento especializado para acolher e produzir trabalhos das mais variadas áreas, provindo locais de trabalho e equipamento genérico;
 
@@ -518,7 +520,7 @@ As residências artísticas estão abertas à participação de artistas naciona
 
 ###### Artigo 32.º — Candidaturas
 
-1 - A formalização da candidatura às residências artísticas do Centro de Artes Villa Portela é apresentada por requerimento escrito, dirigido ao Presidente da Câmara Municipal de Leiria, mediante formulário próprio disponibilizado na Internet, no sítio institucional do Município.
+1 - A formalização da candidatura às residências artísticas do Centro de Artes Villa [nome] é apresentada por requerimento escrito, dirigido ao Presidente da Câmara Municipal de Leiria, mediante formulário próprio disponibilizado na Internet, no sítio institucional do Município.
 
 2 - A candidatura deve ser apresentada com a antecedência mínima de 90 dias seguidos relativamente à data pretendida de início da residência artística, através da entrega por correio eletrónico, para o endereço cmleiria@cm-leiria.pt, ou presencialmente, no Balcão Único de Atendimento do Município de Leiria ou da Loja do Cidadão.
 
@@ -548,7 +550,7 @@ f) A explicitação do tipo de bens a produzir, se aplicável;
 
 g) A indicação das datas de início, termo, frequência e horários da utilização do espaço;
 
-h) A indicação dos meios técnicos próprios e a disponibilizar pelo Centro de Artes Villa Portela a afetar à realização da residência;
+h) A indicação dos meios técnicos próprios e a disponibilizar pelo Centro de Artes Villa [nome] a afetar à realização da residência;
 
 i) Outros elementos que o proponente considere necessários para melhor explicitação do projeto.
 
@@ -582,13 +584,13 @@ Constituem causas de exclusão dos candidatos às residências artísticas:
 
 a) A indisponibilidade das oficinas;
 
-b) A inadaptação do projeto à missão ou aos objetivos a prosseguir pelo Centro de Artes Villa Portela;
+b) A inadaptação do projeto à missão ou aos objetivos a prosseguir pelo Centro de Artes Villa [nome];
 
-c) A inadaptação do projeto à programação do Centro de Artes Villa Portela;
+c) A inadaptação do projeto à programação do Centro de Artes Villa [nome];
 
 d) A incompatibilidade dos meios técnicos necessários com as oficinas;
 
-e) O projeto que seja suscetível de colocar em risco a integridade física das pessoas ou as condições físicas dos espaços do Centro de Artes Villa Portela.
+e) O projeto que seja suscetível de colocar em risco a integridade física das pessoas ou as condições físicas dos espaços do Centro de Artes Villa [nome].
 
 ###### Artigo 35.º — Decisão
 
@@ -598,13 +600,13 @@ A decisão sobre as candidaturas às residências artísticas é da competência
 
 1 - No âmbito da residência artística, o residente dispõe dos seguintes direitos:
 
-a) Participar em eventos, workshops e exposições organizados no Centro de Artes Villa Portela, sempre que convidado para o efeito;
+a) Participar em eventos, workshops e exposições organizados no Centro de Artes Villa [nome], sempre que convidado para o efeito;
 
 b) Participar nas atividades comunitárias e eventos programados;
 
 c) Partilhar as suas experiências e resultados com a comunidade no final da residência;
 
-d) Participar em sessões de apresentação do seu projeto ao público convidado, desde que devidamente autorizado pelo dirigente da unidade orgânica que gere o Centro de Artes Villa Portela.
+d) Participar em sessões de apresentação do seu projeto ao público convidado, desde que devidamente autorizado pelo dirigente da unidade orgânica que gere o Centro de Artes Villa [nome].
 
 2 - No âmbito da residência artística, o residente tem o dever de:
 
@@ -612,7 +614,7 @@ a) Aceitar as características técnicas e de hospitalidade das residências art
 
 b) Desenvolver o projeto em residência, em conformidade com os termos da candidatura apresentada e admitida;
 
-c) Utilizar apenas os materiais permitidos no Centro de Artes Villa Portela, com especial atenção às condicionantes aplicadas às oficinas, não sendo autorizada a utilização de materiais tóxicos sem que sejam acauteladas as devidas regras de segurança;
+c) Utilizar apenas os materiais permitidos no Centro de Artes Villa [nome], com especial atenção às condicionantes aplicadas às oficinas, não sendo autorizada a utilização de materiais tóxicos sem que sejam acauteladas as devidas regras de segurança;
 
 d) Providenciar por todos os materiais individuais necessários à execução do projeto;
 
@@ -622,9 +624,9 @@ f) No caso de envolver um espetáculo ou apresentação final, facultar, com ant
 
 g) Garantir a disponibilidade para eventuais conferências de imprensa ou entrevistas;
 
-h) Mencionar explicitamente o apoio do Município de Leiria, através do Centro de Artes Villa Portela, em qualquer documento ou publicação associada aos trabalhos que decorram no contexto da residência artística;
+h) Mencionar explicitamente o apoio do Município de Leiria, através do Centro de Artes Villa [nome], em qualquer documento ou publicação associada aos trabalhos que decorram no contexto da residência artística;
 
-i) Permitir aos colaboradores do Centro de Artes Villa Portela o acesso regular a todos os espaços das residências;
+i) Permitir aos colaboradores do Centro de Artes Villa [nome] o acesso regular a todos os espaços das residências;
 
 j) Desenvolver trabalhos adequados ao espaço, respeitando a integridade dos edifícios e assegurando que uma vez terminada a residência, estes serão deixados no mesmo estado em que se encontravam originalmente;
 
@@ -644,7 +646,7 @@ n) Após a realização da residência artística, entregar o espaço no estado 
 
 ###### Artigo 37.º — Utilização e preservação dos espaços exteriores e jardim
 
-1 - A utilização e conservação dos espaços exteriores que circundam os edifícios do Centro de Artes Villa Portela, bem como a proteção das árvores e demais vegetação, devem ser efetuados de acordo com o presente regulamento, visando a sua manutenção e preservação com o intuito de manter o equilíbrio das espécies existentes e da paisagem.
+1 - A utilização e conservação dos espaços exteriores que circundam os edifícios do Centro de Artes Villa [nome], bem como a proteção das árvores e demais vegetação, devem ser efetuados de acordo com o presente regulamento, visando a sua manutenção e preservação com o intuito de manter o equilíbrio das espécies existentes e da paisagem.
 
 2 - Não são permitidas ações ou comportamentos que prejudiquem, degradem ou danifiquem as árvores, a vegetação, as espécies e os demais elementos dos espaços exteriores do Centro de Artes Villa Protela.
 
@@ -652,7 +654,7 @@ n) Após a realização da residência artística, entregar o espaço no estado 
 
 ###### Artigo 38.º — Regras gerais de utilização dos espaços exteriores
 
-1 - Nos espaços exteriores do Centro de Artes Villa Portela não é permitido:
+1 - Nos espaços exteriores do Centro de Artes Villa [nome] não é permitido:
 
 a) Destruir ou danificar as árvores, arbustos, herbáceas e outras espécies vegetais, nomeadamente cortar ou golpear os seus troncos, raízes e ramos, bem como riscar ou inscrever gravações;
 
@@ -698,7 +700,7 @@ t) Desenvolver práticas desportivas organizadas, sem prejuízo do disposto no n
 
 ###### Artigo 39.º — Cafetaria
 
-A Cafetaria constitui um espaço de convívio, lazer e fruição inserido no Centro de Artes Villa Portela, destinado ao público em geral.
+A Cafetaria constitui um espaço de convívio, lazer e fruição inserido no Centro de Artes Villa [nome], destinado ao público em geral.
 
 ### CAPÍTULO IX — DISPOSIÇÕES FINAIS
 

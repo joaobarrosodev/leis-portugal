@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2511115:por
 title: Deliberação n.º 1875/2008
 short_title: null
-summary: Isabel Dias Fernandes, auxiliar administrativa - passagem ao regime de mobilidade especial voluntária
+summary: '[nome], auxiliar administrativa - passagem ao regime de mobilidade especial voluntária'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 06MAI08 do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Isabel Dias Fernandes, Auxiliar Administrativa, pertencente ao quadro de pessoal da ARS Centro, I.P., autorizada a mobilidade especial voluntária, nos termos do disposto no n.º 4 do artigo 11.º da Lei 53/2006, de 7 de Dezembro. (Não carece de fiscalização prévia do T.C.)
+[nome], Auxiliar Administrativa, pertencente ao quadro de pessoal da ARS Centro, I.P., autorizada a mobilidade especial voluntária, nos termos do disposto no n.º 4 do artigo 11.º da Lei 53/2006, de 7 de Dezembro. (Não carece de fiscalização prévia do T.C.)
 
 27 de Maio de 2008. - O Presidente do Conselho Directivo, João Pedro Pimentel.

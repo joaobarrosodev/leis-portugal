@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2571/2009
 
 Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 25 797/2008, no Diário da República, 2.ª série, n.º 200, de 15 de Outubro de 2008, a seguir se rectifica.
 
-Assim, onde se lê «Cecília Maria Almeida Pereira, auxiliar de acção médica do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P., pelo período de vinte cinco anos, com início em 3 de Julho de 2008.» deve ler-se «Cecília Maria Almeida Pereira, auxiliar de acção médica do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P., pelo período de vinte cinco anos, com início em 5 de Maio de 2008.».
+Assim, onde se lê «[nome], auxiliar de acção médica do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P., pelo período de vinte cinco anos, com início em 3 de Julho de 2008.» deve ler-se «[nome], auxiliar de acção médica do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P., pelo período de vinte cinco anos, com início em 5 de Maio de 2008.».
 
 21 de Setembro de 2009. - O Secretário-Geral, João Nabais.
 

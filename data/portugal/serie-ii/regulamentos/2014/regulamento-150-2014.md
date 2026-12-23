@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ O presente Regulamento aplica-se em toda a área do Município de Paredes e é a
 
 1 - O Município de Paredes é a Entidade Titular que, nos termos da lei, tem por atribuição assegurar a provisão dos serviços de água para consumo humano e recolha, e drenagem a tratamento de águas residuais no respetivo território.
 
-2 - Em toda a área do Município de Paredes a Entidade Gestora responsável pela conceção, construção e exploração dos sistemas públicos de água para consumo humano e de recolha e drenagem a tratamento de águas residuais é a Águas de Paredes, S. A., com sede na Rua de Timor, n.º 27, em Paredes.
+2 - Em toda a área do Município de Paredes a Entidade Gestora responsável pela conceção, construção e exploração dos sistemas públicos de água para consumo humano e de recolha e drenagem a tratamento de águas residuais é a Águas de Paredes, S. A., com sede na Rua [morada], em Paredes.
 
 ###### Artigo 6.º — Definições
 
@@ -2434,7 +2436,7 @@ Maciços - Junta Cega
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/04/070000000/0987709927.pdf)
 
-Marco de Incêndio
+[nome]
 
 Válvula de seccionamento
 

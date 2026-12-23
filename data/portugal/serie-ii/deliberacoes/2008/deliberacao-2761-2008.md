@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2323565:por
 title: Deliberação n.º 2761/2008
 short_title: null
-summary: Anulação da licença sem vencimento concedida ao assistente graduado de ginecologia/obstetrícia Joaquim José Gervásio
-  da Silva
+summary: Anulação da licença sem vencimento concedida ao assistente graduado de ginecologia/obstetrícia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 07-10-2008, proferida por competência própria:
 
-Deliberado anular, a pedido do próprio, a concessão de licença sem vencimento no período de 06 a 31 de Outubro de 2008 ao Assistente Graduado de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal desta Maternidade - Joaquim José Gervásio da Silva - já publicada no Diário da República, 2.ª série, n.º 191 de 02-10-2008, pág. 40965.
+Deliberado anular, a pedido do próprio, a concessão de licença sem vencimento no período de 06 a 31 de Outubro de 2008 ao Assistente Graduado de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal desta Maternidade - [nome] - já publicada no Diário da República, 2.ª série, n.º 191 de 02-10-2008, pág. [número].
 
 15 de Outubro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 1816/2000 (2.ª série)
 
-Portaria n.º 1816/2000 (2.ª série). - Considerando que o licenciado António José dos Santos Carvalho, técnico superior principal do quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, vem exercendo funções dirigentes no cargo de chefe da Divisão de Organização, Gestão e Formação de Pessoal, do Serviço de Estrangeiros e Fronteiras do Ministério da Administração Interna e reúne os requisitos necessários para o provimento na categoria de assessor principal;
+Portaria n.º 1816/2000 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal do quadro de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros, vem exercendo funções dirigentes no cargo de chefe da Divisão de Organização, Gestão e Formação de Pessoal, do Serviço de Estrangeiros e Fronteiras do Ministério da Administração Interna e reúne os requisitos necessários para o provimento na categoria de assessor principal;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

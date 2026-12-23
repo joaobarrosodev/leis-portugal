@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1210/2000 - AP. - Por deliberação do conselho de administração de 3 de Dezembro de 1999, ratificada pelo Secretário de Estado dos Recursos Humanos da Saúde de 6 de Junho de 2000:
 
-Vítor Hugo Fonseca Soeiro - renovado o contrato de trabalho a termo certo, por urgente conveniência de serviço, como técnico superior de serviço social, ao abrigo do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 2 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovado o contrato de trabalho a termo certo, por urgente conveniência de serviço, como técnico superior de serviço social, ao abrigo do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 2 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Junho de 2000. - O Director, Alfredo Lacerda Cabral.

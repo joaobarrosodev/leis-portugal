@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,55 +102,13 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 4.º e 5.º, n.º 5, dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional do Centro, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, o seguinte trabalhador, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-O mestre, Hermínio Martins dos Santos, no cargo de Subdiretor de Centro do Centro de Emprego e Formação Profissional de Viseu.
+O mestre, [nome], no cargo de Subdiretor de Centro do Centro de Emprego e Formação Profissional de Viseu.
 
 A presente deliberação produz efeitos a 1 de novembro de 2026.
 
 Nota curricular
 
-Hermínio Martins dos Santos
-
-Habilitações Académicas:
-
-Mestrado em Gestão de Empresas - 2007
-
-ISCTE - Instituto Superior das Ciências do Trabalho e Empresa - Lisboa
-
-Tese: “Empreendedorismo - O caso das microempresas de Lafões apoiadas pelo Instituto do Emprego e Formação Profissional”
-
-Licenciatura em Economia - 1987
-
-Faculdade de Economia da Universidade de Coimbra (FEUC) - Coimbra
-
-Formação Profissional Complementar:
-
-Formação diversa nas áreas da gestão, RH, ética e organização na administração pública, bem como em politicas de emprego e formação, das quais referimos algumas: Ética Organizacional da Administração Pública, Introdução à Gestão do Risco de Fraude, Recuperação de Créditos - Alertas e boas práticas, Orientação para o serviço público, Condução Eficaz de Reuniões, Diversidade e Inclusão no IEFP, Qualidade no Atendimento ao Público, Medidas Ativas de Formação Profissional, Portugal 2020 e Financiamento IEFP, IP, Avaliação de Desempenho e Gestão por Objetivos para Avaliados (SIADAP), Gestão Orçamental nos Serviços Públicos, Delegação de Competências, Organização do Trabalho e Gestão do Tempo, A Função Planeamento e a Gestão Estratégica, Gestão Financeira e Orçamental
-
-Experiência profissional no IEFP:
-
-Centro de Emprego de Viseu - janeiro 2011 - Atualidade
-
-De fevereiro a julho de 2026, afeto em exclusividade, à análise de candidaturas ao incentivo extraordinário à manutenção de postos de trabalho e a trabalhadores independentes (DL 31-C/2026), no âmbito da tempestade Kristin, em colaboração direta com a Delegação Regional Centro do IEFP.
-
-Até janeiro de 2026, representante do Centro de emprego no NLI-Sátão e responsável técnico de várias medidas ativas de emprego (+ Ativação, + Inclusão, CEI, CEI+ e interior+), fazendo o ajustamento de candidatos, acompanhamento, pagamentos e encerramento de contas.
-
-Intervenção em outras medidas, pontuais, como análise de candidaturas ao EMPREENDE XXI e MARESS - Medida de Apoio à Resiliência de Entidades Sociais e da Saúde (candidaturas, seleção e integração de candidatos, pagamentos, acompanhamento).
-
-Centro de Emprego de S. Pedro do Sul - Jun/97-Dez/10
-
-Mudança para a carreira de Técnico Superior de Emprego, na categoria profissional de técnico superior de emprego consultor, desde 30-03-2007 até 31-12-2010. Neste período desempenhei as funções de coordenador de núcleo de gestão até 31/05/2007, data em que foi extinto o núcleo, sendo responsável pela gestão orçamental (elaboração, alteração, execução, do orçamento do Centro, incluindo as respetivas operações em SIGOFA), processamento em SIGOFA, imobilizado, encerramento mensal e anual de contas.
-
-Neste período também fui orientador de estágios de alunos do ensino superior, membro de júri em concurso de admissão de trabalhadores pelo IEFP e formador interno do IEFP Centro de Emprego e F. Profissional da Guarda - Jun/89-Jun/97
-
-De 1 de dezembro de 1993 até 9 de junho de 1997 desempenhei as funções de Chefe de Serviços da Unidade de Gestão do Centro, sendo responsável pela gestão financeira e orçamental (tesouraria, contabilidade, elaboração e controle do orçamento), gestão do património, gestão de stocks, gestão de viaturas e gestão de pessoal.
-
-Promovido à categoria de Técnico Superior Consultor em 14 de junho de 1997, na carreira de Técnico Superior do Instituto do Emprego e Formação Profissional, participei em vários júris em concursos de admissão de funcionários pelo IEFP, formador interno e acessória à Direção, antes de assumir o cargo de chefia.
-
-Experiência profissional diversa:
-
-Membro dos corpos sociais de uma IPSS (2006-2008), docente no ensino superior tendo lecionado a cadeira de Economia Portuguesa (1996-1997), Macroeconomia (1991-1996), no Instituto Superior de Administração Comunicação e Empresa (ISACE) na Guarda, professor do ensino secundário (1990-1991)
-
-Serviço Militar obrigatório, com o posto de Aspirante Miliciano, na Direção de Finanças do Exército em Lisboa, tendo sido promovido a Alferes antes de concluir o serviço.
+[…]
 
 24-11-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

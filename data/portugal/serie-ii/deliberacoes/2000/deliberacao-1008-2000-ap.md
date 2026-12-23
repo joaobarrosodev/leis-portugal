@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1008/2000 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 4 de Novembro de 1999 e ratificado por despacho de 18 de Abril de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde:
 
-Ana Bela Antunes Pires - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de técnica de 2.ª classe de cardiopneumologia, por um período de três meses, por urgente conveniência de serviço, com efeitos a 8 de Novembro de 1999.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de técnica de 2.ª classe de cardiopneumologia, por um período de três meses, por urgente conveniência de serviço, com efeitos a 8 de Novembro de 1999.
 
 23 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

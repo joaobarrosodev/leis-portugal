@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3227769:por
 title: Declaração n.º 371/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva o soldado n.º 2010535, Nuno Filipe Nunes Sequeira, da Unidade
-  de Controlo Costeiro
+summary: Punido com a pena disciplinar de reforma compulsiva o soldado n.º [número], [nome], da Unidade de Controlo Costeiro
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Declaração n.º 371/2009
 
-Por despacho do Secretário de Estado da Administração Interna de 7 de Setembro de 2009, foi punido com a pena disciplinar de reforma compulsiva, por violação do dever de lealdade, previsto na alínea b) do n.º 2 do artigo 10.º do RDGNR, do dever de proficiência, previsto na alínea a) do n.º 2 do artigo 11.º do RDGNR, do dever de zelo, previsto nas alíneas b) e j) do n.º 2 do artigo 12.º do RDGNR, conjugado com o n.º 1 do artigo 10.º do EMGNR, e do dever de correcção, previsto nas alíneas a) e l) do n.º 2 do artigo 14.º do RDGNR, conjugado com alínea e) do artigo 14.º do EMGNR, o soldado n.º 2010535, Nuno Filipe Nunes Sequeira, da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
+Por despacho do Secretário de Estado da Administração Interna de 7 de Setembro de 2009, foi punido com a pena disciplinar de reforma compulsiva, por violação do dever de lealdade, previsto na alínea b) do n.º 2 do artigo 10.º do RDGNR, do dever de proficiência, previsto na alínea a) do n.º 2 do artigo 11.º do RDGNR, do dever de zelo, previsto nas alíneas b) e j) do n.º 2 do artigo 12.º do RDGNR, conjugado com o n.º 1 do artigo 10.º do EMGNR, e do dever de correcção, previsto nas alíneas a) e l) do n.º 2 do artigo 14.º do RDGNR, conjugado com alínea e) do artigo 14.º do EMGNR, o soldado n.º [número], [nome], da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do Regulamento de Disciplina da GNR.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -658,7 +660,7 @@ i) Na Vila de Mogadouro - 50,00 euros;
 
 ii) Nas aldeias de Bemposta, Castelo Branco e Urrós - 20,00 euros;
 
-iii) Nas aldeias de Azinhoso, Castro Vicente, Bruçó, Brunhoso, Meirinhos, Paradela, Peredo de Bemposta, Remondes, São Martinho do Peso, Tó, Ventozelo, Valverde, Variz e Vilarinho dos Galegos - 15,00 euros;
+iii) Nas aldeias de Azinhoso, [nome], Bruçó, Brunhoso, Meirinhos, Paradela, Peredo de Bemposta, Remondes, São Martinho do Peso, Tó, Ventozelo, Valverde, [nome] - 15,00 euros;
 
 iv) Nos restantes aglomerados - 10,00 euros.
 
@@ -948,7 +950,7 @@ d) Certidões:
 
 i) Certidão de projecto florestal - 50,00 euros;
 
-ii) Certidões no âmbito da Ren e Ran - 25,00 euros;
+ii) Certidões no âmbito da [nome] - 25,00 euros;
 
 iii) Outras certidões - 6,00 euros.
 

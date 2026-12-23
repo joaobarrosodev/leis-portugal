@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Por ter saído com inexactidão, o [Despacho n.º 8600/2009](https://diariodarep
 
 Onde se lê;
 
-"António Gabriel Gonçalves Martins - nível 22, subnível 21";
+"[nome] - nível 22, subnível 21";
 
-"Cristina Maria da Silva Azevedo - nível 19, subnível 75";
+"[nome] - nível 19, subnível 75";
 
-"Sara Maria Gaspar da Rocha Leitão de Almeida - nível 27, subnível 42";
+"[nome] - nível 27, subnível 42";
 
-"Sérgio Manuel de Bessa Magalhães - nível 22, subnível 21";
+"[nome] - nível 22, subnível 21";
 
-"Patrícia Isabel Mota Carvalho de Brito - nível 18, subnível 60";
+"[nome] - nível 18, subnível 60";
 
-"Armanda Cláudia Soares da Silva Machado - nível 19, subnível 75"
+"[nome] - nível 19, subnível 75"
 
 Deve ler-se;
 
-"António Gabriel Gonçalves Martins - escalão 3, índice 175";
+"[nome] - escalão 3, índice 175";
 
-"Cristina Maria da Silva Azevedo - escalão 2, índice 160";
+"[nome] - escalão 2, índice 160";
 
-"Sara Maria Gaspar da Rocha Leitão de Almeida - escalão 5, índice 205";
+"[nome] - escalão 5, índice 205";
 
-"Sérgio Manuel de Bessa Magalhães - escalão 3, índice 175";
+"[nome] - escalão 3, índice 175";
 
-"Patrícia Isabel Mota Carvalho de Brito - escalão 1, índice 153";
+"[nome] - escalão 1, índice 153";
 
-"Armanda Cláudia Soares da Silva Machado - escalão 2, índice 160"
+"[nome] - escalão 2, índice 160"
 
 8 de Julho de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

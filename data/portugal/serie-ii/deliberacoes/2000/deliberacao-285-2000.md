@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 285/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 29 de Fevereiro de 2000:
 
-Inês de Jesus Teixeira, operadora de sistema de 1.ª classe do quadro do Centro Regional de Segurança Social do Alentejo - nomeada, após concurso, operadora de sistema principal do mesmo quadro, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização do Tribunal de Contas.)
+[nome], operadora de sistema de 1.ª classe do quadro do Centro Regional de Segurança Social do Alentejo - nomeada, após concurso, operadora de sistema principal do mesmo quadro, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização do Tribunal de Contas.)
 
 10 de Março de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

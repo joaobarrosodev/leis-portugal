@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 1173/2004 - AP. - Por deliberação de 20 de Maio de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por competência subdelegada:
 
-Sónia Isabel Sabino Silva - autorizada a renovação do contrato de trabalho a termo certo, para desempenhar funções inerentes às da categoria de técnico de 2.ª classe da carreira técnica de diagnóstico e terapêutica, área de higiene oral, no Centro de Saúde da Baixa da Banheira, com a remuneração mensal de Euro 922,13, por três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2002-300583), de 26 de Abril, e pela alínea b) do n.º 5 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), com efeitos a partir de 1 de Junho de 2004. (Não carece de fiscalização prévia.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, para desempenhar funções inerentes às da categoria de técnico de 2.ª classe da carreira técnica de diagnóstico e terapêutica, área de higiene oral, no Centro de Saúde da Baixa da Banheira, com a remuneração mensal de Euro 922,13, por três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2002-300583), de 26 de Abril, e pela alínea b) do n.º 5 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), com efeitos a partir de 1 de Junho de 2004. (Não carece de fiscalização prévia.)
 
 31 de Maio de 2004. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1978236:por
 title: Portaria n.º 169/2010
 short_title: null
-summary: Ingresso no QP e promoção a alferes e tenente da tenente aluna de veterinária NIM 05956202, Inês Gomes
+summary: Ingresso no QP e promoção a alferes e tenente da tenente aluna de veterinária NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 01 de Outubro de 2009 de S. Ex.ª o general Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Serviço de Saúde - medicina veterinária e foi promovida ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, a seguinte militar:
 
-Tenente aluno 05956202, Inês Lavado Gomes - 14,23
+Tenente aluno [número], [nome] - 14,23
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2007.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2365737:por
 title: Despacho n.º 929/2010
 short_title: null
-summary: Exoneração do licenciado Luís Patrício Vieira Duarte das funções de coordenador-adjunto da estrutura de missão criada
-  para o Programa Operacional Pescas (PROMAR)
+summary: Exoneração do licenciado [nome] das funções de coordenador-adjunto da estrutura de missão criada para o Programa
+  Operacional Pescas (PROMAR)
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Despacho n.º 929/2010
 
-1 - Nos termos do n.º 4 do artigo 5.º do [Decreto-Lei n.º 80/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2008-249261), de 16 de Maio, e do n.º 1 do artigo 34.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e de acordo com os poderes que me estão delegados nos termos das alíneas a) e b) do n.º 4 do despacho n.º 78/2010 do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, de 21 de Dezembro 2009, publicado no Diário da República, 2.ª série, n.º 2, de 5 de Janeiro de 2009, exonero, a seu pedido, o licenciado Luís Patrício Vieira Duarte das funções de coordenador-adjunto da estrutura de missão criada para o Programa Operacional Pesca (PROMAR) pela [Resolução do Conselho de Ministros n.º 79/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/79-2008-249262), de 16 de Maio.
+1 - Nos termos do n.º 4 do artigo 5.º do [Decreto-Lei n.º 80/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2008-249261), de 16 de Maio, e do n.º 1 do artigo 34.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e de acordo com os poderes que me estão delegados nos termos das alíneas a) e b) do n.º 4 do despacho n.º 78/2010 do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, de 21 de Dezembro 2009, publicado no Diário da República, 2.ª série, n.º 2, de 5 de Janeiro de 2009, exonero, a seu pedido, o licenciado [nome] das funções de coordenador-adjunto da estrutura de missão criada para o Programa Operacional Pesca (PROMAR) pela [Resolução do Conselho de Ministros n.º 79/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/79-2008-249262), de 16 de Maio.
 
 2 - A presente exoneração produz efeitos a partir do dia 6 de Janeiro de 2010.
 

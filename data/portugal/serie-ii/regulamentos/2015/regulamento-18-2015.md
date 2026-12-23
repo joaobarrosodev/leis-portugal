@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ d) «Unidade curricular» a unidade de ensino com objetivos de formação própr
 
 ###### Artigo 4.º — Júri de Creditação: Criação, Composição, mandato e reuniões
 
-1 - No âmbito da ESE Almeida Garret3t é nomeado, pelo Conselho Técnico-Científico, um Júri de Creditação, composto:
+1 - No âmbito da [nome] Garret3t é nomeado, pelo Conselho Técnico-Científico, um Júri de Creditação, composto:
 
 a) Pelo Diretor da ESE Almeida Garrett, que preside;
 

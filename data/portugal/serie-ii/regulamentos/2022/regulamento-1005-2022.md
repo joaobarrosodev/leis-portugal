@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ d) Filhos de Investigadores deslocados da NOVA
 
 e) Filhos dos funcionários docentes e não docentes da NOVA
 
-f) Filhos de funcionários de entidades em atividade no Campus da Caparica e Madan Parque
+f) Filhos de funcionários de entidades em atividade no Campus da [nome]
 
 g) A título excecional, persistindo vagas, poderão ser acolhidas crianças de outros cidadãos sem qualquer ligação à NOVA
 
@@ -271,7 +273,7 @@ d) Investigadores deslocados da NOVA
 
 e) Funcionários docentes e não docentes da NOVA
 
-f) Funcionários de entidades em atividade no Campus da Caparica e Madan Parque
+f) Funcionários de entidades em atividade no Campus da [nome]
 
 g) Público exterior.
 

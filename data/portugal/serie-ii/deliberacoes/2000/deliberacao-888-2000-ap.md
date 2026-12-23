@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 888/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 19 de Abril de 2000:
 
-Alberto Leitão Arez da Silva, assistente graduado do quadro de pessoal deste Centro Hospitalar - autorizado a praticar o regime de dedicação exclusiva de 42 horas semanais, a partir de 1 de Maio de 2000.
+[nome], assistente graduado do quadro de pessoal deste Centro Hospitalar - autorizado a praticar o regime de dedicação exclusiva de 42 horas semanais, a partir de 1 de Maio de 2000.
 
 5 de Maio de 2000. - A Administradora-Delegada, Célia de Jesus Pina Pilão.

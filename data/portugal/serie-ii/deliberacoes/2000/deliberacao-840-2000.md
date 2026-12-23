@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 840/2000. - Por despacho de 19 de Junho de 2000 do vogal do conselho directivo deste Centro Regional, proferido por delegação:
 
-Manuel Elias Barroso de Castro - nomeado, após concurso, provisoriamente, pelo período de um ano, findo o qual se converterá automaticamente em definitiva, na categoria de motorista de ligeiros do quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes da [Portaria n.º 909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, após concurso, provisoriamente, pelo período de um ano, findo o qual se converterá automaticamente em definitiva, na categoria de motorista de ligeiros do quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes da [Portaria n.º 909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

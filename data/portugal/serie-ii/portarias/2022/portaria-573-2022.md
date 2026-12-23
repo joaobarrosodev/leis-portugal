@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Portaria n.º 573/2022
 
-Considerando que o Depósito de Munições NATO Lisboa (DMNL) possui uma instalação naval, localizada na margem Sul do rio Tejo, no Portinho da Costa, entre as localidades de Porto Brandão e da Trafaria, a qual é constituída principalmente por um cais acostável com cota de coroamento a +6,00 mZH e com cerca de 160 m de extensão na frente, tirando partido dos fundos existentes com profundidades variáveis próximas dos -10,00 mZH a -12,00 mZH;
+Considerando que o Depósito de Munições NATO Lisboa (DMNL) possui uma instalação naval, localizada na margem Sul do rio Tejo, no Portinho da Costa, entre as localidades de Porto [nome], a qual é constituída principalmente por um cais acostável com cota de coroamento a +6,00 mZH e com cerca de 160 m de extensão na frente, tirando partido dos fundos existentes com profundidades variáveis próximas dos -10,00 mZH a -12,00 mZH;
 
 Considerando que o referido cais não permite a atracação dos navios, por não haver condições de acostagem e de segurança devido à derrocada de dois duques d'alba;
 

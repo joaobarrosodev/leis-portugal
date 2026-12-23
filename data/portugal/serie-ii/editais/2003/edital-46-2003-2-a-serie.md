@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ Votos em branco - 16;
 
 Votos nulos - 27;
 
-Escola EB1 n.º 3 de Agualva (Cacém-Sintra), Mário Henrique de Jesus Gomes - 16 votos;
+Escola EB1 n.º 3 de Agualva (Cacém-Sintra), [nome] - 16 votos;
 
-Jardim de Infância do Samouco (Alcochete), Ana Bela Luz Rodrigues - 34 votos;
+Jardim de Infância do Samouco (Alcochete), [nome] - 34 votos;
 
-Escola EB1 n.º 4 de Mem Martins (Sintra), Camilo Manuel da Rocha - 4 votos;
+Escola EB1 n.º 4 de Mem Martins (Sintra), [nome] - 4 votos;
 
-Escola EB1/JI n.º 1 de Belas (Sintra), António Luís dos Santos Canelas - 242 votos;
+Escola EB1/JI n.º 1 de Belas (Sintra), [nome] - 242 votos;
 
-Escola EB1 São Caetano n.º 2 (Rio Tinto-Gondomar), Maria da Conceição Martins Campos Dinis - 334 votos.
+Escola EB1 São Caetano n.º 2 (Rio Tinto-Gondomar), [nome] - 334 votos.
 
 Eleição de um representante dos estabelecimentos dos 2.º e 3.º ciclos do ensino básico e do ensino secundário (modelo B):
 
@@ -118,16 +120,16 @@ Votos em branco - 6;
 
 Votos nulos - 11;
 
-Escola EB 2,3 D. João II (Santarém), António Pina Campos Braz - 10 votos;
+Escola EB 2,3 D. João II (Santarém), [nome] - 10 votos;
 
-Escola EB 2,3 de Rio Tinto (Gondomar), Davide Oliveira Castro Dias - 67 votos;
+Escola EB 2,3 de Rio Tinto (Gondomar), [nome] - 67 votos;
 
-Escola Secundária Moinho de Maré (Corroios-Seixal), Florbela Maria da Cruz Mendes Valente - 19 votos;
+Escola Secundária Moinho de Maré (Corroios-Seixal), [nome] - 19 votos;
 
-Escola EB 2,3 José Maria dos Santos (Pinhal Novo-Palmela), Custódio Manuel Gésero Lagartixa - 4 votos;
+Escola EB 2,3 José [nome] (Pinhal Novo-Palmela), [nome] - 4 votos;
 
-Escola EB 2,3 Cidade de Castelo Branco (Castelo Branco), João Baptista dos Santos - 11 votos.
+Escola EB 2,3 Cidade de Castelo Branco (Castelo Branco), [nome] - 11 votos.
 
-4 - Assim, nos termos da alínea i) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 241/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1996-197538), de 17 de Julho, conjugada com o artigo 1.º do [Decreto-Lei n.º 244/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1991-667947), de 6 de Julho, consideram-se eleitos, como representantes dos estabelecimentos públicos de ensino não superior ao Conselho Nacional de Educação, Maria da Conceição Martins Campos Dinis e Davide Oliveira Castro Dias.
+4 - Assim, nos termos da alínea i) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 241/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1996-197538), de 17 de Julho, conjugada com o artigo 1.º do [Decreto-Lei n.º 244/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-1991-667947), de 6 de Julho, consideram-se eleitos, como representantes dos estabelecimentos públicos de ensino não superior ao Conselho Nacional de Educação, [nome].
 
 4 de Dezembro de 2002. - O Secretário-Geral, Manuel I. Miguéns.

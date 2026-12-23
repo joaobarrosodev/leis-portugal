@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ A Câmara Municipal de Vila Franca de Xira (doravante, CMVFX) institui o concurs
 
 a) Loja do Munícipe Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 -Quinta da Mina, 2600-076 Vila Franca de Xira;
 
-b) Loja do Munícipe de Alverca do Ribatejo, Av. Capitão João de Almeida Meleças, n.º 38, 2615-049 Alverca do Ribatejo;
+b) Loja do Munícipe de Alverca do Ribatejo, Av. [morada], [morada] Alverca do Ribatejo;
 
 c) Loja do Munícipe da Póvoa de Santa Iria, Palácio Quinta da Piedade, Rua Padre Manuel Duarte, 2625 Póvoa de Santa Iria.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ NAUTILUS - Indústria e Comércio de Mobiliário, S. A.
 
 JULCAR - Mobiliário Integrado, S. A.
 
-Culturalis Borgeaud.
+[nome].
 
 Apresentaram propostas para os seguintes lotes, com os seguintes valores as empresas:
 
@@ -104,7 +106,7 @@ Lote I - Mobiliário para a Biblioteca do Centro Escolar da Brejoeira:
 
 JULCAR - Mobiliàrio Integrado, Lda. - 20 582,88 (euro).
 
-Culturalis Borgeaud - 17 357,03 (euro).
+[nome] - 17 357,03 (euro).
 
 Lote II - Mobiliário para o Centro Escolar da Brejoeira:
 
@@ -112,9 +114,9 @@ PINOFIL - Pinho, Noites e Filhos, Lda. - 78 740,90 (euro).
 
 JULCAR - Mobiliário Integrado, S. A. - 73 022,39 (euro).
 
-Deste modo, solicita-se autorização para a adjudicação da referida aquisição, à empresa Culturalis Borgeaud, o Lote I, pelo valor total 17 357,03 (euro) + IVA (dezassete mil trezentos e cinquenta e sete euros e três cêntimos + IVA) e à empresa PINOFIL, Pinho, Noites e Filhos, Lda., o Lote II, pelo valor total de 78 740,90 (euro) + IVA (setenta e oito mil setecentos e quarenta euros e noventa cêntimos + IVA) de acordo com o Relatório Final em anexo, bem como, nos termos do artigo 98.º, n.os 2 e 3, do CCP autorize:
+Deste modo, solicita-se autorização para a adjudicação da referida aquisição, à empresa [nome], o Lote I, pelo valor total 17 357,03 (euro) + IVA (dezassete mil trezentos e cinquenta e sete euros e três cêntimos + IVA) e à empresa PINOFIL, Pinho, Noites e Filhos, Lda., o Lote II, pelo valor total de 78 740,90 (euro) + IVA (setenta e oito mil setecentos e quarenta euros e noventa cêntimos + IVA) de acordo com o Relatório Final em anexo, bem como, nos termos do artigo 98.º, n.os 2 e 3, do CCP autorize:
 
-A aprovação da proposta apresentada pela empresa Culturalis Borgeaud, datada de 25 de Fevereiro de 2010, composta por cinco páginas;
+A aprovação da proposta apresentada pela empresa [nome], datada de 25 de Fevereiro de 2010, composta por cinco páginas;
 
 A aprovação da proposta apresentada pela empresa PINOFIL - Pinho, Noites e Filhos, Lda., datada de 24 de Fevereiro de 2010, composta por dezasseis páginas;
 
@@ -124,7 +126,7 @@ Que se proceda à notificação prevista no artigo 77.º do CCP; e
 
 Aprove as minutas dos contratos que se anexam, nos termos do artigo 98.º, n.º 2 do CCP.
 
-A Coordenadora Técnica, Maria João Henriques. - A Coordenadora da DICP, Helena Soares. - O Director do DAF, Pedro Coimbra.
+A Coordenadora Técnica, [nome]. - A Coordenadora da DICP, [nome]. - O Director do DAF, [nome].
 
 18/05/2010. - A Presidente da Câmara, Maria das Dores Meira.
 

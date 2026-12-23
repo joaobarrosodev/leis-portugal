@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 232/2012
 
-Declara-se que fica sem efeito a inclusão de Jorge Manuel Couto Castro, assistente técnico do Centro Hospitalar do Porto, E. P. E., publicada no Diário da República, n.º 90, 2.ª série, de 9 de maio de 2012 (aviso n.º 6279/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente técnico do Centro Hospitalar do Porto, E. P. E., publicada no Diário da República, n.º 90, 2.ª série, de 9 de maio de 2012 (aviso n.º 6279/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2012-10-30. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

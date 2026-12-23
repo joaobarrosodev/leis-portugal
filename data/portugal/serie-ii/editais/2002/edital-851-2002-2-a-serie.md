@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ validation:
 
 # Edital n.º 851/2002 (2.ª série)
 
-Edital n.º 851/2002 (2.ª série). - Por despacho de 28 de Maio de 2002 do vice-reitor da Universidade Técnica de Lisboa professor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 25/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 10, de 12 de Janeiro de 2002, para provimento de um lugar de professor catedrático do grupo I, Economia, do Instituto Superior de Economia e Gestão, nos seguintes termos:
+Edital n.º 851/2002 (2.ª série). - Por despacho de 28 de Maio de 2002 do vice-reitor da Universidade Técnica de Lisboa professor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 25/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 10, de 12 de Janeiro de 2002, para provimento de um lugar de professor catedrático do grupo I, Economia, do Instituto Superior de Economia e Gestão, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José da Silva Costa, professor catedrático da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Porto.
 
-Doutor António Abílio Garrido da Cunha Brandão, professor catedrático da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Porto.
 
-Doutor João Alberto Sousa Andrade, professor catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor João Albino da Silva, professor catedrático da Faculdade de Economia da Universidade do Algarve.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Algarve.
 
-Doutor Eduardo de Sousa Ferreira, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor José Martins Barata, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor António Francisco Espinho Romão, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Américo Henrique Rodrigues Ramos dos Santos, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Adelino Augusto Torres Guimarães, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Manuel Victor Moreira Martins, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor João Martins Ferreira do Amaral, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Azevedo Henriques dos Santos, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Jochen Oppenheimer, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Manuel Brandão de Vasconcelos Alves, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Álvaro Gonçalves Martins Monteiro, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor Vítor Manuel da Silva Santos, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Doutor José Luís Miranda Cardoso, professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

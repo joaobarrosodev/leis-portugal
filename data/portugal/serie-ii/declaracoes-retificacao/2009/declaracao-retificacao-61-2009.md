@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3411706:por
 title: Declaração de Rectificação n.º 61/2009
 short_title: null
-summary: Rectificação do despacho n.º 32 420/2008, referente a Maria de Fátima Patrocínio Aguiar
+summary: Rectificação do despacho n.º 32 420/2008, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 61/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32420/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/32420-2008-1005837), Diário da República 2.ª série, n.º 245 de 19 de Dezembro de 2008, relativo ao reinicio de funções por tempo indeterminado da funcionária Maria Fátima Patrocínio Aguiar, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32420/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/32420-2008-1005837), Diário da República 2.ª série, n.º 245 de 19 de Dezembro de 2008, relativo ao reinicio de funções por tempo indeterminado da funcionária [nome], rectifica-se que onde se lê:
 
 "Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional" deve ler-se: "Ministério da Agricultura, do Desenvolvimento Rural e das Pescas"
 

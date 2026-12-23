@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1965/2009
 
-Por ter saído com inexactidão o [Despacho n.º 26131/2008](https://diariodarepublica.pt/dr/detalhe/despacho/26131-2008-2474221), Diário da República, 2.ª série n.º 202 de 17 de Outubro de 2008, relativo à delegação de funções de avaliador, rectifica-se onde se lê «A presidente do Conselho Executivo, Maria Manuela Mota de Lemos Amorim» deve ler-se «O Coordenador do Departamento de Ciências Sociais e Humanas, Gabriel António Afonso de Almeida».
+Por ter saído com inexactidão o [Despacho n.º 26131/2008](https://diariodarepublica.pt/dr/detalhe/despacho/26131-2008-2474221), Diário da República, 2.ª série n.º 202 de 17 de Outubro de 2008, relativo à delegação de funções de avaliador, rectifica-se onde se lê «A presidente do Conselho Executivo, Maria Manuela Mota de Lemos Amorim» deve ler-se «O Coordenador do Departamento de Ciências Sociais e Humanas, [nome]».
 
 11 de Agosto de 2009. - O Coordenador do Departamento de Ciências Sociais e Humanas, Gabriel António Afonso de Almeida.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594692:por
 title: Deliberação n.º 687/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Maria Teresa de Luna Caldeira Schiappa de Campos para o cargo
-  de direção intermédia de 2.º grau de coordenadora do Gabinete de Planeamento e Controlo de Gestão.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 2.º grau de coordenadora
+  do Gabinete de Planeamento e Controlo de Gestão.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,54 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, a Licenciada Maria Teresa de Luna Caldeira Schiappa de Campos, Técnica Superior do mapa de pessoal Instituto do Emprego e Formação Profissional, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Planeamento e Controlo de Gestão da Área Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, a Licenciada [nome], Técnica Superior do mapa de pessoal Instituto do Emprego e Formação Profissional, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Planeamento e Controlo de Gestão da Área Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Maria Teresa de Luna Caldeira Schiappa de Campos, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Planeamento e Controlo de Gestão da Área Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Planeamento e Controlo de Gestão da Área Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Maria Teresa de Luna Caldeira Schiappa de Campos
-
-Formação Académica:
-
-Habilitações literárias: Licenciatura em Gestão de Empresas pela Universidade Autónoma - Luís de Camões, em 1994.
-
-Curso de Formação em Gestão Pública (FORGEP), ISCTE - Instituto Universitário de Lisboa, 2013/2014.
-
-27.º PADIS - Programa de Alta Direção de Serviços de Saúde, Lisboa - AESE - Business School, 2017.
-
-Experiência profissional:
-
-De outubro de 2011 até à presente data - Coordenadora do Gabinete de Planeamento e Controlo de Gestão do Instituto Nacional de Emergência Médica, I. P. (INEM), com a responsabilidade de assegurar o planeamento estratégico e operacional do INEM, assim como a geração de informação de reporting e implementar sistemas de gestão de desempenho.
-
-De outubro de 2010 a outubro de 2011, técnica superior com funções no Núcleo de Planeamento, inserido na Direção de Serviços de Planeamento e Controlo de Gestão, do Departamento Financeiro do Instituto do Emprego e Formação Profissional, I. P. (IEFP), com a responsabilidade na colaboração do acompanhamento da atividade e controlo da execução física e financeira, a nível nacional, quer para a elaboração de documentos internos de gestão.
-
-De junho de 2001 a outubro de 2010, Chefe de Projeto da equipa de Gestão Financeira do Gabinete de Gestão da Iniciativa Comunitária EQUAL, do Ministério do Trabalho e da Solidariedade Social, em regime de requisição ao IEFP, I. P., com a responsabilidade de garantir a boa execução financeira e a regularidade dos fluxos financeiros, monitorar a execução financeira, elaborar e atualizar as previsões dos pedidos de pagamento à Comissão Europeia, gerir a tesouraria e prestar regularmente informação ao Instituto de Gestão do FSE (IGFSE).
-
-De junho de 2000 até junho 2001, Coordenadora do Núcleo de Serviços de Gestão no Centro de Formação Profissional da Venda Nova do IEFP, em regime de destacamento, com a responsabilidade de assegurar o adequado suporte à atividade do Centro, executando as rotinas administrativas e financeiras.
-
-De janeiro de 1998 a junho de 2000, técnica superior com funções no Núcleo de Apoio ao Controlo Financeiro da Unidade Técnica de Análise da Região de Lisboa e Vale do Tejo do Programa POFPE/PESSOA, do IEFP, com a responsabilidade de controlo dos processos aprovados, seu acompanhamento na vertente financeira.
-
-De abril de 1996 a dezembro de 1997, técnica superior com funções em regime de destacamento no Gabinete de Gestão dos Programas de Iniciativa Comunitária "Emprego" e "Adapt" (GICEA) do IEFP, com a responsabilidade de controlo dos processos aprovados, seu acompanhamento na vertente financeira.
-
-De setembro de 1994 a abril de 1996, técnica superior com funções no Departamento de Gestão Integrada de Programas do IEFP, com a responsabilidade de e elaboração de formulários comunitários de encerramento de contas e respetivos relatórios de execução.
-
-Outras Atividades Relevantes:
-
-Integra diversos grupos de trabalho em representação das Instituições;
-
-Nomeada instrutora de Processos Disciplinares e de Inquérito;
-
-Membro do Conselho de Coordenação da Avaliação (CCA) do Sistema de Avaliação do Desempenho SIADAP do INEM.
-
-Membro da Comissão Paritária do Sistema de Avaliação do Desempenho SIADAP do INEM.
-
-Júri de vários procedimentos concursais.
-
-Elaboração de candidaturas a diferentes prémios/congressos os no sector da saúde.
-
-Coautora de Artigos no sector da saúde.
+[…]
 
 317684459

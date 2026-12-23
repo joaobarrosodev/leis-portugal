@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ b) Em 2017: (euro) 40.500,00 ao qual acresce IVA à taxa legal em vigor;
 
 A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
-30 de julho de 2015. - Pela Ministra de Estado e das Finanças, o Secretário de Estado Adjunto e do Orçamento (no uso de competência delegada pela Ministra de Estado e das Finanças pelo [Despacho n.º 9459/2013](https://diariodarepublica.pt/dr/detalhe/despacho/9459-2013-3095530)), Hélder Manuel Gomes dos Reis. - Pelo Ministro da Economia, o Secretário de Estado das Infraestruturas, Transportes e Comunicações (no uso de competência delegada pelo Ministro da Economia pelo [Despacho n.º 12100/2013](https://diariodarepublica.pt/dr/detalhe/despacho/12100-2013-1899219)), Sérgio Paulo Lopes da Silva Monteiro.
+30 de julho de 2015. - Pela Ministra de Estado e das Finanças, o Secretário de Estado Adjunto e do Orçamento (no uso de competência delegada pela Ministra de Estado e das Finanças pelo [Despacho n.º 9459/2013](https://diariodarepublica.pt/dr/detalhe/despacho/9459-2013-3095530)), [nome]. - Pelo Ministro da Economia, o Secretário de Estado das Infraestruturas, Transportes e Comunicações (no uso de competência delegada pelo Ministro da Economia pelo [Despacho n.º 12100/2013](https://diariodarepublica.pt/dr/detalhe/despacho/12100-2013-1899219)), [nome].
 
 208842596

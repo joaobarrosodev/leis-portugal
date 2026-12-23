@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ Torna público, em cumprimento do disposto no n.º 1 do artigo 118.º do Código
 
 Mais se torna público que as reclamações ou sugestões a que haja lugar devem ser efectuadas por escrito e entregues na Câmara Municipal até ao último dia do prazo do inquérito público, referindo expressamente a indicação "Plano de Pormenor do Pólo de Serviços e Armazéns de Crespos".
 
-Para constar se publica edital que vai ser exposto no edifício da Câmara Municipal e sedes das juntas de freguesia e mandado publicar nos jornais Terras de Basto e Jornal de Notícias.
+Para constar se publica edital que vai ser exposto no edifício da Câmara Municipal e sedes das juntas de freguesia e mandado publicar nos jornais Terras de [nome].
 
 17 de Agosto de 2001. - O Presidente da Câmara, Albertino Teixeira da Mota e Silva.

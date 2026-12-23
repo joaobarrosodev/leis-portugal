@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ validation:
 
 A zona especial de protecção definida integra a zona envolvente a oeste, sudoeste, sul e sudeste, que constituem os eixos perspécticos mais determinantes do conjunto da Casa Museu Egas Moniz e respectiva propriedade em que se integra.
 
-Este imóvel, de finais do século xviii, foi reconstruído em 1915 no local da casa dos seus antepassados por iniciativa do Professor Egas Moniz, que aí nasceu, segundo projecto do arquitecto Ernesto Korrodi, sendo a direcção de obras do padre António Maria de Pinho e a decoração de Álvaro Miranda.
+Este imóvel, de finais do século xviii, foi reconstruído em 1915 no local da casa dos seus antepassados por iniciativa do Professor Egas Moniz, que aí nasceu, segundo projecto do arquitecto [nome], sendo a direcção de obras do padre [nome] e a decoração de [nome].
 
 O edifício, que apresenta uma estrutura arquitectónica de características ecléticas, o que se estende ao interior, com referências à Arte Nova, foi concebido de acordo com a tradição portuguesa do «bom gosto», sintetizando um programa que, englobando alguns elementos dos edifícios que Korrodi usualmente projectava para a cidade, se relaciona com a procura de um tipo de habitação regional.
 
-Numa das fachadas, destaca-se um painel de azulejos de Jorge Colaço, alusivo ao primitivo nome do imóvel.
+Numa das fachadas, destaca-se um painel de azulejos de [nome], alusivo ao primitivo nome do imóvel.
 
 A Casa Museu Egas Moniz, que foi aberta ao público em 1968, incorpora uma riquíssima colecção de pintura (da pintura flamenga barroca à pintura naturalista portuguesa), de cerâmica (da Companhia das Índias à Vista Alegre até à cerâmica oriental), de mobiliário, pratas, etc., para além de todo o espólio pessoal de Egas Moniz.
 

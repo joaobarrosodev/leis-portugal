@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ Onde se lê:
 
 "... A esta reclassificação corresponde o mesmo escalão e índice remuneratório, relevando para efeitos de progressão na nova carreira o tempo de serviço no escalão de origem;
 
-Maria Carolina Martins Viana Monteiro, com categoria de Auxiliar Administrativa, para a categoria de Assistente Administrativa, escalão 1, índice 199 vencimento de 663,88 (euro), com efeitos à data do despacho de 2008/12/30."
+[nome], com categoria de Auxiliar Administrativa, para a categoria de Assistente Administrativa, escalão 1, índice 199 vencimento de 663,88 (euro), com efeitos à data do despacho de 2008/12/30."
 
 deverá ler-se:
 
 "...A esta reclassificação corresponde o mesmo escalão e índice remuneratório, relevando para efeitos de progressão na nova carreira o tempo de serviço no escalão de origem.
 
-Torna-se, ainda, público que a Sr.ª Presidente da Câmara procedeu à reclassificação profissional nos termos da alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708), de 09/09, da funcionária Maria Carolina Martins Viana Monteiro, com categoria de Auxiliar Administrativa, para a categoria de Assistente Administrativa, escalão 1, índice 199 vencimento de 663,88 (euro), com efeitos à data do despacho de 2008/12/30."
+Torna-se, ainda, público que a Sr.ª Presidente da Câmara procedeu à reclassificação profissional nos termos da alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708), de 09/09, da funcionária [nome], com categoria de Auxiliar Administrativa, para a categoria de Assistente Administrativa, escalão 1, índice 199 vencimento de 663,88 (euro), com efeitos à data do despacho de 2008/12/30."
 
-4 de Fevereiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+4 de Fevereiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 301345575

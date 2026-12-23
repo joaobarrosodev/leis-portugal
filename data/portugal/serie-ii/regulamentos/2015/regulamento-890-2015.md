@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72953616:por
 title: Regulamento n.º 890/2015
 short_title: null
-summary: Publicação de Regulamento Municipal do "Programa Macedo Cuidar"
+summary: Publicação de Regulamento Municipal do "Programa [nome]"
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 890/2015
 
-Manuel Duarte Fernandes Moreno, presidente da câmara municipal de Macedo de Cavaleiros, para os efeitos do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), torna público que a câmara municipal, na sua reunião ordinária realizada no dia 16 de novembro de 2015, ao abrigo da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e a assembleia municipal, na sua sessão ordinária realizada no dia 27 de outubro de 2015, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois de submetido a consulta pública, com respetiva publicação do [Aviso n.º 11230/2015](https://diariodarepublica.pt/dr/detalhe/aviso/11230-2015-70433321), no Diário da República, 2.ª série, N.º 193, de 02 de outubro, aprovaram o Regulamento Municipal do "Programa Macedo Cuidar".
+Manuel Duarte Fernandes Moreno, presidente da câmara municipal de Macedo de Cavaleiros, para os efeitos do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), torna público que a câmara municipal, na sua reunião ordinária realizada no dia 16 de novembro de 2015, ao abrigo da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e a assembleia municipal, na sua sessão ordinária realizada no dia 27 de outubro de 2015, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois de submetido a consulta pública, com respetiva publicação do [Aviso n.º 11230/2015](https://diariodarepublica.pt/dr/detalhe/aviso/11230-2015-70433321), no Diário da República, 2.ª série, N.º 193, de 02 de outubro, aprovaram o Regulamento Municipal do "Programa [nome]".
 
 Mais se torna público que pode ser consultado na página institucional da câmara municipal, em www.cm-macedodecavaleiros.pt.
 
@@ -116,9 +118,9 @@ Preâmbulo
 
 Aos municípios, no âmbito das atribuições que lhe estão cometidas, designadamente nos domínios da saúde, ação social e habitação, cabe-lhes contribuir para que os munícipes possam envelhecer com dignidade.
 
-A Câmara Municipal de Macedo de Cavaleiros, através do programa "Macedo Cuidar", aqui regulamentado, pretende promover as medidas que visem e viabilizem a melhoria da qualidade de vida das pessoas, através do apoio no acesso aos medicamentos, ao transporte para tratamento médico, à água potável e saneamento, à melhoria da comodidade das habitações, aos eventos culturais e às infraestruturas desportivas.
+A Câmara Municipal de Macedo de Cavaleiros, através do programa "[nome]", aqui regulamentado, pretende promover as medidas que visem e viabilizem a melhoria da qualidade de vida das pessoas, através do apoio no acesso aos medicamentos, ao transporte para tratamento médico, à água potável e saneamento, à melhoria da comodidade das habitações, aos eventos culturais e às infraestruturas desportivas.
 
-Pretendemos, através deste programa, apoiar os mais de 4000 mil munícipes com idade igual ou superior a 65 anos, através do acesso ao Cartão Municipal do Idoso, denominado "Macedo Cuidar" e, deliberadamente, apoiaremos ainda mais aqueles que reúnam as condições de elegibilidade para poderem beneficiar do cartão "Macedo Cuidar +", os mais vulneráveis e necessitados, dentro deste grupo etário.
+Pretendemos, através deste programa, apoiar os mais de 4000 mil munícipes com idade igual ou superior a 65 anos, através do acesso ao Cartão Municipal do Idoso, denominado "[nome]" e, deliberadamente, apoiaremos ainda mais aqueles que reúnam as condições de elegibilidade para poderem beneficiar do cartão "[nome] +", os mais vulneráveis e necessitados, dentro deste grupo etário.
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -140,7 +142,7 @@ O presente Regulamento Municipal aplica-se em toda a área do município de Mace
 
 ###### Artigo 3.º — (Objeto)
 
-O presente Regulamento Municipal regula o Programa Municipal denominado "Macedo Cuidar", o qual visa apoiar pessoas em situação de vulnerabilidade, regulando as condições de adesão, atribuição e utilização do Cartão Municipal do Idoso, assim como as normas gerais de funcionamento da Oficina Móvel de Reparações Municipal e de acesso à mesma.
+O presente Regulamento Municipal regula o Programa Municipal denominado "[nome]", o qual visa apoiar pessoas em situação de vulnerabilidade, regulando as condições de adesão, atribuição e utilização do Cartão Municipal do Idoso, assim como as normas gerais de funcionamento da Oficina Móvel de Reparações Municipal e de acesso à mesma.
 
 ###### Artigo 4.º — (Serviço municipal responsável)
 
@@ -166,17 +168,17 @@ O Cartão Municipal do Idoso tem por objetivo facultar à população mais desfa
 
 ###### Artigo 7.º — (Modalidades do Cartão Municipal do Idoso)
 
-O Cartão Municipal do Idoso será emitido em duas modalidades, em função dos rendimentos dos seus titulares, designando-se por cartão "Macedo Cuidar" e por cartão "Macedo Cuidar +".
+O Cartão Municipal do Idoso será emitido em duas modalidades, em função dos rendimentos dos seus titulares, designando-se por cartão "[nome]" e por cartão "[nome] +".
 
 ###### Artigo 8.º — (Condições de elegibilidade)
 
-1 - Podem ser beneficiários do Cartão Municipal do Idoso, na modalidade "Macedo Cuidar", os cidadãos que satisfaçam os seguintes requisitos:
+1 - Podem ser beneficiários do Cartão Municipal do Idoso, na modalidade "[nome]", os cidadãos que satisfaçam os seguintes requisitos:
 
 a) Tenham idade igual ou superior a 65 anos;
 
 b) Tenham residência permanente e estejam recenseados na área do município de Macedo de Cavaleiros.
 
-2 - Podem ser beneficiários do Cartão Municipal do Idoso, na modalidade "Macedo Cuidar +", os cidadãos que, para além dos requisitos anteriores, preencham, cumulativamente, os seguintes requisitos:
+2 - Podem ser beneficiários do Cartão Municipal do Idoso, na modalidade "[nome] +", os cidadãos que, para além dos requisitos anteriores, preencham, cumulativamente, os seguintes requisitos:
 
 a) O rendimento médio do agregado familiar, proveniente de remunerações, pensões, subsídios, subvenções que, na sua totalidade, não ultrapasse metade do valor igual ao Indexante dos Apoios Sociais (IAS) em vigor para o ano a que respeita o Cartão Municipal do Idoso;
 
@@ -204,7 +206,7 @@ f) Fotocópia do comprovativo de pensões, subsídios ou subvenções de que é 
 
 g) Outros documentos que venham a ser considerados necessários à correta instrução do processo de atribuição do Cartão Municipal do Idoso.
 
-2 - O pedido/requerimento do Cartão Municipal do Idoso, na modalidade de "Macedo Cuidar", apenas, é instruído com os documentos referidos nas alíneas a) a d) do número anterior.
+2 - O pedido/requerimento do Cartão Municipal do Idoso, na modalidade de "[nome]", apenas, é instruído com os documentos referidos nas alíneas a) a d) do número anterior.
 
 ###### Artigo 10.º — (Competência para atribuição)
 
@@ -216,7 +218,7 @@ O Cartão Municipal do Idoso é propriedade da Câmara Municipal de Macedo de Ca
 
 ###### Artigo 12.º — (Benefícios dos utilizadores)
 
-1 - O Cartão Municipal do Idoso, na modalidade "Macedo Cuidar", concede os seguintes benefícios:
+1 - O Cartão Municipal do Idoso, na modalidade "[nome]", concede os seguintes benefícios:
 
 a) Redução de 20 % nas entradas em eventos organizados exclusivamente pela Câmara Municipal de Macedo de Cavaleiros, ou outros, sujeitos a confirmação/decisão por parte dos serviços;
 
@@ -226,7 +228,7 @@ c) Acesso gratuito a iniciativas e programas para a terceira idade promovidos pe
 
 d) Descontos nas compras efetuadas em estabelecimentos comerciais aderentes a esta iniciativa e nos termos contratualizados.
 
-2 - O Cartão Municipal do Idoso, na modalidade "Macedo Cuidar +", concede os seguintes benefícios:
+2 - O Cartão Municipal do Idoso, na modalidade "[nome] +", concede os seguintes benefícios:
 
 a) Redução de 90 % nos eventos organizados exclusivamente pela Câmara Municipal de Macedo de Cavaleiros;
 
@@ -308,7 +310,7 @@ Os serviços requisitados no âmbito da Oficina Móvel de Reparações Municipal
 
 ###### Artigo 22.º — (Beneficiários)
 
-São beneficiários da Oficina Móvel de Reparações Municipal, apenas, os titulares do Cartão Municipal do Idoso, na modalidade de "Macedo Cuidar +".
+São beneficiários da Oficina Móvel de Reparações Municipal, apenas, os titulares do Cartão Municipal do Idoso, na modalidade de "[nome] +".
 
 ###### Artigo 23.º — (Serviços prestados no âmbito da Oficina Móvel de Reparações Municipal)
 

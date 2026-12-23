@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +108,15 @@ O Conselho Diretivo delibera, ao abrigo do disposto no artigo 3.º do [Decreto-L
 
 3 - São abrangidos pela cessação das respetivas comissões de serviço:
 
-a) Mestre Helena Maria Seiça Alexandre, Diretora de Serviços da Unidade de Investigação, Formação e Desenvolvimento, cargo de direção intermédia de 1.º grau;
+a) Mestre [nome], Diretora de Serviços da Unidade de Investigação, Formação e Desenvolvimento, cargo de direção intermédia de 1.º grau;
 
-b) Mestre Ana Beatriz Martinho Costa Martins, Chefe de Divisão do Gabinete de Investigação e Desenvolvimento, cargo de direção intermédia de 2.º grau;
+b) Mestre [nome], Chefe de Divisão do Gabinete de Investigação e Desenvolvimento, cargo de direção intermédia de 2.º grau;
 
-c) Licenciada Eduarda Maria Pereira Gonçalves Correia Saraiva, Chefe de Divisão da Unidade de Coordenação e Gestão de Parcerias, cargo de direção intermédia de 2.º grau;
+c) Licenciada [nome], Chefe de Divisão da Unidade de Coordenação e Gestão de Parcerias, cargo de direção intermédia de 2.º grau;
 
-d) Licenciada Carla Sofia Dias Barata da Silva Duarte, Chefe de Divisão da Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira, cargo de direção intermédia de 2.º grau;
+d) Licenciada [nome], Chefe de Divisão da Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira, cargo de direção intermédia de 2.º grau;
 
-e) Licenciada Maria Fernanda Bernardo de Sousa Bugio, Chefe de Divisão do Gabinete de Apoio Técnico, cargo de direção intermédia de 2.º grau.
+e) Licenciada [nome], Chefe de Divisão do Gabinete de Apoio Técnico, cargo de direção intermédia de 2.º grau.
 
 26 de maio de 2026. - A Presidente, Sónia Esperto.
 

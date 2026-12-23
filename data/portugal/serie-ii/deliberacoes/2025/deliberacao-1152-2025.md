@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Andreia Sofia Vieira Cravo, IFE de MGF na USF AlfaBeja, acumulando funções em empresa de Medicina Desportiva.
+[nome], IFE de MGF na USF AlfaBeja, acumulando funções em empresa de Medicina Desportiva.
 
-Eunice Maria Costa Pereira Santos, Enfermeira Gestora no Departamento Saúde Familiar e Comunitária, acumulando funções no Instituo Politécnico de Beja.
+[nome], Enfermeira Gestora no Departamento Saúde Familiar e Comunitária, acumulando funções no Instituo Politécnico de Beja.
 
-Fátima Maria Pereira Conceição Cano, Enfermeira no serviço de Cirurgia, acumulando funções na Escola Superior de Enfermagem S. João de Deus.
+[nome], Enfermeira no serviço de Cirurgia, acumulando funções na Escola Superior de Enfermagem S. João de Deus.
 
-Ana Paula Mira Justo do Côrro Safara,Enfermeira especialista em Enfermagem Comunitária na UCC de Serpa, acumulando funções na Santa Casa da Misericórdia de Serpa - Hospital de S. Paulo.
+[nome],Enfermeira especialista em Enfermagem Comunitária na UCC de Serpa, acumulando funções na Santa Casa da Misericórdia de Serpa - Hospital de S. Paulo.
 
-Alexandra Lurdes Lemos Lopes Rodrigues, técnica superior áreas diag. terap. no serviço de Imagiologia, acumulando funções no Centro de Imagiologia Baixo Alentejo.
+[nome], técnica superior áreas diag. terap. no serviço de Imagiologia, acumulando funções no Centro de Imagiologia Baixo Alentejo.
 
-Maria José Mestre Cardador, técnica superior áreas diag. terap. no serviço de Imagiologia, acumulando funções no Centro de Imagiologia Baixo Alentejo.
+[nome], técnica superior áreas diag. terap. no serviço de Imagiologia, acumulando funções no Centro de Imagiologia Baixo Alentejo.
 
-Diana Carolina Rodrigues Gomes Lascas, médica na UCSP de Serpa acumulando funções no Centro de Medicina Física e Recuperação de Moura.
+[nome], médica na UCSP de Serpa acumulando funções no Centro de Medicina Física e Recuperação de Moura.
 
-Tetiana Mykhailyshyn, médica interna MGF na USF AlfaBeja, acumulando funções no Hospital de Faro.
+[nome], médica interna MGF na USF AlfaBeja, acumulando funções no Hospital de Faro.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

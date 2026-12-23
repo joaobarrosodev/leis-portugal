@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Deliberação n.º 1233/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a celebração de contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), conjugado com o n.º 1 do artigo 18.º-A, aditado ao citado [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), com efeitos a 15 de Abril de 2000, com os seguintes auxiliares de acção médica:
 
-Fernanda Maria Pinto Cruz Ribeiro.
+[nome].
 
-José Teixeira.
+[nome].
 
-Maria Glória Gonçalves Pinheiro.
+[nome].
 
-Maria Laura Alves Pereira.
+[nome].
 
-Maria Manuela Ribeiro Nunes Barbosa.
+[nome].
 
 (Não carecem de visto nem anotação do Tribunal de Contas.)
 

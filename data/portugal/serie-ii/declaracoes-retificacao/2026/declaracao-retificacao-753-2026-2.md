@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 165, suplemento, de 26 de agosto de 2026, retifica-se a [Deliberação (extrato) n.º 959/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/959-2026-1162354475), e, assim, onde se lê:
 
-«[...] Procuradora da República Sandra Isabel da Guia da Costa como Diretora do DIAP da Comarca de Leiria
+«[...] Procuradora da República [nome] como Diretora do DIAP da Comarca de Leiria
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Ludmila Catarina Brites Monteiro Marques como Diretora do DIAP da Comarca de Leiria.
+«[...] Procuradora da República [nome] como Diretora do DIAP da Comarca de Leiria.
 
 [...]»
 

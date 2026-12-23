@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 875/2001 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 28 de Março de 2001:
 
-Dr.ª Graça Maria Amaral Nogueira Veloso Esteves Simões, reconduzida no cargo de directora de serviço de radiologia, com efeitos a 3 de Maio de 2000.
+Dr.ª [nome], reconduzida no cargo de directora de serviço de radiologia, com efeitos a 3 de Maio de 2000.
 
-Dr. Manuel Armando Ferreira Dias dos Santos, reconduzido no cargo de director do serviço de oftalmologia, com efeitos a 3 de Maio de 2000.
+Dr. [nome], reconduzido no cargo de director do serviço de oftalmologia, com efeitos a 3 de Maio de 2000.
 
-Dr.ª Maria de Fátima Domingues Azeredo Cabral, reconduzida no cargo de directora do serviço de dermatologia, com efeitos a 8 de Fevereiro de 2001.
+Dr.ª [nome], reconduzida no cargo de directora do serviço de dermatologia, com efeitos a 8 de Fevereiro de 2001.
 
 4 de Abril de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

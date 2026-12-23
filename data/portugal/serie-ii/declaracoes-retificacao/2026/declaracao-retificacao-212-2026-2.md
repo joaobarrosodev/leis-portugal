@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicada com inexatidão no Diário da República, 2.ª série, n.º 46, de 6 de março de 2026, a [Deliberação n.º 240/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/240-2026-1068097006), de 6 de março, procede-se à respetiva retificação:
 
-Onde se lê «mestre Aquilino Paulo da Silva Antunes» deve ler-se «Doutor Aquilino Paulo da Silva Antunes».
+Onde se lê «mestre [nome]» deve ler-se «Doutor [nome]».
 
 9 de março de 2026. - O Presidente do Conselho Diretivo, André Trindade.
 

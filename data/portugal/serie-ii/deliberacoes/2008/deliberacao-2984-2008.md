@@ -4,7 +4,7 @@ id: pt:dre:1490380:por
 title: Deliberação n.º 2984/2008
 short_title: null
 summary: Autorização da licença sem vencimento de longa duração, com início a 1 de Agosto de 2008, do auxiliar de acção médica
-  Vítor Manuel Carrajola de Matos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 2984/2008
 
-Por despacho de 29 de Maio de 2008, do Sr. Director Coordenador da Área de Recursos Humanos da ACSS: Victor Manuel Carrajola de Matos, Auxiliar de Acção Médica do quadro residual do ex-Hospital de Santa Luzia de Elvas, autorizada Licença Sem Vencimento de longa duração, artigo73-A do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeito a partir de 1 de Agosto de 2008. (Não carece de fiscalização prévia do TC.)
+Por despacho de 29 de Maio de 2008, do Sr. Director Coordenador da Área de Recursos Humanos da ACSS: [nome], Auxiliar de Acção Médica do quadro residual do ex-Hospital de Santa Luzia de Elvas, autorizada Licença Sem Vencimento de longa duração, artigo73-A do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeito a partir de 1 de Agosto de 2008. (Não carece de fiscalização prévia do TC.)
 
 16 de Junho de 2008. - A Vogal Executiva do Conselho de Administração, Rosa Maria Paço Salgueira.

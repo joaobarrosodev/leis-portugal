@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,24 +87,24 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14Abr09, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 03026602 Ricardo Jorge Lopes Cardoso - EPI;
+ASP RC NIM [número] [nome] - EPI;
 
-ASP RC NIM 04755102 Armindo Barbosa Fernandes Caridade - EPI;
+ASP RC NIM [número] [nome] - EPI;
 
-ASP RC NIM 05891101 Carla Alexandra Trindade do Nascimento - EPA;
+ASP RC NIM [número] [nome] - EPA;
 
-ASP RC NIM 12844201 José Luís Correia Fonseca - CTCmds;
+ASP RC NIM [número] [nome] - CTCmds;
 
-ASP RC NIM 07271098 Vera Lúcia Alves da Mata - RG 3;
+ASP RC NIM [número] [nome] - RG 3;
 
-ASP RC NIM 10802300 Henrique Aires Leal - EPC;
+ASP RC NIM [número] [nome] - EPC;
 
-ASP RC NIM 15898401 Diogo Filipe Colaço Luís - EPE;
+ASP RC NIM [número] [nome] - EPE;
 
-ASP RC NIM 11937400 Joaquim Manuel Sousa Pinheiro - EPE;
+ASP RC NIM [número] [nome] - EPE;
 
-ASP RC NIM 05463598 João Paulo Reis da Costa - UnAp/BrigInt.
+ASP RC NIM [número] [nome] - UnAp/BrigInt.
 
-18 de Maio de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+18 de Maio de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 202110587

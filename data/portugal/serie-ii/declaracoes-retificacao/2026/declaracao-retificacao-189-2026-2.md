@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 3744/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/3744-2026-1054966440), no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2026, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com vários trabalhadores nas categorias de professor auxiliar e professor associado no Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa, retifica-se que onde se lê:
 
-«Doutora Rita Maria Pottier de Lima e Amorim, na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.»
+«Doutora [nome], na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.»
 
 deve ler-se:
 
-«Doutora Rita Maria Pottier de Lima e Amorim, na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.»
+«Doutora [nome], na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.»
 
 O presente despacho produz efeitos à data da sua assinatura.
 

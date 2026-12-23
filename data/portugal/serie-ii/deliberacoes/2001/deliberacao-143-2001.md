@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,60 +92,60 @@ Deliberação n.º 143/2001. - Por deliberação do plenário da Academia Nacion
 
 Directores da Biblioteca:
 
-Prof. Arquitecto Augusto Pereira Brandão.
+Prof. [nome].
 
-Investigador João Loureiro de Figueiredo.
+Investigador [nome].
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Doutora Natália Correia Guedes.
+Doutora [nome].
 
-Doutor Fernando Guedes.
+Doutor [nome].
 
 Conservadores do património artístico:
 
-Prof. Arquitecto Augusto Pereira Brandão.
+Prof. [nome].
 
-Prof. Doutor Pedro Dias.
+Prof. [nome].
 
-Prof. Pintor Luís Filipe de Abreu.
+Prof. [nome].
 
-Prof. Escultor Lagoa Henriques.
+Prof. [nome].
 
 Directores do Centro de Informação e Arquivo:
 
-Doutora Natália Correia Guedes.
+Doutora [nome].
 
-Prof. Doutor Pedro Dias.
+Prof. [nome].
 
 Director do registo bibliográfico:
 
-Investigador João Loureiro de Figueiredo.
+Investigador [nome].
 
 Comissão directiva dos trabalhos do inventário artístico de Portugal:
 
-Prof. Arquitecto Augusto Pereira Brandão.
+Prof. [nome].
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Prof. Pintor João Conceição Ferreira.
+Prof. [nome].
 
-Pintor António Inverno.
+[nome].
 
 Delegados da comissão administrativa dos prémios:
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Investigador João Loureiro de Figueiredo.
+Investigador [nome].
 
 Comissão directiva do Boletim/Revista e outras publicações:
 
-Director - Prof. Arquitecto Augusto Pereira Brandão.
+Director - Prof. [nome].
 
-Secretário de redacção - Investigador António Valdemar.
+Secretário de redacção - Investigador [nome].
 
-Vogal - Doutor Fernando Guedes.
+Vogal - Doutor [nome].
 
-Vogal - Prof. Pintor Conceição Ferreira.
+Vogal - Prof. [nome].
 
 17 de Janeiro de 2001. - O Presidente, Augusto Pereira Brandão.

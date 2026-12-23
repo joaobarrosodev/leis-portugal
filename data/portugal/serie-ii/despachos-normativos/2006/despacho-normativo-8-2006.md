@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Homologo, nos termos do disposto na alínea a) do n.º 2 do artigo 7.º da [Lei 
 
 ###### Artigo 1.º — Designação
 
-A Escola Superior de Enfermagem do Porto, adiante designada por ESEP, é uma instituição pública, não integrada, de ensino superior politécnico, resultante da fusão das Escolas Superiores de Enfermagem de D. Ana Guedes, Cidade do Porto e de São João, todas com sede no Porto, por aplicação do [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), de 21 de Julho.
+A Escola Superior de Enfermagem do Porto, adiante designada por ESEP, é uma instituição pública, não integrada, de ensino superior politécnico, resultante da fusão das Escolas Superiores de Enfermagem de [nome], Cidade do Porto e de São João, todas com sede no Porto, por aplicação do [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), de 21 de Julho.
 
 ###### Artigo 2.º — Natureza jurídica
 
@@ -878,7 +880,7 @@ Nos 90 dias seguintes após a sua constituição, os órgãos de gestão devem e
 
 ###### Artigo 52.º — Sucessão em bens, direitos e obrigações
 
-Os bens, direitos e obrigações das ex-Escolas Superiores de Enfermagem de D. Ana Guedes, Cidade do Porto e de São João transmitem-se, independentemente de quaisquer formalidades, para a ESEP.
+Os bens, direitos e obrigações das ex-Escolas Superiores de Enfermagem de [nome], Cidade do Porto e de São João transmitem-se, independentemente de quaisquer formalidades, para a ESEP.
 
 ###### Artigo 53.º — Cursos em funcionamento
 
@@ -894,7 +896,7 @@ Até à entrada em vigor do novo plano de estudos da ESEP, funcionam três curso
 
 2 - O quadro de pessoal docente e não docente da ESEP é aprovado nos termos da legislação em vigor, sob proposta do conselho directivo da ESEP.
 
-3 - Os quadros de pessoal das ex-Escolas Superiores de Enfermagem de D. Ana Guedes, Cidade do Porto e de São João mantêm-se em vigor até à publicação do quadro de pessoal da ESEP.
+3 - Os quadros de pessoal das ex-Escolas Superiores de Enfermagem de [nome], Cidade do Porto e de São João mantêm-se em vigor até à publicação do quadro de pessoal da ESEP.
 
 ###### Artigo 55.º — Transição de pessoal
 
@@ -950,7 +952,7 @@ As posições assumidas pelas ex-Escolas nos contratos celebrados com pessoal qu
 
 ###### Artigo 64.º — Referências legais
 
-As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de D. Ana Guedes, Cidade do Porto e de São João entendem-se feitas à ESEP.
+As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de [nome], Cidade do Porto e de São João entendem-se feitas à ESEP.
 
 ###### Artigo 65.º — Entrada em vigor
 

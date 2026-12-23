@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Regulamento do Arquivo Municipal de Mogadouro
 
-João Henriques, Dr., na qualidade de Vice-Presidente da Câmara Municipal de Mogadouro:
+[nome], Dr., na qualidade de Vice-Presidente da Câmara Municipal de Mogadouro:
 
 Torna público que, nos termos do artigo 241.º da constituição da república portuguesa, do preceituado na alínea a) do n.º 2 do artigo 53.º, na línea a) do n.º 6 do artigo 64.º e no uso das competências que lhe são atribuídas pela alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de Janeiro, sob proposta da Câmara Municipal de 10 de Abril de 2007 e cumpridas as formalidades legais do artigo 118.º do Código do Procedimento Administrativo, a Assembleia Municipal de Mogadouro em sessão extraordinária realizada no dia 14 de Maio de 2007, aprovou por maioria o Regulamento do Arquivo Municipal de Mogadouro, o qual se publica em anexo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -671,9 +673,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral e mandatário do SINTAP.
+[nome], na qualidade de Secretário-Geral e mandatário do SINTAP.
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP.
 
 1.ª Revisão aprovada em reunião extraordinária do Executivo Municipal de 26 de Julho de 2018
 

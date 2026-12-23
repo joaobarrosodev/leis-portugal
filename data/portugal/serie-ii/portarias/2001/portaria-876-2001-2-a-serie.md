@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 876/2001 (2.ª série)
 
-Portaria n.º 876/2001 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 279.º, n.º 2, do Código de Justiça Militar, reconduzir o juiz conselheiro Dr. Alfredo Rui Francisco do Carmo Gonçalves Pereira no cargo de juiz relator do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 26 de Abril de 1989, publicada no Diário da República, 2.ª série, n.º 125, de 1 de Junho de 1989, e reconduzido por portaria de 18 de Abril de 1995, publicada no Diário da República, 2.ª série, n.º 102, de 3 de Junho de 1995.
+Portaria n.º 876/2001 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 279.º, n.º 2, do Código de Justiça Militar, reconduzir o juiz conselheiro Dr. [nome] no cargo de juiz relator do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 26 de Abril de 1989, publicada no Diário da República, 2.ª série, n.º 125, de 1 de Junho de 1989, e reconduzido por portaria de 18 de Abril de 1995, publicada no Diário da República, 2.ª série, n.º 102, de 3 de Junho de 1995.
 
 A presente portaria produz efeitos a partir de 8 de Junho de 2001.
 

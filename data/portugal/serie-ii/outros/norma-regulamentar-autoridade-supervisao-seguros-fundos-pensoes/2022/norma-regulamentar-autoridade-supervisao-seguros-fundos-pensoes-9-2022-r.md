@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3000,7 +3002,7 @@ Inclui os diferentes tipos de gastos de comunicação, nomeadamente, selos posta
 
 Inclui todos os gastos inerentes às deslocações no país ou ao estrangeiro.
 
-Inclui, nomeadamente, os gastos com o transporte de pessoal, alojamento e alimentação fora do local de trabalho e seguros de viagem. Se tais gastos forem suportados através de ajudas de custo, são incluídos na conta 68 004 ou na conta 68 011 2.
+Inclui, nomeadamente, os gastos com o transporte de pessoal, alojamento e alimentação fora do local de trabalho e seguros de viagem. Se tais gastos forem suportados através de ajudas de custo, são incluídos na conta 68 004 ou na conta [número].
 
 68 111 0 No país
 
@@ -3218,7 +3220,7 @@ Nesta conta registam-se as comissões e outros gastos decorrentes da utilizaçã
 
 68 62 Por serviços bancários
 
-68 620 Guarda de valores
+[número] Guarda de valores
 
 68 621 Cobrança de valores
 
@@ -4408,7 +4410,7 @@ Moedas em que são expressos os compromissos e os investimentos das empresas de 
 
 02 - Coroas Dinamarquesas
 
-03 - Libras Esterlinas
+03 - [nome]
 
 04 - Dólares Americanos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ Requisitos mínimos:
 
 Rede de baixa latência e alto débito (interconnect):
 
-Bibliotecas open source de MPI e Shared Memory
+Bibliotecas open source de [nome]
 
 Latência máxima de 0,7 microssegundo por adaptador. Referência infiniband FDR(3)
 
@@ -239,7 +241,7 @@ Requisitos mínimos:
 
 Compute nodes:
 
-Microprocessadores com performance pass mark Average CPU Mark superior a 24.000.
+Microprocessadores com performance pass mark [nome] superior a 24.000.
 
 Capacidade mínima, no seu conjunto, de 1,3 milhões de core.horas a cada 6 meses.
 
@@ -263,7 +265,7 @@ Requisitos mínimos:
 
 Compute nodes (servidores reais):
 
-Microprocessadores com performance Pass mark Average CPU Mark superior a 24.000.
+Microprocessadores com performance Pass mark [nome] superior a 24.000.
 
 Pelo menos 256 GB de RAM em cada microprocessador.
 
@@ -279,7 +281,7 @@ CO - Centro Operacional
 
 FLOP - FLoating point Operations per second
 
-Gbps - Giga bits por segundo
+Gbps - [nome] bits por segundo
 
 HTC - High Throughput Computing
 
@@ -287,7 +289,7 @@ HTP - High Performance Computing
 
 MPI - Message Passing Interface
 
-Prefixo Giga (G) =10^9
+[nome] (G) =10^9
 
 Prefixo Peta (P) =10^15
 

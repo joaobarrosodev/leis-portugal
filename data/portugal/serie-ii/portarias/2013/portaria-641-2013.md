@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2677142:por
 title: Portaria n.º 641/2013
 short_title: null
-summary: Promoção ao posto de COR do TCOR TABST 040455-B, Artur Agostinho Ferrão de Figueiredo
+summary: Promoção ao posto de COR do TCOR TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TABST
 
 Coronel:
 
-TCOR TABSTQ 040455 B, Artur Agostinho Ferrão de Figueiredo, DMSA.
+TCOR TABSTQ [número] B, [nome], DMSA.
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST 040452-H, Henrique Manuel Oliveira Ferreira, ocorrida em 10 de agosto de 2013.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST [número], [nome], ocorrida em 10 de agosto de 2013.
 
 Conta a antiguidade desde 10 de agosto de 2013.
 

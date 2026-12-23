@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203261017:por
 title: Despacho (extrato) n.º 13063/2022
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Cláudia Sofia Barata Valente
+summary: Nomeação em regime de substituição da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 13063/2022
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.06.2022, foi autorizada a nomeação em regime de substituição enquanto decorre o procedimento tendente à seleção do novo titular do cargo em causa, com efeitos a partir de 02 de junho de 2022, nos termos do disposto nos n.os 1 a 3 do artigo 27.º do diploma anteriormente referido, com a Licenciada Cláudia Sofia Barata Valente, como Diretora de Serviços, Dirigente de nível intermédio de grau 1, para a Escola Superior de Educação de Lisboa, unidade orgânica deste Instituto.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.06.2022, foi autorizada a nomeação em regime de substituição enquanto decorre o procedimento tendente à seleção do novo titular do cargo em causa, com efeitos a partir de 02 de junho de 2022, nos termos do disposto nos n.os 1 a 3 do artigo 27.º do diploma anteriormente referido, com a Licenciada [nome], como Diretora de Serviços, Dirigente de nível intermédio de grau 1, para a Escola Superior de Educação de Lisboa, unidade orgânica deste Instituto.
 
 26.09.2022. - O Vice-Presidente do IPL, António da Cruz Belo.
 

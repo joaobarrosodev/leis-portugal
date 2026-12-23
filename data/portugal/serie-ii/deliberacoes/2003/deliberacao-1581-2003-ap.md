@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1581/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 20 de Outubro de 2003:
 
-Dr.ª Fernanda Maria Guerra Cabral Neves, assistente de dermatologia do quadro de pessoal deste Centro Hospitalar - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduada da carreira médica hospitalar, por obtenção do grau de consultor, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a 6 de Abril de 2003, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
+Dr.ª [nome], assistente de dermatologia do quadro de pessoal deste Centro Hospitalar - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduada da carreira médica hospitalar, por obtenção do grau de consultor, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a 6 de Abril de 2003, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
 
 24 de Outubro de 2003. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

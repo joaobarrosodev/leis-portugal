@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 3342/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-José Filipe Runa Calisto ... Auxiliar de acção médica ... 23-6-200511-8-2005 ... 5-7-2005
+[nome] ... Auxiliar de acção médica ... 23-6-200511-8-2005 ... 5-7-2005
 
-José Miguel Mondim Rodrigues ... Auxiliar de acção médica ... 23-6-200511-8-2005 ... 5-7-2005
+[nome] ... Auxiliar de acção médica ... 23-6-200511-8-2005 ... 5-7-2005
 
-Anabela Santos Sanches ... Auxiliar de acção médica ... 15-6-200511-8-2005 ... 6-7-2005
+[nome] ... Auxiliar de acção médica ... 15-6-200511-8-2005 ... 6-7-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

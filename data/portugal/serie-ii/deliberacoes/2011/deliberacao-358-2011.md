@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,29 +89,29 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Nomeados como Coordenadores das Unidades de Cuidados de Saúde Personalizados, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., os seguintes profissionais médicos:
 
-UCSP Aljustrel - Licenciada Maria de Lourdes Martins Dias Maruta Martins
+UCSP Aljustrel - Licenciada [nome]
 
-UCSP Almodôvar - Licenciada Celeste de Fátima Robalo Allen Revez
+UCSP Almodôvar - Licenciada [nome]
 
-UCSP Alvito - Licenciada Maria Antónia Pinto de Sousa Marinho do Rosário Matias
+UCSP Alvito - Licenciada [nome]
 
-UCSP Moura/Barrancos - Licenciada Maria Isabel Engrácio Barreto
+UCSP Moura/Barrancos - Licenciada [nome]
 
-UCSP Beja - Licenciada Edite Maria Spencer Reis
+UCSP Beja - Licenciada [nome]
 
-UCSP Castro Verde - Licenciada Felicidade Olímpia Vaz Ramos Camacho
+UCSP Castro Verde - Licenciada [nome]
 
-UCSP Cuba - Licenciado João José da Silva de Pina Manique
+UCSP Cuba - Licenciado [nome]
 
-UCSP Ferreira do Alentejo - Licenciado Jorge Ângelo Ramos Santos
+UCSP Ferreira do Alentejo - Licenciado [nome]
 
-UCSP Mértola - Licenciado António Manuel Godinho de Oliveira Matos
+UCSP Mértola - Licenciado [nome]
 
-UCSP Ourique - Licenciada Júlia Maria de Sousa Carvalho Gonçalves
+UCSP Ourique - Licenciada [nome]
 
-UCSP Serpa - Licenciado António Alexandrino Ferro Piçarra
+UCSP Serpa - Licenciado [nome]
 
-UCSP Vidigueira - Licenciado António Manuel Pires Cabral
+UCSP Vidigueira - Licenciado [nome]
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

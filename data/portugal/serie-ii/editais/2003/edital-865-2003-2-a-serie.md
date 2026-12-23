@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 865/2003 (2.ª série)
 
-Edital n.º 865/2003 (2.ª série). - O Prof. Doutor Mário António Pinto Vieira de Carvalho, vice-reitor da Universidade Nova de Lisboa, por delegação de competências, faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, para provimento de um lugar de professor catedrático do 2.º grupo, Ciências Funcionais, subgrupo C, Fisiologia, da Faculdade de Ciências Médicas desta Universidade.
+Edital n.º 865/2003 (2.ª série). - O Prof. [nome], vice-reitor da Universidade Nova de Lisboa, por delegação de competências, faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, para provimento de um lugar de professor catedrático do 2.º grupo, Ciências Funcionais, subgrupo C, Fisiologia, da Faculdade de Ciências Médicas desta Universidade.
 
 O presente concurso rege-se pelas disposições constantes dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado por ratificação pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Onde se lê:
 
 «Por deliberação de 06 de Março de 2009 do Conselho de Administração da Unidade Local de Saúde do Norte Alentejano, EPE, foi autorizada a passagem a contrato por tempo indeterminado, [...]
 
-Assistente Administrativo [...] Isabel João Dias Guerreiros Castano - a partir de 21 de Novembro de 2008. [...] Nunes Guedes Magalhães Alves Pimenta - a partir de 13 de Novembro de 2008.[...] Enfermeiro [...] Inês Bernanrdo Nascimento Malato Beliz - a partir de 22 de Novembro de 2008.»
+Assistente Administrativo [...] [nome] - a partir de 21 de Novembro de 2008. [...] [nome] - a partir de 13 de Novembro de 2008.[...] Enfermeiro [...] [nome] - a partir de 22 de Novembro de 2008.»
 
 Deve ler-se:
 
-«Por deliberação de 21 de Outubro de 2008 do Conselho de Administração da Unidade Local de Saúde do Norte Alentejano, EPE, foi autorizada a passagem a contrato por tempo indeterminado, [...] Assistente Administrativo [...] Isabel João Dias Guerreiro Caetano - a partir de 21 de Novembro de 2008. [...] Nuno Guedes Magalhães Alves Pimenta - a partir de 13 de Novembro de 2008. [...] Enfermeiro [...] Inês Bernardo Nascimento Malato Beliz - a partir de 22 de Novembro de 2008.»
+«Por deliberação de 21 de Outubro de 2008 do Conselho de Administração da Unidade Local de Saúde do Norte Alentejano, EPE, foi autorizada a passagem a contrato por tempo indeterminado, [...] Assistente Administrativo [...] [nome] - a partir de 21 de Novembro de 2008. [...] [nome] - a partir de 13 de Novembro de 2008. [...] Enfermeiro [...] [nome] - a partir de 22 de Novembro de 2008.»
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

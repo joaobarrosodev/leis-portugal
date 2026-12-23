@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 145/2023
 
-O Conselho Administrativo do Agrupamento de Escolas Artur Gonçalves, em reunião de 25 de julho de 2022, deliberou por unanimidade, delegar competências previstas na alínea c), do artigo 38.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, de autorizar a realização de despesas e o respetivo pagamento, fiscalizar a cobrança de receitas e verificar a legalidade da gestão financeira bem como a assinatura de todos os contratos, no Presidente do Conselho Administrativo, Carlos Fernando Lopes Ferreira e nas suão s ausências ou impedimentos, estas atribuições são da competência do Vice-Presidente do Conselho Administrativo, Acácio Coelho Neto.
+O Conselho Administrativo do Agrupamento de Escolas [nome], em reunião de 25 de julho de 2022, deliberou por unanimidade, delegar competências previstas na alínea c), do artigo 38.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, de autorizar a realização de despesas e o respetivo pagamento, fiscalizar a cobrança de receitas e verificar a legalidade da gestão financeira bem como a assinatura de todos os contratos, no Presidente do Conselho Administrativo, Carlos Fernando Lopes Ferreira e nas suão s ausências ou impedimentos, estas atribuições são da competência do Vice-Presidente do Conselho Administrativo, Acácio Coelho Neto.
 
 A presente delegação de competências é efetuada nos termos do disposto no n.º 4, do artigo 44.º, do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro na sua versão atual.
 
@@ -102,7 +104,7 @@ O órgão delegado deverá mencionar essa qualidade no uso da delegação nos te
 
 O Presente despacho produz todos os efeitos legais a partir de 13 de junho de 2022.
 
-O Conselho Administrativo: Carlos Fernando Lopes Ferreira, presidente - Acácio Coelho Neto, vice-presidente - Maria Cândida Soeiro Alves, secretária
+O Conselho Administrativo: Carlos Fernando Lopes Ferreira, presidente - Acácio Coelho Neto, vice-presidente - [nome], secretária
 
 04/01/2023. - O Diretor, Carlos Fernando Lopes Ferreira.
 

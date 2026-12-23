@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 432/2010
 
 Por ter saído com inexactidão o aviso n.º 3868/2010, no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro de 2010, rectifica-se que onde se lê:
 
-«Gonçalo Renato Correia Vicente Martins, grupo 550, Holanda Justina Ribeiro Alves, grupo 550, e Célia Cristina Caetano Lourenço Neves Quintela, grupo 550»
+«[nome], grupo 550, [nome], grupo 550, e [nome], grupo 550»
 
 deve ler-se:
 
-«Gonçalo Renato Correia Vicente Martins, grupo 410, Holanda Justina Ribeiro Alves, grupo 910, e Célia Cristina Caetano Lourenço Neves Quintela, grupo 910»
+«[nome], grupo 410, [nome], grupo 910, e [nome], grupo 910»
 
 26 de Fevereiro de 2010. - A Directora, Paula Francisco Dias Navarro.
 

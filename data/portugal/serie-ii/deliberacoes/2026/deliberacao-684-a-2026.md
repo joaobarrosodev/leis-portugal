@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ c) Carpintaria de limpos;
 
 d) Carpintaria de cofragens;
 
-e) Gesso Cartonado e ETICs (Sistema de Isolamento Térmico pelo Exterior);
+e) [nome] e ETICs (Sistema de Isolamento Térmico pelo Exterior);
 
 f) Máquinas de Construção;
 
@@ -512,7 +514,7 @@ d) o interesse legítimo das empresas aderentes, relativamente aos tratamentos n
 
 8 - Os contactos do Responsável pelo Tratamento e do seu Encarregado da Proteção de Dados são os seguintes:
 
-a) Responsável pelo Tratamento | AIMA, I. P.| Avenida António Augusto de Aguiar, 20, 1069-119 Lisboa | integrar.construcao@aima.gov.pt;
+a) Responsável pelo Tratamento | AIMA, I. P.| Avenida [morada], [morada] Lisboa | integrar.construcao@aima.gov.pt;
 
 b) Encarregado da Proteção de Dados |Email: epd.protecaodedados@aima.gov.pt.
 

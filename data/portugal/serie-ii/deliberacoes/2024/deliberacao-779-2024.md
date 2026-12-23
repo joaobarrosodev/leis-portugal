@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409445:por
 title: Deliberação n.º 779/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Sandra Andreia Dias Madeira Lopes no cargo de chefe da Divisão de Promoção
-  Cultural, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Promoção Cultural, da Comissão de
+  Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/04/2024, deliberou:
 
-1 - Nomear em regime de substituição Sandra Andreia Dias Madeira Lopes, no cargo de Chefe da Divisão de Promoção Cultural.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Promoção Cultural.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,46 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Sandra Andreia Dias Madeira Lopes;
-
-Data de nascimento: [data], na Freguesia da Sé Nova, concelho e distrito de Coimbra.
-
-2 - Habilitações literárias:
-
-Licenciada em História, variante de História da Arte, pela Faculdade de Letras da Universidade de Coimbra, que concluiu no dia 15 de outubro de 1994, com a classificação final de 15 valores;
-
-Curso de Especialização em Assuntos Culturais no Âmbito das Autarquias, que concluiu no dia 4 de fevereiro de 1998, com a classificação final de 15 valores;
-
-Mestrado pré-bolonha em Museologia e Património Cultural na Faculdade de Letras da Universidade de Coimbra;
-
-Curso de Especialização em Ciências Documentais - opção de Arquivo na Faculdade de Letras da Universidade de Coimbra, que concluiu no dia 28 de março de 2003, com a classificação final de 14 valores;
-
-Doutoranda no Doutoramento em Turismo, Território e Património na Faculdade de Letras da Universidade de Coimbra, tendo concluído a parte curricular (6 seminários científicos) e encontrando-se a elaborar dissertação de doutoramento.
-
-3 - Experiência profissional:
-
-Exerceu funções de Técnica Superior de História, de 1 de outubro de 1999 a 30 de setembro de 2001, na Câmara Municipal de Montemor-o-Velho, no Gabinete Técnico Local;
-
-Exerceu funções de Técnica Superior e coordenação do serviço no Arquivo Municipal da Câmara Municipal de Montemor-o-Velho de 2001 a 2006;
-
-De 1 abril de 2011 a 31 de dezembro de 2013, exerceu, em regime de comissão de serviço, o cargo de direção intermédia de 3.º grau, Chefe de Unidade de Arquivos e Património Cultural;
-
-De 7 de janeiro de 2014 a 21 de março de 2017, exerceu funções de Coordenação das Subunidades de Cultura e Turismo, e Educação e Ação Social, da Divisão de Desenvolvimento Social, na Câmara Municipal de Montemor-o-Velho;
-
-De 23 de outubro de 2017 a 30 de abril de 2019, exerceu, em regime de comissão de serviço, o cargo de direção intermédia de 3.º grau, Chefe de Unidade de Cultura e Turismo;
-
-De 1 de maio de 2019 a 19 de fevereiro de 2020, exerceu, em regime de substituição, o cargo de direção intermédia de 3.º grau, Chefe de Unidade de Cultura, Turismo, Património Material e Imaterial;
-
-De 20 de fevereiro de 2020 a 10 de janeiro de 2022 exerceu, em regime de comissão de serviço, o cargo de direção intermédia de 3.º grau, Chefe de Unidade de Cultura, Turismo, Património Material e Imaterial;
-
-De 11 de janeiro a 12 de outubro de 2022, exerceu, em regime de substituição, o cargo de direção intermédia de 3.º grau, Unidade de Museus e Arquivo;
-
-Desde o dia 13 de outubro de 2022, exerce, em regime de comissão de serviço, o cargo de direção intermédia de 3.º grau, Chefe de Unidade de Museus e Arquivo;
-
-Publicações:
-
-Tem publicados vários artigos científicos em várias revistas e foi publicada, no dia 6 de junho de 1998, uma monografia da sua autoria, intitulada Convento de S. Francisco da Ponte. Valor da Arte Coimbrã.
+[…]
 
 317752693

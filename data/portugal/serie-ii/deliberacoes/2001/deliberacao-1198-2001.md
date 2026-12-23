@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1198/2001
 
-Deliberação n.º 1198/2001. - Por deliberação de 11 de Julho de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos, foi concedido, a partir de 1 de Agosto de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, ao assistente de anestesiologia Óscar Ferraz Camacho. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1198/2001. - Por deliberação de 11 de Julho de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos, foi concedido, a partir de 1 de Agosto de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, ao assistente de anestesiologia [nome]. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Julho de 2001. - O Vogal Executivo, Pedro Esteves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 348/2004
 
-Deliberação n.º 348/2004. - No dia 10 de Dezembro de 2003, pelas 18 horas, na sede da Comissão de Coordenação e Desenvolvimento Regional do Norte (CCDRN), reuniu o conselho administrativo, presidido pelo Dr. Arlindo Marques Cunha, presidente desta CCDR, Dr. Manuel Moreira de Sampaio Pimentel Leitão, vice-presidente desta CCDR, e Dr.ª Maria Teresa Monteiro de Andrade Santarém, administradora desta CCDR, com a seguinte ordem de trabalhos:
+Deliberação n.º 348/2004. - No dia 10 de Dezembro de 2003, pelas 18 horas, na sede da Comissão de Coordenação e Desenvolvimento Regional do Norte (CCDRN), reuniu o conselho administrativo, presidido pelo Dr. [nome], presidente desta CCDR, Dr. [nome], vice-presidente desta CCDR, e Dr.ª [nome], administradora desta CCDR, com a seguinte ordem de trabalhos:
 
 1) Aprovação de delegação de competências;
 
@@ -96,26 +98,26 @@ Analisado e ponderado o assunto incluído no n.º 1, deliberou o conselho admini
 
 1 - Quanto à realização das despesas:
 
-a) Conjuntamente no presidente, Dr. Arlindo Marques Cunha, e no vice-presidente com competências delegadas na área de gestão administrativa e financeira, Dr. Manuel Moreira de Sampaio Pimentel Leitão, quando de valor superior a Euro 150 000;
+a) Conjuntamente no presidente, Dr. [nome], e no vice-presidente com competências delegadas na área de gestão administrativa e financeira, Dr. [nome], quando de valor superior a Euro 150 000;
 
-b) Conjuntamente no vice-presidente substituto, nos termos do artigo 10.º, n.º 7, do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, Dr.ª Maria Hermínia Cabral de Oliveira, e no vice-presidente com competências delegadas na área de gestão administrativa e financeira, Dr. Manuel Moreira de Sampaio Pimentel Leitão, quando de valor superior a Euro 150 000;
+b) Conjuntamente no vice-presidente substituto, nos termos do artigo 10.º, n.º 7, do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, Dr.ª [nome], e no vice-presidente com competências delegadas na área de gestão administrativa e financeira, Dr. [nome], quando de valor superior a Euro 150 000;
 
-c) No presidente, Dr. Arlindo Marques Cunha, até Euro 150 000;
+c) No presidente, Dr. [nome], até Euro 150 000;
 
-d) Num dos vice-presidentes, Dr.ª Maria Hermínia Cabral de Oliveira, Dr. Manuel Moreira de Sampaio Pimentel Leitão e engenheiro António Jorge Guedes Marques, até Euro 50 000.
+d) Num dos vice-presidentes, Dr.ª [nome], Dr. [nome] e engenheiro [nome], até Euro 50 000.
 
-2 - As competências conferidas no número anterior podem ser subdelegadas na dirigente do serviço incumbida da gestão administrativa e financeira, Dr.ª Maria Teresa Monteiro de Andrade Santarém, para aquisição de bens e serviços até Euro 10 000.
+2 - As competências conferidas no número anterior podem ser subdelegadas na dirigente do serviço incumbida da gestão administrativa e financeira, Dr.ª [nome], para aquisição de bens e serviços até Euro 10 000.
 
-3 - Quanto à realização dos pagamentos, em dois membros do conselho administrativo, Dr. Arlindo Marques Cunha, Dr. Manuel Moreira de Sampaio Pimentel Leitão e Dr.ª Maria Teresa Monteiro de Andrade Santarém. Este último membro pode, nas suas faltas e ausências, ser substituído pelo seu substituto legal.
+3 - Quanto à realização dos pagamentos, em dois membros do conselho administrativo, Dr. [nome], Dr. [nome].ª [nome]. Este último membro pode, nas suas faltas e ausências, ser substituído pelo seu substituto legal.
 
-4 - Delegar no presidente, Dr. Arlindo Marques Cunha, ou no vice-presidente, Dr. Manuel Moreira de Sampaio Pimentel Leitão, a constituição do fundo de maneio.
+4 - Delegar no presidente, Dr. [nome], ou no vice-presidente, Dr. [nome], a constituição do fundo de maneio.
 
 5 - A presente deliberação revoga a anterior deliberação de 10 de Outubro passado, considerando-se, ainda, ratificados todos os actos anteriormente praticados no âmbito das competências delegadas.
 
-Quanto ao n.º 2 da ordem de trabalhos, os membros do conselho administrativo deliberaram, por unanimidade, que, independentemente do valor, sejam competentes para validar o homebanking o Dr. Arlindo Marques Cunha, presidente, o Dr. Manuel Moreira de Sampaio Pimentel Leitão, vice-presidente, e a Dr.ª Maria Teresa Monteiro de Andrade Santarém, administradora, e, nas suas faltas e impedimentos, o Dr. José Manuel Tavares de Carvalho, chefe da Divisão Financeira e Controlo Orçamental desta CCDR.
+Quanto ao n.º 2 da ordem de trabalhos, os membros do conselho administrativo deliberaram, por unanimidade, que, independentemente do valor, sejam competentes para validar o homebanking o Dr. [nome], presidente, o Dr. [nome], vice-presidente, e a Dr.ª [nome], administradora, e, nas suas faltas e impedimentos, o Dr. [nome], chefe da Divisão Financeira e Controlo Orçamental desta CCDR.
 
 E nada mais havendo a tratar foi encerrada a sessão pelas 19 horas e 5 minutos.
 
 A presente acta vai por todos os presentes ser assinada.
 
-10 de Dezembro de 2003. - Arlindo Marques Cunha - Manuel de Sampaio Pimentel - Teresa Santarém.
+10 de Dezembro de 2003. - [nome] - [nome] - [nome].

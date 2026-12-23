@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ O presente regulamento, define as normas de funcionamento dos serviços de apoio
 
 ###### Artigo 3.º — Universalidade
 
-1 - De acordo com as diferentes modalidades, podem usufruir dos serviços do CM, nos termos e regras aqui previstos, todas as crianças e alunos do pré-escolar, 1.º, 2.º e 3.º Ciclos do Ensino Básico (CEB) e ensino secundário, do Agrupamento de Escolas Josefa de Óbidos, adiante designado por AEJO.
+1 - De acordo com as diferentes modalidades, podem usufruir dos serviços do CM, nos termos e regras aqui previstos, todas as crianças e alunos do pré-escolar, 1.º, 2.º e 3.º Ciclos do Ensino Básico (CEB) e ensino secundário, do Agrupamento de Escolas [nome], adiante designado por AEJO.
 
 2 - Durante as interrupções letivas, o CM permite a inscrição de crianças e alunos do pré-escolar, 1.º, 2.º e 3.º CEB e ensino secundário, que não pertençam ao AEJO.
 
@@ -239,7 +241,7 @@ e) No caso do ensino básico, a marcação das refeições é da responsabilidad
 
 f) A anulação da marcação do almoço deve ser efetuada até às 9h30 m do próprio dia;
 
-g) As ementas estão disponíveis nos estabelecimentos de ensino e on-line, nomeadamente nos portais do Agrupamento de Escolas Josefa de Óbidos e do Município de Óbidos
+g) As ementas estão disponíveis nos estabelecimentos de ensino e on-line, nomeadamente nos portais do Agrupamento de Escolas [nome] e do Município de Óbidos
 
 ###### Artigo 7.º — Atividades de animação e de apoio à família
 

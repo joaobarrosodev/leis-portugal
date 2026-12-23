@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2108/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 3 de Setembro de 2002:
 
-Rui Vasco Diniz Pereira, assistente de ginecologia/obstetrícia do quadro de pessoal deste Centro Hospitalar - exonerado da função pública, a seu pedido, com efeitos a 3 de Setembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ginecologia/obstetrícia do quadro de pessoal deste Centro Hospitalar - exonerado da função pública, a seu pedido, com efeitos a 3 de Setembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Outubro de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

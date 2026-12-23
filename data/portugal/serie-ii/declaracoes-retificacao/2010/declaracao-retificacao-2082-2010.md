@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Por ter saído com inexactidão o aviso n.º 15698/2010, publicado no Diário da
 
 «O júri do presente procedimento terá a seguinte composição:
 
-Presidente - Ana Maria de Oliveira Morais, assessora de laboratório (ACES GL IV - Oeiras).
+Presidente - [nome], assessora de laboratório (ACES GL IV - Oeiras).
 
-1.º vogal efectivo - Maria de Lurdes Rodrigues dos Santos Brito Lourenço. assessora de laboratório (ACES GL IV - Oeiras).
+1.º vogal efectivo - [nome]. assessora de laboratório (ACES GL IV - Oeiras).
 
-2.º vogal efectivo - Helena Isabel da Costa Dâmaso, técnica de 1.ª classe (ACES GL III - Lisboa Central).
+2.º vogal efectivo - [nome], técnica de 1.ª classe (ACES GL III - Lisboa Central).
 
-1.º vogal suplente - Helena Paula Santos Natário, técnica de 1.ª classe (ACES GL III - Lisboa Central).
+1.º vogal suplente - [nome], técnica de 1.ª classe (ACES GL III - Lisboa Central).
 
-2.º vogal suplente - Maria Teresa Carvalho Nunes, técnica especialista (ACES GL III - Lisboa Central).»
+2.º vogal suplente - [nome], técnica especialista (ACES GL III - Lisboa Central).»
 
 deve ler -se:
 
 «O júri do presente procedimento terá a seguinte composição:
 
-Presidente - Cláudia Alexandra Pene de Oliveira, técnica de diagnóstico e terapêutica de 1.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E..
+Presidente - [nome], técnica de diagnóstico e terapêutica de 1.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E..
 
-1.º vogal efectivo - Rita Maria Conceição Gregório Santos Borralho, técnica de diagnóstico e terapêutica principal - área de anatomia patológica, citológica e tanatológica, do ACES Grande Lisboa III - Lisboa Central URAP - Unidade de Dermatologia Médico-Cirúrgica.
+1.º vogal efectivo - [nome], técnica de diagnóstico e terapêutica principal - área de anatomia patológica, citológica e tanatológica, do ACES Grande Lisboa III - Lisboa Central URAP - Unidade de Dermatologia Médico-Cirúrgica.
 
-2.º vogal efectivo - Maria José Leite Botelho Lopes, técnica de diagnóstico e terapêutica de 2.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.
+2.º vogal efectivo - [nome], técnica de diagnóstico e terapêutica de 2.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.
 
-1.º vogal suplente - Carina Mónica de Oliveira Faria Ramos Freitas, técnica de diagnóstico e terapêutica de 2.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.
+1.º vogal suplente - [nome], técnica de diagnóstico e terapêutica de 2.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.
 
-2.º vogal suplente - Isabel Mónica Pereira Baptista, técnica de diagnóstico e terapêutica de 1.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.»
+2.º vogal suplente - [nome], técnica de diagnóstico e terapêutica de 1.ª classe - área de anatomia patológica, citológica e tanatológica, do Centro Hospitalar de Lisboa Central, E. P. E.»
 
 1 de Outubro de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

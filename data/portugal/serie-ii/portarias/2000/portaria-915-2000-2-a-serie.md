@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV ADCN 017957-E Ramiro Manuel de Almeida Santos - DELNATO.
+TCOR PILAV ADCN [número] [nome] - DELNATO.
 
-TCOR PILAV ADCN 013506-C Américo Vilarinho Fernandes Alves - PR.
+TCOR PILAV ADCN [número] [nome] - PR.
 
-TCOR PILAV Q 017956-G Carlos Alberto de Carvalho Gromicho - BA5.
+TCOR PILAV Q [número] [nome] - BA5.
 
-Os dois primeiros destes oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o terceiro, nos termos do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de MGEN PILAV, em aberto no respectivo quadro especial pela promoção ao posto imediato do MGEN PILAV 000257-H, Manuel José Taveira Martins, verificada em 4 de Maio de 2000.
+Os dois primeiros destes oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o terceiro, nos termos do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de MGEN PILAV, em aberto no respectivo quadro especial pela promoção ao posto imediato do MGEN PILAV [número], [nome], verificada em 4 de Maio de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 4 de Maio de 2000.
 

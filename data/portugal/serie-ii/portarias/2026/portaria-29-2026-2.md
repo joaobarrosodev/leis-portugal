@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Os encargos financeiros resultantes da aquisição referida no artigo anterior n
 
 2026 - € 1 374 000,00.»
 
-2 - Subdelegar no secretário-geral do Ministério da Administração Interna, Dr. Ricardo Alberto Gasiba Carrilho, nos termos do n.º 1 do artigo 109.º do CCP, a competência para outorgar o acordo de revogação nos termos aprovados.
+2 - Subdelegar no secretário-geral do Ministério da Administração Interna, Dr. [nome], nos termos do n.º 1 do artigo 109.º do CCP, a competência para outorgar o acordo de revogação nos termos aprovados.
 
 3 - Determinar que a presente portaria produz efeitos no dia seguinte ao da sua publicação.
 

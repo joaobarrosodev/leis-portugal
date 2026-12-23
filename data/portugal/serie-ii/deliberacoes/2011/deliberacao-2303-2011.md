@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, estabelece no n.º 1 do artigo 27.º que os cargos dirigentes podem ser exercidos em regime de substituição, em caso de vacatura de lugar, bem como dispõe o seu artigo 20.º, n.º 1, que o recrutamento dos titulares dos cargos de direcção intermédia de 2.º grau, deve ser efectuado de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo que reúnam seis anos de experiência profissional em funções, cargos, carreiras ou categorias para cujo exercício seja exigível uma licenciatura;
 
-Considerando que o lugar de Coordenador da Unidade de Planeamento da ARSCentro, I. P., se encontra vago após a publicação do [Despacho n.º 13632/2011](https://diariodarepublica.pt/dr/detalhe/despacho/13632-2011-2414100), de 7 de Outubro, de nomeação do licenciado Fernando José Ramos Lopes de Almeida, para o cargo de vogal do conselho directivo da ARSC, I. P., e que se torna urgente proceder à nomeação de titular a fim de garantir o normal funcionamento desta unidade orgânica;
+Considerando que o lugar de Coordenador da Unidade de Planeamento da ARSCentro, I. P., se encontra vago após a publicação do [Despacho n.º 13632/2011](https://diariodarepublica.pt/dr/detalhe/despacho/13632-2011-2414100), de 7 de Outubro, de nomeação do licenciado [nome], para o cargo de vogal do conselho directivo da ARSC, I. P., e que se torna urgente proceder à nomeação de titular a fim de garantir o normal funcionamento desta unidade orgânica;
 
-O Conselho Directivo delibera nomear, em regime de substituição, para o exercício do cargo de direcção intermédia de 2.º grau de Coordenador da Unidade de Planeamento, previsto nos Estatutos da ARSC, I. P., aprovados pela Portaria n.º 650/2007, de 30 de Maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de Abril de 2010, o Licenciado António Manuel Pinto Brochado Moreira de Morais, Assistente Graduado da carreira médica de Saúde Pública, cujo currículo académico e profissional, que se anexa à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do cargo em que é nomeado.
+O Conselho Directivo delibera nomear, em regime de substituição, para o exercício do cargo de direcção intermédia de 2.º grau de Coordenador da Unidade de Planeamento, previsto nos Estatutos da ARSC, I. P., aprovados pela Portaria n.º 650/2007, de 30 de Maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de Abril de 2010, o Licenciado [nome], Assistente Graduado da carreira médica de Saúde Pública, cujo currículo académico e profissional, que se anexa à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do cargo em que é nomeado.
 
 A presente deliberação produz efeitos a 2 de Novembro de 2011
 
@@ -107,38 +109,6 @@ A presente deliberação produz efeitos a 2 de Novembro de 2011
 
 Nota curricular
 
-António Manuel Pinto Brochado Moreira de Morais, nascido em Cinfães em [data], residente em Coimbra, casado.
-
-Habilitações académicas:
-
-Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra, em 1985
-
-Mestrado em Saúde Ocupacional na Faculdade de Medicina da Universidade de Coimbra, em 1994. Pós-graduação em Medicina do Trabalho em 1999.
-
-Experiência profissional:
-
-Médico especialista em Saúde Pública desde Fevereiro de 1991.
-
-Delegado de Saúde de Idanha-a-Nova entre 1992 e 1993.
-
-Delegado de Saúde de Penela entre 1993 e 1996.
-
-Adjunto do Delegado de Saúde do concelho de Coimbra entre 1993 e 2009.
-
-Assessor do Delegado Regional de Saúde do Centro desde 1995, para as áreas de planeamento em saúde, promoção da saúde em meio escolar e vigilância epidemiológica.
-
-Assistente Graduado de Saúde Pública desde Março de 2001.
-
-Responsável pela Unidade de Planeamento do DSPP, desde a sua criação legal (DL 222/2007, de 29 de Maio e portaria 650/2007 de 30 de Maio). Coordenou a elaboração dos Planos de Acção e Relatórios de Actividade da ARS Centro desde 2006.
-
-Ponto focal da ARS Centro para a elaboração do PNS 2011-2016.
-
-Coordena, na Comissão Oncológica Regional, os grupos de trabalho de rastreio oncológico do Cólon e Recto, Colo do Útero e Mama, na ARS Centro desde 2005. É responsável pela implementação do programa piloto de rastreio de cancro do cólon e recto no país, sendo representante nacional no grupo de trabalho europeu de elaboração das European Guidelines for quality assurance on Colorectal cancer screening- ECN/IARC-EU.
-
-Docente convidado da Faculdade de Medicina da Universidade de Coimbra, onde colabora desde 1996 no ensino pré-graduado ("Saúde Comunitária" e "Epidemiologia e Medicina Preventiva") e desde 2000 em pós graduações ("Saúde Pública", "Saúde Ocupacional" e "Gerontologia"). Orientou ou co-orientou nove teses de mestrado nas áreas de saúde pública, saúde ocupacional e oncologia.
-
-Elemento do conselho consultivo da SRC da Ordem dos médicos desde 2005, tendo feito parte da representação internacional no CPME (comité permanente dos médicos europeus) entre 2005 e 2008. Elemento do Conselho Regional do Centro e do Conselho Nacional Executivo da Ordem dos Médicos, desde Janeiro 2011.
-
-Participou em mais de uma centena de actividades formativas e é autor de diversas comunicações e de publicações em revistas médicas nacionais e estrangeiras.
+[…]
 
 205461299

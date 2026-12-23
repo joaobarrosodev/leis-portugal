@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ c) Competições promovidas por Associações distritais de modalidades desporti
 
 2 - Desporto Escolar:
 
-a) Competições de âmbito internacional promovidas pela International School Sport Federation (ISSF) e pela Fédération Internationale Sportive de l'Enseignement Catholique (FISEC);
+a) Competições de âmbito internacional promovidas pela International School Sport Federation (ISSF) e pela Fédération Internationale [nome] de l'Enseignement Catholique (FISEC);
 
 b) Competições de âmbito nacional promovidas pela Direção-Geral da Educação (DGE)/Desporto Escolar;
 
@@ -182,7 +184,7 @@ b) Competições de âmbito nacional promovidas pela Comissão de Educação Fí
 
 5 - Desporto no Trabalho:
 
-a) Competições de âmbito internacional promovidas pela Confédération Sportive Internationale Travailliste et Amateur (CSIT);
+a) Competições de âmbito internacional promovidas pela [nome] et Amateur (CSIT);
 
 b) Competições de âmbito nacional ou distrital promovidas pela Fundação INATEL.
 

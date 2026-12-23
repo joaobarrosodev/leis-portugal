@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1212/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Setembro de 2004:
 
-Dr.ª Maria Isabel São Pedro Soeiro, juíza de direito, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeada, em comissão permanente de serviço, juíza desembargadora do mesmo Tribunal e Secção.
+Dr.ª [nome], juíza de direito, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeada, em comissão permanente de serviço, juíza desembargadora do mesmo Tribunal e Secção.
 
-Dr. João Beato Oliveira de Sousa, juiz de direito, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeado, em comissão permanente de serviço, juiz desembargador do mesmo Tribunal e Secção.
+Dr. [nome], juiz de direito, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeado, em comissão permanente de serviço, juiz desembargador do mesmo Tribunal e Secção.
 
-Dr.ª Ana Paula Soares Leite Martins Portela, juíza de direito, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeada, em comissão permanente de serviço, juíza desembargadora do mesmo Tribunal e Secção.
+Dr.ª [nome], juíza de direito, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte - nomeada, em comissão permanente de serviço, juíza desembargadora do mesmo Tribunal e Secção.
 
 (Prazo para a posse: cinco dias.)
 

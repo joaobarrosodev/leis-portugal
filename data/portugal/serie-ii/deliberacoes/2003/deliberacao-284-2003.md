@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,247 +92,247 @@ Deliberação n.º 284/2003. - Em cumprimento do preceituado no artigo 38.º do 
 
 ... Valores
 
-1 - Helga Susana Pimentel Ferreira ... 19,200
+1 - [nome] ... 19,200
 
-2 - Rui Manuel Fornes Vieira ... 19
+2 - [nome] ... 19
 
-3 - Sandra Isabel da Rocha Adão ... 18,950
+3 - [nome] ... 18,950
 
-4 - Ana Clara Caeiros Xavier de Vasconcelos ... 18,900
+4 - [nome] ... 18,900
 
-5 - João Carlos Rodrigues Morais (ver nota c) ... 18,850
+5 - [nome] (ver nota c) ... 18,850
 
-6 - Bruno Miguel Alexandre Maurício ... 18,850
+6 - [nome] ... 18,850
 
-7 - Fernando Moisés Florindo Parente ... 18,750
+7 - [nome] ... 18,750
 
-8 - João David de Oliveira Albano ... 18,725
+8 - [nome] ... 18,725
 
-9 - Paula Cristina da Silva Gomes ... 18,700
+9 - [nome] ... 18,700
 
-10 - Rita de Augusto Marques ... 18,650
+10 - [nome] ... 18,650
 
-11 - Marta Cristina Godinho Bentes (ver nota c) ... 18,600
+11 - [nome] (ver nota c) ... 18,600
 
-12 - Maria João Ferreira Monteiro ... 18,600
+12 - [nome] ... 18,600
 
-13 - Sérgio Paulo Velho Realista ... 18,550
+13 - [nome] ... 18,550
 
-14 - Célia Cristina Pinheiro Viegas ... 18,500
+14 - [nome] ... 18,500
 
-15 - Alexandra de Fátima Guereiro Pinto ... 18,125
+15 - [nome] ... 18,125
 
-16 - Sandra Maria de Jesus Guerreiro ... 17,925
+16 - [nome] ... 17,925
 
-17 - Susana Isabel Teixeira Lucas ... 17,900
+17 - [nome] ... 17,900
 
-18 - Daniel Miguel Agostinho Guilherme ... 17,850
+18 - [nome] ... 17,850
 
-19 - Irene Maria dos Santos da Fonseca (ver nota a) ... 17,800
+19 - [nome] (ver nota a) ... 17,800
 
-20 - Maciel Mesquita Lourenço ... 17,800
+20 - [nome] ... 17,800
 
-21 - Vanda Sofia Sutre Cerdeira ... 17,700
+21 - [nome] ... 17,700
 
-22 - Susana Cristina Perdigão Duarte ... 17,675
+22 - [nome] ... 17,675
 
-23 - Leonor de Sousa Duarte Lopes (ver nota a) ... 17,650
+23 - [nome] (ver nota a) ... 17,650
 
-24 - Susana Alexandra Sorribas dos Santos ... 17,650
+24 - [nome] ... 17,650
 
-25 - Diana Patrícia César Santos ... 17,400
+25 - [nome] ... 17,400
 
-26 - Anabela Susana Leiria Carneiro ... 17,375
+26 - [nome] ... 17,375
 
-27 - Patrícia Carla Lobo de Aguiar ... 17,350
+27 - [nome] ... 17,350
 
-28 - Hugo Miguel da Costa Ramos (ver nota d) ... 17,325
+28 - [nome] (ver nota d) ... 17,325
 
-29 - Catarina Maria Caldeira da Silva Lopes ... 17,325
+29 - [nome] ... 17,325
 
-30 - Ana Sofia Mota Chícaro Gonçalves ... 17,300
+30 - [nome] ... 17,300
 
-31 - Ana Paula Cavaca Prazeres de Azevedo Nobre (ver nota a) ... 17,250
+31 - [nome] (ver nota a) ... 17,250
 
-32 - Ana Patrícia Ferreira (ver nota a) ... 17,250
+32 - [nome] (ver nota a) ... 17,250
 
-33 - Magda Brigite Gomes Santos ... 17,250
+33 - [nome] ... 17,250
 
-34 - Maria de Lurdes Correia Semedo (ver nota a) ... 17,200
+34 - [nome] (ver nota a) ... 17,200
 
-35 - Paulo Manuel da Costa Galego ... 17,200
+35 - [nome] ... 17,200
 
-36 - Ana Margarida Pinto Esteves Serafim ... 17,175
+36 - [nome] ... 17,175
 
-37 - Vânia de Fátima Ferreira Bação (ver nota a) ... 17,150
+37 - [nome] (ver nota a) ... 17,150
 
-38 - José Eduardo Vales dos Santos ... 17,150
+38 - [nome] ... 17,150
 
-39 - Marco António dos Santos Duarte Silva ... 17,125
+39 - [nome] ... 17,125
 
-40 - Ana Isabel Martins Nunes Afonso (ver nota a) ... 17,100
+40 - [nome] (ver nota a) ... 17,100
 
-41 - Joana Maria Barracha Pereira (ver nota a) ... 17,100
+41 - [nome] (ver nota a) ... 17,100
 
-42 - Mónica do Carmo Palma Oliveira Graça ... 17,100
+42 - [nome] ... 17,100
 
-43 - Carlos Alexandre Pereira de Almeida Dias ... 17,050
+43 - [nome] ... 17,050
 
-44 - Alexandra de Almeida Guerra Baptista Saraiva (ver nota c) ... 16,950
+44 - [nome] (ver nota c) ... 16,950
 
-45 - Joana Cristina Cunha Sequeira dos Santos ... 16,950
+45 - [nome] ... 16,950
 
-46 - Ana Sofia dos Santos Oliveira Raposo ... 16,925
+46 - [nome] ... 16,925
 
-47 - Elsa Maria da Cruz Palmeira ... 16,900
+47 - [nome] ... 16,900
 
-48 - Cristina Maria Martinho Mata Lopes Simões ... 16,850
+48 - [nome] ... 16,850
 
-49 - Sandra Cristina Fernandes de Passos e Sousa ... 16,800
+49 - [nome] ... 16,800
 
-50 - Paulo Alexandre Figueiredo dos Santos (ver nota c) ... 16,750
+50 - [nome] (ver nota c) ... 16,750
 
-51 - Cristina Maria Paz de Almeida ... 16,750
+51 - [nome] ... 16,750
 
-52 - Ana Maria Costa Figueiredo Silveira (ver nota a) ... 16,600
+52 - [nome] (ver nota a) ... 16,600
 
-53 - Sónia Rute Simodera de Matos ... 16,600
+53 - [nome] ... 16,600
 
-54 - Rosa Natália Ribeiro Rouceiro Rego ... 16,550
+54 - [nome] ... 16,550
 
-55 - Sandra Isabel Antunes Fernandes ... 16,450
+55 - [nome] ... 16,450
 
-56 - Elisabete Simões Antunes ... 16,400
+56 - [nome] ... 16,400
 
-57 - Raquel de Sousa Guerra (ver nota a) ... 16,250
+57 - [nome] (ver nota a) ... 16,250
 
-58 - Pedro Miguel de Sousa Sá e Mata ... 16,250
+58 - [nome] ... 16,250
 
-59 - Eva Susana Teixeira Salsinha ... 16,225
+59 - [nome] ... 16,225
 
-60 - Vânia Lúcia Domingues Martins ... 16,175
+60 - [nome] ... 16,175
 
-61 - Teresa de Fátima Carvalho Branco Pereira (ver nota a) ... 16,150
+61 - [nome] (ver nota a) ... 16,150
 
-62 - Paula Cristina Dias Vieira ... 16,150
+62 - [nome] ... 16,150
 
-63 - Maria Teresa Bravo Portas Faias ... 16,100
+63 - [nome] ... 16,100
 
-64 - António Maria Gonçalves Relvas (ver nota c) ... 16,050
+64 - [nome] (ver nota c) ... 16,050
 
-65 - Cristina Maria da Fonseca Teixeira Marques (ver nota c) ... 16,050
+65 - [nome] (ver nota c) ... 16,050
 
-66 - Rita Alexandra Silva Rolo (ver nota a) ... 16,050
+66 - [nome] (ver nota a) ... 16,050
 
-67 - Marta Sofia Oliveira Duarte ... 16,050
+67 - [nome] ... 16,050
 
-68 - Anabela Lopes Quinteiro do Carmo (ver nota a) ... 16
+68 - [nome] (ver nota a) ... 16
 
-69 - Célia Maria Pereira Paulo ... 16
+69 - [nome] ... 16
 
-70 - Susana Rute Ferreira Gregório (ver nota a) ... 15,950
+70 - [nome] (ver nota a) ... 15,950
 
-71 - Bruno Filipe Rodrigues Rito ... 15,950
+71 - [nome] ... 15,950
 
-72 - Silvana Sofia Marques Dias Coelho (ver nota a) ... 15,925
+72 - [nome] (ver nota a) ... 15,925
 
-73 - Cláudia Alexandra de Almeida Pinho ... 15,925
+73 - [nome] ... 15,925
 
-74 - Celeste Maria Coelho Varela (ver nota c) ... 15,900
+74 - [nome] (ver nota c) ... 15,900
 
-75 - Sónia Cristina Alexandre Mendonça Brás (ver nota a) ... 15,900
+75 - [nome] (ver nota a) ... 15,900
 
-76 - Ana Paula de Oliveira Pereira ... 15,900
+76 - [nome] ... 15,900
 
-77 - Jacqueline Guidion Tricamegy (ver nota a) ... 15,850
+77 - [nome] (ver nota a) ... 15,850
 
-78 - Marco António de Carvalho Menaia ... 15,850
+78 - [nome] ... 15,850
 
-79 - Mafalda Moreira Garcia ... 15,800
+79 - [nome] ... 15,800
 
-80 - André Filipe de Sousa Teles ... 15,725
+80 - [nome] ... 15,725
 
-81 - Ariana Nunes da Rocha Botelho (ver nota a) ... 15,700
+81 - [nome] (ver nota a) ... 15,700
 
-82 - Rui Manuel dos Santos Carvalho ... 15,700
+82 - [nome] ... 15,700
 
-83 - Ezequiel António Marques Pessoa (ver nota a) ... 15,650
+83 - [nome] (ver nota a) ... 15,650
 
-84 - José Joaquim Gomes Soares ... 15,650
+84 - [nome] ... 15,650
 
-85 - Paula Margarida do Couto Marreiros ... 15,600
+85 - [nome] ... 15,600
 
-86 - Gisela de Sousa Costa ... 15,575
+86 - [nome] ... 15,575
 
-87 - Tânia Sofia Soares Marujo (ver nota a) ... 15,550
+87 - [nome] (ver nota a) ... 15,550
 
-88 - Susana Carina Gonçalves Martins ... 15,550
+88 - [nome] ... 15,550
 
-89 - Rui Miguel Amador Monginho (ver nota a) ... 15,500
+89 - [nome] (ver nota a) ... 15,500
 
-90 - Olga Maria da Silva Ribeiro ... 15,500
+90 - [nome] ... 15,500
 
-91 - Vera Maria dos Anjos Cardoso ... 15,450
+91 - [nome] ... 15,450
 
-92 - Sílvia Fernandes Fontes ... 15,400
+92 - [nome] ... 15,400
 
-93 - Sandra Aurora Alpalhão ... 15,375
+93 - [nome] ... 15,375
 
-94 - Catarina Maria Cavaco Vareta ... 15,200
+94 - [nome] ... 15,200
 
-95 - Anabela Pereira Borges Sousa ... 15,175
+95 - [nome] ... 15,175
 
-96 - Rute Alexandra Laranjeira Torres ... 15,125
+96 - [nome] ... 15,125
 
-97 - António Jorge Santos Bento ... 15,075
+97 - [nome] ... 15,075
 
-98 - Sofia Isabel Almeida Jesus Carrilho (ver nota c) ... 15,050
+98 - [nome] (ver nota c) ... 15,050
 
-99 - Sandra Mónica Vinhas Gomes ... 15,050
+99 - [nome] ... 15,050
 
-100 - Hélia Gil dos Santos Morais ... 15,025
+100 - [nome] ... 15,025
 
-101 - Marisa Isabel Pinheiro Gonçalo ... 15
+101 - [nome] ... 15
 
-102 - Raquel Inês Franco da Silva Gomes (ver nota a) ... 14,850
+102 - [nome] (ver nota a) ... 14,850
 
-103 - Rute Simões Figueiredo (ver nota a) ... 14,850
+103 - [nome] (ver nota a) ... 14,850
 
-104 - Ana Cristina Alpalhão Gonçalves (ver nota a) ... 14,850
+104 - [nome] (ver nota a) ... 14,850
 
-105 - Virgínia Juez Bombassarro ... 14,850
+105 - [nome] ... 14,850
 
-106 - Elsa Mónica Lourenço Ribeiro ... 14,625
+106 - [nome] ... 14,625
 
-107 - Ana Cristina Marques Lourenço ... 14,600
+107 - [nome] ... 14,600
 
-108 - João Miguel Arranca Gomes ... 14,575
+108 - [nome] ... 14,575
 
-109 - Andreia Marisa Jesus Cabrita ... 14,500
+109 - [nome] ... 14,500
 
-110 - Rafael Marques Simões ... 14,400
+110 - [nome] ... 14,400
 
-111 - Sónia Isabel Agostinho Sacramento Mendes ... 14,250
+111 - [nome] ... 14,250
 
-112 - Marta Cristina Belmonte Pereira (ver nota a) ... 14,200
+112 - [nome] (ver nota a) ... 14,200
 
-113 - Rui Manuel Batista ... 14,200
+113 - [nome] ... 14,200
 
-114 - Susana Margarida Correia Luís ... 14,175
+114 - [nome] ... 14,175
 
-115 - Sónia Isabel Rodrigues de Almeida Fernandes ... 14,100
+115 - [nome] ... 14,100
 
-116 - Ana Filipa Bentes Pinto ... 13,925
+116 - [nome] ... 13,925
 
-117 - Alice Nassalala Nicolau Lauriano ... 13,750
+117 - [nome] ... 13,750
 
-118 - Sara Alexandra da Silva Amador (ver nota a) ... 13,700
+118 - [nome] (ver nota a) ... 13,700
 
-119 - Alexandra Carolina Marques da Costa Gouveia ... 13,700
+119 - [nome] ... 13,700
 
-120 - Pedro Humberto Mata Fernandes (ver nota a) ... 13,400
+120 - [nome] (ver nota a) ... 13,400
 
-121 - Ana Isabel Pinto Trindade ... 13,400
+121 - [nome] ... 13,400
 
 (nota a) Melhor nota de curso.
 

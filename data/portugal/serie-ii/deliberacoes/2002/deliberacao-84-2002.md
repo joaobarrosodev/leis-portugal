@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 84/2002
 
-Deliberação n.º 84/2002. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica da Farmácia Botto Machado, sita em Vila Pouca, freguesia de São Joaninho, concelho de Santa Comba Dão, distrito de Viseu, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Avenida de Vasco da Gama, 3, freguesia de Santa Comba Dão, concelho de Santa Comba Dão, distrito de Viseu.
+Deliberação n.º 84/2002. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica da Farmácia [nome], sita em Vila Pouca, freguesia de São Joaninho, concelho de Santa Comba Dão, distrito de Viseu, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Avenida de Vasco da Gama, 3, freguesia de Santa Comba Dão, concelho de Santa Comba Dão, distrito de Viseu.
 
 Visto o parecer da comissão de avaliação de transferências, consubstanciado na proposta DOLI/4124, de 1 de Outubro de 2001, analisada a exposição apresentada pela requerente em sede de audiência prévia e o parecer da comissão de avaliação de transferências consubstanciado no parecer GJU/608, de 14 de Dezembro de 2001, deliberou indeferir o referido pedido de transferência ao abrigo do artigo 50.º, n.º 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, e o disposto nos n.os 1.º, n.º 5, e 16.º, n.º 1, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, na medida em que se trata de farmácia única na freguesia de São Joaninho e nesta freguesia existir uma extensão do Centro de Saúde, pelo que ocorrem razões de cobertura farmacêutica impeditivas da transferência.
 

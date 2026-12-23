@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,20 +92,20 @@ Deliberação n.º 750/2004 - AP. - Por deliberações do conselho de administra
 
 Consultório de Imagiologia (Imasseia):
 
-Ana Paula Abranches Costa, assistente graduada de radiologia.
+[nome], assistente graduada de radiologia.
 
-Paula Cristina Silva Oliveira Batista, técnica principal de radiologia.
+[nome], técnica principal de radiologia.
 
-Ana Rosa Alves Mendes, técnica de 1.ª classe de radiologia.
+[nome], técnica de 1.ª classe de radiologia.
 
-Rui Pedro Marques Almeida, técnico de 1.ª classe de radiologia.
+[nome], técnico de 1.ª classe de radiologia.
 
 Centro de Saúde de Gouveia:
 
-Natalina Maria Lopes Pimenta, técnica principal de radiologia.
+[nome], técnica principal de radiologia.
 
-Fundação Aurélio Amaro Diniz:
+Fundação [nome]:
 
-António Victor Eliseu Oliveira, técnico de 1.ª classe de radiologia. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Março de 2004. - O Vogal Executivo do Conselho de Administração, Nuno Jorge Martinho Alves Martins.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1655/2002 (2.ª série)
 
-Portaria n.º 1655/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, ambos do Código de Justiça Militar, para o cargo de juiz vogal do Tribunal Militar Territorial de Tomar o COR INF (NIM 05710076) Carlos Alberto Rodrigues Coelho, que inicia o biénio em 17 de Dezembro de 2002 e termina-o em 16 de Dezembro de 2004.
+Portaria n.º 1655/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, ambos do Código de Justiça Militar, para o cargo de juiz vogal do Tribunal Militar Territorial de Tomar o COR INF (NIM [número]) [nome], que inicia o biénio em 17 de Dezembro de 2002 e termina-o em 16 de Dezembro de 2004.
 
 22 de Outubro de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

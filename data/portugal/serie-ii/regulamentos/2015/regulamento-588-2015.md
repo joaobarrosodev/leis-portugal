@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Maria Manuela Paula de Castro, Chefe de Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa e Financeira, o subscrevi.
 
 12 de agosto de 2015. - O Presidente da Câmara Municipal, assinado, José Alberto Quintino, Eng.º
 
@@ -204,9 +206,9 @@ d) A inexistência de alternativa, à qual a família possa recorrer, para ser a
 
 4 - A inscrição na componente de prolongamento de horário obriga à inscrição no serviço de refeições.
 
-###### Artigo 6.º — Competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral
+###### Artigo 6.º — Competências do Agrupamento de Escolas [nome]
 
-1 - São competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral:
+1 - São competências do Agrupamento de Escolas [nome]:
 
 a) Proceder à entrega dos boletins de inscrição aos/às encarregados/as de educação, aquando da matrícula ou renovação da mesma.
 
@@ -216,7 +218,7 @@ b) Remeter ao Serviço de Educação, até 31 de julho, a constituição provis�
 
 1 - A candidatura aos serviços que constituem as Atividades de Animação e Apoio à Família deverá ser realizada pelo/a encarregado/a de educação aquando o período de matrículas ou renovação da matrícula no Jardim de Infância, estabelecido anualmente pelo Ministério de Educação, mediante preenchimento do boletim de inscrição, entregue no Serviço de Educação.
 
-2 - O boletim de inscrição referido no ponto anterior estará disponível no sítio eletrónico do Município, no Serviço de Educação do Município e/ou no Agrupamento de Escolas Joaquim Inácio da Cruz Sobral.
+2 - O boletim de inscrição referido no ponto anterior estará disponível no sítio eletrónico do Município, no Serviço de Educação do Município e/ou no Agrupamento de Escolas [nome].
 
 3 - As novas inscrições ou renovações fora de prazo só serão aceites mediante a invocação de motivos de força maior devidamente fundamentados e justificados, que serão analisados e decididos no prazo máximo de 10 dias úteis, sendo o início do fornecimento do serviço efetuado após a aceitação dos valores e respetivo pagamento.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1059/2011
 
 Para os devidos efeitos rectifica-se o aviso n.º 12263/2011, publicado no Diário da República, 2.ª série, n.º 109, de 6 de Junho de 2011, nos seguintes termos:
 
-Onde se lê «Um lugar para a carreira e categoria de Técnico Superior - Educação Social: 1.º Raquel Carla Aires Alves - 16,14 valores; 2.º Susana Cristina Fernandes de Sá - 15,28 valores» e «Um lugar para a carreira e categoria de Técnico Superior - Economia: 1.º João Victor Gomes Teixeira - 15,85 valores» deve ler-se «Um lugar para a carreira e categoria de técnico superior - educação social: 1.º Raquel Carla Aires Alves - 16,73 valores; 2.º Susana Cristina Fernandes de Sá - 14,13 valores» e «Um lugar para a carreira e categoria de técnico superior - economia: 1.º João Victor Gomes Teixeira - 17,53 valores».
+Onde se lê «Um lugar para a carreira e categoria de Técnico Superior - Educação Social: 1.º [nome] - 16,14 valores; 2.º [nome] - 15,28 valores» e «Um lugar para a carreira e categoria de Técnico Superior - Economia: 1.º [nome] - 15,85 valores» deve ler-se «Um lugar para a carreira e categoria de técnico superior - educação social: 1.º [nome] - 16,73 valores; 2.º [nome] - 14,13 valores» e «Um lugar para a carreira e categoria de técnico superior - economia: 1.º [nome] - 17,53 valores».
 
 20 de Junho de 2011. - O Presidente da Câmara, João Luís Teixeira Fernandes.
 

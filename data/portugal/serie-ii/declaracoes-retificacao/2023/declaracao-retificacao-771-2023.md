@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Correção do prazo para elaboração da alteração do PDM - Espaço de Uso Especial Cidade - «Requalificação do Quarteirão e Instalação dos Serviços Municipais - EP07» - Ratificação de despacho
 
-Joaquim Jorge Ferreira, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público, que, a deliberação de 30 de março de 2023 da Câmara Municipal que aprovou o início do procedimento de alteração do Plano Diretor Municipal de Oliveira de Azeméis para redefinição do uso do solo na área correspondente a 1926,96 m2 relativo ao artigo matricial urbano 6978 da União de Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail, e conhecido como o terreno do Parque de Estacionamento da Câmara Municipal e Casa Bento Carqueja, classificado como Espaço de Uso Especial Cidade - «Requalificação do Quarteirão e Instalação dos Serviços Municipais - EP07», no seu ponto 3), sob o título «Prazos para a elaboração da alteração», prevê que a alteração seja elaborada até 15 (quinze) dias após o processo formal de participação pública preventiva.
+Joaquim Jorge Ferreira, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público, que, a deliberação de 30 de março de 2023 da Câmara Municipal que aprovou o início do procedimento de alteração do Plano Diretor Municipal de Oliveira de Azeméis para redefinição do uso do solo na área correspondente a 1926,96 m2 relativo ao artigo matricial urbano 6978 da União de Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, [nome], e conhecido como o terreno do Parque de Estacionamento da Câmara Municipal e Casa Bento Carqueja, classificado como Espaço de Uso Especial Cidade - «Requalificação do Quarteirão e Instalação dos Serviços Municipais - EP07», no seu ponto 3), sob o título «Prazos para a elaboração da alteração», prevê que a alteração seja elaborada até 15 (quinze) dias após o processo formal de participação pública preventiva.
 
 Constata-se que existiu um lapso de escrita no prazo apresentado, pelo que onde se lê «15 dias» deve ler-se «150 dias».
 
@@ -102,7 +104,7 @@ Por deliberação da Câmara Municipal tomada em reunião ordinária realizada n
 
 Deliberação
 
-Está em curso o procedimento para a alteração do Plano Diretor Municipal de Oliveira de Azeméis para redefinição do uso do solo na área correspondente a 1926,96 m2 relativo ao artigo matricial urbano 6978 da União de Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail, e conhecido como o terreno do Parque de Estacionamento da Câmara Municipal e Casa Bento Carqueja, classificado como Espaço de Uso Especial Cidade - "Requalificação do Quarteirão e Instalação dos Serviços Municipais - EP07", cujo início foi aprovado por deliberação de 30 de março de 2023, publicada na 2.ª série do Diário da República, n.º 101, de 25 de maio de 2023, através do [Aviso n.º 10304/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10304-2023-213532907).
+Está em curso o procedimento para a alteração do Plano Diretor Municipal de Oliveira de Azeméis para redefinição do uso do solo na área correspondente a 1926,96 m2 relativo ao artigo matricial urbano 6978 da União de Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, [nome], e conhecido como o terreno do Parque de Estacionamento da Câmara Municipal e Casa Bento Carqueja, classificado como Espaço de Uso Especial Cidade - "Requalificação do Quarteirão e Instalação dos Serviços Municipais - EP07", cujo início foi aprovado por deliberação de 30 de março de 2023, publicada na 2.ª série do Diário da República, n.º 101, de 25 de maio de 2023, através do [Aviso n.º 10304/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10304-2023-213532907).
 
 A referida deliberação no seu ponto 3) sob o título «Prazos para a Elaboração da Alteração» prevê que a alteração seja elaborada até 15 (quinze) dias após o processo formal de participação pública preventiva.
 

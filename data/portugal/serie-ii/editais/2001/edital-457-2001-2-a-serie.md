@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,19 +230,19 @@ e) Curriculum vitae.
 
 14 - O júri terá a seguinte composição:
 
-Presidente - Dr. António Pedro Loureiro Manique.
+Presidente - Dr. [nome].
 
 Vogais efectivos:
 
-Dr.ª Maria José Pagarete dos Santos Cordeiro.
+Dr.ª [nome].
 
-Dr.ª Rosa Leandro Oliveira.
+Dr.ª [nome].
 
 Vogais suplentes:
 
-Dr. Vítor Manuel Lontrão Carola.
+Dr. [nome].
 
-Dr.ª Dina Rocha Araújo.
+Dr.ª [nome].
 
 Em caso de falta ou impedimento do presidente do júri, este será substituído pelo 1.º vogal efectivo.
 

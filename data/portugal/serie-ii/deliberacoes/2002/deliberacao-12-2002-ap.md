@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 12/2002 - AP. - Por deliberação do conselho de administração de 21 de Novembro de 2001:
 
-Guida Maria Marques da Silva Amaral, classificada em 6.º lugar no concurso externo geral de ingresso para enfermeiro de nível 1, publicado no Diário da República, 2.ª série, n.º 33, de 8 de Fevereiro de 2001 - anulado o despacho de nomeação de 22 de Agosto de 2001 e, em virtude de ter recusado o provimento a que tinha direito, será abatida à lista de classificação do referido concurso.
+[nome], classificada em 6.º lugar no concurso externo geral de ingresso para enfermeiro de nível 1, publicado no Diário da República, 2.ª série, n.º 33, de 8 de Fevereiro de 2001 - anulado o despacho de nomeação de 22 de Agosto de 2001 e, em virtude de ter recusado o provimento a que tinha direito, será abatida à lista de classificação do referido concurso.
 
 21 de Novembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

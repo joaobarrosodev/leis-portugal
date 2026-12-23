@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -656,7 +658,7 @@ Artigo 18.º Fornecimento de:
 
 1 - Regulamento do PDM e planta de ordenamento; 51,00
 
-2 - Extrato da planta da RAN e REN; 51,00
+2 - Extrato da planta da [nome]; 51,00
 
 3 - Cópia da planta de síntese de alvará de loteamento; 12,75
 
@@ -1144,7 +1146,7 @@ b) Por Km percorrido. 0,42
 
 13 - Motoniveladora - por hora ou fração; 91,77
 
-14 - Bob Cate - por hora ou fração; 28,04
+14 - [nome] - por hora ou fração; 28,04
 
 Artigo 60.º Venda de materiais de construção:
 
@@ -1170,7 +1172,7 @@ a) Convento dos Capuchos 161,97
 
 b) Solar dos Zagallos 107,98
 
-c) Fórum Municipal "Romeu Correia" 129,57
+c) Fórum Municipal "[nome]" 129,57
 
 3 - Filmagens de natureza comercial: por hora ou fração
 
@@ -1180,7 +1182,7 @@ b) Convento dos Capuchos 215,96
 
 c) Solar dos Zagallos 215,96
 
-d) Fórum Municipal "Romeu Correia" 215,96
+d) Fórum Municipal "[nome]" 215,96
 
 e) Museu da Cidade 215,96
 
@@ -1188,7 +1190,7 @@ e) Museu da Cidade 215,96
 
 4.1 - Dentro do horário de funcionamento dos equipamentos
 
-a) Fórum Municipal "Romeu Correia" 161,97
+a) Fórum Municipal "[nome]" 161,97
 
 b) Centro Cultural Juvenil de Santo Amaro 97,18
 
@@ -1204,7 +1206,7 @@ g) Ponto de Encontro 64,79
 
 4.2 - Fora do horário de funcionamento dos equipamentos
 
-a) Fórum Municipal "Romeu Correia" 242,95
+a) Fórum Municipal "[nome]" 242,95
 
 b) Centro Cultural Juvenil de Santo Amaro 145,77
 
@@ -1220,7 +1222,7 @@ g) Ponto de Encontro 97,18
 
 5 - Sala Polivalente: por hora ou fração
 
-a) Fórum Municipal "Romeu Correia" - Sala "Pablo Neruda" 86,38
+a) Fórum Municipal "[nome]" - Sala "[nome]" 86,38
 
 b) Museu da Cidade 86,38
 
@@ -1232,9 +1234,9 @@ a) Convento dos Capuchos 2,18 a 32,78
 
 b) Solar dos Zagallos 2,18 a 32,78
 
-c) Fórum Municipal "Romeu Correia"- Auditório "Fernando Lopes Graça" 2,18 a 32,78
+c) Fórum Municipal "[nome]"- Auditório "Fernando Lopes Graça" 2,18 a 32,78
 
-d) Fórum Municipal "Romeu Correia" - Sala "Pablo Neruda" 2,18 a 32,78
+d) Fórum Municipal "[nome]" - Sala "[nome]" 2,18 a 32,78
 
 6.2 - Reformados e ou com idade superior a 65 anos Beneficiam de uma redução de 50 % sobre o preço do espetáculo redução 50 %
 
@@ -1424,7 +1426,7 @@ b) 2.º utilizador - 75 %
 
 c) 3.º utilizador e seguintes - 50 %
 
-Artigo 66.º Utilização das Instalações Desportivas dos Pavilhões Municipais do Laranjeiro, Charneca de Caparica, Costa de Caparica, António Gedeão, Anselmo de Andrade e Daniel Sampaio
+Artigo 66.º Utilização das Instalações Desportivas dos Pavilhões Municipais [nome], Charneca de Caparica, Costa de Caparica, [nome], [nome]
 
 1 - Aluguer de Espaços
 
@@ -1708,7 +1710,7 @@ Artigo 82.º Depósito transitório de caixões - Por dia ou fração; 4,50
 
 Artigo 83.º Utilização da Capela 10,25
 
-Artigo 84.º Utilização da sala do velório do cemitério de Vale Flores 20,52
+Artigo 84.º Utilização da sala do velório do cemitério de Vale [morada],52
 
 Artigo 85.º Concessão de terrenos para ampliar e manter jazigos:
 
@@ -1864,7 +1866,7 @@ n) UNOP 14 - Aroeira; 56,46
 
 2 - Por m2 de construção para empreendimentos turisticos e por m2 de área de ocupação de edificações industriais, o valor da taxa é obtido pela aplicação do índice 0,20 ao valor base definido no ponto 1, visando o incentivo ao desenvolvimento económico e turístico do concelho;
 
-3 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setubal (Madan Parque) e em edificações destinadas a Industrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA - isento, visando o incentivo ao desenvolvimento económico e sustentável do concelho;
+3 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setubal ([nome]) e em edificações destinadas a Industrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA - isento, visando o incentivo ao desenvolvimento económico e sustentável do concelho;
 
 4 - Nas operações urbanísticas em áreas em que as infraestruturas não estejam asseguradas pelo loteador ou em lotes constituídos ao abrigo do artigo 6.º, n.º 4 e 5 do Dec. Lei n.º 555/99, de 16 de dezembro, na redação dada pela [Lei n.º 60/2007](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), de 4 de setembro, para além do ponto 1 acresce a aplicação do índice 0,85 do referido ponto 1 em função da área edificável no lote;
 

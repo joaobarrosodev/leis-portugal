@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 788/2000
 
-Deliberação n.º 788/2000. - Por deliberação de 11 de Maio de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi deliberado renovar por mais um ano o contrato de trabalho a termo certo em funções de técnico superior de serviço social, no âmbito do rendimento mínimo garantido, com Carlos Manuel Dias de Sousa. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 788/2000. - Por deliberação de 11 de Maio de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi deliberado renovar por mais um ano o contrato de trabalho a termo certo em funções de técnico superior de serviço social, no âmbito do rendimento mínimo garantido, com [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2000. - O Director, António Carlos Camejo Martins.

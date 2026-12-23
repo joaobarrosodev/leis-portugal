@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ d) Resultado de entrevista, se julgada necessária.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor Cipriano Afonso Pinheiro, professor catedrático da Universidade de Évora.
+Presidente - Doutor [nome], professor catedrático da Universidade de Évora.
 
 Vogais efectivos:
 
-Doutor José Paulo Pimentel Castro Coelho, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Mestre Gonçalo Júdice Pargana Antunes Barradas, director da Escola Superior Agrária de Elvas.
+Mestre [nome], director da Escola Superior Agrária de Elvas.
 
 Vogais suplentes:
 
-Doutor Francisco Luís Mondragão Rodrigues, professor-coordenador da Escola Superior Agrária de Elvas.
+Doutor [nome], professor-coordenador da Escola Superior Agrária de Elvas.
 
-Mestre Noémia do Céu Farinha, professora-adjunta da Escola Superior Agrária de Elvas.
+Mestre [nome], professora-adjunta da Escola Superior Agrária de Elvas.
 
 11 de Janeiro de 2000. - O Presidente, Nuno Manuel Grilo de Oliveira.

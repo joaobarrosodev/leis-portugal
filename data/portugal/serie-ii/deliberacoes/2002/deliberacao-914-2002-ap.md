@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 914/2002 - AP. - Por deliberação do conselho de administração de 28 de Junho de 2001:
 
-João Luís Rodrigues Alves Meira - nomeado na categoria de assistente hospitalar de cirurgia geral, da carreira médica hospitalar, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, com efeitos a partir de 9 de Julho de 2001. O regime de trabalho é o de exclusividade com quarenta e duas horas semanais, a que corresponde o escalão 1, índice 120. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeado na categoria de assistente hospitalar de cirurgia geral, da carreira médica hospitalar, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, com efeitos a partir de 9 de Julho de 2001. O regime de trabalho é o de exclusividade com quarenta e duas horas semanais, a que corresponde o escalão 1, índice 120. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 7 de Março de 2002. - O Administrador Hospitalar, Fernando Neto.

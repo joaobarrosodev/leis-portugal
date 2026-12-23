@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Perante ausência ou impedimento dos titulares dos pelouros, cumpre acautelar, q
 
 Assim, em reunião extraordinária de 07 de abril de 2026, o Conselho Diretivo do IGFSS, I. P. delibera definir as regras de substituição dos seus membros nos seguintes termos:
 
-1 - Em caso de ausência ou impedimento do Presidente, Nuno Venes, será substituído nos termos da Lei pelo Vice-Presidente, Nelson Oliveira, ou na ausência deste pela vogal Sara Ribeiro;
+1 - Em caso de ausência ou impedimento do Presidente, [nome], será substituído nos termos da Lei pelo Vice-Presidente, [nome], ou na ausência deste pela vogal [nome];
 
-2 - Em caso de ausência ou impedimento do Vice-Presidente, Nelson Oliveira, será substituído pelo Presidente, Nuno Venes ou na ausência deste pela vogal, Sara Ribeiro;
+2 - Em caso de ausência ou impedimento do Vice-Presidente, [nome], será substituído pelo Presidente, [nome] ou na ausência deste pela vogal, [nome];
 
-3 - Em caso de ausência ou impedimento da Vogal, Sara Ribeiro, será substituída pelo Presidente, Nuno Venes, ou na ausência deste pelo Vice-Presidente, Nelson Oliveira.
+3 - Em caso de ausência ou impedimento da Vogal, [nome], será substituída pelo Presidente, [nome], ou na ausência deste pelo Vice-Presidente, [nome].
 
 4 - A presente deliberação produz efeitos imediatos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 906/2023
 
-Nos termos do artigo 174.º do Código do Procedimento Administrativo, procede-se à retificação do [Aviso n.º 7426/2023](https://diariodarepublica.pt/dr/detalhe/aviso/7426-2023-211668496), publicado no Diário da República, 2.ª série, n.º 72, de 12 de abril de 2023, respeitante à consolidação definitiva da mobilidade na categoria da técnica superior Sónia Mafalda Mendes da Ressurreição.
+Nos termos do artigo 174.º do Código do Procedimento Administrativo, procede-se à retificação do [Aviso n.º 7426/2023](https://diariodarepublica.pt/dr/detalhe/aviso/7426-2023-211668496), publicado no Diário da República, 2.ª série, n.º 72, de 12 de abril de 2023, respeitante à consolidação definitiva da mobilidade na categoria da técnica superior [nome].
 
 Onde se lê:
 

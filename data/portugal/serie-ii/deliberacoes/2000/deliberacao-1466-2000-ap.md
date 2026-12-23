@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1466/2000 - AP. - Por deliberação de 11 de Agosto de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, e despacho de 30 de Junho de 2000 do director da Faculdade de Ciências Médicas da Universidade Nova de Lisboa:
 
-Maria Arminda Ferreira Amador, técnica de anatomia patológica, citológica e tanatológica de 2.ª classe, do quadro de pessoal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa - autorizada a transferência para o quadro de pessoal do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil.
+[nome], técnica de anatomia patológica, citológica e tanatológica de 2.ª classe, do quadro de pessoal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa - autorizada a transferência para o quadro de pessoal do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil.
 
 19 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

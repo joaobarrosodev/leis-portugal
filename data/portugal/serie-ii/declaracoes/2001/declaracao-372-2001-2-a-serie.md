@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ validation:
 
 Declaração n.º 372/2001 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Setembro de 2001 e por meu despacho de 30 de Outubro de 2001, foram convertidas em definitivas as nomeações, em comissão de serviço, dos seguintes assistentes administrativos destes serviços sociais:
 
-Nuno Miguel Ladeiro Vicente, considerando-se exonerado na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocado na Escola Secundária de Gil Vicente.
+[nome], considerando-se exonerado na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocado na Escola Secundária de Gil [nome].
 
-Sandra Carla de Almeida Afonso, considerando-se exonerada na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocada na Escola dos 2.º e 3.º Ciclos do Ensino Básico Professor Agostinho da Silva.
+[nome], considerando-se exonerada na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocada na Escola dos 2.º e 3.º Ciclos do Ensino Básico Professor [nome].
 
-Armando Henriques de Jesus Rosa, considerando-se exonerado na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocado na Escola Básica 2, 3 dos Olivais.
+[nome], considerando-se exonerado na mesma data do lugar de auxiliar de acção educativa do quadro de vinculação de Lisboa do Ministério da Educação - colocado na Escola Básica 2, 3 dos Olivais.
 
 Pelo mesmo despacho e nos termos dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeito a 1 de Setembro de 2001, foi convertida em definitiva a nomeação provisória do seguinte assistente administrativo destes serviços sociais:
 
-Isabel Maria Almeida Casqueiro, auxiliar de acção educativa em regime de contrato administrativo de provimento na Escola Secundária de Alves Redol.
+[nome], auxiliar de acção educativa em regime de contrato administrativo de provimento na Escola Secundária de Alves Redol.
 
 4 de Dezembro de 2001. - O Presidente do Conselho de Direcção, Fernando José Martins da Palma.

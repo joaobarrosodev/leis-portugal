@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ validation:
 
 O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, na sua reunião de 14 de maio de 2013, deliberou delegar em cada um dos delegados regionais a seguir indicados:
 
-Licenciado César Manuel Oliveira Ferreira - Delegação Regional do Norte;
+Licenciado [nome] - Delegação Regional do Norte;
 
-Mestre Pedro Miguel Martins Miguens Amaro - Delegação Regional do Centro;
+Mestre [nome] - Delegação Regional do Centro;
 
-Licenciado Victor Manuel de Sousa Gil - Delegação Regional de Lisboa e Vale do Tejo;
+Licenciado [nome] - Delegação Regional de Lisboa e Vale do Tejo;
 
-Mestre José Joaquim Palma Rita - Delegação Regional do Alentejo;
+Mestre [nome] - Delegação Regional do Alentejo;
 
-Mestre Carlos Jorge Matias Gonçalves Baía - Delegação Regional do Algarve;
+Mestre [nome] - Delegação Regional do Algarve;
 
 competência para, no âmbito das respetivas delegações regionais, exercerem os seguintes poderes:
 

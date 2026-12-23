@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 33/2004 (2.ª série):
 
-Carlos Manuel Nunes Alves - convertida em definitiva em 27 de Março de 2002, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar de segurança, em comissão de serviço, da Secretaria-Geral do Tribunal da Comarca de Vila Nova de Gaia. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
+[nome] - convertida em definitiva em 27 de Março de 2002, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar de segurança, em comissão de serviço, da Secretaria-Geral do Tribunal da Comarca de Vila Nova de Gaia. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
 
 11 de Fevereiro de 2004. - A Directora de Serviços, Helena Almeida.

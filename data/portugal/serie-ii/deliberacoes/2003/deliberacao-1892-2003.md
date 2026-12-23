@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1892/2003. - Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal de 25 de Novembro de 2003:
 
-Licenciada Sandra Maria Dias Figueiredo, estagiária da carreira técnica superior, em regime de contrato administrativo de provimento - nomeada definitivamente, precedendo aprovação em estágio, técnica superior de 2.ª classe do quadro de pessoal do Instituto Nacional de Medicina Legal.
+Licenciada [nome], estagiária da carreira técnica superior, em regime de contrato administrativo de provimento - nomeada definitivamente, precedendo aprovação em estágio, técnica superior de 2.ª classe do quadro de pessoal do Instituto Nacional de Medicina Legal.
 
 26 de Novembro de 2003. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

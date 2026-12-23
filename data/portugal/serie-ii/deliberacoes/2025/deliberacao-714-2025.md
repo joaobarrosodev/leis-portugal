@@ -4,7 +4,7 @@ id: pt:dre:920033011:por
 title: Deliberação n.º 714/2025
 short_title: null
 summary: Delegação de poderes na diretora de Departamento da Rede Escolar e Projetos do Instituto de Gestão Financeira da
-  Educação (IGeFE, I. P.), Maria Alcina Simões Cardoso.
+  Educação (IGeFE, I. P.), [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 714/2025
 
-No uso da faculdade prevista no n.º 4 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na versão atual, em articulação com o preceituado no n.º 3 do artigo 6.º da [Portaria n.º 185-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-a-2025-915057637) e no n.º 2 do artigo 8.º da [Portaria n.º 185-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-b-2025-915057638), ambas de 14 de abril e, ainda, em obediência ao regime estabelecido nos artigos 44.º a 50.º do Código do Procedimento Administrativo, a Presidente do Conselho Diretivo do IGeFE, I. P., delega na Diretora de Departamento da Rede Escolar e Projetos do IGeFE, I. P., Maria Alcina Simões Cardoso, os poderes que lhe são conferidos, na qualidade de membro das Comissões de Análise criadas por estes regulamentos governamentais, pela alínea b) do artigo 6.º da supracitada [Portaria n.º 185-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-a-2025-915057637) e pela alínea b) do artigo 8.º da supracitada [Portaria n.º 185-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-b-2025-915057638), em conjugação com o disposto no artigo 7.º e no artigo 9.º destes diplomas legais, respetivamente. Dos poderes ora delegados deverá ser feito reporte ao delegante mediante listagem informativa dos atos praticados ao abrigo dos referidos poderes.
+No uso da faculdade prevista no n.º 4 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na versão atual, em articulação com o preceituado no n.º 3 do artigo 6.º da [Portaria n.º 185-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-a-2025-915057637) e no n.º 2 do artigo 8.º da [Portaria n.º 185-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-b-2025-915057638), ambas de 14 de abril e, ainda, em obediência ao regime estabelecido nos artigos 44.º a 50.º do Código do Procedimento Administrativo, a Presidente do Conselho Diretivo do IGeFE, I. P., delega na Diretora de Departamento da Rede Escolar e Projetos do IGeFE, I. P., [nome], os poderes que lhe são conferidos, na qualidade de membro das Comissões de Análise criadas por estes regulamentos governamentais, pela alínea b) do artigo 6.º da supracitada [Portaria n.º 185-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-a-2025-915057637) e pela alínea b) do artigo 8.º da supracitada [Portaria n.º 185-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/185-b-2025-915057638), em conjugação com o disposto no artigo 7.º e no artigo 9.º destes diplomas legais, respetivamente. Dos poderes ora delegados deverá ser feito reporte ao delegante mediante listagem informativa dos atos praticados ao abrigo dos referidos poderes.
 
 27 de maio de 2025. - A Presidente do Conselho Diretivo, Fernanda Maria Duarte Nogueira.
 

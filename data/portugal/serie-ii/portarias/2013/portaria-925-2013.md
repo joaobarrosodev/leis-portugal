@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1202979:por
 title: Portaria n.º 925/2013
 short_title: null
-summary: Prorroga a comissão de serviço do inspetor da Polícia Judiciária Jerónimo Anselmo da Silva Fernandes como oficial
-  de ligação para a República Bolivariana da Venezuela
+summary: Prorroga a comissão de serviço do inspetor da Polícia Judiciária [nome] como oficial de ligação para a República
+  Bolivariana da Venezuela
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Nos termos do n.º 1 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://d
 
 A nomeação é efetuada em regime de comissão de serviço, por três anos prorrogáveis.
 
-Através da Portaria n.º 844/2007, de 12 de setembro, publicada no Diário da República, II Série, n.º 180, de 18 de setembro de 2007, foi Jerónimo Anselmo da Silva Fernandes, inspetor de escalão 8, nomeado oficial de ligação na República Bolivariana da Venezuela.
+Através da Portaria n.º 844/2007, de 12 de setembro, publicada no Diário da República, II Série, n.º 180, de 18 de setembro de 2007, foi [nome], inspetor de escalão 8, nomeado oficial de ligação na República Bolivariana da Venezuela.
 
 Posteriormente, pela Portaria n.º 698/2010, de 28 de junho, publicada no Diário da República, II Série, n.º 188, de 27 de setembro de 2010, foi prorrogada a comissão de serviço do referido inspetor, por mais três anos.
 
 A ação dos oficiais de ligação tem um papel de decisiva importância na luta contra o crime organizado de natureza transnacional, em especial em áreas como o combate ao tráfico de estupefacientes, terrorismo e crimes conexos.
 
-A prorrogação da comissão de serviço do inspetor Jerónimo Anselmo da Silva Fernandes fundamenta-se, em concreto: em urgente conveniência de serviço; nos motivos explanados aquando da sua nomeação em 2007, nomeadamente no facto de a República Bolivariana da Venezuela ser um país com o qual Portugal tem ligações históricas e grande intercâmbio de pessoas e bens, envolvendo, não raro, o trânsito e entrada de estupefacientes na Europa e Portugal, pelo seu posicionamento geoestratégico, ter especiais responsabilidades no controlo e combate ao narcotráfico; no facto de o inspetor se ter adaptado às funções, confirmando deter perfil e revelando um desempenho de alto nível.
+A prorrogação da comissão de serviço do inspetor [nome] fundamenta-se, em concreto: em urgente conveniência de serviço; nos motivos explanados aquando da sua nomeação em 2007, nomeadamente no facto de a República Bolivariana da Venezuela ser um país com o qual Portugal tem ligações históricas e grande intercâmbio de pessoas e bens, envolvendo, não raro, o trânsito e entrada de estupefacientes na Europa e Portugal, pelo seu posicionamento geoestratégico, ter especiais responsabilidades no controlo e combate ao narcotráfico; no facto de o inspetor se ter adaptado às funções, confirmando deter perfil e revelando um desempenho de alto nível.
 
 Assim, ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de novembro, manda o Governo, pela Ministra da Justiça e pelo Secretário de Estado dos Negócios Estrangeiros e da Cooperação, ao abrigo das competências delegadas por Despacho do Ministro de Estado e dos Negócios Estrangeiros n.º 10774-B/2013, de 9 de agosto, publicado no DR, 2.ª Série, n.º 159, de 20 de agosto de 2013, o seguinte:
 
 ###### Artigo único — Prorrogação da comissão de serviço
 
-É prorrogada, a partir de 19 de setembro de 2013 e por um período de três anos, a comissão de serviço de Jerónimo Anselmo da Silva Fernandes, inspetor de escalão 8, nomeado oficial de ligação para a República Bolivariana da Venezuela, através da Portaria n.º 844/2007, de 12 de setembro.
+É prorrogada, a partir de 19 de setembro de 2013 e por um período de três anos, a comissão de serviço de [nome], inspetor de escalão 8, nomeado oficial de ligação para a República Bolivariana da Venezuela, através da Portaria n.º 844/2007, de 12 de setembro.
 
 12 de dezembro de 2013. - A Ministra da Justiça, Paula Maria von Hafe Teixeira da Cruz. - O Secretário de Estado dos Negócios Estrangeiros e da Cooperação, Luís Álvaro Barbosa de Campos Ferreira.
 

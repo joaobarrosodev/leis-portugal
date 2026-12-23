@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 a. TMMA
 
-ASPOFG TMMA 133009 J Duarte Maia Correia BA5
+ASPOFG TMMA [número] J [nome] BA5
 
-ASPOFG TMMA 136395 G Ricardo Filipe Bango Correia BA5
+ASPOFG TMMA [número] G [nome] BA5
 
 b. TMMEL
 
-ASPOFG TMMEL 136381 G Pedro Miguel Coimbra Peixoto Amorim DMA
+ASPOFG TMMEL [número] G [nome]
 
-ASPOFG TMMEL 136396 E Nuno Filipe Teixeira Ramos CFMTFA
+ASPOFG TMMEL [número] E [nome]
 
-ASPOFG TMMEL 136397 C Oscar Fernando Lopes Franco CFMTFA
+ASPOFG TMMEL [número] C [nome]
 
 c. TMMT
 
-ASPOFG TMMT 136383 C Cristiano Henrique Fernandes Lobo de Freitas DMA
+ASPOFG TMMT [número] C [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 20DEZ08.
 
-4 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+4 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.
 
 202359103

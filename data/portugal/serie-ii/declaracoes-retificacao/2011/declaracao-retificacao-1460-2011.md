@@ -5,7 +5,7 @@ title: Declaração de Rectificação n.º 1460/2011
 short_title: null
 summary: Rectifica a deliberação n.º 1777/2011, publicada no Diário da República, 2.ª série, n.º 180, de 19 de Setembro de
   2011, referente à delegação de competências do conselho directivo da Administração Central do Sistema de Saúde, I. P., no
-  seu presidente, Prof. João Carvalho das Neves
+  seu presidente, Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1460/2011
 
-Em virtude de ter sido publicada com inexactidão a deliberação n.º 1777/2011 no Diário da República, 2.ª série, n.º 180, de 19 de Setembro de 2011, referente à delegação de competências do conselho directivo da Administração Central do Sistema de Saúde, I. P., no seu presidente, Prof. João Carvalho das Neves, rectifica-se que onde se lê:
+Em virtude de ter sido publicada com inexactidão a deliberação n.º 1777/2011 no Diário da República, 2.ª série, n.º 180, de 19 de Setembro de 2011, referente à delegação de competências do conselho directivo da Administração Central do Sistema de Saúde, I. P., no seu presidente, Prof. [nome], rectifica-se que onde se lê:
 
 «25 de Agosto de 2011. - O Conselho Directivo: João Carvalho das Neves, presidente - João Gerardo Maurício Wemans, vice-presidente - Fernando Manuel Cardoso Alves da Mota, vice-presidente - Ana Sofia Freitas Monteiro Ferreira, vogal - José Manuel Matos Mota, vogal.»
 

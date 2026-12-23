@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Referência A, B, C, D, E e F:
 
 Presidente:
 
-Dr. Joaquim Américo Correia Nunes - Vogal do Conselho de Administração dos Serviços Municipalizados de Viseu;».
+Dr. [nome] - Vogal do Conselho de Administração dos Serviços Municipalizados de Viseu;».
 
 deve ler-se
 
@@ -105,7 +107,7 @@ Referências A, B, C, D, E e F:
 
 Presidente:
 
-Prof. António da Cunha Lemos - vogal do conselho de administração dos Serviços Municipalizados de Viseu;».
+Prof. [nome] - vogal do conselho de administração dos Serviços Municipalizados de Viseu;».
 
 1 de Junho de 2010. - O Presidente do Conselho de Administração, Fernando de Carvalho Ruas.
 

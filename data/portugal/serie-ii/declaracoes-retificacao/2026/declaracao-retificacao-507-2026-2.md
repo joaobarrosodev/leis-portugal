@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão no [Aviso n.º 13450/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/13450-2026-1128770903), publicado no Diário da República, 2.ª série, n.º 106, de 2 de junho de 2026, onde se lê:
 
-«foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica Isabel Cristina Guimarães Ferreira,»
+«foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica [nome],»
 
 deve ler-se:
 
-«foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica Isabel Cristina Guimarães Ferreira Crujo,»
+«foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica [nome],»
 
 3 de junho de 2026. - A Subdiretora-Geral da Área de Recursos Humanos e Formação, Ângela Santos.
 

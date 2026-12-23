@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Portaria n.º 1240/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que, em 12 de Novembro de 2001, a licenciada Maria de Aires Mendes Aleluia, assessora, da carreira de jurista, do quadro de pessoal do Instituto da Comunicação Social, cessou o exercício de funções dirigentes no cargo de secretária-geral do Ministério da Saúde e que a mesma reúne os requisitos legais exigidos para o provimento na categoria de assessor principal da mesma carreira:
+Considerando que, em 12 de Novembro de 2001, a licenciada [nome], assessora, da carreira de jurista, do quadro de pessoal do Instituto da Comunicação Social, cessou o exercício de funções dirigentes no cargo de secretária-geral do Ministério da Saúde e que a mesma reúne os requisitos legais exigidos para o provimento na categoria de assessor principal da mesma carreira:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Presidência, o seguinte:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 Onde se lê:
 
-«540 - Paulo Alexandre Correia de Sousa Raposo - 01/09/2007»
+«540 - [nome] - 01/09/2007»
 
 deve ler-se:
 
-«540 - Pedro Alexandre Correia de Sousa Raposo - 01/09/2007»
+«540 - [nome] - 01/09/2007»
 
 23 de Junho de 2009. - O Presidente do Conselho Executivo, João António Mourinho Vieira Gomes.
 

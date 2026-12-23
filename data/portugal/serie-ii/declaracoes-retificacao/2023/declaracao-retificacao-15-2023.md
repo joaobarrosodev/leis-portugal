@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 15/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 121, de 24 de junho de 2022, a p. 117, o [Edital n.º 865/2022](https://diariodarepublica.pt/dr/detalhe/edital/865-2022-185156446), relativo à abertura do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor auxiliar na área disciplinar de Informática da Escola de Engenharia desta Universidade, retifica-se que onde se lê «Doutor Nuno Manuel Ferreira Preguiça, Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa» deve ler-se «Doutor Nuno Manuel Ribeiro Preguiça, Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 121, de 24 de junho de 2022, a p. 117, o [Edital n.º 865/2022](https://diariodarepublica.pt/dr/detalhe/edital/865-2022-185156446), relativo à abertura do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor auxiliar na área disciplinar de Informática da Escola de Engenharia desta Universidade, retifica-se que onde se lê «Doutor [nome], Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa» deve ler-se «Doutor [nome], Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa».
 
 9 de dezembro de 2022. - O Reitor, Rui Manuel Costa Vieira de Castro.
 

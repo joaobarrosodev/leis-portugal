@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Acordo Coletivo de Entidade Empregadora Pública celebrado entre a CIMAC - Comunidade Intermunicipal do Alentejo Central e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Acordo Coletivo de Entidade Empregadora Pública celebrado entre a CIMAC - Comunidade Intermunicipal do Alentejo Central, pessoa coletiva de direito público, n.º 509364390, representada por Hortênsia dos Anjos Chegado Menino, que outorga na qualidade de Presidente do Conselho Intermunicipal, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, pessoa coletiva de direito público, n.º 500912742, representada por Vítor Manuel Carrasco e por José Manuel Batista Leitão, que outorgam na qualidade de membros da Direção Nacional, devidamente mandatados para o efeito pela Direção Nacional do STAL.
+Acordo Coletivo de Entidade Empregadora Pública celebrado entre a CIMAC - Comunidade Intermunicipal do Alentejo Central, pessoa coletiva de direito público, n.º 509364390, representada por Hortênsia dos Anjos Chegado Menino, que outorga na qualidade de Presidente do Conselho Intermunicipal, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, pessoa coletiva de direito público, n.º [número], representada por [nome] e por [nome], que outorgam na qualidade de membros da Direção Nacional, devidamente mandatados para o efeito pela Direção Nacional do STAL.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -376,9 +378,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vítor Manuel Carrasco (membro da Direção Nacional, devidamente mandatado para o efeito pela Direção Nacional do STAL).
+[nome] (membro da Direção Nacional, devidamente mandatado para o efeito pela Direção Nacional do STAL).
 
-José Manuel Batista Leitão (membro da Direção Nacional, devidamente mandatado para o efeito pela Direção Nacional do STAL).
+[nome] (membro da Direção Nacional, devidamente mandatado para o efeito pela Direção Nacional do STAL).
 
 Depositado em 20 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 314/2015, a fl. 76 do livro n.º 1.
 

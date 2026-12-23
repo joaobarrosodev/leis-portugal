@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3017/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 12 456/2009, publicado no Diário da República, 2.ª série, n.º 101, de 26 de Maio de 2009, a p. 20 973, rectifica-se que onde se lê «Carlos Jorge Afonso Pereira, técnico superior principal» deve ler-se «Carlos Jorge Afonso Pereira, inspector superior».
+Por ter sido publicado com inexactidão o despacho n.º 12 456/2009, publicado no Diário da República, 2.ª série, n.º 101, de 26 de Maio de 2009, a p. 20 973, rectifica-se que onde se lê «[nome], técnico superior principal» deve ler-se «[nome], inspector superior».
 
 4 de Dezembro de 2009. - A Subinspectora-Geral, Isabel Maria Canha Delgado Figueiredo Vilar.
 

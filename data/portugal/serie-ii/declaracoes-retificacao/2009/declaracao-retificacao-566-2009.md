@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1927378:por
 title: Declaração de Rectificação n.º 566/2009
 short_title: null
-summary: Rectificação da deliberação (extracto) n.º 338/2009, referente a requisição da assistente administrativa Maria Clementina
-  Cabrita Sustelo de Deus Farrôpo
+summary: Rectificação da deliberação (extracto) n.º 338/2009, referente a requisição da assistente administrativa [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 566/2009
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 338/2009, no Diário da República, 2.ª Série, n.º 20, de 29 de Janeiro de 2009, a p. 4416, referente a requisição da assistente administrativa Maria Clementina Cabrita Sustelo de Deus Farrôpo, do quadro de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «para a Secretaria Geral do Ministério das Finanças e da Administração Pública, com efeitos a 29 de Novembro de 2008», deve ler-se «para o Instituto da Segurança Social, I. P., com efeitos a 29 de Dezembro de 2008».
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 338/2009, no Diário da República, 2.ª Série, n.º 20, de 29 de Janeiro de 2009, a p. 4416, referente a requisição da assistente administrativa [nome], do quadro de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «para a Secretaria Geral do Ministério das Finanças e da Administração Pública, com efeitos a 29 de Novembro de 2008», deve ler-se «para o Instituto da Segurança Social, I. P., com efeitos a 29 de Dezembro de 2008».
 
 17 de Fevereiro de 2009. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

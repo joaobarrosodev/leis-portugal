@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Onde se lê:
 
 | Posto | Arma/Serviço | NM | Nome | Data Reserva |
 | --- | --- | --- | --- | --- |
-| Sargento-Chefe | INF | 1920399 | José da Cunha Vaz | 19/12/2023 |
-| Sargento-Chefe | INF | 1920730 | Mário José Fernandes Carvalho | 31/12/2023 |
-| Sargento-Chefe | ADMIL | 1896190 | Nuno Pereira Duarte | 22/12/2023 |
-| Sargento-Ajudante | INF | 1930720 | António Manuel Gaspar Salgueiro | 20/12/2023 |
-| Sargento-Ajudante | ADMIL | 1910004 | Manuel Jacinto Melgão Pina | 31/12/2023 |
+| Sargento-Chefe | INF | [número] | [nome] | 19/12/2023 |
+| Sargento-Chefe | INF | [número] | [nome] | 31/12/2023 |
+| Sargento-Chefe | ADMIL | [número] | [nome] | 22/12/2023 |
+| Sargento-Ajudante | INF | [número] | [nome] | 20/12/2023 |
+| Sargento-Ajudante | ADMIL | [número] | [nome] | 31/12/2023 |
 
 deve ler-se:
 
 | Posto | Arma/serviço | NM | Nome | Data Reserva |
 | --- | --- | --- | --- | --- |
-| Sargento-Mor | INF | 1920399 | José da Cunha Vaz | 19/12/2023 |
-| Sargento-Mor | INF | 1920730 | Mário José Fernandes Carvalho | 31/12/2023 |
-| Sargento-Mor | ADMIL | 1896190 | Nuno Pereira Duarte | 22/12/2023 |
-| Sargento-Chefe | INF | 1930720 | António Manuel Gaspar Salgueiro | 20/12/2023 |
-| Sargento-Chefe | ADMIL | 1910004 | Manuel Jacinto Melgão Pina | 31/12/2023 |
+| Sargento-Mor | INF | [número] | [nome] | 19/12/2023 |
+| Sargento-Mor | INF | [número] | [nome] | 31/12/2023 |
+| Sargento-Mor | ADMIL | [número] | [nome] | 22/12/2023 |
+| Sargento-Chefe | INF | [número] | [nome] | 20/12/2023 |
+| Sargento-Chefe | ADMIL | [número] | [nome] | 31/12/2023 |
 
 28 de junho de 2024. - O Diretor de Departamento de Recursos Humanos, Rui Jorge Ferreira Lima Letras, Brigadeiro-General.
 

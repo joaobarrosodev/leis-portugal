@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 987/2003 (2.ª série)
 
-Portaria n.º 987/2003 (2.ª série). - Considerando que o licenciado Luís Filipe Dias da Silva e Sobral, assessor da carreira de médico veterinário, a exercer o cargo de chefe de divisão de Intervenção Veterinária de Beja, da Direcção Regional de Agricultura do Alentejo, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar, independentemente da cessação do exercício de funções dirigentes;
+Portaria n.º 987/2003 (2.ª série). - Considerando que o licenciado [nome], assessor da carreira de médico veterinário, a exercer o cargo de chefe de divisão de Intervenção Veterinária de Beja, da Direcção Regional de Agricultura do Alentejo, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar, independentemente da cessação do exercício de funções dirigentes;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

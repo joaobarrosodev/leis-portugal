@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,11 +310,11 @@ Estão disponíveis, no piso 0 da Loja do Cidadão de Mafra, os seguintes equipa
 
 a) Duas máquinas de distribuição de senhas: uma da responsabilidade da Unidade de Gestão em parceria com a AMA e uma da responsabilidade da Autoridade Tributária e Aduaneira - Serviço de Finanças de Mafra;
 
-b) Sete monitores LCD (Liquid Crystal Display): três monitores fixados na sala de espera interior, dois no corredor de acesso às entidades e dois fixados na sala de espera exterior;
+b) Sete monitores LCD ([nome]): três monitores fixados na sala de espera interior, dois no corredor de acesso às entidades e dois fixados na sala de espera exterior;
 
 c) Um dispensador de água junto ao corredor de acesso ao WC para pessoas com deficiência ou incapacidade;
 
-d) Uma caixa automática ATM (Automated Teller Machine), instalada na sala de espera interior da Loja.
+d) Uma caixa automática ATM ([nome]), instalada na sala de espera interior da Loja.
 
 ###### Artigo 16.º — Proibição de fumar
 

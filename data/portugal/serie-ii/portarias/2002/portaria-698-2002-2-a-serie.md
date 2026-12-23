@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Portaria n.º 698/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais TABST:
 
-MAJ TABST Q 020245-C, Vítor Manuel Dias Amaral (DGMFA) - conta esta situação desde 1 de Fevereiro de 2002.
+MAJ TABST Q [número], [nome] (DGMFA) - conta esta situação desde 1 de Fevereiro de 2002.
 
 4 de Fevereiro de 2002. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

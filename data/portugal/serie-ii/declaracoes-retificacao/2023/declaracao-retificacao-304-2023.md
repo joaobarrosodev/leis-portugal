@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do disposto nos n.os 2 a 4 do artigo 12.º do Regulamento de Publica�
 
 Onde se lê:
 
-«Sandra Cristina Teixeira Lopes denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Assistente Técnico, a partir de 15 de fevereiro de 2023.»
+«[nome] denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Assistente Técnico, a partir de 15 de fevereiro de 2023.»
 
 deve ler-se:
 
-«Sandra Cristina Teixeira Lopes denunciou o contrato de trabalho em funções públicas por tempo indeterminado, na categoria de assistente técnico, a partir de 15 de fevereiro de 2023.»
+«[nome] denunciou o contrato de trabalho em funções públicas por tempo indeterminado, na categoria de assistente técnico, a partir de 15 de fevereiro de 2023.»
 
 31 de março de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

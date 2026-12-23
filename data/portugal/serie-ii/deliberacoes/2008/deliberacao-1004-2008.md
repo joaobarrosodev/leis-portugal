@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Subdelegação de competências
 
-Nos termos do n.º 2 do artigo 34.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Leiria, homologados pelo despacho n.º 5/97, publicado no Diário da República, 2.ª série, n.º 66, de 19 de Março de 1997, com a alteração homologada pelo despacho n.º 22 741/2001, publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho directivo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 12 de Março de 2008, deliberou, por unanimidade, subdelegar no actual presidente deste conselho, Doutor Carlos Fernando Couceiro de Sousa Neves, a competência, que lhe foi subdelegada no despacho n.º 1472/2008, publicado no Diário da República, 2.ª série, n.º 8, de 11 de Janeiro de 2008, para autorizar que todos quantos exercem funções nesta unidade orgânica, e sempre que o título jurídico que os vincule o permita, se desloquem em serviço público, nomeadamente em funções de representação, controlo, acompanhamento, orientação e recolha de elementos de estudo junto dos serviços ou instituições relacionadas com as funções que exercem, tanto no território nacional como no estrangeiro, qualquer que seja o meio de transporte, nos limites do n.º 12 e sem prejuízo da reserva expressa no n.º 13, ambos daquele despacho n.º 1472/2008.
+Nos termos do n.º 2 do artigo 34.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Leiria, homologados pelo despacho n.º 5/97, publicado no Diário da República, 2.ª série, n.º 66, de 19 de Março de 1997, com a alteração homologada pelo despacho n.º 22 741/2001, publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho directivo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 12 de Março de 2008, deliberou, por unanimidade, subdelegar no actual presidente deste conselho, Doutor [nome], a competência, que lhe foi subdelegada no despacho n.º 1472/2008, publicado no Diário da República, 2.ª série, n.º 8, de 11 de Janeiro de 2008, para autorizar que todos quantos exercem funções nesta unidade orgânica, e sempre que o título jurídico que os vincule o permita, se desloquem em serviço público, nomeadamente em funções de representação, controlo, acompanhamento, orientação e recolha de elementos de estudo junto dos serviços ou instituições relacionadas com as funções que exercem, tanto no território nacional como no estrangeiro, qualquer que seja o meio de transporte, nos limites do n.º 12 e sem prejuízo da reserva expressa no n.º 13, ambos daquele despacho n.º 1472/2008.
 
 A presente deliberação produz efeitos com a sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pelo presidente do conselho directivo na matéria subdelegada desde 16 de Novembro de 2007.
 
-27 de Março de 2008. - O Conselho Directivo: Alzira Maria Ascensão Marques, vice-presidente - Paulo Alexandre Lopes Fernandes, vice-presidente - Maria Dulce Rosário Correia, representante do pessoal não docente - Nelson Rodrigo de Jesus Ribeiro de Matos Ferreira, representante dos estudantes.
+27 de Março de 2008. - O Conselho Directivo: Alzira Maria Ascensão Marques, vice-presidente - Paulo Alexandre Lopes Fernandes, vice-presidente - [nome], representante do pessoal não docente - [nome], representante dos estudantes.

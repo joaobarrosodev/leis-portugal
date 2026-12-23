@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 60/2023
 
-Declara-se que fica sem efeito a inclusão de Carlos Jaime Quintas Lopes, professor do Agrupamento Escolas Gaia Nascente, publicada no Diário da República, n.º 47, 2.ª série, de 7 de março de 2023 ([Aviso n.º 4781/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4781-2023-208272439)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor do Agrupamento Escolas Gaia Nascente, publicada no Diário da República, n.º 47, 2.ª série, de 7 de março de 2023 ([Aviso n.º 4781/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4781-2023-208272439)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2023-06-30. - O Diretor Central, Vasco Sérgio Costa.
 

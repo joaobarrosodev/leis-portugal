@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2901711:por
 title: Aviso (extracto) n.º 7764/2007
 short_title: null
-summary: Alteração de designação social para Toyota Caetano Portugal, S. A.
+summary: Alteração de designação social para [nome], S. A.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Aviso (extracto) n.º 7764/2007
 
-Para conhecimento das entidades referidas no n.º 4 do artigo 6.º e nas alíneas a) e b) do artigo 7.º do [Decreto-Lei n.º 129/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1983-310413), de 14 de Março, informa-se que o fornecedor Salvador Caetano IMVT, S. A., com sede na Avenida de Vasco da Gama, 1410, Vila Nova de Gaia, titular dos contratos públicos de aprovisionamento n.os 412 019 e 412 020 (grupo 1 - veículos ligeiros de passageiros), 412 043 (grupo 2 - veículos ligeiros de mercadorias), 412 059 (grupo 3 - veículos pesados de passageiros), 412 070 (grupo 4 - veículos pesados de mercadorias) e 412 084 (grupo 5 - veículos especiais) constantes no anexo da portaria n.º 461/2004 (2.ª série), de 24 de Abril, em cumprimento do disposto no artigo 12.º do caderno de encargos, relativo aos contratos públicos de aprovisionamento de veículos automóveis e motociclos, equipamentos e peças, comunicou à Direcção-Geral do Património a seguinte alteração:
+Para conhecimento das entidades referidas no n.º 4 do artigo 6.º e nas alíneas a) e b) do artigo 7.º do [Decreto-Lei n.º 129/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1983-310413), de 14 de Março, informa-se que o fornecedor [nome], S. A., com sede na Avenida de Vasco da Gama, 1410, Vila Nova de Gaia, titular dos contratos públicos de aprovisionamento n.os 412 019 e 412 020 (grupo 1 - veículos ligeiros de passageiros), 412 043 (grupo 2 - veículos ligeiros de mercadorias), 412 059 (grupo 3 - veículos pesados de passageiros), 412 070 (grupo 4 - veículos pesados de mercadorias) e 412 084 (grupo 5 - veículos especiais) constantes no anexo da portaria n.º 461/2004 (2.ª série), de 24 de Abril, em cumprimento do disposto no artigo 12.º do caderno de encargos, relativo aos contratos públicos de aprovisionamento de veículos automóveis e motociclos, equipamentos e peças, comunicou à Direcção-Geral do Património a seguinte alteração:
 
-Mudou a denominação social da sociedade para Toyota Caetano Portugal, S. A.
+Mudou a denominação social da sociedade para [nome], S. A.
 
 12 de Fevereiro de 2007. - O Director-Geral, Carlos Durães da Conceição.
 

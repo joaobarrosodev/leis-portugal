@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 09 de março de 2012.
 
-Firmino David Campos Lima, Cabo de infantaria n.º 1970808, da Unidade de Apoio Geral do CARI da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de infantaria n.º [número], da Unidade de Apoio Geral do CARI da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-3 de abril de 2012. - O Diretor de Justiça e Disciplina, em Substituição, José Fernando Magalhães Gaspar, Ten. Cor. Inf.ª
+3 de abril de 2012. - O Diretor de Justiça e Disciplina, em Substituição, [nome], Ten. Cor. Inf.ª
 
 205989582

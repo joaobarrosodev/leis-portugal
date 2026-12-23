@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ b) Declaração subscrita pelo revisor oficial de contas que assinou o relatóri
 
 ###### Artigo 7.º — Envio de documentação e pagamento
 
-1 - Toda a documentação deverá ser remetida através do Balcão Único (BU) disponibilizado no site da Ordem para o efeito ou para o endereço eletrónico inscricao@oroc.pt
+1 - Toda a documentação deverá ser remetida através do Balcão Único (BU) disponibilizado no site da Ordem para o efeito ou para o endereço eletrónico [número]
 
 2 - No ato de candidatura deverá ser efetuado o pagamento do emolumento estabelecido no Regulamento de Taxas e Emolumentos e ser remetido o seu comprovativo junto com o requerimento mencionado no ponto anterior.
 

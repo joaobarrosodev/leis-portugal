@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 61/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 2 de Dezembro de 2003, proferida por competência própria:
 
-Virgínia Manel Pipa Caetano, técnica de diagnóstico e terapêutica de 2.ª classe, área de farmácia, com nomeação provisória do quadro de pessoal desta Maternidade - exonerada das suas funções por força do disposto no n.º 10 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 5 de Dezembro de 2003.
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe, área de farmácia, com nomeação provisória do quadro de pessoal desta Maternidade - exonerada das suas funções por força do disposto no n.º 10 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 5 de Dezembro de 2003.
 
 4 de Dezembro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

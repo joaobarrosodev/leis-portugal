@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1485/2000 - AP. - Por deliberações do conselho de administração de 19 de Julho de 2000:
 
-Olga Maria Pereira Gonçalves - nomeada assistente de medicina interna, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
+[nome] - nomeada assistente de medicina interna, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
 
-Paulo José Roque Marçal - nomeado assistente de medicina interna, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Agosto de 2000.
+[nome] - nomeado assistente de medicina interna, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Agosto de 2000.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

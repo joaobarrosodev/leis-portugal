@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ onde se lê: licenciatura em Contabilidade e Fiscalidade
 
 deve ler-se: licenciatura em Contabilidade e Administração, no ramo de Fiscalidade; e
 
-onde se lê: igfinancas@idf.min-financas.pt
+onde se lê: [número]
 
-deve ler-se: igfinancas@igf.min-financas.pt
+deve ler-se: [número]
 
 16 de Junho de 2009. - O Inspector-Geral, José Maria Teixeira Leite Martins.
 

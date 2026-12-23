@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 185/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Lisboa (Zona Central) de 27 de Setembro de 2005:
 
-Maria Leonor Bentes Paixão, assistente hospitalar de estomatologia do quadro transitório do Hospital de São José - autorizada a reclassificação profissional com efeitos à mesma data para a categoria de assistente hospitalar de cirurgia maxilo-facial, por aplicação do disposto no n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
+[nome], assistente hospitalar de estomatologia do quadro transitório do Hospital de São José - autorizada a reclassificação profissional com efeitos à mesma data para a categoria de assistente hospitalar de cirurgia maxilo-facial, por aplicação do disposto no n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
 
 25 de Novembro de 2005. - O Director de Serviços de Gestão de Recursos Humanos, Inácio Oliveira.

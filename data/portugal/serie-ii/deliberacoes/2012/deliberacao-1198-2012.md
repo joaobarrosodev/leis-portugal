@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1076425:por
 title: Deliberação n.º 1198/2012
 short_title: null
-summary: Autorização da acumulação de funções privadas a Solange Coutinho Martins
+summary: Autorização da acumulação de funções privadas a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1198/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 27 de março de 2012, foi autorizado a Solange Coutinho Martins, Técnica de Diagnostico e Terapêutica de 1.ª Classe - Terapia da Fala, o exercício de funções no Centro Médico dos Bombeiros de Portimão, em regime de acumulação de funções privadas, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 27 de março de 2012, foi autorizado a [nome], Técnica de Diagnostico e Terapêutica de 1.ª Classe - Terapia da Fala, o exercício de funções no Centro Médico dos Bombeiros de Portimão, em regime de acumulação de funções privadas, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
 
-23 de agosto de 2012. - Vogal do Conselho de Administração, Dr. Francisco José de Matos Viegas Gouveia Coutinho.
+23 de agosto de 2012. - Vogal do Conselho de Administração, Dr. [nome].
 
 206341825

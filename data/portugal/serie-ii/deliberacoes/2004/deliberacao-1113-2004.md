@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1113/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 5 de Agosto de 2004:
 
-Elsa Maria Rebelo, assistente administrativa, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social/Coimbra - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social/Coimbra - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Jorge Manuel Gaspar Casaleiro, anteriormente vinculado em regime de contrato ao Ministério da Defesa Nacional, com o posto de cabo-adjunto na especialidade de escriturário, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, na situação de disponibilidade desde 23 de Outubro de 2001 - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social/Coimbra, na categoria de assistente administrativo principal, escalão 1, índice 222.
+[nome], anteriormente vinculado em regime de contrato ao Ministério da Defesa Nacional, com o posto de cabo-adjunto na especialidade de escriturário, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, na situação de disponibilidade desde 23 de Outubro de 2001 - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social/Coimbra, na categoria de assistente administrativo principal, escalão 1, índice 222.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No ponto VIII, «Júri do concurso», onde se lê:
 
-«Margarida Maria Henriques Mesquita Barros, professora associada na Faculdade de Ciências da Universidade do Porto;»
+«[nome], professora associada na Faculdade de Ciências da Universidade do Porto;»
 
 deve ler-se:
 
-«Margarida Maria Henriques Mesquita Bastos, professora associada na Faculdade de Ciências da Universidade do Porto.»
+«[nome], professora associada na Faculdade de Ciências da Universidade do Porto.»
 
 27 de janeiro de 2023. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

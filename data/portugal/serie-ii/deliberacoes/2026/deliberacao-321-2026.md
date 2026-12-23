@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1073619846:por
 title: Deliberação n.º 321/2026
 short_title: null
-summary: Cessação da comissão de serviço do mestre Rui Miguel Amorim de Velasco Martins como diretor de Serviços de Estudos,
-  Avaliação e Prospetiva neste Instituto.
+summary: Cessação da comissão de serviço do mestre [nome] como diretor de Serviços de Estudos, Avaliação e Prospetiva neste
+  Instituto.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 321/2026
 
-Nos termos e para os efeitos do disposto do artigo 4.º da Lei do Trabalho em Funções Públicas, aprovada e publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação, articulado com a alínea i), do n.º 1, do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que, o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. por deliberação IMT-CD/2026/274 de 25 de fevereiro de 2026 aceitou o pedido de cessação da comissão de serviço do mestre Rui Miguel Amorim de Velasco Martins, como Diretor de Serviços de Estudos, Avaliação e Prospetiva neste instituto, cargo de direção intermédia de 1.º grau, com efeitos a 28 de fevereiro de 2026.
+Nos termos e para os efeitos do disposto do artigo 4.º da Lei do Trabalho em Funções Públicas, aprovada e publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação, articulado com a alínea i), do n.º 1, do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que, o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. por deliberação IMT-CD/2026/274 de 25 de fevereiro de 2026 aceitou o pedido de cessação da comissão de serviço do mestre [nome], como Diretor de Serviços de Estudos, Avaliação e Prospetiva neste instituto, cargo de direção intermédia de 1.º grau, com efeitos a 28 de fevereiro de 2026.
 
 10 de março de 2026. - O Conselho Diretivo: João Jesus Caetano, presidente - Pedro Miguel Silva, vogal.
 

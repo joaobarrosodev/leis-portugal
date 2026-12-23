@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,14 +100,14 @@ Assim, de acordo com o disposto nos n.os 1 e 4 do artigo 6.º do Regulamento da 
 
 2 - A Subcomissão a que se refere o número anterior é composta pelos seguintes membros da Comissão da Farmacopeia Portuguesa:
 
-Dr. José António Damas Móra (presidente).
+Dr. [nome] (presidente).
 
-Dr. Manuel de Jesus Vieira da Silva.
+Dr. [nome].
 
-Professora Maria Fernanda Coelho Guedes Bahia.
+Professora [nome].
 
-Professora Maria Helena Cabral Marques.
+Professora [nome].
 
-Dr.ª Maria Isilda da Silva Jacinto Marques Louro.
+Dr.ª [nome].
 
 14 de Junho de 2000. - Pelo Conselho de Administração, (Assinatura ilegível.)

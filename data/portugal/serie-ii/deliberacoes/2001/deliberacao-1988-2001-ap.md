@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1988/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Outubro de 2001:
 
-António Manuel Pereira de Almeida Xavier - nomeado em comissão de serviço precedendo estágio, por urgente conveniência de serviço, com efeitos a 11 de Outubro de 2001, para a categoria de técnico de informática do grau I, nível I, do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos do n.º 6 do artigo 6.º e artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro e [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, a que corresponde o escalão 1, índice 320.
+[nome] - nomeado em comissão de serviço precedendo estágio, por urgente conveniência de serviço, com efeitos a 11 de Outubro de 2001, para a categoria de técnico de informática do grau I, nível I, do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos do n.º 6 do artigo 6.º e artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro e [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, a que corresponde o escalão 1, índice 320.
 
 Esta nomeação converter-se-á em definitiva em 22 de Novembro de 2001, por ter iniciado o estágio em comissão de serviço em 22 de Novembro de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 1104/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde do Bonfim e Batalha - Unidade da Batalha:
 
-Daniela Filipa Costa Fernandes - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Marta Alexandra Branco Rocha - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
 Centro de Saúde do Bonfim e Batalha - Unidade do Bonfim:
 
-Carla Alexandra Fernandes Silva Ramos - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Cátia Regina Alves Bento - início em 27 de Novembro de 2004.
+[nome] - início em 27 de Novembro de 2004.
 
-Gisela Alexandra Leitão Cerqueira - início em 7 de Dezembro de 2004.
+[nome] - início em 7 de Dezembro de 2004.
 
-Joana Andreia Gomes Ferreira - início em 21 de Dezembro de 2004.
+[nome] - início em 21 de Dezembro de 2004.
 
-José Alberto Garcia Azevedo Alves - início em 30 de Dezembro de 2004.
+[nome] - início em 30 de Dezembro de 2004.
 
-Maria Amélia Dourado Rodrigues - início em 27 de Novembro de 2004.
+[nome] - início em 27 de Novembro de 2004.
 
-Rui Manuel Pinto Fernandes - início em 30 de Novembro de 2004.
+[nome] - início em 30 de Novembro de 2004.
 
 Centro Diagnóstico Pneumológico:
 
-Cristina Alexandra Silva Santos - início em 3 de Dezembro de 2004.
+[nome] - início em 3 de Dezembro de 2004.
 
-Maria Isabel Mangonga - início em 8 de Dezembro de 2004.
+[nome] - início em 8 de Dezembro de 2004.
 
 Centro de Sáude de Valongo e Ermesinde - Unidade de Ermesinde:
 
-Ana Patrícia Teles Carmo - início em 30 de Novembro de 2004.
+[nome] - início em 30 de Novembro de 2004.
 
 28 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e Recursos Humanos, Maria Leonor Eirado.

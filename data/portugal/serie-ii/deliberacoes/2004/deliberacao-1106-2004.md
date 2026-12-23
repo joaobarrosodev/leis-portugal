@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Plano de estudos
 
 2 - Para a conclusão do curso o aluno deverá obter um total de 50 ECTS, de entre as disciplinas constantes dos quadros I e II anexos, sem prejuízo do disposto no número seguinte.
 
-3 - Pelo menos 40 ECTS deverão ser obtidos de entre as disciplinas do quadro I, com inclusão obrigatória das disciplinas de Análises Aerobiológicas e de Alergologia.
+3 - Pelo menos 40 ECTS deverão ser obtidos de entre as disciplinas do quadro I, com inclusão obrigatória das disciplinas de Análises [nome].
 
 4 - As unidades curriculares oferecidas em cada edição do curso serão as indicadas pela comissão do curso.
 
@@ -202,7 +204,7 @@ Epidemiologia ... 3 ... Saúde.
 
 Análises Aerobiológicas ... 3 ... Ciências Biológicas.
 
-Alergologia ... 3 ... Saúde.
+[nome] ... 3 ... Saúde.
 
 QUADRO II
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 430/2002 - AP. - Por deliberação de 15 de Janeiro de 2002 d
 
 Autorizada a prorrogação do regime de trabalho de horário acrescido atribuído aos enfermeiros do Centro de Saúde de São João da Pesqueira abaixo indicados, pelo período de seis meses, com efeitos a 1 de Novembro de 2001:
 
-Margarida Marília Pessanha Seixas Sobral, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Isabel Maria Ramos Balça, enfermeira.
+[nome], enfermeira.
 
-Maria Adelaide Ladeiras Gregório Rodrigues, enfermeira.
+[nome], enfermeira.
 
 24 de Janeiro de 2002. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

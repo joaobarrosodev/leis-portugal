@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,107 +89,107 @@ Deliberação do Conselho Superior do Ministério Público de 4 de Março de 201
 
 Nomeados procuradores-adjuntos, em regime de destacamento, como auxiliares, com efeitos a partir de 1 de Março de 2011, até à realização do próximo movimento de magistrados do Ministério Público, para as comarcas onde presentemente se encontram, os seguintes magistrados:
 
-Lic. Pedro José Rodrigues de Figueiredo - S. João da Madeira
+Lic. [nome] - S. João da Madeira
 
-Lic. Ana Mercedes da Silva Claro Oubiña - Baixo Vouga - Aveiro
+Lic. [nome] - Baixo Vouga - Aveiro
 
-Lic. Carolina Menéres Pimentel Berhan da Costa - Cascais
+Lic. [nome] - Cascais
 
-Lic. Sofia Alexandra Ferreira da Silva Rodrigues - Braga
+Lic. [nome] - Braga
 
-Lic. Tânia Teresa Almeida Gomes Gouveia Albuquerque - Setúbal
+Lic. [nome] - Setúbal
 
-Lic. Maria Antónia Graça Rocha - Beja
+Lic. [nome] - Beja
 
-Lic. Ana Filipa Lagos de Matos Lopes de Oliveira Magalhães - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Catarina Susana Oliveira e Sousa Esteves de Azevedo - Santa Comba Dão
+Lic. [nome] - Santa Comba Dão
 
-Lic. Carla Cristina da Cruz Baguim - Vila Nova de Famalicão
+Lic. [nome] - Vila Nova de Famalicão
 
-Lic. Daniela Santos d'Évora - Tomar
+Lic. [nome] - Tomar
 
-Lic. Anabela da Silva Duarte - Espinho
+Lic. [nome] - Espinho
 
-Lic. Artur Jorge da Costa Batista - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Rute Carina Cardoso da Silva dos Santos Almeida - S. João da Madeira
+Lic. [nome] - S. João da Madeira
 
-Lic. Sara Freitas de Sá Lalanda Grácio - Seixal
+Lic. [nome] - Seixal
 
-Lic. Ana Maria Ferreira Marques - Matosinhos
+Lic. [nome] - Matosinhos
 
-Lic. Pedro Manuel Simões da Cruz - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Inês Sofia Moreira Gonçalves - Braga
+Lic. [nome] - Braga
 
-Lic. Ana Isabel de Sousa Fernandes - Oliveira de Azeméis
+Lic. [nome] - Oliveira de Azeméis
 
-Lic. Brízida Isabel da Inês Miguel - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Cristiano Lopes Germano - Alcobaça
+Lic. [nome] - Alcobaça
 
-Lic. Carla Cristina Martins Ramalhosa - Abrantes
+Lic. [nome] - Abrantes
 
-Lic. Ciria Cátia Gomes Falcão - Santo Tirso
+Lic. [nome] - Santo Tirso
 
-Lic. David Emanuel dos Santos Soeiro - Póvoa de Varzim
+Lic. [nome] - Póvoa de Varzim
 
-Lic. Ana Isabel Carapinha Semião - Montemor-o-Velho
+Lic. [nome] - Montemor-o-Velho
 
-Lic. Cláudia Rita Bonucci Pias Pereira - Braga
+Lic. [nome] - Braga
 
-Lic. Teresa Preciosa Barreto Amorim - Viana do Castelo
+Lic. [nome] - Viana do Castelo
 
-Lic. Maria Isabel da Silva Conceição - Ponte de Lima
+Lic. [nome] - Ponte de Lima
 
-Lic. Maria do Céu Almeida Alves Lopes - Viana do Castelo
+Lic. [nome] - Viana do Castelo
 
-Lic. Paula Alexandra Marques Morgado - Mangualde
+Lic. [nome] - Mangualde
 
-Lic. Andreia Isabel de Oliveira Silva Coelho Santos - Vila Real
+Lic. [nome] - Vila Real
 
-Lic. Paulo Jorge Sampaio da Cruz Magalhães - Leiria
+Lic. [nome] - Leiria
 
-Lic. Carla Sofia Baptista Ferreira da Silva - S. Pedro do Sul
+Lic. [nome] - S. Pedro do Sul
 
-Lic. Gabriela Cecília de Carvalho Salta Mota Gouveia - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Ana Sofia Prata Oliveira Laranjeira da Silva - Leiria
+Lic. [nome] - Leiria
 
-Lic. Helena Margarida Gil de Almeida Gabriel - Évora
+Lic. [nome] - Évora
 
-Lic. Ana Rita da Silva Dias dos Santos - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Cristina Isabel Fernandes Pereira Gameiro - Santarém
+Lic. [nome] - Santarém
 
-Lic. Ana Margarida de Matos Monteiro - Covilhã
+Lic. [nome] - Covilhã
 
-Lic. Maria Leonor da Silva Magalhães - Cascais
+Lic. [nome] - Cascais
 
-Lic. Sílvia Mavilde Rodrigues Lima Ribeiro - Seia
+Lic. [nome] - Seia
 
-Lic. Bruno André Pereira Castro - Seia
+Lic. [nome] - Seia
 
-Lic. Augusto Ferreira Miranda - Albufeira
+Lic. [nome] - Albufeira
 
-Lic. Alexandre Yvin Aleixo - Oeiras
+Lic. [nome] - Oeiras
 
-Lic. Nuno Rodrigo Rosa Paixão - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Isabel Dolores de Aguiar Melo - Loulé
+Lic. [nome] - Loulé
 
-Lic. Sara Maria dos Santos Albuquerque Barroso - Grande Lisboa Noroeste - Sintra
+Lic. [nome] - Grande Lisboa Noroeste - Sintra
 
-Lic. Maria de Fátima Pires Rita Coelho - Santiago do Cacém
+Lic. [nome] - Santiago do Cacém
 
-Lic. Cátia Patrícia da Silva Rosa - Évora
+Lic. [nome] - Évora
 
-Lic. Vera Filipa Inácio de Sá e Seixas - Évora
+Lic. [nome] - Évora
 
-Lic. Maria da Conceição Prudêncio Copeto - Portimão
+Lic. [nome] - Portimão
 
-Lic. Paulo Manuel Lemos Beleza Sepúlveda - Portimão
+Lic. [nome] - Portimão
 
 Os efeitos acima reportados estão condicionados à obtenção do respectivo cabimento da verba por parte da Direcção-Geral da Administração da Justiça.
 

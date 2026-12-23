@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Apesar do presente regulamento ter como objectivo principal estabelecer a estrut
 
 3 - Localização
 
-3.1 - Entre o Jardim Trindade Coelho e o Largo Duarte Pacheco
+3.1 - Entre o Jardim [nome] e o Largo Duarte Pacheco
 
 4 - Horário de funcionamento
 
@@ -182,7 +184,7 @@ Convento de São Francisco
 
 5200-244 Mogadouro
 
-Tel: 279 340 100 Fax: 279 341 874
+Tel: [número] Fax: [número]
 
 e-mail: geral@mogadouro.pt
 

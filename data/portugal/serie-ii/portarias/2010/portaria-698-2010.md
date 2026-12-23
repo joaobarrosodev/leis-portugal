@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1597567:por
 title: Portaria n.º 698/2010
 short_title: null
-summary: Prorroga por um período de três anos, a partir de 19 de Setembro de 2010, a comissão de serviço de Jerónimo Anselmo
-  da Silva Fernandes como oficial de ligação na República Bolivariana da Venezuela
+summary: Prorroga por um período de três anos, a partir de 19 de Setembro de 2010, a comissão de serviço de [nome] como oficial
+  de ligação na República Bolivariana da Venezuela
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Nos termos do n.º 1 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://d
 
 A nomeação é efectuada em regime de comissão de serviço, por três anos, prorrogáveis.
 
-Através da Portaria n.º 844/2007, de 18 de Setembro, foi Jerónimo Anselmo da Silva Fernandes, inspector de escalão 8, nomeado oficial de ligação na República Bolivariana da Venezuela.
+Através da Portaria n.º 844/2007, de 18 de Setembro, foi [nome], inspector de escalão 8, nomeado oficial de ligação na República Bolivariana da Venezuela.
 
 A acção dos oficiais de ligação tem um papel de decisiva importância na luta contra o crime organizado de natureza transnacional, em especial em áreas como o combate ao tráfico de estupefacientes, terrorismo e crimes conexos.
 
-A prorrogação da comissão de serviço do inspector Jerónimo Anselmo da Silva Fernandes fundamenta-se, em concreto: em urgente conveniência de serviço; nos motivos explanados em 2007, nomeadamente no facto de a República Bolivariana da Venezuela ser um país com o qual Portugal tem ligações históricas e grande intercâmbio de pessoas e bens, envolvendo, não raro, o trânsito e entrada de estupefacientes na Europa, e Portugal, pelo seu posicionamento geoestratégico, ter especiais responsabilidades no controlo e combate ao narcotráfico; no facto de o funcionário se ter adaptado perfeitamente às funções, confirmando deter perfil adequado e revelando um desempenho de alto nível.
+A prorrogação da comissão de serviço do inspector [nome] fundamenta-se, em concreto: em urgente conveniência de serviço; nos motivos explanados em 2007, nomeadamente no facto de a República Bolivariana da Venezuela ser um país com o qual Portugal tem ligações históricas e grande intercâmbio de pessoas e bens, envolvendo, não raro, o trânsito e entrada de estupefacientes na Europa, e Portugal, pelo seu posicionamento geoestratégico, ter especiais responsabilidades no controlo e combate ao narcotráfico; no facto de o funcionário se ter adaptado perfeitamente às funções, confirmando deter perfil adequado e revelando um desempenho de alto nível.
 
 Assim, ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Justiça, o seguinte:
 
-É prorrogada, a partir de 19 de Setembro de 2010 e por um período de três anos, a comissão de serviço de Jerónimo Anselmo da Silva Fernandes, inspector de escalão 8, nomeado oficial de ligação para a República Bolivariana da Venezuela através da Portaria n.º 844/2007, de 18 de Setembro.
+É prorrogada, a partir de 19 de Setembro de 2010 e por um período de três anos, a comissão de serviço de [nome], inspector de escalão 8, nomeado oficial de ligação para a República Bolivariana da Venezuela através da Portaria n.º 844/2007, de 18 de Setembro.
 
 28 de Junho de 2010. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Justiça, Alberto de Sousa Martins.
 

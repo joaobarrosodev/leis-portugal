@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ O Espaço Cowork da CIM do Tâmega e Sousa está acessível a trabalhadores e tr
 
 1 - O Espaço Cowork tem as suas instalações no piso 0 e 2 do Edifício Sede da CIM do Tâmega e Sousa, sito na Avenida José Júlio, 42, 4560-547 Penafiel
 
-2 - A gestão e a promoção do espaço são asseguradas pela CIM do Tâmega Sousa, através do Secretariado Executivo.
+2 - A gestão e a promoção do espaço são asseguradas pela [nome], através do Secretariado Executivo.
 
 ### Capítulo II — Horário de funcionamento
 
@@ -235,7 +237,7 @@ b) É disponibilizado um conjunto de serviços de apoio administrativo que inclu
 
 8 - As salas de reuniões estão disponíveis para uso por parte das pessoas utilizadoras mediante marcação prévia, através de meios eletrónicos, e sujeitas a disponibilidade.
 
-9 - Para efeitos do disposto no número anterior a marcação será efetuada através de plataforma eletrónica com a autenticação a ser efetuada através de login e password ou, em caso de indisponibilidade desta, através de correio eletrónico enviado para o endereço espaço.cowork@cimtamegaesousa.pt, devendo neste caso indicar os dados solicitados no contrato de utilização.
+9 - Para efeitos do disposto no número anterior a marcação será efetuada através de plataforma eletrónica com a autenticação a ser efetuada através de login e password ou, em caso de indisponibilidade desta, através de correio eletrónico enviado para o endereço [número], devendo neste caso indicar os dados solicitados no contrato de utilização.
 
 10 - A utilização do espaço terá a duração de um ano, podendo ser objeto de renovação por igual período, caso não haja situações em lista de espera em que, neste caso, aplicar-se-ão os critérios de seleção previstos no presente Regulamento.
 
@@ -305,7 +307,7 @@ O presente Regulamento entra em vigor no dia útil seguinte ao da sua publicaç�
 
 Contrato de utilização do Espaço Cowork da Comunidade Intermunicipal do Tâmega e Sousa
 
-Como Primeiro/a Outorgante: ___, portador do cartão de cidadão n.º ___, com validade até ___, com domicílio profissional na Avenida José Júlio, 42, 4560-547 Penafiel, que outorga na qualidade de Primeiro Secretário do Secretário Executivo Intermunicipal da Comunidade Intermunicipal do Tâmega e Sousa, com sede na Avenida José Júlio, 42, 4560-547 Penafiel, com o número de pessoa coletiva 508889910, e em nome da mesma outorgado no uso da competência que lhe é conferida pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023).
+Como Primeiro/a Outorgante: ___, portador do cartão de cidadão n.º ___, com validade até ___, com domicílio profissional na Avenida [morada], [morada] Penafiel, que outorga na qualidade de Primeiro Secretário do Secretário Executivo Intermunicipal da Comunidade Intermunicipal do Tâmega e Sousa, com sede na Avenida José Júlio, 42, 4560-547 Penafiel, com o número de pessoa coletiva 508889910, e em nome da mesma outorgado no uso da competência que lhe é conferida pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023).
 
 Como Segundo/a Outorgante:
 
@@ -387,7 +389,7 @@ Denúncia do contrato
 
 1 - O contrato poderá ser denunciado pelo/a segundo/a outorgante, desde que comunicado com a antecedência mínima de 30 (trinta) dias sob a data do seu término.
 
-2 - Para efeitos do número anterior, a denúncia será operada através de comunicação por correio eletrónico e para o endereço da conta institucional (espaço.cowork@cimtamegaesousa.pt) do/a primeiro/a outorgante, nos termos do artigo 112.º CPA.
+2 - Para efeitos do número anterior, a denúncia será operada através de comunicação por correio eletrónico e para o endereço da conta institucional ([número]) do/a primeiro/a outorgante, nos termos do artigo 112.º CPA.
 
 Cláusula 9.ª
 

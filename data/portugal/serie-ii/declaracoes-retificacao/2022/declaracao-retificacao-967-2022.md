@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,51 +111,51 @@ Por terem sido publicados com inexatidão no Diário da República, 2.ª série,
 
 No parágrafo, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor Jorge Manuel Coutinho de Abreu, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor João Carlos da Conceição Leal Amado, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor João Carlos Simões Gonçalves Loureiro, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 [Edital n.º 1671/2022](https://diariodarepublica.pt/dr/detalhe/edital/1671-2022-203260992), abertura de procedimento concursal de promoção para a categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Empresariais, da Faculdade de Direito, com a referência IT136-22-11968.
 
 No parágrafo, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor Jorge Manuel Coutinho de Abreu, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor João Carlos da Conceição Leal Amado, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor Jorge Manuel Coutinho de Abreu, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 [Edital n.º 1672/2022](https://diariodarepublica.pt/dr/detalhe/edital/1672-2022-203260993), abertura de procedimento concursal de promoção na categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Económicas, da Faculdade de Direito, com a referência IT136-22-11967.
 
 No parágrafo, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor Manuel Carlos Lopes Porto, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor Jorge Manuel Coutinho de Abreu, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor Manuel Carlos Lopes Porto, Professor Catedrático Aposentado da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático Aposentado da Faculdade de Direito da Universidade de Coimbra.»
 
 [Edital n.º 1673/2022](https://diariodarepublica.pt/dr/detalhe/edital/1673-2022-203260994), abertura de procedimento concursal de promoção para a categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Criminais, da Faculdade de Direito, com a referência IT136-22-11966.
 
 No parágrafo, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pela Vogal Doutora Anabela Maria Pinto de Miranda Rodrigues, Professora Catedrática da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal Doutora Maria João Silva Baila Madeira Antunes, Professora Catedrática da Faculdade de Direito da Universidade de Coimbra»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pela Vogal [nome], Professora Catedrática da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal [nome], Professora Catedrática da Faculdade de Direito da Universidade de Coimbra»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal Doutora Anabela Maria Pinto de Miranda Rodrigues, Professora Catedrática da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal [nome], Professora Catedrática da Faculdade de Direito da Universidade de Coimbra.»
 
 [Edital n.º 1674/2022](https://diariodarepublica.pt/dr/detalhe/edital/1674-2022-203260995), abertura de procedimento concursal de promoção na categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Civilísticas, da Faculdade de Direito, com a referência IT136-22-11964.
 
 No parágrafo, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor António Joaquim de Matos Pinto Monteiro, Professor Catedrático Jubilado da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor Paulo Cardoso Correia da Mota Pinto, Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Vogal Doutor [nome], Professor Catedrático Jubilado da Faculdade de Direito da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor António Joaquim de Matos Pinto Monteiro, Professor Catedrático Jubilado da Faculdade de Direito da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático Jubilado da Faculdade de Direito da Universidade de Coimbra.»
 
 Mais se retifica, relativamente a todos os Editais supraindicados, que nos pontos IV.2.1 e IV.2.2, onde se lê:
 

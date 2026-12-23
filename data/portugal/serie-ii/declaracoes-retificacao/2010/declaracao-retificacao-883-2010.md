@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 883/2010
 
-Para os devidos efeitos se rectifica o aviso n.º 7711/2010, de abertura do procedimento concursal comum, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2010, pelo que, no n.º 20 do referido aviso, onde se lê «Cidália Andrea Maria Fonseca Venda Teixeira Peixoto, técnica superior.» deve ler-se «Andrea Maria Fonseca Venda Teixeira Peixoto, técnica superior.».
+Para os devidos efeitos se rectifica o aviso n.º 7711/2010, de abertura do procedimento concursal comum, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2010, pelo que, no n.º 20 do referido aviso, onde se lê «[nome], técnica superior.» deve ler-se «[nome], técnica superior.».
 
 21 de Abril de 2010. - O Presidente da Câmara, Artur Guilherme Gonçalves Vaz Pimentel.
 

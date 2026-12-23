@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -283,7 +285,7 @@ a) Boletim de Candidatura devidamente preenchido e assinado, a fornecer pelos Se
 
 b) Fotocópias do Bilhete de Identidade ou Cartão do Cidadão, e do Cartão de Contribuinte;
 
-c) Documento comprovativo das classificações nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas para acesso no âmbito do concurso institucional para o curso que se candidata (Historial da candidatura/Ficha ENES do ano em que se candidatou ao Ensino Superior)) (não aplicável a alunos do ISAG);
+c) Documento comprovativo das classificações nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas para acesso no âmbito do concurso institucional para o curso que se candidata (Historial da candidatura/[nome] do ano em que se candidatou ao Ensino Superior)) (não aplicável a alunos do ISAG);
 
 d) Para os estudantes que se encontrem numa das situações previstas nos artigos 10.º e 11.º deste regulamento, documento que descrimine as provas e classificações obtidas em substituição das provas mencionadas na alínea anterior;
 

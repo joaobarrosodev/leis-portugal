@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 991/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 12 de Maio de 2000:
 
-Elisabete Conceição Fezes Correia Borges, auxiliar de serviços gerais do quadro do Centro Regional de Segurança Social do Alentejo - reclassificada na categoria de costureira, em lugar a aditar ao quadro, ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Isenta do visto do Tribunal de Contas.)
+[nome], auxiliar de serviços gerais do quadro do Centro Regional de Segurança Social do Alentejo - reclassificada na categoria de costureira, em lugar a aditar ao quadro, ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Isenta do visto do Tribunal de Contas.)
 
 14 de Julho de 2000. - O Vogal do Conselho Directivo, Carlos da Silva Barbas.

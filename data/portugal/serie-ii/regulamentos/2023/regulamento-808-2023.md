@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ g) «Titular de dados»: Pessoa singular identificada ou identificável a quem o
 
 ###### Artigo 4.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento dos dados é o Município de Ourique, Avenida 25 de Abril 26, 7670-250 Ourique, contactável através do site http://www.cm-ourique.pt, via correio eletrónico geral@cm-ourique.pt, pelo telefone: + 351 286 510 400 e ainda presencialmente.
+O responsável pelo tratamento dos dados é o Município de Ourique, Avenida 25 de Abril 26, 7670-250 Ourique, contactável através do site http://www.cm-ourique.pt, via correio eletrónico geral@cm-ourique.pt, pelo telefone: + [número] e ainda presencialmente.
 
 ###### Artigo 5.º — Encarregado de Proteção de Dados
 
@@ -753,9 +755,9 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte à publica�
 
 ## ANEXO I-C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento de dados pessoais: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website www.cm-ourique.pt ou correio eletrónico: geral@cm-ourique.pt ou pelo telefone n.º 286510400, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
+Responsável pelo tratamento de dados pessoais: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website www.cm-ourique.pt ou correio eletrónico: geral@cm-ourique.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º 286510400, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou contratuais seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -831,9 +833,9 @@ Contactos eletrónicos com a Câmara Municipal: Os contactos eletrónicos com a 
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas obrigações legais.
 
-Responsável pelo tratamento: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website http://www.cm-ourique.pt ou do e-mail: geral@cm-ourique.pt ou do telefone: 286 510 400 ou ainda, presencialmente, no morada indicada.
+Responsável pelo tratamento: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website http://www.cm-ourique.pt ou do e-mail: geral@cm-ourique.pt ou do telefone: [número] ou ainda, presencialmente, no morada indicada.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º 286510400, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pela Câmara Municipal das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública enquanto órgão de administração pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -865,9 +867,9 @@ ___
 
 ## ANEXO II-A — Cláusula genérica
 
-Responsável pelo tratamento: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website http://www.cm-ourique.pt ou do e-mail: geral@cm-ourique.pt ou do telefone: 286 510 400 ou ainda, presencialmente, no morada indicada.
+Responsável pelo tratamento: Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do Website http://www.cm-ourique.pt ou do e-mail: geral@cm-ourique.pt ou do telefone: [número] ou ainda, presencialmente, no morada indicada.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º 286510400, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Ourique, com sede na Avenida 25 de Abril, n.º 26, 7670-250 Ourique, contactável através do correio eletrónico: epd@cm-ourique.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Ourique.
 
 Finalidade do tratamento de dados: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

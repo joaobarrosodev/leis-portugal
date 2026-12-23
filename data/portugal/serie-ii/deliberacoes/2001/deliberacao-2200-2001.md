@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 2200/2001. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 16 de Novembro de 2001, e sob proposta da directora clínica, foi nomeada a comissão de ética, que passa a ser constituída pelos seguintes elementos:
 
-Presidente - Dr. Celso Pimenta Freitas, advogado.
+Presidente - Dr. [nome], advogado.
 
-Vice-presidente - Padre Manuel Clemente Teixeira, teólogo.
+Vice-presidente - [nome], teólogo.
 
-Dr. Pedro Leonel Dias Marques da Cunha, chefe de serviço de cirurgia.
+Dr. [nome], chefe de serviço de cirurgia.
 
-Dr.ª Maria Eugénia Conceição Guimarães, assistente graduada de anestesiologia.
+Dr.ª [nome], assistente graduada de anestesiologia.
 
-Dr.ª Maria João Sousa Correia, técnica superior principal de serviço social.
+Dr.ª [nome], técnica superior principal de serviço social.
 
-Dr. Jorge Alberto Mendes da Rocha Brochado, assessor de farmácia.
+Dr. [nome], assessor de farmácia.
 
-Enfermeiro José Augusto Alves Carvalho, enfermeiro-chefe do Serviço de Urgência.
+Enfermeiro [nome], enfermeiro-chefe do Serviço de Urgência.
 
 4 de Dezembro de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

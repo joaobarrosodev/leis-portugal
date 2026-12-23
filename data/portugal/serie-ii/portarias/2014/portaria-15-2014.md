@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1793534:por
 title: Portaria n.º 15/2014
 short_title: null
-summary: Passagem à situação de reserva do ALM M José Carlos Torrado Saldanha Lopes
+summary: Passagem à situação de reserva do ALM M [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea a) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, passar à situação de reserva, em 30 de novembro de 2013, cujo limite de idade de passagem à situação de reserva se encontrava suspenso, ao abrigo do disposto no n.º 1 do artigo 219.º do EMFAR e do n.º 2 do artigo 23.º da [Lei Orgânica n.º 1-A/2009](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2009-345291), de 7 de julho, o 56768 ALM M José Carlos Torrado Saldanha Lopes.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea a) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, passar à situação de reserva, em 30 de novembro de 2013, cujo limite de idade de passagem à situação de reserva se encontrava suspenso, ao abrigo do disposto no n.º 1 do artigo 219.º do EMFAR e do n.º 2 do artigo 23.º da [Lei Orgânica n.º 1-A/2009](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2009-345291), de 7 de julho, o [número] ALM M [nome].
 
 23 de dezembro de 2013. - O Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

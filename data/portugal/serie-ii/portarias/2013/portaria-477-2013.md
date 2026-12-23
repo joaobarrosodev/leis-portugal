@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2505450:por
 title: Portaria n.º 477/2013
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe de técnicos superiores navais em regime de contrato o subtenente Tiago
-  da Silva Benavente
+summary: Promove ao posto de segundo-tenente da classe de técnicos superiores navais em regime de contrato o subtenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +94,11 @@ validation:
 
 Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após o despacho conjunto n.º 7178/2013, de 24 de maio, dos Ministros de Estado e das Finanças e da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente o subtenente da classe de técnicos superiores navais em regime de contrato:
 
-9102308, Tiago da Silva Benavente,
+[número], [nome],
 
 que satisfez as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 299.º e 305.º do mencionado Estatuto, a contar de 4 de junho de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 68.º, ambos daquele Estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 9101508, segundo-tenente da classe de técnicos superiores navais em regime de contrato Vanda Elisabete Fontes de Abrantes, e à direita da 9101108, segundo-tenente da classe de técnicos superiores navais em regime de contrato Maria Adelaide Scarlatti de Quádrio Costa Raposo.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número], segundo-tenente da classe de técnicos superiores navais em regime de contrato [nome], e à direita da [número], segundo-tenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 1 de julho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

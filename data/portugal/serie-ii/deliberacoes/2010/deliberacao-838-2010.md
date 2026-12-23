@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,17 +104,17 @@ c) Aprovar as peças que constituem o procedimento (convite e caderno de encargo
 
 d) Deliberar convidar as seguintes entidades (sugeridas pelo Gabinete de Projecto):
 
-i) Construções Manuel & Lino, Lda.;
+i) [nome] & Lino, Lda.;
 
 ii) Eco Edifica - Ambiente e Construções, S. A.;
 
 iii) Lena Engenharia e Construções, S. A.;
 
-iv) Aquino Construções, S. A.;
+iv) [nome], S. A.;
 
-v) Cipriano Pereira de Carvalho & Filhos, Lda.;
+v) [nome] & Filhos, Lda.;
 
-vi) Vidal Pereira & Gomes, Lda..
+vi) [nome] & Gomes, Lda..
 
 e) Publicitar a presente deliberação, em simultâneo, no Diário da República e no Portal da Internet dedicado aos contratos públicos, nos termos do disposto no n.º 7 do artigo 1.º e no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534).
 

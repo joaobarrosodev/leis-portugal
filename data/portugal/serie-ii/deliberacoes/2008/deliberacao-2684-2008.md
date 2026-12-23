@@ -3,9 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2478770:por
 title: Deliberação n.º 2684/2008
 short_title: null
-summary: Nomeação dos enfermeiros Alexandra Carolina Marques da Costa Gouveia, Maria Cidália Castanheira Madeira, Maria de
-  Fátima Simões Moço, Inês Maria Robalo Pinheiro Simões, Cristina Ferreira das Neves, Esmeralda dos Prazeres Lopes Tomás,
-  Fernando Manuel Pereira Pais e Carla Manuela da Fonseca Lopes na categoria de enfermeiros graduados
+summary: Nomeação dos enfermeiros [nome], [nome], [nome], [nome], [nome], [nome], [nome] na categoria de enfermeiros graduados
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +86,21 @@ validation:
 
 Na sequência do concurso interno geral de ingresso para provimento de 23 lugares de enfermeiro/enfermeiro graduado da carreira de enfermagem, conforme aviso n.º 10 778/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 191, de 3 de Outubro de 2006 e por deliberação de 22 de Setembro de 2008 do conselho directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Alexandra Carolina Marques da Costa Gouveia, enfermeira graduada do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com colocação no Centro de Saúde da Pampilhosa da Serra - nomeada na mesma categoria para o Centro de Saúde de Arganil.
+[nome], enfermeira graduada do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com colocação no Centro de Saúde da Pampilhosa da Serra - nomeada na mesma categoria para o Centro de Saúde de Arganil.
 
-Maria Cidália Castanheira Madeira, enfermeira graduada do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com colocação no Centro de Saúde da Pampilhosa da Serra - nomeada na mesma categoria para o Centro de Saúde de Arganil.
+[nome], enfermeira graduada do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com colocação no Centro de Saúde da Pampilhosa da Serra - nomeada na mesma categoria para o Centro de Saúde de Arganil.
 
-Maria de Fátima Simões Moço, enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Celas.
+[nome], enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Celas.
 
-Inês Maria Robalo Pinheiro Simões, enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
+[nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
 
-Cristina Ferreira das Neves, enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
+[nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
 
-Esmeralda dos Prazeres Lopes Tomás, enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
+[nome], enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Fernão de Magalhães.
 
-Fernando Manuel Pereira Pais, enfermeiro graduado do quadro de pessoal do Instituto Português de Oncologia de Coimbra, Francisco Gentil, EPE - nomeado na mesma categoria para o Centro de Saúde de Penacova.
+[nome], enfermeiro graduado do quadro de pessoal do Instituto Português de Oncologia de Coimbra, Francisco Gentil, EPE - nomeado na mesma categoria para o Centro de Saúde de Penacova.
 
-Carla Manuela da Fonseca Lopes, enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Penacova.
+[nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar de Coimbra - nomeada na mesma categoria para o Centro de Saúde de Penacova.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

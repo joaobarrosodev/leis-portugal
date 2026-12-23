@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1676220:por
 title: Deliberação n.º 490/2013
 short_title: null
-summary: Licença sem vencimento de longa duração de Ana Luís Peixeiro
+summary: Licença sem vencimento de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 490/2013
 
-Por deliberação do Conselho de Administração, de 17 de janeiro de 2013, foi autorizada, à assistente técnica, Ana Luísa Barros Peixeiro, licença sem vencimento de longa duração, pelo período de 12 meses, com efeitos a 30 de dezembro de 2012, ao abrigo do n.º 1 do artigo 234.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
+Por deliberação do Conselho de Administração, de 17 de janeiro de 2013, foi autorizada, à assistente técnica, [nome], licença sem vencimento de longa duração, pelo período de 12 meses, com efeitos a 30 de dezembro de 2012, ao abrigo do n.º 1 do artigo 234.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
 
 11 de fevereiro de 2013. - A Vogal Executiva do Conselho de Administração, Maria Teresa Fernandes Jesus Sousa Carneiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ Ipv6 Essencials, ISBN 0596001258;
 
 Microsoft Windows 2000 Server Resource Kit, ISBN 1572318058;
 
-The Switch Book: The Complete Guide to LAN Switching Technology, ISBN 0471345865;
+The Switch Book: The Complete Guide to [nome], ISBN 0471345865;
 
 All-in-One CIISP Certification Guide, ISBN 0-07-219353-0;
 
@@ -244,7 +246,7 @@ TPC-IP Network Administration, ISB 0596002971;
 
 The Essencial Guide to Telecommunications, ISBN 0130649074;
 
-Configuring ISA Server 2000, ISBN 1-928994-29-6;
+[nome] 2000, ISBN 1-928994-29-6;
 
 Windows 2000 DNS Server, ISBN 0-07-212432-6;
 
@@ -296,19 +298,19 @@ Os resultados de frequência de cursos de formação directamente relacionados c
 
 23 - Composição do júri:
 
-Presidente - Engenheiro João Manuel Miranda Branco, técnico superior do IPV.
+Presidente - Engenheiro [nome], técnico superior do IPV.
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria Cristina Santos Silva, coordenadora do Centro de Informática.
+Prof.ª [nome], coordenadora do Centro de Informática.
 
-Agnelo Soares Pinto da Costa, secretário da ESEV.
+[nome], secretário da ESEV.
 
 Vogais suplentes:
 
-Prof.ª Doutora Maria de Jesus Martins Fonseca, presidente do conselho directivo da ESEV.
+Prof.ª [nome], presidente do conselho directivo da ESEV.
 
-Prof.ª Doutora Maria Teresa Mateus, vice-presidente do conselho directivo da ESEV.
+Prof.ª [nome], vice-presidente do conselho directivo da ESEV.
 
 O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos.
 

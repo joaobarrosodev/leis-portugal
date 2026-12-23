@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Estas instalações têm como objetivo promover a prática da atividade desporti
 
 a) As Piscinas Municipais;
 
-b) O Complexo Desportivo Miguel Figueiredo Lérias;
+b) O Complexo Desportivo [nome];
 
 c) Os Equipamentos desportivos descobertos de acesso livre existentes nas várias localidades do concelho;
 
@@ -680,15 +682,15 @@ g) Jogar, exceto nas zonas devidamente sinalizada para o efeito;
 
 h) O uso de geleiras ou similares.
 
-#### SECÇÃO II — COMPLEXO DESPORTIVO MIGUEL FIGUEIREDO LÉRIAS
+#### SECÇÃO II — COMPLEXO DESPORTIVO [nome]
 
 ###### Artigo 41.º — Conceito geral
 
-O Complexo Desportivo Miguel Figueiredo Lérias é uma infraestrutura vocacionada para a realização de atividades desportivas e/ou espetáculos desportivos, bem como, para a realização de atividades letivas pelas Escolas, treinos e jogos pelos Clubes ou Associações, Entidades particulares e público em geral, nas modalidades de Futebol (futebol 11 e futebol 7) e Rugby, podendo, em situações pontuais, ser utilizado para outros fins culturais lúdicos ou recreativos.
+O Complexo Desportivo [nome] é uma infraestrutura vocacionada para a realização de atividades desportivas e/ou espetáculos desportivos, bem como, para a realização de atividades letivas pelas Escolas, treinos e jogos pelos Clubes ou Associações, Entidades particulares e público em geral, nas modalidades de Futebol (futebol 11 e futebol 7) e Rugby, podendo, em situações pontuais, ser utilizado para outros fins culturais lúdicos ou recreativos.
 
 ###### Artigo 42.º — Atividades desenvolvidas
 
-Nas instalações do Complexo Desportivo Miguel Figueiredo Lérias podem ser desenvolvidas as seguintes atividades, respeitando as suas características e especificidades:
+Nas instalações do Complexo Desportivo [nome] podem ser desenvolvidas as seguintes atividades, respeitando as suas características e especificidades:
 
 a) Atividades de sensibilização, iniciação e aperfeiçoamento da prática desportiva;
 
@@ -704,7 +706,7 @@ f) Poderá ainda ser permitido outro tipo de utilização, mediante a celebraç�
 
 ###### Artigo 43.º — Tipologia
 
-O Complexo Desportivo Miguel Figueiredo Lérias é uma infraestrutura desportiva artificial edificada de base formativa, de acesso público, em conformidade com a alínea a) do artigo 2.º conjugada com o n.º 1 e alínea a) do n.º 2 do artigo 4.º do [Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho, na sua redação atual, sendo constituído pelos seguintes elementos:
+O Complexo Desportivo [nome] é uma infraestrutura desportiva artificial edificada de base formativa, de acesso público, em conformidade com a alínea a) do artigo 2.º conjugada com o n.º 1 e alínea a) do n.º 2 do artigo 4.º do [Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho, na sua redação atual, sendo constituído pelos seguintes elementos:
 
 a) Recinto de jogo, em relva sintética;
 
@@ -716,7 +718,7 @@ d) Espaços circundantes e parque de estacionamento.
 
 ###### Artigo 44.º — Horário de funcionamento
 
-1 - O período de utilização do Complexo Desportivo Miguel Figueiredo Lérias é o seguinte:
+1 - O período de utilização do Complexo Desportivo [nome] é o seguinte:
 
 i) Dias úteis 10H00 às 13H00 15H00 às 22H00;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906559973:por
 title: Aviso (extrato) n.º 3906/2025/2
 short_title: null
-summary: Alteração obrigatória de posicionamento remuneratório da técnica superior Eulália Maria Domingues Policarpo.
+summary: Alteração obrigatória de posicionamento remuneratório da técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 3906/2025/2
 
-Nos termos do disposto do [Decreto-Lei n.º 75/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2023-221029890), de 29 de agosto (que define uma medida especial de aceleração do desenvolvimento das carreiras dos trabalhadores com vínculo de emprego público), torna-se público que a trabalhadora, do mapa de pessoal da Faculdade de Psicologia da Universidade de Lisboa, Eulália Maria Domingues Policarpo, por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 8, com efeitos a 1 de janeiro de 2024.
+Nos termos do disposto do [Decreto-Lei n.º 75/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2023-221029890), de 29 de agosto (que define uma medida especial de aceleração do desenvolvimento das carreiras dos trabalhadores com vínculo de emprego público), torna-se público que a trabalhadora, do mapa de pessoal da Faculdade de Psicologia da Universidade de Lisboa, [nome], por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 8, com efeitos a 1 de janeiro de 2024.
 
 20 de dezembro de 2024. - O Diretor da Faculdade de Psicologia da Universidade de Lisboa, Prof. Doutor Telmo Ventura Mourinho Baptista.
 

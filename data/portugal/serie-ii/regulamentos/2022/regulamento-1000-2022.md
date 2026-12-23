@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,11 +122,11 @@ Organização dos serviços clínicos:
 
 1.1 - A Direção Clínica:
 
-I) A direção clínica é exercida pela Dra. Márcia Maria Teles Campos, médica dentista, inscrita na Ordem dos Médicos Dentistas (OMD), Cédula Profissional n.º 2905 nomeada pelo Executivo da Junta de Freguesia de Faro, pelo período de um ano, sendo automaticamente renovável por iguais períodos, podendo qualquer das partes proceder à sua rescisão comunicando essa intenção com pelo menos trinta (30) dias de antecedência;
+I) A direção clínica é exercida pela Dra. [nome], médica dentista, inscrita na Ordem dos Médicos Dentistas (OMD), Cédula Profissional n.º [número] nomeada pelo Executivo da Junta de Freguesia de Faro, pelo período de um ano, sendo automaticamente renovável por iguais períodos, podendo qualquer das partes proceder à sua rescisão comunicando essa intenção com pelo menos trinta (30) dias de antecedência;
 
 II) O diretor clínico deve propor ao Executivo da Junta de Freguesia um diretor clínico adjunto e um ou mais assessores, nos quais poderá, por meio de ordem de serviço complementar, delegar competências caso considere necessário ou conveniente ao melhor funcionamento do consultório;
 
-III) Em caso de ausência do diretor clínico, o diretor clínico adjunto assumirá automaticamente as funções de diretor clínico em sua substituição, sendo desde já nomeado como diretor clínico adjunto o Dr. Ovídio César da Mota Campos;
+III) Em caso de ausência do diretor clínico, o diretor clínico adjunto assumirá automaticamente as funções de diretor clínico em sua substituição, sendo desde já nomeado como diretor clínico adjunto o Dr. [nome];
 
 IV) Em caso de substituição do quadro médico será nomeado Diretor Clínico o médico substituto, desde que inscrito na OMD.
 

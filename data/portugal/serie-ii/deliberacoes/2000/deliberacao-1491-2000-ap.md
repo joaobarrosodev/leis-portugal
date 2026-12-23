@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1491/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Agosto de 2000:
 
-Maria Luísa Ribeiro Monteiro Rocha de Oliveira, assistente hospitalar graduada de otorrinolaringologia - nomeada, precedendo concurso, chefe de serviço de otorrinolaringologia do quadro do mesmo Hospital, escalão 1, índice 175. A presente nomeação produz efeito à data da posse.
+[nome], assistente hospitalar graduada de otorrinolaringologia - nomeada, precedendo concurso, chefe de serviço de otorrinolaringologia do quadro do mesmo Hospital, escalão 1, índice 175. A presente nomeação produz efeito à data da posse.
 
 8 de Agosto de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

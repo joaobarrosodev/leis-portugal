@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:213462956:por
 title: Deliberação n.º 554/2023
 short_title: null
-summary: Subdelegação de competências na administradora hospitalar Dr.ª Catarina Oliveira, sendo substituída na sua ausência
-  pela diretora do Serviço de Gestão Financeira, Dr.ª Maria de Jesus Barata
+summary: Subdelegação de competências na administradora hospitalar Dr.ª [nome], sendo substituída na sua ausência pela diretora
+  do Serviço de Gestão Financeira, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 554/2023
 
-Nos termos das disposições do artigo 71 do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), aplicáveis ao Centro Hospitalar Universitário de Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.1.4 da referida Delegação de Competências, subdelego na administradora hospitalar, Dr.ª Catarina Adelaide Almeida de Oliveira, sendo substituída na sua ausência pela Diretora do Serviço de Gestão Financeira, Dr.ª Maria de Jesus Figueiredo Cordeiro Lopes Barata, a competência para a prática dos seguintes atos:
+Nos termos das disposições do artigo 71 do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), aplicáveis ao Centro Hospitalar Universitário de Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.1.4 da referida Delegação de Competências, subdelego na administradora hospitalar, Dr.ª [nome], sendo substituída na sua ausência pela Diretora do Serviço de Gestão Financeira, Dr.ª [nome], a competência para a prática dos seguintes atos:
 
 Análise, autorização e assinatura do formulário "Reembolso/Prescrição de Taxas Moderadoras", relativo ao pedido de prescrição e/ou caducidade de Taxas Moderadores efetuados por utentes deste Centro Hospitalar, ao abrigo da Norma de Procedimentos para a Cobrança de Taxas Moderadoras, aprovada em sessão de 06 de janeiro de 2022, ata n.º 01/2022 (Anexo 7, que se junta).
 

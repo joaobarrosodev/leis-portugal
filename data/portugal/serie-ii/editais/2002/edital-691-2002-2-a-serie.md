@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,11 +122,11 @@ f) Quatro exemplares do curriculum vitae detalhado.
 
 8 - O júri terá a seguinte composição:
 
-Professor-adjunto Francisco José Freire Lucas, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professor-adjunto [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
-Professor-adjunto Rui Manuel Amaro Alves, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professor-adjunto [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
-Professora-adjunta Rosa Paula da Conceição Luzia, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professora-adjunta [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
 9 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

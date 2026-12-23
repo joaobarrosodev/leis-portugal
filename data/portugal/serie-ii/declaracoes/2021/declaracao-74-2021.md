@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ validation:
 
 Segunda alteração por adaptação do Plano Diretor Municipal (PDM) de Santa Comba Dão, publicado inicialmente através da [Resolução do Conselho de Ministros n.º 127/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/127-2002-434645), de 25 de outubro, retificado através da [Resolução do Conselho de Ministros n.º 143/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2003-509234), de 03 de setembro, pelo [Aviso n.º 5939/2010](https://diariodarepublica.pt/dr/detalhe/aviso/5939-2010-3564266), de 22 de março, pelo [Aviso n.º 7059/2011](https://diariodarepublica.pt/dr/detalhe/aviso/7059-2011-1186182), de 17 de março, pelo [Aviso n.º 4738/2012](https://diariodarepublica.pt/dr/detalhe/aviso/4738-2012-3466851), de 28 de março, pelo [Aviso n.º 13754/2012](https://diariodarepublica.pt/dr/detalhe/aviso/13754-2012-3039481), de 15 de outubro, pelo Aviso 11539/2014, de 16 de outubro e pela [Declaração n.º 159/2016](https://diariodarepublica.pt/dr/detalhe/declaracao/159-2016-105320854), de 06 de dezembro.
 
-Leonel José Antunes Gouveia, Presidente da Câmara Municipal do Concelho de Santa Comba Dão, torna público, que a Câmara Municipal em sua reunião ordinária pública de 22 de junho de 2021, deliberou por maioria, com cinco votos a favor dos Vereadores do PS e uma abstenção do Vereador Independente João Carlos Onofre, em cumprimento do disposto no n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, aprovar a 2.ª Alteração por Adaptação do Plano Diretor Municipal (PDM) para transposição das normas regulamentares do Plano de Ordenamento da Albufeira da Aguieira (POAA).
+Leonel José Antunes Gouveia, Presidente da Câmara Municipal do Concelho de Santa Comba Dão, torna público, que a Câmara Municipal em sua reunião ordinária pública de 22 de junho de 2021, deliberou por maioria, com cinco votos a favor dos Vereadores do PS e uma abstenção do Vereador Independente [nome], em cumprimento do disposto no n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, aprovar a 2.ª Alteração por Adaptação do Plano Diretor Municipal (PDM) para transposição das normas regulamentares do Plano de Ordenamento da Albufeira da Aguieira (POAA).
 
 O procedimento incide sobre a alteração ao regulamento do Plano Diretor Municipal de Santa Comba Dão.
 
@@ -258,11 +260,11 @@ Cópia de parte da ata da octogésima quinta reunião ordinária pública, da C�
 
 2.4 - Segunda Alteração por Adaptação do Plano Diretor Municipal de Santa Comba Dão/Proposta de Regulamento - Apreciação e eventual aprovação e submissão à Assembleia Municipal para conhecimento:
 
-O Senhor Presidente fez presente o documento que sustenta o procedimento da Segunda Alteração por Adaptação do Plano Diretor Municipal de Santa Comba Dão ao Plano de Ordenamento da Albufeira da Aguieira (POAA), dando nota que este procedimento foi solicitado pela CCDRC, pese embora esteja a decorrer a 7.ª Alteração do PDM, publicada através do [Aviso n.º 20805/2019](https://diariodarepublica.pt/dr/detalhe/aviso/20805-2019-127621121), de 30 de dezembro, e decorre de imperativo legal que os planos especiais de ordenamento do território devem ser vertidos nos planos municipais de ordenamento do território, até 13 de julho de 2021. Continuando, explicou que este procedimento centra-se em exclusivo na introdução das normas regulamentares que, em 2010 (no decurso da Primeira Alteração por Adaptação do PDM ao POAA) não foram incorporadas no regulamento do PDM, por opção da CCDRC e por o conteúdo das mesmas, à data, não ser imperativo para que a adaptação ao POAA fosse devidamente elaborada. Este novo procedimento, decorre assim de imperativo legal, nomeadamente da Lei de bases gerais da política pública de solos, de ordenamento do território e de urbanismo, publicada em 2014, ficando apenas excluídas as normas regulamentares relativas ao plano de água, por não serem matéria de planos diretores municipais, devidamente explanado na informação n.º 11/2021, de 07 de junho de 2021, do Coordenador do Gabinete de Planeamento e Urbanismo do Município, Arquiteto Manuel Gamito, anexo dois da presente ata e dela fazendo parte integrante. Dito isto, apresentou a proposta de regulamento do PDM integradora das orientações provenientes da CCDRC, para efeitos da sua aprovação e posterior publicação, nos termos do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, dando cumprimento imediato ao disposto no n.º 1 do artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, alterado pela [Lei n.º 74/2017](https://diariodarepublica.pt/dr/detalhe/lei/74-2017-108001410), de 16 de agosto e [Lei n.º 68/2020](https://diariodarepublica.pt/dr/detalhe/lei/68-2020-147664201), de 05 de novembro, que obriga à transposição das normas (neste caso, ainda em falta) até 13 de julho de 2021, sob pena da suspensão das normas do PDM que deveriam ter sido alteradas, impedindo a prática de atos e operações que visem a alteração de uso do solo. Depois de tecidos alguns comentários por parte do Senhor Vereador João Carlos Onofre sobre o Plano de Ordenamento da Albufeira da Aguieira (POAA), e referência aos artigos 19.º, 31 C e 7B do regulamento em apreço, a Câmara Municipal deliberou, por maioria, com 5 votos a favor dos Vereadores do PS e uma abstenção do Vereador Independente João Carlos Onofre, aprovar o Regulamento antes referido que procede à Segunda Alteração por Adaptação do Plano Diretor Municipal de Santa Comba Dão, nos termos do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, o qual aqui se dá por inteiramente reproduzido e integrado, depois de assinado por todos os presentes, ficando devidamente arquivado. Mais deliberou a Câmara Municipal remeter esta deliberação à Assembleia Municipal, na sua sessão ordinária de 26 de junho de 2021, solicitando-lhe que emita certidão em como tomou conhecimento desta deliberação e do respetivo regulamento. Por último e para que esta deliberação se torne, desde já, eficaz, deliberou a Câmara Municipal, por unanimidade, proceder à sua aprovação em minuta, nos termos do n.º 3 do artigo 57.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual.
+O Senhor Presidente fez presente o documento que sustenta o procedimento da Segunda Alteração por Adaptação do Plano Diretor Municipal de Santa Comba Dão ao Plano de Ordenamento da Albufeira da Aguieira (POAA), dando nota que este procedimento foi solicitado pela CCDRC, pese embora esteja a decorrer a 7.ª Alteração do PDM, publicada através do [Aviso n.º 20805/2019](https://diariodarepublica.pt/dr/detalhe/aviso/20805-2019-127621121), de 30 de dezembro, e decorre de imperativo legal que os planos especiais de ordenamento do território devem ser vertidos nos planos municipais de ordenamento do território, até 13 de julho de 2021. Continuando, explicou que este procedimento centra-se em exclusivo na introdução das normas regulamentares que, em 2010 (no decurso da Primeira Alteração por Adaptação do PDM ao POAA) não foram incorporadas no regulamento do PDM, por opção da CCDRC e por o conteúdo das mesmas, à data, não ser imperativo para que a adaptação ao POAA fosse devidamente elaborada. Este novo procedimento, decorre assim de imperativo legal, nomeadamente da Lei de bases gerais da política pública de solos, de ordenamento do território e de urbanismo, publicada em 2014, ficando apenas excluídas as normas regulamentares relativas ao plano de água, por não serem matéria de planos diretores municipais, devidamente explanado na informação n.º 11/2021, de 07 de junho de 2021, do Coordenador do Gabinete de Planeamento e Urbanismo do Município, Arquiteto [nome], anexo dois da presente ata e dela fazendo parte integrante. Dito isto, apresentou a proposta de regulamento do PDM integradora das orientações provenientes da CCDRC, para efeitos da sua aprovação e posterior publicação, nos termos do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, dando cumprimento imediato ao disposto no n.º 1 do artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, alterado pela [Lei n.º 74/2017](https://diariodarepublica.pt/dr/detalhe/lei/74-2017-108001410), de 16 de agosto e [Lei n.º 68/2020](https://diariodarepublica.pt/dr/detalhe/lei/68-2020-147664201), de 05 de novembro, que obriga à transposição das normas (neste caso, ainda em falta) até 13 de julho de 2021, sob pena da suspensão das normas do PDM que deveriam ter sido alteradas, impedindo a prática de atos e operações que visem a alteração de uso do solo. Depois de tecidos alguns comentários por parte do Senhor [nome] sobre o Plano de Ordenamento da Albufeira da Aguieira (POAA), e referência aos artigos 19.º, 31 C e 7B do regulamento em apreço, a Câmara Municipal deliberou, por maioria, com 5 votos a favor dos Vereadores do PS e uma abstenção do Vereador Independente [nome], aprovar o Regulamento antes referido que procede à Segunda Alteração por Adaptação do Plano Diretor Municipal de Santa Comba Dão, nos termos do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, o qual aqui se dá por inteiramente reproduzido e integrado, depois de assinado por todos os presentes, ficando devidamente arquivado. Mais deliberou a Câmara Municipal remeter esta deliberação à Assembleia Municipal, na sua sessão ordinária de 26 de junho de 2021, solicitando-lhe que emita certidão em como tomou conhecimento desta deliberação e do respetivo regulamento. Por último e para que esta deliberação se torne, desde já, eficaz, deliberou a Câmara Municipal, por unanimidade, proceder à sua aprovação em minuta, nos termos do n.º 3 do artigo 57.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual.
 
 Está conforme o original.
 
-Serviços Administrativos da Câmara Municipal de Santa Comba Dão, 23 de junho de 2021. - A Técnica Superior, Alcídia Maria Prata de Oliveira Silva.
+Serviços Administrativos da Câmara Municipal de Santa Comba Dão, 23 de junho de 2021. - A Técnica Superior, [nome].
 
 ###### Artigo 1.º — Objeto
 
@@ -440,7 +442,7 @@ Regime geral
 
 2 - [...]
 
-3 - Os espaços urbanos do Granjal e de Póvoa de João Dias, totalmente integrados na zona de proteção da Albufeira da Aguieira, devem ser objeto de plano de pormenor.
+3 - Os espaços urbanos do [nome], totalmente integrados na zona de proteção da Albufeira da Aguieira, devem ser objeto de plano de pormenor.
 
 Artigo 19.º
 
@@ -1298,7 +1300,7 @@ Número máximo de pisos - quatro;
 
 Cércea - 12 m, medidos a partir da cota de soleira da entrada principal das edificações nos arruamentos existentes;
 
-1.1.5 - Santa Comba Dão, zona poente - zona compreendendo o Bairro das Fontainhas e Pedras Negras, limitada a nascente pela ribeira e pelo centro antigo, a sul pela albufeira (rio Dão) e a nascente e a norte pela variante proposta circular à cidade de Santa Comba Dão.
+1.1.5 - Santa Comba Dão, zona poente - zona compreendendo o Bairro das [nome], limitada a nascente pela ribeira e pelo centro antigo, a sul pela albufeira (rio Dão) e a nascente e a norte pela variante proposta circular à cidade de Santa Comba Dão.
 
 a) Nas zonas consolidadas e na colmatação de espaços não edificados, as construções ficam sujeitas unicamente ao respeito pela volumetria e cérceas confinantes, com um máximo de três pisos ou 9 m no plano de fachadas medidos a partir da cota de soleira da entrada principal das edificações.
 
@@ -1374,7 +1376,7 @@ Cércea - 9 m, medidos a partir da cota de soleira da entrada principal das edif
 
 2 - Em áreas não submetidas à disciplina de planos de urbanização ou pormenor eficazes, ou operações de loteamento, só é permitido edificar nos terrenos integrados nesta classe de espaço desde que possuam acesso direto para a via pública e sejam servidos por infraestruturas elétrica e de água ao domicílio. Devem ainda localizar-se dentro de uma faixa de terreno limitada pela via referida e por uma linha paralela distanciada desta 50 m.
 
-3 - Os espaços urbanos do Granjal e de Póvoa de João Dias, totalmente integrados na zona de proteção da Albufeira da Aguieira, devem ser objeto de plano de pormenor.
+3 - Os espaços urbanos do [nome], totalmente integrados na zona de proteção da Albufeira da Aguieira, devem ser objeto de plano de pormenor.
 
 #### SECÇÃO II — Espaços urbanizáveis
 
@@ -1664,7 +1666,7 @@ g) Imóveis notáveis:
 
 5) Solar das Festas, Colmeosa, Couto do Mosteiro;
 
-6) Solar dos Varela Dias, Vila de Barba, Couto do Mosteiro;
+6) Solar dos [nome], Vila de Barba, Couto do Mosteiro;
 
 7) Igreja matriz de Santa Comba Dão;
 
@@ -1680,7 +1682,7 @@ g) Imóveis notáveis:
 
 13) Igreja matriz de Vimieiro, Vimieiro,
 
-14) Solar Pinto da Mota, Óvoa;
+14) Solar [nome], Óvoa;
 
 15) Abadia de Óvoa;
 
@@ -1692,7 +1694,7 @@ g) Imóveis notáveis:
 
 19) Solar das Armas Reais, São João de Areias;
 
-20) Solar Serpa Pimentel, Guarita, São João de Areias;
+20) Solar [nome], Guarita, São João de Areias;
 
 21) Solar dos Cortes Real, Rojão Pequeno, Pinheiro de Ázere
 

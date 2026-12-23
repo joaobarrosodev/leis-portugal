@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,35 +93,35 @@ Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em
 
 | Nome | Carreira/categoria | Data do despacho | Classificação final do P.E. |
 | --- | --- | --- | --- |
-| Afonso Gaio Lopes | Técnico Superior | 13/07/2026 | 17,50 |
-| Alexandre Manuel Rosa Cabral | Técnico Superior | 13/07/2026 | 17,50 |
-| Ana Miguel Malta Vacas Moura de Castro | Técnico Superior | 13/07/2026 | 19,00 |
-| Ana Raquel Alves Coelho Morgado | Técnico Superior | 13/07/2026 | 16,50 |
-| Ana Sofia Fernandes Meca Bombas | Técnico Superior | 13/07/2026 | 17,00 |
-| Anabela Vieira Pontes | Técnico Superior | 13/07/2026 | 16,50 |
-| Andreia Catarina Filipe Agostinho | Técnico Superior | 13/07/2026 | 18,00 |
-| Bruna Patrícia Leite Correia | Técnico Superior | 13/07/2026 | 18,50 |
-| Célia Maria dos Santos Tavares | Técnico Superior | 13/07/2026 | 17,00 |
-| Cláudia Filipa da Silva Valdire | Técnico Superior | 13/07/2026 | 17,50 |
-| Diana Manuela Machado Pereira | Técnico Superior | 13/07/2026 | 17,50 |
-| Inês Sofia Santos Sabino | Técnico Superior | 13/07/2026 | 18,50 |
-| Lígia Sofia Coelho da Piedade | Técnico Superior | 13/07/2026 | 18,00 |
-| Maria Bárbara Soeiro dos Reis | Técnico Superior | 13/07/2026 | 15,50 |
-| Maria Gabriela Duarte Narciso | Técnico Superior | 13/07/2026 | 18,50 |
-| Maria Luísa Ferreira Bartilotti de Matos | Técnico Superior | 13/07/2026 | 19,00 |
-| Marta Dolores Louro Cruz | Técnico Superior | 13/07/2026 | 18,50 |
-| Mónica Ramos Camurça | Técnico Superior | 13/07/2026 | 19,50 |
-| Rebeca Miriam Reis dos Reis | Técnico Superior | 13/07/2026 | 18,50 |
-| Rui Alexandre Henriques de Abreu | Técnico Superior | 13/07/2026 | 16,00 |
-| Tânia Santos Marques | Técnico Superior | 13/07/2026 | 18,40 |
-| Luana Lobo Monteiro | Técnico Profissional de Reinserção Social | 16/02/2026 | 16,00 |
-| António Luís Mendes Gonçalves Rosado | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
-| Cândido Manuel Ferreira Vicente | Guarda Prisional/Guarda Principal | 16/07/2026 | 19,08 |
-| Francisco José Rato Cagau | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
-| Hernâni Lopes Carneiro | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
-| Hortência Pereira Rodrigues | Guarda Prisional/Guarda Principal | 16/07/2026 | 18,00 |
-| José António da Silva Almeida | Guarda Prisional/Guarda Principal | 16/07/2026 | 19,50 |
-| Nuno Miguel Antunes Silva | Guarda Prisional/Guarda Principal | 16/07/2026 | 18,66 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 19,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 16,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 16,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 17,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 15,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 19,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 19,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,50 |
+| [nome] | Técnico Superior | 13/07/2026 | 16,00 |
+| [nome] | Técnico Superior | 13/07/2026 | 18,40 |
+| [nome] | Técnico Profissional de Reinserção Social | 16/02/2026 | 16,00 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 19,08 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 18,00 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 19,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 18,66 |
 
 24 de julho de 2026. - A Diretora dos Serviços de Recursos Humanos da DGRSP, Maria José Cruz e Silva.
 

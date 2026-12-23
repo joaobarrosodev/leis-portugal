@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 457/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 29 de Março de 2004 e obtida a anuência dos juízes indicados:
 
-Dr. Mário João Canelas Brás, juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Beja - dado por findo o mandato de presidente desse Tribunal.
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Beja - dado por findo o mandato de presidente desse Tribunal.
 
-Dr.ª Paula Fernanda Cadilhe Ribeiro, juíza de direito, a exercer funções no Tribunal Administrativo e Fiscal de Mirandela - dado por findo o mandato de presidente desse Tribunal.
+Dr.ª [nome], juíza de direito, a exercer funções no Tribunal Administrativo e Fiscal de Mirandela - dado por findo o mandato de presidente desse Tribunal.
 
-Dr. Alfredo Aníbal Bravo Coelho Madureira, juiz conselheiro, a exercer funções como presidente do Tribunal Administrativo e Fiscal de Sintra e, em acumulação, do Tribunal Administrativo e Fiscal de Loulé - nomeado, em regime de acumulação, presidente do Tribunal Administrativo e Fiscal de Beja.
+Dr. [nome], juiz conselheiro, a exercer funções como presidente do Tribunal Administrativo e Fiscal de Sintra e, em acumulação, do Tribunal Administrativo e Fiscal de Loulé - nomeado, em regime de acumulação, presidente do Tribunal Administrativo e Fiscal de Beja.
 
-Dr. Américo Joaquim Pires Esteves, juiz conselheiro, a exercer funções como presidente do Tribunal Administrativo e Fiscal de Penafiel - nomeado, em regime de acumulação, presidente do Tribunal Administrativo e Fiscal de Mirandela.
+Dr. [nome], juiz conselheiro, a exercer funções como presidente do Tribunal Administrativo e Fiscal de Penafiel - nomeado, em regime de acumulação, presidente do Tribunal Administrativo e Fiscal de Mirandela.
 
 (Prazo para a posse: cinco dias, perante o Presidente do Supremo Tribunal Administrativo.)
 

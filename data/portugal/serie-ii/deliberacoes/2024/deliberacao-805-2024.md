@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nomeação para o exercício de funções de Técnica Coordenadora
 
-Nos termos e para efeitos do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, artigo 13.º e 14.º, torna-se público que, por deliberação do Conselho de Administração de 27 de abril de 2024, foi nomeada Técnica Coordenadora de Análises Clínicas e Saúde Pública Aurora Sofia da Silva Direito, em regime de Comissão de Serviço, por um período de 3 anos, renováveis, com efeitos a 01/05/2023.
+Nos termos e para efeitos do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, artigo 13.º e 14.º, torna-se público que, por deliberação do Conselho de Administração de 27 de abril de 2024, foi nomeada Técnica Coordenadora de Análises Clínicas e Saúde Pública [nome], em regime de Comissão de Serviço, por um período de 3 anos, renováveis, com efeitos a 01/05/2023.
 
 2024-05-17. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,9 +183,9 @@ c) Doze exemplares, impressos ou policopiados, dos trabalhos referidos pelo cand
 
 13 - Composição do Júri: O Júri, nomeado pelos Despachos n.os 37/IPB/2013 e 59/IPB/2013, é constituído pelos seguintes elementos:
 
-Presidente: Doutor Manuel Celestino Vara Pires, Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Bragança;
+Presidente: Doutor [nome], Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Bragança;
 
-Vogais efetivos: Doutor Carlos António Alves dos Reis, Professor Catedrático da Faculdade de Letras da Universidade de Coimbra; Doutora Ana Maria Barros de Brito, Professora Catedrática da Faculdade de Letras da Universidade do Porto; Doutora Isabel Maria Cunha Rosa Fernandes, Professora Catedrática da Faculdade de Letras da Universidade de Lisboa; Doutora Graça Maria de Oliveira e Silva Rio-Torto, Professora Associada com Agregação da Faculdade de Letras da Universidade de Coimbra; Doutor Luciano José dos Santos Batista Pereira, Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Setúbal.
+Vogais efetivos: Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade de Coimbra; Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade do Porto; Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade de Lisboa; Doutora [nome], Professora Associada com Agregação da Faculdade de Letras da Universidade de Coimbra; Doutor [nome], Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Setúbal.
 
 14 - Critérios de seleção e seriação dos candidatos: De acordo com o disposto no 15.º -A, do ECPDESP e no artigo 19.º do Regulamento dos Concursos para a Contratação do Pessoal da Carreira Docente do IPB, os parâmetros gerais de avaliação e ordenação dos candidatos, visando averiguar o mérito dos candidatos para as funções a desempenhar, são os seguintes, aos quais foi atribuída a seguinte ponderação:
 

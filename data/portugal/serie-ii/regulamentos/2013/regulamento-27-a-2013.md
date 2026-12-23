@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 27-A/2013
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 15 de outubro de 2012.
+Dr. [nome], Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 15 de outubro de 2012.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 16 de janeiro 2013, aprovou o Regulamento de Apoio a Crianças Desfavorecidas - Apoio à Alimentação, oportunamente aprovado na reunião de Câmara Municipal do dia 9 de janeiro de 2013 e para os efeitos legais é feita a presente publicação do referido regulamento.
 

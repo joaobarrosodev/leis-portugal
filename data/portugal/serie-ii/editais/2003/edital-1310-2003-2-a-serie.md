@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ Presidente - José Luís Vicente Ferreira, presidente do Instituto Politécnico 
 
 Vogais efectivos:
 
-José António Mendes Viegas Soares, professor-coordenador da Escola Superior de Comunicação Social.
+[nome], professor-coordenador da Escola Superior de Comunicação Social.
 
-João Lourenço Roque, professor catedrático da Faculdade de Letras de Coimbra da Faculdade de Letras de Coimbra.
+[nome], professor catedrático da Faculdade de Letras de Coimbra da Faculdade de Letras de Coimbra.
 
-José Augusto Nunes Bragança de Miranda, professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+[nome], professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-José Manuel Paquete de Oliveira, professor associado do Instituto Superior de Ciências do Trabalho e da Empresa.
+[nome], professor associado do Instituto Superior de Ciências do Trabalho e da Empresa.
 
 Vogais suplentes:
 
-Maria João Anastácio Centeno, professora-adjunta da Escola Superior de Comunicação Social.
+[nome], professora-adjunta da Escola Superior de Comunicação Social.
 
-Anabela Sousa Lopes, professora-adjunta da Escola Superior de Comunicação Social.
+[nome], professora-adjunta da Escola Superior de Comunicação Social.
 
 4 de Novembro de 2003. - O Vice-Presidente do Conselho Directivo, António José da Cruz Belo.

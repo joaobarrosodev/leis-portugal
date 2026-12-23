@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Redução Tarifária no Serviço Público de Transporte de Passageiros - Passe S
 
 5 - O desconto mencionado nos números 1 e 2 da presente cláusula terá um acréscimo de 25 %, totalizando 75 % de desconto sobre o PVP, na seguinte condição:
 
-a) Deslocações municipais (com origem e destino no concelho de Póvoa de Lanhoso), intermunicipais (origem no concelho de Póvoa de Lanhoso e destino nos concelhos da CIM do Ave) e inter-regionais (com origem no concelho de Póvoa de Lanhoso e destino noutra Comunidade Intermunicipal ou Área Metropolitana) aos estudantes do Ensino Superior, com Ação Social Direta, não abrangidos pelo «passe Sub23@supeior.tp»;
+a) Deslocações municipais (com origem e destino no concelho de Póvoa de Lanhoso), intermunicipais (origem no concelho de Póvoa de Lanhoso e destino nos concelhos da CIM do Ave) e inter-regionais (com origem no concelho de Póvoa de Lanhoso e destino noutra Comunidade Intermunicipal ou Área Metropolitana) aos estudantes do Ensino Superior, com Ação Social Direta, não abrangidos pelo «passe [número]»;
 
 6 - O desconto mencionado nos números 1 e 2 da presente cláusula terá um acréscimo de 50 % de desconto (totalizando 100 % de desconto sobre o PVP), na seguinte situação:
 

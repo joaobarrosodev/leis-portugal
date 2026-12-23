@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,83 +94,83 @@ validation:
 
 Deliberação n.º 1526/2005 - AP. - Por deliberação de sessão de 9 de Janeiro de 2004 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 26 de Janeiro de 2005, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de enfermeiro, nível 1, com efeitos às datas abaixo indicadas:
 
-Aida Anelo Bernal - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Alicia Lancho Holguin - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Ana Daniela Lopes Narciso - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Ana Maria Gonzalez Castrillo - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Ana Maria Ramirez Espinar - 9 de Janeiro de 2004.
+[nome] - 9 de Janeiro de 2004.
 
-Ana Martin Chamorro - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Ana Susana Tavares Freire - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Ana Vanessa Guerrero Reyes - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-António Septiem Gallego - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Beatriz Vadillo Pulido - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Bruno Miguel Neto Henriques - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-David Albaledejo Martinez - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-David Ramos Rosa - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Elisa Maria Gallardo Sanchez - 9 de Janeiro de 2004.
+[nome] - 9 de Janeiro de 2004.
 
-Francisca Peso Boffa - 10 de Março de 2004.
+[nome] - 10 de Março de 2004.
 
-Francisco José Rodriguez Vargas - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Gemma Elvira Clemente - 6 de Abril de 2004.
+[nome] - 6 de Abril de 2004.
 
-Jaime Sanchez Mateos - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Jesus Hoyos Mohedano - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-José Cid Guerra - 6 de Abril de 2004.
+[nome] - 6 de Abril de 2004.
 
-José David Ruiz Cancela - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Jose Manuel Alcarin Marin - 13 de Janeiro de 2004.
+[nome] - 13 de Janeiro de 2004.
 
-Justo Ruiz Lopez - 1 de Abril de 2004.
+Justo [nome] - 1 de Abril de 2004.
 
-Laura Cortes Fernandez - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Laura Sanchez Marin - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Luz Gema Clemente Gilete - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Margarita Guerrero Cabezas - 10 de Fevereiro de 2004.
+[nome] - 10 de Fevereiro de 2004.
 
-Maria Lorena Perea Benitez - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Maria Ola Rufo Retamar - 9 de Janeiro de 2004.
+[nome] - 9 de Janeiro de 2004.
 
-Maria Teresa Regueiro Calvo - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Mateo David Rodriguez Feria - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Miguel Angel Serrano Salgueiro - 3 de Março de 2004.
+[nome] - 3 de Março de 2004.
 
-Pablo Garcia Galan Ruiz - 13 de Janeiro de 2004.
+[nome] - 13 de Janeiro de 2004.
 
-Pablo González Castanon - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Patrícia Garcia Garrido - 3 de Março de 2004.
+[nome] - 3 de Março de 2004.
 
-Sebastiana Ligero Gonzalez - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Sebastian Ponce Fernandez - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Sofia Alexandra Franco França - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Susana Ortiz Durán - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do disposto na alínea c) do n.º 1 do artigo 68.º e de acordo com o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de Médicos Navais os seguintes guardas-marinhas alunos:
 
-26805 Pedro Miguel da Costa Pecorelli Modas Daniel
+[número] [nome]
 
-26605 Nuno Miguel Mendão Rodrigues
+[número] [nome]
 
-26705 Paulo Jorge Lourenço Flores Figueira
+[número] [nome]
 
-26905 João Abranches de Soveral Figueiredo Pombeiro
+[número] [nome]
 
 no posto de guarda-marinha, em 1 de outubro de 2011, com antiguidade a contar de 1 de outubro de 2010.
 

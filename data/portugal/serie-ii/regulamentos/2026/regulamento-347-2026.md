@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Nestes termos, e por a natureza da matéria o justificar, deliberou a Câmara Mu
 
 Subsequentemente, foi publicado o [Aviso n.º 12487/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12487-2025-918125041), na 2.ª série do Diário da República, n.º 93, de 15 de maio de 2025, para submissão a consulta pública do Projeto de Alteração ao Regulamento do Programa de Apoio ao Associativismo do Município de Mafra e, concomitantemente, foi publicitado o Edital n.º 151/2025, também de 15 de maio de 2025, no sítio institucional da Câmara Municipal de Mafra, na Internet, e nos lugares públicos do costume.
 
-No decurso daquele prazo, foram recebidos os contributos e sugestões apresentados pelo Clube Desportivo de Vila Franca do Rosário, pela Associação Virtuous Leadership AVL, pelo Grupo Recreativo Gonçalvinhense, pela Amálgama Associação Cultural, pela Escola de Música Juventude de Mafra e pelo Mafra Recreio Clube 1940, os quais foram objeto de análise tendo em conta a melhoria da proposta de alteração ao Regulamento em apreço
+No decurso daquele prazo, foram recebidos os contributos e sugestões apresentados pelo Clube Desportivo de Vila Franca do Rosário, pela Associação [nome], pelo Grupo Recreativo Gonçalvinhense, pela Amálgama Associação Cultural, pela Escola de Música Juventude de Mafra e pelo Mafra Recreio Clube 1940, os quais foram objeto de análise tendo em conta a melhoria da proposta de alteração ao Regulamento em apreço
 
 Assim, ao abrigo das disposições conjugadas do n.º 7 do artigo 112.º e do artigo 241.º, ambos da Constituição da República Portuguesa, as alíneas e), f) e m) do n.º 2 do artigo 23.º e as alíneas k), o), u) e ee) do n.º 1 do artigo 33.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual e após o cumprimento do disposto nos artigos 98.º a 101.º do CPA, foi, nos termos da alínea g) do n.º 1, do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, aprovada em sessão da Assembleia Municipal realizada a 26 de setembro de 2026, a alteração ao Regulamento do Programa de Apoio ao Associativismo do Município de Mafra, com a redação integral seguinte:
 

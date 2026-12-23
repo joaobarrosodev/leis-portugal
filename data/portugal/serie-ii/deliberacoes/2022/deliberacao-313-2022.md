@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Idália de Jesus Gavino Baleizão Marcelo, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Aurélio José Lourenço Oliveira da Silva, Assistente Graduado de Urologia, no Centro Hospitalar e Universitário Lisboa Norte - Hospital de Santa Maria;
+[nome], Assistente Graduado de Urologia, no Centro Hospitalar e Universitário Lisboa Norte - Hospital de Santa Maria;
 
-Sónia da Conceição Mestre Jacob, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria S. A. (Davita);
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria S. A. (Davita);
 
-Isabel Maria Sevinate Espinho, Técnica Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
+[nome], Técnica Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
 
-Maria José Raposo Espanhol de Brito, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, na Cercicoa - Cooperativa para a Educação, Reabilitação e Capacitação para a Inclusão, CRL, Almodôvar e na Associação Humanitária Lar D. Ana Pacheco, Saboia;
+[nome], Enfermeiro, na Cercicoa - Cooperativa para a Educação, Reabilitação e Capacitação para a Inclusão, CRL, Almodôvar e na Associação Humanitária Lar [nome], Saboia;
 
-José Luís Carochinho Baião Espinho, Enfermeiro, na Associação para o Desenvolvimento do CAIE, Formação Algarve (Linha SNS 24 em Beja);
+[nome], Enfermeiro, na Associação para o Desenvolvimento do CAIE, Formação Algarve (Linha SNS 24 em Beja);
 
-Mariana José Borrelfo Galado, Enfermeira, na Associação para o Desenvolvimento do CAIE, Formação Algarve (Linha SNS 24 em Beja);
+[nome], Enfermeira, na Associação para o Desenvolvimento do CAIE, Formação Algarve (Linha SNS 24 em Beja);
 
-Alexandra Isabel Feio dos Anjos Baptista, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Eunice Maria Costa Pereira dos Santos, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja.
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

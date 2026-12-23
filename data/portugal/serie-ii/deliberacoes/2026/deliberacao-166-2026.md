@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto no n.º 2 do artigo 9.º da Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P., aprovada em anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua redação atual, nos artigos 44.º e 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, e em conformidade com os Estatutos da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P., aprovados em anexo à Portaria n.º 407/2023, de 5 de dezembro, torna-se público que o Conselho Diretivo deliberou, por unanimidade, na reunião de 19 de janeiro de 2026:
 
-1 - Considerando a caducidade da delegação de competências anteriormente conferida ao Vice-Presidente Jorge Miguel Meleiro Sobrado, em virtude da cessação das respetivas funções em 10 de novembro de 2025, o Conselho Diretivo delibera delegar no Presidente do Conselho Diretivo, António Augusto Magalhães da Cunha, as competências e responsabilidades anteriormente delegadas.
+1 - Considerando a caducidade da delegação de competências anteriormente conferida ao Vice-Presidente [nome], em virtude da cessação das respetivas funções em 10 de novembro de 2025, o Conselho Diretivo delibera delegar no Presidente do Conselho Diretivo, António Augusto Magalhães da Cunha, as competências e responsabilidades anteriormente delegadas.
 
 2 - Neste sentido, procede-se a aditamento dos números “ix”, “x”, “xi” e “xii” na alínea a. do n.º 2) e aditamento das alíneas “f.” a “j.” no n.º 2) da [Deliberação n.º 647/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/647-2025-918308222), publicada no Diário da República, 2.ª série, n.º 94, em 16 da maio de 2025, na sua redação atual, nos termos do número anterior:
 

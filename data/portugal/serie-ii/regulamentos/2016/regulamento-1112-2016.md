@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,21 +159,21 @@ Independentemente do escalão de ação social escolar atribuído a cada aluno, 
 
 ###### Artigo 7.º — Prazo e forma de apresentação de requerimento
 
-1 - Os responsáveis do Agrupamento de Escolas Padre José Augusto da Fonseca deverão informar os encarregados de educação das normas e procedimentos relativos aos auxílios económicos previstos no presente regulamento e prestar os devidos esclarecimentos.
+1 - Os responsáveis do Agrupamento de Escolas [nome] deverão informar os encarregados de educação das normas e procedimentos relativos aos auxílios económicos previstos no presente regulamento e prestar os devidos esclarecimentos.
 
 2 - Os responsáveis identificados no número anterior, devem entregar uma minuta de requerimento, a fornecer pelos serviços do Município de Aguiar da Beira, para atribuição dos diferentes auxílios económicos previstos no presente regulamento.
 
-3 - Os encarregados de educação deverão preencher a(s) minuta(s) de requerimento(s) para a atribuição dos auxílios económicos pretendidos, indicando expressamente se pretendem usufruir das refeições gratuitas, e entregá-los na respetiva escola ou sede do Agrupamento de Escolas Padre José Augusto da Fonseca, no ato da matrícula.
+3 - Os encarregados de educação deverão preencher a(s) minuta(s) de requerimento(s) para a atribuição dos auxílios económicos pretendidos, indicando expressamente se pretendem usufruir das refeições gratuitas, e entregá-los na respetiva escola ou sede do Agrupamento de Escolas [nome], no ato da matrícula.
 
 4 - A calendarização a observar é a seguinte:
 
-a) Os responsáveis do Agrupamento de Escolas Padre José Augusto da Fonseca devem entregar as minutas de requerimento com as listagens respetivas, nos serviços de atendimento do Município de Aguiar da Beira, até ao dia 5 de agosto;
+a) Os responsáveis do Agrupamento de Escolas [nome] devem entregar as minutas de requerimento com as listagens respetivas, nos serviços de atendimento do Município de Aguiar da Beira, até ao dia 5 de agosto;
 
-b) O Município de Aguiar da Beira envia ao Agrupamento de Escolas Padre José Augusto da Fonseca a proposta de decisão com as listas provisórias, até ao dia 20 de agosto, devendo as mesmas ser afixadas;
+b) O Município de Aguiar da Beira envia ao Agrupamento de Escolas [nome] a proposta de decisão com as listas provisórias, até ao dia 20 de agosto, devendo as mesmas ser afixadas;
 
 c) Simultaneamente, o Município de Aguiar da Beira notifica os interessados da proposta de decisão para que, no prazo de 10 dias úteis, apresentem pronúncia, ao abrigo do direito de audiência prévia, previsto no artigo 121.º do CPA;
 
-d) A decisão definitiva terá lugar até ao dia 10 de setembro, sendo notificada aos interessados e ao Agrupamento de Escolas Padre José Augusto da Fonseca.
+d) A decisão definitiva terá lugar até ao dia 10 de setembro, sendo notificada aos interessados e ao Agrupamento de Escolas [nome].
 
 5 - O requerimento apresentado só é válido para o ano letivo seguinte, com referência à data da sua apresentação.
 
@@ -217,7 +219,7 @@ b) Se o Município de origem não lhe tiver atribuído auxílios económicos ou,
 
 ###### Artigo 12.º — Divulgação dos resultados
 
-As listas definitivas serão divulgadas no sítio institucional do Município de Aguiar da Beira e enviadas ao Agrupamento de Escolas Padre José Augusto da Fonseca que as deverão afixar em local visível.
+As listas definitivas serão divulgadas no sítio institucional do Município de Aguiar da Beira e enviadas ao Agrupamento de Escolas [nome] que as deverão afixar em local visível.
 
 ###### Artigo 13.º — Dúvidas e omissões
 

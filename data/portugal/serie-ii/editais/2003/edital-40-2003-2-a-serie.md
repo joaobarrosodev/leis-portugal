@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 40/2003 (2.ª série)
 
-Edital n.º 40/2003 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Contabilidade e Administração na área científica de Línguas - grupo disciplinar de Tradução - aberto pelo edital n.º 1549/2002, publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2002, é constituído por:
+Edital n.º 40/2003 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Contabilidade e Administração na área científica de Línguas - grupo disciplinar de Tradução - aberto pelo edital n.º 1549/2002, publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2002, é constituído por:
 
-Presidente - Doutor Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - Doutor [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Carlos Alberto Agapito Galaricha, professor associado da Universidade de Aveiro.
+[nome], professor associado da Universidade de Aveiro.
 
-Dalila Maria Cerqueira Pereira da Silva Lopes, professora-coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
-Maria José Monteiro Martins Almeida, professora-coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
 19 de Novembro de 2002. - O Presidente, Luís J. S. Soares.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Retifica-se o [Aviso n.º 12733/2026/2](https://diariodarepublica.pt/dr/detalhe/
 
 1 - Onde se lê:
 
-«Procedimento concursal comum para o preenchimento de 1 posto de trabalho no Agrupamento de Escolas Eng. Fernando Pinto de Oliveira, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior, Técnico(a) de Educação Social.»
+«Procedimento concursal comum para o preenchimento de 1 posto de trabalho no Agrupamento de Escolas Eng. [nome], mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior, Técnico(a) de Educação Social.»
 
 deve ler-se:
 
-«Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Eng. Fernando Pinto de Oliveira, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico superior, técnico(a) de serviço social.»
+«Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Eng. [nome], mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico superior, técnico(a) de serviço social.»
 
 2 - Onde se lê:
 
@@ -114,6 +116,6 @@ deve ler-se:
 
 «Licenciatura ou grau académico superior em Serviço Social, CNAEF-762 - Trabalho Social e Orientação.»
 
-1 de junho de 2026. - O Diretor do Agrupamento de Escolas Eng. Fernando Pinto de Oliveira, Francisco Manuel Lopes Ferreira.
+1 de junho de 2026. - O Diretor do Agrupamento de Escolas Eng. [nome], [nome].
 
 320010894

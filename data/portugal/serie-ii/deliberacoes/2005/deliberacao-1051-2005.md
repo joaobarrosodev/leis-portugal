@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Deliberação n.º 1051/2005. - A firma Sandoz GMBH, titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Atenolol+Clortalidona Sandoz 50 mg+12,5 mg, Comprimidos, Comprimido revestido 50 mg+12,5 mg, concedida em 9 de Setembro de 1999;
+Atenolol+[nome] 50 mg+12,5 mg, Comprimidos, Comprimido revestido 50 mg+12,5 mg, concedida em 9 de Setembro de 1999;
 
-Atenolol+Clortalidona Sandoz 100 mg+25 mg Comprimidos, Comprimido revestido 100 mg+25 mg, concedida em 9 de Setembro de 1999;
+Atenolol+[nome] 100 mg+25 mg Comprimidos, Comprimido revestido 100 mg+25 mg, concedida em 9 de Setembro de 1999;
 
-Metformina Sandoz 500 mg Comprimidos Revestidos, Comprimido revestido 500 mg, concedida em 12 de Janeiro de 2001.
+[nome] 500 mg Comprimidos Revestidos, Comprimido revestido 500 mg, concedida em 12 de Janeiro de 2001.
 
-Citalopram Sandoz 10 mg Comprimidos Revestidos, Comprimido revestido 10 mg, concedida em 4 de Agosto de 2003;
+[nome] 10 mg Comprimidos Revestidos, Comprimido revestido 10 mg, concedida em 4 de Agosto de 2003;
 
-Citalopram Sandoz 20 mg Comprimidos Revestidos, Comprimido revestido 20 mg, concedida em 4 de Agosto de 2003;
+[nome] 20 mg Comprimidos Revestidos, Comprimido revestido 20 mg, concedida em 4 de Agosto de 2003;
 
-Citalopram Sandoz 40 mg Comprimidos Revestidos, Comprimido revestido 40 mg, concedida em 4 de Agosto de 2003;
+[nome] 40 mg Comprimidos Revestidos, Comprimido revestido 40 mg, concedida em 4 de Agosto de 2003;
 
-Ofloxacina Sandoz 200 mg Comprimidos, Comprimido revestido por película 200 mg, concedida em 20 de Março de 2002;
+[nome] 200 mg Comprimidos, Comprimido revestido por película 200 mg, concedida em 20 de Março de 2002;
 
-Ofloxacina Sandoz 400 mg Comprimidos, Comprimido revestido por película 400 mg, concedida em 20 de Março de 2002;
+[nome] 400 mg Comprimidos, Comprimido revestido por película 400 mg, concedida em 20 de Março de 2002;
 
-Norfloxacina Sandoz 400 mg Comprimidos Revestidos, Comprimido revestido 400 mg, concedida em 4 de Dezembro de 2001;
+[nome] 400 mg Comprimidos Revestidos, Comprimido revestido 400 mg, concedida em 4 de Dezembro de 2001;
 
 requereu ao INFARMED a revogação das mesmas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 942/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Isabel Maria da Costa Santos Corado, técnica superior principal do quadro de pessoal do Ministério dos Negócios Estrangeiros, a exercer o cargo de chefe da Divisão de Informação e Documentação da Direcção de Serviços de Acção Externa da Direcção-Geral dos Assuntos Consulares e Comunidades Portuguesas, reúne os requisitos para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do correspondente lugar:
+Considerando que a licenciada [nome], técnica superior principal do quadro de pessoal do Ministério dos Negócios Estrangeiros, a exercer o cargo de chefe da Divisão de Informação e Documentação da Direcção de Serviços de Acção Externa da Direcção-Geral dos Assuntos Consulares e Comunidades Portuguesas, reúne os requisitos para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do correspondente lugar:
 
 Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Reforma de Estado e da Administração Pública, que seja criado no quadro I do pessoal do Ministério dos Negócios Estrangeiros, aprovado pela [Portaria n.º 411/87](https://diariodarepublica.pt/dr/detalhe/portaria/411-1987-421442), de 15 de Maio, um lugar de assessor principal, a extinguir quando vagar.
 

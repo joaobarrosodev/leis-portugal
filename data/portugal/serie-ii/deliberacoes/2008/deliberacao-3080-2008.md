@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 O conselho directivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, abreviadamente designado por IEFP, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar em cada um dos delegados regionais a seguir indicados:
 
-Licenciado Avelino de Araújo Leite - Região Norte;
+Licenciado [nome] - Região Norte;
 
-Licenciado Armando Manuel Nunes da Silva - Região Centro;
+Licenciado [nome] - Região Centro;
 
-Licenciada Catarina Isabel Santos Silva Campos - Região de Lisboa e Vale do Tejo;
+Licenciada [nome] - Região de Lisboa e Vale do Tejo;
 
-Licenciada Ana Maria Férias Paixão Duarte - Região do Alentejo;
+Licenciada [nome] - Região do Alentejo;
 
-Licenciado Alberto Eduardo da Silva e Melo - Região do Algarve;
+Licenciado [nome] - Região do Algarve;
 
 competência para, no âmbito das respectivas regiões, exercerem os seguintes poderes:
 

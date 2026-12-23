@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2770334:por
 title: Portaria n.º 740/2013
 short_title: null
-summary: Promoção a tenente-coronel do major NIM 02131078, José Martins
+summary: Promoção a tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 740/2013
 
-Manda o General Chefe do Estado-Maior do Exército, por portaria de 24 de outubro de 2013, promover ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea d) do n.º 1 do 217.º e 241.º do referido Estatuto, o major técnico manutenção de material 02131078, José Rosa Serrano Martins.
+Manda o General Chefe do Estado-Maior do Exército, por portaria de 24 de outubro de 2013, promover ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea d) do n.º 1 do 217.º e 241.º do referido Estatuto, o major técnico manutenção de material [número], [nome].
 
 O referido Oficial conta a antiguidade do novo posto desde 08 de janeiro de 2013, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrado na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

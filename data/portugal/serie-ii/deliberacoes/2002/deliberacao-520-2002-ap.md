@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 520/2002 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 9 de Janeiro de 2002, no uso das competências delegadas:
 
-Carla Cristina Duarte Constantino - nomeada provisoriamente, precedida de concurso, no lugar de técnico de radiologia de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedida de concurso, no lugar de técnico de radiologia de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isento de declaração de conformidade do Tribunal de Contas.)
 
-15 de Janeiro de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+15 de Janeiro de 2002. - O Administrador Hospitalar, [nome].

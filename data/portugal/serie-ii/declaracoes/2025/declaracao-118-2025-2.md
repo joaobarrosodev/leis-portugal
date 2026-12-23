@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Declara-se que fica sem efeito a inclusão dos subscritores abaixo referidos, na
 
 [Aviso n.º 9209/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9209-2025-913816472) (Diário da República, n.º 68, 2.ª série, de 7 de abril de 2025).
 
-Isabel Adelaide Marques Silva Cordeiro Sousa, assistente técnica da Direção-Geral de Reinserção e Serviços Prisionais.
+[nome], assistente técnica da Direção-Geral de Reinserção e Serviços Prisionais.
 
 [Aviso n.º 16705/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16705-2025-923848065) (Diário da República, n.º 128, 2.ª série, de 7 de julho de 2025).
 
-Leonida Prazeres Tojal, professora do Agrupamento Escolas Soares Basto.
+[nome], professora do Agrupamento Escolas [nome].
 
 2025-07-31. - O Diretor Central, Vasco Sérgio Costa.
 

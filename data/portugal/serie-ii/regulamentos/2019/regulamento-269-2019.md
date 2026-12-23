@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ b) Complexo desportivo municipal 1, composto por gimnodesportivo e piscina desco
 
 c) Complexo desportivo municipal 2, composto por gimnodesportivo e piscina coberta.
 
-d) Complexo desportivo municipal 3, composto por gimnodesportivo Padre Martinho e campo sintético de futebol de 5.
+d) Complexo desportivo municipal 3, composto por gimnodesportivo [nome] e campo sintético de futebol de 5.
 
 ###### Artigo 3.º — Gestão das instalações desportivas
 
@@ -660,7 +662,7 @@ q) Entrar na água sendo portador de qualquer tipo de ferimento na pele.
 
 Complexo Desportivo Municipal n.º 3
 
-#### SECÇÃO I — Gimnodesportivo Padre Martinho
+#### SECÇÃO I — Gimnodesportivo [nome]
 
 ###### Artigo 39.º — Finalidade e definição
 
@@ -698,7 +700,7 @@ O espaço para o público está condicionado às bancadas existentes no recinto,
 
 2 - As instalações são constituídas por um campo de futebol de 5 em relva sintética, com dimensões 40 m x 20 m e com iluminação artificial.
 
-3 - As instalações do campo sintético de futebol de 5, são apoiadas pelos balneários do Gimnodesportivo Municipal Padre Martinho.
+3 - As instalações do campo sintético de futebol de 5, são apoiadas pelos balneários do Gimnodesportivo Municipal [nome].
 
 ###### Artigo 43.º — Condições específicas de utilização do gimnodesportivo
 

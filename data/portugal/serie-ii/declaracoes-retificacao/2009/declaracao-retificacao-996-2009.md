@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ validation:
 
 Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 2630/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/2630-2009-1914082) publicado no Diário da República n.º 13 de 20 de Janeiro de 2009, onde se lê:
 
-«Ana Paula Nascimento Henriques
+«[nome]
 
-Anabela Casaleiro da Silva Bettencourt
+[nome]
 
-António Luís da Fonseca Pessoa Cabreira
+[nome]
 
-Eduardo Marques Dias Figueira
+[nome]
 
-Maria Helena Gil Figueiredo Leitão da Silva»
+[nome]»
 
 deve ler-se:
 
-«Ana Paula Nascimento Henriques
+«[nome]
 
-António Luís da Fonseca Pessoa Cabreira
+[nome]
 
-Eduardo Marques Dias Figueira
+[nome]
 
-Maria Helena Gil Figueiredo Leitão da Silva».
+[nome]».
 
 30 de Março de 2009. - A Presidente da Comissão Executiva Instaladora, Maria Helena Calado Amaral.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 Por ter saído com inexatidão no [Despacho (extrato) n.º 12079/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12079-2023-224872744), publicado no Diário da República, 2.ª série, n.º 230, de 28 de novembro de 2023, a pp. 109-111, retifica-se que onde se lê:
 
-"Na Adjunta da Direção - Helena Cristina Dias Gonçalves"
+"Na Adjunta da Direção - [nome]"
 
 deve ler-se:
 
-"Na Adjunta da Direção: Helena Cristina Dias de Oliveira Gonçalves".
+"Na Adjunta da Direção: [nome]".
 
 15 de abril de 2024. - A Diretora, Alexandra Sofia Viegas Gonçalves.
 

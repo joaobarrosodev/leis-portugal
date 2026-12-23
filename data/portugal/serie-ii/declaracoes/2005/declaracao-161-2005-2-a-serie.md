@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 161/2005 (2.ª série)
 
-Declaração n.º 161/2005 (2.ª série). - Declara-se, nos termos dos artigos 6.º e 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, que a nomeação provisória e em comissão de serviço das assistentes administrativas da Direcção-Geral da Administração da Justiça Dora Maria da Luz Calão Luciano Paulo e Sónia Cristina Canudo Alpalhão foram convertidas em definitivas, com efeitos a partir de 1 de Julho de 2005. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 161/2005 (2.ª série). - Declara-se, nos termos dos artigos 6.º e 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, que a nomeação provisória e em comissão de serviço das assistentes administrativas da Direcção-Geral da Administração da Justiça [nome] foram convertidas em definitivas, com efeitos a partir de 1 de Julho de 2005. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 4 de Julho de 2005. - O Subdirector-Geral, João Calado Cabrita.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 568/2025
 
-Faz-se público que, ao primeiro dia do mês de fevereiro de dois mil e vinte e dois, a Assembleia Geral da Lagos em Forma, Gestão Desportiva, E. M., S. A., com o número único de matrícula e de pessoa coletiva 507725077, com sede social no Complexo Desportivo Municipal de Lagos, Rossio de São João, freguesia de São Gonçalo de Lagos, concelho de Lagos, em sessão ordinária, nomeou Administrador com funções executivas, Paulo Alexandre Cota de Meneses Toste, casado, para o mandato 2021-2025.
+Faz-se público que, ao primeiro dia do mês de fevereiro de dois mil e vinte e dois, a Assembleia Geral da Lagos em Forma, Gestão Desportiva, E. M., S. A., com o número único de matrícula e de pessoa coletiva 507725077, com sede social no Complexo Desportivo Municipal de Lagos, Rossio de São João, freguesia de São Gonçalo de Lagos, concelho de Lagos, em sessão ordinária, nomeou Administrador com funções executivas, [nome], casado, para o mandato 2021-2025.
 
 10 de abril de 2025. - O Presidente do Conselho de Administração da Lagos em Forma, Hugo Miguel Marreiros Henrique Pereira.
 
@@ -90,7 +92,7 @@ Elementos de certificação na qualidade
 
 Entidade: Lagos em Forma, Gestão Desportiva, EMSA
 
-Nome do designado: Paulo Alexandre Cota de Meneses Toste
+Nome do designado: [nome]
 
 Cargo de direção: Administrador com funções executivas
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,21 +95,21 @@ validation:
 
 Portaria n.º 1027/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 10 de Fevereiro de 1999, nos termos dos artigos 395.º e 396.º , n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF E SAP.ENGENHARIA RC (34699292) Alexandre João de Almeida Carvalho.
+ALF E SAP.ENGENHARIA RC ([número]) [nome].
 
-ALF I ARMAS PES.CANHA RC (22771891) Filipe da Glória Martins Camilo.
+ALF I ARMAS PES.[nome] ([número]) [nome].
 
-ALF A COSTA RC (11692590) Jorge Manuel dos Santos.
+ALF A COSTA RC ([número]) [nome].
 
-ALF TM EXPLOR. TRANSM. RC (15321591) Paulo Jorge Pereira Fernandes.
+ALF TM EXPLOR. TRANSM. RC ([número]) [nome].
 
-ALF SM TECN. MAN. G. ABST. RC (15654693) Paulo Miguel Leão Monteiro Napoleão Fernandes.
+ALF SM TECN. MAN. G. ABST. RC ([número]) [nome].
 
-ALF SM TECN. MAN. G. ABST. RC (30646392) Rui Jorge Ribeiro da Silva.
+ALF SM TECN. MAN. G. ABST. RC ([número]) [nome].
 
-ALF A COSTA RC (02188793) Vítor Manuel Coelho Pires.
+ALF A COSTA RC ([número]) [nome].
 
-ALF C REC. MORT. MED. RC (23952591) Vítor Manuel Xanta Pereira.
+ALF C REC. MORT. MED. RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

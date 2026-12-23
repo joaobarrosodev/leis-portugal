@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,6 +137,6 @@ O Serviço de Apoio dispõe de instalações próprias junto do Tribunal de Cont
 
 Aprovado em reunião do Conselho de Prevenção da Corrupção de 3 de Junho de 2009.
 
-3 de Junho de 2009. - Guilherme d' Oliveira Martins (conselheiro Presidente do TC e do CPC) - José F. F. Tavares (director-geral do TC/secretário-geral) - José Maria Teixeira Leite Martins (inspector-geral de Finanças) - Feliciano Martins (inspector-geral das Obras Públicas, Transportes e Comunicações) - Orlando dos Santos Nascimento (inspector-geral da Administração Local) - Alberto Esteves Remédio (procurador-geral-adjunto) - João Loff Barreto (advogado) - José da Silva Lopes (economista).
+3 de Junho de 2009. - Guilherme d' [nome] (conselheiro Presidente do TC e do CPC) - [nome] (director-geral do TC/secretário-geral) - [nome] (inspector-geral de Finanças) - [nome] (inspector-geral das Obras Públicas, Transportes e Comunicações) - [nome] (inspector-geral da Administração Local) - [nome] (procurador-geral-adjunto) - [nome] (advogado) - [nome] (economista).
 
 201875615

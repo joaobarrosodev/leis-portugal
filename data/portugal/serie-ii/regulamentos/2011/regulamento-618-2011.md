@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ p) "Zonas Críticas", manchas florestais onde se reconhece ser prioritária a ap
 
 2 - O índice de risco temporal de incêndio é elaborado pela Autoridade Florestal Nacional (AFN).
 
-3 - O índice de risco temporal pode ser consultado diariamente no site do Instituto de Meteorologia Português (www.meteo.pt) ou pelo telefone 760 786 774.
+3 - O índice de risco temporal pode ser consultado diariamente no site do Instituto de Meteorologia Português (www.meteo.pt) ou pelo telefone [número].
 
 ### CAPÍTULO III — Condições de uso do fogo
 
@@ -530,7 +532,7 @@ A) Condições climáticas
 
 1 - Em todos os espaços rurais, durante o período crítico, não é permitido realizar fogueiras para recreio ou lazer e para confecção de alimentos, bem como utilizar equipamentos de queima e de combustão destinados à iluminação ou à confecção de alimentos para além de queimar matos cortados e amontoados e qualquer tipo de sobrantes de exploração.
 
-2 - Em todos os espaços rurais, fora do período crítico e desde que se verifique o índice de risco temporal de incêndio de níveis muito elevado e máximo, mantêm -se as restrições referidas no número anterior. O índice de risco temporal pode ser consultado diariamente no site do Instituto de Meteorologia Português (www.meteo.pt) ou pelo telefone 760786774.
+2 - Em todos os espaços rurais, fora do período crítico e desde que se verifique o índice de risco temporal de incêndio de níveis muito elevado e máximo, mantêm -se as restrições referidas no número anterior. O índice de risco temporal pode ser consultado diariamente no site do Instituto de Meteorologia Português (www.meteo.pt) ou pelo telefone [número].
 
 3 - As fogueiras/queimas/queimadas deverão ser realizadas em dias com humidade do ar elevada.
 
@@ -580,7 +582,7 @@ D) Rescaldo
 
 Para constar e legais efeitos se torna público este Edital e outros de igual teor, que vão ser afixados nos lugares de estilo.
 
-E eu, Susana Cristina Teixeira Pinto, Directora de Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], Directora de Departamento Administrativo e Financeiro, o subscrevi.
 
 8 de Novembro de 2011. - O Presidente da Câmara Municipal, Dr. Manuel Alves de Oliveira.
 

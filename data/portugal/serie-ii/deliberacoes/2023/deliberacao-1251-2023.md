@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do P
 
 1 - Alterar o n.º 3 da [Deliberação n.º 937/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/937-2023-222068910), de 18.08.2023, publicada no Diário da República, 2.ª série, n.º 187, de 26.09.2023, o qual passa a ter a seguinte redação:
 
-«3 - Determinar que a Comissão Diretiva delega no Coordenador, Dário Teixeira Vilela:
+«3 - Determinar que a Comissão Diretiva delega no Coordenador, [nome]:
 
 (i) Relativamente aos membros do Secretariado Técnico da EG do IFRRU, justificar ou injustificar faltas e autorizar compensações por crédito de horas;
 

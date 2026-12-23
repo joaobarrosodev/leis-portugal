@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 283/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 22 de Novembro de 2005, foi autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano e com início em 5 de Dezembro de 2005, aos seguintes enfermeiros:
 
-Manuel Fernando Mota Santos.
+[nome].
 
-Manuela Fernanda Pinto Duarte Garcia.
+[nome].
 
-Maria de Fátima Morais Caldeira Terêncio Torres.
+[nome].
 
-Maria Leonor Chaves.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

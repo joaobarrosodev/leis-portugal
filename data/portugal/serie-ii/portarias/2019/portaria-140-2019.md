@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 A Ponte da Arrábida, entre o Porto e Vila Nova de Gaia, União das Freguesias de Lordelo do Ouro e Massarelos e União das Freguesias de Santa Marinha e São Pedro da Afurada, concelhos do Porto e de Vila Nova de Gaia, distrito do Porto, encontra-se classificada como monumento nacional conforme [Decreto n.º 13/2013](https://diariodarepublica.pt/dr/detalhe/decreto/13-2013-496905), publicado no Diário da República, 1.ª série, n.º 119, de 24 de junho.
 
-Projetada por Edgar Cardoso, com uma solução inovadora de extraordinário rigor e engenho, e erguida entre 1956 e 1963, a Ponte da Arrábida - com tabuleiro superior assente sobre o que era, à época, o arco de maior vão do mundo em betão armado, com uma amplitude de 270 metros - apresenta-se como uma obra-prima da engenharia de pontes portuguesas do século XX, que serviu de padrão para outras obras e colocou a engenharia nacional num patamar de destaque em todo o mundo.
+Projetada por [nome], com uma solução inovadora de extraordinário rigor e engenho, e erguida entre 1956 e 1963, a Ponte da Arrábida - com tabuleiro superior assente sobre o que era, à época, o arco de maior vão do mundo em betão armado, com uma amplitude de 270 metros - apresenta-se como uma obra-prima da engenharia de pontes portuguesas do século XX, que serviu de padrão para outras obras e colocou a engenharia nacional num patamar de destaque em todo o mundo.
 
 A presente Portaria define uma zona especial de proteção que tem em consideração a localização do imóvel, situado em ambiente urbano. A sua fixação visa salvaguardar o monumento no seu enquadramento paisagístico e urbanístico.
 

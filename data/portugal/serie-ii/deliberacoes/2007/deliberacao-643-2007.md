@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 643/2007
 
-Por deliberação do conselho de administração de 23 de Fevereiro de 2007, foi homologada a acta da comissão de avaliação curricular que concede a progressão para a categoria de assistente graduada de medicina interna à assistente Dr.ª Helena Maria Simões Vaz dos Santos, com efeitos reportados a 28 de Março de 2006, data em que perfez oito anos de antiguidade na categoria. (Não carece de visto do Tribunal de Contas.)
+Por deliberação do conselho de administração de 23 de Fevereiro de 2007, foi homologada a acta da comissão de avaliação curricular que concede a progressão para a categoria de assistente graduada de medicina interna à assistente Dr.ª [nome], com efeitos reportados a 28 de Março de 2006, data em que perfez oito anos de antiguidade na categoria. (Não carece de visto do Tribunal de Contas.)
 
 23 de Março de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

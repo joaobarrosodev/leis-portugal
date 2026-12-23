@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70128129:por
 title: Regulamento n.º 593/2015
 short_title: null
-summary: Regulamento de funcionamento do Museu Municipal de Arte Moderna Abel Manta
+summary: Regulamento de funcionamento do Museu Municipal de Arte Moderna [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 Luís Manuel Tadeu Marques, Presidente da Câmara Municipal de Gouveia:
 
-Faz público que, a Assembleia Municipal de Gouveia, na sua sessão ordinária realizada em 29 de abril de 2015, aprovou, nos termos do disposto nas alíneas k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, ambas do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, sob proposta aprovada pela Câmara Municipal em reunião ordinária realizada em 9 de abril de 2015, após o decurso do prazo para apreciação pública nos termos do artigo 118.º do Código de Procedimento Administrativo, não se tendo registado quaisquer sugestões ou reclamações, o "Regulamento de Funcionamento do Museu Municipal de Arte Moderna Abel Manta".
+Faz público que, a Assembleia Municipal de Gouveia, na sua sessão ordinária realizada em 29 de abril de 2015, aprovou, nos termos do disposto nas alíneas k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, ambas do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, sob proposta aprovada pela Câmara Municipal em reunião ordinária realizada em 9 de abril de 2015, após o decurso do prazo para apreciação pública nos termos do artigo 118.º do Código de Procedimento Administrativo, não se tendo registado quaisquer sugestões ou reclamações, o "Regulamento de Funcionamento do Museu Municipal de Arte Moderna [nome]".
 
 20 de agosto de 2015. - O Presidente da Câmara, Luís Manuel Tadeu Marques.
 
-Museu Municipal de Arte Moderna Abel Manta
+Museu Municipal de Arte Moderna [nome]
 
 Regulamento de Funcionamento
 
@@ -112,15 +114,15 @@ Regulamento de Funcionamento
 
 Preâmbulo
 
-A criação do Museu Municipal de Arte Moderna Abel Manta inicia-se com os contactos estabelecidos entre o Município de Gouveia e o arquiteto João Abel Manta para a organização, em 1983, de uma exposição retrospetiva em homenagem a seu pai, o pintor Abel Manta, falecido no ano anterior.
+A criação do Museu Municipal de Arte Moderna [nome] inicia-se com os contactos estabelecidos entre o Município de Gouveia e o arquiteto [nome] para a organização, em 1983, de uma exposição retrospetiva em homenagem a seu pai, o pintor [nome], falecido no ano anterior.
 
-Na sequência desta exposição, João Abel Manta deixa, em depósito, algumas das pinturas de seu pai e doa ao município um importante conjunto de obras de arte portuguesa do século XX, constituindo o núcleo inicial da coleção do novo museu, que terá o pintor Abel Manta como patrono.
+Na sequência desta exposição, [nome] deixa, em depósito, algumas das pinturas de seu pai e doa ao município um importante conjunto de obras de arte portuguesa do século XX, constituindo o núcleo inicial da coleção do novo museu, que terá o pintor [nome] como patrono.
 
-O Museu Municipal de Arte Moderna Abel Manta é inaugurado a 17 de fevereiro de 1985.
+O Museu Municipal de Arte Moderna [nome] é inaugurado a 17 de fevereiro de 1985.
 
 As crescente divulgação do museu, do seu acervo e das suas atividades, dedicadas aos mais diferenciados públicos, impõe que sejam estabelecidas, de forma clara, algumas normas de funcionamento.
 
-O presente Projeto de Regulamento de Funcionamento do Museu Municipal de Arte Moderna Abel Manta estabelece-se de acordo com o artigo 112.º, n.º 7 e o artigo 241 da Constituição da República Portuguesa, o artigo 53.º da Lei-quadro dos Museus Portugueses (LQMP) aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) de 19 de agosto. A sua redação, que se recomenda seja revista com uma periodicidade mínima de 4 anos, é enquadrada por este diploma, pela Lei Base do Património Cultural Português (LPCP) aprovada pela [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, pelo Código Deontológico do ICOM para os Museus e por toda a legislação nacional aplicável.
+O presente Projeto de Regulamento de Funcionamento do Museu Municipal de Arte Moderna [nome] estabelece-se de acordo com o artigo 112.º, n.º 7 e o artigo 241 da Constituição da República Portuguesa, o artigo 53.º da Lei-quadro dos Museus Portugueses (LQMP) aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) de 19 de agosto. A sua redação, que se recomenda seja revista com uma periodicidade mínima de 4 anos, é enquadrada por este diploma, pela Lei Base do Património Cultural Português (LPCP) aprovada pela [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, pelo Código Deontológico do ICOM para os Museus e por toda a legislação nacional aplicável.
 
 ###### Artigo 1.º — Enquadramento orgânico
 
@@ -128,7 +130,7 @@ O MMAMAM é uma instituição hierarquicamente dependente da Divisão Socioeduca
 
 ###### Artigo 2.º — Missão
 
-O MMAMAM tem como missão homenagear a memória de Abel Manta, constituindo-se como centro nacional de difusão da cultura artística; contribuir para inspirar e motivar os cidadãos para todas as formas de Arte contemporânea; contribuir para o conhecimento da história da arte contemporânea portuguesa, baseado na sua coleção.
+O MMAMAM tem como missão homenagear a memória de [nome], constituindo-se como centro nacional de difusão da cultura artística; contribuir para inspirar e motivar os cidadãos para todas as formas de Arte contemporânea; contribuir para o conhecimento da história da arte contemporânea portuguesa, baseado na sua coleção.
 
 ###### Artigo 3.º — Objetivos
 
@@ -144,13 +146,13 @@ O MMAMAM tem como missão homenagear a memória de Abel Manta, constituindo-se c
 
 5) Garantindo a acessibilidade do acervo museológico a especialistas, com vista à sua investigação;
 
-6) Promovendo o Prémio Abel Manta de Pintura, com periodicidade bienal e regulamento próprio aprovado em sessão de Câmara.
+6) Promovendo o Prémio [nome], com periodicidade bienal e regulamento próprio aprovado em sessão de Câmara.
 
 7) Desenvolvendo atividades educativas, científicas e culturais de interesse para o grande público.
 
 ###### Artigo 4.º — Coleções
 
-O acervo do MMAMAM é constituído por um núcleo de pintura, desenho, gravura e escultura portuguesa e estrangeira do século XX, com especial destaque para o núcleo de pintura a óleo produzida por Abel Manta; um conjunto de objetos pessoais que pertenceram a Abel Manta; um núcleo de pintura do século XXI que reúne as obras distinguidas pelo Prémio Abel Manta de Pintura.
+O acervo do MMAMAM é constituído por um núcleo de pintura, desenho, gravura e escultura portuguesa e estrangeira do século XX, com especial destaque para o núcleo de pintura a óleo produzida por [nome]; um conjunto de objetos pessoais que pertenceram a [nome]; um núcleo de pintura do século XXI que reúne as obras distinguidas pelo Prémio [nome].
 
 ### Capítulo II — Instrumentos de gestão
 
@@ -176,7 +178,7 @@ O MMAMAM tem uma política de incorporações de acordo com a sua missão e obje
 
 ###### Artigo 7.º — Investigação e estudo da coleção
 
-O Museu Municipal de Arte Moderna Abel Manta desenvolverá, dentro das suas possibilidades, o estudo e investigação do seu acervo, nomeadamente promovendo o estabelecimento de protocolos e parcerias com outras instituições no âmbito da Arte e História da Arte Contemporânea Portuguesa.
+O Museu Municipal de Arte Moderna [nome] desenvolverá, dentro das suas possibilidades, o estudo e investigação do seu acervo, nomeadamente promovendo o estabelecimento de protocolos e parcerias com outras instituições no âmbito da Arte e História da Arte Contemporânea Portuguesa.
 
 São considerados dois tipos de investigação:
 
@@ -212,7 +214,7 @@ b) As normas para a utilização das coleções por parte de investigadores e in
 
 8 - A obtenção de imagens das peças de empréstimo requer a autorização prévia e deve ser solicitada, sempre que possível, com o pedido de autorização de empréstimo.
 
-9 - Caso seja publicado um catálogo, deverão ser enviados dois exemplares para o Museu Municipal de Arte Moderna Abel Manta.
+9 - Caso seja publicado um catálogo, deverão ser enviados dois exemplares para o Museu Municipal de Arte Moderna [nome].
 
 ###### Artigo 10.º — Recolha de imagens
 
@@ -222,11 +224,11 @@ A realização de fotografias e de filmagens de peças museológicas do MMAMAM r
 
 1 - A cedência de imagens de peças museológicas, cujos direitos de autor pertencem ao Museu, requer a apresentação de um pedido escrito ao Presidente da Câmara Municipal de Gouveia, expondo, claramente, o fim a que se destinam.
 
-2 - O Museu Municipal de Arte Moderna Abel Manta poderá cobrar um valor por cada imagem solicitada.
+2 - O Museu Municipal de Arte Moderna [nome] poderá cobrar um valor por cada imagem solicitada.
 
 3 - As imagens cedidas não poderão ser reproduzidas e/ou utilizadas para outros fins que não os autorizados, nem cedidas a terceiros.
 
-4 - Se as imagens forem publicadas ou divulgadas por qualquer meio, o respetivo autor e proveniência (Museu Municipal de Arte Moderna Abel Manta) deverão ser referidos e deverá ser enviado um exemplar da publicação.
+4 - Se as imagens forem publicadas ou divulgadas por qualquer meio, o respetivo autor e proveniência (Museu Municipal de Arte Moderna [nome]) deverão ser referidos e deverá ser enviado um exemplar da publicação.
 
 ###### Artigo 12.º — Conservação
 
@@ -240,7 +242,7 @@ O Museu dispõe de dispositivos de segurança - sistema de deteção e combate a
 
 ###### Artigo 14.º — Horário
 
-1 - O Museu Municipal de Arte Moderna Abel Manta está aberto ao público de terça-feira a domingo das 9h30 às 12h30 e das 14h às 18h.
+1 - O Museu Municipal de Arte Moderna [nome] está aberto ao público de terça-feira a domingo das 9h30 às 12h30 e das 14h às 18h.
 
 Encerra à segunda-feira e feriados.
 
@@ -258,7 +260,7 @@ Encerra à segunda-feira e feriados.
 
 1 - A entrada no Museu implica o pagamento de um ingresso.
 
-2 - São exceção o dia do aniversário do Museu (17 de fevereiro), o Dia Internacional dos Museus (18 de maio) e o dia de aniversário do nascimento de Abel Manta (12 de outubro).
+2 - São exceção o dia do aniversário do Museu (17 de fevereiro), o Dia Internacional dos Museus (18 de maio) e o dia de aniversário do nascimento de [nome] (12 de outubro).
 
 3 - Os valores do ingresso fazem parte da Tabela de Taxas e Licenças do Município de Gouveia, aprovada pela Câmara Municipal e em Assembleia Municipal.
 
@@ -296,7 +298,7 @@ Fumar, comer ou beber nas instalações do museu
 
 ###### Artigo 20.º — Acessibilidades
 
-1 - O Museu Municipal de Arte Moderna Abel Manta pauta-se pelos princípios de inclusão, responsabilidade social, luta pela democratização e combate à desigualdade.
+1 - O Museu Municipal de Arte Moderna [nome] pauta-se pelos princípios de inclusão, responsabilidade social, luta pela democratização e combate à desigualdade.
 
 2 - O Museu tem por regra desenvolver todos os esforços com vista a trabalhar com os mais diversos tipos de público, sem prejuízo das necessidades especiais que cada um possa ter.
 
@@ -306,7 +308,7 @@ Fumar, comer ou beber nas instalações do museu
 
 ###### Artigo 21.º — Normas de utilização das coleções e documentos por investigadores
 
-1 - O acesso à coleção do Museu Municipal e Arte Moderna Abel Manta para fins de investigação e estudo por parte de investigadores e entidades externas ao Museu requer a apresentação de um pedido escrito, estando sujeito à aprovação do Presidente da Câmara Municipal de Gouveia, ouvido o Técnico Superior responsável pelo Museu.
+1 - O acesso à coleção do Museu Municipal e Arte Moderna [nome] para fins de investigação e estudo por parte de investigadores e entidades externas ao Museu requer a apresentação de um pedido escrito, estando sujeito à aprovação do Presidente da Câmara Municipal de Gouveia, ouvido o Técnico Superior responsável pelo Museu.
 
 2 - A consulta é o único tipo de acesso às peças do Museu para fins de investigação e estudo;
 
@@ -322,7 +324,7 @@ Fumar, comer ou beber nas instalações do museu
 
 8 - A obtenção de imagens de peças museológicas da coleção requer autorização prévia e deve ser solicitada por escrito do Presidente da Câmara Municipal de Gouveia, ouvido o Técnico Superior responsável pelo Museu.
 
-9 - As publicações que se referem a dados recolhidos na consulta das coleções devem sempre referir a sua proveniência (Museu Municipal de Arte Moderna Abel Manta).
+9 - As publicações que se referem a dados recolhidos na consulta das coleções devem sempre referir a sua proveniência (Museu Municipal de Arte Moderna [nome]).
 
 10 - O requerente deve informar o Presidente da Câmara Municipal de Gouveia e o Técnico Superior responsável pelo Museu sobre as publicações efetuadas que se refiram a dados recolhidos na sua consulta às peças museológicas e enviar um exemplar da publicação.
 
@@ -332,9 +334,9 @@ Fumar, comer ou beber nas instalações do museu
 
 1 - Exposição permanente de artes plásticas do século XX e XXI português e do estrangeiro, distribuída por 9 espaços e dois pisos:
 
-a) Piso da entrada: átrio, Sala Abel Manta, corredor, Sala da Varanda (Galeria), Sala do Alpendre e Sala da Fonte
+a) Piso da entrada: átrio, Sala [nome], corredor, Sala da Varanda (Galeria), Sala do Alpendre e Sala da Fonte
 
-b) Piso inferior: Sala das Escadas, Sala do Meio, Sala João Abel Manta
+b) Piso inferior: Sala das Escadas, Sala do Meio, Sala [nome]
 
 2 - Exposições temporárias - estão patentes ao público na sala de exposições temporárias, no piso inferior do Museu. Não oferecem acompanhamento técnico e inscrevem-se no Plano Anual de Atividades do Museu, permitindo captar novos e diversificados públicos.
 
@@ -348,7 +350,7 @@ b) Piso inferior: Sala das Escadas, Sala do Meio, Sala João Abel Manta
 
 ###### Artigo 24.º — Educação
 
-1 - O Serviço Educativo do Museu Municipal de Arte Moderna Abel Manta é responsável pela conceção e implementação das atividades educativas para diferentes tipos de público:
+1 - O Serviço Educativo do Museu Municipal de Arte Moderna [nome] é responsável pela conceção e implementação das atividades educativas para diferentes tipos de público:
 
 a) Escolas e ATL: visitas guiadas e temáticas, atividades pedagógicas (ateliers, oficinas experimentais, jogos), itinerância escolar concelhia.
 
@@ -378,7 +380,7 @@ O MMAMAM está aberto à colaboração com outras instituições museológicas d
 
 ###### Artigo 28.º — Voluntariado
 
-O Museu Municipal de Arte Moderna Abel Manta está recetivo ao voluntariado e procurará criar as condições para o bom acolhimento e Integração dos elementos voluntários.
+O Museu Municipal de Arte Moderna [nome] está recetivo ao voluntariado e procurará criar as condições para o bom acolhimento e Integração dos elementos voluntários.
 
 ### Capítulo VII — Disposições finais
 

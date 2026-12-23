@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1067/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 2 de Julho de 2003:
 
-Francisco António de Vasconcelos Pestana, técnico de informática do grau 1, nível 1, do quadro de pessoal da Sub-Região de Saúde de Lisboa, Centro de Saúde de Loures - nomeado técnico de informática do grau 1, nível 1, do quadro do Hospital de Santa Marta, S. A., considerando-se exonerado do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de informática do grau 1, nível 1, do quadro de pessoal da Sub-Região de Saúde de Lisboa, Centro de Saúde de Loures - nomeado técnico de informática do grau 1, nível 1, do quadro do Hospital de Santa Marta, S. A., considerando-se exonerado do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Julho de 2003. - Pela Presidente do Conselho de Administração, o Administrador, A. Santos Silva.

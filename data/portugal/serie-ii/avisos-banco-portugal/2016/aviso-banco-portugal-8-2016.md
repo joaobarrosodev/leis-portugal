@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -366,7 +368,7 @@ b) Através do sistema BPnet, criado pela Instrução n.º 30/2002, publicada no
 
 5 - Em caso de força maior ou de inoperacionalidade técnica do sistema BPnet, o cumprimento do disposto nos números 2 e 3 pode, excecionalmente, ter lugar através de correio eletrónico, devendo, para o efeito:
 
-a) Ser previamente solicitada ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço das.aia.npb@bportugal.pt ou outro posteriormente comunicado pelo Banco de Portugal;
+a) Ser previamente solicitada ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço [número] ou outro posteriormente comunicado pelo Banco de Portugal;
 
 b) Ser o ficheiro preenchido e enviado posteriormente para o mesmo endereço.
 
@@ -560,7 +562,7 @@ Qualquer referência, no presente Aviso, a montantes expressos em euros deve con
 
 ###### Artigo 22.º — Apoio informativo
 
-1 - Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, através do endereço de correio eletrónico das.aia.npb@bportugal.pt ou outro posteriormente comunicado pelo Banco de Portugal.
+1 - Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, através do endereço de correio eletrónico [número] ou outro posteriormente comunicado pelo Banco de Portugal.
 
 2 - Sem prejuízo dos esclarecimentos individuais a prestar ao abrigo do disposto no n.º 1, o Banco de Portugal publica, no Anexo II do presente Aviso, um elenco orientador e meramente indicativo das:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1536583:por
 title: Declaração de Rectificação n.º 2493/2009
 short_title: null
-summary: Rectificação referente à reclassificação da mestra Sandra Maria Ferreira Estêvão Rodrigues
+summary: Rectificação referente à reclassificação da mestra [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2493/2009
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, a p. 45 754, referente à mestra Sandra Maria Ferreira Estêvão Rodrigues, o despacho (extracto) n.º 28 590/2008, rectifica-se que onde se lê «nomeada em comissão de serviço extraordinária, pelo período de um ano, com vista à reclassificação» deve ler-se «nomeada definitivamente na sequência de reclassificação».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, a p. [número], referente à mestra [nome], o despacho (extracto) n.º 28 590/2008, rectifica-se que onde se lê «nomeada em comissão de serviço extraordinária, pelo período de um ano, com vista à reclassificação» deve ler-se «nomeada definitivamente na sequência de reclassificação».
 
 29 de Setembro de 2009. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

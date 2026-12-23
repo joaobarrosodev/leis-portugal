@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Portaria n.º 1560/2002 (2.ª série)
 
-Portaria n.º 1560/2002 (2.ª série). - No desempenho das funções de administrador da empresa Tintas Hempel (Portugal) tem o Dr. João Manuel Pichel Couto realizado um trabalho notável, não apenas no que respeita à preservação de navios e de outras obras navais, como também pelas acções de formação que vem promovendo com regularidade, dirigidas a instruendos da Marinha.
+Portaria n.º 1560/2002 (2.ª série). - No desempenho das funções de administrador da empresa Tintas Hempel (Portugal) tem o Dr. [nome] realizado um trabalho notável, não apenas no que respeita à preservação de navios e de outras obras navais, como também pelas acções de formação que vem promovendo com regularidade, dirigidas a instruendos da Marinha.
 
-A sua devoção à cultura marítima, expressa com notória discrição e sem alarde publicitário, tem-se reflectido em múltiplas acções de patrocínio a iniciativas que visam o progresso do conhecimento do mar e das artes e ciências com ele relacionadas, a favor de várias instituições e associações, com especial realce para os apoios manifestados à Academia de Marinha na realização das já tradicionais exposições de artes plásticas sob o tema "O Mar e Motivos Marítimos", e à fragata D. Fernando II e Glória.
+A sua devoção à cultura marítima, expressa com notória discrição e sem alarde publicitário, tem-se reflectido em múltiplas acções de patrocínio a iniciativas que visam o progresso do conhecimento do mar e das artes e ciências com ele relacionadas, a favor de várias instituições e associações, com especial realce para os apoios manifestados à Academia de Marinha na realização das já tradicionais exposições de artes plásticas sob o tema "O Mar e Motivos Marítimos", e à fragata [nome].
 
-Considerando, pois, que da acção desenvolvida à frente de uma empresa portuguesa, tem o Dr. João Couto demonstrado uma admirável consciência do papel desempenhado pelas empresas no desenvolvimento da cultura das sociedades que servem - neste caso a cultura marítima -, prestando assim relevantes serviços à Marinha e contribuindo de forma significativa para a sua divulgação e prestígio, nos termos do disposto no artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao Dr. João Manuel Pichel Couto.
+Considerando, pois, que da acção desenvolvida à frente de uma empresa portuguesa, tem o Dr. [nome] demonstrado uma admirável consciência do papel desempenhado pelas empresas no desenvolvimento da cultura das sociedades que servem - neste caso a cultura marítima -, prestando assim relevantes serviços à Marinha e contribuindo de forma significativa para a sua divulgação e prestígio, nos termos do disposto no artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao Dr. [nome].
 
 14 de Outubro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

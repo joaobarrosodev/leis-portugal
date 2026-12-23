@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 4008/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 26 de Setembro de 2005:
 
-Angelina Santos Costa Maia, técnica principal de análises clínicas e saúde pública - autorizado o regime de horário acrescido, quarenta e duas horas semanais, com início em 1 de Outubro de 2005, nos termos do artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica principal de análises clínicas e saúde pública - autorizado o regime de horário acrescido, quarenta e duas horas semanais, com início em 1 de Outubro de 2005, nos termos do artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 22 de Novembro de 2005. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

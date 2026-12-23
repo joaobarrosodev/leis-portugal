@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Portaria n.º 2070/2001 (2.ª série). - Nos termos do disposto na alínea a) do
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, o seguinte:
 
-1.º Nomear o CAP/TODCI 049914-F, Rui Manuel Fernandes Benavente, para o cargo GO KB 039 surveillance control officer na NAEWF&CF E3A Component em Geilenkirchen, Alemanha.
+1.º Nomear o CAP/TODCI [número], [nome], para o cargo GO KB 039 surveillance control officer na NAEWF&CF E3A Component em Geilenkirchen, Alemanha.
 
 2.º A presente portaria produz efeitos a partir de 1 de Outubro de 2001.
 

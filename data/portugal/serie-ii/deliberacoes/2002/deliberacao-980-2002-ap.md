@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 980/2002 - AP. - Por deliberação de 20 de Fevereiro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Amélia Maria Gomes Ribeiro - ratificada a renovação do contrato de trabalho a termo certo, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, por três meses, com início em 5 de Fevereiro de 2002, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificada a renovação do contrato de trabalho a termo certo, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, por três meses, com início em 5 de Fevereiro de 2002, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Março de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

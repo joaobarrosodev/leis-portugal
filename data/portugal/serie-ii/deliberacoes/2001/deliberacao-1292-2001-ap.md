@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1292/2001 - AP. - Por deliberação do conselho de administração deste Centro de 8 de Junho de 2001:
 
-César Luís Silva Castanheira, técnico de 1.ª classe de radioterapia da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, técnico principal de radioterapia da carreira de técnica de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerado do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radioterapia da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, técnico principal de radioterapia da carreira de técnica de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerado do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Junho de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

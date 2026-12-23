@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Major:
 
 Quadro de oficiais ADMAER:
 
-CAP ADMAER Q 062253-C, David José Gaspar, BA 4.
+CAP ADMAER Q [número], [nome], BA 4.
 
 Quadro de oficiais JUR:
 
-CAP JUR Q 125709-K, Francisco Manuel Delgado Pestana de Vasconcelos, EMFA.
+CAP JUR Q [número], [nome], EMFA.
 
 Preenchem as vagas em aberto no respectivo quadro especial.
 

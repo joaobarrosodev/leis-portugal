@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873614398:por
 title: Deliberação n.º 985/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Diogo Clemente da Silva no cargo de chefe da Divisão de Controlo de Ajudas
-  Diretas, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Controlo de Ajudas Diretas, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Diogo Clemente da Silva, no cargo de Chefe da Divisão de Controlo de Ajudas Diretas.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Controlo de Ajudas Diretas.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,50 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Diogo Clemente da Silva;
-
-Data de nascimento: [data];
-
-Naturalidade: Amadora.
-
-2 - Habilitações literárias:
-
-Curso de Doutoramento em Ciências Agrárias e Ambientais 2016/2020, na Universidade de Évora;
-
-Mestrado em Zootecnia, pela Universidade de Évora;
-
-Licenciatura em Engenharia Zootécnica, pela Universidade de Évora;
-
-3 - Experiência profissional:
-
-Desde 23/02/2017 - Chefe de Divisão de Controlo da DRAP Centro, com competências da gestão e coordenação de todo o sistema de controlo de Ajudas Diretas, Desenvolvimento Rural, Animais, e VITIS, no âmbito da PAC, da região Centro. Gestão e coordenação dos controlos no âmbito da Segurança Alimentar, Produção Primária e Agroindústria, em Géneros Alimentícios de Origem Não Animal;
-
-De 01/12/2010 a 22/02/2017 - Técnico Superior na Divisão de Controlo da Direção Regional de Agricultura e Pescas do Centro (DRAP Centro), com funções no âmbito do controlo das ajudas diretas e agroambientais decorrentes da PAC;
-
-De 2005 a 2010 - Técnico de Controlo pela empresa Psico tempos, Empresa de Trabalho Temporário, L.da, exercendo funções de controlo de superfícies/animais no DC/UCAD do IFAP, I. P.;
-
-De 2001 a 2005 - Funções de Técnico-auditor na área da agricultura biológica, na empresa Ecocert Portugal, L.da;
-
-Formador na área da Agricultura Biológica,
-
-4 - Formação profissional:
-
-Cursos BTSF (European Commission):
-
-“Food Hygiene Primary Production, Plant Produts” (Budapeste); “Food Contact Materials rules” (Online); RASF - “Rapid Alert System for Food and Feed” (Online); “HACCP” (Online); “Sustainable use of Pesticides, with focus on Integrated Pest Management” (Hamburgo);
-
-Curso FORGEP - Programa de Formação em Gestão Pública, INA;
-
-Cursos:
-
-“Liderança e Motivação de Equipas”, Significado; “Gestão por Objetivos e Competências”, GPP; “Boas Práticas de Gestão de Projetos na Administração Pública”, DRAPC; “SIG - Gestão e Análise da Informação Geográfica - open source”, IPCB; “Reestruturação Organizacional na Gestão por Objetivos”, DRAPC; “Comunicação e Relacionamento Interpessoal”, DRAPC; “Gestão de processos e sua dinâmica”, DRAPC; “Reengenharia de Processos aplicada a Administração Pública”, DRAPC; “Auditorias da Qualidade na Administração Pública”, Fundação Bissaya Barreto; “Gestão de Despesas Públicas”, Fundação Bissaya Barreto; “HACCP Avançado”, Avalforma; “Saúde, Higiene e Segurança no Trabalho”, Avalforma;
-
-Curso de “Agricultura Biológica Geral”, IDRHa; “Agricultura Biológica em Fruticultura”, MAPF; “Pecuária Biológica - Bovinos”, IDRHa; “Pecuária Biológica - Ovinos e Caprinos”, IDRHa;
-
-Formação Pedagógica Inicial de Formadores, SAPERE;
-
-Participação anual, desde 2007, em cursos vários no âmbito da credenciação como agente de controlo nas ajudas da PAC, promovidos pelo IFAP, I. P.
+[…]
 
 317753146

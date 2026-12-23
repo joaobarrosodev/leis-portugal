@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ No âmbito da publicação da Portaria n.º 354/2015, de 13 de outubro e em cump
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente regulamento aplica-se ao Programa COOPJOVEM - Programa de Apoio ao Empreendedorismo Cooperativo, doravante designado COOPJOVEM, criado pela Portaria n.º 354/2015, de 13 de outubro, promovido, gerido e executado pela Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada (CASES), no âmbito das suas atribuições.
+O presente regulamento aplica-se ao Programa COOPJOVEM - Programa de Apoio ao Empreendedorismo Cooperativo, doravante designado COOPJOVEM, criado pela Portaria n.º 354/2015, de 13 de outubro, promovido, gerido e executado pela Cooperativa [nome] para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada (CASES), no âmbito das suas atribuições.
 
 ###### Artigo 2.º — Objeto
 
@@ -424,7 +426,7 @@ h) O mentor deverá preencher uma ficha de acompanhamento por cada reunião real
 
 1 - A rede de mentores é constituída por profissionais e especialistas que desejem integrar a rede, assumindo o papel de mentores, de acordo com os princípios orientadores definidos nos números seguintes.
 
-2 - Os mentores poderão ser convidados a participar na rede por iniciativa da CASES ou propor-se diretamente por candidatura através do envio para cases@cases.pt dos seguintes elementos: ficha de candidatura devidamente preenchida e assinada; documento de identificação; curriculum vitae e carta de motivação, com indicação de formação académica ou complementar e experiência profissional relevante e de reconhecido mérito na área do cooperativismo e declaração de cumprimento de Código de Conduta.
+2 - Os mentores poderão ser convidados a participar na rede por iniciativa da CASES ou propor-se diretamente por candidatura através do envio para [número] dos seguintes elementos: ficha de candidatura devidamente preenchida e assinada; documento de identificação; curriculum vitae e carta de motivação, com indicação de formação académica ou complementar e experiência profissional relevante e de reconhecido mérito na área do cooperativismo e declaração de cumprimento de Código de Conduta.
 
 3 - São definidos como critérios de valorização da candidatura: Participação em processos de criação, acompanhamento e consolidação de entidades cooperativas e experiência profissional relevante e de reconhecido mérito atestada por declaração comprovativa emitida por terceiros.
 
@@ -434,7 +436,7 @@ h) O mentor deverá preencher uma ficha de acompanhamento por cada reunião real
 
 6 - A CASES garante a não disponibilização dos dados para consulta pública, facultando apenas os mesmos em caso de solicitação por parte das entidades públicas, com atuação direta ou indireta, nas ações de controlo e auditoria no âmbito da execução do COOPJOVEM.
 
-7 - A CASES garante ao titular o direito permanente de acesso, retificação, atualização ou eliminação dos seus dados na Rede de Mentores. Todas as comunicações devem ser realizadas através do endereço de correio eletrónico cases@cases.pt.
+7 - A CASES garante ao titular o direito permanente de acesso, retificação, atualização ou eliminação dos seus dados na Rede de Mentores. Todas as comunicações devem ser realizadas através do endereço de correio eletrónico [número].
 
 ###### Artigo 19.º — Condições de Concessão do Apoio à Criação e Instalação da Cooperativa
 

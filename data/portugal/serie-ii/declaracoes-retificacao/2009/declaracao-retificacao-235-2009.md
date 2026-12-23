@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Declaração de rectificação n.º 235/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 2573/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/2573-2009-1913865), publicado no DR, 2.ª Série, n.º 13, de 20.01.2009, p. 2881, relativo à promoção precedendo concurso interno de acesso, à categoria de verificador auxiliar aduaneiro de 1.ª classe, rectifica-se que onde se lê: "...Ana Raquel Ferreira Ponciano..." deve ler-se "...Ana Raquel Pereira Ponciano...".
+Por ter saído com inexactidão o [Despacho (extracto) n.º 2573/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/2573-2009-1913865), publicado no DR, 2.ª Série, n.º 13, de 20.01.2009, p. 2881, relativo à promoção precedendo concurso interno de acesso, à categoria de verificador auxiliar aduaneiro de 1.ª classe, rectifica-se que onde se lê: "...[nome]..." deve ler-se "...[nome]...".
 
 20 de Janeiro de 2009. - O Director de Serviços, Vasco Manuel de Carvalho Costa Ramos.

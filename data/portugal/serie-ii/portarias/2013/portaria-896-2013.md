@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967260:por
 title: Portaria n.º 896/2013
 short_title: null
-summary: Concessão de medalha de prata de filantropia de dedicação ao protetor benfeitor do ISN Doutor Paulo Jorge Milhano
-  Neves Estrela
+summary: Concessão de medalha de prata de filantropia de dedicação ao protetor benfeitor do ISN Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de prata de filantropia de dedicação ao protetor benfeitor do ISN Doutor Paulo Jorge Milhano Neves Estrela, pelo seu prestimoso contributo para o desenvolvimento da ação humanitária do Instituto.
+É concedida a medalha de prata de filantropia de dedicação ao protetor benfeitor do ISN Doutor [nome], pelo seu prestimoso contributo para o desenvolvimento da ação humanitária do Instituto.
 
 29-11-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Em cumprimento do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, nos termos do qual incumbe ao órgão legal e estatutariamente competente aprovar a regulamentação do processo de creditação no estabelecimento de ensino superior e conferir-lhe a devida divulgação através de publicação no Diário da República, 2.ª série e no sítio da internet, foi aprovado o presente Regulamento de Creditação de Unidades Curriculares do Ensino Superior da Faculdade de Letras da Universidade de Lisboa, por deliberação do Conselho Científico desta Faculdade de 03 de julho de 2013.
 
-25 de setembro de 2013 - O Diretor, em regime de substituição interina, nos termos do despacho n.º 11528/2013, publicado no Diário da República, 2.ª série, n.º 170, de 4 de setembro de 2013, Paulo Jorge Farmhouse Simões Alberto.
+25 de setembro de 2013 - O Diretor, em regime de substituição interina, nos termos do despacho n.º 11528/2013, publicado no Diário da República, 2.ª série, n.º 170, de 4 de setembro de 2013, [nome].
 
 Regulamento de Creditação de Unidades Curriculares do Ensino Superior
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 1196/2003 (2.ª série)
 
-Portaria n.º 1196/2003 (2.ª série). - Lotação completa e normal do NRP Schultz Xavier. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
+Portaria n.º 1196/2003 (2.ª série). - Lotação completa e normal do NRP [nome]. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
-A lotação completa e normal do NRP Schultz Xavier, estabelecida pela portaria do almirante Chefe do Estado-Maior da Armada n.º 997/2001 (2.ª série), de 23 de Maio, e alterada pela portaria do almirante Chefe do Estado-Maior da Armada n.º 1870/2001 (2.ª série), de 31 de Outubro, é corrigida da seguinte forma:
+A lotação completa e normal do NRP [nome], estabelecida pela portaria do almirante Chefe do Estado-Maior da Armada n.º 997/2001 (2.ª série), de 23 de Maio, e alterada pela portaria do almirante Chefe do Estado-Maior da Armada n.º 1870/2001 (2.ª série), de 31 de Outubro, é corrigida da seguinte forma:
 
 Onde se lê:
 

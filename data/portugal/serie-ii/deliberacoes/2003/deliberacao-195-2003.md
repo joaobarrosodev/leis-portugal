@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 195/2003. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 16 de Janeiro de 2003, no uso de competências delegadas:
 
-Ana Margarida Matos de Araújo Vilaça - nomeada provisoriamente, precedendo concurso, no lugar de técnica de radioterapia do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data de publicação do presente aviso no Diário da República. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedendo concurso, no lugar de técnica de radioterapia do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data de publicação do presente aviso no Diário da República. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 22 de Janeiro de 2003. - Pelo Conselho de Administração, Marta Araújo.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:787867:por
 title: Deliberação n.º 117/2008
 short_title: null
-summary: Nomeação na categoria de técnico superior de 1.ª classe de Fernando Simão Dias
+summary: Nomeação na categoria de técnico superior de 1.ª classe de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 117/2008
 
-Por despacho de 20/12/2007, da Vogal Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I. P., no uso da competência que lhe foi delegada no n.º 7.4 da deliberação 2016/2007, foi, Fernando Simão Dias, Técnico Superior de 2ª classe do quadro de pessoal do Ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, nomeado na categoria de Técnico Superior de 1ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., precedendo de concurso, remunerado pelo escalão 1, índice 460, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar (Isento de fiscalização prévia do Tribunal de Contas).
+Por despacho de 20/12/2007, da Vogal Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I. P., no uso da competência que lhe foi delegada no n.º 7.4 da deliberação 2016/2007, foi, [nome], Técnico Superior de 2ª classe do quadro de pessoal do Ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, nomeado na categoria de Técnico Superior de 1ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., precedendo de concurso, remunerado pelo escalão 1, índice 460, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar (Isento de fiscalização prévia do Tribunal de Contas).
 
 3 de Janeiro de 2008. - A Directora, Isabel Grilo.

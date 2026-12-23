@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1450764:por
 title: Declaração de Rectificação n.º 1602/2009
 short_title: null
-summary: Declaração de rectificação do nome do formando do ensino secundário Fernando Carlos Leite Araújo, que concluiu a
-  profissionalização no ano de 1992-1993
+summary: Declaração de rectificação do nome do formando do ensino secundário [nome], que concluiu a profissionalização no
+  ano de 1992-1993
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Por ter sido publicado com inexactidão no Diário da República n.º 34, 2.ª s
 
 12.º Grupo-E classificação profissional:
 
-Fernando Carlos Leite Amaro - 12 valores.»
+[nome] - 12 valores.»
 
 deve ler-se:
 
@@ -101,7 +103,7 @@ deve ler-se:
 
 12.º Grupo-E Classificação profissional:
 
-Fernando Carlos Leite Araújo - 12 valores.»
+[nome] - 12 valores.»
 
 15 de Junho de 2009. - A Directora-Geral, Joana Maria Leitão Brocardo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 889/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 3 de Junho de 2004:
 
-Francisco José Sousa Antunes Carrega e José António Antunes Braz, assistentes administrativos principais, escalão 6, índice 290, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 316, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], assistentes administrativos principais, escalão 6, índice 290, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 316, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
-Maria da Nazaré Gonçalves Lourenço Martins, assistente administrativa principal, escalão 3, índice 244, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 3, índice 244, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria Virgínia da Silva Carmona, assistente administrativa especialista do quadro de pessoal da Direcção Regional de Agricultura da Beira Interior - nomeada, na sequência de concurso de provimento, para a mesma categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco, escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa especialista do quadro de pessoal da Direcção Regional de Agricultura da Beira Interior - nomeada, na sequência de concurso de provimento, para a mesma categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Castelo Branco, escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

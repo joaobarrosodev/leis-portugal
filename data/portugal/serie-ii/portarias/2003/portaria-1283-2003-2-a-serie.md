@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Rio Maior do antigo cais da mina do Espadanal e terrenos envolventes, inscritos na matriz predial respectivamente sob o artigo 5737 e o artigo 138, secção AT, da freguesia de Rio Maior, descritos na Conservatória do Registo Predial de Rio Maior sob os n.os 1404/901023 e 1403/901023 e registados a favor do Estado Português pela inscrição G-1, e do antigo troço do caminho de ferro compreendido entre os quilómetros 26,200 e 26,900, inscrito na matriz predial sob os artigos 55, secção CT, e 8, secção CU.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Rio Maior do antigo cais da mina do Espadanal e terrenos envolventes, inscritos na matriz predial respectivamente sob o artigo [número] e o artigo [número], secção AT, da freguesia de Rio Maior, descritos na Conservatória do Registo Predial de Rio Maior sob os n.os 1404/901023 e 1403/901023 e registados a favor do Estado Português pela inscrição G-1, e do antigo troço do caminho de ferro compreendido entre os quilómetros 26,200 e 26,900, inscrito na matriz predial sob os artigos [número], secção CT, e [número], secção CU.
 
 2.º Reconhecer o interesse público da cessão, uma vez que os imóveis se destinam à construção do Pavilhão Multiusos e zona industrial.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 384/2006. - A firma Baxter Médico-Farmacêutica, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Viaflex Glucose 4,8%, solução injectável a 48 mg/ml, concedida em 5 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2325587 e 2325488;
+[nome] 4,8%, solução injectável a 48 mg/ml, concedida em 5 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2325587 e [número];
 
-Viaflex Nacl 0,9%, solução injectável a 9 mg/ml, concedida em 5 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2325082, 2325181, 2324986, 2551489, 2325389 e 2325280;
+[nome] 0,9%, solução injectável a 9 mg/ml, concedida em 5 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2325082, 2325181, 2324986, 2551489, 2325389 e [número];
 
-Viaflex Glucose 5%, solução injectável a 50 mg/ml, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2551182, 2551281, 2319986, 2319887, 2550986, 2551083, 2319788 e 2550887;
+[nome] 5%, solução injectável a 50 mg/ml, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2551182, 2551281, 2319986, 2319887, 2550986, 2551083, 2319788 e [número];
 
-Viaflex Glucose a 5% Nacl a 0,9%, solução injectável a 50 mg/ml+ 9 mg/ml, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2320380, 2320489 e 2320588;
+[nome] a 5% [nome] a 0,9%, solução injectável a 50 mg/ml+ 9 mg/ml, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2320380, 2320489 e [número];
 
-Viaflex Hartmann, solução injectável, associação, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2319580, 2319689 e 2319481:
+[nome], solução injectável, associação, concedida em 20 de Novembro de 1995, consubstanciada na autorização com os registos n.os 2319580, 2319689 e 2319481:
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofício de 14 de Outubro de 2005.
 

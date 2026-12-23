@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 254/2000 - AP. - Por deliberação de 30 de Dezembro de 1999 do conselho de administração:
 
-Dr.ª Maria Adelaide Gonçalves Marques Mendes, assistente de fisiatria do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um período de 90 dias, a partir de 1 de Janeiro de 2000.
+Dr.ª [nome], assistente de fisiatria do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um período de 90 dias, a partir de 1 de Janeiro de 2000.
 
 6 de Janeiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

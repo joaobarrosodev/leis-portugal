@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 296/2003
 
-Deliberação n.º 296/2003. - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega no director clínico, Dr. João Álvaro Leonardo Correia da Cunha, por delegação:
+Deliberação n.º 296/2003. - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega no director clínico, Dr. [nome], por delegação:
 
 1.1 - Praticar todos os actos subsequentes à abertura de concursos referentes a pessoal das carreiras médica, técnica superior de serviço social e técnica de diagnóstico e terapêutica, excepto a decisão dos recursos hierárquicos interpostos e a homologação da lista de classificação final;
 
@@ -116,4 +118,4 @@ Deliberação n.º 296/2003. - Ao abrigo dos artigos 35.º, 36.º e 37.º do Có
 
 A presente deliberação produz efeitos reportados a 20 de Janeiro de 2003 e com ela ficam ratificados todos os actos que, no uso dos poderes delegados, tenham sido praticados entretanto pelo director clínico.
 
-5 de Fevereiro de 2003. - O Conselho de Administração: F. Coelho Rosa, presidente - A. J. Albino Freire, administrador-delegado - M. P. Silvestre Coelho, enfermeira-directora.
+5 de Fevereiro de 2003. - O Conselho de Administração: F. Coelho Rosa, presidente - A. J. Albino Freire, administrador-delegado - [nome], enfermeira-directora.

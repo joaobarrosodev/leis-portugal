@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1762586:por
 title: Declaração de Rectificação n.º 517/2011
 short_title: null
-summary: Rectificação do júri das provas de agregação do Prof. Armindo Aires Afonso Martins
+summary: Rectificação do júri das provas de agregação do Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 517/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 29, de 10 de Fevereiro de 2011, o despacho (extracto) n.º 2976/2011, rectifica-se que onde se lê «Doutora Maria José Gouveia Pinto Rodrigues Carvalho, professora catedrática da Universidade de Évora» deve ler-se «Doutor Mário José Gouveia Pinto Rodrigues Carvalho, professor catedrático da Universidade de Évora». (Não carece de visto ou anotação do Tribunal de Contas.)
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 29, de 10 de Fevereiro de 2011, o despacho (extracto) n.º 2976/2011, rectifica-se que onde se lê «Doutora [nome], professora catedrática da Universidade de Évora» deve ler-se «Doutor [nome], professor catedrático da Universidade de Évora». (Não carece de visto ou anotação do Tribunal de Contas.)
 
 28 de Fevereiro de 2011. - O Reitor, Carlos Alberto Sequeira.
 

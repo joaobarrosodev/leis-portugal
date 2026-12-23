@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,12 +140,12 @@ h) Listagem de toda a documentação que acompanha a candidatura.
 
 14 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal:
 
-Presidente - Prof. Doutor Carlos Manuel Pires Correia, FCSH UNL.
+Presidente - Prof. [nome], FCSH UNL.
 
 Vogais:
 
-Professor-adjunto Paulo José Martins Afonso, ESE IPCB.
+Professor-adjunto [nome], ESE IPCB.
 
-Professor-adjunto Filipe Manuel Antunes Pires, ESGIN IPCB.
+Professor-adjunto [nome], ESGIN IPCB.
 
 18 de Outubro de 2004. - O Presidente, Valter Victorino Lemos.

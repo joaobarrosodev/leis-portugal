@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Edital n.º 313/2000 (2.ª série). - Concurso para assistente do Núcleo das Tecnologias da Saúde, área de Radioterapia. - Faz-se público que o conselho científico da ESTeSL, prevenindo eventuais incidentes de escusa ou suspeição, deliberou, em sessão realizada em 12 de Abril de 2000, por unanimidade, alterar a composição do júri do concurso a que se refere o edital n.º 1064-I/99, publicado no Diário da República, 2.ª série, de 31 de Dezembro de 1999, o qual passa a ter a seguinte composição:
 
-Prof. Doutor Eduardo Jorge da Costa Alves, presidente.
+Prof. [nome], presidente.
 
-Dr. João Esaú Toste Dinis, vogal.
+Dr. [nome], vogal.
 
-Professora-adjunta Armanda Guelhermina Carvalho Reis Monteiro, vogal.
+Professora-adjunta [nome], vogal.
 
 27 de Abril de 2000. - O Director, João Esaú Toste Dinis.

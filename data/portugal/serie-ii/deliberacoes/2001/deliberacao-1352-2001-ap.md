@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1352/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizado o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Junho de 2001 e pelo período de quatro meses, aos técnicos de diagnóstico e terapêutica abaixo mencionados:
 
-Amílcar Joaquim Alves Marques - técnico especialista de análises clínicas e saúde pública.
+[nome] - técnico especialista de análises clínicas e saúde pública.
 
-Maria Natália Coelho Matias - técnica principal de análises clínicas e saúde pública.
+[nome] - técnica principal de análises clínicas e saúde pública.
 
-José António da Fonseca Mamede - técnico de 1.ª classe de análises clínicas e saúde pública.
+[nome] - técnico de 1.ª classe de análises clínicas e saúde pública.
 
-Isabel de Jesus Santinho Fernandes - técnica de 1.ª classe de análises clínicas e saúde pública.
+[nome] - técnica de 1.ª classe de análises clínicas e saúde pública.
 
 20 de Junho de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

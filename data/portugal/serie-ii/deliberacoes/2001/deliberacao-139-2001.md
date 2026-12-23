@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,4 +106,4 @@ As competências delegadas nos termos da presente deliberação não podem ser s
 
 Ficam ratificados os actos que, no âmbito das competências ora delegadas, tenham sido praticados desde 4 de Dezembro de 2000 pelo presidente do conselho administrativo.
 
-23 de Janeiro de 2001. - O Conselho Administrativo: Joaquim José Brandão Pires - Maria Fernanda Alves de Oliveira - Carlos Alberto Mascote da Cruz.
+23 de Janeiro de 2001. - O Conselho Administrativo: [nome] - [nome] - [nome].

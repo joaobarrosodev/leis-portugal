@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Deliberação n.º 836/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. Fernando Augusto Pacheco Malheiro do ACES Tâmega II - Vale do Sousa Sul, por deliberação de 17 de fevereiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos retroativos à data de 1 de janeiro de 2021 até 31 de dezembro de 2021, atendendo a que reunia as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] do ACES Tâmega II - Vale do Sousa Sul, por deliberação de 17 de fevereiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos retroativos à data de 1 de janeiro de 2021 até 31 de dezembro de 2021, atendendo a que reunia as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/144000000/0014900150.pdf)
 
@@ -105,76 +107,6 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Almiro Óscar Mateus
-
-1982-1984
-
-Interno do Internato Geral
-
-Hospital Distrital da Covilhã
-
-1985-2009
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Centro de Saúde de Penafiel e Termas de São Vicente - ARS Norte
-
-1987-2009
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Médico responsável pela Consulta de Planeamento Familiar e Adolescência
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Atendimento Permanente
-
-1992-2014
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Fundador e Sócio-Gerente da Empresa «Medifala, Lda.»
-
-2004-2007
-
-Assistente Graduado de Medicina Geral e Familiar - Regime Tarefa
-
-Equipa pioneira na utilização de Triagem de Manchester no Centro Hospitalar Tâmega e Sousa
-
-Urgência Geral do Centro Hospitalar Tâmega e Sousa - Hospital Padre Américo - Penafiel
-
-2007-2014
-
-Orientador de Formação Médica
-
-Orientador de Formação a Alunos de Medicina, Internos do Ano Comum e Internos Complementares
-
-Centro de Saúde de Penafiel - ACES Vale Sousa Sul - Tâmega II - ARS Norte
-
-2009-2012
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Médico responsável pela Consulta de Interrupção Voluntária da Gravidez (IVG)
-
-Unidade de Saúde Familiar São Martinho - Centro de Saúde Penafiel - ACES Vale Sousa Sul Tâmega II - ARS Norte
-
-2009-2014
-
-Assistente Graduado de Medicina Geral e Familiar
-
-Unidade de Saúde Familiar São Martinho - Centro de Saúde Penafiel - ACES Vale Sousa Sul Tâmega II - ARS Norte
-
-2012-2020
-
-Presidente do Conselho Clínico e da Saúde (PCCS)
-
-Assistente Graduado em Medicina Geral e Familiar - ACES Vale Sousa Sul Tâmega II -ARS Norte
-
-2013-2014
-
-Presidente da Unidade Coordenadora Funcional Diabetes
-
-Assistente Graduado em Medicina Geral e Familiar
+[…]
 
 315529689

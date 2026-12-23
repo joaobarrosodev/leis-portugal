@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais TMMT
 
 Coronel:
 
-TCOR TMMTADCN 035860-G António Manuel da Silva Ferreira COM
+TCOR TMMTADCN [número] [nome]
 
-TCOR TMMT Q 036614-F João Manuel Batista Cabral GVCEMFA
+TCOR TMMT Q [número] [nome]
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga de COR TMMT que, nos termos do n.º 5 do artigo 165.º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TMMT 036522-L José Gabriel Gonçalves da Rocha Monteiro, o qual passa a preencher a vaga de TCOR TMMT deixada em aberto por esta promoção.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga de COR TMMT que, nos termos do n.º 5 do artigo 165.º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TMMT [número] [nome], o qual passa a preencher a vaga de TCOR TMMT deixada em aberto por esta promoção.
 
 Contam a antiguidade desde 2 de maio de 2012.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, [nome], TGEN/PILAV.
 
 206320149

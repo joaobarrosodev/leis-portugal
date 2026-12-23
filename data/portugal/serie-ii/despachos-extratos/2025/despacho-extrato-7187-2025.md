@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:922753051:por
 title: Despacho (extrato) n.º 7187/2025
 short_title: null
-summary: Consolidação da mobilidade na carreira e categoria técnica superior da trabalhadora Sandra Cristina Ferreira da Silva
-  Bernardino Marques no mapa de pessoal deste Instituto.
+summary: Consolidação da mobilidade na carreira e categoria técnica superior da trabalhadora [nome] no mapa de pessoal deste
+  Instituto.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 7187/2025
 
-De acordo com a alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por despacho de 24/02/2025 do Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), e obtida a anuência da Faculdade de Medicina da Universidade de Lisboa, procedeu-se à consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora Sandra Cristina Ferreira da Silva Bernardino Marques no mapa de pessoal do IGFSS, I. P., ao abrigo do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado, mantendo a posição remuneratória da situação jurídico-funcional de origem, a 1.ª posição remuneratória da carreira e categoria de assistente técnico, a que corresponde o nível remuneratório 16 da Tabela Remuneratória Única, na sua atual redação, com efeitos a 01/03/2025.
+De acordo com a alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por despacho de 24/02/2025 do Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), e obtida a anuência da Faculdade de Medicina da Universidade de Lisboa, procedeu-se à consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora [nome] no mapa de pessoal do IGFSS, I. P., ao abrigo do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado, mantendo a posição remuneratória da situação jurídico-funcional de origem, a 1.ª posição remuneratória da carreira e categoria de assistente técnico, a que corresponde o nível remuneratório 16 da Tabela Remuneratória Única, na sua atual redação, com efeitos a 01/03/2025.
 
 19 de junho de 2025. - A Diretora de Recursos Humanos, Cidália Pereira.
 

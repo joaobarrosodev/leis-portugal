@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 23/2006 (2.ª série)
 
-Edital n.º 23/2006 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público que:
+Edital n.º 23/2006 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público que:
 
 1 - Está aberto, nos termos do n.º 3 do artigo 7.º e dos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, concurso de provas públicas, pelo prazo de 30 dias seguidos contados a partir da publicação do presente edital no Diário da República, para efeito de recrutamento de um professor-coordenador para a Escola Superior de Tecnologia e de Gestão deste Instituto, no Departamento de Electrotecnia, sendo condição preferencial possuir doutoramento na área científica do departamento.
 
@@ -142,21 +144,21 @@ h) Sete exemplares de cada um dos trabalhos mencionados no curriculum vitae.
 
 7 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança.
+Presidente - Prof. [nome], professor catedrático e presidente do Instituto Politécnico de Bragança.
 
 Vogais:
 
-Prof. Doutor Adriano da Silva Carvalho, professor associado da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor associado da Faculdade de Engenharia da Universidade do Porto.
 
-Prof. Doutor António Fernando Macedo Ribeiro, professor associado da Escola de Engenharia da Universidade do Minho.
+Prof. [nome], professor associado da Escola de Engenharia da Universidade do Minho.
 
-Prof. Doutor Paulo da Costa Luís da Fonseca Pinto, professor associado da Universidade Nova de Lisboa.
+Prof. [nome], professor associado da Universidade Nova de Lisboa.
 
-Prof. Doutor Jorge Pedro Lopes, professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
+Prof. [nome], professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
 
-Prof. Doutor José Adriano Gomes Pires, professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
+Prof. [nome], professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
 
-Prof. Doutor Rui Pedro Sanches de Castro Lopes, professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
+Prof. [nome], professor-coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
 
 8 - As candidaturas deverão ser entregues pessoalmente ou pelo correio, registadas com aviso de recepção, para o Instituto Politécnico de Bragança, Campus de Santa Apolónia, apartado 1038, 5301-854 Bragança.
 

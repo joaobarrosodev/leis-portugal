@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Portaria n.º 1217/2001 (2.ª série)
 
-Portaria n.º 1217/2001 (2.ª série). - Louvo o tenente-coronel de infantaria 11063282, António Martins Pereira, pela forma notável, entusiasmada e muito digna como desempenhou as suas funções no Gabinete do Ministro da Defesa Nacional.
+Portaria n.º 1217/2001 (2.ª série). - Louvo o tenente-coronel de infantaria [número], [nome], pela forma notável, entusiasmada e muito digna como desempenhou as suas funções no Gabinete do Ministro da Defesa Nacional.
 
 Oficial possuidor de excepcionais conhecimentos profissionais, mercê de uma sólida formação académica e de estado-maior que lhe permitiu uma participação activa nos assuntos em debate no meu Gabinete, de elevada postura, ética militar e capacidade de trabalho acima da média, associou os seus reconhecidos conhecimentos de estratégia e relações internacionais a uma enorme disponibilidade, constituindo-se num colaborador de excepção, cujo contributo se revestiu de alto valor para a Defesa Nacional.
 
@@ -104,14 +106,14 @@ De relevar igualmente a sua participação na preparação de diversos documento
 
 Colaborou ainda com grande eficácia na elaboração e apresentação do Livro Branco das Forças Armadas, de forma a dar expressão às orientações emanadas para o meu Gabinete.
 
-A personalidade do tenente-coronel Martins Pereira vincada, frontal e distinta, de inteligência arguta e dotado de sólidos dotes de carácter militar, elevada dedicação e espírito de missão, o seu procedimento foi, em todas as circunstâncias, pautado pelo rigor, correcção e extrema lealdade.
+A personalidade do tenente-coronel [nome] vincada, frontal e distinta, de inteligência arguta e dotado de sólidos dotes de carácter militar, elevada dedicação e espírito de missão, o seu procedimento foi, em todas as circunstâncias, pautado pelo rigor, correcção e extrema lealdade.
 
 A sua discrição, bom senso e afabilidade constituíram factores determinantes na criação de um são, agradável e motivador ambiente de trabalho entre os membros do meu Gabinete.
 
-Pelo que aqui fica expresso é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo tenente-coronel Martins Pereira e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos dos quais resultaram honra e lustre para o Exército, para as Forças Armadas e para a Defesa Nacional.
+Pelo que aqui fica expresso é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo tenente-coronel [nome] e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos dos quais resultaram honra e lustre para o Exército, para as Forças Armadas e para a Defesa Nacional.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel 11063282, António Martins Pereira.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel [número], [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

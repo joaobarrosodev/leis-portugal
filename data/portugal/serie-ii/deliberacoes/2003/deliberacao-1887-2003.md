@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1887/2003
 
-Deliberação n.º 1887/2003. - O Conselho Superior dos Tribunais Administrativos e Fiscais, na sua sessão de 2 de Dezembro de 2003, deliberou renovar as delegações de competência no juiz conselheiro Manuel Fernando dos Santos Serra, agora reeleito Presidente do Supremo Tribunal Administrativo e, por inerência, presidente deste Conselho, para o que reafirmou o que consta das respectivas deliberações anteriormente proferidas sobre a matéria, designadamente as de 8 de Janeiro de 2001 e de 10 de Março de 2003, publicadas no Diário da República, 2.ª série, n.os 115, de 18 de Maio de 2001, a p. 8444, e 112, de 15 de Maio de 2003, a p. 7345, respectivamente.
+Deliberação n.º 1887/2003. - O Conselho Superior dos Tribunais Administrativos e Fiscais, na sua sessão de 2 de Dezembro de 2003, deliberou renovar as delegações de competência no juiz conselheiro [nome], agora reeleito Presidente do Supremo Tribunal Administrativo e, por inerência, presidente deste Conselho, para o que reafirmou o que consta das respectivas deliberações anteriormente proferidas sobre a matéria, designadamente as de 8 de Janeiro de 2001 e de 10 de Março de 2003, publicadas no Diário da República, 2.ª série, n.os 115, de 18 de Maio de 2001, a p. 8444, e 112, de 15 de Maio de 2003, a p. 7345, respectivamente.
 
 3 de Dezembro de 2003. - O Secretário, José Carlos Lufinha de Vasconcelos.

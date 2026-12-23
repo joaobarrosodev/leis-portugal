@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049422:por
 title: Portaria n.º 937/2022
 short_title: null
-summary: Louva e concede a Medalha de Defesa Nacional, 3.ª classe, ao assistente operacional António Joaquim Fernandes Gonçalves
+summary: Louva e concede a Medalha de Defesa Nacional, 3.ª classe, ao assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 937/2022
 
-Louvo, por proposta do Secretário de Estado da Defesa Nacional, o assistente operacional António Joaquim Fernandes Gonçalves, pela elevada competência e relevante desempenho demonstrados no exercício da sua função como motorista no seu Gabinete.
+Louvo, por proposta do Secretário de Estado da Defesa Nacional, o assistente operacional [nome], pela elevada competência e relevante desempenho demonstrados no exercício da sua função como motorista no seu Gabinete.
 
 Durante a sua longa carreira de motorista revelou, consistentemente, ser detentor de qualidades técnico-profissionais e pessoais muito acima da média, pautando, permanentemente, a sua conduta pela serenidade, discrição, elevado trato e amabilidade.
 
 Ao longo do período em que desempenhou as suas funções, é de realçar a sua vasta experiência profissional, bem como a elevada responsabilidade, segurança, zelo e brio, com que cumpriu todas as missões e tarefas atribuídas, evidenciando assim o seu profissionalismo e dedicação.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento ao assistente operacional António Joaquim Fernandes Gonçalves, que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento ao assistente operacional [nome], que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 3.ª classe, ao assistente operacional António Joaquim Fernandes Gonçalves.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 3.ª classe, ao assistente operacional [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

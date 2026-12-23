@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,35 +92,35 @@ Concurso interno de promoção para provimento de um lugar de professor associad
 
 Por motivos de força maior, retifica-se a composição do júri do concurso interno de promoção para provimento de um lugar de professor associado para a área disciplinar/científica de Antropologia, Serviço Social e Sociologia, aberto pelo [Edital n.º 1104/2022](https://diariodarepublica.pt/dr/detalhe/edital/1104-2022-186827861), de 29 de julho, e determino, por meu despacho de 27 de dezembro de 2022, que no n.º 1 do capítulo viii, onde se lê:
 
-«Presidente, por delegação do Reitor: Doutor Jorge Manuel Teixeira de Azevedo, Professor Catedrático da Escola de Ciências Agrárias e Veterinárias da Universidade de Trás-os-Montes e Alto Douro.
+«Presidente, por delegação do Reitor: Doutor [nome], Professor Catedrático da Escola de Ciências Agrárias e Veterinárias da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais:
 
-Doutor João Miguel Trancoso Vaz Teixeira Lopes, Professor Catedrático da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Universidade do Porto;
 
-Doutora Helena Cristina Ferreira Machado, Professora Catedrática da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Universidade do Minho;
 
-Doutora Yolanda de la Fuente Robles, Profesora Catedrática da Universidad de Jaén;
+Doutora [nome], Profesora Catedrática da Universidad de Jaén;
 
-Doutor Andrés Arias Astray, Professor Catedrático da Universidad Complutense de Madrid;
+Doutor [nome], Professor Catedrático da Universidad Complutense de Madrid;
 
-Doutora Karin Wall, Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.»
+Doutora [nome], Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.»
 
 deve ler-se:
 
-«Presidente, por delegação do reitor: Doutor Jorge Manuel Teixeira de Azevedo, professor catedrático da Escola de Ciências Agrárias e Veterinárias da Universidade de Trás-os-Montes e Alto Douro.
+«Presidente, por delegação do reitor: Doutor [nome], professor catedrático da Escola de Ciências Agrárias e Veterinárias da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais:
 
-Doutor João Miguel Trancoso Vaz Teixeira Lopes, professor catedrático da Universidade do Porto;
+Doutor [nome], professor catedrático da Universidade do Porto;
 
-Doutora Helena Cristina Ferreira Machado, professora catedrática da Universidade do Minho;
+Doutora [nome], professora catedrática da Universidade do Minho;
 
-Doutor Hermano Duarte d'Almeida e Carmo, professor catedrático aposentado do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+Doutor [nome], professor catedrático aposentado do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Doutora Aida Lopes Esteves Ferreira, professora catedrática convidada da Faculdade de Ciências Sociais e Humanas da Universidade Lusófona de Humanidades e Tecnologias;
+Doutora [nome], professora catedrática convidada da Faculdade de Ciências Sociais e Humanas da Universidade Lusófona de Humanidades e Tecnologias;
 
-Doutora Karin Wall, investigadora coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.»
+Doutora [nome], investigadora coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.»
 
 11 de janeiro de 2023. - O Reitor, Emídio Ferreira dos Santos Gomes.
 

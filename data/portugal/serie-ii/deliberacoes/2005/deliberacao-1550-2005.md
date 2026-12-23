@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1550/2005
 
-Deliberação n.º 1550/2005. - Por deliberação de 27 de Setembro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a redução da carga horária de trinta e cinco horas para dezoito horas semanais, com início em 1 de Novembro de 2005, pelo período de um ano, nos termos do artigo 78.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, à assistente de oftalmologia do quadro público deste Hospital Ana Mafalda Bonina Cristóvão Pereira.
+Deliberação n.º 1550/2005. - Por deliberação de 27 de Setembro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a redução da carga horária de trinta e cinco horas para dezoito horas semanais, com início em 1 de Novembro de 2005, pelo período de um ano, nos termos do artigo 78.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, à assistente de oftalmologia do quadro público deste Hospital Ana [nome].
 
 10 de Novembro de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 A Igreja da Misericórdia de Coruche, fundada em 1580, constitui um exemplar típico dos templos erguidos pelas misericórdias em todo o País, com nave única e contínua com a capela-mor, retábulos triplos, simplicidade formal, Casa do Despacho e sacristia com entrada independente pelo adro, tribunas para mesários e hospício anexo.
 
-O templo foi profundamente intervencionado na segunda metade do século XVIII, daqui resultando a reconstrução da fachada tardo-quinhentista e diversas alterações do interior, que conservou, em termos genéricos, a primitiva estrutura maneirista, mas cujo abobadamento e ornamentação pertencem já ao estilo rococó. Entre o acervo conservado incluem-se uma série de pinturas murais completadas por três pinturas sobre tela no paramento do altar-mor e pela bandeira da confraria, exibida no coro alto, onde se guarda ainda um magnífico órgão de tubos oitocentista assinado pelo organeiro António Xavier Machado Cerveira, filho de Manuel Machado, autor do órgão do Mosteiro dos Jerónimos, e irmão do escultor Joaquim Machado de Castro.
+O templo foi profundamente intervencionado na segunda metade do século XVIII, daqui resultando a reconstrução da fachada tardo-quinhentista e diversas alterações do interior, que conservou, em termos genéricos, a primitiva estrutura maneirista, mas cujo abobadamento e ornamentação pertencem já ao estilo rococó. Entre o acervo conservado incluem-se uma série de pinturas murais completadas por três pinturas sobre tela no paramento do altar-mor e pela bandeira da confraria, exibida no coro alto, onde se guarda ainda um magnífico órgão de tubos oitocentista assinado pelo organeiro [nome], filho de [nome], autor do órgão do Mosteiro dos Jerónimos, e irmão do escultor [nome].
 
 A classificação da Igreja da Misericórdia de Coruche, incluindo a sacristia, a Casa do Despacho, o adro e o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

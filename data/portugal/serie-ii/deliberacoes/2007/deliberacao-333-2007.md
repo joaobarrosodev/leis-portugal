@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ I) Estudos Românicos e Clássicos;
 
 II) Estudos Comparatistas e Relações Interculturais.
 
-O primeiro subdivide-se em várias especializações transversais e complementares: Literatura Portuguesa e Literaturas de Língua Portuguesa (Língua Portuguesa e Educação); Culturas Ibéricas; Literatura e Sociedade: Imaginários Culturais; Literaturas Clássicas; Estética e Retórica Literárias; Teoria da Literatura. Os alunos serão mestres em Estudos Literários, Culturais e Interartes, constando o ramo e a especialização do respectivo diploma.
+O primeiro subdivide-se em várias especializações transversais e complementares: Literatura Portuguesa e Literaturas de Língua Portuguesa (Língua Portuguesa e Educação); Culturas Ibéricas; Literatura e Sociedade: Imaginários Culturais; Literaturas Clássicas; [nome]; Teoria da Literatura. Os alunos serão mestres em Estudos Literários, Culturais e Interartes, constando o ramo e a especialização do respectivo diploma.
 
 ###### Artigo 3.º — Área científica do ciclo de estudos
 
-O ciclo de estudos conducente ao grau de mestre em Estudos Literários, Culturais e Interartes pertence às áreas científicas da Literatura (Literaturas Portuguesa, de Língua Portuguesa - Língua Portuguesa e Educação, de Expressão Francesa, Espanhola e Hispano-Americana, Clássicas, Estética e Retórica Literárias e Teoria da Literatura), da Cultura (Culturas Portuguesa, Espanhola e de Expressão Francesa) e dos Estudos Comparatistas e Relações Interculturais, consoante os ramos e as especializações.
+O ciclo de estudos conducente ao grau de mestre em Estudos Literários, Culturais e Interartes pertence às áreas científicas da Literatura (Literaturas Portuguesa, de Língua Portuguesa - Língua Portuguesa e Educação, de Expressão Francesa, Espanhola e Hispano-Americana, Clássicas, [nome]), da Cultura (Culturas Portuguesa, Espanhola e de Expressão Francesa) e dos Estudos Comparatistas e Relações Interculturais, consoante os ramos e as especializações.
 
 ###### Artigo 4.º — Objectivos do ciclo de estudos
 
@@ -344,7 +346,7 @@ I) Estudos Românicos e Clássicos:
 
 4) Literaturas Clássicas;
 
-5) Estética e Retórica Literárias;
+5) [nome];
 
 6) Teoria da Literatura;
 
@@ -378,7 +380,7 @@ QUADRO N.º 4
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/02/039000000/0480304813.pdf)
 
-5 - Estética e Retórica Literárias
+5 - [nome]
 
 QUADRO N.º 5
 
@@ -432,7 +434,7 @@ QUADRO N.º 11
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/02/039000000/0480304813.pdf)
 
-5 - Estética e Retórica Literárias
+5 - [nome]
 
 1.º e 2.º semestres
 
@@ -482,7 +484,7 @@ D - Subárea de Literaturas Clássicas
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/02/039000000/0480304813.pdf)
 
-E - Subárea de Estética e Retórica Literárias
+E - Subárea de [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/02/039000000/0480304813.pdf)
 

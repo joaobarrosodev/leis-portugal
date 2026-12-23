@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Deliberação n.º 1504/2007
 
-Nos termos e para os efeitos do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, do artigo 7.º, n.º 3, do [Decreto-Lei n.º 50-B/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-b-2007-470072), de 28 de Fevereiro, o conselho de administração da Unidade Local de Saúde do Norte Alentejano, E. P. E., delega, com a faculdade de subdelegação, no presidente e nos vogais executivos do conselho de administração, licenciados António Luís Pinheiro Ribeiro, Rosa Maria Martinho Simões do Paço Salgueira e Joaquim Filomeno Duarte Araújo, os poderes necessários para, isoladamente, praticarem os seguintes actos:
+Nos termos e para os efeitos do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, do artigo 7.º, n.º 3, do [Decreto-Lei n.º 50-B/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-b-2007-470072), de 28 de Fevereiro, o conselho de administração da Unidade Local de Saúde do Norte Alentejano, E. P. E., delega, com a faculdade de subdelegação, no presidente e nos vogais executivos do conselho de administração, licenciados António Luís Pinheiro Ribeiro, [nome], os poderes necessários para, isoladamente, praticarem os seguintes actos:
 
 1 - No âmbito da gestão interna de recursos humanos:
 

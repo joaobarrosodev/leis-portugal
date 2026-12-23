@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 180/2003 - AP. - Por deliberações do conselho de administração do Hospital de São Gonçalo de 31 de Outubro e de 4 de Dezembro de 2002:
 
-Ana Maria Ferreira Pereira Queirós, Maria Albertina Sousa, Maria Zulmira Ribeiro Cunha e Palmira do Carmo Magalhães Teixeira Costa, operadoras de lavandaria - reclassificadas na categoria de auxiliar de acção médica de acordo com o artigo 6.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro. Considera-se rectificada a deliberação do conselho de administração de 20 de Novembro de 2001, publicada pela deliberação n.º 28/2002 - AP, publicada no Diário da República, 2.ª série, n.º 3, no que se refere às funcionárias agora reclassificadas. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome], [nome], [nome], operadoras de lavandaria - reclassificadas na categoria de auxiliar de acção médica de acordo com o artigo 6.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro. Considera-se rectificada a deliberação do conselho de administração de 20 de Novembro de 2001, publicada pela deliberação n.º 28/2002 - AP, publicada no Diário da República, 2.ª série, n.º 3, no que se refere às funcionárias agora reclassificadas. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 5 de Dezembro de 2002. - O Director, Carlos Luís Figueroa Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos
 
 Autorizada a celebração do contrato de trabalho sem termo, com inicio em 03 de Agosto de 2009, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro com as seguintes trabalhadoras:
 
-Ana Isabel Guapo Murta Gomes - técnica superior.
+[nome] - técnica superior.
 
-Íris Cristina Teixeira Ribeiro Leite - técnica superior.
+[nome] - técnica superior.
 
-Ana Maria Cerqueira Peixoto - assistente técnica.
+[nome] - assistente técnica.
 
-Estela Manuela Barbosa de Almeida - assistente técnica.
+[nome] - assistente técnica.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

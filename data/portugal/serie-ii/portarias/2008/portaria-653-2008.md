@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:866419:por
 title: Portaria n.º 653/2008
 short_title: null
-summary: Abater quadros permanentes - NIM 13743992, Paulo Filipe
+summary: Abater quadros permanentes - NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 653/2008
 
-Manda o Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no DR n.º 49 - 2.ª série - de 09MAR07, abater aos Quadros Permanentes o 1SAR TTRANS NIM 13743992 - Paulo Alexandre Duarte Ferreira Filipe, do CMDLOG/DA, nos termos da alínea d) do n.º 1 e da alínea a) do n.º 2 do artigo 170 do EMFAR, a partir de 04 de Maio de 2008.
+Manda o Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no DR n.º 49 - 2.ª série - de 09MAR07, abater aos Quadros Permanentes o 1SAR TTRANS NIM [número] - [nome], do CMDLOG/DA, nos termos da alínea d) do n.º 1 e da alínea a) do n.º 2 do artigo 170 do EMFAR, a partir de 04 de Maio de 2008.
 
-30 de Junho de 2008. - O Ajudante-General, Eduardo Manuel de Lima Pinto, TGEN.
+30 de Junho de 2008. - O Ajudante-General, [nome], TGEN.

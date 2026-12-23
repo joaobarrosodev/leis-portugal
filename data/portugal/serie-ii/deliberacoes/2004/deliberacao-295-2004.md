@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 295/2004
 
-Deliberação n.º 295/2004. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos Amoxicilina Irex, pó para suspensão oral, 250 mg/5 ml, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os 4550992, 9350603 e 4551099, e Amoxicilina Irex, pó para suspensão oral, 500 mg/5 ml, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os 4551198, 9350652 e 4551297, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 295/2004. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos [nome], pó para suspensão oral, 250 mg/5 ml, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os [número], [número] e [número], e [nome], pó para suspensão oral, 500 mg/5 ml, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os 4551198, 9350652 e 4551297, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

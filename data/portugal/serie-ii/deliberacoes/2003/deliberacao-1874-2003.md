@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,54 +86,54 @@ validation:
 
 Deliberação n.º 1874/2003. - Por deliberação do conselho de administração do Centro Hospitalar do Alto Minho, S. A., de 27 de Março de 2003, proferido no uso de competência delegada, foi autorizada a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 1 de Abril de 2003, aos seguintes enfermeiros, que fazem parte do Projecto Enfermeiro Responsável ao Centro Hospitalar:
 
-Ana Maria dos Santos Sá, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Aníbal Nogueira Fernandes Panza, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-António José Dias Vintem, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Maria Armanda Alves de Araújo Gomes, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Ascenção Calheiros Lima, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Cipriano Mâncio da Costa, enfermeiro especialista.
+[nome], enfermeiro especialista.
 
-Cristina Maria Espregueira de Carvalho Sales Gomes, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Elvira da Conceição Oliveira Cadete, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Fátima Ribeiro de Sá Rego, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria da Graça Gonçalves da Silva Alves, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Joaquim Rodrigues Correia, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Joaquim Virgílio Mimoso Martins, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Júlia da Conceição Correia Esteves Nogueira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria do Céu Silva Lima, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Manuela Gonçalves de Passos, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Pureza Pereira Rodrigues, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Rosa Maria Dinis Capitão Oliveira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Rosa dos Prazeres de Carvalho Rodrigues Alves Ramalho, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Zulmira Fernandes Velho, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Elizabeth Maria da Costa Morgado Pires, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Francisco José Martins Ferreira, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Maria da Glória da Costa Caldas, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Liliana Maria Franco Fernandes Pita Pereira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Manuela Gonçalves Brito, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Manuela Magalhães Ponte, enfermeira supervisora.
+[nome], enfermeira supervisora.
 
 8 de Outubro de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

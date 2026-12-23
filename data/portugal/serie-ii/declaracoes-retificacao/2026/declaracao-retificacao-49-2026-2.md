@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Onde se lê:
 
 «Por despacho do Presidente do Instituto Superior Técnico de 30 de outubro de 2025:
 
-Doutor José Joaquim Costa Branco de Oliveira Pedro - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em exclusividade, na categoria de Professor Associado, na área disciplinar de Mecânica Estrutural e Estruturas do Departamento de Engenharia Civil, Arquitetura e Ambiente, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 2.º escalão e ao nível remuneratório entre o 64 e o 65 da tabela remuneratória única.»
+Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em exclusividade, na categoria de Professor Associado, na área disciplinar de Mecânica Estrutural e Estruturas do Departamento de Engenharia Civil, Arquitetura e Ambiente, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 2.º escalão e ao nível remuneratório entre o 64 e o 65 da tabela remuneratória única.»
 
 deve ler-se:
 
 «Por despacho do presidente do Instituto Superior Técnico de 30 de outubro de 2025:
 
-Doutor José Joaquim Costa Branco de Oliveira Pedro - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em tempo integral, na categoria de professor associado, na área disciplinar de Mecânica Estrutural e Estruturas do Departamento de Engenharia Civil, Arquitetura e Ambiente, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 2.º escalão e ao nível remuneratório entre o 64 e o 65 da tabela remuneratória única.»
+Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em tempo integral, na categoria de professor associado, na área disciplinar de Mecânica Estrutural e Estruturas do Departamento de Engenharia Civil, Arquitetura e Ambiente, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 2.º escalão e ao nível remuneratório entre o 64 e o 65 da tabela remuneratória única.»
 
 13 de janeiro de 2026. - O Administrador, Doutor Nuno Alexandre de Brito Pedroso.
 

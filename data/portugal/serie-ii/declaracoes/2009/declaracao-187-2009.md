@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Nos termos da alínea d) do ponto 4 do artigo 148.º do [Decreto-Lei n.º 380/99
 
 Certidão
 
-António Jaime Correia Azedo, Presidente da Assembleia Municipal do Concelho de Portalegre, certifica, para os devidos efeitos, que a Assembleia Municipal do Município de Portalegre, reunida em Sessão Ordinária, realizada a vinte e sete de Abril, do ano de dois mil e nove, sob a presidência do Eng.º João Hermínio Janeiro e com a presença dos membros da Assembleia: Cristóvão da Conceição Ventura Crespo, José Chambel Tomé, João Florêncio Mimoso Duarte, Luís David Trindade de Moreira Testa, João Filipe Gonçalves Jesus, Adriano da Graça Capote, Maria Margarida C. Botelho Miranda, Maria Dulce Meira Bento Carrapiço, Maria Alexandra Marques Gueifão Carrilho Barata, Maria Luísa G. Moreira, Albano S. Varela e Silva, Marco Sales Cardoso, Florimundo Ceia Boneco Grilo, Diogo Júlio Cleto Serra, Luís Filipe Ribeirinho, José Manuel R. Pinto Leite, Paula Alexandra Ribeiro Marques, Paula Maria Carmona F. Tomás, Carlos Alberto Vintém, Manuel Jesus N. Marques, Carlos Manuel Campos Bilé, Alfredo Ventura Nunes, Henrique Manuel Esteves Santinho, António Manuel Lameira Dias, Valentim Manuel Mourato Nunes, Ricardo Jorge Lourenço Reia, António Joaquim Tavares Oliveira e Manuel da Conceição Beirão Vilela, aprovou, por unanimidade, a alteração ao Plano Pormenor do Bonfim, freguesia de S. Lourenço, em Portalegre, conforme deliberação do órgão executivo tomada em reunião extraordinária realizada em trinta de Março do presente ano.
+António Jaime Correia Azedo, Presidente da Assembleia Municipal do Concelho de Portalegre, certifica, para os devidos efeitos, que a Assembleia Municipal do Município de Portalegre, reunida em Sessão Ordinária, realizada a vinte e sete de Abril, do ano de dois mil e nove, sob a presidência do Eng.º [nome] e com a presença dos membros da Assembleia: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], aprovou, por unanimidade, a alteração ao Plano Pormenor do Bonfim, freguesia de S. Lourenço, em Portalegre, conforme deliberação do órgão executivo tomada em reunião extraordinária realizada em trinta de Março do presente ano.
 
 Por ser verdade passo a presente certidão que assino e autentico com o selo branco em uso neste Município.
 

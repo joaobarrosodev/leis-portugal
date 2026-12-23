@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ Regulamento Geral de Estacionamento, Paragem e Circulação na Via Pública
 
 Preâmbulo
 
-O panorama atual do estacionamento na via pública, no concelho de Almada, obrigou a que fosse feita uma profunda reflexão, na qual estiveram envolvidos todos os Almadenses e todas as forças ­políticas. Esta reflexão centrou-se, essencialmente, na procura de medidas imperativas capazes de melhorar a fruição pedonal na cidade e o acesso de veículos às zonas urbanas.
+O panorama atual do estacionamento na via pública, no concelho de Almada, obrigou a que fosse feita uma profunda reflexão, na qual estiveram envolvidos todos os Almadenses e todas as forças políticas. Esta reflexão centrou-se, essencialmente, na procura de medidas imperativas capazes de melhorar a fruição pedonal na cidade e o acesso de veículos às zonas urbanas.
 
 Essa política de mobilidade, resultante da reflexão feita, pressupõe, desde logo, uma alteração no comportamento dos condutores, mas também, na atuação dos agentes de fiscalização promovendo o bem-estar de todos os que usufruem dos passeios e estradas do concelho.
 
@@ -208,7 +210,7 @@ O presente Regulamento apresenta-se como uma solução que procura providenciar 
 
 A política de mobilidade que se pretende implementar reflete a necessidade de distinguir e diferenciar, na prática, o estacionamento de curta, média e longa duração em função da maior ou menor rotatividade que as zonas impõem. Para tal, o Regulamento introduz o conceito de zonas mistas de estacionamento, mas, acima de tudo pretende ser, uma medida de grande relevância para o estabelecimento de um sistema de estacionamento mais justo e equilibrado, valorizando a sustentabilidade através de uma política consciente de mobilidade.
 
-Da reflexão, da consulta pública e dos estudos realizados resultou um novo instrumento orientador do estacionamento e circulação de Almada que visa concentrar e uniformizar o estacionamento e ­circulação no concelho porque, imperativo é disciplinar o desordenamento atual e promover o bem-estar e coesão de todos os envolvidos, sejam eles residentes, profissionais, condutores ou visitantes de Almada.
+Da reflexão, da consulta pública e dos estudos realizados resultou um novo instrumento orientador do estacionamento e circulação de Almada que visa concentrar e uniformizar o estacionamento e circulação no concelho porque, imperativo é disciplinar o desordenamento atual e promover o bem-estar e coesão de todos os envolvidos, sejam eles residentes, profissionais, condutores ou visitantes de Almada.
 
 O presente Regulamento Geral de Estacionamento, Paragem e Circulação na Via Pública tem, como principal objetivo, uniformizar e consolidar os vários Regulamentos existentes e proceder ao ordenamento do estacionamento, paragem e circulação no concelho de Almada, tornando-a uma cidade sustentável em matéria de Mobilidade.
 
@@ -232,7 +234,7 @@ O Dístico de Acesso Especial, pensado e desenvolvido para dar resposta a situa�
 
 O presente Regulamento, não deixou de fora as situações de Mobilidade reduzida ou condicionada e introduz a previsão de isenção das tarifas de estacionamento para as pessoas condicionadas na sua mobilidade, detentoras do Cartão ou Dístico de Estacionamento emitido pelo Instituto de Mobilidade e Transportes Terrestres (IMT), como medida de apoio à sua mobilidade e de compensação às restrições que lhes são impostas pelas barreiras arquitetónicas existentes.
 
-Problema de todas as grandes cidades, são as operações de carga e descarga que, também neste Regulamento serão, igualmente alvo de alteração significativa, na medida em que passam a ter ­horário permitido entre as 09:00 e as 18:00, mas passam, por outro, lado a ter limitação de duas horas por operação.
+Problema de todas as grandes cidades, são as operações de carga e descarga que, também neste Regulamento serão, igualmente alvo de alteração significativa, na medida em que passam a ter horário permitido entre as 09:00 e as 18:00, mas passam, por outro, lado a ter limitação de duas horas por operação.
 
 Finalmente, pretende-se ainda clarificar e ordenar a atribuição de lugares privativos, prevendo-se, agora, a atribuição de dísticos a veículos automóveis ligeiros movidos exclusivamente a eletricidade com sistema de carregamento elétrico junto aos pontos de carregamento elétricos bem como a entidades privadas por razões de interesse geral, desde que devidamente fundamentada.
 
@@ -400,13 +402,13 @@ a) Proceder a novo pagamento; ou
 
 b) Abandonar o espaço ocupado.
 
-3 - A Câmara Municipal de Almada pode alterar o patamar de tarifa de estacionamento aplicado a um arruamento específico, inserindo-o num outro Eixo de Rotação, na sequência de alterações ­efetuadas nos termos do artigo 6.º
+3 - A Câmara Municipal de Almada pode alterar o patamar de tarifa de estacionamento aplicado a um arruamento específico, inserindo-o num outro Eixo de Rotação, na sequência de alterações efetuadas nos termos do artigo 6.º
 
 ###### Artigo 14.º — Pagamento de Ocupação Indevida e Licença de Ocupação
 
-1 - Sem prejuízo da aplicação de sanções que ao caso couberem nos termos do Código da Estrada e da legislação aplicável, o utente que estacione sem título de estacionamento válido ou por tempo ­superior ao limite máximo admitido, está obrigado ao pagamento de uma quantia a título de compensação pelos prejuízos resultantes da ocupação indevida do local de estacionamento.
+1 - Sem prejuízo da aplicação de sanções que ao caso couberem nos termos do Código da Estrada e da legislação aplicável, o utente que estacione sem título de estacionamento válido ou por tempo superior ao limite máximo admitido, está obrigado ao pagamento de uma quantia a título de compensação pelos prejuízos resultantes da ocupação indevida do local de estacionamento.
 
-2 - A quantia referida no número anterior é correspondente ao dobro do valor da tarifa máxima da primeira hora de estacionamento aplicável ao lugar de estacionamento em causa, de acordo com o ­previsto no presente Regulamento, multiplicado pelo número máximo de horas diárias em que é tarifado o estacionamento de acordo com o definido no artigo 8.º
+2 - A quantia referida no número anterior é correspondente ao dobro do valor da tarifa máxima da primeira hora de estacionamento aplicável ao lugar de estacionamento em causa, de acordo com o previsto no presente Regulamento, multiplicado pelo número máximo de horas diárias em que é tarifado o estacionamento de acordo com o definido no artigo 8.º
 
 3 - O pagamento é efetuado mediante aviso emitido pela E. M. e nos termos dele constantes, no prazo de 120 h (5 dias).
 
@@ -492,7 +494,7 @@ d) Bilhete de Tarifário Azul - O titular de bilhete que permita o estacionament
 
 ###### Artigo 19.º — Meios eletrónicos de pagamento
 
-As introduções de novos meios eletrónicos de pagamento, bem como as respetivas regras de ­utilização, podem ser aprovadas pelo Conselho de Administração da E. M., desde que respeitem as disposições do presente Regulamento, nomeadamente o disposto nos n.os 4 e 5 do artigo 17.º, quando aplicável.
+As introduções de novos meios eletrónicos de pagamento, bem como as respetivas regras de utilização, podem ser aprovadas pelo Conselho de Administração da E. M., desde que respeitem as disposições do presente Regulamento, nomeadamente o disposto nos n.os 4 e 5 do artigo 17.º, quando aplicável.
 
 ###### Artigo 20.º — Uso indevido dos títulos
 
@@ -592,11 +594,11 @@ d) Características do veículo, incluindo o respetivo peso bruto, comprimento e
 
 4 - As restrições de acesso são formalizadas através de sinalização vertical e de medidas físicas, quando aplicável.
 
-5 - A Câmara Municipal de Almada, por via do presente Regulamento, sob proposta da E. M. e ­ouvidas as Juntas de Freguesia respetivas com competência na área geográfica onde estas vias se insiram, fica autorizada pela AMA a poder implementar vias pedonais ou de acesso condicionado.
+5 - A Câmara Municipal de Almada, por via do presente Regulamento, sob proposta da E. M. e ouvidas as Juntas de Freguesia respetivas com competência na área geográfica onde estas vias se insiram, fica autorizada pela AMA a poder implementar vias pedonais ou de acesso condicionado.
 
-6 - Em vias reservadas à circulação de peões, este terá sempre prioridade sobre os restantes ­utilizadores da via e quando permitida a circulação excecional de veículos a mesma não poderá exceder a velocidade de 10 km/h;
+6 - Em vias reservadas à circulação de peões, este terá sempre prioridade sobre os restantes utilizadores da via e quando permitida a circulação excecional de veículos a mesma não poderá exceder a velocidade de 10 km/h;
 
-7 - Encontram-se definidas as condições especiais de acessibilidade em algumas zonas do ­Concelho no Anexo XIX, nomeadamente as específicas para a Rua Cândido dos Reis, Rua dos ­Pescadores, Av. da Liberdade, Capitão Leitão e Paredão da Costa da Caparica.
+7 - Encontram-se definidas as condições especiais de acessibilidade em algumas zonas do Concelho no Anexo XIX, nomeadamente as específicas para a Rua Cândido dos Reis, Rua dos Pescadores, Av. da Liberdade, Capitão [nome].
 
 ## TÍTULO IV — DÍSTICOS
 
@@ -616,7 +618,7 @@ b) Zonas de Estacionamento.
 
 4 - Caso o requerente comprove que no fogo reside mais de um agregado familiar, mediante a apresentação das respetivas declarações de rendimentos, tem direito a dois dísticos de Residente adicionais, até ao limite de seis por fogo, pelo valor indicado para o primeiro e segundo Dístico de Residente por fogo.
 
-5 - Caso o requerente comprove que no fogo reside um agregado com três ou mais ­dependentes, mediante a apresentação das respetivas declarações de rendimentos, tem direito a que o valor do segundo dístico coincida com o do primeiro.
+5 - Caso o requerente comprove que no fogo reside um agregado com três ou mais dependentes, mediante a apresentação das respetivas declarações de rendimentos, tem direito a que o valor do segundo dístico coincida com o do primeiro.
 
 6 - O Dístico de Residente dá lugar a desconto na avença mensal de um lugar de estacionamento em parque subterrâneo gerido pela EM na sua ZE ou, caso não exista, num outro parque subterrâneo gerido pela EM na ZE mais próxima.
 
@@ -662,7 +664,7 @@ e) Ser utilizadoras ou usufrutuárias de veículo automóvel associado ao exerc�
 
 ###### Artigo 33.º — Requerentes
 
-1 - Podem requerer que lhes seja atribuído Dístico Profissional pessoas coletivas ou ­trabalhadores independentes ou outras pessoas singulares que obtenham rendimentos do comércio, indústria ou serviços, com sede ou estabelecimento no interior de uma Zona de Estacionamento.
+1 - Podem requerer que lhes seja atribuído Dístico Profissional pessoas coletivas ou trabalhadores independentes ou outras pessoas singulares que obtenham rendimentos do comércio, indústria ou serviços, com sede ou estabelecimento no interior de uma Zona de Estacionamento.
 
 2 - Os pedidos de atribuição de Dístico Profissional são atendidos por ordem de apresentação.
 
@@ -696,7 +698,7 @@ b) Sejam adquirentes, com reserva de propriedade, de veículos automóveis ligei
 
 c) Sejam locatários, em regime de locação financeira ou aluguer, de veículos automóveis ligeiros movidos exclusivamente a eletricidade.
 
-3 - Podem ainda ser atribuídos Dísticos Verdes a empresas que desenvolvam atividade de ­carsharing quando utilizem veículos automóveis ligeiros exclusivamente movidos a eletricidade.
+3 - Podem ainda ser atribuídos Dísticos Verdes a empresas que desenvolvam atividade de carsharing quando utilizem veículos automóveis ligeiros exclusivamente movidos a eletricidade.
 
 4 - As tarifas relativas à emissão de Dístico Verde são as previstas no Anexo XIV e XVII ao presente Regulamento.
 
@@ -752,7 +754,7 @@ d) Documentos adequados que comprovem a residência temporária no Município de
 
 1 - O pedido de emissão efetua-se mediante requerimento a apresentar à E. M., acompanhado dos seguintes documentos:
 
-a) Certidão da Conservatória do Registo Comercial, da qual conste o registo de atividade ­comercial exercida, ou documento comprovativo da qualidade de trabalhador independente ou de que obtém ­rendimentos do comércio, indústria ou serviços;
+a) Certidão da Conservatória do Registo Comercial, da qual conste o registo de atividade comercial exercida, ou documento comprovativo da qualidade de trabalhador independente ou de que obtém rendimentos do comércio, indústria ou serviços;
 
 b) Certidão da Conservatória do Registo Predial, da qual conste o registo de propriedade do espaço onde se localiza o estabelecimento ou sede a seu favor, ou, caso não seja proprietário do imóvel, título contratual adequado à sua utilização para o fim que se destina, designadamente contrato de arrendamento, trespasse ou outro;
 
@@ -772,7 +774,7 @@ b) Título de Registo de Propriedade ou Certificado de Matrícula do veículo e,
 
 a) Cartão do Cidadão ou Bilhete de Identidade ou Carta de Condução ou Autorização de Residência ou Passaporte;
 
-b) Certidão da Conservatória do Registo Comercial, da qual conste o registo da atividade ­comercial exercida ou documento comprovativo da qualidade de trabalhador independente ou de que obtém ­rendimentos do comércio, indústria ou serviços;
+b) Certidão da Conservatória do Registo Comercial, da qual conste o registo da atividade comercial exercida ou documento comprovativo da qualidade de trabalhador independente ou de que obtém rendimentos do comércio, indústria ou serviços;
 
 c) Título de Registo de Propriedade ou Certificado de Matrícula do veículo e, se aplicável, contrato que titule a aquisição com reserva de propriedade, contrato de locação financeira ou de aluguer do veículo movido a eletricidade;
 
@@ -788,7 +790,7 @@ b) Título de Registo de Propriedade ou Certificado de Matrícula do veículo e,
 
 ###### Artigo 44.º — Dístico de Acesso Especial
 
-1 - Em situações excecionais, devidamente fundamentadas, como sejam a necessidade da ­prestação de apoio social ou humanitário ou outras, mediante requerimento, a E. M. pode autorizar a emissão de Dísticos de Acesso Especiais, devendo o requerimento ser instruído com os seguintes documentos:
+1 - Em situações excecionais, devidamente fundamentadas, como sejam a necessidade da prestação de apoio social ou humanitário ou outras, mediante requerimento, a E. M. pode autorizar a emissão de Dísticos de Acesso Especiais, devendo o requerimento ser instruído com os seguintes documentos:
 
 a) Cartão do Cidadão ou Passaporte ou Autorização de Residência e documento comprovativo da residência permanente ou documento comprovativo da qualidade de trabalhador independente ou de que obtém rendimentos comerciais ou industriais, se o interessado for pessoa singular, ou Certidão da Conservatória do Registo Comercial, se o interessado for pessoa coletiva;
 
@@ -808,7 +810,7 @@ v) Declaração médica que comprove a necessidade de apoio/assistência.
 
 1 - Os documentos apresentados devem estar atualizados e deles constarem as moradas com base nas quais são requeridos os dísticos, com exceção do pedido que seja efetuado ao abrigo da alínea d) do n.º 1 do artigo 39.º
 
-2 - Para correta apreciação do requerimento pode ser pedida a exibição dos originais dos ­documentos apresentados pelo requerente.
+2 - Para correta apreciação do requerimento pode ser pedida a exibição dos originais dos documentos apresentados pelo requerente.
 
 3 - A emissão dos Dísticos fica pendente nos casos de infração ainda não prescrita:
 
@@ -818,7 +820,7 @@ b) Da aceitação da notificação de autos de contraordenação emitidos pela E
 
 ###### Artigo 46.º — Características
 
-1 - Os Dísticos de Residente, Profissional, de Porta a Porta, Verde, de Veículos de Utilização ­Partilhada e os Dísticos de Acesso Especial previstos no artigo anterior são propriedade da E. M. e devem ser colocados no interior do veículo a que respeitam, com o rosto para o exterior junto ao para-brisas, de modo a serem visíveis e legíveis as menções deles constantes, sob pena do veículo ser considerado não isento do pagamento da taxa.
+1 - Os Dísticos de Residente, Profissional, de Porta a Porta, Verde, de Veículos de Utilização Partilhada e os Dísticos de Acesso Especial previstos no artigo anterior são propriedade da E. M. e devem ser colocados no interior do veículo a que respeitam, com o rosto para o exterior junto ao para-brisas, de modo a serem visíveis e legíveis as menções deles constantes, sob pena do veículo ser considerado não isento do pagamento da taxa.
 
 2 - Cada Dístico está associado a um titular, morada e veículo concretamente identificados.
 
@@ -832,7 +834,7 @@ c) O prazo de validade.
 
 ###### Artigo 47.º — Alteração de dístico
 
-1 - Os titulares de Dísticos de Residente, Profissional, de Porta a Porta, Verde, de Veículos de ­Utilização Partilhada e de Dísticos de Acesso Especial podem requerer a troca do respetivo Dístico por um respeitante a outro veículo ou a outra morada integrada nas Zonas de Estacionamento, desde que não se encontre ultrapassado o prazo de validade inicial, podendo a E. M. requerer a exibição dos documentos exigidos para a sua emissão, sem prejuízo do disposto no n.º 7 do artigo 17.º do presente Regulamento.
+1 - Os titulares de Dísticos de Residente, Profissional, de Porta a Porta, Verde, de Veículos de Utilização Partilhada e de Dísticos de Acesso Especial podem requerer a troca do respetivo Dístico por um respeitante a outro veículo ou a outra morada integrada nas Zonas de Estacionamento, desde que não se encontre ultrapassado o prazo de validade inicial, podendo a E. M. requerer a exibição dos documentos exigidos para a sua emissão, sem prejuízo do disposto no n.º 7 do artigo 17.º do presente Regulamento.
 
 2 - A perda/extravio de Dísticos de Residente, de Empresa, de Porta a Porta, Verde, de Veículos de Utilização Partilhada e de Dísticos de Acesso Especial equivale à emissão de novo Dístico, podendo a E. M. requerer a exibição dos documentos exigidos para a sua emissão, sem prejuízo do disposto no n.º 3 do artigo 17.º do presente Regulamento.
 
@@ -842,7 +844,7 @@ c) O prazo de validade.
 
 1 - Os Dísticos de Residente, Profissional, Porta a Porta, Verde, de Veículos de Utilização Partilhada e de Acesso Especial são válidos pelo período máximo de um ano após a sua atribuição, sem prejuízo da cessação imediata da sua validade sempre que se alterem os pressupostos que determinaram a sua atribuição.
 
-2 - Pode ser requerida a revalidação destes Dísticos, na condição de não ter ocorrido a alteração dos pressupostos que determinaram a sua atribuição, podendo a E. M. solicitar a exibição dos ­documentos exigidos para a sua emissão.
+2 - Pode ser requerida a revalidação destes Dísticos, na condição de não ter ocorrido a alteração dos pressupostos que determinaram a sua atribuição, podendo a E. M. solicitar a exibição dos documentos exigidos para a sua emissão.
 
 3 - A revalidação deve ser solicitada no prazo mínimo de 10 dias antes do fim do prazo de validade do dístico em causa.
 
@@ -860,7 +862,7 @@ O presente título aplica-se a todas as Zonas de Estacionamento tal como definid
 
 2 - Independentemente da natureza dos requerentes, não são autorizados lugares de estacionamento privativos que, pelas suas caraterísticas, possam impedir a normal circulação de veículos e peões, ou ser causa de prejuízos injustificados para terceiros.
 
-3 - Não são autorizados lugares de estacionamento privativos quando as entidades que os ­solicitem possuam lugares próprios integrados no edifício ou mesmo que os tenham convertido para outros fins ou usos que não o estacionamento.
+3 - Não são autorizados lugares de estacionamento privativos quando as entidades que os solicitem possuam lugares próprios integrados no edifício ou mesmo que os tenham convertido para outros fins ou usos que não o estacionamento.
 
 4 - As dimensões dos lugares atribuídos a pessoas com deficiência, condicionadas na sua mobilidade, obedecem ao disposto no [Decreto-Lei n.º 163/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2006-538624), de 8 de agosto, com a redação dada pelo [Decreto-Lei n.º 95/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819), de 18 de julho.
 
@@ -1324,7 +1326,7 @@ A emissão de cada dístico está sujeita ao pagamento da taxa administrativa re
 
 ## ANEXO XIX — Condições especiais de acesso às vias pedonais e de acesso condicionado nos termos do artigo 28.º
 
-1 - Em toda a zona do Paredão da Costa de Caparica:
+1 - Em toda a zona do [nome]:
 
 a) É proibido o trânsito e estacionamento de veículos motores, com as seguintes exceções: veículos prioritários (bombeiros, proteção civil, forças de segurança pública, urgência médica), veículos de apoio à realização de serviços de utilidade pública dentro da zona pedonal, tais como: serviços de manutenção, SMAS, Recolha de RSU, veículos em operações de cargas e descargas com peso bruto máximo de 3500 kg e tratores de apoio às atividades piscatórias nos termos regulados pelas entidades competentes;
 
@@ -1370,7 +1372,7 @@ f) A entidade gestora pode autorizar, com carácter excecional, o acesso de outr
 
 g) O abastecimento dos estabelecimentos é feito de segunda-feira a sábado entre as 6:00 e as 10:00 no horário de inverno e entre as 7:00 e as 11:00 no horário de verão. Dentro deste horário só é permitida a circulação de veículos em operação de cargas e descargas de mercadorias até 3500 kg, até à entrada nascente da Rua dos Pescadores ou pelas suas artérias transversais, em que, acima desses limites o seu transporte efetuar-se-á através de carro manual apropriado para esse efeito;
 
-h) Em observância do disposto no número anterior, não é permitido o trânsito de veículos ­carregados por tal forma que possam constituir perigo ou embaraço para os outros utentes da via ou danificar os pavimentos, instalações, obras de arte, e imóveis marginais;
+h) Em observância do disposto no número anterior, não é permitido o trânsito de veículos carregados por tal forma que possam constituir perigo ou embaraço para os outros utentes da via ou danificar os pavimentos, instalações, obras de arte, e imóveis marginais;
 
 i) As operações de cargas e descargas devem ocorrer com o mínimo de ruído e maior celeridade, não podendo ser superior a 30 minutos.
 
@@ -1432,7 +1434,7 @@ Fundamentação das isenções constantes do artigo 12.º (ZE):
 
 Fundamentação das isenções constantes do artigo 56.º do REPCVP:
 
-1) A isenção de taxas às pessoas com deficiência motora e seus legais representantes, que cumpram os requisitos constantes do Decreto­-Lei n.º 307/2003 de 10 de dezembro, alterado pelo Decreto­-Lei n.º 128/2017, de 9 de outubro, fundamenta­-se na finalidade de lhes conferir e facilitar o acesso ao estacionamento de forma a melhorar a sua qualidade de vida e a fomentar a sua integração social e o princípio da igualdade (cf. artigos 1.º e 71.º da Constituição da República Portuguesa, entre outros);
+1) A isenção de taxas às pessoas com deficiência motora e seus legais representantes, que cumpram os requisitos constantes do Decreto-Lei n.º 307/2003 de 10 de dezembro, alterado pelo Decreto-Lei n.º 128/2017, de 9 de outubro, fundamenta-se na finalidade de lhes conferir e facilitar o acesso ao estacionamento de forma a melhorar a sua qualidade de vida e a fomentar a sua integração social e o princípio da igualdade (cf. artigos 1.º e 71.º da Constituição da República Portuguesa, entre outros);
 
 2) A isenção de taxas das IPSS que cumpram os requisitos legais, nomeadamente os previstos no [Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de fevereiro, republicado pelo [Decreto-Lei n.º 172-A/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-a-2014-58900566), alterado pela [Lei n.º 76/2015](https://diariodarepublica.pt/dr/detalhe/lei/76-2015-69879421), de 28 de julho, fundamenta-se em finalidades de interesse público, na medida em que visa facilitar a concretização da missão meritória e social e dos fins estatutários das referidas instituições (cf. artigos 1.º, 13.º, 63.º, 67.º, 69.º 70.º, 71.º, 72.º, 73.º e 79.º da Constituição da República Portuguesa, entre outros);
 

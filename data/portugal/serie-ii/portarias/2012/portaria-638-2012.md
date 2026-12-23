@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Portaria n.º 638/2012
 
-O primeiro projeto desta casa, datado de 1898, seria da autoria do próprio Alfredo Roque Gameiro, notável aguarelista, destinando-se a sua habitação. No entanto, a imediata ampliação da estrutura, da qual resultou a feição atual do imóvel, deve-se certamente ao arquiteto Raul Lino.
+O primeiro projeto desta casa, datado de 1898, seria da autoria do próprio [nome], notável aguarelista, destinando-se a sua habitação. No entanto, a imediata ampliação da estrutura, da qual resultou a feição atual do imóvel, deve-se certamente ao arquiteto [nome].
 
 A casa inscreve-se assim na tipologia da «casa portuguesa», caracterizando-se principalmente pela utilização de materiais tradicionais, pela escadaria protegida pelo tradicional alpendre de acesso à porta principal e pelo destacado torreão que reforça o jogo de volumes do conjunto. Tais opções estéticas e arquitetónicas refletem a influência dos ideais nacionalistas e historicistas partilhados por toda uma geração de intelectuais e políticos da época.
 
-O património integrado da habitação inclui grande variedade de painéis de azulejo, alguns exibindo alegorias à aguarela e à litografia, os dois principais meios de expressão artística de Roque Gameiro, num acervo do qual fazem parte lambris assinados por Rafael Bordalo Pinheiro.
+O património integrado da habitação inclui grande variedade de painéis de azulejo, alguns exibindo alegorias à aguarela e à litografia, os dois principais meios de expressão artística de [nome], num acervo do qual fazem parte lambris assinados por [nome].
 
-A classificação da Casa Roque Gameiro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o valor estético e material intrínseco do bem, o génio do respetivo criador, o interesse do bem como testemunho notável de vivências históricas e a sua conceção arquitetónica e urbanística.
+A classificação da Casa Roque [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o valor estético e material intrínseco do bem, o génio do respetivo criador, o interesse do bem como testemunho notável de vivências históricas e a sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção (ZEP) tem em consideração o entendimento da envolvente arquitetónica e urbanística atual, já consolidada.
 
@@ -120,7 +122,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Casa Roque Gameiro, na Praceta do 1.º de Dezembro, 2, freguesia da Venteira, concelho da Amadora, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Casa Roque [nome], na Praceta do 1.º de Dezembro, 2, freguesia da Venteira, concelho da Amadora, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

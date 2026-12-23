@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 1527/2000 (2.ª série)
 
-Portaria n.º 1527/2000 (2.ª série). - Considerando que o licenciado Luís Manuel Guimarães Perez Rodrigues, assessor principal do quadro de pessoal da Inspecção-Geral de Jogos, nomeado em lugar a extinguir quando vagar, criado pelo [Despacho Normativo n.º 50/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/50-1994-498514), de 28 de Janeiro, requereu a sua transferência para o quadro de pessoal da Direcção-Geral do Turismo;
+Portaria n.º 1527/2000 (2.ª série). - Considerando que o licenciado [nome], assessor principal do quadro de pessoal da Inspecção-Geral de Jogos, nomeado em lugar a extinguir quando vagar, criado pelo [Despacho Normativo n.º 50/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/50-1994-498514), de 28 de Janeiro, requereu a sua transferência para o quadro de pessoal da Direcção-Geral do Turismo;
 
 Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi conferida pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e no n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro:
 

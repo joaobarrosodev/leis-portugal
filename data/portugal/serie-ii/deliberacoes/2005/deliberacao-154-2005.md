@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 154/2005. - Por despacho do director da Faculdade de 26 de Ja
 
 Concedida equiparação a bolseiro no País:
 
-À Doutora Isaura Ferreira Tavares, professora associada - no dia 28 de Janeiro de 2005.
+À Doutora [nome], professora associada - no dia 28 de Janeiro de 2005.
 
 Concedida equiparação a bolseiro fora do País:
 
-Ao Doutor António Avelino Ferreira Saraiva Silva, professor auxiliar - no período de 12 a 24 de Fevereiro de 2005.
+[nome], professor auxiliar - no período de 12 a 24 de Fevereiro de 2005.
 
-À Mestre Maria Isabel Torres Martins, assistente - no período de 15 de Abril a 14 de Outubro de 2005.
+À Mestre [nome], assistente - no período de 15 de Abril a 14 de Outubro de 2005.
 
 28 de Janeiro de 2005. - O Secretário, Manuel Sobral Torres.

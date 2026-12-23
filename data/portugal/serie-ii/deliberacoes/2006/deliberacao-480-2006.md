@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 480/2006. - Por deliberação do conselho de administração deste Hospital de 22 de Março de 2006:
 
-Dr.ª Ana Paula Fonseca da Mota Vieira, assistente graduada hospitalar de patologia clínica do quadro de pessoal deste Hospital - nomeada directora de serviço de patologia clínica, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos à data da deliberação do conselho de administração deste Hospital, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente graduada hospitalar de patologia clínica do quadro de pessoal deste Hospital - nomeada directora de serviço de patologia clínica, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos à data da deliberação do conselho de administração deste Hospital, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2006. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

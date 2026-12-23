@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:911361640:por
 title: Deliberação n.º 404/2025
 short_title: null
-summary: Nomeação do licenciado Luís Pedro de Albuquerque Coimbra, em regime de substituição, como diretor de serviço de Contraordenações.
+summary: Nomeação do licenciado [nome], em regime de substituição, como diretor de serviço de Contraordenações.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 1 de fevereiro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do Licenciado Luís Pedro de Albuquerque Coimbra, em regime de substituição, como Diretor de Serviço de Contraordenações, na dependência hierárquica, do Departamento de Procedimentos Administrativos e Qualidade (DPAQ).
+1 - Proceder à nomeação do Licenciado [nome], em regime de substituição, como Diretor de Serviço de Contraordenações, na dependência hierárquica, do Departamento de Procedimentos Administrativos e Qualidade (DPAQ).
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor de Serviço de Contraordenações, o cargo de dirigente intermédio de 2.º grau.
 
@@ -114,26 +116,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 ## ANEXO — Nota curricular
 
-Luís Pedro de Albuquerque Coimbra, licenciado em direito, técnico superior da Agência para a Integração, Migrações e Asilo - A.I.M.A, IP, desde 17 de dezembro de 2001.
-
-Desde 17 de dezembro de 2001, até 22 de julho de 2009, desempenhou funções de Coordenação do Posto de Atendimento do Serviço de Estrangeiros e Fronteiras na Loja do Cidadão de Viseu.
-
-Desde 23 de julho de 2009, até 28 de outubro de 2023, foi Coordenador do Setor de Emissão Documental e Atendimento ao Público da Delegação Regional de Viseu do Serviço de Estrangeiros e Fronteiras.
-
-Desde 8 de maio de 2009, até 20 de abril de 2017, integrou um Grupo de Trabalho com funções de assessoria jurídica à Direção Regional do Centro do Serviço de Estrangeiros e Fronteiras.
-
-Desde 21 de abril de 2017, até 28 de outubro de 2023, integrou o Núcleo Jurídico da Direção Regional do Centro do Serviço de Estrangeiros e Fronteiras.
-
-Desde fevereiro de 2017, até 28 de outubro de 2023, integrou um Grupo de Trabalho, criado pela Direção Nacional do Serviço de Estrangeiros e Fronteiras, para efeitos de análise e uniformização de procedimentos e modelos em vigor para a área documental, implementação das alterações introduzidas à Lei de Estrangeiros, bem como, ao diploma legal que a veio regulamentar, elaboração de manual de procedimentos, revisão/atualização do Portal do Imigrante e do Portal do Atendimento.
-
-Desde 2021, até 28 de outubro de 2023, nas ausências e impedimentos, substituiu o Chefe da Delegação Regional de Espinho do Serviço de Estrangeiros e Fronteiras.
-
-Desde 1 de janeiro de 2024, até à presente data, por deliberação do Conselho Diretivo da AIMA, IP, é nomeado, em regime de substituição, coordenador da Unidade Jurídica de Acompanhamento às Lojas AIMA (JALA), na dependência hierárquica do Departamento Jurídico.
-
-Por deliberação do Conselho Diretivo da AIMA, IP, datada de 1 de julho de 2024, é designado Responsável pelo Acesso à Informação (RAI) da AIMA, IP.
-
-Formador da AIMA, IP.
-
-[Louvor n.º 617/2021](https://diariodarepublica.pt/dr/detalhe/louvor/617-2021-174772010), do Ex.mo Senhor Diretor Nacional do Serviço de Estrangeiros e Fronteiras, publicado no Diário da República, 2.ª série, do dia 23 de novembro.
+[…]
 
 318779255

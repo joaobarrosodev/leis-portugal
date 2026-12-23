@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Considerando a delegação de competências que o Conselho de Administração ef
 
 Por despacho de subdelegação de competências, datada de 30 de junho de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego as seguintes competências:
 
-1 - Na Diretora Interina do Serviço de Planeamento e Controlo de Gestão, Dra. Ana Turégano Honório:
+1 - Na Diretora Interina do Serviço de Planeamento e Controlo de Gestão, Dra. [nome]:
 
 a) Aprovação dos planos mensais de trabalho e os respetivos planos de férias, como ainda dar parecer sobre os planos de formação dos colaboradores alocados ao Serviço;
 
@@ -122,11 +124,11 @@ k) Elaboração e monitorização da execução dos Planos de Contingência das 
 
 l) No âmbito da Unidade Local de Gestão do Acesso e de Produção, estruturar e supervisionar o âmbito da gestão do acesso aos cuidados de saúde e o cumprimento dos Tempos Máximos de Resposta Garantidos (TMRG) em cada serviço do Hospital de Vila Franca de Xira, E. P. E.
 
-2 - Na Diretora Interina do Serviço de Gestão de Recursos Humanos, Dra. Susana Braz:
+2 - Na Diretora Interina do Serviço de Gestão de Recursos Humanos, Dra. [nome]:
 
 Aprovação dos planos mensais de trabalho e os respetivos planos de férias dos colaboradores afetos ao Serviços de Assuntos Jurídicos e Gestão de Contratos, Serviço de Auditoria Interna e o Gabinete de Comunicação, Expediente e Secretariado do Conselho de Administração, como ainda autorizar os planos mensais de trabalho e de férias das direções de serviço que o subdelegante tutela.
 
-3 - Na Coordenadora Técnica do Serviço de Gestão de Doentes, Cristina Pousinho:
+3 - Na Coordenadora Técnica do Serviço de Gestão de Doentes, [nome]:
 
 a) No âmbito do Serviço de Gestão de Doentes, coordenar e supervisionar todo o contudo funcional do Serviço;
 

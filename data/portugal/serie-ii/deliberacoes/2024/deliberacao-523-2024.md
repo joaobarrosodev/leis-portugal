@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,23 +100,23 @@ Considerando que compete à comissão de ética para a saúde zelar pelos padrõ
 
 O Conselho Diretivo, ao abrigo do n.º 1 do artigo 7.º do [Decreto-Lei n.º 80/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2018-116673880), de 15 de outubro, deliberou em reunião realizada em 27/03/2024, designar, para um mandato de quatro anos, renovável uma única vez, por igual período, para integrarem a Comissão Ética do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD, I. P.), os seguintes membros:
 
-Professor Doutor Albino Jorge Carvalho de Sousa Oliveira Maia, da Fundação Champalimaud;
+Professor Doutor [nome], da Fundação Champalimaud;
 
-Dr.ª Lígia Cristina Leca Ferros Ribeiro Almeida, do Centro de Respostas Integradas do Porto Ocidental;
+Dr.ª [nome], do Centro de Respostas Integradas do Porto Ocidental;
 
-Dr. Luís Manuel Penim Mendão, do GAT-Grupo Português de Ativistas em Tratamentos;
+Dr. [nome], do GAT-Grupo Português de Ativistas em Tratamentos;
 
-Dr.ª Joana Isabel Oliveira Alves, da Comissão para a Dissuasão da Toxicodependência de Braga;
+Dr.ª [nome], da Comissão para a Dissuasão da Toxicodependência de Braga;
 
-Dr.ª Virgínia Maria Vinagre dos Santos, do Centro de Respostas Integradas do Baixo Alentejo;
+Dr.ª [nome], do Centro de Respostas Integradas do Baixo Alentejo;
 
-Dr.ª Cláudia de Albuquerque Borges e Maia, do Instituto para os Comportamentos Aditivos e as Dependências, I. P.;
+Dr.ª [nome], do Instituto para os Comportamentos Aditivos e as Dependências, I. P.;
 
-Enf. Hélder Joel Rodrigues São João, do Centro de Respostas Integradas de Viana do Castelo;
+Enf. [nome], do Centro de Respostas Integradas de Viana do Castelo;
 
-Dr. Luís Miguel Simões Brito Freire Vasconcelos, da Unidade de Desabituação das Taipas;
+Dr. [nome], da Unidade de Desabituação das Taipas;
 
-Dr.ª Sara Margarida Carvalho Marques da Silva, do Instituto para os Comportamentos Aditivos e as Dependências, I. P.
+Dr.ª [nome], do Instituto para os Comportamentos Aditivos e as Dependências, I. P.
 
 Mais delibera que o funcionamento da Comissão de Ética do ICAD, I. P., se deverá reger pelas normas constantes do [Decreto-Lei n.º 80/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2018-116673880), de 15 de outubro, e demais legislação aplicável.
 

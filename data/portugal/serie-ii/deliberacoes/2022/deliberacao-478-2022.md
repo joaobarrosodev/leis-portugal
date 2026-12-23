@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Considerando que cabe ao Conselho Administrativo do Tribunal de Contas a compet�
 
 Delegar a competência para autorizar as despesas, prevista na alínea a) do n.º 4 do artigo 34.º da LOPTC, até ao montante de 5.000 euros, no Presidente do Conselho Administrativo, Fernando José de Oliveira da Silva, Diretor-Geral;
 
-Delegar a competência para autorizar o pagamento de despesas, prevista na alínea b) do n.º 4 do artigo 34.º da LOPTC, na 2.ª vogal do Conselho Administrativo, Carla Alexandre da Conceição Mendes Gomes, Diretora do Departamento de Gestão Financeira e Patrimonial.
+Delegar a competência para autorizar o pagamento de despesas, prevista na alínea b) do n.º 4 do artigo 34.º da LOPTC, na 2.ª vogal do Conselho Administrativo, [nome], Diretora do Departamento de Gestão Financeira e Patrimonial.
 
 Nos termos do n.º 3 do artigo 42.º do CPA, a presente delegação é extensiva aos membros suplentes designados por Despacho do Presidente do Tribunal de Contas n.º 77/2021, de 22 de dezembro.
 

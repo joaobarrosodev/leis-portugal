@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -304,7 +306,7 @@ Entre
 
 Município da Amadora, pessoa coletiva n.º 505 456 010, com sede na Avenida Movimento das Forças Armadas, n.º 1, freguesia de Mina de Água, Amadora, aqui representado pela Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares, nos termos da alínea a) do n.º 1 e da alínea f) do n.º 2, ambos do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na versão atualizada, doravante designado por primeiro outorgante, e
 
-CooperAtiva - Cooperativa de Desenvolvimento Social, pessoa coletiva 505252589, com sede na Rua das Minas n.º 11 loja A, freguesia de Alfragide, Amadora, aqui representada pela Presidente da Direção, Ana Maria da Silva Cardoso, com poderes para o ato, adiante designado por segunda outorgante.
+CooperAtiva - Cooperativa de Desenvolvimento Social, pessoa coletiva 505252589, com sede na Rua das Minas n.º 11 loja A, freguesia de Alfragide, Amadora, aqui representada pela Presidente da Direção, [nome], com poderes para o ato, adiante designado por segunda outorgante.
 
 É de boa-fé e livremente celebrado o presente protocolo de colaboração, o qual se rege pelo disposto nas cláusulas seguintes:
 
@@ -456,7 +458,7 @@ Notificações
 
 a) Primeiro outorgante: accao.social@cm-amadora.pt;
 
-b) Segunda outorgante: cooperativa.@gmail.com;
+b) Segunda outorgante: [número];
 
 2 - As alterações aos endereços referidos no número anterior só se tornarão efetivas após a receção pelas partes da respetiva comunicação escrita.
 
@@ -512,7 +514,7 @@ iii) Os recursos humanos afetos ao desenvolvimento das ações referidas no cons
 
 O presente protocolo de colaboração é feito em duplicado, ficando um exemplar para cada uma das partes, sendo constituído por oito folhas, todas rubricadas, com exceção da última que pelas partes outorgantes vai ser assinada.
 
-31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, CooperAtiva - Cooperativa de Desenvolvimento Social, Ana Maria da Silva Cardos.
+31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, CooperAtiva - Cooperativa de Desenvolvimento Social, [nome].
 
 ## ANEXO (1) — Protocolo de rendimento social de inserção
 
@@ -537,9 +539,9 @@ Os recursos humanos afetos ao desenvolvimento das ações objeto do presente pro
 | NIF | Nome | Categoria profissional | Formação Académica |
 | --- | --- | --- | --- |
 |  |  |  |  |
-|  | Marta Serrano da Cunha Luz... | Psicóloga... | Licenciatura em Psicologia da Educação e Orientação Vocacional. |
-|  | Carla Sofia dos Anjos Dias... | Assistente Social 3.ª... | Licenciatura Serviço Social. |
-|  | Raquel Folgado Gardete... | Ajudante Ação Direta 2.ª... | 12.º ano Técnica de Ação Social. |
+|  | [nome] | Psicóloga... | Licenciatura em Psicologia da Educação e Orientação Vocacional. |
+|  | [nome] | Assistente Social 3.ª... | Licenciatura Serviço Social. |
+|  | [nome] | Ajudante Ação Direta 2.ª... | 12.º ano Técnica de Ação Social. |
 
 (1) O anexo é parte integrante do Protocolo de Colaboração entre a CMA e a Instituição
 
@@ -571,7 +573,7 @@ Entre
 
 Município da Amadora, pessoa coletiva n.º 505 456 010, com sede na Avenida Movimento das Forças Armadas, n.º 1, freguesia de Mina de Água, Amadora, aqui representado pela Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares, nos termos da alínea a) do n.º 1 e da alínea f) do n.º 2, ambos do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na versão atualizada, doravante designado por primeiro outorgante, e
 
-Cruz Vermelha Portuguesa-Delegação da Amadora, pessoa coletiva 500 745 749, com sede na Avenida da República n.º 10 1.º e 2.º andar, freguesia de Venteira, Amadora, aqui representado pelo Presidente da Direção, Carlos António Lima Guerreiro com poderes para o ato, adiante designado por segundo outorgante;
+Cruz Vermelha Portuguesa-Delegação da Amadora, pessoa coletiva 500 745 749, com sede na Avenida da República n.º 10 1.º e 2.º andar, freguesia de Venteira, Amadora, aqui representado pelo Presidente da Direção, [nome] com poderes para o ato, adiante designado por segundo outorgante;
 
 É de boa-fé e livremente celebrado o presente protocolo de colaboração, o qual se rege pelo disposto nas cláusulas seguintes:
 
@@ -779,7 +781,7 @@ iii) Os recursos humanos afetos ao desenvolvimento das ações referidas no cons
 
 O presente protocolo de colaboração é feito em duplicado, ficando um exemplar para cada uma das partes, sendo constituído por nove folhas, todas rubricadas, com exceção da última que pelas partes outorgantes vai ser assinada.
 
-31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, Cruz Vermelha Portuguesa, Carlos António Lima Guerreio.
+31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, Cruz Vermelha Portuguesa, [nome].
 
 ## ANEXO (1) — Protocolo de Rendimento Social de Inserção
 
@@ -804,22 +806,22 @@ Os recursos humanos afetos ao desenvolvimento das ações objeto do presente pro
 | NIF | Nome | Categoria profissional | Formação Académica |
 | --- | --- | --- | --- |
 |  |  |  |  |
-|  | Cláudia Filipa Ferreira Termentina... | Técnica... | Licenciatura em Política Social. |
-|  | Isabel Nunes Fortes... | Técnica... | Licenciatura Psicologia. |
-|  | Patrícia Alexandra Cercas Nunes... | Técnica... | Licenciatura em Serviço Social. |
-|  | Maria Antónia Ornelas Carneiro Syder Fontinha Barreto das Neves. | Técnica... | Licenciatura em Serviço Social. |
-|  | Helena Margarida Vilela Calheiros Gomes | Técnica... | Licenciatura em Psicologia. |
-|  | Ana Elisa Fortunato Miguel Dias... | Técnica... | Licenciatura em Psicologia. |
-|  | Ângela Salgado Duque... | Técnica... | Licenciatura em Serviço Social. |
-|  | João Eduardo Fernandes Tavares... | Técnico... | Licenciatura em Psicologia. |
-|  | Telma Sofia Oliveira Vieira... | Ajudante de Ação Direta... | Mestrado Integrado em Psicologia |
-|  | Ana Patrícia Malhado dos Santos Ferreira. | Ajudante de Ação Direta... | Licenciatura Psicologia. |
-|  | Maria Margarida Vieira Matias... | Ajudante de Ação Direta... | Licenciatura em Animação Sociocultural. |
-|  | Vera Lúcia Vasconcelos Nobre... | Ajudante de Ação Direta... | Licenciatura em Serviço Social. |
-|  | Maria Alice Morgado Quintino... | Ajudante de Ação Direta... | Licenciatura em Educação Social. |
-|  | Anabela Severino da Silva Capela Baptista. | Ajudante de Ação Direta... | 12.º ano. |
-|  | Maria João Pereira Bronze... | Ajudante de Ação Direta... | 12.º ano. |
-|  | Alice Carla Proença Baptista... | Ajudante de Ação Direta... | 9.º ano. |
+|  | [nome] | Técnica... | Licenciatura em Política Social. |
+|  | [nome] | Técnica... | Licenciatura Psicologia. |
+|  | [nome] | Técnica... | Licenciatura em Serviço Social. |
+|  | [nome] | Técnica... | Licenciatura em Serviço Social. |
+|  | [nome] | Técnica... | Licenciatura em Psicologia. |
+|  | [nome] | Técnica... | Licenciatura em Psicologia. |
+|  | [nome] | Técnica... | Licenciatura em Serviço Social. |
+|  | [nome] | Técnico... | Licenciatura em Psicologia. |
+|  | [nome] | Ajudante de Ação Direta... | Mestrado Integrado em Psicologia |
+|  | [nome] | Ajudante de Ação Direta... | Licenciatura Psicologia. |
+|  | [nome] | Ajudante de Ação Direta... | Licenciatura em Animação Sociocultural. |
+|  | [nome] | Ajudante de Ação Direta... | Licenciatura em Serviço Social. |
+|  | [nome] | Ajudante de Ação Direta... | Licenciatura em Educação Social. |
+|  | [nome] | Ajudante de Ação Direta... | 12.º ano. |
+|  | [nome] | Ajudante de Ação Direta... | 12.º ano. |
+|  | [nome] | Ajudante de Ação Direta... | 9.º ano. |
 
 (1) O anexo é parte integrante do Protocolo de Colaboração entre a CMA e a Instituição
 
@@ -851,7 +853,7 @@ Entre
 
 Município da Amadora, pessoa coletiva n.º 505 456 010, com sede na Avenida Movimento das Forças Armadas, n.º 1, freguesia de Mina de Água, Amadora, aqui representado pela Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares, nos termos da alínea a) do n.º 1 e da alínea f) do n.º 2, ambos do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na versão atualizada, doravante designado por primeiro outorgante, e
 
-A Santa Casa da Misericórdia da Amadora, pessoa coletiva n.º 501 938 206, com sede na Estrada da Portela - Quinta das Torres, Freguesia de Alfragide, aqui representado pelo Provedor, Constantino Fragoso Pinto com poderes para o ato, adiante designado por segundo outorgante;
+A Santa Casa da Misericórdia da Amadora, pessoa coletiva n.º 501 938 206, com sede na Estrada da Portela - Quinta das Torres, Freguesia de Alfragide, aqui representado pelo Provedor, [nome] com poderes para o ato, adiante designado por segundo outorgante;
 
 É de boa-fé e livremente celebrado o presente protocolo de colaboração, o qual se rege pelo disposto nas cláusulas seguintes:
 
@@ -1003,7 +1005,7 @@ Notificações
 
 a) Primeiro outorgante: accao.social@cm-amadora.pt;
 
-b) Segunda outorgante: santa.casa@misericordia-amadora.pt
+b) Segunda outorgante: [número]
 
 2 - As alterações aos endereços referidos no número anterior só se tornarão efetivas após a receção pelas partes da respetiva comunicação escrita.
 
@@ -1059,7 +1061,7 @@ iii) Os recursos humanos afetos ao desenvolvimento das ações referidas no cons
 
 O presente protocolo de colaboração é feito em duplicado, ficando um exemplar para cada uma das partes, sendo constituído por oito folhas, todas rubricadas, com exceção da última que pelas partes outorgantes vai ser assinada.
 
-31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, Santa Casa da Misericórdia da Amadora, Constantino Fragoso Pinto.
+31/03/2023. - Pelo Primeiro Outorgante, a Presidente da Câmara Municipal da Amadora, Carla Maria Nunes Tavares. - Pela Segunda Outorgante, Santa Casa da Misericórdia da Amadora, [nome].
 
 ## ANEXO (1) — Protocolo de Rendimento Social de Inserção
 
@@ -1084,19 +1086,19 @@ Os recursos humanos afetos ao desenvolvimento das ações objeto do presente pro
 | NIF | Nome | Categoria profissional | Formação Académica |
 | --- | --- | --- | --- |
 |  |  |  |  |
-|  | Ana Filipa Dias Guerreiro... | Tec. Sup. Serv. Social... | Lic.Tec. Política Social. |
-|  | Célia Margarida Lourenço Gabriel... | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
-|  | Irina Cátia Soares Maduro... | Tec. Sup. Psicologia ... | Lic. Psicologia Clínica. |
-|  | Joana Farinha de Castro e Brito... | Tec. Sup. Psicologia... | Lic. Psicologia Social e das organizações. |
-|  | Joaquim Luís de Paiva Ramos... | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
-|  | Mariana Rita Pinto da Costa... | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
-|  | Mauro Luís Tavares Bartolomeu... | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
-|  | Carla Alexandra Medinas Carochinho Almeida. | Ajudante Ação Direta... | 12.º Ano. |
-|  | Carlos Humberto Correia da Silva... | Ajudante Ação Direta... | 12.º Ano. |
-|  | Joel Luís Nepomuceno Bravo... | Ajudante Ação Direta... | 12.º Ano. |
-|  | Rui Diogo Ferreira da Cinha Abreu Matos | Ajudante Ação Direta... | Lic. Comunicação Aplicada: Marketing, Publicidade e Relações Públicas. |
-|  | Sandra Cristina Ferreira Chilra... | Ajudante Ação Direta... | Lic. em Gestão. |
-|  | William Tiago Xavier da Silveira G. dos Reis Soares. | Ajudante Ação Direta... | 12.º Ano. |
+|  | [nome] | Tec. Sup. Serv. Social... | Lic.Tec. Política Social. |
+|  | [nome] | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
+|  | [nome] | Tec. Sup. Psicologia ... | Lic. Psicologia Clínica. |
+|  | [nome] | Tec. Sup. Psicologia... | Lic. Psicologia Social e das organizações. |
+|  | [nome] | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
+|  | [nome] | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
+|  | [nome] | Tec. Sup. Serv. Social... | Lic. Serviço Social. |
+|  | [nome] | Ajudante Ação Direta... | 12.º Ano. |
+|  | [nome] | Ajudante Ação Direta... | 12.º Ano. |
+|  | [nome] | Ajudante Ação Direta... | 12.º Ano. |
+|  | [nome] | Ajudante Ação Direta... | Lic. Comunicação Aplicada: Marketing, Publicidade e Relações Públicas. |
+|  | [nome] | Ajudante Ação Direta... | Lic. em Gestão. |
+|  | [nome] | Ajudante Ação Direta... | 12.º Ano. |
 
 (1) O anexo é parte integrante do Protocolo de Colaboração entre a CMA e a Instituição.
 

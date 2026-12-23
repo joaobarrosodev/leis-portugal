@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1936/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 18 de Outubro de 2000:
 
-Ana Cristina Gonçalves Xavier Ferreira, assistente eventual de oftalmologia, da Sub-Região de Saúde de Lisboa - nomeada, precedendo concurso, assistente hospitalar de oftalmologia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], assistente eventual de oftalmologia, da Sub-Região de Saúde de Lisboa - nomeada, precedendo concurso, assistente hospitalar de oftalmologia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 25 de Outubro de 2000. - A Administradora-Delegada, Teresa Sustelo.

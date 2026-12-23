@@ -4,7 +4,7 @@ id: pt:dre:962543264:por
 title: Deliberação n.º 1511/2025
 short_title: null
 summary: Delegação de poderes nos vogais do conselho diretivo do Instituto de Gestão Financeira da Educação (IGeFE, I.P.),
-  Francisco José Pereira Monteiro Gomes e Tiago Torres Antunes Lino Craveiro.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1511/2025
 
-No uso da faculdade prevista no n.º 3 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na versão atual, e em articulação com o preceituado nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Diretivo do IGeFE, I. P., em reunião realizada no dia 20 de novembro do corrente ano, deliberou delegar poderes de representação nos seus Vogais, Eng. Francisco José Pereira Monteiro Gomes e o Dr. Tiago Torres Antunes Lino Craveiro, perante o Tribunal de Contas, para a prática de todos os atos a realizar na sua plataforma eContas concernentes às áreas de prestação de contas, de submissão de processos de visto (fiscalização concomitante, fiscalização prévia e prévia especial), de submissão de contratos nos termos da [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio (MECP), bem como dos atos relativos ao pedido de registo de novos utilizadores, ao cancelamento das credenciais de acesso à plataforma de quaisquer utilizadores e, ainda, à alteração de diversos dados que compõem o registo dos utilizadores.
+No uso da faculdade prevista no n.º 3 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na versão atual, e em articulação com o preceituado nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Diretivo do IGeFE, I. P., em reunião realizada no dia 20 de novembro do corrente ano, deliberou delegar poderes de representação nos seus Vogais, Eng. [nome] e o Dr. [nome], perante o Tribunal de Contas, para a prática de todos os atos a realizar na sua plataforma eContas concernentes às áreas de prestação de contas, de submissão de processos de visto (fiscalização concomitante, fiscalização prévia e prévia especial), de submissão de contratos nos termos da [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio (MECP), bem como dos atos relativos ao pedido de registo de novos utilizadores, ao cancelamento das credenciais de acesso à plataforma de quaisquer utilizadores e, ainda, à alteração de diversos dados que compõem o registo dos utilizadores.
 
 20 de novembro de 2025. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria da Purificação Cavaleiro Afonso Pais.
 

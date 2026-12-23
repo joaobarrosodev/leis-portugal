@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 681/2002 - AP. - Por deliberação de 13 de Fevereiro de 2002 do conselho de administração deste Hospital:
 
-Dr. Luís Alberto Carvalho Jerónimo Antunes - nomeado, definitivamente, precedendo concurso, chefe de serviço de otorrinolaringologia, da carreira médica hospitalar, com efeitos à data da publicação no Diário da República. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - nomeado, definitivamente, precedendo concurso, chefe de serviço de otorrinolaringologia, da carreira médica hospitalar, com efeitos à data da publicação no Diário da República. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 15 de Fevereiro de 2002. - O Director de Serviços de Gestão de Recursos Humanos, em regime de substituição, Dionísio Guerreiro.

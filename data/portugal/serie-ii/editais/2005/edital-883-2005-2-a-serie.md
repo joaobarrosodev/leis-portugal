@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,19 +286,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri será a seguinte:
 
-Presidente - Professor-adjunto Albano Agostinho Gomes Alves.
+Presidente - Professor-adjunto [nome].
 
 Vogais efectivos:
 
-Prof. Adjunto José Carlos Rufino Amaro.
+Prof. [nome].
 
-Dr. José Manuel Barros.
+Dr. [nome].
 
 Vogais suplentes:
 
-Professor-adjunto Paulo Jorge Teixeira Matos.
+Professor-adjunto [nome].
 
-Professor-adjunto José Luís Padrão Exposto.
+Professor-adjunto [nome].
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

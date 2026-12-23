@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,9 +134,9 @@ O domínio "osae.pt" é pertença exclusiva da OSAE, reservando-se a esta o dire
 
 5 - O endereço de correio eletrónico é composto pelo nome profissional ou suas abreviaturas seguido do número profissional (0XXXX), aditado de @osae.pt.
 
-6 - O endereço de correio eletrónico das sociedades é composto pela designação abreviada da sociedade, aditada de ".soc@osae.pt".
+6 - O endereço de correio eletrónico das sociedades é composto pela designação abreviada da sociedade, aditada de ".[número]".
 
-7 - O endereço de correio eletrónico dos estagiários é composto pelo prefixo de estagiário "estagio" acrescido da designação da especialidade, "sol" ou ae", pelo número de inscrição atribuído, ".0XXXX" e ano, exemplificando: "estagio.sol.0XXXX.2017@osae.pt"; "estagio.ae.0XXXX.2017@osae.pt".
+7 - O endereço de correio eletrónico dos estagiários é composto pelo prefixo de estagiário "estagio" acrescido da designação da especialidade, "sol" ou ae", pelo número de inscrição atribuído, ".0XXXX" e ano, exemplificando: "[número]"; "[número]".
 
 8 - O serviço de correio eletrónico é fornecido ao associado efetivo e ao associado estagiário no ato de inscrição.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2337531:por
 title: Portaria n.º 192/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Palacete do Visconde de Vilar de Allen, jardins e auditório, na
-  freguesia de Lordelo do Ouro, concelho e distrito do Porto
+summary: Classifica como monumento de interesse público o Palacete do [nome], jardins e auditório, na freguesia de Lordelo
+  do Ouro, concelho e distrito do Porto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ validation:
 
 # Portaria n.º 192/2012
 
-O Palacete do Visconde de Vilar de Allen constitui um importante marco arquitetónico e urbanístico da cidade do Porto. Construído no final da década de 1920, a par de outros palacetes que imprimiram à cidade uma marca burguesa, revela no entanto uma série de opções estéticas dissonantes em relação à sua época. Trata-se de um edifício neoclássico e eclético que terá tido como modelo o Petit Trianon de Versalhes, sendo rodeado por jardins tipicamente ingleses, abundantes em magníficas e variadas espécies vegetais.
+O Palacete do [nome] constitui um importante marco arquitetónico e urbanístico da cidade do Porto. Construído no final da década de 1920, a par de outros palacetes que imprimiram à cidade uma marca burguesa, revela no entanto uma série de opções estéticas dissonantes em relação à sua época. Trata-se de um edifício neoclássico e eclético que terá tido como modelo o [nome], sendo rodeado por jardins tipicamente ingleses, abundantes em magníficas e variadas espécies vegetais.
 
-O auditório denominado Casa das Artes, construído nos jardins do Palacete em 1991, foi distinguido com o Prémio Secil, e acrescenta, pela qualidade do projeto de Eduardo Souto Moura e pela sua integração paisagística, o valor do conjunto a classificar.
+O auditório denominado Casa das Artes, construído nos jardins do Palacete em 1991, foi distinguido com o Prémio Secil, e acrescenta, pela qualidade do projeto de [nome] e pela sua integração paisagística, o valor do conjunto a classificar.
 
-A classificação do Palacete do Visconde de Vilar de Allen, jardins e auditório reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco e a sua conceção arquitetónica, urbanística e paisagística.
+A classificação do Palacete do [nome], jardins e auditório reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco e a sua conceção arquitetónica, urbanística e paisagística.
 
 A zona especial de proteção (ZEP) tem em consideração a envolvência urbana do imóvel, caracterizada no Plano Diretor Municipal do Porto como área essencialmente habitacional, o coberto vegetal e os percursos de aproximação. A sua fixação visa salvaguardar a escala e a integridade física do edificado e das áreas naturais e a relação visual do imóvel com a envolvente.
 
@@ -117,7 +119,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Palacete do Visconde de Vilar de Allen, jardins e auditório, na Rua de António Cardoso, 185 a 193, freguesia de Lordelo do Ouro, concelho e distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o Palacete do [nome], jardins e auditório, na Rua de António Cardoso, 185 a 193, freguesia de Lordelo do Ouro, concelho e distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,14 +100,14 @@ Assim, onde se lê:
 | Nome | Cargo/carreira | Nível remuneratório | Data de efeito |
 | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] |
-| Paula Cristina Ramos dos Santo | Assistente Técnico | 7 | 01-11-2024 |
+| [nome] | Assistente Técnico | 7 | 01-11-2024 |
 
 deve ler-se:
 
 | Nome | Cargo/carreira | Nível remuneratório | Data de efeito |
 | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] |
-| Paula Cristina Ramos dos Santos | Assistente Técnico | 7 | 01-11-2024 |
+| [nome] | Assistente Técnico | 7 | 01-11-2024 |
 
 7 de abril de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

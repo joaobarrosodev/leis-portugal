@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ d) A equipa de projecto tem, ainda, como competência, em articulação com os s
 
 e) Propor e promover a celebração de protocolos com diferentes entidades públicas e privadas, com o objectivo do desenvolvimento integral das crianças e jovens internados.
 
-f) É nomeado como coordenador nacional desta equipa de projecto o licenciado José Pereira Pires.
+f) É nomeado como coordenador nacional desta equipa de projecto o licenciado [nome].
 
 g) O mandato da equipa de projecto tem a duração de três anos, renovável por iguais períodos.
 

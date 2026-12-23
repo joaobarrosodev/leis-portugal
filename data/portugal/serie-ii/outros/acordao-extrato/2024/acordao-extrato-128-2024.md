@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ III - Decisão
 
 11 - Nos termos e pelos fundamentos expostos, o Tribunal Constitucional decide não se pronunciar pela inconstitucionalidade da norma constante do artigo 6.º do Decreto n.º 134/XV da Assembleia da República.
 
-Lisboa, 20 de fevereiro de 2024. - Maria Benedita Urbano - Carlos Medeiros de Carvalho - Gonçalo Almeida Ribeiro - Mariana Canotilho - Joana Fernandes Costa - Afonso Patrão - António José da Ascensão Ramos - José Eduardo Figueiredo Dias - José Teles Pereira (vencido, nos termos da declaração de voto que junto) - Dora Lucas Neto (vencida, nos termos da declaração de voto que junto) - João Carlos Loureiro (vencido, conforme declaração em anexo) - Rui Guerra da Fonseca (vencido, nos termos da declaração em anexo) - José João Abrantes.
+Lisboa, 20 de fevereiro de 2024. - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] (vencido, nos termos da declaração de voto que junto) - [nome] (vencida, nos termos da declaração de voto que junto) - [nome] (vencido, conforme declaração em anexo) - [nome] (vencido, nos termos da declaração em anexo) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

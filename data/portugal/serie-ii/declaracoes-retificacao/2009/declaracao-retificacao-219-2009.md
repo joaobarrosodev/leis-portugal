@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1852932:por
 title: Declaração de Rectificação n.º 219/2009
 short_title: null
-summary: Rectifica a deliberação (extracto) n.º 222/2009, referente a nomeação de Maria João Serra Teles Amaro, técnica especialista,
-  do quadro do Centro Hospitalar de Setúbal, E. P. E.
+summary: Rectifica a deliberação (extracto) n.º 222/2009, referente a nomeação de [nome], técnica especialista, do quadro
+  do Centro Hospitalar de Setúbal, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

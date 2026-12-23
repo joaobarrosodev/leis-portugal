@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2504557:por
 title: Deliberação n.º 1276/2011
 short_title: null
-summary: Licença sem retribuição da assistente operacional Ana Cristina Alves Estrela Inácio
+summary: Licença sem retribuição da assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 02/06/2011:
 
-Ana Cristina Alves Estrela Inácio, Assistente Operacional, deste Hospital, autorizada a Licença Sem Retribuição ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro por um período de 11 meses com inicio a 1 de Julho de 2011.
+[nome], Assistente Operacional, deste Hospital, autorizada a Licença Sem Retribuição ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro por um período de 11 meses com inicio a 1 de Julho de 2011.
 
-3 de Junho de 2011. - A Técnica Superior, Maria Jacinta Matos Charneca.
+3 de Junho de 2011. - A Técnica Superior, [nome].
 
 204779588

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1234,7 +1236,7 @@ Com vista à desativação das fossas sépticas e poços rotos existentes nos lo
 
 5) Pulverizar todo o interior dos compartimentos, paredes, fundo e laje de cobertura com a solução cáustica, de forma a inativar todos os agentes microbiológicos e parasitas presentes na estrutura;
 
-6) O soterramento dos compartimentos da Fossa séptica/ Poço Sumidouro poderá ser iniciado após 6 horas, recorrendo a entulho adequado (terra, areia, gravilha, pedra, outro não contaminado), compactando em consonância;
+6) O soterramento dos compartimentos da Fossa séptica/ [nome] poderá ser iniciado após 6 horas, recorrendo a entulho adequado (terra, areia, gravilha, pedra, outro não contaminado), compactando em consonância;
 
 7) Finalmente, deverá proceder-se à adequada recuperação do solo.
 

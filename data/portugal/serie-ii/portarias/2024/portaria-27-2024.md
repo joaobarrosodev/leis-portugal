@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836492753:por
 title: Portaria n.º 27/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Sargento-Ajudante Ana Sofia Romão Teixeira
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 27/2024
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, a 129293-F, Sargento-Ajudante, Abastecimento, Ana Sofia Romão Teixeira, pela elevada competência técnico-profissional, extraordinárias e relevantes qualidades pessoais demonstradas, ao longo de cinco anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, a [número], Sargento-Ajudante, Abastecimento, [nome], pela elevada competência técnico-profissional, extraordinárias e relevantes qualidades pessoais demonstradas, ao longo de cinco anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-A Sargento-Ajudante Ana Teixeira adaptou-se muito rapidamente às funções de catalogadora no Centro Nacional de Catalogação (CNC), alicerçada por uma enorme vontade de aprender e de colaborar em todas as tarefas que lhe eram solicitadas. Tanto na formação inicial ministrada pelo CNC como no curso realizado no National Codification Bureau francês, demonstrou curiosidade intelectual, o que lhe permitiu assimilar a teoria da catalogação OTAN (Organização do Tratado do Atlântico Norte) com grande facilidade. O seu interesse pelo serviço facilitou a aplicação prática dos conhecimentos técnicos adquiridos nas funções de catalogadora bem como de gestora dos Códigos de Organização OTAN.
+A Sargento-Ajudante [nome] adaptou-se muito rapidamente às funções de catalogadora no Centro Nacional de Catalogação (CNC), alicerçada por uma enorme vontade de aprender e de colaborar em todas as tarefas que lhe eram solicitadas. Tanto na formação inicial ministrada pelo CNC como no curso realizado no National Codification Bureau francês, demonstrou curiosidade intelectual, o que lhe permitiu assimilar a teoria da catalogação OTAN (Organização do Tratado do Atlântico Norte) com grande facilidade. O seu interesse pelo serviço facilitou a aplicação prática dos conhecimentos técnicos adquiridos nas funções de catalogadora bem como de gestora dos Códigos de Organização OTAN.
 
-De destacar, ainda, a capacidade de trabalho e extrema qualidade que a Sargento-Ajudante Ana Teixeira revelou, e que muito contribuíram para a ascensão e manutenção dos níveis de excelência de Portugal nos índices de qualidade do Comité Aliado para a Catalogação (AC/135), quer em matéria de rejeições aos pedidos de catalogação de material, quer na qualidade dos Códigos de Organização constantes da Base de Dados de Catalogação Nacional.
+De destacar, ainda, a capacidade de trabalho e extrema qualidade que a Sargento-Ajudante [nome] revelou, e que muito contribuíram para a ascensão e manutenção dos níveis de excelência de Portugal nos índices de qualidade do Comité Aliado para a Catalogação (AC/135), quer em matéria de rejeições aos pedidos de catalogação de material, quer na qualidade dos Códigos de Organização constantes da Base de Dados de Catalogação Nacional.
 
-A capacidade de iniciativa, dedicação e espírito de missão da Sargento-Ajudante Ana Teixeira foram essenciais para abarcar novos desafios e assumir tarefas complementares, como sejam os trabalhos de criação entre os novos Item Name Codes e o Vocabulário Comum para os Contratos Públicos, realizados para o Panel A do AC/135, assim como o excelente trabalho de composição e edição efetuado no guia prático do Sistema OTAN de Catalogação, publicado pelo CNC, em 2019.
+A capacidade de iniciativa, dedicação e espírito de missão da Sargento-Ajudante [nome] foram essenciais para abarcar novos desafios e assumir tarefas complementares, como sejam os trabalhos de criação entre os novos Item Name Codes e o Vocabulário Comum para os Contratos Públicos, realizados para o Panel A do AC/135, assim como o excelente trabalho de composição e edição efetuado no guia prático do Sistema OTAN de Catalogação, publicado pelo CNC, em 2019.
 
 Nestes e noutros tantos projetos em que participou, a militar demonstrou um extraordinário espírito de sacrifício e capacidade de trabalho, que culminaram na excelência da qualidade do trabalho desenvolvido.
 
 Militar leal, muito disciplinada, zelosa, abnegada, de carácter íntegro e com elevado espírito de missão, manifesta-se sempre disponível para participar ativamente na procura de soluções de melhoria da catalogação nacional.
 
-Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pela Sargento-Ajudante Ana Teixeira, que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pela Sargento-Ajudante [nome], que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional, de 4.ª classe, à 129293-F, Sargento-Ajudante, Abastecimento, Ana Sofia Romão Teixeira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional, de 4.ª classe, à [número], Sargento-Ajudante, Abastecimento, [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

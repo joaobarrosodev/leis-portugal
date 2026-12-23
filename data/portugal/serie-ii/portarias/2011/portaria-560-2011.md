@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 PA-OFI:
 
-ASPOFG PA-OFI 137675-G, Marco André Duarte da Costa - BA 11.
+ASPOFG PA-OFI [número], [nome] - BA 11.
 
-ASPOFG PA-OFI 137677-C, Tiago de Oliveira Leite - BA 4.
+ASPOFG PA-OFI [número], [nome] - BA 4.
 
-ASPOFG PA-OFI 137676-E, Tiago Manuel Mendes Rodrigues - CFMTFA.
+ASPOFG PA-OFI [número], [nome] - CFMTFA.
 
-ASPOFG PA-OFI 137679-K, Rui Pedro Duarte Valente Cipriano - GAEMFA.
+ASPOFG PA-OFI [número], [nome] - GAEMFA.
 
 Contam a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-11 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+11 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204699462

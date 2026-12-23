@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,55 +89,55 @@ validation:
 
 # Deliberação n.º 15/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 19 (dezanove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem Médico-Cirúrgica, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 19 (dezanove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem Médico-Cirúrgica, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Maria Lurdes Jesus Francisco Barbosa - 16,60 valores;
+1 - [nome] - 16,60 valores;
 
-2 - Filomena da Conceição Ribeiro Costa - 15,30 valores;
+2 - [nome] - 15,30 valores;
 
-3 - Vanda Cristina Oliveira Janeiro - 15,10 valores;
+3 - [nome] - 15,10 valores;
 
-4 - Sandra Cristina Correia dos Santos - 14,60 valores;
+4 - [nome] - 14,60 valores;
 
-5 - Patricia Joelle Fernande Agnès - 14,20 valores;
+5 - [nome] - 14,20 valores;
 
-6 - Maria Jose Carreiras Marques - 14,10 valores;
+6 - [nome] - 14,10 valores;
 
-7 - Luisa Maria Fernandes Conchinha - 13,85 valores;
+7 - [nome] - 13,85 valores;
 
-8 - Ana Maria Lanita Pires - 13,85 valores;
+8 - [nome] - 13,85 valores;
 
-9 - Sandra Maria Rodrigues de Sousa Costa Gonçalves - 13,50 valores;
+9 - [nome] - 13,50 valores;
 
-10 - Ana Margarida de Arede Nunes - 13,40 valores;
+10 - [nome] - 13,40 valores;
 
-11 - Edite Moura Antunes Dias - 12,15 valores;
+11 - [nome] - 12,15 valores;
 
-12 - Andreia Filipa Marques Frango Oliveira - 11,60 valores;
+12 - [nome] - 11,60 valores;
 
-13 - Tiago Alexandre Pessoa Marcelino - 11,50 valores;
+13 - [nome] - 11,50 valores;
 
-14 - Daniela Guilherme Fernandes - 11,00 valores;
+14 - [nome] - 11,00 valores;
 
-15 - Alexandra Maria Vitorino Silveira - 10,90 valores;
+15 - [nome] - 10,90 valores;
 
-16 - Miguel Alexandre Marchão Leitão - 10,90 valores;
+16 - [nome] - 10,90 valores;
 
-17 - Ana Sofia Lusquiños Silva - 10,75 valores;
+17 - [nome] - 10,75 valores;
 
-18 - Rita Margarida Neves Gomes - 10,70 valores;
+18 - [nome] - 10,70 valores;
 
-19 - Soraia Daniela de Almeida Fernandes - 10,70 valores;
+19 - [nome] - 10,70 valores;
 
-20 - Vera Lucia Candeias Barbosa - 10,60 valores;
+20 - [nome] - 10,60 valores;
 
-21 - Ana Marta da Costa Correia Gomes - 10,40 valores;
+21 - [nome] - 10,40 valores;
 
-22 - Verónica Cristina Vieira Cansado Chaica - 10,30 valores;
+22 - [nome] - 10,30 valores;
 
-23 - Susan da Silva Salgueiro - 9,80 valores;
+23 - [nome] - 9,80 valores;
 
-24 - Filipe Miguel Onofre Ramos - 9,65 valores.
+24 - [nome] - 9,65 valores.
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

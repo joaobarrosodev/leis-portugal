@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais ENGAED.
 
 ALF GRAD em TEN:
 
-TENG ENGAED 129919 A José Alberto Matos Beja Ferreira da Silva GEAFA
+TENG ENGAED [número] A [nome]
 
-TENG ENGAED 129886 A Rui João Santos Ramos DI
+TENG ENGAED [número] A [nome]
 
-TENG ENGAED 129881 L Emanuel Jorge Marques Dias DI
+TENG ENGAED [número] L [nome]
 
-TENG ENGAED 129907 H Luís Filipe de Jesus Fernandes DI
+TENG ENGAED [número] H [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT05.
 

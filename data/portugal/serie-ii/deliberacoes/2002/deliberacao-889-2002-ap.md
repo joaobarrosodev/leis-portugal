@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 889/2002 - AP. - Por deliberação do conselho de administra�
 
 Período de 1 de Abril a 30 de Setembro de 2002:
 
-Celeste Dores Martins Dourado Oliveira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Madalena Umbelina Ramalho Gomes Ferreira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Ester Sampaio de Matos, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Período de 1 de Abril a 30 de Junho de 2002:
 
-Maria da Conceição Sá Carneiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Cristina Gaiozinho Machado Henriques, enfermeira.
+[nome], enfermeira.
 
-Rosa Maria Fernandes Graça Silva Faria, enfermeira graduada.
+[nome], enfermeira graduada.
 
 18 de Março de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

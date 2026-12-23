@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ A antiga Pousada de Santiago do Cacém, datada de 1942, integra um núcleo inici
 
 Deste conjunto, são poucas as que restam actualmente no seu estado original, sendo a Pousada de Santiago do Cacém uma das que se destaca pelo facto de manter, globalmente, a identidade construtiva e a atmosfera interior com que foi planeada.
 
-O edifício, cujo projecto é da autoria de Miguel Jacobetti, é enquadrado por uma mata, jardim e piscina, formando uma aprazível zona de lazer.
+O edifício, cujo projecto é da autoria de [nome], é enquadrado por uma mata, jardim e piscina, formando uma aprazível zona de lazer.
 
 Não se tratando de um exemplar de arquitectura de vanguarda, esta pousada reflecte, de forma quase exemplar, os valores da cultura vigente, em que a arquitectura serviu como veículo ideal para a propagação de uma ideologia. De facto, pode-se inserir este imóvel no movimento da «Casa Portuguesa», que ainda hoje se reflecte activamente no imaginário português.
 

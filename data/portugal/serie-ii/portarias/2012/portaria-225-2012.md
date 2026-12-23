@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Quadro de Oficiais PILAV:
 
 Alferes, os:
 
-ASPOFG PILAV 133772 G, Ricardo André Mendonça da Costa, AFA.
+ASPOFG PILAV [número] G, [nome], AFA.
 
-ASPOFG PILAV 134525 H, Joel Belmiro Azevedo Correia, AFA.
+ASPOFG PILAV [número] H, [nome], AFA.
 
-ASPOFG PILAV 134531 B, João Emanuel Pina Apóstolo, AFA.
+ASPOFG PILAV [número] B, [nome], AFA.
 
-ASPOFG PILAV 134540 A, Pedro Filipe Miranda Cachouchas, AFA.
+ASPOFG PILAV [número] A, [nome], AFA.
 
-ASPOFG PILAV 134545 B, Rodolfo Dionísio Prego Curto, AFA.
+ASPOFG PILAV [número] B, [nome], AFA.
 
-ASPOFG PILAV 134553 C, João Pedro Sá e Melo de Amaral Prata, AFA.
+ASPOFG PILAV [número] C, [nome], AFA.
 
-ASPOFG PILAV 134556 H, Benjamim Alexandre Gelin Fernandes, AFA.
+ASPOFG PILAV [número] H, [nome], AFA.
 
-ASPOFG PILAV 134566 E, Vasco Xavier Pinto da Silva Costa, AFA.
+ASPOFG PILAV [número] E, [nome], AFA.
 
-ASPOFG PILAV 134567 C, Pedro Alexandre de Torres Saraiva e Peixoto Mangas, AFA.
+ASPOFG PILAV [número] C, [nome], AFA.
 
-ASPOFG PILAV 134570 C, Maikel José Soares dos Santos, AFA.
+ASPOFG PILAV [número] C, [nome], AFA.
 
-ASPOFG PILAV 134593 B, Tiago Miguel da Silva Alves, AFA.
+ASPOFG PILAV [número] B, [nome], AFA.
 
-ASPOFG PILAV 134594 L, João Miguel Garcia Teixeira, AFA.
+ASPOFG PILAV [número] L, [nome], AFA.
 
-ASPOFG PILAV 134595 J, Bruno Manuel da Cunha Mota, AFA.
+ASPOFG PILAV [número] J, [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 

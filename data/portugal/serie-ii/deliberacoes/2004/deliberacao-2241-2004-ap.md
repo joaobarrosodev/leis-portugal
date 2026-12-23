@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2241/2004 - AP. - Por deliberação de 14 de Outubro de 2004 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Paulo Jorge Baptista Feio, técnico especialista de informática, nível 2, grau 2 - autorizada a coordenação do Serviço de Informática, com início a 13 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico especialista de informática, nível 2, grau 2 - autorizada a coordenação do Serviço de Informática, com início a 13 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Outubro de 2004. - O Presidente da Comissão Instaladora, Luís Duarte.

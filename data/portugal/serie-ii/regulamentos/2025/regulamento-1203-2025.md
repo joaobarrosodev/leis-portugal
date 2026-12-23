@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:942991733:por
 title: Regulamento n.º 1203/2025
 short_title: null
-summary: Alteração ao Regulamento de Creditação de Formação e Competências da Escola Superior de Saúde Egas Moniz.
+summary: Alteração ao Regulamento de Creditação de Formação e Competências da Escola Superior de Saúde [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Regulamento n.º 1203/2025
 
-Ao abrigo do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, a Escola Superior de Saúde Egas Moniz (ESSEM) torna público a revisão (02) do Regulamento de Creditação de Formação e Competências, publicado no Diário da República, n.º 146, 2.ª série, de 28 de julho de 2023, ([Regulamento n.º 837/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/837-2023-216325994)).
+Ao abrigo do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, a Escola Superior de Saúde [nome] (ESSEM) torna público a revisão (02) do Regulamento de Creditação de Formação e Competências, publicado no Diário da República, n.º 146, 2.ª série, de 28 de julho de 2023, ([Regulamento n.º 837/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/837-2023-216325994)).
 
 Após aprovação pelos órgãos competentes, a Egas Moniz - Cooperativa de Ensino Superior C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
@@ -127,7 +129,7 @@ Preâmbulo
 
 Com base no princípio do reconhecimento mútuo entre os estabelecimentos de ensino superior, nacionais e estrangeiros, do valor da formação realizada e das competências adquiridas, é assegurada a mobilidade dos estudantes através da aplicação do sistema europeu de transferência e acumulação de créditos (ECTS - European Credit Transfer System), particularmente através do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de Fevereiro e do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, bem como do disposto no artigo 13.º da [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto.
 
-Dando cumprimento ao estabelecido no n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual e do disposto na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, na sua redação atual, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar na Escola Superior de Saúde Egas Moniz (ESSEM).
+Dando cumprimento ao estabelecido no n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual e do disposto na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, na sua redação atual, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar na Escola Superior de Saúde [nome] (ESSEM).
 
 ###### Artigo 1.º — Objeto e âmbito
 

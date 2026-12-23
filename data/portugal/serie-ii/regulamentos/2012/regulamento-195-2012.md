@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Raquel Conceição da Silva Pinheiro Leite, Coordenadora Técnica da Secção Administrativa de Apoio aos Órgãos Autárquicos, o subscrevi.
+E eu, [nome], Coordenadora Técnica da Secção Administrativa de Apoio aos Órgãos Autárquicos, o subscrevi.
 
 3 de maio de 2012. - O Presidente da Câmara Municipal, António Lopes Bogalho.
 
@@ -192,7 +194,7 @@ a) Componente de Apoio à Família - para crianças da educação pré-escolar (
 
 b) Boletim de Inscrição 1.º Ciclo de Ensino Básico - para estudantes do 1.º Ciclo do Ensino Básico (anexo B);
 
-c) Boletim de Inscrição Serviço de Refeições - para funcionários do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral ou de outra entidade que preste serviço nos estabelecimentos de ensino nos quais funcione o serviço de refeições (anexo C).
+c) Boletim de Inscrição Serviço de Refeições - para funcionários do Agrupamento de Escolas [nome] ou de outra entidade que preste serviço nos estabelecimentos de ensino nos quais funcione o serviço de refeições (anexo C).
 
 3 - A inscrição no serviço de refeições poderá ser realizada para todos os dias úteis da semana, ou apenas em alguns dos dias.
 
@@ -256,7 +258,7 @@ b) Apresentar reclamação, por escrito dirigida ao Serviço de Educação, sobr
 
 1 - Poderão usufruir dos refeitórios escolares os alunos das escolas básicas do primeiro ciclo e jardins de infância da rede pública.
 
-2 - Para além dos alunos referidos no número anterior, poderão ainda usufruir do serviço de refeições, os funcionários do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral ou de outra entidade que preste serviço nos estabelecimentos de ensino nos quais funcione o serviço.
+2 - Para além dos alunos referidos no número anterior, poderão ainda usufruir do serviço de refeições, os funcionários do Agrupamento de Escolas [nome] ou de outra entidade que preste serviço nos estabelecimentos de ensino nos quais funcione o serviço.
 
 3 - Os refeitórios escolares podem ainda ser utilizados no âmbito de outras atividades devidamente autorizadas pelo Serviço de Educação do Município de Sobral de Monte Agraço.
 
@@ -266,7 +268,7 @@ b) Apresentar reclamação, por escrito dirigida ao Serviço de Educação, sobr
 
 a) Representantes do Serviço de Educação do Município;
 
-b) Representantes do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral;
+b) Representantes do Agrupamento de Escolas [nome];
 
 c) Representantes da Empresa fornecedora do serviço.
 

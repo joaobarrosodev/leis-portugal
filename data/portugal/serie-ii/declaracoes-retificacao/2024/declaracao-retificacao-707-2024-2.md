@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 707/2024/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 7468/2024, publicado no Diário da República, 2.ª série, n.º 132, de 10 de julho 2024, referente à designação de Guilherme António Ribeiro Azambuja para exercer as funções de técnico especialista no meu Gabinete, retifica-se o n.º 1. Onde se lê "técnico superior" deve ler-se "consultor associado".
+Por ter sido publicado com inexatidão o Despacho n.º 7468/2024, publicado no Diário da República, 2.ª série, n.º 132, de 10 de julho 2024, referente à designação de [nome] para exercer as funções de técnico especialista no meu Gabinete, retifica-se o n.º 1. Onde se lê "técnico superior" deve ler-se "consultor associado".
 
 20 de agosto de 2024. - A Secretária de Estado da Administração Pública, Marisa da Luz Bento Garrido Marques Oliveira.
 

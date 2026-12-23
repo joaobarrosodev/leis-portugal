@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 342/2001 (2.ª série):
 
-Rosa Nabais Lopes Fontinhas - convertida a nomeação, em comissão de serviço, em definitiva, nos termos do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), na categoria de auxiliar técnica da carreira de auxiliar técnico de laboratório.
+[nome] - convertida a nomeação, em comissão de serviço, em definitiva, nos termos do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), na categoria de auxiliar técnica da carreira de auxiliar técnico de laboratório.
 
 5 de Novembro de 2001. - A Chefe da Repartição de Pessoal e Expediente, Maria Manuela Azevedo.

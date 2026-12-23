@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 228/2013
 
-O edifício Testa & Amadores foi construído para receber um dos mais antigos estabelecimentos comerciais de Aveiro, fundado em 1922. Ainda que seja evidente a sua filiação, embora anacrónica, no movimento Arte Nova da região, o projeto revela essencialmente o ecletismo característico de muitos projetos do seu arquiteto, Jaime Inácio dos Santos, autor de um conjunto de construções que contribuíram para destacar a cidade no panorama da arquitetura portuguesa pré-modernista.
+O edifício Testa & Amadores foi construído para receber um dos mais antigos estabelecimentos comerciais de Aveiro, fundado em 1922. Ainda que seja evidente a sua filiação, embora anacrónica, no movimento Arte Nova da região, o projeto revela essencialmente o ecletismo característico de muitos projetos do seu arquiteto, [nome], autor de um conjunto de construções que contribuíram para destacar a cidade no panorama da arquitetura portuguesa pré-modernista.
 
 Impondo-se na cidade pela harmoniosa composição arquitetónica, pelas grandes proporções e pelo caráter evocativo dos ambientes burgueses do início do século XX, reforçado pela inscrição Testa & Amadores conservada no frontão da fachada, o prédio de gaveto converteu-se numa referência simbólica de Aveiro. No seu interior mantêm-se alguns elementos originais, como o balcão e a estrutura de acesso à parte administrativa do antigo estabelecimento comercial, ou os estuques com motivos florais e geométricos dos tetos e a porta do hall da entrada, em ferro forjado de desenho curvilíneo, da zona residencial.
 

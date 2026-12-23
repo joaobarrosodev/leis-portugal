@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ A CESPU - Cooperativa de Ensino Superior Politécnico e Universitário, C. R. L.
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento disciplina o concurso especial de acesso e ingresso de estudantes internacionais nos ciclos de estudo de licenciatura do IPSN - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale do Sousa, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10-03, alterado e republicado pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 06-08.
+1 - O presente regulamento disciplina o concurso especial de acesso e ingresso de estudantes internacionais nos ciclos de estudo de licenciatura do IPSN - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10-03, alterado e republicado pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 06-08.
 
 2 - Este regulamento não abrange o ingresso de estudantes internacionais em curso técnico superior profissional e em ciclos de estudo de mestrado, que se realiza de acordo com os respetivos regulamentos.
 

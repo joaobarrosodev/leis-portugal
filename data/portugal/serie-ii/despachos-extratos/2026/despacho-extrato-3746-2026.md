@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1074947689:por
 title: Despacho (extrato) n.º 3746/2026
 short_title: null
-summary: Autoriza a nomeação em regime de substituição da licenciada Cristina Isabel de Jesus Colaço.
+summary: Autoriza a nomeação em regime de substituição da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 3746/2026
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 02.10.2025, foi autorizada a nomeação em regime de substituição, com a licenciada Cristina Isabel de Jesus Colaço, como Dirigente Intermédio de 3 Grau, do Departamento de Gestão Financeira, do Instituto Politécnico de Lisboa, pelo período de 90 dias, com períodos sucessivos, ou enquanto o Procedimento Concursal decorrer, com efeitos a partir de 01.11.2025, ao abrigo do disposto no n.º 9 do artigo 21.º conjugado com o artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os68/2013 de 29 de agosto, e 128/2015 de 3 de setembro.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 02.10.2025, foi autorizada a nomeação em regime de substituição, com a licenciada [nome], como Dirigente Intermédio de 3 Grau, do Departamento de Gestão Financeira, do Instituto Politécnico de Lisboa, pelo período de 90 dias, com períodos sucessivos, ou enquanto o Procedimento Concursal decorrer, com efeitos a partir de 01.11.2025, ao abrigo do disposto no n.º 9 do artigo 21.º conjugado com o artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os68/2013 de 29 de agosto, e 128/2015 de 3 de setembro.
 
 13.03.2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,18 +99,18 @@ validation:
 
 Conforme Deliberação 26/2018, de 23 do corrente, do Conselho dos Julgados de Paz; visto o disposto nos artigos 25.º n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, o Conselho dos Julgados de Paz, procedeu às seguintes nomeações:
 
-Dr.ª Sofia Ferreira Lopes de Campos Coelho, Juíza de Paz do Julgado de Paz de Sintra, transferida, conforme requereu, para o Julgado de Paz de Lisboa;
+Dr.ª [nome], Juíza de Paz do Julgado de Paz de Sintra, transferida, conforme requereu, para o Julgado de Paz de Lisboa;
 
-Dr.ª Luísa Maria Almeida Soares, Juíza de Paz do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal, transferida, conforme requereu, para o Julgado de Paz de Sintra;
+Dr.ª [nome], Juíza de Paz do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal, transferida, conforme requereu, para o Julgado de Paz de Sintra;
 
-Dr.ª Joana Rita Oliveira Sampaio, nomeada, conforme requereu, Juíza de Paz do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal;
+Dr.ª [nome], nomeada, conforme requereu, Juíza de Paz do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal;
 
-Dr. Carlos Manuel Encarnação Ferreira, nomeado, conforme anuiu, Juiz de Paz auxiliar, do Julgado de Paz do Seixal, durante três meses.
+Dr. [nome], nomeado, conforme anuiu, Juiz de Paz auxiliar, do Julgado de Paz do Seixal, durante três meses.
 
 Posses nas datas a combinar pelo Conselho com os empossandos.
 
 Publique-se na 2.ª série do Diário da República.
 
-24 de maio de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+24 de maio de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311374663

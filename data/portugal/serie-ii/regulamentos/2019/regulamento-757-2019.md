@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -395,7 +397,7 @@ Divisão de Desenvolvimento Económico (DDE).
 
 1 - O Gabinete de Apoio ao Presidente (GAP), é a estrutura de apoio direto ao Presidente da Câmara Municipal, competindo-lhe prestar assessoria política, técnica e administrativa, nos termos e com o âmbito por ele definidos, tendo como missão a articulação dos diferentes serviços municipais, de forma a garantir a execução estratégica municipal e contribuir para a prestação de um serviço de qualidade aos munícipes e trabalhadores.
 
-2 - Fica ainda na competência do Gabinete de Apoio ao Presidente (GAP) o acompanhamento do funcionamento e gestão do Centro de Investigação Professor Doutor Joaquim Veríssimo Serrão (CIVJVS), nos termos definidos pelo Presidente da Câmara.
+2 - Fica ainda na competência do Gabinete de Apoio ao Presidente (GAP) o acompanhamento do funcionamento e gestão do Centro de Investigação Professor Doutor [nome] (CIVJVS), nos termos definidos pelo Presidente da Câmara.
 
 ###### Artigo 19.º — Gabinete de Apoio à Vereação (GAV)
 
@@ -1023,7 +1025,7 @@ A organização e execução dos planos de formação inicial, contínua, técni
 
 2 - Promover o bem-estar físico, social e psicológico, bem como a qualificação e valorização do capital humano, de forma integrada.
 
-2.1 - Para a prossecução desta competência é criado o Núcleo de Felicidade e Bem-Estar no Trabalho, o qual assumirá as seguintes competências:
+2.1 - Para a prossecução desta competência é criado o Núcleo de [nome] no Trabalho, o qual assumirá as seguintes competências:
 
 a) Implementar projetos de responsabilidade social interna e respeito pela diversidade e equidade;
 

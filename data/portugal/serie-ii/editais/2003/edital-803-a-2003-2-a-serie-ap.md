@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Edital n.º 803-A/2003 (2.ª série) - AP
 
-Edital n.º 803-A/2003 (2.ª série) - AP. - Alberto Afonso Souto de Miranda, presidente da Câmara Municipal de Aveiro, dando cumprimento ao que determinam os n.os 2 e 3 do artigo 3.º do [Decreto-Lei n.º 314/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2000-599113), de 2 de Dezembro, faz público que se encontra aberta a discussão pública, a partir do 15.º dia a contar da data da presente publicação e pelo período de 30 dias, o Plano de Urbanização para o Programa Polis de Aveiro, o qual se encontra exposto no edifício dos Paços do Concelho, sito na Praça da República, no edifício sede da Junta de Freguesia da Glória, sito na Rua do Dr. Mário Sacramento, e no edifício sede da Junta de Freguesia de Vera Cruz, sito no Edifício 15, Avenida do Dr. Lourenço Peixinho.
+Edital n.º 803-A/2003 (2.ª série) - AP. - Alberto Afonso Souto de Miranda, presidente da Câmara Municipal de Aveiro, dando cumprimento ao que determinam os n.os 2 e 3 do artigo 3.º do [Decreto-Lei n.º 314/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2000-599113), de 2 de Dezembro, faz público que se encontra aberta a discussão pública, a partir do 15.º dia a contar da data da presente publicação e pelo período de 30 dias, o Plano de Urbanização para o Programa [nome], o qual se encontra exposto no edifício dos Paços do Concelho, sito na Praça da República, no edifício sede da Junta de Freguesia da Glória, sito na Rua do Dr. Mário Sacramento, e no edifício sede da Junta de Freguesia de Vera Cruz, sito no Edifício 15, Avenida do Dr. Lourenço Peixinho.
 
 21 de Outubro de 2003. - O Presidente da Câmara, Alberto Souto de Miranda.

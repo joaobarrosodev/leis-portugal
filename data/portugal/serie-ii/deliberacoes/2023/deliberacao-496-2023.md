@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T14:04:27Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -230,67 +233,67 @@ d) Uma equipa de resposta a incidentes, constituída por trabalhadores afetos ao
 
 6 - Ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, manter expressamente as comissões de serviços, nos cargos respetivos, os seguintes dirigentes, designados pelo [Despacho n.º 9304/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9304-2019-125337799), de 1 de outubro de 2019, publicado no Diário da República, 2.ª série, n.º 198, de 15 de outubro de 2019:
 
-a) Maria de Lourdes Gomes Ribeiro Curto, diretora do Departamento de Gestão e de Recursos Humanos;
+a) [nome], diretora do Departamento de Gestão e de Recursos Humanos;
 
-b) Maria Teresa Tavares de Campos, diretora do Departamento de Planeamento e Coordenação Orçamental;
+b) [nome], diretora do Departamento de Planeamento e Coordenação Orçamental;
 
-c) Nuno Fernando de Vasconcelos Figueiredo Tavares, diretor do Departamento do Orçamento da Ciência, Tecnologia e Ensino Superior.
+c) [nome], diretor do Departamento do Orçamento da Ciência, Tecnologia e Ensino Superior.
 
 7 - Manter expressamente o exercício de funções, em regime de substituição, nos cargos respetivos, os seguintes dirigentes:
 
-a) Ana Cláudia Gomes Lopes dos Santos, coordenadora do Núcleo de Gestão de Pessoas;
+a) [nome], coordenadora do Núcleo de Gestão de Pessoas;
 
-b) Célia Maria Anjos de Matos, diretora do Departamento de Administração Geral;
+b) [nome], diretora do Departamento de Administração Geral;
 
-c) Fernanda Maria Esteves Lopes Correia, coordenadora do Núcleo Jurídico e de Apoio aos Estabelecimentos de Ensino;
+c) [nome], coordenadora do Núcleo Jurídico e de Apoio aos Estabelecimentos de Ensino;
 
-d) João Ricardo de Brás Sereno, coordenador do Núcleo de Gestão de Operações em Fundos Europeus;
+d) [nome], coordenador do Núcleo de Gestão de Operações em Fundos Europeus;
 
-e) Maria Alcina Simões Cardoso, diretora do Departamento da Rede Escolar e Projetos
+e) [nome], diretora do Departamento da Rede Escolar e Projetos
 
-f) Maria de Fátima Teixeira Santos Belo, coordenadora do Núcleo de Gestão e Avaliação Orçamental;
+f) [nome], coordenadora do Núcleo de Gestão e Avaliação Orçamental;
 
-g) Marta Luísa Cardoso Bernardino Batista, coordenadora do Núcleo de Coordenação Orçamental da Ciência, Tecnologia e Ensino Superior;
+g) [nome], coordenadora do Núcleo de Coordenação Orçamental da Ciência, Tecnologia e Ensino Superior;
 
-h) Rita Maria Lopes de Sousa e Sereno, coordenadora do Núcleo de Projetos e Qualidade;
+h) [nome], coordenadora do Núcleo de Projetos e Qualidade;
 
-i) Sara Alexandra Vasco da Costa Pereira, coordenadora do Núcleo de Gestão Financeira dos Estabelecimentos de Ensino;
+i) [nome], coordenadora do Núcleo de Gestão Financeira dos Estabelecimentos de Ensino;
 
-j) Sílvia Cristina Gaudêncio Rei, coordenadora do Núcleo de Auditoria e Controlo Interno;
+j) [nome], coordenadora do Núcleo de Auditoria e Controlo Interno;
 
-k) Susana Rita Caria Gerald Queiroz da Fonseca Costa, Coordenadora do Núcleo de Contratação Pública.
+k) [nome], Coordenadora do Núcleo de Contratação Pública.
 
 8 - Designar, em regime de substituição:
 
-a) António Joaquim Salgado dos Santos Costa Ferreira, diretor do Departamento de Sistemas de Informação;
+a) [nome], diretor do Departamento de Sistemas de Informação;
 
-b) António Manuel Pacheco David, diretor do Departamento de Gestão de Infraestruturas Tecnológicas;
+b) [nome], diretor do Departamento de Gestão de Infraestruturas Tecnológicas;
 
-c) João Manuel de Jesus Leigo, coordenador do Núcleo de Sistemas e Desenvolvimento Tecnológico das Escolas;
+c) [nome], coordenador do Núcleo de Sistemas e Desenvolvimento Tecnológico das Escolas;
 
-d) Miguel Nuno da Silva Diniz, coordenador do Núcleo de Administração e Monitorização de Sistemas e Tecnologias;
+d) [nome], coordenador do Núcleo de Administração e Monitorização de Sistemas e Tecnologias;
 
-e) Ana Paula Marreiros Baptista Jacinto Ferreira, coordenadora do Núcleo de Acreditação e Suporte de Sistemas de Informação.
+e) [nome], coordenadora do Núcleo de Acreditação e Suporte de Sistemas de Informação.
 
 9 - Designar, em regime de substituição:
 
-a) Maria Júlia Fernandes Balagões como chefe da equipa multidisciplinar Unidade de Projetos e Coordenação Orçamental, equiparado, para efeitos remuneratórios, a cargo de direção intermédia de 2.º grau;
+a) [nome] como chefe da equipa multidisciplinar Unidade de Projetos e Coordenação Orçamental, equiparado, para efeitos remuneratórios, a cargo de direção intermédia de 2.º grau;
 
-b) Otília Maria Gomes Caetano como chefe da equipa multidisciplinar Unidade de Serviços Financeiros e Património, equiparado, para efeitos remuneratórios, a cargo de direção intermédia de 2.º grau.
+b) [nome] como chefe da equipa multidisciplinar Unidade de Serviços Financeiros e Património, equiparado, para efeitos remuneratórios, a cargo de direção intermédia de 2.º grau.
 
 10 - Designar, em regime de substituição, até 31 de janeiro de 2023:
 
-a) Ana Paula Marreiros Baptista Jacinto Ferreira, diretora do Departamento de Gestão de Infraestruturas Tecnológicas;
+a) [nome], diretora do Departamento de Gestão de Infraestruturas Tecnológicas;
 
-b) Fernando Carlos Marques Brandão, coordenador do Núcleo de Acreditação e Suporte de Sistemas de Informação.
+b) [nome], coordenador do Núcleo de Acreditação e Suporte de Sistemas de Informação.
 
 11 - Designar, nos termos do n.º 5:
 
-a) António Manuel Pacheco David, diretor do Departamento de Gestão de Infraestruturas Tecnológicas, como responsável de segurança da área governativa da educação;
+a) [nome], diretor do Departamento de Gestão de Infraestruturas Tecnológicas, como responsável de segurança da área governativa da educação;
 
 b) O núcleo de suporte operacional (NSO), a operar no IGeFE, como ponto de contacto permanente da área governativa da educação;
 
-c) Miguel Nuno da Silva Diniz, coordenador do Núcleo de Administração e Monitorização das Infraestruturas Tecnológicas, como ponto de contacto alternativo da área governativa da educação.
+c) [nome], coordenador do Núcleo de Administração e Monitorização das Infraestruturas Tecnológicas, como ponto de contacto alternativo da área governativa da educação.
 
 12 - Delegar nas chefes de equipa ora designadas, relativamente a trabalhadores que integrem as respetivas equipas, a competência para validar a assiduidade, justificar e injustificar faltas e autorizar o gozo de férias, bem como a competência para os atos da competência do superior hierárquico, no âmbito do SIADAP-3.
 
@@ -336,96 +339,6 @@ b) O disposto no n.º 6, na alínea e) do n.º 7, nas alíneas a), c) e d) do n.
 
 ## ANEXO III — Notas Curriculares
 
-(a que se refere o n.º 13)
-
-Ana Paula Marreiros Baptista Jacinto Ferreira
-
-Formação académica e profissional: Pós-graduação (Estudos Avançados 3.º ciclo) em Políticas Públicas, ISCTE/IUL; Mestrado em Administração Escolar - ramo Direção e Gestão Escolar, ISCTE/IUL; Licenciatura em Ensino de Informática, Universidade do Algarve.
-
-"FORGEP - Programa de Formação em Gestão Pública", INA; Formadora na área C15 - Tecnologias Educativas (Informática/Aplicação da Informática) atribuída pelo Conselho Científico-Pedagógico da Formação Contínua de Professores; Formadora Certificada CAP/CCP pelo IEFP.
-
-Experiência profissional: Entre setembro de 1996 e agosto de 2003 e entre setembro de 2011 e agosto de 2012, exerceu funções de docência no ensino secundário, no grupo de Informática, tendo exercido vários cargos: coordenadora de grupo, membro do conselho pedagógico, diretora de turma, orientadora de estágio, diretora de instalações informáticas, responsável ENES, responsável pelo programa Internet nas Escolas, assessora de informática no conselho executivo da Escola e no Centro de Formação de Associação de Escolas, onde também foi formadora em várias ações de formação.
-
-Entre setembro de 2004 e agosto de 2011 exerceu funções técnico-pedagógicas como docente requisitada na Direção Regional de Educação do Algarve (DREALG), nas áreas de recursos humanos e informática; e entre setembro de 2008 e agosto de 2011, exerceu funções como chefe da Equipa Multidisciplinar de Desenvolvimento Tecnológico Educativo (EMDTE), no âmbito do qual foi responsável pelos Serviços de Informática e coordenadora regional do Plano Tecnológico de Educação (PTE) na região do Algarve.
-
-Desde setembro de 2011 exerceu funções técnico-pedagógicas como docente requisitada no Gabinete de Estatísticas e Planeamento da Educação (GEPE) e na Direção Geral de Estatísticas da Educação e Ciência (DGEEC), organismo que lhe sucedeu.
-
-Entre novembro de 2011 e janeiro de 2014, foi coordenadora do projeto CATE PTE. Desde 2011 é responsável pelo Sistema Integrado de Informação e Gestão da Oferta Educativa e Formativa (SIGO) e pelos instrumentos tecnológicos Caderneta Individual de Competências e pelo Passaporte Qualifica que lhe sucedeu, bem como pelos portais, Qualifica e portal da Oferta Formativa.
-
-Entre janeiro de 2015 e dezembro de 2018, desempenhou as funções de chefe de Equipa de Desenvolvimento do Sistema de Informação e Gestão da Oferta (ESIGO). Entre janeiro de 2019 e janeiro de 2022 foi chefe de Divisão de Articulação Interinstitucional para a Gestão da Oferta Educativa e Formativa (DAIGO). Desde 1 de fevereiro de 2022 foi designada em regime de substituição diretora de serviços da Direção de Serviços de Tecnologias e Sistemas de Informação (DSTSI).
-
-Em 2017 foi designada como membro do Conselho de Acompanhamento de Certificação de Entidades Formadoras da DGERT, e em setembro de 2018 foi designada como representante efetiva, pelo Ministério da Educação, no Europass Advisory Group da Comissão Europeia.
-
-Outras atividades: Participa ainda como membro em várias associações de cariz profissional, social e cultural.
-
-António Joaquim Salgado dos Santos Costa Ferreira
-
-Formação académica e profissional: Doutorando em Administração Pública no Instituto de Ciências Sociais e Políticas da Universidade de Lisboa. Mestrado em Administração Pública, especialização em Administração da Educação pelo Instituto de Ciências Sociais e Políticas da Universidade de Lisboa. Pós-graduação em Sistemas de Informação pelo Instituto Superior Técnico da Universidade Técnica de Lisboa. Frequência da Licenciatura em Engenharia Informática no Instituto Superior de Informática e Gestão. Licenciatura em Geologia Aplicada e do Ambiente pela Faculdade de Ciências da Universidade Clássica de Lisboa.
-
-Curso CADAP - Curso de Alta Direção em Administração Pública, no Instituto Nacional de Administração Pública, I. P. Curso FORGEP - Programa de Formação em Gestão Pública, no Instituto Nacional de Administração Pública, I. P. Diploma de Especialização em Auditorias a Processos e Sistemas de Informação, no Instituto Nacional de Administração Pública, I. P./Link Consulting. Formador certificado pelo Instituto do Emprego e Formação Profissional (Certificado n.º EDF 485149/2008 DL).
-
-Participação em numerosas ações de formação profissional, cursos, seminários, conferências, quer nas áreas de infraestruturas, comunicação, segurança, planeamento, estratégia e implementação de sistemas de informação, quer nas áreas de desenvolvimento aplicacional.
-
-Experiência profissional: Desde 2015: Diretor de Departamento do DSTI - Departamento de Sistemas e Tecnologias de Informação, no IGeFE, I. P. - Instituto de Gestão Financeira da Educação, I. P. De 2012 a 2015: Diretor de Serviços da DSSTI - Direção de Serviços de Sistemas e Tecnologias de Informação, na DGPGF - Direção Geral de Planeamento e Gestão Financeira. De 2004 a 2012. Diretor de Serviços da DSSI - Direção de Serviços de Sistemas de Informação do GGF - Gabinete de Gestão Financeira. De 1997 a 2004: Chefe de Divisão da DAI - Divisão de Apoio Informático no GEF - Gabinete de Gestão Financeira. De 1991 a 1997: Professor do Quadro de Nomeação Definitiva do Ensino Secundário, requisitado em funções técnico-pedagógicas no GGF - Gabinete de Gestão Financeira, responsável pelo setor de informática.
-
-Participação em grupos de trabalho e comissões, nomeadamente: Grupo de trabalho "Interoperabilidade" da Rede Interministerial TIC, Equipa de Plano Tecnológico da Educação "PTE Internet", Grupo de trabalho, para a Integração da Informação do Sistema Educativo do ME por Despacho Interno do Ministro da Educação (16/ME/2001), Interlocutor do GGF para o INFOCID,"A loja virtual do cidadão" - Portal do Cidadão, entre outros.
-
-Orientador de Estágio de ingresso na carreira de Técnico Superior de Informática e de ingresso na carreira de Operador de Sistemas de 2.ª classe do quadro único do Ministério da Educação; Participação em procedimentos concursais como Presidente e/ou Vogal efetivo, quer para lugares de Direção intermédia 1.º e 2.º grau, quer em procedimentos aquisitivos de contratação pública.
-
-Outras atividades: No âmbito da Geologia/Geotecnia e Informática, colaborou e realizou diversos estudos na empresa PROFABRIL, salientando-se: Cadernos de encargos e programas de prospeção geotécnica para diversos projetos rodoviários e ferroviários; estudos geológicos e geotécnicos para apoio aos projetos base e posteriores projetos de execução rodoviários e ferroviários.
-
-Serviço Militar cumprido na Escola Prática de Artilharia em Vendas Novas de 14.03.1983 a 13.08.1984, Público Louvor - Ordem de Serviço n.º 148/84.
-
-António Manuel Pacheco David
-
-Formação académica e profissional: Pós-Graduação - Gestão Estratégica e Operacional da Proteção de Dados - ISEC Lisboa (2019-20); Mestrado em Gestão de Sistemas de informação - ISEG, Universidade de Lisboa (2015-17); Frequência do 1º ano do Mestrado em SIGMTO - IGOT, Universidade de Lisboa (2010-11); Licenciatura em Geografia na variante de S.I.G. - FLUL, Universidade de Lisboa (2003-09).
-
-"Curso de Especialização em FORGEP - Formação em Gestão Pública e Liderança"; "Transformação Digital": "Gestão de Equipas de Trabalho"; "Gestão e Avaliação de Projetos"; "Formação Pedagógica de Formadores": "ISO 27001 e 27002". "Cibersegurança", "Azure", "IOT", "AI", "Oracle", "Orchestrator", entre outras formações relacionados com Sistemas e Tecnologias.
-
-Experiência profissional: Desde 01 de fevereiro 2019 até 31 janeiro 2023 - Chefe da Divisão de Administração de Sistemas. Na Secretaria Geral do Ministério da Economia. Integra 3 Núcleos: Suporte e 1.ª Linha, Infraestruturas e Bases de Dados e Sistemas e Microinformática; Desde 12 outubro 2020 até ao presente - Professor Assistente e Coordenador. Na Escola Superior de Tecnologia e Gestão, do Instituto Piaget de Almada. Desde 01 dezembro 2013 até 30 novembro 2018 - Chefe de Equipa Multidisciplinar. No Instituto de Informática I. P.; Desde 01 abril de 2013 (em acumulação com Chefe Equipa Multidisciplinar) até 31 janeiro 2019 - Chefe da Equipa de Administração de Sistemas Distribuídos. No Instituto de Informática I. P.; De 06 de setembro de 2010 até 30 março 2013 - Administrador de Sistemas na Área de Sistemas Distribuídos e Comunicações. No Instituto de Informática I. P.; De dezembro de 2002 até 5 setembro de 2010 - Técnico de Informática (em acumulação com Assistente Técnico). Na Escola Secundária de S. J. da Talha. Membro da equipa T.I.C. e P.T.E. Representante do Pessoal Não Docente no Conselho Geral; De fevereiro 1992 até julho 2002 - Militar, na classe de Oficiais, na Força Aérea Portuguesa. Com 2 Louvores.
-
-Fernando Carlos Marques Brandão
-
-Formação académica e profissional: Mestrado em Educação e Comunicação Multimédia, pelo Instituto Politécnico de Santarém (2010). Curso de Habilitação Pedagógica Complementar pela Universidade Católica Portuguesa (1999). Licenciatura em Teologia pela Universidade Católica Portuguesa (1995). Formador certificado pelo Conselho Científico-Pedagógico de Formação Contínua na área de domínio C15 - Tecnologias Educativas.
-
-Experiência profissional: Chefe de Divisão de Articulação Interinstitucional para a Gestão da Oferta Educativa e Formativa na Direção-Geral de Estatísticas da Educação e Ciência. Desde 2018 colabora na DGEEC inicialmente na Divisão de Sistemas de Informação da Educação e posteriormente na Equipa para a Convergência dos Sistemas de Informação de Dados Administrativos das Escolas. Professor (1995-2018) do Quadro de Zona Pedagógica, do grupo 550 - Informática.
-
-Outras atividades: Como docente desempenhou cargos de representante de grupo disciplinar, diretor de turma, diretor de instalações, subcoordenador, assessor dos órgãos de gestão e responsável pelo desenvolvimento e implementação de diversos projetos escolares nomeadamente de cariz tecnológico. Vice-presidente da IPSS Centro Paroquial e Social de Sanfins (2005 -2012). Vice-presidente da Associação de Apoio Social de Sanfins (1999-2001). Fundador e diretor da Escola de Música de Sanfins (1997-2000).
-
-João Manuel de Jesus Leigo
-
-Formação académica e profissional: Curso de Licenciatura em Engenharia Informática e das Tecnologias da Informação no Instituto Politécnico de Castelo Branco - Escola Superior de Tecnologia, Castelo Branco (2003). Curso de Bacharelato em Engenharia das Tecnologias da Informação no Instituto Politécnico de Castelo Branco - Escola Superior de Tecnologia, Castelo Branco (2001).
-
-Profissionalização em Serviço, pela Escola Superior de Educação de Setúbal (2009).
-
-Formador certificado pelo Conselho Científico-Pedagógico de Formação Continua, na área de domínio C15 Tecnologias Educativas (Informática), com aplicação a Educadores de Infância e Professores dos Ensinos Básico e Secundário.
-
-Experiência profissional: Nomeação no cargo de Chefe de Divisão na Divisão de Suporte, Infraestruturas e Tecnologias Escolares (DSITE) na DGEEC, em regime de comissão de serviço desde 22 de outubro de 2021. Nomeação, em regime de substituição, no cargo de Chefe de Divisão desde setembro de 2020 na Divisão de Suporte, Infraestruturas e Tecnologias Escolares (DSITE) na DGEEC.
-
-Professor em mobilidade estatutária desde setembro de 2016 a agosto de 2020 na Direção-Geral de Estatísticas da Educação e Ciência, tendo desempenhado funções na preparação, desenvolvimento, implementação e monitorização de projetos relacionados com as Tecnologias de Informação e Comunicação: Cloud@Escolar - Preparação, organização, seleção e ordenação das escolas para as fases do projeto, que incide em mais de 1500 servidores físicos e 7140 postos de trabalho; Membro do grupo de trabalho "CloudAP" que reporta ao Conselho para as Tecnologias de Informação e Comunicação da Administração Pública (CTIC); Desenvolvimento de plataformas (Plano PTE - Suporte à gestão dos equipamentos passivos das escolas; NSO - Suporte à gestão do projeto LAN e de pessoal; Plataforma desenvolvida para o evento SkillSummit 2018 que decorreu no Porto; Plataforma de Monitorização TIC nas Escolas; Plataforma de registo de propostas para o Orçamento Participativo das Escolas; JNE - inscrição nos exames nacionais e de escola no ano escolar 2019/2020; Micro-site DGEEC - Estatística, para integração no site oficial da DGEEC; Fórum Tic@escolas; Plataformas de Ticketing); Criação de servidores de partilha de informação entre equipas; Criação de servidores para alojar CMS e LMS dos Agrupamentos de Escolas e Escolas não Agrupadas; Gestor de projeto Escol@Segura - Videovigilância e intrusão nas escolas públicas com 2.º e 3.º ciclos do ensino básico e secundário; suporte técnico - plataforma MISI do Ministério da Educação; participação em Concursos Públicos como Presidente/elemento do júri.
-
-Professor do grupo 550 - Informática desde o ano letivo de 2004/2005 e formador certificado pelo Conselho Científico-Pedagógico de Formação Continua, na área de domínio C15 Tecnologias Educativas (Informática), com aplicação a Educadores de Infância e Professores dos Ensinos Básico e Secundário desde 2011.
-
-Outras atividades: Como docente exerceu diversos cargos em escolas básicas e secundárias, a par da atividade letiva: membro da equipa PTE; diretor de instalações; assessor de direção executiva, diretor de turma, coordenador TIC, dinamizador CRTIC, coordenador de diversos projetos curriculares e de complemento curricular.
-
-Miguel Nuno da Silva Diniz
-
-Formação académica e profissional: Licenciatura em Informática, pelo IPA; Gestão Pública, pelo ISCTE-IUL; Gestão de Projetos Informáticos, pelo IST-UL; Aptidão Pedagógica-Profissional de Formador (CAP/CCP), pelo IEFP.
-
-Curso FORGEP - Programa de Formação em Gestão Pública, pelo ISCTE.
-
-Network Infrastructure, Active Directory Services, Support Skilss, Windows Server (n versions); Implementing and Managing Administration and Troubleshooting Exchange Server (n versions); System Center Configuration Manager; Managing and Supporting a Windows Server Public Key Infrastructure; Cisco Unified Computing System-UCS; Segurança da Informação; Segmentação de Redes; Virtualização de Servidores; MS Project (Project Management); Gestão, Optimização, Performance e Segurança WAN (Packeteer nível I e II); Administração Sistemas Linux; Segurança Informática - Organização e Planeamento; Segurança Informática - Metodologias e Soluções Técnicas; Administração de Redes Locais; Otimização da Performance de Computadores; Outras Formações e Frequências de Workshops, Seminários e Conferências Tecnológicas.
-
-Experiência profissional: Chefe de Equipa de Projetos e Serviços Partilhados da Educação, desde 2022; Especialista Informático (carreira/quadro), desde 2010; Técnico Informático (carreira/quadro), de 1998 a 2009; Formador TIC, 1994-1996; 2002-2006; Na informática (e tecnologias) da educação, como analista informático, desde 1991.
-
-Responsável pela análise, planeamento, gestão e administração de sistemas e redes RICOME (Rede de Informação e Comunicação do Ministério da Educação) e RAE (Rede Alargada da Educação); Coordenação e Gestão de Projetos RICOME e RAE (inc. PTE: Plano Tecnológico da Educação); Formação de utilizadores RICOME; Gestão de Contratos RAE; Responsável e corresponsável pela definição e implementação da evolução tecnológica e de várias estratégias e políticas técnico tecnológicas, estruturas e sistemas/serviços partilhados na educação.
-
-Entidades: 2022: Chefia de Equipa, na DGEEC (Direção-Geral de Estatísticas da Educação e Ciência); 1994-2022: Várias responsabilidades e funções informáticas (inc. gestão), no: GEP (Gabinete de Estudos e Planeamento); DEPGEF (Departamento de Programação e Gestão Financeira); DAPP (Departamento de Avaliação, Prospetiva e Planeamento); GIASE (Gabinete de Informação e Avaliação do Sistema Educativo); GEPE (Gabinete de Estatística e Planeamento da Educação) e DGEEC (Direção-Geral de Estatísticas da Educação e Ciência) - todos organismos, com responsabilidade, desde cerca de 1994, na coordenação das matérias relacionadas com a adoção e utilização de Tecnologias de Informação e Comunicação e pelo fornecimento serviços partilhados às entidades da área governativa da Educação e às escolas. Ainda, como responsáveis pelos projetos do PTE e representantes do Ministério da Educação e Ciência no Grupo de Projeto para as Tecnologias de Informação e Comunicação (GPTIC) e na Agenda Portugal Digital; 2002-2006: Responsabilidade na área IT no PRODEP (Programa de Desenvolvimento Educativo para Portugal), programa que geria os fundos do QCA para a Educação; 2002-2006: Formador nas áreas TIC, no Ministério das Finanças (Secretaria-Geral); 1994-1996: Formador nas áreas TIC, no Ministério da Educação (âmbito RICOME: Rede de Informação e Comunicação do Ministério da Educação); 1991-1994: Diversas funções na (Microinformática) Estatística, no GEP (Gabinete de Estudos e Planeamento).
-
-Redes e Sistemas/Serviços de: Comunicação de dados; Correio Eletrónico; Voz sobre IP; Serviço de Diretório; Serviço de Partilha; Segurança; Virtualização (servidores e ambientes cliente); Serviço de Domínios; Certificados; Alojamentos (servidores e serviços); Serviços de Informação da Internet; Gestão de IPs Públicos, Armazenamento de Dados; Gestão de Centro de Processamento de Dados; Outros Equipamentos e Estruturas; Outras Aplicações e Subsistemas.
-
-Desenvolver programas de modernização dos processos de funcionamento e da organização do ME, prosseguindo, em permanência, objetivos de racionalização administrativa, eficiência de gestão e eficácia e qualidade quanto aos resultados a atingir; Assegurar a adoção dos melhores processos de funcionamento e respetivos sistemas e tecnologias de informação para o desempenho eficiente e eficaz da missão e competências da DGEEC, nomeadamente enquanto responsável pela rede do ME (RAE); Promover a elaboração de programas e projetos integrados.
-
-Outras atividades: Participação como membro em várias comissões paritárias, desde 2013; Participação em vários grupos de trabalho.
+[…]
 
 316416046

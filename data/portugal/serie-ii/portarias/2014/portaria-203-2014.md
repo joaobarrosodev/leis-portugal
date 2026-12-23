@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 A região de Aveiro destaca-se pelo conjunto de imóveis Arte Nova do início do século XX, constituindo a denominada Vila Africana um dos seus mais significativos exemplos, e um autêntico repositório das características ecléticas que este estilo assumiu em Ílhavo.
 
-Erguida entre 1907 e 1908, com projeto do pintor e decorador aveirense José de Pinho, destaca-se pela sua arquitetura de caráter erudito, cujo traçado equilibrado suporta uma diversidade de jogos volumétricos, pela exuberância decorativa da fachada principal e pelo notável conjunto de cantarias trabalhadas que exibe, a par dos emblemáticos azulejos policromos de temática variada.
+Erguida entre 1907 e 1908, com projeto do pintor e decorador aveirense [nome], destaca-se pela sua arquitetura de caráter erudito, cujo traçado equilibrado suporta uma diversidade de jogos volumétricos, pela exuberância decorativa da fachada principal e pelo notável conjunto de cantarias trabalhadas que exibe, a par dos emblemáticos azulejos policromos de temática variada.
 
 Da propriedade fazem ainda parte o jardim e o muro envolvente, cujas cantarias e grades Arte Nova conferem grande unidade ao conjunto arquitetónico.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -355,17 +357,17 @@ Funchal, 13 de novembro de 2014.
 
 Pelo Empregador Público:
 
-João Cunha e Silva; Vice-presidente do Governo Regional da Madeira, responsável pela área da Administração Pública
+[nome]; Vice-presidente do Governo Regional da Madeira, responsável pela área da Administração Pública
 
 José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, responsável pela área das Finanças
 
-Luís Miguel Moura de Sousa, na qualidade de mandatário e Presidente da Junta de Freguesia da Sé.
+[nome], na qualidade de mandatário e Presidente da Junta de Freguesia da Sé.
 
 Pela Associação Sindical:
 
-António João Mendonça Monteiro, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 
-Maritza Moreira Abreu Pereira, na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
+[nome], na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 
 Depositado em 06 de janeiro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 1/2015, a fls. 33, do Livro n.º 1.
 

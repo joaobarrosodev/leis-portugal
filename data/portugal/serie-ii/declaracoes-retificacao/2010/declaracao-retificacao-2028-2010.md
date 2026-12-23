@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Em seguimento do nosso aviso n.º 17438/2010, publicado no Diário da República
 
 Candidato aprovados:
 
-César Francisco Pereira Pires - 16,82 valores;
+[nome] - 16,82 valores;
 
-Luís Filipe Alves Teixeira - 15,13 valores;
+[nome] - 15,13 valores;
 
-David António Rodrigues Pulquério - 14,60 valores;
+[nome] - 14,60 valores;
 
-Miguel Raposo Cabido Pontes - 13,34 valores.
+[nome] - 13,34 valores.
 
 20 de Setembro de 2010. - O Presidente do Conselho de Administração, Francisco Cota Rodrigues.
 

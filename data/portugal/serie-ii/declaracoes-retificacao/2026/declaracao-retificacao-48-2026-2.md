@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,19 +113,19 @@ deve ler-se:
 
 No n.º 2 onde se lê:
 
-«Ref.ª A - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Setúbal, sito na rua Professor Borges de Macedo, n.º 2, Manteigadas 2910-001 Setúbal, 1 (um) posto de trabalho;»
+«Ref.ª A - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Setúbal, sito na rua Professor [nome], n.º 2, Manteigadas 2910-001 Setúbal, 1 (um) posto de trabalho;»
 
 deve ler-se:
 
-«Ref.ª A - Candidatos com licenciatura em Ciências da Documentação ou equivalente ou licenciatura em qualquer área complementada por curso de especialização na área de arquivo, ou licenciatura complementada com parte curricular de mestrado e/ou de doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da CNAEF, aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Setúbal, sito na rua Professor Borges de Macedo, n.º 2, Manteigadas 2910-001 Setúbal, 1 (um) posto de trabalho;»
+«Ref.ª A - Candidatos com licenciatura em Ciências da Documentação ou equivalente ou licenciatura em qualquer área complementada por curso de especialização na área de arquivo, ou licenciatura complementada com parte curricular de mestrado e/ou de doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da CNAEF, aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Setúbal, sito na rua Professor [nome], n.º 2, Manteigadas 2910-001 Setúbal, 1 (um) posto de trabalho;»
 
 No n.º 2 onde se lê:
 
-«Ref.ª C - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Castelo Branco, sito na Casa dos Mota, Praça de Camões, 6000-116 Castelo Branco, 1 (um) posto de trabalho.»
+«Ref.ª C - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Castelo Branco, sito na Casa dos Mota, Praça [morada]-116 Castelo Branco, 1 (um) posto de trabalho.»
 
 deve ler-se:
 
-«Ref.ª C - Candidatos com licenciatura em Ciências da Documentação ou equivalente ou licenciatura em qualquer área complementada por curso de especialização na área de arquivo, ou licenciatura complementada com parte curricular de mestrado e/ou de doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da CNAEF, aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Castelo Branco, sito na Casa dos Mota, Praça de Camões, 6000-116 Castelo Branco, 1 (um) posto de trabalho.»
+«Ref.ª C - Candidatos com licenciatura em Ciências da Documentação ou equivalente ou licenciatura em qualquer área complementada por curso de especialização na área de arquivo, ou licenciatura complementada com parte curricular de mestrado e/ou de doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da CNAEF, aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional no Arquivo Distrital de Castelo Branco, sito na Casa dos Mota, Praça [morada]-116 Castelo Branco, 1 (um) posto de trabalho.»
 
 No n.º 4 onde se lê:
 

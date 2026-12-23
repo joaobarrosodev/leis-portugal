@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:907468384:por
 title: Deliberação n.º 224/2025
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Carla Maria Carita de Oliveira Miguéns no cargo de chefe do Gabinete
-  de Auditoria Interna.
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de chefe do Gabinete de Auditoria Interna.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +102,15 @@ validation:
 
 Pelo [Aviso n.º 11464/2017](https://diariodarepublica.pt/dr/detalhe/aviso/11464-2017-108227983), de 15 de setembro, publicado na 2.ª série, do Diário da República, n.º 188, de 28 de setembro, e divulgado na Bolsa de Emprego Público, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe do Gabinete de Auditoria Interna do IMT, I. P.
 
-Concluído o procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do IMT, I. P., por deliberação de 17.01.2018, publicada no Diário da República, 2.ª série, n.º 41/2018, de 27 de fevereiro, como [Deliberação n.º 232/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/232-2018-114758574), designou em comissão de serviço pelo período de três anos, renovável, para o cargo de Chefe do Gabinete de Auditoria Interna, a licenciada Carla Maria Carita de Oliveira Miguéns.
+Concluído o procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do IMT, I. P., por deliberação de 17.01.2018, publicada no Diário da República, 2.ª série, n.º 41/2018, de 27 de fevereiro, como [Deliberação n.º 232/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/232-2018-114758574), designou em comissão de serviço pelo período de três anos, renovável, para o cargo de Chefe do Gabinete de Auditoria Interna, a licenciada [nome].
 
-O Conselho Diretivo do IMT, I. P. por deliberação de 3 de março de 2021, publicada no Diário da República, 2.ª série, n.º 60/2021, de 26 de março, como [Deliberação n.º 311/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/311-2021-160311853), renovou a comissão de serviço da licenciada Carla Maria Carita de Oliveira Miguéns, no cargo de Chefe do Gabinete de Auditoria Interna, por um período de três anos, com efeitos a partir do dia 1 de fevereiro de 2021
+O Conselho Diretivo do IMT, I. P. por deliberação de 3 de março de 2021, publicada no Diário da República, 2.ª série, n.º 60/2021, de 26 de março, como [Deliberação n.º 311/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/311-2021-160311853), renovou a comissão de serviço da licenciada [nome], no cargo de Chefe do Gabinete de Auditoria Interna, por um período de três anos, com efeitos a partir do dia 1 de fevereiro de 2021
 
 Considerando que, nos termos do EDP a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2023/1491, de 20.12.2023 renova a comissão de serviço da licenciada Carla Maria Carita de Oliveira Miguéns, no cargo de Chefe do Gabinete de Auditoria Interna, com efeitos a 1 de fevereiro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2023/1491, de 20.12.2023 renova a comissão de serviço da licenciada [nome], no cargo de Chefe do Gabinete de Auditoria Interna, com efeitos a 1 de fevereiro de 2024.
 
 24 de janeiro de 2025. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 23 de janeiro de 2025. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 23 de janeiro de 2025. - O Vogal do Conselho Diretivo, Pedro Miguel Guerreiro da Silva.
 

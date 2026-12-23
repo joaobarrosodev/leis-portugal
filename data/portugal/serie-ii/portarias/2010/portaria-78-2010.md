@@ -4,8 +4,8 @@ id: pt:dre:1629738:por
 title: Portaria n.º 78/2010
 short_title: null
 summary: Classifica como imóvel de interesse público (IIP) e fixa a zona especial de protecção do conjunto arquitectónico
-  constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de Gil Vicente e cantinas da
-  Universidade de Coimbra
+  constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de [nome] e cantinas da Universidade
+  de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 # Portaria n.º 78/2010
 
-O conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de Gil Vicente e cantinas da Universidade de Coimbra foi construído no local onde existiu outrora a Casa da Quinta da Ribela, mandada construir pelos priores gerais do Mosteiro de Santa Cruz. Na década de 1950, a Fundação Bissaya Barreto cedeu à Universidade de Coimbra, por permuta, o terreno para a construção do Teatro de Gil Vicente e corpos anexos, no local onde se erguia já então o «Ninho dos Pequenitos».
+O conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de [nome] e cantinas da Universidade de Coimbra foi construído no local onde existiu outrora a Casa da Quinta da Ribela, mandada construir pelos priores gerais do Mosteiro de Santa Cruz. Na década de 1950, a Fundação Bissaya Barreto cedeu à Universidade de Coimbra, por permuta, o terreno para a construção do Teatro de [nome] e corpos anexos, no local onde se erguia já então o «Ninho dos Pequenitos».
 
 A área de implantação, em terreno desnivelado, ficou confinada ao espaço limitado pela encosta sobranceira, onde se localiza a Cidade Universitária, na altura reconstruída, e pelas Rua do Padre António Vieira, Avenida de Sá da Bandeira e Rua de Oliveira Matos, resultando assim uma obra constituída por uma série de volumes de diferentes escalas, em plena e intensa articulação com os jardins centrais, dentro do novo espírito da arquitectura paisagística.
 
-Da autoria dos arquitectos Alberto Pessoa e João Abel Manta - que tiveram um papel preponderante no desenrolar da arquitectura moderna dos anos 50 do século xx e na sequente renovação da linguagem arquitectónica - e, em certas fases, com Norberto Correia, elaboraram este projecto entre 1957 e 1959, tendo sido a obra construída entre 1959 e 1960, e inaugurada em 1961.
+Da autoria dos arquitectos [nome] - que tiveram um papel preponderante no desenrolar da arquitectura moderna dos anos 50 do século xx e na sequente renovação da linguagem arquitectónica - e, em certas fases, com [nome], elaboraram este projecto entre 1957 e 1959, tendo sido a obra construída entre 1959 e 1960, e inaugurada em 1961.
 
 Este conjunto, criado então dentro de uma linguagem internacional, numa perspectiva inteiramente modernista, com a utilização de uma linha racionalista e de uma «metodologia funcionalista», foi a obra mais significativa da cidade de Coimbra neste período, correspondendo a uma nova proposta estética. Paralelamente, é ainda de ressaltar o papel histórico-social, cultural, político e simbólico, que desempenhou desde então, tendo estado, por exemplo, no centro da crise académica de 1969.
 
@@ -112,11 +114,11 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º e no artigo 43.º da [Lei n.º 1
 
 ###### Artigo 1.º
 
-É classificado como imóvel de interesse público (IIP) o conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de Gil Vicente e cantinas da Universidade de Coimbra.
+É classificado como imóvel de interesse público (IIP) o conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de [nome] e cantinas da Universidade de Coimbra.
 
 ###### Artigo 2.º
 
-É fixada a zona especial de protecção do conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de Gil Vicente e cantinas da Universidade de Coimbra, ora classificado, conforme planta anexa a esta portaria, da qual faz parte integrante.
+É fixada a zona especial de protecção do conjunto arquitectónico constituído pelos edifícios da Associação Académica de Coimbra e jardins, Teatro Académico de [nome] e cantinas da Universidade de Coimbra, ora classificado, conforme planta anexa a esta portaria, da qual faz parte integrante.
 
 13 de Janeiro de 2010. - A Ministra da Cultura, Maria Gabriela da Silveira Ferreira Canavilhas.
 

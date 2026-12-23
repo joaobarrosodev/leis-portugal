@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,11 +215,11 @@ Os dados pessoais são conservados apenas pelo período necessário, nos limites
 
 ###### Artigo 7.º — Responsabilidade pelo tratamento de dados
 
-A Junta de Freguesia de Paderne, sita na Rua Miguel Bombarda, 61, 8200-495 Paderne ABF, é a responsável pelo tratamento e conservação dos dados pessoais, no âmbito do RGPD.
+A Junta de Freguesia de Paderne, sita na Rua [morada], [morada] Paderne ABF, é a responsável pelo tratamento e conservação dos dados pessoais, no âmbito do RGPD.
 
 ###### Artigo 8.º — Encarregado de Proteção de dados
 
-Para o exercício dos direitos dos titulares dos dados previstos na regulamentação comunitária e legislação nacional em matéria de proteção de dados pessoais, a Junta de Freguesia, designará um Encarregado de Proteção de Dados, que poderá ser contactado através do endereço eletrónico luisaneto@freguesiadepaderne.pt ou via postal para o endereço Rua Miguel Bombarda, 61, 8200-495 Paderne ABF.
+Para o exercício dos direitos dos titulares dos dados previstos na regulamentação comunitária e legislação nacional em matéria de proteção de dados pessoais, a Junta de Freguesia, designará um Encarregado de Proteção de Dados, que poderá ser contactado através do endereço eletrónico [número] ou via postal para o endereço Rua Miguel Bombarda, 61, 8200-495 Paderne ABF.
 
 ###### Artigo 9.º — Direitos dos titulares de dados
 

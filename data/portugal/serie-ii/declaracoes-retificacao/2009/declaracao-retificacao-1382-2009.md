@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1382/2009
 
 Por ter saído com inexactidão o despacho (extracto) n.º 10920/2009 (2.ª série), Diário da República n.º 83, de 29 de Abril de 2009, onde se lê "Juízo de Média e Pequena Instância Criminal e para o Juízo de Pequena e Média Instância Cível, ambos em Sintra ", deve ler-se "Juízo de Média Instância Criminal e para o Juízo de Média Instância Cível, ambos em Sintra ".
 
-25 de Maio de 2009. - A Juíza-Secretária, Maria João Sousa e Faro.
+25 de Maio de 2009. - A Juíza-Secretária, [nome].
 
 201834986

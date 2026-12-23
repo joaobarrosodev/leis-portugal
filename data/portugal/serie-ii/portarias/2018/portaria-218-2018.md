@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Considerando que, nos termos do disposto no n.º 3 do artigo 1.º da respetiva L
 
 Considerando que no âmbito das missões prosseguidas pela ESPAP assume particular relevância no presente contexto a sua atuação enquanto entidade gestora do Sistema Nacional de Compras Públicas (cf. artigo 8.º do [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de fevereiro), sucedendo, assim, nas atribuições e competências, bem como nos direitos e deveres e em todas as relações jurídicas contratuais da ANCP.
 
-Considerando que, atuando enquanto entidade gestora do Sistema Nacional de Compras Públicas e como central de compras nos processos de agregação e centralização de aquisições para o Estado, colocam-se inúmeros desafios na área da contratação pública e, em especial, na resolução de processos judiciais em que a ESPAP seja interveniente e cujo patrocínio jurídico especializado se mostra particularmente relevante, foi celebrado o contrato n.º 31/2015, em 17.08.2015, de aquisição de serviços de assessoria jurídica no âmbito do SNCP e patrocínio judiciário em contratação pública, com a Miranda Correia Amendoeira & Associados R. L., e que teve a seguinte distribuição inicial de encargos, autorizada por deliberação do Conselho Diretivo da ESPAP de 13 de julho de 2015:
+Considerando que, atuando enquanto entidade gestora do Sistema Nacional de Compras Públicas e como central de compras nos processos de agregação e centralização de aquisições para o Estado, colocam-se inúmeros desafios na área da contratação pública e, em especial, na resolução de processos judiciais em que a ESPAP seja interveniente e cujo patrocínio jurídico especializado se mostra particularmente relevante, foi celebrado o contrato n.º 31/2015, em 17.08.2015, de aquisição de serviços de assessoria jurídica no âmbito do SNCP e patrocínio judiciário em contratação pública, com a [nome] & Associados R. L., e que teve a seguinte distribuição inicial de encargos, autorizada por deliberação do Conselho Diretivo da ESPAP de 13 de julho de 2015:
 
 2015: (euro) 28.000,00 (a que acresce IVA);
 

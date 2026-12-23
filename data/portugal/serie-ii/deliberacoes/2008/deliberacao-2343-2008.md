@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I.P (ITIJ,I.P.) delibera delegar e subdelegar nos seus membros as seguintes competências:
 
-1 - No respectivo presidente, Dr. Luis Filipe Loureiro Goes Pinheiro a competência, em matéria de gestão orçamental e autorização de despesas, para:
+1 - No respectivo presidente, Dr. [nome] a competência, em matéria de gestão orçamental e autorização de despesas, para:
 
 1.1 - Autorizar despesas com empreitadas de obras públicas e locação e aquisição de bens e serviços até ao limite de Euro 2.495.000.00;
 
@@ -104,7 +106,7 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 1.7 - Autorizar o processamento de despesas cujas facturas, por motivo justificado, dêem entrada nos serviços para além do prazo regulamentar.
 
-2 - Nos vogais Eng. Hugo Miguel Hilário da Rocha e Taxa e Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, em matéria de gestão orçamental e autorização de despesas, a competência para:
+2 - Nos vogais Eng. [nome].ª [nome], em matéria de gestão orçamental e autorização de despesas, a competência para:
 
 2.1 - Autorizar despesas com empreitadas de obras públicas e locação e aquisição de bens e serviços até ao limite de Euro 1.000.000.00;
 
@@ -118,7 +120,7 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 2.6 - Autorizar o processamento de despesas cujas facturas, por motivo justificado, dêem entrada nos serviços para além do prazo regulamentar.
 
-3 - No respectivo presidente, Dr. Luis Filipe Loureiro Goes Pinheiro e em cada um dos respectivos vogais Eng. Hugo Miguel Hilário da Rocha e Taxa e Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, todas as competências em matéria de gestão de recursos humanos relativas ao pessoal do ITIJ,I.P., com excepção do exercício do poder disciplinar, designadamente:
+3 - No respectivo presidente, Dr. [nome] e em cada um dos respectivos vogais Eng. [nome].ª [nome], todas as competências em matéria de gestão de recursos humanos relativas ao pessoal do ITIJ,I.P., com excepção do exercício do poder disciplinar, designadamente:
 
 3.1 - Contratar, nomear, promover e exonerar o pessoal do quadro, bem como autorizar destacamentos, permutas, transferências, requisições, comissões de serviço e acordos de cedência especial;
 
@@ -146,7 +148,7 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 4 - Pela presente delegação o Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I.P., delibera ainda proceder à distribuição das responsabilidades de coordenação genérica e de gestão corrente das diversas unidades orgânicas, nos seguintes termos:
 
-4.1- Ao Vogal do Conselho Directivo, Eng. Hugo Miguel Hilário da Rocha e Taxa, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
+4.1- Ao Vogal do Conselho Directivo, Eng. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
 
 a) Departamento de Infra-estruturas e Administração de Sistemas;
 
@@ -154,13 +156,13 @@ b) Departamento de Administração Geral;
 
 c) Gabinete de Certificação, Auditoria e Segurança;
 
-4.2 - à Vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, fica atribuída a responsabilidade de coordenação e gestão do Departamento de Desenvolvimento de Sistemas de Informação;
+4.2 - à Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão do Departamento de Desenvolvimento de Sistemas de Informação;
 
 4.3 - Aos Vogais do Conselho Directivo, fica ainda atribuída a responsabilidade conjunta de coordenação e gestão partilhada do Departamento de Fornecimento de Serviços nos seguintes termos:
 
-a) Ao vogal do Conselho Directivo, Eng. Hugo Miguel Hilário da Rocha e Taxa a área funcional do departamento relativa ao Serviço de Apoio aos Utilizadores;
+a) Ao vogal do Conselho Directivo, Eng. [nome] a área funcional do departamento relativa ao Serviço de Apoio aos Utilizadores;
 
-b) à vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora a área funcional do Departamento relativa ao relacionamento com os clientes do ITIJ, I.P.
+b) à vogal do Conselho Directivo, Dr.ª [nome] a área funcional do Departamento relativa ao relacionamento com os clientes do ITIJ, I.P.
 
 Pela presente deliberação ratificam-se todos os actos praticados pelos membros do conselho directivo, no âmbito das competências ora delegadas, desde 8 de Abril de 2008.
 

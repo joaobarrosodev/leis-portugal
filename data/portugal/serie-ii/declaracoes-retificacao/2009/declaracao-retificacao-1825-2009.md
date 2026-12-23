@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Torna-se então público que, a composição do Júri referente aos procedimento
 
 Referências A e B:
 
-Presidente - Dr. João Fernando Viale Moutinho, Director do Departamento de Desenvolvimento Local; Vogais efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e Dr. José Carvalho da Fonseca, Director do Departamento de Dinamização Socio-Cultural; Vogais suplentes - Dr. João Eduardo Silva Cavacas, Técnico Superior e Dr.ª Paula Alexandra Pires Oliveira Ferreira, Técnica Superior;
+Presidente - Dr. [nome], Director do Departamento de Desenvolvimento Local; Vogais efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e Dr. [nome], Director do Departamento de Dinamização Socio-Cultural; Vogais suplentes - Dr. [nome], Técnico Superior e Dr.ª [nome], Técnica Superior;
 
 Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 

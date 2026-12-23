@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2399721:por
 title: Portaria n.º 334/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata António Luís dos Santos Madeira
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 334/2010
 
-Louvo o 24981, capitão-de-fragata António Luís dos Santos Madeira, pela forma notável e muito competente como, ao longo dos últimos quatro anos lectivos, exerceu as funções de professor da Área de Ensino de Estratégia no Instituto de Estudos Superiores Militares (IESM).
+Louvo o [número], capitão-de-fragata [nome], pela forma notável e muito competente como, ao longo dos últimos quatro anos lectivos, exerceu as funções de professor da Área de Ensino de Estratégia no Instituto de Estudos Superiores Militares (IESM).
 
-Ao excelente desempenho do comandante Santos Madeira associa-se uma permanente disponibilidade para o serviço, uma procura incessante de aprofundamento dos seus conhecimentos científicos e, ainda, o cuidado que coloca na preparação das matérias da sua responsabilidade, com naturais reflexos na meritória acção pedagógica que desenvolveu.
+Ao excelente desempenho do comandante [nome] associa-se uma permanente disponibilidade para o serviço, uma procura incessante de aprofundamento dos seus conhecimentos científicos e, ainda, o cuidado que coloca na preparação das matérias da sua responsabilidade, com naturais reflexos na meritória acção pedagógica que desenvolveu.
 
-Meticuloso, exigente e possuidor de uma sólida formação científico-militar, o comandante Santos Madeira soube prosseguir a sua acção enquanto docente, reafirmando qualidades pessoais e virtudes militares que, conjugadas com uma constante vontade de bem servir, contribuíram de forma bem vincada para a consecução da missão do Instituto.
+Meticuloso, exigente e possuidor de uma sólida formação científico-militar, o comandante [nome] soube prosseguir a sua acção enquanto docente, reafirmando qualidades pessoais e virtudes militares que, conjugadas com uma constante vontade de bem servir, contribuíram de forma bem vincada para a consecução da missão do Instituto.
 
 O particular interesse que dedicou a um vasto leque de matérias, como as relacionadas com o poder naval, as relações internacionais, a proliferação de armas de destruição maciça e o terrorismo, ficou bem patente na qualidade das intervenções que produziu, quer no IESM, quer noutros fora, a nível nacional e internacional.
 
-É ainda de sublinhar, o desempenho do comandante Santos Madeira como professor dos Cursos de Comando e Direcção e de Estado-Maior do Instituto Superior de Estudos Militares em Angola, a sua participação, em 2009, como conferencista da Conferência Internacional no âmbito da PESD - ERASMUS - destinada a oficiais júnior da União Europeia, assim como a sua acção no reforço da cooperação internacional, enquanto conferencista e participante, quer com a Escola Superior das Forças Armadas de Espanha (ESFAS), no I Seminário Bilateral (IESM-ESFAS) Relativo ao Mediterrâneo, quer no Seminário «Common and Joint Military Strutures» no âmbito da Iniciativa 5+5.
+É ainda de sublinhar, o desempenho do comandante [nome] como professor dos Cursos de Comando e Direcção e de Estado-Maior do Instituto Superior de Estudos Militares em Angola, a sua participação, em 2009, como conferencista da Conferência Internacional no âmbito da PESD - ERASMUS - destinada a oficiais júnior da União Europeia, assim como a sua acção no reforço da cooperação internacional, enquanto conferencista e participante, quer com a Escola Superior das Forças Armadas de Espanha (ESFAS), no I Seminário Bilateral (IESM-ESFAS) Relativo ao Mediterrâneo, quer no Seminário «Common and Joint Military Strutures» no âmbito da Iniciativa 5+5.
 
-É ainda merecedora de realce a forma como o comandante Santos Madeira contribuiu para a organização e condução das actividades relativas a Área de Ensino de Estratégia no IESM, nomeadamente as inscritas no âmbito dos Cursos de Promoção a Oficial General e Complementar Naval de Guerra, do Curso de Estudos Africanos e também, como conferencista do Curso de Auditores de Defesa Nacional do Instituto de Defesa Nacional nos anos lectivos de 2008-2009 e 2009-2010, denotando assinalável sentido de responsabilidade, pragmatismo e elevado profissionalismo.
+É ainda merecedora de realce a forma como o comandante [nome] contribuiu para a organização e condução das actividades relativas a Área de Ensino de Estratégia no IESM, nomeadamente as inscritas no âmbito dos Cursos de Promoção a Oficial General e Complementar Naval de Guerra, do Curso de Estudos Africanos e também, como conferencista do Curso de Auditores de Defesa Nacional do Instituto de Defesa Nacional nos anos lectivos de 2008-2009 e 2009-2010, denotando assinalável sentido de responsabilidade, pragmatismo e elevado profissionalismo.
 
-Pelas excepcionais qualidades pessoais e competência profissional demonstradas nas múltiplas actividades em que participou, o capitão-de-fragata Santos Madeira tornou-se credor do reconhecimento público, exercendo com notável eficiência as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Pelas excepcionais qualidades pessoais e competência profissional demonstradas nas múltiplas actividades em que participou, o capitão-de-fragata [nome] tornou-se credor do reconhecimento público, exercendo com notável eficiência as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata António Luís dos Santos Madeira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata [nome].
 
 2 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

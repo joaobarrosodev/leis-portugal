@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 2168/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-SMOR PQ (03759875) Manuel Carlos Castanheira, nos termos da alínea c) do artigo 153.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Junho de 2001. Fica com a remuneração mensal de 430 775$00. Conta 40 anos, 11 meses e 18 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SMOR PQ ([número]) [nome], nos termos da alínea c) do artigo 153.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Junho de 2001. Fica com a remuneração mensal de 430 775$00. Conta 40 anos, 11 meses e 18 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 2 de Agosto de 2001. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director, Eduardo Augusto Carneiro Teixeira, major-general.

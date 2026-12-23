@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Portaria n.º 1246/2004 (2.ª série)
 
-Portaria n.º 1246/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade aos nadadores salvadores Ivo Fernandes, Elizabete Penedo e Pedro Martins, constantes da relação adjunta a esta portaria, da qual faz parte integrante.
+Portaria n.º 1246/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade aos nadadores salvadores [nome], [nome], constantes da relação adjunta a esta portaria, da qual faz parte integrante.
 
 15 de Novembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
 Medalha de cobre de coragem, abnegação e humanidade
 
-Nadadores salvadores Ivo Fernandes, Elizabete Penedo e Pedro Martins, pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia do SFUAP, na Costa da Caparica, em 26 de Setembro de 2004, onde, ao aperceberem-se que dois banhistas se encontravam dentro de água em risco de se afogarem a cerca de 300 m de terra, lançaram-se de imediato à água e, pondo em perigo a própria vida devido ao estado do mar bastante adverso que tiveram de enfrentar, conseguiram alcançar esses banhistas e utilizando o material de salvamento mais adequado deram-lhes a flutuabilidade necessária para os manter em segurança, rebocando esses náufragos até alcançarem terra firme, tendo assim resgatado com vida esses banhistas, constituindo esta acção um importante serviço na salvação de náufragos.
+Nadadores salvadores [nome], [nome], pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia do SFUAP, na Costa da Caparica, em 26 de Setembro de 2004, onde, ao aperceberem-se que dois banhistas se encontravam dentro de água em risco de se afogarem a cerca de 300 m de terra, lançaram-se de imediato à água e, pondo em perigo a própria vida devido ao estado do mar bastante adverso que tiveram de enfrentar, conseguiram alcançar esses banhistas e utilizando o material de salvamento mais adequado deram-lhes a flutuabilidade necessária para os manter em segurança, rebocando esses náufragos até alcançarem terra firme, tendo assim resgatado com vida esses banhistas, constituindo esta acção um importante serviço na salvação de náufragos.

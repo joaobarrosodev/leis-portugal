@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 191/2002 (2.ª série)
 
-Declaração n.º 191/2002 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 10 606/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2002, a p. 9052, referente à nomeação de Maria Dinis Lopes Ferreira dos Santos como secretária pessoal do Ministro da Ciência e do Ensino Superior, dá-se o mesmo por anulado, mantendo-se em vigor o despacho n.º 10 609/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2002, a p. 9052.
+Declaração n.º 191/2002 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 10 606/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2002, a p. 9052, referente à nomeação de [nome] como secretária pessoal do Ministro da Ciência e do Ensino Superior, dá-se o mesmo por anulado, mantendo-se em vigor o despacho n.º 10 609/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2002, a p. 9052.
 
 27 de Maio de 2002. - O Secretário-Geral, António Raul Capaz Coelho.

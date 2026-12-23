@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2024, retifica-se que, a p. 44, onde se lê "Maria Edite Pereira Monteiro Sousa Moreira, assistente operacional, Inst Português Oncologia de Lisboa Francisco Gentil, E. P. E." deve ler-se "Maria Edite Pereira Monteiro Sousa Moreira, assistente operacional, Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.".
+Por ter saído com inexatidão o [Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2024, retifica-se que, a p. 44, onde se lê "[nome], assistente operacional, Inst Português Oncologia de Lisboa Francisco Gentil, E. P. E." deve ler-se "[nome], assistente operacional, Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.".
 
 29 de fevereiro de 2024. - O Diretor Central, Vasco Sérgio Costa.
 

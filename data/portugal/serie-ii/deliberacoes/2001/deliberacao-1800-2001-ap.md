@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1800/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 6 de Setembro de 2001:
 
-Jorge Manuel Martins Ferreira dos Santos - nomeado assistente de cirurgia geral, em regime de trabalho de dedicação exclusiva, 2.º escalão. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado assistente de cirurgia geral, em regime de trabalho de dedicação exclusiva, 2.º escalão. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Setembro de 2001. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

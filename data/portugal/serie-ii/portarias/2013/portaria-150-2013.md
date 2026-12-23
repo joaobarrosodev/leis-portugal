@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ e) República da Coreia (Coreia do Sul);
 
 f) Estados Unidos da América;
 
-g) Hong Kong;
+g) [nome];
 
 h) Índia;
 
@@ -155,7 +157,7 @@ l) Suíça.
 
 2 - A lista referida no artigo anterior inclui os seguintes territórios:
 
-a) França: Mayotte, Nova Caledónia, Polinésia Francesa, São Pedro e Miquelão e Wallis e Futuna;
+a) França: Mayotte, Nova Caledónia, Polinésia Francesa, São Pedro e [nome];
 
 b) Holanda: Aruba, Bonaire, Curação, Saba, Santo Eustáquio e São Martinho.
 

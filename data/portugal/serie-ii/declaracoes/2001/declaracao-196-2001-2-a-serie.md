@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 196/2001 (2.ª série)
 
-Declaração n.º 196/2001 (2.ª série). - Por despacho do Ministro da Administração Interna de 11 de Setembro de 2000, foi punido com a pena de 180 dias de suspensão agravada, prevista na alínea d) do artigo 27.º do Regulamento de Disciplina da Guarda Nacional Republicana ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), o soldado de cavalaria n.º 860449, José Adriano Lopes Raposo, da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do Regulamento indicado.)
+Declaração n.º 196/2001 (2.ª série). - Por despacho do Ministro da Administração Interna de 11 de Setembro de 2000, foi punido com a pena de 180 dias de suspensão agravada, prevista na alínea d) do artigo 27.º do Regulamento de Disciplina da Guarda Nacional Republicana ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), o soldado de cavalaria n.º [número], [nome], da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do Regulamento indicado.)
 
 31 de Maio de 2001. - O Chefe do Estado-Maior, Abílio José Barbosa Monteiro de Macedo, major-general.

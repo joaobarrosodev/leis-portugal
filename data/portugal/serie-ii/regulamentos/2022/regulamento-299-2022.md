@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -493,7 +495,7 @@ Em tudo o que não estiver previsto neste Regulamento, aplicar-se-ão subsidiari
 
 1 - Os casos omissos e dúvidas suscitadas na interpretação e aplicação do presente regulamento que não possam ser resolvidas pelo recurso aos critérios legais de interpretação e integração de lacunas, serão submetidos a decisão do dirigente máximo da Direção-Geral de Reinserção e Serviços Prisionais.
 
-2 - A unidade orgânica responsável por responder a dúvidas relacionadas com o processo de atribuição de casas de função é a Direção de Serviços de Contratação Pública e Gestão Patrimonial, através do endereço de correio eletrónico: dscpgp@dgrsp.mj.pt.
+2 - A unidade orgânica responsável por responder a dúvidas relacionadas com o processo de atribuição de casas de função é a Direção de Serviços de Contratação Pública e Gestão Patrimonial, através do endereço de correio eletrónico: [número].
 
 ###### Artigo 40.º — Entrada em vigor
 

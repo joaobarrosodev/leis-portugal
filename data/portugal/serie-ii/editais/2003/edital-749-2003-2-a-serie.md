@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,12 +154,12 @@ d) Entrevista profissional de selecção.
 
 11 - O júri é constituído por:
 
-Presidente - Professor associado agregado Joaquim Manuel Lima Carvalho.
+Presidente - Professor associado agregado [nome].
 
 Vogais:
 
-Professora associada Maria Matilde Marçalo de Sousa Barrocas.
+Professora associada [nome].
 
-Professora associada Marília Luísa dos Santos Viegas Correia.
+Professora associada [nome].
 
 4 de Junho de 2003. - A Presidente do Conselho Directivo, Cristina Azevedo Tavares.

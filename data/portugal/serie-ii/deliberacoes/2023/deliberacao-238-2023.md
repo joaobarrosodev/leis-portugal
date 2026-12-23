@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ validation:
 
 Na sequência do Procedimento Concursal para ocupação de 12 postos de trabalho na categoria de enfermeiro especialista em Enfermagem Médico Cirúrgica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n. º 122 de 27 de junho de 2022 e Declaração de retificação n.º 623-A/2022, publicada no Diário da República, 2.ª Série, n. º 133 de 12 de julho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E.P.E., de 14 de dezembro de 2022, celebram contrato de trabalho para a categoria de enfermeiro especialista em Enfermagem Médico Cirúrgica, da carreira de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E.P.E., os seguintes enfermeiros, na respetiva data efeito e vinculo, ficando exonerados da categoria anterior:
 
-Susana Irene Carvalho de Macedo, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Ana La-Salete Matos Alves, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Marlene Patrícia Ribeiro, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Filipe Ribeiro Varejão, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Liliana Marlene Carvalho de Macedo, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Elisabete Patrícia Pinto Pereira, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Maria Emília da Cruz Gomes, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Luísa Manuela Macedo Sanhudo, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Maria Graziela de Sousa Correia Fagundes, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Pedro Luís Moreiras Nunes Ferreira, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Bruno Filipe Ferreira Parra, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022;
 
-Ana Júlia Colaço Gabriel, Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022.
+[nome], Contrato Individual de Trabalho, com efeitos a 15 de dezembro de 2022.
 
 20 de fevereiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

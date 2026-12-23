@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1179/2001 (2.ª série)
 
-Portaria n.º 1179/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos do artigo 252.º e do n.º 2 do artigo 233.º, ambos do Código de Justiça Militar, promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR QEO NIM 19913264, Joaquim Sabino Reino.
+Portaria n.º 1179/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos do artigo 252.º e do n.º 2 do artigo 233.º, ambos do Código de Justiça Militar, promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR QEO NIM [número], [nome].
 
 Inicia o biénio em 3 de Julho de 2001 com termo a 2 de Julho de 2003.
 

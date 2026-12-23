@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 997/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, a p. 23892, o despacho n.º 7940/2010, rectifica-se que onde se lê «Paulo Jorge Sousa Cruz - Departamento Autónomo de Arquitectura, desde 3 de Março de 2010;» deve ler-se «Paulo Jorge Sousa Cruz - Escola de Arquitectura, desde 3 de Março de 2010;».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, a p. [número], o despacho n.º 7940/2010, rectifica-se que onde se lê «[nome] - Departamento Autónomo de Arquitectura, desde 3 de Março de 2010;» deve ler-se «[nome] - Escola de Arquitectura, desde 3 de Março de 2010;».
 
 12 de Maio de 2010. - O Reitor, António M. Cunha.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1021/2005
 
-Deliberação n.º 1021/2005. - O conselho directivo do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 1 do artigo 13.º do Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem a faculdade de subdelegação, nos licenciados Alice da Conceição Zamora Luzio, Isabel Maria Vilela dos Santos e Miguel Rego Costa Soares de Oliveira, no âmbito da função de coordenação dos serviços do Instituto, respectivamente nas regiões de saúde do Centro, Lisboa e Vale do Tejo e do Norte, e relativamente ao pessoal sujeito ao regime do contrato individual de trabalho da Administração Pública, os seguintes poderes:
+Deliberação n.º 1021/2005. - O conselho directivo do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 1 do artigo 13.º do Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem a faculdade de subdelegação, nos licenciados [nome], [nome], no âmbito da função de coordenação dos serviços do Instituto, respectivamente nas regiões de saúde do Centro, Lisboa e Vale do Tejo e do Norte, e relativamente ao pessoal sujeito ao regime do contrato individual de trabalho da Administração Pública, os seguintes poderes:
 
 1 - Determinar o recurso ao trabalho suplementar, dentro dos limites legais constantes do artigo 200.º, n.º 1, alíneas b) a e), da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com a finalidade de colmatar ausências não previstas de elementos a prestar serviço nos centros de orientação de doentes urgentes e nos seguintes meios de assistência do Instituto, deste exclusivamente dependentes: viaturas médicas de emergência e reanimação, helicópteros, ambulâncias e motos;
 

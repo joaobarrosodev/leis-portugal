@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 252/2001
 
-Deliberação n.º 252/2001. - A sociedade Rhône-Poulenc Rorer, Lda., é titular da autorização de introdução no mercado do medicamento Hexastat, cápsulas, em embalagens de 25 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 8712208.
+Deliberação n.º 252/2001. - A sociedade [nome], Lda., é titular da autorização de introdução no mercado do medicamento Hexastat, cápsulas, em embalagens de 25 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 8712208.
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Hexastat, cápsulas, em embalagens de 25 unidades, com a dosagem de 100 mg.
 
-Assim, a pedido da sociedade Rhône-Poulenc Rorer, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do Hexastat, cápsulas, em embalagens de 25 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 8712208, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do Hexastat, cápsulas, em embalagens de 25 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 8712208, e anular o respectivo registo no INFARMED.
 
 15 de Dezembro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Rosário Sobral, vogal.

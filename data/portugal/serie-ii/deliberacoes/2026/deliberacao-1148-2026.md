@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ l) O limite financeiro de 75.000,00 € previsto na presente deliberação const
 
 Ao abrigo dos artigos 44.º a 50.º e 164.º do CPA, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 95.º, n.os1 e 4, 111.º, n.os1 e 2, alíneas c), d) e e), e 123.º, n.º 3, do RJIES, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na redação vigente, designadamente a resultante da [Lei n.º 32/2026](https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695), de 20 de julho, dos artigos 30.º, n.os1 e 3, 59.º, n.º 4, e 69.º, n.º 2, dos Estatutos do Instituto Politécnico de Santarém, identificados na alínea e) dos considerandos, do artigo 52.º, n.os3, 4, 6 e 7, da Lei de Enquadramento Orçamental, aprovada pela [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro, dos artigos 29.º e 32.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de julho, da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na redação vigente, do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na redação vigente, do artigo 109.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação vigente em cada momento, e do artigo 17.º, n.º 1, do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na parte atualmente em vigor, bem como da demais legislação financeira e laboral aplicável, o Conselho de Gestão delibera:
 
-1 - Delegar no Administrador da Universidade Politécnica de Santarém, Mestre Luís Miguel Martins Soares, sem faculdade de subdelegação salvo deliberação expressa em contrário e sem prejuízo das competências próprias ou validamente delegadas nos Diretores das Escolas e noutros dirigentes, as competências constantes dos números seguintes.
+1 - Delegar no Administrador da Universidade Politécnica de Santarém, Mestre [nome], sem faculdade de subdelegação salvo deliberação expressa em contrário e sem prejuízo das competências próprias ou validamente delegadas nos Diretores das Escolas e noutros dirigentes, as competências constantes dos números seguintes.
 
 2 - Em matéria de gestão administrativa e de recursos humanos, relativamente ao pessoal técnico, especialista e de gestão afeto aos Serviços Centrais e, quando aplicável, aos Serviços de Ação Social:
 

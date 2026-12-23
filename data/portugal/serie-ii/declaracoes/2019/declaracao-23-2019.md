@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,6 +188,6 @@ Qualquer nomeação é passível de impugnação nos termos previstos no Regulam
 
 Quarta alteração ao Regulamento publicado no Diário da República, 2.ª série, n.º 208, de 28.10.2013 (com a primeira alteração, pela Declaração n.º 1/2015, publicada no Diário da República, 2.ª série, n.º 9, de 14 de janeiro, segunda alteração, pela [Declaração n.º 64/2017](https://diariodarepublica.pt/dr/detalhe/declaracao/64-2017-107991918), publicada no Diário da República, 2.ª série, n.º 155, de 11 de agosto, e terceira alteração, pela [Declaração n.º 16/2018](https://diariodarepublica.pt/dr/detalhe/declaracao/16-2018-115167040), publicada no Diário da República, 2.ª série, n.º 81, de 26 de abril de 2018).
 
-6 de março de 2019. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+6 de março de 2019. - O Presidente, [nome], Juiz Conselheiro.
 
 312118567

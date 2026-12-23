@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1129395651:por
 title: Declaração n.º 36/2026/2
 short_title: null
-summary: Declaração de renúncia apresentada pelo juiz conselheiro juiz conselheiro João Carlos Simões Gonçalves Loureiro.
+summary: Declaração de renúncia apresentada pelo juiz conselheiro juiz conselheiro [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 36/2026/2
 
-Declara-se que no dia 12 de maio do corrente ano o juiz conselheiro João Carlos Simões Gonçalves Loureiro renunciou às suas funções de Vice-Presidente do Tribunal Constitucional, renúncia essa destinada a produzir efeito na data de posse dos novos juízes conselheiros.
+Declara-se que no dia 12 de maio do corrente ano o juiz conselheiro [nome] renunciou às suas funções de Vice-Presidente do Tribunal Constitucional, renúncia essa destinada a produzir efeito na data de posse dos novos juízes conselheiros.
 
 27 de maio de 2026. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

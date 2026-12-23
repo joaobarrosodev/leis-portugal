@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1229/2003
 
-Deliberação n.º 1229/2003. - Ao abrigo do artigo 35.º do Código do Procedimento Administrativo e nos termos do despacho n.º 6643/2003, do administrador-delegado, publicado no Diário da República, 2.ª série, n.º 79, de 3 de Abril de 2003, subdelego na chefe de divisão de Administração de Pessoal, Dr.ª Maria Teresa Portela Queiroz de Melo e Alvim Poole da Costa, as seguintes competências que me foram subdelegadas pelo despacho supra-referido:
+Deliberação n.º 1229/2003. - Ao abrigo do artigo 35.º do Código do Procedimento Administrativo e nos termos do despacho n.º 6643/2003, do administrador-delegado, publicado no Diário da República, 2.ª série, n.º 79, de 3 de Abril de 2003, subdelego na chefe de divisão de Administração de Pessoal, Dr.ª [nome], as seguintes competências que me foram subdelegadas pelo despacho supra-referido:
 
 1 - Justificar e injustificar faltas;
 
@@ -114,7 +116,7 @@ Deliberação n.º 1229/2003. - Ao abrigo do artigo 35.º do Código do Procedim
 
 9 - Subdelego ainda na mesma chefe de divisão de Administração de Pessoal, ao abrigo do artigo 20.º do [Decreto-Lei n.º 48059](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48059-1967-400846), de 23 de Novembro de 1967, a assinatura da correspondência do expediente necessário à execução das decisões proferidas nos processos, bem como autorizar publicações na imprensa diária e no Diário da República.
 
-Nas minhas faltas e impedimentos serei substituída pela Dr.ª Maria Teresa Portela Queiroz de Melo e Alvim Poole da Costa.
+Nas minhas faltas e impedimentos serei substituída pela Dr.ª [nome].
 
 O presente despacho produz efeitos a 20 de Janeiro de 2003, ficando por este meio ratificado todos os actos entretanto praticados no âmbito dos poderes agora delegados e subdelegados.
 

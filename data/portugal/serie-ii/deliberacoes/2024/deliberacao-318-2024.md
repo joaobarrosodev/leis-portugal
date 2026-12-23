@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:855279587:por
 title: Deliberação n.º 318/2024
 short_title: null
-summary: Designação, em regime de substituição, no cargo de diretora da Unidade de Recursos Humanos, da licenciada Inês Reis
-  Carvalho Leão.
+summary: Designação, em regime de substituição, no cargo de diretora da Unidade de Recursos Humanos, da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +88,13 @@ validation:
 
 # Deliberação n.º 318/2024
 
-Faz-se publicamente saber que, o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia passado dia 26/01/2024, ao abrigo do disposto conjugadamente nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 2 dos Estatutos da Casa Pia de Lisboa, I. P., aprovado pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada Inês Reis Carvalho Leão, como Diretora da Unidade de Recursos Humanos, cargo de direção intermédia de 2.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 01/02/2024.
+Faz-se publicamente saber que, o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia passado dia 26/01/2024, ao abrigo do disposto conjugadamente nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 2 dos Estatutos da Casa Pia de Lisboa, I. P., aprovado pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada [nome], como Diretora da Unidade de Recursos Humanos, cargo de direção intermédia de 2.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 01/02/2024.
 
 Nota biográfica
 
 Nome:
 
-Inês Reis Carvalho Leão
+[nome]
 
 Formação académica e profissional:
 

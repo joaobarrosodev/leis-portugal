@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -650,15 +652,15 @@ Castelo de Paiva, 13 de junho de 2014.
 
 Pelo Empregador Público
 
-Gonçalo Fernando da Rocha de Jesus - Presidente da Câmara Municipal de Castelo de Paiva
+[nome] - Presidente da Câmara Municipal de Castelo de Paiva
 
 Pelas Associações Sindicais:
 
-Jaime dos Anjos Ferreira, na qualidade de Membro da Direção Nacional e Mandatário
+[nome], na qualidade de Membro da Direção Nacional e Mandatário
 
-João Manuel Claro dos Santos, na qualidade de Membro da Direção Nacional e Mandatário
+[nome], na qualidade de Membro da Direção Nacional e Mandatário
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional da FESAP e Mandatário.
+[nome], na qualidade de Secretário Nacional da FESAP e Mandatário.
 
 Depositado em 28 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 141/2015, a fls. 53 do Livro n.º 1.
 

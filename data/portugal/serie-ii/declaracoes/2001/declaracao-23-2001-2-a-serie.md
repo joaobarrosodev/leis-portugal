@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99]
 
 Deliberação da 2.ª reunião da 1.ª sessão ordinária de 8 de Fevereiro de 2000 da Assembleia Municipal de Tomar
 
-Entrando no ponto 5 da ordem dos trabalhos, "Discussão e votação da deliberação de câmara tomada na reunião de 27 de Dezembro de 1999, sobre a UOPG 6 - Plano de Pormenor da Alameda de 1 de Março e Rua de João dos Santos Simões, ao abrigo do n.º 6 do artigo 14.º do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e do [Decreto-Lei n.º 155/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1997-164053), de 24 de Junho", o Sr. Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Manuel Jorge Godinho, da Coligação Democrática Unitária; José Manuel Fortunato Pereira, do Partido Socialista; José Nunes Serra, presidente da Junta de Freguesia de Carregueiros; António Carlos Martins Godinho, da Coligação Democrática Unitária; Luís Duarte Vicente, vereador da Câmara Municipal de Tomar; José Manuel Fortunato Pereira, do Partido Socialista (segunda intervenção); Manuel Jorge Godinho, da Coligação Democrática Unitária (segunda intervenção); António Carlos Martins Godinho, da Coligação Democrática Unitária (segunda intervenção); Luís Duarte Vicente, vereador da Câmara Municipal de Tomar; José Manuel Fortunato Pereira, do Partido Socialista (terceira intervenção), e António José Ribeiro Mendes, do Partido Socialista.
+Entrando no ponto 5 da ordem dos trabalhos, "Discussão e votação da deliberação de câmara tomada na reunião de 27 de Dezembro de 1999, sobre a UOPG 6 - Plano de Pormenor da Alameda de 1 de Março e Rua de João dos Santos Simões, ao abrigo do n.º 6 do artigo 14.º do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e do [Decreto-Lei n.º 155/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1997-164053), de 24 de Junho", o Sr. Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: [nome], da Coligação Democrática Unitária; [nome], do Partido Socialista; [nome], presidente da Junta de Freguesia de Carregueiros; [nome], da Coligação Democrática Unitária; Luís Duarte Vicente, vereador da Câmara Municipal de Tomar; [nome], do Partido Socialista (segunda intervenção); [nome], da Coligação Democrática Unitária (segunda intervenção); [nome], da Coligação Democrática Unitária (segunda intervenção); Luís Duarte Vicente, vereador da Câmara Municipal de Tomar; [nome], do Partido Socialista (terceira intervenção), e [nome], do Partido Socialista.
 
 Não havendo mais inscrições, o Sr. Presidente da Assembleia Municipal passou à votação, tendo sido aprovada com 18 votos a favor, 6 abstenções e 4 votos contra.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TABST:
 
 Coronel:
 
-TCOR TABST ADCN 003261-B, António Pires Teixeira Pinto, EMFADI.
+TCOR TABST ADCN [número], [nome], EMFADI.
 
-TCOR TABST Q 012910-A, Carlos Manuel da Cruz Carvalheiro, DGMFA.
+TCOR TABST Q [número], [nome], DGMFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TABST 003225-F, Humberto Seabra Gonçalves, verificada em 1 de Outubro de 2005.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TABST [número], [nome], verificada em 1 de Outubro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

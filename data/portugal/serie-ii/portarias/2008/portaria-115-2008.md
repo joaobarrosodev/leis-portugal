@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,21 +84,21 @@ validation:
 
 # Portaria n.º 115/2008
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2007, os Guarda-Marinha do Curso «Gaspar Côrte Real», que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2007, os Guarda-Marinha do Curso «[nome]», que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
 
 Médicos Navais
 
-20101 - Bruno Filipe Pacheco Stuart Borges
+[número] - [nome]
 
-20401 - Diogo d'Agorreta d'Alpuim Santos Costa
+[número] - [nome]
 
-20001 - Carina Isabel da Rocha Fernandes
+[número] - [nome]
 
-20501 - Ana Cristina da Silva Pratas
+[número] - [nome]
 
-20800 - Tânia Maria Meira Carvalho
+[número] - [nome]
 
-20201 - Maria Clara Machado Cordeiro
+[número] - [nome]
 
 1 - Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2007, nos termos do número 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

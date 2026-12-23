@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1115/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 5 de Agosto de 2004:
 
-Pedro Miguel Pinto Monteiro, Patrícia Maria Caria dos Santos Figueiredo da Silva, Carla Maria Geada da Silva Joaquim, Rosa Maria Possidónio Simão Neves, Adelaide Assunção Campos Silva Machado, Helena Maria do Espírito Santo Vieira, Paulo Sérgio Lino Roberto, Anabela Carreira Roque, Carla Judite Alves Aleixo Mendeiros, Rosa Augusta Dias Milho Marques, Maria de Fátima Domingos Gonçalves Rodrigues e João Carlos de Sousa Leal da Costa, assistentes administrativos, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, na sequência de concurso de provimento, para o mesmo quadro de pessoal na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, na sequência de concurso de provimento, para o mesmo quadro de pessoal na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
-Dina Maria Ribeiro Dias, assistente administrativa do quadro de vinculação do distrito de Santarém afecta ao Agrupamento de Escolas D. João II, Santarém, Escola Sede 2.º e 3.º Ciclos, remunerada pelo escalão 3, índice 218 - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 2, índice 233, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa do quadro de vinculação do distrito de Santarém afecta ao Agrupamento de Escolas [nome], Santarém, Escola Sede 2.º e 3.º Ciclos, remunerada pelo escalão 3, índice 218 - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 2, índice 233, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

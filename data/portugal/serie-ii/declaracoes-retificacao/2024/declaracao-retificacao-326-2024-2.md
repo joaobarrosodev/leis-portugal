@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 326/2024/2
 
-Por ter sido publicado com inexatidão o Aviso n.º 7882/2024/2, de 15 de abril, inserto no Diário da República, 2.ª série, n.º 74, a p. 323, retifica-se que onde se lê "por despacho da Vogal do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., (INSA) Dr. Fernando de Almeida, de 6 de dezembro de 2023," deve ler-se "por despacho do Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., (INSA), Dr. Fernando de Almeida, de 6 de dezembro de 2023,".
+Por ter sido publicado com inexatidão o Aviso n.º 7882/2024/2, de 15 de abril, inserto no Diário da República, 2.ª série, n.º 74, a p. 323, retifica-se que onde se lê "por despacho da Vogal do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., (INSA) Dr. [nome], de 6 de dezembro de 2023," deve ler-se "por despacho do Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., (INSA), Dr. [nome], de 6 de dezembro de 2023,".
 
 17 de abril de 2024. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

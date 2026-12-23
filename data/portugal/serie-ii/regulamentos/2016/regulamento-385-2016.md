@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Reingresso
 
 3 - Podem requerer o Reingresso os estudantes que:
 
-a) Tenham estado matriculados e inscritos na Escola Superior de Enfermagem de Coimbra, bem como nas ex-Escolas Superior de Enfermagem de Bissaya Barreto e Superior de Enfermagem Dr. Ângelo da Fonseca.
+a) Tenham estado matriculados e inscritos na Escola Superior de Enfermagem de Coimbra, bem como nas ex-Escolas Superior de Enfermagem de Bissaya Barreto e Superior de Enfermagem Dr. [nome].
 
 b) Não tenham estado inscritos no ano letivo anterior àquele em que pretendem reingressar.
 
@@ -183,7 +185,7 @@ a) Boletim de candidatura devidamente preenchido, a fornecer pelos Serviços Adm
 
 b) Fotocópia do Bilhete de Identidade e do N.º de Identificação Fiscal ou Cartão de Cidadão;
 
-c) Historial de candidatura ou Ficha ENES - Documento comprovativo da aprovação nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas pela ESEnfC no âmbito do regime geral de acesso e ingresso ao Ensino Superior, com as respetivas classificações e classificação final do ensino secundário com indicação da média obtida.
+c) Historial de candidatura ou [nome] - Documento comprovativo da aprovação nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas pela ESEnfC no âmbito do regime geral de acesso e ingresso ao Ensino Superior, com as respetivas classificações e classificação final do ensino secundário com indicação da média obtida.
 
 d) Declaração de matrícula e inscrição do estabelecimento de ensino em que esteve inscrito, que comprove a não prescrição, os anos em que esteve inscrito, o estatuto e o regime de estudo aplicado nesses anos de inscrição;
 
@@ -193,7 +195,7 @@ f) Entrega do pré-requisito exigido na Escola Superior de Enfermagem de Coimbra
 
 g) Para os candidatos oriundos de Instituições estrangeiras:
 
-a) Documento que possa ser substituto do Historial de candidatura/Ficha ENES;
+a) Documento que possa ser substituto do Historial de candidatura/[nome];
 
 b) Declaração de matrícula e inscrição do estabelecimento de ensino em que esteve inscrito;
 
@@ -215,7 +217,7 @@ a) Boletim de candidatura devidamente preenchido, a fornecer pelos Serviços Adm
 
 b) Fotocópia do Bilhete de Identidade e do N.º de Identificação Fiscal ou Cartão de Cidadão;
 
-c) Historial de candidatura ou Ficha ENES - Documento comprovativo da aprovação nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas pela ESEnfC no âmbito do regime geral de acesso e ingresso ao Ensino Superior, com as respetivas classificações e classificação final do ensino secundário com indicação da média obtida.
+c) Historial de candidatura ou [nome] - Documento comprovativo da aprovação nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas pela ESEnfC no âmbito do regime geral de acesso e ingresso ao Ensino Superior, com as respetivas classificações e classificação final do ensino secundário com indicação da média obtida.
 
 d) Certidão comprovativa de ser titular de um curso superior, onde conste a classificação final e a data de conclusão e plano curricular do curso;
 
@@ -225,7 +227,7 @@ f) Carta de motivação;
 
 g) Para os candidatos oriundos de Instituições estrangeiras:
 
-a) Documento que possa ser substituto do Historial de candidatura/Ficha ENES ou entregar um Currículo que demonstre possuir competências académicas e profissionais adequadas ao ingresso e progressão no curso de Licenciatura em Enfermagem, que permita ponderar as classificações equivalentes para efeitos de aplicação dos critérios de seriação.
+a) Documento que possa ser substituto do Historial de candidatura/[nome] ou entregar um Currículo que demonstre possuir competências académicas e profissionais adequadas ao ingresso e progressão no curso de Licenciatura em Enfermagem, que permita ponderar as classificações equivalentes para efeitos de aplicação dos critérios de seriação.
 
 b) Declaração do NARIC "National Academic Recognition Information Centre" (na Direção Geral do Ensino Superior) de que o diploma de que é titular é de nível superior no sistema educativo do país em que foi obtido;
 

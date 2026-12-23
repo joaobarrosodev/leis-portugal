@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Após homologação por deliberação de 02/07/2026 do Conselho de Administraç�
 
 Candidatos aprovados:
 
-Filipe Cunha Dias: 19,20 valores;
+[nome]: 19,20 valores;
 
-Ana Margarida Jorge Calmeiro dos Santos: 18,62 valores;
+[nome]: 18,62 valores;
 
-Sara Viana Rodrigues da Silva: 18,13 valores;
+[nome]: 18,13 valores;
 
-Pedro Ruivo Laranjo: 18,16 valores.
+[nome]: 18,16 valores.
 
 A nomeação produz efeitos à data da publicação no Diário da República, ficando exonerado da categoria anterior.
 

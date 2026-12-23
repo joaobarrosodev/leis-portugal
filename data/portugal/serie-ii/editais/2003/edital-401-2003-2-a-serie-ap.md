@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -871,13 +873,13 @@ Formato A3 ... 3,25
 
 12 - Plano Director Municipal e outros planos de ordenamento do território:
 
-12.1 - Extractos das cartas da RAN e REN, do ordenamento de condicionantes, à escala 1:25 000:
+12.1 - Extractos das cartas da [nome], do ordenamento de condicionantes, à escala 1:25 000:
 
 Formato A4, por cada uma ... 5,50
 
 Formato A3, por cada uma ... 8,00
 
-12.2 - Planta de condicionantes, ordenamento, REN e RAN de toda a área do município, à escala de 1:25 000, por cada uma ... 60,00
+12.2 - Planta de condicionantes, ordenamento, [nome] de toda a área do município, à escala de 1:25 000, por cada uma ... 60,00
 
 13 - Fornecimento do livro de obra, cada ... 10,00
 

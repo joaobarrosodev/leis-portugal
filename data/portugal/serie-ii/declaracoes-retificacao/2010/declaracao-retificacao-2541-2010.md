@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2541/2010
 
-Por ter saído com inexactidão o aviso n.º 22623/2010, publicado no Diário da República, 2.ª série, n.º 216, de 8 de Novembro de 2010, rectifica-se que, a p. 55094, onde se lê «Alberto Veloso Fernandes, assistente operacional,» deve ler-se «Alberto Veloso Fernandes, guarda-florestal/mestre principal,».
+Por ter saído com inexactidão o aviso n.º 22623/2010, publicado no Diário da República, 2.ª série, n.º 216, de 8 de Novembro de 2010, rectifica-se que, a p. [número], onde se lê «[nome], assistente operacional,» deve ler-se «[nome], guarda-florestal/mestre principal,».
 
 30 de Novembro de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

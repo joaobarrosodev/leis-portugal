@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1990/2010
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 1701/2010, publicado no Diário da República, 2.ª série, n.º 182, de 17 de Setembro de 2010, rectifica-se que onde se lê «Sara Emanuel da Silva Brandão Ribeiro - autorizada a regressar ao serviço, com início em 4 de Setembro de 2010» deve ler-se «Sara Emanuel da Silva Brandão Ribeiro - autorizada a regressar ao serviço, com início em 1 de Setembro de 2010».
+Por ter saído com inexactidão a deliberação (extracto) n.º 1701/2010, publicado no Diário da República, 2.ª série, n.º 182, de 17 de Setembro de 2010, rectifica-se que onde se lê «[nome] - autorizada a regressar ao serviço, com início em 4 de Setembro de 2010» deve ler-se «[nome] - autorizada a regressar ao serviço, com início em 1 de Setembro de 2010».
 
 22 de Setembro de 2010. - O Presidente do Conselho Administração, Carlos Alberto Vaz.
 

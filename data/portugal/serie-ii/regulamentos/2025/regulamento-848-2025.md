@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ As atividades da Componente de Apoio à Família, adiante designada por CAF favo
 
 ###### Artigo 2.º — Objeto e âmbito
 
-1 - O presente Regulamento aplica-se aos estabelecimentos de Educação e Ensino do Agrupamento de Escolas de Almeida em tudo o que se relacione com a Componente de Apoio à Família - CAF.
+1 - O presente Regulamento aplica-se aos estabelecimentos de Educação e Ensino do Agrupamento de Escolas [nome] em tudo o que se relacione com a Componente de Apoio à Família - CAF.
 
 2 - Considera-se CAF, o conjunto de atividades de natureza lúdico-didática, nomeadamente a implementação de ateliers, a dinamização de jogos, a brincadeira livre entre outras atividades, bem como o auxílio à realização dos trabalhos de casa.
 
@@ -138,13 +140,13 @@ Entende-se por Componente de Apoio à Família - CAF o conjunto de atividades de
 
 ###### Artigo 4.º — Organização e funcionamento
 
-1 - O Município de Almeida é a Entidade Promotora da CAF, celebrando anualmente, para o efeito um Acordo de Colaboração com o Agrupamento de Escolas de Almeida.
+1 - O Município de Almeida é a Entidade Promotora da CAF, celebrando anualmente, para o efeito um Acordo de Colaboração com o Agrupamento de Escolas [nome].
 
 2 - O Município de Almeida pode ainda estabelecer parceria com entidades locais para efeitos de implementação da CAF.
 
 3 - No início do ano letivo deverá ser promovida uma reunião para organização e distribuição de horários, apresentação de planificações da CAF pelos respetivos técnicos dinamizadores e concertação de aspetos logísticos.
 
-4 - A supervisão pedagógica e a avaliação das atividades da CAF nos períodos letivos, são da responsabilidade do Conselho Pedagógico do Agrupamento de Escolas de Almeida.
+4 - A supervisão pedagógica e a avaliação das atividades da CAF nos períodos letivos, são da responsabilidade do Conselho Pedagógico do Agrupamento de Escolas [nome].
 
 5 - A inscrição na CAF é realizada através de um formulário próprio, facultado pela Entidade Promotora (Município de Almeida - Subunidade de Educação, Desporto e Juventude) ao Professor Titular de Turma, no início do ano letivo.
 
@@ -216,7 +218,7 @@ f) Outros acontecimentos excecionais e de força maior que obriguem ao encerrame
 
 1 - Compete ao Município designar os técnicos dinamizadores da CAF.
 
-2 - O Município deve informar o Agrupamento de Escolas de Almeida sobre a constituição da equipa de técnicos dinamizadores.
+2 - O Município deve informar o Agrupamento de Escolas [nome] sobre a constituição da equipa de técnicos dinamizadores.
 
 ###### Artigo 7.º — Dos professores titulares
 
@@ -238,7 +240,7 @@ Compete aos professores titulares de turma:
 
 Compete aos técnicos dinamizadores:
 
-1 - Desenvolver a sua atividade de acordo com a planificação e o caráter lúdico implícito na mesma, com profissionalismo e respeito pelo presente Regulamento e pelo Regulamento Interno do Agrupamento de Escolas de Almeida;
+1 - Desenvolver a sua atividade de acordo com a planificação e o caráter lúdico implícito na mesma, com profissionalismo e respeito pelo presente Regulamento e pelo Regulamento Interno do Agrupamento de Escolas [nome];
 
 2 - Utilizar materiais adequados e apropriados, da Entidade Promotora, para promover e realizar as atividades;
 
@@ -360,7 +362,7 @@ Todos os casos omissos ou alguma dúvida que seja suscitada no presente Regulame
 
 ###### Artigo 16.º — Entrada em vigor
 
-1 - Este Regulamento será comunicado a todos os membros da comunidade educativa e integrará o Regulamento Interno do Agrupamento de Escolas de Almeida, como anexo do mesmo.
+1 - Este Regulamento será comunicado a todos os membros da comunidade educativa e integrará o Regulamento Interno do Agrupamento de Escolas [nome], como anexo do mesmo.
 
 2 - O presente Regulamento entrará em vigor após a sua publicação no Diário da República.
 

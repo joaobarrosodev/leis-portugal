@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 873/2002. - Por deliberação de 11 de Março de 2002 do conselho directivo:
 
-Raquel Sofia Martins Galrão Madeira, Jorge Manuel Gaspar Casaleiro e Filipa Rama de Albuquerque, assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 10 de Março de 2002.
+[nome], [nome], assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 10 de Março de 2002.
 
-Rute Alexandra Bernardes Pimenta, assistente administrativa vinculada ao Instituto de Solidariedade e Segurança Social - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 19 de Março de 2002.
+[nome], assistente administrativa vinculada ao Instituto de Solidariedade e Segurança Social - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 19 de Março de 2002.
 
-Zélia Maria Ferreira Canais Paulino, assistente administrativa vinculada ao Instituto de Solidariedade e Segurança Social - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 20 de Março de 2002.
+[nome], assistente administrativa vinculada ao Instituto de Solidariedade e Segurança Social - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Coimbra, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 20 de Março de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

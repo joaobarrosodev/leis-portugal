@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1253098:por
 title: Declaração de Rectificação n.º 2120/2010
 short_title: null
-summary: Rectifica e anula o nome Matilde Rosa Correia da Silva na lista de alteração de posição remuneratória
+summary: Rectifica e anula o nome [nome] na lista de alteração de posição remuneratória
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2120/2010
 
-Por ter saído com inexactidão no despacho n.º 15094/2010, no Diário da República, 2.ª série, n.º 193, de 4 de Outubro de 2010, o nome Matilde Rosa Correia da Silva - posição 4.ª - nível 23 - data: 2010-04-01, deve considerar-se sem efeito a sua inclusão na referida lista.
+Por ter saído com inexactidão no despacho n.º 15094/2010, no Diário da República, 2.ª série, n.º 193, de 4 de Outubro de 2010, o nome [nome] - posição 4.ª - nível 23 - data: 2010-04-01, deve considerar-se sem efeito a sua inclusão na referida lista.
 
 14 de Outubro de 2010. - A Directora, Fernanda da Piedade Martins Chilrito Mendes Bernardo.
 

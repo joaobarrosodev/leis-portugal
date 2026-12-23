@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Regulamento Municipal de Atribuição dos Donativos Financeiros - Conta Solidár
 
 Nota Justificativa
 
-Na sequência dos grandes incêndios que deflagraram nos dias 15 e 16 de outubro de 2017 e que afetaram gravemente o concelho de Tondela, provocando, para além da lamentável perda de uma vida humana, outras consequências trágicas, tais como a destruição total e/ou parcial de habitações, traduzidas à data em 223 primeiras habitações, destruição total e/ou parcial de unidades industriais, explorações agropecuárias, florestais e agrícolas, bem como a morte de diversas espécies de animais e de fauna, a sociedade civil reuniu-se com vista a tomar medidas concretas de auxílio às populações afetadas, o que conduziu a que o Município de Tondela tenha respondido a esse apelo e procedido à abertura, em 17 de outubro de 2017, da Conta de Solidária «Reabilitar Tondela», com o IBAN PT50003508160005222503091, cuja entidade gestora é o Município de Tondela, através do seu órgão executivo, a Câmara Municipal de Tondela.
+Na sequência dos grandes incêndios que deflagraram nos dias 15 e 16 de outubro de 2017 e que afetaram gravemente o concelho de Tondela, provocando, para além da lamentável perda de uma vida humana, outras consequências trágicas, tais como a destruição total e/ou parcial de habitações, traduzidas à data em 223 primeiras habitações, destruição total e/ou parcial de unidades industriais, explorações agropecuárias, florestais e agrícolas, bem como a morte de diversas espécies de animais e de fauna, a sociedade civil reuniu-se com vista a tomar medidas concretas de auxílio às populações afetadas, o que conduziu a que o Município de Tondela tenha respondido a esse apelo e procedido à abertura, em 17 de outubro de 2017, da Conta de Solidária «Reabilitar Tondela», com o IBAN [número], cuja entidade gestora é o Município de Tondela, através do seu órgão executivo, a Câmara Municipal de Tondela.
 
 A abertura da referida Conta Solidária por parte do Município visou assegurar a realização do direito social fundamental constitucionalmente consagrado no artigo 65.º da Constituição da República Portuguesa, que é o direito à habitação, e que expressamente determina que todos têm direito, para si e para a sua família, a uma habitação de dimensão adequada, em condições de higiene e conforto, que preserve a intimidade pessoal e a privacidade familiar e que é dever do Estado assegurar a todos o direito à habitação, em colaboração com as autarquias locais.
 

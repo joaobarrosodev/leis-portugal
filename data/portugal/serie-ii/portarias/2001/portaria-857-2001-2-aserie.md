@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 # Portaria n.º 857/2001 (2.ª série)
 
-Portaria n.º 857/2001 (2.ª série). - Considerando que o Estado celebrou com a Albano Retério Neves Alves - Distribuição de Papel, S. A., os contratos públicos de aprovisionamento n.os 911 000, 911 001, 911 002, 911 003, 911 004, 911 005 e 911 006 (papel para fotocópia), 911 032 (papel para duplicador a stencil), 911 034 e 911 035 (papel para impressão em offset), 911 037 (formulário contínuo), 911 040 (sobrescritos e bolsas), 911 042 (pastas de arquivo), 911 050 (toalhas de mão) e 911 055 (rolo de papel para marquesa), todos homologados pela [Portaria n.º 906/99](https://diariodarepublica.pt/dr/detalhe/portaria/906-1999-662116), de 27 de Agosto;
+Portaria n.º 857/2001 (2.ª série). - Considerando que o Estado celebrou com a [nome] - Distribuição de Papel, S. A., os contratos públicos de aprovisionamento n.os 911 000, 911 001, 911 002, 911 003, 911 004, 911 005 e 911 006 (papel para fotocópia), 911 032 (papel para duplicador a stencil), 911 034 e 911 035 (papel para impressão em offset), 911 037 (formulário contínuo), 911 040 (sobrescritos e bolsas), 911 042 (pastas de arquivo), 911 050 (toalhas de mão) e 911 055 (rolo de papel para marquesa), todos homologados pela [Portaria n.º 906/99](https://diariodarepublica.pt/dr/detalhe/portaria/906-1999-662116), de 27 de Agosto;
 
-Considerando que a Albano Retério Neves Alves, S. A., procedeu a uma reestruturação económica e financeira, na sequência da qual foi constituída a sociedade comercial anónima Albano Retério Neves Alves - Distribuição de Papel, S. A.;
+Considerando que a [nome], S. A., procedeu a uma reestruturação económica e financeira, na sequência da qual foi constituída a sociedade comercial anónima [nome] - Distribuição de Papel, S. A.;
 
-Considerando que nos termos do n.º 1 do artigo 68.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a Albano Retério Neves Alves, S. A., solicitou à Direcção-Geral do Património autorização para ceder a sua posição contratual nos contratos supracitados a favor da Albano Retério Neves Alves - Distribuição de Papel, S. A., tendo para o efeito sido cumpridos os formalismos contidos nas alíneas a) e b) do n.º 2 do mesmo artigo:
+Considerando que nos termos do n.º 1 do artigo 68.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a [nome], S. A., solicitou à Direcção-Geral do Património autorização para ceder a sua posição contratual nos contratos supracitados a favor da [nome] - Distribuição de Papel, S. A., tendo para o efeito sido cumpridos os formalismos contidos nas alíneas a) e b) do n.º 2 do mesmo artigo:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar a cessão da posição contratual a favor da Albano Retério Neves Alves - Distribuição de Papel, S. A., relativamente aos contratos públicos de aprovisionamento n.os 911 000, 911 001, 911 002, 911 003, 911 004, 911 005 e 911 006 (papel para fotocópia), 911 032 (papel para duplicador a stencil), 911 034 e 911 035 (papel para impressão em offset), 911 037 (formulário contínuo), 911 040 (sobrescritos e bolsas), 911 042 (pastas de arquivo), 911 050 (toalhas de mão) e 911 055 (rolo de papel para marquesa), todos homologados pela [Portaria n.º 906/99](https://diariodarepublica.pt/dr/detalhe/portaria/906-1999-662116), de 27 de Agosto, em que é cedente a Albano Retério Neves Alves, S. A.
+1.º Autorizar a cessão da posição contratual a favor da [nome] - Distribuição de Papel, S. A., relativamente aos contratos públicos de aprovisionamento n.os 911 000, 911 001, 911 002, 911 003, 911 004, 911 005 e 911 006 (papel para fotocópia), 911 032 (papel para duplicador a stencil), 911 034 e 911 035 (papel para impressão em offset), 911 037 (formulário contínuo), 911 040 (sobrescritos e bolsas), 911 042 (pastas de arquivo), 911 050 (toalhas de mão) e 911 055 (rolo de papel para marquesa), todos homologados pela [Portaria n.º 906/99](https://diariodarepublica.pt/dr/detalhe/portaria/906-1999-662116), de 27 de Agosto, em que é cedente a [nome], S. A.
 
 2.º A presente portaria produz efeitos a partir da data da sua publicação.
 

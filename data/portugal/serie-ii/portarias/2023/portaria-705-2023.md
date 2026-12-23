@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ O Instituto de Informática, I. P. (II, I. P.), é um instituto público que, no
 
 A segurança social procedeu, ao longo dos últimos anos, à consolidação e otimização dos processos de gestão centralizada das áreas de negócio, construindo o Sistema de Informação da Segurança Social (SISS), único, nacional e integrado, posicionando-se como a principal ferramenta tecnológica de suporte à atividade das instituições gestoras dos processos que consubstanciam a garantia de direitos e deveres de cidadãos e empresas.
 
-Neste âmbito, o II, I. P., utiliza a solução EasyVista como solução ITSM para suportar a gestão por processos ISO 20000, tornando-se necessário adquirir as atualizações/correções de software disponibilizadas e novas versões da solução EasyVista (continuidade do produto), bem como locar o produto EasyVista ITSM SelfHelp que são críticos para este Instituto.
+Neste âmbito, o II, I. P., utiliza a solução EasyVista como solução ITSM para suportar a gestão por processos ISO 20000, tornando-se necessário adquirir as atualizações/correções de software disponibilizadas e novas versões da solução EasyVista (continuidade do produto), bem como locar o produto [nome] que são críticos para este Instituto.
 
 Adicionalmente é necessário adquirir os respetivos serviços de upgrade de versão da solução, para assegurar o apoio do fornecedor na instalação e configuração de novas versões numa arquitetura redundante always on (para garantir o plano de continuidade de negócio) e adquirir as licenças do módulo de gestão de conhecimento para a solução ITSM, para dotar a solução destas funcionalidades.
 

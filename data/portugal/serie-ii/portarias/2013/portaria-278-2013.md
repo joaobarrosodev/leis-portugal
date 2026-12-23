@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O antigo convento franciscano do Senhor Santo Cristo da Fraga teve origem numa e
 
 Do santuário, de anacrónica estrutura maneirista, destacam-se a frontaria da igreja, que constitui um dos edifícios mais eruditos da Província, e os retábulos do interior, de talha dourada barroca, rococó e revivalista. Ainda subsistem a Casa da Romagem, a conduta de água e a estrutura básica das dependências conventuais, caracterizadas pela depuração arquitetônica própria dos franciscanos, embora o claustro tenha sido desmontado, encontrando-se atualmente no Museu do Caramulo.
 
-Apesar das grandes alterações efetuadas ao longo dos séculos, e do estado de degradação de parte das estruturas, o que resta do Santuário do Senhor Santo Cristo da Fraga apresenta ainda evidente interesse histórico e patrimonial, acrescido pelo facto de aí se terem recolhido franciscanos de vulto, como Frei Joaquim de Santa Rosa Viterbo ou Frei Francisco dos Prazeres Maranhão.
+Apesar das grandes alterações efetuadas ao longo dos séculos, e do estado de degradação de parte das estruturas, o que resta do Santuário do Senhor Santo Cristo da Fraga apresenta ainda evidente interesse histórico e patrimonial, acrescido pelo facto de aí se terem recolhido franciscanos de vulto, como [nome] ou [nome].
 
 A classificação do Conjunto constituído pelo Santuário do Senhor Santo Cristo da Fraga, ruínas do antigo convento, conduta de água e Casa de Romagem reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e paisagística.
 

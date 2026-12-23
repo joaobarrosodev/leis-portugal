@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Manda o Governo, pela Secretária de Estado do Tesouro e Finanças, o seguinte:
 
 Os n.os 1.º e 2.º da portaria n.º 223/2005 (2.ª série), publicada no Diário da República, 2.ª série, n.º 36, de 21 de Fevereiro de 2005, passam a ter a seguinte redacção:
 
-"1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Centro Social da Cova e Gala da parcela de terreno, com a área de 15 000 m2, a desanexar do prédio rústico denominado "Mata do Cabedelo", freguesia de Lavos, concelho da Figueira da Foz, que se encontra inscrito na matriz predial rústica sob o artigo 5250, descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º 00330/290486 e registado, a favor do Estado, pela inscrição G-1.
+"1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Centro Social da Cova e Gala da parcela de terreno, com a área de 15 000 m2, a desanexar do prédio rústico denominado "Mata do Cabedelo", freguesia de Lavos, concelho da Figueira da Foz, que se encontra inscrito na matriz predial rústica sob o artigo [número], descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º [número] e registado, a favor do Estado, pela inscrição G-1.
 
 2.º O prazo de 90 dias estabelecido no n.º 5.º da portaria n.º 891/2004 (2.ª série), publicada no Diário da República, 2.ª série, n.º 192, de 16 de Agosto de 2004, conta-se a partir da data de publicação da presente portaria."
 

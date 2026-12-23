@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,19 +194,19 @@ Presidente - Maria Amélia Meireles Lima da Costa Peres Correia, presidente do c
 
 Vogais efectivos:
 
-Gilberta Margarida de Medeiros Pavão Nunes Rocha, professora catedrática da Universidade dos Açores.
+[nome], professora catedrática da Universidade dos Açores.
 
-Ana Margarida de Seabra Nunes de Almeida, investigadora principal do Instituto de Ciências Sociais da Universidade de Lisboa.
+[nome], investigadora principal do Instituto de Ciências Sociais da Universidade de Lisboa.
 
-João Paulo dos Santos de Pina Cabral, investigador principal do Instituto de Ciências Sociais da Universidade de Lisboa.
+[nome], investigador principal do Instituto de Ciências Sociais da Universidade de Lisboa.
 
 Vogais suplentes:
 
-Isabel Maria Pimentel Carvalho Guerra, professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
+[nome], professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Graça Maria Gouveia da Silva Carapinheiro, professora associada do Departamento de Sociologia do Instituto Superior de Ciências Sociais do Trabalho e da Empresa.
+[nome], professora associada do Departamento de Sociologia do Instituto Superior de Ciências Sociais do Trabalho e da Empresa.
 
-Miguel de Matos Castanheira do Vale Almeida, professor associado com agregação do Instituto Superior de Ciências Sociais do Trabalho e da Empresa.
+[nome], professor associado com agregação do Instituto Superior de Ciências Sociais do Trabalho e da Empresa.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Deliberação n.º 38/2000 - AP. - Por deliberação do conselho de administraç
 
 Celebrados contratos de trabalho a termo certo, pelo prazo de três meses, renováveis por igual período, se necessário, ao abrigo do disposto no n.º 3, artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro e acrescentado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercerem funções de auxiliar de acção médica, remuneração correspondente ao índice 130 do grupo de pessoal auxiliar, com início em 1 de Setembro de 1999, por urgente conveniência de serviço, com os seguintes trabalhadores (não carecem de fiscalização prévia do Tribunal de Contas):
 
-António Manuel dos Santos Pereira.
+[nome].
 
-Carla Alexandra Ferreira Figueiredo.
+[nome].
 
-Nuno Miguel Azevedo Santos.
+[nome].
 
-Rui Filipe Marques Ferreira Felícia Mendes.
+[nome].
 
 25 de Novembro de 1999. - O Chefe de Repartição de Pessoal, António Martins da Silva.

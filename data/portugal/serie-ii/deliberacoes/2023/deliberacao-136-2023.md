@@ -34,7 +34,9 @@ legal_status_basis:
     detail: 'a [Deliberação n.º 662/2019], de 31 de maio, a [Deliberação n.º 1081/2019], de 11 de outubro, a [Deliberação
       n.º 499/2020], de 21 de abril, a [Deliberação n.º 857/2021], de 13 de agosto, [Deliberação n.º 1185/2021], de 16 de
       novembro, [Deliberação n.º 1186/2021], de 16 de novembro, [Deliberação n.º '
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 17 de janeiro de 2023: Delegação de competências do Conselho de Gestão no Diretor da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os 1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, no Diretor da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra, Doutor Vasco Parreiral Simões Vaz, com possibilidade de subdelegação, nos termos da lei, exceto se estiver expressamente indicado o contrário, no que ao âmbito da Unidade Orgânica diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os 1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, no Diretor da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra, Doutor [nome], com possibilidade de subdelegação, nos termos da lei, exceto se estiver expressamente indicado o contrário, no que ao âmbito da Unidade Orgânica diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 

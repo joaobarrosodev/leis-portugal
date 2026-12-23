@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,57 +130,57 @@ Onde se lê:
 
 «Referência A: profissão de análises clínicas e de saúde pública:
 
-Presidente - Maria João Larcher Nunes Abranches Monteiro, TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Distrital da Figueira da Foz.
+Presidente - [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Distrital da Figueira da Foz.
 
-1.ª vogal efetiva: Maria de Fátima Moreira Fernandes Amado, TSDT especialista da profissão de análises clínicas e de saúde pública do Instituto Português de Oncologia - Porto, E. P. E.
+1.ª vogal efetiva: [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Instituto Português de Oncologia - Porto, E. P. E.
 
-2.ª vogal efetiva: Maria Helena Gomes Rodrigues, TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Santa Maria Maior, E. P. E.
+2.ª vogal efetiva: [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Santa Maria Maior, E. P. E.
 
-1.ª vogal suplente: Maria de Lurdes Ventura Machado, TSDT especialista da profissão de análises clínicas e de saúde pública do Centro Hospitalar do Médio Ave, E. P. E.
+1.ª vogal suplente: [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Centro Hospitalar do Médio Ave, E. P. E.
 
-2.ª vogal suplente: Isabel Maria Rodrigues Alves Nogueira de Oliveira, coordenadora de cardiopneumologia do Hospital da Senhora da Oliveira - Guimarães, E. P. E.»
+2.ª vogal suplente: [nome], coordenadora de cardiopneumologia do Hospital da Senhora da Oliveira - Guimarães, E. P. E.»
 
 deve ler-se:
 
 «Referência A: profissão de análises clínicas e de saúde pública:
 
-Presidente - Maria João Larcher Nunes Abranches Monteiro, TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Distrital da Figueira da Foz.
+Presidente - [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Hospital Distrital da Figueira da Foz.
 
-1.ª vogal efetiva: Maria de Fátima Moreira Fernandes Amado, TSDT especialista da profissão de análises clínicas e de saúde pública do Instituto Português de Oncologia - Porto, E. P. E.
+1.ª vogal efetiva: [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Instituto Português de Oncologia - Porto, E. P. E.
 
-2.ª vogal efetiva: Maria Helena Gomes Rodrigues, TSDT especialista da profissão de Análises Clínicas e de Saúde Pública do Hospital Santa Maria Maior, E. P. E.
+2.ª vogal efetiva: [nome], TSDT especialista da profissão de Análises Clínicas e de Saúde Pública do Hospital Santa Maria Maior, E. P. E.
 
-1.ª vogal suplente: Maria de Lurdes Ventura Machado, TSDT especialista da profissão de análises clínicas e de saúde pública do Centro Hospitalar do Médio Ave, E. P. E.
+1.ª vogal suplente: [nome], TSDT especialista da profissão de análises clínicas e de saúde pública do Centro Hospitalar do Médio Ave, E. P. E.
 
-2.ª vogal suplente: Luís Miguel Caetano Martins, TSDT especialista área análises clínicas e saúde pública -Hospital Distrital da Figueira da Foz, E. P. E.»
+2.ª vogal suplente: [nome], TSDT especialista área análises clínicas e saúde pública -Hospital Distrital da Figueira da Foz, E. P. E.»
 
 Onde se lê:
 
 «Referência E: profissão de ortóptica:
 
-Presidente - Maria Luciana Mateus Pastor, TSDT especialista da profissão de ortóptica do Hospital do Espírito Santo Évora.
+Presidente - [nome], TSDT especialista da profissão de ortóptica do Hospital do Espírito Santo Évora.
 
-1.ª vogal efetiva - Fátima Olívia Peixoto Cardoso de Oliveira Gomes Leite, TSDT especialista da profissão de ortóptica do Hospital de Braga, E. P. E.
+1.ª vogal efetiva - [nome], TSDT especialista da profissão de ortóptica do Hospital de Braga, E. P. E.
 
-2.ª vogal efetiva - Maria Isabel Garcia Vitorino Mendes, TSDT especialista da profissão de ortóptica da Unidade Local de Saúde do Alto Minho, E. P. E.
+2.ª vogal efetiva - [nome], TSDT especialista da profissão de ortóptica da Unidade Local de Saúde do Alto Minho, E. P. E.
 
-1.ª vogal suplente - Teresa Mendonça, TSDT especialista da profissão de ortóptica do Hospital Dr. Nélio Mendonça - Madeira.
+1.ª vogal suplente - [nome], TSDT especialista da profissão de ortóptica do Hospital Dr. Nélio [nome] - Madeira.
 
-2.º vogal suplente - Ernesto José Belo de Oliveira Pinto, TSDT especialista da profissão de ortóptica do Centro Hospitalar e Universitário de Coimbra, E. P. E.»
+2.º vogal suplente - [nome], TSDT especialista da profissão de ortóptica do Centro Hospitalar e Universitário de Coimbra, E. P. E.»
 
 deve ler-se:
 
 «Referência E: profissão de ortóptica:
 
-Presidente - Maria Luciana Mateus Pastor, TSDT especialista da profissão de ortóptica do Hospital do Espírito Santo Évora.
+Presidente - [nome], TSDT especialista da profissão de ortóptica do Hospital do Espírito Santo Évora.
 
-1.ª vogal efetiva - Fátima Olívia Peixoto Cardoso de Oliveira Gomes Leite, TSDT especialista da profissão de ortóptica do Hospital de Braga, E. P. E.
+1.ª vogal efetiva - [nome], TSDT especialista da profissão de ortóptica do Hospital de Braga, E. P. E.
 
-2.ª vogal efetivo - Ernesto José Belo de Oliveira Pinto, TSDT especialista da profissão de ortóptica do Centro Hospitalar e Universitário de Coimbra, E. P. E.
+2.ª vogal efetivo - [nome], TSDT especialista da profissão de ortóptica do Centro Hospitalar e Universitário de Coimbra, E. P. E.
 
-1.ª vogal suplente - Teresa Mendonça, TSDT especialista da profissão de ortóptica do Hospital Dr. Nélio Mendonça - Madeira.
+1.ª vogal suplente - [nome], TSDT especialista da profissão de ortóptica do Hospital Dr. Nélio [nome] - Madeira.
 
-2.º vogal suplente - Maria Isabel Garcia Vitorino Mendes, TSDT especialista da profissão de ortóptica da Unidade Local de Saúde do Alto Minho, E. P. E.»
+2.º vogal suplente - [nome], TSDT especialista da profissão de ortóptica da Unidade Local de Saúde do Alto Minho, E. P. E.»
 
 3 de fevereiro de 2022. - A Diretora do Serviço de Recursos Humanos, Maria Fernanda de Magalhães Andrade.
 

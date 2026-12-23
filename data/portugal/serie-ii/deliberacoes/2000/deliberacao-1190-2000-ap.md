@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1190/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 24 de Maio de 2000:
 
-Autorizada a transferência de Maria Belmira Oliveira Santos Flores, assistente administrativa especialista, do quadro do Centro Psiquiátrico de Recuperação de Montachique, para o quadro do Hospital de D. Estefânia, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, a qual só se efectuará a partir da data em que se verificar a mudança da gestão do Centro Psiquiátrico de Recuperação de Montachique. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Autorizada a transferência de [nome], assistente administrativa especialista, do quadro do Centro Psiquiátrico de Recuperação de Montachique, para o quadro do Hospital de D. Estefânia, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, a qual só se efectuará a partir da data em que se verificar a mudança da gestão do Centro Psiquiátrico de Recuperação de Montachique. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Junho de 2000. - A Administrador-Delegada, Teresa Sustelo.

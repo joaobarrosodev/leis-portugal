@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Declaração de rectificação n.º 928/2011
 
 Por ter sido publicado com inexactidão o aviso n.º 2528/2010, publicado no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2010, rectifica-se que onde se lê:
 
-«Maria Leonor Tomé Ferreira da Rosa, Assistente Operacional, com a posição remuneratória entre a 2.ª e a 3.ª, índice remuneratório entre o 2 e 3 e montante pecuniário de 549,25 (euro), passou para a posição remuneratória 3.ª, nível remuneratório 3 e montante pecuniário de 583,58 (euro);
+«[nome], Assistente Operacional, com a posição remuneratória entre a 2.ª e a 3.ª, índice remuneratório entre o 2 e 3 e montante pecuniário de 549,25 (euro), passou para a posição remuneratória 3.ª, nível remuneratório 3 e montante pecuniário de 583,58 (euro);
 
-José Manuel Neves Maia Rosa, Assistente Operacional, com a posição remuneratória entre a 3.ª e a 4.ª, índice remuneratório entre o 3 e 4 e montante pecuniário de 600,74 (euro), passou para a posição remuneratória 4.ª, nível remuneratório 4 e montante pecuniário de 635,07 (euro);
+[nome], Assistente Operacional, com a posição remuneratória entre a 3.ª e a 4.ª, índice remuneratório entre o 3 e 4 e montante pecuniário de 600,74 (euro), passou para a posição remuneratória 4.ª, nível remuneratório 4 e montante pecuniário de 635,07 (euro);
 
-Maria Adélia Fonseca Pratas Fonseca, Assistente Técnico, com a posição remuneratória entre a 4.ª e a 5.ª, índice remuneratório entre o 9 e 10 e montante pecuniário de 923,42 (euro), passou para a posição remuneratória entre a 5.ª e 6.ª, nível remuneratório entre o 10 e o 11 e montante pecuniário de 995,51 (euro).»
+[nome], Assistente Técnico, com a posição remuneratória entre a 4.ª e a 5.ª, índice remuneratório entre o 9 e 10 e montante pecuniário de 923,42 (euro), passou para a posição remuneratória entre a 5.ª e 6.ª, nível remuneratório entre o 10 e o 11 e montante pecuniário de 995,51 (euro).»
 
 deve ler-se:
 
-«José Manuel Neves Maia Rosa, assistente operacional, com a posição remuneratória entre a 3.ª e a 4.ª, índice remuneratório entre o 3 e 4 e montante pecuniário de (euro) 600,74, passou para a posição remuneratória 4.ª, nível remuneratório 4 e montante pecuniário de (euro) 635,07;
+«[nome], assistente operacional, com a posição remuneratória entre a 3.ª e a 4.ª, índice remuneratório entre o 3 e 4 e montante pecuniário de (euro) 600,74, passou para a posição remuneratória 4.ª, nível remuneratório 4 e montante pecuniário de (euro) 635,07;
 
-Maria Adélia Fonseca Pratas Fonseca, assistente técnico, com a posição remuneratória entre a 4.ª e a 5.ª, índice remuneratório entre o 9 e 10 e montante pecuniário de (euro) 923,42, passou para a posição remuneratória a 6.ª, nível remuneratório 11 e montante pecuniário de (euro) 995,51»
+[nome], assistente técnico, com a posição remuneratória entre a 4.ª e a 5.ª, índice remuneratório entre o 9 e 10 e montante pecuniário de (euro) 923,42, passou para a posição remuneratória a 6.ª, nível remuneratório 11 e montante pecuniário de (euro) 995,51»
 
 28 de Março de 2011. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 

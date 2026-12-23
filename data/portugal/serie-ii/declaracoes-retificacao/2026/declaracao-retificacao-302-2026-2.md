@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 302/2026/2
 
-Retificação do [Aviso n.º 4264/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4264-2026-1062231835), publicado no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2026, relativo à designação em comissão de serviço para o cargo de chefe de divisão de Ação Cultural, Juventude e Artes Performativas de Maria José da Silva Santos Albuquerque.
+Retificação do [Aviso n.º 4264/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4264-2026-1062231835), publicado no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2026, relativo à designação em comissão de serviço para o cargo de chefe de divisão de Ação Cultural, Juventude e Artes Performativas de [nome].
 
 Onde se lê:
 

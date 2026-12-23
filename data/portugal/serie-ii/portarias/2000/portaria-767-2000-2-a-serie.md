@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ validation:
 
 # Portaria n.º 767/2000 (2.ª série)
 
-Portaria n.º 767/2000 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea c), 3.º, 7.º, n.º 1, e 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 982/81](https://diariodarepublica.pt/dr/detalhe/portaria/982-1981-568481), de 18 de Novembro, nomear o sargento-chefe de cavalaria (01264479) Fernando Manuel Filipe Matias para o cargo de "amanuense/arquivista" da Representação Nacional de Ligação junto do Quartel-General do Comando Supremo Aliado do Atlântico, em Washington, Estados Unidos da América, em substituição do sargento-ajudante de cavalaria (09521386) António Maria Batista do Nascimento, que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Julho de 2000. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 767/2000 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea c), 3.º, 7.º, n.º 1, e 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 982/81](https://diariodarepublica.pt/dr/detalhe/portaria/982-1981-568481), de 18 de Novembro, nomear o sargento-chefe de cavalaria ([número]) [nome] para o cargo de "amanuense/arquivista" da Representação Nacional de Ligação junto do Quartel-General do Comando Supremo Aliado do Atlântico, em Washington, Estados Unidos da América, em substituição do sargento-ajudante de cavalaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Julho de 2000. (Isenta de visto do Tribunal de Contas.)
 
 27 de Abril de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

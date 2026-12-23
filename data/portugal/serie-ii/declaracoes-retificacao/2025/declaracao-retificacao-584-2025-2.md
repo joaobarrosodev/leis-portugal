@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter saído com inexatidão o Despacho n.º 6145/2025, o qual foi publicado n
 
 Onde se lê:
 
-«Nos termos do disposto no artigo 42.º, n.º 2 do Código de Procedimento Administrativo e havendo necessidade de assegurar o normal funcionamento do Conselho Regional do Porto da Ordem dos Advogados nas minhas ausências e impedimentos, designo para me substituir o Dr. Daniel Cardoso da Fonseca.»
+«Nos termos do disposto no artigo 42.º, n.º 2 do Código de Procedimento Administrativo e havendo necessidade de assegurar o normal funcionamento do Conselho Regional do Porto da Ordem dos Advogados nas minhas ausências e impedimentos, designo para me substituir o Dr. [nome].»
 
 deve ler-se:
 
-«Nos termos do disposto no artigo 42.º, n.º 2 do Código de Procedimento Administrativo e havendo necessidade de assegurar o normal funcionamento do Centro de Estágio do Conselho Regional do Porto da Ordem dos Advogados nas minhas ausências e impedimentos, designo para me substituir o Dr. Daniel Cardoso da Fonseca.»
+«Nos termos do disposto no artigo 42.º, n.º 2 do Código de Procedimento Administrativo e havendo necessidade de assegurar o normal funcionamento do Centro de Estágio do Conselho Regional do Porto da Ordem dos Advogados nas minhas ausências e impedimentos, designo para me substituir o Dr. [nome].»
 
 17 de junho de 2025. - O Presidente do Centro de Estágio do Conselho Regional do Porto da Ordem dos Advogados, Jorge Barros Mendes.
 

@@ -4,7 +4,7 @@ id: pt:dre:3338950:por
 title: Resolução n.º 22/2010
 short_title: null
 summary: Aprova os Planos de Emergência Externos de Ílhavo e do Complexo Industrial do Barreiro e os Planos de Emergência
-  Externos dos estabelecimentos Bayer Crospscience, Chemetall, S. A., e Digal, S. A.
+  Externos dos estabelecimentos [nome], Chemetall, S. A., e Digal, S. A.
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Assim, nos termos da citada norma da Lei de Bases de Protecção Civil e no resp
 
 1 - Aprovar os Planos de Emergência Externos de Ílhavo e do Complexo Industrial do Barreiro, com a recomendação de que os mesmos sejam revistos no prazo máximo de um ano;
 
-2 - Aprovar os Planos de Emergência Externos dos estabelecimentos Bayer Crospscience, Chemetall, S. A., e Digal, S. A.
+2 - Aprovar os Planos de Emergência Externos dos estabelecimentos [nome], Chemetall, S. A., e Digal, S. A.
 
 Os referidos Planos de Emergência Externos entram em vigor no primeiro dia útil seguinte à publicação da presente Resolução no Diário da República, nos termos do n.º 12 do artigo 4.º da [Resolução n.º 25/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/25-2008-3086255), de 18 de Julho, da Comissão Nacional de Protecção Civil.
 

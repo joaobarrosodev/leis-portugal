@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 624/2011
 
-Regulamento pedagógico do 1.º ciclo de estudos do curso de licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento pedagógico do 1.º ciclo de estudos do curso de licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -118,7 +120,7 @@ Regulamento pedagógico do 1.º ciclo de estudos do curso de licenciatura em Enf
 
 ###### Artigo 2.º — Âmbito e aplicação
 
-1 - Este regulamento aplica-se ao 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves, estabelecendo um conjunto de normas e orientações gerais sobre o processo pedagógico e as relações entre os membros da comunidade escolar, tendo em vista a promoção da qualidade pedagógica.
+1 - Este regulamento aplica-se ao 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome], estabelecendo um conjunto de normas e orientações gerais sobre o processo pedagógico e as relações entre os membros da comunidade escolar, tendo em vista a promoção da qualidade pedagógica.
 
 ###### Artigo 3.º — Conceitos
 
@@ -396,7 +398,7 @@ b) Para os estudantes que, apesar de terem obtido nota igual ou superior a 10 (d
 
 1 - Consideram-se regimes especiais, todos aqueles que estão previstos na legislação em vigor.
 
-2 - Todas as situações/regimes especiais serão objecto de regulamentação própria a aprovar pelos órgãos competentes Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+2 - Todas as situações/regimes especiais serão objecto de regulamentação própria a aprovar pelos órgãos competentes Escola Superior de Enfermagem Dr. [nome].
 
 ###### Artigo 23.º — Requisitos para a realização de provas de avaliação
 

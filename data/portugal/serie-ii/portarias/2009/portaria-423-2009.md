@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2123959:por
 title: Portaria n.º 423/2009
 short_title: null
-summary: Rectificação da antiguidade do Tenente NIM 15353494, António Coimbra
+summary: Rectificação da antiguidade do Tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por portaria de 13 de Novembro de 2008 de S. Exa. o General Chefe do Estado-Maior do Exército, nos termos do n.º 1 do artigo 178.º e do n.º 2 do artigo 213.º do EMFAR, foi rectificada a antiguidade nos postos de Alferes e Tenente, do:
 
-TEN VET 15353494, António Pedro Borges Oliveira Coimbra.
+TEN VET [número], [nome].
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2003;
 

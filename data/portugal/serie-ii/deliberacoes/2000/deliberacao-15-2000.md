@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ De acordo com o estipulado no artigo 23.º do [Decreto-Lei n.º 155/92](https://
 
 1) Delegar no presidente do conselho administrativo, Dr. Rui Jorge da Silva Antunes, as competências que lhe são atribuídas para a prática de todos os actos decisórios, no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-2) Delegar no vice-presidente do conselho administrativo, Dr. Manuel Guerra da Silva, a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
+2) Delegar no vice-presidente do conselho administrativo, Dr. [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
 
-3) Delegar no secretário do conselho administrativo, chefe de repartição António Carlos Pereira Bernardes, a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
+3) Delegar no secretário do conselho administrativo, chefe de repartição [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
 
 4) A presente deliberação substituiu a anteriormente publicada com data de 25 de Janeiro de 1999, conforme consta do Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 1999.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -504,37 +506,37 @@ Onde se lê:
 
 «12 - Constituição do júri:
 
-Presidente: Eng.º Luís Miguel Cordeiro Coelho, 2.º Comandante de Bombeiros Municipais.
+Presidente: Eng.º [nome], 2.º Comandante de Bombeiros Municipais.
 
 Vogais Efetivos:
 
-1.º Dr.ª Sofia Madalena Bento de Oliveira Ruivo de Sousa, Chefe da Divisão de Administração Geral, a qual substituirá o Presidente nas suas faltas e impedimentos;
+1.º Dr.ª [nome], Chefe da Divisão de Administração Geral, a qual substituirá o Presidente nas suas faltas e impedimentos;
 
-2.º Dr.ª Rita Cristina Oliveira Marques, Técnico Superior.
+2.º Dr.ª [nome], Técnico Superior.
 
 Vogais Suplentes:
 
-1.º Eng.ª Maria Rosa Geadas Lopes, Técnico Superior;
+1.º Eng.ª [nome], Técnico Superior;
 
-2.º Arqt.º Luís Filipe Braz Jorge Marques, Chefe da Divisão Urbanística e de Ordenamento do Território.»
+2.º Arqt.º [nome], Chefe da Divisão Urbanística e de Ordenamento do Território.»
 
 deve ler-se:
 
 «20 - Constituição do júri:
 
-Presidente: Eng.º Luís Miguel Cordeiro Coelho, 2.º Comandante de Bombeiros Municipais.
+Presidente: Eng.º [nome], 2.º Comandante de Bombeiros Municipais.
 
 Vogais Efetivos:
 
-1.º Dr.ª Sofia Madalena Bento de Oliveira Ruivo de Sousa, chefe da Divisão de Administração Geral, a qual substituirá o presidente nas suas faltas e impedimentos;
+1.º Dr.ª [nome], chefe da Divisão de Administração Geral, a qual substituirá o presidente nas suas faltas e impedimentos;
 
-2.º Dr.ª Rita Cristina Mesquita Neves de Oliveira, técnico superior.
+2.º Dr.ª [nome], técnico superior.
 
 Vogais Suplentes:
 
-1.º Eng.ª Maria Rosa Geadas Lopes, chefe da Direção de Ambiente e Energia;
+1.º Eng.ª [nome], chefe da Direção de Ambiente e Energia;
 
-2.º Arqt.º Luís Filipe Braz Jorge Marques, chefe da Divisão Urbanística e de Ordenamento do Território.»
+2.º Arqt.º [nome], chefe da Divisão Urbanística e de Ordenamento do Território.»
 
 Onde se lê:
 

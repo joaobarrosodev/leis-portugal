@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ O poder de punir pertence ao Diretor Pedagógico.
 
 ###### Artigo 17.º — Instauração de processo disciplinar
 
-1 - É competente para instaurar ou mandar instaurar processo disciplinar o Diretor Pedagógico da ESAD.
+1 - É competente para instaurar ou mandar instaurar processo disciplinar o Diretor Pedagógico [nome].
 
 2 - A entidade com competência disciplinar, se julgar suficientemente provada a autoria de um ilícito disciplinar por infração leve, pode optar por aplicar uma advertência verbal depois de ouvido o estudante participado, não sendo necessária a instauração de processo disciplinar.
 

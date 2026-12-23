@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ c) A pessoas singulares ou coletivas e não previstas nas alíneas anteriores, s
 
 ###### Artigo 16.º — Reservas e prioridades na utilização das instalações
 
-1 - A reserva das instalações deve ser solicitada, com uma antecedência mínima de 30 dias, através de email, endereçado a hippos@-golega.pt ou presencialmente, no Edifício do Equuspolis, sito Rua D. João IV, 2150-125 Golegã;
+1 - A reserva das instalações deve ser solicitada, com uma antecedência mínima de 30 dias, através de email, endereçado a [número] ou presencialmente, no Edifício do Equuspolis, sito Rua D. João IV, 2150-125 Golegã;
 
 2 - A reserva só é valida após confirmação por parte do CAR - Hippos Golegã, do pagamento da taxa devida.
 

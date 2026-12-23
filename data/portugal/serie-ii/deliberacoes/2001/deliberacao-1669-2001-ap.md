@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1669/2001 - AP. - Por deliberação de 6 de Junho de 2001 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde:
 
-António José Paz Rey - autorizada a interrupção do internato complementar de radioterapia, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, pelo período de um ano, com efeitos a partir de 6 de Junho de 2001.
+[nome] - autorizada a interrupção do internato complementar de radioterapia, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, pelo período de um ano, com efeitos a partir de 6 de Junho de 2001.
 
 20 de Agosto de 2001. - O Director, Manuel António L. Silva.

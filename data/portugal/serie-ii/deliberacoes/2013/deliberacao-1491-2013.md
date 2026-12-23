@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Revogar, com efeitos reportados a 05 de junho de 2013, a deliberação n.º 427/
 
 Ratificar todos os atos, entretanto, praticados, desde o dia 06 de junho de 2013, pelo Presidente do Conselho Geral, ao abrigo do disposto na alínea r), do n.º 1, do artigo 39.º, do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, no âmbito das competências atribuídas ao Conselho Geral pelo Regime Jurídico das Sociedades de Advogados (RJSA), aprovado pelo [Decreto-Lei n.º 229/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2004-213407), de 10 de dezembro.
 
-Delegar, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea dd), do n.º 1, e do n.º 2, do artigo 45.º do EOA, com efeitos imediatos, na Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e nos Senhores Vogais do Conselho Geral, Dra. Márcia Gonçalves e Dr. Costa Amorim, as competências atribuídas ao Conselho Geral pelo Regime Jurídico das Sociedades de Advogados, aprovado pelo [Decreto-Lei n.º 229/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2004-213407), de 10 de dezembro, designadamente as previstas nos artigos 8.º e 9.º do RJSA.
+Delegar, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea dd), do n.º 1, e do n.º 2, do artigo 45.º do EOA, com efeitos imediatos, na Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e nos Senhores Vogais do Conselho Geral, Dra. [nome]. Costa Amorim, as competências atribuídas ao Conselho Geral pelo Regime Jurídico das Sociedades de Advogados, aprovado pelo [Decreto-Lei n.º 229/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2004-213407), de 10 de dezembro, designadamente as previstas nos artigos 8.º e 9.º do RJSA.
 
 12 de julho de 2013. - O Presidente do Conselho Geral, António Marinho e Pinto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -744,7 +746,7 @@ As infracções a este Regulamento e à Tabela anexa serão punidas com coimas a
 
 Sem prejuízo do disposto em lei Especial, em caso de deferimento tácito, são devidas as taxas correspondentes às que seriam devidas por acto expresso.
 
-###### Artigo 29.º — IVA e Imposto do Selo
+###### Artigo 29.º — [nome]
 
 1 - Às situações geradoras de taxas constantes nas Tabelas, resultantes de actividades sujeitas a IVA, acresce o imposto que seja devido, de acordo com as Tabelas previstas no Código do IVA.
 

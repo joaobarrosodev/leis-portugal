@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 786/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Torre de Moncorvo:
 
-Paulo Sérgio Alves Camelo, enfermeiro - início a 20 de Outubro de 2004.
+[nome], enfermeiro - início a 20 de Outubro de 2004.
 
 Centro de Saúde de Miranda do Douro:
 
-Marlene de Fátima Gomes Fernandes, enfermeira - início a 20 de Outubro de 2004.
+[nome], enfermeira - início a 20 de Outubro de 2004.
 
 Centro de Saúde de Vila Flor:
 
-Ricardo Jorge Ventura, enfermeiro - início a 19 de Outubro de 2004.
+[nome], enfermeiro - início a 19 de Outubro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

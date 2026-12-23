@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ j) Promover e acompanhar o processo de avaliação de desempenho do pessoal;
 
 k) Homologar as avaliações de desempenho.
 
-II) Ao Diretor Clínico dos Cuidados de Saúde Hospitalares, Dr. Luís Miguel Veiga Pais Nunes, para além das competências próprias, no âmbito dos Cuidados de Saúde Hospitalares, definidas no art. 73.º do Estatuto do SNS, foram delegadas competências para:
+II) Ao Diretor Clínico dos Cuidados de Saúde Hospitalares, Dr. [nome], para além das competências próprias, no âmbito dos Cuidados de Saúde Hospitalares, definidas no art. 73.º do Estatuto do SNS, foram delegadas competências para:
 
 1 - Autorizar as escalas de urgência para o pessoal médico das diversas especialidades;
 
@@ -220,7 +222,7 @@ b) Unidade Local do Programa de Prevenção e Controlo de Infeções e de Resist
 
 c) Comissão de Ética para a Saúde.
 
-III) À Diretora Clínica dos Cuidados de Saúde Primários, Dra. Rita Maria Ferreira Figueiredo, para além das competências próprias, no âmbito dos Cuidados de Saúde Primários (CSP), definidas no art. 73.º do Estatuto do SNS, foram delegadas competências para:
+III) À Diretora Clínica dos Cuidados de Saúde Primários, Dra. [nome], para além das competências próprias, no âmbito dos Cuidados de Saúde Primários (CSP), definidas no art. 73.º do Estatuto do SNS, foram delegadas competências para:
 
 1 - Representar a instituição perante as respetivas Câmaras Municipais nos assuntos relacionados com a transferência de competências para os municípios;
 
@@ -276,7 +278,7 @@ a) Comissão da Qualidade e Segurança do Doente;
 
 b) Comissão de Integração de Cuidados de Saúde (CICS).
 
-III) Ao Enfermeiro-Diretor, Enf. João António Dias Gabriel, para além das competências próprias definidas no art. 74.º dos Estatutos, foram delegadas competências para:
+III) Ao Enfermeiro-Diretor, Enf. [nome], para além das competências próprias definidas no art. 74.º dos Estatutos, foram delegadas competências para:
 
 1 - Supervisionar a actividade dos profissionais de enfermagem, dos técnicos auxiliares de saúde e dos assistentes operacionais, bem como coordenar a gestão das seguintes unidades, acompanhando e avaliando sistematicamente a atividade desenvolvida, responsabilizando pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade:
 
@@ -310,7 +312,7 @@ i) Autorizar as mobilidades de pessoal no âmbito das áreas dos Cuidados de Sa�
 
 a) Comissão da Humanização.
 
-IV) Ao Vogal Executivo, Dr. Luís Manuel Chaves Soveral Botelho, foram delegadas competências para:
+IV) Ao Vogal Executivo, Dr. [nome], foram delegadas competências para:
 
 1 - Supervisionar e coordenar a gestão dos seguintes Serviços, Unidades e Gabinetes, acompanhando a atividade desenvolvida e responsabilizando pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade:
 
@@ -382,9 +384,9 @@ k) Promover e acompanhar o processo de avaliação de desempenho do pessoal;
 
 l) Homologar as avaliações de desempenho.
 
-O Presidente do CA será substituído, nas suas ausências e impedimentos, pelo Vogal Executivo Luís Manuel Chaves Soveral Botelho, em conformidade com o disposto no n.º 3 do art. 72.º do Estatuto do SNS.
+O Presidente do CA será substituído, nas suas ausências e impedimentos, pelo Vogal Executivo [nome], em conformidade com o disposto no n.º 3 do art. 72.º do Estatuto do SNS.
 
-O Vogal Executivo Luís Manuel Chaves Soveral Botelho será substituído, nas suas ausências e impedimentos, pelo Presidente do CA.
+O Vogal Executivo [nome] será substituído, nas suas ausências e impedimentos, pelo Presidente do CA.
 
 Em caso de ausência ou impedimento de qualquer dos demais Vogais do CA, serão as funções ora delegadas desempenhadas pelo elemento por ele designado ou, na falta dessa designação, pelo Presidente do CA.
 

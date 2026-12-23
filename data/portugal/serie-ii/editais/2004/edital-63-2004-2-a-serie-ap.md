@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Edital n.º 63/2004 (2.ª série) - AP
 
-Edital n.º 63/2004 (2.ª série) - AP. - Regulamento dos Cemitérios Municipais. - José Manuel Velhinho Amarelinho, vice-presidente da Câmara Municipal de Aljezur:
+Edital n.º 63/2004 (2.ª série) - AP. - Regulamento dos Cemitérios Municipais. - [nome], vice-presidente da Câmara Municipal de Aljezur:
 
 Torna público que a Câmara Municipal de Aljezur, em sua reunião ordinária de 23 de Setembro de 2003, deliberou, por unanimidade, aprovar o Regulamento dos Cemitérios Municipais, o qual foi aprovado pela Assembleia Municipal de Aljezur em sessão realizada no dia 21 de Novembro de 2003.
 

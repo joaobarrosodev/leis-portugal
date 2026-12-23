@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -721,7 +723,7 @@ Introdução:
 
 As disposições presentes neste articulado visam aplicar as deliberações do conselho geral do IPV relativas aos estudantes que fazem parte de grupos cuja acção cultural, desportiva ou recreativa seja considerada como prestigiante para o Instituto.
 
-O Regulamento do Estatuto dos Estudantes Elementos de Tuna do IPV (publicado no Diário da República, 2.ª série, n.º 157, de 17 de Agosto de 2005), aprovado em conselho geral de 26 de Março de 2001, consagra o Estatuto dos Estudantes Elementos de Tuna do IPV.
+O Regulamento do Estatuto dos Estudantes Elementos de [nome] (publicado no Diário da República, 2.ª série, n.º 157, de 17 de Agosto de 2005), aprovado em conselho geral de 26 de Março de 2001, consagra o Estatuto dos Estudantes Elementos de [nome].
 
 O [Regulamento n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/88-2006-3128127) (publicado no Diário da República, 2.ª série, n.º 112, de 9 de Junho de 2006), aprovado em conselho geral de 31 de Março de 2006, consagra o Estatuto do Atleta para o IPV.
 
@@ -743,7 +745,7 @@ Frequência de aulas e provas de avaliação:
 
 4.5.5 - Os alunos que gozam do estatuto especial podem exercer os direitos previstos nos respectivos regulamentos, na observância, no entanto, do preceituado nos números seguintes.
 
-4.5.6 - Os direitos a que se referem as alíneas a), b) e d) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de Tuna do IPV, as alíneas a), b) e d) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV, e do n.º 1 do artigo 2.º do Regulamento para o Estatuto do Atleta para o IPV, aplicam-se durante o período da titularidade do estatuto especial.
+4.5.6 - Os direitos a que se referem as alíneas a), b) e d) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de [nome], as alíneas a), b) e d) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV, e do n.º 1 do artigo 2.º do Regulamento para o Estatuto do Atleta para o IPV, aplicam-se durante o período da titularidade do estatuto especial.
 
 4.5.7 - O exercício dos direitos previstos em 4.5.6 obedece às regras seguintes:
 
@@ -759,11 +761,11 @@ c) O conselho directivo da ESTV dará conhecimento da decisão aos alunos e à d
 
 4.5.10 - Em cada ano lectivo, por unidade curricular, o aluno com estatuto especial poderá requerer no máximo duas vezes o exercício dos direitos referidos em 4.5.7.
 
-4.5.11 - O direito a que se refere a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de Tuna do IPV, exceptuando o Estatuto do Atleta para o IPV, e a alínea c) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV, aplica-se às unidades curriculares relativamente às quais se verifique a sobreposição, total ou parcial, da titularidade de estatuto especial, com os períodos lectivos dessas unidades curriculares (semestre ou ano lectivos).
+4.5.11 - O direito a que se refere a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de [nome], exceptuando o Estatuto do Atleta para o IPV, e a alínea c) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV, aplica-se às unidades curriculares relativamente às quais se verifique a sobreposição, total ou parcial, da titularidade de estatuto especial, com os períodos lectivos dessas unidades curriculares (semestre ou ano lectivos).
 
-4.5.12 - No caso do Estatuto do Atleta para o IPV, o direito a que se refere a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de Tuna do ISPV aplica-se a todas as unidades curriculares relativamente às quais os alunos abrangidos por aquele estatuto se tenham inscrito.
+4.5.12 - No caso do Estatuto do Atleta para o IPV, o direito a que se refere a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de [nome] aplica-se a todas as unidades curriculares relativamente às quais os alunos abrangidos por aquele estatuto se tenham inscrito.
 
-4.5.13 - Em conformidade com a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de Tuna do IPV, com a alínea c) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV e com o n.º 1 do artigo 2.º do Regulamento para o Estatuto do Atleta para o IPV, os alunos abrangidos pelo estatuto especial beneficiam de uma época especial de exame final, na observância do n.º 2.2.3, ao número máximo de unidades curriculares que resulta da menos limitativa das seguintes regras:
+4.5.13 - Em conformidade com a alínea c) do artigo 2.º do Regulamento do Estatuto dos Estudantes Elementos de [nome], com a alínea c) do artigo 2.º do Regulamento dos Estudantes Elementos do Orfeão Académico do IPV e com o n.º 1 do artigo 2.º do Regulamento para o Estatuto do Atleta para o IPV, os alunos abrangidos pelo estatuto especial beneficiam de uma época especial de exame final, na observância do n.º 2.2.3, ao número máximo de unidades curriculares que resulta da menos limitativa das seguintes regras:
 
 a) Quatro unidades curriculares semestrais ou duas anuais;
 

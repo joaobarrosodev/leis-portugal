@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2212/2010
 
-Por ter sido publicado com inexactidão o édito n.º 297/2010 no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, rectifica-se que onde se lê «110.392 - COR - José Herculano Henrique Oliveira» deve ler-se «110.392 - COR - José Herculano Ferrão Henriques de Oliveira».
+Por ter sido publicado com inexactidão o édito n.º 297/2010 no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, rectifica-se que onde se lê «110.392 - COR - [nome]» deve ler-se «110.392 - COR - [nome]».
 
 5 de Outubro de 2010. - O Presidente, Francisco António Fialho da Rosa, tenente-general.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:993807532:por
 title: Declaração de Retificação n.º 10/2026/2
 short_title: null
-summary: Designa, em comissão de serviço, o Doutor Duarte Manuel Carvalho Pinheiro, no cargo de adjunto da estrutura de coordenação
-  dos Estados Unidos da América, área consular de S. Francisco.»
+summary: Designa, em comissão de serviço, o Doutor [nome], no cargo de adjunto da estrutura de coordenação dos Estados Unidos
+  da América, área consular de S. Francisco.»
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ deve ler-se:
 
 Onde se lê:
 
-«O Mestre Duarte Manuel Carvalho Pinheiro foi designado, em comissão de serviço, no cargo de adjunto da estrutura de coordenação dos Estados Unidos da América [...]»
+«O Mestre [nome] foi designado, em comissão de serviço, no cargo de adjunto da estrutura de coordenação dos Estados Unidos da América [...]»
 
 deve ler-se:
 
-«O Doutor Duarte Manuel Carvalho Pinheiro foi designado, em comissão de serviço, no cargo de adjunto da estrutura de coordenação dos Estados Unidos da América [...]»
+«O Doutor [nome] foi designado, em comissão de serviço, no cargo de adjunto da estrutura de coordenação dos Estados Unidos da América [...]»
 
 Onde se lê:
 
-«1 - A renovação, por um período de três anos, da comissão de serviço do Mestre Duarte Manuel Carvalho Pinheiro, para o exercício do cargo de adjunto da estrutura de coordenação dos Estados Unidos da América, área consular S. Francisco [...]»
+«1 - A renovação, por um período de três anos, da comissão de serviço do Mestre [nome], para o exercício do cargo de adjunto da estrutura de coordenação dos Estados Unidos da América, área consular S. Francisco [...]»
 
 deve ler-se:
 
-«1 - A renovação, por um período de três anos, da comissão de serviço do Doutor Duarte Manuel Carvalho Pinheiro, para o exercício do cargo de adjunto da estrutura de coordenação dos Estados Unidos da América, área consular S. Francisco [...]»
+«1 - A renovação, por um período de três anos, da comissão de serviço do Doutor [nome], para o exercício do cargo de adjunto da estrutura de coordenação dos Estados Unidos da América, área consular S. Francisco [...]»
 
 23 de dezembro de 2025. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 

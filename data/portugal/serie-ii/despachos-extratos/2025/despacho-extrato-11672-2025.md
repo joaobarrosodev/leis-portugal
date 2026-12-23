@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 217/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Joao Pedro Oliveira Brito Veiga | 12/12/2003 |
-| Bruno Souza e Silva | 27/06/1980 |
-| Maurino Barbosa da Silva | 20/05/1982 |
-| Denise Almeida Dantas Passos Pereira | 06/12/1963 |
-| Manoela da Silva | 03/12/1991 |
-| Mikueias Gouveia Dias | 07/06/1995 |
-| Aurélio Nunes da Silveira Neto | 31/10/1991 |
-| Sandra Maria Nogueira Hoyer | 03/09/1960 |
-| Anderson Dimov Rodrigues | 18/09/1984 |
-| Luciene Barbosa Costa | 08/02/1969 |
-| Jean Matheus Diniz | 29/07/1997 |
-| Abner Masseias Pittizer Freitas | 24/05/1997 |
-| Kissila Frazao do Couto | 05/03/1998 |
-| Diego Hipolito de Azeredo | 04/09/1989 |
-| Polliana Chinelli Correia | 03/11/2002 |
-| Tamara Serpa de Lima | 08/03/1995 |
-| Samara Gomes Barlera | 01/07/1979 |
-| Jorge Henrique Saraiva do Prado | 23/04/1987 |
-| Odaleia Lima da Silva | 25/04/1983 |
-| Paulina Mercedes Lopes de Souza | 29/06/1952 |
-| Douglas Manoel Ventura de Paula | 25/07/1985 |
-| Danila Oliveira Pinto Ventura Paula | 25/02/1983 |
-| Renata Paiva Bruno Marques Leal | 04/08/1994 |
-| Thiago Siqueira Leal | 11/04/1996 |
-| Maria Aparecida Clementino de Lima Ferreira | 13/05/1982 |
-| Katia Priscilla Guimaraes Singh | 19/07/1978 |
-| Julio Pecanha do Nascimento | 03/10/1969 |
-| Antonia Wilna Melo Macedo | 28/03/1987 |
-| Raquel Mayer Russel | 02/08/1985 |
-| Fabricio de Souza Bohrer | 15/02/1984 |
-| Germano Perfeito Ramos | 07/07/1976 |
-| Eduardo de Lima Martins | 24/11/1990 |
-| Fernando Franca Martins | 16/12/1979 |
-| Milla Vilela Mantovani Tortelote | 10/02/1983 |
-| Anselmo Ricardo Tortelote | 28/04/1976 |
-| Odair José de Santana | 26/12/1981 |
-| Jaine Vieira de Sousa | 29/11/1999 |
-| Francis Monari Ferreira | 14/10/1985 |
-| Lady Laura Ribeiro Monari | 02/01/1991 |
-| Priscilla dos Santos Alves | 28/07/1978 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

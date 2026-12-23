@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1166969803:por
 title: Declaração de Retificação n.º 770/2026/2
 short_title: null
-summary: Retificação da nota curricular anexa ao Despacho n.º 10843/2026 ― despacho de nomeação da licenciada Elda Maria Correia
-  Guerreiro Morais como especialista do Gabinete da Provedora de Justiça.
+summary: Retificação da nota curricular anexa ao Despacho n.º 10843/2026 ― despacho de nomeação da licenciada [nome] como
+  especialista do Gabinete da Provedora de Justiça.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

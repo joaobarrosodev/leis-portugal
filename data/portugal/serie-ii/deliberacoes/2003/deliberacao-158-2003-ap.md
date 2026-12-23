@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 158/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Outubro de 2002:
 
-João Manuel Gomes Pinto Ramalhadeiro, Laurentina Cupertino Tavares, Maria da Conceição Brandão Ferreira Valente, Maria do Céu Valente de Oliveira Pinho, Maria Emília dos Santos Teixeira Duarte, Maria Grácia Oliveira Cunha Melo Aguiar, Maria Helena Rodrigues da Silva Oliveira, Maria Virgínia da Conceição Pinto e Teresa Neves dos Santos Pinho Rodrigues, assistentes administrativos principais - nomeados, precedendo concurso interno geral de acesso, com efeitos a 1 de Novembro de 2002, para a categoria de assistente administrativo especialista, ficando exonerados das antigas categorias à data da nova aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais - nomeados, precedendo concurso interno geral de acesso, com efeitos a 1 de Novembro de 2002, para a categoria de assistente administrativo especialista, ficando exonerados das antigas categorias à data da nova aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2002. - O Administrador-Delegado, Jorge Nobre Mourão.

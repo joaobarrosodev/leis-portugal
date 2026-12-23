@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter sido publicado com inexactidão o aviso n.º 10797/2010, publicado no Di
 
 «Vogais suplentes:
 
-1.º Vogal - Maria de Fátima Parracho Venâncio Gouveia, Assistente Técnico, Responsável pelos Serviços Académicos do Campus 1 do Instituto Politécnico de Leiria;»
+1.º Vogal - [nome], Assistente Técnico, Responsável pelos Serviços Académicos do Campus 1 do Instituto Politécnico de Leiria;»
 
 deve ler-se:
 
 «Vogais suplentes:
 
-1.º Maria de Fátima Parracho Venâncio Gouveia, coordenadora técnica, responsável pelos Serviços Académicos do Campus 1 do Instituto Politécnico de Leiria;»
+1.º [nome], coordenadora técnica, responsável pelos Serviços Académicos do Campus 1 do Instituto Politécnico de Leiria;»
 
 24 de Maio de 2010. - O Presidente, Nuno André Oliveira Mangas Pereira.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ e) Representante do Posto da Guarda Nacional Republicana do Cartaxo;
 
 f) Coordenador Municipal de Proteção Civil;
 
-g) Representante do Quadro de Comando dos Bombeiros Municipais do Cartaxo;
+g) Representante do Quadro de Comando dos Bombeiros Municipais [nome];
 
 h) Um técnico da Divisão de Planeamento e Administração Urbanística;
 

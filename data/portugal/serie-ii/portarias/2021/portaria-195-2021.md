@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Portaria n.º 195/2021
 
-A Igreja da Ordem da Trindade, implantada no centro da cidade do Porto, foi edificada no século xix, segundo projeto do destacado arquiteto bracarense Carlos Amarante, que incluía igualmente o edifício original do hospital anexo. A fundação deste conjunto arquitetónico, integrada no processo de transformação da cidade medieval em cidade moderna, contribuiu para definir e consolidar uma nova centralidade na vivência urbana do Porto, mais tarde reconhecida pela instalação da própria sede do município na mesma praça.
+A Igreja da Ordem da Trindade, implantada no centro da cidade do Porto, foi edificada no século xix, segundo projeto do destacado arquiteto bracarense [nome], que incluía igualmente o edifício original do hospital anexo. A fundação deste conjunto arquitetónico, integrada no processo de transformação da cidade medieval em cidade moderna, contribuiu para definir e consolidar uma nova centralidade na vivência urbana do Porto, mais tarde reconhecida pela instalação da própria sede do município na mesma praça.
 
-A construção do templo prolongou-se por todo o século, com a nave a ser aberta ao culto no ano de 1841, 11 anos antes de se iniciar a obra da capela-mor, terminada em 1892, e de ser inaugurado o hospital. A imponente fachada granítica e a sóbria linguagem neoclássica do exterior conjugam-se com os retábulos de talha, entre os quais se destaca o retábulo-mor, assinado por Marques da Silva e datado já de 1903.
+A construção do templo prolongou-se por todo o século, com a nave a ser aberta ao culto no ano de 1841, 11 anos antes de se iniciar a obra da capela-mor, terminada em 1892, e de ser inaugurado o hospital. A imponente fachada granítica e a sóbria linguagem neoclássica do exterior conjugam-se com os retábulos de talha, entre os quais se destaca o retábulo-mor, assinado por [nome] e datado já de 1903.
 
-Apesar do longo processo construtivo, a igreja apresenta-se estilisticamente coerente, exemplificando, numa fusão muito característica da obra de Carlos Amarante, a transição entre o esplendor do barroco e o forte caráter funcional do neoclassicismo.
+Apesar do longo processo construtivo, a igreja apresenta-se estilisticamente coerente, exemplificando, numa fusão muito característica da obra de [nome], a transição entre o esplendor do barroco e o forte caráter funcional do neoclassicismo.
 
 A classificação da Igreja da Ordem da Trindade reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1596/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 16 de Agosto de 2000:
 
-Francisco Jorge Santos Oliveira e Silva, assistente graduado da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarente e duas horas semanais, com efeitos a partir de 23 de Agosto de 2000, na Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto - Centro de Saúde de Campanhã.
+[nome], assistente graduado da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarente e duas horas semanais, com efeitos a partir de 23 de Agosto de 2000, na Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto - Centro de Saúde de Campanhã.
 
 24 de Agosto de 2000. - Pelo Coordenador da Sub-Região, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

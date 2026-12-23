@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1252/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Julho de 2003, foi autorizada a prática do regime de horário acrescido de quarenta e duas horas semanais, no período compreendido entre 1 de Setembro e 31 de Dezembro de 2003, aos seguintes enfermeiros deste quadro de pessoal:
 
-Ana Cristina Gomes Lopes Pereira Nero - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Filipa Isabel Santos Martins - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Margarida Cristina Monteiro de Brito - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Fernando Jorge Sousa Pirão Vieira - enfermeiro.
+[nome] - enfermeiro.
 
 4 de Agosto de 2003. - O Administrador-Delegado, Amândio Antunes.

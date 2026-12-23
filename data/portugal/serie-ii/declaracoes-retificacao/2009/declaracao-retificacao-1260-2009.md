@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1260/2009
 
-Silvano António Cancela, Presidente do Conselho Executivo do Agrupamento de Escolas de Mogadouro, faz saber que o despacho n.º 1067/2009, publicado no Diário da República, 2.º Série, n.º 8, de 13 de Janeiro de 2009, relativo à homologação dos contratos administrativos de serviço docente do ano escolar de 2008/2009 dos professores que exercem funções em Escolas deste Agrupamento, apresenta um erro de identificação: onde se lê Bruno Márcio Couto Rosália Almeida Rodrigues deve ler-se Bruno Márcio Couto Almeida Rodrigues.
+Silvano António Cancela, Presidente do Conselho Executivo do Agrupamento de Escolas de Mogadouro, faz saber que o despacho n.º 1067/2009, publicado no Diário da República, 2.º Série, n.º 8, de 13 de Janeiro de 2009, relativo à homologação dos contratos administrativos de serviço docente do ano escolar de 2008/2009 dos professores que exercem funções em Escolas deste Agrupamento, apresenta um erro de identificação: onde se lê [nome] deve ler-se [nome].
 
 7 de Maio de 2009. - O Presidente do Conselho Executivo, Silvano António Cancela.
 

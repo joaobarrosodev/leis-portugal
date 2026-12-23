@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624034:por
 title: Deliberação n.º 21/2008
 short_title: null
-summary: Rescisão do contrato de trabalho a termo certo do enfermeiro Amaro Carlos Rodrigues Martins
+summary: Rescisão do contrato de trabalho a termo certo do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração de 15 de Novembro de 2007:
 
-Amaro Carlos Rodrigues Martins, enfermeiro deste Hospital em regime de contrato de trabalho a termo certo - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 30 de Novembro de 2007. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], enfermeiro deste Hospital em regime de contrato de trabalho a termo certo - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 30 de Novembro de 2007. (Isento de fiscalização prévia do Tribunal de Contas).
 
 5 de Dezembro de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

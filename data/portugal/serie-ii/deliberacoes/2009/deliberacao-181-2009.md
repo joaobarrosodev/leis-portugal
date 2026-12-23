@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371747:por
 title: Deliberação n.º 181/2009
 short_title: null
-summary: Licença sem vencimento Eulália Sotero
+summary: Licença sem vencimento [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 17.10.2008:
 
-Maria Eulália Sotero Castro, Auxiliar de Acção Médica, do Quadro deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do artigo. 73.º do DL 100/99 de 31 de Março, com início 20/12/2008.
+[nome], Auxiliar de Acção Médica, do Quadro deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do artigo. 73.º do DL 100/99 de 31 de Março, com início 20/12/2008.
 
 5 de Janeiro de 2009. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

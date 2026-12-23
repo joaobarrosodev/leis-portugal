@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,39 +92,39 @@ validation:
 
 # Declaração n.º 4/2002 (2.ª série) - AP
 
-Declaração n.º 4/2002 (2.ª série) - AP. - A Assembleia Municipal de Faro, por deliberação tomada na sessão ordinária de 29 de Novembro de 2001, na sequência do requerido pela Associação de Municípios Loulé/Faro, declarou a utilidade pública da expropriação com carácter de urgência e autorizou a tomada de posse administrativa de 16 parcelas de terreno a seguir referenciadas e identificadas nas plantas em anexo:
+Declaração n.º 4/2002 (2.ª série) - AP. - A Assembleia Municipal de Faro, por deliberação tomada na sessão ordinária de 29 de Novembro de 2001, na sequência do requerido pela Associação de [nome]/Faro, declarou a utilidade pública da expropriação com carácter de urgência e autorizou a tomada de posse administrativa de 16 parcelas de terreno a seguir referenciadas e identificadas nas plantas em anexo:
 
-Parcela 1, com a área de 117 115 m2, propriedade de [nome], casado, residente na [morada], sita nos [nome], omissa na Conservatória do Registo Predial de Loulé e na matriz predial rústica da freguesia de Almancil;
+Parcela 1, com a área de 117 115 m2, propriedade de [nome], casado, residente na [morada], sita nos [nome], omissa na Conservatória do Registo Predial [nome] e na matriz predial rústica da freguesia de Almancil;
 
-Parcela 9, com a área de 1962 m2, sita no Canal, propriedade de [nome], casado com [nome], em comunhão geral, residentes no [morada], descrita na Conservatória do Registo Predial de Faro, sob o n.º 00491/130186, e omissa na matriz predial rústica da freguesia de Almancil;
+Parcela 9, com a área de 1962 m2, sita no Canal, propriedade de [nome], casado com [nome], em comunhão geral, residentes no [morada], descrita na Conservatória do Registo Predial de Faro, sob o n.º [número], e omissa na matriz predial rústica da freguesia de Almancil;
 
-Parcela 10, com a área de 6108 m2, sita em Caliços de São João, freguesia de Almancil, propriedade de [nome], residente do sítio da Arjona, caixa postal 22-A, Estói, Faro, omissa na Conservatória do Registo Predial de Loulé e inscrita na respectiva matriz predial rústica da freguesia de Almancil sob o artigo 132;
+Parcela 10, com a área de 6108 m2, sita em Caliços de São João, freguesia de Almancil, propriedade de [nome], residente do sítio da Arjona, caixa postal 22-A, Estói, Faro, omissa na Conservatória do Registo Predial [nome] e inscrita na respectiva matriz predial rústica da freguesia de Almancil sob o artigo 132;
 
-Parcela 12, com a área de 5982 m2, sita no Canal, freguesia de Santa Bárbara de Nexe, propriedade de [nome], viúva, residente na [morada], a desanexar do prédio, descrito na Conservatória do Registo Predial de Faro sob o n.º 00137/090485, inscrito na respectiva matriz cadastral sob o artigo 69 da secção AE;
+Parcela 12, com a área de 5982 m2, sita no Canal, freguesia de Santa Bárbara de Nexe, propriedade de [nome], viúva, residente na [morada], a desanexar do prédio, descrito na Conservatória do Registo Predial de Faro sob o n.º [número], inscrito na respectiva matriz cadastral sob o artigo 69 da secção AE;
 
-Parcela 20, com a área de 14 920 m2, sita em Canal, freguesia de Santa Bárbara de Nexe, propriedade de Eufrázia Silva Cavaco Félix, viúva, e de [nome], casada em comunhão de adquiridos, residentes na [morada], descrita na Conservatória do Registo Predial de Faro sob o n.º 01819/100888, inscrita na respectiva matriz cadastral da freguesia de Santa Bárbara de Nexe, sob o artigo 71 da secção AE;
+Parcela 20, com a área de 14 920 m2, sita em Canal, freguesia de Santa Bárbara de Nexe, propriedade de [nome], viúva, e de [nome], casada em comunhão de adquiridos, residentes na [morada], descrita na Conservatória do Registo Predial de Faro sob o n.º [número], inscrita na respectiva matriz cadastral da freguesia de Santa Bárbara de Nexe, sob o artigo 71 da secção AE;
 
 Parcela 30, com a área de 8662 m2, desconhece-se o proprietário, omissa na Conservatória do Registo Predial e na matriz predial rústica de Almancil;
 
 Parcela 33, com a área de 4068 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], residente em São João da Venda, omissa na Conservatória do Registo Predial e na matriz predial da freguesia de Almancil;
 
-Parcela 34, com a área de 2571 m2, sita nos Caliços, freguesia de Almancil, propriedade de Areal Gordo, Agricultura, Pecuária e Extracção de Areias e Pedras, Lda., com sede em Areal Gordo, Faro, a desanexar de um prédio omisso na Conservatória do Registo Predial de Loulé e na matriz predial rústica da freguesia de Almancil;
+Parcela 34, com a área de 2571 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], Agricultura, Pecuária e [nome], Lda., com sede em [nome], Faro, a desanexar de um prédio omisso na Conservatória do Registo Predial [nome] e na matriz predial rústica da freguesia de Almancil;
 
-Parcela 38, com a área de 54 370 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], residentes na [morada], a desanexar do prédio rústico, descrito na Conservatória do Registo Predial de Faro, sob o n.º 26 125 a fl. 190 o LB 65 e inscrita na matriz predial rústica da freguesia de Almancil sob o artigo 5868;
+Parcela 38, com a área de 54 370 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], residentes na [morada], a desanexar do prédio rústico, descrito na Conservatória do Registo Predial de Faro, sob o n.º [número] 125 a fl. 190 o LB 65 e inscrita na matriz predial rústica da freguesia de Almancil sob o artigo [número];
 
-Parcela 39, com a área de 44 639 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], residente em Bias Sul, EN 125, Moncarapacho, a desanexar de um prédio rústico, omisso na Conservatória do Registo Predial e na matriz predial rústica da freguesia de Almancil;
+Parcela 39, com a área de 44 639 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], residente em [morada], a desanexar de um prédio rústico, omisso na Conservatória do Registo Predial e na matriz predial rústica da freguesia de Almancil;
 
-Parcela 46, com a área de 6481 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], viúva, residente em São João da Venda, Almancil, [nome], casado com [nome] em comunhão de adquiridos, residentes em Montenegro, Faro, e [nome], solteiro, maior, residente em São João da Venda, a desanexar de um prédio rústico, omisso na Conservatória do Registo Predial de Loulé e inscrita na matriz predial rústica da freguesia de Almancil sob o artigo 6643;
+Parcela 46, com a área de 6481 m2, sita nos Caliços, freguesia de Almancil, propriedade de [nome], viúva, residente em São João da Venda, Almancil, [nome], casado com [nome] em comunhão de adquiridos, residentes em [morada], e [nome], solteiro, maior, residente em São João da Venda, a desanexar de um prédio rústico, omisso na Conservatória do Registo Predial [nome] e inscrita na matriz predial rústica da freguesia de Almancil sob o artigo [número];
 
-Parcela 60, com a área de 4512 m2, sita no Canal, freguesia de Almancil, propriedade de [nome] que se encontra omissa na Conservatória do Registo Predial de Loulé e inscrita na matriz rústica da freguesia de Almancil sob o artigo 6302;
+Parcela 60, com a área de 4512 m2, sita no Canal, freguesia de Almancil, propriedade de [nome] que se encontra omissa na Conservatória do Registo Predial [nome] e inscrita na matriz rústica da freguesia de Almancil sob o artigo [número];
 
-Parcela 152, com uma área de 13 282 m2, sita nos Caliços, propriedade de [nome], residente em São João da Venda, omissa na Conservatória do Registo Predial de Loulé e inscrita na matriz predial da freguesia de Almancil sob o artigo 6634;
+Parcela 152, com uma área de 13 282 m2, sita nos Caliços, propriedade de [nome], residente em São João da Venda, omissa na Conservatória do Registo Predial [nome] e inscrita na matriz predial da freguesia de Almancil sob o artigo [número];
 
-Parcela 155, com uma área de 7164 m2 a desanexar de um prédio sito em São João da Venda, desconhece-se o proprietário, omissa na Conservatória do Registo Predial de Loulé e na matriz predial rústica da freguesia de Almancil;
+Parcela 155, com uma área de 7164 m2 a desanexar de um prédio sito em São João da Venda, desconhece-se o proprietário, omissa na Conservatória do Registo Predial [nome] e na matriz predial rústica da freguesia de Almancil;
 
-Parcela 158, com uma área de 1771 m2, sita em São João da Venda, desconhece-se o proprietário, omissa na Conservatória do Registo Predial de Loulé e na matriz predial rústica da freguesia de Almancil;
+Parcela 158, com uma área de 1771 m2, sita em São João da Venda, desconhece-se o proprietário, omissa na Conservatória do Registo Predial [nome] e na matriz predial rústica da freguesia de Almancil;
 
-Parcela 159, com uma área de 750 m2, sita no Canal, freguesia de Santa Bárbara de Nexe, propriedade de [nome], casado, residente em [morada], a desanexar do prédio rústico descrito na Conservatória do Registo Predial de Faro sob o n.º 15 721, fl. 162 B-39, inscrito na matriz cadastral sob o artigo 61, secção AE.
+Parcela 159, com uma área de 750 m2, sita no Canal, freguesia de Santa Bárbara de Nexe, propriedade de [nome], casado, residente em [morada], a desanexar do prédio rústico descrito na Conservatória do Registo Predial de Faro sob o n.º [número] 721, fl. 162 B-39, inscrito na matriz cadastral sob o artigo [número], secção AE.
 
 A expropriação tem por fim a concretização do Plano de Pormenor do Parque das Cidades de Loulé/Faro, ratificado pelo Conselho de Ministros de 17 de Maio de 2001, pela Resolução n.º 64-A/2001, publicada no Diário da República, 1.ª série-B, n.º 126, de 31 de Maio de 2001.
 

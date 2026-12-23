@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1232865:por
 title: Deliberação n.º 1087/2009
 short_title: null
-summary: Nomeação do director de serviço de medicina i, Dr. José Bernardino Martins Cordeiro Vaz
+summary: Nomeação do director de serviço de medicina i, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E. de 24 de Março de 2009.
 
-José Bernardino Martins Cordeiro Vaz, Assistente Graduado de Medicina Interna, nomeado em Comissão de Serviço como Director de Serviço de Medicina I.
+[nome], Assistente Graduado de Medicina Interna, nomeado em Comissão de Serviço como Director de Serviço de Medicina I.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

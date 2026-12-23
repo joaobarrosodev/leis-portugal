@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Aquela deliberação foi emitida nos termos de que dispõe em geral o Código da
 
 | Proprietários | Área a expropriar | Descrição predial | Inscrição matricial |
 | --- | --- | --- | --- |
-| Maria Luísa Ferrão Fragoso da Rocha Alves Frota... | 21.225 m2 | 1110 - Santa Comba | 1003 - Santa Comba |
-| Carla Maria da Rocha Alves Frota Duarte... |  |  |  |
-| Ana Paula da Rocha Alves Frota... |  |  |  |
+| [nome]... | 21.225 m2 | 1110 - Santa Comba | 1003 - Santa Comba |
+| [nome]... |  |  |  |
+| [nome]... |  |  |  |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/221225460/221225540.png) |
 | --- |

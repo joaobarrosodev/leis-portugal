@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Edital n.º 849/2003 (2.ª série) - AP
 
-Edital n.º 849/2003 (2.ª série) - AP. - Declaração de utilidade pública, com carácter urgente, de expropriação de imóveis particulares e direitos a eles inerentes, necessários à execução na nova Avenida do Engenheiro Santos e Castro, que se encontra prevista no Plano de Urbanização do Alto do Lumiar (PUAL), e respectiva autorização de posse administrativa dos bens a expropriar.
+Edital n.º 849/2003 (2.ª série) - AP. - Declaração de utilidade pública, com carácter urgente, de expropriação de imóveis particulares e direitos a eles inerentes, necessários à execução na nova Avenida do Engenheiro [nome], que se encontra prevista no Plano de Urbanização do Alto do Lumiar (PUAL), e respectiva autorização de posse administrativa dos bens a expropriar.
 
-Faz-se saber, nos termos dos n.os 1 e 3 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, que aprovou o Código das Expropriações, que a Assembleia Municipal de Lisboa, por deliberação de 1 de Julho de 2003, declarou a utilidade pública, com carácter urgente da expropriação de 25 parcelas e de todos os direitos a elas inerentes, identificadas na planta parcelar n.º C-01-1282, necessárias à execução da nova Avenida do Engenheiro Santos e Castro, que se encontra prevista no Plano de Urbanização do Alto do Lumiar (PUAL).
+Faz-se saber, nos termos dos n.os 1 e 3 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, que aprovou o Código das Expropriações, que a Assembleia Municipal de Lisboa, por deliberação de 1 de Julho de 2003, declarou a utilidade pública, com carácter urgente da expropriação de 25 parcelas e de todos os direitos a elas inerentes, identificadas na planta parcelar n.º C-01-1282, necessárias à execução da nova Avenida do Engenheiro [nome], que se encontra prevista no Plano de Urbanização do Alto do Lumiar (PUAL).
 
-A Assembleia Municipal de Lisboa aprovou ainda a autorização de posse administrativa dos bens a expropriar, em face da urgência e enorme interesse público da obra a realizar. A nova Avenida do Engenheiro Santos e Castro demonstra-se de elevado interesse, não apenas para o concelho de Lisboa, mas igualmente para toda a área metropolitana, como forma de garantir o início da construção de uma via de escoamento de tráfego de qualidade ainda no mês de Julho de 2003, e que se prolongará por 18 meses.
+A Assembleia Municipal de Lisboa aprovou ainda a autorização de posse administrativa dos bens a expropriar, em face da urgência e enorme interesse público da obra a realizar. A nova Avenida do Engenheiro [nome] demonstra-se de elevado interesse, não apenas para o concelho de Lisboa, mas igualmente para toda a área metropolitana, como forma de garantir o início da construção de uma via de escoamento de tráfego de qualidade ainda no mês de Julho de 2003, e que se prolongará por 18 meses.
 
 Torna-se público que quaisquer esclarecimentos complementares e possível consulta de documentos relativos ao assunto poderão ser dirigidos ao Departamento do Património Imobiliário, sito no Campo Grande, 25, 7.º, B, em Lisboa.
 

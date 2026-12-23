@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Deliberação n.º 2047/2001
 
-Deliberação n.º 2047/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, tendo apreciado o pedido de transferência da Farmácia Paiva, sita em Atainde, concelho de Guimarães, distrito de Braga, requerida a este Instituto em 6 de Janeiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, para a área da Estação do Caminho de Ferro/Clínica de Paulo VI, na Avenida de D. João IV, localidade de Urgeses, freguesia de Urgeses, concelho de Guimarães, tendo presente a proposta n.º DOLI/235, de 22 de Janeiro de 2001, e o parecer n.º GJC/412, de 24 de Setembro de 2001, e considerando que:
+Deliberação n.º 2047/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, tendo apreciado o pedido de transferência da [nome], sita em Atainde, concelho de Guimarães, distrito de Braga, requerida a este Instituto em 6 de Janeiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, para a área da Estação do Caminho de Ferro/Clínica de Paulo VI, na Avenida de D. João IV, localidade de Urgeses, freguesia de Urgeses, concelho de Guimarães, tendo presente a proposta n.º DOLI/235, de 22 de Janeiro de 2001, e o parecer n.º GJC/412, de 24 de Setembro de 2001, e considerando que:
 
 Foi publicado aviso no Diário da República, 2.ª série, n.º 216, de 18 de Setembro de 2000, possibilitando que as restantes farmácias do concelho formalizassem idêntico pedido (n.º 3 do citado n.º 16.º);
 
-Houve duas outras candidaturas à pretendida transferência, apresentadas pela Farmácia Ribeiro Leocádio, sita em Campelos, freguesia de São João de Ponte, e pela Farmácia Ferreira das Neves, sita no lugar de Carvalhos, freguesia de Polvoreira;
+Houve duas outras candidaturas à pretendida transferência, apresentadas pela Farmácia [nome], sita em Campelos, freguesia de São João de Ponte, e pela Farmácia [nome], sita no lugar de Carvalhos, freguesia de Polvoreira;
 
 O primeiro critério de prioridade, havendo vários pedidos, é o da distância entre o local actual da farmácia e o local para onde se pretende transferir [n.º 16.º, n.º 5, alínea a), da citada portaria];
 
-A distância da Farmácia Paiva ao local pretendido é de 12km; a distância da Farmácia Ribeiro Leocádio ao local pretendido é de 5km e a distância da Farmácia Ferreira das Neves ao local pretendido é de 2,7km;
+A distância da [nome] ao local pretendido é de 12km; a distância da Farmácia [nome] ao local pretendido é de 5km e a distância da Farmácia [nome] ao local pretendido é de 2,7km;
 
-Foram ouvidas a ARS e a Câmara Municipal interessadas, quanto à possibilidade da transferência da Farmácia Ribeiro Leocádio e Farmácia Ferreira das Neves, nada tendo estas dito decorrido o prazo de 30 dias;
+Foram ouvidas a ARS e a Câmara Municipal interessadas, quanto à possibilidade da transferência da Farmácia [nome], nada tendo estas dito decorrido o prazo de 30 dias;
 
-Foi promovida a audiência prévia dos proprietários das Farmácias Paiva e Ribeiro Leocádio nada tendo estes dito no prazo fixado;
+Foi promovida a audiência prévia dos proprietários das Farmácias [nome] nada tendo estes dito no prazo fixado;
 
-deliberou deferir o pedido de transferência para a área da Estação do Caminho de Ferro/Clínica de Paulo VI, Avenida de D. João IV, Urgeses, Guimarães, formulado pela Farmácia Ferreira das Neves, visto ser a farmácia mais próxima do local pretendido, conforme preceitua o n.º 5, alínea a), do citado n.º 16.º e, consequentemente, indeferir os pedidos de transferência das Farmácias Paiva e Ribeiro Leocádio.
+deliberou deferir o pedido de transferência para a área da Estação do Caminho de Ferro/Clínica de Paulo VI, Avenida de D. João IV, Urgeses, Guimarães, formulado pela Farmácia [nome], visto ser a farmácia mais próxima do local pretendido, conforme preceitua o n.º 5, alínea a), do citado n.º 16.º e, consequentemente, indeferir os pedidos de transferência das Farmácias [nome].
 
 18 de Outubro de 2001. - O Presidente do Conselho de Administração, Miguel Andrade.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -193,6 +195,6 @@ O texto da presente proposta foi aprovada com 16 votos a favor e 2 votos contra.
 
 Encerramento
 
-Estas deliberações que fazem parte integrante da acta n.º 4 de 2002, foram lavradas em minuta, a qual depois de lida foi aprovada por unanimidade pela Assembleia Municipal e vai ser assinada pelo Presidente da Mesa, Sr. Dr. Marçal Alves, e por mim, Dr.ª Manuela Ramos Brito, que a lavrei.
+Estas deliberações que fazem parte integrante da acta n.º 4 de 2002, foram lavradas em minuta, a qual depois de lida foi aprovada por unanimidade pela Assembleia Municipal e vai ser assinada pelo Presidente da Mesa, Sr. Dr. [nome], e por mim, Dr.ª [nome], que a lavrei.
 
 (Assinaturas ilegiveis.)

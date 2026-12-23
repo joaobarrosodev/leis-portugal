@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 532/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Março de 2003:
 
-Alexandra Maria Nunes Nogueira da Silva, técnica de 2.ª classe de análises clínicas e saúde pública, do quadro do Hospital de D. Estefânia - autorizada a licença especial para assistência a filho, por um período de três meses, nos termos do disposto no n.º 3, do artigo 17.º, do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 3 de Março de 2003.
+[nome], técnica de 2.ª classe de análises clínicas e saúde pública, do quadro do Hospital de D. Estefânia - autorizada a licença especial para assistência a filho, por um período de três meses, nos termos do disposto no n.º 3, do artigo 17.º, do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 3 de Março de 2003.
 
 28 de Março de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

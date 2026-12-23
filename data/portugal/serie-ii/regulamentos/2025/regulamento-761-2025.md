@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ validation:
 
 No exercício da competência prevista na alínea q) do n.º 1 do artigo 90.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o Conselho Intermunicipal da CIM Viseu Dão Lafões, na sua reunião ordinária realizada no dia 13 de junho de 2025, deliberou, por unanimidade, a aprovação do regulamento «Regulamento para a implementação do sistema tarifário na Comunidade Intermunicipal Viseu Dão Lafões».
 
-Regulamento para a implementação do sistema tarifário na Comunidade Intermunicipal Viseu Dão Lafões
+Regulamento para a implementação do sistema tarifário na Comunidade Intermunicipal Viseu [nome]
 
 Nota Justificativa
 

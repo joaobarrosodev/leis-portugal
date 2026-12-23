@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1153/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 31 de Maio de 2000:
 
-Maria Manuel Palma Ramalhosa, técnica de anatomia patológica de 1.ª classe do quadro do Hospital de Santa Marta - promovida a técnica principal de anatomia patológica do quadro do mesmo Hospital, com efeitos a partir de 31 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
+[nome], técnica de anatomia patológica de 1.ª classe do quadro do Hospital de Santa Marta - promovida a técnica principal de anatomia patológica do quadro do mesmo Hospital, com efeitos a partir de 31 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
 
 Por deliberação do conselho de administração do Hospital de Santa Marta de 7 de Junho de 2000:
 
-Maria de Fátima dos Santos Faria e Maria Leonor Carmo e Cunha de Oliveira Nobre Pessoa da Silva, técnicas de anatomia patológica de 2.ª classe do quadro do Hospital de Santa Marta - promovidas a técnicas de 1.ª classe de anatomia patológica do quadro do mesmo Hospital, com efeitos a partir de 7 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exoneradas da anterior categoria a partir da mesma data.
+[nome], técnicas de anatomia patológica de 2.ª classe do quadro do Hospital de Santa Marta - promovidas a técnicas de 1.ª classe de anatomia patológica do quadro do mesmo Hospital, com efeitos a partir de 7 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exoneradas da anterior categoria a partir da mesma data.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF ADCN 057586-A, Rui José da Silva Grilo, EMGFA.
+CAP TINF ADCN [número], [nome], EMGFA.
 
-CAP TINF Q 057591-H, José Francisco Braga Machado, BA 1.
+CAP TINF Q [número], [nome], BA 1.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF 057590-K, Fernando Alberto da Silva Santos, verificada em 28 de Dezembro de 2004.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF [número], [nome], verificada em 28 de Dezembro de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 28 de Dezembro de 2004.
 

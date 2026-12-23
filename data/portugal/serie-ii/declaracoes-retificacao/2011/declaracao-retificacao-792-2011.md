@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 792/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2011, a p. 18 207, a deliberação n.º 1058/2011, rectifica-se que onde se lê «Licenciado Plácido Mariano Conde de Sousa Rodrigues Fernandes, Procurador-Adjunto na Comarca de Cascais, como Efectivo, transferido para a Comarca da Grande Lisboa-Noroeste - Amadora - Genérico, como Auxiliar;» deve ler-se «Licenciado Plácido Mariano Conde de Sousa Rodrigues Fernandes, procurador-adjunto na Comarca de Cascais, como efectivo, em comissão de serviço, no Centro de Estudos Judiciários, transferido para a Comarca da Grande Lisboa-Noroeste - Amadora - Genérico, como auxiliar, mantendo a referida comissão de serviço;».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2011, a p. 18 207, a deliberação n.º 1058/2011, rectifica-se que onde se lê «Licenciado [nome], Procurador-Adjunto na Comarca de Cascais, como Efectivo, transferido para a Comarca da Grande Lisboa-Noroeste - Amadora - Genérico, como Auxiliar;» deve ler-se «Licenciado [nome], procurador-adjunto na Comarca de Cascais, como efectivo, em comissão de serviço, no Centro de Estudos Judiciários, transferido para a Comarca da Grande Lisboa-Noroeste - Amadora - Genérico, como auxiliar, mantendo a referida comissão de serviço;».
 
 29 de Abril de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

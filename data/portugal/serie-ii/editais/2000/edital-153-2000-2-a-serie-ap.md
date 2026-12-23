@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Edital n.º 153/2000 (2.ª série) - AP. - Benefícios transferidos para pessoas singulares e colectivas no 2.º semestre de 1999. - Nos termos da [Lei n.º 26/94](https://diariodarepublica.pt/dr/detalhe/lei/26-1994-218491), de 19 de Agosto, a Câmara Municipal de Proença-a-Nova dá conhecimento público dos subsídios e indemnizações atribuídos no 2.º semestre de 1999:
 
-Amigos da Académica - Associação Recreativa e Cultural de Sarzedinha e Montelhado - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
+Amigos da Académica - Associação Recreativa e Cultural de [nome] - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
 
 Associação Académica de Coimbra - atribuição de subsídio: 60 000$ - deliberação de 2 de Fevereiro de 1999.
 
-Associação Cultural, Recreativa e Desportiva de Eiras e Ribeiro de Eiras - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
+Associação Cultural, Recreativa e Desportiva de [nome] - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
 
 Associação Cultural, Recreativa, Desportiva e Social de Maljoga - atribuição de subsídio: 230 000$00 - deliberação de 15 de Junho de 1999.
 
@@ -100,7 +102,7 @@ Associação Cultural, Recreativa e Desportiva de Padrão - atribuição de subs
 
 Associação Desportiva e Cultural de Proença-a-Nova - atribuição de subsídios: 1 500 000$ * e 4 000 000$ - deliberações de 6 de Outubro de 1998 (*atribuído no 1.º semestre de 1999, e que, por lapso, não foi publicitado) e 7 de Setembro de 1999, respectivamente.
 
-Associação Desportiva e Cultural de Sobrainho dos Gaios - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
+Associação Desportiva e Cultural de [nome] - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
 
 Associação Humanitária dos Bombeiros Voluntários de Proença-a-Nova - transferência para o grupo de primeira intervenção: 582 750$ - deliberação de 20 de Julho de 1999.
 
@@ -112,9 +114,9 @@ Associação de Municípios Raia Pinhal - Castelo Branco - comparticipação par
 
 Associação dos Amigos de Rabacinas - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
 
-Associação para o Desenvolvimento de Sobral Fernando - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
+Associação para o Desenvolvimento de [nome] - atribuição de subsídio: 100 000$ - deliberação de 17 de Fevereiro de 1999.
 
-Carlos Alberto do Carmo Cardoso - Casal d' Ordem - indemnização por prejuízos causados na sua propriedade: 50 000$ - deliberação de 7 de Dezembro de 1999.
+[nome] - Casal d' Ordem - indemnização por prejuízos causados na sua propriedade: 50 000$ - deliberação de 7 de Dezembro de 1999.
 
 Casa Social, Cultural e Recreativa do Pucariço - atribuição de subsídio: 100 000$ - deliberação de 7 de Fevereiro de 1999.
 
@@ -146,13 +148,13 @@ Fábrica da Igreja Paroquial de Proença-a-Nova - atribuição de subsídios: 40
 
 Fábrica da Igreja Paroquial de Sobreira Formosa - atribuição de subsídios: 200 000$ e 2 000 000$ - deliberações de deliberação de 17 de Fevereiro de 1999 e 18 de Maio de 1999, respectivamente.
 
-Fernanda Cardoso Dias e Outra - Moita do Santo - indemnização por prejuízos causados nas suas propriedades: 150 000$ - deliberação de 7 de Dezembro de 1999.
+[nome] - Moita do Santo - indemnização por prejuízos causados nas suas propriedades: 150 000$ - deliberação de 7 de Dezembro de 1999.
 
 Grupo Coral de Proença-a-Nova - atribuição de subsídios: 1 500 000$ e 500 000$ - deliberações de 6 de Julho de 1999 e 7 de Setembro de 1999.
 
 Liga dos Amigos de Montes da Senhora - atribuição de subsídio: 300 000$ - deliberação de 17 de Fevereiro de 1999.
 
-Maria da Conceição Gonçalves Ribeiro Esteves - Pergulho - indemnização por danos causados: 100 000$ - deliberação de 17 de Agosto de 1999.
+[nome] - Pergulho - indemnização por danos causados: 100 000$ - deliberação de 17 de Agosto de 1999.
 
 Movimento Juvenil Convívios Fraternos - Castelo Branco - atribuição de apoio aos campos de férias: 80 000$ - deliberação de 21 de Setembro de 1999.
 

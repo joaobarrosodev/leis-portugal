@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70064467:por
 title: Acordo Coletivo de Trabalho n.º 57/2015
 short_title: null
-summary: Acordo coletivo de empregador público celebrado entre a Unidade de Saúde de S. Miguel, da Região Autónoma dos Açores,
+summary: Acordo coletivo de empregador público celebrado entre a Unidade de Saúde de [nome], da Região Autónoma dos Açores,
   e o SNTSSADT
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -433,7 +435,7 @@ Maria João Rego Costa Carreiro, Presidente do Conselho de Administração da Un
 
 Pela Associação Sindical:
 
-Luís Alberto Pinho Dupont e Júlio Manuel Coimbra Carvalho, na qualidade de mandatários do Sindicato Nacional dos Técnicos Superiores de Saúde das Áreas de Diagnóstico e Terapêutica
+[nome], na qualidade de mandatários do Sindicato Nacional dos Técnicos Superiores de Saúde das Áreas de Diagnóstico e Terapêutica
 
 Depositado em 03 de agosto de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 55/2015, a fls. 41 do Livro n.º 1.
 

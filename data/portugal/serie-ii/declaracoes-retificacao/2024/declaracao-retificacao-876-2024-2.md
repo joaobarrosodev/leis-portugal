@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ Onde se lê:
 
 "Vogais:
 
-Doutora Sílvia Cristina da Cruz Marques Socorro, professora catedrática da Universidade da Beira Interior;
+Doutora [nome], professora catedrática da Universidade da Beira Interior;
 
-Doutora Maria José Félix Saavedra, professora associada da Universidade de Trás-os-Montes e Alto Douro;
+Doutora [nome], professora associada da Universidade de Trás-os-Montes e Alto Douro;
 
-Doutora Maria João Fraqueza, professora associada da Faculdade de Medicina Veterinária da Universidade de Lisboa;
+Doutora [nome], professora associada da Faculdade de Medicina Veterinária da Universidade de Lisboa;
 
-Doutora Gabriela Conceição Duarte Jorge da Silva, professora associada da Faculdade de Farmácia da Universidade de Coimbra;
+Doutora [nome], professora associada da Faculdade de Farmácia da Universidade de Coimbra;
 
-Doutora Fani Pereira de Sousa, professora associada da Universidade da Beira Interior."
+Doutora [nome], professora associada da Universidade da Beira Interior."
 
 deve ler-se:
 
 "Vogais:
 
-Doutor João Pinheiro da Providência e Costa, professor catedrático da Universidade da Beira Interior;
+Doutor [nome], professor catedrático da Universidade da Beira Interior;
 
-Doutor António Manuel Nunes Mateus, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Paulo Rodrigues Lima Vargas Moniz, professor catedrático da Universidade da Beira Interior;
+Doutor [nome], professor catedrático da Universidade da Beira Interior;
 
-Doutor Pedro Manuel Alberto Miranda, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Alcides José Sousa Castilho Pereira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra."
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra."
 
 20 de setembro de 2024. - O Reitor, Mário Lino Barata Raposo.
 

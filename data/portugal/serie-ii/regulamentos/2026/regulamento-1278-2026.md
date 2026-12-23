@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -403,7 +405,7 @@ ii) Valor mínimo - 0.25€;
 
 iii) Cartão de residente (1 ano) ou cartão de comerciante/empresário (1 ano) - 100.00€.
 
-b) Zona B - Rocha do Navio:
+b) Zona B - [nome]:
 
 i) Valor hora - 1.00€;
 
@@ -517,7 +519,7 @@ Meios de pagamento das taxas urbanísticas
 
 a) Presencialmente, na Tesouraria: através de Numerário, Cheque, Multibanco;
 
-b) Transferência Bancária, para o IBAN PT50003507230000002423011, Caixa Geral de Depósito, n.º da conta 0723000024230, devendo enviar o comprovativo de pagamento para o endereço de email da Câmara Municipal (gap@cm-santana.com), indicando o requerente e o n.º de registo do pedido.»
+b) Transferência Bancária, para o IBAN [número], Caixa Geral de Depósito, n.º da conta [número], devendo enviar o comprovativo de pagamento para o endereço de email da Câmara Municipal ([número]), indicando o requerente e o n.º de registo do pedido.»
 
 ###### Artigo 4.º — Republicação
 
@@ -1694,7 +1696,7 @@ b) As decisões da comissão serão tomadas por maioria dos votos dos seus eleme
 
 a) Presencialmente, na Tesouraria: através de Numerário, Cheque, Multibanco;
 
-b) Transferência Bancária, para o IBAN PT50003507230000002423011, Caixa Geral de Depósito, n.º da conta 0723000024230, devendo enviar o comprovativo de pagamento para o endereço de email da Câmara Municipal (gap@cm-santana.com), indicando o requerente e o n.º de registo do pedido.
+b) Transferência Bancária, para o IBAN [número], Caixa Geral de Depósito, n.º da conta [número], devendo enviar o comprovativo de pagamento para o endereço de email da Câmara Municipal ([número]), indicando o requerente e o n.º de registo do pedido.
 
 ### CAPÍTULO VII — TAXAS DEVIDAS PELA EMISSÃO DE LICENÇAS ESPECÍFICAS
 
@@ -2194,7 +2196,7 @@ ii) Valor mínimo - 0.25€;
 
 iii) Cartão de residente (1 ano) ou cartão de comerciante/empresário (1 ano) - 100.00€.
 
-b) Zona B - Rocha do Navio:
+b) Zona B - [nome]:
 
 i) Valor hora - 1.00€;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 250/2011
 
-Rectifica-se que, no aviso n.º 19 906/2010, publicado no Diário da República, 2.ª série, n.º 196, de 8 de Outubro de 2010, onde se lê «professor bibliotecário, a docente Ana Margarida Botelho da Silva» deve ler-se «professor bibliotecário, para o ano lectivo de 2009-2010, a docente Ana Margarida Botelho da Silva».
+Rectifica-se que, no aviso n.º 19 906/2010, publicado no Diário da República, 2.ª série, n.º 196, de 8 de Outubro de 2010, onde se lê «professor bibliotecário, a docente [nome]» deve ler-se «professor bibliotecário, para o ano lectivo de 2009-2010, a docente [nome]».
 
 24 de Janeiro de 2011. - O Director, Manuel Ribeiro Batista Ferreira.
 

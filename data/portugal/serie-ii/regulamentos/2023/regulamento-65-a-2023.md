@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ f) Prejuízos superiores a 100.000,00 euros - 20 % de comparticipação.
 
 ###### Artigo 5.º — Requerimento
 
-1 - A concessão do apoio previsto no presente regulamento depende da apresentação de requerimento, mediante o preenchimento do formulário próprio disponível no portal institucional do Município, em www.oeiras.pt, apresentado preferencialmente por via eletrónica, para o endereço gatpi@oeiras.pt.
+1 - A concessão do apoio previsto no presente regulamento depende da apresentação de requerimento, mediante o preenchimento do formulário próprio disponível no portal institucional do Município, em www.oeiras.pt, apresentado preferencialmente por via eletrónica, para o endereço [número].
 
 2 - O requerimento deve conter os elementos relativos à identificação do requerente, sede ou domicílio fiscal, número de identificação fiscal ou de pessoa coletiva, contactos, identificação e morada do estabelecimento afetado e identificação da permissão administrativa para o exercício da respetiva atividade económica.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 809/2011
 
-Torna-se público que o aviso n.º 6783/2011, publicado no Diário da República, 2.ª série, n.º 52, de 15 de Março de 2011, saiu com a seguinte inexactidão, pelo que se rectifica que onde se lê «João da Silva [...] com início a 14 de Fevereiro» deve ler-se «com início a 1 de Março» e onde se lê «José Gabriel Silva Santana e António dos Santos Pereira [...] com início a 1 de Março do Corrente ano» deve ler-se «14 de Fevereiro do corrente ano».
+Torna-se público que o aviso n.º 6783/2011, publicado no Diário da República, 2.ª série, n.º 52, de 15 de Março de 2011, saiu com a seguinte inexactidão, pelo que se rectifica que onde se lê «[nome] [...] com início a 14 de Fevereiro» deve ler-se «com início a 1 de Março» e onde se lê «[nome] [...] com início a 1 de Março do Corrente ano» deve ler-se «14 de Fevereiro do corrente ano».
 
 13 de Abril de 2011. - O Vice-Presidente da Câmara, António Leonardo da Costa Figueira.
 

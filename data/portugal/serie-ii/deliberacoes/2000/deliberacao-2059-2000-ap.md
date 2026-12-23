@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2059/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 12 de Outubro de 2000, no uso de competências delegadas:
 
-Anabela Mesquita Ferrão - nomeada definitivamente, precedendo concurso, no lugar de assistente de radiologia da carreira médica hospitalar, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada definitivamente, precedendo concurso, no lugar de assistente de radiologia da carreira médica hospitalar, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 16 de Outubro de 2000. - O Administrador-Delegado, Manuel Andrade.

@@ -4,8 +4,8 @@ id: pt:dre:115499504:por
 title: Portaria n.º 348/2018
 short_title: null
 summary: Desclassifica o Palácio dos Condes de Mesquitela, no Largo do Dr. António de Sousa Macedo, 1 a 1-N, na Travessa do
-  Alcaide, 19 a 19-B, na Rua do Sol a Santa Catarina, 30-A a 30-C, e na Travessa dos Judeus, 2 a 4-B, em Lisboa, freguesia
-  da Misericórdia, concelho e distrito de Lisboa
+  Alcaide, 19 a 19-B, na Rua do Sol a Santa Catarina, 30-A a 30-C, e na Travessa [morada] a 4-B, em Lisboa, freguesia da Misericórdia,
+  concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

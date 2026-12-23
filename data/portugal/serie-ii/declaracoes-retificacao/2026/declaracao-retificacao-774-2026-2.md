@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Declara-se que o Despacho n.º 10648/2026, de 28 de agosto, relativo à autoriza
 
 Onde se lê:
 
-«[...] João Paulo Martins Ribeiro (especialista de informática), Jorge Miguel Cruz Pais Ribeiro (Consultor Coordenador), José António Ferreira (Consultor Coordenador), Manuel João Lourenço dos Santos Osório (Consultor Coordenador), Marisa Isabel dos Santos Ferraz da Costa (Consultora), Nuno Miguel Costa Antunes Fonseca (Consultor Coordenador), Teresa Rodrigues Peso Pinto (Consultora).»
+«[...] [nome] (especialista de informática), [nome] (Consultor Coordenador), [nome] (Consultor Coordenador), [nome] (Consultor Coordenador), [nome] (Consultora), [nome] (Consultor Coordenador), [nome] (Consultora).»
 
 deve ler-se:
 
-«[...] João Paulo Martins Ribeiro (especialista de sistemas e tecnologias de informação), Jorge Miguel Cruz Pais Ribeiro (Consultor Coordenador), José António Ferreira (Consultor Coordenador), Manuel João Lourenço de Macedo Osório (Consultor Coordenador), Marisa Isabel dos Santos Ferraz da Costa (Consultora), Nuno Miguel Costa Antunes Fonseca (Consultor Coordenador), Teresa Rodrigues Peso Pinto (Consultora).»
+«[...] [nome] (especialista de sistemas e tecnologias de informação), [nome] (Consultor Coordenador), [nome] (Consultor Coordenador), [nome] (Consultor Coordenador), [nome] (Consultora), [nome] (Consultor Coordenador), [nome] (Consultora).»
 
 3 de setembro de 2026. - A Presidente da Comissão Nacional de Proteção de Dados, Paula Meira Lourenço.
 

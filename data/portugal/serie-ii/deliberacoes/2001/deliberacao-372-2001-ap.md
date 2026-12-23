@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 372/2001 - AP. - Por deliberação do conselho de administra�
 
 Com efeitos a 1 de Julho de 2000:
 
-Ana Cristina Mendes Gaspar Lousa.
+[nome].
 
-Paula Alexandra Antunes Espírito Santo Pinto.
+[nome].
 
 Com efeitos a 9 de Outubro de 2000:
 
-Carla Sofia da Costa Valverde Patrício.
+[nome].
 
-Carlos Lopes Alves Henriques Pina David.
+[nome].
 
-Zélia Cristina Godinho Torres Candeias.
+[nome].
 
 Com efeitos a 1 de Dezembro de 2000:
 
-Maria Isabel dos Anjos Fontinha Duarte.
+[nome].
 
-Susana Isabel Sousa Candeias.
+[nome].
 
 19 de Janeiro de 2001. - O Administrador Hospitalar, Carlos Viegas.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2066186:por
 title: Portaria n.º 533/2008
 short_title: null
-summary: Promoção a alferes RC do ASP RC NIM 00396597, João Nuno Ferreira Santos Mangana
+summary: Promoção a alferes RC do ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 19 de Abril de 2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o aspirante a oficial a seguir mencionado:
 
-ASP RC - NIM 00396597 - João Nuno Ferreira Santos Mangana - BRIGMEC/GCC.
+ASP RC - NIM [número] - [nome] - BRIGMEC/GCC.
 
-28 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+28 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

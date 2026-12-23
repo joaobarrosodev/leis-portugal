@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Considerando que o Edital n.º 356/2025, publicado no Diário da República, 2.�
 
 Assim, no ponto iv do Edital n.º 356/2025, na composição do júri, onde se lê:
 
-«Doutor Jorge Correia, Professor Associado e Vice-Presidente da Escola de Arquitectura da Universidade do Minho;»
+«Doutor [nome], Professor Associado e Vice-Presidente da Escola de Arquitectura da Universidade do Minho;»
 
 deve ler-se:
 
-«Doutor Jorge Correia, Professor Catedrático da Escola de Arquitetura, Arte e Design da Universidade do Minho;»
+«Doutor [nome], Professor Catedrático da Escola de Arquitetura, Arte e Design da Universidade do Minho;»
 
 10 de março de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

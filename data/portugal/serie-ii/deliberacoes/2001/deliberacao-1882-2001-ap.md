@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1882/2001 - AP. - Por deliberação do conselho de administração de 19 de Julho de 2001, ratificado por despacho do Secretário de Estado da Saúde de 22 de Agosto de 2001:
 
-Alberto José Campião da Cruz, Cláudia Susana de Sousa Bento de Silva Liberato e Sara Alexandra Pereira Oliveira - autorizada a renovação do contrato de trabalho a termo certo, por urgente conveniência de serviço, como auxiliares de acção médica, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir, respectivamente, de 21, 22 e 21 de Agosto de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - autorizada a renovação do contrato de trabalho a termo certo, por urgente conveniência de serviço, como auxiliares de acção médica, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir, respectivamente, de 21, 22 e 21 de Agosto de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Agosto de 2001. - O Director, Alfredo Lacerda Cabral.

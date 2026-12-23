@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,13 +117,13 @@ validation:
 
 Regulamento do 2.º Ciclo de Estudos Conducente ao Grau de Mestre em Ciência da Educação, na especialidade de Educação Especial - Domínio Cognitivo e Motor
 
-Nos termos do artigo n.º 8.º n.º 12 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo n.º 49.º do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, ouvido o Conselho Técnico-Científico, em 07.06.2019, que deu parecer favorável, é aprovada a retificação do presente Regulamento pelo Diretor da Escola em 11.06.2019, vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Mestrado em Ciências da Educação, na especialidade de Educação Especial - Domínio Cognitivo e Motor, da Escola Superior de Educação João de Deus.
+Nos termos do artigo n.º 8.º n.º 12 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo n.º 49.º do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, ouvido o Conselho Técnico-Científico, em 07.06.2019, que deu parecer favorável, é aprovada a retificação do presente Regulamento pelo Diretor da Escola em 11.06.2019, vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Mestrado em Ciências da Educação, na especialidade de Educação Especial - Domínio Cognitivo e Motor, da Escola Superior de Educação [nome].
 
 11 de outubro de 2019. - O Presidente da Direção, António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objetivos
 
-Os objetivos dos cursos de Mestrado (2.º ciclo), da Escola Superior de Educação João de Deus (ESEJD), visam oferecer uma formação especializada que corresponda a duas finalidades fundamentais:
+Os objetivos dos cursos de Mestrado (2.º ciclo), da Escola Superior de Educação [nome] (ESEJD), visam oferecer uma formação especializada que corresponda a duas finalidades fundamentais:
 
 a) Desenvolvimento do conhecimento científico no domínio das Ciências da Educação em geral e numa área de especialização em particular;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Considerando que o fim que o Município pretende dar à parcela de terreno em ca
 
 Assim, ao abrigo do disposto nos n.os 1 e 2 do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de março, ex vi do n.º 1 do artigo 124.º do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de agosto, e do n.º 2 do artigo 169.º e n.º 1 do artigo 173.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, manda o Governo, pelo Secretário de Estado do Tesouro, o seguinte:
 
-1 - Autorizar o Município da Figueira da Foz a destinar a parcela de terreno com a área de 20 ha, sita na freguesia de Lavos, concelho da Figueira da Foz, distrito de Coimbra, descrita na Conservatória dos Registos Predial, Comercial e Automóveis da Figueira da Foz, sob o n.º 7653/Lavos, e registada a favor do Município pela inscrição AP. 5 de 2008/01/07, a ampliação do Parque Industrial da Figueira da Foz, com configuração constante da planta anexa a esta portaria e que dela faz parte integrante.
+1 - Autorizar o Município da Figueira da Foz a destinar a parcela de terreno com a área de 20 ha, sita na freguesia de Lavos, concelho da Figueira da Foz, distrito de Coimbra, descrita na Conservatória dos Registos Predial, Comercial e [nome], sob o n.º [número]/Lavos, e registada a favor do Município pela inscrição AP. 5 de 2008/01/07, a ampliação do Parque Industrial da Figueira da Foz, com configuração constante da planta anexa a esta portaria e que dela faz parte integrante.
 
 2 - Pela alteração do fim justificativo da cessão é devida a compensação de 546.000,00 (euro), a pagar na modalidade de pronto pagamento, no ato de assinatura de aditamento ao Auto de Cessão a Título Definitivo de 26 de outubro de 2007, que deverá ser outorgado no prazo máximo de 60 dias, após a obtenção do visto do Tribunal de Contas.
 

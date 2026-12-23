@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Onde se lê:
 
 «Por deliberação de 25 de Novembro de 2008, [...] para a categoria de técnico profissional principal [...]
 
-Cláudia Maria Frota Nunes Andrade - Escalão 1, Índice 238.
+[nome] - Escalão 1, Índice 238.
 
 [...]
 
-Guilhermina Maria Trindade Assis Curião - Escalão 1, índice 238.
+[nome] - Escalão 1, índice 238.
 
 [...]
 
-Teresa Maria Raposo Canhoto Gonçalves Candeias - Escalão 1, índice 238.»
+[nome] - Escalão 1, índice 238.»
 
 Deve ler-se:
 
 «Por deliberação de 25 de Novembro de 2008, [...] para a categoria de técnico profissional principal [...]
 
-Cláudia Maria Frota Nunes Andrade - Escalão 2, Índice 249.
+[nome] - Escalão 2, Índice 249.
 
 [...]
 
-Guilhermina Maria Trindade Assis Curião - Escalão 2, índice 249.
+[nome] - Escalão 2, índice 249.
 
 [...]
 
-Teresa Maria Raposo Canhoto Gonçalves Candeias - Escalão 2, índice 249.»
+[nome] - Escalão 2, índice 249.»
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

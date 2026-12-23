@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3196646:por
 title: Despacho Normativo n.º 4/2008
 short_title: null
-summary: Transferências de professores do Agrupamento de Escolas Paulo Quintela-Bragança no ano lectivo de 2006-2007
+summary: Transferências de professores do Agrupamento de Escolas [nome] no ano lectivo de 2006-2007
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Despacho normativo n.º 4/2008
 
-Por despacho do Senhor Presidente do Conselho Executivo do Agrupamento de Escolas Paulo Quintela de Bragança, no uso das competências delegadas pelo despacho n.º 24941/2006, publicado no Diário da República 2.ª série nº233 de 5 de Dezembro de 2006, foram transferidos conforme norma legal os docentes do quadro abaixo mencionados no ano lectivo 2006-2007 com efeitos a 01 de Setembro de 2006:
+Por despacho do Senhor Presidente do Conselho Executivo do Agrupamento de Escolas [nome], no uso das competências delegadas pelo despacho n.º 24941/2006, publicado no Diário da República 2.ª série nº233 de 5 de Dezembro de 2006, foram transferidos conforme norma legal os docentes do quadro abaixo mencionados no ano lectivo 2006-2007 com efeitos a 01 de Setembro de 2006:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/01/016000000/0319903199.pdf)
 

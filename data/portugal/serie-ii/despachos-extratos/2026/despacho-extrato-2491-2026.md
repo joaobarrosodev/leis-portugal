@@ -4,7 +4,7 @@ id: pt:dre:1062229533:por
 title: Despacho (extrato) n.º 2491/2026
 short_title: null
 summary: Autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de três anos,
-  com Teresa Maria Pinto Eduardo Rombo, como professora adjunta para a Escola Superior de Música.
+  com [nome], como professora adjunta para a Escola Superior de Música.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 2491/2026
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de 3 anos, com Teresa Maria Pinto Eduardo Rombo, na sequência de concurso documental, de acordo com o n.º 1 do artigo 10.º-B do ECPDESP, com a categoria de Professor Adjunto, para a Escola Superior de Música de Lisboa, em regime de dedicação exclusiva, com efeitos a partir de 09.02.2026, auferindo o vencimento correspondente ao escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de 3 anos, com [nome], na sequência de concurso documental, de acordo com o n.º 1 do artigo 10.º-B do ECPDESP, com a categoria de Professor Adjunto, para a Escola Superior de Música de Lisboa, em regime de dedicação exclusiva, com efeitos a partir de 09.02.2026, auferindo o vencimento correspondente ao escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
 
 19-02-2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

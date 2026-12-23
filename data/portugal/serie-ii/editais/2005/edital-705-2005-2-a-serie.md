@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 705/2005 (2.ª série)
 
-Edital n.º 705/2005 (2.ª série). - 1 - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital, para efeitos de recrutamento de um assistente para a Escola Superior de Educação, para o Departamento de Ciências Humanas e Sociais, área científica de História, Geografia e Antropologia, especialidade de História.
+Edital n.º 705/2005 (2.ª série). - 1 - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital, para efeitos de recrutamento de um assistente para a Escola Superior de Educação, para o Departamento de Ciências Humanas e Sociais, área científica de História, Geografia e Antropologia, especialidade de História.
 
 2 - No cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação,
 

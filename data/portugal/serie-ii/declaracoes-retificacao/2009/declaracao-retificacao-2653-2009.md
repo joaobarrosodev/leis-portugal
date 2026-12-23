@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,33 +299,33 @@ Resolução n.º 1/2004, (Documentos de prestação de contas para a Administra�
 
 Normas interpretativas e Avisos relacionados com o tema:
 
-A Lei de Enquadramento Orçamental - Anotada e Comentada. Guilherme Waldemar d'Oliveira Martins, Maria d'Oliveira Martins, Guilherme d'Oliveira Martins; Editor: Livraria Almedina, 2007.
+A Lei de Enquadramento Orçamental - Anotada e Comentada. [nome], [nome], [nome]; Editor: Livraria Almedina, 2007.
 
-Análise Financeira - métodos e técnicas. CARVALHO das NEVES; J, Texto Editora.
+Análise Financeira - métodos e técnicas. [nome]; J, Texto Editora.
 
 Contabilidade de Gestão. CAIADO, António; Lisboa: Vislis Editores, 1997.
 
 Contabilidade Pública. Casos práticos. CAIADO, António; Lisboa: Áreas Editores, 2007.
 
-Da Racionalidade das Decisões Orçamentais à Racionalidade Económica. CABRAL, Nazaré da Costa; Editor: Livraria Almedina, 2008.
+Da Racionalidade das Decisões Orçamentais à Racionalidade Económica. CABRAL, [nome]; Editor: Livraria Almedina, 2008.
 
 Finanças Públicas - Gestão e Controlo dos Dinheiros Públicos. MORENO, Carlos; 2.ª Edição, Universidade Autónoma de Lisboa, Lisboa, 2000.
 
-Gestão das Organizações Públicas e Controlo do Imobilizado. FRADE, Carlos Manuel; Áreas Editora, 2003.
+Gestão das Organizações Públicas e Controlo do Imobilizado. FRADE, [nome]; Áreas Editora, 2003.
 
 Gestão e controlo de dinheiros públicos. MORENO, Carlos; Lisboa. Universidade Autónoma, 1998.
 
-Gestão Financeira da Administração Pública Central. SILVA, António M. Barbosa da; Áreas Editora, Lisboa, 2002.
+Gestão Financeira da Administração Pública Central. SILVA, [nome] da; Áreas Editora, Lisboa, 2002.
 
-Gestão Orçamental Pública. PINTO, A. Calado e Santos, P. Gomes; Publisher Team, Lisboa, 2005.
+Gestão Orçamental Pública. PINTO, [nome], [nome]; Publisher Team, Lisboa, 2005.
 
 Gestão Orçamental - Exames Resolvidos e Exercícios Propostos. 1.ª Edição, Lisboa: Rei dos Livros
 
-IVA - Imposto sobre o Valor Acrescentado - Anotado e Comentado. LIMA, Emanuel Vidal; Porto Editora, 2003.
+IVA - Imposto sobre o Valor Acrescentado - Anotado e Comentado. LIMA, [nome]; Porto Editora, 2003.
 
-Manual da Classificação Orçamental das Despesas Públicas. MONTEIRO, José Augusto; DGAP.
+Manual da Classificação Orçamental das Despesas Públicas. MONTEIRO, [nome]; DGAP.
 
-Manual do Plano Oficial de Contabilidade Pública. CAIADO, António C. Pires e CORREIA, Ana Calado; Áreas Editora, Lisboa, 2002.
+Manual do Plano Oficial de Contabilidade Pública. CAIADO, [nome], [nome]; Áreas Editora, Lisboa, 2002.
 
 O apuramento dos custos e a informação de apoio à decisão. FRANCO, V.,OLIVEIRA,A., MORAIS,A.,OLIVEIRA,B., LOURENÇO,I.,JESUS, M.A., MAJOR, M. J. e SERRASQUEIRO, R.; Publisher Team, Lisboa, 2005.
 
@@ -403,33 +405,33 @@ Resolução n.º 1/2004 (documentos de prestação de contas para a administraç
 
 Normas interpretativas e avisos relacionados com o tema:
 
-A Lei de Enquadramento Orçamental - Anotada e Comentada. Guilherme Waldemar d'Oliveira Martins, Maria d'Oliveira Martins, Guilherme d'Oliveira Martins; editor: Livraria Almedina, 2007.
+A Lei de Enquadramento Orçamental - Anotada e Comentada. [nome], [nome], [nome]; editor: Livraria Almedina, 2007.
 
-Análise Financeira - Métodos e técnicas. Carvalho das Neves; J. Texto Editora.
+Análise Financeira - Métodos e técnicas. [nome]; J. Texto Editora.
 
 Contabilidade de Gestão. Caiado, António; Lisboa: Vislis Editores, 1997.
 
 Contabilidade Pública. Casos práticos. Caiado, António; Lisboa: Áreas Editores, 2007.
 
-Da Racionalidade das Decisões Orçamentais à Racionalidade Económica. Cabral, Nazaré da Costa; editor: Livraria Almedina, 2008.
+Da Racionalidade das Decisões Orçamentais à Racionalidade Económica. Cabral, [nome]; editor: Livraria Almedina, 2008.
 
 Finanças Públicas - Gestão e Controlo dos Dinheiros Públicos. Moreno, Carlos; 2.ª edição, Universidade Autónoma de Lisboa, Lisboa, 2000.
 
-Gestão das Organizações Públicas e Controlo do Imobilizado. Frade, Carlos Manuel; Áreas Editora, 2003.
+Gestão das Organizações Públicas e Controlo do Imobilizado. Frade, [nome]; Áreas Editora, 2003.
 
 Gestão e controlo de dinheiros públicos. Moreno, Carlos; Lisboa. Universidade Autónoma, 1998.
 
-Gestão Financeira da Administração Pública Central. Silva, António M. Barbosa da; Áreas Editora, Lisboa, 2002.
+Gestão Financeira da Administração Pública Central. Silva, [nome] da; Áreas Editora, Lisboa, 2002.
 
-Gestão Orçamental Pública. Pinto, A. Calado e Santos, P. Gomes; Publisher Team, Lisboa, 2005.
+Gestão Orçamental Pública. Pinto, [nome], [nome]; Publisher Team, Lisboa, 2005.
 
 Gestão Orçamental - Exames Resolvidos e Exercícios Propostos. 1.ª edição, Lisboa: Rei dos Livros.
 
-IVA - Imposto sobre o Valor Acrescentado - Anotado e Comentado. Lima, Emanuel Vidal; Porto Editora, 2003.
+IVA - Imposto sobre o Valor Acrescentado - Anotado e Comentado. Lima, [nome]; Porto Editora, 2003.
 
-Manual da Classificação Orçamental das Despesas Públicas. Monteiro, José Augusto; DGAP.
+Manual da Classificação Orçamental das Despesas Públicas. Monteiro, [nome]; DGAP.
 
-Manual do Plano Oficial de Contabilidade Pública. Caiado, António C. Pires e Correia, Ana Calado; Áreas Editora, Lisboa, 2002.
+Manual do Plano Oficial de Contabilidade Pública. Caiado, [nome], [nome]; Áreas Editora, Lisboa, 2002.
 
 O apuramento dos custos e a informação de apoio à decisão. Franco, V., Oliveira, A., Morais, A., Oliveira, B., Lourenço, I., Jesus, M. A., Major, M. J. e Serrasqueiro, R.; Publisher Team, Lisboa, 2005.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ No n.º 2, onde se lê:
 
 deve ler-se:
 
-«2 - Estabelecer que Sandra Maria Nunes Duarte exerce funções como vogal executiva com o pelouro financeiro, e com as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, na sua atual redação, após prévia articulação e concordância do membro do Governo responsável pela área das finanças.»
+«2 - Estabelecer que [nome] exerce funções como vogal executiva com o pelouro financeiro, e com as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, na sua atual redação, após prévia articulação e concordância do membro do Governo responsável pela área das finanças.»
 
 19 de novembro de 2024. - O Diretor Executivo do Serviço Nacional de Saúde, António João Sant’Anna Gandra Leite d’Almeida.
 

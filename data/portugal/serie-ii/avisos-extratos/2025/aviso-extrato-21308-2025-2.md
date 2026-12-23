@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Procedimento concursal comum com reserva de recrutamento para preenchimento de doze postos de trabalho, do Mapa de Pessoal Civil do Estado-Maior-General das Forças Armadas, na carreira e categoria de Assistente Técnico, na modalidade de relação jurídica de emprego público por tempo indeterminado
 
-1 - Nos termos do disposto nos n.os1 a 3 do artigo 30.º e no artigo 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, conjugados com o artigo 11.º da Portaria n.º 233/2022, de 09 de setembro, torna-se público que, por deliberação, de 12 de agosto de 2025, do Tenente-general Rui José dos Santos Pedroso Pinheiro de Freitas, Chefe do Estado-Maior Conjunto, no uso das suas competências delegadas, se encontra aberto, pelo prazo de 10 (dez) dias úteis a contar do dia seguinte à publicitação na Bolsa de Emprego Público (BEP), procedimento concursal com vista ao preenchimento de doze postos de trabalho para a carreira e categoria de assistente técnico, do mapa de pessoal civil do Estado-Maior-General das Forças Armadas (EMGFA), na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.
+1 - Nos termos do disposto nos n.os1 a 3 do artigo 30.º e no artigo 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, conjugados com o artigo 11.º da Portaria n.º 233/2022, de 09 de setembro, torna-se público que, por deliberação, de 12 de agosto de 2025, do Tenente-general [nome], Chefe do Estado-Maior Conjunto, no uso das suas competências delegadas, se encontra aberto, pelo prazo de 10 (dez) dias úteis a contar do dia seguinte à publicitação na Bolsa de Emprego Público (BEP), procedimento concursal com vista ao preenchimento de doze postos de trabalho para a carreira e categoria de assistente técnico, do mapa de pessoal civil do Estado-Maior-General das Forças Armadas (EMGFA), na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.
 
 2 - Requisitos habilitacionais: - 12.º ano de escolaridade, não sendo admitida a possibilidade de substituição do nível habilitacional por formação ou experiência profissional.
 

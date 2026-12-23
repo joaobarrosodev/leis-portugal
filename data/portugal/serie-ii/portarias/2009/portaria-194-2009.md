@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370700:por
 title: Portaria n.º 194/2009
 short_title: null
-summary: Ingresso no QP do Ten Al RC NIM 05613296, Eduardo Jorge Pereira Gomes
+summary: Ingresso no QP do Ten Al RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por Portaria de 9 de Outubro de 2006 do Tenente-General Ajudante-General do Exército, no uso da delegação de competências conferida pelo Despacho n.º 250/CEME/2006, de S. Exa. o Chefe do Estado-Maior do Exército, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressou no QP da Arma de Cavalaria e foi promovido ao posto de Alferes, o seguinte militar:
 
-TEN RC Al, 05613296, Eduardo Jorge Pereira Gomes, 13,73.
+TEN RC Al, [número], [nome], 13,73.
 
 Este oficial conta a antiguidade do posto de Alferes desde 1 de Outubro de 2006, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

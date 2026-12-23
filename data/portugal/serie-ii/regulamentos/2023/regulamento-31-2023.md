@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -304,7 +306,7 @@ A equipa de RSI tem a sua sede de funcionamento no Edifício Equuspolis, Rua D. 
 
 2 - Os atendimentos são efetuados mediante marcação de entrevista prévia:
 
-a) Telefone +351 961 570 491/+351 249 979 000;
+a) Telefone [número]/+[número];
 
 b) Correio eletrónico rsi@cm-golega.pt;
 
@@ -508,7 +510,7 @@ e) As reuniões, sempre que necessário poderão ser realizadas online.
 
 a) Correio eletrónico rsi@cm-golega.pt/nli@cm-golega.pt;
 
-b) Telefone +351 961 570 491/+351 249 979 000.
+b) Telefone [número]/+[número].
 
 ###### Artigo 26.º — Ordens de Trabalho
 

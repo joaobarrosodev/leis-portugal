@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,28 +101,28 @@ validation:
 
 Por despacho do Presidente do Grupo Parlamentar do Partido Comunista Português, de 2 de outubro de 2020, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, são nomeados para exercerem funções no gabinete de apoio do Grupo Parlamentar do Partido Comunista Português, com efeitos a partir do dia 1 de outubro de 2020, os seguintes consultores:
 
-Alexandre Miguel Pereira Araújo
+[nome]
 
-Amarilia Fernandes Luís Barradas
+[nome]
 
-Eduardo Augusto Teixeira
+[nome]
 
-Eduardo Manuel Reis Vieira
+[nome]
 
-Hugo Rafael Ropio Molha Amaro
+[nome]
 
-João António Albuquerque Frazão
+[nome]
 
-João Carlos Jorge Pauzinho
+[nome]
 
-José Ângelo Mateus Alves
+[nome]
 
-José António Monginho Rodrigues
+[nome]
 
-Mafalda Sofia Rodrigues Guerreiro
+[nome]
 
-Manuel Lopes Valente
+[nome]
 
-Paulo Alexandre Valério Loya
+[nome]
 
-Teresa Cristina Conceição Andrade Chaveiro.
+[nome].

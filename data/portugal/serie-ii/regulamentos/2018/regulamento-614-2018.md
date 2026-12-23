@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ g) Possuir três meses de experiência declarados por um operador aéreo ou orga
 
 h) Demonstrar proficiência adequada para o exercício das prerrogativas a que se candidata, mediante a realização de exame prático após conclusão da formação, nos termos do artigo 9.º;
 
-i) Ter completado, com aproveitamento, um curso de formação numa OF OOV certificada pela ANAC, com um programa organizado nos termos do Documento OACI 7192-NA/857, Parte D-3 ou nos termos a definir pela Federação Internacional de Associações de Oficiais de Operações de Voo (International Federation of Airline Dispatchers Associations), em substituição da mencionada Parte D-3 do referido Documento.
+i) Ter completado, com aproveitamento, um curso de formação numa OF OOV certificada pela ANAC, com um programa organizado nos termos do Documento OACI 7192-NA/857, Parte D-3 ou nos termos a definir pela Federação Internacional de Associações de Oficiais de Operações de Voo (International Federation of [nome]), em substituição da mencionada Parte D-3 do referido Documento.
 
 4 - [...].
 
@@ -858,7 +860,7 @@ g) Possuir três meses de experiência declarados por um operador aéreo ou orga
 
 h) Demonstrar proficiência adequada para o exercício das prerrogativas a que se candidata, mediante a realização de exame prático após conclusão da formação, nos termos do artigo 9.º;
 
-i) Ter completado, com aproveitamento, um curso de formação numa OF OOV certificada pela ANAC, com um programa organizado nos termos do Documento OACI 7192-NA/857, Parte D-3 ou nos termos a definir pela Federação Internacional de Associações de Oficiais de Operações de Voo (International Federation of Airline Dispatchers Associations), em substituição da mencionada Parte D-3 do referido Documento.
+i) Ter completado, com aproveitamento, um curso de formação numa OF OOV certificada pela ANAC, com um programa organizado nos termos do Documento OACI 7192-NA/857, Parte D-3 ou nos termos a definir pela Federação Internacional de Associações de Oficiais de Operações de Voo (International Federation of [nome]), em substituição da mencionada Parte D-3 do referido Documento.
 
 4 - Os conhecimentos de língua inglesa a que se refere a alínea d) do número anterior são orientados para a preparação dos voos, nomeadamente no que se refere à consulta dos manuais técnicos, à interpretação de meteorologia e da legislação internacional e à fraseologia utilizada em radiocomunicações, incluindo situações de alerta e de emergência.
 

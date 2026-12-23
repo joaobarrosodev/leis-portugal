@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ A definição do username deve ser único, de acordo com as regras internas da D
 
 2.2 - É criado com base no nome completo do utilizador, pela seguinte ordem até se obter um username único:
 
-Exemplo: Ana Filipa Gois Teixeira
+Exemplo: [nome]
 
 2 primeiras letras do primeiro nome = an
 
@@ -244,11 +246,11 @@ Parceiro Externo.
 
 4 - Definição de endereços de correio eletrónico para Utilizadores do Município do Funchal - Todos os endereços devem seguir um padrão uniforme de acordo com as regras internas da DSI. A sua composição obedece aos seguintes critérios:
 
-4.1 - Utilizar o primeiro nome e o último apelido, separados por um ponto (“.”) Exemplo: ana.teixeira@funchal.pt;
+4.1 - Utilizar o primeiro nome e o último apelido, separados por um ponto (“.”) Exemplo: [número];
 
 4.2 - No caso dos utilizadores parceiros, é adicionado “parceiro-” antes do endereço, seguindo os mesmos critérios de criação de e-mails.
 
-Exemplo: parceiro-ana.teixeira@funchal.pt;
+Exemplo: [número];
 
 5 - Compete aos Dirigentes/Responsáveis dos Serviços comunicar à DSI, somente através do sistema helpdesk, as necessidades de acesso de cada utilizador, indicando o tipo de permissões a atribuir a cada utilizador, nos sistemas e nos recursos específicos (por exemplo: aplicações, pastas de serviço entre outros).
 
@@ -380,7 +382,7 @@ Compete à DSI atribuir o acesso aos utilizadores e configurar as respetivas per
 
 2.2 - A DSI tem mecanismos de proteção e de deteção de malware implementados, de forma automática, podem eliminar ou enviar para quarentena para proteção da infraestrutura tecnológica;
 
-2.3 - Mensagens de e-mails com conteúdos e links suspeitos, os utilizadores devem reencaminhar os mesmos para o endereço spam@funchal.pt, para análise da DSI.
+2.3 - Mensagens de e-mails com conteúdos e links suspeitos, os utilizadores devem reencaminhar os mesmos para o endereço [número], para análise da DSI.
 
 ### CAPÍTULO II — UTILIZAÇÃO DOS RECURSOS INFORMÁTICOS
 

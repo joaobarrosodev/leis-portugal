@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ A publicação inserta no Diário da República, 2.ª série n.º 63 de 31 de Ma
 
 Onde se lê:
 
-"João Luís de Almeida Gonçalves Carvalho, Lúcia Maria Gomes de Sousa, Carla Conceição Dias Torres e Cátia Margarida da Costa Pereira, Enfermeiros Nível 1, contratados em regime de contrato de trabalho a termo certo, por um período de quatro meses, eventualmente renovável, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro na redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685) de 31 de Julho, com efeitos a 1, 2, 5 e 14 de Novembro de 2007, respectivamente".
+"[nome], [nome], [nome], Enfermeiros Nível 1, contratados em regime de contrato de trabalho a termo certo, por um período de quatro meses, eventualmente renovável, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro na redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685) de 31 de Julho, com efeitos a 1, 2, 5 e 14 de Novembro de 2007, respectivamente".
 
 deve ler-se:
 
-João Luís de Almeida Gonçalves Carvalho, Auxiliar de Acção Médica, Lúcia Maria Gomes de Sousa, Carla Conceição Dias Torres e Cátia Margarida da Costa Pereira, Enfermeiras Nível 1, contratados em regime de contrato de trabalho a termo certo, por um período de quatro meses, eventualmente renovável, ao abrigo do n.º.3 do artigo 18-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro na redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685) de 31 de Julho, com efeitos a 1, 2, 5 e 14 de Novembro, respectivamente.
+[nome], Auxiliar de Acção Médica, [nome], [nome], Enfermeiras Nível 1, contratados em regime de contrato de trabalho a termo certo, por um período de quatro meses, eventualmente renovável, ao abrigo do n.º.3 do artigo 18-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro na redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685) de 31 de Julho, com efeitos a 1, 2, 5 e 14 de Novembro, respectivamente.
 
 21 de Julho de 2009. - O Presidente do Conselho de Administração, Fernando Almeida.
 

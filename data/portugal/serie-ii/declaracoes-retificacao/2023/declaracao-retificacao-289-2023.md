@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Concurso de recrutamento para 1 posto de trabalho de Professor/a Associado/a nas
 
 Por ter saído com inexatidão o teor da publicação realizada através do [Edital n.º 319/2023](https://diariodarepublica.pt/dr/detalhe/edital/319-2023-207940965), publicado no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, procede-se seguidamente à republicação do citado Edital, com reinício da contagem do prazo de apresentação de candidaturas, estando dispensados de formalizar nova candidatura os/as candidatos/as que já o tenham feito na sequência da publicação do [Edital n.º 319/2023](https://diariodarepublica.pt/dr/detalhe/edital/319-2023-207940965), sem prejuízo da faculdade de juntarem documentos dentro do novo prazo:
 
-Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na sua redação atual (doravante, ECDU), o Diretor da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa, Professor Doutor Luís Baptista, no uso de competências delegadas nos termos da alínea b) do n.º 1 do [Despacho n.º 181/2023](https://diariodarepublica.pt/dr/detalhe/despacho/181-2023-205694752), publicado no Diário da República, 2.ª série, n.º 3, de 4 de janeiro, faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis, a contar do dia imediato ao da publicação deste Edital no Diário da República, para recrutamento de 1 posto de trabalho de Professor Associado nas áreas disciplinares de História ou de Arqueologia, da Faculdade de Ciências Sociais e Humanas desta Universidade.
+Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na sua redação atual (doravante, ECDU), o Diretor da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa, Professor Doutor [nome], no uso de competências delegadas nos termos da alínea b) do n.º 1 do [Despacho n.º 181/2023](https://diariodarepublica.pt/dr/detalhe/despacho/181-2023-205694752), publicado no Diário da República, 2.ª série, n.º 3, de 4 de janeiro, faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis, a contar do dia imediato ao da publicação deste Edital no Diário da República, para recrutamento de 1 posto de trabalho de Professor Associado nas áreas disciplinares de História ou de Arqueologia, da Faculdade de Ciências Sociais e Humanas desta Universidade.
 
 A abertura do presente procedimento concursal, assim como a nomeação do júri, foram autorizados por Despacho de 13 de fevereiro de 2023, do Senhor Reitor da Universidade NOVA de Lisboa, Professor Doutor João Sàágua.
 
@@ -212,25 +214,25 @@ IV - Os critérios, indicadores e ponderações, com vista à avaliação e seri
 
 V - Composição do Júri:
 
-Presidente: Professor Doutor Luís Baptista, Diretor da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa, por delegação de competências, de 13 de fevereiro de 2023, do Senhor Reitor Professor Doutor João Sàágua.
+Presidente: Professor Doutor [nome], Diretor da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa, por delegação de competências, de 13 de fevereiro de 2023, do Senhor Reitor Professor Doutor João Sàágua.
 
 Vogais:
 
-Doutora Maria Margarida Sobral da Silva Neto, Professora Catedrática, Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática, Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Irene Maria de Montezuma de Carvalho Mendes Vaquinhas, Professora Catedrática, Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática, Faculdade de Letras da Universidade de Coimbra;
 
-Doutor Hermenegildo Fernandes, Professor Catedrático, Faculdade de Letras da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, Faculdade de Letras da Universidade de Lisboa;
 
-Doutor Amílcar Manuel Ribeiro Guerra, Professor Catedrático, Faculdade de Letras da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, Faculdade de Letras da Universidade de Lisboa;
 
-Doutor Mário Jorge Lopes Neto Barroca, Professor Catedrático, Faculdade de Letras da Universidade do Porto;
+Doutor [nome], Professor Catedrático, Faculdade de Letras da Universidade do Porto;
 
-Doutor Francisco Caramelo, Professor Catedrático, Diretor da NOVA Cairo, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático, Diretor da NOVA Cairo, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutora Amélia Aurora Aguiar Andrade, Professora Catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutora [nome], Professora Catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutora Maria Fernanda Rollo, Professora Catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutora [nome], Professora Catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
 VI - Avaliação das candidaturas:
 

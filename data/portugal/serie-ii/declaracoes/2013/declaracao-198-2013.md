@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ validation:
 
 Por ter sido alterada, nos termos do n.º 1 do artigo 48.º, do n.º 1 do artigo 49.º, do n.º 1 do artigo 50.º e dos n.os 1 e 3 do artigo 45.º, todos do Código do Procedimento Administrativo, a composição do júri do concurso documental internacional, destinado ao preenchimento de um posto de trabalho da categoria de professor auxiliar, para a área disciplinar de Ciências do Desporto, da Faculdade de Ciências do Desporto e Educação Física desta Universidade, publicado no Diário da República, 2.ª série, n.º 247, de 21 de dezembro de 2012, através do [Edital n.º 1099/2012](https://diariodarepublica.pt/dr/detalhe/edital/1099-2012-1276476), de novo se publicita a constituição do respetivo júri:
 
-Presidente: Prof. Doutor Henrique Santos do Carmo Madeira, Professor Catedrático e Vice-reitor da Universidade de Coimbra.
+Presidente: Prof. [nome], Professor Catedrático e Vice-reitor da Universidade de Coimbra.
 
 Vogais:
 
-Prof. Doutor António Fernando Boleto Rosado, Professor Catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Prof. [nome], Professor Catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Prof. Doutor Francisco José Bessone Ferreira Alves, Professor Catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Prof. [nome], Professor Catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Prof. Doutor António José Rocha Martins da Silva, Professor Catedrático do Departamento de Ciências do Desporto, Exercício e Saúde da Universidade de Trás-os-Montes e Alto Douro.
+Prof. [nome], Professor Catedrático do Departamento de Ciências do Desporto, Exercício e Saúde da Universidade de Trás-os-Montes e Alto Douro.
 
-Prof. Doutor José Manuel Fernandes Oliveira, Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto.
+Prof. [nome], Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto.
 
-Prof. Doutor Rui Adelino Machado Gomes, Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física, da Universidade de Coimbra.
+Prof. [nome], Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física, da Universidade de Coimbra.
 
-Prof.ª Doutora Ana Maria Miranda Botelho Teixeira, Professora Associada com Agregação da Faculdade de Ciências do Desporto e Educação Física, da Universidade de Coimbra.
+Prof.ª [nome], Professora Associada com Agregação da Faculdade de Ciências do Desporto e Educação Física, da Universidade de Coimbra.
 
 23 de setembro de 2013. - O Chefe de Divisão de Recursos Humanos, Leonardo Vicente.
 

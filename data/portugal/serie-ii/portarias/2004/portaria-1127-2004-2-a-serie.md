@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos e ao abrigo do n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://
 
 1 - A classificação da escultura a seguir discriminada como bem de interesse público:
 
-"Escultura em alabastro, da segunda metade do século XV, representando uma Santíssima Trindade, executada em oficinas inglesas da região das Midlands, cujo centro mais conhecido se situava em Nottingham. A escultura de vulto a três quartos, com as costas escavadas é policromada e dourada. As características escultóricas da peça caracterizam-se pela animação lateral direita dos drapeados do manto de Deus Pai, pela tipologia dos seus cabelos ondulados com incisões largas, pela bipartição das barbas sob o queixo em dois caracóis simetricamente muito marcados ladeados por duas pontas mais curtas também enroladas. A figura de Deus Pai é coroada, bem como a figura de Cristo que é coroada por uma coroa de espinhos.
+"Escultura em alabastro, da segunda metade do século XV, representando uma [nome], executada em oficinas inglesas da região das Midlands, cujo centro mais conhecido se situava em Nottingham. A escultura de vulto a três quartos, com as costas escavadas é policromada e dourada. As características escultóricas da peça caracterizam-se pela animação lateral direita dos drapeados do manto de [nome], pela tipologia dos seus cabelos ondulados com incisões largas, pela bipartição das barbas sob o queixo em dois caracóis simetricamente muito marcados ladeados por duas pontas mais curtas também enroladas. A figura de [nome] é coroada, bem como a figura de Cristo que é coroada por uma coroa de espinhos.
 
 Dimensões: 69 cm x 35 cm."
 

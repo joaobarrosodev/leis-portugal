@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -620,9 +622,9 @@ c) O manuseamento de pastelaria, pão e produtos afins deve efectuar-se com inst
 
 a) Rua 1.º de Maio, em Manteigas;
 
-b) Estrada Nacional 232, em Sameiro;
+b) Estrada [morada], em Sameiro;
 
-c) Estrada Nacional 232, em Vale-de-Amoreira.
+c) Estrada [morada], em Vale-de-Amoreira.
 
 2 - Os veículos automóveis utilizados como unidades móveis de venda devem possuir balcão e estantes apropriados ao acondicionamento e exposição de produtos.
 
@@ -694,9 +696,9 @@ O pão e produtos afins não embalados, quando em transporte para os locais de v
 
 a) Rua 1.º de Maio, em Manteigas;
 
-b) Estrada Nacional 232, em Sameiro;
+b) Estrada [morada], em Sameiro;
 
-c) Estrada Nacional 232, em Vale-de-Amoreira.
+c) Estrada [morada], em Vale-de-Amoreira.
 
 2 - A venda de pescado só pode efectuar-se em unidades móveis e veículos isotérmicos, especialmente adaptados para o efeito e mantidos em permanência, em bom estado de higiene e conservação, providos de refrigeração ou de meios e equipamentos adequados, de modo a manter a temperatura do respectivo pescado dentro dos requisitos regulamentares, e desde que no local onde se procede à venda não existam estabelecimentos fixos comerciais congéneres a menos de 300 m.
 

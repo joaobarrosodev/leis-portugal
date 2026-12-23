@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Preâmbulo
 
 O Município de Ílhavo (adiante também designado por Município) tem como missão implementar estratégias de desenvolvimento integral visando concretizar índices de qualidade de vida crescentes, correspondendo às aspirações dos seus cidadãos/munícipes, mediante a implementação de políticas públicas inovadoras, apostando na aplicação sustentável dos recursos disponíveis e na qualidade da prestação dos serviços, orientando a sua ação no sentido de propiciar ao Concelho de Ílhavo uma atividade dinâmica, competitiva e solidária no contexto da Região de Aveiro, do País, da Europa e do Mundo, no âmbito da sociedade da globalização e do conhecimento em que vivemos.
 
-É neste contexto que o Museu da Vista Alegre (adiante também designado por Museu), inaugurado em 1964, e constituindo a concretização de um projeto que se vinha delineando desde o início de laboração da Fábrica de Porcelana da Vista Alegre, se dedica a promover a apreciação e interpretação do património industrial da citada fábrica, na tradição de um percurso histórico de forte de envolvimento com a comunidade local, e, de modo crescente, com uma comunidade de públicos mais vasta, especialmente a regional e a nacional.
+É neste contexto que o Museu da Vista Alegre (adiante também designado por Museu), inaugurado em 1964, e constituindo a concretização de um projeto que se vinha delineando desde o início de laboração da Fábrica de [nome], se dedica a promover a apreciação e interpretação do património industrial da citada fábrica, na tradição de um percurso histórico de forte de envolvimento com a comunidade local, e, de modo crescente, com uma comunidade de públicos mais vasta, especialmente a regional e a nacional.
 
 Ora, o investimento do Município na reabilitação e ampliação do Museu da Vista Alegre e, indiretamente, na revitalização turística do lugar da Vista Alegre, constitui uma operação da maior importância porquanto:
 
@@ -138,13 +140,13 @@ O presente Regulamento enquadra e disciplina, a organização e gestão do Museu
 
 ###### Artigo 3.º — Objeto
 
-O presente Regulamento tem como objeto disciplinar a organização interna e o sistema de vistas ao Museu da Vista Alegre, que se define como um serviço público do Município de Ílhavo, em colaboração com a Vista Alegre Atlantis, SA, destinado à sociedade, que coleciona, conserva, expõe e interpreta um conjunto de artefactos culturais e históricos, associados à história da Fábrica de Porcelana da Vista Alegre e do local onde esta se encontra, com objetivos científicos, pedagógicos e lúdicos.
+O presente Regulamento tem como objeto disciplinar a organização interna e o sistema de vistas ao Museu da Vista Alegre, que se define como um serviço público do Município de Ílhavo, em colaboração com a Vista Alegre Atlantis, SA, destinado à sociedade, que coleciona, conserva, expõe e interpreta um conjunto de artefactos culturais e históricos, associados à história da Fábrica de [nome] e do local onde esta se encontra, com objetivos científicos, pedagógicos e lúdicos.
 
 ###### Artigo 4.º — Perfil e vocação
 
 1 - A requalificação/ampliação do Museu é o resultado de uma união de esforços entre a Vista Alegre Atlantis, SA e o Município de Ílhavo, que resultou numa recuperação e ampliação do espaço envolvente ao largo (ou terreiro) da fábrica de porcelana da Vista Alegre, com o objetivo de devolver à comunidade, e ao público em geral, a fruição de um património único, representativo da evolução da história da porcelana em Portugal, no Lugar, Concelho e Região onde a fábrica se integra.
 
-2 - O Museu Vista Alegre assume como missão a salvaguarda, investigação e interpretação do património industrial da Fábrica de Porcelana da Vista Alegre, inspirando e motivando os públicos para a valorização e reconhecimento da cultura industrial cerâmica.
+2 - O Museu Vista Alegre assume como missão a salvaguarda, investigação e interpretação do património industrial da Fábrica de [nome], inspirando e motivando os públicos para a valorização e reconhecimento da cultura industrial cerâmica.
 
 3 - Pretende-se que o Museu corresponda a uma entidade cultural de caráter permanente, sem fins lucrativos, dotada de meios técnicos e administrativos que lhe permitam:
 
@@ -160,13 +162,13 @@ d) Diversificar o diálogo e partilha com as comunidades locais.
 
 1 - O Museu da Vista Alegre integra um espaço museológico destinado à preservação, exposição e interpretação do património cultural da Fábrica da Vista Alegre cujas coleções estão identificadas no artigo 12.º do presente Regulamento, destinando-se a dar a conhecer aos seus visitantes o espaço fabril da Vista Alegre, sito no Município de Ílhavo.
 
-2 - É ainda a partir do Museu que são operacionalizadas e geridas as visitas à Fábrica de Porcelana da Vista Alegre, à Capela de Nossa Senhora da Penha de França, datada do final do Século XVII, e ao Bairro Operário, bem como a organização de atividades culturais e educativas, reforçando-se, assim, a missão sociocultural do Museu.
+2 - É ainda a partir do Museu que são operacionalizadas e geridas as visitas à Fábrica de [nome], à Capela de Nossa Senhora da Penha de França, datada do final do Século XVII, e ao Bairro Operário, bem como a organização de atividades culturais e educativas, reforçando-se, assim, a missão sociocultural do Museu.
 
 3 - O Museu integra ainda um posto de informação turística do Município de Ílhavo, integrado na rede dos espaços de informação e divulgação turística municipais, e que terá como objetivo a divulgação dos pontos de interesse turístico existentes no Município de Ílhavo, assim como iniciativas de índole cultural e artística a decorrer na Região.
 
 ###### Artigo 6.º — Localização
 
-1 - O Museu da Vista Alegre encontra-se integrado na Fábrica de Porcelana da Vista Alegre, no Lugar da Vista Alegre, em Ílhavo.
+1 - O Museu da Vista Alegre encontra-se integrado na Fábrica de [nome], no Lugar da Vista Alegre, em Ílhavo.
 
 2 - A restauração/ampliação do Museu incide sobre um complexo museológico alargado que assenta na ocupação e revitalização de toda a frente edificada do Terreiro da Vista Alegre, bem como do edifício da antiga Creche.
 
@@ -344,7 +346,7 @@ O Museu procurará garantir no decorrer das suas funções e atividades as condi
 
 1 - Entendem-se por exposições permanentes aquelas que têm como objeto as coleções do Museu e caráter fixo nos espaços deste.
 
-2 - O Museu conta com uma exposição permanente, organizada em diferentes núcleos temáticos, todos ligados à história da Fábrica de Porcelana da Vista Alegre:
+2 - O Museu conta com uma exposição permanente, organizada em diferentes núcleos temáticos, todos ligados à história da Fábrica de [nome]:
 
 a) Núcleo "A Fundação e as primeiras produções";
 
@@ -420,7 +422,7 @@ d) Outros fatores considerados relevantes pela direção do Museu.
 
 1 - O Serviço Educativo do Museu da Vista Alegre, devidamente integrado no Serviço Educativo Municipal de Ílhavo tem como objetivos:
 
-a) O desenvolvimento de programas educativos e lúdicos para diferentes tipos de público, designadamente escolas sitas na área do Município, que promovam o acesso ao património e à história da Fábrica de Porcelana da Vista Alegre;
+a) O desenvolvimento de programas educativos e lúdicos para diferentes tipos de público, designadamente escolas sitas na área do Município, que promovam o acesso ao património e à história da Fábrica de [nome];
 
 b) O encorajamento da interpretação e da construção de conhecimento pessoal e interpessoal sobre o património Vista Alegre, explorando conexões amplas com a indústria da porcelana, as artes decorativas o design, a história social e industrial.
 
@@ -472,7 +474,7 @@ No Museu, o acesso à Sala de Exposições Temporárias, junto à receção, caf
 
 1 - As taxas de ingresso no Museu da Vista Alegre com tipologias diferentes, são as que constam da tabela seguinte, não podendo cobrar-se importâncias diversas, salvo as exceções regulamentares e legalmente previstas.
 
-2 - O preço do bilhete de acesso ao Museu inclui a visita à Capela da Vista Alegre.
+2 - O preço do bilhete de acesso ao Museu inclui a visita à [nome].
 
 3 - A emissão de bilhetes de entrada com redução no ingresso está dependente da apresentação de prova documental (cartão jovem, cartão de estudante ou cartão de identificação pessoal).
 
@@ -534,9 +536,9 @@ i) Sócios do International Council of Museums e da Associação Portuguesa de M
 
 j) Sócios do Grupo de Amigos do Museu Vista Alegre;
 
-k) Hóspedes do Montebelo Vista Alegre Hotel;
+k) Hóspedes do [nome];
 
-l) Sócios do Clube de Colecionadores da Vista Alegre;
+l) Sócios do Clube de [nome];
 
 m) Outras situações que sejam objeto de requerimento fundamentado, apreciação e despacho favorável do Presidente Câmara Municipal de Ílhavo, com parecer prévio da Direção do Museu.
 

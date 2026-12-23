@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213880:por
 title: Portaria n.º 740-BO/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Palácio dos Condes de Figueira, na Calçada da Graça, 1 a 1-D, e
-  na Calçada de Santo André, 2 a 14, Lisboa, freguesia da Graça, concelho e distrito de Lisboa
+summary: Classifica como monumento de interesse público o [nome], na Calçada da Graça, 1 a 1-D, e na Calçada de Santo André,
+  2 a 14, Lisboa, freguesia da Graça, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ validation:
 
 # Portaria n.º 740-BO/2012
 
-O Palácio dos Condes de Figueira constitui um dos mais notáveis exemplares da arquitetura residencial urbana pré-terramoto ainda existentes na zona da Graça.
+O [nome] constitui um dos mais notáveis exemplares da arquitetura residencial urbana pré-terramoto ainda existentes na zona da Graça.
 
 O imóvel, de origem quatrocentista mas muito alterado nos séculos XVII e XVIII, encontra-se adossado às muralhas fernandinas do Castelo de Lisboa, integrando um dos seus troços. O seu volume destaca-se na colina, marcando a paisagem da cidade. A robustez da construção é realçada pelos fortes cunhais e portal principal em rusticado.
 
 Na sua vizinhança erguem-se ainda outros edifícios de grande interesse histórico e arquitetónico, sendo a malha urbana envolvente digna de nota pelo contexto que fornece ao Palácio.
 
-A classificação do Palácio dos Condes de Figueira reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, a sua conceção arquitetónica e urbanística, a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
+A classificação do [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, a sua conceção arquitetónica e urbanística, a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção do monumento agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -111,7 +113,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Palácio dos Condes de Figueira, na Calçada da Graça, 1 a 1-D, e na Calçada de Santo André, 2 a 14, Lisboa, freguesia da Graça, concelho e distrito de Lisboa., conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome], na Calçada da Graça, 1 a 1-D, e na Calçada de Santo André, 2 a 14, Lisboa, freguesia da Graça, concelho e distrito de Lisboa., conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 13 de dezembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

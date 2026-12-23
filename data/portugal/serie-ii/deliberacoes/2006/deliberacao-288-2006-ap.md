@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Deliberação n.º 288/2006 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 13 de Janeiro de 2006, foi atribuído o estatuto de bolseiro a tempo parcial, com dispensa temporária parcial de oito horas semanais, no período compreendido entre 23 de Janeiro e 24 de Março, do exercício de funções, para efeitos de frequência do curso de especialização em enfermagem de médico-cirúrgica dos seguintes enfermeiros:
 
-Cristina Maria Gonçalves Vieira Gomes.
+[nome].
 
-João Augusto Fernandes Gomes.
+[nome].
 
-Maria de Lurdes Nave Prata Pina Morais.
+[nome].
 
-Maria da Conceição Nunes Lopes.
+[nome].
 
-Maria Judite Adem da Silva Costa.
+[nome].
 
-Isabel Cristina Afonso Lopes.
+[nome].
 
-José Augusto Calado Monteiro.
+[nome].
 
-Ana Cristina Mendes Pinto Santos Poço.
+[nome].
 
-Paula Isabel Ribeiro Nobre.
+[nome].
 
-Joaquim António Nércio Marques.
+[nome].
 
-António Manuel Santos Oliveira.
+[nome].
 
-Silvina de Jesus Gonçalves Carlos.
+[nome].
 
-Maria Manuela Lameiras Leitão Pereira.
+[nome].
 
 19 de Janeiro de 2006. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

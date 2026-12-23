@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2595112:por
 title: Declaração n.º 230/2012
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Maria Cláudia Magalhães da Cruz Bárbara Marques no cargo de secretário
-  do Instituto de Investigação Avançada (cargo de direção intermédia do 2.º grau)
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de secretário do Instituto de Investigação Avançada
+  (cargo de direção intermédia do 2.º grau)
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 230/2012
 
-Por despacho do reitor da Universidade de Évora, de 19 de outubro de 2012, nos termos do artigo 23.º de estatuto do pessoal dirigente, aprovado pela lei n.º 2/2004, de 15 de janeiro, na redação dada pela lei n.º 64/2011, de 22 de dezembro, foi renovada a comissão de serviço da licenciada Maria Cláudia Magalhães da Cruz Bárbara Marques para o cargo de secretário do Instituto de Investigação e Formação Avançada desta Universidade (cargo de direção intermédia do 2.º grau), pelo período de três anos, com efeitos a partir de 22/12/2012.
+Por despacho do reitor da Universidade de Évora, de 19 de outubro de 2012, nos termos do artigo 23.º de estatuto do pessoal dirigente, aprovado pela lei n.º 2/2004, de 15 de janeiro, na redação dada pela lei n.º 64/2011, de 22 de dezembro, foi renovada a comissão de serviço da licenciada [nome] para o cargo de secretário do Instituto de Investigação e Formação Avançada desta Universidade (cargo de direção intermédia do 2.º grau), pelo período de três anos, com efeitos a partir de 22/12/2012.
 
 25/10/2012. - O Administrador, Rui Manuel Gonçalves Pingo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 721/2004 (2.ª série)
 
-Portaria n.º 721/2004 (2.ª série). - Considerando que a licenciada Vitória Regina Romeira de Mesquita exerce funções dirigentes como chefe de divisão de Documentação Fotográfica do Instituto Português de Museus do Ministério da Cultura desde 28 de Janeiro de 1998;
+Portaria n.º 721/2004 (2.ª série). - Considerando que a licenciada [nome] exerce funções dirigentes como chefe de divisão de Documentação Fotográfica do Instituto Português de Museus do Ministério da Cultura desde 28 de Janeiro de 1998;
 
 Considerando que a mesma reúne os requisitos necessários para o acesso à categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar;
 

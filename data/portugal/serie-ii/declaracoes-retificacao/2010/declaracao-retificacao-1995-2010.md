@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ Assim, rectifica-se que onde se lê:
 
 Vogais efectivos:
 
-José António Salazar Bento da Silva e Paula Maria Fernandes Vieira, ambos Coordenadores Técnicos.
+[nome], ambos Coordenadores Técnicos.
 
 Vogais suplentes:
 
-Vereadora Sandra Maria Pereira Pontedeira e Maria Lucinda C Oliveira Malheiro, Assistente Técnico.»
+Vereadora [nome] C [nome], Assistente Técnico.»
 
 deve ler-se:
 
-«Presidente - chefe da Divisão Administrativa e Financeira, Vítor Manuel Passos Pereira.
+«Presidente - chefe da Divisão Administrativa e Financeira, [nome].
 
 Vogais efectivos:
 
-Cármen de La Salete Oliveira Araújo e Anabela Gonçalves Oliveira, ambas técnicas superiores.
+[nome], ambas técnicas superiores.
 
 Vogais suplentes:
 
-Coordenador José António Salazar Bento da Silva e Maria Lucinda C. Oliveira Malheiro, assistente técnico.»
+Coordenador [nome], assistente técnico.»
 
 13 de Setembro de 2010. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

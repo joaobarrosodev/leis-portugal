@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Portaria n.º 1066/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que em 17 de Novembro de 1998 cessou a comissão de serviço da licenciada Anabela Damásio Caetano Pedroso, à data chefe de divisão do quadro de pessoal da Secretaria-Geral do Ministério das Finanças:
+Considerando que em 17 de Novembro de 1998 cessou a comissão de serviço da licenciada [nome], à data chefe de divisão do quadro de pessoal da Secretaria-Geral do Ministério das Finanças:
 
 Manda o Governo, pela Ministra de Estado e das Finanças, o seguinte:
 

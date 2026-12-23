@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1199/2002 - AP. - Por deliberação do conselho de administração de 11 de Abril de 2002:
 
-Marta Susana Oliveira Matos Silva, enfermeira graduada, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada por transferência, a partir de 6 de Maio de 2002, para lugar de igual categoria do quadro de pessoal deste Hospital, mediante despacho autorizador de 22 de Março de 2002 do presidente do conselho de administração da Administração Regional de Saúde do Centro, ficando exonerada do lugar que ocupava anteriormente. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], enfermeira graduada, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada por transferência, a partir de 6 de Maio de 2002, para lugar de igual categoria do quadro de pessoal deste Hospital, mediante despacho autorizador de 22 de Março de 2002 do presidente do conselho de administração da Administração Regional de Saúde do Centro, ficando exonerada do lugar que ocupava anteriormente. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 18 de Abril de 2002. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

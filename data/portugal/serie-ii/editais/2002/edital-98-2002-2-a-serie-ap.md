@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ b) O utilizador deve proceder à sua identificação, mostrando o bilhete de ide
 
 c) Ao utilizador, depois de preencher um termo de responsabilidade, será entregue a chave do cadeado da bicicleta.
 
-d) As Petras podem ser utilizadas na área definida para este efeito, só podendo ser estacionadas, em locais próprios, que fazem parte do sistema, identificados como postos de acesso, entrega e de estacionamento temporário.
+d) [nome] podem ser utilizadas na área definida para este efeito, só podendo ser estacionadas, em locais próprios, que fazem parte do sistema, identificados como postos de acesso, entrega e de estacionamento temporário.
 
 e) O utilizador deve ter o cuidado de não provocar danos no equipamento e entregá-lo nas condições em que lhe foi emprestado.
 
@@ -153,11 +155,11 @@ i) Em caso de acidentes existe um seguro para o utilizador das bicicletas, contu
 
 ###### Artigo 3.º — Elementos constituintes do serviço
 
-1 - As bicicletas fazem parte do património da Câmara Municipal de Beja e designam-se por Petras.
+1 - As bicicletas fazem parte do património da Câmara Municipal de Beja e designam-se por [nome].
 
 2 - O serviço entra em funcionamento com 20 bicicletas a pedal convencionais e 10 bicicletas assistidas electricamente.
 
-3 - As Petras estão numeradas, sendo as eléctricas designadas para além do número, com a letra E.
+3 - [nome] estão numeradas, sendo as eléctricas designadas para além do número, com a letra E.
 
 4 - Os suportes para estacionamento são 10, com capacidade cada um deles para aparcar 10 bicicletas.
 
@@ -209,7 +211,7 @@ g) Escola Mário Beirão - Rua da Cidade de São Paulo.
 
 ###### Artigo 8.º — Raio de acção
 
-1 - As Petras têm uma área onde podem ser utilizadas que se encontra definida na planta anexa ao presente Regulamento.
+1 - [nome] têm uma área onde podem ser utilizadas que se encontra definida na planta anexa ao presente Regulamento.
 
 2 - Fora da área delimitada está colocada sinalização vertical, que indica a interdição da circulação das bicicletas de uso público.
 

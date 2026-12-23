@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Resolução n.º 12/2008
 
-Considerando que o presidente do conselho directivo do Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P. (IAPMEI), licenciado Jaime Serrão Andrez, nomeado pela [Resolução do Conselho de Ministros n.º 28/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2005-604619) (2.ª série), de 6 de Junho, solicitou a exoneração do seu cargo;
+Considerando que o presidente do conselho directivo do Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P. (IAPMEI), licenciado [nome], nomeado pela [Resolução do Conselho de Ministros n.º 28/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2005-604619) (2.ª série), de 6 de Junho, solicitou a exoneração do seu cargo;
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Jaime Serrão Andrez do cargo de presidente do conselho directivo do Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P. (IAPMEI), nomeado pela [Resolução do Conselho de Ministros n.º 28/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2005-604619) (2.ª série), de 6 de Junho.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de presidente do conselho directivo do Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P. (IAPMEI), nomeado pela [Resolução do Conselho de Ministros n.º 28/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2005-604619) (2.ª série), de 6 de Junho.
 
 2 - A presente resolução produz efeitos a partir de 24 de Março de 2008.
 

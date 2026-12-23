@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 234/2004. - Por deliberação do conselho de administração de 14 de Janeiro de 2004, foi prorrogado, por mais seis meses, a partir das datas indicadas, o regime de horário acrescido concedido ao pessoal de enfermagem abaixo referido:
 
-Maria Teresa Valente de Matos, enfermeira-chefe - a partir de 16 de Fevereiro de 2004.
+[nome], enfermeira-chefe - a partir de 16 de Fevereiro de 2004.
 
-Rosa Maria Pereira Vilarinho Assunção Reis, enfermeira especialista - a partir de 17 de Fevereiro de 2004.
+[nome], enfermeira especialista - a partir de 17 de Fevereiro de 2004.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

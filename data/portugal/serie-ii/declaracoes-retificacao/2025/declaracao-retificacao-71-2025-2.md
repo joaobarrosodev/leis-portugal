@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,33 +99,33 @@ Onde se lê:
 
 | Nome | Carreira/categoria | Início de funções | Posição/nível remuneratório |
 | --- | --- | --- | --- |
-| Ana Catarina Martiniano da Silva Pinheiro | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Diogo von Amann de Campos Ramirez Sanchez | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Helena Ferreira Pinto Pinheiro de Melo Dias dos Santos | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| José Carlos Patrício dos Santos Frade | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Luís Emanuel Bravo de Abreu Santos Pereira | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Maria João Narciso Furtado de Melo Pereira | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Octávio Manuel Rodrigues Alcântara | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Salomé da Silva de Carvalho | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Sílvia Oliveira Sequeira | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Susana Cristina Belchior Caxeiro | Técnico Superior | 29-12-2023 | 4.ª/27 |
-| Vanessa Henriques Antunes | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/27 |
 
 deve ler-se:
 
 | Nome | Carreira/categoria | Início de funções | Posição/nível remuneratório |
 | --- | --- | --- | --- |
-| Ana Catarina Martiniano da Silva Pinheiro | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Diogo von Amann de Campos Ramirez Sanchez | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Helena Ferreira Pinto Pinheiro de Melo Dias dos Santos | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| José Carlos Patrício dos Santos Frade | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Luís Emanuel Bravo de Abreu Santos Pereira | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Maria João Narciso Furtado de Melo Pereira | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Octávio Manuel Rodrigues Alcântara | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Salomé da Silva de Carvalho | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Sílvia Oliveira Sequeira | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Susana Cristina Belchior Caxeiro | Técnico Superior | 29-12-2023 | 4.ª/24 |
-| Vanessa Henriques Antunes | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
+| [nome] | Técnico Superior | 29-12-2023 | 4.ª/24 |
 
 14 de janeiro de 2025. - O Presidente do Conselho de Administração da Museus e Monumentos de Portugal, E. P. E., Alexandre Manuel Nobre da Silva Pais.
 

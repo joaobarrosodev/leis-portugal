@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1292/2005. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 31 de Agosto de 2005, no uso das competências delegadas:
 
-Alcina Monteiro Francisco Jesus Ávila - promovida, precedida de concurso, no lugar de técnica especialista de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica, em regime de horário acrescido, quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, precedida de concurso, no lugar de técnica especialista de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica, em regime de horário acrescido, quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 6 de Setembro de 2005. - A Administradora, Marta Araújo.

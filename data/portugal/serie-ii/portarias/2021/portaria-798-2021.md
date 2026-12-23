@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 798/2021
 
-O OPART - Organismo de Produção Artística, E. P. E. (OPART, E. P. E.) é a entidade responsável pela aquisição de serviços de fornecimento de energia elétrica em regime de mercado livre, no Teatro Nacional de São Carlos (Ponto 1), no Teatro Camões (Ponto 2) e nos Estúdios Vítor Cordon (Ponto 3);
+O OPART - Organismo de Produção Artística, E. P. E. (OPART, E. P. E.) é a entidade responsável pela aquisição de serviços de fornecimento de energia elétrica em regime de mercado livre, no Teatro Nacional de São Carlos (Ponto 1), no [nome] (Ponto 2) e nos Estúdios [nome] (Ponto 3);
 
 Neste contexto, carece de proceder ao desenvolvimento do competente procedimento pré-contratual para a aquisição dos serviços em causa para o período compreendido entre janeiro de 2022 e dezembro de 2023, sendo que a abertura de procedimento que dê lugar a encargos orçamentais em mais do que um ano económico, ou em ano que não seja o da sua execução, pressupõe a prévia autorização mediante portaria conjunta dos membros do Governo responsáveis pela área das finanças e da tutela da entidade adjudicante.
 

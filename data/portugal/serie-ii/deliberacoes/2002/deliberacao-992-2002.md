@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 992/2002
 
-Deliberação n.º 992/2002. - Ao abrigo do Código do Procedimento Administrativo, conjugado com o artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, com a nova redacção dada pelo [Decreto-Lei n.º 326/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/326-1991-302875), de 31 de Agosto, o conselho de direcção do Instituto Nacional de Emergência Médica delibera que, nas ausências e impedimentos do vogal do conselho de direcção licenciado Rui Manuel Almeida Loureiro Pimenta, o mesmo será substituído pelo presidente do conselho de direcção, licenciado João Manuel Andrade de França Gouveia.
+Deliberação n.º 992/2002. - Ao abrigo do Código do Procedimento Administrativo, conjugado com o artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, com a nova redacção dada pelo [Decreto-Lei n.º 326/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/326-1991-302875), de 31 de Agosto, o conselho de direcção do Instituto Nacional de Emergência Médica delibera que, nas ausências e impedimentos do vogal do conselho de direcção licenciado [nome], o mesmo será substituído pelo presidente do conselho de direcção, licenciado [nome].
 
 A presente deliberação produz efeitos reportados à data da sua assinatura.
 

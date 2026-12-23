@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 1330/2000 - AP. - Por deliberação do conselho de administração do Hospital de São José de Fafe de 29 de Junho de 2000:
 
-Teresa Eugénia Jordão Leite, Carla Patrícia Massano Castro Leite, Maria Isabel Costa Fonseca e David Fernando Cruz Araújo - nomeados definitivamente, por urgente conveniência de serviço, a partir de 17 de Julho de 2000, precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 892/92](https://diariodarepublica.pt/dr/detalhe/portaria/892-1992-239207), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República.
+[nome], [nome], [nome] - nomeados definitivamente, por urgente conveniência de serviço, a partir de 17 de Julho de 2000, precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 892/92](https://diariodarepublica.pt/dr/detalhe/portaria/892-1992-239207), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República.
 
-Anabela Graça Rebelo Gonçalves Silva, Raul Marinho Teixeira da Silva e Maria da Glória Gomes Fernandes - nomeados definitivamente, por urgente conveniência de serviço, a partir de 1 de Agosto de 2000, precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 892/92](https://diariodarepublica.pt/dr/detalhe/portaria/892-1992-239207), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República.
+[nome], [nome] - nomeados definitivamente, por urgente conveniência de serviço, a partir de 1 de Agosto de 2000, precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 892/92](https://diariodarepublica.pt/dr/detalhe/portaria/892-1992-239207), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

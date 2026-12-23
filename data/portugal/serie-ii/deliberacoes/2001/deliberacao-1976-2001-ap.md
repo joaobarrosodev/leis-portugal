@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1976/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas), por um período de quatro meses, com início em 1 de Setembro de 2001, com os seguintes enfermeiros especialistas de saúde materna e obstétrica do serviço de sala de partos:
 
-Anabela Capela Macedo Ribeiro Costa.
+[nome].
 
-Maria Sameiro Gonçalves Pinheiro.
+[nome].
 
-Maria Rosária Pinto Coelho Silva Côto.
+[nome].
 
 8 de Outubro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

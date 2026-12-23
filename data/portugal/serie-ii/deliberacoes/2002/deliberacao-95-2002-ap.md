@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 95/2002 - AP
 
-Deliberação n.º 95/2002 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 3 de Outubro de 2001, e a requerimento da interessada, Maria Cristina Alves Teixeira, técnica de 2.ª classe de análises clínicas e saúde pública, cessa o regime de acumulação que vinha a praticar neste Centro Hospitalar, com efeitos a 1 de Outubro de 2001.
+Deliberação n.º 95/2002 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 3 de Outubro de 2001, e a requerimento da interessada, [nome], técnica de 2.ª classe de análises clínicas e saúde pública, cessa o regime de acumulação que vinha a praticar neste Centro Hospitalar, com efeitos a 1 de Outubro de 2001.
 
 23 de Outubro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

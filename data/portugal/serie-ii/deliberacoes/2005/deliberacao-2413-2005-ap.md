@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2413/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Carla Alice Coelho Ferreira e Isabel Maria Joaquim Ribeiro, auxiliares de apoio e vigilância - ratificadas as renovações dos contratos de trabalho a termo certo celebrados pelo período de três meses com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com início em 1 de Janeiro de 2005.
+[nome], auxiliares de apoio e vigilância - ratificadas as renovações dos contratos de trabalho a termo certo celebrados pelo período de três meses com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com início em 1 de Janeiro de 2005.
 
 30 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,16 +87,16 @@ validation:
 
 # Portaria n.º 630/2000 (2.ª série)
 
-Portaria n.º 630/2000 (2.ª série). - Louvo o major do SGE NIM 07909077, Jorge Manuel Mendes de Carvalho, dada a forma empenhada, dedicada e eficiente como, ultimamente, vem conseguindo superar a falta de recursos humanos colocados na área de informática do GEPAT desta IGFAR para dinamizar o sistema de informação desta Inspecção-Geral, para cujo desenvolvimento, apesar dos condicionalismos citados, tem dado um contributo muito valioso.
+Portaria n.º 630/2000 (2.ª série). - Louvo o major do SGE NIM [número], [nome], dada a forma empenhada, dedicada e eficiente como, ultimamente, vem conseguindo superar a falta de recursos humanos colocados na área de informática do GEPAT desta IGFAR para dinamizar o sistema de informação desta Inspecção-Geral, para cujo desenvolvimento, apesar dos condicionalismos citados, tem dado um contributo muito valioso.
 
-Tratando-se de uma área crítica do GEPAT, devido à insuficiência de recursos humanos especializados no domínio da informática, isso não obstou a que, com assinalável persistência, inteligência e competência, o major Carvalho conseguisse rentabilizar os limitados recursos de que dispunha e os apoios que conseguiu ao nível da SG/MDN em ordem a concretizar vários objectivos definidos para a área de informática do GEPAT da IGFAR. Relevam-se, neste âmbito, as actividades relacionadas com o desenvolvimento de diversas aplicações informáticas para constituição de várias bases de dados, a concepção, instalação e exploração de uma rede informática interna e o apoio e parecer técnicos que prestou ao significativo incremento do parque informático desta IGFAR, que foram concretizadas em 1999.
+Tratando-se de uma área crítica do GEPAT, devido à insuficiência de recursos humanos especializados no domínio da informática, isso não obstou a que, com assinalável persistência, inteligência e competência, o major [nome] conseguisse rentabilizar os limitados recursos de que dispunha e os apoios que conseguiu ao nível da SG/MDN em ordem a concretizar vários objectivos definidos para a área de informática do GEPAT da IGFAR. Relevam-se, neste âmbito, as actividades relacionadas com o desenvolvimento de diversas aplicações informáticas para constituição de várias bases de dados, a concepção, instalação e exploração de uma rede informática interna e o apoio e parecer técnicos que prestou ao significativo incremento do parque informático desta IGFAR, que foram concretizadas em 1999.
 
-Tendo sido colocado nesta Inspecção-Geral, vindo de um órgão do Exército onde se encontrava mais familiarizado com serviços de informática de grande dimensão, o major Carvalho conseguiu fazer a conversão e a actualização dos seus conhecimentos no âmbito da microinformática de modo a poder dar um contributo muito valioso ao desenvolvimento do sistema de informação da IGFAR baseado em novas tecnologias, como se regista.
+Tendo sido colocado nesta Inspecção-Geral, vindo de um órgão do Exército onde se encontrava mais familiarizado com serviços de informática de grande dimensão, o major [nome] conseguiu fazer a conversão e a actualização dos seus conhecimentos no âmbito da microinformática de modo a poder dar um contributo muito valioso ao desenvolvimento do sistema de informação da IGFAR baseado em novas tecnologias, como se regista.
 
-Conseguindo encontrar os apoios necessários ao nível dos recursos disponíveis existentes na SG/MDN e gerir, com eficiência e eficácia, a complexidade de questões inerentes à informática da IGFAR, esta Inspecção-Geral recebeu do major Carvalho um muito significativo apoio e colaboração que o tornam merecedor deste público louvor e que os serviços por si prestados à Inspecção-Geral das Forças Armadas sejam considerados como extraordinários, relevantes e de elevado mérito.
+Conseguindo encontrar os apoios necessários ao nível dos recursos disponíveis existentes na SG/MDN e gerir, com eficiência e eficácia, a complexidade de questões inerentes à informática da IGFAR, esta Inspecção-Geral recebeu do major [nome] um muito significativo apoio e colaboração que o tornam merecedor deste público louvor e que os serviços por si prestados à Inspecção-Geral das Forças Armadas sejam considerados como extraordinários, relevantes e de elevado mérito.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea b) do n.º 2 do artigo 35.º e do n.º 2 do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com o grau de 2.ª classe da medalha de mérito militar o major do SGE NIM 07909077, Jorge Manuel Mendes de Carvalho.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea b) do n.º 2 do artigo 35.º e do n.º 2 do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com o grau de 2.ª classe da medalha de mérito militar o major do SGE NIM [número], [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

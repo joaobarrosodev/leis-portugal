@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ e) Entidade inspectora (EI) a empresa habilitada a efectuar inspecções a insta
 
 4 - A EMA tem o dever de informar por escrito o proprietário das reparações que se torne necessário efectuar.
 
-5 - As EMA são obrigadas a comunicar à CIMLT as situações em que, exigindo o elevador obras de manutenção e tendo o proprietário sido informado de tal facto, este recusou a sua realização.
+5 - [nome] são obrigadas a comunicar à CIMLT as situações em que, exigindo o elevador obras de manutenção e tendo o proprietário sido informado de tal facto, este recusou a sua realização.
 
 6 - Caso seja detectada situação de grave risco para o funcionamento da instalação, a EMA deve proceder à sua imediata imobilização, dando disso conhecimento, por escrito, no prazo de quarenta e oito horas, ao proprietário e à CIMLT.
 
@@ -226,11 +228,11 @@ d) Data da última inspecção efectuada e prazo de validade da mesma.
 
 1 - Para efeitos do presente Regulamento, só podem exercer a actividade de manutenção de instalações as entidades inscritas na Direcção-Geral de Energia e Geologia (DGEG).
 
-2 - As EMA que exerçam actividade dentro da área geográfica abrangida pela CIMLT devem entregar nos serviços desta, até 31 de Dezembro de cada ano, lista em suporte informático, com a relação das instalações por cuja manutenção sejam responsáveis.
+2 - [nome] que exerçam actividade dentro da área geográfica abrangida pela CIMLT devem entregar nos serviços desta, até 31 de Dezembro de cada ano, lista em suporte informático, com a relação das instalações por cuja manutenção sejam responsáveis.
 
 3 - O modelo da listagem referido no número anterior será fornecido pela CIMLT às EMA, em formato digital.
 
-4 - As EMA devem elaborar um cadastro técnico da instalação, que deverá ser disponibilizado à CIMLT sempre que esta o solicite, ou à EI no acto da inspecção.
+4 - [nome] devem elaborar um cadastro técnico da instalação, que deverá ser disponibilizado à CIMLT sempre que esta o solicite, ou à EI no acto da inspecção.
 
 5 - Relativamente a novas instalações, a EMA deverá entregar, na CIMLT, o cadastro técnico da instalação, composto por um relatório técnico com os elementos constantes no Anexo II ao presente Regulamento, bem como cópia da Declaração de Conformidade CE, Plano de Instalação e Esquema Eléctrico ou Eléctrico/Hidráulico aquando da entrada em serviço da instalação.
 
@@ -288,7 +290,7 @@ c) Monta-cargas: seis anos.
 
 ###### Artigo 9.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CIMLT todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CIMLT todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes deve a instalação ser imobilizada e selada, até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 

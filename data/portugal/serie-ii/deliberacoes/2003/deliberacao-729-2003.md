@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 729/2003. - Por deliberação de 15 de Abril de 2003 do conselho de administração deste Hospital:
 
-Nuno Miguel Araújo Pinto, Maria Adelaide da Silva Pereira Tavares, Maria Conceição Fernandes Sousa Viegas, Maria da Conceição dos Santos Antunes Marques, Ana Cristina Pereira de Carvalho Alves, Susana Leonor Pereira Oliveira, Maria José Duarte Dias Lança Ferreira, Maria João Neves da Silva Firmino, Ana Raquel Domingues Gonçalves, Paula Celeste Farinha Lourenço, Ana Maria Caixas Amiguinho, Sofia Maria Santos Dias, Carla Isabel Neves Tubal de Carvalho, Cecília Maria Silva dos Reis, Frederico da Costa Lousã, António Luís Português Casaca, Anabela Castro Dias Lourenço, Paula Rosa Pinto Estêvão Gonçalves, Elsa Maria da Silva Matildes, José Manuel Gonçalves Francisco, Liliete Cláudia Ribeiro Marques, Vera Cristina Diogo Correia, Helena da Glória Barros dos Santos, Elisabete Mendes Pereira, Cláudia Cristina Nunes Fernandes, Ilda Cristina Rodrigues Marques de Sousa, Liliana Alexandra Vieira Dinis, Ana Paula de Negreiros Monteiro, Francisco José Baptista Pereira, Ana Sofia Filipe Gomes, Paula Cristina Costa Monteiro Batista, António Eiras Pontes e Regina Maria Janeiro Medeiros - nomeados, precedendo concurso externo geral de ingresso, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso externo geral de ingresso, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 22 de Abril de 2003. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

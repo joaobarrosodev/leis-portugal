@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ validation:
 
 # Edital n.º 400/2004 (2.ª série) - AP
 
-Edital n.º 400/2004 (2.ª série) - AP. - Projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão. - José Joaquim Caneca Baguinho, vereador das actividades económicas e turismo da Câmara Municipal de Santiago do Cacém, no uso das competências que lhe foram delegadas através dos despachos n.os 006/GAP/2002 e 014/GAP/2002:
+Edital n.º 400/2004 (2.ª série) - AP. - Projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, [nome]. - José Joaquim Caneca Baguinho, vereador das actividades económicas e turismo da Câmara Municipal de Santiago do Cacém, no uso das competências que lhe foram delegadas através dos despachos n.os 006/GAP/2002 e 014/GAP/2002:
 
-Torna público, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e artigo 53 do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, que se encontra em fase de apreciação pública o projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, que a seguir se transcreve.
+Torna público, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e artigo 53 do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, que se encontra em fase de apreciação pública o projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, [nome], que a seguir se transcreve.
 
 Os interessados devem dirigir, por escrito, as suas sugestões a esta Câmara Municipal, dentro do prazo de 30 dias contados da data da publicação deste projecto no Diário da República.
 
@@ -126,7 +128,7 @@ Para constar se publica o presente e outros de igual teor, que vão ser afixados
 
 30 de Abril de 2004. - O Vereador, José Joaquim Caneca Baguinho.
 
-Proposta de projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão previsto no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro.
+Proposta de projecto de Regulamento sobre o Licenciamento de Exploração de Máquinas Automáticas, Mecânicas, [nome] previsto no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro.
 
 Preâmbulo
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ ALF GRAD TEN:
 
 TEN RHL (130004-A) Anabela pereira Brandão, AFA.
 
-TEN RHL (129999-K) Raul do Carmo Cabral Gonçalves Ribeiro, AFA.
+TEN RHL ([número]) [nome], AFA.
 
 Contam a antiguidade desde 1 de Outubro de 2003 e os efeitos administrativos desde 2 de Dezembro de 2003.
 
 Preenchem vaga em aberto no respectivo quadro.
 
-Ficam colocados na lista de antiguidade pela ordem indicada, imediatamente à esquerda do ALF TPAA (060375-K) Orlando Lopes Antunes Peres.
+Ficam colocados na lista de antiguidade pela ordem indicada, imediatamente à esquerda do ALF TPAA ([número]) [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 413/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 19 de Fevereiro de 2001:
 
-Licenciado José da Cruz Rodrigues, juiz conselheiro, jubilado - nomeado, em comissão de serviço, nos termos do artigo 3.º da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março, aplicável por força do artigo 13.º do ETAF, para relatar processos das pendências acumuladas no Pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Licenciado [nome], juiz conselheiro, jubilado - nomeado, em comissão de serviço, nos termos do artigo 3.º da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março, aplicável por força do artigo 13.º do ETAF, para relatar processos das pendências acumuladas no Pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
 23 de Fevereiro de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

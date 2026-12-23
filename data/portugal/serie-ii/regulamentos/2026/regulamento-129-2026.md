@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -480,11 +482,11 @@ O presente regulamento entra em vigor após a sua aprovação em reunião de Exe
 
 Aprovado em reunião de Executivo de Junta realizada no dia 16 de dezembro de 2025
 
-O Presidente - Pedro Miguel Guerreiro da Franca Araújo
+O Presidente - [nome]
 
-A Secretária - Vanessa Sofia Leite de Castro
+A Secretária - [nome]
 
-O Tesoureiro - Augusto Marques Cardoso
+O Tesoureiro - [nome]
 
 Publique-se
 

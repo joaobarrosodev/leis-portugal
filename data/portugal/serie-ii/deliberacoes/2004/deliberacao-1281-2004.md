@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,28 +86,28 @@ validation:
 
 Deliberação n.º 1281/2004. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 22 de Setembro de 2004, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas adiante indicadas:
 
-Susana Maria Vieira Ramos - 2 de Outubro de 2004.
+[nome] - 2 de Outubro de 2004.
 
-Mercedes Gallego Bilbao de Carvalho - 1 de Outubro de 2004.
+[nome] - 1 de Outubro de 2004.
 
-Paula Maria Pereira Santos - 6 de Outubro de 2004.
+[nome] - 6 de Outubro de 2004.
 
-Maria Isabel Coelho Jorge - 8 de Outubro de 2004.
+[nome] - 8 de Outubro de 2004.
 
-Isidro Francisco Lutas Faustino - 8 de Outubro de 2004.
+[nome] - 8 de Outubro de 2004.
 
-Edite de Jesus Pedro Nobre Diniz - 8 de Outubro de 2004.
+[nome] - 8 de Outubro de 2004.
 
-Marília de Fátima dos Santos Feteira - 12 de Outubro de 2004.
+[nome] - 12 de Outubro de 2004.
 
-Mónica Alexandra Miranda Pereira - 1 de Novembro de 2004.
+[nome] - 1 de Novembro de 2004.
 
-João Luís Brito Lobato - 1 de Novembro de 2004.
+[nome] - 1 de Novembro de 2004.
 
-Lucinda Maria Valério Pacheco - 1 de Novembro de 2004.
+[nome] - 1 de Novembro de 2004.
 
-Anabela David Caetano Madaleno - 13 de Novembro de 2004.
+[nome] - 13 de Novembro de 2004.
 
-Maria Clara Oliveira Vital - 21 de Novembro de 2004.
+[nome] - 21 de Novembro de 2004.
 
 6 de Outubro de 2004. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

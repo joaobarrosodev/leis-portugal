@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 433/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 14 de Dezembro de 2004:
 
-António Cândido Moreira Pinto, assistente hospitalar de cardiologia do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho designado por semana de quatro dias, ao abrigo dos n.os 1, 2 e 3 do artigo 2.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com início em 1 de Janeiro de 2005, por um período de um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de cardiologia do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho designado por semana de quatro dias, ao abrigo dos n.os 1, 2 e 3 do artigo 2.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com início em 1 de Janeiro de 2005, por um período de um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Janeiro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

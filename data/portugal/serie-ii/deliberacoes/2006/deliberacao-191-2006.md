@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 191/2006
 
-Deliberação n.º 191/2006. - A firma Winthrop Farmacêutica Portugal, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Ácido Acetilsalicílico Irex, Comprimido a 500 mg, concedida em 27 de Dezembro de 1990, consubstanciada na autorização com o registo n.º 9829507, requereu ao INFARMED a revogação da mesma, conforme ofício de 14 de Dezembro de 2005.
+Deliberação n.º 191/2006. - A firma Winthrop Farmacêutica Portugal, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Ácido [nome], Comprimido a 500 mg, concedida em 27 de Dezembro de 1990, consubstanciada na autorização com o registo n.º 9829507, requereu ao INFARMED a revogação da mesma, conforme ofício de 14 de Dezembro de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular o respectivo registo no INFARMED.
 

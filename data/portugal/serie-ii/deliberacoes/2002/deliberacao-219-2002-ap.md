@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Deliberação n.º 219/2002 - AP. - Por deliberação de 30 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Centro, por delegação do Secretário de Estado da Saúde:
 
-Maria Laurinda Pereira Costa Batista Sargaço, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 18 de Maio de 2001, para o Centro de Saúde de Cantanhede, por um período de seis meses, com efeitos a 18 de Novembro de 2001.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 18 de Maio de 2001, para o Centro de Saúde de Cantanhede, por um período de seis meses, com efeitos a 18 de Novembro de 2001.
 
-Rosa Maria de Oliveira Dias, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 11 de Abril de 2000, para o Centro de Saúde de Cantanhede, por um período de quatro meses, com efeitos a 11 de Outubro de 2001.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 11 de Abril de 2000, para o Centro de Saúde de Cantanhede, por um período de quatro meses, com efeitos a 11 de Outubro de 2001.
 
-Teresa Apolinária de Freitas Coelho, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 11 de Abril de 2001, para o Centro de Saúde de Cantanhede, por um período de quatro meses, com efeitos a 11 de Outubro de 2001.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 11 de Abril de 2001, para o Centro de Saúde de Cantanhede, por um período de quatro meses, com efeitos a 11 de Outubro de 2001.
 
-Rosalina Maria Pimentel Norte dos Santos, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 5 de Maio de 2001, para o Centro de Saúde da Figueira da Foz, por um período de seis meses, com efeitos a 5 de Novembro de 2001.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 5 de Maio de 2001, para o Centro de Saúde da Figueira da Foz, por um período de seis meses, com efeitos a 5 de Novembro de 2001.
 
-Carla Maria Simões Caires, auxiliar de acção médica - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 2 de Maio de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 2 de Novembro de 2001.
+[nome], auxiliar de acção médica - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 2 de Maio de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 2 de Novembro de 2001.
 
-Maria da Conceição Bastos Nunes, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 2 de Maio de 2000, para o Centro de Saúde de Santa Clara, por um período de seis meses, com efeitos a 2 de Novembro de 2001.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 2 de Maio de 2000, para o Centro de Saúde de Santa Clara, por um período de seis meses, com efeitos a 2 de Novembro de 2001.
 
-Márcia Maria Rodrigues Lourenço, assistente administrativa - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 3 de Abril de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 3 de Outubro de 2001.
+[nome], assistente administrativa - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 3 de Abril de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 3 de Outubro de 2001.
 
-Sara Maria Pereira Nunes, assistente administrativa - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 3 de Abril de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 3 de Outubro de 2001.
+[nome], assistente administrativa - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 3 de Abril de 2000, para o Centro de Saúde de Pampilhosa da Serra, por um período de seis meses, com efeitos a 3 de Outubro de 2001.
 
-Carla Sofia Dias Rodrigues, enfermeira, nível 1 - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 23 de Fevereiro de 2001, para o Centro de Saúde da Figueira da Foz, por um período de seis meses, com efeitos a 23 de Agosto de 2001.
+[nome], enfermeira, nível 1 - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 23 de Fevereiro de 2001, para o Centro de Saúde da Figueira da Foz, por um período de seis meses, com efeitos a 23 de Agosto de 2001.
 
-Luís Miguel de Oliveira Leal Campos, técnico de diagnóstico e terapêutica de saúde ambiental - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 20 de Novembro de 2000, para o Centro de Saúde de Góis, por um período de seis meses, com efeitos a 20 de Maio de 2001.
+[nome], técnico de diagnóstico e terapêutica de saúde ambiental - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 20 de Novembro de 2000, para o Centro de Saúde de Góis, por um período de seis meses, com efeitos a 20 de Maio de 2001.
 
-Maria do Carmo Duarte Silva, enfermeira, nível 1 - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 21 de Fevereiro de 2001, para o Centro de Saúde de Oliveira do Hospital, por um período de seis meses, com efeitos a 21 de Agosto de 2001.
+[nome], enfermeira, nível 1 - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 21 de Fevereiro de 2001, para o Centro de Saúde de Oliveira do Hospital, por um período de seis meses, com efeitos a 21 de Agosto de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

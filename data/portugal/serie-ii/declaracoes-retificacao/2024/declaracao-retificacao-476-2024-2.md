@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 476/2024/2
 
-Tendo sido publicado com inexatidão o [Despacho n.º 5233/2024](https://diariodarepublica.pt/dr/detalhe/despacho/5233-2024-864529160), no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024, relativo à designação de Hugo Miguel Ferreira da Cruz, procede-se à sua retificação nos seguintes termos:
+Tendo sido publicado com inexatidão o [Despacho n.º 5233/2024](https://diariodarepublica.pt/dr/detalhe/despacho/5233-2024-864529160), no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024, relativo à designação de [nome], procede-se à sua retificação nos seguintes termos:
 
 Onde se lê:
 
-"1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2, e 3 do artigo 11.º e no artigo 12.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de adjunto do meu Gabinete o licenciado Hugo Miguel Ferreira da Cruz."
+"1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2, e 3 do artigo 11.º e no artigo 12.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de adjunto do meu Gabinete o licenciado [nome]."
 
 deve ler-se:
 
-"1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2, e 3 do artigo 11.º e no artigo 12.º, considerando o determinado pela alínea a) do n.º 4 do artigo 13.º e nos termos do n.º 4 do artigo 5.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de adjunto do meu Gabinete o licenciado Hugo Miguel Ferreira da Cruz, que substitui o chefe do Gabinete nas suas ausências e impedimentos."
+"1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2, e 3 do artigo 11.º e no artigo 12.º, considerando o determinado pela alínea a) do n.º 4 do artigo 13.º e nos termos do n.º 4 do artigo 5.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de adjunto do meu Gabinete o licenciado [nome], que substitui o chefe do Gabinete nas suas ausências e impedimentos."
 
 19 de junho de 2024. - O Secretário de Estado da Proteção Civil, Paulo Jorge Simões Ribeiro.
 

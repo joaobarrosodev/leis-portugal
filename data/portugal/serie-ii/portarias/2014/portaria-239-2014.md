@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2671585:por
 title: Portaria n.º 239/2014
 short_title: null
-summary: Passagem à situação de reforma do GEN PILAV RES-QPfe 001383-J, Luís Evangelista Esteves de Araújo
+summary: Passagem à situação de reforma do GEN PILAV RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Quadro de Oficiais PILAV
 
-GEN PILAV RES-QPfe 001383-J Luís Evangelista Esteves de Araraújo - MOB
+GEN PILAV RES-QPfe [número] [nome] - MOB
 
 2 - Conta esta situação desde 25 de fevereiro de 2014.
 

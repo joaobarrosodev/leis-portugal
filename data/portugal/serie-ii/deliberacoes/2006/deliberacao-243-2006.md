@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 243/2006
 
-Deliberação n.º 243/2006. - A firma Lilly Farma - Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 243/2006. - A firma [nome] - Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Humulin M1, Suspensão Injectável a 10 UI/ml + 90 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com o registo n.º 2170884;
 
@@ -112,9 +114,9 @@ Humulin M2, Suspensão injectável a 20 UI/ml + 80 UI/ml, concedida em 9 de Junh
 
 Humulin M2 Pen, Suspensão Injectável a 20 UI/ml + 80 UI/ml, concedida em 7 de Maio de 1998, consubstanciada na autorização com o registo n.º 2642882;
 
-Humulin Lenta, Suspensão Injectável a 100 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com os registos n.º 4267381 e 2171288;
+Humulin Lenta, Suspensão Injectável a 100 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com os registos n.º 4267381 e [número];
 
-Humulin Ultralenta, Suspensão Injectável a 100 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com os registos n.os 4267787 e 2171387;
+[nome], Suspensão Injectável a 100 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com os registos n.os 4267787 e 2171387;
 
 Humulin M4, Suspensão Injectável a 40 UI/ml + 60 UI/ml, concedida em 18 de Maio de 1993, consubstanciada na autorização com o registo n.º 2171189;
 

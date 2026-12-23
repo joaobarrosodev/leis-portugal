@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,11 +118,11 @@ Quadro de oficiais ENGAER:
 
 Coronel:
 
-TCOR ENGAER ADCN 019969-K, Amílcar Luís Jerónimo Lopes - OGMA-SA.
+TCOR ENGAER ADCN [número], [nome] - OGMA-SA.
 
-TCOR ENGAER Q 018576-A, Humberto Feio Nunes Gonçalo - DMA.
+TCOR ENGAER Q [número], [nome] - DMA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGAER 001426-F, António Fernando Neves Moreira, verificada em 4 de Outubro de 2001.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGAER [número], [nome], verificada em 4 de Outubro de 2001.
 
 Contam a antiguidade e os efeitos administrativos desde 4 de Outubro de 2001.
 

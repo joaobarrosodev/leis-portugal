@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,14 +156,14 @@ i) Quatro exemplares de toda a documentação referida no curriculum vitae.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor José Carlos Lourenço Quadrado, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Licenciado Constantino Vital Sopa Soares, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - mestra Maria Luísa Clara Pinto Ferreira, professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - mestra [nome], professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
 
 25 de Julho de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

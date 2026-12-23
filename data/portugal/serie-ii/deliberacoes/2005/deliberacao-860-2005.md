@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 860/2005. - Por deliberações das seguintes datas do conselh
 
 De 24 de Maio de 2005:
 
-António João Mendes Moreira, enfermeiro especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Junho de 2005, pelo período de um ano.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Junho de 2005, pelo período de um ano.
 
 De 1 de Junho de 2005:
 
-Maria Helena Alves Pereira, enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Junho de 2005, pelo período de um mês.
+[nome], enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Junho de 2005, pelo período de um mês.
 
 6 de Junho de 2005. - O Administrador Hospitalar, Carlos Gante.

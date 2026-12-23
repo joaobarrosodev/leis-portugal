@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -303,7 +305,7 @@ Verso
 
 (a que se refere o artigo 5.º)
 
-A Autoridade da Mobilidade e dos Transportes (AMT), entidade administrativa independente, nos termos da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, pessoa coletiva n.º 513637257, com sede na Avenida António Augusto Aguiar, 128, 1050-020 Lisboa, representada pela Presidente do Conselho de Administração, Eng.ª Ana Paula Vitorino, credencia, nos termos do n.º 4 do artigo 35.º dos Estatutos da AMT, aprovados em anexo ao [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, o(a) Dr.(a) … (nome do trabalhador/prestador de serviços), … titular do Cartão de Cidadão (ou Bilhete de Identidade) número …, emitido em …, válido até …, a desempenhar funções de (…) na Direção de …, para acompanhar uma ação de fiscalização/inspeção/auditoria de (…), a realizar no dia (…).
+A Autoridade da Mobilidade e dos Transportes (AMT), entidade administrativa independente, nos termos da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, pessoa coletiva n.º [número], com sede na [morada] pela Presidente do Conselho de Administração, Eng.ª Ana Paula Vitorino, credencia, nos termos do n.º 4 do artigo 35.º dos Estatutos da AMT, aprovados em anexo ao [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, o(a) Dr.(a) … (nome do trabalhador/prestador de serviços), … titular do Cartão de Cidadão (ou Bilhete de Identidade) número …, emitido em …, válido até …, a desempenhar funções de (…) na Direção de …, para acompanhar uma ação de fiscalização/inspeção/auditoria de (…), a realizar no dia (…).
 
 A AMT efetua, nos termos do n.º 1 do artigo 35.º dos Estatutos, “inspeções, auditorias, sindicâncias e inquéritos, em execução de planos e inspeções previamente aprovados e sempre que se verifiquem circunstâncias que indiciem perturbações no respetivo setor de atividade.”
 

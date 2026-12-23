@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 583/2007
 
-Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 13 de Dezembro de 2006, foi à técnica especialista de análises clínicas e de saúde pública Ana Paula de Jesus Oliveira Paiva Ferreira, do quadro do Hospital do Conde do Bracial em comissão de serviço extraordinária no Hospital do Litoral Alentejano, autorizada a renovação da coordenação do serviço de patologia clínica, ao abrigo do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 13 de Dezembro de 2006, foi à técnica especialista de análises clínicas e de saúde pública [nome], do quadro do Hospital do Conde do Bracial em comissão de serviço extraordinária no Hospital do Litoral Alentejano, autorizada a renovação da coordenação do serviço de patologia clínica, ao abrigo do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Março de 2007. - A Presidente do Conselho de Administração, Adelaide Belo.

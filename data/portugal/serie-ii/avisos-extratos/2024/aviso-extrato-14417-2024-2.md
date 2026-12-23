@@ -4,8 +4,7 @@ id: pt:dre:871917424:por
 title: Aviso (extrato) n.º 14417/2024/2
 short_title: null
 summary: Procedimento concursal com vista ao provimento do cargo de direção intermédia de 4.º grau de coordenador de núcleo
-  para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e Horta da Universidade dos
-  Açores.
+  para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e [nome] dos Açores.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +105,9 @@ validation:
 
 # Aviso (extrato) n.º 14417/2024/2
 
-Procedimento concursal com vista ao provimento do cargo de direção intermédia de 4.º grau de coordenador de núcleo para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e Horta da Universidade dos Açores
+Procedimento concursal com vista ao provimento do cargo de direção intermédia de 4.º grau de coordenador de núcleo para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e [nome] dos Açores
 
-Nos termos do disposto no n.º 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, faz-se público que, por meu despacho de 23 de novembro de 2023, encontra-se aberto, pelo prazo de 10 dias úteis, a contar do dia da publicitação na Bolsa de Emprego Público (BEP), procedimento concursal de recrutamento e seleção com vista ao provimento do cargo de coordenador de núcleo para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e Horta da Universidade dos Açores, cargo de direção intermédia de 4.º grau.
+Nos termos do disposto no n.º 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, faz-se público que, por meu despacho de 23 de novembro de 2023, encontra-se aberto, pelo prazo de 10 dias úteis, a contar do dia da publicitação na Bolsa de Emprego Público (BEP), procedimento concursal de recrutamento e seleção com vista ao provimento do cargo de coordenador de núcleo para a área da ação social escolar dos Serviços de Ação Social Escolar em Angra do Heroísmo e [nome] dos Açores, cargo de direção intermédia de 4.º grau.
 
 A área de atuação e o conteúdo funcional do cargo a prover são os definidos no Regulamento de Funcionamento dos Serviços de Ação Social Escolar da Universidade dos Açores, aprovado pelo [Despacho n.º 13006/2015](https://diariodarepublica.pt/dr/detalhe/despacho/13006-2015-71020824) de 5 de novembro, publicado no Diário da República, 2.ª série, n.º 224, de 16 de novembro, com as alterações aprovadas pelo [Despacho n.º 5194/2017](https://diariodarepublica.pt/dr/detalhe/despacho/5194-2017-107497673), de 5 de maio, publicado no Diário da República, 2.ª série, n.º 112, de 9 de junho de 2017, pelo [Despacho n.º 7559/2018](https://diariodarepublica.pt/dr/detalhe/despacho/7559-2018-115941609), de 23 de julho, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2018 e pelo [Despacho n.º 5875/2023](https://diariodarepublica.pt/dr/detalhe/despacho/5875-2023-213462917), de 24 de maio, publicado no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2023.
 

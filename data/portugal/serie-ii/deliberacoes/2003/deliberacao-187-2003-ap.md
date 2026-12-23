@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 187/2003 - AP. - Sob proposta do enfermeiro-director e por deliberação do conselho de administração deste Hospital de 4 de Dezembro de 2002:
 
-João Bernardo Rebelo Marques, enfermeiro-chefe do quadro de pessoal deste Hospital - nomeado para adjunto do enfermeiro-director.
+[nome], enfermeiro-chefe do quadro de pessoal deste Hospital - nomeado para adjunto do enfermeiro-director.
 
 20 de Dezembro de 2002. - A Directora, Isabel Maria Raposo Garção Pires.

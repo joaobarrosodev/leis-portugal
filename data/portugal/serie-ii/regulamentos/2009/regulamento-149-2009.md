@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -559,7 +561,7 @@ MAS = Área Município Silves (= 679 330 m2;
 
 Zona 1 - Freguesias de Armação de Pêra, Pêra e Alcantarilha a sul da EN. 125;
 
-Zona 2 - Freguesias de Silves, São Bartolomeu de Messines, Algoz, Tunes e Pêra e Alcantarilha a norte da EN. 125;
+Zona 2 - Freguesias de Silves, São Bartolomeu de Messines, Algoz, [nome] a norte da EN. 125;
 
 Zona 3 - Freguesia de São Marcos da Serra.
 

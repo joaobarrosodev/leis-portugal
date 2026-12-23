@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1574734:por
 title: Portaria n.º 900/2010
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TPAA 061013-F, Paulo Jorge Rodrigues Mineiro
+summary: Promoção ao posto de MAJ do CAP TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TPAA
 
 Major:
 
-CAP TPAA Q 061013-F Paulo Jorge Rodrigues Mineiro GCEMFA
+CAP TPAA Q [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA 045045-G Alcides Manuel Lopes de Oliveira, verificada em 17OUT2010.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA [número] [nome], verificada em 17OUT2010.
 
 Conta a antiguidade e os efeitos administrativos desde 17OUT2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 17 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 17 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 203974877

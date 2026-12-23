@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,18 +95,18 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 2184/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2184-2023-207466533), publicado no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, a p. 88, retifica-se que onde se lê:
 
-«9343808 Luís Miguel Costa Pereira (no quadro)
+«[número] [nome] (no quadro)
 
 que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da atualização dos quadros especiais, em vigor, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 72/22, de 16 de dezembro.»
 
 deve ler-se:
 
-«9343808 Luis Miguel Costa Pereira (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 7 de novembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do 511402 Cabo M Márcio Miguel Monteiro Pereira.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 7 de novembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do [número] Cabo M [nome].»
 
 Com a delegação de competência conferida no ponto 16) da alínea a) do n.º 1 do [Despacho n.º 11644/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11644-2022-201751098), de 16 de setembro, do diretor de Pessoal, publicado no Diário da República, 2.ª série, n.º 191, de 3 de outubro de 2022.
 
-22 de fevereiro de 2023. - O Chefe da Repartição de Situações e Efetivos, Adelino Manuel Costa Cabral, Capitão-de-Mar-e-Guerra.
+22 de fevereiro de 2023. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 316204311

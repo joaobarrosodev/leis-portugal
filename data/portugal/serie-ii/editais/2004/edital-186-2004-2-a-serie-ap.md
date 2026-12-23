@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -565,7 +567,7 @@ No recinto do cemitério é proibido:
 
 8) A permanência de crianças, salvo quando acompanhadas.
 
-9) Lavar as sepulturas ou jazigos na vésperas e nos dias de ano novo, Páscoa, São Pedro, Nossa Senhora da Saúde, dia de Todos os Santos e Natal.
+9) Lavar as sepulturas ou jazigos na vésperas e nos dias de ano novo, Páscoa, São Pedro, Nossa Senhora da Saúde, dia de Todos os [nome].
 
 ###### Artigo 57.º — Retirada de objectos
 

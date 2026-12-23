@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Ao abrigo do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicaç�
 
 No conteúdo do despacho, onde se lê:
 
-"1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a mestre Maria João Gonçalves Pires Surrécio, para exercer funções de assessoria na sua área de especialidade, designadamente no âmbito do edificado do Ministério da Justiça."
+"1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a mestre [nome], para exercer funções de assessoria na sua área de especialidade, designadamente no âmbito do edificado do Ministério da Justiça."
 
 deve ler-se:
 
-"1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada Maria João Gonçalves Pires Surrécio, para exercer funções de assessoria na sua área de especialidade, designadamente no âmbito do edificado do Ministério da Justiça."
+"1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada [nome], para exercer funções de assessoria na sua área de especialidade, designadamente no âmbito do edificado do Ministério da Justiça."
 
 15 de julho de 2024. - A Secretária de Estado da Justiça, Maria José Dias da Mota Magalhães de Barros.
 

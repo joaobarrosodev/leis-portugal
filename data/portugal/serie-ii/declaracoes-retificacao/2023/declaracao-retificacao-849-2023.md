@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,9 +328,9 @@ LaCroix, J. (2022). Mastering Ubuntu Server (4th ed.). Birmingham, England: Pack
 
 Véstias, M. (2016). Redes Cisco para profissionais. 7.ª ed. FCA;
 
-Odom, W. (2016). CCENT/CCNA ICND1 100-105 Official Cert Guide. Cisco Systems;
+Odom, W. (2016). CCENT/CCNA ICND1 100-105 [nome]. Cisco Systems;
 
-Odom, W. (2016). CCNA Routing and Switching 200-125 Official Cert Guide Library. Cisco Systems;
+Odom, W. (2016). CCNA Routing and Switching 200-125 [nome]. Cisco Systems;
 
 Singh, G. (2022). The Ultimate Kali Linux Book. Perform advanced penetration testing using Nmap, Metasploit, Aircrack-ng and Empire. Second Edition;
 
@@ -370,11 +372,11 @@ Considerar-se-ão excluídos da classificação final, os candidatos que obtenha
 
 15 - O júri do concurso terá a seguinte constituição:
 
-Presidente: João Daniel Rita Rações Moreira Carvalho, chefe da Divisão de Informática e Tecnologias de Informação, em regime de substituição;
+Presidente: [nome], chefe da Divisão de Informática e Tecnologias de Informação, em regime de substituição;
 
-Vogais efetivos: Rui Miguel dos Santos Marques Guerreiro, especialista de informática que substituirá o presidente nas suas faltas e impedimentos e Ana Margarida do Nascimento Catarino, técnica superior;
+Vogais efetivos: [nome], especialista de informática que substituirá o presidente nas suas faltas e impedimentos e [nome], técnica superior;
 
-Vogais suplentes: Gilda Rosa Fernandes Ismael Horta e Michel António Pereira Custódio, ambos técnicos superiores
+Vogais suplentes: [nome], ambos técnicos superiores
 
 16 - Regime de estágio - para ingresso na carreira de especialista de informática, o estágio tem caráter probatório e duração de seis meses, nos termos do disposto no artigo 10.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.
 

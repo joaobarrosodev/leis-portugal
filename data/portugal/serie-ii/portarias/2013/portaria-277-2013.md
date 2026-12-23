@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 A atual igreja de São Pedro de Buarcos foi construída após o Terramoto de 1755, que destruiu o edifício primitivo, de possível edificação quatrocentista ou quinhentista. O templo conserva as principais características arquitetónicas da reconstrução barroca, embora o interior se destaque sobretudo pelos elementos provenientes de outros templos limítrofes, principalmente da demolida Igreja de Santa Cruz de Redondos.
 
-Deste significativo acervo artístico, importante testemunho da importância da arquitetura, imaginária e pintura quinhentistas na região, merece particular realce o antigo retábulo-mor de Redondos, atualmente colocado na capela de Santa Cruz, esculpido por João de Ruão. Encontra-se também em São Pedro um importante repositório de azulejaria, incluindo dois painéis de azulejos mudéjares aplicados nos panos murários e diversos exemplares de fabrico sevilhano.
+Deste significativo acervo artístico, importante testemunho da importância da arquitetura, imaginária e pintura quinhentistas na região, merece particular realce o antigo retábulo-mor de Redondos, atualmente colocado na capela de Santa Cruz, esculpido por [nome]. Encontra-se também em São Pedro um importante repositório de azulejaria, incluindo dois painéis de azulejos mudéjares aplicados nos panos murários e diversos exemplares de fabrico sevilhano.
 
 A classificação da Igreja de São Pedro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetônica e urbanística.
 

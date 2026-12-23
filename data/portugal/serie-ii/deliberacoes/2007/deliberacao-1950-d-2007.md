@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,7 +316,7 @@ QUADRO N.º 15
 
 Disciplinas do Novo Currículo (Mestrado em Engenharia Eléctrica e Electrónica) ... Disciplinas do currículo anterior (curso Bietápico em Engenharia Eléctrica e Electrónica)
 
-Actuadores Electromecânicos (10 ECTS) ... Máquinas Eléctricas Especiais + Complementos de Máquinas Eléctricas ou Trabalho.
+[nome] (10 ECTS) ... Máquinas Eléctricas Especiais + Complementos de Máquinas Eléctricas ou Trabalho.
 
 Análise de Máquinas Eléctricas (10 ECTS) ... Complementos de Máquinas Eléctricas + Máquinas Eléctricas Especiais ou Trabalho.
 
@@ -374,11 +376,11 @@ Sistemas Digitais Avançados (10 ECTS) ... -
 
 Sistemas e Redes de Telecomunicações (10 ECTS) ... Sistemas de Telecomunicações II + Trabalho.
 
-Sonar e Comunicações Acústicas Submarinas (10 ECTS) ... -
+[nome] (10 ECTS) ... -
 
 Técnicas de Alta Tensão (10 ECTS) ... Técnicas de Alta Tensão + Trabalho.
 
-Teoria dos Accionamentos Electromecânicos (10 ECTS) ... Accionamentos Electromecânicos + Trabalho.
+Teoria dos [nome] (10 ECTS) ... [nome] + Trabalho.
 
 Visão Computacional (10 ECTS) ... -
 
@@ -390,7 +392,7 @@ Opção III (10 ECTS) ... -
 
 Dissertação (30 ECTS) ... -
 
-Accionamentos Electromecânicos (5ECTS) ... Accionamentos Electromecânicos.
+[nome] (5ECTS) ... [nome].
 
 Alta Tensão (5 ECTS) ... Técnicas de Alta Tensão.
 

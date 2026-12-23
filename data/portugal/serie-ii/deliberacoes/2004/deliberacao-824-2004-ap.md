@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 824/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Castelo da Maia:
 
-Elisabete Cardoso Teixeira Moreira - início em 17 de Novembro de 2003.
+[nome] - início em 17 de Novembro de 2003.
 
-Maria Manuela Pinto Azenha - início em 17 de Novembro de 2003.
+[nome] - início em 17 de Novembro de 2003.
 
 Centro de Saúde de Ermesinde:
 
-Porfíria Paula Reis Ferreira Silva - início em 24 de Novembro de 2003.
+[nome] - início em 24 de Novembro de 2003.
 
 Centro de Saúde do Marco de Canaveses:
 
-Rosa Maria Sousa Moreira - início em 22 de Dezembro de 2003.
+[nome] - início em 22 de Dezembro de 2003.
 
 16 de Abril de 2004. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

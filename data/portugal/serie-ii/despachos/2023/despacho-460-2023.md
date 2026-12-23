@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Assim, nos termos do disposto no n.º 3 do artigo 8.º do [Decreto-Lei n.º 46/2
 
 1 - São designados membros da Comissão de Avaliação de Tecnologias de Saúde (CATS):
 
-a) Doutora Ana Marta Martins Valente Pinto, assistente hospitalar de pediatria no Hospital de Dona Estefânia, Unidade de Imunodeficiências Primárias; professora auxiliar no Instituto Universitário Egas Moniz;
+a) Doutora [nome], assistente hospitalar de pediatria no Hospital de Dona Estefânia, Unidade de Imunodeficiências Primárias; professora auxiliar no Instituto Universitário Egas Moniz;
 
-b) Doutor Eduardo Polena Pacheco Araújo Costa, doutorado em Economia da Saúde, professor auxiliar convidado e investigador na Nova School of Business and Economics;
+b) Doutor [nome], doutorado em Economia da Saúde, professor auxiliar convidado e investigador na Nova School of Business and Economics;
 
-c) Mestre Renata Palma Afonso, especialista em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., docente no Instituto Universitário Egas Moniz.
+c) Mestre [nome], especialista em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., docente no Instituto Universitário Egas Moniz.
 
 2 - O presente despacho produz efeitos no dia seguinte ao da sua publicação.
 

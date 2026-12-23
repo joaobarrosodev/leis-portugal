@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TMMA:
 
 ALF:
 
-ASPOFG TMMA 085943-F, Luís Manuel Pereira da Silva, BA 4.
+ASPOFG TMMA [número], [nome], BA 4.
 
 ALF GRAD TEN:
 
-TEN TMMA 112242-J, David Manuel Bacalhau Fronteira da Silva Cordeiro, BA 11.
+TEN TMMA [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

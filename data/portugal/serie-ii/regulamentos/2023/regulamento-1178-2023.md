@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Normas regulamentares de creditação para prosseguimento de estudos na Escola S
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - As presentes normas, elaboradas para cumprimento dos n.º 1 a 6 do Artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na última redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, regulamentam o processo de creditação de conhecimentos e competências dos estudantes matriculados e inscritos, para prosseguirem estudos conferentes de grau académico, na Escola Superior de Saúde Fernando Pessoa (ESS-FP).
+1 - As presentes normas, elaboradas para cumprimento dos n.º 1 a 6 do Artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na última redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, regulamentam o processo de creditação de conhecimentos e competências dos estudantes matriculados e inscritos, para prosseguirem estudos conferentes de grau académico, na Escola Superior de Saúde [nome] (ESS-FP).
 
 2 - Nos termos do Artigo 45.º do referido decreto, a atribuição de créditos ECTS (European Credits Transfer System) à formação anterior, conferente ou não de grau académico, e à experiência profissional só pode ser registada, para efeitos de prosseguimento de estudos de diploma de técnico superior profissional, de licenciatura e de mestrado, na ESS-FP.
 
@@ -409,13 +411,13 @@ b) Nos casos em que as formações de origem foram realizadas em instituições 
 |  |  |  |  |
 | 20 | 3,9-4,0/A+/98-100 | - | - |
 | 19 | 3,7-3,8/A/96-98 | - | - |
-| 18 | 3,5-3,6/A-/90-95 | 1/70-100 % | Escala A: Category I/Summa Cum Laude.<br>Escala B: First Class Honours/1/Summa Cum Laude. |
+| 18 | 3,5-3,6/A-/90-95 | 1/70-100 % | Escala A: Category I/[nome].<br>Escala B: First Class [nome]/1/[nome]. |
 | 17 | 3,2-3,4/B+/87-89 | - | - |
-| 16 | 2,9-3,1/B/83-86 | 2.1/60-69 % | Escala A: Category IIA/Magna Cum Laude.<br>Escala B: Second Class Honours/2.1/Magna Cum Laude. |
+| 16 | 2,9-3,1/B/83-86 | 2.1/60-69 % | Escala A: Category IIA/[nome].<br>Escala B: Second Class [nome]/2.1/[nome]. |
 | 15 | 2,6-2,8/B-/80-82 | - | - |
-| 14 | 2,3-2,5/C+/77-79 | 2.2/50-59 % | Escala A: Category IIB/Cum Laude.<br>Escala B: First Class Honours Lower Division/2.2/Cum Laude. |
+| 14 | 2,3-2,5/C+/77-79 | 2.2/50-59 % | Escala A: Category IIB/[nome].<br>Escala B: [nome]/2.2/[nome]. |
 | 13 | 2,0-2,2/C/73-76 | - | - |
-| 12 | 1,6-1,9/C-/70-72 | 3/40-49 % | Escala A: Category III/Bene Probatus.<br>Escala B: Third Class Honours/3/Bene Probatus. |
+| 12 | 1,6-1,9/C-/70-72 | 3/40-49 % | Escala A: Category III/[nome].<br>Escala B: Third Class [nome]/3/[nome]. |
 | 11 | 1,2-1,5/D+/67-69 | - | - |
 | 10 | 1,0-1,1/D/61-66 | - | - |
 

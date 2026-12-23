@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais MED:
 
 Coronel:
 
-TCOR MED Q 018592-C, Carlos Augusto Alves dos Santos, HFA.
+TCOR MED Q [número], [nome], HFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR MED 018589-C, António José Ribeiro da Silva, verificada em 28 de Junho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR MED [número], [nome], verificada em 28 de Junho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 28 de Junho de 2004.
 

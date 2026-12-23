@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 De acordo com o [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, na sua redação atual, declara-se que o [Despacho n.º 538/2021](https://diariodarepublica.pt/dr/detalhe/despacho/538-2021-153798581), de 29 de dezembro de 2020, publicado no Diário da República, 2.ª série, n.º 8, de 13 de janeiro de 2021, foi publicado com inexatidões, pelo que se procede à respetiva retificação nos termos seguintes:
 
-Onde se lê "Dora Gisela de Castro Moreira da Silva obteve 12 (doze) pontos e será posicionada na 3.ª posição, Nível 19 [...] com valor base de 1.411,67 €" deve ler-se "Dora Gisela de Castro Moreira da Silva obteve 6 (seis) pontos e será posicionada na 2.ª posição, nível 15 [...] com valor base de 1.201,48 €"
+Onde se lê "[nome] obteve 12 (doze) pontos e será posicionada na 3.ª posição, Nível 19 [...] com valor base de 1.411,67 €" deve ler-se "[nome] obteve 6 (seis) pontos e será posicionada na 2.ª posição, nível 15 [...] com valor base de 1.201,48 €"
 
-Onde se lê "Raquel Catarina Ferreira Vale, obteve 16 (dezasseis) pontos, e será posicionada na 3.ª posição, Nível 19 [...] com valor base de 1.411,67 €" deve ler-se "Raquel Catarina Ferreira Vale, obteve 8 (oito) pontos, e será posicionada na 2.ª posição, Nível 15 [...] com valor base de 1.201,48 €"
+Onde se lê "[nome], obteve 16 (dezasseis) pontos, e será posicionada na 3.ª posição, Nível 19 [...] com valor base de 1.411,67 €" deve ler-se "[nome], obteve 8 (oito) pontos, e será posicionada na 2.ª posição, Nível 15 [...] com valor base de 1.201,48 €"
 
 E onde se lê "A alteração produz efeitos a partir de 2 de agosto de 2020." deve ler-se "A alteração produz efeitos a partir de 3 de agosto de 2020.".
 

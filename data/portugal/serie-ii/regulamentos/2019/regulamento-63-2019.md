@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -398,7 +400,7 @@ Todo o utilizador que publicar trabalhos em que figurem informações ou reprodu
 
 6 - A reprodução ou impressão de imagens será condicionada ou não permitida, sempre que existam impedimentos legais previstos na legislação em vigor.
 
-###### Artigo 25.º — Saída de Documentos
+###### Artigo 25.º — [nome]
 
 1 - As espécies documentais existentes no AMMTS apenas podem sair do edifício mediante autorização escrita do Presidente da Câmara ou do Vereador da área respetiva, se as espécies a sair se destinarem a utilização em espaço físico não municipal.
 

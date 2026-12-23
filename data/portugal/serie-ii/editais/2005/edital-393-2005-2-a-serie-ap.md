@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Para conhecimento geral publica-se o presente edital e outros de igual teor, os 
 
 E, para constar, se publica o presente edital e outros de igual teor, os quais vão também ser afixados nos demais lugares de estilo.
 
-E eu, Isabel Maria Henriques Alves Louro, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 19 de Maio de 2005. - O Vice-Presidente da Câmara, Eduardo Marcelino Ramalho Camacho.
 

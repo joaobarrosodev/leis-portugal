@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,19 +234,19 @@ Entrevista profissional de selecção, caso o júri entenda ser necessário.
 
 17 - A constituição do júri será a seguinte:
 
-Presidente - Luís Carlos Magalhães Pires, assistente do 2.º triénio da Escola Superior Agrária do Instituto Politécnico de Bragança.
+Presidente - [nome], assistente do 2.º triénio da Escola Superior Agrária do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-António Augusto Gomes, chefe de secção da Escola Superior de Saúde do Instituto Politécnico de Bragança.
+[nome], chefe de secção da Escola Superior de Saúde do Instituto Politécnico de Bragança.
 
-Luís Manuel Silvestre, especialista de informática do grau 2 do Instituto Politécnico de Bragança.
+[nome], especialista de informática do grau 2 do Instituto Politécnico de Bragança.
 
 Vogais suplentes:
 
-Raul Maurício Fernandes, técnico superior principal da Escola Superior de Saúde do Instituto Politécnico de Bragança.
+[nome], técnico superior principal da Escola Superior de Saúde do Instituto Politécnico de Bragança.
 
-Pedro Miguel Lopes Bastos, assistente do 2.º triénio da Escola Superior Agrária do Instituto Politécnico de Bragança.
+[nome], assistente do 2.º triénio da Escola Superior Agrária do Instituto Politécnico de Bragança.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

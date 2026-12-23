@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Portaria n.º 1541/2001 (2.ª série). - Por portaria de 8 de Agosto de 2001 do GEN CEME, foi promovido ao posto de capitão, nos termos do n.º 1 do artigo 184.º, da alínea d) do artigo 217.º e do n.º 3 do artigo 62.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea b), e 240.º do referido Estatuto, o seguinte militar:
 
-CAP GRAD INF 05562291, António Manuel de Matos Grilo.
+CAP GRAD INF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Outubro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antigudiade do seu quadro especial à esquerda do CAP INF 08250992, Hélder Alexandre Roque Abrantes Soares e à direita do CAP INF 14902990, Jorge Manuel Gomes Ribeiro.
+Fica posicionado na lista geral de antigudiade do seu quadro especial à esquerda do CAP INF [número], [nome] e à direita do CAP INF [número], [nome].
 
 10 de Agosto de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

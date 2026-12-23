@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TPAA
 
 Alferes graduados em Tenente, os:
 
-TEN TPAA 133528 G, Nuno Rodrigo Sebastião da Cruz - DP
+TEN TPAA [número] G, [nome] - DP
 
-TEN TPAA 135042 A, Ana Célia Rodrigues de Jesus - AFA
+TEN TPAA [número] A, [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/TPAA 133142-G, Cristina Maria Sá Novais, e a segunda militar é colocada imediatamente à esquerda do TENG/TPAA 134428-F, Bruno Alexandre Cardoso Ribeiro.
+O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/TPAA [número], [nome], e a segunda militar é colocada imediatamente à esquerda do TENG/TPAA [número], [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

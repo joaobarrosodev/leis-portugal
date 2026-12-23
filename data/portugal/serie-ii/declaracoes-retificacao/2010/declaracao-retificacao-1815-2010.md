@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ Por ter saído com inexactidão o aviso n.º 15658/2010, respeitante ao procedim
 
 «9 - Composição e identificação do Júri:
 
-Presidente: Maria Leonor Lima das Neves, Assistente Graduada Sénior, do ACES Grande Lisboa III - Lisboa Central;
+Presidente: [nome], Assistente Graduada Sénior, do ACES Grande Lisboa III - Lisboa Central;
 
-1.º Vogal efectivo: Adélia Maria Poeiras Dias Fortuna, técnica superior Técnica de 1.ª Classe, do ACES Grande Lisboa III - Lisboa Central;
+1.º Vogal efectivo: [nome], técnica superior Técnica de 1.ª Classe, do ACES Grande Lisboa III - Lisboa Central;
 
-2.º Vogal efectivo: Maria Conceição Vieira Cabral de Melo, Técnica Superior, do ACES Grande Lisboa III - Lisboa Central;
+2.º Vogal efectivo: [nome], Técnica Superior, do ACES Grande Lisboa III - Lisboa Central;
 
-1.º Vogal suplente: Luís Filipe Caeiro Guitana, Assistente Hospitalar de Estomatologia, do ACES Grande Lisboa V - Odivelas;
+1.º Vogal suplente: [nome], Assistente Hospitalar de Estomatologia, do ACES Grande Lisboa V - Odivelas;
 
-2.º Vogal suplente: Edna Marília Silva Pereira, Assessor Superior de Saúde, do Laboratório de Saúde Pública - ARSLVT.»
+2.º Vogal suplente: [nome], Assessor Superior de Saúde, do Laboratório de Saúde Pública - ARSLVT.»
 
 deve ler-se:
 
 «9 - Composição e identificação do júri:
 
-Presidente - Luís Filipe Caeiro Guitana, assistente hospitalar de estomatologia, do ACES Grande Lisboa V - Odivelas.
+Presidente - [nome], assistente hospitalar de estomatologia, do ACES Grande Lisboa V - Odivelas.
 
-1.º vogal efectivo - Adélia Maria Poeiras Dias Fortuna, técnica superior de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central.
+1.º vogal efectivo - [nome], técnica superior de 1.ª classe, do ACES Grande Lisboa III - Lisboa Central.
 
-2.º vogal efectivo - Maria Conceição Vieira Cabral de Melo, técnica superior, do ACES Grande Lisboa III - Lisboa Central.
+2.º vogal efectivo - [nome], técnica superior, do ACES Grande Lisboa III - Lisboa Central.
 
-1.º vogal suplente - Maria Leonor Lima das Neves, assistente graduada sénior, do ACES Grande Lisboa III - Lisboa Central.
+1.º vogal suplente - [nome], assistente graduada sénior, do ACES Grande Lisboa III - Lisboa Central.
 
-2.º vogal suplente - Edna Marília Silva Pereira, assessora superior de saúde, do Laboratório de Saúde Pública - ARSLVT.»
+2.º vogal suplente - [nome], assessora superior de saúde, do Laboratório de Saúde Pública - ARSLVT.»
 
 26 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

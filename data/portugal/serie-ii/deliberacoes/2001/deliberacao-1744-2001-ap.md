@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1744/2001 - AP. - Por deliberação do conselho de administração de 2 de Agosto de 2001:
 
-Ana Bela Lourenço Aranda, Ana Luísa Caramelo Troncho Morais, Carla Cristina dos Santos Moreira Esgueirão, Carlos Manuel Parreira Costa, Francisca de Lurdes Saraiva Grilo Figueiredo, Marcos André Conceição Casimiro, Marisa João Cunha Fina e Margarida Daniela Almeida Rochinha Vargas - nomeados provisoriamente, precedendo concurso externo geral de ingresso, auxiliares de acção médica, da carreira de pessoal de serviços gerais, do quadro deste Hospital, com efeitos a partir da data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados provisoriamente, precedendo concurso externo geral de ingresso, auxiliares de acção médica, da carreira de pessoal de serviços gerais, do quadro deste Hospital, com efeitos a partir da data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 14 de Setembro de 2001. - A Administradora-Delegada, Ana Maria Nunes.

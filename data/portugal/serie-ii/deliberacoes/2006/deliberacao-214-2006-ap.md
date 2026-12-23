@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Deliberação n.º 214/2006 - AP. - Declaração de utilidade pública. - Torna-
 
 a) Artigo 50 da secção AA da freguesia do Azinhal, com a área total a expropriar de 270 m2, omisso no registo predial, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de Almada de Ouro - Investimentos Turísticos, Lda.;
 
-b) Artigo 52 da secção AA da freguesia do Azinhal, com a área total a expropriar de 380 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 434, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de Balbina Vaz Palma e de Almada de Ouro - Investimentos Turísticos, Lda.;
+b) Artigo 52 da secção AA da freguesia do Azinhal, com a área total a expropriar de 380 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 434, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de [nome] - Investimentos Turísticos, Lda.;
 
-c) Artigo 64 da secção AA da freguesia do Azinhal, com a área total a expropriar de 8620 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 119, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de José da Silva Ruivo Madeira, José Maria Palma Ruivo e Maria Helena Fabião de Carvalho, Fernando Manuel Palma Ruivo e Maria Celeste Mendes Palma Ruivo, António Augusto Palma Ruivo e Maria Manuela Bastos Fernandes Palma Ruivo, e Almada de Ouro - Investimentos Turísticos, Lda.;
+c) Artigo 64 da secção AA da freguesia do Azinhal, com a área total a expropriar de 8620 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 119, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de [nome], [nome], [nome], [nome], e Almada de Ouro - Investimentos Turísticos, Lda.;
 
-d) Artigo 7 da secção BV da freguesia do Azinhal, com a área total a expropriar de 3960 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 470, da propriedade, com dúvidas sobre a titularidade dos direitos, de Maria Rita Brás, António Maria Marques Viegas e Maria Bárbara Laurência Rodrigues Marques Viegas, Ezequiel Marques Viegas e Maria de Lurdes Rodrigues Dias Marques Viegas;
+d) Artigo 7 da secção BV da freguesia do Azinhal, com a área total a expropriar de 3960 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 470, da propriedade, com dúvidas sobre a titularidade dos direitos, de [nome], [nome], [nome];
 
-e) Artigo 23 da secção BV da freguesia do Azinhal, com a área total a expropriar de 2320 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 273, da propriedade, com dúvidas sobre a titularidade dos direitos, de José da Silva Ruivo Madeira, José Maria Palma Ruivo e Maria Helena Fabião de Carvalho, Fernando Manuel Palma Ruivo e Maria Celeste Mendes Palma Ruivo, António Augusto Palma Ruivo e Maria Manuela Bastos Fernandes Palma Ruivo, e Almada de Ouro - Investimentos Turísticos, Lda.;
+e) Artigo 23 da secção BV da freguesia do Azinhal, com a área total a expropriar de 2320 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 273, da propriedade, com dúvidas sobre a titularidade dos direitos, de [nome], [nome], [nome], [nome], e Almada de Ouro - Investimentos Turísticos, Lda.;
 
-f) Artigo 8 da secção X da freguesia do Azinhal, com a área total a expropriar de 520 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 292, da propriedade, com dúvidas sobre a titularidade dos direitos, de Domingos António e de Almada de Ouro - Investimentos Turísticos, Lda.;
+f) Artigo 8 da secção X da freguesia do Azinhal, com a área total a expropriar de 520 m2, descrito no registo predial na Conservatória do Registo Predial de Castro Marim sob o n.º 292, da propriedade, com dúvidas sobre a titularidade dos direitos, de [nome] - Investimentos Turísticos, Lda.;
 
-g) Artigo 27 da secção Z da freguesia do Azinhal, com a área total a expropriar de 720 m2, omisso no registo predial, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de Rita Vaz Palma Borges Serafim.
+g) Artigo 27 da secção Z da freguesia do Azinhal, com a área total a expropriar de 720 m2, omisso no registo predial, da propriedade, com dúvidas sobre a titularidade dos direitos a expropriar, de [nome].
 
 22 de Dezembro de 2005. - O Presidente, Lino Dias Miguel.

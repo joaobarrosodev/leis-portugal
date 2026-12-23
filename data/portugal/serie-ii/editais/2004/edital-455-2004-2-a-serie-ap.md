@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Mais se faz saber que o presente Regulamento entra em vigor cinco dias após a s
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de costume e publicados na 2.ª série do Diário da República.
 
-E eu, Cândida Maria dos Santos Romba Guerreiro, chefe da Divisão Administrativa e Financeira, o subscrevo.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevo.
 
 25 de Maio de 2004. - O Presidente da Câmara, António José Messias do Rosário Sebastião.
 

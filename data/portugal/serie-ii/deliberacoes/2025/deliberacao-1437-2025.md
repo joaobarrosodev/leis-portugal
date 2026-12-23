@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ A [Deliberação n.º 652/2025](https://diariodarepublica.pt/dr/detalhe/delibera
 
 1 - É alterada a [Deliberação n.º 652/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/652-2025-918365764), de 16 de maio, publicada no Diário da República, 2.ª série, n.º 94, passando a delegação e subdelegação de competências a operar nos seguintes termos:
 
-a) Na Vogal Executiva, Valentina Alexandra Maia Borges, são delegados poderes como Responsável Máximo em regime de suplência, no âmbito da utilização da plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, para as ausências e impedimentos do Presidente do Conselho de Administração;
+a) Na Vogal Executiva, [nome], são delegados poderes como Responsável Máximo em regime de suplência, no âmbito da utilização da plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, para as ausências e impedimentos do Presidente do Conselho de Administração;
 
-b) Na Diretora do Serviço de Compras, Eduarda Cristina Silva Ferreira Pinto, são delegadas as competências para, no âmbito dos processos de contratação pública, remeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação;
+b) Na Diretora do Serviço de Compras, [nome], são delegadas as competências para, no âmbito dos processos de contratação pública, remeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação;
 
-c) Na Diretora do Serviço Financeiro, Sandra Cristina Moreira da Silva, são delegadas as competências para, no âmbito da prestação das contas, remeter na plataforma de serviços online do Tribunal de Contas (eContas), os documentos sujeitos a fiscalização concomitante e os documentos de prestação de contas, incluindo a prática de todos os atos e formalidades de caráter instrumental necessários para esse fim;
+c) Na Diretora do Serviço Financeiro, [nome], são delegadas as competências para, no âmbito da prestação das contas, remeter na plataforma de serviços online do Tribunal de Contas (eContas), os documentos sujeitos a fiscalização concomitante e os documentos de prestação de contas, incluindo a prática de todos os atos e formalidades de caráter instrumental necessários para esse fim;
 
-d) No Contabilista Certificado, Pedro Tiago Pinto Ribeiro, são delegadas as competências para, no âmbito da prestação das contas, remeter na plataforma de serviços online do Tribunal de Contas (eContas), os documentos sujeitos a fiscalização concomitante e os documentos de prestação de contas, incluindo a prática de todos os atos e formalidades de caráter instrumental necessários para esse fim.
+d) No Contabilista Certificado, [nome], são delegadas as competências para, no âmbito da prestação das contas, remeter na plataforma de serviços online do Tribunal de Contas (eContas), os documentos sujeitos a fiscalização concomitante e os documentos de prestação de contas, incluindo a prática de todos os atos e formalidades de caráter instrumental necessários para esse fim.
 
 2 - A presente deliberação produz efeitos imediatos a partir da data da sua assinatura.
 

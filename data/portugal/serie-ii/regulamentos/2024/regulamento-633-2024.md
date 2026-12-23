@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 Considerando a necessidade de atualizar o Regulamento de Avaliação do Aproveitamento dos Estudantes da ESTG por necessidade de atualizar procedimentos, o Conselho Pedagógico da Escola Superior de Tecnologia e Gestão do Instituto Politécnico do Porto, reunido em 24 de abril de dois mil e vinte e quatro aprovou, por unanimidade, o presente Regulamento de Avaliação do Aproveitamento dos Estudantes da ESTG, nos termos, conjugados, do artigo 25.º, n. 1, alínea h) dos Estatutos da ESTG, homologados pelo [Despacho n.º 9618/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9618-2019-125602955), de 23 de outubro, e do artigo 142.º do Código do Procedimento Administrativo (CPA - [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01), o qual foi submetido a audiência de interessados, tendo em vista a recolha de sugestões, pelo prazo de 30 dias úteis contados da data de publicitação do projeto, de acordo com o previsto no artigo 100.º, n.º 1 do Código do Procedimento Administrativo (CPA - [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01).
 
-7 de maio 2024. - O Presidente do Conselho Pedagógico da ESTG do P.PORTO, Prof. Doutor Rui Soares.
+7 de maio 2024. - O Presidente do Conselho Pedagógico da ESTG do P.PORTO, Prof. [nome].
 
 Regulamento de Avaliação do Aproveitamento dos Estudantes da Escola Superior de Tecnologia e Gestão do Instituto Politécnico do Porto
 

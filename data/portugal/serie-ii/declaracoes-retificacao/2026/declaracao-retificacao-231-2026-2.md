@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Nuno Alexandre Martins da Fonseca, presidente da Câmara Municipal de Felgueiras
 
 No sumário, onde se lê:
 
-«Classificação como sítio de interesse municipal (SIP) do Castro Senhora Aparecida, freguesia de Pinheiro, concelho de Felgueiras, e fixação da respetiva zona especial de proteção (ZEP).»
+«Classificação como sítio de interesse municipal (SIP) do Castro Senhora [nome], freguesia de Pinheiro, concelho de Felgueiras, e fixação da respetiva zona especial de proteção (ZEP).»
 
 deve ler-se:
 
-«Classificação como sítio de interesse municipal (SIM) do Castro Senhora Aparecida, freguesia de Pinheiro, concelho de Felgueiras, e fixação da respetiva zona especial de proteção (ZEP).»
+«Classificação como sítio de interesse municipal (SIM) do Castro Senhora [nome], freguesia de Pinheiro, concelho de Felgueiras, e fixação da respetiva zona especial de proteção (ZEP).»
 
 11 de março de 2026. - O Presidente da Câmara Municipal de Felgueiras, Nuno Alexandre Martins da Fonseca.
 

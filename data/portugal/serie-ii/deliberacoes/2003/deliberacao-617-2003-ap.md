@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 617/2003 - AP. - Por deliberação de 11 de Abril de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Adelaide Henriques Duarte, telefonista, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde - autorizada a transferência para o Centro de Saúde de Vila Nova de Poiares desta Sub-Região de Saúde, do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], telefonista, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde - autorizada a transferência para o Centro de Saúde de Vila Nova de Poiares desta Sub-Região de Saúde, do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Abril de 2003. - O Coordenador, Fernando José Ramos Lopes de Almeida.

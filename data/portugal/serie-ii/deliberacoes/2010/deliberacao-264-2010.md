@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ a.3) A intervenção visa responder aos anseios da comunidade local, suprindo, d
 
 b) De acordo com o estabelecido no n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, sejam convidadas a apresentar propostas as seguintes empresas:
 
-Aquino Construções, S. A., Vale Nossa Senhora da Piedade, 2490-677 Ourém
+[nome], S. A., Vale Nossa Senhora da Piedade, 2490-677 Ourém
 
-Grupo Abrantina, S. A., Rua Virgílio Correia, 49-A, 1600-222 Lisboa
+Grupo Abrantina, S. A., Rua [morada], [morada] Lisboa
 
-Constrope, S. A., Quinta Chadeirinha, Apartado 47, 6250-909 Belmonte
+Constrope, S. A., Quinta Chadeirinha, Apartado 47, [morada] Belmonte
 
 c) Se proceda à aprovação dos documentos que instruem o procedimento, nomeadamente o convite e o caderno de encargos, que ficarão arquivados em pasta anexa como documentos n.º 8;
 
@@ -128,15 +130,15 @@ e) Nos termos do artigo 67.º do CCP aprovado pelo [Decreto-Lei n.º 18/2008](ht
 
 Efectivos:
 
-António Miguel Lanternas Passinhas, Chefe de Divisão, que presidirá
+[nome], Chefe de Divisão, que presidirá
 
-Rosalina Maria Alves de Castro, técnica superior que substituirá o Presidente nas suas faltas e impedimentos
+[nome], técnica superior que substituirá o Presidente nas suas faltas e impedimentos
 
-António Carlos Silveira Menezes Nerra Marques, Técnico Superior
+[nome], Técnico Superior
 
 Suplentes:
 
-Carlos Manuel Burrica Pé de Ouro, técnico Superior
+[nome], técnico Superior
 
 Humberto Luis Russo Ratado, Vereador
 

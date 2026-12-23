@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 254/2006. - Por deliberação do conselho de administração de 2 de Fevereiro de 2006:
 
-Maria João Mota - nomeada definitivamente, após concurso de acesso limitado, para a categoria de assessor, ramo de farmácia, da carreira técnica superior de saúde, do quadro do Hospital Ortopédico Sant'Iago do Outão, ficando exonerada do lugar anterior a partir da data da aceitação no novo lugar.
+[nome] - nomeada definitivamente, após concurso de acesso limitado, para a categoria de assessor, ramo de farmácia, da carreira técnica superior de saúde, do quadro do Hospital Ortopédico Sant'[nome], ficando exonerada do lugar anterior a partir da data da aceitação no novo lugar.
 
 6 de Fevereiro de 2006. - O Vogal do Conselho de Administração, Ricardo Silva Santos.

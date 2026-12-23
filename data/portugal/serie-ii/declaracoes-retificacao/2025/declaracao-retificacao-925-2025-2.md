@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Onde se lê:
 
 1 - [...]
 
-2 - Na Diretora de Serviços da Direção de Serviços de Contratação Pública e Logística (DSCPL), Rosalina Anjos Afonso Rodrigues, no respeitante à matéria que integra as atribuições desta unidade orgânica, as seguintes competências:
+2 - Na Diretora de Serviços da Direção de Serviços de Contratação Pública e Logística (DSCPL), [nome], no respeitante à matéria que integra as atribuições desta unidade orgânica, as seguintes competências:
 
 a) [...]
 
@@ -138,7 +140,7 @@ deve ler-se:
 
 1 - [...]
 
-2 - Na Diretora de Serviços da Direção de Serviços de Contratação Pública e Logística (DSCPL), Rosalina Anjos Afonso Rodrigues, no respeitante à matéria que integra as atribuições desta unidade orgânica, as seguintes competências:
+2 - Na Diretora de Serviços da Direção de Serviços de Contratação Pública e Logística (DSCPL), [nome], no respeitante à matéria que integra as atribuições desta unidade orgânica, as seguintes competências:
 
 a) [...]
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Projeto de Regulamento de Intervenção Social de Apoio à População Carenciad
 
 Gabriel da Silva Pereira, presidente da Junta de Freguesia do Estreito de Câmara de Lobos, torna público que, por deliberação da reunião da direção do dia 01 de abril de 2015, e nos termos do n.º 1 do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na sua atual redação, durante o prazo de 30 dias úteis a contar da publicação no Diário da República, é submetido a apreciação pública o "Projeto de Regulamento de Intervenção Social de Apoio à População Carenciada", cujo texto pode ser consultado no site da Junta de Freguesia (www.fregestreitodecamaradelobos.pt) ou na sede da Junta de Freguesia do Estreito de Câmara de Lobos, situada na Rua Capitão Armando Pinto Correia, n.º 44, Código Postal 9325-023 Estreito de Câmara de Lobos, Madeira.
 
-De acordo com o n.º 2 do artigo 118.º, convidam-se todos os interessados a remeter por escrito a esta Junta de Freguesia as eventuais reclamações, sugestões, observações e propostas dentro do período atrás mencionado, dirigidas ao presidente da Junta de Freguesia, na Rua Capitão Armando Pinto Correia, n.º 44, Código Postal 9325-023 Estreito de Câmara de Lobos, ou para o correio eletrónico: jfestreitocl@mail.telepac.pt.
+De acordo com o n.º 2 do artigo 118.º, convidam-se todos os interessados a remeter por escrito a esta Junta de Freguesia as eventuais reclamações, sugestões, observações e propostas dentro do período atrás mencionado, dirigidas ao presidente da Junta de Freguesia, na Rua [morada], Código Postal [morada] Estreito de Câmara de Lobos, ou para o correio eletrónico: [número].
 
 Para constar e para os devidos efeitos se publica este aviso e outros de igual teor, que vão ser afixados nos locais públicos habituais.
 

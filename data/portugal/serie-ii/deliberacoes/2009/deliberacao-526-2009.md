@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Nesse contexto, a Comissão Directiva do POVT considera fundamental para o regul
 
 1 - Criar a equipa de projecto na área de informática do POVT, por um período de máximo de três anos, com a seguinte constituição:
 
-a) Coordenadora - Dr.ª Isabel Maria Martins Apolinário Joaquim
+a) Coordenadora - Dr.ª [nome]
 
 b) Técnicos - a afectar com recurso a processo de recrutamento em curso.
 
@@ -105,9 +107,9 @@ Esta equipa poderá ser reforçada através da aquisição dos serviços técnic
 
 2 - Criar a equipa de projecto na área da estruturação da Assistência Técnica do POVT, por um período máximo de três anos, com a seguinte constituição:
 
-a) Coordenadora - Dra.ª Adosinda Elisiário
+a) Coordenadora - Dra.ª [nome]
 
-b) Técnico - Dr.ª Susana Monteiro
+b) Técnico - Dr.ª [nome]
 
 Esta equipa poderá ser reforçada através da afectação de recursos humanos adicionais do Secretariado Técnico do POVT, para o exercício de funções de apoio técnico e administrativo.
 
@@ -115,9 +117,9 @@ Esta equipa poderá ser reforçada através da afectação de recursos humanos a
 
 3 - Criar a equipa de projecto para o Acompanhamento do Eixo IX - Domínio Equipamentos Estruturantes para o Desenvolvimento do Sistema Nacional, por um período máximo de três anos:
 
-a) Coordenadora - Dr.ª Sandra Nunes
+a) Coordenadora - Dr.ª [nome]
 
-b) Técnicos - Eng.ª Marta Coelho e Dr.ª Susana Teixeira
+b) Técnicos - Eng.ª [nome].ª [nome]
 
 3.1 - Determinar que seja atribuída à Coordenadora da equipa de projecto, no período de duração do projecto, um nível de remuneração equiparado à de Director de Serviços, nos termos do disposto no n.º 8 do Anexo III, da RCM n.º 25/2008, alterada pela RCM n.º 72/2008, de 30 de Abril de 2008, tendo em conta o volume de candidaturas a acompanhar, as especificidades do respectivo Eixo bem como o grau de responsabilidade que o exercício das mesmas envolve.
 

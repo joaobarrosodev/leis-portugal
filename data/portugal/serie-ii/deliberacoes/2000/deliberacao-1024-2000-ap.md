@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1024/2000 - AP. - Por deliberação de 15 e 20 de Julho de 1999 do presidente do conselho de administração do Hospital de São Gonçalo, Amarante, e despacho de 8 de Maio de 2000 da directora de serviço de Saúde desta Sub-Região de Saúde do Porto, ao abrigo do n.º 2 do artigo 41.º do Código de Processo Administrativo:
 
-Anabela Escudeiro Clérigo e Irene Cristina do Santos Peixoto, enfermeiras, nível 1 - autorizadas as acumulações de funções e o início das mesmas, com efeitos a partir de 22 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeiras, nível 1 - autorizadas as acumulações de funções e o início das mesmas, com efeitos a partir de 22 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 2 de Junho de 2000. - A Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Preâmbulo
 
 A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designada por LGTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto no artigo 364.º da citada lei, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o Município de Mourão, representado pela Presidente da Câmara Municipal, Maria Clara Pimenta Pinto Martins Safara, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos dirigentes sindicais Vitor Manuel Carrasco e José Manuel Batista Leitão.
+Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto no artigo 364.º da citada lei, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o Município de Mourão, representado pela Presidente da Câmara Municipal, Maria Clara Pimenta Pinto Martins Safara, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos dirigentes sindicais [nome].
 
 ### CAPÍTULO I — Âmbito de aplicação e vigência
 
@@ -525,7 +527,7 @@ Maria Clara Pimenta Pinto Martins Safara, na qualidade de Presidente da Câmara 
 
 Pela Associação Sindical:
 
-Vítor Manuel Carrasco e José Manuel Batista Leitão, ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 22 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 104/2015, a fls. 48 do Livro n.º 1.
 

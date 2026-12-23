@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Resolução n.º 91/2001 (2.ª série). - A [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, definiu a estrutura orgânica do QCA III, prevendo, no que se refere à Intervenção Operacional da Sociedade da Informação, que o respectivo gestor é apoiado, no exercício das suas funções, pelos gestores dos eixos prioritários da referida intervenção operacional.
 
-Pela [Resolução do Conselho de Ministros n.º 72/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/72-2000-301593) (2.ª série), de 23 de Junho, foi o licenciado José Pedro Álvaro Pessoa e Costa nomeado gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação.
+Pela [Resolução do Conselho de Ministros n.º 72/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/72-2000-301593) (2.ª série), de 23 de Junho, foi o licenciado [nome] nomeado gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação.
 
 O actual gestor daquele eixo prioritário pediu a sua exoneração.
 
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado José Pedro Álvaro Pessoa e Costa como gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação.
+1 - Exonerar, a seu pedido, o licenciado [nome] como gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação.
 
 2 - O presente diploma produz efeitos a partir de 1 de Agosto de 2001.
 

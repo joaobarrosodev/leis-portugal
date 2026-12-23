@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,13 +284,13 @@ Para além das normas anteriormente transcritas, importa salientar que a Agênci
 
 Concretamente, a EASA tem publicado os seguintes AMC e GM:
 
-AMC1 ARO.OPS.110 Lease agreements for aeroplanes and helicopters WET LEASE-IN:
+AMC1 ARO.OPS.110 Lease agreements for aeroplanes and helicopters [nome]:
 
 (a) Before approving a wet lease-in agreement, the competent authority of the lessee should assess available reports on ramp inspections performed on aircraft of the lessor.
 
 (b) The competent authority should only approve a wet lease-in agreement if the routes intended to be flown are contained within the authorised areas of operations specified in the AOC of the lessor.
 
-AMC2 ARO.OPS.110 Lease agreements for aeroplanes and helicopters SHORT TERM WET LEASE-IN.
+AMC2 ARO.OPS.110 Lease agreements for aeroplanes and helicopters [nome].
 
 The competent authority of the lessee may approve third country operators individually or a framework contract with more than one third country operator in anticipation of operational needs or to overcome operational difficulties taking into account the conditions defined in Article 13(3) of Regulation (EC) No 1008/2008.
 
@@ -298,7 +300,7 @@ GM1 ARO.OPS.110 Lease agreements for aeroplanes and helicopters APPROVAL:
 
 (b) When an EU operator leases an aircraft of an undertaking or person other than an operator, the competent authority of the lessee should issue the approval.
 
-GM2 ARO.OPS.110 Lease agreements for aeroplanes and helicopters DRY LEASE-OUT.
+GM2 ARO.OPS.110 Lease agreements for aeroplanes and helicopters [nome].
 
 The purpose of the requirement for the competent authority to ensure proper coordination with the authority that is responsible for the oversight of the continuing airworthiness of the aircraft in accordance with Commission Regulation (EU) No 1321/2014 is to ensure that appropriate arrangements are in place to allow:
 
@@ -308,7 +310,7 @@ The purpose of the requirement for the competent authority to ensure proper coor
 
 GM3 ARO.OPS.110 Lease agreement
 
-LONG-TERM WET LEASE-IN AGREEMENTS BETWEEN OPERATORS REGISTERED IN DIFFERENT EU MEMBER STATES
+[nome]
 
 In case of a long-term wet lease-in agreement between operators having their principal place of business in different EU Member States, the competent authorities of the lessee and the competent authority of the lessor may consider a mutual exchange of all necessary information in accordance with ARO.GEN.200(c).
 
@@ -334,7 +336,7 @@ GENERAL
 
 AMC1 ORO.AOC.110(c) Leasing agreement
 
-WET LEASE-IN AGREEMENT WITH A THIRD-COUNTRY OPERATOR
+[nome] A THIRD-COUNTRY OPERATOR
 
 If the operator is not intending to apply EU safety requirements for air operations and continuing airworthiness when wet leasing-in an aircraft registered in a third country, it should demonstrate to the competent authority that the standards complied with are equivalent to the following requirements:
 
@@ -342,7 +344,7 @@ If the operator is not intending to apply EU safety requirements for air operati
 
 (b) Part-ORO:
 
-(1) ORO.GEN.110 and Section 2 of Subpart GEN;
+(1) ORO.GEN.110 and Section 2 of [nome];
 
 (2) ORO.MLR, excluding ORO.MLR.105;
 
@@ -368,19 +370,19 @@ If the operator is not intending to apply EU safety requirements for air operati
 
 AMC2 ORO.AOC.110(c) Leasing agreement
 
-WET LEASE-IN
+[nome]
 
 The lessee should maintain a record of occasions when lessors are used, for inspection by the State that issued its AOC.
 
 GM1 ORO.AOC.110(c) Leasing agreement
 
-SHORT-TERM WET LEASE-IN WITH A THIRD-COUNTRY OPERATOR
+[nome] A THIRD-COUNTRY OPERATOR
 
 In anticipation of an operational need the operator may enter into a framework agreement with more than one third-country operator provided that these operators comply with ORO.AOC.110(c). These third-country operators should be placed in a list maintained by the lessee.
 
 AMC1 ORO.AOC.110(f) Leasing agreement
 
-WET LEASE-OUT
+[nome]
 
 When notifying the competent authority, the operator intending to wet lease-out an aircraft should provide the competent authority with the following information:
 
@@ -394,19 +396,19 @@ When notifying the competent authority, the operator intending to wet lease-out 
 
 GM1 ARO.OPS.155 Lease agreements
 
-WET LEASE-IN
+[nome]
 
 Since ICAO has not stipulated globally harmonised standards for specialised operators and their operation, the applicable requirements involving a third country registered aircraft of a third country operator will be of a local or national nature. Therefore, the competent authority approving a wet lease-in agreement is encouraged to collect information on the oversight system of the state of the operator or state of registry, if applicable, in order to have a better understanding of the operation.
 
 GM2 ARO.OPS.155 Lease agreements
 
-LEASE AGREEMENTS BETWEEN OPERATORS REGISTERED IN AN EU MEMBER STATE
+[nome]
 
 No approval is required for any lease agreements between operators having their principle place of business in an EU Member State.
 
 AMC1 ORO.SPO.100(c) Common requirements for commercial specialised operators
 
-LEASING OF THIRD COUNTRY OPERATOR OR AIRCRAFT - INFORMATION TO BE PROVIDED TO THE COMPETENT AUTHORITY
+LEASING OF THIRD COUNTRY OPERATOR OR AIRCRAFT - [nome]
 
 The operator intending to lease-in an aircraft or operator should provide the competent authority with the following information:
 
@@ -424,13 +426,13 @@ The information mentioned above should be accompanied by a statement signed by t
 
 GM1 ORO.SPO.100(c) Common requirements for commercial specialised operators
 
-LEASE AGREEMENTS BETWEEN OPERATORS REGISTERED IN AN EU MEMBER STATE
+[nome]
 
 No approval is required for any lease agreements between operators having their principle place of business in an EU Member State.
 
 AMC1 ORO.SPO.100(c)(1) Common requirements for commercial specialised operators
 
-WET LEASE-IN OF AN AIRCRAFT REGISTERED IN A THIRD COUNTRY
+[nome] A THIRD COUNTRY
 
 If the operator is not intending to apply EU safety requirements for air operations and continuing airworthiness when wet leasing-in an aircraft registered in a third country, it should demonstrate to the competent authority that the standards complied with are equivalent to the following requirements:
 
@@ -438,7 +440,7 @@ If the operator is not intending to apply EU safety requirements for air operati
 
 (b) Part-ORO:
 
-(1) ORO.GEN.110 and Section 2 of Subpart GEN;
+(1) ORO.GEN.110 and Section 2 of [nome];
 
 (2) ORO.MLR, excluding ORO.MLR.105;
 
@@ -456,19 +458,19 @@ Part-145; and
 
 AMC2 ORO.SPO.100(c)(1) Common requirements for commercial specialised operators
 
-WET LEASE-IN
+[nome]
 
 The lessee should maintain a record of occasions when lessors are used, for inspection by the competent authority.
 
 GM1 ORO.SPO.100(c)(1) Common requirements for commercial specialised operators
 
-SHORT-TERM WET LEASE-IN
+[nome]
 
 In anticipation of an operational need the operator may enter into a framework agreement with more than one third country operator provided that these operators comply with ORO.SPO.110(c). These third country operators should be placed in a list maintained by the lessee.
 
 Em face do exposto, verifica-se que já existe um vasto enquadramento legal na União Europeia que regula esta matéria, que, até ao momento, era também regulamentada a nível nacional pelo Regulamento da ANAC n.º 32/2003, de 31 de julho, não se justificando manter em vigor normas de âmbito interno quando as normas da União Europeia, que contêm em si mesmo um intuito uniformizador da atuação das Autoridades nacionais, já disciplinam a presente matéria.
 
-Ademais, caso exista alguma necessidade de adotar algum procedimento ou normas diferentes das aprovadas por decisão do Diretor Executivo da EASA, a ANAC tem igualmente ao seu alcance, tal como os Operadores aéreos, a possibilidade de recurso à definição e submissão a aprovação de meios de conformidade alternativos aos da EASA, que se definem como meios que propõem alternativas a um meio de conformidade aceitável existente ou novos meios de estabelecer a conformidade com o Regulamento (UE) n.º 2018/1139 e com as suas regras de execução, para os quais a Agência não adotou AMC correspondentes.
+Ademais, caso exista alguma necessidade de adotar algum procedimento ou normas diferentes das aprovadas por decisão do Diretor Executivo [nome], a ANAC tem igualmente ao seu alcance, tal como os Operadores aéreos, a possibilidade de recurso à definição e submissão a aprovação de meios de conformidade alternativos aos da EASA, que se definem como meios que propõem alternativas a um meio de conformidade aceitável existente ou novos meios de estabelecer a conformidade com o Regulamento (UE) n.º 2018/1139 e com as suas regras de execução, para os quais a Agência não adotou AMC correspondentes.
 
 Assim, por questões de simplificação regulamentar e de segurança e certeza jurídicas, e considerando que existe já enquadramento regulamentar da União Europeia com um intuito uniformizador e de caráter obrigatório, importa proceder à revogação expressa do Regulamento da ANAC n.º 32/2003, de 31 de julho, alterado pelos Regulamentos n.os 249/2007, de 18 de setembro, 417/2008, de 30 de julho e 832/2010, de 8 de novembro.
 

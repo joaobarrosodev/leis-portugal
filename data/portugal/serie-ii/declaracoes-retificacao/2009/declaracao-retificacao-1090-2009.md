@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1090/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 5179/2009, publicado no D.R. n.º 48, de 10.03.09, relativo à nomeação, em regime de substituição, no cargo de chefe de finanças de Coimbra 1, Jorge Manuel Simões Mendes, por vacatura do lugar, com efeitos a 01.02.09, rectifica-se que onde se lê «chefe de finanças de Coimbra 1», deve ler-se «chefe de finanças de Coimbra 2».
+Por ter saído com inexactidão o aviso (extracto) n.º 5179/2009, publicado no D.R. n.º 48, de 10.03.09, relativo à nomeação, em regime de substituição, no cargo de chefe de finanças de Coimbra 1, [nome], por vacatura do lugar, com efeitos a 01.02.09, rectifica-se que onde se lê «chefe de finanças de Coimbra 1», deve ler-se «chefe de finanças de Coimbra 2».
 
 18 de Março de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

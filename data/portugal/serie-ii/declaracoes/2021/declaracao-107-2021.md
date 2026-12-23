@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Deliberação
 
 Extrato da ata da reunião ordinária de 26 de maio de 2021
 
-Processo de transposição do conteúdo dos planos especiais de ordenamento do território (Plano de Ordenamento da Albufeira do ERMAL e Plano de Ordenamento da Albufeira da Caniçada) para o Plano Diretor Municipal (PDM). Presente, para análise e decisão, processo de transposição do conteúdo dos planos especiais de ordenamento do território (Plano de Ordenamento da Albufeira do ERMAL e Plano de Ordenamento da Albufeira da Caniçada) para o Plano Diretor Municipal (PDM) em vigor do município de Vieira do Minho, nos termos do artigo n.º 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua atual redação (RJIGT). (Anexo VIII)
+Processo de transposição do conteúdo dos planos especiais de ordenamento do território (Plano de Ordenamento da Albufeira do [nome] de Ordenamento da Albufeira da Caniçada) para o Plano Diretor Municipal (PDM). Presente, para análise e decisão, processo de transposição do conteúdo dos planos especiais de ordenamento do território (Plano de Ordenamento da Albufeira do [nome] de Ordenamento da Albufeira da Caniçada) para o Plano Diretor Municipal (PDM) em vigor do município de Vieira do Minho, nos termos do artigo n.º 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua atual redação (RJIGT). (Anexo VIII)
 
 Deliberação: Aprovado por maioria. Abstiveram-se as Vereadoras do partido Socialista.
 
@@ -161,7 +163,7 @@ c) [...]
 
 ###### Artigo 74.º-A — Âmbito
 
-1 - As disposições que integram o presente capítulo traduzem as incidências específicas na disciplina de uso do solo nas partes do território do município de Vieira do Minho abrangidas pelas zonas de proteção das Albufeiras da Caniçada e do Ermal, decorrentes dos regimes de salvaguarda de recursos e valores naturais estabelecidos, respetivamente, no Plano de Ordenamento da Albufeira da Caniçada (POAC), aprovado pela [Resolução do Conselho de Ministros n.º 92/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/92-2002-369674), de 7 de maio, e no Plano de Ordenamento da Albufeira do Ermal (POAE), aprovado pela [Resolução do Conselho de Ministros n.º 1/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2013-588797), de 9 de janeiro.
+1 - As disposições que integram o presente capítulo traduzem as incidências específicas na disciplina de uso do solo nas partes do território do município de Vieira do Minho abrangidas pelas zonas de proteção das Albufeiras da [nome], decorrentes dos regimes de salvaguarda de recursos e valores naturais estabelecidos, respetivamente, no Plano de Ordenamento da Albufeira da Caniçada (POAC), aprovado pela [Resolução do Conselho de Ministros n.º 92/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/92-2002-369674), de 7 de maio, e no Plano de Ordenamento da Albufeira do Ermal (POAE), aprovado pela [Resolução do Conselho de Ministros n.º 1/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2013-588797), de 9 de janeiro.
 
 2 - A área de intervenção do POAC abrange o plano de água da albufeira da Caniçada e respetiva zona de proteção, conforme delimitação constante da planta de ordenamento/carta dos regimes especiais de salvaguarda.
 
@@ -265,7 +267,7 @@ b) A recuperação de edifícios existentes, infraestruturação dos espaços de
 
 a) Pandoses (I) - área com cerca de 9,90 ha, localizada na envolvente norte de Pandoses, onde é admissível a implantação de um empreendimento turístico com um número máximo de 120 camas, das quais pelo menos 50 % afetas a unidade hoteleira, bem como serviços complementares de apoio e animação turística, como restaurante, health club, campos de ténis e piscina descoberta, e que não ultrapasse os parâmetros de ocupação constantes do número seguinte.
 
-b) Pandoses Norte (J) -área com cerca de 1,70 ha, localizada entre Pandoses e São Miguel, onde é admissível a implantação de unidades hoteleiras, que, no seu conjunto, não podem ultrapassar um total de 40 camas e que observem, em relação à parcela a afetar, os parâmetros de ocupação constantes do número seguinte.
+b) [nome] (J) -área com cerca de 1,70 ha, localizada entre Pandoses e São Miguel, onde é admissível a implantação de unidades hoteleiras, que, no seu conjunto, não podem ultrapassar um total de 40 camas e que observem, em relação à parcela a afetar, os parâmetros de ocupação constantes do número seguinte.
 
 c) Caniçada (K) - área com cerca de 4,50 ha, localizada a sul da Caniçada, onde é admissível a implantação de unidades hoteleiras, que, no seu conjunto, não podem ultrapassar um total de 60 camas e que observem, em relação à parcela a afetar, os parâmetros de ocupação constantes do número seguinte.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,15 +130,15 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Doutor Adriano José Alves Moreira, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor Diogo José Paredes Leite de Campos, professor catedrático da Faculdade de Direito da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra.
 
-Professor-coordenador Luís Maria Lopes Vieira de Oliveira Dias da Escola Superior de Gestão do Instituto Politécnico de Tomar.
+Professor-coordenador [nome] da Escola Superior de Gestão do Instituto Politécnico de Tomar.
 
-Professor-coordenador José Manuel Borges Henriques Faria Paixão da Escola Superior de Gestão do Instituto Politécnico de Tomar.
+Professor-coordenador [nome] Superior de Gestão do Instituto Politécnico de Tomar.
 
-O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador José Manuel Borges Henriques Faria Paixão.
+O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador [nome].
 
 7 - O concurso é válido apenas para o preenchimento do lugar em referência.
 

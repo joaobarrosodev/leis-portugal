@@ -4,7 +4,7 @@ id: pt:dre:2656013:por
 title: Deliberação n.º 1356/2010
 short_title: null
 summary: Autorização da licença sem vencimento ao abrigo dos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde
-  da técnica superior de saúde, ramo de farmácia, Paula Margarida Magalhães Pereira Campus Mugeiro
+  da técnica superior de saúde, ramo de farmácia, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +85,10 @@ validation:
 
 # Deliberação n.º 1356/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P.E e do Conselho Directivo da Administração Regional de Saúde do Algarve, IP, de 06 de Janeiro de 2010, foi autorizada a Licença sem Vencimento à técnica superior de Saúde - Ramo de Farmácia, Paula Margarida Magalhães Pereira Campos Mugeiro, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, conjugado com o disposto no artigo 17.º do Decreto-Lei n.º 233/05 de 20 de Dezembro, com efeitos a 01 de Fevereiro de 2010.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P.E e do Conselho Directivo da Administração Regional de Saúde do Algarve, IP, de 06 de Janeiro de 2010, foi autorizada a Licença sem Vencimento à técnica superior de Saúde - Ramo de Farmácia, [nome], do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, conjugado com o disposto no artigo 17.º do Decreto-Lei n.º 233/05 de 20 de Dezembro, com efeitos a 01 de Fevereiro de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 
-26 de Julho de 2010. - Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde
+26 de Julho de 2010. - Vogal do Conselho de Administração, Dr.ª [nome]
 
 203531108

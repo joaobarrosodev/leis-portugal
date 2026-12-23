@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 129/2004
 
-Deliberação n.º 129/2004. - O conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, em sua reunião de 28 de Novembro de 2003, realizada no edifício sede desta Comissão e em que estiveram presentes o vice-presidente desta Comissão, Dr. Álvaro José Martins Viegas, que presidiu à reunião por impedimento do presidente desta Comissão, a vice-presidente, engenheira Maria Valentina Filipe Coelho Calixto, e a Dr.ª Ana Lúcia Cabrita Guerreiro, directora dos Serviços Administrativos e Financeiros, deliberou o seguinte:
+Deliberação n.º 129/2004. - O conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, em sua reunião de 28 de Novembro de 2003, realizada no edifício sede desta Comissão e em que estiveram presentes o vice-presidente desta Comissão, Dr. [nome], que presidiu à reunião por impedimento do presidente desta Comissão, a vice-presidente, engenheira [nome], e a Dr.ª [nome], directora dos Serviços Administrativos e Financeiros, deliberou o seguinte:
 
 1 - Ao abrigo do artigo 13.º, n.º 8, do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, delegar no presidente da Comissão de Coordenação e Desenvolvimento Regional do Algarve, engenheiro José António de Campos Correia, com a faculdade de subdelegação total ou parcial, competência para autorizar despesas:
 

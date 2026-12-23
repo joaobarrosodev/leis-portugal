@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 Carlos Vicente Morais Beato, Presidente da Câmara Municipal de Grândola;
 
-Faz público que, de acordo com a deliberação de Câmara Municipal tomada em reunião realizada no dia 2 de Dezembro de 2010, e aprovação da Assembleia Municipal na sua sessão ordinária de 17 de Dezembro de 2010, deliberou por unanimidade aprovar o Regulamento de Circulação e Estacionamento do Carvalhal e Lagoas, que se encontra anexo ao presente Edital.
+Faz público que, de acordo com a deliberação de Câmara Municipal tomada em reunião realizada no dia 2 de Dezembro de 2010, e aprovação da Assembleia Municipal na sua sessão ordinária de 17 de Dezembro de 2010, deliberou por unanimidade aprovar o Regulamento de Circulação e Estacionamento do [nome], que se encontra anexo ao presente Edital.
 
 Informa-se que o mesmo entrará em vigor 5 dias após a publicação deste edital no Diário da República.
 

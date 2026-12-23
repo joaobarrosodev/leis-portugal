@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 216/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 24 de julho de 2015, o 1.º Sargento de Infantaria n.º 1970661 Mário Alexandre da Silva Galhoz, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha cobreada de Dador Benévolo de Sangue, concedida por S. Ex.ª o Ministro da Saúde.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 24 de julho de 2015, o 1.º Sargento de Infantaria n.º [número] [nome], da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha cobreada de Dador Benévolo de Sangue, concedida por S. Ex.ª o Ministro da Saúde.
 
-22 de setembro de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+22 de setembro de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 209019548

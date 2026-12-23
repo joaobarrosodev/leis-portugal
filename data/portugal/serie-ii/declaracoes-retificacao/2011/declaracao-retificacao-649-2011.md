@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 649/2011
 
 Por ter sido publicado com inexactidão, procede-se à rectificação do despacho n.º 5036/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011.
 
-Assim, onde se lê «STANAG 1063 MAROPS (Edition 23) (Ratification Draft 1)» deve ler-se «STANAG 1063 MAROPS (Edition 20) (Ratification Draft 1)».
+Assim, onde se lê «STANAG 1063 MAROPS (Edition 23) ([nome] 1)» deve ler-se «STANAG 1063 MAROPS (Edition 20) ([nome] 1)».
 
 24 de Março de 2011. - O Director-Geral, Carlos Alberto Viegas Filipe, vice-almirante.
 

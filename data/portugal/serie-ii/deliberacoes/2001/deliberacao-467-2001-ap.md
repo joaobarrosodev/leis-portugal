@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 467/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 31 de Janeiro de 2001:
 
-Rui Manuel Rodrigues Costa de Almeida, Henriqueta Alves Amabelino dos Santos, Raquel Maria Damásio Abreu Salvado, Ana Rita Guedes Ceirão, Adérito Aly Amade, Virgílio José Baptista Pinheiro, Carlos Jorge Duarte Monteiro Leite, Patrícia Alexandra Pinto Fialho, Isabel Francisca Carrasco da Cruz Pereira, Glória Manuela Fernandes Moreira Mota, Lucinda Isabel de Jesus Martins e Carla Cristina Saragoça Magoito, auxiliares de acção médica em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeados auxiliares de acção médica do quadro do mesmo Hospital.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeados auxiliares de acção médica do quadro do mesmo Hospital.
 
-Sandra Cristina Paiva Simões, Maria de Lurdes Simão Martins e Jorge Humberto Felgueiras Domingos - nomeados auxiliares de acção médica do quadro do Hospital de Santa Marta.
+[nome], [nome] - nomeados auxiliares de acção médica do quadro do Hospital de Santa Marta.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

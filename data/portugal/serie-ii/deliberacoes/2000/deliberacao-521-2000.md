@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 521/2000. - Por deliberação de 21 de Março de 2000 do conselho directivo deste Centro Regional:
 
-Rodrigo António Bravo de Macedo, assessor da carreira técnica superior do quadro de pessoal da Direcção-Geral do Tesouro, do Ministério das Finanças - nomeado, precedendo concurso, definitivamente na categoria de assessor principal da carreira técnica superior do quadro de pessoal deste Centro Regional, ao abrigo do n.º 3 do artigo 4.º do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da alínea a) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, considerando-se exonerado do anterior lugar com efeitos a partir da data da aceitação do novo lugar.
+[nome], assessor da carreira técnica superior do quadro de pessoal da Direcção-Geral do Tesouro, do Ministério das Finanças - nomeado, precedendo concurso, definitivamente na categoria de assessor principal da carreira técnica superior do quadro de pessoal deste Centro Regional, ao abrigo do n.º 3 do artigo 4.º do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da alínea a) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, considerando-se exonerado do anterior lugar com efeitos a partir da data da aceitação do novo lugar.
 
 5 de Abril de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

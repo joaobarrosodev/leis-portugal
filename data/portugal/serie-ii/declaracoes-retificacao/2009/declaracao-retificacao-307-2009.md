@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 307/2009
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, na página 2489, o despacho (extracto) n.º 2347/2009, relativo à nomeação da técnica profissional especialista principal do mapa de pessoal deste Instituto, Ana Isabel Melo dos Santos, rectifica-se onde se lê "com efeitos a partir da data de aceitação da nomeação," deve ler-se "ficando exonerada do anterior lugar com efeitos a partir da data do despacho".
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, na página 2489, o despacho (extracto) n.º 2347/2009, relativo à nomeação da técnica profissional especialista principal do mapa de pessoal deste Instituto, [nome], rectifica-se onde se lê "com efeitos a partir da data de aceitação da nomeação," deve ler-se "ficando exonerada do anterior lugar com efeitos a partir da data do despacho".
 
 28 de Janeiro de 2009. - Pelo Presidente do Conselho Directivo, Jorge Morgado.

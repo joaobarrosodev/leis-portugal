@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 3161/2009
 
-Ao abrigo do despacho 24124/2009 de 27 de Outubro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 212 de 2 de Novembro, o Conselho Directivo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 11 de Novembro subdelegar no seu Presidente Sr. Dr. José Alberto da Costa Ferreira a competência para autorizar a prestação de trabalho extraordinário pelo pessoal docente e não docente da ESTGV.
+Ao abrigo do despacho 24124/2009 de 27 de Outubro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 212 de 2 de Novembro, o Conselho Directivo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 11 de Novembro subdelegar no seu Presidente Sr. Dr. [nome] a competência para autorizar a prestação de trabalho extraordinário pelo pessoal docente e não docente da ESTGV.
 
 11 de Novembro de 2009. - O Vice-Presidente, Francisco Ferreira Francisco.
 

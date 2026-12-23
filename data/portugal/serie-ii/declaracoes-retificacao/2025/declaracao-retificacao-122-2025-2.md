@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 2588/2025/2](https://diario
 
 Onde se lê:
 
-«Jorge Miguel Ramalheira de Moura e Melo, na carreira e categoria de Assistente Técnico, área de Sistemas de Informação Geográfica, ficando posicionado na 1.ª posição remuneratória, nível remuneratório 7 da Tabela Remuneratória Única, correspondente a 878,41 euros, com início a 01 de janeiro de 2025;»
+«[nome], na carreira e categoria de Assistente Técnico, área de Sistemas de Informação Geográfica, ficando posicionado na 1.ª posição remuneratória, nível remuneratório 7 da Tabela Remuneratória Única, correspondente a 878,41 euros, com início a 01 de janeiro de 2025;»
 
 deve ler-se:
 
-«Jorge Miguel Ramalheira de Moura e Melo, na carreira e categoria de assistente técnico, área de sistemas de informação geográfica, ficando posicionado na 1.ª posição remuneratória, nível remuneratório 7 da tabela remuneratória única, correspondente a 979,05 euros, com início a 1 de janeiro de 2025;»
+«[nome], na carreira e categoria de assistente técnico, área de sistemas de informação geográfica, ficando posicionado na 1.ª posição remuneratória, nível remuneratório 7 da tabela remuneratória única, correspondente a 979,05 euros, com início a 1 de janeiro de 2025;»
 
 29 de janeiro de 2025. - A Presidente da Câmara, Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira.
 

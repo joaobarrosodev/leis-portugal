@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A Câmara Municipal da Chamusca, concretizando o seu papel de apoio direto aos m
 
 As ações desta natureza enquadram-se nas competências atribuídas aos Municípios, nos termos da alínea d) do n.º 1 do artigo 23.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-Atenta a este facto, a Câmara Municipal da Chamusca, decide atribuir bolsas de estudo aos alunos residentes no Concelho, permitindo, deste modo, assegurar a igualdade no acesso ao ensino superior garantindo a continuidade do processo formativo. No que respeita à estimulação e motivação dos alunos para a obtenção de bons resultados escolares, entende a Câmara Municipal da Chamusca que devem ser premiados com a atribuição de bolsas de mérito os melhores alunos do ensino secundário do Agrupamento de Escolas da Chamusca.
+Atenta a este facto, a Câmara Municipal da Chamusca, decide atribuir bolsas de estudo aos alunos residentes no Concelho, permitindo, deste modo, assegurar a igualdade no acesso ao ensino superior garantindo a continuidade do processo formativo. No que respeita à estimulação e motivação dos alunos para a obtenção de bons resultados escolares, entende a Câmara Municipal da Chamusca que devem ser premiados com a atribuição de bolsas de mérito os melhores alunos do ensino secundário do Agrupamento de Escolas [nome].
 
 Assim, ao abrigo do artigo 101.º do Código do Procedimento Administrativo, findo o prazo de discussão pública sem que tenham sido apresentadas sugestões, a Assembleia Municipal de Chamusca, na sua sessão de 29.04.2016, sob proposta da Câmara Municipal, aprovou o seguinte Regulamento para a atribuição de Bolsas de Estudo e Mérito do Município de Chamusca.
 
@@ -126,7 +128,7 @@ c) Alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodare
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento visa estabelecer o regime e os princípios gerais de atribuição de bolsas de estudo, por parte da Câmara Municipal da Chamusca, a alunos residentes no concelho que completem o Ensino Secundário no Agrupamento de Escolas da Chamusca e prossigam os estudos para o Ensino Superior Público.
+O presente Regulamento visa estabelecer o regime e os princípios gerais de atribuição de bolsas de estudo, por parte da Câmara Municipal da Chamusca, a alunos residentes no concelho que completem o Ensino Secundário no Agrupamento de Escolas [nome] e prossigam os estudos para o Ensino Superior Público.
 
 ###### Artigo 3.º — Princípios
 
@@ -152,9 +154,9 @@ a) Tenham nacionalidade portuguesa ou autorização de residência em Portugal, 
 
 b) Agregado familiar com residência no Concelho da Chamusca pelo período mínimo de 2 anos;
 
-c) Completem os três anos do Ensino Secundário no Agrupamento de Escolas da Chamusca;
+c) Completem os três anos do Ensino Secundário no Agrupamento de Escolas [nome];
 
-d) Não completem os três anos do Ensino Secundário no Agrupamento de Escolas da Chamusca, por não se verificar a oferta curricular pretendida pelo estudante, sendo nesses casos submetida a candidatura à apreciação individual por parte do Executivo;
+d) Não completem os três anos do Ensino Secundário no Agrupamento de Escolas [nome], por não se verificar a oferta curricular pretendida pelo estudante, sendo nesses casos submetida a candidatura à apreciação individual por parte do Executivo;
 
 e) Tenham obtido aproveitamento escolar no ano letivo anterior ao da candidatura, salvo em caso de interrupção dos estudos por motivos de força maior, devidamente justificados, os quais serão apreciados, caso a caso, pela Câmara Municipal da Chamusca;
 
@@ -198,7 +200,7 @@ O prazo para a apresentação das candidaturas à atribuição das bolsas de est
 
 ###### Artigo 9.º — Critérios de Seleção
 
-1 - As bolsas de estudo serão atribuídas a todos os alunos que completem os três anos do Ensino Secundário no Agrupamento de Escolas da Chamusca, com aproveitamento escolar e que prossigam os estudos para o Ensino Superior Público.
+1 - As bolsas de estudo serão atribuídas a todos os alunos que completem os três anos do Ensino Secundário no Agrupamento de Escolas [nome], com aproveitamento escolar e que prossigam os estudos para o Ensino Superior Público.
 
 2 - As bolsas de estudo atribuídas serão aprovadas em reunião de Câmara Municipal.
 
@@ -236,19 +238,19 @@ e) O incumprimento das disposições constantes no presente Regulamento.
 
 ###### Artigo 13.º — Bolsa de Mérito
 
-Serão reconhecidos com bolsa de mérito, os três melhores alunos do Ensino Secundário do Agrupamento de Escolas da Chamusca.
+Serão reconhecidos com bolsa de mérito, os três melhores alunos do Ensino Secundário do Agrupamento de Escolas [nome].
 
 ###### Artigo 14.º — Objetivos
 
 A criação das bolsas de mérito no ensino secundário tem como objetivos gerais:
 
-a) Premiar o desempenho dos Estudantes do Município que frequentam o Agrupamento de Escolas da Chamusca;
+a) Premiar o desempenho dos Estudantes do Município que frequentam o Agrupamento de Escolas [nome];
 
 b) Valorizar os estudantes que, através do seu investimento pessoal, direta ou indiretamente contribuam para a promoção e enriquecimento do Concelho.
 
 ###### Artigo 15.º — Montante e Periodicidade
 
-1 - Serão atribuídas três bolsas de mérito aos alunos com as melhores médias referentes aos três anos do Ensino Secundário do Agrupamento de Escolas da Chamusca que prossigam os estudos para o Ensino Superior Público.
+1 - Serão atribuídas três bolsas de mérito aos alunos com as melhores médias referentes aos três anos do Ensino Secundário do Agrupamento de Escolas [nome] que prossigam os estudos para o Ensino Superior Público.
 
 2 - A bolsa de mérito é fixada em 100 % do valor da propina do Ensino Superior.
 

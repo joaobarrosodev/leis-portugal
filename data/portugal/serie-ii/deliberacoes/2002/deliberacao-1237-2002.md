@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 1237/2002
 
-Deliberação n.º 1237/2002. - 1 - Ao abrigo e nos termos do artigo 8.º, n.º 2, da Lei Orgânica do Laboratório Nacional de Engenharia Civil, aprovada pelo [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro, dos artigos 35.º, n.º 1, e 36.º do Código do Procedimento Administrativo, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do artigo 29.º, n.º 1, ex vi do artigo 52.º, do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se no presidente do LNEC, engenheiro José Manuel Rosado Catarino, e nos vice-presidentes do LNEC, engenheiros Carlos Alberto Matias Ramos, João Manuel Gonçalves Duarte Cunha e Carlos Alberto de Brito Pina, a competência para, dentro dos limites da competência da direcção:
+Deliberação n.º 1237/2002. - 1 - Ao abrigo e nos termos do artigo 8.º, n.º 2, da Lei Orgânica do Laboratório Nacional de Engenharia Civil, aprovada pelo [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro, dos artigos 35.º, n.º 1, e 36.º do Código do Procedimento Administrativo, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do artigo 29.º, n.º 1, ex vi do artigo 52.º, do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se no presidente do LNEC, engenheiro [nome], e nos vice-presidentes do LNEC, engenheiros [nome], [nome], a competência para, dentro dos limites da competência da direcção:
 
 1.1 - Autorizar transferências de verbas do orçamento anual subordinadas à mesma classificação orgânica;
 

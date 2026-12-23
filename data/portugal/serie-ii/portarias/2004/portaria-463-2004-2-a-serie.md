@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 463/2004 (2.ª série)
 
-Portaria n.º 463/2004 (2.ª série). - Considerando que o bacharel Alfredo Inácio Machado Ribeiro Realista exerceu funções dirigentes de 2 de Agosto de 1999 até 26 de Novembro de 2002, inicialmente como chefe de divisão de Prevenção e Inspecção Tributária IV e, à data da cessação como chefe de divisão de Inspecção IV, da então 1.ª Direcção de Finanças de Lisboa;
+Portaria n.º 463/2004 (2.ª série). - Considerando que o bacharel [nome] exerceu funções dirigentes de 2 de Agosto de 1999 até 26 de Novembro de 2002, inicialmente como chefe de divisão de Prevenção e Inspecção Tributária IV e, à data da cessação como chefe de divisão de Inspecção IV, da então 1.ª Direcção de Finanças de Lisboa;
 
 Considerando que este funcionário, inspector tributário principal do grupo de pessoal de administração tributária do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos necessários para o acesso à categoria de inspector tributário assessor e requereu a criação do respectivo lugar;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,9 +302,9 @@ São criados parques de estacionamento de duração limitada, devidamente sinali
 
 Largo de Catarina Eufémia;
 
-Topo este do Jardim Rosário Costa;
+Topo este do Jardim [nome];
 
-Topo oeste do Jardim Rosário Costa.
+Topo oeste do Jardim [nome].
 
 ## TÍTULO V — Penalidades
 

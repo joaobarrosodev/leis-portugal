@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,6 +302,6 @@ Primeira data - 23 de Junho;
 
 Segunda data - 29 de Setembro.
 
-5 - Local de inscrição e de prestação de provas - Travessa da Saúde, 2, A, 1449-022 Lisboa, telefone: 213033400; Fax: 213021880.
+5 - Local de inscrição e de prestação de provas - Travessa [morada], A, [morada] Lisboa, telefone: [número]; Fax: [número].
 
 10 de Maio de 2006. - Pela Direcção, (Assinatura ilegível.)

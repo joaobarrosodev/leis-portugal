@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 10/2006. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 23 de Novembro de 2005:
 
-Mónica Pazos Rafael, enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia - autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos artigos 1.º e 2.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 23 de Agosto, no período compreendido entre 4 de Outubro de 2005 e 10 de Julho de 2007.
+[nome], enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia - autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos artigos 1.º e 2.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 23 de Agosto, no período compreendido entre 4 de Outubro de 2005 e 10 de Julho de 2007.
 
 7 de Dezembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

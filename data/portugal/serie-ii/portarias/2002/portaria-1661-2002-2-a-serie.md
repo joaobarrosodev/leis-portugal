@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,22 +84,22 @@ validation:
 
 # Portaria n.º 1661/2002 (2.ª série)
 
-Portaria n.º 1661/2002 (2.ª série). - O tenente-coronel ADMAER 014587 E, Fernando Ferreira dos Reis, tem chefiado a Divisão de Assuntos Sociais, da Direcção-Geral de Pessoal e Recrutamento Militar, do Ministério da Defesa Nacional, desde Junho de 1999, de forma digna, competente e dedicada.
+Portaria n.º 1661/2002 (2.ª série). - O tenente-coronel ADMAER [número] E, [nome], tem chefiado a Divisão de Assuntos Sociais, da Direcção-Geral de Pessoal e Recrutamento Militar, do Ministério da Defesa Nacional, desde Junho de 1999, de forma digna, competente e dedicada.
 
 Além das responsabilidades inerentes à função que exerce, participou activamente na elaboração de vários estudos e trabalhos, designadamente no âmbito da assistência na doença, regimes de segurança social e apoio social dos militares, droga e alcoolismo, em que demonstrou grande clarividência e vastos conhecimentos técnicos.
 
 Tem integrado, também, diversos grupos de trabalho, comissões e conselhos, quer a nível interno quer em instituições externas, onde tem conseguido uma prestação de grande qualidade, representando com brilho e elevando o nome da organização a que pertence.
 
-No desempenho de funções, o tenente-coronel Fernando Reis tem-se revelado um profundo estudioso, muito esforçado e exigente para consigo próprio, dinâmico e voluntarioso.
+No desempenho de funções, o tenente-coronel [nome] tem-se revelado um profundo estudioso, muito esforçado e exigente para consigo próprio, dinâmico e voluntarioso.
 
 Colaborou, igualmente, com grande empenho e entusiasmo em matérias desinseridas da sua área funcional, como sejam as relativas aos antigos combatentes, deficientes militares, saúde militar e incentivos à prestação do serviço militar em regime de voluntariado e de contrato, demonstrando possuir um número variado de interesses e ser intelectualmente curioso.
 
 Oficial que, aliada à sua grande capacidade profissional, sentido de missão e constante disponibilidade para o serviço, mesmo com prejuízo do descanso, é dotado de elevada craveira intelectual, culto, disciplinado, correcto e leal. Assim como defende as suas ideias com a maior determinação, também aceita as orientações superiores contrárias às suas convicções, cumprindo-as com lealdade.
 
-Face ao que antecede, aos resultados obtidos e pelas excelentes qualidades profissionais e pessoais evidenciadas, amplamente reconhecidas por superiores, pares e colaboradores, louvo o tenente-coronel Fernando Ferreira dos Reis, considerando os serviços que vem prestando como extraordinários, relevantes e muito distintos.
+Face ao que antecede, aos resultados obtidos e pelas excelentes qualidades profissionais e pessoais evidenciadas, amplamente reconhecidas por superiores, pares e colaboradores, louvo o tenente-coronel [nome], considerando os serviços que vem prestando como extraordinários, relevantes e muito distintos.
 
 Assim:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel ADMAER 014587 E, Fernando Ferreira dos Reis.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel ADMAER [número] E, [nome].
 
 28 de Outubro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

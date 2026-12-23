@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,7 +446,7 @@ d) Sempre que exista a suspeita de raiva em animais agressores ou agredidos, o a
 
 5 - Sempre que possível a Câmara Municipal promove ações de sensibilização junto da comunidade relativamente aos benefícios da esterilização de animais não destinados à criação.
 
-###### Artigo 27.º — Programas CED
+###### Artigo 27.º — [nome]
 
 1 - A Câmara Municipal, sob parecer do MVM, como forma de gestão da população de gatos errantes, e nos casos em que tal se justifique, pode autorizar a manutenção, em locais especialmente destinados para o efeito, de colónias de gatos no âmbito de programas de captura, esterilização e devolução (CED) ao local de origem.
 
@@ -488,7 +490,7 @@ e) Que os gatos capturados são esterilizados e marcados com um pequeno corte na
 
 ###### Artigo 28.º — Responsabilidade do Município
 
-Sem prejuízo do disposto no regime da Responsabilidade Civil Extracontratual do Estado e Pessoas Coletivas de Direito Público, o Município não se responsabiliza por doenças contraídas, mortes ou acidentes ocorridos durante o transporte e a estadia dos animais no CROAC, nomeadamente durante o período legal determinado para a restituição dos animais aos legítimos detentores ou titulares, durante os períodos de sequestro e recolha compulsiva de animais ou no âmbito de Programas CED.
+Sem prejuízo do disposto no regime da Responsabilidade Civil Extracontratual do Estado e Pessoas Coletivas de Direito Público, o Município não se responsabiliza por doenças contraídas, mortes ou acidentes ocorridos durante o transporte e a estadia dos animais no CROAC, nomeadamente durante o período legal determinado para a restituição dos animais aos legítimos detentores ou titulares, durante os períodos de sequestro e recolha compulsiva de animais ou no âmbito de [nome].
 
 ###### Artigo 29.º — Impedimentos
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 1529/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram no QP do quadro técnico de manutenção das transmissões e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (17579385) Pedro João Pereira Duarte - RT - 16,20.
+ASP OF AL GRAD ([número]) [nome] - RT - 16,20.
 
-ASP OF AL GRAD (14217487) António do Amaral Coelho - CTP/RMS - 14,26.
+ASP OF AL GRAD ([número]) [nome] - CTP/RMS - 14,26.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

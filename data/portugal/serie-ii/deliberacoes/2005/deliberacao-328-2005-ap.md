@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 328/2005 - AP. - Declaração de utilidade pública. - Torna-se público, nos termos do artigo 17.º, n.º 2, do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, que, sob proposta da Câmara Municipal de Alter do Chão, tomada em reunião de 15 de Setembro de 2004, no âmbito da execução do Plano de Pormenor de Expansão da Zona Industrial Ligeira da Tapada do Lago, em Alter do Chão, pela deliberação da Assembleia Municipal de Alter do Chão datada de 23 de Dezembro de 2004, em cumprimento do disposto no artigo 14.º, n.º 2, do Código das Expropriações, foi declarada a utilidade pública da seguinte parcela de terreno:
 
-a) Artigo 227.º da secção Q da freguesia de Alter do Chão, com a área total a expropriar de 26 500 m2, da propriedade de Maria José Monteverde Coelho de Villas Boas Cary.
+a) Artigo 227.º da secção Q da freguesia de Alter do Chão, com a área total a expropriar de [número] m2, da propriedade de [nome].
 
 Ainda nos mesmos termos, foi declarada a utilidade pública da expropriação do direito ao arrendamento a favor da sociedade por quotas CARDAVIS - Sociedade Agro-Pecuária e Silvícola, Lda.
 

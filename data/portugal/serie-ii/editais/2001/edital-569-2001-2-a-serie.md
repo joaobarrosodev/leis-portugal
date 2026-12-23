@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,12 +158,12 @@ d) Entrevista, caso o júri o julgue necessário.
 
 10 - Composição do júri:
 
-Presidente - Prof. Doutor Rui Filipe Guimarães de Araújo Magalhães, professor associado da Universidade de Aveiro.
+Presidente - Prof. [nome], professor associado da Universidade de Aveiro.
 
 Vogais efectivos:
 
-Mestre José Filipe Nunes Pereira Saraiva, professor-adjunto da Escola Superior de Educação da Guarda.
+Mestre [nome], professor-adjunto da Escola Superior de Educação da Guarda.
 
-Mestra Zaida Maria Lopes Pinto Ferreira, professora-adjunta da Escola Superior de Turismo e Telecomunicações de Seia.
+[nome], professora-adjunta da Escola Superior de Turismo e Telecomunicações de Seia.
 
 7 de Agosto de 2001. - O Presidente, em exercício, António José Amarelo Fernandes.

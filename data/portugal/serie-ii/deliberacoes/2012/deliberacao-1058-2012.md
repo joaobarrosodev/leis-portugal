@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1058/2012
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 22 de setembro de 2011, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea d), do n.º 1 e do n.º 2, do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, deliberou, por unanimidade, delegar, no Senhor 2.º Vice-Presidente do Conselho Geral, Dr. António Albergaria Samara e nos Senhores Vogais do Conselho Geral, Dr. A. Pires de Almeida e Dr. Pedro Tenreiro Biscaia, as competências previstas no [Regulamento n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/204-2006-2755189), de 30 de outubro de 2006 - Regulamento Geral das Especialidades, designadamente, para em regime de transitoriedade e até à instalação do Colégio das Especialidades, as competências previstas nos artigos 4.º e 14.º do referido Regulamento.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 22 de setembro de 2011, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea d), do n.º 1 e do n.º 2, do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, deliberou, por unanimidade, delegar, no Senhor 2.º Vice-Presidente do Conselho Geral, Dr. António Albergaria Samara e nos Senhores Vogais do Conselho Geral, Dr. [nome] e Dr. [nome], as competências previstas no [Regulamento n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/204-2006-2755189), de 30 de outubro de 2006 - Regulamento Geral das Especialidades, designadamente, para em regime de transitoriedade e até à instalação do Colégio das Especialidades, as competências previstas nos artigos 4.º e 14.º do referido Regulamento.
 
 24 de julho de 2012. - O Presidente do Conselho Geral, António Marinho e Pinto.
 

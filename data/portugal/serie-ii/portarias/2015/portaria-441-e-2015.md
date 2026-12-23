@@ -4,8 +4,8 @@ id: pt:dre:67471045:por
 title: Portaria n.º 441-E/2015
 short_title: null
 summary: Autoriza a CP-Comboios de Portugal, E. P. E., a proceder à repartição de encargos relativos ao contrato de prestação
-  de serviços de "Manutenção e Reparação relativo às Carruagens Inox Climatizadas", a celebrar com a EMEF-Empresa de Manutenção
-  de Equipamento Ferroviário, S. A.
+  de serviços de "Manutenção e Reparação relativo às [nome]", a celebrar com a EMEF-Empresa de Manutenção de Equipamento Ferroviário,
+  S. A.
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,19 +103,19 @@ validation:
 
 # Portaria n.º 441-E/2015
 
-Considerando que a CP-Comboios de Portugal, E. P. E., pretende adjudicar a prestação de serviços de Manutenção e Reparação relativo às Carruagens Inox Climatizadas à sua associada, cujo capital social é por si integralmente detido, EMEF-Empresa de Manutenção de Equipamento Ferroviário, S. A.
+Considerando que a CP-Comboios de Portugal, E. P. E., pretende adjudicar a prestação de serviços de Manutenção e Reparação relativo às [nome] à sua associada, cujo capital social é por si integralmente detido, EMEF-Empresa de Manutenção de Equipamento Ferroviário, S. A.
 
 Considerando que a partir de 1 de janeiro de 2015 a CP, nos termos do n.º 5 do artigo 2.º da Lei de Enquadramento Orçamental aprovada pela [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, (LEO), assumiu a natureza de entidade pública reclassificada.
 
 Considerando que de acordo com o estabelecido no artigo 45.º da LEO os compromissos que deem origem a encargos plurianuais apenas podem ser assumidos mediante prévia autorização, a conceder por portaria dos membros do Governo da área das Finanças e da tutela sectorial.
 
-Considerando que os referidos serviços de manutenção e reparação das Carruagens Inox Climatizadas decorrem durante 10 anos, torna-se, assim, necessário proceder à repartição plurianual dos encargos financeiros resultantes do contrato a celebrar nos anos económicos de 2016 a 2026.
+Considerando que os referidos serviços de manutenção e reparação das [nome] decorrem durante 10 anos, torna-se, assim, necessário proceder à repartição plurianual dos encargos financeiros resultantes do contrato a celebrar nos anos económicos de 2016 a 2026.
 
 Considerando que a CP está integrada no perímetro do Orçamento de Estado e como tal impossibilitada de recorrer a financiamentos bancários, pelo que a cobertura das despesas de investimento previstas neste contrato será assegurada pelo acionista Estado pela atribuição de dotações de capital ou empréstimos.
 
 Nestes termos, e em conformidade com o disposto nos termos na alínea a) do n.º 2 e do n.º 5 do artigo 2.º da LEO, e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e da delegação de competências constante dos Despachos n.º 9459/2013, e n.º 12100/2013, manda o Governo, o seguinte:
 
-1 - Fica a CP-Comboios de Portugal, E. P. E., autorizada a proceder à repartição de encargos relativos ao contrato de prestação de serviços de "Manutenção e Reparação relativo às Carruagens Inox Climatizadas", a celebrar com a EMEF-Empresa de Manutenção de Equipamento Ferroviário, S. A., no montante máximo de 32.753.003 (euro), ao qual acresce IVA à taxa legal em vigor.
+1 - Fica a CP-Comboios de Portugal, E. P. E., autorizada a proceder à repartição de encargos relativos ao contrato de prestação de serviços de "Manutenção e Reparação relativo às [nome]", a celebrar com a EMEF-Empresa de Manutenção de Equipamento Ferroviário, S. A., no montante máximo de 32.753.003 (euro), ao qual acresce IVA à taxa legal em vigor.
 
 2 - Os encargos orçamentais decorrentes do contrato acima referido são repartidos da seguinte forma:
 

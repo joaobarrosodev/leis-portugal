@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ Nos termos do n.º 3 do artigo 54.º do [Decreto-Lei n.º 20/2006](https://diari
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/02/035000000/0695606956.pdf)
 
-12 de Fevereiro de 2009. - O Presidente da Comissão Executiva Instaladora, António Manuel Santos d' Almeida Magalhães.
+12 de Fevereiro de 2009. - O Presidente da Comissão Executiva Instaladora, [nome] d' [nome].

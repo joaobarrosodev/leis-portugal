@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 298/2022
 
-Para os devidos efeitos se torna público que por ter saído com incorreção o [Aviso n.º 16429/2021](https://diariodarepublica.pt/dr/detalhe/aviso/16429-2021-170413141), publicado no Diário da República, 2.ª série, n.º 168, de 30 de agosto de 2021, parte H, retifica-se que onde se lê «Guilherme Filipe Sequeira Mourinho» deve ler-se «Guilherme Filipe Guerreiro Mourinho».
+Para os devidos efeitos se torna público que por ter saído com incorreção o [Aviso n.º 16429/2021](https://diariodarepublica.pt/dr/detalhe/aviso/16429-2021-170413141), publicado no Diário da República, 2.ª série, n.º 168, de 30 de agosto de 2021, parte H, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 18 de março de 2022. - A Presidente da Câmara, Rosa Cristina Gonçalves da Palma.
 

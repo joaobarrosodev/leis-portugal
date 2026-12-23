@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ Ao abrigo das disposições conjugadas da alínea b) do n.º 2 do artigo 77.º d
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/08/163000000/0006000252.pdf)
 
-10 de agosto de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+10 de agosto de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 314499822

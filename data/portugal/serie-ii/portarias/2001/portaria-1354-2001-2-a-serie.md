@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -132,23 +134,23 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Armando Alves de Oliveira;
+[nome];
 
-José Joaquim Viegas Pacheco;
+[nome];
 
 Representantes dos agricultores:
 
-Francisco Manuel Rodrigues Gonçalves;
+[nome];
 
-João Marreiros Ramos;
+[nome];
 
-Autarca de freguesia - Flávio de Jesus Figueiras;
+Autarca de freguesia - [nome];
 
-Representante da Autoridade Florestal Nacional - Carla Alexandra Rei Carvalheiro Jacinto;
+Representante da Autoridade Florestal Nacional - [nome];
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade - Carlos Alexandre de Brito Vitorino Braga;
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - [nome];
 
-Representante das associações de defesa do ambiente - Udo Schwarzer.
+Representante das associações de defesa do ambiente - [nome].
 
 > Alterado pelo/a [Portaria n.º 1064/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1064-2009-3227989), publicado em 2009-10-23.
 

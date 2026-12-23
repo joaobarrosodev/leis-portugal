@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ validation:
 
 # Declaração n.º 193/2012
 
-Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13.07 e o Regulamento das nomeações de Juízes de Paz (Diário da República, 2.ª série, de 14.07.2006) o Conselho de Acompanhamento dos Julgados de Paz, por Deliberação de 18 de setembro de 2012, deferiu o respetivo requerimento da Sr.ª Juíza de Paz Dr.ª Maria da Conceição Nunes Seixas e nomeou-a para um triénio, como Juíza de Paz, a iniciar após o termo do anterior triénio.
+Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13.07 e o Regulamento das nomeações de Juízes de Paz (Diário da República, 2.ª série, de 14.07.2006) o Conselho de Acompanhamento dos Julgados de Paz, por Deliberação de 18 de setembro de 2012, deferiu o respetivo requerimento da Sr.ª [nome].ª [nome] e nomeou-a para um triénio, como Juíza de Paz, a iniciar após o termo do anterior triénio.
 
 Sem necessidade de nova posse, visto que continua no mesmo Julgado de Paz do Agrupamento sediado em Santa Marta de Penaguião.
 
-24 de setembro de 2012. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+24 de setembro de 2012. - O Presidente, [nome], juiz conselheiro.
 
 206409566

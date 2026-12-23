@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2362444:por
 title: Portaria n.º 92/2013
 short_title: null
-summary: Passagem à reserva do MAJ TMAEQ 062173-A Orlando Borges
+summary: Passagem à reserva do MAJ TMAEQ [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TMAEQ
 
-MAJ TMAEQ SUPRAe 062173-A Orlando Jorge Borges - DMSA
+MAJ TMAEQ SUPRAe [número] [nome] - DMSA
 
 Conta esta situação desde 19 de março de 2010.
 
 Que fique nulo e sem efeito a Portaria n.º 266/2011, publicado no Diário da República, 2.ª série, n.º 22, de 1 de fevereiro de 2011.
 
-20 de dezembro de 2012. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+20 de dezembro de 2012. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 206743026

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 637/2012
 
-Obra síntese que encerra o percurso moderno de Cassiano Branco, o edifício do Coliseu do Porto denuncia o interesse do arquiteto pelo movimento e ideia cinematográfica de espaço, na forma como cumpre um programa festivo e no modo como encaixa este novo equipamento na rua e na cidade, adquirindo este, desde logo, o estatuto de referência urbana.
+Obra síntese que encerra o percurso moderno de [nome], o edifício do Coliseu do Porto denuncia o interesse do arquiteto pelo movimento e ideia cinematográfica de espaço, na forma como cumpre um programa festivo e no modo como encaixa este novo equipamento na rua e na cidade, adquirindo este, desde logo, o estatuto de referência urbana.
 
-Inaugurado em 1941, decorre de um complexo processo de discursos formais iniciados em 1937 com as propostas apresentadas por José Porto, Jan Wills e a reprovada proposta de Júlio José de Brito. Em 1939 Cassiano Branco é convidado a resolver o projeto e reutilizando a caixa muraria já construída que delimita a sala de espetáculos, palco e corredores, reorganiza a articulação vertical do edifício, da mesma forma que investe na sucessão dos espaços de entrada, elementos bem patentes na valorização do alçado do Coliseu.
+Inaugurado em 1941, decorre de um complexo processo de discursos formais iniciados em 1937 com as propostas apresentadas por [nome], Jan Wills e a reprovada proposta de [nome]. Em 1939 [nome] é convidado a resolver o projeto e reutilizando a caixa muraria já construída que delimita a sala de espetáculos, palco e corredores, reorganiza a articulação vertical do edifício, da mesma forma que investe na sucessão dos espaços de entrada, elementos bem patentes na valorização do alçado do Coliseu.
 
 Visando a expressão permanente de um espetáculo de formas arquitetónicas, o arquiteto articula um desenho assimétrico da fachada, que joga com a torre sobrepujada e a pala sobre a entrada. Interiormente, a sala de espetáculos, desenhada em forma de ferradura, reforça a ideia conceptual de dinâmica espacial patente na conceção do edifício.
 

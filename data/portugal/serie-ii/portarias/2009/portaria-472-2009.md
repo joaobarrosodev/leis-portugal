@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes oficiais da classe de Técnicos de Superiores Navais:
 
-913889 STEN TSN Luís Miguel Nunes da Glória Manuel
+[número] [nome]
 
-804396 STEN TSN GRAD 2TEN Gil Salvador Peso
+[número] [nome] 2TEN [nome]
 
-905789 STEN TSN João Miguel Louro Marques
+[número] [nome]
 
-9100401 STEN TSN GRAD 2TEN Mara Lisa Miranda Saramago
+[número] [nome] 2TEN [nome]
 
-9102400 STEN TSN GRAD 2TEN João Carlos Monteiro Gomes Nobre Rodrigues
+[número] [nome] 2TEN [nome]
 
-9101505 STEN TSN Sara Sofia Matias Reino
+[número] [nome]
 
-9102405 STEN TSN Luís Alexandre do Carmo Cabrita Branco (todos no quadro).
+[número] [nome] (todos no quadro).
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Setembro de 2008, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 9100604 segundo-tenente da classe de Técnicos Superiores Navais Rui Pedro Gonçalves de Deus.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número] segundo-tenente da classe de Técnicos Superiores Navais [nome].
 
 23 de Março de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

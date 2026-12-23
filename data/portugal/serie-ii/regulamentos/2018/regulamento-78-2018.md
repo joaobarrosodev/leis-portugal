@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -8257,7 +8259,7 @@ b) No momento do deferimento do pedido, quando devidas pelo deferimento de pedid
 
 2 - O pagamento das taxas que sejam objeto de autoliquidação deve ser efetuado em momento prévio ao início dos trabalhos, da utilização ou à realização das demais operações urbanísticas, sob pena de, consoante os casos, serem desencadeados os procedimentos de tutela da legalidade urbanística previstos na lei e no presente Código ou os meios de cobrança coerciva previstos no Código do Procedimento e Processo Tributário.
 
-3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN PT50 0035 0075 00008004930 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
+3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN [número] à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
 4 - Em alternativa ao pagamento a que se alude no número anterior o interessado pode provar que se encontra garantido o pagamento da quantia mediante prestação por montante indeterminado ou pelo montante previsto no presente Código, mediante a junção através do sistema informático de documento comprovativo da caução prestada conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 

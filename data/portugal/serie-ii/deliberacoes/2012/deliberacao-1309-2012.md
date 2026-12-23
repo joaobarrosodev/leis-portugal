@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1584054:por
 title: Deliberação n.º 1309/2012
 short_title: null
-summary: Deliberação do conselho diretivo que autoriza a licença sem remuneração ao Dr. José Henrique Coimbra Soares
+summary: Deliberação do conselho diretivo que autoriza a licença sem remuneração ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1309/2012
 
-Por deliberação de 5 de janeiro de 2012, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a licença sem remuneração ao Dr. José Henrique Coimbra Soares, a exercer funções no Agrupamento de Centros de Saúde de Entre Douro e Vouga II - Aveiro Norte, com efeitos a 1 de abril de 2012.
+Por deliberação de 5 de janeiro de 2012, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a licença sem remuneração ao Dr. [nome], a exercer funções no Agrupamento de Centros de Saúde de Entre Douro e Vouga II - Aveiro Norte, com efeitos a 1 de abril de 2012.
 
 14 de setembro de 2012. - O Vogal do Conselho Diretivo, Ponciano Manuel Castanheira de Oliveira.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2535366:por
 title: Deliberação n.º 1408/2007
 short_title: null
-summary: Transferência da técnica de 2.ª classe Carla Sofia Caniça Matos Fernandes, da carreira técnica de diagnóstico e terapêutica,
-  área de saúde ambiental
+summary: Transferência da técnica de 2.ª classe [nome], da carreira técnica de diagnóstico e terapêutica, área de saúde ambiental
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1408/2007
 
-Por deliberação de 31 de Maio de 2007 do conselho directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a afectação/transferência da técnica de 2.ª classe Carla Sofia Caniça Matos Fernandes, da carreira técnica de diagnóstico e terapêutica, área de saúde ambiental, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Sub-Região de Saúde de Lisboa, Centro de Saúde de São João, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora.
+Por deliberação de 31 de Maio de 2007 do conselho directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a afectação/transferência da técnica de 2.ª classe [nome], da carreira técnica de diagnóstico e terapêutica, área de saúde ambiental, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Sub-Região de Saúde de Lisboa, Centro de Saúde de São João, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora.
 
 14 de Junho de 2007. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

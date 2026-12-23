@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 781/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Rui Alberto de Nóbrega Gonçalves exerceu o cargo de director de serviços de Finanças Locais, da Direcção Regional de Finanças da Região Autónoma da Madeira, de 5 de Maio de 1995 a 5 de Maio de 2001, data em que cessou o exercício das respectivas funções dirigentes;
+Considerando que o licenciado [nome] exerceu o cargo de director de serviços de Finanças Locais, da Direcção Regional de Finanças da Região Autónoma da Madeira, de 5 de Maio de 1995 a 5 de Maio de 2001, data em que cessou o exercício das respectivas funções dirigentes;
 
 Considerando que este funcionário, técnico economista de 1.ª classe do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos necessários para acesso à categoria de técnico economista assessor da carreira técnica economista:
 

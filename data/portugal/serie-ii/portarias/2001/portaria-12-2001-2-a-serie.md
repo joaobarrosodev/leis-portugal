@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,20 +84,20 @@ validation:
 
 # Portaria n.º 12/2001 (2.ª série)
 
-Portaria n.º 12/2001 (2.ª série). - Louvo o coronel de engenharia (NIM 01570963) António Manuel Rosas Leitão pela forma muito esclarecida e competente como durante mais de cinco anos desempenhou funções como assessor no Instituto da Defesa Nacional (IDN).
+Portaria n.º 12/2001 (2.ª série). - Louvo o coronel de engenharia (NIM [número]) [nome] pela forma muito esclarecida e competente como durante mais de cinco anos desempenhou funções como assessor no Instituto da Defesa Nacional (IDN).
 
 Oficial de grande inteligência e invulgar cultura, a sua acção no IDN foi também pautada por inexcedíveis dedicação e entusiasmo, a par com uma muita saudável atitude de permanente insatisfação, exigência para consigo próprio e generoso voluntarismo, características essas que soube sempre transmitir a todos que com ele trabalharam.
 
-Ao longo destes últimos cinco anos, o coronel Rosas Leitão participou com assinalável grau de responsabilidade em múltiplas actividades do IDN, a todas se devotando de forma dinâmica e eficaz. Merecem destaque particular os seus envolvimentos no planeamento, organização e conduta de seminários e mesas redondas sobre temáticas fundamentais para a defesa nacional, de que são exemplo as relativas ao estudo e ao debate do alargamento da Aliança Atlântica, do relacionamento euro-africano e do futuro das indústrias de defesa portuguesas e também a sua participação na dinamização das acções de grande relevância e alcance ligadas aos cursos de formação para a cidadania.
+Ao longo destes últimos cinco anos, o coronel [nome] participou com assinalável grau de responsabilidade em múltiplas actividades do IDN, a todas se devotando de forma dinâmica e eficaz. Merecem destaque particular os seus envolvimentos no planeamento, organização e conduta de seminários e mesas redondas sobre temáticas fundamentais para a defesa nacional, de que são exemplo as relativas ao estudo e ao debate do alargamento da Aliança Atlântica, do relacionamento euro-africano e do futuro das indústrias de defesa portuguesas e também a sua participação na dinamização das acções de grande relevância e alcance ligadas aos cursos de formação para a cidadania.
 
-Espírito atento e observador, sempre construtivamente motivado pelo propósito de se transceder fazendo mais e melhor, e por isso mesmo permanentemente disponível para encarar novos desafios, o coronel Rosas Leitão confirmou grande integridade de carácter, lealdade, generosidade, modéstia e apurado sentido da ética, do dever e das relações humanas, constituindo-se também sob essa prespectiva como um elemento precioso e respeitado nos contactos diversificados e delicados a que a missão do IDN obriga.
+Espírito atento e observador, sempre construtivamente motivado pelo propósito de se transceder fazendo mais e melhor, e por isso mesmo permanentemente disponível para encarar novos desafios, o coronel [nome] confirmou grande integridade de carácter, lealdade, generosidade, modéstia e apurado sentido da ética, do dever e das relações humanas, constituindo-se também sob essa prespectiva como um elemento precioso e respeitado nos contactos diversificados e delicados a que a missão do IDN obriga.
 
 Marcante foi igualmente a sua constante preocupação com a dignificação do Instituto da Defesa Nacional, em inteira concordância aliás com o seu excepcional sentido cívico e com a forma elevada e intensa como vive a sua condição de militar.
 
-Na importante missão de serviço público que agora terminou, o coronel Rosas Leitão prestou serviços que é de justiça qualificar como extraordinários, relevantes e distintos e dos quais resultou lustre e honra para o Instituto da Defesa Nacional.
+Na importante missão de serviço público que agora terminou, o coronel [nome] prestou serviços que é de justiça qualificar como extraordinários, relevantes e distintos e dos quais resultou lustre e honra para o Instituto da Defesa Nacional.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos dos artigos 25.º, alínea b), e 31.º do Decreto-Lei n.º 566/71, condecorar com a medalha de prata de serviços distintos o coronel de engenharia (NIM 01570963) António Manuel Rosas Leitão.
+Manda o Ministro da Defesa Nacional, nos termos dos artigos 25.º, alínea b), e 31.º do Decreto-Lei n.º 566/71, condecorar com a medalha de prata de serviços distintos o coronel de engenharia (NIM [número]) [nome].
 
 21 de Dezembro de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

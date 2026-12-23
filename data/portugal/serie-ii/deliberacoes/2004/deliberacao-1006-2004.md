@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1006/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 15 de Julho de 2004:
 
-Maria da Graça Raposeiro Morais, José António da Mota Gomes, Anabela da Silva Ferreira Hipólito da Silva e Maria Zulmira Martins Ribeiro Fraga, técnicos superiores principais, escalão 2, índice 560, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 1, índice 610, considerando-se exonerados do anterior lugar a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], técnicos superiores principais, escalão 2, índice 560, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 1, índice 610, considerando-se exonerados do anterior lugar a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2004. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

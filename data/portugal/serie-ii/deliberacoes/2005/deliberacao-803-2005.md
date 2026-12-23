@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 803/2005. - A firma Baxter Médico-Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Dobutamina Baxter 1 mg/ml, solução para perfusão, solução para perfusão 1 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º 4822482;
+[nome] 1 mg/ml, solução para perfusão, solução para perfusão 1 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º [número];
 
-Dobutamina Baxter 2 mg/ml Solução para Perfusão, solução para perfusão 2 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º 4822581;
+[nome] 2 mg/ml Solução para Perfusão, solução para perfusão 2 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º [número];
 
-Dobutamina Baxter 4 mg/ml Solução para Perfusão, solução para perfusão 4 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º 4822680;
+[nome] 4 mg/ml Solução para Perfusão, solução para perfusão 4 mg/ml, concedida em 17 de Outubro de 2003, consubstanciada na autorização com o registo n.º 4822680;
 
 requereu ao INFARMED a revogação dos mesmos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Suporte ao Utilizador, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Alexandre José de Oliveira Murgeiro, para exercer, em regime de substituição, o cargo de Diretor da Unidade de Suporte ao Utilizador.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor da Unidade de Suporte ao Utilizador.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,54 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Alexandre José de Oliveira Murgeiro nasceu a 13 de fevereiro de 1966.
-
-É licenciado em Informática de Gestão no Instituto Superior de Línguas e Administração - ISLA em Lisboa, de 1986 a 1991.
-
-Nomeado Coordenador da Área de Suporte ao Utilizador, no Instituto de Informática, Ministério da Trabalho Solidariedade e Segurança Social em 1 julho de 2016 e em funções até presente data.
-
-Responsável pelo suporte técnico aos utilizadores do MTSSS a nível nacional e aos seus equipamentos em uso, sendo igualmente responsável pela equipa de Service Desk IT e Aplicacional do II, IP.
-
-Responsável pela desenvolvimento e implementação do projeto de Gestão de Identidades e Acessos internos à rede de dados, em utilização nos Organismos do MTSSS.
-
-Nomeado Coordenador do Núcleo Gestão de Clientes e Relações Internacionais, no Instituto de Gestão Financeira e Equipamentos da Justiça, de 8 janeiro de 2013 a 30 junho de 2016.
-
-Responsável pelo Sistema de Help Desk, utilizado por todos os Organismos do Ministério, bem como pelas Entidades Judiciarias, nas suas áreas de apoio e atendimento aos mais de 50.000 utilizadores.
-
-Responsável pela implementação e gestão da medida “O Meu Tribunal”, inserida no Plano Justiça + Próxima.
-
-Colaborou, no âmbito da União Europeia, no quadro das atribuições da DGJUST, em articulação com outros organismos do MJ (CSM-RJECC, DGPJ, DGAJ e IRN).
-
-Colaborou em projetos QREN, iniciados por o ITIJ e IGFIJ entre os anos de 2007 e 2010 e encerrados no IGFEJ.
-
-Nomeado Diretor do Departamento de Fornecimento de Serviços, cargo de direção intermédia de 1.º Grau, no Instituto das Tecnologias de Informação na Justiça de 1 de novembro de 2010 a 29 de novembro de 2012.
-
-Desenvolveu atividade profissional no âmbito da Gestão de Serviços, promovendo e gerindo um Catálogo de Serviços e definição de SLA’s, orientado às necessidades dos Organismos/Entidades internas ao Ministério da Justiça e Entidades da Estrutura Judiciária.
-
-Participou como elemento de apoio à Direção do ITIJ e IGFEJ, nos processos eleitorais (PR 23.01.2011; AR 5.06.2011; ALRAM 9.10.2011, AUTQ 20.09.2013).
-
-Recebeu louvor, assinado por Secretário de Estado da Justiça e da Modernização Judiciária, pelo desempenho e elevada competência do ITIJ no suporte às operações eleitorais.
-
-Exerceu funções de Especialista de Informática no Grau 3 Nível 2, de 1 maio a 31 de outubro de 2010, na Divisão de Informática da Direção de Serviços de Estatística da Justiça e Informática.
-
-Desenvolveu atividade profissional no âmbito do Gabinete do Secretário de Estado da Justiça e da Modernização Judiciária, colaborando na criação da publicação do “Guia da e-Justiça” e “Guia Rápido da e-Justiça” e no evento Portugal Tecnológico 2010.
-
-Nomeado Chefe de Equipa Multidisciplinar para a Gestão de Serviços na Unidade de Tecnologias de Informação de Segurança, de 1 de outubro de 2009 a 31 de março de 2010.
-
-Nomeado Chefe de Equipa Multidisciplinar, para o desenvolvimento das aplicações associadas à Rede Nacional de Segurança Interna (EMDA/RNSI), de 1 de julho de 2007 a 30 de setembro de 2009.
-
-Desenvolveu atividade profissional no âmbito do CI-RNSI, desde a sua criação em março de 2006, definindo e concebendo soluções de infraestruturas tecnológicas e sistemas de informação adequadas às necessidades transversais do Ministério da Administração Interna.
-
-Participou na conceção e implementação do atual Data-Center da RNSI, bem como na definição e implementação dos atuais Sistemas de Informação disponibilizados e em funcionamento na RNSI, tais como: Elearning; SCot; 112L; Base de Dados de Violência Doméstica; Guia de Registo Único; Sistema de Queixa Eletrónica.
-
-Nomeado chefe de divisão de Informática em 8 de outubro de 1999, tendo-se mantido nessas funções até 25 setembro de 2007.
-
-Recebeu louvor individual pelo seu desempenho como chefe de divisão de Informática da SGMAI, em 29 de julho de 2005.
-
-Desenvolveu atividade profissional ao nível da engenharia e infraestruturas tecnológicas, assessorando a direção do organismo a definir e conceber soluções de sistemas de informação adequadas às necessidades da Secretaria-Geral do Ministério da Administração Interna.
-
-Nomeado especialista de informática de grau 3, nível 2, em 9 de abril de 2005.
-
-Ingresso na Administração Pública, na carreira de técnico superior de informática de 2.ª classe estagiário, do quadro da Secretaria-Geral do Ministério da Administração Interna em 06 de outubro de 1995.
+[…]
 
 320066359

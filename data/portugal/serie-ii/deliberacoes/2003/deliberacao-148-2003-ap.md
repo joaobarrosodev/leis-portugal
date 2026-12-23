@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 148/2003 - AP. - Por deliberação do conselho de administração do Hospital de Cândido de Figueiredo de 23 de Dezembro de 2002:
 
-Fernando José de Matos Marques, assistente hospitalar de cirurgia geral deste Hospital - autorizado a praticar o regime de trabalho de quarenta e duas horas semanais em dedicação exclusiva, previsto no n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, alterado pelo [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, a partir de 1 de Janeiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de cirurgia geral deste Hospital - autorizado a praticar o regime de trabalho de quarenta e duas horas semanais em dedicação exclusiva, previsto no n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, alterado pelo [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, a partir de 1 de Janeiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Dezembro de 2002. - O Presidente do Conselho de Administração, Carlos Fernando Ermida Rebelo.

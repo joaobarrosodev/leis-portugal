@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967256:por
 title: Portaria n.º 892/2013
 short_title: null
-summary: Concede a medalha de filantropia e dedicação, grau prata, ao patrão de embarcação salva-vidas José Lúcio Correia
-  Pacheco
+summary: Concede a medalha de filantropia e dedicação, grau prata, ao patrão de embarcação salva-vidas [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau prata, ao 11506983 Patrão de embarcação salva-vidas José Lúcio Correia Pacheco, pelas notáveis qualidades profissionais, morais e humanas bem como a disponibilidade para ocorrer a situações de socorro, muitas vezes com elevado espírito de coragem e abnegação, que lhe permitiram granjear o respeito, a estima e a amizade de toda a sua tripulação e o reconhecimento dos seus chefes, pelo importantes serviços prestados ao ISN durante 29 anos e oito meses, o qual contribuiu de forma significativa para a eficiência, dignidade, prestigio e cumprimento do ilustre Instituto de Socorros a Náufragos, da Direção-Geral da Autoridade Marítima, da Autoridade Marítima Nacional e consequentemente da Marinha.
+É concedida a medalha de filantropia e dedicação, grau prata, ao [número] Patrão de embarcação salva-vidas [nome], pelas notáveis qualidades profissionais, morais e humanas bem como a disponibilidade para ocorrer a situações de socorro, muitas vezes com elevado espírito de coragem e abnegação, que lhe permitiram granjear o respeito, a estima e a amizade de toda a sua tripulação e o reconhecimento dos seus chefes, pelo importantes serviços prestados ao ISN durante 29 anos e oito meses, o qual contribuiu de forma significativa para a eficiência, dignidade, prestigio e cumprimento do ilustre Instituto de Socorros a Náufragos, da Direção-Geral da Autoridade Marítima, da Autoridade Marítima Nacional e consequentemente da Marinha.
 
 29-11-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

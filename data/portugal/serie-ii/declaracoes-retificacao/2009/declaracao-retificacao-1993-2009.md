@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1993/2009
 
 Por ter saído com inexactidão o aviso n.º 13504/2009 referente ao concurso externo de ingresso para ocupação de um posto de trabalho na categoria de Fiscal Municipal, publicado no Diário da República, 2.ª série, n.º 146, de 30 de Julho de 2009, respectivamente, no que respeita à composição do Júri do Concurso, torna-se público que, o Júri passa a ter a seguinte composição:
 
-Presidente: Dr.ª Elisabete Cotrim Gonçalves da Silva, Chefe de Divisão Administrativa, Financeira e de Recursos Humanos.
+Presidente: Dr.ª [nome], Chefe de Divisão Administrativa, Financeira e de Recursos Humanos.
 
 Vogais efectivos:
 
-Fernanda Maria Antunes Caldeira Ideias, Técnica Superior;
+[nome], Técnica Superior;
 
-Dr.ª Carla Marisa da Costa Pires de Moura, Técnica Superior.
+Dr.ª [nome], Técnica Superior.
 
 Vogais suplentes:
 
-Eng.º João Pedro Frias Freitas, Chefe de Divisão de Urbanismo, Obras Municipais e Ambiente
+Eng.º [nome], Chefe de Divisão de Urbanismo, Obras Municipais e Ambiente
 
-Dr.ª Vera Lúcia da Silva Alves, Técnica Superior
+Dr.ª [nome], Técnica Superior
 
 30 de Julho de 2009. - O Presidente da Câmara, Luís Ribeiro Pereira.
 

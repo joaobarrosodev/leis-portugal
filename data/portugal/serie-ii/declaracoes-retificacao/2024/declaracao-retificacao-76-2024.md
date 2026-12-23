@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Onde se lê:
 
 deve ler-se:
 
-«Designação no cargo de diretora do Centro de Emprego e Formação Profissional de Coimbra da mestre Sónia Alexandra Domingos Pinto.»
+«Designação no cargo de diretora do Centro de Emprego e Formação Profissional de Coimbra da mestre [nome].»
 
 29 de janeiro de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

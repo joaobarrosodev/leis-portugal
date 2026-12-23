@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 35.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e tendo em conta o disposto no n.º 5 do artigo 5.º do [Decreto-Lei n.º 146/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2007-520990), de 27 de Abril, o Conselho Directivo deliberou o seguinte:
 
-1 - Delegar no Director Delegado da Delegação do Norte e Douro do Instituto Portuário e dos Transportes Marítimos, I. P., Eng.º Joaquim Pereira Gonçalves da Silva, a competência para a prática dos seguintes actos, no âmbito das atribuições daquela Delegação:
+1 - Delegar no Director Delegado da Delegação do Norte e Douro do Instituto Portuário e dos Transportes Marítimos, I. P., Eng.º [nome], a competência para a prática dos seguintes actos, no âmbito das atribuições daquela Delegação:
 
 a) Autorizar despesas com locação e aquisição de bens e serviços até ao limite de (euro) 25 000, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -121,7 +123,7 @@ f) Autorizar o abono do vencimento de exercício perdido por motivo de doença, 
 
 g) Praticar os demais actos de gestão corrente, nos domínios patrimonial, financeiro e de pessoal, necessários ao bom funcionamento dos serviços.
 
-2 - Delegar no Director Delegado da Delegação do Sul do Instituto Portuário e dos Transportes Marítimos, I. P., Dr. Joaquim José Brandão Pires, a competência para a prática dos seguintes actos, no âmbito das atribuições daquela Delegação:
+2 - Delegar no Director Delegado da Delegação do Sul do Instituto Portuário e dos Transportes Marítimos, I. P., Dr. [nome], a competência para a prática dos seguintes actos, no âmbito das atribuições daquela Delegação:
 
 a) Autorizar despesas com locação e aquisição de bens e serviços até ao limite de (euro) 25 000, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

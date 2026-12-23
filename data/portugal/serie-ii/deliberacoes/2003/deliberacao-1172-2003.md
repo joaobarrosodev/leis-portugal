@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1172/2003. - Por deliberação do conselho de administração de 17 de Junho de 2003:
 
-Sónia Marlene Messias Ramires, auxiliar de acção médica do quadro de pessoal deste Hospital - exonerada, a seu pedido, com efeitos a 13 de Maio de 2003.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - exonerada, a seu pedido, com efeitos a 13 de Maio de 2003.
 
 21 de Julho de 2003. - A Administradora Executiva, Izabel Pinto Monteiro.

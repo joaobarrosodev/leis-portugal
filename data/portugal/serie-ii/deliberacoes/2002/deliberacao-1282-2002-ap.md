@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1282/2002 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 22 de Abril de 2002, proferida por competência própria:
 
-Maria Augusta Duarte Carvalho, auxiliar de acção médica principal, escalão 2, índice 182, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de assistente administrativa, escalão 1, índice 192, do NSR, da carreira administrativa do mesmo quadro de pessoal, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos a partir de 1 de Maio de 2002.
+[nome], auxiliar de acção médica principal, escalão 2, índice 182, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reclassificada na categoria de assistente administrativa, escalão 1, índice 192, do NSR, da carreira administrativa do mesmo quadro de pessoal, nos termos do disposto no artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com produção de efeitos a partir de 1 de Maio de 2002.
 
 26 de Abril de 2002. - O Administrador-Delegado, Leonel Rodrigues.

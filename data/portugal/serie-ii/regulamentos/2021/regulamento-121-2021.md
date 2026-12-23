@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-1 - O presente Regulamento estabelece as regras de funcionamento, utilização, ocupação, exploração e gestão dos Mercados de Carcavelos e de Parede, sitos, respetivamente no Passeio Padre Aleixo Cordeiro, 2775-603 Carcavelos e na Rua José Relvas, n.º 84, 2775-222 Parede.
+1 - O presente Regulamento estabelece as regras de funcionamento, utilização, ocupação, exploração e gestão dos Mercados de Carcavelos e de Parede, sitos, respetivamente no Passeio [nome], 2775-603 Carcavelos e na Rua [morada], [morada] Parede.
 
 2 - Os Mercados de Carcavelos e de Parede estão organizados em:
 
@@ -517,7 +519,7 @@ n) Fruta Seca, Nozes e Sementes
 
 o) Algas e Cogumelos
 
-p) Chá e Café
+p) [nome]
 
 q) Temperos, Condimentos e Especiarias
 

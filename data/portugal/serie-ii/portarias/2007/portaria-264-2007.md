@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043900:por
 title: Portaria n.º 264/2007
 short_title: null
-summary: Passagem à situação de reserva do CAP TPAA 031169-D, Carlos Fernandes Marques
+summary: Passagem à situação de reserva do CAP TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais TPAA:
 
-CAP TPAA Q-e 031169-D, Carlos Fernandes Marques, DP.
+CAP TPAA Q-e [número], [nome], DP.
 
 Conta esta situação desde 1 de Dezembro de 2006.
 
-4 de Dezembro de 2006. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+4 de Dezembro de 2006. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director, [nome], MGEN/PILAV.

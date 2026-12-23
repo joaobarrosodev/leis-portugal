@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 470/2003 (2.ª série)
 
-Portaria n.º 470/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, nos termos do disposto na alínea f) do artigo 238.º do Código de Justiça Militar, do cargo de juiz vogal do 2.º Tribunal Militar Territorial do Porto, o COR ADMIL NIM 09622873, José Luís Neves de Almeida, com efeitos desde 31 de Março de 2003, data desde quando desempenhará, como titular, o cargo de defensor oficioso do mesmo Tribunal.
+Portaria n.º 470/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, nos termos do disposto na alínea f) do artigo 238.º do Código de Justiça Militar, do cargo de juiz vogal do 2.º Tribunal Militar Territorial do Porto, o COR ADMIL NIM [número], [nome], com efeitos desde 31 de Março de 2003, data desde quando desempenhará, como titular, o cargo de defensor oficioso do mesmo Tribunal.
 
 26 de Março de 2003. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

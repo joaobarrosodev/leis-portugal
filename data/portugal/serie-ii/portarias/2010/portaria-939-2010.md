@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,31 +91,31 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente do Serviço de administração militar e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-ASPIRANTE12684804, Paulo Jorge Pires Fernandes - 14,98
+ASPIRANTE12684804, [nome] - 14,98
 
-ASPIRANTE04047605, Fredy Luís Monteiro Henriques - 14,74
+ASPIRANTE04047605, [nome] - 14,74
 
-ASPIRANTE16650303, Luís Filipe Silva Antunes - 14,41
+ASPIRANTE16650303, [nome] - 14,41
 
-ASPIRANTE14190205, Ana Isabel Andrade Costa - 14,34
+ASPIRANTE14190205, [nome] - 14,34
 
-ASPIRANTE19512405, Alexandre Cabrito Trindade - 13,98
+ASPIRANTE19512405, [nome] - 13,98
 
-ASPIRANTE03848605, Carla Sofia Henriques Gonçalves - 13,93
+ASPIRANTE03848605, [nome] - 13,93
 
-ASPIRANTE15274504, Ricardo Manuel Rosa Godinho - 13,67
+ASPIRANTE15274504, [nome] - 13,67
 
-ASPIRANTE08914704, Miguel Carlos do Vale Santos - 13,59
+ASPIRANTE08914704, [nome] - 13,59
 
-ASPIRANTE16209904, Ismael Filipe Gonçalves dos Santos - 13,34
+ASPIRANTE16209904, [nome] - 13,34
 
-ASPIRANTE18755305, Catarina Gonçalves Cabral - 13,22
+ASPIRANTE18755305, [nome] - 13,22
 
-ASPIRANTE17485304, Hugo Jorge Amaral Monteiro - 13,20
+ASPIRANTE17485304, [nome] - 13,20
 
-ASPIRANTE11177405, João Francisco Mesquita Folgado Vicente Lopes - 13,18
+ASPIRANTE11177405, [nome] - 13,18
 
-ASPIRANTE09092305, André Filipe Pereira Marques - 13,08
+ASPIRANTE09092305, [nome] - 13,08
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

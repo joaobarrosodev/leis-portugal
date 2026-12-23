@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 240/2003 (2.ª série)
 
-Edital n.º 240/2003 (2.ª série). - José Eduardo Lopes Nunes, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público que, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho:
+Edital n.º 240/2003 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público que, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho:
 
 1 - Se encontra aberto concurso documental, pelo prazo de 30 dias seguidos a partir da data de publicação do presente aviso no Diário da República, para efeitos de recrutamento de um professor-adjunto para a Escola Superior de Gestão do Instituto Politécnico do Cávado e do Ave na área científica de Contabilidade, com a referência ESG/2003-01(C).
 
@@ -142,12 +144,12 @@ b) Entrevista profissional de selecção (opcional).
 
 12 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor António Pires Caiado.
+Presidente - Prof. [nome].
 
 Vogais efectivos:
 
-Prof.ª Doutora Lúcia Maria Portela de Lima Rodrigues.
+Prof.ª [nome].
 
-Mestre Maria José da Silva Fernandes.
+Mestre [nome].
 
 17 de Fevereiro de 2003. - O Presidente, José Eduardo Lopes Nunes.

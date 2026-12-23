@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1907/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 30 de Junho de 2004:
 
-Timóteo António Monteiro Lima, enfermeiro graduado do quadro do Hospital de D. Estefânia - retirado o regime de horário acrescido, ao abrigo do disposto no n.º 6 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 12 de Setembro de 2004.
+[nome], enfermeiro graduado do quadro do Hospital de D. Estefânia - retirado o regime de horário acrescido, ao abrigo do disposto no n.º 6 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 12 de Setembro de 2004.
 
 3 de Setembro de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

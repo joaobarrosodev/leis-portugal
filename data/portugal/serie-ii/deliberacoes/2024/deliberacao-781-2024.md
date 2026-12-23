@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409447:por
 title: Deliberação n.º 781/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Francisco Resende de Almeida e Vasconcelos Póvoas no cargo de chefe de Divisão
-  de Licenciamento, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de Divisão de Licenciamento, da Comissão de Coordenação
+  e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Francisco Resende de Almeida e Vasconcelos Póvoas, no cargo de Chefe de Divisão de Licenciamento.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Licenciamento.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -129,56 +131,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Francisco Resende de Almeida e Vasconcelos Póvoas;
-
-Data de Nascimento: [data].
-
-2 - Habilitações literárias:
-
-1999 - Licenciatura em Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, com a informação final de Bom, com a classificação final de 14 valores; Prémio Vicente Seabra para o melhor aluno da licenciatura em Engenharia Química;
-
-2008 - Diploma de Curso de Estudos Avançados em Gestão Pública - Curso Infanta D. Isabel, do Instituto Nacional de Administração, com a classificação final de 16 valores.
-
-3 - Experiência profissional:
-
-Agosto de 1993 a agosto de 1996 - responsável pelo laboratório da empresa PROBAR (Cernache);
-
-Agosto de 1997 a setembro de 1999 - DEQ da Faculdade de Ciências da UC - monitor de várias disciplinas de índole laboratorial;
-
-Outubro de 1999 a dezembro de 1999 - DEQ da Faculdade de Ciências da UC - assistente estagiário das disciplinas de Dinâmica de Fluidos e práticas laboratoriais de Tecnologia de Sólidos;
-
-Março de 1999 a dezembro 2007 - DRACentro e CCDRC - várias prestações de serviços técnicos na área de resíduos Industriais, ruído, emissões gasosas e qualidade do ar;
-
-Setembro de 2008 a dezembro de 2009 - ANPC - Comando Distrital de Operações de Socorro de Coimbra - técnico superior, em regime de Contrato de Trabalho em Funções Públicas - apreciação de projetos de Segurança contra Riscos de Incêndio;
-
-Janeiro de 2010 a 30 de novembro de 2006 - CCDRC/DAA - técnico superior, em regime de Contrato de Trabalho em Funções Públicas - análise de relatórios de autocontrolo de efluentes gasosos e de planos de gestão de solventes, de dimensionamento de chaminés.
-
-Principais atividades científicas e técnicas:
-
-Conceção e desenvolvimento da base de dados de carregamento, análise e tratamento estatístico dos relatórios de autocontrolo de emissões gasosas e planos de gestão de solventes e dimensionamento de chaminés;
-
-Tratamento estatístico e elaboração de relatórios (em coautoria) de dados da Qualidade do Ar - Relatórios anuais de tratamento estatístico dos anos 2002 a 2005;
-
-Elaboração dos Inventários Regionais de Emissões Atmosféricas da Região Centro (em coautoria) - relatórios anuais de tratamento estatístico dos anos 2004 a 2015;
-
-Elaboração dos relatórios de produção de resíduos industriais na Região Centro - anos 1999 a 2001;
-
-Elaboração das Diretrizes de Apresentação de Planos de Gestão de Solventes para a área da CCDRC;
-
-Organização de workshop sobre emissões gasosas e planos de gestão de solventes para os operadores das instalações (2010 e 2011);
-
-Participação nas reuniões da Relacre (grupo de efluentes gasosos e ar ambiente);
-
-Participação no Grupo de Trabalho das Contraordenações da CCDRC (despachos 11/2012 e 5/2013, do Presidente da CCDRC), desde 2 de janeiro de 2013 a 4 de dezembro de 2015;
-
-Coordenação do Grupo de Trabalho de Análise e Discussão do [Decreto-Lei n.º 127/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), de 30 de agosto (despacho 1/2013 da DSA), de 21 de outubro de 2013 a 29 de novembro de 2013;
-
-Participação na elaboração do Plano de Melhoria da Qualidade do Ar da Região Centro, em 2010;
-
-Participação no Grupo de Trabalho das Emissões Gasosos coordenado pela APA, I. P.;
-
-Dezembro de 2016, até 31.12.2023, Chefe de Divisão de Licenciamento e Promoção Ambiental da CCDRC, destacando-se a seguinte atividade: Definição de procedimentos internos de tramitação e de análise técnica inerentes ao licenciamento de Operações de Tratamento de Resíduos, de pedreiras e de unidades pecuárias, enquadrados na legislação vigente.
+[…]
 
 317752741

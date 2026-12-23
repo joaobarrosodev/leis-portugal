@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,22 +90,22 @@ Nomeados adjuntos do director clínico, os médicos do quadro de pessoal do Hosp
 
 Área médica e de diagnóstico:
 
-António Simões Torres - chefe de serviço de pneumologia.
+[nome] - chefe de serviço de pneumologia.
 
 Área cirúrgica:
 
-João Manuel Martins de Figueiredo Leitão - chefe de serviço de cirurgia geral.
+[nome] - chefe de serviço de cirurgia geral.
 
 Área das urgências e emergências:
 
-António Monteiro - assistente graduado de medicina interna.
+[nome] - assistente graduado de medicina interna.
 
 Área da consulta externa:
 
-Carlos Jorge Costa Henriques - assistente graduado de ortopedia.
+[nome] - assistente graduado de ortopedia.
 
 Área do ensino e formação:
 
-Ilídio José Albuquerque Beirão - chefe de serviço de radiologia.
+[nome] - chefe de serviço de radiologia.
 
 25 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ validation:
 
 Para efeitos do disposto na alínea c) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sequência da adequação da estrutura orgânica dos serviços municipais às regras e critérios estabelecidos na [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, em conformidade com o estabelecido no [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, torna-se público, no uso da competência conferida pela alínea a) do n.º 2 do artigo 68.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, e ao abrigo do disposto na alínea c) do n.º 1 do artigo 25.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterado e republicado pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, adaptada à Administração Local pelo [Decreto-Lei n.º 104/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2006-345539), de 30 de agosto, a manutenção das comissões de serviço dos seguintes dirigentes:
 
-Elisabete Rodrigues Nunes - Chefe da Divisão Administrativa e Financeira;
+[nome] - Chefe da Divisão Administrativa e Financeira;
 
-José Carlos Varela - Chefe da Divisão de Ambiente e Urbanismo.
+[nome] - Chefe da Divisão de Ambiente e Urbanismo.
 
 Com efeitos à data de entrada em vigor do novo Regulamento Orgânico dos Serviços Municipais.
 

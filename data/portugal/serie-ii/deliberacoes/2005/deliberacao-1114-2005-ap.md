@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1114/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde do Castelo da Maia:
 
-Ana João Carneiro - início em 13 de Outubro de 2004.
+[nome] - início em 13 de Outubro de 2004.
 
-Sandra Conceição Silva Pais - início em 14 de Setembro de 2004.
+[nome] - início em 14 de Setembro de 2004.
 
 Centro de Saúde de Lousada:
 
-Maria Goreti Ferreira Martins - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
 Centro de Saúde da Maia e Águas Santas - Unidade da Maia:
 
-Ana Isabel Moura Pinto - início em 14 de Setembro de 2004.
+[nome] - início em 14 de Setembro de 2004.
 
-Anabela da Silva Gadelhe - início em 7 de Setembro de 2004.
+[nome] - início em 7 de Setembro de 2004.
 
-Patrícia Maria Páscoa Canhota - início em 21 de Setembro de 2000.
+[nome] - início em 21 de Setembro de 2000.
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e Recursos Humanos, Maria Leonor Eirado.

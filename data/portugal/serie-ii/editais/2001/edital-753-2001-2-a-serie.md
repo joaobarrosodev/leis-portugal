@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,15 +150,15 @@ g) Curriculum vitae detalhado, datado e assinado e, facultativamente, quaisquer 
 
 8 - As candidaturas serão apreciadas pelo júri, constituído por:
 
-Prof.ª Doutora Margarida Maria Telo da Gama, professora catedrática, presidente do Departamento de Física;
+Prof.ª [nome], professora catedrática, presidente do Departamento de Física;
 
-Prof. Doutor Eduardo Ducla Soares, professor catedrático do Departamento de Física;
+Prof. [nome], professor catedrático do Departamento de Física;
 
-Prof.ª Doutora Isabel Luísa Soares de Albergaria Ambar, professora associada do Departamento de Física;
+Prof.ª [nome], professora associada do Departamento de Física;
 
-Prof.ª Doutora Olinda Maria Quelhas Fernandes Conde, professora associada do Departamento de Física;
+Prof.ª [nome], professora associada do Departamento de Física;
 
-Prof. Doutor Pedro Michael Cavaleiro Miranda, professor auxiliar do Departamento de Física.
+Prof. [nome], professor auxiliar do Departamento de Física.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

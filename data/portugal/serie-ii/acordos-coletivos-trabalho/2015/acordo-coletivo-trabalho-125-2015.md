@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,9 +115,9 @@ Cláusula 1.ª
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º n.º 2 do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
-3 - A Junta de Freguesia de Azinheira dos Barros e São Mamede do Sadão, com sede na Rua João de Deus, N.º 1, 7570-003 Azinheira dos Barros, Contribuinte n.º 506870863, é, representada pelo Presidente da Junta de Freguesia Pedro Filipe Figueira Machado Ruas.
+3 - A Junta de Freguesia de Azinheira dos Barros e São Mamede do Sadão, com sede na Rua João de Deus, N.º 1, 7570-003 Azinheira dos Barros, Contribuinte n.º [número], é, representada pelo Presidente da Junta de Freguesia [nome].
 
-4 - O STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, Contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional Francisco José Santos Brás, Presidente do Sindicato e António Augusto Pires da Conceição, Tesoureiro do Sindicato, representados por Maria João Martinho Queirós Quaresma, Dirigente Nacional, e, José Paulo Caetano Gonçalves Dirigente Nacional.
+4 - O STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, Contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional [nome], Presidente do Sindicato e [nome], Tesoureiro do Sindicato, representados por [nome], Dirigente Nacional, e, [nome] Nacional.
 
 5 - Para efeitos da alínea g) do artigo 350.º do RCTFP serão abrangidos pelo presente ACEEP 5 (cinco) trabalhadores.
 
@@ -329,18 +331,18 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de Azinheira dos Barros e São Mamede do Sádão:
 
-Dr. Pedro Filipe Figueira Machado Ruas, na qualidade de Presidente da Junta de Freguesia.
+Dr. [nome], na qualidade de Presidente da Junta de Freguesia.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Sr.ª Maria João Martinho Queirós Quaresma, na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
+Sr.ª [nome], na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
 
-Sr. José Paulo Caetano Gonçalves, na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
+Sr. [nome], na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 128/2015, a fls. 51 do livro n.º 1.
 
-29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro, Sílvia Gonçalves.
+29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro, [nome].
 
 209076807

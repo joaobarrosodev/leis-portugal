@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 632/2018
 
-Isaltino Afonso Morais, Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
+[nome], Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 12, realizada em 30 de julho de 2018, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 11 de julho de 2018, o Regulamento Municipal de Atribuição de Bolsas de Estudos a Alunos do Ensino Superior Residentes no Concelho de Oeiras e que seguidamente se transcreve:
 

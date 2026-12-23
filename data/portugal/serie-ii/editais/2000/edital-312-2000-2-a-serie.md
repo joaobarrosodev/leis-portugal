@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,10 +166,10 @@ Presidente - Prof. Doutor João Pedro Barros, presidente do Instituto Politécni
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria José de Sá Correia, professora-coordenadora da Escola Superior de Educação de Viseu.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
-Prof.ª Doutora Ana Maria Roza d'Oliveira, professora-coordenadora da Escola Superior de Educação de Viseu.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
-Prof.ª Doutora Urbana Maria Santos Pereira Bendhia, do Departamento de Línguas e Culturas da Universidade de Aveiro.
+Prof.ª Doutora [nome], do Departamento de Línguas e Culturas da Universidade de Aveiro.
 
 19 de Abril de 2000. - Pelo Presidente, (Assinatura ilegível.)

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,27 +120,27 @@ Nos termos do n.º 3 do artigo 16.º e do artigo 18.º do [Decreto-Lei n.º 245/
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro da Economia, da Inovação e do Desenvolvimento, para integrarem o conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E. (AICEP, E. P. E.), as seguintes personalidades:
 
-a) Presidente - Dr. Basílio Adolfo de Mendonça Horta da Franca;
+a) Presidente - Dr. [nome];
 
 b) Vogais executivos:
 
-Dr.ª Maria Teresa Gonçalves Ribeiro.
+Dr.ª [nome].
 
-Engenheiro José Manuel Vital Morgado.
+Engenheiro [nome].
 
-Dr. Luís Miguel Brites Florindo.
+Dr. [nome].
 
-Prof. Doutor Eurico Jorge Nogueira Leite Brilhante Dias.
+Prof. [nome].
 
 c) Vogais não executivos:
 
-Prof. Doutor Daniel Bessa Fernandes Coelho.
+Prof. [nome].
 
-Dr. Manuel Fernando de Macedo Alves Monteiro.
+Dr. [nome].
 
-Dr. António José Tomás Gomes de Pinho.
+Dr. [nome].
 
-2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal não executivo do conselho de administração da AICEP, E. P. E., a embaixadora Maria Margarida de Araújo Figueiredo.
+2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal não executivo do conselho de administração da AICEP, E. P. E., a embaixadora [nome].
 
 3 - A presente resolução produz efeitos a 13 de Abril de 2010.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 26/2001 (2.ª série) - AP
 
-Declaração n.º 26/2001 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Almeirim, reunida em sessão ordinária no dia 20 de Abril de 2001, deliberou, por unanimidade, declaração de utilidade pública com carácter de urgência para efeito de expropriação de uma parcela de terreno, sita no quarteirão da Câmara, com 1056,113 m2, a confrontar a norte e sul com Câmara Municipal de Almeirim, nascente com Maria Luísa Santos Ferreira e poente com os próprios, que faz parte e a desanexar do prédio descrito na Conservatória do Registo Predial de Almeirim sob o n.º 640 da freguesia de Almeirim e inscrito na matriz sob o artigo 973.º da mesma freguesia, de que são comproprietários Ana Maria André da Costa das Neves, divorciada, José Joaquim André Costa das Neves, casado com Isabel Maria de Brito Lopes Costa das Neves em regime de comunhão geral de bens, e Gabriel Joaquim André Costa das Neves, solteiro, conforme inscrição G-3, e usufrutuária de metade Maria Gertrudes da Conceição André Costa das Neves, conforme inscrição F-2, para construção de um parque de estacionamento, devendo a obra estar concluída em 30 de Setembro de 2001, o que confere à Câmara Municipal de Almeirim a possibilidade de tomar posse administrativa a referida parcela de terreno.
+Declaração n.º 26/2001 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Almeirim, reunida em sessão ordinária no dia 20 de Abril de 2001, deliberou, por unanimidade, declaração de utilidade pública com carácter de urgência para efeito de expropriação de uma parcela de terreno, sita no quarteirão da Câmara, com 1056,113 m2, a confrontar a norte e sul com Câmara Municipal de Almeirim, nascente com [nome] e poente com os próprios, que faz parte e a desanexar do prédio descrito na Conservatória do Registo Predial de Almeirim sob o n.º [número] da freguesia de Almeirim e inscrito na matriz sob o artigo [número].º da mesma freguesia, de que são comproprietários [nome], divorciada, [nome], casado com [nome] em regime de comunhão geral de bens, e [nome], solteiro, conforme inscrição G-3, e usufrutuária de metade [nome], conforme inscrição F-2, para construção de um parque de estacionamento, devendo a obra estar concluída em 30 de Setembro de 2001, o que confere à Câmara Municipal de Almeirim a possibilidade de tomar posse administrativa a referida parcela de terreno.
 
 A urgência justifica-se pela necessidade de existir alternativa de estacionamento, tendo em conta que no início de Outubro se iniciam as obras (movimentação de terras e escavações) de construção do parque de estacionamento subterrâneo da Praça de Lourenço de Carvalho e pela breve entrada em funcionamento da nova valência do edifício da Câmara Municipal.
 

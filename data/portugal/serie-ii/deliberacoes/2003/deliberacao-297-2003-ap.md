@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Deliberação n.º 297/2003 - AP
 
-Deliberação n.º 297/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Janeiro de 2003, foram nomeados definitivamente, por urgente conveniência de serviço, com efeitos a partir de 15 de Janeiro de 2003, precedendo concurso, na categoria de assistente administrativo principal do quadro de pessoal do Hospital de Sousa Martins, na Guarda, nos termos dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro:
+Deliberação n.º 297/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Janeiro de 2003, foram nomeados definitivamente, por urgente conveniência de serviço, com efeitos a partir de 15 de Janeiro de 2003, precedendo concurso, na categoria de assistente administrativo principal do quadro de pessoal do Hospital de Sousa [nome], na Guarda, nos termos dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro:
 
-Dulce Helena Martins da Fonseca Monteiro - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Maria Nélia Andrade Carrajola Aragonês - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Ana de Jesus Anjos Gonçalves Matias - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Maria do Rosário Silva Oliveira Lopes - escalão 5, índice 260.
+[nome] - escalão 5, índice 260.
 
-Maria Dulce Sequeira Terras - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Maria José Dourado Rosa Matos Cruz - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Maria Celeste Batista Andrade Ferreira - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Luísa Maria Teles Filipe - escalão 2, índice 225.
+[nome] - escalão 2, índice 225.
 
-Alcino António Monteiro Cardoso - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Elisabete Maria Mendonça Nunes - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Maria de Fátima Costa Rodrigues - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
 Os candidatos considerar-se-ão exonerados da anterior categoria à data da produção dos efeitos da presente nomeação.
 

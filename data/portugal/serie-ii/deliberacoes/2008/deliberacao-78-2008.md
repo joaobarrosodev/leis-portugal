@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2267096:por
 title: Deliberação n.º 78/2008
 short_title: null
-summary: Exoneração do Dr. Marco Filipe Medeiros
+summary: Exoneração do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 78/2008
 
-Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E de 10 de Outubro de 2007, foi autorizado a exoneração como assistente hospitalar de pedopsiquiatria do Dr.º Marco Filipe Lopes Almeida de Medeiros, com efeitos a 04 de Novembro de 2007.
+Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E de 10 de Outubro de 2007, foi autorizado a exoneração como assistente hospitalar de pedopsiquiatria do Dr.º [nome], com efeitos a 04 de Novembro de 2007.
 
 19 de Dezembro de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2346594:por
 title: Deliberação n.º 2427/2007
 short_title: null
-summary: Progressão a assistente graduado do Dr. Eduardo Gonçalves e da Dr.ª Helena Costa
+summary: Progressão a assistente graduado do Dr. [nome].ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 21.11.2007 do Conselho de administração deste Hospital:
 
-Dr. Eduardo Manuel Santos Gonçalves e Dr.ª Maria Helena Morujo Costa, Assistentes de Psiquiatria do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduado da carreira médica hospitalar, nos termos do n.º 4 do artigo 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do artigo 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 26.01.2006 e 29.03.2006, respectivamente, data a partir da qual completaram oito anos de antiguidade na categoria de Assistente. (Isento de fiscalização prévia do T. C.)
+Dr. [nome].ª [nome], Assistentes de Psiquiatria do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduado da carreira médica hospitalar, nos termos do n.º 4 do artigo 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do artigo 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 26.01.2006 e 29.03.2006, respectivamente, data a partir da qual completaram oito anos de antiguidade na categoria de Assistente. (Isento de fiscalização prévia do T. C.)
 
 22 de Novembro de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

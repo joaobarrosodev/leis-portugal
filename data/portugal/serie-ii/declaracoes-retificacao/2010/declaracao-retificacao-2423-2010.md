@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2423/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, o despacho n.º 17 116/2010, rectifica-se que, a p. 55 974, onde se lê «Lic. Cristina Isabel Fernandes Pereira Gameiro» deve ler-se «Licenciada Cristina Isabel Fernandes Pereira Guerreiro Gonçalves».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, o despacho n.º 17 116/2010, rectifica-se que, a p. 55 974, onde se lê «Lic. [nome]» deve ler-se «Licenciada [nome]».
 
 15 de Novembro de 2010. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,4 +99,4 @@ Deliberação n.º 720/2003. - Ao abrigo do n.º 5.1 da deliberação de delega�
 
 10.6 - Assinar os termos de homologação relativos aos cursos de educação e formação de adultos desenvolvidos no âmbito dos centros de formação profissional, desde que as respectivas acções cumpram os requisitos definidos no n.º 10.1 da presente subdelegação."
 
-31 de Março de 2003. - O Delegado-Regional, Octávio Félix de Oliveira.
+31 de Março de 2003. - O Delegado-Regional, [nome].

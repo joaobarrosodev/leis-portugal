@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração n.º 249/2001 (2.ª série). - Declara-se que, nos termos do n.º 1 do artigo 20.º dos Estatutos da Escola Superior de Dança, foi eleito o conselho directivo da Escola Superior de Dança de Lisboa, cujos resultados eleitorais foram homologados em 19 de Julho de 2001, a saber:
 
-Presidente - António Fonseca Caldeira Cabral, professor-coordenador.
+Presidente - [nome], professor-coordenador.
 
-Vice-presidente - Maria Manuela Piedade Valadas, professora-coordenadora.
+Vice-presidente - [nome], professora-coordenadora.
 
-Vice-presidente - Maria Graziela Lindley Cintra Gomes, professora-coordenadora.
+Vice-presidente - [nome], professora-coordenadora.
 
 (Não carece de fiscalização prévia.)
 

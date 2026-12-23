@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 98/2004
 
-Deliberação n.º 98/2004. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 23 de Agosto, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Hospital de Santa Maria delibera delegar no director clínico José Rodrigues Mendes do Vale, por delegação:
+Deliberação n.º 98/2004. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 23 de Agosto, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Hospital de Santa Maria delibera delegar no director clínico [nome], por delegação:
 
 1.1 - Praticar todos os actos subsequentes à abertura de concursos referentes à carreira de pessoal médico e técnico de diagnóstico e terapêutica, excepto a decisão dos recursos hierárquicos interpostos e a homologação das listas de classificação final;
 

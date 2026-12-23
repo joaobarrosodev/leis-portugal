@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 1 - Na Presidente do Conselho de Administração, Dra. Teresa Maria da Silva Sustelo, a coordenação genérica de todas as áreas.
 
-2 - No Diretor Clínico, Dr. Eduardo Gomes da Silva, as competências de Coordenação das Áreas Clínicas (Verticais e Transversais), do Centro de Investigação, do Centro de Ensino e do Gabinete de Coordenação e Colheita de Órgãos, bem como as competências relativas à promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria continua, e de coordenação e ligação aos órgãos de apoio técnico, tais como, Comissão Clínica, Comissão de Ética para a Saúde, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, Comissão de Controlo da Infeção Hospitalar, Comissão de Farmácia e Terapêutica, Comissão de Catástrofe e Emergência, Direção do Internato Médico, Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão de Coordenação Oncológica; incluindo, relativamente ao pessoal médico, a competência para:
+2 - No Diretor Clínico, Dr. [nome], as competências de Coordenação das Áreas Clínicas (Verticais e Transversais), do Centro de Investigação, do Centro de Ensino e do Gabinete de Coordenação e Colheita de Órgãos, bem como as competências relativas à promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria continua, e de coordenação e ligação aos órgãos de apoio técnico, tais como, Comissão Clínica, Comissão de Ética para a Saúde, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, Comissão de Controlo da Infeção Hospitalar, Comissão de Farmácia e Terapêutica, Comissão de Catástrofe e Emergência, Direção do Internato Médico, Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão de Coordenação Oncológica; incluindo, relativamente ao pessoal médico, a competência para:
 
 2.1 - Autorizar a mobilidade entre as várias Áreas;
 
@@ -122,7 +124,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 2.9 - Ordenar inquéritos e sindicâncias nas áreas e serviços sob a sua gestão.
 
-3 - Na Vogal Executiva, Dra. Ana Isabel Gonçalves, as competências de gestão corrente nas áreas de Gestão de Compras, Logística e Distribuição, da Gestão Hoteleira, da Gestão de Instalações e Equipamentos, da Farmácia, e da Auditoria Interna, incluindo a competência para:
+3 - Na Vogal Executiva, Dra. [nome], as competências de gestão corrente nas áreas de Gestão de Compras, Logística e Distribuição, da Gestão Hoteleira, da Gestão de Instalações e Equipamentos, da Farmácia, e da Auditoria Interna, incluindo a competência para:
 
 3.1 - Autorizar a abertura de procedimentos, a sua adjudicação e o pagamento de despesas até ao montante de trezentos mil euros, nas empreitadas de obras públicas e na locação e aquisição de bens e serviços;
 
@@ -148,9 +150,9 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 3.12 - Assinar a correspondência ou expediente necessário e autorizar publicações na imprensa diária e no Diário da República;
 
-3.13 - Substituir a Dr.ª Laura Silveira nas suas ausências e impedimentos.
+3.13 - Substituir a Dr.ª [nome] nas suas ausências e impedimentos.
 
-4 - Na Vogal Executiva, Dra. Rita Magalhães Collaço, as competências de gestão corrente das Áreas de Gestão de Recursos Humanos e Desenvolvimento Organizacional, de Gestão da Formação, da Comissão de Segurança, Higiene e Saúde no Trabalho, da Saúde Ocupacional, do Gabinete Jurídico e de Contencioso, do Expediente e Arquivo e ainda, em especial, relativamente aos recursos humanos, a competência para:
+4 - Na Vogal Executiva, Dra. [nome], as competências de gestão corrente das Áreas de Gestão de Recursos Humanos e Desenvolvimento Organizacional, de Gestão da Formação, da Comissão de Segurança, Higiene e Saúde no Trabalho, da Saúde Ocupacional, do Gabinete Jurídico e de Contencioso, do Expediente e Arquivo e ainda, em especial, relativamente aos recursos humanos, a competência para:
 
 4.1 - Outorgar, renovar e resolver contratos de pessoal, seja qual for a sua modalidade, com exceção do pessoal médico;
 
@@ -206,7 +208,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 4.23 - Autorizar e outorgar os instrumentos de mobilidade geral dos trabalhadores.
 
-5 - Na Vogal Executiva, Dra. Laura Silveira, as competências da gestão corrente nas Áreas de Gestão Financeira e Contabilidade; de Gestão de Doentes; de Gestão de Sistemas e Tecnologias de Informação; do Planeamento, Análise e Controlo de Gestão; da Comissão de Melhoria da Qualidade e Segurança do Doente e do Gabinete de Codificação, incluindo a competência para:
+5 - Na Vogal Executiva, Dra. [nome], as competências da gestão corrente nas Áreas de Gestão Financeira e Contabilidade; de Gestão de Doentes; de Gestão de Sistemas e Tecnologias de Informação; do Planeamento, Análise e Controlo de Gestão; da Comissão de Melhoria da Qualidade e Segurança do Doente e do Gabinete de Codificação, incluindo a competência para:
 
 5.1 - Autorizar a constituição de fundos permanentes das dotações do orçamento, com exceção das rubricas referentes a pessoal, até ao limite de um duodécimo;
 
@@ -244,9 +246,9 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 5.15.3 - Praticar os atos consequentes ao ato de autorização da escolha e do início do procedimento cujo valor não exceda o agora subdelegado;
 
-5.16 - Substituir a Dra. Ana Isabel Gonçalves nas suas ausências e impedimentos.
+5.16 - Substituir a Dra. [nome] nas suas ausências e impedimentos.
 
-6 - No Vogal Executivo, Dr. Manuel Brito, as competências de gestão corrente do Gabinete de Comunicação e Imagem, do Gabinete do Utente, da Área de Apoio Social, do Gabinete de Integração de Cuidados, Cooperação e Ensino, Unidade Hospitalar de Gestão de Inscritos para Cirurgia (UHGIC), de coordenação das atividades de apoio social, de voluntariado e no âmbito da assistência religiosa, bem como, as competências relativas à promoção da Gestão Clínica, designadamente, a ligação aos órgãos de apoio técnico, tais como, a Comissão Permanente de Apoio Técnico, a Comissão Consultiva de Apoio Técnico e a Comissão de Apoio à Criança e à Família, incluindo a competência para:
+6 - No Vogal Executivo, Dr. [nome], as competências de gestão corrente do Gabinete de Comunicação e Imagem, do Gabinete do Utente, da Área de Apoio Social, do Gabinete de Integração de Cuidados, Cooperação e Ensino, Unidade Hospitalar de Gestão de Inscritos para Cirurgia (UHGIC), de coordenação das atividades de apoio social, de voluntariado e no âmbito da assistência religiosa, bem como, as competências relativas à promoção da Gestão Clínica, designadamente, a ligação aos órgãos de apoio técnico, tais como, a Comissão Permanente de Apoio Técnico, a Comissão Consultiva de Apoio Técnico e a Comissão de Apoio à Criança e à Família, incluindo a competência para:
 
 6.1 - Autorizar, quer o gozo, quer a acumulação de férias e aprovar os respetivos planos anuais dos trabalhadores afetos às áreas e serviços sob a sua gestão;
 
@@ -262,7 +264,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 6.7 - Ordenar inquéritos e sindicâncias nas áreas e serviços sob a sua gestão.
 
-7 - Na Enfermeira Diretora, Ana Soares, as competências da gestão corrente no âmbito da enfermagem nas Áreas Clínicas (Verticais e Transversais), bem como, as competências relativas à promoção de boas práticas, protocolos e melhoria continua dos cuidados de enfermagem, e de coordenação e ligação aos órgãos de apoio técnico, tais como a Comissão Técnica de Enfermagem, a Comissão de Controlo da Infeção Hospitalar, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais incluídos nas áreas clínicas, a competência para:
+7 - Na Enfermeira Diretora, [nome], as competências da gestão corrente no âmbito da enfermagem nas Áreas Clínicas (Verticais e Transversais), bem como, as competências relativas à promoção de boas práticas, protocolos e melhoria continua dos cuidados de enfermagem, e de coordenação e ligação aos órgãos de apoio técnico, tais como a Comissão Técnica de Enfermagem, a Comissão de Controlo da Infeção Hospitalar, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais incluídos nas áreas clínicas, a competência para:
 
 7.1. Autorizar a mobilidade entre as várias Áreas;
 
@@ -278,9 +280,9 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 II - Ficam os membros do Conselho de Administração autorizados a subdelegar as competências acima delegadas no pessoal dirigente ou de chefia que deles depende.
 
-III - Sem prejuízo das competências agora subdelegadas, são ratificados todos os atos praticados entre o dia 1 de junho de 2010 e o dia 13 de outubro de 2010 pela Vogal Executiva Dra. Ana Isabel Gonçalves relativos à Área de Gestão Financeira e Contabilidade.
+III - Sem prejuízo das competências agora subdelegadas, são ratificados todos os atos praticados entre o dia 1 de junho de 2010 e o dia 13 de outubro de 2010 pela Vogal Executiva Dra. [nome] relativos à Área de Gestão Financeira e Contabilidade.
 
-IV - A presente deliberação produz efeitos desde 1 de junho de 2010, com exceção dos poderes conferidos à Vogal Executiva Dra. Rita Magalhães Colaço, os quais vigorarão a partir de 15 de agosto de 2010, ficando ratificados todos os atos que, entretanto, no âmbito dos poderes ora delegados, tenham sido praticados.
+IV - A presente deliberação produz efeitos desde 1 de junho de 2010, com exceção dos poderes conferidos à Vogal Executiva Dra. [nome], os quais vigorarão a partir de 15 de agosto de 2010, ficando ratificados todos os atos que, entretanto, no âmbito dos poderes ora delegados, tenham sido praticados.
 
 3 de fevereiro de 2012. - O Diretor da Área Estratégica de Recursos Humanos, António Romano Delgado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,68 +90,68 @@ validation:
 
 Deliberação n.º 432/2006. - Devidamente homologadas por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 23 de Fevereiro de 2006, tornam-se públicas as classificações finais do internato complementar de anestesiologia, o que lhes confere o grau de assistente na área profissional de anestesiologia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 21 de Fevereiro de 2006:
 
-Ana Margarida Lourenço Regêncio Macedo - 18,3 valores.
+[nome] - 18,3 valores.
 
-Cristina Sofia Brea da Silva Serra Pacheco - 18,9 valores.
+[nome] - 18,9 valores.
 
-Paula Nespereira Garcia - 18,8 valores.
+[nome] - 18,8 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 2 de Março de 2006, torna-se pública a classificação final do internato complementar de cardiologia, o que lhe confere o grau de assistente na área profissional de cardiologia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 23 de Fevereiro de 2006:
 
-Nuno Vasco Carvalho da Rocha Pacheco Mendes - 18,6 valores.
+[nome] - 18,6 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 23 de Fevereiro de 2006, torna-se pública a classificação final do internato complementar de cardiologia pediátrica, o que lhe confere o grau de assistente na área profissional de cardiologia pediátrica, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 6 de Fevereiro de 2006:
 
-António Manuel Guerra dos Santos Pires - 19,5 valores.
+[nome] - 19,5 valores.
 
 Devidamente homologadas por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 2 de Março de 2006, tornam-se públicas as classificações finais do internato complementar de cirurgia geral, o que lhes confere o grau de assistente na área profissional de cirurgia geral, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Artur José Matias Ribeiro - 17,8 valores.
+[nome] - 17,8 valores.
 
-João Alexandre de Sousa Marques Conceição - 18,9 valores.
+[nome] - 18,9 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 2 de Março de 2006, torna-se pública a classificação final do internato complementar de hematologia clínica, o que lhe confere o grau de assistente na área profissional de hematologia clínica, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Maria Júlia Vidan Estevez - 18,9 valores.
+[nome] - 18,9 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 23 de Fevereiro de 2006, torna-se pública a classificação final do internato complementar de ginecologia/obstetrícia, o que lhe confere o grau de assistente na área profissional de ginecologia/obstetrícia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 8 de Fevereiro de 2006:
 
-Carla Susana Tovim Rodrigues - 18,8 valores.
+[nome] - 18,8 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 2 de Março de 2006, tornam-se públicas as classificações finais do internato complementar de medicina interna, o que lhes confere o grau de assistente na área profissional de medicina interna, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Maria Alexandra da Silva Lopes - 19,6 valores.
+[nome] - 19,6 valores.
 
-Maria de Fátima de Almeida e Silva - 19,6 valores.
+[nome] - 19,6 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 16 de Março de 2006, torna-se pública a classificação final do internato complementar de oftalmologia, o que lhe confere o grau de assistente na área profissional de oftalmologia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 27 de Fevereiro de 2006:
 
-Rui Guilherme Pereira Leite Castela - 19,2 valores.
+[nome] - 19,2 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 23 de Fevereiro de 2006, torna-se pública a classificação final do internato complementar de ortopedia, o que lhe confere o grau de assistente na área profissional de ortopedia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 13 de Fevereiro de 2006:
 
-António Múrcia Asencio - 19,7 valores.
+[nome] - 19,7 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 16 de Março de 2006, tornam-se públicas as classificações finais do internato complementar de pediatria médica, o que lhes confere o grau de assistente na área profissional de pediatria médica, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Mónica Santos Brito Oliva - 19 valores.
+[nome] - 19 valores.
 
-Susana Alexandra Robalo Santos Almeida - 19,3 valores.
+[nome] - 19,3 valores.
 
-Teresa Margarida dos Reis e Silva - 19,2 valores.
+[nome] - 19,2 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 9 de Março de 2006, tornam-se públicas as classificações finais do internato complementar de pedopsiquiatria, o que lhes confere o grau de assistente na área profissional de pedopsiquiatria, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Ana Alexandra Dias Coelho Pais Cabral - 18,8 valores.
+[nome] - 18,8 valores.
 
-Maria da Graça de Almendra Valente Milheiro de Oliveira - 18,5 valores.
+[nome] - 18,5 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 2 de Março de 2006, torna-se pública a classificação final do internato complementar de pneumologia, o que lhe confere o grau de assistente na área profissional de pneumologia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 24 de Fevereiro de 2006:
 
-Nuno Miguel Antunes Granadeiro Cortesão - 19,5 valores.
+[nome] - 19,5 valores.
 
 Devidamente homologada por deliberação do conselho de administração do Centro Hospitalar de Coimbra de 23 de Fevereiro de 2006, torna-se pública a classificação final do internato complementar de radiologia, o que lhe confere o grau de assistente na área profissional de radiologia, nos termos do n.º 1 do artigo 77.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho (Regulamento dos Internatos Complementares), após as provas efectuadas nesta instituição em 21 de Fevereiro de 2006:
 
-Miguel Jorge Monteiro de Oliveira Lima - 18,8 valores.
+[nome] - 18,8 valores.
 
 22 de Março de 2006. - O Director do Serviço de Gestão de Recursos Humanos, José Miguel Botelho Perpétuo.

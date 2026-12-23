@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 129/2003 (2.ª série)
 
-Portaria n.º 129/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante o cadete da classe de técnicos navais em regime de contrato 9102102, José Francisco Calado Banha, que concluiu com aproveitamento a instrução militar, a contar de 13 de Dezembro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 129/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante o cadete da classe de técnicos navais em regime de contrato [número], [nome], que concluiu com aproveitamento a instrução militar, a contar de 13 de Dezembro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Este oficial, uma vez promovido e tal como vai ordenado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9101302, aspirante da classe de técnicos navais em regime de contrato João Carlos Galaio da Silva.
+Este oficial, uma vez promovido e tal como vai ordenado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos navais em regime de contrato [nome].
 
 15 de Janeiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

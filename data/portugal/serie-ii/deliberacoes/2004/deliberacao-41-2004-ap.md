@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 41/2004 - AP. - Por deliberação do conselho de administração de 15 de Outubro de 2003:
 
-António José Simões Alves - nomeado, provisoriamente, precedendo concurso, assistente do ramo de psicologia clínica do quadro de pessoal do Hospital de Magalhães Lemos com a remuneração mensal correspondente ao 1.º escalão, índice 120. Esta nomeação produz efeitos a 3 de Novembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, provisoriamente, precedendo concurso, assistente do ramo de psicologia clínica do quadro de pessoal do Hospital de Magalhães Lemos com a remuneração mensal correspondente ao 1.º escalão, índice 120. Esta nomeação produz efeitos a 3 de Novembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 24 de Novembro de 2003. - O Vogal Executivo, Nuno Valença Ferreira.

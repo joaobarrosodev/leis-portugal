@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1807/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 12 de Setembro de 2000, proferida por competência própria e por urgente conveniência de serviço:
 
-Patrícia da Conceição Nobre e Paula Manuela Martins Borbinha Monteiro - celebrado contrato de trabalho a termo certo nos termos do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), com as posteriores alterações, pelo período de seis meses, renováveis por idênticos períodos, até ao limite de dois anos, para o exercício de funções equiparadas a assistente administrativo, com efeitos a partir de 16 de Setembro de 2000. [Processo isento de visto do Tribunal de Contas, nos termos do disposto na alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
+[nome] - celebrado contrato de trabalho a termo certo nos termos do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), com as posteriores alterações, pelo período de seis meses, renováveis por idênticos períodos, até ao limite de dois anos, para o exercício de funções equiparadas a assistente administrativo, com efeitos a partir de 16 de Setembro de 2000. [Processo isento de visto do Tribunal de Contas, nos termos do disposto na alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
 
 22 de Setembro de 2000. - O Administrador, Leonel Rodrigues.

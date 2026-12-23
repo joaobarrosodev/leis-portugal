@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ O serviço de fiscalização a que se refere o n.º 2 do artigo anterior actua a
 
 1 - A constituição das equipas será feita mediante proposta do chefe de divisão da Administração Urbanística deste município, devidamente sancionada pelo presidente da Câmara Municipal e ou pelo vereador responsável pela área de intervenção municipal de gestão urbanística.
 
-2 - A área do concelho de Estremoz é dividida em três zonas, designadas da seguinte forma: zona A - Estremoz (Santa Maria e Santo André), zona B - Arcos, Veiros e Evoramonte e zona C - São Bento do Cortiço, São Bento do Ameixial, São Domingos de Ana Loura, Santa Vitória do Ameixial, São Lourenço, Santo Estêvão e São Bento de Ana Loura.
+2 - A área do concelho de Estremoz é dividida em três zonas, designadas da seguinte forma: zona A - Estremoz (Santa Maria e Santo André), zona B - Arcos, Veiros e Evoramonte e zona C - São Bento do Cortiço, São Bento do Ameixial, São Domingos de [nome], Santa Vitória do Ameixial, São Lourenço, Santo Estêvão e São Bento de [nome].
 
 3 - Cada uma das aludidas zonas ficará sob a responsabilidade de uma equipa, constituída por dois fiscais do Sector de Fiscalização Municipal.
 

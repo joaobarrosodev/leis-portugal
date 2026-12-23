@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Deliberação n.º 1935/2013
 
-No uso das competências previstas na alínea c), do artigo 38.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, deliberou o Conselho Administrativo da Escola Secundária Augusto Gomes, Matosinhos, concentrar a autorização de despesas e respetivos pagamentos, fiscalização de cobranças de receitas e verificação da legalidade da gestão financeira, conforme preceituado no artigo 35.º, do Código do Procedimento Administrativo, no Presidente do Conselho Administrativo, José Casimiro Martins Caldas. Na sua ausência ou impedimento, estas atribuições serão da competência da Vice-Presidente Georgina Maria Bengala Cardoso Teixeira.
+No uso das competências previstas na alínea c), do artigo 38.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, deliberou o Conselho Administrativo da Escola Secundária Augusto Gomes, Matosinhos, concentrar a autorização de despesas e respetivos pagamentos, fiscalização de cobranças de receitas e verificação da legalidade da gestão financeira, conforme preceituado no artigo 35.º, do Código do Procedimento Administrativo, no Presidente do Conselho Administrativo, José Casimiro Martins Caldas. Na sua ausência ou impedimento, estas atribuições serão da competência da Vice-Presidente [nome].
 
 A presente delegação de competências produz efeitos a 17 de setembro de 2013, sendo ratificados todos os atos praticados, no âmbito dos poderes delegados.
 

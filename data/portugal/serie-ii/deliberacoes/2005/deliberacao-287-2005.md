@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 287/2005
 
-Deliberação n.º 287/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho, do Secretário de Estado Adjunto do Ministro da Saúde, n.º 27 271/2004, de 3 de Dezembro, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, o conselho de administração da Maternidade do Dr. Alfredo da Alfredo da Costa, delibera delegar na enfermeira-directora da mesma Maternidade, Maria Gabriela Ribeiro Matos F. Croft de Moura, as seguintes competências:
+Deliberação n.º 287/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho, do Secretário de Estado Adjunto do Ministro da Saúde, n.º 27 271/2004, de 3 de Dezembro, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, o conselho de administração da Maternidade do Dr. Alfredo da Alfredo da Costa, delibera delegar na enfermeira-directora da mesma Maternidade, [nome], as seguintes competências:
 
 1.1 - Autorizar a realização de visitas de estudo e estágios na Maternidade do Dr. Alfredo da Costa a enfermeiros em formação cujas escolas o solicitem;
 
@@ -104,7 +106,7 @@ Deliberação n.º 287/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.�
 
 1.8 - Autorizar, sem encargos para o hospital, relativamente ao pessoal de enfermagem, a inscrição e participação em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que decorram no território nacional, bem como as comissões gratuitas de serviço previstas na legislação em vigor.
 
-2 - Foi ainda deliberado atribuir à enfermeira-directora, Maria Gabriela Ribeiro Matos F. Croft de Moura, a responsabilidade pela gestão corrente e a coordenação da área de serviço social, delegando-lhe para o efeito as seguintes competências:
+2 - Foi ainda deliberado atribuir à enfermeira-directora, [nome], a responsabilidade pela gestão corrente e a coordenação da área de serviço social, delegando-lhe para o efeito as seguintes competências:
 
 2.1 - Autorizar o gozo de férias, mesmo nos casos de acumulação, e aprovar os respectivos planos anuais;
 
@@ -124,4 +126,4 @@ Deliberação n.º 287/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.�
 
 A presente deliberação produz efeitos imediatos, ficando por este meio ratificados todos os actos que no seu âmbito tenham sido praticados pela enfermeira-directora.
 
-4 de Janeiro de 2005. - O Conselho de Administração: Jorge Branco, presidente - Margarida Moura Theias, vogal executiva - Abílio Lacerda, director clínico - Maria Gabriela Croft Moura, enfermeira-directora.
+4 de Janeiro de 2005. - O Conselho de Administração: Jorge Branco, presidente - Margarida Moura Theias, vogal executiva - [nome], director clínico - [nome], enfermeira-directora.

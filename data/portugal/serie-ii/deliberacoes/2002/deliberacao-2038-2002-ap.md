@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2038/2002 - AP. - Por deliberação do conselho de administração de 2 de Outubro de 2002:
 
-Laura Irene de Vasconcelos de Antas Guimarães, enfermeira graduada - concedida licença sem vencimento por 90 dias com início a 11 de Novembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - concedida licença sem vencimento por 90 dias com início a 11 de Novembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

@@ -4,7 +4,7 @@ id: pt:dre:1852637:por
 title: Deliberação n.º 279/2009
 short_title: null
 summary: Delegação de competências do conselho directivo na directora da Unidade de Apoio à Gestão do Centro Nacional de Protecção
-  contra os Riscos Profissionais (CNPRP), Maria Rosa Gonçalves Ramos
+  contra os Riscos Profissionais (CNPRP), [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 279/2009
 
-1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I.P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526),de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, no artigo 25.º, n.º 3, parte final dos respectivos estatutos, anexos à Portaria n.º 638/2007, de 30 de Maio e na deliberação n.º 174/2007, de 5 de Dezembro, o Conselho Directivo delega, com a faculdade de subdelegação, na licenciada Maria Rosa Gonçalves Ramos, Directora da Unidade de Apoio à Gestão do Centro Nacional de Protecção contra os Riscos Profissionais (CNPRP), serviço do ISS de âmbito nacional responsável pela gestão do tratamento, reparação e recuperação de doenças ou incapacidades emergentes de riscos profissionais, a competência para, no alcance material e geográfico da sua actuação, praticar os seguintes actos:
+1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I.P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526),de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, no artigo 25.º, n.º 3, parte final dos respectivos estatutos, anexos à Portaria n.º 638/2007, de 30 de Maio e na deliberação n.º 174/2007, de 5 de Dezembro, o Conselho Directivo delega, com a faculdade de subdelegação, na licenciada [nome], Directora da Unidade de Apoio à Gestão do Centro Nacional de Protecção contra os Riscos Profissionais (CNPRP), serviço do ISS de âmbito nacional responsável pela gestão do tratamento, reparação e recuperação de doenças ou incapacidades emergentes de riscos profissionais, a competência para, no alcance material e geográfico da sua actuação, praticar os seguintes actos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e de contabilidade e administração e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do conselho directivo sobre a matéria:
 

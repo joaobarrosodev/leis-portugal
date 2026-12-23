@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A [Portaria n.º 324-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/32
 
 A [Deliberação n.º 242/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/242-2024-853384732), publicada no Diário da República, n.º 38/2024, 2.ª série, de 22 de fevereiro de 2024, posteriormente alterada pela [Deliberação n.º 1624/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1624-2024-900673826), publicada no Diário da República, n.º 246, 2.ª série, de 19 de dezembro de 2024, determinou a criação das unidades orgânicas nucleares, unidades orgânicas flexíveis e equipas multidisciplinares da AIMA, I. P., o Conselho Diretivo da AIMA, I. P. nas suas sessões de 13 e 29 de agosto de 2024 e 28 de fevereiro de 2025, deliberou, por unanimidade, atribuir aos membros do Conselho Diretivo da AIMA, I. P. os seguintes pelouros, em conformidade com as atividades, unidades orgânicas e competências definidas na [Portaria n.º 324-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/324-a-2023-223473624), de 27 de outubro, e na [Deliberação n.º 1624/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1624-2024-900673826), de 19 de dezembro de 2024, que aprovaram a estrutura orgânica da instituição:
 
-1 - Presidente do Conselho Diretivo - Dr. Pedro Manuel Portugal Natário Botelho Gaspar:
+1 - Presidente do Conselho Diretivo - Dr. [nome]:
 
 1.1 - Direção de Serviços de Assessoria ao Conselho Diretivo;
 
@@ -116,7 +118,7 @@ A [Deliberação n.º 242/2024](https://diariodarepublica.pt/dr/detalhe/delibera
 
 1.4 - Provedoria dos Utentes dos Serviços da AIMA.
 
-2.. Vogal do Conselho Diretivo - Dra. Luísa Maria Coelho Ribeiro:
+2.. Vogal do Conselho Diretivo - Dra. [nome]:
 
 2.1 - Departamento de Administração Geral;
 
@@ -126,7 +128,7 @@ A [Deliberação n.º 242/2024](https://diariodarepublica.pt/dr/detalhe/delibera
 
 2.5 - Academia.
 
-3 - Vogal do Conselho Diretivo - Dra. Marta dos Reis e Campos Alegrias Feio:
+3 - Vogal do Conselho Diretivo - Dra. [nome]:
 
 3.1 - Departamento de Integração de Migrantes;
 
@@ -136,23 +138,23 @@ A [Deliberação n.º 242/2024](https://diariodarepublica.pt/dr/detalhe/delibera
 
 3.4 - Direção de Serviços de Acolhimento.
 
-4 - Vogal do Conselho Diretivo - Dr. Mário Luís Magalhães Pedro:
+4 - Vogal do Conselho Diretivo - Dr. [nome]:
 
 4.1 - Departamento Jurídico;
 
 4.2 - Centro Nacional para o Asilo e Refugiados da AIMA.
 
-5 - Vogal do Conselho Diretivo - Dr. César Nuno da Costa Teixeira:
+5 - Vogal do Conselho Diretivo - Dr. [nome]:
 
 5.1 - Departamento de Procedimentos Administrativos e Qualidade;
 
 5.2 - Departamento de Acesso Omnicanal.
 
-6 - Vogais - Dra. Marta dos Reis e Campos Alegrias Feio e Dr. Mário Luís Magalhães Pedro:
+6 - Vogais - Dra. [nome]. [nome]:
 
 6.1 - Departamento de Relações Internacionais e Cooperação.
 
-7 - Vogais - Dr. Mário Luís Magalhães Pedro e Dr. César Nuno da Costa Teixeira
+7 - Vogais - Dr. [nome]. [nome]
 
 7.1 - Departamento de Sistemas de Informação.
 

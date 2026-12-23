@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Nomear presidente do conselho de administração do Instituto das Estradas de Portugal - IEP o engenheiro António Augusto de Figueiredo da Silva Martins.
+1.º Nomear presidente do conselho de administração do Instituto das Estradas de Portugal - IEP o engenheiro [nome].
 
 2.º O ora nomeado exerce as suas funções em regime de acumulação, nos termos do artigo 7.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e da [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto, auferindo por esse facto uma remuneração adicional a fixar por despacho conjunto dos Ministros das Finanças e do Equipamento Social.
 

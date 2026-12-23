@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830425:por
 title: Portaria n.º 437/2013
 short_title: null
-summary: Promoção ao posto imediato do TCOR ENGAED Salvado
+summary: Promoção ao posto imediato do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais ENGAED
 
 Coronel:
 
-TCOR ENG AEDQ 077207A, Joaquim João da Cruz Salvado - DI.
+TCOR ENG AEDQ [número], [nome] - DI.
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGAED 079259-E Pedro Miguel Portela Ferreira da Costa, ocorrida em 19 de dezembro de 2012.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGAED [número] [nome], ocorrida em 19 de dezembro de 2012.
 
 Conta a antiguidade desde 19 de dezembro de 2012.
 

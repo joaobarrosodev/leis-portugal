@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:1177978568:por#art-15'
     detail: É revogado o [Regulamento n.º 776/2019], de 4 de outubro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ b) Estudantes do primeiro ano bolseiros e deslocados;
 
 c) Estudantes de restantes anos, bolseiros deslocados no ano letivo em causa;
 
-d) Estudantes bolseiros de bolsas da Universidade de Évora (FASE-UE, FEDP, Joana Vasconcelos);
+d) Estudantes bolseiros de bolsas da Universidade de Évora (FASE-UE, FEDP, [nome]);
 
 e) Estudantes com bolsas de outras entidades Portuguesas e que se encontram deslocados.
 
@@ -434,19 +436,19 @@ j) Marcar a assembleia de residentes.
 
 1 - Dependem do GSAISA as Residências Universitárias abaixo elencadas, sem prejuízo de outras que lhe possam vir a ficar afetas:
 
-a) Residência António Gedeão;
+a) Residência [nome];
 
-b) Residência Bento de Jesus Caraça;
+b) Residência [nome];
 
 c) Residência Eborim;
 
 d) Residência Florbela Espanca;
 
-e) Residência Manuel Álvares;
+e) Residência [nome];
 
-f) Residência Portas de Moura;
+f) Residência Portas [nome];
 
-g) Residência Soror Mariana.
+g) Residência [nome].
 
 2 - A distribuição dos estudantes pelas residências será efetuada tendo em conta as preferências manifestadas na candidatura ao alojamento e a gestão eficiente de vagas;
 

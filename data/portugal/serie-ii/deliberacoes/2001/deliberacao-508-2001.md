@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 508/2001
 
-Deliberação n.º 508/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital de D. Estefânia, por deliberação de 21 de Fevereiro de 2001, delega e subdelega na enfermeira-directora Adelina Maria Gregório Lopes as seguintes competências, no que respeita à gestão do pessoal das carreiras de enfermagem, educadoras de infância e pessoal auxiliar de acção médica efecto aos serviços de internamento:
+Deliberação n.º 508/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital de D. Estefânia, por deliberação de 21 de Fevereiro de 2001, delega e subdelega na enfermeira-directora [nome] as seguintes competências, no que respeita à gestão do pessoal das carreiras de enfermagem, educadoras de infância e pessoal auxiliar de acção médica efecto aos serviços de internamento:
 
 1 - Por delegação - autorizar a inscrição e participação em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que decorram em território nacional.
 

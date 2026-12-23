@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 499/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-COR ENG (01570963) António Manuel Rosas Leitão - passa à situação de reserva, nos termos do n.º 2 do artigo 155.º e do n.º 2 do artigo 158.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 31 de Dezembro de 2002. Fica com a remuneração mensal de Euro 3369,74. Conta 49 anos, 8 meses e 22 dias de serviço, nos termos do artigo 45.º do EMFAR.
+COR ENG ([número]) [nome] - passa à situação de reserva, nos termos do n.º 2 do artigo 155.º e do n.º 2 do artigo 158.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 31 de Dezembro de 2002. Fica com a remuneração mensal de Euro 3369,74. Conta 49 anos, 8 meses e 22 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 10 de Março de 2003. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, Jorge Manuel Silvério, tenente-general.

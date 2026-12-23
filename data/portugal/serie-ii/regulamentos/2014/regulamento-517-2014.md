@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,13 +268,13 @@ x) «Inspeção»: atividade conduzida por funcionários da AGERE ou por esta ac
 
 y) «Intervalo de medição»: Valor, precedido da letra R, definido pela relação Q3/Q1, e cujo valor é escolhido de uma tabela da norma NP EN 14154 -1:2005+A1:2008.
 
-Q1 - Caudal Mínimo: O menor caudal ao qual o contador fornece indicações que satisfazem os requisitos relativos ao valor do Erro Máximo Admissível.
+Q1 - Caudal Mínimo: O menor caudal ao qual o contador fornece indicações que satisfazem os requisitos relativos ao valor do Erro [nome].
 
-Q2 - Caudal de Transição: Caudal que se situa entre os caudais permanente e mínimo e que divide a gama de caudais em duas zonas: a "zona superior" (UFZ) e a "zona inferior" (LFZ), cada uma delas caracterizada pelo seu próprio Erro Máximo Admissível, em que Q2 = 1,6 Q1.
+Q2 - Caudal de Transição: Caudal que se situa entre os caudais permanente e mínimo e que divide a gama de caudais em duas zonas: a "zona superior" (UFZ) e a "zona inferior" (LFZ), cada uma delas caracterizada pelo seu próprio Erro [nome], em que Q2 = 1,6 Q1.
 
-Q3 - Caudal Permanente: Maior caudal ao qual o contador deve funcionar satisfatoriamente nas condições normais de funcionamento, isto é, com caudais estáveis ou intermitentes, satisfazendo o valor do Erro Máximo Admissível. O valor nominal do Caudal Permanente é escolhido de uma tabela da norma NP EN 14154 -1:2005+A1:2008.
+Q3 - Caudal Permanente: Maior caudal ao qual o contador deve funcionar satisfatoriamente nas condições normais de funcionamento, isto é, com caudais estáveis ou intermitentes, satisfazendo o valor do Erro [nome]. O valor nominal do Caudal Permanente é escolhido de uma tabela da norma NP EN [número] -1:2005+A1:2008.
 
-Q4 - Caudal de Sobrecarga: Maior caudal ao qual o contador pode funcionar satisfatoriamente durante um curto período de tempo, sem se deteriorar e satisfazendo o valor do Erro Máximo Admissível, em que Q4 = 1,25 Q3.
+Q4 - Caudal de Sobrecarga: Maior caudal ao qual o contador pode funcionar satisfatoriamente durante um curto período de tempo, sem se deteriorar e satisfazendo o valor do Erro [nome], em que Q4 = 1,25 Q3.
 
 z) «Lamas»: mistura de água e de partículas sólidas, separadas dos diversos tipos de água por processos naturais ou artificiais;
 
@@ -1966,7 +1968,7 @@ Cláusulas contratos de fornecimento de água, saneamento e recolha de resíduos
 
 2.3 - A AGERE pode recusar a celebração de contrato com base na existência de dívidas emergentes de contrato distinto com outro utilizador que tenha anteriormente ocupado o mesmo imóvel quando seja manifesto que a alteração do titular do contrato visa o não pagamento do débito;
 
-2.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça Conde de Agrolongo, n.º 115, em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por correio eletrónico para o endereço: agere@agere.pt., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
+2.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça [morada], em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por correio eletrónico para o endereço: [número]., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
 
 2.5 - Todos os dados pessoais relativos ao utilizador, recolhidos no âmbito do presente contrato, são processados automaticamente, e destinam-se à gestão comercial e administrativa do presente contrato e à prestação de serviços afins, podendo os interessados devidamente identificados, ter acesso à informação que lhes diga, diretamente, respeito, nos locais de atendimento ou mediante pedido escrito, bem como à sua retificação, nos termos da lei de Proteção de dados pessoais.
 
@@ -2154,7 +2156,7 @@ Cláusulas contratos de saneamento de águas residuais urbanas e de recolha res�
 
 1.3 - Para efeito de receção de toda a correspondência relativa à prestação do serviço, o utilizador considera-se domiciliado na morada que forneceu e que fica inscrita no respetivo contrato.
 
-1.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça Conde de Agrolongo, n.º 115, em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por correio eletrónico para o endereço: agere@agere.pt., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
+1.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça [morada], em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por correio eletrónico para o endereço: [número]., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
 
 1.5 - Todos os dados pessoais relativos ao utilizador, recolhidos no âmbito do presente contrato, são processados automaticamente, e destinam-se à gestão comercial e administrativa do presente contrato e à prestação de serviços afins, podendo os interessados devidamente identificados, ter acesso à informação que lhes diga, diretamente, respeito, nos locais de atendimento ou mediante pedido escrito, bem como à sua retificação, nos termos da lei de Proteção de dados pessoais.
 
@@ -2314,7 +2316,7 @@ Cláusulas contratos de saneamento de águas residuais urbanas e/ou industriais 
 
 1.3 - Para efeito de receção de toda a correspondência relativa à prestação do serviço, o utilizador considera-se domiciliado na morada que forneceu e que fica inscrita no respetivo contrato.
 
-1.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça Conde de Agrolongo, n.º 115, em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por email para o endereço: agere@agere.pt., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
+1.4 - Qualquer alteração do domicílio convencionado tem de ser comunicada à AGERE, através de quaisquer dos meios de contacto disponíveis, designadamente, aos balcões de atendimento sitos na Praça [morada], em Braga e na Loja do Cidadão de Braga, por telefone para os seguintes números do contact center 253 205 000/ 808 205 000 ou por email para o endereço: [número]., produzindo efeitos no prazo de 30 dias a contar da data da alteração.
 
 1.5 - Todos os dados pessoais relativos ao utilizador, recolhidos no âmbito do presente contrato, são processados automaticamente, e destinam-se à gestão comercial e administrativa do presente contrato e à prestação de serviços afins, podendo os interessados devidamente identificados, ter acesso à informação que lhes diga, diretamente, respeito, nos locais de atendimento ou mediante pedido escrito, bem como à sua retificação, nos termos da lei de Proteção de dados pessoais.
 

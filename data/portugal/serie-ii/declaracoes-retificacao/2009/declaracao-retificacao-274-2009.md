@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 274/2009
 
-Por ter sido publicado com inexactidão no D. R., n.º 89, de 23 de Janeiro, o [Edital n.º 89/2009](https://diariodarepublica.pt/dr/detalhe/edital/89-2009-3192319) (2.ª série) relativo ao concurso de provas públicas para recrutamento de um Professor Adjunto para a área científica de Engenharia Rural, para a Escola Superior Agrária deste Instituto, rectifica-se que onde se lê "...Vogais efectivos: Fernando Marco Octávio Trindade Painho, professor Catedrático..." deve ler-se "...Vogais efectivos: Marco Octávio Trindade Painho, professor Catedrático...".
+Por ter sido publicado com inexactidão no D. R., n.º 89, de 23 de Janeiro, o [Edital n.º 89/2009](https://diariodarepublica.pt/dr/detalhe/edital/89-2009-3192319) (2.ª série) relativo ao concurso de provas públicas para recrutamento de um Professor Adjunto para a área científica de Engenharia Rural, para a Escola Superior Agrária deste Instituto, rectifica-se que onde se lê "...Vogais efectivos: [nome], professor Catedrático..." deve ler-se "...Vogais efectivos: [nome], professor Catedrático...".
 
 26 de Janeiro de 2009. - A Administradora, Maria Eduarda S. M. Pereira N. Rodrigues.

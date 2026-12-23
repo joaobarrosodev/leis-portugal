@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 648/2003 (2.ª série)
 
-Edital n.º 648/2003 (2.ª série). - Subdelegação de competências do presidente do conselho de administração no director executivo. - Ao abrigo do despacho n.º 7958/2003, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2003, e nos termos dos artigos 35.º a 37.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Setembro (Código do Procedimento Administrativo), subdelego no director executivo da Editorial do Ministério da Educação, mestre Vítor Manuel Lopes Godinho Boavida, nomeado pelo despacho n.º 19 673/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 217, de 18 de Setembro de 2001, a competência para a prática dos seguintes actos:
+Edital n.º 648/2003 (2.ª série). - Subdelegação de competências do presidente do conselho de administração no director executivo. - Ao abrigo do despacho n.º 7958/2003, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2003, e nos termos dos artigos 35.º a 37.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Setembro (Código do Procedimento Administrativo), subdelego no director executivo da Editorial do Ministério da Educação, mestre [nome], nomeado pelo despacho n.º 19 673/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 217, de 18 de Setembro de 2001, a competência para a prática dos seguintes actos:
 
 I - No domínio da gestão de pessoal:
 

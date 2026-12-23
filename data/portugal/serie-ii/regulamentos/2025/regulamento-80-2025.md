@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Regulamento de Utilização de Espaços Culturais foi publicado em 10 de julho
 
 Volvidos mais de 9 anos após a sua entrada em vigor, urge atualizar tal instrumento, desde logo pela inclusão do novo espaço ICC - Imaginarius Centro de Criação, cuja utilização incumbe ao Município de Santa Maria da Feira regular. Acresce que se aproveita a oportunidade para efetuar uma atualização global do Regulamento, no sentido da sua melhor adaptação à atual realidade cultural do Município.
 
-O Cineteatro António Lamoso, a Biblioteca Municipal, o Museu Convento dos Lóios, o Museu do Papel e o ICC - Imaginarius Centro de Criação são equipamentos culturais municipais, que integram diversas valências, com a principal missão de promover a cultura e o património.
+O [nome], a Biblioteca Municipal, o Museu Convento dos Lóios, o Museu do Papel e o ICC - Imaginarius Centro de Criação são equipamentos culturais municipais, que integram diversas valências, com a principal missão de promover a cultura e o património.
 
 A prossecução destas missões determina o envolvimento da comunidade local e de redes/agentes de programação, com os diferentes espaços, de acordo com as suas especificidades, pelo que importa definir um conjunto de regras que garantam que a sua utilização seja eficiente, equitativa, normalizada e responsável.
 
@@ -128,7 +130,7 @@ Os artigos 2.º, 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 
 
 [...]
 
-O presente regulamento tem por objeto estabelecer as regras gerais de utilização do Cineteatro António Lamoso, do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios, da sala polivalente do Museu do Papel e da black box, casa e nave central do ICC - Imaginarius Centro de Criação adiante designados, abreviadamente, espaços culturais.
+O presente regulamento tem por objeto estabelecer as regras gerais de utilização do [nome], do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios, da sala polivalente do Museu do Papel e da black box, casa e nave central do ICC - Imaginarius Centro de Criação adiante designados, abreviadamente, espaços culturais.
 
 Artigo 3.º
 
@@ -218,7 +220,7 @@ Artigo 8.º
 
 Atividades ou eventos promovidos por entidades externas
 
-1 - As entidades externas que pretendam utilizar os espaços culturais para atividades ou eventos por si promovidos e organizados, deverão solicitá-lo, em formulário próprio, ao MSMF, com uma antecedência mínima de 60 (sessenta) dias, no caso do Cineteatro António Lamoso e do ICC - Imaginarius Centro de Criação, e de 30 (trinta dias), no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar.
+1 - As entidades externas que pretendam utilizar os espaços culturais para atividades ou eventos por si promovidos e organizados, deverão solicitá-lo, em formulário próprio, ao MSMF, com uma antecedência mínima de 60 (sessenta) dias, no caso do [nome] - Imaginarius Centro de Criação, e de 30 (trinta dias), no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar.
 
 2 - As entidades externas referidas no número anterior do presente artigo, devem preencher requerimento próprio onde constam os dias e horas de ocupação (incluindo ensaios, preparações, montagens e desmontagens) bem como a caracterização da atividade que pretendem promover.
 
@@ -232,7 +234,7 @@ Atividades ou eventos promovidos por entidades externas
 
 7 - A disponibilização dos espaços a entidades externas encontra-se sujeita ao pagamento do valor definido em tabela de preços a fixar pelo MSMF.
 
-8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do Cineteatro António Lamoso e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, ao MSMF, de um valor variável, a definir por esta caso a caso.
+8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do [nome] e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, ao MSMF, de um valor variável, a definir por esta caso a caso.
 
 9 - Podem beneficiar de desconto até 50 % do valor dos custos, as entidades cujas iniciativas sejam reputadas pelo MSMF de interesse cultural, educativo, científico, artístico, comunitário e cívico.
 
@@ -266,7 +268,7 @@ Condições de utilização
 
 4 - As licenças, autorizações, registos, seguros e outros relacionados com a produção e difusão das atividades promovidas pela entidade utilizadora serão da sua inteira responsabilidade, não podendo o MSMF ser responsabilizado por qualquer sanção que daí possa advir.
 
-5 - O MSMF pode exercer o direito de reserva para uso exclusivo até 10 lugares nos museus, 15 lugares na biblioteca, e até 30 lugares no Cineteatro António Lamoso.
+5 - O MSMF pode exercer o direito de reserva para uso exclusivo até 10 lugares nos museus, 15 lugares na biblioteca, e até 30 lugares no [nome].
 
 Artigo 11.º
 
@@ -302,7 +304,7 @@ Artigo 13.º
 
 Cancelamento de atividades
 
-1 - Sempre que a entidade utilizadora pretenda cancelar uma atividade, deve informar o MSMF por escrito, com a antecedência mínima de 30 (trinta) dias úteis, no caso do Cineteatro António Lamoso e do ICC - Imaginarius Centro de Criação e de 15 (quinze) dias úteis no caso dos demais espaços.
+1 - Sempre que a entidade utilizadora pretenda cancelar uma atividade, deve informar o MSMF por escrito, com a antecedência mínima de 30 (trinta) dias úteis, no caso do [nome] - Imaginarius Centro de Criação e de 15 (quinze) dias úteis no caso dos demais espaços.
 
 2 - Caso o cancelamento de atividades seja promovido pelo MSMF, procurar-se-á reagendar nova data.
 
@@ -348,7 +350,7 @@ Bilheteira
 
 4 - As reservas sem pagamento serão válidas até 48 horas antes da atividade.
 
-5 - No Cineteatro António Lamoso as bilheteiras abrem 90 minutos antes do início das atividades e encerram 30 minutos após o início das atividades, na Biblioteca Municipal de Santa Maria da Feira as bilheteiras abrem 60 minutos antes do início das atividades e encerram 15 minutos após o início das atividades.
+5 - No [nome] as bilheteiras abrem 90 minutos antes do início das atividades e encerram 30 minutos após o início das atividades, na Biblioteca Municipal de Santa Maria da Feira as bilheteiras abrem 60 minutos antes do início das atividades e encerram 15 minutos após o início das atividades.
 
 6 - Nos dias de atividade ou evento, as portas dos espaços abrem entre 15 a 30 minutos antes do seu início.
 
@@ -412,11 +414,11 @@ As leis que definem a competência para a emissão deste regulamento são a Cons
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento tem por objeto estabelecer as regras gerais de utilização do Cineteatro António Lamoso, do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios, da sala polivalente do Museu do Papel e da black box, casa e nave central do ICC - Imaginarius Centro de Criação adiante designados, abreviadamente, espaços culturais.
+O presente regulamento tem por objeto estabelecer as regras gerais de utilização do [nome], do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios, da sala polivalente do Museu do Papel e da black box, casa e nave central do ICC - Imaginarius Centro de Criação adiante designados, abreviadamente, espaços culturais.
 
 ###### Artigo 3.º — Espaços culturais e suas características
 
-1 - O Cineteatro António Lamoso, equipamento situado na Rua Professor Egas Moniz, em Santa Maria da Feira, propriedade do Município, é constituído por:
+1 - O [nome], equipamento situado na Rua Professor Egas Moniz, em Santa Maria da Feira, propriedade do Município, é constituído por:
 
 a) Auditório com 514 lugares sentados (4 P.M.R.);
 
@@ -490,7 +492,7 @@ Todos os serviços internos do MSMF ficam obrigados ao cumprimento do presente R
 
 ###### Artigo 8.º — Atividades ou eventos promovidos por entidades externas
 
-1 - As entidades externas que pretendam utilizar os espaços culturais para atividades ou eventos por si promovidos e organizados, deverão solicitá-lo, em formulário próprio, ao MSMF, com uma antecedência mínima de 60 (sessenta) dias, no caso do Cineteatro António Lamoso e do ICC - Imaginarius Centro de Criação, e de 30 (trinta dias), no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar.
+1 - As entidades externas que pretendam utilizar os espaços culturais para atividades ou eventos por si promovidos e organizados, deverão solicitá-lo, em formulário próprio, ao MSMF, com uma antecedência mínima de 60 (sessenta) dias, no caso do [nome] - Imaginarius Centro de Criação, e de 30 (trinta dias), no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar.
 
 2 - As entidades externas referidas no número anterior do presente artigo, devem preencher requerimento próprio onde constam os dias e horas de ocupação (incluindo ensaios, preparações, montagens e desmontagens) bem como a caracterização da atividade que pretendem promover.
 
@@ -504,7 +506,7 @@ Todos os serviços internos do MSMF ficam obrigados ao cumprimento do presente R
 
 7 - A disponibilização dos espaços a entidades externas encontra-se sujeita ao pagamento do valor definido em tabela de preços a fixar pelo MSMF.
 
-8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do Cineteatro António Lamoso e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, ao MSMF, de um valor variável, a definir por esta caso a caso.
+8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do [nome] e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, ao MSMF, de um valor variável, a definir por esta caso a caso.
 
 9 - Podem beneficiar de desconto até 50 % do valor dos custos, as entidades cujas iniciativas sejam reputadas pelo MSMF de interesse cultural, educativo, científico, artístico, comunitário e cívico.
 
@@ -534,7 +536,7 @@ Todos os serviços internos do MSMF ficam obrigados ao cumprimento do presente R
 
 4 - As licenças, autorizações, registos, seguros e outros relacionados com a produção e difusão das atividades promovidas pela entidade utilizadora serão da sua inteira responsabilidade, não podendo o MSMF ser responsabilizado por qualquer sanção que daí possa advir.
 
-5 - O MSMF pode exercer o direito de reserva para uso exclusivo até 10 lugares nos museus, 15 lugares na biblioteca, e até 30 lugares no Cineteatro António Lamoso.
+5 - O MSMF pode exercer o direito de reserva para uso exclusivo até 10 lugares nos museus, 15 lugares na biblioteca, e até 30 lugares no [nome].
 
 ###### Artigo 11.º — Taxas, licenças e seguros
 
@@ -564,7 +566,7 @@ Todos os serviços internos do MSMF ficam obrigados ao cumprimento do presente R
 
 ###### Artigo 13.º — Cancelamento de atividades
 
-1 - Sempre que a entidade utilizadora pretenda cancelar uma atividade, deve informar o MSMF por escrito, com a antecedência mínima de 30 (trinta) dias úteis, no caso do Cineteatro António Lamoso e do ICC - Imaginarius Centro de Criação e de 15 (quinze) dias úteis no caso dos demais espaços.
+1 - Sempre que a entidade utilizadora pretenda cancelar uma atividade, deve informar o MSMF por escrito, com a antecedência mínima de 30 (trinta) dias úteis, no caso do [nome] - Imaginarius Centro de Criação e de 15 (quinze) dias úteis no caso dos demais espaços.
 
 2 - Caso o cancelamento de atividades seja promovido pelo MSMF, procurar-se-á reagendar nova data.
 
@@ -604,7 +606,7 @@ III - DISPOSIÇÕES APLICADAS AO PÚBLICO GERAL
 
 4 - As reservas sem pagamento serão válidas até 48 horas antes da atividade.
 
-5 - No Cineteatro António Lamoso as bilheteiras abrem 90 minutos antes do início das atividades e encerram 30 minutos após o início das atividades, na Biblioteca Municipal de Santa Maria da Feira as bilheteiras abrem 60 minutos antes do início das atividades e encerram 15 minutos após o início das atividades.
+5 - No [nome] as bilheteiras abrem 90 minutos antes do início das atividades e encerram 30 minutos após o início das atividades, na Biblioteca Municipal de Santa Maria da Feira as bilheteiras abrem 60 minutos antes do início das atividades e encerram 15 minutos após o início das atividades.
 
 6 - Nos dias de atividade ou evento, as portas dos espaços abrem entre 15 a 30 minutos antes do seu início.
 

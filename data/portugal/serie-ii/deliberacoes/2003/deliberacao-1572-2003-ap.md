@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1572/2003 - AP
 
-Deliberação n.º 1572/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Setembro de 2003, foi anulado o despacho de transferência, exarado em 9 de Maio de 2003, do motorista de pesados, Albino José Fernandes Lobão, pertencente à Maternidade de Júlio Dinis para a Sub-Região de Saúde de Bragança/Centro de Saúde de Mirandela, retomando o seu anterior lugar em 20 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1572/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Setembro de 2003, foi anulado o despacho de transferência, exarado em 9 de Maio de 2003, do motorista de pesados, [nome], pertencente à Maternidade de [nome] para a Sub-Região de Saúde de Bragança/Centro de Saúde de Mirandela, retomando o seu anterior lugar em 20 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Outubro de 2003. - O Coordenador, A. Manuel Subtil.

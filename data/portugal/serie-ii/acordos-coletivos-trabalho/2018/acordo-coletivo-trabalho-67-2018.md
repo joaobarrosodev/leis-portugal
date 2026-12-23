@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Considerando que a FESAP - Federação de Sindicatos da Administração Pública
 
 O Município do Funchal, representado por Paulo Alexandre Nascimento Cafofo, na qualidade de Presidente da Câmara Municipal do Funchal, com sede na Praça do Município, 9004-512 Funchal, Pessoa Coletiva n.º 511 217 315;
 
-E a FESAP - Federação de Sindicatos da Administração Pública e de Entidades de Fins Públicos, representado por Ricardo Jorge Teixeira de Freitas, na qualidade de Secretário Nacional e mandatário da FESAP, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 510488595.
+E a FESAP - Federação de Sindicatos da Administração Pública e de Entidades de Fins Públicos, representado por [nome], na qualidade de Secretário Nacional e mandatário da FESAP, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 510488595.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -715,7 +717,7 @@ Pela associação sindical:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades de Fins Públicos:
 
-Ricardo Jorge Teixeira de Freitas, na qualidade de Secretário Nacional e mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades de Fins Públicos, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 510488595.
+[nome], na qualidade de Secretário Nacional e mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades de Fins Públicos, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 510488595.
 
 Depositado em 23 de fevereiro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 34/2018, a fls. 77 do Livro n.º 2.
 

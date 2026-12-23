@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 445/2004 - AP. - Por deliberação de sessão de 2 de Abril de 2003 do conselho de administração do Hospital de São José, devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 27 de Agosto de 2003, por subdelegação do Secretário de Estado Adjunto do Ministro da Saúde:
 
-Luís Gabriel Redol de Freitas - celebrado contrato de trabalho a termo certo, nos termos do disposto no n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renovável por um único período de idêntica duração, para o exercício de funções correspondentes à categoria de operário altamente qualificado, electricista, com efeitos a 1 de Julho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - celebrado contrato de trabalho a termo certo, nos termos do disposto no n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renovável por um único período de idêntica duração, para o exercício de funções correspondentes à categoria de operário altamente qualificado, electricista, com efeitos a 1 de Julho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2004. - O Administrador Hospitalar, António Ribeiro de Queiroz.

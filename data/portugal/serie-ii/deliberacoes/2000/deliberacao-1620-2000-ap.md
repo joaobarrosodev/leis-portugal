@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1620/2000 - AP
 
-Deliberação n.º 1620/2000 - AP. - Por deliberação do vereador da Câmara Municipal de Setúbal e do conselho de administração do Hospital Ortopédico Sant'Iago do Outão, respectivamente de 26 de Julho e 23 de Agosto de 2000:
+Deliberação n.º 1620/2000 - AP. - Por deliberação do vereador da Câmara Municipal de Setúbal e do conselho de administração do Hospital Ortopédico Sant'[nome], respectivamente de 26 de Julho e 23 de Agosto de 2000:
 
-Teresa de Lurdes Branco Estevéns Matos Furtado, chefe de secção dos Serviços Municipalizados de Setúbal - autorizada a requisição para este Hospital, para idêntica categoria, com efeitos a partir de 1 de Outubro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de secção dos Serviços Municipalizados de Setúbal - autorizada a requisição para este Hospital, para idêntica categoria, com efeitos a partir de 1 de Outubro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-28 de Agosto 2000. - A Enfermeira-Directora, Olga Ferreira.
+28 de Agosto 2000. - A Enfermeira-Directora, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Para os devidos efeitos, declara-se que o despacho n.º 13 266/2009, publicado n
 
 Assim onde se lê:
 
-«no dia 29 de Maio foi conferida posse a Adília Maria Rosa Fonseca Ferreira da Cruz»
+«no dia 29 de Maio foi conferida posse a [nome]»
 
 deve ler-se:
 
-«no dia 28 de Maio foi conferida posse a Adília Maria Rosa Fonseca Ferreira da Cruz»
+«no dia 28 de Maio foi conferida posse a [nome]»
 
 1 de Julho de 2009. - O Presidente do Conselho Geral Transitório, Carlos Alberto Gomes Ferreira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1571/2005
 
-Deliberação n.º 1571/2005. - Subdelegação de competências. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, concedo ao administrador hospitalar de 1.ª classe Dr. Altino Armelim Sá de Almeida as seguintes competências:
+Deliberação n.º 1571/2005. - Subdelegação de competências. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, concedo ao administrador hospitalar de 1.ª classe Dr. [nome] as seguintes competências:
 
 1 - Subdelegações:
 

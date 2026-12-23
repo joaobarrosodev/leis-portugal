@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Procede à sexta alteração ao [Despacho (extrato) n.º 13302/2016](https://dia
 
 O Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208), de 31 de março, dispõe no n.º 2 do artigo 3.º, que o estabelecimento e a alteração das áreas de jurisdição dos postos consulares são feitos por despacho do Ministro dos Negócios Estrangeiros, ouvido o chefe da respetiva missão diplomática.
 
-Nos termos do n.º 2 do artigo 3.º do Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208), de 31 de março, determina-se que a Santa Sé passa a integrar a área de jurisdição consular da Secção Consular da Embaixada de Portugal em Roma, que San Marino passa a designar-se São Marino e que os postos dependentes da Secção Consular da Embaixada de Portugal em Roma passam a ter a seguinte composição:
+Nos termos do n.º 2 do artigo 3.º do Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208), de 31 de março, determina-se que a Santa Sé passa a integrar a área de jurisdição consular da Secção Consular da Embaixada de Portugal em Roma, que [nome] passa a designar-se São Marino e que os postos dependentes da Secção Consular da Embaixada de Portugal em Roma passam a ter a seguinte composição:
 
 Consulado Honorário em Bari - Região da Apúlia.
 
@@ -127,11 +129,11 @@ Consulado Honorário em Bolonha - Região da Emília-Romanha.
 
 Consulado Honorário em Florença - Regiões da Toscânia, Marche e Úmbria, com exceção do Município de Livorno.
 
-Consulado Honorário em Génova - Regiões da Ligúria e Sardenha.
+Consulado Honorário em Génova - Regiões da [nome].
 
 Consulado Honorário em Livorno - Município de Livorno.
 
-Consulado Honorário em Milão - Regiões da Lombardia e Trentino-Alto Ádige
+Consulado Honorário em Milão - Regiões da [nome]
 
 Consulado Honorário em Nápoles - Regiões da Campânia, Basilicata e Calábria.
 
@@ -139,9 +141,9 @@ Consulado Honorário em Palermo - Região da Sicília.
 
 Consulado Honorário em Trieste - Município de Trieste.
 
-Consulado Honorário em Turim - Regiões de Piemonte e Valle de Aosta.
+Consulado Honorário em Turim - Regiões de [nome].
 
-Consulado Honorário em Veneza - Regiões de Véneto e Friul-Veneza Júlia, com exceção do Município de Trieste.
+Consulado Honorário em Veneza - Regiões de [nome], com exceção do Município de Trieste.
 
 Consulado Honorário em La Valleta - Território de Malta.
 

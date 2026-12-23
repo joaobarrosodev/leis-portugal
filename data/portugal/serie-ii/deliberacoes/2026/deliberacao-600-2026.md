@@ -4,7 +4,7 @@ id: pt:dre:1124912039:por
 title: Deliberação n.º 600/2026
 short_title: null
 summary: Designação, em regime de substituição, para o cargo de secretária do conselho diretivo, cargo de direção intermédia
-  de 2.º grau, da licenciada Susana Maria Mestre da Silva.
+  de 2.º grau, da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,23 +89,13 @@ validation:
 
 # Deliberação n.º 600/2026
 
-Tendo presente que a licenciada Susana Maria Mestre da Silva possui competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da respetiva nota curricular, em anexo, que faz parte integrante da presente deliberação, o Conselho Diretivo delibera designar, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, em regime de substituição, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º da referida lei, a licenciada Susana Maria Mestre da Silva, para exercer, em regime de substituição, o cargo de Secretária do Conselho Diretivo, cargo de direção intermédia de 2.º grau.
+Tendo presente que a licenciada [nome] possui competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da respetiva nota curricular, em anexo, que faz parte integrante da presente deliberação, o Conselho Diretivo delibera designar, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, em regime de substituição, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º da referida lei, a licenciada [nome], para exercer, em regime de substituição, o cargo de Secretária do Conselho Diretivo, cargo de direção intermédia de 2.º grau.
 
 A presente deliberação produz efeitos a 01 de maio de 2026, inclusive.
 
 Nota Curricular
 
-Susana Maria Mestre da Silva, licenciada em Relações Internacionais, pela Universidade Lusíada de Lisboa, em 1994, é técnica superior do Instituto da Segurança Social, I. P.
-
-De novembro a dezembro de 2000, exerceu funções técnicas na Comissão de Instalação do Instituto da Solidariedade e Segurança Social. Em janeiro de 2001, celebrou contrato de trabalho por tempo indeterminado com o Instituto da Solidariedade e Segurança Social, tendo sido designada Secretária do Conselho Diretivo do mesmo Instituto.
-
-De junho de 2001 a maio de 2005, foi Assessora Especializada do Instituto da Solidariedade e Segurança Social, exercendo as funções de Secretária do Conselho Diretivo. De junho de 2005 a março de 2012, exerceu o cargo de Secretária do Conselho Diretivo do Instituto da Segurança Social, I. P., tendo concluído, em 2006, o Curso de Gestão Avançada em Gestão Pública (CAGEP), promovido pelo Instituto Nacional de Administração, IP.
-
-De março de 2012 a abril de 2019 exerceu funções técnicas no Gabinete de Planeamento e Estratégia/Unidade de Planeamento e Controlo de Gestão do mesmo Instituto.
-
-Entre maio de 2019 e julho de 2024 exerceu as funções Diretora do Núcleo de Gestão da Qualidade, do Gabinete de Auditoria, Qualidade e Gestão do Risco, em regime de substituição.
-
-Em julho de 2024, após concurso, foi nomeada Diretora do Núcleo de Gestão da Qualidade, funções que exerceu até à presente data.
+[…]
 
 12 de maio de 2026. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Luís Miguel Bernardo Farrajota.
 

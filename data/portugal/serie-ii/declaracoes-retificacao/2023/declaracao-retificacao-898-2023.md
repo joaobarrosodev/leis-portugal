@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 898/2023
 
-Nos termos do artigo 174.º do Código do Procedimento Administrativo e por ter sido publicitado com inexatidão o [Despacho n.º 10482/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10482-2023-222693753), publicado no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2023, atinente à designação de assessores para os gabinetes de apoio aos magistrados judiciais, onde se lê «Ana Luísa da Silva da Silva Santos» deve ler-se «Ana Luísa da Silva Santos».
+Nos termos do artigo 174.º do Código do Procedimento Administrativo e por ter sido publicitado com inexatidão o [Despacho n.º 10482/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10482-2023-222693753), publicado no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2023, atinente à designação de assessores para os gabinetes de apoio aos magistrados judiciais, onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de novembro de 2023. - O Vice-Presidente do Conselho Superior da Magistratura, Luís Miguel Ferreira de Azevedo Mendes.
 

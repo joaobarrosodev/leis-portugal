@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 152/2019
 
-Situado numa vertente da serra da Franqueira, e erguido no local de um anterior ermitério, o cenóbio franciscano, que deu origem ao Convento do Bom Jesus da Franqueira, foi fundado no início do século xvi, embora a primeira campanha de obras só tenha arrancado em 1563. O atual edifício resulta de uma empreitada posterior, destinada a ampliar e reformular o convento, que decorreu entre 1678 e 1708, da qual resultou a construção de um novo dormitório e da igreja barroca.
+Situado numa vertente da serra da Franqueira, e erguido no local de um anterior ermitério, o cenóbio franciscano, que deu origem ao Convento do Bom [nome], foi fundado no início do século xvi, embora a primeira campanha de obras só tenha arrancado em 1563. O atual edifício resulta de uma empreitada posterior, destinada a ampliar e reformular o convento, que decorreu entre 1678 e 1708, da qual resultou a construção de um novo dormitório e da igreja barroca.
 
 O espaço conventual que sobreviveu ao tempo, disposto em torno de um amplo claustro ajardinado centrado por um chafariz de tanque circular, foi restaurado na segunda metade do século xx, e mais tarde adaptado a turismo de habitação. Na antiga igreja conventual, de singela feição arquitetónica, destaca-se o nártex característico dos templos franciscanos, aberto por arcos redondos e encimado por nichos com esculturas de vulto representando São Francisco e Santo António. O programa barroco do interior denuncia uma campanha decorativa unitária, hoje amputada do retábulo-mor original.
 

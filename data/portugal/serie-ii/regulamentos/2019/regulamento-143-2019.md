@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Uma vez que a natureza da matéria não o justifica, não haverá lugar a consul
 
 ###### Artigo 2.º — Gestão e Funcionamento
 
-A Gestão e Funcionamento do Polidesportivo do Calvário será assegurada pelo Município de Castro Daire.
+A Gestão e Funcionamento do Polidesportivo [nome] será assegurada pelo Município de Castro Daire.
 
 ###### Artigo 3.º — Horário e período de funcionamento
 

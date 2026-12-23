@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:938000209:por
 title: Despacho (extrato) n.º 11729/2025
 short_title: null
-summary: Celebração de contrato de trabalho com Sílvia Regina Gonçalves Alves na categoria de investigadora auxiliar.
+summary: Celebração de contrato de trabalho com [nome] na categoria de investigadora auxiliar.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 11729/2025
 
-Por meu despacho de 30 de setembro de 2025, na sequência da homologação da lista definitiva de ordenação final do procedimento concursal aberto pelo Edital (extrato) n.º 7009/2025/2, publicado no Diário da República, 2.ª série, n.º 52, de 14 de março de 2025, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com período experimental, nos termos do n.º 10 do artigo 17.º do ECIC, com a doutora Sílvia Regina Gonçalves Alves, na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeto ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 185, escalão 1, previsto na carreira de Investigação Científica, com efeitos a 01 de outubro de 2025.
+Por meu despacho de 30 de setembro de 2025, na sequência da homologação da lista definitiva de ordenação final do procedimento concursal aberto pelo Edital (extrato) n.º 7009/2025/2, publicado no Diário da República, 2.ª série, n.º 52, de 14 de março de 2025, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com período experimental, nos termos do n.º 10 do artigo 17.º do ECIC, com a doutora [nome], na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeto ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 185, escalão 1, previsto na carreira de Investigação Científica, com efeitos a 01 de outubro de 2025.
 
 30 de setembro de 2025. - O Presidente, José Alexandre Pinto.
 

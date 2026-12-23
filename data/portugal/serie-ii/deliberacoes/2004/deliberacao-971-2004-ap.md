@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 971/2004 - AP. - Por deliberação de 29 de Abril de 2004 do 
 
 Autorizadas as celebrações de contratos de trabalho a termo certo, por três meses, ao abrigo do n.º 3 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para o Centro de Saúde de Sesimbra, com efeitos a partir de 10 de Maio de 2004, com os seguintes profissionais:
 
-Patrocínia da Conceição Fusco Guerra - para desempenhar funções inerentes às da categoria de auxiliar de acção médica, com a remuneração mensal de Euro 440,67.
+[nome] - para desempenhar funções inerentes às da categoria de auxiliar de acção médica, com a remuneração mensal de Euro 440,67.
 
-Francisco José Nunes Rosa e Vanda Helena Marques Paulo - para desempenharem funções inerentes às da categoria de assistente administrativo, com a remuneração mensal de Euro 617,56.
+[nome] - para desempenharem funções inerentes às da categoria de assistente administrativo, com a remuneração mensal de Euro 617,56.
 
 (Não carece de fiscalização prévia.)
 

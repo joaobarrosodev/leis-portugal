@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,6 +334,6 @@ f) Gerir e manter em funcionamento o sítio da ENSE e bem assim as restantes fon
 
 O presente Regulamento entra em vigor no dia seguinte à sua publicação.
 
-5 de dezembro de 2018. - O Conselho de Administração da Entidade Nacional para o Setor Energético, E. P. E.: Filipe Meirinho - Presidente do Conselho de Administração - José Reis - Vogal Executivo.
+5 de dezembro de 2018. - O Conselho de Administração da Entidade Nacional para o Setor Energético, E. P. E.: [nome] - Presidente do Conselho de Administração - [nome] - Vogal Executivo.
 
 311912827

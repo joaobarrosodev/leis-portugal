@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 910/2023
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 171, parte E, de 4 de setembro de 2023, pelo [Aviso n.º 16831/2023](https://diariodarepublica.pt/dr/detalhe/aviso/16831-2023-221206159) (p. 116), a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre Vander Lúcio Sanches, e tendo-se verificado uma incorreção, procede-se à sua retificação:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 171, parte E, de 4 de setembro de 2023, pelo [Aviso n.º 16831/2023](https://diariodarepublica.pt/dr/detalhe/aviso/16831-2023-221206159) (p. 116), a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre [nome], e tendo-se verificado uma incorreção, procede-se à sua retificação:
 
 Onde se lê:
 
-«Designados, nos termos do n.º 3 do artigo 9.º do [Regulamento n.º 625/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/625-2022-185897577), publicado no Diário da República, 2.ª série - n.º 132 - 11 de julho de 2022, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre Vander Lúcio Santos:»
+«Designados, nos termos do n.º 3 do artigo 9.º do [Regulamento n.º 625/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/625-2022-185897577), publicado no Diário da República, 2.ª série - n.º 132 - 11 de julho de 2022, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre [nome]:»
 
 deve ler-se:
 
-«Designados, nos termos do n.º 3 do artigo 9.º do [Regulamento n.º 625/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/625-2022-185897577), publicado no Diário da República, 2.ª série, n.º 132, de 11 de julho de 2022, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre Vander Lúcio Sanches:»
+«Designados, nos termos do n.º 3 do artigo 9.º do [Regulamento n.º 625/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/625-2022-185897577), publicado no Diário da República, 2.ª série, n.º 132, de 11 de julho de 2022, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre [nome]:»
 
 21 de novembro de 2023. - O Reitor, Álvaro José Barrigas do Nascimento.
 

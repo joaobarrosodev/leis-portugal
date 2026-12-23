@@ -4,8 +4,7 @@ id: pt:dre:2182332:por
 title: Resolução n.º 129/2000 (2.ª série)
 short_title: null
 summary: Autoriza a Caixa de Previdência dos Advogados e Solicitadores a adquirir, a título oneroso, o prédio urbano situado
-  na Rua de Mouzinho da Silveira, 26, 26-A e 26-B, na freguesia do Coração de Jesus, em Lisboa, à Petróleos de Portugal -
-  Petrogal, S. A.
+  na Rua [morada], 26-A e 26-B, na freguesia do Coração de Jesus, em Lisboa, à Petróleos de Portugal - Petrogal, S. A.
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +135,7 @@ Assim, nos termos das alíneas d) e g) do artigo 199.º, da alínea g) do n.º 1
 
 1 - Autorizar, ao abrigo do n.º 2 do artigo 83.º da [Lei n.º 28/84](https://diariodarepublica.pt/dr/detalhe/lei/28-1984-382393), de 14 de Agosto, da alínea c) do n.º 1 e do n.º 4 do artigo 114.º do [Decreto n.º 46548](https://diariodarepublica.pt/dr/detalhe/decreto/46548-1965-510263), de 23 de Setembro de 1965, e do artigo 109.º do Regulamento da Caixa de Previdência dos Advogados e Solicitadores, aprovado pela [Portaria n.º 487/83](https://diariodarepublica.pt/dr/detalhe/portaria/487-1983-311464), de 27 de Abril, com as alterações introduzidas pelas Portarias n.os [623/88](https://diariodarepublica.pt/dr/detalhe/portaria/623-1988-370258), de 8 de Setembro, e [884/94](https://diariodarepublica.pt/dr/detalhe/portaria/884-1994-600136), de 1 de Outubro, a Caixa de Previdência dos Advogados e Solicitadores a adquirir o imóvel a seguir descrito e identificado:
 
-Prédio urbano situado na Rua de Mouzinho da Silveira, 26, 26-A e 26-B, na freguesia do Coração de Jesus, em Lisboa, descrito sob o n.º 00261/150920, da freguesia do Coração de Jesus, na 5.ª Conservatória do Registo Predial de Lisboa, com o artigo de matriz predial urbana n.º 632, pelo preço de 1 850 000$00, à Petróleos de Portugal - Petrogal, S. A.
+Prédio urbano situado na Rua [morada], 26-A e 26-B, na freguesia do Coração de Jesus, em Lisboa, descrito sob o n.º 00261/150920, da freguesia do Coração de Jesus, na 5.ª Conservatória do Registo Predial de Lisboa, com o artigo de matriz predial urbana n.º 632, pelo preço de 1 850 000$00, à Petróleos de Portugal - Petrogal, S. A.
 
 2 - O pagamento do preço da aquisição será efectuado no momento da assinatura da escritura de compra e venda.
 

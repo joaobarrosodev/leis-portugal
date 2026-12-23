@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ EB de Cortiçadas de Lavre
 
 EB de Lavre
 
-EB de Santiago de Escoural
+[nome]
 
 EB de Vale de Figueira
 
@@ -253,7 +255,7 @@ c) Para o pessoal docente e não docente, a opção vegetariana é disponibiliza
 
 6 - A composição do almoço:
 
-I. Sopa de produtos hortícolas, tendo por base batata, legumes e/ou leguminosas, ou canja (uma vez por mês);
+[nome] de produtos hortícolas, tendo por base batata, legumes e/ou leguminosas, ou canja (uma vez por mês);
 
 II. Prato de pescado, carne, ovo ou à base de leguminosas e cereais, servidos alternadamente, acompanhados de arroz, massa, batata ou leguminosas e de produtos hortícolas crus e/ou confecionados;
 

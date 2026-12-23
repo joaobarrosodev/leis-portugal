@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 653/2003 - AP
 
-Deliberação n.º 653/2003 - AP. - O conselho de administração do Hospital de D. Estefânia, em 26 de Março de 2003, no uso de competência delegada pelo despacho n.º 21 428/2002 (2.ª série) do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro, deliberou proceder à nomeação do Dr. Francisco da Cunha Oliveira, administrador hospitalar de 2.ª classe, em regime de substituição como administrador hospitalar de 1.ª classe, com todas as consequências inerentes, para lugar vago, devido à nomeação da Dr.ª Maria Fernanda Rodrigues de Oliveira Barra Gíria como administradora-delegada do Hospital de D. Estefânia.
+Deliberação n.º 653/2003 - AP. - O conselho de administração do Hospital de D. Estefânia, em 26 de Março de 2003, no uso de competência delegada pelo despacho n.º 21 428/2002 (2.ª série) do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro, deliberou proceder à nomeação do Dr. [nome], administrador hospitalar de 2.ª classe, em regime de substituição como administrador hospitalar de 1.ª classe, com todas as consequências inerentes, para lugar vago, devido à nomeação da Dr.ª [nome] como administradora-delegada do Hospital de D. Estefânia.
 
 A presente nomeação produz efeito a 1 de Abril de 2003.
 

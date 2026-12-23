@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -279,7 +281,7 @@ d) Ocupação de ossários;
 
 6 - É da responsabilidade da entidade requisitante quaisquer danos provocados na estrutura do tenda e/ou palco móvel desde a saída do armazém da Junta de Freguesia até à sua entrada.
 
-7 - A tenda e/ou o palco móvel são cedidos gratuitamente às entidades da freguesia (Comissão Fabriqueira da Paróquia do Capelo, Impérios da Freguesia, Associação Hípica Faialense, Associação Amigos do Farol dos Capelinhos, Casa do Povo, etc.) e ao Município da Horta bem como o transporte, contudo, a montagem e desmontagem são efetuadas pelo requisitante tal como indicado no ponto 5 do artigo 9.º Relativamente às entidades comerciais da freguesia, após decisão do executivo, poderá ser cedido gratuitamente, no entanto, o requisitante é responsável por assegurar o transporte, montagem e desmontagem.
+7 - A tenda e/ou o palco móvel são cedidos gratuitamente às entidades da freguesia (Comissão [nome], Impérios da Freguesia, Associação Hípica Faialense, Associação Amigos do Farol dos Capelinhos, Casa do Povo, etc.) e ao Município da Horta bem como o transporte, contudo, a montagem e desmontagem são efetuadas pelo requisitante tal como indicado no ponto 5 do artigo 9.º Relativamente às entidades comerciais da freguesia, após decisão do executivo, poderá ser cedido gratuitamente, no entanto, o requisitante é responsável por assegurar o transporte, montagem e desmontagem.
 
 8 - A Junta de Freguesia do Capelo reserva-se o direito de não autorizar a utilização da tenda e/ou palco móvel caso verifique que não existem condições mínimas de segurança ou pessoal adequado para a montagem e operação.
 

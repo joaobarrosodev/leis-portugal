@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1603/2009
 
-Rectificação ao despacho datado de 5 de Junho de 2009, do Presidente do Conselho Geral Transitório, publicado no Diário da República, 2.ª Série, n.º 114 de 16 de Junho de 2009, onde se lê: "...nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e no artigo 5.º da Portaria n.º 604/2008 de 9 de Julho, o Professor Titular Rui Serafim Ribeiro da Silva, após ter tomado posse perante o Conselho Geral Transitório, em 16 de Abril de 2009 e até final do ano lectivo 2012/2013." deve ler-se: "...nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e no artigo 5.º da Portaria n.º 604/2008 de 9 de Julho, o Professor Titular Rui Serafim Ribeiro da Silva, tomou posse perante o Conselho Geral Transitório, como Director, em 16 de Abril de 2009 para o quadriénio 2009/2013.".
+Rectificação ao despacho datado de 5 de Junho de 2009, do Presidente do Conselho Geral Transitório, publicado no Diário da República, 2.ª Série, n.º 114 de 16 de Junho de 2009, onde se lê: "...nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e no artigo 5.º da Portaria n.º 604/2008 de 9 de Julho, o Professor Titular [nome], após ter tomado posse perante o Conselho Geral Transitório, em 16 de Abril de 2009 e até final do ano lectivo 2012/2013." deve ler-se: "...nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e no artigo 5.º da Portaria n.º 604/2008 de 9 de Julho, o Professor Titular [nome], tomou posse perante o Conselho Geral Transitório, como Director, em 16 de Abril de 2009 para o quadriénio 2009/2013.".
 
 23 de Junho de 2009. - O Presidente do Conselho Geral Transitório, José Manuel Sousa Cruz.
 

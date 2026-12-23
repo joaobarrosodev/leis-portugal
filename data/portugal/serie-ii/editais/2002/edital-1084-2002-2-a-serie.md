@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,19 +250,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri é a seguinte:
 
-Presidente - João Alberto Gaspar Barros, técnico principal.
+Presidente - [nome], técnico principal.
 
 Vogais efectivos:
 
-Abílio de Jesus Afonso, assistente administrativo especialista.
+[nome], assistente administrativo especialista.
 
-Fernando Manuel Teixeira Rodrigues, técnico profissional de 1.ª classe.
+[nome], técnico profissional de 1.ª classe.
 
 Vogais suplentes:
 
-António Pedro Caetano Monteiro, técnico profissional especialista.
+[nome], técnico profissional especialista.
 
-Valdemar José Barreira, técnico profissional de 2.ª classe.
+[nome], técnico profissional de 2.ª classe.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

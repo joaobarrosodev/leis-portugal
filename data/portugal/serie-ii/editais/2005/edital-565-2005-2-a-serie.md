@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 565/2005 (2.ª série)
 
-Edital n.º 565/2005 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [1507/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1507-2004-349743), de 30 de Dezembro (curso de Ortoprotesia), para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2005-2006, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador Manuel de Almeida Correia, presidente do conselho directivo da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL ), tendo em conta as deliberações do conselho científico da ESTeSL, e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2005-2006 para o acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados:
+Edital n.º 565/2005 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [1507/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1507-2004-349743), de 30 de Dezembro (curso de Ortoprotesia), para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2005-2006, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador [nome], presidente do conselho directivo da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL ), tendo em conta as deliberações do conselho científico da ESTeSL, e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2005-2006 para o acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados:
 
 Análises Clínicas e Saúde Pública;
 
@@ -354,23 +356,23 @@ Carris - autocarros n.os 5, 10, 25, 44 e 114 (ala norte).
 
 8 - Constituição do júri:
 
-Presidente - Ana Margarida Costa Veiga, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais:
 
-Luís Jorge de Oliveira Carrasco Lança, professor-adjunto.
+[nome], professor-adjunto.
 
-Teresa Denis Silva, professora-adjunta.
+[nome], professora-adjunta.
 
-Susana Patrícia da Costa Viegas, assistente.
+[nome], assistente.
 
-Fernando Nuno Campos Cunha-Bellém, assistente.
+[nome], assistente.
 
-Nuno Alexandre Costa Machado, assistente.
+[nome], assistente.
 
-Pedro Jorge Lapa Rebelo, assistente.
+[nome], assistente.
 
-Dr.ª Ana Paula de Jesus Silva.
+Dr.ª [nome].
 
 9 - Horário de funcionamento - as aulas terão lugar, preferencialmente, em dias úteis, a partir das 15 horas, nas instalações da Escola, Avenida de D. João II, lote 4.69.01, 1990-096 Lisboa.
 

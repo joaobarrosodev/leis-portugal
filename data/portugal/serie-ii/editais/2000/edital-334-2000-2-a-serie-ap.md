@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Faz público que a Assembleia Municipal de Ovar, em sua reunião de 12 de Maio d
 
 E para constar, se passou este edital e outros de igual teor que vão ser afixados nos lugares de estilo, Câmara Municipal de Ovar, sedes das juntas de freguesia, e publicado nos diversos jornais regionais do concelho de Ovar.
 
-E eu, Maria do Céu Ventura Oliveira Sá e Cunha, substituta legal do director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], substituta legal do director do Departamento Administrativo e Financeiro, o subscrevi.
 
 12 de Julho de 2000. - O Presidente da Câmara, Armando França Rodrigues Alves.
 

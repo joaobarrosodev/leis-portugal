@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ Onde se lê «Sistema Integrado de Avaliação e Gestão do Desempenho na Admini
 
 Onde se lê «Protecção na parentalidade (Código do Trabalho aprovado pela [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 22 de Fevereiro, artigos 33.º a 65.º; [Decreto-Lei n.º 89/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2009-603958), de 9 de Abril; [Decreto-Lei n.º 91/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2009-603961), de 9 de Abril).» deve ler-se «Protecção na parentalidade (Código do Trabalho aprovado pela [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, artigos 33.º a 65.º; [Decreto-Lei n.º 89/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2009-603958), de 9 de Abril; [Decreto-Lei n.º 91/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2009-603961), de 9 de Abril).».
 
-11 de Fevereiro de 2010. - O Membro do Conselho de Gestão, Miguel Ayala Boto.
+11 de Fevereiro de 2010. - O Membro do Conselho de Gestão, [nome].
 
 202907377

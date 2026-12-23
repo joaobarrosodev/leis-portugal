@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1125042:por
 title: Portaria n.º 263/2011
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata Luís Pedro Pinto Proença Mendes
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Marinha:
 
-28684 Luís Pedro Pinto Proença Mendes (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Dezembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 21273 capitão-de-mar-e-guerra da classe de Marinha José Luís dos Santos Alcobia, ficando colocado na 1.ª posição remuneratória do novo posto.
+[número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Dezembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] capitão-de-mar-e-guerra da classe de Marinha [nome], ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 23784 capitão-de-mar-e-guerra da classe de Marinha José Rafael Salvado de Figueiredo.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Marinha [nome].
 
 17-01-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

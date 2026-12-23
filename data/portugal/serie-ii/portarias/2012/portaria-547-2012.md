@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais ADMAER
 
 Tenente:
 
-ALF ADMAER Q 130557-D, Andreia Cristina Pinto Monteiro CA
+ALF ADMAER Q [número], [nome]
 
-ALF ADMAER Q 132993-G, Sérgio Cláudio Cruz Domingos BALUM
+ALF ADMAER Q [número], [nome]
 
-ALF ADMAER Q 132941-D, David José Gomes BA6
+ALF ADMAER Q [número], [nome] BA6
 
-ALF ADMAER Q 133776-K, Paulo Vítor Borges Lopes BA11
+ALF ADMAER Q [número], [nome] BA11
 
 Contam a antiguidade desde 31 de outubro de 2012.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206436644

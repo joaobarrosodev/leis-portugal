@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75010066:por
 title: Regulamento n.º 715/2016
 short_title: null
-summary: Regulamento do Parque D. Carlos I e da Mata Rainha D. Leonor
+summary: Regulamento do Parque D. Carlos I e da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,17 +121,17 @@ validation:
 
 # Regulamento n.º 715/2016
 
-Regulamento do Parque D. Carlos I e da Mata Rainha D. Leonor
+Regulamento do Parque D. Carlos I e da [nome]
 
 Vítor Manuel Calisto Marques, Presidente da União das Freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório,
 
-Torna público, que nos termos e para os efeito do disposto no artigo 56.º da Lei 75/2013, de 12 de setembro e no usa das competências que lhe são conferidas nos termos da alínea g) do n.º 1 do artigo 18.º da mesma lei, que foi aprovado em sessão da Assembleia de Freguesia, realizada a 27 de junho de 2016, sob proposta da Junta de Freguesia na sua reunião de 17 de junho de 2016, o "Regulamento do Parque D. Carlos I e da Mata Rainha D. Leonor", cuja publicação do início do procedimento, teve lugar no dia 03 de maio de 2016, através da sua publicação na 2.ª série do Diário da República n.º 85, pelo período de 30 dias, para consulta publica.
+Torna público, que nos termos e para os efeito do disposto no artigo 56.º da Lei 75/2013, de 12 de setembro e no usa das competências que lhe são conferidas nos termos da alínea g) do n.º 1 do artigo 18.º da mesma lei, que foi aprovado em sessão da Assembleia de Freguesia, realizada a 27 de junho de 2016, sob proposta da Junta de Freguesia na sua reunião de 17 de junho de 2016, o "Regulamento do Parque D. Carlos I e da [nome]", cuja publicação do início do procedimento, teve lugar no dia 03 de maio de 2016, através da sua publicação na 2.ª série do Diário da República n.º 85, pelo período de 30 dias, para consulta publica.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, em conformidade com a versão que abaixo se republica.
 
 1 de julho de 2016. - O Presidente da Junta, Vítor Manuel Calisto Marques.
 
-Regulamento do Parque D. Carlos I e da Mata Rainha D. Leonor
+Regulamento do Parque D. Carlos I e da [nome]
 
 Preâmbulo
 
@@ -141,11 +143,11 @@ Assim:
 
 - Considerando o quadro legal de atribuições de competências das Autarquias Locais conferido pela [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com as alterações introduzidas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em que às Freguesias incumbe, em geral, prosseguir os interesses próprios, comuns e específicos das populações respetivas;
 
-- Considerando que a Junta de Freguesia da União das Freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório tem a seu cargo a manutenção, conservação e reparação dos espaços verdes e envolventes do Parque D. Carlos I e Mata Rainha D. Leonor, bem como dos equipamentos que ali se encontram instalados;
+- Considerando que a Junta de Freguesia da União das Freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório tem a seu cargo a manutenção, conservação e reparação dos espaços verdes e envolventes do Parque D. Carlos I e [nome], bem como dos equipamentos que ali se encontram instalados;
 
 - Considerando que o Parque e a Mata representam para a comunidade de Caldas da Rainha um meio privilegiado de promoção para a saúde pública, educação e do bem estar;
 
-- Considerando que a Junta de Freguesia é uma das entidades a quem compete criar e cimentar condições para a fruição cultural e social que correspondam às necessidades da sociedade civil e porque o Parque D. Carlos I e a Mata Rainha D. Leonor reúnem condições ímpares de caraterísticas geológicas e ambientais com as valências de parque de estacionamento, parque de merendas, parque infantil, áreas de circulação pedonal, campos de ténis e zonas verdes de enquadramento;
+- Considerando que a Junta de Freguesia é uma das entidades a quem compete criar e cimentar condições para a fruição cultural e social que correspondam às necessidades da sociedade civil e porque o Parque D. Carlos I e a [nome] reúnem condições ímpares de caraterísticas geológicas e ambientais com as valências de parque de estacionamento, parque de merendas, parque infantil, áreas de circulação pedonal, campos de ténis e zonas verdes de enquadramento;
 
 Ao abrigo do poder regulamentar das Autarquias Locais conferido pelo artigo 241.º da Constituição da República, a Junta de Freguesia elaborou o presente Regulamento.
 
@@ -161,13 +163,13 @@ O presente Regulamento tem por Lei habilitante a alínea e), do artigo 9.º, art
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento tem como objetivo estabelecer as normas disciplinadoras da utilização, conservação e manutenção do Parque D. Carlos I e da Mata Rainha D. Leonor.
+O presente Regulamento tem como objetivo estabelecer as normas disciplinadoras da utilização, conservação e manutenção do Parque D. Carlos I e da [nome].
 
 ###### Artigo 3.º — Âmbito de aplicação
 
 O presente Regulamento aplica-se a:
 
-Ao Parque D. Carlos I e à Mata Rainha D. Leonor aqui designados por Parque e Mata;
+Ao Parque D. Carlos I e à [nome] aqui designados por Parque e Mata;
 
 ### CAPÍTULO II — Disposições gerais
 

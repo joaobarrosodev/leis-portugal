@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1022/2001 - AP. - Por deliberação do conselho de administração do Hospital Doutor José Maria Grande, em Portalegre, de 14 de Fevereiro de 2000:
 
-Érico da Silveira Alves, chefe de serviço de psiquiatria - autorizada a renovação da comissão de serviço como director do serviço de psiquiatria, com efeitos a 1 de Março de 2000.
+[nome], chefe de serviço de psiquiatria - autorizada a renovação da comissão de serviço como director do serviço de psiquiatria, com efeitos a 1 de Março de 2000.
 
 23 de Abril de 2001. - O Administrador-Delegado, José Hermano Bravo Cosinha.

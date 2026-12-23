@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2041325:por
 title: Declaração de Rectificação n.º 680/2009
 short_title: null
-summary: Celebração de contratos de trabalho em funções públicas por tempo indeterminado com Teresa Maria da Silva Pereira,
-  Ana Marisa da Fonseca Carvalho, Maria Teresa Cruz Pedro, Cláudia Luísa Pereira Costa e Maria da Conceição Dinis Pereira
-  Zacarias como assistentes administrativos principais
+summary: Celebração de contratos de trabalho em funções públicas por tempo indeterminado com [nome], [nome], [nome], [nome]
+  como assistentes administrativos principais
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 680/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 16 de 23.01.09, o Despacho n.º 3172/2009, onde se lê: "foram autorizados as celebrações dos contratos administrativos de provimento, precedidos de concurso, com Teresa Maria da Silva Pereira, Ana Marisa da Fonseca Carvalho, Maria Teresa Cruz Pedro, Cláudia Luísa Pereira Costa e Maria da Conceição Dinis Pereira Zacarias Carreiro, como Assistentes Administrativos Principais, para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 01.01.2009, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02. auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.", deve ler-se: "foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedidos de concurso, com Teresa Maria da Silva Pereira, Ana Marisa da Fonseca Carvalho, Maria Teresa Cruz Pedro, Cláudia Luísa Pereira Costa e Maria da Conceição Dinis Pereira Zacarias Carreiro, como Assistentes Administrativos Principais, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 16 de 23.01.09, o Despacho n.º 3172/2009, onde se lê: "foram autorizados as celebrações dos contratos administrativos de provimento, precedidos de concurso, com [nome], [nome], [nome], [nome], como Assistentes Administrativos Principais, para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 01.01.2009, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02. auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.", deve ler-se: "foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedidos de concurso, com [nome], [nome], [nome], [nome], como Assistentes Administrativos Principais, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.
 
 (Não carece de fiscalização prévia)
 

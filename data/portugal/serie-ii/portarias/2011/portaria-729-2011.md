@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1583717:por
 title: Portaria n.º 729/2011
 short_title: null
-summary: Autoriza a Carlos Veiga Fernandes e Filhos, Lda., a efectuar a totalidade das reservas de petróleo a que se encontra
-  obrigada na Entidade Gestora das Reservas Estratégicas de Produtos Petrolíferos, E. P. E.
+summary: Autoriza a [nome], Lda., a efectuar a totalidade das reservas de petróleo a que se encontra obrigada na Entidade
+  Gestora das Reservas Estratégicas de Produtos Petrolíferos, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 O [Decreto-Lei n.º 10/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2001-344926), de 23 de Janeiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 339-D/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-d-2001-421437), de 28 de Dezembro, prevê no seu artigo 10.º que as entidades obrigadas a constituir reservas de petróleo possam ser autorizadas, por motivos de força maior, a substituir, total ou parcialmente, essa obrigação de manutenção de reservas próprias pelo pagamento do montante correspondente à Entidade Gestora das Reservas Estratégicas de Produtos Petrolíferos, E. P. E. (EGREP).
 
-Ao abrigo desta disposição, a Carlos Veiga Fernandes e Filhos, Lda., requereu tal autorização, excepcionalmente, pelo período de 12 meses, invocando falta de capacidade de armazenagem própria no território nacional.
+Ao abrigo desta disposição, a [nome], Lda., requereu tal autorização, excepcionalmente, pelo período de 12 meses, invocando falta de capacidade de armazenagem própria no território nacional.
 
 Assim, ao abrigo do n.º 2 do artigo 10.º do [Decreto-Lei n.º 10/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2001-344926), de 23 de Janeiro, com a redacção dada pelo [Decreto-Lei n.º 339-D/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-d-2001-421437), de 28 de Dezembro:
 
 Manda o Governo, pelo Ministro da Economia e do Emprego, o seguinte:
 
-1.º É autorizada a Carlos Veiga Fernandes e Filhos, Lda., a efectuar a totalidade das reservas de petróleo a que se encontra obrigada na Entidade Gestora das Reservas Estratégicas de Produtos Petrolíferos, E. P. E. (EGREP), mediante o pagamento do montante correspondente, por ter sido reconhecida a falta de capacidade de armazenagem no território nacional.
+1.º É autorizada a [nome], Lda., a efectuar a totalidade das reservas de petróleo a que se encontra obrigada na Entidade Gestora das Reservas Estratégicas de Produtos Petrolíferos, E. P. E. (EGREP), mediante o pagamento do montante correspondente, por ter sido reconhecida a falta de capacidade de armazenagem no território nacional.
 
 2.º A autorização a que respeita o número anterior é concedida pelo prazo de 12 meses a partir de 1 de Outubro de 2011.
 

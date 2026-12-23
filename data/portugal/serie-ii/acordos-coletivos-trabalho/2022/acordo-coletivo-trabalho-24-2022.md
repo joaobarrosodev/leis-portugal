@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -315,29 +317,29 @@ Domingos Bragança, na qualidade de Presidente da Câmara Municipal de Guimarãe
 
 Pelas Associações Sindicais:
 
-Francisco Freitas Matos, na qualidade de membro da Direção Nacional e mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
+[nome], na qualidade de membro da Direção Nacional e mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 
-Nuno Ricardo Pereira da Silva Braga, na qualidade de membro da Direção Nacional e mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
+[nome], na qualidade de membro da Direção Nacional e mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 
-Orlando Sérgio Machado Gonçalves, na qualidade de coordenador, membro da Direção e mandatário do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
+[nome], na qualidade de coordenador, membro da Direção e mandatário do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
 
-Helena Sofia Pinheiro Peixoto, na qualidade de membro da Direção e mandatária do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
+[nome], na qualidade de membro da Direção e mandatária do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
 
-Pedro Miguel Lopes de Oliveira, na qualidade de Presidente do SNPM - Sindicato Nacional das Polícias Municipais
+[nome], na qualidade de Presidente do SNPM - Sindicato Nacional das Polícias Municipais
 
-Pedro Jorge Moreira de Magalhães, na qualidade de membro da Direção e mandatário do SNPM - Sindicato Nacional das Polícias Municipais
+[nome], na qualidade de membro da Direção e mandatário do SNPM - Sindicato Nacional das Polícias Municipais
 
-Manuel da Silva Braga, na qualidade de membro do Secretariado Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
+[nome], na qualidade de membro do Secretariado Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Maria Dulce Rocha Pinto Cancela, na qualidade de Presidente do STAAEZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte
+[nome], na qualidade de Presidente do STAAEZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte
 
-Maria Helena Correia da Silva Rodrigues, na qualidade de Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
+[nome], na qualidade de Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Dulce Maria dos Santos Figueiredo, na qualidade de membro da Direção e mandatária do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
+[nome], na qualidade de membro da Direção e mandatária do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Orlando Sérgio Machado Gonçalves, na qualidade de mandatário do STFPSC - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro
+[nome], na qualidade de mandatário do STFPSC - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro
 
-Helena Sofia Pinheiro Peixoto, na qualidade de mandatária do STFPSC - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro
+[nome], na qualidade de mandatária do STFPSC - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro
 
 Depositado em 21 de junho de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 25/2022, a fls. 36 e 37 do Livro n.º 3.
 

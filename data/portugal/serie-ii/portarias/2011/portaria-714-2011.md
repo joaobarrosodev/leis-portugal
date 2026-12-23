@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1724139:por
 title: Portaria n.º 714/2011
 short_title: null
-summary: Manda que o COR PA RES-QPfe (018043-C) João Pereira Martins passe à reforma
+summary: Manda que o COR PA RES-QPfe ([número]) [nome] passe à reforma
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais PA
 
-COR - PA RES-QPfe - 018043-C - João Pereira Martins - MOB.
+COR - PA RES-QPfe - [número] - [nome] - MOB.
 
 Conta esta situação desde 21AGO2011.
 
 Transita para o ARQC desde a mesma data.
 
-29 de Agosto de 2011. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director Interino, José Alberto Fangueiro da Mata, COR/PILAV.
+29 de Agosto de 2011. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director Interino, [nome], COR/PILAV.
 
 205071178

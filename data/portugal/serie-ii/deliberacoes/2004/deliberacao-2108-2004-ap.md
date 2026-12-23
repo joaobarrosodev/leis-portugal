@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 2108/2004 - AP. - Por deliberação do conselho de administração de 10 de Setembro de 2004, ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 8 de Outubro de 2004, foram renovados os contratos de trabalho a termo certo, como auxiliares de acção médica, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir das datas indicadas:
 
-Cláudia Cristina Varela da Cruz Borges - 20 de Outubro de 2004.
+[nome] - 20 de Outubro de 2004.
 
-Paula Maria Caldeira - 7 de Outubro de 2004.
+[nome] - 7 de Outubro de 2004.
 
-Regina Maria Pimentel Ventura - 12 de Outubro de 2004.
+[nome] - 12 de Outubro de 2004.
 
-Teresa Isabel Nepomuceno Ferreira da Silva - 19 de Outubro de 2004.
+[nome] - 19 de Outubro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

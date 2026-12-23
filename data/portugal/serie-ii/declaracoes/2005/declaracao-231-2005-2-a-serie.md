@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Cópia de parte da acta da reunião ordinária da Assembleia Municipal de Palmel
 
 Não havendo mais intervenções, o presidente da mesa coloca a proposta à votação, tendo sido aprovada, por unanimidade, com 26 votos a favor (13 da CDU, 10 do PS e 3 do PSD). Aprovado em minuta.
 
-Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 0 horas e 10 minutos do dia 10 de Março, tendo sido lavrada a presente acta, que eu, Eduardo Assunção Pereira, redigi e subscrevi."
+Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 0 horas e 10 minutos do dia 10 de Março, tendo sido lavrada a presente acta, que eu, [nome], redigi e subscrevi."
 
 Está conforme.
 
@@ -141,7 +143,7 @@ Sr.ª Presidente da Câmara diz que de momento não poderá responder e se quise
 
 Não havendo mais intervenções, o Sr. Presidente da Mesa coloca a proposta à votação, tendo sido aprovada por unanimidade com 25 votos a favor (12 da CDU, 8 do PS e 3 do PSD). Aprovado em minuta.
 
-Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 23 horas do dia 5 de Abril de 2005, tendo sido lavrada a presente acta, que eu, Eduardo Assunção Pereira, redigi e subscrevi.
+Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 23 horas do dia 5 de Abril de 2005, tendo sido lavrada a presente acta, que eu, [nome], redigi e subscrevi.
 
 5 de Abril de 2005. - (Assinaturas ilegíveis.)"
 

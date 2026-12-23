@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,9 +132,9 @@ Assim:
 
 Nos termos da alínea d) do n.º 1 do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar a mestre Maria Tereza da Costa Cavaco Guerreiro Valério do cargo de gestora da Intervenção Operacional da Administração Pública, para o qual havia sido nomeada pela [Resolução do Conselho de Ministros n.º 17/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2005-624783), de 19 de Janeiro.
+1 - Exonerar a mestre [nome] do cargo de gestora da Intervenção Operacional da Administração Pública, para o qual havia sido nomeada pela [Resolução do Conselho de Ministros n.º 17/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2005-624783), de 19 de Janeiro.
 
-2 - Nomear, sob proposta do Ministro de Estado e das Finanças, para exercer o cargo de gestor da Intervenção Operacional da Administração Pública, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 Abril, e atento o estabelecido no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, o licenciado Nuno Ribeiro de Matos Venade, cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante, sendo-lhe atribuída a remuneração correspondente à de presidente de conselho de administração de empresa pública do grupo B, nível 1.
+2 - Nomear, sob proposta do Ministro de Estado e das Finanças, para exercer o cargo de gestor da Intervenção Operacional da Administração Pública, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 Abril, e atento o estabelecido no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, o licenciado [nome], cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante, sendo-lhe atribuída a remuneração correspondente à de presidente de conselho de administração de empresa pública do grupo B, nível 1.
 
 3 - Determinar que a presente resolução produza os seus efeitos a partir da data da sua aprovação.
 
@@ -140,7 +142,7 @@ Nos termos da alínea d) do n.º 1 do artigo 199.º da Constituição, o Conselh
 
 Curriculum vitae (resumido)
 
-Nome - Nuno Ribeiro de Matos Venade, 42 anos, casado (três filhos).
+Nome - [nome], 42 anos, casado (três filhos).
 
 Funções actuais - docente da Escola de Direito da Universidade do Minho, responsável pela regência de cursos de Direito Comunitário e da União Europeia.
 

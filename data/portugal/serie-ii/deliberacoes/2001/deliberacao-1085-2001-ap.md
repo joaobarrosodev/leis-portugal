@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,25 +90,25 @@ Renovado o regime de tempo acrescido de quarenta e duas horas semanais, aos segu
 
 1 de Junho de 2001:
 
-Maria João Taia Cascais Viegas dos Santos.
+[nome].
 
-Paula Cristina Fonseca da Costa Vale Loureiro.
+[nome].
 
 1 de Julho de 2001:
 
-José Manuel dos Santos Loureiro.
+[nome].
 
-Maria Edite Alves Nunes.
+[nome].
 
-Maria Helena de Brito Valente Rocha.
+[nome].
 
-Maria Oliveira Augusto.
+[nome].
 
-Maria Teresa Lopes Anjos Machado.
+[nome].
 
 A partir de 1 de Agosto de 2001:
 
-Luís António Marques Polido.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

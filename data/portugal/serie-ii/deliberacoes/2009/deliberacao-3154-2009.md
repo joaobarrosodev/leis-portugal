@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,17 +85,17 @@ validation:
 
 # Deliberação n.º 3154/2009
 
-Considerando a nomeação do Dr. Pedro Vasco Grilo da Costa Leite como dirigente em outro Organismo, por deliberação do Conselho Directivo, de 25 de Setembro de 2009, o júri do procedimento concursal aberto conforme aviso n.º 6333/2009, publicado no Diário da República, 2.ª série, n.º 156, de 13 de Agosto, tal como constituído para a área funcional A.7, passa a ter a seguinte composição:
+Considerando a nomeação do Dr. [nome] como dirigente em outro Organismo, por deliberação do Conselho Directivo, de 25 de Setembro de 2009, o júri do procedimento concursal aberto conforme aviso n.º 6333/2009, publicado no Diário da República, 2.ª série, n.º 156, de 13 de Agosto, tal como constituído para a área funcional A.7, passa a ter a seguinte composição:
 
-Presidente: Maria Francisca Cabral Cordovil
+Presidente: [nome]
 
-1.º Vogal: Fernando Jorge do Nascimento Pires Nogueira
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Maria Teresa Pereira de Oliveira
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Sofia Alexandra Figueiredo Moure Pinha
+2.º Vogal suplente: [nome]
 
 11 de Novembro de 2009. - O Vice-Presidente do Conselho Directivo, Eliseu Fernandes.
 

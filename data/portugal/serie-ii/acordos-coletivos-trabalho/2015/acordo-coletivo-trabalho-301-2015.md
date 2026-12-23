@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +109,13 @@ Considerando que a Junta de Freguesia de Mina de Água, demonstra o seu empenho 
 
 Pelo Empregador Público:
 
-Joaquim Marques da Rocha, Presidente da Junta de Freguesia de Mina de Água.
+[nome], Presidente da Junta de Freguesia de Mina de Água.
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Mário Henriques dos Santos, na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP;
+[nome], na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP;
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário e dirigente sindical do SINTAP
+[nome], na qualidade de Mandatário e dirigente sindical do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -569,15 +571,15 @@ Resolução de conflitos coletivos
 
 Pelo Empregador Público:
 
-Joaquim Marques da Rocha, Presidente da Junta de Freguesia de Mina de Água.
+[nome], Presidente da Junta de Freguesia de Mina de Água.
 
 Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Mário Henriques dos Santos, na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP.
+[nome], na qualidade de Mandatário e membro do Secretariado Nacional do SINTAP.
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário e dirigente sindical do SINTAP.
+[nome], na qualidade de Mandatário e dirigente sindical do SINTAP.
 
 Depositado em 17 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 271/2015, a fls. 70 do Livro n.º 1.
 

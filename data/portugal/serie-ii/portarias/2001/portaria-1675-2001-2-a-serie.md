@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,17 +110,17 @@ Quadro de oficiais NAV:
 
 Tenente-coronel:
 
-MAJ NAV Q 017833-A, Benjamim dos Santos Alves - AFA.
+MAJ NAV Q [número], [nome] - AFA.
 
-MAJ NAV Q 017838-B, José Azinheiro Figueira - EMFA.
+MAJ NAV Q [número], [nome] - EMFA.
 
-MAJ NAV ADCN 013965-D, António Humberto Sousa da Cunha - GREGACOR.
+MAJ NAV ADCN [número], [nome] - GREGACOR.
 
-MAJ NAV ADCN 013959-K, António Manuel Gonçalves Fernandes de Barros - CSATUEO.
+MAJ NAV ADCN [número], [nome] - CSATUEO.
 
-MAJ NAV ADCN 017834-K José Rogério Pereira Carreira - QGAIA.
+MAJ NAV ADCN [número] [nome] - QGAIA.
 
-MAJ NAV Q 013962, Fernando Alves Martins - COFA.
+MAJ NAV Q [número], [nome] - COFA.
 
 Ficam na situação de supranumerários relativamente ao quadro especial, nos termos do n.º 3 do artigo 25.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho.
 

@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1171008104:por#n-6'
     detail: 6 - A presente Deliberação revoga a [Deliberação n.º 538/2026], de 6 de maio, publicado no Diário da República,
       2.ª série, n.º 87, de 06 de maio de 2026.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ validation:
 
 1 - Ao abrigo do disposto nos n.os3 e 5 do artigo 44.º e dos artigos 46.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação, por último, do [Decreto-Lei n.º 11/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800), de 10 de fevereiro, concatenado com o disposto nos n.os5 e 6 do artigo 5.º e n.º 2 do artigo 6.º, ambos do Anexo do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), de 28 de agosto, na redação, por último, do [Decreto-Lei n.º 117/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938), de 5 de novembro, nos n.os1 e 6 do artigo 21.º, no n.º 2 do artigo 23.º, ambos da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação, por último, do [Decreto-Lei n.º 61/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), de 23 de setembro, no artigo 1.º e seguintes dos Estatutos da AGSE, I. P., aprovados em anexo à [Portaria n.º 296-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2025-934422119), de 5 de setembro, e o n.º 1 do Despacho n.º 4202/2026, de 26 de março de 2026, publicado no DRE II S, n.º 63, de 31 de março, o conselho diretivo da Agência para a Gestão do Sistema Educativo, I. P. (AGSE, I. P.):
 
-1.1 - Delega e subdelega no Presidente da AGSE, I. P., Dr. António Raúl da Costa Tôrres Capaz Coelho, com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
+1.1 - Delega e subdelega no Presidente da AGSE, I. P., Dr. [nome], com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
 
 a) Departamento de Desempenho e Conformidade Organizacional;
 
@@ -221,7 +223,7 @@ c) Departamento de Regimes Especiais;
 
 d) Unidade de Apoio ao Conselho Diretivo.
 
-1.1.1 - Mais delega e subdelega no Presidente da AGSE, I. P., Dr. António Raúl da Costa Tôrres Capaz Coelho:
+1.1.1 - Mais delega e subdelega no Presidente da AGSE, I. P., Dr. [nome]:
 
 a) A competência para designar mandatários, em juízo e fora dele, incluindo com o poder de substabelecer, nos termos da alínea n) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual;
 
@@ -263,13 +265,13 @@ xvii) Conceder bolsas no âmbito de programas de formação aprovados por despac
 
 c) Dar posse ao pessoal dirigente e assinar os termos de aceitação.
 
-1.2 - Delega e subdelega na Vice-Presidente da AGSE, I. P., Dra. Salomé Augusto Branco, com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
+1.2 - Delega e subdelega na Vice-Presidente da AGSE, I. P., Dra. [nome], com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
 
 a) Unidade FCCN - Serviços Digitais da Educação;
 
 b) Em ASI - Equipa Multidisciplinar de Apoio aos Sistemas de Informação.
 
-1.2.1 - Mais delega e subdelega na Vice-Presidente da AGSE, I. P, Dra. Salomé Augusto Branco:
+1.2.1 - Mais delega e subdelega na Vice-Presidente da AGSE, I. P, Dra. [nome]:
 
 a) Autorizar as despesas, bem como a assunção e a reprogramação de encargos plurianuais, enquanto beneficiário direto, intermediário e final, associadas à execução de projetos que integram o Plano de Recuperação e Resiliência aprovado pela Comissão Europeia, exclusivamente financiados por este e com contratualização entre a «Recuperar Portugal» e os beneficiários diretos e intermediários, e entre estes últimos e os respetivos beneficiários finais, até ao montante previsto na alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua redação atual, e nos termos do n.º 2 do artigo 5.º e do n.º 1 do artigo 6.º do referido decreto-lei;
 
@@ -325,7 +327,7 @@ xviii) Conceder a equiparação a bolseiro dentro e fora de Portugal, desde que 
 
 xix) Conceder bolsas no âmbito de programas de formação aprovados por despacho da respetiva tutela, no domínio das atribuições do respetivo serviço.
 
-1.3 - Delega e subdelega na Vogal da AGSE, I. P., Mestre Maria da Purificação Cavaleiro Afonso Pais, com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
+1.3 - Delega e subdelega na Vogal da AGSE, I. P., Mestre [nome], com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
 
 a) Departamento de Gestão Financeira dos Agrupamentos de Escolas e das Escolas não Agrupadas;
 
@@ -335,7 +337,7 @@ c) Equipa Multidisciplinar de Gestão do Programa Erasmus+ - Ensino Escolar
 
 d) Equipa Multidisciplinar de Acompanhamento do Plano de Recuperação e Resilência.
 
-1.3.1 - Mais delega e subdelega na Vogal da AGSE, I. P., Mestre Maria da Purificação Cavaleiro Afonso Pais:
+1.3.1 - Mais delega e subdelega na Vogal da AGSE, I. P., Mestre [nome]:
 
 a) Com a possibilidade de subdelegar, autorizar o pagamento de pequenas despesas urgentes e inadiáveis, indispensáveis ao regular funcionamento das unidades orgânicas da AGSE, I. P., através de fundo de maneio;
 
@@ -351,7 +353,7 @@ f) Com a possibilidade de subdelegar, formalizar pedidos de libertação de cré
 
 g) Com a possibilidade de subdelegar, nos termos das alíneas a) e c) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), de 28 de agosto, na sua redação atual, praticar todos os atos subsequentes a realizar no âmbito da [Resolução do Conselho de Ministros n.º 199/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/199-2024-901535573), de 30 de dezembro;
 
-h) Autorizar a realização da despesa, nos limites das competências que são conferidas ao Ministro da Educação, Ciência e Inovação, ao abrigo da lei do orçamento do Estado em vigor em cada ano económico e das respetivas normas de execução, relativamente à própria AGSE, I. P., e aos AE/EnA, com assinatura conjunta do Vogal da AGSE, I. P., Dr. Tiago Torres Antunes Lino Craveiro:
+h) Autorizar a realização da despesa, nos limites das competências que são conferidas ao Ministro da Educação, Ciência e Inovação, ao abrigo da lei do orçamento do Estado em vigor em cada ano económico e das respetivas normas de execução, relativamente à própria AGSE, I. P., e aos AE/EnA, com assinatura conjunta do Vogal da AGSE, I. P., Dr. [nome]:
 
 i) Relativa ao apoio financeiro decorrente da celebração de contratos-programa, no âmbito das ofertas formativas do ensino profissional, para o ciclo de formação de 2025 a 2028, até ao montante global de 65 778 441,60€, o qual está isento do imposto sobre o valor acrescentado (IVA), nos termos do n.º 5 da [Resolução do Conselho de Ministros n.º 123/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-2025-928506361), de 12 de agosto;
 
@@ -427,7 +429,7 @@ xviii) Conceder a equiparação a bolseiro dentro e fora de Portugal, desde que 
 
 xix) Conceder bolsas no âmbito de programas de formação aprovados por despacho da respetiva tutela, no domínio das atribuições do respetivo serviço.
 
-1.4 - Delega e subdelega na Vogal da AGSE, I. P., Dra. Florbela Maria da Cruz Mendes Valente, com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
+1.4 - Delega e subdelega na Vogal da AGSE, I. P., Dra. [nome], com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
 
 a) Departamento de Concursos e Mobilidade de Docentes e Técnicos;
 
@@ -437,7 +439,7 @@ c) Departamento de Gestão de Pessoas e da Rede de Centros de Formação de Asso
 
 d) Unidade de Desporto Escolar.
 
-1.4.1 - Mais delega e subdelega na Vogal da AGSE, I. P., Dra. Florbela Maria da Cruz Mendes Valente:
+1.4.1 - Mais delega e subdelega na Vogal da AGSE, I. P., Dra. [nome]:
 
 a) Nos termos das alíneas a) e c) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), de 28 de agosto, na sua redação atual, praticar todos os atos subsequentes a realizar no âmbito da [Resolução do Conselho de Ministros n.º 98/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/98-2025-916914754), de 6 de maio;
 
@@ -479,7 +481,7 @@ xvii) Conceder a equiparação a bolseiro dentro e fora de Portugal, desde que n
 
 xvii) Conceder bolsas no âmbito de programas de formação aprovados por despacho da respetiva tutela, no domínio das atribuições do respetivo serviço.
 
-1.5 - Delega e subdelega no Vogal da AGSE, I. P., Dr. Tiago Torres Antunes Lino Craveiro, com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
+1.5 - Delega e subdelega no Vogal da AGSE, I. P., Dr. [nome], com a possibilidade de subdelegar, a competência para a prática dos atos administrativos, incluindo a decisão final, e a gestão dos assuntos que se encontram atribuídos às seguintes unidades orgânicas nucleares e flexíveis da AGSE, I. P., com exceção das competências expressamente delegadas e subdelegadas noutro membro do Conselho Diretivo:
 
 a) Departamento de Apoio Jurídico e Contencioso;
 
@@ -487,7 +489,7 @@ b) Departamento de Aquisições e Contratos;
 
 c) Equipa Multidisciplinar de Gestão do Programa Erasmus+ Ensino e Formação Profissional e Educação de Adultos.
 
-1.5.1 - Mais delega e subdelega no Vogal da AGSE, I. P., Dr. Tiago Torres Antunes Lino Craveiro:
+1.5.1 - Mais delega e subdelega no Vogal da AGSE, I. P., Dr. [nome]:
 
 a) Autorizar as despesas com aquisição de serviços e bens, até ao montante de 750 000,00 € (setecentos e cinquenta mil euros), e as demais competências legalmente atribuídas ao órgão competente para a decisão de contratar e ao contraente público, previstas no Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, com a possibilidade de subdelegar até ao limite de 75 000 euros;
 

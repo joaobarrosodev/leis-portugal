@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1430/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 13 de Junho de 2007, foram Anabela Rodrigues Pereira, Arminda Eugénia Gomes Teixeira Gandra Monteiro, Clotilde Maria Fernandes Silveira Cardoso, Helena Maria dos Anjos Alves Loureiro, Laura Maria da Silva Vidrago Marques, Maria Albina Soares de Azevedo Baptista, Maria Augusta Ferreira Azevedo, Maria Emília Pereira Martins, Maria Gorete Barbosa Ferreira, Maria Isabel Pereira Rodrigues, Maria Manuela Moreira Costa Monteiro, Maria do Rosário da Cruz Correia dos Santos Sousa, Maria Regina Silva Vieira e Rosa Maria Marques Mendes Leão Cunha Martins nomeadas auxiliares de acção médica principais, com efeitos a 13 de Junho de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 13 de Junho de 2007, foram [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] nomeadas auxiliares de acção médica principais, com efeitos a 13 de Junho de 2007.
 
 28 de Junho de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

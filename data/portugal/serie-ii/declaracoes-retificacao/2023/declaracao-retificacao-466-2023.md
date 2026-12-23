@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Para os devidos efeitos se declara que o [Despacho n.º 8281/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8281-2022-185762195), de 7 de julho, publicado na 2.ª série do Diário da República, n.º 130, de 7 de julho de 2022, saiu com as seguintes inexatidões, que a seguir se retificam:
 
-a) No sumário, onde se lê «Designação, em regime de substituição, da licenciada Rute Isabel da Silva Favas de Assis Pereira para o cargo de chefe de divisão de Investimentos e Ordenamento» deve ler-se «Designação, em regime de substituição, da licenciada Rute Isabel da Silva Favas de Assis Pires para o cargo de chefe de divisão de Investimentos e Ordenamento»;
+a) No sumário, onde se lê «Designação, em regime de substituição, da licenciada [nome] para o cargo de chefe de divisão de Investimentos e Ordenamento» deve ler-se «Designação, em regime de substituição, da licenciada [nome] para o cargo de chefe de divisão de Investimentos e Ordenamento»;
 
-b) No 2.º parágrafo, onde se lê «a licenciada Rute Isabel da Silva Favas de Assis Pereira» deve ler-se «a licenciada Rute Isabel da Silva Favas de Assis Pires»;
+b) No 2.º parágrafo, onde se lê «a licenciada [nome]» deve ler-se «a licenciada [nome]»;
 
-c) Na nota curricular, quanto aos dados pessoais, onde se lê «Nome: Rute Isabel da Silva Favas de Assis Pereira» deve ler-se «Nome: Rute Isabel da Silva Favas de Assis Pires».
+c) Na nota curricular, quanto aos dados pessoais, onde se lê «Nome: [nome]» deve ler-se «Nome: [nome]».
 
 7 de junho de 2023. - A Diretora-Geral, Marisa Lameiras da Silva.
 

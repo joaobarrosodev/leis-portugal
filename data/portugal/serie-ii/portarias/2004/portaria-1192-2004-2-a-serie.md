@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,91 +88,91 @@ validation:
 
 # Portaria n.º 1192/2004 (2.ª série)
 
-Portaria n.º 1192/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais, fuzileiros e médicos navais a contar de 2 de Setembro de 2004 os cadetes do curso "VALM Teixeira da Mota" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1192/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais, fuzileiros e médicos navais a contar de 2 de Setembro de 2004 os cadetes do curso "VALM [nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-21900, Nádia Sofia Oliveira Rijo.
+[número], [nome].
 
-22899, Pedro Manuel Ascensão Bismarck de Melo.
+[número], [nome].
 
-22100, Sofia Vitoriano Saldanha Junceiro.
+[número], [nome].
 
-21700, Hugo Filipe Bravo da Guia.
+[número], [nome].
 
-21100, Isabel Maria Morais Gonçalves Bué.
+[número], [nome].
 
-21400, Luís Alberto Henriques Constantino.
+[número], [nome].
 
-21300, Joana Laura Pacheco Queirós Cardoso.
+[número], [nome].
 
-25699, Aristides Telemaco Pereira da Costa.
+[número], [nome].
 
-24799, Bruno José de Sá Vaz.
+[número], [nome].
 
-26400, Ester Eunice da Costa Pereira.
+[número], [nome].
 
-25700, Filipe Alexandre Reis Vieira.
+[número], [nome].
 
-24400, Rita João Ribeiro de Carvalho.
+[número], [nome].
 
-26699, João José Ferraz Fernandes.
+[número], [nome].
 
-25400, Ana Sofia Alface dos Reis.
+[número], [nome].
 
-23700, Tiago Henriques Carinhas.
+[número], [nome].
 
-23800, Ricardo Filipe de Oliveira Martins.
+[número], [nome].
 
-22400, Ricardo Miguel Alves Teixeira.
+[número], [nome].
 
-22000, Ricardo Beirão Cortez Saraiva da Rocha.
+[número], [nome].
 
-24599, João Filipe Henriques Pombo.
+[número], [nome].
 
-23900, Rui Pedro Hipólito Martins.
+[número], [nome].
 
 Administração naval:
 
-20900, António Joaquim Nunes Cardoso.
+[número], [nome].
 
-20300, Ana Maria Vardasca Barbosa Queiroz.
+[número], [nome].
 
-22900, Sandra Marisa da Silva Cruz.
+[número], [nome].
 
-25599, Sara Lourenço Canastra.
+[número], [nome].
 
-22300, Sílvia de Jesus Martins Seno.
+[número], [nome].
 
 Engenheiros navais:
 
-24399, Nélson Renato Gomes Morais (EN-MEC).
+[número], [nome] (EN-MEC).
 
-23000, Ricardo José Santos Veloso (EN-AEL).
+[número], [nome] (EN-AEL).
 
-21200, Paulo Alexandre Rosado Gaspar (EN-AEL).
+[número], [nome] (EN-AEL).
 
 Fuzileiros:
 
-23400, Philippe Dias.
+[número], [nome].
 
-22999, Tiago José de Jesus Gameiro Catela.
+[número], [nome].
 
 Médicos navais:
 
-20100, Sónia Lopes Pereira.
+[número], [nome].
 
-20500, Cátia Eliana Lopes Magro.
+[número], [nome].
 
-20200, Diana Catarina Pinheiro Fernandes.
+[número], [nome].
 
-26800, Isabel Maria de Mendonça Rosa.
+[número], [nome].
 
-20600, Jorge Carlos da Costa Lourenço.
+[número], [nome].
 
-20700, Sérgio Miguel Fernandes Teresinho de Sá.
+[número], [nome].
 
-20699, Francisco Miguel Trindade Simas.
+[número], [nome].
 
 Os vencimentos no novo posto são devidos a partir de 2 de Setembro de 2004, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

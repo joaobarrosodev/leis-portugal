@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2155/2001
 
-Deliberação n.º 2155/2001. - Delegados que foram os poderes no director de serviços Dr. Aníbal Bento, através de deliberação da comissão executiva de 17 de Setembro de 2001, e decorridos cerca de dois meses sobre a data da sua aplicação, revela-se necessário e oportuno proceder a alguns ajustamentos naquela delegação de poderes, pelo que a comissão executiva delibera o seguinte:
+Deliberação n.º 2155/2001. - Delegados que foram os poderes no director de serviços Dr. [nome], através de deliberação da comissão executiva de 17 de Setembro de 2001, e decorridos cerca de dois meses sobre a data da sua aplicação, revela-se necessário e oportuno proceder a alguns ajustamentos naquela delegação de poderes, pelo que a comissão executiva delibera o seguinte:
 
 1) A alínea b) do n.º 10 da deliberação da comissão executiva de 17 de Setembro de 2001 passa a ter a seguinte redacção: "Administrar os edifícios utilizados pelos serviços centrais";
 

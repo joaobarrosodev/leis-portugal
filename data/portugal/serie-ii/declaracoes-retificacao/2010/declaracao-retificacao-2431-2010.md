@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,19 +105,19 @@ deve ler-se:
 
 E no n.º 27, onde se lê:
 
-«2.º Vogal Efectivo - Maria João Plácito Cardoso Sampaio - Técnica Superior;
+«2.º Vogal Efectivo - [nome] - Técnica Superior;
 
-1.º Vogal Suplente - Sandra Isabel Neves da Silva Pinto Martins;
+1.º Vogal Suplente - [nome];
 
-2.º Vogal Suplente - Carlos Manuel da Fonseca Gonçalves.»
+2.º Vogal Suplente - [nome].»
 
 deve ler-se:
 
-«2.º vogal efectivo - Maria João Plácido Cardoso Sampaio, técnica superior.
+«2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Sandra Isabel Neves da Silva Pinto Martins, assistente técnica.
+1.º vogal suplente - [nome], assistente técnica.
 
-2.º vogal suplente - Carlos Manuel da Fonseca Gonçalves, assistente técnico.»
+2.º vogal suplente - [nome], assistente técnico.»
 
 11 de Novembro de 2010. - O Director-Geral, Alberto Rodrigues Coelho.
 

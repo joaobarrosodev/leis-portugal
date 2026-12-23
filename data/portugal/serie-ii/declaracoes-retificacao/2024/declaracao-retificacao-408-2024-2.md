@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 408/2024/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 29, de 9 de fevereiro de 2024, o [Aviso (extrato) n.º 3465/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3465-2024-840872571), referente à consolidação de mobilidades intercarreiras na carreira de assistente técnica de Sara Trindade Monteiro e Fabiana Filipa Gonçalves Jorge, retifica-se que, no segundo parágrafo, onde se lê "com efeitos a 6 de janeiro de 2024" deve ler-se "com efeitos a 27 de dezembro de 2023".
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 29, de 9 de fevereiro de 2024, o [Aviso (extrato) n.º 3465/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3465-2024-840872571), referente à consolidação de mobilidades intercarreiras na carreira de assistente técnica de [nome], retifica-se que, no segundo parágrafo, onde se lê "com efeitos a 6 de janeiro de 2024" deve ler-se "com efeitos a 27 de dezembro de 2023".
 
 15 de maio de 2024. - A Vereadora, Dr.ª Célia Correia.
 

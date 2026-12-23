@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1965121:por
 title: Deliberação n.º 2511/2009
 short_title: null
-summary: Homologação da acta da comissão de avaliação curricular do Dr. Carlos Alberto Pinto Gago
+summary: Homologação da acta da comissão de avaliação curricular do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2511/2009
 
-Por deliberação do Conselho de Administração do Hospital de Faro,EPE, de 12.08.2008,foi homologada a acta da Comissão de Avaliação Curricular que concede a progressão para a categoria de Assistente Graduado de Ginecologia/Obstetrícia ao Assistente Dr. Carlos Alberto Pinto Gago, com efeitos a partir de 01.03.2007, data em que completou oito anos de antiguidade na categoria.
+Por deliberação do Conselho de Administração do Hospital de Faro,EPE, de 12.08.2008,foi homologada a acta da Comissão de Avaliação Curricular que concede a progressão para a categoria de Assistente Graduado de Ginecologia/Obstetrícia ao Assistente Dr. [nome], com efeitos a partir de 01.03.2007, data em que completou oito anos de antiguidade na categoria.
 
 (Isento de fiscalização prévia do TC)
 

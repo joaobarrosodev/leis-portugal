@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:897548387:por
 title: Deliberação n.º 1536/2024
 short_title: null
-summary: Delegação de competências no diretor do Centro, Nuno Filipe Lopes da Silva.
+summary: Delegação de competências no diretor do Centro, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1536/2024
 
-O Conselho de Administração do Centro para a Economia e Inovação Social (CEIS), ao abrigo do disposto na alínea d), da cláusula viii da secção i do capítulo ii do Protocolo de Criação do CEIS, homologado pela Portaria n.º 302/2022, de 21 de dezembro, delibera delegar no licenciado Nuno Filipe Lopes da Silva, desde o momento da nomeação enquanto diretor, de acordo com o constante no Despacho n.º 9/2023, datado de 13 de abril de 2023, a competência para, no âmbito do CEIS, exercer os seguintes poderes:
+O Conselho de Administração do Centro para a Economia e Inovação Social (CEIS), ao abrigo do disposto na alínea d), da cláusula viii da secção i do capítulo ii do Protocolo de Criação do CEIS, homologado pela Portaria n.º 302/2022, de 21 de dezembro, delibera delegar no licenciado [nome], desde o momento da nomeação enquanto diretor, de acordo com o constante no Despacho n.º 9/2023, datado de 13 de abril de 2023, a competência para, no âmbito do CEIS, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

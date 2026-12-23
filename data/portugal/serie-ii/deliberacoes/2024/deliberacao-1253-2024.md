@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ b) Piso 3, com a área de cerca de 644 m2, que inclui a maioria dos espaços des
 
 2 - Todas as áreas mencionadas no número anterior estão equipadas com mobiliário básico, multifunções (digitalização, cópias e impressão) e servidas com energia elétrica, rede de internet, aquecimento e água.
 
-3 - Poderão ser utilizados, pontualmente, outros espaços, nomeadamente o Auditório Ricardo Fernandes, Salão Nobre, Sala de Apoio, Hall da Balança; Bengaleiro, Bar de Apoio e outros, mediante solicitação e autorização do Conselho Diretivo do Instituto Português da Qualidade, I. P.
+3 - Poderão ser utilizados, pontualmente, outros espaços, nomeadamente o Auditório [nome], Salão Nobre, Sala de Apoio, Hall da Balança; Bengaleiro, Bar de Apoio e outros, mediante solicitação e autorização do Conselho Diretivo do Instituto Português da Qualidade, I. P.
 
 4 - Os empreendedores beneficiam de lugares de parque automóvel para utilizadores e visitantes.
 

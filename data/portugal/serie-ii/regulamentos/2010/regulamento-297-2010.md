@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -964,7 +966,7 @@ Para as áreas classificadas como área de Transição e espaços industriais, o
 
 Para as zonas em que o Plano Municipal de Ordenamento de Território, não defina índice de construção ou não se encontre identificado neste regulamento, tomar-se-á o valor de índice de construção de 0,2 m2/m2.
 
-Nota 2. - Custo de construção por m2: Valor médio de construção por metro quadrado, fixado pelo Ministério da Finanças em conformidade com a alínea d) do n.º 1 e o n.º 3 do artigo 62.º do Código do Imposto Municipal sobre Imóveis CIMI) - [Portaria n.º 1545/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1545-2008-444237), de 31/12 para vigorar em 2009.
+Nota 2. - Custo de construção por m2: Valor médio de construção por metro quadrado, fixado pelo Ministério da Finanças em conformidade com a alínea d) do n.º 1 e o n.º 3 do artigo 62.º do Código do Imposto Municipal sobre [nome]) - [Portaria n.º 1545/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1545-2008-444237), de 31/12 para vigorar em 2009.
 
 Nota 3. - Coeficiente em função da localização: consiste no coeficiente de localização para o Município de Oliveira de Azeméis com as percentagens a que se refere o n.º 2 do artigo 45.º do CIMI, relativo à avaliação de terrenos.
 
@@ -1130,7 +1132,7 @@ Critério 6: Benefício auferido pelo particular, bem como a remoção de um obs
 
 I. Introdução
 
-O presente relatório, enquadrado no plano de objectivos definidos para o Gabinete de Auditoria Interna e Controlo de Gestão para o ano 2009 por solicitação do Órgão Executivo (Vereador Dr. Ricardo Tavares) e da Divisão de Obras Particulares e Loteamentos, visa a fundamentação económico-financeira relativa ao valor das taxas a constar do novo "Regulamento Municipal de taxas relacionadas com a actividade urbanística e operações conexas", de forma a permitir a análise do seu enquadramento com o estipulado, na alínea c) do n.º 2, do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492).
+O presente relatório, enquadrado no plano de objectivos definidos para o Gabinete de Auditoria Interna e Controlo de Gestão para o ano 2009 por solicitação do Órgão Executivo (Vereador Dr. [nome]) e da Divisão de Obras Particulares e Loteamentos, visa a fundamentação económico-financeira relativa ao valor das taxas a constar do novo "Regulamento Municipal de taxas relacionadas com a actividade urbanística e operações conexas", de forma a permitir a análise do seu enquadramento com o estipulado, na alínea c) do n.º 2, do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492).
 
 II. Metodologia
 
@@ -1560,7 +1562,7 @@ Capítulo V - Taxa pela ocupação do domínio público e privado municipal deco
 
 Para cálculo do custo pela ocupação de domínio público e privado municipal decorrente de operação urbanística recorreu-se ao valor médio de arrendamento pago pelo Município de Oliveira de Azeméis a terceiros.
 
-Oliveira de Azeméis, 01 de Outubro de 2009. - Nuno Gomes, Gabinete de Auditoria Interna e Controlo de Gestão.
+Oliveira de Azeméis, 01 de Outubro de 2009. - [nome], Gabinete de Auditoria Interna e Controlo de Gestão.
 
 ## ANEXO I — Listagem resumo de apuramento de custos
 
@@ -1590,6 +1592,6 @@ Município de Oliveira de Azeméis
 
 Gab. Auditoria Interna e Controlo de Gestão
 
-Paços do Município, 9 de Março de 2010. - Hermínio José Sobral de Loureiro Gonçalves, Dr., Presidente da Câmara Municipal.
+Paços do Município, 9 de Março de 2010. - [nome], Dr., Presidente da Câmara Municipal.
 
 203034813

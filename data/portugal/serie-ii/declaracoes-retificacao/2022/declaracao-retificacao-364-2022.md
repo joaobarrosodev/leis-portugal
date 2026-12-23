@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Presente a publicação do [Aviso n.º 5611/2022](https://diariodarepublica.pt/dr/detalhe/aviso/5611-2022-180537292) no Diário da República, 2.ª série, n.º 53, de 16 de março de 2022, e ante a deteção, no mesmo, de imprecisão, esclarece-se através da presente declaração de retificação que onde se lê:
 
-«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o candidato Nuno Manuel Rosa Rodrigues, classificado em primeiro lugar, com efeitos a 02 março de 2022, iniciando-se também, nesta data, o respetivo período experimental de 90 dias.»
+«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o candidato [nome], classificado em primeiro lugar, com efeitos a 02 março de 2022, iniciando-se também, nesta data, o respetivo período experimental de 90 dias.»
 
 deve ler-se:
 
-«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o candidato Nuno Manuel Rosa Rodrigues, classificado em primeiro lugar, com efeitos a 1 março de 2022, iniciando-se também, nesta data, o respetivo período experimental de 90 dias.»
+«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o candidato [nome], classificado em primeiro lugar, com efeitos a 1 março de 2022, iniciando-se também, nesta data, o respetivo período experimental de 90 dias.»
 
 21 de março de 2022. - O Presidente da Câmara Municipal de Pombal, Pedro Pimpão, licenciado.
 

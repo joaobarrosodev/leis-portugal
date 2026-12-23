@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 942/2025
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. em reunião datada de 10/07/2025, nomeia-se Maria Paula Barreto Murta Barbeiro Gonçalves para o cargo de Diretora do Serviço de Patologia Clínica, na sequência da Manifestação de Interesse Individual para Diretores de Serviço, publicado no Diário da República, 2.º Série, n.º 69, de 8 de abril, pelo [Aviso n.º 9377/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9377-2025-914194473), com efeitos a 01/08/2025.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. em reunião datada de 10/07/2025, nomeia-se [nome] para o cargo de Diretora do Serviço de Patologia Clínica, na sequência da Manifestação de Interesse Individual para Diretores de Serviço, publicado no Diário da República, 2.º Série, n.º 69, de 8 de abril, pelo [Aviso n.º 9377/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9377-2025-914194473), com efeitos a 01/08/2025.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

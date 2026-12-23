@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Por sua vez, o artigo 18.º, n.º 3 da Lei de Bases do Sistema Educativo prevê 
 
 As instituições de ensino superior (IES) têm o direito e o dever de participar em atividades de ligação à sociedade, designadamente de difusão e transferência de conhecimento e de valorização económica do conhecimento científico. Têm ainda o dever de promover e organizar ações de apoio à difusão da cultura humanística, artística, científica e tecnológica, disponibilizando os recursos necessários a esses fins, conforme é expresso pelos n.os 4 e 5 do artigo 2.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na sua redação atual (RJIES).
 
-No âmbito do enquadramento legal supra exposto, o Instituto Politécnico de Leiria é uma instituição de ensino superior fortemente comprometida com a promoção da valorização e partilha de conhecimento, a ligação à sociedade e o desenvolvimento, para o que contribui a concretização do projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture, financiado pelo Programa Europeu COSME da União Europeia call COS-TOURINN-2020-3-04 ao abrigo do contrato de subvenção n.º 101038124.
+No âmbito do enquadramento legal supra exposto, o Instituto Politécnico de Leiria é uma instituição de ensino superior fortemente comprometida com a promoção da valorização e partilha de conhecimento, a ligação à sociedade e o desenvolvimento, para o que contribui a concretização do projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture, financiado pelo Programa Europeu [nome] Europeia call COS-TOURINN-2020-3-04 ao abrigo do contrato de subvenção n.º 101038124.
 
 No que respeita à ponderação de custos e benefícios, verifica-se que os apoios projetados emergem do financiamento concedido pela União Europeia ao Projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture e, muito embora os benefícios resultantes dos apoios não sejam quantificáveis, afigura-se que o impacto positivo no que respeita ao desenvolvimento dos beneficiários e, através destes, da sociedade será muito superior aos custos.
 
@@ -141,9 +143,9 @@ Considerando o enquadramento supra exposto, tendo ainda em conta as alíneas c),
 
 Objeto e âmbito de aplicação
 
-1 - O presente regulamento estabelece as normas de suporte à atribuição de apoios pelo Instituto Politécnico de Leiria (Politécnico de Leiria) em execução do Projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture, financiado pelo programa COSME da União Europeia no âmbito contrato de subvenção n.º 101038124.
+1 - O presente regulamento estabelece as normas de suporte à atribuição de apoios pelo Instituto Politécnico de Leiria (Politécnico de Leiria) em execução do Projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture, financiado pelo programa [nome] Europeia no âmbito contrato de subvenção n.º 101038124.
 
-2 - O Projeto CulTourData tem subjacente o consórcio CulTourData constituído pelas seguintes instituições: Instituto Politécnico de Leiria, Consorzio Materahub Industrie Culturali e Creative (Itália), Basilicata Creativa (Itália), Stichting Incubator (Holanda), Chemnitzer Wirtschaftsförderungs- und Entwicklungsgesellschaft mbH (Alemanha), Asociacion AEI Cluster de Turismo de Extremadura (Espanha), European Network for Accessible Tourism ASBL (Bélgica) e KOSICE Turizmus (Eslováquia).
+2 - O Projeto CulTourData tem subjacente o consórcio CulTourData constituído pelas seguintes instituições: Instituto Politécnico de Leiria, [nome] (Itália), [nome] (Itália), Stichting Incubator (Holanda), [nome]- und Entwicklungsgesellschaft mbH (Alemanha), Asociacion AEI Cluster de Turismo de Extremadura (Espanha), European Network for [nome] (Bélgica) e [nome] (Eslováquia).
 
 3 - Os apoios objeto do presente regulamento são financiados através do Projeto CulTourData - Supporting data-driven innovation for tourism SMEs in European Capital of Culture e são atribuídos de acordo com os termos definidos pelo organismo financiador e seguindo as regras de elegibilidade e seleção definidas para o efeito.
 
@@ -239,7 +241,7 @@ c) Apresentem falta de capacidade administrativa, técnica, operacional e financ
 
 ###### Artigo 6.º — Processo de avaliação
 
-1 - A avaliação de cada candidatura submetida é efetuada por um painel internacional de avaliação constituído por 2 (dois) peritos dos parceiros do consórcio CulTourData e um perito do European Network for Accessible Tourism ASBL, os quais detêm sólidos conhecimentos sobre temas relacionados com a transformação digital, turismo inteligente e capacitação.
+1 - A avaliação de cada candidatura submetida é efetuada por um painel internacional de avaliação constituído por 2 (dois) peritos dos parceiros do consórcio CulTourData e um perito do European Network for [nome], os quais detêm sólidos conhecimentos sobre temas relacionados com a transformação digital, turismo inteligente e capacitação.
 
 2 - Após a receção das candidaturas, o painel internacional de avaliação procede à:
 
@@ -355,7 +357,7 @@ d) Conservar os documentos originais.
 
 1 - Cabe às candidatas assegurar a celebração de contratos internos relativos a direitos de propriedade intelectual, utilização e divulgação dos resultados gerados pelas equipas do projeto através do financiamento obtido pelos apoios do CulTourData.
 
-2 - Para divulgação e utilização dos resultados gerados através do apoio financeiro da CulTourData, os beneficiários devem mencionar o projeto CulTourData através da citação adequada e uso do logótipo CulTourData e do logotipo da UE, incluindo a citação adequada "Este projeto recebeu financiamento da EISMEA da União Europeia, Programa COSME, call COS-TOURINN-2020-3-04, ao abrigo do contrato de subvenção n.º 101038124", ou "This project has received funding from the European Union's EISMEA, COSME Programme, call COS-TOURINN-2020-3-04, under grant agreement number 101038124" na versão em inglês.
+2 - Para divulgação e utilização dos resultados gerados através do apoio financeiro da CulTourData, os beneficiários devem mencionar o projeto CulTourData através da citação adequada e uso do logótipo CulTourData e do logotipo da UE, incluindo a citação adequada "Este projeto recebeu financiamento da EISMEA da União Europeia, Programa COSME, call COS-TOURINN-2020-3-04, ao abrigo do contrato de subvenção n.º 101038124", ou "This project has received funding from the European Union's EISMEA, [nome], call COS-TOURINN-2020-3-04, under grant agreement number [número]" na versão em inglês.
 
 ###### Artigo 15.º — Igualdade de género
 

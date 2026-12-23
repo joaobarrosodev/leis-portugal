@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,15 +183,15 @@ f) Menção de que o candidato declara serem verdadeiros os factos constantes da
 
 13 - Composição e identificação do Júri
 
-Presidente do Júri: Dra. Carla Maria Bentes Pinto Milheiro - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.;
+Presidente do Júri: Dra. [nome] - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.;
 
-1.º Vogal Efetivo: Prof. Dr. Fernando José Pereira Alves Abelha - Assistente Hospitalar Graduado Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.º Vogal Efetivo: Prof. Dr. [nome] - Assistente Hospitalar Graduado Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.º Vogal Efetivo: Dra. Maria do Rosário Florentino Gomes Abrunhosa - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.º Vogal Efetivo: Dra. [nome] - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-1.º Vogal Suplente: Dr. Oscar Ferraz Camacho - Assistente Hospitalar Graduado Sénior de Anestesiologia da Unidade Local de Saúde de Matosinhos, E. P. E.;
+1.º Vogal Suplente: Dr. [nome] - Assistente Hospitalar Graduado Sénior de Anestesiologia da Unidade Local de Saúde de Matosinhos, E. P. E.;
 
-2.º Vogal Suplente: Prof.ª Dra. Joana Irene de Barros Mourão - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde de São João, E. P. E.;
+2.º Vogal Suplente: Prof.ª Dra. [nome] - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde de São João, E. P. E.;
 
 14 - As atas do júri, onde constam os parâmetros de avaliação e respetiva ponderação dos métodos de seleção a utilizar, a grelha classificativa e o sistema de valoração final do método são facultados aos candidatos, sempre que solicitados.
 

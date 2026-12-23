@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1040,7 +1042,7 @@ No âmbito da candidatura apresentada, o Município de Almada, através dos Serv
 
 Os dados aqui recolhidos são tratados única e exclusivamente para os fins a que se destinam, sendo apenas transferidos internamente para os serviços envolvidos e externamente para o cumprimento de obrigações legais. Os dados tratados podem ser transmitidos a terceiros para cumprimento de obrigações legais ou contratuais, pelo que autorizo a Câmara Municipal de Almada a transmitir os meus dados pessoais aquando solicitados pelas autoridades judiciais ou entidades administrativas nos termos da legislação em vigor e bem assim aos subcontratantes que procederão ao tratamento dos dados por conta da Câmara Municipal, de acordo com as finalidades por esta determinadas. Os dados pessoais são conservados pela Câmara Municipal de Almada, pelos prazos previstos no Regulamento Arquivístico para as Autarquias Locais, relativos à conservação dos documentos administrativos ou durante o prazo necessário à prossecução da finalidade, se este for mais longo.
 
-A Câmara Municipal de Almada, com o NIPC 500051054, sede no Largo Luís de Camões, em Almada, endereço eletrónico almadainforma@cma.m-almada.pt. é a responsável pelo tratamento dos dados e garante o exercício dos direitos do titular dos dados de obter informação relativa ao tratamento dos seus dados pessoais, de acesso, atualização, retificação, oposição e/ou limitação de tratamento, de portabilidade, de atualização, retificação ou eliminação e de revogação do consentimento, o que pode fazer a qualquer altura, bastando que para o efeito o contacto com o Município através do seu encarregado de proteção de dados, para o email: protecaodados@cma.m-almada.pt.
+A Câmara Municipal de Almada, com o NIPC 500051054, sede no Largo Luís de Camões, em Almada, endereço eletrónico [número]. é a responsável pelo tratamento dos dados e garante o exercício dos direitos do titular dos dados de obter informação relativa ao tratamento dos seus dados pessoais, de acesso, atualização, retificação, oposição e/ou limitação de tratamento, de portabilidade, de atualização, retificação ou eliminação e de revogação do consentimento, o que pode fazer a qualquer altura, bastando que para o efeito o contacto com o Município através do seu encarregado de proteção de dados, para o email: [número].
 
 A Câmara Municipal de Almada, trata os dados nos termos do disposto no Regulamento Geral sobre a Proteção de Dados (RGPD), aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, bem como pela demais legislação nacional e europeia em vigor, pelo que, em caso de violação dos seus direitos poderá exercer o seu direito de queixa junto da Comissão Nacional de Proteção de Dados, pelo que, ___ (nome), titular do documento civil (CC/BI/AR) n.º ___, válido até ___, contribuinte fiscal n.º ___, na qualidade de ___, (candidato/legal representante do menor/incapacitado nome, CC, NIF) autorizo o tratamento dos meus dados pessoais (dados pessoais do meu representado).
 

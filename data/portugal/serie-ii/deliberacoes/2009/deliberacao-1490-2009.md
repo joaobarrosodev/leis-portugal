@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ e) Serviço de Gestão Financeira;
 
 f) Gabinete Jurídico.
 
-2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e à Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
+2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e à Vogal do Conselho Directivo, Dr.ª [nome], cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
 
 3 - Ao Vice-Presidente do Conselho Directivo, Eng. João Gerardo Maurício Wemans, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
@@ -115,13 +117,13 @@ c) Unidade Operacional de Investimentos em Instalações e Equipamentos;
 
 d) Unidade Operacional de Licenciamento.
 
-4 - Ao Vice-Presidente do Conselho Directivo, Sr. Fernando Manuel Cardoso Alves da Mota, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+4 - Ao Vice-Presidente do Conselho Directivo, Sr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Normalização e Certificação de Sistemas e Tecnologias da Informação;
 
 b) Unidade Operacional de Gestão de Sistemas e Tecnologias de Informação e Comunicação.
 
-5 - À Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+5 - À Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Financiamento e Contratualização;
 
@@ -129,7 +131,7 @@ b) Unidade Operacional de Estudos e Planeamento;
 
 c) Gabinete de Risco e Auditoria com excepção das competências relativas ao desenvolvimento da auditoria interna na ACSS, I.P..
 
-6 - Ao Vogal do Conselho Directivo, Dr. José Manuel Matos Mota, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+6 - Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Regulação Profissional e Regimes de Trabalho;
 
@@ -161,7 +163,7 @@ i) Autorizar o abono de vencimento de exercício perdido por motivo de doença.
 
 9 - Nos termos do artigo 36.º do Código do Procedimento Administrativo, ficam os membros do Conselho Directivo autorizados a subdelegar as competências atribuídas em todos os níveis de pessoal dirigente ou de chefia.
 
-10 - A presente deliberação produz efeitos desde 11 de Outubro de 2008 excepto quanto às competências que são delegadas no Vogal Dr. José Manuel Matos Mota em que produz os seus efeitos desde 1 de Janeiro de 2009, ficando deste modo ratificados todos os actos, entretanto praticados pelos membros do Conselho Directivo no âmbito dos poderes ora delegados.
+10 - A presente deliberação produz efeitos desde 11 de Outubro de 2008 excepto quanto às competências que são delegadas no Vogal Dr. [nome] em que produz os seus efeitos desde 1 de Janeiro de 2009, ficando deste modo ratificados todos os actos, entretanto praticados pelos membros do Conselho Directivo no âmbito dos poderes ora delegados.
 
 14 de Maio de 2009. - O Conselho Directivo: Manuel Ferreira Teixeira, Presidente - João Gerardo Maurício Wemans, vice-presidente -Fernando Manuel Cardoso Alves da Mota, vice-presidente - Ana Sofia Freitas Monteiro Ferreira, vogal - José Manuel Matos Mota, vogal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 401/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Março de 2006 e precedendo concurso interno de acesso limitado:
 
-Maria Helena Rodrigues da Silva Oliveira, assistente administrativa especialista - promovida a chefe de secção com efeitos a 1 de Abril de 2006, ficando exonerada do lugar que ocupa à data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista - promovida a chefe de secção com efeitos a 1 de Abril de 2006, ficando exonerada do lugar que ocupa à data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Março de 2006. - A Vogal Executiva, Ana Lúcia Castro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ Quadro de oficiais PILAV:
 
 Tenente:
 
-ALF PILAV Q 128736-C, José Miguel Xavier Escudeiro, BA 11.
+ALF PILAV Q [número], [nome], BA 11.
 
-ALF PILAV Q 128750-J, Filipe Silva Cordeiro, BA 11.
+ALF PILAV Q [número], [nome], BA 11.
 
-ALF PILAV Q 128619-G, Luís Miguel Fagundes Trindade, BA 1.
+ALF PILAV Q [número], [nome], BA 1.
 
-ALF PILAV Q 128614-F, Pedro Miguel Monteiro Pereira, BA 1.
+ALF PILAV Q [número], [nome], BA 1.
 
-ALF PILAV Q 128615-D, Ricardo Manuel Vidigal Gonçalves dos Santos e Sousa, BA 11.
+ALF PILAV Q [número], [nome], BA 11.
 
-ALF PILAV Q 128738-K, Nuno Miguel Granjo Vaz Lopes, BA 11.
+ALF PILAV Q [número], [nome], BA 11.
 
-ALF PILAV Q 128734-G, João Carlos da Conceição Silva, BA 11.
+ALF PILAV Q [número], [nome], BA 11.
 
-ALF PILAV Q 127637-K, Luís Manuel Marques Cóias, BA 1.
+ALF PILAV Q [número], [nome], BA 1.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

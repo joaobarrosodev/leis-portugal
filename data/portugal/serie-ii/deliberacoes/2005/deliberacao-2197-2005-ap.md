@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2197/2005 - AP. - Por deliberação do conselho de administração de 5 de Maio de 2005:
 
-Ana Cristina Pereira Carvalho Mesquita e Vera Cláudia Sequeira Moreira Gouveia Ribeiro, enfermeiras - autorizadas a acumular funções no Centro Hospitalar de Vila Real/Peso da Régua, S. A.:
+[nome], enfermeiras - autorizadas a acumular funções no Centro Hospitalar de Vila Real/Peso da Régua, S. A.:
 
 13 de Maio de 2005. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

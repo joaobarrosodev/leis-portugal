@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 243/2006 - AP. - Por deliberação do conselho de administração de 22 de Dezembro de 2005:
 
-Dr.ª Maria Manuela Martins Antunes de Almeida, assistente hospitalar de ginecologia/obstetrícia do quadro deste Hospital - autorizada, a seu pedido, a exoneração da função pública, ao abrigo do disposto no artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 1 de Janeiro de 2006.
+Dr.ª [nome], assistente hospitalar de ginecologia/obstetrícia do quadro deste Hospital - autorizada, a seu pedido, a exoneração da função pública, ao abrigo do disposto no artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a 1 de Janeiro de 2006.
 
 11 de Janeiro de 2006. - Pelo Conselho de Administração, o Vogal Executivo, Lourenço Braga.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1631/2003 - AP. - Por deliberação do conselho de administração de 30 de Outubro de 2003:
 
-Gilberto Manuel Nascimento Santos Carvalho - nomeado definitivamente, após concurso de acesso limitado, técnico de informática, grau 2, nível 1, do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado definitivamente, após concurso de acesso limitado, técnico de informática, grau 2, nível 1, do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2003. - O Director, Alfredo Lacerda Cabral.

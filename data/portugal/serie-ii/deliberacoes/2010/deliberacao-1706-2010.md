@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ validation:
 
 Ao abrigo dos n.os 1 e 2 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP - ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, e atendendo à estrutura organizativa do ICP - ANACOM, bem como à missão e atribuições dos respectivos Gabinetes e Direcções, fixados por Deliberação de 5 de Fevereiro de 2007, o Conselho de Administração delibera que:
 
-1 - Na ausência ou impedimento do presidente do conselho de administração, Prof. Doutor José Manuel Amado da Silva, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente, Dr. Alberto Afonso Souto de Miranda.
+1 - Na ausência ou impedimento do presidente do conselho de administração, Prof. [nome], quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente, Dr. Alberto Afonso Souto de Miranda.
 
-2 - Na ausência ou impedimento do vice-presidente do Conselho de administração, Dr. Alberto Afonso Souto de Miranda, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. José Manuel Ferrari Careto e, na ausência deste, no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro.
+2 - Na ausência ou impedimento do vice-presidente do Conselho de administração, Dr. Alberto Afonso Souto de Miranda, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. [nome] e, na ausência deste, no vogal Prof. [nome].
 
-3 - Na ausência do vogal Dr. José Manuel Ferrari Careto, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e, na ausência deste, no vogal Dr. Filipe Alberto da Boa Baptista.
+3 - Na ausência do vogal Dr. [nome], quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. [nome] e, na ausência deste, no vogal Dr. [nome].
 
-4 - Na ausência do vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. Filipe Alberto da Boa Baptista e, na ausência deste pelo vogal Dr. José Manuel Ferrari Careto.
+4 - Na ausência do vogal Prof. [nome], quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. [nome] e, na ausência deste pelo vogal Dr. [nome].
 
-5 - Na ausência do vogal Dr. Filipe Alberto da Boa Baptista, quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e na ausência deste pelo vogal Dr. José Manuel Ferrari Careto.
+5 - Na ausência do vogal Dr. [nome], quaisquer competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. [nome] e na ausência deste pelo vogal Dr. [nome].
 
 6 - A presente Deliberação produz efeitos a partir da data da sua publicação.
 
 Esta deliberação revoga todas as anteriores disposições relativas à matéria em causa, designadamente os n.os 12 a 16 da [Deliberação n.º 1323/2007](https://diariodarepublica.pt/dr/detalhe/deliberacao/1323-2007-1838715) publicada na 2.ª série do Diário da República em 2007.07.05 (n.º 128), na redacção que lhes foi conferida pela deliberação n.º 3306/2009 publicada na 2.ª série do Diário da República em 2009.12.14 (n.º 240).
 
-Data: 2 de Setembro de 2010. - Nome: José Amado da Silva, Cargo: Presidente do Conselho de Administração.
+Data: 2 de Setembro de 2010. - Nome: [nome]: Presidente do Conselho de Administração.
 
 203687383

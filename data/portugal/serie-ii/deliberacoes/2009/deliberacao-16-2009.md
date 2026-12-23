@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1990665:por
 title: Deliberação n.º 16/2009
 short_title: null
-summary: Licença sem vencimento do assistente graduado de ginecologia/obstetrícia António Graça dos Santos Neves
+summary: Licença sem vencimento do assistente graduado de ginecologia/obstetrícia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 02-12-2008, proferida por competência própria:
 
-Autorizado um pedido de licença sem vencimento nos termos do artigo. 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao Assistente Graduado de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal desta Maternidade - António Graça dos Santos Neves, por um período de 2 meses com início em 01 de Janeiro de 2009.
+Autorizado um pedido de licença sem vencimento nos termos do artigo. 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao Assistente Graduado de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal desta Maternidade - [nome], por um período de 2 meses com início em 01 de Janeiro de 2009.
 
 18 de Dezembro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

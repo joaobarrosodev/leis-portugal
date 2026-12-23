@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ Autorizado o regime de horário acrescido, por um período de seis meses, com in
 
 Centro de Saúde de Arganil:
 
-Anabela Fernandes Vicente de Carvalho.
+[nome].
 
-Carlos Alberto de Abreu.
+[nome].
 
-Débora Rute Lourenço Lima Paiva.
+[nome].
 
-Joaquim António Mendes Candeias.
+[nome].
 
-Jorge Manuel Nogueira Fernandes.
+[nome].
 
-José António de Jesus Coimbra.
+[nome].
 
-Lídia Maria Rodrigues Ferreira.
+[nome].
 
-Maria Cidalina Pereira Gonçalves.
+[nome].
 
-Maria da Conceição de Sousa Madeira.
+[nome].
 
-Maria de Lurdes Almeida Tavares Gomes.
+[nome].
 
-Maria Madalena Conceição Portugal Fidalgo.
+[nome].
 
-Maria Pires Duarte.
+[nome].
 
-Rosa Maria Ribeiro Afonso.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 567/2008
 
-Por deliberação de 01/02/2008 do Conselho de Administração do Hospital Garcia de Orta, EPE. Foram nomeados definitivamente à data de 01 de Fevereiro de 2008, precedendo concurso interno de acesso limitado, na categoria de enfermeiro especialista em Saúde Infantil e Pediátrica, Ana Margarida Viegas Guerreiro Mendes Ramos Machado Malheiro, Paula Cristina Ramos Maia, Sandra Maria Patrocínio Dias Madeira, Luís Miguel Lopes Ladeira, Ana Luísa Mendes Francisco Ribeiro, da carreira de enfermagem do quadro de pessoal do Hospital Garcia de Orta, EPE, aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela Portaria n.º674/95, de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela Portaria n.º1374/2002, de 22 de Outubro.
+Por deliberação de 01/02/2008 do Conselho de Administração do Hospital Garcia de Orta, EPE. Foram nomeados definitivamente à data de 01 de Fevereiro de 2008, precedendo concurso interno de acesso limitado, na categoria de enfermeiro especialista em Saúde Infantil e Pediátrica, [nome], [nome], [nome], [nome], [nome], da carreira de enfermagem do quadro de pessoal do Hospital Garcia de Orta, EPE, aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela Portaria n.º674/95, de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela Portaria n.º1374/2002, de 22 de Outubro.
 
 13 de Fevereiro de 2008. - O Presidente do Conselho de Administração, Álvaro Eiras de Carvalho.

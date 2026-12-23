@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Paulo Jorge Correia dos Reis, Vice-Presidente da Câmara Municipal de Lagos, tor
 
 De acordo com o previsto no n.º 4 do artigo 121.º do RJIGT, foi o teor da referida deliberação transmitido à Assembleia Municipal de Lagos e, subsequentemente, à Comissão de Coordenação e Desenvolvimento Regional do Algarve.
 
-Mais se torna público que a referida alteração por adaptação incide sobre o Regulamento (alteração aos artigos 3.º, 4.º, 5.º, 6.º, 11.º, 12.º, 19.º, 26.º, 50.º e 90.º e aditamento dos artigos 26.º-A e 26.º-B), Planta de Ordenamento (desenho n.º 01 substituído pelo desenho n.º 01/02) e Planta de Condicionantes (desenho n.º 02 substituído e desdobrado pelos desenhos n.º 02-I/02 - Recursos Naturais: Hídricos, Agrícolas e Florestais, n.º 02-II/02 - Recursos Naturais: Recursos Ecológicos - REN e Rede Natura 2000, n.º 02-III/02 - Sistema Nacional de Defesa da Floresta Contra Incêndios, Património Edificado e Infraestruturas), os quais se publicam.
+Mais se torna público que a referida alteração por adaptação incide sobre o Regulamento (alteração aos artigos 3.º, 4.º, 5.º, 6.º, 11.º, 12.º, 19.º, 26.º, 50.º e 90.º e aditamento dos artigos 26.º-A e 26.º-B), Planta de Ordenamento (desenho n.º 01 substituído pelo desenho n.º 01/02) e Planta de Condicionantes (desenho n.º 02 substituído e desdobrado pelos desenhos n.º 02-I/02 - Recursos Naturais: Hídricos, Agrícolas e Florestais, n.º 02-II/02 - Recursos Naturais: Recursos Ecológicos - [nome] 2000, n.º 02-III/02 - Sistema Nacional de Defesa da Floresta Contra Incêndios, Património Edificado e Infraestruturas), os quais se publicam.
 
 8 de julho de 2021. - O Vice-Presidente da Câmara Municipal de Lagos, Paulo Jorge Correia dos Reis.
 
@@ -542,7 +544,7 @@ i) I - Recursos Naturais Hídricos, Agrícolas e Florestais:
 
 60365 - [http://ssaigt.dgterritorio.pt/i/PCond_60365_0807-PDM_PC1_2.jpg](http://ssaigt.dgterritorio.pt/i/PCond_60365_0807-PDM_PC1_2.jpg)
 
-ii) II - Recursos Naturais. Recursos Ecológicos - REN e Rede Natura 2000:
+ii) II - Recursos Naturais. Recursos Ecológicos - [nome] 2000:
 
 60366 - [http://ssaigt.dgterritorio.pt/i/PCond_60366_0807-PDM_PC2_2.jpg](http://ssaigt.dgterritorio.pt/i/PCond_60366_0807-PDM_PC2_2.jpg)
 
@@ -838,7 +840,7 @@ v) Barragem Romana da Fonte Coberta;
 
 vi) Estação Arqueológica do Monte Molião;
 
-vii) Estação Arqueológica Romana da Praia da Luz;
+vii) Estação Arqueológica [nome];
 
 viii) Igreja Matriz de Odiáxere, Largo da Liberdade;
 
@@ -846,7 +848,7 @@ ix) Forte da Ponte da Bandeira, também denominado N. S. da Penha de França, do
 
 n) Imóveis classificados - Imóveis de Interesse Municipal:
 
-i) Casa Corte Real, Rua Dr. Joaquim Tello n.º 1;
+i) Casa Corte Real, Rua [morada];
 
 ii) Armazém do Espingardeiro, Oficina do Espingardeiro, Selaria ou Ex. Quartel da Coroa.
 
@@ -874,7 +876,7 @@ i) Itinerário Complementar - Autoestrada A22 (IC 4);
 
 ii) Estradas Nacionais: EN 120 (IC 4 - Bensafrim - Aljezur), N 120 (Lagos - Bensafrim), e N 125. Estradas Regionais: ligação IC4/A22 à ER 125 (Odiáxere), ER 125 (Lagos - S. João da Venda);
 
-iii) Estradas desclassificadas sob jurisdição das EP: EN 120 (antiga) entre Bensafrim e Lagos; ligação da EN 125 (antiga) à variante de Lagos; EN 125 (antiga) entre o início e o fim da variante de Espiche; EN 125 (antiga) entre o km 19 + 900 e o km 21 + 415 (Pedra Alçada); EN 125 entre o Km 19 + 900 e o km 21 + 415 (Lagos);
+iii) Estradas desclassificadas sob jurisdição das EP: EN 120 (antiga) entre Bensafrim e Lagos; ligação da EN 125 (antiga) à variante de Lagos; EN 125 (antiga) entre o início e o fim da variante de Espiche; EN 125 (antiga) entre o km 19 + 900 e o km 21 + 415 ([nome]); EN 125 entre o Km 19 + 900 e o km 21 + 415 (Lagos);
 
 iv) Zona de Servidão de Estrada do Plano Rodoviário Nacional;
 
@@ -1080,9 +1082,9 @@ a) Rede Nacional:
 
 i) Autoestrada A22 - IC 4;
 
-ii) Estrada Nacional 120 (de Bensafrim para Norte) IC 4;
+ii) Estrada [morada] (de Bensafrim para Norte) IC 4;
 
-iii) Estrada Nacional 125;
+iii) Estrada [morada];
 
 b) Estradas Regionais:
 
@@ -1090,7 +1092,7 @@ i) ER 125.
 
 c) Estradas e caminhos Municipais:
 
-i) Estrada Nacional 125-9,
+i) Estrada [morada]-9,
 
 ii) Estradas Municipais: EM 534, 535, 535-1, 536, 537, 537-1, 539, 543 e 570;
 
@@ -1154,7 +1156,7 @@ d) Nível 3.
 
 ###### Artigo 23.º — Rede e espaços canais ferroviários
 
-1 - A rede ferroviária do concelho de Lagos é constituída pelo troço Lagos/Portimão, pela estação ferroviária de Lagos e pelo apeadeiro da Meia Praia.
+1 - A rede ferroviária do concelho de Lagos é constituída pelo troço [nome]/Portimão, pela estação ferroviária de Lagos e pelo apeadeiro da Meia Praia.
 
 2 - Dentro dos espaços canais da rede ferroviária aplica-se o disposto na legislação relativa ao domínio público ferroviário.
 
@@ -1772,7 +1774,7 @@ m) Canal de rega da albufeira de Bravura para o Aproveitamento Hidroagrícola do
 
 4 - Admite-se a reconversão dos equipamentos, espaços de campismo e caravanismo e infraestruturas em solo rural existentes, desde que tal reconversão não acarrete a reclassificação do solo ou a introdução de usos diversos dos definidos para esta subcategoria de espaço, designadamente, habitação, terciário, comércio, indústria ou turismo.
 
-5 - A construção e entrada em funcionamento de um novo aeródromo intermunicipal no Barlavento, entre Portimão e Lagos, acarretará a reconversão do Aeródromo municipal Brigadeiro Costa Franco (Paul) em espaço para aviação de ultraleves.
+5 - A construção e entrada em funcionamento de um novo aeródromo intermunicipal no Barlavento, entre Portimão e Lagos, acarretará a reconversão do Aeródromo municipal [nome] (Paul) em espaço para aviação de ultraleves.
 
 6 - A edificabilidade a adotar para cada uma das áreas integradas nesta categoria é apenas aquela estritamente exigida pela própria natureza dos equipamentos e infraestruturas em causa, num nível de qualidade médio.
 
@@ -1912,7 +1914,7 @@ b) Nas operações de loteamento ou outras operações urbanísticas que impliqu
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/08/149000000/0013700197.pdf)
 
-2 - Nos espaços localizados nos aglomerados de Espiche e Barão de S. João a altura máxima da fachada é de 6 ou 7 metros, consoante se trate, respetivamente, de edifício de habitação sem ou com adoção de platibanda.
+2 - Nos espaços localizados nos aglomerados de [nome] a altura máxima da fachada é de 6 ou 7 metros, consoante se trate, respetivamente, de edifício de habitação sem ou com adoção de platibanda.
 
 3 - Nos espaços localizados no aglomerado de Lagos:
 
@@ -1984,13 +1986,13 @@ b) Espaços de uso especial - infraestruturas.
 
 1 - Os espaços de uso especial - equipamentos integram os equipamentos de ensino; equipamentos desportivos e de lazer; equipamentos de saúde; parques temáticos e cemitério, encontram-se delimitados na planta de ordenamento apenas os que se consideraram de âmbito municipal e quando a respetiva escala o permite, designadamente:
 
-a) Escola Secundária com 3.º ciclo do ensino básico Gil Eanes (EC1);
+a) Escola Secundária com 3.º ciclo do ensino básico [nome] (EC1);
 
 b) Escola Secundária Júlio Dantas (EC2);
 
 c) Complexo Desportivo Municipal de Lagos, incluindo piscinas e pavilhão desportivo (EC3);
 
-d) Estádio Municipal de Lagos, incluindo a pista de atletismo Carlos Cabral e o campo de jogos Fernando Cabrita (EC4);
+d) Estádio Municipal de Lagos, incluindo a pista de atletismo [nome] e o campo de jogos [nome] (EC4);
 
 e) Parque zoológico (EC5);
 
@@ -2026,7 +2028,7 @@ b) Terminal rodoviário de Lagos;
 
 c) Porto de pesca de Lagos;
 
-d) Marina de Lagos e restante área de jurisdição portuária;
+d) [nome] e restante área de jurisdição portuária;
 
 e) Estação ferroviária de Lagos;
 
@@ -2056,7 +2058,7 @@ a) Parque de Campismo Turiscampo, em Espiche (ET1);
 
 b) Quinta da Boavista, em Lagos (ET4);
 
-c) Porto Dona Maria, a poente da Luz (ET5).
+c) Porto [nome], a poente da Luz (ET5).
 
 3 - Nos espaços de uso especial - turismo localizados nos aglomerados de Lagos, Luz e Meia Praia aplicam-se os seguintes parâmetros urbanísticos:
 
@@ -2802,7 +2804,7 @@ k) Definir áreas de expansão com o fim de responder às necessidades habitacio
 
 ###### Artigo 105.º — UOPG 14, 15 e 16 - Áreas de edificação dispersa
 
-1 - As UOPG 14, 15 e 16 abrangem respetivamente as áreas de edificação dispersa de Falfeira, Funchal, Sargaçal, envolvente Norte e Pedra Alçada.
+1 - As UOPG 14, 15 e 16 abrangem respetivamente as áreas de edificação dispersa de Falfeira, Funchal, Sargaçal, envolvente Norte e [nome].
 
 2 - Estas UOPG são delimitadas com vista à monitorização, avaliação e controlo do fenómeno de edificação dispersa no concelho de Lagos.
 

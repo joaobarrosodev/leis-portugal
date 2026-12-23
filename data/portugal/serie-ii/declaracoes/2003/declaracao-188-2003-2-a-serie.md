@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ A alteração foi registada com o n.º 02.06.05.00/02.03-PP/A, em 6 de Maio de 2
 
 O presidente da Assembleia Municipal informou que o ponto tinha sido aprovado por unanimidade, em reunião de Câmara, e deu a palavra aos deputados.
 
-Ilídio Figueiredo (PSD) elogiou a alteração do Plano de Pormenor do Matadouro, que iria permitir obras de intervenção e recuperação no edifício do antigo matadouro e assim dotá-lo de condições para o funcionamento de um centro de formação profissional.
+[nome] (PSD) elogiou a alteração do Plano de Pormenor do Matadouro, que iria permitir obras de intervenção e recuperação no edifício do antigo matadouro e assim dotá-lo de condições para o funcionamento de um centro de formação profissional.
 
 Citou que a área da formação profissional é de todo importante, perante o enquadramento dos novos desafios. Referiu ainda o aparecimento crescente de desempregados das áreas de formação escolar cada vez mais elevadas, nomeadamente os licenciados, e o aparecimento de várias escolas universitárias com formação de cursos teóricos que hoje dificilmente têm enquadramento no mercado de trabalho.
 
@@ -117,9 +119,9 @@ Que era de todo importante que se desse especialização que permita dar uma esp
 
 Referiu ainda que boa parte dos nossos empregados, a necessitar de formação, estão a deslocar-se para outros locais que não a Figueira, sendo importante que se dê seguimento a estas novas instalações de modo a suprir essa necessidade.
 
-João Cravinho (PS) informa que faz suas as palavras do Sr. Deputado Ilídio Figueiredo, e continuou: "porque na formação profissional, sempre defendi, não se fala, faz-se, e espero que a Câmara, com esta ideia gloriosa, tenha a coragem de o ir fazer de uma vez por todas e vencer todas as barreiras. Acredito sinceramente Sr. Presidente que a sua formação, ligada ao mar, vai exactamente vencer todas as ondas, para que isto seja um centro de formação profissional e, já agora, permita-me que não se esqueça da FORPESCAS, apesar de sabermos que vai ser difícil dialogar com uma estrutura daquelas.
+[nome] (PS) informa que faz suas as palavras do Sr. [nome], e continuou: "porque na formação profissional, sempre defendi, não se fala, faz-se, e espero que a Câmara, com esta ideia gloriosa, tenha a coragem de o ir fazer de uma vez por todas e vencer todas as barreiras. Acredito sinceramente Sr. Presidente que a sua formação, ligada ao mar, vai exactamente vencer todas as ondas, para que isto seja um centro de formação profissional e, já agora, permita-me que não se esqueça da FORPESCAS, apesar de sabermos que vai ser difícil dialogar com uma estrutura daquelas.
 
-O presidente da Câmara Municipal agradeceu as palavras dos Srs. Deputados e principalmente a última intervenção do Deputado Cravinho, porque afinal não ia dali triste, não tinha uma obra marcante, mas tinha uma obra gloriosa.
+O presidente da Câmara Municipal agradeceu as palavras dos Srs. Deputados e principalmente a última intervenção do [nome], porque afinal não ia dali triste, não tinha uma obra marcante, mas tinha uma obra gloriosa.
 
 Presidente da Assembleia Municipal - não havendo mais intervenções, foi o ponto sujeito à votação.
 

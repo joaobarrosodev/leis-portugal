@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -490,7 +492,7 @@ d) Freguesias do Município de Coruche.
 
 5 - Estão isentos do pagamento de taxa para obtenção de licença diária para pesca lúdica as Associações de Desporto e Recreio do concelho de Coruche e os utentes que se encontrem a realizar competições desportivas, por se considerar que prosseguem atribuições do município no domínio dos tempos livres e desporto.
 
-6 - As IPSS do Município de Coruche estão isentas do pagamento da taxa para a utilização das piscinas municipais, assim como do Estádio Municipal Professor José Peseiro e das Salas Polivalentes do Pavilhão Gimnodesportivo e Polidesportivo, sendo que a isenção aplicável às restantes IPSS depende de deliberação da Câmara Municipal.
+6 - As IPSS do Município de Coruche estão isentas do pagamento da taxa para a utilização das piscinas municipais, assim como do Estádio Municipal Professor José [nome] e das Salas Polivalentes do Pavilhão Gimnodesportivo e Polidesportivo, sendo que a isenção aplicável às restantes IPSS depende de deliberação da Câmara Municipal.
 
 7 - A taxa devida pela realização de filmagens, gravações, sessões fotográficas que decorram nos equipamentos e espaços do domínio público e privado do município, por dia, não é exigida caso as filmagens, gravações e sessões fotográficas sejam de interesse e para promoção municipal.
 
@@ -786,7 +788,7 @@ Tabela de Taxas
 | 3. | Cedência da Sala Polivalente: |  |  |
 | 3.1 | Em dias úteis, por hora ou fração | 15,00 € |  |
 | 3.2 | Aos fins de semana e feriados, por hora ou fração | 25,00 € |  |
-|  |  | Artigo 20.ºEstádio Municipal Professor José Peseiro |  |
+|  |  | Artigo 20.ºEstádio Municipal Professor [nome] |  |
 | 1. | Cedência do Campo de Futebol de 11: |  |  |
 | 1.1 | Em dias úteis, por hora ou fração: | 35,00 € |  |
 | 1.2 | Aos fins de semana e feriados, por hora ou fração | 50,00 € |  |
@@ -803,7 +805,7 @@ Tabela de Taxas
 | 1.3 | Seniores (mais de 65 anos) | Gratuito |  |
 | 2. | Visitas em grupo ao Observatório do Sobreiro e da Cortiça - por hora ou fração: |  |  |
 | 2.1 | Grupos com um mínimo de 10 pessoas com marcação prévia | 18,93 € |  |
-| 3. | Cedência do Auditório José Labaredas - por dia ou fração: |  |  |
+| 3. | Cedência do Auditório [nome] - por dia ou fração: |  |  |
 | 3.1 | Em dias úteis, no horário de funcionamento | 27,00 € |  |
 | 3.2 | Em dias úteis, fora do horário de funcionamento | 90,00 € |  |
 | 3.3 | Aos fins de semana e feriados | 134,00 € |  |
@@ -1446,7 +1448,7 @@ b) Em cada reunião são tratados cerca de 27 assuntos;
 
 c) Existem 3 vereadores a receber senhas de presença (35,74 €), tendo-se calculado o custo por minuto dividindo o valor da senha de presença pelos 180 minutos da reunião;
 
-d) Tem 3 funcionários afetos à reunião de Câmara, nomeadamente, o Assistente Técnico do 11106001 - NTA DAG e dois Assistentes Técnicos do 11106002 - Atas com uma ocupação média de 2100 minutos, que executam as seguintes tarefas de suporte à reunião:
+d) Tem 3 funcionários afetos à reunião de Câmara, nomeadamente, o Assistente Técnico do [número] - [nome] e dois Assistentes Técnicos do [número] - Atas com uma ocupação média de 2100 minutos, que executam as seguintes tarefas de suporte à reunião:
 
 Preparação das ordens do dia, agenda/documentos para a Reunião de Câmara;
 
@@ -2278,7 +2280,7 @@ O custo suportado pelo Município é justificado pela intenção do Município d
 
 | Descrição | Total MOD | Materiais, FSEs e Outros Custos | Máquinas/ Viaturas | Afetação dos Custos de Funcionamento dos Equipamentos | Custos Indiretos | Custo Total | Taxa a cobrar | Benefício Auferido pelo Particular | Custo Suportado pelo Município | Desincentivo |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Artigo 20.ºEstádio Municipal Professor José Peseiro |  |  |  |  |  |  |  |  |  |  |
+|  |  | Artigo 20.ºEstádio Municipal Professor [nome] |  |  |  |  |  |  |  |  |  |  |
 | 1. | Cedência do Campo de Futebol de 11: |  |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Em dias úteis, por hora ou fração: | 0,00 € | 0,00 € | 0,00 € | 66,92 € | 0,00 € | 66,92 € | 35,00 € | 1 | 48 % | 0 % |  |
 | 1.2 | Aos fins de semana e feriados, por hora ou fração | 0,00 € | 0,00 € | 0,00 € | 100,39 € | 0,00 € | 100,39 € | 50,00 € | 1 | 50 % | 0 % |  |
@@ -2335,7 +2337,7 @@ O custo suportado pelo Município é justificado pela pretensão de incentivar a
 | 1.3 | Seniores (mais de 65 anos) | 0,00 € | 0,00 € | 0,00 € | 6,27 € | 0,00 € | 6,27 € | 1 | Gratuito | 1 | 100 % | 0 % |  |
 | 2. | Visitas em grupo ao Observatório do Sobreiro e da Cortiça - por hora ou fração: |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2.1 | Grupos com um mínimo de 10 pessoas com marcação prévia | 0,00 € | 0,00 € | 0,00 € | 62,68 € | 0,00 € | 62,68 € | 10 | 18,93 € | 1 | 70 % | 0 % |  |
-| 3. | Cedência do Auditório José Labaredas - por dia ou fração: |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3. | Cedência do Auditório [nome] - por dia ou fração: |  |  |  |  |  |  |  |  |  |  |  |  |
 | 3.1 | Em dias úteis, no horário de funcionamento | 0,00 € | 0,00 € | 0,00 € | 169,62 € | 0,00 € | 169,62 € | 1 | 27,00 € | 1 | 84 % | 0 % |  |
 | 3.2 | Em dias úteis, fora do horário de funcionamento | 0,00 € | 0,00 € | 0,00 € | 253,84 € | 0,00 € | 253,84 € | 1 | 90,00 € | 1 | 64 % | 0 % |  |
 | 3.3 | Aos fins de semana e feriados | 0,00 € | 0,00 € | 0,00 € | 253,84 € | 0,00 € | 253,84 € | 1 | 134,00 € | 1 | 47 % | 0 % |  |
@@ -3112,7 +3114,7 @@ Em cada reunião são tratados cerca de 27 assuntos;
 
 Existem 3 vereadores a receber senhas de presença (68,68€), tendo-se calculado o custo por minuto dividindo o valor da senha de presença pelos 180 min da reunião;
 
-Tem 3 funcionários afeto à reunião de Câmara, nomeadamente, o Assistente Técnico do 11106001 - NTA DAG e dois Assistentes Técnicos do 11106002 - Atas com uma ocupação média de 2100 minutos, que executam as seguintes tarefas de suporte à reunião:
+Tem 3 funcionários afeto à reunião de Câmara, nomeadamente, o Assistente Técnico do [número] - [nome] e dois Assistentes Técnicos do [número] - Atas com uma ocupação média de 2100 minutos, que executam as seguintes tarefas de suporte à reunião:
 
 Elaboração da ordem de trabalhos;
 
@@ -3326,8 +3328,8 @@ Acresce referir que a imputação de custos indiretos dos centros de responsabil
 | Rossio | 49 | 112020022 | 83 544,72 € |
 | ZIMB | 50 | 112020032 | 223 481,50 € |
 | Ins. Munic. Provisória - Antiga CGD | 846 | 112020071 | 46 258,18 € |
-| Ins. Munic. Provisória - Joaquim Caçador | 849 | 112020072 | 12 506,16 € |
-| Ins. Munic. Provisória - Manuel Simão | 850 | 112020073 | 14 482,84 € |
+| Ins. Munic. Provisória - [nome] | 849 | 112020072 | 12 506,16 € |
+| Ins. Munic. Provisória - [nome] | 850 | 112020073 | 14 482,84 € |
 | Ins. Munic. Provisória - Telcabo (Arquivo) | 851 | 112020074 | 31 483,67 € |
 | Serviço de Reabilitação Urbana e Habitação | 880 | 11104005 | 64 192,50 € |
 | Bem: 0003 - Rossio - Instalações | B003 | 940003 | 2 680,17 € |
@@ -3500,15 +3502,15 @@ Acresce referir que a imputação de custos indiretos dos centros de responsabil
 | Ocupação da Sala Polivalente - por hora ou fração | 17,58 € | 26,38 € |
 | Ocupação do Auditório - por dia ou fração | 96,51 € | 144,77 € |
 
-## ANEXO 8 — Matriz de Apuramento dos Custos do Estádio Municipal Professor José Peseiro
+## ANEXO 8 — Matriz de Apuramento dos Custos do Estádio Municipal Professor José [nome]
 
-| Horário de FuncionamentoEstádio Municipal Prof. José Peseiro, Campo de Futebol 11 | Meses de Funcionamento | Número de Dias Anuais Disponíveis | Total de Horas Disponíveis |
+| Horário de FuncionamentoEstádio Municipal Prof. [nome], Campo de Futebol 11 | Meses de Funcionamento | Número de Dias Anuais Disponíveis | Total de Horas Disponíveis |
 | --- | --- | --- | --- |
 | De janeiro a junho e de agosto a dezembro: das 18h00 às 22h30 | 11 | 336 | 1512 |
 
 | Áreas (m2) |  |  |
 | --- | --- | --- |
-| Área Total ÚtilEstádio Municipal Prof. José Peseiro | Área Total ÚtilCampo de Futebol 11 | Área Total ÚtilCampo de Futebol 7 |
+| Área Total ÚtilEstádio Municipal Prof. [nome] | Área Total ÚtilCampo de Futebol 11 | Área Total ÚtilCampo de Futebol 7 |
 | 21881,73 | 6400 | 2240 |
 
 | Custos Comuns Do Equipamento - Custos de Funcionamento |  |  |
@@ -3593,12 +3595,12 @@ Acresce referir que a imputação de custos indiretos dos centros de responsabil
 
 | Horário de Funcionamento |  |  |  |
 | --- | --- | --- | --- |
-| Horário de FuncionamentoMuseu Municipal de Coruche, Auditório José Labaredas | Meses em Funcionamento | N.º de Dias Anuais | N.º de Horas Anuais |
+| Horário de FuncionamentoMuseu Municipal de Coruche, Auditório [nome] | Meses em Funcionamento | N.º de Dias Anuais | N.º de Horas Anuais |
 | Aberto de 3.ª feira a domingo. Horário de inverno: 09h30/13h00 e 14h30/17h00. Horário de verão: 10h30/13h00 e 14h30/18h00. Encerra às 2.as feiras e feriados, exceto nos de 15 e 17 de agosto. | 12 | 306 | 1836 |
 
 | Áreas |  |
 | --- | --- |
-| Área Total ÚtilMuseu Municipal de Coruche | Área Total ÚtilAuditório José Labregas |
+| Área Total ÚtilMuseu Municipal de Coruche | Área Total [nome] |
 | 1470 | 150 |
 
 | Entradas |
@@ -3637,7 +3639,7 @@ Acresce referir que a imputação de custos indiretos dos centros de responsabil
 
 |  | Dias Úteis | Fins de Semana e Feriados |
 | --- | --- | --- |
-| Ocupação do Auditório José Labregas - por dia | 169,22 € | 253,83 € |
+| Ocupação do Auditório [nome] - por dia | 169,22 € | 253,83 € |
 
 | Museu Municipal de Coruche - por hora ou fração | 15,67 € |
 | --- | --- |

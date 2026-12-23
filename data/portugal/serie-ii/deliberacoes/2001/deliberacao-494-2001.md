@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ Assim, o conselho directivo do ISSS delibera:
 
 1 - Nomear, nos termos do regulamento do pessoal a que se referem os n.os 1 e 4 do artigo 38.º dos Estatutos do ISSS, os adjuntos dos administradores-delegados regionais de solidariedade e segurança social e do director do Centro Nacional de Pensões, que infra se identificam e que possuem formação, curriculum vitae e idoneidade para o lugar:
 
-Como adjunto do administrador-delegado regional do Norte, o licenciado Narciso do Nascimento Gomes, com efeitos a 1 de Janeiro de 2001;
+Como adjunto do administrador-delegado regional do Norte, o licenciado [nome], com efeitos a 1 de Janeiro de 2001;
 
-Como adjunto do administrador-delegado regional de Lisboa e Vale do Tejo, o licenciado Joaquim Manuel Cardoso dos Santos, com efeitos a 1 de Janeiro de 2001;
+Como adjunto do administrador-delegado regional de Lisboa e Vale do Tejo, o licenciado [nome], com efeitos a 1 de Janeiro de 2001;
 
-Como adjunta do director do Centro Nacional de Pensões, a licenciada Maria Amélia de Jesus dos Santos, com efeitos a 1 de Janeiro de 2001;
+Como adjunta do director do Centro Nacional de Pensões, a licenciada [nome], com efeitos a 1 de Janeiro de 2001;
 
-Como adjunta do administrador-delegado regional do Alentejo, a licenciada Andreia Geraldo Pires, com efeitos a 15 de Fevereiro de 2001;
+Como adjunta do administrador-delegado regional do Alentejo, a licenciada [nome], com efeitos a 15 de Fevereiro de 2001;
 
-Como adjunto do administrador-delegado regional do Algarve, o licenciado Lélio Manuel Vicente de Sousa Branca, com efeitos a 15 de Fevereiro de 2001.
+Como adjunto do administrador-delegado regional do Algarve, o licenciado [nome], com efeitos a 15 de Fevereiro de 2001.
 
 2 - Os adjuntos dos administradores-delegados regionais e o adjunto do director do Centro Nacional de Pensões são equiparados, para efeitos remuneratórios, a subdirector-geral.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Prorrogar por seis meses o prazo de funcionamento da comissão instituída pela [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, com efeitos a partir do termo da última prorrogação.
 
-2 - Substituir o vogal da comissão coronel piloto aviador Fernando Xavier Alves Romão pelo coronel piloto Carlos Alberto Calhancas de Paula Poejo.
+2 - Substituir o vogal da comissão coronel piloto aviador [nome] pelo coronel piloto [nome].
 
 12 de Junho de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

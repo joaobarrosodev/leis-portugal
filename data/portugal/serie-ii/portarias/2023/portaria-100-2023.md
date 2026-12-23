@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:858094047:por#n-4'
     detail: 4 - Determinar que a presente portaria revoga a [Portaria n.º 100/2023], publicada no Diário da República, 2.ª
       série, n.º 43, de 1 de março de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ a) 1 companhia de fuzileiros, com um efetivo de até 146 militares, por um perí
 
 b) 1 aeronave de patrulhamento marítimo P-3C CUP+, e respetiva tripulação com até 46 militares e com 160 horas de voo (excluindo trânsitos), por um período de até 2 meses;
 
-c) 1 Navio de Patrulha Oceânico (NPO) com 1 equipa embarcada de mergulhadores sapadores, com capacidade de inativação de engenhos explosivos submarinos (Underwater Explosive Ordnance Disposal - UWEOD), com um efetivo de até 70 militares, por um período de até 40 dias (incluindo trânsitos).
+c) 1 Navio de Patrulha Oceânico (NPO) com 1 equipa embarcada de mergulhadores sapadores, com capacidade de inativação de engenhos explosivos submarinos ([nome] - UWEOD), com um efetivo de até 70 militares, por um período de até 40 dias (incluindo trânsitos).
 
 2 - A participação nacional identificada no número anterior fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 

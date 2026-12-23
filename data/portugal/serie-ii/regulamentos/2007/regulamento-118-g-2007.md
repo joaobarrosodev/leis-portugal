@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -421,7 +423,7 @@ Deve ser dada prevalência à recolha selectiva de resíduos, que consistirá na
 
 ###### Artigo 22.º — Recolha de veículos
 
-Os proprietários dos veículos considerados abandonados ou em estacionamento abusivo serão alvo da aplicação da legislação em vigor, regulamentado no Regulamento Municipal de Remoção de Veículos Automóveis da Câmara Municipal de Lagoa (Açores).
+Os proprietários dos veículos considerados abandonados ou em estacionamento abusivo serão alvo da aplicação da legislação em vigor, regulamentado no Regulamento Municipal de Remoção de Veículos [nome] Municipal de Lagoa (Açores).
 
 ###### Artigo 23.º — Pneus usados
 

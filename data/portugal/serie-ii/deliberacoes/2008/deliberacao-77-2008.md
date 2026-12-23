@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2267095:por
 title: Deliberação n.º 77/2008
 short_title: null
-summary: Rescisão de contrato - Dr. Valentin Pose Treus
+summary: Rescisão de contrato - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 77/2008
 
-Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E de 12 de Dezembro de 2007, foi autorizado a rescisão de contrato administrativo de provimento como assistente eventual de cardiologia Dr.º Valentin Pose Treus, com efeitos a 03 de Dezembro de 2007.
+Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E de 12 de Dezembro de 2007, foi autorizado a rescisão de contrato administrativo de provimento como assistente eventual de cardiologia Dr.º [nome], com efeitos a 03 de Dezembro de 2007.
 
 17 de Dezembro de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

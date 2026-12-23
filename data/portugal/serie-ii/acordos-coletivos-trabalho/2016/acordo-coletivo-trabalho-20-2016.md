@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Preâmbulo
 
 A Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei 35/2014, de 20 de junho, doravante designada LTFP, prevê que designadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nos artigos 13.º e 355.º da LTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP entre o Município de Rio Maior, representada pela sua Presidente, Isaura Maria Elias Crisóstomo Bernardino Morais e o STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Publicas, Concessionarias e Afins, representado, pelos dirigentes nacionais Arménio David Coito e Maria de Fátima Amaral.
+Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nos artigos 13.º e 355.º da LTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP entre o Município de Rio Maior, representada pela sua Presidente, [nome] e o STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Publicas, Concessionarias e Afins, representado, pelos dirigentes nacionais [nome].
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -343,9 +345,9 @@ Isaura Maria Elias C. B. Morais, na qualidade de Presidente da Câmara Municipal
 
 Pela Associação Sindical:
 
-Arménio David Coito, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
-Maria de Fátima Amaral, na qualidade de Membro da Direção Nacional e Mandatária do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatária do STAL.
 
 Depositado em 03 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 369/2015, a fls. 84 do Livro n.º 1.
 

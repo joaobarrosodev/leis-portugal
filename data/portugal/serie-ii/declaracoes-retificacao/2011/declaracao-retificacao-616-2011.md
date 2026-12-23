@@ -4,7 +4,7 @@ id: pt:dre:2620031:por
 title: Declaração de Rectificação n.º 616/2011
 short_title: null
 summary: Rectificação ao despacho n.º 11667/2010, publicado no Diário da República, 2.ª série, n.º 138, de 19 de Julho de
-  2010 (dados referentes ao docente Paulo Alexandre Henriques do Carmo Cavalheiro)
+  2010 (dados referentes ao docente [nome])
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 616/2011
 
-Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, no despacho n.º 11667/2010, dados referentes ao docente Paulo Alexandre Henriques do Carmo Cavalheiro, que concluiu com aproveitamento, no ano lectivo de 2007-2008, o 1.º ano da profissionalização, tendo ficado dispensado do 2.º ano, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, no despacho n.º 11667/2010, dados referentes ao docente [nome], que concluiu com aproveitamento, no ano lectivo de 2007-2008, o 1.º ano da profissionalização, tendo ficado dispensado do 2.º ano, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/03/062000000/1473214732.pdf)
 

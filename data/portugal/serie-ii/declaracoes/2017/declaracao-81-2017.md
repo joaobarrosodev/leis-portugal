@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Sport Lisboa e Évora, NIPC 501424270, referente ao ano 2017, por despacho de 2/
 
 União Desportiva da Serra, NIPC 501751378, referente ao ano 2017, por despacho de 2/05/2017;
 
-Sport Benfica e Castelo Branco, NIPC 501552715, referente ao ano 2017, por despacho de 2/05/2017;
+[nome], NIPC [número], referente ao ano 2017, por despacho de 2/05/2017;
 
-Vitória Sport Clube, NIPC 501144013, referente ao ano 2017, por despacho de 2/05/2017;
+[nome], NIPC [número], referente ao ano 2017, por despacho de 2/05/2017;
 
 Centro Desportivo de São Bernardo, NIPC 500881464, referente ao ano 2017, por despacho de 2/05/2017;
 
@@ -116,7 +118,7 @@ Associação Náutica da Torreira, NIPC 501895442, referente ao ano 2017, por de
 
 Illiabum Clube, NIPC 501380841, referente ao ano 2017, por despacho de 30/06/2017;
 
-União Académica António Aroso, NIPC 501798676, referente ao ano 2017, por despacho de 10/07/2017;
+União Académica [nome], NIPC [número], referente ao ano 2017, por despacho de 10/07/2017;
 
 Associação da Juventude Salesiana, NIPC 501441816, referente ao ano 2016, por despacho de 10/07/2017;
 
@@ -134,7 +136,7 @@ Ginásio Clube Vilacondense, NIPC 501256237, referente ao ano 2017, por despacho
 
 ANDDI - Associação Nacional de Desporto para o Desenvolvimento Intelectual - Portugal, NIPC 502687665, referente ao ano 2017, por despacho de 22/08/2017;
 
-Núcleo dos Antigos Alunos do Liceu Passos Manuel, NIPC 501657096, referente ao ano 2017, por despacho de 22/08/2017;
+Núcleo dos Antigos Alunos do [nome], NIPC [número], referente ao ano 2017, por despacho de 22/08/2017;
 
 Clube Recreativo Piedense, NIPC 500065594, referente ao ano 2017, por despacho de 22/08/2017;
 

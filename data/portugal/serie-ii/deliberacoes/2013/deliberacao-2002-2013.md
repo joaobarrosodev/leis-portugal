@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248755:por
 title: Deliberação n.º 2002/2013
 short_title: null
-summary: Autoriza a redução de uma hora na carga horária semanal à assistente graduada de clínica geral Maria Alexandra Marques
-  Fernandes Marujo
+summary: Autoriza a redução de uma hora na carga horária semanal à assistente graduada de clínica geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 4 de outubro de 2013:
 
-Maria Alexandra Marques Fernandes Marujo, assistente graduada de clínica geral - autorizada a redução de uma hora no seu horário semanal (de 39 para 38 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, em vigor nos termos do n.º 3 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, e da alínea b) do n.º 2 da circular informativa n.º 6/2010, de 6 de junho, da ACSS, com efeitos a partir de 28 de agosto de 2013. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de clínica geral - autorizada a redução de uma hora no seu horário semanal (de 39 para 38 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, em vigor nos termos do n.º 3 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, e da alínea b) do n.º 2 da circular informativa n.º 6/2010, de 6 de junho, da ACSS, com efeitos a partir de 28 de agosto de 2013. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de outubro de 2013. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 5/2004. - Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 16 de Dezembro de 2003:
 
-Dr. António José Pimpão, juiz, em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], juiz, em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
-Dr. Luís Pais Borges, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
-Dr. Adérito da Conceição Salvador dos Santos, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
-Dr. Rui Manuel Pires Ferreira Botelho, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
-Dr. José António de Freitas Carvalho, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
-Dr. Francisco António Vasconcelos Pimenta do Vale, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro do mesmo Tribunal e Secção.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

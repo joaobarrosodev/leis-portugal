@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2683/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 95, de 18 de Maio de 2009, o concurso documental para provimento de duas vagas de professor catedrático para o Departamento de Engenharia Informática da FCTUC, edital n.º 498/2009, a p. 19 420, rectifica-se que onde se lê «Doutor José Alberto Nunes Ferreira Gomes, professor catedrático do Departamento de Química da Faculdade de Ciências do Porto» deve ler-se «Doutor Fernando Nunes Ferreira, professor catedrático do Departamento de Engenharia Electrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 95, de 18 de Maio de 2009, o concurso documental para provimento de duas vagas de professor catedrático para o Departamento de Engenharia Informática da FCTUC, edital n.º 498/2009, a p. 19 420, rectifica-se que onde se lê «Doutor [nome], professor catedrático do Departamento de Química da Faculdade de Ciências do Porto» deve ler-se «Doutor [nome], professor catedrático do Departamento de Engenharia Electrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto
 
 26 de Outubro de 2009. - O Reitor, Fernando Seabra Santos.
 

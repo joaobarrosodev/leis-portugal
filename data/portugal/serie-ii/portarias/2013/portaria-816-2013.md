@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1509954:por
 title: Portaria n.º 816/2013
 short_title: null
-summary: Promoção ao posto de TCOR da MAJ JUR ADCN 127838-L, Carla Maria Caetano Pedro dos Santos
+summary: Promoção ao posto de TCOR da MAJ JUR ADCN [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ Quadro de Oficiais JUR
 
 Tenente-coronel:
 
-MAJ JUR ADCN 127838-L Carla Maria Caetano Pedro dos Santos - EMGFA
+MAJ JUR ADCN [número] [nome] - EMGFA
 
 2 - A presente promoção é realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
-3 - Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do Estatuto dos Militares das Forças Armadas, não ocupando a vaga em aberto pela passagem à situação de adido em comissão normal do TCOR JUR 108138-B Nuno Manuel Antunes Pires, ocorrida em 2 de novembro de 2011.
+3 - Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do Estatuto dos Militares das Forças Armadas, não ocupando a vaga em aberto pela passagem à situação de adido em comissão normal do TCOR JUR [número] [nome], ocorrida em 2 de novembro de 2011.
 
 4 - Conta a antiguidade desde 1 de outubro de 2013.
 
@@ -126,6 +128,6 @@ MAJ JUR ADCN 127838-L Carla Maria Caetano Pedro dos Santos - EMGFA
 
 6 - É integrada na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207403621

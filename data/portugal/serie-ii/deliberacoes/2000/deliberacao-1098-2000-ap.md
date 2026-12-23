@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1098/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 19 de Abril de 2000:
 
-Maria Goretti Monteiro Carneiro, técnica especialista de 1.ª classe de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica - designada para o exercício de funções de coordenadora, ao abrigo do artigo 11.º, n.º 2, do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de 1.ª classe de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica - designada para o exercício de funções de coordenadora, ao abrigo do artigo 11.º, n.º 2, do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Junho de 2000. - A Coordenadora, Catarina d'Aires Pacheco Domingues.

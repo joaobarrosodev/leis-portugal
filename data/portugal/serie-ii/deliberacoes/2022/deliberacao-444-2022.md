@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, 
 
 ###### Artigo 1.º
 
-1 - São delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegados no Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -122,11 +124,11 @@ j) Efetuar pagamentos de despesas aprovadas e contabilizadas da Empresa, conjunt
 
 k) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos da Vogal, Sandra Sofia Coelho Rodrigues, são ainda delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os poderes previstos nas alíneas i) a k) e m) a t) do n.º 1 do artigo 2.º
+2 - Nas ausências e impedimentos da Vogal, [nome], são ainda delegados no Vogal do Conselho de Administração, [nome], os poderes previstos nas alíneas i) a k) e m) a t) do n.º 1 do artigo 2.º
 
 ###### Artigo 2.º
 
-1 - São delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegados na Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -170,7 +172,7 @@ t) Subscrever declarações ou quaisquer outros documentos necessários para cum
 
 u) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, quando para tal designada por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos do Vogal, Luís Filipe Machado da Silva Andrade, são ainda delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues, os poderes previstos na alínea e) do n.º 1 do artigo 1.º
+2 - Nas ausências e impedimentos do Vogal, [nome], são ainda delegados na Vogal do Conselho de Administração, [nome], os poderes previstos na alínea e) do n.º 1 do artigo 1.º
 
 ###### Artigo 3.º
 

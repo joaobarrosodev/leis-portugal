@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Onde se lê:
 
 «1 - Delegar:
 
-a) No Administrador para a Acção Social, Licenciado Luís Alberto do Nascimento Fernandes a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho.»
+a) No Administrador para a Acção Social, Licenciado [nome] a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho.»
 
 deve ler-se:
 
 «1 - Delegar:
 
-a) No administrador para a Acção Social, licenciado Luís Alberto do Nascimento Fernandes, a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, decisão de contratar, aprovar as minutas dos contratos e representar o Estado na outorga do contrato.»
+a) No administrador para a Acção Social, licenciado [nome], a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, decisão de contratar, aprovar as minutas dos contratos e representar o Estado na outorga do contrato.»
 
 E onde se lê «2 - [...] desde 11 de Setembro de 2009» deve ler-se «2 - [...] desde 3 de Agosto de 2009».
 

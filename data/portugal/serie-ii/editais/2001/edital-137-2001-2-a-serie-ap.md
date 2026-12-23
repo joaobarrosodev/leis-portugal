@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -376,7 +378,7 @@ Detenção, uso e porte, transacção de armas de fogo e montagem de ratoeiras d
 
 Receitas fixadas e actualizadas em legislação especial:
 
-1) 2.ª via de licença de uso e porte de arma de caça ... 500$00 ... 2,49
+1) 2.ª via de licença de uso e porte de arma de caça ... [número]$[número] ... 2,49
 
 2) 2.ª via de livrete de arma ... 300$00 ... 1,50
 

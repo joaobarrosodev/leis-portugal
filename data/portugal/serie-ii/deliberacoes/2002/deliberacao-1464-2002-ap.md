@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1464/2002 - AP
 
-Deliberação n.º 1464/2002 - AP. - Por deliberação de 5 de Abril de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a acumulação de funções ao enfermeiro graduado Manuel Costa Novais, pertencente ao quadro do Hospital Conde de São Bento, para o Centro de Saúde de Vizela, em regime de dezassete horas e trinta minutos, com efeitos a 1 de Fevereiro de 2002. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Deliberação n.º 1464/2002 - AP. - Por deliberação de 5 de Abril de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a acumulação de funções ao enfermeiro graduado [nome], pertencente ao quadro do Hospital Conde de São Bento, para o Centro de Saúde de Vizela, em regime de dezassete horas e trinta minutos, com efeitos a 1 de Fevereiro de 2002. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 5 de Junho de 2002. - O Coordenador, José Manuel de Barros Guerra.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -362,7 +364,7 @@ Tabela 3
 | […] | […] |
 | […] | […] |
 | […] | […] |
-| Responsável de projeto de parceria internacional não contabilizada no artigo 13.º (e.g. CMU, MIT, UT Austin) | 0,75 |
+| Responsável de projeto de parceria internacional não contabilizada no artigo 13.º (e.g. CMU, MIT, UT [nome]) | 0,75 |
 | Responsável de projeto em Large European Research Facilities | 0,75 |
 | […] | […] |
 | […] | […] |
@@ -1577,7 +1579,7 @@ Tabela 3
 | Responsável por projeto de I&DT em consórcio, com empresas ou outras entidades, com cofinanciamento público (CCDR, ANI, …) | 3 |
 | Corresponsável de projeto nacional (sempre que esta indicação exista expressa no edital de abertura) | 0,8 |
 | Responsável local de projeto nacional (equivalente a responsável geral quando não existem parceiros) | 1 |
-| Responsável de projeto de parceria internacional não contabilizada no artigo 13.º (e.g. CMU, MIT, UT Austin) | 0,75 |
+| Responsável de projeto de parceria internacional não contabilizada no artigo 13.º (e.g. CMU, MIT, UT [nome]) | 0,75 |
 | Responsável de projeto em Large European Research Facilities | 0,75 |
 | Participante em projeto de I&D ou de parceria internacional | 0,6 |
 | Participante em projeto de I&D ou de parceria nacional | 0,4 |

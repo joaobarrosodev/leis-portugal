@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Portaria n.º 75/2018
 
-A antiga Casa da Sorte, fundada no Chiado em 1963, é uma obra conjunta do atelier Conceição Silva, que desenvolveu um projeto unitário de arquitetura e design, e do ceramista Querubim Lapa, cujas grandes placas cerâmicas, produzidas na fábrica Viúva Lamego, se revelaram determinantes na conceção do espaço.
+A antiga Casa da Sorte, fundada no Chiado em 1963, é uma obra conjunta do atelier [nome], que desenvolveu um projeto unitário de arquitetura e design, e do ceramista [nome], cujas grandes placas cerâmicas, produzidas na fábrica Viúva Lamego, se revelaram determinantes na conceção do espaço.
 
-O programa decorativo exterior das duas fachadas da loja carateriza-se pelo revestimento azulejar de desenho moderno e arrojado, mas cujas tonalidades se harmonizam com a sóbria paleta de cores dos prédios da Lisboa pombalina. O contraste e a rutura com a tradição faz-se, sobretudo, com a explosão cromática do interior, onde os revestimentos cerâmicos aludem ao jogo, de acordo com uma leitura aberta e universal da ideia de destino, sorte e azar. Aqui figura igualmente a primeira experiência em cobre esmaltado de Querubim Lapa, cujas cores saturadas e solidez formal constituem contraponto à fluidez e transparência dos murais.
+O programa decorativo exterior das duas fachadas da loja carateriza-se pelo revestimento azulejar de desenho moderno e arrojado, mas cujas tonalidades se harmonizam com a sóbria paleta de cores dos prédios da Lisboa pombalina. O contraste e a rutura com a tradição faz-se, sobretudo, com a explosão cromática do interior, onde os revestimentos cerâmicos aludem ao jogo, de acordo com uma leitura aberta e universal da ideia de destino, sorte e azar. Aqui figura igualmente a primeira experiência em cobre esmaltado de [nome], cujas cores saturadas e solidez formal constituem contraponto à fluidez e transparência dos murais.
 
 É indubitável que o projeto desenvolvido entre arquiteto e ceramista constitui uma notável inovação artística e urbanística, destacando-se pela conceção enquanto obra total, pelo programa decorativo integrado e pela relação que estabelece com a via pública e o contexto urbano.
 

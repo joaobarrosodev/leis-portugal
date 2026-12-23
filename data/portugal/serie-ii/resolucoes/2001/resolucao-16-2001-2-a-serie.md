@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2864520:por
 title: Resolução n.º 16/2001 (2.ª série)
 short_title: null
-summary: Nomeia o licenciado Rui Pedro de Sousa Barreiro gestor do Plano de Desenvolvimento Rural (RURIS) e cria a respectiva
-  estrutura de apoio técnico
+summary: Nomeia o licenciado [nome] gestor do Plano de Desenvolvimento Rural (RURIS) e cria a respectiva estrutura de apoio
+  técnico
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear gestor do Plano de Desenvolvimento Rural, adiante designado por RURIS, o licenciado Rui Pedro de Sousa Barreiro, com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, junto do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, para proceder à gestão técnica, administrativa e financeira do RURIS, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1, sem direito a acumulação de remunerações.
+1 - Nomear gestor do Plano de Desenvolvimento Rural, adiante designado por RURIS, o licenciado [nome], com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, junto do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, para proceder à gestão técnica, administrativa e financeira do RURIS, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1, sem direito a acumulação de remunerações.
 
 2 - O prazo para execução da missão referida no número anterior corresponde ao da vigência do RURIS, incluindo o período necessário à apresentação do relatório final, salvo determinação em contrário do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
@@ -121,7 +123,7 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 4 - A estrutura de apoio técnico funciona junto do respectivo gestor e integra até seis membros, incluindo um chefe de projecto.
 
-5 - O chefe de projecto é o licenciado Nicolau António Pereira Galhardo, sendo equiparado, para efeitos remuneratórios, incluindo abonos de despesas de representação, a director de serviços, com um acréscimo de montante equivalente a 15% do total desses valores, sem direito a acumulação de remunerações.
+5 - O chefe de projecto é o licenciado [nome], sendo equiparado, para efeitos remuneratórios, incluindo abonos de despesas de representação, a director de serviços, com um acréscimo de montante equivalente a 15% do total desses valores, sem direito a acumulação de remunerações.
 
 6 - Compete à estrutura de apoio técnico, nomeadamente, o seguinte:
 

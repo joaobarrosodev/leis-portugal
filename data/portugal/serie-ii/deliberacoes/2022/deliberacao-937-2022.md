@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -352,7 +354,7 @@ v) Despachar e decidir os assuntos relativos à existência de condições de sa
 
 vi) Gerir de forma eficaz e eficiente a utilização, manutenção e conservação dos equipamentos afetos ao IGeFE, com exceção dos equipamentos e infraestruturas de tecnologia de informação e telecomunicações, designadamente de voz e dados.
 
-3 - Atribuir ao Vogal do Conselho Diretivo, Carlos Augusto Almeida de Oliveira, a responsabilidade pela coordenação da execução da medida Escola Digital do Plano de Recuperação e Resiliência, na parte atribuída ao IGeFE, na qualidade de beneficiário final; a responsabilidade pela área digital do IGeFE, incluindo a conceção, implementação, gestão, manutenção e bom funcionamento dos sistemas de informação e da infraestrutura tecnológica, bem como o programa MEGA - Manuais Escolares Gratuitos e a responsabilidade pela condução das atribuições referidas no n.º 4 do artigo 3.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, na redação em vigor; e nele delegar e subdelegar as competências necessárias para a prática dos seguintes atos:
+3 - Atribuir ao Vogal do Conselho Diretivo, [nome], a responsabilidade pela coordenação da execução da medida Escola Digital do Plano de Recuperação e Resiliência, na parte atribuída ao IGeFE, na qualidade de beneficiário final; a responsabilidade pela área digital do IGeFE, incluindo a conceção, implementação, gestão, manutenção e bom funcionamento dos sistemas de informação e da infraestrutura tecnológica, bem como o programa MEGA - Manuais Escolares Gratuitos e a responsabilidade pela condução das atribuições referidas no n.º 4 do artigo 3.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, na redação em vigor; e nele delegar e subdelegar as competências necessárias para a prática dos seguintes atos:
 
 a) Despachar e decidir os assuntos relativos ao Departamento de Sistemas e Tecnologias de Informação, e respetivos núcleos e equipas multidisciplinares que lhes estejam ou venham a estar afetos;
 
@@ -374,13 +376,13 @@ c) Dos poderes de supervisão do Conselho Diretivo;
 
 d) Da prerrogativa de emissão de diretivas e instruções vinculativas sobre o modo como devem ser exercidos os poderes ora delegados e subdelegados.
 
-5 - Estabelecer que, sem prejuízo da suplência prevista no n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, as competências ora delegadas e subdelegadas, nas ausências, faltas e impedimentos dos delegados ou subdelegados, são exercidas pelo Presidente do Conselho Diretivo, José Manuel de Matos Passos, em suplência quer do Vice-Presidente do Conselho Diretivo, Edgar Filipe Lima Romão, quer do Vogal do Conselho Diretivo, Carlos Augusto Almeida de Oliveira.
+5 - Estabelecer que, sem prejuízo da suplência prevista no n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, as competências ora delegadas e subdelegadas, nas ausências, faltas e impedimentos dos delegados ou subdelegados, são exercidas pelo Presidente do Conselho Diretivo, José Manuel de Matos Passos, em suplência quer do Vice-Presidente do Conselho Diretivo, Edgar Filipe Lima Romão, quer do Vogal do Conselho Diretivo, [nome].
 
 6 - Designar:
 
 a) O Presidente do Conselho Diretivo, José Manuel de Matos Passos, como representante na Comissão de Acompanhamento do Plano 21|23 Escola+, a que se refere a subalínea iv) da alínea b) do n.º 7 da [Resolução do Conselho de Ministros n.º 90/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/90-2021-166569087), de 7 de julho, mantida em vigor pelo n.º 5 da [Resolução do Conselho de Ministros n.º 66/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2022-186522362), de 22 de julho;
 
-b) O Presidente e o Vice-Presidente do Conselho Diretivo, respetivamente José Manuel de Matos Passos e Edgar Filipe Lima Romão, como membros da Comissão de Coordenação da Implementação e Desenvolvimento do Investimento RE-C06-i01 do Plano de Recuperação e Resiliência, a que se refere a alínea c) do n.º 1 do [Despacho n.º 3470-B/2022](https://diariodarepublica.pt/dr/detalhe/despacho/3470-b-2022-180971330), de 21 de março de 2022, publicado no Diário da República, 2.ª série, N.º 58, Suplemento, de 23 de março de 2022
+b) O Presidente e o Vice-Presidente do Conselho Diretivo, respetivamente [nome] e Edgar Filipe Lima Romão, como membros da Comissão de Coordenação da Implementação e Desenvolvimento do Investimento RE-C06-i01 do Plano de Recuperação e Resiliência, a que se refere a alínea c) do n.º 1 do [Despacho n.º 3470-B/2022](https://diariodarepublica.pt/dr/detalhe/despacho/3470-b-2022-180971330), de 21 de março de 2022, publicado no Diário da República, 2.ª série, N.º 58, Suplemento, de 23 de março de 2022
 
 c) O Vice-Presidente do Conselho Diretivo, Edgar Filipe Lima Romão, como responsável pelo cumprimento normativo, nos termos do disposto nos n.os 2 e 3 do artigo 5.º do Regime Geral de Prevenção da Corrupção, aprovado em anexo ao [Decreto-Lei n.º 109-E/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-e-2021-175659840), de 9 de dezembro;
 

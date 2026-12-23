@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,9 +157,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1) Ficam os Agrupamentos autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades especiais, durante o ano letivo 2016/2017, com a seguinte distribuição anual:
 
-a) Ano de 2016: Agrupamento de Escolas D. Maria II, Braga - 65.686,50 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 91.463,62 (euro); Agrupamento de Escolas Coimbra Centro, Coimbra - 69.322,88 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 77.951,00 (euro).
+a) Ano de 2016: Agrupamento de Escolas D. Maria II, Braga - 65.686,50 (euro); Agrupamento de Escolas [nome], Porto - 91.463,62 (euro); Agrupamento de Escolas Coimbra Centro, Coimbra - 69.322,88 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 77.951,00 (euro).
 
-b) Ano de 2017: Agrupamento de Escolas D. Maria II, Braga - 111.468,00 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 155.498,80 (euro); Agrupamento de Escolas Coimbra Centro, Coimbra - 125.647,72 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 120.779,00 (euro).
+b) Ano de 2017: Agrupamento de Escolas D. Maria II, Braga - 111.468,00 (euro); Agrupamento de Escolas [nome], Porto - 155.498,80 (euro); Agrupamento de Escolas Coimbra Centro, Coimbra - 125.647,72 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 120.779,00 (euro).
 
 2) As importâncias fixadas na alínea b) do n.º 1 da presente portaria serão acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

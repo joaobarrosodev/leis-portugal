@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ Assim:
 
 Nos termos do artigo 9.º do Estatuto do ISP, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, com a redacção introduzida pelo [Decreto-Lei n.º 195/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2002-647508), de 25 de Setembro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Dr. Rui Leão Martinho do cargo de presidente do conselho directivo do ISP, para o qual foi nomeado pela resolução do Conselho de Ministros n.º 142-E/2001, de 29 de Novembro, publicada no Diário da República, 2.ª série, n.º 298, 1.º suplemento, de 7 de Dezembro de 2001.
+1 - Exonerar, a seu pedido, o Dr. [nome] do cargo de presidente do conselho directivo do ISP, para o qual foi nomeado pela resolução do Conselho de Ministros n.º 142-E/2001, de 29 de Novembro, publicada no Diário da República, 2.ª série, n.º 298, 1.º suplemento, de 7 de Dezembro de 2001.
 
-2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Dr. Fernando Dias Nogueira para o cargo de presidente do conselho directivo do ISP.
+2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Dr. [nome] para o cargo de presidente do conselho directivo do ISP.
 
-3 - Exprimir público louvor ao Dr. Rui Leão Martinho pelo facto de, no período compreendido entre 1 de Março de 1999 e 2 de Outubro de 2006, ter exercido, com elevado sentido de competência, rigor e disponibilidade, a função de presidente do conselho directivo do ISP, em mandatos sucessivos.
+3 - Exprimir público louvor ao Dr. [nome] pelo facto de, no período compreendido entre 1 de Março de 1999 e 2 de Outubro de 2006, ter exercido, com elevado sentido de competência, rigor e disponibilidade, a função de presidente do conselho directivo do ISP, em mandatos sucessivos.
 
 4 - Determinar que a presente resolução produz efeitos a partir de 2 de Outubro de 2006.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:832063:por
 title: Portaria n.º 397/2012
 short_title: null
-summary: Promoção ao posto de TEN do ALF ENGEL 133155-J, João Paulo Bastos Jesus
+summary: Promoção ao posto de TEN do ALF ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Quadro de Oficiais ENGEL:
 
 Tenente:
 
-ALF ENGELQ 133155-J, João Paulo Bastos Jesus, DCSI.
+ALF ENGELQ [número], [nome], DCSI.
 
 Conta a antiguidade desde 31 de maio de 2012.
 
@@ -116,6 +118,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206321323

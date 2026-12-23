@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -905,7 +907,7 @@ A autoliquidação das taxas referidas no número anterior deve decorrer até um
 
 3 - O pagamento pode também ser efetuado através das caixas ATM ou via Internet.
 
-4 - O depósito dos montantes das taxas devidas é feito à ordem de Câmara Municipal de Portalegre, para o NIB 0035 0642 00001720932 31, devendo ser enviado o comprovativo para o correio eletrónico tesouraria@cm-portalegre.pt, identificando o processo de obras particulares a que diz respeito.
+4 - O depósito dos montantes das taxas devidas é feito à ordem de Câmara Municipal de Portalegre, para o NIB [número], devendo ser enviado o comprovativo para o correio eletrónico tesouraria@cm-portalegre.pt, identificando o processo de obras particulares a que diz respeito.
 
 5 - O pagamento de taxas e demais encargos em espécie, seja por compensação, seja por dação em cumprimento, depende de uma deliberação específica da Câmara Municipal para o efeito, com possibilidade de delegação no seu Presidente, da qual conste a avaliação objetiva dos bens em causa.
 

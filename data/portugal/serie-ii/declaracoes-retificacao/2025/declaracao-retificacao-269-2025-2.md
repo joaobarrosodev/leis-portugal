@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Assim, onde se lê:
 
 | Nome | Classificação Final | Ordenação |
 | --- | --- | --- |
-| João Gardete Lavado Tribolet de Abreu | 10,09 | 1.º |
-| João Pedro Lourenço Afonso Horta Marques | 14,03 | 2.º |
+| [nome] | 10,09 | 1.º |
+| [nome] | 14,03 | 2.º |
 
 deve ler-se:
 
 | Nome | Classificação final | Ordenação |
 | --- | --- | --- |
-| João Gardete Lavado Tribolet de Abreu | 15,30 | 1.º |
-| João Pedro Lourenço Afonso Horta Marques | 14,03 | 2.º |
+| [nome] | 15,30 | 1.º |
+| [nome] | 14,03 | 2.º |
 
 6 de março de 2025. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

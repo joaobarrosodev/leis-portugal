@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1040/2003
 
-Deliberação n.º 1040/2003. - Delegação de competências. - O conselho de administração, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º VIII, alínea d), da adaptação do Protocolo do Centro de Formação Profissional da Indústria Têxtil (CITEX), homologado pela [Portaria n.º 283/88](https://diariodarepublica.pt/dr/detalhe/portaria/283-1988-373602), de 4 de Maio, delega no director do Centro, Dr. Abílio Manuel Barbosa de Sousa Rocha, competência para exercer os seguintes poderes:
+Deliberação n.º 1040/2003. - Delegação de competências. - O conselho de administração, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º VIII, alínea d), da adaptação do Protocolo do Centro de Formação Profissional da Indústria Têxtil (CITEX), homologado pela [Portaria n.º 283/88](https://diariodarepublica.pt/dr/detalhe/portaria/283-1988-373602), de 4 de Maio, delega no director do Centro, Dr. [nome], competência para exercer os seguintes poderes:
 
 1 - No âmbito geral:
 
@@ -178,4 +180,4 @@ e) O cumprimento das instruções emanadas do conselho de administração.
 
 4.5 - A presente delegação de competências é de aplicação imediata, considerando-se expressamente ratificados pelo conselho de administração os actos que a ela se mostrem conformes praticados até à data da sua publicação.
 
-4 de Junho de 2003. - O Conselho de Administração: Rui Jorge Gonçalves Valente - José Rogério Mendes Ribeiro - Paulo José das Neves Vaz.
+4 de Junho de 2003. - O Conselho de Administração: [nome] - [nome] - [nome].

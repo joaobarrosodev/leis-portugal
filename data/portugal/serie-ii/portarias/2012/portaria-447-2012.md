@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ O Chafariz das Bravas foi edificado pelo Senado Eborense no último terço do s�
 
 Após a substituição de boa parte dos poços e cisternas medievais de Évora pela distribuição pública de água associada ao aqueduto quinhentista da Água da Prata, o chafariz permaneceu como um dos mais antigos da cidade.
 
-Possui ainda grande interesse por se encontrar representado numa vista panorâmica da cidade de Évora apensa à folha de guarda do Foral da Leitura Nova, doado pelo rei D. Manuel I em 1 de novembro de 1501, e provavelmente da autoria de Duarte d'Armas. Embora D. João III tenha introduzido melhoramentos no chafariz, verifica-se por esta representação que o monumento não teve alterações estruturais de monta, conservando a cortina de vinte ameias góticas que remata o paredão de alvenaria e enquadra o tanque retangular de granito.
+Possui ainda grande interesse por se encontrar representado numa vista panorâmica da cidade de Évora apensa à folha de guarda do Foral da Leitura Nova, doado pelo rei [nome] I em 1 de novembro de 1501, e provavelmente da autoria de [nome]. Embora [nome] tenha introduzido melhoramentos no chafariz, verifica-se por esta representação que o monumento não teve alterações estruturais de monta, conservando a cortina de vinte ameias góticas que remata o paredão de alvenaria e enquadra o tanque retangular de granito.
 
 A classificação do Chafariz das Bravas reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o interesse do bem como testemunho notável de vivências históricas, o seu valor estético, técnico e material intrínseco e a sua conceção arquitetónica e urbanística.
 

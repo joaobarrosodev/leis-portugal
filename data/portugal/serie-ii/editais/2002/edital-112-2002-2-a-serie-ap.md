@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Edital n.º 112/2002 (2.ª série) - AP. - Isabel Damasceno Campos, presidente da Câmara Municipal do concelho de Leiria:
 
-Torna público, conforme determina o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Leiria em reunião de 31 de Outubro de 2001 e a Assembleia Municipal, em sessão ordinária realizada em 20 de Dezembro de 2001, aprovaram a proposta de alteração ao Regulamento de Atribuição do Prémio Literário Afonso Lopes Vieira, que a seguir se publica no presente edital.
+Torna público, conforme determina o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Leiria em reunião de 31 de Outubro de 2001 e a Assembleia Municipal, em sessão ordinária realizada em 20 de Dezembro de 2001, aprovaram a proposta de alteração ao Regulamento de Atribuição do Prémio Literário [nome], que a seguir se publica no presente edital.
 
-Prémio Literário Afonso Lopes Vieira
+Prémio Literário [nome]
 
 Proposta de alteração
 
@@ -130,7 +132,7 @@ Se no prazo de um ano a edição dos trabalhos premiados não se efectivar, a C�
 
 O envio dos trabalhos implica a aceitação deste Regulamento.
 
-Os trabalhos deverão ser enviados até ao último dia do mês de Fevereiro para Concurso Literário Afonso Lopes Vieira, Câmara Municipal de Leiria, Praça da República, 2400 Leiria.
+Os trabalhos deverão ser enviados até ao último dia do mês de Fevereiro para Concurso Literário [nome], Câmara Municipal de Leiria, Praça da República, 2400 Leiria.
 
 A divulgação e entrega dos prémios será feita no dia 22 de Maio, dia da cidade.
 

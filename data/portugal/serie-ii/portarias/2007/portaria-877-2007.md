@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2808577:por
 title: Portaria n.º 877/2007
 short_title: null
-summary: Nomeação do CAP PILAV 099781-B, João Paulo Henriques Raimundo
+summary: Nomeação do CAP PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 877/2007
 
-Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto n.º A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea Portuguesa e da USAF, nomear, com efeitos a partir de 28 de Julho de 2007, o CAP PILAV 099781-B, João Paulo Henriques Raimundo para o cargo de instructor pilot F-16 em Luke Air Force Base nos EUA, em substituição do MAJ/PILAV 082138-B, Luís Manuel Nunes Serôdio, que fica exonerado do referido cargo desde a mesma data.
+Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, e do despacho conjunto n.º A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement assinado em 25 de Janeiro de 2002 entre os Chefes do Estado-Maior da Força Aérea Portuguesa e da USAF, nomear, com efeitos a partir de 28 de Julho de 2007, o CAP PILAV [número], [nome] para o cargo de instructor pilot F-16 em [nome] Base nos EUA, em substituição do MAJ/PILAV [número], [nome], que fica exonerado do referido cargo desde a mesma data.
 
 26 de Julho de 2007. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

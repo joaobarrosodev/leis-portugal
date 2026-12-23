@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 16174/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16174-2025-923133966), no Diário da República, 2.ª série, n.º 124, de 1 de julho de 2025, retifica-se que onde se lê:
 
-«Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com Fernando Jorge Cotinha Esteves, no âmbito de procedimento concursal, para constituição de relação jurídica de emprego público, para a carreira e categoria de Coordenador Técnico ao abrigo do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido homologada por despacho do Presidente do Instituto Politécnico de Viseu, de 06 de junho de 2025, a proposta da respetiva avaliação final.
+«Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com [nome], no âmbito de procedimento concursal, para constituição de relação jurídica de emprego público, para a carreira e categoria de Coordenador Técnico ao abrigo do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido homologada por despacho do Presidente do Instituto Politécnico de Viseu, de 06 de junho de 2025, a proposta da respetiva avaliação final.
 
 Nos termos do n.º 1 do artigo 48.º da Lei Geral do Trabalho em Funções Públicas, o tempo de duração do período experimental conta para todos os efeitos legais, na carreira e categoria em causa.»
 
 deve ler-se:
 
-«Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com Jorge Fernando Cotinha Esteves, no âmbito de procedimento concursal, para constituição de relação jurídica de emprego público, para a carreira e categoria de Coordenador Técnico ao abrigo do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido homologada por despacho do Presidente do Instituto Politécnico de Viseu, de 06 de junho de 2025, a proposta da respetiva avaliação final.
+«Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com [nome], no âmbito de procedimento concursal, para constituição de relação jurídica de emprego público, para a carreira e categoria de Coordenador Técnico ao abrigo do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, tendo sido homologada por despacho do Presidente do Instituto Politécnico de Viseu, de 06 de junho de 2025, a proposta da respetiva avaliação final.
 
 Nos termos do n.º 1 do artigo 48.º da Lei Geral do Trabalho em Funções Públicas, o tempo de duração do período experimental conta para todos os efeitos legais, na carreira e categoria em causa.»
 

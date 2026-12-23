@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 129/2003 - AP. - Por despacho de 30 de Outubro de 2002 do vogal do conselho de administração da Administração Regional de Saúde do Norte:
 
-Iolanda Maria André de Sousa Couto, enfermeira - autorizada a transferência do quadro de pessoal do Hospital de Padre Américo - Vale do Sousa para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Rebordosa.
+[nome], enfermeira - autorizada a transferência do quadro de pessoal do Hospital de Padre Américo - Vale do Sousa para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Rebordosa.
 
 9 de Dezembro de 2002. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

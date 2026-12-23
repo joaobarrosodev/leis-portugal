@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Deliberação n.º 1130/2013
 
-Por deliberação do Conselho Diretivo, n.º 224/12, de 8 de novembro, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, foi nomeada, em regime de substituição, Diretora do Núcleo de Processamento de Prestações de Sobrevivência 1 do Centro Nacional de Pensões, Anabela da Silva Ferreira, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 12 de novembro de 2012.
+Por deliberação do Conselho Diretivo, n.º 224/12, de 8 de novembro, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, foi nomeada, em regime de substituição, Diretora do Núcleo de Processamento de Prestações de Sobrevivência 1 do Centro Nacional de Pensões, [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 12 de novembro de 2012.
 
 14 de dezembro de 2012. - Pelo Conselho Diretivo, a Presidente, Mariana Ribeiro Ferreira.
 
 Nota Curricular
 
-Anabela da Silva Ferreira, licenciada em Organização e Gestão de Empresas pelo ISEG, é técnica superior do quadro de pessoal do ISS, IP - Centro Nacional de Pensões. Foi admitida na Função Pública em 1977.
+[…]
 
 Em 17/1/2011 - através de concurso é nomeada Diretora de Núcleo, da Unidade de Prestações por Morte, do CNP, onde se encontra até ao momento.
 

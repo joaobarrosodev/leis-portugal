@@ -4,7 +4,7 @@ id: pt:dre:75713030:por
 title: Portaria n.º 400/2016
 short_title: null
 summary: Autoriza a Agência para o Desenvolvimento e Coesão, I. P. a proceder à repartição de encargos relativos ao pagamento
-  da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação Transnacional MED 2014-2020
+  da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação [nome] 2014-2020
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 400/2016
 
-Considerando que a Agência para o Desenvolvimento e Coesão, I. P. assegura o pagamento da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação Transnacional MED 2014-2020, com uma execução financeira plurianual correspondente a sete anuidades;
+Considerando que a Agência para o Desenvolvimento e Coesão, I. P. assegura o pagamento da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação [nome] 2014-2020, com uma execução financeira plurianual correspondente a sete anuidades;
 
 Considerando que, nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, em conjugação com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, todos nas suas atuais redações, a assunção de compromissos que deem origem a encargos plurianuais, que não se encontrem excecionados, apenas pode ser assumida mediante prévia autorização dos membros do Governo responsáveis pelas áreas das finanças e da tutela, a conceder por portaria a publicar no Diário da República,
 
@@ -111,7 +113,7 @@ Torna-se, assim, necessário proceder à repartição plurianual do encargo fina
 
 Nestes termos, manda o Governo pelos Secretários de Estado do Orçamento e do Desenvolvimento e Coesão, no uso de competências delegadas conferidas pelos Despachos n.os [3485/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3485-2016-73825252) e [2312/2016](https://diariodarepublica.pt/dr/detalhe/despacho/2312-2016-73610669), publicados na 2.ª série do Diário da República de 9 de março e 16 de fevereiro, respetivamente o seguinte:
 
-1 - Fica a Agência para o Desenvolvimento e Coesão, I. P. autorizada a proceder à repartição dos encargos relativos ao pagamento da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação Transnacional MED 2014-2020 e até ao montante global de (euro) 57.349,00.
+1 - Fica a Agência para o Desenvolvimento e Coesão, I. P. autorizada a proceder à repartição dos encargos relativos ao pagamento da contribuição nacional da Assistência Técnica no âmbito do Programa de Cooperação [nome] 2014-2020 e até ao montante global de (euro) 57.349,00.
 
 2 - Os encargos orçamentais a suportar pela rubrica de classificação económica 04.09.01.00.00 - Transferências - Resto do Mundo - União Europeia - Instituições, são repartidos da seguinte forma:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,44 +88,44 @@ Deliberação n.º 303/2006 - AP. - Por deliberação do conselho de administra�
 
 Nome ... Categoria
 
-Margareth Rosa Oliveira Nunes Durão ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Leopoldina Jorge Leitão Moreira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Ângela Maria Palma Santos ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Filomena Maria Ribeiro Lima Coimbra ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Isménia de Jesus Moreno ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Lúcia Maria Rodrigues Martins Prisco ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Cristina Melo Martins ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Eduarda Nunes Vargas ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Emília Fernandes Areias ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Manuela Bento Imperador ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Raquel Vieira Lino Mendes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Paula Sofia Colaço Gomes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ana Cristina Ranha Santos ... Enfermeira.
+[nome] ... Enfermeira.
 
-Filipa Silveira Machado Soveral Rodrigues ... Enfermeira.
+[nome] ... Enfermeira.
 
-Rute Alexandra Bernardino Pereira ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sandrina Arnelas Vassalo Peixoto ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sara Isabel Silva Paula ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sílvia Esther Contreras Pareja ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sofia Isabel Correia Pimenta ... Enfermeira.
+[nome] ... Enfermeira.
 
-Vânia Margarida Pereira Candeias ... Enfermeira.
+[nome] ... Enfermeira.
 
 27 de Dezembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

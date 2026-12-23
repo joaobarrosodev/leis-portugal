@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Considerando o disposto conjugadamente nos artigos 106.º, n.º 5 e 109.º n.º 1 do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Administrativo dos Serviços de Acção Social do Instituto Politécnico do Porto, em reunião de 9 de Setembro de 2008, deliberou:
 
-1 - Delegar no Administrador para a Acção Social, Orlando de Freitas Barreiro Fernandes, as seguintes competência:
+1 - Delegar no Administrador para a Acção Social, [nome], as seguintes competência:
 
 a) Autorizar as despesas que tenham enquadramento no orçamento dos Serviços de Acção Social, nos termos e até aos limites referidos no artigo 19.º alínea a), artigo 20.º n.º 1 alínea a) e n.º 4 e artigo 128.º do Código dos Contratos Públicos, incluindo a decisão de contratar e a escolha do respectivo procedimento de adjudicação.
 

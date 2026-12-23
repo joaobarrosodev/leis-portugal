@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ i) Escola Superior de Enfermagem de Coimbra;
 
 ii) Escola Superior de Enfermagem de Bissaya Barreto;
 
-iii) Escola Superior de Enfermagem Dr. Ângelo da Fonseca;
+iii) Escola Superior de Enfermagem Dr. [nome];
 
 b) O número de créditos a realizar para a obtenção do grau académico não pode ser superior à diferença entre o número de créditos necessário para a obtenção do grau e o valor creditado.
 

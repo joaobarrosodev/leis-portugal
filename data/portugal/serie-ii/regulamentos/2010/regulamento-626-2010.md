@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Projecto de regulamento de resíduos sólidos, higiene e limpeza pública no con
 
 Rui Moisés Fernandes de Ascensão, Presidente da Câmara Municipal de Santana, torna público que em reunião ordinária de 14 de Julho de 2010, o órgão executivo desta Autarquia, deliberou aprovar o Projecto do Regulamento de Resíduos Sólidos, Higiene e Limpeza Pública no Concelho de Santana, de modo a que durante o prazo de 30 dias, contados da data da publicação no Diário da República, 2.ª série, seja submetido à apreciação pública para recolha de sugestões, em conformidade com o disposto nos artigos 117.º e 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro.
 
-Durante esse período poderão os interessados consultar o Projecto do Regulamento de Resíduos Sólidos, Higiene e Limpeza Pública no Concelho de Santana, no edifício dos Paços do Concelho, Sítio do Serrado, 9230-116 Santana, nos locais de estilo das Juntas de Freguesia de e no site da Autarquia www.cm-santana.com e sobre ele formularem, por escrito, as sugestões que entendam, devendo as mesmas serem redigidas ao Presidente da Câmara Municipal de Santana e entregues no Gabinete de Apoio à Presidência ou enviadas por carta registada e com aviso de recepção para aquela morada ou ainda para o e-mail sandra.martins@cm-santana.com.
+Durante esse período poderão os interessados consultar o Projecto do Regulamento de Resíduos Sólidos, Higiene e Limpeza Pública no Concelho de Santana, no edifício dos Paços do Concelho, Sítio do Serrado, 9230-116 Santana, nos locais de estilo das Juntas de Freguesia de e no site da Autarquia www.cm-santana.com e sobre ele formularem, por escrito, as sugestões que entendam, devendo as mesmas serem redigidas ao Presidente da Câmara Municipal de Santana e entregues no Gabinete de Apoio à Presidência ou enviadas por carta registada e com aviso de recepção para aquela morada ou ainda para o e-mail [número].
 
 Para constar e produzir os devidos efeitos publica-se o presente aviso e que será também afixado nos lugares de estilo.
 

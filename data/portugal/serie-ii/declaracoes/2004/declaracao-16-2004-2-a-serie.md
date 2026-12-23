@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,6 +121,6 @@ O ajustamento da localização do polidesportivo juvenil e, consequentemente, do
 
 E por ser verdade e pedida, mandei passar a presente certidão, que assino e faço autenticar com o selo branco em uso nesta edilidade.
 
-Assembleia Municipal de Almeirim, aos 12 dias do mês de Maio do ano 2003. - O Primeiro-Secretário, Vítor José Castelo Figueiredo.
+Assembleia Municipal de Almeirim, aos 12 dias do mês de Maio do ano 2003. - O Primeiro-Secretário, [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/01/014000000/0075100752.pdf)

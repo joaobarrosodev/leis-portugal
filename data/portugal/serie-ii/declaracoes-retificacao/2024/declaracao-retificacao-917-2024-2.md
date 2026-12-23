@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ No Diário da República, 2.ª série, n.º 205, de 22 de outubro de 2024, o [Av
 
 Assim, onde se lê:
 
-"Vitor Teresa Gonçalves Teresa"
+"[nome]"
 
 deve ler-se:
 
-"Vitor Manuel Gonçalves Teresa"
+"[nome]"
 
 22 de setembro de 2024. - A Vereadora, Marilyn Zacarias.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:865776752:por
 title: Deliberação n.º 706/2024
 short_title: null
-summary: Designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, Marta Manuela de Melo Ferreira
-  de Moura.
+summary: Designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +124,7 @@ Nos termos do disposto no n.º 22 da RCM n.º 14/2023, de 10 de fevereiro, aos c
 
 Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º [5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a Comissão Diretiva da Autoridade de Gestão do Programa Operacional Regional de Lisboa 2030, reunida em 02/04/2024, deliberou o seguinte:
 
-1 - Designar como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, a mestre Marta Manuela de Melo Ferreira de Moura, reportando à Unidade de Gestão Controlo e Auditoria, com funções na área do encerramento do Programa Operacional Lisboa 2020 e implementação do Programa Lisboa 2030, bem como na área do Controlo Interno do Plano de Recuperação e Resiliência (PRR), no qual a CCDR LVT é Beneficiária Intermediária, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+1 - Designar como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, a mestre [nome], reportando à Unidade de Gestão Controlo e Auditoria, com funções na área do encerramento do Programa Operacional Lisboa 2020 e implementação do Programa Lisboa 2030, bem como na área do Controlo Interno do Plano de Recuperação e Resiliência (PRR), no qual a CCDR LVT é Beneficiária Intermediária, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
 2 - A nota curricular da designada fundamenta a aptidão, competência técnica, experiência profissional para o exercício do cargo e é publicada em anexo à presente deliberação;
 
@@ -131,11 +132,11 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º [5/2023](https://
 
 10 de abril de 2024. - A Presidente da Comissão Diretiva da Autoridade de Gestão do Programa Regional de Lisboa 2030, Teresa Almeida.
 
-## ANEXO — Nota Curricular síntese de Marta Manuela Melo Ferreira Moura
+## ANEXO — Nota Curricular síntese de [nome]
 
 Dados Pessoais:
 
-Marta Manuela de Melo Ferreira de Moura.
+[nome].
 
 Data de nascimento: [data].
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Quadro de oficiais ENGEL:
 
 ALF GRAD em TEN:
 
-TENG ENGEL 111624 L, Miguel Almeida Figueiredo - DE.
+TENG ENGEL [número] L, [nome] - DE.
 
-TENG ENGEL 111528 G, Joana Isabel Tavares de Almeida - DE.
+TENG ENGEL [número] G, [nome] - DE.
 
-TENG ENGEL 105068 A, Paulo César Cabedal dos Santos - DE.
+TENG ENGEL [número] A, [nome] - DE.
 
-TENG ENGEL 111618 F, Pedro Nuno Pessoa Ferreira Pimentel - DE.
+TENG ENGEL [número] F, [nome] - DE.
 
-TENG ENGEL 111627 E, Carlos Manuel Raposo Bonito - DE.
+TENG ENGEL [número] E, [nome] - DE.
 
-TENG ENGEL 099751 L, João Manuel Moreira Simões - DE.
+TENG ENGEL [número] L, [nome] - DE.
 
-TENG ENGEL 106833 E, Carlos André Rodrigues da Silva Costa Carneiro - DE.
+TENG ENGEL [número] E, [nome] - DE.
 
-TENG ENGEL 106091 A, Luís Miguel da Costa Telha - DE.
+TENG ENGEL [número] A, [nome] - DE.
 
-ENG ENGEL 106152 G, António Pedro Amado de Matos - DE.
+ENG ENGEL [número] G, [nome] - DE.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

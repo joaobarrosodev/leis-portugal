@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2502366:por
 title: Portaria n.º 397/2013
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de administração naval do 24193, primeiro-tenente David Manuel Fonseca
-  Rodrigues
+summary: Promove ao posto de capitão-tenente da classe de administração naval do [número], primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +94,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do mesmo estatuto, o primeiro-tenente da classe de Administração Naval:
 
-24193, David Manuel Fonseca Rodrigues
+[número], [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de janeiro de 2012, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da alteração do quadro especial, aprovado pelo despacho do ALM CEMA n.º 57/12, de 17 de dezembro de 2012. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 20793 capitão-tenente da classe de Administração Naval António Pedro Mesquita Bernardino.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Administração Naval [nome].
 
 05-06-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

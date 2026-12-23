@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1533063:por
 title: Deliberação n.º 2643/2008
 short_title: null
-summary: Mudança de nível do especialista de informática mestre Nuno Henrique de Picado Santos
+summary: Mudança de nível do especialista de informática mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P. (INML, I.P.) em sessão de 09 de Setembro de 2008:
 
-Mestre Nuno Henrique de Picado Santos - autorizada a mudança para o nível 3 do grau 1 da categoria de especialista de informática, após aprovação em procedimento interno de selecção.
+Mestre [nome] - autorizada a mudança para o nível 3 do grau 1 da categoria de especialista de informática, após aprovação em procedimento interno de selecção.
 
 24 de Setembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

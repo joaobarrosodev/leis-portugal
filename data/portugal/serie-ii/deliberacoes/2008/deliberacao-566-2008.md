@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho E.P.E., de 07/02/2008:
 
-Adelaide Manuela Semblano Soares, Maria José Gomes Bezerra e Paula Maria Oliveira Fernandes Ferreira, nomeadas Assistentes Graduadas de Anestesiologia, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com efeitos a 30/06/07.
+[nome], [nome], nomeadas Assistentes Graduadas de Anestesiologia, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com efeitos a 30/06/07.
 
 13 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 PA-OFI:
 
-ASPOFG PA-OFI 134435 J, Miguel Alexandre Valente Meireles da Silva, CFMTFA.
+ASPOFG PA-OFI [número] J, [nome], CFMTFA.
 
-ASPOFG PA-OFI 135186 K, Filipe Joaquim Trindade Veiga, CTA.
+ASPOFG PA-OFI [número] K, [nome], CTA.
 
-ASPOFG PA-OFI 135111 H, Daniel Filipe dos Santos Correia, CFMTFA.
+ASPOFG PA-OFI [número] H, [nome], CFMTFA.
 
-ASPOFG PA-OFI 135112 F, Etel Sofia Picarra de Castro Ribeiro De Matos, BA4.
+ASPOFG PA-OFI [número] F, [nome], BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Julho de 2007.
 
-19 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+19 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

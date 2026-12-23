@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 # Portaria n.º 740-DE/2012
 
-A Quinta do Molha Pão fica situada no sopé da serra de Sintra, junto de um troço da Ribeira de Barcarena, numa zona de grande beleza natural antigamente reconhecida pelas quintas de recreio e pela qualidade e abundância das suas águas. Referenciada desde o século XVII, constitui uma das mais antigas quintas do concelho de Sintra. Segundo a tradição, o seu nome deve-se a uma sopa aí confecionada e oferecida aos pobres pelos proprietários, a família do italiano Bartolomeu Barberino, conselheiro de D. Pedro II e de D. João V e primeiro morgado da propriedade.
+A Quinta do Molha Pão fica situada no sopé da serra de Sintra, junto de um troço da Ribeira de Barcarena, numa zona de grande beleza natural antigamente reconhecida pelas quintas de recreio e pela qualidade e abundância das suas águas. Referenciada desde o século XVII, constitui uma das mais antigas quintas do concelho de Sintra. Segundo a tradição, o seu nome deve-se a uma sopa aí confecionada e oferecida aos pobres pelos proprietários, a família do italiano [nome], conselheiro de [nome] V e primeiro morgado da propriedade.
 
-A atual casa nobre, resultante de uma reconstrução de finais do século XVII e inícios da centúria seguinte, constitui um excelente exemplar de arquitetura maneirista, de grande depuração formal. É animada pela aparatosa decoração barroca, de que fazem parte os revestimentos azulejares setecentistas do interior, alguns dos quais datáveis do início da centúria, e outros pertencendo já ao ciclo da grande produção joanina. O conjunto inclui também uma capela, revestida por painéis de azulejos de fabrico holandês oriundos do palácio lisboeta Galvão Mexia, e onde se conserva um interessante retábulo em trompe l'oeil.
+A atual casa nobre, resultante de uma reconstrução de finais do século XVII e inícios da centúria seguinte, constitui um excelente exemplar de arquitetura maneirista, de grande depuração formal. É animada pela aparatosa decoração barroca, de que fazem parte os revestimentos azulejares setecentistas do interior, alguns dos quais datáveis do início da centúria, e outros pertencendo já ao ciclo da grande produção joanina. O conjunto inclui também uma capela, revestida por painéis de azulejos de fabrico holandês oriundos do palácio lisboeta [nome], e onde se conserva um interessante retábulo em trompe l'oeil.
 
 No interior da cerca merecem ainda destaque o portão neoclássico armoriado, a alameda arborizada que conduz à zona habitacional, os anexos agrícolas, os magníficos jardins e tapada, o lago, a nora, a nascente e represa, e todo o sistema hidráulico, incluindo um ramal do Aqueduto das Águas Livres (classificado com monumento nacional), bem como a escala do conjunto e a harmoniosa relação entre a casa, a quinta e a paisagem envolvente, que fazem desta propriedade um exemplo notável de integração das valências de habitação, recreio e produção agrícola ao longo dos tempos.
 

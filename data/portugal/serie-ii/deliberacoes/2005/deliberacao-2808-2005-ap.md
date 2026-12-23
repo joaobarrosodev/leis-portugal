@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2808/2005 - AP. - Por deliberação do conselho de administração a Administração Regional de Saúde do Norte de 28 de Abril de 2005, foram autorizadas as renovações dos contratos de trabalho a termo certo, celebrados pelo período de três meses, ao abrigo dos n.os 3 e 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, com os profissionais abaixo mencionados e com efeitos às datas que se indicam:
 
-Paula Susana Ferreira Dantas, técnica superior do regime geral - 1 de Março.
+[nome], técnica superior do regime geral - 1 de Março.
 
-Liliana Rodrigues da Conceição, técnica de 2.ª classe - 1 de Março de 2005.
+[nome], técnica de 2.ª classe - 1 de Março de 2005.
 
-António Sousa Moreira, carpinteiro - 3 de Fevereiro de 2005.
+[nome], carpinteiro - 3 de Fevereiro de 2005.
 
-Maria do Céu Sousa Barros Moreira, auxiliar de acção médica - 28 de Fevereiro de 2005.
+[nome], auxiliar de acção médica - 28 de Fevereiro de 2005.
 
-Carla Cristina Pinto Alves Oliveira, auxiliar de acção médica - 10 de Fevereiro de 2005.
+[nome], auxiliar de acção médica - 10 de Fevereiro de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

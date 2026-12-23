@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,11 +292,11 @@ n) Proceder ao envio, nos termos e prazos previstos na Lei de Organização e Pr
 
 3 - O disposto no n.º 1 é igualmente aplicável à execução de contratos que abranjam, em simultâneo, no respetivo objeto, atividades de conservação e manutenção de edifícios cuja gestão constitua atribuição da Direção-Geral de Manutenção e de edifícios cuja gestão constitua atribuição da Direção de Gestão de Ativos, salvo quanto aos poderes previstos nas alíneas f) e t), que apenas são aplicáveis quanto aos edifícios sob gestão da Direção-Geral de Manutenção.
 
-4 - Nas ausências e impedimentos do Diretor-Geral de Manutenção, de seu substituto e delegado, o poder previsto na alínea b) do n.º 1 é delegado no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade.
+4 - Nas ausências e impedimentos do Diretor-Geral de Manutenção, de seu substituto e delegado, o poder previsto na alínea b) do n.º 1 é delegado no Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 3.º
 
-1 - São delegados na Diretora de Contratação, Maria Teresa da Silva Lopes Vilão, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+1 - São delegados na Diretora de Contratação, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos, esclarecimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -322,11 +324,11 @@ l) Autorizar a realização de despesas, independentemente do valor, com a publi
 
 m) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designada por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos da Diretora de Contratação, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues.
+2 - Nas ausências e impedimentos da Diretora de Contratação, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 4.º
 
-1 - São delegados na Diretora de Gestão de Ativos, Ana Isabel Palácios Castanheira Almeida Vasques, os seguintes poderes, no âmbito das atribuições da respetiva Direção, sem prejuízo do disposto no n.º 3 do artigo 2.º:
+1 - São delegados na Diretora de Gestão de Ativos, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção, sem prejuízo do disposto no n.º 3 do artigo 2.º:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente, nomeadamente declarações abonatórias, declarações de execução de obra e declarações sobre a conformidade técnica e legal dos elementos da solução das obras;
 
@@ -400,11 +402,11 @@ ii) Decidir sobre as reclamações ou reservas apresentadas ao conteúdo dos aut
 
 2 - Tratando-se da execução dos contratos previstos no n.º 3 do artigo 2.º, os poderes previstos nas alíneas f) e t) do n.º 1 apenas são aplicáveis quanto aos edifícios sob gestão da Direção de Gestão de Ativos.
 
-3 - Nas ausências e impedimentos da Diretora de Gestão de Ativos, de seu substituto e delegado, o poder previsto na alínea b) do n.º 1 é delegado no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade.
+3 - Nas ausências e impedimentos da Diretora de Gestão de Ativos, de seu substituto e delegado, o poder previsto na alínea b) do n.º 1 é delegado no Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 5.º
 
-1 - São delegados na Diretora Administrativa e Financeira, Ana Rita França Lobo, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+1 - São delegados na Diretora Administrativa e Financeira, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente, nomeadamente, relativos a compromisso, cabimento, fundos disponíveis ou concernentes à utilização de viaturas afetas à frota automóvel da Empresa;
 
@@ -450,11 +452,11 @@ u) Aprovar as alterações orçamentais, devidamente fundamentadas, que não env
 
 v) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração;
 
-2 - Nas ausências e impedimentos da Diretora Administrativa e Financeira, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues.
+2 - Nas ausências e impedimentos da Diretora Administrativa e Financeira, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 6.º
 
-1 - São delegados na Diretora de Recursos Humanos, Ana Sofia Gonçalves Filipe Vaz do Castelo, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+1 - São delegados na Diretora de Recursos Humanos, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos, a apresentar perante entidades públicas e privadas, relativos a matéria laboral e de recursos humanos;
 
@@ -478,11 +480,11 @@ j) Comunicar às empresas seguradoras os acidentes de trabalho e os acidentes pe
 
 k) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designada por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos da Diretora de Recursos Humanos, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues.
+2 - Nas ausências e impedimentos da Diretora de Recursos Humanos, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado na Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 7.º
 
-1 - São delegados no Diretor de Sistemas de Informação e Inovação, Raul Manuel Dias Félix, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+1 - São delegados no Diretor de Sistemas de Informação e Inovação, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -500,11 +502,11 @@ g) Requerer a emissão de pareceres prévios, junto da Agência para a Moderniza
 
 h) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos do Diretor de Sistemas de Informação e Inovação, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade.
+2 - Nas ausências e impedimentos do Diretor de Sistemas de Informação e Inovação, de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegado no Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 8.º
 
-1 - São delegados no Diretor do Gabinete de Auditoria Interna, João Paulo Alves Chorão, os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
+1 - São delegados no Diretor do Gabinete de Auditoria Interna, [nome], os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -518,11 +520,11 @@ e) Alterar e denunciar, nos termos legal e contratualmente admissíveis, contrat
 
 f) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos do Diretor do Gabinete de Auditoria Interna de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues.
+2 - Nas ausências e impedimentos do Diretor do Gabinete de Auditoria Interna de seu substituto e delegado, o poder previsto na alínea b) do número anterior é delegados na Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 9.º
 
-1 - São delegados na Diretora do Gabinete Jurídico e de Contencioso, Leonor Maria Barros de Castro Relvas de Assunção, os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
+1 - São delegados na Diretora do Gabinete Jurídico e de Contencioso, [nome], os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
 
 a) Subscrever declarações, requerimentos, esclarecimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -552,11 +554,11 @@ m) Representar a Construção Pública, E. P. E., nos assuntos respeitantes à a
 
 n) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos da Diretora do Gabinete Jurídico e de Contencioso, de seu substituto e delegado, o poder previsto na alínea d) do número anterior é delegado no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade.
+2 - Nas ausências e impedimentos da Diretora do Gabinete Jurídico e de Contencioso, de seu substituto e delegado, o poder previsto na alínea d) do número anterior é delegado no Vogal do Conselho de Administração, [nome].
 
 ###### Artigo 10.º
 
-1 - São delegados na Secretária-Geral, Alexandra Viana Ribeiro, os seguintes poderes, no âmbito das atribuições da Secretaria-Geral:
+1 - São delegados na Secretária-Geral, [nome], os seguintes poderes, no âmbito das atribuições da Secretaria-Geral:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -588,7 +590,7 @@ m) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. 
 
 ###### Artigo 11.º
 
-1 - São delegados na Coordenadora da Comunicação e Imagem, Beatriz Maria Magro Pité, os seguintes poderes no âmbito das atribuições da respetiva Coordenação:
+1 - São delegados na Coordenadora da Comunicação e Imagem, [nome], os seguintes poderes no âmbito das atribuições da respetiva Coordenação:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos, a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -656,21 +658,21 @@ iv) Nas diretoras de Divisão de si direta e hierarquicamente dependentes, os po
 
 v) No coordenador do Núcleo de Apoio à Manutenção, sem faculdade de subdelegação, os poderes conferidos nas alíneas b), e), f) e cc) do artigo 2.º;
 
-c) Maria Teresa da Silva Lopes Vilão, autorizada a subdelegar, nas coordenadoras de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b), d), f), h) i), j), k) e l) do n.º 1 do artigo 3.º;
+c) [nome], autorizada a subdelegar, nas coordenadoras de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b), d), f), h) i), j), k) e l) do n.º 1 do artigo 3.º;
 
-d) Ana Isabel Palácios Castanheira Almeida, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas e), f), h), i), k), r), t), u), z), cc) e dd) do n.º 1 do artigo 4.º;
+d) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas e), f), h), i), k), r), t), u), z), cc) e dd) do n.º 1 do artigo 4.º;
 
-e) Ana Rita França Lobo, autorizada a subdelegar, sem faculdade de subdelegação, nos coordenadores de si direta e hierarquicamente dependentes os poderes conferidos nas alíneas a) b), c), d), e), f), h), i), j), k), l), m), n), o), p), q), r), s), t) u) e v) do n.º 1 do artigo 5.º;
+e) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos coordenadores de si direta e hierarquicamente dependentes os poderes conferidos nas alíneas a) b), c), d), e), f), h), i), j), k), l), m), n), o), p), q), r), s), t) u) e v) do n.º 1 do artigo 5.º;
 
-f) Ana Sofia Gonçalves Filipe Vaz do Castelo, autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas c), d), g) e j) do n.º 1 do artigo 6.º;
+f) [nome], autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas c), d), g) e j) do n.º 1 do artigo 6.º;
 
-g) Raul Manuel Dias Félix, autorizado a subdelegar, sem faculdade de subdelegação, no coordenador de si direta e hierarquicamente dependente os poderes conferidos nas alíneas b), d) e g) do n.º 1 do artigo 7.º;
+g) [nome], autorizado a subdelegar, sem faculdade de subdelegação, no coordenador de si direta e hierarquicamente dependente os poderes conferidos nas alíneas b), d) e g) do n.º 1 do artigo 7.º;
 
-h) Leonor Maria Barros de Castro Relvas de Assunção, autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b), c), e), f), h), i), j), k), l), m) e n) do n.º 1 do artigo 9.º;
+h) [nome], autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b), c), e), f), h), i), j), k), l), m) e n) do n.º 1 do artigo 9.º;
 
-i) Alexandra Viana Ribeiro, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), f), g) e k) do n.º 1 do artigo 10.º;
+i) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), f), g) e k) do n.º 1 do artigo 10.º;
 
-j) Beatriz Maria Magro Pité, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas d) e f) do n.º 1 do artigo 11.º
+j) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas d) e f) do n.º 1 do artigo 11.º
 
 2 - Todos os atos praticados ao abrigo da delegação ou subdelegação de poderes que impliquem despesa ou gerem receita são reportados trimestralmente ao delegante ou subdelegante.
 

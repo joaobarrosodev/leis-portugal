@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1678/2003 - AP
 
-Deliberação n.º 1678/2003 - AP. - Por deliberação do conselho de administração de 8 de Setembro de 2003, foi autorizada a exoneração da operadora de lavandaria Anabela Silva Ferreira, com efeitos a partir de 23 de Setembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1678/2003 - AP. - Por deliberação do conselho de administração de 8 de Setembro de 2003, foi autorizada a exoneração da operadora de lavandaria [nome], com efeitos a partir de 23 de Setembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Novembro de 2003. - O Administrador-Delegado, Jorge Nobre Mourão.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -535,7 +537,7 @@ Artigo 48.º
 
 Inspeção e selagem de ascensores, monta-cargas, escadas mecânicas e tapetes rolantes
 
-1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da LAL e do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de dezembro.
+1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da [nome] n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de dezembro.
 
 2 - Por cada inspeção, periódica ou extraordinária, reinspecção ou selagem de um ascensor, monta-cargas, escada mecânica ou tapete rolante é devida a taxa fixa de 103,00 (euro).
 
@@ -579,7 +581,7 @@ Artigo 121.º
 
 Cedência de Auditórios Municipais
 
-1 - Pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do Paço da Cultura, do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares, é devido o preço de 21,98 (euro) por hora.
+1 - Pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do [nome], do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço, do Auditório do Pavilhão de São Miguel ou de equipamentos similares, é devido o preço de 21,98 (euro) por hora.
 
 2 - Quando a utilização dos espaços previstos no número anterior é feita fora do horário de funcionamento são devidos os seguintes valores, consoante seja:
 
@@ -1093,7 +1095,7 @@ No que diz respeito aos custos da mão de obra foi calculado o somatório dos cu
 
 O custo anual com a amortização de bens móveis e imóveis foi determinado a partir da inventariação dos investimentos realizados por equipamento, fornecido pelos serviços da Câmara Municipal da Guarda, e aplicando a taxa de amortização praticada pelo Município. O custo da amortização de bens foi determinado com base na seguinte fórmula:
 
-Cab = Caa /Tma*TmPa
+Cab = Caa /[nome]
 
 em que:
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ e) Concessionar a gestão e exploração de serviços.
 
 ###### Artigo 4.º — Princípios de Funcionamento dos Serviços
 
-O funcionamento dos Serviços que constituem a estrutura orgânica da CIM do Ave, desenvolve-se no quadro jurídico definido pela [Lei n.º 77/2015](https://diariodarepublica.pt/dr/detalhe/lei/77-2015-69889522), de 29 de julho e pelos Estatutos da CIM do Ave, devendo orientar-se pelos seguintes princípios:
+O funcionamento dos Serviços que constituem a estrutura orgânica da CIM do Ave, desenvolve-se no quadro jurídico definido pela [Lei n.º 77/2015](https://diariodarepublica.pt/dr/detalhe/lei/77-2015-69889522), de 29 de julho e pelos Estatutos da [nome], devendo orientar-se pelos seguintes princípios:
 
 a) Prossecução dos objetivos de natureza política, social e económica definidos pelos órgãos da CIM do Ave;
 
@@ -614,11 +616,11 @@ q) Assegurar a coordenação e desenvolvimento do sistema de informação geogr�
 
 r) No âmbito da modernização administrativa, estudar e propor soluções para a simplificação e uniformização dos procedimentos administrativos, na CIM do AVE e nos Municípios associados;
 
-s) Preparar e acompanhar medidas e projetos tendentes ao progressivo aumento de eficiência dos serviços da CIM do AVE e dos Municípios, bem como o posterior controlo dessas medidas;
+s) Preparar e acompanhar medidas e projetos tendentes ao progressivo aumento de eficiência dos serviços da [nome], bem como o posterior controlo dessas medidas;
 
 t) Assegurar a gestão e atualização do site da CIM do AVE e apoiar a dinamização dos sites municipais;
 
-u) Propor e elaborar candidaturas visando a obtenção de apoios para a implementação de projetos na área da Modernização Administrativa, TIC's e qualificação dos Recursos Humanos para a CIM do AVE e Municípios associados;
+u) Propor e elaborar candidaturas visando a obtenção de apoios para a implementação de projetos na área da Modernização Administrativa, TIC's e qualificação dos Recursos Humanos para a [nome] associados;
 
 v) Executar as tarefas que, no âmbito das suas atribuições, lhes sejam superiormente solicitadas.
 
@@ -636,7 +638,7 @@ d) A preparação e desenvolvimento de projetos e ações intermunicipais nos do
 
 e) Desenvolver planos, programas, estudos, projetos e ações que visam a promoção do Ave no contexto regional, nacional e internacional;
 
-f) O apoio técnico aos órgãos da CIM do Ave e dos Municípios associados na gestão das participações em empresas, associações ou outras entidades participadas pela CIM do Ave, que atuem nos domínios da promoção do desenvolvimento;
+f) O apoio técnico aos órgãos da [nome] associados na gestão das participações em empresas, associações ou outras entidades participadas pela CIM do Ave, que atuem nos domínios da promoção do desenvolvimento;
 
 g) A gestão de programas e projetos contratualizados com outras entidades;
 
@@ -662,17 +664,17 @@ a) Assegurar a boa execução da gestão da Subvenção Global contratualizada e
 
 i) Articulação das iniciativas com os Municípios;
 
-ii) Coordenação do Comité Técnico Intermunicipal do PDCT da CIM do Ave;
+ii) Coordenação do Comité Técnico Intermunicipal do PDCT da [nome];
 
 iii) Assegurar o acompanhamento Administrativo e Contabilístico da EA - Estrutura de Apoio do PDCT 2020 da CIM do Ave;
 
 iv) Assegurar o apoio ao Promotor, Receção e Análise de Candidaturas, e respetivo Acompanhamento Técnico;
 
-v) Assegurar a Gestão Financeira, Certificação e Controlo dos Projetos cofinanciados no âmbito da Subvenção Global do PDCT da CIM do Ave;
+v) Assegurar a Gestão Financeira, Certificação e Controlo dos Projetos cofinanciados no âmbito da Subvenção Global do PDCT da [nome];
 
 b) Fazer o acompanhamento físico dos projetos de responsabilidade da Comunidade Intermunicipal, ou dos Municípios, quando esse acompanhamento tenha sido cometido à CIM do Ave;
 
-c) Preparar, desenvolver e acompanhar os projetos e ações intermunicipais nos diversos domínios, que lhe venham a ser cometidos pelos Órgãos da CIM do Ave ou pelo Secretário Executivo;
+c) Preparar, desenvolver e acompanhar os projetos e ações intermunicipais nos diversos domínios, que lhe venham a ser cometidos pelos Órgãos da [nome] ou pelo Secretário Executivo;
 
 d) Efetuar a gestão corrente de meios e recursos afetos a projetos e ações intermunicipais nos seus domínios de intervenção;
 
@@ -696,7 +698,7 @@ iii) Executar as tarefas que, no âmbito das suas atribuições, lhes sejam supe
 
 1 - A CIM DO AVE dispõe de mapa de pessoal aprovado anualmente, conjuntamente com a proposta anual de orçamento, que indica o número de postos de trabalho, bem como a caracterização dos mesmos.
 
-2 - Os mapas de pessoal são aprovados, mantidos ou alterados pela Assembleia Intermunicipal da CIM DO AVE e tornados públicos por afixação no órgão ou serviço e inserção em página eletrónica, ondem devem permanecer.
+2 - Os mapas de pessoal são aprovados, mantidos ou alterados pela Assembleia Intermunicipal da [nome] e tornados públicos por afixação no órgão ou serviço e inserção em página eletrónica, ondem devem permanecer.
 
 ###### Artigo 15.º — Afetação de Pessoal e Chefias
 
@@ -722,7 +724,7 @@ O presente Regulamento, com as alterações ora introduzidas, entra em vigor no 
 
 8 de fevereiro de 2016. - O Presidente do Conselho Intermunicipal, Dr. Domingos Bragança.
 
-## ANEXO 1 — Organigrama da CIM do Ave
+## ANEXO 1 — Organigrama da [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/02/041000000/0707507080.pdf)
 

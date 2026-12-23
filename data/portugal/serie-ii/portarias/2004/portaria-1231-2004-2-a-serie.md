@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,147 +93,147 @@ Portaria n.º 1231/2004 (2.ª série). - Por portaria do GEN CEME de 18 de Outub
 
 Infantaria:
 
-ALF INF 02085296, Artur Sérgio Apolinário dos Santos Mesquita.
+ALF INF [número], [nome].
 
-ALF INF 03580397, Dinis Mendes Faustino.
+ALF INF [número], [nome].
 
-ALF INF 04695497, Jorge Miguel Gonçalves dos Santos.
+ALF INF [número], [nome].
 
-ALF INF 07372597, Daniel Filipe Dias Inça.
+ALF INF [número], [nome].
 
-ALF INF 03139297, Luís Ricardo Franco Pereira.
+ALF INF [número], [nome].
 
-ALF INF 05446797, Bruno Miguel dos Santos Ribeiro.
+ALF INF [número], [nome].
 
-ALF INF 24446793, José Carlos Ferreira Viveiros.
+ALF INF [número], [nome].
 
-ALF INF 06173698, André Manuel Nunes Ribeiro.
+ALF INF [número], [nome].
 
-ALF INF 07617996, Rui Miguel Braz Eusébio.
+ALF INF [número], [nome].
 
-ALF INF 15298096, Eduardo Pedro Ramos Bento.
+ALF INF [número], [nome].
 
-ALF INF 12965997, Hugo Ricardo Almeida Marques.
+ALF INF [número], [nome].
 
-ALF INF 04670697, Josias de Maia e Silva.
+ALF INF [número], [nome].
 
-ALF INF 05175797, José Martins Borges.
+ALF INF [número], [nome].
 
-ALF INF 03303097, Pedro Barroco Marquês Mano.
+ALF INF [número], [nome].
 
-ALF INF 10030397, Carlos Miguel Coelho Rosa M. da Silva.
+ALF INF [número], [nome].
 
-ALF INF 09076297, João Pedro Braga Teixeira.
+ALF INF [número], [nome].
 
-ALF INF 06577598, Paulo Alexandre Fernandes de Freitas.
+ALF INF [número], [nome].
 
 Artilharia:
 
-ALF ART 24435093, Nuno Miguel dos Santos Rosa Calhaço.
+ALF ART [número], [nome].
 
-ALF ART 07894398, Ricardo José Santos Moreira.
+ALF ART [número], [nome].
 
-ALF ART 02275698, Diogo Lourenço Serrão.
+ALF ART [número], [nome].
 
-ALF ART 18993698, Emanuel António Constantino Pinto.
+ALF ART [número], [nome].
 
-ALF ART 10756398, Álvaro António Moreira dos Santos.
+ALF ART [número], [nome].
 
-ALF ART 18487997, Élio Simplício da Rocha Rodrigues.
+ALF ART [número], [nome].
 
-ALF ART 06972796, Marco Paulo da Conceição Sobreira Gomes.
+ALF ART [número], [nome].
 
-ALF ART 08096498, José Filipe Sousa Cruz Pereira.
+ALF ART [número], [nome].
 
-ALF ART 01335396, Joaquim Maria Madruga Pisco.
+ALF ART [número], [nome].
 
 Cavalaria:
 
-ALF CAV 02281098, Tiago Alexandre Gomes Fazenda.
+ALF CAV [número], [nome].
 
-ALF CAV 01933196, Carlos Manuel Figueiredo Lopes.
+ALF CAV [número], [nome].
 
-ALF CAV 04598697, Rui Miguel Pinho Silva.
+ALF CAV [número], [nome].
 
-ALF CAV 05759798, Elisabete Maria Rodrigues da Silva.
+ALF CAV [número], [nome].
 
-ALF CAV 07507897, Luís Miguel Alves Choças.
+ALF CAV [número], [nome].
 
-ALF CAV 13592098, Orlando José Rodrigues Gomes.
+ALF CAV [número], [nome].
 
-ALF CAV 07156996, João Carlos Gomes Lopes Matias.
+ALF CAV [número], [nome].
 
 Administração militar:
 
-ALF ADMIL 11940896, Luís Miguel Fernandes Martins.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 00895897, António José Rodrigues Monteiro.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 19740298, Carlos Miguel Nina Pereira Martins.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 04890695, João Manuel Amaral Figueiredo.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 00456398, António José Luís Antunes.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 16262299, Carlos Miguel Vaz Delgado.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 17529898, Nuno Miguel Ferreira da Silva.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 16107196, Helga Marta Machado Santa Comba.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 04337698, Alexandra Filipe Lages de Carvalho Magalhães.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 00382698, Carlos Manuel de Almeida.
+ALF ADMIL [número], [nome].
 
 Serviço de saúde/farmácia:
 
-ALF FARM 08176795, Eduardo Esperança de Carvalho.
+ALF FARM [número], [nome].
 
 Serviço de saúde/veterinária:
 
-ALF VET 15287294, José Pedro Dias Pereira Marques de Freitas.
+ALF VET [número], [nome].
 
 Técnicos de exploração das transmissões:
 
-ALF TEXPTM 07332891, Paulo António Girão Peralta.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 05571387, José Joaquim Fernandes Palhau.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 12219189, Rui Miguel Lopes Marques.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 05180487, Luís António Carvalho Lopes.
+ALF TEXPTM [número], [nome].
 
 Técnicos de manutenção de material:
 
-ALF TMANMAT 06933690, Lino Jorge Batata.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 03314187, Carlos Jerónimo Martinho Moreira da Silva.
+ALF TMANMAT [número], [nome].
 
 Técnicos de pessoal e secretariado:
 
-ALF TPESSECR 17633589, Fernando Cabrela Francisco Laureano.
+[nome] [número], [nome].
 
-ALF TPESSECR 04066288, Carlos António Santos Carretas.
+[nome] [número], [nome].
 
-ALF TPESSECR 08003689, António Manuel Martins Canha Vedor.
+[nome] [número], [nome].
 
-ALF TPESSECR 16839288, João Paulo de Jesus Montez.
+[nome] [número], [nome].
 
 Técnicos de enfermagem, diagnóstico e terapêutica:
 
-ALF TEDT 06928492, Luís Miguel Simão Pereira.
+ALF TEDT [número], [nome].
 
-ALF TEDT 04805489, Paulo Jorge Lúcio Ferreira.
+ALF TEDT [número], [nome].
 
-ALF TEDT 11811293, Carlos Manuel Mendes Duarte.
+ALF TEDT [número], [nome].
 
-ALF TEDT 08048390, José Henrique de Jesus Pereira.
+ALF TEDT [número], [nome].
 
 Técnicos de transportes:
 
-ALF TTRANS 09803590, João Miguel Carvalho da Silva Domingues.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 13226187, Victor Filinto da Silveira Correia.
+ALF TTRANS [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2004, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

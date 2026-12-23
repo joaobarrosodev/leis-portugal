@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 59/2021
 
-Declara-se que fica sem efeito a inclusão de Carlos Alberto Lima Ferreira, auxiliar de serviço 2.º do Estado-Maior Exército - Direção de Finanças, publicada no Diário da República, 2.ª série, n.º 89, de 7 de maio de 2020 ([Aviso n.º 7444/2020](https://diariodarepublica.pt/dr/detalhe/aviso/7444-2020-133226617)), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], auxiliar de serviço 2.º do Estado-Maior Exército - Direção de Finanças, publicada no Diário da República, 2.ª série, n.º 89, de 7 de maio de 2020 ([Aviso n.º 7444/2020](https://diariodarepublica.pt/dr/detalhe/aviso/7444-2020-133226617)), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2021-07-02. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2055505:por
 title: Portaria n.º 212/2012
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor de ART Fernando do Pranto Alves
+summary: Concessão da medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor de ART [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 212/2012
 
-Atento o louvor concedido pelo Presidente do Conselho Diretivo do Instituto de Ação Social das Forças Armadas, I. P., em 28 de março de 2012, ao Sargento-Mor de Artilharia, NIM 04037476, Fernando do Pranto Alves, considero que o seu desempenho nas funções de Chefe de Serviço Social do Centro de Apoio Social de Oeiras, do IASFA, satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo Presidente do Conselho Diretivo do Instituto de Ação Social das Forças Armadas, I. P., em 28 de março de 2012, ao Sargento-Mor de Artilharia, NIM [número], [nome], considero que o seu desempenho nas funções de Chefe de Serviço Social do Centro de Apoio Social de Oeiras, do IASFA, satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor de Artilharia Fernando do Pranto Alves.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor de [nome].
 
 27 de abril de 2012. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

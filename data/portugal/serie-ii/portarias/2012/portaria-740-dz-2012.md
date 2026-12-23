@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2213956:por
 title: Portaria n.º 740-DZ/2012
 short_title: null
-summary: Fixa a zona especial de proteção do Paço do Lumiar, em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa,
-  classificado como conjunto de interesse público (CIP) pela Portaria n.º 644/2012, publicada no Diário da República, 2.ª
-  série, n.º 212, de 2 de novembro
+summary: Fixa a zona especial de proteção do [nome], em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa, classificado
+  como conjunto de interesse público (CIP) pela Portaria n.º 644/2012, publicada no Diário da República, 2.ª série, n.º 212,
+  de 2 de novembro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 # Portaria n.º 740-DZ/2012
 
-O Paço do Lumiar encontra-se classificado como conjunto de interesse público (CIP), conforme [Portaria n.º 644/2012](https://diariodarepublica.pt/dr/detalhe/portaria/644-2012-2594534), publicada no Diário da República, 2.ª série, n.º 212, de 2 de novembro.
+O [nome] encontra-se classificado como conjunto de interesse público (CIP), conforme [Portaria n.º 644/2012](https://diariodarepublica.pt/dr/detalhe/portaria/644-2012-2594534), publicada no Diário da República, 2.ª série, n.º 212, de 2 de novembro.
 
 O valor histórico do conjunto assim designado tem como suporte aquilo que resta de um importante conjunto de quintas de lavoura e recreio, casa nobres e um pequeno núcleo habitacional, que conviviam com a extensa propriedade da Coroa de origem trecentista que deu nome à localidade, constituindo um agregado patrimonial coeso cujas características genuínas foram preservadas pelo relativo isolamento assegurado pelos terrenos envolventes das referidas quintas.
 
-A zona especial de proteção (ZEP) do Paço do Lumiar pretende ser um contributo para a afirmação e salvaguarda do contexto envolvente deste conjunto urbano. A sua delimitação parte do entendimento dos nexos que se verificam existir entre o atual espaço arquitetónico e urbanístico classificado e o enquadramento exterior que confronta e envolve, direta e indiretamente, o conjunto edificado do Paço do Lumiar, dando-se particular atenção às diversas tipologias de ocupação das áreas físicas fronteiras (espaços habitacionais, de recreio / lazer, públicos, industriais, funerários e expectantes).
+A zona especial de proteção (ZEP) do [nome] pretende ser um contributo para a afirmação e salvaguarda do contexto envolvente deste conjunto urbano. A sua delimitação parte do entendimento dos nexos que se verificam existir entre o atual espaço arquitetónico e urbanístico classificado e o enquadramento exterior que confronta e envolve, direta e indiretamente, o conjunto edificado do [nome], dando-se particular atenção às diversas tipologias de ocupação das áreas físicas fronteiras (espaços habitacionais, de recreio / lazer, públicos, industriais, funerários e expectantes).
 
 A ZEP procura ainda integrar construções e território "verde" confinante, ou com relação visual direta com o imóvel classificado, tendo em atenção os condicionamentos do local, de forma a que esta proteção se possa traduzir numa política de auxílio aos regulamentos existentes para controlo das intervenções urbanas na envolvente próxima ao conjunto classificado.
 
@@ -123,7 +125,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 43.º d
 
 ###### Artigo único — Zona especial de proteção
 
-É fixada a zona especial de proteção (ZEP) do Paço do Lumiar, em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa, classificado como conjunto de interesse público (CIP) pela [Portaria n.º 644/2012](https://diariodarepublica.pt/dr/detalhe/portaria/644-2012-2594534), publicada no Diário da República, 2.ª série, n.º 212, de 2 de novembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É fixada a zona especial de proteção (ZEP) do [nome], em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa, classificado como conjunto de interesse público (CIP) pela [Portaria n.º 644/2012](https://diariodarepublica.pt/dr/detalhe/portaria/644-2012-2594534), publicada no Diário da República, 2.ª série, n.º 212, de 2 de novembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 19 de dezembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

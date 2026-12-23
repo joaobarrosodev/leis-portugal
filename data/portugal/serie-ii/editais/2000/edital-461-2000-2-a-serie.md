@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,12 +160,12 @@ f) Três exemplares do curriculum vitae detalhado, quaisquer documentos que prov
 
 10 - O júri de selecção terá a seguinte composição:
 
-Presidente - Dr. António Manuel Caldas Mesquista Guimarães, professor-adjunto da Escola Superior de Educação de Santarém.
+Presidente - Dr. [nome], professor-adjunto da Escola Superior de Educação de Santarém.
 
 Vogais:
 
-Dr.ª Maria Teresa Casanova de Araújo e Sá, professora-adjunta da Escola Superior de Educação de Santarém.
+Dr.ª [nome], professora-adjunta da Escola Superior de Educação de Santarém.
 
-Dr.ª Gracinda Maria Nunes Costa Hamido, professora-adjunta da Escola Superior de Educação de Santarém.
+Dr.ª [nome], professora-adjunta da Escola Superior de Educação de Santarém.
 
 14 de Junho de 2000. - O Presidente do Instituto, Jorge Alberto Guerra Justino.

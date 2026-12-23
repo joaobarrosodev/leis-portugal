@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,21 +118,21 @@ As normas constantes dos artigos 44.º a 50.º do Código do Procedimento Admini
 
 A aprovação da nova composição do Conselho de Gestão, efetuada pelo [Despacho n.º 224/2022](https://diariodarepublica.pt/dr/detalhe/despacho/224-2022-177203804), de 22 de setembro;
 
-A nomeação de Paula Marisa Lopes Gomes como Administradora do Politécnico de Leiria;
+A nomeação de [nome] como Administradora do Politécnico de Leiria;
 
 A consequente caducidade das anteriores Deliberações, operada por força da mudança dos titulares do órgão delegante e delegados, nos termos da alínea b) do artigo 50.º do CPA,
 
 O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022 delibera:
 
-1 - Delegar nos Diretores das Escolas, concretamente no Diretor da Escola Superior de Educação e Ciências Sociais, Professor Pedro Gil Frade Morouço; no Diretor da Escola Superior de Tecnologia e Gestão, Professor Carlos Alexandre Bento Capela; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor João Pedro Faustino dos Santos; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor Sérgio Miguel Franco Martins Leandro e no Diretor da Escola Superior de Saúde, Professor Rui Manuel da Fonseca Pinto, com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva Escola.
+1 - Delegar nos Diretores das Escolas, concretamente no Diretor da Escola Superior de Educação e Ciências Sociais, Professor [nome]; no Diretor da Escola Superior de Tecnologia e Gestão, Professor [nome]; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor [nome]; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor [nome] e no Diretor da Escola Superior de Saúde, Professor [nome], com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva Escola.
 
 2 - Delegar nos Diretores identificados no número anterior, com a faculdade de subdelegar, a movimentação das contas bancárias abertas em nome do Politécnico de Leiria e afetas ao respetivo fundo de maneio.
 
 3 - Nos termos do n.º 3 do artigo 42.º do CPA, a presente delegação é extensiva aos Subdiretores das Escolas, quando no exercício de funções em regime de suplência.
 
-4 - Delegar na Administradora do Politécnico de Leiria, Paula Marisa Lopes Gomes, a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Politécnico de Leiria afetas ao mesmo.
+4 - Delegar na Administradora do Politécnico de Leiria, [nome], a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Politécnico de Leiria afetas ao mesmo.
 
-5 - Delegar na Diretora dos Serviços de Documentação, Maria Dulce Rosário Correia, a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Politécnico de Leiria afetas ao mesmo.
+5 - Delegar na Diretora dos Serviços de Documentação, [nome], a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Politécnico de Leiria afetas ao mesmo.
 
 6 - A delegação de competências é efetuada sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo desta deliberação fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 

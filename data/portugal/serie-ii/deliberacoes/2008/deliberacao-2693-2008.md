@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2478696:por
 title: Deliberação n.º 2693/2008
 short_title: null
-summary: Reclassificação de Maria da Luz Pinto Machado
+summary: Reclassificação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 2693/2008
 
-A Junta de Freguesia de Lufrei deliberou, por unanimidade, e nos termos e efeitos previstos nos artigos 6.º e 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, aplicado à Administração Local pelo Decreto-Lei n.º 218/200, de 9 de Setembro e no exercício da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 34.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua redacção actual, proceder à reclassificação profissional da funcionária Maria da Luz Pinto Machado, com a categoria de Auxiliar Administrativo, escalão 1, índice 128, em Assistente Administrativo, escalão 1, índice 199.
+A Junta de Freguesia de Lufrei deliberou, por unanimidade, e nos termos e efeitos previstos nos artigos 6.º e 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, aplicado à Administração Local pelo Decreto-Lei n.º 218/200, de 9 de Setembro e no exercício da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 34.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua redacção actual, proceder à reclassificação profissional da funcionária [nome], com a categoria de Auxiliar Administrativo, escalão 1, índice 128, em Assistente Administrativo, escalão 1, índice 199.
 
 Mais fica deliberado dispensar a referida funcionária do período probatório a que se refere a alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708), de 9 de Setembro, devendo tomar posse do referido lugar no prazo de 20 dias a contar da data da publicação no Diário da República.
 

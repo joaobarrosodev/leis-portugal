@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2654273:por
 title: Portaria n.º 680/2011
 short_title: null
-summary: Promove a capitã MED (129042-J) Carla Isabel Proença Mendes a major
+summary: Promove a capitã MED ([número]) [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de oficiais MED
 
 Major:
 
-CAP - MED - Q - 129042-J - Carla Isabel Proença Mendes - BA11.
+CAP - MED - Q - [número] - [nome] - BA11.
 
-Preenche a vaga deixada em aberto pelo abate ao Quadro Permanente do MAJ MED 127824-L, Ana Cristina de Matos Afonso, verificada em 03JUL2009.
+Preenche a vaga deixada em aberto pelo abate ao Quadro Permanente do MAJ MED [número], [nome], verificada em 03JUL2009.
 
 Conta a antiguidade e os efeitos administrativos desde 03JUL2009.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204966502

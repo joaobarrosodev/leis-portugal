@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 401/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 12 de Outubro de 2000:
 
-Pedro Maria Pimentel Barbosa, assistente, área de medicina interna, do quadro de pessoal deste Centro - autorizada a sua passagem à categoria de assistente graduado, com efeitos a partir de 11 de Março de 1990, nos termos do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente, área de medicina interna, do quadro de pessoal deste Centro - autorizada a sua passagem à categoria de assistente graduado, com efeitos a partir de 11 de Março de 1990, nos termos do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 23 de Janeiro de 2000. - A Administradora-Delegada, Elizabete Castela.

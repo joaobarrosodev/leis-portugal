@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1301/2001 - AP. - Por deliberação de 30 de Maio de 2001 do conselho de administração:
 
-Maria Eugénia da Conceição Marques de Barros Fernandes - nomeada chefe de repartição, em regime de substituição, do Centro de Saúde de Barcelos, com efeios a 12 de Junho de 2001. (Isenta de fiscalização prévia. Não são devidos emolumentos.)
+[nome] - nomeada chefe de repartição, em regime de substituição, do Centro de Saúde de Barcelos, com efeios a 12 de Junho de 2001. (Isenta de fiscalização prévia. Não são devidos emolumentos.)
 
 18 de Junho de 2001. - O Coordenador, José Manuel de Barros Guerra.

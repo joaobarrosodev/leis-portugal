@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Benzac 10, solução cutânea, 100 mg/ml, concedida em 20 de Junho de 1989, cons
 
 Retacnyl, creme, 0,5 mg/g, concedida em 22 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2330488;
 
-Retacnyl, creme, 0,25 mg/g, concedida em 22 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 2330389; e
+Retacnyl, creme, 0,25 mg/g, concedida em 22 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número]; e
 
-Benzac Wash 10 Gele, gel, 100 mg/g, concedida em 5 de Abril de 2000, consubstanciada na autorização com os registos n.os 3153483 e 3153582;
+[nome] 10 Gele, gel, 100 mg/g, concedida em 5 de Abril de 2000, consubstanciada na autorização com os registos n.os [número] e 3153582;
 
 requereu ao INFARMED a revogação dos mesmos.
 

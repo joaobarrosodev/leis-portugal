@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 107, de 2 de junho de 2022, o [Despacho n.º 7082/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7082-2022-184321732), retifica-se que onde se lê:
 
-«Presidente - João Pedro Coelho Gomes de Abreu, Professor Coordenador da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+«Presidente - [nome], Professor Coordenador da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais efetivos:
 
-Maria da Costa Potes Franco Barroso Santa-Clara Barbas, Professora Coordenadora Principal, da Escola Superior de Educação, do Instituto Politécnico de Santarém;
+[nome], Professora Coordenadora Principal, da Escola Superior de Educação, do Instituto Politécnico de Santarém;
 
-Catarina Duff Burnay, Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
+[nome], Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
 
-Fernando Manuel Raposo, Professor Coordenador, da Escola Superior de Artes Aplicadas, do Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, da Escola Superior de Artes Aplicadas, do Instituto Politécnico de Castelo Branco;
 
-Manuela Maria Fernandes Penafria, Professora Associada, do Departamento de Artes da Universidade da Beira Interior.
+[nome], Professora Associada, do Departamento de Artes da Universidade da Beira Interior.
 
 Vogais suplentes:
 
-Maria João Anastácio Centeno, Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+[nome], Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Presidente - João Pedro Coelho Gomes de Abreu, Professor Coordenador da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+«Presidente - [nome], Professor Coordenador da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais efetivos:
 
-Maria da Costa Potes Franco Barroso Santa-Clara Barbas, Professora Coordenadora Principal, da Escola Superior de Educação, do Instituto Politécnico de Santarém;
+[nome], Professora Coordenadora Principal, da Escola Superior de Educação, do Instituto Politécnico de Santarém;
 
-Catarina Duff Burnay, Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
+[nome], Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
 
-Fernando Manuel Raposo, Professor Coordenador, da Escola Superior de Artes Aplicadas, do Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, da Escola Superior de Artes Aplicadas, do Instituto Politécnico de Castelo Branco;
 
-Maria João Anastácio Centeno, Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Manuela Maria Fernandes Penafria, Professora Associada, do Departamento de Artes da Universidade da Beira Interior;
+[nome], Professora Associada, do Departamento de Artes da Universidade da Beira Interior;
 
-Filipe José de Oliveira Frescata e Marques Montargil, Professor Coordenador, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+[nome], Professor Coordenador, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 13 de julho de 2022. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

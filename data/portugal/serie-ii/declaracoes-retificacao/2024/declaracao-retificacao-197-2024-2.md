@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Por constar com inexatidão o [Aviso (extrato) n.º 21813/2023](https://diarioda
 
 Onde se lê:
 
-"1.º Ester Augusta Figueira Gama, com 19,01 valores"
+"1.º [nome], com 19,01 valores"
 
 deve ler-se:
 
-"1.º Ester Augusta Figueira Gama, com 15,89 valores"
+"1.º [nome], com 15,89 valores"
 
 26 de fevereiro de 2024. - O Presidente do Conselho de Administração, Licínio Oliveira de Carvalho.
 

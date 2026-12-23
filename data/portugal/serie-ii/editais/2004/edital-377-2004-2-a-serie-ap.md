@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -472,13 +474,13 @@ A) Aos utentes do pavilhão desportivo, será aplicado o seguinte valor de utili
 
 Hora diurna (até às 19 horas) - 7 euros;
 
-Hora nocturna - 8 euros. (Inclui IVA à taxa legal).
+Hora nocturna - 8 euros. ([nome] à taxa legal).
 
 2) Entidades fora do concelho:
 
 Hora diurna (até às 19 horas) - 11 euros;
 
-Hora nocturna - 12,50 euros. (Inclui IVA à taxa legal).
+Hora nocturna - 12,50 euros. ([nome] à taxa legal).
 
 3) Quando as actividades decorrem ao fim-de-semana e feriados os valores serão elevados ao triplo (inclui IVA à taxa legal).
 
@@ -488,13 +490,13 @@ B) Aos utentes do polidesportivo, será aplicado o seguinte valor de utilizaçã
 
 Hora diurna (até às 19 horas) - 21 euros;
 
-Hora nocturna - 24 euros. (Inclui IVA à taxa legal).
+Hora nocturna - 24 euros. ([nome] à taxa legal).
 
 2) Entidades fora do concelho:
 
 Hora diurna (até às 19 horas) - 33 euros;
 
-Hora nocturna - 37,50 euros. (Inclui IVA à taxa legal).
+Hora nocturna - 37,50 euros. ([nome] à taxa legal).
 
 ## ANEXO II — [Lei n.º 38/98](https://diariodarepublica.pt/dr/detalhe/lei/38-1998-431225), de 4 de Agosto
 

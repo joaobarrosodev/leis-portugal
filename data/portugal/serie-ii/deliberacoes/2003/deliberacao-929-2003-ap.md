@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 929/2003 - AP. - Por deliberação dos conselhos de administração das Administrações Regionais de Saúde de Lisboa e Vale do Tejo e do Centro de 18 e 2 de Junho de 2003, respectivamente:
 
-Maria Isabel de Jesus Batista Pinto, auxiliar de acção médica do quadro do Hospital de Santa Marta, S. A. - autorizada a transferência para a categoria de auxiliar de apoio e vigilância do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Moimenta da Beira.
+[nome], auxiliar de acção médica do quadro do Hospital de Santa Marta, S. A. - autorizada a transferência para a categoria de auxiliar de apoio e vigilância do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Moimenta da Beira.
 
 22 de Julho de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

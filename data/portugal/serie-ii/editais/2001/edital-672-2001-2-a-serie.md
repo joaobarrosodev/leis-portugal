@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ d) Quaisquer outros documentos que os candidatos entendam dever apresentar por c
 
 Referência A
 
-Presidente - Dr. Álvaro Manuel Teixeira Bonito, director da Escola Superior de Tecnologia e Gestão de Lamego.
+Presidente - Dr. [nome], director da Escola Superior de Tecnologia e Gestão de Lamego.
 
 Vogais efectivos:
 
-Eduardo Jorge dos Santos Vasconcelos, técnico superior de 1.ª classe.
+[nome], técnico superior de 1.ª classe.
 
-José da Silva Tomé, técnico superior de 1.ª classe.
+[nome], técnico superior de 1.ª classe.
 
 Vogais suplentes:
 
-Dr. Mário Luís Guerra de Sequeira e Cunha, técnico superior de 1.ª classe.
+Dr. [nome], técnico superior de 1.ª classe.
 
-Dr. Nuno Alexandre Paulo Borges, técnico superior de 2.ª classe.
+Dr. [nome], técnico superior de 2.ª classe.
 
 14 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

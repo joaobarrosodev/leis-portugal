@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Devolver diariamente aos serviços competentes a documentação respeitante aos 
 
 Demais competências que lhe venham a ser cometidas no âmbito do Sistema de Controlo Interno.
 
-Mais determino nos termos do artigo 8.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Dezembro, afectar à subunidade orgânica Tesouraria, da unidade orgânica Divisão Administrativa e Financeira, o Coordenador Técnico, Carlos Manuel Dias Martins para o exercício das funções respectivas.
+Mais determino nos termos do artigo 8.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Dezembro, afectar à subunidade orgânica Tesouraria, da unidade orgânica Divisão Administrativa e Financeira, o Coordenador Técnico, [nome] para o exercício das funções respectivas.
 
 O presente despacho produz efeitos a partir de 1 de Janeiro de 2011.
 

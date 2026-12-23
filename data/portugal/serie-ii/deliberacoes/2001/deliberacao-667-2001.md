@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 667/2001
 
-Deliberação n.º 667/2001. - Por deliberação de 15 de Dezembro de 2000, o conselho de administração do INFARMED revogou a autorização de introdução no mercado (AIM) do medicamento Pulmicort Nasal Rurbohaler, pó para inalação 200 lg/dose, consubstanciada nos registos n.os 2685287 e 8630871, cujo titular era a firma Astra Portuguesa - Produtos Farmacêuticos, Lda., e anulou os respectivos registos no INFARMED.
+Deliberação n.º 667/2001. - Por deliberação de 15 de Dezembro de 2000, o conselho de administração do INFARMED revogou a autorização de introdução no mercado (AIM) do medicamento [nome], pó para inalação 200 lg/dose, consubstanciada nos registos n.os [número] e [número], cujo titular era a firma Astra Portuguesa - Produtos Farmacêuticos, Lda., e anulou os respectivos registos no INFARMED.
 
 A referida deliberação enferma, contudo, de um erro, dado que o número de registo relativo àquele medicamento é apenas o 8630871.
 

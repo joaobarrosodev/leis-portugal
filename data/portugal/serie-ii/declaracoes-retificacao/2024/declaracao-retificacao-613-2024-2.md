@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 613/2024/2
 
-Nos termos do artigo 174.º do Código do Procedimento Administrativo e dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 5735/2024, publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, que designa para exercer as funções de técnica especialista no Gabinete do Ministro da Agricultura e Pescas Isabel Maria Tavares Ribeiro Esteves, saiu com a seguinte inexatidão, que a seguir se retifica:
+Nos termos do artigo 174.º do Código do Procedimento Administrativo e dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 5735/2024, publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, que designa para exercer as funções de técnica especialista no Gabinete do Ministro da Agricultura e Pescas [nome], saiu com a seguinte inexatidão, que a seguir se retifica:
 
 No n.º 2, onde se lê:
 

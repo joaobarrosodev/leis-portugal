@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3443/2005 - AP. - Por deliberação de 19 de Agosto de 2005 do conselho de administração da Administração Regional de Saúde do Centro e por deliberação de 30 de Agosto de 2005 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por delegação:
 
-Cecília Maria Reis Pereira Cabral Sacadura, enfermeira graduada, nível 1, do quadro de pessoal da Sub-Região de Saúde de Lisboa - autorizada a transferência para o quadro de pessoal da Sub-Região de Saúde de Leiria, Centro de Saúde de Caldas da Rainha.
+[nome], enfermeira graduada, nível 1, do quadro de pessoal da Sub-Região de Saúde de Lisboa - autorizada a transferência para o quadro de pessoal da Sub-Região de Saúde de Leiria, Centro de Saúde de Caldas da Rainha.
 
 30 de Setembro de 2005. - O Coordenador, Jorge Manuel Silva Pereira.

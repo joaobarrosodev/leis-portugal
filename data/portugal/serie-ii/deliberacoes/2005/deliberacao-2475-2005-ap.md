@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2475/2005 - AP. - Por deliberação do conselho de administração de 1 de Abril de 2005, ratificada por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 19 de Maio de 2005:
 
-Carina Isabel Ribeiro Soares - autorizada a celebração de contrato de trabalho a termo certo como auxiliar de acção médica, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, com início em 4 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo como auxiliar de acção médica, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, com início em 4 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 1 de Junho de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

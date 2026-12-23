@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 289/2003 (2.ª série)
 
-Declaração n.º 289/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de Corália Nazaré Campos Nunes Vaz Marques Marinho, educadora de infância do Centro Regional de Segurança Social do Norte/Serviço Sub-Regional de Braga, no Diário da República, 2.ª série, n.º 26, de 31 de Janeiro de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 289/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], educadora de infância do Centro Regional de Segurança Social do Norte/Serviço Sub-Regional de Braga, no Diário da República, 2.ª série, n.º 26, de 31 de Janeiro de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de António Ferreira Amado, técnico de informações e comunicações aeronáuticas da Navegação Aérea de Portugal - NAV E. P. E., no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnico de informações e comunicações aeronáuticas da Navegação Aérea de Portugal - NAV E. P. E., no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Eduardo Serra Miranda, técnico de informações e comunicações aeronáuticas da Navegação Aérea de Portugal - NAV E. P. E., no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnico de informações e comunicações aeronáuticas da Navegação Aérea de Portugal - NAV E. P. E., no Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 19 de Setembro de 2003. - O Presidente do Conselho de Administração, Alexandre Manuel de Pinho Sobral Torres.

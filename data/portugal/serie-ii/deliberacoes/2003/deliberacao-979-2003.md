@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,67 +102,67 @@ validation:
 
 Deliberação n.º 979/2003. - Delegação de competências. - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, delega nos directores de serviços, delegados e subdelegados a seguir indicados, com a faculdade de subdelegação, e sem prejuízo do poder de avocação, as competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, especificadas no n.º 1, no âmbito das respectivas unidades orgânicas:
 
-Directora de Serviços de Desenvolvimento e Avaliação de Programas - Angélica da Graça Miguel;
+Directora de Serviços de Desenvolvimento e Avaliação de Programas - [nome];
 
-Director de Serviços de Prevenção de Riscos Profissionais - António Guerreiro Paulo da Fonseca;
+Director de Serviços de Prevenção de Riscos Profissionais - [nome];
 
-Delegado em Almada - Mário Rui Almeida e Costa;
+Delegado em Almada - [nome];
 
-Delegado em Aveiro - Manuel da Silva Domingues Grego;
+Delegado em Aveiro - [nome];
 
-Delegado em Braga - Manuel Jacinto de Carvalho Nunes de Sá;
+Delegado em Braga - [nome];
 
-Delegado em Bragança - José de São Pedro Bernardo;
+Delegado em Bragança - [nome];
 
-Delegado em Coimbra - Manuel da Costa Abrantes;
+Delegado em Coimbra - [nome];
 
-Delegado na Covilhã - José Afonso Nogueira Ayres de Sá;
+Delegado na Covilhã - [nome];
 
-Delegado em Évora - Carlos Manuel da Fonseca Graça;
+Delegado em Évora - [nome];
 
-Delegado em Faro - Norberto Carlos Silva Martins;
+Delegado em Faro - [nome];
 
-Delegado na Guarda - João Luís de Figueiredo Monteiro;
+Delegado na Guarda - [nome];
 
-Delegado em Guimarães - António da Silva Pereira;
+Delegado em Guimarães - [nome];
 
-Delegado em Leiria - Maria Ângela Camossa Paulo Neto;
+Delegado em Leiria - [nome];
 
-Delegado em Lisboa, área inspectiva - José Ventura Bispo Lourenço;
+Delegado em Lisboa, área inspectiva - [nome];
 
-Delegado em Lisboa, área técnica - Maria Manuela Figueiredo Ferreira do Nascimento;
+Delegado em Lisboa, área técnica - [nome];
 
-Delegado em Portalegre - Amílcar Joaquim de Jesus Santos;
+Delegado em Portalegre - [nome];
 
-Delegado no Porto, área inspectiva - Aurélio Paulino Pereira;
+Delegado no Porto, área inspectiva - [nome];
 
-Delegado no Porto, área técnica - José Soares de Pina;
+Delegado no Porto, área técnica - [nome];
 
-Delegado em Santarém - Rui Manuel Ferreira Rodrigues Machado;
+Delegado em Santarém - [nome];
 
-Delegado em São João da Madeira - António das Neves Soares Ferreira;
+Delegado em São João da Madeira - [nome];
 
-Delegado em Setúbal - João dos Santos Rodrigues;
+Delegado em Setúbal - [nome];
 
-Delegado em Viana do Castelo - Luís Loureiro de Castro;
+Delegado em Viana do Castelo - [nome];
 
-Delegado em Vila Real - Orlando Júlio de Mira Godinho Brito;
+Delegado em Vila Real - [nome];
 
-Delegado em Viseu - Ramiro Ferreira da Mota;
+Delegado em Viseu - [nome];
 
-Subdelegado no Barreiro - Fernando Ribeiro Cordeiro Tainha;
+Subdelegado no Barreiro - [nome];
 
-Subdelegado em Castelo Branco - Luís Francisco Pereira Trabulo;
+Subdelegado em Castelo Branco - [nome];
 
-Subdelegado na Figueira da Foz - João Alcino Gordo Dias;
+Subdelegado na Figueira da Foz - [nome];
 
-Subdelegado em Lamego - Arlindo Ferreira da Mota;
+Subdelegado em Lamego - [nome];
 
-Subdelegado em Tomar - Domitília do Carmo Pires Carvalho Gomes;
+Subdelegado em Tomar - [nome];
 
-Subdelegado em Torres Vedras - Vítor Manuel Araújo Bernardo;
+Subdelegado em Torres Vedras - [nome];
 
-Subdelegado em Vila Nova de Famalicão - Mário José Dias dos Santos.
+Subdelegado em Vila Nova de Famalicão - [nome].
 
 1 - Competências delegadas nos dirigentes acima referidos:
 
@@ -190,4 +192,4 @@ Subdelegado em Vila Nova de Famalicão - Mário José Dias dos Santos.
 
 4 - Ficam desde já ratificados todos os actos entretanto praticados em conformidade com a presente delegação de competências.
 
-23 de Junho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - Nuno Ângelo Rainho Ataíde das Neves, inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.
+23 de Junho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - [nome], inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.

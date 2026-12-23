@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 3423/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 10 de Agosto de 2005, foi autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais) durante os meses de Agosto e Setembro de 2005 aos profissionais desta Maternidade a seguir referenciados:
 
-Cristina Isabel Agreira Gonçalves Freitas, técnica de diagnóstico e terapêutica de 1.ª classe ACSP.
+[nome], técnica de diagnóstico e terapêutica de 1.ª classe ACSP.
 
-Raquel Varandas Gomes Dionísio, técnica de diagnóstico e terapêutica de 1.ª classe ACSP.
+[nome], técnica de diagnóstico e terapêutica de 1.ª classe ACSP.
 
-Célia Maria Santos Cardoso, técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
 
-Dora Sofia Afonso Pinto, técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
 
 12 de Setembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Margarida Moura Theias.

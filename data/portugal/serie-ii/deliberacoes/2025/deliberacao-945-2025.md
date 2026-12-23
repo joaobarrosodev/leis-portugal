@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:926142712:por
 title: Deliberação n.º 945/2025
 short_title: null
-summary: Designação da licenciada Marta Luísa Cardoso Bernardino Batista para o cargo de diretora do Departamento do Orçamento
-  da Ciência, da Tecnologia e do Ensino Superior (DOCTES) do Instituto de Gestão Financeira da Educação (IGeFE, IP).
+summary: Designação da licenciada [nome] para o cargo de diretora do Departamento do Orçamento da Ciência, da Tecnologia e
+  do Ensino Superior (DOCTES) do Instituto de Gestão Financeira da Educação (IGeFE, IP).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,36 +89,12 @@ validation:
 
 # Deliberação n.º 945/2025
 
-Atento o disposto no n.º 1 do artigo 3.º dos Estatutos do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), aprovados pela Portaria n.º 255/2015, de 20 de agosto, na sua versão atual, conjugado com o preceituado no n.º 9 do artigo 21.º e nos n.os1 e 2 do artigo 27.º do Estatuto do Pessoal Dirigente da Administração Pública (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IGeFE, I. P. deliberou, em reunião realizada no dia 15 de julho de 2025, designar, em regime de substituição, por urgente conveniência de serviço, a licenciada Marta Luísa Cardoso Bernardino Batista, como Diretora do Departamento do Orçamento da Ciência, da Tecnologia e do Ensino Superior (DOCTES), uma vez que, a ora designada, reúne os requisitos de competência técnica, aptidão, experiência profissional e formação legalmente exigidos, conforme é demonstrado pela nota curricular, publicada em anexo à presente deliberação, dela fazendo parte integrante.
+Atento o disposto no n.º 1 do artigo 3.º dos Estatutos do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), aprovados pela Portaria n.º 255/2015, de 20 de agosto, na sua versão atual, conjugado com o preceituado no n.º 9 do artigo 21.º e nos n.os1 e 2 do artigo 27.º do Estatuto do Pessoal Dirigente da Administração Pública (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IGeFE, I. P. deliberou, em reunião realizada no dia 15 de julho de 2025, designar, em regime de substituição, por urgente conveniência de serviço, a licenciada [nome], como Diretora do Departamento do Orçamento da Ciência, da Tecnologia e do Ensino Superior (DOCTES), uma vez que, a ora designada, reúne os requisitos de competência técnica, aptidão, experiência profissional e formação legalmente exigidos, conforme é demonstrado pela nota curricular, publicada em anexo à presente deliberação, dela fazendo parte integrante.
 
 17 de julho de 2025. - A Presidente do Conselho Diretivo, Fernanda Maria Duarte Nogueira.
 
-Nota curricular de Marta Luísa Cardoso Bernardino Batista
+Nota curricular de [nome]
 
-I - Habilitações académicas:
-
-Licenciatura em Economia pela Universidade Lusíada de Lisboa;
-
-Pós-Graduação em Direção Intermédia da Administração Pública - FA>AP - Dirigentes Intermédios, pelo Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
-
-Pós-Graduação em Gestão Empresarial pelo Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa.
-
-II - Formação profissional complementar:
-
-Formação diversa nas áreas de gestão orçamental, contabilidade pública, controlo de gestão, procedimento administrativo, gestão documental, Informática, bem como participação em seminários, webinars e conferências em matérias relacionadas com a administração pública.
-
-III - Percurso e experiência profissional:
-
-Coordenadora do Núcleo de Coordenação Orçamental da Ciência, Tecnologia e Ensino Superior, do Departamento do Orçamento da Ciência, Tecnologia e Ensino Superior no Instituto de Gestão Financeira da Educação (IGeFE, IP.), desde 21 de dezembro de 2021;
-
-Técnica Superior no Departamento do Orçamento do Ensino Superior e da Ciência no Instituto de Gestão Financeira da Educação (IGeFE, IP.), desde 2015;
-
-Técnica Superior na Direção de Serviços do Orçamento do Ensino Superior e da Ciência na Direção Geral de Planeamento e Gestão Financeira (DGPGF) do Ministério da Educação e Ciência, entre 2012 e 2015;
-
-Técnica Superior na Direção de Serviços de Planeamento Financeiro no Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais (GPEARI) do Ministério da Ciência, Tecnologia e Ensino Superior, entre 2010 e 2012;
-
-Bolseira na Direção de Serviços de Planeamento Financeiro no Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais (GPEARI) do Ministério da Ciência, Tecnologia e Ensino Superior, com uma Bolsa de Gestão de Ciência e Tecnologia, entre 2007 e 2010;
-
-Bolseira na Direção de Serviços de Planeamento do Gabinete de Gestão Financeira da Ciência e do Ensino Superior (GEFCES) do Ministério da Ciência, Tecnologia e Ensino Superior, entre 2005 e 2007, com uma Bolsa de Gestão de Ciência e Tecnologia.
+[…]
 
 319331025

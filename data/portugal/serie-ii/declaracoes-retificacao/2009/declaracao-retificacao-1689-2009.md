@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1689/2009
 
-Para os devidos efeitos se rectifica o aviso publicado no Diário da República, 2.ª Série n.º 113 de 15 de Junho de 2009. Assim na linha n.º 8 onde se lê "Igir Silva Rebelo", deve ler-se Igor Silva Rebelo e na linha n.º 15 onde se lê "Maria do Céu Silva Oliveira - 15.00 valores, deve ler-se Maria do Céu Silva Oliveira - 15,6 valores.
+Para os devidos efeitos se rectifica o aviso publicado no Diário da República, 2.ª Série n.º 113 de 15 de Junho de 2009. Assim na linha n.º 8 onde se lê "[nome]", deve ler-se [nome] e na linha n.º 15 onde se lê "[nome] - 15.00 valores, deve ler-se [nome] - 15,6 valores.
 
 1 de Julho de 2009. - O Presidente da Câmara, Mário de Almeida.
 

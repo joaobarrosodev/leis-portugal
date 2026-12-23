@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ validation:
 
 # Regulamento n.º 349/2015
 
-Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto o Instituto Superior de Ciências da Saúde Egas Moniz torna público a revisão do Regulamento de Creditação de Formação e Competências, publicado no Diário da República n.º 149, de 5 de agosto de 2014, 2.ª série ([Aviso n.º 9029/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9029-2014-55076503)).
+Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto o Instituto Superior de Ciências da Saúde [nome] torna público a revisão do Regulamento de Creditação de Formação e Competências, publicado no Diário da República n.º 149, de 5 de agosto de 2014, 2.ª série ([Aviso n.º 9029/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9029-2014-55076503)).
 
-Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde Egas Moniz, a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
+Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde [nome], a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
 
 15 de junho de 2015. - O Presidente da Direção, José António Mesquita Martins dos Santos.
 
@@ -123,7 +125,7 @@ Regulamento de Creditação de Formação e Competências
 
 No âmbito do Processo de Bolonha e com base no reconhecimento mútuo entre os estabelecimentos de ensino superior nacionais e estrangeiros do valor da formação realizada e das competências adquiridas, é assegurada a mobilidade dos estudantes através da aplicação do sistema europeu de transferência e acumulação de créditos (ECTS - European Credit Transfer System), particularmente através do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de fevereiro e do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março.
 
-Conforme definido no n.º 3 do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho e na alínea c) do n.º 3 do Artigo 8.º da Portaria n.º 401/2007, de 5 de abril e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, Artigos 45.º, 45-A e 45-B, ouvidos os órgãos Pedagógico e Científico, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar no Instituto Superior de Ciências da Saúde Egas Moniz (ISCSEM).
+Conforme definido no n.º 3 do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho e na alínea c) do n.º 3 do Artigo 8.º da Portaria n.º 401/2007, de 5 de abril e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, Artigos 45.º, 45-A e 45-B, ouvidos os órgãos Pedagógico e Científico, aprova-se o Regulamento de Creditação da Formação e Competências dos estudantes que pretendam ingressar no Instituto Superior de Ciências da Saúde [nome] (ISCSEM).
 
 ###### Artigo 1.º — Objeto e âmbito
 

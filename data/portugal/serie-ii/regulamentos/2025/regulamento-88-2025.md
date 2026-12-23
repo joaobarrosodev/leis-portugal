@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -517,7 +519,7 @@ e) Elaborar no final de cada viagem ou no dia útil subsequente o relatório das
 
 2 - A Comunidade Intermunicipal tem um compromisso de conformidade com as normas jurídicas de proteção de dados pessoais.
 
-3 - Intermunicipal da Região de Leiria ou terceiros condutores dos veículos podem exercer os seus direitos de informação, de reclamação, ou de proteção de dados, designadamente os direitos de acesso, retificação, oposição, limitação de tratamento, portabilidade ou apagamento, através de pedido de exercício desses direitos formulado através do e-mail cimrl@cimrl.pt ou presencialmente.
+3 - Intermunicipal da Região de Leiria ou terceiros condutores dos veículos podem exercer os seus direitos de informação, de reclamação, ou de proteção de dados, designadamente os direitos de acesso, retificação, oposição, limitação de tratamento, portabilidade ou apagamento, através de pedido de exercício desses direitos formulado através do e-mail [número] ou presencialmente.
 
 4 - Os titulares dos dados têm ainda o direito a apresentar reclamação diretamente à autoridade de controlo, devendo, nesta situação, contactar a Comissão Nacional de Proteção de Dados.
 

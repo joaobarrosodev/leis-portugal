@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração de rectificação n.º 279/2011
 
 Por ter saído com inexactidão, rectifica-se o aviso publicado no Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2010, a p. 62308, relativo ao anúncio n.º 12524/2010 - lista unitária de ordenação final do procedimento comum para contratação por tempo indeterminado de um técnico superior - área de gestão de recursos humanos. Assim, no n.º 1 do aviso, onde se lê:
 
-«1 - Candidatos Aprovados: Elisabete Rodrigues Ribeiro - 17,30 valores»
+«1 - Candidatos Aprovados: [nome] - 17,30 valores»
 
 deve ler-se:
 
 «1 - Candidatos aprovados:
 
-Elisabete Rodrigues Ribeiro - 15,03 valores»
+[nome] - 15,03 valores»
 
 29 de Dezembro de 2010. - O Presidente da Câmara, José Luís Pereira Carneiro.
 

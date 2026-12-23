@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594695:por
 title: Deliberação n.º 690/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Ana Maria Ludovina de Brito Fernandes Gomes para o cargo de
-  direção intermédia de 2.º grau de coordenadora do Gabinete Jurídico.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 2.º grau de coordenadora
+  do Gabinete Jurídico.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,80 +117,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, a Licenciada Ana Maria Ludovina de Brito Fernandes Gomes, Técnica Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete Jurídico da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, a Licenciada [nome], Técnica Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete Jurídico da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Ana Maria Ludovina de Brito Fernandes Gomes, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete Jurídico da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete Jurídico da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Ana Maria Ludovina de Brito Fernandes Gomes;
-
-Formação Académica:
-
-Licenciada em Direito, variante Económica - Jurídicas pela Universidade Moderna, Pólo de Setúbal em 1998;
-
-Pós-Graduada em Administração de Serviços de Saúde, pela Universidade Moderna, 2003/2004;
-
-Mestranda no Mestrado em Gestão de Políticas Públicas, no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, concluída a parte curricular;
-
-Curso de Alta Direção em Administração Pública (CADAP), Universidade do Minho, 2008/2009;
-
-Curso de Formação em Gestão Pública (FORGEP), ISCTE - Instituto Universitário de Lisboa, 2013/2014;
-
-27.º PADIS - Programa de Alta Direção de Serviços de Saúde, LISBOA - AESE - Business School.
-
-Experiência Profissional
-
-Coordenadora do Gabinete Jurídico do Instituto Nacional de Emergência Médica, novembro de 2012 até à atualidade;
-
-Secretário da Escola Superior de Tecnologia do Barreiro/Instituto Politécnico de Setúbal (Dirigente), 2008 a 2011;
-
-Coordenadora/Responsável na Sub-Região de Saúde de Setúbal pelos seguintes Serviços:
-
-Direção de Serviços de Gestão de Recursos Humanos - Regime Geral, 2001 a 2005;
-
-Gabinete Jurídico, 2005 a 2008;
-
-Prestações Indiretas e Diferenciadas (Licenciamento e Convenções no SNS, e Migrantes), 2005 a 2008;
-
-Emissão de Vinhetas de identificação médicos e instituições de validação de receitas e MCD, 2005 a 2008.
-
-Técnica Superior (Jurista) no Gabinete Jurídico e do Cidadão da ARSLVT, I. P., maio de 2011 a novembro de 2012;
-
-Outras Atividades Relevantes:
-
-Integrou diversos grupos de trabalho em representação das Instituições onde prestou serviço;
-
-Instrutora de Processos Disciplinares e de Inquérito;
-
-Júri de concursos na área de Recursos Humanos;
-
-Comissões e júris de concursos de empreitadas de obras públicas e aquisição de bens e serviços;
-
-Júri de estágios de ingresso/ períodos experimental na carreira de técnico superior;
-
-Membro das Comissões Eleitorais para o Conselho Geral do Instituto Politécnico de Setúbal;
-
-Membro das Comissões para Órgãos de Gestão da Escola Superior de Tecnologia do Barreiro;
-
-Membro do Conselho Coordenador de Avaliação do SIADAP no âmbito da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de março; e da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro
-
-Preletora: Reunião das USF’s e ACES do Distinto de Setúbal intervenção no tema "Secretariado Clínico, ética e Sigilo Profissional",
-
-Preletora: Reunião dos Profissionais de Saúde membros de Comissão da Proteção de Menores, intervenção no tema "Dados de Saúde e sua proteção no especial interesse da criança e jovens";
-
-Patrocínio judiciário de ações em contencioso administrativo.
-
-Formação Profissional:
-
-Academia de Direção do INEM, I. P.; Assédio Laboral e Moral no Local de Trabalho;
-
-Auditoria de Recursos Humanos na Administração Pública; Auditoria nos Serviços Públicos; Cibersegurança; Código do Procedimento Administrativo; "Código do Trabalho - Regime Jurídico do Contrato Individual de Trabalho" Contencioso Administrativo; Curso de Especialização em compras e Contratação Pública; Diploma de Especialização Jurídica na Administração Pública; Legística - Preparação Técnica e Redação de Leis e Regulamentos; O Código da Contratação Pública; O Direito
-
-Disciplinar na Administração Pública; O Sistema de Garantias e o Novo Contencioso Administrativo: Da Teoria à Prática; Responsabilidade Civil, Disciplinar, Criminal e Financeira na Administração Pública; RGDP; SIADAP - Sistema Integrado de Avaliação de Desempenho da Administração Pública; Vínculos, Carreiras e Remunerações e SIADAP; Whistleblowing/Lei do denunciante - Regimes Legais de prevenção da corrupção e proteção denunciante;
-
-Outras formações relevantes na área jurídica e Conferências, Colóquios, Webinar na vertente jurídica e relacionada com o conteúdo funcional que exerce e em matérias transversais à Administração Pública.
+[…]
 
 317684483

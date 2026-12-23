@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim, onde se lê:
 
 O júri, nomeado pelo Diretor, com competência delegada por despacho reitoral n.º 80/2022 de 5 de maio, tem a seguinte composição:
 
-Presidente: Doutor Pedro Manuel Tavares Lopes de Andrade Saraiva, Diretor da NOVA Information Management School, Universidade Nova de Lisboa, por delegação de competências.»
+Presidente: Doutor [nome], Diretor da NOVA Information Management School, Universidade Nova de Lisboa, por delegação de competências.»
 
 deve ler-se:
 
@@ -106,7 +108,7 @@ deve ler-se:
 
 O júri, nomeado pelo diretor, com competência delegada pelo despacho reitoral n.º 80/2022, de 5 de maio, alterada pelo despacho reitoral de 25 de outubro, tem a seguinte composição:
 
-Presidente - Doutor Miguel de Castro Simões Ferreira Neto, Diretor da NOVA Information Management School, Universidade NOVA de Lisboa, por delegação de competências.»
+Presidente - Doutor [nome], Diretor da NOVA Information Management School, Universidade NOVA de Lisboa, por delegação de competências.»
 
 27 de outubro de 2022. - O Diretor, Prof. Doutor Miguel de Castro Simões Ferreira Neto.
 

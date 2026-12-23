@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 958/2009
 
-Por ter saído com inexactidão o aviso n.º 5622/2009, publicado no Diário da República, n.º 53, 2.ª série, de 17 de Março de 2009, p. 10 136, relativo à nomeação de Susana Cristina Rodrigues da Rocha Nogueira, rectifica-se que onde se lê «Susana Cristina da Rocha Nogueira» deve ler-se «Susana Cristina Rodrigues da Rocha Nogueira».
+Por ter saído com inexactidão o aviso n.º 5622/2009, publicado no Diário da República, n.º 53, 2.ª série, de 17 de Março de 2009, p. [número], relativo à nomeação de [nome], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Março de 2009. - O Subdirector-Geral, Carlos Caxaria.
 

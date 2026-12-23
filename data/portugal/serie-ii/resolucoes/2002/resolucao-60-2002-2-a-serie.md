@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1964048:por
 title: Resolução n.º 60/2002 (2.ª série)
 short_title: null
-summary: Nomeia o licenciado Ernesto Jorge Sanchez Martins de Brito para o cargo de vogal do conselho de gerência da CP -
-  Caminhos de Ferro Portugueses, E. P.
+summary: Nomeia o licenciado [nome] para o cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E.
+  P.
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1554093:por
-  label: "Exonerado o engenheiro Ernensto Jorge Sanchez Martins de Brito pela RES.68/2003(2ªSérie).25.09.2003.PCM, DR.IIS\
-    \ [232] de 07.10.2003\0\0"
+  label: "Exonerado o engenheiro [nome] pela RES.68/2003(2ªSérie).25.09.2003.PCM, DR.IIS [232] de 07.10.2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/68-2003-1554093
   date: '2003-10-07'
 - type: cites
@@ -113,7 +114,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado Ernesto Jorge Sanchez Martins de Brito para o cargo de vogal do conselho de gerência da CP.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado [nome] para o cargo de vogal do conselho de gerência da CP.
 
 2 - Determinar a produção de efeitos da presente resolução a partir da data da sua aprovação.
 
@@ -121,58 +122,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Currículo
 
-Nome - Ernesto Jorge Sanchez Martins de Brito.
-
-Data de nascimento - [data].
-
-Naturalidade - Montijo, concelho de Setúbal.
-
-Qualificações académicas
-
-Licenciatura em Engenharia Electrotécnica, pelo Instituto Superior Técnico, em 1969, com a média final de 13 valores.
-
-Pós-graduado em Transportes Ferroviários (áreas de Planeamento, Gestão e Investimentos) pelo Instituto de Transportes e Planeamento (ITEP) da Escola Politécnica Federal de Lausanne (EPFL), em 1981.
-
-Actividade profissional
-
-1970 - admitido nos Caminhos de Ferro Portugueses (CP), tendo trabalhado na concepção e projecto de sistemas de sinalização e na regulamentação técnica de exploração ferroviária, integrado na Divisão de Sinalização e no Serviço de Estudos da Direcção-Geral de Produção e Equipamento.
-
-1971-1975 - chefe de sector de regulamentação e segurança para a circulação ferroviária.
-
-1975-1980 - adjunto do chefe do Serviço de Estudos de Transportes.
-
-1980-1986 - chefe do Serviço de Estudos do Departamento de Transportes.
-
-1986-1988 - director do Gabinete de Estudos e Desenvolvimento.
-
-1988-1991 - director de Transportes da CP.
-
-1991-1993 - administrador da CP.
-
-1991-1993 - presidente do conselho de administração da Ferbritas, Empreendimentos Industriais e Comerciais, S. A.
-
-1992-1993 - membro da comissão nomeada por despacho conjunto governamental para a condução do processo de concurso internacional para a concessão, estabelecimento, construção e exploração do eixo ferroviário norte-sul da região de Lisboa.
-
-1991-1993 - chefe do consórcio português concorrente ao programa de privatização da rede suburbana de Buenos Aires lançado pelo Governo Argentino e assistido pelo Banco Mundial, com 1.º lugar atribuído no concurso de concessão da linha de Belgrano Norte.
-
-1980-1990 e 1993 - consultor de política e de gestão ferroviária junto de entidades públicas e privadas do sector do transporte ferroviário.
-
-1994-2002 - presidente da comissão executiva da Unidade de Suburbanos da Grande Lisboa da CP.
-
-2002-... - presidente da comissão executiva da Unidade de Viagens Interurbanas e Regionais da CP.
-
-Organizações internacionais onde participou
-
-Membro da subcomissão de regulamentação e segurança da União Internacional dos Caminhos de Ferro (UIC), de 1972 a 1980.
-
-Membro da comissão de transportes da UIC, de 1980 a 1986.
-
-Membro convidado com comunicação apresentada no Congresso Pan-Americano dos Caminhos de Ferro, Rio de Janeiro, em Outubro de 1991.
-
-Membro convidado do Congresso Mundial dos Caminhos de Ferro, Washington, 1992.
-
-Presidente de atelier do Congresso Mundial dos Caminhos de Ferro (AICCF), Lisboa, Setembro de 1993.
-
-Membro suplente da Comissão dos Presidentes e Directores-Gerais da Comunidade dos Caminhos de Ferro Europeus, de 1991 a 1993.
-
-Membro da União Internacional do Transporte Público (UITP).
+[…]

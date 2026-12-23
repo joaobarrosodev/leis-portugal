@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos rectifica-se o aviso n.º 1232/2009, publicado no Diári
 
 Assim onde se lê:
 
-"...por despacho superior de 19 de Dezembro de 2008, foram nomeados como Assistente Administrativo Principal, Ana Cristina Ferreira Gonçalves Antunes, Ana Margarida Milheiro Ventura Soares Dias, Ana Sofia Alonso Batalha, Ana Sofia Silva Horta, Andreia Cristina Carvalho Sousa Assunção, Cândido Miguel Nascimento Esteves, Carla Cristina Pratas Semedo, Carla Maria Nunes Peneda Arede Silva, Cipriana Rosário Militão Santos Paulino, Dora Sofia Oliveira Sequeira Marques, Edson Sosthenes Costa Alegre Vera Cruz Jordão, Emília Vicência Grilo Carreiras Pacheco, Eugénia Maria Mateus Borges Longo, Guilhermina Dias Esteves da Silva, João Filipe Cleto Tojal Parreira, Júlio Neves Silva Roldão, Luís Miguel da Conceição Alexandre, Mafalda Maria Farinha Oliveira, Maria Zulmira Silva Farinha Ferro, Marisa Alexandra Silva Fernandes, Mauro Jorge Diniz Rafael, Paula Alexandra Pereira Martins Silva, Paulo Jorge Paulino Pereira Brito, Sofia Alexandra Simões Major, Sofia Isabel Jesus Pereira Sousa, Sónia Isabel Bento Silva, Sónia Maria Florêncio Filipe, Susana Maria Marques Prates Texugo, Tânia Sofia Gonçalves Fidalgo e Teresa João Bernardes Jesus Marques, na sequência do concurso em epígrafe..."
+"...por despacho superior de 19 de Dezembro de 2008, foram nomeados como Assistente Administrativo Principal, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], na sequência do concurso em epígrafe..."
 
 Dever-se-á ler:
 
-"...por despacho do Senhor Presidente de 30 de Dezembro de 2008, foram nomeados como Assistente Administrativo Principal, Ana Cristina Ferreira Gonçalves Antunes, Ana Margarida Milheiro Ventura Soares Dias, Anabela Ferreira Duarte Mata Gonçalves, Andreia Cristina Carvalho Sousa Assunção, Cândido Miguel Nascimento Esteves, Carla Maria Nunes Peneda Arede Silva, Carla Sofia Oliveira Vilar Carvalho Primavera, Dora Sofia Oliveira Sequeira Marques, Edson Sosthenes Costa Alegre Vera Cruz Jordão, Emília Vicência Grilo Carreiras Pacheco, Eugénia Maria Mateus Borges Longo, Guilhermina Dias Esteves da Silva, João Filipe Cleto Tojal Parreira, Júlio Neves Silva Roldão, Luís Miguel da Conceição Alexandre, Mafalda Maria Farinha Oliveira, Maria Zulmira Silva Farinha Ferro, Mauro Jorge Diniz Rafael, Paula Alexandra Pereira Martins Silva, Paulo Jorge Paulino Pereira Brito, Silvia Maria Ferreira Mendes Santana, Sofia Alexandra Simões Major, Sofia Isabel Jesus Pereira Sousa, Sónia Isabel Bento Silva, Sónia Maria Florêncio Filipe, Susana Maria Marques Prates Texugo, Tânia Sofia Gonçalves Fidalgo e Teresa João Bernardes Jesus Marques, com efeitos a partir de 31 de Dezembro de 2008.
+"...por despacho do Senhor Presidente de 30 de Dezembro de 2008, foram nomeados como Assistente Administrativo Principal, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], com efeitos a partir de 31 de Dezembro de 2008.
 
 9 de Março de 2009. - Por delegação de competências do Presidente da Câmara, o Vereador do Departamento de Recursos Humanos, António Pereira.
 

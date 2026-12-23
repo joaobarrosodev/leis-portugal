@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:185091888:por
 title: Deliberação n.º 740/2022
 short_title: null
-summary: Delegação de competências no diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. João Carlos Gordilho
-  Ferro Faustino
+summary: Delegação de competências no diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 740/2022
 
-Por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., de 2 de junho de 2016, publica-se nos termos conjugados do artigo 44.º do novo Código do Procedimento administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 3 do artigo 7.º dos Estatutos dos Hospitais, E. P. E., aprovados em anexo ao [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro, delega-se no Diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. João Carlos Gordilho Ferro Faustino, com faculdade de subdelegação, as competências para a prática dos seguintes atos, no âmbito da Gestão de Recursos Humanos do Centro Hospitalar de Setúbal, E. P. E.:
+Por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., de 2 de junho de 2016, publica-se nos termos conjugados do artigo 44.º do novo Código do Procedimento administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 3 do artigo 7.º dos Estatutos dos Hospitais, E. P. E., aprovados em anexo ao [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro, delega-se no Diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. [nome], com faculdade de subdelegação, as competências para a prática dos seguintes atos, no âmbito da Gestão de Recursos Humanos do Centro Hospitalar de Setúbal, E. P. E.:
 
 a) Autorizar e emitir declarações/certidões a trabalhadores da Instituição;
 

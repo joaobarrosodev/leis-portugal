@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,9 +216,9 @@ d) Membros da Assembleia de Freguesia.
 
 3 - As propostas podem ser submetidas:
 
-a) Em suporte físico na sede da Junta de Freguesia (Vendas de Azeitão) e demais polos da mesma, a saber, Vila Nogueira de Azeitão ou Brejos de Azeitão;
+a) Em suporte físico na sede da Junta de Freguesia (Vendas de Azeitão) e demais polos da mesma, a saber, Vila [nome] ou Brejos de Azeitão;
 
-b) Em suporte digital para o mail: orcamentoparticipativo@jfreg-azeitao.com.
+b) Em suporte digital para o mail: [número].
 
 ###### Artigo 6.º — Preparação do Processo
 

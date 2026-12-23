@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122142325:por
 title: Regulamento n.º 359/2019
 short_title: null
-summary: Publicação do Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento de Creditação da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,19 +109,19 @@ validation:
 
 # Regulamento n.º 359/2019
 
-SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches (ERISA), procede nos termos do n.º 1 do artigo 45.º -A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, à publicação do Regulamento de Creditação.
+SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde [nome] (ERISA), procede nos termos do n.º 1 do artigo 45.º -A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, à publicação do Regulamento de Creditação.
 
-O presente regulamento foi aprovado pelos Conselhos Técnico-Científico e Pedagógico da ERISA e homologado pelo Despacho Conjunto n.º 02/2019, do Diretor e do Administrador da Escola Superior de Saúde Ribeiro Sanches.
+O presente regulamento foi aprovado pelos Conselhos Técnico-Científico e Pedagógico [nome] e homologado pelo Despacho Conjunto n.º 02/2019, do Diretor e do Administrador da Escola Superior de Saúde [nome].
 
 3 de abril de 2019. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Escola Superior de Saúde Ribeiro Sanches - ERISA
+Escola Superior de Saúde [nome] - ERISA
 
 Regulamento de Creditação
 
 Preâmbulo
 
-Observando a necessidade de uniformizar e sistematizar os procedimentos de creditação de competências da Escola Superior de Saúde Ribeiro Sanches (ERISA) e o enquadramento legal e institucional vigente, regulamenta-se a atribuição de créditos nos graus conferidos pela ERISA, submetendo-se a este procedimento os processos de creditação requeridos, quer por reconhecimento da formação académica, quer por reconhecimento da experiência profissional ou de outra formação prevista, conforme a legislação em vigor.
+Observando a necessidade de uniformizar e sistematizar os procedimentos de creditação de competências da Escola Superior de Saúde [nome] (ERISA) e o enquadramento legal e institucional vigente, regulamenta-se a atribuição de créditos nos graus conferidos pela ERISA, submetendo-se a este procedimento os processos de creditação requeridos, quer por reconhecimento da formação académica, quer por reconhecimento da experiência profissional ou de outra formação prevista, conforme a legislação em vigor.
 
 ### CAPÍTULO I — Objeto, âmbito e conceitos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1276/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 31 de Maio de 2001:
 
-Maria Irene Pereira Seabra, Maria do Rosário Gomes Rodrigues da Silva, Maria Elvira Lopes Duarte Farias Nogueira, Natividade Garcia Oliveira, Carminda do Nascimento Pais da Silva Rodrigues, Alice de Almeida Nunes da Silva, Alzira Maria de Oliveira Guerra dos Santos, Rosa Maria de Almeida Peixoto, José Carlos Roque Saraiva, Maria de Fátima Rodrigues Lopes de Jesus, Rufina Teresa Abrantes Teixeira Pinto Cardoso, Maria Otília de Jesus Duarte Nunes, Lucília Rosa Teixeira do Couto Ferreira, Maria Olívia Costa Gomes Pereira, Maria Fernanda da Fonseca Silva Vieira, Maria Helena Santos Ramos Vaz, Maria Amélia Correia de Almeida, Maria de Lurdes Ferreira Pereira, José Augusto Ferreira Carrilho, Isabel Maria Albuquerque Lagoas, Anabela Andrade da Silva Leitão, Maria Odete Figueiredo Fernandes Pereira, Maria José Rebelo Julião Gonçalves, Maria Adelina Correia Soares, Emília Gomes Cruz Cabral, Maria Clara da Costa Coelho Moreira Sobral, Elvira Silva Pereira, Irene Gomes Cruz Marques, Ana da Cunha Cardoso e Maria Cesaltina Soares da Silva Dias, assistentes administrativos principais da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso, assistentes administrativos especialistas, do quadro de pessoal deste Hospital, com efeitos reportados a 1 de Junho de 2001, por urgência de serviço, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso, assistentes administrativos especialistas, do quadro de pessoal deste Hospital, com efeitos reportados a 1 de Junho de 2001, por urgência de serviço, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 15 de Junho de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação da Universidade do Minho, em anexo ao [D
 
 Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 16 de fevereiro de 2023, deliberou:
 
-a) Delegar no Pró-Reitor Doutor Miguel Sopas Melo Bandeira, a competência para autorizar:
+a) Delegar no Pró-Reitor Doutor [nome], a competência para autorizar:
 
 i) A realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respetivos pelouros, de valor inferior a (euro)50.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a), b) e c) do n.º 1 do artigo 16 e a alínea c) e d) do n.º 1 do artigo 20 do Código dos Contratos Públicos, desde que cabimentadas por dimensões próprias;
 

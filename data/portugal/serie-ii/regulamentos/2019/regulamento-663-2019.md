@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,7 +236,7 @@ m) «Adoção» - Processo ativo com vista ao acolhimento de um animal por um no
 
 n) «Esterilização» - remoção cirúrgica dos órgãos com funções exclusivamente reprodutoras;
 
-o) «Programas CED (Captura, Esterilização, Devolução)» - programas de gestão da população de gatos errantes que consiste, sob parecer do médico veterinário de município, em autorizar a manutenção de colónias de gatos em locais especialmente designados para o efeito, por iniciativa da Câmara Municipal de Santa Cruz ou mediante proposta de organizações de proteção animal a quem esta câmara municipal atribua a gestão do programa;
+o) «[nome] (Captura, Esterilização, Devolução)» - programas de gestão da população de gatos errantes que consiste, sob parecer do médico veterinário de município, em autorizar a manutenção de colónias de gatos em locais especialmente designados para o efeito, por iniciativa da Câmara Municipal de Santa Cruz ou mediante proposta de organizações de proteção animal a quem esta câmara municipal atribua a gestão do programa;
 
 p) «Voluntário» - indivíduo que se compromete, de acordo com as suas aptidões e tempo livre, a desenvolver atividade inerente ao serviço que se realiza no CRO de Santa Cruz, a título gratuito participando de forma livre, organizada e sob a orientação e direção do médico veterinário de município;
 

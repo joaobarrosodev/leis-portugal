@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TPAA:
 
 Coronel:
 
-TCOR TPAA ADCN (018845 L) José Manuel Duarte Fernandes, EMFADI.
+TCOR TPAA ADCN ([número] L) [nome], EMFADI.
 
-Nos termos do artigo 192.º do EMFAR, mantém-se na situação de adido em comissão normal, pelo que não preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA (002414 H) Manuel da Conceição Colaço, verificada em 30 de Junho de 2001.
+Nos termos do artigo 192.º do EMFAR, mantém-se na situação de adido em comissão normal, pelo que não preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA ([número] H) [nome], verificada em 30 de Junho de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 30 de Junho de 2001.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3088505:por
 title: Portaria n.º 618/2008
 short_title: null
-summary: Promoção ao posto de aspirante de Hugo Tiago Pereira Rodrigues Costa
+summary: Promoção ao posto de aspirante de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial o cadete da classe de Técnicos Navais em Regime de Contrato
 
-9101308 Hugo Tiago Pereira Rodrigues Costa.
+[número] [nome].
 
 que concluiu com aproveitamento o curso de Formação Básica de Oficiais, a contar de 04 de Junho de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 9103207 aspirante da classe de Técnicos Navais em Regime de Contrato Patrícia Alexandra Batista Ramos.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número] aspirante da classe de Técnicos Navais em Regime de Contrato [nome].
 
 26 de Junho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

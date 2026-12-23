@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,43 +92,43 @@ Deliberação n.º 4077/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria .. Autorização ... Ratificação ... Efeitos
 
-João Manuel Engrossa dos Santos ... Auxiliar de acção médica ... 18-7-2005 ... 7-10-2005 ... 9-8-2005
+[nome] ... Auxiliar de acção médica ... 18-7-2005 ... 7-10-2005 ... 9-8-2005
 
-Liliana Andreia Verissímo Dias ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
+[nome] ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
 
-Isabel Maria de Jesus Inácio ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
+[nome] ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
 
-Diogo Emídio Salvador ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 23-8-2005
+[nome] ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 23-8-2005
 
-Fernando Jorge Santos Branquinho Arruda da Luz ... Auxiliar de acção médica ... 23-6-2005 ... 7-10-2005 ... 24-8-2005
+[nome] ... Auxiliar de acção médica ... 23-6-2005 ... 7-10-2005 ... 24-8-2005
 
-Bruno Rafael Moniz Cunha ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 25-8-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 25-8-2005
 
-Ana Carina Teles Grilo Guerreiro Barreiros ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
+[nome] ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 25-8-2005
 
-Ilda de Jesus Fernandes Quental Contente ... Auxiliar de acção médica ... 27-7-2005 ... 7-10-2005 ... 6-9-2005
+[nome] ... Auxiliar de acção médica ... 27-7-2005 ... 7-10-2005 ... 6-9-2005
 
-Sónia Marina Marcelino Delgadinho Silva ... Auxiliar de acção médica ... 17-8-2005 ... 7-10-2005 ... 20-9-2005
+[nome] ... Auxiliar de acção médica ... 17-8-2005 ... 7-10-2005 ... 20-9-2005
 
-José Filipe Runa Calisto ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 5-10-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 5-10-2005
 
-José Miguel Mondim Rodrigues ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 5-10-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 5-10-2005
 
-Anabela Santos Sanches ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 6-10-2005
+[nome] ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 6-10-2005
 
-Paula Maria Caldeira ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 12-10-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 7-10-2005 ... 12-10-2005
 
-Regina Maria Pimentel Ventura ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 18-10-2005
+[nome] ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 18-10-2005
 
-Ana Paula Feliciano da Eira ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 20-10-2005
+[nome] ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 20-10-2005
 
-Teresa Isabel Nepomuceno Ferreira da Silva ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 25-10-2005
+[nome] ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 25-10-2005
 
-Virgínia Maria de Oliveira Vicente ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 27-10-2005
+[nome] ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 27-10-2005
 
-Maria Germana da Conceição Caria Quendera ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 29-10-2005
+[nome] ... Auxiliar de acção médica ... 8-9-2005 ... 13-10-2005 ... 29-10-2005
 
-Anabela Cordeiro Xavier ... Auxiliar de acção médica ... 23-9-2005 ... 27-10-2005 ... 3-11-2005
+[nome] ... Auxiliar de acção médica ... 23-9-2005 ... 27-10-2005 ... 3-11-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 252/2006 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 3 de Janeiro de 2005 e com base no [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto:
 
-Ildeberto Miguel Teixeira da Mota, assistente administrativo especialista - nomeado em regime de substituição na categoria de chefe da Secção do Aprovisionamento dos serviços de âmbito subregional, por 60 dias e com efeitos a 20 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo especialista - nomeado em regime de substituição na categoria de chefe da Secção do Aprovisionamento dos serviços de âmbito subregional, por 60 dias e com efeitos a 20 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Janeiro de 2006. - Pelo Coordenador, o Director de Serviços da Administração Geral, Virgílio Lopes Miguel.

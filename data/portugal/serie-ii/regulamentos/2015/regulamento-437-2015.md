@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -386,7 +388,7 @@ i) Fornecer, instalar e manter os contadores, as válvulas a montante e a jusant
 
 j) Promover a atualização tecnológica dos sistemas, nomeadamente quando daí resulte um aumento da eficiência técnica e da qualidade ambiental;
 
-k) Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente nos postos de atendimento e no sítio na Internet dos SMASV e da Câmara Municipal de Viseu;
+k) Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente nos postos de atendimento e no sítio na Internet dos [nome] Municipal de Viseu;
 
 l) Proceder em tempo útil à emissão e ao envio das faturas correspondentes aos serviços prestados e à respetiva cobrança;
 

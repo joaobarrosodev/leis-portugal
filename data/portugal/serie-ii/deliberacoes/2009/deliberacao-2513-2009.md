@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2513/2009
 
-Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 20 de Agosto de 2009, foi deliberado autorizar o pedido formulado pela médica Isabel Maria Dias Brito Santana, Assistente Graduada de Ginecologia, para realização de um horário de 35h semanais, com efeitos a partir do dia 13 de Agosto de 2009.
+Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 20 de Agosto de 2009, foi deliberado autorizar o pedido formulado pela médica [nome], Assistente Graduada de Ginecologia, para realização de um horário de 35h semanais, com efeitos a partir do dia 13 de Agosto de 2009.
 
 20 de Agosto de 2009. - A Secretária-Geral, Carla Paulo Henriques.
 

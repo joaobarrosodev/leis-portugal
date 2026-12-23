@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração de rectificação n.º 343/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2009, o [Despacho n.º 26868/2009](https://diariodarepublica.pt/dr/detalhe/despacho/26868-2009-2969575), referente à nomeação do Adjunto da Directora, o docente Pedro Jorge Faria Miranda Pereira, do Grupo 550, rectifica-se que onde se lê "Agrupamento de Escolas Vale do Oeste" deve ler-se "Agrupamento de Escolas Vale do Este".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2009, o [Despacho n.º 26868/2009](https://diariodarepublica.pt/dr/detalhe/despacho/26868-2009-2969575), referente à nomeação do Adjunto da Directora, o docente [nome], do Grupo 550, rectifica-se que onde se lê "Agrupamento de Escolas Vale do Oeste" deve ler-se "Agrupamento de Escolas Vale do Este".
 
-Data: 12 de Fevereiro de 2010. - Cargo: Directora, Nome: Maria Leonor Barroso Vilas Boas Miranda.
+Data: 12 de Fevereiro de 2010. - Cargo: Directora, Nome: [nome].
 
 202914853

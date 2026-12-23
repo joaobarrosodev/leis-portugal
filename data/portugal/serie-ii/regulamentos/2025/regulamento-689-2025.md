@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ c) Frequência gratuita no Projeto Saudável 65 do Gabinete Sénior da Câmara M
 
 d) Isenção no pagamento da matrícula e da inscrição e desconto de 50 % na mensalidade da Universidade Sénior do Montijo.
 
-3 - Os portadores do Cartão Municipal Sénior gozam de benefícios no Cinema Teatro Joaquim de Almeida, exceto nos espetáculos de beneficência, nomeadamente:
+3 - Os portadores do Cartão Municipal Sénior gozam de benefícios no Cinema Teatro [nome], exceto nos espetáculos de beneficência, nomeadamente:
 
 a) Desconto de 50 % no bilhete do titular do Cartão Municipal Sénior;
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ a) Todos os destinados pela Câmara para feiras e mercados;
 
 b) No Largo da Rainha D. Leonor (antigo Largo da Copa) a lado poente;
 
-c) Na Praça de 25 de Abril no cruzamento da Rua do Engenheiro Duarte Pacheco com o Hemiciclo João Paulo II (junto ao placard indicativo das ruas da cidade).
+c) Na Praça de 25 de Abril no cruzamento da Rua do Engenheiro Duarte Pacheco com o [nome] (junto ao placard indicativo das ruas da cidade).
 
 2.2 - Pipocas, algodão de açúcar e artigos congéneres, na Rua do Almirante Cândido dos Reis (no local habitual sito junto ao antigo edifício dos Paços do Concelho), mas apenas a dois vendedores;
 

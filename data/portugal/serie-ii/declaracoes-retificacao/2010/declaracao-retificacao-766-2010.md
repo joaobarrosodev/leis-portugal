@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2169186:por
 title: Declaração de Rectificação n.º 766/2010
 short_title: null
-summary: Rectificação de data de início de funções de Paulo Oliveira, trabalhador do IPC/ISEC
+summary: Rectificação de data de início de funções de [nome], trabalhador do IPC/ISEC
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 766/2010
 
-Paulo Jorge Alves Oliveira - por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, no despacho n.º 6363/2010, rectifica-se onde se lê «com início a 01 de Março de 2010» deve ler-se «com início a 1 de Abril de 2010.
+[nome] - por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, no despacho n.º 6363/2010, rectifica-se onde se lê «com início a 01 de Março de 2010» deve ler-se «com início a 1 de Abril de 2010.
 
 14 de Abril de 2010. - O Presidente, Rui Antunes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,53 +273,53 @@ Entrevista Profissional de selecção (método complementar) - 30 %
 
 16 - Composição do júri - Cada uma das referências do concurso terá a seguinte composição de júri:
 
-Ref.ª A - Presidente: Maria Eugénia Simões Vieira Duarte
+Ref.ª A - Presidente: [nome]
 
-Vogais efectivos: António Pedro Dias Lopes Soares e Ana Maria Mendes Carvalho Martins
+Vogais efectivos: [nome]
 
-Vogais suplentes: Isabel Maria Amarante Palminha e Aida Veríssimo Venâncio
+Vogais suplentes: [nome]
 
-Ref.ª B - Presidente: Maria Graça Rodrigues Remédio
+Ref.ª B - Presidente: [nome]
 
-Vogais efectivos: Maria Otília Mendes Clemente Gama e Lucinda Conceição Martins Gaspar Correia Lopes
+Vogais efectivos: [nome]
 
-Vogais suplentes: António Pedro Dias Lopes Soares e Ana Maria Sena Brogueira Monterrozo Carneiro
+Vogais suplentes: [nome]
 
-Ref.ª C - Presidente: Álvaro Eduardo Costa Amaral
+Ref.ª C - Presidente: [nome]
 
-Vogais efectivos: Maria Esmeralda Severo Carvalho e Isabel Maria Amarante Palminha
+Vogais efectivos: [nome]
 
-Vogais suplentes: Cristina Maria Silva Lopes Navarro Machado e Margarida Cristina Fonseca Borges Santos
+Vogais suplentes: [nome]
 
-Ref.ª D - Presidente: Manuel António Ramalho Ventura
+Ref.ª D - Presidente: [nome]
 
-Vogais efectivos: Madalena Fernanda Martins Pereira Fortunato Antunes e Margarida Cristina Fonseca Borges Santos
+Vogais efectivos: [nome]
 
-Vogais suplentes: Pedro Jorge Sousa Pinto Figueiredo e Cristina Maria Silva Lopes Navarro Machado
+Vogais suplentes: [nome]
 
-Ref.ª E - Presidente: Pedro Manuel Ramalho Ventura
+Ref.ª E - Presidente: [nome]
 
-Vogais efectivos: António Manuel Martins Bento e Rute Sofia Ovos Belchior
+Vogais efectivos: [nome]
 
-Vogais suplentes: Maria Lurdes Henriques Miranda e Isabel Maria Jesus Baptista Dias
+Vogais suplentes: [nome]
 
-Ref.ª F - Presidente: Jorge Manuel Abreu Lemos
+Ref.ª F - Presidente: [nome]
 
-Vogais efectivos: Rui Manuel Coelho Azevedo e Luís Manuel Martins Raimundo
+Vogais efectivos: [nome]
 
-Vogais suplentes: Rute Sofia Ovos Belchior e Isabel Maria Amarante Palminha
+Vogais suplentes: [nome]
 
-Ref.ª G - Presidente: Álvaro Eduardo Costa Amaral
+Ref.ª G - Presidente: [nome]
 
-Vogais efectivos: Maria Alexandra Bento Pires Videira e Maria Lurdes Nunes Almeida Nunes Gonçalves Fernando
+Vogais efectivos: [nome]
 
-Vogais suplentes: Delfina Maria Gonçalves Tavares Figueira e Maria Fátima Rei Afonso Santos
+Vogais suplentes: [nome]
 
-Ref.ª H - Presidente: Luís Manuel Cabral Lages
+Ref.ª H - Presidente: [nome]
 
-Vogais efectivos: Paulo Alexandre Mendes Videira e Gracinda Mateus Gomes Ribeiro Almeida
+Vogais efectivos: [nome]
 
-Vogais suplentes: Elisa Alexandra Neves Carvalho Santos Gonçalves Silva e Edite Maria Portela Silva.
+Vogais suplentes: [nome].
 
 17 - As actas do júri, onde constam os parâmetros de avaliação e respectiva ponderação, a grelha classificativa e o sistema de valoração final, são facultadas aos candidatos sempre que solicitadas.
 

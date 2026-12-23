@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 945/2004
 
-Deliberação n.º 945/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 28 de Junho de 2004, em complemento da deliberação de 31 de Maio de 2004, publicada no Diário da República, 2.ª série, de 16 de Junho de 2004, foi igualmente delegada no seu presidente, juiz conselheiro Manuel Fernando dos Santos Serra, a competência para a prática dos actos ali mencionados, mas reportados a processos instaurados no domínio do anterior ETAF e LPTA, ratificando todos os actos até agora praticados nas apontadas matérias.
+Deliberação n.º 945/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 28 de Junho de 2004, em complemento da deliberação de 31 de Maio de 2004, publicada no Diário da República, 2.ª série, de 16 de Junho de 2004, foi igualmente delegada no seu presidente, juiz conselheiro [nome], a competência para a prática dos actos ali mencionados, mas reportados a processos instaurados no domínio do anterior ETAF e LPTA, ratificando todos os actos até agora praticados nas apontadas matérias.
 
 30 de Junho de 2004. - O Presidente, Manuel Fernando dos Santos Serra.

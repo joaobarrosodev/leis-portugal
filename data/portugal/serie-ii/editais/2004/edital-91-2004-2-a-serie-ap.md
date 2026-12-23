@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,6 +132,6 @@ Os interessados poderão apresentar sugestões, por escrito, a esta Câmara Muni
 
 Para constar se publica este e outros de igual teor, que vão ser afixados nos lugares do costume.
 
-E eu, Maria Paula Coelho Soares, chefe da Divisão de Gestão Financeira, o subscrevo.
+E eu, [nome], chefe da Divisão de Gestão Financeira, o subscrevo.
 
 8 de Janeiro de 2004. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.

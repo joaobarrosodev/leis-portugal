@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,13 +137,13 @@ As empresas que oferecem serviços de comunicações interpessoais não acessív
 
 No que se refere aos critérios de precisão e de fiabilidade da informação sobre a localização do chamador a disponibilizar ao PASP mais adequado, compete à ANACOM o estabelecimento desses critérios (cf. n.º 4 do artigo 67.º da LCE), os quais devem ser cumpridos pelas empresas mencionadas nos n.os2 e 6 do artigo 67.º da LCE.
 
-Em virtude da publicação da [Lei n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), de 16 de agosto, que revoga a [Lei n.º 5/2004](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061), de 10 de fevereiro, e aprova a LCE vigente, bem como da evolução tecnológica no sector das comunicações eletrónicas e da evolução da arquitetura do PASP, para Next Generation 112 (NG112), a ANACOM verificou a necessidade de se proceder à elaboração do presente regulamento, (i) para prever a entrega das comunicações de emergência ao PASP em Internet Protocol (IP), com utilização do Session Initiation Protocol (SIP), (ii) para melhorar a informação sobre a localização do chamador, (iii) para disponibilizar essa informação ao PASP seguindo as normas técnicas e as melhores práticas sobre esta matéria, tirando o máximo partido das potencialidades do SIP e (iv) para estabelecer os critérios de precisão e de fiabilidade dessa informação.
+Em virtude da publicação da [Lei n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), de 16 de agosto, que revoga a [Lei n.º 5/2004](https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061), de 10 de fevereiro, e aprova a LCE vigente, bem como da evolução tecnológica no sector das comunicações eletrónicas e da evolução da arquitetura do PASP, para Next Generation 112 (NG112), a ANACOM verificou a necessidade de se proceder à elaboração do presente regulamento, (i) para prever a entrega das comunicações de emergência ao PASP em Internet Protocol (IP), com utilização do [nome] (SIP), (ii) para melhorar a informação sobre a localização do chamador, (iii) para disponibilizar essa informação ao PASP seguindo as normas técnicas e as melhores práticas sobre esta matéria, tirando o máximo partido das potencialidades do SIP e (iv) para estabelecer os critérios de precisão e de fiabilidade dessa informação.
 
 A informação sobre a localização do chamador corresponde, aos "dados tratados numa rede pública móvel provenientes da infraestrutura da rede ou do dispositivo móvel, que indicam a posição geográfica do equipamento terminal móvel de um utilizador final e, numa rede pública fixa, os dados sobre o endereço físico do ponto de terminação de rede (PTR)" (cf. alínea n) do n.º 1 do artigo 3.º da LCE). O PTR, de acordo com a alínea hh) do n.º 1 do artigo 3.º da LCE é "o ponto físico em que é fornecido ao utilizador final o acesso a uma rede pública de comunicações eletrónicas e que, no caso das redes que envolvem comutação ou encaminhamento, é identificado através de um endereço de rede específico, que pode estar associado ao número ou nome de um utilizador final".
 
 Neste sentido, na rede pública fixa, o regulamento estabelece os dados referentes ao endereço físico, isto é, a morada, do PTR onde é fornecido o acesso à rede identificado pelo número do utilizador final, ou seja, onde o serviço é oferecido a esse utilizador. O regulamento prevê, ainda, um conjunto de dados complementares ao endereço físico do PTR (por exemplo, o número do quarto, da sala, do andar e o nome do edifício) que permitem uma localização mais precisa do chamador (por exemplo, no caso de extensões telefónicas que têm associado um número do PNN).
 
-Na rede pública móvel, tendo em conta que a maioria das antenas não são omnidirecionais, a evolução tecnológica e uma vez que os dados provenientes da infraestrutura da rede são fundamentais para o PASP, o regulamento estabelece que a célula, onde a comunicação de emergência é originada, deve ser representada na forma geométrica do tipo sector ou, caso as empresas disponham da capacidade necessária, nomeadamente através do Timing Advance (TA), na forma geométrica do tipo arcband.
+Na rede pública móvel, tendo em conta que a maioria das antenas não são omnidirecionais, a evolução tecnológica e uma vez que os dados provenientes da infraestrutura da rede são fundamentais para o PASP, o regulamento estabelece que a célula, onde a comunicação de emergência é originada, deve ser representada na forma geométrica do tipo sector ou, caso as empresas disponham da capacidade necessária, nomeadamente através do [nome] (TA), na forma geométrica do tipo arcband.
 
 Os dados provenientes do dispositivo móvel podem, quando tecnicamente viável, ser disponibilizados através do Advanced Mobile Location (AML) e/ou na sinalização da comunicação de emergência. No caso do AML, o regulamento estabelece que as empresas devem assegurar que o número, para onde a mensagem curta (SMS), com os respetivos dados, é enviada, está devidamente configurado nas suas redes. No que concerne à disponibilização dos dados na sinalização, pode ser necessário efetuar configurações nos dispositivos móveis, pelo que o regulamento estabelece que as empresas devem efetuar essa verificação e, em caso de necessidade, efetuar a necessária articulação com os respetivos fabricantes.
 
@@ -479,7 +481,7 @@ As infrações ao disposto no presente regulamento são puníveis nos termos da 
 
 As comunicações de emergência apresentam especificidades, no que diz respeito à configuração das mensagens de sinalização e características que não se encontram nas outras formas de comunicação, como, por exemplo, a informação sobre a localização do chamador e a identificação da linha chamadora, que devem ser mantidas durante o encaminhamento dessa comunicação.
 
-Para esse efeito, o presente anexo especifica os aspetos relativos às comunicações de emergência no que se refere à informação que deve ser transportada no Session Initiation Protocol (SIP), sem prejuízo do que consta nas normas técnicas e recomendação aplicáveis, nomeadamente ETSI TS 103 479 e ETSI ES 203 283, bem como à informação sobre a localização do chamador que deve ser transportada em SIP e codificada utilizando o Presence Information Data Format - Location Object.
+Para esse efeito, o presente anexo especifica os aspetos relativos às comunicações de emergência no que se refere à informação que deve ser transportada no [nome] (SIP), sem prejuízo do que consta nas normas técnicas e recomendação aplicáveis, nomeadamente ETSI TS 103 479 e ETSI ES 203 283, bem como à informação sobre a localização do chamador que deve ser transportada em SIP e codificada utilizando o Presence Information Data Format - Location Object.
 
 1 - Siglas e acrónimos
 
@@ -505,7 +507,7 @@ j) PTR - Ponto de Terminação de Rede;
 
 k) RFC - Request for Comments;
 
-l) SIP - Session Initiation Protocol;
+l) SIP - [nome];
 
 m) TS - Technical Specification;
 
@@ -513,7 +515,7 @@ n) URI - Uniform Resource Identifier;
 
 o) URN - Uniform Resource Name;
 
-p) XML - Extensible Markup Language;
+p) XML - [nome];
 
 q) VoWiFi - Voice over WiFi.
 
@@ -581,7 +583,7 @@ Nos casos em que a rede onde a comunicação de emergência foi originada não a
 
 2.4 - IMEI
 
-O IMEI do dispositivo móvel deve ser transportado no parâmetro instance-id na forma de IMEI URN (RFC 7254) do ‘SIP header’ "Contact" o qual deve ser inserido no ‘SIP request’ "INVITE". O formato do instance-id deve tomar a forma de “urn:gsma:imei:”, onde o imeival corresponde ao IMEI do dispositivo móvel.
+O IMEI do dispositivo móvel deve ser transportado no parâmetro instance-id na forma de [nome] (RFC 7254) do ‘SIP header’ "Contact" o qual deve ser inserido no ‘SIP request’ "INVITE". O formato do instance-id deve tomar a forma de “urn:gsma:imei:”, onde o imeival corresponde ao IMEI do dispositivo móvel.
 
 O IMEI do dispositivo móvel a partir do qual é efetuada a comunicação de emergência pode ser:
 
@@ -663,9 +665,9 @@ Sem prejuízo destes dados, podem ser disponibilizados ao PASP mais adequado, da
 
 3.3 - Infraestrutura da rede pública móvel
 
-A informação sobre a localização do chamador quando corresponde aos dados provenientes da infraestrutura da rede pública móvel, ou seja, à célula onde a comunicação de emergência é originada, esses dados devem ser representados no PIDF-LO como do tipo "Geodetic" através da forma geométrica (Geodetic Shape Representation) "arcband" (RFC 5491).
+A informação sobre a localização do chamador quando corresponde aos dados provenientes da infraestrutura da rede pública móvel, ou seja, à célula onde a comunicação de emergência é originada, esses dados devem ser representados no PIDF-LO como do tipo "Geodetic" através da forma geométrica ([nome]) "arcband" (RFC 5491).
 
-Os dados provenientes da infraestrutura da rede pública móvel devem ser representados de acordo com o previsto no ponto 3.3.1, exceto quando as empresas dispõem de capacidade para determinar a área dentro da respetiva célula onde o equipamento terminal está localizado, nomeadamente através do Timing Advance, devendo nesses casos ser representados de acordo com o previsto no ponto 3.3.2.
+Os dados provenientes da infraestrutura da rede pública móvel devem ser representados de acordo com o previsto no ponto 3.3.1, exceto quando as empresas dispõem de capacidade para determinar a área dentro da respetiva célula onde o equipamento terminal está localizado, nomeadamente através do [nome], devendo nesses casos ser representados de acordo com o previsto no ponto 3.3.2.
 
 3.3.1 - Sector
 
@@ -688,7 +690,7 @@ iv) r(i) - 0 metros;
 
 v) c - localização da célula.
 
-Os dados relativos ao "sector" e a estrutura do XML que contém esses dados, devem ser determinados e codificados de acordo com a forma geométrica (Geodetic Shape Representation) "arcband", ou seja, de acordo com o RFC 5491 e o "GML 3.1.1 PIDF-LO Shape Application Schema for use by the Internet Engineering Task Force (IETF)".
+Os dados relativos ao "sector" e a estrutura do XML que contém esses dados, devem ser determinados e codificados de acordo com a forma geométrica ([nome]) "arcband", ou seja, de acordo com o RFC 5491 e o "GML 3.1.1 PIDF-LO Shape Application Schema for use by the Internet Engineering Task Force (IETF)".
 
 3.3.2 - Arcband
 
@@ -721,7 +723,7 @@ Por se tratar de informação relativa à última célula, deve ser incluída in
 
 3.5 - Coordenadas geográficas
 
-Quando a informação sobre a localização do chamador corresponde a coordenadas geográficas, os respetivos dados devem ser representados no PIDF-LO como do tipo "Geodetic" através da forma geométrica (Geodetic Shape Representation) "point" (RFC 5491).
+Quando a informação sobre a localização do chamador corresponde a coordenadas geográficas, os respetivos dados devem ser representados no PIDF-LO como do tipo "Geodetic" através da forma geométrica ([nome]) "point" (RFC 5491).
 
 Os dados relativos às coordenadas geográficas e a estrutura do XML que contém esses dados devem ser determinados e codificados de acordo com o RFC 5491 e o "GML 3.1.1 PIDF-LO Shape Application Schema for use by the Internet Engineering Task Force (IETF)".
 
@@ -731,7 +733,7 @@ Este anexo especifica a informação complementar sobre a localização do chama
 
 1 - Siglas e acrónimos
 
-a) SIP - Session Initiation Protocol;
+a) SIP - [nome];
 
 b) WGS84 - World Geodetic System 1984.
 

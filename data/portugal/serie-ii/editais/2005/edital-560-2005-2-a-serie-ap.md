@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ d) O cartão co-branded poderá ser adquirido na Câmara Municipal ou nos locais
 
 2 - O Cartão Jovem Municipal concederá descontos nas infra-estruturas e nos equipamentos desta Câmara, a seguir discriminados:
 
-a) Complexo desportivo Paulo Pinto e centro de formação desportiva - 10%;
+a) Complexo desportivo [nome] e centro de formação desportiva - 10%;
 
 b) Pavilhão gimnodesportivo das Travessas - 10%;
 

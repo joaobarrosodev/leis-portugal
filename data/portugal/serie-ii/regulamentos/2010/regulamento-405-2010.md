@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -388,6 +390,6 @@ O Gabinete de Apoio a Projectos, a funcionar de segunda a sexta-feira, entre as 
 
 Os casos omissos neste regulamento são resolvidos pelo Presidente do Instituto Superior de Engenharia do Porto, tendo em atenção os princípios e as normas constantes na legislação nacional ou comunitária aplicável, nomeadamente as normas constantes da [Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de Agosto bem como do Regulamento de Formação Avançada da FCT.
 
-26 de Abril de 2010. - João Manuel Simões da Rocha, Presidente.
+26 de Abril de 2010. - [nome], Presidente.
 
 203207384

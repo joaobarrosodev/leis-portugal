@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 223/2023
 
-Para os devidos efeitos, retifica-se o [Aviso n.º 3698/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3698-2023-207600804), publicado no Diário da República, 2.ª série, n.º 35, de 17 de fevereiro de 2023, deste Município, pelo que onde se lê «foi exonerada do cargo de secretária do Gabinete de Apoio à Presidência a licenciada Sandra Cristina Tavares Peixoto de Carvalho, com efeitos a 31 de janeiro de 2023.» deve ler-se «foi exonerada do cargo de secretária do Gabinete de Apoio à Vereação a licenciada Sandra Cristina Tavares Peixoto de Carvalho, com efeitos a 31 de janeiro de 2023.»
+Para os devidos efeitos, retifica-se o [Aviso n.º 3698/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3698-2023-207600804), publicado no Diário da República, 2.ª série, n.º 35, de 17 de fevereiro de 2023, deste Município, pelo que onde se lê «foi exonerada do cargo de secretária do Gabinete de Apoio à Presidência a licenciada [nome], com efeitos a 31 de janeiro de 2023.» deve ler-se «foi exonerada do cargo de secretária do Gabinete de Apoio à Vereação a licenciada [nome], com efeitos a 31 de janeiro de 2023.»
 
 06/03/2023. - O Presidente da Câmara, Rui Jorge Cordeiro Gonçalves dos Santos.
 

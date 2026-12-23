@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,9 +138,9 @@ validation:
 
 O Conselho Diretivo da Agência para a Integração Migrações e Asilo, I. P. (AIMA, I. P.) nomeado pela [Resolução do Conselho de Ministros n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2024-875899344), de 26 de julho de 2024, publicada no Diário da República, 1.ª série, n.º 153, de 8 de agosto de 2024, tendo presente a orgânica, a missão e as atribuições da AIMA, I. P., aprovadas pelo [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à [Portaria n.º 324-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/324-a-2023-223473624), de 27 de outubro e na sequência da [Deliberação n.º 242/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/242-2024-853384732), de 4 de dezembro de 2023, publicada no Diário da República, 2.ª série, n.º 38, de 22 de fevereiro de 2024, com as alterações introduzidas pela [Deliberação n.º 1624/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1624-2024-900673826), de 13 de setembro publicada no Diário da República, 2.ª série, n.º 246, de 19 de dezembro de 2024, pela [Deliberação n.º 299/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/299-2025-909473893), de 4 de março, publicada no Diário da República, 2.ª série, n.º 44 de 4 de março de 2025, [Deliberação n.º 405/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/405-2025-911361641), de 19 de março, publicada no Diário da República, 2.ª série, n.º 55, de 19 de março de 2025, pela [Deliberação n.º 549/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/549-2025-915072138), de 15 de abril, publicada no Diário da República, 2.ª série, n.º 74 de 15 de abril de 2025, que aprovaram a sua estrutura orgânica, adiante designada por Estrutura Orgânica, bem como a distribuição de responsabilidades e a delegação de competências nos respetivos membros.
 
-Assim, delibera o Conselho Diretivo da AIMA, I. P., em reunião de 29 de maio 2025, proceder à distribuição das responsabilidades respeitantes à matéria da áreas de proteção internacional e aos procedimentos de entrada, permanência, saída e afastamento de cidadãos estrangeiros em território nacional, que se encontram adstritos respetivamente ao CNAR, Departamento Jurídico (DJUR), Departamento de Acesso Omnicanal (OMNI) e Departamento de Procedimentos Administrativos e Qualidade (DPAQ), e à delegação de competências nos vogais Mário Luís Magalhães Pedro e César Nuno da Costa Teixeira, nos termos dos números seguintese ao abrigo do disposto nos artigos 44.º a 47.º, do Código do Procedimento Administrativo, conjugado com o artigo 21.º, n.º 1, alínea a), da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e com o n.º 3 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, sem prejuízo da faculdade de avocação:
+Assim, delibera o Conselho Diretivo da AIMA, I. P., em reunião de 29 de maio 2025, proceder à distribuição das responsabilidades respeitantes à matéria da áreas de proteção internacional e aos procedimentos de entrada, permanência, saída e afastamento de cidadãos estrangeiros em território nacional, que se encontram adstritos respetivamente ao CNAR, Departamento Jurídico (DJUR), Departamento de Acesso Omnicanal (OMNI) e Departamento de Procedimentos Administrativos e Qualidade (DPAQ), e à delegação de competências nos vogais [nome], nos termos dos números seguintese ao abrigo do disposto nos artigos 44.º a 47.º, do Código do Procedimento Administrativo, conjugado com o artigo 21.º, n.º 1, alínea a), da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e com o n.º 3 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, sem prejuízo da faculdade de avocação:
 
-1 - Atribuir ao Vogal do Conselho Diretivo, Mário Luís Magalhães Pedro, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos relativos às seguintes matérias:
+1 - Atribuir ao Vogal do Conselho Diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos relativos às seguintes matérias:
 
 a) Apresentar proposta de decisão de concessão de proteção subsidiária, prevista no artigo 7.º da [Lei n.º 27/2008](https://diariodarepublica.pt/dr/detalhe/lei/27-2008-456263), de 30 de junho, republicada pelas Leis n.º 26/2014 de 5 de maio, n.º 18/22 de 25 de agosto, [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448) de 2 de julho, Leis n.º 41/2023 de 10 de agosto e n.º 53/2023 de 31 de agosto.
 
@@ -186,9 +188,9 @@ e) Decidir sobre a concessão ou a recusa da proteção internacional, nos termo
 
 f) Todos os atos individualmente praticados no âmbito da [Lei n.º 27/2008](https://diariodarepublica.pt/dr/detalhe/lei/27-2008-456263), de 30 de junho, republicada pelas Leis n.º 26/2014 de 5 de maio, n.º 18/22 de 25 de agosto, [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de julho, Leis n.os41/2023, de 10 de agosto, e 53/2023, de 31 de agosto, pelos membros do Conselho Diretivo, desde o dia da sua nomeação, quer no âmbito das competências próprias do Conselho Diretivo, quer no âmbito das competências ora subdelegadas, que não possam ter eficácia retroativa, consideram-se ratificados ao abrigo do disposto no n.º 3 do artigo 164.º do CPA.
 
-3 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, Mário Pedro, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
+3 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
 
-4 - Atribuir ao Vogal do Conselho Diretivo, César Nuno da Costa Teixeira, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão em matéria de procedimentos de entrada, permanência, saída e afastamento de cidadãos estrangeiros em território nacional:
+4 - Atribuir ao Vogal do Conselho Diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão em matéria de procedimentos de entrada, permanência, saída e afastamento de cidadãos estrangeiros em território nacional:
 
 a) Prorrogar a permanência em TN no âmbito da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na atual redação;
 
@@ -210,7 +212,7 @@ b) Cancelar autorizações de residência, nos termos dos n.os1 e 2 do artigo 85
 
 c) Cancelar autorizações de residência emitidas aos residentes de longa duração, ao abrigo do n.º 8 do artigo 131.º da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho.
 
-6 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, César Teixeira, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
+6 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
 
 A presente Deliberação produz efeitos a partir da data da sua assinatura, considerando-se ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos individualmente praticados desde o início de funções como Vogais, pelos membros do Conselho Diretivo, quer no âmbito das competências próprias do Conselho Diretivo quer no âmbito das competências ora delegadas.
 

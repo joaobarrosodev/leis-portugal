@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Nos termos do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Le
 
 Despacho de 17.02.2023:
 
-Cecília Cristina de Sousa Vieira, assistente técnica do mapa de pessoal da Câmara Municipal de Vila Nova de Gaia - para o mapa de pessoal da Conservatória dos Registos Civil, Predial e Comercial de Penafiel, com efeitos a 01.03.2023;
+[nome], assistente técnica do mapa de pessoal da Câmara Municipal de Vila Nova de Gaia - para o mapa de pessoal da Conservatória dos Registos Civil, Predial e Comercial de Penafiel, com efeitos a 01.03.2023;
 
-Cláudia Isabel Silva Veríssimo Carvalheira, assistente técnica do mapa de pessoal da Autoridade Nacional de Proteção Civil - para o mapa de pessoal da Conservatória dos Registos Civil, Predial e Comercial de Vendas Novas, com efeitos a 01.03.2023;
+[nome], assistente técnica do mapa de pessoal da Autoridade Nacional de Proteção Civil - para o mapa de pessoal da Conservatória dos Registos Civil, Predial e Comercial de Vendas Novas, com efeitos a 01.03.2023;
 
-Pedro Miguel Silva Garrido, assistente técnico do mapa de pessoal do Instituto de Mobilidade e Transportes, I. P. - para o mapa de pessoal da Conservatória do Registo Civil de Castelo Branco, com efeitos a 01.03.2023;
+[nome], assistente técnico do mapa de pessoal do Instituto de Mobilidade e Transportes, I. P. - para o mapa de pessoal da Conservatória do Registo Civil de Castelo Branco, com efeitos a 01.03.2023;
 
 Despacho de 13.02.2023:
 
-Filipe Santa-Bárbara Bettencourt Seabra, assistente técnico do mapa de pessoal da Conservatória dos Registos Civil e Predial de Alenquer - para os serviços centrais do IRN, I. P./Departamento de Identificação Civil (delegação do Porto), com efeitos a 01.03.2023.
+[nome], assistente técnico do mapa de pessoal da Conservatória dos Registos Civil e Predial de Alenquer - para os serviços centrais do IRN, I. P./Departamento de Identificação Civil (delegação do Porto), com efeitos a 01.03.2023.
 
 Despacho de 22.03.2023:
 
-Natércia Catarina Oliveira Simões, assistente técnica do mapa de pessoal da Câmara Municipal de S. João da Madeira - para o mapa de pessoal da Conservatória do Registo Civil de Santa Maria da Feira, com efeitos a 01.04.2023;
+[nome], assistente técnica do mapa de pessoal da Câmara Municipal de S. João da Madeira - para o mapa de pessoal da Conservatória do Registo Civil de Santa Maria da Feira, com efeitos a 01.04.2023;
 
 (Não carece de visto do Tribunal de Contas)
 

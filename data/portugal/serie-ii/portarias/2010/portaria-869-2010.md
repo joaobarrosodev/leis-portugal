@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,20 +98,20 @@ Quadro de Oficiais TINF
 
 Tenente-coronel:
 
-MAJ TINF ADCN 057589-F João Carlos Ferreira Lemos Marchão PJM
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF ADCN 057586-A Rui José da Silva Grilo IESM
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF ADCN 057591-H José Francisco Braga Machado EMGFA
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF Q 064543-F Luís Miguel Sardinha Caracas Bravo Cordeiro BALUM
+MAJ TINF Q [número] [nome]
 
-Os primeiros três oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 045165-H António Manuel Bento Carvalho, verificada em 31 de Maio de 2010.
+Os primeiros três oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número] [nome], verificada em 31 de Maio de 2010.
 
 Contam a antiguidade e os efeitos administrativos desde 31 de Maio de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203969077

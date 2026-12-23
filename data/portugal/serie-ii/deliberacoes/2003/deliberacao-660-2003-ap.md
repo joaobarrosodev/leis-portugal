@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 660/2003 - AP. - Por deliberação de 30 de Abril de 2003 do conselho de administração do Hospital de D. Estefânia:
 
-Nuno Filipe Fonseca Machado, técnico de 2.ª classe de farmácia do quadro de pessoal do Hospital de Miguel Bombarda - considerada nula a nomeação publicada no apêndice n.º 134 ao Diário da República, 2.ª série, n.º 245, de 23 de Outubro de 2002, por falta da respectiva tomada de posse no prazo previsto por lei, designadamente artigo 11.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], técnico de 2.ª classe de farmácia do quadro de pessoal do Hospital de Miguel Bombarda - considerada nula a nomeação publicada no apêndice n.º 134 ao Diário da República, 2.ª série, n.º 245, de 23 de Outubro de 2002, por falta da respectiva tomada de posse no prazo previsto por lei, designadamente artigo 11.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 20 de Maio de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

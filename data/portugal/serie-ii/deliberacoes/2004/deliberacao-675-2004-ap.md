@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 675/2004 - AP. - Por deliberação do conselho de administração da Administração de 4 de Março de 2004:
 
-Carlos Jorge Pereira Figueiredo - nomeado definitivamente, após concurso interno de acesso limitado, fisioterapeuta principal do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado definitivamente, após concurso interno de acesso limitado, fisioterapeuta principal do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 8 de Março de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

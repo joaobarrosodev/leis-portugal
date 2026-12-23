@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 708/2002 (2.ª série)
 
-Edital n.º 708/2002 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º 7.º 10.º 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 708/2002 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º 7.º 10.º 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Autorizado por seu despacho de 26 de Março de 2002, encontra-se aberto, pelo prazo de 30 dias a contar da publicação no Diário da República, concurso documental para a admissão de cinco assistentes do 1.º triénio para o Departamento de Supervisão da Prática Pedagógica, Educadores de Infância e Professores do 1.º Ciclo.
 
@@ -202,13 +204,13 @@ g) Trabalhos de investigação, técnicos ou didácticos, realizados e publicado
 
 12 - O júri do concurso é assim constituído:
 
-Presidente - Maria Isabel Alves Baptista, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Presidente - [nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Maria Angelina Sanches, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Bragança.
+[nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
-Maria Justina Vieira, professora-adjunta da Escola Superior de Educação do Instituto Politécnico do Porto.
+[nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico do Porto.
 
 13 - O júri afixará em local público da Escola Superior de Educação do Instituto Politécnico de Bragança a acta contendo a operacionalização prática dos critérios referidos nos n.os 8, 9 e 11 até 15 dias antes do encerramento do concurso.
 

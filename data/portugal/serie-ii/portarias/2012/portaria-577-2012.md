@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais ENGEL
 
 Tenente-coronel:
 
-MAJ ENGEL ADCN 086036 A Paulo Jorge Macedo Fernandes da Conceição Gonçalves DGAIED
+MAJ ENGEL ADCN [número] A [nome]
 
-MAJ ENGEL Q 088112 A Sérgio Manuel Silvestre da Cruz DEP
+MAJ ENGEL Q [número] A [nome]
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o último preenche a vaga em aberto pela passagem à reserva do TCOR ENGEL 077209-H Carlos Manuel Rodrigues da Silva, verificada em 30 de setembro de 2011.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o último preenche a vaga em aberto pela passagem à reserva do TCOR ENGEL [número] [nome], verificada em 30 de setembro de 2011.
 
-Ficam colocados à esquerda do TCOR ENGEL 082174 J Paulo Alexandre Leandro dos Santos.
+Ficam colocados à esquerda do TCOR ENGEL [número] J [nome].
 
 Contam a antiguidade desde 1 de outubro de 2012.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206437008

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1284408:por
 title: Deliberação n.º 1341/2009
 short_title: null
-summary: Designa a licenciada Ana Paula Alves Amado Cordeiro presidente do conselho clínico do Agrupamento de Centros de Saúde
-  Baixo Mondego II
+summary: Designa a licenciada [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Baixo Mondego II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +95,7 @@ validation:
 
 Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Baixo Mondego II a Licenciada Ana Paula Alves Amado Cordeiro, Assistente Graduada Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Baixo Mondego II a Licenciada [nome], Assistente Graduada Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
@@ -102,44 +103,6 @@ Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://dia
 
 Sinopse curricular
 
-Ana Paula Alves Amado Cordeiro
-
-Nasceu em Leiria, a 23 de Agosto de 1958.
-
-Filha de Alzira do Rosário Alves e de António Amado Cordeiro.
-
-Casada e mãe de 2 filhos.
-
-Reside na Rua da Boavista, s/n - 3040-761 Cernache
-
-Licenciou-se em Medicina, na Faculdade de Medicina da Universidade de Coimbra em 16/10/1982.
-
-Adquiriu o Grau de Generalista da Carreira Médica de Clínica Geral em 1995 e tem actualmente o grau de Assistente Graduada da Carreira de Clínica Geral / Medicina Familiar.
-
-Iniciou a Carreira de Clínica Geral em 01/01/1986 no Centro de Saúde de Valpaços (ARS Vila Real).
-
-Em 30/10/1987 tomou posse como médica de Clínica Geral, no Centro de Saúde de Pampilhosa da Serra (ARS de Coimbra) onde exerceu funções como Médica de Família até Novembro de 1991.
-
-Em consequência da movimentação interna de Clínicos Gerais na ARS de Coimbra, foi colocada a seu pedido no Centro de Saúde de Tábua, em Novembro de 1991, onde permaneceu até Fevereiro de 2007.
-
-Desde Fevereiro de 2007 é Médica de Família no Centro de Saúde de Soure - Extensão de Saúde de Degracias.
-
-Para além das funções como Médica de Família ao longo de 23 anos de carreira, participou como Coordenadora em vários Programas de Saúde na área de Clínica Geral / Medicina Familiar.
-
-Foi representante do C. S. de Tábua na Comissão de Protecção de Crianças e Jovens do Concelho de Tábua, de Novembro de 1992 até Fevereiro de 2007.
-
-Em 30 de Maio de 2000 foi nomeada Presidente da Direcção do Centro de Saúde de Tábua, funções que exerceu até Fevereiro de 2007, altura em que foi colocada por concurso no C. S. de Soure.
-
-Sempre procurou melhorar a sua formação pós-graduada e não descurar a actualização de conhecimentos em formação contínua. Assim participou em vários cursos pós-graduação e acções de formação na área da Medicina Geral e Familiar que se escusa de mencionar.
-
-Considera relevantes as seguintes formações:
-
-"Intervenção Sistémica" da Sociedade Portuguesa de Terapia Familiar (160 horas) - 1992 /1993; 1994/1995; 1995/1996
-
-"Gestão de Serviços de Saúde" promovido pelo Centro de Oncologia de Coimbra (76H) - 1997
-
-"Liderança e Comunicação" promovido pelo Sindicato dos Médicos da Região Centro (30H) - 1997
-
-"Gestão de Conflitos" promovido pela SRS Coimbra (18H) - 2006
+[…]
 
 201757769

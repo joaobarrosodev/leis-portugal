@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1333/2003 - AP. - Por deliberação do conselho de administração de 18 de Julho de 2003:
 
-Dr. António Alberto Sancho Trabulo, assistente graduado de neurocirurgia, escalão 6, índice 185, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, trinta e cinco horas semanais - nomeado, precedendo concurso, chefe de serviço de neurocirurgia, escalão 3, índice 195, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 18 de Julho de 2003, mantendo o mesmo regime, ficando exonerado do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+Dr. [nome], assistente graduado de neurocirurgia, escalão 6, índice 185, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, trinta e cinco horas semanais - nomeado, precedendo concurso, chefe de serviço de neurocirurgia, escalão 3, índice 195, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 18 de Julho de 2003, mantendo o mesmo regime, ficando exonerado do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 9 de Setembro de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, (Assinatura ilegível.)

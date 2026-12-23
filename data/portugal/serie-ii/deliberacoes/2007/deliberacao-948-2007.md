@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 948/2007
 
-Por deliberação de 13 de Fevereiro de 2007 do conselho de administração da Administração Regional de Saúde do Norte, foi Sandra Cristina da Silva Moreira e Ferreira, técnica superior de 1.ª classe, nomeada, em regime de substituição, coordenadora do Gabinete Jurídico, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Por deliberação de 13 de Fevereiro de 2007 do conselho de administração da Administração Regional de Saúde do Norte, foi [nome], técnica superior de 1.ª classe, nomeada, em regime de substituição, coordenadora do Gabinete Jurídico, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 A nomeação em causa produz efeitos a partir de 2 de Fevereiro de 2007.
 

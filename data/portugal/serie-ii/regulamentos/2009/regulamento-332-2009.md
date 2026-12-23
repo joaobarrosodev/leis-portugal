@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ h) Quando o dia da feira coincidir com um domingo ou feriado nacional, a feira s
 
 1 - O período de funcionamento das Feiras de Santa Marinha do Zêzere e Ancede é das 7 às 13 horas.
 
-2 - O período de funcionamento das Feiras de Campelo e Gestaçô é das 7 às 15 horas.
+2 - O período de funcionamento das Feiras de [nome] é das 7 às 15 horas.
 
 ###### Artigo 5.º — Organização do recinto
 
@@ -218,7 +220,7 @@ h) Quando o dia da feira coincidir com um domingo ou feriado nacional, a feira s
 
 3 - As cargas deverão efectuar-se entre as 13 e as 15 horas, nas Feiras de Santa Marinha do Zêzere e Ancede.
 
-4 - As cargas deverão efectuar-se entre as 15 e as 16 horas, nas Feiras de Campelo e Gestaçô.
+4 - As cargas deverão efectuar-se entre as 15 e as 16 horas, nas Feiras de [nome].
 
 ###### Artigo 7.º — Estacionamento e circulação de viaturas
 

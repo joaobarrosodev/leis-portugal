@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,27 +101,27 @@ Ao abrigo do disposto no artigo 5.º da [Lei n.º 74/98](https://diariodarepubli
 
 Na alínea f), onde se lê:
 
-«f) José Joaquim Monteiro Júnior, a tempo parcial, ACES Lisboa Ocidental e Oeiras, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
+«f) [nome], a tempo parcial, ACES Lisboa Ocidental e Oeiras, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
 
 deve ler-se:
 
-«f) José Joaquim Monteiro Júnior, a tempo parcial, ACES Lisboa Ocidental e Oeiras, de 1 de agosto de 2020 a 31 de dezembro de 2022;»
+«f) [nome], a tempo parcial, ACES Lisboa Ocidental e Oeiras, de 1 de agosto de 2020 a 31 de dezembro de 2022;»
 
 Na alínea g), onde se lê:
 
-«g) Maria Teresa Aguiar Pereira Pestana, a tempo parcial, ACES Médio Tejo, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
+«g) [nome], a tempo parcial, ACES Médio Tejo, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
 
 deve ler-se:
 
-«g) Maria Teresa Aguiar Pereira Pestana, a tempo parcial, ACES Sintra, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
+«g) [nome], a tempo parcial, ACES Sintra, de 1 de agosto de 2021 a 31 de dezembro de 2022;»
 
 Na alínea h), onde se lê:
 
-«h) António Manuel Gomes Branco, a tempo parcial, ACES Sintra, de 1 de agosto de 2021 a 6 de dezembro de 2022.»
+«h) [nome], a tempo parcial, ACES Sintra, de 1 de agosto de 2021 a 6 de dezembro de 2022.»
 
 deve ler-se:
 
-«h) António Manuel Gomes Branco, a tempo parcial, ACES Médio Tejo, de 1 de agosto de 2020 a 6 de dezembro de 2022.»
+«h) [nome], a tempo parcial, ACES Médio Tejo, de 1 de agosto de 2020 a 6 de dezembro de 2022.»
 
 15 de março de 2022. - O Secretário de Estado Adjunto e da Saúde, António Lacerda Sales.
 

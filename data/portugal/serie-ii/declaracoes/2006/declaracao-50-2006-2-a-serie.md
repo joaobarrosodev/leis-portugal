@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Trata-se de uma alteração sujeita a regime simplificado, enquadrável na alín
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se em anexo a esta declaração a deliberação da Assembleia Municipal de Mourão de 6 de Dezembro de 2005, que aprovou a referida alteração, bem como o artigo 28.º do Regulamento alterado.
 
-Esta alteração foi registada em 3 de Março de 2006 com o n.º 04.07.08.00/OF-06-PD/A.
+Esta alteração foi registada em 3 de Março de 2006 com o n.º 04.07.08.00/[número]/A.
 
 14 de Março de 2006. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.
 
 Certidão
 
-Eu, Dimas Joaquim Canhão Ferro, primeiro-secretário da Assembleia Municipal de Mourão, certifico que, compulsado o livro de actas, em uso nesta Assembleia Municipal, verifiquei existir, devidamente aprovada, uma deliberação relativa à sessão extraordinária do dia 6 de Dezembro de 2005, que é do teor seguinte na parte que interessa:
+Eu, [nome], primeiro-secretário da Assembleia Municipal de Mourão, certifico que, compulsado o livro de actas, em uso nesta Assembleia Municipal, verifiquei existir, devidamente aprovada, uma deliberação relativa à sessão extraordinária do dia 6 de Dezembro de 2005, que é do teor seguinte na parte que interessa:
 
 "Sessão extraordinária da Assembleia Municipal de Mourão
 

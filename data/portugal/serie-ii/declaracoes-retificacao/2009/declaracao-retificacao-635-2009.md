@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 635/2009
 
-Rectificação do [Despacho (extracto) n.º 4661/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4661-2009-2662428), publicado no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009 relativo à docente da Escola Superior Agrária de Coimbra deste Instituto Politécnico Sandra Cristina de Oliveira Pinto Gamboa - onde se lê «ficando, mensalmente, a ser remunerada pelo valor do escalão 1, índice 295» deve ler-se «ficando, mensalmente, a ser remunerada pelo valor do escalão 4, índice 337».
+Rectificação do [Despacho (extracto) n.º 4661/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4661-2009-2662428), publicado no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009 relativo à docente da Escola Superior Agrária de Coimbra deste Instituto Politécnico [nome] - onde se lê «ficando, mensalmente, a ser remunerada pelo valor do escalão 1, índice 295» deve ler-se «ficando, mensalmente, a ser remunerada pelo valor do escalão 4, índice 337».
 
 20 de Fevereiro de 2009. - O Presidente, José Manuel Torres Farinha.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540359:por
 title: Deliberação n.º 645/2011
 short_title: null
-summary: Nomeação em regime de substituição, directora de unidade de Obras e Imobiliário, da licenciada Rosa Margarida Teixeira
-  Maia de Almeida
+summary: Nomeação em regime de substituição, directora de unidade de Obras e Imobiliário, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,25 +100,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que a licenciada Rosa Margarida Teixeira Maia de Almeida, técnica superior do mapa de pessoal do Hospital Curry Cabral, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora de Unidade de Obras e Imobiliário,
+Considerando que a licenciada [nome], técnica superior do mapa de pessoal do Hospital Curry Cabral, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora de Unidade de Obras e Imobiliário,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Rosa Margarida Teixeira Maia de Almeida, Directora de Unidade de Obras e Imobiliário, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear a licenciada [nome], Directora de Unidade de Obras e Imobiliário, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-Rosa Margarida Teixeira Maia de Almeida.
-
-Licenciatura em Engenharia Civil, na área de Estruturas e Construção, pelo Instituto Superior de Estudos Politécnicos.
-
-Bacharelato em Engenharia Civil pelo Instituto de Engenharia de Lisboa.
-
-Funções e cargos desempenhados:
-
-Directora da Unidade de Obras e Imobiliário da Casa Pia de Lisboa. Responsável pelo serviço de Instalações e Equipamentos do Hospital Curry Cabral, tendo integrado o grupo coordenador referente ao Plano e Medidas de Contingência do "Bug 2000". Desempenho de funções técnicas no grupo que integrou a Comissão Instaladora do Hospital Fernando Fonseca. Desempenho de funções técnicas no Serviço de Instalações e Equipamentos do Hospital de Santa Maria. Desempenho de funções técnicas no Departamento de Estudos e Projectos do Instituto da Juventude. Desempenho de funções técnicas no Fundo de Apoio aos Organismos Juvenis. Desempenho de funções técnicas na Direcção-Geral da Juventude Desempenho de funções técnicas no Gabinete do Ministro-adjunto e da Juventude. Desempenho de funções técnicas no Gabinete de Estado da Juventude. Funções de Tesoureiro-ajudante no 11.º Bairro Fiscal de Lisboa, Direcção-Geral do Tesouro. Funções Administrativas no Comando Geral da Policia de Segurança Publica. Funções Administrativas na empresa "Nexus" produção de espectáculos e comercialização de instrumentos musicais. Funções de auxiliar de expediente na Câmara Municipal da Figueira da Foz.
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

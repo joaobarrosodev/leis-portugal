@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 630/2004 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-António Alvarinho Guedes Ferreira - início em 14 de Abril de 2003.
+[nome] - início em 14 de Abril de 2003.
 
-Hélder Filipe Coimbra Machado - início em 16 de Abril de 2003.
+[nome] - início em 16 de Abril de 2003.
 
-Maria Antonieta Santos Marques - início em 14 de Abril de 2003.
+[nome] - início em 14 de Abril de 2003.
 
 2 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

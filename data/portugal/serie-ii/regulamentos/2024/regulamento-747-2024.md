@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ O presente Regulamento tem por objeto estabelecer o procedimento relativo à tra
 
 a) No caso de envio por correio, o requerimento deve ser expedido por carta registada dirigida ao Diretor do Departamento de Práticas Restritivas da Concorrência;
 
-b) No caso de envio através de correio eletrónico, o mesmo deve ser enviado para o endereço clemencia@concorrencia.pt, assegurando a AdC a respetiva validação cronológica;
+b) No caso de envio através de correio eletrónico, o mesmo deve ser enviado para o endereço [número], assegurando a AdC a respetiva validação cronológica;
 
 c) No caso de entrega presencial na sede da AdC, a mesma deve ser feita em reunião com o serviço instrutor do Departamento de Práticas Restritivas;
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2398884:por
 title: Deliberação n.º 675/2012
 short_title: null
-summary: Consolidação da mobilidade interna na categoria de Paulo Jorge Simões Bessa, Enfermeiro do mapa de pessoal do Hospital
-  José Luciano de Castro - Anadia, para o mapa de pessoal do ACES Baixo Mondego III - Centro de Saúde Cantanhede
+summary: Consolidação da mobilidade interna na categoria de [nome], Enfermeiro do mapa de pessoal do Hospital José [nome]
+  - Anadia, para o mapa de pessoal do ACES Baixo Mondego III - Centro de Saúde Cantanhede
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da A. R. S. C., I. P. de 19 de abril de 2012:
 
-Autorizada a consolidação da mobilidade interna na categoria de Paulo Jorge Simões Bessa, Enfermeiro do mapa de pessoal do Hospital José Luciano de Castro - Anadia, para o mapa de pessoal do ACES Baixo Mondego III - Centro de Saúde Cantanhede.
+Autorizada a consolidação da mobilidade interna na categoria de [nome], Enfermeiro do mapa de pessoal do Hospital José [nome] - Anadia, para o mapa de pessoal do ACES Baixo Mondego III - Centro de Saúde Cantanhede.
 
 10 de maio de 2012. - O Presidente do Conselho de Diretivo da ARSC, IP, Dr. José Manuel Azenha Tereso.
 

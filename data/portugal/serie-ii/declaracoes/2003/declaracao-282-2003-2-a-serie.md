@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração n.º 282/2003 (2.ª série):
 
-Magda Cristina Candeias Alves Ribeiro Martins - convertida em definitiva, nos termos do n.º 1 do artigo 6.º do Decreto-Lei
+[nome] - convertida em definitiva, nos termos do n.º 1 do artigo 6.º do Decreto-Lei
 
 n.º 427/89, de 7 de Dezembro, a sua nomeação provisória como assistente administrativa da carreira de assistente administrativo do quadro de pessoal não docente do Instituto Superior de Ciências do Trabalho e da Empresa, com efeitos a partir de 18 de Março de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 

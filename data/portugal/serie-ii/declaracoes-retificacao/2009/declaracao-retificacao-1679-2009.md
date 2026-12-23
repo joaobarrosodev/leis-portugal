@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Por ter saído com inexactidão, na Bolsa de Emprego Público, na oferta de empr
 
 1 - Em relação à descrição da habilitação e, em conformidade ao mapa de pessoal do IPAD, I.P., onde se lê "licenciatura em Direito ou Recursos Humanos", deve ler-se "licenciatura adequada ao desempenho do cargo a prover";
 
-2 - No que concerne à Composição do júri, nomeadamente aos dois (2) vogais que constituem o referido júri, onde se lê "Dra. Isabel Maria Neves Madeira, da Direcção-Geral de Pessoal e Recrutamento Militar e, Prof. Doutora Maria José Fernandes, do Instituto Politécnico do Cávado e do Ave", deve ler-se "Dra. Isabel Maria Fonseca Ferreira, da Secretaria-Geral do Ministério das Finanças e da Administração Pública e, Doutor Hugo Marco Consciência Silvestre, do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa", ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
+2 - No que concerne à Composição do júri, nomeadamente aos dois (2) vogais que constituem o referido júri, onde se lê "Dra. [nome], da Direcção-Geral de Pessoal e Recrutamento Militar e, Prof. [nome], do Instituto Politécnico do Cávado e do Ave", deve ler-se "Dra. [nome], da Secretaria-Geral do Ministério das Finanças e da Administração Pública e, Doutor [nome], do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa", ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
 
 29 de Junho de 2009. - O Vice-Presidente, Artur Lami.
 

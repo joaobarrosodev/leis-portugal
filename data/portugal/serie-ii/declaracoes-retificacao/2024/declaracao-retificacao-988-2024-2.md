@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Ao abrigo do disposto na alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2021-159432383), de 15 de março, conjugado com o disposto no n.º 2 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 13375/2024, de 12 de novembro, publicado no Diário da República, 2.ª série, n.º 219 de 12 de novembro de 2024, saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim se retifica:
 
-Onde se lê «Prof.ª Doutora Maria Luís da Silva Rocha» deve ler-se «Prof.ª Doutora Maria Luísa Silva Rocha».
+Onde se lê «Prof.ª [nome]» deve ler-se «Prof.ª [nome]».
 
 18 de novembro de 2024. - A Secretária-Geral Adjunta, Fátima Costa Ferreira.
 

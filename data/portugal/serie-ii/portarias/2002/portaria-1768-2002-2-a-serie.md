@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -132,27 +134,27 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Alberto Augusto Pereira;
+[nome];
 
 > Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 
-Casimiro Joaquim Cardoso Pacheco.
+[nome].
 
 Representantes dos agricultores:
 
-Joaquim Lopes Branquinho;
+[nome];
 
 > Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 
-José Luís Curto Banha.
+[nome].
 
 Autarca de freguesia:
 
-José Jacinto Bento Grave.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-José Caimoto e Sousa.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 

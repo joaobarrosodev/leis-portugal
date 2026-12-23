@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,13 +158,13 @@ g) Resultado da entrevista, se for considerada necessária pelo júri.
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Prof. Doutor João Pedro Bettencourt de Mello Mendes, professor auxiliar do Departamento de Engenharia e Gestão do Instituto Superior Técnico, Universidade Técnica de Lisboa.
+Presidente - Prof. [nome], professor auxiliar do Departamento de Engenharia e Gestão do Instituto Superior Técnico, Universidade Técnica de Lisboa.
 
 Vogais:
 
-Prof. Doutor Jorge Miguel dos Reis Silva, professor auxiliar do Departamento de Ciências Aeroespaciais da Universidade da Beira Interior.
+Prof. [nome], professor auxiliar do Departamento de Ciências Aeroespaciais da Universidade da Beira Interior.
 
-Professor António Luís Parreira Fera, professor-adjunto da Escola Náutica Infante D. Henrique.
+Professor [nome], professor-adjunto da Escola Náutica Infante D. Henrique.
 
 14 - As candidaturas deverão ser apresentadas, dentro do prazo do concurso, na Secretaria da Escola Náutica Infante D. Henrique, em Paço de Arcos, Oeiras.
 

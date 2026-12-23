@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Este regulamento estabelece as regras de utilização do Sistema de Bikesharing 
 
 Nestes termos, tendo por base as atribuições de que dispõem os municípios para intervir ao nível dos transportes, ambiente, tempos livres, desporto e saúde, conforme disposto nas alíneas c), f), g), k) e m) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual, e sendo da competência das câmaras municipais criar, construir e gerir redes de circulação e de transportes, de acordo com o disposto na alínea ee) do n.º 1 do artigo 33.º do referido anexo, a Câmara Municipal de Arouca pretende implementar, a título experimental, um Sistema de Bikesharing na Vila de Arouca, que poderá ser alargado posteriormente a todo o concelho.
 
-Efetuada a devida ponderação dos custos e benefícios desta medida, verifica-se que, os benefícios decorrentes da criação do sistema de bicicletas elétricas de uso partilhado se afiguram francamente superiores aos custos que lhe estão associados, em face dos ganhos evidentes para a saúde e para o ambiente, repercutidos numa melhor qualidade de vida de todos quantos circulam e residem em Arouca, assumem benefícios não mensuráveis, mas seguramente superiores aos custos gerados pela ausência das ações a implementar.
+Efetuada a devida ponderação dos custos e benefícios desta medida, verifica-se que, os benefícios decorrentes da criação do sistema de bicicletas elétricas de uso partilhado se afiguram francamente superiores aos custos que lhe estão associados, em face dos ganhos evidentes para a saúde e para o ambiente, repercutidos numa melhor qualidade de vida de todos quantos circulam e residem em [morada], assumem benefícios não mensuráveis, mas seguramente superiores aos custos gerados pela ausência das ações a implementar.
 
 Na sequência da deliberação da Câmara Municipal, tomada em sua reunião de 1 de abril de 2025, o início do procedimento de elaboração do presente regulamento foi publicitado na Internet, no site institucional do Município de Arouca, sendo concedido o prazo de 10 dias úteis para a constituição de interessados e a apresentação de contributos, nos termos e para os efeitos do disposto no n.º 1 do artigo 98.º do Código do Procedimento Administrativo.
 

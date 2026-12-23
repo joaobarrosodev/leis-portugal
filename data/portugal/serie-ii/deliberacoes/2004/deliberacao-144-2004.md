@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 144/2004. - Por deliberação do plenário do Conselho Superior da Magistratura de 14 de Janeiro de 2004:
 
-Drs. Paulo Jorge Tavares Fernandes da Silva, juiz de direito, José Alberto Martins dos Reis, juiz de direito, e Maria José Pais de Sousa Costa Pinto, juíza de direito - renovadas as comissões de serviço, de natureza eventual, por mais um ano, como assessores no Supremo Tribunal de Justiça, com efeitos a partir, respectivamente, de 4 de Janeiro de 2004 (os dois primeiros) e de 31 de Janeiro de 2004 (a terceira assessora indicada), nos termos dos artigos 53.º, 54.º e 57.º do Estatuto dos Magistrados Judiciais.
+Drs. [nome], juiz de direito, [nome], juiz de direito, e [nome], juíza de direito - renovadas as comissões de serviço, de natureza eventual, por mais um ano, como assessores no Supremo Tribunal de Justiça, com efeitos a partir, respectivamente, de 4 de Janeiro de 2004 (os dois primeiros) e de 31 de Janeiro de 2004 (a terceira assessora indicada), nos termos dos artigos 53.º, 54.º e 57.º do Estatuto dos Magistrados Judiciais.
 
-20 de Janeiro de 2004. - O Juiz-Secretário, José Eduardo Sapateiro.
+20 de Janeiro de 2004. - O Juiz-Secretário, [nome].

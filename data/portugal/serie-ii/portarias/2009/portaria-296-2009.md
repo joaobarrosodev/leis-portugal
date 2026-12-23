@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1655126:por
 title: Portaria n.º 296/2009
 short_title: null
-summary: Promoção ao posto de MAJ do CAP ENGEL 101793-E, Horácio Filipe da Conceição dos Santos
+summary: Promoção ao posto de MAJ do CAP ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais ENGEL
 
 Major:
 
-CAP ENGEL Q 101793-E, Horácio Filipe da Conceição dos Santos DE
+CAP ENGEL Q [número], [nome] DE
 
-CAP ENGEL Q 106813-L, Elisabete Marisa Pinto Vidal Faria DINFA
+CAP ENGEL Q [número], [nome]
 
-CAP ENGEL Q 103579-H, Ana Paula da Silva Jorge DE
+CAP ENGEL Q [número], [nome] DE
 
 Nos termos do n.º 5 do artigo 165.º do EMFAR ocupam transitoriamente as vagas de TCOR ENGEL em aberto no respectivo quadro especial.
 
@@ -112,4 +114,4 @@ Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

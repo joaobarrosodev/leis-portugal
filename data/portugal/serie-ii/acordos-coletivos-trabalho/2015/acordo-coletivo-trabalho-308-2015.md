@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de São Marcos da Ataboeira e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
 
-A Junta de Freguesia de São Ataboeira, Concelho de Castro Verde, Pessoa Coletiva n.º 506 806 995, com sede nessa localidade, no Largo do Adro, aqui representada por Alexandra Isabel Bravo Nunes Baptista Tomé, na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de três de janeiro do corrente ano.
+A Junta de Freguesia de São Ataboeira, Concelho de Castro Verde, Pessoa Coletiva n.º 506 806 995, com sede nessa localidade, no Largo do Adro, aqui representada por [nome], na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de três de janeiro do corrente ano.
 
 e
 
-O STAL - Sindicato dos Trabalhadores da Administração Local, com NIF 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
+O STAL - Sindicato dos Trabalhadores da Administração Local, com NIF 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por [nome], Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
 
 Entre as partes aqui presentes, é formalmente celebrado o Acordo Coletivo de Entidade Empregadora Pública estabelecido entre a Junta de Freguesia de São Marcos da Ataboeira e o STAL - Sindicato dos Trabalhadores da Administração Local e Regional que se rege pelas seguintes cláusulas:
 
@@ -327,13 +329,13 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de São Marcos da Ataboeira:
 
-Alexandra Isabel Bravo Nunes Baptista Tomé, na qualidade de Presidente da Junta de Freguesia.
+[nome], na qualidade de Presidente da Junta de Freguesia.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, membros da direção nacional e mandatários, nos termos conjugados dos artigos 48.º e 45.º, n.º 2 alínea e) dos estatutos do STAL.
+[nome], membros da direção nacional e mandatários, nos termos conjugados dos artigos 48.º e 45.º, n.º 2 alínea e) dos estatutos do STAL.
 
 Depositado em 17 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 270/2015, a fls. 70 do Livro n.º 1.
 

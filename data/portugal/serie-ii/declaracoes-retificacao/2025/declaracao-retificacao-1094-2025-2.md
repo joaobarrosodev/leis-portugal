@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Ao abrigo do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo Despacho Normativo n.º 116/2022, publicado no Diário da República, 2.ª série, n.º 251, de 30 de dezembro de 2022, declara-se que o [Aviso (extrato) n.º 22662/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22662-2025-935005942), publicado no Diário da República, 2.ª série, n.º 176, de 12 de setembro de 2025, saiu com inexatidão, pelo que onde se lê «90 dias» deve ler-se «180 dias».
 
-24 de outubro de 2025. - O Presidente da Câmara Municipal, Enf. Jorge Henrique Fernandes de Almeida.
+24 de outubro de 2025. - O Presidente da Câmara Municipal, Enf. [nome].
 
 319695138

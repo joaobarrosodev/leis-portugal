@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,7 +406,7 @@ Artigo 15.º
 
 2 - ...
 
-3 - Para efeitos do disposto no número anterior, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária n.º 0408004946932 (NIB 003504080000494693230) à ordem do Município da Lousã.
+3 - Para efeitos do disposto no número anterior, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária n.º [número] (NIB [número]) à ordem do Município da Lousã.
 
 4 - ...
 
@@ -1284,7 +1286,7 @@ A autoliquidação refere-se à determinação do valor da taxa a pagar pelo suj
 
 2 - As taxas e demais encargos podem ser pagas diretamente nos serviços de tesouraria, ou por transferência bancária.
 
-3 - Para efeitos do disposto no número anterior, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária n.º 0408004946932 (NIB 003504080000494693230) à ordem do Município da Lousã.
+3 - Para efeitos do disposto no número anterior, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária n.º [número] (NIB [número]) à ordem do Município da Lousã.
 
 4 - O pagamento de taxas e demais encargos em espécie, seja por compensação, seja por dação em cumprimento depende de uma deliberação específica da Câmara Municipal para o efeito, com possibilidade de delegação no seu presidente, da qual conste a avaliação objetiva dos bens em causa.
 

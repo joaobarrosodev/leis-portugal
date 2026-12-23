@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo os respectivos
 
 Que os proprietários das farmácias mais próximas declararam não se opor à transferência;
 
-delibera deferir o pedido de transferência da Farmácia da Misericórdia de Santo António, para a Rua de José Correia de Oliveira, 62, localidade de São Pedro do Sul, freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da Farmácia da Misericórdia de Santo António, para a Rua [morada], localidade de São Pedro do Sul, freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 30 de Janeiro de 2002. - O Presidente do Conselho de Administração, Vasco Maria.

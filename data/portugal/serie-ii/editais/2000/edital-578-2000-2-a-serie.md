@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,19 +152,19 @@ h) Certidão do registo criminal.
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Professora auxiliar Maria Filomena Candeias Gonçalves.
+Presidente - Professora auxiliar [nome].
 
 Vogais efectivos:
 
-Professora auxiliar Eunice Cabral Nunes da Silva.
+Professora auxiliar [nome].
 
-Professor auxiliar António Cândido Valeriano Cabrita Franco.
+Professor auxiliar [nome].
 
 Vogais suplentes:
 
-Professor auxiliar Francisco Manuel Antunes Soares.
+Professor auxiliar [nome].
 
-Professor auxiliar Carlos Jorge Figueiredo Lopes.
+Professor auxiliar [nome].
 
 9 - A lista final dos candidatos admitidos e excluídos será afixada nos seguintes locais:
 

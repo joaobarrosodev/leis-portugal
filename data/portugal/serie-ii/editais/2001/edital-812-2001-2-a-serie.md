@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 812/2001 (2.ª série)
 
-Edital n.º 812/2001 (2.ª série). - Tendo-se constatado a necessidade de substituir o Dr. Joaquim Ferreira Ribeiro como membro do júri do concurso de provas públicas para provimento de uma vaga de professor-coordenador do Instituto Superior de Contabilidade e Administração na área de Economia, grupo de disciplinas de Microeconomia, anteriormente nomeado pelo edital n.º 172/1999 (2.ª série), a p. 3790, publicado no Diário da República, 2.ª série, n.º 62, de 15 de Março de 1999, nomeio, na sequência da proposta do conselho científico do Instituto Superior de Contabilidade e Administração para integrar o mesmo, a Dr.ª Maria do Rosário Mendes Godinho Passos Baeta Neves.
+Edital n.º 812/2001 (2.ª série). - Tendo-se constatado a necessidade de substituir o Dr. [nome] como membro do júri do concurso de provas públicas para provimento de uma vaga de professor-coordenador do Instituto Superior de Contabilidade e Administração na área de Economia, grupo de disciplinas de Microeconomia, anteriormente nomeado pelo edital n.º 172/1999 (2.ª série), a p. 3790, publicado no Diário da República, 2.ª série, n.º 62, de 15 de Março de 1999, nomeio, na sequência da proposta do conselho científico do Instituto Superior de Contabilidade e Administração para integrar o mesmo, a Dr.ª [nome].
 
 15 de Novembro de 2001. - O Presidente, Luís J. S. Soares.

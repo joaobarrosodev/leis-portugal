@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Destarte o conjunto de apoios e incentivos supra enumerados, o Município de Fro
 
 Este conjunto sistematizado de incentivos e apoios, inexistente antes de 2014, não abrange até este momento os estudantes frequentadores do ensino superior. Aqui chegados, e sob o mote de preencher esta lacuna sistemática, cabe definir se o modelo deve consubstanciar um apoio social ou um incentivo à frequência do ensino superior, em função das finalidades que pretende atingir. O modelo escolhido tem consequências na forma como é regulamentado o programa
 
-Sob a forma de apoio social existem neste momento: o Programa de Bolsas de Estudo, que se concretiza pela atribuição de uma prestação pecuniária anual para comparticipação nos encargos com a frequência de um curso ou com a realização de um estágio profissional de caráter obrigatório, atribuída pelo Estado, a fundo perdido, sempre que o agregado familiar em que o estudante se integra não disponha de um nível mínimo adequado de recursos financeiros; o Programa +Superior, que é uma medida que visa incentivar e apoiar a frequência do ensino superior em regiões do país com menor procura e menor pressão demográfica por estudantes economicamente carenciados que residem habitualmente noutras regiões; Programas de Apoio atribuídos pelas seguintes entidades, consubstanciados em apoios a fundo perdido atribuídos em função da condição de recursos dos beneficiários: Fundação para a Ciência e Tecnologia, Comissão Fulbright, Fundação do Oriente, Fundação Calouste Gulbenkian, Fundação Cidade de Lisboa, Fundação Eugénio de Almeida, Fundação Rotária Portuguesa, Associação Duarte Tarré, Fundação António Aleixo, Fundação Millenium BCP.
+Sob a forma de apoio social existem neste momento: o Programa de Bolsas de Estudo, que se concretiza pela atribuição de uma prestação pecuniária anual para comparticipação nos encargos com a frequência de um curso ou com a realização de um estágio profissional de caráter obrigatório, atribuída pelo Estado, a fundo perdido, sempre que o agregado familiar em que o estudante se integra não disponha de um nível mínimo adequado de recursos financeiros; o Programa +Superior, que é uma medida que visa incentivar e apoiar a frequência do ensino superior em regiões do país com menor procura e menor pressão demográfica por estudantes economicamente carenciados que residem habitualmente noutras regiões; Programas de Apoio atribuídos pelas seguintes entidades, consubstanciados em apoios a fundo perdido atribuídos em função da condição de recursos dos beneficiários: Fundação para a Ciência e Tecnologia, Comissão Fulbright, Fundação do Oriente, Fundação Calouste Gulbenkian, Fundação Cidade de Lisboa, Fundação [nome], Fundação Rotária Portuguesa, Associação [nome], Fundação [nome], Fundação Millenium BCP.
 
 Face à panóplia de apoios sociais à frequência do ensino superior, e de forma a não multiplicar respostas existentes e de difícil sindicância, o Município de Fronteira opta antes por construir um sistema de incentivos ao sucesso na frequência do ensino superior, criando apoios gradativos em função dos resultados escolares. Por outro lado, e de modo a incentivar a frequência das instituições de ensino superior do distrito de Portalegre, o Município apoia ainda com o passe de transporte público os alunos que frequentem o Instituto Politécnico de Portalegre.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ O XXI Governo Constitucional, no seu programa para a saúde, estabelece como pri
 
 De acordo com o Relatório Portugal Doenças Oncológicas em Números 2015, do Programa Nacional para as Doenças Oncológicas, apresentado em 3 de março de 2016, constata-se que continuamos a ter assimetrias significativas na cobertura geográfica dos rastreios oncológicos de base populacional para os cancros da mama, do colo do útero e do cólon e reto, concluindo o referido relatório a necessidade de promover a equidade regional na sua acessibilidade.
 
-O Relatório Anual do Observatório Nacional da Diabetes, apresentado em 3 de novembro de 2015, refere uma diminuição, em 2014, do número de pessoas com diabetes abrangidas pelos Programas de Rastreio da Retinopatia Diabética, não obstante o aumento verificado desde 2009.
+O Relatório Anual do Observatório Nacional da Diabetes, apresentado em 3 de novembro de 2015, refere uma diminuição, em 2014, do número de pessoas com diabetes abrangidas pelos Programas de Rastreio da [nome], não obstante o aumento verificado desde 2009.
 
 Os rastreios de base populacional, para além de promoverem a saúde através da literacia e controlo de fatores de risco, permitem a identificação de lesões precursoras de situações malignas ou estádios iniciais da doença, através do diagnóstico precoce e com utilização de técnicas terapêuticas menos agressivas melhorando os resultados em saúde.
 

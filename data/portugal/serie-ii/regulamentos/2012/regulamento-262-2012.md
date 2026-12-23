@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ validation:
 
 # Regulamento n.º 262/2012
 
-Arq. Armindo Borges Alves da Costa Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, em cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, articulado com o disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, que a Assembleia Municipal de Vila Nova de Famalicão, em reunião ordinária realizada em 29 de junho de 2012, deliberou, por maioria, aprovar a primeira alteração ao Código Regulamentar de Taxas, Licenças e Outros Serviços do Município, publicado no Diário da República, 2.ª série, n.º 30, de 10 de fevereiro de 2012.
+Arq. [nome] Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, em cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, articulado com o disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, que a Assembleia Municipal de Vila Nova de Famalicão, em reunião ordinária realizada em 29 de junho de 2012, deliberou, por maioria, aprovar a primeira alteração ao Código Regulamentar de Taxas, Licenças e Outros Serviços do Município, publicado no Diário da República, 2.ª série, n.º 30, de 10 de fevereiro de 2012.
 
 Cumpridos todos os requisitos necessários, a seguir se republica o acima identificado Código Regulamentar que entra em vigor 30 dias após a sua publicação.
 
@@ -2098,7 +2100,7 @@ Venda ambulante em local fixo demarcado pela Câmara Municipal, taxa mensal e po
 
 2 - Cartão Jovem Municipal (12 aos 30 anos): 30 % exceto pavilhões municipais
 
-3 - Cartão Sénior Feliz: 30 % exceto pavilhões municipais
+3 - Cartão [nome]: 30 % exceto pavilhões municipais
 
 3.1 - Maiores de 65 anos: menos 25 % do valor da taxa
 
@@ -3256,7 +3258,7 @@ Com aquele desiderato, e conhecedores das exigências colocadas também pela [Le
 
 No que concerne às taxas, procedeu-se a uma reformulação não só da sua sistematização e arrumação lógica no diploma regulamentar, à eliminação dalgumas, ao seu ajustamento à realidade económica e social pois todo o trabalho foi levado a cabo com a consciência de que as taxas constituem um de entre vários instrumentos de que o Município dispõe na prossecução das suas políticas públicas locais, em áreas tão diversas quanto a proteção social, o ordenamento do território, o fomento económico ou a defesa do ambiente.
 
-Considerando este quadro procurou-se, e parafraseando o Professor Catedrático, José da Silva Costa, em «Fundamentação Económico-Financeira das Taxas Municipais: uma reavaliação», conferência por si proferida na Faculdade de Direito da Universidade do Porto, no âmbito do seminário «A Experiência Regulamentar dos Municípios Portugueses», realizada a 18 de fevereiro de 2011, que o valor das taxas, atento o princípio da proporcionalidade, não ultrapasse o custo da atividade pública local ou o benefício auferido pelo particular.
+Considerando este quadro procurou-se, e parafraseando o Professor Catedrático, [nome], em «Fundamentação Económico-Financeira das Taxas Municipais: uma reavaliação», conferência por si proferida na Faculdade de Direito da Universidade do Porto, no âmbito do seminário «A Experiência Regulamentar dos Municípios Portugueses», realizada a 18 de fevereiro de 2011, que o valor das taxas, atento o princípio da proporcionalidade, não ultrapasse o custo da atividade pública local ou o benefício auferido pelo particular.
 
 Mais, entende-se que uma tabela simples pode ser revista mais facilmente, requer menos informação contabilística nessa revisão, torna mais fácil a recolha de informação sobre receitas geradas por tipo de taxa e, acima de tudo, facilita o controlo do grau de cumprimento por parte dos munícipes optando-se por concentrar as até aqui agora divididas taxas urbanísticas e as de cariz, passe a expressão, mais administrativo.
 
@@ -3290,7 +3292,7 @@ Para o efeito, considerou-se o disposto no n.º 1 do seu artigo 4.º, que consag
 
 2 - Bases Teóricas da Fundamentação
 
-A fundamentação económico-financeira das taxas municipais é uma temática que nunca atraiu de forma significativa a atenção dos economistas em Portugal. Com efeito, quando se consulta a literatura especializada sobre finanças públicas e sobre finanças locais, não são muitos os trabalhos que se encontram sobre esta matéria. Os trabalhos desenvolvidos/coordenados pelo José Silva Costa (professor catedrático da Faculdade de Economia da Universidade do Porto) em meados da década de 90 constituem uma exceção nesta matéria, servindo hoje como referência para este tipo de trabalho.
+A fundamentação económico-financeira das taxas municipais é uma temática que nunca atraiu de forma significativa a atenção dos economistas em Portugal. Com efeito, quando se consulta a literatura especializada sobre finanças públicas e sobre finanças locais, não são muitos os trabalhos que se encontram sobre esta matéria. Os trabalhos desenvolvidos/coordenados pelo [nome] (professor catedrático da Faculdade de Economia da Universidade do Porto) em meados da década de 90 constituem uma exceção nesta matéria, servindo hoje como referência para este tipo de trabalho.
 
 Analisando a bibliografia existente sobre a fundamentação económico-financeira das taxas municipais, imediatamente se conclui que existe uma enorme diversidade de tipologias de taxas municipais. O mesmo acontece com os referenciais de fixação dessas taxas, que em certos casos é o custo da contrapartida, mas em muitos outros é o benefício, o custo de oportunidade, a capacidade económica, as externalidades negativas ou, mesmo, o mercado. Os Quadros 2.1 a 2.8 procuram sintetizar as principais tipologias de taxas municipais e os seus referenciais de fixação.
 

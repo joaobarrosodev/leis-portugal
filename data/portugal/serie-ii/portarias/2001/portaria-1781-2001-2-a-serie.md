@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ validation:
 
 Portaria n.º 1781/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP da arma de artilharia e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP AL (02337795) Paulo Sérgio de Almeida Rodrigues, EPA - 13,91.
+ASP AL ([número]) [nome], EPA - 13,91.
 
-ASP AL (08096595) Henrique Manuel Mota de Azevedo, EPA - 13,52.
+ASP AL ([número]) [nome], EPA - 13,52.
 
-ASP AL (15683195) António Costa Macedo Sousa Franco, EPA - 13,41.
+ASP AL ([número]) [nome], EPA - 13,41.
 
-ASP AL (13124096) Rodolfo Luís Carvalho Martins Gomes, EPA - 13,34.
+ASP AL ([número]) [nome], EPA - 13,34.
 
-ASP AL (08197896) Paulo Jorge Silva Póvoa, GAC/BAI - 13,32.
+ASP AL ([número]) [nome], GAC/BAI - 13,32.
 
-ASP AL (13782296) Artur Jorge Mendes Ribeiro de Sousa Alves, RA 4 - 13,27.
+ASP AL ([número]) [nome], RA 4 - 13,27.
 
-ASP AL (04908095) João Paulo Pata Serpa, GAC/BMI - 13,24.
+ASP AL ([número]) [nome], GAC/BMI - 13,24.
 
-ASP AL (14952096) João Miguel de Oliveira Capitulino, BAA/BMI - 13,16.
+ASP AL ([número]) [nome], BAA/BMI - 13,16.
 
-ASP AL (14237795) Cláudia Isabel Carvalho Vinhas, RAA 1 - 13,13.
+ASP AL ([número]) [nome], RAA 1 - 13,13.
 
-ASP AL (17158895) José Miguel Sequeira Maldonado, RAA 1 - 12,71.
+ASP AL ([número]) [nome], RAA 1 - 12,71.
 
-ASP AL (14574194) António Rogério Afonso Lopes, RG 2 - 12,59.
+ASP AL ([número]) [nome], RG 2 - 12,59.
 
-ASP AL (12688495) Ricardo Jorge Cardoso Martins da Assunção, RG 3 - 12,15.
+ASP AL ([número]) [nome], RG 3 - 12,15.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2001, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

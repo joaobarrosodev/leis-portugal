@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 812/2024/2
 
-No [Aviso n.º 21279/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21279-2024-888843228), de 25 de setembro, publicado no Diário da República, 2.ª série, n.º 186, de 25 de setembro de 2024, abertura de concurso para provimento do lugar de diretor do Agrupamento de Escolas de Valpaços, onde se lê "Agrupamento de Escolas Afonso de Valpaços" deve ler-se "Agrupamento de Escolas de Valpaços".
+No [Aviso n.º 21279/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21279-2024-888843228), de 25 de setembro, publicado no Diário da República, 2.ª série, n.º 186, de 25 de setembro de 2024, abertura de concurso para provimento do lugar de diretor do Agrupamento de Escolas de Valpaços, onde se lê "Agrupamento de Escolas [nome]" deve ler-se "Agrupamento de Escolas de Valpaços".
 
 25 de setembro de 2024. - O Presidente do Conselho Geral, António João Barrigas Almeida Pereira.
 

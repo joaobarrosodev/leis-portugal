@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1481/2011
 
-Rectifica-se o que, por inexactidão, foi publicado no anexo 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011. Assim, onde se lê «Engenharia Física Tecnológica - Coordenador - João Carlos Carvalho de Sá Seixas, n.º 1944» deve ler-se «Engenharia Física Tecnológica - Coordenador - Ana Maria Vergueiro Monteiro Cidade Mourão, n.º 2825».
+Rectifica-se o que, por inexactidão, foi publicado no anexo 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011. Assim, onde se lê «Engenharia Física Tecnológica - Coordenador - [nome], n.º 1944» deve ler-se «Engenharia Física Tecnológica - Coordenador - [nome], n.º 2825».
 
 18 de Setembro de 2011. - O Presidente, António Cruz Serra.
 

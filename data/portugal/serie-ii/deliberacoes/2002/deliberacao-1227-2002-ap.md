@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1227/2002 - AP. - Por deliberações de 7 de Fevereiro e de 2 de Março de 2002 dos conselhos de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e da Administração Regional de Saúde do Norte, respectivamente:
 
-Fernando João dos Reis Rodeia, auxiliar de acção médica - autorizada a transferência do quadro de pessoal do Hospital de São Francisco Xavier para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Vieira do Minho, com a categoria de auxiliar de apoio e vigilância. (Isento de fiscalização prévia. Não são devidos emolumentos.)
+[nome], auxiliar de acção médica - autorizada a transferência do quadro de pessoal do Hospital de São Francisco Xavier para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Vieira do Minho, com a categoria de auxiliar de apoio e vigilância. (Isento de fiscalização prévia. Não são devidos emolumentos.)
 
 29 de Abril de 2002. - O Coordenador, José Manuel de Barros Guerra.

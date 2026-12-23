@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 1101/2003 (2.ª série)
 
-Portaria n.º 1101/2003 (2.ª série). - Considerando que a licenciada Zélia Ana Galinho, que exerceu o cargo de chefe da Divisão de Licenciamento da Direcção Regional do Ambiente e do Ordenamento do Território - Lisboa e Vale do Tejo, se mantém no exercício de funções dirigentes, em gestão corrente, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
+Portaria n.º 1101/2003 (2.ª série). - Considerando que a licenciada [nome], que exerceu o cargo de chefe da Divisão de Licenciamento da Direcção Regional do Ambiente e do Ordenamento do Território - Lisboa e Vale do Tejo, se mantém no exercício de funções dirigentes, em gestão corrente, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
 Considerando que a referida dirigente teria direito à criação do lugar de assessor, com efeitos reportados a 18 de Janeiro de 1996, por aplicação da redacção primitiva da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço no cargo de directora técnica das Comissões de Gestão do Ar de Lisboa e Barreiro/Seixal, cargo equiparado a chefe de divisão, nos termos do n.º 2 do artigo 29.º do [Decreto-Lei n.º 352/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/352-1990-566071), de 9 de Novembro, em que se encontrava nomeada à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos previstos no seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

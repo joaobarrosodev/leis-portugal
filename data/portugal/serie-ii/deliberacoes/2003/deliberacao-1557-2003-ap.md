@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,56 +86,56 @@ validation:
 
 Deliberação n.º 1557/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Julho de 2003, foi autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais), no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003, aos seguintes enfermeiros deste quadro de pessoal:
 
-António Manuel da Costa Maurício - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Emília Lopes Francisco Coelho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Margareth Rosa Oliveira Nunes Durão - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria de Fátima Andrade Trindade Morais - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Leopoldina Jorge Leitão Moreira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Anabela de Jesus Sousa Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ângela Maria Palma Santos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Idalina da Silva Pereira Vicente - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isménia de Jesus Moreno - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Cristina Melo Martins - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Jesus Carvalho Testa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Lurdes Roios - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Eduarda Nunes Vargas - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Helena Portássio Delgadinho Miranda - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Manela Bento Imperadeiro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Raquel Vieira Lino Nunes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Paula Sofia Colaço Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Cristina Ranha dos Santos - enfermeira.
+[nome] - enfermeira.
 
-Filipa Silveira Machado do Soveral Rodrigues - enfermeira.
+[nome] - enfermeira.
 
-Helena Maria Merendeiro Ribau - enfermeira.
+[nome] - enfermeira.
 
-Maria Margarida Moreno Ramalho - enfermeira.
+[nome] - enfermeira.
 
-Sandra Cristina da Conceição Branquinho - enfermeira.
+[nome] - enfermeira.
 
-Sandrina Arnelas Vassalo Peixoto - enfermeira.
+[nome] - enfermeira.
 
-Sofia Isabel Correia Pimenta - enfermeira.
+[nome] - enfermeira.
 
-Tânia Soraia Bravo Lopes - enfermeira.
+[nome] - enfermeira.
 
-Vanda Cristina Duarte Santos - enfermeira.
+[nome] - enfermeira.
 
 20 de Outubro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

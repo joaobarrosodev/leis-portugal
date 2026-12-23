@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,37 +102,37 @@ Quadro de oficiais PILAV:
 
 Tenente:
 
-ALF PILAV 127756-B, Joel Martinho Pereira Pais, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127641-H, Hugo Noronha Botelho dos Santos Gaudêncio, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127628-L, Paulo Alexandre Alves Gonçalves de Campos, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127656-F, Pedro Maria Maya Sepúlveda, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127630-B, Jerónimo Miguel de Jesus Almeida Barbosa, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127639-F, Licínio Emanuel Gomes Santos, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127626-D, Edgar Filipe Fernandes Neves, BA 1.
+ALF PILAV [número], [nome], BA 1.
 
-ALF PILAV 127664-G, José Nuno de Sousa Dias, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 123690-D, Marco Paulo da Silva Casquilho, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127648-E, Duarte Nuno Barbosa Freitas, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127646-J, Mário Rui Lopes Cabral, BA 1.
+ALF PILAV [número], [nome], BA 1.
 
-ALF PILAV 127643-D, António da Costa Leão Fernandes Nico, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127629-J, Paulo Jorge Pereira Martins, BA 1.
+ALF PILAV [número], [nome], BA 1.
 
-ALF PILAV 127645-L, João Ricardo Cardoso Correia, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127635-C, Tiago Miguel Marques Violante, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 127721-K, Pedro Manuel Mestre Ferreira, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1042/2010
 
 Por ter saído com inexactidão o despacho n.º 8010/2010, publicado no Diário da República, 2.ª série, n.º 88, de 6 de Maio de 2010, a p. 24 503, rectifica-se que onde se lê:
 
-«Por despacho do Sr. Director Regional Adjunto de 27/Abril/2010, e, a pedido do interessado, foi autorizada a exoneração do lugar do Quadro de Zona Pedagógica de Aveiro, ao professor do grupo 600 (Educação Física) Pedro Miguel Pereira Carvalho,»
+«Por despacho do Sr. Director Regional Adjunto de 27/Abril/2010, e, a pedido do interessado, foi autorizada a exoneração do lugar do Quadro de Zona Pedagógica de Aveiro, ao professor do grupo 600 (Educação Física) [nome],»
 
 deve ler-se:
 
-«Por despacho do Sr. Director Regional Adjunto de 27/Abril/2010, e, a pedido do interessado, foi autorizada a exoneração do lugar do Quadro de Zona Pedagógica de Aveiro, ao professor do grupo 620 (Educação Física) Pedro Miguel Pereira Carvalho,»
+«Por despacho do Sr. Director Regional Adjunto de 27/Abril/2010, e, a pedido do interessado, foi autorizada a exoneração do lugar do Quadro de Zona Pedagógica de Aveiro, ao professor do grupo 620 (Educação Física) [nome],»
 
 21 de Maio de 2010. - O Director, Hugo Pedro da Silva Martinho.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Engenheiro José Álvaro Ubach Chaves Rosa, presidente da Assembleia Municipal d
 
 O presidente da Assembleia Municipal chamou a atenção dos membros da Assembleia e da Câmara para o facto de a proposta em causa ser a de um chefe de divisão, e não do órgão executivo, não tendo também data de aprovação por este. Com a garantia de ir ser feita a correcção, como afirmado pelo Sr. Presidente da Câmara, a Assembleia aceitou a sua apreciação e aprovação.
 
-O presidente da Câmara usou da palavra solicitando ao presidente da Assembleia Municipal a devida autorização para que este ponto da ordem de trabalhos fosse apresentado pelo chefe da Divisão de Infra-Estruturas e Ambiente, António Mendes, dado ser um ponto mais de ordem técnica.
+O presidente da Câmara usou da palavra solicitando ao presidente da Assembleia Municipal a devida autorização para que este ponto da ordem de trabalhos fosse apresentado pelo chefe da Divisão de Infra-Estruturas e Ambiente, [nome], dado ser um ponto mais de ordem técnica.
 
 O chefe de divisão usou da palavra referindo que esta proposta será mais uma obrigação administrativa do que uma opção técnica ou política. Explicitando, referiu existir um mecanismo legal que permite a alteração simplificada dos PMOT (PDM, PU e planos de pormenor) e, assim, tratar muito pontualmente situações específicas, onde se enquadram as alterações aqui em apreciação.
 
@@ -236,6 +238,6 @@ Na área de terciário de Nabais, ao cruzamento da EN 330 com a EN 17, não são
 
 São permitidas operações de loteamento com uso para comércio e serviços ou ocupação de lotes já constituídos para a mesma utilização.
 
-Em termos de edificabilidade, é aplicado o disposto nas alíneas a) e c) do n.º 2 do presente artigo às áreas de terciário de Gouveia e Nabais, respectivamente.
+Em termos de edificabilidade, é aplicado o disposto nas alíneas a) e c) do n.º 2 do presente artigo às áreas de terciário de [nome], respectivamente.
 
 e) Quando se tratar de lotes ou prédios com construção, os direitos de reconstrução não poderão ser superiores aos que já existem, majorados até à cércea e alinhamento dos edifícios contíguos, sendo esta regra aplicável às áreas urbanas ou urbanizáveis identificadas nas alíneas a), b) e c) do n.º 2 do presente artigo."

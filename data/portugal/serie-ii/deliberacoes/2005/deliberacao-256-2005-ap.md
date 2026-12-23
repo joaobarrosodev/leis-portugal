@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 256/2005 - AP. - Por deliberação de 16 de Dezembro de 2004 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Francisco Eduardo Ferreira Ramalho, assistente de radiologia - concedida licença sem vencimento pelo período de 90 dias, com início a 1 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de radiologia - concedida licença sem vencimento pelo período de 90 dias, com início a 1 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Dezembro de 2004. - O Presidente da Comissão Instaladora, Luís Duarte.

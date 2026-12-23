@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Após a passagem pela educação pré-escolar, o 1.º ciclo do ensino básico co
 
 Face às dificuldades dos encarregados de educação em dar um acompanhamento total aos seus educandos, a câmara municipal dispõe de um serviço de refeições, do qual, as crianças do 1.º ciclo do ensino básico podem usufruir à semelhança do que acontece no ensino pré-escolar.
 
-Na elaboração do presente regulamento foi ouvido o Conselho Municipal de Educação, o qual aprovou, por consenso, a presente proposta de regulamento na sua reunião, realizada no dia 22 de Junho de 2004 em que estiveram presentes os seguintes elementos: presidente da Câmara Municipal de Alcanena, Luís Manuel Azevedo; vereador Daniel Café; representante dos presidentes das juntas de freguesia (Vila Moreira); representante da directora regional da DREL; representante do pessoal docente - ensino secundário público; representante do pessoal docente - ensino pré-escolar público; representante dos serviços de segurança social; representante dos serviços de emprego e formação profissional; representante das forças de segurança; representante do Cenformal; representante do ensino recorrente e educação extra-escolar.
+Na elaboração do presente regulamento foi ouvido o Conselho Municipal de Educação, o qual aprovou, por consenso, a presente proposta de regulamento na sua reunião, realizada no dia 22 de Junho de 2004 em que estiveram presentes os seguintes elementos: presidente da Câmara Municipal de Alcanena, Luís Manuel Azevedo; vereador [nome]; representante dos presidentes das juntas de freguesia (Vila Moreira); representante da directora regional da DREL; representante do pessoal docente - ensino secundário público; representante do pessoal docente - ensino pré-escolar público; representante dos serviços de segurança social; representante dos serviços de emprego e formação profissional; representante das forças de segurança; representante do Cenformal; representante do ensino recorrente e educação extra-escolar.
 
 ###### Artigo 1.º — Lei habilitante e âmbito
 
@@ -217,6 +219,6 @@ O não pagamento da mensalidade implicará a intervenção dos serviços sociais
 
 Este Regulamento entrará em vigor após a aprovação pela Assembleia Municipal percorridos os prazos legalmente estipulados.
 
-E eu, Isabel Maria Henriques Alves Louro, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 19 de Maio de 2005. - O Vice-Presidente da Câmara, Eduardo Marcelino Ramalho Camacho.

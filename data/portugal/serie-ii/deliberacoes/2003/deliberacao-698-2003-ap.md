@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 698/2003 - AP. - Por deliberação do conselho de administração de 26 de Março de 2003:
 
-Ana Cristina dos Santos Rodrigues Ferreira e Ana Paula Galamba Latourrette Martins, enfermeiras deste Hospital - autorizada a renovação do regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
+[nome], enfermeiras deste Hospital - autorizada a renovação do regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
 
-Carlos Alberto Almeida Martinho, técnico especialista de radiologia deste Hospital - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
+[nome], técnico especialista de radiologia deste Hospital - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
 
-Evelina Manuel Barbosa de Queiroz Alves, fisioterapeuta principal deste Hospital - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
+[nome], fisioterapeuta principal deste Hospital - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, no período de 1 de Abril a 31 de Dezembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

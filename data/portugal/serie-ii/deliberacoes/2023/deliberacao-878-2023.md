@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221277692:por
 title: Deliberação n.º 878/2023
 short_title: null
-summary: Subdelegação de competências na diretora coordenadora de Recursos Humanos, Dr.ª Elsa Cristina Pinto Barbosa Gomes
-  da Cruz Deus Vieira, para publicação de atos no Diário da República
+summary: Subdelegação de competências na diretora coordenadora de Recursos Humanos, Dr.ª [nome], para publicação de atos no
+  Diário da República
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ Considerando, por último, que nos termos do artigo 3.º do Regulamento de Publi
 
 O Conselho Diretivo deliberou:
 
-1 - Atribuir à Diretora Coordenadora da Direção de Recursos Humanos, Dra. Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira, a competência para, no âmbito de todos os procedimentos concursais para recrutamento e seleção de recursos humanos do Turismo de Portugal I. P., previamente aprovados por deliberação do Conselho Diretivo, proceder às necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão dos respetivos avisos, designadamente os relativos a abertura desses procedimentos, homologação de listas de ordenação final, despachos de designação e notas curriculares dos designados, em conformidade com os termos destes avisos previamente aprovados.
+1 - Atribuir à Diretora Coordenadora da Direção de Recursos Humanos, Dra. [nome], a competência para, no âmbito de todos os procedimentos concursais para recrutamento e seleção de recursos humanos do Turismo de Portugal I. P., previamente aprovados por deliberação do Conselho Diretivo, proceder às necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão dos respetivos avisos, designadamente os relativos a abertura desses procedimentos, homologação de listas de ordenação final, despachos de designação e notas curriculares dos designados, em conformidade com os termos destes avisos previamente aprovados.
 
-2 - Mais deliberou o Conselho Diretivo atribuir igualmente à Diretora Coordenadora da Direção de Recursos Humanos, Dra. Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira a competência para, no âmbito das deliberações do Conselho Diretivo tomadas ao abrigo do previsto nos n.os 3, 6, 7 e 8 do artigo 1.º dos Estatutos do Turismo de Portugal, I. P., aprovados em anexo à Portaria n.º 384/2015, de 26 de outubro da qual fazem parte integrante, proceder às necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão da reprodução dos respetivos despachos.
+2 - Mais deliberou o Conselho Diretivo atribuir igualmente à Diretora Coordenadora da Direção de Recursos Humanos, Dra. [nome] a competência para, no âmbito das deliberações do Conselho Diretivo tomadas ao abrigo do previsto nos n.os 3, 6, 7 e 8 do artigo 1.º dos Estatutos do Turismo de Portugal, I. P., aprovados em anexo à Portaria n.º 384/2015, de 26 de outubro da qual fazem parte integrante, proceder às necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão da reprodução dos respetivos despachos.
 
 3 - A presente deliberação produz efeitos imediatos, ficando ainda ratificados todos os atos praticados no âmbito da presente delegação desde 20 de junho de 2023.
 

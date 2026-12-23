@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 451/2004. - A firma RATIOPHARM - Comércio e Indústria de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Bromexina-Ratiopharm, xarope, 0,8 mg/ml, concedida em 21 de Abril de 1993, consubstanciada na autorização com o registo n.º 2173284;
+Bromexina-Ratiopharm, xarope, 0,8 mg/ml, concedida em 21 de Abril de 1993, consubstanciada na autorização com o registo n.º [número];
 
-Bromexina Xarope, xarope, 0,8 mg/ml, concedida em 21 de Abril de 1993, consubstanciada na autorização com o registo n.º 2663789;
+[nome], xarope, 0,8 mg/ml, concedida em 21 de Abril de 1993, consubstanciada na autorização com o registo n.º 2663789;
 
 requereu ao INFARMED a revogação dos mesmos.
 

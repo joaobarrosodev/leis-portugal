@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,13 +124,13 @@ f) Certificado de habilitações.
 
 8 - O júri que apreciará as candidaturas é designado pelo conselho científico, tendo a seguinte constituição:
 
-Presidente - Prof. Doutor António Santos Justo, professor catedrático da Faculdade de Direito da Universidade de Coimbra.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra.
 
 Vogais:
 
-Prof. Doutor Manuel Henrique Mesquita, professor associado da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor associado da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor João Calvão da Silva, professor associado da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor associado da Faculdade de Direito da Universidade de Coimbra.
 
 9 - Do curriculum vitae deverão constar:
 

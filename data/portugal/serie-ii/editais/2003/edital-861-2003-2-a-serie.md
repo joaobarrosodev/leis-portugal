@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,12 +164,12 @@ Presidente - Professor-coordenador Prof. Doutor João Pedro de Barros, president
 
 Vogais efectivos:
 
-Professor catedrático Prof. Doutor António Pedro Machado Gonçalves Dias, da Universidade de Coimbra.
+Professor catedrático Prof. Doutor [nome], da Universidade de Coimbra.
 
-Professor associado Prof. Doutor José Manuel Alves Tedim, da Universidade Portucalense.
+Professor associado Prof. Doutor [nome], da Universidade Portucalense.
 
-Professor-coordenador Prof. Doutor Alberto Manuel Vara Branco, da Escola Superior de Educação de Viseu.
+Professor-coordenador Prof. [nome], da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Professor associado Prof. Doutor Paulo Fernando Sequeira Varela Gomes, da Universidade de Coimbra.
+Vogal suplente - Professor associado Prof. Doutor [nome], da Universidade de Coimbra.
 
 10 de Julho de 2003. - O Presidente, João Pedro de Barros.

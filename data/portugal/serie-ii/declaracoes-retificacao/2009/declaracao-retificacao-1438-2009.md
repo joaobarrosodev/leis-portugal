@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -858,7 +860,7 @@ a) A superfície máxima de pavimento, acrescida das galerias exteriores públic
 
 b) A cércea máxima permitida é de 6,5 m acima da cota natural do terreno, sendo o limite máximo de pisos permitidos no número de dois, sem nenhum elemento na cobertura, não podendo a área do último piso ocupar mais de 60 % do piso inferior.
 
-8 - A construção do estabelecimento hoteleiro referido no número anterior, que se encontra em sobreposição com área beneficiada pelo aproveitamento hidroagrícola do Sotavento Algarvio, só é permitida desde que:
+8 - A construção do estabelecimento hoteleiro referido no número anterior, que se encontra em sobreposição com área beneficiada pelo aproveitamento hidroagrícola do [nome], só é permitida desde que:
 
 a) Tenha sido requerida a exclusão da área em causa e esta tenha sido superiormente autorizada e tornada eficaz pelo pagamento do respectivo montante compensatório, nos termos da legislação em vigor;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 534/2002 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a prorrogação do regime de horário acrescido, quarenta e duas horas semanais, pelo período de seis meses, com início em 1 de Agosto de 2001, aos seguintes enfermeiros:
 
-Ana Isabel R. Marques.
+[nome].
 
-Cármen Leonor B. Veríssimo.
+[nome].
 
-Evangelina Ribeiro Semeão.
+[nome].
 
-Ivo Nélson Batista Gomes.
+[nome].
 
-José Augusto G. Coincas.
+[nome].
 
-José Carlos Machado Ramalhete.
+[nome].
 
-Marcos Salvador S. Fernandes.
+[nome].
 
-Maria Helena G. Martins Soares.
+[nome].
 
-Maria Isabel Inácio Cunha.
+[nome].
 
-Maria Nazaré F. S. Gomes Gameiro.
+[nome].
 
-Miguela Oliveira.
+[nome].
 
-Verónica Rita Dias Coutinho.
+[nome].
 
 30 de Janeiro de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

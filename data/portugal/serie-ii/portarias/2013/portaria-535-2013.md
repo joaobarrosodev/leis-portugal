@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,55 +87,55 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de harmonia com a alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º ambos do mesmo estatuto, ingressar na categoria de oficiais, no posto de aspirante a oficial, os seguintes cadetes da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9103313, Joana Correia Vicente Firmo
+[número], [nome]
 
-9104913, João Miguel Correia Pedro
+[número], [nome]
 
-9104613, Rui Jorge Ramos Ferreira
+[número], [nome]
 
-9102713, Mafalda Guilherme Furtado Hipólito
+[número], [nome]
 
-9104313, José António Oliveira de Jesus Pires
+[número], [nome]
 
-9106013, Luís Miguel Monte Machado Relvas
+[número], [nome]
 
-9104513, Pedro Guilherme da Silva e Costa Braga
+[número], [nome]
 
-9104713, Bruno Miguel António Fernandes
+[número], [nome]
 
-9102513, Ana Miguel Gonçalves Carvalho
+[número], [nome]
 
-9102613, Inês Ferreira Ramos Barroso
+[número], [nome]
 
-9105113, Flávio Augusto Rocha Cardoso
+[número], [nome]
 
-9104813, Dinis da Silva Santos
+[número], [nome]
 
-9104013, Hugo Caspão Rodrigues
+[número], [nome]
 
-9103113, Joana Filipa Palmeira Rodrigues
+[número], [nome]
 
-9102913, Joana Rita Pinto Frazão Luís
+[número], [nome]
 
-9104413, Domingos Lobo Pinto de Sousa
+[número], [nome]
 
-9103413, Sílvia Carina Leal das Neves
+[número], [nome]
 
-9103013, Cátia Vanessa Passos Correia
+[número], [nome]
 
-9103513, Cláudia Patrícia Ramos Teles
+[número], [nome]
 
-9102813, Olga Sofia Gaboleiro Marques
+[número], [nome]
 
-9105213, Luís Miguel Gaspar Merca
+[número], [nome]
 
-9105513, Carlos Filipe Cândido Mália
+[número], [nome]
 
-9102113, Vera Luísa da Silva Matos
+[número], [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 11 de julho de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9100513 subtenente da classe de Técnicos Superiores Navais em Regime de Contrato Maria Teresa Gaspar Torres Gama.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] subtenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 22 de julho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

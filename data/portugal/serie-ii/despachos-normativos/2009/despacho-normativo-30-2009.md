@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ Ao abrigo do disposto no n.º 2 do artigo 1.º e nas alíneas d) e e) do n.º 2 
 
 2 - A dotação orçamental do PIT fixada no n.º 3.1 do despacho normativo n.º 20/2007, de 14 de Maio, é distribuída pelos anos de execução do Programa, tendo em conta a prorrogação de vigência referida no número anterior, podendo ser aumentada por despacho do membro do Governo com tutela sobre o sector.
 
-3 - É revogado o artigo 21.º do Regulamento da Linha de Apoio I - Território, Destinos e Produtos Turísticos do PIT, aprovado pelo despacho normativo n.º 20/2007, de 14 de Maio, e são alterados os artigos 1.º, 6.º, 9.º e 10.º do mesmo Regulamento, que passam a ter a seguinte redacção:
+3 - É revogado o artigo 21.º do Regulamento da Linha de Apoio I - Território, Destinos e Produtos Turísticos [nome], aprovado pelo despacho normativo n.º 20/2007, de 14 de Maio, e são alterados os artigos 1.º, 6.º, 9.º e 10.º do mesmo Regulamento, que passam a ter a seguinte redacção:
 
 «Artigo 1.º
 

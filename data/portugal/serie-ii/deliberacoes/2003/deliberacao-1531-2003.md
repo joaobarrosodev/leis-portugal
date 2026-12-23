@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Deliberação n.º 1531/2003. - Por deliberação do conselho superior do Ministério Público de 16 de Julho de 2003:
 
-Licenciado José António Barreto Nunes, procurador-geral-adjunto - nomeado, em comissão de serviço, vogal no Conselho Consultivo da Procuradoria-Geral da República. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto - nomeado, em comissão de serviço, vogal no Conselho Consultivo da Procuradoria-Geral da República. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 Prazo para aceitação da nomeação - cinco dias.
 

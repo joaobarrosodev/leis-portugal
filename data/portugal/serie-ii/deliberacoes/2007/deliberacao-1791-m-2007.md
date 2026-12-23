@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:1134848:por
-title: Deliberação n.º 1791-M/2007
+title: Deliberação n.º 1791-M/[número]
 short_title: null
 summary: Regulamento do ciclo de estudos conducente ao grau de mestre em Medicina e Oncologia Molecular
 jurisdiction: portugal
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
   errors: []
 ---
 
-# Deliberação n.º 1791-M/2007
+# Deliberação n.º 1791-M/[número]
 
 Por deliberação da Secção Permanente do Senado, em reunião de 25 de Outubro de 2006, sob proposta do Conselho Científico da Faculdade de Medicina da Universidade do Porto, foi aprovada a adequação do curso de Mestrado em Medicina e Oncologia Molecular da Faculdade de Medicina desta Universidade, ao regime fixado pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, passando a designar-se por ciclo de estudos conducente ao grau de mestre em Medicina e Oncologia Molecular, da Faculdade de Medicina desta Universidade, registado pela Direcção Geral do Ensino Superior sob o n.º R/B-AD-852/2007, sujeito ao seguinte Regulamento:
 

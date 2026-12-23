@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Em reunião de 7 de julho de 2025, e considerado a alteração de um dos seus membros, o Conselho de Gestão da Faculdade de Medicina Dentária da Universidade de Lisboa resolve deliberar, ao abrigo do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do artigo 51.º dos Estatutos da Faculdade, homologados pelo Despacho n.º 5075/2014, publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril e nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, o seguinte:
 
-1 - Sendo um ato de administração ordinária a autorização de pagamento de despesas que estejam devidamente autorizadas e em condições de ser processadas, delegar a competência para autorizar pagamentos na Diretora Executiva, Ângela Maria Roque de Matos Noiva Gonçalves, devendo os mesmos ser posteriormente homologados pelos restantes membros do Conselho de Gestão;
+1 - Sendo um ato de administração ordinária a autorização de pagamento de despesas que estejam devidamente autorizadas e em condições de ser processadas, delegar a competência para autorizar pagamentos na Diretora Executiva, [nome], devendo os mesmos ser posteriormente homologados pelos restantes membros do Conselho de Gestão;
 
 2 - Delegar, igualmente, na Diretora Executiva, o seguinte:
 
@@ -114,7 +116,7 @@ f) Autorizar a devolução de verbas recebidas e não devidas;
 
 g) Outorgar contratos de cedência de espaços, nomeadamente do Auditório Professor Simões dos Santos e outros, com respeitos pelas regras e valores aprovados;
 
-3 - Delegar no Diretor Clínico, Professor Doutor João Manuel Aquino Marques o seguinte:
+3 - Delegar no Diretor Clínico, Professor Doutor [nome] o seguinte:
 
 a) Autorizar a alteração dos planos de tratamento médico que impliquem alteração de valores a cobrar pelos atos médicos;
 

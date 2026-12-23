@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2361251:por
 title: Portaria n.º 2/2012
 short_title: null
-summary: Abate ao QP do Tenente de Cavalaria NIM 23089293, Valter Carvalho
+summary: Abate ao QP do Tenente de Cavalaria NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 2/2012
 
-Por portaria de 6 de Dezembro de 2011 do Exmo Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 2202/2011 de 19JAN11 de S. Ex.ª o GEN CEME, inserto no Diário da República, 2.ª série, n.º 21, de 31JAN11, foi abatido aos Quadros Permanentes o TEN CAV NIM 23089293 Valter Miguel Costa de Melo Carvalho da EPC, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 1 de Dezembro de 2011, por o ter requerido.
+Por portaria de 6 de Dezembro de 2011 do Exmo Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 2202/2011 de 19JAN11 de S. Ex.ª o GEN CEME, inserto no Diário da República, 2.ª série, n.º 21, de 31JAN11, foi abatido aos Quadros Permanentes o TEN CAV NIM [número] [nome], nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 1 de Dezembro de 2011, por o ter requerido.
 
 22 de Dezembro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

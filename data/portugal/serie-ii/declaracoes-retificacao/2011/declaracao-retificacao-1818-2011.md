@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1818/2011
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 15800/2011 no Diário da República, 2.ª série, n.º 223, 21 de Novembro de 2011, rectifica-se que Ana João Neves Pereira Fernandes Romana, equiparada a assistente do 1.º triénio, em regime de tempo integral, pelo período de 1 de Agosto de 2011 a 22 de Fevereiro de 2012, para a Escola Superior de Educação de Ciências de Sociais, foi contratada para a Escola Superior de Artes e Design de Caldas da Rainha, do Instituto Politécnico de Leiria.
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 15800/2011 no Diário da República, 2.ª série, n.º 223, 21 de Novembro de 2011, rectifica-se que [nome], equiparada a assistente do 1.º triénio, em regime de tempo integral, pelo período de 1 de Agosto de 2011 a 22 de Fevereiro de 2012, para a Escola Superior de Educação de Ciências de Sociais, foi contratada para a Escola Superior de Artes e Design de Caldas da Rainha, do Instituto Politécnico de Leiria.
 
 21 de Novembro de 2011. - O Presidente, Nuno André Oliveira Mangas Pereira.
 

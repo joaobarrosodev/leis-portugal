@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 897/2002 - AP. - Por despacho da administradora-delegada do Hospital de Santa Marta de 19 de Fevereiro de 2002:
 
-Ana Maria Malheiros Galamba, técnica especialista de farmácia do quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 11 de Janeiro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de farmácia do quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 11 de Janeiro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Fevereiro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e com o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe do Serviço Técnico os seguintes militares:
 
-500886 SAJ ETA João Pedro Heleno Marques Vieira;
+[número] SAJ ETA [nome];
 
-9307194 1SAR ETI Sérgio José Lopes Cordeiro;
+[número] 1SAR [nome];
 
-918990 1SAR ETI César Manuel Bastos Monsanto;
+[número] 1SAR [nome];
 
-9339294 1SAR ETI Pedro Miguel Teixeira Lourenço;
+[número] 1SAR [nome];
 
-6309792 1SAR ETS Nuno Miguel dos Santos Pereira da Costa;
+[número] 1SAR ETS [nome];
 
-430194 1SAR ETA João Miguel Gameiro Correia Ratinho;
+[número] 1SAR ETA [nome];
 
-911589 1SAR ETS Fernando Manuel Marques Lopes;
+[número] 1SAR ETS [nome];
 
-9313594 1SAR ETC Luís Alfredo Da Costa Martins Correia;
+[número] 1SAR ETC [nome];
 
-917388 1SAR MQ Paulo Alexandre Guerreiro Marteniano;
+[número] 1SAR MQ [nome];
 
-155690 1SAR ETC Paulo Alexandre Rodrigues de Azevedo;
+[número] 1SAR ETC [nome];
 
-217990 1SAR MQ Carlos Manuel Ferreiro Marques;
+[número] 1SAR MQ [nome];
 
 no posto de subtenente, a contar de 01 de Outubro de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, do novo posto, para efeitos do número 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto nos números 2 e 4 do artigo 12.º do Decreto-Lei número 328/99, de 18 de Agosto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9102604 subtenente da classe do Serviço Técnico Artur Guilherme Torrão da Luz Neto.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe do Serviço Técnico [nome].
 
 9 de Dezembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

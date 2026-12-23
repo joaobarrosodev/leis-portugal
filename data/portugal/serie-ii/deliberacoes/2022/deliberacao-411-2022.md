@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,25 +90,25 @@ validation:
 
 Considerando que o [Decreto-Lei n.º 113/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938), de 14 de dezembro, estabelece os princípios gerais e as regras da organização e funcionamento dos serviços de saúde mental e o artigo 13.º, determina que as Administrações Regionais de Saúde devem assegurar a implementação e acompanhamento do Plano Regional para a Saúde Mental e, consequentemente, a nomeação de uma Coordenação Regional de Saúde Mental, foi deliberado pelo Conselho Diretivo, em reunião datada de 17.02.2022, nomear nos termos propostos, e pelo período de 3 (três) anos, em analogia com o n.º 4 do artigo 9.º do decreto-lei em apreço, para a Coordenação Regional de Saúde Mental da Administração Regional de Saúde, com produção de efeitos a 2 de março de 2022, os seguintes profissionais:
 
-Dr.ª Maria Paula Andrade Santos Vilallonga, assistente graduada de medicina geral e familiar, do Agrupamento de Centros de Saúde Algarve II - Barlavento;
+Dr.ª [nome], assistente graduada de medicina geral e familiar, do Agrupamento de Centros de Saúde Algarve II - Barlavento;
 
-Dr.ª Flávia Severino Polido, assistente de psiquiatria, do Centro Hospitalar Universitário do Algarve, E. P. E.;
+Dr.ª [nome], assistente de psiquiatria, do Centro Hospitalar Universitário do Algarve, E. P. E.;
 
-Dr. Orlando António Guete Tur, assistente graduado de psiquiatria do Centro Hospitalar Universitário do Algarve, E. P. E.;
+Dr. [nome], assistente graduado de psiquiatria do Centro Hospitalar Universitário do Algarve, E. P. E.;
 
-Dr. Pedro Nuno Almeida Dias, psiquiatra da infância e adolescência do Centro Hospitalar Universitário do Algarve, E. P. E.;
+Dr. [nome], psiquiatra da infância e adolescência do Centro Hospitalar Universitário do Algarve, E. P. E.;
 
-Enfermeira Maria Manuela Reis Raposa Fernandes, enfermeira especialista em enfermagem de saúde mental e psiquiátrica, da Administração Regional de Saúde do Algarve, I. P.;
+Enfermeira [nome], enfermeira especialista em enfermagem de saúde mental e psiquiátrica, da Administração Regional de Saúde do Algarve, I. P.;
 
-Dr.ª Natacha Pequito Sofio Pereira Gonçalves, técnica superior de saúde, assistente da área de psicologia clínica do Agrupamento de Centros de Saúde Algarve I - Central;
+Dr.ª [nome], técnica superior de saúde, assistente da área de psicologia clínica do Agrupamento de Centros de Saúde Algarve I - Central;
 
-Dr.ª Ana Maria Martins Ventura, técnica superior de Serviço Social, do Centro Hospitalar Universitário do Algarve, E. P. E.;
+Dr.ª [nome], técnica superior de Serviço Social, do Centro Hospitalar Universitário do Algarve, E. P. E.;
 
-Dr.ª Maria Eduarda Silva Tavares, técnica de diagnóstico e terapêutica, área de terapia ocupacional do Centro Hospitalar Universitário do Algarve, E. P. E.;
+Dr.ª [nome], técnica de diagnóstico e terapêutica, área de terapia ocupacional do Centro Hospitalar Universitário do Algarve, E. P. E.;
 
-Dr.ª Maria Clara Lopes Elias Garcia, assistente graduada da especialidade de saúde pública da Administração Regional de Saúde do Algarve, I. P.
+Dr.ª [nome], assistente graduada da especialidade de saúde pública da Administração Regional de Saúde do Algarve, I. P.
 
-A Coordenação Regional de Saúde Mental é operacionalizada pela Dr.ª Maria do Carmo Rosa da Cruz, assistente hospitalar graduada de psiquiatria, Diretora do Serviço de Psiquiatria de Portimão do Centro Hospitalar Universitário do Algarve, E. P. E., nomeada por deliberação do Conselho Diretivo de 17 de fevereiro de 2022.
+A Coordenação Regional de Saúde Mental é operacionalizada pela Dr.ª [nome], assistente hospitalar graduada de psiquiatria, Diretora do Serviço de Psiquiatria de Portimão do Centro Hospitalar Universitário do Algarve, E. P. E., nomeada por deliberação do Conselho Diretivo de 17 de fevereiro de 2022.
 
 14 de março de 2022. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

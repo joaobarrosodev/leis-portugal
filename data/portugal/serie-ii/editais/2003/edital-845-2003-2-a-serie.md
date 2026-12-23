@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 845/2003 (2.ª série)
 
-Edital n.º 845/2003 (2.ª série). - Por despacho do Presidente do conselho científico, proferido por delegação, na reunião da comissão coordenadora de 18 de Junho de 2003, foram nomeados os seguintes professores para fazerem parte do júri de equivalência ao grau de mestre, na especialidade de Microbiologia Médica, da Licenciada Carla Íris Cadima Couto:
+Edital n.º 845/2003 (2.ª série). - Por despacho do Presidente do conselho científico, proferido por delegação, na reunião da comissão coordenadora de 18 de Junho de 2003, foram nomeados os seguintes professores para fazerem parte do júri de equivalência ao grau de mestre, na especialidade de Microbiologia Médica, da Licenciada [nome]:
 
-Presidente - Prof.ª Doutora Maria Wanda Fernandes de Freitas Canas Ferreira, do Instituto de Higiene e Medicina Tropical, da Universidade Nova de Lisboa.
+Presidente - Prof.ª [nome], do Instituto de Higiene e Medicina Tropical, da Universidade Nova de Lisboa.
 
 Vogais:
 
-Prof.ª Doutora Maria Helena Baptista Lourenço Diniz, da Faculdade de Farmácia da Universidade de Lisboa.
+Prof.ª [nome], da Faculdade de Farmácia da Universidade de Lisboa.
 
-Prof. Doutor Ricardo Manuel Soares Parreira, do Instituto de Higiene e Medicina Tropical, da Universidade Nova de Lisboa.
+Prof. [nome], do Instituto de Higiene e Medicina Tropical, da Universidade Nova de Lisboa.
 
 24 de Junho de 2003. - O Presidente do Conselho Científico, Virgílio Estólio do Rosário.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 9/2000 (2.ª série). - Por portaria de 7 de Dezembro de 1999 do GEN CEME, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto, o seguinte militar:
 
-MAJ MED 05338265, Paulo dos Santos Antunes Ferreira.
+MAJ MED [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Dezembro de 1999, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Mantém-se na situação de adido ao quadro, nos termos do n.º 1 da [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), pelo que, de acordo com o artigo 192.º do EMFAR, após a promoção, não encerra a vaga do TCOR MED 00395873, António José Ventura Estriga, que foi promovido ao posto imediato.
+Mantém-se na situação de adido ao quadro, nos termos do n.º 1 da [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), pelo que, de acordo com o artigo 192.º do EMFAR, após a promoção, não encerra a vaga do TCOR MED [número], [nome], que foi promovido ao posto imediato.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR MED 03924374, Joaquim Reis de Jesus.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR MED [número], [nome].
 
 9 de Dezembro de 1999. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 372/2010
 
-Rectifica-se que por ter saído com inexactidão no despacho n.º 2858/2010, publicado no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2010, onde se lê «620 - Nuno Miguel Alexandre Carvalho - 15/05/2008» deve ler-se «620 - Nuno Miguel Alexandre Carvalho - 15/05/2009».
+Rectifica-se que por ter saído com inexactidão no despacho n.º 2858/2010, publicado no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2010, onde se lê «620 - [nome] - 15/05/2008» deve ler-se «620 - [nome] - 15/05/2009».
 
-Data: 18/02/2010. - Nome: José Filipe Rosado e Silva, Cargo: Director.
+Data: 18/02/2010. - Nome: [nome]: Director.
 
 202932187

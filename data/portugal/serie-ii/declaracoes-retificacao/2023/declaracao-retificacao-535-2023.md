@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Declara-se que o [Aviso n.º 12131/2023](https://diariodarepublica.pt/dr/detalhe
 
 Onde se lê:
 
-«12.º Maria do Carmo Cardoso Morais Lessa Silva - 13,48 valores
+«12.º [nome] - 13,48 valores
 
-13.º Sofia Isabel Macário Dias Osório - 13,68 valores»
+13.º [nome] - 13,68 valores»
 
 deve ler-se:
 
-«12.º Sofia Isabel Macário Dias Osório - 13,68 valores
+«12.º [nome] - 13,68 valores
 
-13.º Maria do Carmo Cardoso Morais Lessa Silva - 13,48 valores»
+13.º [nome] - 13,48 valores»
 
 3 de julho de 2023. - O Presidente do Conselho de Administração, Rui Nuno Machado Guimarães.
 

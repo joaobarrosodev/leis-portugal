@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Esses obstáculos apelam a respostas práticas e concertadas por parte dos respo
 
 O desconhecimento das línguas constitui certamente o principal entrave à mobilidade. A fraca aprendizagem de línguas estrangeiras apresenta-se como factor de isolamento e compromete seriamente o desenvolvimento de competências de empregabilidade, interculturalidade e interacção social.
 
-Mas, por outro lado, a nível académico, a acção dos agentes educativos como mobilizadores e multiplicadores de informação reveste-se de particular importância. "Se os jovens não praticam mais a mobilidade é talvez porque as pessoas encarregadas da respectiva formação não estão elas próprias convencidas das vantagens que representa", afirma Bengt Nilsson, da Associação Europeia para a Educação Internacional.
+Mas, por outro lado, a nível académico, a acção dos agentes educativos como mobilizadores e multiplicadores de informação reveste-se de particular importância. "Se os jovens não praticam mais a mobilidade é talvez porque as pessoas encarregadas da respectiva formação não estão elas próprias convencidas das vantagens que representa", afirma [nome], da Associação Europeia para a Educação Internacional.
 
 Os obstáculos à mobilidade tocam, ainda, domínios tão diversos como o reconhecimento dos programas de estudo, dos diplomas e qualificações, a igualdade de oportunidades ou os que competem ao Estado, como a segurança social.
 
@@ -122,7 +124,7 @@ Apesar do apoio à mobilidade dever ser extensivo a todos os agentes educativos,
 
 Num contexto de reforço da "sociedade da informação e do conhecimento", a educação tem de acompanhar o rápido processo de internacionalização da sociedade, fomentando, nomeadamente, a cooperação entre as instituições. Esta estratégia passa pelo incentivo à inovação e pela promoção da mobilidade académica, sobretudo, de estudantes, tendo em vista a melhoria, a transparência e o reconhecimento de estudos e habilite. Os estudantes têm a beneficiar com o alargamento de oportunidades educativas e de formação que lhes permitam o contacto com outras realidades, que lhes facilitam a compreensão dos fenómenos de globalização e de competitividade com que as sociedades actuais estão confrontadas.
 
-A exiguidade dos apoios financeiros concedidos pelos programas comunitários, designadamente Sócrates/ERASMUS e Leonardo da Vinci, e a sua inexistência no programa nacional Vasco da Gama justificam, entretanto, a necessidade de adopção de medidas de apoio institucional à mobilidade dos estudantes das escolas do Instituto Politécnico de Santarém.
+A exiguidade dos apoios financeiros concedidos pelos programas comunitários, designadamente Sócrates/[nome], e a sua inexistência no programa nacional Vasco da Gama justificam, entretanto, a necessidade de adopção de medidas de apoio institucional à mobilidade dos estudantes das escolas do Instituto Politécnico de Santarém.
 
 Assim, é adoptado o presente regulamento, para vigorar no Instituto Politécnico de Santarém.
 
@@ -138,7 +140,7 @@ Objecto
 
 Estudantes elegíveis
 
-Podem candidatar-se ao apoio institucional os estudantes com o estatuto ERASMUS, os estudantes aceites no âmbito do Programa Vasco da Gama, bem como os estudantes com o estatuto de outro programa comunitário aplicável ao ensino superior, nomeadamente, o Leonardo da Vinci ou outro tipo de intercâmbios abrangidos por acordos de cooperação.
+Podem candidatar-se ao apoio institucional os estudantes com o estatuto ERASMUS, os estudantes aceites no âmbito do Programa Vasco da Gama, bem como os estudantes com o estatuto de outro programa comunitário aplicável ao ensino superior, nomeadamente, o [nome] ou outro tipo de intercâmbios abrangidos por acordos de cooperação.
 
 3.º
 
@@ -264,7 +266,7 @@ http:citizens.eu.int
 
 http:europa.eu.int/scadplus/citizens/pt/inter.htm
 
-DG Educação e Cultura - o sítio da Direcção-Geral Educação e Cultura, da Comissão Europeia, contém informações sobre os programas Sócrates, Leonardo da Vinci e Juventude, mas também sobre o reconhecimento para fins académicos e profissionais:
+DG Educação e Cultura - o sítio da Direcção-Geral Educação e Cultura, da Comissão Europeia, contém informações sobre os programas Sócrates, [nome], mas também sobre o reconhecimento para fins académicos e profissionais:
 
 http:www.europa.eu.int/comm/dgs/
 

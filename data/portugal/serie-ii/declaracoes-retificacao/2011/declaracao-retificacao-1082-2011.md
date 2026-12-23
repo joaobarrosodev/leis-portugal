@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Para os devidos efeitos se declara que o aviso n.º 11940/2011, publicado no Di�
 
 Em 10, a), (2), (b) onde se lê «Até à data de início das provas psicotécnicas - os documentos referidos no n.º 9, alínea b), pontos (1), (3) e (4).» deve ler-se «Até à data de início das provas psicotécnicas - os documentos referidos no n.º 9, alínea a), ponto (4) e os documentos referidos no n.º 9), alínea b), pontos (1), (2) e (4).»
 
-28 de Junho de 2011. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+28 de Junho de 2011. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 204852365

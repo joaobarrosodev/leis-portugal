@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Declaração de retificação do [Aviso n.º 3112/2025/2](https://diariodarepubl
 
 Assim, no n.º 12 do [Aviso n.º 3112/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3112-2025-905851980), na composição do júri, onde se lê:
 
-«Doutor Jorge Manuel Simão Alves Correia, Professor Catedrático da Escola de Arquitetura da Universidade do Minho;»
+«Doutor [nome], Professor Catedrático da Escola de Arquitetura da Universidade do Minho;»
 
 deve ler-se:
 
-«Doutor Jorge Manuel Simão Alves Correia, Professor Catedrático da Escola de Arquitetura, Arte e Design da Universidade do Minho;»
+«Doutor [nome], Professor Catedrático da Escola de Arquitetura, Arte e Design da Universidade do Minho;»
 
 9 de maio de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

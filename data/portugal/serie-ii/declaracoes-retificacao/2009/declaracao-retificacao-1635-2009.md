@@ -4,8 +4,7 @@ id: pt:dre:1840167:por
 title: Declaração de Rectificação n.º 1635/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 14168/2009, publicado no Diário da República, 2.ª série, n.º 119, de 23 de
-  Junho de 2009, referente ao contrato de trabalho em funções publicas, por tempo indeterminado, do Professor Auxiliar Doutor
-  Paulo Santos Conceição
+  Junho de 2009, referente ao contrato de trabalho em funções publicas, por tempo indeterminado, do Professor Auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexactidão o despacho (extracto) n.º 14 168/2009, publicado no Diário da República, 2.ª série, n.º 119, de 23 de Junho de 2009, p. 24581, onde se lê:
 
-Por despacho de 4 de Junho de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no Diário da República, 2.ª série n.º 12, de 17 de Janeiro de 2007, foi autorizada a celebração de contrato de Trabalho em Funções Públicas, por tempo indeterminado, ao Doutor Paulo Santos Conceição, ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, como Professor Auxiliar, com efeitos a partir de 5 de Março de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do ECDU. Este docente está posicionado no 1.º escalão índice 195 da carreira remuneratória do pessoal docente Universitário (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
+Por despacho de 4 de Junho de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no Diário da República, 2.ª série n.º 12, de 17 de Janeiro de 2007, foi autorizada a celebração de contrato de Trabalho em Funções Públicas, por tempo indeterminado, ao Doutor [nome], ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, como Professor Auxiliar, com efeitos a partir de 5 de Março de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do ECDU. Este docente está posicionado no 1.º escalão índice 195 da carreira remuneratória do pessoal docente Universitário (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
 
 deve ler-se:
 
-"Por despacho de 4 de Junho de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no Diário da República, 2.ª série n.º 12, de 17 de Janeiro de 2007, foi nomeado definitivamente o Doutor Paulo Santos Conceição, Professor Auxiliar desta Faculdade, com efeitos a partir de 5 de Março de 2009, e consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionado no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas)".
+"Por despacho de 4 de Junho de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no Diário da República, 2.ª série n.º 12, de 17 de Janeiro de 2007, foi nomeado definitivamente o Doutor [nome], Professor Auxiliar desta Faculdade, com efeitos a partir de 5 de Março de 2009, e consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionado no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas)".
 
 29 de Junho de 2009. - A Chefe da Divisão de Recursos Humanos, Maria Emília Santos Silva.
 

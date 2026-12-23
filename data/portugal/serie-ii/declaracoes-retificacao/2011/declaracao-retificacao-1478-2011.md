@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1478/2011
 
-Por ter saído com inexactidão o aviso n.º 18243/2011, no Diário da República, 2.ª série, n.º 178, de 15 de Setembro de 2011, rectifica-se que onde se lê «1 - [...]o procedimento concursal para preenchimento de 2 postos de trabalho em regime de contrato de trabalho a termo resolutivo certo a tempo parcial.» e «5 - Número de contratos: 2 contratos de 2 horas diárias (Casal Barbas e Freixofeira) até 16 de Dezembro de 2011.» deve ler-se «1 - [...]o procedimento concursal para preenchimento de 11 postos de trabalho em regime de contrato de trabalho a termo resolutivo certo a tempo parcial.» e «5 - Número de contratos: dois contratos de duas horas diárias (Casal Barbas e Freixofeira) até 16 de Dezembro de 2011, oito contratos a quatro horas diárias e um contrato a três horas diárias (outras escolas do Agrupamento), até 31 de Outubro de 2011.».
+Por ter saído com inexactidão o aviso n.º 18243/2011, no Diário da República, 2.ª série, n.º 178, de 15 de Setembro de 2011, rectifica-se que onde se lê «1 - [...]o procedimento concursal para preenchimento de 2 postos de trabalho em regime de contrato de trabalho a termo resolutivo certo a tempo parcial.» e «5 - Número de contratos: 2 contratos de 2 horas diárias ([nome]) até 16 de Dezembro de 2011.» deve ler-se «1 - [...]o procedimento concursal para preenchimento de 11 postos de trabalho em regime de contrato de trabalho a termo resolutivo certo a tempo parcial.» e «5 - Número de contratos: dois contratos de duas horas diárias ([nome]) até 16 de Dezembro de 2011, oito contratos a quatro horas diárias e um contrato a três horas diárias (outras escolas do Agrupamento), até 31 de Outubro de 2011.».
 
 22 de Setembro de 2011. - A Directora, Paula Sofia Assis Antunes Martins.
 

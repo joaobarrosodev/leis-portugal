@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1251216:por
 title: Deliberação n.º 2001/2011
 short_title: null
-summary: Autorizada a renovação da comissão de serviço da Dr.ª Graça Maria Pessa Batista dos Santos Costa
+summary: Autorizada a renovação da comissão de serviço da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 9 de Maio de 2011:
 
-Dr.ª Graça Maria Pessa Batista dos Santos Costa - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Clínica Forense da Delegação do Centro do INML, I. P., com efeitos a partir de 12 de Julho de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Dr.ª [nome] - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Clínica Forense da Delegação do Centro do INML, I. P., com efeitos a partir de 12 de Julho de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 30 de Setembro de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1679/2000 - AP
 
-Deliberação n.º 1679/2000 - AP. - Por deliberações de 20 de Julho e de 23 de Agosto de 2000 dos conselhos de administração dos Hospitais de São Pedro Gonçalves Telmo, Peniche, e Dr. Francisco Zagalo, Ovar, respectivamente, foi autorizada a renovação da requisição da técnica de dietética Isabel Maria Vítor Vieira Andrade neste Hospital, com efeitos a partir de 1 de Setembro de 2000.
+Deliberação n.º 1679/2000 - AP. - Por deliberações de 20 de Julho e de 23 de Agosto de 2000 dos conselhos de administração dos Hospitais de São Pedro [nome], Peniche, e Dr. [nome], Ovar, respectivamente, foi autorizada a renovação da requisição da técnica de dietética [nome] neste Hospital, com efeitos a partir de 1 de Setembro de 2000.
 
 11 de Setembro de 2000. - O Administrador-Delegado, Fernando Neto.

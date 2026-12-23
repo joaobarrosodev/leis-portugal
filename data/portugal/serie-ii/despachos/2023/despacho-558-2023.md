@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,127 +96,127 @@ validation:
 
 ACES Grande Porto III - Maia/Valongo, com efeitos a 01/07/2022:
 
-Dr.ª Mariana Cardoso Mota, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Cávado III - Barcelos/Esposende: com efeitos a 01/06/2022:
 
-Dr.ª Marina Manuela Dias Mesquita, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 Com efeitos a 01/08/2022:
 
-Dr.ª Marta Silva Lemos, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto V - Porto Ocidental, com efeitos a 13/09/2022:
 
-Dr.ª Helena Beatriz Vaz Martins, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ULS de Matosinhos, com efeitos a 03/08/2022:
 
-Dr.ª Vera Ferreira Cordeiro Pinheiro, Assistente da Carreira Especial Médica de Saúde Pública.
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública.
 
 2 - Nos termos do disposto no n.º 10 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, renovo a comissão de serviço, dos seguintes Delegados de Saúde, por proposta do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., ouvidos os Diretores Executivos dos ACES/Conselho de Administração das ULS, a que se encontram afetos e parecer favorável dos Delegados de Saúde Coordenadores e da Delegada de Saúde Regional do Norte:
 
 ACES Entre Douro e Vouga I - Feira/Arouca: com efeitos a 13/09/2022:
 
-Dr.ª Ana Carolina Alheira Ribeirinho Baptista de Oliveira, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 Com efeitos a 30/11/2022:
 
-Dr. Bernardo Luís Mateiro Gomes, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto IV - Póvoa de Varzim/Vila do Conde, com efeitos a 13/09/2022:
 
-Dr.ª Alice João Ramires dos Reis Maia, Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública.
+Dr.ª [nome], Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública.
 
 ACES Alto Trás-os-Montes - Alto Tâmega e Barroso, com efeitos a 13/09/2022:
 
-Dr.ª Maria Rosa Rodriguez Crespo, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ACES Tâmega I - Baixo Tâmega, com efeitos a 13/09/2022:
 
-Dr. Albino Rui Miranda Natividade, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
 ACES Tâmega III - Vale do Sousa Norte, com efeitos a 13/09/2022:
 
-Dr. António José Machado Rei Neto, Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto VI - Porto Oriental, com efeitos a 13/09/2022:
 
-Dr.ª Maria de Lurdes Araújo Maio Gonçalves, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto VIII - Espinho/Gaia, com efeitos a 03/02/2023:
 
-Dr. João Manuel Torres Moreira, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Famalicão, com efeitos a 13/09/2022:
 
-Dr. Manuel António da Silva Dias, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
-Dr. Eduardo José Soares Esteves Gouveia, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Alto Ave, com efeitos a 15/10/2022:
 
-Dr.ª Alexandra Paula Rodrigues da Luz Silva Santos, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ACES Cávado III - Barcelos/Esposende, com efeitos a 03/02/2023:
 
-Dr. David Emanuel Nascimento Moreira, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto II - Gondomar, com efeitos a 13/09/2022:
 
-Dr.ª Catarina da Conceição Fonseca Guimarães, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
-Dr.ª Rosabela da Silva Dias Baptista, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ACES Douro I - Marão e Douro Norte, com efeitos a 13/09/2022:
 
-Dr. Vítor Manuel Canilhas Correia, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
-Dr. Fernando António Guedes Marques, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
-Dr. Carlos Manuel Jesus Alves, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
 ULS do Alto Minho, com efeitos 02/04/2020:
 
-Dr.ª Lígia Elsa Esteves e Sá, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 Com efeitos 13/09/2022:
 
-Dr. Humberto Elísio Andrade Faria, Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
 
-Dr. Luís José da Rocha Freixo, Assistente Graduado da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública;
 
-Dr.ª Maria da Assunção Machado Pinto Frutuoso, Assistente Graduada da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada da Carreira Especial Médica de Saúde Pública;
 
 ULS de Matosinhos, com efeitos a 02/10/2022:
 
-Dr. Gustavo Gaspar Peixoto Duarte, Assistente da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente da Carreira Especial Médica de Saúde Pública;
 
 ULS do Nordeste, com efeitos a 02/05/2022:
 
-Dr.ª Cristiana Andreia Rabaçal Silva, Assistente da Carreira Especial Médica de Saúde Pública.
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública.
 
 3 - Nos termos do disposto no n.º 10 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, renovo a comissão de serviço dos Delegados de Saúde Coordenadores nos Agrupamentos de Centros de Saúde (ACES) infra referidos, sob proposta do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., ouvidos os Diretores Executivos dos ACES, a que se encontram afetos e parecer favorável da Delegada de Saúde Regional do Norte:
 
 ACES Cávado I - Braga, com efeitos a 14/10/2022:
 
-Dr. João Manuel de Barros Figueiredo da Cruz, Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
+Dr. [nome], Assistente Graduado Sénior da Carreira Especial Médica de Saúde Pública;
 
 ACES Douro I - Marão e Douro Norte, com efeitos a 14/10/2022:
 
-Dr.ª Maria Cristina Fonseca e Sousa, Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto V - Porto Ocidental, com efeitos a 14/10/2022:
 
-Dr.ª Delfina da Luz Meneses Rebelo Antunes Ferreira da Silva, Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto VI - Porto Oriental, com efeitos a 14/10/2022:
 
-Dr.ª Eduarda Maria de Oliveira Ferreira, Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
+Dr.ª [nome], Assistente Graduada Sénior da Carreira Especial Médica de Saúde Pública;
 
 ACES Grande Porto VII - Gaia, com efeitos a 14/10/2022:
 
-Dr. José Eduardo de Magalhães Rola, Assistente Graduado da Carreira Especial Médica de Saúde Pública.
+Dr. [nome], Assistente Graduado da Carreira Especial Médica de Saúde Pública.
 
 21 de dezembro de 2022. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

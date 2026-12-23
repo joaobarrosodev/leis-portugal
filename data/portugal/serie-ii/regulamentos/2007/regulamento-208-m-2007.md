@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:2967192:por
-title: Regulamento n.º 208-M/2007
+title: Regulamento n.º 208-M/[número]
 short_title: null
 summary: Regulamento do Curso de Mestrado em Literatura e Cultura Portuguesas
 jurisdiction: portugal
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
   errors: []
 ---
 
-# Regulamento n.º 208-M/2007
+# Regulamento n.º 208-M/[número]
 
 Nos termos da deliberação n.º 11/07 do senado universitário, aprovada em sessão de 31 de Maio de 2007, e ao abrigo do disposto no artigo 43.º do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de Fevereiro, e do artigo 26.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, e do despacho n.º 6110/2007 (2.ª série), de 26 de Março, homologo o Regulamento do Curso de Mestrado em Literatura e Cultura Portuguesas (registo n.º R/B-AD-480/2007, aprovado pelo conselho científico da Universidade Aberta em 2 de Maio de 2007 (deliberação n.º 148/07).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ Da área de investigação fazem ainda parte as Unidades de Investigação ou p�
 
 3.2.3 - Departamentos
 
-3.2.3.1 - A estrutura organizativa de base de todos os docentes e investigadores da FMH reside nos Departamentos e nas Secções Autónomas. Actualmente na FMH existem 2 departamentos e 2 secções autónomas.
+3.2.3.1 - A estrutura organizativa de base de todos os docentes e investigadores da FMH reside nos [morada] e nas Secções Autónomas. Actualmente na FMH existem 2 departamentos e 2 secções autónomas.
 
 3.2.3.2 - Os departamentos são constituídos por docentes e investigadores organizados em áreas ou subáreas científicas que cumpram a limitação quantitativa mínima de 20 doutorados, de acordo com os estatutos da FMH, no seu artigo 41.
 
@@ -232,7 +234,7 @@ Da área de investigação fazem ainda parte as Unidades de Investigação ou p�
 
 3.2.5.2.1.1 - Centro de Estudo de Artes Performativas
 
-3.2.5.2.1.2 - Centro de Estudo de Desenvolvimento do Desporto (Noronha Feio)
+3.2.5.2.1.2 - Centro de Estudo de Desenvolvimento do Desporto ([nome])
 
 3.2.5.2.2 - Na área disciplinar Pedagogia e Metodologias de Intervenção nas Actividades Motoras estão integrados os seguintes centros de estudo e laboratório:
 

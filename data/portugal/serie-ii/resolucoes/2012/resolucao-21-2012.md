@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ A Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de maio
 
 A Concordata estabelece, no artigo 23.º, a constituição de uma comissão bilateral para o desenvolvimento da cooperação quanto a bens da Igreja que integrem o património cultural português, incumbindo à República Portuguesa a designação dos seus representantes.
 
-Considerando que o Embaixador Joaquim Rafael Caimoto Duarte, designado para integrar a comissão bilateral pela [Resolução n.º 16/2010](https://diariodarepublica.pt/dr/detalhe/resolucao/16-2010-2394916), de 13 de maio, publicada no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2010, apresentou pedido de exoneração, cumpre proceder à sua substituição.
+Considerando que o [nome], designado para integrar a comissão bilateral pela [Resolução n.º 16/2010](https://diariodarepublica.pt/dr/detalhe/resolucao/16-2010-2394916), de 13 de maio, publicada no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2010, apresentou pedido de exoneração, cumpre proceder à sua substituição.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Embaixador Joaquim Rafael Caimoto Duarte, o representante nacional na comissão bilateral a que se refere o artigo 23.º da Concordata entre a República Portuguesa e a Santa Sé.
+1 - Exonerar, a seu pedido, o [nome], o representante nacional na comissão bilateral a que se refere o artigo 23.º da Concordata entre a República Portuguesa e a Santa Sé.
 
-2 - Designar o Embaixador Manuel Tomás Fernandes Pereira para integrar a comissão bilateral referida no número anterior.
+2 - Designar o [nome] para integrar a comissão bilateral referida no número anterior.
 
 3 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 

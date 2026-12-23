@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1975946:por
 title: Deliberação n.º 663/2009
 short_title: null
-summary: Acumulação de funções públicas dos enfermeiros Agostinha Cristina Nunes Jesus e Rogério Jorge Perrolas Piedade Ramos
+summary: Acumulação de funções públicas dos enfermeiros [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 3 de Outubro de 2008, foram autorizados a exercer funções no Centro de Saúde de Monchique, em regime de acumulação de funções públicas, ao abrigo do artigo 31.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07/12, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12, os seguintes Enfermeiros do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E.P.E. (ex-Hospital do Barlavento Algarvio):
 
-Enf.ª Agostinha Cristina Nunes Jesus
+Enf.ª [nome]
 
-Enf.º Rogério Jorge Perrolas Piedade Ramos
+Enf.º [nome]
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Deliberação n.º 1671/2001 - AP. - Por deliberação do conselho de administra
 
 Nomeados, em comissão de serviço, precedidos de concurso, no lugar de assistente administrativo, da carreira de pessoal administrativo, do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação do novo lugar, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República:
 
-Anabela Salgueiro Oliveira.
+[nome].
 
-Aníbal Rui Santos Magalhães.
+[nome].
 
-Carla Maria Araújo Pereira.
+[nome].
 
-Carlos Fonseca Oquiniame.
+[nome].
 
-Gracinda Maria Assunção Rodrigues.
+[nome].
 
-Isabel Castro Oliveira Ribeiro.
+[nome].
 
-José Júlio Fernandes Vilaça.
+[nome].
 
-Rosa Maria Pinto Guedes.
+[nome].
 
-Rui Magalhães Loureiro.
+[nome].
 
-Sónia Maria Santos Correia.
+[nome].
 
-Cármen Maria Marçal Barandas Vieira - promovida, precedido de concurso, no lugar de técnico especialista de 1.ª classe de análises clínicas e saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
+[nome] - promovida, precedido de concurso, no lugar de técnico especialista de 1.ª classe de análises clínicas e saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

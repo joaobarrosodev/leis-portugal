@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 562/2004. - Por deliberação do conselho de administração deste Centro de 23 de Março de 2004:
 
-Carla Maria Belo Mourato, assistente hospitalar de anestesiologia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de dedicação exclusiva, quarenta e duas horas, a partir de 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de anestesiologia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de dedicação exclusiva, quarenta e duas horas, a partir de 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Abril de 2004. - O Administrador Hospitalar, Carlos Gante.

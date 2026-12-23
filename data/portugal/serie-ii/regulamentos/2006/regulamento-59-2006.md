@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O presente regulamento disciplina a realização das provas especialmente destin
 
 1 - A avaliação tem como objectivo facultar o acesso ao ensino superior aos indivíduos maiores de 23 anos que, não sendo titulares da habilitação de acesso ao ensino superior, façam prova de capacidade para a sua frequência através da realização de provas especialmente adequadas, realizadas pelos estabelecimentos de ensino superior.
 
-2 - As avaliações realizam-se para o acesso aos cursos de licenciatura em funcionamento na Escola Superior de Educação Jean Piaget/Viseu.
+2 - As avaliações realizam-se para o acesso aos cursos de licenciatura em funcionamento na Escola Superior de Educação [nome]/Viseu.
 
 ### CAPÍTULO II — Admissão, inscrição e prazos
 

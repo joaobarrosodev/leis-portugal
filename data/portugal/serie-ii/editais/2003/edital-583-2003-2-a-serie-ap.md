@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 583/2003 (2.ª série) - AP
 
-Edital n.º 583/2003 (2.ª série) - AP. - Engenheiro Fernando Fidalgo Caçoilo, vice-presidente da Câmara Municipal de Ílhavo:
+Edital n.º 583/2003 (2.ª série) - AP. - Engenheiro [nome], vice-presidente da Câmara Municipal de Ílhavo:
 
 Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para os efeitos do artigo 91.º do diploma atrás citado, que a Câmara Municipal de Ílhavo, na sua reunião de 22 de Abril findo, sancionada pela Assembleia Municipal, na sua reunião realizada no dia 24 de Abril, do ano em curso, da sessão do mês de Abril, aprovou por maioria, a proposta-recomendação tendente à adaptação do Conselho Local de Educação do Concelho de Ílhavo a Conselho Municipal de Educação do Concelho de Ílhavo, sua composição e o seu regimento.
 

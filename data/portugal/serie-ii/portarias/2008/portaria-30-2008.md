@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265927:por
 title: Portaria n.º 30/2008
 short_title: null
-summary: Promoção ao posto de ASPOF de 8 ASPOFG RHL-OFI
+summary: Promoção ao posto de ASPOF de 8 [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,22 +96,22 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 134914 H, Ana Cristina Sá Oliveira DS
+[nome] [número] H, [nome]
 
-ASPOFG RHL-OFI 134918 L, Elsa Maria Batalha Casal CRM
+[nome] [número] L, [nome]
 
-ASPOFG RHL-OFI 134921 L, Carlos Alberto Ferreira Figueira BA5
+[nome] [número] L, [nome] BA5
 
-ASPOFG RHL-OFI 134917 B, Bruno Alexandre Gomes da Silva Vieira CZAA
+[nome] [número] B, [nome]
 
-ASPOFG RHL-OFI 134916 D, João Augusto Rafael Vicente CRM
+[nome] [número] D, [nome]
 
-ASPOFG RHL-OFI 134922 J, Nuno Miguel Valério Pinto BA4
+[nome] [número] J, [nome] BA4
 
-ASPOFG RHL-OFI 134919 J, Yann Loic Macedo de Morais Araújo MUSAR
+[nome] [número] J, [nome]
 
-ASPOFG RHL-OFI 134915 F, Andrea Senos Moutinho BA11
+[nome] [número] F, [nome] BA11
 
 Contam a antiguidade e os efeitos administrativos desde 01 DEZ06.
 
-5 de Junho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+5 de Junho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

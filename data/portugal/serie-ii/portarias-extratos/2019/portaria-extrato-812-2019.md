@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:126279233:por
 title: Portaria (extrato) n.º 812/2019
 short_title: null
-summary: Nomeação do Segundo-Sargento Bruno Miguel Ferreira Marques
+summary: Nomeação do Segundo-Sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/web/guest/pesquisa/-/search/389381/details/normal?l=1), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/web/guest/pesquisa/-/search/425924/details/normal?l=1), de 2 de novembro, o seguinte:
 
-1 - Nomear o 9333804, Segundo-Sargento Bruno Miguel Ferreira Marques para o cargo «OMC UOA 0080 - Staff Assistant (Sub Control Watch)», no Maritime Command (MARCOM), em Northwood, Reino Unido, em substituição do 442290, Cabo Carlos Alberto dos Santos Lucas, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], Segundo-Sargento [nome] para o cargo «OMC UOA 0080 - Staff Assistant (Sub Control Watch)», no Maritime Command (MARCOM), em Northwood, Reino Unido, em substituição do [número], Cabo [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração normal da comissão de serviço do referido cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

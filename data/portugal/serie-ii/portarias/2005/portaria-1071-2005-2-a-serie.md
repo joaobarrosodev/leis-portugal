@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +95,37 @@ Quadro técnico de pessoal e secretariado:
 
 ... Valores
 
-Asp Of Al (16504991) Vítor Miguel Martins de Jesus ... 15,89
+Asp Of Al ([número]) [nome] ... 15,89
 
-Asp Of Al (16575992) Jorge Manuel da Silva Ferreira ... 15,35
+Asp Of Al ([número]) [nome] ... 15,35
 
-Asp Of Al (00050192) José António Saraiva Guimarães Carvalho ... 15,19
+Asp Of Al ([número]) [nome] ... 15,19
 
-Asp Of Al (35434093) Bento Ragageles Paulino Dinis ... 15,02
+Asp Of Al ([número]) [nome] ... 15,02
 
-Asp Of Al (01840989) António Manuel Cardoso Osório ... 14,97
+Asp Of Al ([número]) [nome] ... 14,97
 
-Asp Of Al (15566690) António Joaquim Brás Cunha ... 14,94
+Asp Of Al ([número]) [nome] ... 14,94
 
-Asp Of Al (03385992) Artur Manuel Trindade Mimoso ... 14,91
+Asp Of Al ([número]) [nome] ... 14,91
 
-Asp Of Al (00424291) Eduardo Vital da Cunha Vilarinho ... 14,60
+Asp Of Al ([número]) [nome] ... 14,60
 
-Asp Of Al (01862291) Paulo Jorge Henriques Figueira ... 14,56
+Asp Of Al ([número]) [nome] ... 14,56
 
-Asp Of Al (04978193) Paula Cristina Branco ... 14,46
+Asp Of Al ([número]) [nome] ... 14,46
 
-Asp Of Al (01048789) José António Reis Costa ... 14,40
+Asp Of Al ([número]) [nome] ... 14,40
 
-Asp Of Al (03988791) David José Valente Silva ... 14,27
+Asp Of Al ([número]) [nome] ... 14,27
 
-Asp Of Al (05662790) Carmem Dolores Faria Santos ... 14,23
+Asp Of Al ([número]) [nome] ... 14,23
 
-Asp Of Al (14674090) José Manuel dos Santos Rosa ... 14,17
+Asp Of Al ([número]) [nome] ... 14,17
 
-Asp Of Al (02048291) António José Rego Estopa ... 14,05
+Asp Of Al ([número]) [nome] ... 14,05
 
-Asp Of Al (15694293) Rita Maria Antunes Pereira Nobre ... 13,89
+Asp Of Al ([número]) [nome] ... 13,89
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2005, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

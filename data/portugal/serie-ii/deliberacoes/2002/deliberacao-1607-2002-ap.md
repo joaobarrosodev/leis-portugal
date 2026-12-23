@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1607/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 20 de Junho de 2002:
 
-Revogada a nomeação do Dr. Jorge Manuel Ribeiro de Sequeiros, assistente de ortopedia, saída no Diário da República, 2.ª série, n.º 134, apêndice n.º 76, de 12 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
+Revogada a nomeação do Dr. [nome], assistente de ortopedia, saída no Diário da República, 2.ª série, n.º 134, apêndice n.º 76, de 12 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
 
 28 de Junho de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Arquitecto Domingos Manuel Campelo Tavares, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Arquitecto Alexandre Vieira Pinto Alves Costa, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor Manuel Correia Fernandes, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor Mário Júlio Teixeira Kruger, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Cézar Portela Fernandez-Jardon, professor catedrático da Escola Técnica Superior de Arquitectura da Corunha.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura da Corunha.
 
-Doutor Juan Manuel Hernandez de Leon, professor catedrático da Escola Técnica Superior de Arquitectura de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura de Madrid.
 
-Doutor Gabriel Ruiz Cabrero, professor catedrático da Escola Técnica Superior de Arquitectura de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura de Madrid.
 
-Doutor Hélio Piñon, professor catedrático da Escola Técnica Superior de Arquitectura de Barcelona.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura de Barcelona.
 
 (Não carece de visto do Tribunal de Contas.)
 

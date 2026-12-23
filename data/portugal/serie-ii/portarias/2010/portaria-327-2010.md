@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2643516:por
 title: Portaria n.º 327/2010
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TMMA 135592-K, Carlos Manuel Guerra Granjeiro
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TMMA:
 
-ASPOFG TMMA 135592 K Carlos Manuel Guerra Granjeiro BA11
+ASPOFG TMMA [número] K [nome] BA11
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TMMA 135589-K Catarina Andreia Rodrigues Paula Aboim da BA1.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TMMA [número] [nome] da BA1.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Dezembro de 2007.
 
-Ministério da Defesa Nacional, 12 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 12 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203215654

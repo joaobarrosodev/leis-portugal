@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Portaria n.º 130/2003 (2.ª série)
 
-Portaria n.º 130/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do EMFAR, os seguintes capitães-de-fragata da classe de fuzileiros, que satisfaçam as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 31 de Dezembro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida resultante de passagem à situação de reserva do 195270, capitão-de-mar-e-guerra da classe de fuzileiros Francisco Manuel Lhano Preto, ficando colocados no 1.º escalão do novo posto:
+Portaria n.º 130/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do EMFAR, os seguintes capitães-de-fragata da classe de fuzileiros, que satisfaçam as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 31 de Dezembro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida resultante de passagem à situação de reserva do [número], capitão-de-mar-e-guerra da classe de fuzileiros [nome], ficando colocados no 1.º escalão do novo posto:
 
-196271, José Manuel de Carvalho Passeira (adido ao quadro).
+[número], [nome] (adido ao quadro).
 
-198271, Guilherme Marçal Neves Veríssimo (adido ao quadro).
+[número], [nome] (adido ao quadro).
 
-195971, José António de Oliveira Rocha e Abreu.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 196771, capitão-de-mar-e-guerra da classe de fuzileiros Luís Augusto Loureiro Nunes.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de fuzileiros [nome].
 
 15 de Janeiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

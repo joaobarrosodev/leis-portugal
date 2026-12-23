@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Regulamento da ICBT - Incubadora de Empresas de Celorico de Basto
 
 Preâmbulo
 
-A Incubadora de Celorico de Basto, designada por «Incubadora CBT» sita na Av. da República, n.º 73, no edifício do Mercado Municipal, 1.º andar, concelho de Celorico de Basto, tem como objetivo a promoção e acompanhamento de projetos de empresas inovadoras na sua fase embrionária e de start-up, colocando-as num mesmo espaço físico, e colocando ao seu dispor um conjunto de serviços e espaços com áreas individualizadas e comuns, proporcionando-lhes assim a inserção num ambiente empresarial adequado, bem como as condições necessárias ao seu sucesso.
+A Incubadora de Celorico de Basto, designada por «Incubadora CBT» sita na Av. [morada], no edifício do Mercado Municipal, 1.º andar, concelho de Celorico de Basto, tem como objetivo a promoção e acompanhamento de projetos de empresas inovadoras na sua fase embrionária e de start-up, colocando-as num mesmo espaço físico, e colocando ao seu dispor um conjunto de serviços e espaços com áreas individualizadas e comuns, proporcionando-lhes assim a inserção num ambiente empresarial adequado, bem como as condições necessárias ao seu sucesso.
 
 O objetivo global da Incubadora CBT, adiante designada apenas por Incubadora, consiste em contribuir para a afirmação do Concelho como uma área de acolhimento empresarial de excelência, aproveitando todo o potencial de geração de valor para projetos com forte componente de I&D, apoiando a efetiva transferência de conhecimento e tecnologia, fomentando paralelamente um conjunto de áreas estratégicas existentes no concelho. Deste modo, permitirá apoiar e incentivar o desenvolvimento económico e empresarial do território.
 
@@ -179,7 +181,7 @@ k) Permitir e facilitar o acesso a diversas redes de networking já implementada
 
 ###### Artigo 6.º — Localização
 
-O espaço de incubação, com uma área de 286 m2, situa-se em Celorico de Basto, na União de Freguesias de Britelo, Gémeos e Ourilhe, na Av. da República, n.º 73, 1.º Andar, podendo vir a assumir uma estrutura multipolar através da sua ligação a futuras instalações para empresas, instituições de ensino, polos científicos e tecnológicos.
+O espaço de incubação, com uma área de 286 m2, situa-se em Celorico de Basto, na União de Freguesias de Britelo, Gémeos e Ourilhe, na Av. [morada], podendo vir a assumir uma estrutura multipolar através da sua ligação a futuras instalações para empresas, instituições de ensino, polos científicos e tecnológicos.
 
 ###### Artigo 7.º — Instalações
 

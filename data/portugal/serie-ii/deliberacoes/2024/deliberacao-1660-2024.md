@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,13 +130,13 @@ Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalh
 
 Considerando os Estatutos da APA, I. P., aprovados pela Portaria n.º 108/2013, de 15 de março e alterados pela Portaria n.º 170/2019, de 31 de maio;
 
-Considerando o Despacho n.º 10294-E/2024, de 30 de agosto da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 168 de 30 de agosto, que designou, em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo da APA, o licenciado José Carlos Pimenta Machado Silva, com efeitos a 2 de setembro de 2024;
+Considerando o Despacho n.º 10294-E/2024, de 30 de agosto da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 168 de 30 de agosto, que designou, em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo da APA, o licenciado [nome], com efeitos a 2 de setembro de 2024;
 
-Considerando o Despacho n.º 13362/2024, de 4 de novembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 218 de 11 de novembro, que designou, em regime de substituição, para exercer o cargo de Vice-presidente do Conselho Diretivo da APA, o licenciado Rogério David Sadio da Silva, com efeitos a 9 de dezembro de 2024;
+Considerando o Despacho n.º 13362/2024, de 4 de novembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 218 de 11 de novembro, que designou, em regime de substituição, para exercer o cargo de Vice-presidente do Conselho Diretivo da APA, o licenciado [nome], com efeitos a 9 de dezembro de 2024;
 
-Considerando o Despacho n.º 14472/2024, de 29 de novembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 237 de 6 de dezembro, que procedeu à renovação da comissão de serviço de Ana Cristina Chora e Martins Carrola da Silva no cargo de Vogal do Conselho Diretivo da APA, com efeitos a 1 de dezembro de 2024;
+Considerando o Despacho n.º 14472/2024, de 29 de novembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 237 de 6 de dezembro, que procedeu à renovação da comissão de serviço de [nome] no cargo de Vogal do Conselho Diretivo da APA, com efeitos a 1 de dezembro de 2024;
 
-Considerando o Despacho n.º 14663/2024, de 6 de dezembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 240 de 11 de dezembro, que designou, em regime de substituição, para exercer o cargo de Vogal do Conselho Diretivo da APA, a licenciada Inês Alexandra da Costa Andrade, com efeitos a 9 de dezembro de 2024;
+Considerando o Despacho n.º 14663/2024, de 6 de dezembro da Ministra do Ambiente e Energia, publicado no Diário da República, 2.ª série, n.º 240 de 11 de dezembro, que designou, em regime de substituição, para exercer o cargo de Vogal do Conselho Diretivo da APA, a licenciada [nome], com efeitos a 9 de dezembro de 2024;
 
 Considerando o elenco de competências dos titulares dos cargos de direção superior de 1.º grau, conforme definido no artigo 7.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual;
 
@@ -194,7 +196,7 @@ c) Exercer a competência em matéria disciplinar prevista na lei;
 
 d) Coordenação do Projeto APA + Feliz.
 
-3 - Delegar na Vogal do Conselho Diretivo, Ana Cristina Carrola, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+3 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Departamento de Estratégias e Análise Económica (DEAE);
 
@@ -208,7 +210,7 @@ e) Laboratório de Referência do Ambiente (LRA).
 
 3.1 - As competências para a coordenação da elaboração e implementação das políticas associadas à transição para uma Economia Circular e Bioeconomia sustentável.
 
-4 - Delegar na Vogal do Conselho Diretivo, Inês Costa Andrade, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+4 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Administrações de Região Hidrográfica (ARH);
 
@@ -262,12 +264,12 @@ II. Coordenação dos protocolos estabelecidos com o Fundo Ambiental em matéria
 
 | 1.º substituto | 2.º substituto | 3.º substituto |  |
 | --- | --- | --- | --- |
-| José Pimenta Machado | Rogério Silva | Ana Cristina Carrola | Inês Costa Andrade |
-| Rogério Silva | José Pimenta Machado | Ana Cristina Carrola | Inês Costa Andrade |
-| Ana Cristina Carrola | José Pimenta Machado | Rogério Silva | Inês Costa Andrade |
-| Inês Costa Andrade | José Pimenta Machado | Rogério Silva | Ana Cristina Carrola |
+| José Pimenta Machado | Rogério Silva | [nome] | [nome] |
+| Rogério Silva | José Pimenta Machado | [nome] | [nome] |
+| [nome] | José Pimenta Machado | Rogério Silva | [nome] |
+| [nome] | José Pimenta Machado | Rogério Silva | [nome] |
 
-7 - Nas ausências e impedimentos do Vice-presidente Rogério Silva, e no que respeita aos processos sob a gestão do Departamento de Avaliação de Impacte Ambiental em que a APA seja promotora, a substituição é garantida pela Vogal do Conselho Diretivo, Ana Cristina Carrola.
+7 - Nas ausências e impedimentos do Vice-presidente Rogério Silva, e no que respeita aos processos sob a gestão do Departamento de Avaliação de Impacte Ambiental em que a APA seja promotora, a substituição é garantida pela Vogal do Conselho Diretivo, [nome].
 
 8 - As competências delegadas pela presente Deliberação podem ser subdelegadas nos Diretores de Departamento, Administradores Regionais, Chefes de Divisão e Chefes de Equipa Multidisciplinares.
 

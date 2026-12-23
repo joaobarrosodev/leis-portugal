@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,32 +92,32 @@ Deliberação n.º 1458/2000 - AP. - Por deliberações do conselho de administr
 
 Autorizada a transição nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, para a categoria de enfermeiro graduado, com efeitos a partir das datas indicadas:
 
-Ana Maria Amaral - 9 de Junho de 2000.
+[nome] - 9 de Junho de 2000.
 
-Ana Maria Farto Palavra - 18 de Abril de 2000.
+[nome] - 18 de Abril de 2000.
 
-Elisabete Isabel Ferreira Ponte Figueiredo - 4 de Abril de 2000.
+[nome] - 4 de Abril de 2000.
 
-Etelvina Branco Barreira Silva - 13 de Julho de 1998.
+[nome] - 13 de Julho de 1998.
 
-João António Dias Gabriel - 12 de Abril de 1999.
+[nome] - 12 de Abril de 1999.
 
-Judite Paiva Correia Neves - 1 de Julho de 1998.
+[nome] - 1 de Julho de 1998.
 
-Luís José Lopes Marques - 27 de Julho de 1999.
+[nome] - 27 de Julho de 1999.
 
-Margarida Maria Silveira Montenegro Reis Costa - 28 de Março de 2000.
+[nome] - 28 de Março de 2000.
 
-Maria Paula Pereira da Silva - 14 de Maio de 1999.
+[nome] - 14 de Maio de 1999.
 
-Maria Rosa Correia Rodrigues Almeida - 1 de Junho de 2000.
+[nome] - 1 de Junho de 2000.
 
-Marta Cristina Sequeira Oliveira Durão - 12 de Abril de 1999.
+[nome] - 12 de Abril de 1999.
 
-Natália Rodrigues de Figueiredo - 24 de Maio de 1999.
+[nome] - 24 de Maio de 1999.
 
-Teresa Elisabete Lourenço Monteiro - 1 de Julho de 1998.
+[nome] - 1 de Julho de 1998.
 
-Vítor José Pereira Esteves - 1 de Julho de 1998.
+[nome] - 1 de Julho de 1998.
 
 1 de Agosto de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

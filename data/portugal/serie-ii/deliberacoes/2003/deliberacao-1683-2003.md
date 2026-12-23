@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação n.º 1683/2003. - Acta n.º 21. - Aos três dias do mês de Setemb
 
 Passando-se de seguida ao 2.º ponto da ordem de trabalhos, o presidente do conselho de administração deu conhecimento das circunstâncias concretas em que se encontra no domínio da sua actividade profissional, tendo apresentado para votação a seguinte proposta:
 
-"Major Valentim dos Santos Loureiro, presidente do conselho de administração da Metro do Porto, S. A., vem, pelo presente, dar conhecimento e solicitar autorização à assembleia geral, no âmbito do Regime Jurídico de Incompatibilidades, ao abrigo do artigo 3.º e do n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, das circunstâncias concretas em que se encontra no domínio da sua actividade profissional.
+"Major [nome], presidente do conselho de administração da Metro do Porto, S. A., vem, pelo presente, dar conhecimento e solicitar autorização à assembleia geral, no âmbito do Regime Jurídico de Incompatibilidades, ao abrigo do artigo 3.º e do n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, das circunstâncias concretas em que se encontra no domínio da sua actividade profissional.
 
 Esclarece que, por desconhecimento e também por não ter sido informado dessa necessidade, não apresentou a sua situação profissional na assembleia geral de 29 de Julho de 2002, data em que tomou posse como presidente do conselho de administração da Metro do Porto, S. A., designadamente no que concerne ao exercício dos seguintes cargos, todos exercidos gratuitamente:
 
@@ -104,7 +106,7 @@ Administrador da PORTGÁS, S. A., até 25 de Junho de 2003;
 
 Gerente da empresa Conservas Belamar, Lda.;
 
-Gerente da empresa Olfaixe, Produtora de Óleos e Farinhas de Peixe, Lda.
+Gerente da empresa Olfaixe, Produtora de Óleos e [nome], Lda.
 
 No que respeita aos cargos n.os 1 e 2, os mesmos devem-se a funções relacionadas com a sua vida autárquica, aliás, deixou de ser administrador da PORTGÁS, S. A., a partir de 25 de Junho de 2003; os mencionados nos n.os 3 e 4 eram já por si exercidos antes de ser presidente da Câmara, mas são desempenhados à distância e apenas para formalizar com a sua assinatura alguns actos de gestão, o que faz na sua própria residência.
 
@@ -116,4 +118,4 @@ A sobredita proposta, submetida a votação, foi aprovada por unanimidade.
 
 Nada mais havendo a tratar, e como mais ninguém quisesse usar da palavra, foi dada por terminada a sessão e lavrada esta acta, que vai ser assinada pelo presidente da mesa e pelo respectivo secretário.
 
-3 de Setembro de 2003. - António Bragança Fernandes - Isabel Vellozo Ferreira.
+3 de Setembro de 2003. - [nome] - [nome].

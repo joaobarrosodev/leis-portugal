@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,37 +114,37 @@ Quadro de oficiais PILAV:
 
 Capitão:
 
-TEN PILAV Q 106137-C, Afonso Miguel dos Santos Gaiolas, BA 5.
+TEN PILAV Q [número], [nome], BA 5.
 
-TEN PILAV Q 105124-F, Jorge Álvaro Franganito Militão Carvalho, BA 6.
+TEN PILAV Q [número], [nome], BA 6.
 
-TEN PILAV Q 102335-H, Nuno Miguel Rico Carvalhinho, BA 6.
+TEN PILAV Q [número], [nome], BA 6.
 
-TEN PILAV Q 106169-A, Sérgio Lino de Almeida Estrela, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 106683-J, João Filipe Vitorino Rosa, BA 5.
+TEN PILAV Q [número], [nome], BA 5.
 
-TEN PILAV Q 105107-F, Jorge Miguel da Conceição Fachadas, AFA.
+TEN PILAV Q [número], [nome], AFA.
 
-TEN PILAV Q 106112-H, Alexandre Filipe Marques da Rocha, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 106138-A, Ricardo Jorge Correia Grácias dos Santos, BA 6.
+TEN PILAV Q [número], [nome], BA 6.
 
-TEN PILAV Q 106175-F, Mário Rui de Oliveira Caria Mendes, BA 1.
+TEN PILAV Q [número], [nome], BA 1.
 
-TEN PILAV Q 105113-L, Ricardo Miguel de Oliveira Moura, BA 5.
+TEN PILAV Q [número], [nome], BA 5.
 
-TEN PILAV Q 099743-K, Ana Cristina de Sousa Rocha, BA 1.
+TEN PILAV Q [número], [nome], BA 1.
 
-TEN PILAV Q 106139-K, António Manuel da Silva Fajardo, BA 6.
+TEN PILAV Q [número], [nome], BA 6.
 
-TEN PILAV Q 105125-D, Nuno Miguel Oliveira Esteves de Matos, BA 1.
+TEN PILAV Q [número], [nome], BA 1.
 
-TEN PILAV Q 099747-B, Pedro Miguel dos Santos Gouveia Pedrosa, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 106086-E, Jorge Miguel Serrano Paulino, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 105105-K, Jorge Filipe Pereira Alves de Oliveira Inácio, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

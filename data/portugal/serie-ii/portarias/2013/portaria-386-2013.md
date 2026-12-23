@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1246549:por
 title: Portaria n.º 386/2013
 short_title: null
-summary: Classifica como sítio de interesse público o Complexo Mineiro do Vale Superior do Rio Terva (núcleos de Poço das
-  Freitas, Batocas e Brejo), nas freguesias de Ardãos e Bobadela, concelho de Boticas, distrito de Vila Real, e fixa a zona
-  especial de proteção do referido sítio
+summary: Classifica como sítio de interesse público o [nome] Superior do Rio Terva (núcleos de Poço das Freitas, Batocas e
+  Brejo), nas freguesias de Ardãos e Bobadela, concelho de Boticas, distrito de Vila Real, e fixa a zona especial de proteção
+  do referido sítio
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,17 +104,17 @@ validation:
 
 # Portaria n.º 386/2013
 
-O Complexo Mineiro do Vale Superior do Rio Terva corresponde a um dos mais notáveis e extensos complexos mineiros romanos em território nacional. Situado nas imediações da estrada romana que ligava Chaves a Braga, a sua considerável área estrutura-se em três núcleos: a ampla cratera do Poço das Freitas, no limite sul do conjunto, constituindo o mais importante ponto de extração do ouro, e as minas de Batocas e do Brejo. A exploração aurífera poderá remontar à proto-história, sendo no período romano (séculos I a IV) que assume particular importância, ainda hoje atestada pela radical transformação da paisagem e da topografia então operada. Embora tenha sido provavelmente abandonado na Alta Idade Média, o conjunto mineiro encontra-se ainda citado em documentação do século XVIII.
+O [nome] Superior do Rio Terva corresponde a um dos mais notáveis e extensos complexos mineiros romanos em território nacional. Situado nas imediações da estrada romana que ligava Chaves a Braga, a sua considerável área estrutura-se em três núcleos: a ampla cratera do Poço das Freitas, no limite sul do conjunto, constituindo o mais importante ponto de extração do ouro, e as minas de Batocas e do Brejo. A exploração aurífera poderá remontar à proto-história, sendo no período romano (séculos I a IV) que assume particular importância, ainda hoje atestada pela radical transformação da paisagem e da topografia então operada. Embora tenha sido provavelmente abandonado na Alta Idade Média, o conjunto mineiro encontra-se ainda citado em documentação do século XVIII.
 
 Estão identificadas, nos três núcleos, diversos cortes de extração do ouro a céu aberto, bem como algumas galerias auxiliares. Regista-se igualmente a profusão de sítios arqueológicos identificados na área, com cronologias desde o Calcolítico até à Idade Moderna, testemunhando uma longa ocupação humana relacionada com a exploração aurífera no concelho de Boticas. Destacam-se, neste contexto, os povoados situados junto das principais zonas de mineração, como o habitat do Carregal, revelado pelo espólio de superfície encontrado imediatamente abaixo do Poço das Freitas.
 
 Seja pela grandiosidade e estado de conservação das suas várias estruturas, seja pelas características únicas de autenticidade, originalidade e monumentalidade que detém, de resto sem paralelo regional, este conjunto constitui um dos mais importantes complexos mineiros antigos nacionais e uma estrutura notável no âmbito dos processos de indústria extrativa da Antiguidade, afirmando-se pela tipologia da exploração, pela amplitude e pela qualidade do seu enquadramento e envolvente paisagística.
 
-A classificação do Complexo Mineiro do Vale Superior do Rio Terva reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
+A classificação do [nome] Superior do Rio Terva reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, e nos termos da alínea c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Leis n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, é fixada uma restrição quanto ao tipo de procedimento de salvaguarda de carácter preventivo.
 
-A zona especial de proteção (ZEP) inclui os três núcleos (Batocas, Poços das Freitas e Brejo), tendo em consideração a paisagem envolvente e os seus limites físicos e geográficos, e a sua fixação visa salvaguardar enquadramento presente do sítio. É igualmente fixada uma restrição quanto ao tipo de procedimento de salvaguarda de carácter preventivo.
+A zona especial de proteção (ZEP) inclui os três núcleos (Batocas, Poços das [nome]), tendo em consideração a paisagem envolvente e os seus limites físicos e geográficos, e a sua fixação visa salvaguardar enquadramento presente do sítio. É igualmente fixada uma restrição quanto ao tipo de procedimento de salvaguarda de carácter preventivo.
 
 Procedeu-se à audiência escrita dos interessados, nos termos gerais do artigo 101.º do Código do Procedimento Administrativo e de acordo com o previsto nos artigos 25.º e 45.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Leis n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro.
 
@@ -124,7 +126,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - É classificado como sítio de interesse público o Complexo Mineiro do Vale Superior do Rio Terva (núcleos de Poço das Freitas, Batocas e Brejo), nas freguesias de Ardãos e Bobadela, concelho de Boticas, distrito de Vila Real, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É classificado como sítio de interesse público o [nome] Superior do Rio Terva (núcleos de Poço das Freitas, Batocas e Brejo), nas freguesias de Ardãos e Bobadela, concelho de Boticas, distrito de Vila Real, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos da alínea c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Lei n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, qualquer intervenção no solo carece de parecer prévio da administração cultural competente, que determinará as medidas de proteção e valorização do sítio.
 

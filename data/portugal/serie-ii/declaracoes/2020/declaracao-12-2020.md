@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 12/2020
 
-Declara-se que fica sem efeito a inclusão de António Fernando Cruz, assistente operacional do Centro Hospitalar de Lisboa Central, E. P. E., publicada no Diário da República, n.º 235, 2.ª série, de 6 de dezembro de 2019 ([Aviso n.º 19580/2019](https://diariodarepublica.pt/dr/detalhe/aviso/19580-2019-126958981)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente operacional do Centro Hospitalar de Lisboa Central, E. P. E., publicada no Diário da República, n.º 235, 2.ª série, de 6 de dezembro de 2019 ([Aviso n.º 19580/2019](https://diariodarepublica.pt/dr/detalhe/aviso/19580-2019-126958981)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2020-01-29. - O Diretor Central, Vasco Sérgio Costa.
 

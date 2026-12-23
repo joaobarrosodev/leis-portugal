@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ e) No caso de o/a requerente já ter requisitado anteriormente um espaço e de h
 
 a) Através de transferência bancária, enviando o comprovativo da mesma para gabadmin@sas.uc.pt, identificando o evento para o qual foi feita a transferência;
 
-b) Na Tesouraria dos SASUC, localizada na Rua Guilherme Moreira, n.º 12, em Coimbra.
+b) Na Tesouraria dos SASUC, localizada na Rua [morada], em Coimbra.
 
 2 - O montante a prestar a título de caução é diferenciado tendo em conta o número de participantes no evento e conforme sejam requerentes entidades/pessoas pertencentes à comunidade académica da UC ou entidades/pessoas externas à comunidade UC.
 
@@ -212,7 +214,7 @@ b) Na Tesouraria dos SASUC, localizada na Rua Guilherme Moreira, n.º 12, em Coi
 
 1 - Autorizado o pedido de cedência, o/a requerente, acompanhado por um/a responsável dos SASUC, procederá à inspeção do espaço cedido, previamente à respetiva utilização no âmbito do evento.
 
-2 - O/A requerente atestará a conformidade do espaço através da assinatura do Termo de Responsabilidade (SAS_Im0175_Termo_Responsabilidade_Utilizacao_Espacos).
+2 - O/A requerente atestará a conformidade do espaço através da assinatura do Termo de Responsabilidade (SAS_Im0175_Termo_Responsabilidade_[nome]).
 
 3 - Com a assinatura do Termo de Responsabilidade previsto no número anterior, serão entregues ao/à requerente as chaves do espaço.
 

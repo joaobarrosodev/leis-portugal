@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3277061:por
 title: Declaração de Rectificação n.º 2673/2009
 short_title: null
-summary: Rectificação do júri de equivalência de habilitações estrangeiras requerida por Cândida Helena Lopes Alves
+summary: Rectificação do júri de equivalência de habilitações estrangeiras requerida por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2673/2009
 
-Por ter saído com inexactidão a publicação do júri de equivalência de habilitações estrangeiras requerida por Cândida Helena Lopes Alves, referente ao despacho n.º 18902/2009, publicado no Diário da República, 2.ª série, n.º 157, de 14 de Agosto de 2009, rectifica-se que onde se lê «Presidente - Doutor José Carlos Pestana dos Santos Cruz, professor auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.» deve ler-se «Presidente - Doutor Luís Sérgio Gonçalves Vieira, professor auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.».
+Por ter saído com inexactidão a publicação do júri de equivalência de habilitações estrangeiras requerida por [nome], referente ao despacho n.º 18902/2009, publicado no Diário da República, 2.ª série, n.º 157, de 14 de Agosto de 2009, rectifica-se que onde se lê «Presidente - Doutor [nome], professor auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.» deve ler-se «Presidente - Doutor [nome], professor auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.».
 
 26 de Outubro de 2009. - A Directora, Julieta do Nascimento Mateus.
 

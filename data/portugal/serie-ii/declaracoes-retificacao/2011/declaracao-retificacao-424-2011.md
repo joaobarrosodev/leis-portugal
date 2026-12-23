@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Ao abrigo da alínea a) do n.º 1 do artigo 47.º da [Lei n.º 12-A/2008](https:
 
 deve ler-se:
 
-Ao abrigo da alínea a) do n.º 1 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e por despacho do director de 19 de Novembro de 2010, do director do Agrupamento de Escolas Paulo da Gama, o funcionário abaixo mencionado transitou à posição remuneratória seguinte, com efeitos a 1 de Janeiro de 2010:
+Ao abrigo da alínea a) do n.º 1 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e por despacho do director de 19 de Novembro de 2010, do director do Agrupamento de Escolas [nome], o funcionário abaixo mencionado transitou à posição remuneratória seguinte, com efeitos a 1 de Janeiro de 2010:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/035000000/0861308613.pdf)
 

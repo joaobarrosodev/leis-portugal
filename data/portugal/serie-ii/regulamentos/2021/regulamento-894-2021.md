@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Regulamento Municipal de Atribuição de Bolsas de Estudo
 
-Nos termos e para os efeitos previstos no artigo 10.º, do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro faço público que por deliberação de 17 de setembro de 2021 da Assembleia Municipal foi aprovada a proposta de alteração ao Regulamento Municipal de Atribuição de Bolsas de Estudo Padre D. José Vieira Alvernaz que, havia sido aprovada por deliberação do Executivo a 10 de setembro de 2021.
+Nos termos e para os efeitos previstos no artigo 10.º, do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro faço público que por deliberação de 17 de setembro de 2021 da Assembleia Municipal foi aprovada a proposta de alteração ao Regulamento Municipal de Atribuição de Bolsas de Estudo [nome] que, havia sido aprovada por deliberação do Executivo a 10 de setembro de 2021.
 
 22 de setembro de 2021. - O Presidente da Câmara, Roberto Manuel Medeiros da Silva.
 
@@ -112,7 +114,7 @@ Sendo necessário proceder a uma revisão do referido Regulamento, adaptando à 
 
 Pretende-se com este Regulamento definir um conjunto de critérios cumulativos de acesso às bolsas de estudo, normas criteriosas da sua atribuição e de apreciação das candidaturas, com uma majoração específica para pessoas com necessidades especiais, sem descurar um âmbito mais lato de intervenção quando em causa estejam apenas situações relacionadas com a deslocação do estudante, em atenção às razões acima sumariadas.
 
-Finalmente, considerando a ação meritória de D. José Vieira Alvernaz no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
+Finalmente, considerando a ação meritória de [nome] no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
 
 À luz do atualmente disposto nos artigos 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4 /2015, de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública.
 

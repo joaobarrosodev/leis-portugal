@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 946/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 14 de Abril de 2004:
 
-João Augusto Peres Leiro da Costa Reis, técnico de 1.ª classe de análises clínicas e saúde pública do quadro do Instituto Nacional Dr. Ricardo Jorge - autorizada a cessação da acumulação de funções públicas com o Hospital de D. Estefânia, com efeitos a 15 de Abril de 2004.
+[nome], técnico de 1.ª classe de análises clínicas e saúde pública do quadro do Instituto Nacional Dr. Ricardo Jorge - autorizada a cessação da acumulação de funções públicas com o Hospital de D. Estefânia, com efeitos a 15 de Abril de 2004.
 
 30 de Abril de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

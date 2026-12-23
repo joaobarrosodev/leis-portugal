@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ validation:
 
 # Deliberação n.º 716/2012
 
-Atento o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro; no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelo artigo 2.º da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto; ao abrigo do disposto no artigo 36.º e n.º 1 do artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro; e de acordo com o previsto estatutariamente, delibera-se, por unanimidade, delegar no Diretor Geral da Resíduos do Nordeste, EIM, Lic.º Paulo José Gomes Monteiro Praça, sem prejuízo do poder de avocação, as competências necessárias para praticar todos os atos subsequentes à autorização de contratar relativamente ao desenvolvimento do projeto Valor Douro, sem prejuízo do disposto na parte final do n.º 2 do artigo 69.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro.
+Atento o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro; no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelo artigo 2.º da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto; ao abrigo do disposto no artigo 36.º e n.º 1 do artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro; e de acordo com o previsto estatutariamente, delibera-se, por unanimidade, delegar no Diretor Geral da Resíduos do Nordeste, EIM, Lic.º [nome], sem prejuízo do poder de avocação, as competências necessárias para praticar todos os atos subsequentes à autorização de contratar relativamente ao desenvolvimento do projeto Valor Douro, sem prejuízo do disposto na parte final do n.º 2 do artigo 69.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro.
 
-Nos termos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo, ficam por este meio ratificado todos os atos praticados pelo Diretor Geral da Resíduos do Nordeste, EIM, Lic.º Paulo José Gomes Monteiro Praça, e que se revelem em conformidade com o âmbito da legalidade decorrente da presente delegação de competências.
+Nos termos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo, ficam por este meio ratificado todos os atos praticados pelo Diretor Geral da Resíduos do Nordeste, EIM, Lic.º [nome], e que se revelem em conformidade com o âmbito da legalidade decorrente da presente delegação de competências.
 
-22 de março de 2012. - O Conselho de Administração da Resíduos do Nordeste, E. I. M.: José Maria Lopes Silvano - José Batista Rodrigues - António Guilherme Sá de Morais Machado.
+22 de março de 2012. - O Conselho de Administração da Resíduos do Nordeste, E. I. M.: [nome] - [nome] - [nome].
 
 306101108

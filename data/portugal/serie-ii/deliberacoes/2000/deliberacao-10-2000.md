@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 10/2000. - Por deliberações do conselho directivo desta instituição e por despacho do presidente da Câmara Municipal de Tavira de 22 de Outubro e de 6 de Dezembro de 1999, respectivamente:
 
-Carlos Manuel Gonçalves dos Santos, assistente administrativo principal - autorizada a sua transferência para o quadro de pessoal deste Centro Regional, na mesma categoria e escalão, com efeitos em 1 de Janeiro de 2000, por urgente conveniência de serviço, passando a ser remunerado pelo escalão 3, índice 235.
+[nome], assistente administrativo principal - autorizada a sua transferência para o quadro de pessoal deste Centro Regional, na mesma categoria e escalão, com efeitos em 1 de Janeiro de 2000, por urgente conveniência de serviço, passando a ser remunerado pelo escalão 3, índice 235.
 
 13 de Dezembro de 1999. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

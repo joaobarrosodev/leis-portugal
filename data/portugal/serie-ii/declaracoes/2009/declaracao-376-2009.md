@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:784370:por
 title: Declaração n.º 376/2009
 short_title: null
-summary: Dispensa de serviço, nos termos da alínea a) do n.º 1 e do n.º 3 do artigo 75.º do EMGNR, ao soldado n.º 1930197
-  - Vítor Jorge Navalho Jerónimo, do Comando Territorial de Santarém
+summary: Dispensa de serviço, nos termos da alínea a) do n.º 1 e do n.º 3 do artigo 75.º do EMGNR, ao soldado n.º [número]
+  - [nome], do Comando Territorial de Santarém
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 376/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Soldado n.º 1930197 - Vítor Jorge Navalho Jerónimo, do Comando Territorial de Santarém da Guarda Nacional Republicana, por ter deixado de corresponder aos requisitos exigidos a um "soldado da lei", que estatutariamente está obrigado a manter em todas as circunstâncias um bom comportamento cívico e a proceder com justiça, lealdade, integridade, honestidade e competência profissional, por forma a suscitar a confiança e o respeito da população e a contribuir para o prestígio da Guarda, em conformidade com o n.º 2, do artigo 2.º do EMGNR. (Esta Declaração é feita nos termos do artigo 131.º do CPA).
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Soldado n.º [número] - [nome], do Comando Territorial de Santarém da Guarda Nacional Republicana, por ter deixado de corresponder aos requisitos exigidos a um "soldado da lei", que estatutariamente está obrigado a manter em todas as circunstâncias um bom comportamento cívico e a proceder com justiça, lealdade, integridade, honestidade e competência profissional, por forma a suscitar a confiança e o respeito da população e a contribuir para o prestígio da Guarda, em conformidade com o n.º 2, do artigo 2.º do EMGNR. (Esta Declaração é feita nos termos do artigo 131.º do CPA).
 
 28 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, tenente-coronel de infantaria.
 

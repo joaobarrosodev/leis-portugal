@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 561/2008
 
-Por ter saído com inexactidão a publicação inserta no D.R. n.º 30, 2.ª série, de 12 de Fevereiro, deliberação n.º 322/2008, rectifica-se que onde se lê "Elisabete Maria Proença Santiago - escalão 1 - índice 220" deve ler-se "Elisabete Maria Proença Santiago - escalão1 - índice 222"
+Por ter saído com inexactidão a publicação inserta no D.R. n.º 30, 2.ª série, de 12 de Fevereiro, deliberação n.º 322/2008, rectifica-se que onde se lê "[nome] - escalão 1 - índice 220" deve ler-se "[nome] - escalão1 - índice 222"
 
 12 de Fevereiro de 2008. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

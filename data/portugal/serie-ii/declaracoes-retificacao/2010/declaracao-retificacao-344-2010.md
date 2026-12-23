@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 344/2010
 
-Por ter saído com inexactidão o aviso n.º 2198/2010, inserto no Diário da República, 2.ª série, n.º 21, de 1 de Fevereiro de 2010, procede-se à sua rectificação. Assim, onde se lê «Virgínia da Conceição Reis Pereira - Grupo 230 - Índice 34» deve ler-se «Virgínia da Conceição Reis Pereira - docente - Grupo 230 - Índice 340».
+Por ter saído com inexactidão o aviso n.º 2198/2010, inserto no Diário da República, 2.ª série, n.º 21, de 1 de Fevereiro de 2010, procede-se à sua rectificação. Assim, onde se lê «[nome] - Grupo 230 - Índice 34» deve ler-se «[nome] - docente - Grupo 230 - Índice 340».
 
 12 de Fevereiro de 2010. - A Directora, Maria José Passeira Pereira Pinto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1219/2001
 
-Deliberação n.º 1219/2001. - A firma Novartis Consumer Health - Produtos Farmacêuticos Nutrição, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, concedida em 29 de Março de 1969, consubstanciada na autorização com os registos n.os 8218818 e 8218800.
+Deliberação n.º 1219/2001. - A firma [nome] - Produtos Farmacêuticos Nutrição, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, concedida em 29 de Março de 1969, consubstanciada na autorização com os registos n.os 8218818 e 8218800.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, nas apresentações frasco nebulizador 9 g e frasco nebulizador 14 g. Assim, a pedido da sociedade Novartis Consumer Health - Produtos Farmacêuticos Nutrição, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, consubstanciada nos registos n.os 8218818 e 8218800, e anular os respectivos registos no INFARMED.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, nas apresentações frasco nebulizador 9 g e frasco nebulizador 14 g. Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos Nutrição, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Bradoral, solução para inalação por nebulização 0,1 mg/g, consubstanciada nos registos n.os 8218818 e 8218800, e anular os respectivos registos no INFARMED.
 
 12 de Julho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

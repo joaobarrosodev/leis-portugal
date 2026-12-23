@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,7 +280,7 @@ g) Plano de Gestão da Região Hidrográfica (PGRH) do Sado e Mira, que integra 
 
 2 - Plano de Ordenamento da Albufeira de Odivelas (POAO), publicado pela Resolução de Conselho de Ministros n.º 184/2007, de 21 de dezembro. No âmbito municipal encontram-se em vigor o seguinte instrumento de gestão territorial, cuja disciplina nele consagrada ou a que resultar da sua revisão ou alteração prevalece, na respetiva área de incidência, sobre as disposições do plano:
 
-a) Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, publicado pelo [Aviso n.º 20416/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20416-2020-151557043), de 18 de dezembro.
+a) Plano de Intervenção no Espaço Rústico do [nome], publicado pelo [Aviso n.º 20416/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20416-2020-151557043), de 18 de dezembro.
 
 Artigo 6.º
 
@@ -978,7 +980,7 @@ b) ...
 
 c) ...
 
-7 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, que dispõem de normas específicas.
+7 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do [nome], que dispõem de normas específicas.
 
 CAPÍTULO III
 
@@ -1058,7 +1060,7 @@ Regime de Edificabilidade em Espaços Florestais Mistos de Uso Silvícola e Agr�
 
 3 - ...
 
-4 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, que dispõem de normas específicas.
+4 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do [nome], que dispõem de normas específicas.
 
 SECÇÃO III
 
@@ -1926,7 +1928,7 @@ h) Plano de Ordenamento da Albufeira de Odivelas (POAO), publicado pela Resoluç
 
 2 - No âmbito municipal encontram-se em vigor o seguinte instrumento de gestão territorial, cuja disciplina nele consagrada ou a que resultar da sua revisão ou alteração prevalece, na respetiva área de incidência, sobre as disposições do plano:
 
-a) Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, publicado pelo [Aviso n.º 20416/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20416-2020-151557043), de 18 de dezembro.
+a) Plano de Intervenção no Espaço Rústico do [nome], publicado pelo [Aviso n.º 20416/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20416-2020-151557043), de 18 de dezembro.
 
 ###### Artigo 5.º — Definições
 
@@ -2032,7 +2034,7 @@ vii) IIP7 - Pelourinho de Água de Peixes, Decreto n.º 23 122, DG, 1.ª série,
 
 viii) IIP8 - Pelourinho de Vila Nova da Baronia, Decreto n.º 23 122, DG, 1.ª série, n.º 231, de 11/10/1933, freguesia de Vila Nova da Baronia;
 
-ix) IIP9 - Igreja Matriz de Nossa Senhora da Assunção de Vila Nova de Baronia, incluindo os retábulos de talha e os azulejos do século XVII que revestem o seu interior, [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26/02/1982, freguesia de Vila Nova da Baronia;
+ix) IIP9 - Igreja Matriz de Nossa Senhora da [nome], incluindo os retábulos de talha e os azulejos do século XVII que revestem o seu interior, [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26/02/1982, freguesia de Vila Nova da Baronia;
 
 x) IIP10 - Capela de Nossa Senhora da Conceição, [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), 1.ª série-B, n.º 301, de 31/12/1997, freguesia de Vila Nova da Baronia;
 
@@ -2434,7 +2436,7 @@ a) Índice de ocupação do solo de 2 % da área da exploração, salvo nas exce
 
 b) Altura da fachada de 7,00 m, com exceção de silos, depósitos de água ou instalações especiais devidamente justificadas.
 
-###### Artigo 27.º — Povoamentos e/ou Espécimes Isolados de Sobreiro e Azinheira
+###### Artigo 27.º — Povoamentos e/ou Espécimes Isolados de [nome]
 
 1 - O corte ou arranque de sobreiros e azinheiras está sujeito a autorização, conforme a legislação em vigor.
 
@@ -2747,7 +2749,7 @@ b) Promover a correta integração paisagística, nomeadamente através da cria�
 
 c) Assegurar sistemas de tratamento e gestão de resíduos e efluentes, desde a produção, recolha, armazenamento, encaminhamento, tratamento e destino final, em conformidade com a legislação em vigor, e adotar boas práticas ambientais de modo a impedir a poluição dos solos e das águas.
 
-7 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, que dispõem de normas específicas.
+7 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do [nome], que dispõem de normas específicas.
 
 ### CAPÍTULO III — Espaços florestais
 
@@ -2826,7 +2828,7 @@ a) A edificação tem de cumprir com os afastamentos mínimos às estremas da pa
 
 3 - Nas situações referidas no número anterior os interessados podem optar pela aplicação dos parâmetros definidos no n.º 1 se estes lhes forem mais favoráveis.
 
-4 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do Trancoso e Fonte da Telha, que dispõem de normas específicas.
+4 - Excetuam-se do regime descrito nos números anteriores as áreas que integram o Plano de Intervenção no Espaço Rústico do [nome], que dispõem de normas específicas.
 
 #### SECÇÃO III — Espaços florestais de conservação
 
@@ -3031,7 +3033,7 @@ a) Número de pisos (acima da cota de soleira): 1;
 
 b) Área máxima de construção: 150 m2.
 
-6 - Admite-se obras de reconstrução e obras de ampliação até um máximo de 30 % da área de construção licenciada à data de entrada em vigor da Revisão do PDM de Alvito, não podendo exceder-se a altura da edificação e o número de pisos máximos definidos nos números anteriores, salvo nas situações existentes em que tais parâmetros já são ultrapassados.
+6 - Admite-se obras de reconstrução e obras de ampliação até um máximo de 30 % da área de construção licenciada à data de entrada em vigor da Revisão do PDM [nome], não podendo exceder-se a altura da edificação e o número de pisos máximos definidos nos números anteriores, salvo nas situações existentes em que tais parâmetros já são ultrapassados.
 
 7 - Em termos morfológicos, sobretudo em termos de volumetria e de linguagem arquitetónica, as edificações devem procurar uma integração formal no espaço rústico e no conjunto onde se inserem.
 
@@ -4015,7 +4017,7 @@ a) O índice médio de utilização é a média ponderada dos índices de utiliz
 
 ###### Artigo 120.º — Acertos e ajustamentos
 
-Ficam salvaguardados todos os compromissos legais, regulamentares ou contratualmente assumidos, e com direitos reconhecidos, anteriores à entrada em vigor da Revisão do PDM de Alvito.
+Ficam salvaguardados todos os compromissos legais, regulamentares ou contratualmente assumidos, e com direitos reconhecidos, anteriores à entrada em vigor da Revisão do PDM [nome].
 
 ###### Artigo 121.º — Legalizações de construções não licenciadas
 
@@ -4129,9 +4131,9 @@ Identificadores das imagens e respetivos endereços do sítio do SNIT
 
 70334 - [https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_OC.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_OC.jpg)
 
-70334 - [https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_RAN.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_RAN.jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome].jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_RAN.jpg)
 
-70334 - [https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_REN_V2B.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_REN_V2B.jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]_V2B.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_REN_V2B.jpg)
 
 70334 - [https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_RI.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70334_0203_CO_RI.jpg)
 

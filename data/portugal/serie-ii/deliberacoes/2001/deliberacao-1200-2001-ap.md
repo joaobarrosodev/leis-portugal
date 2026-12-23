@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1200/2001 - AP. - Por deliberação do conselho de administração de 23 de Maio de 2001, foi autorizada a prática do regime de horário acrescido aos seguintes enfermeiros, no período de 1 de Junho a 30 de Novembro de 2001:
 
-Dalila Sara Ochôa Santos Castro.
+[nome].
 
-Filomena Lopes Ferreira.
+[nome].
 
-Francisco Telo Morais.
+[nome].
 
-Adelson Manuel Pacheco Estrela.
+[nome].
 
-Andreia Patrícia Pinto Pereira.
+[nome].
 
-Luzia Jesus Paradela Patrício.
+[nome].
 
-Maria Conceição Alves Freitas.
+[nome].
 
-Ana Maria Perdigão Santa Rosa.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

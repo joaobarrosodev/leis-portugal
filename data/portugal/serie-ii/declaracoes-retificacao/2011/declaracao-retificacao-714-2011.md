@@ -4,8 +4,8 @@ id: pt:dre:1691734:por
 title: Declaração de Rectificação n.º 714/2011
 short_title: null
 summary: Rectificação do edital n.º 344/2011, publicado no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011,
-  referente à constituição do júri de provas públicas para atribuição do título de especialista, requeridas por José Carlos
-  de Almeida Gouveia Lello em 12 de Agosto de 2010, área de Engenharia Civil - Estruturas
+  referente à constituição do júri de provas públicas para atribuição do título de especialista, requeridas por [nome] em
+  12 de Agosto de 2010, área de Engenharia Civil - Estruturas
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 714/2011
 
-Por ter saído com inexactidão o edital n.º 344/2011, publicado no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, referente à constituição do júri de provas públicas para atribuição do título de especialista, requeridas por José Carlos de Almeida Gouveia Lello em 12 de Agosto de 2010, área de Engenharia Civil - Estruturas, rectifica-se que onde se lê «Engenheiro António Adão da Fonseca, membro indiciado pela Ordem dos Engenheiros» deve ler-se «Engenheiro António Adão da Fonseca, membro indicado pela Ordem dos Engenheiros».
+Por ter saído com inexactidão o edital n.º 344/2011, publicado no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, referente à constituição do júri de provas públicas para atribuição do título de especialista, requeridas por [nome] em 12 de Agosto de 2010, área de Engenharia Civil - Estruturas, rectifica-se que onde se lê «Engenheiro [nome], membro indiciado pela Ordem dos Engenheiros» deve ler-se «Engenheiro [nome], membro indicado pela Ordem dos Engenheiros».
 
 6 de Abril de 2011. - A Presidente, Rosário Gambôa.
 

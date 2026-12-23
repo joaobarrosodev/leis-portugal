@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 898/2001 - AP
 
-Deliberação n.º 898/2001 - AP. - Por deliberação de 6 de Março de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizada licença sem vencimento por um ano à enfermeira graduada Maria de Fátima Ramos Cascalheira Baiôa Fernandes, a partir de 15 de Março de 2001.
+Deliberação n.º 898/2001 - AP. - Por deliberação de 6 de Março de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizada licença sem vencimento por um ano à enfermeira graduada [nome], a partir de 15 de Março de 2001.
 
 11 de Abril de 2001. - O Administrador Hospitalar, Carlos Viegas.

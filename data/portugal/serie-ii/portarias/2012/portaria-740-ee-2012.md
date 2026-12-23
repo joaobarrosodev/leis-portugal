@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 740-EE/2012
 
-A Igreja de Nossa Senhora das Neves, matriz de Abiúl, remonta a 1515, data em que D. Manuel I concedeu foral à localidade e ordenou a reconstrução do templo. No entanto, sofreu nova reconstrução no século XVIII, numa campanha de obras que lhe conferiu o aspecto que tem atualmente.
+A Igreja de Nossa Senhora das Neves, matriz de Abiúl, remonta a [número], data em que [nome] I concedeu foral à localidade e ordenou a reconstrução do templo. No entanto, sofreu nova reconstrução no século XVIII, numa campanha de obras que lhe conferiu o aspecto que tem atualmente.
 
 O templo apresenta uma estrutura chã de linhas austeras, destacando-se no conjunto a fachada da igreja, que se impõe pelo portão de gosto clássico, de frontão interrompido por cruz e ladeado por pináculos, e pela imponente torre sineira.
 

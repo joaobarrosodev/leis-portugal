@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 915/2004 - AP. - Por deliberação de 23 de Dezembro de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria da Conceição Loureiro de Faria Saraiva, especialista de informática, nível 1, grau 3, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 15 de Janeiro de 2004, para o quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
+[nome], especialista de informática, nível 1, grau 3, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 15 de Janeiro de 2004, para o quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
 
 16 de Abril de 2004. - O Coordenador, Luiz Miguel Santiago.

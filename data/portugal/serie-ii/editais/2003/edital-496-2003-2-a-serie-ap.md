@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 496/2003 (2.ª série) - AP
 
-Edital n.º 496/2003 (2.ª série) - AP. - Teresa Maria da Silva Pais Zambujo, presidente, da Câmara Municipal de Oeiras:
+Edital n.º 496/2003 (2.ª série) - AP. - [nome], presidente, da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras, em sessão ordinária realizada em 28 de Abril de 2003, aprovou, mediante proposta desta Câmara Municipal tomada em reunião ordinária realizada em 23 de Abril de 2003, o Regulamento Geral das Zonas de Estacionamento de Duração Limitada que seguidamente se transcreve:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Quadro de oficiais PIL:
 
 Coronel:
 
-TCOR PIL Q 012480-L, Carlos Manuel Maurício Ribeiro Macário, BALUM.
+TCOR PIL Q [número], [nome], BALUM.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR PIL 003390-B, Joaquim António Norte Jacinto, verificada em 26 de Março de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR PIL [número], [nome], verificada em 26 de Março de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 26 de Março de 2003.
 

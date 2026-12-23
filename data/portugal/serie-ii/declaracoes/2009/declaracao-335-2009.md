@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2418058:por
 title: Declaração n.º 335/2009
 short_title: null
-summary: Desclassificação do Castro de Castro Verde
+summary: Desclassificação do [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração n.º 335/2009
 
-Considerando que o Castro de Castro Verde, distrito de Beja, classificado como Monumento Nacional, pelo Decreto de 16 de Junho de 1910, publicado no Diário do Governo de 23 de Junho de 1910, não existe, declara-se, para os devidos efeitos legais, designadamente, para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 08 de Setembro, que o Castro de Castro Verde, distrito de Beja, se considera desclassificado, deixando, consequentemente, de existir a zona de protecção fixada pelo diploma legal acima citado.
+Considerando que o [nome], distrito de Beja, classificado como Monumento Nacional, pelo Decreto de 16 de Junho de 1910, publicado no Diário do Governo de 23 de Junho de 1910, não existe, declara-se, para os devidos efeitos legais, designadamente, para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 08 de Setembro, que o [nome], distrito de Beja, se considera desclassificado, deixando, consequentemente, de existir a zona de protecção fixada pelo diploma legal acima citado.
 
 15 de Setembro de 2009. - O Director, Elísio Summavielle.
 

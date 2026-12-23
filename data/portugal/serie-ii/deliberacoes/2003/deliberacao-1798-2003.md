@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1798/2003. - Por deliberação do conselho de administração deste Hospital de 30 de Outubro de 2003:
 
-Joaquim Ferreira Carvalho Ribeiro, chefe de serviço de ortopedia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações dispostas no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com efeitos a 1 de Janeiro de 2004.
+[nome], chefe de serviço de ortopedia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações dispostas no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com efeitos a 1 de Janeiro de 2004.
 
 11 de Novembro de 2003. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

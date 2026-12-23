@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1829550:por
 title: Portaria n.º 275/2012
 short_title: null
-summary: Abate ao QP do capitão NIM 04793289, Paulo Monteiro
+summary: Abate ao QP do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Portaria n.º 275/2012
 
-Manda o Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no DR n.º 21 - 2.ª série - de 31de janeiro de 2011, abater aos Quadros Permanentes o CAP MAT NIM 04793289 Paulo Jorge da Costa Monteiro, da RRRD/CMDPESS, nos termos do n.º 7 do Artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 02 de dezembro de 2011, por não ter efetuado a sua apresentação da situação de licença ilimitada.
+Manda o Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no DR n.º 21 - 2.ª série - de 31de janeiro de 2011, abater aos Quadros Permanentes o CAP MAT NIM [número] [nome], da RRRD/CMDPESS, nos termos do n.º 7 do Artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 02 de dezembro de 2011, por não ter efetuado a sua apresentação da situação de licença ilimitada.
 
-22 de março de 2012. - O Ajudante General do Exército, Luís Miguel de Negreiros Morais de Medeiros, TGEN.
+22 de março de 2012. - O Ajudante General do Exército, [nome], TGEN.
 
 206200803

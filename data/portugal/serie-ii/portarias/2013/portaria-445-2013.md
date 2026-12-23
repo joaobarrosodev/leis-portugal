@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830433:por
 title: Portaria n.º 445/2013
 short_title: null
-summary: Promoção ao posto imediato do TCOR TMAEQ Emanuel Guerra
+summary: Promoção ao posto imediato do TCOR TMAEQ [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TMAEQ
 
 Coronel:
 
-TCOR TMAEQQ 057396-F Emanuel de Jesus Rodrigues Guerra EMFA
+TCOR TMAEQQ [número] [nome]
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ 057417-B José Carlos Cardoso Mira, ocorrida em 7 de janeiro de 2013.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ [número] [nome], ocorrida em 7 de janeiro de 2013.
 
 Conta a antiguidade desde 7 de janeiro de 2013.
 

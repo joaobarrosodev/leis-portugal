@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais PSI:
 
 Tenente:
 
-TENG PSI 120630-D, Cristina Paula de Almeida Fachada, AFA.
+TENG PSI [número], [nome], AFA.
 
-TENG PSI 126154-B, Sandra Maria Guerreiro Branquinho Arvelos, CPSIFA.
+TENG PSI [número], [nome], CPSIFA.
 
 Quadro de oficiais ADMAER:
 
-TENG ADMAER 112236-D, Luís Manuel Madeira Godinho, SA-CLAFA.
+TENG ADMAER [número], [nome], SA-CLAFA.
 
-TENG ADMAER 127751-A, Ana Carina da Costa e Silva Martins Esteves, CFMTFA.
+TENG ADMAER [número], [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

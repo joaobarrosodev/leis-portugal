@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ validation:
 
 # Edital n.º 32/2000 (2.ª série)
 
-Edital n.º 32/2000 (2.ª série). - Concurso externo de ingresso para preenchimento de duas vagas para pessoal técnico profissional de 2.ª classe da área de secretariado de apoio à gestão e docência. - 1 - Nos termos do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho do director da Escola Superior de Enfermagem de Artur Ravara de 14 de Dezembro de 1999, se encontra aberto, pelo prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República, concurso externo de ingresso para provimento de duas vagas de técnico profissional de 2.ª classe da carreira técnico-profissional da área de secretariado de apoio à gestão e docência, previstos no quadro de pessoal desta Escola, aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
+Edital n.º 32/2000 (2.ª série). - Concurso externo de ingresso para preenchimento de duas vagas para pessoal técnico profissional de 2.ª classe da área de secretariado de apoio à gestão e docência. - 1 - Nos termos do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho do director da Escola Superior de Enfermagem de [nome] de 14 de Dezembro de 1999, se encontra aberto, pelo prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República, concurso externo de ingresso para provimento de duas vagas de técnico profissional de 2.ª classe da carreira técnico-profissional da área de secretariado de apoio à gestão e docência, previstos no quadro de pessoal desta Escola, aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
 
 As referidas vagas foram objecto de descongelamento por despacho da Ministra da Saúde de 7 de Setembro de 1999, no âmbito do despacho conjunto n.º 619-A/99, publicado no Diário da República, 2.ª série, n.º 176, de 30 de Julho de 1999, conforme ofício dirigido ao director desta Escola do DRH da Saúde n.º 7788, de 14 de Setembro de 1999.
 
@@ -148,7 +150,7 @@ As referidas vagas foram objecto de descongelamento por despacho da Ministra da 
 
 4 - Conteúdo funcional - o conteúdo funcional dos lugares a preencher consiste genericamente em assegurar o secretariado das reuniões dos órgãos de gestão e de Governo, preparar para expedição pelos Serviços Administrativos toda a correspondência originada no órgão directivo e departamentos de enfermagem e colaborar em trabalhos de pesquisa documental e de tratamento de textos que lhe sejam solicitados pelos órgãos de gestão e departamentos de enfermagem.
 
-5 - Local de trabalho e remuneração - os candidatos aprovados exercerão as suas funções na Escola Superior de Enfermagem de Artur Ravara, sendo o vencimento o correspondente ao escalão 1 (índice 190), fixado nos termos do sistema retributivo previsto no [Decreto-Lei n.º 247/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1991-668103), de 10 de Julho, da categoria posta a concurso, conjugado com as alterações do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde a remuneração mensal ilíquida de 108 300$00 (tabela de 1999), acrescida das condições de trabalho e das regalias sociais genericamente vigentes para a função pública.
+5 - Local de trabalho e remuneração - os candidatos aprovados exercerão as suas funções na Escola Superior de Enfermagem de [nome], sendo o vencimento o correspondente ao escalão 1 (índice 190), fixado nos termos do sistema retributivo previsto no [Decreto-Lei n.º 247/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1991-668103), de 10 de Julho, da categoria posta a concurso, conjugado com as alterações do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde a remuneração mensal ilíquida de 108 300$00 (tabela de 1999), acrescida das condições de trabalho e das regalias sociais genericamente vigentes para a função pública.
 
 5 - Condições de candidatura:
 
@@ -220,7 +222,7 @@ EPS=entrevista profissional de selecção.
 
 7 - Apresentação de candidaturas:
 
-7.1 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento dirigido ao director da Escola Superior de Enfermagem de Artur Ravara, a entregar directamente na Secção de Administração Geral, na Alameda de Santo António dos Capuchos, 1150-314 Lisboa, ou remetido pelo correio, sob registo e com aviso de recepção, expedido até ao termo do prazo fixado no n.º 1 deste aviso, do qual constem os seguintes elementos:
+7.1 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento dirigido ao director da Escola Superior de Enfermagem de [nome], a entregar directamente na Secção de Administração Geral, na Alameda de Santo António dos Capuchos, 1150-314 Lisboa, ou remetido pelo correio, sob registo e com aviso de recepção, expedido até ao termo do prazo fixado no n.º 1 deste aviso, do qual constem os seguintes elementos:
 
 a) Identificação completa (nome, filiação, naturalidade, nacionalidade, residência actual, código postal e telefone, data de nascimento, número e data do bilhete de identidade e serviço de identificação que o emitiu e situação militar);
 
@@ -264,19 +266,19 @@ h) Documento comprovativo dos elementos que eventualmente sejam relevantes para 
 
 12 - De acordo com o mesmo despacho, a constituição do júri será a seguinte:
 
-Presidente - Maria Helena Mendes Pedroso, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Maria João Teixeira Martins Barreiro, técnica profissional principal.
+[nome], técnica profissional principal.
 
-Maria José Nunes Pereira, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
 Vogais suplentes:
 
-Maria Fernanda Neves da Silva Miranda, técnica profissional especialista principal.
+[nome], técnica profissional especialista principal.
 
-Carlos Alberto Teodoro da Purificação Cruz, chefe de secção.
+[nome], chefe de secção.
 
 Todos os elementos do júri, efectivos e suplentes, pertencem ao quadro desta Escola.
 
@@ -292,6 +294,6 @@ c) Estatuto Disciplinar dos Funcionários e Agentes da Administração Pública 
 
 d) Deontologia do serviço público - Carta Deontológica do Serviço Público, aprovada pela [Resolução do Conselho de Ministros n.º 18/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/18-1993-634129), publicada no Diário da República, 1.ª série, n.º 64, de 17 de Março de 1993;
 
-e) Atribuições e competências da Escola Superior de Enfermagem de Artur Ravara - [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, e [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto.
+e) Atribuições e competências da Escola Superior de Enfermagem de [nome] - [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, e [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto.
 
 28 de Dezembro de 1999. - O Director, António Victor Azevedo e Silva.

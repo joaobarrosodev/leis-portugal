@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,26 +90,26 @@ Para o Núcleo de Ilícitos Criminais - NAIC:
 
 Licenciados em Direito:
 
-Cláudia Maria Alonso Bramão.
+[nome].
 
-Heloísa Bárbara Madeira e Madeira.
+[nome].
 
-Maria Margarida Flores Gomes Martins Alves.
+[nome].
 
 Assistentes administrativos:
 
-Marisol Andrés Gonçalves.
+[nome].
 
-Maria José Gonzalez de Sousa.
+[nome].
 
 Para a fiscalização de empresas:
 
-Licenciado em Organizações e Gestão de Empresas António Alberto Nifrário de Pinho Tavares.
+Licenciado em Organizações e Gestão de Empresas [nome].
 
-Licenciada em Gestão Financeira Isabel Margarida Tolentino Gama.
+Licenciada em Gestão Financeira [nome].
 
-Licenciada em Direito Telma de Matos Pereira Lourenço.
+Licenciada em Direito [nome].
 
-Licenciada em Gestão de Empresas Vera Lúcia da Glória Patrício.
+Licenciada em Gestão de Empresas [nome].
 
 26 de Julho de 2000. - O Vogal do Conselho Directivo, Jorge Manuel do Nascimento Botelho.

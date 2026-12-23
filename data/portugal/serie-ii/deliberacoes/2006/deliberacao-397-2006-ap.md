@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 397/2006 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Março de 2006, proferida por competência própria:
 
-Gonçalo Manuel Rocheta Cassiano Santos, assistente eventual de pediatria da carreira médica hospitalar, escalão 1, índice 120, do novo sistema retributivo, a exercer funções em regime de contrato administrativo de provimento no Hospital de Nossa Senhora do Rosário, E. P. E. - provido na categoria de assistente de pediatria da carreira médica hospitalar, escalão 1, índice 120, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 19 de Abril de 2006.
+[nome], assistente eventual de pediatria da carreira médica hospitalar, escalão 1, índice 120, do novo sistema retributivo, a exercer funções em regime de contrato administrativo de provimento no Hospital de Nossa Senhora do Rosário, E. P. E. - provido na categoria de assistente de pediatria da carreira médica hospitalar, escalão 1, índice 120, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 19 de Abril de 2006.
 
-Eduardo Abel Pinto Fernandes, assistente graduado de pediatria da carreira médica hospitalar, escalão 3, índice 170, do novo sistema retributivo do quadro de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E. - provido na categoria de assistente graduado de pediatria da carreira médica hospitalar, escalão 3, índice 170, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 3 de Abril de 2006.
+[nome], assistente graduado de pediatria da carreira médica hospitalar, escalão 3, índice 170, do novo sistema retributivo do quadro de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E. - provido na categoria de assistente graduado de pediatria da carreira médica hospitalar, escalão 3, índice 170, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 3 de Abril de 2006.
 
-Cristina Isabel Cacais Rio de Oliveira Araújo, assistente de pediatria da carreira médica hospitalar, escalão 3, índice 135, do novo sistema retributivo do Centro Hospitalar de Torres Vedras - provida na categoria de assistente de pediatria da carreira médica hospitalar, escalão 3, índice 135, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Abril de 2006.
+[nome], assistente de pediatria da carreira médica hospitalar, escalão 3, índice 135, do novo sistema retributivo do Centro Hospitalar de Torres Vedras - provida na categoria de assistente de pediatria da carreira médica hospitalar, escalão 3, índice 135, do novo sistema retributivo do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Abril de 2006.
 
 23 de Março de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ validation:
 
 # Deliberação n.º 1653/2002
 
-Deliberação n.º 1653/2002. - Considerando que se mostra conveniente desconcentrar o processo de decisão, reservando para a competência do conselho de administração os assuntos mais relevantes da vida do Hospital, o conselho de administração, em sessão de 27 de Março de 2002, delibera delegar no administrador-delegado, Dr. Rogério Joaquim Nogueira de Carvalho, as seguintes competências, ao abrigo do artigo 35.º do Código do Procedimento Administrativo:
+Deliberação n.º 1653/2002. - Considerando que se mostra conveniente desconcentrar o processo de decisão, reservando para a competência do conselho de administração os assuntos mais relevantes da vida do Hospital, o conselho de administração, em sessão de 27 de Março de 2002, delibera delegar no administrador-delegado, Dr. [nome], as seguintes competências, ao abrigo do artigo 35.º do Código do Procedimento Administrativo:
 
 1 - Por delegação:
 

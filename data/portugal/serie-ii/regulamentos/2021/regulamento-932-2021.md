@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ m) Orçamentos das obras e ou melhoramentos a executar (3).
 
 Para efeitos de cálculo do rendimento per capita do agregado familiar ou equiparado, ter-se-á em conta o rendimento mensal bruto auferido por todos os elementos que constituam o mesmo, excetuando-se as prestações familiares recebidas e bolsas de estudo.
 
-###### Artigo 8.º — Montante e Limite Máximo de Apoio
+###### Artigo 8.º — Montante e Limite [nome]
 
 1 - O montante máximo do apoio é de 5.000,00 (euro) (cinco mil euros), sendo atribuído em função do escalão de rendimentos de acordo com o quadro seguinte:
 

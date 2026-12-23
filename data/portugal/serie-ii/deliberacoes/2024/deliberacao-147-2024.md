@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Através da Portaria n.º 406/2023, de 5 de dezembro, foram aprovados os Estatut
 
 Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atual, o Conselho Diretivo da CCDR Alentejo, I. P. deliberou, por unanimidade a delegação dos seguintes poderes:
 
-1 - No seu Presidente, António José Ceia da Silva, o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+1 - No seu Presidente, [nome], o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 1.1 - Divisão de Comunicação e Relações Públicas (DCRP);
 
@@ -111,7 +113,7 @@ Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimen
 
 1.3 - Divisão de Cooperação e Dinâmicas Regionais (DCDR), especificamente no que se refere às competências relativas à promoção, divulgação de oportunidades e fomento da cooperação transfronteiriça, nomeadamente a gestão, acompanhamento e execução do programa comunitário INTERREG/POCTEP.
 
-2 - No Vice-Presidente, Aníbal Sousa Reis Coelho da Costa, o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+2 - No Vice-Presidente, [nome], o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 2.1 - Unidade de Serviços Jurídicos e Apoio à Administração Local (USJAAL);
 
@@ -123,7 +125,7 @@ Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimen
 
 2.5 - Serviços Sub-Regionais do Baixo Alentejo, do Alto Alentejo e do Alentejo Litoral.
 
-3 - Na Vice-Presidente, Carmen de Jesus Geraldo Carvalheira, o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+3 - Na Vice-Presidente, [nome], o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 3.1 - Unidade de Planeamento e Desenvolvimento Regional (UPDR), com exceção das competências constantes do ponto 1.3 da presente deliberação;
 
@@ -135,13 +137,13 @@ Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimen
 
 3.5 - Divisão de Sistemas de Informação Geográfica (DSIG).
 
-4 - No Vice-Presidente, José Domingos Negreiros Velez, o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+4 - No Vice-Presidente, [nome], o poder para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 4.1 - Unidade de Agricultura e Pescas (UAP); e
 
 4.2 - Unidade de Desenvolvimento Rural e Licenciamentos (UDRL).
 
-5 - Na Vice-Presidente, Ana Paula Ramalho Amendoeira, a coordenação e despacho de todos os assuntos relativos às competências da Unidade de Cultura (UC).
+5 - Na Vice-Presidente, [nome], a coordenação e despacho de todos os assuntos relativos às competências da Unidade de Cultura (UC).
 
 6 - No âmbito das atividades desenvolvidas pelas unidades orgânicas que se encontram sobre a coordenação de cada um dos membros do Conselho Diretivo, nos termos dos pontos anteriores, quando aplicável, são ainda delegadas as seguintes competências:
 
@@ -155,7 +157,7 @@ Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimen
 
 6.5 - Assinar a correspondência sobre todos os assuntos ora delegados, desde de que da mesma não decorra responsabilidade financeira para a CCDR Alentejo, I. P.
 
-7 - No Vice-Presidente Aníbal Sousa Reis Coelho da Costa, são ainda delegadas as seguintes competências:
+7 - No Vice-Presidente [nome], são ainda delegadas as seguintes competências:
 
 7.1 - Autorizar a prestação de trabalho extraordinário, noturno, em dias de descanso e em feriados, observados os condicionalismos legais, por parte dos dirigentes e trabalhadores;
 

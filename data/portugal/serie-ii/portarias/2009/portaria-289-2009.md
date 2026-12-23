@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,82 +98,82 @@ Tenente:
 
 Quadro de Oficiais NAV
 
-TENG NAV 130564-G Ana Sofia Domingues Alves Mendes BA11
+TENG NAV [número] [nome] BA11
 
-TENG NAV 130567-A Lorindo Adélio Freitas dos Santos Garcia BA11
+TENG NAV [número] [nome] BA11
 
 Quadro de Oficiais TINF
 
-TENG TINF 126167-D Henrique Jorge Antas Espingardeiro BA4
+TENG TINF [número] [nome] BA4
 
-TENG TINF 130997-J Maria Manuela Machado Sabarigo DINFA
+TENG TINF [número] [nome]
 
-TENG TINF 128224-H Nuno Manuel Palhotas Caetano BALUM
+TENG TINF [número] [nome]
 
-ALF TINF 114261-F Fernando Miguel Vieira Cardoso COFA
+ALF TINF [número] [nome]
 
 Quadro de Oficiais TOCC
 
-ALF TOCC 078624-B Manuel José Fernandes COFA
+ALF TOCC [número] [nome]
 
-TENG TOCC 120306-B Maria Goreti da Cruz Pereira CFMTFA
+TENG TOCC [número] [nome]
 
-ALF TOCC 130415-B Bruno da Silva Justino COFA
+ALF TOCC [número] [nome]
 
 Quadro de Oficiais TOCART
 
-TENG TOCART 128162-D Andreia Alexandra de Carvalho Teles BA4
+TENG TOCART [número] [nome] BA4
 
-TENG TOCART 129975-B Rodrigo Miguel da Luz Quintas BA5
+TENG TOCART [número] [nome] BA5
 
-TENG TOCART 130011-D Bruno Rafael Vieira Guerra COFA
+TENG TOCART [número] [nome]
 
 Quadro de Oficiais TODCI
 
-ALF TODCI 120556-A José Carlos Gomes Reis COFA
+ALF TODCI [número] [nome]
 
-TENG TODCI 129231-F Rui Filipe Gomes Rodrigues COFA
+TENG TODCI [número] [nome]
 
 Quadro de Oficiais TMMA
 
-TENG TMMA 130481-L Paulo Jorge Faria Barros BA6
+TENG TMMA [número] [nome] BA6
 
-TENG TMMA 128141-A Jorge Filipe Nunes Rafael BA5
+TENG TMMA [número] [nome] BA5
 
-TENG TMMA 131358-E João Carlos dos Santos Guerreiro BA11
+TENG TMMA [número] [nome] BA11
 
-TENG TMMA 130484-E João Paulo da Silva Pinto BA11
+TENG TMMA [número] [nome] BA11
 
-TENG TMMA 125946-G Simão Andrade Quartel BA1
+TENG TMMA [número] [nome] BA1
 
 Quadro de Oficiais TMMT
 
-TENG TMMT 128222-A José Luís Pereira Braga GEAFA
+TENG TMMT [número] [nome]
 
-TENG TMMT 126163-A Rui Miguel Rodrigues Cotovio COFA
+TENG TMMT [número] [nome]
 
-TENG TMMT 129981-G Paulo Alexandre Guerreiro Dâmaso BA4
+TENG TMMT [número] [nome] BA4
 
 Quadro de Oficiais TMMEL
 
-TENG TMMEL 129434-C Nuno Alexandre Luís Dias CFMTFA
+TENG TMMEL [número] [nome]
 
-ALF TMMEL 092998-A Joaquim Isaías de Oliveira Monteiro CFMTFA
+ALF TMMEL [número] [nome]
 
 Quadro de Oficiais TABST
 
-ALF TABST 130589-B Carlos Alberto da Silva Pereira GEAFA
+ALF TABST [número] [nome]
 
-TENG TABST 131344-E Sónia Cristina Dias Farinha Cerqueira BA1
+TENG TABST [número] [nome] BA1
 
 Quadro de Oficiais TPAA
 
-ALF TPAA 106920-K Maria Antónia Mestre BA5
+ALF TPAA [número] [nome] BA5
 
-TENG TPAA 118941-H Célia Maria Gonçalves Matos AFA
+TENG TPAA [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

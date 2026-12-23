@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 734/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Março de 2004:
 
-Ana Isabel de Medeiros Ferreira da Silva Cunha da Cruz, Ana Margarida Pires Mateus Rocha, João Teófilo Lages Moura de Pina Carreira, Joel Gomes Eleutério, António Manuel Pires Neno, Maria da Conceição Pinto Galveia, Margarida Sofia de Almeida Vicente, Maria Adelina da Graça Henriques, Olga Marisa dos Santos Cunha Esteves, Rui Alexandre Henriques de Abreu e Elisabete Ribeiro Botelho Costa - nomeados, precedendo concurso, assistentes administrativos da carreira de assistente administrativo, escalão 1, índice 195, do quadro do Hospital de D. Estefânia. As presentes nomeações produzem efeitos à data da posse.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso, assistentes administrativos da carreira de assistente administrativo, escalão 1, índice 195, do quadro do Hospital de D. Estefânia. As presentes nomeações produzem efeitos à data da posse.
 
 25 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

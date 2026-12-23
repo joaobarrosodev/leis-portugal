@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -572,7 +574,7 @@ g) O [Decreto-Lei n.º 147/2017](https://diariodarepublica.pt/dr/detalhe/decreto
 
 h) O [Decreto-Lei n.º 114/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2014-55021015), de 21 de julho, que estabelece os procedimentos necessários à implementação do sistema de faturação detalhada previsto na [Lei n.º 12/2014](https://diariodarepublica.pt/dr/detalhe/lei/12-2014-572145), de 8 de março, que procedeu à segunda alteração ao [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, relativamente aos serviços públicos de abastecimento público de água, de saneamento de águas residuais e de gestão de resíduos urbanos;
 
-i) O [Decreto-Lei n.º 45/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2017-106938487), 27 de abril, que estabelece as regras aplicáveis à disponibilização no mercado e colocação em serviço dos instrumentos de medição, transpondo a Diretiva n.º 2014/32/UE, e a Diretiva Delegada (UE) n.º 2015/13, e à Portaria n.º 321/2019, de 19 setembro, que aprova o Regula­mento do Controlo Metrológico Legal dos Instrumentos de Medição;
+i) O [Decreto-Lei n.º 45/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2017-106938487), 27 de abril, que estabelece as regras aplicáveis à disponibilização no mercado e colocação em serviço dos instrumentos de medição, transpondo a Diretiva n.º 2014/32/UE, e a Diretiva Delegada (UE) n.º 2015/13, e à Portaria n.º 321/2019, de 19 setembro, que aprova o Regulamento do Controlo Metrológico Legal dos Instrumentos de Medição;
 
 j) O [Regulamento n.º 594/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/594-2018-116307752), de 4 de setembro, da ERSAR, que aprova o Regulamento de Relações Comerciais dos Serviços de Águas e Resíduos;
 
@@ -674,7 +676,7 @@ l) "Hidrantes": conjunto das bocas de incêndio e dos marcos de água;
 
 m) "Local de Consumo": ponto da rede predial de distribuição de água, através do qual o imóvel é ou pode ser abastecido nos termos do Contrato de Abastecimento, do Regulamento e da Legislação em vigor;
 
-n) "Marco de Água": equipamento de combate a incêndio instalado no pavimento e/ou de forma saliente relativamente ao nível do pavimento;
+n) "[nome]": equipamento de combate a incêndio instalado no pavimento e/ou de forma saliente relativamente ao nível do pavimento;
 
 o) "Pressão de Serviço": pressão disponível nas redes de água, em condições normais de funcionamento;
 
@@ -1314,7 +1316,7 @@ f) Incumprimento e/ou violação das disposições do presente Regulamento.
 
 3 - A câmara de ramal, localizada a jusante da rede de drenagem da Unidade Industrial, consiste numa caixa que deve permitir a instalação de um dispositivo para recolha de amostras e regra geral, deve também conter, sequencialmente (de montante para jusante) uma válvula de corte de ligação ao Sistema Público de Drenagem de Água Residuais Urbanas, um medidor de caudal e uma válvula antirretorno. Sendo que, a obrigatoriedade de instalação e, as características específicas destes componentes, serão definidas na autorização de descarga.
 
-4 - É da inteira responsabilidade e encargo do utilizador industrial a execução, operação e manuten­ção das infraestruturas de ligação que se justificarem, de modo a cumprir as condições de descarga das águas residuais industriais constantes da Autorização de Descarga, incluindo as Instalações de pré-tratamento.
+4 - É da inteira responsabilidade e encargo do utilizador industrial a execução, operação e manutenção das infraestruturas de ligação que se justificarem, de modo a cumprir as condições de descarga das águas residuais industriais constantes da Autorização de Descarga, incluindo as Instalações de pré-tratamento.
 
 ###### Artigo 33.º — Ramal de Ligação
 
@@ -1688,7 +1690,7 @@ As válvulas de corte e dispositivos de tomada de água para serviço de incênd
 
 ###### Artigo 63.º — Utilização de Fossas Sépticas
 
-1 - Sem prejuízo do disposto artigo 17.º do presente Regulamento, em locais não servidos pela rede pública de drenagem de águas residuais é admitida a utilização de fossas séticas para a deposição de águas residuais urbanas, nos termos do disposto nos artigos artigo 64.º e artigo 65.º deste Regula­mento, sendo que a manutenção e funcionamento adequado deve ser assegurado pelos utilizadores, a quem compete também efetuar o pedido de limpeza das mesmas.
+1 - Sem prejuízo do disposto artigo 17.º do presente Regulamento, em locais não servidos pela rede pública de drenagem de águas residuais é admitida a utilização de fossas séticas para a deposição de águas residuais urbanas, nos termos do disposto nos artigos artigo 64.º e artigo 65.º deste Regulamento, sendo que a manutenção e funcionamento adequado deve ser assegurado pelos utilizadores, a quem compete também efetuar o pedido de limpeza das mesmas.
 
 2 - As fossas sépticas existentes em locais servidos pela rede pública de saneamento de águas residuais devem ser desativadas no prazo de 30 dias seguidos a contar após a entrada em funcionamento da ligação da rede predial à rede pública de saneamento.
 
@@ -2711,7 +2713,7 @@ O produto da aplicação das coimas aplicadas reverte para o Município de Penac
 
 1 - Os litígios de consumo no âmbito dos presentes serviços estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo (CACRC) - Av. Fernão Magalhães n.º 240, 1.º, 3000-172 Coimbra, contactos: geral@cacrc.pt | cacrc.pt | (+351) 239 821 690, e/ou Julgado de Coimbra, sito na Rua do Instituto Maternal, n.º 11, 3000-222 Coimbra, contactos: (+351) 239 801 345.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo (CACRC) - Av. Fernão Magalhães n.º 240, 1.º, 3000-172 Coimbra, contactos: geral@cacrc.pt | cacrc.pt | (+351) 239 821 690, e/ou Julgado de Coimbra, sito na Rua [morada], [morada] Coimbra, contactos: (+351) [número].
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

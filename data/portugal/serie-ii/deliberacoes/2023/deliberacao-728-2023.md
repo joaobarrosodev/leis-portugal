@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por Deliberação do Conselho Diretivo da ADSE, I. P. determina-se a alteração da composição do júri do procedimento concursal para o cargo de Diretor de Serviços do Departamento de Recursos Financeiros, cargo de direção intermédia de 1.º grau, aberto através do [Aviso n.º 8061/2023](https://diariodarepublica.pt/dr/detalhe/aviso/8061-2023-212049237), publicado no Diário da República, 2.ª série, n.º 78, de 20 de abril de 2023, e, bem assim, na Bolsa de Emprego Público com o Código de Oferta n.º OE202304/0697, de 21 de abril de 2023, em virtude de cessação do mandato da presidente do júri na ADSE, I. P., passando o júri do referido procedimento concursal a ter a seguinte composição:
 
-Presidente: Dr. Diogo Luís Batalha Soeiro Serras Lopes;
+Presidente: Dr. [nome];
 
-Vogal: Dr. Bruno Miguel Batista Gouveia Mouco, Diretor de Serviços do Departamento de Finanças e Património da Câmara Municipal de Oeiras;
+Vogal: Dr. [nome], Diretor de Serviços do Departamento de Finanças e Património da Câmara Municipal de Oeiras;
 
-Vogal: Prof.ª Doutora Clementina Maria Dâmaso de Jesus Silva Barroso, Professora Auxiliar do Departamento de Finanças do ISCTE - Instituto Universitário de Lisboa.
+Vogal: Prof.ª [nome], Professora Auxiliar do Departamento de Finanças do ISCTE - Instituto Universitário de Lisboa.
 
 O novo júri dá continuidade e assume integralmente todas as intervenções do procedimento já realizadas.
 

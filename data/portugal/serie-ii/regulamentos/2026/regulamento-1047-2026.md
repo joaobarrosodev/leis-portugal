@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Revisão do Regulamento do Mercado Secular das Alcaçarias
 
 Preâmbulo
 
-A União das Freguesias de Faro, no âmbito das suas atribuições decidiu reativar um mercado secular em Faro, que ocorria na Mouraria, entre a atual Rua das Alcaçarias e a atual Praça da Liberdade (Praça da Pontinha). Recorde-se que, após a conquista de Faro em 1249, D. Afonso III, com receio que os mouros criassem bolsas exteriores de resistência, permitiu a sua fixação nos arrabaldes da povoação. Essa área concedida, chamava-se Mouraria e aí os árabes criaram uma zona de mercados diários (as alcaçarias), que ganhou grande importância económica a nível local, para árabes, judeus e cristãos. A Rua das Alcaçarias, em Faro, marca desde há séculos essa zona que já no tempo de D. Manuel I, era o centro mercantil de Faro.
+A União das Freguesias de Faro, no âmbito das suas atribuições decidiu reativar um mercado secular em Faro, que ocorria na Mouraria, entre a atual Rua das Alcaçarias e a atual Praça da Liberdade (Praça da Pontinha). Recorde-se que, após a conquista de Faro em 1249, [nome], com receio que os mouros criassem bolsas exteriores de resistência, permitiu a sua fixação nos arrabaldes da povoação. Essa área concedida, chamava-se Mouraria e aí os árabes criaram uma zona de mercados diários (as alcaçarias), que ganhou grande importância económica a nível local, para árabes, judeus e cristãos. A Rua das Alcaçarias, em Faro, marca desde há séculos essa zona que já no tempo de [nome] I, era o centro mercantil de Faro.
 
 ###### Artigo 1.º — Organização e Objetivos
 
@@ -155,7 +157,7 @@ c) Pessoa ou entidade que, de forma injustificada, não tenha cumprido os horár
 
 ###### Artigo 4.º — Inscrição
 
-1 - A participação no Mercado Secular das Alcaçarias implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar, efetuar a inscrição, através do preenchimento da respetiva ficha de inscrição e entregar por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro, localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro | Telefone 289889760 | E-mail: eventos@uf-faro.pt.
+1 - A participação no Mercado Secular das Alcaçarias implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar, efetuar a inscrição, através do preenchimento da respetiva ficha de inscrição e entregar por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro, localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro | Telefone [número] | E-mail: eventos@uf-faro.pt.
 
 2 - O expositor que pretenda cancelar a sua inscrição numa das edições deverá informar a organização por escrito num prazo até quinze dias antes da data prevista para o início do Mercado sob pena de ficar vedada a sua participação em futuras edições e em outros eventos promovidos pela União das Freguesias de Faro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ A Lei de Bases da Atividade Física e do Desporto, aprovada pela [Lei n.º 5/200
 
 Nesse sentido, o Município de Mafra, ao disponibilizar equipamentos do tipo Skate Parks, visa melhorar a oferta desportiva ao munícipe, alargando o leque de modalidades desportivas disponíveis no Concelho.
 
-As modalidades de Skate, Bicicleta do tipo BMX Freestyle e Inline (patins em linha), trazem benefícios nos mais diversos aspetos da saúde de quem os pratica. A prática destes desportos promove a melhoria da autoconfiança, da persistência e da superação como uma oportunidade para melhorar e aprender, bem como reforçam as competências sociais através da partilha, do convívio e da entreajuda entre os praticantes. A prática destes desportos promove, ainda, a melhoria de diversas componentes físicas, tais como o equilíbrio, a coordenação, a flexibilidade, a resistência muscular e cardiovascular, além de que constituem uma mais valia por ser uma prática de desporto ao ar livre.
+As modalidades de Skate, Bicicleta do tipo BMX [nome] (patins em linha), trazem benefícios nos mais diversos aspetos da saúde de quem os pratica. A prática destes desportos promove a melhoria da autoconfiança, da persistência e da superação como uma oportunidade para melhorar e aprender, bem como reforçam as competências sociais através da partilha, do convívio e da entreajuda entre os praticantes. A prática destes desportos promove, ainda, a melhoria de diversas componentes físicas, tais como o equilíbrio, a coordenação, a flexibilidade, a resistência muscular e cardiovascular, além de que constituem uma mais valia por ser uma prática de desporto ao ar livre.
 
 Importa, deste modo, enquanto Município que aposta na melhoria da qualidade de vida dos seus munícipes, dotar o território com os melhores equipamentos para a prática desportiva.
 
@@ -172,7 +174,7 @@ a) Skate;
 
 b) Bicicleta do tipo BMX Freestyle;
 
-c) Inline (patins em linha).
+c) [nome] (patins em linha).
 
 2 - A realização de quaisquer outras modalidades ou atividades nos Skate Parks que não as previstas no artigo anterior dependem de autorização expressa do Presidente da Câmara Municipal ou do Vereador do pelouro, prestada por escrito.
 

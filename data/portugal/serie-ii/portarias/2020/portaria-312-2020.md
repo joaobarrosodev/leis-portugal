@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,13 +117,13 @@ Ordenação Heráldica - Especificações Técnicas
 
 1 - A Bandeira Nacional, sob a forma de Estandarte Nacional, é feita em seda, partida e cosida de verde e de vermelho.
 
-2 - Ao centro e brocante, o escudo das armas nacionais, assente sobre a esfera armilar de ouro; rodeada esta de duas vergônteas de loureiro do mesmo, cruzadas e atadas nos topos inferiores por um listel, no qual se inscreve como divisa e em letras maiúsculas de tipo elzevir de negro o verso camoniano: «ESTA É A DITOSA PÁTRIA MINHA AMADA», igualmente legível em ambas as faces do Estandarte.
+2 - Ao centro e brocante, o escudo das armas nacionais, assente sobre a esfera armilar de ouro; rodeada esta de duas vergônteas de loureiro do mesmo, cruzadas e atadas nos topos inferiores por um listel, no qual se inscreve como divisa e em letras maiúsculas de tipo elzevir de negro o verso camoniano: «ESTA É A [nome]», igualmente legível em ambas as faces do Estandarte.
 
 3 - Tudo com a composição, dimensões e proporções constantes das figuras n.os 1 e 1A em apêndice; das dimensões, exclui-se o necessário para a bainha da haste.
 
 4 - As armas nacionais são: de prata, com cinco escudetes de azul postos em cruz, cada um deles carregado de cinco besantes de prata, postos em aspa; bordadura de vermelho, carregada de sete castelos de ouro fechados. O escudo, perfilado de prata pelo exterior.
 
-5 - Nos Estandartes das Unidades Navais será colocada, no canto superior do Estandarte Nacional, junto à tralha, uma Cruz de Cristo, filetada de ouro.
+5 - Nos Estandartes das Unidades Navais será colocada, no canto superior do Estandarte Nacional, junto à tralha, uma [nome], filetada de ouro.
 
 6 - Tudo com a composição, dimensões e proporções constantes das figuras n.os 2 e 2A em apêndice.
 

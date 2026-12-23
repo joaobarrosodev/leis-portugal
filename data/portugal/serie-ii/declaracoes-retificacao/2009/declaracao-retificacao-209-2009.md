@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 209/2009
 
-Por ter sido publicado com inexactidão o [Aviso n.º 12225/2006](https://diariodarepublica.pt/dr/detalhe/aviso/12225-2006-3145867) Diário da República, 2.ª série, n.º 223 de 20 de Novembro de 2006), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê: "Ilídio Joaquim Pires dos Santos" deve ler-se: "Ilídio Joaquim Pires Santos".
+Por ter sido publicado com inexactidão o [Aviso n.º 12225/2006](https://diariodarepublica.pt/dr/detalhe/aviso/12225-2006-3145867) Diário da República, 2.ª série, n.º 223 de 20 de Novembro de 2006), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê: "[nome]" deve ler-se: "[nome]".
 
 20 de Janeiro de 2009. - Pelo Director-Geral, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal.

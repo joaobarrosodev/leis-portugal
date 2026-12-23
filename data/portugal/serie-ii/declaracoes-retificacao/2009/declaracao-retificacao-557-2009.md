@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ Por ter saído com inexactidão no D.R. n.º 32 de 16 de Fevereiro de 2009, a p.
 
 Onde se lê:
 
-"... O Chefe de Finanças de Ribeira Grande, Hélder Adrião Ferreira, em 31 de Dezembro de 2008.
+"... O Chefe de Finanças de Ribeira Grande, [nome], em 31 de Dezembro de 2008.
 
 Deve ler-se:
 
-"... O Chefe de Finanças de Ribeira Grande, José António de Medeiros Narciso, em 31 de Dezembro de 2008.
+"... O Chefe de Finanças de Ribeira Grande, [nome], em 31 de Dezembro de 2008.
 
 17 de Fevereiro de 2009. - O Director de Serviços, Laudelino Pinheiro.

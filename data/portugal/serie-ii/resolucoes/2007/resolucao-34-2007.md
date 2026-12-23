@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 2 - Determinar que, caso a comissão conclua o seu trabalho em prazo inferior ao estabelecido no número anterior, a mesma se extingue imediatamente.
 
-3 - Nomear como presidente da comissão o contra-almirante engenheiro construtor naval, na situação de reforma, Manuel Beirão Martins Guerreiro, que preside.
+3 - Nomear como presidente da comissão o contra-almirante engenheiro construtor naval, na situação de reforma, [nome], que preside.
 
-4 - Nomear para vogais da mesma comissão o capitão-de-mar-e-guerra, na situação de reserva, Luís António Neves Paiva de Andrade, o capitão-de-mar-e-guerra, na situação de reserva, José Carlos Alves d'Almeida, o coronel, na situação de reforma, António Manuel Duarte Botelho, o coronel, na situação de reforma, Manuel Antunes Borges Correia, o coronel, na situação de reserva, Luciano Ferreira Duarte, o coronel, na situação de reserva, Luís Artur da Silva de Vasconcelos Cohen e o coronel, na situação de reserva, Carlos Alberto Calhancas de Paula Poejo.
+4 - Nomear para vogais da mesma comissão o capitão-de-mar-e-guerra, na situação de reserva, [nome], o capitão-de-mar-e-guerra, na situação de reserva, [nome], o coronel, na situação de reforma, [nome], o coronel, na situação de reforma, [nome], o coronel, na situação de reserva, [nome], o coronel, na situação de reserva, [nome] e o coronel, na situação de reserva, [nome].
 
 5 - Determinar que o presidente e os vogais da comissão, por cada reunião em que efectivamente participem, têm direito a perceber senhas de presença cujo limite e montante é fixado por despacho conjunto dos Ministros de Estado e das Finanças e da Defesa Nacional.
 

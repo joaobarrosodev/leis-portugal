@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 39/2003 (2.ª série)
 
-Portaria n.º 39/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar a técnica profissional principal Maria Emília Vieira Félix, do QPC/EMGFA, do cargo de secretária do chefe da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, cargo para o qual foi nomeada por portaria dos Ministros da Defesa Nacional e dos Negócios Estrangeiros de 28 de Março de 1989, publicada no Diário da República, 2.ª série, n.º 91, de 19 de Abril de 1989.
+Portaria n.º 39/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar a técnica profissional principal [nome], do QPC/EMGFA, do cargo de secretária do chefe da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, cargo para o qual foi nomeada por portaria dos Ministros da Defesa Nacional e dos Negócios Estrangeiros de 28 de Março de 1989, publicada no Diário da República, 2.ª série, n.º 91, de 19 de Abril de 1989.
 
 A presente portaria produz efeitos a partir de 31 de Dezembro de 2002. (Isenta de visto do Tribunal de Contas.)
 

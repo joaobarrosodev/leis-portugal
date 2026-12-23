@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3594961:por
 title: Declaração de Rectificação n.º 1552/2009
 short_title: null
-summary: Declaração de rectificação ao despacho (extracto) n.º 32439/2008, de 19 de Dezembro, referente a Erika Natacha Silva
-  Gameira Borges
+summary: Declaração de rectificação ao despacho (extracto) n.º 32439/2008, de 19 de Dezembro, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ Por ter sido publicado com inexactidão no Diário da República n.º 245, 2.ª 
 
 "Por despacho de 2008.11.27, do Secretário-Geral Adjunto, por delegação:
 
-Erika Natacha da Silva Gameira Borges - técnica profissional especialista principal do quadro único do pessoal dos serviços centrais, periféricos e tutelados do Ministério da Educação - nomeada, em comissão de serviço extraordinária por um ano, na categoria de técnica superior de 2.ª classe, da carreira técnica superior, escalão 1, índice 400, na sequência de reclassificação profissional.
+[nome] - técnica profissional especialista principal do quadro único do pessoal dos serviços centrais, periféricos e tutelados do Ministério da Educação - nomeada, em comissão de serviço extraordinária por um ano, na categoria de técnica superior de 2.ª classe, da carreira técnica superior, escalão 1, índice 400, na sequência de reclassificação profissional.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

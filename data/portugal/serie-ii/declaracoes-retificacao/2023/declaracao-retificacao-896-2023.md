@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«[...] é-me grato louvar o Senhor Dr. Paulo Dias da Silva [...]»
+«[...] é-me grato louvar o Senhor Dr. [nome] [...]»
 
 deve ler-se:
 
-«[...] é-me grato louvar o coordenador do Gabinete Jurídico e do Cidadão, Dr. Paulo Alexandre Costa Dias da Silva [...]»
+«[...] é-me grato louvar o coordenador do Gabinete Jurídico e do Cidadão, Dr. [nome] [...]»
 
 26 de setembro de 2023. - O Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Nuno Venade.
 

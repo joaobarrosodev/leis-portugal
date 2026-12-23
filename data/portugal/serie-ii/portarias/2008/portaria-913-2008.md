@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1281306:por
 title: Portaria n.º 913/2008
 short_title: null
-summary: Promoção a Alferes RC de 10 Aspirantes RC
+summary: Promoção a [nome] de 10 Aspirantes RC
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,24 +87,24 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 08Out08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-- ASP RC - NIM 06315101 - Jacinta de Fátima Alves Faria - CR Braga;
+- ASP RC - NIM [número] - [nome] - CR Braga;
 
-- ASP RC - NIM 08766600 - José Diogo Chin Correia Pinto -AM;
+- ASP RC - NIM [número] - [nome] -AM;
 
-- ASP RC - NIM 09917898 - Tatiana Gomes Pereira - AM;
+- ASP RC - NIM [número] - [nome] - AM;
 
-- ASP RC - NIM 07710900 - Lídia de Jesus das Neves Gonçalves - CR Lisboa;
+- ASP RC - NIM [número] - [nome] - CR Lisboa;
 
-- ASP RC - NIM 09617400 - Andreia de Jesus Pires Afonso Mendes - GAC/BrigMec;
+- ASP RC - NIM [número] - [nome] - GAC/BrigMec;
 
-- ASP RC - NIM 00150897 - Pedro Miguel Alves Soares -RC 6;
+- ASP RC - NIM [número] - [nome] -RC 6;
 
-- ASP RC - NIM 00676598 - Patrícia Roque da Silva Cachetas - RC 3;
+- ASP RC - NIM [número] - [nome] - RC 3;
 
-- ASP RC - NIM 03837097 - Ana Luísa Alves Cardoso - RC 3;
+- ASP RC - NIM [número] - [nome] - RC 3;
 
-- ASP RC - NIM 15577097 - Filipe Eduardo Machado Silva - EPC;
+- ASP RC - NIM [número] - [nome] - EPC;
 
-- ASP RC - NIM 00811799 - Adriano Manuel Pereira Alves - EPC.
+- ASP RC - NIM [número] - [nome] - EPC.
 
-27 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+27 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

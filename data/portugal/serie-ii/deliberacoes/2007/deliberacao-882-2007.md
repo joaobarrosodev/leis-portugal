@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179214:por
 title: Deliberação n.º 882/2007
 short_title: null
-summary: Autorizada a acumulação de funções públicas das enfermeiras Graça Maria Alves Lopes Santinho e Vanda Maria Sousa
-  Seromenho
+summary: Autorizada a acumulação de funções públicas das enfermeiras [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +86,9 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Março de 2007, foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja aos seguintes enfermeiros do quadro de pessoal do Hospital de José Joaquim Fernandes, Beja:
 
-Graça Maria Alves Lopes Santinho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Vanda Maria Sousa Seromenho, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

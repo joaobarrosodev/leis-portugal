@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 550/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série, n.º 241, de 15 de Dezembro de 2008, a p. 50065, o despacho n.º 31923/2008, rectifica-se que onde se lê "Doutor José Joaquim Marques de Almeida, professor coordenador do Instituto Superior de Contabilidade e Administração de Coimbra (co-orientador)" deve ler-se "Doutor José Joaquim Marques de Almeida, professor coordenador com agregação do Instituto Superior de Contabilidade e Administração de Coimbra (co-orientador)".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série, n.º 241, de 15 de Dezembro de 2008, a p. [número], o despacho n.º 31923/2008, rectifica-se que onde se lê "Doutor [nome], professor coordenador do Instituto Superior de Contabilidade e Administração de Coimbra (co-orientador)" deve ler-se "Doutor [nome], professor coordenador com agregação do Instituto Superior de Contabilidade e Administração de Coimbra (co-orientador)".
 
 11 de Fevereiro de 2009. - O Reitor, Carlos António Alves dos Reis.

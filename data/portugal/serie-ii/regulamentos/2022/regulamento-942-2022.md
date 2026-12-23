@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ A crise pandémica, os desafios do aquecimento global e a tristemente atual guer
 
 É hoje evidente a necessidade de autonomização dos Estados face à excessiva dependência de terceiros em vários momentos dos diversos ciclos produtivos de que depende a sua economia.
 
-Esta realidade, considerável como verdadeira premissa, materializa-se em definições de interesse público na investigação e desenvolvimento (adiante simplesmente designada por I&D) como garantia de bem-estar, saúde, segurança, desenvolvimento humano e até justiça, explícitas na praxis das instituições públicas, ao nível estadual e ao nível supraestadual, assumindo expressões políticas e reflexos que tornam estes últimos únicos e distintos, designadamente ao nível legislativo, na atuação administrativa, em sede de contencioso e, por isso, ao nível jurisprudencial. Ao nível da União Europeia, a aposta em I&D não é de agora. Foi sublinhada na Estratégia 2020 e exibe-se como um meio essencial para enfrentar os desafios da retoma, para criar uma economia mais resiliente e até para a sobrevivência dos princípios do Estado de Direito Democrático. Isso mesmo se pode inferir v.g. do Discurso de 2021 sobre o estado da União proferido pela Presidente da Comissão Europeia Ursula Von der Leyen, em Estrasburgo, a 15 de setembro de 2021 e do próprio Tratado sobre o Funcionamento da União Europeia (TFUE), que, nos artigos 179.º a 189.º estabelece as bases jurídicas da atual política espacial e de investigação e desenvolvimento tecnológico (IDT) da União Europeia (UE).
+Esta realidade, considerável como verdadeira premissa, materializa-se em definições de interesse público na investigação e desenvolvimento (adiante simplesmente designada por I&D) como garantia de bem-estar, saúde, segurança, desenvolvimento humano e até justiça, explícitas na praxis das instituições públicas, ao nível estadual e ao nível supraestadual, assumindo expressões políticas e reflexos que tornam estes últimos únicos e distintos, designadamente ao nível legislativo, na atuação administrativa, em sede de contencioso e, por isso, ao nível jurisprudencial. Ao nível da União Europeia, a aposta em I&D não é de agora. Foi sublinhada na Estratégia 2020 e exibe-se como um meio essencial para enfrentar os desafios da retoma, para criar uma economia mais resiliente e até para a sobrevivência dos princípios do Estado de Direito Democrático. Isso mesmo se pode inferir v.g. do Discurso de 2021 sobre o estado da União proferido pela Presidente da Comissão Europeia [nome], em Estrasburgo, a 15 de setembro de 2021 e do próprio Tratado sobre o Funcionamento da União Europeia (TFUE), que, nos artigos 179.º a 189.º estabelece as bases jurídicas da atual política espacial e de investigação e desenvolvimento tecnológico (IDT) da União Europeia (UE).
 
 Cada vez mais a sustentabilidade é um imperativo estratégico, nas suas diferentes dimensões e o seu alcance depende consideravelmente da aposta em I&D.
 

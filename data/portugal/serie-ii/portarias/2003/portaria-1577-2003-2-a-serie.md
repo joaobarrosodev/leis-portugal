@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,43 +118,43 @@ Capitão:
 
 Quadro de oficiais TOCC:
 
-TEN TOCC 092873-K, Vítor Almeida Abranches - COFA.
+TEN TOCC [número], [nome] - COFA.
 
-TEN TOCC 088111-C, José Artur Martinho Silva - BA 11.
+TEN TOCC [número], [nome] - BA 11.
 
-TEN TOCC 064899-L, Fernando Jorge da Silva Fatia - COFA.
+TEN TOCC [número], [nome] - COFA.
 
-TEN TOCC 079236-F, António Romeu Dias - AT 1.
+TEN TOCC [número], [nome] - AT 1.
 
 Quadro de oficiais TOMET:
 
-TEN TOMET 102355-B, Lídia Maria Gonçalves Santana - BA 6.
+TEN TOMET [número], [nome] - BA 6.
 
-TEN TOMET 092712-A, Aníbal Gaspar - CFMTFA.
+TEN TOMET [número], [nome] - CFMTFA.
 
-TEN TOMET 083170-A, Jorge Manuel Fernandes Correia - COFA.
+TEN TOMET [número], [nome] - COFA.
 
-TEN TOMET 092711-C, Carlos Alberto Marques Martins - CFMTFA.
+TEN TOMET [número], [nome] - CFMTFA.
 
 Quadro de oficiais TMMT:
 
-TEN TMMT 095509-E, João António Dias Elvas - DMA/RV.
+TEN TMMT [número], [nome] - DMA/RV.
 
-TEN TMMT 073857-D, João Paulo Marques da Cunha Silva - DGMFA.
+TEN TMMT [número], [nome] - DGMFA.
 
-TEN TMMT 092714-H, Bruno Wissmann Terenas - BA 4.
+TEN TMMT [número], [nome] - BA 4.
 
-TEN TMMT 045071-F, José Valentim Rosa Figueiredo - AT 1.
+TEN TMMT [número], [nome] - AT 1.
 
 Quadro de oficiais TABST:
 
-TEN TABST 066363-J, Joaquim José Paulo Pereira Rolo - CTA.
+TEN TABST [número], [nome] - CTA.
 
-TEN TABST 095480-C, João Jorge Vieira - DA.
+TEN TABST [número], [nome] - DA.
 
-TEN TABST 075905-J, José Paulo Nabais Gonçalves - CFMTFA.
+TEN TABST [número], [nome] - CFMTFA.
 
-TEN TABST 057425-C, Joaquim Manuel Mendes Antunes - DGMFA.
+TEN TABST [número], [nome] - DGMFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

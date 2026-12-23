@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:906175689:por
 title: Deliberação n.º 180/2025
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Sónia Marina dos Reis Martins no cargo de chefe da Divisão do
-  Douro Interior da Administração da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente (APA).
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de chefe da Divisão do Douro Interior da Administração
+  da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente (APA).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 180/2025
 
-Designação, em regime de substituição, da Licenciada Sónia Marina dos Reis Martins, no cargo de Chefe da Divisão do Douro Interior da Administração da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente (APA)
+Designação, em regime de substituição, da Licenciada [nome], no cargo de Chefe da Divisão do Douro Interior da Administração da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente (APA)
 
 Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26.08, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 03.12. pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7.12 e pelo [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31.12 e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio e pelo [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31.12 que aprovaram, respetivamente a Lei Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Chefe da Divisão do Douro Interior da Admin
 
 O Conselho Diretivo da APA delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Licenciada Sónia Marina dos Reis Martins, no cargo de no cargo de Chefe da Divisão do Douro Interior da Administração da Região Hidrográfica do Norte;
+Proceder à designação, em regime de substituição, da Licenciada [nome], no cargo de no cargo de Chefe da Divisão do Douro Interior da Administração da Região Hidrográfica do Norte;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -127,32 +129,6 @@ A presente deliberação produz efeitos a 24 de janeiro de 2025.
 
 Síntese curricular
 
-Dados Pessoais:
-
-Nome: Sónia Marina dos Reis Martins.
-
-Data de nascimento: [data].
-
-Habilitações Académicas:
-
-Licenciatura em Engenharia Civil, pelo Instituto Superior Técnico (1993-1998).
-
-Atividade Profissional:
-
-Desde dezembro de 2016: Técnica Superior da Divisão do Douro Interior Administração da Região Hidrográfica do Norte, da Agência Portuguesa do Ambiente;
-
-Entre julho de 2003 e novembro de 2016: Técnica Superior da Associação de Municípios da Terra Quente Transmontana;
-
-Entre setembro de 2003 e julho de 2005: Docente das disciplinas de CAD/CAM, Mecânica Geral Estática e Dinâmica, e Mecânica dos Fluidos, do curso de Engenharia Civil e Ordenamento do Território, no Instituto Piaget Campus Universitário de Mirandela;
-
-Entre maio de 2000 e julho de 2003: Técnica Superior, na área de engenharia civil, em regime de contrato de avença na Associação de Municípios da Terra Quente Transmontana;
-
-Entre junho de 1999 e maio de 2000: Estágio Profissional no Gabinete de Apoio Técnico da Terra Quente Transmontana;
-
-Entre outubro de 1998 e maio de 1999: Estágio formal na empresa NORVIA - Consultores de Engenharia, S. A.
-
-Formação complementar relevante:
-
-Seminário “Obras de Reabilitação e Valorização dos Ecossistemas Ribeirinhos - Após Incêndios” (2018); Curso de Treinador de Pedestrianismo de Grau I (2018); Curso de “Exploração e segurança de Barragens” (2017); Curso de Técnico Superior de Segurança, Higiene e Saúde no Trabalho (2010/2011); Curso de Formador, detentor de CAP (2004); Curso de Projetista de Redes de Gás (2000).
+[…]
 
 318635317

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Por ter saído com inexatidão o [Despacho (extrato) n.º 12090/2025](https://di
 
 Onde se lê:
 
-«Por despacho do Presidente do Instituto Politécnico de Lisboa de 20.02.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com Nuno Miguel Antunes Bairrão Caldeira Barrocas, como Especialista de Sistemas e Tecnologias de Informação, na sequência de procedimento concursal comum, com efeitos a partir de 01.03.2025, auferindo o vencimento correspondente à posição 1.ª, nível 24 da tabela remuneratória única.»
+«Por despacho do Presidente do Instituto Politécnico de Lisboa de 20.02.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com [nome], como Especialista de Sistemas e Tecnologias de Informação, na sequência de procedimento concursal comum, com efeitos a partir de 01.03.2025, auferindo o vencimento correspondente à posição 1.ª, nível 24 da tabela remuneratória única.»
 
 deve ler-se:
 
 «Torna-se público que, nos termos dos artigos 45.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, o período experimental de funções na categoria de Especialista de Sistemas e Tecnologias de Informação, na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa, foi concluído com sucesso. O resultado deste período experimental foi homologado por despacho do Presidente do Instituto Politécnico de Lisboa de 02.10.2025, ao trabalhador:
 
-Nuno Miguel Antunes Bairrão Caldeira Barrocas, com efeitos a 01.03.2025.»
+[nome], com efeitos a 01.03.2025.»
 
 20 de outubro de 2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

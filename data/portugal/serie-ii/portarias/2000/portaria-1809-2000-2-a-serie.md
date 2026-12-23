@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 1809/2000 (2.ª série)
 
-Portaria n.º 1809/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial o 6801692, 1MAR FZ cadete do curso CALM Pereira da Silva, que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 11 de Setembro de 2000, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1809/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial o [número], 1MAR FZ cadete do curso CALM [nome], que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 11 de Setembro de 2000, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-Ernesto António de Jesus Alves.
+[nome].
 
 Os vencimentos do novo posto são devidos a partir de 11 de Setembro de 2000, nos termos do n.º 2 do artigo 70.º do Estatuto dos Militares das Forças Armadas.
 

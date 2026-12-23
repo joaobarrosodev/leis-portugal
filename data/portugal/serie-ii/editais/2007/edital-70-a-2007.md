@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -734,7 +736,7 @@ b) Se o diferencial for favorável ao promotor, ser-lhe-á o mesmo entregue pelo
 
 1 - Nos casos de deferimento tácito será cobrada uma taxa com o valor de dois terços da taxa cobrada pelo licenciamento expresso.
 
-2 - Nos casos previstos no artigo 113.º, n.º 3, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, o interessado poderá proceder ao depósito do valor desta taxa, à ordem do Município, com o NIB 003501655555518493223, da agência de Borba da Caixa Geral de Depósitos, devendo posteriormente apresentar cópia do comprovativo do depósito.
+2 - Nos casos previstos no artigo 113.º, n.º 3, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, o interessado poderá proceder ao depósito do valor desta taxa, à ordem do Município, com o NIB [número], da agência de Borba da Caixa Geral de Depósitos, devendo posteriormente apresentar cópia do comprovativo do depósito.
 
 3 - O valor da taxa referida no n.º 1, o NIB e respectiva localização referidos no n.º 2, permanentemente actualizados e a referência, ao regulamento municipal nos termos do qual são cobradas as taxas, serão mantidos e afixados na Tesouraria da Câmara Municipal.
 

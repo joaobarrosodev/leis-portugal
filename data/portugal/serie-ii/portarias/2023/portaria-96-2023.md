@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207925542:por
 title: Portaria n.º 96/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao Sargento-Chefe Paulo Renato Evangelista Matos
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 96/2023
 
-Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o 02380885, Sargento-Chefe de Artilharia RES Paulo Renato Evangelista Matos, pela forma muito digna, competente e prestigiante como desempenhou as diferentes missões e tarefas de que foi incumbido na CPHM.
+Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o [número], Sargento-Chefe de [nome], pela forma muito digna, competente e prestigiante como desempenhou as diferentes missões e tarefas de que foi incumbido na CPHM.
 
-O Sargento-Chefe Paulo Matos deixou a efetividade de serviço ao fim de 38 anos de serviço, terminando assim a sua missão de cinco anos na CPHM, onde desenvolveu diferentes atividades, nomeadamente nas áreas administrativa e logística.
+O Sargento-Chefe [nome] deixou a efetividade de serviço ao fim de 38 anos de serviço, terminando assim a sua missão de cinco anos na CPHM, onde desenvolveu diferentes atividades, nomeadamente nas áreas administrativa e logística.
 
 Ao longo da sua comissão de serviço, colocou todas as suas capacidades e competências ao serviço da CPHM, em permanente ligação e coordenação com a Secretaria-Geral do Ministério da Defesa Nacional, tendo revelado excecional zelo, elevado espírito de missão e sentido de responsabilidade. Detentor de grande capacidade para formular propostas equilibradas e adequadas às mais diversas situações, demonstrou sempre um notável desembaraço e uma permanente disponibilidade e abnegação, designadamente no âmbito do apoio às diferentes conferências, cerimónias e colóquios.
 
 Desde janeiro de 2018 na Comissão Portuguesa de História Militar, enquanto responsável pelo centro de informação documental, demonstrou ser, em permanência, um profissional empenhado, dedicado e motivado para colaborar na melhoria do serviço, através do seu trabalho diário, mas também pelas propostas adequadas que apresentava.
 
-Ao terminar a sua longa carreira militar, é de toda a justiça tornar público que os serviços prestados pelo Sargento-Chefe Paulo Renato Evangelista Matos revelaram, no âmbito técnico-profissional, elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão da Comissão Portuguesa de História Militar e do Ministério da Defesa Nacional.
+Ao terminar a sua longa carreira militar, é de toda a justiça tornar público que os serviços prestados pelo Sargento-Chefe [nome] revelaram, no âmbito técnico-profissional, elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão da Comissão Portuguesa de História Militar e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao 02380885, SCH ART RES Paulo Renato Evangelista Matos.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao [número], SCH ART RES [nome].
 
 13 de fevereiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

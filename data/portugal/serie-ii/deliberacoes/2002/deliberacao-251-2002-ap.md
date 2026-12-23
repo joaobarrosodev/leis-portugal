@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 251/2002 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Janeiro de 2002, aos médicos a seguir mencionados:
 
-Helena Maria Castro Moura Ferreira Mansilha - assistente de pediatria.
+[nome] - assistente de pediatria.
 
-Dora Conceição Ramos Simões - assistente de neurocirurgia.
+[nome] - assistente de neurocirurgia.
 
-Maria do Carmo Silva Santos Monteiro - assistente de pedopsiquiatria.
+[nome] - assistente de pedopsiquiatria.
 
-Maria João de Albuquerque Ramos Pereira Oliveira - assistente de Pedopsiquiatria.
+[nome] - assistente de Pedopsiquiatria.
 
 26 de Dezembro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

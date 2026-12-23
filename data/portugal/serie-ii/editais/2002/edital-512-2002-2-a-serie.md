@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,19 +142,19 @@ ED=experiência na docência.
 
 10 - Constituição do júri:
 
-Presidente - Professor-coordenador João Pedro Martins da Luz (ESACB).
+Presidente - Professor-coordenador [nome] (ESACB).
 
 Vogais efectivos:
 
-Professora-adjunta Ofélia Maria Serralha dos Anjos (ESACB).
+Professora-adjunta [nome] (ESACB).
 
-Professor-adjunto Fernando José de Queirós Alves Monteiro (ESACB).
+Professor-adjunto [nome] (ESACB).
 
 Vogais suplentes:
 
-Professora-adjunta Maria Margarida Chagas de Ataíde Ribeiro (ESACB).
+Professora-adjunta [nome] (ESACB).
 
-Professor-adjunto Fernando Manuel Leite Pereira (ESACB).
+Professor-adjunto [nome] (ESACB).
 
 11 - O júri poderá exigir aos candidatos a apresentação dos documentos comprovativos das suas declarações.
 

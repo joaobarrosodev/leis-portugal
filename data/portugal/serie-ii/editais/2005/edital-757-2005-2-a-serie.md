@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 757/2005 (2.ª série)
 
-Edital n.º 757/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 14 de Julho de 2005 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança (IPB), após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso de provas públicas de acesso para o provimento de um lugar de professor-coordenador da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Saúde do IPB, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, para a área científica de Ciências Sociais e Humanas, com especialização em Psicologia do Desenvolvimento e Intervenção ao Longo do Ciclo Vital.
+Edital n.º 757/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 14 de Julho de 2005 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança (IPB), após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso de provas públicas de acesso para o provimento de um lugar de professor-coordenador da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Saúde do IPB, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, para a área científica de Ciências Sociais e Humanas, com especialização em Psicologia do Desenvolvimento e Intervenção ao Longo do Ciclo Vital.
 
 2 - A abertura do presente concurso precedeu declaração de cabimento orçamental expressamente assumida pelo presidente do IPB, nos termos do n.º 3 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647).
 
@@ -196,20 +198,20 @@ j) Quatro exemplares da dissertação a que se refere a alínea b) do n.º 1 do 
 
 16 - Composição do júri:
 
-Presidente - Dr. Dionísio Afonso Gonçalves, professor catedrático e presidente do IPB.
+Presidente - Dr. [nome], professor catedrático e presidente do IPB.
 
 Vogais efectivos:
 
-Maria Zita Rodrigues Alves, professora-coordenadora da Escola Superior de Saúde do IPB.
+[nome], professora-coordenadora da Escola Superior de Saúde do IPB.
 
-Maria Teresa Calvário Antunes Martins, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Coimbra.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome], Coimbra.
 
-Águeda da Assunção Gonçalves, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Coimbra.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome], Coimbra.
 
 Vogais suplentes:
 
-Letícia Miranda Fernandes Estevinho, professora-coordenadora da Escola Superior Agrária do IPB.
+[nome], professora-coordenadora da Escola Superior Agrária do IPB.
 
-Victor Manuel Costa Pereira, professor-coordenador da Escola Superior de Enfermagem de Vila Real.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Vila Real.
 
 27 de Julho de 2005. - O Presidente, (Assinatura ilegível.)

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Edital n.º 366/2003 (2.ª série) - AP. - Torna-se público que a Assembleia Mu
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-3 de Abril de 2003. - Na falta do Presidente da Câmara, o Vice-Presidente, José Carlos Martins Rolo.
+3 de Abril de 2003. - Na falta do Presidente da Câmara, o Vice-Presidente, [nome].
 
 Projecto de Regulamento Municipal de Saneamento de Águas Residuais do Município de Albufeira
 

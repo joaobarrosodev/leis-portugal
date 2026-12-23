@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 839/2026
 
-O Conselho de Administração da Unidade Local de Saúde (ULS) de Coimbra, E. P. E., em reunião de 5 de março de 2026, ao abrigo das disposições conjugadas do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, e dos artigos. 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, todos na sua redação atual, deliberou delegar, com faculdade de subdelegação, na Diretora do Departamento de Compras e Logística, Dr.ª Fernanda de Lurdes Oliveira Gomes Portugal, as seguintes competências:
+O Conselho de Administração da Unidade Local de Saúde (ULS) de Coimbra, E. P. E., em reunião de 5 de março de 2026, ao abrigo das disposições conjugadas do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, e dos artigos. 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, todos na sua redação atual, deliberou delegar, com faculdade de subdelegação, na Diretora do Departamento de Compras e Logística, Dr.ª [nome], as seguintes competências:
 
 1 - Para devidos efeitos, em especial os previstos no artigo 109.º, n.º 1 e 3, do Código dos Contratos Públicos, competência para autorizar despesa até ao valor de 75.000 € (setenta e cinco mil euros) para aquisição e locação de bens e serviços que sejam repetição de contratos anteriores;
 
@@ -109,7 +111,7 @@ b) Justificar faltas, bem como visar a assiduidade dos trabalhadores integrados 
 
 c) Proceder à avaliação de desempenho dos profissionais sob a sua responsabilidade.
 
-A presente delegação de competências produz efeitos à data da respetiva nomeação, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pela Dr.ª Fernanda de Lurdes Oliveira Gomes Portugal Duarte enquanto diretora do Departamento de Compras e Logística, desde 1 de fevereiro de 2026.
+A presente delegação de competências produz efeitos à data da respetiva nomeação, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pela Dr.ª [nome] enquanto diretora do Departamento de Compras e Logística, desde 1 de fevereiro de 2026.
 
 16 de julho de 2026. - A Diretora do Departamento de Desenvolvimento de Pessoas, Dr.ª Regina Helena Lopes Dias Bento.
 

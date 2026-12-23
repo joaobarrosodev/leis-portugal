@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 1752/2001 - AP. - Por deliberação do conselho de administração de 2 de Agosto de 2001, foram celebrados contratos de trabalho a termo certo, ao abrigo dos n.os 1 e 2 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de seis meses, eventualmente renováveis por iguais períodos, até ao limite de dois anos, com os enfermeiros abaixo mencionados, a partir das datas que se indicam:
 
-Nuno Aleknavicius Ferreira da Silva - 19 de Agosto de 2001.
+[nome] - 19 de Agosto de 2001.
 
-Vera Mónica Santos Almeida - 26 de Agosto de 2001.
+[nome] - 26 de Agosto de 2001.
 
 (Isenta de visto do Tribunal de Contas.)
 

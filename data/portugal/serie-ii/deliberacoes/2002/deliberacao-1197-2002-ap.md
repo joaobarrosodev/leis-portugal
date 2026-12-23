@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1197/2002 - AP. - Por deliberação do conselho de administração de 27 de Março de 2002:
 
-Dorinda da Silva Vieira dos Reis, com a categoria de chefe de serviço de radiologia, directora do serviço de radiologia, cargo remunerado, com efeitos a 12 de Janeiro de 2001. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], com a categoria de chefe de serviço de radiologia, directora do serviço de radiologia, cargo remunerado, com efeitos a 12 de Janeiro de 2001. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 12 de Abril de 2002. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

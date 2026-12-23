@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 1048/2022
 
-Por ter saído com inexatidão, retifica-se o [Aviso (extrato) n.º 13851/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13851-2022-185971676) publicado no Diário da República, 2.ª série, n.º 133, de 12 de julho de 2022, pelo que onde se lê «[...] foi autorizada a consolidação da mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de Gabriel José dos Santos Torcato, ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.» deve ler-se «[...] foi autorizada a mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de Gabriel José dos Santos Torcato, ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.».
+Por ter saído com inexatidão, retifica-se o [Aviso (extrato) n.º 13851/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13851-2022-185971676) publicado no Diário da República, 2.ª série, n.º 133, de 12 de julho de 2022, pelo que onde se lê «[...] foi autorizada a consolidação da mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de [nome], ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.» deve ler-se «[...] foi autorizada a mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de [nome], ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.».
 
 30 de novembro de 2022. - A Vereadora, Maria João Regalo.
 

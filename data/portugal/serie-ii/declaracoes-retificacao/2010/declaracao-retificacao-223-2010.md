@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 223/2010
 
-Após publicação com inexactidão no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, de p. 334 a p. 335, do aviso n.º 186/2010, rectifica-se que onde se lê «2.º vogal: António Manuel Costa Maurício - enfermeiro especialista em saúde infantil e pediátrica da Maternidade Alfredo da Costa» deve ler-se «2.º vogal: José Henrique Lima dos Santos - enfermeiro especialista do Centro Hospitalar Psiquiátrico de Lisboa» e onde se lê «1.º vogal: José Henrique Lima dos Santos - enfermeiro especialista do Centro Hospitalar Psiquiátrico de Lisboa» deve ler-se «1.º vogal: António Manuel Costa Maurício - enfermeiro especialista em Saúde Infantil e Pediátrica da Maternidade Alfredo da Costa».
+Após publicação com inexactidão no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, de p. 334 a p. 335, do aviso n.º 186/2010, rectifica-se que onde se lê «2.º vogal: [nome] - enfermeiro especialista em saúde infantil e pediátrica da Maternidade [nome]» deve ler-se «2.º vogal: [nome] - enfermeiro especialista do Centro Hospitalar Psiquiátrico de Lisboa» e onde se lê «1.º vogal: [nome] - enfermeiro especialista do Centro Hospitalar Psiquiátrico de Lisboa» deve ler-se «1.º vogal: [nome] - enfermeiro especialista em Saúde Infantil e Pediátrica da Maternidade [nome]».
 
 1 de Fevereiro de 2010. - O Chefe da Divisão de Recursos Humanos, Fernando Manuel Caetano da Silva.
 

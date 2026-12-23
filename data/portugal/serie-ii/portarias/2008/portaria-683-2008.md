@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3109020:por
 title: Portaria n.º 683/2008
 short_title: null
-summary: Promoção a coronel por reconstituição de carreira do CAP (DFA) NIM 71107667, Manuel Acúrcio Rocha Diniz da Veiga
-  Frade
+summary: Promoção a coronel por reconstituição de carreira do CAP (DFA) NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +101,7 @@ validation:
 
 # Portaria n.º 683/2008
 
-Por portaria de 09 de Junho de 2008 do Chefe do Estado Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o CAP GRAD MIL INF (DFA) 71107667, Manuel Acúrcio Rocha Diniz da Veiga Frade desde 05 de Junho de 1996, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do Decreto-Lei 210/73 de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1969 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 23 de Novembro de 2000 do Tribunal Central Administrativo, confirmado por acórdão de 03 de Julho de 2001 do Supremo Tribunal Administrativo, com promoção aos seguintes postos:
+Por portaria de 09 de Junho de 2008 do Chefe do Estado Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o CAP GRAD MIL INF (DFA) [número], [nome] desde 05 de Junho de 1996, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do Decreto-Lei 210/73 de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1969 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 23 de Novembro de 2000 do Tribunal Central Administrativo, confirmado por acórdão de 03 de Julho de 2001 do Supremo Tribunal Administrativo, com promoção aos seguintes postos:
 
 Tenente, com antiguidade de 01 de Dezembro de 1970;
 
@@ -112,7 +113,7 @@ Tenente-coronel, com antiguidade de 01 de Julho de 1990;
 
 Coronel, com antiguidade de 05 de Julho de 1999.
 
-Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF 01312664 - António dos Santos Vieira, promovido com a mesma antiguidade.
+Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF [número] - [nome], promovido com a mesma antiguidade.
 
 Foi qualificado de DFA por despacho de 04 de Julho de 1989 do Ajudante General por delegação do CEME, nos termos do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028) de 20 de Janeiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,19 +100,19 @@ validation:
 
 # Resolução n.º 54/2006 (2.ª série)
 
-Resolução n.º 54/2006 (2.ª série). - Tendo presente que, pela resolução n.º 48/2002 (2.ª série), de 9 de Maio, do Conselho de Ministros, a licenciada Maria João dos Santos Peliz Ribeiro Donato foi, ao abrigo e nos termos do disposto nos artigos 21.º e 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, nomeada encarregada de missão, tendo-lhe sido atribuída a responsabilidade de coordenação global da Agência Nacional para os Programas Comunitários SÓCRATES e LEONARDO DA VINCI;
+Resolução n.º 54/2006 (2.ª série). - Tendo presente que, pela resolução n.º 48/2002 (2.ª série), de 9 de Maio, do Conselho de Ministros, a licenciada [nome] foi, ao abrigo e nos termos do disposto nos artigos 21.º e 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, nomeada encarregada de missão, tendo-lhe sido atribuída a responsabilidade de coordenação global da Agência Nacional para os Programas Comunitários [nome];
 
 Considerando a necessidade e conveniência de adoptar novas directrizes e imprimir uma nova dinâmica na prossecução dos objectivos e das atribuições legalmente estabelecidas no que respeita à coordenação daqueles programas comunitários;
 
-Importando aproveitar a experiência colhida pela licenciada Maria Alexandra dos Santos Vilela no domínio e no âmbito da aplicação e gestão dos fundos comunitários:
+Importando aproveitar a experiência colhida pela licenciada [nome] no domínio e no âmbito da aplicação e gestão dos fundos comunitários:
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar a licenciada Maria João dos Santos Peliz Ribeiro Donato do cargo de encarregada de missão para a coordenação global dos programas comunitários SÓCRATES e LEONARDO DA VINCI, cargo para o qual havia sido nomeada pela resolução n.º 48/2002 (2.ª série), de 9 de Maio, do Conselho de Ministros.
+1 - Exonerar a licenciada [nome] do cargo de encarregada de missão para a coordenação global dos programas comunitários [nome], cargo para o qual havia sido nomeada pela resolução n.º 48/2002 (2.ª série), de 9 de Maio, do Conselho de Ministros.
 
-2 - Nomear como encarregada de missão da Agência Nacional para os Programas Comunitários SÓCRATES e LEONARDO DA VINCI, sob proposta dos Ministros do Trabalho e da Solidariedade Social e da Educação, ao abrigo e nos termos da [Resolução do Conselho de Ministros n.º 77/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2000-301022), de 8 de Junho, e ainda atento o estabelecido no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, a licenciada Maria Alexandra dos Santos Vilela, gestora da Intervenção Operacional da Educação, cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante.
+2 - Nomear como encarregada de missão da Agência Nacional para os Programas Comunitários [nome], sob proposta dos Ministros do Trabalho e da Solidariedade Social e da Educação, ao abrigo e nos termos da [Resolução do Conselho de Ministros n.º 77/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2000-301022), de 8 de Junho, e ainda atento o estabelecido no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, a licenciada [nome], gestora da Intervenção Operacional da Educação, cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante.
 
-3 - Determinar que o exercício das funções de encarregada de missão pela licenciada Maria Alexandra dos Santos Vilela, a que se refere o n.º 2 desta resolução, não confira direito a remuneração e é assegurado em regime de acumulação com o cargo de gestora da Intervenção Operacional da Educação.
+3 - Determinar que o exercício das funções de encarregada de missão pela licenciada [nome], a que se refere o n.º 2 desta resolução, não confira direito a remuneração e é assegurado em regime de acumulação com o cargo de gestora da Intervenção Operacional da Educação.
 
 4 - Determinar que a presente resolução produza efeitos a partir de 1 de Maio de 2006.
 
@@ -118,7 +120,7 @@ Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho d
 
 ## ANEXO
 
-Nome - Maria Alexandra dos Santos Vilela.
+Nome - [nome].
 
 Idade - 38 anos.
 

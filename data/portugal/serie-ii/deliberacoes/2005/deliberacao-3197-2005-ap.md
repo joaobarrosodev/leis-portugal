@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3197/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Laura Elisabete Posada Pliego, assistente graduado de clínica geral do Centro de Saúde de Barcelos/Barcelinhos - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, a partir de 1 de Julho de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente graduado de clínica geral do Centro de Saúde de Barcelos/Barcelinhos - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, a partir de 1 de Julho de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 18 de Agosto de 2005. - O Coordenador, José Agostinho Dias de Castro e Freitas.

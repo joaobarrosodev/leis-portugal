@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2377/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 20 547/2009, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009, rectifica-se o mesmo, sendo dada sem efeito a indicação do nome do candidato Ruben Nevado Flores Chaves.
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 20 547/2009, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009, rectifica-se o mesmo, sendo dada sem efeito a indicação do nome do candidato [nome].
 
 11 de Setembro de 2009. - A Subdirectora-Geral, Julieta Nunes.
 

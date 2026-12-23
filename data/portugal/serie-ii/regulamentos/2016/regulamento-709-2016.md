@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75010035:por
 title: Regulamento n.º 709/2016
 short_title: null
-summary: Delimitação da Área de Reabilitação Urbana de Alter Pedroso
+summary: Delimitação da Área de Reabilitação Urbana de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 # Regulamento n.º 709/2016
 
-Joviano Martins Vitorino, Presidente da Câmara Municipal de Alter do Chão, torna público, nos termos e para os efeitos do disposto no n.º 4 do artigo 13.º do [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro (Regime Jurídico da Reabilitação Urbana), alterado e republicado pela [Lei n.º 32/2012](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), de 14 de agosto, que a Assembleia Municipal de Alter do Chão em sessão ordinária realizada no dia 22 de junho de 2016, deliberou por unanimidade, sob proposta da Câmara Municipal datada de 17 de junho de 2016, aprovar a Delimitação da Área de Reabilitação Urbana de Alter Pedroso.
+Joviano Martins Vitorino, Presidente da Câmara Municipal de Alter do Chão, torna público, nos termos e para os efeitos do disposto no n.º 4 do artigo 13.º do [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro (Regime Jurídico da Reabilitação Urbana), alterado e republicado pela [Lei n.º 32/2012](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), de 14 de agosto, que a Assembleia Municipal de Alter do Chão em sessão ordinária realizada no dia 22 de junho de 2016, deliberou por unanimidade, sob proposta da Câmara Municipal datada de 17 de junho de 2016, aprovar a Delimitação da Área de Reabilitação Urbana de [nome].
 
 Mais divulga que, em observância do estabelecido no mesmo número, artigo e diploma, os elementos que integram a delimitação da área de reabilitação urbana em questão poderão ser consultados na página eletrónica do Município (www.cm-alter-chao.pt).
 
 08 de julho de 2016. - O Presidente da Câmara Municipal, Joviano Martins Vitorino.
 
-Delimitação da Área de Reabilitação Urbana de Alter Pedroso
+Delimitação da Área de Reabilitação Urbana de [nome]
 
 A significativa degradação de grande parte das áreas urbanas antigas levou à reforma do Regime Jurídico de Reabilitação Urbana, consagrada pela [Lei n.º 32/2012](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), de 14 de agosto. O novo regime veio estabelecer medidas que visam agilizar e dinamizar a reabilitação urbana.
 
@@ -120,7 +122,7 @@ O desenvolvimento de ações de reabilitação e de regeneração urbana passam 
 
 A legislação define ARU como sendo a "área territorialmente delimitada que, em virtude da insuficiência, degradação ou obsolescência dos edifícios, das infraestruturas, dos equipamentos de utilização coletiva e dos espaços urbanos e verdes de utilização coletiva, designadamente no que se refere às suas condições de uso, solidez, segurança, estética ou salubridade, justifique uma intervenção integrada, através de uma Operação de Reabilitação Urbana aprovada em instrumento próprio ou em plano de pormenor de reabilitação urbana".
 
-O aglomerado de Alter Pedroso, integrado na freguesia de Alter do Chão, revela, face à situação atual, a necessidade de delimitação de uma ARU.
+O aglomerado de [nome], integrado na freguesia de Alter do Chão, revela, face à situação atual, a necessidade de delimitação de uma ARU.
 
 A delimitação da Área de Reabilitação Urbana determina a necessidade de encetar um conjunto de intervenções e investimentos integrados, em consequência de uma estratégia previamente definida, assegurando a salvaguarda do património edificado e o desenvolvimento sustentável do respetivo território. Neste caso, tal como para a ARU de Alter do Chão, a estratégica decorre, desde logo, da revisão do Plano Diretor Municipal e do valor que o próprio aglomerado possui.
 
@@ -130,13 +132,13 @@ A regeneração urbana contribui para a recuperação do parque edificado, para 
 
 É importante salientar a importância que a regeneração deste aglomerado, em articulação com a regeneração do próprio centro histórico da vila de Alter do Chão, terá no desenvolvimento turístico do município.
 
-Foi nesse sentido que o Município deu início ao procedimento de delimitação da área de reabilitação urbana (ARU) e respetiva operação de reabilitação urbana (ORU simples) para Alter Pedroso.
+Foi nesse sentido que o Município deu início ao procedimento de delimitação da área de reabilitação urbana (ARU) e respetiva operação de reabilitação urbana (ORU simples) para [nome].
 
 A delimitação desta ARU, e consequente desenvolvimento da Operação de Reabilitação Urbana, pretendem ainda incentivar e dinamizar a reabilitação ao nível do setor privado, promovendo ganhos de escala no contexto do recurso a financiamentos e estabelecimento de parcerias em obras a realizar.
 
 Caracterização da ARU
 
-O aglomerado de Alter Pedroso localiza-se 3 km a sudoeste da sede do município, numa encosta virada, também a sudoeste. Com uma posição privilegiada do ponto de vista defensivo são ainda visíveis, no seu topo, os vestígios de uma pequena fortificação.
+O aglomerado de [nome] localiza-se 3 km a sudoeste da sede do município, numa encosta virada, também a sudoeste. Com uma posição privilegiada do ponto de vista defensivo são ainda visíveis, no seu topo, os vestígios de uma pequena fortificação.
 
 O povoamento desta encosta desenvolveu-se de forma orgânica e poderá ter estado na origem da formação da própria vila de Alter do Chão.
 
@@ -158,7 +160,7 @@ Espaços Residenciais de tipo II urbanizados, por corresponder a um núcleo prat
 
 Espaços Verdes, onde se encontra o "Castelo" e a sua envolvente, perspetivando a salvaguarda desse valor cultural e a valorização de espaços exteriores dotando o aglomerado, com um espaço nobre de recreio e lazer, que usufrui de vistas privilegiadas sobre a paisagem envolvente.
 
-Decorrente do papel que a estratégia de desenvolvimento concelhia confere a Alter Pedroso, e atendendo às particularidades da intervenção pretendida, o PDM definiu uma Unidade Operativa de Planeamento e Gestão (UOPG) para Alter Pedroso que coincide com o perímetro urbano.
+Decorrente do papel que a estratégia de desenvolvimento concelhia confere a [nome], e atendendo às particularidades da intervenção pretendida, o PDM definiu uma Unidade Operativa de Planeamento e Gestão (UOPG) para [nome] que coincide com o perímetro urbano.
 
 O PDM indica que para esta UOPG seja elaborado um plano de pormenor ou delimitada uma unidade de execução. A delimitação da ARU, com a execução da respetiva ORU, permitirá concretizar os objetivos e orientações estabelecidas no PDM para esta UOPG, e que são:
 
@@ -168,7 +170,7 @@ A requalificação do espaço público, criando áreas de estadia e respetiva do
 
 A previsão de estacionamento, nomeadamente para veículos pesados de transporte de passageiros;
 
-A intervenção no Castelo de Alter Pedroso e sua envolvente, em parceria com o antigo IGESPAR;
+A intervenção no Castelo de [nome] e sua envolvente, em parceria com o antigo IGESPAR;
 
 A primazia à instalação de empreendimentos turísticos nas tipologias de turismo em espaço rural;
 
@@ -180,7 +182,7 @@ Fundamentação da delimitação
 
 Tal como referido, a área que integra a ARU coincide com a totalidade do perímetro urbano do aglomerado, também delimitado como Unidade Operativa de Planeamento e Gestão, na revisão do Plano Diretor Municipal.
 
-O aglomerado de Alter Pedroso carece de ser intervencionado para que a sua identidade não se perca ou sofra descaracterizações, e para que a qualidade de vida da população atinja melhorias significativas, através de uma intervenção integrada no edificado e nos espaços públicos, potenciando assim a sua atratividade.
+O aglomerado de [nome] carece de ser intervencionado para que a sua identidade não se perca ou sofra descaracterizações, e para que a qualidade de vida da população atinja melhorias significativas, através de uma intervenção integrada no edificado e nos espaços públicos, potenciando assim a sua atratividade.
 
 O posicionamento estratégico e a forma como o aglomerado se desenvolveu, a partir do seu castelo e alicerçado na encosta sul do monte onde se implanta, conferem-lhe uma identidade própria que importa preservar e divulgar. O reduzido desenvolvimento que registou permitiu a manutenção da sua imagem sem pressões urbanísticas, situação que decorre, naturalmente, das fortes restrições naturais à edificação, em particular os declives.
 
@@ -188,7 +190,7 @@ Trata-se de um núcleo urbano com características próprias, quer pelas funçõ
 
 É fundamental a manutenção das características do edificado e a requalificação do espaço público.
 
-A delimitação da ARU de Alter Pedroso encontra assim, fundamento em razões urbanísticas e funcionais, tais como a quantidade de edifícios degradados/devolutos e áreas carentes de intervenção e requalificação e de revitalização do espaço e edifícios públicos.
+A delimitação da [nome] encontra assim, fundamento em razões urbanísticas e funcionais, tais como a quantidade de edifícios degradados/devolutos e áreas carentes de intervenção e requalificação e de revitalização do espaço e edifícios públicos.
 
 Com a delimitação desta ARU, o aglomerado será objeto de estudo aprofundado e serão definidos os procedimentos de revitalização e requalificação. Este tipo de intervenção, confere novas dinâmicas, mobilizando a iniciativa privada, numa operação conjunta.
 
@@ -238,7 +240,7 @@ p) Promover a criação e a melhoria das acessibilidades para cidadãos com mobi
 
 q) Fomentar a adoção de critérios de eficiência energética em edifícios públicos e privados.
 
-A delimitação desta ARU para o aglomerado de Alter Pedroso apresenta, de forma geral, um conjunto de objetivos estratégicos e de medidas a implementar comuns à ARU de Alter do Chão, uma vez que, em conjunto, pretendem conferir ao município um papel mais ativo e dinamizador e, ao mesmo tempo, criar condições favoráveis à reabilitação urbana:
+A delimitação desta ARU para o aglomerado de [nome] apresenta, de forma geral, um conjunto de objetivos estratégicos e de medidas a implementar comuns à ARU de Alter do Chão, uma vez que, em conjunto, pretendem conferir ao município um papel mais ativo e dinamizador e, ao mesmo tempo, criar condições favoráveis à reabilitação urbana:
 
 1.º Coesão Urbana
 
@@ -286,7 +288,7 @@ Promover a reocupação do edificado/frações desocupadas, através da adaptaç
 
 Criar condições para um maior dinamismo imobiliário, que potencie novos atores locais.
 
-São objetivos específicos para a ARU de Alter Pedroso:
+São objetivos específicos para a [nome]:
 
 Criar uma dinâmica de motivação geradora de iniciativa privada;
 
@@ -318,7 +320,7 @@ A Câmara Municipal de Alter do Chão fica encarregue do procedimento de vistori
 
 Imposto sobre Valor Acrescentado (IVA)
 
-Na ARU de Alter Pedroso, aplica-se o IVA à taxa reduzida de 6 %, nas seguintes situações:
+[nome], aplica-se o IVA à taxa reduzida de 6 %, nas seguintes situações:
 
 1) Empreitadas de reabilitação urbana, tal como definida em diploma específico, realizadas em imóveis ou em espaços públicos localizados em áreas de reabilitação urbana (áreas críticas de recuperação e reconversão urbanística, zonas de intervenção das sociedades de reabilitação urbana e outras) delimitadas nos termos legais, ou no âmbito de requalificação e reabilitação de reconhecido interesse público nacional;
 
@@ -328,7 +330,7 @@ Na ARU de Alter Pedroso, aplica-se o IVA à taxa reduzida de 6 %, nas seguintes 
 
 Imposto Municipal sobre Imóveis (IMI)
 
-Na ARU de Alter Pedroso, aplicam-se as seguintes regras em matéria de Imposto Municipal sobre Imóveis (IMI):
+[nome], aplicam-se as seguintes regras em matéria de Imposto Municipal sobre Imóveis (IMI):
 
 1) Estão isentos de IMI os prédios classificados como monumentos nacionais e os prédios individualmente classificados como de interesse público, ou de interesse municipal, nos termos da legislação aplicável. (conforme alínea n) do n.º 1 do artigo 44.º dos Estatutos dos Benefícios Fiscais, EBF);
 
@@ -348,7 +350,7 @@ Nota: N.º 2 do Artigo 5.º da [Lei n.º 64/2008](https://diariodarepublica.pt/d
 
 Imposto Municipal sobre Transmissões Onerosas (IMT)
 
-Na ARU de Alter Pedroso, aplicam-se as seguintes regras em matéria de Imposto Municipal sobre Transmissões (IMT):
+[nome], aplicam-se as seguintes regras em matéria de Imposto Municipal sobre Transmissões (IMT):
 
 1) Ficam isentas de IMT as aquisições de prédios classificados como de Interesse Nacional, de Interesse Público ou de Interesse Municipal, nos termos da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro. (conforme alínea g) do artigo 6.º do Código do IMT);
 
@@ -358,13 +360,13 @@ São isentas de IMT as aquisições de prédio urbano ou de fração autónoma d
 
 Imposto sobre Rendimento Coletivo (IRC)
 
-Na ARU de Alter Pedroso, aplicam-se as seguintes regras em matéria de IRC:
+[nome], aplicam-se as seguintes regras em matéria de IRC:
 
 1) Ficam isentos de IRC os rendimentos de qualquer natureza obtidos por fundos de investimento imobiliário que operem de acordo com a legislação nacional, desde que se constituam entre 1 de janeiro de 2008 e 31 de dezembro de 2013 e pelo menos 75 % dos seus ativos sejam bens imóveis sujeitos a ações de reabilitação realizadas nas áreas de reabilitação urbana. (conforme n.os 1 e 2 do artigo 71.º do EBF).
 
 Imposto sobre o Rendimento Singular (IRS)
 
-Na ARU de Alter Pedroso, aplicam-se as seguintes regras em matéria de IRS:
+[nome], aplicam-se as seguintes regras em matéria de IRS:
 
 1) Os rendimentos respeitantes a unidades de participação nos fundos de investimento referidos no número anterior, pagos ou colocados à disposição dos respetivos titulares, quer seja por distribuição ou mediante operação de resgate, são sujeitos a retenção na fonte de IRS ou de IRC, à taxa de 10 %, excetuando as situações referidas no EBF. (conforme n.º 2 do artigo 71.º do EBF);
 

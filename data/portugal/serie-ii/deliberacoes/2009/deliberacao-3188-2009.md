@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2004063:por
 title: Deliberação n.º 3188/2009
 short_title: null
-summary: Colocação na situação de mobilidade especial por opção voluntária de Mário Rui Messias Santos Vieira Januário
+summary: Colocação na situação de mobilidade especial por opção voluntária de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Considerando que o trabalhador deste Instituto com a categoria de assistente té
 
 Autorizar no termos do 5.º do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro de 2009 e do Despacho n.º 6303-B-A/2009, de Sua Ex.ª o Ministro de Estado e das Finanças, publicado no Diário da República, 2.ª série, n.º 39, de 25 de Fevereiro de 2009, a colocação em situação de mobilidade do seguinte trabalhador deste Instituto:
 
-Nome: Mário Rui Messias Santos Vieira Januário.
+Nome: [nome].
 
 Natureza do Vínculo: Contrato de funções públicas por tempo indeterminado
 
@@ -102,6 +104,6 @@ Carreira/categoria - Assistente Técnico
 
 Posição remuneratória - entre a 5.ª e a 6.ª posição a que corresponde a remuneração de (euro)979,64 (novecentos e setenta e nove euros e sessenta e quatro cêntimos).
 
-ITIJ, 16 de Novembro de 2009. - O Conselho Directivo, (Presidente) Luís Goes Pinheiro, (Vogal) Zaida Chora, (Vogal) Ponciano Oliveira.
+ITIJ, 16 de Novembro de 2009. - O Conselho Directivo, (Presidente) [nome], (Vogal) [nome], (Vogal) [nome].
 
 202613646

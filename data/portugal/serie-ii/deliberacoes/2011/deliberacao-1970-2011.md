@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos, E. P. E., de 29 de Junho de 2011:
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Julho de 2011 e pelo período de 90 dias, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira Cátia Vanessa Braga Fernandes.
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Julho de 2011 e pelo período de 90 dias, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira [nome].
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Julho de 2011 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com o técnico de diagnóstico e terapêutica, área de farmácia Mário Jorge Paiva Machado.
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 01 de Julho de 2011 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com o técnico de diagnóstico e terapêutica, área de farmácia [nome].
 
-Autorizada a celebração do contrato individual de trabalho sem termo, com inicio em 01 de Julho de 2011, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a técnica superior Judite Maria Silva de Morais Neves.
+Autorizada a celebração do contrato individual de trabalho sem termo, com inicio em 01 de Julho de 2011, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a técnica superior [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

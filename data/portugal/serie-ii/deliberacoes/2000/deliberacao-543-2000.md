@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,9 +144,9 @@ Deliberação n.º 543/2000. - I - No uso da faculdade conferida no n.º 3 do ar
 
 a) Em cada um dos respectivos membros signatários da presente deliberação;
 
-b) Nos coordenadores sub-regionais de saúde de Beja, Évora e Portalegre, respectivamente licenciada Maria da Conceição Lopes Batista Margalha, licenciado Arquimínio José Simões Eliseu e licenciado José Augusto Lopes da Costa;
+b) Nos coordenadores sub-regionais de saúde de Beja, Évora e Portalegre, respectivamente licenciada [nome], licenciado [nome] e licenciado [nome];
 
-c) Nos directores de serviços de gestão financeira e de planeamento e apoio técnico, respectivamente licenciado António Francisco Godinho Ramos e licenciada Maria Adelaide Engrossa Brissos;
+c) Nos directores de serviços de gestão financeira e de planeamento e apoio técnico, respectivamente licenciado [nome] e licenciada [nome];
 
 competências para a prática dos seguintes actos:
 

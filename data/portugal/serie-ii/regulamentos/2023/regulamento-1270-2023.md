@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ O apoio será assegurado pela rubrica «04.08.02.02.01 - Incentivo a Estudos Sup
 
 ###### Artigo 7.º — Candidatura
 
-A candidatura será instruída com os seguintes documentos, a entregar ou na Junta de freguesia de Angústias ou através do email institucional da freguesia (jf-angustias@sapo.pt):
+A candidatura será instruída com os seguintes documentos, a entregar ou na Junta de freguesia de Angústias ou através do email institucional da freguesia ([número]):
 
 1 - Formulário, disponível no site da Junta para o efeito, devidamente preenchido;
 

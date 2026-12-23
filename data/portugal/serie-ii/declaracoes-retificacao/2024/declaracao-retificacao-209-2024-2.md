@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão, informa-se que o [Despacho (extrato) n.�
 
 Onde se lê:
 
-"Rosa Catarina Sousa Diogo - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria."
+"[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria."
 
 deve ler-se:
 
-"Rosa Catarina Sousa Diogo - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 19 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria."
+"[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 19 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria."
 
 22 de fevereiro de 2024. - O Presidente, Doutor João Paulo Pereira de Freitas Coroado.
 

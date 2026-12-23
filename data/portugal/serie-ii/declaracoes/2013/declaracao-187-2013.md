@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 187/2013
 
-Declara-se que fica sem efeito a inclusão de Isabel Maria Rocha Fernandes, técnica superior de 1.ª classe da Região de Turismo do Verde Minho e Costa Verde, publicada no Diário da República, n.º 173, 2.ª série, de 8 de setembro de 2008 (aviso n.º 23042/2008) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnica superior de 1.ª classe da Região de Turismo do Verde Minho e Costa Verde, publicada no Diário da República, n.º 173, 2.ª série, de 8 de setembro de 2008 (aviso n.º 23042/2008) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 30 de agosto de 2013. - O Diretor Central, Serafim R. Amorim.
 

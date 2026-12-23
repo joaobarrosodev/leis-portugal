@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 550/2013
 
-O prédio descrito na Conservatória do Registo Predial de Aveiro com o n.º 63/19850326, sito em S. Roque, freguesia de Vera Cruz, concelho de Aveiro, encontra-se atualmente inscrito a favor de Cristiano Morgado da Costa que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º 33/2012-M.
+O prédio descrito na Conservatória do Registo Predial de Aveiro com o n.º [número], sito em S. Roque, freguesia de Vera Cruz, concelho de Aveiro, encontra-se atualmente inscrito a favor de [nome] que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º 33/2012-M.
 
 Da documentação para o efeito apresentada pelo requerente consta certidão da sentença no processo n.º 1182/11.1T2AVR, do Tribunal da Comarca do Baixo Vouga, reconhecendo ao requerente a propriedade particular relativamente a este prédio.
 
@@ -106,7 +108,7 @@ Nos termos do n.º 2 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepub
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito em S. Roque, inscrito na matriz urbana da freguesia de Vera Cruz sob o n.º 2415 e descrito na Conservatória do Registo Predial de Aveiro com o n.º 63/19850326.
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito em S. Roque, inscrito na matriz urbana da freguesia de Vera Cruz sob o n.º [número] e descrito na Conservatória do Registo Predial de Aveiro com o n.º [número].
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

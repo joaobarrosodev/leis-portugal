@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1579/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 9 de Outubro de 2003 e por despacho do Secretário de Estado da Administração Educativa de 28 de Agosto de 2003, com a concordância do Centro Hospitalar das Caldas da Rainha, por despacho da administradora-delegada de 20 de Fevereiro de 2003:
 
-Maria Celeste Pinto Marques Ramalho, educadora de infância - autorizada a prorrogação da requisição, com efeitos a 1 de Setembro de 2003, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], educadora de infância - autorizada a prorrogação da requisição, com efeitos a 1 de Setembro de 2003, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Outubro de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

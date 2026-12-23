@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,7 +302,7 @@ j) Um/a representante das instituições representativas dos interesses culturai
 
 k) Um/a representante da comunidade de moradores na área da Reserva Natural ou na sua imediação;
 
-l) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento de Loulé;
+l) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento [nome];
 
 m) Um/a representante da Autoridade Marítima Nacional;
 

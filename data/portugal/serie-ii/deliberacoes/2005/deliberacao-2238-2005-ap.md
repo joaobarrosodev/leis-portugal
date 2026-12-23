@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2238/2005 - AP. - Por deliberação de 5 de Maio de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Ermelindo Jorge Gomes Pereira Vaz, enfermeiro graduado do quadro do Hospital Ortopédico Sant'Iago do Outão, Setúbal - autorizada a acumulação de funções nesta instituição (dezanove horas semanais), por um ano, com início a 5 de Maio de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro do Hospital Ortopédico Sant'[nome], Setúbal - autorizada a acumulação de funções nesta instituição (dezanove horas semanais), por um ano, com início a 5 de Maio de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Maio de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

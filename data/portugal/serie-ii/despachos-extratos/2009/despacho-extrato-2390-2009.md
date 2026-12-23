@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1257564:por
 title: Despacho (extracto) n.º 2390/2009
 short_title: null
-summary: Nomeação, em comissão de serviço, do licenciado João Viegas Vilhete d'Abreu para o cargo de director do Centro de
-  Informática
+summary: Nomeação, em comissão de serviço, do licenciado [nome] para o cargo de director do Centro de Informática
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +94,6 @@ validation:
 
 # Despacho (extracto) n.º 2390/2009
 
-Por despacho do Senhor Presidente da Assembleia da República, de 29 de Dezembro de 2008, foi o licenciado João Viegas Vilhete d'Abreu nomeado, em comissão de serviço, para o cargo de director do Centro de Informática, com efeitos a 1 de Janeiro de 2009.
+Por despacho do Senhor Presidente da Assembleia da República, de 29 de Dezembro de 2008, foi o licenciado [nome] nomeado, em comissão de serviço, para o cargo de director do Centro de Informática, com efeitos a 1 de Janeiro de 2009.
 
 8 de Janeiro de 2009. - A Secretária-Geral, Adelina Sá Carvalho.

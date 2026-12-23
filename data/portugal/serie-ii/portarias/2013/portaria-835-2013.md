@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2401264:por
 title: Portaria n.º 835/2013
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TPAA 045228-K, António Manuel Redondo Parreira Costa
+summary: Promoção ao posto de TCOR do MAJ TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Quadro de Oficiais TPAA
 
 Tenente-coronel:
 
-MAJ TPAA Q-e 045228 K António Manuel Redondo Parreira Costa - DP
+MAJ TPAA Q-e [número] K [nome] - DP
 
-2 - Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TPAA 043577-F Carlos Fernando da Conceição Oliveira Marques Martins, verificada em 22 de novembro de 2013.
+2 - Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TPAA [número] [nome], verificada em 22 de novembro de 2013.
 
 3 - Conta a antiguidade desde 22 de novembro de 2013.
 
@@ -120,6 +122,6 @@ MAJ TPAA Q-e 045228 K António Manuel Redondo Parreira Costa - DP
 
 5 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207418989

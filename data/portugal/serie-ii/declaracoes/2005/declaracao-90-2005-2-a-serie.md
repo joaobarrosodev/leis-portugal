@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Escola Superior de Tecnologia e Gestão ... 853
 
 Escola Superior de Educação ... 200
 
-Ricardo Jorge Cardoso ... 120
+[nome] ... 120
 
-Paula Alexandra Santos Guelho ... 200
+[nome] ... 200
 
-Luís Miguel Castanho Casado ... 70
+[nome] ... 70
 
-Carlos Miguel Coelho Jacinto ... 60
+[nome] ... 60
 
 22 de Março de 2005. - O Administrador, António José Martins Afonso.

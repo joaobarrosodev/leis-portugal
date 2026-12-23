@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,11 +160,11 @@ Nos termos do n.º 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diari
 
 Assim, nos termos e para os efeitos previstos nos artigos 10.º e 12.º do [Decreto-Lei n.º 7/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2017-105726273), de 9 de janeiro, nos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, e na [Resolução do Conselho de Ministros n.º 48/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2022-184242532), de 1 de junho, e, bem assim, ao abrigo do disposto no n.º 10 do artigo 13.º do [Decreto-Lei n.º 32/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2022-183159328) de 9 de maio, na alínea c) do n.º 1 do [Despacho n.º 8949/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8949-2022-186521681), de 8 de julho de 2022, da Ministra da Presidência, publicado no Diário da República, 2.ª série, n.º 141, de 22 de julho de 2022, e na alínea i) do n.º 1 do [Despacho n.º 7473/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7473-2022-184687795), de 3 de junho, do Ministro das Finanças, publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2022, determina-se:
 
-1 - Renovar a designação de Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria para o cargo de presidente do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
+1 - Renovar a designação de [nome] para o cargo de presidente do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
 
-2 - Designar Diogo Luís Batalha Soeiro Serras Lopes para o cargo de vogal do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
+2 - Designar [nome] para o cargo de vogal do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
 
-3 - Designar, na sequência da indicação dos membros do conselho geral e de supervisão previstos nas alíneas c), d) e e) do n.º 2 do artigo 14.º do [Decreto-Lei n.º 7/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2017-105726273), de 9 de janeiro, António Manuel Núncio Faria Vaz para o cargo de vogal do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
+3 - Designar, na sequência da indicação dos membros do conselho geral e de supervisão previstos nas alíneas c), d) e e) do n.º 2 do artigo 14.º do [Decreto-Lei n.º 7/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2017-105726273), de 9 de janeiro, [nome] para o cargo de vogal do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.)
 
 4 - As respetivas notas curriculares dos designados, que evidenciam a experiência e competências profissionais necessárias para o exercício dos cargos, constam de anexo ao presente despacho e do qual fazem parte integrante.
 
@@ -174,120 +176,6 @@ Assim, nos termos e para os efeitos previstos nos artigos 10.º e 12.º do [Decr
 
 ## ANEXO — Notas curriculares
 
-Nome: Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria.
-
-Data de nascimento: [data].
-
-Habilitações literárias:
-
-Mestre em Ciências da Educação pela Universidade Católica de Lisboa;
-
-Pós-graduada em Direito Administrativo pela Faculdade de Direito da Universidade de Lisboa;
-
-Licenciada em Direito pela Faculdade de Direito da Universidade de Lisboa.
-
-Experiência profissional:
-
-Presidente do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.) desde 6 de junho de 2020;
-
-Diretora-geral dos Estabelecimentos Escolares (através de procedimento concursal da CReSAP) nomeada pelo [Despacho n.º 6741/2018](https://diariodarepublica.pt/dr/detalhe/despacho/6741-2018-115674407), publicado no Diário da República, 2.ª série, n.º 132, de 11 de julho de 2018 (de 1 de julho de 2018 a 5 de junho de 2020);
-
-Subdiretora-geral dos Estabelecimentos Escolares (através de procedimento concursal da CReSAP), exercendo funções de diretora-geral dos Estabelecimentos Escolares, em regime de substituição, desde 16 de setembro de 2016, nomeada pelo [Despacho n.º 15133/2016](https://diariodarepublica.pt/dr/detalhe/despacho/15133-2016-105371403), publicado no Diário da República, 2.ª série, n.º 239, de 15 de dezembro de 2016 (de 22 de outubro de 2014 a 30 de junho 2018);
-
-Diretora dos Serviços de Assuntos Jurídicos e Contencioso da Direção-Geral da Administração Escolar (de 13 de julho de 2011 a 21 de outubro de 2014);
-
-Chefe de Divisão Administrativa Patrimonial e Orçamental da Direção Regional de Educação de Lisboa e Vale do Tejo (de 1 de dezembro de 2010 a 12 de julho de 2011);
-
-Coordenadora do Gabinete Jurídico da Direção Regional de Educação de Lisboa e Vale do Tejo (de 1 de junho de 2009 a 30 de novembro de 2010);
-
-Jurista na Direção Regional de Educação de Lisboa e Vale do Tejo (de 1 de setembro de 2006 a 31 de maio de 2009).
-
-Nome: Diogo Luís Batalha Soeiro Serras Lopes.
-
-Data de nascimento: [data].
-
-Habilitações literárias:
-
-Licenciado em Economia pela Faculdade de Economia da Universidade Nova de Lisboa;
-
-Frequentou o mestrado em Ciência Política no Instituto Superior das Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
-
-É também, desde 2005, CFA Charterholder (CFA Institute).
-
-Experiência profissional:
-
-Tendo iniciado em 1998 a sua carreira profissional como jornalista na revista Economia Pura, trabalhou entre 1999 e 2014 em diversas funções, incluindo de direção, na área de gestão de ativos na MC Fundos, Santander Asset Management e Banco Best;
-
-Entre maio de 2014 e novembro de 2015, trabalhou no Departamento Internacional e de Política Regulatória (DIPR) da Comissão do Mercado de Valores Mobiliários (CMVM);
-
-Entre dezembro de 2015 e agosto de 2017 desempenhou funções como adjunto no Gabinete da Secretária de Estado Adjunta do Primeiro-Ministro do XXI Governo Constitucional;
-
-Entre agosto de 2017 e abril de 2019 foi designado assessor para as questões económicas no Gabinete do Primeiro-Ministro no mesmo Governo;
-
-Em abril de 2019 foi nomeado para o cargo de vice-presidente do conselho diretivo da Administração Central do Sistema de Saúde, I. P.;
-
-Tomou posse, em setembro de 2020, como Secretário de Estado da Saúde no XXII Governo Constitucional;
-
-Em março de 2022 regressou ao DIPR na CMVM.
-
-Nome: António Manuel Núncio Faria Vaz.
-
-Data de nascimento: [data].
-
-Habilitações literárias:
-
-Licenciado em Medicina (Faculdade de Medicina de Lisboa 1983);
-
-Especialista em Medicina Geral e Familiar (1990);
-
-Pós-graduação em Economia do Medicamento (ISEG/FFL 1995-1997);
-
-Mestrado em Farmacoepidemiologia (Instituto Catalão de Farmacologia - Universidade Autonoma de Barcelona - 2000-2005);
-
-Mestrado em Ensaios Clínicos (Faculdad de Medicina Universidade de Sevilha - 2005-2006);
-
-Mestrado em Bioética (UDIMA - Fundácion de Ciencias de La Salud, Madrid - 2014-2018).
-
-Experiência profissional:
-
-Iniciou a sua carreira médica como especialista de Medicina Geral no Centro de Saúde da Ajuda (1991-1996);
-
-Responsável pelo Serviço de Documentação e Informação do Instituto de Clínica Geral da Zona Sul (1991-1996);
-
-Gestor da Equipa de Saúde da Pessoa, nível 1, da Sub-Região de Saúde de Lisboa e responsável pelo planeamento e avaliação dos programas de doenças cardio-cérebro vasculares e Diabetes Mellitus (1995-1996);
-
-Membro da Comissão de Avaliação de Medicamentos do INFARMED, desde 1996;
-
-Em 1997 foi nomeado diretor de serviços do Centro Nacional de Farmacovigilância do INFARMED;
-
-Diretor do Boletim de Farmacovigilância e representante de Portugal no Grupo de Farmacovigilância da Agência Europeia do Medicamento;
-
-De 2002 a 2005, assumiu as funções de vice-presidente do conselho de administração do INFARMED;
-
-De 2005 a 2011 exerceu as funções de vice-presidente da Comissão de Ética para a Investigação Clínica (CEIC);
-
-Em 2011 foi coordenador da área dos medicamentos e produtos de saúde do Plano Nacional de Saúde 2011-2016 por convite do Alto-Comissariado da Saúde;
-
-Em 2011, exerceu funções de consultor na coordenação executiva de Normas de Orientação Clínica no Departamento de Qualidade em Saúde da Direção-Geral de Saúde;
-
-De 2012 a 2019, assumiu funções como presidente da Comissão de Farmácia e Terapêutica e da Comissão de Ética para a Saúde, tendo sido eleito como Presidente por escrutínio secreto;
-
-Membro da Comissão Nacional de Farmácia e Terapêutica desde 2013;
-
-Membro da Comissão Nacional de Avaliação de Tecnologias da Saúde do INFARMED, desde 2016;
-
-Presidente eleito da Associação Nacional de Comissões de Ética - RedÉtica;
-
-De 2019 a 2022, assumiu as funções de vice-presidente do conselho de administração do INFARMED.
-
-Outras atividades:
-
-Coordenador da cadeira de Bioética Clínica e cocordenador da Cadeira de Ética da Faculdade de Medicina da Universidade Católica Portuguesa desde 2021;
-
-Professor auxiliar da Universidade de Aveiro (2013-2015);
-
-Preletor convidado da Universidade Católica Portuguesa, Da Faculdade de Farmácia de Lisboa, do Centro de Biodireito da Faculdade de Direito da Universidade de Coimbra, da Faculdade de Medicina da Universidade Nova de Lisboa, do Centro de Investigação de Direito Privado (CIDP) da Faculdade de Direito da Universidade de Lisboa (FDUL);
-
-Corresponsável pelos módulos pedagógicos de cursos de formação em ética para os internatos de Medicina Geral e Familiar e de Saúde Pública da ARSLVT, desde 2012.
+[…]
 
 316544407

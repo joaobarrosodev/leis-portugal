@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 226/2005
 
-Deliberação n.º 226/2005. - No uso das faculdades conferidas pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, pelo n.º 4 do despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 27 272/2004, de 3 de Dezembro, publicado no Diário da República, 2.ª série, de 30 de Dezembro de 2004, e, em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar em cada um dos seus membros, licenciada Ana Maria Borja Santos, presidente e licenciados José Franklin Gomes Soares, Rosa Maria Ferreira Mesquita Feliciano, João António Neto Guerreiro Damião Pinheiro, Luís Gonçalo Barreiros Moreira Pires, a competência para a prática dos seguintes actos:
+Deliberação n.º 226/2005. - No uso das faculdades conferidas pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, pelo n.º 4 do despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 27 272/2004, de 3 de Dezembro, publicado no Diário da República, 2.ª série, de 30 de Dezembro de 2004, e, em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar em cada um dos seus membros, licenciada [nome], presidente e licenciados [nome], [nome], [nome], [nome], a competência para a prática dos seguintes actos:
 
 1 - No âmbito da gestão interna de recursos humanos:
 

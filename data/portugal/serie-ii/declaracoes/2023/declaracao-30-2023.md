@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Sítio da Internet da Câmara Municipal de Portimão em http://www.cm-portimao.p
 
 Deliberação
 
-Cristina Maria de Jesus Duarte Pestana, Coordenadora Técnica do Município de Portimão:
+[nome], Coordenadora Técnica do Município de Portimão:
 
 Certifico, que de parte da ata da reunião ordinária desta Câmara Municipal realizada em seis de abril de dois mil e vinte e dois, consta a deliberação do seguinte teor:
 
@@ -152,7 +154,7 @@ Departamento de Gestão Urbanística e Mobilidade
 
 Divisão de Planeamento Urbano
 
-Técnico Superior - Sandra Oliveira
+Técnico Superior - [nome]
 
 Assunto: Alteração por Adaptação do Plano Diretor Municipal de Portimão ao Plano de Ordenamento da Orla Costeira Burgau-Vilamoura e ao Plano de Ordenamento da Albufeira da Bravura (POAB).
 

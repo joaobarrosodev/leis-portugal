@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,110 +102,110 @@ Tenente:
 
 Oficiais PIL:
 
-ALF PIL 127632 J, Marlene Teresa Baptista Vieira Nogueira, BA 11.
+ALF PIL [número] J, [nome], BA 11.
 
-ALF PIL 127789 J, Delfim Miguel Gomes Batista, BA 4.
+ALF PIL [número] J, [nome], BA 4.
 
-ALF PIL 130032 G, Ricardo Nuno Grade Mendes de Carvalho, BA 6.
+ALF PIL [número] G, [nome], BA 6.
 
-ALF PIL 130034 C, Pedro Ricardo Carvalho Rodrigues, BA 4.
+ALF PIL [número] C, [nome], BA 4.
 
-ALF PIL 130006 H, Pedro Miguel Martins Castro dos Santos, BA 1.
+ALF PIL [número] H, [nome], BA 1.
 
-ALF PIL 130002 E, André Emanuel Ferreira Lourenço, BA 4.
+ALF PIL [número] E, [nome], BA 4.
 
-ALF PIL 130031 J, Ricardo César de Almeida Tavares, BA 1.
+ALF PIL [número] J, [nome], BA 1.
 
 Oficiais TINF:
 
-ALF TINF 129973 F, Eduardo Manuel Coelho Luís, DINFA.
+ALF TINF [número] F, [nome], DINFA.
 
-ALF TINF 129971 K, Miguel Ferreira Machado, DINFA.
+ALF TINF [número] K, [nome], DINFA.
 
-ALF TINF 129972 H, Bruno Fabiano Ferreira Monteiro Teixeira, BALUM.
+ALF TINF [número] H, [nome], BALUM.
 
-ALF TINF 130033 E, Renato Vicente do Espírito Santo Henriques Lobo, DINFA.
+ALF TINF [número] E, [nome], DINFA.
 
-ALF TINF 129780 F, Ricardo Sérgio Caetano Ferreira Lopes, DINFA.
+ALF TINF [número] F, [nome], DINFA.
 
-ALF TINF 129772 E, Sandra Cristina Henriques da Silva, COFA.
+ALF TINF [número] E, [nome], COFA.
 
-ALF TINF 129966 C, Hélder Nuno da Silva Fernandes, DGMFA.
+ALF TINF [número] C, [nome], DGMFA.
 
-ALF TINF 129970 A, Nádia Solange Melo Pereira Soares, CFMTFA.
+ALF TINF [número] A, [nome], CFMTFA.
 
 Oficiais TMAEQ:
 
-ALF TMAEQ 129987 F, Nuno Paredes Valpaços, DMA.
+ALF TMAEQ [número] F, [nome], DMA.
 
-ALF TMAEQ 129986 H, Pedro Miguel Ruivo Lopes Cintra, BA 6.
+ALF TMAEQ [número] H, [nome], BA 6.
 
-ALF TMAEQ 129985 K, Rui Pedro Massa de Andrade, AFA.
+ALF TMAEQ [número] K, [nome], AFA.
 
-ALF TMAEQ 129984 A, Ulisses Ricardo Gomes de Freitas, AFA.
+ALF TMAEQ [número] A, [nome], AFA.
 
 Oficiais TMMEL:
 
-ALF TMMEL 129983 C, José Manuel Rocha Leite, AFA.
+ALF TMMEL [número] C, [nome], AFA.
 
-ALF TMMEL 129978 G, Rui Miguel da Anunciação Mira, DGMFA.
+ALF TMMEL [número] G, [nome], DGMFA.
 
-ALF TMMEL 129980 J, Filipe Manuel Marques Vinhais, BA 6.
+ALF TMMEL [número] J, [nome], BA 6.
 
-ALF TMMEL 129979 E, Luís Carlos Rebelo de Castro, DE.
+ALF TMMEL [número] E, [nome], DE.
 
-ALF TMMEL 129982 E, Nuno Henrique da Silva Mendes, BA1.
+ALF TMMEL [número] E, [nome], BA1.
 
-ALF TMMEL 129981 G, Paulo Alexandre Guerreiro Dâmaso, AFA.
+ALF TMMEL [número] G, [nome], AFA.
 
 Oficiais TOCART:
 
-ALF TOCART 129975 B, Rodrigo Miguel da Luz Quintas, AFA.
+ALF TOCART [número] B, [nome], AFA.
 
-ALF TOCART 129977 J, Rute Fernandes de Sousa Belchior, BA 1.
+ALF TOCART [número] J, [nome], BA 1.
 
-ALF TOCART 130001 G, Hugo Miguel Veiga da Costa, COFA.
+ALF TOCART [número] G, [nome], COFA.
 
-ALF TOCART 130010 F, Nuno Miguel Santos da Silva, BA 4.
+ALF TOCART [número] F, [nome], BA 4.
 
-ALF TOCART 130011 D, Bruno Rafael Vieira Guerra, AFA.
+ALF TOCART [número] D, [nome], AFA.
 
 Oficiais TODCI:
 
-ALF TODCI 130013 L, Jorge Amaro Pereira Durão, AFA.
+ALF TODCI [número] L, [nome], AFA.
 
-ALF TODCI 129991 D, Bruno Manuel Horta Santos, COFA.
+ALF TODCI [número] D, [nome], COFA.
 
-ALF TODCI 129989 B, Paulo Fernando Felicidade Jones dos Santos, AFA.
+ALF TODCI [número] B, [nome], AFA.
 
-ALF TODCI 129988 D, Miguel Ângelo Reis Soares, AFA.
+ALF TODCI [número] D, [nome], AFA.
 
-ALF TODCI 130014 J, Tiago Manuel de Almeida Teodósio de Aguilar Serra, COFA.
+ALF TODCI [número] J, [nome], COFA.
 
 Oficiais TPAA:
 
-ALF TPAA 129968 K, Fausto Henrique Correia dos Santos, AFA.
+ALF TPAA [número] K, [nome], AFA.
 
-ALF TPAA 129963 J, Gonçalo Filipe Lourenço Machado, CRM.
+ALF TPAA [número] J, [nome], CRM.
 
-ALF TPAA 129969 H, Ana Marisa Simões Raposo, ISFA.
+ALF TPAA [número] H, [nome], ISFA.
 
-ALF TPAA 129967 A, Daniel Oliveira de Sousa, CFMTFA.
+ALF TPAA [número] A, [nome], CFMTFA.
 
-ALF TPAA 129961 B, Nuno Miguel da Silva Tavares, AT 1.
+ALF TPAA [número] B, [nome], AT 1.
 
-ALF TPAA 129965 E, Susana Catarina Almeida Fonseca, CFMTFA.
+ALF TPAA [número] E, [nome], CFMTFA.
 
-ALF TPAA 129964 G, Liliana dos Santos Tavares, CFMTFA.
+ALF TPAA [número] G, [nome], CFMTFA.
 
-ALF TPAA 129960 D, Ana Isabel Machado das Dores, CTA.
+ALF TPAA [número] D, [nome], CTA.
 
-ALF TPAA 129959 L, Carolina Almeida Frade, BA 5.
+ALF TPAA [número] L, [nome], BA 5.
 
-ALF TPAA 129962 L, Luís Filipe Teixeira de Oliveira, DA.
+ALF TPAA [número] L, [nome], DA.
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Novembro de 2004.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-7 de Janeiro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+7 de Janeiro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

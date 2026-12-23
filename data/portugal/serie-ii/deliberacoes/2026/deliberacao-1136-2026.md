@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,315 +125,179 @@ O Conselho Diretivo deliberou, em reunião de 26 de agosto de 2026:
 
 1 - A manutenção das seguintes comissões de serviço de titulares de cargos de direção intermédia de 1.º grau, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação:
 
-Carla Cristina Esteves Coimbra, titular de cargo de direção intermédia de 1.º grau na Unidade de Planeamento e Desenvolvimento Regional;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Planeamento e Desenvolvimento Regional;
 
-Elisabete Maria Viegas Frutuoso, titular de cargo de direção intermédia de 1.º grau na Unidade de Serviços Jurídicos e de Apoio à Administração Local;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Serviços Jurídicos e de Apoio à Administração Local;
 
-Ana Margarida Perrolas de Oliveira e Silva, titular de cargo de direção intermédia de 1.º grau na Unidade de Cultura;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Cultura;
 
-Nuno Alexandre Couceiro Pimenta, titular de cargo de direção intermédia de 1.º grau na Unidade de Inovação, Sistemas e Tecnologias de Informação;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Inovação, Sistemas e Tecnologias de Informação;
 
-Maria Adelaide Machado da Silva Loio, titular de cargo de direção intermédia de 1.º grau na Unidade de Organização, Gestão de Recursos Humanos e Formação;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Organização, Gestão de Recursos Humanos e Formação;
 
-Rui Jorge Fernandes de Morais, titular de cargo de direção intermédia de 1.º grau na Unidade de Redes, de Equipamentos e Instalações;
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Redes, de Equipamentos e Instalações;
 
-Fernando Carlos Alves Martins, titular de cargo de direção intermédia de 1.º grau na Unidade de Agricultura e Pescas.
+[nome], titular de cargo de direção intermédia de 1.º grau na Unidade de Agricultura e Pescas.
 
 2 - A manutenção das seguintes comissões de serviço de titulares de cargos de direção intermédia de 2.º grau, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação:
 
-Alexandra Manuela Gouveia Gomes, titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento e Avaliação da Unidade de Planeamento e Desenvolvimento Regional;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento e Avaliação da Unidade de Planeamento e Desenvolvimento Regional;
 
-Ana Luzia Ferreira Lopes, titular de cargo de direção intermédia de 2.º grau na Divisão de Apoio Jurídico da Unidade de Serviços Jurídicos e de Apoio à Administração Local;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Apoio Jurídico da Unidade de Serviços Jurídicos e de Apoio à Administração Local;
 
-Ana Sofia Antunes Moreira, titular de cargo de direção intermédia de 2.º grau na Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural da Unidade de Cultura;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural da Unidade de Cultura;
 
-Cláudia Margarida Martinho Ribeiro, titular de cargo de direção intermédia de 2.º grau na Divisão de Inovação e Sistemas de Informação da Unidade de Inovação, Sistemas e Tecnologias de Informação;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Inovação e Sistemas de Informação da Unidade de Inovação, Sistemas e Tecnologias de Informação;
 
-Paulo Alexandre Santos Faria, titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Recursos e Transição Digital da Unidade de Inovação, Sistemas e Tecnologias de Informação;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Recursos e Transição Digital da Unidade de Inovação, Sistemas e Tecnologias de Informação;
 
-Edite Maria Fernandes Morais, titular de cargo de direção intermédia de 2.º grau na Divisão de Avaliação Ambiental e Conservação da Natureza da Unidade de Ambiente, Conservação da Natureza e Biodiversidade;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Avaliação Ambiental e Conservação da Natureza da Unidade de Ambiente, Conservação da Natureza e Biodiversidade;
 
-Mafalda Maria Patrício Gomes Filipe, titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Recursos Humanos da Unidade de Organização, Gestão de Recursos Humanos e Formação;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Recursos Humanos da Unidade de Organização, Gestão de Recursos Humanos e Formação;
 
-Maria Conceição Fernandes Teixeira, titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Aveiro da Unidade de Coordenação Territorial;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Aveiro da Unidade de Coordenação Territorial;
 
-Manuel João Oliveira da Silva, titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Beira Baixa da Unidade de Coordenação Territorial;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Beira Baixa da Unidade de Coordenação Territorial;
 
-Orlindo Balcão Vicente, titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região Beiras e Serra da Estrela da Unidade de Coordenação Territorial;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região Beiras e Serra da Estrela da Unidade de Coordenação Territorial;
 
-Rufina Lucília Marques Vilão, titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Leiria da Unidade de Coordenação Territorial;
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Leiria da Unidade de Coordenação Territorial;
 
-Maria Alice Lopes de Figueiredo Paulo, titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Viseu Dão Lafões da Unidade de Coordenação Territorial.
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Viseu [nome] da Unidade de Coordenação Territorial.
 
 3 - A cessação do exercício de funções em regime de comissão de serviço da seguinte titular de cargo de direção intermédia de 2.º grau, com efeitos a 31 de agosto de 2026:
 
-Sophie Vaz Patrício, titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção, Inovação e Competitividade Regional da Unidade de Planeamento e Desenvolvimento Regional, por extinção da unidade orgânica, conforme o disposto na alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
+[nome], titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção, Inovação e Competitividade Regional da Unidade de Planeamento e Desenvolvimento Regional, por extinção da unidade orgânica, conforme o disposto na alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
 4 - A cessação do exercício de funções em regime de substituição dos seguintes titulares de cargo de direção intermédia de 1.º grau, com efeitos a 31 de agosto de 2026:
 
-Margarida Maria Boavista Vieira Marques Teixeira, como Diretora da Unidade Coordenação Territorial;
+[nome], como Diretora da Unidade Coordenação Territorial;
 
-Vanda Cristina Azevedo da Costa Batista, como Diretora da Unidade de Desenvolvimento Rural e Agroalimentar;
+[nome], como Diretora da Unidade de Desenvolvimento Rural e Agroalimentar;
 
-Luís Miguel Espírito Santo Pestana Leão, como Diretor da Unidade de Fiscalização;
+[nome], como Diretor da Unidade de Fiscalização;
 
-Ana Sofia Ruivo Canas, como Diretora da Unidade Financeira, Contratação Pública e Patrimonial;
+[nome], como Diretora da Unidade Financeira, Contratação Pública e Patrimonial;
 
-Maria Margarida Martins Ventura Teixeira Bento, como Diretora da Unidade de Ordenamento do Território.
+[nome], como Diretora da Unidade de Ordenamento do Território.
 
 5 - A cessação do exercício de funções em regime de substituição dos seguintes titulares de cargo de direção intermédia de 2.º grau, com efeitos a 31 de agosto de 2026:
 
-Paulo Miguel de Carvalho Sucena, como Chefe do Núcleo Sub-Regional de Coimbra;
+[nome], como Chefe do Núcleo Sub-Regional de Coimbra;
 
-Alcindo José de Oliveira Monteiro Cardoso, como Chefe da Divisão de Infraestruturas e Gestão de Recursos Hídricos;
+[nome], como Chefe da Divisão de Infraestruturas e Gestão de Recursos Hídricos;
 
-Pedro Ivo Cerqueira de Carvalho, como Chefe da Divisão de Investimento do Interior;
+[nome], como Chefe da Divisão de Investimento do Interior;
 
-Carlos Albérico de Amorim Alves, como Chefe da Divisão de Investimento do Litoral;
+[nome], como Chefe da Divisão de Investimento do Litoral;
 
-Rosa Isabel Marques Mendes Guilherme, como Chefe da Divisão de Inovação e Apoio à Produção Agroalimentar;
+[nome], como Chefe da Divisão de Inovação e Apoio à Produção Agroalimentar;
 
-Diogo Clemente da Silva, como Chefe da Divisão de Controlo de Ajudas Diretas;
+[nome], como Chefe da Divisão de Controlo de Ajudas Diretas;
 
-Acácio Sérgio de Oliveira da Silva Pedro, como Chefe da Divisão de Licenciamento Agropecuário e Alimentar;
+[nome], como Chefe da Divisão de Licenciamento Agropecuário e Alimentar;
 
-Gil Duarte Leitão Feio, como Chefe da Divisão de Desenvolvimento Rural;
+[nome], como Chefe da Divisão de Desenvolvimento Rural;
 
-Anselmo Manuel Esteves Cunha, como Chefe da Divisão de Programas e Avaliação Agrícola;
+[nome], como Chefe da Divisão de Programas e Avaliação Agrícola;
 
-Paulo Faustino Canelas Brás, como Chefe da Divisão de Acompanhamento de Políticas e Apoios de Mercado;
+[nome], como Chefe da Divisão de Acompanhamento de Políticas e Apoios de Mercado;
 
-Cláudia Silva Araújo, como Chefe da Divisão de Comunicação;
+[nome], como Chefe da Divisão de Comunicação;
 
-Catarina Isabel Malaquias Rodrigues Sanches Fernandes, como Chefe da Divisão de Apoio ao Conselho Diretivo;
+[nome], como Chefe da Divisão de Apoio ao Conselho Diretivo;
 
-Lídia Maria Ferreira Martins, como Chefe da Divisão de Cooperação Territorial;
+[nome], como Chefe da Divisão de Cooperação Territorial;
 
-Eugénio José Fernandes Santiago, como Chefe da Divisão de Cooperação Técnica e Financeira com a Administração Local;
+[nome], como Chefe da Divisão de Cooperação Técnica e Financeira com a Administração Local;
 
-Sandra Andreia Dias Madeira Lopes, como Chefe da Divisão de Promoção Cultural;
+[nome], como Chefe da Divisão de Promoção Cultural;
 
-Cristina Isabel Alcântara Carvalho Seabra Faria, como Chefe da Divisão de Monitorização Ambiental;
+[nome], como Chefe da Divisão de Monitorização Ambiental;
 
-José Manuel Ribeiro Sequeira Salgueiro, como Chefe da Divisão de Gestão Orçamental e Financeira;
+[nome], como Chefe da Divisão de Gestão Orçamental e Financeira;
 
-Nuno José de Campos Nogueira Cortez, como Chefe da Divisão de Contratação Pública, Projetos e Património;
+[nome], como Chefe da Divisão de Contratação Pública, Projetos e Património;
 
-Carla Maria Velado dos Santos, como Chefe da Divisão de Ordenamento do Território;
+[nome], como Chefe da Divisão de Ordenamento do Território;
 
-Luís Correia Antunes, como Chefe da Divisão de Cartografia e Cadastro.
+[nome], como Chefe da Divisão de Cartografia e Cadastro.
 
 6 - Considerando a necessidade de ser assegurada a direção e coordenação dos cargos de direção intermédia, foi deliberado que sejam assegurados em regime de substituição, por urgente conveniência de serviço, nos termos e condições previstas nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, os seguintes cargos de direção intermédia de 1.º grau, atendendo à adequação do perfil, à aptidão para o exercício das funções, à competência técnica, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme notas curriculares anexas:
 
-Margarida Maria Boavista Vieira Marques Teixeira, como titular de cargo de direção intermédia de 1.º grau da Unidade Coordenação Territorial, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade Coordenação Territorial, com efeitos a 1 de setembro de 2026;
 
-Vanda Cristina Azevedo da Costa Batista, como titular de cargo de direção intermédia de 1.º grau da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
 
-Luís Miguel Espírito Santo Pestana Leão, como titular de cargo de direção intermédia de 1.º grau da Unidade de Fiscalização, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade de Fiscalização, com efeitos a 1 de setembro de 2026;
 
-Ana Sofia Ruivo Canas, como titular de cargo de direção intermédia de 1.º grau da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
 
-Maria Margarida Martins Ventura Teixeira Bento, como titular de cargo de direção intermédia de 1.º grau da Unidade de Ordenamento do Território; com efeitos a 1 de setembro de 2026
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade de Ordenamento do Território; com efeitos a 1 de setembro de 2026
 
-Ana Paula Azevedo Gomes, como titular de cargo de direção intermédia de 1.º grau da Unidade de Educação, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade de Educação, com efeitos a 1 de setembro de 2026;
 
-Ana Maria da Conceição Ferreira, como titular de cargo de direção intermédia de 1.º grau da Unidade de Saúde, com efeitos a 1 de outubro de 2026.
+[nome], como titular de cargo de direção intermédia de 1.º grau da Unidade de Saúde, com efeitos a 1 de outubro de 2026.
 
 7 - Considerando a necessidade de ser assegurada a direção e coordenação dos cargos de direção intermédia, proponho que sejam assegurados em regime de substituição, por urgente conveniência de serviço, nos termos e condições previstas nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, os seguintes cargos de direção intermédia de 2.º grau, atendendo à adequação do perfil, à aptidão para o exercício das funções, à competência técnica, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme notas curriculares anexas:
 
-Paulo Miguel de Carvalho Sucena, como titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Coimbra da Unidade de Coordenação Territorial, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão Intermunicipal da Região de Coimbra da Unidade de Coordenação Territorial, com efeitos a 1 de setembro de 2026;
 
-Alcindo José de Oliveira Monteiro Cardoso, como titular de cargo de direção intermédia de 2.º grau na Divisão de Infraestruturas e Gestão de Recursos Hídricos da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Infraestruturas e Gestão de Recursos Hídricos da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
 
-Pedro Ivo Cerqueira de Carvalho, como titular de cargo de direção intermédia de 2.º grau na Divisão de Investimento da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Investimento da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
 
-Diogo Clemente da Silva, como titular de cargo de direção intermédia de 2.º grau na Divisão de Controlo de Ajudas Diretas da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Controlo de Ajudas Diretas da Unidade de Agricultura e Pescas, com efeitos a 1 de setembro de 2026;
 
-Acácio Sérgio de Oliveira da Silva Pedro, como titular de cargo de direção intermédia de 2.º grau na Divisão de Licenciamento Agropecuário da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Licenciamento Agropecuário da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
 
-Gil Duarte Leitão Feio, como titular de cargo de direção intermédia de 2.º grau na Divisão de Desenvolvimento Rural da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Desenvolvimento Rural da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
 
-Anselmo Manuel Esteves Cunha, como titular de cargo de direção intermédia de 2.º grau na Divisão de Programas e Mercados Agrícolas da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Programas e Mercados Agrícolas da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
 
-Rosa Isabel Marques Mendes Guilherme, como titular de cargo de direção intermédia de 2.º grau na Divisão de Inovação e Desenvolvimento da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Inovação e Desenvolvimento da Unidade de Desenvolvimento Rural e Agroalimentar, com efeitos a 1 de setembro de 2026;
 
-Cláudia Silva Araújo, como titular de cargo de direção intermédia de 2.º grau na Divisão de Comunicação da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Comunicação da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
 
-Catarina Isabel Malaquias Rodrigues Sanches Fernandes, como titular de cargo de direção intermédia de 2.º grau na Divisão de Apoio ao Conselho Diretivo da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Apoio ao Conselho Diretivo da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
 
-Rita Catarina Matos Pinto Bronze, como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Calamidades e Riscos da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Calamidades e Riscos da Unidade de Apoio ao Conselho Diretivo, com efeitos a 1 de setembro de 2026;
 
-Sophie Vaz Patrício, como Chefe da Divisão de Cooperação e Competitividade da Unidade de Planeamento e Desenvolvimento Regional, com efeitos a 1 de setembro de 2026;
+[nome], como Chefe da Divisão de Cooperação e Competitividade da Unidade de Planeamento e Desenvolvimento Regional, com efeitos a 1 de setembro de 2026;
 
-Eugénio José Fernandes Santiago, como titular de cargo de direção intermédia de 2.º grau na Divisão de Cooperação Técnica e Financeira com a Administração Local da Unidade de Serviços Jurídicos e de Apoio à Administração Local, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Cooperação Técnica e Financeira com a Administração Local da Unidade de Serviços Jurídicos e de Apoio à Administração Local, com efeitos a 1 de setembro de 2026;
 
-Filomena Carvalho dos Santos, como titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção Cultural da Unidade de Cultura, com efeitos a 1 de outubro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção Cultural da Unidade de Cultura, com efeitos a 1 de outubro de 2026;
 
-Sandra Andreia Dias Madeira Lopes, como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Arquivo da Unidade de Cultura, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão de Arquivo da Unidade de Cultura, com efeitos a 1 de setembro de 2026;
 
-Sandra Maria Pratas Leite, como titular de cargo de direção intermédia de 2.º grau na Divisão de Licenciamento Ambiental da Unidade de Ambiente, Conservação da Natureza e Biodiversidade, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Licenciamento Ambiental da Unidade de Ambiente, Conservação da Natureza e Biodiversidade, com efeitos a 1 de setembro de 2026;
 
-Cristina Isabel d´Alcântara Carvalho Seabra Faria, como titular de cargo de direção intermédia de 2.º grau na Divisão de Monitorização Ambiental da Unidade de Ambiente, Conservação da Natureza e Biodiversidade, com efeitos a 1 de setembro de 2026;
+[nome] d´[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Monitorização Ambiental da Unidade de Ambiente, Conservação da Natureza e Biodiversidade, com efeitos a 1 de setembro de 2026;
 
-José Manuel Ribeiro Sequeira Salgueiro, como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão Orçamental e Financeira da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão Orçamental e Financeira da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
 
-Nuno José de Campos Nogueira Cortez, como titular de cargo de direção intermédia de 2.º grau na Divisão de Contratação Pública, Projetos e Património da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Contratação Pública, Projetos e Património da Unidade Financeira, Contratação Pública e Patrimonial, com efeitos a 1 de setembro de 2026;
 
-Carla Maria Velado dos Santos, como titular de cargo de direção intermédia de 2.º grau na Divisão de Ordenamento do Território da Unidade de Ordenamento do Território, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Ordenamento do Território da Unidade de Ordenamento do Território, com efeitos a 1 de setembro de 2026;
 
-Cláudia Filipa Lopes Gomes Jorge Campos, como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão Territorial da Unidade de Ordenamento do Território, com efeitos a 1 de outubro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Gestão Territorial da Unidade de Ordenamento do Território, com efeitos a 1 de outubro de 2026;
 
-Luís Correia Antunes, como titular de cargo de direção intermédia de 2.º grau na Divisão de Cartografia e Cadastro da Unidade de Ordenamento do Território, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Cartografia e Cadastro da Unidade de Ordenamento do Território, com efeitos a 1 de setembro de 2026;
 
-António Manuel Oliveira Lopes, como titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento e Gestão da Rede Educativa da Unidade de Educação, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento e Gestão da Rede Educativa da Unidade de Educação, com efeitos a 1 de setembro de 2026;
 
-Teresa Cristina Dias Silva, como titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção, Cooperação e Desenvolvimento Educativo da Unidade de Educação, com efeitos a 1 de setembro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Promoção, Cooperação e Desenvolvimento Educativo da Unidade de Educação, com efeitos a 1 de setembro de 2026;
 
-Zita Cristina da Costa do Espírito Santo, como titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento de Infraestruturas e Equipamentos de Saúde da Unidade de Saúde, com efeitos a 1 de outubro de 2026;
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Planeamento de Infraestruturas e Equipamentos de Saúde da Unidade de Saúde, com efeitos a 1 de outubro de 2026;
 
-Lúcio Teixeira Dias de Meneses de Almeida, como titular de cargo de direção intermédia de 2.º grau na Divisão de Política de Saúde e Saúde Pública da Unidade de Saúde, com efeitos a 1 de outubro de 2026.
+[nome], como titular de cargo de direção intermédia de 2.º grau na Divisão de Política de Saúde e Saúde Pública da Unidade de Saúde, com efeitos a 1 de outubro de 2026.
 
 24 de setembro de 2026. - O Presidente do Conselho Diretivo, José Agostinho Ribau Esteves.
 
 ## ANEXO — Notas curriculares
 
-1 - Dados biográficos:
-
-Nome: Margarida Maria Boavista Vieira Marques Teixeira;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas e profissionais:
-
-Licenciatura em Agronomia, especialidade de Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia - ISA (1982-1987);
-
-Pós-graduação em Economia Agrária e Sociologia Rural (1992 -ISA);
-
-Membro da Ordem dos Engenheiros, C. P. n.º 33215;
-
-3 - Experiência profissional:
-
-1987 - Integrou a equipa técnica da empresa CINAT para elaboração do Programa Específico para o Desenvolvimento da Agricultura Portuguesa (PEDAP) com o objetivo de formação e reforço da capacidade técnica do setor agrícola intitulado «Programa de apoio à modernização da agricultura - PAMA»;
-
-1988 - Integrou a equipa do projeto de investigação «Política fundiária e transformação da agricultura no noroeste de Portugal», da Fundação Luso-Americana, do Departamento de Economia Agrária e Sociologia Rural do Instituto Superior de Agronomia (ISA) e das Universidades de Tucson, Arizona e Stanford, Califórnia (EUA);
-
-1989-1991 - Técnica superior da Divisão de Planeamento, Programação e Controlo de Gabinete de Planeamento Agrário Regional da DRABL;
-
-1991-1997 - Técnica superior da Zona Agrária do Pinhal Litoral da DRABL;
-
-1997-2001 - Técnica superior da Direção de Serviços de Desenvolvimento Rural da DRABL;
-
-2001-2008 - Presidente da Comissão Administrativa da Associação de Regantes e Beneficiários do Vale do Lis, por despacho do Sr. Secretário de Estado do Desenvolvimento Rural n.º 16953/2001, do DR de 15-08-2001;
-
-2002-2005 - Diretora de Serviços de Desenvolvimento Rural da DRABL;
-
-2005-2007 - Técnica superior da Direção de Serviços de Desenvolvimento Rural da DRABL;
-
-De 2007 a 2024 - Chefe de Delegação de Leiria da DRAP Centro;
-
-Coordenadora do Conselho Regional do Centro da Ordem dos Engenheiros do Colégio de Agronómica, 2007-2010, e vogal nos mandatos de 2010-2022;
-
-Desde 01/03/2024 - Diretora da Unidade de Coordenação Territorial, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
-
-4 - Formação profissional:
-
-Formação de Equipas Técnicas dos PDAR’s, DRABL, 1989; Formadores em Política Agrícola Comum e Desenvolvimento Rural (IEADR), 1994; Modernização de Técnicas e Equipamentos em Agricultura de Regadio, Instituto Superior de Agronomia (ISA), 1998; Avaliação Ambiental dos Sistemas Agrários (DGADR), 1999; Formação SIADAP, INA, 2004; FORGEP, INA, 2007; Arquitetura e Caracterização de Processos, Desenho e Modelação de Processos, CCG da Universidade do Minho, 2016, Iniciação ao QGIS, Ordem dos Engenheiros Região Centro (2023).
-
-1 - Dados biográficos:
-
-Nome: Vanda Cristina Azevedo da Costa Batista;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas e profissionais:
-
-2012 - Mestrado em Engenharia Agronómica pela Universidade de Trás-os-Montes e Alto Douro (UTAD);
-
-2001 - Licenciatura bietápica em Engenharia Agronómica pela Escola Superior Agrária do Instituto Politécnico de Viseu (ESA/IPV);
-
-1997 - Bacharelato em Produção Agrícola pela Escola Superior Agrária do Instituto Politécnico de Santarém (ESA/IPS).
-
-3 - Experiência profissional:
-
-Desde 01/03/2024 - Diretora da Unidade de Desenvolvimento Rural e Agroalimentar da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. (CCDR Centro). Coordena o Centro de Competências para a Dieta Mediterrânica e a Agenda para a Valorização e Salvaguarda da Dieta Mediterrânica na Região Centro, e assegura, como ponto focal regional, a articulação da Rede Nacional da PAC e do AKIS Portugal. Coordenou o projeto SNM_XylellaVt - Sistema Nacional de Monitorização de Insetos Vetores da Xylella fastidiosa, no âmbito do Plano de Recuperação e Resiliência. É curadora da exposição itinerante “Raízes de Mulher: Sementes de Futuro”, reconhecida pela FAO no âmbito do Ano Internacional da Mulher na Agricultura;
-
-02/2020 a 02/2024 - Diretora Regional Adjunta da Direção Regional de Agricultura e Pescas do Centro (DRAP Centro). Foi responsável pelas candidaturas de I&D+i ao Plano de Recuperação e Resiliência (45 candidaturas, 18 aprovadas) e pela requalificação dos cinco Polos de Inovação;
-
-02/2020 a 02/2024 - Responsável pelo Núcleo de Informação e Relações Públicas da DRAP Centro;
-
-03/2023 a 02/2024 - Responsável pela Direção de Serviços de Desenvolvimento Agroalimentar, Rural e Licenciamento da DRAP Centro;
-
-07/2010 a 02/2020 - Técnica Superior na DRAP Centro, nas áreas da proteção das culturas, inspeção fitossanitária e segurança alimentar, incluindo a coordenação regional dos planos de controlo agroalimentar e da Estação de Avisos do Dão;
-
-01/2009 a 06/2010 - Sócia-gerente da AMBI3Q, Lda., responsável pela inspeção de equipamentos de pulverização e pela execução de ensaios de eficácia de produtos fitofarmacêuticos;
-
-02/2009 a 07/2018 - Assistente Convidada na Escola Superior Agrária do Instituto Politécnico de Viseu (ESA/IPV), em regime de acumulação, nas unidades curriculares das ciências agrárias e agroalimentares: produção agrícola, proteção das culturas, sistemas agroalimentares e enquadramento regulamentar do setor;
-
-09/2009 a 06/2010 - Docente de Jardinagem e Espaços Verdes (Ministério da Educação), nas escolas de Sátão e Mangualde;
-
-01/2003 a 10/2008 - Consultora na Estação de Avisos do Dão da Direção Regional de Agricultura da Beira Litoral, no âmbito do Serviço Nacional de Avisos Agrícolas;
-
-04/1997 a 12/2002 - Técnica e Coordenadora na Associação de Produção Integrada do Dão;
-
-12/1996 a 06/2010 - Formadora em cerca de uma centena de ações dirigidas a agricultores e técnicos, designadamente nas áreas da produção e proteção integrada e do uso sustentável de produtos fitofarmacêuticos.
-
-4 - Formação profissional complementar mais relevante:
-
-Cursos BTSF (Better Training for Safer Food), Comissão Europeia: New Plant Health Regime (2023); Auditing general hygiene requirements and control procedures based on the HACCP principles developed by food business operators (2019); TRACES New Technology (2019); RASFF - Rapid Alert System for Food and Feed (2017); Food Safety - Controls on Contaminants in Food (2017); EU plant quarantine regime for imports (2016); Import Controls on Certain Feed and Food of Non-Animal Origin (2015); TRACES use at import of feed and food of non-animal origin (2015); Plant Health Risks (2015); Plant Protection Products (2015);
-
-2026 - AKISConnect Training Program, Comissão Europeia;
-
-2024 - O novo SIADAP para Avaliadores, INA, I. P./CCDR Centro;
-
-2020-2021 - Curso Avançado de Gestão Pública (CAGEP), Instituto Nacional de Administração, I. P. (INA, I. P.);
-
-2020 - Curso de Atualização em Inspeção Fitossanitária, Direção-Geral de Alimentação e Veterinária (DGAV);
-
-2017 - Initiating Cold Treatment and Using the Electronic 556 Data Entry System, United States Department of Agriculture (USDA);
-
-2016 - Inspeção de Equipamentos de Aplicação de Produtos Fitofarmacêuticos, DRAP Centro;
-
-2013 - Curso de Inspeção Fitossanitária, DGAV;
-
-2008-2009 - Inspeção no âmbito da produção, controlo e certificação de material de propagação de fruteiras e hortícolas e de materiais de multiplicação da vinha, DGAV; 2005 - Técnico Superior de Higiene e Segurança no Trabalho.
-
-1 - Dados biográficos:
-
-Nome: Luís Miguel Espírito Santo Pestana Leão;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas e profissionais:
-
-Licenciado em Engenharia do Ambiente pela Universidade de Aveiro em 1992;
-
-Pós-graduação em gestão e políticas ambientais pela Universidade de Aveiro, Secção Autónoma - Ciências Sociais, Jurídicas e Políticas, em 2003;
-
-Curso do Programa de Formação em Gestão Pública (FORGEP), em 2006.
-
-3 - Experiência profissional:
-
-Técnico superior de 2.ª classe de 1993 a 1999 e de 1.ª classe desde 1999 da Direção Regional do Ambiente e do Ordenamento do Território - Centro;
-
-Chefe de Divisão da Divisão de Licenciamento, de 2001 a 2007, da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-Diretor de Serviços de Fiscalização, de 2007 a 2023, da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-Diretor da Unidade de Fiscalização da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. desde 01/01/2024;
-
-Exerceu funções no âmbito do licenciamento industrial, pedreiras, operações de gestão de resíduos, redes de gás natural, apreciação de reclamações ambientais e fiscalização; Participação em vários grupos de trabalho nomeadamente, na Subcomissão Técnica de Normalização da Acústica CT28/SC4; nos contratos de adaptação ambiental de vários setores industriais; da Comunidade Europeia, no âmbito da Diretiva IPPC (setor das Fundições e Forjas); na Rede Nacional IMPEL (Rede Europeia para a Implementação e Aplicação da Legislação Ambiental Vigente); na Comissão de Acompanhamento sobre
-
-Poluição no Rio Tejo; da Zona terrestre de proteção a Barrinha de Mira; Reabilitação do passivo ambiental do Vale das Maias; Participação como orador e moderador em várias conferências no âmbito da Rede Nacional IMPEL;
-
-Vários trabalhos técnicos publicados no âmbito do ruído ambiente e parâmetros ambientais; Membro da Ordem dos Engenheiros.
-
-1 - Dados biográficos:
-
-Nome: Ana Sofia Ruivo Canas;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas e profissionais:
+[…]
 
 1998/06/12 - Licenciatura em Direito, pela Faculdade de Direito da Universidade de Coimbra, com a classificação final de 13 valores;
 
@@ -475,7 +341,7 @@ Em 2003 - Designada Membro da Equipa Base da Revisão do PDM de Ílhavo (process
 
 1 - Dados biográficos:
 
-Nome: Maria Margarida Martins Ventura Teixeira Bento;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -509,7 +375,7 @@ Coautora de «loteamentos urbanos», série «Estudos Autárquicos», n.º 7, ed
 
 1 - Dados biográficos:
 
-Nome: Ana Paula Coelho de Carvalho de Azevedo Gomes;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -547,7 +413,7 @@ Estágio de advocacia (1989).
 
 1 - Dados biográficos:
 
-Nome: Ana Maria da Conceição Ferreira;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -599,7 +465,7 @@ Membro do Conselho Geral da Escola Secundária Avelar Brotero;
 
 Membro do Conselho Consultivo da Escola Profissional Profitecla, Coimbra;
 
-Membro do Conselho Consultivo do Ensino e Formação Profissional do Agrupamento de Escolas Martinho Árias;
+Membro do Conselho Consultivo do Ensino e Formação Profissional do Agrupamento de Escolas [nome];
 
 Representante do Conselho Coordenador dos Institutos Superiores Politécnicos (CCISP) na Rede de Pontos Focais da Estratégia Nacional de Educação Ambiental, no Projeto de Internacionalização do Ensino Superior Politécnico Português “Portugal Polytechnics International Network (PPIN)”, e no Projeto de Mobilização Social;
 
@@ -637,7 +503,7 @@ Autora e coautora de vários artigos científicos apresentados em congressos e p
 
 1 - Dados biográficos:
 
-Nome: Paulo Miguel de Carvalho Sucena;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -645,7 +511,7 @@ Data de nascimento: [data].
 
 Curso de Engenheiro Agrónomo - Especialidade de Economia Agrária e Sociologia Rural, 1990, pelo Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Membro Efetivo da Ordem dos Engenheiros - Cédula Profissional n.º 27131.
+Membro Efetivo da Ordem dos Engenheiros - Cédula Profissional n.º [número].
 
 3 - Experiência profissional:
 
@@ -673,7 +539,7 @@ Curso Internacional de Rega e Drenagem - Módulo “Caminhos Rurais”, no âmbi
 
 Curso Internacional de Rega e Drenagem - Módulo “Avaliação de Terras para Rega e Visita de Estudo”, no âmbito do programa de cooperação técnica luso-espanhola I.R.Y.D.A. - Madrid 1994;
 
-Curso “Emparcelamento Rural Integrado”, CNFT Canha 1999;
+Curso “Emparcelamento Rural Integrado”, [nome] 1999;
 
 Curso de Inspeção Fitossanitária e Curso de Inspeção no âmbito da Produção, Controlo e Certificação de Materiais Vitícolas, DGAV 2017;
 
@@ -681,7 +547,7 @@ De 2009 a 2024 formações IFAP: iB - Recolha e Atualização, iSIP - Atualizaç
 
 1 - Dados biográficos:
 
-Nome: Alcindo José de Oliveira Monteiro Cardoso;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -715,13 +581,13 @@ Representante no grupo de trabalho para elaborar proposta de “Implementação 
 
 Membro da Comissão Mista de Coordenação na elaboração do Plano Regional de Ordenamento do Território da Região Centro - 2012 (DRAPC);
 
-Membro da Comissão Consultiva de acompanhamento da Revisão dos Planos Diretores Municipais de Mortágua e Trancoso (DRAPC);
+Membro da Comissão Consultiva de acompanhamento da Revisão dos Planos Diretores Municipais de [nome] (DRAPC);
 
 Representante na Comissão Consultiva do Programa Regional de Ordenamento do Território de Centro (PROT-C) na elaboração do Plano Regional de Ordenamento do Território da Região Centro (DRAPC/2022);
 
 Representante no Grupo de Trabalho GERAR - Gestão e Reestruturação Rural que decorreu de 07/2012 a 12/2012 (DRAPC);
 
-Representante na Comissão Consultiva Para acompanhamento da elaboração do Programa Especial das Albufeiras de Ribeiradio e Ermida (DRAPC);
+Representante na Comissão Consultiva Para acompanhamento da elaboração do Programa Especial das Albufeiras de [nome] (DRAPC);
 
 Representante na Comissão Consultiva para acompanhamento da elaboração do Programa Especial da Albufeira de Castelo do Bode (DRAPC);
 
@@ -749,7 +615,7 @@ RECAP-Orientações para a Mudança e Inovação, INA 2025.
 
 1 - Dados biográficos:
 
-Nome: Pedro Ivo Cerqueira de Carvalho;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -783,7 +649,7 @@ Participação em diversas ações de formação da responsabilidade do IFAP, I.
 
 1 - Dados biográficos:
 
-Nome: Diogo Clemente da Silva;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -827,7 +693,7 @@ Participação anual, desde 2007, em cursos vários no âmbito da credenciação
 
 1 - Dados biográficos:
 
-Nome: Acácio Sérgio de Oliveira da Silva Pedro;
+Nome: [nome];
 
 Data de nascimento: 1969.
 
@@ -877,7 +743,7 @@ Participação na elaboração de diversas publicações técnicas e artigos em 
 
 1 - Dados biográficos:
 
-Nome: Gil Duarte Leitão Feio;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -895,7 +761,7 @@ Outra formação relevante:
 
 New Plant Health Regime, Course on the EU internal plant movement regime, pela Comissão Europeia - BTSF ACADEMY, em 05/2023;
 
-Sustainable Use of Pesticides with Special Focus on Integrated Pest Manegement, pela Comissão Europeia - BTSF ACADEMY, em 05/2021;
+Sustainable Use of Pesticides with Special Focus on [nome], pela Comissão Europeia - BTSF ACADEMY, em 05/2021;
 
 Inspetor de Qualidade de Semente, pela Direção-Geral de Alimentação e Veterinária, em 06/2021;
 
@@ -939,7 +805,7 @@ Autor e coautor de várias publicações, com arbitragem, posters e comunicaçõ
 
 1 - Dados biográficos:
 
-Nome: Anselmo Manuel Esteves Cunha;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -971,7 +837,7 @@ Presidente da Assembleia Geral do Centro de Dia S. Bartolomeu de Aldeia do Bispo
 
 Presidente da Junta de Freguesia de Aldeia do Bispo, concelho de Penamacor - 01/1998 a 12/2001;
 
-Secretário da Direção do Lar D. Bárbara Tavares da Silva (IPSS), Penamacor - 03/1996 a 03/2002.
+Secretário da Direção do Lar [nome] (IPSS), Penamacor - 03/1996 a 03/2002.
 
 4 - Formação profissional:
 
@@ -1025,7 +891,7 @@ Participação, em representação da DRAP Centro, no Comité de Avaliação das
 
 1 - Dados biográficos:
 
-Nome: Rosa Isabel Marques Mendes Guilherme;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1075,7 +941,7 @@ Membro de sociedades técnico-científicas e profissionais: membro da Associaç�
 
 1 - Dados biográficos:
 
-Nome: Cláudia Silva Araújo;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1115,7 +981,7 @@ Outra experiência profissional: Autora do livro «Os Crimes dos Jornalistas - U
 
 1 - Dados biográficos:
 
-Nome: Catarina Isabel Malaquias Rodrigues Sanches Fernandes;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1143,7 +1009,7 @@ Técnica superior na Associação Jovens Associados para o Desenvolvimento Regio
 
 1 - Dados biográficos:
 
-Nome: Rita Catarina de Matos Pinto Bronze;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1173,7 +1039,7 @@ Formação nas áreas da gestão territorial do risco, contratação pública, A
 
 1 - Dados biográficos:
 
-Nome: Sophie Vaz Patrício;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1199,7 +1065,7 @@ Estágio curricular na Direção de Serviços de Desenvolvimento Regional da CCD
 
 1 - Dados biográficos:
 
-Nome: Eugénio José Fernandes Santiago;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1223,7 +1089,7 @@ Direção Regional do Ambiente do Centro (1993 a 2001);
 
 Direção de Serviços Regionais de Hidráulica do Mondego (1988 a 1993);
 
-Atividade privada entre 1986 e 1988 (Termovouga - Sociedade Comercial de Materiais de Construção, Lda., Mesaco - Gabinete de Apoio à Qualidade e Inovação na Construção, Lda., H. Hagen-Sociedade de Construções, Lda., António Gonçalves Barata, Lda.);
+Atividade privada entre 1986 e 1988 (Termovouga - Sociedade Comercial de Materiais de Construção, Lda., Mesaco - Gabinete de Apoio à Qualidade e Inovação na Construção, Lda., H. Hagen-Sociedade de Construções, Lda., [nome], Lda.);
 
 Atividade liberal (de 1986 a 2016);
 
@@ -1235,7 +1101,7 @@ Membro da Ordem dos Engenheiros da Região Centro.
 
 1 - Dados biográficos:
 
-Nome: Filomena Carvalho dos Santos;
+Nome: [nome];
 
 Data de nascimento: 1980.
 
@@ -1253,7 +1119,7 @@ Atualmente: Frequência do Master in Arts na Culture Management na Rome Business
 
 Entre 1995 e 2002 - frequência do Conservatório de Música Calouste Gulbenkian de Aveiro; conclusão do 7.º grau do curso de violino clássico.
 
-Aquisição de competências multidisciplinares na área das artes, com a frequência de cursos de Educação pelas Artes, Música para bebés com Edwin Gordon e Companhia de Música Teatral, Terapia pelos Livros, Pós-graduação em Leitura, Aprendizagem e Integração das Bibliotecas nas Atividades Educativas, pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto; entre outros.
+Aquisição de competências multidisciplinares na área das artes, com a frequência de cursos de Educação pelas Artes, Música para bebés com [nome], Terapia pelos Livros, Pós-graduação em Leitura, Aprendizagem e Integração das Bibliotecas nas Atividades Educativas, pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto; entre outros.
 
 4 - Experiência profissional:
 
@@ -1273,7 +1139,7 @@ Entre 2020 e 2025 - Integração nas Equipas de Projeto da Candidatura de Aveiro
 
 1 - Dados biográficos:
 
-Nome: Sandra Andreia Dias Madeira Lopes;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1315,7 +1181,7 @@ Publicações: Publicação de vários artigos científicos em várias revistas 
 
 1 - Dados biográficos:
 
-Nome: Sandra Maria Pratas Leite;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1345,7 +1211,7 @@ Membro efetivo da Ordem dos Engenheiros, n.º 48300, do Colégio de Engenharia d
 
 1 - Dados biográficos:
 
-Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria;
+Nome: [nome];
 
 Data de Nascimento: [data].
 
@@ -1399,11 +1265,11 @@ Coordenação, manutenção e gestão da Rede de Observação da Terra (ROT) do 
 
 Coordenação e dinamização da Rede dos Núcleos Temáticos de Deteção Remota (DEMETER); do Centro Nacional de Informação Geográfica (de 1999 a 2002); Coordenação do Centro Temático Europeu de Ocupação do solo (ETC/LC) da EEA (de 1996 a 1998);
 
-Responsável pela Land Cover Technical Unit (LCTU) do projeto CORINE Land Cover, a nível Europeu (de 2000 a 02/2002).
+Responsável pela Land Cover Technical Unit (LCTU) do projeto [nome], a nível Europeu (de 2000 a 02/2002).
 
 1 - Dados biográficos:
 
-Nome: José Manuel Ribeiro Sequeira Salgueiro;
+Nome: [nome];
 
 Data de nascimento: [data];
 
@@ -1443,7 +1309,7 @@ Desde 09/07/2025 - Chefe de Divisão de Gestão Orçamental e Financeira da Comi
 
 1 - Dados biográficos:
 
-Nome: Nuno José de Campos Nogueira Cortez;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1479,7 +1345,7 @@ Desde 09/07/2025 - Chefe de Divisão de Contratação Pública, Projetos e Patri
 
 1 - Dados biográficos:
 
-Nome: Carla Maria Velado dos Santos;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1513,7 +1379,7 @@ Formadora na área do ordenamento do território; Participação em Júris de Co
 
 1 - Dados biográficos:
 
-Nome: Cláudia Filipa Lopes Gomes Jorge Campos;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1527,9 +1393,9 @@ Planeamento Regional e Urbano: Licenciatura em Planeamento Regional e Urbano, pe
 
 3 - Formação académica complementar:
 
-Desenho urbano: CABE Urban Design Summer School, promovida pela Commission for Architecture and the Built Environment/Birmingham City University, Reino Unido, em 2009;
+Desenho urbano: CABE [nome], promovida pela Commission for Architecture and the Built Environment/Birmingham City University, Reino Unido, em 2009;
 
-Mobilidade académica internacional: Programa Erasmus na Katholieke Universiteit Nijmegen, Países Baixos, em 1998, no âmbito da Licenciatura em Planeamento Regional e Urbano.
+Mobilidade académica internacional: Programa Erasmus na [nome], Países Baixos, em 1998, no âmbito da Licenciatura em Planeamento Regional e Urbano.
 
 4 - Formação profissional relevante:
 
@@ -1549,11 +1415,11 @@ De 02/2011 a 04/2014: Técnica Superior do Município de Aveiro, com funções n
 
 De 01/1999 a 02/2011: Técnica Superior do Município de Ílhavo, com funções nas áreas do planeamento territorial, urbanismo, habitação e regeneração urbana;
 
-De 09/1996 a 12/1997: atividade profissional em planeamento e desenho urbano no Atelier de Arquitectura e Desenho Urbano Pompílio Souto, Lda., e na ProLocus - Arquitectura e Desenho Urbano, Lda.
+De 09/1996 a 12/1997: atividade profissional em planeamento e desenho urbano no Atelier de Arquitectura e Desenho Urbano [nome], Lda., e na ProLocus - Arquitectura e Desenho Urbano, Lda.
 
 1 - Dados biográficos:
 
-Nome: Luís Correia Antunes;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1585,7 +1451,7 @@ De 07/2005 a 12/2008: Técnico Superior na Direção Regional de Geografia e Cad
 
 1 - Dados Biográficos:
 
-Nome: António Manuel Oliveira Lopes;
+Nome: [nome];
 
 Data de Nascimento: [data].
 
@@ -1593,7 +1459,7 @@ Data de Nascimento: [data].
 
 Licenciatura em Psicologia (Pré Bolonha) pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra;
 
-Frequência e conclusão da parte curricular do Máster Universitario en Investigación en Ciencias Sociales da Universidade da Extremadura, Badajoz.
+Frequência e conclusão da parte curricular do [nome] en Investigación en Ciencias Sociales da Universidade da Extremadura, Badajoz.
 
 3 - Experiência profissional:
 
@@ -1657,7 +1523,7 @@ Comunicações e participação técnico-científica: Participação como orador
 
 1 - Dados biográficos:
 
-Nome: Teresa Cristina Dias Silva;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1695,7 +1561,7 @@ Empreendedorismo e Gestão Comercial: Formação em Plano de Negócio e Microneg
 
 1 - Dados biográficos:
 
-Nome: Zita Cristina da Costa do Espírito Santo;
+Nome: [nome];
 
 Data de nascimento: [data].
 
@@ -1707,7 +1573,7 @@ Pós-graduação em Gestão de Projetos pela Nova School of Business & Economics
 
 Especialização em Administração Hospitalar pela Escola Nacional de Saúde Pública, Universidade Nova de Lisboa;
 
-Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra; Bacharelato em Enfermagem pela Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra; Bacharelato em Enfermagem pela Escola Superior de Enfermagem Dr. [nome].
 
 3 - Experiência profissional:
 
@@ -1735,7 +1601,7 @@ Tem participado como preletora ou moderadora, em várias sessões, sobre temas r
 
 1 - Dados biográficos:
 
-Nome: Lúcio Teixeira Dias de Meneses de Almeida;
+Nome: [nome];
 
 Data de nascimento: [data].
 

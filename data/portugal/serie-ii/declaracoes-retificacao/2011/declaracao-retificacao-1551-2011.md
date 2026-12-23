@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,31 +95,31 @@ Unidades funcionais do ACES
 
 USF da Chamusca - Largo de Sacadura Cabral, 2140-133 Chamusca.
 
-USF Samora Correia - Praceta do Padre Camilo, 2135-089 Samora Correia.
+USF Samora Correia - Praceta [morada]-089 Samora Correia.
 
-USF Vale do Sorraia - Estrada da Lamarosa, 2100-042 Coruche.
+USF Vale do Sorraia - Estrada [morada] Coruche.
 
-UCSP de Almeirim - Rua do Canto do Jardim, 2080-011 Almeirim.
+UCSP de Almeirim - Rua [morada] Almeirim.
 
-UCSP de Alpiarça - Largo do 1.º de Maio, 2090-034 Alpiarça.
+UCSP de Alpiarça - Largo do 1.º de Maio, [morada] Alpiarça.
 
-UCSP de Benavente - Rua de Joaquim Rodrigues Parracho, 2130-060 Benavente.
+UCSP de Benavente - Rua [morada]-060 Benavente.
 
-UCSP da Chamusca - Largo de Sacadura Cabral, 2140-133 Chamusca.
+UCSP da Chamusca - Largo de Sacadura Cabral, [morada] Chamusca.
 
-UCSP de Coruche - Estrada da Lamarosa, 2100-042 Coruche.
+UCSP de Coruche - Estrada [morada]-042 Coruche.
 
-UCSP de Salvaterra de Magos - Avenida do Dr. Roberto Ferreira Fonseca, 2120-115 Salvaterra de Magos.
+UCSP de Salvaterra de Magos - Avenida [morada]-115 Salvaterra de Magos.
 
-UCC Cham'Al - Largo de Sacadura Cabral, 2140-133 Chamusca.
+UCC Cham'Al - Largo de Sacadura Cabral, [morada] Chamusca.
 
-UCC Ponte para a Saúde - Estrada da Lamarosa, 2100-042 Coruche.
+UCC Ponte para a Saúde - Estrada [morada]-042 Coruche.
 
-UCC Almeirim - Rua do Canto do Jardim, 2080-011 Almeirim.
+UCC Almeirim - Rua [morada] Almeirim.
 
-USP - Avenida do Dr. Roberto Ferreira Fonseca, 2120-115 Salvaterra de Magos.
+USP - Avenida [morada] Salvaterra de Magos.
 
-URAP - Rua do Canto do Jardim, 2080-011 Almeirim.»
+URAP - Rua [morada] Almeirim.»
 
 30 de Setembro de 2011. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1034/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 20 de Abril de 2004:
 
-Sónia Isabel Costa Magalhães - nomeada definitivamente, precedendo concurso interno de acesso condicionado, técnica superior de 1.ª classe da carreira técnica superior de serviço social, escalão 1, índice 460. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, precedendo concurso interno de acesso condicionado, técnica superior de 1.ª classe da carreira técnica superior de serviço social, escalão 1, índice 460. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Maio de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

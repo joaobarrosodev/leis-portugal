@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 1735/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército graduar no posto de tenente desde 26 de Setembro de 2001, nos termos do [Decreto-Lei n.º 93/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1994-253861), de 26 de Fevereiro, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes graduado em seguida mencionado:
 
-ALF GRAD SP capelão RC 12166190, Luís Alberto Ferreira Seixeira.
+ALF GRAD SP capelão RC [número], [nome].
 
-9 de Outubro de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF.
+9 de Outubro de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

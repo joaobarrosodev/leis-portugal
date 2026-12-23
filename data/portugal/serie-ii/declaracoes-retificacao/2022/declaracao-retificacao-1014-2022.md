@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 21609/2022](https://diariod
 
 Onde se lê:
 
-«Doutora Joana da Silva Fernandes Palha, professora catedrática da Escola de Medicina da Universidade do Minho.»
+«Doutora [nome], professora catedrática da Escola de Medicina da Universidade do Minho.»
 
 deve ler-se:
 
-«Doutora Cecília Maria Pereira Rodrigues, professora catedrática da Faculdade de Farmácia da Universidade de Lisboa.»
+«Doutora [nome], professora catedrática da Faculdade de Farmácia da Universidade de Lisboa.»
 
 24 de novembro de 2022. - A Chefe da Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação das coberturas da esquadra de Polícia de Vila Nova de Famalicão, no imóvel sito na rua António Sérgio, na freguesia de Calendário, em Vila Nova de Famalicão, até ao montante máximo de (euro) 149.056,60, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação das coberturas da esquadra de Polícia de Vila Nova de Famalicão, no imóvel sito na rua [nome], na freguesia de Calendário, em Vila Nova de Famalicão, até ao montante máximo de (euro) 149.056,60, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

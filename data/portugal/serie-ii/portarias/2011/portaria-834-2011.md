@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do disposto na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de acordo com o estipulado no n.º 1 do artigo 167.º e no n.º 1 do artigo 213.º do mesmo estatuto, ingressar na categoria de oficial na classe do Serviço Técnico os seguintes militares:
 
-6302591 1SAR C Fernando Jorge Coelho Barroso.
+[número] 1SAR C [nome].
 
-104097 1SAR US Bruno Ricardo Marques Guerreiro.
+[número] 1SAR US [nome].
 
-9331696 1SAR ETS Nuno Miguel dos Santos Caeiro.
+[número] 1SAR ETS [nome].
 
-405187 1SAR C João Paulo Lopes Diz.
+[número] 1SAR C [nome].
 
-6300793 1SAR C Bruno Octávio Horta Lourenço.
+[número] 1SAR C [nome].
 
-427889 1SAR R João Francisco Moreira Turbulento.
+[número] 1SAR R [nome].
 
-9306596 CAB L Adelina Narcisa Fernandes Carvalho.
+[número] CAB L [nome].
 
 no posto de subtenente, a contar de 01 de Outubro de 2011, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e com o n.º 2, ambos do artigo 68.º do EMFAR, ficando colocados na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101706 subtenente da classe do Serviço Técnico Sónia Alexandra Pereira Godinho.
+Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] subtenente da classe do Serviço Técnico [nome].
 
 17-11-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

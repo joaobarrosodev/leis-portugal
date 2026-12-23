@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -281,7 +283,7 @@ Nos termos da legislação em vigor, a Estrutura, possui livro de reclamações,
 
 1 - Os dados pessoais solicitados no âmbito do presente Regulamento serão objeto de tratamento conforme o estipulado no artigo 9.º do [Decreto Regulamentar n.º 2/2018](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2018-114561723), 24 de janeiro, e no n.º 1 do artigo 9.º da Portaria n.º 197/2018, de 6 de julho, nos termos da alínea c) do n.º 1 do artigo 6.º do Regulamento (EU) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares e à circulação desses dados, para cumprimento da obrigação regulamentar de atender as vítimas de violência doméstica e todas as outras pessoas que procurem apoio no âmbito da violência doméstica.
 
-2 - Os titulares dos dados poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso - Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - Os titulares dos dados poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso - Urbanização [morada] Odivelas.
 
 3 - A finalidade do acesso do Município de Odivelas aos dados pessoais das vítimas de violência doméstica e/ou todas as outras pessoas que procurem apoio no âmbito da violência doméstica é o atendimento, não podendo ser tratados posteriormente de forma incompatível com as finalidades para os quais foram recolhidos.
 

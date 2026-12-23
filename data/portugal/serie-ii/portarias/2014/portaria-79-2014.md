@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3174320:por
 title: Portaria n.º 79/2014
 short_title: null
-summary: Passagem à situação de reforma do COR TMAEQ RES-QPfe 013952-B, Carlos Dias Rocha
+summary: Passagem à situação de reforma do COR TMAEQ RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Quadro de Oficiais TMAEQ
 
-CORTMAEQ RES-QPfe013952-B, Carlos Dias Rocha - MOB.
+CORTMAEQ RES-QPfe013952-B, [nome] - MOB.
 
 2 - Conta esta situação desde 31 de dezembro de 2013.
 
 3 - Transita para o ARQC desde a mesma data.
 
-31 de dezembro de 2013. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+31 de dezembro de 2013. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207554599

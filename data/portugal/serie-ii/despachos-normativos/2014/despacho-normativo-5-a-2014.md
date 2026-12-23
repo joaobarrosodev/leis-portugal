@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,7 +250,7 @@ b) O Regulamento das Provas e dos Exames do Ensino Básico e do Ensino Secundár
 
 3 - É revogado o [Despacho Normativo n.º 5/2013](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2013-1828803), de 8 de abril.
 
-9 de abril de 2014. - Pelo Ministro da Educação e Ciência, o Secretário de Estado do Ensino Básico e Secundário, João Henrique de Carvalho Dias Grancho.
+9 de abril de 2014. - Pelo Ministro da Educação e Ciência, o Secretário de Estado do Ensino Básico e Secundário, [nome].
 
 ## ANEXO I — REGULAMENTO DO JÚRI NACIONAL DE EXAMES
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 551/2002 - AP
 
-Deliberação n.º 551/2002 - AP. - Por deliberação do conselho de administração do Hospital José Joaquim Fernandes - Beja de 23 de Janeiro de 2002, foi aceite o pedido de demissão do cargo que vinham ocupando em comissão de serviço como adjuntos do director clínico deste Hospital dos seguintes assistentes graduados a partir de 23 de Janeiro de 2002:
+Deliberação n.º 551/2002 - AP. - Por deliberação do conselho de administração do Hospital José [nome] - Beja de 23 de Janeiro de 2002, foi aceite o pedido de demissão do cargo que vinham ocupando em comissão de serviço como adjuntos do director clínico deste Hospital dos seguintes assistentes graduados a partir de 23 de Janeiro de 2002:
 
-José Bernardino Martins Cordeiro Vaz - assistente graduado de medicina interna.
+[nome] - assistente graduado de medicina interna.
 
-Maria Conceição Martins Vilão - assistente graduada de cirurgia geral.
+[nome] - assistente graduada de cirurgia geral.
 
 29 de Janeiro de 2002. - O Director, Joaquim Apolino Salveano de Almeida.

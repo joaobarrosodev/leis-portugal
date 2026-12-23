@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,46 +95,46 @@ validation:
 
 Portaria n.º 1477/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes, desde 3 de Agosto de 2001, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP C PE RC (14839597) António Cândido da Silva Gomes.
+ASP C PE RC ([número]) [nome].
 
-ASP S Tecn. man. mat. auto RC (03820398) Carlos Manuel Barros Machado.
+ASP S Tecn. man. mat. auto RC ([número]) [nome].
 
-ASP I Armas pes. mort. RC (16135196) Cristiano Navalho dos Santos.
+ASP I Armas pes. mort. RC ([número]) [nome].
 
-ASP A Camp. info. obs. ligac. RC (05133497) Gonçalo Nuno Santana Basílio.
+ASP A Camp. info. obs. ligac. RC ([número]) [nome].
 
-ASP I Atirador RC (18105198) Herculano Manuel Guedes Rodrigues.
+ASP I Atirador RC ([número]) [nome].
 
-ASP I Armas pes. mort. RC (18775894) Manuel Roberto da Silva Calaça.
+ASP I Armas pes. mort. RC ([número]) [nome].
 
-ASP I Atirador RC (02027894) Miguel do Espírito Santo Dias.
+ASP I Atirador RC ([número]) [nome].
 
-ASP I Atirador RC (18671496) Nuno Manuel Carreira Fernandes.
+ASP I Atirador RC ([número]) [nome].
 
-ASP EF Ed. física RC (19503594) Nuno Manuel de Sousa Dias Pinto Gabriel.
+ASP EF Ed. física RC ([número]) [nome].
 
-ASP I Transm. infantaria RC (14668499) Nuno Miguel Braz Rolo.
+ASP I Transm. infantaria RC ([número]) [nome].
 
-ASP I Armas pes. mort. RC (20642293) Paulo Jorge Lisboa Ribeiro.
+ASP I Armas pes. mort. RC ([número]) [nome].
 
-ASP I Atirador RC (13865696) Pedro Filipe Santos Pereira.
+ASP I Atirador RC ([número]) [nome].
 
-ASP I Sap. infantaria RC (12808399) Pedro Henrique Cavaleiro Rocha.
+ASP I Sap. infantaria RC ([número]) [nome].
 
-ASP A Camp. dir. tiro RC (13751295) Pedro Jorge da Costa Martins.
+ASP A Camp. dir. tiro RC ([número]) [nome].
 
-ASP C PE RC (07631596) Pedro Nuno Silva Cardoso.
+ASP C PE RC ([número]) [nome].
 
-ASP I Atirador RC (06096497) Sérgio Miguel Portela Duarte.
+ASP I Atirador RC ([número]) [nome].
 
-ASP I Atirador RC (01641798) Simão Luís Figueiredo Coelho.
+ASP I Atirador RC ([número]) [nome].
 
-ASP C PE RC (25770393) Teresa Maria da Cruz Alves.
+ASP C PE RC ([número]) [nome].
 
-ASP C PE RC (08303897) Tiago Miguel Ornelas Oliveira.
+ASP C PE RC ([número]) [nome].
 
-ASP I Transm. infantaria RC (17748696) Vânio José da Mota Pires.
+ASP I Transm. infantaria RC ([número]) [nome].
 
-ASP A Camp. dir. tiro RC (08147399) Vítor Hugo Branco Reis.
+ASP A Camp. dir. tiro RC ([número]) [nome].
 
-7 de Agosto de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, coronel de infantaria CMD.
+7 de Agosto de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], coronel de infantaria CMD.

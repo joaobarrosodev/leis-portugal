@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ f) Acompanhamento e gestão relativamente aos assuntos relacionados com produç�
 
 g) Acrescem as competências delegadas em todos os membros do Conselho de Administração, previstas no ponto 7 que, quando referentes aos recursos humanos, excluem os profissionais que se encontrem no âmbito da competência de outro membro do Conselho de Administração.
 
-2 - No Vogal Executivo com funções de Diretor Clínico para a área dos cuidados de saúde hospitalares, Luís Manuel Viegas de Campos Pinheiro, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+2 - No Vogal Executivo com funções de Diretor Clínico para a área dos cuidados de saúde hospitalares, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Áreas Clínicas, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração;
 
@@ -194,7 +196,7 @@ g) Autorizar a disponibilização de dados clínicos relativos à assistência p
 
 h) Acrescem as competências delegadas em todos os membros do Conselho de Administração, previstas no ponto 7, que, quando referentes aos recursos humanos, se restringem aos profissionais das carreiras acima identificadas na alínea a), independentemente do seu vínculo à instituição, desde que tais competências não estejam expressamente delegadas noutro membro do Conselho de Administração.
 
-3 - No Vogal Executivo com funções de Diretor Clínico para os Cuidados de Saúde Primários, Miguel Marques Ferreira, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+3 - No Vogal Executivo com funções de Diretor Clínico para os Cuidados de Saúde Primários, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Unidades integradas na área dos cuidados de saúde primários e saúde pública, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração;
 
@@ -220,7 +222,7 @@ d) Autorizar a disponibilização de dados clínicos relativos à assistência p
 
 e) Acrescem as competências delegadas em todos os membros do Conselho de Administração, previstas no ponto 7, que, quando referentes aos recursos humanos, se restringem aos profissionais integrados nas estruturas referidas no ponto 3 independentemente do seu vínculo à instituição, desde que tais competências não estejam expressamente delegadas noutro membro do Conselho de Administração.
 
-4 - No Vogal Executivo, Eduardo de Brito Alçada Castela, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+4 - No Vogal Executivo, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão de Recursos Humanos;
 
@@ -270,7 +272,7 @@ k) Autorizar a atribuição de ajudas técnicas;
 
 l) Acrescem as competências delegadas em todos os membros do Conselho de Administração, previstas no ponto 7 que, quando referentes aos recursos humanos, excluem os profissionais que se encontrem no âmbito da competência de outro membro do Conselho de Administração.
 
-5 - Na Vogal Executiva, Teresa Cristina Vaz Fernandes, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+5 - Na Vogal Executiva, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Farmácia;
 

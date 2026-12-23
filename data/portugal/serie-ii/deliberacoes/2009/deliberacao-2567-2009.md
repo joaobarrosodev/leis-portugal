@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1517131:por
 title: Deliberação n.º 2567/2009
 short_title: null
-summary: Licença sem remuneração da enfermeira graduada Cláudia Sofia Nogueira de Carvalho
+summary: Licença sem remuneração da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2567/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 24/06/2009, foi autorizada a licença sem remuneração, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11/09, da Enfermeira Graduada, Cláudia Sofia Nogueira de Carvalho, do mapa de pessoal do Centro Hospitalar do barlavento Algarvio, E. P. E. (Ex-Hospital do Barlavento Algarvio), com efeitos a 5 de Agosto de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento [nome], E. P. E., de 24/06/2009, foi autorizada a licença sem remuneração, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11/09, da Enfermeira Graduada, [nome], do mapa de pessoal do Centro Hospitalar do barlavento [nome], E. P. E. (Ex-Hospital do [nome]), com efeitos a 5 de Agosto de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Setembro de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

@@ -4,7 +4,7 @@ id: pt:dre:74477712:por
 title: Regulamento n.º 482/2016
 short_title: null
 summary: Regulamento que estabelece as normas para os regimes de reingresso e de mudança de par instituição/curso do Instituto
-  Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale do Sousa
+  Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

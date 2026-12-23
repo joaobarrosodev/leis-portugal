@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 631/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Amarante:
 
-Ana Isabel Teixeira Zé Senhor - com íncio em 10 de Novembro de 2003.
+[nome] - com íncio em 10 de Novembro de 2003.
 
-Marta Cristina Silva Pereira - com início em 10 de Novembro de 2003.
+[nome] - com início em 10 de Novembro de 2003.
 
 Centro de Saúde da Maia:
 
-Ana Paula Fernandes Nogueira Pinho - com início em 3 de Novembro de 2003.
+[nome] - com início em 3 de Novembro de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Patrícia Lopes Bastos - com início em 7 de Novembro de 2003.
+[nome] - com início em 7 de Novembro de 2003.
 
-Paula Alexandra Carvalho Monteiro Silva - com início em 7 de Novembro de 2003.
+[nome] - com início em 7 de Novembro de 2003.
 
 2 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

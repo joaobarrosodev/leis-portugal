@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2/2006 - AP. - Por deliberação de 3 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Natércia Catarina Domingues Ferreira, enfermeira - autorizada a celebração do contrato de trabalho a termo certo pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, aditado ao ESNS, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início em 21 de Novembro de 2005, para o Centro de Saúde de Oliveira do Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a celebração do contrato de trabalho a termo certo pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, aditado ao ESNS, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início em 21 de Novembro de 2005, para o Centro de Saúde de Oliveira do Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Dezembro de 2005. - A Coordenadora, Isabel Maria Diniz dos Santos Alves Ventura.

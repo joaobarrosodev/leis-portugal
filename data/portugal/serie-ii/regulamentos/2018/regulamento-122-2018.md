@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ validation:
 
 # Regulamento n.º 122/2018
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
 
 Faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal das Atividades Económicas de Ílhavo.
 
@@ -5838,7 +5840,7 @@ e) Promover a apreensão do material, utensílios, produtos e artigos existentes
 
 f) Proceder à afixação de todas as ordens de serviço emanadas superiormente;
 
-g) Proceder à cobrança diária das contrapartidas financeiras e ao registo semanal dos vendedores produtores, e prestar contas à DAG da Câmara Municipal;
+g) Proceder à cobrança diária das contrapartidas financeiras e ao registo semanal dos vendedores produtores, e prestar contas à [nome];
 
 h) Executar e fazer executar as disposições do presente Regulamento e todas as ordens ou instruções que legitimamente lhe sejam dadas;
 

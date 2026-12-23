@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1304/2000 - AP. - Por deliberação do conselho de administração de 4 de Maio de 2000:
 
-Celebrado contrato de tarefa, nos termos do artigo 17.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, com as alterações decorrentes do [Decreto-Lei n.º 299/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-1995-691785), de 22 de Julho, com a profissional Ermelinda Leonor Monteiro Soares, para exercer funções correspondentes a assistente administrativa, com efeitos a 10 de Julho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+Celebrado contrato de tarefa, nos termos do artigo 17.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, com as alterações decorrentes do [Decreto-Lei n.º 299/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-1995-691785), de 22 de Julho, com a profissional [nome], para exercer funções correspondentes a assistente administrativa, com efeitos a 10 de Julho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - A Administradora-Delegada, Maria Regina Vieira.

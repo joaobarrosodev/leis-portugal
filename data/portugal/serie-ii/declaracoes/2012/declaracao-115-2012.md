@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3603417:por
 title: Declaração n.º 115/2012
 short_title: null
-summary: Reconhece que a Societé de L'École Française de Lisbonne, titular do Lycée Français Charles Lepierre, é um estabelecimento
-  de ensino particular que se enquadra na alínea g) do n.º 6 do artigo do Estatuto dos Benefícios Fiscais e que prossegue
-  atividades regulares consideradas de interesse educacional
+summary: Reconhece que a [nome], titular do [nome], é um estabelecimento de ensino particular que se enquadra na alínea g)
+  do n.º 6 do artigo do Estatuto dos Benefícios Fiscais e que prossegue atividades regulares consideradas de interesse educacional
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Declaração n.º 115/2012
 
-Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de junho, reconhece-se que a Societé de L'École Française de Lisbonne, entidade titular do Lycée Français Charles Lepierre, com o número de identificação coletiva 500417652, é um estabelecimento de ensino particular que se enquadra na alínea g) do n.º 6 daquele artigo do Estatuto dos Benefícios Fiscais e que prossegue atividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no presente ano de 2012, podem beneficiar do regime fiscal previsto no capítulo x do EBF, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de junho, reconhece-se que a [nome], entidade titular do [nome], com o número de identificação coletiva [número], é um estabelecimento de ensino particular que se enquadra na alínea g) do n.º 6 daquele artigo do Estatuto dos Benefícios Fiscais e que prossegue atividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no presente ano de 2012, podem beneficiar do regime fiscal previsto no capítulo x do EBF, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 30 de maio de 2012. - O Ministro da Educação e Ciência, Nuno Paulo de Sousa Arrobas Crato.
 

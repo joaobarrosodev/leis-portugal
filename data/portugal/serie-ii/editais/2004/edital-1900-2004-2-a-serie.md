@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Edital n.º 1900/2004 (2.ª série). - Concurso para professor-coordenador, publicado no Diário da República, 2.ª série, n.º 77, de 31 de Março de 2004, edital n.º 482/2004 (2.ª série), corrigido pela rectificação n.º 840/2004, publicada no Diário da República, 2.ª série, n.º 99, de 27 de Abril de 2004. - marcação de provas públicas. - Nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, torna-se público que as provas públicas para o Departamento de Língua e Literatura Portuguesa e suas Didácticas (áreas científica de Literatura Portuguesa) se realizarão no mês de Novembro:
 
-Dia 25, pelas 14 horas e 30 minutos - discussão do currículo científico e pedagógico da candidatura Isabel Lopes Vila Maior;
+Dia 25, pelas 14 horas e 30 minutos - discussão do currículo científico e pedagógico da candidatura [nome];
 
-Dia 26, pelas 9 horas - apresentação da lição da candidata Isabel Lopes Vila Maior.
+Dia 26, pelas 9 horas - apresentação da lição da candidata [nome].
 
 As provas terão lugar no Salão Nobre da Escola Superior de Educação, sito na Praça da República, em Portalegre.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,9 +135,9 @@ b) Ao Centro de Formalidades das Empresas de Braga, através da criação de um 
 
 2 - Até ao final do mês de Dezembro de 2005 o regime especial de constituição imediata de sociedades, designado "empresa na hora", é alargado às seguintes conservatórias e centros de formalidades de empresas:
 
-a) Às Conservatórias do Registo Comercial de Loulé, Sintra e Viseu, bem como ao Registo Nacional de Pessoas Colectivas (RNPC);
+a) [nome], Sintra e Viseu, bem como ao Registo Nacional de Pessoas Colectivas (RNPC);
 
-b) Aos Centros de Formalidades das Empresas de Viseu, de Loulé, de Lisboa I e de Lisboa II, através da criação de postos de atendimento, respectivamente, das Conservatórias do Registo Comercial de Viseu e de Loulé e do RNPC, para efeitos do disposto no n.º 4 do artigo 25.º do [Decreto-Lei n.º 111/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), de 8 de Julho.
+b) Aos Centros de Formalidades das Empresas de Viseu, de Loulé, de Lisboa I e de Lisboa II, através da criação de postos de atendimento, respectivamente, das Conservatórias do Registo Comercial de Viseu e de [nome], para efeitos do disposto no n.º 4 do artigo 25.º do [Decreto-Lei n.º 111/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), de 8 de Julho.
 
 3 - Até ao final do mês de Janeiro de 2006 o regime especial de constituição imediata de sociedades, designado "empresa na hora", é alargado às seguintes conservatórias e centros de formalidades de empresas:
 

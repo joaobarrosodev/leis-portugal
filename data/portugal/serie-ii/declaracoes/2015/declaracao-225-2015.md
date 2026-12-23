@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 225/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 7 de setembro de 2015, foi aplicada ao Guarda, NM 2020236, Ruben José Gomes Teixeira, a pena de suspensão, pelo período de 15 (quinze) dias, nos termos dos artigos 27.º, n.º 1, alínea c) e 41.º, n.º 2, alínea b), do RDGNR, de que derivam as consequências consignadas nos artigos 30.º, n.os 1 e 2 e 36.º, do RDGNR.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 7 de setembro de 2015, foi aplicada ao Guarda, NM [número], [nome], a pena de suspensão, pelo período de 15 (quinze) dias, nos termos dos artigos 27.º, n.º 1, alínea c) e 41.º, n.º 2, alínea b), do RDGNR, de que derivam as consequências consignadas nos artigos 30.º, n.os 1 e 2 e 36.º, do RDGNR.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto).
 
-14 de outubro de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+14 de outubro de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 209034362

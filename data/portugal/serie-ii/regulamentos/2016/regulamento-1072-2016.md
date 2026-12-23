@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ validation:
 
 # Regulamento n.º 1072/2016
 
-Paulo César Sanches Casinhas da Silva Vistas, licenciado em Gestão, presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Gestão, presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão ordinária n.º 04, realizada em 19 de setembro de 2016, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 18 de maio de 2016, a Alteração da Tabela de Taxas e Outras Receitas e respetivas fórmulas de cálculo, anexas ao Regulamento de Permissões Administrativas, Taxas e Outras Receitas do Município de Oeiras (RPATOR) e que seguidamente se transcreve:
 
@@ -165,9 +167,9 @@ A Comunicação prévia com prazo, consistia, nos termos da anterior redação d
 
 Vem a talho de foice, referir que a mera comunicação prévia (sem prazo), que não tendo sido objeto de qualquer alteração, consiste numa comunicação efetuada no "Balcão do Empreendedor" que permite ao interessado, quando este cumpra todos os critérios legais e regulamentares, e após o pagamento das taxas devidas, a imediata ocupação do espaço público, ou seja não carece de qualquer consentimento ou controlo prévio por parta da autoridade administrativa.
 
-A Autorização administrativa é um pedido dirigido, à autoridade administrativa, pelo interessado detentor de um direito preexistente na sua esfera jurídica mas cujo seu exercício está dependente da autorização prévia por parte da autoridade administrativa. Nesta senda, o mui ilustre professor Dr. Marcello Caetano, define-a como «o ato administrativo que permite a alguém o exercício de um seu direito ou poderes legais» [in Manual de Direito Administrativo, 10.ª edição, tomo I, Coimbra, 1991, páginas 459 e 460]. Acrescentando, ainda, que o destinatário da autorização "...possui, pois, um direito ou certo poder, mas o exercício deles está-lhe vedado antes que intervenha previamente o consentimento da Administração fundado na apreciação de circunstâncias de interesse público que possam tornar conveniente ou inconveniente esse exercício ...".
+A Autorização administrativa é um pedido dirigido, à autoridade administrativa, pelo interessado detentor de um direito preexistente na sua esfera jurídica mas cujo seu exercício está dependente da autorização prévia por parte da autoridade administrativa. Nesta senda, o mui ilustre professor Dr. [nome], define-a como «o ato administrativo que permite a alguém o exercício de um seu direito ou poderes legais» [in Manual de Direito Administrativo, 10.ª edição, tomo I, Coimbra, 1991, páginas 459 e 460]. Acrescentando, ainda, que o destinatário da autorização "...possui, pois, um direito ou certo poder, mas o exercício deles está-lhe vedado antes que intervenha previamente o consentimento da Administração fundado na apreciação de circunstâncias de interesse público que possam tornar conveniente ou inconveniente esse exercício ...".
 
-Do exposto no paragrafo anterior resulta que, a autorização administrativa é distinta da licença administrativa, na medida em que esta última se caracteriza por, conforme elucidava Marcelo Caetano, na licença, "o particular não é titular de nenhum direito face à Administração e a atividade que ele se propõe desenvolver é até, em princípio, proibida pela lei; mas a própria lei admite que, em certos casos e a título excecional, a Administração Pública possa permitir o exercício dessa atividade".
+Do exposto no paragrafo anterior resulta que, a autorização administrativa é distinta da licença administrativa, na medida em que esta última se caracteriza por, conforme elucidava [nome], na licença, "o particular não é titular de nenhum direito face à Administração e a atividade que ele se propõe desenvolver é até, em princípio, proibida pela lei; mas a própria lei admite que, em certos casos e a título excecional, a Administração Pública possa permitir o exercício dessa atividade".
 
 II - Introdução de taxas administrativas de apreciação prévia (inicial)
 

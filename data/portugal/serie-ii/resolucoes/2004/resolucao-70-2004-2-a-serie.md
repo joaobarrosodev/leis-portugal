@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:624786:por
-  label: "Prorrogado por um ano o mandato do encarregado de missão Luís Manuel Carvalho de Pedroso Lima, nos termos do nº\
-    \ 3 da RES.16/2005.15.12.2004.PCM, DR.IS-B [13] de 19.01.2005\0\0"
+  label: "Prorrogado por um ano o mandato do encarregado de missão [nome], nos termos do nº 3 da RES.16/2005.15.12.2004.PCM,\
+    \ DR.IS-B [13] de 19.01.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/16-2005-624786
   date: '2004-12-15'
 - type: cites
@@ -108,9 +110,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, ao abrigo do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e sob proposta do Ministro da Saúde, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado José António Mendes Ribeiro do cargo de encarregado de missão da unidade de missão "Hospitais, S. A.".
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de encarregado de missão da unidade de missão "Hospitais, S. A.".
 
-2 - Nomear o licenciado Luís Manuel Carvalho Pedroso de Lima para o cargo de encarregado de missão da unidade de missão "Hospitais, S. A.".
+2 - Nomear o licenciado [nome] para o cargo de encarregado de missão da unidade de missão "Hospitais, S. A.".
 
 3 - A presente resolução produz efeitos a partir de 1 de Julho de 2004.
 

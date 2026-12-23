@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2653321:por
 title: Deliberação n.º 1538/2013
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Sandra Isabel Cunha de Oliveira Cruz para o cargo de diretora do
-  Departamento de Gestão de Recursos Humanos e Formação
+summary: Nomeação em regime de substituição da licenciada [nome] para o cargo de diretora do Departamento de Gestão de Recursos
+  Humanos e Formação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,54 +101,14 @@ Por Deliberação do Conselho Diretivo de 11 de julho de 2013:
 
 Nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, do artigo 8.º do [Decreto-Lei n.º 39/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2012-543006), de 16 de fevereiro, e dos artigos 2.º, 4.º e 5.º da Portaria n.º 165/2012, de 22 de maio, e considerando o preenchimento dos requisitos legais e a detenção do perfil, experiência e aptidão técnica necessários para o exercício das funções inerentes ao referido cargo, conforme síntese curricular anexa, determina-se o seguinte:
 
-1 - É nomeada em regime de substituição e em comissão de serviço, para exercer o cargo de Diretora do Departamento de Gestão de Recursos Humanos e Formação a Lic. Sandra Isabel Cunha de Oliveira Cruz.
+1 - É nomeada em regime de substituição e em comissão de serviço, para exercer o cargo de Diretora do Departamento de Gestão de Recursos Humanos e Formação a Lic. [nome].
 
 2 - A presente Deliberação produz efeitos a partir de 15 de julho de 2013.
 
 19 de julho de 2013. - O Presidente do Conselho Diretivo, Hélder Fernando Branco Trindade.
 
-Síntese Curricular de Sandra Isabel Cunha de Oliveira Cruz
+Síntese Curricular de [nome]
 
-Elementos de identificação
-
-Nome: Sandra Isabel Cunha de Oliveira Cruz
-
-Data de Nascimento: [data]
-
-Formação académica
-
-Licenciatura em Direito, pela Universidade Católica Portuguesa (1996).
-
-Experiência profissional
-
-De março/2012 até à presente data: técnica superior no Instituto Português do Sangue e da Transplantação, IP (assessoria ao Conselho Diretivo na área de Recursos Humanos);
-
-De dezembro/2010 a março/2012: técnica superior no Núcleo de Apoio ao Setor de Administração e Desenvolvimento de Recursos Humanos do Instituto Nacional de Saúde Dr. Ricardo Jorge, IP;
-
-Novembro/2010: técnica superior na Divisão de Administração de Recursos Humanos da Secretaria Geral do Ministério da Saúde;
-
-De junho/2010 a outubro 2010: Chefe de Divisão de Planeamento Estratégico da Secretaria-Geral do Ministério da Saúde, em regime de substituição;
-
-De dezembro/2008 a maio/2010: Chefe de Divisão de Recursos Humanos da Secretaria-Geral do Ministério da Saúde;
-
-De maio/2008 a dezembro/2008: técnica superior na Divisão de Recursos Humanos da Secretaria-Geral do Ministério da Saúde;
-
-De abril/2006 a abril/2008: técnica superior na Direção de Serviços de Gestão Estratégica de Recursos Humanos do Centro Hospitalar de Lisboa Ocidental, EPE;
-
-De abril/2003 a abril/2006: técnica superior na Direção de Serviços de Formação e Ensino da Secretaria-Geral do Ministério da Saúde;
-
-De janeiro/2002 a março/2003: técnica superior do Gabinete Jurídico e de Contencioso do Departamento de Modernização e Recursos da Saúde;
-
-De outubro/1999 a janeiro/2002: técnica superior do Gabinete Jurídico do Departamento de Recursos Humanos da Saúde;
-
-De janeiro/1998 a outubro/1999: técnica superior no Gabinete Jurídico do Hospital Ortopédico Dr. José d'Almeida.
-
-Formação profissional relevante
-
-Programa de Formação em Gestão Pública - FORGEP (2010);
-
-Diploma de Especialização Jurídica na Administração Pública - DEJUR (2008)
-
-Formação nas áreas de recursos humanos e contencioso administrativo.
+[…]
 
 207141943

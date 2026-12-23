@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ A Comissão Europeia proferiu a decisão C (2005) 3176, de 9 de Agosto de 2005 (
 
 De acordo com a decisão, as referidas autorizações nacionais de introdução no mercado baseiam-se no resumo das características do medicamento que figura no anexo III da decisão;
 
-A decisão foi proferida na sequência de um procedimento de arbitragem iniciado nos termos do artigo 30.º da Directiva n.º 2001/83/CE, de 6 de Novembro, relativamente ao medicamento Calcium Sandoz, comprimidos efervescentes (e designações associadas), com os seguintes fundamentos:
+A decisão foi proferida na sequência de um procedimento de arbitragem iniciado nos termos do artigo 30.º da Directiva n.º 2001/83/CE, de 6 de Novembro, relativamente ao medicamento [nome], comprimidos efervescentes (e designações associadas), com os seguintes fundamentos:
 
-a) As divergentes decisões nacionais tomadas pelos Estados membros relativamente à autorização de introdução no mercado do medicamento Calcium Sandoz, comprimidos efervescentes (e designações associadas), deram origem a divergências nos resumos das características do medicamento aprovados;
+a) As divergentes decisões nacionais tomadas pelos Estados membros relativamente à autorização de introdução no mercado do medicamento [nome], comprimidos efervescentes (e designações associadas), deram origem a divergências nos resumos das características do medicamento aprovados;
 
 b) Existência de ligeiras diferenças entre as formulações actualmente autorizadas;
 
 O parecer cientifico que consta do anexo II da decisão concluiu que:
 
-a) Os ingredientes activos dos medicamentos Calcium Sandoz, 500 mg e 1000 mg, comprimidos efervescentes (gluconolactato de cálcio e carbonato de cálcio), demonstraram eficácia e um nível aceitável de segurança durante décadas de utilização humana de uma grande quantidade e variedade de produtos, em numerosos países;
+a) Os ingredientes activos dos medicamentos [nome], 500 mg e 1000 mg, comprimidos efervescentes (gluconolactato de cálcio e carbonato de cálcio), demonstraram eficácia e um nível aceitável de segurança durante décadas de utilização humana de uma grande quantidade e variedade de produtos, em numerosos países;
 
-b) A relação benefício/risco de Calcium Sandoz, 500 mg e 1000 mg, comprimidos efervescentes, é favorável para as indicações acordadas e harmonizadas;
+b) A relação benefício/risco de [nome], 500 mg e 1000 mg, comprimidos efervescentes, é favorável para as indicações acordadas e harmonizadas;
 
 deliberou o seguinte:
 

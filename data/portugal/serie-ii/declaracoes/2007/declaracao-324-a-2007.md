@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -267,7 +269,7 @@ xv) Vale de Cavalos;
 
 xvi) Pedra Basta;
 
-xvii) Frangoneiro.
+xvii) [nome].
 
 d) Planta de condicionantes, à escala de 1:10 000.
 
@@ -445,7 +447,7 @@ b) Nível II - Fortios, Alegrete, Urra-Santiago, Monte Carvalho;
 
 c) Nível III - Alagoa, Reguengo, Carreiras, São Julião (Alagoinha, Montinho e Igreja), Monte Paleiros e Caia;
 
-d) Nível IV - Vargem, Vale de Cavalos, Pedra Basta e Frangoneiro;
+d) Nível IV - Vargem, Vale de Cavalos, [nome];
 
 e) Nível V - Aglomerados Rurais.
 
@@ -927,7 +929,7 @@ e) Espaços florestais de protecção.
 
 3 - Nos espaços referidos no número anterior aplicam-se os níveis de protecção definidos no Plano de Ordenamento do Parque Natural da Serra de São Mamede, cujo limite se apresenta na planta de condicionantes, bem como as normas legalmente estabelecidas e que lhe sejam aplicadas.
 
-##### SUBSECÇÃO II — Espaços naturais - Sítio da Rede Natura 2000
+##### SUBSECÇÃO II — Espaços naturais - Sítio [morada]
 
 ###### Artigo 36.º — Identificação e regime
 
@@ -1111,7 +1113,7 @@ a) Áreas urbanas consolidadas - correspondem a áreas urbanas centrais ou outra
 
 b) Áreas de equipamentos - correspondem ao espaço actualmente ocupado por equipamentos de educação, desporto e cultura e respectivas áreas adjacentes que se destinam à implantação de novos equipamentos, expansão dos equipamentos existentes e serviços de apoio, incluindo residências para alunos e professores, admite-se ainda a instalação de empreendimentos turísticos e equipamentos de dinamização turística;
 
-c) Áreas culturais - correspondem a áreas de grande concentração de serviços e equipamentos de natureza cultural, incluindo a área de intervenção do Projecto Robinson, admitindo-se também o uso habitacional e turístico desde que não altere o carácter cultural da área;
+c) Áreas culturais - correspondem a áreas de grande concentração de serviços e equipamentos de natureza cultural, incluindo a área de intervenção do [nome], admitindo-se também o uso habitacional e turístico desde que não altere o carácter cultural da área;
 
 d) Áreas industriais - correspondem ao espaço ocupado pela Zona Industrial de Portalegre e respectiva área de expansão, sujeitas aos respectivos planos de pormenor eficazes.
 
@@ -1525,7 +1527,7 @@ e) Plano de Pormenor de Alegrete;
 
 f) Plano de Pormenor da Zona Nascente da Vila Nova em Portalegre (1.ª fase e 2.ª fase);
 
-g) Plano de Pormenor da Zona Norte dos Assentos - Ribeiro do Baco em Portalegre.
+g) Plano de Pormenor da Zona Norte dos Assentos - [nome] em Portalegre.
 
 ## ANEXO I — Património arqueológico
 

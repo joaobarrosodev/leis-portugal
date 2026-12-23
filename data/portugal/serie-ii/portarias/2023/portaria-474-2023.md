@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221064649:por
 title: Portaria n.º 474/2023
 short_title: null
-summary: Nomeação do 21488, Capitão-de-Mar-e-Guerra Mário Vasco Lopes de Figueiredo para os cargos de chefe do Departamento
-  Marítimo do Sul e de Capitão do Porto de Faro
+summary: Nomeação do [número], Capitão-de-Mar-e-Guerra [nome] para os cargos de chefe do Departamento Marítimo do Sul e de
+  Capitão do Porto de Faro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto nos n.os 3 e 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 21488 Capitão-de-mar-e-guerra Mário Vasco Lopes de Figueiredo para os cargos de Chefe do Departamento Marítimo do Sul e de Capitão do Porto de Faro, com efeitos a 2 de agosto de 2023, em substituição do 26586 Capitão-de-mar-e-guerra Rui Gabriel Martins Santos Pereira, que fica exonerado dos referidos cargos naquela data.
+Ao abrigo do disposto nos n.os 3 e 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-de-mar-e-guerra [nome] para os cargos de Chefe do Departamento Marítimo do Sul e de Capitão do Porto de Faro, com efeitos a 2 de agosto de 2023, em substituição do [número] Capitão-de-mar-e-guerra [nome], que fica exonerado dos referidos cargos naquela data.
 
 31-07-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

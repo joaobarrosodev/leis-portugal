@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Tendo presente que, conforme o disposto n.º 1 do artigo 4.º do [Decreto-Lei n.
 
 Assim, nos termos da alínea g) do n.º 1 do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Desafectar do domínio público militar o PM 65/Lisboa, designado "Colégio de Campolide", situado na Rua do Marquês de Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, com a área de 71 560 m2, inscrito na matriz predial urbana da referida freguesia sob o artigo 3134, descrito na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º G19990401017-AP.17, confrontando a norte com Francisco Cacho, Quinta de Ernesto de Andrade e irmão, a sul com o Estabelecimento Prisional de Lisboa e José Sabido, a nascente com propriedade do Estado e a poente com Carlos Maria Teixeira de Sampaio, Augusto dos Santos Lima e José Lima e irmão.
+1 - Desafectar do domínio público militar o PM 65/Lisboa, designado "Colégio de Campolide", situado na Rua do Marquês de Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, com a área de 71 560 m2, inscrito na matriz predial urbana da referida freguesia sob o artigo [número], descrito na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º G19990401017-AP.17, confrontando a norte com [nome], Quinta de Ernesto de Andrade e irmão, a sul com o Estabelecimento Prisional de Lisboa e [nome], a nascente com propriedade do Estado e a poente com [nome], [nome] e irmão.
 
 2 - Determinar que a desafectação do PM 65/Lisboa - Colégio de Campolide tenha em vista a reafectação de uma parcela ao Ministério da Educação e a alienação, por cessão, de outra parcela do mesmo imóvel ao Instituto de Gestão Financeira e Patrimonial do Ministério da Justiça, mantendo-se as mesmas afectas ao Ministério da Defesa Nacional enquanto não forem reafectadas ou alienadas.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:224683683:por
 title: Regulamento n.º 1254/2023
 short_title: null
-summary: Aprova o Regulamento para a Atribuição de Bolsas UBI Mentor, no âmbito do Projeto UBImpulso, Green and Sustainable
-  Growth in a Digital World
+summary: Aprova o Regulamento para a Atribuição de Bolsas [nome], no âmbito do Projeto UBImpulso, Green and Sustainable Growth
+  in a Digital World
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ d) Desenvolver as competências transversais (soft skills) dos estudantes;
 
 e) Desenvolver as competências específicas dos estudantes envolvidos.
 
-3 - Às bolsas instituídas nos termos do n.º 1 é atribuída a denominação de "UBI Mentor".
+3 - Às bolsas instituídas nos termos do n.º 1 é atribuída a denominação de "UBI [nome]".
 
 ###### Artigo 3.º — Requisitos
 
@@ -185,19 +187,19 @@ c) Entrevista pessoal baseada nos seguintes critérios; motivação e disponibil
 
 ###### Artigo 7.º — Número de bolsas
 
-1 - O número de bolsas "UBI Mentor" será proposto conjuntamente pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade e pela Pró-Reitoria de Acompanhamento de Projetos Estratégicos e Institucionais.
+1 - O número de bolsas "UBI [nome]" será proposto conjuntamente pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade e pela Pró-Reitoria de Acompanhamento de Projetos Estratégicos e Institucionais.
 
 2 - O número e condições da bolsa a atribuir será definido e divulgado mediante Despacho Reitoral.
 
 3 - No despacho Reitoral constará o prazo para apresentação de candidaturas.
 
-4 - O valor da bolsa "UBI Mentor" será proposto pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade em articulação com a Pró-Reitoria de Acompanhamento de Projetos Estratégicos e Institucionais, levando em consideração as necessidades identificadas pelos departamentos e os recursos disponíveis.
+4 - O valor da bolsa "UBI [nome]" será proposto pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade em articulação com a Pró-Reitoria de Acompanhamento de Projetos Estratégicos e Institucionais, levando em consideração as necessidades identificadas pelos departamentos e os recursos disponíveis.
 
-5 - O valor da bolsa "UBI Mentor", será publicado por meio de despacho reitoral, após a homologação da proposta apresentada pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade.
+5 - O valor da bolsa "UBI [nome]", será publicado por meio de despacho reitoral, após a homologação da proposta apresentada pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade.
 
 ###### Artigo 8.º — Responsabilidades
 
-Os mentores beneficiários da bolsa "UBI Mentor" assumem as seguintes responsabilidades:
+Os mentores beneficiários da bolsa "UBI [nome]" assumem as seguintes responsabilidades:
 
 a) Orientar e acompanhar o estudante na sua evolução académica e profissional;
 
@@ -217,7 +219,7 @@ A bolsa de mentoria será paga mensalmente ao mentor mediante a apresentação d
 
 ###### Artigo 10.º — Procedimentos de atribuição de bolsas
 
-1 - No procedimento de atribuição de bolsas "UBI Mentor" definido pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade, através de edital próprio, enquadrado nas presentes normas a observar e a homologar pelo Reitor da UBI, deve constar o seguinte:
+1 - No procedimento de atribuição de bolsas "UBI [nome]" definido pela Vice-Reitoria para o Ensino, Assuntos Académicos e Empregabilidade, através de edital próprio, enquadrado nas presentes normas a observar e a homologar pelo Reitor da UBI, deve constar o seguinte:
 
 a) Critérios objetivos para a atribuição das bolsas de mentoria;
 

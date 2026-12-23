@@ -31,7 +31,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ b) Julgar procedente o presente recurso, determinando-se a remessa dos autos ao 
 
 3.1 - Sem custas (artigos 84.º, n.º 2, da LTC e 4.º, n.º 3, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro).
 
-Lisboa, 26 de abril de 2022. - José Teles Pereira - Maria Benedita Urbano - Pedro Machete - José João Abrantes - João Pedro Caupers.
+Lisboa, 26 de abril de 2022. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

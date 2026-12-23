@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2041/2000 - AP. - Por deliberação do conselho de administração de 9 de Outubro de 2000:
 
-Dr.ª Fátima Conceição Pedro, assistente de anestesiologia do quadro de pessoal deste Hospital a praticar o horário de quarenta e duas horas semanais, em regime de exclusiviadae - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais a partir de 7 de Março de 20001.
+Dr.ª [nome], assistente de anestesiologia do quadro de pessoal deste Hospital a praticar o horário de quarenta e duas horas semanais, em regime de exclusiviadae - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais a partir de 7 de Março de 20001.
 
 7 de Novembro de 2000. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

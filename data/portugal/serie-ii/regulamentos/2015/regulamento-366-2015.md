@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Regulamento das Provas de Ingresso nos Cursos de Licenciatura em Educação Bás
 
 Nota Prévia
 
-Nos termos do Art.º 8 do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho, o Conselho Técnico-Científico da Escola Superior de Educação João de Deus, reunido no dia 19 de setembro de 2014, aprovou o presente Regulamento das provas de ingresso nos Cursos de Licenciatura em Educação Básica e em Gerontologia Social por alunos que realizaram o Curso de Especialização Tecnológica (CET).
+Nos termos do Art.º 8 do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho, o Conselho Técnico-Científico da Escola Superior de Educação [nome], reunido no dia 19 de setembro de 2014, aprovou o presente Regulamento das provas de ingresso nos Cursos de Licenciatura em Educação Básica e em Gerontologia Social por alunos que realizaram o Curso de Especialização Tecnológica (CET).
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente regulamento aplica-se a todos os candidatos à frequência nos Cursos de Licenciatura em Educação Básica e em Gerontologia Social na Escola Superior de Educação João de Deus, que sejam titulares de um Diploma de Especialização Tecnológica.
+O presente regulamento aplica-se a todos os candidatos à frequência nos Cursos de Licenciatura em Educação Básica e em Gerontologia Social na Escola Superior de Educação [nome], que sejam titulares de um Diploma de Especialização Tecnológica.
 
 ###### Artigo 2.º — Objetivos
 
@@ -106,13 +108,13 @@ O presente regulamento tem como objetivo estabelecer o objeto e estrutura das pr
 
 ###### Artigo 3.º — Âmbito
 
-O presente regulamento aplica-se às Provas de Ingresso realizadas pelos candidatos a frequentar as Licenciaturas em Educação Básica e em Gerontologia Social da Escola Superior de Educação João de Deus.
+O presente regulamento aplica-se às Provas de Ingresso realizadas pelos candidatos a frequentar as Licenciaturas em Educação Básica e em Gerontologia Social da Escola Superior de Educação [nome].
 
 ### CAPÍTULO II — Objeto, organização, realização, estrutura e referenciais das provas
 
 ###### Artigo 4.º — Objeto das provas
 
-As provas visam avaliar a capacidade para a frequência das Licenciaturas em Educação Básica e em Gerontologia Social na Escola Superior de Educação João de Deus.
+As provas visam avaliar a capacidade para a frequência das Licenciaturas em Educação Básica e em Gerontologia Social na Escola Superior de Educação [nome].
 
 ###### Artigo 5.º — Organização
 
@@ -160,7 +162,7 @@ Entrevista: tem por objetivo avaliar as competências e o perfil do candidato pa
 
 ###### Artigo 11.º — Júri
 
-A organização e realização da Prova de Ingresso é da competência de júri nomeado pelo Conselho Técnico-Científico da Escola Superior de Educação João de Deus, composto por três elementos - um presidente e dois vogais, que integrem o respetivo Conselho ou outros docentes da escola na área de especialidade da respetiva prova.
+A organização e realização da Prova de Ingresso é da competência de júri nomeado pelo Conselho Técnico-Científico da Escola Superior de Educação [nome], composto por três elementos - um presidente e dois vogais, que integrem o respetivo Conselho ou outros docentes da escola na área de especialidade da respetiva prova.
 
 ###### Artigo 12.º — Classificação
 
@@ -168,7 +170,7 @@ A organização e realização da Prova de Ingresso é da competência de júri 
 
 ###### Artigo 13.º — Efeitos e validade
 
-1. A aprovação nas provas para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso nos cursos de Licenciatura em Educação Básica e em Gerontologia Social, ministrados na Escola Superior de Educação João de Deus.
+1. A aprovação nas provas para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso nos cursos de Licenciatura em Educação Básica e em Gerontologia Social, ministrados na Escola Superior de Educação [nome].
 
 2. À prova efetuada não será concedida qualquer equivalência a habilitações escolares.
 
@@ -186,7 +188,7 @@ Podem-se inscrever para a realização das provas os candidatos que sejam titula
 
 ###### Artigo 16.º — Inscrição
 
-A inscrição para a realização das provas será apresentada em impresso próprio nos serviços administrativos da Escola Superior de Educação João de Deus mediante o pagamento de uma taxa.
+A inscrição para a realização das provas será apresentada em impresso próprio nos serviços administrativos da Escola Superior de Educação [nome] mediante o pagamento de uma taxa.
 
 ###### Artigo 17.º — Documentos
 

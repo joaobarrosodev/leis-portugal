@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,16 +170,16 @@ Presidente - Luís Miguel Salvador Machado Gomes, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Maria de Fátima Pereira Baptista Dias, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Rosa Maria Carvalhal da Silva, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 Vogais suplentes:
 
-Maria Lisete Borges de Meneses Parreira de Bruges, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
-Maria Filomena Vieira Brito de Azevedo Vieira Gomes, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 6 de Dezembro de 2005. - O Presidente do Conselho Directivo, Luís Miguel Salvador Machado Gomes.

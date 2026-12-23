@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1529/2001 (2.ª série)
 
-Portaria n.º 1529/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o tenente-coronel de engenharia (16645383) Luís Fernando Montes Palma Ferro do cargo S02 G4 - chefe de secção de Estado-Maior da Repartição de Logística na 3.ª Divisão Italiana, em Milão, República de Itália, cargo para o qual foi nomeado pela portaria n.º 622/98 (2.ª série), de 19 de Junho, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 150, de 2 de Julho de 1998, por não ter havido lugar à sua substituição.
+Portaria n.º 1529/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o tenente-coronel de engenharia ([número]) [nome] do cargo S02 G4 - chefe de secção de Estado-Maior da Repartição de Logística na 3.ª Divisão Italiana, em Milão, República de Itália, cargo para o qual foi nomeado pela portaria n.º 622/98 (2.ª série), de 19 de Junho, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 150, de 2 de Julho de 1998, por não ter havido lugar à sua substituição.
 
 A presente portaria produz efeitos desde 7 de Julho de 2001. (Isenta de visto do Tribunal de Contas.)
 

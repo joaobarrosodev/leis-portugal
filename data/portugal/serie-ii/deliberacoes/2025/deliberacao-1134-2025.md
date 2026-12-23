@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ Homologação da lista unitária de ordenação final relativa ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 26 de agosto de 2025, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 2 (dois) postos de trabalho na categoria de enfermeiro especialista da carreira de enfermagem e especial de enfermagem em enfermagem de saúde infantil e pediatrica, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 14969/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14969-2025-921436662), publicado na 2.ª série do Diário da República, n.º 114, de 16 de junho.
 
-1 - Rossana Cristina Canaria dos Santos - 16,7 valores
+1 - [nome] - 16,7 valores
 
-2 - Alexandra Maria Pinho Pereira Soares - 16,4 valores
+2 - [nome] - 16,4 valores
 
-3 - Tânia Mendonça Ferreira dos Santos - 15,6 valores
+3 - [nome] - 15,6 valores
 
-4 - Cristina Augusta Raimundo de Matos - 15 valores
+4 - [nome] - 15 valores
 
-5 - Maria de Fátima Serafim Soares - 13,4 valores
+5 - [nome] - 13,4 valores
 
-6 - Marisa Sofia Potes Trindade Abrantes - 13,2 valores
+6 - [nome] - 13,2 valores
 
-7 - Márcia Filipa Bodião Oliveira - 12,6 valores
+7 - [nome] - 12,6 valores
 
-8 - Maria Leonor Ramos Silva Sequeira - 11,5 valores
+8 - [nome] - 11,5 valores
 
-9 - Ana Gonçalves Fernandes - 10,3 valores
+9 - [nome] - 10,3 valores
 
-10 - Sara Sofia Condesso Brito - 10,2 valores
+10 - [nome] - 10,2 valores
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ i) No caso de candidatos do concurso para maiores de 23 anos: certificado de hab
 
 ii) No caso dos candidatos titulares de cursos Superiores: diploma ou certificado de conclusão de curso com referência explícita à classificação final de curso e cartão de cidadão ou outro documento de identificação válido;
 
-iii) No caso dos candidatos titulares de um diploma de especialização tecnológica ou de um diploma de técnico superior profissional: diploma ou certificado de conclusão de Curso, Ficha ENES, cartão de cidadão ou outro documento de identificação válido.
+iii) No caso dos candidatos titulares de um diploma de especialização tecnológica ou de um diploma de técnico superior profissional: diploma ou certificado de conclusão de Curso, [nome], cartão de cidadão ou outro documento de identificação válido.
 
 c) Cartão de cidadão ou outro documento de identificação;
 

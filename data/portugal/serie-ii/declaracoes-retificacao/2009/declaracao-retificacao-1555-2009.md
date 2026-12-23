@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1555/2009
 
-Para os devidos efeitos se rectifica que no [Edital n.º 556/2009](https://diariodarepublica.pt/dr/detalhe/edital/556-2009-2513605), publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2009, relativo à abertura de concurso de Professor Associado para o Departamento de Ginecologia e Obstetrícia da Faculdade de Medicina da Universidade do Porto, na página 22175, no que diz respeito à constituição do júri, onde se lê "Prof. Doutor Nuno Aires Mota Mendonça Montenegro - Prof. Catedrático da Faculdade de Medicina da Universidade do Porto" deve ler-se "Prof. Doutor Nuno Aires Mota Mendonça Montenegro - Prof. Associado da Faculdade de Medicina da Universidade do Porto".
+Para os devidos efeitos se rectifica que no [Edital n.º 556/2009](https://diariodarepublica.pt/dr/detalhe/edital/556-2009-2513605), publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2009, relativo à abertura de concurso de Professor Associado para o Departamento de Ginecologia e Obstetrícia da Faculdade de Medicina da Universidade do Porto, na página [número], no que diz respeito à constituição do júri, onde se lê "Prof. [nome] - Prof. Catedrático da Faculdade de Medicina da Universidade do Porto" deve ler-se "Prof. [nome] - Prof. Associado da Faculdade de Medicina da Universidade do Porto".
 
 17 de Junho de 2009. - O Reitor, José Carlos Diogo Marques dos Santos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038409:por
 title: Portaria n.º 209/2008
 short_title: null
-summary: É concedida a medalha da defesa nacional a Hermínia Andrade Carreira Antunes
+summary: É concedida a medalha da defesa nacional a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 209/2008
 
-Louvo a auxiliar administrativa Hermínia Andrade Carreira Antunes pela forma dedicada, responsável e leal como exerceu as funções que lhe foram atribuídas no Gabinete do Ministro da Defesa Nacional desde 17 de Outubro de 1983.
+Louvo a auxiliar administrativa [nome] pela forma dedicada, responsável e leal como exerceu as funções que lhe foram atribuídas no Gabinete do Ministro da Defesa Nacional desde 17 de Outubro de 1983.
 
-O elevado profissionalismo da senhora Hermínia Antunes foi amplamente comprovado e reconhecido pelos meus antecessores, como atestam os inúmeros louvores que constam do seu processo individual, tendo revelado abnegado zelo, vontade de bem servir e permanente disponibilidade no desempenho das suas funções.
+O elevado profissionalismo da senhora [nome] foi amplamente comprovado e reconhecido pelos meus antecessores, como atestam os inúmeros louvores que constam do seu processo individual, tendo revelado abnegado zelo, vontade de bem servir e permanente disponibilidade no desempenho das suas funções.
 
-Hoje, no dia em que passa à situação de aposentação, considero pois de elementar justiça manifestar o meu público reconhecimento pelo esforço e empenho patenteados pela senhora Hermínia Antunes ao longo de mais de vinte e quatro anos de serviço dedicados ao Gabinete do Ministro da Defesa Nacional.
+Hoje, no dia em que passa à situação de aposentação, considero pois de elementar justiça manifestar o meu público reconhecimento pelo esforço e empenho patenteados pela senhora [nome] ao longo de mais de vinte e quatro anos de serviço dedicados ao Gabinete do Ministro da Defesa Nacional.
 
-Atentas as notáveis qualidades pessoais e profissionais reveladas pela auxiliar administrativa Hermínia Andrade Carreira Antunes nas funções que lhe foram cometidas, considero que a sua elevada competência e o extraordinário desempenho por si revelados, contribuíram de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e, consequentemente, do Ministério da Defesa Nacional.
+Atentas as notáveis qualidades pessoais e profissionais reveladas pela auxiliar administrativa [nome] nas funções que lhe foram cometidas, considero que a sua elevada competência e o extraordinário desempenho por si revelados, contribuíram de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e, consequentemente, do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4ª classe à auxiliar administrativa Hermínia Andrade Carreira Antunes.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4ª classe à auxiliar administrativa [nome].
 
 8 de Janeiro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 30 de Agosto de 2007:
 
-Cristina Maria da Costa Azevedo foi nomeada técnica de 1.ª classe - fisioterapeuta, com efeitos a 30 de Agosto de 2007.
+[nome] foi nomeada técnica de 1.ª classe - fisioterapeuta, com efeitos a 30 de Agosto de 2007.
 
-Maria Felismina da Silva Oliveira foi nomeada técnica de 1.ª classe - fisioterapeuta, com efeitos a 30 de Agosto de 2007.
+[nome] foi nomeada técnica de 1.ª classe - fisioterapeuta, com efeitos a 30 de Agosto de 2007.
 
 5 de Setembro de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

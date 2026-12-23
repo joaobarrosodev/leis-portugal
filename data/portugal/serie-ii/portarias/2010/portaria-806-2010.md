@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3063034:por
 title: Portaria n.º 806/2010
 short_title: null
-summary: Promoção a tenente do alferes RC NIM 01119297, Olga Almeida
+summary: Promoção a tenente do alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 30 de Maio de 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes a seguir mencionado:
 
-ALF RC NIM 01119297 - Olga Marisa Martins de Almeida - ETP.
+ALF RC NIM [número] - [nome] - ETP.
 
 Por subdelegação do Exmo Major General DARH, após subdelegação do Exmo Tenente General AGE, por delegação de SExa o General CEME.
 

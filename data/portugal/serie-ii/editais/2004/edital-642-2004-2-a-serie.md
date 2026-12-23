@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,21 +146,21 @@ i) Para os efeitos do concurso, é dispensada a apresentação dos documentos co
 
 7 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Presidente - Doutora Maria Beatriz Rocha Trindade, professora catedrática da Universidade Aberta.
+Presidente - Doutora [nome], professora catedrática da Universidade Aberta.
 
 Vogais efectivos:
 
-Doutora Luísa Ferreira da Silva, professora auxiliar com agregação da Universidade Aberta.
+Doutora [nome], professora auxiliar com agregação da Universidade Aberta.
 
-Doutora Inês Magalhães, assistente da Universidade Aberta.
+Doutora [nome], assistente da Universidade Aberta.
 
 Vogais suplentes:
 
-Mestre Fátima Alves, assistente da Universidade Aberta.
+Mestre [nome], assistente da Universidade Aberta.
 
-Mestre Cristina Vieira, assistente da Universidade Aberta.
+Mestre [nome], assistente da Universidade Aberta.
 
-Mestre Olga Magano, assistente da Universidade Aberta.
+Mestre [nome], assistente da Universidade Aberta.
 
 Nos termos da legislação em vigor, a 1.ª vogal substituirá a presidente nas suas faltas e impedimentos.
 

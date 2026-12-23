@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 2960/2009
 
-Foi publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro, o despacho n.º 24 633/2009, relativo à cedência de interesse público de Tiago José Mendes Correia Biléu, do quadro de pessoal do Instituto de Gestão do Fundo Social Europeu, para prestar funções no Gabinete da Ministra da Educação, com a seguinte inexactidão, que ora se rectifica:
+Foi publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro, o despacho n.º 24 633/2009, relativo à cedência de interesse público de [nome], do quadro de pessoal do Instituto de Gestão do Fundo Social Europeu, para prestar funções no Gabinete da Ministra da Educação, com a seguinte inexactidão, que ora se rectifica:
 
 No n.º 2, onde se lê «O nomeado opta pela remuneração de origem, incluindo os subsídios de férias, de Natal e de refeição, a que acrescem regalias e os abonos atribuídos aos motoristas ao serviço deste Gabinete, estes últimos calculados sobre o montante da remuneração base correspondente ao escalão mais elevado da carreira de motorista de ligeiros.» deve ler-se «O nomeado opta pela remuneração de origem, incluindo os subsídios de férias, de Natal e de refeição, a que acrescem, nos termos dos artigos 4.º e 5.º do [Decreto-Lei n.º 381/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1989-549430), de 28 de Outubro, as regalias e os abonos atribuídos aos assistentes operacionais que transitaram da extinta carreira de motorista, regalias e abonos estes que são calculados sobre o montante do nível remuneratório 8 da tabela remuneratória única dos trabalhadores que exercem funções públicas.».
 

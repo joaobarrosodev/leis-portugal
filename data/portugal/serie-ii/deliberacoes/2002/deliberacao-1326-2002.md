@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,107 +86,107 @@ validation:
 
 Deliberação n.º 1326/2002. - Por deliberação do Conselho Superior do Ministério Público de 4 de Julho de 2002:
 
-Licenciada Helena Cristina de Sousa Loureiro Horta e Melo, procuradora-adjunta em regime de estágio na comarca de Anadia - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Mealhada.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Anadia - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Mealhada.
 
-Licenciada Lídia Susana Pinto Bugalho de Almeida, procuradora-adjunta em regime de estágio na comarca do Montijo - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Fronteira/Avis.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca do Montijo - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Fronteira/Avis.
 
-Licenciada Ana Cristina Correia de Barros Trindade e Brito, procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca do Bombarral.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca do Bombarral.
 
-Licenciada Paula de Almeida Esteves, procuradora-adjunta em regime de estágio na comarca de Viseu - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Vouzela.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Viseu - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Vouzela.
 
-Licenciada Luzia Maria Pereira Alegria, procuradora-adjunta em regime de estágio na comarca de Setúbal - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Reguengos de Monsaraz.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Setúbal - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Reguengos de Monsaraz.
 
-Licenciada Sílvia Cristina Sousa dos Santos Amorim, procuradora-adjunta em regime de estágio na comarca da Covilhã - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Idanha-a-Nova/Penamacor.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca da Covilhã - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Idanha-a-Nova/Penamacor.
 
-Licenciado Diogo Guilherme de Barros e Cunha Pereira Coutinho, procurador-adjunto em regime de estágio na comarca de Vila Nova de Gaia - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Castelo de Paiva.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Vila Nova de Gaia - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Castelo de Paiva.
 
-Licenciada Ana Sofia Martins Rendas Amado, procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Alcácer do Sal.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Alcácer do Sal.
 
-Licenciado Nuno Luís Amador Branco Rebocho, procurador-adjunto em regime de estágio na comarca do Entroncamento - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Cuba/Portel.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca do Entroncamento - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Cuba/Portel.
 
-Licenciado Raul Manuel Barreiros Farias, procurador-adjunto em regime de estágio na comarca do Seixal - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ourique.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca do Seixal - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ourique.
 
-Licenciado Gaspar Hernâni de Faria Veloso Pereira, procurador-adjunto em regime de estágio na comarca de Braga - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Amares.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Braga - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Amares.
 
-Licenciada Eunice Carrêlo Marcelino, procuradora-adjunta em regime de estágio na comarca de Almada - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Ferreira do Zêzere.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Almada - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Ferreira do Zêzere.
 
-Licenciada Ana Raquel de Freitas Alegre Ribeiro, procuradora-adjunta em regime de estágio na comarca de Espinho - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Sever do Vouga.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Espinho - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Sever do Vouga.
 
-Licenciado José Manuel Ferreira da Rocha, procurador-adjunto em regime de estágio na comarca de Matosinhos - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ponte da Barca.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Matosinhos - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ponte da Barca.
 
-Licenciada Sílvia Maria Frias Gaspar, procuradora-adjunta em regime de estágio na comarca de Beja - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Moura.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Beja - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Moura.
 
-Licenciada Ana Margarida Nunes Simões, procuradora-adjunta em regime de estágio na comarca da Anadia - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Mira.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca da Anadia - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Mira.
 
-Licenciada Susana Maria da Costa Almeida, procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Almeirim.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Cascais - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Almeirim.
 
-Licenciada Susana Leonor Coelho de Sousa, procuradora-adjunta em regime de estágio na comarca do Seixal - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Golegã.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca do Seixal - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Golegã.
 
-Licenciada Susana Luísa de Figueiredo e Catarino, procuradora-adjunta em regime de estágio na comarca de Paredes - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Celorico de Basto.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Paredes - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Celorico de Basto.
 
-Licenciada Carla Alexandra de Jesus Almeida, procuradora-adjunta em regime de estágio na comarca de Paredes - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Vila Nova de Cerveira/Paredes de Coura.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Paredes - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Vila Nova de Cerveira/Paredes de Coura.
 
-Licenciada Sónia Daniela Fernandes de Sousa Moreira, procuradora-adjunta em regime de estágio na comarca de Oeiras - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Nazaré.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Oeiras - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Nazaré.
 
-Licenciada Sílvia Isabel Soares Forte Marques Bom, procuradora-adjunta em regime de estágio na comarca das Caldas da Rai nha - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Nisa/Castelo de Vide.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca das Caldas da Rai nha - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Nisa/Castelo de Vide.
 
-Licenciada Luísa Margarida Pereira Abrantes, procuradora-adjunta em regime de estágio na comarca de Albergaria-a-Velha - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Tábua.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Albergaria-a-Velha - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Tábua.
 
-Licenciado João Paulo Afonso Amaro, procurador-adjunto em regime de estágio na comarca de Braga - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vieira do Minho.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Braga - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vieira do Minho.
 
-Licenciada Maria da Graça Pereira Fantazia Teixeira, procuradora-adjunta em regime de estágio na comarca de Loures - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Vila Praia da Vitória.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Loures - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Vila Praia da Vitória.
 
-Licenciada Susana Filipa Paredes Leandro, procuradora-adjunta em regime de estágio na comarca de Loures - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Figueiró dos Vinhos.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Loures - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Figueiró dos Vinhos.
 
-Licenciada Alexandra Maria Simões Ferreira Matias, procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Cabeceiras de Basto.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Cabeceiras de Basto.
 
-Licenciada Maria Leonor da Silva Teixeira de Vasconcelos, procuradora-adjunta em regime de estágio na comarca de Santo Tirso - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Baião.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Santo Tirso - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Baião.
 
-Licenciada Maria Teresa de Oliveira Campos Carmo Silva, procuradora-adjunta em regime de estágio na comarca de Espinho - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Sátão/Fornos de Algodres.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Espinho - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Sátão/Fornos de Algodres.
 
-Licenciado Luís Miguel Cristino da Silva Campos, procurador-adjunto em regime de estágio na comarca de Oeiras - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Odemira.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Oeiras - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Odemira.
 
-Licenciado Jorge Humberto Morais da Silva Fernandes, procurador-adjunto em regime de estágio na comarca de Loures - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Nelas.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Loures - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Nelas.
 
-Licenciada Sofia Cláudia Amaro Lopes Cardoso Pires, procuradora-adjunta em regime de estágio na comarca de Santo Tirso - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Montalegre/Boticas.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Santo Tirso - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Montalegre/Boticas.
 
-Licenciado Rui Manuel Lopes Garcia, procurador-adjunto em regime de estágio na comarca da Covilhã - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Almeida.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca da Covilhã - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Almeida.
 
-Licenciada Ana Paula Gamboa de Campos Dias Ferreira, procuradora-adjunta em regime de estágio na comarca de Almada - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Ansião.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Almada - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Ansião.
 
-Licenciada Maria Teresa Correia Pinto, procuradora-adjunta em regime de estágio na comarca de Vila do Conde - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Armamar/Tabuaço.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Vila do Conde - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Armamar/Tabuaço.
 
-Licenciado Marco Alexandre Mendes Gomes, procurador-adjunto em regime de estágio na comarca das Caldas da Rainha - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Celorico da Beira.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca das Caldas da Rainha - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Celorico da Beira.
 
-Licenciada Rosa Maria Rebelo de Almeida, procuradora-adjunta em regime de estágio na comarca de Ílhavo - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Trancoso.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Ílhavo - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Trancoso.
 
-Licenciada Madalena Marisa Moreira Filipe, procuradora-adjunta em regime de estágio na comarca de Esposende - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Cinfães.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Esposende - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Cinfães.
 
-Licenciada Helena Maria dos Anjos Almeida de Carvalho Fortuna, procuradora-adjunta em regime de estágio na comarca de Sintra - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Meda/Vila Nova de Foz Côa.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Sintra - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Meda/Vila Nova de Foz Côa.
 
-Licenciada Maria de Fátima Damas Martins Tomé de Assunção, procuradora-adjunta em regime de estágio na comarca do Barreiro - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Castro Daire.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca do Barreiro - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Castro Daire.
 
-Licenciado Nuno Miguel Martins Viegas, procurador-adjunto em regime de estágio na comarca de Olhão - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ponta do Sol.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Olhão - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Ponta do Sol.
 
-Licenciada Bárbara Patrícia Leite Pereira, procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Moimenta da Beira.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Moimenta da Beira.
 
-Licenciado André Esteves, procurador-adjunto em regime de estágio na comarca de Ponte de Lima - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vila Pouca de Aguiar.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Ponte de Lima - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vila Pouca de Aguiar.
 
-Licenciada Carla Maria de Matos Dâmaso Pratas, procuradora-adjunta em regime de estágio na comarca de Torres Vedras - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Angra do Heroísmo.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Torres Vedras - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de Angra do Heroísmo.
 
-Licenciada Maria Manuela Pereira de Carvalho, procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Murça/Sabrosa.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Santa Maria da Feira - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar nas comarcas agregadas de Murça/Sabrosa.
 
-Licenciado Alberto de Jesus Lopes Preto, procurador-adjunto em regime de estágio na comarca de Barcelos - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Vila Flor/Carrazeda de Ansiães.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Barcelos - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Vila Flor/Carrazeda de Ansiães.
 
-Licenciada Ana Paula Ramos Rebelo, procuradora-adjunta em regime de estágio na comarca de Condeixa-a-Nova - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca do Sabugal.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Condeixa-a-Nova - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca do Sabugal.
 
-Licenciado Eduardo Manuel Costa Ferreira, procurador-adjunto em regime de estágio na comarca da Moita - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Miranda do Douro/Vimioso.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca da Moita - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar nas comarcas agregadas de Miranda do Douro/Vimioso.
 
-Licenciada Paula Cristina Silva Nunes de Moura, procuradora-adjunta em regime de estágio na comarca do Entroncamento - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de São Vicente.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca do Entroncamento - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca de São Vicente.
 
-Licenciada Maria de Fátima Bacalhau Rovisco de Bastos, procuradora-adjunta em regime de estágio na comarca de Portalegre - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Horta.
+Licenciada [nome], procuradora-adjunta em regime de estágio na comarca de Portalegre - nomeada procuradora-adjunta e colocada em regime de destacamento como auxiliar na comarca da Horta.
 
-Licenciado João Melchior Cunha de Almeida, procurador-adjunto em regime de estágio na comarca de Fafe - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vila Franca do Campo.
+Licenciado [nome], procurador-adjunto em regime de estágio na comarca de Fafe - nomeado procurador-adjunto e colocado em regime de destacamento como auxiliar na comarca de Vila Franca do Campo.
 
 Aceitação da nomeação: no prazo de cinco dias para o continente e de 20 dias para as Regiões Autónomas, a partir do dia 15 de Setembro de 2002.
 

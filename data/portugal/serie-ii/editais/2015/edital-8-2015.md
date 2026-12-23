@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Pronúncia
 
-Torna-se público que, em cumprimento do disposto do n.º 3 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, decorrerá um período de pronúncia, com a duração de 15 dias e início 8 dias após a data de publicação do presente edital no Diário da República, relativamente ao pedido registado na Câmara Municipal da Maia sob o n.º 2863/14, em 28 de outubro e em nome de Albino Maia Marques, a incidir nos lotes n.os 10 e 11, de que é proprietário e integrante do loteamento titulado pelo alvará n.º 39/ZI/97, localizado na Rua da Oliveira e Sá, na freguesia do Castêlo da Maia, concelho da Maia, descrito na 1.ª Conservatória do Registo Predial da Maia, sob os n.os 1058/19970515 e 1283/20000516, respetivamente.
+Torna-se público que, em cumprimento do disposto do n.º 3 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, decorrerá um período de pronúncia, com a duração de 15 dias e início 8 dias após a data de publicação do presente edital no Diário da República, relativamente ao pedido registado na Câmara Municipal da Maia sob o n.º [número], em 28 de outubro e em nome de [nome], a incidir nos lotes n.os 10 e 11, de que é proprietário e integrante do loteamento titulado pelo alvará n.º 39/ZI/97, localizado na Rua da Oliveira e Sá, na freguesia do Castêlo da Maia, concelho da Maia, descrito na 1.ª Conservatória do Registo Predial da Maia, sob os n.os 1058/19970515 e 1283/20000516, respetivamente.
 
 Para os devidos efeitos, o projeto da operação de alteração do loteamento, acompanhado da informação técnica elaborada pelos serviços municipais, estará à disposição para quem o pretenda consultar, na Divisão de Gestão Urbana desta Câmara Municipal.
 

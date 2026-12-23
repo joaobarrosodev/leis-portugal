@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Subdelegação de poderes nos diretores dos centros culturais e diretores de serviço do Camões - Instituto da Cooperação e da Língua, I. P.
 
-Nos termos dos artigos 46.º a 50.º do CPA - Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Presidente do Conselho Diretivo do Camões I. P., subdelega os seguintes poderes constantes na deliberação n.º 135/2023, de 15 de dezembro do Conselho Diretivo, publicada no DR n.º 18, 2.ª série de 25 de janeiro de 2024 com o n.º 108 e 136/2024, 19 de fevereiro de 2024, publicada no DR n.º 59, 2.ª série de 22 de março de 2024 com o n.º 359, Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho na redação atual.
+Nos termos dos artigos 46.º a 50.º do CPA - Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Presidente do Conselho Diretivo do [nome], subdelega os seguintes poderes constantes na deliberação n.º 135/2023, de 15 de dezembro do Conselho Diretivo, publicada no DR n.º 18, 2.ª série de 25 de janeiro de 2024 com o n.º 108 e 136/2024, 19 de fevereiro de 2024, publicada no DR n.º 59, 2.ª série de 22 de março de 2024 com o n.º 359, Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho na redação atual.
 
-1 - Nos Diretores dos Centros Culturais de Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor Leste: Odete da Silva Santos Ferreira e Serra, António Carlos de Lemos Nunes, Paula Cristina Coelho Pereira, Cristina Isabel da Costa Pinto Faustino para exercerem as seguintes competências de contratação, gestão, acompanhamento e monitorização dos projetos subvencionados no âmbito do projeto PROCULTURA PALOP-TL:
+1 - Nos Diretores dos Centros Culturais de Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor Leste: [nome], [nome], [nome], [nome] para exercerem as seguintes competências de contratação, gestão, acompanhamento e monitorização dos projetos subvencionados no âmbito do projeto PROCULTURA PALOP-TL:
 
 a) Outorga dos contratos de subvenção;
 
@@ -113,13 +115,13 @@ g) Contratação de auditorias;
 
 h) Integração de todas as despesas afetas ao DIVERSIDADE.
 
-2 - Na Diretora de Serviço de Planeamento e Gestão, Carla Teresa Marcelino Rodrigues, as seguintes competências:
+2 - Na Diretora de Serviço de Planeamento e Gestão, [nome], as seguintes competências:
 
 a) Conceder o estatuto de trabalhador estudante e autorizar o gozo dos direitos e regalias inerentes a esse estatuto;
 
 b) Autorizar a aquisição de bens e serviços e demais despesas até ao montante máximo de 2.500,00€ (dois mil e quinhentos euros) da DSPG;
 
-c) Autorizar alterações orçamentais de gestão flexível no âmbito do orçamento do Camões I. P.;
+c) Autorizar alterações orçamentais de gestão flexível no âmbito do orçamento do [nome];
 
 d) Autorizar a atualização das rendas de contratos de arrendamento, resultantes da lei;
 
@@ -133,7 +135,7 @@ h) Autorizar, nos termos da legislação em vigor, a deslocação dos técnicos 
 
 i) Autorizar os pedidos de Teletrabalho da DSPG, nos termos aprovados pelo Conselho Diretivo.
 
-3 - Na Diretora de Serviços de Cooperação Bilateral, Maria Carolina Fernandes Estróia Gonçalves as seguintes competências:
+3 - Na Diretora de Serviços de Cooperação Bilateral, [nome] as seguintes competências:
 
 a) Autorizar a extensão de períodos de implementação de projetos das ONGD, cofinanciados pelo CICL, ao abrigo da Linhas, desde que não implique aumento do valor previamente definido e respeite os procedimentos internos;
 
@@ -143,13 +145,13 @@ c) Autorizar, nos termos da legislação em vigor, a deslocação dos técnicos 
 
 d) Autorizar os pedidos de Teletrabalho da DSCB, nos termos aprovados pelo Conselho Diretivo.
 
-4 - Na Diretora de Serviços de Cooperação Multilateral e Europeia, Lígia Maria Monteiro Lopes de Campos Figueiredo, as seguintes competências:
+4 - Na Diretora de Serviços de Cooperação Multilateral e Europeia, [nome], as seguintes competências:
 
 a) Autorizar, nos termos da legislação em vigor, a deslocação dos técnicos afetos à Direção de Serviços em território nacional, com o limite de autorização de despesa até 1000,00€;
 
 b) Autorizar os pedidos de Teletrabalho da DSCME, nos termos aprovados pelo Conselho Diretivo.
 
-5 - Na Diretora de Serviços de Cultura, Cristina Maria Delgado Gomes Caetano, as seguintes competências:
+5 - Na Diretora de Serviços de Cultura, [nome], as seguintes competências:
 
 a) Autorizar a reafetação de verbas dos Planos de Atividades, apresentados pelas redes externas;
 
@@ -159,7 +161,7 @@ c) Autorizar, nos termos da legislação em vigor, a deslocação dos técnicos 
 
 d) Autorizar os pedidos de Teletrabalho da DSC, nos termos aprovados pelo Conselho Diretivo.
 
-6 - No Diretor de Serviços de Língua, Dr. Rui Emanuel Neves da Fonseca Vaz, as seguintes competências:
+6 - No Diretor de Serviços de Língua, Dr. [nome], as seguintes competências:
 
 a) Autorizar propostas de reafetação de verbas de orçamento, apresentadas pelas CEPE’S e CLP;
 
@@ -175,7 +177,7 @@ d) Autorizar os pedidos de Teletrabalho da DSL, nos termos aprovados pelo Consel
 
 8 - São revogadas todas as subdelegações de poderes que contrariem o disposto no presente despacho.
 
-9 - A Presidente do Conselho Diretivo do Camões I. P. igualmente despachou que a DPRH faça publicar no Diário da República o presente despacho, com efeitos a partir de dia de 7 de junho de 2024.
+9 - A Presidente do Conselho Diretivo do [nome] igualmente despachou que a DPRH faça publicar no Diário da República o presente despacho, com efeitos a partir de dia de 7 de junho de 2024.
 
 7 de junho de 2024. - A Presidente do Conselho Diretivo, Ana Fernandes.
 

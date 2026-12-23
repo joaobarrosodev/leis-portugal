@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O crescimento económico e a inovação empresarial são, em si mesmo, dois dos 
 
 Deve ser estimulada a renovação e a diversificação do tecido económico concelhio, apostando nas empresas de base tecnológica e/ou de valor acrescentado;
 
-A existência, na área do município, de estabelecimentos de ensino em todos os níveis, e, nomeadamente, da Escola Superior de Tecnologia e Gestão de Oliveira do Hospital (ESTGOH), Escola Profissional (EPTOLIVA) e Centros Tecnológicos Especializados da EPTOLIVA e AEOH que, per se, representam um potencial considerável de massa crítica que deve funcionar em estreita ligação com o tecido empresarial;
+A existência, na área do município, de estabelecimentos de ensino em todos os níveis, e, nomeadamente, da Escola Superior de Tecnologia e Gestão de Oliveira do Hospital (ESTGOH), Escola Profissional (EPTOLIVA) e Centros Tecnológicos Especializados da [nome] que, per se, representam um potencial considerável de massa crítica que deve funcionar em estreita ligação com o tecido empresarial;
 
 O Município de Oliveira do Hospital, pretende através de parcerias com entidades de aceleração e incubação de ideias da Rede Nacional de Incubadoras e Aceleradoras, mediante protocolo a celebrar, rentabilizar a estrutura de fomento à iniciativa empresarial inovadora criada, no sentido de poderem ser materializadas as ideias de negócio que venham a surgir no presente concurso, assente numa ótica de envolvimento articulado com diversos intervenientes de forma a garantir a presença de saberes e experiências específicas com o objetivo de potenciar os fins a alcançar, contando para o efeito com a colaboração, designadamente, das entidades parceiras da presente iniciativa integradas no Sistema Científico e Tecnológico Nacional;
 

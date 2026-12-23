@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ c) [...];
 
 d) [...];
 
-e) «EWIS» (Electrical Wiring Interconnection System), Sistema de interligação de cablagens elétricas;
+e) «EWIS» ([nome] System), Sistema de interligação de cablagens elétricas;
 
 f) «FTS» (Fuel Tank Safety), Segurança operacional dos tanques de combustível;
 
@@ -312,9 +314,9 @@ Artigo 13.º
 
 [...]
 
-1 - O pessoal de certificação de componentes deve receber formação inicial e recorrente, abrangendo refrescamento em tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014), MOM, procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão do EASA Form 1), bem como formação em FTS e EWIS, quando relevante para as funções de manutenção a desempenhar, nos termos da alínea e) da norma 145.A.30 da secção A do anexo II do referido regulamento da União Europeia e dos Meios Aceitáveis de Conformidade (Acceptable Means of Compliance), designadamente, o Meio Aceitável de Conformidade AMC5 145.A.30 (e), e Material de Orientação (Guidance Material) associados ao referido regulamento da União Europeia e aprovados pela EASA.
+1 - O pessoal de certificação de componentes deve receber formação inicial e recorrente, abrangendo refrescamento em tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014), MOM, procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão do [nome] 1), bem como formação em FTS e EWIS, quando relevante para as funções de manutenção a desempenhar, nos termos da alínea e) da norma 145.A.30 da secção A do anexo II do referido regulamento da União Europeia e dos Meios Aceitáveis de Conformidade (Acceptable [nome] of Compliance), designadamente, o Meio Aceitável de Conformidade AMC5 145.A.30 (e), e Material de Orientação (Guidance Material) associados ao referido regulamento da União Europeia e aprovados pela EASA.
 
-2 - O disposto no número anterior não prejudica a possibilidade de recurso à aplicação de Meios de Conformidade Alternativos (Alternative Means of Compliance) aos aprovados pela EASA, nos termos previstos no regulamento da União Europeia mencionado no número anterior.
+2 - O disposto no número anterior não prejudica a possibilidade de recurso à aplicação de Meios de Conformidade Alternativos ([nome] of Compliance) aos aprovados pela EASA, nos termos previstos no regulamento da União Europeia mencionado no número anterior.
 
 3 - (Anterior n.º 2.)
 
@@ -375,7 +377,7 @@ Tabela 1
 | [...] | [...]Nota: A formação inicial em sistemas de gestão da segurança, incluindo fatores humanos, deve seguir o syllabus que consta do meio aceitável de conformidade material AMC4 145.A.30(e) e do documento de orientação GM1 145.A.30(e), ambos da EASA. |  |
 | [...] | [...] |  |
 | [...] | [...] |  |
-| [...] | [...] | Tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, FTS, EWIS, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro), MOM e procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão de EASA Form 1). |
+| [...] | [...] | Tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, FTS, EWIS, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro), MOM e procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão de [nome] 1). |
 | [...] | [...] |  |
 
 Tabela 2
@@ -466,7 +468,7 @@ c) «CDCCL» (Critical Design Configuration Control Limitations);
 
 d) «EASA», Agência da União Europeia para a Segurança da Aviação;
 
-e) «EWIS» (Electrical Wiring Interconnection System), Sistema de interligação de cablagens elétricas;
+e) «EWIS» ([nome] System), Sistema de interligação de cablagens elétricas;
 
 f) «FTS» (Fuel Tank Safety), Segurança operacional dos tanques de combustível;
 
@@ -636,9 +638,9 @@ c) Está definido o número máximo de horas de formação diárias, tendo em co
 
 ###### Artigo 13.º — Critérios adicionais para a revalidação da autorização interna
 
-1 - O pessoal de certificação de componentes deve receber formação inicial e recorrente, abrangendo refrescamento em tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014), MOM, procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão do EASA Form 1), bem como formação em FTS e EWIS, quando relevante para as funções de manutenção a desempenhar, nos termos da alínea e) da norma 145.A.30 da aecção A do anexo II do referido regulamento da União Europeia e dos Meios Aceitáveis de Conformidade (Acceptable Means of Compliance), designadamente, o Meio Aceitável de Conformidade AMC5 145.A.30 (e), e Material de Orientação (Guidance Material) associados ao referido regulamento da União Europeia e aprovados pela EASA.
+1 - O pessoal de certificação de componentes deve receber formação inicial e recorrente, abrangendo refrescamento em tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro de 2014), MOM, procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão do [nome] 1), bem como formação em FTS e EWIS, quando relevante para as funções de manutenção a desempenhar, nos termos da alínea e) da norma 145.A.30 da aecção A do anexo II do referido regulamento da União Europeia e dos Meios Aceitáveis de Conformidade (Acceptable [nome] of Compliance), designadamente, o Meio Aceitável de Conformidade AMC5 145.A.30 (e), e Material de Orientação (Guidance Material) associados ao referido regulamento da União Europeia e aprovados pela EASA.
 
-2 - O disposto no número anterior não prejudica a possibilidade de recurso à aplicação de Meios de Conformidade Alternativos (Alternative Means of Compliance) aos aprovados pela EASA, nos termos previstos no regulamento da União Europeia mencionado no número anterior.
+2 - O disposto no número anterior não prejudica a possibilidade de recurso à aplicação de Meios de Conformidade Alternativos ([nome] of Compliance) aos aprovados pela EASA, nos termos previstos no regulamento da União Europeia mencionado no número anterior.
 
 3 - O pessoal de certificação de componentes deve demonstrar seis meses de experiência nos dois anos que precedem a revalidação da autorização.
 
@@ -721,7 +723,7 @@ Critérios de qualificação para o pessoal de certificação de componentes
 | Formação adicional | Formação necessária para emissão da autorização de acordo com o definido no anexo II do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro, requisitos 145.A.30 e 145.A.35 e respetivo material de orientação aprovado pela EASA.Nota: A formação inicial em sistemas de gestão da segurança, incluindo fatores humanos, deve seguir o syllabus que consta do meio aceitável de conformidade material AMC4 145.A.30(e) e do documento de orientação GM1 145.A.30(e), ambos da EASA. |  |
 | Conhecimentos linguísticos | Conhecimento da língua em que estiver publicada a documentação de manutenção e da língua inglesa (para emissão do certificado de aptidão para o serviço e diretivas de aeronavegabilidade se necessário) |  |
 | Experiência de manutenção recente | Seis meses de experiência nos dois anos que precedem a emissão da autorização de certificação |  |
-| Critériosde revalidaçãoArtigo 13.º | Formação contínua | Tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, FTS, EWIS, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro), MOM e procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão de EASA Form 1). |
+| Critériosde revalidaçãoArtigo 13.º | Formação contínua | Tecnologias relevantes para a função, sistemas de gestão da segurança, incluindo fatores humanos, FTS, EWIS, regulamentação aeronáutica (anexo II - Parte-145 do Regulamento (UE) n.º 1321/2014 da Comissão, de 26 de novembro), MOM e procedimentos internos relevantes para o âmbito de trabalho que consta da autorização interna (incluindo emissão de [nome] 1). |
 | Experiência de manutenção | Seis meses de experiência nos dois anos que precedem a revalidação da autorização interna. |  |
 
 Nota: Deve ser considerada a complexidade e tecnologia do componente. Para componentes simples, a organização de manutenção pode aproveitar a experiência do pessoal de certificação de componentes e ou uma formação prévia num componente da mesma família e mesma tecnologia.

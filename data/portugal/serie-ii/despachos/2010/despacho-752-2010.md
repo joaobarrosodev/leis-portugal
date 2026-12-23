@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Programa Nacional de Diagnóstico Precoce
 
 I - Introdução
 
-O Programa Nacional de Diagnóstico Precoce (PNDP) é um Programa Nacional de Saúde Pública, cuja componente laboratorial está centralizada num único laboratório nacional: a Unidade de Rastreio Neonatal. Está sediado no Centro de Genética Médica Jacinto de Magalhães (CGMJM) no Porto e depende hierarquicamente do presidente do Conselho Directivo do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA).
+O Programa Nacional de Diagnóstico Precoce (PNDP) é um Programa Nacional de Saúde Pública, cuja componente laboratorial está centralizada num único laboratório nacional: a Unidade de Rastreio Neonatal. Está sediado no Centro de Genética Médica [nome] (CGMJM) no Porto e depende hierarquicamente do presidente do Conselho Directivo do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA).
 
 Os programas de rastreio neonatal são integrados, incluindo quer uma componente clínica quer uma componente laboratorial. Têm por objectivo o diagnóstico nas primeiras semanas de vida de doenças que, uma vez identificadas, permitam o tratamento precoce que evite a ocorrência de atraso mental, doença grave irreversível ou a morte da criança. São assim programas clínicos que incluem prevenção secundária (diagnóstico precoce), terciária (reduzir sequelas) e também primária, pelo aconselhamento genético.
 
@@ -143,7 +145,7 @@ O PNDP teve um enorme sucesso e tem revelado uma elevada qualidade, que é bem p
 
 O rastreio e a confirmação do diagnóstico permitem o encaminhamento dos doentes para a rede de Centros de Tratamento, sediados em instituições hospitalares de referência. A última actualização da lista foi efectuada pelo Despacho Ministerial n.º 4326/2008, de 23 de Janeiro. Para permitir de maneira eficaz que os doentes identificados pelo PNDP tenham acesso a produtos alimentares adequados à sua doença, o despacho n.º 14319/2005, de 2 de Junho, estabelece os mecanismos necessários, de acordo com a prescrição num Centro de Tratamento.
 
-O PNDP foi-se expandindo face aos desafios encontrados no seu desenvolvimento graças ao empenho e dinamismo dos membros da Comissão Nacional e do seu presidente, Dr. Rui Vaz Osório. Porém, não ficou identificado na lista dos Programas Nacionais do Programa para o Plano Nacional de Saúde, nem foi actualizada a sua composição.
+O PNDP foi-se expandindo face aos desafios encontrados no seu desenvolvimento graças ao empenho e dinamismo dos membros da Comissão Nacional e do seu presidente, Dr. [nome]. Porém, não ficou identificado na lista dos Programas Nacionais do Programa para o Plano Nacional de Saúde, nem foi actualizada a sua composição.
 
 O [Decreto-Lei n.º 212/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2006-545638), de 27 de Outubro, estabeleceu as novas competências do INSA, I. P., descritas no [Decreto-Lei n.º 271/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2007-636711), de 26 de Julho, tendo passado a ter a responsabilidade de «planear e executar o programa nacional de rastreio neonatal de diagnóstico precoce». Foi assim criada a oportunidade para reformular o PNDP, ajustando-o aos desafios do Plano Nacional de Saúde e dotando-o de uma estrutura de coordenação que assegure a sua sustentabilidade na próxima década.
 

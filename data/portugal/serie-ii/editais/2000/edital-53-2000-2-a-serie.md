@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 53/2000 (2.ª série)
 
-Edital n.º 53/2000 (2.ª série). - Luís Miguel Cortez Mesquita de Brito, professor-coordenador e presidente em exercício do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 53/2000 (2.ª série). - [nome], professor-coordenador e presidente em exercício do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto concurso documental, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, para recrutamento de um assistente do 1.º triénio, na área de Engenharia Rural, com formação específica em Planeamento de Sistemas e Gestão das Operações Agrícolas, para a Escola Superior Agrária de Ponte de Lima, deste Instituto.
 
@@ -134,19 +136,19 @@ b) Entrevista, a qual pode ser dispensada pelo júri, se necessária.
 
 8 - O júri terá a seguinte constituição:
 
-Presidente - Doutor Luís Miguel Cortez Mesquita de Brito, professor-coordenador da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
 Vogais efectivos:
 
-Mestre Manuel José Marinho Cardoso, professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Mestre [nome], professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
-Mestre Jorge Manuel Ferreira da Silva Agostinho, equiparado a professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Mestre [nome], equiparado a professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
 Vogais suplentes:
 
-Mestre José Pedro Pinto de Araújo, professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Mestre [nome], professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
-Mestre José Manuel Gonçalves Pires, professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Mestre [nome], professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
 9 - O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos legais.
 

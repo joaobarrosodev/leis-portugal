@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 84/2001 (2.ª série)
 
-Edital n.º 84/2001 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Matemática, do Núcleo das Ciências Naturais e Exactas da Saúde da Escola Superior de Tecnologia da Saúde de Lisboa.
+Edital n.º 84/2001 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Matemática, do Núcleo das Ciências Naturais e [nome] da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 - Ao presente concurso podem candidatar-se:
 
@@ -152,12 +154,12 @@ Adequação do currículo profissional para se integrar nos projectos de interve
 
 11 - Precedendo solicitação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Prof. Doutor Eduardo Jorge Costa Alves, professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais:
 
-1.º Mestra Isabel Maria Tudela Reimão Pinto França Dória, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+1.º [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-2.º Mestra Gilda Cristina Van-Zeller Cabral Ribeiro da Cunha, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+2.º [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 25 de Janeiro de 2001. - O Director, João Esaú Toste Dinis.

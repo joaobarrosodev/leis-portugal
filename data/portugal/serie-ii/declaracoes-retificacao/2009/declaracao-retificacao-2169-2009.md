@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1965114:por
 title: Declaração de Rectificação n.º 2169/2009
 short_title: null
-summary: Rectificação - licenciado José Paulo de Almeida Santos Cardoso, da Escola Superior de Tecnologia da Saúde de Coimbra
+summary: Rectificação - licenciado [nome], da Escola Superior de Tecnologia da Saúde de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2169/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 16467/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/16467-2009-3083688), publicado no Diário da República n.º 138, 2.ª série, de 20 de Julho de 2009 do Licenciado José Paulo de Almeida Santos Cardoso, da Escola Superior de Tecnologia da Saúde de Coimbra, deste Instituto, onde se lê "cargo de direcção intermédia do grau 1, equiparado a Director de Serviços" deve ler-se "cargo de direcção intermédia do grau 2, equiparado a Chefe de Divisão".
+Por ter saído com inexactidão o [Despacho (extracto) n.º 16467/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/16467-2009-3083688), publicado no Diário da República n.º 138, 2.ª série, de 20 de Julho de 2009 do Licenciado [nome], da Escola Superior de Tecnologia da Saúde de Coimbra, deste Instituto, onde se lê "cargo de direcção intermédia do grau 1, equiparado a Director de Serviços" deve ler-se "cargo de direcção intermédia do grau 2, equiparado a Chefe de Divisão".
 
 21 de Agosto de 2009. - O Presidente, Rui Jorge da Silva Antunes.
 

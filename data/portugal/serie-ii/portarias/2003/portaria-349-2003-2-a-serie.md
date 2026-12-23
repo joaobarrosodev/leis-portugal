@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 349/2003 (2.ª série)
 
-Portaria n.º 349/2003 (2.ª série). - Considerando que importa dar cumprimento ao Acórdão proferido em 25 de Maio de 2001, pelo Tribunal Administrativo do Círculo de Lisboa, que deu provimento ao recurso n.º 41/97, interposto por Maria Isabel Saraiva da Costa;
+Portaria n.º 349/2003 (2.ª série). - Considerando que importa dar cumprimento ao Acórdão proferido em 25 de Maio de 2001, pelo Tribunal Administrativo do Círculo de Lisboa, que deu provimento ao recurso n.º 41/97, interposto por [nome];
 
 Verificando-se que, para dar execução àquele acórdão, se torna necessária a criação, no quadro de pessoal do Instituto Nacional de Investigação Agrária, de um lugar de assistente de investigação da carreira de investigação científica:
 

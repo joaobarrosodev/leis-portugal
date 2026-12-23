@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ f) O disposto no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepub
 
 g) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo.
 
-O conselho de gestão do Instituto Politécnico de Leiria, reunido em 20 de dezembro de 2012, deliberou delegar no Vice-Presidente, Professor Luís Lima Santos, no período de 26 a 31 de dezembro, e no Vice-Presidente, Professor José Manuel Silva, no dia 2 de janeiro de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
+O conselho de gestão do Instituto Politécnico de Leiria, reunido em 20 de dezembro de 2012, deliberou delegar no Vice-Presidente, Professor [nome], no período de 26 a 31 de dezembro, e no Vice-Presidente, Professor [nome], no dia 2 de janeiro de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
 
 A presente deliberação produz efeitos desde a data da sua assinatura.
 

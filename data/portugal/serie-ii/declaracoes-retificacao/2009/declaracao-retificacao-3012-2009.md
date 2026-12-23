@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 3012/2009
 
 Nomeação em regime de substituição de pessoal dirigente
 
-Para os devidos efeitos se torna público que o aviso de 9 de Outubro de 2009, a que foi dado o n.º 19 663/2009, publicado no Diário da República, 2.ª série, n.º 212, em 2 de Novembro de 2009, saiu com algumas inexactidões, que desta forma se rectificam. Assim, no ponto 2, onde se lê «a licenciada em arquitectura, Teresa Isabel de Almeida Soudo Megre» deve ler-se «a licenciada em Arquitectura Teresa Isabel de Andrade Soudo Megre».
+Para os devidos efeitos se torna público que o aviso de 9 de Outubro de 2009, a que foi dado o n.º 19 663/2009, publicado no Diário da República, 2.ª série, n.º 212, em 2 de Novembro de 2009, saiu com algumas inexactidões, que desta forma se rectificam. Assim, no ponto 2, onde se lê «a licenciada em arquitectura, [nome]» deve ler-se «a licenciada em Arquitectura [nome]».
 
 10 de Novembro de 2009. - A Presidente da Câmara, Maria das Dores Meira.
 

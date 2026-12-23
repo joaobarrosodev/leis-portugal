@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1719/2000 (2.ª série)
 
-Portaria n.º 1719/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 258.º, do n.º 2 do artigo 233.º e do artigo 259.º, todos do CJM, nomear o MAJ SGPQ NIM 15765179, José Manuel Adão de Castro Lousada, defensor oficioso do Tribunal Militar Territorial de Tomar.
+Portaria n.º 1719/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 258.º, do n.º 2 do artigo 233.º e do artigo 259.º, todos do CJM, nomear o MAJ SGPQ NIM [número], [nome], defensor oficioso do Tribunal Militar Territorial de Tomar.
 
 Inicia o biénio em 17 de Dezembro de 2000 e termina em 16 de Dezembro de 2002.
 

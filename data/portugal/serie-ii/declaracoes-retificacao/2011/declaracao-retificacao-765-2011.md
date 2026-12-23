@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 765/2011
 
-No aviso n.º 8964/2011, de 1 de Abril, publicado no Diário da República, 2.ª série, n.º 73, de 13 de Abril de 2011, rectifica-se que onde se lê «Telma Alexandra Sanches Pombal - técnica superior (Engenharia Civil)» deve ler-se «Telma Alexandra Sanches Pombal - técnica superior (engenharia florestal)».
+No aviso n.º 8964/2011, de 1 de Abril, publicado no Diário da República, 2.ª série, n.º 73, de 13 de Abril de 2011, rectifica-se que onde se lê «[nome] - técnica superior (Engenharia Civil)» deve ler-se «[nome] - técnica superior (engenharia florestal)».
 
 13 de Abril de 2011. - O Presidente da Câmara, Amândio Manuel Ferreira Melo.
 

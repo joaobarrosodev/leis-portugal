@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 10049/2022
 
-Nos termos do disposto nos artigos 18.º e 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 15 de janeiro, na sua atual redação aplicável por força da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, que procede à adaptação do Estatuto Pessoal Dirigente à Administração Local, faz-se público que, por despacho da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto e Pelouro dos Recursos Humanos e Serviços Jurídicos, Dr.ª Catarina Araújo, de 28.04.2022, foi autorizada a abertura e publicação, em www.bep.gov.pt a partir da data de publicação do presente aviso e pelo prazo de 10 dias úteis, do procedimento concursal de seleção para provimento do seguinte cargo de direção superior de 1.º grau:
+Nos termos do disposto nos artigos 18.º e 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 15 de janeiro, na sua atual redação aplicável por força da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, que procede à adaptação do Estatuto Pessoal Dirigente à Administração Local, faz-se público que, por despacho da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto e Pelouro dos Recursos Humanos e Serviços Jurídicos, Dr.ª [nome], de 28.04.2022, foi autorizada a abertura e publicação, em www.bep.gov.pt a partir da data de publicação do presente aviso e pelo prazo de 10 dias úteis, do procedimento concursal de seleção para provimento do seguinte cargo de direção superior de 1.º grau:
 
 Diretor de Departamento Municipal de Compras, Ativos e Fontes de Financiamento.
 

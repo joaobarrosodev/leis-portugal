@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 1785/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP do quadro de chefes de banda de música e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-SAJ MUS (07315888) João Fernando Afonso Sousa Cerqueira, QG/ZMM - 14,17.
+SAJ MUS ([número]) [nome], QG/ZMM - 14,17.
 
-SAJ MUS (12720785) João António Soares Ribeiro de Oliveira, QG/ZMA - 13,38.
+SAJ MUS ([número]) [nome], QG/ZMA - 13,38.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2001, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

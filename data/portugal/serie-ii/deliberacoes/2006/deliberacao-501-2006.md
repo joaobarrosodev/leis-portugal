@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 501/2006. - Ao abrigo do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, propõe-se:
 
-1 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável dos Serviços Farmacêuticos, Dr.ª Maria do Rosário Marques da Silva Lima:
+1 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável dos Serviços Farmacêuticos, Dr.ª [nome]:
 
 a) Autorizar notas de encomenda, no âmbito de processos de compra previamente adjudicados;
 
@@ -98,7 +100,7 @@ b) Promover os respectivos processos de aquisição, independentemente do respec
 
 A presente subdelegação produz efeitos em 14 de Março de 2006.
 
-2 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos no responsável do Serviço de Patologia Clínica, Dr. Luís Abel Gouveia:
+2 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos no responsável do Serviço de Patologia Clínica, Dr. [nome]:
 
 a) Autorizar notas de encomenda, no âmbito de processos de compra previamente adjudicados;
 
@@ -108,7 +110,7 @@ b) Promover os respectivos processos de aquisição, independentemente do respec
 
 A presente subdelegação produz efeitos em 14 de Março de 2006.
 
-3 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável pelo Serviço de Recursos Humanos, Maria Rosaria Balreira Correia Bastos, para a prática dos seguintes actos:
+3 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável pelo Serviço de Recursos Humanos, [nome], para a prática dos seguintes actos:
 
 a) Autorizar a passagem de certidões de documentos arquivados no processo individual dos funcionários e agentes, bem como a restituição de documentos aos interessados;
 
@@ -120,7 +122,7 @@ Propõe ainda delegar na responsável do Serviço de Recursos Humanos a competê
 
 As presentes delegações e subdelegações produzem efeitos em 14 de Março de 2006, ficando desta forma ratificados todos os actos entretanto praticados.
 
-4 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável do Serviço de Aprovisionamento, Maria do Céu da Silva Teixeira Neves dos Santos:
+4 - O presidente do conselho de administração subdelegar as competências que lhe foram delegadas por deliberação do conselho de administração de 29 de Março de 2006 para a prática dos seguintes actos na responsável do Serviço de Aprovisionamento, [nome]:
 
 a) Autorizar notas de encomenda, no âmbito de processos de compra previamente adjudicados;
 
@@ -130,7 +132,7 @@ Propõe ainda delegar na responsável do Serviço de Aprovisionamento a competê
 
 As presentes delegações e subdelegações de competências produzem efeitos em 14 de Março de 2006, ficando desta forma ratificados todos os actos entretanto praticados.
 
-5 - Delegar as competências do conselho de administração na responsável pelos Serviços Financeiros, Maria Margarida Ribeiro da Silva, para a prática dos seguintes actos:
+5 - Delegar as competências do conselho de administração na responsável pelos Serviços Financeiros, [nome], para a prática dos seguintes actos:
 
 a) Preparar e propor os orçamentos, a conta de gerência e o relatório de gestão;
 

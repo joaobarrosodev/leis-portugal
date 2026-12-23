@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,19 +108,19 @@ Nos termos do artigo 174.º do [Decreto-Lei n.º 4/2015](https://diariodarepubli
 
 No sumário, onde se lê:
 
-«Exonera Susana Margarida Rodrigues Póvoa Quintans, a seu pedido, das funções de secretária pessoal do Gabinete da Ministra do Ambiente e Energia.»
+«Exonera [nome], a seu pedido, das funções de secretária pessoal do Gabinete da Ministra do Ambiente e Energia.»
 
 deve ler-se:
 
-«Exonera Susana Margarida Rodrigues Póvoa Quintans das funções de secretária pessoal do Gabinete da Ministra do Ambiente e Energia.»
+«Exonera [nome] das funções de secretária pessoal do Gabinete da Ministra do Ambiente e Energia.»
 
 No n.º 1, onde se lê:
 
-«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero das funções de secretária pessoal do meu Gabinete, a seu pedido, Susana Margarida Rodrigues Póvoa Quintans, cargo para o qual havia sido designada pelo meu [Despacho n.º 6324/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6324-2024-867970900), publicado no Diário da República, 2.ª série, n.º 108, de 5 junho de 2024.»
+«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero das funções de secretária pessoal do meu Gabinete, a seu pedido, [nome], cargo para o qual havia sido designada pelo meu [Despacho n.º 6324/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6324-2024-867970900), publicado no Diário da República, 2.ª série, n.º 108, de 5 junho de 2024.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero Susana Margarida Rodrigues Póvoa Quintans das funções de secretária pessoal do meu Gabinete, cargo para o qual havia sido designada pelo meu [Despacho n.º 6324/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6324-2024-867970900), publicado no Diário da República, 2.ª série, n.º 108, de 5 de junho de 2024.»
+«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero [nome] das funções de secretária pessoal do meu Gabinete, cargo para o qual havia sido designada pelo meu [Despacho n.º 6324/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6324-2024-867970900), publicado no Diário da República, 2.ª série, n.º 108, de 5 de junho de 2024.»
 
 7 de novembro de 2024. — A Ministra do Ambiente e Energia, Maria da Graça Carvalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ Por deliberação do conselho de administração deste Hospital de 6 de Dezembro
 
 Serviço de Ortopedia/Fisiatria:
 
-Vasco Gil Vieira Lourenço - enfermeiro-chefe.
+[nome] - enfermeiro-chefe.
 
-Olga Maria Cavaco Baltazar - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 Serviço de UCI/NP:
 
-Lídia de Jesus Cardim Farinha Arrimar - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 Serviço de Urgência Geral:
 
-Ana Paula Murtinheira Saraiva Antunes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Aníbal Marcelo Patrício Silveira - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Graça Maria Duarte Monteiro da Cunha Nabais - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 Por deliberação do conselho de administração deste Hospital de 6 de Dezembro de 2006, foi autorizada a não prorrogação do regime de horário acrescido ao pessoal de enfermagem abaixo indicado, com efeitos a partir de 31 de Dezembro de 2006:
 
 Serviço de Ortopedia/Fisiatria:
 
-Cristina Maria Pacheco Mendonça Martins - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria del Pilar Perez Romero - enfermeira.
+[nome] - enfermeira.
 
-Patrícia Isabel Bento Simão - enfermeira.
+[nome] - enfermeira.
 
 Serviço de Pediatria:
 
-Maria da Glória da Silva Soares Parrinha - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Irene Medeira Pereira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 Serviço de UCI/NP:
 
-Ângela Preciosa dos Santos André - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Cláudia Cristina Caetano Ponte José - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Helena Cristina Trindade Ferreira Melo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Deus Parreira Bila - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria João Guerreiro Sequeira Teixeira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 14 de Dezembro de 2006. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

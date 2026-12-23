@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga, por um lado, a Junta de Freguesia da Encosta do Sol, devidamente representada neste ato pelo Senhor Presidente, Armando Jorge Paulino Domingos, adiante designada por Entidade Empregadora Pública (EEP), e, por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP, representado neste ato por Frederico Nuno Silva Vilas Santos Simões e Ludgero Paulo Nascimento Pintão.
+1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga, por um lado, a Junta de Freguesia da Encosta do Sol, devidamente representada neste ato pelo Senhor Presidente, [nome], adiante designada por Entidade Empregadora Pública (EEP), e, por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP, representado neste ato por [nome].
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º, n.º 2, do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -327,15 +329,15 @@ Pelo Empregador Público:
 
 Junta de Freguesia de Encosta do Sol, representada por:
 
-Armando Jorge Paulino Domingos, na qualidade de Presidente da Junta de Freguesia de Encosta do Sol.
+[nome], na qualidade de Presidente da Junta de Freguesia de Encosta do Sol.
 
 Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por:
 
-Frederico Nuno Silva Vilas Santos Simões, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
-Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 4 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 378/2015, a fl. 85 do livro n.º 1.
 

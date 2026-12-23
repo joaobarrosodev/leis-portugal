@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:913778847:por#n-5'
     detail: 5 - A presente deliberação revoga a [Deliberação n.º 270/2025], publicada na 2.ª série do Diário da República,
       2.ª série, n.º 39/2025, de 25 de fevereiro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ c) Outorgar contratos, nos termos do n.º 5 do artigo 106.º do Código dos Cont
 
 d) Promover as iniciativas necessárias à consecução das competências do NPOCI, previstas na alínea b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República n.º 5, Série II, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República n.º 132, Série II, de 12 de julho de 2016.
 
-2 - No Vice-Presidente do Conselho Diretivo João Carlos de Sousa Rosa Encarnação Guedes, os poderes necessários para, no quadro dos artigos 3.º e 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
+2 - No Vice-Presidente do Conselho Diretivo [nome], os poderes necessários para, no quadro dos artigos 3.º e 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
 
 2.1 - No âmbito do Departamento de Gestão Financeira (DGF)
 
@@ -220,7 +222,7 @@ j) Promover a submissão dos trabalhadores a junta médica da Direção-Geral de
 
 k) Conceder licenças sem retribuição por períodos não superiores a 60 dias.
 
-3 - No Vogal do Conselho Diretivo, Augusto Miguel da Gama Antunes de Albuquerque, os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, I. P.:
+3 - No Vogal do Conselho Diretivo, [nome], os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, I. P.:
 
 3.1 - No âmbito do Departamento de Gestão Patrimonial (DGP)
 
@@ -280,7 +282,7 @@ j) Aprovar contas finais no âmbito dos contratos de empreitada celebrados nos t
 
 k) Autorizar a liberação de cauções, prestadas sob qualquer forma prevista na lei, no âmbito dos contratos de aquisição de bens e serviços e empreitadas, celebrados no quadro do artigo 6.º dos Estatutos do IGFEJ.
 
-4 - Na Vogal do Conselho Diretivo, Rosália Celina Ramoa da Silva Rodrigues, os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
+4 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
 
 No âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST)
 
@@ -312,7 +314,7 @@ l) Autorizar a realização de sessões de esclarecimento sobre os recursos tecn
 
 5.1 - No âmbito do Departamento de Gestão Patrimonial
 
-5.1.1 - Na Diretora do Departamento de Gestão Patrimonial (DGP), Maria Beatriz Abranches Alvarinhas Fareleira, com faculdade de subdelegação:
+5.1.1 - Na Diretora do Departamento de Gestão Patrimonial (DGP), [nome], com faculdade de subdelegação:
 
 a) Autorizar a assunção de encargos plurianuais, com a aquisição de bens e serviços até ao montante de €5.000,00 (cinco mil euros) e empreitadas até ao montante de € 10.000, 00 (dez mil euros), no âmbito das competências legais do DGP, nos termos do Despacho n.º 11146/2024, de 15 de setembro, de sua Excelência a Secretária de Estado da Justiça, publicado no Diário da República n.º 184, Série II de 23 de setembro de 2024;
 
@@ -346,11 +348,11 @@ o) Homologar autos de Consignação, de Receção Provisória e Definitiva, bem 
 
 p) Aprovar contas finais no âmbito dos contratos de empreitada celebrados nos termos da alínea b) do presente ponto.
 
-5.1.2 - Na Coordenadora do Núcleo de Conservação do Património, Ana Beatriz Ramalhosa Massaroco de Almeida Santos, na ausência ou impedimento da Diretora do DGP, os poderes previstos nas alíneas a), b) e j) a r) na parte relativa ao NCP do ponto 5.1.1.
+5.1.2 - Na Coordenadora do Núcleo de Conservação do Património, [nome], na ausência ou impedimento da Diretora do DGP, os poderes previstos nas alíneas a), b) e j) a r) na parte relativa ao NCP do ponto 5.1.1.
 
 5.2 - No âmbito do Departamento de Gestão de Empreendimentos
 
-5.2.1 - No Diretor do Departamento de Gestão de Empreendimentos (DGE), Bruno César Diogo Martins Afonso, com faculdade de subdelegação:
+5.2.1 - No Diretor do Departamento de Gestão de Empreendimentos (DGE), [nome], com faculdade de subdelegação:
 
 a) Assinar e visar a correspondência do DGE considerada como mero expediente;
 
@@ -374,17 +376,17 @@ j) Aprovar contas finais no âmbito dos contratos de empreitada celebrados nos t
 
 k) Homologar autos de Consignação, de Receção Provisória e Definitiva, bem como os autos de vistoria com vista à libertação das respetivas garantias bancárias, no âmbito dos contratos de aquisição de bens celebrados nos termos da alínea c) do presente ponto.
 
-5.2.2 - Na Coordenadora do Núcleo de Elaboração de Projetos (NEP), Maria Inês Lima de Carvalho Valença Pinto Nunes, na ausência ou impedimento do Diretor do DGE, os poderes previstos nas alíneas a) a g) na parte relativa ao NEP do ponto 5.2.1.
+5.2.2 - Na Coordenadora do Núcleo de Elaboração de Projetos (NEP), [nome], na ausência ou impedimento do Diretor do DGE, os poderes previstos nas alíneas a) a g) na parte relativa ao NEP do ponto 5.2.1.
 
 6 - Em caso de falta, ausência ou impedimento de qualquer dos membros do Conselho Diretivo, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado, as suas competências são exercidas pelo Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes;
+a) na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado, as suas competências são exercidas pelo Vice-Presidente [nome];
 
-b) na falta, ausência ou impedimento do Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes, as suas competências são exercidas pela Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado;
+b) na falta, ausência ou impedimento do Vice-Presidente [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado;
 
-c) na falta, ausência ou impedimento do Vogal Augusto Miguel da Gama Antunes de Albuquerque, as suas competências são exercidas pela Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado;
+c) na falta, ausência ou impedimento do Vogal [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado;
 
-d) na falta, ausência ou impedimento da Vogal, Rosália Celina Ramoa da Silva Rodrigues, as suas competências são exercidas pelo Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes.
+d) na falta, ausência ou impedimento da Vogal, [nome], as suas competências são exercidas pelo Vice-Presidente [nome].
 
 7 - A presente deliberação revoga a [Deliberação n.º 1410/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1410-2024-893763426), de 11 outubro, publicada na 2.ª série do Diário da República n.º 210, de 29 de outubro.
 

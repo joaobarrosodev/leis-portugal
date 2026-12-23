@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Preâmbulo
 
 O Regime do Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado "RCTFP", aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, prevê que determinadas matérias possam ser objecto de regulamentação colectiva de trabalho.
 
-Atendendo às especificidades dos serviços que a Freguesia de Alfragide presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objectivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Colectivo de Entidade Empregadora Pública entre a Junta de Freguesia de Alfragide, representada pela Sra. Presidente, Beatriz Azevedo Noronha, e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por Frederico Nuno Silva Vilas Santos Simões e Ludgero Paulo Nascimento Pintão.
+Atendendo às especificidades dos serviços que a Freguesia de Alfragide presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objectivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Colectivo de Entidade Empregadora Pública entre a Junta de Freguesia de Alfragide, representada pela Sra. Presidente, [nome], e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por [nome].
 
 ### Capítulo I — Área, âmbito e vigência
 
@@ -562,15 +564,15 @@ Amadora, 7 de Março de 2014.
 
 Pelo Empregador Público:
 
-A Presidente da Junta de Freguesia de Alfragide, Beatriz Azevedo de Noronha.
+A Presidente da Junta de Freguesia de Alfragide, [nome].
 
 Pela Associação Sindical:
 
 Em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local:
 
-Frederico Nuno Silva Vilas Santos Simões.
+[nome].
 
-Ludgero Paulo Nascimento Pintão.
+[nome].
 
 Depositado em 2 de fevereiro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 19/2018, a fls. 75 do Livro n.º 2, em execução da sentença proferida no processo n.º 1144/15.0BELSB que correu termos na 5.ª Unidade Orgânica do Tribunal Administrativo de Círculo de Lisboa.
 

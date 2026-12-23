@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 530/2003 - AP. - Por deliberação do conselho de administração de 14 de Agosto de 2002, ratificado pelo conselho de administração da Administração Regional de Saúde do Norte em 5 de Fevereiro de 2003:
 
-Lia Denise Pires Oliveira Castro Costa, auxiliar de apoio e vigilância - autorizada a contratação em regime de contrato de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período, conforme o previsto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a contratação em regime de contrato de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período, conforme o previsto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Março de 2003. - O Administrador-Delegado, Luís António Castanheira Nunes.

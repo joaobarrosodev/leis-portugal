@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Rancho Folclórico Etnográfico da Sociedade Recreativa Pró Casais. ... 250 ...
 
 Tramagal Intercultural ... 1 500 ... 4 de Setembro de 2003.
 
-Associação Cultural, Recreativa e Desportiva de Fontainhas da Serra. ... 2 000 ... 4 de Setembro de 2003.
+Associação Cultural, Recreativa e Desportiva [nome]. ... 2 000 ... 4 de Setembro de 2003.
 
 Associação Equestre Regional de Fátima. ... 500 ... 4 de Setembro de 2003.
 
@@ -130,13 +132,13 @@ Centro Cultural e Recreativo de Peras Ruivas. ... 1 000 ... 4 de Setembro de 200
 
 SCALABITUNA - Tuna do Instituto Politécnico de Santarém. ... 500 ... 4 de Setembro de 2003.
 
-Vitória Futebol Club Mindense1 ... 500 ... 4 de Dezembro de 2003.
+[nome] Mindense1 ... 500 ... 4 de Dezembro de 2003.
 
 Sindicato Nacional dos Profissionais da Educação. ... 250 ... 4 de Dezembro de 2003.
 
 Centro de Apoio Social de Ulme ... 3 500 ... 4 de Dezembro de 2003.
 
-Clube Estrela Verde ... 2 500 ... 4 de Dezembro de 2003.
+Clube [nome] ... 2 500 ... 4 de Dezembro de 2003.
 
 Liga Regional de Melhoramentos de Ortiga. ... 1 000 ... 4 de Dezembro de 2003.
 
@@ -166,7 +168,7 @@ Companhia de Teatro do Ribatejo. ... 375 ... 6 de Outubro de 2003.
 
 Associação Recreativa Cultural e Desportiva Fajardense. ... 2 500 ... 6 de Outubro de 2003.
 
-Laurinda Marques da Graça ... 2 500 ... 6 de Outubro de 2003.
+[nome] ... 2 500 ... 6 de Outubro de 2003.
 
 Cruz Vermelha Portuguesa ... 500 ... 6 de Outubro de 2003.
 
@@ -234,7 +236,7 @@ Centro de Recuperação Infantil Ouriense. ... 5 000 ... 16 de Dezembro de 2003.
 
 Centro Desportivo de Fátima ... 5 000 ... 16 de Dezembro de 2003.
 
-Grupo Desportivo e Cultural de Seiça. ... 3 500 ... 16 de Dezembro de 2003.
+Grupo Desportivo e Cultural [nome]. ... 3 500 ... 16 de Dezembro de 2003.
 
 Grupo Desportivo e Cultural Eira-pedrense. ... 1 500 ... 16 de Dezembro de 2003.
 
@@ -254,7 +256,7 @@ Associação Recreativa Filarmónica Frazoeirense. ... 500 ... 17 de Julho de 20
 
 Grupo Desportivo Sandoeirense ... 3 500 ... 17 de Julho de 2003.
 
-Laurinda Marques da Graça ... 2 500 ... 17 de Julho de 2003.
+[nome] ... 2 500 ... 17 de Julho de 2003.
 
 Natureza Motor Club ... 1 500 ... 17 de Julho de 2003.
 
@@ -268,7 +270,7 @@ Associação Cultural Soc. Pessoal do Governo Civil de Santarém. ... 5 000 ... 
 
 Clube Desportivo Amiense ... 2 500 ... 17 de Julho de 2003.
 
-Susana Isabel das Neves ... 600 ... 17 de Outubro de 2003.
+[nome] ... 600 ... 17 de Outubro de 2003.
 
 Rancho Folclórico da Ribeira de Santarém. ... 250 ... 18 de Agosto de 2003.
 
@@ -276,7 +278,7 @@ União Desportiva de Santarém - Secção de Pesca. ... 250 ... 18 de Agosto de 
 
 Sociedade Musical Mindense ... 2 500 ... 19 de Novembro de 2003.
 
-Grupo Columbófilo de Vila Chã de Ourique. ... 1 000 ... 19 de Novembro de 2003.
+Grupo Columbófilo de Vila [nome]. ... 1 000 ... 19 de Novembro de 2003.
 
 Associação Nacional dos Aposentados da Polícia. ... 500 ... 19 de Novembro de 2003.
 
@@ -290,7 +292,7 @@ Federação dos Bombeiros do Distrito de Santarém. ... 55 000 ... 21 de Novembr
 
 Lar de São José ... 1 000 ... 21 de Novembro de 2003.
 
-Associação Humanitária Bombeiros Voluntários de Fátima. ... 9 000 ... 21 de Novembro de 2003.
+Associação Humanitária Bombeiros Voluntários [nome]. ... 9 000 ... 21 de Novembro de 2003.
 
 Grupo Desportivo Sandoeirense1 ... 500 ... 21 de Novembro de 2003.
 
@@ -304,7 +306,7 @@ Sociedade Filarmónica Inst. Cultural Musical de Gançaria. ... 1 500 ... 21 de 
 
 Sociedade Musical União Pernense (Música Nova). ... 500 ... 21 de Novembro de 2003.
 
-CRIT - Centro de Reabilitação e Integração Torrejana. ... 750 ... 21 de Novembro de 2003.
+CRIT - Centro de Reabilitação e Integração [nome]. ... 750 ... 21 de Novembro de 2003.
 
 Casa do Povo de Mouriscas ... 2 500 ... 22 de Agosto de 2003.
 
@@ -324,7 +326,7 @@ Liga dos Bombeiros Portugueses ... 750 ... 23 de Setembro de 2003.
 
 Associação Desportiva e Cultural do Alveijar. ... 1 000 ... 23 de Setembro de 2003.
 
-Grupo Desportivo e Cultural de Seiça. ... 2 500 ... 23 de Setembro de 2003.
+Grupo Desportivo e Cultural [nome]. ... 2 500 ... 23 de Setembro de 2003.
 
 SEPLEU - Santarém Sul ... 250 ... 23 de Setembro de 2003.
 
@@ -360,9 +362,9 @@ Associação dos ex-Prisioneiros de Guerra da Índia e Timor. ... 500 ... 24 de 
 
 Fábrica da Igreja Paroquial da Moçarria. ... 500 ... 24 de Julho de 2003.
 
-Tuna Académica da Escola Superior Agrária de Santarém. ... 250 ... 24 de Julho de 2003.
+[nome] da Escola Superior Agrária de Santarém. ... 250 ... 24 de Julho de 2003.
 
-Academia World - Jeunesse Torrejana. ... 250 ... 24 de Julho de 2003.
+Academia World - [nome]. ... 250 ... 24 de Julho de 2003.
 
 Clube Lazer, Aventura e Competição do Entroncamento. ... 500 ... 24 de Outubro de 2003.
 
@@ -370,7 +372,7 @@ Associação Portuguesa de Enfermeiros. ... 500 ... 24 de Outubro de 2003.
 
 Associação de Cultura e Recreio de Toucinhos. ... 2 500 ... 24 de Outubro de 2003.
 
-Fátima Missionária ... 500 ... 24 de Outubro de 2003.
+[nome] ... 500 ... 24 de Outubro de 2003.
 
 Associação Recreativa e Cultural de Arrouquelas. ... 500 ... 24 de Outubro de 2003.
 
@@ -380,7 +382,7 @@ CAF - Centro de Apoio à Família. ... 1 500 ... 24 de Outubro de 2003.
 
 Centro Cultural e Recreativo Arneirense. ... 500 ... 24 de Outubro de 2003.
 
-Grupo de Dadores de Sangue de Pernes. ... 250 ... 24 de Outubro de 2003.
+Grupo de [nome]. ... 250 ... 24 de Outubro de 2003.
 
 Tramagal Sport União ... 2 500 ... 26 de Dezembro de 2003.
 
@@ -390,7 +392,7 @@ Mosteiro de N.ª Sr.ª da Boa Esperança. ... 1 500 ... 26 de Dezembro de 2003.
 
 Corpo Nacional de Escutas - Agrupamento 542. ... 2 500 ... 26 de Dezembro de 2003.
 
-Associação Cultural Rec. Melh. e Bem Estar Social P. Pires. ... 2 500 ... 26 de Dezembro de 2003.
+Associação Cultural Rec. Melh. e Bem Estar Social [nome]. ... 2 500 ... 26 de Dezembro de 2003.
 
 Clube de Atletismo de Ferreira do Zêzere. ... 2 500 ... 26 de Dezembro de 2003.
 
@@ -410,7 +412,7 @@ Associação Cultural e Desportiva de Valhascos. ... 1 500 ... 26 de Dezembro de
 
 Grupo Desportivo Os Lagartos do Sardoal. ... 2 500 ... 26 de Dezembro de 2003.
 
-Associação Cultural Desportiva e Solidariedade Social Paço Comenda. ... 500 ... 26 de Dezembro de 2003.
+Associação Cultural Desportiva e Solidariedade Social [nome]. ... 500 ... 26 de Dezembro de 2003.
 
 Associação Cultural e Recreativa Soianda. ... 1 500 ... 26 de Dezembro de 2003.
 
@@ -418,7 +420,7 @@ Associação Cultural Recreativa e Social de Venda Nova. ... 2 500 ... 26 de Dez
 
 Centro Cultural e Recreativo de Alga. ... 2 500 ... 26 de Dezembro de 2003.
 
-Fábrica da Igreja Paroquial de Casais - Capela Assamassa. ... 2 500 ... 26 de Dezembro de 2003.
+Fábrica da Igreja Paroquial de Casais - [nome]. ... 2 500 ... 26 de Dezembro de 2003.
 
 Associação Columbófila do Distrito de Santarém. ... 2 000 ... 26 de Dezembro de 2003.
 

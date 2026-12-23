@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 670/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 5 de Março de 2001:
 
-Maria Belém Oliveira Gonçalves Coimbra, enfermeira especialista, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada definitivamente, por urgente conveniência de serviço, enfermeira-chefe, nível 3, escalão 3, índice 210, do quadro de pessoal deste Hospital, após concurso de provimento, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, considerando-se exonerada da categoria anterior a partir de 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeada definitivamente, por urgente conveniência de serviço, enfermeira-chefe, nível 3, escalão 3, índice 210, do quadro de pessoal deste Hospital, após concurso de provimento, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, considerando-se exonerada da categoria anterior a partir de 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Março de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 611/2014
 
-Nos termos do disposto conjugadamente no n.º 1, do artigo 35.º do Código do Procedimento Administrativo (CPA), e no n.º 3, do artigo 17.º da Portaria n.º 135/2012, de 8 de maio, que aprova os Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), o Conselho Diretivo delibera delegar nos diretores de segurança social dos Centros Distritais de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Faro, Guarda, Leiria, Lisboa, Portalegre, Santarém, Setúbal, Viana do Castelo, Vila Real e Viseu, respetivamente, licenciados Rui Miguel Rocha da Cruz, Helena Maria Fernandes Branquinho Morgado Barreto, Rui Miguel Meira Barreira, Martinho Eduardo Nascimento, António de Melo Bernardo, Ramiro Ferreira Miranda, Sónia Cristina Silva dos Ramos, Ofélia Isabel Andrés da Conceição Ramos, Jacinto Dias, Maria do Céu Costa Bogalho Mendes, Maria Fernanda Fitas Cordeiro Henriques Tomás, João Carlos Vintém Laranjo, Tiago de Sampaio e Melo Marques Leite, Ana Clara de Sousa Birrento Matos Silva, José Eduardo Esteves, José Augusto Fernandes Barroso Borges Rebelo, Armindo Telmo Antunes Ferreira e na Diretora Adjunta de Segurança Social do Centro Distrital do Porto, licenciada Ana Cristina Sobral Marques Venâncio, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
+Nos termos do disposto conjugadamente no n.º 1, do artigo 35.º do Código do Procedimento Administrativo (CPA), e no n.º 3, do artigo 17.º da Portaria n.º 135/2012, de 8 de maio, que aprova os Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), o Conselho Diretivo delibera delegar nos diretores de segurança social dos Centros Distritais de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Faro, Guarda, Leiria, Lisboa, Portalegre, Santarém, Setúbal, Viana do Castelo, Vila Real e Viseu, respetivamente, licenciados [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] e na Diretora Adjunta de Segurança Social do Centro Distrital do Porto, licenciada [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
 
 1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património, desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Diretivo sobre a matéria:
 
@@ -263,7 +265,7 @@ Nos termos do disposto conjugadamente no n.º 1, do artigo 35.º do Código do P
 
 5 - A presente deliberação produz efeitos imediatos e, por força dela e do disposto no n.º 1 do artigo 137.º do CPA, ficam desde já ratificados todos os atos praticados pelos mencionados dirigentes no âmbito da aplicação da presente delegação de competências.
 
-6 - Ao abrigo da citada disposição legal, ficam igualmente ratificados os atos praticados pelos anteriores diretores de segurança social, licenciados António Maria Santos Sousa, Susana Martins Branco, Manuel Moreira de Sampaio Pimentel Leitão, Paulo Jorge Araújo Vale e Joaquim António Ferreira Seixas, respetivamente, dos Centros Distritais de Aveiro, Lisboa, Porto, Viana do Castelo e Viseu, nas matérias a que se refere a presente delegação de competências.
+6 - Ao abrigo da citada disposição legal, ficam igualmente ratificados os atos praticados pelos anteriores diretores de segurança social, licenciados [nome], [nome], [nome], [nome], respetivamente, dos Centros Distritais de Aveiro, Lisboa, Porto, Viana do Castelo e Viseu, nas matérias a que se refere a presente delegação de competências.
 
 18 de fevereiro de 2014. - Pelo Conselho Diretivo, a Presidente, Mariana Ribeiro Ferreira.
 

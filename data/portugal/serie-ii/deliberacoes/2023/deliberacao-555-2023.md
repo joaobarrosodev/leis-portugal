@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213462957:por
 title: Deliberação n.º 555/2023
 short_title: null
-summary: Subdelegação de competências na diretora do Serviço de Gestão de Compras, Dr.ª Ana Paula Ribeiro
+summary: Subdelegação de competências na diretora do Serviço de Gestão de Compras, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação de Subdelegação de Competências
 
-Nos termos das disposições do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), aplicáveis ao Centro Hospitalar Universitário Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.2.1.2 da referida Delegação de Competências, subdelego na Diretora do Serviço de Gestão de Compras, Dra. Ana Paula Lourenço Ribeiro, a competência para a prática dos seguintes atos:
+Nos termos das disposições do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), aplicáveis ao Centro Hospitalar Universitário Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.2.1.2 da referida Delegação de Competências, subdelego na Diretora do Serviço de Gestão de Compras, Dra. [nome], a competência para a prática dos seguintes atos:
 
 a) Os poderes necessários para autorização de despesas de bens de consumo e serviços até ao montante de (euro) 200.000,00 + IVA e com despesas de investimento até (euro) 25.000,00 + IVA;
 

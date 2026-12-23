@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,6 +111,6 @@ CF = 0,70 AC +0,30 EPS
 
 CF = 0,70 PC + 0,30 EPS»
 
-1 de Fevereiro de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias:
+1 de Fevereiro de 2010. - A Vogal Executiva do Conselho de Administração, [nome]:
 
 202870813

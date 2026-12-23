@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1625515:por
 title: Deliberação n.º 47/2008
 short_title: null
-summary: Plano de Pormenor de Casal da Lapa
+summary: Plano de Pormenor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Mais torna público que a Assembleia Municipal de Pampilhosa da Serra, na sua re
 
 ###### Artigo 1º — Objectivo e âmbito
 
-1 - O Plano de Pormenor de Casal da Lapa, adiante designado por PPCL de que o presente regulamento faz parte, tem como objectivo estabelecer os princípios e as regras a que deverão obedecer a ocupação, o uso e transformação do solo na área de intervenção, mencionada no número seguinte, nomeadamente quanto a concepção do espaço urbano, condições gerais de urbanização e da edificação e arranjos de espaços exteriores públicos e privados, conforme delimitação na Planta de Implantação correspondendo a uma área de 17,20 ha.
+1 - O Plano de Pormenor de [nome], adiante designado por PPCL de que o presente regulamento faz parte, tem como objectivo estabelecer os princípios e as regras a que deverão obedecer a ocupação, o uso e transformação do solo na área de intervenção, mencionada no número seguinte, nomeadamente quanto a concepção do espaço urbano, condições gerais de urbanização e da edificação e arranjos de espaços exteriores públicos e privados, conforme delimitação na Planta de Implantação correspondendo a uma área de 17,20 ha.
 
-2 - O Plano de Pormenor de Casal da Lapa abrange e aplica-se à Unidade Operativa de Planeamento e Gestão definidas no Plano de Ordenamento da Albufeira de Santa Luzia, adiante definidas como UOPG I.
+2 - O Plano de Pormenor de [nome] abrange e aplica-se à Unidade Operativa de Planeamento e Gestão definidas no Plano de Ordenamento da Albufeira de Santa Luzia, adiante definidas como UOPG I.
 
 3 - O Plano é um Regulamento Administrativo, pelo que todas as acções de iniciativa pública, privada ou cooperativa que tenham por objectivo e âmbito territorial os referidos no artigo 1º deste Regulamento, respeitarão obrigatoriamente as suas disposições, sem prejuízo das atribuições e competências cometidas pela lei em vigor, às demais entidades de direito público.
 
@@ -332,7 +334,7 @@ i. Para edificação de mais do que um fogo destinado a habitação por parcela 
 
 1 - Os usos, índices e tipologias destas parcelas são os definidos na Planta de Implantação.
 
-2 - A implantação das edificações só é permitida dentro do Polígono Máximo de Implantação definido na Planta de Implantação.
+2 - A implantação das edificações só é permitida dentro do Polígono [nome] definido na Planta de Implantação.
 
 3 - As construções previstas nas parcelas P (1 a 10) correspondem a habitações unifamiliares isoladas, de dois pisos, com volumetria idêntica pelo que deve ser assegurada a necessária unidade de conjunto, com a observância das seguintes prescrições:
 

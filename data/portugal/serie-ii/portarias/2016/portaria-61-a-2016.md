@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Os subsídios anuais atribuídos às famílias no âmbito dos contratos simples 
 
 Os contratos Simples e de Desenvolvimento de Apoio à Família assumem natureza plurianual, com duração correspondente ao ano escolar e a sua celebração pressupõe a realização de formalidades no âmbito da autorização da despesa e da lei dos compromissos.
 
-Verificando-se a necessidade de abranger mais alunos carenciados na região norte, o valor previsional do contrato celebrado com o Colégio Júlio Dinis excedeu o valor inicial de 99.759,58(euro) e em conformidade com a legislação mencionada torna-se necessário realizar uma alteração à [Portaria n.º 1061/2014](https://diariodarepublica.pt/dr/detalhe/portaria/1061-2014-65952802), de 19 de dezembro.
+Verificando-se a necessidade de abranger mais alunos carenciados na região norte, o valor previsional do contrato celebrado com o Colégio [nome] excedeu o valor inicial de 99.759,58(euro) e em conformidade com a legislação mencionada torna-se necessário realizar uma alteração à [Portaria n.º 1061/2014](https://diariodarepublica.pt/dr/detalhe/portaria/1061-2014-65952802), de 19 de dezembro.
 
 Nestes termos, e em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, bem como na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada pelas Leis n.os [20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, [64/2012](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), de 20 de dezembro, e [83-C/2013](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), de 31 de dezembro, determina-se o seguinte:
 

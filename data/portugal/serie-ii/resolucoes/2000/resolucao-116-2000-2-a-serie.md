@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2987190:por
-  label: "Substituídos o embaixador João Pedro de Almeida da Silveira de Carvalho Borges e o Eng. Pedro Eduardo Passos da\
-    \ Cunha Serra pela RES.123/2001(2ªSÉRIE).2001.09.20.PCM DR.IIS [235] de 10/Out/2001\0\0"
+  label: "Substituídos o embaixador [nome] e o Eng. [nome] pela RES.123/2001(2ªSÉRIE).2001.09.20.PCM DR.IIS [235] de 10/Out/2001\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/123-2001-2987190
   date: '2001-09-20'
 - type: cites
@@ -107,38 +109,38 @@ Nos termos das alíneas e) e g) do artigo 199.º da Constituição, o Conselho d
 
 1 - Designar como representantes efectivos do Governo no Conselho Económico e Social:
 
-Prof. Doutor Fernando Maria Lopes Chau.
+Prof. [nome].
 
-Embaixador João Pedro Almeida Silveira Carvalho.
+[nome].
 
-Dr.ª Alda Caetano de Carvalho.
+Dr.ª [nome].
 
-Engenheiro Arménio José Nobre de Oliveira Faria.
+Engenheiro [nome].
 
-Dr. João Abel de Freitas.
+Dr. [nome].
 
-Prof. Doutor Francisco Cabral Cordovil.
+Prof. [nome].
 
-Dr. Luís Manuel Antunes Capucha.
+Dr. [nome].
 
-Dr. Fernando Ribeiro Lopes.
+Dr. [nome].
 
 2 - Designar como representantes suplentes do Governo no Conselho Económico e Social:
 
-Dr. Paulo Alexandre Dias de Vasconcelos Afonso.
+Dr. [nome].
 
-Dr. José Carlos Gomes dos Santos.
+Dr. [nome].
 
-Dr.ª Julieta do Rosário Lisardo dos Santos Batista Estêvão.
+Dr.ª [nome].
 
-Dr. António Pinto Fazendeiro.
+Dr. [nome].
 
-Prof. Doutor José Luís Castanheira.
+Prof. [nome].
 
-Dr.ª Maria Cândida Rodrigues Medeiros Soares.
+Dr.ª [nome].
 
-Engenheiro Pedro Cunha Serra.
+Engenheiro [nome].
 
-Prof. Doutor João Ferreira de Almeida.
+Prof. [nome].
 
 27 de Julho de 2000. - O Primeiro-Ministro, em exercício, Jaime José Matos da Gama.

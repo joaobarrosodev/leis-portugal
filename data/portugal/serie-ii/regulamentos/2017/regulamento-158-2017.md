@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -515,13 +517,13 @@ p) Violar qualquer das disposições constantes do acordo de utilização ou do 
 
 ###### Artigo 28.º — Sanções
 
-1 - O não cumprimento pelos utilizadores da Horta Comunitária de Vila Nova de Poiares do disposto no presente regulamento e do clausulado do acordo de utilização pode dar origem, em função da gravidade da infração e da culpa do agente, à aplicação das seguintes sanções:
+1 - O não cumprimento pelos utilizadores da [nome] de Vila Nova de Poiares do disposto no presente regulamento e do clausulado do acordo de utilização pode dar origem, em função da gravidade da infração e da culpa do agente, à aplicação das seguintes sanções:
 
 a) Repreensão escrita;
 
 b) Resolução unilateral do acordo de utilização; e
 
-c) Inibição temporária de candidatura e participação no projeto «Horta Comunitária de Vila Nova de Poiares», por um período até dois anos.
+c) Inibição temporária de candidatura e participação no projeto «[nome] de Vila Nova de Poiares», por um período até dois anos.
 
 2 - A repreensão escrita é aplicada pelo gestor de projeto quando se verifique:
 

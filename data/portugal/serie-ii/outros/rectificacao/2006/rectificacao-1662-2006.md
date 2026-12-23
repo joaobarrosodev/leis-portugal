@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,4 +101,4 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 208, de 27 de Outubro de 2006, o regulamento da CMVM n.º 6/2006, rectifica-se que, no artigo 5.º, onde se lê "referidos no artigo 2.º" deve ler-se "referidos nos artigos 2.º, 3.º e 4.º".
 
-30 de Outubro de 2006. - Os Vogais do Conselho Directivo: Rui Ambrósio Tribolet - Rui Correia Pedras.
+30 de Outubro de 2006. - Os Vogais do Conselho Directivo: [nome] - [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,67 +94,67 @@ validation:
 
 Deliberação n.º 23/2005 - AP. - Por deliberação de sessão de 3 de Março de 2004 do conselho de administração do Hospital de São José, devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 30 de Junho de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, com efeitos às datas abaixo indicadas:
 
-Ana Alexandra Vieira Torres - de 19 de Março de 2004.
+[nome] - de 19 de Março de 2004.
 
-Ana Elisabete Teles Pinto - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Ana Filipa Carrilho Lopes - de 24 de Março de 2004.
+[nome] - de 24 de Março de 2004.
 
-Ana Isabel Bento Iglésias - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Anabela Vasques Chaves Jesus - de 8 de Março de 2004.
+[nome] - de 8 de Março de 2004.
 
-Ângela Maria Carilho Pão Alvo - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-António Maria Comprido Escoval - de 2 de Abril de 2004.
+[nome] - de 2 de Abril de 2004.
 
-Carla Alexandra Vasques Ventura Sequeiro - de 15 de Março de 2004.
+[nome] - de 15 de Março de 2004.
 
-Fernando Prazeres Sequeira de Melo - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Helena Maria Fernandes Direito Saraiva Afonso - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Henriqueta Maria Castanheira Almeida e Silva - de 15 de Março de 2004.
+[nome] - de 15 de Março de 2004.
 
-Hugo Alexandre Pinho Reis - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Isabel Maria da Silva Alves Cardoso - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Jorge Manuel Marques Palma - de 30 de Março de 2004.
+[nome] - de 30 de Março de 2004.
 
-José Luís dos Santos Soares Dias Aguiar - de 30 de Março de 2004.
+[nome] - de 30 de Março de 2004.
 
-Julieta Casinda Carreido - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Luís Eduardo Carvalho de Sousa - de 8 de Março de 2004.
+[nome] - de 8 de Março de 2004.
 
-Maria Esmeralda Ferreira Correia da Silva - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Maria Helena Ruas Coelho Guerreiro Fernandes - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Maria Luísa Pereira Gonçalves Ramada - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Maria Lurdes de Gouveia Vieira - de 12 de Abril de 2004.
+[nome] - de 12 de Abril de 2004.
 
-Maria Raquel Loureiro Lopes - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Marta Augusta Ramos Pires de Almeida - de 9 de Março de 2004.
+[nome] - de 9 de Março de 2004.
 
-Mónica Joana Fernandes Ferreira Jorge de Almeida - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Sónia Maria Castanheira Garcia - de 8 de Março de 2004.
+[nome] - de 8 de Março de 2004.
 
-Sónia Maria Nunes Barroca - de 12 de Março de 2004.
+[nome] - de 12 de Março de 2004.
 
-Susana Carolina Carvalho Pires - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Vanda Filipa Sengo Cardoso Ferreira - de 25 de Março de 2004.
+[nome] - de 25 de Março de 2004.
 
-Vanda Maria Cabrita Nunes - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Vera Lúcia dos Santos Andrade - de 31 de Março de 2004.
+[nome] - de 31 de Março de 2004.
 
-Vilma Pontes Bragança - de 12 de Março de 2004.
+[nome] - de 12 de Março de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

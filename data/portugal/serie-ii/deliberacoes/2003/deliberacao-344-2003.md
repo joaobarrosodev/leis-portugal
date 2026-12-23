@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 # Deliberação n.º 344/2003
 
-Deliberação n.º 344/2003. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 21 428/2002, de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Hospital de Santa Maria delega, com a faculdade de subdelegar, e subdelega no administrador-delegado Dr. António José Albino Freire a competência para a prática dos seguintes actos:
+Deliberação n.º 344/2003. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 21 428/2002, de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, o conselho de administração do Hospital de Santa Maria delega, com a faculdade de subdelegar, e subdelega no administrador-delegado Dr. [nome] a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -238,4 +240,4 @@ Deliberação n.º 344/2003. - Ao abrigo do disposto nos artigos 35.º, 36.º e 
 
 Esta deliberação produz efeitos desde 20 de Janeiro, ficando, também, por ela, ratificados todos os actos que no âmbito dos poderes delegados e subdelegados tenham sido praticados pelo referido dirigente.
 
-5 de Fevereiro de 2003. - Pelo Conselho de Administração: F. Coelho Rosa, presidente - J. A. Correia da Cunha, director clínico - M. P. Silvestre Coelho, enfermeira-directora.
+5 de Fevereiro de 2003. - Pelo Conselho de Administração: F. Coelho Rosa, presidente - [nome], director clínico - [nome], enfermeira-directora.

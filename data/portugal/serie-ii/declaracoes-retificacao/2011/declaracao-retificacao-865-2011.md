@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ A responsabilidade social e ambiental nas organizações públicas:
 
 O papel das relações públicas na cultura socialmente responsável.»
 
-2 - Rectifica-se, ainda, a referência C no que respeita à composição do respectivo júri. A vogal suplente, licenciada Mabel Maria Dias Lourenço Gomes de Barros Horta, é substituída pela técnica superior licenciada Maria Manuela Lopes Gaspar Marques, por ser opositora ao concurso e, por esse motivo, ficar impedida de participar no referido órgão.
+2 - Rectifica-se, ainda, a referência C no que respeita à composição do respectivo júri. A vogal suplente, licenciada [nome], é substituída pela técnica superior licenciada [nome], por ser opositora ao concurso e, por esse motivo, ficar impedida de participar no referido órgão.
 
 3 - Na sequência da presente rectificação, estabelece-se mais 10 dias úteis para apresentação de candidaturas ao procedimento concursal aberto no referido aviso.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409440:por
 title: Deliberação n.º 774/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Carla Cristina Esteves Coimbra, no cargo de ­diretora da Unidade de Planeamento
-  e Desenvolvimento Regional, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeia, em regime de substituição, [nome], no cargo de diretora da Unidade de Planeamento e Desenvolvimento Regional,
+  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Carla Cristina Esteves Coimbra, no cargo de Diretora da Unidade de Planeamento e Desenvolvimento Regional.
+1 - Nomear em regime de substituição [nome], no cargo de Diretora da Unidade de Planeamento e Desenvolvimento Regional.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciada na nota curricular anexa.
 
@@ -125,30 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Carla Cristina Esteves Coimbra;
-
-Data de Nascimento: [data].
-
-2 - Habilitações literárias:
-
-2007 - Mestrado em Economia (área de especialização de Economia Aplicada), pela Faculdade de Economia da Universidade de Coimbra;
-
-1997 - Licenciatura em Economia, pela Faculdade de Economia da Universidade de Coimbra.
-
-3 - Experiência profissional:
-
-2017-2024 - Comissão de Coordenação e Desenvolvimento Regional do Centro, Chefe de Divisão de Planeamento e Avaliação;
-
-2010-2017 - Comissão de Coordenação e Desenvolvimento Regional do Centro, Coordenadora do Órgão de Acompanhamento das Dinâmicas Regionais;
-
-1998-2009 - Instituto Nacional de Estatística (I.N.E.), Técnica Superior de Estatística no Gabinete de Estudos Regionais e no Serviço de Estatísticas Territoriais;
-
-2002 - Instituto Nacional de Estatística (I.N.E.), Coordenadora do Núcleo de Estudos Regionais, em regime de substituição;
-
-1999-2000 - Instituto Superior Bissaya Barreto, Professora da disciplina de Macroeconomia aos cursos de Gestão e Administração Pública e Ciências Empresariais;
-
-1997-1998 - Associação Comercial e Industrial de Coimbra, Técnica de consultoria no Gabinete de Estudos e Projetos.
+[…]
 
 317752417

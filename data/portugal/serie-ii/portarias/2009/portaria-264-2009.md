@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135079:por
 title: Portaria n.º 264/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ MED 119841-G, Alberto António da Rocha Pereira
+summary: Promoção ao posto de TCOR do MAJ MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto que lhe vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25JUN, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30AGO, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea d) do n.º 1 do artigo 217.º e no n.º 5 do artigo 254.º do mesmo Estatuto:
 
-Quadro de Oficiais MED:
+Quadro de [nome]:
 
 Tenente-coronel:
 
-MAJ MED 119841-G, Alberto António da Rocha Pereira, HFA
+MAJ MED [número], [nome], HFA
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED 070976-L Jorge Manuel Rocha dos Reis Varandas, verificada em 31OUT08.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED [número] [nome], verificada em 31OUT08.
 
 Conta a antiguidade e os efeitos administrativos desde 31OUT08.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-31 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+31 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

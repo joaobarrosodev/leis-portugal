@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 119/2013
 
-O Aqueduto de Carnaxide é um sistema independente do Aqueduto das Águas Livres, e inclusivamente do Aqueduto das Francesas, também sito em Carnaxide, ainda que partilhe os mesmos arquitetos, o mesmo financiamento público e o mesmo contexto de fomento de obras públicas pombalinas no que respeita ao abastecimento de água à região de Lisboa ao longo do século XVIII. O projeto, em estilo barroco e neoclássico, está atribuído a Carlos Mardel, embora a construção só tenha principiado após a sua morte, em 1765, inaugurando-se o fornecimento de água à população logo no ano seguinte.
+O Aqueduto de Carnaxide é um sistema independente do Aqueduto das Águas Livres, e inclusivamente do Aqueduto das Francesas, também sito em Carnaxide, ainda que partilhe os mesmos arquitetos, o mesmo financiamento público e o mesmo contexto de fomento de obras públicas pombalinas no que respeita ao abastecimento de água à região de Lisboa ao longo do século XVIII. O projeto, em estilo barroco e neoclássico, está atribuído a [nome], embora a construção só tenha principiado após a sua morte, em 1765, inaugurando-se o fornecimento de água à população logo no ano seguinte.
 
 O aqueduto é sobretudo um sistema de galerias subterrâneas, apenas emergindo à superfície as três claraboias, a mãe de água que assinala a nascente, de planta octogonal encimada por lanternim, e o chafariz, que constitui em si mesmo um exemplo relevante de arquitetura pública setecentista em Portugal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 2053/2000 - AP. - Por deliberação de 26 de Junho de 2000, do conselho de administração deste Centro:
 
-António dos Santos Pereira, António José Alves Magalhães, Cristina Maria Ramos Oliveira, Helena Martins Duarte da Conceição, Isabel Maria Ribeiro Fernandes, Jorge Ramalho de Oliveira Simões, Patrícia Micaela Pinto Fernandes e Rui Alberto Carvalho Diz, nomeados definitivamente enfermeiros, nível 1, escalão 1, índice 104, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 26 de Junho de 2000, mediante prévia aprovação em concurso.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], nomeados definitivamente enfermeiros, nível 1, escalão 1, índice 104, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 26 de Junho de 2000, mediante prévia aprovação em concurso.
 
 Por deliberação de 11 de Julho de 2000, do conselho de administração deste Centro:
 
-Alcina Maria Marques Trindade, Anabela da Rocha Gilvaz e Rosa Maria Pereira Simões, enfermeiras, nível 1, do quadro dos CHC - nomeadas definitivamente enfermeiras, nível 1, escalão 1, índice 107, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], [nome], enfermeiras, nível 1, do quadro dos CHC - nomeadas definitivamente enfermeiras, nível 1, escalão 1, índice 107, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Célia Sofia Anjos Carvalho e Maria Sofia Costa Carneirinho, enfermeiras, nível 1, em regime de CAP, neste Centro - nomeadas definitivamente enfermeiras, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 4 de Setembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeiras, nível 1, em regime de CAP, neste Centro - nomeadas definitivamente enfermeiras, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 4 de Setembro de 2000, mediante prévia aprovação em concurso.
 
-Rui Manuel Peça Fernandes da Silva, enfermeiro, nível 1, do quadro do CHC - nomeado definitivamente enfermeiro, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 4 de Setembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeiro, nível 1, do quadro do CHC - nomeado definitivamente enfermeiro, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 4 de Setembro de 2000, mediante prévia aprovação em concurso.
 
-Alda do Patrocínio Luís Marques de Barros, enfermeira, nível 1, em regime de CAP na Administração Regional de Saúde do Centro - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 107, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], enfermeira, nível 1, em regime de CAP na Administração Regional de Saúde do Centro - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 107, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 Por deliberação de 10 de Agosto de 2000, do conselho de administração deste Centro:
 
-Marlene João Soares Bernardes e Sérgio Manuel dos Reis Santiago, enfermeiros, nível 1, em regime de CAP, neste Centro - nomeados definitivamente enfermeiros, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 18 de Setembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeiros, nível 1, em regime de CAP, neste Centro - nomeados definitivamente enfermeiros, nível 1, escalão 1, índice 107, do quadro deste Centro, por urgente conveniência de serviço, com efeitos a partir de 18 de Setembro de 2000, mediante prévia aprovação em concurso.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

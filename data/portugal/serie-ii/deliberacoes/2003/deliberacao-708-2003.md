@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 708/2003. - Por deliberação de 15 de Abril de 2003 do conselho de administração deste Hospital:
 
-Helga Susana Pimentel Ferreira, Rui Manuel Fornes Vieira, Sandra Isabel da Rocha Adão, Ana Clara Caeiros Xavier de Vasconcelos, João Carlos Rodrigues Morais, Bruno Miguel Alexandre Maurício, Fernando Moisés Florindo Parente, João David de Oliveira Albano, Paula Cristina da Silva Gomes, Rita de Augusto Marques, Marta Cristina Godinho Bentes, Maria João Ferreira Monteiro, Sérgio Paulo Velho Realista, Célia Cristina Pinheiro Viegas, Alexandra de Fátima Guerreiro Pinto, Sandra Maria de Jesus Guerreiro, Susana Isabel Teixeira Lucas, Daniel Miguel Agostinho Guilherme, Irene Maria dos Santos da Fonseca, Vanda Sofia Sutre Cerdeira, Susana Cristina Perdigão Duarte e Susana Alexandra Sorribas dos Santos - nomeados, precedendo concurso externo geral de ingresso, na categoria de enfermeiro do nível I, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/95](https://diariodarepublica.pt/dr/detalhe/portaria/754-1995-465985), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso externo geral de ingresso, na categoria de enfermeiro do nível I, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/95](https://diariodarepublica.pt/dr/detalhe/portaria/754-1995-465985), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 22 de Abril de 2003. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

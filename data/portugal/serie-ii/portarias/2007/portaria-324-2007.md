@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2125485:por
 title: Portaria n.º 324/2007
 short_title: null
-summary: Graduação ao posto de capitão-tenente da classe de marinha do 23990, primeiro-tenente Ricardo Cordeiro de Almeida
-  (no quadro)
+summary: Graduação ao posto de capitão-tenente da classe de marinha do [número], primeiro-tenente [nome] (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Portaria n.º 324/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o primeiro-tenente da classe de marinha 23990, Ricardo Cordeiro de Almeida (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas do n.º 1 do artigo 227.º do EMFAR, com excepção das previstas na alínea d), a contar de 1 de Outubro de 2006, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos dos n.os 2 do artigo 68.º e do artigo 69.º do mencionado Estatuto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o primeiro-tenente da classe de marinha [número], [nome] (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas do n.º 1 do artigo 227.º do EMFAR, com excepção das previstas na alínea d), a contar de 1 de Outubro de 2006, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos dos n.os 2 do artigo 68.º e do artigo 69.º do mencionado Estatuto.
 
 23 de Fevereiro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

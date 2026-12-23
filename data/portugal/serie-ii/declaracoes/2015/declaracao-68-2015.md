@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,15 +141,15 @@ II - Nos termos do n.º 2 do artigo 97.º-A do Regime Jurídico dos Instrumentos
 
 No Anexo III ao Regulamento - Lista de Bens da Carta Municipal do Património Edificado e Paisagístico, onde se lê:
 
-«50.51 - Edifício de habitação unifamiliar/Rua Pinheiro Chagas, 3
+«50.51 - Edifício de habitação unifamiliar/Rua [morada]
 
-50.52 - Edifício de habitação unifamiliar com fachada de azulejo/Av. Cinco de Outubro, 2
+50.52 - Edifício de habitação unifamiliar com fachada de azulejo/Av. [morada]
 
 50.55 - Conjunto arquitetónico/Limites: Rua Marquês de Fronteira, Rua Castilho, Rua da Artilharia Um, Rua Joaquim António de Aguiar».
 
 deve ler-se:
 
-«50.51 - Edifício de habitação unifamiliar/Rua Pinheiro Chagas, 3
+«50.51 - Edifício de habitação unifamiliar/Rua [morada]
 
 50.55 - Conjunto arquitetónico/Limites: Rua Marquês de Fronteira, Rua Castilho, Rua da Artilharia Um, Rua Joaquim António de Aguiar».
 

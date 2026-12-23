@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por despacho do Senhor Reitor da Universidade Nova de Lisboa de 15/01/2024:
 
-Doutora Ana Cecília Afonso Roque - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professora Catedrática, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
+Doutora [nome] - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professora Catedrática, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
 
-Doutor Carlos Carlos Lodeiro Y Espiño - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professor Catedrático, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
+Doutor [nome] - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professor Catedrático, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
 
-Doutor Rui Manuel Freitas Oliveira - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professor Catedrático, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
+Doutor [nome] - autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de "tenure", como Professor Catedrático, com efeitos a partir de 18 de janeiro de 2024, na sequência de procedimento concursal e nas condições previstas no n.º 1 do artigo 19.º do ECDU, com direito ao vencimento mensal no valor de 5.009,55(euro), correspondente ao escalão 1, índice 285, do nível remuneratório entre 84 e 85 da tabela remuneratória única, ficando rescindido o anterior contrato à data do início de funções. (Isento de fiscalização prévia do T.C.)
 
 24 de janeiro de 2024. - O Diretor da Faculdade, Prof. Doutor José Júlio Alves Alferes.
 

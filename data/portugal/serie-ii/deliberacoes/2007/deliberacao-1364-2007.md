@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1567197:por
 title: Deliberação n.º 1364/2007
 short_title: null
-summary: Licença sem vencimento até 90 dias da técnica superior principal do serviço social Maria José Inácio Pereira Guerreiro
+summary: Licença sem vencimento até 90 dias da técnica superior principal do serviço social [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1364/2007
 
-Por deliberação do conselho de administração deste Hospital de 23 de Maio de 2007, foi a Maria José Inácio Pereira Guerreiro, técnica superior principal do serviço social do quadro deste Hospital, autorizada a licença sem vencimento até 90 dias, a partir de 1 de Junho de 2007.
+Por deliberação do conselho de administração deste Hospital de 23 de Maio de 2007, foi a [nome], técnica superior principal do serviço social do quadro deste Hospital, autorizada a licença sem vencimento até 90 dias, a partir de 1 de Junho de 2007.
 
-18 de Junho de 2007. - O Administrador Hospitalar, Victor M.G. Ribeiro Paulo.
+18 de Junho de 2007. - O Administrador Hospitalar, [nome].

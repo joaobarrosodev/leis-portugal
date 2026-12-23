@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Alteração de regime procedimental simplificado
 
 Para conhecimento geral e nos termos da alínea b) do n.º 3 do artigo 148.º e dos n.os 2 e 3 do artigo 149.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, se publica este e outros de igual teor, que serão também afixados nas sedes das juntas de freguesia e noutros lugares do costume.
 
-E eu, Maria Paula Coelho Soares, directora do Departamento de Administração Financeira, o subscrevo.
+E eu, [nome], directora do Departamento de Administração Financeira, o subscrevo.
 
 12 de Junho de 2006. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.

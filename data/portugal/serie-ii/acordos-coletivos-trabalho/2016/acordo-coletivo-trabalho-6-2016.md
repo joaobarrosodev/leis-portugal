@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Entre as matérias que podem ser objeto de regulamentação coletiva encontram-s
 
 Assim, atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes dos seus serviços públicos, aos meios disponíveis para prossecução das atribuições e competências do Município de Alenquer e aos interesses legítimos dos trabalhadores da Autarquia, é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º do RCTFP, o presente Acordo Coletivo de Entidade Empregadora Pública entre o Município de Alenquer, representado pelo Presidente da Câmara
 
-Municipal, Pedro Miguel Ferreira Folgado, e o STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, representado pelos membros dos seus Corpos Gerentes, com poderes bastantes paras se fazer representar e outorgar o presente acordo, Paulo Jorge Agostinho Trindade e Rafael Fortes Louro.
+Municipal, Pedro Miguel Ferreira Folgado, e o STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, representado pelos membros dos seus Corpos Gerentes, com poderes bastantes paras se fazer representar e outorgar o presente acordo, [nome].
 
 Neste sentido, é estabelecido o presente Acordo de Entidade Empregadora Pública.
 
@@ -492,7 +494,7 @@ Pela Associação Sindical:
 
 Pelo STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Paulo Jorge Agostinho Trindade e Rafael Fortes Louro, na qualidade de mandatários.
+[nome], na qualidade de mandatários.
 
 Depositado em 30 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 344/2015, a fls. 80 do Livro n.º 1.
 

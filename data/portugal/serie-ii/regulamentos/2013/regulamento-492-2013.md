@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,7 +299,7 @@ c) Certidão da matrícula na Conservatória do Registo Comercial ou indicação
 
 3 - A cada candidato caberá 1 talhão.
 
-4 - Os valores dos talhões da Horta Recreativa a atribuir serão definidos por deliberação da Câmara Municipal.
+4 - Os valores dos talhões da [nome] a atribuir serão definidos por deliberação da Câmara Municipal.
 
 5 - No ato da assinatura do Acordo de Utilização deverá ser paga pelo candidato a quantia devida nos termos dos números anteriores.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1591/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 10 de Agosto de 2000, no uso das competências delegadas:
 
-João Paulo Amaral Guerra - promovido, precedido de concurso, no lugar de chefe de serviço de cirurgia geral, da clínica oncológica I, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de chefe de serviço de cirurgia geral, da clínica oncológica I, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
-Manuel Hernâni Gomes Ferreira da Silva - promovido, precedido de concurso, no lugar de chefe de serviço de cirurgia geral, da clínica oncológica I, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de chefe de serviço de cirurgia geral, da clínica oncológica I, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
 Nomeadas definitivamente, precedido de concurso, nos lugares de assistentes principais (ramo de nutrição), da carreira técnica superior de saúde, do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação no novo lugar:
 
-Maria Paula Castro Ferreira Alves.
+[nome].
 
-Sónia Maria Azevedo Moreira Cabral.
+[nome].
 
 Nomeados provisoriamente, precedido de concurso, nos lugares de técnicos superiores de 2.ª classe, da carreira técnica superior, do quadro de pessoal deste Centro:
 
-Elsa Magalhães Silva Lucena Sampaio.
+[nome].
 
-Joaquim João Correia Ferreira Leite Moreira.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 767/2001 - AP. - Por deliberação de 23 de Fevereiro de 2001
 
 Autorizada a renovação do horário acrescido (quarenta e duas horas semanais) por seis meses, a partir de 23 de Fevereiro de 2001, às enfermeiras especialistas de saúde materna e obstétrica do serviço da sala de partos:
 
-Ana Luísa Mendes Gomes Coelho.
+[nome].
 
-Anabela Capela Macedo Ribeiro Costa.
+[nome].
 
-Maria Rosário Pinto Coelho Silva Côto.
+[nome].
 
-Maria Sameiro Gonçalves Pinheiro.
+[nome].
 
 15 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 No quadro das orientações definidas no Programa do XIX Governo Constitucional transpostas para a respetiva orgânica, aprovada pelo [Decreto-Lei n.º 86-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2011-622306), de 12 de julho, no que respeita à necessidade de se promover uma maior eficácia governativa e eficiência operacional assente na estrutura dos serviços e organismos atualmente existentes e até que se estabeleçam novos modelos de organização; tendo presente a orgânica do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), aprovada pelo [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, bem como a respetiva missão, atribuições e organização interna, constante dos Estatutos aprovados em anexo à Portaria n.º 417/2012 de 19 de dezembro; em consonância com as mencionadas orientações e ao abrigo do disposto no artigo 21.º, n.º 1, alínea i) da Lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, pela deliberação n.º 79/2013, de 24 de janeiro, o Conselho Diretivo procedeu à distribuição, pelos respetivos membros, da gestão das áreas de atuação deste organismo, amplamente divulgada pela sua intranet, tornando-se necessário proceder às subsequentes delegações de competências. Nestes termos, o Conselho Diretivo delibera delegar:
 
-1 - No presidente do Conselho Diretivo, licenciado Rui Filipe de Moura Gomes, no vice-presidente do Conselho Diretivo, no doutorado Nuno Miguel Simões Venes e nos vogais do Conselho Diretivo, licenciados Rui Manuel Freitas Corrêa de Mello e Beatriz Justina Sepúlveda da Fonseca Imperatori:
+1 - No presidente do Conselho Diretivo, licenciado Rui Filipe de Moura Gomes, no vice-presidente do Conselho Diretivo, no doutorado [nome] e nos vogais do Conselho Diretivo, licenciados [nome]:
 
 1.1 - Emitir orientações e diretrizes específicas nas áreas do IGFSS, I. P. cujo pelouro lhe tenha sido atribuído pelo Conselho Diretivo;
 
@@ -125,11 +127,11 @@ c) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 d) Autorizar deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
 
-2 - No presidente e no vice-presidente do Conselho Diretivo, licenciado Rui Filipe de Moura Gomes e doutorado Nuno Miguel Simões Venes, respetivamente:
+2 - No presidente e no vice-presidente do Conselho Diretivo, licenciado Rui Filipe de Moura Gomes e doutorado [nome], respetivamente:
 
 2.1 - Constituir mandatários do instituto, em juízo e fora dele, incluindo o poder de substabelecer.
 
-3 - No vice-presidente do Conselho Diretivo, doutorado Nuno Miguel Simões Venes e nos vogais do Conselho Diretivo, licenciados Rui Manuel Freitas Corrêa de Mello e Beatriz Justina Sepúlveda da Fonseca Imperatori:
+3 - No vice-presidente do Conselho Diretivo, doutorado [nome] e nos vogais do Conselho Diretivo, licenciados [nome]:
 
 3.1 - Autorizar a realização de despesas e a escolha do procedimento de formação de contratos de empreitadas de obras públicas e de locação ou de aquisição de bens móveis e de aquisição de serviços para o IGFSS, I. P. até montante de (euro)75.000,00 (setenta e cinco mil euros), observados que sejam os procedimentos legalmente estabelecidos para a contratação pública, bem como a prévia cabimentação orçamental;
 
@@ -197,7 +199,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 4.6.19 - Aprovar o correspondente plano de ação anual e o relatório de atividades.
 
-5 - No vice-presidente do Conselho Diretivo, doutorado Nuno Miguel Simões Venes, os poderes necessários para:
+5 - No vice-presidente do Conselho Diretivo, doutorado [nome], os poderes necessários para:
 
 5.1 - No âmbito do Departamento de Orçamento e Conta (DOC), decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 3.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 
@@ -211,7 +213,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 5.1.5 - Aprovar o correspondente plano de ação anual e o relatório de atividades.
 
-6 - No membro do Conselho Diretivo responsável pelo Departamento de Património Imobiliário (DPI), licenciada Beatriz Justina Sepúlveda da Fonseca Imperatori, os poderes necessários para decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 5.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
+6 - No membro do Conselho Diretivo responsável pelo Departamento de Património Imobiliário (DPI), licenciada [nome], os poderes necessários para decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 5.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 
 6.1 - Autorizar o pagamento de despesas extraordinárias com os condomínios, quando aprovadas nas respetivas assembleias de condóminos, até ao limite de (euro)20.000,00 (vinte mil euros) por imóvel;
 
@@ -227,7 +229,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6.7 - Aprovar o correspondente plano de ação anual e o relatório de atividades.
 
-7 - No membro do Conselho Diretivo responsável pelo departamento de Gestão da Dívida (DGD), licenciado Rui Manuel Freitas Corrêa de Mello, os poderes necessários para decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 5.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
+7 - No membro do Conselho Diretivo responsável pelo departamento de Gestão da Dívida (DGD), licenciado [nome], os poderes necessários para decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 5.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 
 7.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de (euro)1.000.000,00 (um milhão de euros);
 

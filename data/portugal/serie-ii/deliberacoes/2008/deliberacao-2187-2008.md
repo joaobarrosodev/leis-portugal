@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1363397:por
 title: Deliberação n.º 2187/2008
 short_title: null
-summary: Licença sem vencimento por um ano da interna de formação específica de patologia clínica Filipa Cardoso Ramos
+summary: Licença sem vencimento por um ano da interna de formação específica de patologia clínica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 20 de Maio de 2008:
 
-Filipa Cardoso Ramos, interna do internato médico de formação específica de patologia clínica deste Hospital - autorizada a licença sem vencimento por um ano, com efeitos a partir de 1 de Julho de 2008.
+[nome], interna do internato médico de formação específica de patologia clínica deste Hospital - autorizada a licença sem vencimento por um ano, com efeitos a partir de 1 de Julho de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

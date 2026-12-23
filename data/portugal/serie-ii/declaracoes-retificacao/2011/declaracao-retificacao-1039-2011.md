@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1039/2011
 
-Para os devidos efeitos se declara que, por lapso, a docente Vera Isabel Lucas de Abreu, do grupo de recrutamento 300, foi incluída na lista de professores aposentados, aviso n.º 3589/2011, publicado no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011. Com a presente rectificação dá-se sem efeito a inclusão da docente na lista publicada no diploma atrás citado.
+Para os devidos efeitos se declara que, por lapso, a docente [nome], do grupo de recrutamento 300, foi incluída na lista de professores aposentados, aviso n.º 3589/2011, publicado no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011. Com a presente rectificação dá-se sem efeito a inclusão da docente na lista publicada no diploma atrás citado.
 
 16 de Junho de 2011. - O Presidente da Comissão Administrativa Provisória, Teodoro de Assunção Bernardo Roque.
 

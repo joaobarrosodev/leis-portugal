@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 4234/2025, no Diário da 
 
 Onde se lê:
 
-«Doutora Andreia Jorge Silva da Costa, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;»
+«Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;»
 
 deve ler-se:
 
-«Doutora Andreia Cátia Jorge Silva da Costa, Professora Coordenadora Principal da Escola Superior de Enfermagem de Lisboa;»
+«Doutora [nome], Professora Coordenadora Principal da Escola Superior de Enfermagem de Lisboa;»
 
 8 de maio de 2025. - O Reitor, Prof. Doutor Luís Manuel dos Anjos Ferreira.
 

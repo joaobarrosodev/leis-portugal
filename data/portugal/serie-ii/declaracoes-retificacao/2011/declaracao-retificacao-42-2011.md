@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ No procedimento C deverão ser acrescidos os seguintes elementos:
 
 No programa da prova de conhecimentos oral, o [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro; e
 
-Na constituição do júri, o 2.º vogal efectivo José Pedro Santos Almeida Marques, coordenador técnico.
+Na constituição do júri, o 2.º vogal efectivo [nome], coordenador técnico.
 
 28 de Dezembro de 2010. - O Vereador do Pelouro, António Dinis.
 

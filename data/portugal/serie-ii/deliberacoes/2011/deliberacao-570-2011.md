@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1765252:por
 title: Deliberação n.º 570/2011
 short_title: null
-summary: Autoriza a redução do horário do Dr. António Augusto Barbosa Pires
+summary: Autoriza a redução do horário do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 30-12-2010:
 
-António Augusto Barbosa Pires, Chefe de Serviços, autorizada a redução de uma hora no seu horário semanal (de 42 horas para 40 horas semanais), ao abrigo do n.º 10 do artigo 24.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, e artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de Agosto, com efeitos a partir de 01 de Janeiro de 2011.
+[nome], Chefe de Serviços, autorizada a redução de uma hora no seu horário semanal (de 42 horas para 40 horas semanais), ao abrigo do n.º 10 do artigo 24.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, e artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de Agosto, com efeitos a partir de 01 de Janeiro de 2011.
 
 18 de Fevereiro de 2011. - O Presidente do Conselho de Administração, Dr. Fernando Monteiro Girão.
 

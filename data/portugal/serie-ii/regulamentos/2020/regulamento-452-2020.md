@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,7 +256,7 @@ ii) Documento comprovativo, em língua portuguesa ou inglesa, de que a habilita�
 
 iii) Documentação comprovativa das qualificações académicas especificas previstas no artigo 5.º, quando aplicável;
 
-iv) Ficha ENES, no caso de serem titulares do ensino secundário português;
+iv) [nome], no caso de serem titulares do ensino secundário português;
 
 v) Documento comprovativo do conhecimento da língua em que é lecionado o curso a que se candidata, nos termos referidos na alínea b) do n.º 1 do artigo 5.º;
 

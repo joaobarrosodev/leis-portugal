@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Declaração de rectificação n.º 2547/2010
 
-No meu despacho n.º 11397/2010, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, rectifico que onde se lê, na alínea a), «Maria Judite Peres da Silva» deve ler-se «Marina Judite Peres da Silva».
+No meu despacho n.º 11397/2010, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, rectifico que onde se lê, na alínea a), «[nome]» deve ler-se «[nome]».
 
 30 de Novembro de 2010. - A Ministra da Saúde, Ana Maria Teodoro Jorge.
 

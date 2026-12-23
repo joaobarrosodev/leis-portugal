@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Onde se lê:
 
 deve ler-se:
 
-«Por despacho reitoral de 06/09/2024, sob proposta do Conselho Científico da Faculdade de Ciências da Universidade do Porto, e na sequência da decisão favorável da A3ES, foi aprovada, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, a alteração da designação e estrutura curricular do ciclo de estudos conducente ao grau de mestre em Vinho, Turismo e Inovação - Enoturismo, ministrado em associação pela Universidade do Porto (através da Faculdade de Ciências, Faculdade de Letras e Faculdade de Economia), Universitat Rovira i Virgili e Université de Bordeaux, o qual passa a denominar-se Transições e Inovações no Enoturismo (Erasmus Mundus).»
+«Por despacho reitoral de 06/09/2024, sob proposta do Conselho Científico da Faculdade de Ciências da Universidade do Porto, e na sequência da decisão favorável da A3ES, foi aprovada, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, a alteração da designação e estrutura curricular do ciclo de estudos conducente ao grau de mestre em Vinho, Turismo e Inovação - Enoturismo, ministrado em associação pela Universidade do Porto (através da Faculdade de Ciências, Faculdade de Letras e Faculdade de Economia), Universitat Rovira i Virgili e Université de Bordeaux, o qual passa a denominar-se Transições e Inovações no Enoturismo ([nome]).»
 
 Onde se lê:
 
@@ -106,13 +108,13 @@ Onde se lê:
 
 deve ler-se:
 
-«3 - Denominação: Transições e Inovações no Enoturismo (Erasmus Mundus).»
+«3 - Denominação: Transições e Inovações no Enoturismo ([nome]).»
 
 Onde se lê:
 
 «8 - Observações:
 
-Este ciclo de estudos, com 120 ECTS (4 semestres), é assegurado pelo Consórcio constituído pela Universidade do Porto, a Universitat Rovira i Virgili e Université de Bordeaux, no âmbito do Programa Erasmus Mundus “Master Wine Tourism Transitions and Innovations”.
+Este ciclo de estudos, com 120 ECTS (4 semestres), é assegurado pelo Consórcio constituído pela Universidade do Porto, a Universitat Rovira i Virgili e Université de Bordeaux, no âmbito do Programa [nome] “Master Wine Tourism Transitions and Innovations”.
 
 O ciclo de estudos é constituído por:
 
@@ -128,13 +130,13 @@ deve ler-se:
 
 «8 - Observações:
 
-Este ciclo de estudos, com 120 ECTS (4 semestres), é assegurado pelo Consórcio constituído pela Universidade do Porto, a Universitat Rovira i Virgili e Université de Bordeaux, no âmbito do Programa Erasmus Mundus “International Master on Wine Tourism Transitions and Innovations”.
+Este ciclo de estudos, com 120 ECTS (4 semestres), é assegurado pelo Consórcio constituído pela Universidade do Porto, a Universitat Rovira i Virgili e Université de Bordeaux, no âmbito do Programa [nome] “International Master on Wine Tourism Transitions and Innovations”.
 
 O ciclo de estudos é constituído por:
 
-a) Um curso de mestrado, não conferente de grau, constituído por um conjunto organizado de unidades curriculares com 90 ECTS, correspondente aos 3 primeiros semestres. Confere diploma de curso de mestrado (não conferente de grau) em Transições e Inovações no Enoturismo (Erasmus Mundus). O primeiro semestre será realizado na Universitat Rovira i Virgili, o segundo na Université de Bordeaux e o terceiro na Universidade do Porto.
+a) Um curso de mestrado, não conferente de grau, constituído por um conjunto organizado de unidades curriculares com 90 ECTS, correspondente aos 3 primeiros semestres. Confere diploma de curso de mestrado (não conferente de grau) em Transições e Inovações no Enoturismo ([nome]). O primeiro semestre será realizado na Universitat Rovira i Virgili, o segundo na Université de Bordeaux e o terceiro na Universidade do Porto.
 
-b) Uma dissertação de natureza científica ou um trabalho de projeto, originais e especialmente realizados para este fim, ou um estágio de natureza profissional, objeto de relatório final, a que correspondem 30 ECTS cuja aprovação em provas públicas permitirá, juntamente com a aprovação nos restantes créditos ECTS, a obtenção do grau de mestre em Transições e Inovações no Enoturismo (Erasmus Mundus). Esta componente corresponde ao 4.º semestre e será realizada numa das universidades parceiras à escolha.
+b) Uma dissertação de natureza científica ou um trabalho de projeto, originais e especialmente realizados para este fim, ou um estágio de natureza profissional, objeto de relatório final, a que correspondem 30 ECTS cuja aprovação em provas públicas permitirá, juntamente com a aprovação nos restantes créditos ECTS, a obtenção do grau de mestre em Transições e Inovações no Enoturismo ([nome]). Esta componente corresponde ao 4.º semestre e será realizada numa das universidades parceiras à escolha.
 
 No plano de estudos que se segue aparece um quadro de unidades curriculares opcionais que ilustra a oferta prevista. Este elenco pode vir a ser objeto de alterações aprovadas pelos órgãos competentes da UPorto e das IES parceiras.»
 

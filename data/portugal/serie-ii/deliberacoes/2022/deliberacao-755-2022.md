@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Prof. Doutor Artur Manuel Soares da Silva, Vice-Reitor, na qualidade de Vogal;
 
 Prof. Doutor João Filipe Calapez de Albuquerque Veloso, Vice-Reitor, na qualidade de Vogal;
 
-Dr. Mário Luís Dias Forte Pelaio, na qualidade de Administrador desta Universidade.
+Dr. [nome], na qualidade de Administrador desta Universidade.
 
 2 - A presente designação produz efeitos a partir da data de entrada em funções do Senhor Reitor, Professor Doutor Paulo Jorge Ferreira, considerando-se ratificados todos os atos entretanto praticados.
 

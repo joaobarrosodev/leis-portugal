@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207414755:por
 title: Regulamento n.º 205/2023
 short_title: null
-summary: Regulamento Geral de Funcionamento e Utilização da Piscina Cabrita Jerónimo da Vila de Santa Catarina
+summary: Regulamento Geral de Funcionamento e Utilização da Piscina [nome] de Santa Catarina
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,15 +110,15 @@ validation:
 
 # Regulamento n.º 205/2023
 
-Regulamento Geral de Funcionamento e Utilização da Piscina Cabrita Jerónimo da Vila de Santa Catarina
+Regulamento Geral de Funcionamento e Utilização da Piscina [nome] de Santa Catarina
 
-Torna-se público, nos termos do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos previstos nos artigos 139.º e 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que na Sessão da Assembleia de Freguesia realizada no dia 26 de janeiro de 2023, foi aprovado o Projeto de Regulamento Geral de Funcionamento e Utilização da Piscina Cabrita Jerónimo da Vila de Santa Catarina. O Regulamento agora aprovado foi disponibilizado no Diário da República, 2.ª série, com o [Regulamento (extrato) n.º 1117/2022](https://diariodarepublica.pt/dr/detalhe/regulamento-extrato/1117-2022-203474832) para consulta pública no dia 15 de novembro de 2022. Mais se informa que após o período de consulta pública não houve qualquer alteração ao projeto inicial e é agora publicado, como tal o mesmo entra em vigor após a publicação deste aviso no Diário da República e encontrando-se disponível para consulta na íntegra na sede da Junta de Freguesia, durante o período normal de funcionamento, e no sítio institucional da Freguesia de Santa Catarina em www.santacatarina.pt.
+Torna-se público, nos termos do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos previstos nos artigos 139.º e 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que na Sessão da Assembleia de Freguesia realizada no dia 26 de janeiro de 2023, foi aprovado o Projeto de Regulamento Geral de Funcionamento e Utilização da Piscina [nome] de Santa Catarina. O Regulamento agora aprovado foi disponibilizado no Diário da República, 2.ª série, com o [Regulamento (extrato) n.º 1117/2022](https://diariodarepublica.pt/dr/detalhe/regulamento-extrato/1117-2022-203474832) para consulta pública no dia 15 de novembro de 2022. Mais se informa que após o período de consulta pública não houve qualquer alteração ao projeto inicial e é agora publicado, como tal o mesmo entra em vigor após a publicação deste aviso no Diário da República e encontrando-se disponível para consulta na íntegra na sede da Junta de Freguesia, durante o período normal de funcionamento, e no sítio institucional da Freguesia de Santa Catarina em www.santacatarina.pt.
 
 Para constar e não poder ser alegada ignorância, se publica o presente aviso na 2.ª série do Diário da República, o qual irá ser afixado nos lugares de estilo da freguesia.
 
 27 de janeiro de 2023. - O Presidente da Junta de Freguesia, Fernando Manuel Martins Fialho.
 
-Regulamento Geral de Funcionamento e Utilização da Piscina Cabrita Jerónimo da Vila de Santa Catarina
+Regulamento Geral de Funcionamento e Utilização da Piscina [nome] de Santa Catarina
 
 I
 
@@ -124,7 +126,7 @@ Disposições gerais
 
 ###### Artigo 1.º — Âmbito
 
-O presente quadro normativo aplica-se à Piscina Cabrita Jerónimo de Santa Catarina, onde estabelece os direitos e deveres dos utentes, bem como a forma de execução de todos os serviços.
+O presente quadro normativo aplica-se à Piscina [nome], onde estabelece os direitos e deveres dos utentes, bem como a forma de execução de todos os serviços.
 
 ###### Artigo 2.º — Leitura do Normativo
 
@@ -366,7 +368,7 @@ Estão isentas de pagamento de taxas as pessoas portadoras de uma deficiência f
 
 ###### Artigo 17.º — Interrupção das Atividades
 
-1 - As atividades de Natação podem ser interrompidas: nos Feriados Nacionais, nos dias 24 e 31 de dezembro, Terça-Feira de Carnaval e Sábado de Aleluia.
+1 - As atividades de Natação podem ser interrompidas: nos Feriados Nacionais, nos dias 24 e 31 de dezembro, Terça-Feira de Carnaval e Sábado [nome].
 
 2 - As atividades podem ser suspensas por motivos de obras de beneficiação nos equipamentos, comprometendo-se a direção a comunicar a suspensão com um mínimo de 5 dias úteis de antecedência por afixação de aviso nos locais próprios.
 

@@ -4,7 +4,7 @@ id: pt:dre:993315645:por
 title: Declaração de Retificação n.º 1/2026/2
 short_title: null
 summary: Retifica o Louvor n.º 1656/2025, publicado no Diário da República, 2.ª série, n.º 239, de 12 de dezembro de 2025,
-  à docente Adelina Maria Pereira da Silva.
+  à docente [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 1/2026/2
 
-Retifica o [Louvor n.º 1656/2025](https://diariodarepublica.pt/dr/detalhe/louvor/1656-2025-977507205), publicado no Diário da República, 2.ª série, n.º 239, de 12 de dezembro de 2025, à docente Adelina Maria Pereira da Silva:
+Retifica o [Louvor n.º 1656/2025](https://diariodarepublica.pt/dr/detalhe/louvor/1656-2025-977507205), publicado no Diário da República, 2.ª série, n.º 239, de 12 de dezembro de 2025, à docente [nome]:
 
 Onde se lê:
 

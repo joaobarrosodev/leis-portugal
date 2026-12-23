@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 829-A/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Fernando Manuel Ruas Simão, assessor do quadro de pessoal da Direcção-Geral da Energia, exerce em comissão de serviço o cargo de chefe de divisão na Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu a criação do correspondente lugar:
+Considerando que o licenciado [nome], assessor do quadro de pessoal da Direcção-Geral da Energia, exerce em comissão de serviço o cargo de chefe de divisão na Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu a criação do correspondente lugar:
 
 Manda o Governo, pelos Ministros da Economia e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Direcção-Geral da Energia, aprovado pela [Portaria n.º 804/93](https://diariodarepublica.pt/dr/detalhe/portaria/804-1993-626640), de 7 de Setembro, um lugar de assessor principal da carreira técnica superior, área funcional de organização, gestão, planeamento e contencioso, a extinguir quando vagar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 220/2004 - AP. - Por deliberação do conselho de administração de 1 de Dezembro de 2003:
 
-Maria Margarida Carvalho Silva Cardoso, técnica principal de radiologia, escalão 4, índice 180, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, precedendo concurso, a técnica especialista de radiologia, escalão 3, índice 195, do quadro do mesmo Subgrupo Hospitalar desde 1 de Dezembro de 2003, ficando exonerada do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+[nome], técnica principal de radiologia, escalão 4, índice 180, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, precedendo concurso, a técnica especialista de radiologia, escalão 3, índice 195, do quadro do mesmo Subgrupo Hospitalar desde 1 de Dezembro de 2003, ficando exonerada do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 23 de Dezembro de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

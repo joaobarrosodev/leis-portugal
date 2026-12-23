@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1285/2003 (2.ª série)
 
-Portaria n.º 1285/2003 (2.ª série). - Pela portaria n.º 1171/2002 (2.ª série), publicada no Diário da República, 2.ª série, n.º 183, de 9 de Agosto de 2002, foi, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, autorizada a cessão, a título definitivo, ao município de Anadia das parcelas Z1A, com a área de 6425 m2, Z2B, com a área de 6600 m2, e Z6, com a área de 11 520 m2, que estavam afectas à Estação Vitivinícola da Bairrada, com a área total de 24 545 m2, a destacar do prédio rústico que se encontra inscrito na matriz predial sob o artigo 2987, descrito na Conservatória do Registo Predial sob o n.º 02122/291097 e registado a favor do Estado Português pela inscrição G-1, e ainda das parcelas Z2A2, com a área total de 7000 m2, Z1B, com a área de 2730 m2, Z3, com a área de 20 384 m2, e Z7, com a área de 12 940 m2, também afectas à Estação Vitivinícola da Bairrada, com a área total de 43 054 m2, a destacar do prédio rústico que se encontra inscrito na matriz predial sob o artigo 2988, descrito na conservatória sob o n.º 022123/291097 e registado a favor do Estado Português pela inscrição G-1, para:
+Portaria n.º 1285/2003 (2.ª série). - Pela portaria n.º 1171/2002 (2.ª série), publicada no Diário da República, 2.ª série, n.º 183, de 9 de Agosto de 2002, foi, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, autorizada a cessão, a título definitivo, ao município de Anadia das parcelas Z1A, com a área de 6425 m2, Z2B, com a área de 6600 m2, e Z6, com a área de 11 520 m2, que estavam afectas à Estação Vitivinícola da Bairrada, com a área total de 24 545 m2, a destacar do prédio rústico que se encontra inscrito na matriz predial sob o artigo [número], descrito na Conservatória do Registo Predial sob o n.º [número] e registado a favor do Estado Português pela inscrição G-1, e ainda das parcelas Z2A2, com a área total de 7000 m2, Z1B, com a área de 2730 m2, Z3, com a área de 20 384 m2, e Z7, com a área de 12 940 m2, também afectas à Estação Vitivinícola da Bairrada, com a área total de 43 054 m2, a destacar do prédio rústico que se encontra inscrito na matriz predial sob o artigo [número], descrito na conservatória sob o n.º [número] e registado a favor do Estado Português pela inscrição G-1, para:
 
 a) Construção de habitações sociais a preços controlados;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Nomeados em Comissão de Serviço como Adjuntos do Director Clínico nas áreas abaixo indicadas os seguintes médicos:
 
-António José Maia de Oliveira, Assistente Graduado de Ortopedia - área de Consulta Externa;
+[nome], Assistente Graduado de Ortopedia - área de Consulta Externa;
 
-Ana Cristina Silva Dias Duarte, Assistente Graduada de Pneumologia - áreas de Formação e Medicina Interna.
+[nome], Assistente Graduada de Pneumologia - áreas de Formação e Medicina Interna.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Por deliberação do conselho de administração deste Hospital de 17 de Julho d
 
 Como assistente administrativo especialista:
 
-Ana Catarina Fonseca Camoesas Oliveira.
+[nome].
 
-Dília Paula Ferreira Martins.
+[nome].
 
-Elisabete Maria Sampaio Avidos.
+[nome].
 
-Hilário António Sineiro Machado.
+[nome].
 
-Luís Francisco Sineiro Machado.
+[nome].
 
 Como técnica especialista de 1.ª classe de dietética:
 
-Maria Antónia Barreto Costa e Afonso Vigário.
+[nome].
 
 Como técnico superior assessor de serviço social:
 
-Maria Júlia da Silva Lopes Fonseca.
+[nome].
 
 Como técnico profissional especialista:
 
-Maria Glória Barros Novais Borges.
+[nome].
 
 17 de Julho de 2006. - O Administrador Executivo, Carlos Oliveira.

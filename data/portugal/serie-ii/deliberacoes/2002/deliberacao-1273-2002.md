@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1273/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 4 de Julho de 2002:
 
-Maria Leonilda Bettencourt Silva, Maria Natália Veloso Veiga Gomes Lopes Nogal, Paula Maria Loureiro Carvalho Guedes de Carvalho e Maria das Mercês dos Santos Viegas Russo Conceição Martinho, técnicas superiores de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de técnico superior principal, escalão 1, índice 510, considerando-se exoneradas dos anteriores lugares a partir de 4 de Julho de 2002, por ter sido declarada a urgente conveniência de serviço.
+[nome], [nome], [nome], técnicas superiores de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de técnico superior principal, escalão 1, índice 510, considerando-se exoneradas dos anteriores lugares a partir de 4 de Julho de 2002, por ter sido declarada a urgente conveniência de serviço.
 
-Maria Cecília Rodrigues Augusto, técnica superior de 1.ª classe do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Lisboa - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, para a categoria de técnica superior principal, escalão 1, índice 510, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], técnica superior de 1.ª classe do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Lisboa - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, para a categoria de técnica superior principal, escalão 1, índice 510, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

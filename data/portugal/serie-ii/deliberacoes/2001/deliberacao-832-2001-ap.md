@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 832/2001 - AP. - Por deliberação do conselho de administração deste Centro de 14 de Março de 2001:
 
-José Carlos da Neves Vitorino, técnico de 1.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, a técnico principal de radiologia da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerado do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, a técnico principal de radiologia da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerado do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Março de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

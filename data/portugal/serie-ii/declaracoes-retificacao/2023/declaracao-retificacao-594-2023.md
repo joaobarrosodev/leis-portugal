@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Tendo-se verificado que o [Aviso (extrato) n.º 14201/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14201-2023-216305822), publicado no Diário da República, 2.ª série, n.º 146, de 28 de julho de 2023, foi publicado com uma inexatidão, cumpre retificá-lo nos seguintes termos:
 
-Onde se lê «Rosa Maria Cardoso Almeida» deve ler-se «Maria Rosa Cardoso Almeida».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 31 de julho de 2023. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

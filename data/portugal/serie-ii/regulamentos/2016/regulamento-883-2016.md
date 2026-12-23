@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Regulamento n.º 883/2016
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 30 de dezembro de 2015.
+Dr. [nome], Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 30 de dezembro de 2015.
 
 Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 12 de setembro de 2016, aprovou a Alteração ao Regulamento Municipal do Programa de Hortas Comunitárias do Município de Elvas oportunamente aprovado em reunião de Câmara Municipal realizada no dia 24 de agosto de 2016 e para os efeitos legais é feita a presente publicação da referida Alteração ao Regulamento.
 

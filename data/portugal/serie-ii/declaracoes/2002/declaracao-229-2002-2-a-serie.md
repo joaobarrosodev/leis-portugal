@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +109,13 @@ O plano foi registado com o n.º 03.11.14.01/01.02.PP/A em 14 de Junho de 2002.
 
 28 de Junho de 2002. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.
 
-Minuta da acta da sessão ordinária realizada no Centro de Convívio Álvaro Pinheiro, no Sobralinho, aos 29 dias do mês de Abril de 2002.
+Minuta da acta da sessão ordinária realizada no Centro de Convívio [nome], no Sobralinho, aos 29 dias do mês de Abril de 2002.
 
 Assunto da ordem do dia objecto de deliberação
 
 Ponto n.º 7 da ordem do dia - Plano de Pormenor da Frente Ribeirinha de Alhandra, alteração sob o regime simplificado.
 
-Aberto o período de discussão, intervieram o Sr. Presidente da Câmara, o Dr. Vítor Silva e Carlos Braga.
+Aberto o período de discussão, intervieram o Sr. Presidente da Câmara, o Dr. [nome].
 
 Após a discussão deste ponto, o Sr. Presidente da Assembleia Municipal colocou o assunto em apreço à votação, tendo-se registado o seguinte resultado:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1540/2009
 
-No Diário da República, 2.ª série, n.º 91 de 12 de Maio de 2009, foi publicado com inexactidão o despacho n.º 11472/2009, relativo ao Certificado de instalador de tacógrafos n.º 101.25.09.6.009 da empresa Motecerto, onde se lê "Rua das Pedreiras, 427" deve ler-se "Rua das Pedreiras 472".
+No Diário da República, 2.ª série, n.º 91 de 12 de Maio de 2009, foi publicado com inexactidão o despacho n.º 11472/2009, relativo ao Certificado de instalador de tacógrafos n.º 101.25.09.6.009 da empresa Motecerto, onde se lê "Rua [morada]" deve ler-se "Rua [morada]".
 
 28 de Maio de 2009. - O Presidente do Conselho Directivo, J. Marques dos Santos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ Publicação, por extracto, nos termos do n.º 1 e 3 do artigo 17.º do Código 
 
 Descrição predial e inscrição material dos bens sujeitos a expropriação:
 
-1) Prédio rústico sito na freguesia do Rosário, Concelho de Lagoa (Açores), descrito na Conservatória do Registo Predial sob o n.º 1202/19900710 e inscrito na matriz sob o artigo 112, secção O, da freguesia do Rosário;
+1) Prédio rústico sito na freguesia do Rosário, Concelho de Lagoa (Açores), descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz sob o artigo [número], secção O, da freguesia do Rosário;
 
-2) Prédio rústico sito na freguesia do Rosário, Concelho de Lagoa (Açores), descrito na Conservatória do Registo Predial sob o n.º 1389/19920219 e inscrito na matriz sob o artigo 111, secção O da freguesia do Rosário.
+2) Prédio rústico sito na freguesia do Rosário, Concelho de Lagoa (Açores), descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz sob o artigo [número], secção O da freguesia do Rosário.
 
 Proprietário de ambos os prédios: Porto dos Carneiros - Comércio, Investimentos Imobiliários, Restauração e Serviços, Unipessoal, Limitada.
 
@@ -98,11 +100,11 @@ Direitos ónus ou encargos e respectivos titulares que incidem sobre os prédios
 
 Prédio descrito em 1: Credor Hipotecário: Banif Açores (Banco Comercial dos Açores), S. A., Rua Dr. José Bruno Tavares Carreiro, Edifício Sede, 9500-119 Ponta Delgada.
 
-Credores com Penhora: Licínio Madureira, Lda., Travessa Marques de Sá, n.º 84, Armazém 3, Rio Tinto; AÇOROTEL - Comercialização de Equipamentos para Hotelaria Indústria e Distribuição Alimentar, Rua da Alegria 91, Ponta Delgada; Sodril Representações Insulares, Lda., Parque Industrial do Chão do Rego de Água, Rua A, Lote 1, n.º 1, Lagoa; J. L. Machado - Distribuição, Limitada, Rua da Grotinha, 87, Relva, Ponta Delgada; Caixa Geral de Depósitos, S. A., Av. João XXI, 63, 1000-300 Lisboa.
+Credores com Penhora: [nome], Lda., Travessa Marques de Sá, n.º 84, Armazém 3, Rio Tinto; AÇOROTEL - Comercialização de Equipamentos para Hotelaria Indústria e Distribuição Alimentar, Rua [morada], Ponta Delgada; Sodril Representações Insulares, Lda., Parque Industrial do Chão do Rego de Água, Rua A, Lote 1, n.º 1, Lagoa; [nome] - Distribuição, Limitada, Rua [morada], Relva, Ponta Delgada; Caixa Geral de Depósitos, S. A., Av. [morada], [morada] Lisboa.
 
 Prédio descrito em 2: Credor Hipotecário: Banif Açores (Banco Comercial dos Açores), S. A., Rua Dr. José Bruno Tavares Carreiro, Edifício Sede, 9500-119 Ponta Delgada.
 
-Credores com Penhora: Licínio Madureira, Lda., Travessa Marques de Sá, n.º 84, Armazém 3, Rio Tinto; AÇOROTEL - Comercialização de Equipamentos para Hotelaria Indústria e Distribuição Alimentar, Rua da Alegria 91, Ponta Delgada; Sodril Representações Insulares, Lda., Parque Industrial do Chão do Rego de Água, Rua A, Lote 1, n.º 1, Lagoa; J. L. Machado - Distribuição, Limitada, Rua da Grotinha, 87, Relva, Ponta Delgada; Caixa Geral de Depósitos, S. A., Av. João XXI, 63, 1000-300 Lisboa.
+Credores com Penhora: [nome], Lda., Travessa Marques de Sá, n.º 84, Armazém 3, Rio Tinto; AÇOROTEL - Comercialização de Equipamentos para Hotelaria Indústria e Distribuição Alimentar, Rua [morada], Ponta Delgada; Sodril Representações Insulares, Lda., Parque Industrial do Chão do Rego de Água, Rua A, Lote 1, n.º 1, Lagoa; [nome] - Distribuição, Limitada, Rua [morada], Relva, Ponta Delgada; Caixa Geral de Depósitos, S. A., Av. [morada], [morada] Lisboa.
 
 Fim da expropriação: realização da Operação de Loteamento do Tecnoparque, designadamente das suas infra-estruturas o qual concretiza o previsto em Plano de Ordenamento de Território Municipal em vigor para o local, designadamente no Plano de Pormenor do Pombal.
 

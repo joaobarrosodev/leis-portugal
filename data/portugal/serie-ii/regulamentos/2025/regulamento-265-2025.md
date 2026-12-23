@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1592,7 +1594,7 @@ g) Assegurar a gestão dos armazéns em articulação com as Unidades Orgânicas
 
 3 - Após conferência e validação dos bens e documentos, os mesmos deverão ser lançados na aplicação informática de Gestão de Stocks e reportados à Unidade Orgânica Flexível de Contabilidade.
 
-###### Artigo 117.º — Saída de Bens
+###### Artigo 117.º — [nome]
 
 1 - Os Serviços elaboram as requisições internas de material de stock mediante as suas necessidades, remetendo-as para a Unidade Orgânica Flexível de Contabilidade a fim de ser verificada a existência em stock.
 

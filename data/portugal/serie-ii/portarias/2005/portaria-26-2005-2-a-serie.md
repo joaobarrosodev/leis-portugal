@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Oficiais NAV RC:
 
 Alferes:
 
-ASPOF NAV 131367-D, Hugo Filipe Pereira Alves - BA 6.
+ASPOF NAV [número], [nome] - BA 6.
 
-ASPOF NAV 131364-K, Marco António Nunes da Silva - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
-ASPOF NAV 131362-C, Rui Miguel Alvarez Bastos - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 8 de Junho de 2003.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 238/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1999-393005), de 18 de Agosto.
 
-25 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, João Manuel Mendes de Oliveira, TGEN/PILAV.
+25 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ a) Documento de identificação pessoal;
 
 b) Carta de motivação;
 
-c) Documento comprovativo da realização e obtenção das classificações mínimas exigidas nos exames nacionais/provas específicas para o curso a que concorre (Ficha ENES) ou documento que a substitua de acordo com os n.os 3, 4 e 5 do artigo 5.º;
+c) Documento comprovativo da realização e obtenção das classificações mínimas exigidas nos exames nacionais/provas específicas para o curso a que concorre ([nome]) ou documento que a substitua de acordo com os n.os 3, 4 e 5 do artigo 5.º;
 
 d) Documento comprovativo de que não se encontra prescrito relativamente ao ano letivo a que se candidata, no caso de candidato inscrito no ano letivo anterior numa instituição de ensino superior portuguesa diferente da Universidade de Coimbra;
 

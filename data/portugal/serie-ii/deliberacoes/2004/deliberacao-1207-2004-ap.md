@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,226 +88,226 @@ Deliberação n.º 1207/2004 - AP. - Por deliberação do conselho de administra
 
 Nomes ... Categoria
 
-Aida Beatriz Neves ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Ana Maria Dores Monteiro Clemente Pastor Clemente ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Anabela Rodrigues Silva Dias ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-António Manuel da Costa Maurício ... Enfermeiro especialista.
+[nome] ... Enfermeiro especialista.
 
-Berta Hermínia Vila Real ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Cecília Maria Vicente Artilheiro Silvestre ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Emília Lopes Francisco Coelho ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Esmeralda Maria Mealha Martins Pereira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Hélder Francisco Silva Rego ... Enfermeiro especialista.
+[nome] ... Enfermeiro especialista.
 
-Margareth Rosa Oliveira Nunes Durão ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Alice Dias Pedro Egreja ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria de Fátima Andrade Trindade Morais ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Fátima Mendes Santiago Marques ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Glória Marques da Silva ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Graças Cosme Soares ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Isabel Pereira Coelho Santos Brito ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria José Correia Neves Sobreira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Leopoldina Jorge Leitão Moreira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Lourdes Miguéns Rijo Branco Jorge ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Luísa Leitão Cunha Rego ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Luísa Vieira Martinho ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Lurdes Monteiro Colaço ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Luz Nascimento Silva Santos ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Madalena Santos Anunciação Sousa Vieira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Margarida Amaral Dâmaso ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Teresa Tomé Sousa Sá Viana ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Paula Maria Sequeira Pereira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Rosa Maria Pereira Leal Almeida Carvalho ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Semoa Filomena da Silva Simão ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Teresa Maria Ramos ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Ana Cristina Gomes Lopes Pereira Nero ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ana Maria Frias Silva Coutinho Veiga ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ana Paula Lopes Ferreira Cândido ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Anabela de Jesus Sousa Silva ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Anacleta Maria Lima Gaspar Pequeno ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ângela Maria Palma Santos ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ariete Margarida Abreu Figueiredo ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Branca Dias Martins Alves ... Enfermeira graduada.
+Branca Dias [nome] ... Enfermeira graduada.
 
-Carla Sofia Gomes Oliveira Colimão ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Cecília Maria Lopes Rodrigues Marques ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Célia Maria Marques Barroso ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Cristina Maria Almeida Mira Trindade Sobreiro ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Dora Cristina Loura Gardete ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Elisabete Conceição Morais ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Eulália Luísa Correia ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Fernanda Trindade Santos Lopes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Henriqueta Maria Morais Pinto ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Idalina da Silva Pereira Vicente ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Isabel da Conceição Pinela ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Isabel Maria Silva Rodrigues Domingues ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Isabel Maria Duarte Viçoso ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Isménia de Jesus Moreno ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ivete Ferreira Rodrigues Amorim ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Jorge Manuel Santos Martins ... Enfermeiro graduado.
+[nome] ... Enfermeiro graduado.
 
-Lucinda Amélia Mano Reverendo Rodrigues ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Fátima Teixeira Pereira Martins Grácio ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria José Patrício S. G. Pinto Mendes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Almerinda Aires Batista ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Antónia Queirós Cardoso Baptista ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Cecília Goulart Leal ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Clarisse Amado Couto ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Cristina Melo Martins ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria de Jesus Carvalho Testa ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria de Lurdes Roios ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Eduarda Nunes Vargas ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Fátima Gonçalves Vasconcelos Luís ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Fátima Santos Baptista Gomes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Helena Portássio Delgadinho Miranda ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Hermínia Amaral ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Ivone da Conceição Marques ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Jesus Neves Andrade ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria José Mota Moreira ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Manuela Bento Imperadeiro ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Manuela Ferreira Neves Santos Mendes. ... Enfermeira graduada.
+[nome]. ... Enfermeira graduada.
 
-Maria Raquel Vieira Lino Nunes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Teresa Barreiro Ramos Freixo ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Teresa Ramalhinho Cruz ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Matilde Maria Monteiro Faria Morgado ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Odete Antónia Ourives Rolão Gervásio ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Olga Maria Pires Costa Cardoso Rodrigues ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Paula Cristina Martins Matias ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Paula Sofia Colaço Gomes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Rosa Sofia Valério Gomes Sobreiro ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Sandra Isabel Malheiro Castanho ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Teresa Amorim Mendes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ana Cristina Ranha dos Santos ... Enfermeira.
+[nome] ... Enfermeira.
 
-Cristina Isabel Duarte Guerreiro Valério ... Enfermeira.
+[nome] ... Enfermeira.
 
-Diana Madaleno Ribeiro da Silva ... Enfermeira.
+[nome] ... Enfermeira.
 
-Dina Lopes Calado ... Enfermeira.
+[nome] ... Enfermeira.
 
-Esmeralda Garcia Velarde ... Enfermeira.
+[nome] ... Enfermeira.
 
-Filipa Silveira Machado do Soveral Rodrigues ... Enfermeira.
+[nome] ... Enfermeira.
 
-Helena Maria Merendeiro Ribau ... Enfermeira.
+[nome] ... Enfermeira.
 
-Joana Francisco Domingos Eduardo Cutendana ... Enfermeira.
+[nome] ... Enfermeira.
 
-Lina Maria Reis da Silva ... Enfermeira.
+[nome] ... Enfermeira.
 
-Luís Filipe Rodrigues Pedro ... Enfermeiro.
+[nome] ... Enfermeiro.
 
-Maria Isabel Ruivo Veredas ... Enfermeira.
+[nome] ... Enfermeira.
 
-Maria Joana Paulo Quimpolo ... Enfermeira.
+[nome] ... Enfermeira.
 
-Maria Teresa Bravo Portas Faias ... Enfermeira.
+[nome] ... Enfermeira.
 
-Mónica Maria da Silva Morais ... Enfermeira.
+[nome] ... Enfermeira.
 
-Olinda Rosa Gasôpo Tanganho Ventura ... Enfermeira.
+[nome] ... Enfermeira.
 
-Óscar Puerto Bellido ... Enfermeiro.
+[nome] ... Enfermeiro.
 
-Paula Isabel da Costa Correia ... Enfermeira.
+[nome] ... Enfermeira.
 
-Remédios Agudo Regajo ... Enfermeira.
+[nome] ... Enfermeira.
 
-Rute Alexandra Bernardino Pereira ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sandra Cristina da Conceição Branquinho ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sandrina Arnelas Vassalo Peixoto ... Enfermeira.
+[nome] ... Enfermeira.
 
-Sofia Isabel Correia Pimenta ... Enfermeira.
+[nome] ... Enfermeira.
 
-Tânia Soraia Bravo Lopes ... Enfermeira.
+[nome] ... Enfermeira.
 
-Teresa de Jesus Castro ... Enfermeira.
+[nome] ... Enfermeira.
 
-Vanda Cristina Duarte Santos ... Enfermeira.
+[nome] ... Enfermeira.
 
-Vânia Margarida Pereira Candeias ... Enfermeira.
+[nome] ... Enfermeira.
 
 7 de Junho de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

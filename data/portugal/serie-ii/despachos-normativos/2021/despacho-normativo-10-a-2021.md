@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -259,7 +261,7 @@ O presente regulamento estabelece as regras e procedimentos gerais a que deve ob
 
 2 - As provas de equivalência à frequência são realizadas nos três ciclos do ensino básico e no ensino secundário, em duas fases com uma única chamada.
 
-3 - Têm por referência o Perfil dos Alunos à Saída da Escolaridade Obrigatória e as aprendizagens essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
+3 - Têm por referência o Perfil dos Alunos à [nome] e as aprendizagens essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
 
 a) Os exames finais nacionais;
 

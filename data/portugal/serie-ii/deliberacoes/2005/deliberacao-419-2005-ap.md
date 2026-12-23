@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 419/2005 - AP. - Por deliberação de 22 de Dezembro de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Isidora Goulão Gomes, enfermeira especialista do quadro de pessoal da Administração Regional de Saúde e Vale do Tejo, Sub-Região de Saúde de Setúbal - autorizada a transferência, na mesma categoria, escalão 8, índice 285, para lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela Portaria n.º 722-B/96, de 31 de Dezembro, para o Centro de Saúde de São Martinho do Bispo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal da Administração Regional de Saúde e Vale do Tejo, Sub-Região de Saúde de Setúbal - autorizada a transferência, na mesma categoria, escalão 8, índice 285, para lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela Portaria n.º 722-B/96, de 31 de Dezembro, para o Centro de Saúde de São Martinho do Bispo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Janeiro de 2005. - O Coordenador, Luiz Miguel Santiago.

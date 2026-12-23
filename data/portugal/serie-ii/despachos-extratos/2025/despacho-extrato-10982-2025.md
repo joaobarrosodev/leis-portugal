@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 157/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Marcos Humberto Mendes de Miranda | 04/11/1991 |
-| Dean Carlos Zimmermann | 25/05/1991 |
-| Iago Ribeiro Lima | 03/10/1996 |
-| Maria Lucia Braz de Oliveira | 24/05/1958 |
-| Mariane Borges da Costa | 01/01/1994 |
-| Lucas Filemon Mertins Fuhr | 09/04/1992 |
-| Jonathan Sá Teles Marques | 10/06/1988 |
-| Cassiana Gomes de Oliveira | 06/06/1989 |
-| Ronilson Clementino dos Santos | 18/08/1990 |
-| Acassio Silva Rodrigues | 12/05/1985 |
-| Ingrid Mariane da Silva Dias | 09/11/1984 |
-| Isauria Regina da Silva Martínez | 05/04/1994 |
-| Marcelo Pereira Bernardo Junior | 27/12/1999 |
-| Jorgelia Miranda Monteiro | 05/12/1970 |
-| Criscyana Gaudencio Bandeira Torres | 25/07/1977 |
-| Willame Tiago da Silva Sousa | 14/11/1988 |
-| Alexsandro Trindade Vigand | 23/12/1978 |
-| Luama Naate Santos Barros | 21/04/1996 |
-| Edcleide Jardim de Carvalho | 07/05/1991 |
-| Juliana Fragoso Gomes | 17/01/1977 |
-| Gustavo Fernando Carlsson Gomes | 12/02/1979 |
-| Adailton de Jesus Santos | 12/07/1992 |
-| Rafael Fernandes Pereira Rocha | 05/05/1981 |
-| Jordana Camila Moraes | 15/11/1991 |
-| Silas Marcos Silva Santos | 09/07/1977 |
-| Julio Cesar da Silva Cordeiro | 11/08/1983 |
-| Ricardo Cavalcante de Freitas | 19/10/1985 |
-| Istefane Pereira da Silva | 19/06/1998 |
-| Tania Gonçalves da Silva | 01/12/1983 |
-| Moises Silva da Silva | 10/07/1974 |
-| Eliane Martins da Silva | 13/11/1975 |
-| Luciana de Barros | 14/12/1983 |
-| Nicolas Santos Cury de Araújo | 24/08/1997 |
-| Fabiana Leonel da Silva Martins | 07/03/1988 |
-| Renato Dario Guanabara | 02/09/1993 |
-| Thais Frare Muller Guanabara | 29/08/1985 |
-| Gisela Matos Estrela Gomes | 11/05/1992 |
-| Maria Cristina de Oliveira Euzébio | 23/03/1965 |
-| Juliano Maurício Pereira da Silva | 18/09/1979 |
-| Luciana Coelho de Abreu | 11/08/1981 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 2 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

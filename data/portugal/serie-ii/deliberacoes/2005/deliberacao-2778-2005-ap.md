@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2778/2005 - AP. - Por deliberação do conselho de administração de 15 de Junho de 2005:
 
-Ana da Conceição Silva Resende Amado - nomeada, precedendo concurso, enfermeira de nível 1 do quadro de pessoal deste Hospital, escalão 2, índice 119, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
+[nome] - nomeada, precedendo concurso, enfermeira de nível 1 do quadro de pessoal deste Hospital, escalão 2, índice 119, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
 
-Esta nomeação efectua-se em virtude de a enfermeira graduada Teresa Augusta de Morais Nogueira não ter aceite a nomeação dentro do prazo legalmente estabelecido. (Isento de fiscalização prévia do Tribunal de Contas.)
+Esta nomeação efectua-se em virtude de a enfermeira graduada [nome] não ter aceite a nomeação dentro do prazo legalmente estabelecido. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Junho de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

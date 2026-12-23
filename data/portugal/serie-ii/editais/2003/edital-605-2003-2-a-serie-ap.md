@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Edital n.º 605/2003 (2.ª série) - AP. - Benefícios transferidos para pessoas
 
 Beneficiário ... Montante transferido ... Data deliberação /despacho(ver nota *)
 
-António Manuel Cardoso Catarino Marques ... 1 500,00 ... 20-5-2003
+[nome] ... 1 500,00 ... 20-5-2003
 
-António José Paulo Nunes Torrão ... 963,02 ... 6-5-2003
+[nome] ... 963,02 ... 6-5-2003
 
 Associação Portuguesa Pais e Amigos do Cidadão Deficiente Mental ... 997,60 ... 7-1-2003
 
@@ -102,7 +104,7 @@ Associação Desportiva e Cultural de Proença-a-Nova ... 4 987,98 ... 20-5-2003
 
 Associação Humanitária dos Bombeiros Voluntários Proença-a-Nova ... 30 000,00 ... (ver nota *) 4-6-2003
 
-Bernardino Delgado Louro ... 99,76 ... 5-6-2003
+[nome] ... 99,76 ... 5-6-2003
 
 Casa do Povo de Sobreira Formosa ... 4 987,98 ... 20-5-2003
 
@@ -112,9 +114,9 @@ Centro Cultural e Desportivo de Catraia Cimeira ... 12 500,00 ... 20-5-2003
 
 Centro Social, Cultural e Recreativo da Freguesia de Montes Senhora ... 4 987,98 ... 20-5-2003
 
-Comissão de Festas de Chão do Galego ... 1 250,00 ... (ver nota *) 16-5-2003
+Comissão de Festas de [nome] ... 1 250,00 ... (ver nota *) 16-5-2003
 
-Comissão de Festas de Chão do Galego ... 1 250,00 ... (ver nota *) 20-6-2003
+Comissão de Festas de [nome] ... 1 250,00 ... (ver nota *) 20-6-2003
 
 Companhia de Teatro de Montes da Senhora ... 4 987,98 ... 20-5-2003
 
@@ -124,7 +126,7 @@ Agrupamento de Escolas Públicas do Concelho de Proença-a-Nova ... 3 950,00 ...
 
 Agrupamento de Escolas Públicas do Concelho de Proença-a-Nova ... 1 250,00 ... (ver nota *) 20-6-2003
 
-Fábrica da Igreja Paroquial de Proença-a-Nova (Capelania Cimadas) ... 4 987,98 ... 20-5-2003
+Fábrica da Igreja Paroquial de Proença-a-Nova ([nome]) ... 4 987,98 ... 20-5-2003
 
 Grupo Coral de Proença-a-Nova ... 4 987,98 ... 20-5-2003
 
@@ -132,7 +134,7 @@ Instituto de São Tiago - Cooperativa de Ensino, C. R. L. ... 1 580,000 ... 4-2-
 
 Instituto de São Tiago - Cooperativa de Ensino, C. R. L. ... 580,00 ... (ver nota *) 20-6-2003
 
-Justa Ribeiro Alves Fernandes Galvão ... 87,50 ... 1-4-2003
+Justa [nome] ... 87,50 ... 1-4-2003
 
 Núcleo de Juventude do Concelho de Proença-a-Nova ... 5 000,00 ... 18-3-2003
 

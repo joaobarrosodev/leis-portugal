@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Por ter saído com inexatidão o Edital n.º 938/2026, publicado no Diário da R
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal, da Universidade de Évora;
+Doutor [nome], Professor Coordenador Principal, da Universidade de Évora;
 
-Doutora Hélia Maria da Silva Dias, Professora Coordenadora da Escola Superior de Saúde, do Instituo Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde, do Instituo Politécnico de Santarém;
 
-Doutora Alexandrina Maria Ramos Cardoso, Professora Coordenadora da Escola Superior de Enfermagem, da Universidade do Porto;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem, da Universidade do Porto;
 
-Doutor Germano Rodrigues Couto, Professor Coordenador da Escola Superior de Saúde Fernando Pessoa, da Universidade Fernando Pessoa;
+Doutor [nome], Professor Coordenador da Escola Superior de Saúde [nome], da Universidade Fernando Pessoa;
 
-Doutora Carolina Miguel da Graça Henriques, Professora Coordenadora da Escola Superior de Saúde, do Instituto Politécnico de Leiria;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde, do Instituto Politécnico de Leiria;
 
-Doutora Ana Maria Aguiar Frias, Professora Coordenadora, da Universidade de Évora;
+Doutora [nome], Professora Coordenadora, da Universidade de Évora;
 
-Doutora Manuela Maria Conceição Ferreira, Professora Coordenadora Principal, da Escola Superior de Saúde, do Instituto Politécnico de Viseu;
+Doutora [nome], Professora Coordenadora Principal, da Escola Superior de Saúde, do Instituto Politécnico de Viseu;
 
-Doutora Maria Otília Brites Zangão, Professora Coordenadora, da Universidade de Évora.»
+Doutora [nome], Professora Coordenadora, da Universidade de Évora.»
 
 deve ler-se:
 
@@ -114,17 +116,17 @@ deve ler-se:
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal, da Universidade de Évora;
+Doutor [nome], Professor Coordenador Principal, da Universidade de Évora;
 
-Doutora Hélia Maria da Silva Dias, Professora Coordenadora da Escola Superior de Saúde, do Instituo Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde, do Instituo Politécnico de Santarém;
 
-Doutora Alexandrina Maria Ramos Cardoso, Professora Coordenadora da Escola Superior de Enfermagem, da Universidade do Porto;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem, da Universidade do Porto;
 
-Doutor Germano Rodrigues Couto, Professor Coordenador da Escola Superior de Saúde Fernando Pessoa, da Universidade Fernando Pessoa;
+Doutor [nome], Professor Coordenador da Escola Superior de Saúde [nome], da Universidade Fernando Pessoa;
 
-Doutora Carolina Miguel da Graça Henriques, Professora Coordenadora da Escola Superior de Saúde, do Instituto Politécnico de Leiria;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde, do Instituto Politécnico de Leiria;
 
-Doutora Ana Maria Aguiar Frias, Professora Coordenadora, da Universidade de Évora.»
+Doutora [nome], Professora Coordenadora, da Universidade de Évora.»
 
 9 de setembro de 2026. - O Administrador da Universidade de Évora, José Biléu Ventura.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840850157:por
 title: Deliberação n.º 206/2024
 short_title: null
-summary: Subdelegação de competências na vogal executiva do conselho de administração, Dr.ª Susana Isabel da Costa Braz
+summary: Subdelegação de competências na vogal executiva do conselho de administração, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Deliberação n.º 206/2024
 
-Subdelegação de competências na Vogal Executiva do Conselho de Administração, Senhora Dra. Susana Isabel da Costa Braz
+Subdelegação de competências na Vogal Executiva do Conselho de Administração, Senhora Dra. [nome]
 
-Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega na Vogal Executiva do Conselho de Administração, a Senhora Dra. Susana Isabel da Costa Braz, as seguintes competências:
+Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega na Vogal Executiva do Conselho de Administração, a Senhora Dra. [nome], as seguintes competências:
 
 1 - Superintender o Serviço de Gestão Financeira, Patrimonial e de Faturação, com as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, na sua atual redação, bem como o Serviço de Gestão de Recursos Humanos e as Unidades que integram cada um destes Serviços.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207987311:por
 title: Portaria n.º 103/2023
 short_title: null
-summary: Autoriza a participação nacional na Operação Gallant Phoenix para o ano 2023
+summary: Autoriza a participação nacional na Operação [nome] para o ano 2023
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:917839480:por#n-4'
     detail: 4 - Determinar que a presente portaria revoga a [Portaria n.º 103/2023], de 17 de fevereiro, publicada no Diário
       da República, 2.ª série, n.º 43, de 1 de março de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 103/2023
 
-No âmbito da Operação Gallant Phoenix, na Jordânia, que visa contribuir para a monitorização do fluxo de combatentes estrangeiros, ligados a organizações terroristas, para o Iraque e Síria, na qual Portugal participa desde 2016, verifica-se, em 2023, a necessidade de manter um contingente nacional de apoio à referida operação.
+No âmbito da Operação [nome], na Jordânia, que visa contribuir para a monitorização do fluxo de combatentes estrangeiros, ligados a organizações terroristas, para o Iraque e Síria, na qual Portugal participa desde 2016, verifica-se, em 2023, a necessidade de manter um contingente nacional de apoio à referida operação.
 
 Aos militares das Forças Armadas empenhados na presente missão aplica-se o estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
 
@@ -115,13 +117,13 @@ A presente decisão do Governo foi comunicada previamente à Assembleia da Repú
 
 Assim, nos termos do disposto no n.º 1 do artigo 12.º e nas alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, e no n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Fica o Chefe do Estado-Maior General das Forças Armadas autorizado a empregar e sustentar, em 2023, na Jordânia - Operação Gallant Phoenix, uma Célula de Informações Nacional (CIN) com um efetivo de até 2 (dois) analistas militares, no Centro de Colaboração da Coligação, por um período de até 12 (doze) meses.
+1 - Fica o Chefe do Estado-Maior General das Forças Armadas autorizado a empregar e sustentar, em 2023, na Jordânia - Operação [nome], uma Célula de Informações Nacional (CIN) com um efetivo de até 2 (dois) analistas militares, no Centro de Colaboração da Coligação, por um período de até 12 (doze) meses.
 
 2 - A participação nacional acima identificada fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 
 3 - Nos termos do disposto no n.º 5 da [Portaria n.º 87/99](https://diariodarepublica.pt/dr/detalhe/portaria/87-1999-1165762), publicada no Diário da República, 2.ª série, n.º 23, de 29 de janeiro de 1999, os militares que integram a participação nacional prevista no n.º 1 desempenham funções em território considerado de classe C.
 
-4 - Os encargos decorrentes da participação nacional na Operação Gallant Phoenix são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
+4 - Os encargos decorrentes da participação nacional na Operação [nome] são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
 
 5 - A presente portaria produz efeitos desde 1 de janeiro de 2023.
 

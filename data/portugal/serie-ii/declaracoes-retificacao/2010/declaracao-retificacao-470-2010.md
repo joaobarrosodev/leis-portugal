@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Por ter sido publicado com inexactidão o aviso n.º 407/2010 no Diário da Rep�
 
 Onde se lê:
 
-«25 - O júri é constituído pelos seguintes elementos: Refª 1/IAN: Presidente: Fernando Manuel Moreira Borges Mouzinho - Director 1.º Vogal Efectivo: Nuno Tiago dos Santos Russo - Técnico Superior 2.º Vogal Efectivo: Maria João Estevam Avelar Rodrigues - Técnica Grau 2 1.º Vogal Suplente: Nuno Manuel de Mendonça Tavares - Chefe de Serviço 2.º Vogal Suplente: António José de Brito Moita Brites - Chefe de Unidade.»
+«25 - O júri é constituído pelos seguintes elementos: Refª 1/IAN: Presidente: [nome] - Director 1.º Vogal Efectivo: [nome] - Técnico Superior 2.º Vogal Efectivo: [nome] - Técnica Grau 2 1.º Vogal Suplente: [nome] - Chefe de Serviço 2.º Vogal Suplente: [nome] - Chefe de Unidade.»
 
 deve ler-se:
 
@@ -98,15 +100,15 @@ deve ler-se:
 
 Referência 1/IAN:
 
-Presidente: José Miguel Brandão Coelho de Campos Ghira - técnico superior.
+Presidente: [nome] - técnico superior.
 
-1.º vogal efectivo: Helena Maria Maló Ferreira - técnica superior.
+1.º vogal efectivo: [nome] - técnica superior.
 
-2.º vogal efectivo: Pedro Filipe Fernandes - chefe de unidade.
+2.º vogal efectivo: [nome] - chefe de unidade.
 
-1.º vogal suplente: Maria João Estevam Avelar Rodrigues - técnica de grau 2.
+1.º vogal suplente: [nome] - técnica de grau 2.
 
-2.º vogal suplente: Luísa Braga Gomes Leote - técnica superior.»
+2.º vogal suplente: [nome] - técnica superior.»
 
 Mantêm-se válidas as candidaturas entregues no âmbito do aviso n.º 407/2010 no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010.
 

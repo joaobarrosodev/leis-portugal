@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,10 +95,10 @@ validation:
 
 Nos termos do artigo 6.º, n.º 1 da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de Janeiro, declara-se que, em sessão plenária realizada a 4 de Fevereiro de 2009, foram eleitos pelo Tribunal Constitucional os membros da Entidade das Contas e Financiamentos Políticos:
 
-Presidente: Doutora Maria Margarida do Rego da Costa Salema d'Oliveira Martins;
+Presidente: Doutora [nome];
 
-Vogal: Licenciado Jorge Manuel Senica Galamba Marques;
+Vogal: Licenciado [nome];
 
-Vogal: Licenciado Pedro Manuel Travassos de Carvalho.
+Vogal: Licenciado [nome].
 
 4 de Fevereiro de 2009. - O Presidente, Rui Manuel Gens de Moura Ramos.

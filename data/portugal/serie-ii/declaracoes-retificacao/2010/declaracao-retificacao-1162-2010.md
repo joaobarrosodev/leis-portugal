@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Declaração de rectificação n.º 1162/2010
 
 Por terem saído com inexactidão os valores publicados no Diário da República, 2.ª série, n.º 104, de 28 de Maio de 2010, do aviso n.º 10724/2010, rectifica-se que onde se lê:
 
-«Manuel Espírito Santo Vaz Guedes - 16,25 valores
+«[nome] - 16,25 valores
 
-Leonel Dionísio Carrilho Roque - 15,21 valores
+[nome] - 15,21 valores
 
-José Manuel Samarra Carapeto - 14,04 valores
+[nome] - 14,04 valores
 
-Márcio Bruno Pífaro - 13,88 valores»
+[nome] - 13,88 valores»
 
 deve ler-se:
 
-«Manuel Espírito Santo Vaz Guedes - 15,55 valores;
+«[nome] - 15,55 valores;
 
-Leonel Dionísio Carrilho Roque - 14,63 valores;
+[nome] - 14,63 valores;
 
-José Manuel Samarra Carapeto - 13,93 valores;
+[nome] - 13,93 valores;
 
-Márcio Bruno Pífaro - 13,83 valores»
+[nome] - 13,83 valores»
 
 28 de Maio de 2010. - O Presidente da Câmara, Vítor Manuel Martins Frutuoso.
 

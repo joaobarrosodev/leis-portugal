@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,36 +96,36 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TPAA:
 
-ASPOFG TPAA 135098 G, Ricardo Monteiro Carvalho Santos - CFMTFA.
+ASPOFG TPAA [número] G, [nome] - CFMTFA.
 
-ASPOFG TPAA 135097 J, JOÃO Nuno Amaro de Bettencourt Calado - CFMTFA.
+ASPOFG TPAA [número] J, [nome] - CFMTFA.
 
-ASPOFG TPAA 135178 J, João Carlos Oliveira Silva - DP.
+ASPOFG TPAA [número] J, [nome] - DP.
 
-ASPOFG TPAA 135297 A, Pedro Miguel Barroso Monteiro - EMGFA.
+ASPOFG TPAA [número] A, [nome] - EMGFA.
 
-ASPOFG TPAA 135182 G, Patrícia Lopes Rocha - AT1.
+ASPOFG TPAA [número] G, [nome] - AT1.
 
-ASPOFG TPAA 135042 A, Ana Célia Rodrigues de Jesus - CPESFA.
+ASPOFG TPAA [número] A, [nome] - CPESFA.
 
-ASPOFG TPAA 135280 G, Helena Isabel Mendes Lourenço - AFA.
+ASPOFG TPAA [número] G, [nome] - AFA.
 
-ASPOFG TPAA 135296 C, Luís Miguel Brás Pimentel - DINST.
+ASPOFG TPAA [número] C, [nome] - DINST.
 
-ASPOFG TPAA 135284 K, José Gonçalo Sampaio Peres - CZAA.
+ASPOFG TPAA [número] K, [nome] - CZAA.
 
-ASPOFG TPAA 135081 B, Ana Raquel Rato Borracha - BA4.
+ASPOFG TPAA [número] B, [nome] - BA4.
 
-ASPOFG TPAA 135096 L, Nuno Miguel Santos Pereira - CFMTFA.
+ASPOFG TPAA [número] L, [nome] - CFMTFA.
 
-ASPOFG TPAA 135301 C, Juliana da Conceição Gonçalves Faria - SDFA.
+ASPOFG TPAA [número] C, [nome] - SDFA.
 
-ASPOFG TPAA 132742 K, Patrícia Alexandra Figueiredo Marques - BA11.
+ASPOFG TPAA [número] K, [nome] - BA11.
 
-ASPOFG TPAA 135304 H, Ângela Mónica de Sousa Gonçalves - BA6.
+ASPOFG TPAA [número] H, [nome] - BA6.
 
-ASPOFG TPAA 135303 K, Inês Alexandra Carvalho da Silva - BA11.
+ASPOFG TPAA [número] K, [nome] - BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Julho de 2007.
 
-11 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+11 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

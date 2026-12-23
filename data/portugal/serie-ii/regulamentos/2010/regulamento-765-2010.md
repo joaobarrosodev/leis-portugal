@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ g) As normas legais e regulamentares aplicáveis.
 
 ###### Artigo 12.º — Documentos de suporte às candidaturas
 
-As candidaturas são apresentadas em formulário próprio, dirigido ao Presidente do IPS, Largo Defensores da República, n.º 1, 21910-761 Setúbal, devendo ser acompanhado da seguinte documentação, para além de outra que possa ser exigida no aviso de abertura:
+As candidaturas são apresentadas em formulário próprio, dirigido ao Presidente do IPS, Largo [morada], 21910-761 Setúbal, devendo ser acompanhado da seguinte documentação, para além de outra que possa ser exigida no aviso de abertura:
 
 a) Cópia do(s) certificado(s) de habilitações;
 

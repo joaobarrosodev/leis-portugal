@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Edital n.º 1901/2004 (2.ª série). - Concurso para professor-coordenador, publicado no Diário da República, 2.ª série, n.º 73, de 26 de Março de 2004, edital n.º 455/2004 (2.ª série), corrigido pela rectificação n.º 841/2004, publicada no Diário da República, 2.ª série, n.º 99, de 27 de Abril de 2004. - marcação de obras públicas. - Nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, torna-se público que as provas públicas para o Departamento de Ciências da Educação (área científica de Psicologia do Desenvolvimento e da Educação) se realizarão no dia 29 de Novembro:
 
-9 horas - apresentação da lição da candidata Isabel Maria Esteves da Silva Ferreira;
+9 horas - apresentação da lição da candidata [nome];
 
-14 horas e 30 minutos - discussão do currículo científico e pedagógico da candidata Isabel Maria Esteves da Silva Ferreira.
+14 horas e 30 minutos - discussão do currículo científico e pedagógico da candidata [nome].
 
 As provas terão lugar nas instalações dos Serviços Centrais do Instituto Politécnico (auditório), sitas na Praça do Município, em Portalegre.
 

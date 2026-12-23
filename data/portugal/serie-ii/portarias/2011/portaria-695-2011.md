@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1077717:por
 title: Portaria n.º 695/2011
 short_title: null
-summary: Passagem à situação de reserva do MAJ SGE NIM 10401478, Sebastião Machado Fernandes
+summary: Passagem à situação de reserva do MAJ SGE NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 695/2011
 
-Manda o Chefe do Estado-Maior do Exército que o MAJ SGE NIM 10401478, Sebastião Machado Fernandes, transite para a situação de reserva, nos termos da alínea c) do N.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do Artigo 3.º do Decreto-Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde 01 de Junho de 2011.
+Manda o Chefe do Estado-Maior do Exército que o MAJ SGE NIM [número], [nome], transite para a situação de reserva, nos termos da alínea c) do N.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do Artigo 3.º do Decreto-Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde 01 de Junho de 2011.
 
-21 de Julho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Henrique Augusto Fernandes de Melo Gomes, major-general.
+21 de Julho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], major-general.
 
 204991118

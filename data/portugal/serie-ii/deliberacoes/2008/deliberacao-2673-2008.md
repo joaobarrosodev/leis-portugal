@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 Revisão do Plano de Pormenor do Centro da Vila
 
-António Maria dos Santos Sousa, Presidente da Câmara Municipal da Murtosa, torna público, nos termos e para os efeitos do disposto na alínea d), do n.º 4, do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, que a Câmara Municipal da Murtosa deliberou, por unanimidade, na sua reunião ordinária de 22 de Julho de 2008, aprovar a Revisão do Plano de Pormenor do Centro da Vila e remeter o processo à Assembleia Municipal para aprovação.
+[nome] dos Santos Sousa, Presidente da Câmara Municipal da Murtosa, torna público, nos termos e para os efeitos do disposto na alínea d), do n.º 4, do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, que a Câmara Municipal da Murtosa deliberou, por unanimidade, na sua reunião ordinária de 22 de Julho de 2008, aprovar a Revisão do Plano de Pormenor do Centro da Vila e remeter o processo à Assembleia Municipal para aprovação.
 
 Mais torna público que a Assembleia Municipal da Murtosa, na sessão ordinária de 1 de Setembro de 2008, deliberou, por maioria, aprovar a Revisão do Plano de Pormenor do Centro da Vila.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ validation:
 
 Resolução n.º 50/2002 (2.ª série). - Nos termos do n.º 1 do artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., aprovados pelo [Decreto-Lei n.º 109/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1977-139464), de 25 de Março, conjugado com o n.º 4 do artigo 27.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, os membros do respectivo conselho de gerência são nomeados e exonerados pelo Conselho de Ministros.
 
-O licenciado António José do Amaral Ferreira de Lemos, vogal do referido conselho de gerência, foi eleito na assembleia geral da ANA - Aeroportos de Portugal, S. A., realizada em 23 de Maio de 2002, vice-presidente do conselho de administração desta sociedade.
+O licenciado [nome], vogal do referido conselho de gerência, foi eleito na assembleia geral da ANA - Aeroportos de Portugal, S. A., realizada em 23 de Maio de 2002, vice-presidente do conselho de administração desta sociedade.
 
 Assim, nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Exonerar, a seu pedido, o licenciado António José do Amaral Ferreira de Lemos do cargo de vogal do conselho de gerência da CP, com efeitos reportados a 23 de Maio de 2002, na sequência da sua eleição como vice-presidente do conselho de administração da ANA - Aeroportos de Portugal, S. A.
+Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de gerência da CP, com efeitos reportados a 23 de Maio de 2002, na sequência da sua eleição como vice-presidente do conselho de administração da ANA - Aeroportos de Portugal, S. A.
 
 29 de Maio de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

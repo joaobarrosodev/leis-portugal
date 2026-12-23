@@ -4,7 +4,7 @@ id: pt:dre:1168075399:por
 title: Deliberação n.º 1047/2026
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto do Emprego e da Formação Profissional, I. P., na chefe
-  da equipa de Projeto de Fundos Europeus, licenciada Helena Maria Filipe Cesário Baptista.
+  da equipa de Projeto de Fundos Europeus, licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1047/2026
 
-O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na atual redação, que aprova a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, delibera delegar competências na licenciada para Helena Maria Filipe Cesário Baptista, no âmbito das atribuições que incumbem à Equipa de Projeto de Fundos Europeus, exercer os seguintes poderes:
+O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na atual redação, que aprova a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, delibera delegar competências na licenciada para [nome], no âmbito das atribuições que incumbem à Equipa de Projeto de Fundos Europeus, exercer os seguintes poderes:
 
 1 - Assegurar o acompanhamento dos Programas financiadores, incluindo o Plano de Recuperação e Resiliência, representando o IEFP, I. P., nas relações com as respetivas entidades gestoras, coordenadoras e certificadoras, no âmbito das candidaturas, da prestação de contas, incluindo pedidos de reembolso e de pagamento de saldo, bem como das ações de acompanhamento, controlo e demais procedimentos inerentes à execução dos financiamentos;
 

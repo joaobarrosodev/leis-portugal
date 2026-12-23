@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2294944:por
 title: Deliberação n.º 1175/2008
 short_title: null
-summary: Transferência do interno do internato complementar de ortopedia - Luís Miguel Simões Garcia Almeida
+summary: Transferência do interno do internato complementar de ortopedia - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1175/2008
 
-Luís Miguel Simões Garcia de Almeida, interno do internato complementar de ortopedia deste Hospital - transferido, a partir de 1 de Abril de 2008 (inclusive) , por deliberação do conselho directivo da Administração Central do Sistema de Saúde, I. P., de 28 de Fevereiro de 2008, para o Hospital Garcia de Horta, E. P. E. - Almada. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto).
+[nome], interno do internato complementar de ortopedia deste Hospital - transferido, a partir de 1 de Abril de 2008 (inclusive) , por deliberação do conselho directivo da Administração Central do Sistema de Saúde, I. P., de 28 de Fevereiro de 2008, para o Hospital Garcia de Horta, E. P. E. - Almada. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto).
 
 14 de Abril de 2008. - A Chefe de Secção, Maria Margarida Nogueira Marques.

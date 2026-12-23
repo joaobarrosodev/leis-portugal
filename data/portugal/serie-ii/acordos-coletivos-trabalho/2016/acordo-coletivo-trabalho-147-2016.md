@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Procede-se no presente ACEP à adoção do regime semanal do período normal de 
 
 O ACEP dispõe ainda de um conjunto de normas que regulamenta a matéria da segurança, higiene e saúde no trabalho.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente ACEP, entre o Município de Alijó, representado pelo Presidente da Câmara Municipal, Carlos Jorge Vilela da Rocha Magalhães, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Senhor Fernando Gonçalves Fraga, Vice-secretário Geral na qualidade de Mandatário e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos Senhores Carlos Fernando Costa Martins e José Manuel Salgado Félix, na qualidade de Membros da Direção Nacional e Mandatários.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente ACEP, entre o Município de Alijó, representado pelo Presidente da Câmara Municipal, Carlos Jorge Vilela da Rocha Magalhães, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Senhor [nome], Vice-secretário Geral na qualidade de Mandatário e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos Senhores [nome], na qualidade de Membros da Direção Nacional e Mandatários.
 
 Neste sentido é estabelecido o presente Acordo de Entidade Empregadora Pública.
 
@@ -595,14 +597,14 @@ Pelas Associações Sindicais:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de Mandatário.
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário.
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Carlos Fernando Costa Martins e José Manuel Salgado Félix, ambos na qualidade de Membros da Direção Nacional e Mandatários.
+[nome], ambos na qualidade de Membros da Direção Nacional e Mandatários.
 
 Depositado em 7 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 23/2016, a fls. 5 do Livro n.º 2.
 
-7 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+7 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, de 30 de outubro), [nome].
 
 209276131

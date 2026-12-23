@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2401/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria de Lurdes Santos Costa Oliveira, auxiliar de apoio e vigilância - ratificada a celebração do contrato de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 24 de Janeiro de 2005, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Gondomar e Foz do Sousa, Unidade de Foz do Sousa.
+[nome], auxiliar de apoio e vigilância - ratificada a celebração do contrato de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 24 de Janeiro de 2005, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Gondomar e Foz do Sousa, Unidade de Foz do Sousa.
 
 25 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,40 +95,40 @@ validation:
 
 Portaria n.º 1250/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes, desde 9 de Julho de 2002, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP A camp. info. obs. lig. RC (02840598) Alexandra Maria Chambel Rato.
+ASP A camp. info. obs. lig. RC ([número]) [nome].
 
-ASP A camp. info. obs. lig. RC (10469899) Amândio José Alves Ferreira.
+ASP A camp. info. obs. lig. RC ([número]) [nome].
 
-ASP SP secretariado RC (19787297) Andreia Patrícia de Sousa Elvas.
+ASP SP secretariado RC ([número]) [nome].
 
-ASP A transm. art. RC (12733400) Bruno Miguel Lourenço Moço.
+ASP A transm. art. RC ([número]) [nome].
 
-ASP TP cond. auto RC (05229600) Bruno Miguel Valente da Rocha Lopes.
+ASP TP cond. auto RC ([número]) [nome].
 
-ASP I atirador RC (21600493) Carla Marisa dos Santos Rodrigues.
+ASP I atirador RC ([número]) [nome].
 
-ASP I atirador RC (13063699) Carlos Alberto de Sousa e Falcão de Carvalho.
+ASP I atirador RC ([número]) [nome].
 
-ASP E sap. engenharia RC (17053695) Carlos Emanuel dos Santos Issá.
+ASP E sap. engenharia RC ([número]) [nome].
 
-ASP I atirador RC (04336800) Carlos Manuel Freitas Pereira.
+ASP I atirador RC ([número]) [nome].
 
-ASP A camp. info. obs. lig. RC (12574598) Gonçalo Jorge Martins Carvalho Ferreira.
+ASP A camp. info. obs. lig. RC ([número]) [nome].
 
-ASP E sap. engenharia RC (06133900) Henrique José Mendes Gomes.
+ASP E sap. engenharia RC ([número]) [nome].
 
-ASP SM técn. man. mat. aut. RC (15511795) Luís Filipe Balinha Neiva da Silva.
+ASP SM técn. man. mat. aut. RC ([número]) [nome].
 
-ASP TP cond. auto RC (19536596) Luís Miguel da Silva Velez.
+ASP TP cond. auto RC ([número]) [nome].
 
-ASP A camp. info. obs. lig. RC (11133398) Marcos Daniel Teixeira Grácio.
+ASP A camp. info. obs. lig. RC ([número]) [nome].
 
-ASP A transm. art. RC (12875699) Maria Manuela Macedo Freitas de Sousa.
+ASP A transm. art. RC ([número]) [nome].
 
-ASP A camp. dir. tiro RC (16061699) Natália Lemos de Almeida.
+ASP A camp. dir. tiro RC ([número]) [nome].
 
-ASP A camp. dir. tiro RC (16849000) Nuno Manuel Paulino dos Santos.
+ASP A camp. dir. tiro RC ([número]) [nome].
 
-ASP AM intendência RC (11092795) Olívia Maria Lourenço Bernardino.
+ASP AM intendência RC ([número]) [nome].
 
-1 de Agosto de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+1 de Agosto de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

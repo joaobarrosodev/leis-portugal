@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1889231:por
 title: Deliberação n.º 2301/2013
 short_title: null
-summary: Regime de tempo parcial - 35 horas semanais da enfermeira Carla Novais
+summary: Regime de tempo parcial - 35 horas semanais da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Centro Hospitalar de 06/11/2013:
 
-Carla Maria Fonseca Novais, Enfermeira em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prestação de trabalho em regime de tempo parcial-35h semanais por um período de 2 anos, nos termos dos artigos 55 e 57 da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02.
+[nome], Enfermeira em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prestação de trabalho em regime de tempo parcial-35h semanais por um período de 2 anos, nos termos dos artigos 55 e 57 da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02.
 
 25 de novembro de 2013. - A Diretora do Serviço Jurídico e de Gestão de Recursos Humanos, Lídia Regala.
 

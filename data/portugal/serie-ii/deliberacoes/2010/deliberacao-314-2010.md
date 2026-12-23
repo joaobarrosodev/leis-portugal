@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2464292:por
 title: Deliberação n.º 314/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o técnico Nuno Ricardo Pinto Teixeira
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 314/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 11 de Janeiro de 2010, precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Nuno Ricardo Pinto Teixeira, na categoria de Técnico de Análises Clínicas e de Saúde Pública de 1.ª Classe, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., com efeitos à data da publicação.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 11 de Janeiro de 2010, precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Técnico de Análises Clínicas e de Saúde Pública de 1.ª Classe, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., com efeitos à data da publicação.
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3662933:por
 title: Resolução n.º 15/2007
 short_title: null
-summary: Exonera, a seu pedido, o licenciado João Campos Vargas Moniz do cargo de gestor da Intervenção Operacional da Saúde
-  e nomeia para o mesmo cargo o licenciado Rui Manuel Andrade Gonçalves
+summary: Exonera, a seu pedido, o licenciado [nome] do cargo de gestor da Intervenção Operacional da Saúde e nomeia para o
+  mesmo cargo o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ O [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-l
 
 De acordo com o estabelecido no n.º 1 do artigo 25.º do referido diploma, a gestão técnica, administrativa e financeira de cada uma das intervenções operacionais sectoriais incluídas no QCA III incumbe a um gestor.
 
-O licenciado João Campos Vargas Moniz, nomeado para o cargo de gestor da Intervenção Operacional da Saúde pela resolução do Conselho de Ministros n.º 23/2005, de 14 de Abril, requereu a cessação da sua nomeação, com efeitos a partir de 27 de Março de 2007, inclusive. Deste modo, é pois indispensável proceder à nomeação de novo gestor da Intervenção Operacional da Saúde.
+O licenciado [nome], nomeado para o cargo de gestor da Intervenção Operacional da Saúde pela resolução do Conselho de Ministros n.º 23/2005, de 14 de Abril, requereu a cessação da sua nomeação, com efeitos a partir de 27 de Março de 2007, inclusive. Deste modo, é pois indispensável proceder à nomeação de novo gestor da Intervenção Operacional da Saúde.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado João Campos Vargas Moniz do cargo de gestor da Intervenção Operacional da Saúde, para o qual foi nomeado pela resolução do Conselho de Ministros n.º 23/2005, de 14 de Abril, publicada no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2005.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de gestor da Intervenção Operacional da Saúde, para o qual foi nomeado pela resolução do Conselho de Ministros n.º 23/2005, de 14 de Abril, publicada no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2005.
 
-2 - Nomear, sob proposta do Ministro da Saúde, o licenciado Rui Manuel Andrade Gonçalves para exercer o cargo de gestor da Intervenção Operacional da Saúde, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril.
+2 - Nomear, sob proposta do Ministro da Saúde, o licenciado [nome] para exercer o cargo de gestor da Intervenção Operacional da Saúde, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril.
 
 3 - Determinar que para efeitos remuneratórios o gestor ora nomeado é equiparado a presidente do conselho de administração de empresa pública do grupo B, nível 1, conforme previsto no n.º 1 do artigo 5.º do anexo I da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 

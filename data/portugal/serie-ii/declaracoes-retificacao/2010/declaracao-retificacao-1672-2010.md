@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1672/2010
 
-Por ter sido redigido com inexactidões o aviso n.º 13 883/2010, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, referente ao procedimento concursal comum para constituição de relação jurídica de emprego público, por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho da carreira/categoria de técnico superior, rectifica-se que onde se lê «OF = 70 % x PC + 30 % x EPS» deve ler-se «OF = 70 % x AC + 30 % x EPS», onde se lê «Ana Maria do Rio Vila-Chã, Chefe de Divisão de Recursos Humanos» deve ler-se «Ana Maria do Rio Vila-Chã, Directora de Departamento de Administração Geral» e onde se lê «Dr.ª Filipa Alexandra Maia Lopes, Técnico Superior» deve ler-se «Dr.ª Filipa Alexandra Maia Lopes, Chefe de Divisão de Recursos Humanos.»
+Por ter sido redigido com inexactidões o aviso n.º 13 883/2010, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, referente ao procedimento concursal comum para constituição de relação jurídica de emprego público, por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho da carreira/categoria de técnico superior, rectifica-se que onde se lê «OF = 70 % x PC + 30 % x EPS» deve ler-se «OF = 70 % x AC + 30 % x EPS», onde se lê «[nome], Chefe de Divisão de Recursos Humanos» deve ler-se «[nome], Directora de Departamento de Administração Geral» e onde se lê «Dr.ª [nome], Técnico Superior» deve ler-se «Dr.ª [nome], Chefe de Divisão de Recursos Humanos.»
 
 9 de Agosto de 2010. - O Vereador, com competência delegada, Domingos Ribeiro Pereira.
 

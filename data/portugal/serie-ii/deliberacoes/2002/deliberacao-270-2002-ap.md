@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 270/2002 - AP. - Por deliberação de 31 de Outubro de 2000 do conselho de administração do Hospital de Garcia de Orta:
 
-José Manuel Coutinho Fonseca, auxiliar de acção médica - autorizada a licença sem vencimento de longa duração, a partir de 15 de Dezembro de 2000.
+[nome], auxiliar de acção médica - autorizada a licença sem vencimento de longa duração, a partir de 15 de Dezembro de 2000.
 
 4 de Janeiro de 2002. - O Director de Serviços de Gestão de Recursos Humanos, em regime de substituição, Dionísio Guerreiro.

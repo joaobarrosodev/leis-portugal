@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 921/2022
 
-O prédio descrito na Conservatória do Registo Predial de Esposende sob o n.º 2378/20130725, sito no Caminho Padre Manuel Sá Pereira, no lugar de Quintas, na União das Freguesias de Apúlia e Fão, concelho de Esposende, encontra-se atualmente inscrito a favor de Raquel Maria de Almeida Macedo Tamegão Rothwell, que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00004.2019.
+O prédio descrito na Conservatória do Registo Predial de Esposende sob o n.º [número], sito no Caminho Padre Manuel Sá Pereira, no lugar de Quintas, na União das Freguesias de Apúlia e Fão, concelho de Esposende, encontra-se atualmente inscrito a favor de [nome], que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00004.2019.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Comissão de delimitação
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito no Caminho Padre Manuel Sá Pereira, no lugar de Quintas, na União das Freguesias de Apúlia e Fão, concelho de Esposende, descrito na Conservatória do Registo Predial de Esposende sob o n.º 2378/20130725.
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito no Caminho Padre Manuel Sá Pereira, no lugar de Quintas, na União das Freguesias de Apúlia e Fão, concelho de Esposende, descrito na Conservatória do Registo Predial de Esposende sob o n.º [número].
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

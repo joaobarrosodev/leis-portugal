@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2869/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 168, de 1 de Setembro de 2008, a deliberação n.º 2378/2008, rectifica-se que onde se lê, a p. 18376, «licenciada Susana Peixoto Castro Guimarães, procuradora-adjunta na comarca de Marco de Canavezes, auxiliar - transferida para o DIAP do Porto» deve ler-se «licenciada Susana Peixoto Castro Guimarães, procuradora-adjunta na comarca de Marco de Canavezes, auxiliar - transferida para o DIAP do Porto, como auxiliar».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 168, de 1 de Setembro de 2008, a deliberação n.º 2378/2008, rectifica-se que onde se lê, a p. [número], «licenciada [nome], procuradora-adjunta na comarca de Marco de Canavezes, auxiliar - transferida para o DIAP do Porto» deve ler-se «licenciada [nome], procuradora-adjunta na comarca de Marco de Canavezes, auxiliar - transferida para o DIAP do Porto, como auxiliar».
 
 12 de Novembro de 2009. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

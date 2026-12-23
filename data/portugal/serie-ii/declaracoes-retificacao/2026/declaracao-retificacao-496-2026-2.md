@@ -4,7 +4,7 @@ id: pt:dre:1130121026:por
 title: Declaração de Retificação n.º 496/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 12578/2026/2, de 26 de maio, que publicita a delegação de competência da Câmara Municipal no
-  presidente da Câmara, subdelegação de competência no vereador José Vinagre e subdelegação de competências em dirigentes.
+  presidente da Câmara, subdelegação de competência no vereador [nome] e subdelegação de competências em dirigentes.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116720608:por
 title: Regulamento n.º 690/2018
 short_title: null
-summary: Alteração ao Regulamento do Prémio de Artes Plásticas «Henrique Silva»
+summary: Alteração ao Regulamento do Prémio de Artes Plásticas «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Regulamento n.º 690/2018
 
-Alteração ao Regulamento do Prémio de Artes Plásticas «Henrique Silva»
+Alteração ao Regulamento do Prémio de Artes Plásticas «[nome]»
 
-Francisco Manuel Moreira Leal, Vice-Presidente da Câmara Municipal de Paredes, torna público que, nos termos e para os efeitos estabelecidos no artigo n.º 139, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao Regulamento do Prémio de Artes Plásticas «Henrique Silva», aprovado em sessão ordinária da Assembleia Municipal realizada no dia 28 de setembro de 2018, mediante proposta da Câmara Municipal de 6 de setembro de 2018.
+Francisco Manuel Moreira Leal, Vice-Presidente da Câmara Municipal de Paredes, torna público que, nos termos e para os efeitos estabelecidos no artigo n.º 139, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao Regulamento do Prémio de Artes Plásticas «[nome]», aprovado em sessão ordinária da Assembleia Municipal realizada no dia 28 de setembro de 2018, mediante proposta da Câmara Municipal de 6 de setembro de 2018.
 
 Cumpridos que estão os requisitos legalmente exigidos, o Regulamento entrará em vigor no quinto dia após à sua publicação, ficando disponível na página eletrónica da autarquia, em www.cm-paredes.pt.
 
 4 de outubro de 2018. - O Vice-Presidente da Câmara, Francisco Manuel Moreira Leal, Dr.
 
-Alteração ao Regulamento do Prémio de Artes Plásticas «Henrique Silva»
+Alteração ao Regulamento do Prémio de Artes Plásticas «[nome]»
 
-1 - A Câmara Municipal de Paredes, com o objetivo de estimular e contribuir para o aparecimento de novas obras no domínio das Artes Plásticas, promove o Prémio de Artes Plásticas «Henrique Silva».
+1 - A Câmara Municipal de Paredes, com o objetivo de estimular e contribuir para o aparecimento de novas obras no domínio das Artes Plásticas, promove o Prémio de Artes Plásticas «[nome]».
 
-2 - O Prémio de Artes Plásticas «Henrique Silva» destina-se a distinguir obras inéditas e consistirá na atribuição, ao premiado, do valor pecuniário de 250 euros (duzentos e cinquenta euros)
+2 - O Prémio de Artes Plásticas «[nome]» destina-se a distinguir obras inéditas e consistirá na atribuição, ao premiado, do valor pecuniário de 250 euros (duzentos e cinquenta euros)
 
 3 - O júri poderá ainda atribuir dois Diplomas de Menção Honrosa. A todos os concorrentes será atribuído um Diploma de Participação.
 

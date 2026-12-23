@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,18 +114,18 @@ d) Quatro exemplares do curriculum vitae detalhado, dactilografo, em formato de 
 
 7 - O júri terá a seguinte constituição:
 
-Presidente - Doutor António Mercado Neto, equiparado a professor-coordenador da ESEC.
+Presidente - Doutor [nome], equiparado a professor-coordenador da ESEC.
 
 Vogais efectivos:
 
-Mestre Manuel Guerra e Silva, professor-adjunto da ESEC.
+Mestre [nome], professor-adjunto da ESEC.
 
-Doutor Clóvis Lévi, equiparado a professor-adjunto da ESEC.
+Doutor [nome], equiparado a professor-adjunto da ESEC.
 
 Vogais suplentes:
 
-Mestre José Francisco Beja, professor-adjunto da ESMAE do IPP.
+Mestre [nome], professor-adjunto da ESMAE do IPP.
 
-Doutor Avelino Fernando Pinheiro Bento, professor-coordenador da ESE de Portalegre.
+Doutor [nome], professor-coordenador da ESE de Portalegre.
 
 9 de Setembro de 2005. - O Presidente, José Manuel Torres Farinha.

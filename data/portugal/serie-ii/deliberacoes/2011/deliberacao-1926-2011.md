@@ -4,7 +4,7 @@ id: pt:dre:1094603:por
 title: Deliberação n.º 1926/2011
 short_title: null
 summary: Concedida a cessação do contrato de trabalho em funções públicas por tempo indeterminado à assistente graduada de
-  pneumologia Ana Cristina Silva Dias Duarte
+  pneumologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 27 de Setembro de 2011.
 
-Foi concedida a cessação do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a seu pedido, à Assistente Graduada de Pneumologia Ana Cristina Silva Dias Duarte do mapa de pessoal do Hospital José Joaquim Fernandes, Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., tornando-se efectiva a cessação do vínculo à Administração Pública com efeitos a de 1 de Janeiro de 2011.
+Foi concedida a cessação do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a seu pedido, à Assistente [nome] do mapa de pessoal do Hospital José [nome], Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., tornando-se efectiva a cessação do vínculo à Administração Pública com efeitos a de 1 de Janeiro de 2011.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

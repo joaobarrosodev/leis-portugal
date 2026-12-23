@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Nos termos do n.º 5 do artigo 6.º do [Decreto-Lei n.º 57/2016](https://diario
 
 Onde se lê:
 
-«Júlia Seixas - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa»
+«[nome] - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa»
 
 deve ler-se:
 
-«Júlia Seixas - Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa»
+«[nome] - Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa»
 
 12 de março de 2025. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

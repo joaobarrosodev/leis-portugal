@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ a) O director do Hospital de São Sebastião;
 
 b) O director do Centro de Saúde de Santa Maria da Feira;
 
-c) A directora do CAT de Santa Maria da Feira;
+c) A directora do [nome];
 
 d) Um representante da Câmara Municipal de Santa Maria da Feira;
 

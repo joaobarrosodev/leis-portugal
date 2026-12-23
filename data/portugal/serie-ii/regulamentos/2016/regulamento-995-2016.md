@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Cruzamento da Rua da Constituição de Abril de 1975 com a Av. do Alandroal (via
 
 1.7 - Trânsito de sentido único:
 
-Rua N3 (via tardoz à Av. do Alandroal acesso às garagens) no acesso pelo cruzamento da Av. do Alandroal e Rua 1.º de Maio;
+Rua [morada] (via tardoz à Av. do Alandroal acesso às garagens) no acesso pelo cruzamento da Av. [morada].º de Maio;
 
 Bairro de St.ª Maria, via tardoz à Rua José Emídio Amaro (acesso às garagens).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais TOMET
 
 Coronel:
 
-TCOR TOMET ADCN 043705 A Rui Alfredo Faustino Campos - IESM.
+TCOR TOMET ADCN [número] A [nome] - IESM.
 
-TCOR TOMET Q 043607 A José Manuel dos Reis Dias - EMFA.
+TCOR TOMET Q [número] A [nome] - EMFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o segundo preenche a vaga em aberto criada pela passagem à situação de reserva COR TOMET 043608-K António João Ferreira Nunes, verificada em 31 de julho de 2013.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o segundo preenche a vaga em aberto criada pela passagem à situação de reserva COR TOMET [número] [nome], verificada em 31 de julho de 2013.
 
 Contam a antiguidade desde 31 de julho de 2013.
 

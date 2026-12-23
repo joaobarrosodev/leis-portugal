@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -227,6 +229,6 @@ Grupos de trabalho
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-19 de janeiro de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho
+19 de janeiro de 2021. - O Conselho de Administração: [nome] - [nome] - [nome]
 
 313911097

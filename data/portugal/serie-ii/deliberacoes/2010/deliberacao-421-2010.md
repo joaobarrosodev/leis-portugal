@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,13 +115,13 @@ Socértima - Sociedade de Construções do Cértima, Lda.
 
 Bento & Bento, Lda.
 
-Construções Jacob Ferreira, Lda.
+Construções [nome], Lda.
 
-Ferreira de Sousa, Construções Civis e Obras Públicas, Lda.
+[nome], Construções Civis e Obras Públicas, Lda.
 
-Carlos Caldeira Marques, Lda.
+[nome], Lda.
 
-Marques & Filipe, Lda.
+[nome] & Filipe, Lda.
 
 11 de Dezembro de 2009. - O Presidente da Câmara Municipal, Dr. Carlos Manuel de Sousa Encarnação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Deliberação n.º 275/2000. - 1 - Ao abrigo do artigo 8.º, n.º 3, dos Estatutos do INPI - Instituto Nacional da Propriedade Industrial (aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, e alterados pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro), dos artigos 35.º a 41.º do Código do Procedimento Administrativo e, bem assim, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o conselho de administração delibera delegar, com o poder de subdelegar, nos termos e para os efeitos do artigo 8.º, n.º 1, alínea f), dos Estatutos e do artigo 17.º, n.º 1, alínea b), do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho:
 
-1.1 - No presidente do conselho de administração, engenheiro José Mota Maia, competência para autorizar despesas com aquisição de bens e serviços até ao limite de 4000 contos;
+1.1 - No presidente do conselho de administração, engenheiro [nome], competência para autorizar despesas com aquisição de bens e serviços até ao limite de 4000 contos;
 
-1.2 - Em cada um dos vogais do conselho de administração, Dr. Jaime Serrão Andrez e Dr. Carlos Maria Blasques da Rosa Leal, respectivamente, competência para autorizar despesas com aquisição de bens e serviços até ao limite de 2000 contos.
+1.2 - Em cada um dos vogais do conselho de administração, Dr. [nome]. [nome], respectivamente, competência para autorizar despesas com aquisição de bens e serviços até ao limite de 2000 contos.
 
 2 - É revogada a deliberação n.º 355/99, de 26 de Maio, do conselho de administração, sobre delegações de competências, publicada no Diário da República, 2.ª série, n.º 142, de 21 de Junho de 1999.
 

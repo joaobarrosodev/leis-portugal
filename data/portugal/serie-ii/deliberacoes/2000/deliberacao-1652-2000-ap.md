@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,84 +88,84 @@ Deliberação n.º 1652/2000 - AP. - Por deliberação de 21 de Junho de 2000 do
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 14 de Junho de 2000 e até 1 de Junho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Amélia Santos Teixeira.
+[nome].
 
-Armanda Magalhães Gonçalves.
+[nome].
 
-Berta Maria Oliveira Silva Reis.
+[nome].
 
-Cecília Maria Soares.
+[nome].
 
-Elisabete Maria Rodrigues da Costa Caldas Gama.
+[nome].
 
-Elsa Maria Monteiro Vieira Mendes.
+[nome].
 
-Glória Marques Cardoso Teixeira.
+[nome].
 
-Idalina Pereira Valente.
+[nome].
 
-Isaura Pereira da Cunha Pendão Sousa.
+[nome].
 
-Lúcia Marília Correia de Almeida.
+[nome].
 
-Maria Alzira de Seixas Martins Rosário.
+[nome].
 
-Maria do Carmo Mesquita Besteiro.
+[nome].
 
-Maria Cecília Moreira da Costa Oliveira.
+[nome].
 
-Maria da Conceição Silva.
+[nome].
 
-Maria de Fátima Ferreira Micaelo.
+[nome].
 
-Maria de Fátima Silva Pinheiro Alvarenga.
+[nome].
 
-Maria Fernanda Jesus Amaro.
+[nome].
 
-Maria Filomena Pires.
+[nome].
 
-Maria Filomena Teixeira Gomes da Costa.
+[nome].
 
-Maria da Graça Esteves Torres.
+[nome].
 
-Maria da Graça Miguel Martins Vieira.
+[nome].
 
-Maria Isabel Gonçalves.
+[nome].
 
-Maria João Loureiro Carvalhais dos Santos.
+[nome].
 
-Maria José Areias Pereira.
+[nome].
 
-Maria Ludovina Freitas Leite Domingues Souto.
+[nome].
 
-Maria Luísa Gomes da Costa.
+[nome].
 
-Maria de Lurdes Lopes Costa Ferreira.
+[nome].
 
-Maria de Lurdes Soares Caetano.
+[nome].
 
-Maria da Luz Fraga Sousa Pereira.
+[nome].
 
-Maria Madalena Machado Sousa.
+[nome].
 
-Maria Manuela Escalhão.
+[nome].
 
-Maria Manuela Marques Barroso Ferreira.
+[nome].
 
-Maria Manuela Marques Pais de Sá Rocha.
+[nome].
 
-Maria Olga Taveira Gomes.
+[nome].
 
-Olga Maria Gonçalves Morais de Freitas.
+[nome].
 
-Olindina Fraga Carvalho Fraga.
+[nome].
 
-Rosa Rosário Almeida Fernandes.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 15 de Junho de 2000 e até 1 de Junho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Catarina Maria C. Pinto Gonçalves Braga.
+[nome].
 
-Leonilde Augusta da Silva.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

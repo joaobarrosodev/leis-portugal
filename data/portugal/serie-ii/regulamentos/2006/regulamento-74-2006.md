@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -399,4 +401,4 @@ Os estudantes aprovados no exame extraordinário de avaliação de capacidade pa
 
 O presente regulamento entra em vigor a partir do ano lectivo de 2006-2007, inclusive.
 
-18 de Maio de 2006. - Pela Gerência, António Martins.
+18 de Maio de 2006. - Pela Gerência, [nome].

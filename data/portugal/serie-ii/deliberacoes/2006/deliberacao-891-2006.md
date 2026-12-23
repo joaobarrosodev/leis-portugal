@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 891/2006
 
-Por deliberação do conselho de administração de 3 de Maio de 2006 e sob proposta do director clínico, foi Maria de Fátima Azevedo Amaro, técnica especialista de análises clínicas e saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital Distrital de Chaves, nomeada coordenandora do serviço de análises clínicas e saúde pública, ao abrigo da alínea 1) do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, a partir de 3 de Maio de 2006.
+Por deliberação do conselho de administração de 3 de Maio de 2006 e sob proposta do director clínico, foi [nome], técnica especialista de análises clínicas e saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital Distrital de Chaves, nomeada coordenandora do serviço de análises clínicas e saúde pública, ao abrigo da alínea 1) do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, a partir de 3 de Maio de 2006.
 
 15 de Maio de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

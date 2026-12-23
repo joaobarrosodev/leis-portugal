@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Associação Desenvolvimento Social pelo Prazer de Viver ... 63 000,00
 
-30-6-2002 ... Lar Frei Manuel das Entradas ... 58 338,00
+30-6-2002 ... Lar [nome] ... 58 338,00
 
-30-6-2002 ... Lar Frei Manuel das Entradas ... 46 258,00
+30-6-2002 ... Lar [nome] ... 46 258,00
 
-30-6-2002 ... Santa Casa da Misericórdia de Moura Lar S. Francisco ... 73 174,47
+30-6-2002 ... Santa Casa da Misericórdia de [nome] S. Francisco ... 73 174,47
 
-30-6-2002 ... Associação Humanitária 3.ª Idade D. Ana Pacheco - Sabóia ... 73 475,12
+30-6-2002 ... Associação Humanitária 3.ª Idade [nome] - Sabóia ... 73 475,12
 
-30-6-2002 ... Associação Humanitária 3.ª Idade D. Ana Pacheco - Sabóia ... 18 527,55
+30-6-2002 ... Associação Humanitária 3.ª Idade [nome] - Sabóia ... 18 527,55
 
 30-6-2002 ... Rota do Guadiana - Associação Desenvolvimento Integrado ... 60 076,85
 
@@ -130,7 +132,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Associação p/ Estudo e Defesa Património Natural Concelho Mértola ... 55 191,04
 
-30-6-2002 ... Associação Mulheres Concelho de Moura - Moura Salúquia ... 56 163,92
+30-6-2002 ... Associação Mulheres Concelho de Moura - [nome] ... 56 163,92
 
 30-6-2002 ... Santa Casa da Misericórdia de Cuba ... 91 735,81
 
@@ -170,9 +172,9 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Santa Casa da Misericórdia de Vimioso ... 35 000,00
 
-30-6-2002 ... Fundação Francisco António Meireles ... 2 600,00
+30-6-2002 ... Fundação [nome] ... 2 600,00
 
-30-6-2002 ... Fundação Francisco António Meireles ... 22 000,00
+30-6-2002 ... Fundação [nome] ... 22 000,00
 
 30-6-2002 ... Santa Casa da Misericórdia de Carrazeda de Ansiães ... 6 000,00
 
@@ -214,21 +216,9 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Associação Desenvolvimento Integrado Micro Regiões Rurais - Terras Dentro ... 22 206,00
 
-30-6-2002 ... Fundação Maria Inácia Vogado Perdigão Silva ... 37 409,84
+30-6-2002 ... Fundação [nome] ... 37 409,84
 
-30-6-2002 ... Fundação António Silva Leal ... 76 119,62
-
-30-6-2002 ... Santa Casa da Misericórdia de Vila Real de Santo António ... 41 484,00
-
-30-6-2002 ... Santa Casa da Misericórdia de Vila Real de Santo António ... 40 489,00
-
-30-6-2002 ... GRATO - Grupo Apoio Toxicodependentes ... 54 600,00
-
-30-6-2002 ... Casa 1.ª Infância - Loulé ... 44 000,00
-
-30-6-2002 ... Centro Assistência Social Lucinda Anino dos Santos ... 36 954,00
-
-30-6-2002 ... Fundação António Silva Leal ... 76 119,62
+30-6-2002 ... Fundação [nome] ... 76 119,62
 
 30-6-2002 ... Santa Casa da Misericórdia de Vila Real de Santo António ... 41 484,00
 
@@ -238,7 +228,19 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Casa 1.ª Infância - Loulé ... 44 000,00
 
-30-6-2002 ... Centro Assistência Social Lucinda Anino dos Santos ... 36 954,00
+30-6-2002 ... Centro Assistência Social [nome] ... 36 954,00
+
+30-6-2002 ... Fundação [nome] ... 76 119,62
+
+30-6-2002 ... Santa Casa da Misericórdia de Vila Real de Santo António ... 41 484,00
+
+30-6-2002 ... Santa Casa da Misericórdia de Vila Real de Santo António ... 40 489,00
+
+30-6-2002 ... GRATO - Grupo Apoio Toxicodependentes ... 54 600,00
+
+30-6-2002 ... Casa 1.ª Infância - Loulé ... 44 000,00
+
+30-6-2002 ... Centro Assistência Social [nome] ... 36 954,00
 
 30-6-2002 ... Santa Casa da Misericórdia de Sabugal ... 15 000,00
 
@@ -258,7 +260,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Santa Casa da Misericórdia de Aguiar da Beira ... 70 000,00
 
-30-6-2002 ... Fundação Aurora Borges ... 100 000,00
+30-6-2002 ... Fundação [nome] ... 100 000,00
 
 30-6-2002 ... Santa Casa da Misericórdia de Alvaiázere ... 73 704,00
 
@@ -280,9 +282,9 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Associação Desenvolvimento Económico Social Região Marinha Grande ... 44 455,00
 
-30-6-2002 ... Associação Vida Cristã Filadélfia ... 121 727,00
+30-6-2002 ... Associação Vida [nome] ... 121 727,00
 
-30-6-2002 ... Associação Vida Cristã Filadélfia ... 105 995,00
+30-6-2002 ... Associação Vida [nome] ... 105 995,00
 
 30-6-2002 ... Centro Comunitário Paroquial Famões ... 66 178,68
 
@@ -304,7 +306,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Centro Social Paroquial Santo António Campolide ... 37 500,00
 
-30-6-2002 ... Fundação AMI ... 20 500,00
+30-6-2002 ... [nome] ... 20 500,00
 
 30-6-2002 ... Associação para a Inserção Sócio-Cultural e Profissional da Família ... 55 328,86
 
@@ -316,7 +318,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Associação Desenvolvimento Sócio-Educativo Concelho de Cascais ... 22 432,84
 
-30-6-2002 ... Associação Luís Pereira da Mota ... 43 417,83
+30-6-2002 ... Associação [nome] ... 43 417,83
 
 30-6-2002 ... Associação Cultural Moinho da Juventude ... 51 227,94
 
@@ -328,9 +330,9 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Santa Casa da Misericórdia de Alpalhão ... 66 955,00
 
-30-6-2002 ... Fundação N. Sr.ª Esperança ... 126 612,00
+30-6-2002 ... Fundação N. Sr.ª [nome] ... 126 612,00
 
-30-6-2002 ... Fundação N. Sr.ª Esperança ... 16 775,00
+30-6-2002 ... Fundação N. Sr.ª [nome] ... 16 775,00
 
 30-6-2002 ... Santa Casa da Misericórdia de Crato ... 99 342,00
 
@@ -366,7 +368,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Centro Social de Ermesinde ... 30 000,00
 
-30-6-2002 ... OBER - Obra Bem Estar Rural de Baião ... 70 000,00
+30-6-2002 ... OBER - Obra Bem Estar Rural [nome] ... 70 000,00
 
 30-6-2002 ... Casa do Povo de Penafiel ... 20 000,00
 
@@ -394,7 +396,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Criar T - Associação de Solidariedade ... 51 758,53
 
-30-6-2002 ... União Mutualista N. Sr.ª Conceição ... 43 256,88
+30-6-2002 ... União Mutualista N. Sr.ª [nome] ... 43 256,88
 
 30-6-2002 ... Centro Social S. Pedro Afonsoeiro ... 18 743,58
 
@@ -446,7 +448,7 @@ Data ... Entidade promotora ... Montante (euro)
 
 30-6-2002 ... Santa Casa da Misericórdia de Vouzela ... 74 000,00
 
-30-6-2002 ... Associação Pró Resende ... 31 176,00
+30-6-2002 ... Associação [nome] ... 31 176,00
 
 30-6-2002 ... Associação Desenvolvimento da Região de Tondela ... 41 000,00
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Retifica o Aviso n.º 24735/2024/2, publicado no Diário da República, 2.ª sé
 
 No número do Diário da República aseguir indicado deve ser considerado aseguinte retificação:
 
-No Aviso n.º 24735/2024/2, publicado no Diário da República, 2.ª série, n.º 215, de 6 de novembro de 2024, retifica-se que onde se lê «OE202408/0714» deve ler-se «OE202408/0712», onde se lê «Francisca Madalena Lavado Marçal - 15,56 valores» deve ler-se «Fernanda Maria Lavado Fontainhas Menúria - 15,92 valores».
+No Aviso n.º 24735/2024/2, publicado no Diário da República, 2.ª série, n.º 215, de 6 de novembro de 2024, retifica-se que onde se lê «OE202408/0714» deve ler-se «OE202408/0712», onde se lê «[nome] - 15,56 valores» deve ler-se «[nome] - 15,92 valores».
 
 6 de novembro de 2024. - O Presidente da Junta, Mariano João Lopes Dias.
 

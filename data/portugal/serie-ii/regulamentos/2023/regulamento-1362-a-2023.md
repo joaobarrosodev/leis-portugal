@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -246,7 +248,7 @@ Os benefícios relativos à isenção ou redução do valor das taxas, preços e
 
 2 - Nos casos previstos no número anterior, o sujeito passivo pode solicitar aos serviços competentes informação sobre o montante previsível da taxa a pagar.
 
-3 - Para os efeitos previstos nos números anteriores, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária com o IBAN n.º PT50 0035 0783 00000006830 95 à ordem do Município de Sines.
+3 - Para os efeitos previstos nos números anteriores, o pagamento das taxas devidas pode ser efetuado na Caixa Geral de Depósitos, na conta bancária com o IBAN n.º [número] 95 à ordem do Município de Sines.
 
 ###### Artigo 12.º — Reclamação graciosa
 
@@ -1347,7 +1349,7 @@ O presente Regulamento e Tabela entram em vigor no dia 1 de janeiro de 2024.
 | VIII | 4 | 36 |  | Relva Natural - Sáb. - Dom. - Fer. (Utilizadores Informais e Outras Entidades) - horário noturno - por hora... | 360,00 (euro) | P | ISE |
 | VIII | 4 | 37 |  | Aluguer de todos os espaços do Estádio - 1.ª hora... | 400,00 (euro) | P | ISE |
 | VIII | 4 | 38 |  | Aluguer de todos os espaços do Estádio - horas seguintes... | 300,00 (euro) | P | ISE |
-| VIII | 5 |  |  | Parque Desportivo João Martins - Campos de Ténis |  |  |  |
+| VIII | 5 |  |  | Parque Desportivo [nome] - Campos de Ténis |  |  |  |
 | VIII | 5 | 1 |  | Período de 60 minutos - Menores de 16 e maiores de 65 anos... | 1,50 (euro) | P | ISE |
 | VIII | 5 | 2 |  | Período de 90 minutos - Menores de 16 e maiores de 65 anos... | 1,75 (euro) | P | ISE |
 | VIII | 5 | 3 |  | Período de 60 minutos... | 2,00 (euro) | P | ISE |

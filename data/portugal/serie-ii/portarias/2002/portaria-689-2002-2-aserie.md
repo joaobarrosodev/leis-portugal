@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 689/2002 (2.ª série)
 
-Portaria n.º 689/2002 (2.ª série). - Considerando que a licenciada Maria Fernanda Sousa Barreiro, a exercer funções de directora de contabilidade, reunia, em 14 de Abril de 1999, os requisitos legalmente exigidos para o provimento na categoria de assessor principal da carreira técnica superior;
+Portaria n.º 689/2002 (2.ª série). - Considerando que a licenciada [nome], a exercer funções de directora de contabilidade, reunia, em 14 de Abril de 1999, os requisitos legalmente exigidos para o provimento na categoria de assessor principal da carreira técnica superior;
 
 Considerando que, de acordo com o previsto no [Decreto-Lei n.º 420/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/420-1999-667361), de 21 de Outubro, os titulares da categoria de assessor principal transitaram para a categoria de assessor de orçamento e conta principal, da carreira de pessoal técnico superior de orçamento e conta;
 

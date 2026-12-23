@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,16 +162,16 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Prof. Doutor Luís António Tadeu dos Santos Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor Amílcar dos Santos Gonçalves, professor catedrático convidado da Universidade Aberta.
+Prof. [nome], professor catedrático convidado da Universidade Aberta.
 
-Prof. Octávio Luís Carolo, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Prof. Jorge Humberto de Oliveira dos Santos Rocha, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 Vogal suplente:
 
-Prof. António Samuel Mirrado Farraia, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 6 de Junho de 2003. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

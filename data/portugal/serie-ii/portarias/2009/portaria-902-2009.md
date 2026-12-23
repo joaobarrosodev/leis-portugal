@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1824933:por
 title: Portaria n.º 902/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAER 074460-D, João Paulo Romão de Carvalho Pires, e do TCOR ENGAER 070966-C,
-  Bernardino José Garcia dos Santos
+summary: Promoção ao posto de COR do TCOR ENGAER [número], [nome], e do TCOR ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +102,15 @@ Quadro de Oficiais ENGAER
 
 Coronel:
 
-TCOR ENGAER ADCN 074460-D, João Paulo Romão de Carvalho Pires, OGMA-SA
+TCOR ENGAER ADCN [número], [nome], OGMA-SA
 
-TCOR ENGAER Q 070966-C, Bernardino José Garcia dos Santos, DINST
+TCOR ENGAER Q [número], [nome], DINST
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER 071779-H, Daniel José das Dores Oliveira Santos, verificada em 17 de Março de 2009.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER [número], [nome], verificada em 17 de Março de 2009.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Março de 2009.
 
-Ficam colocados na respectiva lista de antiguidades à esquerda do COR ENGAER 076441-J, Paulo Manuel Veloso Gonçalves Guerra.
+Ficam colocados na respectiva lista de antiguidades à esquerda do COR ENGAER [número], [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1218/2001 - AP. - Por deliberação de 15 de Maio de 2001 do conselho de administração deste Centro:
 
-Maria Manuela Pinto Lacerda - renovada a comissão de serviço de directora do departamento laboratorial, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 27 de Maio de 2001.
+[nome] - renovada a comissão de serviço de directora do departamento laboratorial, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 27 de Maio de 2001.
 
 24 de Maio de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente do Serviço de Administração Militar no posto de ALFERES nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente RC aluno, 19471000, Orlando Manuel Correia Lopes, 14,50
+Tenente RC aluno, [número], [nome], 14,50
 
-Tenente RC aluno, 18106300, João Carlos Batista Ouro, 13,95
+Tenente RC aluno, [número], [nome], 13,95
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhe é devido o respectivo vencimento, ficando integrado na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

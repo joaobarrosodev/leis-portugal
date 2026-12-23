@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1232/2002 - AP
 
-Deliberação n.º 1232/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 10 de Abril de 2002, e a requerimento da interessada, Ana Paula Ribeiro Teixeira Veiga Coelho, assistente administrativa principal, do quadro deste Centro Hospitalar - autorizada a licença sem vencimento por um ano, com início a 19 de Abril de 2002, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+Deliberação n.º 1232/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 10 de Abril de 2002, e a requerimento da interessada, [nome], assistente administrativa principal, do quadro deste Centro Hospitalar - autorizada a licença sem vencimento por um ano, com início a 19 de Abril de 2002, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 7 de Maio de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

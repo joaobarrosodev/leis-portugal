@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 185/2002 (2.ª série) - AP. - Alteração ao Regulamento de Invent�
 
 Torna público que, em sessão de 22 de Fevereiro de 2002 da Assembleia Municipal de Terras de Bouro, foi aprovada a alteração ao Regulamento de Inventário e Cadastro do Património da Câmara Municipal, conforme edital que se publica.
 
-E eu, Jacinta Fátima Cerqueira Coelho, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 6 de Março de 2001. - Pelo Presidente da Câmara, (Assinatura ilegível.)
 

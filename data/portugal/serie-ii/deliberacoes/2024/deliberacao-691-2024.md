@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,39 +104,39 @@ O Conselho Diretivo, nos termos dos artigos 2.º, n.os4 e 6 e artigo 5.º n.º 4
 
 | Nome | Unidade Orgânica Flexível |
 | --- | --- |
-| Mestre Maria João Rafael Pinto dos Santos | Centro de Respostas Integradas de Braga. |
-| Licenciada Sílvia Sofia Alves Rodrigues | Centro de Respostas Integradas de Bragança. |
-| Licenciado Augusto Alberto Gonçalves de Queirós Martins | Centro de Respostas Integradas de Viana do Castelo. |
-| Licenciada Benedita Seixas Mocho | Centro de Respostas Integradas de Vila Real. |
-| Licenciada Joana Mafalda Moutinho Queiroga Barroso Coutinho | Centro de Respostas Integradas de Porto Central. |
-| Licenciado António Júlio de Jesus Roque | Centro de Respostas Integradas de Porto Ocidental. |
-| Mestre António Jorge da Silva Barbosa | Centro de Respostas Integradas de Porto Oriental. |
-| Licenciada Diana Andreia Trindade Silva Faria | Unidade de Alcoologia do Porto. |
-| Licenciado Carlos Jorge Vasques Carvalho de Sousa | Unidade de Desabituação do Porto. |
-| Licenciado Vítor Fernando Abreu de Sousa | Comunidade Terapêutica Ponte Pedra. |
-| Mestre Emídio Abrantes Rodrigues | Centro de Respostas Integradas de Aveiro. |
-| Licenciada Teresa Maria Pereira Beirão | Centro de Respostas Integradas de Castelo Branco. |
-| Licenciada Paula Marisa Cerveira Alves Carriço | Centro de Respostas Integradas de Coimbra. |
-| Mestre Rui Jorge Gomes Correia | Centro de Respostas Integradas da Guarda. |
-| Licenciada Cristina Maria Vieira Neves Barroso | Centro de Respostas Integradas de Leiria. |
-| Mestre Patrícia Alexandra de Almeida Monteiro | Centro de Respostas Integradas de Viseu. |
-| Licenciado Fernando Joaquim Ferreira Mendes | Comunidade Terapêutica Arco Íris. |
-| Licenciada Alexandra Isabel Pinho de Almeida | Unidade de Alcoologia de Coimbra. |
-| Mestre Elisabete Carina Lopes Albuquerque | Unidade de Desabituação de Coimbra. |
-| Licenciado João Carlos de Andrade Ribeiro | Centro de Respostas Integradas de Lisboa Ocidental. |
-| Licenciado Pedro Marques Catita | Centro de Respostas Integradas de Lisboa Oriental. |
-| Mestre Carla Luísa Polido Abrantes | Centro de Respostas Integradas Oeste. |
-| Licenciada Susana Cristina Teixeira Mafra | Centro de Respostas Integradas do Ribatejo. |
-| Licenciada Armanda Maria da Silva de Gois de Carvalho | Centro de Respostas Integradas da Península de Setúbal. |
-| Licenciado Luís Miguel Simões de Brito Freire e Vasconcelos | Unidade de Desabituação das Taipas. |
-| Licenciada Ana Maria Antunes Vieira da Silva | Unidade de Alcoologia de Lisboa. |
-| Licenciada Maria Cristina Pires Gomes Narciso Pereira de Oliveira Mesquita | Comunidade Terapêutica do Restelo. |
-| Mestre Paulo de Jesus Silvério de Oliveira | Centro de Respostas Integradas Alentejo Central. |
-| Mestre Virgínia Maria Vinagre dos Santos | Centro de Respostas Integradas Baixo Alentejo. |
-| Licenciado Acácio Manuel Neves Bastos Costa Santos | Centro de Respostas Integradas Litoral Alentejano. |
-| Mestre Sandra Isabel da Cruz Caixeirinho | Centro de Respostas Integradas do Algarve. |
-| Licenciada Constança Maria Cabrita Marques Fernandes | Unidade de Desabituação do Algarve. |
-| Licenciada Lina Dulce Caetano Alexandre | Centro de Respostas Integradas do Norte Alentejano. |
+| [nome] | Centro de Respostas Integradas de Braga. |
+| [nome] | Centro de Respostas Integradas de Bragança. |
+| [nome] | Centro de Respostas Integradas de Viana do Castelo. |
+| [nome] | Centro de Respostas Integradas de Vila Real. |
+| [nome] | Centro de Respostas Integradas de Porto Central. |
+| [nome] | Centro de Respostas Integradas de Porto Ocidental. |
+| [nome] | Centro de Respostas Integradas de Porto Oriental. |
+| [nome] | Unidade de Alcoologia do Porto. |
+| [nome] | Unidade de Desabituação do Porto. |
+| [nome] | Comunidade Terapêutica Ponte Pedra. |
+| [nome] | Centro de Respostas Integradas de Aveiro. |
+| [nome] | Centro de Respostas Integradas de Castelo Branco. |
+| [nome] | Centro de Respostas Integradas de Coimbra. |
+| [nome] | Centro de Respostas Integradas da Guarda. |
+| [nome] | Centro de Respostas Integradas de Leiria. |
+| [nome] | Centro de Respostas Integradas de Viseu. |
+| [nome] | Comunidade Terapêutica [nome]. |
+| [nome] | Unidade de Alcoologia de Coimbra. |
+| [nome] | Unidade de Desabituação de Coimbra. |
+| [nome] | Centro de Respostas Integradas de Lisboa Ocidental. |
+| [nome] | Centro de Respostas Integradas de Lisboa Oriental. |
+| [nome] | Centro de Respostas Integradas Oeste. |
+| [nome] | Centro de Respostas Integradas do Ribatejo. |
+| [nome] | Centro de Respostas Integradas da Península de Setúbal. |
+| [nome] | Unidade de Desabituação das Taipas. |
+| [nome] | Unidade de Alcoologia de Lisboa. |
+| [nome] | Comunidade Terapêutica do Restelo. |
+| [nome] | Centro de Respostas Integradas Alentejo Central. |
+| [nome] | Centro de Respostas Integradas Baixo Alentejo. |
+| [nome] | Centro de Respostas Integradas Litoral Alentejano. |
+| [nome] | Centro de Respostas Integradas do Algarve. |
+| [nome] | Unidade de Desabituação do Algarve. |
+| [nome] | Centro de Respostas Integradas do Norte Alentejano. |
 
 5 - Os currículos e a qualificação dos trabalhadores refletem um perfil adequado para o desempenho das funções em questão.
 
@@ -142,29 +144,29 @@ O Conselho Diretivo, nos termos dos artigos 2.º, n.os4 e 6 e artigo 5.º n.º 4
 
 7 - Ficam autorizados a optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem os seguintes nomeados:
 
-Licenciada Alexandra Isabel Pinho de Almeida;
+Licenciada [nome];
 
-Licenciada Ana Maria Antunes Vieira da Silva;
+Licenciada [nome];
 
-Licenciado António Júlio de Jesus Roque;
+Licenciado [nome];
 
-Licenciado Carlos Jorge Vasques Carvalho de Sousa;
+Licenciado [nome];
 
-Licenciada Constança Maria Cabrita Marques Fernandes;
+Licenciada [nome];
 
-Licenciada Diana Andreia Trindade da Silva Faria;
+Licenciada [nome];
 
-Mestre Elisabete Carina Lopes Albuquerque;
+Mestre [nome];
 
-Licenciado João Carlos de Andrade Ribeiro;
+Licenciado [nome];
 
-Licenciado Luís Miguel Simões de Brito Freire e Vasconcelos;
+Licenciado [nome];
 
-Licenciada Paula Marisa Cerveira Alves Carriço;
+Licenciada [nome];
 
-Licenciado Pedro Marques Catita;
+Licenciado [nome];
 
-Mestre Virgínia Maria Vinagre dos Santos.
+Mestre [nome].
 
 8 - A presente deliberação produz efeitos a 01/04/2024.
 

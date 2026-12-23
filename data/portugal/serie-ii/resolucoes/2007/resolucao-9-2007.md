@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 1 do artigo 14.º dos Estatutos do Instituto Portuário e dos Transportes Marítimos (IPTM), anexos ao [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), de 22 de Novembro, o conselho directivo deliberou o seguinte:
 
-1 - Delegar na sua presidente, engenheira Natércia Marília Magalhães Rêgo Cabral, a competência para a prática dos seguintes actos:
+1 - Delegar na sua presidente, engenheira [nome], a competência para a prática dos seguintes actos:
 
 a) Exercer os poderes de licenciamento, de autorização e de certificação, e emitir os respectivos títulos;
 
@@ -122,7 +124,7 @@ e) Autorizar despesas com locação e aquisição de bens e serviços até ao li
 
 f) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, até ao limite de Euro 997 596, nos termos da alínea b) do n.º 3 do artigo 17.º do mesmo diploma legal.
 
-2 - Delegar nos vogais do conselho directivo, Dr. António José Pires Brito da Cruz, Dr.ª Andreia Daniela Fernandes Ventura de Brito Bogas, engenheiro Rui Manuel Moreso Guerra e Dr.ª Maria Isabel Ferreira Pinto Guerra, a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
+2 - Delegar nos vogais do conselho directivo, Dr. [nome], Dr.ª [nome], engenheiro [nome].ª [nome], a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
 
 a) Aprovar os planos de férias do pessoal;
 

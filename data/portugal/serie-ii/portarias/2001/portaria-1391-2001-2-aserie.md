@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 1391/2001 (2.ª série)
 
-Portaria n.º 1391/2001 (2.ª série). - O Clube Desportivo da Costa de Lavos, Figueira da Foz, solicitou a cedência, a título definitivo da Casa do Guarda Florestal da Costa de Lavos, moradia D-167, e do terreno envolvente, com a área de 2900 m2, sita na Mata Nacional da Leirosa, freguesia de Lavos, concelho da Figueira da Foz, para construir um polidesportivo, para a prática de futebol de 5, bem como outras modalidades. A moradia encontra-se inscrita na matriz predial urbana da freguesia de Lavos sob o artigo 1462 e registada na 2.ª Conservatória do Registo Predial da Figueira da Foz, com a descrição n.º 06648/131299 e inscrição a favor do Estado Português G-1. O terreno, com a área de 2900 m2, encontra-se inscrito na matriz predial da freguesia de Lavos sob o artigo 1 e descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º 57 008, a fl. 69 do livro B-147.
+Portaria n.º 1391/2001 (2.ª série). - O Clube Desportivo da Costa de Lavos, Figueira da Foz, solicitou a cedência, a título definitivo da Casa do Guarda Florestal da Costa de Lavos, moradia D-167, e do terreno envolvente, com a área de 2900 m2, sita na Mata Nacional da Leirosa, freguesia de Lavos, concelho da Figueira da Foz, para construir um polidesportivo, para a prática de futebol de 5, bem como outras modalidades. A moradia encontra-se inscrita na matriz predial urbana da freguesia de Lavos sob o artigo [número] e registada na 2.ª Conservatória do Registo Predial da Figueira da Foz, com a descrição n.º 06648/131299 e inscrição a favor do Estado Português G-1. O terreno, com a área de 2900 m2, encontra-se inscrito na matriz predial da freguesia de Lavos sob o artigo [número] e descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º [número] 008, a fl. 69 do livro B-147.
 
 Assim:
 

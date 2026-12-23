@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 A Universidade Nova de Lisboa, através da Faculdade de Ciências e Tecnologia, ao abrigo dos artigos 2.º e 10.º dos seus Estatutos, e dos artigos 3.º e 9.º dos Estatutos da Faculdade de Ciências e Tecnologia, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, com a redacção alterada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho, confere o grau de "Licenciado em Bioquímica" através do curso intitulado "Licenciatura em Bioquímica", com o regulamento, estrutura curricular e plano de estudos que constam do Anexo II do [Despacho n.º 58/2010](https://diariodarepublica.pt/dr/detalhe/despacho/58-2010-1619550), publicado no Diário da República n.º 17, 2.ª série, suplemento de 26 de Janeiro de 2010.
 
-A Faculdade de Ciências e Tecnologia, através do seu Departamento de Química, iniciou no final do ano lectivo 2006/07 o processo de acreditação da Licenciatura em Química Aplicada com o certificado "Eurobachelor[(ver documento original)](https://files.diariodarepublica.pt/2s/2010/04/064000000/1703217035.pdf)" (http://www.chemistry-eurolabels.eu). Este processo envolveu a visita de uma comissão de avaliadores que culminou na atribuição do certificado ao perfil de Química Orgânica da Licenciatura em 2007. O Eurobachelor surgiu como consequência do projecto EU "Tuning Educational Structures in Europe" desenvolvido pela European Chemistry Thematic Network (ECTN) a qual desenvolveu as linhas gerais para uma qualificação de um 1.º ciclo em Química.
+A Faculdade de Ciências e Tecnologia, através do seu Departamento de Química, iniciou no final do ano lectivo 2006/07 o processo de acreditação da Licenciatura em Química Aplicada com o certificado "Eurobachelor[(ver documento original)](https://files.diariodarepublica.pt/2s/2010/04/064000000/1703217035.pdf)" (http://www.chemistry-eurolabels.eu). Este processo envolveu a visita de uma comissão de avaliadores que culminou na atribuição do certificado ao perfil de Química Orgânica da Licenciatura em 2007. O Eurobachelor surgiu como consequência do projecto EU "[nome] in Europe" desenvolvido pela European Chemistry Thematic Network (ECTN) a qual desenvolveu as linhas gerais para uma qualificação de um 1.º ciclo em Química.
 
 Tendo em atenção a importância de tal qualificação internacional para os estudantes, a Faculdade de Ciências e Tecnologia decidiu adequar também a Licenciatura de Bioquímica à certificação Eurobachelor e implementar recomendações feitas pela comissão de avaliadores. Tal reestruturação implicou a criação de uma unidade curricular de Projecto de Bioquímica com 15 ECTS, a inclusão de uma unidade curricular de Inglês obrigatória, a possibilidade de os alunos realizarem créditos em unidades optativas e a homogeneização do número de ECTS das unidades. Estes objectivos exigiram uma redução do número de disciplinas das áreas científicas de Matemática e de Física e uma reorganização das várias áreas curriculares.
 

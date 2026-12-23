@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 De acordo com o [Despacho (extrato) n.º 6715-A/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6715-a-2024-868583486), publicado no Diário da República, de 11 de junho, no suplemento da 2.ª série, n.º 114, de 14 de junho, foram nomeados 141 (cento e quarenta um) candidatos na categoria de inspetor principal da carreira especial (não revista) de inspetor superior do Trabalho na sequência de concurso interno de promoção.
 
-Considerando que o referido despacho foi publicado com inexatidão relativamente ao posicionamento remuneratório dos inspetores principais Manuel António Lopes da Fonseca Pedroso e Maria Teresa de Oliveira Gaspar Rodrigues, retifica-se o mesmo nos seguintes termos:
+Considerando que o referido despacho foi publicado com inexatidão relativamente ao posicionamento remuneratório dos inspetores principais [nome], retifica-se o mesmo nos seguintes termos:
 
-Manuel António Lopes da Fonseca Pedroso: onde se lê "Escalão 1, Índice 560" deve ler-se "Escalão 2, Índice 620".
+[nome]: onde se lê "Escalão 1, Índice 560" deve ler-se "Escalão 2, Índice 620".
 
-Maria Teresa de Oliveira Gaspar Rodrigues: onde se lê "Escalão 1, Índice 560" deve ler-se "Escalão 2, Índice 620".
+[nome]: onde se lê "Escalão 1, Índice 560" deve ler-se "Escalão 2, Índice 620".
 
 22 de agosto de 2024. - A Inspetora-Geral da ACT, Maria Fernanda Ferreira Campos.
 

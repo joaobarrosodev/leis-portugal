@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,119 +93,119 @@ Portaria n.º 1688/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do
 
 Infantaria:
 
-ALF INF (11579294) Vítor Manuel Lourenço Borges.
+ALF INF ([número]) [nome].
 
-ALF INF (20569992) Pedro António Marques da Costa.
+ALF INF ([número]) [nome].
 
-ALF INF (33395292) Rui Pedro Almeida Costa.
+ALF INF ([número]) [nome].
 
-ALF INF (34743193) Pedro Miguel Pisco Magrinho.
+ALF INF ([número]) [nome].
 
-ALF INF (34620193) Samuel Baptista de Jesus.
+ALF INF ([número]) [nome].
 
-ALF INF (36513191) José Aníbal dos Santos Ventura.
+ALF INF ([número]) [nome].
 
-ALF INF (17092194) Rui Manuel Dias Carvalho.
+ALF INF ([número]) [nome].
 
 Artilharia:
 
-ALF ART (01685694) Simão Pedro da Costa de Sousa.
+ALF ART ([número]) [nome].
 
-ALF ART (32767693) Carlos Miguel Siborro Leitão.
+ALF ART ([número]) [nome].
 
-ALF ART (28926993) Pedro Ricardo Lopes Cardoso.
+ALF ART ([número]) [nome].
 
-ALF ART (04641194) Francisco Vítor Gomes Salvador.
+ALF ART ([número]) [nome].
 
-ALF ART (28837693) Paulo Alexandre Siborro Alves.
+ALF ART ([número]) [nome].
 
 Cavalaria:
 
-ALF CAV (37362693) José António Carvalho de Sousa Rosa.
+ALF CAV ([número]) [nome].
 
-ALF CAV (09978092) Roberto Carlos Pinto da Costa.
+ALF CAV ([número]) [nome].
 
-ALF CAV (17170192) Vasco Cavaleiro da Cunha Brazão.
+ALF CAV ([número]) [nome].
 
-ALF CAV (26888593) Paulo Agostinho Rodrigues Pires.
+ALF CAV ([número]) [nome].
 
 Serviço de saúde, farmácia:
 
-ALF SSFAR (17685493) Carla Beatriz Rodrigues Vieiros.
+ALF SSFAR ([número]) [nome].
 
 Serviço de saúde veterinária:
 
-TEN GRAD SSVET (09285993) Vítor Agostinho Martins Oliveira.
+TEN GRAD SSVET ([número]) [nome].
 
 Técnicos de enfermagem e diagnóstico e terapêutica:
 
-ALF TEDT (00741883) Fernando Manuel Gaspar Lousa.
+ALF TEDT ([número]) [nome].
 
-ALF TEDT (08907484) José Augusto Mateus Amorim Nobre.
+ALF TEDT ([número]) [nome].
 
-ALF TEDT (14351186) Luís Fernando de Almeida Brito.
+ALF TEDT ([número]) [nome].
 
-ALF TEDT (12704284) Valentim dos Santos.
+ALF TEDT ([número]) [nome].
 
 Técnicos de pessoal e secretariado:
 
-ALF TPESSECR (01828585) Carlos Manuel Marques Silveirinha.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (13319184) Amorim dos Santos Piteira.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (05532279) António da Fonseca Ferreira.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (19158283) Claudino Eurico Henriques Ferrão.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (18814984) José Francisco Colaço Lopes Martinho.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (01959381) Gennaro Arturo Eugénio Pugliese.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (08499386) Manuel António de Vilhena Pereira.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (00164978) António Manuel Correia Rodrigues.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (09425386) António Fernando Garelha Domingues.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (18405885) Mário Rosa Mendes da Silva.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (11510186) António Martins Baptista.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (09714280) Augusto Tomé Penela.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (19810583) Carlos Alberto Bernardino Peixeiro Afonso.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (18222382) António José Ribeiro Martins.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (10908784) António Jorge Branquinho Pereira.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (14658481) Eugénio Dias de Matos.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (09424984) António Rui Ribeiro Gil.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (05188286) Júlio Francisco Vital Neves.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (03803284) Jorge Manuel Martins Costa Carvalho.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (18291383) Carlos Manuel Magro Anunciação.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (01604481) Joaquim Ricardo Marques Aleixo.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (17012782) Alberto José Moreira Belo.
+[nome] ([número]) [nome].
 
-ALF TPESSECR (16009082) João José Magro Ventura.
+[nome] ([número]) [nome].
 
 Administração Militar:
 
-ALF ADMIL (19061494) Hélder José Carimbo dos Reis.
+ALF ADMIL ([número]) [nome].
 
-ALF ADMIL (38877993) António Manuel Paulo Cipriano.
+ALF ADMIL ([número]) [nome].
 
 Chefes de banda de música:
 
-ALF CBMUS (02391985) António Manuel Dias Rodrigues.
+ALF CBMUS ([número]) [nome].
 
-ALF CBMUS (00665083) João Maurílio de Caires Basílio.
+ALF CBMUS ([número]) [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2000, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,13 +79,13 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3663163:por
-  label: "Exonerado o Prof. Doutor Manuel Sebastião pela RES.14/2008.24.04.2008.PCM, DR.IIS [81] de 24.04.2008\0\0"
+  label: "Exonerado o Prof. [nome] pela RES.14/2008.24.04.2008.PCM, DR.IIS [81] de 24.04.2008\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/14-2008-3663163
   date: '2008-04-24'
 - type: amended_by
   target: pt:dre:1513901:por
-  label: "Renovado o mandato do Prof. Doutor Pedro Miguel de Seabra Duarte Neves no cargo de vice-governador do Banco de Portugal,\
-    \ pela RES.16/2011.13.09.2011.PCM, DR.IIS [176] de 13.09.2011\0\0"
+  label: "Renovado o mandato do Prof. [nome] no cargo de vice-governador do Banco de Portugal, pela RES.16/2011.13.09.2011.PCM,\
+    \ DR.IIS [176] de 13.09.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/16-2011-1513901
   date: '2011-09-13'
 - type: cites
@@ -128,9 +130,9 @@ Assim:
 
 Ao abrigo do artigo 27.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, com as alterações introduzidas pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, e [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado Vítor Manuel Ribeiro Constâncio no cargo de governador do Banco de Portugal e os mandatos do Prof. Doutor Manuel Ramos de Sousa Sebastião e do licenciado Vítor Manuel da Silva Rodrigues Pessoa nos cargos de administradores do Banco de Portugal.
+1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado [nome] no cargo de governador do Banco de Portugal e os mandatos do Prof. [nome] e do licenciado [nome] nos cargos de administradores do Banco de Portugal.
 
-2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Prof. Doutor Pedro Miguel de Seabra Duarte Neves no cargo de vice-governador do Banco de Portugal.
+2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Prof. [nome] no cargo de vice-governador do Banco de Portugal.
 
 3 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação, com excepção do disposto no número anterior, que produz efeitos apenas à data da tomada de posse do nomeado.
 

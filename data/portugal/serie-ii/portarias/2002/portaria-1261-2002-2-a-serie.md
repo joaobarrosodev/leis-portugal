@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais TMMA:
 
 ALF GRAD TEN:
 
-TEN TMMA 111884 G, Sónia Cristina dos Santos Figueira - BA 6.
+TEN TMMA [número] G, [nome] - BA 6.
 
 ALF:
 
-ASPOFG TMMA 040479 K, António Carlos Marques Vicente - CFMTFA.
+ASPOFG TMMA [número] K, [nome] - CFMTFA.
 
-ASPOFG TMMA 125264 L, Rui Miguel Sanches de Almeida - BA 4.
+ASPOFG TMMA [número] L, [nome] - BA 4.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 
@@ -110,6 +112,6 @@ São colocados na respectiva lista de antiguidade pela ordem indicada.
 
 Preenchem vagas em aberto no respectivo quadro.
 
-O primeiro militar mantém o escalão remuneratório em que se encontra, sendo os restantes integrados no escalão 1 da estrutura remuneratória do novo posto, cabendo ao ALF Vicente um diferencial de 10 pontos, nos termos dos n.os 1 e 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+O primeiro militar mantém o escalão remuneratório em que se encontra, sendo os restantes integrados no escalão 1 da estrutura remuneratória do novo posto, cabendo ao [nome] um diferencial de 10 pontos, nos termos dos n.os 1 e 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 30 de Julho de 2002. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

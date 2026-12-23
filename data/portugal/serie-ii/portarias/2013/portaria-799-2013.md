@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Quadro de Oficiais PA
 
 Coronel:
 
-TCORPA ADCN-e033968 H António Florêncio Carvalho Nobre DGPRM
+[nome]-e033968 H [nome]
 
-TCORPA Q-e 032150 J António Francisco Cabaceira RITACA
+TCORPA Q-e [número] J [nome]
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
-3 - O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do art. 191.º do EMFAR e o segundo preenche a vaga em aberto criada pela passagem à situação de adido em comissão normal do COR PA 032139-H Fernando Marques do Nascimento Rijo, verificada em 10 de dezembro de 2012.
+3 - O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do art. 191.º do EMFAR e o segundo preenche a vaga em aberto criada pela passagem à situação de adido em comissão normal do COR PA [número] [nome], verificada em 10 de dezembro de 2012.
 
 4 - Contam a antiguidade desde 10 de setembro de 2013.
 
@@ -124,6 +126,6 @@ TCORPA Q-e 032150 J António Francisco Cabaceira RITACA
 
 6 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do art. 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-12 de novembro de 2013. - O Chefe do Estado-Maior da Força Aérea, EEF Carlos José Tia, TGEN/PILAV.
+12 de novembro de 2013. - O Chefe do Estado-Maior da Força Aérea, EEF [nome], TGEN/PILAV.
 
 207403476

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1397/2000 - AP. - Por deliberação do conselho de administração de 12 de Julho de 2000, foi autorizado o regime de horário acrescido por um período de três meses, a partir de 10 de Julho de 2000, aos seguintes enfermeiros:
 
-Maria da Assunção Lopes Varanda Freitas.
+[nome].
 
-Ana Sofia Dias Velez.
+[nome].
 
-Carlos Manuel Ferreira Morais.
+[nome].
 
-Sandra Luísa dos Santos Lopes.
+[nome].
 
-Sandra Simões Lopes.
+[nome].
 
 17 de Julho de 2000. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

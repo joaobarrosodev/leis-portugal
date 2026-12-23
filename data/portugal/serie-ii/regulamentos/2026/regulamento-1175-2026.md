@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,7 +319,7 @@ O presente Regulamento entra em vigor a na data de publicação no Diário da Re
 | Canídeos | Licença Canídeo - A (Cão de Companhia) | 5,00 |
 | Licença Canídeo - B (Cão p/fins Económicos) | 7,50 |  |
 | Licença Canídeo - C (Fins Sociais, Militares e Policiais) | 0,00 |  |
-| Licença Canídeo - D (Cão de Investigação Científica) | 0,00 |  |
+| Licença Canídeo - D ([nome]) | 0,00 |  |
 | Licença Canídeo - E (Cão de Caça) | 10,00 |  |
 | Licença Canídeo - F (Cão Guia) | 0,00 |  |
 | Licença Canídeo - G (Cão Potencialmente Perigoso) | 12,50 |  |

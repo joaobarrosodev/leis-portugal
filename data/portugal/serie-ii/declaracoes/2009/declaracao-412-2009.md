@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2581573:por
 title: Declaração n.º 412/2009
 short_title: null
-summary: Pune com a pena disciplinar de separação de serviço o soldado n.º 1916235, Vítor Manuel Pereira Carvalho
+summary: Pune com a pena disciplinar de separação de serviço o soldado n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Declaração n.º 412/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 20 de Outubro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do Dever de Zelo, previsto no n.º 1 e n.º 2, alíneas b) e i), do artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2, alíneas a), h), e j), do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e n.º 2, alíneas m) e l), do artigo 14.º, e do Dever de Disponibilidade, previsto no n.º 1, e n.º 2, alínea c), do artigo 15.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º 1916235, Vítor Manuel Pereira Carvalho, do Comando Territorial de Coimbra da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 20 de Outubro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do Dever de Zelo, previsto no n.º 1 e n.º 2, alíneas b) e i), do artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2, alíneas a), h), e j), do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e n.º 2, alíneas m) e l), do artigo 14.º, e do Dever de Disponibilidade, previsto no n.º 1, e n.º 2, alínea c), do artigo 15.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º [número], [nome], do Comando Territorial de Coimbra da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
-Comando-Geral da Guarda em Lisboa, 26 de Outubro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Ten. Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, 26 de Outubro de 2009. - O Director de Justiça e Disciplina, [nome], Ten. Cor. Inf.ª
 
 202632998

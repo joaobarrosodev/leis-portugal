@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 6321/2025, no Diário da 
 
 Onde se lê:
 
-«Autorizada a contratação, precedendo concurso documental, da Doutora Ana Salomé Rocha do Nascimento Veiga mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 1, índice 220, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 01 de junho de 2025.»
+«Autorizada a contratação, precedendo concurso documental, da Doutora [nome] mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 1, índice 220, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 01 de junho de 2025.»
 
 deve ler-se:
 
-«Autorizada a contratação, precedendo concurso documental, da Doutora Ana Salomé Rocha do Nascimento Veiga mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na categoria de professor associado, escalão 2, índice 230, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 1 de junho de 2025.»
+«Autorizada a contratação, precedendo concurso documental, da Doutora [nome] mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na categoria de professor associado, escalão 2, índice 230, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 1 de junho de 2025.»
 
 18 de junho de 2025. - O Diretor, Prof. Doutor João Eurico Cabral da Fonseca.
 

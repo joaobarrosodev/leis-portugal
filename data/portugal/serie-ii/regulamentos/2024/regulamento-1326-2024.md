@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:896830561:por
 title: Regulamento n.º 1326/2024
 short_title: null
-summary: Aprova o Regulamento de Exploração e Utilização da Nova Marina Vilamoura.
+summary: Aprova o Regulamento de Exploração e Utilização da Nova [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ validation:
 
 # Regulamento n.º 1326/2024
 
-Regulamento de Exploração e Utilização da Nova Marina Vilamoura
+Regulamento de Exploração e Utilização da Nova [nome]
 
-A exploração e utilização da Nova Marina Vilamoura, numa área devidamente limitada de parcela de domínio público hídrico, no anteporto de Vilamoura, foi concessionada, pela Docapesca - Portos e Lotas, S. A., por contrato de concessão assinado a 11 de agosto de 2023, à sociedade Pódio Navegante, S. A.
+A exploração e utilização da Nova [nome], numa área devidamente limitada de parcela de domínio público hídrico, no anteporto de Vilamoura, foi concessionada, pela Docapesca - Portos e Lotas, S. A., por contrato de concessão assinado a 11 de agosto de 2023, à sociedade Pódio Navegante, S. A.
 
 O Contrato de Concessão foi celebrado na sequência de procedimento de iniciativa particular, divulgado através do Edital n.º VM-QU/01/2023, de 09 de junho de 2023, publicado no dia 19.06.2023, no DR, 2.ª série, N.º 117, Parte G, pág. 162, através do [Anúncio n.º 126/2023](https://diariodarepublica.pt/dr/detalhe/anuncio/126-2023-214523723), ao abrigo do disposto na alínea a) do n.º 1 do artigo 23.º do Decreto-Lei n.0 226-A/2007, de 31 de maio, autorizado por deliberação de 09.06.2023, do Conselho de Administração.
 
-Nessa qualidade, a Pódio Navegante, S.A tem um conjunto de deveres e poderes que resultam do contrato de concessão, nomeadamente a utilização privativa de uma parcela do domínio público hídrico, sita no Anteporto da Marina de Vilamoura, em Vilamoura, em área de jurisdição da Concedente Docapesca - Portos e Lotas, S. A., destinada à ocupação de uma área molhada para estacionamento de embarcações de recreio e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com uma área total de 116.575 m2.
+Nessa qualidade, a Pódio Navegante, S.A tem um conjunto de deveres e poderes que resultam do contrato de concessão, nomeadamente a utilização privativa de uma parcela do domínio público hídrico, sita no [nome], em Vilamoura, em área de jurisdição da Concedente Docapesca - Portos e Lotas, S. A., destinada à ocupação de uma área molhada para estacionamento de embarcações de recreio e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com uma área total de 116.575 m2.
 
-A Pódio Navegante, S. A., tem a responsabilidade de aprovar, um Regulamento de Utilização e Exploração da Nova Marina Vilamoura, que discipline todo o conjunto de relações que resultam do apoio à navegação e do abrigo portuário de embarcações de recreio, preservando a qualidade dos equipamentos e serviços prestados e estabelecendo normas de acesso, de utilização e de permanência no espaço da Nova Marina.
+A Pódio Navegante, S. A., tem a responsabilidade de aprovar, um Regulamento de Utilização e Exploração da Nova [nome], que discipline todo o conjunto de relações que resultam do apoio à navegação e do abrigo portuário de embarcações de recreio, preservando a qualidade dos equipamentos e serviços prestados e estabelecendo normas de acesso, de utilização e de permanência no espaço da Nova Marina.
 
 O presente Regulamento está sujeito às normas constantes do Contrato de Concessão celebrado com a Docapesca - Portos e Lotas, S. A., na falta de disposição contratual ou legal específica, o disposto na [Lei n.º 58/2005](https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068), de 29 de dezembro, no [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237) de 31 de maio, na Portaria 1450/2007, de 12 de novembro, e demais legislação complementar, no Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, e a legislação relativa às operações portuárias.
 
@@ -130,17 +132,17 @@ Assim:
 
 ###### Artigo 1.º — Objeto
 
-1 - A exploração, gestão e utilização do Anteporto da Marina de Vilamoura (“Concessão”) está atribuída à sociedade Pódio Navegante, S. A., nos termos do Contrato de Concessão para Utilização de Parcela do Domínio Público Marítimo, sita no Anteporto da Marina de Vilamoura (“Nova Marina Vilamoura”), celebrado no dia 11 de agosto de 2023 com a Docapesca - Portos e Lotas, S. A. (“Contrato de Concessão”).
+1 - A exploração, gestão e utilização do [nome] (“Concessão”) está atribuída à sociedade Pódio Navegante, S. A., nos termos do Contrato de Concessão para Utilização de Parcela do Domínio Público Marítimo, sita no [nome] (“Nova [nome]”), celebrado no dia 11 de agosto de 2023 com a Docapesca - Portos e Lotas, S. A. (“Contrato de Concessão”).
 
 2 - A zona da Concessão compreende uma área total de 116.575,00 m2, incluindo uma área molhada para estacionamento de embarcações de recreio, com 115.135,00 m2, e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com 1.440,00 m2 (conforme delimitadas na planta que constitui o Anexo I ao presente Regulamento) (“Zona da Concessão”).
 
-3 - A Zona da Concessão compreende ainda todas as infraestruturas, bens móveis e imóveis, as instalações construídas e que venham a ser construídas, fornecidas e montadas pela Concessionária, ou por outras entidades por esta autorizadas, na área da Nova Marina Vilamoura, desde que fisicamente integrada e funcionalmente indissociáveis da sua exploração.
+3 - A Zona da Concessão compreende ainda todas as infraestruturas, bens móveis e imóveis, as instalações construídas e que venham a ser construídas, fornecidas e montadas pela Concessionária, ou por outras entidades por esta autorizadas, na área da Nova [nome], desde que fisicamente integrada e funcionalmente indissociáveis da sua exploração.
 
-4 - A exploração e utilização da Nova Marina Vilamoura rege-se pelo presente Regulamento.
+4 - A exploração e utilização da Nova [nome] rege-se pelo presente Regulamento.
 
 5 - O presente Regulamento está sujeito às normas constantes do Contrato de Concessão.
 
-6 - As competências atribuídas por este Regulamento à Concessionária não prejudicam o exercício das competências próprias de outras entidades, nomeadamente a Autoridade Marítima Nacional, a autoridade marítima especificamente responsável pela Nova Marina Vilamoura (“Autoridade Marítima”), a autoridade responsável pelo controlo de estrangeiros e fronteiras, as autoridades aduaneiras e tributárias e as demais autoridades competentes em razão da matéria e com jurisdição sobre a Zona da Concessão.
+6 - As competências atribuídas por este Regulamento à Concessionária não prejudicam o exercício das competências próprias de outras entidades, nomeadamente a Autoridade Marítima Nacional, a autoridade marítima especificamente responsável pela Nova [nome] (“Autoridade Marítima”), a autoridade responsável pelo controlo de estrangeiros e fronteiras, as autoridades aduaneiras e tributárias e as demais autoridades competentes em razão da matéria e com jurisdição sobre a Zona da Concessão.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -154,7 +156,7 @@ a) Concessionária: a Sociedade Pódio Navegante, S. A., detentora da Concessão
 
 b) Direção do Porto: atribuída à direção da Concessionária;
 
-c) Porto: o porto de recreio a localizar no atual Anteporto da Marina de Vilamoura - a Nova Marina Vilamoura;
+c) Porto: o porto de recreio a localizar no atual [nome] - a Nova [nome];
 
 d) Posto de Amarração: local de amarração da embarcação, baseado em classes consoante as dimensões máximas das embarcações, em termos de comprimento (fora a fora) e boca, integrando acessórios e extras;
 
@@ -228,7 +230,7 @@ f) Titular do Posto de Amarração: detentor do direito exclusivo de utilizaçã
 
 4 - A Concessionária não garante a satisfação das necessidades especiais mencionadas no número anterior e não responde por quaisquer danos, prejuízos ou perdas provocadas pela falta de conexão da embarcação ao sistema de fornecimento de água ou eletricidade do Porto.
 
-### CAPÍTULO III — ACESSO, PERMANÊNCIA E SAÍDA DO PORTO
+### CAPÍTULO III — ACESSO, PERMANÊNCIA E [nome]
 
 ###### Artigo 10.º — Acesso à área molhada
 
@@ -480,7 +482,7 @@ Ao titular de um direito de uso da embarcação aplicam-se todas as normas refer
 
 1 - As tarifas devidas pelos serviços prestados no âmbito da Concessão e pela utilização das instalações e equipamentos, desde que autorizadas pela autoridade responsável pela supervisão da Concessão, nos termos da lei, serão livremente fixadas pela Concessionária e afixadas, em local bem visível e de fácil acesso ao público e publicadas na sua página web oficial.
 
-2 - O valor das referidas tarifas, o elenco dos serviços prestados, bem como as respetivas regras gerais de aplicação são estipuladas no “Regulamento de Tarifas da Nova Marina Vilamoura” e constam da tabela de preços aprovada.
+2 - O valor das referidas tarifas, o elenco dos serviços prestados, bem como as respetivas regras gerais de aplicação são estipuladas no “Regulamento de Tarifas da Nova [nome]” e constam da tabela de preços aprovada.
 
 3 - A tabela de preços referida no número anterior, sua revisão anual, bem como o elenco dos serviços prestados serão fixados pela Concessionária, que submeterá a sua aprovação à autoridade responsável pela supervisão da Concessão, até ao termo do mês de outubro do ano anterior àquele a que reporta.
 
@@ -600,7 +602,7 @@ g) A cedência não autorizada dos direitos emergentes dos contratos celebrados 
 
 a) Por mensagem de correio eletrónico remetida para o endereço dos serviços do Porto disponibilizado para esse efeito;
 
-b) Por carta registada dirigida para a sede da Concessionária sita em Avenida da Rocha Baixinha, Escritórios Marina de Vilamoura, Vilamoura, 8125-409 Quarteira.
+b) Por carta registada dirigida para a sede da Concessionária sita em Avenida da Rocha Baixinha, Escritórios [nome], Vilamoura, 8125-409 Quarteira.
 
 3 - A Concessionária poderá dirigir comunicações ou notificações aos utentes do Porto através de uma das seguintes vias:
 
@@ -644,7 +646,7 @@ b) É de 30 dias o prazo para a Concessionária ou a Direção do Porto decidir 
 
 2 - O presente Regulamento poderá ser alterado, modificado e ampliado sempre que a Concessionária o entenda conveniente ou necessário, produzindo os seus efeitos após a aprovação das entidades competentes.
 
-8 de novembro de 2024. - Pela Direção Jurídica, o Diretor Jurídico, Luís Miguel Marques.
+8 de novembro de 2024. - Pela Direção Jurídica, o Diretor Jurídico, [nome].
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/896830561/896830624.png) |
 | --- |

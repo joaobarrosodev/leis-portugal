@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,13 +116,13 @@ Quadro de Oficiais PILAV
 
 Major:
 
-CAP PILAV ADCN-e 112060 D, Bruno M L Silva Ribeiro - FAP-USAF
+CAP PILAV ADCN-e [número] D, Bruno M L [nome] - FAP-USAF
 
-CAP PILAV ADCN-e 112059 L, Nuno A B Monteiro da Silva - FAP-FAB
+CAP PILAV ADCN-e [número] L, Nuno A B [nome] - FAP-FAB
 
-CAP PILAV Q-e 111403 E, Pedro Miguel Oliveira da Silva - BA6
+CAP PILAV Q-e [número] E, [nome] - BA6
 
-CAP PILAV Q-e 112076 L, Marco P M Fernandes Carvalho - BA6
+CAP PILAV Q-e [número] L, Marco P M [nome] - BA6
 
 2 - Os dois primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do Estatuto dos Militares das Forças Armadas, os dois seguintes ocupam vagas em aberto no respetivo quadro especial.
 
@@ -132,6 +134,6 @@ CAP PILAV Q-e 112076 L, Marco P M Fernandes Carvalho - BA6
 
 6 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-25 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+25 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207432758

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -310,7 +312,7 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | 1582 | PPS_22 | Fajão-Vidual... | Gralhas. |
 | 1583 | PPS_23 | Fajão-Vidual... | Gralhas. |
 | 1584 | PPS_24 | Portela do Fojo-Machio... | Padrões. |
-| 1585 | PPS_25 | Portela do Fojo-Machio... | Maria Gomes. |
+| 1585 | PPS_25 | Portela do Fojo-Machio... | [nome]. |
 | 1586 | PPS_26 | Portela do Fojo-Machio... | Vale Serrão. |
 | 1587 | PPS_27 | Portela do Fojo-Machio... | Vale Serrão. |
 | 1588 | PPS_28 | Portela do Fojo-Machio... | Vale Serrão. |
@@ -419,8 +421,8 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | 2368 | PPS_131 | Pampilhosa da Serra... | Moninho. |
 | 2369 | PPS_132 | Pampilhosa da Serra... | Moninho. |
 | 2370 | PPS_133 | Pampilhosa da Serra... | Aldeia Fundeira. |
-| 2371 | PPS_134 | Portela do Fojo-Machio... | Maria Gomes. |
-| 2372 | PPS_135 | Portela do Fojo-Machio... | Maria Gomes. |
+| 2371 | PPS_134 | Portela do Fojo-Machio... | [nome]. |
+| 2372 | PPS_135 | Portela do Fojo-Machio... | [nome]. |
 | 2373 | PPS_136 | Pampilhosa da Serra... | Póvoa. |
 | 2374 | PPS_137 | Pampilhosa da Serra... | Póvoa. |
 | 2375 | PPS_138 | Pampilhosa da Serra... | Pampilhosa da Serra. |
@@ -744,7 +746,7 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | 2905 | PPS_460 | Pampilhosa da Serra... | Póvoa. |
 | 2906 | PPS_461 | Pampilhosa da Serra... | Póvoa. |
 | 2907 | PPS_462 | Pampilhosa da Serra... | Ribeira de Praçais. |
-| 2908 | PPS_463 | Pampilhosa da Serra... | Sancha Moura. |
+| 2908 | PPS_463 | Pampilhosa da Serra... | [nome]. |
 | 2909 | PPS_464 | Pampilhosa da Serra... | Signo Samo. |
 | 2910 | PPS_465 | Pampilhosa da Serra... | Signo Samo. |
 | 2911 | PPS_466 | Pampilhosa da Serra... | Signo Samo. |
@@ -858,23 +860,23 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | 3023 | PPS_578 | Pampilhosa da Serra... | Vale Serrão. |
 | 3024 | PPS_579 | Pampilhosa da Serra... | Vale Serrão. |
 | 3025 | PPS_580 | Pampilhosa da Serra... | Vale Serrão. |
-| 3026 | PPS_581 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3027 | PPS_582 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3028 | PPS_583 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3029 | PPS_584 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3030 | PPS_585 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3031 | PPS_586 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3032 | PPS_587 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3033 | PPS_588 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3034 | PPS_589 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3035 | PPS_590 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3036 | PPS_591 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3037 | PPS_592 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3038 | PPS_593 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3039 | PPS_594 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3040 | PPS_595 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3041 | PPS_596 | Portela do Fojo-Machio... | Maria Gomes. |
-| 3042 | PPS_597 | Portela do Fojo-Machio... | Maria Gomes. |
+| 3026 | PPS_581 | Portela do Fojo-Machio... | [nome]. |
+| 3027 | PPS_582 | Portela do Fojo-Machio... | [nome]. |
+| 3028 | PPS_583 | Portela do Fojo-Machio... | [nome]. |
+| 3029 | PPS_584 | Portela do Fojo-Machio... | [nome]. |
+| 3030 | PPS_585 | Portela do Fojo-Machio... | [nome]. |
+| 3031 | PPS_586 | Portela do Fojo-Machio... | [nome]. |
+| 3032 | PPS_587 | Portela do Fojo-Machio... | [nome]. |
+| 3033 | PPS_588 | Portela do Fojo-Machio... | [nome]. |
+| 3034 | PPS_589 | Portela do Fojo-Machio... | [nome]. |
+| 3035 | PPS_590 | Portela do Fojo-Machio... | [nome]. |
+| 3036 | PPS_591 | Portela do Fojo-Machio... | [nome]. |
+| 3037 | PPS_592 | Portela do Fojo-Machio... | [nome]. |
+| 3038 | PPS_593 | Portela do Fojo-Machio... | [nome]. |
+| 3039 | PPS_594 | Portela do Fojo-Machio... | [nome]. |
+| 3040 | PPS_595 | Portela do Fojo-Machio... | [nome]. |
+| 3041 | PPS_596 | Portela do Fojo-Machio... | [nome]. |
+| 3042 | PPS_597 | Portela do Fojo-Machio... | [nome]. |
 | 3043 | PPS_598 | Portela do Fojo-Machio... | Padrões. |
 | 3044 | PPS_599 | Portela do Fojo-Machio... | Padrões. |
 | 3045 | PPS_600 | Portela do Fojo-Machio... | Padrões. |
@@ -920,8 +922,8 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Canalização... | Acessórios canalização | 6175.241Valv.Banheira c/Sifão 11/2x40... | 2,00 | un |
 | Canalização... | Acessórios canalização | Caixa c/ Grelha em PP p/ Esgoto Cinza 550x550 | 1,00 | un |
 | Canalização... | Acessórios canalização | Calção Sanita PP 90... | 20,00 | un |
-| Canalização... | Acessórios canalização | Canal Aco Drain Grelha FF... | 1,00 | un |
-| Canalização... | Acessórios canalização | Canal Aco Drain Grelha Galvanizada... | 1,00 | un |
+| Canalização... | Acessórios canalização | Canal [nome]... | 1,00 | un |
+| Canalização... | Acessórios canalização | Canal [nome]... | 1,00 | un |
 | Canalização... | Acessórios canalização | Canalete em PP cinza 130x500x140... | 23,00 | un |
 | Canalização... | Acessórios canalização | Canalete em PP cinza 130x500x75... | 4,00 | un |
 | Canalização... | Acessórios canalização | Canalete em PP cinza 200x500x160... | 12,00 | un |
@@ -974,9 +976,9 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Canalização... | Acessórios canalização | Ponto de Tubo PVC série B c/oring (TD) 75x1.50 | 5,00 | m |
 | Canalização... | Acessórios canalização | Ponto de Tubo PVC série B c/oring (TD) 90x1.50 | 13,00 | m |
 | Canalização... | Acessórios canalização | Program. Eléctrico Rega E-CLASS 9... | 1,00 | un |
-| Canalização... | Acessórios canalização | Ralo Chão Plástico 15x15... | 6,00 | un |
-| Canalização... | Acessórios canalização | Ralo Chão Plástico 20x20... | 2,00 | un |
-| Canalização... | Acessórios canalização | Ralo Chão Plástico 25x25... | 1,00 | un |
+| Canalização... | Acessórios canalização | Ralo [nome] 15x15... | 6,00 | un |
+| Canalização... | Acessórios canalização | Ralo [nome] 20x20... | 2,00 | un |
+| Canalização... | Acessórios canalização | Ralo [nome] 25x25... | 1,00 | un |
 | Canalização... | Acessórios canalização | Ralo sifonado em PP cinza 150x150 saída 50 | 6,00 | un |
 | Canalização... | Acessórios canalização | Ralo sifonado em PP cinza 250x250 saída 90 | 12,00 | un |
 | Canalização... | Acessórios canalização | Ralo sifonado em PP cinza 300x300 saída 110 | 3,00 | un |
@@ -1056,8 +1058,8 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Instalação Sanitária... | Torneira... | 32480 SE - 625 Conj. Torneira 3 Furos STYLE 35 Banh. | 1,00 | un |
 | Instalação Sanitária... | Torneira... | 32925001 Monocom. Lavatorio 1/2 c/ VDA EUROSMAR. | 1,00 | un |
 | Instalação Sanitária... | Torneira... | 33244L EURODISC Monocomando Bidé Br... | 1,00 | un |
-| Instalação Sanitária... | Torneira... | 32306000 Monocomando Banheira CHIARA Cromado. | 3,00 | un |
-| Instalação Sanitária... | Torneira... | 32306IG Monocomando Banheira CHIARA Cr | 1,00 | un |
+| Instalação Sanitária... | Torneira... | [número] [nome]. | 3,00 | un |
+| Instalação Sanitária... | Torneira... | 32306IG [nome] | 1,00 | un |
 | Instalação Sanitária... | Torneira... | 33628000 Monocom. Banheira C/ Chuv. ESSENCE Crom. | 3,00 | un |
 | Instalação Sanitária... | Torneira... | 96004 Monocomando Base Chuveiro Modelo Inagua. | 1,00 | un |
 | Instalação Sanitária... | Torneira... | 96033 Monoc. Banheira Modelo New Nevis... | 3,00 | un |
@@ -1101,7 +1103,7 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.CAFE SAT 60x60 1a... | 20,22 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.COOL POL 30x60 1a... | 4,28 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.CRAFT NAT 30x30 1a... | 3,33 | m2 |
-| Pavimentos e Revestimentos | Revestimento cerâmico | CROM.JADE POL 30x30 3a... | 1,86 | m2 |
+| Pavimentos e Revestimentos | Revestimento cerâmico | CROM.[nome] 30x30 3a... | 1,86 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.LIMAO PLO 30x30 3a... | 1,17 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.MUSGO NAT 30x30 1a... | 7,83 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | CROM.SUPERBRANCO SAT 30x30 3a... | 1,44 | m2 |
@@ -1124,9 +1126,9 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Pavimentos e Revestimentos | Revestimento cerâmico | FLORA AZUL RECT 30x30 1a... | 5,31 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | Gala G292 2a - 197x197... | 5,64 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | GLOBE TABAC RECT 30x60 1a... | 3,60 | m2 |
-| Pavimentos e Revestimentos | Revestimento cerâmico | Isis Cotto CA36123 1a - 297x597... | 29,11 | m2 |
-| Pavimentos e Revestimentos | Revestimento cerâmico | Isis Cotto CA36123NR 1a - 297x597... | 22,47 | m2 |
-| Pavimentos e Revestimentos | Revestimento cerâmico | Isis Creme CA36121NR 1a - 297x597... | 41,11 | m2 |
+| Pavimentos e Revestimentos | Revestimento cerâmico | [nome] CA36123 1a - 297x597... | 29,11 | m2 |
+| Pavimentos e Revestimentos | Revestimento cerâmico | [nome] CA36123NR 1a - 297x597... | 22,47 | m2 |
+| Pavimentos e Revestimentos | Revestimento cerâmico | [nome] CA36121NR 1a - 297x597... | 41,11 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | LACRE RECT 30x90 1a... | 23,62 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | LOFT CASTANHO RECT 30x30 1a... | 2,97 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | LOOK CACAU NAT 20x60 Com... | 9,72 | m2 |
@@ -1135,7 +1137,7 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Pavimentos e Revestimentos | Revestimento cerâmico | Nogueira 1195 1a - 147x147... | 8,35 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | OASIS PRETO NAT 30x60 1a... | 44,78 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | PARK CANELA RECT 14.5x60 1a... | 4,01 | m2 |
-| Pavimentos e Revestimentos | Revestimento cerâmico | PARK ZIMBRO MATE REC 14x60 1a... | 1,27 | m2 |
+| Pavimentos e Revestimentos | Revestimento cerâmico | [nome] 14x60 1a... | 1,27 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | PORTLAND MARFIM RECT 30x30 1a... | 5,85 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | Revigres 30x60 Manta Rectific... | 0,90 | m2 |
 | Pavimentos e Revestimentos | Revestimento cerâmico | Revigres 20x20 Azulao 1a... | 0,64 | un |
@@ -1176,7 +1178,7 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 | Tintas... | Tinta interiores... | Passimur Branco (Base 3)... | 130,95 | litros |
 | Tintas... | Tintas... | Sikagard-550 W Elastic-P RAL 1013... | 225,00 | litros |
 | Tintas... | Tintas... | Dyrup Trade MT 20585... | 90,00 | litros |
-| Utensílios... | Utensílios... | Balde Preto... | 60,00 | un |
+| Utensílios... | Utensílios... | [nome]... | 60,00 | un |
 | Utensílios... | Utensílios... | Conj. Pintura Anti-gota VR:PROMO 2002... | 46,00 | un |
 | Utensílios... | Utensílios... | Fita para pintura... | 60,00 | un |
 | Utensílios... | Utensílios... | Fita para pintura Auchan... | 1,00 | un |

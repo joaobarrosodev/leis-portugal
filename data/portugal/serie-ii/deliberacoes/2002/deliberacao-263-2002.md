@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 263/2002. - Delegação de competências. - O conselho administrativo da Comissão de Coordenação da Região do Centro, em reunião de 5 de Setembro de 2001, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 8 do artigo 7.º do [Decreto-Lei n.º 224/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2001-521866), de 9 de Agosto, deliberou por unanimidade o seguinte:
 
-1 - São delegadas, com poderes de subdelegação, pelo conselho administrativo da Comissão de Coordenação da Região do Centro (CCRC) no seu presidente, engenheiro João Vasco Ribeiro, as seguintes competências, atribuídas pelo artigo 7.º do citado [Decreto-Lei n.º 224/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2001-521866):
+1 - São delegadas, com poderes de subdelegação, pelo conselho administrativo da Comissão de Coordenação da Região do Centro (CCRC) no seu presidente, engenheiro [nome], as seguintes competências, atribuídas pelo artigo 7.º do citado [Decreto-Lei n.º 224/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2001-521866):
 
 1.1 - Autorizar a realização e o pagamento das despesas, até ao limite de 40 000 contos e nos termos previstos no orçamento da CCRC.
 

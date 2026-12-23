@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -336,7 +338,7 @@ O leitor tem direito a:
 
 5 - Por forma a evitar custos exagerados com a aquisição dos suportes, a Biblioteca poderá proceder à sua guarda, durante um período máximo de um mês, findo o qual fará a sua eliminação, respeitando a confidencialidade dos conteúdos.
 
-6 - Por forma a garantir a disponibilidade dos equipamentos, o utilizador poderá fazer marcação prévia, com pelo menos quarenta e oito horas de antecedência. A marcação prévia poderá ser feita pessoalmente, através do telefone 263500022 ou do fax 263500029 ou do e-mail c.m.salvaterramagosgmail.telepac.pt.
+6 - Por forma a garantir a disponibilidade dos equipamentos, o utilizador poderá fazer marcação prévia, com pelo menos quarenta e oito horas de antecedência. A marcação prévia poderá ser feita pessoalmente, através do telefone [número] ou do fax [número] ou do e-mail c.m.salvaterramagosgmail.telepac.pt.
 
 7 - Não poderão ser feitas utilizações por períodos superiores a quarenta e cinco minutos, por período de trabalho - manhã ou tarde. A utilização poderá continuar, se não houver reservas ou fila de espera para esse terminal. No final de cada período de utilização, haverá um aviso prévio, cinco minutos antes, de forma a permitir ao utilizador guardar os seus trabalhos.
 

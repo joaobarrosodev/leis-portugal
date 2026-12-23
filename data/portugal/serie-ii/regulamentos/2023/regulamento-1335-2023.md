@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Alteração ao [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho
 
-O [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, aprova as regras de atribuição das «Bolsas Mário Soares», destinadas a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais.
+O [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, aprova as regras de atribuição das «Bolsas [nome]», destinadas a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais.
 
 Atenta a aprovação da [Portaria n.º 609/2023](https://diariodarepublica.pt/dr/detalhe/portaria/609-2023-223596701), de 18 de agosto, publicada no Jornal Oficial da Região Autónoma da Madeira, 1.ª série, n.º 153, suplemento, que cria o Programa de Bolsas de Estudo designado «+Madeira na Europa» e aprova o respetivo regulamento, e em face da experiência de aplicação do [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, torna-se necessário proceder à sua alteração pontual.
 
@@ -131,11 +133,11 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 ## ANEXO
 
-Alteração ao Regulamento do Programa «Bolsas Mário Soares»
+Alteração ao Regulamento do Programa «Bolsas [nome]»
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento procede à primeira alteração ao [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, que estabelece as regras de atribuição das «Bolsas Mário Soares».
+O presente regulamento procede à primeira alteração ao [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, que estabelece as regras de atribuição das «Bolsas [nome]».
 
 ###### Artigo 2.º — Alteração ao [Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho
 
@@ -163,7 +165,7 @@ Artigo 6.º
 
 3 - As entrevistas são conduzidas pelos membros do Comité de seleção nacional e por representantes do Colégio da Europa. Quando se justificar, poderá participar na entrevista, na qualidade de observador:
 
-a) Um(a) representante do Governo da Região Autónoma dos Açores, atenta a atribuição de bolsas de estudo ao abrigo do Programa de bolsas 'José Medeiros Ferreira'; e
+a) Um(a) representante do Governo da Região Autónoma dos Açores, atenta a atribuição de bolsas de estudo ao abrigo do Programa de bolsas '[nome]'; e
 
 b) Um(a) representante do Governo da Região Autónoma da Madeira, atenta a atribuição de bolsas de estudo ao abrigo do Programa de bolsas '+ Madeira na Europa'.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1222/2002 - AP. - Por deliberação de 2 de Abril de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Alcina Morgado Barbeiro, enfermeira especialista - autorizada a alteração do regime de acumulação de funções de doze para dezasseis horas semanais, a partir de 1 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista - autorizada a alteração do regime de acumulação de funções de doze para dezasseis horas semanais, a partir de 1 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Abril de 2002. - A Coordenadora, Maria Hermínia Vicente Trindade Simões.

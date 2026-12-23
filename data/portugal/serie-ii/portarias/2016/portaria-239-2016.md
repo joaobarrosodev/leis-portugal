@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75120573:por
 title: Portaria n.º 239/2016
 short_title: null
-summary: Nomeação do Capitão-de-fragata José Agostinho Monteiro Ferreira de Azevedo
+summary: Nomeação do Capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, alterado pelos Decretos-Leis n.º 95/85, de 3 de abril, e 62/90, de 20 de fevereiro, e atendendo ao disposto nas Portarias n.os 606/2009, de 22 de junho, e 496/13, de 3 de julho, o seguinte:
 
-1 - Nomear o 24788 Capitão-de-fragata José Agostinho Monteiro Ferreira de Azevedo para o cargo "Oficial de Ligação na Missão Militar junto da OTAN e UE (MILREP)", em Bruxelas, Reino da Bélgica, a fim de desempenhar funções na Delegação Portuguesa junto da OTAN (DELNATO), em substituição do 21987 Capitão-de-fragata EN-AEL Sérgio Miguel Raminhos Carrilho da Silva Pinto, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] Capitão-de-fragata [nome] para o cargo "Oficial de Ligação na Missão Militar junto da OTAN e UE (MILREP)", em Bruxelas, Reino da Bélgica, a fim de desempenhar funções na Delegação Portuguesa junto da OTAN (DELNATO), em substituição do [número] Capitão-de-fragata EN-AEL [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Ao abrigo do artigo 11.º do Regulamento de Publicação de Atos no Diário da R
 
 Onde se lê:
 
-«Ana Margarida Lemos Soares de Carvalho»
+«[nome]»
 
 deve ler-se:
 
-«Susana Sofia Pereira de Sousa»
+«[nome]»
 
 13 de março de 2025. - A Presidente da Câmara Municipal, Dr.ª Cristina Vieira.
 

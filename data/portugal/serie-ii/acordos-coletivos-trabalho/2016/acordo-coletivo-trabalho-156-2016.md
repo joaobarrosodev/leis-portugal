@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -422,23 +424,23 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos trabalhadores da administração Local e Regional, Empresas Públicas, Concessionárias e Afins
 
-João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da direção nacional e mandatários
+[nome], na qualidade de membros da direção nacional e mandatários
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de mandatário e Manuel da Silva Braga, membro do secretariado nacional, na qualidade de mandatário
+[nome], Vice-Secretário Geral, na qualidade de mandatário e [nome], membro do secretariado nacional, na qualidade de mandatário
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
 
-Maria de Lurdes Monteiro Ribeiro, membro da Direção, na qualidade de mandatária
+[nome], membro da Direção, na qualidade de mandatária
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Maria Helena Rodrigues, Presidente do STE e Cláudia Eugénia Jorge Ferreira, dirigente, na qualidade de mandatária
+[nome], Presidente do [nome], dirigente, na qualidade de mandatária
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores Assistentes e Auxiliares da Educação da Zona Norte
 
-Maria Adelaide Ferreira Silva Osório, na qualidade de mandatária
+[nome], na qualidade de mandatária
 
 Depositado em 12 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 33/2016, a fls. 7, do Livro n.º 2.
 

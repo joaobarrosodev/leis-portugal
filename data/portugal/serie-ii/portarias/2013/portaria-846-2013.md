@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2585695:por
 title: Portaria n.º 846/2013
 short_title: null
-summary: Nomeação do Coronel ART José António Guerreiro Martins, em substituição do Capitão-de-Mar-e-Guerra César Martinho
-  Gusmão Reis Madeira
+summary: Nomeação do Coronel ART [nome], em substituição do Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +83,10 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:73852357:por
-  label: Alterada, com efeitos a 01.02.2016, a nomeação do Coronel ART (07026083) José António Guerreiro Martins, efetuada
-    através da presente Portaria, pelo(a) Portaria n.º 71/2016 - Diário da República n.º 52/2016, Série II de 2016-03-15,
-    que manteve a acumulação em Tunes, República da Tunísia, passando a acumular as funções de Adido de Defesa em Nouakchott,
-    República Islâmica da Mauritânia, e manteve o termo da missão de serviço do nomeado a 08.10.2016.
+  label: Alterada, com efeitos a 01.02.2016, a nomeação do Coronel ART ([número]) [nome], efetuada através da presente Portaria,
+    pelo(a) Portaria n.º 71/2016 - Diário da República n.º 52/2016, Série II de 2016-03-15, que manteve a acumulação em Tunes,
+    República da Tunísia, passando a acumular as funções de Adido de Defesa em Nouakchott, República Islâmica da Mauritânia,
+    e manteve o termo da missão de serviço do nomeado a 08.10.2016.
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/71-2016-73852357
   date: '2016-03-15'
 - type: cites
@@ -128,7 +129,7 @@ validation:
 
 # Portaria n.º 846/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e n.º 1 do artigo 10.º, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho e 117/2010, de 02 de fevereiro de 2010, nomear o coronel ART (07026083) José António Guerreiro Martins para o cargo de "Adido de Defesa" junto da Embaixada de Portugal em Rabat, Reino de Marrocos, acumulando com idênticas funções em Tunes, República da Tunísia, em substituição do capitão-de-mar-e-guerra (5275) César Martinho Gusmão Reis Madeira, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e n.º 1 do artigo 10.º, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho e 117/2010, de 02 de fevereiro de 2010, nomear o coronel ART ([número]) [nome] para o cargo de "Adido de Defesa" junto da Embaixada de Portugal em Rabat, Reino de Marrocos, acumulando com idênticas funções em Tunes, República da Tunísia, em substituição do capitão-de-mar-e-guerra (5275) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

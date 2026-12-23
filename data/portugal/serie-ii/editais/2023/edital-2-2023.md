@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,17 +228,17 @@ g) Quaisquer outros elementos relevantes que ilustrem a sua aptidão para o exer
 
 VII - Constituição do júri
 
-O júri é presidido, por delegação da Reitora do Iscte, pela Professora Doutora Maria João Sacadura Fonseca Calado de Carvalho e Cortinhal, Diretora da Escola de Gestão do Iscte, e tem como vogais os seguintes professores:
+O júri é presidido, por delegação da Reitora do Iscte, pela Professora [nome], Diretora da Escola de Gestão do Iscte, e tem como vogais os seguintes professores:
 
-Doutora Anabela Botelho Veloso, Professora Catedrática do Departamento de Economia, Gestão, Engenharia Industrial e Turismo da Universidade de Aveiro;
+Doutora [nome], Professora Catedrática do Departamento de Economia, Gestão, Engenharia Industrial e Turismo da Universidade de Aveiro;
 
-Doutor António Manuel Pedro Afonso, Professor Catedrático do Departamento de Economia do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Economia do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutor Joaquim José dos Santos Ramalho, Professor Catedrático do ISCTE-Instituto Universitário de Lisboa;
+Doutor [nome], Professor Catedrático do ISCTE-Instituto Universitário de Lisboa;
 
-Doutora Linda Rosa Fonseca Gonçalves Veiga, Professora Catedrática da Escola de Economia e Gestão da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Escola de Economia e Gestão da Universidade do Minho;
 
-Doutor Paulino Maria de Freitas Teixeira, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
 
 VIII - Disposições diversas
 

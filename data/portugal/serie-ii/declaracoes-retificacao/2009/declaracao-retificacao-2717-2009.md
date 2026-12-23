@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2717/2009
 
-Por ter sido publicado com inexactidão, procede-se à seguinte rectificação do despacho n.º 22 538/2009, publicado no Diário da República, 2.ª série, n.º 198, de 13 de Outubro de 2009. Assim, onde se lê «o Alferes RC 19854392» deve-se ler «o alferes RC 13037198».
+Por ter sido publicado com inexactidão, procede-se à seguinte rectificação do despacho n.º 22 538/2009, publicado no Diário da República, 2.ª série, n.º 198, de 13 de Outubro de 2009. Assim, onde se lê «o [nome] [número]» deve-se ler «o alferes RC [número]».
 
 23 de Outubro de 2009. - O Director-Geral, Paulo Vizeu Pinheiro.
 

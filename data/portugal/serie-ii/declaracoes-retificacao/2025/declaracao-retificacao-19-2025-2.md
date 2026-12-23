@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1601,7 +1603,7 @@ e) Colaborar na coordenação da atividade de animação turística, com a ativi
 
 f) Assegurar o funcionamento dos postos de turismo e estimular a uniformização da informação prestada com locais de atendimento turístico;
 
-g) Gerir o funcionamento do Campo de Minigolfe da Praia da Areia Branca;
+g) Gerir o funcionamento do Campo de [nome];
 
 h) Gerir a rede de percursos pedestres da Câmara Municipal;
 

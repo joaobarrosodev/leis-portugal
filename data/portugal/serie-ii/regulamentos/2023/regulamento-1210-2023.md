@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,10 +384,10 @@ Plano de Estudos do Doutoramento em Antropologia
 | Teoria Antropológica/Anthropological Theory... | ANT | S | 150 | S:24; OT:2 | 6 |
 | Debates em Antropologia/Anthropological Debates... | ANT | S | 150 | S:24; OT:2 | 6 |
 | Construção de Projeto em Antropologia/Outline of Project in Anthropology... | ANT | S | 150 | S:24; OT:2 | 12 |
-| Opção Livre/Free Optional Course... | OL | S | 150 | S:24; OT:2 | 6 |
+| Opção Livre/[nome]... | OL | S | 150 | S:24; OT:2 | 6 |
 | Temas em Antropologia/Themes in Anthropology... | ANT | S | 150 | S:24; OT:2 | 6 |
 | Metodologia e Desenho de Projeto em Antropologia/Methodology and Project Design in Anthropology... | ANT | S | 150 | S:24; OT:2 | 6 |
-| Opção Livre/Free Optional Course... | OL | S | 150 | S:24; OT:2 | 6 |
+| Opção Livre/[nome]... | OL | S | 150 | S:24; OT:2 | 6 |
 | Trabalho de Projeto/Project... | ANT | S | 300 | S:12; OT:32 | 12 |
 | 2.º, 3.º e 4.º anos |  |  |  |  |  |
 | Tese em Antropologia/Thesis in Anthropology... | ANT | TA | 4 500 | S:36; OT:32 | 180 |

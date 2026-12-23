@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ e) Shuttle: modo de transporte coletivo privado para transporte de clientes, que
 
 a) A Entidade que pretenda promover a entrega de veículo e/ou a recolha de clientes no Aeroporto através da utilização de cartão de avença deve, com antecedência nunca inferior a 72 h, dirigir o seu pedido de emissão de cartão por escrito, bem como preencher e enviar digitalização do respetivo «Formulário de Avença para Estacionamento no Parque» (ver Anexo III - Formulário Avença) à ANA, S. A., acompanhado por digitalização do certificado de matrícula do veículo/Shuttle a que aquela fica associada, através do seguinte contacto (ou presencialmente no local de recolha dos cartões, indicado abaixo):
 
-Analisboa@empark.pt
+[número]
 
 A recolha posterior do cartão de avença deve ser efetuada na caixa manual do Parque de Estacionamento da ANA, S. A., no Aeroporto, nomeadamente no Parque P2;
 

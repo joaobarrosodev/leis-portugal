@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214560947:por
 title: Deliberação n.º 611/2023
 short_title: null
-summary: Renovação da comissão de serviço de Ana Maria Oliveira de Abreu como diretora do Departamento de Investimento do
-  Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P
+summary: Renovação da comissão de serviço de [nome] como diretora do Departamento de Investimento do Instituto de Gestão de
+  Fundos de Capitalização da Segurança Social, I. P
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Considerando que, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo por referência o relatório de demonstração das atividades prosseguidas e dos resultados daí decorrentes;
 
-Considerando a análise circunstanciada do desempenho no cargo de direção intermédia de 1.º grau, de Diretora do Departamento de Investimento do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. (IGFCSS) e os resultados alcançados no exercício do cargo, por deliberação do Conselho Diretivo de 25 de maio de 2023 foi determinada a renovação, pelo período de três anos, da comissão de serviço da mestre Ana Maria Oliveira de Abreu, para o exercício do referido cargo, com produção de efeitos a 2 de junho de 2023.
+Considerando a análise circunstanciada do desempenho no cargo de direção intermédia de 1.º grau, de Diretora do Departamento de Investimento do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. (IGFCSS) e os resultados alcançados no exercício do cargo, por deliberação do Conselho Diretivo de 25 de maio de 2023 foi determinada a renovação, pelo período de três anos, da comissão de serviço da mestre [nome], para o exercício do referido cargo, com produção de efeitos a 2 de junho de 2023.
 
 2 de junho de 2023. - A Vogal do Conselho Diretivo, Teresa Paula Mota Raimundo.
 

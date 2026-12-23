@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1364/2010
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, a p. 30 865, o aviso (extracto) n.º 11 102/2010, rectifica-se que onde se lê:
 
-«[...] Rui Artur Manuel da Costa Coelho.
+«[...] [nome].
 
 [...]
 
@@ -95,7 +97,7 @@ Categoria: tec. just. adjunto.»
 
 deve ler-se:
 
-«[...] Rui Artur Manuel da Costa Coelho.
+«[...] [nome].
 
 [...]
 

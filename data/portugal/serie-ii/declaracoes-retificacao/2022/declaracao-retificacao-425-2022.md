@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 425/2022
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 77, de 20 de abril de 2022, a [Deliberação (extrato) n.º 501/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/501-2022-182310092), retifica-se a mesma, e, assim, onde se lê «Lic. Sandra Manuela Ferreira de Carvalho - Comarca de Faro/Faro.» deve ler-se «Lic. Sandra Manuela Ferreira de Carvalho - Comarca do Porto/Maia.».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 77, de 20 de abril de 2022, a [Deliberação (extrato) n.º 501/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/501-2022-182310092), retifica-se a mesma, e, assim, onde se lê «Lic. [nome] - Comarca de Faro/Faro.» deve ler-se «Lic. [nome] - Comarca do Porto/Maia.».
 
 28 de abril de 2022. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

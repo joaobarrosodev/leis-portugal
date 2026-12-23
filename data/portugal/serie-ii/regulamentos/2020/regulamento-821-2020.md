@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -934,7 +936,7 @@ O Orientador Científico da Bolsa, ... (nome completo)
 
 Entre:
 
-Primeiro: Instituto Politécnico do Cávado e do Ave, pessoa coletiva n.º 503 494 933, com sede na avenida Professor Doutor João Carvalho, Campus do IPCA, 4750-810 Barcelos, representado neste ato pelo sua Presidente, ..., adiante designado por Primeiro Outorgante e
+Primeiro: Instituto Politécnico do Cávado e do Ave, pessoa coletiva n.º [número], com sede na [morada] pelo sua Presidente, ..., adiante designado por Primeiro Outorgante e
 
 Segundo: ..., de nacionalidade ..., nascido a ...-...-..., portador do ... (Cartão de Cidadão/Bilhete de Identidade/Passaporte/Outro) n.º ..., válido até ...-...-..., contribuinte fiscal n.º ..., residente na ..., adiante designado por Segundo Outorgante,
 

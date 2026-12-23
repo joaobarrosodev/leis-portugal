@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,16 +95,16 @@ validation:
 
 Resolução n.º 38/2006 (2.ª série). - Os estatutos da Entidade Reguladora dos Serviços Energéticos (ERSE), aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de Abril, prevêem, no artigo 28.º, que o respectivo conselho de administração é composto por um presidente e dois vogais, nomeados por resolução do Conselho de Ministros, pelo período de cinco anos.
 
-Um dos vogais do conselho de administração da ERSE, o Doutor Pedro Luís de Oliveira Martins Pita Barros, nomeado para o exercício do cargo nos termos da resolução n.º 109/2004, de 28 de Dezembro, do Conselho de Ministros, solicitou que fosse dado por findo o seu mandato, pelo que importa proceder à nomeação do seu substituto.
+Um dos vogais do conselho de administração da ERSE, o Doutor [nome], nomeado para o exercício do cargo nos termos da resolução n.º 109/2004, de 28 de Dezembro, do Conselho de Ministros, solicitou que fosse dado por findo o seu mandato, pelo que importa proceder à nomeação do seu substituto.
 
-O Prof. Doutor Vítor Manuel da Silva Santos possui qualificações adequadas para o desempenho do cargo para o qual é nomeado e reconhecida experiência técnica e profissional, tendo por diversas vezes desempenhado funções em áreas relacionadas com o sector energético.
+O Prof. [nome] possui qualificações adequadas para o desempenho do cargo para o qual é nomeado e reconhecida experiência técnica e profissional, tendo por diversas vezes desempenhado funções em áreas relacionadas com o sector energético.
 
 Assim:
 
 Ao abrigo do disposto no artigo 5.º do estatuto dos gestores públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro, e no artigo 28.º dos Estatutos da ERSE, anexos ao [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de Abril, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia e da Inovação, resolve:
 
-1 - Exonerar, a seu pedido, do cargo de vogal do conselho de administração da ERSE, o Doutor Pedro Luís de Oliveira Martins Pita Barros.
+1 - Exonerar, a seu pedido, do cargo de vogal do conselho de administração da ERSE, o Doutor [nome].
 
-2 - Nomear vogal do conselho de administração da ERSE o Prof. Doutor Vítor Manuel da Silva Santos.
+2 - Nomear vogal do conselho de administração da ERSE o Prof. [nome].
 
 13 de Abril de 2006. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

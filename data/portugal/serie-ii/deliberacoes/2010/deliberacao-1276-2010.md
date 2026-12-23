@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ e) Serviço de Gestão Financeira;
 
 f) Gabinete Jurídico.
 
-2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e à Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
+2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e à Vogal do Conselho Directivo, Dr.ª [nome], cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
 
 3 - Ao Vice-Presidente do Conselho Directivo, Engenheiro João Gerardo Maurício Wemans, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
@@ -125,7 +127,7 @@ a) Unidade Operacional de Normalização e Certificação de Sistemas e Tecnolog
 
 b) Unidade Operacional de Gestão de Sistemas e Tecnologias de Informação e Comunicação.
 
-5 - À Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
+5 - À Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
 a) Unidade Operacional de Financiamento e Contratualização;
 
@@ -135,7 +137,7 @@ c) Gabinete de Risco e Auditoria com excepção das competências relativas ao d
 
 d) Assessoria de Comunicação.
 
-6 - Ao Vogal do Conselho Directivo, Dr. José Manuel Matos Mota, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+6 - Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Regulação Profissional e Regimes de Trabalho;
 

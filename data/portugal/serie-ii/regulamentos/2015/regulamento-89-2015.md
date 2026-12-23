@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Regulamento n.º 89/2015
 
-Regulamento Orgânico e de Funcionamento da Central de Compras Eletrónicas da Comunidade Intermunicipal Viseu Dão Lafões
+Regulamento Orgânico e de Funcionamento da Central de Compras Eletrónicas da Comunidade Intermunicipal Viseu [nome]
 
 Preâmbulo
 
@@ -279,7 +281,7 @@ a) Comissão de Acompanhamento;
 
 b) Comissão de Especialistas.
 
-###### Artigo 11.º — Competências do Gestor do Projeto da CC-CIM Viseu Dão Lafões
+###### Artigo 11.º — Competências do Gestor do Projeto da CC-CIM Viseu [nome]
 
 Compete ao Gestor do Projeto da CC-CIM Viseu Dão Lafões:
 
@@ -319,7 +321,7 @@ a) Proceder à análise dos níveis de execução dos contratos;
 
 b) Avaliar da satisfação das entidades aderentes relativamente aos contratos estabelecidos;
 
-c) Proceder à identificação e quantificação de aquisições fora de contrato ("Maverick Buying");
+c) Proceder à identificação e quantificação de aquisições fora de contrato ("[nome]");
 
 d) Definir medidas corretivas/ preventivas.
 

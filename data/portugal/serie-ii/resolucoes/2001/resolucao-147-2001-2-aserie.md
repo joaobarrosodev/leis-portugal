@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Nesse despacho, depois de se resumir a tramitação do concurso com selecção d
 
 3 - Aprovar as minutas do contrato quadro, do contrato de aquisição, do contrato de contrapartidas, do contrato de locação e do contrato de manutenção (anexos V, VI, VII, VIII e IX).
 
-4 - Determinar a imediata notificação do [...] despacho e dos seus anexos I, II, III e IV (últimas e melhores propostas de preço de aquisição e relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos) ao concorrente Sikorsky Aircraft Corporation.
+4 - Determinar a imediata notificação do [...] despacho e dos seus anexos I, II, III e IV (últimas e melhores propostas de preço de aquisição e relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos) ao concorrente [nome].
 
 5 - Determinar a imediata notificação do [...] despacho e dos seus anexos I, II, III, IV, V, VI e VII (últimas e melhores propostas de preço de aquisição, relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos, e minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas) ao concorrente EH Industries, Ltd., para que este, no prazo de cinco dias, se pronuncie sobre as referidas minutas e, no prazo de seis dias, comprove a prestação das garantias de bom e pontual cumprimento mencionadas na cláusula 9.º da minuta do contrato de aquisição e na cláusula 19.º da minuta do contrato de contrapartidas.
 
@@ -129,7 +131,7 @@ Nesse despacho, depois de se resumir a tramitação do concurso com selecção d
 
 7 - Determinar a imediata notificação do [...] despacho à comissão do concurso público n.º 1/DGAED/99, na pessoa do respectivo presidente, para conhecimento e preparação das diligências subsequentes que sejam da competência desse órgão.
 
-8 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica condicionada à aceitação, pela mesma, das minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas (anexos V, VI e VII); na eventualidade de esse concorrente não aceitar tais minutas ou de as aceitar sob condição de inclusão de cláusulas que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da Sikorsky Aircraft Corporation.
+8 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica condicionada à aceitação, pela mesma, das minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas (anexos V, VI e VII); na eventualidade de esse concorrente não aceitar tais minutas ou de as aceitar sob condição de inclusão de cláusulas que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da [nome].
 
 9 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica igualmente condicionada à apresentação, por esse concorrente, no referido prazo de cinco dias, dos seguintes documentos, a redigir em português e em condições de serem aceites pelo órgão adjudicante:
 
@@ -141,7 +143,7 @@ c) Parecer técnico quanto ao prazo de vida útil dos helicópteros;
 
 d) Modelo de certificado de utilizador final.
 
-Na eventualidade de a EH Industries, Ltd., não apresentar tais documentos ou de os apresentar em termos que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da Sikorsky Aircraft Corporation.
+Na eventualidade de a EH Industries, Ltd., não apresentar tais documentos ou de os apresentar em termos que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da [nome].
 
 10 - Mandatar os consultores jurídicos do Ministério da Defesa Nacional no âmbito do presente procedimento para a realização e para o acompanhamento dos acertos contratuais e demais diligências necessárias, à luz dos anteriores n.os 5 a 9.
 
@@ -171,15 +173,15 @@ Despacho n.º 270/MDN/2001. - 1 - De acordo com o artigo 1.º da [Lei n.º 50/98
 
 4 - O acto público de abertura e admissão das propostas teve lugar no dia 15 de Outubro de 1999. Após a abertura, as propostas foram numeradas de acordo com a respectiva ordem de apresentação por parte dos concorrentes da seguinte forma:
 
-Proposta n.º 1: Eurocopter - Societé Anonyme a Directoire et Conseil de Surveillance;
+Proposta n.º 1: Eurocopter - [nome] a Directoire et Conseil de Surveillance;
 
 Proposta n.º 2 (com proposta base e três variantes): EH Industries, Ltd.;
 
-Proposta n.º 3: Sikorsky Aircraft Corporation.
+Proposta n.º 3: [nome].
 
 As propostas variantes B e C do concorrente EH Industries, Ltd., foram eliminadas, não tendo havido recurso dessa deliberação.
 
-5 - De acordo com o despacho n.º 40/MDN/2001, de 22 de Fevereiro, foram seleccionadas para a fase de negociações as propostas n.os 2 e 2-A, do concorrente EH Industries, Ltd., bem como a proposta n.º 3, do concorrente Sikorsky Aircraft Corporation.
+5 - De acordo com o despacho n.º 40/MDN/2001, de 22 de Fevereiro, foram seleccionadas para a fase de negociações as propostas n.os 2 e 2-A, do concorrente EH Industries, Ltd., bem como a proposta n.º 3, do concorrente [nome].
 
 6 - Em conformidade com o disposto no artigo 23.º do [Decreto-Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-1999-169007), de 5 de Fevereiro, e no n.º 11 do programa do concurso, a comissão conduziu as negociações com os dois concorrentes.
 
@@ -199,11 +201,11 @@ As propostas variantes B e C do concorrente EH Industries, Ltd., foram eliminada
 
 14 - O mencionado despacho n.º 733/2000 é aplicável aos procedimentos de aquisição em curso em tudo o que não contrarie o disposto nos respectivos programas de concurso e cadernos de encargos (n º 2).
 
-15 - As propostas finais da EH Industries, Ltd., e da Sikorsky Aircraft Corporation foram apresentadas no dia 2 de Julho de 2001.
+15 - As propostas finais da EH Industries, Ltd., e da [nome] foram apresentadas no dia 2 de Julho de 2001.
 
 16 - Essas propostas finais foram avaliadas segundo o critério da proposta economicamente mais vantajosa, com base nos factores constantes do n.º 12 do programa do concurso: requisitos desejáveis e ensaios de operação e manutenção; custo de aquisição e custos de operação e suporte, e contrapartidas. Tais factores foram aplicados nos precisos termos constantes da metodologia de avaliação oportunamente publicitada e, segundo resulta do processo do concurso, nunca contestada ou questionada por qualquer dos interessados.
 
-17 - Ao abrigo do artigo 24.º do [Decreto-Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-1999-169007), de 5 de Fevereiro, e do n.º 13 do programa do concurso, a comissão apresentou-me, no dia 30 de Julho de 2001, o relatório preliminar de avaliação das propostas, nos termos do qual se concluía que, de acordo com a metodologia de avaliação preestabelecida, a proposta economicamente mais vantajosa seria a proposta n.º 2 (da EH Industries, Ltd., seguida, por ordem decrescente, da proposta n.º 2-A (do mesmo concorrente) e da proposta n.º 3 (da Sikorsky Aircraft Corporation).
+17 - Ao abrigo do artigo 24.º do [Decreto-Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-1999-169007), de 5 de Fevereiro, e do n.º 13 do programa do concurso, a comissão apresentou-me, no dia 30 de Julho de 2001, o relatório preliminar de avaliação das propostas, nos termos do qual se concluía que, de acordo com a metodologia de avaliação preestabelecida, a proposta economicamente mais vantajosa seria a proposta n.º 2 (da EH Industries, Ltd., seguida, por ordem decrescente, da proposta n.º 2-A (do mesmo concorrente) e da proposta n.º 3 (da [nome]).
 
 18 - Analisado esse relatório preliminar, determinei, pelo despacho n.º 187/MDN/2001, de 2 de Agosto, nos termos e ao abrigo do disposto nos n.os 1 e 2 do artigo 25.º do [Decreto-Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-1999-169007), de 5 de Fevereiro, e no n.º 14 do programa do concurso, a audiência prévia dos concorrentes, tendo delegado na comissão a competência para realizar as respectivas diligências, nos termos e ao abrigo do n.º 3 do artigo 25.º do [Decreto-Lei n.º 33/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-1999-169007), de 5 de Fevereiro.
 
@@ -229,7 +231,7 @@ As propostas variantes B e C do concorrente EH Industries, Ltd., foram eliminada
 
 26 - Finalmente, no passado dia 14 de Novembro de 2001, foi publicada a nova Lei de Programação Militar ([Lei Orgânica n.º 5/2001](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2001-604216), de 14 de Novembro), a qual, formalmente, incorpora e desenvolve a aplicação de programas de investimento público das Forças Armadas relativos a forças, equipamento, armamento e infra-estruturas. Ora, um dos programas versados nesse diploma é, justamente, o da "capacidade de busca e salvamento", sob a alçada da Força Aérea Portuguesa, ao qual se reporta o concurso público n.º 1/DGAED/99. A publicação da nova Lei de Programação Militar, à qual se encontra anexo um quadro de financiamento com montantes específicos para cada programa, é reveladora das estimativas de disponibilidades financeiras do Estado referentes ao aludido programa. Ora, tais dados não eram conhecidos dos concorrentes em 2 de Julho de 2001, pelo menos com o rigor e a força formal que neste momento se lhes reconhece. Também por essa razão se justificava que a ambos fosse dada oportunidade de apresentação de um novo preço de aquisição, por forma que as respectivas propostas se pudessem adequar o mais possível aos interesses (financeiros do Estado Português).
 
-27 - Assim, pelo despacho n.º 261/MDN/2001, de 21 de Novembro, solicitei a ambos os concorrentes a apresentação de uma última e melhor proposta de preço de aquisição, de acordo com a metodologia aí explanada, muito embora a adopção da mesma tenha ficado condicionada à aceitação integral e sem quaisquer reservas da EH Industries, Ltd., e da Sikorsky Aircraft Corporation. Essa aceitação, integral e sem reservas, veio a ser dada através de uma declaração conjunta assinada por representantes de ambos os concorrentes no dia 21 de Novembro de 2001.
+27 - Assim, pelo despacho n.º 261/MDN/2001, de 21 de Novembro, solicitei a ambos os concorrentes a apresentação de uma última e melhor proposta de preço de aquisição, de acordo com a metodologia aí explanada, muito embora a adopção da mesma tenha ficado condicionada à aceitação integral e sem quaisquer reservas da EH Industries, Ltd., e da [nome]. Essa aceitação, integral e sem reservas, veio a ser dada através de uma declaração conjunta assinada por representantes de ambos os concorrentes no dia 21 de Novembro de 2001.
 
 28 - Pelo despacho n.º 264/MDN/2001, de 23 de Novembro, designei a comissão que haveria de presidir à sessão pública de abertura da última e melhor proposta de preço de aquisição, a qual teve lugar, nesse mesmo dia, no Ministério da Defesa Nacional.
 
@@ -247,7 +249,7 @@ Proposta n.º 3 (Sikorsky): Euro 330 000 000 (anexo III).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/12/298000000/2129921302.pdf)
 
-Resulta desta grelha que a proposta vencedora é a proposta n.º 2, da EH Industries, Ltd. (helicóptero EH-101 com motorização RTM), com 82,69%, contra a proposta n.º 2-A, do mesmo concorrente (helicóptero EH-101 com motorização GE), com 80,85%, e contra a proposta n.º 3, da Sikorsky Aircraft Corporation (helicóptero S-92), com 80,66%.
+Resulta desta grelha que a proposta vencedora é a proposta n.º 2, da EH Industries, Ltd. (helicóptero EH-101 com motorização RTM), com 82,69%, contra a proposta n.º 2-A, do mesmo concorrente (helicóptero EH-101 com motorização GE), com 80,85%, e contra a proposta n.º 3, da [nome] (helicóptero S-92), com 80,66%.
 
 32 - Esta grelha justifica uma nota adicional: tomou-se como referência as contrapartidas vertidas nas propostas finais apresentadas em 2 de Julho de 2001 (ainda que a respectiva valorização tenha sido adaptada às últimas e melhores propostas de preço de aquisição, de acordo com o exposto no anterior n.º 30). E procedeu-se desse modo por duas razões: de uma banda, a possibilidade de se virem a adquirir, efectivamente, 14 aeronaves é real e ficará contemplada nos contratos para esse efeito relevantes; de outra, na declaração conjunta assinada em 21 de Novembro de 2001, ambos os concorrentes aceitam manter "integralmente e sem reservas todo o conteúdo da best and final offer entregue em 2 de Julho de 2001" [alínea f)].
 
@@ -279,7 +281,7 @@ Assim, com base no disposto no artigo 17.º, n.º 3, alínea c), primeira parte,
 
 3 - Aprovar as minutas do contrato quadro, do contrato de aquisição, do contrato de contrapartidas, do contrato de locação e do contrato de manutenção (anexos V, VI, VII, VIII e IX).
 
-4 - Determinar a imediata notificação do presente despacho e dos seus anexos I, II, III e IV (últimas e melhores propostas de preço de aquisição e relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos) ao concorrente Sikorsky Aircraft Corporation.
+4 - Determinar a imediata notificação do presente despacho e dos seus anexos I, II, III e IV (últimas e melhores propostas de preço de aquisição e relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos) ao concorrente [nome].
 
 5 - Determinar a imediata notificação do presente despacho e dos seus anexos I, II, III, IV, V, VI e VII (últimas e melhores propostas de preço de aquisição, relatório da comissão de 12 de Setembro de 2001, incluindo os respectivos anexos, e minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas) ao concorrente EH Industries, Ltd., para que este, no prazo de cinco dias, se pronuncie sobre as referidas minutas e, no prazo de seis dias, comprove a prestação das garantias de bom e pontual cumprimento mencionadas na cláusula 9.º da minuta do contrato de aquisição e na cláusula 19.º da minuta do contrato de contrapartidas.
 
@@ -287,7 +289,7 @@ Assim, com base no disposto no artigo 17.º, n.º 3, alínea c), primeira parte,
 
 7 - Determinar a imediata notificação do presente despacho à comissão do concurso público n.º 1/DGAED/99, na pessoa do respectivo presidente, para conhecimento e preparação das diligências subsequentes que sejam da competência desse órgão.
 
-8 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica condicionada à aceitação, pela mesma, das minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas (anexos V, VI e VII); na eventualidade de esse concorrente não aceitar tais minutas ou de as aceitar sob condição de inclusão de cláusulas que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da Sikorsky Aircraft Corporation.
+8 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica condicionada à aceitação, pela mesma, das minutas do contrato quadro, do contrato de aquisição e do contrato de contrapartidas (anexos V, VI e VII); na eventualidade de esse concorrente não aceitar tais minutas ou de as aceitar sob condição de inclusão de cláusulas que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da [nome].
 
 9 - Sem embargo da faculdade de pronúncia mencionada no n.º 5, a adjudicação das prestações concursadas à EH Industries, Ltd., fica igualmente condicionada à apresentação, por esse concorrente, no referido prazo de cinco dias, dos seguintes documentos, a redigir em português e em condições de serem aceites pelo órgão adjudicante:
 
@@ -299,7 +301,7 @@ c) Parecer técnico quanto ao prazo de vida útil dos helicópteros;
 
 d) Modelo de certificado de utilizador final.
 
-Na eventualidade de a EH Industries, Ltd., não apresentar tais documentos ou de os apresentar em termos que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da Sikorsky Aircraft Corporation.
+Na eventualidade de a EH Industries, Ltd., não apresentar tais documentos ou de os apresentar em termos que desvirtuem o procedimento concursal ou os objectivos (militares, financeiros ou outros) que se pretendem alcançar com a referida união de contratos e com os contratos de locação e de manutenção, fica desde já reservada a possibilidade de se decidir pela adjudicação em benefício da proposta n.º 3, da [nome].
 
 10 - Mandatar os consultores jurídicos do Ministério da Defesa Nacional no âmbito do presente procedimento para a realização e para o acompanhamento dos acertos contratuais e demais diligências necessárias, à luz dos anteriores n.os 5 a 9.
 

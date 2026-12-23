@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ q) Direção de Gestão de Recursos Financeiros (DRF);
 
 r) Direção de Serviços Logísticos e Gestão Patrimonial (DLP).
 
-Por deliberação do Conselho Diretivo foram designados como diretores, para as Unidades Orgânicas supramencionadas, Anabela Morais Varziela Soares Ferreira (DSI), Ausenda Marina Nunes Costa Campos da Fonseca Farias Pedro (DPG), Carlos Filipe Pereira Francisco (DSPRH), Cátia Sofia Garrido Alves (DRF), Frederico José Silva Mendes (DRH), Helga Ruth Rodrigues Duarte (DLP), Joana Rita Jesus Almeida Pinho Catalão (DPCP), João Pedro Santos Barroso Ferreira (DSPCP), Milene Marquês Ramos (DPRH), Nuno Miguel Bernardo Ferreira Godinho (DPSD), Pedro Miguel Nunes Gonçalves da Rosa (DPRF), Rita Maria Ribeiro Rosa-Limpo (DJC), Ruben Oldemiro Bettencourt Silveira (DITIC), Sandra Isabel Marujo Galinha Dias (DSPF).
+Por deliberação do Conselho Diretivo foram designados como diretores, para as Unidades Orgânicas supramencionadas, [nome] (DSI), [nome] (DPG), [nome] (DSPRH), [nome] (DRF), [nome] (DRH), [nome] (DLP), [nome] (DPCP), [nome] (DSPCP), [nome] (DPRH), [nome] (DPSD), [nome] (DPRF), [nome] (DJC), [nome] (DITIC), [nome] (DSPF).
 
 O Conselho Diretivo da ESPAP, I. P., ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo e do disposto no n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), com as alterações introduzidas pelo [Decreto-Lei n.º 95/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2024-898201692), de 28 de novembro, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
@@ -159,7 +161,7 @@ e) Praticar ou traduzir em ambiente informático específico os atos e diligênc
 
 f) Assinar e visar a correspondência relacionada com assuntos inerentes à Direção a seu cargo, no âmbito das competências delegadas.
 
-2 - Delegar no Diretor da Direção de Serviços Partilhados de Compras Públicas da ESPAP, I. P., o licenciado João Pedro Santos Barroso Ferreira, com a faculdade de subdelegação no respetivo coordenador do Núcleo de Veículos do Estado e Logística, as seguintes competências:
+2 - Delegar no Diretor da Direção de Serviços Partilhados de Compras Públicas da ESPAP, I. P., o licenciado [nome], com a faculdade de subdelegação no respetivo coordenador do Núcleo de Veículos do Estado e Logística, as seguintes competências:
 
 2.1 - No âmbito a gestão do parque de veículos do Estado (PVE):
 
@@ -169,11 +171,11 @@ a) Assinar e promover os registos junto das Conservatórias do Registo Automóve
 
 a) Determinar a atualização, quer por parte dos cocontratantes, quer por parte da ESPAP, I. P., dos acordos quadro no âmbito do Sistema Nacional de Compras Públicas.
 
-3 - Delegar na Diretora da Direção Jurídica e de Contratação da ESPAP, I. P., a licenciada Rita Maria Ribeiro Rosa-Limpo, com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
+3 - Delegar na Diretora da Direção Jurídica e de Contratação da ESPAP, I. P., a licenciada [nome], com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
 
 a) Emitir certidões de documentos arquivados nesta Direção, exceto quando contenham matéria confidencial ou reservada, e autorizar a restituição de documentos aos interessados.
 
-4 - Delegar no Diretor da Direção de Gestão de Recursos Humanos da ESPAP, I. P., o licenciado Frederico José Silva Mendes, com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
+4 - Delegar no Diretor da Direção de Gestão de Recursos Humanos da ESPAP, I. P., o licenciado [nome], com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
 
 a) Emitir certidões de documentos arquivados nesta Direção, exceto quando contenham matéria confidencial ou reservada, e autorizar a restituição de documentos aos interessados;
 
@@ -181,7 +183,7 @@ b) Autorizar a prática de atos no âmbito das matérias delegadas;
 
 c) Outorgar contratos, acordos e protocolos, cuja celebração tenha sido previamente autorizada pelo Conselho Diretivo.
 
-5 - Delegar na Diretora da Direção de Gestão Financeira da ESPAP, I. P., a licenciada Cátia Sofia Garrido Alves, com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
+5 - Delegar na Diretora da Direção de Gestão Financeira da ESPAP, I. P., a licenciada [nome], com a faculdade de subdelegação nos respetivos coordenadores, as seguintes competências:
 
 a) Emitir certidões de documentos arquivados nesta Direção exceto quando contenham matéria confidencial ou reservada, e autorizar a restituição de documentos aos interessados;
 

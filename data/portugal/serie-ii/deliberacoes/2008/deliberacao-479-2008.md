@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1921219:por
 title: Deliberação n.º 479/2008
 short_title: null
-summary: Nomeação provisória do assistente de pediatria Dr. Pedro Miguel Cabral de Carvalho
+summary: Nomeação provisória do assistente de pediatria Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 479/2008
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins - Guarda de 31 de Janeiro de 2008:
+Por deliberação do conselho de administração do Hospital de Sousa [nome] - Guarda de 31 de Janeiro de 2008:
 
-Dr. Pedro Miguel Cabral de Carvalho - nomeado, provisoriamente, após concurso, assistente de pediatria, escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospitalar de Sousa Martins - Guarda, em regime de tempo completo (trinta e cinco horas semanas).
+Dr. [nome] - nomeado, provisoriamente, após concurso, assistente de pediatria, escalão 1, índice 120, do quadro de pessoal da carreira médica do Hospitalar de [nome] - Guarda, em regime de tempo completo (trinta e cinco horas semanas).
 
 7 de Fevereiro de 2008. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

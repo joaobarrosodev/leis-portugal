@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1272/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 12 367/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, a p. 33 970, rectifica-se que onde se lê «Hugo Ricardo Carvalho Dias, para ocupação de um posto de trabalho na categoria e carreira de Assistente Técnico» deve ler-se «Hugo Ricardo Carvalho Dias, para ocupação de um posto de trabalho na categoria e carreira de técnico superior».
+Por ter saído com inexactidão o aviso (extracto) n.º 12 367/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, a p. 33 970, rectifica-se que onde se lê «[nome], para ocupação de um posto de trabalho na categoria e carreira de Assistente Técnico» deve ler-se «[nome], para ocupação de um posto de trabalho na categoria e carreira de técnico superior».
 
 23 de Junho de 2010. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

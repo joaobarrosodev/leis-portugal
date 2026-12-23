@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,151 +97,151 @@ Por Portaria de 27 de Outubro de 2009 de S. Exa. o major-general director de Adm
 
 Infantaria
 
-Alferes10771203 - José Pedro Gonçalves Venâncio
+Alferes10771203 - [nome]
 
-Tenente/G05083400 - César António Rangel Monteiro
+Tenente/G05083400 - [nome]
 
-Tenente/G09084397 - Pedro Miguel Ferreira e Silva
+Tenente/G09084397 - [nome]
 
-Alferes01716702 - Miguel Coldron de Tovar Faro
+Alferes01716702 - [nome]
 
-Alferes05961403 - Armando Gil Teixeira da Rocha
+Alferes05961403 - [nome]
 
-Alferes10823902 - Hugo Filipe Matias de Atouguia de Alvarenga
+Alferes10823902 - [nome]
 
-Alferes05953802 - Jonathan Cardoso de Miranda
+Alferes05953802 - [nome]
 
-Alferes17950402 - Ivan Filipe Martins Nunes
+Alferes17950402 - [nome]
 
-Tenente/G17845899 - Marcos César Monteiro de Sousa
+Tenente/G17845899 - [nome]
 
-Alferes06718201 - Isidoro Miguel Mendes Lopes
+Alferes06718201 - [nome]
 
-Alferes06549302 - João Filipe Pires Xavier
+Alferes06549302 - [nome]
 
-Alferes08138702 - Vítor Abreu Fernandes
+Alferes08138702 - [nome]
 
-Alferes08487002 - Jacinto Gabriel Henriques Rodrigues Franco
+Alferes08487002 - [nome]
 
-Tenente/G19491500 - António Maria Rosinha Dias Barbosa
+Tenente/G19491500 - [nome]
 
-Alferes19568401 - Hugo Rodrigo Paulino Silvano Brigas
+Alferes19568401 - [nome]
 
-Alferes01691603 - Hugo José Estrela Paulos
+Alferes01691603 - [nome]
 
-Alferes19677000 - Carlos Francisco Laranjeiro Simões Azedo
+Alferes19677000 - [nome]
 
-Alferes08821703 - Bruno Aguiar Couto
+Alferes08821703 - [nome]
 
-Alferes17745102 - Hugo Miguel Mansinho Barrote Rodrigues
+Alferes17745102 - [nome]
 
-Alferes02995102 - Ricardo Nuno Pires Borges
+Alferes02995102 - [nome]
 
-Alferes07503895 - Mamudo Seidi
+Alferes07503895 - [nome]
 
-Alferes00531402 - Jorge Filipe Vilas Boas Sabino
+Alferes00531402 - [nome]
 
-Tenente/G16196898 - Alexandre Miguel Salgueiral da Costa
+Tenente/G16196898 - [nome]
 
-Alferes05864301 - Francisco Sérgio de Oliveira Fernandes
+Alferes05864301 - [nome]
 
-Alferes18899003 - Tiago Manuel Gomes de Sousa
+Alferes18899003 - [nome]
 
-Alferes10922900 - Marco António da Costa e Silva
+Alferes10922900 - [nome]
 
-Alferes06898403 - André Miguel Farinha Bento
+Alferes06898403 - [nome]
 
-Alferes16675702 - Leonel Carvalho Batista Nogueira
+Alferes16675702 - [nome]
 
-Alferes18093201 - João Pedro Serens Rasteiro
+Alferes18093201 - [nome]
 
-Alferes07200403 - José Lúcio da Silva Moreira
+Alferes07200403 - [nome]
 
-Alferes10128902 - Tiago Manuel Oliveira Ribeiro
+Alferes10128902 - [nome]
 
 Artilharia
 
-Alferes00389501 - Pedro Filipe Carrazedo Barbosa
+Alferes00389501 - [nome]
 
-Alferes18862503 - Paulo Francisco Alfaya Ferreira
+Alferes18862503 - [nome]
 
-Alferes09019996 - Orlando Filipe Fernandes Marques
+Alferes09019996 - [nome]
 
-Tenente/G11280894 - Nuno Filipe Batista Imperial
+Tenente/G11280894 - [nome]
 
-Alferes00550102 - Carlos Eduardo Delgado Godinho
+Alferes00550102 - [nome]
 
-Alferes06438903 - Ana Raquel Garção Maurício
+Alferes06438903 - [nome]
 
-Alferes06949502 - Tânia Mora Ferreira
+Alferes06949502 - [nome]
 
-Alferes08386702 - Susi Paula Pereira Azevedo
+Alferes08386702 - [nome]
 
-Alferes13460302 - André Nuno Gomes Henriques
+Alferes13460302 - [nome]
 
-Alferes08645702 - Duarte dos Santos Ramos
+Alferes08645702 - [nome]
 
-Alferes09732602 - Nelson Alexandre Charréu Santos
+Alferes09732602 - [nome]
 
-Alferes16865403 - Filipe da Silva Azevedo Abreu
+Alferes16865403 - [nome]
 
 Cavalaria
 
-Alferes09367901 - José António da Rocha Isidoro
+Alferes09367901 - [nome]
 
-Alferes10492198 - Bruno Esteves de Carvalho Pinho da Cruz
+Alferes10492198 - [nome]
 
-Alferes18624203 - Fátima Elisabete Vieira da Costa
+Alferes18624203 - [nome]
 
-Alferes18229099 - Alexandre Manuel Moura Parreiras
+Alferes18229099 - [nome]
 
-Alferes12402602 - Veríssimo Manuel Neves Rodrigues
+Alferes12402602 - [nome]
 
-Alferes16011902 - Ivo Miguel Montemor Caseiro
+Alferes16011902 - [nome]
 
-Alferes03872101 - Tiago Manuel Zarazaga Baleia
+Alferes03872101 - [nome]
 
-Alferes11947301 - Hélio Pedro Cordeiro Caetano
+Alferes11947301 - [nome]
 
-Alferes05524901 - João Pedro Gomes Macieira Lemos
+Alferes05524901 - [nome]
 
-Alferes03555100 - Bruno Manuel da Silva Pereira
+Alferes03555100 - [nome]
 
-Alferes08113200 - Pedro Miguel Pereira Martins Seabra Gonçalves
+Alferes08113200 - [nome]
 
-Alferes05965602 - David Miguel Tavares da Costa Garcia
+Alferes05965602 - [nome]
 
-Alferes15343800 - Hélder Fernando Gomes Ferreira
+Alferes15343800 - [nome]
 
 Administração militar
 
-Alferes16409801 - Edgar Miguel Vicente Fontes
+Alferes16409801 - [nome]
 
-Alferes11013003 - Hélio de Jesus Branco Fernandes
+Alferes11013003 - [nome]
 
-Alferes18994403 - Rodrigo Garcia Gonçalves Brito
+Alferes18994403 - [nome]
 
-Alferes06542102 - Mário Sérgio Oliveira Miguel
+Alferes06542102 - [nome]
 
-Alferes05775103 - Nuno Manuel Tavares Fernandes
+Alferes05775103 - [nome]
 
-Alferes02637801 - Pedro Filipe Martins Ferreira
+Alferes02637801 - [nome]
 
-Alferes18768300 - Rui Daniel Farinha Oliveira
+Alferes18768300 - [nome]
 
-Alferes16000801 - Bruno Miguel Henriques Pereira
+Alferes16000801 - [nome]
 
-Alferes12497103 - André Miguel Maroco Carvalho
+Alferes12497103 - [nome]
 
-Alferes18225602 - Carlos Manuel Paixão de Carvalho
+Alferes18225602 - [nome]
 
-Alferes16278397 - Luís Miguel Jorge Branco
+Alferes16278397 - [nome]
 
-Alferes11502802 - António Marcos Medeiros Silva
+Alferes11502802 - [nome]
 
-Alferes05253803 - Carlos Miguel Isidoro de Oliveira
+Alferes05253803 - [nome]
 
-Alferes04586502 - José Manuel Mendes Henriques
+Alferes04586502 - [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2009, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

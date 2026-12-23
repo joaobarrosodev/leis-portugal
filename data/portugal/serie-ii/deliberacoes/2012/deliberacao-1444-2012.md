@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ validation:
 
 Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, da Portaria n.º 639/2007, de 30 de maio, alterada e republicada pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de dezembro e do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de fevereiro, que aprovaram, respetivamente, a Lei-Quadro dos Institutos Públicos, o diploma orgânico e os estatutos do IGFSS, I. P., a alteração aos estatutos e a criação das Secções de Processo Executivo do Sistema de Segurança Social, o Conselho Diretivo do mesmo Instituto delibera:
 
-1 - Delegar na Diretora do Departamento de Gestão da Dívida, licenciada Ana Margarida Magalhães Vasques, as competências previstas no n.º 4 da [Deliberação n.º 1719/2011](https://diariodarepublica.pt/dr/detalhe/deliberacao/1719-2011-1514247), de 25 de agosto de 2011, publicada no Diário da República, 2.ª série, n.º 176, de 13 de setembro de 2011, relativamente a todas as Secções de Processo;
+1 - Delegar na Diretora do Departamento de Gestão da Dívida, licenciada [nome], as competências previstas no n.º 4 da [Deliberação n.º 1719/2011](https://diariodarepublica.pt/dr/detalhe/deliberacao/1719-2011-1514247), de 25 de agosto de 2011, publicada no Diário da República, 2.ª série, n.º 176, de 13 de setembro de 2011, relativamente a todas as Secções de Processo;
 
-2 - Delegar na Diretora da Direção de Recuperação Executiva, licenciada Sónia Cristina dos Santos Loureiro Ferreira, a competência para autorizar, no âmbito da respetiva Direção, as deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
+2 - Delegar na Diretora da Direção de Recuperação Executiva, licenciada [nome], a competência para autorizar, no âmbito da respetiva Direção, as deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
 
 3 - Ficam ratificados todos os atos praticados no âmbito da presente deliberação, à data de 1 de janeiro de 2011.
 

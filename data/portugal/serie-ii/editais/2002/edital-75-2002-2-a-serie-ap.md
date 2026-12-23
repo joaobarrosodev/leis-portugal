@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Torna público que, em cumprimento da deliberação da reunião de Câmara de 27
 
 2 - f) Por cada 50 m2 ou fracção a mais em todos os estabelecimentos (e não "Por cada metro quadrado..."
 
-Para constar se lavrou este edital e outro de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de Lafões e Gazeta da Beira.
+Para constar se lavrou este edital e outro de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de [nome].
 
 E eu, (Assinatura ilegível), directora do Departamento de Administração Geral, o subscrevi.
 

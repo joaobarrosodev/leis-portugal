@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1491/2002
 
-Deliberação n.º 1491/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., de harmonização de datas de autorização de introdução no mercado dos medicamentos Mucosolvand, comprimido, 30 mg, Mucosolvand, solução injectável, 15 mg/2 ml, Mucosolvand, solução oral, 15 mg, e Mucosolvand, xarope, 6 mg/ml, AIM de 5 de Fevereiro de 1998 (data de revisão na CREF), e Mucosolvan Perlonguetsd, cápsula dura, 75 mg, AIM de 5 de Fevereiro de 1998 (data de revisão na CREF), que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos supracitados até 5 de Novembro de 2002, a qual será válida apenas até 1 de Fevereiro de 2004. A empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., deverá requerer outra renovação, para todas as apresentações, nos termos do artigo 13.º citado, até 1 de Novembro de 2003, sob pena de caducidade.
+Deliberação n.º 1491/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., de harmonização de datas de autorização de introdução no mercado dos medicamentos Mucosolvand, comprimido, 30 mg, Mucosolvand, solução injectável, 15 mg/2 ml, Mucosolvand, solução oral, 15 mg, e Mucosolvand, xarope, 6 mg/ml, AIM de 5 de Fevereiro de 1998 (data de revisão na CREF), e [nome], cápsula dura, 75 mg, AIM de 5 de Fevereiro de 1998 (data de revisão na CREF), que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos supracitados até 5 de Novembro de 2002, a qual será válida apenas até 1 de Fevereiro de 2004. A empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., deverá requerer outra renovação, para todas as apresentações, nos termos do artigo 13.º citado, até 1 de Novembro de 2003, sob pena de caducidade.
 
 27 de Setembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - António Marques da Costa, vice-presidente - Manuel Neves Dias, vogal - Alexandra Bordalo, vogal.

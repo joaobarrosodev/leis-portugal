@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 29 de Dezembro de 2008 foram nomeados, na sequência de concurso interno de acesso limitado, para a categoria de técnico superior 1.ª classe do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., e após confirmação de cabimento orçamental, ficando exonerados das categorias anteriores à data da tomada de aceitação, os técnicos superiores de 2.ª classe abaixo mencionados:
 
-Mafalda Maria Pires Coutinho de Almeida Rodrigues Mendes;
+[nome];
 
-Cristina Maria Leitão Ferreira Gomes;
+[nome];
 
-Isabel Margarida Lopes dos Santos Ferreira;
+[nome];
 
-Paula Alexandra Ferreira Godinho;
+[nome];
 
-Luís Manuel de Sousa e Oliveira Guerra;
+[nome];
 
-Filipa de Aço e Borges Faria Moita;
+[nome];
 
 (Isento de Fiscalização prévia do Tribunal de Contas).
 

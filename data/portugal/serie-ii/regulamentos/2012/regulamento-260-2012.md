@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -262,7 +264,7 @@ Sem prejuízo de limites inferiores impostos por sinalização regulamentar, que
 
 ###### Artigo 8.º — Lombas redutoras de velocidade
 
-1 - No âmbito do presente Regulamento, entende-se por Lomba Redutora de Velocidade (LRV), em conformidade com a definição constante da Nota Técnica sobre a Instalação e Sinalização de LRV, emitida em 2004, pela Direção de Serviços de Trânsito da Direção-Geral de Viação, uma secção elevada da faixa de rodagem construída em toda a largura desta, com carácter não temporário, dimensionada com o objetivo de causar desconforto crescente nos ocupantes dos veículos, durante o seu atravessamento e com o aumento da velocidade, não podendo tal efeito ser significativo para velocidades de valor igual ou inferior ao recomendado.
+1 - No âmbito do presente Regulamento, entende-se por [nome] (LRV), em conformidade com a definição constante da Nota Técnica sobre a Instalação e Sinalização de LRV, emitida em 2004, pela Direção de Serviços de Trânsito da Direção-Geral de Viação, uma secção elevada da faixa de rodagem construída em toda a largura desta, com carácter não temporário, dimensionada com o objetivo de causar desconforto crescente nos ocupantes dos veículos, durante o seu atravessamento e com o aumento da velocidade, não podendo tal efeito ser significativo para velocidades de valor igual ou inferior ao recomendado.
 
 2 - Na colocação de Lombas Redutoras de Velocidade, dever-se-á observar o disposto na Nota Técnica referida no número anterior.
 

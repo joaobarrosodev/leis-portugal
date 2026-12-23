@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim:
 
 Nos termos dos artigos 8.º e 12.º dos Estatutos da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P. (ERSAR, I. P.) aprovados pelo [Decreto-Lei n.º 277/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2009-491175), de 2 de outubro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Reconduzir no cargo de presidente do conselho diretivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P. (ERSAR, I. P.), sob proposta da Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, o engenheiro Jaime Fernando de Melo Baptista, cuja nota curricular é publicada em anexo à presente resolução e da qual faz parte integrante, ficando o mesmo autorizado a optar pelo vencimento do lugar de origem.
+1 - Reconduzir no cargo de presidente do conselho diretivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P. (ERSAR, I. P.), sob proposta da Ministra da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, o engenheiro [nome], cuja nota curricular é publicada em anexo à presente resolução e da qual faz parte integrante, ficando o mesmo autorizado a optar pelo vencimento do lugar de origem.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 19 de março de 2012.
 
@@ -114,38 +116,4 @@ Nos termos dos artigos 8.º e 12.º dos Estatutos da Entidade Reguladora dos Ser
 
 Nota curricular
 
-Jaime Fernando de Melo Baptista
-
-Nasceu em Luanda em 1953.
-
-Concluiu a licenciatura em Engenharia Civil em 1975 na Universidade do Porto, tendo então recebido o Prémio Eng.º António de Almeida atribuído pela referida Fundação.
-
-Realizou o Curso de Especialização em Engenharia Sanitária em 1977 na Universidade Nova de Lisboa.
-
-Depois de um breve período na Câmara Municipal de Loures, iniciou funções no Laboratório Nacional de Engenharia Civil, onde realizou parte importante da sua carreira (1977-2003), tendo atingido o nível máximo da carreira de investigação (Investigador-Coordenador).
-
-No LNEC dirigiu o Núcleo de Hidráulica Sanitária entre 1980 e 1989, com cerca de 15 colaboradores, coordenando a investigação nas áreas do abastecimento de água e do saneamento de águas residuais.
-
-Posteriormente dirigiu o Departamento de Hidráulica do LNEC, entre 1990 e 2000, com cerca de 130 colaboradores, coordenando a investigação nas áreas da engenharia sanitária, das águas superficiais e subterrâneas e das obras fluviais e marítimas.
-
-Conduziu numerosos projetos de investigação, na maioria em parceria com entidades europeias, nomeadamente nas áreas da modelação matemática, da reabilitação, da avaliação de desempenho e da melhoria da qualidade dos sistemas públicos de distribuição de água.
-
-É autor ou coautor de cerca de trezentas publicações técnicas e científicas.
-
-Foi orador em cerca de duas centenas de conferências nacionais e internacionais.
-
-Organizou mais de quatro dezenas de conferências técnicas e científicas, diversas das quais internacionais.
-
-Foi fundador e colaborou em três empresas de projeto e de consultoria na área da engenharia sanitária entre 1978 e 1991.
-
-Foi Presidente da Divisão de Distribuição da Associação Internacional dos Distribuidores de Água entre 1994 e 1998 e Secretário Técnico da respetiva Comissão Nacional entre 1992 e 1999.
-
-Foi Presidente da Comissão Portuguesa de Normalização em Saneamento Básico no período de 1990 a 1994.
-
-Fundou em 2001 e foi diretor durante dois anos da revista Ambiente 21, dirigida ao sector técnico e ao grande público.
-
-É membro do Conselho Nacional da Água.
-
-Assumiu em 2003 a presidência do Instituto Regulador de Águas e Resíduos (IRAR), atualmente Entidade Reguladora dos Serviços de Águas e Resíduos, I. P. (ERSAR, I. P.), regulador dos serviços de abastecimento de água, de saneamento de águas residuais e de gestão de resíduos urbanos em todo o território de Portugal continental, abrangendo atualmente cerca de 500 entidades gestoras.
-
-6332012
+[…]

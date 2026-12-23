@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 1616/2001
 
-Deliberação n.º 1616/2001. - A firma Lilly Farma - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cinobactin, solução injectável, 500 mg, concedida em 22 de Junho de 1981, consubstanciada na autorização com os registos n.os 9532507, 9532523 e 9532515.
+Deliberação n.º 1616/2001. - A firma [nome] - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cinobactin, solução injectável, 500 mg, concedida em 22 de Junho de 1981, consubstanciada na autorização com os registos n.os 9532507, 9532523 e 9532515.
 
 A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento Cinobactin, solução injectável 500 mg, nas apresentações de blister de 14 unidades, blister de 16 unidades e blister de 28 unidades.
 
-Assim, face ao declarado pela firma Lilly Farma - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cinobactin, solução injectável, 500 mg, consubstanciada nos registos n.os 9532507, 9532523 e 9532515, e anular os respectivos registos no INFARMED.
+Assim, face ao declarado pela firma [nome] - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cinobactin, solução injectável, 500 mg, consubstanciada nos registos n.os 9532507, 9532523 e 9532515, e anular os respectivos registos no INFARMED.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

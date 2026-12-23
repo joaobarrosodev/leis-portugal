@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Portugal, como membro fundador da NATO, com uma importante posição estratégic
 
 Para atingir este objectivo, foi necessário um trabalho aturado de persuasão no seio da NATO, bem como, a nível bilateral, junto de alguns dos aliados, onde naturalmente avultam os EUA.
 
-Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint Analysis Lessons Learned Centre (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
+Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint [nome] (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-O Dr. João Teotónio Pereira, enquanto meu adjunto diplomático, foi um precioso auxiliar na coordenação e execução da estratégia definida por Portugal para a reestruturação da estrutura de comandos da NATO. O seu entusiástico acompanhamento de todas as etapas do processo constituiu um significativo contributo para a sincronização de todas as partes envolvidas na conduta negocial, de que se destaca a unidade e sintonia da frente negocial portuguesa, designadamente entre os seus principais actores, os Ministérios da Defesa Nacional e dos Negócios Estrangeiros.
+O Dr. [nome], enquanto meu adjunto diplomático, foi um precioso auxiliar na coordenação e execução da estratégia definida por Portugal para a reestruturação da estrutura de comandos da NATO. O seu entusiástico acompanhamento de todas as etapas do processo constituiu um significativo contributo para a sincronização de todas as partes envolvidas na conduta negocial, de que se destaca a unidade e sintonia da frente negocial portuguesa, designadamente entre os seus principais actores, os Ministérios da Defesa Nacional e dos Negócios Estrangeiros.
 
-Embora recentemente tenha dado público testemunho do meu grande apreço pela acção do Dr. Teotónio Pereira, a sua motivação e acompanhamento cuidado não podem deixar de ser enaltecidos, tanto mais que fortaleceram a confiança de todos os que estiveram envolvidos na negociação.
+Embora recentemente tenha dado público testemunho do meu grande apreço pela acção do Dr. [nome], a sua motivação e acompanhamento cuidado não podem deixar de ser enaltecidos, tanto mais que fortaleceram a confiança de todos os que estiveram envolvidos na negociação.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o licenciado, conselheiro de embaixada, João Dória Nóbrega Teotónio Pereira pela forma competente, entusiástica e empenhada como contribuiu, em todo o processo, para o sucesso alcançado.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o licenciado, conselheiro de embaixada, [nome] pela forma competente, entusiástica e empenhada como contribuiu, em todo o processo, para o sucesso alcançado.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o conselheiro de embaixada João Dória Nóbrega Teotónio Pereira.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o conselheiro de embaixada [nome].
 
 28 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

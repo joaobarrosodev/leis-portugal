@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,6 +121,6 @@ Imóvel sito no Largo da Sé, 2 e 2-A, freguesia de Miranda do Douro.
 
 O interesse cultural do imóvel releva da sua importância urbanística, quer do ponto de vista estético quer enquanto documento histórico. Releva-se ainda a autenticidade das foras e materiais, traduzidas na exemplaridade do imóvel para a arquitectura civil dos séculos XVI-XVII.
 
-26 de Fevereiro de 2007. - Pela Ministra da Cultura, o Secretário de Estado da Cultura, Mário Vieira de Carvalho.
+26 de Fevereiro de 2007. - Pela Ministra da Cultura, o Secretário de Estado da Cultura, [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/03/059000000/0794007940.pdf)

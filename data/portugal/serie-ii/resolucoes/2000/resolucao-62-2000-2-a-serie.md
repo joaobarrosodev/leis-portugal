@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado António José do Amaral Ferreira Lemos para vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., sendo requisitado, para o efeito, à Secretaria-Geral do Ministério do Equipamento Social, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1 - Nomear o licenciado [nome] para vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., sendo requisitado, para o efeito, à Secretaria-Geral do Ministério do Equipamento Social, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2 - A presente resolução produz efeitos a partir do dia imediato ao da sua publicação.
 

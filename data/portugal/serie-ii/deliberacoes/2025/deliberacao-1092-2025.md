@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P., consta dos estatut
 
 Pelo [Aviso (extrato) n.º 28904/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28904-2024-901014319), publicado na 2.ª série do Diário da República, de 23 de dezembro de 2024, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 1.º grau da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 4 de junho de 2025.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação do Licenciado Nuno Filipe Lopes Casas Novas, para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação do Licenciado [nome], para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião de 14 de julho de 2025 deliberou por unanimidade, pela designação do Licenciado Nuno Filipe Lopes Casas Novas, para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião de 14 de julho de 2025 deliberou por unanimidade, pela designação do Licenciado [nome], para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -117,42 +119,6 @@ A presente deliberação produz efeitos no dia seguinte à data da sua tomada.
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Nuno Filipe Lopes Casas Novas.
-
-Data de nascimento: [data].
-
-2 - Habilitações Académicas:
-
-Pós-graduação em Administração Pública, concluída em 2012, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Lisboa;
-
-Licenciatura em Informática de Gestão, concluída em 2000, pela Universidade Moderna de Lisboa.
-
-3 - Formação Profissional especializada de média e longa duração:
-
-Curso Aplicação da Lista Consolidada de Classificação e Avaliação da Informação Pública (Macroestrutura Funcional) pela Significado em junho de 2023;
-
-Curso Gestão da Informação Arquivística na Administração Pública pelo Instituto Nacional de Administração, em março de 2021;
-
-Curso FORGEP - Programa de Formação em Gestão Pública pelo Instituto Nacional de Administração, em julho de 2010;
-
-Diploma de especialização em Gestão e Melhora de Processos pelo Instituto Nacional de Administração, em julho de 2009;
-
-Curso Cisco Networking Essential CCNA pela Escola Superior de Tecnologia do Instituto Politécnico de Setúbal, em junho de 2005;
-
-Diploma Microsoft Certified Systems Engineer pela Galileu em outubro de 2001.
-
-4 - Atividade profissional:
-
-Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação da CCDR LVT, I. P.;
-
-Chefe da Divisão de Documentação e Recursos Informáticos da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, entre junho de 2007 e dezembro de 2023;
-
-Especialista de informática na Câmara Municipal de Setúbal, entre janeiro de 2000 e junho de 2007.
-
-5 - Atividade docente:
-
-Equiparado a assistente do Departamento de Sistemas de Informação da Escola de Ciências Empresariais do Instituto Politécnico de Setúbal, entre março de 2003 e julho de 2015.
+[…]
 
 319462521

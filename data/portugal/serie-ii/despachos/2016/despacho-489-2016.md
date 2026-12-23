@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -294,13 +296,13 @@ b) Sem prejuízo das competências que por lei são atribuídas ao Conselho de M
 
 i) Parque EXPO 98, S. A.;
 
-ii) Polis Litoral Ria Formosa - Sociedade para a Requalificação e Valorização da Ria Formosa, S. A., constituída pelo [Decreto-Lei n.º 92/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2008-448951), de 3 de junho;
+ii) [nome] Ria Formosa - Sociedade para a Requalificação e Valorização da Ria Formosa, S. A., constituída pelo [Decreto-Lei n.º 92/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2008-448951), de 3 de junho;
 
-iii) Polis Litoral Norte - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A., constituída pelo [Decreto-Lei n.º 231/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2008-440549), de 28 de novembro;
+iii) [nome] - Sociedade para a Requalificação e Valorização do Litoral Norte, S. A., constituída pelo [Decreto-Lei n.º 231/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2008-440549), de 28 de novembro;
 
-iv) Polis Litoral Ria de Aveiro - Sociedade para a Requalificação e Valorização da Ria de Aveiro, S. A., constituída pelo [Decreto-Lei n.º 11/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2009-397328), de 12 de janeiro;
+iv) [nome] - Sociedade para a Requalificação e Valorização da Ria de Aveiro, S. A., constituída pelo [Decreto-Lei n.º 11/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2009-397328), de 12 de janeiro;
 
-v) Polis Litoral Sudoeste - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina, S. A., constituída pelo [Decreto-Lei n.º 244/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2009-490400), de 22 de setembro;
+v) [nome] - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina, S. A., constituída pelo [Decreto-Lei n.º 244/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2009-490400), de 22 de setembro;
 
 vi) Viana Polis - Sociedade para o Desenvolvimento do Programa Polis em Viana do Castelo, S. A., constituída pelo [Decreto-Lei n.º 186/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2000-340611), de 11 de agosto;
 

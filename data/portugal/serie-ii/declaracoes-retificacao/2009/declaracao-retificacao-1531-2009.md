@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1531/2009
 
-No aviso (extracto) n.º 10402/2009, publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2009, foi indicado, por lapso, o seguinte: "...Francisco Augusto Pimenta Soares, na categoria de Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 16 de Janeiro. Assim, onde se lê: "...Francisco Augusto Pimenta Soares, na categoria de Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 16 de Janeiro", deve ler-se: "Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 01 de Janeiro de 2009".
+No aviso (extracto) n.º 10402/2009, publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2009, foi indicado, por lapso, o seguinte: "...[nome], na categoria de Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 16 de Janeiro. Assim, onde se lê: "...[nome], na categoria de Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 16 de Janeiro", deve ler-se: "Coordenador Técnico, com a remuneração mensal de (euro)1.156,85, com efeitos a 01 de Janeiro de 2009".
 
 2 de Junho de 2009. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

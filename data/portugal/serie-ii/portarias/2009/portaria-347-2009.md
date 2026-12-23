@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2040764:por
 title: Portaria n.º 347/2009
 short_title: null
-summary: Condecoração do tenente-coronel António de Castro Henriques
+summary: Condecoração do tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 347/2009
 
-Atento o louvor concedido pelo director da Polícia Judiciária Militar ao tenente-coronel TM, NIM 00471077, António de Castro Henriques, em 2 de Fevereiro de 2007;
+Atento o louvor concedido pelo director da Polícia Judiciária Militar ao tenente-coronel TM, NIM [número], [nome], em 2 de Fevereiro de 2007;
 
-Considerando que os serviços prestados pelo tenente-coronel TM, NIM 00471077, António de Castro Henriques, satisfazem os requisitos expressos nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo tenente-coronel TM, NIM [número], [nome], satisfazem os requisitos expressos nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director da Polícia Judiciária Militar, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 2.ª classe ao tenente-coronel TM, NIM 00471077, António de Castro Henriques.
+Concedo, sob proposta do director da Polícia Judiciária Militar, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 2.ª classe ao tenente-coronel TM, NIM [número], [nome].
 
 4 de Novembro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

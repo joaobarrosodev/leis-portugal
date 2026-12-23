@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim, em reunião ordinária de 01 de julho de 2026, o Conselho Diretivo do IGF
 
 3 - [...]
 
-4 - Em caso de ausência ou impedimento do Vogal, Luís Ribeiro, será substituído pela Vogal, Sara Ribeiro, ou na ausência desta pelo Vice-Presidente, Nelson Oliveira.»
+4 - Em caso de ausência ou impedimento do Vogal, [nome], será substituído pela Vogal, [nome], ou na ausência desta pelo Vice-Presidente, [nome].»
 
 2 - A presente deliberação produz efeitos imediatos.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ O Município de Vila Viçosa integra a região do Alentejo e pertence ao distrit
 
 A organização do transporte escolar constitui uma competência municipal, por força do disposto na alínea gg) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e foi concretizada através do [Decreto-Lei n.º 21/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), de 30 de janeiro, que define o Plano de Transporte Escolar como instrumento de planeamento municipal da oferta de serviço de transporte entre o local de residência dos alunos e os estabelecimentos da rede pública de ensino. Este diploma estabelece igualmente que o plano deve garantir a igualdade de oportunidades no acesso à educação, contemplando os alunos abrangidos por medidas de educação inclusiva.
 
-No Município de Vila Viçosa, o transporte escolar assenta em dois pilares complementares: por um lado, a utilização dos serviços regulares de transporte coletivo de passageiros, operados pela TAC Transportes do Alentejo Central, S. A., em percursos que ligam as freguesias de Bencatel, Pardais e São Romão à sede do concelho em cerca de 15 minutos; por outro lado, a realização de circuitos especiais com viaturas camarárias próprias, destinados a alunos provenientes de localidades sem acesso à rede regular, como Fonte Soeiro, Monte do Alfaval, Monte da Cavaleira e Quinta de Faria.
+No Município de Vila Viçosa, o transporte escolar assenta em dois pilares complementares: por um lado, a utilização dos serviços regulares de transporte coletivo de passageiros, operados pela TAC Transportes do Alentejo Central, S. A., em percursos que ligam as freguesias de Bencatel, Pardais e São Romão à sede do concelho em cerca de 15 minutos; por outro lado, a realização de circuitos especiais com viaturas camarárias próprias, destinados a alunos provenientes de localidades sem acesso à rede regular, como [nome], Monte do Alfaval, Monte da [nome].
 
 A publicação da [Portaria n.º 7-A/2024](https://diariodarepublica.pt/dr/detalhe/portaria/7-a-2024-836205473), de 5 de janeiro, veio universalizar a gratuitidade dos passes de transporte para todos os jovens estudantes até aos 23 anos de idade, nas modalidades Sub18+TP e Estudante Sub23+TP, eliminando na prática os encargos com passes escolares no contexto do ensino básico e secundário. Esta medida, conjugada com a [Lei n.º 82/2023](https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042), de 29 de dezembro, reforça o acesso das famílias ao sistema de transportes públicos sem custos diretos, pelo que o presente Regulamento não prevê, em regra, comparticipações municipais em passes.
 

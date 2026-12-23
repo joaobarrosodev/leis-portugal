@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -559,7 +561,7 @@ b) Na faixa de 400 m, referida na alínea anterior, são apenas permitidas explo
 
 1 - No concelho de Vila do Bispo constituem servidões administrativas as seguintes áreas:
 
-a) Áreas confinantes com as instalações da Estação Radionaval de Sagres e da Estação LORAN, assim definidas:
+a) Áreas confinantes com as instalações da Estação [nome], assim definidas:
 
 i) Área compreendida no círculo de 750 m de raio, com centro no edifício de recepção, anexo ao farol de Sagres;
 
@@ -605,7 +607,7 @@ i) Menir de Aspradantes (IIP).
 
 3 - São imóveis em vias de classificação, no concelho de Vila do Bispo:
 
-a) Conjunto de menires denominados «Pedra Escorregadia», «Casa do Francês», Amantes I», «Amantes II» e «Cerro do Camachão» (Despacho SEC/IPPC n.º 11 247, de 1 de Agosto de 1983);
+a) Conjunto de menires denominados «[nome]», «Casa do Francês», Amantes I», «Amantes II» e «Cerro do Camachão» (Despacho SEC/IPPC n.º 11 247, de 1 de Agosto de 1983);
 
 b) Casa do Infante [processo n.º 86/3 (021)];
 
@@ -945,7 +947,7 @@ Dois carros por fogo relativamente a moradias unifamiliares.
 
 ###### Artigo 27.º — Equipamentos
 
-São equipamentos os espaços afectos aos Parques de Campismo de Sagres e Salema e o de Golfe de Budens, identificados na planta de ordenamento.
+São equipamentos os espaços afectos aos Parques de Campismo de [nome] e o de Golfe de Budens, identificados na planta de ordenamento.
 
 ###### Artigo 28.º — Taxa municipal de urbanização
 
@@ -1405,7 +1407,7 @@ e) As obrigações de carácter financeiro são estabelecidas em conformidade co
 
 a) Intervenções de ordenamento em praias:
 
-1) Praia de Cabanas Velhas:
+1) [nome]:
 
 2) Praia da Boca do Rio;
 
@@ -1537,7 +1539,7 @@ Servidões das instalações de recolha e tratamento de resíduos sólidos
 
 Servidões das instalações radioeléctricas e telecomunicações
 
-Decreto-Lei n.º 48 270, de 11 de Março de 1968 (Estação Radionaval de Sagres e da Estação LORAN).
+Decreto-Lei n.º 48 270, de 11 de Março de 1968 (Estação [nome]).
 
 [Decreto-Lei n.º 46/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1991-507810), de 9 de Julho (Radiofaróis VOR/DME).
 

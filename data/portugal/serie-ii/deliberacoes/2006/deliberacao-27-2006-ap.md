@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 27/2006 - AP. - Por deliberação do conselho deste Hospital de 6 de Dezembro de 2005:
 
-Adriana Augusta Fraga Morais da Costa Pinheiro - nomeada, precedendo concurso, assistente administrativa especialista, escalão 1, índice 269, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, com efeitos a 20 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, assistente administrativa especialista, escalão 1, índice 269, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, com efeitos a 20 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Dezembro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

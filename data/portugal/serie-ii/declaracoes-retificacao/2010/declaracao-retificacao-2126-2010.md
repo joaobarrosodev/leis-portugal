@@ -4,7 +4,7 @@ id: pt:dre:2333393:por
 title: Declaração de Rectificação n.º 2126/2010
 short_title: null
 summary: Rectifica o despacho n.º 10305/2010, de 21 de Junho, que declara de utilidade pública o Clube Recreativo e Desportivo
-  de Trancoso, publicado no Diário da República, 2.ª série, n.º 118, de 21 de Junho de 2010
+  [nome], publicado no Diário da República, 2.ª série, n.º 118, de 21 de Junho de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

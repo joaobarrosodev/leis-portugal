@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 782/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Cristina Brás Sampaio Tavares, assistente administrativa - início em 6 de Setembro de 2004.
+[nome], assistente administrativa - início em 6 de Setembro de 2004.
 
 Centro de Saúde de Vila Flor:
 
-Maria do Carmo Firmino Tiago, assistente administrativa - início em 15 de Setembro de 2004.
+[nome], assistente administrativa - início em 15 de Setembro de 2004.
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Arnaldo António Pinto Pereira, assistente administrativo - início em 15 de Setembro de 2004.
+[nome], assistente administrativo - início em 15 de Setembro de 2004.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria de Lurdes Vieira Lopes Nunes, assistente administrativa - início em 25 de Outubro de 2004.
+[nome], assistente administrativa - início em 25 de Outubro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

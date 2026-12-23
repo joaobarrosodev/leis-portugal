@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2406932:por
 title: Deliberação n.º 3124/2008
 short_title: null
-summary: Nomeação como assistente graduado do Dr. José Manuel Lopes Almeida
+summary: Nomeação como assistente graduado do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 13 de Novembro de 2008:
 
-José Manuel Lopes de Almeida, nomeado assistente graduado de pneumologia em regime de trabalho de dedicação exclusiva, 1.º escalão/índice 145, com feitos a 4 de Agosto de 2007.
+[nome], nomeado assistente graduado de pneumologia em regime de trabalho de dedicação exclusiva, 1.º escalão/índice 145, com feitos a 4 de Agosto de 2007.
 
 20 de Novembro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

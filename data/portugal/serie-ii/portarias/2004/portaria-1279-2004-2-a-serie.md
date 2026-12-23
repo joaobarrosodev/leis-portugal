@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TPAA:
 
 Major:
 
-MAJG TPAA Q 063551-A, António Carlos Ramalho Fonseca, CRM.
+MAJG TPAA Q [número], [nome], CRM.
 
-Fica na situação de supranumerário em relação ao respectivo quadro especial, nos termos do n.º 1 do artigo 174.º do EMFAR, desde 1 de Outubro de 2003. A partir de 17 de Novembro de 2003, preenche a vaga em aberto pela transferência para o quadro PSI do MAJ TPAA 033972-F, António Alberto Rodrigues Surrador.
+Fica na situação de supranumerário em relação ao respectivo quadro especial, nos termos do n.º 1 do artigo 174.º do EMFAR, desde 1 de Outubro de 2003. A partir de 17 de Novembro de 2003, preenche a vaga em aberto pela transferência para o quadro [nome] [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 
-Fica colocado na respectiva lista de antiguidade à direita do MAJ TPAA 043695-L, Luís Alberto Ribeiro Nunes.
+Fica colocado na respectiva lista de antiguidade à direita do MAJ TPAA [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

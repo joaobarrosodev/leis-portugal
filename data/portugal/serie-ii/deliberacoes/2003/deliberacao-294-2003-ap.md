@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 294/2003 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 15 de Janeiro de 2003:
 
-Alcino José Grangeio Rodrigues Prata, António José dos Santos Gomes, José Alberto Fernandes e Manuel Pires Alpendre - nomeados definitivamente, por urgente conveniência de serviço, na categoria de operário principal, na profissão de fogueiro, do grupo de pessoal operário qualificado, do quadro de pessoal deste Hospital, a que corresponde o escalão 1, índice 197, da estrutura remuneratória da referida carreira, considerando-se exonerados das anteriores categorias na data da nomeação, com efeitos desde 15 de Janeiro de 2003.
+[nome], [nome], [nome] - nomeados definitivamente, por urgente conveniência de serviço, na categoria de operário principal, na profissão de fogueiro, do grupo de pessoal operário qualificado, do quadro de pessoal deste Hospital, a que corresponde o escalão 1, índice 197, da estrutura remuneratória da referida carreira, considerando-se exonerados das anteriores categorias na data da nomeação, com efeitos desde 15 de Janeiro de 2003.
 
 16 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

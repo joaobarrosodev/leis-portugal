@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 151/2002 (2.ª série)
 
-Portaria n.º 151/2002 (2.ª série). - Louvo o coronel capelão (04980761) António Francisco Gonçalves Simões, ao deixar as funções de adjunto da chefia da CSARFA/MDN por atingir o limite de idade no activo, pela dedicação inteira às múltiplas tarefas do referido cargo e pelos critérios superiores que orientaram, desde o primeiro momento, o seu exercício sacerdotal.
+Portaria n.º 151/2002 (2.ª série). - Louvo o coronel capelão ([número]) [nome], ao deixar as funções de adjunto da chefia da CSARFA/MDN por atingir o limite de idade no activo, pela dedicação inteira às múltiplas tarefas do referido cargo e pelos critérios superiores que orientaram, desde o primeiro momento, o seu exercício sacerdotal.
 
-Releve-se que a vida do capelão António Francisco Gonçalves Simões foi consagrada praticamente sempre às Forças Armadas Portuguesas, com particularidade ao ramo do Exército. Após três anos de trabalho na diocese do Funchal, de que é originário, frequentou o primeiro curso de capelães em Agosto-Setembro de 1967, por indicação do seu bispo.
+Releve-se que a vida do capelão [nome] foi consagrada praticamente sempre às Forças Armadas Portuguesas, com particularidade ao ramo do Exército. Após três anos de trabalho na diocese do Funchal, de que é originário, frequentou o primeiro curso de capelães em Agosto-Setembro de 1967, por indicação do seu bispo.
 
 De 1968-1970 e 1971-1973 teve duas comissões de serviço, respectivamente, em Angola e Moçambique, tendo sido colocado no ano intermédio, na Guarnição de Elvas. Posteriormente, desempenhou funções de capelania no CISMI de Tavira, em 1973, na Guarnição Militar da Madeira, em 1975, na Escola Prática de Infantaria, em Mafra, em 1982, donde transitou, após nove anos, para a Capelania-Mor das Forças Armadas (EMGFA), onde foi secretário da Cúria Castrense.
 
@@ -96,12 +98,12 @@ As suas capacidades de trabalho, persistência e dinamismo infatigáveis, aliada
 
 Destacam-se a atenção e saber com que sempre acompanhou os vários aspectos de documentação da Capelania-Mor, com particular relevância para a análise dos Estatutos do Ordinariato Castrense e dos requisitos da autonomia do mesmo Ordinariato e para tudo o que se prendeu com a tomada de posse do bispo das Forças Armadas e de segurança.
 
-Foi sempre da sua responsabilidade a coordenação nacional das peregrinações militares internacional e nacional, respectivamente, aos Santuários de Lourdes e de Fátima, do encontro anual dos capelães em exercício e da reunião do apostolado militar internacional (AMI).
+Foi sempre da sua responsabilidade a coordenação nacional das peregrinações militares internacional e nacional, respectivamente, aos [nome], do encontro anual dos capelães em exercício e da reunião do apostolado militar internacional (AMI).
 
 Assinalam-se ainda a direcção do jornal Centurião, publicação do Ordinariato Castrense, e dos serviços litúrgicos da Igreja da Memória.
 
-Pelo trabalho desenvolvido e pelas altas qualidades testemunhadas na sua efectivação é o coronel capelão António Francisco Gonçalves Simões merecedor deste público louvor, devendo ser considerados os seus serviços prestados como extraordinários, relevantes e distintos.
+Pelo trabalho desenvolvido e pelas altas qualidades testemunhadas na sua efectivação é o coronel capelão [nome] merecedor deste público louvor, devendo ser considerados os seus serviços prestados como extraordinários, relevantes e distintos.
 
-Assim, manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel capelão António Francisco Gonçalves Simões.
+Assim, manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel capelão [nome].
 
 18 de Janeiro de 2002. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

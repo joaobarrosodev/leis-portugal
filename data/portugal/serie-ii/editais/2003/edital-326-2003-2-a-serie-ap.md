@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ O presente Regulamento constitui actualização do existente Código de Posturas
 
 Este Regulamento pretende dotar o município de um instrumento que possibilite a definição das responsabilidades de todos os intervenientes na gestão de resíduos sólidos urbanos e higiene urbana e que são a autarquia, os cidadãos residentes e visitantes e os agentes económicos.
 
-O presente Regulamento pretende adequar a mudança de atitudes de todos os intervenientes nesta área, devido à crescente consciencialização ambiental e de cidadania, à realidade do País e da região dado que o município de Albufeira integra o sistema multimunicipal de valorização e tratamento de resíduos sólidos, mais concretamente o subsistema de valorização e tratamento de resíduos sólidos do Barlavento Algarvio, cuja gestão compete à ALGAR - Valorização e Tratamento de Resíduos Sólidos Urbanos, e que inclui os municípios de Albufeira, Aljezur, Lagoa, Lagos, Monchique, Portimão, Silves e Vila do Bispo; deste sistema constam um aterro sanitário, três estações de transferência e estações de triagem e respectivos equipamentos bem como os equipamentos de recolha selectiva.
+O presente Regulamento pretende adequar a mudança de atitudes de todos os intervenientes nesta área, devido à crescente consciencialização ambiental e de cidadania, à realidade do País e da região dado que o município de Albufeira integra o sistema multimunicipal de valorização e tratamento de resíduos sólidos, mais concretamente o subsistema de valorização e tratamento de resíduos sólidos do [nome], cuja gestão compete à ALGAR - Valorização e Tratamento de Resíduos Sólidos Urbanos, e que inclui os municípios de Albufeira, Aljezur, Lagoa, Lagos, Monchique, Portimão, Silves e Vila do Bispo; deste sistema constam um aterro sanitário, três estações de transferência e estações de triagem e respectivos equipamentos bem como os equipamentos de recolha selectiva.
 
 A aprovação e entrada em vigor deste Regulamento, permitirá à Câmara Municipal de Albufeira enquadrar-se de forma mais decisiva e determinada na actual tendência para a sustentabilidade dos sistemas e qualidade de vida de toda a população.
 
@@ -600,7 +602,7 @@ O horário de deposição de resíduos sólidos urbanos será definido pela Câm
 
 2 - A utilização dos equipamentos definidos no número anterior é exclusivamente destinada aos produtores domésticos e pequenos produtores não domésticos.
 
-3 - Os grandes produtores de materiais recicláveis são responsáveis pela gestão dos mesmos, podendo utilizar os ecocentros localizados na estação de transferência de Albufeira (Escarpão), ecocentro de Albufeira e no aterro sanitário do Barlavento Algarvio.
+3 - Os grandes produtores de materiais recicláveis são responsáveis pela gestão dos mesmos, podendo utilizar os ecocentros localizados na estação de transferência de Albufeira (Escarpão), ecocentro de Albufeira e no aterro sanitário do [nome].
 
 4 - A Câmara Municipal de Albufeira, mediante proposta da entidade gestora, poderá definir sistemas complementares de recolha selectiva a implementar em zonas específicas do município, que serão fixadas por edital.
 
@@ -818,7 +820,7 @@ A recolha, transporte, armazenagem, eliminação ou utilização dos resíduos s
 
 1 - À Câmara Municipal de Albufeira, cabe, após parecer da entidade gestora, decidir o tratamento, eliminação e valorização dos resíduos sólidos urbanos e equiparados a RSD, bem como de outros resíduos não urbanos integrados no sistema municipal, de acordo com as normas de defesa da saúde pública e sem utilizar processos ou métodos susceptíveis de prejudicar o ambiente.
 
-2 - No quadro do subsistema de valorização e tratamento de resíduos sólidos do Barlavento Algarvio, a solução existente para a eliminação de resíduos é constituída pela estação de transferência de RSU de Albufeira, localizada no Escarpão, freguesia de Paderne, e pelo aterro sanitário de Porto de Lagos, no concelho de Portimão.
+2 - No quadro do subsistema de valorização e tratamento de resíduos sólidos do [nome], a solução existente para a eliminação de resíduos é constituída pela estação de transferência de RSU de Albufeira, localizada no Escarpão, freguesia de Paderne, e pelo aterro sanitário de Porto de Lagos, no concelho de Portimão.
 
 ### CAPÍTULO VII — Tarifas
 

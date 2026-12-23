@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 1649/2000 - AP. - Por deliberação de 6 de Julho de 2000 do 
 
 Autorizada a passagem ao regime de horário acrescido, até 14 de Julho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Hercília Carvalho Ferreira.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

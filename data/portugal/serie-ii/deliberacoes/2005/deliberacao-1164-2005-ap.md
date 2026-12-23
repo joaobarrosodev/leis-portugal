@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1164/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 22 de Fevereiro de 2005, proferida por competência própria:
 
-José Amaro Mira Cabaço, chefe de serviço de patologia clínica da careira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reconduzido no cargo de director de serviço de patologia clínica, em regime de comissão de serviço, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos a partir de 12 de Janeiro de 2005 e pelo período de três anos.
+[nome], chefe de serviço de patologia clínica da careira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - reconduzido no cargo de director de serviço de patologia clínica, em regime de comissão de serviço, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos a partir de 12 de Janeiro de 2005 e pelo período de três anos.
 
 4 de Março de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

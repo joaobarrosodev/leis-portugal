@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 673/2001 - AP. - Por deliberação do conselho de administração de 22 de Fevereiro de 2001:
 
-José Luís Fernandes Martins Luzio, assistente de medicina interna do quadro de pessoal deste Hospital - concedido, ao abrigo da alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, o regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a 1 de Abril de 2001. Considera-se sem efeito a publicação inserta, sobre o mesmo assunto, no apêndice n.º 26 ao Diário da República, 2.ª série, n.º 43, de 23 de Fevereiro de 2001.
+[nome], assistente de medicina interna do quadro de pessoal deste Hospital - concedido, ao abrigo da alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, o regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a 1 de Abril de 2001. Considera-se sem efeito a publicação inserta, sobre o mesmo assunto, no apêndice n.º 26 ao Diário da República, 2.ª série, n.º 43, de 23 de Fevereiro de 2001.
 
 12 de Março de 2001. - O Administrador-Delegado, José António Albino Gonçalves e Silva.

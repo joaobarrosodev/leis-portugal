@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2412/2005 - AP. - Por deliberação de 30 de Março de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Carla Maria Couto Pereira Carvalho, Celeste Conceição Machado Pacheco, Deolinda Jesus Costa Pedrosa Silva, Marisa Susana Silva Guimarães e Rui Fernando Pacheco Sousa, assistentes administrativos do Centro de Saúde de Negrelos - ratificadas as renovações dos contratos de trabalho a termo certo, celebrados pelos períodos de três meses, com a Administração Regional de Saúde, Sub-Região de Saúde do Porto, com início em 1 de Janeiro de 2005.
+[nome], [nome], [nome], [nome], assistentes administrativos do Centro de Saúde de Negrelos - ratificadas as renovações dos contratos de trabalho a termo certo, celebrados pelos períodos de três meses, com a Administração Regional de Saúde, Sub-Região de Saúde do Porto, com início em 1 de Janeiro de 2005.
 
 30 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

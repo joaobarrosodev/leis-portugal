@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -352,7 +354,7 @@ b) Terem a situação fiscal regularizada, bem como os registos devidos, nomeada
 
 c) Terem as condições de habitabilidade necessárias ao cumprimento do fim a que se destinam;
 
-d) Terem autorização de utilização para habitação, salvo se legalmente dispensado por ter sido inscrito na matriz antes de 1951 e não tiver, entretanto, sido objeto de intervenção de reabilitação urbana que obrigue à obtenção de licença de utilização;
+d) Terem autorização de utilização para habitação, salvo se legalmente dispensado por ter sido inscrito na matriz antes de [número] e não tiver, entretanto, sido objeto de intervenção de reabilitação urbana que obrigue à obtenção de licença de utilização;
 
 e) Disporem de certificado energético;
 
@@ -396,7 +398,7 @@ a) Identificação dos proprietários, usufrutuários ou superficiários do imó
 
 b) Morada do imóvel, com indicação do número de descrição de registo predial e de matriz predial;
 
-c) Indicação do número de autorização de utilização e data de emissão, ou indicação de que o imóvel se encontra dispensado de licença de utilização por ter sido inscrito na matriz antes de 1951, juntando-se documento comprovativo;
+c) Indicação do número de autorização de utilização e data de emissão, ou indicação de que o imóvel se encontra dispensado de licença de utilização por ter sido inscrito na matriz antes de [número], juntando-se documento comprovativo;
 
 d) Indicação da classificação energética atribuída ao imóvel e estado de conservação;
 

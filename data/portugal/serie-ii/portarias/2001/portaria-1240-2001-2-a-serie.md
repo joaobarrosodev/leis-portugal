@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1240/2001 (2.ª série)
 
-Portaria n.º 1240/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de primeiro-tenente da mesma classe, de acordo com a alínea a) do n.º 1 do artigo 176.º do EMFAR, e alínea d) do artigo 217.º do mesmo Estatuto, a 7100197, segundo-tenente da classe de farmacêuticos navais Isabel Maria da Silva Alves (no quadro), que satisfaz as condições gerais e especiais da promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 27 de Junho de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocada no 1.º escalão do novo posto.
+Portaria n.º 1240/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de primeiro-tenente da mesma classe, de acordo com a alínea a) do n.º 1 do artigo 176.º do EMFAR, e alínea d) do artigo 217.º do mesmo Estatuto, a [número], segundo-tenente da classe de farmacêuticos navais [nome] (no quadro), que satisfaz as condições gerais e especiais da promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 27 de Junho de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocada no 1.º escalão do novo posto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 7100196, primeiro-tenente da classe de farmacêuticos navais Helena Maria Garcia Fernandes.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número], primeiro-tenente da classe de farmacêuticos navais [nome].
 
 3 de Julho de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

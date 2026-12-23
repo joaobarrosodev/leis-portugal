@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1111/2009
 
-Para os devidos efeitos se rectifica o [Aviso n.º 8165/2009](https://diariodarepublica.pt/dr/detalhe/aviso/8165-2009-1684072), inserido no Diário da República n.º 73, 2.ª Série de 15 de Abril de 2009, a página, 15347, pelo que onde se lê «Maria Manuela Cristóvão Dias, Assistente Técnica da Secção de Pessoal da Faculdade de Arquitectura da UTL» deve ler-se «Graça Maria Pissarra Fernandes, Chefe de Divisão de Apoio à Gestão do Instituto Superior de Agronomia da UTL».
+Para os devidos efeitos se rectifica o [Aviso n.º 8165/2009](https://diariodarepublica.pt/dr/detalhe/aviso/8165-2009-1684072), inserido no Diário da República n.º 73, 2.ª Série de 15 de Abril de 2009, a página, [número], pelo que onde se lê «[nome], Assistente Técnica da Secção de Pessoal da Faculdade de Arquitectura da UTL» deve ler-se «[nome], Chefe de Divisão de Apoio à Gestão do Instituto Superior de Agronomia da UTL».
 
 16 de Abril de 2009. - O Presidente do Conselho Directivo, Francisco Gentil Berger.
 

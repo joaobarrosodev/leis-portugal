@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do conselho de administração deste Centro Hospitalar em 8 de Fevereiro de 2007, foram nomeadas as seguintes enfermeiras-chefes com efeitos a 19 de Fevereiro de 2007:
 
-Maria Angelina Gomes Ferreira Barros Vieira, enfermeira-chefe, 6.º escalão, índice 290.
+[nome], enfermeira-chefe, 6.º escalão, índice 290.
 
-Maria Manuela Martins Rocha Ferraz, enfermeira-chefe, 6.º escalão, índice 290.
+[nome], enfermeira-chefe, 6.º escalão, índice 290.
 
-Maria Paula Fernandes Marques, enfermeira-chefe, 6.º escalão, índice 290.
+[nome], enfermeira-chefe, 6.º escalão, índice 290.
 
-Paula Cristina Sá Rangel, enfermeira-chefe, 2.º escalão, índice 195.
+[nome], enfermeira-chefe, 2.º escalão, índice 195.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

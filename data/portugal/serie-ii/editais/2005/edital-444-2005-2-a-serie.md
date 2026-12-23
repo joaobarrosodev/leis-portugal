@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 444/2005 (2.ª série)
 
-Edital n.º 444/2005 (2.ª série). - O Doutor Adriano Pimpão, professor catedrático e reitor da Universidade do Algarve, faz saber, nos termos dos artigos 15.º, 17.º, 20.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 444/2005 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade do Algarve, faz saber, nos termos dos artigos 15.º, 17.º, 20.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Está aberto concurso documental, pelo prazo de 30 dias, para efeito de recrutamento de um professor-adjunto para o provimento de um lugar na área científica de Gestão, grupo disciplinar de Contabilidade, do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve, aprovado pela [Portaria n.º 367/96](https://diariodarepublica.pt/dr/detalhe/portaria/367-1996-406701), de 19 de Agosto, a que poderão concorrer licenciados em Gestão de Empresas com mestrado em Ciências Económicas e Empresariais, ampla experiência no ensino da Contabilidade, experiência de docência no ensino politécnico e que estejam nas seguintes condições:
 
@@ -160,13 +162,13 @@ g) Trabalhos de investigação, técnicos ou didácticos realizados - os element
 
 8 - Constituição do júri - o júri tem a seguinte constituição:
 
-a) Presidente - Professora-coordenadora Maria Fernanda Ludovina Inácio Matias;
+a) Presidente - Professora-coordenadora [nome];
 
 b) Vogais efectivos:
 
-Professor-coordenador Ludgero dos Santos Sequeira;
+Professor-coordenador [nome];
 
-Professor-adjunto Joaquim Santana Fernandes.
+Professor-adjunto [nome].
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

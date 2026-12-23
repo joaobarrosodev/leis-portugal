@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Regulamento do Departamento de Ciências e Engenharia de Biossistemas (DCEB)
 
-Considerando que o regimento de cada Departamento é elaborado pelo Conselho Coordenador, aprovado pelo Conselho de Departamento e homologado pelo Presidente do Instituto Superior de Agronomia (ISA), nos termos do n.º 11 dos Estatutos ISA, homologados pelo [Despacho n.º 2968/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2968-2018-114903908), de 5 de março, publicados no Diário da República, 2.ª série, n.º 58, de 22 de março;
+Considerando que o regimento de cada Departamento é elaborado pelo Conselho Coordenador, aprovado pelo Conselho de Departamento e homologado pelo Presidente do Instituto Superior de Agronomia (ISA), nos termos do n.º 11 dos [nome], homologados pelo [Despacho n.º 2968/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2968-2018-114903908), de 5 de março, publicados no Diário da República, 2.ª série, n.º 58, de 22 de março;
 
 Considerando que o presente Regulamento foi elaborado pelo Conselho Coordenador do DCEB em 3 de dezembro de 2018 e aprovado em Conselho do Departamento em 9 de junho de 2019;
 
@@ -339,7 +341,7 @@ b) Gerir os meios materiais afetos à Secção.
 
 ###### Artigo 9.º — Meios Humanos e Materiais
 
-O Departamento gere os meios humanos e materiais, considerados necessários para o eficiente desempenho de todas as suas atividades, afetos pelo Presidente do ISA e Conselho de Gestão.
+O Departamento gere os meios humanos e materiais, considerados necessários para o eficiente desempenho de todas as suas atividades, afetos pelo Presidente do [nome] de Gestão.
 
 ###### Artigo 10.º — Revisão do Regulamento
 
@@ -383,7 +385,7 @@ Mestrado em Engenharia de Viticultura e Enologia
 
 Mestrado MESAT - Sistemas Agrários Tropicais: Produção, Sociedade e Políticas
 
-Mestrado Vinifera EuroMaster
+Mestrado [nome]
 
 3.º ciclo
 

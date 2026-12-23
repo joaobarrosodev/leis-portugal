@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,17 +224,17 @@ h) Três exemplares do curriculum vitae detalhado, dactilografado a dois espaço
 
 16 - O júri tem a seguinte composição:
 
-Presidente - Maria Helena Pimentel, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Maria Augusta Pereira da Mata, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria José Almendra Rodrigues Gomes, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-Maria Gorete de Jesus Baptista Martins, professora-adjunta. Maria Augusta Romão da Veiga Branco, professora-adjunta.
+[nome], professora-adjunta. [nome], professora-adjunta.
 
 Todos os elementos do júri pertencem ao quadro de pessoal da Escola Superior de Saúde de Bragança, do IPB.
 

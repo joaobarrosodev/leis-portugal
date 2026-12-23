@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ i) Cinco Saxs: Reed 1 (Alto, Soprano, Clarinete, Flauta); Reed 2 (Alto, Soprano,
 
 ii) Secção Rítmica: Vibrafone, Piano, Guitarra, Contrabaixo e Bateria;
 
-g) Na categoria de Música Erudita utilizar, obrigatoriamente, 1 Flauta/Flautim; 1 Oboé/Corne Inglês; 1 Clarinete Bb/Baixo; 1 Saxofone Soprano/Alto; 1 Fagote; 1 Trompa; 1 Trompete/Fliscorne; 1 Trombone; 1 Eufónio; 1 Tuba; 2 Percussionistas (Marimba, Vibrafone, Glockenspiel, Xilofone, Acessórios);
+g) Na categoria de Música Erudita utilizar, obrigatoriamente, 1 Flauta/Flautim; 1 Oboé/[nome]; 1 Clarinete Bb/Baixo; 1 Saxofone Soprano/Alto; 1 Fagote; 1 Trompa; 1 Trompete/Fliscorne; 1 Trombone; 1 Eufónio; 1 Tuba; 2 Percussionistas (Marimba, Vibrafone, Glockenspiel, Xilofone, Acessórios);
 
 h) As partituras e partes a concurso devem ser apresentadas obrigatoriamente em formato digital PDF, em suporte Pen Drive ou CD, e, facultativamente, em maquete áudio em mp3, wav ou outro, gerada em software;
 

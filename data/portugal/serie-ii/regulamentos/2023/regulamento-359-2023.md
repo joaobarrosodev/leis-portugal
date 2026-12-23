@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -500,7 +502,7 @@ c) Definir e manter atualizadas as modalidades do serviço turístico oferecido 
 
 d) Apresentar propostas que permitam a racionalização dos meios disponíveis e a construção progressiva de uma estrutura eficiente que assegure resposta de elevada qualidade na oferta turística;
 
-e) Promover as potencialidades da visita turística ao Paço das Escolas e intensificar a articulação de proximidade com os restantes espaços turísticos da UC e da Alta;
+e) Promover as potencialidades da visita turística ao [nome] e intensificar a articulação de proximidade com os restantes espaços turísticos da UC e da Alta;
 
 f) Programar e desenvolver novos produtos turísticos, bem como atividades e eventos relacionados, designadamente exposições e seminários temáticos, em articulação com as entidades do setor e com o turismo da cidade, da região centro e do país;
 

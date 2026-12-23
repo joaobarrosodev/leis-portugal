@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3476075:por
 title: Resolução n.º 3/2011
 short_title: null
-summary: Renova o mandato do licenciado António Abel Sancho Pontes Correia no cargo de vogal do conselho directivo do Instituto
-  de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP)
+summary: Renova o mandato do licenciado [nome] no cargo de vogal do conselho directivo do Instituto de Gestão da Tesouraria
+  e do Crédito Público, I. P. (IGCP)
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Resolução n.º 3/2011
 
-Considerando o decurso do mandato do vogal do conselho directivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP), licenciado António Abel Sancho Pontes Correia, para o qual foi designado pela [Resolução n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/resolucao/12-2007-1152818) (2.ª série), de 2 de Abril;
+Considerando o decurso do mandato do vogal do conselho directivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP), licenciado [nome], para o qual foi designado pela [Resolução n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/resolucao/12-2007-1152818) (2.ª série), de 2 de Abril;
 
 Estabelecendo o n.º 2 do artigo 7.º dos Estatutos do IGCP, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, alterado pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, [86/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2007-520442), de 29 de Março, [273/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2007-636406), de 30 de Julho, e [69-A/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-a-2009-689576), de 24 de Março, que o presidente e os demais membros do conselho directivo do IGCP são nomeados pelo Conselho de Ministros, sob proposta do Ministro das Finanças, para mandatos de três anos, renováveis por iguais períodos;
 
@@ -127,7 +129,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 7.º dos Estatutos do Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP), aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, alterado pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, [86/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2007-520442), de 29 de Março, [273/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2007-636406), de 30 de Julho, e [69-A/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-a-2009-689576), de 24 de Março, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar o mandato, sob proposta do Ministro de Estado e das Finanças, do licenciado António Abel Sancho Pontes Correia no cargo de vogal do conselho directivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP).
+1 - Renovar o mandato, sob proposta do Ministro de Estado e das Finanças, do licenciado [nome] no cargo de vogal do conselho directivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP).
 
 2 - Determinar que a presente resolução produz efeitos a 1 de Fevereiro de 2011.
 

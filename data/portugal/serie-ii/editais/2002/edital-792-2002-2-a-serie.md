@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,19 +192,19 @@ g) Nota biográfica.
 
 12 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Ernestina Maria Veríssimo Batoca da Silva, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
 Vogais efectivos:
 
-Maria Jacinta de Andrade Lopes Bordalo Junqueiro, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
-Amarílis Pereira Rocha, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 Vogais suplentes:
 
-Manuela Maria da Conceição Ferreira, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
-Emília de Carvalho Coutinho, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

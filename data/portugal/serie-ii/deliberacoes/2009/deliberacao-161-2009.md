@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 23 de Dezembro de 2008, foram nomeados por urgente conveniência de serviço com efeitos a 31 de Dezembro de 2008, na categoria de assistente administrativo especialista, precedente concurso n.º 05/08, Interno de Acesso Limitado para provimento de 11 lugares na categoria de assistente administrativo especialista, da carreira de Assistente Administrativo, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª série de 1 de Abril.
 
-Carla Patrícia Miguel Monteiro Mesquita - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Maria da Paz Silva Braz Frieza - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Maria Palmira Moreira Assunção Dias Estácio - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Miguel de Sousa Alemão Rebelo - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Rui Guerreiro Vicente - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Cármen Maria da Silva Gomes Sales - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Ana Amélia Reis Deus Almeida Santos Vassal - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Maria de Lurdes Boto Jesus Silva - escalão 2, índice 280
+[nome] - escalão 2, índice 280
 
-António Manuel Antunes Meireles Pimenta - escalão 2, índice 280
+[nome] - escalão 2, índice 280
 
-Maria João Ventura Almeida Serrano - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
-Maria Bernardete Duarte Marreiros José - escalão 1, índice 269
+[nome] - escalão 1, índice 269
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

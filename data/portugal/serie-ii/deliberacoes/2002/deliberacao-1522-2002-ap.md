@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1522/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Junho de 2002:
 
-José Pereira Ferreira e Maria de Fátima Esteves Mesquita Ramos - tansitam, ao abrigo da aplicação do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, para auxiliares de acção médica principal do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Julho de 2000. (Isenta de fiscalização prévia.)
+[nome] - tansitam, ao abrigo da aplicação do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, para auxiliares de acção médica principal do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Julho de 2000. (Isenta de fiscalização prévia.)
 
 17 de Junho de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

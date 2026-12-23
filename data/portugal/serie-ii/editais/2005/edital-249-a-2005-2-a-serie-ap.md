@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 249-A/2005 (2.ª série) - AP. - Publicidade de adjudicações de ob
 
 Para constar se publica o presente edital no Diário da República, 2.ª série, e outros de igual teor, que vão ser afixados nos locais do costume.
 
-E eu, Fernando Paulo Serra Barreiros, chefe da Divisão de Assuntos Jurídicos, em substituição da directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], chefe da Divisão de Assuntos Jurídicos, em substituição da directora do Departamento de Administração Geral, o subscrevi.
 
 31 de Março de 2005. - A Presidente, Maria da Luz Rosinha.
 

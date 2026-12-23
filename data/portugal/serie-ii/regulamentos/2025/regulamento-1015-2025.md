@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Em 17 de agosto de 2023 sofreu uma correção material nas áreas de cedências,
 
 O Plano em causa foi elaborado tendo em vista a reconversão de uma área urbana de génese ilegal (AUGI), sob o sistema de execução de iniciativa municipal e sem apoio da administração conjunta, dado o prédio urbano onde se localiza a área de intervenção do Plano ser propriedade do Município de Odemira.
 
-O prédio urbano inscrito na matriz predial urbana da freguesia da Longueira/Almograve sob o artigo 876 foi adquirido pelo Município de Odemira em 28 de outubro de 1992, com o objetivo único de resolução de uma área alvo de fracionamento clandestino, tendo a entrada em vigor do Plano Diretor Municipal de Odemira permitido a criação de uma área urbanizada para construção.
+O prédio urbano inscrito na matriz predial urbana da freguesia da Longueira/Almograve sob o artigo [número] foi adquirido pelo Município de Odemira em 28 de outubro de 1992, com o objetivo único de resolução de uma área alvo de fracionamento clandestino, tendo a entrada em vigor do Plano Diretor Municipal de Odemira permitido a criação de uma área urbanizada para construção.
 
 A operação de reparcelamento da área do Plano teve por base as parcelas iniciais do fracionamento clandestino, da qual resultaram lotes com implantações e lotes sem implantações.
 

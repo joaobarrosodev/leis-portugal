@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,26 +94,26 @@ validation:
 
 Deliberação n.º 258/2006. - Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 9 de Dezembro de 2005, nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com a nova redacção dada pelo artigo 1.º do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, foram os enfermeiros do quadro deste Hospital abaixo indicados promovidos a enfermeiros graduados, 1.º escalão, índice 128, a partir das datas adiante indicadas:
 
-Ana Filipa Borges Esperança Guia - 3 de Setembro de 2005.
+[nome] - 3 de Setembro de 2005.
 
-Ana Paula Marcos Afonso Rito - 14 de Novembro de 2005.
+[nome] - 14 de Novembro de 2005.
 
-Paula Cristina Antunes Bastos - 3 de Setembro de 2005.
+[nome] - 3 de Setembro de 2005.
 
-Rui Miguel Amador Monginho - 3 de Setembro de 2005.
+[nome] - 3 de Setembro de 2005.
 
-Sandra Teresa Lopes do Rosário - 3 de Setembro de 2005.
+[nome] - 3 de Setembro de 2005.
 
-Sofia Isabel M. Estevens Lopes - 3 de Setembro de 2005.
+[nome] - 3 de Setembro de 2005.
 
-Sónia Manuela Santos V. Morgado - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Sílvia Alves dos Santos - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Susana Margarida D. Domingos - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Tânia Iolanda Monteiro Tavares - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Vanda Maria Garcia Gomes - 10 de Outubro de 2005.
+[nome] - 10 de Outubro de 2005.
 
 6 de Fevereiro de 2006. - Pelo Conselho de Administração, a Enfermeira-Directora, Ana Soares.

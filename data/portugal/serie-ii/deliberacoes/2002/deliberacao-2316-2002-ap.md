@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2316/2002 - AP. - Por deliberação de 16 de Outubro de 2002 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Elizabete Conde Pinto Moura, enfermeira graduada do quadro da Unidade Local de Saúde de Matosinhos - nomeada, precedendo concurso, enfermeira especialista em enfermagem infantil e pediátrica, com efeitos reportados a 16 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro da Unidade Local de Saúde de Matosinhos - nomeada, precedendo concurso, enfermeira especialista em enfermagem infantil e pediátrica, com efeitos reportados a 16 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Novembro de 2002. - A Vogal Executiva, Cristina Fiúza Branco.

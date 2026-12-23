@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 3380/2009
 
-Na Sequência da deliberação tomada pela Câmara Municipal em reunião ordinária de 20/07/2009, em que foi deliberado adoptar a abertura por ajuste directo, ao abrigo do n.º 2 do artigo 1.º e do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, para a concretização do investimento relativo à Empreitada de "Construção do Centro Escolar de S. Julião/Tavarede", foram apresentadas no decorrer do prazo para apresentação das propostas, pelas entidades convidadas, nomeadamente "Ramos Catarino", A. Baptista de Almeida, S. A., e "Teixeira Duarte, S. A., listagens de erros e omissões e esclarecimentos, que foram aprovados pela Câmara Municipal em reunião de 2/12/2009, bem como a prorrogação de prazo de 45 dias para entrega das propostas para a referida empreitada.
+Na Sequência da deliberação tomada pela Câmara Municipal em reunião ordinária de 20/07/2009, em que foi deliberado adoptar a abertura por ajuste directo, ao abrigo do n.º 2 do artigo 1.º e do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, para a concretização do investimento relativo à Empreitada de "Construção do Centro Escolar de S. Julião/Tavarede", foram apresentadas no decorrer do prazo para apresentação das propostas, pelas entidades convidadas, nomeadamente "[nome]", [nome], S. A., e "[nome], S. A., listagens de erros e omissões e esclarecimentos, que foram aprovados pela Câmara Municipal em reunião de 2/12/2009, bem como a prorrogação de prazo de 45 dias para entrega das propostas para a referida empreitada.
 
 Figueira da Foz, 17 de Dezembro de 2009. - O Presidente da Câmara, João Ataíde.
 

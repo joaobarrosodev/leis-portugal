@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 707/2001. - Em cumprimento do n.º 34.º da secção VII do Regulamento dos Concursos de Provimento na Categoria de Assistente da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, torna-se pública a lista de classificação final, devidamente homologada por deliberação do conselho de administração de 3 de Abril de 2001, dos candidatos ao concurso de provimento a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 2001, rectificado no Diário da República, 2.ª série, n.º 34, de 9 de Fevereiro de 2001:
 
-1.º Dr.ª Maria Susana Barbosa Robalo Martins - 17,8 valores.
+1.º Dr.ª [nome] - 17,8 valores.
 
-2.º Dr. Mário José Bilhota Garcia Alves - 14,25 valores.
+2.º Dr. [nome] - 14,25 valores.
 
 Nos termos do n.º 35, secção VII, da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, os candidatos dispõem de 10 dias úteis a contar da data da publicação da lista de classificação final para recorrer, com efeito suspensivo, para a Ministra da Saúde, devendo o recurso ser apresentado ao conselho de administração deste Hospital.
 

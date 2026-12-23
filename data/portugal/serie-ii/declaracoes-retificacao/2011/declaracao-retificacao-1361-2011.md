@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «Composição do Júri:
 
-Presidente: Fernando Palma Gomes (Director)
+Presidente: [nome] (Director)
 
 Vogais efectivos:
 
-Rogério Inácio Teixeira (Subdirector)»
+[nome] (Subdirector)»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente: Rogério Inácio Teixeira (subdirector).
+Presidente: [nome] (subdirector).
 
 Vogais efectivos:
 
-José Alberto Antão Xarepe (assessor).»
+[nome] (assessor).»
 
 25 de Agosto de 2011. - O Director, Fernando da Palma Gomes.
 

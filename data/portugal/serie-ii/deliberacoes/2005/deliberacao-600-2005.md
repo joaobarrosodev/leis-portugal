@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 600/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 7 de Abril de 2005:
 
-Belmiro Manuel de Oliveira Marques, enfermeiro graduado do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu nos meses de Junho, Julho e Dezembro de 2005 e Janeiro e Fevereiro de 2006. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu nos meses de Junho, Julho e Dezembro de 2005 e Janeiro e Fevereiro de 2006. (Isento de visto do Tribunal de Contas.)
 
-8 de Abril de 2005. - O Adiministrador da Área de Recursos Humanos, Luís Botelho.
+8 de Abril de 2005. - O Adiministrador da Área de Recursos Humanos, [nome].

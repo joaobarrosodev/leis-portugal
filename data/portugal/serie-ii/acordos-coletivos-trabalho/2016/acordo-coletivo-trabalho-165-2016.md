@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Procede-se no presente ACEP à adoção do regime semanal do período normal de 
 
 Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município de Arcos de
 
-Valdevez, representado pelo Presidente da Câmara Municipal, Dr. João Manuel do Amaral Esteves, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de Mandatário.
+Valdevez, representado pelo Presidente da Câmara Municipal, Dr. João Manuel do Amaral Esteves, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por [nome], Vice-Secretário-Geral, na qualidade de Mandatário.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -879,7 +881,7 @@ João Manuel do Amaral Esteves na qualidade de Presidente da Câmara Municipal d
 
 Pela Associação Sindical
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral do SINTAP, na qualidade de Mandatário.
+[nome], Vice-Secretário Geral do SINTAP, na qualidade de Mandatário.
 
 Depositado em 14 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 48/2016, a fls. 10 do Livro n.º 2.
 

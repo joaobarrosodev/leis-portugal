@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Deliberação n.º 340/2004. - No propósito de agilizar os procedimentos admini
 
 1 - Quanto à realização das despesas:
 
-a) Conjuntamente, no presidente da Comissão de Coordenação e Desenvolvimento Regional do Norte, Dr. Arlindo Marques Cunha, e no vice-presidente, com competências delegadas na área de gestão administrativa e financeira, Dr. Manuel Moreira de Sampaio Pimentel Leitão, quando de valor superior a Euro 150 000;
+a) Conjuntamente, no presidente da Comissão de Coordenação e Desenvolvimento Regional do Norte, Dr. Arlindo Marques Cunha, e no vice-presidente, com competências delegadas na área de gestão administrativa e financeira, Dr. [nome], quando de valor superior a Euro 150 000;
 
-b) Conjuntamente, na vice-presidente substituta, nos termos do artigo 10.º, n.º 7, do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, Dr.ª Maria Hermínia Cabral de Oliveira, e no vice-presidente, com competências delegadas na área de gestão administrativa e financeira, Dr. Manuel Moreira de Sampaio Pimentel, quando de valor superior a Euro 150 000;
+b) Conjuntamente, na vice-presidente substituta, nos termos do artigo 10.º, n.º 7, do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, Dr.ª [nome], e no vice-presidente, com competências delegadas na área de gestão administrativa e financeira, Dr. [nome], quando de valor superior a Euro 150 000;
 
 c) No presidente, Dr. Arlindo Marques Cunha, até Euro 150 000;
 
-d) Num dos vice-presidentes, Dr.ª Maria Hermínia Cabral de Oliveira, Dr. Manuel Moreira de Sampaio Pimentel e Engenheiro António Jorge Guedes Marques, até Euro 50 000;
+d) Num dos vice-presidentes, Dr.ª [nome], Dr. [nome], até Euro 50 000;
 
-e) São ainda subdelegadas as competências relativas à aquisição de bens e serviços até Euro 10 000 na Dr.ª Teresa Maria Peres Ribeiro do Rosário e nas suas faltas e ausências no chefe da Divisão Financeira e de Controlo Orçamental da ex-Comissão de Coordenação da Região do Norte, Dr. José Manuel Tavares de Carvalho.
+e) São ainda subdelegadas as competências relativas à aquisição de bens e serviços até Euro [número] na Dr.ª [nome] e nas suas faltas e ausências no chefe da Divisão Financeira e de Controlo Orçamental da ex-Comissão de Coordenação da Região do Norte, Dr. [nome].
 
-2 - Quanto à realização dos pagamentos em dois membros do conselho administrativo, Dr. Arlindo Marques Cunha, Dr. Manuel Moreira de Sampaio Pimentel Leitão e Dr.ª Teresa Maria Peres Ribeiro do Rosário. Este último membro pode, nas suas faltas e ausências, ser substituído pelo seu substituto legal.
+2 - Quanto à realização dos pagamentos em dois membros do conselho administrativo, Dr. Arlindo Marques Cunha, Dr. [nome].ª [nome]. Este último membro pode, nas suas faltas e ausências, ser substituído pelo seu substituto legal.
 
-3 - Delegar no presidente, Dr. Arlindo Marques Cunha, ou no vice-presidente, Dr. Manuel Moreira de Sampaio Pimentel Leitão, a constituição do fundo de maneio.
+3 - Delegar no presidente, Dr. Arlindo Marques Cunha, ou no vice-presidente, Dr. [nome], a constituição do fundo de maneio.
 
 4 - Esta deliberação produz efeitos a partir da presente data.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:937405505:por
 title: Declaração n.º 142/2025/2
 short_title: null
-summary: Redução da zona de servidão non aedificandi do «Nó de ligação entre o IC2 e a EN 1, no ­Carregado, concelho de Alenquer».
+summary: Redução da zona de servidão non aedificandi do «Nó de ligação entre o IC2 e a EN 1, no Carregado, concelho de Alenquer».
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Para efeitos do disposto no n.º 16 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), aprovado pela [Lei n.º 34/2015](https://diariodarepublica.pt/dr/detalhe/lei/34-2015-67085601), de 27 de abril, declara-se que:
 
-1 - Após pronúncia da Infraestruturas de Portugal, S. A., na qualidade de administração rodoviária, da concessionária BCR - Brisa Concessão Rodoviária, S. A., e da Câmara Municipal de Alenquer, o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P., em reunião de 16/07/2025, deliberou aprovar, ao abrigo do n.º 15 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), publicado em anexo à [Lei n.º 34/2025](https://diariodarepublica.pt/dr/detalhe/lei/34-2025-913048478), de 27 de abril, a redução da zona de servidão non aedificandi, do Nó de ligação entre o IC2 e a EN 1, mantendo o estabelecido nas alíneas c), d) e parte da alínea e) do n.º 8 do artigo 32.º do EERRN.
+1 - Após pronúncia da Infraestruturas de Portugal, S. A., na qualidade de administração rodoviária, da concessionária BCR - [nome], S. A., e da Câmara Municipal de Alenquer, o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P., em reunião de 16/07/2025, deliberou aprovar, ao abrigo do n.º 15 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), publicado em anexo à [Lei n.º 34/2025](https://diariodarepublica.pt/dr/detalhe/lei/34-2025-913048478), de 27 de abril, a redução da zona de servidão non aedificandi, do Nó de ligação entre o IC2 e a EN 1, mantendo o estabelecido nas alíneas c), d) e parte da alínea e) do n.º 8 do artigo 32.º do EERRN.
 
 2 - A zona de servidão non aedificandi a que se refere o n.º 8 do artigo 32.º do EERRN do “Nó de ligação entre o IC2 e a EN 1, no Carregado, Concelho de Alenquer”, é a que consta da peça desenhada abaixo.
 

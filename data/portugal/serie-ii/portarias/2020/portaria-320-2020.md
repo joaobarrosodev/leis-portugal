@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ Casa que suporta a obra de arte de rua, realizada pela artista polaca NeSpoon na
 
 Casa Eva ou Casa Flórida, na Rua José da Cunha Taborda, 5 e 7;
 
-Casa projetada pelo Arquiteto Raul Lino, na Avenida Adolfo Portela, 14;
+Casa projetada pelo Arquiteto [nome], na Avenida Adolfo Portela, 14;
 
 iii) Em circunstâncias excecionais, podem ser demolidos:
 

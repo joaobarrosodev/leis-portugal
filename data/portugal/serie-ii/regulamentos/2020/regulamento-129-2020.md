@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ e) Hidromassagem.
 
 1.3 - Zona pavilhão (anexo 3):
 
-a) Pavilhão Ilídio Setúbal;
+a) Pavilhão [nome];
 
 b) Polidesportivo 1;
 
@@ -410,7 +412,7 @@ d) Pistas n.º 7 e 8 - 400 m Barreiras.
 
 3 - Todo o trabalho pliométrico, (com ou sem barreiras) deve ser realizado preferencialmente no relvado topo, no final da meta de chegada e junto à vala de água;
 
-4 - Os treinos de lançamentos (Peso, Disco, Dardo e Martelo), são realizados nos campos relvados 2 e 3, como forma de preservar o relvado do campo principal. Assim, o Peso, o Disco, o Dardo e o Martelo só podem ser arremessados no relvado principal durante a realização de competições oficiais de Atletismo;
+4 - Os treinos de lançamentos (Peso, Disco, [nome]), são realizados nos campos relvados 2 e 3, como forma de preservar o relvado do campo principal. Assim, o Peso, o Disco, o Dardo e o Martelo só podem ser arremessados no relvado principal durante a realização de competições oficiais de Atletismo;
 
 5 - Dentro da Pista de Atletismo, o atleta deve estar atento aos restantes utilizadores e comportar-se de forma a não prejudicar os treinos dos mesmos;
 
@@ -876,7 +878,7 @@ O disposto no presente regulamento específico tem por base o Regulamento Geral 
 
 1 - As instalações desportivas inseridas na Zona do Pavilhão (Anexo I) são:
 
-a) Pavilhão Ilídio Setúbal, constituído por:
+a) Pavilhão [nome], constituído por:
 
 Piso sintético 40 x 20 m, equipado para a prática de: Basquetebol, Futsal, Andebol, Ginástica, Ténis de Mesa, Voleibol, Badmiton;
 
@@ -888,7 +890,7 @@ c) Polidesportivo 2;
 
 d) Polidesportivo 3.
 
-2 - Esta zona possui um centro de atendimento ao público no Pavilhão Ilídio Setúbal.
+2 - Esta zona possui um centro de atendimento ao público no Pavilhão [nome].
 
 ###### Artigo 4.º — Outras Instalações
 
@@ -908,7 +910,7 @@ Sem prejuízo do disposto no artigo 5.º do regulamento geral do CD, o horário 
 
 a) De segunda a sexta-feira entre as 9 horas e as 13 horas e as 14 horas e as 23 horas.
 
-###### Artigo 6.º — Utilização da Pavilhão Ilídio Setúbal
+###### Artigo 6.º — Utilização da Pavilhão [nome]
 
 1 - Em caso de conflito de marcações as prioridades são estabelecidas de acordo com o definido no artigo 6.º do regulamento geral do CD.
 
@@ -1014,7 +1016,7 @@ Legenda dos equipamentos do Complexo Desportivo de Vila Real de Santo António:
 
 Zona Pavilhão
 
-1 - Pavilhão Ilídio Setúbal
+1 - Pavilhão [nome]
 
 2 - Polidesportivo 1
 

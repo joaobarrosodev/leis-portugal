@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 21/2014
 
-Por despacho do Ministro da Administração Interna, de 12 de novembro de 2013, o cabo de infantaria n.º 1910307, João Manuel Bento Niza, da Unidade Nacional de Trânsito da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho do Ministro da Administração Interna, de 12 de novembro de 2013, o cabo de infantaria n.º [número], [nome], da Unidade Nacional de Trânsito da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 26 de novembro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

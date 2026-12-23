@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,9 +124,9 @@ b) Biblioteca Anexa de S.Mamede (BASMI) - S. Mamede Infesta-Pólo;
 
 c) Biblioteca Itinerante de Matosinhos (BIM) - Carrinha;
 
-4 - A Biblioteca Municipal Florbela Espanca, a seguir designada BMFE, foi projectada pelo Arquitecto Alcino Soutinho. Actualmente situa-se em Matosinhos, cujo novo edifício foi inaugurado a 9 de Maio de 2005;
+4 - A Biblioteca Municipal Florbela Espanca, a seguir designada BMFE, foi projectada pelo [nome]. Actualmente situa-se em Matosinhos, cujo novo edifício foi inaugurado a 9 de Maio de 2005;
 
-5 - A Biblioteca, a seguir designada BASMI que funciona no edifício da Praça da Cidadania/Nova Centralidade de S. Mamede de Infesta, foi projectada pelo Arquitecto José Maria Quintas, Técnico da Câmara, tendo sido inaugurada em 1 de Dezembro de 2001;
+5 - A Biblioteca, a seguir designada BASMI que funciona no edifício da Praça da Cidadania/Nova Centralidade de S. Mamede de Infesta, foi projectada pelo [nome], Técnico da Câmara, tendo sido inaugurada em 1 de Dezembro de 2001;
 
 6 - A Biblioteca Itinerante de Matosinhos, a seguir designada por BIM, faz parte da Rede Concelhia de Bibliotecas, sendo desde 1994, um veículo descentralizador do Livro e da Leitura, indo ao encontro de escolas, de juntas de freguesias, de estabelecimentos prisionais e de outras instituições, nas 10 freguesias do concelho de Matosinhos.
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2337787:por
 title: Deliberação n.º 616/2012
 short_title: null
-summary: Consolidação da mobilidade interna na mesma categoria de Albino Miguel Palhares Santos Pereira, médico especialista
-  de medicina geral e familiar, do mapa de pessoal do ACES Pinhal Interior Norte I para o mapa de pessoal do ACES Baixo Mondego
-  I
+summary: Consolidação da mobilidade interna na mesma categoria de [nome], médico especialista de medicina geral e familiar,
+  do mapa de pessoal do ACES Pinhal Interior Norte I para o mapa de pessoal do ACES Baixo Mondego I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 19 de janeiro de 2012:
 
-Autorizada a consolidação da mobilidade interna na mesma categoria de Albino Miguel Palhares Santos Pereira, Médico Especialista de Medicina Geral e Familiar, do mapa de pessoal do ACES Pinhal Interior Norte I para o mapa de pessoal do ACES Baixo Mondego I.
+Autorizada a consolidação da mobilidade interna na mesma categoria de [nome], Médico Especialista de Medicina Geral e Familiar, do mapa de pessoal do ACES Pinhal Interior Norte I para o mapa de pessoal do ACES Baixo Mondego I.
 
 24 de abril de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 678/2011
 
-Por ter saído com inexactidão a publicitação inserta no Diário da República, 2.ª série, n.º 65, de 1 de Abril de 2011, aviso (extracto) n.º 8140/2011, rectifica-se que, na lista, onde se lê «Célia Maria dos Santos Rosário» deve ler-se «Célia Maria dos Santos Ribeiro».
+Por ter saído com inexactidão a publicitação inserta no Diário da República, 2.ª série, n.º 65, de 1 de Abril de 2011, aviso (extracto) n.º 8140/2011, rectifica-se que, na lista, onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de Abril de 2011. - A Directora, Ana Ludovina Serra.
 

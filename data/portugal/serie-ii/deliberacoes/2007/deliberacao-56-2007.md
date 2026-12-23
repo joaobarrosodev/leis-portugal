@@ -4,7 +4,7 @@ id: pt:dre:786953:por
 title: Deliberação n.º 56/2007
 short_title: null
 summary: Delega competências no chefe do Serviço Administrativo e Financeiro do Comando do Corpo de Fuzileiros, capitão-de-fragata
-  da classe de administração naval Manuel Francisco Silveirinha Canané
+  da classe de administração naval [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 56/2007
 
-1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o Conselho Administrativo do Comando do Corpo de Fuzileiros, reunido em 6 de Dezembro de 2006, deliberou delegar no chefe do Serviço Administrativo e Financeiro do Comando do Corpo de Fuzileiros, capitão-de-fragata da classe de administração naval Manuel Francisco Silveirinha Canané, a competência para outorgar os contratos de prestação de serviços de limpeza das unidades de fuzileiros que vierem a ser celebrados no âmbito do contrato quadro celebrado entre o Ministério da Defesa Nacional e as empresas prestadoras de serviços.
+1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o Conselho Administrativo do Comando do Corpo de Fuzileiros, reunido em 6 de Dezembro de 2006, deliberou delegar no chefe do Serviço Administrativo e Financeiro do Comando do Corpo de Fuzileiros, capitão-de-fragata da classe de administração naval [nome], a competência para outorgar os contratos de prestação de serviços de limpeza das unidades de fuzileiros que vierem a ser celebrados no âmbito do contrato quadro celebrado entre o Ministério da Defesa Nacional e as empresas prestadoras de serviços.
 
 2 - Esta deliberação produz efeitos a partir da presente data.
 

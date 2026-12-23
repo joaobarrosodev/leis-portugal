@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,19 +156,19 @@ d) A relevância dos trabalhos de investigação e outros realizados.
 
 11 - O júri do concurso tem a seguinte composição:
 
-Presidente - Vítor Reia Baptista, professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+Presidente - [nome], professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais efectivos:
 
-1.º Fernando Carrapiço, professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Fernando Amaro, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais suplentes:
 
-1.º Ana Paula Moreira, assistente da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], assistente da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Francisco Gil, assistente da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], assistente da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

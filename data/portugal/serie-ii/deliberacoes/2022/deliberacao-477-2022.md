@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182213334:por
 title: Deliberação n.º 477/2022
 short_title: null
-summary: Cessação da comissão de serviço da licenciada Catarina Alexandra Romão da Cunha como coordenadora da Secção de Processo
-  Executivo 100
+summary: Cessação da comissão de serviço da licenciada [nome] como coordenadora da Secção de Processo Executivo 100
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 477/2022
 
-Torna-se público que, por deliberação de 10 de março de 2022 do Conselho Diretivo do IGFSS, I. P. e nos termos do disposto na alínea i) do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi deferido o pedido de cessação da comissão de serviço da licenciada Catarina Alexandra Romão da Cunha como coordenadora da Secção de Processo Executivo 100, da Direção de Recuperação Executiva, integrada no Departamento de Gestão da Dívida, cargo de direção intermédia de 2.º grau, com efeitos a 1 de abril de 2022.
+Torna-se público que, por deliberação de 10 de março de 2022 do Conselho Diretivo do IGFSS, I. P. e nos termos do disposto na alínea i) do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi deferido o pedido de cessação da comissão de serviço da licenciada [nome] como coordenadora da Secção de Processo Executivo 100, da Direção de Recuperação Executiva, integrada no Departamento de Gestão da Dívida, cargo de direção intermédia de 2.º grau, com efeitos a 1 de abril de 2022.
 
 30 de março de 2022. - A Diretora de Recursos Humanos, Cidália Pereira.
 

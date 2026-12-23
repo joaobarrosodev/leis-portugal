@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1751841:por
 title: Resolução n.º 27/2007
 short_title: null
-summary: Nomeia como representante efectivo do Governo no Conselho Económico e Social o licenciado José Carlos Queiroz Pinheiro
-  Henriques, director do Gabinete de Planeamento e Estratégia e Relações Internacionais do Ministério das Obras Públicas,
-  Transportes e Comunicações
+summary: Nomeia como representante efectivo do Governo no Conselho Económico e Social o licenciado [nome], director do Gabinete
+  de Planeamento e Estratégia e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +105,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Aceitar o pedido de renúncia ao cargo de representante efectivo do Governo no Conselho Económico e Social apresentado pela engenheira Natércia Magalhães Rego Cabral, entretanto nomeada presidente do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P.
+1 - Aceitar o pedido de renúncia ao cargo de representante efectivo do Governo no Conselho Económico e Social apresentado pela engenheira [nome], entretanto nomeada presidente do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P.
 
-2 - Designar, em sua substituição e como representante efectivo do Governo no Conselho Económico e Social, o licenciado José Carlos Queiroz Pinheiro Henriques, director do Gabinete de Planeamento e Estratégia e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações.
+2 - Designar, em sua substituição e como representante efectivo do Governo no Conselho Económico e Social, o licenciado [nome], director do Gabinete de Planeamento e Estratégia e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações.
 
 3 - Determinar que a presente resolução produz efeitos desde a data da sua aprovação.
 

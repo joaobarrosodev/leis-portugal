@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 597/2003. - Por deliberação do conselho de administração deste Hospital de 5 de Fevereiro de 2003:
 
-Dr. Artur de Freitas Vieira e Brito - autorizada a nomeação como director do serviço de medicina interna, em gestão corrente, com efeitos à data da deliberação do conselho de administração.
+Dr. [nome] - autorizada a nomeação como director do serviço de medicina interna, em gestão corrente, com efeitos à data da deliberação do conselho de administração.
 
 8 de Abril de 2003. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

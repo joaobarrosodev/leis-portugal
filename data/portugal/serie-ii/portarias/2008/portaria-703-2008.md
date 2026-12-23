@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:757749:por
 title: Portaria n.º 703/2008
 short_title: null
-summary: Passagem à situação de reserva do COR TMMT 002895-K, João José Torres Ferreira
+summary: Passagem à situação de reserva do COR TMMT [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TMMT:
 
-COR TMMT Q 002895-K João José Torres Ferreira - RT
+COR TMMT Q [número] [nome] - RT
 
 Conta esta situação desde 20 de Maio de 2008.
 
-20 de Maio de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Jorge Manuel da Silva Fernandes Lessa, MGEN/PILAV.
+20 de Maio de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

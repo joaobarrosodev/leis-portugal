@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 225/2009
 
-Por ter sido publicado com inexactidão o [Aviso n.º 18296/2008](https://diariodarepublica.pt/dr/detalhe/aviso/18296-2008-1750345) Diário da República, 2.ª série, n.º 119 de 23 de Junho de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê: "Neusa Zifa Matsinhe" deve ler-se: "Neusa Zita Matsinhe de Almeida".
+Por ter sido publicado com inexactidão o [Aviso n.º 18296/2008](https://diariodarepublica.pt/dr/detalhe/aviso/18296-2008-1750345) Diário da República, 2.ª série, n.º 119 de 23 de Junho de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê: "[nome]" deve ler-se: "[nome]".
 
 20 de Janeiro de 2009. - Pelo Director-Geral, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal.

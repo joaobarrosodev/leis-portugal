@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1122269:por
 title: Despacho (extracto) n.º 3851/2009
 short_title: null
-summary: Nomeação de Doutor Michel Kranendock
+summary: Nomeação de Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 30/12/2008, do Senhor Reitor da Universidade Nova de Lisboa:
 
-Doutor Michel Kranendock - Nomeado precedendo concurso na categoria de Investigador Principal, do quadro de nomeação definitiva da Faculdade de Ciências Médicas da Universidade Nova de Lisboa, com efeitos a partir da data da aceitação, ficando exonerado do cargo anterior, a partir daquela data.
+Doutor [nome] - Nomeado precedendo concurso na categoria de Investigador Principal, do quadro de nomeação definitiva da Faculdade de Ciências Médicas da Universidade Nova de Lisboa, com efeitos a partir da data da aceitação, ficando exonerado do cargo anterior, a partir daquela data.
 
 (Isento de fiscalização prévia do T.C.)
 

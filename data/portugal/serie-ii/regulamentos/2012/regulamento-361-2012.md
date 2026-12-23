@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ O Regulamento de Estágio encontra-se em vigor desde 1 de agosto de 2004, com as
 
 O Regulamento contínua válido quanto às soluções nele contidas, todas elas visando o indeclinável desígnio de qualificar adequadamente os candidatos ao exercício da profissão de engenheiro técnico, em particular no que se refere às exigências da aptidão técnica, bem como ao respeito dos relevantes aspetos da ética e deontologia profissionais.
 
-Aquando da publicação da nova regulamentação do ensino superior, bem como da criação da Agência para a Avaliação e Acreditação do Ensino Superior, foi elaborado o Regulamento Geral de Inscrição de Membros da ANET.
+Aquando da publicação da nova regulamentação do ensino superior, bem como da criação da Agência para a Avaliação e Acreditação do Ensino Superior, foi elaborado o Regulamento Geral de Inscrição de Membros [nome].
 
 Com a publicação da [Lei n.º 31/2009](https://diariodarepublica.pt/dr/detalhe/lei/31-2009-491903), de 3 de julho, que aprova o regime jurídico que estabelece a qualificação profissional exigida aos técnicos responsáveis pela elaboração e subscrição de projetos, pela fiscalização de obra e pela direção de obra, bem como da [Portaria n.º 1379/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1379-2009-483414), de 30 de outubro, que regulamenta estas qualificações à qualidade de Engenheiro Técnico Estagiário foram atribuídas competências profissionais.
 

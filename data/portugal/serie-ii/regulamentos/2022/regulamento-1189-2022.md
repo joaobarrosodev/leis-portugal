@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Preâmbulo
 
 A habitação constitui-se como um dos principais pilares da condição social das populações, encontrando-se, o direito a esta, consagrado no artigo 65.º da Constituição da República Portuguesa, no qual é expresso que "[...] todos têm direito, para si e para a sua família, a uma habitação de dimensão adequada, em condições de higiene e conforto e que preserve a intimidade pessoal e a privacidade familiar", como direito fundamental que, recentemente, viu finalmente ser aprovada a respetiva Lei de Bases.
 
-A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros Calouste Gulbenkian e João de Deus, tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
+A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros [nome], tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
 
 A taxa de inflação registada, presentemente, em Portugal, que se reflete no aumento do custo de vida das famílias, levou à criação, pelo Governo, através do [Decreto-Lei n.º 57-C/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-c-2022-200734337), de 6 de setembro e a [Resolução do Conselho de Ministros n.º 74-A/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/74-a-2022-200734338), de 6 de setembro, de medidas excecionais de apoio às famílias, designadamente ao nível dos apoios sociais, limitação do coeficiente de atualização anual de rendas para 2023 em 1,02 e a criação concomitante de um benefício fiscal sobre os rendimentos prediais e redução das taxas de IVA, bem como medidas que evitem o encarecimento do preço final de forma a não onerar excessivamente as famílias, no que respeita ao fornecimento de energia e, ainda, medidas que previnam o aumento dos passes e combustíveis, visando mitigar as consequências da inflação sentida.
 

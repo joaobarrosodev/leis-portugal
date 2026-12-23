@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 276/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 18, de 26 de Janeiro de 2011, o despacho n.º 1938/2011, rectifico que onde se lê «Mércia Maria Diogo Costa Carneiro assistente técnica do mapa de pessoal da Direcção Regional de Cultura do Algarve, autorizada a concessão da licença sem vencimento, com duração de 24 dias, repartido por dois períodos de 14 a 15 de Março de 2011 e de 17 a 27 de Maio de 2011» deve ler-se «Mércia Maria Diogo Costa Carneiro assistente técnica do mapa de pessoal da Direcção Regional de Cultura do Algarve, autorizada a concessão da licença sem vencimento, com duração de 24 dias, repartido por dois períodos de 14 a 25 de Março de 2011 e de 16 a 27 de Maio de 2011».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 18, de 26 de Janeiro de 2011, o despacho n.º 1938/2011, rectifico que onde se lê «[nome] assistente técnica do mapa de pessoal da Direcção Regional de Cultura do Algarve, autorizada a concessão da licença sem vencimento, com duração de 24 dias, repartido por dois períodos de 14 a 15 de Março de 2011 e de 17 a 27 de Maio de 2011» deve ler-se «[nome] assistente técnica do mapa de pessoal da Direcção Regional de Cultura do Algarve, autorizada a concessão da licença sem vencimento, com duração de 24 dias, repartido por dois períodos de 14 a 25 de Março de 2011 e de 16 a 27 de Maio de 2011».
 
 31 de Janeiro de 2011. - A Directora Regional, Dália Paulo.
 

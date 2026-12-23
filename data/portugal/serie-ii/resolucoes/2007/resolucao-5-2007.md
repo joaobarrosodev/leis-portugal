@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Resolução n.º 5/2007
 
-Considerando que o Dr. Pedro Antunes de Almeida foi nomeado como representante não residente de Portugal junto da Organização Mundial de Turismo (OMT), em Madrid, pela Resolução de Conselho de Ministros n.º 57/2003, de 24 de Julho, publicada no Diário da República, 2.ª série, de 12 de Agosto de 2003;
+Considerando que o Dr. [nome] foi nomeado como representante não residente de Portugal junto da Organização Mundial de Turismo (OMT), em Madrid, pela Resolução de Conselho de Ministros n.º 57/2003, de 24 de Julho, publicada no Diário da República, 2.ª série, de 12 de Agosto de 2003;
 
 Considerando que em 9 de Março de 2006 pediu a exoneração da respectiva função que vinha desempenhando:
 
@@ -93,7 +95,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Dar por finda a designação do Dr. Pedro Antunes de Almeida como representante não residente de Portugal junto da Organização Mundial de Turismo (OMT).
+1 - Dar por finda a designação do Dr. [nome] como representante não residente de Portugal junto da Organização Mundial de Turismo (OMT).
 
 2 - A presente exoneração produz efeitos a 9 de Março de 2006.
 

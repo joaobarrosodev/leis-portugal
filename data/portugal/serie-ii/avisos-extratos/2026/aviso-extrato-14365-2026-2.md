@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Aviso (extrato) n.º 14365/2026/2
 
-Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual e do artigo 11.º da Portaria n.º.233/2022, de 9 de setembro, torna-se público que, por despacho da Senhora Diretora do Agrupamento de Escolas Dr. Alberto Iria, de 29/05/2026, no uso das competências que lhe foram subdelegadas pelo Despacho n.º 4240-C/2026, de 31/3/2026, da Senhora Secretária de Estado da Administração Escolar, publicado na 2.ª série do Diário da República, n.º 63, de 31 de março, se encontra aberto, pelo prazo de 10 (dez) dias úteis contados a partir do dia seguinte ao da publicação na Bolsa de Emprego Público (BEP), o procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior - Educador Social, a afetar no Agrupamento de Escolas Dr. Alberto Iria.
+Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual e do artigo 11.º da Portaria n.º.233/2022, de 9 de setembro, torna-se público que, por despacho da Senhora Diretora do Agrupamento de Escolas Dr. [nome], de 29/05/2026, no uso das competências que lhe foram subdelegadas pelo Despacho n.º 4240-C/2026, de 31/3/2026, da Senhora Secretária de Estado da Administração Escolar, publicado na 2.ª série do Diário da República, n.º 63, de 31 de março, se encontra aberto, pelo prazo de 10 (dez) dias úteis contados a partir do dia seguinte ao da publicação na Bolsa de Emprego Público (BEP), o procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior - Educador Social, a afetar no Agrupamento de Escolas Dr. [nome].
 
-O aviso integral que contém os pormenores relativos ao procedimento concursal será publicado na Bolsa de Emprego Público (BEP), acessível em www.bep.gov.pt e na página eletrónica do Agrupamento de Escolas Dr. Alberto Iria, em www.agrupalbertoiria.edu.pt
+O aviso integral que contém os pormenores relativos ao procedimento concursal será publicado na Bolsa de Emprego Público (BEP), acessível em www.bep.gov.pt e na página eletrónica do Agrupamento de Escolas Dr. [nome], em www.agrupalbertoiria.edu.pt
 
 1 de junho de 2026. - A Diretora, Ema Carla Mendes da Conceição Salero.
 

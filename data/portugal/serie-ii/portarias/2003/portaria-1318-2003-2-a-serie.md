@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1318/2003 (2.ª série). - Por portaria de 30 de Setembro de 2003 do GEN CEME, foi graduado no posto de tenente-coronel, nos termos da alínea d) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o seguinte militar:
 
-MAJ GRAD SAR (17250178) Jorge Manuel Marques de Matos.
+MAJ GRAD SAR ([número]) [nome].
 
 Conta a graduação no posto de tenente-coronel desde 28 de Setembro de 2003, data a partir da qual lhe são devidos os respectivos vencimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ Conclusão
 
 Face ao que antecede, a AACS delibera, tendo em atenção o disposto na alínea a) no artigo 70.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, revogar o alvará concedido à Rádio Castelo de Vide, Sociedade de Comunicação, Lda., pela deliberação n.º 1339/2000, publicada no Diário da República, 2.ª série, n.º 257, de 7 de Novembro de 2000, para o exercício de actividade de radiodifusão sonora na frequência de MHz 93,4 do concelho de Castelo de Vide, por não ter aquela rádio dado início à respectiva emissão no prazo legal previsto para o efeito.
 
-Esta deliberação foi aprovada por unanimidade, com votos de Maria de Lurdes Monteiro, Sebastião Lima Rego (relatores), Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Manuela Matos, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome] (relatores), [nome] (presidente), [nome] (vice-presidente), [nome], [nome].
 
 30 de Outubro de 2002. - O Presidente, Armando Torres Paulo.

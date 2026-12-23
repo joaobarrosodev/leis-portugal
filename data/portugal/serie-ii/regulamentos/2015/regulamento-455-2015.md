@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ b) Do inscrito no Anexo 2 ao presente regulamento baseado no [Despacho Conjunto 
 
 2 - O pagamento do serviço anterior tem as seguintes especialidades:
 
-a) Serviço de Almoço: Diário, mediante desconto em cartão do aluno, nas escolas Gomes Eanes de Azurara e Ana de Castro Osório;
+a) Serviço de Almoço: Diário, mediante desconto em cartão do aluno, nas escolas [nome];
 
 b) Serviço de Almoço, EH e PH: Mensal, nos restantes estabelecimentos de ensino do Pré-Escolar e 1.º Ciclo do Ensino Básico;
 

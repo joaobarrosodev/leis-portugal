@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Para cumprimento do estipulado n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/200
 
 Foi presente à reunião de Câmara de 10 de Setembro de 2009 o processo respeitante ao assunto em epígrafe, que teve por base a informação técnica que se transcreve:
 
-"Na sequência do Programa "Renováveis na Hora", promovido pelo Governo, a Câmara Municipal de Guimarães, em tempo oportuno, conseguiu registar com sucesso seis unidades de microgeração a aplicar na EB1/JI Charneca, na freguesia de Caldelas, EB1/JI Alto da Bandeira, na freguesia de Creixomil, EB1/JI Deserto, na freguesia de Prazins Santo Tirso, EB1/JI Alto, na freguesia de Lordelo, EB1/JI Soutelo, na freguesia de Pinheiro e EB1/JI Quinta do Vale, na freguesia de Polvoreira.
+"Na sequência do Programa "Renováveis na Hora", promovido pelo Governo, a Câmara Municipal de Guimarães, em tempo oportuno, conseguiu registar com sucesso seis unidades de microgeração a aplicar na EB1/[nome], na freguesia de Caldelas, EB1/JI Alto da Bandeira, na freguesia de Creixomil, EB1/JI Deserto, na freguesia de Prazins Santo Tirso, EB1/JI Alto, na freguesia de Lordelo, EB1/[nome], na freguesia de Pinheiro e EB1/JI Quinta do Vale, na freguesia de Polvoreira.
 
 Para beneficiar desta possibilidade de produzir energia eléctrica através da luz solar, e com isso auferir receitas adicionais é agora necessário proceder à instalação e montagem dos sistemas solares fotovoltaicos e térmicos em todas as escolas referidas. Com estas instalações serão ainda reduzidos os consumos relativos ao aquecimento de águas.
 
@@ -107,25 +109,25 @@ Nos termos da alínea b) do n.º 1 e do n.º 2 do artigo 1.º daquele diploma le
 
 Propõe-se ainda a aprovação das peças de procedimento em anexo (Caderno de Encargos e o Programa de Procedimento).
 
-Relativamente à tramitação procedimental, e de acordo com o despacho do Sr. Vereador Dr. Domingos Bragança, datado do passado dia 1 de Setembro, serão convidadas as seguintes entidades: AMBIECO, Elísio Paulo e Azevedo, Lda. e ISETE.
+Relativamente à tramitação procedimental, e de acordo com o despacho do Sr. Vereador Dr. [nome], datado do passado dia 1 de Setembro, serão convidadas as seguintes entidades: AMBIECO, [nome], Lda. e ISETE.
 
 Para a condução do procedimento propõe-se a designação do seguinte júri:
 
 Efectivos:
 
-a) Presidente - Joaquim Josias Silva Antunes Almeida de Carvalho - Director do Departamento de Obras Municipais.
+a) Presidente - [nome] - Director do Departamento de Obras Municipais.
 
-b) Vogal - Anabela Moreira Lima - Directora do Departamento Financeiro.
+b) Vogal - [nome] - Directora do Departamento Financeiro.
 
-c) Vogal - Elsa Maria Ferreira Cordeiro de Almeida - Chefe da Divisão Administrativa
+c) Vogal - [nome] - Chefe da Divisão Administrativa
 
 Suplentes:
 
-a) Vogal - Maria Fernanda Fernandes Castro - Chefe da Divisão de Empreitadas.
+a) Vogal - [nome] - Chefe da Divisão de Empreitadas.
 
-b) Vogal - Carla Alexandra Castro - Técnica Superior.
+b) Vogal - [nome] - Técnica Superior.
 
-É designado para secretariar o júri: Maria da Graça Pereira Barbosa - assistente técnica.
+É designado para secretariar o júri: [nome] - assistente técnica.
 
 Propõe-se, ainda, que o júri do procedimento tenha competência para aprovação dos Erros e Omissões que se venham a verificar no procedimento."
 

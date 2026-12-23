@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1893/2003
 
-Deliberação n.º 1893/2003. - Por deliberação de 7 de Novembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de trabalho de trinta e cinco horas semanais para o regime de trabalho de tempo parcial de dezanove horas semanais, ao abrigo da lei da maternidade, à enfermeira graduada Eulália Jesus Alves Cabaço.
+Deliberação n.º 1893/2003. - Por deliberação de 7 de Novembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de trabalho de trinta e cinco horas semanais para o regime de trabalho de tempo parcial de dezanove horas semanais, ao abrigo da lei da maternidade, à enfermeira graduada [nome].
 
 2 de Dezembro de 2003. - Pelo Conselho de Administração, Paulo Martins.

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ validation:
 
 O valor médio da quantidade de precipitação acumulada no ano hidrológico 2016/2017, registada no período de 1 de outubro de 2016 a 18 de junho de 2017 correspondeu a 74 % do valor médio 1971 - 2000 para o período homólogo.
 
-De acordo com o índice meteorológico de seca PDSI (Palmer Drought Severity Index), no final do mês de maio verificava-se uma situação de seca meteorológica em quase todo o território de Portugal Continental, tendo-se sentido um especial agravamento no decurso do mês de junho. Em meados desse mês cerca de 84 % do território estava em seca severa ou extrema.
+De acordo com o índice meteorológico de seca PDSI ([nome]), no final do mês de maio verificava-se uma situação de seca meteorológica em quase todo o território de Portugal Continental, tendo-se sentido um especial agravamento no decurso do mês de junho. Em meados desse mês cerca de 84 % do território estava em seca severa ou extrema.
 
 De realçar igualmente que a percentagem de água no solo em relação à capacidade de água utilizável pelas plantas se apresentava na maioria do território, à data de 18 de junho, abaixo dos 30 %. O volume de água armazenado nas bacias hidrográficas manteve-se baixo ao longo do ano hidrológico, apresentando grande parte das albufeiras disponibilidades inferiores a 50 %, facto que tem condicionado a campanha de rega e que tem resultado na redução de área e produtividade de culturas de primavera-verão.
 

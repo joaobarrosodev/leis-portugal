@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 772/2002 (2.ª série)
 
-Portaria n.º 772/2002 (2.ª série). - Manda o vice-almirante chefe do Estado-Maior da Armada, interino, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do EMFAR o (20879) capitão-tenente da classe de marinha João Carlos do Amaral Lourenço (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 11 de Abril de 2002, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do (291571) capitão-de-fragata da classe de marinha Luís Manuel Fourneaux Macieira Fragoso, ficando colocado no 1.º escalão do novo posto. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do (23079) capitão-de-fragata da classe de marinha João Luís Vieira Pereira.
+Portaria n.º 772/2002 (2.ª série). - Manda o vice-almirante chefe do Estado-Maior da Armada, interino, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do EMFAR o ([número]) capitão-tenente da classe de marinha [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 11 de Abril de 2002, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do ([número]) capitão-de-fragata da classe de marinha [nome], ficando colocado no 1.º escalão do novo posto. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do ([número]) capitão-de-fragata da classe de marinha [nome].
 
 7 de Maio de 2002. - O Chefe do Estado-Maior da Armada, interino, Luís M. L. Mota e Silva, almirante.

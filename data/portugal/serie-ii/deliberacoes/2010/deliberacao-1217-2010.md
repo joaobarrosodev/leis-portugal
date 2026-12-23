@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1570265:por
 title: Deliberação n.º 1217/2010
 short_title: null
-summary: Mobilidade interna da assistente da carreira médica de Clínica Geral - Maria da Conceição dos Santos Carapeto Dias
-  Carvalheiras
+summary: Mobilidade interna da assistente da carreira médica de Clínica Geral - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1217/2010
 
-Por deliberação de 4 de Maio de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E. foi autorizada a mobilidade interna da Assistente da Carreira Médica de Clínica Geral - Maria da Conceição dos Santos Carapeto Dias Carvalheiras, do mapa de afectação do Centro de Saúde de Aljustrel para o mapa de afectação do Centro de Saúde de Castro Verde, com efeitos a 7 de Junho de 2010.
+Por deliberação de 4 de Maio de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E. foi autorizada a mobilidade interna da Assistente da Carreira Médica de Clínica Geral - [nome], do mapa de afectação do Centro de Saúde de Aljustrel para o mapa de afectação do Centro de Saúde de Castro Verde, com efeitos a 7 de Junho de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

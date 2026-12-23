@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Doutor José Luís Pereira Carneiro, presidente da Câmara Municipal de Baião:
 
 Faz público, que no uso das competências que lhe são atribuídas pelo artigo 68.º, n.º 1, alínea v), da Lei 169/99, de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, em execução do que dispõe o artigo 118.º do Código do Procedimento Administrativo, e do que foi deliberado pela Câmara Municipal em sua Reunião Ordinária de 12 de Novembro de 2008, se encontra em apreciação pública, por um período de 30 dias, o "Projecto de Regulamento de Trânsito do Concelho de Baião".
 
-Durante os 30 dias seguintes à publicação deste Projecto de Regulamento no Diário da República, 2.ª série, podem quaisquer interessados, devidamente identificados, dirigir, por escrito, as suas sugestões fundamentadas para, Câmara Municipal de Baião, Rua Heróis do Ultramar, Campelo, 4640-158 Baião.
+Durante os 30 dias seguintes à publicação deste Projecto de Regulamento no Diário da República, 2.ª série, podem quaisquer interessados, devidamente identificados, dirigir, por escrito, as suas sugestões fundamentadas para, Câmara Municipal de Baião, Rua Heróis do Ultramar, Campelo, 4640-158 [nome].
 
 O referido Projecto de Regulamento encontra-se ainda patente, durante o prazo indicado, para consulta, na Secretaria dos Paços do Município, no horário de funcionamento ao público.
 
@@ -500,25 +502,25 @@ Passadeiras:
 
 1 - Avenida 25 de Abril - em frente ao Salão Paroquial; em frente à Escola EB 1 de Baião e em frente à casa Mourão;
 
-2 - Rua de Camões - imediatamente a seguir à rotunda da Via Rápida; no seguimento do arruamento sul da feira no espaço entre a Trav.da Feira e a paragem de autocarros; saída do arruamento norte da feira; em frente à entrada de pessoas para o Auditório; entre a Segurança Social e o Quartel dos Bombeiros; em frente ao supermercado Cabral e as escadas de acesso à Pr D. Manuel de Castro; em frente ao BPI e à frutaria; no entroncamento da rua da Misericórdia com a rua de Camões, duas, uma antes e outra após o entroncamento com a Rua da Misericórdia, em frente à praça de táxis; em frente à farmácia; em frente ao Millennium e Casa Lemos; em frente ao parque infantil; em frente à rua da Papaínha; em frente à Baimóvel; no entroncamento do arruamento do Intermarché; imediatamente antes da rua Abel Ribeiro e imediatamente depois da rua Abel Ribeiro.
+2 - Rua de Camões - imediatamente a seguir à rotunda da Via Rápida; no seguimento do arruamento sul da feira no espaço entre a Trav.da Feira e a paragem de autocarros; saída do arruamento norte da feira; em frente à entrada de pessoas para o Auditório; entre a Segurança Social e o Quartel dos Bombeiros; em frente ao supermercado Cabral e as escadas de acesso à [nome]; em frente ao BPI e à frutaria; no entroncamento da rua da Misericórdia com a rua de Camões, duas, uma antes e outra após o entroncamento com a Rua da Misericórdia, em frente à praça de táxis; em frente à farmácia; em frente ao Millennium e Casa Lemos; em frente ao parque infantil; em frente à rua da Papaínha; em frente à Baimóvel; no entroncamento do arruamento do Intermarché; imediatamente antes da rua [nome] e imediatamente depois da rua [nome].
 
-3 - Rua Eng.º Adelino A. da Costa - imediatamente a seguir ao entroncamento da rua Agatão Lança; outra em frente ao Café Cascata;
+3 - Rua Eng.º Adelino A. da Costa - imediatamente a seguir ao entroncamento da rua [nome]; outra em frente ao Café Cascata;
 
 Imediatamente a seguir à bifurcação com a rua Outeiro da Várzea; em frente à Escola EB 2, 3; em frente à OBER e em frente à antiga Delegação Escolar.
 
-4 - Rua Agatão Lança -No entroncamento com a rua Adelino Amaro da Costa; em frente à Loja do Cidadão; em frente à entrada para a GNR.
+4 - Rua Agatão Lança -No entroncamento com a rua [nome]; em frente à Loja do Cidadão; em frente à entrada para a GNR.
 
 5 - Rua Frei Domingos Vieira - em frente ao Parque do Tribunal; em frente aos Correios.
 
 6 - Rua Eça de Queirós - em frente à entrada pedonal da GNR; em frente à Biblioteca; no acesso à Capela de Santo António e mais ou menos 100 m a seguir a esta, em direcção à rotunda.
 
-7 - Variante à EN 321 - imediatamente a seguir à rotunda de Freixieiro; no entroncamento em frente a rua de Prado; em frente ao caminho de acesso à Portela; na rotunda do Covelo três passadeiras; na rotunda do Outeiro três passadeiras; em frente à casa dos penedos; em frente ao caminho de acesso à Fonte Velha; em frente à Piscina Municipal; rotunda da Variante com a rua Abel Ribeiro.
+7 - Variante à EN 321 - imediatamente a seguir à rotunda de Freixieiro; no entroncamento em frente a rua de Prado; em frente ao caminho de acesso à Portela; na rotunda do Covelo três passadeiras; na rotunda do Outeiro três passadeiras; em frente à casa dos penedos; em frente ao caminho de acesso à Fonte Velha; em frente à Piscina Municipal; rotunda da Variante com a rua [nome].
 
 8 - Rua Abel Ribeiro - entre o Campo de Futebol e o Estaleiro da Câmara Municipal; em frente ao Restaurante Pizaria.
 
 9 - Rua do Grandal - no acesso à Urbanização do Fomento.
 
-10 - R. A. F.C.P. Amaral - em frente ao talho Central; em frente ao acesso para a Boavista e a casa do juiz desembargador Pereira; em frente à empresa HIDROBAIÃO; imediatamente antes do cruzamento da rua de Penaventosa; no acesso ao Bairro dos Pobres; em frente ao Lar S. Bartolomeu da 3.ª Idade; em frente à casa de móveis no Rebolfe; em frente à rua de Fontelas.
+10 - R. A. F.C.[nome] - em frente ao talho Central; em frente ao acesso para a Boavista e a casa do juiz desembargador [nome]; em frente à empresa HIDROBAIÃO; imediatamente antes do cruzamento da rua de Penaventosa; no acesso ao Bairro dos Pobres; em frente ao Lar S. Bartolomeu da 3.ª Idade; em frente à casa de móveis no Rebolfe; em frente à rua de Fontelas.
 
 11 - Rua do Soutulho - à entrada no sentido descendente, junto ao Lar da 3.ª Idade e em frente ao Café Ka-te-Espero.
 
@@ -530,7 +532,7 @@ Imediatamente a seguir à bifurcação com a rua Outeiro da Várzea; em frente �
 
 15 - Todas as passadeiras atrás referidas serão precedidas de sinalização vertical, colocadas à distancia regulamentar, placas designadas de A 16a e H7.
 
-16 - As passadeiras Junto da Trav. da Feira, em frente ao Auditório; entre a Segurança Social e o Quartel dos Bombeiros; em frente à Farmácia; em frente ao Restaurante Fumeiro; e em frente ao café Estádio; todas na Rua de Camões; Na Av. 25 de Abril em frente à Escola; Na rua Abel Ribeiro em frente ao Estaleiro Municipal; Na rua Eça de Queirós, em frente à Biblioteca e em frente ao acesso à Capela de Santo António; Na rua Adelino Amaro da Costa em frente à OBER e em frente à entrada para a C+S. Na Rua António F.C.P. - Amaral - Todas as passadeiras, no sentido descendente; Na rua do Ingilde - No sentido descendente; e em todas as passadeiras de aproximação às várias rotundas, devem ser precedidas de bandas cromáticas e sonoras conforme marca M20 do Regulamento de Sinalização de Trânsito (DecretoReg. n.º 22-A/98, de 1 de Outubro).
+16 - As passadeiras Junto da Trav. da Feira, em frente ao Auditório; entre a Segurança Social e o Quartel dos Bombeiros; em frente à Farmácia; em frente ao Restaurante Fumeiro; e em frente ao café Estádio; todas na Rua de Camões; Na Av. 25 de Abril em frente à Escola; Na rua [nome] em frente ao Estaleiro Municipal; Na rua Eça de Queirós, em frente à Biblioteca e em frente ao acesso à Capela de Santo António; Na rua [nome] em frente à OBER e em frente à entrada para a C+S. Na Rua António F.C.P. - [nome] - Todas as passadeiras, no sentido descendente; Na rua do Ingilde - No sentido descendente; e em todas as passadeiras de aproximação às várias rotundas, devem ser precedidas de bandas cromáticas e sonoras conforme marca M20 do Regulamento de Sinalização de Trânsito (DecretoReg. n.º 22-A/98, de 1 de Outubro).
 
 ##### SUBSECÇÃO II — Trânsito de veículos
 
@@ -552,7 +554,7 @@ Nos diversos arruamentos e vias públicas para além do definido nas disposiçõ
 
 1 - Fica proibido o trânsito de veículos, excepto os moradores, nas seguintes artérias:
 
-a) Em toda a zona histórica no lugar do Outeiro, com entrada pela rua Eng.º Adelino Amaro da Costa e saída pela Rua Eça de Queirós.
+a) Em toda a zona histórica no lugar do Outeiro, com entrada pela rua Eng.º [nome] e saída pela Rua Eça de Queirós.
 
 b) Na rua Outeiro da Várzea.
 
@@ -580,7 +582,7 @@ c) Poderão, excepcionalmente, ainda circular pela Rua António F. C. Pais do Am
 
 3 - Na Travessa da Cruz entre a Rua do Soutulho e a Rua da Cruz.
 
-4 - Na Rua Dr. Antunes Guimarães, no sentido ascendente, a partir da entrada para o Quartel dos Bombeiros Voluntários de Baião e a Rua da Misericórdia.
+4 - Na Rua Dr. Antunes Guimarães, no sentido ascendente, a partir da entrada para o Quartel dos Bombeiros Voluntários [nome] e a Rua da Misericórdia.
 
 5 - Na Praça D. Manuel de Castro, arruamento norte, sentido descendente, desde a parte superior, até à Rua de Camões.
 
@@ -604,7 +606,7 @@ c) Poderão, excepcionalmente, ainda circular pela Rua António F. C. Pais do Am
 
 1 - São de sentido obrigatório, a proveniência de trânsito das seguintes artérias:
 
-a) Obrigatório virar à direita na rua Campo do Poço, entroncamento com a rua Dr. Antunes Guimarães.
+a) Obrigatório virar à direita na rua Campo do Poço, entroncamento com a rua Dr. [nome].
 
 b) Obrigatório circular pela direita junto à rotunda do monumento, vindo da Av. 25 de Abril.
 
@@ -624,7 +626,7 @@ b) Nas rotundas Largo da Fonte Nova; entroncamento da Variante com a Rua Abel Ri
 
 a) Rua de Camões, largo da Fonte Nova, lado nascente e poente.
 
-b) Rua de Camões, frente à Pensão Borges, lado nascente e poente.
+b) Rua de Camões, frente à [nome], lado nascente e poente.
 
 c) Rua de Camões, frente à Travessa da Feira.
 
@@ -658,13 +660,13 @@ a) Em ambos os sentidos de marcha, desde a rotunda da Via Rápida até à entrad
 
 b) No sentido sul norte, desde a entrada norte do prédio da Prelada até ao parque junto do Cemitério;
 
-c) Desde o n.º 498 até ao entroncamento com a rua Abel Ribeiro.
+c) Desde o n.º 498 até ao entroncamento com a rua [nome].
 
 d) No sentido norte sul desde o entroncamento da Rua Abel Ribeiro até ao parque de estacionamento em frente ao prédio da Papaínha;
 
-e) Desde o largo da Fonte Nova até ao arruamento norte do acesso ao parque D. Manuel de castro;
+e) Desde o largo da Fonte Nova até ao arruamento norte do acesso ao parque [nome] de castro;
 
-f) Desde o entroncamento da rua Antunes Guimarães até à entrada norte do auditório.
+f) Desde o entroncamento da rua [nome] até à entrada norte do auditório.
 
 Avenida 25 de Abril:
 
@@ -676,7 +678,7 @@ a) Nos dois sentidos desde o entroncamento da Rua de Camões até ao estradão d
 
 Variante:
 
-a) Sentido sul norte, desde o início sul do pavilhão Multiusos até à rotunda do entroncamento com a rua Abel Ribeiro;
+a) Sentido sul norte, desde o início sul do pavilhão Multiusos até à rotunda do entroncamento com a rua [nome];
 
 Rua Eça de Queirós:
 
@@ -684,7 +686,7 @@ a) No sentido poente nascente desde o n.º 44, até à entrada para a Biblioteca
 
 b) Desde o acesso à Capela de Santo António até à rotunda do Outeiro.
 
-c) No sentido nascente poente desde a rotunda do Outeiro até à rua Eng.º Adelino Amaro da Costa;
+c) No sentido nascente poente desde a rotunda do Outeiro até à rua Eng.º [nome];
 
 d) Desde o parque em frente ao Jardim Eça de Queirós até à Rua Agatão Lança.
 
@@ -736,7 +738,7 @@ Em frente ao Supermercado Mini preço;
 
 Em frente ao cemitério;
 
-Em frente à Praça D. Manuel de Castro, entre a rua Antunes Guimarães e o acesso ao parque da mesma praça;
+Em frente à Praça D. Manuel de Castro, entre a rua [nome] e o acesso ao parque da mesma praça;
 
 Em frente à Urbanização da Papaínha;
 
@@ -850,9 +852,9 @@ d) Rua Eng.º Adelino Amaro da Costa, excepto no entroncamento com a rua Eça de
 
 São obrigados a ceder prioridade de passagem, imposta por sinalização vertical B1 e ou B2 os veículos provenientes das seguintes artérias:
 
-1 - Rua de Penaventosa e a rua da Cruz no cruzamento com a rua António F. C. Pais do Amaral;
+1 - Rua de Penaventosa e a rua da Cruz no cruzamento com a rua [nome];
 
-2 - Rua Pe. Augusto, entroncamento com a rua António F. C Pais do Amaral;
+2 - Rua Pe. Augusto, entroncamento com a rua [nome] C Pais do Amaral;
 
 3 - Rua do Soutulho, entroncamento com a rua António F C Pais do Amaral;
 
@@ -876,9 +878,9 @@ São obrigados a ceder prioridade de passagem, imposta por sinalização vertica
 
 13 - Rua da Bela Vista e Rua Soeiro Pereira Gomes nos entroncamentos com a Rua da Misericórdia;
 
-14 - Rua Agatão Lança, nos entroncamentos com as Ruas Eça de Queirós e Eng.º Adelino Amaro da Costa;
+14 - Rua Agatão Lança, nos entroncamentos com as Ruas Eça de Queirós e Eng.º [nome];
 
-15 - Calçada do Curro, Rua da Portela, Rua da Várzea, Rua do Ribeiro e lugar do Outeiro, entroncamento com a rua Eng.º Adelino Amaro da Costa;
+15 - Calçada do Curro, Rua da Portela, Rua da Várzea, Rua do Ribeiro e lugar do Outeiro, entroncamento com a rua Eng.º [nome];
 
 16 - Trav. Santo António, entroncamento com a Rua Eça de Queirós;
 
@@ -994,7 +996,7 @@ Lugar do Ingilde - cedem prioridade os veículos provenientes de todos os caminh
 
 ###### Artigo 53.º — Estacionamento de veículos
 
-1 - Lugar de Vilares - é proibido o estacionamento na Estrada Municipal, 579 nos dois sentidos de trânsito desde a entrada e até à saída do limite da localidade.
+1 - Lugar de Vilares - é proibido o estacionamento na Estrada [morada] nos dois sentidos de trânsito desde a entrada e até à saída do limite da localidade.
 
 2 - Lugar de Amarelhe - é proibido o estacionamento na EM 579, nos dois sentidos de trânsito, desde a entrada até à saída da localidade.
 
@@ -1048,7 +1050,7 @@ No sentido ascendente no entroncamento com a Av. da Igreja;
 
 Junto ao cruzeiro;
 
-Junto da casa do Sr. José da Preza;
+Junto da casa do Sr. [nome];
 
 Depois do entroncamento com a Rua Monte Castro.
 
@@ -1132,7 +1134,7 @@ São de sentido obrigatório a proveniência de trânsito de veículos das segui
 
 1 - Rua 1,.º de Maio no sentido ascendente, desde o entroncamento da Rua 20 de Junho até ao entroncamento dos Torrados.
 
-2 - Rua Alice Pereira Gomes, no sentido ascendente, desde o Largo da Escola EB 2.3, até à Rua 1.º de Maio.
+2 - Rua Alice Pereira Gomes, no sentido ascendente, desde o Largo [morada].3, até à Rua 1.º de Maio.
 
 3 - Rua 20 de Junho, sentido descendente, desde o entroncamento com a Rua do Cantinho até ao Café Charlles. Sentido ascendente, desde a entrada para o parque do restaurante, até 30 metros adiante do Edifício dos Correios.
 
@@ -1354,7 +1356,7 @@ Estação da Ermida, junto à saída de passageiros da CP - lugar já marcado.
 
 2.6 - Do Caminho do Campo, entroncamento com a EN 304-3;
 
-2.7 - Da EM 579/Real Travassos, entroncamento com a EN 304-3;
+2.7 - Da EM 579/[nome], entroncamento com a EN 304-3;
 
 2.8 - Da Rua dos Armeiros, entroncamento com a EN 304-3;
 
@@ -1452,7 +1454,7 @@ Em Eiriz, frente ao Centro de Saúde;
 
 Em Penalva, junto à paragem dos Transportes Colectivos;
 
-Em Penalva, frente à casa do Sr. Hernâni;
+Em Penalva, frente à casa do Sr. [nome];
 
 Em frente à sede da Junta de Freguesia;
 
@@ -1464,7 +1466,7 @@ Em frente à saída da rua da Igreja;
 
 Em Picão, junto à paragem dos Transportes Colectivos;
 
-Em Picão, em frente à casa do Sr. José Luís;
+Em Picão, em frente à casa do Sr. [nome];
 
 No lugar da Boavista - centro do lugar;
 
@@ -1544,7 +1546,7 @@ No lugar de Lordelo - frente ao Jardim de Infância;
 
 24 - Segunda saída de Casal para a EM 581;
 
-25 - Saída de Vila para estrada de ligação a Cimo de Vila;
+25 - [nome] para estrada de ligação a Cimo de Vila;
 
 26 - Saídas da Capela da Sr.ª Das Boas Novas para a estrada e ligação a Cimo de Vila;
 
@@ -1578,7 +1580,7 @@ No lugar de Lordelo - frente ao Jardim de Infância;
 
 1 - São de Sentido Proibido as seguintes artérias da Freguesia de Ancêde:
 
-a) Rua do Bolhão, de Poente para Nascente, desde a EN321 e até ao Edifico do Café Aníbal;
+a) Rua do Bolhão, de Poente para Nascente, desde a EN321 e até ao Edifico do [nome];
 
 b) Rua do Repouso, desde o Cemitério, até à EN321;
 
@@ -1596,11 +1598,11 @@ f) Na Venda das Caldas, sentido ascendente, desde o largo e até às últimas ca
 
 1 - São de sentido único as seguintes artérias:
 
-a) Rua do Bolhão, desde o café do Sr. Aníbal, até à EN 321;
+a) Rua do Bolhão, desde o café do Sr. [nome], até à EN 321;
 
 b) Rua do Repouso, desde a EN 321 e até ao cemitério;
 
-c) Jardim da curva do Convento, desde o café Silva, até à EN 321;
+c) Jardim da curva do Convento, desde o café [nome], até à EN 321;
 
 d) Caminho da Costa, desde a Sr.ª das Boas Novas até à EM 581;
 
@@ -1628,11 +1630,11 @@ d) Na rua de S. Pedro, sentido poente nascente, desde o parque de estacionamento
 
 1 - Para veículos ligeiros:
 
-a) Rua de S. Pedro, junto aos Armazéns de Álvaro Monteiro;
+a) Rua de S. Pedro, junto aos Armazéns de [nome];
 
 b) Na EN 321, Largo Pe. Lima;
 
-c) Jardim da Curva do Convento, em frente ao Café Silva;
+c) Jardim da Curva do Convento, em frente ao [nome];
 
 d) Quinta do Convento;
 
@@ -1666,11 +1668,11 @@ Rua do Minhoso, Caminho do Minhoso, Caldas de S. José e Caminho do Valadinho.
 
 b) Arruamentos sem saída - Placa vertical H4:
 
-Rua da Pedreira, Ligação ao Penedo da Mina, Ligação a Pedreira, Ligação a Aguincheiras, Ligação ao Lugar das Pedras, ligação a Abadia, ligação a Murtal, ligação a Areias Altas, ligação a Casas Novas, rua da Ponte Nova, urbanização Pinheiro Manso, ligação à Barragem das Machoças, Rua de ligação a Penalva de Baixo, rua de ligação à Devesa, estrada para a calçada da Barroca, rua do Minhoso, calçada do Minhoso, Caminho do Alto de Esmoriz, Caminho da Quinta e Centro de Esmoriz.
+Rua da Pedreira, Ligação ao Penedo da Mina, Ligação a Pedreira, Ligação a Aguincheiras, Ligação ao Lugar das Pedras, ligação a Abadia, ligação a Murtal, ligação a Areias Altas, ligação a Casas Novas, rua da Ponte Nova, urbanização [nome], ligação à Barragem das Machoças, Rua de ligação a Penalva de Baixo, rua de ligação à Devesa, estrada para a calçada da Barroca, rua do Minhoso, calçada do Minhoso, Caminho do Alto de Esmoriz, Caminho da Quinta e Centro de Esmoriz.
 
 c) Espelhos auxiliares de circulação:
 
-EM 581, entroncamento com Caminho de Sequeiros de Baixo; EN 321, entroncamentos com Caminho de Minhoso e Calçada de Minhoso.
+EM 581, entroncamento com Caminho de Sequeiros de Baixo; EN 321, entroncamentos com Caminho de [nome].
 
 ### CAPÍTULO XII — Freguesia de São Tomé de Covelas
 
@@ -1682,7 +1684,7 @@ Passadeiras:
 
 1 - Em Mirão, junto da Estação da CP;
 
-2 - Perto do entroncamento com o caminho da Eira, junto à casa do Sr. Cabral;
+2 - Perto do entroncamento com o caminho da Eira, junto à casa do Sr. [nome];
 
 3 - No lugar de Eiros junto do entroncamento das escolas do Outeiro.
 
@@ -1694,7 +1696,7 @@ Passadeiras:
 
 2 - Na estrada que serve as escolas, limite de velocidade nos dois sentidos de transito e a todos os veículos a 20 km/hora.
 
-3 - Caminho Municipal 1442, acesso a Mirão no sentido descendente, Lda., a velocidade a 30 km/hora a todos os veículos.
+3 - Caminho [morada], acesso a Mirão no sentido descendente, Lda., a velocidade a 30 km/hora a todos os veículos.
 
 ###### Artigo 86.º — Prioridades de passagem
 
@@ -1748,7 +1750,7 @@ Passadeiras:
 
 24 - Caminho da Sacota, entroncamento com a EM Gem/Valadares;
 
-25 - Arruamento do Cemitério de Valadares, entroncamento com a EM Gem/Valadares;
+25 - Arruamento do Cemitério [nome], entroncamento com a EM Gem/Valadares;
 
 26 - Caminho de Sá, em Paço, entroncamento com a EM Gem/Valadares;
 
@@ -1878,7 +1880,7 @@ i) Em frente à rua da Igreja.
 
 a) Rua das Regadas - proibido o trânsito a veículos pesados e a todos os veículos ligeiros com largura superior a 2 m;
 
-2 - Exceptua-se, desta proibição, os veículos da C. M. de Baião, quando em serviço.
+2 - Exceptua-se, desta proibição, os veículos da [nome], quando em serviço.
 
 3 - A proibição atrás referida deverá ser indicada com a placa de sinalização C2, completada com um painel adicional.
 
@@ -1956,7 +1958,7 @@ a) Junto à entrada para a Feira;
 
 b) Na rua de Candeiro, próximo do entroncamento com o caminho de Cimo de Vila;
 
-c) Rua de Candeiro, próximo do entroncamento com a rua Soeiro Pereira Gomes;
+c) Rua de Candeiro, próximo do entroncamento com a rua [nome];
 
 d) Rua Soeiro Pereira Gomes, frente à Escola;
 
@@ -2076,7 +2078,7 @@ c) Largo Sr.ª da Graça, devidamente demarcado no pavimento.
 
 ###### Artigo 106.º — Estacionamento de táxis
 
-1 - Na rua de Candeiro, sentido poente nascente, em frente à casa do Sr. Azevedo e no espaço compreendido entre a entrada pedonal e a de veículos da mesma casa.
+1 - Na rua de Candeiro, sentido poente nascente, em frente à casa do Sr. [nome] e no espaço compreendido entre a entrada pedonal e a de veículos da mesma casa.
 
 ##### SUBSECÇÃO IV — Outras sinalizações de trânsito
 
@@ -2094,7 +2096,7 @@ Caminho da Quinta de S. Miguel; Rua de Anquião de Baião (Ponte para Mesão Fri
 
 c) Espelhos auxiliares de circulação:
 
-EM 578, entroncamento com o Caminho da Mó e Bouça:
+EM 578, entroncamento com o Caminho da [nome]:
 
 ### CAPÍTULO XV — Freguesia do Gove
 
@@ -2114,7 +2116,7 @@ EM 578, entroncamento com o Caminho da Mó e Bouça:
 
 5 - Rua da Lagoa, próximo da Rua das Valdosas;
 
-6 - Rua de Gosende, junto da EB1 duas passadeiras, junto do lavadouro uma e junto ao café do Sr. Ângelo outra;
+6 - Rua de Gosende, junto da EB1 duas passadeiras, junto do lavadouro uma e junto ao café do Sr. [nome] outra;
 
 7 - Rua de Quintela, junto à Escola EB1
 
@@ -2162,7 +2164,7 @@ Rua da Igreja; Rua da Pedreda; Rua de Santana e Rua Central de Paredes.
 
 9 - Rua da Zona Industrial, entroncamento com a Rua Central da Portela;
 
-10 - Acesso à Canastra Doce pela Rua Central da Portela;
+10 - Acesso à [nome] pela Rua Central da Portela;
 
 11 - Rua da Trincheira, entroncamentos com a Rua Central da Portela e com a Rua da Penacurva;
 
@@ -2200,7 +2202,7 @@ Rua da Igreja; Rua da Pedreda; Rua de Santana e Rua Central de Paredes.
 
 28 - Rua Verdial, entroncamento com a Rua de Gosende;
 
-29 - Saída da Adega Cooperativa de Baião, entroncamento com a Rua de Quintela;
+29 - [nome], entroncamento com a Rua de Quintela;
 
 30 - Travessa de Quintela entroncamento com a Rua de Quintela;
 
@@ -2276,7 +2278,7 @@ a) Rua de Cavadas, desde o entroncamento com a Rua das Alminhas, até ao entronc
 
 b) Arruamento norte do Campo da Feira, sentido poente/nascente, desde o mini-parque até à Rua Ponte de Gove;
 
-c) Rua da Pedreda, sentido descendente desde a Trav. do mesmo nome, até à entrada para o R/C da casa do Sr. Manuel Cardoso;
+c) Rua da Pedreda, sentido descendente desde a Trav. do mesmo nome, até à entrada para o R/C da casa do Sr. [nome];
 
 d) Trav. da Pedreda, desde o entroncamento com a Rua de Montezelo até à Rua da Pedreda;
 
@@ -2294,7 +2296,7 @@ a) Rua das Cavadas, desde a Rua da Serração até à Rua das Alminhas;
 
 b) Arruamento norte da Praça da Feira, desde a Rua Ponte de Gove até ao mini-parque;
 
-c) Rua da Pedreda, desde a casa do Sr. Manuel Cardoso até à Trav. da Pedreda;
+c) Rua da Pedreda, desde a casa do Sr. [nome] até à Trav. da Pedreda;
 
 d) Trav. da Pedreda, até a Rua de Montezelo;
 
@@ -2318,7 +2320,7 @@ f) Rua de Reboreda, desde a Rua Central da Tapada até à Rua de Pousada.
 
 a) Desde a saída da Rua das Cavadas, até à Rua Central da Portela;
 
-b) Largo Pe. António Gomes, no sentido do trânsito, desde o entroncamento com a com a Rua Ponte de Gove e numa extensão de mais ou menos 30 m;
+b) Largo Pe. [nome], no sentido do trânsito, desde o entroncamento com a com a Rua Ponte de Gove e numa extensão de mais ou menos 30 m;
 
 c) No mesmo largo e do lado oposto, em direcção Rua Ponte de Gove numa extensão de mais ou menos 20 metros.
 
@@ -2336,7 +2338,7 @@ Travessa de Valmeiroso; Rua Vila Parque; Rua Chelo; Rua dos Moinhos Novos; Camin
 
 b) Espelhos auxiliares de circulação:
 
-Rua do Miradouro entroncamento com a Trav. do Miradouro, Rua da Penacurva entroncamento com a Rua da Trincheira; Rua de Gosende entroncamento com a Rua de Entre-Devesas; Rua de Sá, entroncamento com a Rua da Fonte; Rua Central da Tapada, entroncamento com a Rua da Tapada do Gove; Rua de Pousada, entroncamento com a Rua das Alminhas de Pousada; Rua Ponte de Gove c/visibilidade para a Rua de Quintela e Largo Pe. António Gomes; Rua Central da Portela com entroncamento com a Rua de Favais.
+Rua do Miradouro entroncamento com a Trav. do Miradouro, Rua da Penacurva entroncamento com a Rua da Trincheira; Rua de Gosende entroncamento com a Rua de Entre-Devesas; Rua de Sá, entroncamento com a Rua da Fonte; Rua Central da Tapada, entroncamento com a Rua da Tapada do Gove; Rua de Pousada, entroncamento com a Rua das Alminhas de Pousada; Rua Ponte de Gove c/visibilidade para a Rua de Quintela e Largo Pe. [nome]; Rua Central da Portela com entroncamento com a Rua de Favais.
 
 ### CAPÍTULO XVI — Freguesia do Grilo
 
@@ -2348,7 +2350,7 @@ Rua do Miradouro entroncamento com a Trav. do Miradouro, Rua da Penacurva entron
 
 1.1 - Rua do Grilo (EM 582) antes do Caminho da Pedrinha.
 
-1.2 - Rua do Grilo (EM 582) Junto do Café Felícia;
+1.2 - Rua do Grilo (EM 582) Junto do [nome];
 
 1.3 - Rua do Grilo (EM 582) Junto da paragem do autocarro;
 
@@ -2368,11 +2370,11 @@ Rua do Miradouro entroncamento com a Trav. do Miradouro, Rua da Penacurva entron
 
 1.11 - Rua Prof. Alberto Patrício, junto da EB1
 
-1.12 - Rua Pe. António Gomes, Junto da Igreja;
+1.12 - Rua Pe. [nome], Junto da Igreja;
 
-1.13 - Rua Pe. António Gomes, junto do cemitério;
+1.13 - Rua Pe. [nome], junto do cemitério;
 
-1.14 - Rua de Passadouro, junto do Café Ferreira;
+1.14 - Rua de Passadouro, junto do [nome];
 
 1.15 - Rua de Passadouro, junto do Caminho da Talhada;
 
@@ -2484,7 +2486,7 @@ Rua do Miradouro entroncamento com a Trav. do Miradouro, Rua da Penacurva entron
 
 1.37 - Rua de Frades, entroncamento com a Rua Prof. Alberto Patrício;
 
-1.38 - Rua P.e António Gomes, entroncamento com a Rua do Covelo;
+1.38 - Rua P.e [nome], entroncamento com a Rua do Covelo;
 
 1.39 - Rua da Cruz, entroncamento com a Rua de Minhães;
 
@@ -2516,9 +2518,9 @@ a) Rua de Frades, desde o entroncamento com a Rua Prof. Alberto Patrício até �
 
 1 - È proibido estacionar nas seguintes artérias:
 
-a) Rua P.e António Gomes, sentido Junta Freguesia Passadouro, entre a curva da Fonte e o entroncamento com a Rua do Covelo;
+a) Rua P.e [nome], sentido Junta Freguesia Passadouro, entre a curva da Fonte e o entroncamento com a Rua do Covelo;
 
-b) Rua do Covelo, de ambos os lados da faixa de rodagem, entre o caminho do Covelo e a bifurcação das Ruas Pe. António Gomes e Prof. Alberto Patrício;
+b) Rua do Covelo, de ambos os lados da faixa de rodagem, entre o caminho do Covelo e a bifurcação das Ruas Pe. [nome]. [nome];
 
 c) Rua Prof. Alberto Patrício, sentido Passadouro sede da Junta de Freguesia, entre o limite do recreio da escola e entroncamento do Covelo.
 
@@ -2566,7 +2568,7 @@ Caminho do Outeiro.
 
 2 - Espelhos auxiliares de circulação:
 
-Rua de Sernande, entroncamento com a Rua de Silvares; Rua de Prof. Alberto Patrício, entroncamento com o Caminho do Seixo, Rua P.e António Gomes, entroncamento com a Rua do Covelo; Rua de Vinhais, entroncamento com o Caminho Fonte do Vale.
+Rua de Sernande, entroncamento com a Rua de Silvares; Rua de Prof. Alberto Patrício, entroncamento com o Caminho do Seixo, Rua P.e [nome], entroncamento com a Rua do Covelo; Rua de Vinhais, entroncamento com o Caminho Fonte do Vale.
 
 ### CAPÍTULO XVII — Freguesia de Loivos do Monte
 
@@ -2618,9 +2620,9 @@ d) Na EN- 321 junto ao cruzamento da EM1228 com a Rua de Santa Comba (ao km 2 da
 
 1.10 - Rua do Cruzeiro, entroncamento com a EN 321;
 
-1.11 - Rua P.e João Ribeiro, entroncamento com a EN 321;
+1.11 - Rua P.e [nome], entroncamento com a EN 321;
 
-1.12 - Trav. Do Cruzeiro, entroncamento com a rua P.e João Ribeiro;
+1.12 - Trav. Do Cruzeiro, entroncamento com a rua P.e [nome];
 
 1.13 - Av. da Igreja, entroncamento com a EM 1128;
 
@@ -2630,7 +2632,7 @@ d) Na EN- 321 junto ao cruzamento da EM1228 com a Rua de Santa Comba (ao km 2 da
 
 1.16 - Rua Francisco Carlos Azeredo, entroncamento com a EM 1128;
 
-1.17 - Rua Drª.Emilia Silva, entroncamentos com a EM 1128;
+1.17 - Rua Drª.[nome], entroncamentos com a EM 1128;
 
 1.18 - Outeirinho, entroncamento com a EM 1128;
 
@@ -2652,7 +2654,7 @@ São de sentido proibido mas seguintes artérias:
 
 a) Rua do Parque de Merendas, sentido descendente, desde o largo até à Trav. do mesmo nome.
 
-b) Rua do Cruzeiro, sentido ascendente, desde a Rua P.e João Ribeiro, até à Trav. do mesmo nome.
+b) Rua do Cruzeiro, sentido ascendente, desde a Rua P.e [nome], até à Trav. do mesmo nome.
 
 ###### Artigo 128.º — Sentidos únicos
 
@@ -2744,9 +2746,9 @@ d) Espelhos auxiliares de circulação - Avenida da Igreja, na parte estreita, d
 
 1.6 - Rua da Sobreira, entroncamento com a Rua Central;
 
-1.7 - Rua P.e Serafim Ferreira, nos entroncamentos com a rua Central;
+1.7 - Rua P.e [nome], nos entroncamentos com a rua Central;
 
-1.8 - Rua Campo de Jogos, entroncamento com a Rua P.e Serafim Ferreira;
+1.8 - Rua Campo de Jogos, entroncamento com a Rua P.e [nome];
 
 1.9 - Rua da Costa, entroncamento com a Rua Campo de Jogos;
 
@@ -2868,7 +2870,7 @@ Sem prejuízo dos limites de velocidade impostos pelo Código da Estrada, nomead
 
 1.13 - Rua das Covas, entroncamento com a Rua de Geguintes;
 
-1.14 - Rua de Valeças, entroncamento com a rua António Modesto Araújo;
+1.14 - Rua de Valeças, entroncamento com a rua [nome];
 
 1.15 - Rua de Valeças, entroncamento com a Rua de Covas;
 
@@ -3006,7 +3008,7 @@ d) Lugar de Outoreça, Rua de S. Pedro, desde o rio Ovil, até ao entroncamento 
 
 a) Rua Dr. Acácio Reimão Rego, nos dois sentidos do trânsito, no troço compreendido entre a EN 321 e a rua do Vale;
 
-b) Rua do Reguengo, nos dois sentidos do trânsito, no troço compreendido, entre a Rua Dr. Acácio Reimão Rego (largo do alambique) e a entrada para a casa do sr. Manuel Pinheiro;
+b) Rua do Reguengo, nos dois sentidos do trânsito, no troço compreendido, entre a Rua Dr. Acácio Reimão Rego (largo do alambique) e a entrada para a casa do sr. [nome];
 
 c) Rua do Souto de Ervins, nos dois sentidos de trânsito, entre o Largo do Souto e a EN 321;
 
@@ -3044,7 +3046,7 @@ b) Sem saída - placa marca H4; Rua do Cruzeiro, Rua do Carvalho, Rua de Cimo da
 
 c) Travessia de animais - placa marca A19a - na EN 321, nos lugares de Chavães e Boscras, nos dois sentidos de trânsito à entrada e saída dos mesmos lugares.
 
-d) Espelhos auxiliares de circulação: EN 321 no entroncamento com a Rua Acácio Reimão Rego (Campinhos), no entroncamento com a Rua do Souto de Ervins, no entroncamento com a Rua dos Outeiros de Chavães, rua Imaculada Conceição, lado norte, entroncamento com a EN 321.
+d) Espelhos auxiliares de circulação: EN 321 no entroncamento com a Rua Acácio Reimão Rego (Campinhos), no entroncamento com a Rua do Souto de Ervins, no entroncamento com a Rua dos Outeiros de Chavães, rua [nome], lado norte, entroncamento com a EN 321.
 
 ### CAPÍTULO XXI — Freguesia de Ribadouro
 
@@ -3068,7 +3070,7 @@ d) Espelhos auxiliares de circulação: EN 321 no entroncamento com a Rua Acáci
 
 1.7 - Rua de Santo António, Junto do Parque da Pala Velha;
 
-1.8 - Rua de Santo António, próximo da Capela de S. Gonçalo;
+1.8 - Rua de Santo António, próximo da [nome];
 
 1.9 - Rua de Santo António, entroncamento com o Largo das Pereiras;
 
@@ -3162,7 +3164,7 @@ Para além de toda a sinalização atrás referida serão ainda sinalizadas as s
 
 a) Arruamentos sem saída - placa marca H4 - Caminho do Fundo da Rua, Caminho do Serrado, Caminho da Silveira, Caminho do Passadouro e rua das Cruzes;
 
-b) Espelhos auxiliares de circulação - Rua de Santo António, em frente à Alçada Romana.
+b) Espelhos auxiliares de circulação - Rua de Santo António, em frente à [nome].
 
 ### CAPÍTULO XXII — Freguesia de Santa Cruz do Douro
 
@@ -3328,7 +3330,7 @@ Na EM 581-1, entroncamento de acesso ao lugar da Pardeca, na EM 581-1 no Entronc
 
 1 - Passadeiras:
 
-1.1 - Rua de Baião (EN 108), Junto à Capela de S. Jorge;
+1.1 - Rua de Baião (EN 108), Junto à [nome];
 
 1.2 - No entroncamento da EN 108 com EN 211, três passadeiras;
 
@@ -3410,11 +3412,11 @@ Sem prejuízo dos limites de velocidade impostos pelo Código da Estrada, nomead
 
 ###### Artigo 168.º — Sentido proibido
 
-É de sentido proibido a Avenida Gregório da Fonseca, no arruamento norte, paralelo à Capela de S. Jorge, entre a EN 108 e as traseiras da Capela, e, no arruamento sul, desde as traseiras da Capela, até à EN 108.
+É de sentido proibido a Avenida Gregório da Fonseca, no arruamento norte, paralelo à [nome], entre a EN 108 e as traseiras da Capela, e, no arruamento sul, desde as traseiras da Capela, até à EN 108.
 
 ###### Artigo 169.º — Sentido único
 
-1 - É de sentido único a Av. Gregório da Fonseca, no arruamento norte paralelo à Capela de S. Jorge, entre as traseiras desta Capela e a EN 108 e no arruamento sul desde a EN 108 até às traseiras da Capela.
+1 - É de sentido único a Av. Gregório da Fonseca, no arruamento norte paralelo à [nome], entre as traseiras desta Capela e a EN 108 e no arruamento sul desde a EN 108 até às traseiras da Capela.
 
 2 - As proibições e indicações de sentido de trânsito referidas nos artigos anteriores, serão sinalizadas com os sinais verticais, marca C1, D1a e H3.
 
@@ -3522,7 +3524,7 @@ b) Rua do Pelourinho, sentido descendente, desde a Igreja até ao Pelourinho;
 
 ###### Artigo 177.º — Estacionamentos proibidos
 
-1 - É proibido estacionar na rua da Petada, sentido Teixeira/Teixeiró, desde a ponte até ao poste telefónico da primeira habitação após o Rio Teixeira.
+1 - É proibido estacionar na rua da Petada, sentido [nome]/Teixeiró, desde a ponte até ao poste telefónico da primeira habitação após o [nome].
 
 2 - A proibição atrás referida será sinalizada com a placa vertical marca C15
 
@@ -3536,7 +3538,7 @@ b) Para a viatura Funerária
 
 c) Para a viatura do Pároco
 
-2 - Rua de S. Pedro - Lugar de Táxis, entre a Rua de Pelourinho e a Ponte sobre o Rio Teixeira, paralelo ao muro lado nascente.
+2 - Rua de S. Pedro - Lugar de Táxis, entre a Rua de Pelourinho e a Ponte sobre o [nome], paralelo ao muro lado nascente.
 
 3 - Os lugares atrás referidos, serão demarcados no terreno, e, sinalizados com a placa vertical H1a, complementada com os painéis adicionais apropriados.
 
@@ -3546,7 +3548,7 @@ c) Para a viatura do Pároco
 
 Para além da sinalização referida nos artigos anteriores é ainda sinalizada a seguinte artéria:
 
-a) Passagem estreita: - placa vertical marca A4a - Rua de S. Pedro na Ponte sobre o Rio Teixeira.
+a) Passagem estreita: - placa vertical marca A4a - Rua de S. Pedro na Ponte sobre o [nome].
 
 b) Lomba - placa A2a - Rua de S. Pedro sobre a Ponte do Rio Teixeira.
 
@@ -3634,7 +3636,7 @@ a) Estradão de acesso ao lugar do Telhado, caminho da Moita, Caminho de Arrabal
 
 2 - Espelhos auxiliares de circulação:
 
-a) EN 304-3, entroncamento com a Estrada de S. Cosmado e EN 304-3, entroncamento com a Rua da Vinha Velha.
+a) EN 304-3, entroncamento com a Estrada [morada]-3, entroncamento com a Rua da Vinha Velha.
 
 ### CAPÍTULO XXVI — Freguesia de Tresouras
 
@@ -3646,7 +3648,7 @@ a) EN 304-3, entroncamento com a Estrada de S. Cosmado e EN 304-3, entroncamento
 
 1.1 - Sitio da Venda Nova;
 
-1.2 - Entre os caminhos da Cancela e de acesso à casa do Sr. Aníbal;
+1.2 - Entre os caminhos da Cancela e de acesso à casa do Sr. [nome];
 
 1.3 - Em frente à sede da Junta de Freguesia;
 
@@ -3678,13 +3680,13 @@ a) EN 304-3, entroncamento com a Estrada de S. Cosmado e EN 304-3, entroncamento
 
 1.5 - Caminho de Cancela, entroncamento com a EM 587;
 
-1.6 - Caminho proveniente da casa do Sr. Aníbal, entroncamento com a EM 587;
+1.6 - Caminho proveniente da casa do Sr. [nome], entroncamento com a EM 587;
 
 1.7 - Arruamento proveniente do Cemitério, entroncamento com a EM 587;
 
 1.8 - Caminho da Sobreira, entroncamento com a EM 587;
 
-1.9 - Saída do Lugar de Lamas, entroncamento com a EM 587;
+1.9 - [nome], entroncamento com a EM 587;
 
 1.10 - Saídas do Lugar de Quebrada, entroncamentos com a EM 587;
 
@@ -3734,7 +3736,7 @@ a) Caminho da Aldeia, Lugar das Lamas e Caminho das Regadas.
 
 1.2 - Espelhos auxiliares da circulação:
 
-a) Na EM 587, no entroncamento com Caminho das Cancela; EM 587 no entroncamento com o Caminho de Calvos e EM 587 no entroncamento com o Caminho das Regadas.
+a) Na EM 587, no entroncamento com Caminho das Cancela; EM 587 no entroncamento com o Caminho [morada] no entroncamento com o Caminho das Regadas.
 
 ### CAPÍTULO XXVII — Freguesia de Valadares
 
@@ -3872,7 +3874,7 @@ a) EM 579, entroncamento com a Trav. Covela de Cima e EM 579, entroncamento com 
 
 1.2 - No centro da povoação de Avezudes;
 
-1.3 - Rua Central de Viariz, entre a rua do Outeiro e a rua de S. Faustino;
+1.3 - Rua Central de Viariz, entre a rua do Outeiro e a rua de [nome];
 
 1.4 - Rua das Várzeas, próximo do entroncamento com a EM 580
 
@@ -3898,7 +3900,7 @@ a) EM 579, entroncamento com a Trav. Covela de Cima e EM 579, entroncamento com 
 
 1.3 - CM 1232, entroncamento com as EMs 578 e 580;
 
-1.4 - Rua Cimo de Vila, entroncamento com a rua de S. Faustino;
+1.4 - Rua Cimo de Vila, entroncamento com a rua de [nome];
 
 1.5 - Rua de S.Faustino, entroncamento com a EM 580;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 4009/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 14 de Outubro de 2005:
 
-Rui Manuel Marinho Monteiro Sanhudo, técnico principal de fisioterapia do quadro de pessoal deste Centro Hospitalar - autorizada a licença sem vencimento até 90 dias, com início em 28 de Novembro de 2005, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], técnico principal de fisioterapia do quadro de pessoal deste Centro Hospitalar - autorizada a licença sem vencimento até 90 dias, com início em 28 de Novembro de 2005, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 22 de Novembro de 2005. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

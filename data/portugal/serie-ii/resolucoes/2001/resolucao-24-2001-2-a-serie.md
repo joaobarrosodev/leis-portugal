@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Resolução n.º 24/2001 (2.ª série). - Delegação de competências. - Ao abr
 
 1 - No presidente do conselho administrativo, Dr. Henrique Manuel Soares Cruz - autorizar despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, bens duradouros e serviços e despesas de obras até 5 000 000$00.
 
-O presidente será substituído nas suas faltas ou impedimento temporário pelo vogal do conselho administrativo mestre António do Patrocínio do Amaral Azevedo.
+O presidente será substituído nas suas faltas ou impedimento temporário pelo vogal do conselho administrativo mestre [nome].
 
-2 - No Secretário da Escola, Dr. António Oliveira Louro Almeirão - autorizar a realização de despesas com aquisição de bens de consumo corrente, bens duradouros e serviços, até 300 000$00.
+2 - No Secretário da Escola, Dr. [nome] - autorizar a realização de despesas com aquisição de bens de consumo corrente, bens duradouros e serviços, até 300 000$00.
 
 3 - Entende-se que a presente delegação é efectuada sem prejuízo dos poderes de avocação, devendo mensalmente ser remetida para o conselho administrativo uma relação de todas as despesas autorizadas e pagamentos efectuados ao abrigo das competências agora delegadas.
 

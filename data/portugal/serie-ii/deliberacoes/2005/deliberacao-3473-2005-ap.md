@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3473/2005 - AP. - Por deliberação de 9 de Setembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Virgínia Maria Saavedra das Neves Freitas - autorizado o contrato de trabalho a termo certo como assistente administrativa, celebrado pelo período de três meses, trinta e cinco horas semanais, sendo remunerada pelo escalão 1, a partir de 21 de Setembro de 2005.
+[nome] - autorizado o contrato de trabalho a termo certo como assistente administrativa, celebrado pelo período de três meses, trinta e cinco horas semanais, sendo remunerada pelo escalão 1, a partir de 21 de Setembro de 2005.
 
 23 de Setembro de 2005. - Pelo Conselho de Administração, o Presidente, A. Maciel Barbosa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 635/2024/2
 
-Nos termos dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que no [Aviso n.º 11505/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11505-2024-867450459), publicado no Diário da República, 2.ª série, n.º 104, de 29 de maio de 2024, constatou-se, agora, que, por lapso, existe um engano na designação da carreira/categoria do trabalhador Vítor Daniel Nogueira Vieira.
+Nos termos dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que no [Aviso n.º 11505/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11505-2024-867450459), publicado no Diário da República, 2.ª série, n.º 104, de 29 de maio de 2024, constatou-se, agora, que, por lapso, existe um engano na designação da carreira/categoria do trabalhador [nome].
 
 Assim, retifica-se que onde se lê "Agente Municipal graduado" deve ler-se "Agente Municipal de 1.ª classe".
 

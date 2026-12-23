@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 870/2009
 
-Por ter sido publicado com inexactidão o [Aviso (extracto) n.º 4117/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/4117-2009-1655682) (Diário da República n.º 36, 2.ª Série, de 20 de Fevereiro de 2008), relativo à Homologação de Contratos de Pessoal Docente referentes ao ano lectivo 2008/2009, onde se lê: Filomena da Graça Cardoso Antunes deve ler-se: Filomena da Graça Cardoso Abrantes.
+Por ter sido publicado com inexactidão o [Aviso (extracto) n.º 4117/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/4117-2009-1655682) (Diário da República n.º 36, 2.ª Série, de 20 de Fevereiro de 2008), relativo à Homologação de Contratos de Pessoal Docente referentes ao ano lectivo 2008/2009, onde se lê: [nome] deve ler-se: [nome].
 
 13 de Março de 2009. - O Presidente do Conselho Executivo, Félix Manuel Bolaños Pereira de Matos.

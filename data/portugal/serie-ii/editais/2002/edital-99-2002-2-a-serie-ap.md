@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -822,7 +824,7 @@ Militares de qualquer graduação - grátis;
 
 Crianças até 12 anos acompanhadas de adultos, estudantes e professores devidamente identificados - grátis.
 
-2) Torre de Menagem do Castelo de Beja:
+2) [nome]:
 
 Entrada por pessoa - 1,20 euros - 240$;
 
@@ -1442,13 +1444,13 @@ A4 - 0,05 euros - 10$.
 
 ###### Artigo 74.º — Vide condições de prestação de serviços
 
-###### Artigo 74.º-A — Espectáculos Bejarte
+###### Artigo 74.º-A — [nome]
 
-1 - Os espectáculos integrados no programa Bejarte assumem duas variantes - Bejarte e Bejarte especial.
+1 - Os espectáculos integrados no programa [nome] assumem duas variantes - [nome] e [nome] especial.
 
-2 - Por cada espectáculo Bejarte, cada consumidor pagará uma taxa de 3 euros já com IVA incluído à taxa de 5% - 3,13 euros - 627$.
+2 - Por cada espectáculo [nome], cada consumidor pagará uma taxa de 3 euros já com IVA incluído à taxa de 5% - 3,13 euros - 627$.
 
-3 - Por cada espectáculo Bejarte especial, cada consumidor pagará a taxa de 5 euros já com IVA incluído à taxa de 5% - 5,21 euros - 1045$.
+3 - Por cada espectáculo [nome] especial, cada consumidor pagará a taxa de 5 euros já com IVA incluído à taxa de 5% - 5,21 euros - 1045$.
 
 4 - Os espectáculos referidos no n.º 1, quando o respectivo consumidor beneficiar de convite, está isento do pagamento da taxa respectiva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2406/2009
 
-Por ter saído com inexactidão o aviso n.º 16 341/2009, publicado no Diário da República, 2.ª série, n.º 182, de 18 de Setembro de 2009, rectifica-se que onde se lê «Alteração da posição remuneratória - Pessoal dos SAS - Isabel Maria Esquetim Carvalho da Luz Santos» deve ler-se «Alteração da posição remuneratória - Pessoal do IPP - Isabel Maria Esquetim Carvalho da Luz Santos».
+Por ter saído com inexactidão o aviso n.º 16 341/2009, publicado no Diário da República, 2.ª série, n.º 182, de 18 de Setembro de 2009, rectifica-se que onde se lê «Alteração da posição remuneratória - Pessoal dos SAS - [nome]» deve ler-se «Alteração da posição remuneratória - Pessoal do IPP - [nome]».
 
 21 de Setembro de 2009. - O Administrador, José Manuel Gomes.
 

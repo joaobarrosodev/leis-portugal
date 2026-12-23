@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1618/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 17 de Novembro de 2005:
 
-José Augusto Carmo Rodrigues Coutinho, assessor, escalão 2, índice 660, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor principal, escalão 1, índice 710, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assessor, escalão 2, índice 660, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor principal, escalão 1, índice 710, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
-João Carlos Deométrio Rodrigues Alves Guerra, assessor principal do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, a exercer funções no Centro Distrital de Segurança Social de Setúbal - nomeado, na sequência de concurso de provimento, na mesma categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., escalão 1, índice 710, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assessor principal do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, a exercer funções no Centro Distrital de Segurança Social de Setúbal - nomeado, na sequência de concurso de provimento, na mesma categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., escalão 1, índice 710, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
-Constantino Monteiro André Avelino, assessor do quadro de pessoal da ex-Direcção Regional do Ambiente e dos Recursos Naturais do Norte, a exercer funções na Comissão de Coordenação e Desenvolvimento Regional do Norte - nomeado, na sequência de concurso de provimento, na categoria de assessor principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., escalão 1, índice 710, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assessor do quadro de pessoal da ex-Direcção Regional do Ambiente e dos Recursos Naturais do Norte, a exercer funções na Comissão de Coordenação e Desenvolvimento Regional do Norte - nomeado, na sequência de concurso de provimento, na categoria de assessor principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., escalão 1, índice 710, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

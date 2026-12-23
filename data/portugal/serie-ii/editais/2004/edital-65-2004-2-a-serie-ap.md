@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 # Edital n.º 65/2004 (2.ª série) - AP
 
-Edital n.º 65/2004 (2.ª série) - AP. - Regulamento Tipo das Actividades Diversas, previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro. Transferência para as câmaras municipais de competências dos governos civis. - José Manuel Velhinho Amarelinho, vice-presidente da Câmara Municipal de Aljezur:
+Edital n.º 65/2004 (2.ª série) - AP. - Regulamento Tipo das Actividades Diversas, previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro. Transferência para as câmaras municipais de competências dos governos civis. - [nome], vice-presidente da Câmara Municipal de Aljezur:
 
 Torna público que a Câmara Municipal de Aljezur, em sua reunião ordinária de 28 de Outubro de 2003, deliberou, por unanimidade, aprovar o Regulamento Tipo das Actividades Diversas, previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro. Transferência para as câmaras municipais de competências dos governos civis, o qual foi aprovado pela Assembleia Municipal de Aljezur em sessão realizada no dia 21 de Novembro de 2003.
 

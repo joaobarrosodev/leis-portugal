@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,41 +100,41 @@ Organograma da Junta de Freguesia de Soutelo de Aguiar.
 
 Presidente - Vera Lúcia dos Santos Martins;
 
-Secretário - Rafael Agostinho Ferreira Cardoso;
+Secretário - [nome];
 
-Tesoureira - Andreia Cristina de Sousa Carvalho.
+Tesoureira - [nome].
 
 Assembleia de Freguesia:
 
 Órgão Deliberativo:
 
-Presidente - Manuel Joaquim Barbosa Pereira;
+Presidente - [nome];
 
-1.º Secretária - Paula Cristina Borges Monteiro;
+1.º Secretária - [nome];
 
-2.º Secretário - Tiago Jorge da Silva Pires.
+2.º Secretário - [nome].
 
 Outros Membros:
 
-António José de Almeida Gonçalves;
+[nome];
 
-Rodrigo Alexandre Lopes Gonçalves;
+[nome];
 
-Mónica Sofia Borges Gonçalves;
+[nome];
 
-Maria da Conceição da Silva Fidalgo.
+[nome].
 
 Serviços Administrativos:
 
 Assistente Técnica:
 
-Catarina da Assunção Alves Martins.
+[nome].
 
 Serviços Operacionais:
 
 Assistente Operacional:
 
-Francisco José Carvalho de Sousa.
+[nome].
 
 12 de junho de 2026. - A Presidente, Vera Lúcia dos Santos Martins.
 

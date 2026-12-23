@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ a) Avaliação curricular;
 
 b) Entrevista, no caso de a avaliação curricular se revelar inconclusiva para efeitos de seriação final dos candidatos.
 
-5 - As candidaturas deverão ser formalizadas em requerimento fornecido pela Faculdade e entregues pessoalmente ou enviadas pelo correio, sob registo, com aviso de recepção, até ao termo fixado no n.º 1, nos Serviços de Recursos Humanos da referida Faculdade, sitos em Campus de Campolide, 1099-032 Lisboa (telefone: 213801600).
+5 - As candidaturas deverão ser formalizadas em requerimento fornecido pela Faculdade e entregues pessoalmente ou enviadas pelo correio, sob registo, com aviso de recepção, até ao termo fixado no n.º 1, nos Serviços de Recursos Humanos da referida Faculdade, sitos em Campus de Campolide, 1099-032 Lisboa (telefone: [número]).
 
 6 - Os requerimentos de admissão ao concurso deverão ser acompanhados de curriculum vitae detalhado.
 

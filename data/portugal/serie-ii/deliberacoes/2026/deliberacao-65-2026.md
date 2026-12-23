@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1016745016:por
 title: Deliberação n.º 65/2026
 short_title: null
-summary: Nomeação de Ana Teresa Nunes Lufinha Vasconcelos na categoria de assistente graduado sénior de anestesiologia da
-  carreira médica e especial médica.
+summary: Nomeação de [nome] na categoria de assistente graduado sénior de anestesiologia da carreira médica e especial médica.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 65/2026
 
-Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 06/01/2026, a Dr.ª Ana Teresa Nunes Lufinha Vasconcelos, concorrente classificado em 1.º lugar no procedimento concursal comum para preenchimento de um posto de trabalho na categoria de assistente graduado sénior de anestesiologia, da carreira médica e especial médica hospitalar, aberto pelo [Aviso n.º 15124/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15124-2025-921730483), publicado no Diário da República, 2.ª série, n.º 116, de 18 de junho de 2025, foi nomeada na categoria de Assistente Graduado Sénior, 1.ª posição remuneratória, com produção de efeitos a 05/01/2026.
+Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 06/01/2026, a Dr.ª [nome], concorrente classificado em 1.º lugar no procedimento concursal comum para preenchimento de um posto de trabalho na categoria de assistente graduado sénior de anestesiologia, da carreira médica e especial médica hospitalar, aberto pelo [Aviso n.º 15124/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15124-2025-921730483), publicado no Diário da República, 2.ª série, n.º 116, de 18 de junho de 2025, foi nomeada na categoria de Assistente Graduado Sénior, 1.ª posição remuneratória, com produção de efeitos a 05/01/2026.
 
 14/01/2026. - O Presidente do Conselho de Administração, Pedro Correia Azevedo.
 

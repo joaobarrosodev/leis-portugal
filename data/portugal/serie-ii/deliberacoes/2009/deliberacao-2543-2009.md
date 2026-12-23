@@ -4,7 +4,7 @@ id: pt:dre:1720686:por
 title: Deliberação n.º 2543/2009
 short_title: null
 summary: Delibera a Câmara aprovar a abertura do procedimento para melhoramentos funcionais nos Centros Escolares da Quinta
-  das Mós, Conventinho e Quinta da Fonte Santa - reunião ordinária de 19 de Agosto de 2009
+  das Mós, [nome] - reunião ordinária de 19 de Agosto de 2009
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos se faz público que a Câmara Municipal de Loures deliberou em reunião ordinária de 19/08/2009, que a remodelação, modernização, requalificação e eficiência energética do Parque Escolar é um eixo prioritário de investimento do município, nos termos e para os efeitos do n.º 5 e da alínea a) do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.
 
-Assim e com base neste pressuposto, a Câmara deliberou aprovar a abertura do procedimento para a "Melhoramentos Funcionais nos Centros Escolares da Quinta das Mós, Conventinho e Quinta da Fonte Santa", assim como:
+Assim e com base neste pressuposto, a Câmara deliberou aprovar a abertura do procedimento para a "Melhoramentos Funcionais nos Centros Escolares da Quinta das Mós, [nome]", assim como:
 
 Convite para consulta a 3 empresas;
 

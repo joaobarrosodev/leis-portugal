@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Assim:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 11.º do [Decreto-Lei n.º 439/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/439-1978-274177), de 30 de Dezembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, para um mandato de três anos, o licenciado Joaquim José de Oliveira Reis para o cargo de presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão os licenciados Luís Filipe Salgado Zenha de Morais Correia, Jorge Manuel Quintela de Brito Jacob e Pedro Gonçalo de Brito Aleixo Bogas.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, para um mandato de três anos, o licenciado [nome] para o cargo de presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão os licenciados [nome], [nome].
 
-2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações e por designação do presidente da Câmara Municipal de Lisboa, para um mandato de três anos, o licenciado Miguel Teixeira Ferreira Roquette para o cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
+2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações e por designação do presidente da Câmara Municipal de Lisboa, para um mandato de três anos, o licenciado [nome] para o cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
 
 3 - Para efeitos dos números anteriores e de acordo com o disposto nos artigos 15.º e 39.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, os administradores das empresas públicas encontram-se sujeitos ao estatuto dos gestores públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 30 de julho de 2026, delegar, nos termos do artigo 44.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, todos os poderes necessários na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), Maria João Teixeira, para a prática de decisões expressas de não oposição e de decisões de oposição fundamentadas na falta ou insuficiência de documentos instrutórios, com respeito a comunicações prévias de publicidade relativa a PRIIP, previstas no n.º 2 do artigo 4.º do Regime Jurídico dos Pacotes de Produtos de Investimento de Retalho e de Produtos de Investimento com base em Seguros (PRIIP), aprovado pela [Lei n.º 35/2018](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), de 20 de julho, com as alterações introduzidas pelo [Decreto-Lei n.º 134/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2026-1145603610), de 9 de julho (RJPRIIP).
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 30 de julho de 2026, delegar, nos termos do artigo 44.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, todos os poderes necessários na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), [nome], para a prática de decisões expressas de não oposição e de decisões de oposição fundamentadas na falta ou insuficiência de documentos instrutórios, com respeito a comunicações prévias de publicidade relativa a PRIIP, previstas no n.º 2 do artigo 4.º do Regime Jurídico dos Pacotes de Produtos de Investimento de Retalho e de Produtos de Investimento com base em Seguros (PRIIP), aprovado pela [Lei n.º 35/2018](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), de 20 de julho, com as alterações introduzidas pelo [Decreto-Lei n.º 134/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2026-1145603610), de 9 de julho (RJPRIIP).
 
 A presente deliberação substitui o ponto C) da delegação de poderes constante da [Deliberação n.º 23/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/23-2023-205744067), publicada no Diário da República, n.º 4/2023, 2.ª série, de 2023-01-05, e produz efeitos a partir da data de publicação, considerando-se ratificados todos os atos praticados desde 14 de julho de 2026 em matéria abrangida pela presente delegação de poderes.
 

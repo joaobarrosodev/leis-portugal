@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais PILAV:
 
 ALF, os:
 
-ALFG PILAV 130695 C, Hugo Filipe Almeida Máximo, AFA.
+ALFG PILAV [número] C, [nome], AFA.
 
-ALFG PILAV 130730 E, Diamantino José Costa Ferreira. AFA.
+ALFG PILAV [número] E, [nome]. AFA.
 
-ALFG PILAV 131425 E, Gonçalo Jorge Veiga Trindade, AFA.
+ALFG PILAV [número] E, [nome], AFA.
 
-ALFG PILAV 131531 F, Tomás Filipe Esperança Virgílio, AFA.
+ALFG PILAV [número] F, [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 

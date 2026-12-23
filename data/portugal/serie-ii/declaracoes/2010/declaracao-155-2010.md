@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 16 de Junho de 2010.
 
-Virgílio Pedro Pinto, 1.º Sargento de Trms/Man. n.º 1916020, do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], 1.º Sargento de Trms/Man. n.º 1916020, do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 Comando-Geral da Guarda em Lisboa, Carmo, 12 de Julho de 2010. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, COR INF.
 

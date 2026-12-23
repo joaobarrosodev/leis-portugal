@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 2183/2004 - AP. - Por deliberação de 16 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Alexandre Manuel Moita Fonseca, Ana Cristina Casimiro Dias, Andreia Maria Paiva Gouveia, António Manuel Antunes Caetano, Carla Marisa Silva Fortes, Carolina Maria Rossa Cachola, Célia Maria Ribeiro Cardoso, Eunice Santos Barros, Dinazarda Patrícia Almeida Seguy, Guilhermina Maria Camelo Bonifácio, Joana Manuel Gonçalves Fonseca, Joana Rita Nóbrega Ferreira Moita, Maria Amália Salgueiro Ribeiro Rodrigues, Maria Lídia Silva Cruz, Maria Narcisa Faria Rodrigues, Pedro Miguel Andrade Azevedo Veloso, Rosália Maria Jesus Urbano Cerqueira, Rui Daniel Ferreira Marques Silva, Sandra Sofia Ribeiro Gonçalves Godinho, Sílvia Isabel Ai Ai Monteiro, Sílvia Patrícia Gouveia Borrelfo, Sónia Margarida Martins Gomes Fernandes e Ulisses Leandro Alves Melo Almada - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 1 de Outubro de 2003, para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 1 de Outubro de 2003, para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Outubro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

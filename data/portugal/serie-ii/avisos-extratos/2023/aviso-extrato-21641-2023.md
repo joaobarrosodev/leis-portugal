@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Nos termos do disposto nos artigos 30.º e 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugados com a alínea b) do artigo 7.º,
 
-artigo 9.º, n.º 1 do artigo 10.º, e da alínea a) do n.º 1 do artigo 32.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de julho, torna-se público que, por despacho autorizador, de 19 de outubro de 2023, do Diretor da Faculdade de Ciências da Universidade de Lisboa, Professor Doutor Luís Manuel Pinto da Rocha Afonso Carriço, se encontra aberto, pelo prazo de 10 (dez) dias úteis, contados a partir da data de publicação na Bolsa de Emprego Público, concurso externo de ingresso, para admissão de 2 (dois) Especialistas de Informática, grau 1, nível 2, da carreira de pessoal de informática, do mapa de pessoal não docente e não investigador da Faculdade de Ciências da Universidade de Lisboa (FCUL), na modalidade de contrato de trabalho em funções públicas, a termo resolutivo certo, com a duração de 01 (um) ano, podendo ser renovado, por iguais períodos, até à duração máxima de 3 (três) anos.
+artigo 9.º, n.º 1 do artigo 10.º, e da alínea a) do n.º 1 do artigo 32.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de julho, torna-se público que, por despacho autorizador, de 19 de outubro de 2023, do Diretor da Faculdade de Ciências da Universidade de Lisboa, Professor Doutor [nome], se encontra aberto, pelo prazo de 10 (dez) dias úteis, contados a partir da data de publicação na Bolsa de Emprego Público, concurso externo de ingresso, para admissão de 2 (dois) Especialistas de Informática, grau 1, nível 2, da carreira de pessoal de informática, do mapa de pessoal não docente e não investigador da Faculdade de Ciências da Universidade de Lisboa (FCUL), na modalidade de contrato de trabalho em funções públicas, a termo resolutivo certo, com a duração de 01 (um) ano, podendo ser renovado, por iguais períodos, até à duração máxima de 3 (três) anos.
 
 Caracterização dos postos de trabalho a ocupar, em conformidade com o mapa de pessoal aprovado: Os postos de trabalho a concurso envolvem o exercício de funções da carreira e categoria de Especialista de Informática de grau 1, nível 2, tal como descritas no [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março e na [Portaria n.º 358/2002](https://diariodarepublica.pt/dr/detalhe/portaria/358-2002-301068), de 03 de abril.
 

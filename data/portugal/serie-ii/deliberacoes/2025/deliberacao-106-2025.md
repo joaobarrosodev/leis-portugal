@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:904574044:por
 title: Deliberação n.º 106/2025
 short_title: null
-summary: Nomeação da licenciada Vanessa Baptista Veloso do Carmo em regime de substituição como diretora de Serviços de Relações
-  Internacionais.
+summary: Nomeação da licenciada [nome] em regime de substituição como diretora de Serviços de Relações Internacionais.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 10 de janeiro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Vanessa Baptista Veloso do Carmo, em regime de substituição, como Diretora de Serviços de Relações Internacionais, do Departamento de Relações Internacionais e Cooperação da AIMA, I. P..
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Relações Internacionais, do Departamento de Relações Internacionais e Cooperação da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Relações Internacionais, do Departamento de Relações Internacionais e Cooperação, o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,14 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 10 de janeiro de 20
 
 ## ANEXO — Nota Curricular
 
-Vanessa Baptista Veloso do Carmo é licenciada em Relações Internacionais pelo Instituto Superior de Ciências Sociais e Políticas (2005), pós-graduada em Relações Internacionais, variante Estudos Europeus (2007) e especialização em Segurança e Informações (2012), ambas pelo ISCSP, e ainda em Gestão de Informações e Segurança (2023), pela Nova IMS.
-
-Possui vários cursos profissionais, de entre os quais relevam o Curso de Política Externa Nacional, Introdução à Gestão de Crises Sociais na Europa com Impacto Transnacional, Curso de Análise de Dinâmicas Regionais de Segurança e Defesa e o XV Curso de Defesa para Jovens.
-
-É Técnica Superior desde 2009, ano da conclusão do Curso de Estudos Avançados em Gestão Pública, pelo Instituto Nacional de Administração, tendo sempre exercido funções na área das Relações Internacionais em distintas áreas governamentais e serviços, como sejam a Direção-Geral de Política da Justiça, Serviço de Estrangeiro e Fronteiras, Presidência do
-
-Conselho de Ministros e, atualmente, Agência para a Integração, Migrações e Asilo, I. P. (AIMA).
-
-No âmbito das suas funções no Departamento de Relações Internacionais da AIMA, integra alguns grupos de trabalho no âmbito do Conselho e da Comissão Europeia na área das migrações e, sobretudo, no domínio do asilo. Foi designada elemento da comissão executiva do Grupo de Trabalho constituído com a missão de preparar, coordenar e assegurar a execução do Plano Nacional de Implementação do Pacto em matéria de Migração e Asilo.
+[…]
 
 318582813

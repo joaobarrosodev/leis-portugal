@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1932/2011
 
 Por ter sido publicado com inexactidão o aviso n.º 23264/2011, no Diário da República, 2.ª série, n.º 229, de 29 de Novembro de 2011, a p. 46927, vimos pelo presente proceder à seguinte rectificação:
 
-Onde se lê «[...]Ezequiel João Nunes Duarte, Victor Hugo Ferreira Silva Oliveira, Justino Manuel Nogueira Ferreira [...]» deve ler-se «Ezequiel João Nunes Duarte, Justino Manuel Nogueira Ferreira [...]».
+Onde se lê «[...][nome], [nome], [nome] [...]» deve ler-se «[nome], [nome] [...]».
 
 30 de Novembro de 2011. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

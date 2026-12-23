@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,15 +140,15 @@ c) Entrevista.
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Doutor José Augusto Alves, professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior.
+Presidente - Doutor [nome], professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior.
 
 Vogais efectivos:
 
-Mestre Rita Alexandra Prior Falhas Santos Rocha, professora-adjunta da Escola Superior de Desporto de Rio Maior.
+Mestre [nome], professora-adjunta da Escola Superior de Desporto de Rio Maior.
 
-Mestre Félix Luís de Lima e Cunha Hopffer Romero, professor-adjunto da Escola Superior de Desporto de Rio Maior.
+Mestre [nome], professor-adjunto da Escola Superior de Desporto de Rio Maior.
 
-Vogal suplente - Mestre Vítor Manuel Milheiro, professor-adjunto da Escola Superior de Desporto de Rio Maior.
+Vogal suplente - Mestre [nome], professor-adjunto da Escola Superior de Desporto de Rio Maior.
 
 12 - O presidente do júri, nas suas faltas e impedimentos, será substituído pela 1.ª vogal efectiva.
 

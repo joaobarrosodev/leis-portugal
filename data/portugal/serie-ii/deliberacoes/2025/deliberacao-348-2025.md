@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Para conhecimento dos interessados torna-se pública a lista unitária de ordena
 
 | Posição | Nome | Nota final |
 | --- | --- | --- |
-| 1 | Ana Teresa Pinto e Silva | 18,05 |
-| 2 | Helena Isabel Carvalho da Costa Nunes | 16,22 |
-| 3 | Maria Beatriz Cabral Machado França Santos | 16,02 |
-| 4 | Miguel Filipe Frederico Meneses Moreira | 13,85 |
-| 5 | Maria Beatriz Martins Faria | 12,62 |
+| 1 | [nome] | 18,05 |
+| 2 | [nome] | 16,22 |
+| 3 | [nome] | 16,02 |
+| 4 | [nome] | 13,85 |
+| 5 | [nome] | 12,62 |
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

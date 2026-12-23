@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -405,7 +407,7 @@ Processo de Candidatura
 
 a) Atestado comprovativo do tempo de residência no Concelho de Viana do Alentejo e composição do agregado familiar emitido pela Junta de Freguesia da respetiva área de residência;
 
-b) Certificado de habilitações com a respetiva classificação ou indicação da classificação de candidatura ao ensino superior, ou Ficha ENES facultada pelo estabelecimento de ensino secundário que o/a candidato/a frequentou, do qual conste a média de candidatura ao ensino superior para os/as candidatos/as que ingressem no ensino superior;
+b) Certificado de habilitações com a respetiva classificação ou indicação da classificação de candidatura ao ensino superior, ou [nome] facultada pelo estabelecimento de ensino secundário que o/a candidato/a frequentou, do qual conste a média de candidatura ao ensino superior para os/as candidatos/as que ingressem no ensino superior;
 
 c) Documento emitido pelo estabelecimento de ensino superior onde o/a candidato/a esteve matriculado/a no ano letivo anterior, comprovativo do aproveitamento escolar, com indicação do curso, ano curricular, disciplinas/unidades curriculares, número de créditos e notas obtidas;
 

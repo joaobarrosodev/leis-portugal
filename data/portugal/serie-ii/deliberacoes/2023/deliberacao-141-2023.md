@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207177650:por
 title: Deliberação n.º 141/2023
 short_title: null
-summary: Delegação de competências do conselho de administração no vogal executivo Paulo Jorge Espiga Alexandre
+summary: Delegação de competências do conselho de administração no vogal executivo [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Deliberação n.º 141/2023
 
-Delegação de competências no vogal executivo Paulo Jorge Espiga Alexandre
+Delegação de competências no vogal executivo [nome]
 
-Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, o Conselho de Administração do Centro Hospitalar Universitário Lisboa Central, E. P. E., na sua reunião de 15 de dezembro de 2022, deliberou delegar no Vogal Executivo, Paulo Jorge Espiga Alexandre, os seguintes poderes e competências, a serem exercidos em conformidade com as normas e procedimentos internos vigentes:
+Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, o Conselho de Administração do Centro Hospitalar Universitário Lisboa Central, E. P. E., na sua reunião de 15 de dezembro de 2022, deliberou delegar no Vogal Executivo, [nome], os seguintes poderes e competências, a serem exercidos em conformidade com as normas e procedimentos internos vigentes:
 
 1 - As competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 

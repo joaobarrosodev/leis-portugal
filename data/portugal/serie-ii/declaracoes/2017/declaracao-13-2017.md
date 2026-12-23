@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:106568554:por
 title: Declaração n.º 13/2017
 short_title: null
-summary: Eleição da Juiz Conselheira Dr.ª Isabel Cristina Mota Marques da Silva como vice-presidente do Supremo Tribunal Administrativo
+summary: Eleição da Juiz Conselheira Dr.ª [nome] como vice-presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por eleição realizada no dia 8 de fevereiro de 2017:
 
-Dr.ª Isabel Cristina Mota Marques da Silva Juiz Conselheira da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleita Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
+Dr.ª [nome] Juiz Conselheira da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleita Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
 
 15 de fevereiro de 2017. - O Presidente do Supremo Tribunal Administrativo, Vítor Manuel Gonçalves Gomes.
 

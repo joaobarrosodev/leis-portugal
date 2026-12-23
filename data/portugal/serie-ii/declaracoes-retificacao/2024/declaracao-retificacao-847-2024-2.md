@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 847/2024/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 167, de 29 de agosto de 2024, referente ao contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, na categoria de professor associado com agregação, da Doutora Ana Maria Santos Bettencourt, [Despacho (extrato) n.º 10130/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10130-2024-886180610), retifica-se onde se lê "Por despacho de 03/04/2023," e "com efeitos a partir de 03/04/2023" deve ler-se "Por despacho de 13/04/2023," e "com efeitos a partir de 13/04/2023", respetivamente.
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 167, de 29 de agosto de 2024, referente ao contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, na categoria de professor associado com agregação, da Doutora [nome], [Despacho (extrato) n.º 10130/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10130-2024-886180610), retifica-se onde se lê "Por despacho de 03/04/2023," e "com efeitos a partir de 03/04/2023" deve ler-se "Por despacho de 13/04/2023," e "com efeitos a partir de 13/04/2023", respetivamente.
 
 2 de outubro de 2024. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

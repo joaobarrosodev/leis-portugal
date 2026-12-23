@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +103,15 @@ validation:
 
 Edital n.º 422/2005 (2.ª série) - AP. - António Pedro Rebelo Costa, presidente da Câmara Municipal da Ribeira Grande:
 
-Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo e para efeitos do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, está patente para apreciação pública, o projecto de Regulamento de Utilização das Piscinas Municipais das Poças da Ribeira Grande, na Secção de Expediente desta Câmara Municipal, para recolha de sugestões.
+Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo e para efeitos do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, está patente para apreciação pública, o projecto de Regulamento de Utilização das Piscinas Municipais [nome], na Secção de Expediente desta Câmara Municipal, para recolha de sugestões.
 
-O período de consulta e de exposição do Regulamento de Utilização das Piscinas Municipais das Poças é de 30 dias, a contar da data da sua publicação, sendo o horário coincidente com o horário dos serviços, onde se encontra exposto.
+O período de consulta e de exposição do Regulamento de Utilização das Piscinas Municipais [nome] é de 30 dias, a contar da data da sua publicação, sendo o horário coincidente com o horário dos serviços, onde se encontra exposto.
 
 Mais se faz saber que, os interessados deverão apresentar as suas observações ou sugestões ao referido Regulamento, por escrito, nos Serviços de Expediente da Câmara Municipal de Ribeira Grande, sendo as mesmas dirigidas ao presidente da Câmara Municipal.
 
 6 de Junho de 2005. - O Presidente da Câmara, António Pedro Rebelo Costa.
 
-Regulamento de Utilização das Piscinas Municipais das Poças
+Regulamento de Utilização das Piscinas Municipais [nome]
 
 ### CAPÍTULO I — Princípios gerais de orientação
 
@@ -119,13 +121,13 @@ Constitui missão destas estruturas, servir os cidadãos ao nível de actividade
 
 ###### Artigo 2.º
 
-As normas e condições de funcionamento, cedência e utilização das Piscinas Municipais das Poças do concelho da Ribeira Grande, ficam subordinadas ao disposto no presente Regulamento.
+As normas e condições de funcionamento, cedência e utilização das Piscinas Municipais [nome] do concelho da Ribeira Grande, ficam subordinadas ao disposto no presente Regulamento.
 
 ### CAPÍTULO II — Administração e funcionamento
 
 ###### Artigo 3.º
 
-1 - As Piscinas Municipais das Poças é uma infra-estrutura com características que permitem desenvolver actividades durante a época do Verão, compreendida entre os meses de Junho e Setembro e é constituída por áreas distintas, nomeadamente, piscinas descobertas, zona de praia e instalações de apoio, que englobam as seguintes estruturas:
+1 - [nome] é uma infra-estrutura com características que permitem desenvolver actividades durante a época do Verão, compreendida entre os meses de Junho e Setembro e é constituída por áreas distintas, nomeadamente, piscinas descobertas, zona de praia e instalações de apoio, que englobam as seguintes estruturas:
 
 I - Piscinas descobertas:
 
@@ -187,7 +189,7 @@ A Câmara Municipal da Ribeira Grande não se responsabiliza por quaisquer objec
 
 A utilização e admissão no recinto das Piscinas Municipais obedecerão ao seguinte critérios:
 
-a) Lotação máxima instantânea nas Piscinas Municipais das Poças é de 900 utentes;
+a) Lotação máxima instantânea nas Piscinas Municipais [nome] é de 900 utentes;
 
 b) Obrigam-se os frequentadores das Piscinas Municipais, para poderem entrar, ao prévio pagamento das respectivas tarifas, descritas na tabela anexa do presente Regulamento de utilização e ao cumprimento do regulamento existente;
 
@@ -229,7 +231,7 @@ a) O acesso à zona de banho por qualquer utente que não se apresente em fato d
 
 b) O acesso à instalação por parte de qualquer criança com idade inferior a 12 anos desde que não esteja acompanhada por um adulto que se responsabilize pela sua vigilância, segurança e comportamento;
 
-c) A entrada a pessoas estranhas aos serviços nos departamentos sinalizados existentes nas Piscinas Municipais das Poças;
+c) A entrada a pessoas estranhas aos serviços nos departamentos sinalizados existentes nas Piscinas Municipais [nome];
 
 d) O acesso de animais domésticos ao recinto das piscinas;
 

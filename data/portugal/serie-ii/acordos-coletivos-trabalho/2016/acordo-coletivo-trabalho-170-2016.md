@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Em resultado da manifestação das vontades convergentes da autarquia e dos trab
 
 Município de Vila Real, representado pelo Presidente da Câmara Municipal, Eng. Rui Jorge Cordeiro Gonçalves dos Santos,
 
-FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representada, pelo Secretário-Geral Jorge Manuel Nobre dos Santos e Vice Secretário-Geral José Joaquim Abraão.
+FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representada, pelo Secretário-Geral [nome].
 
-STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por Baltazar Afonso Ferreira Gonçalves, na qualidade de Tesoureiro, membro da Direção Nacional e Mandatário, nos termos do disposto do artigo 48.º dos Estatutos do STAL, publicados na 1.ª série, n.º 3 do Boletim do Trabalho e Emprego de 22 de janeiro de 2014, e Carlos Fernando Costa Martins, na qualidade de membro da Direção Nacional e Mandatário,
+STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome], na qualidade de Tesoureiro, membro da Direção Nacional e Mandatário, nos termos do disposto do artigo 48.º dos Estatutos do STAL, publicados na 1.ª série, n.º 3 do Boletim do Trabalho e Emprego de 22 de janeiro de 2014, e [nome], na qualidade de membro da Direção Nacional e Mandatário,
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -455,15 +457,15 @@ Pelas Associações Sindicais:
 
 Pela FESAP:
 
-Jorge Manuel Nobre dos Santos, Secretário-Geral.
+[nome], Secretário-Geral.
 
-José Joaquim Abraão, Vice-Secretário Geral.
+[nome], Vice-Secretário Geral.
 
 Pelo STAL:
 
-Baltazar Afonso Ferreira Gonçalves, Tesoureiro membro da Direção e Mandatário;
+[nome], Tesoureiro membro da Direção e Mandatário;
 
-Carlos Fernando Costa Martins, membro da Direção Nacional e Mandatário.
+[nome], membro da Direção Nacional e Mandatário.
 
 Depositado em 11 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 24/2016, a fls. 6 do livro n.º 2.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:869418054:por
 title: Deliberação n.º 801/2024
 short_title: null
-summary: Autoriza o mestre Joaquim Manuel Marques Osório a exercer as funções de diretor de serviços de Planeamento, Gestão
-  e Controlo.
+summary: Autoriza o mestre [nome] a exercer as funções de diretor de serviços de Planeamento, Gestão e Controlo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ A publicação da Portaria n.º 319/2012, de 12 de outubro, com as alterações 
 
 Que as direções de serviços são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau, de acordo com o previsto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 3 do artigo 5.º dos Estatutos do IEFP, I. P.
 
-Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 3 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, o mestre, Joaquim Manuel Marques Osório, a exercer as funções de Diretor de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo, dos Serviços de Coordenação da Delegação Regional do Norte, cargo de direção intermédia de 1.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 1 de abril de 2024.
+Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 3 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, o mestre, [nome], a exercer as funções de Diretor de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo, dos Serviços de Coordenação da Delegação Regional do Norte, cargo de direção intermédia de 1.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 1 de abril de 2024.
 
 2024-05-21. - A Diretora de Serviços de Pessoal, Marina Alexandra de Almeida Rana.
 

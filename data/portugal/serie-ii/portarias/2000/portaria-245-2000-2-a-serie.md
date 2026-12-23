@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 245/2000 (2.ª série)
 
-Portaria n.º 245/2000 (2.ª série). - Considerando que em 29 de Maio de 1993 cessou a comissão de serviço da licenciada Maria do Rosário dos Santos Ramalho no cargo de chefe de divisão de Estudos de Educação Ambiental e Defesa do Consumidor da extinta Delegação Regional do Alentejo do Ministério do Ambiente e Recursos Naturais e que a mesma reúne os requisitos legais necessários para o provimento na categoria de técnico superior principal;
+Portaria n.º 245/2000 (2.ª série). - Considerando que em 29 de Maio de 1993 cessou a comissão de serviço da licenciada [nome] no cargo de chefe de divisão de Estudos de Educação Ambiental e Defesa do Consumidor da extinta Delegação Regional do Alentejo do Ministério do Ambiente e Recursos Naturais e que a mesma reúne os requisitos legais necessários para o provimento na categoria de técnico superior principal;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

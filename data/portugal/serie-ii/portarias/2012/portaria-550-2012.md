@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de Oficiais ENGEL
 
 Tenente-Coronel:
 
-MAJ ENGEL Q 100853 G, Pedro Miguel Rodrigues dos Santos DMSA
+MAJ ENGEL Q [número] G, [nome]
 
-Preenche vaga de TCOR em aberto no respetivo quadro especial, verificada em 1 de outubro de 2010 que, nos termos do n.º 5 do artigo 165.º do EMFAR se encontrava transitoriamente ocupada pelo MAJ ENGEL 106091 A, Luís Miguel da Costa Telha.
+Preenche vaga de TCOR em aberto no respetivo quadro especial, verificada em 1 de outubro de 2010 que, nos termos do n.º 5 do artigo 165.º do EMFAR se encontrava transitoriamente ocupada pelo MAJ ENGEL [número] A, [nome].
 
-Fica colocado à esquerda do TCOR ENGEL 083356 J, Delfim Zambujo das Dores.
+Fica colocado à esquerda do TCOR ENGEL [número] J, [nome].
 
 Conta a antiguidade desde 1 de outubro de 2012.
 
@@ -124,6 +126,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206437057

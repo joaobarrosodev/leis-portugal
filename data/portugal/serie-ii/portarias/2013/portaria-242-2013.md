@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e com o n.º 1 do artigo 167.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do Serviço Técnico os seguintes militares:
 
-9104907 2TEN TSN (MEC) RC João Miguel Baptista do Ó Duarte
+[número] 2TEN TSN (MEC) RC [nome] do Ó Duarte
 
-9105006 2TEN TN (ELT) RC Pedro Aníbal Viegas Soares D'Albergaria Rodrigues
+[número] 2TEN TN (ELT) RC [nome]
 
 no posto de subtenente, a contar de 07 de março de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os respetivos vencimentos, do novo posto, de acordo com a alínea c) do n.º 1 e n.º 2 do artigo 68.º do EMFAR, ficando colocados na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
 Conforme estipulado no n.º 4 do artigo 167.º do EMFAR, os segundos-tenentes RC ficam graduados no posto de segundo-tenente, sendo-lhes aplicável o previsto no n.º 5 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 512098 subtenente da classe do Serviço Técnico Luciano Carlos Rosa da Silveira Dutra.
+Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe do Serviço Técnico [nome].
 
 12-04-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

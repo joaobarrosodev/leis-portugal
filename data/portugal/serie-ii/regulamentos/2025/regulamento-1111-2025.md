@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1258,7 +1260,7 @@ União de Freguesias de Poceirão e Marateca - Localização
 
 Árvore inserida em conjunto arbóreo
 
-| Localização | Pinheiro Ramudo - Águas de Moura - Palmela |
+| Localização | Pinheiro [nome] - Águas de Moura - Palmela |
 | --- | --- |
 | Coordenadas GPS(ETRS 89) | Latitude: 38°41’0,24”NLongitude: 8°44’29,26”W |
 | Espécies | Pinus pinea L. |
@@ -1267,7 +1269,7 @@ Publicação Diário da República, n.º 198, 2.ª série, de 24/08/1993.
 
 Árvores Classificadas de Interesse Municipal
 
-Pinheiro Manso - Pinheiro Ramudo - Localização
+[nome] - [nome] - Localização
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/937071252/937071311.png) |
 | --- |

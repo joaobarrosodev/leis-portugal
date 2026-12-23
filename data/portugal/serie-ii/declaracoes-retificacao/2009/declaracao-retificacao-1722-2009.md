@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter saído com inexactidão o [Despacho n.º 14568/2009](https://diariodarepublica.pt/dr/detalhe/despacho/14568-2009-3289285) da Ministra da Saúde, publicado no Diário da República, n.º 123, 2.ª série de 29 de Junho de 2009, e mediante declaração da entidade emitente, a seguir se rectifica:
 
-Onde se lê «Nos termos e ao abrigo do artigo 1.º do Regulamento Interno do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais...» deve ler-se «Nos termos e ao abrigo do artigo 21.º do Regulamento Interno do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais...».
+Onde se lê «Nos termos e ao abrigo do artigo 1.º do Regulamento Interno do Centro de Medicina de Reabilitação da Região Centro - [nome]...» deve ler-se «Nos termos e ao abrigo do artigo 21.º do Regulamento Interno do Centro de Medicina de Reabilitação da Região Centro - [nome]...».
 
 10 de Julho de 2009. - O Secretário-Geral, João Nabais.
 

@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:1428016:por
-title: Deliberação n.º 1363-M/2007
+title: Deliberação n.º 1363-M/[número]
 short_title: null
 summary: Criação do ciclo de estudos conducente ao grau de doutor em Saúde Pública
 jurisdiction: portugal
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
   errors: []
 ---
 
-# Deliberação n.º 1363-M/2007
+# Deliberação n.º 1363-M/[número]
 
 Por deliberação da secção permanente do senado, em reunião de 24 de Janeiro de 2007, sob proposta do conselho científico da Faculdade de Medicina da Universidade do Porto, foi aprovada, nos termos do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, por aplicação do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, a criação do ciclo de estudos conducente ao grau de doutor em Saúde Pública, da Faculdade de Medicina, registado pela Direcção-Geral do Ensino Superior sob o n.º R/B-Cr 404/2007, sujeito ao seguinte Regulamento:
 

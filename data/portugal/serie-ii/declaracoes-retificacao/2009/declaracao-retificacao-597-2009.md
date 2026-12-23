@@ -4,7 +4,7 @@ id: pt:dre:1804096:por
 title: Declaração de Rectificação n.º 597/2009
 short_title: null
 summary: Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, rectifica-se
-  o despacho (extracto) n.º 32 317/2008, da enfermeira Teresa Paula Silva Machado
+  o despacho (extracto) n.º 32 317/2008, da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 597/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, o despacho (extracto) n.º 32 317/2008, rectifica-se que onde se lê «com efeitos a 2 de Julho de 2008 (...) Teresa Paula Silva Machado (...)» deve ler-se «com efeitos a 19 de Dezembro de 2008 (...) Teresa Paula Silva Machado (...)».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, o despacho (extracto) n.º 32 317/2008, rectifica-se que onde se lê «com efeitos a 2 de Julho de 2008 (...) [nome] (...)» deve ler-se «com efeitos a 19 de Dezembro de 2008 (...) [nome] (...)».
 
 9 de Janeiro de 2009. - O Presidente do Conselho Directivo, Rui Portugal.

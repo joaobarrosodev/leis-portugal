@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3184757:por
 title: Declaração de Rectificação n.º 325/2009
 short_title: null
-summary: Rectificação da nomeação do funcionário Vítor Manuel de Oliveira Gomes
+summary: Rectificação da nomeação do funcionário [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 325/2009
 
-No Diário da República, 2 série, n.º 4, de 7 de Janeiro de 2009, foi publicado com inexactidão a reclassificação profissional, do funcionário, Vítor Manuel de Oliveira Gomes, assim onde se lê: «O funcionário deverá tomar posse, no prazo de 20 dias a contar da data da publicação deste aviso no Diário da República.» deve ler-se: «Esta nomeação produz efeitos a partir de 31 de Dezembro de 2008, para a qual foi reconhecida a urgente conveniência de serviço».
+No Diário da República, 2 série, n.º 4, de 7 de Janeiro de 2009, foi publicado com inexactidão a reclassificação profissional, do funcionário, [nome], assim onde se lê: «O funcionário deverá tomar posse, no prazo de 20 dias a contar da data da publicação deste aviso no Diário da República.» deve ler-se: «Esta nomeação produz efeitos a partir de 31 de Dezembro de 2008, para a qual foi reconhecida a urgente conveniência de serviço».
 
 15 de Janeiro de 2009. - A Presidente da Câmara, Ana Cristina Ribeiro.
 

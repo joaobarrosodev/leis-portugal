@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 317/2009
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, na página 3497, o despacho (extracto) n.º 3152/2009, relativo à nomeação da técnica especialista do mapa de pessoal deste Instituto, Maria da Graça da Silva Pereira, rectifica-se:
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, na página 3497, o despacho (extracto) n.º 3152/2009, relativo à nomeação da técnica especialista do mapa de pessoal deste Instituto, [nome], rectifica-se:
 
 Onde se lê:
 

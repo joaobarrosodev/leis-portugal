@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:787112:por
 title: Deliberação n.º 60/2007
 short_title: null
-summary: Autoriza a transferência da enfermeira graduada Cláudia Cristina Rodrigues Vaz Castela para o quadro de pessoal do
-  Hospital Amato Lusitano - Castelo Branco
+summary: Autoriza a transferência da enfermeira graduada [nome] para o quadro de pessoal do Hospital Amato Lusitano - Castelo
+  Branco
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 60/2007
 
-Por deliberação da Administração Regional de Saúde do Centro de 20 de Outubro de 2006 e por despacho da Administração Regional de Saúde de Lisboa e Vale do Tejo de 27 de Novembro de 2006 e após ter havido acordo entre o Hospital Amato Lusitano - Castelo Branco e o Centro Hospitalar de Lisboa (Hospital de São José), foi autorizada a transferência de Cláudia Cristina Rodrigues Vaz Castela, enfermeira graduada do quadro de pessoal do Centro Hospitalar de Lisboa (Hospital de São José) para o quadro de pessoal do Hospital Amato Lusitano - Castelo Branco, com efeitos a partir de 1 de Janeiro de 2007. (Isentos de fiscalização prévia do Tribunal de Contas.)
+Por deliberação da Administração Regional de Saúde do Centro de 20 de Outubro de 2006 e por despacho da Administração Regional de Saúde de Lisboa e Vale do Tejo de 27 de Novembro de 2006 e após ter havido acordo entre o Hospital Amato Lusitano - Castelo Branco e o Centro Hospitalar de Lisboa (Hospital de São José), foi autorizada a transferência de [nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar de Lisboa (Hospital de São José) para o quadro de pessoal do Hospital Amato Lusitano - Castelo Branco, com efeitos a partir de 1 de Janeiro de 2007. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 18 de Dezembro de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

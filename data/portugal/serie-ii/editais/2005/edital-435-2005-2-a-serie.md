@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 435/2005 (2.ª série)
 
-Edital n.º 435/2005 (2.ª série). - O conselho científico da Faculdade de Arquitectura da Universidade do Porto, na sua reunião de 19 de Janeiro de 2005, aprovou o seguinte júri para apreciação do pedido de equivalência ao grau de mestre em arquitectura apresentado pelo licenciado Ademar Luís Gonzaga Machado:
+Edital n.º 435/2005 (2.ª série). - O conselho científico da Faculdade de Arquitectura da Universidade do Porto, na sua reunião de 19 de Janeiro de 2005, aprovou o seguinte júri para apreciação do pedido de equivalência ao grau de mestre em arquitectura apresentado pelo licenciado [nome]:
 
-Presidente - Arquitecto Manuel Pinheiro Fernandes de Sá, professor associado com agregação da Faculdade de Arquitectura da Universidade do Porto.
+Presidente - [nome], professor associado com agregação da Faculdade de Arquitectura da Universidade do Porto.
 
 Vogais:
 
-Doutor Rui Manuel Trindade Braz Afonso, professor auxiliar da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor auxiliar da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor José António Oliveira Bandeirinha, professor auxiliar do Departamento de Arquitectura da Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor auxiliar do Departamento de Arquitectura da Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
 
 11 de Fevereiro de 2005. - O Presidente do Conselho Científico, Alexandre Alves Costa.

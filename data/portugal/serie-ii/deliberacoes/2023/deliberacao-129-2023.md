@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 O Conselho Regional de Lisboa da Ordem dos Advogados, reunido em sessão plenária em 18 de janeiro de 2023, delibera, ao abrigo das disposições conjugadas do artigo 44.º, n.º 1 do Código do Procedimento Administrativo aprovado pelo DL n.º 4/2015, de 7 de janeiro, e do artigo 54.º, n.º 1 e n.º 2 do Estatuto da Ordem dos Advogados aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro, delegar, com efeitos imediatos:
 
-a) A competência atribuída ao Conselho Regional, na alínea h), do n.º 1 do artigo 54.º do EOA (Promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo), no Presidente Dr. João Massano, e nos Vice-Presidentes Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa.
+a) A competência atribuída ao Conselho Regional, na alínea h), do n.º 1 do artigo 54.º do EOA (Promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo), no Presidente Dr. João Massano, e nos Vice-Presidentes Dr.ª [nome], Dr. [nome]. [nome].
 
-b) A competência atribuída ao Conselho Regional, na alínea l), do n.º 1 do artigo 54.º do EOA (Receber e tramitar preparatoriamente as inscrições dos advogados e dos advogados estagiários) no Presidente Dr. João Massano, e nos Vice-Presidentes Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa.
+b) A competência atribuída ao Conselho Regional, na alínea l), do n.º 1 do artigo 54.º do EOA (Receber e tramitar preparatoriamente as inscrições dos advogados e dos advogados estagiários) no Presidente Dr. João Massano, e nos Vice-Presidentes Dr.ª [nome], Dr. [nome]. [nome].
 
-c) As competências atribuídas ao Conselho Regional, nas alíneas o) e p), do n.º 1 do artigo 54.º do EOA (Nomear advogado ao interessado que lho solicite por não encontrar quem aceite voluntariamente o seu patrocínio e notificar essa nomeação, logo que realizada, ao requerente e ao advogado nomeado e julgar a escusa que o advogado nomeado nos termos referidos na alínea anterior eventualmente alegue, e que deve requerer dentro das 48 horas contadas da notificação da sua nomeação ou do facto superveniente que a fundamente), no Presidente Dr. João Massano, nos Vice-Presidentes Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa, e no Vogal Dr. Nuno Ricardo Guilherme.
+c) As competências atribuídas ao Conselho Regional, nas alíneas o) e p), do n.º 1 do artigo 54.º do EOA (Nomear advogado ao interessado que lho solicite por não encontrar quem aceite voluntariamente o seu patrocínio e notificar essa nomeação, logo que realizada, ao requerente e ao advogado nomeado e julgar a escusa que o advogado nomeado nos termos referidos na alínea anterior eventualmente alegue, e que deve requerer dentro das 48 horas contadas da notificação da sua nomeação ou do facto superveniente que a fundamente), no Presidente Dr. João Massano, nos Vice-Presidentes Dr.ª [nome], Dr. [nome]. [nome], e no Vogal Dr. [nome].
 
-d) A competência atribuída ao Conselho Regional, na alínea u), do n.º 1 do artigo 54.º do EOA (Exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área da sua região) no Presidente Dr. João Massano, nos Vice-Presidentes Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa.
+d) A competência atribuída ao Conselho Regional, na alínea u), do n.º 1 do artigo 54.º do EOA (Exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área da sua região) no Presidente Dr. João Massano, nos Vice-Presidentes Dr.ª [nome], Dr. [nome]. [nome].
 
 18 de janeiro de 2023. - O Presidente do Conselho Regional de Lisboa, João Massano.
 

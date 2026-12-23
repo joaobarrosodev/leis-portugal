@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -440,7 +442,7 @@ Os expositores serão responsáveis pelos danos ou prejuízos que causarem aos e
 
 ###### Artigo 34.º — Realização de espetáculos e outros eventos culturais
 
-1 - Alguns destes equipamentos Culturais (Castelo, Auditório do CIMI e Auditório do Núcleo Arqueológico) poderão receber a realização de espetáculos e outros eventos. Para assegurar a normal e correta realização de qualquer espetáculo ou outra iniciativa, é obrigatória a apresentação prévia dos seguintes elementos:
+1 - Alguns destes equipamentos Culturais (Castelo, Auditório do [nome]) poderão receber a realização de espetáculos e outros eventos. Para assegurar a normal e correta realização de qualquer espetáculo ou outra iniciativa, é obrigatória a apresentação prévia dos seguintes elementos:
 
 a) Esquemas técnicos de luz e som;
 
@@ -524,7 +526,7 @@ Tabela de preços
 
 Auditórios
 
-Auditório do CIMI e Auditório do Núcleo Arqueológico da Porta dos Figos
+Auditório do [nome]
 
 Dias úteis:
 

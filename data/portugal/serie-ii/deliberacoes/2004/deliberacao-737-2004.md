@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 737/2004. - Por deliberação de 5 de Maio de 2004 do conselho directivo:
 
-Lénea Cristina Mendes da Silva Guerreiro de Brito Frazão, Isabel Maria Pedroso Nobre Miguel, Lina Maria Lobato Lopes, Maria Inês Quintino Pereira Ferreira, Margarida Maria Serra, Ana Paula da Soledade Calapez Leandro Costa, Maria de Nazaré Matos Rodrigues Girão, Cristina Maria da Veiga Pacheco, João Luís Oliveira da Costa, Maria Gabriela Carrilho Mariano Raimundo, Teresa Manuela Carrilho Serém Lopes, Sandra Paula da Costa Carvalho Lourenço Selas, Áurea Pereira Pinto Jesus, Jacinta das Dores Chula Janeiro Enfermeiro, Ana Maria de Jesus Vaz da Cruz, Maria do Rosário Nunes Mendes Antunes, Maria de Nazaré Silva Rolo de Oliveira, Maria de Fátima Pereira Correia Serra, João Sousa Pêro de Mato, Rodolfo Manuel Marques Ramos Couto Ferreira, assistentes administrativos principais do quadro de pessoal deste Centro - nomeados definitivamente, precedendo concurso, na categoria de assistente administrativo especialista, da carreira de assistente administrativo, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerados da categoria de origem a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] Janeiro Enfermeiro, [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais do quadro de pessoal deste Centro - nomeados definitivamente, precedendo concurso, na categoria de assistente administrativo especialista, da carreira de assistente administrativo, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerados da categoria de origem a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Maio de 2004. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

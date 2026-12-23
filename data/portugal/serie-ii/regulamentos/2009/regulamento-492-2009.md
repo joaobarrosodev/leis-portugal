@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -436,7 +438,7 @@ a) Início - 04h00;
 
 b) Fecho - 09h00.
 
-###### Artigo 23.º — (Entrada e Saída de Géneros ou Mercadorias)
+###### Artigo 23.º — (Entrada e [nome] ou Mercadorias)
 
 A entrada e saída de géneros ou mercadorias e respectiva embalagem só pode ser feita com a prévia autorização dos responsáveis do mercado e pelos acessos especialmente destinados a esse fim, não sendo permitido acumular géneros e volumes, quer nos espaços circundantes, quer nas zonas destinadas à circulação do público.
 

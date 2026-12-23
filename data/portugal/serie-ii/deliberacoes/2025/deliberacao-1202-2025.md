@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1202/2025
 
-Faz-se público que, por deliberação de 03.09.2025 do Conselho de Escola da Escola Superior Agrária de Coimbra (ESAC), foi designado o Vice-Presidente da ESAC, Prof. Doutor João Filipe Marques Gândara, para assumir de forma interina o cargo de Presidente da ESAC, a partir do dia 5 de setembro, nos termos do n.º 4 do artigo 54.º dos Estatutos do Instituto Politécnico de Coimbra.
+Faz-se público que, por deliberação de 03.09.2025 do Conselho de Escola da Escola Superior Agrária de Coimbra (ESAC), foi designado o Vice-Presidente da ESAC, Prof. [nome], para assumir de forma interina o cargo de Presidente da ESAC, a partir do dia 5 de setembro, nos termos do n.º 4 do artigo 54.º dos Estatutos do Instituto Politécnico de Coimbra.
 
 5 de setembro de 2025. - O Presidente do Conselho da ESAC, Carlos José Dias Pereira.
 

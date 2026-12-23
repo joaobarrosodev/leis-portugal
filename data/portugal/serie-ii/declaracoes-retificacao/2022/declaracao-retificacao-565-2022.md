@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicaç
 
 No sumário, onde se lê:
 
-«Designa para exercer as funções de técnica especialista a licenciada Rosa Maria Bento de Matos Sécio Raposeiro.»
+«Designa para exercer as funções de técnica especialista a licenciada [nome].»
 
 deve ler-se:
 
-«Designa para exercer as funções de adjunta a licenciada Rosa Maria Bento de Matos Sécio Raposeiro.»
+«Designa para exercer as funções de adjunta a licenciada [nome].»
 
 31 de maio de 2022. - O Secretário de Estado da Educação, António de Oliveira Leite
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 3231/2009
 
-Carmindo João da Costa Soares, Presidente da Junta de Freguesia de Merelim (S. Paio), cumprindo o estipulado no n.º 1 do artigo 2.º do Decreto -[Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407), de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião do Executivo, e aprovado em minuta, de 10 de Novembro de 2009, para execução da empreitada de "Requalificação e ampliação da Escola EB 1 de Merelim (S. Paio)", convidando as empresas Construbracara - Construções, Lda., com sede em Braga; Construções R. & F. Oliveira, Lda., com sede em Braga; Jacinto Antunes da Silva, S. A., com sede em Braga.
+Carmindo João da Costa Soares, Presidente da Junta de Freguesia de Merelim (S. Paio), cumprindo o estipulado no n.º 1 do artigo 2.º do Decreto -[Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407), de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião do Executivo, e aprovado em minuta, de 10 de Novembro de 2009, para execução da empreitada de "Requalificação e ampliação da Escola EB 1 de Merelim (S. Paio)", convidando as empresas Construbracara - Construções, Lda., com sede em Braga; Construções R. & [nome], Lda., com sede em Braga; [nome], S. A., com sede em Braga.
 
 10 de Novembro de 2009. - O Presidente da Junta, Carmindo João da Costa Soares.
 

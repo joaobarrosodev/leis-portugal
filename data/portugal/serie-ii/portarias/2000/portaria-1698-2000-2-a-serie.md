@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1698/2000 (2.ª série)
 
-Portaria n.º 1698/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o SMOR INF (06716266) José Sacramento Vicente passe à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 16 de Junho de 2000; fica com a remuneração mensal de 390 138$00; conta 46 anos, 8 meses e 9 dias de serviço, nos termos do artigo 45.º do EMFAR.
+Portaria n.º 1698/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o SMOR INF ([número]) [nome] passe à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 16 de Junho de 2000; fica com a remuneração mensal de 390 138$00; conta 46 anos, 8 meses e 9 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 13 de Julho de 2000. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, Eduardo Augusto Carneiro Teixeira, major-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -390,7 +392,7 @@ c) Para os documentos emanados de países signatários ou aderentes à Convenç�
 
 17.2 - Os dados pessoais recolhidos pelo IGCP, E. P. E. serão conservados pelo período de tempo necessário ao cumprimento de obrigações legalmente previstas, designadamente no âmbito do regime jurídico da prevenção do branqueamento de capitais e do financiamento do terrorismo.
 
-17.3 - Os titulares dos dados pessoais, para questões relacionadas com os mesmos, podem contactar o IGCP, E. P. E. por e-mail, para dpo@igcp.pt, ou por carta dirigida ao Encarregado da Proteção de Dados para a morada Avenida da República, 57, 1.º andar, 1050-189 Lisboa.
+17.3 - Os titulares dos dados pessoais, para questões relacionadas com os mesmos, podem contactar o IGCP, E. P. E. por e-mail, para dpo@igcp.pt, ou por carta dirigida ao Encarregado da Proteção de Dados para a morada Avenida [morada], [morada] Lisboa.
 
 18 - Dever de identificação e diligência
 

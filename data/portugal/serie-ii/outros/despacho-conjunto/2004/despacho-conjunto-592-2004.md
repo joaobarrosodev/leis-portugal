@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ validation:
 
 # Despacho Conjunto n.º 592/2004
 
-Despacho conjunto n.º 592/2004. - A Companhia Portuguesa de Produção de Electricidade, S. A. (CPPE), pretende implementar na parte terminal do rio Sabor, municípios de Alfândega da Fé, Macedo de Cavaleiros, Mogadouro e Torre de Moncorvo, um projecto de aproveitamento hidroeléctrico, que compreende uma barragem principal e respectiva albufeira e uma barragem de pequena altura, localizada a jusante (contra-embalse), que servirá para regularizar os caudais turbinados no escalão principal, utilizando para o efeito terrenos parcialmente inseridos no sítio "PTCON0021 - Rios Sabor e Maçãs", designado na 1.ª fase da lista nacional de sítios, através da [Resolução do Conselho de Ministros n.º 142/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/142-1997-194626), de 28 de Agosto, e a Zona de Protecção Especial dos Rios Sabor e Maçãs, designada através do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de Setembro.
+Despacho conjunto n.º 592/2004. - A Companhia Portuguesa de Produção de Electricidade, S. A. (CPPE), pretende implementar na parte terminal do rio Sabor, municípios de Alfândega da Fé, Macedo de Cavaleiros, Mogadouro e Torre de Moncorvo, um projecto de aproveitamento hidroeléctrico, que compreende uma barragem principal e respectiva albufeira e uma barragem de pequena altura, localizada a jusante (contra-embalse), que servirá para regularizar os caudais turbinados no escalão principal, utilizando para o efeito terrenos parcialmente inseridos no sítio "PTCON0021 - [nome]", designado na 1.ª fase da lista nacional de sítios, através da [Resolução do Conselho de Ministros n.º 142/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/142-1997-194626), de 28 de Agosto, e a Zona de Protecção Especial dos [nome], designada através do [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de Setembro.
 
 Considerando que a infra-estrutura que a CPPE pretende implementar vem dar resposta à necessidade de construção de um aproveitamento hidroeléctrico na zona superior da bacia hidrográfica do rio Douro, em coerência com os objectivos estabelecidos na [Resolução do Conselho de Ministros n.º 4/96](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/4-1996-588820), de 17 de Janeiro;
 

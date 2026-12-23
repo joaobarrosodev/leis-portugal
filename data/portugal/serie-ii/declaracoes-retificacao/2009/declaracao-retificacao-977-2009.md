@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter saído com inexactidão no Diário da República n.º 237 - 2.ª série 
 
 "onde se lê"
 
-"...Diogo Gouveia Pinto Antunes Cabrita, ssistente de Cirurgia Geral do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E., autorizada a licença sem vencimento de longa duração, com efeitos a 24 de Novembro de 2008".
+"...[nome], ssistente de Cirurgia Geral do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E., autorizada a licença sem vencimento de longa duração, com efeitos a 24 de Novembro de 2008".
 
 "deve ler-se"
 
-"...Diogo Gouveia Pinto Antunes Cabrita, ssistente de Cirurgia Geral do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E., autorizada a licença sem vencimento por um ano, com efeitos a 24 de Novembro de 2008".
+"...[nome], ssistente de Cirurgia Geral do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E., autorizada a licença sem vencimento por um ano, com efeitos a 24 de Novembro de 2008".
 
 20 de Março de 2009. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.
 

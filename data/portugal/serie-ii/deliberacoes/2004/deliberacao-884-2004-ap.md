@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 884/2004 - AP
 
-Deliberação n.º 884/2004 - AP. - Por deliberação do conselho de administração de 26 de Março de 2004, foi autorizada a prática do regime de horário acrescido ao enfermeiro-chefe José João Silva e ao enfermeiro graduado Paulo Alexandre Ferreira Chaves Coelho de 1 de Abril a 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 884/2004 - AP. - Por deliberação do conselho de administração de 26 de Março de 2004, foi autorizada a prática do regime de horário acrescido ao enfermeiro-chefe [nome] e ao enfermeiro graduado [nome] de 1 de Abril a 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Março de 2004. - O Vogal Executivo, Nuno Valença Ferreira.

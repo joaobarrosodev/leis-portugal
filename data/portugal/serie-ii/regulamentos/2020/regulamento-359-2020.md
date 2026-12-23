@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ Endereço Eletrónico: ___
 
 Em representação do menor à minha responsabilidade (com idade igual ou superior a 12 anos) nome: ___
 
-Declaro:
+[nome]:
 
 Para os efeitos previstos no disposto no artigo 13.º do Regulamento Geral de Proteção de Dados (EU)2016/679 do P. E. e do Conselho de 27 de abril (RGPD) presto por este meio, o meu consentimento para o tratamento dos seus dados pessoais indicados na ficha de inscrição (nome, morada, idade, endereço de correio eletrónico, número de telemóvel e género). Os dados pessoais recolhidos destinam-se à emissão pelo Município do Barreiro do Cartão Cheque Cultura e ao possível contacto com o seu beneficiário, caso seja necessário, o qual poderá exercer, em qualquer momento, o direito de acesso, retificação, anulação, limitação, portabilidade, eliminação e oposição à utilização dos seus dados pessoais, incluindo a revogação do consentimento.
 

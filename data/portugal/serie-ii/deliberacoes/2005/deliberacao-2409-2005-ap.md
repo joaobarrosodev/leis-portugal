@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2409/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Campanhã:
 
-Sara Neto Lopes Silva - início em 13 de Dezembro de 2004.
+[nome] - início em 13 de Dezembro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas, Unidade de Vila do Conde:
 
-Gaspar José Oliveira Santos - início em 30 de Dezembro de 2004.
+[nome] - início em 30 de Dezembro de 2004.
 
 27 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

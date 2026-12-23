@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2333,7 +2335,7 @@ Na falta de pagamento voluntário dos serviços de águas, além da interrupçã
 
 ###### Artigo 129.º — Resolução alternativa de litígios
 
-Para dirimir os conflitos entre a “Entidade gestora” e os “Utilizadores” é, de acordo com o exigido no artigo 19.º da Lei n.º 144/2015, de 8 de setembro, designado o CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, sito na Rua D. Afonso Henriques, n.º 1, 4700-030 Braga, telefone 2533619107, e-mail: geral@cniacc.pt.
+Para dirimir os conflitos entre a “Entidade gestora” e os “Utilizadores” é, de acordo com o exigido no artigo 19.º da Lei n.º 144/2015, de 8 de setembro, designado o CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, sito na Rua D. Afonso Henriques, n.º 1, 4700-030 Braga, telefone [número], e-mail: geral@cniacc.pt.
 
 ### CAPÍTULO VI — PENALIDADES
 
@@ -2714,7 +2716,7 @@ oo) “Entidade titular”: entidade que, nos termos da lei, tem por atribuiçã
 
 pp) “Estrutura tarifária”: conjunto geral de tarifas aplicáveis por força da prestação dos serviços de águas e respetivas regras de aplicação;
 
-qq) “Fatura”: documento obrigatório emitido pela “Entidade gestora” em nome do “Titular” do “Contrato”, para pagamento dos serviços prestados referentes a um determinado período temporal e onde se discriminam os serviços prestados (volumes de água fornecidos e recolhidos), “Serviços Auxiliares” e outros), assim como as tarifas correspondentes a cada serviço e montante de IVA e TRH;
+qq) “Fatura”: documento obrigatório emitido pela “Entidade gestora” em nome do “Titular” do “Contrato”, para pagamento dos serviços prestados referentes a um determinado período temporal e onde se discriminam os serviços prestados (volumes de água fornecidos e recolhidos), “Serviços Auxiliares” e outros), assim como as tarifas correspondentes a cada serviço e montante de [nome];
 
 rr) “Famílias Numerosas”: agregados familiares monoparentais ou compostos por cônjuges ou pessoas que vivam em união de facto e que tenham a seu cargo cinco ou mais pessoas;
 
@@ -3452,7 +3454,7 @@ Torneiras e/ou outros dispositivos de utilização associadas a estas redes dota
 
 Evitar armazenamentos prolongados, idealmente inferiores a 10 dias.
 
-## ANEXO ATC.19 — Aproveitamento de Águas Pluviais e Águas Freáticas
+## ANEXO ATC.19 — Aproveitamento de [nome]
 
 1 - Os sistemas de aproveitamento drenagem de águas pluviais e de águas freáticas são constituídos pelos seguintes elementos:
 
@@ -3910,7 +3912,7 @@ ANEXOS TÉCNICOS DESENHADOS - ATD
 
 ## ANEXO ATD.8 — Sistema Predial de Abastecimento de Água - ramal de Ligação Domiciliário
 
-(pormenor, de acordo com Procedimento PO-19-IT.00 da CMB)
+(pormenor, de acordo com Procedimento [número].00 da CMB)
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/918014370/918014541.png) |
 | --- |

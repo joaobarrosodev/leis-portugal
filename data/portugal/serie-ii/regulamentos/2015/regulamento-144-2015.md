@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Após cinco anos de vigência do [Aviso n.º 15252/2009](https://diariodarepubli
 
 i) A introdução do conceito de neutralidade tecnológica, que, no que respeita ao licenciamento radioelétrico, levou ao abandono da referência a tecnologias como o GSM (Global System for Mobile Communications) ou o UMTS (Universal Mobile Telecommunications System), e ao surgimento das redes que suportam Serviços de Comunicações Eletrónicas Terrestres;
 
-ii) A necessidade de definir o conceito de licença de rede MSS 2 GHz (Serviço Móvel por Satélite na faixa dos 2 GHz), com estações CGC (Complementary Ground Component);
+ii) A necessidade de definir o conceito de licença de rede MSS 2 GHz (Serviço Móvel por Satélite na faixa dos 2 GHz), com estações CGC ([nome]);
 
 iii) A decisão da Conferência Mundial de Radiocomunicações (WRC-12) que identificou, no âmbito do Serviço Móvel Aeronáutico, redes que suportam aplicações de superfície;
 

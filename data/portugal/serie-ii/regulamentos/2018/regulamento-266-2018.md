@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:125517259:por#art-25'
     detail: O presente regulamento revoga o [Regulamento n.º 266/2018], publicado na 2.ª série do Diário da República n.º
       91, de 11 de maio.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ A ENSIGAIA - Educação e Formação, Sociedade Unipessoal, Lda., entidade insti
 
 de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), publicado no Diário da República, 1.ª série, n.º 176, de 13 de setembro, à alteração do regulamento n.º 522/2014, de 17 de novembro, dos cursos técnicos superiores profissionais.
 
-23 de abril de 2018. - O Gerente, Manuel de Almeida Damásio.
+23 de abril de 2018. - O Gerente, [nome].
 
 Regulamento dos Cursos Técnicos Superiores Profissionais
 

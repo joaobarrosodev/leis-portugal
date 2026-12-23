@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ Sendo a transparência um dos pilares fundamentais do Orçamento Participativo, 
 
 5 - Considerando o Orçamento Participativo como uma iniciativa do Município de Lagoa, esta obriga-se ao cumprimento das políticas de privacidade adotadas pela Autarquia, bem como ao cumprimento da legislação aplicável na sua versão vigente, disponível no site do município.
 
-6 - Cada participante poderá, a qualquer momento e de forma unilateral, solicitar o apagamento dos seus dados, bastando para o efeito enviar email para protecaodados@lagoa-acores.pt.
+6 - Cada participante poderá, a qualquer momento e de forma unilateral, solicitar o apagamento dos seus dados, bastando para o efeito enviar email para [número].
 
 ###### Artigo 19.º — Gestão
 

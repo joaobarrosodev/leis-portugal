@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ h) Beneficiar do reembolso das taxas moderadoras pagas ao Serviço Nacional de S
 
 i) Beneficiar da entrega gratuita, de acordo com o regulamento municipal de manuais escolares, dos livros escolares para os seus filhos que frequentem os 1.º, 2.º e 3.º ciclos de estudos;
 
-j) Beneficiar da taxa social de água e saneamento, mediante requerimento acompanhado de documento comprovativo da condição de bombeiro, prova de habitação própria e permanente (anexar IMI da habitação ou contrato de arrendamento), recibo da água, da eletricidade e taxa de lixo em seu nome, mediante protocolo a celebrar com a empresa Águas de Paços de Ferreira.
+j) Beneficiar da taxa social de água e saneamento, mediante requerimento acompanhado de documento comprovativo da condição de bombeiro, prova de habitação própria e permanente (anexar IMI da habitação ou contrato de arrendamento), recibo da água, da eletricidade e taxa de lixo em seu nome, mediante protocolo a celebrar com a empresa [nome].
 
 k) Beneficiar da isenção de pagamento da taxa de recolha de lixo sólido urbano, mediante requerimento acompanhado de documento comprovativo da condição de bombeiro, prova da habitação própria e permanente (anexar IMI da habitação ou contrato de arrendamento), recibo da água e da eletricidade;
 

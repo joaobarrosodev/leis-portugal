@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ e) Assegurar o apoio informático aos utilizadores no uso do equipamento inform�
 
 f) Documentar, sempre que necessário ou solicitado, todas as intervenções correctivas e de melhoria, com entrega do respectivo relatório;
 
-g) Experiência de trabalho na gestão de serviços de Control de Domínio e correio electrónico, preferencialmente Exchange, DHCP, Active Directory, e Remote Instalation Services;
+g) Experiência de trabalho na gestão de serviços de Control de Domínio e correio electrónico, preferencialmente Exchange, DHCP, Active Directory, e [nome];
 
 h) Assegurar a formação interna dos utilizadores no uso de algumas aplicações, nomeadamente: SINUS, SAM, SAPE, BAS, ALERT P1, SISO, BD RNU e pacote Office - Word, Excel, Powerpoint, Access;
 

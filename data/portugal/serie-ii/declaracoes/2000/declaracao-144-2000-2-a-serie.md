@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Declaração n.º 144/2000 (2.ª série). - Por razões de indisponibilidade man
 
 Área de biologia - 41 lugares:
 
-Presidente - Engenheiro Hélder Jesus Gil, subdirector-geral da Direcção-Geral do Ambiente.
+Presidente - Engenheiro [nome], subdirector-geral da Direcção-Geral do Ambiente.
 
 Vogais efectivos:
 
-1.º Jorge Manuel Carvalho Ferreira Alves, director de serviços do Departamento de Recursos Humanos da Saúde.
+1.º [nome], director de serviços do Departamento de Recursos Humanos da Saúde.
 
-2.º Dr.ª Isabel Maria Duarte Melo Raposo, assessora principal do IPAMB.
+2.º Dr.ª [nome], assessora principal do IPAMB.
 
 Vogais suplentes:
 
-Dr. Mário Serra Pereira e Dr.ª Maria Helena Fernandes, secretário-geral-adjunto e directora de serviços do Ministério do Ambiente.
+Dr. [nome].ª [nome], secretário-geral-adjunto e directora de serviços do Ministério do Ambiente.
 
 Áreas de engenharia agrícola (4 lugares), engenharia agronómica (2 lugares), engenharia do ambiente (4 lugares), engenharia biofísica (2 lugares), engenharia florestal/silvicultura (16 lugares), engenharia zootécnica (6 lugares) e engenharia geológica, geologia e geologia económica e aplicada (5 lugares):
 
-Presidente - Engenheiro Paulo José da Luz Carmo, chefe de divisão.
+Presidente - Engenheiro [nome], chefe de divisão.
 
 Vogais efectivos:
 
-1.º Dr. Paulo Manuel Estadão, assessor principal.
+1.º Dr. [nome], assessor principal.
 
-2.º Engenheira Maria Isabel Pires, técnica superior de 1.ª classe.
+2.º Engenheira [nome], técnica superior de 1.ª classe.
 
 Vogais suplentes:
 
-Engenheira Maria de Lourdes Miguel, técnica superior principal, e João Eduardo V. Ferreira, técnico superior de 1.ª classe.
+Engenheira [nome], técnica superior principal, e [nome], técnico superior de 1.ª classe.
 
 Os primeiros vogais efectivos substituirão o respectivo presidente do júri nas suas faltas ou impedimentos.
 

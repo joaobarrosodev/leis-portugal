@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ validation:
 
 Declaração n.º 144/2004 (2.ª série). - Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foram convertidas em definitivas as nomeações provisórias dos seguintes funcionários:
 
-Flávio Aguiar Leite Gomes, telefonista da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 12 de Maio de 2004.
+[nome], telefonista da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 12 de Maio de 2004.
 
-Sónia Júlia Beijoca Castelo, auxiliar administrativa do Tribunal da Relação de Lisboa - com efeitos desde 28 de Abril de 2004.
+[nome], auxiliar administrativa do Tribunal da Relação de Lisboa - com efeitos desde 28 de Abril de 2004.
 
 Nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foram convertidas em definitivas as nomeações em comissão de serviços dos seguintes funcionários:
 
-Bárbara Maria Ramos Correia Veiga, telefonista da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 22 de Abril de 2004.
+[nome], telefonista da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 22 de Abril de 2004.
 
-Eulália Rosa Amador Latas, operadora de reprografia do Tribunal da Relação de Lisboa - com efeitos desde 11 de Abril de 2004.
+[nome], operadora de reprografia do Tribunal da Relação de Lisboa - com efeitos desde 11 de Abril de 2004.
 
-Maria Estela dos Santos Carvalho, auxiliar administrativa da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 28 de Abril de 2004.
+[nome], auxiliar administrativa da Secretaria-Geral das Varas Cíveis, Juízos Cíveis e dos Juízos de Pequena Instância Criminal de Lisboa - com efeitos desde 28 de Abril de 2004.
 
 13 de Maio de 2004. - A Directora de Serviços, Helena Almeida.

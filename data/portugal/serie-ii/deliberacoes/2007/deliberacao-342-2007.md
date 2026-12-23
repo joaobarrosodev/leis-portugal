@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,20 +99,20 @@ validation:
 
 Atento o disposto no artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, o Conselho de Acompanhamento dos Julgados de Paz nomeia juízes de paz dos seguintes Julgados de Paz, conforme requereram:
 
-Dr. Dionísio dos Santos Campos, juiz de paz do Julgado de Paz de Coimbra - com efeitos a partir de 1 de Março de 2007.
+Dr. [nome], juiz de paz do Julgado de Paz de Coimbra - com efeitos a partir de 1 de Março de 2007.
 
-Dr.ª Filomena Maria Veiga de Matos Costa, juíza de paz do Julgado de Paz de Miranda do Corvo - com efeitos a partir de 1 de Março de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz de Miranda do Corvo - com efeitos a partir de 1 de Março de 2007.
 
-Dr.ª Ângela Cristina Silva Cerdeira, juíza de paz do Julgado de Paz de Terras de Bouro - com efeitos a partir de 1 de Março de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz de Terras de Bouro - com efeitos a partir de 1 de Março de 2007.
 
-Dr.ª Paula Cristina de Freitas Casimiro Barbosa Mora Moraes, juíza de paz do Julgado de Paz do Agrupamento de Concelhos sediado em Tarouca - com efeitos a partir de 8 de Março de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz do Agrupamento de Concelhos sediado em Tarouca - com efeitos a partir de 8 de Março de 2007.
 
-Dr.ª Maria Gabriela Gonçalves Cunha, juíza de paz do Julgado de Paz do Agrupamento de Concelhos sediado em Santa Marta de Penaguião - com efeitos a partir de 22 de Março de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz do Agrupamento de Concelhos sediado em Santa Marta de Penaguião - com efeitos a partir de 22 de Março de 2007.
 
-Dr.ª Sofia Ferreira Lopes de Campos Coelho, juíza de paz do Julgado de Paz do Agrupamento sediado em Oliveira do Bairro - com efeitos a partir de 5 de Abril de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz do Agrupamento sediado em Oliveira do Bairro - com efeitos a partir de 5 de Abril de 2007.
 
-Dr.ª Maria Manuela Alves Cardoso Ferreira de Freitas, juíza de paz do Julgado de Paz de Vila Nova de Gaia - com efeitos a partir de 15 de Abril de 2007.
+Dr.ª [nome], juíza de paz do Julgado de Paz de Vila Nova de Gaia - com efeitos a partir de 15 de Abril de 2007.
 
 Não há necessidade de novas posses, visto que se trata de continuidade de exercício de funções.
 
-15 de Janeiro de 2007. - O Presidente, J. O. Cardona Ferreira.
+15 de Janeiro de 2007. - O Presidente, [nome].

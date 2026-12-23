@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Atribuídos, por inerência, ao Presidente do Conselho de Administração, desig
 
 A coordenação genérica de todas as Áreas, no sentido de desenvolver a sua eficiência e eficácia e assegurar o seu pleno funcionamento, sem prejuízo das competências atribuídas aos Vogais Executivos nas matérias que lhes sejam especialmente atribuídas.
 
-2 - No Vogal Executivo com funções de Diretor Clínico, Pedro Paulo Valente Gentil Soares Branco, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+2 - No Vogal Executivo com funções de Diretor Clínico, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Áreas Clínicas, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração;
 
@@ -212,13 +214,13 @@ g) Autorizar a disponibilização de dados clínicos relativos à assistência p
 
 h) Acrescem as competências delegadas em todos os membros do Conselho de Administração que, quando referentes aos recursos humanos, se restringem aos profissionais das carreiras acima identificadas na alínea b), independentemente do seu vínculo à instituição, desde que tais competências não estejam expressamente delegadas noutro membro do Conselho de Administração.
 
-3 - No Vogal Executivo, João Luís da Costa Rito Dias Martins, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+3 - No Vogal Executivo, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão Financeira e Contabilidade;
 
-Área de Gestão de Sistemas e Tecnologias de Informação - em coordenação com o Vogal Executivo Paulo Jorge Espiga Alexandre;
+Área de Gestão de Sistemas e Tecnologias de Informação - em coordenação com o Vogal Executivo [nome];
 
-Área de Gestão de Compras, Logística e Distribuição - em coordenação com o Vogal Executivo Paulo Jorge Espiga Alexandre;
+Área de Gestão de Compras, Logística e Distribuição - em coordenação com o Vogal Executivo [nome];
 
 Gabinete Jurídico e Contencioso
 
@@ -264,7 +266,7 @@ s) Autorizar o abate de bens;
 
 t) Acrescem as competências delegadas em todos os membros do Conselho de Administração que, quando referentes aos recursos humanos, excluem os profissionais que se encontrem no âmbito da competência de outro membro do Conselho de Administração.
 
-4 - No Vogal Executivo Paulo Jorge Espiga Alexandre, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+4 - No Vogal Executivo [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão de Recursos Humanos;
 
@@ -272,13 +274,13 @@ t) Acrescem as competências delegadas em todos os membros do Conselho de Admini
 
 Área de Planeamento, Análise e Controlo de Gestão;
 
-Área de gestão de Compras, Logística e Distribuição - em coordenação com o Vogal Executivo João Luís da Costa Rito Dias Martins;
+Área de gestão de Compras, Logística e Distribuição - em coordenação com o Vogal Executivo [nome];
 
 Área de Gestão de Doentes;
 
 Área de Gestão Hoteleira;
 
-Área de Gestão de Sistemas e Tecnologias de Informação - em coordenação com o Vogal Executivo João Luís da Costa Rito Dias Martins;
+Área de Gestão de Sistemas e Tecnologias de Informação - em coordenação com o Vogal Executivo [nome];
 
 Gabinete do Cidadão;
 
@@ -346,7 +348,7 @@ v) Decidir sobre queixas e reclamações apresentadas e validar as respetivas re
 
 w) Acrescem as competências delegadas em todos os membros do Conselho de Administração que, quando referentes aos recursos humanos, excluem os profissionais que se encontrem no âmbito da competência de outro membro do Conselho de Administração.
 
-5 - Na Vogal Executiva com funções de Enfermeira Diretora, Maria José Martins da Costa Dias, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+5 - Na Vogal Executiva com funções de Enfermeira Diretora, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão da Formação;
 

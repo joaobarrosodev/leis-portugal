@@ -4,7 +4,7 @@ id: pt:dre:2362386:por
 title: Deliberação n.º 370/2010
 short_title: null
 summary: Deliberação de abertura de ajuste directo para aquisição de projecto de especialidades para a remodelação e ampliação
-  da escola D. Luís - processo n.º C-2066/2009 - C-178/2010
+  da escola [nome] - processo n.º C-2066/2009 - C-178/2010
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ validation:
 
 # Deliberação n.º 370/2010
 
-Ajuste directo para aquisição de projecto de especialidades para a remodelação e ampliação da escola D. Luís. Processo n.º C-2066/2009- C-178/2010
+Ajuste directo para aquisição de projecto de especialidades para a remodelação e ampliação da escola [nome]. Processo n.º C-2066/2009- C-178/2010
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, torna-se pública a deliberação aprovada por unanimidade, em reunião da Câmara Municipal de Cascais, de 29/06/09, que incide sobre a abertura de procedimento por Ajuste Directo para aquisição de projecto de especialidades para a remodelação e ampliação da escola D. Luís I (Processo C-2066/09 - C- 178/2010), com a finalidade de modernizar o parque escolar.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, torna-se pública a deliberação aprovada por unanimidade, em reunião da Câmara Municipal de Cascais, de 29/06/09, que incide sobre a abertura de procedimento por Ajuste Directo para aquisição de projecto de especialidades para a remodelação e ampliação da escola [nome] I (Processo C-2066/09 - C- 178/2010), com a finalidade de modernizar o parque escolar.
 
 No âmbito da referida deliberação, foi ainda aprovado o respectivo convite e caderno de encargos, tendo sido fixado como preço base o valor de 35.000(euro).
 
 Para os devidos efeitos foi igualmente autorizada a consulta às seguintes empresas:
 
-Victor Mestre /Sofia Aleixo, Arquitectos, Lda.
+[nome] /[nome], Arquitectos, Lda.
 
 Sociedade Imobiliária Canumar, Lda.
 
-Marques Alves Raposo e Caldas, Arquitectos Associados, Lda.
+[nome], Arquitectos Associados, Lda.
 
 Cascais, 28 de Janeiro de 2010. - O Presidente da Câmara, António d'Orey Capucho.
 

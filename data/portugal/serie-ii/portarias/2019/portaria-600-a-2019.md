@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,9 +139,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1) Ficam os agrupamentos autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades especiais, durante o ano letivo 2019/2020, com a seguinte distribuição anual:
 
-a) Ano de 2019: Agrupamento de Escolas D. Maria II, Braga - (euro) 125.447,45; Agrupamento de Escolas Eugénio de Andrade, Porto - (euro) 98.216,64; Agrupamento de Escolas de Maximinos, Braga - (euro) 77.226,45; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 109.679,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 109.057,91;
+a) Ano de 2019: Agrupamento de Escolas D. Maria II, Braga - (euro) 125.447,45; Agrupamento de Escolas [nome], Porto - (euro) 98.216,64; Agrupamento de Escolas de Maximinos, Braga - (euro) 77.226,45; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 109.679,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 109.057,91;
 
-b) Ano de 2020: Agrupamento de Escolas D. Maria II, Braga - (euro) 198.469,10; Agrupamento de Escolas Eugénio de Andrade, Porto - (euro) 194.967,36; Agrupamento de Escolas de Maximinos, Braga - (euro) 116.341,65; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 170.248,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 167.656,19.
+b) Ano de 2020: Agrupamento de Escolas D. Maria II, Braga - (euro) 198.469,10; Agrupamento de Escolas [nome], Porto - (euro) 194.967,36; Agrupamento de Escolas de Maximinos, Braga - (euro) 116.341,65; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 170.248,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 167.656,19.
 
 2) As importâncias fixadas na alínea b) do n.º 1 da presente portaria serão acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

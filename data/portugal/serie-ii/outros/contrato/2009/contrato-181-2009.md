@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,7 +250,7 @@ Nota - A Autarquia deve garantir a oferta de actividades de enriquecimento curri
 
 1 - Lista de escolas básicas e secundárias a transferir:
 
-Escola Básica Padre António Lourenço Farinha;
+Escola Básica Padre António [nome];
 
 Escola Básica da Sertã;
 

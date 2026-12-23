@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Justificação das faltas nos termos do artigo 134.º da Lei Geral do Trabalho e
 
 Unidade Gestão Financeira e Monitorização (UGFM) - Presidente da CD;
 
-Unidade Investigação e Desenvolvimento (UID) - Vogal Carla Leal.
+Unidade Investigação e Desenvolvimento (UID) - Vogal [nome].
 
 4 - Em matéria de suplência dos membros da Comissão Diretiva, aplica-se o previsto no n.º 2 do artigo 42.º do Código do Procedimento Administrativo.
 
@@ -119,6 +121,6 @@ Unidade Investigação e Desenvolvimento (UID) - Vogal Carla Leal.
 
 6 - A presente deliberação deve ser objeto de divulgação no Diário da República.
 
-4 de outubro de 2025. - Pela Comissão Diretiva, a Presidente, Maria Alexandra dos Santos Vilela.
+4 de outubro de 2025. - Pela Comissão Diretiva, a Presidente, [nome].
 
 319644618

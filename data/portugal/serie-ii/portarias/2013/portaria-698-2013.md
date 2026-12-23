@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,169 +105,169 @@ Manda o General Chefe do Estado-Maior do Exército promover, por portaria de 9 d
 
 Infantaria
 
-Tenente 09946102, Carlos Ribeiro Nunes
+Tenente [número], [nome]
 
-Tenente 09601501, Daniel Filipe de Carvalho Gomes
+Tenente [número], [nome]
 
-Tenente 06432900, Nuno Joaquim Rebola Bento
+Tenente [número], [nome]
 
-Tenente 04259402, Sérgio Miguel Gorjão Marques
+Tenente [número], [nome]
 
-Tenente 01182499, Paulo Jorge da Rocha Miranda
+Tenente [número], [nome]
 
-Tenente 06700600, Carlos Eduardo Bernardo Oliveira
+Tenente [número], [nome]
 
-Tenente 03436100, Manuel Pedro Afonso Viana
+Tenente [número], [nome]
 
-Tenente 12269101, Hilário Diogo da Silva Costa
+Tenente [número], [nome]
 
-Tenente 16967799, Valter Mário Mendes Martins
+Tenente [número], [nome]
 
-Tenente 16147202, Pedro Jorge Arantes Balinha
+Tenente [número], [nome]
 
-Tenente 02419202, Ricardo Manuel Cavadas da Horta
+Tenente [número], [nome]
 
-Tenente 06064200, Valter Luís Gonçalves do Vale
+Tenente [número], [nome]
 
-Tenente 09401300, Rui Pedro Gomes de Aguiar Cardoso
+Tenente [número], [nome]
 
-Tenente 17587800, António Pedro Lopes Monteiro
+Tenente [número], [nome]
 
-Tenente 05891302, Flávio Vieira Carvalho de Figueiredo
+Tenente [número], [nome]
 
-Tenente 18786297, Orlando Ferreira Dias
+Tenente [número], [nome]
 
-Tenente 14668899, Pedro Filipe Vargas Neves
+Tenente [número], [nome]
 
-Tenente 08593000, Bruno Miguel Paulo Baptista
+Tenente [número], [nome]
 
 Artilharia
 
-Tenente 05219599, Luís Miguel da Silva Resende Mouta
+Tenente [número], [nome]
 
-Tenente 00066900, Sérgio Timóteo Coelho Rodrigues
+Tenente [número], [nome]
 
-Tenente 03011298, Samantha Mateus
+Tenente [número], [nome]
 
-Tenente 06871002, João Pedro Viana Fragoso Xavier
+Tenente [número], [nome]
 
-Tenente 12402800, Alexandre Manuel Roque Casinha
+Tenente [número], [nome]
 
-Tenente 18696002, Tiago Soares de Castro
+Tenente [número], [nome]
 
-Tenente 14700902, João Paulo Nunes Ferreira Ribeiro Cardoso
+Tenente [número], [nome]
 
-Tenente 17308601, Aires Almeida Carqueijo
+Tenente [número], [nome]
 
-Tenente 00610501, Sandrina Costa Cunha
+Tenente [número], [nome]
 
-Tenente 19868199, Bruno Henrique Cruz Veríssimo
+Tenente [número], [nome]
 
-Tenente 19596001, Carlos Miguel Barrelas Soares
+Tenente [número], [nome]
 
 Cavalaria
 
-Tenente 01233201, Maria João Pedroso Correia
+Tenente [número], [nome]
 
-Tenente 03288801, Humberto Gourdin de Azevedo Coutinho Rosa
+Tenente [número], [nome]
 
-Tenente 19299302, Ricardo Manuel Martins Pereira dos Santos Coelho
+Tenente [número], [nome]
 
 Engenharia
 
-Tenente 19847902, Rui Manuel Pereira Cruz
+Tenente [número], [nome]
 
-Tenente 08499002, João Luís da Costa Ferraz Soares
+Tenente [número], [nome]
 
 Transmissões
 
-Tenente 19272502, José Pedro Soares de Albergaria Santos E Paiva
+Tenente [número], [nome]
 
-Tenente 19529002, André Manuel Monteiro Barata
+Tenente [número], [nome]
 
 Material
 
-Tenente 06508902, Jorge Machado da Silva Balula
+Tenente [número], [nome]
 
-Tenente 05764702, César Augusto Paulo Pousa
+Tenente [número], [nome]
 
 Medicina
 
-Tenente 07296500, Maria João Pereira de Oliveira
+Tenente [número], [nome]
 
-Tenente 01228802, João Rui Carvalho Nunes e Silva
+Tenente [número], [nome]
 
-Tenente 01272802, Maria Inês Ribeiro Mourato Nunes
+Tenente [número], [nome]
 
-Tenente 12806902, Samuel Afonso Lima Ramos
+Tenente [número], [nome]
 
-Tenente 03649202, João Pedro Luz Niza
+Tenente [número], [nome]
 
-Tenente 05721002, Sara Filipa Bordelo Dias Grazina
+Tenente [número], [nome]
 
 Farmácia
 
-Tenente 01493802, Francisco Alexandre Correia Sampaio
+Tenente [número], [nome]
 
-Tenente 08167402, Joel Tomé Conceição Teixeira Mendes
+Tenente [número], [nome]
 
 Medicina dentária
 
-Tenente 03410902, Nicholas Andrew Fernandes
+Tenente [número], [nome]
 
-Tenente 07817902, Diana Elisa Gomes Correia
+Tenente [número], [nome]
 
 Medicina veterinária
 
-Tenente 05956202 Inês Lavado Gomes
+Tenente [número] [nome]
 
 Administração militar
 
-Tenente 02030802, Ana Sofia das Neves Azevedo
+Tenente [número], [nome]
 
 Técnicos de pessoal e secretariado
 
-Tenente 16632993, Luís Miguel Abreu de Almeida
+Tenente [número], [nome]
 
-Tenente 39752792, Nelson da Silva Lé
+Tenente [número], [nome]
 
-Tenente 03486792, José Carlos Gonçalves da Silva Abrantes
+Tenente [número], [nome]
 
-Tenente 22679992, Nelson Cláudio da Silva Azenha
+Tenente [número], [nome]
 
-Tenente 08743192, Paulo José Loureiro Calado
+Tenente [número], [nome]
 
-Tenente 21633293, Cristóvão Florido da Fonseca
+Tenente [número], [nome]
 
-Tenente 26446392, Pedro Martino Cardoso Teixeira
+Tenente [número], [nome]
 
-Tenente 08119093, Luís Manuel Domingues Graça
+Tenente [número], [nome]
 
-Tenente 12794894, Hélder Augusto Teixeira Alves
+Tenente [número], [nome]
 
-Tenente 19726292, Luís Manuel Figueira Gomes
+Tenente [número], [nome]
 
 Técnicos de exploração de transmissões
 
-Tenente 34630591, Joaquim João Ferreira Ramalho
+Tenente [número], [nome]
 
-Tenente 03091390, Paulo Jorge Fernandes Rodrigues
+Tenente [número], [nome]
 
 Técnicos de manutenção de transmissões
 
-Tenente 08616792, Álvaro Nuno de Sousa Soares
+Tenente [número], [nome]
 
-Tenente 04159592, António Manuel de Sousa Soares
+Tenente [número], [nome]
 
 Técnicos de manutenção de material
 
-Tenente 16073792, Licínio Joaquim Almeida e Sousa
+Tenente [número], [nome]
 
 Técnicos de enfermagem diagnóstico e terapêutica
 
-Tenente 08015690, Joaquim Paulo Guimarães Osório
+Tenente [número], [nome]
 
-Tenente 04323190, José Carlos da Silva Lopes
+Tenente [número], [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2013, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

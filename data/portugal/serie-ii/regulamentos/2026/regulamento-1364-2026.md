@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -854,7 +856,7 @@ b) Os dados serão tratados por entidades terceiras/subcontratantes apenas por f
 
 c) Os dados pessoais recolhidos, serão somente conservados pelo tempo estritamente necessário ou para cumprimento de prazo fixado por Lei, ou até retirar o consentimento, caso seja o fundamento usado;
 
-d) O titular dos dados pode exercer os direitos de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição e de reclamação para autoridade de controlo - Comissão Nacional de Proteção de dados - Av. D. Carlos I, 134 - 1.º 1200-651 Lisboa - e-mail: geral@cnpd.pt, sem prejuízo das finalidades e prazos de conservação acima referidos. O Encarregado de Proteção de Dados pode ser contactado através do endereço de correio eletrónico encarregadodeprotecaodedados@cm-pontedelima.pt.
+d) O titular dos dados pode exercer os direitos de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição e de reclamação para autoridade de controlo - Comissão Nacional de Proteção de dados - Av. [morada] - 1.º [morada] Lisboa - e-mail: geral@cnpd.pt, sem prejuízo das finalidades e prazos de conservação acima referidos. O Encarregado de Proteção de Dados pode ser contactado através do endereço de correio eletrónico encarregadodeprotecaodedados@cm-pontedelima.pt.
 
 ###### Artigo 53.º — Interpretação e integração das lacunas
 

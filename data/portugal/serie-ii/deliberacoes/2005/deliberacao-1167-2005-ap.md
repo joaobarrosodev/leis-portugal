@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1167/2005 - AP. - Por deliberação do conselho de administração do Hospital Distrital de São João da Madeira de 28 de Fevereiro de 2005:
 
-Paula Cristina Fernandes Moura Teixeira Pinheiro, Isabel Maria da Silva Costa e Maria Amélia Oliveira Ferreira, assistentes administrativas principais - promovidas, precedendo concurso interno de acesso limitado, assistentes administrativas especialistas do quadro de pessoal deste Hospital, ficando exoneradas da categoria anterior à data da presente publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativas principais - promovidas, precedendo concurso interno de acesso limitado, assistentes administrativas especialistas do quadro de pessoal deste Hospital, ficando exoneradas da categoria anterior à data da presente publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Março de 2005. - O Vogal Executivo, José Duarte da Costa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ e) Jogos condicionados.
 
 4.1 - [...]
 
-a) Ter entre 6 e 12 anos e frequentar o 1.º ou o 2.º CEB do Agrupamento de Escolas de Resende.
+a) Ter entre 6 e 12 anos e frequentar o 1.º ou o 2.º [nome].
 
 b) [...]
 
@@ -464,7 +466,7 @@ b) Os pagamentos podem ser efetuados em cheque (passado à ordem da Câmara Muni
 
 19.2 - Todas as situações omissas neste regulamento devem, caso o justifiquem, ser resolvidas em tempo oportuno pela entidade organizadora da atividade, de acordo com as suas competências e sem prejuízo da legislação em vigor.
 
-Resende, 01 de junho de 2016. - O Presidente da Câmara, Dr. M. Garcez Trindade.
+[nome], 01 de junho de 2016. - O Presidente da Câmara, Dr. M. Garcez Trindade.
 
 ## ANEXO 1
 
@@ -544,7 +546,7 @@ e) Jogos condicionados.
 
 4.1 - Constituem condições de admissão ao Projeto:
 
-a) Ter entre 6 e 12 anos e frequentar o 1.º ou 2.º CEB do Agrupamento de Escolas de Resende.
+a) Ter entre 6 e 12 anos e frequentar o 1.º ou 2.º [nome].
 
 b) Ter sido promovida a inscrição até cinco dias úteis antes do início da semana(s) que pretende frequentar e cumprir as formalidades previstas no presente Regulamento.
 
@@ -826,6 +828,6 @@ Projeto «Férias na Câmara»
 
 Regulamento das Atividades a Realizar durante os Tempos Livres dos Alunos do Ensino Pré-escolar
 
-Número único. - Âmbito de Aplicação. - O presente regulamento interno tem como objetivo estabelecer as normas e procedimentos de funcionamento do programa denominado «Férias na Câmara» aplicável os alunos matriculados no ensino pré-escolar no Agrupamento de Escolas de Resende, aos quais se aplica na íntegra o regulamento estabelecido para os alunos do 1.º Ciclo e 2.º Ciclo do Ensino Básico, com exceção do previsto na alínea a) do n.º 4.1.
+Número único. - Âmbito de Aplicação. - O presente regulamento interno tem como objetivo estabelecer as normas e procedimentos de funcionamento do programa denominado «Férias na Câmara» aplicável os alunos matriculados no ensino pré-escolar no Agrupamento de Escolas [nome], aos quais se aplica na íntegra o regulamento estabelecido para os alunos do 1.º Ciclo e 2.º Ciclo do Ensino Básico, com exceção do previsto na alínea a) do n.º 4.1.
 
 209737257

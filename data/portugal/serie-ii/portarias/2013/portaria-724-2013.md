@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,15 +110,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea d) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea b) do n.º 1 do artigo 217.º e no n.º 3 do artigo 253.º do mesmo Estatuto e em conformidade com o [Despacho n.º 7178/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7178-2013-962481) de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Capitão:
 
-TEN MED (131565-L) Cláudia Cristina Moreira Ferrão - DP-HFAR.
+TEN MED ([número]) [nome] - DP-HFAR.
 
-TEN MED (131607-K) José Maria Gonçalves Duarte - DP-HFAR.
+TEN MED ([número]) [nome] - DP-HFAR.
 
-TEN MED (131606-A) Pedro Miguel Alves de Moura - DP-HFAR.
+TEN MED ([número]) [nome] - DP-HFAR.
 
 As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão. Atualmente existe uma carência de 35 % de efetivos no posto de Capitão.
 
@@ -126,6 +128,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de outubro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de outubro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207342223

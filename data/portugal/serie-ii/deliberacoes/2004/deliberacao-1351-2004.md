@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 1351/2004. - Por deliberação de 24 de Junho de 2004 do conselho de administração deste Centro:
 
-Maria Licínia Arede Carvalho Silvestre, técnica de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira técnica de diagnóstico e terapêutica, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de cinco meses.
+[nome], técnica de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira técnica de diagnóstico e terapêutica, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de cinco meses.
 
 Por deliberação de 19 de Outubro de 2004 do conselho de administração deste Centro:
 
-Ana Cristina Vicente Seabra Cardoso Teles, assessora, ramo de farmácia, da carreira técnica superior de saúde, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de um ano.
+[nome], assessora, ramo de farmácia, da carreira técnica superior de saúde, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de um ano.
 
 Por deliberação de 28 de Outubro de 2004 do conselho de administração deste Centro:
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 2 de Novembro de 2004, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 2 de Novembro de 2004, pelo período de seis meses.
 
-Carlos Manuel Videira Correia Góis, enfermeiro especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de seis meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Novembro de 2004, pelo período de seis meses.
 
-Maria do Carmo Pereirinha Vaz Flores, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 3 de Novembro de 2004, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 3 de Novembro de 2004, pelo período de seis meses.
 
 5 de Novembro de 2004. - O Administrador Hospitalar, Carlos Gante.

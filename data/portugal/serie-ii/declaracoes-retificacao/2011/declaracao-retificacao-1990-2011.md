@@ -4,7 +4,7 @@ id: pt:dre:3477942:por
 title: Declaração de Rectificação n.º 1990/2011
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 15649/2011, publicado no Diário da República, 2.ª série, n.º 71, de 17 de
-  Novembro de 2011, relativo à alteração de posicionamento remuneratório da licenciada Graça Maria Gonçalves Barreira Andrade
+  Novembro de 2011, relativo à alteração de posicionamento remuneratório da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1990/2011
 
 Tendo sido publicado com inexactidão o despacho (extracto) n.º 15649/2011 no Diário da República, 2.ª série, n.º 71, de 17 de Novembro de 2011, procede-se agora à sua rectificação.
 
-Na primeira linha do despacho (extracto) onde se lê «Considerando que a licenciada Graça Maria Gonçalves Barreira Duarte, exerceu funções dirigentes» deve ler-se «Considerando que a licenciada Graça Maria Gonçalves Barreira Andrade exerceu funções dirigentes».
+Na primeira linha do despacho (extracto) onde se lê «Considerando que a licenciada [nome], exerceu funções dirigentes» deve ler-se «Considerando que a licenciada [nome] exerceu funções dirigentes».
 
 15 de Dezembro de 2011. - O Vice-Presidente, Manuel Gabriel.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -137,21 +139,21 @@ Constituição
 
 a) Representantes dos caçadores:
 
-i) José Domingos Gomes Escoval;
+i) [nome];
 
-ii) José Manuel Chamorro Fernandes;
+ii) [nome];
 
 b) Representantes dos agricultores:
 
-i) António Maria de Sousa Cabral Fialho;
+i) [nome];
 
-ii) Luís Fernando da Moita Pinheiro;
+ii) [nome];
 
-iii) Francisco Cândido Pinto Pulido;
+iii) [nome];
 
-c) Autarca de freguesia, Luís Fialho Alcario;
+c) Autarca de freguesia, [nome];
 
-d) Representante da Autoridade Florestal Nacional, José Caimoto e Sousa.
+d) Representante da Autoridade Florestal Nacional, [nome].
 
 > Alterado pelo/a [Portaria n.º 732/2010](https://diariodarepublica.pt/dr/detalhe/portaria/732-2010-2177093), publicado em 2010-10-12.
 

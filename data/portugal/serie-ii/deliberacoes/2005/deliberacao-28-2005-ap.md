@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,79 +94,79 @@ validation:
 
 Deliberação n.º 28/2005 - AP. - Por deliberação da sessão de 3 de Maio de 2004 do conselho de administração do Hospital de São José, devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 16 de Setembro de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período e até ao limite de seis meses, para o exercício de funções correspondentes às da categoria de auxiliar de acção médica, com efeitos às datas a seguir indicadas:
 
-Ana Filipa dos Santos Pereira - 21 de Maio de 2004.
+[nome] - 21 de Maio de 2004.
 
-Ana Maria da Silva Marques - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Ana Maria de Brito Pereira Martins Pereira - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Ana Maria Godinho Marques Ventura - 18 de Maio de 2004.
+[nome] - 18 de Maio de 2004.
 
-Ana Maria Oliveira de Sousa Cruz - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Ana Rita Abrantes Guerreiro - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Anabela Agra Teixeira Santos - 18 de Maio de 2004.
+[nome] - 18 de Maio de 2004.
 
-Anabela Antunes Salvado - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Anabela Esteves Durão - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Anabela Rocha de Oliveira Rego Seixas - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-António José Rodrigues Guerreiro - 2 de Junho de 2004.
+[nome] - 2 de Junho de 2004.
 
-Fernanda Maria Mendes Lopes Ferreira - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Filipe Manuel Batista da Mota - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Guida Maria Bernardes Ventura Bruno - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Helena Maria Guedes da Silva Durão Fernandes - 20 de Maio de 2004.
+[nome] - 20 de Maio de 2004.
 
-Hermínia Gomes Marques Cardoso - 3 de Junho de 2004.
+[nome] - 3 de Junho de 2004.
 
-Joana Maria Prates Mota - 11 de Maio de 2004.
+[nome] - 11 de Maio de 2004.
 
-Jorge Emanuel Salema Ventura - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Jorge Manuel Fereira do Nascimento - 19 de Maio de 2004.
+[nome] - 19 de Maio de 2004.
 
-José Manuel Pinha da Silva - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Maria Antónia Chaparro Prazeres Cipriano - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Maria de Fátima Basílio Ramos Rodrigues - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Maria de Fátima Domingues Vaz - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Mariazinha da Graça Monteiro - 14 de Maio de 2004.
+[nome] - 14 de Maio de 2004.
 
-Neusa Filipa Santos Alves - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Nuno Tiago de Sousa Oliveira Martins Cabrita - 5 de Maio de 2004.
+[nome] - 5 de Maio de 2004.
 
-Paula Alexandra Martins Roxo - 18 de Maio de 2004.
+[nome] - 18 de Maio de 2004.
 
-Paulo Jorge Alves da Cruz - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Raul Alberto Ferreira Moura - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Regina Maria Ferreira Padinha Cera - 25 de Maio de 2004.
+[nome] - 25 de Maio de 2004.
 
-Ricardo Filipe Raposo Sequeira - 7 de Maio de 2004.
+[nome] - 7 de Maio de 2004.
 
-Ricardo Jorge Ferreira Marcelino - 7 de Maio de 2004.
+[nome] - 7 de Maio de 2004.
 
-Rosa Maria dos Santos Evaristo - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Sandra Isabel Félix Rovisco - 4 de Maio de 2004.
+[nome] - 4 de Maio de 2004.
 
-Sandra Sofia Mendes Fernandes - 11 de Maio de 2004.
+[nome] - 11 de Maio de 2004.
 
-Sónia Alexandra Silva Marques - 10 de Maio de 2004.
+[nome] - 10 de Maio de 2004.
 
-Susana Alexandra Vasco de Oliveira - 14 de Maio de 2004.
+[nome] - 14 de Maio de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

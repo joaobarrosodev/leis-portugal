@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1241280:por
 title: Deliberação n.º 2253/2008
 short_title: null
-summary: Delegação de competências - Dr.ª Maria do Rosário S. Sabino, vogal executiva do conselho de administração
+summary: Delegação de competências - Dr.ª [nome], vogal executiva do conselho de administração
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Deliberação n.º 2253/2008
 
-Nos termos dos no 4 do atrigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e de harmonia com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e no uso da faculdade conferida pelo despacho n.º 25 479/2007, de 22 de Outubro do Secretário de Estado da Saúde, publicado no Diário da República, 2.º série, n.º 215, de 8 de Novembro de 2007, o Conselho de Administração do Centro Hospitalar das Caldas da Rainha delibera delegar e subdelegar na Vogal Executiva do Conselho de Administração, Dra. Maria do Rosário da Silva Sabino a competência para a prática dos seguintes actos, cumulativamente aos anteriores já delegados:
+Nos termos dos no 4 do atrigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e de harmonia com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e no uso da faculdade conferida pelo despacho n.º 25 479/2007, de 22 de Outubro do Secretário de Estado da Saúde, publicado no Diário da República, 2.º série, n.º 215, de 8 de Novembro de 2007, o Conselho de Administração do Centro Hospitalar das Caldas da Rainha delibera delegar e subdelegar na Vogal Executiva do Conselho de Administração, Dra. [nome] a competência para a prática dos seguintes actos, cumulativamente aos anteriores já delegados:
 
 1 -Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo n.º 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com a redacção introduzida pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, para além dos limites fixados nos n.os 1 e 2 da citada disposição legal e com a observância do disposto no n.º 1 do artigo 30.º do mesmo diploma e nos termos do [Decreto-Lei n.º 62/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1979-382997), de 30 de Março;
 

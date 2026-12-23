@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,107 +88,107 @@ Por deliberação do Plenário do Conselho Superior do Ministério Público de 2
 
 Procuradoria-Geral Regional de Lisboa:
 
-Licenciado Tiago André Palma Gonçalves - Lisboa Oeste/Amadora - Juízo Local Criminal;
+Licenciado [nome] - Lisboa Oeste/Amadora - Juízo Local Criminal;
 
-Licenciada Florbela Alexandre dos Reis Abrantes - Lisboa Norte/Vila Franca de Xira - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Norte/Vila Franca de Xira - Juízo Local Criminal;
 
-Licenciada Inês Soares de Castro - Lisboa Oeste/Amadora - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Oeste/Amadora - Juízo Local Criminal;
 
-Licenciada Sara Patrícia Pedroso Guedes - Lisboa Oeste/Cascais - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Oeste/Cascais - Juízo Local Criminal;
 
-Licenciado Edgar António de Sousa Fernandes - Lisboa/Lisboa - Juízo Local Cível;
+Licenciado [nome] - Lisboa/Lisboa - Juízo Local Cível;
 
-Licenciada Marta Aroso Ribeiro da Veiga e Moura - Lisboa Oeste/Sintra - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Oeste/Sintra - Juízo Local Criminal;
 
-Licenciado Hugo Miguel Dias Gomes - Lisboa/Lisboa - Juízo Local Criminal;
+Licenciado [nome] - Lisboa/Lisboa - Juízo Local Criminal;
 
-Licenciada Andreia Oliveira Fernandes - Lisboa/Montijo - Juízo Local Criminal;
+Licenciada [nome] - Lisboa/Montijo - Juízo Local Criminal;
 
-Licenciada Maria Margarida Arêlo Manso Gonçalves - Lisboa Norte/Loures - DIAP;
+Licenciada [nome] - Lisboa Norte/Loures - DIAP;
 
-Licenciada Mónica Pereira Sousa Mota da Fonseca Alves - Lisboa Oeste/Cascais - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Oeste/Cascais - Juízo Local Criminal;
 
-Licenciada Sónia Isabel Duarte Dias - Lisboa Norte/Loures - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Norte/Loures - Juízo Local Criminal;
 
-Licenciado Paulo Jorge Mateus Gomes - Lisboa/Almada - Juízo Local Criminal;
+Licenciado [nome] - Lisboa/Almada - Juízo Local Criminal;
 
-Licenciada Sílvia Leonor Ferreira Gante - Lisboa Norte/Vila Franca de Xira - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Norte/Vila Franca de Xira - Juízo Local Criminal;
 
-Licenciada Nélia Vilares Valente - Lisboa/Seixal - Juízo Local Criminal;
+Licenciada [nome] - Lisboa/Seixal - Juízo Local Criminal;
 
-Licenciada Cláudia Rafaela Ribeiro Trigo - Lisboa Oeste/Cascais - Juízo Local Criminal;
+Licenciada [nome] - Lisboa Oeste/Cascais - Juízo Local Criminal;
 
-Licenciada Érica Alexandra Tomás Gomes - Lisboa Norte/Alenquer - Juízo Local Criminal.
+Licenciada [nome] - Lisboa Norte/Alenquer - Juízo Local Criminal.
 
 Procuradoria-Geral Regional do Porto:
 
-Licenciada Ana Otília Esteves da Costa Pereira - Aveiro/Aveiro - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Aveiro/Aveiro - Juízo Local Criminal e DIAP;
 
-Licenciada Joana Polónia Morujão Rueff Tavares - Porto/Maia - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Porto/Maia - Juízo Local Criminal e DIAP;
 
-Licenciado João Cosme Teixeira de Oliveira - Porto/ Vila Nova de Gaia - Juízo Local e DIAP;
+Licenciado [nome] - Porto/ Vila Nova de Gaia - Juízo Local e DIAP;
 
-Licenciada Vera Lúcia Teixeira Coelho Pereira - Porto/Valongo - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Porto/Valongo - Juízo Local Criminal e DIAP;
 
-Licenciado José Pedro Coutinho Barreiros de Freitas - Braga/ Guimarães - Juízo Local e DIAP;
+Licenciado [nome] - Braga/ Guimarães - Juízo Local e DIAP;
 
-Licenciada Ana Nuna Amorim Oliveira - Braga/Vieira do Minho - Juízo de Competência Genérica e Inquéritos;
+Licenciada [nome] - Braga/Vieira do Minho - Juízo de Competência Genérica e Inquéritos;
 
-Licenciada Márcia Cristina da Costa Bento - Aveiro/Santa Maria da Feira - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Aveiro/Santa Maria da Feira - Juízo Local Criminal e DIAP;
 
-Licenciada Juliana Filipa Campos Araújo - Porto Este/Paredes - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Porto Este/Paredes - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Érica Andreia Neves Graça Dias Luís - Braga/Vila Nova de Famalicão - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Braga/Vila Nova de Famalicão - Juízo Local Criminal e DIAP;
 
-Licenciada Sofia Magalhães Delgado - Aveiro/Anadia - Juízo de Competência Genérica e Inquéritos;
+Licenciada [nome] - Aveiro/Anadia - Juízo de Competência Genérica e Inquéritos;
 
-Licenciado Bruno Fernando dos Santos Cruz - Porto/ Gondomar - Juízo Local Criminal, Cível e DIAP;
+Licenciado [nome] - Porto/ Gondomar - Juízo Local Criminal, Cível e DIAP;
 
-Licenciada Ana Catarina Sousa Lopes - Viana do Castelo/Viana do Castelo - Juízo Local Criminal, Cível e DIAP;
+Licenciada [nome] - Viana do Castelo/Viana do Castelo - Juízo Local Criminal, Cível e DIAP;
 
-Licenciada Joana Cristina Braz Afonso - Aveiro/Águeda - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Aveiro/Águeda - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Maria José Azevedo da Silva - Porto/Póvoa do Varzim - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Porto/Póvoa do Varzim - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Sara Pinheiro da Costa Amorim - Porto/Vila do Conde - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Porto/Vila do Conde - Juízo Local Criminal, Cível e Inquéritos;
 
 Procuradoria-Geral Regional de Coimbra:
 
-Licenciada Ana Raquel Fernandes Ribeiro - Coimbra/Coimbra - DIAP;
+Licenciada [nome] - Coimbra/Coimbra - DIAP;
 
-Licenciada Mónica Cecília Jorge Vieira - Leiria/Leiria - Juízo Local Criminal;
+Licenciada [nome] - Leiria/Leiria - Juízo Local Criminal;
 
-Licenciado Gonçalo Miguel Giestas Cancela Duarte - Viseu/Viseu - DIAP;
+Licenciado [nome] - Viseu/Viseu - DIAP;
 
-Licenciada Tatiana Isabel Laranjeira Botelho - Leiria/Leiria - DIAP;
+Licenciada [nome] - Leiria/Leiria - DIAP;
 
-Licenciada Tânia Soraia Rodrigues Lourenço - Leiria/Caldas da Rainha - Juízo Local.
+Licenciada [nome] - Leiria/Caldas da Rainha - Juízo Local.
 
 Procuradoria-Geral Regional de Évora:
 
-Licenciada Ana Raquel Moreira Mota - Santarém/Santarém - DIAP;
+Licenciada [nome] - Santarém/Santarém - DIAP;
 
-Licenciada Anabela Rodrigues Pereira Brites Rei - Tomar/Tomar - Juízo Local Criminal, Cível e DIAP;
+Licenciada [nome] - Tomar/Tomar - Juízo Local Criminal, Cível e DIAP;
 
-Licenciada Liliana Isabel de Freitas Prata - Santarém/Entroncamento - Juízo de Competência Genérica e Inquéritos;
+Licenciada [nome] - Santarém/Entroncamento - Juízo de Competência Genérica e Inquéritos;
 
-Licenciada Mónica Marques da Silva Vitto - Setúbal/Setúbal - DIAP;
+Licenciada [nome] - Setúbal/Setúbal - DIAP;
 
-Licenciada Carla Vanessa Timóteo e Gaviz - Santarém/Benavente - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Santarém/Benavente - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Rita Catarina Barbosa Rodrigues - Faro/Portimão - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Faro/Portimão - Juízo Local Criminal e DIAP;
 
-Licenciada Débora Soraia Diogo Marcelino - Beja/Beja - Juízo Local Criminal, Cível e Inquéritos;
+Licenciada [nome] - Beja/Beja - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Patrícia Alexandra Domingues Oliveira - Évora/Montemor-o-Novo - Juízo de Competência Genérica e Inquéritos;
+Licenciada [nome] - Évora/Montemor-o-Novo - Juízo de Competência Genérica e Inquéritos;
 
-Licenciado Marco Fábio dos Reis Santos - Beja/Beja - Juízo Local Criminal, Cível e Inquéritos;
+Licenciado [nome] - Beja/Beja - Juízo Local Criminal, Cível e Inquéritos;
 
-Licenciada Soraia Raquel Barbosa Campos - Faro/Portimão - Juízo Local Criminal e DIAP;
+Licenciada [nome] - Faro/Portimão - Juízo Local Criminal e DIAP;
 
-Licenciada Ana Mafalda Tenório Ribeiro - Faro/Faro - DIAP;
+Licenciada [nome] - Faro/Faro - DIAP;
 
-Licenciada Filipa Luísa Ribeiro da Cruz Pereira - Faro/Silves - Juízo de Competência Genérica e Inquéritos.
+Licenciada [nome] - Faro/Silves - Juízo de Competência Genérica e Inquéritos.
 
 26 de fevereiro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

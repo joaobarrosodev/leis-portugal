@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Através desta concessão a Câmara Municipal de Matosinhos criou duas zonas de 
 
 Para proteger os residentes dessas zonas, a Assembleia Municipal, no início de 2016, sob proposta da Câmara Municipal de Matosinhos, baixou significativamente a taxa aplicável à obtenção do cartão de residente, face ao regulamento anterior, quer através da assunção parcial do custo social da mesma, quer através da reponderação do benefício associado a tal titularidade.
 
-No entanto, com o decorrer da exploração das zonas de Estacionamento de Duração Limitada sentiu-se a necessidade de, por um lado clarificar no Regulamento situações que não ficaram bem esclarecidas, por outro simplificar os procedimentos administrativos e, finalmente, proteger alguns residentes de secções de ruas com pouco ou nenhum estacionamento para moradores, como o caso das ruas Brito Capelo, Gago Coutinho, França Júnior e Cidreira.
+No entanto, com o decorrer da exploração das zonas de Estacionamento de Duração Limitada sentiu-se a necessidade de, por um lado clarificar no Regulamento situações que não ficaram bem esclarecidas, por outro simplificar os procedimentos administrativos e, finalmente, proteger alguns residentes de secções de ruas com pouco ou nenhum estacionamento para moradores, como o caso das ruas [nome], Gago Coutinho, [nome].
 
 No âmbito da concessão, foi criado, conforme previsto no Caderno de Encargos, um sistema inovador que permitia usufruir de 15 minutos gratuitos por dia com recurso a equipamentos e tecnologia de última geração, através da introdução da matrícula do veículo. Esta faculdade de estacionamento gratuito de muito curta duração mostrou-se relevante para o Município de Matosinhos, que implementou o sistema de estacionamento pago em artérias urbanas com muita oferta de comércio e serviços, ascendendo a sua utilização a cerca de 20 mil títulos por mês.
 

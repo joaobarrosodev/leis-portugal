@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do E
 
 Preâmbulo
 
-1 - O Município de Viseu é proprietário do Estádio Municipal do Fontelo, localizado na Rua Anacleto Pinto n.º 6, freguesia de Viseu, concelho de Viseu, recinto desportivo onde ocorrem com regularidade competições desportivas, as quais podem ser de natureza profissional ou de natureza não profissional, apresentando riscos que podem ser de nível 1, nível 2, normal e reduzido.
+1 - O Município de Viseu é proprietário do Estádio Municipal do Fontelo, localizado na Rua [morada], freguesia de Viseu, concelho de Viseu, recinto desportivo onde ocorrem com regularidade competições desportivas, as quais podem ser de natureza profissional ou de natureza não profissional, apresentando riscos que podem ser de nível 1, nível 2, normal e reduzido.
 
 2 - Constitui preocupação do Município de Viseu, eliminar qualquer forma de violência, racismo, xenofobia e intolerância nos espetáculos desportivos promovidos no Recinto Desportivo do Estádio Municipal do Fontelo.
 
@@ -232,7 +234,7 @@ s) «Delegado do organizador» o representante do organizador da competição de
 
 ###### Artigo 5.º — Propriedade e localização
 
-O Recinto é propriedade do Município de Viseu e localiza-se na Rua Anacleto Pinto n.º 6, freguesia de Viseu, concelho de Viseu, correspondo-lhe o artigo matricial 5420 e a descrição predial n.º 1096.
+O Recinto é propriedade do Município de Viseu e localiza-se na Rua Anacleto Pinto n.º 6, freguesia de Viseu, concelho de Viseu, correspondo-lhe o artigo matricial 5420 e a descrição predial n.º [número].
 
 ###### Artigo 6.º — Composição
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 400/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 7 de Março de 2006 e precedendo concurso interno de acesso limitado, foram promovidas a técnicas especialistas de farmácia, da carreira de técnico de diagnóstico e terapêutica, com efeitos a 1 de Março de 2006, ficando exoneradas do lugar que ocupam à data da nova aceitação, as seguintes técnicas principais:
 
-Maria Adília Gomes da Silva Alves.
+[nome].
 
-Maria Helena Oliveira Feitas.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

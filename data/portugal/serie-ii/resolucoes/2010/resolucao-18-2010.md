@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ Ao abrigo do disposto no n.º 2 do artigo 7.º dos Estatutos do Organismo de Pro
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Cultura, os membros do conselho de administração do Organismo de Produção Artística, E. P. E., nos seguintes termos:
 
-Presidente - José Jorge Salavisa Martins Godinho.
+Presidente - [nome].
 
 Vogais:
 
-César Aires Oliveira Melo Nunes Viana.
+[nome].
 
-Rui André Catarino Fernandes Rodrigues Gonçalves.
+[nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a 18 de Maio de 2010.
 

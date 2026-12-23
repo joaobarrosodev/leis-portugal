@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 261/2002 - AP. - Por deliberação do conselho de administração de 5 de Dezembro de 2001, foi concedido o regime de trabalho e horário acrescido para o período compreendido entre 1 e 31 de Dezembro de 2001 aos seguintes enfermeiros:
 
-Alfredo Manuel Botelho Gomes.
+[nome].
 
-Ana Maria Gonçalves Costa Neves Aguiar.
+[nome].
 
-António José Ferreira Araújo.
+[nome].
 
-Isabel Guia Bandeira Rodrigues Almeida.
+[nome].
 
-Manuela Conceição Rodrigues.
+[nome].
 
 27 de Dezembro de 2001. - O Director, António Manuel Marques Luís.

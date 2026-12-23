@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Portaria n.º 1455/2000 (2.ª série)
 
-Portaria n.º 1455/2000 (2.ª série). - Lotação completa e normal dos navios da classe Baptista de Andrade MOD e da classe João Coutinho. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA) (ver nota 1), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
+Portaria n.º 1455/2000 (2.ª série). - Lotação completa e normal dos navios da classe [nome] e da classe [nome]. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA) (ver nota 1), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
-A lotação completa e normal dos navios da classe Baptista de Andrade - modificados e da classe João Coutinho, aprovada pela portaria do almirante Chefe do Estado-Maior da Armada n.º 418/99 (2.ª série), de 13 de Março(ver nota 2), é alterada da seguinte forma:
+A lotação completa e normal dos navios da classe [nome] - modificados e da classe [nome], aprovada pela portaria do almirante Chefe do Estado-Maior da Armada n.º 418/99 (2.ª série), de 13 de Março(ver nota 2), é alterada da seguinte forma:
 
-Onde se lê "(f) 1 ETC; 1 ETI; 1 ETA (apenas B. Andrade Mod)" deve ler-se "(f) 1 ETC; 1 ETI ou TN-ELT (pode ser subsargento); 1 ETA (apenas B. Andrade Mod)".
+Onde se lê "(f) 1 ETC; 1 ETI; 1 ETA (apenas [nome])" deve ler-se "(f) 1 ETC; 1 ETI ou TN-ELT (pode ser subsargento); 1 ETA (apenas [nome])".
 
 (nota 1) A [Lei n.º 11/91](https://diariodarepublica.pt/dr/detalhe/lei/11-1991-639483), de 29 de Agosto, foi publicada na OA1 40/18-09-91, anexo - A.
 

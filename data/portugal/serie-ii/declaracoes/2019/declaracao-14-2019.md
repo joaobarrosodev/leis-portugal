@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 14/2019
 
-Considerando as necessidades de programação de atos inspetivos e face à literalidade da Deliberação 38/2018, de 20.07, o Conselho dos Julgados de Paz deliberou prorrogar a atual nomeação da Sra. Inspetora Dra. Ascensão Arriaga até 31 de dezembro deste ano, devendo a situação voltar a ser considerada antes do termo deste período.
+Considerando as necessidades de programação de atos inspetivos e face à literalidade da Deliberação 38/2018, de 20.07, o Conselho dos Julgados de Paz deliberou prorrogar a atual nomeação da Sra. Inspetora Dra. [nome] até 31 de dezembro deste ano, devendo a situação voltar a ser considerada antes do termo deste período.
 
 Comunique-se à Sra. Inspetora e publique-se no Diário da República, 2.ª série.
 
-29 de janeiro de 2019. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+29 de janeiro de 2019. - O Presidente, [nome], Juiz Conselheiro.
 
 312023967

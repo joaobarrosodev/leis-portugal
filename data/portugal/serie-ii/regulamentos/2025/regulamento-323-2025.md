@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 323/2025
 
-João Miguel Ferreira Heitor, Presidente da Câmara Municipal do Cartaxo: torna Público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, em sessão ordinária, realizada no dia 25 de fevereiro de 2025, a Assembleia Municipal do Cartaxo aprovou o Regulamento Geral de Utilização e Funcionamento da Biblioteca Municipal Marcelino Mesquita, que a seguir se transcreve na íntegra e que entra em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República.
+João Miguel Ferreira Heitor, Presidente da Câmara Municipal do Cartaxo: torna Público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, em sessão ordinária, realizada no dia 25 de fevereiro de 2025, a Assembleia Municipal do Cartaxo aprovou o Regulamento Geral de Utilização e Funcionamento da Biblioteca Municipal Marcelino [nome], que a seguir se transcreve na íntegra e que entra em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e no sítio da internet do Município do Cartaxo em www.cm-cartaxo.pt.
 
@@ -108,15 +110,15 @@ Para constar se publica o presente edital e outros de igual teor que vão ser af
 
 Nota justificativa
 
-Inaugurada a 2 de dezembro de 1956, a Biblioteca Municipal Marcelino Mesquita assume-se como um importante equipamento de interesse público na vida social, educativa e cultural do concelho do Cartaxo. Foi-lhe atribuído o nome de Biblioteca Municipal Marcelino Mesquita, em homenagem ao dramaturgo. O seu irmão, António Mesquita, doou a casa da família, com a respetiva biblioteca familiar, situada na quinta (também doada) que alberga a Escola Básica José Tagarro.
+Inaugurada a 2 de dezembro de 1956, a Biblioteca Municipal Marcelino [nome] assume-se como um importante equipamento de interesse público na vida social, educativa e cultural do concelho do Cartaxo. Foi-lhe atribuído o nome de Biblioteca Municipal Marcelino [nome], em homenagem ao dramaturgo. O seu irmão, [nome], doou a casa da família, com a respetiva biblioteca familiar, situada na quinta (também doada) que alberga a Escola Básica José Tagarro.
 
 As bibliotecas são espaços fundamentais para a aquisição de informação e construção de conhecimento, bem como de fruição estético-literária. Contribuem de forma decisiva para a aprendizagem ao longo da vida e são propiciadoras de dinâmicas da vida social, educativa e cultural das comunidades onde se inserem, contribuindo deste modo para a melhoria da qualidade de vida das populações. Constituem uma importante ferramenta para a inclusão, para a participação cidadã e para o processo de individuação dos cidadãos, e têm a missão de contribuir para o desenvolvimento das literacias, designadamente funcionais e digitais.
 
-Esta biblioteca em particular tem, paralelamente, uma função museológica, testemunho da vida e da obra de Marcelino Mesquita, dramaturgo, periodista, médico e deputado republicano da Assembleia Constituinte, bem como de seu irmão, António Mesquita, lavrador abastado da transição do século XIX para o século XX. Assume-se, por isso, como património histórico indissociável da história do Cartaxo, quer pelo espólio e biblioteca pessoal de António Mesquita associados à agricultura e ao seu papel no desenvolvimento económico, e respetivas marcas históricas patentes no património material, quer pelo espólio de Marcelino Mesquita que o ligam indelevelmente ao republicanismo de início do século XX, à imprensa local e ao teatro, atividade cultural de grande importância para os cartaxenses.
+Esta biblioteca em particular tem, paralelamente, uma função museológica, testemunho da vida e da obra de [nome], dramaturgo, periodista, médico e deputado republicano da Assembleia Constituinte, bem como de seu irmão, [nome], lavrador abastado da transição do século XIX para o século XX. Assume-se, por isso, como património histórico indissociável da história do Cartaxo, quer pelo espólio e biblioteca pessoal de [nome] associados à agricultura e ao seu papel no desenvolvimento económico, e respetivas marcas históricas patentes no património material, quer pelo espólio de [nome] que o ligam indelevelmente ao republicanismo de início do século XX, à imprensa local e ao teatro, atividade cultural de grande importância para os cartaxenses.
 
 É compromisso deste município a valorização e requalificação da biblioteca municipal, quer através da atualização de equipamentos e fundo documental, quer pela melhoria dos processos organizacionais, a fim de satisfazer mais eficazmente as necessidades dos utilizadores e desenvolver estratégias de motivação para hábitos de leitura, de consulta de informação e de fruição das artes, porquanto o “salão das artes” e o “jardim das letras” permitem o desenvolvimento de atividades culturais em torno das artes e da literatura.
 
-Este regulamento pretende ser um instrumento normativo, disciplinador do funcionamento da Biblioteca Municipal Marcelino Mesquita, que faz parte da Rede Intermunicipal de Bibliotecas da Lezíria do Tejo (RIBLT), com base no protocolo assinado pelos municípios da Comunidade Intermunicipal da Lezíria do Tejo (CIMLT) e a Direção-Geral do Livro, do Arquivo e da Biblioteca (DGLAB) bem como da Rede Nacional de Bibliotecas Públicas, através de protocolo de adesão assinado igualmente com a DGLAB.
+Este regulamento pretende ser um instrumento normativo, disciplinador do funcionamento da Biblioteca Municipal Marcelino [nome], que faz parte da Rede Intermunicipal de Bibliotecas da Lezíria do Tejo (RIBLT), com base no protocolo assinado pelos municípios da Comunidade Intermunicipal da Lezíria do Tejo (CIMLT) e a Direção-Geral do Livro, do Arquivo e da Biblioteca (DGLAB) bem como da Rede Nacional de Bibliotecas Públicas, através de protocolo de adesão assinado igualmente com a DGLAB.
 
 Tendo presente o acima considerado, a Câmara Municipal do Cartaxo, no uso dos poderes regulamentares atribuídos às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e pela alínea g) do n.º 1 do artigo 25.º, conjugado com a alínea k) do artigo 33.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, elaborou a presente proposta de Regulamento a submeter a consulta pública.
 
@@ -128,7 +130,7 @@ O presente regulamento é elaborado ao abrigo do disposto no n.º 8 do artigo 11
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento aplica-se à Biblioteca Municipal Marcelino Mesquita, doravante designado por BMM, assim como a todos os utilizadores que dela façam uso.
+O presente Regulamento aplica-se à Biblioteca Municipal Marcelino [nome], doravante designado por BMM, assim como a todos os utilizadores que dela façam uso.
 
 ###### Artigo 3.º — Objetivos Gerais
 
@@ -176,7 +178,7 @@ i) Adequação e organização dos espaços e dos serviços, sempre que possíve
 
 ###### Artigo 5.º — Gestão das instalações
 
-1 - A BMM situa-se na rua Dr. Marcelino Mesquita, no Cartaxo, e é constituída pela receção, sala de leitura, biblioteca da família Mesquita, espaço internet, salão das artes, jardim das letras, espaço infantil e espaços de apoio, com a possibilidade expansão, nomeadamente de criação de um depósito.
+1 - A BMM situa-se na rua Dr. [nome], no Cartaxo, e é constituída pela receção, sala de leitura, biblioteca da família [nome], espaço internet, salão das artes, jardim das letras, espaço infantil e espaços de apoio, com a possibilidade expansão, nomeadamente de criação de um depósito.
 
 2 - A gestão da BMM é da competência do Presidente da Câmara Municipal, com possibilidade de delegação de poderes no(a) Vereador(a) com o pelouro da Cultura, ou noutra pessoa por si designada.
 
@@ -194,7 +196,7 @@ i) Adequação e organização dos espaços e dos serviços, sempre que possíve
 
 2 - Para terem acesso a determinados serviços da Biblioteca, nomeadamente empréstimos, os utilizadores, individuais ou coletivos, terão de se inscrever e obter o Cartão de leitor, o qual é facultado a qualquer cidadão residente, que trabalhe ou estude no concelho ou em freguesia contígua, de concelhos limítrofes.
 
-3 - A inscrição é gratuita, única e válida para a Rede Concelhia das Bibliotecas do Cartaxo no entanto, implica a aceitação e o cumprimento das normas presentes neste Regulamento.
+3 - A inscrição é gratuita, única e válida para a Rede Concelhia das Bibliotecas [nome] no entanto, implica a aceitação e o cumprimento das normas presentes neste Regulamento.
 
 4 - O Cartão de leitor é pessoal e intransmissível, sendo cada utilizador responsável pelos movimentos com ele efetuados.
 
@@ -482,9 +484,9 @@ Todos os documentos passíveis de empréstimo podem ser objeto de reserva por pa
 
 ###### Artigo 23.º — Acesso à aplicação Press Reader
 
-1 - A Biblioteca Municipal Marcelino Mesquita faculta o acesso gratuito à plataforma digital Press Reader de forma ao utilizador, individual ou coletivo, aceder às publicações periódicas nela disponibilizadas.
+1 - A Biblioteca Municipal Marcelino [nome] faculta o acesso gratuito à plataforma digital Press Reader de forma ao utilizador, individual ou coletivo, aceder às publicações periódicas nela disponibilizadas.
 
-2 - O acesso à plataforma obriga à inscrição como leitor na Biblioteca Municipal Marcelino Mesquita, após a qual será facultado código de acesso à mesma.
+2 - O acesso à plataforma obriga à inscrição como leitor na Biblioteca Municipal Marcelino [nome], após a qual será facultado código de acesso à mesma.
 
 3 - Podem ser leitores/utilizadores coletivos, as seguintes instituições:
 
@@ -516,7 +518,7 @@ c) Executar e colaborar noutras tarefas no âmbito das atividades da Biblioteca,
 
 ###### Artigo 25.º — Doações/Ofertas
 
-1 - A Biblioteca Marcelino Mesquita aceita doações/ofertas de documentos de particulares e instituições, mediante as seguintes condições:
+1 - A Biblioteca [nome] aceita doações/ofertas de documentos de particulares e instituições, mediante as seguintes condições:
 
 a) Bom estado de conservação;
 
@@ -562,7 +564,7 @@ d) A falta de condições para manuseamento continuado desses mesmos documentos;
 
 ###### Artigo 27.º — Utilização
 
-1 - A Biblioteca Municipal Marcelino Mesquita está dotada de uma sala polivalente (Salão das Artes) e de um espaço exterior (Jardim das Letras). Estes espaços destinam-se a:
+1 - A Biblioteca Municipal Marcelino [nome] está dotada de uma sala polivalente (Salão das Artes) e de um espaço exterior (Jardim das Letras). Estes espaços destinam-se a:
 
 a) Atividades de promoção do livro e da leitura;
 

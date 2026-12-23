@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 203/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 1733/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1733-2022-178263082), publicado no Diário da República, 2.ª série, n.º 19, de 27 de janeiro de 2022, retifica-se o mesmo no sentido de que onde se lê «Designada coordenadora da Unidade de Apoio à Atividade Financeira Desconcentrada do Departamento Financeiro do Instituto dos Registos e do Notariado, I. P., a licenciada Sónia Maria Russo Tecedeiro Xavier» deve ler-se «Designada coordenadora da Unidade de Apoio à Atividade Financeira Desconcentrada do Departamento Financeiro do Instituto dos Registos e do Notariado, I. P., a licenciada Sónia Isabel Santos Russo».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 1733/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1733-2022-178263082), publicado no Diário da República, 2.ª série, n.º 19, de 27 de janeiro de 2022, retifica-se o mesmo no sentido de que onde se lê «Designada coordenadora da Unidade de Apoio à Atividade Financeira Desconcentrada do Departamento Financeiro do Instituto dos Registos e do Notariado, I. P., a licenciada [nome]» deve ler-se «Designada coordenadora da Unidade de Apoio à Atividade Financeira Desconcentrada do Departamento Financeiro do Instituto dos Registos e do Notariado, I. P., a licenciada [nome]».
 
 15 de fevereiro de 2022. - A Presidente do Conselho Diretivo, Filomena Gaspar Rosa.
 

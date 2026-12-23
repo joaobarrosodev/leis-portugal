@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Instituto Politécnico do Porto, do edifício situado na Rua do Breyner, 164 e 170, freguesia de Cedofeita, concelho do Porto, inscrito na matriz predial urbana daquela freguesia sob o artigo 11521, descrito na Conservatória do Registo Predial do Porto sob o n.º 1132/20010918 e registado, a favor do Estado, sob a inscrição G-2.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Instituto Politécnico do Porto, do edifício situado na Rua do Breyner, 164 e 170, freguesia de Cedofeita, concelho do Porto, inscrito na matriz predial urbana daquela freguesia sob o artigo [número], descrito na Conservatória do Registo Predial do Porto sob o n.º [número] e registado, a favor do Estado, sob a inscrição G-2.
 
 2.º Reconhecer a utilidade pública da cessão, uma vez que o imóvel se destina a actividades nas áreas museológica, de ensino, de investigação e desenvolvimento e de serviços à comunidade, enquadráveis na missão e objectivos estatutários do Instituto Politécnico do Porto.
 

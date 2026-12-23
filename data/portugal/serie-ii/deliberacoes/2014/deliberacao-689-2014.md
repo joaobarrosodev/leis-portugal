@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1189004:por
 title: Deliberação n.º 689/2014
 short_title: null
-summary: Consolidação de forma definitiva da mobilidade interna na categoria da técnica superior Maria de Fátima Catarino
-  Morgado Dias da carreira técnica superior do mapa de pessoal dos Serviços Centrais da ARS Alentejo para o mapa de pessoal
-  do ACES Alentejo Central
+summary: Consolidação de forma definitiva da mobilidade interna na categoria da técnica superior [nome] da carreira técnica
+  superior do mapa de pessoal dos Serviços Centrais da ARS Alentejo para o mapa de pessoal do ACES Alentejo Central
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Deliberação n.º 689/2014
 
-Por deliberação do Conselho Diretivo, da ARS Alentejo, I.P, proferida em 21/02/2014, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, da técnica superior, da carreira técnica superior, Maria de Fátima Catarino Morgado Dias, nos termos do art.º 64º, da Lei nº12-A/2008, de 27 de fevereiro, alterado pela Lei 64-B/2011 de 30 de dezembro e Lei n.º66-B/2012 de 31 de dezembro, do mapa de pessoal dos Serviços Centrais da ARS Alentejo, I.P., para o mapa de pessoal do ACES Alentejo Central, com efeitos ao dia 01/03/2014.
+Por deliberação do Conselho Diretivo, da ARS Alentejo, I.P, proferida em 21/02/2014, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, da técnica superior, da carreira técnica superior, [nome], nos termos do art.º 64º, da Lei nº12-A/2008, de 27 de fevereiro, alterado pela Lei 64-B/2011 de 30 de dezembro e Lei n.º66-B/2012 de 31 de dezembro, do mapa de pessoal dos Serviços Centrais da ARS Alentejo, I.P., para o mapa de pessoal do ACES Alentejo Central, com efeitos ao dia 01/03/2014.
 
 3 de março de 2014. - A Vogal do Conselho Diretivo, Paula Alexandra Ângelo Ribeiro Marques.
 

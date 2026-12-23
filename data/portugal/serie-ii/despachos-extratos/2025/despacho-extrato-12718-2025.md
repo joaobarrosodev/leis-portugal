@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 292/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Elaine Soares da Cruz | 23/03/1980 |
-| Gabriella Moreira Dias Gissoni | 23/12/2005 |
-| Mariana Figueiredo Sobral Torres | 16/06/1992 |
-| Carlos Vittorio de Oliveira Filho | 16/05/1989 |
-| Bruna Dias A Lves e Silva | 13/08/1996 |
-| João Pedro Xavier Pereira Candido | 23/03/1995 |
-| Carlos Wagner Rodrigues do Nascimento | 08/08/1991 |
-| Aline Almeida Feitosa | 30/03/1990 |
-| Camila Jamile da Silva | 12/06/1987 |
-| Jonatan Augusto Caregnato | 03/08/1993 |
-| Ana Cristina Ospedal | 16/11/1994 |
-| Igor Alysson Mendes de Oliveira | 20/06/1998 |
-| Lorena Pizane Sousa Rocha | 07/06/1982 |
-| Vitor Moreira da Silva | 22/10/2003 |
-| Moisés de Jesus Rocha | 26/06/1977 |
-| Vital Sampaio Pinto | 27/06/1974 |
-| Pamela Cristina Dias | 17/12/1993 |
-| Andrey Vicente Gomes da Silva | 05/10/1991 |
-| Rogerio Ribeiro Ferreira | 07/08/1997 |
-| Eliene das Graças Alves Moura | 18/01/1972 |
-| Fernando de Souza Meira | 05/01/1981 |
-| Daiana dos Santos | 28/09/1983 |
-| Alexsandro Borges | 16/06/1978 |
-| Geovane Queiroz da Costa | 12/07/1992 |
-| Flavia Carvalho da Silva | 05/12/1996 |
-| Ian Gabriel Cavalcante Feitosa | 15/03/2005 |
-| Nathalia Neves Santos Magalhaes | 17/07/1989 |
-| Fernando Moura da Silva Santos | 08/03/1970 |
-| Nelson Ferreira de Castro Júnior | 14/02/1998 |
-| Andressa Almeida Araujo | 24/02/1989 |
-| Marcos Mariano Mendes Barbosa | 20/09/1993 |
-| Lucas Andrade dos Santos | 03/02/1987 |
-| Lucas Alexander da Silva Caldas | 23/08/1994 |
-| Wellington Teofilo dos Santos | 26/04/2004 |
-| Tiago Carvalho Santana | 13/11/1989 |
-| Welington Douglas Picancio Junior | 01/01/1997 |
-| Mateus Capdevilla | 12/11/1999 |
-| Antonio Marcos dos Santos Rosario Junior | 28/06/1990 |
-| Leandro Almeida Diniz | 04/03/1976 |
-| Cristina Marcon Carvalho | 08/08/1984 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 14 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

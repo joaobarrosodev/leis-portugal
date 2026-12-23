@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1028/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 10 de Maio de 2000:
 
-Maria Leonor Féria Alves Anjos Bastos Gomes Epifânio da Franca, assistente hospitalar graduada de radiologia do quadro do Hospital de Santa Maria - nomeada, precedendo concurso, chefe de serviço de radiologia, escalão 1, índice 173, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 22 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do tribunal de Contas.)
+[nome], assistente hospitalar graduada de radiologia do quadro do Hospital de Santa Maria - nomeada, precedendo concurso, chefe de serviço de radiologia, escalão 1, índice 173, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 22 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do tribunal de Contas.)
 
 30 de Maio de 2000. - A Administradora-Delegada, Teresa Sustelo.

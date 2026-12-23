@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,97 +88,97 @@ validation:
 
 # Portaria n.º 1135/2004 (2.ª série)
 
-Portaria n.º 1135/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2004, os aspirantes do curso Almirante Sarmento Rodrigues, 1999-2004, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1135/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2004, os aspirantes do curso Almirante [nome], 1999-2004, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-22299, Paulo Jorge Antunes Nunes.
+[número], [nome].
 
-23099, Carlos da Silva Lopes Oliveira.
+[número], [nome].
 
-21699, Pedro Miguel Cordeiro Cavaleiro.
+[número], [nome].
 
-817894, Abdul Aziz Salé.
+[número], [nome].
 
-24199, Vasco Toledo Cristo.
+[número], [nome].
 
-21198, Filipe Clemente Taveira Pinto.
+[número], [nome].
 
-24298, Hugo Miguel Paciência da Silva.
+[número], [nome].
 
-21399, Marina Colaço Ferreira.
+[número], [nome].
 
-26199, Ricardo José Borge Lopes.
+[número], [nome].
 
-21998, Nuno Alexandre Dias de Oliveira.
+[número], [nome].
 
-21199, Pedro Manuel Palma Neves Rodrigues.
+[número], [nome].
 
-24698, Pedro Miguel Costa Caetano.
+[número], [nome].
 
-304396, Sandra Cristina Lopes Pereira.
+[número], [nome].
 
-21698, André da Costa Lamego.
+[número], [nome].
 
-22099, Ricardo José Sá Granja.
+[número], [nome].
 
-23798, Helena Isabel Braga dos Reys Santos.
+[número], [nome].
 
-26499, Tiago Gonçalo Pereira Roxo.
+[número], [nome].
 
-27099, Dinis Filipe Vargas Cabrita.
+[número], [nome].
 
-24699, Luís Filipe Gomes de Gomes Guerra.
+[número], [nome].
 
-23199, Amílcar Gomes Braz.
+[número], [nome].
 
 Engenheiros navais:
 
-21599, Alexandre Rui da Cruz Mateus (ENAEL).
+[número], [nome] (ENAEL).
 
-22699, Rui Manuel Lopes Marques (ENMEC) .
+[número], [nome] (ENMEC) .
 
-20899, José Luís Rodrigues Barradas (ENMEC).
+[número], [nome] (ENMEC).
 
-9328296, Rui Miguel Figueiredo dos Santos (ENAEL).
+[número], [nome] (ENAEL).
 
-26099, Carlos Henrique Ribeiro Gonçalves (ENAEL).
+[número], [nome] (ENAEL).
 
-25299, Daniel Jorge Mendes Rodrigues (ENMEC).
+[número], [nome] (ENMEC).
 
-24598, Pedro Miguel Ribeiro Pinheiro (ENAEL).
+[número], [nome] (ENAEL).
 
-23699, Jorge Emanuel Barbosa do Vale (ENAEL).
+[número], [nome] (ENAEL).
 
 Administração naval:
 
-21099, Nuno Tomé Mira Rodrigues.
+[número], [nome].
 
-23399, Rui Alexandre Baptista Raposo.
+[número], [nome].
 
-22499, João Miguel Monteiro Sereno.
+[número], [nome].
 
-22599, Nuno Manuel Pereira Alves.
+[número], [nome].
 
-23799, Joana Canas Moreira.
+[número], [nome].
 
-21799, Pedro Miguel Gonçalves Pereira.
+[número], [nome].
 
 Fuzileiros:
 
-23698, Iuri Purcel Ramos da Silva.
+[número], [nome].
 
-24499, Frederico Luís Torres Côrte-Real.
+[número], [nome].
 
 1 - Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe, pela ordem como vão indicados.
 
 2 - Os militares a seguir indicados foram admitidos ao abrigo do artigo 179.º do Regulamento da Escola Naval e, consequentemente, encontram-se abrangidos pelo n.º 2 do artigo 241.º do referido Regulamento:
 
-817894, Abdul Aziz Salé - graduado no posto de aspirante a oficial.
+[número], [nome] - graduado no posto de aspirante a oficial.
 
-9328296, Rui Miguel Figueiredo dos Santos - graduado no posto de aspirante a oficial.
+[número], [nome] - graduado no posto de aspirante a oficial.
 
-9304396, Sandra Cristina Lopes Pereira - graduada no posto de aspirante a oficial.
+[número], [nome] - graduada no posto de aspirante a oficial.
 
 3 - Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2004, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

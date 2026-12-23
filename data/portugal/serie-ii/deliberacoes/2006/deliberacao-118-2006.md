@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 118/2006. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 12 de Janeiro de 2006:
 
-Luís Alberto Charrua dos Santos e Maria Cristina Miguel Guerreiro Silva Marreiros, assistentes administrativos principais do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeados, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do mesmo quadro de pessoal, remunerados pelo escalão 1, índice 269, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], assistentes administrativos principais do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeados, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do mesmo quadro de pessoal, remunerados pelo escalão 1, índice 269, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-Odete do Carmo Brinquete Romão Mestre, do quadro de pessoal da Direcção Regional de Edifícios e Monumentos do Sul - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], do quadro de pessoal da Direcção Regional de Edifícios e Monumentos do Sul - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

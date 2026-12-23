@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1964/2010
 
-Rectificação ao aviso n.º 17568/2010, publicado no Diário da República, 2.ª série, n.º 173, de 6 de Setembro de 2010, onde consta «Mónica Sofia Correia Patrício [...] para a Escola Superior Agrária de Elvas» deve constar «para a Escola Superior de Educação», «Pedro Alexandre Gregório Pinto [...] para a Escola Superior de Educação» deve constar «para a Escola Superior de Tecnologia e Gestão», «Vítor Alberto Aragonês Miranda [...] para a Escola Superior de Tecnologia e Gestão» deve constar «para a Escola Superior de Educação».
+Rectificação ao aviso n.º 17568/2010, publicado no Diário da República, 2.ª série, n.º 173, de 6 de Setembro de 2010, onde consta «[nome] [...] para a Escola Superior Agrária de Elvas» deve constar «para a Escola Superior de Educação», «[nome] [...] para a Escola Superior de Educação» deve constar «para a Escola Superior de Tecnologia e Gestão», «[nome] [...] para a Escola Superior de Tecnologia e Gestão» deve constar «para a Escola Superior de Educação».
 
 15 de Setembro de 2010. - O Administrador, José Manuel Gomes.
 

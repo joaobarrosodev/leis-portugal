@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 904/2023
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 14674/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14674-2022-205128965), no Diário da República, 2.ª série, n.º 247, de 26 de dezembro de 2022, no que diz respeito ao escalão e índice da Doutora Sandra Maria da Silva Figueiredo Aleixo, procede-se à respetiva retificação:
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 14674/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14674-2022-205128965), no Diário da República, 2.ª série, n.º 247, de 26 de dezembro de 2022, no que diz respeito ao escalão e índice da Doutora [nome], procede-se à respetiva retificação:
 
 Onde se lê «com a remuneração mensal, correspondente ao escalão 1, índice 245, com início a 19.11.2022.» deve ler-se «com a remuneração mensal, correspondente ao escalão 2, índice 255, com início a 19.11.2022.».
 

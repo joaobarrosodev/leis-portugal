@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ validation:
 
 # Regulamento n.º 111/2018
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
 
 Faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal de Espaço Público de Ílhavo.
 
@@ -1202,7 +1204,7 @@ c) Sempre que esta seja feita simultaneamente com a venda de produtos ou objetos
 
 ###### Artigo 71.º — Condições de licenciamento
 
-Não pode ser licenciada a inscrição, afixação ou transporte de dispositivos publicitários afetos a meios ou suportes aéreos que invadam zonas sujeitas a servidões militares ou aeronáuticas, nomeadamente a Servidão da Base Aérea de S. Jacinto, a que se refere o [Decreto n.º 42239](https://diariodarepublica.pt/dr/detalhe/decreto/42239-1959-585388), de 28 de abril de 1959, exceto se o pedido de licenciamento for acompanhado de autorização prévia e expressa da entidade de tutela.
+Não pode ser licenciada a inscrição, afixação ou transporte de dispositivos publicitários afetos a meios ou suportes aéreos que invadam zonas sujeitas a servidões militares ou aeronáuticas, nomeadamente a Servidão da Base Aérea de [nome], a que se refere o [Decreto n.º 42239](https://diariodarepublica.pt/dr/detalhe/decreto/42239-1959-585388), de 28 de abril de 1959, exceto se o pedido de licenciamento for acompanhado de autorização prévia e expressa da entidade de tutela.
 
 ###### Artigo 72.º — Publicidade em transportes aéreos
 

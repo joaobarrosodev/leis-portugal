@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1684305:por
 title: Declaração de Rectificação n.º 1056/2009
 short_title: null
-summary: Rectificação da nomeação do chefe da Divisão de Obras Municipais e Rede Viária Vítor Manuel Lopes Valente
+summary: Rectificação da nomeação do chefe da Divisão de Obras Municipais e Rede Viária [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1056/2009
 
 Procedimento concursal para provimento do cargo de chefe de divisão de Obras Municipais e Rede Viária
 
-Para os devidos efeitos se torna público que no aviso n.º 3728/2009, publicado na 2.ª série do Diário da República, n.º 32, de 16 de Fevereiro de 2009, onde se lê «foi o candidato Vítor Manuel Lopes Valente por revelar ser quem detém o perfil pretendido... integrante do presente procedimento» deve ler-se «... foi o candidato Vítor Manuel Lopes Valente por revelar um conhecimento alargado e actualizado da dimensão profissional em questão, e nomeadamente de todo o edifício legislativo que suporta a actual complexa gestão de concursos, nomeadamente de empreitadas, de acordo com a recente legislação em vigor; Possui uma experiência alargada e reflectida sobre a natureza e importância das Obras Municipais numa organização Câmara Municipal, associado a um elevado espírito crítico e a uma reflexão prolongada sobre todas as matérias que tal dimensão comporta; Demonstra ainda um conhecimento total da estrutura organizativa da Câmara Municipal de Alcochete e muito concretamente de todas as matérias relativas ao funcionamento e articulação da Divisão de Obras Municipais e Rede Viária com as demais Unidade Orgânicas operacionais da Câmara Municipal; Revela possuir uma capacidade de liderança, de relacionamento e de comunicação com os trabalhadores assistentes operacionais, facilitando a construção de equipas de trabalho coesas e motivadas; Espírito crítico elevado associada a um sentido ético de cumprimento com o disposto no estatuto do pessoal dirigente, condição fundamental para a confiança em áreas tão importantes como as Obras Municipais e a Rede Viária.
+Para os devidos efeitos se torna público que no aviso n.º 3728/2009, publicado na 2.ª série do Diário da República, n.º 32, de 16 de Fevereiro de 2009, onde se lê «foi o candidato [nome] por revelar ser quem detém o perfil pretendido... integrante do presente procedimento» deve ler-se «... foi o candidato [nome] por revelar um conhecimento alargado e actualizado da dimensão profissional em questão, e nomeadamente de todo o edifício legislativo que suporta a actual complexa gestão de concursos, nomeadamente de empreitadas, de acordo com a recente legislação em vigor; Possui uma experiência alargada e reflectida sobre a natureza e importância das Obras Municipais numa organização Câmara Municipal, associado a um elevado espírito crítico e a uma reflexão prolongada sobre todas as matérias que tal dimensão comporta; Demonstra ainda um conhecimento total da estrutura organizativa da Câmara Municipal de Alcochete e muito concretamente de todas as matérias relativas ao funcionamento e articulação da Divisão de Obras Municipais e Rede Viária com as demais Unidade Orgânicas operacionais da Câmara Municipal; Revela possuir uma capacidade de liderança, de relacionamento e de comunicação com os trabalhadores assistentes operacionais, facilitando a construção de equipas de trabalho coesas e motivadas; Espírito crítico elevado associada a um sentido ético de cumprimento com o disposto no estatuto do pessoal dirigente, condição fundamental para a confiança em áreas tão importantes como as Obras Municipais e a Rede Viária.
 
 Revela portanto possuir os requisitos e o perfil pretendido para prosseguir as atribuições e objectivos da referida Divisão, e tudo nos exactos termos e com a fundamentação melhor explicitada na proposta de nomeação, formulada pelo júri do concurso em cumprimento do n.º 5 do artigo 21.º do supra referido diploma legal, homologada, à data de hoje, pelo Sr. Presidente, e que faz parte integrante do presente procedimento.».
 

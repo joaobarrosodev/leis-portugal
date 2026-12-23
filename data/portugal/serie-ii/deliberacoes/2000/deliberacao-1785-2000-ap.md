@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 1785/2000 - AP. - Por deliberação do conselho de administra
 
 Celebrados contratos administrativos de provimento, por urgente conveniência de serviço, com efeitos a 3 de Julho de 2000, com os enfermeiros abaixo mencionados:
 
-Alexandra Cristina Duarte Nune.
+[nome].
 
-Ana Sofia Rebelo Martins Mendes.
+[nome].
 
-Andrea Cristiana da Silva Oliveira.
+[nome].
 
-Filipa Maria Almeida Reis.
+[nome].
 
-Márcia Susana Fernandes.
+[nome].
 
-Maria Andrêa Fernandes Esteves.
+[nome].
 
-Maria Inês de Oliveira Gonçalves.
+[nome].
 
-Susana Maria Carvalho Rocha.
+[nome].
 
-Susana da Silva Fernandes.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

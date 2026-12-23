@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2220/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 19 483/2010, no Diário da República, 2.ª série, n.º 192, de 1 de Outubro de 2010, a p. 49 194, rectifica-se que onde se lê «Adélia Maria de Jesus Belchior Ferreira, Maria Emília Marques Araújo e Rosa Maria Casal Silva Cunha» deve ler-se «Adélia Maria de Jesus Vicente Belchior Ferreira, Maria Emília de Magalhães Marques Araújo e Rosa Maria Casal Ribeiro da Silva Cunha».
+Por ter sido publicado com inexactidão o aviso n.º 19 483/2010, no Diário da República, 2.ª série, n.º 192, de 1 de Outubro de 2010, a p. 49 194, rectifica-se que onde se lê «[nome], [nome]» deve ler-se «[nome], [nome]».
 
 26 de Outubro de 2010. - O Director, Telmo Eduardo da Costa Marreiros Soares.
 

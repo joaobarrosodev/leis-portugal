@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1914100:por
 title: Despacho (extracto) n.º 2576/2009
 short_title: null
-summary: Nomeação como técnica superior da DASC, do mapa de pessoal dos Serviços Sociais da Administração Pública, de Maria
-  Helena Esteves dos Santos Costa
+summary: Nomeação como técnica superior da DASC, do mapa de pessoal dos Serviços Sociais da Administração Pública, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 2576/2009
 
-Na sequência de homologação da lista de classificação final em 26 de Dezembro de 2008, por meu despacho de 12 do corrente, nomeio, precedendo concurso e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), a licenciada Maria Helena Esteves dos Santos Costa, do quadro de pessoal do Hospital de Santa Maria, para exercer as funções de técnica superior na Divisão de Actividades Sócio-Culturais, do mapa de pessoal destes Serviços Sociais, cuja posição remuneratória se situa entre a 4.ª e a 5.ª e o nível remuneratório entre o 23 e 27, a que corresponde o vencimento mensal de (euro) 1750,73.
+Na sequência de homologação da lista de classificação final em 26 de Dezembro de 2008, por meu despacho de 12 do corrente, nomeio, precedendo concurso e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), a licenciada [nome], do quadro de pessoal do Hospital de Santa Maria, para exercer as funções de técnica superior na Divisão de Actividades Sócio-Culturais, do mapa de pessoal destes Serviços Sociais, cuja posição remuneratória se situa entre a 4.ª e a 5.ª e o nível remuneratório entre o 23 e 27, a que corresponde o vencimento mensal de (euro) 1750,73.
 
 12 de Janeiro de 2009. - O Presidente, Humberto Jorge Alves Meirinhos.

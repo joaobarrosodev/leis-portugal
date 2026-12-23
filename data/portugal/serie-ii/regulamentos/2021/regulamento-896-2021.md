@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,9 +355,9 @@ Assim, no presente estudo, foram considerados como custos indiretos os seguintes
 
 95.2.1.12.02 - PQR-Edifício do Arquivo Municipal;
 
-95.2.1.20.01 - CF-Loja do Munícipe de Loulé;
+95.2.1.20.01 - CF-[nome];
 
-95.2.1.20.02 - PQR-Loja do Munícipe de Loulé;
+95.2.1.20.02 - PQR-[nome];
 
 95.2.1.21.01 - CF-Centro Autárquico de Quarteira;
 

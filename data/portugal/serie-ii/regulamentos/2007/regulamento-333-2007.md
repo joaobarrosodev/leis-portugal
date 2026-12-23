@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior
 
-Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior" (a Escola Superior de Saúde Jean Piaget/Algarve, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
+Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior" (a Escola Superior de Saúde [nome]/Algarve, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
 
 O presente Regulamento passa a ter a seguinte redacção:
 
@@ -168,7 +170,7 @@ g) Documento comprovativo da realização dos pré-requisitos exigíveis para o 
 
 h) Taxa de candidatura;
 
-i) Certificado comprovativo da realização dos exames nacionais (Ficha ENES) definidas para o curso (caso fosse exigência do curso no ano de ingresso e ao regime de acesso do candidato) e certificado comprovativo de acesso ao ensino superior;
+i) Certificado comprovativo da realização dos exames nacionais ([nome]) definidas para o curso (caso fosse exigência do curso no ano de ingresso e ao regime de acesso do candidato) e certificado comprovativo de acesso ao ensino superior;
 
 j) Certificado do último estabelecimento de ensino superior onde esteve matriculado, referindo o curso em que esteve inscrito e ano lectivo da última inscrição;
 

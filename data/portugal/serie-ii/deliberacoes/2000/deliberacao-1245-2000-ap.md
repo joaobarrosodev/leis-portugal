@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1245/2000 - AP. - Por deliberações do conselho de administr
 
 Autorizada a transição para a categoria de enfermeiro graduado, escalão 1, índice 115, com efeitos à data indicada, das enfermeiras abaixo mencionadas:
 
-Paula Cristina Teixeira Gonçalves - 1 de Abril de 2000.
+[nome] - 1 de Abril de 2000.
 
-Silvina Jesus Santos Caetano - 1 de Junho de 2000.
+[nome] - 1 de Junho de 2000.
 
 13 de Junho de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

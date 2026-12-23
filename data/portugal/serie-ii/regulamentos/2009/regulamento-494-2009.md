@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -461,7 +463,7 @@ Taxa 2 - 100 km e 8 horas de trabalho do motorista - (euro) 104,76
 
 Taxa 3 - distâncias superiores a 100 km - (euro) 0,40/km
 
-6 - Polidesportivos (Manuel Guerra e 1.º de Maio)
+6 - Polidesportivos ([nome] e 1.º de Maio)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/240000000/5047150476.pdf)
 
@@ -469,7 +471,7 @@ Taxa 3 - distâncias superiores a 100 km - (euro) 0,40/km
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/240000000/5047150476.pdf)
 
-9 - Forúm Luís de Camões
+9 - [nome]
 
 A) Taxa de manutenção, limpeza e segurança das partes comuns do edifício
 

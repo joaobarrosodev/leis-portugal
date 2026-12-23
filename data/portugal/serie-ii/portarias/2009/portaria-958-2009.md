@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2479564:por
 title: Portaria n.º 958/2009
 short_title: null
-summary: Promoção ao posto de TEN do ALF ENGAER 131603-G João Vitor Vieira Caetano
+summary: Promoção ao posto de TEN do ALF ENGAER [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de Oficiais ENGAER:
 
 Tenente, o:
 
-ALF ENGAER 131603 G, João Vitor Aguiar Vieira Caetano - AFA
+ALF ENGAER [número] G, [nome] - AFA
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-27 de Abril de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+27 de Abril de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202399159

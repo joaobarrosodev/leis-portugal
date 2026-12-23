@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ Assim, o Conselho Diretivo ao abrigo do disposto nos artigos 21.º, n.º 2, alí
 
 1 - Delegar, com possibilidade de subdelegação, poderes para a prática dos seguintes atos:
 
-1.1 - Na Diretora da Direção de Serviços de Regulamentação Jurídico-Económica, Licenciada Vera Lúcia Jorge Gaiola decidir sobre a elegibilidade das entidades e autorizar a realização de despesa com a entidade beneficiária, que requeira o apoio previsto no [Decreto-Lei n.º 28-A/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2022-181066898), de 25 de março, até ao limite de (euro) 100 000.
+1.1 - Na Diretora da Direção de Serviços de Regulamentação Jurídico-Económica, Licenciada [nome] decidir sobre a elegibilidade das entidades e autorizar a realização de despesa com a entidade beneficiária, que requeira o apoio previsto no [Decreto-Lei n.º 28-A/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2022-181066898), de 25 de março, até ao limite de (euro) 100 000.
 
-1.2 - Na Diretora da Direção de Serviços de Administração e Recursos, Licenciada Sandra Clara Calheiros Mendes Marques autorizar o pagamento do apoio previsto no [Decreto-Lei n.º 28-A/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2022-181066898), de 25 de março, até ao limite de (euro) 100 000.
+1.2 - Na Diretora da Direção de Serviços de Administração e Recursos, Licenciada [nome] autorizar o pagamento do apoio previsto no [Decreto-Lei n.º 28-A/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2022-181066898), de 25 de março, até ao limite de (euro) 100 000.
 
 2 - Estabelecer a obrigatoriedade de ser dado reporte semanal sobre as decisões tomadas ao abrigo da presente delegação.
 

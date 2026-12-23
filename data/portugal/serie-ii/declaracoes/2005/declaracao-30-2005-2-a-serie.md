@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ O presidente da mesa solicitou uma introdução ao ponto 7 por parte do presiden
 
 O presidente da Câmara referiu que se trata de um erro de cartografia numa planta de ordenamento da zona rural Foros, concretamente Rua dos Pé-Leve, em Vale Mansos. Será rectificada a cartografia e a rua ficará implantada no sítio certo, de modo que não sejam prejudicados os proprietários dos terrenos confinantes. Sendo uma das condicionantes do espaço rural Foros a possibilidade de construir até 50 m da plataforma dos arruamentos, no caso de não estar devidamente marcado, qualquer construção pode ficar limitada ou mesmo impossibilitada. A proposta é no sentido de a Assembleia Municipal autorizar a alteração em regime simplificado.
 
-O vogal Manuel Coelho (Coligação Democrática Unitária) referiu que mais uma vez neste ponto é referida uma série de documentação (cartografia cadastral da área a alterar e área envolvente, plantas actuais do PDM, plantas alteradas do PDM e extracto das plantas alteradas do PDM como identificação da área de intervenção) que não foi enviada aos vogais, os processos continuam incompletos.
+O vogal [nome] (Coligação Democrática Unitária) referiu que mais uma vez neste ponto é referida uma série de documentação (cartografia cadastral da área a alterar e área envolvente, plantas actuais do PDM, plantas alteradas do PDM e extracto das plantas alteradas do PDM como identificação da área de intervenção) que não foi enviada aos vogais, os processos continuam incompletos.
 
 Afirmou que não será muito difícil tomar uma posição para quem conhece o local, caso contrário, desta forma, os vogais apenas se podem pronunciar fazendo boa fé nas informações que são prestadas pelo presidente da Câmara, não tendo outras possibilidades de avaliar as situações.
 

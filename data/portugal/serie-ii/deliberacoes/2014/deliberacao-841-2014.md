@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Assim, nos termos da lei e dos referidos estatutos, o Conselho de Gestão da FLU
 
 3 - Que a presente tabela de emolumentos entre em vigor no dia útil seguinte ao da sua publicação.
 
-3 de fevereiro de 2014. - O Conselho de Gestão: Paulo Farmhouse Alberto, diretor - João Dionísio, subdiretor - Ricardo Reis, diretor executivo.
+3 de fevereiro de 2014. - O Conselho de Gestão: [nome], diretor - [nome], subdiretor - [nome], diretor executivo.
 
 ## ANEXO — Tabela de Emolumentos/taxas para os atos praticados na Faculdade de Letras da Universidade de Lisboa
 

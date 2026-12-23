@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 2/2024
 
-Declara-se que fica sem efeito a inclusão de António Alexandre Capitão Ribeiro, professor do Agrupamento Escolas Monte Ola, publicada no Diário da República, n.º 216, 2.ª série, de 8 de novembro de 2023 ([Aviso n.º 21521/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21521-2023-223938068)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor do Agrupamento Escolas Monte Ola, publicada no Diário da República, n.º 216, 2.ª série, de 8 de novembro de 2023 ([Aviso n.º 21521/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21521-2023-223938068)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2023-12-29. - O Diretor Central, Vasco Sérgio Costa.
 

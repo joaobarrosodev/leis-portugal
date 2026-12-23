@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 312/2006. - Por deliberação do Conselho Superior do Ministério Público de 22 de Fevereiro de 2006:
 
-Licenciado José Manuel de Morais dos Santos Pais, procurador-geral-adjunto - nomeado, em comissão de serviço, auditor jurídico no Ministério da Cultura, com efeitos a partir de 1 de Março de 2006. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: cinco dias.)
+Licenciado [nome], procurador-geral-adjunto - nomeado, em comissão de serviço, auditor jurídico no Ministério da Cultura, com efeitos a partir de 1 de Março de 2006. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: cinco dias.)
 
 1 de Março de 2006. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

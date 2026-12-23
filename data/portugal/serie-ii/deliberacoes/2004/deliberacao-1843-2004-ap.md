@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1843/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 4 de Agosto de 2004:
 
-Dr.ª Maria Helena Pereira Marques Branco Gomes, assistente graduada - nomeada em comissão de serviço, como directora do serviço de Medicina Física e de Reabilitação, com efeitos a partir de 9 de Agosto de 2004.
+Dr.ª [nome], assistente graduada - nomeada em comissão de serviço, como directora do serviço de Medicina Física e de Reabilitação, com efeitos a partir de 9 de Agosto de 2004.
 
 9 de Agosto de 2004. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

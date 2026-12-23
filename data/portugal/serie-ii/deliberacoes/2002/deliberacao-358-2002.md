@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 358/2002
 
-Deliberação n.º 358/2002. - A firma QUIMEDICAL - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Uniciclina Aquosa, pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, consubstanciada na autorização com o registo n.º 9859934.
+Deliberação n.º 358/2002. - A firma QUIMEDICAL - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, consubstanciada na autorização com o registo n.º 9859934.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Uniciclina Aquosa, pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, na apresentação de frasco - 3 000 000 UI.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, na apresentação de frasco - 3 000 000 UI.
 
-Assim, a pedido da sociedade QUIMEDICAL - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Uniciclina Aquosa, pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, consubstanciada no registo n.º 9859934, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade QUIMEDICAL - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pó e solvente para suspensão injectável - 750 000 UI+2 250 000 UI, consubstanciada no registo n.º 9859934, e anular o respectivo registo no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

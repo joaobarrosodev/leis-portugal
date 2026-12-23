@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1053/2005. - A firma Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Cusicrom Forte Nasal, Gotas nasais, solução 40 mg/ml, concedida em 9 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 8755017;
+[nome], Gotas nasais, solução 40 mg/ml, concedida em 9 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 8755017;
 
-Cusicrom Forte Oftálmico, Colírio, solução 40 mg/ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º 8755116;
+Cusicrom Forte Oftálmico, Colírio, solução 40 mg/ml, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Cusicrom Nasal, Solução para pulverização nasal 20 mg/ml, concedida em 27 de Agosto de 1990, consubstanciada na autorização com o registo n.º 8755009;
+[nome], Solução para pulverização nasal 20 mg/ml, concedida em 27 de Agosto de 1990, consubstanciada na autorização com o registo n.º 8755009;
 
 Cusicrom Oftálmico, Colírio, solução 20 mg/ml, concedida em 27 de Agosto de 1990, consubstanciada na autorização com o registo n.º 8755108;
 

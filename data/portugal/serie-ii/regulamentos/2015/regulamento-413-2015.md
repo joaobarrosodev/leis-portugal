@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O presente regulamento tem por objetivo essencial definir e estabelecer um conju
 
 O Parque da Cidade, com uma área total de cerca de 14 ha, apresenta as seguintes valências:
 
-Zonas verdes de enquadramento; áreas de circulação pedonal; parque de estacionamento; zona de merendas; elemento de água: curso de água com 400 metros; courts de ténis; parque infantil; espaço radical - para bicicletas e skates; zonas informais, para prática de futebol e basquetebol; parede de escalada; minicampo desportivo; circuito de manutenção e de orientação; cafetaria com esplanada; instalações sanitárias; horta pedagógica; Auditório Municipal Augusto Cabrita; edifício Américo Marinho.
+Zonas verdes de enquadramento; áreas de circulação pedonal; parque de estacionamento; zona de merendas; elemento de água: curso de água com 400 metros; courts de ténis; parque infantil; espaço radical - para bicicletas e skates; zonas informais, para prática de futebol e basquetebol; parede de escalada; minicampo desportivo; circuito de manutenção e de orientação; cafetaria com esplanada; instalações sanitárias; horta pedagógica; Auditório Municipal Augusto Cabrita; edifício [nome].
 
 ###### Artigo 1.º — Normas Habilitantes
 

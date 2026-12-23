@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Nos termos do disposto no Artigo 37.º, n.º 1, alínea s), dos Estatutos da Universidade Aberta, homologados pelo [Despacho Normativo n.º 65-B/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-b-2008-1196782), de 12 de Dezembro, publicado no Diário da República, 1.ª série - B, n.º 246, de 22 de Dezembro de 2008, homologo o Regulamento da Unidade para a Aprendizagem ao Longo da Vida (UALV), publicado em anexo ao presente Despacho.
 
-Data: 2010, Setembro, 09. - Nome: Carlos António Alves dos Reis, Cargo: Reitor.
+Data: 2010, Setembro, 09. - Nome: [nome]: Reitor.
 
 Regulamento da Unidade para a Aprendizagem ao Longo da Vida
 

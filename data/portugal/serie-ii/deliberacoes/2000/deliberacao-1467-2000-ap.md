@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1467/2000 - AP. - Por deliberação de 29 de Junho de 2000 do conselho de administração:
 
-Antónia Maria Santos Figueira, Paulo Alexandre Lopes Dias e Sónia Alexandra Alves Gonçalves - nomeados definitivamente, em resultado de concurso, técnicos de radiologia de 1.ª classe do quadro deste Centro, com efeitos reportados a 30 de Junho de 2000, ficando exonerados da categoria anterior a partir desta data.
+[nome], [nome] - nomeados definitivamente, em resultado de concurso, técnicos de radiologia de 1.ª classe do quadro deste Centro, com efeitos reportados a 30 de Junho de 2000, ficando exonerados da categoria anterior a partir desta data.
 
-Anabela Jorge Ferreira - nomeada definitivamente, em resultado de concurso, técnica de radiologia de 1.ª classe do quadro deste Centro, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeada definitivamente, em resultado de concurso, técnica de radiologia de 1.ª classe do quadro deste Centro, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 21 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

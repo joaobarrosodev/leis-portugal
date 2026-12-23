@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,9 +201,9 @@ d) Apoiar estudos de investigação científica sobre a história do património
 
 ###### Artigo 7.º — Coleções
 
-1 - O Museu Municipal de Espinho incorpora, na atualidade, um conjunto de bens culturais provenientes de locais ou recolhidos no âmbito de temas de grande interesse para a história do museu e do património local, abarcando uma cronologia que vai desde os séculos XIX ao XX. O MME optou por definir com base neles as grandes categorias primárias do seu acervo, relevantes pela quantidade e qualidade de espólio que as integra: Fábrica Brandão, Gomes & C.ª; Bairro Piscatório; Arte Xávega; Património Local. Virá a incorporar nestas Categorias os materiais provenientes do Castro de Ovil, atualmente em situação de reserva científica.
+1 - O Museu Municipal de Espinho incorpora, na atualidade, um conjunto de bens culturais provenientes de locais ou recolhidos no âmbito de temas de grande interesse para a história do museu e do património local, abarcando uma cronologia que vai desde os séculos XIX ao XX. O MME optou por definir com base neles as grandes categorias primárias do seu acervo, relevantes pela quantidade e qualidade de espólio que as integra: [nome], Gomes & C.ª; Bairro Piscatório; Arte Xávega; Património Local. Virá a incorporar nestas Categorias os materiais provenientes do Castro de Ovil, atualmente em situação de reserva científica.
 
-2 - Para além disso incorpora uma coleção de Fotografia que inclui as séries Arte Xávega, Brandão, Gomes, Bairro Piscatório, visita do Rei D. Manuel II para a inauguração da linha férrea do Vale do Vouga, Batalha de Flores, e a série da coleção de fotografias da casa Foto-Alegre, abrangendo várias temáticas relacionadas com a história de Espinho.
+2 - Para além disso incorpora uma coleção de Fotografia que inclui as séries Arte Xávega, Brandão, Gomes, Bairro Piscatório, visita do Rei [nome] para a inauguração da linha férrea do Vale do Vouga, Batalha de Flores, e a série da coleção de fotografias da casa Foto-Alegre, abrangendo várias temáticas relacionadas com a história de Espinho.
 
 ###### Artigo 8.º — Política de Incorporação
 
@@ -395,7 +397,7 @@ c) O catálogo em fichas informatizadas de tipo uniforme.
 
 ###### Artigo 21.º — Registo e Inventariação
 
-1 - Quando novas peças são incorporadas no acervo é-lhes atribuído um «Número de Inventário», constituído por um código composto por três letras que são as iniciais do Museu (MME), dois números (a começar no 01) que identificam a coleção a que pertence a peça e o número de lote composto por quatro dígitos (a começar no 0001) e que é atribuído sequencialmente a cada nova peça. Os números que identificam cada coleção vão a seguir enumerados: «01», Fábrica Brandão, Gomes; «02», Arte Xávega e Bairro Piscatório; «03» Artes Plásticas; «04» Património e história local.
+1 - Quando novas peças são incorporadas no acervo é-lhes atribuído um «Número de Inventário», constituído por um código composto por três letras que são as iniciais do Museu (MME), dois números (a começar no 01) que identificam a coleção a que pertence a peça e o número de lote composto por quatro dígitos (a começar no 0001) e que é atribuído sequencialmente a cada nova peça. Os números que identificam cada coleção vão a seguir enumerados: «01», [nome], Gomes; «02», Arte Xávega e Bairro Piscatório; «03» Artes Plásticas; «04» Património e história local.
 
 2 - O «Número de Inventário» é o número que identificará a peça em toda a documentação produzida, por exemplo, nas entradas de catálogo e na ficha de inventário.
 
@@ -419,7 +421,7 @@ c) O catálogo em fichas informatizadas de tipo uniforme.
 
 2 - O Museu Municipal de Espinho conta na atualidade com três exposições permanentes:
 
-a) Exposição da antiga Fábrica de Conservas Brandão Gomes & C.ª;
+a) Exposição da antiga Fábrica de [nome] & C.ª;
 
 b) Exposição da Arte Xávega;
 

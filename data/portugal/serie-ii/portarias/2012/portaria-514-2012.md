@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente da Arma de Engenharia no posto de Tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 13308705, António Pedro Amaral Campos Gil, 14,95
+Alferes aluno, [número], [nome], 14,95
 
-Alferes aluno, 15533904, André Miguel das Neves Silva, 14,22
+Alferes aluno, [número], [nome], 14,22
 
-Alferes aluno, 08560504, Válter António Martins Henriques, 13,89
+Alferes aluno, [número], [nome], 13,89
 
-Alferes aluno, 09455902, Ricardo Abreu Figueiredo, 13,79
+Alferes aluno, [número], [nome], 13,79
 
-Alferes aluno, 03885303, João Miguel Dinis Borges, 13,70
+Alferes aluno, [número], [nome], 13,70
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2010.
 

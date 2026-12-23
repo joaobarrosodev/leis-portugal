@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOCC:
 
-ASPOFG TOCC 137639 L Rogélio Manuel Nascimento Rodrigues CA
+ASPOFG TOCC [número] L [nome]
 
-ASPOFG TOCC 137640 D Joana Rita de Brito Beldade CA
+ASPOFG TOCC [número] D [nome]
 
 O primeiro militar conta a antiguidade desde 17JUL2010 e os efeitos administrativos desde 19JUL2010, o segundo conta a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-14 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+14 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204550186

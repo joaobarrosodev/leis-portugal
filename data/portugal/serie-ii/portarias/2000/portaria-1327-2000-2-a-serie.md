@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV ADCN 049877-H, Mário Rui Aguiar dos Santos, EMGFA.
+MAJ PILAV ADCN [número], [nome], EMGFA.
 
-MAJ PILAV Q 049885-J, Eurico Fernando Justino Craveiro, DINST.
+MAJ PILAV Q [número], [nome], DINST.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do TCOR PILAV 032204-A, António Afonso dos Santos Allen Revez, verificada em 19 de Junho de 2000.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do TCOR PILAV [número], [nome], verificada em 19 de Junho de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Junho de 2000.
 

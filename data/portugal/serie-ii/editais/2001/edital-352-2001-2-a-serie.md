@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,15 +174,15 @@ d) Segurança e privacidade da informação;
 
 7.1.1.1 - Bibliografia para a prova de conhecimentos específicos:
 
-Sérgio Sousa, Tecnologias de Informação: O Que São? Para Que Servem?, Lisboa, FCA - Editora de Informática, 1999;
+[nome], Tecnologias de Informação: O Que São? Para Que Servem?, Lisboa, FCA - Editora de Informática, 1999;
 
-José Luís Pereira, Tecnologia de Bases de Dados, 2.ª ed. actualizada e aumentada, Lisboa, FCA - Editora de Informática, 1998;
+[nome], Tecnologia de Bases de Dados, 2.ª ed. actualizada e aumentada, Lisboa, FCA - Editora de Informática, 1998;
 
-João Vieira, Programação Web com ASP (Active Server Pages), Lisboa, Edições Centro Atlântico, 2000;
+[nome], Programação Web com ASP (Active Server Pages), Lisboa, Edições Centro Atlântico, 2000;
 
-Sérgio Sousa, Domine a 110% o Access 97, 3.ª ed., Lisboa, FCA - Editora de Informática, cop. 1996;
+[nome], Domine a 110% o Access 97, 3.ª ed., Lisboa, FCA - Editora de Informática, cop. 1996;
 
-Nuno Nina, Visual Basic 4.0 for Windows: Curso Completo, Lisboa, FCA - Editora de Informática, 1996;
+[nome], Visual Basic 4.0 for Windows: Curso Completo, Lisboa, FCA - Editora de Informática, 1996;
 
 7.1.2 - Prova de conhecimentos gerais (de acordo com o despacho n.º 13 381/99, da DGAP, publicado no Diário da República, 2.ª série, n.º 162, de 14 de Julho de 1999):
 
@@ -256,19 +258,19 @@ f) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 11 - A constituição do júri será a seguinte:
 
-Presidente - Vice-presidente do conselho directivo, professor-adjunto Luís Filipe Pires Fernandes, da Escola Superior de Educação, do Instituto Politécnico de Bragança.
+Presidente - Vice-presidente do conselho directivo, professor-adjunto [nome], da Escola Superior de Educação, do Instituto Politécnico de Bragança.
 
 Vogais Efectivos:
 
-Mestre Carlos Manuel Mesquita Morais, professor-adjunto da Escola Superior de Educação, do Instituto Politécnico de Bragança, e responsável pelo Centro de Informática.
+Mestre [nome], professor-adjunto da Escola Superior de Educação, do Instituto Politécnico de Bragança, e responsável pelo Centro de Informática.
 
-Mestre Manuel Florindo Alves Meirinhos, professor-adjunto da Escola superior de Educação, do Instituto Politécnico de Bragança, e responsável pelo Centro de Áudio-Visuais e Multimédia.
+Mestre [nome], professor-adjunto da Escola superior de Educação, do Instituto Politécnico de Bragança, e responsável pelo Centro de Áudio-Visuais e Multimédia.
 
 Vogais suplentes:
 
-Victor Barrigão Gonçalves, assistente do 1.º triénio na área de Tecnologia Educativa da Escola Superior de Educação, do Instituto Politécnico de Bragança.
+[nome], assistente do 1.º triénio na área de Tecnologia Educativa da Escola Superior de Educação, do Instituto Politécnico de Bragança.
 
-António Cândido Alves, secretário da Escola Superior de Educação, do Instituto Politécnico de Bragança.
+[nome], secretário da Escola Superior de Educação, do Instituto Politécnico de Bragança.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

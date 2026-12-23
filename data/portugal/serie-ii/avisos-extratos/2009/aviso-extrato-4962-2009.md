@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,83 +105,83 @@ Nos termos do n.º 6 do artigo 25.º do Regulamento do curso de Habilitação pa
 
 Candidatos Excluídos:
 
-Albino dos Santos Garcia Monteiro (i)
+[nome] (i)
 
-Ana Maria Neves Moreira (h)
+[nome] (h)
 
-António de Melo Assunção (a)
+[nome] (a)
 
-António Manuel Gameiro Pires (h)
+[nome] (h)
 
-Bruno Alexandre Lopes de Sousa (i)
+[nome] (i)
 
-Carlos Alberto de Jesus Fernandes (g)
+[nome] (g)
 
-Carlos Manuel Navalho Isidro (f)
+[nome] (f)
 
-David José Saraiva de Castro Vieira (i)
+[nome] (i)
 
-Delfina de Jesus Leite Pereira (h)
+[nome] (h)
 
-Elga Pires Rodrigues (i)
+[nome] (i)
 
-Élio José da Silva Leitão (a)
+[nome] (a)
 
-Fernando Correia da Silva (i)
+[nome] (i)
 
-Helena Maria Salgueiro Pedro (h)
+[nome] (h)
 
-Henrique Manuel Subtil Castelo-Branco Crachat (i)
+[nome] (i)
 
-Joaquina Anabela Mesquita Teixeira Alves (i)
+[nome] (i)
 
-José António da Silva Soares (e)
+[nome] (e)
 
-José António Ferreira Dias (h)
+[nome] (h)
 
-Luís Henrique Leite Pinto (i)
+[nome] (i)
 
-Maria da Conceição Correia Almeida (d)
+[nome] (d)
 
-Maria de Fátima da Silveira Martins (f)
+[nome] (f)
 
-Maria Dulce Duarte dos Santos (h)
+[nome] (h)
 
-Maria Ercília Ferreira Dias Duarte (h)
+[nome] (h)
 
-Maria Guilhermina Pereira da Silva Ramos (h)
+[nome] (h)
 
-Maria Isabel de Jesus Henriques (b)
+[nome] (b)
 
-Maria Ivone Conceição Pereira Mendonça dos Santos (i)
+[nome] (i)
 
-Maria João Almeida Correia Neves (i)
+[nome] (i)
 
-Maria Júlia Ribeiro Delgado dos Santos (h)
+[nome] (h)
 
-Maria Laurinda de Ascensão Infante Moura (h)
+[nome] (h)
 
-Maria Margarida Pinheiro Ferreira (c)
+[nome] (c)
 
-Mário António Martins Melo (h)
+[nome] (h)
 
-Marta Valentina Domingues Gonçalves (i)
+[nome] (i)
 
-Nazaré das Neves da Costa Pinto (g)
+[nome] (g)
 
-Nélia da Conceição Soares Godinho Pires (i)
+[nome] (i)
 
-Norberto Fernandes (e)
+[nome] (e)
 
-Paulo Alexandre Gonçalves Tavares (i)
+[nome] (i)
 
-Raquel Abreu Gomes Pereira (i)
+[nome] (i)
 
-Ricardo Jorge Pimentel Esteves (h)
+[nome] (h)
 
-Sandra Marisa Moreira Vaz (h)
+[nome] (h)
 
-Vera Lúcia da Conceição Ferreira (h)
+[nome] (h)
 
 (a) Não reúne os requisitos previstos no artigo 31.º do EFJ, por não integrar o quadro de pessoal da DGAJ ou de uma instituição judiciária
 

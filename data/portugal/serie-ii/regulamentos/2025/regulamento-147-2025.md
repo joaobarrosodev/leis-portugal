@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1643,7 +1645,7 @@ f) Definir e coordenar a recolha de informação clara e compreensível relacion
 
 g) Implementar, gerir e desenvolver o Centro Operacional Integrado (COI), incluindo a prestação de suporte às salas de despacho da Policia Municipal, Bombeiros Sapadores e Serviço Municipal de Proteção Civil;
 
-h) Desenvolver e apoiar a implementação da estratégia municipal designada Cidade Feliz e Inteligente (Happy and Smart Cities);
+h) Desenvolver e apoiar a implementação da estratégia municipal designada Cidade [nome] (Happy and Smart Cities);
 
 i) Coordenar o desenvolvimento dos projetos de Smart Cities, promovendo a integração, analítica e partilha de dados;
 

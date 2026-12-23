@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 692/2008
 
-Por Deliberação do Conselho de Administração deste Hospital de 14 de Fevereiro de 2008, foi autorizada a licença sem vencimento por um ano, ao fisioterapeuta principal, João Paulo Tavares Pequito Valente, ao abrigo do disposto no artigo 76º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Março de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
+Por Deliberação do Conselho de Administração deste Hospital de 14 de Fevereiro de 2008, foi autorizada a licença sem vencimento por um ano, ao fisioterapeuta principal, [nome], ao abrigo do disposto no artigo 76º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Março de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
 
 26 de Fevereiro de 2008. - A Coordenadora do Serviço de Gestão de Recursos Humanos, Elisabete Mendes.

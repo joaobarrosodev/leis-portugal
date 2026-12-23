@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Sob proposta do Arquivo da Universidade, o senado da Universidade de Coimbra, at
 
 2 - A alteração dos critérios utilizados para determinação do valor das taxas e fixação dos preços de novas valências nos serviços prestados.
 
-3 - A fixação das modalidades de cedência da Sala D. João III e respectivos preços a cobrar.
+3 - A fixação das modalidades de cedência da Sala [nome] e respectivos preços a cobrar.
 
 Publica-se em anexo o documento resultante desta deliberação que substitui o anteriormente publicado como deliberação n.º 2106/2001, no Diário da República, 2.ª série, n.º 272, de 23 de Novembro de 2001.
 
@@ -206,7 +208,7 @@ Nota. - Todos os trabalhos são acrescidos de IVA à taxa legal em vigor a cada 
 
 Todos os requerentes têm de assinar um termo de responsabilidade, comprometendo-se a não usar as reproduções para fins comerciais. Ficam salvaguardadas, no entanto, as situações com legislação própria aplicável.
 
-7 - Aluguer da Sala D. João III:
+7 - Aluguer da Sala [nome]:
 
 7.1 - Preços:
 

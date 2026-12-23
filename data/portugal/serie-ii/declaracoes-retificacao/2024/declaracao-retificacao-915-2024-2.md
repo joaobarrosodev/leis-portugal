@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Declaração de Retificação n.º 915/2024/2
 
-Retifica o Despacho n.º 12166/2024, publicado no Diário da República, 2.ª série, n.º 200, de 15 de outubro de 2024, referente à trabalhadora Tânia Pinheiro Gomes Tomaz
+Retifica o Despacho n.º 12166/2024, publicado no Diário da República, 2.ª série, n.º 200, de 15 de outubro de 2024, referente à trabalhadora [nome]
 
-Por ter sido publicado com inexatidão o Despacho n.º 12166/2024, de 15 de outubro, no Diário da República, 2.ª série, n.º 200, de 15 de outubro de 2024, que notifica a trabalhadora Tânia Pinheiro Gomes Tomaz de acusação em procedimento disciplinar, procede-se à retificação nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 12166/2024, de 15 de outubro, no Diário da República, 2.ª série, n.º 200, de 15 de outubro de 2024, que notifica a trabalhadora [nome] de acusação em procedimento disciplinar, procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 
@@ -98,6 +100,6 @@ deve ler-se:
 
 2 - No referido aviso deve constar apenas a menção de que se encontra pendente contra o trabalhador procedimento disciplinar e indicar o prazo fixado para apresentar a defesa, nos termos do artigo 214.º, n.º 3, da LGTFP."
 
-15 de outubro de 2024. - A Instrutora, Paula Tavares de Moraes.
+15 de outubro de 2024. - A Instrutora, [nome].
 
 318275183

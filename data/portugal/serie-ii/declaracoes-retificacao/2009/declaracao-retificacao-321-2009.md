@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexactidão na deliberação n.º 3318/2008, publica
 
 Onde se lê:
 
-«Por deliberação de 25 de Novembro de 2008, ... João José Mustra Ramos, para o Centro de Saúde de Fronteira, com efeitos reportados a 10 de Abril de 2006.»
+«Por deliberação de 25 de Novembro de 2008, ... [nome], para o Centro de Saúde de Fronteira, com efeitos reportados a 10 de Abril de 2006.»
 
 deve ler-se:
 
-«Por deliberação de 25 de Novembro de 2008, ... João José Mustra Ramos, para o Centro de Saúde de Fronteira, com efeitos reportados a 10 de Abril de 2007.»
+«Por deliberação de 25 de Novembro de 2008, ... [nome], para o Centro de Saúde de Fronteira, com efeitos reportados a 10 de Abril de 2007.»
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

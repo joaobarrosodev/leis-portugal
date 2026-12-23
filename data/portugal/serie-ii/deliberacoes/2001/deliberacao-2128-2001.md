@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 2128/2001
 
-Deliberação n.º 2128/2001. - Nos termos do disposto no artigo 15.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo Ministro da Saúde no despacho n.º 20 711/2001, de 11 de Setembro, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração deliberou, em 6 de Novembro de 2001, delegar na administradora-delegada, Dr.ª Maria Paula Apolinário Ferreira de Sousa, as seguintes delegações e subdelegações:
+Deliberação n.º 2128/2001. - Nos termos do disposto no artigo 15.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo Ministro da Saúde no despacho n.º 20 711/2001, de 11 de Setembro, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração deliberou, em 6 de Novembro de 2001, delegar na administradora-delegada, Dr.ª [nome], as seguintes delegações e subdelegações:
 
 1 - Delegações:
 

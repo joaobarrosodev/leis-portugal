@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1282391:por
 title: Deliberação n.º 2330/2007
 short_title: null
-summary: Regresso ao serviço após licença sem vencimento de longa duração de Maria José Capelão Rodrigues Oliveira
+summary: Regresso ao serviço após licença sem vencimento de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2330/2007
 
-Por deliberação do conselho de administração de 17 de Outubro de 2007, foi autorizado o regresso ao serviço após licença sem vencimento de longa duração de Maria José Capelão Rodrigues Oliveira, chefe de serviços gerais. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 17 de Outubro de 2007, foi autorizado o regresso ao serviço após licença sem vencimento de longa duração de [nome], chefe de serviços gerais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Outubro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

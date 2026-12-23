@@ -32,7 +32,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:873755616:por'
     detail: Revogado pelo Acordo Colectivo de Trabalho n.º 64/2024
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,25 +141,25 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Eduardo da Rocha Ferreira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba o SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos e o STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte):
 
-Fernando Gonçalves Fraga, na qualidade de Secretário Nacional, nos termos da Credencial de 25 de fevereiro de 2014.
+[nome], na qualidade de Secretário Nacional, nos termos da Credencial de 25 de fevereiro de 2014.
 
 Pelo SNPM - Sindicato Nacional das Polícias Municipais:
 
-Pedro Rogério Rodrigues Maldonado, na qualidade de Tesoureiro da Direção.
+[nome], na qualidade de Tesoureiro da Direção.
 
-Paulino José Teixeira de Freitas, na qualidade de Secretário da Direção.
+[nome], na qualidade de Secretário da Direção.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de Coordenado.r
+[nome], na qualidade de Coordenado.r
 
-Maria de Lurdes Monteiro Ribeiro, na qualidade de Subcoordenadora.
+[nome], na qualidade de Subcoordenadora.
 
 Todos mandatários nos termos dos respetivos Estatutos.
 
@@ -635,25 +637,25 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Eduardo da Rocha Ferreira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (engloba o SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos e o STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte):
 
-Fernando Gonçalves Fraga, na qualidade de Secretário Nacional, nos termos da Credencial de 25 de fevereiro de 2014.
+[nome], na qualidade de Secretário Nacional, nos termos da Credencial de 25 de fevereiro de 2014.
 
 Pelo SNPM - Sindicato Nacional das Polícias Municipais:
 
-Pedro Rogério Maldonado, na qualidade de Tesoureiro da Direção.
+[nome], na qualidade de Tesoureiro da Direção.
 
-Paulino José Teixeira de Freitas, na qualidade de Secretário da Direção.
+[nome], na qualidade de Secretário da Direção.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de Coordenador.
+[nome], na qualidade de Coordenador.
 
-Maria de Lurdes Monteiro Ribeiro, na qualidade de Subcoordenadora.
+[nome], na qualidade de Subcoordenadora.
 
 Depositado em 12 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 248/2015, a fls. 67 do Livro n.º 1.
 

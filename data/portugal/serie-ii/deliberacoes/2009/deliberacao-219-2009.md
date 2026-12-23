@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1400964:por
 title: Deliberação n.º 219/2009
 short_title: null
-summary: Equiparação a bolseiro da enfermeira Sónia Camilo e Tânia Boteta
+summary: Equiparação a bolseiro da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 07.01.2009:
 
-Sónia Isabel Duarte Santos Camilo, Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial de 30 horas semanais para o período de 02.03.2009 por um período de 15 meses, no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Infantil e Pediátrica.
+[nome], Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial de 30 horas semanais para o período de 02.03.2009 por um período de 15 meses, no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Infantil e Pediátrica.
 
-Tânia Isabel Mil Homens Boteta, Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial de 30 horas semanais para o período de 02.03.2009 por um período de 15 meses , no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Infantil e Pediátrica.
+[nome], Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial de 30 horas semanais para o período de 02.03.2009 por um período de 15 meses , no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Infantil e Pediátrica.
 
 8 de Janeiro de 2009. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

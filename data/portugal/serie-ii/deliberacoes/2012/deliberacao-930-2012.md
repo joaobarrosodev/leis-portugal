@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 
 
 - Presidente - Carlos de Jesus Dias Alves
 
-- Vogal - Isabel Maria Lemos Lourenço
+- Vogal - [nome]
 
 Elementos curriculares:
 
-- Carlos de Jesus Dias Alves
+- [nome]
 
 Licenciado em Engenharia Mecânica pelo Instituto Superior Técnico, tem uma ligação aos Correios e ao negócio Postal desde 1972.
 
 Foi Administrador Delegado Mailtec e Presidente Campos Envelopagem de 2005 a 2007, Vogal do Conselho de Administração dos CTT de 1995 a 2002, Presidente do Conselho de Gerência do Post-Expresso, Correio de Cidade, Lda. em 1996, Presidente da Comissão Organizadora da Exposição Filatélica Internacional Portugal 98, Vogal do Conselho de Administração das empresas do Grupo BPI: Douro, SGPS, Douro Fundiários, SA e Sucessa, SA., Vogal do Conselho de Administração da INIX, Desenvolvimento e Comercialização de Tecnologias de Informação SA e Presidente do Conselho de Administração da REGISTRADE, Informação, Comunicação e Serviços, SA.
 
-- Isabel Maria Lemos Lourenço
+- [nome]
 
 Licenciatura em Economia - Instituto Superior de Economia - Curso 1979/80
 
@@ -114,9 +116,9 @@ Frequência de variados Cursos de Formação ao nível da Gestão. Destaque para
 
 Cargos ocupados noutras empresas:
 
-Carlos de Jesus Dias Alves - Vogal do Conselho de Administração dos CTT - Correios de Portugal, S. A.; Presidente do Conselho Administração da CTT - Expresso - Serviços Postais e Logística, S. A.; Vogal do Conselho de Administração da CTT GEST - Gestão de Serviços e Equipamentos Postais, S. A., e Presidente do Conselho de Administração da Tourline Express Mensajeria, S.L.U.
+Carlos de Jesus Dias Alves - Vogal do Conselho de Administração dos CTT - Correios de Portugal, S. A.; Presidente do Conselho Administração da CTT - Expresso - Serviços Postais e Logística, S. A.; Vogal do Conselho de Administração da CTT GEST - Gestão de Serviços e Equipamentos Postais, S. A., e Presidente do Conselho de Administração da [nome], S.L.U.
 
-Isabel Maria Lemos Lourenço - Não ocupa cargos em outras empresas.
+[nome] - Não ocupa cargos em outras empresas.
 
 Remunerações totais, fixas e variáveis, auferidas pelos membros do Conselho de Gerência, de 01 de janeiro de 2011 até 31 de dezembro de 2011:
 
@@ -124,7 +126,7 @@ Conselho de Gerência
 
 Carlos de Jesus Dias Alves - Exerce o cargo por inerência.
 
-Isabel Maria Lemos Lourenço - (euro) 85 585,20.
+[nome] - (euro) 85 585,20.
 
 20 de junho de 2012. - O Presidente do Conselho de Gerência, Carlos de Jesus Dias Alves.
 

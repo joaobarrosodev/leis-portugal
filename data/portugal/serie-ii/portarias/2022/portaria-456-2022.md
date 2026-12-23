@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033244:por
 title: Portaria n.º 456/2022
 short_title: null
-summary: Concessão da Medalha de Serviços Distintos, grau prata, ao Capitão-de-Mar-e-Guerra José Carlos Jesus Dinis
+summary: Concessão da Medalha de Serviços Distintos, grau prata, ao Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 456/2022
 
-Louvo, por proposta do secretário-geral do Ministério da Defesa Nacional, o 74984 Capitão-de-Mar-e-Guerra SEP José Carlos Jesus Dinis, pela forma extraordinariamente dedicada, eficaz e competente como desempenhou, durante 15 anos, funções nas Direções de Serviços de Sistemas de Informação (DSSI) e do Centro de Dados da Defesa (DSCDD) da Secretaria-Geral do MDN (SGMDN), tendo exercido, nos últimos 2 anos, o cargo de diretor interino do Centro de Dados da Defesa.
+Louvo, por proposta do secretário-geral do Ministério da Defesa Nacional, o [número] Capitão-de-Mar-e-Guerra SEP [nome], pela forma extraordinariamente dedicada, eficaz e competente como desempenhou, durante 15 anos, funções nas Direções de Serviços de Sistemas de Informação (DSSI) e do Centro de Dados da Defesa (DSCDD) da Secretaria-Geral do MDN (SGMDN), tendo exercido, nos últimos 2 anos, o cargo de diretor interino do Centro de Dados da Defesa.
 
 Oficial superior que revelou um extraordinário espírito de missão, de cooperação e de bem-servir, apresentou sempre, nas várias funções que desempenhou, uma atitude positiva e do lado da solução.
 
@@ -96,9 +98,9 @@ Nestes últimos 2 anos em que exerce as exigentes e desafiantes funções de dir
 
 Oficial superior leal, disciplinado e disciplinador, analítico, sóbrio, resiliente e ponderado, revela uma permanente disponibilidade, forte determinação e um elevado sentido do dever. Apresenta uma atitude pessoal a todos os títulos louvável e um espírito de cooperação inexcedível. Realçam-se, igualmente, as suas reconhecidas virtudes militares e espírito de camaradagem, bem como a sua capacidade de julgamento e de criação de sãos e bons ambientes de trabalho e de convivialidade.
 
-Assim, pela extraordinária dedicação ao serviço, espírito de cooperação, elevadas qualidades profissionais, militares, de direção e chefia, sociais e pessoais, e pelo férreo espírito de missão e de bem-servir com que exerceu durante 15 anos funções na Secretaria-Geral do MDN, dos quais os últimos 2 anos como diretor interino do Centro de Dados da Defesa, considero que o Capitão-de-Mar-e-Guerra SEP José Carlos Jesus Dinis é merecedor do reconhecimento público, e os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a Defesa Nacional.
+Assim, pela extraordinária dedicação ao serviço, espírito de cooperação, elevadas qualidades profissionais, militares, de direção e chefia, sociais e pessoais, e pelo férreo espírito de missão e de bem-servir com que exerceu durante 15 anos funções na Secretaria-Geral do MDN, dos quais os últimos 2 anos como diretor interino do Centro de Dados da Defesa, considero que o Capitão-de-Mar-e-Guerra SEP [nome] é merecedor do reconhecimento público, e os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao 74984 Capitão-de-Mar-e-Guerra SEP José Carlos Jesus Dinis.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao [número] Capitão-de-Mar-e-Guerra SEP [nome].
 
 30 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

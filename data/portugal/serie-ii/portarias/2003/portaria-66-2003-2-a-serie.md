@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 66/2003 (2.ª série)
 
-Portaria n.º 66/2003 (2.ª série). - Considerando que, em 31 de Março de 2002, o engenheiro José Eduardo Guedes Gomes Saavedra cessou funções dirigentes como chefe de divisão da Delegação Regional do Norte, do Instituto Geográfico Português;
+Portaria n.º 66/2003 (2.ª série). - Considerando que, em 31 de Março de 2002, o engenheiro [nome] cessou funções dirigentes como chefe de divisão da Delegação Regional do Norte, do Instituto Geográfico Português;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
@@ -112,9 +114,9 @@ Manda o Governo, pelos Ministros das Cidades, Ordenamento do Território e Ambie
 
 Nota biográfica
 
-Nome - José Eduardo Guedes Gomes Saavedra.
+Nome - [nome].
 
-Bilhete de identidade - 3453269, passado pelo arquivo de Aveiro, válido até 11 de Dezembro de 2010.
+Bilhete de identidade - [número], passado pelo arquivo de Aveiro, válido até 11 de Dezembro de 2010.
 
 Contribuinte n.º [número].
 

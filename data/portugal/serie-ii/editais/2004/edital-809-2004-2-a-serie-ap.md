@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1858,7 +1860,7 @@ a) Grupos de professores e alunos, de qualquer grau de ensino, em visitas de est
 
 b) Aos funcionários da Câmara Municipal de Lagos, quando devidamente identificados;
 
-c) Residentes em Lagos, devidamente comprovado.
+c) Residentes em [morada], devidamente comprovado.
 
 2 - Os jovens até aos 18 anos, bem como os portadores do cartão jovem, pagarão metade das taxas referidas no artigo 118.º
 

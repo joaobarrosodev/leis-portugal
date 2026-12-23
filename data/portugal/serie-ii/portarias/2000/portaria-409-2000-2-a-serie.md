@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,27 +102,27 @@ Quadro de oficiais ADMAER:
 
 Tenente:
 
-ALF ADMAER Q 111675 E, Pedro José Rocha Alambre Amado Bento - BA4.
+ALF ADMAER Q [número] E, [nome] - BA4.
 
-ALF ADMAER Q 111492 B, Eunice Maria Matos Marques - BA5.
+ALF ADMAER Q [número] B, [nome] - BA5.
 
-ALF ADMAER Q 111509 L, Susana Isabel Gregório Santos - COFA.
+ALF ADMAER Q [número] L, [nome] - COFA.
 
-ALF ADMAER Q 111672 L, Carlos Miguel de Amorim Inácio - DF.
+ALF ADMAER Q [número] L, [nome] - DF.
 
-ALF ADMAER Q 111444 B, Paulo Jorge Ferreira Moutinho - BA6.
+ALF ADMAER Q [número] B, [nome] - BA6.
 
-ALF ADMAER Q 111691 G, Jorge Manuel Ferreira Nunes - ISFA.
+ALF ADMAER Q [número] G, [nome] - ISFA.
 
-ALF ADMAER Q 111646 A, José de Jesus Gomes Augusto - SA-CLAFA.
+ALF ADMAER Q [número] A, [nome] - SA-CLAFA.
 
-ALF ADMAER Q 111588 L, Rui Miguel Alves Mateus Machadinho - BA11.
+ALF ADMAER Q [número] L, [nome] - BA11.
 
-ALF ADMAER Q 100913 D, Luís Orlando da Silva Reis - DA.
+ALF ADMAER Q [número] D, [nome] - DA.
 
-ALF ADMAER Q 106803 C, Filipe Miguel Ferreira Rodrigues - SA-CLAFA.
+ALF ADMAER Q [número] C, [nome] - SA-CLAFA.
 
-TENG ADMAER Q 092704 L, Vasco Jorge Alves Henrique - CFMTFA.
+TENG ADMAER Q [número] L, [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

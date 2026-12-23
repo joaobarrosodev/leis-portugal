@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,23 +145,23 @@ Pelas Associações Sindicais:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, Vice-Secretário-Geral, na qualidade de Mandatário da FESAP
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário da FESAP
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de Mandatário do SINTAP
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário do SINTAP
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, na qualidade de Presidente e Fernando Gabriel Dias Curto, na qualidade de Vice-Presidente e mandatário do SNBP
+[nome], na qualidade de Presidente e [nome], na qualidade de Vice-Presidente e mandatário do SNBP
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de mandatário
+[nome], na qualidade de mandatário
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente, e Maria Manuela Brito da Cruz e Silva, na qualidade mandatária do STE
+[nome], na qualidade de Presidente, e [nome], na qualidade mandatária do STE
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -609,27 +611,27 @@ Pelas Associações Sindicais:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos
 
-José Joaquim Abraão, Vice-Secretário-Geral, na qualidade de Mandatário da FESAP
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário da FESAP
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de Mandatário do SINTAP
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário do SINTAP
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais
 
-Sérgio Rui Martins Carvalho, na qualidade de Presidente do SNBP
+[nome], na qualidade de Presidente do SNBP
 
-Fernando Gabriel Dias Curto, Vice-Presidente, na qualidade de mandatário do SNBP
+[nome], Vice-Presidente, na qualidade de mandatário do SNBP
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte
 
-Orlando Sérgio Machado Gonçalves, na qualidade de Mandatário do STFPSN
+[nome], na qualidade de Mandatário do STFPSN
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Maria Helena Rodrigues, na qualidade de Presidente do STE
+[nome], na qualidade de Presidente do STE
 
-Maria Manuela Brito da Cruz e Silva, na qualidade de Mandatária do STE
+[nome], na qualidade de Mandatária do STE
 
 Depositado em 22 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 101/2015, a fls. 48 do Livro n.º 1.
 

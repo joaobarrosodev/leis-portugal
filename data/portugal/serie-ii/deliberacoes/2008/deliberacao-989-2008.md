@@ -4,7 +4,7 @@ id: pt:dre:956796:por
 title: Deliberação n.º 989/2008
 short_title: null
 summary: Autorizado o reingresso ao Centro Hospitalar do Porto, E. P. E., Unidade Hospital de Santo António em 6 de Março
-  de 2008 do Dr. Carlos Manuel Tavares Peixoto da Silva
+  de 2008 do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 989/2008
 
-Por deliberação do Conselho de Administração de 14 de Março de 2008, foi revogado o despacho de 13 de Julho de 2007, face ao determinado pela ACSS, que colocava o Dr. Carlos Manuel Tavares Peixoto da Silva, Assistente Graduado de Anatomia Patológica, na situação de mobilidade especial de acordo com o estipulado no nº. 1 do artigo 19º da lei nº. 53/2006, na situação de Licença Sem Vencimento de Longa Duração desde 1 de Dezembro de 1998, tendo sido autorizado o seu reingresso ao Centro Hospitalar do Porto, e.p.e. Unidade Hospital de Santo António em 6 de Março de 2008.
+Por deliberação do Conselho de Administração de 14 de Março de 2008, foi revogado o despacho de 13 de Julho de 2007, face ao determinado pela ACSS, que colocava o Dr. [nome], Assistente Graduado de Anatomia Patológica, na situação de mobilidade especial de acordo com o estipulado no nº. 1 do artigo 19º da lei nº. 53/2006, na situação de Licença Sem Vencimento de Longa Duração desde 1 de Dezembro de 1998, tendo sido autorizado o seu reingresso ao Centro Hospitalar do Porto, e.p.e. Unidade Hospital de Santo António em 6 de Março de 2008.
 
 27 de Março de 2008. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.

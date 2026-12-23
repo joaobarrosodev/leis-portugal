@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ c) Grupo C: [...]
 
 a) [...]
 
-4 - Nos dias 25, 26 e 31 de dezembro e 1 de janeiro; no sábado, domingo e segunda-feira de Carnaval; no sábado e domingo de Páscoa, no Dia do Corpo de Deus e no dia 31 de outubro (Dia das Bruxas), os estabelecimentos do Grupo B poderão estar abertos até às 6 horas do dia seguinte, desde que tenha sido emitida Licença de Ruído para o efeito;
+4 - Nos dias 25, 26 e 31 de dezembro e 1 de janeiro; no sábado, domingo e segunda-feira de Carnaval; no sábado e domingo de Páscoa, no Dia do Corpo [nome] e no dia 31 de outubro (Dia das Bruxas), os estabelecimentos do Grupo B poderão estar abertos até às 6 horas do dia seguinte, desde que tenha sido emitida Licença de Ruído para o efeito;
 
 5 (anterior n.º 4) - Durante o período em que é aplicado o horário de encerramento até às 6 horas aos estabelecimentos identificados no n.º 4 do artigo 6.º deste Regulamento, estes apenas poderão abrir a partir das 12 horas.
 

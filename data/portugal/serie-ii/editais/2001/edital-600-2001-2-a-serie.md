@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Jorge Augusto Pinto da Silva Mota, professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
-Doutor José Jacinto Branco Vasconcelos Raposo, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Pedro Augusto Cordeiro Sarmento, professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Gustavo Manuel Vaz da Silva Pires, professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor José Henrique Fuentes Gomes Pereira, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Sidónio Olivério da Costa Serpa, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Francisco José Bessone Ferreira Alves, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Jorge Pinheiro Colaço, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Vítor Mil-Homens Ferreira Santos, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor César José Duarte Peixoto, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

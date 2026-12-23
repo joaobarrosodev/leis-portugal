@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -459,7 +461,7 @@ O apoio previsto no artigo anterior, para a modalidade de futebol, será sob a f
 
 a) Uma verba a deliberar pontualmente pela câmara municipal, em função das suas disponibilidades orçamentais, por cada escalão de formação e por cada atleta de formação inscrito;
 
-b) Uma verba a deliberar pontualmente pela câmara municipal, em função das suas disponibilidades orçamentais, por cada atleta sénior residente no Pico há mais de 5 anos, até ao máximo de 18 atletas;
+b) Uma verba a deliberar pontualmente pela câmara municipal, em função das suas disponibilidades orçamentais, por cada atleta sénior residente no [morada] há mais de 5 anos, até ao máximo de 18 atletas;
 
 c) Uma verba a deliberar pontualmente pela câmara municipal, em função das suas disponibilidades orçamentais, por cada equipa sénior a participar nas competições organizadas pela Associação de Futebol da Horta; e
 

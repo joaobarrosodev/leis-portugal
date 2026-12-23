@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -576,19 +578,19 @@ b) Por um, dois ou três, conforme tenha sido reservado, respectivamente, um lug
 
 3 - Pela utilização dos imóveis municipais ou sob gestão municipal referidos nos números anteriores são devidos os valores previstos na regra geral consagrada no artigo 55.º da tabela de taxas anexa, ressalvando-se as excepções estabelecidas para os espaços identificados nos artigos 56.º e seguintes da citada tabela.
 
-### CAPÍTULO XV — Normas especiais de ingresso no Museu da Pólvora Negra
+### CAPÍTULO XV — Normas especiais de ingresso no Museu da [nome]
 
 ###### Artigo 51.º — Isenções e reduções
 
-1 - Para efeitos de aplicação do regime gratuito de entrada no Museu da Pólvora Negra, determina-se que as pessoas infra descriminadas poderão beneficiar do regime, mediante a apresentação de documento comprovativo da sua qualidade de:
+1 - Para efeitos de aplicação do regime gratuito de entrada no Museu da [nome], determina-se que as pessoas infra descriminadas poderão beneficiar do regime, mediante a apresentação de documento comprovativo da sua qualidade de:
 
 a) Menores de 16 anos;
 
 b) Membros da APOM (Associação Portuguesa de Museologia), ICOM (International Council of Museums), APAI (Associação Portuguesa de Arqueologia Industrial), MINOM (Movimento para a Nova Museologia) e ICOMOS (International Council of Monuments and Sites);
 
-c) Professores e alunos de qualquer grau de ensino, desde que integrados em visitas de estudo programadas previamente com o Museu da Pólvora Negra;
+c) Professores e alunos de qualquer grau de ensino, desde que integrados em visitas de estudo programadas previamente com o Museu da [nome];
 
-d) Utentes de instituições particulares de solidariedade social, desde que integrados em visitas programadas previamente com o Museu da Pólvora Negra;
+d) Utentes de instituições particulares de solidariedade social, desde que integrados em visitas programadas previamente com o Museu da [nome];
 
 e) Funcionários da Câmara Municipal de Oeiras e das juntas de freguesia do concelho;
 
@@ -598,13 +600,13 @@ g) Jornalistas e profissionais de turismo no desempenho das suas funções;
 
 h) Participantes em visitas ou actividades organizadas pela Câmara Municipal de Oeiras.
 
-2 - Na mesma medida, são definidos os seguintes períodos, nos quais os visitantes gozam de gratuitidade no ingresso de entrada no Museu da Pólvora Negra:
+2 - Na mesma medida, são definidos os seguintes períodos, nos quais os visitantes gozam de gratuitidade no ingresso de entrada no Museu da [nome]:
 
 a) Domingos e feriados;
 
 b) Dia Internacional dos Museus (18 de Maio);
 
-c) Aniversário do Museu da Pólvora Negra (17 de Junho);
+c) Aniversário do Museu da [nome] (17 de Junho);
 
 d) Dia de Santa Bárbara (4 de Dezembro);
 

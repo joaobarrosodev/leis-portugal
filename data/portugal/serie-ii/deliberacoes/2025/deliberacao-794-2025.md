@@ -4,7 +4,7 @@ id: pt:dre:922400163:por
 title: Deliberação n.º 794/2025
 short_title: null
 summary: Delegação da competência fixada na alínea l) do n.º 1 do artigo 55.º e pelo n.º 4 do artigo 92.º do Estatuto da Ordem
-  dos Advogados nos vogais do Conselho Regional de Coimbra, Dr. Pedro Alves Loureiro, Dr.ª Marta Ávila e Dr. Miguel Garrido.
+  dos Advogados nos vogais do Conselho Regional de Coimbra, Dr. [nome], Dr.ª [nome]. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 794/2025
 
-Ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e do n.º 3 artigo 55.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, deliberou a Senhora Presidente do Conselho Regional, Dra. Teresa Letras, delegar, com efeitos imediatos, nos Vogais do Conselho Regional de Coimbra, Senhores Dr. Pedro Alves Loureiro, Dra. Marta Ávila e Dr. Miguel Garrido as competências que lhe são conferidas pela alínea l) do n.º 1, do artigo 55.º e pelo n.º 4 do artigo 92.º, ambos do EOA, conjugados com o Regulamento de Dispensa de Segredo Profissional ([Regulamento n.º 94/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/94-2006-1200275) da Ordem dos Advogados, de 12 de junho), para a coadjuvarem na decisão sobre os pedidos de dispensa de sigilo profissional.
+Ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e do n.º 3 artigo 55.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, deliberou a Senhora Presidente do Conselho Regional, Dra. Teresa Letras, delegar, com efeitos imediatos, nos Vogais do Conselho Regional de Coimbra, Senhores Dr. [nome], Dra. [nome]. [nome] as competências que lhe são conferidas pela alínea l) do n.º 1, do artigo 55.º e pelo n.º 4 do artigo 92.º, ambos do EOA, conjugados com o Regulamento de Dispensa de Segredo Profissional ([Regulamento n.º 94/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/94-2006-1200275) da Ordem dos Advogados, de 12 de junho), para a coadjuvarem na decisão sobre os pedidos de dispensa de sigilo profissional.
 
 Ficam ratificados os atos que, no âmbito das competências ora delegadas, tenham sido praticados desde 22 de maio de 2025.
 

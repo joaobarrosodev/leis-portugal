@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ As Medalhas de Mérito destinam-se a agraciar pessoas singulares ou colectivas, 
 
 ###### Artigo 11.º — Chave de Honra da Cidade
 
-1 - A Chave de Honra da Cidade é constituída por liga metálica dourada, com 13 centímetros de comprimento, numa alusão ao século da conquista de Faro, por D. Afonso III, aos mouros, gravada com o brasão da cidade, e os dizeres «Chave de Honra da Cidade de Faro», devendo ainda ser numerada, no reverso, de um em diante.
+1 - A Chave de Honra da Cidade é constituída por liga metálica dourada, com 13 centímetros de comprimento, numa alusão ao século da conquista de Faro, por [nome], aos mouros, gravada com o brasão da cidade, e os dizeres «Chave de Honra da Cidade de Faro», devendo ainda ser numerada, no reverso, de um em diante.
 
 2 - A Chave de Honra da Cidade deve ser apresentada em estojo de cor azul, de abertura ao alto, tendo, na tampa, o brasão da cidade.
 

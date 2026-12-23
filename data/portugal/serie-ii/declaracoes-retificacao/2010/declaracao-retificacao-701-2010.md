@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2010, o despacho (extracto) n.º 947/2010, rectifica-se, para os devidos efeitos, que:
 
-Onde se lê «Por despacho reitoral de 14 de Dezembro de 2009, foi à Doutora Sónia Isabel Fernandes Borges Pena Seixas, professora auxiliar com contrato de trabalho por tempo indeterminado em período experimental, a exercer funções nesta Universidade, mantido o contrato na mesma categoria por tempo indeterminado, com efeitos a partir de 08 de Março de 2010.» deve ler-se «Por despacho reitoral de 14 de Dezembro de 2009, foi a Doutora Sónia Isabel Fernandes Borges Pena Seixas, professora auxiliar de nomeação provisória, a exercer funções nesta Universidade, nomeada definitivamente na mesma categoria, com efeitos a partir de 8 de Março de 2010.».
+Onde se lê «Por despacho reitoral de 14 de Dezembro de 2009, foi à Doutora [nome], professora auxiliar com contrato de trabalho por tempo indeterminado em período experimental, a exercer funções nesta Universidade, mantido o contrato na mesma categoria por tempo indeterminado, com efeitos a partir de 08 de Março de 2010.» deve ler-se «Por despacho reitoral de 14 de Dezembro de 2009, foi a Doutora [nome], professora auxiliar de nomeação provisória, a exercer funções nesta Universidade, nomeada definitivamente na mesma categoria, com efeitos a partir de 8 de Março de 2010.».
 
 Onde se lê «Relatório a que se refere o artigo 25.º, n.º 1, alínea a) do Estatuto da Carreira Docente Universitária publicado em anexo à Lei n.º 205/2009, de 31 de Agosto:» deve ler-se «Relatório a que se refere o artigo 25.º, n.º 2, do Estatuto da Carreira Docente Universitária publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Abril:».
 
-Onde se lê «descrita no relatório apresentado pela Doutora Sónia Isabel Fernandes Borges Pena Seixas, Professora Auxiliar da Universidade Aberta na modalidade de contrato por temo indeterminado em período experimental,» deve ler-se «descrita no relatório apresentado pela Doutora Sónia Isabel Fernandes Borges Pena Seixas, professora auxiliar da Universidade Aberta,».
+Onde se lê «descrita no relatório apresentado pela Doutora [nome], Professora Auxiliar da Universidade Aberta na modalidade de contrato por temo indeterminado em período experimental,» deve ler-se «descrita no relatório apresentado pela Doutora [nome], professora auxiliar da Universidade Aberta,».
 
-Onde se lê «os professores catedráticos, associados e auxiliares com contrato por tempo indeterminado pertencentes ao conselho científico na reunião de 25 de Novembro do corrente ano deliberaram, por unanimidade, a favor da contratação da Doutora Sónia Isabel Fernandes Borges Pena Seixas por tempo indeterminado, dando por findo o período experimental de cinco anos.» deve ler-se «os professores catedráticos, associados e auxiliares com nomeação definitiva pertencentes ao conselho científico da Universidade Aberta, na reunião de 25 de Novembro passado, deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora Sónia Isabel Fernandes Borges Pena Seixas.».
+Onde se lê «os professores catedráticos, associados e auxiliares com contrato por tempo indeterminado pertencentes ao conselho científico na reunião de 25 de Novembro do corrente ano deliberaram, por unanimidade, a favor da contratação da Doutora [nome] por tempo indeterminado, dando por findo o período experimental de cinco anos.» deve ler-se «os professores catedráticos, associados e auxiliares com nomeação definitiva pertencentes ao conselho científico da Universidade Aberta, na reunião de 25 de Novembro passado, deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora [nome].».
 
 30 de Março de 2010. - A Administradora, Maria Helena Freixinho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 387/2004 (2.ª série) - AP. - José Adriano Gago Vitorino, presidente da Câmara Municipal de Faro:
 
-Torna público que em sessão extraordinária de 19 de Fevereiro de 2004, deliberou a Assembleia Municipal de Faro declarar de interesse público municipal a cedência, ao Sporting Clube Farense, de parte do prédio propriedade da Câmara situado na Horta das Figuras, Panasqueira, freguesia de São Pedro, concelho de Faro, inscrito na matriz predial urbana sob o artigo n.º 9408 e descrito na conservatória do registo predial sob o n.º 2931/901203 - São Pedro, para nele serem implantados equipamentos e um posto de abastecimento de combustível; bem como desafectar o referido prédio do domínio público municipal, afectando-o ao domínio privado da Câmara fundamentado no interesse público municipal, nos termos do disposto na alínea b) do n.º 4 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
+Torna público que em sessão extraordinária de 19 de Fevereiro de 2004, deliberou a Assembleia Municipal de Faro declarar de interesse público municipal a cedência, ao Sporting Clube Farense, de parte do prédio propriedade da Câmara situado na [nome], Panasqueira, freguesia de São Pedro, concelho de Faro, inscrito na matriz predial urbana sob o artigo n.º [número] e descrito na conservatória do registo predial sob o n.º [número] - São Pedro, para nele serem implantados equipamentos e um posto de abastecimento de combustível; bem como desafectar o referido prédio do domínio público municipal, afectando-o ao domínio privado da Câmara fundamentado no interesse público municipal, nos termos do disposto na alínea b) do n.º 4 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
 
 A Câmara Municipal tomou conhecimento desta deliberação em reunião ordinária pública de 2 de Março de 2004.
 

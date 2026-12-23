@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1635/2001
 
-Deliberação n.º 1635/2001. - A firma Laboratórios Vitória, S. A., é titular da autorização de introdução no mercado (AIM), do medicamento Drenoxol, xarope 6 mg/ml, concedida em 20 de Outubro de 1982, consubstanciada na autorização com o registo n.º 8549311.
+Deliberação n.º 1635/2001. - A firma [nome], S. A., é titular da autorização de introdução no mercado (AIM), do medicamento Drenoxol, xarope 6 mg/ml, concedida em 20 de Outubro de 1982, consubstanciada na autorização com o registo n.º 8549311.
 
 A titular da AIM vem declarar que, em sede de validação da base de dados de medicamentos do INFARMED, deixou de ter interesse no medicamento Drenoxol, xarope 6 mg/ml, na apresentação frasco de 200 ml.
 
-Assim, face ao declarado pela firma Laboratórios Vitória, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Drenoxol, xarope 6 mg/ml consubstanciada no registo n.º 8549311, e anular o respectivo registo no INFARMED.
+Assim, face ao declarado pela firma [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Drenoxol, xarope 6 mg/ml consubstanciada no registo n.º 8549311, e anular o respectivo registo no INFARMED.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

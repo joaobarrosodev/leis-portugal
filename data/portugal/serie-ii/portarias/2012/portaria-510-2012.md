@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,17 +99,17 @@ validation:
 
 Manda o general chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente do Serviço de Administração Militar no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante aluno 06258106 Vasco Lobato de Faria Rijo 14,32
+Aspirante aluno [número] [nome] 14,32
 
-Aspirante aluno 15301109 Jorge Nuno Pessoa Silva 14,01
+Aspirante aluno [número] [nome] 14,01
 
-Aspirante aluno 15983204 Diana Paula Martins Gonçalves 13,91
+Aspirante aluno [número] [nome] 13,91
 
-Aspirante aluno 00250104 Vânia Sofia Silva Santos 13,44
+Aspirante aluno [número] [nome] 13,44
 
-Aspirante aluno 04029106 Nuno Alexandre Simão da Costa 13,09
+Aspirante aluno [número] [nome] 13,09
 
-Aspirante aluno 08979604 Rui Alexandre Cerqueira Carneiro 12,93
+Aspirante aluno [número] [nome] 12,93
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2012, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

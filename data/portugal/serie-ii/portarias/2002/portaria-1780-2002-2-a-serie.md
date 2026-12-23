@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,27 +114,27 @@ Quadro de oficiais PILAV:
 
 Tenente:
 
-ALF PILAV Q (112058-B) Pedro Miguel Costa Alves de Pinho - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (112060-D) Bruno Manuel Lopes da Silva Ribeiro - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (112059-L) Nuno André Barros Monteiro da Silva - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (125374-D) Fernando José Correia Lopes - BA 1.
+ALF PILAV Q ([número]) [nome] - BA 1.
 
-ALF PILAV Q (112063-J) António João Alves de Campos - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (111403-E) Pedro Miguel Oliveira da Silva - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (125392-B) João Frederico da Silva Dias Alves - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (112070-A) Mário Pedro Gonçalves Marcão - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
-ALF PILAV Q (112076-L) Marco Paulo Martinho Carvalho - BA 1.
+ALF PILAV Q ([número]) [nome] - BA 1.
 
-ALF PILAV Q (111499-K) Rui Pedro Rodrigues Santana - BA 1.
+ALF PILAV Q ([número]) [nome] - BA 1.
 
-ALF PILAV Q (125334-E) Nuno António Xavier Teixeira - BA 11.
+ALF PILAV Q ([número]) [nome] - BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

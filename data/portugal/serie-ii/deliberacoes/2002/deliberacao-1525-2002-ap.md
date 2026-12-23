@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1525/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 20 de Junho de 2002:
 
-Luís Miguel Rodrigues Costa - nomeado técnico superior de 2.ª classe, da área funcional de contabilidade, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Março de 2002, por ter sido aprovado no estágio de ingresso da carreira de técnico superior, considerando-se rescindido o contrato administrativo de provimento a partir daquela data. (Isenta de visto do Tribunal de Contas.)
+[nome] - nomeado técnico superior de 2.ª classe, da área funcional de contabilidade, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Março de 2002, por ter sido aprovado no estágio de ingresso da carreira de técnico superior, considerando-se rescindido o contrato administrativo de provimento a partir daquela data. (Isenta de visto do Tribunal de Contas.)
 
 21 de Junho de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

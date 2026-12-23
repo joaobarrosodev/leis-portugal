@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ a) No reitor, Prof. Doutor José Adriano Rodrigues Barata Moura, a competência 
 
 b) No vice-reitor, Prof. Doutor João Augusto Sousa Lopes, a competência para autorizar despesas no âmbito da Reitoria e dos serviços dependentes, prevista na alínea b) do n.º 1, na alínea b) do n.º 2, e na alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 200 000;
 
-c) Na administradora mestre Maria Luísa Machado Cerdeira a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até Euro 50 000;
+c) Na administradora mestre [nome] a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até Euro 50 000;
 
-d) Na directora dos Serviços Administrativos, Maria Isabel Nobre Duarte Cabral, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até Euro 5000;
+d) Na directora dos Serviços Administrativos, [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até Euro 5000;
 
 e) Nos presidentes de direcção do Museu Nacional de História Natural, Instituto Geofísico do Infante D. Luís e Museu de Ciência a competência para autorizar despesas com aquisição de bens e serviços até ao montante de Euro 5000;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 753/2006. - Por deliberação do conselho de administração deste Hospital de 22 de Março de 2006:
 
-José Afonso Gago Martins Rocha, médico interno complementar de medicina física e de reabilitação - autorizada, a tempo inteiro, a equiparação a bolseiro, nos períodos de 3 a 28 de Abril e de 1 de Maio a 30 de Junho de 2006.
+[nome], médico interno complementar de medicina física e de reabilitação - autorizada, a tempo inteiro, a equiparação a bolseiro, nos períodos de 3 a 28 de Abril e de 1 de Maio a 30 de Junho de 2006.
 
 23 de Maio de 2006. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

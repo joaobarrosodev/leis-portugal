@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1616,8 +1618,8 @@ Taxus baccata
 | Un | Nome científico | Nome comum | Localização | Proprietário |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| 1 | Draceana draco L. ... | Dragoeiro ... | Jardim Florêncio Terra ... | Câmara Municipal da Horta. |
-| 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Jardim Florêncio Terra ... | Câmara Municipal da Horta. |
+| 1 | Draceana draco L. ... | Dragoeiro ... | Jardim [nome] ... | Câmara Municipal da Horta. |
+| 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Jardim [nome] ... | Câmara Municipal da Horta. |
 | 2 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Cemitério do Carmo... | Câmara Municipal da Horta. |
 | 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Canada das Dutras, Matriz... | Particular. |
 | 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Rua do Arco (acesso à Travessa de São Francisco), Matriz... | Diocese de Angra do He-roísmo. |
@@ -1645,8 +1647,8 @@ Taxus baccata
 | Un | Nome científico | Nome comum | Localização | Proprietário |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| 1 | Draceana draco L. ... | Dragoeiro ... | Jardim Florêncio Terra ... | Câmara Municipal da Horta. |
-| 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Jardim Florêncio Terra ... | Câmara Municipal da Horta. |
+| 1 | Draceana draco L. ... | Dragoeiro ... | Jardim [nome] ... | Câmara Municipal da Horta. |
+| 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Jardim [nome] ... | Câmara Municipal da Horta. |
 | 2 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Cemitério do Carmo... | Câmara Municipal da Horta. |
 | 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Canada das Dutras, Matriz... | Particular. |
 | 1 | Araucaria heterophylla (Salish.) Franco. | Araucária... | Rua do Arco (acesso à Travessa de São Francisco), Matriz. | Diocese de Angra do He-roísmo. |

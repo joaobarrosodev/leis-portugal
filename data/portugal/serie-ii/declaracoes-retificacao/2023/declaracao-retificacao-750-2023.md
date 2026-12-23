@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ No Diário da República, 2.ª série, n.º 174, de 7 de setembro de 2023, foi p
 
 Assim, onde se lê:
 
-«Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado no Diário da República, 2.ª série, n.º 43, de 2 de março de 2016, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Prof. Doutor Gil Manuel Magalhães Andrade Gonçalves, coordenador científico da Unidade de Investigação que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.»
+«Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado no Diário da República, 2.ª série, n.º 43, de 2 de março de 2016, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Prof. [nome], coordenador científico da Unidade de Investigação que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.»
 
 deve ler-se:
 
-«Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado no Diário da República, 2.ª série, n.º 43, de 2 de março de 2016, e no n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Prof. Doutor Adélio Miguel Magalhães Mendes, investigador responsável pelo projeto que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.»
+«Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado no Diário da República, 2.ª série, n.º 43, de 2 de março de 2016, e no n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Prof. [nome], investigador responsável pelo projeto que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.»
 
 7 de setembro de 2023. - O Diretor da FEUP, Prof. Doutor Rui Artur Bártolo Calçada.
 

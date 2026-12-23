@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Considerando a necessidade de reorganizar as tarefas atribuídas aos trabalhador
 
 Assim, o Conselho Diretivo do Instituto de Gestão Financeira da Educação I. P. (IGeFE, I. P.), em reunião realizada no dia 20 de fevereiro de 2025, deliberou:
 
-1 - Exonerar como Encarregado de Proteção de Dados do IGeFE, I. P., a Dr.ª Ana Paula Antunes Casimiro, revogando a [Deliberação n.º 1577/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1577-2024-898996424), de 27 de novembro, com efeitos à data de 20 de fevereiro de 2025.
+1 - Exonerar como Encarregado de Proteção de Dados do IGeFE, I. P., a Dr.ª [nome], revogando a [Deliberação n.º 1577/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1577-2024-898996424), de 27 de novembro, com efeitos à data de 20 de fevereiro de 2025.
 
-2 - Designar Mário Alberto Jacques Feliciano, técnico superior do IGeFE, I. P., como Encarregado de Proteção de Dados, com produção de efeitos a 21 de fevereiro de 2025.
+2 - Designar [nome], técnico superior do IGeFE, I. P., como Encarregado de Proteção de Dados, com produção de efeitos a 21 de fevereiro de 2025.
 
 26 de fevereiro de 2025. - A Presidente do Conselho Diretivo, Fernanda Maria Duarte Nogueira.
 

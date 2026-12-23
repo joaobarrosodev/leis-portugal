@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,22 +93,22 @@ Por deliberação do Conselho Directivo desta Administração Regional de Saúde
 
 Assim, a nova composição do júri obedece ao seguinte:
 
-Presidente - Dra. Maria Manuela Lemos Santos Silva, chefe de serviço de clínica geral, desta ARS do Norte. I.P.
+Presidente - Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte. I.P.
 
 Vogais efectivos:
 
-Dra. Isabel Maria Sousa Chaves e Castro dos Santos Almeida, chefe de serviço de clínica geral, desta ARS do Norte, I.P., que substituirá a Presidente nas faltas e impedimentos.
+Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P., que substituirá a Presidente nas faltas e impedimentos.
 
-Dra. Isabel Maria Fernandes Sá Pereira Campos, chefe de serviço de clínica geral, desta ARS do Norte, I.P.
+Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P.
 
-Dr. José Manuel Nápoles Silva Pedroso, chefe de serviço de clínica geral, desta ARS do Norte, I.P.
+Dr. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P.
 
-Dra. Olinda Maria Ferreira Teixeira Lopes Maio, chefe de serviço de clínica geral, desta ARS do Norte, I.P.
+Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P.
 
 Vogais suplentes
 
-Dra. Maria Fátima Queirós Vilela Bouça Machado, chefe de serviço de clínica geral, desta ARS do Norte, I.P.
+Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P.
 
-Dra. Maria Virgínia Silva Lobo Teixeira Vale, chefe de serviço de clínica geral, desta ARS do Norte, I.P.
+Dra. [nome], chefe de serviço de clínica geral, desta ARS do Norte, I.P.
 
 11 de Agosto de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

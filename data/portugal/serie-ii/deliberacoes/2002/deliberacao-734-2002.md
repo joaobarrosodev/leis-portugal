@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 734/2002. - Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal de 27 de Março de 2002:
 
-Paula Isabel Landeiro e Melo Coutinho, especialista superior estagiária da carreira de especialista superior de medicina legal - nomeada definitivamente, após aprovação no estágio, especialista superior de 2.ª classe de medicina legal do quadro de pessoal do ex-Instituto de Medicina Legal do Porto, ainda em vigor. (Isento de visto do Tribunal de Contas.)
+[nome], especialista superior estagiária da carreira de especialista superior de medicina legal - nomeada definitivamente, após aprovação no estágio, especialista superior de 2.ª classe de medicina legal do quadro de pessoal do ex-Instituto de Medicina Legal do Porto, ainda em vigor. (Isento de visto do Tribunal de Contas.)
 
 4 de Abril de 2002. - A Directora, Teresa Magalhães.

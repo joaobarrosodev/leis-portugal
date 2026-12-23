@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 210/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 1029/2010, inserto no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2172, rectifica-se que onde se lê «1-SAROPCART RES-QPfe 043428-A Manuel Francisco Rosmaninho Tenda - MOB» deve ler-se «1SAR OPCART RES-QPfe 043428-A Manuel Francisco Rosmaninho Tenda - MOB».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 1029/2010, inserto no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2172, rectifica-se que onde se lê «1-SAROPCART RES-QPfe [número] [nome] - MOB» deve ler-se «1SAR OPCART RES-QPfe [número] [nome] - MOB».
 
-Ministério da Defesa Nacional, 19 de Janeiro de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+Ministério da Defesa Nacional, 19 de Janeiro de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 202855456

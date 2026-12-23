@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ Nestes termos, ao abrigo das disposições conjugadas do artigo 206.º, n.º 1, 
 
 3 - O Manual de Procedimentos da Entidade Emissora de Garantias de Origem a que se refere o n.º 1 entra em vigor no dia seguinte ao da sua publicação no Diário da República, produzindo efeitos a revogação prevista no número anterior nessa mesma data.
 
-20 de abril de 2023. - O Conselho de Administração: Pedro Verdelho - Ricardo Loureiro.
+20 de abril de 2023. - O Conselho de Administração: [nome] - [nome].
 
 ## ANEXO — Manual de Procedimentos da Entidade Emissora de Garantias de Origem (MP EEGO)
 
@@ -398,7 +400,7 @@ r) Comercializador de GO - entidade que comercializa GO em nome próprio, em nom
 
 s) Contrato de Adesão - contrato celebrado entre a EEGO e uma entidade Participante no Sistema da EEGO;
 
-t) Contrato EEGO-AIB - contrato celebrado entre a EEGO e uma entidade Participante no Sistema da EEGO, sendo este um requisito necessário para a realização de operações internacionais com Garantias de Origem através do AIB HUB. que decorre das obrigações de adesão da EEGO à AIB. É também denominado por «Standard Terms and Conditions Between The AIB Hub Participant and the Market Participant»;
+t) Contrato EEGO-AIB - contrato celebrado entre a EEGO e uma entidade Participante no Sistema da EEGO, sendo este um requisito necessário para a realização de operações internacionais com Garantias de Origem através do AIB HUB. que decorre das obrigações de adesão da EEGO à AIB. É também denominado por «Standard Terms and [nome] and the Market [nome]»;
 
 u) Conversão entre Vetores Energéticos (Conversão) - Processo de transferência de atributos entre diferentes Vetores Energéticos através do cancelamento de Garantias de Origem;
 

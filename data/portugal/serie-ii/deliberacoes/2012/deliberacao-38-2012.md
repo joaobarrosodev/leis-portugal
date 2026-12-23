@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ g) Unidade Funcional de Estudos e Planeamento de Recursos Humanos.
 
 3 - Ao Vice-Presidente do Conselho Diretivo, Dr. Rui dos Santos Ivo, fica, ainda, atribuída a responsabilidade de coordenação e gestão dos Sistemas e Tecnologias de Informação e Comunicação.
 
-4 - Ao Vogal do Conselho Diretivo, Dr. Alexandre José Lourenço Carvalho, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
+4 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
 a) Unidade Operacional de Financiamento e Contratualização;
 

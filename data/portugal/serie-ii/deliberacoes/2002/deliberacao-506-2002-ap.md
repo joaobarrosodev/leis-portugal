@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 506/2002 - AP. - Por deliberação do conselho de administra�
 
 Nome ... Data
 
-Maria Manuela Leitão Gonçalves ......... 9-10-2001
+[nome] ......... 9-10-2001
 
-Mónica Alexandra Pires Veiga ........... 9-10-2001
+[nome] ........... 9-10-2001
 
-Guida Maria Gonçalves Lopes Tomás ..... 16-10-2001
+[nome] ..... 16-10-2001
 
-Paula Cristina Dias Rocha Cavaleiro ... 23-10-2001
+[nome] ... 23-10-2001
 
 O direito à remuneração vence-se no dia 1 do mês seguinte.
 

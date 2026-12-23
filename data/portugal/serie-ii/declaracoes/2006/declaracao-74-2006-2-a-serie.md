@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 74/2006 (2.ª série)
 
-Declaração n.º 74/2006 (2.ª série). - Anula-se o despacho n.º 3039/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 28, de 8 de Fevereiro de 2006, a p. 1800, referente à constituição do júri das provas para obtenção do título de agregado em Zoologia requeridas pelo Doutor Rui Godinho Lobo Girão Ribeiro, professor auxiliar de nomeação definitiva do Departamento de Zoologia da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Declaração n.º 74/2006 (2.ª série). - Anula-se o despacho n.º 3039/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 28, de 8 de Fevereiro de 2006, a p. 1800, referente à constituição do júri das provas para obtenção do título de agregado em Zoologia requeridas pelo Doutor [nome], professor auxiliar de nomeação definitiva do Departamento de Zoologia da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 18 de Abril de 2006. - A Administradora, Margarida Isabel Mano Tavares Simões Lopes Marques de Almeida.

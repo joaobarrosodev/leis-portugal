@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ a) formação que decorrerá de 1 de Abril de 2009 a 1 de Abril de 2011...;
 
 a) ...área de electromielografia ...
 
-9.1 - 2 - ...Prof. Doutor Luís Silva Carvalho, com a colaboração da Prof.ª Doutora Isabel Rocha - Faculdade de Medicina de Lisboa; "
+9.1 - 2 - ...Prof. [nome], com a colaboração da Prof.ª [nome] - Faculdade de Medicina de Lisboa; "
 
 Deve ler-se:
 
@@ -114,7 +116,7 @@ a) formação que decorrerá de 1 de Setembro de 2009 a 1 de Setembro de 2011...
 
 a) ...área de electromiografia ...
 
-9.1 - 2 - ... Prof.ª Doutora Isabel Rocha - Faculdade de Medicina de Lisboa; "
+9.1 - 2 - ... Prof.ª [nome] - Faculdade de Medicina de Lisboa; "
 
 23 de Março de 2009. - O Director do Serviço de Recursos Humanos, Jorge Alves.
 

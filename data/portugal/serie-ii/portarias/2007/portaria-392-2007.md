@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3662953:por
 title: Portaria n.º 392/2007
 short_title: null
-summary: Cessão a título definitivo do antigo Posto Fronteiriço de S. Leonardo a favor do município de Mourão. Alteração à
-  portaria n.º 2157/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2001
+summary: Cessão a título definitivo do antigo Posto [nome] a favor do município de Mourão. Alteração à portaria n.º 2157/2001
+  (2.ª série), publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2001
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 392/2007
 
-O antigo Posto Fronteiriço de S. Leonardo, localizado na freguesia e concelho de Mourão, foi cedido, a título definitivo, ao abrigo do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Mourão para implementação de um empreendimento turístico no sentido de potenciar o desenvolvimento do concelho e da região.
+O antigo Posto [nome], localizado na freguesia e concelho de Mourão, foi cedido, a título definitivo, ao abrigo do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Mourão para implementação de um empreendimento turístico no sentido de potenciar o desenvolvimento do concelho e da região.
 
 A autorização da cessão ocorreu com a portaria n.º 2157/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2001, que estabeleceu o prazo de dois anos para a entidade cessionária dar ao imóvel o fim que justificou a cessão, tendo tal período sido prorrogado por mais dois anos, nos termos da portaria n.º 1066/2004 (2.ª série), publicada no Diário da República, 2.ª série, n.º 236, de 7 de Outubro de 2004.
 

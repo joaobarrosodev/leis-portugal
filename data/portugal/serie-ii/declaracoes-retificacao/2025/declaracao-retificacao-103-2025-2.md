@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +95,37 @@ Onde se lê:
 
 «Júri - Concurso 2
 
-Presidente: Investigadora Principal Sandra Cristina Pires dos Santos Cavaco Gonçalves (INIAV, I. P.)
+Presidente: Investigadora Principal [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Ana Rosa Pombo Botelho (INIAV, I. P.);
+Investigadora Principal [nome] (INIAV, I. P.);
 
-Investigador Principal Ricardo Pedro Moreira Dias (FCUL/ULisboa);
+Investigador Principal [nome] (FCUL/ULisboa);
 
-Investigadora Principal Maria Manuela Marin Caniça (INSA);
+Investigadora Principal [nome] (INSA);
 
-Professora Associada Maria Manuela Castilho Monteiro de Oliveira (FMV/ULisboa);
+Professora Associada [nome] (FMV/ULisboa);
 
-Professora Associada Elsa Maria Leclerc Duarte (ECT/UÉvora) - suplente.»
+Professora Associada [nome] (ECT/UÉvora) - suplente.»
 
 deve ler-se:
 
 «Júri - Concurso 2
 
-Presidente: Investigadora Principal Sandra Cristina Pires dos Santos Cavaco Gonçalves (INIAV, I. P.)
+Presidente: Investigadora Principal [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Ana Rosa Pombo Botelho (INIAV, I. P.);
+Investigadora Principal [nome] (INIAV, I. P.);
 
-Investigador Principal Ricardo Pedro Moreira Dias (FCUL/ULisboa);
+Investigador Principal [nome] (FCUL/ULisboa);
 
-Investigadora Coordenadora Maria Manuela Marin Caniça (INSA);
+Investigadora Coordenadora [nome] (INSA);
 
-Professora Associada Maria Manuela Castilho Monteiro de Oliveira (FMV/ULisboa);
+Professora Associada [nome] (FMV/ULisboa);
 
-Professora Associada Elsa Maria Leclerc Duarte (ECT/UÉvora) - suplente.»
+Professora Associada [nome] (ECT/UÉvora) - suplente.»
 
 23 de janeiro de 2025. - Pelo Conselho Diretivo, a Vogal, Patricia Inácio.
 

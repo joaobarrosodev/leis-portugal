@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 209/2013
 
-A fundação da vila rural de Leomil datará de finais do século IX, embora a história da municipalidade principie no estabelecimento do couto de Leomil, que veio a constituir um dos maiores e mais importantes coutos medievais, no início do século XII. D. Dinis ter-lhe-á outorgado o primeiro foral em 1283, e em 1292 a igreja foi doada ao Mosteiro de Salzedas. O concelho foi extinto em 1855, mas a memória deste prestígio histórico encontra-se em grande medida sustentada pela qualidade, exemplaridade e integridade do seu património arquitetónico.
+A fundação da vila rural de Leomil datará de finais do século IX, embora a história da municipalidade principie no estabelecimento do couto de Leomil, que veio a constituir um dos maiores e mais importantes coutos medievais, no início do século XII. [nome] ter-lhe-á outorgado o primeiro foral em 1283, e em 1292 a igreja foi doada ao Mosteiro de Salzedas. O concelho foi extinto em 1855, mas a memória deste prestígio histórico encontra-se em grande medida sustentada pela qualidade, exemplaridade e integridade do seu património arquitetónico.
 
 O atual conjunto arquitetónico de Leomil inclui exemplares de arquitetura religiosa, como a Igreja de São Tiago, matriz e a Capela do Mártir, diversas casas nobres de raiz medieval, como o antigo Solar dos Mergulhões, solares setecentistas e oitocentistas de feição erudita, como a Casa dos Viscondes de Balsemão, muitos edifícios de tradição vernacular, conservando elevado grau de integridade, e o pelourinho manuelino. Integra ainda vários edifícios habitacionais de grande porte e qualidade construtiva, que articulam soluções populares com pormenores estruturais e decorativos eruditos, ilustrativos de um tipo de arquitetura abastada muito representativa da paisagem urbana portuguesa ao longo dos séculos XVI a XX.
 

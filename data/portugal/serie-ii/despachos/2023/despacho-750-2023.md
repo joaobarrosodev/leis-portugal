@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,76 +106,76 @@ Por escolha ao posto de cabo-mor, em conformidade com o previsto na alínea a) d
 
 Da classe de Condutores de Máquinas:
 
-6305193, Bruno José Ferreira Quintiliano (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 233988 Cabo-mor CM Jorge Humberto de Paula Pereira. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 221091 Cabo-mor CM Pedro Miguel Esteves Cardoso.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor CM [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo-mor CM [nome].
 
 Da classe de Comunicações:
 
-414288, Jorge Manuel Gomes Rodrigues (adido ao quadro)
+[número], [nome] (adido ao quadro)
 
-904490, Nuno Gabriel Mendes dos Prazeres (adido ao quadro)
+[número], [nome] (adido ao quadro)
 
-317288, Pedro Manuel Lopes Dias Aires (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 341786 Cabo-mor CCT Paulo Jorge Costa Pereira. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 818295 Cabo-mor CRO Nuno David Silva Martins.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor CCT [nome]. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo-mor CRO [nome].
 
 Da classe de Eletricistas:
 
-412094, Rui Jorge Guerreiro Mateus (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 407987 Cabo-mor E Jorge Manuel Carvalho Adegas. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9302592 Cabo-mor E Alexandre Daniel Lourenço Francisco.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor E [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo-mor E [nome].
 
 Por antiguidade ao posto de cabo, em conformidade com o previsto na alínea b) do artigo 250.º do mesmo Estatuto, os seguintes primeiros-marinheiros:
 
 Da classe de Comunicações:
 
-9343108, Jorge Manuel Antunes Ferreira (no quadro)
+[número], [nome] (no quadro)
 
-9341808, Rodrigo Venceslau Trindade (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, nessa data, resultantes, da promoção ao posto imediato do 317288 Cabo CCT Pedro Manuel Lopes Dias Aires e da passagem à situação de reserva do 250788 Cabo CRO Rogério Manuel Diogo Montez. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9340008 Cabo C João Miguel Neves Pereira.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, nessa data, resultantes, da promoção ao posto imediato do [número] Cabo CCT [nome] e da passagem à situação de reserva do [número] Cabo CRO [nome]. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo C [nome].
 
-9337206, Ricardo Jorge Pascoal Martins (no quadro)
+[número], [nome] (no quadro)
 
-9840108, Pedro Manuel Paquete Baioneta (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, nessa data, resultantes da passagem à situação de reserva do 906189 Cabo CCT Luís Manuel Saraiva e do 918090 Cabo CCT José Fernando Serafim Moreira. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9341808 Cabo C Rodrigo Venceslau Trindade.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, nessa data, resultantes da passagem à situação de reserva do [número] Cabo CCT [nome] e do [número] Cabo CCT [nome]. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo C [nome].
 
 Da classe de Músicos:
 
-6300117, Rute Andreia da Silva Pereira (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante do abate ao quadro permanente do 6300601 Cabo B Luis Carlos Soeiro Medinas. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 6300216 Cabo B Rui Miguel de Sousa Ascenção.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante do abate ao quadro permanente do [número] Cabo B [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo B [nome].
 
 Da classe de Fuzileiros:
 
-9837008, Nuno Filipe Videira Lourenço (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 710590 Cabo FZ Carlos Sérgio dos Anjos Borges. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9835008 Cabo FZ Daniel Cerdeira Fernandes Amaro.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo FZ [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo FZ [nome].
 
 Promover por diuturnidade ao posto de primeiro-marinheiro, os seguintes segundos-marinheiros em Regime de Contrato:
 
 Da classe de Taifa, Subclasse Despenseiro:
 
-9308118, Ana Rita Atalaia Felicidade
+[número], [nome]
 
 que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 263.º e 270.º do mencionado Estatuto, a contar de 31 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 72.º, daquele Estatuto.
 
-Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9801517 Primeiro-marinheiro TFD André Pinhal Polido.
+Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Primeiro-marinheiro TFD [nome].
 
 Da classe de Taifa, subclasse Cozinheiro:
 
-9302518, Hélder Filipe Fernandes Miranda
+[número], [nome]
 
 que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 263.º e 270.º do mencionado Estatuto, a contar de 3 de abril de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 72.º, daquele Estatuto.
 
-Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 9300917 Primeiro-marinheiro TFH Catarina Machadinho Barreto.
+Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número] Primeiro-marinheiro TFH [nome].
 
 As promoções obedecem ao efetivo autorizado constante no [Decreto-Lei n.º 6/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2022-177309293), de 7 de janeiro, sendo realizadas de acordo com o Plano de Promoções nas Forças Armadas para 2022 e destinam-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com artigo 249.º do EMFAR, atribuíveis ao posto e classe das presentes vacaturas.
 
 As promoções produzem efeitos remuneratórios à data de assinatura do presente despacho, nos termos do n.º 3 do artigo 72.º do EMFAR, ficando os militares colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro, na sua redação atual.
 
-4 de janeiro de 2023. - O Chefe da Repartição de Situações e Efetivos, Adelino Manuel Costa Cabral, Capitão-de-Mar-e-Guerra.
+4 de janeiro de 2023. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 316040327

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Considerando, ainda, que é necessário assegurar a continuidade da ação gesti
 
 O Conselho Diretivo delibera aprovar uma adenda à designação da Subdiretora abaixo identificada, alargando o respetivo âmbito de intervenção às referidas estruturas, sem prejuízo das responsabilidades que atualmente lhes estão cometidas:
 
-A doutora, Lídia Preciosa Franco Antunes de Matos Almeida, no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional de Leiria, acumula com os Centros de Emprego e Formação Profissional de Figueiró dos Vinhos e da Marinha Grande. A presente deliberação produz efeitos a 15 de outubro de 2026.
+A doutora, [nome], no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional de Leiria, acumula com os Centros de Emprego e Formação Profissional de Figueiró dos Vinhos e da Marinha Grande. A presente deliberação produz efeitos a 15 de outubro de 2026.
 
 2026-11-18. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

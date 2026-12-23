@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,4 +242,4 @@ e) Identificação do promotor e ou do construtor da obra.
 
 2 - No primeiro ano em que o prémio venha a ser atribuído não terá havido lugar a pré-candidatura, nos termos do artigo 6.º, n.º 2, não havendo também lugar à comunicação constante do n.º 4 do mesmo artigo. O processo iniciar-se-á assim em termos públicos com o cumprimento do previsto no n.º 5 do artigo 6.º
 
-Almada, 11 de Novembro de 2004. - Ana Isabel Ribeiro (historiadora) - Henrique Doroteia (jurista) - José Pedro Lima da Silva (arquitecto).
+Almada, 11 de Novembro de 2004. - [nome] (historiadora) - [nome] (jurista) - [nome] (arquitecto).

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1771/2002 (2.ª série)
 
-Portaria n.º 1771/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar, a contar de 30 de Agosto de 2002, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 258384, 2SAR L Pedro Jorge Cristóvão Rodrigues, do cargo SJE-01 Administrative Assistant, no Quartel-General Regional Sul do Atlântico (RHQ-SOUTHLANT).
+Portaria n.º 1771/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar, a contar de 30 de Agosto de 2002, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], 2SAR L [nome], do cargo SJE-01 Administrative Assistant, no Quartel-General Regional Sul do Atlântico (RHQ-SOUTHLANT).
 
 18 de Novembro de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

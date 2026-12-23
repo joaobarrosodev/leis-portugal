@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Nos termos da Lei de Programação Militar, são inscritos nesta lei "os program
 
 Cabe, pois, ao Ministro da Defesa Nacional promover a execução do disposto nesta lei de programação, devendo ser satisfeitas de forma atempada, eficaz e eficiente as necessidades de pendor estratégico incluídas em cada programa.
 
-No quadro da execução das medidas referidas, foram celebrados, em 15 de Fevereiro de 2005, com a empresa Steyr-Daimler-Puch Spezialfahrzeug, GmbH, um contrato de fornecimento de 260 viaturas blindadas de rodas 8 x 8 e um contrato de fornecimento de sobressalentes destinados a estas viaturas, cuja execução é absolutamente central para a concretização dos objectivos subjacentes à modernização das Forças Armadas.
+No quadro da execução das medidas referidas, foram celebrados, em 15 de Fevereiro de 2005, com a empresa [nome], GmbH, um contrato de fornecimento de 260 viaturas blindadas de rodas 8 x 8 e um contrato de fornecimento de sobressalentes destinados a estas viaturas, cuja execução é absolutamente central para a concretização dos objectivos subjacentes à modernização das Forças Armadas.
 
 Presentemente, encontra-se em curso o processo de revisão da Lei de Programação Militar, através do qual se pretende, designadamente, aprovar a reprogramação financeira da medida em apreço, apesar de aí já devidamente inscrita, em termos que se revelam importantes para a sua adequada compreensão e execução. Todavia, é expectável que o processo de revisão em curso se prolongue por um período tão longo quanto necessário para a completa análise e discussão da totalidade dos programas relativos ao reequipamento das Forças Armadas.
 
@@ -104,7 +106,7 @@ Neste contexto, e encontrando-se em curso processos aquisitivos plurianuais dese
 
 Nestes termos, e em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, manda o Governo, pelos Ministros de Estado e das Finanças e da Defesa Nacional, o seguinte:
 
-1 - É autorizada a realização da despesa decorrente dos contratos de fornecimento de 260 viaturas blindadas de rodas 8 x 8 e de fornecimento de sobressalentes celebrados com a empresa Steyr-Daimler-Puch Spezialfahrzeug, GmbH, prevista na Lei de Programação Militar, até ao montante global máximo de Euro 364 484 113.
+1 - É autorizada a realização da despesa decorrente dos contratos de fornecimento de 260 viaturas blindadas de rodas 8 x 8 e de fornecimento de sobressalentes celebrados com a empresa [nome], GmbH, prevista na Lei de Programação Militar, até ao montante global máximo de Euro 364 484 113.
 
 2 - Os encargos orçamentais decorrentes dos contratos referidos no número anterior não podem exceder, em cada ano, as seguintes importâncias:
 

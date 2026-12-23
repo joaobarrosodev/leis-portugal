@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ b) Trabalhos em Multimédia/Audiovisual quando se trate de dança, música ao vi
 
 a) Utilizar, apenas, uma folha A4 ou A3;
 
-b) Nome do ficheiro: Regiao_TituloTrabalho (em português);
+b) Nome do ficheiro: [nome] (em português);
 
 c) Tratando-se de obra literária devem observar-se:
 
@@ -264,7 +266,7 @@ b) Formato: MP4 ou MOV em Full HD, 1920 x 1080p;
 
 c) No caso de ficheiros grandes, remeter por ferramenta de transferência de ficheiros (WeTransfer ou outro);
 
-d) Nome do ficheiro: Regiao_TituloTrabalho (em português).
+d) Nome do ficheiro: [nome] (em português).
 
 ### CAPÍTULO III — Júri
 

@@ -4,7 +4,7 @@ id: pt:dre:3089715:por
 title: Regulamento n.º 364/2008
 short_title: null
 summary: Regulamento de regimes de mudança de curso, transferência e reingresso no ensino superior da Escola Superior de Educação
-  Jean Piaget/Viseu
+  [nome]/Viseu
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Regulamento n.º 364/2008
 
-Regulamento dos regimes de mudança de curso, transferência e reingresso no ensino superior da Escola Superior de Educação Jean Piaget/Viseu
+Regulamento dos regimes de mudança de curso, transferência e reingresso no ensino superior da Escola Superior de Educação [nome]/Viseu
 
-Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior" (a Escola Superior de Educação Jean Piaget/Viseu, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
+Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior" (a Escola Superior de Educação [nome]/Viseu, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
 
 O presente Regulamento passa a ter a seguinte redacção:
 
@@ -169,7 +171,7 @@ g) Documento comprovativo da realização dos pré-requisitos exigíveis para o 
 
 h) Taxa de candidatura;
 
-i) Certificado comprovativo da realização dos exames nacionais (Ficha ENES) definidos para o curso (caso fosse exigência do curso no ano de ingresso e ao regime de acesso do candidato) e certificado comprovativo de acesso ao ensino superior;
+i) Certificado comprovativo da realização dos exames nacionais ([nome]) definidos para o curso (caso fosse exigência do curso no ano de ingresso e ao regime de acesso do candidato) e certificado comprovativo de acesso ao ensino superior;
 
 j) Certificado do último estabelecimento de ensino superior onde esteve matriculado, referindo o curso em que esteve inscrito e ano lectivo da última inscrição;
 

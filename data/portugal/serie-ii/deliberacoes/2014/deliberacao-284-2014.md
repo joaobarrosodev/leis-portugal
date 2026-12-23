@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1703640:por
 title: Deliberação n.º 284/2014
 short_title: null
-summary: Designação, em regime de substituição, de Ana Isabel Queiroz do Vale, no cargo de diretora municipal da Direção Municipal
-  de Ambiente, Planeamento e Gestão do Território
+summary: Designação, em regime de substituição, de [nome], no cargo de diretora municipal da Direção Municipal de Ambiente,
+  Planeamento e Gestão do Território
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 284/2014
 
-Em cumprimento do disposto no n.º 6 do artigo 11.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, que adapta à Administração Local a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a seguir se publica a deliberação, tomada em Reunião extraordinária da Câmara Municipal, de 9 de janeiro de 2014, de designação, em regime de substituição, de Ana Isabel Queiroz do Vale, no cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, e respetiva nota curricular:
+Em cumprimento do disposto no n.º 6 do artigo 11.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, que adapta à Administração Local a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a seguir se publica a deliberação, tomada em Reunião extraordinária da Câmara Municipal, de 9 de janeiro de 2014, de designação, em regime de substituição, de [nome], no cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, e respetiva nota curricular:
 
 «Proposta n.º 39 P/2014
 
@@ -123,11 +125,11 @@ Tenho a subida honra de propor ao órgão executivo municipal, nos termos das di
 
 7 - Considerando, por fim, que o cargo dirigente em causa pode ser exercido em regime de substituição, nos termos das disposições conjugadas do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro e artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto;
 
-8 - Considerando que a Licenciada em Arquitetura, Ana Isabel Queiroz do Vale, reúne os pressupostos e requisitos legais exigíveis ao provimento do referido cargo de direção e consignados nas disposições conjugadas do n.º 1 do artigo 18.º e artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 25 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro e artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, possuindo comprovada competência técnica, aptidão, experiência profissional e formação, adequada e relevante, para o exercício das funções inerentes ao cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, tal como melhor se demonstra em nota curricular, anexa, que faz parte integrante da presente Proposta;
+8 - Considerando que a Licenciada em Arquitetura, [nome], reúne os pressupostos e requisitos legais exigíveis ao provimento do referido cargo de direção e consignados nas disposições conjugadas do n.º 1 do artigo 18.º e artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 25 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro e artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, possuindo comprovada competência técnica, aptidão, experiência profissional e formação, adequada e relevante, para o exercício das funções inerentes ao cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, tal como melhor se demonstra em nota curricular, anexa, que faz parte integrante da presente Proposta;
 
 Mais proponho ao órgão executivo municipal, nos termos das disposições conjugadas do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro e artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto e tendo em conta a deliberação de aprovação quanto ao alargamento da área de recrutamento e seleção do referido cargo de direção superior a indivíduos não vinculados à Administração Pública, que delibere:
 
-a) No sentido da nomeação, em regime de substituição, no cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, da Exma. Senhora Arquiteta Ana Isabel Queiroz do Vale;
+a) No sentido da nomeação, em regime de substituição, no cargo de Diretora Municipal da Direção Municipal de Ambiente, Planeamento e Gestão do Território, da Exma. Senhora [nome];
 
 [...]
 
@@ -135,51 +137,7 @@ a) No sentido da nomeação, em regime de substituição, no cargo de Diretora M
 
 Nota curricular
 
-Identificação: Ana Isabel Queiroz do Vale.
-
-1 - Habilitações Literárias:
-
-Licenciada em Arquitetura, pela Faculdade de Arquitetura da Universidade Técnica de Lisboa (14/20) com especialização académica em Renovação Urbana (18/20) e Licenciada em Direito, pela Universidade Lusíada de Lisboa (14/20) e especialização profissional em Planeamento Urbano e Ordenamento do Território.
-
-2 - Pós Universitário:
-
-Mestrado na Domus Academy - Milão, Itália - sobre as "Estruturas e Ambientes das Cidades Medievais" (100/100).
-
-Pós-Graduação em Planeamento Urbanístico e Renovação Urbana na Associação de Estudos Desenvolvimento e Formação em Lisboa (18/20).
-
-Pós-Graduação em Direito do Ambiente e Ordenamento do Território pela Faculdade de Direito da Universidade de Coimbra (17/20).
-
-Programa Executivo de Accounting and Finance Executive Program da Católica Lisbon School of Business and Economics.
-
-Destaca-se ainda da formação académica complementar o Curso de Patologia, Reabilitação e Manutenção de Estruturas e Edifícios no Instituto Superior Técnico em Lisboa, e o Curso temático Reabilitação Urbana na Faculdade de Direito da Universidade de Coimbra.
-
-3 - Atividade Profissional:
-
-Licenciada em Arquitetura em 1987, iniciou atividade na área do Urbanismo, domínio em que se especializou, e nessa área tem desenvolvido toda a sua atividade profissional e académica. Desde logo pela especialização académica na área da Renovação Urbana.
-
-Contando mais de 25 anos de experiência profissional, colaborou com funções de coordenação executiva, em diversos planos de ordenamento do território, promovidos pela Administração Central, por municípios e ou em parceria com entidades privadas, na área do projeto urbano e na elaboração de planos, municipais, intermunicipais e regionais, como Coordenadora Executiva de planos, estudos e projetos, assumiu funções de organização de equipas multidisciplinares, congregando as diferentes especialidades intervenientes, dos quais se destaca o Plano Regional de Ordenamento do Território da Área Metropolitana de Lisboa, o Plano de Ordenamento do Território da Área Metropolitana de Lisboa, o Plano de Ordenamento da Ria de Aveiro, e o estudo de Avaliação do Plano Regional de Ordenamento do Território da Região do Algarve, e ainda o Plano de Reabilitação do Centro Histórico de Chaves.
-
-Desenvolveu também aptidões em matérias da atuação da administração pública, municipal, no âmbito das competências das autarquias locais em urbanismo, tendo acumulado experiência dos procedimentos administrativos de licenciamento no âmbito do Regime Jurídico da Urbanização e Edificação (e respetiva legislação precedente) assumindo funções de gestor de processo, e também na elaboração e acompanhamento de planos municipais, e da intervenção da administração local naqueles que a administração central desenvolve, no âmbito do Regime Jurídico dos Instrumentos de Gestão do Território (e respetiva legislação precedente).
-
-Foi Técnica Superior e Assessora da Presidência da Câmara Municipal de Sintra, tendo a seu cargo a gestão e coordenação da atuação das entidades externas e serviços internos, com vista à concretização dos investimentos públicos e enquadramento dos investimentos privados, e foi também membro da Comissão Municipal de Comércio e da Comissão Permanente de Ambiente e Urbanismo. Integrou e foi relatora do Grupo de Trabalho da Câmara Municipal de Sintra criado para análise e parecer à proposta de Plano Regional da Área Metropolitana de Lisboa 2011.
-
-Assumiu também funções de coordenação e gestão de investimentos privados na área do imobiliário e do turismo, e foi administradora nas respetivas sociedades. Nesse âmbito coordenou as equipas multidisciplinares de projetistas e assegurou a relação institucional com vista à concretização desses projetos. Destaca-se a coordenação e direção do Plano de Pormenor do Bonfim em Setúbal, o Plano de Pormenor do núcleo turístico da Barroca d'Alva em Alcochete e o Plano de Pormenor da Praia Grande em Silves.
-
-Membro do Colégio da Especialidade de Urbanismo da Ordem dos Arquitetos, membros da Associação dos Urbanistas Portugueses, membro da Ordem dos Arquitetos, membro da Ordem dos Advogados e membro da Ad Urbem - Associação para o Desenvolvimento do Direito do Urbanismo e da Construção.
-
-Na sua atividade associativista profissional, enquanto membro da Associação de Urbanistas Portugueses, fez parte da sua Direção Executiva e assumiu as funções de representante no Conselho Europeu de Urbanistas.
-
-Atualmente é membro da Comissão Executiva do Colégio de Urbanismo da Ordem dos Arquitetos.
-
-4 - Trabalhos publicados:
-
-No âmbito do exercício das suas funções no Conselho Europeu de Urbanistas foi coautora do livro "Trying it that way", manual de boas práticas em desenvolvimento sustentável europeu, publicado pelo Conselho Europeu de Urbanistas, na língua inglesa, francesa e italiana, e traduzido em Portugal pela DGOTDU. (inhttp://www.ectpceu.eu/index.php?option=com_content&view=article &id=86&ltemid=119)"
-
-«Deliberação da Câmara Municipal [...]
-
-Nos termos do artigo 57.º, n.º 3 e 4 da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro; artigo 27.º, n.os 3 e 4 do Cód. Proc. Adm. e artigo 18.º, n.º 3 do Regimento, a Câmara aprovou em minuta o texto da deliberação tomada na Reunião extraordinária de 09.01.2014.
-
-Proposta n.º 39-P/2014, subscrita pelo Presidente [...]»
+[…]
 
 20 de janeiro de 2014. - A Diretora do Departamento de Recursos Humanos, Maria de Jesus Gomes, por subdelegação de competências, conferida pelo despacho n.º 1-PM/2013, de 29 de outubro.
 

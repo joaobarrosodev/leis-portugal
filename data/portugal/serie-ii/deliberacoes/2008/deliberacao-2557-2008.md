@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1381824:por
 title: Deliberação n.º 2557/2008
 short_title: null
-summary: Tempo parcial - enfermeira graduada Cristina Maria Esteves Martins
+summary: Tempo parcial - enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 29.08.2008:
 
-Cristina Maria Esteves Martins, Enfermeira Graduada do Quadro deste Hospital - autorizada a passagem ao regime horário de 24 horas semanais para o período de 22.09.2008 a 30.01.2009.
+[nome], Enfermeira Graduada do Quadro deste Hospital - autorizada a passagem ao regime horário de 24 horas semanais para o período de 22.09.2008 a 30.01.2009.
 
-2 de Setembro de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+2 de Setembro de 2008. - A Técnica Superior de Recursos Humanos, [nome].

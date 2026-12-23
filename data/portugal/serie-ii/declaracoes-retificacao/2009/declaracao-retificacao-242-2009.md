@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 242/2009
 
-Por ter sido publicado com inexactidão no Diário da República n.º 204, 2.ª série de 21/10/2008, página 42734, o Despacho (extracto n.º 26515/2008, referente à homologação dos Docentes de Nomeação Definitiva para a Categoria de Professor Titular rectifica-se: Onde se lê"Maria Belmira Branco Gomes Estevens", deve ler-se "Maria Belmira da Silva Gomes Branco Estevens".
+Por ter sido publicado com inexactidão no Diário da República n.º 204, 2.ª série de 21/10/2008, página 42734, o Despacho (extracto n.º 26515/2008, referente à homologação dos Docentes de Nomeação Definitiva para a Categoria de Professor Titular rectifica-se: Onde se lê"[nome]", deve ler-se "[nome]".
 
 21 de Janeiro de 2009. - O Presidente do Conselho Executivo, Germano António Alves Lopes Bagão.

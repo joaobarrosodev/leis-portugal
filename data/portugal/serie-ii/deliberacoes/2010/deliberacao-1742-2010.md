@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2102195:por
 title: Deliberação n.º 1742/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Sofia Manuela Lalanda Maia
-  Frazão, Dr. Ricardo Jorge Lima de Figueiredo Bessa Dias e Dr. Francisco José Monteiro de Paiva Taveira, na categoria de
-  assistente de medicina legal da carreira médica de medicina legal
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome], Dr. [nome]. [nome],
+  na categoria de assistente de medicina legal da carreira médica de medicina legal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +97,11 @@ Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal,
 
 Na sequência da homologação da lista de classificação final do processo de recrutamento de médicos, com a especialidade de medicina legal, que concluíram o respectivo internato médico na 1.ª época de 2009, no INML, I. P. para exercer funções na Delegação do Norte e no Gabinete Médico-Legal de Santa Maria da Feira, aberto pelo aviso n.º 12772/2009, publicado no DR, n.º 139, 2.ª série, de 21 de Julho, torna-se público que se procedeu, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, à celebração de contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 31 de Outubro de 2009, com os Lics a seguir indicados na categoria de assistente de medicina legal, escalão 1, índice 120, da carreira médica, em regime de dedicação exclusiva, a que corresponde a remuneração mensal de 3.398,92(euro). (Não carece de visto ou declaração de conformidade do Tribunal de Contas):
 
-Lic. Sofia Manuela Lalanda Maia Frazão
+Lic. [nome]
 
-Lic. Ricardo Jorge Lima de Figueiredo Bessa Dias
+Lic. [nome]
 
-Lic. Francisco José Monteiro de Paiva Taveira
+Lic. [nome]
 
 2 de Setembro de 2010. - O Director do Departamento de Administração Geral, Carlos Dias.
 

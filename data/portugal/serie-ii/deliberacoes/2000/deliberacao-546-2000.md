@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,18 +84,18 @@ validation:
 
 # Deliberação n.º 546/2000
 
-Deliberação n.º 546/2000. - A firma Lab. Normal - Produtos Farmacêuticos, S. A., é detentora das autorizações de introdução no mercado (AIM) do medicamento Ampicilina Sódica INJ, concedidas em 29 de Setembro de 1994, nas seguintes apresentações e dosagens:
+Deliberação n.º 546/2000. - A firma Lab. Normal - Produtos Farmacêuticos, S. A., é detentora das autorizações de introdução no mercado (AIM) do medicamento [nome], concedidas em 29 de Setembro de 1994, nas seguintes apresentações e dosagens:
 
-Ampicilina Sódica INJ, ampicilina, pó p/ solução injectável, 1g, embalagens de 1 e 100 unidades, com os números de registo 2254985 e 2365385.
+[nome], ampicilina, pó p/ solução injectável, 1g, embalagens de 1 e 100 unidades, com os números de registo [número] e [número].
 
-Ampicilina Sódica INJ, ampicilina, pó p/ solução injectável, 2g, embalagens de 1 unidade, com o número de registo 2255081;
+[nome], ampicilina, pó p/ solução injectável, 2g, embalagens de 1 unidade, com o número de registo [número];
 
-Ampicilina Sódica INJ, ampicilina, pó p/ solução injectável, 500mg, embalagens de 1 e 100 unidades, com os números de registo 2254886 e 2365286.
+[nome], ampicilina, pó p/ solução injectável, 500mg, embalagens de 1 e 100 unidades, com os números de registo [número] e [número].
 
-Ampicilina Sódica INJ, ampicilina, pó p/ solução injectável, 250mg, embalagens de 1 e 100 unidades, com os números de registo 2254787 e 2365187.
+[nome], ampicilina, pó p/ solução injectável, 250mg, embalagens de 1 e 100 unidades, com os números de registo [número] e [número]87.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento nas apresentações acima referidas.
 
-Assim, a pedido da firma Lab. Normal - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Ampicilina Sódica INJ, consubstanciada nos registos n.os 2254985, 2365385, 2255081, 2254886, 2365286, 2254787 e 2365187, e anular os respectivos registos no INFARMED.
+Assim, a pedido da firma Lab. Normal - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], consubstanciada nos registos n.os [número], [número], [número], [número], [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 16 de Março de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Maria do Rosário Sobral, vogal - Carlos Laranjeira Henriques, vogal.

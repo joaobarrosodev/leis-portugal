@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Declaração n.º 16/2000 (2.ª série) - AP. - Por despacho do conselho de admi
 
 Celebrados contratos de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo da alínea a) dos n.os 1 e 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com os auxiliares de acção médica e para produzirem efeitos às datas a seguir indicadas:
 
-Vítor Henrique Santos da Silva - 4 de Maio de 2000.
+[nome] - 4 de Maio de 2000.
 
-Maria Hortense da Silva Correia Neves - 4 de Maio de 2000.
+[nome] - 4 de Maio de 2000.
 
-Maria do Céu Marques da Cunha Rodrigues Pereira - 8 de Maio de 2000.
+[nome] - 8 de Maio de 2000.
 
 29 de Maio de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

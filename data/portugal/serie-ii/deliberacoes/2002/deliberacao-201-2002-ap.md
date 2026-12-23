@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 201/2002 - AP. - Por deliberação do conselho de administração desta Unidade Local de Saúde de 5 de Dezembro de 2001:
 
-Cristina Teresa Torrão de Carvalho Mesquita, fisioterapeuta de 1.ª classe - concedida a prorrogação de licença sem vencimento, por mais seis meses, a partir de 20 de Novembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], fisioterapeuta de 1.ª classe - concedida a prorrogação de licença sem vencimento, por mais seis meses, a partir de 20 de Novembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 7 de Dezembro de 2001. - O Vogal Executivo, Pedro Esteves.

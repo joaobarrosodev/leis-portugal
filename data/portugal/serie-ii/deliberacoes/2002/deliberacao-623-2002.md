@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Deliberação n.º 623/2002. - Considerando que a firma Farmácia Nova requereu,
 
 Argentit D12;
 
-Aranea Diadema D12;
+[nome] D12;
 
 Apis D3/Formica D3;
 
-Argentum Metallicum Praeparatum D20;
+[nome] D20;
 
 Apatit D8;
 
 Apatit/Phosphorus Comp. Infantil;
 
-Acidum Sulfuricum D3;
+[nome] D3;
 
-Apis/Rhus Toxicodendron Comp.
+Apis/[nome].
 
 Considerando que, de acordo com despacho superior de 22 de Dezembro de 1999 do vogal do conselho de administração do INFARMED, o prazo para entrega da documentação para instrução dos requerimentos de autorização de introdução no mercado terminava em 28 de Fevereiro de 2000.
 
@@ -112,18 +114,18 @@ Assim, ao abrigo do disposto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 94/9
 
 Argentit D12;
 
-Aranea Diadema D12;
+[nome] D12;
 
 Apis D3/Formica D3;
 
-Argentum Metallicum Praeparatum D20;
+[nome] D20;
 
 Apatit D8;
 
 Apatit/Phosphorus Comp. Infantil;
 
-Acidum Sulfuricum D3;
+[nome] D3;
 
-Apis/Rhus Toxicodendron Comp.
+Apis/[nome].
 
 30 de Março de 2002. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Rosário Sobral, vogal.

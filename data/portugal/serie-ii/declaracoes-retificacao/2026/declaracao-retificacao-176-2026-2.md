@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do artigo 174.º do Código do Procedimento Administrativo, aprovado 
 | N.º parcela | Proprietário(s) | Outros interessados | Área (m2) | Matriz (Freguesia de Palhaça) | N.º da descrição do registo predial |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rústico | Urbano |  |  |  |  |  |
-| 33 | Herdeiros de Mário Martins e mulher Elisabeta Rosa de Jesus LoureiroHorácio Loureiro Martins casado com Sandra Isabel Pinto Fernandes LoureiroMário Manuel Loureiro Martins, divorciado |  | 2.530,17 | 1146 |  | Não descrito |
+| 33 | Herdeiros de [nome] e mulher [nome] casado com [nome], divorciado |  | 2.530,17 | 1146 |  | Não descrito |
 
 A presente declaração de retificação tem efeitos retroativos à data da publicação da referida [Declaração (extrato) n.º 4/2026/2](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/4-2026-1038073213), não prejudicando os efeitos jurídicos da mesma.
 

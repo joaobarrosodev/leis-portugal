@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -464,7 +466,7 @@ j) Realizar os serviços de atendimento ao público e de reprografia.
 
 a) Gerir e operacionalizar o bar da sede da Turismo do Porto e Norte e Portugal, ER., assim como o Centro de Congressos;
 
-b) Garantir a limpeza e higienização das instalações que compõem o Castelo de Santiago da Barra, incluindo o espaço exterior envolvente.
+b) Garantir a limpeza e higienização das instalações que compõem o Castelo de [nome], incluindo o espaço exterior envolvente.
 
 ###### Artigo 11.º
 

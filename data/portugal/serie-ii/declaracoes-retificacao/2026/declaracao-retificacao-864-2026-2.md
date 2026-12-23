@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 864/2026/2
 
-Por despacho do reitor da Universidade Politécnica de Castelo Branco de 17 de setembro de 2026, é retificado o [Despacho (extrato) n.º 8292/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8292-2026-1140260355), de 1 de julho, publicado no Diário da República, 2.ª série, na parte relativa à área das provas públicas para atribuição do título de especialista requeridas pela candidata Ana Raquel Gonçalves de Barros.
+Por despacho do reitor da Universidade Politécnica de Castelo Branco de 17 de setembro de 2026, é retificado o [Despacho (extrato) n.º 8292/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8292-2026-1140260355), de 1 de julho, publicado no Diário da República, 2.ª série, na parte relativa à área das provas públicas para atribuição do título de especialista requeridas pela candidata [nome].
 
 Assim, onde se lê «Área de Fisiologia Clínica» deve ler-se «Área de Cardiopneumologia».
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,6 +130,6 @@ d) A Câmara Municipal de Palmela abandonar a intenção de elaborar o plano ref
 
 Não havendo intervenções, o presidente da mesa submete a proposta à votação, tendo sido aprovada por maioria, com uma abstenção do PSD. Aprovado em minuta.
 
-Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 24 horas do dia 25 de Setembro de 2001, tendo sido lavrada a presente acta, que eu, Maria Amélia Colaço Ludovina das Dores, redigi e subscrevi.
+Não havendo mais assuntos a tratar, deu-se por encerrada a sessão cerca das 24 horas do dia 25 de Setembro de 2001, tendo sido lavrada a presente acta, que eu, [nome], redigi e subscrevi.
 
 25 de Setembro de 2001. - Pela Assembleia Municipal de Palmela: (Assinaturas ilegíveis.)

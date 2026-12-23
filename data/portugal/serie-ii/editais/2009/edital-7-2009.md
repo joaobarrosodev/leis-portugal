@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Edital n.º 7/2009
 
-O Doutor António José Marques Guimarães Rodrigues, Professor Catedrático e Reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Catedrático no grupo disciplinar de Electrónica Industrial, da Escola de Engenharia da Universidade do Minho.
+O Doutor [nome], Professor Catedrático e Reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Catedrático no grupo disciplinar de Electrónica Industrial, da Escola de Engenharia da Universidade do Minho.
 
 Em conformidade com o disposto no Estatuto da Carreira Docente Universitária (E.C.D.U.) aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -145,15 +147,15 @@ IV - O júri do concurso, nomeado por despacho do Vice-Reitor tem a seguinte con
 
 Presidente - Reitor da Universidade do Minho
 
-Vogais - Prof. Doutor José Alfredo Ribeiro da Silva Matos, Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto.
+Vogais - Prof. [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto.
 
-Prof. Doutor Dinis Gomes Magalhães dos Santos, Professor Catedrático do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro.
+Prof. [nome], Professor Catedrático do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro.
 
-Prof. Doutor António Manuel da Cruz Serra, Professor Catedrático do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor Carlos Alberto Caridade Monteiro e Couto, Professor Catedrático do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
+Prof. [nome], Professor Catedrático do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
 
-Prof. Doutor João Luís Marques Pereira Monteiro, Professor Catedrático do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
+Prof. [nome], Professor Catedrático do Departamento de Electrónica Industrial da Escola de Engenharia da Universidade do Minho.
 
 V - Os critérios de avaliação e ordenação dos candidatos aprovados pelo júri, são os seguintes:
 

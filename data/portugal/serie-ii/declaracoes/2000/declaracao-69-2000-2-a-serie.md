@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 69/2000 (2.ª série)
 
-Declaração n.º 69/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Arganil, declarou a utilidade pública e atribui carácter urgente de uma parcela de terreno, com a área total de 33 575 m2, identificada na planta anexa, a destacar do prédio rústico inscrito na matriz predial sob o n.º 7029, sito no lugar do Chão do Adro, freguesia de Arganil, descrita na Conservatória do Registo Predial de Arganil sob o n.º 712, pertencente a Adelina Cortez Mota de Carvalho e confrontando a norte com estrada, a sul com a Câmara Municpal de Arganil, a nascente com a ribeira de Folques e a poente com a Câmara Municipal de Arganil e Armindo Jorge e outro.
+Declaração n.º 69/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Arganil, declarou a utilidade pública e atribui carácter urgente de uma parcela de terreno, com a área total de 33 575 m2, identificada na planta anexa, a destacar do prédio rústico inscrito na matriz predial sob o n.º [número], sito no lugar do Chão do Adro, freguesia de Arganil, descrita na Conservatória do Registo Predial de Arganil sob o n.º [número], pertencente a [nome] e confrontando a norte com estrada, a sul com a Câmara Municpal de Arganil, a nascente com a ribeira de Folques e a poente com a Câmara Municipal de [nome] e outro.
 
 A expropriação destina-se à execução da obra de arranjo urbanístico do Sub-Paço, no concelho de Arganil.
 

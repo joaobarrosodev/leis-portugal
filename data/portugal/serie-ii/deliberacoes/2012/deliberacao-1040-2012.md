@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ c) Casos de inutilidade superveniente.
 
 2 - A presente deliberação produz efeitos desde 14 de junho de 2012, data da tomada de posse do atual elenco da CADA.
 
-17 de julho de 2012 - Pedro Delgado Alves, membro - David Duarte, membro - Maria Eduarda Azevedo, membro - Paulo Moura Pinheiro, membro - João Perry da Câmara, membro - Antero Rôlo, membro - Artur Trindade, membro - Helena Delgado António, membro - José Renato Gonçalves, membro - António José Pimpão, presidente.
+17 de julho de 2012 - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - António José Pimpão, presidente.
 
 206271922

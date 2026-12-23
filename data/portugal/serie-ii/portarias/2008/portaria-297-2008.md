@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141130:por
 title: Portaria n.º 297/2008
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAED 076435-D Jorge Manuel Morgado Dinis
+summary: Promoção ao posto de COR do TCOR ENGAED [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ENGAED
 
 Coronel:
 
-TCOR ENGAED Q 076435-D Jorge Manuel Morgado Dinis - DI.
+TCOR ENGAED Q [número] [nome] - DI.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED 063577-E Vítor Paulo da Rocha Marques, verificada em 23 de Janeiro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED [número] [nome], verificada em 23 de Janeiro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 23 de Janeiro de 2008.
 

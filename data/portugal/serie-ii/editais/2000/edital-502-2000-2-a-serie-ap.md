@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ O presente Regulamento aplica-se a todos os prédios de carácter habitacional, 
 
 ###### Artigo 4.º — Da entidade gestora
 
-1 - A Câmara Municipal de Castro Marfim, como entidade gestora, fornecerá água potável para consumo doméstico, comercial, industrial e similares, de acordo com as normas técnicas e de qualidade definidas por lei.
+1 - A Câmara Municipal de [nome], como entidade gestora, fornecerá água potável para consumo doméstico, comercial, industrial e similares, de acordo com as normas técnicas e de qualidade definidas por lei.
 
 2 - Cabe à entidade gestora:
 

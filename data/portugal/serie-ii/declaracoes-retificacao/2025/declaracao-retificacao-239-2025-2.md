@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 3382/2025/2](https://diario
 
 Onde se lê:
 
-«Na sequência de procedimento concursal, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com Daniela de Jesus Cabral, para o exercício de funções na Escola Superior Agrária de Viseu do Instituto Politécnico de Viseu, com a categoria de Assistente Técnico, correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 15-11-2024, com um período experimental de 120 dias.»
+«Na sequência de procedimento concursal, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com [nome], para o exercício de funções na Escola Superior Agrária de Viseu do Instituto Politécnico de Viseu, com a categoria de Assistente Técnico, correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 15-11-2024, com um período experimental de 120 dias.»
 
 deve ler-se:
 
-«Na sequência de procedimento concursal, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com Daniela de Jesus Cabral, para o exercício de funções na Escola Superior Agrária de Viseu do Instituto Politécnico de Viseu, com a categoria de Assistente Técnico, correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 15-12-2024, com um período experimental de 120 dias.»
+«Na sequência de procedimento concursal, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com [nome], para o exercício de funções na Escola Superior Agrária de Viseu do Instituto Politécnico de Viseu, com a categoria de Assistente Técnico, correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 15-12-2024, com um período experimental de 120 dias.»
 
 12 de fevereiro de 2025. - A Administradora, Carla Arminda Resende Coimbra.
 

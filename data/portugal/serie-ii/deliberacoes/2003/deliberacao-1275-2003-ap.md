@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1275/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 12 de Agosto de 2003:
 
-Sandra Isabel Jorge Ferreira, Maria Clara Farinha Pereira, Maria de Fátima Rodrigues Silva, Maria da Graça Rito Almeida Mazarelo, Ana Paula Faria Banon Brás, Maria Lídia Ferreira Rocha Corado, Fernanda Maria Rodrigues Viola, Maria Lurdes Pereira Tomé Gomes e Delmira Celina Teixeira Batista, enfermeiros - autorizada a prorrogação de exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Setembro de 2003 a 28 de Fevereiro de 2004.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros - autorizada a prorrogação de exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Setembro de 2003 a 28 de Fevereiro de 2004.
 
 1 de Setembro de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

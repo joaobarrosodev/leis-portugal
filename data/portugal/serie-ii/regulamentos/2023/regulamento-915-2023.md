@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,7 +270,7 @@ w) Interrupção de serviço - Interrupção do serviço aos utilizadores, plane
 
 x) Lamas - Produto da decantação das águas residuais, tratadas ou não, originadas pelo funcionamento de tanques sépticos, de estações de tratamento de águas residuais ou de outras instalações similares para o tratamento de águas residuais;
 
-y) Marco de Incêndio - Órgão destinado ao combate a incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio;
+y) [nome] - Órgão destinado ao combate a incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio;
 
 z) Obras de alteração - Obras de que resultem a modificação das características físicas de uma edificação existente ou sua fração, designadamente, a respetiva estrutura resistente, o número de fogos ou divisões interiores, ou a natureza e cor dos materiais de revestimento exterior, sem aumento da área de pavimento ou de implantação ou da cércea;
 
@@ -452,7 +454,7 @@ i) Fornecer, instalar e manter em condições de utilização, os contadores, a 
 
 j) Promover a atualização tecnológica dos sistemas, nomeadamente, quando daí resulte um aumento da eficiência técnica e da qualidade ambiental.
 
-k) Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente, nos postos de atendimento e no sítio na Internet dos SMASPDL e da Câmara Municipal de Ponta Delgada.
+k) Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente, nos postos de atendimento e no sítio na Internet dos [nome] Municipal de Ponta Delgada.
 
 l) Assumir a responsabilidade da elaboração dos estudos e projetos necessários à implantação do sistema público de distribuição de água e de drenagem de águas residuais, de acordo com a legislação em vigor.
 

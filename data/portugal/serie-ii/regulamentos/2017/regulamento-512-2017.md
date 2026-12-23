@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ O artigo 241.º da Constituição da República Portuguesa habilita as autarquia
 
 A atribuição de prémios de educação e de bolsas de estudo é, também, uma forma de estimular a frequência de cursos superiores, melhorando o tecido económico do concelho e dotando-o de quadros técnicos superiores e contribuindo para um maior e mais equilibrado desenvolvimento social, económico e cultural;
 
-O Município de Lagos pretende dar continuidade à iniciativa da Fundação Dr. José Reis Júnior, como forma de homenagear o Ilustre Médico Lacobrigense Dr. José Reis Júnior, na filosofia de distinguir os melhores alunos do 6.º e 9.º ano de escolaridade, do Ensino Básico, do concelho de Lagos e estimular um melhor desempenho dos restantes colegas, através do reconhecimento público do esforço, do trabalho e do mérito inerentes à obtenção dos resultados escolares de excelência;
+O Município de Lagos pretende dar continuidade à iniciativa da Fundação Dr. José Reis Júnior, como forma de homenagear o Ilustre Médico Lacobrigense Dr. [nome], na filosofia de distinguir os melhores alunos do 6.º e 9.º ano de escolaridade, do Ensino Básico, do concelho de Lagos e estimular um melhor desempenho dos restantes colegas, através do reconhecimento público do esforço, do trabalho e do mérito inerentes à obtenção dos resultados escolares de excelência;
 
 Também a "Terras do Infante -Associação de Municípios", pretende associar-se e dar continuidade a esta iniciativa, distinguindo os melhores alunos do 12.º ano de escolaridade do Ensino Secundário;
 

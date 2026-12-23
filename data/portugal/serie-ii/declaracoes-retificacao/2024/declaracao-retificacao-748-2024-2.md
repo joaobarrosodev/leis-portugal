@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 1 - No n.º 1 onde se lê:
 
-"1 - A designação do Doutor Abel Avelino de Paiva e Silva, professor coordenador da Escola Superior de Saúde do Porto, como cocoordenador da Comissão Nacional de Coordenação da Rede Nacional de Cuidados Continuados Integrados, em representação da área governativa da saúde, com efeitos a 2 de setembro de 2024, para completar o mandato 2022-2024."
+"1 - A designação do Doutor [nome], professor coordenador da Escola Superior de Saúde do Porto, como cocoordenador da Comissão Nacional de Coordenação da Rede Nacional de Cuidados Continuados Integrados, em representação da área governativa da saúde, com efeitos a 2 de setembro de 2024, para completar o mandato 2022-2024."
 
 deve ler-se:
 
-"1 - A designação do Doutor Abel Avelino de Paiva e Silva, professor coordenador da Escola Superior de Enfermagem do Porto, como cocoordenador da Comissão Nacional de Coordenação da Rede Nacional de Cuidados Continuados Integrados, em representação da área governativa da saúde, com efeitos a 2 de setembro de 2024, para completar o mandato 2022-2024."
+"1 - A designação do Doutor [nome], professor coordenador da Escola Superior de Enfermagem do Porto, como cocoordenador da Comissão Nacional de Coordenação da Rede Nacional de Cuidados Continuados Integrados, em representação da área governativa da saúde, com efeitos a 2 de setembro de 2024, para completar o mandato 2022-2024."
 
 2 - No n.º 3 onde se lê:
 

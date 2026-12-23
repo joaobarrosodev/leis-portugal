@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3427/2005 - AP. - Por deliberação do conselho de administração de 12 de Agosto de 2005:
 
-Etelvina Martins Almeida Sousa Ferreira, técnica especialista de 1.ª classe - nomeada coordenadora da área de análises clínicas e saúde pública, ao abrigo do n.º 3 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a 1 de Setembro de 2005, pelo período de quatro anos, eventualmente renováveis. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de 1.ª classe - nomeada coordenadora da área de análises clínicas e saúde pública, ao abrigo do n.º 3 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a 1 de Setembro de 2005, pelo período de quatro anos, eventualmente renováveis. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Setembro de 2005. - A Vogal Executiva, Maria Regina Vieira.

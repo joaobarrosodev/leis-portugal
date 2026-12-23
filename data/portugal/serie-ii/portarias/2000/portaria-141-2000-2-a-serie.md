@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 141/2000 (2.ª série)
 
-Portaria n.º 141/2000 (2.ª série). - Considerando que, em 13 de Maio de 1997, o licenciado Manuel da Costa Azevedo, técnico superior de 1.ª classe da Direcção Regional do Ambiente - Norte, cessou funções de chefe de divisão na Direcção Regional do Ambiente e reúne os requisitos legais para acesso à categoria de técnico superior principal;
+Portaria n.º 141/2000 (2.ª série). - Considerando que, em 13 de Maio de 1997, o licenciado [nome], técnico superior de 1.ª classe da Direcção Regional do Ambiente - Norte, cessou funções de chefe de divisão na Direcção Regional do Ambiente e reúne os requisitos legais para acesso à categoria de técnico superior principal;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º do [Decreto-Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-1999-172108), de 22 de Junho:
 

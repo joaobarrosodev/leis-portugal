@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Em cumprimento do disposto na alínea b), do n.º 1 e do n.º 2, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, faz-se público que, na sequência do procedimento concursal comum para a constituição de relação jurídica de emprego público, tendo em vista o preenchimento de dois postos de trabalho, abertos através do [Aviso (extrato) n.º 9323/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9323-2026-1088735516), Diário da República, n.º 79, 2.ª série, de 23-04-2026, a Junta de Freguesia de Tangil celebrou os contratos de trabalho em funções públicas com os seguintes trabalhadores, com efeitos a partir de 01 de agosto de 2026:
 
-Ricardo Jorge Esteves de Sousa, na posição 1, nível 5 da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo; e,
+[nome], na posição 1, nível 5 da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo; e,
 
-Susana Raquel Lages Rodrigues, na posição 1, nível 5 da tabela remuneratória única da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas por tempo indeterminado.
+[nome], na posição 1, nível 5 da tabela remuneratória única da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas por tempo indeterminado.
 
 Os trabalhadores iniciam também o correspondente período experimental de acordo com o previsto na LTFP.
 

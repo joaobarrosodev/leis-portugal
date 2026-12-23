@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1484/2002
 
-Deliberação n.º 1484/2002. - A firma Schering-Plough Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Celestone retard, comprimido revestido, 1 mg, concedida em 3 de Setembro de 1971, consubstanciada na autorização com o registo n.º 9298117.
+Deliberação n.º 1484/2002. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Celestone retard, comprimido revestido, 1 mg, concedida em 3 de Setembro de 1971, consubstanciada na autorização com o registo n.º 9298117.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Celestone retard, comprimido revestido, 1 mg, na apresentação de blister de 30 unidades.
 

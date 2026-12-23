@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1451/2004. - Considerando que, de acordo com o n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o recrutamento dos titulares dos cargos de direcção intermédia, a que se reportam os n.os 1, 2 e 4 do artigo 2.º da mesma lei, deve ser efectuado de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao cargo a exercer;
 
-Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de directora do Serviço de Gestão Financeira e Orçamental, em comissão de serviço, pelo período de três anos, a licenciada Maria Armanda Morato Bravo Moura, com efeitos a partir de 18 de Novembro de 2004.
+Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de directora do Serviço de Gestão Financeira e Orçamental, em comissão de serviço, pelo período de três anos, a licenciada [nome], com efeitos a partir de 18 de Novembro de 2004.
 
 A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectivos do serviço e é dotada da necessária competência para o exercício do cargo, conforme é amplamente confirmado pelo curriculum vitae anexo.
 
@@ -96,64 +98,4 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Maria Armanda Morato Bravo Moura, nascida a [data].
-
-II - Habilitações literárias - licenciatura em Gestão de Empresas pelo Instituto Superior de Línguas e Administração de Lisboa.
-
-III - Formação profissional:
-
-Participação em diversos cursos, seminários e congressos e acções de formação nacionais e internacionais sobre os seguintes temas:
-
-Contabilidade geral e previsional;
-
-Prestação de contas na Administração Pública;
-
-Catálogo de aprovisionamento público da saúde;
-
-Gestão orçamental pública;
-
-Informática de gestão;
-
-Projectos de investimento;
-
-Gestão financeira e controlo de dinheiros públicos;
-
-Parcerias público-privadas;
-
-Financiamento dos hospitais.
-
-IV - Experiência profissional:
-
-1) Antiguidade na função pública - ingressou na função pública em 1996 como técnica superior de 2.ª classe;
-
-2) Categoria actual - técnica superior principal do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde desde Maio de 2002;
-
-3) Cargo desempenhado - chefe de divisão de Contabilidade do Serviço Financeiro desde Outubro de 2002;
-
-4) Responsável pela direcção do Serviço de Gestão Financeira e Orçamental desde 18 de Dezembro de 2002.
-
-V - No exercício das funções destacam-se as seguintes actividades relevantes:
-
-Acompanhamento da situação económico-financeira dos hospitais;
-
-Elaboração de publicações anuais do IGIF relativas à estatística do movimento assistencial e da contabilidade analítica;
-
-Preparação de dados para a elaboração do relatório do orçamento e contas do Serviço Nacional de Saúde;
-
-Colaboração no projecto de implementação do sistema de informação económico-financeira;
-
-Participação nos estudos de aperfeiçoamento do modelo de financiamento dos hospitais e de definição do valor anual a atribuir a cada hospital;
-
-Tratamento de informação relativa à contabilidade analítica para determinação anual dos preços dos grupos de diagnóstico homogéneos;
-
-Verificação e análise de orçamentos ordinários e alterações orçamentais;
-
-Tratamento de informação relativa às convenções internacionais;
-
-Desempenho das funções inerentes à direcção do Serviço Financeiro do Hospital de Santa Maria, desempenhando, entre outras, as funções de elaboração do projecto anual de orçamento e a conta de gerência do Hospital;
-
-Acompanhamento da execução do orçamento anual e respectivas alterações orçamentais;
-
-Dirigir e controlar a contabilidade, os registos patrimoniais e de caixa;
-
-Supervisionar o processamento de despesa e de todos os registos de contabilidade analítica.
+[…]

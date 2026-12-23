@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,12 +93,12 @@ Para os devidos efeitos se rectifica o [Despacho (extracto) n.º 20119/2008](htt
 
 Onde se lê:
 
-Rosa Rodrigues Dias Araújo - Assistente Administrativa do Quadro I do pessoal do Ministério dos Negócios Estrangeiros - pessoal administrativo.
+[nome] - Assistente Administrativa do Quadro I do pessoal do Ministério dos Negócios Estrangeiros - pessoal administrativo.
 
 Despacho do Secretário-Geral de 19 de Junho de 2008, provendo-a definitivamente, na categoria de Técnica.
 
 Deve lêr-se:
 
-Rosa Rodrigues Dias de Araújo - Técnica na área de tradução, do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros, afecto ao Consulado-geral de Portugal em Lyon, em regime de nomeação em comissão de serviço extraordinária, mediante reclassificação por Despacho do Secretário-Geral do Ministério dos Negócios Estrangeiros de 19 de Junho de 2008, é nomeada definitivamente na referida categoria e no mesmo quadro.
+[nome] - Técnica na área de tradução, do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros, afecto ao Consulado-geral de Portugal em Lyon, em regime de nomeação em comissão de serviço extraordinária, mediante reclassificação por Despacho do Secretário-Geral do Ministério dos Negócios Estrangeiros de 19 de Junho de 2008, é nomeada definitivamente na referida categoria e no mesmo quadro.
 
 19 de Janeiro de 2009. - O Director, Francisco Guerra Tavares.

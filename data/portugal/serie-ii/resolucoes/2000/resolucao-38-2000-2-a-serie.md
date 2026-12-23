@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Resolução n.º 38/2000 (2.ª série). - Nos termos do artigo 2.º do [Decreto-
 
 Assim, nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 277/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-1993-358127), de 10 de Agosto, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolveu aprovar a seguinte composição para o conselho de administração da Caixa Geral de Aposentações:
 
-Presidente - Dr. Alexandre Manuel de Pinho Sobral Torres.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. António Tomás Correia.
+Dr. [nome].
 
-Engenheiro Fernando Miguel Sequeira.
+Engenheiro [nome].
 
 A presente resolução produz efeitos desde 23 de Fevereiro de 2000.
 

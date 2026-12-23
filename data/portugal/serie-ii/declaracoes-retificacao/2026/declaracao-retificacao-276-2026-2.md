@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,27 +93,27 @@ Foi publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro
 
 Onde se lê:
 
-«Jaime Manuel Coelho Maia, Especialista Sistemas e Tecnologias de Informação, Grau 3, nível 1, técnico afeto ao Serviço de Tecnologias da Informação e Informática para exercer a função de Administrador da Plataforma»
+«[nome], Especialista Sistemas e Tecnologias de Informação, Grau 3, nível 1, técnico afeto ao Serviço de Tecnologias da Informação e Informática para exercer a função de Administrador da Plataforma»
 
 deve ler-se:
 
-«Jaime Manuel Coelho Maia, Especialista Sistemas e Tecnologias de Informação, para exercer a função de Administrador da Plataforma»
+«[nome], Especialista Sistemas e Tecnologias de Informação, para exercer a função de Administrador da Plataforma»
 
 Onde se lê:
 
-«Graça Maria Morei de Jesus, Dirigente Intermédio de 4.º Grau, afeta ao Serviço de Apoio Jurídico, Contraordenações e Execuções Fiscais para exercer a função de Gestão e Controlo de denúncias»
+«[nome], Dirigente Intermédio de 4.º Grau, afeta ao Serviço de Apoio Jurídico, Contraordenações e Execuções Fiscais para exercer a função de Gestão e Controlo de denúncias»
 
 deve ler-se:
 
-«Graça Maria Moreira de Jesus, Dirigente Intermédio de 4.º Grau, afeta ao Serviço de Apoio Jurídico, Contraordenações e Execuções Fiscais para exercer a função de Gestão e Controlo de denúncias»
+«[nome], Dirigente Intermédio de 4.º Grau, afeta ao Serviço de Apoio Jurídico, Contraordenações e Execuções Fiscais para exercer a função de Gestão e Controlo de denúncias»
 
 Onde se lê:
 
-«Marco Sérgio Gonçalves Santiago, Técnico Superior (área de Informática), afeto ao Serviço de Tecnologias da Informação e Informática»
+«[nome], Técnico Superior (área de Informática), afeto ao Serviço de Tecnologias da Informação e Informática»
 
 deve ler-se:
 
-«Marco Sérgio Gonçalves Santiago, Especialista Sistemas e Tecnologias de Informação, afeto ao Serviço de Tecnologias de Informação e Informática»
+«[nome], Especialista Sistemas e Tecnologias de Informação, afeto ao Serviço de Tecnologias de Informação e Informática»
 
 27 de fevereiro de 2026. - O Presidente da Câmara, Jorge Eduardo Ferreira Sampaio.
 

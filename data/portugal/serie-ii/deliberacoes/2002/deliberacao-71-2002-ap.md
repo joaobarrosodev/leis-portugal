@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 71/2002 - AP. - Por deliberação de 25 de Outubro de 2001 do conselho de administração:
 
-Célia Maria Carvas de Almeida Santos Braga - celebrado contrato de trabalho a termo certo, por quatro meses, com início em 8 de Novembro de 2001, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções correspondentes à categoria de auxiliar de acção médica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome] - celebrado contrato de trabalho a termo certo, por quatro meses, com início em 8 de Novembro de 2001, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções correspondentes à categoria de auxiliar de acção médica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 22 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

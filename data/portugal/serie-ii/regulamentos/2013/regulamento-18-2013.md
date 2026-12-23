@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,6 +335,6 @@ São revogadas todas as anteriores disposições que regulem sobre a matéria do
 
 O presente regulamento entra em vigor no 1.º dia do mês de janeiro de 2013.
 
-3 de janeiro de 2013. - O Membro do Conselho de Gestão, Prof. Miguel de Ayala Botto.
+3 de janeiro de 2013. - O Membro do Conselho de Gestão, Prof. [nome].
 
 206651326

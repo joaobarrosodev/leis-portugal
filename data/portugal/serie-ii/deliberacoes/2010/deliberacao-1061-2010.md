@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Requalificação do Parque do Calvário;
 
 Execução de oito polidesportivos no concelho;
 
-Requalificação da Estrada Municipal 565 (ligação Mões-Moita);
+Requalificação da Estrada [morada] (ligação Mões-Moita);
 
 Requalificação do arruamento principal em mosteiro de Cabril;
 
@@ -182,7 +184,7 @@ O Plano Director Municipal em vigor previa a intervenção em 174 estradas e cam
 
 Em 15 anos foram levadas a efeito intervenções em 73 vias de comunicação, correspondente apenas a 42 % das intervenções previstas no Plano;
 
-Foi levada a efeito a construção da Auto-Estrada A24 que atravessou o concelho de norte a sul numa extensão de 24,4 km, com cinco nós de acesso no município, um dos quais a norte, no limite com o município de Lamego;
+Foi levada a efeito a construção da Auto-Estrada [morada] que atravessou o concelho de norte a sul numa extensão de 24,4 km, com cinco nós de acesso no município, um dos quais a norte, no limite com o município de Lamego;
 
 A infra-estrutura rodoviária da A24, implantada com os cinco nós no município, veio alterar a estrutura rodoviária existente e obrigar à reformulação das respectivas ligações.
 

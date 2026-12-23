@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 388/2002 (2.ª série) - AP
 
-Edital n.º 388/2002 (2.ª série) - AP. - Celso Manuel Gomes Ferreira, vice-presidente da Câmara Municipal do concelho de Paredes:
+Edital n.º 388/2002 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal do concelho de Paredes:
 
 Faz público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e na sequência da deliberação tomada pela Câmara Municipal em reunião ordinária realizada em 12 de Junho de 2002, encontra-se em apreciação pública, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, o projecto de Regulamento ATL do Bairro O Sonho, que a seguir se publica.
 
@@ -120,7 +122,7 @@ Localidade - Bairro O Sonho.
 
 Freguesia - Madalena.
 
-Telefone: 255788800; fax: 255782155.
+Telefone: [número]; fax: [número].
 
 2 - Natureza jurídica - autárquico.
 

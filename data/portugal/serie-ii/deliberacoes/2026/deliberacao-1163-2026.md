@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180100067:por
 title: Deliberação n.º 1163/2026
 short_title: null
-summary: Designação do Doutor Pedro Luís Borralho Aboim Brito como chefe da Divisão de Oceanografia e Ambiente Marinho.
+summary: Designação do Doutor [nome] como chefe da Divisão de Oceanografia e Ambiente Marinho.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1163/2026
 
-1 - Nos termos e para os efeitos no disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública - aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual - torna -se público que, na sequência do procedimento aberto através do [Aviso (extrato) n.º 19785/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19785-2026-1155718948), publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto e publicitado na BEP sob a oferta OE202608/0354, foi nomeado o Doutor Pedro Luís Borralho Aboim Brito, como Chefe da Divisão Oceanografia e Ambiente Marinho.
+1 - Nos termos e para os efeitos no disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública - aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual - torna -se público que, na sequência do procedimento aberto através do [Aviso (extrato) n.º 19785/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19785-2026-1155718948), publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto e publicitado na BEP sob a oferta OE202608/0354, foi nomeado o Doutor [nome], como Chefe da Divisão Oceanografia e Ambiente Marinho.
 
 2 - O júri considerou que o ora designado possui o perfil e a experiência necessária e adequada ao desempenho das funções de Chefe de Divisão de Oceanografia e Ambiente Marinho, cargo de Dirigente Intermédio de 2.º grau.
 
@@ -98,7 +100,7 @@ validation:
 
 4 - Em cumprimento do disposto no n.º 11 do citado preceito legal, publicita-se a nota relativa ao currículo académico e profissional do designado:
 
-Nome: Pedro Luís Borralho Aboim Brito.
+Nome: [nome].
 
 Habilitações Académicas:
 
@@ -106,7 +108,7 @@ Doutoramento em Ciências do Mar (Aprovado com Distinção e Louvor), Faculdade 
 
 Licenciatura em Biotecnologia e Biologia Marinha (14 valores), Escola Superior de Tecnologia do Mar/Instituto Politécnico de Leiria, Peniche, Portugal, 2005;
 
-Mestrado (MSc) em Applied Fish Biology (Approved), University of Plymouth, Plymouth, Reino Unido, 1994;
+Mestrado (MSc) em [nome] (Approved), University of Plymouth, Plymouth, Reino Unido, 1994;
 
 Bacharelato em Biotecnologia - Ramo Biotecnologia (14 valores), Instituto Superior de Humanidades e Tecnologias, 1992.
 

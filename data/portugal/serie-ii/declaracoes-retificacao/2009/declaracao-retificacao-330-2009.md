@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 330/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32762-AE/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/32762-ae-2008-1713191), publicado no Diário da República n.º 252, 2.ª série, 3.º suplemento, parte C, de 31 de Dezembro, rectifica-se que onde se lê «Georgina Jorge Pinto» deve ler-se «Georgina Pinto Jorge».
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32762-AE/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/32762-ae-2008-1713191), publicado no Diário da República n.º 252, 2.ª série, 3.º suplemento, parte C, de 31 de Dezembro, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 16 de Janeiro de 2009. - A Subinspectora-Geral, Isabel Maria Canha Delgado Figueiredo Vilar.

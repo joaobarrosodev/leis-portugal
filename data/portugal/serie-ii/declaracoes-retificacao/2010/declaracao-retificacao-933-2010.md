@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Estatuto Disciplinar dos Trabalhadores que exercem Funções Públicas - [Lei n.
 
 Bibliografia recomendada na área da cultura:
 
-Pires, Maria Laura Bettencourt. 2004. Teorias da Cultura. Lisboa: Universidade Católica Portuguesa;
+Pires, [nome]. 2004. Teorias da Cultura. Lisboa: Universidade Católica Portuguesa;
 
 Cuche, Denys. 1999. Noção de Cultura nas Ciências Sociais. Lisboa: Fim de Século.
 

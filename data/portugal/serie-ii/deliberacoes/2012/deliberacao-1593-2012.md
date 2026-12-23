@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ f) Observatório da Habitação e da Reabilitação Urbana;
 
 g) Gabinete de Sistemas de Informação.
 
-1.2 - Vogal do Conselho Diretivo, licenciada Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira:
+1.2 - Vogal do Conselho Diretivo, licenciada [nome]:
 
 a) Direção de Gestão Financeira;
 
@@ -127,7 +129,7 @@ c) Gabinete de Comunicação e Assessoria, na parte relacionada com o planeament
 
 d) Sistema de Informação para o Património Arquitetónico.
 
-1.3 - Vogal do Conselho Diretivo, arquiteto Luís Maria Vieira Pereira Roxo Gonçalves:
+1.3 - Vogal do Conselho Diretivo, arquiteto [nome]:
 
 a) Direção de Financiamentos e Programas, exceto o Departamento de Incentivos ao Arrendamento;
 
@@ -163,11 +165,11 @@ b) Vogais do Conselho Diretivo: 100.000 (euro).
 
 8 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, Arq. Vítor Manuel Roque Martins dos Reis, será substituído nas suas faltas, ausências e impedimentos pelo Vogal, Arq. Luís Maria Vieira Pereira Roxo Gonçalves e, na ausência deste, pela Vogal Dra. Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira;
+a) O Presidente do Conselho Diretivo, Arq. Vítor Manuel Roque Martins dos Reis, será substituído nas suas faltas, ausências e impedimentos pelo Vogal, Arq. [nome] e, na ausência deste, pela Vogal Dra. [nome];
 
-b) O Vogal do Conselho Diretivo, Arq. Luís Maria Vieira Pereira Roxo Gonçalves, será substituído nas suas faltas, ausência e impedimentos pelo Presidente, Arq. Vítor Manuel Roque Martins dos Reis e, na ausência deste, pela Vogal Dra. Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira.
+b) O Vogal do Conselho Diretivo, Arq. [nome], será substituído nas suas faltas, ausência e impedimentos pelo Presidente, Arq. Vítor Manuel Roque Martins dos Reis e, na ausência deste, pela Vogal Dra. [nome].
 
-c) A Vogal do Conselho Diretivo, Dra. Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira, será substituída nas suas faltas, ausências e impedimentos pelo Vogal, Arq. Luís Maria Vieira Pereira Roxo Gonçalves e, na ausência deste, pelo Presidente, Arq. Vítor Manuel Roque Martins dos Reis.
+c) A Vogal do Conselho Diretivo, Dra. [nome], será substituída nas suas faltas, ausências e impedimentos pelo Vogal, Arq. [nome] e, na ausência deste, pelo Presidente, Arq. Vítor Manuel Roque Martins dos Reis.
 
 9 - A presente deliberação produz efeitos desde o dia 4 de outubro de 2012, ficando, como tal, ratificados todos os atos praticados desde essa data pelos identificados membros do Conselho Diretivo do IHRU nos termos da distribuição de pelouros e das competências ora delegadas.
 

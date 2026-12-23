@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ validation:
 
 # Deliberação n.º 1168/2008
 
-I - Na sequência da entrada em vigor do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, o Conselho de Directivo deliberou subdelegar em cada um dos seus membros, licenciados António Manuel Gomes Branco, presidente, Maria de Lourdes Caixaria Bastos, vice-presidente, Ana Maria dos Santos Pereira Nunes, vogal, António Norberto da Costa Carregal Queiroz, vogal e Carlos Manuel Nogueira da Canhota, vogal, ao abrigo dos artigos 36.º e 37.º do Código de Procedimento Administrativo as competências que lhe foram subdelegadas pelo Secretário de Estado da Saúde, através dos despachos n.º s 15 177/2006, de 26 de Junho, publicado no Diário da República, 2.ª Série, n.º 135, de 14 de Julho de 2006, e 4449/2007, de 14 de Fevereiro, publicado no Diário da República, 2.ª Série, n.º 50, de 12 de Março e pela Secretária de Estado Adjunta e da Saúde, através dos Despachos n.º s 16 464/2006, de 21 de Julho, publicado no Diário da República, 2.ª Série, n.º 156, de 14 de Agosto, e 6650/2007, 14 de Fevereiro, publicado no Diário da República, 2.ª Série, n.º 67, de 4 de Abril, relativamente aos poderes para a prática dos seguintes actos:
+I - Na sequência da entrada em vigor do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, o Conselho de Directivo deliberou subdelegar em cada um dos seus membros, licenciados [nome], presidente, [nome], vice-presidente, [nome], vogal, [nome], vogal e [nome], vogal, ao abrigo dos artigos 36.º e 37.º do Código de Procedimento Administrativo as competências que lhe foram subdelegadas pelo Secretário de Estado da Saúde, através dos despachos n.º s 15 177/2006, de 26 de Junho, publicado no Diário da República, 2.ª Série, n.º 135, de 14 de Julho de 2006, e 4449/2007, de 14 de Fevereiro, publicado no Diário da República, 2.ª Série, n.º 50, de 12 de Março e pela Secretária de Estado Adjunta e da Saúde, através dos Despachos n.º s 16 464/2006, de 21 de Julho, publicado no Diário da República, 2.ª Série, n.º 156, de 14 de Agosto, e 6650/2007, 14 de Fevereiro, publicado no Diário da República, 2.ª Série, n.º 67, de 4 de Abril, relativamente aos poderes para a prática dos seguintes actos:
 
 1 - No âmbito da gestão interna dos recursos humanos:
 
@@ -201,7 +203,7 @@ I - Na sequência da entrada em vigor do [Decreto-Lei n.º 222/2007](https://dia
 
 4 - Nos termos da presente deliberação ficam ratificados todos os actos que, no âmbito dos poderes agora subdelegados no ponto I, tenham sido praticados pelos referidos dirigentes desde 1 de Junho de 2007.
 
-II - O Conselho de Directivo deliberou ainda subdelegar em cada um dos seus membros, licenciados António Manuel Gomes Branco, presidente, Maria de Lourdes Caixaria Bastos, vice-presidente, Ana Maria dos Santos Pereira Nunes, vogal, António Norberto da Costa Carregal Queiroz, vogal e Carlos Manuel Nogueira da Canhota, vogal, ao abrigo dos artigos 36.º e 37.º do Código de Procedimento Administrativo as competências que lhe foram subdelegadas pelo Secretário de Estado da Saúde, através do despacho n.º 25 480/2007, de 22 de Outubro, publicado no Diário da República, 2.ª Série, n.º 215, de 8 de Novembro:
+II - O Conselho de Directivo deliberou ainda subdelegar em cada um dos seus membros, licenciados [nome], presidente, [nome], vice-presidente, [nome], vogal, [nome], vogal e [nome], vogal, ao abrigo dos artigos 36.º e 37.º do Código de Procedimento Administrativo as competências que lhe foram subdelegadas pelo Secretário de Estado da Saúde, através do despacho n.º 25 480/2007, de 22 de Outubro, publicado no Diário da República, 2.ª Série, n.º 215, de 8 de Novembro:
 
 1 - No âmbito da gestão interna dos recursos humanos:
 

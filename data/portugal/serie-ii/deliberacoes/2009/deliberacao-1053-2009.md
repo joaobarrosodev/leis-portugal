@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1822053:por
 title: Deliberação n.º 1053/2009
 short_title: null
-summary: Equiparação a bolseiro da Dr.ª Patrícia Mendes
+summary: Equiparação a bolseiro da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 25.03.2009:
 
-Patrícia Carla Martins Ramos Mendes, Assistente Hospitalar deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 16.03.2009 a 15.03.2011, para Ciclo de estudos especiais de Nefrologia Pediátrica, no Hospital de Santa Maria
+[nome], Assistente Hospitalar deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 16.03.2009 a 15.03.2011, para Ciclo de estudos especiais de Nefrologia Pediátrica, no Hospital de Santa Maria
 
-26 de Março de 2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+26 de Março de 2009. - A Técnica Superior, [nome].
 
 201632655

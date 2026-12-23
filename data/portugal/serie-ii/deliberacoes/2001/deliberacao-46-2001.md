@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 46/2001
 
-Deliberação n.º 46/2001. - A sociedade Pierre Fabre Médicament Portugal, Lda., é titular da autorização de introdução no mercado do medicamento Flogar, cápsulas, em embalagens de 10 unidades, e comprimidos, em embalagens de 20 e 60 unidades, com a dosagem de 200 mg, consubstanciada na autorização com os números de registo 8564005, 95054200 e 9505412.
+Deliberação n.º 46/2001. - A sociedade [nome], Lda., é titular da autorização de introdução no mercado do medicamento Flogar, cápsulas, em embalagens de 10 unidades, e comprimidos, em embalagens de 20 e 60 unidades, com a dosagem de 200 mg, consubstanciada na autorização com os números de registo 8564005, 95054200 e 9505412.
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Flogar, cápsulas, em embalagens de 10 unidades, e comprimidos, em embalagens de 20 e 60 unidades, com a dosagem de 200 mg.
 
-Assim a pedido da sociedade Pierre Fabre Médicament Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Flogar, cápsulas, em embalagens de 10 unidades e comprimidos, em embalagens de 20 e 60 unidades, com a dosagem de 200 mg, consubstanciada na autorização com os números de registo 8564005, 95054200 e 9505412, e anular o respectivo registo no INFARMED.
+Assim a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Flogar, cápsulas, em embalagens de 10 unidades e comprimidos, em embalagens de 20 e 60 unidades, com a dosagem de 200 mg, consubstanciada na autorização com os números de registo 8564005, 95054200 e 9505412, e anular o respectivo registo no INFARMED.
 
 17 de Novembro de 2000. - O Conselho de Administração: (Assinaturas ilegíveis.)

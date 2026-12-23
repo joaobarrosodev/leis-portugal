@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2149955:por
 title: Portaria n.º 51/2010
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG RHL-OFI 136635-B Nuno Miguel Ferreira Pireza
+summary: Promoção ao posto de [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 136635 B Nuno Miguel Ferreira Pireza, DINST.
+[nome] [número] B [nome], DINST.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF RHL-OFI 133019-F José do Carmo Cândido de Brito do CFMTFA.
+Fica colocado na lista de antiguidade imediatamente à esquerda do [nome] [número] [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 25 de Julho de 2009.
 
-Ministério da Defesa Nacional, 2 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 2 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202777486

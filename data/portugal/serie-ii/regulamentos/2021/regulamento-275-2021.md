@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Torna-se necessário encontrar novos instrumentos que permitam atribuir apoios s
 
 Para satisfazer, dentro do possível, esta necessidade republica-se o Regulamento do Fundo de Apoio Social, com objetivo de o dotar de âmbito mais amplo e de instrumentos mais ágeis e atuais, criando novos mecanismos de apoio aos estudantes, que permitam ajudar em particular os alunos que ficam de fora da atribuição de bolsas da DGES, mas perto do limiar dessas bolsas ou que comprovadamente necessitem de apoio por razões resultantes do contexto socioeconómico do país e da situação familiar em que se encontrem.
 
-Assim, ouvido o Colégio de Diretores e o Conselho de Estudantes, o Reitor da UNL, Professor Doutor João Sàágua, revogou o Regulamento do Fundo de Apoio Social dos Serviços de Acção Social da UNL, publicado com o [Despacho n.º 14680/2016](https://diariodarepublica.pt/dr/detalhe/despacho/14680-2016-105308382) no Diário da República, 2.ª série, n.º 232, de 5 de dezembro de 2016, e em Conselho de Ação Social de dia 9 de março, que preside, aprovou o presente regulamento.
+Assim, ouvido o Colégio de Diretores e o Conselho de Estudantes, o Reitor da UNL, Professor Doutor [nome], revogou o Regulamento do Fundo de Apoio Social dos Serviços de Acção Social da UNL, publicado com o [Despacho n.º 14680/2016](https://diariodarepublica.pt/dr/detalhe/despacho/14680-2016-105308382) no Diário da República, 2.ª série, n.º 232, de 5 de dezembro de 2016, e em Conselho de Ação Social de dia 9 de março, que preside, aprovou o presente regulamento.
 
 9 de março de 2021. - A Administradora Executiva dos Serviços de Ação Social da Universidade Nova de Lisboa (SASNOVA), Paula Machado.
 
@@ -276,7 +278,7 @@ As bolSASnova vêm dar uma resposta ágil e flexível aos alunos que precisam de
 
 Com a criação destas bolsas a NOVA promove uma importante medida de apoio ao talento e de abertura ao exterior, apelando ao apoio da sociedade civil, nomeadamente dos alunos ex-bolseiros bem-sucedidos, cuja vida escolar foi em parte financiada por bolsas atribuídas pelos SASNOVA.
 
-Assim, ouvido o Colégio de Diretores, o Conselho de Estudantes e o Conselho de Ação Social, o Reitor, Professor Doutor João Sàágua, aprovou o Regulamento de Bolsas dos Serviços de Ação Social da Universidade Nova de Lisboa.
+Assim, ouvido o Colégio de Diretores, o Conselho de Estudantes e o Conselho de Ação Social, o Reitor, Professor Doutor [nome], aprovou o Regulamento de Bolsas dos Serviços de Ação Social da Universidade Nova de Lisboa.
 
 9 de março de 2021. - A Administradora Executiva dos Serviços de Ação Social da Universidade Nova de Lisboa (SASNOVA), Paula Machado.
 

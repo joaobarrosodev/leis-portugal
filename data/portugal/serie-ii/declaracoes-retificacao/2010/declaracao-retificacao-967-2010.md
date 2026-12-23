@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,9 +129,9 @@ deve ler-se:
 
 1 - Ao abrigo e nos termos conjugados do disposto no n.º 3 do artigo 19.º, na alínea h) do n.º 1 do artigo 25.º e no n.º 2 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção atribuída pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, são renovadas por confirmação as comissões de serviço dos seguintes titulares de cargos de direcção superior de 2.º grau dos serviços do Ministério da Educação até ao termo do triénio respectivo:
 
-Mestre Sandra Isabel Silva Pereira, nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do [Despacho n.º 1927/2008](https://diariodarepublica.pt/dr/detalhe/despacho/1927-2008-1260692), de 7 de Janeiro, publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008.
+Mestre [nome], nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do [Despacho n.º 1927/2008](https://diariodarepublica.pt/dr/detalhe/despacho/1927-2008-1260692), de 7 de Janeiro, publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008.
 
-Licenciada Anabela Barreira Antunes Serrão, nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do [Despacho n.º 20553/2009](https://diariodarepublica.pt/dr/detalhe/despacho/20553-2009-983404), de 4 de Setembro, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009.»
+Licenciada [nome], nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do [Despacho n.º 20553/2009](https://diariodarepublica.pt/dr/detalhe/despacho/20553-2009-983404), de 4 de Setembro, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009.»
 
 deve ler-se:
 
@@ -137,7 +139,7 @@ deve ler-se:
 
 1 - Ao abrigo e nos termos conjugados do disposto no n.º 3 do artigo 19.º, na alínea h) do n.º 1 do artigo 25.º e no n.º 2 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção atribuída pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, é renovada por confirmação a comissão de serviço do seguinte titular de cargo de direcção superior de 2.º grau dos serviços do Ministério da Educação até ao termo do triénio respectivo:
 
-Mestre Sandra Isabel Silva Pereira - nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do despacho n.º 1927/2008, de 7 de Janeiro, publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008.»
+Mestre [nome] - nomeada em comissão de serviço para o cargo de directora-adjunta do Gabinete de Avaliação Educacional, do Ministério da Educação, nos termos do despacho n.º 1927/2008, de 7 de Janeiro, publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008.»
 
 7 de Maio de 2010. - A Chefe do Gabinete, Helena Caniço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 28 de Março de 2007, foi autorizada a acumulação de funções privadas aos seguintes funcionários do quadro de pessoal do Hospital São Paulo - Serpa:
 
-Isabel Maria Sevinate Espinho, técnica superior de 2.ª classe de serviço social, na área da formação.
+[nome], técnica superior de 2.ª classe de serviço social, na área da formação.
 
-Maria Teresa Vilão, enfermeira graduada na Clínica Diagnósticos, Ferreira do Alentejo, Dr. Fernando Teixeira, S. A.
+[nome], enfermeira graduada na Clínica Diagnósticos, Ferreira do Alentejo, Dr. [nome], S. A.
 
-Ana Paula Mira Justo Corro Safara, enfermeira graduada na Santa Casa da Misericórdia de Serpa.
+[nome], enfermeira graduada na Santa Casa da Misericórdia de Serpa.
 
-Carla Sofia Farinha Pinheiro, técnica de 2.ª classe de dietética, na área da formação.
+[nome], técnica de 2.ª classe de dietética, na área da formação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

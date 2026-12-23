@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 O Bairro Estrela d'Ouro é um dos exemplares mais significativos dos conjuntos habitacionais de caráter económico erguidos em Lisboa. A sua edificação na Graça, então uma das zonas de expansão da cidade, insere-se num movimento construtivo destinado a ultrapassar a carência de alojamento de baixa renda na capital.
 
-Construído em 1908, foi planificado pelo arquiteto Norte Júnior. Merecem destaque a sua dimensão e organização espacial, com pequenas estruturas habitacionais dispostas em banda e ligadas por ruas e pátios, integrando galerias e escadarias exteriores em ferro. Sobressai igualmente o programa decorativo, em particular os painéis de azulejo policromo alusivos ao encomendante e ao nome do bairro.
+Construído em 1908, foi planificado pelo arquiteto [nome]. Merecem destaque a sua dimensão e organização espacial, com pequenas estruturas habitacionais dispostas em banda e ligadas por ruas e pátios, integrando galerias e escadarias exteriores em ferro. Sobressai igualmente o programa decorativo, em particular os painéis de azulejo policromo alusivos ao encomendante e ao nome do bairro.
 
-O conjunto integra ainda a residência do proprietário, a Vivenda Rosalina, com capela e jardim interior, e o edifício do antigo Royal Cine, o primeiro cinema sonoro em Portugal.
+O conjunto integra ainda a residência do proprietário, a [nome], com capela e jardim interior, e o edifício do antigo Royal Cine, o primeiro cinema sonoro em Portugal.
 
 A classificação do Bairro Estrela d'Ouro reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio do respetivo criador, a sua concepção arquitectónica e urbanística e a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 

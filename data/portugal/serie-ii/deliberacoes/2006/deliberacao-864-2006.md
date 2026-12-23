@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 864/2006
 
-Deliberação n.º 864/2006. - A firma Sociedade J. Neves, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Prolixan 600, Comprimido Revestido a 600 mg, concedida em 17 de Junho de 1986, consubstanciada na autorização com os registos n.os 4531893, 4531992, 5455597, 9642520 e 9642512, requereu ao INFARMED a revogação da mesma, conforme ofício de 4 de Abril de 2006.
+Deliberação n.º 864/2006. - A firma Sociedade [nome], Lda., titular da autorização de introdução no mercado (AIM) do medicamento Prolixan 600, Comprimido Revestido a 600 mg, concedida em 17 de Junho de 1986, consubstanciada na autorização com os registos n.os 4531893, 4531992, 5455597, 9642520 e 9642512, requereu ao INFARMED a revogação da mesma, conforme ofício de 4 de Abril de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

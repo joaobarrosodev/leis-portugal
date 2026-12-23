@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 874/2002. - Por deliberação de 1 de Abril de 2002 do conselho directivo:
 
-Paula Alexandra Rebelo Serafim e Ana Paula Duarte Simões, assistentes administrativas vinculadas ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 8 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes administrativas vinculadas ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 8 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Abril de 2002. - Pelo Director de Recursos Humanos, (Assinatura ilegível.)

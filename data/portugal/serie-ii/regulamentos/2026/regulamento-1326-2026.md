@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180100289:por
 title: Regulamento n.º 1326/2026
 short_title: null
-summary: Regulamento para a Atribuição de Bolsas de Investigação ao abrigo do Programa «Bridge Fellowships ITQB NOVA».
+summary: Regulamento para a Atribuição de Bolsas de Investigação ao abrigo do Programa «[nome] NOVA».
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Regulamento n.º 1326/2026
 
-Regulamento para a Atribuição de Bolsas de Investigação ao abrigo do Programa «Bridge Fellowships ITQB NOVA»
+Regulamento para a Atribuição de Bolsas de Investigação ao abrigo do Programa «[nome] NOVA»
 
 Preâmbulo
 
-Com o objetivo de atrair e reter os futuros cientistas mais promissores, o ITQB NOVA cria o Programa “Bridge Fellowships ITQB NOVA”, um apoio financeiro a conceder, sob a forma de bolsas de investigação, para mestres que desejem continuar os seus estudos de doutoramento num dos programas doutorais do Instituto.
+Com o objetivo de atrair e reter os futuros cientistas mais promissores, o ITQB NOVA cria o Programa “[nome] NOVA”, um apoio financeiro a conceder, sob a forma de bolsas de investigação, para mestres que desejem continuar os seus estudos de doutoramento num dos programas doutorais do Instituto.
 
 A principal via de financiamento de estudantes de doutoramento em Portugal é o concurso nacional de bolsas individuais pela instituição responsável pelo financiamento da ciência em Portugal. Painéis de peritos selecionam os melhores candidatos para a atribuição de uma bolsa com duração até quatro anos, que permite ao estudante dedicar-se a tempo inteiro ao trabalho de investigação durante o doutoramento.
 
@@ -114,11 +116,11 @@ No âmbito deste Programa, os estudantes terão ainda como missão participar de
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as regras para a candidatura, seleção, atribuição e acompanhamento de bolsas de investigação no âmbito do Programa “Bridge Fellowships ITQB NOVA”.
+O presente regulamento estabelece as regras para a candidatura, seleção, atribuição e acompanhamento de bolsas de investigação no âmbito do Programa “[nome] NOVA”.
 
 ###### Artigo 2.º — Tipo, número, valor e duração das bolsas
 
-1 - As bolsas atribuídas no âmbito do Programa “Bridge Fellowships ITQB NOVA” obedecem ao disposto no Regulamento de Bolsas de Investigação da Universidade NOVA de Lisboa (NOVA), conforme Despacho n.º 9484/2023 do Reitor, de 14 de setembro.
+1 - As bolsas atribuídas no âmbito do Programa “[nome] NOVA” obedecem ao disposto no Regulamento de Bolsas de Investigação da Universidade NOVA de Lisboa (NOVA), conforme Despacho n.º 9484/2023 do Reitor, de 14 de setembro.
 
 2 - O número de bolsas de investigação a atribuir em cada edição e o prazo de candidatura serão definidos em edital próprio.
 
@@ -128,13 +130,13 @@ O presente regulamento estabelece as regras para a candidatura, seleção, atrib
 
 ###### Artigo 3.º — Elegibilidade
 
-1 - Podem candidatar-se ao Programa “Bridge Fellowships ITQB NOVA” cidadãos portugueses e estrangeiros que possuam o grau de mestre numa das áreas científicas do ITQB NOVA ou áreas afins.
+1 - Podem candidatar-se ao Programa “[nome] NOVA” cidadãos portugueses e estrangeiros que possuam o grau de mestre numa das áreas científicas do ITQB NOVA ou áreas afins.
 
 2 - Estudantes sem o grau de mestre na altura da candidatura, mas com legítimas expectativas de concluir o mestrado até 31 de dezembro do ano civil anterior ao período da bolsa, poderão também candidatar-se.
 
 3 - A bolsa a atribuir a candidatos na situação descrita no ponto anterior só poderá ser contratualizada mediante a entrega de comprovativo da conclusão do grau de mestre.
 
-4 - Não são elegíveis candidatos que tenham beneficiado de uma bolsa nas edições anteriores do Programa “Bridge Fellowships ITQB NOVA”.
+4 - Não são elegíveis candidatos que tenham beneficiado de uma bolsa nas edições anteriores do Programa “[nome] NOVA”.
 
 5 - Os candidatos deverão ser fluentes em língua inglesa, falada e escrita.
 
@@ -144,7 +146,7 @@ O presente regulamento estabelece as regras para a candidatura, seleção, atrib
 
 1 - A contratualização da bolsa pressupõe a associação entre o estudante e um Laboratório do ITQB NOVA, o que requer a aceitação do estudante pelo respetivo coordenador, que assumirá o papel de orientador durante o período da bolsa.
 
-2 - Todos os laboratórios do ITQB NOVA podem propor temas de investigação para as bolsas no âmbito do Programa “Bridge Fellowships ITQB NOVA”, ficando limitados a um tema por edição.
+2 - Todos os laboratórios do ITQB NOVA podem propor temas de investigação para as bolsas no âmbito do Programa “[nome] NOVA”, ficando limitados a um tema por edição.
 
 3 - Os temas disponíveis em cada edição, incluindo uma breve descrição dos mesmos, são disponibilizados previamente aos candidatos.
 
@@ -152,11 +154,11 @@ O presente regulamento estabelece as regras para a candidatura, seleção, atrib
 
 5 - No momento da candidatura, cada candidato escolhe até três temas de investigação, de entre os propostos pelos vários laboratórios do ITQB NOVA.
 
-6 - A associação entre estudante e laboratório é concretizada quando o Coordenador de Laboratório e o candidato pré-selecionado de acordo com o artigo 8.º do presente regulamento acordam em trabalhar em conjunto no âmbito do Programa “Bridge Fellowships ITQB NOVA”.
+6 - A associação entre estudante e laboratório é concretizada quando o Coordenador de Laboratório e o candidato pré-selecionado de acordo com o artigo 8.º do presente regulamento acordam em trabalhar em conjunto no âmbito do Programa “[nome] NOVA”.
 
 ###### Artigo 5.º — Edital e divulgação
 
-1 - A abertura do concurso para atribuição das bolsas do Programa “Bridge Fellowships ITQB NOVA” é formalizada através de edital próprio.
+1 - A abertura do concurso para atribuição das bolsas do Programa “[nome] NOVA” é formalizada através de edital próprio.
 
 2 - O edital a publicar inclui:
 
@@ -242,11 +244,11 @@ e) Outros critérios que estejam definidos no edital.
 
 4 - Após as reuniões, os Coordenadores de Laboratório ordenam os candidatos de acordo com o resultado da entrevista, podendo não selecionar nenhum candidato.
 
-5 - Após todas as reuniões, os Coordenadores do Programa “Bridge Fellowships ITQB NOVA” asseguram as associações, tendo em conta as preferências indicadas por candidatos e Coordenadores de Laboratórios.
+5 - Após todas as reuniões, os Coordenadores do Programa “[nome] NOVA” asseguram as associações, tendo em conta as preferências indicadas por candidatos e Coordenadores de Laboratórios.
 
 6 - Se o candidato não conseguir assegurar a associação a um dos laboratórios identificados em candidatura nesta primeira ronda, poderá escolher outro tema, de entre os disponíveis, repetindo o processo.
 
-7 - Se, no final do período da segunda ronda, não for possível assegurar uma associação, o candidato fica excluído do Programa “Bridge Fellowships ITQB NOVA”, podendo ser selecionado um candidato adicional da lista de reserva.
+7 - Se, no final do período da segunda ronda, não for possível assegurar uma associação, o candidato fica excluído do Programa “[nome] NOVA”, podendo ser selecionado um candidato adicional da lista de reserva.
 
 ###### Artigo 10.º — Formalização da atribuição da bolsa
 
@@ -268,7 +270,7 @@ c) Declaração de aceitação do Coordenador do Laboratório.
 
 ###### Artigo 11.º — Deveres dos detentores de bolsa
 
-1 - Os detentores de bolsas atribuídas no âmbito do Programa “Bridge Fellowships ITQB NOVA” têm como principais deveres:
+1 - Os detentores de bolsas atribuídas no âmbito do Programa “[nome] NOVA” têm como principais deveres:
 
 a) Desenvolver o trabalho de investigação preliminar ao doutoramento no laboratório de acolhimento do ITQB NOVA;
 
@@ -278,9 +280,9 @@ c) Participar de forma ativa nas atividades de disseminação e comunicação de
 
 d) Cumprir os requisitos de avaliação previstos no “Programa Pós-graduado de Prática de Investigação”.
 
-2 - Os detentores de bolsas atribuídas no âmbito do Programa “Bridge Fellowships ITQB NOVA” estão sujeitos ao estipulado no Estatuto do Bolseiro ([Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, na atual redação), nomeadamente no que diz respeito ao regime de exclusividade aplicável.
+2 - Os detentores de bolsas atribuídas no âmbito do Programa “[nome] NOVA” estão sujeitos ao estipulado no Estatuto do Bolseiro ([Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, na atual redação), nomeadamente no que diz respeito ao regime de exclusividade aplicável.
 
-3 - A não submissão de uma candidatura ao concurso nacional de bolsas de doutoramento individuais no ano de atribuição de uma bolsa do Programa “Bridge Fellowships ITQB NOVA” implica a interrupção imediata do pagamento da mesma.
+3 - A não submissão de uma candidatura ao concurso nacional de bolsas de doutoramento individuais no ano de atribuição de uma bolsa do Programa “[nome] NOVA” implica a interrupção imediata do pagamento da mesma.
 
 ###### Artigo 12.º — Acompanhamento e avaliação durante o período abrangido pela bolsa
 
@@ -294,7 +296,7 @@ d) Cumprir os requisitos de avaliação previstos no “Programa Pós-graduado d
 
 ###### Artigo 13.º — Direitos dos detentores de bolsa
 
-1 - Durante o respetivo período de vigência, os detentores de bolsas de investigação atribuídas no âmbito do Programa “Bridge Fellowships ITQB NOVA” têm direito a:
+1 - Durante o respetivo período de vigência, os detentores de bolsas de investigação atribuídas no âmbito do Programa “[nome] NOVA” têm direito a:
 
 a) Atribuição de um subsídio de manutenção mensal, ao que acresce o valor do seguro social voluntário;
 
@@ -308,7 +310,7 @@ e) Cobertura pelo seguro de acidentes pessoais do ITQB NOVA.
 
 ###### Artigo 14.º — Continuidade no ITQB NOVA após o término da bolsa
 
-1 - Os detentores de bolsas de investigação atribuídas no âmbito do Programa “Bridge Fellowships ITQB NOVA” que venham a obter financiamento para a frequência do doutoramento, no âmbito de um processo competitivo reconhecido pelo Conselho Científico do ITQB NOVA, serão automaticamente admitidos a um dos programas de doutoramento do ITQB NOVA, de acordo com a área científica do plano de atividades.
+1 - Os detentores de bolsas de investigação atribuídas no âmbito do Programa “[nome] NOVA” que venham a obter financiamento para a frequência do doutoramento, no âmbito de um processo competitivo reconhecido pelo Conselho Científico do ITQB NOVA, serão automaticamente admitidos a um dos programas de doutoramento do ITQB NOVA, de acordo com a área científica do plano de atividades.
 
 2 - A admissão ao programa de doutoramento não isenta o estudante do pagamento de propinas e emolumentos, que poderão estar cobertos pelo financiamento associado à bolsa de doutoramento.
 

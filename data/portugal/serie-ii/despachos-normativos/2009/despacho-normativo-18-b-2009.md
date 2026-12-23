@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2071,7 +2073,7 @@ c) Serviços de acção social;
 
 d) Centro de recursos e serviços comuns.
 
-3 - O Instituto Arquitecto José Marques da Silva é transformado numa fundação de direito privado denominada "Fundação Instituto Arquitecto José Marques da Silva" com similares objectivos aos do Instituto Arquitecto José Marques da Silva.
+3 - O Instituto Arquitecto [nome] é transformado numa fundação de direito privado denominada "Fundação Instituto Arquitecto [nome]" com similares objectivos aos do Instituto Arquitecto [nome].
 
 4 - São extintas as seguintes unidades orgânicas não equiparadas a faculdade existentes antes da entrada em vigor dos presentes estatutos:
 

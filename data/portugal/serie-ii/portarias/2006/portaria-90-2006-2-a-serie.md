@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, ao município de Leiria da Casa Florestal do Carriço-Moradia E-40, que se encontra inscrita na matriz predial da freguesia de Bidoeira de Cima sob o artigo 2311, descrita na 2.ª Conservatória do Registo Predial de Leiria na ficha n.º 995/961108 e registada a favor do Estado Português pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, ao município de Leiria da Casa Florestal do Carriço-Moradia E-40, que se encontra inscrita na matriz predial da freguesia de Bidoeira de Cima sob o artigo [número], descrita na 2.ª Conservatória do Registo Predial de Leiria na ficha n.º 995/961108 e registada a favor do Estado Português pela inscrição G-1.
 
 2.º Reconhecer a utilidade pública da cessão uma vez que o imóvel se destina à ampliação do edifício do Jardim-de-Infância de Bidoeira de Baixo e alargamento da via pública.
 

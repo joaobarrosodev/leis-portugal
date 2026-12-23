@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Declaração de utilidade pública com carácter de urgência - Expropriação
 
-Torna-se público, nos termos do n.º 1 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18/09 (Código das Expropriações), que a Assembleia Municipal de Resende, reunida em sessão ordinária de 29 de Fevereiro findo, deliberou, por unanimidade dos presentes, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 5430 m2, a destacar do prédio rústico, denominado "Quinta da Buraquinha", sito na Freguesia de Anreade, a confrontar do Norte com a Estrada Municipal, do Sul com José Duarte Martins Pinto dos Santos, do Nascente com Caminho Público e do Poente com a Estrada Municipal, pertencente a Maria Manuel Moreira Esteves Amarante Ferreira, casada com Luís da Fonseca Amarante Ferrreira, Fernando Soares Barbedo, Fernando Manuel Esteves Soares Barbedo, casado com Alexandra Soares da Costa Pinto de Abreu Barbedo, Inês Esteves Soares Barbedo, casada com José Carlos Cunha, e Miguel Esteves Soares Barbedo, inscrito na respectiva matriz sob o artigo 261, identificada na planta anexa, parcela esta necessária à concretização do Plano de Pormenor da Área Empresarial de Anreade, a que se refere a [Resolução do Conselho de Ministros n.º 117/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-2006-541660), publicada na 1.ª Série do Diário da República n.º 182, de 20 de Setembro.
+Torna-se público, nos termos do n.º 1 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18/09 (Código das Expropriações), que a Assembleia Municipal de Resende, reunida em sessão ordinária de 29 de Fevereiro findo, deliberou, por unanimidade dos presentes, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 5430 m2, a destacar do prédio rústico, denominado "Quinta da Buraquinha", sito na Freguesia de Anreade, a confrontar do Norte com a Estrada Municipal, do Sul com [nome], do Nascente com Caminho Público e do Poente com a Estrada Municipal, pertencente a [nome], casada com [nome], [nome], [nome], casado com [nome], [nome], casada com [nome], e [nome], inscrito na respectiva matriz sob o artigo 261, identificada na planta anexa, parcela esta necessária à concretização do Plano de Pormenor da Área Empresarial de Anreade, a que se refere a [Resolução do Conselho de Ministros n.º 117/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-2006-541660), publicada na 1.ª Série do Diário da República n.º 182, de 20 de Setembro.
 
 Tal concretização é de extrema importância, pois traduz-se na implementação da primeira área empresarial do Concelho, que há muito por ela reclama, sendo imprescindível, para aquele efeito, executar todas as infra-estruturas necessárias, designadamente, arruamento e arranjos exteriores, redes de abastecimento de água, de águas pluviais, águas residuais, gás, rede de distribuição de energia, execução essa que é muito urgente, pois de acordo com a calendarização respectiva deverão ter início ainda no primeiro semestre deste ano, a que acresce o facto de que se aguarda a abertura do período de candidaturas ao QREN, altura em que para além da existência dos projectos de execução deverá o terreno estar já disponível com vista a adjudicação da obra.
 

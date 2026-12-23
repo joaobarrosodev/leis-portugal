@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Deve ler-se:
 
 Onde se lê:
 
-« - José Manuel da Graça Pina, para o exercício de funções de Encarregado Operacional, a posicionar na 1ª. posição nível 8, com a remuneração base de 837,60 (euro) da tabela remuneratória única;»
+« - [nome], para o exercício de funções de Encarregado Operacional, a posicionar na 1ª. posição nível 8, com a remuneração base de 837,60 (euro) da tabela remuneratória única;»
 
 Deve ler-se:
 
-« - José Manuel da Graça Pina, para o exercício de funções de Encarregado Operacional, a posicionar na 3ª. posição nível 10, com a remuneração base de 944,02 (euro) da tabela remuneratória única;»
+« - [nome], para o exercício de funções de Encarregado Operacional, a posicionar na 3ª. posição nível 10, com a remuneração base de 944,02 (euro) da tabela remuneratória única;»
 
 24 de Agosto de 2009. - O Presidente da Câmara, Joaquim Carlos Dias Valente.
 

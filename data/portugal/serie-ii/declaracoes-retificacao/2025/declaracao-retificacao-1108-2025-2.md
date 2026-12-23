@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 14091/2025](ht
 
 Onde se lê:
 
-«é exonerada Liliana Cristina Baião Cabecinha, com efeitos a partir de 19 de outubro de 2025;»
+«é exonerada [nome], com efeitos a partir de 19 de outubro de 2025;»
 
 deve ler-se:
 
-«é exonerada Liliana Cristina Baião Cabecinha, com efeitos a partir de 19 de novembro de 2025;»
+«é exonerada [nome], com efeitos a partir de 19 de novembro de 2025;»
 
 26 de novembro de 2025. - A Secretária-Geral, Anabela Cabral Ferreira.
 

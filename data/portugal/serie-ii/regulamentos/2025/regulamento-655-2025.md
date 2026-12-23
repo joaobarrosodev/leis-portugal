@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Município de Ponte de Lima nos últimos anos tem vindo a afirmar-se como um d
 
 Ponte de Lima é uma vila com uma grande dinâmica, geradora de inúmeras oportunidades de negócio e que em termos de acessibilidade possui uma situação geográfica privilegiada, desfrutando de duas autoestradas que se cruzam exatamente em Ponte de Lima, a A27 e a A3, ocupando uma posição central num eixo de forte dinamismo demográfico e económico.
 
-O Município de Ponte de Lima é reconhecido pela qualidade de vida que proporciona aos seus habitantes, é acolhedora para turistas e visitantes com suas ruas medievais, mas também com vários espaços verdes. O vasto património arquitetónico, as edificações medievais, o património natural, os jardins e espaços verdes tem distinguido Ponte de Lima em diversas áreas. O Município de Ponte de Lima foi galardoado com três vitórias no Concurso Nacional de Vilas e Cidades Floridas, obteve ainda dois prémios internacionais, uma medalha de bronze e outra de prata, no Concurso das Vilas e Cidades mais floridas da Europa (1999 e 2000).
+O Município de Ponte de Lima é reconhecido pela qualidade de vida que proporciona aos seus habitantes, é acolhedora para turistas e visitantes com suas ruas medievais, mas também com vários espaços verdes. O vasto património arquitetónico, as edificações medievais, o património natural, os jardins e espaços verdes tem distinguido Ponte de Lima em diversas áreas. O Município de Ponte de Lima foi galardoado com três vitórias no Concurso Nacional de [nome], obteve ainda dois prémios internacionais, uma medalha de bronze e outra de prata, no Concurso das Vilas e Cidades mais floridas da Europa (1999 e 2000).
 
 São desenvolvidas todos os anos novas apostas em atividades e eventos que proporcionam à vila uma grande atratividade e procura constante por parte dos turistas, que procuram precisamente essa diversidade que Ponte de Lima oferece.
 
@@ -193,7 +195,7 @@ m) Um representante da Associação de Desenvolvimento Rural Integrado do Vale d
 
 n) Um representante da Associação de Turismo de Habitação (TURIHAB);
 
-o) Um representante da Confraria do Arroz de Sarrabulho à Moda de Ponte de Lima.
+o) Um representante da [nome] à Moda de Ponte de Lima.
 
 2 - De acordo com a especificidade das matérias para discussão e constantes da agenda de trabalhos, pode o Presidente convidar representantes de empresas, outras coletividades ou especialistas de reconhecido mérito na área do turismo.
 

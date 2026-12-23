@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1369560:por
 title: Resolução n.º 5/2008
 short_title: null
-summary: Exonera Alberto Alves Santos do cargo de vogal executivo da comissão directiva do Programa Operacional Regional do
-  Centro e nomeia António Paulino da Silva Paiva para o exercício do mesmo cargo
+summary: Exonera [nome] do cargo de vogal executivo da comissão directiva do Programa Operacional Regional do Centro e nomeia
+  [nome] para o exercício do mesmo cargo
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,15 +120,15 @@ O [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Sequentemente, a [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), publicada no Diário da República, 1.ª série, n.º 202, de 19 de Outubro, criou as Estruturas de Missão responsáveis pelo exercício das funções de Autoridade de Gestão dos PO Regionais do Continente, designando os seus responsáveis, e definindo o respectivo estatuto.
 
-Através da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, Alberto Alves Santos, indicado pelos municípios da região, foi nomeado vogal executivo da comissão directiva do PO Regional do Centro.
+Através da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, [nome], indicado pelos municípios da região, foi nomeado vogal executivo da comissão directiva do PO Regional do Centro.
 
 Assim:
 
 Ao abrigo do disposto no artigo 44.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, e no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, Alberto Alves Santos do cargo de vogal executivo da comissão directiva do PO Regional do Centro, para o qual havia sido nomeado pelo n.º 4 da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro.
+1 - Exonerar, a seu pedido, [nome] do cargo de vogal executivo da comissão directiva do PO Regional do Centro, para o qual havia sido nomeado pelo n.º 4 da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro.
 
-2 - Nomear como vogal executivo da comissão directiva do PO Regional do Centro, António Paulino da Silva Paiva, indicado pelos municípios da região.
+2 - Nomear como vogal executivo da comissão directiva do PO Regional do Centro, [nome], indicado pelos municípios da região.
 
 3 - Determinar que a presente resolução produz efeitos desde 1 de Fevereiro de 2008.
 

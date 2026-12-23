@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ Por ter sido publicado com inexactidão o aviso n.º 15155/2010 no Diário da Re
 
 «16 - Composição do Júri.
 
-Presidente: Rosa Maria Capelo Marques dos Santos, Técnica Especialista de Neurofisiologia, do mapa de pessoal do CHLN.
+Presidente: [nome], Técnica Especialista de Neurofisiologia, do mapa de pessoal do CHLN.
 
-Vogais efectivos: Zulete dos Santos Bento Nunes Feijão, Técnica Especialista de Neurofisiologia do mapa de pessoal do CH de Barreiro/Montijo;
+Vogais efectivos: [nome], Técnica Especialista de Neurofisiologia do mapa de pessoal do CH de Barreiro/Montijo;
 
-Isabel da Conceição Dias Escada, Técnica Especialista de Neurofisiologia do mapa de pessoal do IPO de Lisboa.
+[nome], Técnica Especialista de Neurofisiologia do mapa de pessoal do IPO de Lisboa.
 
-Vogais suplentes: Luís Manuel Brito Santos, Técnico de 1.ª classe de Neurofisiologia do mapa de pessoal do CHLC;
+Vogais suplentes: [nome], Técnico de 1.ª classe de Neurofisiologia do mapa de pessoal do CHLC;
 
-Maria Henriques Oliveira Carapinha, Técnica de 2.ª classe de Neurofisiologia do mapa de pessoal do CHLC.»
+[nome], Técnica de 2.ª classe de Neurofisiologia do mapa de pessoal do CHLC.»
 
 deve ler-se:
 
 «16 - Composição do júri:
 
-Presidente - Cristina Maria dos Santos Almeida, técnica especialista de radiologia do mapa de pessoal do CHLC, E. P. E.
+Presidente - [nome], técnica especialista de radiologia do mapa de pessoal do CHLC, E. P. E.
 
 Vogais efectivos:
 
-Maria Margarida Menezes Finuras Monteiro, técnica principal de radiologia do mapa de pessoal do CHLC, E. P. E.
+[nome], técnica principal de radiologia do mapa de pessoal do CHLC, E. P. E.
 
-Ana Cristina Matos Pires, técnica de 1.ª classe de radiologia do mapa de pessoal do CHLC, E. P. E.
+[nome], técnica de 1.ª classe de radiologia do mapa de pessoal do CHLC, E. P. E.
 
 Vogais suplentes:
 
-Ana Maria Ferreira Morais, técnica principal de radiologia do mapa de pessoal do CHLC, E. P. E.
+[nome], técnica principal de radiologia do mapa de pessoal do CHLC, E. P. E.
 
-Filomena Isabel Gonçalves Batalha, técnica especialista de radiologia do mapa de pessoal do CHLC, E. P. E.»
+[nome], técnica especialista de radiologia do mapa de pessoal do CHLC, E. P. E.»
 
 30 de Julho de 2010. - A Vogal Executiva do Conselho de Administração, Isabel Paixão.
 

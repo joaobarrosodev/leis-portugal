@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 351/2005
 
-Deliberação n.º 351/2005. - O conselho directivo, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado Jacinto da Rosa Caladinho Hilário para, no âmbito das atribuições que incumbem à Assessoria Jurídica e de Contencioso que dirige:
+Deliberação n.º 351/2005. - O conselho directivo, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome] para, no âmbito das atribuições que incumbem à Assessoria Jurídica e de Contencioso que dirige:
 
 a) Aceitar e assinar citações e notificações dirigidas ao conselho directivo, seus membros ou órgãos estatutários, por quaisquer tribunais ou entidades, relativamente a processos em que o Instituto do Emprego e Formação Profissional, I. P., seja parte interessada;
 

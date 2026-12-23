@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, torna-se público que o [Aviso n.º 18665/2024/2](https
 
 Onde se lê:
 
-«[...] intercategorias do assistente operacional, Luís Fernando Machado Coelho, para a categoria de encarregado operacional, auferindo a remuneração correspondente à 1.ª posição remuneratória, nível 8 da tabela remuneratória única, no valor pecuniário de 961,40 €, com efeitos a 1 de maio de 2024.»
+«[...] intercategorias do assistente operacional, [nome], para a categoria de encarregado operacional, auferindo a remuneração correspondente à 1.ª posição remuneratória, nível 8 da tabela remuneratória única, no valor pecuniário de 961,40 €, com efeitos a 1 de maio de 2024.»
 
 deve ler-se:
 
-«[...] intercarreiras do assistente operacional Luís Fernando Machado Coelho para a carreira de assistente técnico, categoria de assistente técnico, auferindo a remuneração correspondente à 1.ª posição remuneratória, nível 7, da tabela remuneratória única, no valor pecuniário de 922,47 €, com efeitos a 8 de maio de 2024.»
+«[...] intercarreiras do assistente operacional [nome] para a carreira de assistente técnico, categoria de assistente técnico, auferindo a remuneração correspondente à 1.ª posição remuneratória, nível 7, da tabela remuneratória única, no valor pecuniário de 922,47 €, com efeitos a 8 de maio de 2024.»
 
 4 de setembro de 2024. - O Presidente da Câmara, José António Peixoto Lima, Dr.
 

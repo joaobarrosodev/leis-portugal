@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ O presente Regulamento disciplina a actividade de comércio a retalho não seden
 
 ###### Artigo 3.º — Âmbito
 
-1 - O presente Regulamento aplica-se a actividade de comércio a retalho não sedentária exercida por feirantes em recintos públicos ou privados, onde se realizem feiras, na área do Município de Trancoso, nomeadamente à Feira Semanal de Trancoso, à Feira Anual de Santa Luzia, que se realiza no mesmo recinto da Feira Semanal no segundo fim-de-semana de Dezembro e ainda às Feiras Anuais de São José (19 de Março), São Pedro (29 de Junho) e São Martinho (11 de Novembro), que se realizam no Largo da Feira, em Vila Franca das Naves.
+1 - O presente Regulamento aplica-se a actividade de comércio a retalho não sedentária exercida por feirantes em recintos públicos ou privados, onde se realizem feiras, na área do Município de Trancoso, nomeadamente à Feira Semanal [nome], à Feira Anual de Santa Luzia, que se realiza no mesmo recinto da Feira Semanal no segundo fim-de-semana de Dezembro e ainda às Feiras Anuais de São José (19 de Março), São Pedro (29 de Junho) e São Martinho (11 de Novembro), que se realizam no Largo da Feira, em Vila Franca das Naves.
 
 2 - Estão excluídos do âmbito de aplicação do presente Regulamento:
 
@@ -223,7 +225,7 @@ c) Os mercados municipais regulados pelo [Decreto-Lei n.º 340/82](https://diari
 
 d) As feiras grossistas reguladas pelo [Decreto-Lei n.º 259/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1995-575730), de 30 de Setembro, com a actual redacção;
 
-e) A feira de São Bartolomeu organizada em parceria com a Aenebeira - Associação Empresarial do Nordeste da Beira e a TEGEC - Trancoso Eventos, Empresa Municipal de Gestão de Equipamentos Culturais e de Lazer, E.E. M., a qual disporá de regulamento próprio.
+e) A feira de São Bartolomeu organizada em parceria com a Aenebeira - Associação Empresarial do Nordeste da Beira e a TEGEC - [nome], Empresa Municipal de Gestão de Equipamentos Culturais e de Lazer, E.E. M., a qual disporá de regulamento próprio.
 
 ###### Artigo 4.º — Definições
 
@@ -313,7 +315,7 @@ f) Moedas e notas de banco, excepto quando o ramo de actividade do lugar de vend
 
 ###### Artigo 12.º — Realização da Feira
 
-1 - Competirá à Câmara Municipal, fixar o dia da semana da realização da Feira Semanal de Trancoso, a qual se efectuará no espaço público destinado para o efeito, sito entre a Avenida Eng. António Maria Fernandes, Rua Dr. Castro Lopes e Avenida do Campo da Feira, na cidade de Trancoso e ainda no parque de estacionamento da Praça Municipal, sito na Rua Dr. Castro Lopes.
+1 - Competirá à Câmara Municipal, fixar o dia da semana da realização da Feira Semanal [nome], a qual se efectuará no espaço público destinado para o efeito, sito entre a Avenida Eng. António Maria Fernandes, Rua Dr. Castro Lopes e Avenida do Campo da Feira, na cidade de Trancoso e ainda no parque de estacionamento da Praça Municipal, sito na Rua Dr. Castro Lopes.
 
 2 - Exceptua-se do disposto no número anterior a localização dos feirantes que comercializam produtos hortofrutícolas em grandes quantidades, operando directamente das galeras ou caixas das suas viaturas ligeiras ou pesadas, árvores ornamentais e de fruto, cebolo, bacelo, etc., bem como outros sectores de actividade que necessitam de grandes terrados, os quais serão localizados em espaços a designar pela Câmara Municipal de Trancoso.
 
@@ -361,7 +363,7 @@ ii) Cargas a partir das 14:00 horas
 
 ###### Artigo 14.º — Suspensão temporária da realização da feira
 
-1 - A Câmara Municipal poderá suspender todo o exercício da actividade no recinto da Feira Semanal de Trancoso, por tempo não superior a trinta dias em cada ano, para realização de obras ou de eventos de âmbito municipal, não havendo lugar a qualquer indemnização ou restituição das importâncias pagas pelos titulares dos respectivos lugares marcados.
+1 - A Câmara Municipal poderá suspender todo o exercício da actividade no recinto da Feira Semanal [nome], por tempo não superior a trinta dias em cada ano, para realização de obras ou de eventos de âmbito municipal, não havendo lugar a qualquer indemnização ou restituição das importâncias pagas pelos titulares dos respectivos lugares marcados.
 
 2 - A suspensão temporária da feira será divulgada previamente no sítio da internet da Câmara Municipal e através da publicação de edital a afixar nos locais de estilo e no recinto da feira.
 
@@ -443,7 +445,7 @@ b) O feirante comunicar por escrito, até ao dia 20 do último mês do trimestre
 
 1 - O sorteio decorrerá em duas fases.
 
-2 - À primeira fase apenas poderão candidatar-se feirantes que já exercem a sua actividade na Feira Semanal de Trancoso e que tenham a sua situação devidamente regularizada com a Câmara Municipal.
+2 - À primeira fase apenas poderão candidatar-se feirantes que já exercem a sua actividade na Feira Semanal [nome] e que tenham a sua situação devidamente regularizada com a Câmara Municipal.
 
 3 - À segunda fase que terá lugar nos 30 dias subsequentes ao sorteio da primeira, será dada preferência a feirantes a quem não tenha sido atribuído espaço de venda na primeira fase.
 
@@ -593,7 +595,7 @@ f) Manter na feira agentes de autoridade em número adequado ao espaço da mesma
 
 ###### Artigo 33.º — Taxas
 
-1 - O exercício da actividade na Feira Semanal de Trancoso está sujeito ao pagamento de uma taxa pelo direito de ocupação do espaço de venda ou lugar de terrado.
+1 - O exercício da actividade na Feira Semanal [nome] está sujeito ao pagamento de uma taxa pelo direito de ocupação do espaço de venda ou lugar de terrado.
 
 2 - Nos lugares de terrado, a ocupação de espaço por carros de apoio contará para efeitos de determinação da taxa respectiva.
 
@@ -601,7 +603,7 @@ f) Manter na feira agentes de autoridade em número adequado ao espaço da mesma
 
 ###### Artigo 34.º — Cobrança
 
-A cobrança dos lugares de terrado na Feira Semanal de Trancoso, far-se-á trimestralmente, na tesouraria da Câmara Municipal, até ao último dia do primeiro mês a que disser respeito.
+A cobrança dos lugares de terrado na Feira Semanal [nome], far-se-á trimestralmente, na tesouraria da Câmara Municipal, até ao último dia do primeiro mês a que disser respeito.
 
 #### SECÇÃO VI — Fiscalização e sanções
 

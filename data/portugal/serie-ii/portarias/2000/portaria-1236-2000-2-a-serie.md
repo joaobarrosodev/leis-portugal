@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,23 +100,23 @@ Portaria n.º 1236/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Oficiais TINF RC - alferes:
 
-ASPOF TINF (128219-A) Pedro Miguel Oliveira Marques da Silva - DINFA.
+ASPOF TINF ([número]) [nome] - DINFA.
 
-ASPOF TINF (128218-C) Sara Alexandra Magalhães Pereira - DINFA.
+ASPOF TINF ([número]) [nome] - DINFA.
 
-ASPOF TINF (128223-K) Ricardo Jorge Pires Moreira de Jesus - CFMTFA.
+ASPOF TINF ([número]) [nome] - CFMTFA.
 
-ASPOF TINF (128217-E) Carla Sofia Fernandes Valente - AFA.
+ASPOF TINF ([número]) [nome] - AFA.
 
-ASPOF TINF (128222-A) José Luís Pereira Braga - DINFA.
+ASPOF TINF ([número]) [nome] - DINFA.
 
-ASPOF TINF (128220-E) Bruno Miguel Valente Ribeiro Coimbra - IAEFA.
+ASPOF TINF ([número]) [nome] - IAEFA.
 
-ASPOF TINF (128363-E) Joel Santa Rita Bento Morais - BA6.
+ASPOF TINF ([número]) [nome] - BA6.
 
-ASPOF TINF (128221-C) Nuno Filipe Mourão Freitas - BA6.
+ASPOF TINF ([número]) [nome] - BA6.
 
-ASPOF TINF (128224-H) Nuno Manuel Palhotas Caetano - BA11.
+ASPOF TINF ([número]) [nome] - BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Junho de 2000.
 

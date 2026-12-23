@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1393711:por
 title: Portaria n.º 172/2008
 short_title: null
-summary: Promoção a Coronel do Tenente Coronel NIM 14097078, Augusto Manuel dos Santos Alves
+summary: Promoção a Coronel do Tenente Coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por Portaria de 19 de Dezembro de 2007 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR INF 14097078 - Augusto Manuel dos Santos Alves.
+TCOR INF [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 01 de Outubro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF 60554674 - Domingos Artur da Cruz Soares.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF [número] - [nome].
 
 28 de Dezembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

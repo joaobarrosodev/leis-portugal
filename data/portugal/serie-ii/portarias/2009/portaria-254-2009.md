@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,22 +102,22 @@ Quadro de Oficiais PA
 
 Tenente-Coronel:
 
-MAJ PA-OFI ADCN 033945 J Carlos Fernando de Araújo Jorge CASO
+MAJ PA-OFI ADCN [número] J [nome]
 
-MAJ PA-OFI ADCN 032099 E João Carlos Chambel Gervásio PJM
+MAJ PA-OFI ADCN [número] E [nome]
 
-MAJ PA-OFI ADCN 033901 G Fernando José Pereira da Costa PCM
+MAJ PA-OFI ADCN [número] G [nome]
 
-MAJ PA-OFI ADCN 033980 G Mário Gentil Belard Silvano Barata DGPRM
+MAJ PA-OFI ADCN [número] G [nome]
 
-MAJ PA-OFI ADCN 033968 H António Florêncio de Carvalho Nobre DGPRM
+MAJ PA-OFI ADCN [número] H [nome]
 
-MAJ PA-OFI Q 032150 J António Francisco Cabaceira da Rita AFA
+MAJ PA-OFI Q [número] J [nome]
 
-Os primeiros cinco oficiais mantêm-se na situação de adido ao quadro em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o sexto oficial preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PA 032139-H Fernando Marques do Nascimento Rijo, verificada em 10 de Setembro de 2008.
+Os primeiros cinco oficiais mantêm-se na situação de adido ao quadro em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o sexto oficial preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PA [número] [nome], verificada em 10 de Setembro de 2008.
 
 Contam a antiguidade e os efeitos administrativos desde 10 de Setembro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-10 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+10 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

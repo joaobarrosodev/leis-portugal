@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 584/2011
 
-A presente portaria procede à classificação como monumentos de interesse público do Hospital de Sant'Ana, no concelho de Cascais, da Casa Júlio Resende, no concelho de Gondomar, e da Igreja Matriz da Vila de Souselas, no concelho de Coimbra.
+A presente portaria procede à classificação como monumentos de interesse público do Hospital de Sant'Ana, no concelho de Cascais, da Casa Júlio [nome], no concelho de Gondomar, e da Igreja Matriz da Vila de Souselas, no concelho de Coimbra.
 
 De acordo com os critérios e os pressupostos de classificação previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, que estabelece as bases da política e do regime de protecção e valorização cultural, os bens imóveis possuidores de um relevante interesse cultural, nomeadamente histórico e arquitectónico, que agora se pretendem classificar, revestem-se de interesse público exigindo a respectiva protecção e valorização, atendendo ao valor patrimonial e cultural de significado para o País, reflectindo valores de memória.
 
@@ -109,7 +111,7 @@ Assim, tendo em conta a necessidade de assegurar medidas especiais sobre o patri
 
 A classificação do Hospital de Sant'Ana justifica-se pelo seu relevante valor arquitectónico, decorativo, artístico e histórico-social intrínseco. O antigo sanatório de Sant'Ana e actual hospital ortopédico conserva a sua imponência arquitectónica, destacando-se pela longa fachada, paralela à Avenida Marginal.
 
-A Casa Júlio Resende reúne três classes de valor patrimonial que justificam a classificação: é um exemplar ilustrativo da corrente modernista ligada à Escola do Porto, que influenciou decisivamente a produção arquitectónica nacional; a ligação da obra à figura do arquitecto Carlos Loureiro, personalidade incontornável para a história da arquitectura moderna em Portugal, e a ligação do imóvel ao mestre Júlio Resende, figura maior do século xx português. A este respeito importa sublinhar a ligação vivencial do pintor ao sítio e o facto de estarmos perante um exemplo raro de casa-estúdio, pensada e feita de raiz. Esta exemplaridade faz da casa um suporte de memória privilegiado do pintor Júlio Resende.
+A Casa Júlio [nome] reúne três classes de valor patrimonial que justificam a classificação: é um exemplar ilustrativo da corrente modernista ligada à Escola do Porto, que influenciou decisivamente a produção arquitectónica nacional; a ligação da obra à figura do arquitecto [nome], personalidade incontornável para a história da arquitectura moderna em Portugal, e a ligação do imóvel ao mestre [nome], figura maior do século xx português. A este respeito importa sublinhar a ligação vivencial do pintor ao sítio e o facto de estarmos perante um exemplo raro de casa-estúdio, pensada e feita de raiz. Esta exemplaridade faz da casa um suporte de memória privilegiado do pintor [nome].
 
 A Igreja Matriz da Vila de Souselas, dedicada a São Tiago, fica localizada no núcleo central deste antiquíssimo aglomerado urbano, uma das mais antigas freguesias do concelho de Coimbra, no Largo de 25 de Abril, antigo Largo da Igreja. Exteriormente, na fachada principal, rematada por cunhais em forma de pilastras dominadas por fogaréus, destaca-se o portal principal, de moldura dupla com frontão de lanços sobrepujado de um óculo rectangular, de ângulos cortados. A torre, de cobertura piramidal, localiza-se à direita, ligeiramente recuada. No interior, destacam-se os retábulos, nomeadamente o da capela-mor, do século xviii, de quatro colunas e anjos acroteriais, e os das capelas laterais, de duas colunas, da mesma época e com idêntico esquema compositivo, que, em termos estruturais e arquitectónicos, se integram na época josefina.
 
@@ -125,7 +127,7 @@ São classificados como monumento de interesse público (MIP) os bens imóveis a
 
 a) O Hospital de Sant'Ana, freguesia da Parede, concelho de Cascais e distrito de Lisboa, cuja fundamentação para a classificação consta do anexo i da presente portaria, da qual faz parte integrante;
 
-b) A Casa Júlio Resende, freguesia de Valbom, concelho de Gondomar e distrito do Porto, cuja fundamentação para a classificação consta do anexo ii da presente portaria, da qual faz parte integrante;
+b) A Casa Júlio [nome], freguesia de Valbom, concelho de Gondomar e distrito do Porto, cuja fundamentação para a classificação consta do anexo ii da presente portaria, da qual faz parte integrante;
 
 c) A Igreja Matriz da Vila de Souselas, sita no Largo de 25 de Abril (antigo Largo da Igreja), freguesia de Souselas, concelho e distrito de Coimbra, cuja fundamentação para a classificação consta do anexo iii da presente portaria, da qual faz parte integrante.
 
@@ -133,7 +135,7 @@ c) A Igreja Matriz da Vila de Souselas, sita no Largo de 25 de Abril (antigo Lar
 
 a) É fixada a zona especial de protecção (ZEP) do Hospital de Sant'Ana, identificado na alínea a) do artigo anterior, conforme planta de delimitação constante do anexo iv da presente portaria, da qual faz parte integrante.
 
-b) É fixada a zona especial de protecção (ZEP) da Casa Júlio Resende, identificada na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo v da presente portaria, da qual faz parte integrante.
+b) É fixada a zona especial de protecção (ZEP) da Casa Júlio [nome], identificada na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo v da presente portaria, da qual faz parte integrante.
 
 c) É fixada a zona especial de protecção (ZEP) da Igreja Matriz da Vila de Souselas, identificada na alínea c) do artigo anterior, conforme planta de delimitação constante do anexo vi da presente portaria, da qual faz parte integrante.
 
@@ -143,11 +145,11 @@ c) É fixada a zona especial de protecção (ZEP) da Igreja Matriz da Vila de So
 
 O antigo sanatório de Sant'Ana e actual hospital ortopédico conserva a sua imponência arquitectónica, destacando-se pela longa fachada, paralela à Avenida Marginal.
 
-Risco do arquitecto Rosendo Garcia de Araújo Carvalheira, com a colaboração dos arquitectos Manuel Joaquim Norte Júnior, António do Couto, José Marques da Silva, Álvaro Machado e do pintor de azulejos Jorge Pinto (executados na Fábrica Sabido).
+Risco do arquitecto [nome], com a colaboração dos arquitectos [nome], [nome], [nome], [nome] e do pintor de azulejos [nome] (executados na Fábrica Sabido).
 
 O sanatório de Santana, inaugurado a 31 de Julho de 1904, é uma das peças mais elaboradas da arquitectura portuguesa do início do século xx, realizado com meios financeiros generosos, oriundos de dádiva particular. Destinado ao tratamento das doenças ósseas, articulava-se com os progressos recentes da medicina que valorizavam as faculdades terapêuticas da exposição ao sol e dos banhos de algas, na atmosfera da beira-mar, objectivo que determinou à partida a excepcional localização do Hospital, debruçado sobre uma falésia, mas impôs também ao arquitecto a elaboração de um programa muito especializado que se enuncia no rigor da planta e nas opções técnicas, nomeadamente em relação à ventilação.
 
-Rosendo Carvalheira dedicou semelhante atenção à elaboração da imagem global do edifício, cuja extensão é iludida pelo escalonamento dos telhados, pelo amplo alpendre com colunata que percorre toda a fachada e pela marca retórica dos corpos centrais de maior altura. Todas as soluções adoptadas no Hospital são simultaneamente estéticas e funcionais, conforme se observa com o qualificado uso de azulejos que ora se assumem como expedito recurso higienista, utilizando então padronagens simples e geométricas, ora proclamam um lugar de arte, em numerosos frisos de intensa cor e motivos vitalistas, constituindo uma das mais poderosas colecções de azulejaria arte nova portuguesa.
+[nome] dedicou semelhante atenção à elaboração da imagem global do edifício, cuja extensão é iludida pelo escalonamento dos telhados, pelo amplo alpendre com colunata que percorre toda a fachada e pela marca retórica dos corpos centrais de maior altura. Todas as soluções adoptadas no Hospital são simultaneamente estéticas e funcionais, conforme se observa com o qualificado uso de azulejos que ora se assumem como expedito recurso higienista, utilizando então padronagens simples e geométricas, ora proclamam um lugar de arte, em numerosos frisos de intensa cor e motivos vitalistas, constituindo uma das mais poderosas colecções de azulejaria arte nova portuguesa.
 
 Destaca-se também a capela, que centraliza a fachada posterior do conjunto e se abre por três arcos redondos, cuja molduração seca contrasta com a atmosfera luminosa do interior, percorrida de apontamentos decorativos de gosto ecléctico.
 
@@ -157,7 +159,7 @@ A fixação da zona especial de protecção (ZEP) do Hospital de Sant'Ana, inclu
 
 ## ANEXO II
 
-A Casa Júlio Resende foi construída em 1961 sob projecto do arquitecto José Carlos Loureiro. Membro da Organização dos Arquitectos Modernos desde 1947, formado na Escola Superior de Belas-Artes do Porto em 1950 e aí docente até 1972, a sua obra, muito ecléctica, reflecte plenamente os princípios do movimento moderno.
+A Casa Júlio [nome] foi construída em 1961 sob projecto do arquitecto [nome]. Membro da Organização dos Arquitectos Modernos desde 1947, formado na Escola Superior de Belas-Artes do Porto em 1950 e aí docente até 1972, a sua obra, muito ecléctica, reflecte plenamente os princípios do movimento moderno.
 
 O edifício é composto por volumes que se interpenetram e se dispõem escalonados de maneira a acompanhar a ligeira pendente do terreno, numa composição que revela uma grande sensibilidade pela morfologia original do sítio e cuidado na forma de intervir.
 
@@ -165,15 +167,15 @@ Este «respeito pelo lugar», bem como a utilização do aparelho de granito à 
 
 Discreta, virada para o interior, a casa implanta-se hoje no interior de um jardim que acentua a perspectiva orgânica e confere ao ambiente uma sensação de tranquilidade e harmonia geral.
 
-A Casa Júlio Resende reúne, em síntese, três classes de valor patrimonial que justificam a classificação:
+A Casa Júlio [nome] reúne, em síntese, três classes de valor patrimonial que justificam a classificação:
 
 É um exemplar ilustrativo da corrente modernista ligada à Escola do Porto, muito atenta às lições da arquitectura vernacular e ao carácter da paisagem, corrente que influenciou decisivamente a produção arquitectónica nacional;
 
-A ligação da obra à figura do arquitecto Carlos Loureiro, personalidade incontornável para a história da arquitectura moderna em Portugal;
+A ligação da obra à figura do arquitecto [nome], personalidade incontornável para a história da arquitectura moderna em Portugal;
 
-A ligação do imóvel ao mestre Júlio Resende, figura maior do século xx português. A este respeito importa sublinhar a ligação vivencial do pintor ao sítio e o facto de estarmos perante um exemplo raro de casa-estúdio, pensada e feita de raiz. Esta exemplaridade faz da casa um suporte de memória privilegiado do pintor Júlio Resende.
+A ligação do imóvel ao mestre [nome], figura maior do século xx português. A este respeito importa sublinhar a ligação vivencial do pintor ao sítio e o facto de estarmos perante um exemplo raro de casa-estúdio, pensada e feita de raiz. Esta exemplaridade faz da casa um suporte de memória privilegiado do pintor [nome].
 
-A zona especial de protecção teve em consideração o contexto paisagístico envolvente e os instrumentos de gestão do território em vigor. Foi tida em consideração a clareza dos limites e a inclusão do Lugar do Desenho - Fundação Júlio Resende, implantado nas proximidades.
+A zona especial de protecção teve em consideração o contexto paisagístico envolvente e os instrumentos de gestão do território em vigor. Foi tida em consideração a clareza dos limites e a inclusão do Lugar do Desenho - Fundação [nome], implantado nas proximidades.
 
 ## ANEXO III
 
@@ -183,7 +185,7 @@ O aspecto actual do templo relaciona-se com a reforma da 2.ª metade do século 
 
 No interior, destacam-se os retábulos, nomeadamente o da capela-mor, do século xviii, de quatro colunas e anjos acroteriais, e os das capelas laterais, de duas colunas, da mesma época e com idêntico esquema compositivo, que, em termos estruturais e arquitectónicos, se integram na época josefina.
 
-Contudo, o elemento arquitectónico com maior interesse é sem dúvida a Capela do Sacramento, dos finais do século xvi (datada de 1593, na abóbada, e de 1594, numa pilastra do retábulo), que apresenta cobertura de cúpula em caixotões de pedra e retábulo pétreo distribuído em dois andares. Fugindo já, quer pela data de construção quer a nível estilístico, ao que foi designado por renascimento coimbrão, visto que se situa em plena época de contornos maneiristas, apresenta características bem diversas, na utilização de uma gramática estética que segue os parâmetros europeus, reelaborada num entendimento muito pessoal e regional por artistas que aprenderam a trabalhar em Coimbra, com mestres como João de Ruão.
+Contudo, o elemento arquitectónico com maior interesse é sem dúvida a Capela do Sacramento, dos finais do século xvi (datada de 1593, na abóbada, e de 1594, numa pilastra do retábulo), que apresenta cobertura de cúpula em caixotões de pedra e retábulo pétreo distribuído em dois andares. Fugindo já, quer pela data de construção quer a nível estilístico, ao que foi designado por renascimento coimbrão, visto que se situa em plena época de contornos maneiristas, apresenta características bem diversas, na utilização de uma gramática estética que segue os parâmetros europeus, reelaborada num entendimento muito pessoal e regional por artistas que aprenderam a trabalhar em Coimbra, com mestres como [nome].
 
 A zona especial de protecção definida teve em consideração a malha urbana da envolvente próxima, em que se integra, a sul e a poente, a existência de morfologias ou detalhes relevantes e ainda a paisagem natural, de características quase rurais, a nascente e a norte, estabelecendo uma protecção eficaz, quer no edificado urbano quer na área paisagística, constituída por espaços vazios, tratados, como jardins, ou expectantes, cuja integridade deve ser salvaguardada.
 

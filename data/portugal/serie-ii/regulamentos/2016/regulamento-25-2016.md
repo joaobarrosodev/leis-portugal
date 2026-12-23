@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ As sociedades de Advogados ficam obrigadas ao pagamento pontual das quotas à Or
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/006000000/0088000881.pdf)
 
-2 - O número de sócios/as e Advogados/Advogadas e Advogados/Advogadas será obrigatoriamente comunicado ao Conselho Geral da Ordem dos Advogados (por correio registado ou através do endereço eletrónico soc.advogados@cg.oa.pt, por cada sociedade de Advogados/as inscrita, até ao dia 15 de dezembro do ano anterior ao ano a que respeitar a quotização, sendo que os dados constantes de tal comunicação serão os dados utilizados para a fixação do montante mensal da quota a pagar nesse ano, o qual ficará em vigor até à fixação do valor de quotização do ano posterior.
+2 - O número de sócios/as e Advogados/Advogadas e Advogados/Advogadas será obrigatoriamente comunicado ao Conselho Geral da Ordem dos Advogados (por correio registado ou através do endereço eletrónico [número], por cada sociedade de Advogados/as inscrita, até ao dia 15 de dezembro do ano anterior ao ano a que respeitar a quotização, sendo que os dados constantes de tal comunicação serão os dados utilizados para a fixação do montante mensal da quota a pagar nesse ano, o qual ficará em vigor até à fixação do valor de quotização do ano posterior.
 
 3 - A falta de comunicação, nos termos e no prazo previstos no número anterior, determinará que a Ordem dos Advogados proceda ao cálculo e fixação oficiosos da quotização mensal da sociedade que não tenha procedido à referida comunicação, com base nos dados constantes dos seus registos informáticos, no dia 15 de dezembro do ano anterior ao ano a que respeitar a quotização, podendo encetar as diligências administrativas que entender por convenientes para o apuramento do valor da quotização.
 

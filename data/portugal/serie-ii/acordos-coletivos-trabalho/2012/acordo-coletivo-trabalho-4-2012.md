@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ O Regime de Contrato de Trabalho em Funções Públicas (RCTFP), [Lei n.º 59/20
 
 Atendendo às especificidades dos serviços que o Município de Matosinhos presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, definindo-se assim as modalidades de horários a estabelecer no Município de Matosinhos.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, entre o Município de Matosinhos, representado pelo seu Presidente, Dr. Guilherme Pinto, o Ministério das Finanças, representado pelo Sr. Secretário de Estado da Administração Pública, Dr. Hélder Rosalino, a FESAP - Frente Sindical da Administração Pública, constituída pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, SPZN - Sindicato dos Professores da Zona Norte, STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitetos e SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, neste ato representada pelo Sr. Jorge Manuel Soares Nobre dos Santos
+Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, entre o Município de Matosinhos, representado pelo seu Presidente, Dr. Guilherme Pinto, o Ministério das Finanças, representado pelo Sr. Secretário de Estado da Administração Pública, Dr. Hélder Rosalino, a FESAP - Frente Sindical da Administração Pública, constituída pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, SPZN - Sindicato dos Professores da Zona Norte, STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitetos e SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, neste ato representada pelo Sr. [nome]
 
 Acordo Coletivo de Entidade Empregadora Pública para o Município de Matosinhos
 
@@ -633,7 +635,7 @@ O Secretário de Estado da Administração Pública, Hélder Rosalino.
 
 Pelas Associações Sindicais:
 
-Jorge Manuel Soares Nobre dos Santos.
+[nome].
 
 Depositado em 08 de agosto de 2012, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 4/2012, a fls. 4 do Livro n.º 1.
 

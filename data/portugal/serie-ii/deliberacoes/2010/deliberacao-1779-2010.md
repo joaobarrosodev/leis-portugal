@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação do Conselho Superior do Ministério Público, de 17 de Setembro de
 
 Renovadas, por mais três anos, as comissões de serviço que vêm exercendo, os seguintes Magistrados:
 
-Licenciado Francisco José Miller de Oliveira Mendes - Inspector do Ministério Público, com efeitos a partir de 21/06/2010;
+Licenciado [nome] - Inspector do Ministério Público, com efeitos a partir de 21/06/2010;
 
-Licenciada Maria Helena Santos da Silva Varandas - Procuradora-Geral Adjunta, nos Supremos Tribunais, com efeitos a partir de 21/06/2010;
+Licenciada [nome] - Procuradora-Geral Adjunta, nos Supremos Tribunais, com efeitos a partir de 21/06/2010;
 
-Licenciado António Francisco Araújo Lima Cluny - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 22/06/2010;
+Licenciado [nome] - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 22/06/2010;
 
-Licenciado Jorge Manuel Ferreira da Cruz Leal - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 02/07/2010;
+Licenciado [nome] - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 02/07/2010;
 
-Licenciado Daciano da Silva Farinha Pinto - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 14/07/2010.
+Licenciado [nome] - Procurador-Geral Adjunto, no Tribunal de Contas, com efeitos a partir de 14/07/2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

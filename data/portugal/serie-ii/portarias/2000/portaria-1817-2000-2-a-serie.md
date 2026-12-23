@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 1817/2000 (2.ª série)
 
-Portaria n.º 1817/2000 (2.ª série). - Louvo o tenente-coronel ENGAED (NIP 023209-C) Fernando Henrique Matoso Meneses Falcão, pela forma altamente competente, dedicada e prestigiante como tem vindo a exercer as funções atribuídas ao longo de seis anos e, desde Janeiro de 1998, como chefe da Divisão de Infra-Estruturas da Direcção-Geral de Infra-Estruturas.
+Portaria n.º 1817/2000 (2.ª série). - Louvo o tenente-coronel ENGAED (NIP [número]) [nome], pela forma altamente competente, dedicada e prestigiante como tem vindo a exercer as funções atribuídas ao longo de seis anos e, desde Janeiro de 1998, como chefe da Divisão de Infra-Estruturas da Direcção-Geral de Infra-Estruturas.
 
 Como primeiro detentor do cargo competiu-lhe o levantamento e a estruturação da Divisão, o que executou com rigor e eficiência, demonstrando possuir um elevado espírito de missão, um apurado sentido das responsabilidades e do dever, bem como uma assinalável capacidade de organização, a que certamente não foram estranhos sólidos conhecimentos técnico-profissionais.
 
@@ -97,10 +99,10 @@ De salientar igualmente a excelente capacidade negocial demonstrada nos diversos
 
 Oficial inteligente e discreto, praticando em elevado grau virtudes militares de carácter, lealdade e sã camaradagem, soube transmitir aos seus colaboradores o exemplo e as orientações necessárias para o eficiente cumprimento das respectivas tarefas, de modo a garantir um funcionamento estável e de excelente nível da Divisão que chefia.
 
-Pelas qualidades pessoais e profissionais evidenciadas e pelo trabalho desenvolvido e concretizado, apraz-me considerar os serviços prestados pelo tenente-coronel Meneses Falcão como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a defesa nacional e para o País.
+Pelas qualidades pessoais e profissionais evidenciadas e pelo trabalho desenvolvido e concretizado, apraz-me considerar os serviços prestados pelo tenente-coronel [nome] como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a defesa nacional e para o País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel ENGAED (NIP 023209-C) Fernando Henrique Matoso Meneses Falcão.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel ENGAED (NIP [número]) [nome].
 
 13 de Novembro de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,4 +118,4 @@ De harmonia com as disposições do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 6.º O presente diploma substitui a portaria n.º 324/2000, publicada no Diário da República, 2.ª série, n.º 52, de 2 de Março de 2000.
 
-29 de Janeiro de 2002. - O Ministro das Finanças, Guilherme d' Oliveira Martins. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.
+29 de Janeiro de 2002. - O Ministro das Finanças, Guilherme d' [nome]. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

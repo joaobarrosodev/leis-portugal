@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204338621:por
 title: Portaria n.º 869/2022
 short_title: null
-summary: Concessão da Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao nadador-salvador coordenador Renato Lúcio
-  Jacobs
+summary: Concessão da Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao nadador-salvador coordenador [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao Nadador-Salvador Coordenador Renato Lúcio Jacobs, pelos relevantes serviços prestado no salvamento marítimo e socorro a náufragos.
+É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao Nadador-Salvador Coordenador [nome], pelos relevantes serviços prestado no salvamento marítimo e socorro a náufragos.
 
 25-11-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

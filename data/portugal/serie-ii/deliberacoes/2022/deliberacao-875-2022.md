@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Para conhecimento do interessado torna-se pública, após homologação do Conse
 
 Lista de ordenação final:
 
-1.º José Manuel Rodriguez Caldeiro, classificação de 15,23 (quinze vírgula vinte e três valores);
+1.º [nome], classificação de 15,23 (quinze vírgula vinte e três valores);
 
-2.º José Pedro Monteiro de Oliveira Moura.
+2.º [nome].
 
 Do despacho de homologação cabe recurso administrativo, nos termos da legislação em vigor.
 

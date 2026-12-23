@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,4 +126,4 @@ Deliberação n.º 573/2003. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despac
 
 4 - A presente deliberação ratifica todos os actos praticados pelo subdirector-geral de Veterinária no âmbito das competências subdelegadas e delegadas.
 
-31 de Março de 2003. - Pelo Conselho Administrativo, Carlos Manuel de Agrela Pinheiro - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+31 de Março de 2003. - Pelo Conselho Administrativo, Carlos Manuel de Agrela Pinheiro - [nome] - [nome].

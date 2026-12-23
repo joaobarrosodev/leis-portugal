@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:889767717:por
 title: Aviso (extrato) n.º 22006/2024/2
 short_title: null
-summary: Designação da Prof.ª Doutora Maria João Lino Silva Gomes para o cargo de 2.º grau chefe de divisão de Obras Públicas,
-  Equipamentos e Infraestruturas.
+summary: Designação da Prof.ª [nome] para o cargo de 2.º grau chefe de divisão de Obras Públicas, Equipamentos e Infraestruturas.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +96,13 @@ validation:
 
 # Aviso (extrato) n.º 22006/2024/2
 
-Nos termos e para os efeitos previstos no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação (EPD), aplicável à Administração Local por força do artigo 1.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, faz-se público que foi designada o Prof.ª Doutora Maria João Lino Silva Gomes, ao abrigo do n.º 9 da citada disposição legal, em regime de comissão de serviço no cargo de Chefe da Divisão de Obras Públicas, Equipamentos e Infraestruturas do Mapa de Pessoal do Município da Guarda, na sequência da proposta do Júri do Procedimento de Seleção designado para proceder ao recrutamento para o cargo de direção intermédia de 2.º grau supra referido, aberto por aviso publicitado na Bolsa de Emprego Público (BEP) com o código OE202406/0115,no Diário da República, 2.ª série, n.º 88, [Aviso (extrato) n.º 11860/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11860-2024-867970953), de 05/06/2024 e no Jornal o Público de 31/05/2024, com efeitos a 13 de setembro de 2024, por ter revelado um perfil adequado e pretendido para a prossecução das atribuições e competências do referido cargo.
+Nos termos e para os efeitos previstos no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação (EPD), aplicável à Administração Local por força do artigo 1.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, faz-se público que foi designada o Prof.ª [nome], ao abrigo do n.º 9 da citada disposição legal, em regime de comissão de serviço no cargo de Chefe da Divisão de Obras Públicas, Equipamentos e Infraestruturas do Mapa de Pessoal do Município da Guarda, na sequência da proposta do Júri do Procedimento de Seleção designado para proceder ao recrutamento para o cargo de direção intermédia de 2.º grau supra referido, aberto por aviso publicitado na Bolsa de Emprego Público (BEP) com o código OE202406/0115,no Diário da República, 2.ª série, n.º 88, [Aviso (extrato) n.º 11860/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11860-2024-867970953), de 05/06/2024 e no Jornal o Público de 31/05/2024, com efeitos a 13 de setembro de 2024, por ter revelado um perfil adequado e pretendido para a prossecução das atribuições e competências do referido cargo.
 
 Nota Relativa ao Currículo Académico e Profissional da Designada:
 
 Identificação:
 
-Nome: Maria João Lino Silva Gomes.
+Nome: [nome].
 
 Data de Nascimento: [data].
 
@@ -151,7 +152,7 @@ Publicações mais relevantes:
 
 2021 - Coatora de Artigo Cientifico - “Scale effect in the spatial distribution ofGHS-POP population data”:Trabalho apresentado em EARSeL 2021 EuropeanRemote Sensing-New Solutions for Science and Practice.
 
-2017 - Autora de Capítulo de Livro. - “City Planning: Sustainability and Quality of UrbanLife” - Urbanity Theories and Project Designs New Strategies for SustainableDevelopments of Ukrainian Cities. Itália: Maria Grazia Folli_ ISBN 978-88-255-0314-2.
+2017 - Autora de Capítulo de Livro. - “City Planning: Sustainability and Quality of UrbanLife” - [nome] and Project Designs New Strategies for SustainableDevelopments of Ukrainian Cities. Itália: [nome] 978-88-255-0314-2.
 
 2015 - Tese de Doutoramento - “Planeamento Urbanístico e Morfologia Urbana em Sítios de Relevo Acidentado - Escolha ou Fatalidade: Guarda, um caso de estudo” Departamento de Engenharia Civil e Arquitetura da Universidade da Beira Interior http://hdl.handle.net/10400.6/3998.2.
 

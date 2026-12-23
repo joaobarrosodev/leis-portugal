@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ Atribuindo-lhe as competências, para:
 
 1.4.1 - Autorizar a requisição de transporte de doentes a entidades externas, nas seguintes áreas: transporte não urgente de doentes, o transporte urgente de doentes (apesar de reunir critério clínico não necessita de transporte de urgência/emergência pré-hospitalar - CODU/INEM), o transporte de produtos de e para os doentes (produtos sanguíneos, próteses, etc) e outra tipologia enquadrada pela missão da ULSA, EPE.
 
-2 - No Vogal Executivo do Conselho de Administração, Dr. João Pedro Mendes dos Santos, a coordenação dos:
+2 - No Vogal Executivo do Conselho de Administração, Dr. [nome], a coordenação dos:
 
 Gestor local de energia e recursos;
 
@@ -289,7 +291,7 @@ Atribuindo-lhe competência para:
 
 2.2.12 - Assinar a correspondência ou expediente respeitante a matérias da área financeira.
 
-3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. Nuno Miguel da Silva Marques, para além das competências próprias inerentes à Direção Clínica e à governação clinica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, e, em especial, dos:
+3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. [nome], para além das competências próprias inerentes à Direção Clínica e à governação clinica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, e, em especial, dos:
 
 Departamento de cuidados de saúde hospitalar;
 
@@ -343,7 +345,7 @@ Atribuindo-lhe competência para:
 
 3.1.14 - Assinar correspondência e expediente.
 
-4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. Sara Silveira André, para além das competências próprias inerentes à Direção Clínica e à governação clinica nos serviços, departamentos e unidades funcionais dos cuidados de saúde primários, e em particular, para:
+4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. [nome], para além das competências próprias inerentes à Direção Clínica e à governação clinica nos serviços, departamentos e unidades funcionais dos cuidados de saúde primários, e em particular, para:
 
 Departamento de saúde familiar e de saúde pública e das populações;
 
@@ -379,7 +381,7 @@ Atribuindo-lhe competência para:
 
 4.1.11 - Assinar correspondência e expediente.
 
-5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira Gestora Maria Violante Canhão Pereira Nunes, para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, e em especial, para:
+5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira [nome], para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, e em especial, para:
 
 Direção de enfermagem;
 
@@ -427,11 +429,11 @@ Comissão Gestão Risco;
 
 Comissão integração de cuidados.
 
-6.2 - O Vogal Executivo do Conselho de Administração, Dr. João Pedro Mendes dos Santos
+6.2 - O Vogal Executivo do Conselho de Administração, Dr. [nome]
 
 Comissão de otimização de recursos.
 
-6.3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. Nuno Miguel da Silva Marques;
+6.3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. [nome];
 
 Conselho médico;
 
@@ -453,7 +455,7 @@ Técnico superior diretor;
 
 Responsável pelo acesso à informação.
 
-6.4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. Sara Silveira André:
+6.4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. [nome]:
 
 Comissão local informatização clínica;
 
@@ -469,7 +471,7 @@ Grupo de nutrição entérica e parentérica.
 
 6.5 - Na Enfermeira Diretora e Vogal Executiva do
 
-Conselho de Administração, Enfermeira Gestora Maria Violante Canhão Pereira Nunes:
+Conselho de Administração, Enfermeira [nome]:
 
 Comissão de humanização;
 

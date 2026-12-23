@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ f) "Exploração vitícola" uma parcela ou conjunto de parcelas com vinha na mes
 
 Deverão constar obrigatoriamente da rotulagem da garrafa de vinho do Porto as seguintes indicações:
 
-a) A denominação de origem "Vinho do Porto", "Vin de Porto", "Port wine", "Porto", "Port", "Oporto", "Portwein", "Portvin" e "Portwijn" ou outras traduções aprovadas pelo IVDP;
+a) A denominação de origem "Vinho do Porto", "[nome]", "Port wine", "Porto", "Port", "Oporto", "Portwein", "Portvin" e "Portwijn" ou outras traduções aprovadas pelo IVDP;
 
 b) A marca, nos termos do artigo 9.º;
 
@@ -254,7 +256,7 @@ f) "Tawny" para os vinhos com indicação de idade e "Tawny" ou "White" para os 
 
 g) "Especial" ou "Special" ou "Finest" para os vinhos Reserva ou Reserve, Reserva ruby ou Ruby reserve, Reserva tawny ou Tawny reserve e Reserva branco ou White reserve;
 
-h) "Fine" para o vinho Tawny, Ruby e Branco ou White.
+h) "Fine" para o vinho Tawny, [nome] ou White.
 
 2 - Em derrogação ao disposto no n.º 1, estabelece-se o seguinte:
 

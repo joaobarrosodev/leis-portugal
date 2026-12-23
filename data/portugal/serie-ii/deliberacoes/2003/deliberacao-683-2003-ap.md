@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 683/2003 - AP. - Por deliberação do conselho de administração do Hospital do Conde do Bracial de 17 de Abril de 2003:
 
-Rosa Maria de Jesus Henriques, assistente administrativa do quadro de pessoal do Hospital do Conde do Bracial - nomeada, após concurso, assistente administrativa principal, 1.º escalão, índice 215, do mesmo quadro de pessoal, ficando exonerada da categoria anterior com efeitos à data da deliberação, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal do Hospital do Conde do Bracial - nomeada, após concurso, assistente administrativa principal, 1.º escalão, índice 215, do mesmo quadro de pessoal, ficando exonerada da categoria anterior com efeitos à data da deliberação, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Abril de 2003. - O Administrador-Delegado, Varandas de Sousa.

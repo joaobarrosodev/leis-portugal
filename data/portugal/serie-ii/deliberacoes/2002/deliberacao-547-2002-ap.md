@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Deliberação n.º 547/2002 - AP. - Por deliberação do conselho de administração de 29 de Janeiro de 2002, foram nomeados, precedendo concurso, nas categorias a seguir identificadas, com efeitos à data da publicação no Diário da República, os seguintes funcionários:
 
-Maria Cecília Baptista Bagulho - chefe de serviço de radiologia, da carreira médica hospitalar.
+[nome] - chefe de serviço de radiologia, da carreira médica hospitalar.
 
-Joaquim Augusto Pereira Marques de Oliveira - chefe de serviço de radiologia, da carreira médica hospitalar.
+[nome] - chefe de serviço de radiologia, da carreira médica hospitalar.
 
-Filomena Maria Pinheiro Nunes - assistente de ginecologia (concurso A), da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
+[nome] - assistente de ginecologia (concurso A), da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
 
-Águeda Maria Baptista Vieira - assistente de ginecologia (concurso C), da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
+[nome] - assistente de ginecologia (concurso C), da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
 
-Rosa Maria Castillo Ramos - assistente de otorrinolaringologia, da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
+[nome] - assistente de otorrinolaringologia, da carreira médica hospitalar, em regime de trabalho a tempo completo de trinta e cinco horas semanais.
 
-Vicência Maria Bancaleiro Ribeiro - assistente de pneumologia, da carreira médica hospitalar, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
+[nome] - assistente de pneumologia, da carreira médica hospitalar, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
 
-Manuela Cristina Jesus Frigideira Filipe - técnica de 1.ª classe de medicina nuclear, da carreira de técnico de diagnóstico e terapêutica.
+[nome] - técnica de 1.ª classe de medicina nuclear, da carreira de técnico de diagnóstico e terapêutica.
 
-Gracinda Maria Martins Alves - técnica principal de ortóptica, da carreira de técnico de diagnóstico e terapêutica.
+[nome] - técnica principal de ortóptica, da carreira de técnico de diagnóstico e terapêutica.
 
-Manuel Henriques Marques - técnico profissional especialista (área de artes gráficas), da carreira técnico-profissional.
+[nome] - técnico profissional especialista (área de artes gráficas), da carreira técnico-profissional.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

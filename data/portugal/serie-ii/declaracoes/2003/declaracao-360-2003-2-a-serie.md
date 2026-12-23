@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 360/2003 (2.ª série)
 
-Declaração n.º 360/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 14 de Outubro de 2003, foi registada a alteração ao Plano de Pormenor da Zona dos Assentos (Ribeiro do Baco), no município de Portalegre.
+Declaração n.º 360/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 14 de Outubro de 2003, foi registada a alteração ao Plano de Pormenor da Zona dos Assentos ([nome]), no município de Portalegre.
 
 Trata-se de uma alteração sujeita a regime simplificado, enquadrável na alínea d) do n.º 1 do artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que incide na eliminação das cotas de cércea do regulamento, mantendo-se apenas a indicação do número de pisos, e na introdução de um n.º 4 no mesmo, no qual se prevê a possibilidade de construção de caves destinadas a garagem e arrumos nos lotes cuja topografa do terreno o permita.
 
@@ -101,7 +103,7 @@ Assembleia Municipal de Portalegre
 
 Certidão
 
-Francisco José Meira Martins da Silva, primeiro-secretário da Assembleia Municipal do Concelho de Portalegre, certifica, para os devidos efeitos, que a Assembleia Municipal do Concelho de Portalegre, reunida em sessão ordinária realizada em 24 de Setembro de 2001, aprovou, por unanimidade, a deliberação da Câmara Municipal datada de 29 de Junho do ano em curso, no que concerne à alteração do Plano de Pormenor da Zona dos Assentos - Ribeiro do Baco.
+Francisco José Meira Martins da Silva, primeiro-secretário da Assembleia Municipal do Concelho de Portalegre, certifica, para os devidos efeitos, que a Assembleia Municipal do Concelho de Portalegre, reunida em sessão ordinária realizada em 24 de Setembro de 2001, aprovou, por unanimidade, a deliberação da Câmara Municipal datada de 29 de Junho do ano em curso, no que concerne à alteração do Plano de Pormenor da Zona dos Assentos - [nome].
 
 Mais foi deliberado aprovar em minuta a presente deliberação.
 
@@ -109,7 +111,7 @@ Por ser verdade passo a presente certidão, que assino e autentico com o selo br
 
 Paços do Concelho de Portalegre, 2 de Outubro de 2001. - O Primeiro-secretário, Francisco José Martins da Silva.
 
-Plano de Pormenor da Zona dos Assentos (Ribeiro do Baco) - Alteração
+Plano de Pormenor da Zona dos Assentos ([nome]) - Alteração
 
 1 - Disposições gerais:
 

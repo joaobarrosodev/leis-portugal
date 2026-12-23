@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3082441:por
 title: Portaria n.º 491/2010
 short_title: null
-summary: Nomeia o coronel de infantaria Manuel Caroço Prelhaz para o cargo de adido de defesa junto da Embaixada de Portugal
-  em Díli
+summary: Nomeia o coronel de infantaria [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Díli
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +84,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3038354:por
-  label: "Exonerado o coronel (16376380) Manuel Caroço Prelhaz, pela PORT.684/2013.15.10.2013.MNE, DR.IIS [199] de 15.10.2013\0\
-    \0"
+  label: "Exonerado o coronel ([número]) [nome], pela PORT.684/2013.15.10.2013.MNE, DR.IIS [199] de 15.10.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/684-2013-3038354
   date: '2013-10-15'
 - type: amended_by
@@ -130,9 +130,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho (todas publicadas no Diário da República, 1.ª série-B), e pela portaria n.º 117/2010, de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010:
 
-1 - Exonerar o coronel ENGEL (060156-L) Cipriano Fernando Mendes Figueiredo do cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, que acumula com idênticas funções em Camberra, na Austrália e em Jacarta, República da Indonésia, para o qual foi nomeado pela portaria n.º 875/2007, de 19 de Julho, publicada no Diário da República, 2.ª série, n.º 191, de 3 de Outubro de 2007.
+1 - Exonerar o coronel ENGEL ([número]) [nome] do cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, que acumula com idênticas funções em Camberra, na Austrália e em Jacarta, República da Indonésia, para o qual foi nomeado pela portaria n.º 875/2007, de 19 de Julho, publicada no Diário da República, 2.ª série, n.º 191, de 3 de Outubro de 2007.
 
-2 - Nomear o coronel de infantaria (16376380) Manuel Caroço Prelhaz para o cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, acumulando com idênticas funções em Camberra, na Austrália e em Jacarta, República da Indonésia.
+2 - Nomear o coronel de infantaria ([número]) [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, acumulando com idênticas funções em Camberra, na Austrália e em Jacarta, República da Indonésia.
 
 Nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

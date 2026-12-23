@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 8471/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8471-2023-220169685), publicado no Diário da República, 2.ª série, n.º 162, de 22 de agosto de 2023, a p. 28, retifica-se que onde se lê:
 
-«27289 Carlos Manuel Fortunato Viegas Carvalho Afonso (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 28 de junho de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 25187 Capitão-de-Mar-e-Guerra da classe de Marinha Raúl Manuel Pato Risso.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 28 de junho de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Capitão-de-Mar-e-Guerra da classe de Marinha [nome].»
 
 deve ler-se:
 
-«27289, Carlos Manuel Fortunato Viegas Carvalho Afonso (no quadro)
+«[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 31 de maio de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do 20085, Capitão-de-Mar-e-Guerra da classe de Marinha Paulo Jorge de Oliveira Cavaleiro Ângelo.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 31 de maio de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do [número], Capitão-de-Mar-e-Guerra da classe de Marinha [nome].»
 
 28 de agosto de 2023. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

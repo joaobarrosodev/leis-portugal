@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:157784129:por
 title: Regulamento n.º 145/2021
 short_title: null
-summary: Regulamento do Loteamento do Aglomerado do Maranhão, Avis
+summary: Regulamento do Loteamento do Aglomerado [nome], Avis
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Regulamento n.º 145/2021
 
-Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião ordinária da Câmara Municipal de Avis de 12 de agosto de 2020, e na sessão extraordinária da Assembleia Municipal de Avis de 24 de novembro de 2020, a aprovação do Regulamento do Loteamento do Aglomerado do Maranhão, Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro. O presente Regulamento, que agora se publica, foi, previamente à sua aprovação, objeto de período de consulta pública, publicado no Diário da República, 2.ª série, n.º 71/2020, de 2020-04-09 e na página oficial da Internet do Município, em cumprimento do disposto no artigo 139.º do Novo Código do Procedimento Administrativo.
+Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião ordinária da Câmara Municipal de Avis de 12 de agosto de 2020, e na sessão extraordinária da Assembleia Municipal de Avis de 24 de novembro de 2020, a aprovação do Regulamento do Loteamento do Aglomerado [nome], Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro. O presente Regulamento, que agora se publica, foi, previamente à sua aprovação, objeto de período de consulta pública, publicado no Diário da República, 2.ª série, n.º 71/2020, de 2020-04-09 e na página oficial da Internet do Município, em cumprimento do disposto no artigo 139.º do Novo Código do Procedimento Administrativo.
 
 Torna-se, ainda, público que o Regulamento entra em vigor 5 dias após a sua publicação no Diário da República.
 
 1 de fevereiro de 2021. - O Presidente da Câmara Municipal de Avis, Nuno Paulo Augusto da Silva.
 
-Regulamento do Loteamento do Aglomerado do Maranhão, Avis
+Regulamento do Loteamento do Aglomerado [nome], Avis
 
 1 - Área total de intervenção - 13193.00 m2
 

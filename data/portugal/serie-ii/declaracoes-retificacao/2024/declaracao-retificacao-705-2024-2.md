@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 705/2024/2
 
-Pelo presente se procede à retificação do [Aviso n.º 14523/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/14523-2024-872108150), publicado no Diário da República, 2.ª série, n.º 136, de 16 de julho, relativo à consolidação definitiva de mobilidade intercarreiras do trabalhador Rui Duarte Risso Pereira.
+Pelo presente se procede à retificação do [Aviso n.º 14523/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/14523-2024-872108150), publicado no Diário da República, 2.ª série, n.º 136, de 16 de julho, relativo à consolidação definitiva de mobilidade intercarreiras do trabalhador [nome].
 
 Onde se lê
 
-"[...] foi autorizada a consolidação da mobilidade intercarreiras, por meu despacho de 07 de junho de 2024, do/a trabalhador/a Rui Duarte Risso Pereira na carreira e categoria de Fiscal, na 2.ª posição remuneratória e nível remuneratório 8 da assistente técnico, a partir de 01 de julho de 2024."
+"[...] foi autorizada a consolidação da mobilidade intercarreiras, por meu despacho de 07 de junho de 2024, do/a trabalhador/a [nome] na carreira e categoria de Fiscal, na 2.ª posição remuneratória e nível remuneratório 8 da assistente técnico, a partir de 01 de julho de 2024."
 
 deve ler-se:
 
-"[...] foi autorizada a consolidação da mobilidade intercarreiras, por meu despacho de 07 de junho de 2024, do/a trabalhador/a Rui Duarte Risso Pereira na carreira e categoria de Fiscal, na 2.ª posição remuneratória e nível remuneratório 8 da carreira de fiscal, a partir de 01 de julho de 2024."
+"[...] foi autorizada a consolidação da mobilidade intercarreiras, por meu despacho de 07 de junho de 2024, do/a trabalhador/a [nome] na carreira e categoria de Fiscal, na 2.ª posição remuneratória e nível remuneratório 8 da carreira de fiscal, a partir de 01 de julho de 2024."
 
 7 de agosto de 2024. - O Presidente da Câmara, Olímpio Manuel Vidigal Galvão.
 

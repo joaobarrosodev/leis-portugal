@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:928659553:por
 title: Deliberação n.º 1037/2025
 short_title: null
-summary: Cessação da comissão de serviço do mestre Tiago Alexandre Carvalho Nascimento como coordenador do Núcleo de Infraestruturas
-  Técnicas, Sistemas de Informação e Gestão Documental, da Direção de Qualidade e Comunicação, integrada no Departamento de
-  Gestão e Administração.
+summary: Cessação da comissão de serviço do mestre [nome] como coordenador do Núcleo de Infraestruturas Técnicas, Sistemas
+  de Informação e Gestão Documental, da Direção de Qualidade e Comunicação, integrada no Departamento de Gestão e Administração.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Deliberação n.º 1037/2025
 
-O Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, IP, em reunião extraordinária de 14 de julho de 2025, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, deliberou cessar a comissão de serviço do mestre Tiago Alexandre Carvalho Nascimento, do cargo de direção intermédia de 2.º grau, como coordenador do Núcleo de Infraestruturas Técnicas, Sistemas de Informação e Gestão Documental, da Direção de Qualidade e Comunicação integrada no Departamento de Gestão e Administração, do Instituto de Gestão Financeira da Segurança Social, IP, nos termos e para os efeitos do disposto da alínea f) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+O Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, IP, em reunião extraordinária de 14 de julho de 2025, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, deliberou cessar a comissão de serviço do mestre [nome], do cargo de direção intermédia de 2.º grau, como coordenador do Núcleo de Infraestruturas Técnicas, Sistemas de Informação e Gestão Documental, da Direção de Qualidade e Comunicação integrada no Departamento de Gestão e Administração, do Instituto de Gestão Financeira da Segurança Social, IP, nos termos e para os efeitos do disposto da alínea f) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 A presente deliberação produz efeitos imediatos, sendo dado cumprimento ao disposto nos artigos 222.º e 223.º, da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
 

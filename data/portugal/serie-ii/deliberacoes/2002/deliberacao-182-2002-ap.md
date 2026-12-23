@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 182/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Dezembro de 2001:
 
-Carlos Sérgio Ramos da Silva, Fernanda Maria Loureiro Ferreira, Maria Gracinda Jesus Amaral Lourenço, Maria da Graça Loureiro Esteves, Hermínia Teixeira Couto, Gonçalina Maria Santos Almeida Correia, Maria Júlia Faro Carvalho Vaz, Fernanda Maria Nascimento Dias Ferreira Cruz, Sílvia Maria Ferreira Carrilho, Maria Amélia Rodrigues Loureiro, Zélia Santos Ferreira Pinto, Maria Conceição Loureiro Esteves, Maria Emília Varandas Santos Pinto, Maria Fátima Matos Artiaga, Maria Júlia Rego Almeida, Maria Lea Figueiredo Queirós e Maria José Ferreira Martins Bento, assistentes administrativos, da carreira de assistente administrativo - nomeados, precedendo concurso, assistentes administrativos principais, da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Janeiro de 2002, por conveniência de serviço, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos, da carreira de assistente administrativo - nomeados, precedendo concurso, assistentes administrativos principais, da carreira de assistente administrativo, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Janeiro de 2002, por conveniência de serviço, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
 17 de Dezembro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

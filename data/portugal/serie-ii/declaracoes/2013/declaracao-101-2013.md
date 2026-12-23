@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração n.º 101/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 10 de abril de 2013, foi aplicada a pena disciplinar de 125 dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º al. d), 31.º e 41.º, n.os 1 e 2, al. b), por violação do dever, de proficiência, nos termos do artigo 11.º, n.º 2, al. d), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, com referência ao determinado na comunicação n.º 5359-REPTRESGNR, de 14 de julho de 2008, do Comando-Geral da GNR, ao disposto no artigo 7.º, n.º 8, do [Despacho n.º 10393/2010](https://diariodarepublica.pt/dr/detalhe/despacho/10393-2010-1734463), que aprovou o RGSGNR, ao artigo 15.º, n.º 4, do [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro que aprovou o Estatuto dos Militares da GNR, à Diretiva n.º 28/91, de 9 de outubro de 1999 e à Circular n.º 19/99-P, de 18 de novembro de 1999, ambas da 3.ª REP/CG/GNR, ao Guarda n.º 2070988 - Armando Daniel Ferreira de Sousa, do Comando Territorial do Porto da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 10 de abril de 2013, foi aplicada a pena disciplinar de 125 dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º al. d), 31.º e 41.º, n.os 1 e 2, al. b), por violação do dever, de proficiência, nos termos do artigo 11.º, n.º 2, al. d), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, com referência ao determinado na comunicação n.º 5359-REPTRESGNR, de 14 de julho de 2008, do Comando-Geral da GNR, ao disposto no artigo 7.º, n.º 8, do [Despacho n.º 10393/2010](https://diariodarepublica.pt/dr/detalhe/despacho/10393-2010-1734463), que aprovou o RGSGNR, ao artigo 15.º, n.º 4, do [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro que aprovou o Estatuto dos Militares da GNR, à Diretiva n.º 28/91, de 9 de outubro de 1999 e à Circular n.º 19/99-P, de 18 de novembro de 1999, ambas da 3.ª REP/CG/GNR, ao Guarda n.º [número] - [nome], do Comando Territorial do Porto da Guarda Nacional Republicana.
 
 (Declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro)
 

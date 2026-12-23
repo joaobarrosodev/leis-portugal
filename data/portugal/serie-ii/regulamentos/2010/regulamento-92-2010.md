@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ validation:
 
 Regulamento de Creditação
 
-O capítulo VII do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março (que fixa o novo regime jurídico dos graus académicos e diplomas do ensino superior) consagra normas relativas à mobilidade dos estudantes entre cursos e estabelecimentos de ensino superior visando, na sequência do disposto no n.º 4 do artigo 13.º da Lei de Bases do Sistema Educativo, fixar um novo quadro de referência facilitador da creditação nos seus ciclos de estudos da Escola Superior Educadores de Infância Maria Ulrich da formação realizada no âmbito de outros ciclos de estudos superiores em estabelecimentos de ensino superior nacionais ou estrangeiros. O mesmo diploma legal veio introduzir a possibilidade de creditação da experiência profissional e a formação pós-secundária, nos termos do disposto do seu artigo 45.º
+O capítulo VII do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março (que fixa o novo regime jurídico dos graus académicos e diplomas do ensino superior) consagra normas relativas à mobilidade dos estudantes entre cursos e estabelecimentos de ensino superior visando, na sequência do disposto no n.º 4 do artigo 13.º da Lei de Bases do Sistema Educativo, fixar um novo quadro de referência facilitador da creditação nos seus ciclos de estudos da Escola Superior Educadores de Infância [nome] da formação realizada no âmbito de outros ciclos de estudos superiores em estabelecimentos de ensino superior nacionais ou estrangeiros. O mesmo diploma legal veio introduzir a possibilidade de creditação da experiência profissional e a formação pós-secundária, nos termos do disposto do seu artigo 45.º
 
 O disposto no parágrafo anterior coloca, assim, às instituições de ensino superior, um desafio que é efectivamente novo, uma vez que toda a prática anterior, em matéria de equivalências, se orientou por uma estreita comparação linear de conteúdos programáticos, não havendo, por outro lado, uma prática consolidada de creditação de experiência profissional e de formação pós-secundária obtida fora das instituições de ensino superior.
 
-As normas gerais que agora são fixadas deverão ser interpretadas como uma etapa de definição de princípios e de procedimentos adoptados pela Escola Superior de Educadores de Infância Maria Ulrich, no âmbito da creditação.
+As normas gerais que agora são fixadas deverão ser interpretadas como uma etapa de definição de princípios e de procedimentos adoptados pela Escola Superior de Educadores de Infância [nome], no âmbito da creditação.
 
 ###### Artigo 1.º — Objectivo e âmbito
 
-1 - O presente regulamento estabelece as normas relativas aos processos de creditação na ESEI Maria Ulrich, para efeitos do disposto do artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março:
+1 - O presente regulamento estabelece as normas relativas aos processos de creditação na ESEI [nome], para efeitos do disposto do artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março:
 
 a) Creditam nos seus ciclos de estudos a formação realizada no âmbito de outros ciclos de estudos superiores em estabelecimentos de ensino superior nacionais ou estrangeiros, quer a obtida no quadro da organização decorrente do Processo de Bolonha, quer a obtida anteriormente;
 
@@ -122,15 +124,15 @@ c) Reconhecem, através da atribuição de créditos, a experiencia profissional
 
 Entende-se por:
 
-1 - «Formação Certificada» a que pode ser confirmada através de certificado oficial, passado por Instituições de Ensino Superior nacionais ou estrangeiras, ou outras devidamente reconhecidas, desde que a formação seja de nível superior ou pós-secundário, incluindo as disciplinas, unidades curriculares e módulos, pertencentes a planos de estudos de cursos superiores, nacionais ou estrangeiros, e cursos de especialização tecnológica, e outros, que sejam reconhecidos pelo Conselho Técnico-Científico da ESEI Maria Ulrich.
+1 - «Formação Certificada» a que pode ser confirmada através de certificado oficial, passado por Instituições de Ensino Superior nacionais ou estrangeiras, ou outras devidamente reconhecidas, desde que a formação seja de nível superior ou pós-secundário, incluindo as disciplinas, unidades curriculares e módulos, pertencentes a planos de estudos de cursos superiores, nacionais ou estrangeiros, e cursos de especialização tecnológica, e outros, que sejam reconhecidos pelo Conselho Técnico-Científico da [nome].
 
-2 - «Creditação de Formação Certificada» o processo de atribuição de créditos de ECTS em áreas científicas, unidades curriculares e módulos de planos de estudos de cursos conferidos pela ESEI Maria Ulrich, em resultado da formação a que se refere o ponto anterior.
+2 - «Creditação de Formação Certificada» o processo de atribuição de créditos de ECTS em áreas científicas, unidades curriculares e módulos de planos de estudos de cursos conferidos pela ESEI [nome], em resultado da formação a que se refere o ponto anterior.
 
-3 - «Creditação de Experiência Profissional» o processo de atribuição de créditos do ECTS em áreas científicas e unidades curriculares de planos de estudos de cursos conferidos pela ESEI Maria Ulrich, em resultado de uma efectiva aquisição de competências decorrente de experiência profissional e competências adquiridas informais e não formais de nível adequado e compatível com o grau em causa.
+3 - «Creditação de Experiência Profissional» o processo de atribuição de créditos do ECTS em áreas científicas e unidades curriculares de planos de estudos de cursos conferidos pela ESEI [nome], em resultado de uma efectiva aquisição de competências decorrente de experiência profissional e competências adquiridas informais e não formais de nível adequado e compatível com o grau em causa.
 
 ###### Artigo 3.º — Creditação
 
-1 - Para efeitos do disposto do artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, e tendo em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma, a ESEI Maria Ulrich:
+1 - Para efeitos do disposto do artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, e tendo em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma, a ESEI [nome]:
 
 a) Credita nos seus ciclos de estudos a formação realizada no âmbito de outros ciclos de estudos superiores, em estabelecimentos de ensino superior nacionais ou estrangeiros, quer seja obtida no quadro da organização decorrente do Processo de Bolonha, quer seja obtida anteriormente;
 
@@ -142,15 +144,15 @@ c) Reconhece, através da atribuição de créditos, a experiência profissional
 
 3 - A creditação só pode ser concedida num número de créditos que coincida com um número inteiro de unidades curriculares, que o estudante fica isento de realizar, salvo se estas estiverem organizadas, internamente, em módulos bem definidos e com créditos atribuídos, de forma estável e consolidada.
 
-4 - No presente regulamento são fixadas as normas gerais relativas aos pedidos de creditação para efeitos de prosseguimento de estudos para a obtenção de grau académico ou diploma, através da atribuição de créditos de ECTS nos planos de estudos dos cursos conferidos pela ESEI Maria Ulrich.
+4 - No presente regulamento são fixadas as normas gerais relativas aos pedidos de creditação para efeitos de prosseguimento de estudos para a obtenção de grau académico ou diploma, através da atribuição de créditos de ECTS nos planos de estudos dos cursos conferidos pela ESEI [nome].
 
 ###### Artigo 4.º — Local e momentos dos pedidos de creditação
 
-1 - Os pedidos de creditação devem ser entregues na Secretaria de Direcção da Escola Superior de Educadores de Infância Maria Ulrich, mediante requerimento próprio dirigido ao Presidente do Conselho de Direcção, que os endossa à Comissão de Creditação.
+1 - Os pedidos de creditação devem ser entregues na Secretaria de Direcção da Escola Superior de Educadores de Infância [nome], mediante requerimento próprio dirigido ao Presidente do Conselho de Direcção, que os endossa à Comissão de Creditação.
 
-2 - Cabe ao Presidente do Conselho de Direcção da ESEI Maria Ulrich, fixar os momentos para os pedidos de creditação nos seus ciclos de estudo, bem como a aceitação de pedidos de creditação fora dos calendários estabelecidos.
+2 - Cabe ao Presidente do Conselho de Direcção da ESEI [nome], fixar os momentos para os pedidos de creditação nos seus ciclos de estudo, bem como a aceitação de pedidos de creditação fora dos calendários estabelecidos.
 
-3 - Para os estudantes da ESEI Maria Ulrich, cujos planos de estudos sofram alterações, a creditação no plano que entrar em vigor, da formação obtida no plano anterior, será processada directamente pela Secretaria de Direcção mediante instruções dos órgãos competentes.
+3 - Para os estudantes da ESEI [nome], cujos planos de estudos sofram alterações, a creditação no plano que entrar em vigor, da formação obtida no plano anterior, será processada directamente pela Secretaria de Direcção mediante instruções dos órgãos competentes.
 
 ###### Artigo 5.º — Documentos necessários
 
@@ -166,7 +168,7 @@ c) Documentação, trabalhos, projectos e outros elementos que demonstrem ou evi
 
 d) Indicação, quando possível, da(s) unidade(s) curricular(es), área(s) científica(s), ou conjuntos destas, onde poderá ser creditada a experiência profissional.
 
-3 - O valor das taxas e das propinas e respectiva regulamentação é estabelecido e fixado anualmente, pelo Conselho Director da Associação de Pedagogia Infantil (API), em conformidade com os artigos 1.º, alínea 9 e 47.º dos Estatutos da ESEI Maria Ulrich.
+3 - O valor das taxas e das propinas e respectiva regulamentação é estabelecido e fixado anualmente, pelo Conselho Director da Associação de Pedagogia Infantil (API), em conformidade com os artigos 1.º, alínea 9 e 47.º dos Estatutos da [nome].
 
 4 - No caso de indeferimento, total ou parcial, do pedido não há lugar a reembolso das taxas pagas.
 
@@ -216,7 +218,7 @@ e) Para períodos curriculares de duração inferior a um ano, o número de cré
 
 f) O número de créditos correspondente ao trabalho de um curso realizado a tempo inteiro é igual ao produto da duração normal do curso em anos curriculares ou fracção por 60.
 
-2 - O trabalho de um ano curricular realizado a tempo inteiro na ESEI Maria Ulrich corresponde a mil e quinhentas horas, correspondendo 1 crédito a 25 horas, e é cumprido num período de 40 semanas.
+2 - O trabalho de um ano curricular realizado a tempo inteiro na ESEI [nome] corresponde a mil e quinhentas horas, correspondendo 1 crédito a 25 horas, e é cumprido num período de 40 semanas.
 
 3 - As classificações atribuídas na creditação da formação certificada obtida em instituições de ensino superior nacionais e estrangeiras seguem o disposto no Artigo 8.º, deste regulamento.
 
@@ -286,11 +288,11 @@ e) Actualidade, no sentido de garantir que os resultados da aprendizagem ou comp
 
 5 - As classificações deverão ter em conta o perfil dos resultados da(s) unidade(s) curricular(es), área(s) científica(s), ou conjunto destas, onde é creditada a experiência profissional e as competências informais e não formais, devendo ser devidamente justificadas, as classificações que ultrapassem este perfil.
 
-6 - O número de créditos, a considerar no plano de estudo de um curso, não deve ser superior a 50 % do número total de créditos necessários para a obtenção do grau ou diploma, salvo decisão oficial diferente, ou decisão devidamente fundamentada pela Comissão de Creditação e aprovada pelo Presidente do Conselho de Direcção da ESEI Maria Ulrich.
+6 - O número de créditos, a considerar no plano de estudo de um curso, não deve ser superior a 50 % do número total de créditos necessários para a obtenção do grau ou diploma, salvo decisão oficial diferente, ou decisão devidamente fundamentada pela Comissão de Creditação e aprovada pelo Presidente do Conselho de Direcção da ESEI [nome].
 
 ###### Artigo 10.º — Comissão de Creditação
 
-1 - Para efeitos de aplicação do disposto no presente regulamento, o Conselho de Direcção e o Conselho Técnico-Científico da ESEI Maria Ulrich deverão nomear, por comum acordo, uma comissão paritária de creditação, a qual garante a funcionalidade, a coerência e a consistência dos procedimentos de creditação.
+1 - Para efeitos de aplicação do disposto no presente regulamento, o Conselho de Direcção e o Conselho Técnico-Científico da [nome] deverão nomear, por comum acordo, uma comissão paritária de creditação, a qual garante a funcionalidade, a coerência e a consistência dos procedimentos de creditação.
 
 2 - A Comissão de Creditação deverá ser constituída por docentes membros do Conselho Técnico-Científico e por outros nomeados pelo Conselho de Direcção com mandatos coincidentes com o do Conselho Técnico-Científico.
 
@@ -298,21 +300,21 @@ e) Actualidade, no sentido de garantir que os resultados da aprendizagem ou comp
 
 4 - A comissão pode trabalhar por pequenos grupos de missão e agregar outros docentes da Escola com a concordância do Presidente do Conselho de Direcção.
 
-5 - Os membros da Comissão de Creditação devem diligenciar no sentido de desenvolver, continuamente, os procedimentos de creditação estabelecidos e propor a adopção de novos procedimentos, devendo estes últimos, ser ratificados pelo Conselho Director da API, ao abrigo do artigo 1.º alínea 3 dos estatutos da ESEI Maria Ulrich.
+5 - Os membros da Comissão de Creditação devem diligenciar no sentido de desenvolver, continuamente, os procedimentos de creditação estabelecidos e propor a adopção de novos procedimentos, devendo estes últimos, ser ratificados pelo Conselho Director da API, ao abrigo do artigo 1.º alínea 3 dos estatutos da ESEI [nome].
 
-6 - Cabe ao Presidente do Conselho de Direcção da ESEI Maria Ulrich promover a realização de acções de divulgação que contribuam para uma aprendizagem contínua dos procedimentos de creditação, princípios a utilizar e promoção da consistência dos mesmos.
+6 - Cabe ao Presidente do Conselho de Direcção da ESEI [nome] promover a realização de acções de divulgação que contribuam para uma aprendizagem contínua dos procedimentos de creditação, princípios a utilizar e promoção da consistência dos mesmos.
 
-7 - A Comissão de Creditação reporta pelo menos uma vez por ano uma avaliação global da sua acção ao Conselho Director da Entidade Instituidora, Associação de Pedagogia Infantil (API), ao abrigo do artigo 1.º, alínea 3 dos estatutos da ESEI Maria Ulrich.
+7 - A Comissão de Creditação reporta pelo menos uma vez por ano uma avaliação global da sua acção ao Conselho Director da Entidade Instituidora, Associação de Pedagogia Infantil (API), ao abrigo do artigo 1.º, alínea 3 dos estatutos da ESEI [nome].
 
 ###### Artigo 11.º — Competências da Comissão de Creditação
 
-1 - É competência da Comissão de Creditação deliberar sobre qualquer creditação de experiência profissional, competências informais e não formais e de formação certificada, nos cursos de especialização tecnológica, licenciatura ou mestrado da ESEI Maria Ulrich pelos quais é responsável, qualquer que tenha sido a forma de ingresso dos estudantes.
+1 - É competência da Comissão de Creditação deliberar sobre qualquer creditação de experiência profissional, competências informais e não formais e de formação certificada, nos cursos de especialização tecnológica, licenciatura ou mestrado da ESEI [nome] pelos quais é responsável, qualquer que tenha sido a forma de ingresso dos estudantes.
 
 2 - Cabe à Comissão de Creditação impedir a dupla creditação a que se refere o ponto 4 do artigo 6.º
 
 3 - Os coordenadores dos cursos de licenciatura e de mestrado, os coordenadores de ano e os docentes devem prestar à Comissão de Creditação toda a colaboração que lhes for solicitada.
 
-4 - As deliberações da Comissão de Creditação devem ser transmitidas para visto, com a sua fundamentação, aos Presidentes do Conselho de Direcção e do Conselho Pedagógico da ESEI Maria Ulrich.
+4 - As deliberações da Comissão de Creditação devem ser transmitidas para visto, com a sua fundamentação, aos Presidentes do Conselho de Direcção e do Conselho Pedagógico da [nome].
 
 ###### Artigo 12.º — Tramitação dos processos de creditação
 
@@ -326,7 +328,7 @@ e) Actualidade, no sentido de garantir que os resultados da aprendizagem ou comp
 
 ###### Artigo 13.º — Prazos
 
-1 - Os resultados de creditação devem ser remetidos à Secretaria de Direcção da ESEI Maria Ulrich nos seguintes prazos:
+1 - Os resultados de creditação devem ser remetidos à Secretaria de Direcção da ESEI [nome] nos seguintes prazos:
 
 a) Para os processos dos candidatos referidos na alínea a) do n.º 1 do artigo 3.º: até dois dias úteis antes da data estabelecida para afixação dos resultados da candidatura;
 
@@ -334,7 +336,7 @@ b) Para os processos dos alunos referidos na alínea b) do n.º 1 do artigo 3.º
 
 c) Para os processos de creditação de experiência profissional, a que se refere a alínea c) do n.º 1 do artigo 4.º: até 60 dias úteis após a data limite da respectiva matrícula.
 
-2 - Os processos relativos a pedidos de creditação submetidos fora dos prazos estabelecidos, se devidamente autorizados pelo Presidente do Conselho de Direcção da ESEI Maria Ulrich, deverão ter resposta, no prazo de 10 dias úteis para os processos descritos nas alíneas a) e b) e de 60 dias úteis para os processos descritos nas alíneas c) do ponto anterior.
+2 - Os processos relativos a pedidos de creditação submetidos fora dos prazos estabelecidos, se devidamente autorizados pelo Presidente do Conselho de Direcção da ESEI [nome], deverão ter resposta, no prazo de 10 dias úteis para os processos descritos nas alíneas a) e b) e de 60 dias úteis para os processos descritos nas alíneas c) do ponto anterior.
 
 3 - Estes prazos podem ser prorrogados por igual período pelo Presidente do Conselho de Direcção.
 
@@ -346,9 +348,9 @@ c) Para os processos de creditação de experiência profissional, a que se refe
 
 Em caso de recurso ou de pedido de reapreciação, serão seguidos os seguintes procedimentos:
 
-a) O Presidente do Conselho de Direcção da ESEI Maria Ulrich indeferirá os requerimentos, liminarmente, sempre que não seja apresentada fundamentação para o recurso, ou quando o recurso for apresentado para além de 10 dias úteis após a notificação do estudante;
+a) O Presidente do Conselho de Direcção da ESEI [nome] indeferirá os requerimentos, liminarmente, sempre que não seja apresentada fundamentação para o recurso, ou quando o recurso for apresentado para além de 10 dias úteis após a notificação do estudante;
 
-b) Os restantes requerimentos são enviados à Comissão de Creditação da ESEI Maria Ulrich para reapreciação a qual será referendada pelos Presidentes do Conselho de Direcção e do Conselho Técnico-Científico. Em caso de desacordo constituir-se-á uma comissão arbitral de três docentes designados pelo Presidente do Conselho Director, Presidente do Conselho de Direcção e Presidente do Conselho Técnico-Científico.
+b) Os restantes requerimentos são enviados à Comissão de Creditação da [nome] para reapreciação a qual será referendada pelos Presidentes do Conselho de Direcção e do Conselho Técnico-Científico. Em caso de desacordo constituir-se-á uma comissão arbitral de três docentes designados pelo Presidente do Conselho Director, Presidente do Conselho de Direcção e Presidente do Conselho Técnico-Científico.
 
 c) Do pedido de recurso ou reapreciação são devidas taxas, devolvidas parcialmente caso seja alterado o resultado da creditação inicial.
 
@@ -360,6 +362,6 @@ c) Do pedido de recurso ou reapreciação são devidas taxas, devolvidas parcial
 
 3 - O presente regulamento deverá ser revisto e melhorado por iniciativa do Presidente do Conselho Director e dos Presidentes do Conselho de Direcção e do Conselho Técnico-Científico.
 
-02 de Fevereiro de 2010 - Pela Entidade Instituidora, Fernando Jorge Micael Pereira.
+02 de Fevereiro de 2010 - Pela Entidade Instituidora, [nome].
 
 202874029

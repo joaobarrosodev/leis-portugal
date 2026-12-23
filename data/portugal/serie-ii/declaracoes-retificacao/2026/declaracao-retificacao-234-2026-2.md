@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Tendo o [Aviso n.º 28228/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/28228-2025-945865289), publicado no Diário da República, 2.ª série, n.º 220, de 13 de novembro de 2025, sido publicado com uma incorreção, procede-se à sua retificação, nos seguintes termos:
 
-Onde se lê «Ana Paula Góis Santos Gomes, na carreira/categoria de Assistente Operacional, com remuneração base correspondente à 04.ª posição, nível 10» deve ler-se «Ana Paula Góis Santos Gomes, na carreira/categoria de assistente técnico, com remuneração base correspondente à 4.ª posição, nível 10».
+Onde se lê «[nome], na carreira/categoria de Assistente Operacional, com remuneração base correspondente à 04.ª posição, nível 10» deve ler-se «[nome], na carreira/categoria de assistente técnico, com remuneração base correspondente à 4.ª posição, nível 10».
 
 24 de fevereiro de 2026. - O Presidente da Câmara, Jorge Joaquim Piteira Macau.
 

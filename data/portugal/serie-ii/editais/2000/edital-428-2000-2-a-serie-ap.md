@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,6 +107,6 @@ Assim, e utilizando a competência prevista na alínea a) do n.º 6 do artigo 64
 
 Mais torna público que este Regulamento entra em vigor no seu todo, no dia seguinte ao da sua publicação no Diário da República.
 
-E eu, Ana Maria Alves de Oliveira Prata Ferreira, chefe da Divisão Administrativa, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa, o subscrevi.
 
 22 de Setembro de 2000. - O Presidente da Câmara, Orlando Fernandes Carvalho Mendes.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ e) Entidade inspectora (EI) - a empresa habilitada a efectuar inspecções a ins
 
 4.1 - Após a realização da inspecção periódica e encontrando-se a instalação nas condições regulamentares, a entidade inspectora emitirá o certificado de inspecção periódica respectivo, o qual mencionará o mês em que deve ser solicitada a próxima inspecção;
 
-4.2 - O original deste certificado será enviado ao proprietário, com conhecimento à EMA e Câmara Municipal;
+4.2 - O original deste certificado será enviado ao proprietário, com conhecimento à [nome];
 
 4.3 - Na sequência da emissão do certificado mencionado no n.º 4.1, a entidade inspectora emitirá um outro, vulgarmente designado chapa, sendo da competência da EMA a sua afixação na instalação, em local bem visível.
 
@@ -341,7 +343,7 @@ c) Para as instalações existentes e que não foram sujeitas a inspecção, a p
 
 ###### Artigo 8.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo de:
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo de:
 
 Prazo de informação ... Condições
 
@@ -517,7 +519,7 @@ b) 40 euros, por cada reinspecção.
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às inspecções previstas neste Regulamento compete à Câmara Municipal, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGE.
 
 ###### Artigo 23.º — Omissões
 

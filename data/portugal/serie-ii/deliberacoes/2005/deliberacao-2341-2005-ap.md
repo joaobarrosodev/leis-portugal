@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2341/2005 - AP. - Por deliberação do conselho de administração de 24 de Maio de 2005:
 
-Alice de Fátima Vieira Oliveira, Cassilda Magalhães Coelho Guedes e Delfina Alexandrina da Silva Gomes Batista, operárias qualificadas, costureiras - nomeadas definitivamente, precedendo concurso, operárias qualificadas principais, área de costura. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], operárias qualificadas, costureiras - nomeadas definitivamente, precedendo concurso, operárias qualificadas principais, área de costura. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Maio de 2005. - O Vogal Executivo, Nuno Valença Ferreira.

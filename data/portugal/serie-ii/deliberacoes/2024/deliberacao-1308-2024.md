@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Lista unitária de ordenação final do procedimento concursal simplificado para
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 14 de agosto 2024, na sequência da abertura de Procedimento concursal simplificado institucional conducente ao preenchimento de 32 (trinta e dois) postos de trabalho, na categoria de assistente da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Tâmega e Sousa, E. P. E. - Ref.ª N - Pediatria, autorizado por deliberação pelo Conselho de Administração em 11/07/2024, nos termos do [Decreto-Lei n.º 41/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2024-869623319), de 21 de junho e do Despacho n.º 7097-A/2024, do Gabinete do Ministro de Estado e das Finanças e Gabinete da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 122, suplemento, de 26 de junho de 2024, republicado na íntegra pelo Despacho n.º 7459-A/2024, no Diário da República, 2.ª série, n.º 131, suplemento, de 9 de julho de 2024, publicado por [Aviso (extrato) n.º 14481-B/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14481-b-2024-872097376), no Diário da República, 2.ª série, n.º 135, suplemento, de 15 de julho de 2024, em complemento com o aviso integral publicitado na sítio da Internet da ULS Tâmega e Sousa, EPE:
 
-1.º Dr.ª Diana Luísa Batalha Alba - 19,573 valores;
+1.º Dr.ª [nome] - 19,573 valores;
 
-2.º Dr.ª Vilma Neto Santos Lopes - 19,407 valores;
+2.º Dr.ª [nome] - 19,407 valores;
 
-3.º Dr.ª Catarina Isabel Pinto Menezes Ferreira - 19,291 valores;
+3.º Dr.ª [nome] - 19,291 valores;
 
-4.º Dr.ª Barbara Ramos Pereira Moreira Neto - 19,069 valores;
+4.º Dr.ª [nome] - 19,069 valores;
 
-5.º Dr.ª Sara Alexandra Pinheiro Monteiro - 18,972 valores;
+5.º Dr.ª [nome] - 18,972 valores;
 
-6.º Dr.ª Joana Filipa Pinto São Martinho Oliveira - 18,826 valores;
+6.º Dr.ª [nome] - 18,826 valores;
 
-7.º Dr.ª Daniela Ester Brígido Santos Ribeiro - 15,811 valores.
+7.º Dr.ª [nome] - 15,811 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

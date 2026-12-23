@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1727/2002 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 11 de Julho de 2002:
 
-Maria Adelina Sá Rocha Oliveira - nomeada costureira principal, 5.º escalão, índice 245.
+[nome] - nomeada costureira principal, 5.º escalão, índice 245.
 
-Etelvina Prazeres Antunes Carvalho - nomeada costureira principal, 5.º escalão, índice 245.
+[nome] - nomeada costureira principal, 5.º escalão, índice 245.
 
-Maria América Marques Almeida - nomeada costureira principal, 5.º escalão, índice 245.
+[nome] - nomeada costureira principal, 5.º escalão, índice 245.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ deve ler-se:
 
 Retifica-se, de igual modo, o ponto XII, nos seguintes termos, pelo que onde se lê:
 
-«Doutora Maria José Umbelino Ferreira, Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa.»
+«Doutora [nome], Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa.»
 
 deve ler-se:
 
-«Doutora Maria José Umbelino Ferreira, Professora Catedrática Jubilada da Faculdade de Farmácia da Universidade de Lisboa.»
+«Doutora [nome], Professora Catedrática Jubilada da Faculdade de Farmácia da Universidade de Lisboa.»
 
 29 de abril de 2026. - A Diretora, Prof.ª Doutora Maria da Graça Tavares Rebelo de Soveral Rodrigues.
 

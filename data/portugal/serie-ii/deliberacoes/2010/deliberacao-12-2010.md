@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1997985:por
 title: Deliberação n.º 12/2010
 short_title: null
-summary: Integração de Maria de Lurdes Freitas Artur no mapa de pessoal da Comissão de Acesso aos Documentos Administrativos
+summary: Integração de [nome] no mapa de pessoal da Comissão de Acesso aos Documentos Administrativos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 A Comissão de Acesso aos Documentos Administrativos (CADA) aprovou, na sua sessão de 2 de Dezembro de 2009, o Parecer n.º 362/2009, referente ao respectivo Regulamento Orgânico e ao seu mapa de pessoal.
 
-A Senhora D. Maria de Lurdes Freitas Artur, a exercer funções nesta Comissão, estava, enquanto funcionária do Ministério da Educação (ME), afecta aos Serviços Sociais do mesmo Ministério (SSME).
+A Senhora [nome], a exercer funções nesta Comissão, estava, enquanto funcionária do Ministério da Educação (ME), afecta aos Serviços Sociais do mesmo Ministério (SSME).
 
 No âmbito do Programa de Reestruturação da Administração Central do Estado (PRACE), foi publicada, em 21 de Abril de 2006, a Resolução n.º 39/2006, que determinou a extinção dos SSME e a integração das respectivas atribuições nos Serviços Sociais da Administração Pública (SSAP).
 
@@ -114,7 +116,7 @@ O n.º 9 do artigo 12.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/d
 
 O n.º 13 do artigo 13.º da mencionada [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, preceito relativo ao procedimento de mobilidade em caso de fusão, considera "correspondentemente aplicável o disposto nos n.os 9 a 13 do artigo anterior".
 
-Uma vez que a referida trabalhadora reúne as condições acima descritas e manifestou o seu interesse na integração no mapa de pessoal da CADA, a Comissão de Acesso aos Documentos Administrativos delibera integrar a Senhora D. Maria de Lurdes Freitas Artur no respectivo mapa de pessoal, na carreira de assistente técnico, com efeitos a partir de 1 de Janeiro de 2010.
+Uma vez que a referida trabalhadora reúne as condições acima descritas e manifestou o seu interesse na integração no mapa de pessoal da CADA, a Comissão de Acesso aos Documentos Administrativos delibera integrar a Senhora [nome] no respectivo mapa de pessoal, na carreira de assistente técnico, com efeitos a partir de 1 de Janeiro de 2010.
 
 Aprovada em 22 de Dezembro de 2009. - O Presidente da CADA, António José Pimpão.
 

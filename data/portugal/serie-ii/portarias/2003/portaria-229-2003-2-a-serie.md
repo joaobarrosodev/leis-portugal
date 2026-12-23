@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ validation:
 
 Portaria n.º 229/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do disposto na alínea c) do n.º 1 do artigo 68.º do EMFAR, de acordo com o estipulado no n.º 1 do artigo 168.º e no n.º 2 do artigo 223.º do mesmo Estatuto, e conforme o estabelecido nos n.os 2.º e 4.º da [Portaria n.º 1129/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1129-2000-599694), de 29 de Novembro, ingressar os seguintes oficiais na classe de técnicos superiores navais, no posto de subtenente, a contar de 1 de Setembro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, ficando colocados no 1.º escalão do novo posto e tendo, nos casos aplicáveis, direito ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto:
 
-4500297, 2TEN TSN RC Hélder José Nunes Costa.
+[número], 2TEN TSN RC [nome].
 
-9101295, 2TEN TSN RC Ana Isabel de Oliveira Pereira Pinto de Sousa.
+[número], 2TEN TSN RC [nome].
 
-9101000, STEN TSN RC Nuno Alexandre Mendes Flores.
+[número], [nome].
 
 Estes oficiais, uma vez ingressados, deverão ser inscritos na lista de antiguidade do seu posto e classe, tal como vão ordenados.
 
-Conforme o estipulado no n.º 4 do artigo 168.º do EMFAR, os segundos-tenentes 4500297, Hélder José Nunes da Costa, e 9101295, Ana Isabel de Oliveira Pereira Pinto de Sousa, ficam graduados no posto de segundo-tenente, tendo direito ao diferencial remuneratório previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Conforme o estipulado no n.º 4 do artigo 168.º do EMFAR, os segundos-tenentes [número], [nome], e [número], [nome], ficam graduados no posto de segundo-tenente, tendo direito ao diferencial remuneratório previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 9101098, segundo-tenente da classe de técnicos superiores navais Ernestina Maria Santos Silva.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], segundo-tenente da classe de técnicos superiores navais [nome].
 
 4 de Fevereiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

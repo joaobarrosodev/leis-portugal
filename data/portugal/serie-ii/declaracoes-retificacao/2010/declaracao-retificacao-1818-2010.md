@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1818/2010
 
-Por ter sido publicado com inexactidão, rectifica-se o aviso n.º 15969/2010, inserto no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010. Assim, de harmonia com o meu despacho referência RH.D.19/2010, de 2 de Agosto, na alínea c) do n.º 16 do referido aviso, onde se lê «Presidente - Eng.º José Augusto Furtado Montez (chefe de divisão); 1.º Vogal - Eng.ª Sónia Maria Lopes Martinho (chefe de divisão); 2.º Vogal - Dra. Eunice Alexandra Freitas dos Reis Baltazar (técnico superior); Vogais suplentes - Dr. Victor Manuel dos Santos Correia (técnico superior) e Reinaldo Assunção da Silva Alves (coordenador técnico)» deve ler-se «Presidente - engenheira Sónia Maria Lopes Martinho (chefe de divisão); 1.º vogal - Dr. Emanuel Pedro dos Reis Varela (técnico superior); 2.º vogal - Dr.ª Eunice Alexandra Freitas dos Reis Baltazar (técnico superior); vogais suplentes: Dr. Victor Manuel dos Santos Correia (técnico superior) e Reinaldo Assunção da Silva Alves (coordenador técnico)».
+Por ter sido publicado com inexactidão, rectifica-se o aviso n.º 15969/2010, inserto no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010. Assim, de harmonia com o meu despacho referência RH.D.19/2010, de 2 de Agosto, na alínea c) do n.º 16 do referido aviso, onde se lê «Presidente - Eng.º [nome] (chefe de divisão); 1.º Vogal - Eng.ª [nome] (chefe de divisão); 2.º Vogal - Dra. [nome] (técnico superior); Vogais suplentes - Dr. [nome] (técnico superior) e [nome] (coordenador técnico)» deve ler-se «Presidente - engenheira [nome] (chefe de divisão); 1.º vogal - Dr. [nome] (técnico superior); 2.º vogal - Dr.ª [nome] (técnico superior); vogais suplentes: Dr. [nome] (técnico superior) e [nome] (coordenador técnico)».
 
 10 de Agosto de 2010. - Por delegação do Presidente da Câmara, a Vereadora do pelouro de Recursos Humanos, Arminda de Lurdes Andrez.
 

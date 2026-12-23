@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956805:por
 title: Deliberação n.º 994/2008
 short_title: null
-summary: Nomeação de assistentes graduados de neurologia Dr. José António Vieira Branco e José Manuel Ferreira de Castro
+summary: Nomeação de assistentes graduados de neurologia Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberações do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho E.P.E., de 13/03/2008:
 
-José António Vieira Branco, nomeado Assistente Graduado de Neurologia, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com efeitos a 21/10/2007.
+[nome], nomeado Assistente Graduado de Neurologia, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com efeitos a 21/10/2007.
 
-José Manuel Ferreira de Castro, nomeado Assistente Graduado de Neurologia, em regime de tempo completo, 1º escalão/índice 145, com efeitos a 01/10/2005.
+[nome], nomeado Assistente Graduado de Neurologia, em regime de tempo completo, 1º escalão/índice 145, com efeitos a 01/10/2005.
 
 26 de Março de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

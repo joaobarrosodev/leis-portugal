@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, a União das Freguesias de Carcavelos e Parede, adiante designado por Empregador Público (EP) e representada por Zilda Maria Espedita Costa da Silva na qualidade de Presidente de Junta e por outro, a totalidade dos trabalhadores da EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins e representado por Ludgero Paulo Nascimento Pintão e José Manuel Coutinho Sousa na qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
+1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, a União das Freguesias de Carcavelos e Parede, adiante designado por Empregador Público (EP) e representada por [nome] na qualidade de Presidente de Junta e por outro, a totalidade dos trabalhadores da EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins e representado por [nome] na qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
 
 2 - O presente ACEP é celebrado ao abrigo do disposto no artigo 347.º Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, adiante designada por LTFP, aplica-se no âmbito territorial abrangido pela EP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -315,9 +317,9 @@ Zilda Costa da Silva, Presidente da Junta.
 
 Pela Associação Sindical:
 
-Ludgero Paulo Nascimento Pintão, Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-José Manuel Coutinho Sousa, Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 30 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 151/2015, a fls. 54, do Livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1039/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 25 de Junho de 2003:
 
-Maria Filomena Valente Falcão Coelho, assistente graduada da carreira médica de clínica geral, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Alvalade - autorizada a concessão de licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Agosto de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada da carreira médica de clínica geral, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, Centro de Saúde de Alvalade - autorizada a concessão de licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Agosto de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Agosto de 2003. - A Coordenadora, Sílvia Graça.

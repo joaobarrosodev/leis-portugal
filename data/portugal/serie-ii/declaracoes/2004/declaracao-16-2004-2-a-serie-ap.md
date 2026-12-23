@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 16/2004 (2.ª série) - AP. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 14 de Junho de 2004:
 
-Dr. Jorge de Almeida Pereira, assistente hospitalar de cirurgia geral - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 10 de Janeiro, Estatuto Nacional de Saúde, com início em 10 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar de cirurgia geral - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 10 de Janeiro, Estatuto Nacional de Saúde, com início em 10 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Julho de 2004. - A Presidente do Conselho de Administração, Ana Maria Abrantes Mendes Abrantes.

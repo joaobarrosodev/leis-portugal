@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Considerando o previsto no n.º 6 do artigo 3.º do respetivo regimento, o Conselho Técnico-Científico (CTC), delibera, por unanimidade, o seguinte:
 
-1 - Delegar no seu presidente, José Carlos Rodrigues Gomes, ao abrigo do disposto no n.º 3 e 4 do artigo 44.º e do artigo 47.º do Código do Procedimento Administrativo (CPA), a competência para a prática dos seguintes atos:
+1 - Delegar no seu presidente, [nome], ao abrigo do disposto no n.º 3 e 4 do artigo 44.º e do artigo 47.º do Código do Procedimento Administrativo (CPA), a competência para a prática dos seguintes atos:
 
 a) Emissão de parecer sobre pedidos de participação de docentes em eventos de carácter científico de curta duração designadamente, congressos, seminários, colóquios e eventos análogos, a realizar no país ou no estrangeiro;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Ao abrigo do disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear encarregado de missão o engenheiro Francisco Manuel de Oliveira Martins, responsável pela concepção, planeamento e coordenação da instalação de uma rede de parques de recepção de madeira ardida, os quais poderão funcionar em parques já existentes e têm por finalidade a recepção, a um preço fixado de garantia, das madeiras ardidas, bem como a determinação do destino a dar-lhes.
+1 - Nomear encarregado de missão o engenheiro [nome], responsável pela concepção, planeamento e coordenação da instalação de uma rede de parques de recepção de madeira ardida, os quais poderão funcionar em parques já existentes e têm por finalidade a recepção, a um preço fixado de garantia, das madeiras ardidas, bem como a determinação do destino a dar-lhes.
 
 2 - Fixar como competências do encarregado de missão o estabelecimento de normas reguladoras do funcionamento dos parques de madeira ardida, bem como o respectivo apoio técnico.
 

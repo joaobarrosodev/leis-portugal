@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,21 +150,21 @@ f) Apoiar, quando necessário, pessoas da comunidade NOVA School of Law em mobil
 
 3 - O período de mobilidade tem a duração mínima de dois meses (estágios), dois meses (estudos) e máxima de doze meses, salvaguardando-se potenciais alterações futuras das regras dos programas de mobilidade, publicitadas em edital.
 
-4 - A atribuição de bolsas está dependente da dotação financeira atribuída pela Agência Nacional Erasmus+ à Universidade NOVA de Lisboa e da repartição de verbas entre as unidades orgânicas decidida pela Reitoria da Universidade NOVA de Lisboa, para as mobilidades financiadas pelo Programa Erasmus+. Poderão existir eventuais bolsas internas, a publicitar, para os programas de mobilidade da NOVA School of Law.
+4 - A atribuição de bolsas está dependente da dotação financeira atribuída pela Agência Nacional [nome]+ à Universidade NOVA de Lisboa e da repartição de verbas entre as unidades orgânicas decidida pela Reitoria da Universidade NOVA de Lisboa, para as mobilidades financiadas pelo Programa [nome]+. Poderão existir eventuais bolsas internas, a publicitar, para os programas de mobilidade da NOVA School of Law.
 
-5 - As bolsas atribuídas a estudantes Erasmus+ ou destinadas a outras mobilidades constituem apenas um complemento para as despesas extraordinárias decorrentes da mobilidade. Destinam-se a proporcionar uma ajuda para os custos adicionais de mobilidade, e não a suportar o custo total da mobilidade no estrangeiro.
+5 - As bolsas atribuídas a estudantes [nome]+ ou destinadas a outras mobilidades constituem apenas um complemento para as despesas extraordinárias decorrentes da mobilidade. Destinam-se a proporcionar uma ajuda para os custos adicionais de mobilidade, e não a suportar o custo total da mobilidade no estrangeiro.
 
 ###### Artigo 5.º — Fases de candidatura
 
-1 - Mobilidades Erasmus+:
+1 - [nome]+:
 
-a) As candidaturas para mobilidades de estágio no âmbito do programa Erasmus+ abrem em cada um dos semestres do ano letivo, com fases a determinar em edital.
+a) As candidaturas para mobilidades de estágio no âmbito do programa [nome]+ abrem em cada um dos semestres do ano letivo, com fases a determinar em edital.
 
-b) As candidaturas para mobilidades de estudos no âmbito do programa Erasmus+ abrem uma vez por ano letivo, numa fase única, com datas a determinar em edital, à qual pode concorrer qualquer estudante com inscrição em vigor na NOVA School of Law no ano letivo de candidatura.
+b) As candidaturas para mobilidades de estudos no âmbito do programa [nome]+ abrem uma vez por ano letivo, numa fase única, com datas a determinar em edital, à qual pode concorrer qualquer estudante com inscrição em vigor na NOVA School of Law no ano letivo de candidatura.
 
-c) Caso não tenha sido atribuídas a totalidade das bolsas Erasmus+, a coordenação do Programa Erasmus+ pode decidir abrir nova fase de candidaturas.
+c) Caso não tenha sido atribuídas a totalidade das bolsas [nome]+, a coordenação do Programa [nome]+ pode decidir abrir nova fase de candidaturas.
 
-2 - Outros programas de mobilidade a que a Faculdade esteja vinculada terão fases de candidatura distintas (embora possam ser concomitantes com os prazos do programa Erasmus+), publicitadas em edital próprio.
+2 - Outros programas de mobilidade a que a Faculdade esteja vinculada terão fases de candidatura distintas (embora possam ser concomitantes com os prazos do programa [nome]+), publicitadas em edital próprio.
 
 3 - Poderão existir eventuais incompatibilidades entre candidaturas a programas de mobilidade, devendo cada estudante consultar os regulamentos respetivos de cada programa no website da Faculdade.
 
@@ -192,7 +194,7 @@ a) Estudantes com matrícula e inscrição na NOVA School of Law num programa de
 
 b) Inscrição em vigor numa unidade curricular que permita creditação do estágio - Go Global, Trabalho Extracurricular de 1.º ciclo ou Estágio com Relatório do 2.º Ciclo, no momento da mobilidade;
 
-c) Estágio em Instituição relevante num dos países participantes do Programa Erasmus+, com duração mínima de 2 meses (ou 60 dias) e máxima de 12 meses;
+c) Estágio em Instituição relevante num dos países participantes do Programa [nome]+, com duração mínima de 2 meses (ou 60 dias) e máxima de 12 meses;
 
 2 - A inscrição nas UC Go Global e Trabalho Extracurricular do 1.º ciclo podem ser realizadas por estudantes de todos os ciclos, ao abrigo do artigo 4.º do [Regulamento n.º 1126/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/1126-2020-152355146) da NOVA School of Law.
 
@@ -218,7 +220,7 @@ c) Estudantes com média mais elevada, à data da seriação das candidaturas, d
 
 3 - Os critérios mencionados no ponto 1 serão aplicáveis a candidaturas para mobilidades em países fora do Programa que usufruam de um envelope financeiro específico, publicitado em edital anual.
 
-4 - Considerando que o número de bolsas Erasmus+ é limitado e variável a cada ano letivo, não é garantida uma bolsa Erasmus+ a cada participante, ou a comparticipação da totalidade do período de mobilidade. Contudo, estudantes denominado/as bolseiro/as “zero” beneficiam de todas as condições e direitos de participação no programa, à exceção do valor monetário.
+4 - Considerando que o número de bolsas [nome]+ é limitado e variável a cada ano letivo, não é garantida uma bolsa [nome]+ a cada participante, ou a comparticipação da totalidade do período de mobilidade. Contudo, estudantes denominado/as bolseiro/as “zero” beneficiam de todas as condições e direitos de participação no programa, à exceção do valor monetário.
 
 ###### Artigo 12.º — Resultados da seriação
 
@@ -230,11 +232,11 @@ O Serviço de Mobilidade informará os/as candidatos/as dos resultados de seria�
 
 2 - O Learning Agreement for Traineeships (LAT) é o documento a entregar no Serviço de Mobilidade antes de se iniciar o período de mobilidade, do qual consta o Plano de Estágio. Este documento tem de estar assinado pelo/a estudante, pela instituição de acolhimento e pela NOVA School of Law.
 
-###### Artigo 14.º — Contrato Erasmus+
+###### Artigo 14.º — Contrato [nome]+
 
-1 - Estudantes com bolsa da Ação Social universitária que realizem um período de mobilidade ao abrigo do Programa Erasmus+ receberão uma Bolsa Suplementar SAS.
+1 - Estudantes com bolsa da Ação Social universitária que realizem um período de mobilidade ao abrigo do Programa [nome]+ receberão uma Bolsa Suplementar SAS.
 
-2 - O contrato Erasmus+ só será emitido após validação do LAT e sua assinatura pelo/a estudante, pela Instituição de acolhimento e pela NOVA School of Law.
+2 - O contrato [nome]+ só será emitido após validação do LAT e sua assinatura pelo/a estudante, pela Instituição de acolhimento e pela NOVA School of Law.
 
 3 - Depois de recebido o contrato devidamente assinado nos serviços da Faculdade, o mesmo é enviado para pagamento junto da Reitoria da Universidade NOVA de Lisboa. No contrato são indicados os prazos previstos para pagamento das várias tranches da bolsa, no caso da sua atribuição.
 
@@ -248,13 +250,13 @@ O Serviço de Mobilidade informará os/as candidatos/as dos resultados de seria�
 
 1 - No fim do período de mobilidade, para que possam receber a 2.ª tranche do valor de bolsa, e por forma a não terem que devolver o valor da bolsa, na íntegra, os/as estudantes devem entregar a 3.º parte do LAT, After the Mobility, preenchida, assinada e carimbada pela pessoa responsável da instituição de acolhimento, com a data (exata) de início e fim do estágio, comprovando que este foi concluído com sucesso.
 
-2 - Cada estudante terá que realizar um teste online com o objetivo de avaliar a evolução das suas competências linguísticas (teste OLS) bem como responder online, e segundo indicações da Agência Nacional Erasmus+, a um relatório sobre o seu período de mobilidade. A não submissão deste relatório poderá originar a obrigação de devolução do montante da bolsa Erasmus+ atribuído.
+2 - Cada estudante terá que realizar um teste online com o objetivo de avaliar a evolução das suas competências linguísticas (teste OLS) bem como responder online, e segundo indicações da Agência Nacional [nome]+, a um relatório sobre o seu período de mobilidade. A não submissão deste relatório poderá originar a obrigação de devolução do montante da bolsa [nome]+ atribuído.
 
 3 - Qualquer estudante que não conclua o estágio com sucesso terá de devolver o montante total bolsa já recebido.
 
-4 - Períodos reais de mobilidade inferiores ao período definido no Contrato Erasmus+, poderão, no ajuste dos dias em mobilidade, proporcional ao período real executado, significar uma diminuição no valor da bolsa, implicando uma diminuição ou anulação do pagamento da 2.ª tranche, e devolução de montantes já recebidos.
+4 - Períodos reais de mobilidade inferiores ao período definido no Contrato [nome]+, poderão, no ajuste dos dias em mobilidade, proporcional ao período real executado, significar uma diminuição no valor da bolsa, implicando uma diminuição ou anulação do pagamento da 2.ª tranche, e devolução de montantes já recebidos.
 
-5 - Para além da informação contida neste regulamento, cada estudante deve ler atentamente o contrato Erasmus+. A assinatura do contrato constitui vínculo a todas as obrigações que dele decorrem.
+5 - Para além da informação contida neste regulamento, cada estudante deve ler atentamente o contrato [nome]+. A assinatura do contrato constitui vínculo a todas as obrigações que dele decorrem.
 
 ### CAPÍTULO IV — PROCESSO DE CANDIDATURA A MOBILIDADES DE ESTUDANTES PARA ESTUDOS NO ÂMBITO DO PROGRAMA ERASMUS+
 
@@ -296,9 +298,9 @@ e) Certificado de competência linguística.
 
 ###### Artigo 21.º — Alterações ao plano de estudos e prorrogação das mobilidades de estudo
 
-1 - Durante a mobilidade de estudos, apenas são aceites alterações ao plano de estudos inicial aprovadas pela coordenação Erasmus+.
+1 - Durante a mobilidade de estudos, apenas são aceites alterações ao plano de estudos inicial aprovadas pela coordenação [nome]+.
 
-2 - A prorrogação de mobilidade de estudos depende da aprovação pela coordenação Erasmus+ do novo contrato de estudos revisto (Changes to the Learning Agreement), bem como da anuência da universidade de acolhimento.
+2 - A prorrogação de mobilidade de estudos depende da aprovação pela coordenação [nome]+ do novo contrato de estudos revisto (Changes to the Learning Agreement), bem como da anuência da universidade de acolhimento.
 
 3 - Cada estudante tem a possibilidade de fazer um pedido de extensão do período de mobilidade, desde que o faça com uma antecedência mínima de 30 dias da data prevista para o final da mobilidade.
 
@@ -326,11 +328,11 @@ c) Restantes estudantes.
 
 5 - Estudantes que não obtenham aprovação em nenhuma unidade curricular terão de devolver o montante da bolsa de mobilidade recebido. Caso o período de mobilidade não tenha reconhecimento/resultados positivos sem motivos de força maior, a bolsa de mobilidade deverá ser devolvida, na totalidade.
 
-6 - Todas as obrigações e direitos relativos ao estatuto de bolseiro/a Erasmus+ estão plasmados no contrato Erasmus+ e respetivos anexos. Para além da informação contida neste Regulamento, cada estudante deve ler atentamente o contrato Erasmus+ que assina, estando vinculado a todas as obrigações que dele decorrem.
+6 - Todas as obrigações e direitos relativos ao estatuto de bolseiro/a Erasmus+ estão plasmados no contrato [nome]+ e respetivos anexos. Para além da informação contida neste Regulamento, cada estudante deve ler atentamente o contrato [nome]+ que assina, estando vinculado a todas as obrigações que dele decorrem.
 
 ###### Artigo 24.º — Reconhecimento de créditos, equivalências e classificações
 
-1 - O reconhecimento de créditos e classificações é efetuado por uma comissão composta pela Coordenação Erasmus+ e por dois outros membros nomeados pelo Conselho Científico da NOVA School of Law.
+1 - O reconhecimento de créditos e classificações é efetuado por uma comissão composta pela Coordenação [nome]+ e por dois outros membros nomeados pelo Conselho Científico da NOVA School of Law.
 
 2 - Às unidades curriculares realizadas com aproveitamento pelo/a estudante na universidade de acolhimento, podem ser reconhecidos créditos e classificações, se constarem do contrato de estudos (Learning Agreement) e do certificado de registo académico (Transcript of Records).
 
@@ -340,11 +342,11 @@ c) Restantes estudantes.
 
 5 - Às unidades curriculares realizadas na universidade de acolhimento são conferidos os créditos ECTS atribuídos pela universidade de acolhimento, salvo no caso de equivalências a disciplinas obrigatórias e de opção restrita, que apenas podem ser reconhecidas se preencherem o número de ECTS previstos na NOVA School of Law, devendo ao eventual excesso ser dada equivalência como créditos de opção livre.
 
-6 - No histórico do estudante consta a referência à frequência das disciplinas realizadas no Programa Erasmus+, bem como a menção das disciplinas a que estas correspondem na NOVA School of Law.
+6 - No histórico do estudante consta a referência à frequência das disciplinas realizadas no Programa [nome]+, bem como a menção das disciplinas a que estas correspondem na NOVA School of Law.
 
 7 - Os semestres realizados em mobilidade contam para a soma do número de semestres total de cada estudante, para efeitos de bonificação da média final prevista no regulamento do primeiro ciclo de estudos.
 
-8 - As classificações das unidades curriculares efetuadas obtidas no programa Erasmus+ são tidas em conta no cálculo da média do curso da NOVA School of Law, nos termos das normas de conversão legais aplicáveis e creditações realizadas.
+8 - As classificações das unidades curriculares efetuadas obtidas no programa [nome]+ são tidas em conta no cálculo da média do curso da NOVA School of Law, nos termos das normas de conversão legais aplicáveis e creditações realizadas.
 
 9 - Não podem ser reconhecidas unidades curriculares feitas em mobilidade com um conteúdo programático semelhante às que o estudante tenha concluído na NOVA School of Law.
 
@@ -360,7 +362,7 @@ c) Restantes estudantes.
 
 ###### Artigo 26.º — Seriação e formalização
 
-1 - As candidaturas de pessoal docente são seriadas pela Direção, ouvida a Coordenação Erasmus+, em função dos seguintes critérios:
+1 - As candidaturas de pessoal docente são seriadas pela Direção, ouvida a Coordenação [nome]+, em função dos seguintes critérios:
 
 a) Relevância e enquadramento do plano de trabalhos e natureza estratégica da entidade parceira, tendo em conta a missão e objetivos da Faculdade (com ponderação de 70 %);
 
@@ -368,7 +370,7 @@ b) Menor valor dos apoios a deslocações em serviço atribuídos nos últimos t
 
 c) Maior antiguidade na Faculdade (com ponderação de 10 %).
 
-2 - As candidaturas de pessoal não docente são seriadas pelo/a Administrador/a Executivo/a, ouvida a Coordenação Erasmus+, em função dos seguintes critérios:
+2 - As candidaturas de pessoal não docente são seriadas pelo/a Administrador/a Executivo/a, ouvida a Coordenação [nome]+, em função dos seguintes critérios:
 
 a) Relevância e enquadramento do plano de trabalhos e natureza estratégica da entidade parceira, tendo em conta a missão e objetivos da Faculdade (com ponderação de 70 %)
 
@@ -380,7 +382,7 @@ c) Maior antiguidade na Faculdade (com ponderação de 10 %).
 
 4 - Fora do âmbito de cada concurso, a Direção da Faculdade pode designar elementos do pessoal docente ou não docente a quem será atribuída bolsa de mobilidade, sempre que se verifique a ausência ou insuficiência de candidaturas, e/ou para a realização de uma missão específica com relevância para o serviço e para o contacto com as instituições de ensino superior congéneres.
 
-5 - A formalização do contrato Erasmus+ e documentos finais da mobilidade deve seguir as indicações realizadas pelo Serviço de Mobilidade, bem como o plasmado no contrato Erasmus+ assinado pelo/a participante. Incumprimentos do contrato poderão implicar devolução da bolsa Erasmus+ recebida.
+5 - A formalização do contrato [nome]+ e documentos finais da mobilidade deve seguir as indicações realizadas pelo Serviço de Mobilidade, bem como o plasmado no contrato [nome]+ assinado pelo/a participante. Incumprimentos do contrato poderão implicar devolução da bolsa [nome]+ recebida.
 
 ### CAPÍTULO VI — DISPOSIÇÕES FINAIS
 

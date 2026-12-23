@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Portaria n.º 860/2000 (2.ª série)
 
-Portaria n.º 860/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os cadetes da classe de técnicos superiores navais em serviço efectivo normal graduados em aspirante 4100500, Luís Filipe Almeida Valente, 9100200, Augusto Manuel dos Reis Marinho, 9100500, Rui André de Jesus dos Santos Querido, 9100300, Miguel José da Silva Pereira Fernandes Homem, 4100200, Ricardo Telmo Alves Neto Fernandes, 9100400, Sónia Cristina Fernandes Teodoro e 9100100, Carlos Alberto Neves Abrantes Fiúsa, no serviço efectivo em regime de voluntariado, no posto de aspirante, a contar de 20 de Maio de 2000, em conformidade com o previsto na alínea a) do n.º 1 do artigo 371.º do Estatutos dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e graduar no posto de subtenente, de acordo com o n.º 2 do mesmo artigo e Estatuto, data a partir da qual conta a respectiva antiguidade, deixando de estar graduados no posto de aspirante, nos termos estabelecidos na alínea b) do n.º 1 do artigo 70.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, auferindo a retribuição monetária fixada no artigo 2.º do [Decreto-Lei n.º 158/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1992-275444), de 21 de Julho, a actulizar em conformidade com a legislação aplicável.
+Portaria n.º 860/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os cadetes da classe de técnicos superiores navais em serviço efectivo normal graduados em aspirante [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome] e [número], [nome], no serviço efectivo em regime de voluntariado, no posto de aspirante, a contar de 20 de Maio de 2000, em conformidade com o previsto na alínea a) do n.º 1 do artigo 371.º do Estatutos dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e graduar no posto de subtenente, de acordo com o n.º 2 do mesmo artigo e Estatuto, data a partir da qual conta a respectiva antiguidade, deixando de estar graduados no posto de aspirante, nos termos estabelecidos na alínea b) do n.º 1 do artigo 70.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, auferindo a retribuição monetária fixada no artigo 2.º do [Decreto-Lei n.º 158/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1992-275444), de 21 de Julho, a actulizar em conformidade com a legislação aplicável.
 
-Estes oficiais, após a sua promoção, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101499, aspirante da classe de técnicos superiores navais graduado em subtenente em regime de voluntariado Bruno Alexandre Gonçalves Neves.
+Estes oficiais, após a sua promoção, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais graduado em subtenente em regime de voluntariado [nome].
 
 26 de Maio de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

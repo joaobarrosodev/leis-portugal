@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Para conhecimento dos interessados torna-se pública, após deliberação tomada
 
 Lista de classificação final:
 
-1 - Dr.ª Fabíola Manuela Oliveira Ferreira - 15,267 valores (quinze valores e duzentos e sessenta e sete milésimas).
+1 - Dr.ª [nome] - 15,267 valores (quinze valores e duzentos e sessenta e sete milésimas).
 
-2 - Dr.ª Maria de Lurdes Colaço de Matos - 14,497 (catorze valores e quatrocentos e noventa e sete milésimas).
+2 - Dr.ª [nome] - 14,497 (catorze valores e quatrocentos e noventa e sete milésimas).
 
-3 - Dr.ª Esmeralda Sofia Silva Azevedo - 14,110 valores (catorze valores e cento e dez milésimas).
+3 - Dr.ª [nome] - 14,110 valores (catorze valores e cento e dez milésimas).
 
-4 - Dr.ª Liliana Azevedo Marto - 11,116 valores (onze valores e cento e dezasseis milésimas).
+4 - Dr.ª [nome] - 11,116 valores (onze valores e cento e dezasseis milésimas).
 
 12 de janeiro de 2026. - A Vogal Executiva do Conselho de Administração, Lúcia Silva Marinho.
 

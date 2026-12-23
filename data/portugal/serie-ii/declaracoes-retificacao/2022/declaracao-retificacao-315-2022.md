@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:182213301:por
 title: Declaração de Retificação n.º 315/2022
 short_title: null
-summary: Retifica o Despacho n.º 2073/2022, de 17 de fevereiro, que designa Nelson Miguel Gonçalves Ferreira perito-coordenador
-  da Agência para a Gestão Integrada de Fogos Rurais, I. P
+summary: Retifica o Despacho n.º 2073/2022, de 17 de fevereiro, que designa [nome] perito-coordenador da Agência para a Gestão
+  Integrada de Fogos Rurais, I. P
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -3,9 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812141:por
 title: Deliberação n.º 1394/2009
 short_title: null
-summary: Delegação de competências nos licenciados Celeste Aurora Pereira Ribeiro, Ana Margarida Leite Gonçalves de Oliveira,
-  Albino Evangelista Fernandes João, Maria de Lurdes Teixeira Pires Mota, Maria Manuela Cárpio Simões, Rui Alberto Nunes Gomes,
-  José de Sacadura Botte de Barros e Paulo Aristides de Almeida Serra
+summary: Delegação de competências nos licenciados [nome], [nome], [nome], [nome], [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +100,7 @@ validation:
 
 # Deliberação n.º 1394/2009
 
-Nos termos dos artigos 35.º e 36.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, de harmonia com o n.º 3 do artigo 1.º e n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, com a Lei n.º 3/04, de 15 de Janeiro e republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, conferem-se aos Licenciados Celeste Aurora Pereira Ribeiro, Ana Margarida Leite Gonçalves de Oliveira, Albino Evangelista Fernandes João, Maria de Lurdes Teixeira Pires Mota, Maria Manuela Cárpio Simões, Rui Alberto Nunes Antunes Gomes, Gonçalo José de Sacadura Botte de Barros, e Paulo Aristides de Almeida Serra, os poderes necessários à gestão corrente dos serviços objecto de extinção a nível das Sub-Regiões, e à coordenação da execução dos actos necessários à extinção das Sub-Regiões de Saúde de Aveiro, Castelo Branco, Leiria e Viseu, conforme o disposto no artigo 3.º da Portaria n.º 274/2009, de 18 de Março, sem prejuízo das atribuições legais conferidas ao Conselho Directivo da ARSC, I. P., e aos serviços previstos na Portaria n.º 650/2007, de 30 de Maio.
+Nos termos dos artigos 35.º e 36.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, de harmonia com o n.º 3 do artigo 1.º e n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, com a Lei n.º 3/04, de 15 de Janeiro e republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, conferem-se aos Licenciados [nome], [nome], [nome], [nome], [nome], [nome], [nome], e [nome], os poderes necessários à gestão corrente dos serviços objecto de extinção a nível das Sub-Regiões, e à coordenação da execução dos actos necessários à extinção das Sub-Regiões de Saúde de Aveiro, Castelo Branco, Leiria e Viseu, conforme o disposto no artigo 3.º da Portaria n.º 274/2009, de 18 de Março, sem prejuízo das atribuições legais conferidas ao Conselho Directivo da ARSC, I. P., e aos serviços previstos na Portaria n.º 650/2007, de 30 de Maio.
 
 A presente deliberação produz efeitos a 17 de Março de 2009, ficando por este meio ratificados todos os actos que, no âmbito dos poderes agora conferidos e objecto de delegação, tenham sido praticados pelos profissionais supra indicados.
 

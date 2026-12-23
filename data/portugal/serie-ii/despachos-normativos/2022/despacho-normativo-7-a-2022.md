@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -257,7 +259,7 @@ c) Exames finais nacionais, em duas fases, com uma única chamada.
 
 3 - As provas de aferição têm como referencial de avaliação as aprendizagens essenciais relativas aos ciclos em que se inscrevem.
 
-4 - Têm por referência o Perfil dos Alunos à Saída da Escolaridade Obrigatória e as Aprendizagens Essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
+4 - Têm por referência o Perfil dos Alunos à [nome] e as Aprendizagens Essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
 
 a) As provas finais do ensino básico;
 
@@ -643,7 +645,7 @@ b) Ambas as componentes, ficando sem efeito a classificação obtida na componen
 
 ###### Artigo 20.º — Calendarização das provas
 
-1 - A calendarização da realização das provas de aferição, das provas finais do ensino básico e dos exames finais nacionais encontra-se fixada no [Despacho n.º 6726-A/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6726-a-2021-166790153), de 08 de julho, com as alterações introduzidas pelo [Despacho n.º 12123-M/2021](https://diariodarepublica.pt/dr/detalhe/despacho/12123-m-2021-175816929), de 13 de dezembro, que determina o calendário de provas e exames.
+1 - A calendarização da realização das provas de aferição, das provas finais do ensino básico e dos exames finais nacionais encontra-se fixada no [Despacho n.º 6726-A/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6726-a-2021-166790153), de 08 de julho, com as alterações introduzidas pelo [Despacho n.º 12123-M/[número]](https://diariodarepublica.pt/dr/detalhe/despacho/12123-m-2021-175816929), de 13 de dezembro, que determina o calendário de provas e exames.
 
 2 - As provas de equivalência à frequência do ensino básico e do ensino secundário realizam-se de acordo com calendário definido pelo diretor da escola, não podendo coincidir, na 1.ª fase, com a mesma hora de uma prova final ou de um exame final nacional, devendo ser afixado em local de estilo na escola e divulgado pelos meios mais expeditos até um mês antes da data fixada, no calendário de provas e exames, para o início do período de realização das provas de equivalência à frequência.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,123 +90,123 @@ validation:
 
 Deliberação n.º 1508/2003 - AP. - Por deliberação do conselho de administração de 19 de Setembro de 2002, ratificada pelo conselho de administração da Administração Regional de Saúde do Norte em 26 de Junho de 2003, foram autorizadas as renovações dos contratos de trabalho a termo certo, pelo prazo de três meses, renováveis por um único e igual período, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica:
 
-Alexandre Manuel Seixas Pinto Carvalho - com efeitos a 8 de Outubro de 2002.
+[nome] - com efeitos a 8 de Outubro de 2002.
 
-Ana Isabel Sousa Santos - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Ana Maria Moura Monteiro - com efeitos a 13 de Outubro de 2002.
+[nome] - com efeitos a 13 de Outubro de 2002.
 
-Ana Paula Alves Martins Silva Novo - com efeitos a 1 de Outubro de 2002.
+[nome] - com efeitos a 1 de Outubro de 2002.
 
-Ana Sofia Afonso Sobral Alfama - com efeitos a 8 de Novembro de 2002.
+[nome] - com efeitos a 8 de Novembro de 2002.
 
-Aurora Maria Cruz Coelho - com efeitos a 5 de Outubro de 2002.
+[nome] - com efeitos a 5 de Outubro de 2002.
 
-Cândida Isabel Moura Monteiro Gonçalves - com efeitos a 1 de Novembro de 2002.
+[nome] - com efeitos a 1 de Novembro de 2002.
 
-Carla Alexandra Gonçalves Magalhães - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Carla Isabel Correia Soares Afonso - com efeitos a 1 de Outubro de 2002.
+[nome] - com efeitos a 1 de Outubro de 2002.
 
-Carlos Joaquim Dias Gonçalves - com efeitos a 5 de Outubro de 2002.
+[nome] - com efeitos a 5 de Outubro de 2002.
 
-Cármen Isabel Sousa Sampaio - com efeitos a 12 de Outubro de 2002.
+[nome] - com efeitos a 12 de Outubro de 2002.
 
-Celeste Maria Fonseca Ferreira Silva - com efeitos a 11 de Outubro de 2002.
+[nome] - com efeitos a 11 de Outubro de 2002.
 
-Cláudia Cristina Barbosa Soares Silva Costa - com efeitos a 16 de Outubro de 2002.
+[nome] - com efeitos a 16 de Outubro de 2002.
 
-Cristina Santos Oliveira Barradas - com efeitos a 31 de Outubro de 2002.
+[nome] - com efeitos a 31 de Outubro de 2002.
 
-Elisa Arménia Dias Sousa Santos - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Eva Margarida Ferreira Lino Vaz - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Fernanda Sampaio Rocha Barbosa - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Filomena Carla Morais Coutinho - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Filomena Maria Ribeiro Monteiro - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Francisco José Costa Silva - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Helena Paula Silva Ferreira - com efeitos a 8 de Outubro de 2002.
+[nome] - com efeitos a 8 de Outubro de 2002.
 
-Ilesa Augusta Pinto Ferreira - com efeitos a 10 de Outubro de 2002.
+[nome] - com efeitos a 10 de Outubro de 2002.
 
-Isabel Maria Assunção Pinto - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Isaura Adélia Vieira Campos Pinto - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Isaura Francisca Oliveira Silva - com efeitos a 24 de Julho de 2002.
+[nome] - com efeitos a 24 de Julho de 2002.
 
-Liliana Patrícia Jesus Almeida Oliveira - com efeitos a 5 de Outubro de 2002.
+[nome] - com efeitos a 5 de Outubro de 2002.
 
-Loiba Maria Ribeiro Azevedo Magalhães - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Lucília Fátima Santos Gomes - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Manuela Fátima Peixoto Silva - com efeitos a 13 de Outubro de 2002.
+[nome] - com efeitos a 13 de Outubro de 2002.
 
-Marco Alexandre Santos Carvalho - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Margarida Ana Barbosa Oliveira - com efeitos a 12 de Setembro de 2002.
+[nome] - com efeitos a 12 de Setembro de 2002.
 
-Maria Alexandrina Cardoso Silva Neves - com efeitos a 16 de Outubro de 2002.
+[nome] - com efeitos a 16 de Outubro de 2002.
 
-Maria Amélia Raro Silva - com efeitos a 16 de Outubro de 2002.
+[nome] - com efeitos a 16 de Outubro de 2002.
 
-Maria Conceição Fonseca Santos Valente - com efeitos a 15 de Outubro de 2002.
+[nome] - com efeitos a 15 de Outubro de 2002.
 
-Maria Dias Vale Gonçalves - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Maria Fátima Lopes Santos Silva - com efeitos a 8 de Outubro de 2002.
+[nome] - com efeitos a 8 de Outubro de 2002.
 
-Maria Fernanda Passos Moreira - com efeitos a 16 de Outubro de 2002.
+[nome] - com efeitos a 16 de Outubro de 2002.
 
-Maria Hermínia Santos Moreira - com efeitos a 15 de Outubro de 2002.
+[nome] - com efeitos a 15 de Outubro de 2002.
 
-Maria José Conceição Batista - com efeitos a 24 de Outubro de 2002.
+[nome] - com efeitos a 24 de Outubro de 2002.
 
-Maria Madalena Santos Vigário - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Maria Manuel Carneiro Silva Sousa - com efeitos a 18 de Outubro de 2002.
+[nome] - com efeitos a 18 de Outubro de 2002.
 
-Maria Odete Gomes Mota - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Maria Rosalina Ferreira Silva - com efeitos a 11 de Setembro de 2002.
+[nome] - com efeitos a 11 de Setembro de 2002.
 
-Marisa Alexandra Silva Pinto Alves Medeiros - com efeitos a 1 de Outubro de 2002.
+[nome] - com efeitos a 1 de Outubro de 2002.
 
-Marisa João Vicente Jacinto - com efeitos a 1 de Outubro de 2002.
+[nome] - com efeitos a 1 de Outubro de 2002.
 
-Marta Raquel Oliveira Costa Brito - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Miguel Dídimo Robalo Oliveira Pinto - com efeitos a 5 de Outubro de 2002.
+[nome] - com efeitos a 5 de Outubro de 2002.
 
-Moisés Filipe Jesus Briga - com efeitos a 17 de Outubro de 2002.
+[nome] - com efeitos a 17 de Outubro de 2002.
 
-Palmira Celeste Correia Freitas Vasconcelos Pereira - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Paula Cristina Silva Araújo Castro - com efeitos a 1 de Outubro de 2002.
+[nome] - com efeitos a 1 de Outubro de 2002.
 
-Paula Maria Teixeira Soares Castro Moreira - com efeitos a 12 de Outubro de 2002.
+[nome] - com efeitos a 12 de Outubro de 2002.
 
-Rosa Maria Ferreira Almeida - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Rute Alexandra Santos Rocha - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Sandra Felismina Silva Lopes - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
-Sara Alexandra Pedreiras Nogueira - com efeitos a 2 de Outubro de 2002.
+[nome] - com efeitos a 2 de Outubro de 2002.
 
-Sara Conceição Jesus Rodrigues Cruz - com efeitos a 17 de Setembro de 2002.
+[nome] - com efeitos a 17 de Setembro de 2002.
 
-Silvana Andreia Santos Faria - com efeitos a 5 de Outubro de 2002.
+[nome] - com efeitos a 5 de Outubro de 2002.
 
-Tânia Raquel Almeida Santos - com efeitos a 17 de Outubro de 2002.
+[nome] - com efeitos a 17 de Outubro de 2002.
 
-Vera Regina Rodrigues Duarte - com efeitos a 3 de Outubro de 2002.
+[nome] - com efeitos a 3 de Outubro de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

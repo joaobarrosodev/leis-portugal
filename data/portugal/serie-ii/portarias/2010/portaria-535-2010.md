@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1438843:por
 title: Portaria n.º 535/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional ao 2C CTEN, Paulo Jorge Lourenço Afonso
+summary: Concessão da medalha da defesa nacional ao 2C CTEN, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 535/2010
 
-Louvo o capitão-tenente NII 22587, Paulo Jorge Lourenço Afonso, pela forma notável e muito competente como, ao longo dos últimos quatro anos, exerceu as funções de professor no Instituto de Estudos Superiores Militares (IESM).
+Louvo o capitão-tenente NII [número], [nome], pela forma notável e muito competente como, ao longo dos últimos quatro anos, exerceu as funções de professor no Instituto de Estudos Superiores Militares (IESM).
 
-Responsável por leccionar matérias em áreas de ensino de elevada complexidade e exigência, como o Comando e Liderança aos cursos de Estado-Maior Conjunto e de Promoção a Oficial Superior, e Comportamento Organizacional à componente específica da Marinha do curso de Promoção a Oficial Superior, o capitão-tenente Lourenço Afonso evidenciou elevados dotes de carácter, excepcional competência profissional e excelentes aptidões pedagógicas, desenvolvendo a sua actividade com rigor conceptual e profundidade na abordagem das matérias, demonstrando uma natural aptidão para a docência, consubstanciada no inegável interesse que sempre despertou no corpo discente dos cursos a que se dirigiu.
+Responsável por leccionar matérias em áreas de ensino de elevada complexidade e exigência, como o Comando e Liderança aos cursos de Estado-Maior Conjunto e de Promoção a Oficial Superior, e Comportamento Organizacional à componente específica da Marinha do curso de Promoção a Oficial Superior, o capitão-tenente [nome] evidenciou elevados dotes de carácter, excepcional competência profissional e excelentes aptidões pedagógicas, desenvolvendo a sua actividade com rigor conceptual e profundidade na abordagem das matérias, demonstrando uma natural aptidão para a docência, consubstanciada no inegável interesse que sempre despertou no corpo discente dos cursos a que se dirigiu.
 
 Elaborou, também, o conceito da formação em liderança, propondo um modelo para o seu ensino no Instituto, o que permitiu estabelecer uma diferenciação clara entre os vários níveis a ministrar aos oficiais consoante o escalão de formação e a fase da carreira em que se encontram, e que foi reconhecido pela Direcção do IESM como estruturante para a adaptação do ensino superior militar ao paradigma de Bolonha.
 
@@ -98,9 +100,9 @@ Oficial dotado de muito boa capacidade de adaptação, tem vindo ainda a desenvo
 
 Em todas as actividades de ensino em que esteve envolvido, pautou sempre a sua acção pela clareza de propósitos, capacidade de análise e de decisão reveladoras de um elevado potencial e aptidão para planear e organizar, que o apontam como um oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
 
-Pelas exemplares qualidades de competência, dedicação e entusiasmo, e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que participou, o capitão-tenente Paulo Jorge Lourenço Afonso tomou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, o que em muito contribuiu para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Pelas exemplares qualidades de competência, dedicação e entusiasmo, e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que participou, o capitão-tenente [nome] tomou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, o que em muito contribuiu para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-tenente Paulo Jorge Lourenço Afonso.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-tenente [nome].
 
 9 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

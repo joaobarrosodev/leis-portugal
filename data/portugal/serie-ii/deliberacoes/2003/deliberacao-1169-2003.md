@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,31 +198,31 @@ Nota. - Este Regulamento tem quatro anexos e um modelo da capa do relatório. A 
 
 Áreas de estágio e respectivos coordenadores:
 
-Clínica e ou cirurgia de animais de companhia - Augusto de Matos - ajmatosgicbas.up.pt;
+Clínica e ou cirurgia de animais de companhia - [nome] - ajmatosgicbas.up.pt;
 
-Clínica e ou cirurgia de animais de produção - Nuno Canada ncanadagmail.icav.up.pt e nunocanadaghotmail.com;
+Clínica e ou cirurgia de animais de produção - [nome] ncanadagmail.icav.up.pt e nunocanadaghotmail.com;
 
-Clínica e ou cirurgia de equinos - Ana Colette Maurício ana.colettegmail.icav.up.pt;
+Clínica e ou cirurgia de equinos - [nome] ana.colettegmail.icav.up.pt;
 
-Reprodução animal - António Rocha - arochagmail.icav.up.pt;
+Reprodução animal - [nome] - arochagmail.icav.up.pt;
 
-Ciências básicas - Eduardo Rocha - erochagicbas.up.pt;
+Ciências básicas - [nome] - erochagicbas.up.pt;
 
-Patologia e clínica laboratorial - Fátima Gartner - fatima.gartnergipatimup.pt;
+Patologia e clínica laboratorial - [nome] - fatima.gartnergipatimup.pt;
 
-Saúde Pública - Niza Ribeiro - nizaribeirogagros.pt;
+Saúde Pública - [nome] - nizaribeirogagros.pt;
 
-Inspecção sanitária - Eduarda Gomes - gomesnevesgmail.telepac.pt;
+Inspecção sanitária - [nome] - gomesnevesgmail.telepac.pt;
 
-Sanidade animal - Gertrudes Thompson - gatlgmail.icav.up.pt;
+Sanidade animal - [nome] - gatlgmail.icav.up.pt;
 
-Tecnologia alimentar - Paulo Vaz Pires - vazpiresgicbas.up.pt;
+Tecnologia alimentar - [nome] - vazpiresgicbas.up.pt;
 
-Zootecnia e nutrição animal - António Mira - amiragmail.icav.up.pt;
+Zootecnia e nutrição animal - [nome] - amiragmail.icav.up.pt;
 
-Toxicologia - Lúcia Guilhermino - lguilhergicbas.up.pt;
+Toxicologia - [nome] - lguilhergicbas.up.pt;
 
-Melhoramento animal - Júlio Carvalheira -jgc3gmail.icav.up.pt.
+Melhoramento animal - [nome] -jgc3gmail.icav.up.pt.
 
 ## ANEXO II — Normas para elaboração do plano de estágio
 
@@ -374,7 +376,7 @@ Nota. - Um modelo da capa está presente no fim do presente Regulamento.
 
 12 - Elaboração da bibliografia - será efectuada por ordem alfabética com a seguinte ordem: primeiro autor da publicação com o apelido e iniciais dos restantes nomes, restantes autores com o mesmo formato e separados por vírgulas, a data da publicação (em parêntesis), o título "entre aspas" do artigo ou capítulo, o nome completo da revista ou livro em negrito, seguido do número do volume ou edição e do intervalo de páginas separadas por hífen. Ex.:
 
-Hahn KA, Bravo L, Adams WA, Frazier DL (1994) "Naturally occurring tumours in dogs as comparative models for cancer therapy research" In Vivo 8, 133-144;
+Hahn KA, Bravo L, [nome], Frazier DL (1994) "Naturally occurring tumours in dogs as comparative models for cancer therapy research" In Vivo 8, 133-144;
 
 Moulton JE (1990) "Tumors of the mammary gland" Tumors in domestic animals 3.ª Ed. 518-552.
 

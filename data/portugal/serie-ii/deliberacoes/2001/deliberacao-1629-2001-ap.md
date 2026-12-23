@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1629/2001 - AP. - Por deliberação do conselho de administração de 9 de Agosto de 2001:
 
-Natália dos Anjos Alves de Freitas, encarregada de sector - nomeada encarregada dos serviços gerais, precedendo concurso, ficando exonerada da categoria anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], encarregada de sector - nomeada encarregada dos serviços gerais, precedendo concurso, ficando exonerada da categoria anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 21 de Agosto de 2001. - A Administradora-Delegada, Isabel Neves.

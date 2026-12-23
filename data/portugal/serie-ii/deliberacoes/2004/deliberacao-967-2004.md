@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 967/2004
 
-Deliberação n.º 967/2004. - Por deliberação de 27 de Janeiro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de dedicação exclusiva, quarenta e duas horas semanais, para o regime de tempo completo, trinta e cinco horas semanais, a produzir efeitos a 1 de Julho de 2004, à assistente hospitalar graduada de oftalmologia Teresa Maria Soudo Machado Fonseca.
+Deliberação n.º 967/2004. - Por deliberação de 27 de Janeiro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a alteração do regime de dedicação exclusiva, quarenta e duas horas semanais, para o regime de tempo completo, trinta e cinco horas semanais, a produzir efeitos a 1 de Julho de 2004, à assistente hospitalar graduada de oftalmologia [nome].
 
 4 de Julho de 2004. - Pelo Conselho de Administração, (Assinatura ilegível.)

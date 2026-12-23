@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2537545:por
 title: Portaria n.º 193/2014
 short_title: null
-summary: Declara sem efeito a passagem à situação de reforma ao CALM EMQ RES Manuel Vitorino Nunes Teixeira
+summary: Declara sem efeito a passagem à situação de reforma ao CALM EMQ RES [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Fica sem efeito a transição para a situação de reforma, em 30 de dezembro de 2013, nos termos da alínea c), do n.º 1, do artigo 159.º do estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, renumerado e republicado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, com a redação dada pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, publicada no Diário da República, n.º 19, 2.ª série, de 28 de janeiro de 2014 (Portaria n.º 61/2014), em virtude de ter sido revogado o ato que concedeu a reforma ao seguinte oficial general:
 
-275970 CALM EMQ RES Manuel Vitorino Nunes Teixeira
+[número] CALM EMQ RES [nome]
 
 27 de fevereiro de 2014. - O Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

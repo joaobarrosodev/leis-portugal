@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 136/2000 - AP. - Por deliberação do conselho de administração de 11 de Outubro de 1999:
 
-Maria Ângela Pinto, encarregada de serviços gerais, escalão 4, índice 255, do quadro do Hospital de Júlio de Matos - nomeada, precedendo concurso, encarregada de serviços gerais, escalão 4, índice 260, do quadro do Subgrupo Hospitalar, com efeitos desde 1 de Novembro de 1999, por ter sido declarada a urgente conveniência de serviço, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], encarregada de serviços gerais, escalão 4, índice 255, do quadro do Hospital de Júlio de Matos - nomeada, precedendo concurso, encarregada de serviços gerais, escalão 4, índice 260, do quadro do Subgrupo Hospitalar, com efeitos desde 1 de Novembro de 1999, por ter sido declarada a urgente conveniência de serviço, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Dezembro de 1999. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

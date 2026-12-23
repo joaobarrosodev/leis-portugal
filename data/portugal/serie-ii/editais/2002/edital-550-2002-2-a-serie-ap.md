@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ i, o índice de construção.
 
 5 - A taxa T, referida no n.º 2, terá, conforme a localização dos terrenos, os seguintes valores:
 
-Concha de Sesimbra - 37,76 euros;
+[nome] - 37,76 euros;
 
 Outros espaços urbanos/urbanizáveis - 32,32 euros;
 
@@ -275,7 +277,7 @@ d) Poderá ainda, também a requerimento do interessado, a Câmara autorizar a s
 
 Localização ... Preço/m2
 
-Concha de Sesimbra ... 37,76 euros
+[nome] ... 37,76 euros
 
 Outras áreas urbano/urbanizáveis do concelho ... 32,32 euros
 
@@ -357,7 +359,7 @@ em que o valor da variável STP é o definido no n.º 1 do artigo 7.º, o da var
 
 3 - Valores de T, variáveis conforme a localização da edificação:
 
-Concha de Sesimbra - 37,76 euros/m2 de STP;
+[nome] - 37,76 euros/m2 de STP;
 
 Outras localizações - 32,32 euros/m2 de STP;
 
@@ -507,7 +509,7 @@ b) Se localizado noutra área do concelho - 8,08 euros.
 
 ###### Artigo 27.º — Fornecimento de cartografia
 
-a) Fornecimento de plantas topográficas em papel A4 - por conjunto (inclui extracto de RAN e REN) - 16,16 euros.
+a) Fornecimento de plantas topográficas em papel A4 - por conjunto (inclui extracto de [nome]) - 16,16 euros.
 
 b) Fornecimento de uma folha de carta topográfica em ozalid opaco, à escala 1/1000 ou 1/5000 - 16,16 euros.
 
@@ -605,7 +607,7 @@ Todos os valores definidos neste regulamento sofrerão, no início de cada ano, 
 
 1 - Este Regulamento aplica-se a todos os processos cujas taxas sejam liquidadas após a sua entrada em vigor, à excepção dos parâmetros definidos no artigo 4.º que se aplicam apenas aos processos já abrangidos pelo [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e suas alterações, sendo aplicáveis aos restantes os parâmetros anteriormente em vigor
 
-2 - Na área abrangida pelo Plano de Urbanização da Quinta do Conde só são aplicáveis as disposições constantes no presente Regulamento que não sejam contrárias ao disposto no regulamento e anexos do PPU da Quinta do Conde.
+2 - Na área abrangida pelo Plano de Urbanização da Quinta do Conde só são aplicáveis as disposições constantes no presente Regulamento que não sejam contrárias ao disposto no regulamento e anexos do [nome].
 
 ###### Artigo 36.º — Entrada em vigor
 

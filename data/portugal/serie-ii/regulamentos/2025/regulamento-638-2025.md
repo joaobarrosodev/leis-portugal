@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:918555438:por
 title: Regulamento n.º 638/2025
 short_title: null
-summary: Aprova o Regulamento de Apoio à Natalidade e Adoção da Freguesia de Espinho ― Programa «Bebé Feliz».
+summary: Aprova o Regulamento de Apoio à Natalidade e Adoção da Freguesia de Espinho ― Programa «[nome]».
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ validation:
 
 Regulamento de Apoio à Natalidade e Adoção
 
-Programa “Bebé Feliz”
+Programa “[nome]”
 
 Nota justificativa
 
-Considerando que a tendência demográfica nacional atual corresponde à diminuição da taxa da natalidade e consequentemente ao crescente envelhecimento da população, realidade que se reflete também na Freguesia de Espinho, faz sentido implementar medidas específicas direcionadas para as famílias, criando apoios adicionais que ajudem a controlar e inverter essa conjuntura social e os impactos negativos dela resultante. Considerando que, no contexto socioeconómico em que vivemos, as famílias, sendo um espaço de referência da realização pessoal, principalmente num momento fundamental da sua existência que é o nascimento ou adoção de um(a) filho(a), debatem-se com limitações no que concerne à disponibilidade de recursos, sendo dever dos organismos públicos a cooperação, apoio e apoio ao papel insubstituível que a mesma desempenha na comunidade, enquanto célula de socialização e coesão. A Freguesia de Espinho, como agente fundamental de desenvolvimento e aplicação de políticas sociais, procurando a melhoria da qualidade de vida e o bem-estar dos seus fregueses, pretende adotar medidas com vista à inversão da situação atual e apoio ao aumento da natalidade e à fixação de população na freguesia. Fazendo uma ponderação dos custos e dos benefícios das medidas a implementar, verifica-se que os benefícios decorrentes da atribuição de apoios à natalidade e à adoção, previstos no presente regulamento, são manifestamente superiores aos custos que lhe estão associados, na medida em que a atribuição de apoios à natalidade e adoção permitirá a progressiva inserção social e a melhoria das condições de vida das populações, o que por consequência se espera um crescente aumento populacional. Assim sendo, nos termos do disposto no artigo 241.º da Constituição da República Portuguesa, nos artigos 96.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na alínea h), do n.º 1, do artigo 16.º conjugado com a alínea f) no n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece o regime jurídico das autarquias locais, a Freguesia de Espinho elabora o Regulamento do Programa de Apoio à Natalidade e Adoção “Bebé Feliz”.
+Considerando que a tendência demográfica nacional atual corresponde à diminuição da taxa da natalidade e consequentemente ao crescente envelhecimento da população, realidade que se reflete também na Freguesia de Espinho, faz sentido implementar medidas específicas direcionadas para as famílias, criando apoios adicionais que ajudem a controlar e inverter essa conjuntura social e os impactos negativos dela resultante. Considerando que, no contexto socioeconómico em que vivemos, as famílias, sendo um espaço de referência da realização pessoal, principalmente num momento fundamental da sua existência que é o nascimento ou adoção de um(a) filho(a), debatem-se com limitações no que concerne à disponibilidade de recursos, sendo dever dos organismos públicos a cooperação, apoio e apoio ao papel insubstituível que a mesma desempenha na comunidade, enquanto célula de socialização e coesão. A Freguesia de Espinho, como agente fundamental de desenvolvimento e aplicação de políticas sociais, procurando a melhoria da qualidade de vida e o bem-estar dos seus fregueses, pretende adotar medidas com vista à inversão da situação atual e apoio ao aumento da natalidade e à fixação de população na freguesia. Fazendo uma ponderação dos custos e dos benefícios das medidas a implementar, verifica-se que os benefícios decorrentes da atribuição de apoios à natalidade e à adoção, previstos no presente regulamento, são manifestamente superiores aos custos que lhe estão associados, na medida em que a atribuição de apoios à natalidade e adoção permitirá a progressiva inserção social e a melhoria das condições de vida das populações, o que por consequência se espera um crescente aumento populacional. Assim sendo, nos termos do disposto no artigo 241.º da Constituição da República Portuguesa, nos artigos 96.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na alínea h), do n.º 1, do artigo 16.º conjugado com a alínea f) no n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece o regime jurídico das autarquias locais, a Freguesia de Espinho elabora o Regulamento do Programa de Apoio à Natalidade e Adoção “[nome]”.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -116,7 +118,7 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Âmbito
 
-O Presente regulamento estabelece as normas e critérios de atribuição do apoio à natalidade e à adoção - “Bebé Feliz” na Freguesia de Espinho.
+O Presente regulamento estabelece as normas e critérios de atribuição do apoio à natalidade e à adoção - “[nome]” na Freguesia de Espinho.
 
 ###### Artigo 3.º — Aplicação e beneficiários
 

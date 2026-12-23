@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 740-AP/2012
 
-Construída na década de 40 do século XX sob direção de projeto do arquiteto Adelino Nunes, a Estação dos CTT - Correios, Telégrafos e Telefones da Figueira da Foz constitui um dos exemplos paradigmáticos da Arquitetura Modernista edificada em Portugal ao abrigo da política de obras públicas instituída pelo Estado Novo.
+Construída na década de 40 do século XX sob direção de projeto do arquiteto [nome], a Estação dos CTT - Correios, Telégrafos e Telefones da Figueira da Foz constitui um dos exemplos paradigmáticos da Arquitetura Modernista edificada em Portugal ao abrigo da política de obras públicas instituída pelo Estado Novo.
 
 Implantado com cuidado enquadramento urbano e estruturado em dois pisos, o imóvel suaviza nas linhas curvas da fachada o ângulo dos dois arruamentos a que serve de cunhal. A horizontalidade da longa fachada, rasgada por duas fiadas de janelas, é compensada pelo corpo à esquerda, vertical e semicilíndrico, ritmado por janelas estreitas colocadas em altura e pelo bloco anexo, onde se insere o relógio, sobre placa de betão que serve de pala ao pequeno balcão do primeiro piso.
 

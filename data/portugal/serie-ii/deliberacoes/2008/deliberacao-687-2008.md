@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ Considerando que nos termos do artigo 16.º, in fine, do [Decreto-Lei n.º 147/2
 
 Assim, ao abrigo do disposto no n.º 3 do artigo 16.º do [Decreto-Lei n.º 550/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1999-655940), de 15 de Dezembro, determina-se o seguinte:
 
-1 - Os pagamentos devem ser efectuados até ao dia 15 do mês seguinte ao da efectiva cobrança das tarifas, por transferência interbancária para o NIB 078101120112001264344 da conta do IMTT, I.P. no IGCP;
+1 - Os pagamentos devem ser efectuados até ao dia 15 do mês seguinte ao da efectiva cobrança das tarifas, por transferência interbancária para o NIB [número] da conta do IMTT, I.P. no IGCP;
 
-2 - Após a realização da referida transferência, a mesma deverá ser comunicada ao IMTT, I.P. através do seguinte endereço electrónico - tesouraria.ip@dgv.pt - devendo incluir informação quanto à categoria e número dos veículos inspeccionados ou reinspeccionados, fornecida com o preenchimento do mapa constante do anexo à presente deliberação, que dela faz parte integrante;
+2 - Após a realização da referida transferência, a mesma deverá ser comunicada ao IMTT, I.P. através do seguinte endereço electrónico - [número] - devendo incluir informação quanto à categoria e número dos veículos inspeccionados ou reinspeccionados, fornecida com o preenchimento do mapa constante do anexo à presente deliberação, que dela faz parte integrante;
 
 3 - Os procedimentos aqui definidos serão alterados logo que o IMTT, I.P., implemente uma aplicação informática e de comunicação que permita conferir, em tempo real, os certificados a emitir, delimitar o correspondente valor, receber o pagamento das importâncias devidas por transferência electrónica e controlar, com efectividade, a sua cobrança.
 

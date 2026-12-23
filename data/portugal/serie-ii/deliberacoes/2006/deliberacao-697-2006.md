@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 697/2006. - Por deliberações do conselho de administração
 
 De 8 de Fevereiro de 2006:
 
-Florbela Marques Vieira Alexandre, técnica superior de 1.ª classe da carreira técnica superior do regime geral do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 6 de Fevereiro a 17 de Dezembro de 2006.
+[nome], técnica superior de 1.ª classe da carreira técnica superior do regime geral do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 6 de Fevereiro a 17 de Dezembro de 2006.
 
 De 22 de Março de 2006:
 
-Henrique José Marques da Cruz, assistente de ortopedia do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Janeiro a 30 de Junho de 2006.
+[nome], assistente de ortopedia do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Janeiro a 30 de Junho de 2006.
 
 16 de Maio de 2006. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

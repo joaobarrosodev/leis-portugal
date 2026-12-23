@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1345617:por
 title: Portaria n.º 548/2013
 short_title: null
-summary: Concede a medalha naval de Vasco da Gama a Garrett McNamara
+summary: Concede a medalha naval de Vasco da Gama a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 548/2013
 
-Garrett McNamara é um praticante de surf, que se tem destacado pela ousadia e empenho em surfar ondas de grandes dimensões.
+[nome] é um praticante de surf, que se tem destacado pela ousadia e empenho em surfar ondas de grandes dimensões.
 
-Compelido do desafio de encontrar e surfar a maior onda do mundo, em 2010 chega à Praia do Norte na Nazaré, iniciando então uma série de contactos com as autoridades locais e principalmente com o Instituto Hidrográfico, para perceber a morfologia do canhão da Nazaré e entender a geração das ondas gigantes neste local, que de acordo com a sua opinião são únicas no mundo. Nos últimos três anos, as relações entre Garrett McNamara, a sua equipa e a Marinha Portuguesa, através do Instituto Hidrográfico, têm sido cada vez mais estreitas e os contactos mais frequentes. O Instituto Hidrográfico, com o conhecimento da morfologia do canhão da Nazaré e dos processos dinâmicos, forçadores da amplificação da ondulação na Praia do Norte, efetuou a previsão da ocorrência de ondas gigantes, o que viria a acontecer, primeiro em novembro de 2011 e depois em janeiro de 2013.
+Compelido do desafio de encontrar e surfar a maior onda do mundo, em 2010 chega à Praia do Norte na Nazaré, iniciando então uma série de contactos com as autoridades locais e principalmente com o Instituto Hidrográfico, para perceber a morfologia do canhão da Nazaré e entender a geração das ondas gigantes neste local, que de acordo com a sua opinião são únicas no mundo. Nos últimos três anos, as relações entre [nome], a sua equipa e a Marinha Portuguesa, através do Instituto Hidrográfico, têm sido cada vez mais estreitas e os contactos mais frequentes. O Instituto Hidrográfico, com o conhecimento da morfologia do canhão da Nazaré e dos processos dinâmicos, forçadores da amplificação da ondulação na Praia do Norte, efetuou a previsão da ocorrência de ondas gigantes, o que viria a acontecer, primeiro em novembro de 2011 e depois em janeiro de 2013.
 
 O apoio do IH, disponibilizando o seu conhecimento científico de previsão de Agitação Marítima, para a seleção das ondas gigantes, permitiu-lhe o sucesso do feito mas também a divulgação das capacidades e competências científicas do Instituto Hidrográfico, da Marinha, no País e além-fronteiras.
 
@@ -92,7 +94,7 @@ A permanência de McNamara nesta zona levou a que a Praia do Norte e a Nazaré c
 
 Pelo exposto, é de elementar justiça enaltecer a extraordinária carreira de praticante de surf, marcada por desempenhos de excelência, plenos de sucessos, e do exemplo de disciplina, de perseverança, de sacrifício e elevado profissionalismo, considerando que os seus relevantes feitos contribuíram significativamente para a promoção e divulgação da Marinha e de Portugal.
 
-Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de Vasco da Gama a Garrett McNamara.
+Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de Vasco da Gama a [nome].
 
 23 de julho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

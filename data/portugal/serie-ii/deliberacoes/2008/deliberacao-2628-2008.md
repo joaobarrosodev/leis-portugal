@@ -4,7 +4,7 @@ id: pt:dre:2080129:por
 title: Deliberação n.º 2628/2008
 short_title: null
 summary: Autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias ao chefe de serviço
-  de otorrinolaringologia Paulo Manuel Pinheiro Rodrigues
+  de otorrinolaringologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 2628/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E.P.E., de 5 de Junho de 2008, foi autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, ao Chefe de Serviço de Otorrinolaringologia, Paulo Manuel Pinheiro Rodrigues, do quadro residual do ex-Hospital de Crianças Maria Pia, com efeitos a 1 de Julho de 2008, de harmonia com o disposto nos n.os 1 e 3 do artigo 1.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E.P.E., de 5 de Junho de 2008, foi autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, ao Chefe de Serviço de Otorrinolaringologia, [nome], do quadro residual do ex-Hospital de Crianças [nome], com efeitos a 1 de Julho de 2008, de harmonia com o disposto nos n.os 1 e 3 do artigo 1.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto.
 
-10 de Setembro de 2008. A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
+10 de Setembro de 2008. A Directora do Serviço de Gestão de Recursos Humanos, [nome].

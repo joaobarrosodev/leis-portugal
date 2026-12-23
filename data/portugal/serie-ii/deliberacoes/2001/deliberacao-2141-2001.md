@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Nestes termos, o conselho directivo delibera:
 
 1 - É nomeado o seguinte grupo de trabalho:
 
-Dr.ª Isabel Galvão Grilo Costa Rodrigues, que coordena (directora de Gestão Técnica do DRH).
+Dr.ª [nome], que coordena (directora de Gestão Técnica do DRH).
 
-Olívia Jesus Infante do Carmo (DRH).
+[nome] (DRH).
 
-Dr.ª Alda Dores Oliveira (coordenadora do Gabinete de Recursos Humanos - Delegação do Porto do IGFSS).
+Dr.ª [nome] (coordenadora do Gabinete de Recursos Humanos - Delegação do Porto do IGFSS).
 
-Dr.ª Maria Augusta Leite Nogueira Guimarães Rodrigues Ferreira (Delegação do Porto do IGFSS).
+Dr.ª [nome] (Delegação do Porto do IGFSS).
 
 2 - A proposta de alteração ao actual quadro da função pública, nos termos acima enunciados, deverá ser apresentada ao conselho directivo até 31 de Janeiro de 2002.
 

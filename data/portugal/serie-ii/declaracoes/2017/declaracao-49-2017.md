@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de Utilidade Pública e Posse Administrativa
 
 José João Henriques Coelho, Presidente da Assembleia Municipal de Coruche, torna público que a Assembleia Municipal de Coruche, por deliberação datada de 30 de junho de 2017, e a requerimento da Câmara Municipal de Coruche, declarou:
 
-Autorizar a posse administrativa do direito ao arrendamento do prédio com a área de 477.218,00 m2, descrito na Conservatória do Registo Predial de Coruche sob o n.º 8151/20150925 que proveio do prédio descrito sob o n.º 402/19850802 e inscrito na matriz predial sob o artigo 17 (parte) da Secção EEE da freguesia de União de Freguesias de Coruche, Fajarda e Erra, sito na herdade do Monte da Barca, de que é arrendatária a Casa Agrícola Cecílio, Lda., o qual é identificado na planta anexa.
+Autorizar a posse administrativa do direito ao arrendamento do prédio com a área de 477.218,00 m2, descrito na Conservatória do Registo Predial de Coruche sob o n.º [número] que proveio do prédio descrito sob o n.º 402/19850802 e inscrito na matriz predial sob o artigo [número] (parte) da Secção EEE da freguesia de União de Freguesias de Coruche, Fajarda e Erra, sito na herdade do Monte da Barca, de que é arrendatária a Casa Agrícola Cecílio, Lda., o qual é identificado na planta anexa.
 
 A posse administrativa do direito ao arrendamento tem como objetivo a execução do Plano de Pormenor da Zona Industrial do Monte da Barca - Norte, tendo sido já declarada a utilidade pública com base no interesse público municipal, para a execução do Plano supra mencionado, conforme publicação na 2.ª série do DR n.º 248 de 21/12/2015, e retificação publicada na 2.ª série do DR n.º 10 de 15/01/2016. De acordo com o programa de trabalhos elaborado pela entidade expropriante as obras terão início em setembro de 2017.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,15 +148,15 @@ e) Autorizar a utilização de veículos próprios, em serviço, nos termos do a
 
 4 - Os delegados das Delegações Regionais são:
 
-Delegação Regional do Norte - Licenciado Adelino Fernando do Vale Ferreira.
+Delegação Regional do Norte - Licenciado [nome].
 
-Delegação Regional do Centro - Licenciado António Carlos Ramalheira.
+Delegação Regional do Centro - Licenciado [nome].
 
-Delegação Regional de Lisboa e Vale do Tejo - Licenciado António Manuel Figueiredo Maia.
+Delegação Regional de Lisboa e Vale do Tejo - Licenciado [nome].
 
-Delegação Regional do Alentejo - Licenciado António Marciano Graça Lopes.
+Delegação Regional do Alentejo - Licenciado [nome].
 
-Delegação Regional do Algarve - Licenciado António João Brito Camacho.
+Delegação Regional do Algarve - Licenciado [nome].
 
 5 - A presente subdelegação produz efeitos a 1 de Outubro de 2008, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora subdelegados.
 

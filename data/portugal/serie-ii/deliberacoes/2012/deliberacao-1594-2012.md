@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 Na sequência do início de funções do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), considerando a necessidade de garantir o funcionamento dos serviços, e sem prejuízo de alterações decorrentes da implementação da nova estrutura orgânica, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e no âmbito das competências próprias constantes da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação conferida pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, da Portaria n.º 639/2007, de 30 de maio, com as alterações introduzidas pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de dezembro, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de fevereiro, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro que aprovaram, respetivamente, o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, a Lei-Quadro dos Institutos Públicos, o diploma orgânico e os estatutos do IGFSS, I. P., e a respetiva alteração, a criação das secções de processo executivo da segurança social, o regime das despesas públicas e o Código dos Contratos Públicos, o conselho diretivo do mesmo instituto delibera delegar a competência para a prática dos seguintes atos:
 
-1 - No presidente do conselho diretivo, licenciado Rui Filipe de Moura Gomes, no vice-presidente do conselho diretivo, professor doutor Nuno Miguel Simões Venes e nos vogais do conselho diretivo, licenciados Rui Manuel Freitas Corrêa de Mello e Beatriz Justina Sepulveda da Fonseca Imperatori:
+1 - No presidente do conselho diretivo, licenciado [nome], no vice-presidente do conselho diretivo, professor doutor [nome] e nos vogais do conselho diretivo, licenciados [nome]:
 
 1.1 - Emitir orientações e diretrizes específicas nas áreas do IGFSS, I. P. cujo pelouro lhe tenha sido atribuído pelo conselho diretivo;
 
@@ -153,29 +155,29 @@ c) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 d) Autorizar deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
 
-2 - No presidente do conselho diretivo, licenciado Rui Filipe de Moura Gomes:
+2 - No presidente do conselho diretivo, licenciado [nome]:
 
 2.1 - Assinar as deliberações do conselho diretivo do IGFSS, I. P.;
 
 2.2 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais.
 
-3 - No presidente e no vice-presidente do conselho diretivo, licenciado Rui Filipe de Moura Gomes e professor doutor Nuno Miguel Simões Venes, respetivamente:
+3 - No presidente e no vice-presidente do conselho diretivo, licenciado [nome] e professor doutor [nome], respetivamente:
 
 3.1 - Constituir mandatários do instituto, em juízo e fora dele, incluindo o poder de substabelecer.
 
-4 - No membro do conselho diretivo responsável pelo departamento de gestão financeira, licenciado Rui Filipe de Moura Gomes:
+4 - No membro do conselho diretivo responsável pelo departamento de gestão financeira, licenciado [nome]:
 
 4.1 - Assinar ordens de pagamento e de recebimento, emitidas no âmbito das atribuições do departamento do respetivo pelouro;
 
 4.2 - Autorizar a devolução de verbas indevidamente creditadas em contas do IGFSS, I. P..
 
-5 - No membro do conselho diretivo responsável pelo departamento de orçamento e conta, professor doutor Nuno Miguel Simões Venes:
+5 - No membro do conselho diretivo responsável pelo departamento de orçamento e conta, professor doutor [nome]:
 
 5.1 - Autorizar transferências de verbas nos orçamentos das instituições que integram o perímetro de consolidação da conta da segurança social que não sejam da competência do Governo;
 
 5.2 - Assinar as circulares normativas no âmbito do processo de normalização contabilística.
 
-6 - No membro do conselho diretivo responsável pelo departamento de património imobiliário, licenciada Beatriz Justina Sepulveda da Fonseca Imperatori:
+6 - No membro do conselho diretivo responsável pelo departamento de património imobiliário, licenciada [nome]:
 
 6.1 - Autorizar o pagamento de despesas extraordinárias com os condomínios, quando aprovadas nas respetivas assembleias de condóminos, até ao limite de (euro)20.000,00 (vinte mil euros) por imóvel;
 
@@ -189,7 +191,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6.6 - Autorizar a regularização de situação habitacional, de acordo com a legislação em vigor.
 
-7 - No membro do conselho diretivo responsável pelo departamento de gestão da dívida, licenciado Rui Manuel Freitas Corrêa de Mello:
+7 - No membro do conselho diretivo responsável pelo departamento de gestão da dívida, licenciado [nome]:
 
 7.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de (euro)1.000.000,00 (um milhão de euros);
 
@@ -209,7 +211,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 7.9 - Comunicar, no âmbito do procedimento extrajudicial de conciliação e sistema de recuperação de empresas por via judicial, a participação, e suas condições, ou indisponibilidade de participação.
 
-8 - No membro do conselho diretivo responsável pelo gabinete de recursos humanos, licenciado Rui Manuel Freitas Corrêa de Mello:
+8 - No membro do conselho diretivo responsável pelo gabinete de recursos humanos, licenciado [nome]:
 
 8.1 - Gerir os recursos humanos do IGFSS, I. P., nomeadamente no que respeita à competência para autorizar a respetiva mobilidade geral, de acordo com os mecanismos legalmente consagrados;
 
@@ -231,7 +233,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 8.10 - Praticar todos os atos relativos aos processos de acidentes em serviço e autorizar os pagamentos devidos, nos termos da respetiva legislação.
 
-9 - No membro do conselho diretivo responsável pelo departamento de apoio técnico, licenciada Beatriz Justina Sepulveda da Fonseca Imperatori:
+9 - No membro do conselho diretivo responsável pelo departamento de apoio técnico, licenciada [nome]:
 
 9.1 - Praticar todos os atos necessários ao desencadear dos procedimentos legais para autorização de despesa, nos termos da legislação vigente sobre contratação pública;
 

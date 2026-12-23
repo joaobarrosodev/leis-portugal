@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 Onde se lê:
 
-"Paulo Telmo Fernandes, Chefe Coordenador M/136664"
+"[nome], Chefe Coordenador M/[número]"
 
 deve ler-se:
 
-"Paulo Telmo Fernandes, chefe coordenador M/136644"
+"[nome], chefe coordenador M/[número]"
 
 11 de outubro de 2024. - O Secretário-Geral, Marcelo Mendonça de Carvalho.
 

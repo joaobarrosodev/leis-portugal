@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Rectificação ao aviso n.º 19799/2009
 
 Para os devidos efeitos, rectifica-se o aviso publicado no Diário da República, 2.ª série, n.º 213, de 3 de Novembro de 2009.
 
-Assim onde se lê «a seguir se publica o Despacho n.º 34/P/2009 de 31 de Agosto do Sr. Presidente a nomear a candidata Ana Paula Amorim Moreira Guedes no cargo de Director de Departamento Municipal Financeiro» deve ler-se «a seguir se publica o despacho n.º 15/P/2009, de 31 de Agosto, do presidente a nomear a candidata Maria Mercês Duarte Ramos Ferreira no cargo de directora de Departamento Municipal de Ambiente e Salubridade».
+Assim onde se lê «a seguir se publica o Despacho n.º 34/P/2009 de 31 de Agosto do Sr. Presidente a nomear a candidata [nome] no cargo de Director de Departamento Municipal Financeiro» deve ler-se «a seguir se publica o despacho n.º 15/P/2009, de 31 de Agosto, do presidente a nomear a candidata [nome] no cargo de directora de Departamento Municipal de Ambiente e Salubridade».
 
 Paços do Concelho de Vila Nova de Gaia, 09 de Novembro de 2009. - O Director de Departamento Municipal de Recursos Humanos, por subdelegação de competências, José Pinto Ferreira.
 

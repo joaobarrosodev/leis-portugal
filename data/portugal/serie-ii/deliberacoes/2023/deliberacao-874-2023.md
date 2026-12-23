@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 874/2023
 
-De acordo com a autorização expressa constante do da [Deliberação n.º 719/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/719-2023-215375621) de Delegação de Competências do Conselho de Administração do Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (MODATEX), publicado no Diário da República, 2.ª série, n.º 132 de 10 de julho de 2023, e ao abrigo do disposto no n.º 2 do artigo 46.º do Código do Procedimento Administrativo, subdelego na Delegada da Covilhã, Engenheira Carla Maria Nobre Miguel dos Santos Azevedo Dinis, as seguintes competências que me foram delegadas:
+De acordo com a autorização expressa constante do da [Deliberação n.º 719/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/719-2023-215375621) de Delegação de Competências do Conselho de Administração do Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (MODATEX), publicado no Diário da República, 2.ª série, n.º 132 de 10 de julho de 2023, e ao abrigo do disposto no n.º 2 do artigo 46.º do Código do Procedimento Administrativo, subdelego na Delegada da Covilhã, Engenheira [nome], as seguintes competências que me foram delegadas:
 
 1 - Em matéria de gestão corrente:
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2614175:por
 title: Deliberação n.º 918/2009
 short_title: null
-summary: Autorizada a licença sem vencimento de longa duração a Suzana Paula Sequeira da Teodora, assistente de clínica geral
-  com especialização em medicina do trabalho
+summary: Autorizada a licença sem vencimento de longa duração a [nome], assistente de clínica geral com especialização em
+  medicina do trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, EPE de 13 de Janeiro de 2009.
 
-Suzana Paula Sequeira da Teodora, assistente de clínica geral com especialização em medicina do trabalho, autorizada a licença sem vencimento de longa duração, ao abrigo do estatuto do serviço nacional de saúde por remissão do artigo.16.º do Decreto-Lei n.º183/2008, de 4 de Setembro, a partir de 12 de Janeiro de 2009.
+[nome], assistente de clínica geral com especialização em medicina do trabalho, autorizada a licença sem vencimento de longa duração, ao abrigo do estatuto do serviço nacional de saúde por remissão do artigo.16.º do Decreto-Lei n.º183/2008, de 4 de Setembro, a partir de 12 de Janeiro de 2009.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

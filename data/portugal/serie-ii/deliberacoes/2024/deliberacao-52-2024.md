@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,21 +95,21 @@ Estabelece ainda o n.º 1 do artigo 27.º que os cargos de dirigentes podem ser 
 
 Nestes termos, o Conselho Diretivo delibera manter no cargo dirigente do mesmo nível que sucede:
 
-A comissão de serviço da licenciada Joana Maria Sanches Lourenço de Vallera, relativa ao cargo de Diretora do Departamento de Gestão de Clientes;
+A comissão de serviço da licenciada [nome], relativa ao cargo de Diretora do Departamento de Gestão de Clientes;
 
-A comissão de serviço da doutorada Maria Helena dos Reis Silveirinha, relativa ao cargo de Coordenadora da Área de Relações Externas e Comunicação do Departamento de Gestão de Clientes;
+A comissão de serviço da doutorada [nome], relativa ao cargo de Coordenadora da Área de Relações Externas e Comunicação do Departamento de Gestão de Clientes;
 
-A comissão de serviço do licenciado Hugo Humberto Duarte Teixeira, relativa ao cargo de Coordenador da Área de Serviços e Sustentabilidade Organizacional do Departamento de Gestão de Clientes;
+A comissão de serviço do licenciado [nome], relativa ao cargo de Coordenador da Área de Serviços e Sustentabilidade Organizacional do Departamento de Gestão de Clientes;
 
-A comissão de serviço da licenciada Maria João Gonçalves Vicente, relativa ao cargo de Coordenadora da Área de Gestão de Pessoas do Departamento de Organização e Gestão de Pessoas.
+A comissão de serviço da licenciada [nome], relativa ao cargo de Coordenadora da Área de Gestão de Pessoas do Departamento de Organização e Gestão de Pessoas.
 
-O Conselho Diretivo mais delibera designar, em regime de substituição, para o cargo de Diretora do Departamento de Organização e Gestão de Pessoas, a licenciada Helga Patrícia Fino da Silva Beirão Paulo, que possui competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular do cargo, conforme resulta da respetiva nota curricular que se anexa e que faz parte integrante da presente deliberação.
+O Conselho Diretivo mais delibera designar, em regime de substituição, para o cargo de Diretora do Departamento de Organização e Gestão de Pessoas, a licenciada [nome], que possui competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular do cargo, conforme resulta da respetiva nota curricular que se anexa e que faz parte integrante da presente deliberação.
 
 A presente deliberação produz efeitos a 1 de dezembro de 2023.
 
 Nota curricular
 
-Helga Patrícia Fino da Silva Beirão Paulo, nascida em [data], licenciada em Auditoria, bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Lisboa, curso de estudos superiores especializados em Auditoria e Revisão de Contas, pelo Instituto Politécnico Autónomo, qualificada com pós-graduação pelo Curso de Alta Direção em Administração Pública, pelo Instituto Superior de Ciências do Trabalho e da Empresa, presidente do 11.º Programa de Gestão e Liderança da AESE Business School. É técnica superior do mapa de pessoal do Instituto Nacional para a Reabilitação, I. P.. É membro da Ordem dos Contabilistas Certificados. Iniciou funções na Administração Pública em 1996. De 28 de novembro de 2000 a 14 de maio de 2006, coordenou a Divisão de Gestão Financeira e Contabilidade e a Secção de Património e Economato do ex-Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência. De 15 de maio de 2006 a 30 de novembro de 2008, dirigiu a Divisão de Aprovisionamento da Câmara Municipal de Odivelas, substituindo o Diretor de Departamento de Gestão e Administração Geral nas suas ausências. De 01 de dezembro de 2008 a 21 de setembro de 2012, dirigiu a Unidade de Compras do Instituto da Segurança Social, I. P.. De 13 de novembro de 2012 a 02 de abril de 2013, coordenou a Área Financeira e Administrativa do Departamento de Administração Geral do Instituto de Informática, I. P. Desde 03 de abril de 2013 até 30 de maio de 2021 foi coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P., com as responsabilidades de gestão administrativa, orçamental, financeira, patrimonial e de contratação pública. Desde 1 de junho de 2021 foi nomeada, em regime de substituição, Diretora do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P.
+[…]
 
 27 de dezembro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

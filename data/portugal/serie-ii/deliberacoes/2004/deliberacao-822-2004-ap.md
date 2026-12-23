@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,40 +88,40 @@ Deliberação n.º 822/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Baião:
 
-Berta Fernanda Queirós Alves - início em 2 de Dezembro de 2003.
+[nome] - início em 2 de Dezembro de 2003.
 
-Paula Cristina Oliveira Nogueira - início em 5 de Janeiro de 2004.
+[nome] - início em 5 de Janeiro de 2004.
 
 Centro de Saúde de Barão do Corvo:
 
-Ricardo José Ferreira Rodrigues Baldaia - início em 5 de Dezembro de 2003.
+[nome] - início em 5 de Dezembro de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Sónia Maria Martins Sousa Passos - início em 15 de Dezembro de 2003.
+[nome] - início em 15 de Dezembro de 2003.
 
 Centro de Diagnóstico Pneumológico:
 
-Ana Paula Ribeiro Servo - início em 24 de Novembro de 2003.
+[nome] - início em 24 de Novembro de 2003.
 
 Centro de Saúde do Castelo da Maia:
 
-Isabel Cristina Almeida Dias - início em 3 de Dezembro de 2003.
+[nome] - início em 3 de Dezembro de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - início em 22 de Dezembro de 2003.
+[nome] - início em 22 de Dezembro de 2003.
 
 Centro de Saúde da Maia:
 
-Paula Cristina Santos Romano Silva - início em 31 de Dezembro de 2003.
+[nome] - início em 31 de Dezembro de 2003.
 
 Centro de Saúde de Termas São Vicente:
 
-Sílvia Paula Pinto Ferreira - início em 7 de Janeiro de 2004.
+[nome] - início em 7 de Janeiro de 2004.
 
 Centro de Saúde de Vila do Conde:
 
-Maria José Silva Augusto - início em 2 de Janeiro de 2004.
+[nome] - início em 2 de Janeiro de 2004.
 
 14 de Abril de 2004. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

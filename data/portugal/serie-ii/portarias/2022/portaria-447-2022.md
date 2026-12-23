@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033235:por
 title: Portaria n.º 447/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Sargento-Chefe António José Couchinho Pina
+summary: Louvor e concessão da Medalha da Defesa Nacional, 4.ª classe, ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 447/2022
 
-Louvo o 02452987, Sargento-Chefe de Cavalaria António José Couchinho Pina pela forma extremamente competente, zelosa, empenhada, profissional e de elevado sentido de serviço público como tem desempenhado as funções de coordenador técnico do Forte de São Julião da Barra.
+Louvo o [número], Sargento-Chefe de [nome] pela forma extremamente competente, zelosa, empenhada, profissional e de elevado sentido de serviço público como tem desempenhado as funções de coordenador técnico do Forte de São Julião da Barra.
 
 Nestas funções e como responsável pela supervisão do seu dispositivo de segurança, bem como pelo material afeto ao Forte, realça-se a sua capacidade de julgamento e sentido institucional, assumindo-se como elemento moderador, capaz de perspetivar os acontecimentos e de apresentar soluções de forma pró-ativa, efetuando um trabalho meticuloso e exigente, contribuindo com o seu apurado rigor, espírito de sacrifício e lealdade, para a gestão e preservação desse valioso património nacional.
 
@@ -94,9 +96,9 @@ Realça-se ainda o seu importante contributo às inúmeras visitas de ministros 
 
 Militar muito conhecedor, pragmático e ponderado, consegue ultrapassar as dificuldades que se lhe deparam e responder de forma exemplar às mais diversas e variadas solicitações que lhe são colocadas, algumas de grande complexidade, demonstrando sempre um elevado respeito pelas normas e pelos objetivos deste Ministério.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento ao Sargento-Chefe de Cavalaria António José Couchinho Pina, que, pela sua elevada competência técnicoprofissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Direção de Serviços de Comunicação e Relações Públicas e do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento ao Sargento-Chefe de [nome], que, pela sua elevada competência técnicoprofissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Direção de Serviços de Comunicação e Relações Públicas e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida nos termos do n.º 2 do artigo 23.º, atento ao disposto no artigo 20.º e na alínea d), do artigo 22.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao 02452987, Sargento-Chefe de Cavalaria António José Couchinho Pina.
+Assim, nos termos da competência que me é conferida nos termos do n.º 2 do artigo 23.º, atento ao disposto no artigo 20.º e na alínea d), do artigo 22.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao [número], Sargento-Chefe de [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,17 +230,17 @@ Presidente - Reitor da Universidade dos Açores, Professor Doutor João Luís Ro
 
 Vogais:
 
-Doutor Amadeu Mortágua Velho da Maia Soares, Professor Catedrático do Departamento de Biologia da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Biologia da Universidade de Aveiro;
 
-Doutor António Maria Marques Mexia, Professor Catedrático do Instituto Superior de Agronomia da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Agronomia da Universidade de Lisboa;
 
-Doutora Isabel Maria de Oliveira Abrantes, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Helena Maria de Oliveira Freitas, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Margarida Paula Pedra Amorim Casal, Professora Catedrática da Escola de Ciências da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Escola de Ciências da Universidade do Minho;
 
-Doutor Nelson José de Oliveira Simões, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade dos Açores.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade dos Açores.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

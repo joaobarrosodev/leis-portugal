@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,19 +262,19 @@ Entrevista profissional de selecção.
 
 16 - A constituição do júri será a seguinte:
 
-Presidente - Doutor Paulo Jorge Pinto Leitão, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Presidente - Doutor [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais efectivos:
 
-Mestre Américo Vicente Teixeira Leite, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Mestre José Augusto de Almeida Pinheiro Carvalho, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais suplentes:
 
-Mestre João Paulo Ramos Teixeira, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Engenheiro Getúlio Paulo Peixoto Igrejas, assistente do 1.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
+Engenheiro [nome], assistente do 1.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

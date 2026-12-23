@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Portaria n.º 1948/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do mesmo Estatuto, os seguintes primeiros-tenentes da classe de administração naval:
 
-20284, Nélson Alves Domingos.
+[número], [nome].
 
-20184, Henrique Josué Simões Candeias.
+[número], [nome].
 
-21683, Carlos Jorge Gaspar Pereira.
+[número], [nome].
 
-25784, António Carlos Dias Gonçalves.
+[número], [nome].
 
-Estes oficiais (todos no quadro) satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, e são promovidos a contar de 1 de Outubro de 2000, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas resultantes das promoções ao posto imediato dos 90569, capitão-tenente João Carlos Colaço Alegre Branco, em 1 de Outubro de 1996, 90669, capitão-tenente Sérgio Manuel Paio Ferreira Topa, em 14 de Outubro de 1997, e 90769, capitão-tenente Manuel António Lopes, em 18 de Novembro de 1997, e da passagem à situação de adido ao quadro do 306071, capitão-tenente Rui Alexandre Pereira de Pina Dias, em 30 de Novembro de 1997, ficando colocados no 1.º escalão do novo posto.
+Estes oficiais (todos no quadro) satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, e são promovidos a contar de 1 de Outubro de 2000, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas resultantes das promoções ao posto imediato dos [número], capitão-tenente [nome], em 1 de Outubro de 1996, [número], capitão-tenente [nome], em 14 de Outubro de 1997, e [número], capitão-tenente [nome], em 18 de Novembro de 1997, e da passagem à situação de adido ao quadro do [número], capitão-tenente [nome], em 30 de Novembro de 1997, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 24180, capitão-tenente da classe de administração naval Fernando Manuel Afonso Teixeira Coelho.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de administração naval [nome].
 
 27 de Novembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,19 +190,19 @@ O júri delibera sobre a necessidade de proceder à realização de audições p
 
 VII - Constituição do júri
 
-O júri é presidido pela Doutora Maria Helena Chaves Carreiras, Diretora da Escola de Sociologia e Políticas Públicas e Professora Associada do ISCTE-IUL, e constituído pelos seguintes professores, que no entendimento da Comissão Científica do Departamento de Sociologia, pertencem à área disciplinar para que é aberto o concurso.
+O júri é presidido pela Doutora [nome], Diretora da Escola de Sociologia e Políticas Públicas e Professora Associada do ISCTE-IUL, e constituído pelos seguintes professores, que no entendimento da Comissão Científica do Departamento de Sociologia, pertencem à área disciplinar para que é aberto o concurso.
 
 Vogais:
 
-Doutor Emili Prado Pico, Professor Catedrático da Universidade Autónoma de Barcelona;
+Doutor [nome], Professor Catedrático da Universidade Autónoma de Barcelona;
 
-Doutor Fausto Colombo, Professore Ordinario (Catedrático) da Faculdade de Ciência Política da Universidade Católica de Milão;
+Doutor [nome], Professore Ordinario (Catedrático) da Faculdade de Ciência Política da Universidade Católica de Milão;
 
-Doutor João Miguel Trancoso Vaz Teixeira Lopes, Professor Catedrático da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Universidade do Porto;
 
-Doutora Maria Cláudia Silva Afonso e Álvares, Professora Associada da Universidade Lusófona de Humanidades e Tecnologias;
+Doutora [nome], Professora Associada da Universidade Lusófona de Humanidades e Tecnologias;
 
-Doutor Gustavo Alberto Guerreiro Seabra Leitão Cardoso, Professor Catedrático do ISCTE-IUL
+Doutor [nome], Professor Catedrático do ISCTE-IUL
 
 VIII - Das listas de candidatos/as admitidos/as e excluídos/as bem como da lista de classificação final e ordenação dos/as candidatos/as será dado conhecimento aos interessados/as mediante notificação eletrónica. O processo de concurso poderá ser consultado pelos/as candidatos/as na Unidade de Recursos Humanos, nos termos indicados na notificação referida.
 

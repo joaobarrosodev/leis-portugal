@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,6 +197,6 @@ Os operadores das redes de distribuição, comercializadores de último recurso 
 
 A aplicação das regras previstas no presente regulamento entra em vigor no dia seguinte à sua publicação e produz efeitos desde o dia 13 de março.
 
-17 de março de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Pereira - Pedro Verdelho.
+17 de março de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313128645

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Declaração de Retificação n.º 641/2022
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 96, de 18 de maio de 2022, o [Despacho n.º 6239/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6239-2022-183641065), que renova a comissão de serviço como dirigente intermédia de 2.º grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos de Maria dos Prazeres Fernandes Teixeira de Freitas, procede-se à republicação do mesmo e consequente retificação do ato:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 96, de 18 de maio de 2022, o [Despacho n.º 6239/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6239-2022-183641065), que renova a comissão de serviço como dirigente intermédia de 2.º grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos de [nome], procede-se à republicação do mesmo e consequente retificação do ato:
 
 Onde se lê:
 
-«Tendo a Dirigente Intermédia de 2.º Grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos do Centro de Recursos e Serviços Comuns da Universidade do Porto, Maria dos Prazeres Fernandes Teixeira de Freitas solicitado aposentação, por ter atingido a idade e o respetivo tempo de serviço, por despacho, de 31 de março de 2022, foi autorizada a renovação do contrato de trabalho em regime de comissão de serviço, com efeitos a partir de 1 de maio de 2022 até à data da conclusão do processo de aposentação.»
+«Tendo a Dirigente Intermédia de 2.º Grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos do Centro de Recursos e Serviços Comuns da Universidade do Porto, [nome] solicitado aposentação, por ter atingido a idade e o respetivo tempo de serviço, por despacho, de 31 de março de 2022, foi autorizada a renovação do contrato de trabalho em regime de comissão de serviço, com efeitos a partir de 1 de maio de 2022 até à data da conclusão do processo de aposentação.»
 
 deve-se ler:
 
 «Considerando que:
 
-A comissão de serviço em regime de direito privado da dirigente intermédia de 2.º grau Dr.ª Maria dos Prazeres Fernandes Teixeira de Freitas, responsável pela Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos dos Serviços Partilhados da U. Porto, cessa a 30 de abril de 2022;
+A comissão de serviço em regime de direito privado da dirigente intermédia de 2.º grau Dr.ª [nome], responsável pela Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos dos Serviços Partilhados da U. Porto, cessa a 30 de abril de 2022;
 
 A apreciação da sua avaliação como dirigente intermédia de 2.º grau foi positiva, mas que a trabalhadora já instruiu o seu processo de aposentação por ter atingido a idade e o respetivo tempo de serviço;
 
@@ -104,7 +106,7 @@ A apreciação da sua avaliação como dirigente intermédia de 2.º grau foi po
 
 O Regulamento para os Cargos de Direção Intermédia da U. Porto prevê no seu artigo 19.º o regime de substituição para os cargos de direção intermédia de 1.º, 2.º e 3.º graus.
 
-Ao abrigo no disposto no artigo 9.º, n.º 1, alínea h) dos Estatutos dos Serviços Partilhados da U. Porto, designo em regime de substituição a Dr.ª Maria dos Prazeres Fernandes Teixeira de Freitas como dirigente intermédia de 2.º grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos dos Serviços Partilhados da U. Porto, com efeitos a 1 de maio de 2022.
+Ao abrigo no disposto no artigo 9.º, n.º 1, alínea h) dos Estatutos dos Serviços Partilhados da U. Porto, designo em regime de substituição a Dr.ª [nome] como dirigente intermédia de 2.º grau da Unidade de Gestão das Relações Laborais do Serviço de Recursos Humanos dos Serviços Partilhados da U. Porto, com efeitos a 1 de maio de 2022.
 
 Esta designação cessará na data em que estiver provido o referido cargo de direção.»
 

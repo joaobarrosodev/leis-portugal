@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,18 +84,18 @@ validation:
 
 # Edital n.º 217/2006 (2.ª série)
 
-Edital n.º 217/2006 (2.ª série). - No uso das competências previstas no artigo 5.º do regulamento de funcionamento da Escola Náutica Infante D. Henrique (ENIDH), torna-se público que, na sequência das eleições efectuadas em 22 de Março de 2006, foi reeleito presidente do conselho científico da ENIDH o professor Abel Viriato Conde de Amorim.
+Edital n.º 217/2006 (2.ª série). - No uso das competências previstas no artigo 5.º do regulamento de funcionamento da Escola Náutica Infante D. Henrique (ENIDH), torna-se público que, na sequência das eleições efectuadas em 22 de Março de 2006, foi reeleito presidente do conselho científico da ENIDH o professor [nome].
 
 Publicita-se ainda que, para efeitos do estipulado no artigo 5.º do regulamento do conselho científico, a actual composição da comissão coordenadora do conselho científico da ENIDH é a seguinte:
 
-Presidente do conselho científico - professor Abel Viriato Conde Amorim.
+Presidente do conselho científico - professor [nome].
 
-Presidente do conselho do Departamento de Pilotagem - professor Jaime Lima dos Santos.
+Presidente do conselho do Departamento de Pilotagem - professor [nome].
 
-Presidente do Conselho do Departamento de Máquinas Marítimas - professor Vítor Franco Correia.
+Presidente do Conselho do Departamento de Máquinas Marítimas - professor [nome].
 
-Presidente do conselho do Departamento de Gestão e Logística - professora Elisa Maria Semedo de Sá Bandeira.
+Presidente do conselho do Departamento de Gestão e Logística - professora [nome].
 
-Presidente do conselho do Departamento de Radiotecnia - professor João Manuel Carvalho Dias.
+Presidente do conselho do Departamento de Radiotecnia - professor [nome].
 
 12 de Abril de 2006. - O Director, João Reverendo da Silva.

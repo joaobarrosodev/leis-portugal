@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ O ciclo de estudos entra em funcionamento a partir do ano lectivo de 2007-2008.
 
 Relatório de adequação de mestrado (despacho n.º 7287-B/2006, de 31 de Março)
 
-Responsável do curso: Prof. Doutor J. Melo Cristino
+Responsável do curso: Prof. Doutor [nome]
 
 A - Identificação do ciclo de estudos actualmente em funcionamento de cuja reorganização resulta o ciclo de estudos submetido a registo - ... curso de mestrado.
 
@@ -256,11 +258,11 @@ Mestrado em Microbiologia Médica, The University of Manchester, Reino Unido;
 
 Mestrado em Microbiologia Médica, University of West England, Bristol, Reino Unido;
 
-Mestrado em Microbiologia Clínica, Barts and The London Queen Mary s School of Medicine and Dentistry;
+Mestrado em Microbiologia Clínica, Barts and The [nome] s School of Medicine and Dentistry;
 
 Mestrado em Microbiologia Médica Molecular, University of Aberdeen, Reino Unido;
 
-Mestrado em Infecciologia, Microbiologia, Virologia e Imunologia, Université Paris 7, Denis Direrot, França.
+Mestrado em Infecciologia, Microbiologia, Virologia e Imunologia, Université Paris 7, [nome], França.
 
 H - Descrição concisa da forma como os resultados da avaliação externa, quando tenha sido realizada, foram incorporados na organização do ciclo de estudos - não foi feita avaliação externa.
 
@@ -270,4 +272,4 @@ O 2.º ciclo de estudos em Microbiologia Clínica não terá ensino Clínico.
 
 No que se refere a recursos sobre instalações, equipamentos e outros apoios serão da responsabilidade das Faculdades de Medicina e Farmácia da Universidade de Lisboa.
 
-9 de Julho de 2007. - O Responsável do Curso, J. Melo Cristino.
+9 de Julho de 2007. - O Responsável do Curso, [nome].

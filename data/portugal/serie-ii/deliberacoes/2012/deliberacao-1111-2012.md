@@ -4,8 +4,8 @@ id: pt:dre:2212212:por
 title: Deliberação n.º 1111/2012
 short_title: null
 summary: Nomeação, em regime de substituição no cargo de coordenadora da unidade orgânica flexível de farmácia, da licenciada
-  Nadine Ribeiro Gonçalves, técnica superior farmacêutica do quadro de pessoal do Centro Hospitalar Lisboa Ocidental, E. P.
-  E., com efeitos a partir de 8 de julho de 2012
+  [nome], técnica superior farmacêutica do quadro de pessoal do Centro Hospitalar Lisboa Ocidental, E. P. E., com efeitos
+  a partir de 8 de julho de 2012
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ g) Que mediante Deliberação do Conselho Diretivo, n.º 61, de 2.07.2012, foi c
 
 h) Que se impõe que seja assegurado o regular funcionamento da ARSLVT, IP, nomeadamente, da UOF, nos novos moldes orgânicos agora em vigor, com a nomeação, em regime de substituição, do novo titular no cargo de coordenador daquela Unidade.
 
-Assim, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, observados todos os requisitos legais exigidos para o provimento do cargo, nomeio, em regime de substituição, no cargo de Coordenadora da unidade orgânica flexível de Farmácia, com efeitos a partir de 08 de julho de 2012, a Licenciada Nadine Ribeiro Gonçalves, técnica superior farmacêutica do quadro de pessoal do Centro Hospitalar Lisboa Ocidental, E. P. E.
+Assim, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, observados todos os requisitos legais exigidos para o provimento do cargo, nomeio, em regime de substituição, no cargo de Coordenadora da unidade orgânica flexível de Farmácia, com efeitos a partir de 08 de julho de 2012, a Licenciada [nome], técnica superior farmacêutica do quadro de pessoal do Centro Hospitalar Lisboa Ocidental, E. P. E.
 
 A nomeada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva Nota Curricular.
 
@@ -140,34 +142,6 @@ A nomeada possui o perfil, experiência e conhecimentos adequados à prossecuç�
 
 Resumo Curricular
 
-Nadine de Jesus Pinto Ribeiro Ferrão Gonçalves, licenciada em Ciências Farmacêuticas pela Faculdade de Farmácia da Universidade de Lisboa.
-
-Nasceu a 6 de maio de 1972 em Luanda, Angola
-
-Cargos e Funções
-
-2002-2005 - Vice-Presidente da Associação Portuguesa de Farmacêuticos Hospitalares.
-
-2009-2010 - Delegada Nacional da OFIL (Organização de Farmacêuticos Ibero-Latino-Americanos)
-
-2006-presente - Professora auxiliar convidada como Coordenadora da Unidade Curricular de Farmácia Clínica do Mestrado Integrado em Ciências Farmacêuticas, do Departamento de Ciências da Saúde da Universidade Lusófona de Humanidades e Tecnologia.
-
-2006-presente - Professora auxiliar convidada do Grupo de Coordenação dos Estágios do Mestrado Integrado em Ciências Farmacêuticas do Instituto Superior de Ciências da Saúde Egas Moniz
-
-2006-presente - Farmacêutica coordenadora dos Serviços Farmacêuticos do Hospital de S. Francisco Xavier do Centro Hospitalar de Lisboa Ocidental (CHLO), sob a Direção da Dr.ª Fátima Falcão
-
-Comissões
-
-Comissão de Farmácia e Terapêutica, Centro Hospitalar de Lisboa Ocidental, Lisboa
-
-Prémios
-
-Programa de Garantia de Qualidade na Área da Farmacovigilância do Doente Idoso Serviços Farmacêuticos; Medicina Interna; Cirurgia Geral; Laboratório Patologia Clínica. Menção Honrosa. Troféu de Segurança 1997 - 3.ª Idade: Saber Prevenir, Saber Viver
-
-"PRÉMIO APFH - FARMOZ", atribuído à melhor Comunicação Oral no IV Congresso Nacional de Farmacêuticos Hospitalares. 17 de Novembro de 2001. Porto, Portugal
-
-Publicações
-
-Cerca de 30 Posters e Comunicações em congressos.
+[…]
 
 206310801

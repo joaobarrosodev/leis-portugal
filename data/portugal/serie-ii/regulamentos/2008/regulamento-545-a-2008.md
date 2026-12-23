@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ a) 10 % na utilização livre de Ginásios Municipais, Piscinas cobertas e Campo
 
 b) 10 % nos serviços a prestar pelas Casas da Juventude e pelo GOEP;
 
-c) 10 % nas visitas ao Museu Barco Varino "Liberdade" organizadas pela Câmara Municipal, para adultos;
+c) 10 % nas visitas ao Museu [nome] "Liberdade" organizadas pela Câmara Municipal, para adultos;
 
 d) 10 % nas acções de formação a realizar pelas Casa da Juventude;
 
@@ -438,7 +440,7 @@ Os custos indirectos foram apurados com base nos custos globais dos serviços re
 
 Para alguns valores de taxas foram ainda tidos em consideração factores de desincentivo de determinadas actividades e benefício económico para o utente.
 
-Para as taxas cujo valor proposto assenta na actualização com base na taxa de inflação, apesar de o custo apurado ser superior, foi utilizada a variação média do índice de preços no consumidor nos últimos 12 meses, com final em Agosto de 2008 (2,8 %), retirada do Boletim Mensal de Estatística do INE, Agosto de 2008.
+Para as taxas cujo valor proposto assenta na actualização com base na taxa de inflação, apesar de o custo apurado ser superior, foi utilizada a variação média do índice de preços no consumidor nos últimos 12 meses, com final em Agosto de 2008 (2,8 %), retirada do Boletim Mensal de Estatística [nome], Agosto de 2008.
 
 2 - Taxas administrativas.
 

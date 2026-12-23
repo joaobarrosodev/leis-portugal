@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2784400:por
 title: Declaração n.º 188/2011
 short_title: null
-summary: Aplica medida estatutária ao guarda n.º 1970233, Armando Augusto Teixeira Carvalho
+summary: Aplica medida estatutária ao guarda n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 188/2011
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 07 de Junho de 2011, foi aplicada a medida estatutária de dispensa de serviço, nos termos do artigo 83.º do actual Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de Outubro, ao guarda n.º 1970233 - Armando Augusto Teixeira Carvalho, do Comando Territorial de Setúbal da Guarda Nacional Republicana, por ter deixado de satisfazer os requisitos exigidos a um militar da Guarda, previstos no n.º 2, do artigo 2.º, do EMGNR. (Esta declaração é feita nos termos do artigo 131 do CPA.)
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 07 de Junho de 2011, foi aplicada a medida estatutária de dispensa de serviço, nos termos do artigo 83.º do actual Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de Outubro, ao guarda n.º [número] - [nome], do Comando Territorial de Setúbal da Guarda Nacional Republicana, por ter deixado de satisfazer os requisitos exigidos a um militar da Guarda, previstos no n.º 2, do artigo 2.º, do EMGNR. (Esta declaração é feita nos termos do artigo 131 do CPA.)
 
 24 de Junho de 2011. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, cor. inf.ª
 

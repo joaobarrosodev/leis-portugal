@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ validation:
 
 # Portaria n.º 63/2002 (2.ª série)
 
-Portaria n.º 63/2002 (2.ª série). - A Rede Ferroviária Nacional - REFER, E. P., pretende adquirir as parcelas de terreno n.os 84 e 84.1, cuja área é de, respectivamente, 79m2 e 31m2, a destacar do prédio rústico, inscrito na matriz predial sob o artigo 685, o qual se encontra afecto à Direcção-Geral dos Serviços Prisionais, Estabelecimento Prisional Regional da Covilhã.
+Portaria n.º 63/2002 (2.ª série). - A Rede Ferroviária Nacional - REFER, E. P., pretende adquirir as parcelas de terreno n.os 84 e 84.1, cuja área é de, respectivamente, 79m2 e 31m2, a destacar do prédio rústico, inscrito na matriz predial sob o artigo [número], o qual se encontra afecto à Direcção-Geral dos Serviços Prisionais, Estabelecimento Prisional Regional da Covilhã.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Rede Ferroviária Nacional - REFER, E. P., das parcelas n.os 84 e 84.1, a destacar do prédio rústico, inscrito na matriz predial sob o artigo 685, da freguesia de Tortosendo, concelho da Covilhã, englobado pelos registos, a favor do Estado, na Conservatória do Registo Predial sob os n.os 444/160622 a 445/171063, da mesma freguesia e concelho.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Rede Ferroviária Nacional - REFER, E. P., das parcelas n.os 84 e 84.1, a destacar do prédio rústico, inscrito na matriz predial sob o artigo [número], da freguesia de Tortosendo, concelho da Covilhã, englobado pelos registos, a favor do Estado, na Conservatória do Registo Predial sob os n.os 444/160622 a 445/171063, da mesma freguesia e concelho.
 
 2.º A parcela n.º 84 diz respeito a um terreno com a área de 79m2, confina com a linha da Beira Baixa, cerca do quilómetro 160+530, no sítio denominado Quinta de São Miguel, confrontando a norte e a poente com o caminho-de-ferro, a sul com a Sociedade Agrícola da Beira, S. A. R. L., e a nascente com o restante prédio.
 
-A parcela n.º 84.1 diz respeito a um terreno com a área de 31m2, confina com a linha da Beira Baixa, cerca do quilómetro 160+600, no sítio denominado Quinta de São Miguel, confrontando a norte com Luís Alves, a sul e a poente com o caminho-de-ferro e a nascente com restante prédio.
+A parcela n.º 84.1 diz respeito a um terreno com a área de 31m2, confina com a linha da Beira Baixa, cerca do quilómetro 160+600, no sítio denominado Quinta de São Miguel, confrontando a norte com [nome], a sul e a poente com o caminho-de-ferro e a nascente com restante prédio.
 
 3.º Reconhecer o interesse público da cessão, uma vez que as referidas parcelas de terreno se destinam a ser utilizadas na modernização da linha da Beira Baixa - troço Vale de Prazeres-Covilhã - subtroço Fundão-Covilhã.
 

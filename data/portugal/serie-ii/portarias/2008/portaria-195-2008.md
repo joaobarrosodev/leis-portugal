@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134263:por
 title: Portaria n.º 195/2008
 short_title: null
-summary: Nomeação do CAL José Ribeiro da Silva Campos
+summary: Nomeação do CAL [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 195/2008
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea b), 3.º, 7.º, 8.º, n.º 1 e 10.º, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, nomear o Contra-almirante José Ribeiro da Silva Campos, para o cargo de Representante Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, cargo que se encontra vago, com efeitos a partir do dia 2 de Novembro de 2007, data do início das respectivas funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea b), 3.º, 7.º, 8.º, n.º 1 e 10.º, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, nomear o Contra-almirante [nome], para o cargo de Representante Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, cargo que se encontra vago, com efeitos a partir do dia 2 de Novembro de 2007, data do início das respectivas funções.
 
 A presente nomeação destina-se a completar a comissão de serviço do seu antecessor, falecido em 10 de Outubro de 2007, pelo que, atentos os dois últimos §§ da [Portaria n.º 1623/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1623-2006-1535094), de 31 de Agosto, publicada no "Diário da República", 2.ª Série, n.º 192, de 4 de Outubro de 2006, a respectiva missão terminará em 16 de Setembro de 2009.
 

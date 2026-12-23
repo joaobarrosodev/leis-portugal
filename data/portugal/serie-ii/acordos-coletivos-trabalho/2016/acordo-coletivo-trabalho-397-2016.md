@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ Nos termos e ao abrigo do disposto no n.º 2 do artigo 14.º da Lei Geral do Tra
 
 Pelo Empregador Público:
 
-Rute Sofia Florêncio Lima de Jesus, Presidente da Junta de Freguesia de Olivais;
+[nome], Presidente da Junta de Freguesia de Olivais;
 
 e
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalho Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -525,13 +527,13 @@ Lisboa, 30 de setembro de 2014.
 
 Pelo Empregador Público:
 
-Rute Sofia Florêncio Lima de Jesus - Presidente da Junta de Freguesia de Olivais.
+[nome] - Presidente da Junta de Freguesia de Olivais.
 
 Pela Associação Sindical:
 
-José Vítor dos Reis - Presidente da Direção do STML.
+[nome] - Presidente da Direção do STML.
 
-Delfino Navalho Serras - Membro da Comissão Executiva do STML.
+[nome] - Membro da Comissão Executiva do STML.
 
 Depositado em 22 de agosto de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 256/2016, a fls. 39 do Livro n.º 2.
 

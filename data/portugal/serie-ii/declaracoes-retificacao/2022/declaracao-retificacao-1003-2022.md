@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ No ponto VIII do edital, onde se lê:
 
 «VIII - Júri do concurso:
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pela Vogal Doutora Lígia Maria Ribeiro Pires Salgueiro da Silva Couto, Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor João José Martins Simões de Sousa, Professor Associado com Agregação da Faculdade de Farmácia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pela Vogal [nome], Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor [nome], Professor Associado com Agregação da Faculdade de Farmácia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pela Vogal Doutora Lígia Maria Ribeiro Pires Salgueiro da Silva Couto, Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor Carlos Manuel Freire Cavaleiro, Professor Associado da Faculdade de Farmácia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pela Vogal [nome], Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor [nome], Professor Associado da Faculdade de Farmácia da Universidade de Coimbra.»
 
 16 de novembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

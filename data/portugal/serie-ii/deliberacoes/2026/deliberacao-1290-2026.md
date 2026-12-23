@@ -4,7 +4,7 @@ id: pt:dre:1196087053:por
 title: Deliberação n.º 1290/2026
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo presidente,
-  Pedro Alexandre da Rosa Corte Real.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Deliberação n.º 1290/2026
 
-Tendo presente a orgânica, missão e atribuições do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 63/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2026-1060895758), de 26 de fevereiro, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados pela [Portaria n.º 231/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), de 26 de maio, e na sequência da designação do Doutor Pedro Alexandre da Rosa Corte Real, em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo do Instituto da Segurança Social, I. P., através do Despacho n.º 4672/2026, publicado na 2.ª série do Diário da República n.º 69/2026, de 9 de abril de 2026, o Conselho Diretivo, pela Deliberação n.º 163/2026, de 10 de setembro de 2026, divulgada na Intranet do ISS, I. P., deliberou proceder à alteração da Deliberação n.º 008/2026, de 29 de janeiro de 2026, e redistribuir pelos respetivos membros a gestão das áreas de intervenção deste Instituto, tornando-se necessário, em consonância com essas alterações, proceder a novas delegações de competências.
+Tendo presente a orgânica, missão e atribuições do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 63/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2026-1060895758), de 26 de fevereiro, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados pela [Portaria n.º 231/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/231-2026-1126594011), de 26 de maio, e na sequência da designação do Doutor [nome], em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo do Instituto da Segurança Social, I. P., através do Despacho n.º 4672/2026, publicado na 2.ª série do Diário da República n.º 69/2026, de 9 de abril de 2026, o Conselho Diretivo, pela Deliberação n.º 163/2026, de 10 de setembro de 2026, divulgada na Intranet do ISS, I. P., deliberou proceder à alteração da Deliberação n.º 008/2026, de 29 de janeiro de 2026, e redistribuir pelos respetivos membros a gestão das áreas de intervenção deste Instituto, tornando-se necessário, em consonância com essas alterações, proceder a novas delegações de competências.
 
-Assim, ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em reunião de 2 de novembro de 2026, delegar no respetivo Presidente, Doutor Pedro Alexandre da Rosa Corte Real, com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
+Assim, ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em reunião de 2 de novembro de 2026, delegar no respetivo Presidente, Doutor [nome], com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
 
 1 - No que respeita ao Centro Nacional de Pensões (CNP):
 

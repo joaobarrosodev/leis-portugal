@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1021/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 19 de Fevereiro de 2001:
 
-Licenciado Hermínio da Piedade Antunes, juiz de direito, a exercer funções, em comissão permanente de serviço, no Tribunal Tributário de 1.ª Instância de Santarém - transferido, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Leiria. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], juiz de direito, a exercer funções, em comissão permanente de serviço, no Tribunal Tributário de 1.ª Instância de Santarém - transferido, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Leiria. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 18 de Junho de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 4588/2025](htt
 
 Onde se lê:
 
-«Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 18 de março de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, é nomeada Maria da Conceição Alves Pereira, para o cargo de assessora, com efeitos a partir de 1 de março de 2025.»
+«Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 18 de março de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], é nomeada [nome], para o cargo de assessora, com efeitos a partir de 1 de março de 2025.»
 
 deve ler-se:
 
-«Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 18 de março de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, é nomeada Marisa da Conceição Alves Pereira, para o cargo de assessora, com efeitos a partir de 1 de março de 2025.»
+«Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 18 de março de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], é nomeada [nome], para o cargo de assessora, com efeitos a partir de 1 de março de 2025.»
 
 15 de abril de 2025. - A Secretária-Geral, Anabela Leitão Cabral Ferreira.
 

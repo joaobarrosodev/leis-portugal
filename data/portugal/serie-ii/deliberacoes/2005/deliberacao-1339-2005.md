@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 1339/2005. - A firma Mundipharma Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-MST Continus, granulado para suspensão oral a 20 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486389;
+[nome], granulado para suspensão oral a 20 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º [número];
 
-MST Continus, granulado para suspensão oral a 30 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486488;
+[nome], granulado para suspensão oral a 30 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º [número];
 
-MST Continus, granulado para suspensão oral a 60 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486587;
+[nome], granulado para suspensão oral a 60 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º [número];
 
-MST Continus, granulado para suspensão oral a 100 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486686;
+[nome], granulado para suspensão oral a 100 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º [número];
 
-MST Continus, granulado para suspensão oral a 200 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486785;
+[nome], granulado para suspensão oral a 200 mg, concedida em 10 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 2486785;
 
 requereu ao INFARMED a revogação das mesmas, conforme ofício de 5 de Julho de 2005.
 

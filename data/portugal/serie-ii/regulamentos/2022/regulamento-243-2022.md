@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,7 +286,7 @@ Artigo 15.º
 
 1 - A autoliquidação de taxas relativas a operações urbanísticas sujeitas a comunicação prévia deverá ocorrer no prazo máximo de 6 meses após a sua apresentação.
 
-2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN PT50 0010 0000 2046218010210 do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
+2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN [número] do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
 
 3 - O comprovativo do pagamento das taxas deverá ser anexado ao processo pelo titular juntamente com a comunicação de início dos trabalhos.
 
@@ -704,7 +706,7 @@ c) Planta de sobreposição dos arruamentos com a iluminação pública.
 
 1 - A autoliquidação de taxas relativas a operações urbanísticas sujeitas a comunicação prévia deverá ocorrer no prazo máximo de 6 meses após a sua apresentação;
 
-2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN PT50 0010 00002046218010210 do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
+2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN [número] do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
 
 3 - O comprovativo do pagamento das taxas deverá ser anexado ao processo pelo titular juntamente com a comunicação de início dos trabalhos;
 

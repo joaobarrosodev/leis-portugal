@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Nestes termos, entende-se submeter à aprovação o presente Regulamento, elabor
 
 ###### Artigo 2.º — Localização
 
-A Divisão de Intervenção Social da JFA funciona nas instalações da Sede da JFA, sitas no Largo do Intendente Pina Manique, n.º 27, 1100-285 Lisboa.
+A Divisão de Intervenção Social da JFA funciona nas instalações da Sede da JFA, sitas no Largo [morada], [morada] Lisboa.
 
 ###### Artigo 3.º — Âmbito de Aplicação
 
@@ -156,9 +158,9 @@ g) Em caso de impossibilidade de resposta seja ela de ordem técnica e/ou logís
 
 a) Polo dos Anjos: segunda-feira das 14h00 às 16h30 e quarta-feira das 9h30 às 12h30 na Rua Maria da Fonte - Mercado Forno do Tijolo, 1170-221 Lisboa;
 
-b) Polo da Pena: terça-feira das 14h00 às 16h30 e quinta-feira das 11h00 às 13h30 na Rua do Saco, n.º 1, 1150-283 Lisboa;
+b) Polo da Pena: terça-feira das 14h00 às 16h30 e quinta-feira das 11h00 às 13h30 na Rua [morada], [morada] Lisboa;
 
-c) Polo São Jorge de Arroios: terça-feira das 10h00 às 12h30 e quinta-feira das 14h00 às 16h30 na Rua Passos Manuel, n.º 3A,1150-260 Lisboa.
+c) Polo São Jorge de Arroios: terça-feira das 10h00 às 12h30 e quinta-feira das 14h00 às 16h30 na Rua [morada],[morada] Lisboa.
 
 ###### Artigo 6.º — Serviços
 
@@ -518,7 +520,7 @@ i) Combater a solidão e o isolamento.
 
 ###### Artigo 33.º — Instalações
 
-1 - As aulas teóricas da Academia Sénior da JFA funcionam, na Sala de Leitura Clodomiro Alvarenga - Mercado do Forno Tijolo, 1170-221 Lisboa, podendo ainda desenvolver as suas atividades noutros espaços disponibilizados pela JFA.
+1 - As aulas teóricas da Academia Sénior da JFA funcionam, na Sala de Leitura [nome] - Mercado do Forno Tijolo, 1170-221 Lisboa, podendo ainda desenvolver as suas atividades noutros espaços disponibilizados pela JFA.
 
 2 - As aulas práticas da Academia Sénior funcionam nas instalações da JFA, sito em Rua Damasceno Monteiro, n.º 128-A, 1170-108 Lisboa, podendo ainda desenvolver as suas atividades noutros espaços disponibilizados pela JFA.
 
@@ -588,7 +590,7 @@ Os utentes do Programa Envelhecimento Ativo e Saudável podem ainda usufruir de 
 
 ###### Artigo 41.º — Requisitos e funcionamento
 
-Os ateliers de ocupação regem-se pelo disposto nas normas aplicáveis à ASA e previstas no presente capítulo, funcionando na sala de artes José Morais e Castro existente do Pólo da Anjos e no Ginásio da Pena, podendo funcionar noutras instalações disponibilizadas pela JFA.
+Os ateliers de ocupação regem-se pelo disposto nas normas aplicáveis à ASA e previstas no presente capítulo, funcionando na sala de artes [nome] existente do Pólo da Anjos e no Ginásio da Pena, podendo funcionar noutras instalações disponibilizadas pela JFA.
 
 ###### Artigo 42.º — Passeios e outras atividades lúdicas
 

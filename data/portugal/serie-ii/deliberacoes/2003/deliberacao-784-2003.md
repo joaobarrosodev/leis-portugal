@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 784/2003
 
-Deliberação n.º 784/2003. - Delegação de competências. - Nos termos do disposto nos artigos 35.º e seguintes do Código do Procedimento Administrativo e do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, o conselho de administração da Administração Regional de Saúde do Centro deliberou delegar a competência constante da deliberação n.º 1589/2002, publicada no Diário da República, 2.ª série, n.º 263, de 14 de Novembro de 2002, na Dr.ª Maria Emília Coelho de Pina, coordenadora da Sub-Região de Saúde da Guarda, com efeitos reportados a 20 de Fevereiro de 2003, ratificando-se todos os actos praticados desde essa data pela entidade delegada.
+Deliberação n.º 784/2003. - Delegação de competências. - Nos termos do disposto nos artigos 35.º e seguintes do Código do Procedimento Administrativo e do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, o conselho de administração da Administração Regional de Saúde do Centro deliberou delegar a competência constante da deliberação n.º 1589/2002, publicada no Diário da República, 2.ª série, n.º 263, de 14 de Novembro de 2002, na Dr.ª [nome], coordenadora da Sub-Região de Saúde da Guarda, com efeitos reportados a 20 de Fevereiro de 2003, ratificando-se todos os actos praticados desde essa data pela entidade delegada.
 
 19 de Maio de 2003. - O Presidente do Conselho de Administração, Fernando Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART Q 045107-L, João Manuel Marreiros Sintra, BA 6.
+CAP TOCART Q [número], [nome], BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCART 029636-J, António Manuel da Conceição da Ponte, verificada em 19 de Agosto de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCART [número], [nome], verificada em 19 de Agosto de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Agosto de 2002.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,9 +165,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1) Ficam os Agrupamentos autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades especiais, durante o ano letivo 2017/2018, com a seguinte distribuição anual:
 
-a) Ano de 2017: Agrupamento de Escolas D. Maria II, Braga - (euro) 61 178,04; Agrupamento de Escolas Eugénio de Andrade, Porto - (euro) 120 889,62; Agrupamento de Escolas de Maximinos, Braga - (euro) 67 321,60; Agrupamento de Escolas Coimbra Centro, Coimbra - (euro) 72 968,83; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 73 767,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 76 495,23; Agrupamento de Escolas Manuela Ferreira Patrício, Évora - (euro) 63 529,62;
+a) Ano de 2017: Agrupamento de Escolas D. Maria II, Braga - (euro) 61 178,04; Agrupamento de Escolas [nome], Porto - (euro) 120 889,62; Agrupamento de Escolas de Maximinos, Braga - (euro) 67 321,60; Agrupamento de Escolas Coimbra Centro, Coimbra - (euro) 72 968,83; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 73 767,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 76 495,23; Agrupamento de Escolas [nome], Évora - (euro) 63 529,62;
 
-b) Ano de 2018: Agrupamento de Escolas D. Maria II, Braga - (euro) 103 817,28; Agrupamento de Escolas Eugénio de Andrade, Porto - (euro) 196 444,30; Agrupamento de Escolas de Maximinos, Braga - (euro) 115 552,00; Agrupamento de Escolas Coimbra Centro, Coimbra - (euro) 117.643,77; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 116 706,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 128 706,26; Agrupamento de Escolas Manuela Ferreira Patrício, Évora - (euro) 100 889,09.
+b) Ano de 2018: Agrupamento de Escolas D. Maria II, Braga - (euro) 103 817,28; Agrupamento de Escolas [nome], Porto - (euro) 196 444,30; Agrupamento de Escolas de Maximinos, Braga - (euro) 115 552,00; Agrupamento de Escolas Coimbra Centro, Coimbra - (euro) 117.643,77; Agrupamento de Escolas Terras de Larus, Seixal - (euro) 116 706,00; Agrupamento de Escolas Quinta de Marrocos - (euro) 128 706,26; Agrupamento de Escolas [nome], Évora - (euro) 100 889,09.
 
 2) As importâncias fixadas na alínea b) do n.º 1) da presente portaria serão acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

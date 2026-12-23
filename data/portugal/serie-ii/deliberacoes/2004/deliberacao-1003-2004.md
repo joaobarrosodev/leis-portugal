@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1003/2004. - Por deliberações do conselho de administração do Hospital Distrital de Bragança de 22 de Junho de 2004 e do conselho directivo do Instituto Nacional de Medicina Legal de 12 de Julho de 2004:
 
-Ernesto Eugénio Corredeira, assistente administrativo especialista do quadro de pessoal do Hospital Distrital de Bragança - autorizada a transferência na mesma categoria e carreira, para o quadro de pessoal do Instituto Nacional de Medicina Legal (Gabinete Médico Legal de Bragança), com efeitos a partir de 1 de Agosto de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo especialista do quadro de pessoal do Hospital Distrital de Bragança - autorizada a transferência na mesma categoria e carreira, para o quadro de pessoal do Instituto Nacional de Medicina Legal (Gabinete Médico [nome]), com efeitos a partir de 1 de Agosto de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Julho de 2004. - O Vice-Presidente, Bernardes Tralhão.

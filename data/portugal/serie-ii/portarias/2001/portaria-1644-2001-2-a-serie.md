@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Portaria n.º 1644/2001 (2.ª série)
 
-Portaria n.º 1644/2001 (2.ª série). - Por portaria de 24 de Setembro de 2001 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto, o capitão de infantaria (850007) José Manuel Leite Machado (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, a contar de 7 de Junho de 1999, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura criada em 7 de Junho de 1999 pelo [Decreto-Lei n.º 188/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1999-316373), de 2 de Junho, em conjugação com o n.º 2 do artigo 91.º do referido Estatuto.
+Portaria n.º 1644/2001 (2.ª série). - Por portaria de 24 de Setembro de 2001 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto, o capitão de infantaria ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, a contar de 7 de Junho de 1999, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura criada em 7 de Junho de 1999 pelo [Decreto-Lei n.º 188/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1999-316373), de 2 de Junho, em conjugação com o n.º 2 do artigo 91.º do referido Estatuto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major de infantaria (850027) João Manuel da Mota Pedrosa.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major de infantaria ([número]) [nome].
 
 27 de Setembro de 2001. - O Chefe do Estado-Maior, Abílio José Barbosa Monteiro de Macedo, major-general.

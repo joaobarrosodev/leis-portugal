@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Transcrição de deliberação referente à reunião Ordinária de Câmara de 22
 
 DL 255/2026 - Pelo Senhor Presidente foi apresentada, para apreciação e votação, a Informação Interna n.º 111/DAFT, de 14 de outubro, sobre “Proposta de Regulamento de Criação e Aplicação da Taxa Turística no Município da Calheta/Consulta Pública”, acompanhada pelos respetivos anexos.
 
-A Câmara Municipal aprovou por maioria e em minuta, com os votos a favor do Senhor Presidente António Viegas Sousa, e dos Vereadores e Armando Azevedo e Hélio Cunha, a abstenção, dos Vereadores Dário Ambrósio e Carlos Brasil, conforme a Informação Interna n.º 111/DAFT, de 14 de outubro, sobre “Proposta de Regulamento de Criação e Aplicação da Taxa Turística no Município da Calheta/Consulta Pública”, remeter o Regulamento de Criação e Aplicação da Taxa Turística para o Município da Calheta para discussão pública, pelo prazo de 30 dias.
+A Câmara Municipal aprovou por maioria e em minuta, com os votos a favor do Senhor Presidente [nome], e dos Vereadores e [nome], a abstenção, dos Vereadores [nome], conforme a Informação Interna n.º 111/DAFT, de 14 de outubro, sobre “Proposta de Regulamento de Criação e Aplicação da Taxa Turística no Município da Calheta/Consulta Pública”, remeter o Regulamento de Criação e Aplicação da Taxa Turística para o Município da Calheta para discussão pública, pelo prazo de 30 dias.
 
 23 de outubro de 2026. - O Presidente, António João Viegas Sousa.
 

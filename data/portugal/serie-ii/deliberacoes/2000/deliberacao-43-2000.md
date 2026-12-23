@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,4 +100,4 @@ A titular das AIM vem solicitar o seu cancelamento, uma vez que deixou de comerc
 
 Assim, a pedido da sociedade Pharmacia & Upjohn, Laboratórios, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Motrin, comprimidos, nas apresentações em embalagens de 20, 60, 20, 60 e 60 unidades respectivamente, doseados a 400, 600 e 800 mg respectivamente, consubstanciadas nos registos n.os 8690503, 8690511, 8690560, 8690529 e 8690537, e anular os respectivos registos no INFARMED.
 
-20 de Dezembro de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - Rui Santos Ivo - Maria Armanda Miranda, vogais.
+20 de Dezembro de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - [nome] - Maria Armanda Miranda, vogais.

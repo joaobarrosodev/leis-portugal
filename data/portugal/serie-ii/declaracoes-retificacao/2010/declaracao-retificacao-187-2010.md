@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1124731:por
 title: Declaração de Rectificação n.º 187/2010
 short_title: null
-summary: Mobilidade interna - Maria Manuel Cabeça Carapuça - declaração de rectificação
+summary: Mobilidade interna - [nome] - declaração de rectificação
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 187/2010
 
 Por ter sido publicado com inexactidão no despacho n.º 1702/2010, publicado no Diário da República, 2.ª série, n.º 16, de 25 de Janeiro de 2010, rectifica-se onde se lê:
 
-«Maria Manuel Cabeça Carapuça, do mapa de afectação da Unidade Local de Saúde do Baixo Alentejo, E. P. E., para o mapa de afectação do Centro de Saúde de Cuba.»
+«[nome], do mapa de afectação da Unidade Local de Saúde do Baixo Alentejo, E. P. E., para o mapa de afectação do Centro de Saúde de Cuba.»
 
 deve ler-se:
 
-«Maria Manuel Cabeça Carapuça, do mapa de afectação do Hospital José Joaquim Fernandes, Beja, para o mapa de afectação do Centro de Saúde de Cuba.»
+«[nome], do mapa de afectação do Hospital José [nome], Beja, para o mapa de afectação do Centro de Saúde de Cuba.»
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

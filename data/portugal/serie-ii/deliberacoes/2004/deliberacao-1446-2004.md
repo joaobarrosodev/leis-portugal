@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Deliberação n.º 1446/2004. - Considerando que, de acordo com o n.º 1 do arti
 
 Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei:
 
-Nomeio chefe de divisão do Serviço Social, em comissão de serviço, pelo período de três anos, a licenciada Maria da Conceição Valente Patrício, com efeitos a partir de 18 de Novembro de 2004.
+Nomeio chefe de divisão do Serviço Social, em comissão de serviço, pelo período de três anos, a licenciada [nome], com efeitos a partir de 18 de Novembro de 2004.
 
 A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectivos do Serviço e é dotada da necessária competência para o exercício do cargo, conforme é amplamente confirmado pelo curriculum vitae anexo.
 
@@ -98,62 +100,4 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 ## ANEXO — Curriculum vitae
 
-I - Dados pessoais - Maria da Conceição Valente Patrício, nascida em [data], casada.
-
-II - Habilitações literárias - licenciatura em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa.
-
-III - Formação profissional - participação em diversos cursos, seminários e congressos e acções de formação nacionais e internacionais sobre os seguintes temas:
-
-Serviço social;
-
-Família;
-
-Adolescência;
-
-Geriatria;
-
-Organização social;
-
-Ética;
-
-Humanização;
-
-Informática.
-
-IV - Experiência profissional:
-
-1) Antiguidade na função pública - ingressou na função pública em 1970, como assistente social;
-
-2) Categoria actual - assessora principal do Hospital de Santa Maria, nomeada por deliberação do conselho de administração em 17 de Outubro de 2003;
-
-3) Cargo actual - coordenadora do Serviço Social do Hospital de Santa Maria desde 1998;
-
-4) No exercício das funções destacam-se as seguintes actividades relevantes:
-
-Reestruturação do Serviço Social nos planos do reordenamento físico;
-
-Reformulação orgânico-funcional e de avaliação dos recursos humanos e materiais;
-
-Elaboração de planos e relatórios de actividades anuais;
-
-Avaliação e classificação dos profissionais sob sua direcção;
-
-Selecção dos técnicos para a sua área funcional;
-
-Elaboração do Regulamento do Serviço Social;
-
-Reestruturação do Gabinete do Utente, tendo elaborado o respectivo Regulamento;
-
-Autenticação do livro de reclamações;
-
-Delegação de competências em várias áreas funcionais;
-
-Participação em vários júris de concursos, quer como presidente quer como vogal;
-
-Participação, como oradora e moderadora, em vários seminários e congressos sobre temas sociais.
-
-Tem participado em diversos grupos de trabalho, salientando-se os seguintes:
-
-Serviço social da saúde de divisão de Estudos e Planeamento do Departamento de Recursos Humanos da Saúde do Ministério da Saúde em 1998;
-
-Elaboração de orientações sobre o planeamento de altas e inserção sócio-familiar e comunitária dos doentes com AVC, tuberculose e tumores do Plano Oncológico Nacional em 2002.
+[…]

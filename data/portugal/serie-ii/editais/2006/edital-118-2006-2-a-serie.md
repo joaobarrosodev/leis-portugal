@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 118/2006 (2.ª série)
 
-Edital n.º 118/2006 (2.ª série). - 1 - Nos termos do disposto nos artigos 17.º, 18.º e seguintes da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, conjugados com a [Portaria n.º 157/2006](https://diariodarepublica.pt/dr/detalhe/portaria/157-2006-676827), de 20 de Fevereiro, faz-se público que se encontra aberto concurso, para o preenchimento de 30 vagas, a decorrer de 20 a 31 de Março de 2006, para admissão à candidatura ao curso de pós-licenciatura de especialização em Enfermagem Médico-Cirúrgica, criado pela [Portaria n.º 157/2006](https://diariodarepublica.pt/dr/detalhe/portaria/157-2006-676827), de 20 de Fevereiro, na Escola Superior de Enfermagem Dr. Ângelo da Fonseca, em Coimbra, a ter início no ano lectivo de 2005-2006.
+Edital n.º 118/2006 (2.ª série). - 1 - Nos termos do disposto nos artigos 17.º, 18.º e seguintes da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, conjugados com a [Portaria n.º 157/2006](https://diariodarepublica.pt/dr/detalhe/portaria/157-2006-676827), de 20 de Fevereiro, faz-se público que se encontra aberto concurso, para o preenchimento de 30 vagas, a decorrer de 20 a 31 de Março de 2006, para admissão à candidatura ao curso de pós-licenciatura de especialização em Enfermagem Médico-Cirúrgica, criado pela [Portaria n.º 157/2006](https://diariodarepublica.pt/dr/detalhe/portaria/157-2006-676827), de 20 de Fevereiro, na Escola Superior de Enfermagem Dr. [nome], em Coimbra, a ter início no ano lectivo de 2005-2006.
 
 2 - O presente concurso é válido apenas para o ano lectivo a que respeita.
 
@@ -110,7 +112,7 @@ b) Ser detentor do título profissional de enfermeiro;
 
 c) Ter pelo menos dois anos de experiência profissional como enfermeiro.
 
-3 - A candidatura é formalizada através de requerimento dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem Dr. Ângelo da Fonseca, segundo impresso modelo a fornecer no Sector de Alunos dos Serviços Académicos da Escola.
+3 - A candidatura é formalizada através de requerimento dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem Dr. [nome], segundo impresso modelo a fornecer no Sector de Alunos dos Serviços Académicos da Escola.
 
 4 - O requerimento de candidatura terá de ser, obrigatoriamente, acompanhado dos seguintes documentos:
 
@@ -126,51 +128,51 @@ e) Currículo profissional e académico do requerente (impresso modelo a fornece
 
 f) Comprovativos dos dados constantes do currículo.
 
-Os requerentes que tenham obtido o grau de licenciado a que se refere a alínea b) na Escola Superior de Enfermagem Dr. Ângelo da Fonseca estão dispensados da entrega do documento aí referido.
+Os requerentes que tenham obtido o grau de licenciado a que se refere a alínea b) na Escola Superior de Enfermagem Dr. [nome] estão dispensados da entrega do documento aí referido.
 
 Os requerentes que tenham obtido o grau de licenciado por equivalência concedida ao abrigo do n.º 1 ou do n.º 2 do artigo 10.º do [Decreto-Lei n.º 480/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/480-1988-361157), de 23 de Dezembro, alterado pelo [Decreto-Lei n.º 100/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1990-333290), de 20 de Março, instruem o requerimento da candidatura igualmente com documentos comprovativos da classificação do curso de Enfermagem Geral ou equivalente legal e ou da classificação dos cursos de que sejam titulares, de entre aqueles a que se refere o n.º 1 do artigo 10.º do [Decreto-Lei n.º 480/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/480-1988-361157), de 23 de Dezembro.
 
 5 - Serão liminarmente rejeitadas as candidaturas que não satisfaçam os requisitos exigidos no presente edital.
 
-6 - O requerimento de candidatura e os documentos referidos no n.º 4 devem ser entregues contra recibo ou enviados por correio, com aviso de recepção, dentro dos prazos fixados no anexo I deste edital e que dele faz parte integrante, para o presidente do conselho directivo da Escola Superior de Enfermagem Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075 Coimbra.
+6 - O requerimento de candidatura e os documentos referidos no n.º 4 devem ser entregues contra recibo ou enviados por correio, com aviso de recepção, dentro dos prazos fixados no anexo I deste edital e que dele faz parte integrante, para o presidente do conselho directivo da Escola Superior de Enfermagem Dr. [nome], Avenida de Bissaya Barreto, 3000-075 Coimbra.
 
 7 - A análise das candidaturas e a seriação daí resultantes terão por base as regras e os critérios de selecção definidos pelo júri nomeado para o efeito e serão homologados pelo presidente do conselho directivo, em conformidade com o disposto no n.º 3 do artigo 22.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, que constam do anexo II deste edital e que dele faz parte integrante.
 
 8 - Caberá ao júri a análise curricular, que se traduz na apreciação e valoração da formação e experiência dos candidatos conforme os artigos 21.º e 22.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, bem como a deliberação sobre todas as situações que necessitem de clarificação ou sejam omissas.
 
-9 - De acordo com o artigo 14.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e por decisão do conselho directivo da Escola Superior de Enfermagem Dr. Ângelo da Fonseca, a afectação de vagas obedecerá à seguinte ordem:
+9 - De acordo com o artigo 14.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e por decisão do conselho directivo da Escola Superior de Enfermagem Dr. [nome], a afectação de vagas obedecerá à seguinte ordem:
 
-1) Conforme a alínea a) do n.º 1 do artigo 14.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, 25% de vagas serão afectas a candidatos oriundos das instituições com as quais a Escola Superior de Enfermagem Dr. Ângelo da Fonseca estabeleceu protocolos de formação;
+1) Conforme a alínea a) do n.º 1 do artigo 14.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, 25% de vagas serão afectas a candidatos oriundos das instituições com as quais a Escola Superior de Enfermagem Dr. [nome] estabeleceu protocolos de formação;
 
 2) Conforme a alínea b) do n.º 1 do artigo 14.º da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, 25% das vagas serão ainda afectas a candidatos que desenvolvam a sua actividade profissional com carácter de permanência em instituições sediadas na área de influência do estabelecimento de ensino;
 
 3) As restantes vagas serão preenchidas por ordem de classificação dos candidatos não seriados pelos pontos anteriores.
 
-10 - O curso terá início em Maio de 2006 e terminará em Novembro de 2007. A componente teórica funcionará nas instalações da Escola Superior de Enfermagem Dr. Ângelo da Fonseca, às quartas-feiras e quintas-feiras, das 9 às 18 horas, podendo funcionar em dias e horários diferentes, de acordo com os interesses e as necessidades da Escola e dos estudantes e quando assim for decidido pelo coordenador do curso. Algumas actividades pedagógicas poderão ainda funcionar em unidades de saúde ou noutros locais de interesse pedagógico. Esta componente teórica decorrerá entre Maio e Dezembro de 2006, com interrupção nos períodos de férias lectivas. A componente de ensino clínico decorrerá em serviços de saúde a definir pela respectiva área científica. Terá lugar durante os dois últimos semestres do curso, interrompida para férias lectivas e para a elaboração e apresentação dos seminários de opção.
+10 - O curso terá início em Maio de 2006 e terminará em Novembro de 2007. A componente teórica funcionará nas instalações da Escola Superior de Enfermagem Dr. [nome], às quartas-feiras e quintas-feiras, das 9 às 18 horas, podendo funcionar em dias e horários diferentes, de acordo com os interesses e as necessidades da Escola e dos estudantes e quando assim for decidido pelo coordenador do curso. Algumas actividades pedagógicas poderão ainda funcionar em unidades de saúde ou noutros locais de interesse pedagógico. Esta componente teórica decorrerá entre Maio e Dezembro de 2006, com interrupção nos períodos de férias lectivas. A componente de ensino clínico decorrerá em serviços de saúde a definir pela respectiva área científica. Terá lugar durante os dois últimos semestres do curso, interrompida para férias lectivas e para a elaboração e apresentação dos seminários de opção.
 
 11 - Pela candidatura ao curso são devidos emolumentos no valor de Euro 100.
 
 12 - A propina de frequência é de Euro 250 mensais durante 15 meses.
 
-13 - O júri para seriação dos candidatos é constituído pelos seguintes professores da Escola Superior de Enfermagem Dr. Ângelo da Fonseca:
+13 - O júri para seriação dos candidatos é constituído pelos seguintes professores da Escola Superior de Enfermagem Dr. [nome]:
 
-Presidente - José Reis dos Santos Rôxo, professor-coordenador.
+Presidente - [nome], professor-coordenador.
 
 Vogais efectivos:
 
-Maria Helena Brísio Martins, professora-coordenadora.
+[nome], professora-coordenadora.
 
-José Carlos Amado Martins, professor-adjunto.
+[nome], professor-adjunto.
 
-Maria da Alegria Simões, assistente do 2.º triénio e membro do conselho pedagógico.
+[nome], assistente do 2.º triénio e membro do conselho pedagógico.
 
 Vogais suplentes:
 
-Fátima da Conceição Martins Luzio Ferreira, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Susana Filomena Cardoso Duarte, professora-adjunta.
+[nome], professora-adjunta.
 
-14 - As reclamações a apresentar devem ser dirigidas ao presidente do conselho directivo da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+14 - As reclamações a apresentar devem ser dirigidas ao presidente do conselho directivo da Escola Superior de Enfermagem Dr. [nome].
 
 15 - Os documentos apresentados pelos candidatos não admitidos serão eliminados, caso não sejam solicitados até 90 dias após o início do curso.
 
@@ -252,8 +254,8 @@ Os candidatos serão seriados considerando o somatório dos pontos relativos aos
 
 II - Critérios de desempate:
 
-1.º Pertencer a instituições com as quais a Escola Superior de Enfermagem Dr. Ângelo da Fonseca tenha protocolos no âmbito deste curso;
+1.º Pertencer a instituições com as quais a Escola Superior de Enfermagem Dr. [nome] tenha protocolos no âmbito deste curso;
 
-2.º Pertencer a instituições com as quais a Escola Superior de Enfermagem Dr. Ângelo da Fonseca tenha protocolos no âmbito da formação inicial;
+2.º Pertencer a instituições com as quais a Escola Superior de Enfermagem Dr. [nome] tenha protocolos no âmbito da formação inicial;
 
 3.º Ter maior pontuação nos elementos do n.º I, item 1), dos critérios anteriores.

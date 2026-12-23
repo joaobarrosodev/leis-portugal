@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1110/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 29 de Julho de 2004:
 
-Sandra Isaura Pinto Santos Tiago, técnica profissional de 1.ª classe, remunerada pelo escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada na sequência de concurso na categoria de técnico profissional principal, escalão 1, índice 238, do mesmo quadro de pessoal, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 1.ª classe, remunerada pelo escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada na sequência de concurso na categoria de técnico profissional principal, escalão 1, índice 238, do mesmo quadro de pessoal, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Agosto de 2004. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

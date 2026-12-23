@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3153959:por
 title: Aviso (extracto) n.º 7251/2011
 short_title: null
-summary: Prorroga a mobilidade interna do técnico de informática Rui Manuel Silva Peixoto
+summary: Prorroga a mobilidade interna do técnico de informática [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extracto) n.º 7251/2011
 
-Nos termos previstos no artigo 60.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, na redacção dada pelo artigo 41.º da [Lei n.º 55/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575) de 31 de Dezembro e após anuência da Administração Regional de Saúde do Norte, I. P., foi autorizada a prorrogação da situação de mobilidade interna na Direcção-Geral dos Impostos na categoria de Técnico de Informática de Rui Manuel Silva Peixoto, até 31 de Dezembro de 2011.
+Nos termos previstos no artigo 60.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, na redacção dada pelo artigo 41.º da [Lei n.º 55/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575) de 31 de Dezembro e após anuência da Administração Regional de Saúde do Norte, I. P., foi autorizada a prorrogação da situação de mobilidade interna na Direcção-Geral dos Impostos na categoria de Técnico de Informática de [nome], até 31 de Dezembro de 2011.
 
 16 de Março de 2011. - O Chefe de Divisão, Manuel Pinheiro.
 

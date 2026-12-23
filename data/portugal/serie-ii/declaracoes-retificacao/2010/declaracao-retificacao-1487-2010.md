@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,15 +223,15 @@ Onde se lê «Referência 40/2010 - Escolaridade obrigatória ou trabalhadores a
 
 Onde se lê:
 
-«Referência 23, 36/2010 - Membros efectivos: Vice-Presidente, Dr.ª Maria Joaquina Baptista Quintans de Matos, que presidirá, Chefe de Divisão de Gestão Urbana, Técnica Superior, Dr.ª Helena Maria Martins Gertrudes dos Santos, que substituirá o presidente nas suas faltas e impedimentos e Coordenador da Divisão de Recursos Humanos, Técnico Superior, Dr. José Joaquim Marreiros Bandarra.
+«Referência 23, 36/2010 - Membros efectivos: Vice-Presidente, Dr.ª [nome], que presidirá, Chefe de Divisão de Gestão Urbana, Técnica Superior, Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos e Coordenador da Divisão de Recursos Humanos, Técnico Superior, Dr. [nome].
 
-Membros suplentes: técnica superior em regime de contrato de trabalho em funções públicas por tempo determinado, Dr.ª Oliveira Leitão Marreiros e Técnica Superior, Dr.ª Nídia Cristina Tomé dos Santos.»
+Membros suplentes: técnica superior em regime de contrato de trabalho em funções públicas por tempo determinado, Dr.ª [nome] e Técnica Superior, Dr.ª [nome].»
 
 deve ler-se:
 
-«Referência n.º 23, 36/2010 - membros efectivos: vice-presidente, Dr.ª Maria Joaquina Baptista Quintans de Matos, que presidirá, chefe de divisão de Gestão Urbana, técnica superior Dr.ª Helena Maria Martins Gertrudes dos Santos, que substituirá o presidente nas suas faltas e impedimentos, e coordenador da Divisão de Recursos Humanos, técnico superior Dr. José Joaquim Marreiros Bandarra.
+«Referência n.º 23, 36/2010 - membros efectivos: vice-presidente, Dr.ª [nome], que presidirá, chefe de divisão de Gestão Urbana, técnica superior Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos, e coordenador da Divisão de Recursos Humanos, técnico superior Dr. [nome].
 
-Membros suplentes: técnica superior em regime de contrato de trabalho em funções públicas por tempo determinado Dr.ª Susana Oliveira Leitão Marreiros e técnica superior Dr.ª Nídia Cristina Tomé dos Santos.»;
+Membros suplentes: técnica superior em regime de contrato de trabalho em funções públicas por tempo determinado Dr.ª [nome] e técnica superior Dr.ª [nome].»;
 
 Onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Edital n.º 503-A/2002 (2.ª série) - AP. - António Paulino da Silva Paiva, pr
 
 E para constar se lavrou este edital e outros de igual teor, que vão ser afixados nos locais do costume e ainda publicado num jornal local.
 
-E eu, José Carlos Branco Rodrigues, chefe da Divisão de Gestão Urbanística, o subscrevi.
+E eu, [nome], chefe da Divisão de Gestão Urbanística, o subscrevi.
 
 30 de Outubro de 2002. - O Presidente, António Paulino da Silva Paiva.
 

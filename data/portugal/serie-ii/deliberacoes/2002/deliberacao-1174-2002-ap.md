@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1174/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 3 de Abril de 2002:
 
-António Manuel Malha Santos, Ana Paula Alves da Silva, Isabel Maria Carvalho Vieira e Maria Domingas Nobre Viegas Santos Robin, enfermeiros especialistas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio e 5 de Junho de 2002.
+[nome], [nome], [nome], enfermeiros especialistas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio e 5 de Junho de 2002.
 
 24 de Abril de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

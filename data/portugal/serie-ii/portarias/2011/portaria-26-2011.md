@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262960:por
 title: Portaria n.º 26/2011
 short_title: null
-summary: Promoção ao posto de TEN do ALF PIL-OFI 134002-G, Emanuel Oliveira Correia
+summary: Promoção ao posto de TEN do ALF PIL-OFI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Tenente:
 
 PIL-OFI
 
-ALF PIL-OFI 134002-G, Emanuel Oliveira Correia - BA6
+ALF PIL-OFI [número], [nome] - BA6
 
 Conta a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2009.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do TEN PIL 133995-J, Luís Filipe Martins Pereira Baião.
+Fica colocado na respectiva lista de antiguidade à esquerda do TEN PIL [número], [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
-Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204128687

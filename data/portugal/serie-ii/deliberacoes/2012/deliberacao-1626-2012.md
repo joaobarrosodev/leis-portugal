@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 FGA - Subdelegação de poderes para aprovação de processos de sinistros e de reembolsos judiciais e extrajudiciais e para validação de indemnizações e autorização de despesas
 
-1 - Nos termos da deliberação do Conselho Diretivo do Instituto de Seguros de Portugal (ISP), de 13 de setembro de 2012, sobre delegação de poderes para aprovação de processos de sinistros e de reembolsos, judiciais e extrajudiciais e para validação de indemnizações, autorização de despesas e pagamentos do Fundo de Garantia Automóvel (FGA), o diretor do FGA, José Carlos Simões Ferreira Marques, subdelega poderes para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, nos limites constantes do quadro apresentado em anexo.
+1 - Nos termos da deliberação do Conselho Diretivo do Instituto de Seguros de Portugal (ISP), de 13 de setembro de 2012, sobre delegação de poderes para aprovação de processos de sinistros e de reembolsos, judiciais e extrajudiciais e para validação de indemnizações, autorização de despesas e pagamentos do Fundo de Garantia Automóvel (FGA), o diretor do FGA, [nome], subdelega poderes para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, nos limites constantes do quadro apresentado em anexo.
 
 2 - Os limites estabelecidos devem ser entendidos:
 
@@ -99,7 +101,7 @@ c) Por documento, no que respeita às despesas gerais.
 
 4 - A presente deliberação entra imediatamente em vigor.
 
-13 de setembro de 2012. - O Subdelegante, Carlos Marques, diretor coordenador principal.
+13 de setembro de 2012. - O Subdelegante, [nome], diretor coordenador principal.
 
 ## ANEXO — Subdelegação de poderes pelo diretor do FGA
 

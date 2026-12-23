@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ O presente Regulamento foi elaborado ao abrigo do artigo 241.º da Constituiçã
 
 2 - O PO.RO.S encontra-se inserido na Unidade de Gestão de Equipamentos Museológicos (UGEM), a qual se encontra hierarquicamente dependente do Presidente da Câmara.
 
-3 - Também fazem parte da Unidade de Gestão de Equipamentos Museológicos a Casa Museu Fernando Namora, a Galeria Manuel Filipe e a Casa dos Arcos.
+3 - Também fazem parte da Unidade de Gestão de Equipamentos Museológicos a Casa Museu Fernando Namora, a Galeria [nome] e a Casa dos Arcos.
 
 4 - A UGEM tem como missão o estudo, valorização, preservação, divulgação, gestão dos espaços afetos, no sentido de salvaguardar e promover o património cultural que lhe é característico e diferenciador, conforme estabelece o Regulamento de Organização dos Serviços Municipais da Câmara Municipal de Condeixa-a-Nova.
 
@@ -148,7 +150,7 @@ O presente Regulamento foi elaborado ao abrigo do artigo 241.º da Constituiçã
 
 2 - Dispõe dos seguintes contactos:
 
-Telefone: 239 949 122
+Telefone: [número]
 
 E-mail: info@poros.pt
 
@@ -656,7 +658,7 @@ O Museu assegura a realização de visitas guiadas internas que visem especifica
 
 1 - As visitas guiadas são feitas no horário de funcionamento normal do Museu, desde que marcadas com a devida antecedência.
 
-2 - As marcações deverão ser efetuadas através do preenchimento da ficha de inscrição, que será cedida pelo Museu, e posteriormente enviada por e-mail para grupos@poros.pt.
+2 - As marcações deverão ser efetuadas através do preenchimento da ficha de inscrição, que será cedida pelo Museu, e posteriormente enviada por e-mail para [número].
 
 ###### Artigo 37.º — Condições das Visitas
 

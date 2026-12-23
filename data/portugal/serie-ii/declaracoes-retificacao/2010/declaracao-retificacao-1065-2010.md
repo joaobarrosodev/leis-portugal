@@ -4,7 +4,7 @@ id: pt:dre:2521352:por
 title: Declaração de Rectificação n.º 1065/2010
 short_title: null
 summary: Rectifica o despacho n.º 5604/2010, publicado no Diário da República, 2.ª série, n.º 61, de 29 de Março de 2010,
-  referente a Eugénia Maria Baptista Duarte Marques Valente
+  referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1065/2010
 
-Por ter saído com inexactidão o despacho n.º 5604/2010, publicado no Diário da República, 2.ª série, n.º 61, de 29 de Março de 2010, rectifica-se, a p.16 023, a publicação referente a Eugénia Maria Baptista Duarte Marques Valente, pelo que onde se lê «autorizada a passar à situação de licença extraordinária, pelo período de cinco anos, com efeitos a 30 de Dezembro de 2009» deve ler-se «autorizada a passar à situação de licença extraordinária, pelo período de cinco anos, com efeitos a 1 de Fevereiro de 2010».
+Por ter saído com inexactidão o despacho n.º 5604/2010, publicado no Diário da República, 2.ª série, n.º 61, de 29 de Março de 2010, rectifica-se, a p.[número], a publicação referente a [nome], pelo que onde se lê «autorizada a passar à situação de licença extraordinária, pelo período de cinco anos, com efeitos a 30 de Dezembro de 2009» deve ler-se «autorizada a passar à situação de licença extraordinária, pelo período de cinco anos, com efeitos a 1 de Fevereiro de 2010».
 
 20 de Maio de 2010. - O Secretário-Geral, José de Barros.
 

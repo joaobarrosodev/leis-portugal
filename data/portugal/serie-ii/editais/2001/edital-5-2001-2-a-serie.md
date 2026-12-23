@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,18 +198,18 @@ f) Nota biográfica.
 
 12 - Constituição do júri:
 
-Presidente - Maria de Fátima Duarte Silva Fernandes Tavares Duarte, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
 Vogais efectivos:
 
-Maria José Santos Loureiro Dias de Sousa, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
-Manuela Maria Conceição Ferreira, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 Vogais suplentes:
 
-Ernestina Maria Veríssimo Batoca Silva, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
-Maria Jacinta de Andrade Lopes Bordalo Junqueiro, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 13 de Dezembro de 2000. - O Presidente do Conselho Directivo, José Barroco Correia.

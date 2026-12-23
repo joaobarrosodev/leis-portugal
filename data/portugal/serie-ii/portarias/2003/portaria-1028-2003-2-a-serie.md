@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 1028/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3,6,7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578),de 22 de Junho;
 
-Considerando que o licenciado António Augusto Barbosa Pires, assistente graduado da carreira médica de clínica geral, a exercer, em comissão de serviço, o cargo de director de serviços de saúde da Sub-Região de Saúde da Guarda, reúne os requisitos necessários para o acesso à categoria de chefe de serviço da carreira médica de clínica geral, e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que o licenciado [nome], assistente graduado da carreira médica de clínica geral, a exercer, em comissão de serviço, o cargo de director de serviços de saúde da Sub-Região de Saúde da Guarda, reúne os requisitos necessários para o acesso à categoria de chefe de serviço da carreira médica de clínica geral, e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, que seja criado no quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde da Guarda, Centro de Saúde da Guarda, constante do anexo III à [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, um lugar de chefe de serviço da carreira médica de clínica geral, a extinguir quando vagar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1258/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi José Manuel Figueira de Carvalho, técnico de 2.ª classe de radiologia, nomeado, precedendo concurso, técnico de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de radiologia, escalão 2, índice 135, do Hospital de D. Estefânia.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi [nome], técnico de 2.ª classe de radiologia, nomeado, precedendo concurso, técnico de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de radiologia, escalão 2, índice 135, do Hospital de D. Estefânia.
 
 9 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

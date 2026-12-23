@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:938000194:por
 title: Declaração n.º 148/2025/2
 short_title: null
-summary: Eleição do juiz conselheiro João Carlos Simões Gonçalves Loureiro para o cargo de vice-presidente do Tribunal Constitucional.
+summary: Eleição do juiz conselheiro [nome] para o cargo de vice-presidente do Tribunal Constitucional.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 148/2025/2
 
-Em cumprimento das disposições dos artigos 37.º e 38.º da Lei n.º 28/82, de 15 de novembro, na redação da [Lei n.º 13-A/98](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), de 26 de fevereiro, declara-se que os Juízes do Tribunal Constitucional, na sua reunião plenária de 01 de outubro, elegeram para o cargo de Vice-Presidente do mesmo Tribunal o Juiz Conselheiro João Carlos Simões Gonçalves Loureiro.
+Em cumprimento das disposições dos artigos 37.º e 38.º da Lei n.º 28/82, de 15 de novembro, na redação da [Lei n.º 13-A/98](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), de 26 de fevereiro, declara-se que os Juízes do Tribunal Constitucional, na sua reunião plenária de 01 de outubro, elegeram para o cargo de Vice-Presidente do mesmo Tribunal o Juiz Conselheiro [nome].
 
 1 de outubro de 2025. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

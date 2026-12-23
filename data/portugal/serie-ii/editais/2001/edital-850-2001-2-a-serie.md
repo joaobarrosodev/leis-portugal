@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,14 +156,14 @@ j) Quatro exemplares dos diplomas dos cursos referidos.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciado Octávio Luís Carolo, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Presidente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Doutor João Manuel Ferreira Calado, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Licenciado Jorge Humberto Santos Rocha, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Licenciado José Maria Almeida Novais, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Vogal suplente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
 7 de Dezembro de 2001. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

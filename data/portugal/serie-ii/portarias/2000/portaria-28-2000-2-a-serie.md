@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ Portaria n.º 28/2000 (2.ª série). - Nos termos da alínea c) do artigo 1.º d
 
 Assim:
 
-Manda o Governo, pelo Ministro da Defesa Nacional, nos termos do artigo 3.º do [Decreto-Lei n.º 46/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1992-198095), de 4 de Abril, atribuir o estandarte nacional ao Agrupamento CHARLIE/KFOR, constituído como força nacional destacada no Kosovo.
+Manda o Governo, pelo Ministro da Defesa Nacional, nos termos do artigo 3.º do [Decreto-Lei n.º 46/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1992-198095), de 4 de Abril, atribuir o estandarte nacional ao [nome]/KFOR, constituído como força nacional destacada no Kosovo.
 
 21 de Dezembro de 1999. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

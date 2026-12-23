@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ e) Pessoas individuais que enquadrem grupos informais de praticantes;
 
 f) Pessoas individuais.
 
-2 - Podem ainda utilizar as instalações do PPM entidades/pessoas que, não estando sediadas ou não sejam residentes na UFMB, pretendam realizar competições de âmbito regional, nacional ou internacional, ou noutras situações a analisar individualmente pela UFMB.
+2 - Podem ainda utilizar as instalações do PPM entidades/pessoas que, não estando sediadas ou não sejam residentes na [morada], pretendam realizar competições de âmbito regional, nacional ou internacional, ou noutras situações a analisar individualmente pela UFMB.
 
 ###### Artigo 5.º — Ordem de Prioridades
 

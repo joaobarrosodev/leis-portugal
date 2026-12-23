@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 1587/2001 - AP
 
-Deliberação n.º 1587/2001 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2000, e por não ter sido oportunamente publicada a seguinte nomeação, refere-se que, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, Alexandra Fátima Gonçalves dos Reis, assistente eventual, foi nomeada definitivamente, precedendo concurso, na categoria de assistente hospitalar de anestesiologia da carreira médica hospitalar, em regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a partir de 1 de Agosto de 2000.
+Deliberação n.º 1587/2001 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2000, e por não ter sido oportunamente publicada a seguinte nomeação, refere-se que, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, [nome], assistente eventual, foi nomeada definitivamente, precedendo concurso, na categoria de assistente hospitalar de anestesiologia da carreira médica hospitalar, em regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, com efeitos a partir de 1 de Agosto de 2000.
 
 A nomeação efectuou-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, e do artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 

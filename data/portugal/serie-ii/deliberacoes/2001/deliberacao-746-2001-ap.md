@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,59 +94,59 @@ validation:
 
 Deliberação n.º 746/2001 - AP. - Por deliberação de 14 de Março de 2001 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, precedendo concurso interno de acesso limitado, as assistentes administrativas a seguir identificadas são nomeadas definitivamente assistentes administrativas principais, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001:
 
-Maria José Agostinho Fernandes.
+[nome].
 
-Iva Correia Silva Durão.
+[nome].
 
-Maria de Lurdes Rosa António.
+[nome].
 
-Carla Cristina Ferreira Andrade.
+[nome].
 
-Maria Manuela Moura Brás.
+[nome].
 
-Almerinda Rosa Barradas Almeida Rodrigues.
+[nome].
 
-Sónia Alexandra Machado Filipe.
+[nome].
 
-Helena de Jesus Ornelas Lychnos Suzano.
+[nome].
 
-Isabel Maria Nunes Almeida Mesquita.
+[nome].
 
-Isabel Maria Maia Pimentel Laranjeiro.
+[nome].
 
-Vanda Maria Borges Almeida.
+[nome].
 
-Maria Amélia Lopes Maurício Veiga.
+[nome].
 
-Madalena Augusta Machado Azevedo.
+[nome].
 
-Luís Timóteo Gonçalves Martins Carneiro.
+[nome].
 
-Maria Manuel Claro Fonseca Correia Azevedo Cunha.
+[nome].
 
-Helena Cristina Conceição Rita.
+[nome].
 
-Carla Cristina Barreto Serrasqueiro.
+[nome].
 
-Sílvia Maria Gonçalves Lopes.
+[nome].
 
-Lúcia Maria Delgado Goulart Oliveira.
+[nome].
 
-Paula Maria Silva Fernandes Vieira.
+[nome].
 
-Maria Manuela Costa Simões.
+[nome].
 
-Paula Alexandra Reis Miguel Casanova Carmo.
+[nome].
 
-Fernanda Dulce Santos Cardoso.
+[nome].
 
-Isabel Maria Raposo Boto Zacarias.
+[nome].
 
-Isabel Maria Silva Inácio.
+[nome].
 
-Ana Maria Dias Tavares Madeira.
+[nome].
 
-Patrícia Isabel Silvestre Ataíde.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

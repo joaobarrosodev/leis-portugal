@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -368,7 +370,7 @@ b) O uso de outros espaços: sala de reuniões; sala de formação e auditório 
 
 1 - A utilização dos espaços comuns na Incubadora em Edifício Municipal verifica-se, apenas, para os fins inerentes ao exercício das atividades das empresas e que façam parte do seu objeto social.
 
-2 - A utilização da sala de reuniões, sala de formação e auditório municipal, está sujeita a ­marcação prévia, com antecedência mínima de 24 horas, sempre dependente da disponibilidade dos espaços e rege-se pelo estabelecido no Regulamento e tabela de taxas do Município de Arruda dos Vinhos.
+2 - A utilização da sala de reuniões, sala de formação e auditório municipal, está sujeita a marcação prévia, com antecedência mínima de 24 horas, sempre dependente da disponibilidade dos espaços e rege-se pelo estabelecido no Regulamento e tabela de taxas do Município de Arruda dos Vinhos.
 
 3 - É proibido fumar em todas as instalações da incubadora, exceto nos espaços indicados para o efeito, caso existam.
 
@@ -404,7 +406,7 @@ l) Os serviços referidos nas alíneas de a) a d), são prestados no horário de
 
 ###### Artigo 13.º — Da utilização por entidades terceiras
 
-Entidades terceiras podem utilizar a sala de reuniões e formação, quando existam, mediante ­marcação e pagamento prévio cujo valor está estipulado na tabela de taxas municipais de Arruda dos Vinhos.
+Entidades terceiras podem utilizar a sala de reuniões e formação, quando existam, mediante marcação e pagamento prévio cujo valor está estipulado na tabela de taxas municipais de Arruda dos Vinhos.
 
 #### SECÇÃO III — REGIME CONTRATUAL
 
@@ -422,7 +424,7 @@ d) O prazo de vigência, com data de início e termo.
 
 2 - O contrato referido no n.º 1 produz efeitos pelo prazo de um ano, renovável por iguais e sucessivos períodos, até ao limite máximo de cinco anos para incubação em Edifício Municipal e sete anos renováveis por períodos anuais até ao máximo de dez anos para a incubação de Base Rural.
 
-3 - O contrato referido no n.º 1 pode produzir efeitos pelo prazo de dez anos renováveis por ­períodos anuais até ao máximo de vinte anos para incubação de base rural de culturas anuais, em projetos de plantação de espécies arbóreas ou outras consideradas perenes ou permanentes.
+3 - O contrato referido no n.º 1 pode produzir efeitos pelo prazo de dez anos renováveis por períodos anuais até ao máximo de vinte anos para incubação de base rural de culturas anuais, em projetos de plantação de espécies arbóreas ou outras consideradas perenes ou permanentes.
 
 4 - No ato da celebração do contrato, há lugar ao pagamento da mensalidade referente ao mês corrente e uma a título de caução.
 
@@ -585,7 +587,7 @@ Entre:
 
 Município de Arruda dos Vinhos, pessoa coletiva de direito público n.º 505307685, com sede no Largo Miguel Bombarda, 2630-112 Arruda dos Vinhos, devidamente representado pelo Presidente da Câmara Municipal, ___, adiante designado por Primeiro Contraente; e
 
-___ (nome da empresa /empreendedor), pessoa coletiva/contribuinte n.º 000000000, com sede/residência na ___representada/o por ___, na qualidade de sócio gerente/ administrador/empreendedor, adiante designado como Segundo Contraente.
+___ (nome da empresa /empreendedor), pessoa coletiva/contribuinte n.º [número], com sede/residência na ___representada/o por ___, na qualidade de sócio gerente/ administrador/empreendedor, adiante designado como Segundo Contraente.
 
 Considerando que:
 

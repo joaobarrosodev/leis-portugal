@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ f) Regime Público de Capitalização;
 
 g) Fundo de Compensação do Trabalho.
 
-3 - Delegar na Vice-Presidente, Ana Maria Oliveira de Abreu, as competências para gerir, decidir e garantir a execução dos assuntos relativos às seguintes temáticas:
+3 - Delegar na Vice-Presidente, [nome], as competências para gerir, decidir e garantir a execução dos assuntos relativos às seguintes temáticas:
 
 a) Back-Office (Gestão de Carteiras);
 
@@ -189,7 +191,7 @@ f) Cibersegurança;
 
 g) Auditorias do Auditor Externo.
 
-4 - Delegar no Vogal, Bruno Anselmo Lopes Cardoso, as competências para gerir, decidir e garantir a execução dos assuntos relativos às seguintes temáticas:
+4 - Delegar no Vogal, [nome], as competências para gerir, decidir e garantir a execução dos assuntos relativos às seguintes temáticas:
 
 a) Sistema de Gestão da Qualidade e Melhores Práticas;
 

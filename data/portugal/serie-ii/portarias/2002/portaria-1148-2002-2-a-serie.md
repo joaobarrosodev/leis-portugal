@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1148/2002 (2.ª série)
 
-Portaria n.º 1148/2002 (2.ª série). - Considerando que o capitão-de-fragata Peter James Latta, durante os três anos em que exerceu as funções de adido naval junto da Embaixada dos Estados Unidos da América, em Lisboa, demonstrou relevantes qualidades pessoais e um elevado empenho e competência profissional, contribuindo com a sua acção para fortalecer ainda mais o já excelente relacionamento existente entre as Marinhas de Portugal e dos Estados Unidos, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha da cruz naval de 2.ª classe ao capitão-de-fragata da Marinha dos Estados Unidos da América Peter James Latta.
+Portaria n.º 1148/2002 (2.ª série). - Considerando que o capitão-de-fragata [nome], durante os três anos em que exerceu as funções de adido naval junto da Embaixada dos Estados Unidos da América, em Lisboa, demonstrou relevantes qualidades pessoais e um elevado empenho e competência profissional, contribuindo com a sua acção para fortalecer ainda mais o já excelente relacionamento existente entre as Marinhas de Portugal e dos Estados Unidos, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha da cruz naval de 2.ª classe ao capitão-de-fragata da Marinha dos Estados Unidos da [nome].
 
 19 de Junho de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

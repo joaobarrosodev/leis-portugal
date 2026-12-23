@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter saído com inexatidão o [Aviso n.º 24207/2022](https://diariodarepubli
 
 «Onde se lê:
 
-Na sequência do procedimento concursal, foi celebrado contrato de trabalho em funções públicas a termo resolutivo incerto, com Carolina Fernandes, para o exercício de funções no Instituto Politécnico de Viseu, com a categoria de Técnica Superior, correspondente à 2.ª posição e nível 16 da tabela remuneratória única, com efeitos a 02-11-2022, com um período experimental de 30 dias.»
+Na sequência do procedimento concursal, foi celebrado contrato de trabalho em funções públicas a termo resolutivo incerto, com [nome], para o exercício de funções no Instituto Politécnico de Viseu, com a categoria de Técnica Superior, correspondente à 2.ª posição e nível 16 da tabela remuneratória única, com efeitos a 02-11-2022, com um período experimental de 30 dias.»
 
 deve ler-se:
 
-«Na sequência do procedimento concursal, foi celebrado contrato de trabalho em funções públicas a termo resolutivo incerto, com Carolina Fernandes, para o exercício de funções no Instituto Politécnico de Viseu, com a categoria de Técnica Superior, correspondente à 2.ª posição e nível 16 da tabela remuneratória única, com efeitos a 02-12-2022, com um período experimental de 30 dias.»
+«Na sequência do procedimento concursal, foi celebrado contrato de trabalho em funções públicas a termo resolutivo incerto, com [nome], para o exercício de funções no Instituto Politécnico de Viseu, com a categoria de Técnica Superior, correspondente à 2.ª posição e nível 16 da tabela remuneratória única, com efeitos a 02-12-2022, com um período experimental de 30 dias.»
 
 29 de dezembro de 2022. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

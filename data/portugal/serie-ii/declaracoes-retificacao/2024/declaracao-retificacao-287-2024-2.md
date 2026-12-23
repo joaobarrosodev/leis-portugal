@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 287/2024/2
 
-Retifica o [Aviso (extrato) n.º 6159/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6159-2024-856476063), publicado a 21/03/2024, da consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora Sofia Alexandra Figueiredo Moure Pinha
+Retifica o [Aviso (extrato) n.º 6159/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6159-2024-856476063), publicado a 21/03/2024, da consolidação definitiva da mobilidade na carreira e categoria de técnico superior da trabalhadora [nome]
 
 No ponto onde se lê:
 

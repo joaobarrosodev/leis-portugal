@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Resolução n.º 12/2011
 
-O Chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris, Dr. Eduardo Luís Barreto Ferro Rodrigues, apresentou o pedido de exoneração do cargo, uma vez ter decidido candidatar-se a deputado à Assembleia da República nas próximas eleições legislativas de 5 de Junho.
+O Chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico (OCDE), em Paris, Dr. [nome], apresentou o pedido de exoneração do cargo, uma vez ter decidido candidatar-se a deputado à Assembleia da República nas próximas eleições legislativas de 5 de Junho.
 
 Assim:
 

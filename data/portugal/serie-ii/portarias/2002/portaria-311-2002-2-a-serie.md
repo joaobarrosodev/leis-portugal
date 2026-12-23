@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 311/2002 (2.ª série)
 
-Portaria n.º 311/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de aspirante os cadetes da classe de fuzileiros em regime de voluntariado André Filipe de Castro Santos (9303200), Daniel José Silva Picado (9600101), Bruno Daniel Maio Guerrilhas (9600201), Duarte Fernando Martins Correia (9600301), Pedro Amaro Valadares (9600401), Manuel Augusto da Costa e Sousa (9600501), Sílvio António Piña Geraldes (9600901), Hugo Miguel dos Santos Faísca (9601101), João Henrique Cardoso da Silva (9601301), Nuno Manuel Alves Gomes (9601401) e Filipe Rodolfo Monteiro Rosa (9601501), que concluíram com aproveitamento a instrução militar básica, a contar de 6 de Abril de 2001, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 311/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de aspirante os cadetes da classe de fuzileiros em regime de voluntariado [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]) e [nome] ([número]), que concluíram com aproveitamento a instrução militar básica, a contar de 6 de Abril de 2001, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 4 de Fevereiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 574/2009
 
-Ao abrigo do despacho n.º 2797/2009 de 14 de Janeiro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 14, de 21 de Janeiro, conjugado com o disposto no artigo 36.º, número 2 do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior Agrária de Viseu deliberou, em reunião de 11 de Fevereiro de 2009, subdelegar no seu Presidente, Sr. Prof. Doutor Vítor João Pereira Domingues Martinho, a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 5.000,00(euro).
+Ao abrigo do despacho n.º 2797/2009 de 14 de Janeiro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 14, de 21 de Janeiro, conjugado com o disposto no artigo 36.º, número 2 do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior Agrária de Viseu deliberou, em reunião de 11 de Fevereiro de 2009, subdelegar no seu Presidente, Sr. Prof. Doutor [nome], a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 5.000,00(euro).
 
 Consideram-se ratificados todos os actos praticados pelo Presidente do Conselho Administrativo desde a presente data, no âmbito dos poderes ora subdelegados.
 

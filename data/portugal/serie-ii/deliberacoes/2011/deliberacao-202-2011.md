@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2448816:por
 title: Deliberação n.º 202/2011
 short_title: null
-summary: Autoriza à técnica principal de radiologia Maria Laura Martins Alves Sousa a passagem ao regime de horário de tempo
-  parcial, com a duração de vinte horas semanais
+summary: Autoriza à técnica principal de radiologia [nome] a passagem ao regime de horário de tempo parcial, com a duração
+  de vinte horas semanais
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 202/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 20 de Outubro de 2010, foi autorizada à Técnica Principal de Radiologia Maria Laura Martins Alves Sousa, a passagem ao regime de horário de tempo parcial, com a duração de 20 horas semanais, em conformidade com o n.º 3 do artigo 74.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21 de Dezembro, com inicio a 14 de Outubro de 2010.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 20 de Outubro de 2010, foi autorizada à Técnica Principal de Radiologia [nome], a passagem ao regime de horário de tempo parcial, com a duração de 20 horas semanais, em conformidade com o n.º 3 do artigo 74.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21 de Dezembro, com inicio a 14 de Outubro de 2010.
 
 20 de Dezembro de 2010. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

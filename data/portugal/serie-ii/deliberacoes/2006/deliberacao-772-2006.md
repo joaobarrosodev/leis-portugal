@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 772/2006. - Delegação de competências. - Por deliberação de 17 de Maio de 2006 do conselho de administração deste Hospital, é aprovada a seguinte delegação de competências:
 
-Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da autorização conferida pelo n.º 7 da deliberação do conselho de administração do Hospital Distrital de Faro de 20 de Fevereiro de 2006, subdelego no adjunto da direcção clínica, Dr. Aníbal Acácio Mendes Coutinho, competências para a prática dos seguintes actos:
+Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da autorização conferida pelo n.º 7 da deliberação do conselho de administração do Hospital Distrital de Faro de 20 de Fevereiro de 2006, subdelego no adjunto da direcção clínica, Dr. [nome], competências para a prática dos seguintes actos:
 
 1) Aprovar os horários do pessoal médico, técnico superior de saúde e técnico de diagnóstico e terapêutica;
 

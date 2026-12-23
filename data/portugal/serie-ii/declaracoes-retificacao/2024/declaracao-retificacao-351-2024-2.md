@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Declara-se que o [Aviso n.º 4116/2024](https://diariodarepublica.pt/dr/detalhe/
 
 No supracitado aviso, onde se lê:
 
-"Técnico Superior (Área Jurídica): Ana Sofia Guerreiro Ribeiro de Sousa; Maria Branco Alves Catarino."
+"Técnico Superior (Área Jurídica): [nome]; [nome]."
 
 deve ler-se:
 
-"Técnico superior (área jurídica): Ana Sofia Guerreiro Ribeiro de Sousa; Mariana Branco Alves Catarino."
+"Técnico superior (área jurídica): [nome]; [nome]."
 
 11 de abril de 2024. - A Vereadora, Sara Maria Horta Nogueira Coelho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1265/2005. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê, no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao exercício das respectivas funções;
 
-Considerando que a Dr.ª Mónica Rita da Piedade Henriques de Matos corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de coordenadora da Unidade de Finanças:
+Considerando que a Dr.ª [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de coordenadora da Unidade de Finanças:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas nos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 
-1 - É nomeada coordenadora da Unidade de Finanças a Dr.ª Mónica Rita da Piedade Henriques de Matos.
+1 - É nomeada coordenadora da Unidade de Finanças a Dr.ª [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -100,44 +102,4 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas nos artigos 20.�
 
 Curriculum vitae
 
-Dados pessoais:
-
-Nome completo - Mónica Rita da Piedade Henriques de Matos;
-
-Data de nascimento - [data];
-
-Nacionalidade - portuguesa;
-
-Estado civil - casada.
-
-Habilitações académicas:
-
-1995-1996 - curso de ensino superior especializado - licenciatura em Auditoria - ISCAL, com a média final de 14 valores;
-
-1992-1995 - bacharelato em Contabilidade e Administração no Instituto Superior de Contabilidade e Administração de Lisboa - ISCAL.
-
-Experiência profissional:
-
-Desde Junho de 1998 - técnica superior na Unidade de Finanças do ICEP Portugal, na área da contabilidade, tendo, designadamente, exercido funções na área da contabilidade das delegações no estrangeiro. Participação activa nos projectos de implementação do euro e do sistema ERP Oracle Financials, no ICEP e no IAPMEI;
-
-De Dezembro de 1997 a Junho de 1998 - estágio de seis meses na área da contabilidade da Direcção Financeira e de Planeamento do ICEP - Investimentos, Comércio e Turismo de Portugal, o qual incidiu na classificação, lançamento, conferência e informatização de documentos das delegações e da sede;
-
-De Outubro de 1996 a Outubro de 1997 - quadro da empresa CIMARCONTA, Lda., tendo exercido funções nas áreas de contabilidade geral e analítica, de serviços de pessoal e análise financeira;
-
-De Setembro de 1995 a Setembro de 1996 - estágio na empresa CIMARCONTA - Contabilidade, Auditoria e Gestão de Empresas, Lda.
-
-Outras informações:
-
-Membro n.º 16387 da Câmara dos Técnicos Oficias de Contas;
-
-Curso teórico-prático do POCP, ministrado pela Direcção-Geral do Orçamento;
-
-Curso de informática pelo CITEFORMA - Excel;
-
-Aulas de inglês do Grupo Técnico Intermédio no ICEP - Portugal;
-
-Bons conhecimentos de inglês falado e escrito;
-
-Bons conhecimentos de ERP Oracle Financials;
-
-Bons conhecimentos de informática na óptica do utilizador (MS Windows, MS Word, MS Excel).
+[…]

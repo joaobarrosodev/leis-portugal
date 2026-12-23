@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,19 +140,19 @@ No total, registam-se, pelo menos, 9 habitats classificados (Rede Natura 2000) p
 
 Adicionalmente, registam-se 272 espécies de flora na área, das quais 25 % são consideradas de interesse de conservação. Destas, destacam-se três espécies com estatuto “Vulnerável” de acordo com a Lista Vermelha da Flora Vascular de Portugal Continental (Carapeto et al., 2020). Na área do charco temporário encontra-se a maior população portuguesa conhecida de cardo-azul-dos-charcos (Eryngium galioides), um endemismo ibérico. Nos habitats de matos e afloramentos calcários da área ocorre o junquilho-marreco (Narcissus gaditanus), outro endemismo ibérico. Por fim, nas clareiras dos alfarrobais regista-se a rara erva-dos-moinhos-anã (Micropus supinus).
 
-Em relação à fauna registam-se 407 espécies, com destaque para a presença de espécies únicas e ameaçadas de invertebrados, quer na área do charco temporário mediterrânico, como a pulga-de-água (Daphnia magna), classificada como “Vulnerável” no Livro Vermelho dos Invertebrados de Portugal Continental (Boieiro et al., 2023), quer na área envolvente, com 14 novas espécies de borboletas noturnas para o município de Loulé (Associação Vita Nativa, 2024).
+Em relação à fauna registam-se 407 espécies, com destaque para a presença de espécies únicas e ameaçadas de invertebrados, quer na área do charco temporário mediterrânico, como a pulga-de-água (Daphnia magna), classificada como “Vulnerável” no Livro Vermelho dos Invertebrados de Portugal Continental (Boieiro et al., 2023), quer na área envolvente, com 14 novas espécies de borboletas noturnas para o município de Loulé (Associação [nome], 2024).
 
 O presente Regulamento de Gestão é elaborado em cumprimento do estipulado no n.º 6 do artigo 15.º do [Decreto-Lei n.º 142/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502), de 24 de julho, na sua atual redação, e visa estabelecer, nos termos dos n.os6 e 7 do artigo 15.º do [Decreto-Lei n.º 142/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502), de 24 de julho, na sua redação atual, os objetivos específicos da criação da área protegida de âmbito local, a competência e a composição dos órgãos de gestão, os meios financeiros, materiais e humanos para a gestão da área, os atos e atividades interditos e condicionados, as normas de fiscalização e o regime contraordenacional.
 
 Referência bibliográficas
 
-Associação Vita Nativa, 2024. Inventariação de borboletas noturnas no município de Loulé
+Associação [nome], 2024. Inventariação de borboletas noturnas no município de Loulé
 
-Boieiro M, Ceia H, Caramujo MJ, Cardoso P, Garcia Pereira P, Pires D, Reis J & C Rego (eds.) (2023). Livro Vermelho dos Invertebrados de Portugal Continental. Ciências.ID e ICNF I. P., Lisboa, 468 pp.
+Boieiro M, Ceia H, [nome], Cardoso P, [nome] P, Pires D, Reis J & C Rego (eds.) (2023). Livro Vermelho dos Invertebrados de Portugal Continental. Ciências.ID e ICNF I. P., Lisboa, 468 pp.
 
 Carapeto A, Francisco A, Pereira P & Porto M (eds.). (2020). Lista Vermelha da Flora Vascular de Portugal Continental. Sociedade Portuguesa de Botânica, Associação Portuguesa de Ciência da Vegetação - PHYTOS e Instituto da Conservação da Natureza e das Florestas (coord.). Coleção «Botânica em Português», Volume 7. Lisboa: Imprensa Nacional, 374 pp
 
-Janssen, J.A.M., Rodwell, J.S., Garcia Criado, M., Gubbay, S., Haynes, T., Nieto, A., Sanders, N., Landucci, F., Loidi, J., Ssymank, A., Tahvanainen, T., Valderrabano, M., Acosta, A., Aronsson, M., Arts, G., Altorre, F., Bergmeier, E., Bijlsma, R.-J., Bioret, F., Bită-Nicolae, C., Biurrun, I., Calix, M., Capelo, J., Čarni, A., Chytry, M., Dengler, J., Dimopoulos, P., Essi, F., Gardfjeil, H., Gigante, D., Giusso del Gaido, G., Hajek, M., Jansen, F., Jansen, J., Kapfer, J., Mickolajczak, A., Molina, J. A., Molnar, Z., Paternoster, D., Piernik, A., Poulin, B., Renaux, B., Schaminee, J.H.J., Šumberova, K., Toivonen, H., Tonteri, T., Tsiripidis, I., Tzonev, R. and Valachovič, M. 2016. European Red List of Habitats. Part 2. Terrestrial and freshwater habitats. Luxembourg: Publications Office of the European Union
+Janssen, J.A.M., Rodwell, J.S., [nome], M., Gubbay, S., Haynes, T., Nieto, A., Sanders, N., Landucci, F., Loidi, J., Ssymank, A., Tahvanainen, T., Valderrabano, M., Acosta, A., Aronsson, M., Arts, G., Altorre, F., Bergmeier, E., Bijlsma, R.-J., Bioret, F., Bită-Nicolae, C., Biurrun, I., Calix, M., Capelo, J., Čarni, A., Chytry, M., Dengler, J., Dimopoulos, P., Essi, F., Gardfjeil, H., Gigante, D., Giusso del Gaido, G., Hajek, M., Jansen, F., Jansen, J., Kapfer, J., Mickolajczak, A., Molina, J. A., Molnar, Z., Paternoster, D., Piernik, A., Poulin, B., Renaux, B., Schaminee, J.H.J., Šumberova, K., Toivonen, H., Tonteri, T., Tsiripidis, I., Tzonev, R. and Valachovič, M. 2016. European Red List of Habitats. Part 2. Terrestrial and freshwater habitats. Luxembourg: Publications Office of the European Union
 
 *Habitat prioritário.
 
@@ -296,7 +298,7 @@ m) Dois/duas representantes de instituições representativas dos interesses cul
 
 n) Um/a representante da comunidade de moradores e/ou proprietários na área da Reserva Natural ou na sua imediação;
 
-o) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento de Loulé;
+o) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento [nome];
 
 p) Outras entidades coletivas ou personalidades de relevante interesse para os objetivos prosseguidos pela Reserva Natural que a Comissão Diretiva entenda convidar a participar no Conselho Consultivo.
 

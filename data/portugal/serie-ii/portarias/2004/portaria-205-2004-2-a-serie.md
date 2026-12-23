@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 205/2004 (2.ª série). - Pela portaria n.º 1398/98 (2.ª série), publicada no Diário da República, 2.ª série, n.º 295, de 23 de Dezembro de 1998, foi autorizada a cessão, a título definitivo, ao município de Tondela do edifício da ex-Escola Preparatória de Tondela, antigo Colégio de Santa Maria, sito na freguesia e concelho de Tondela, distrito de Viseu.
 
-Considerando que à data daquela cedência o imóvel encontrava-se descrito na Conservatória do Registo Predial de Tondela sob o n.º 23 627, a fl. 93 v.º do livro B-63, com a inscrição G-18, a favor dos anteriores possuidores;
+Considerando que à data daquela cedência o imóvel encontrava-se descrito na Conservatória do Registo Predial de Tondela sob o n.º [número] 627, a fl. 93 v.º do livro B-63, com a inscrição G-18, a favor dos anteriores possuidores;
 
 Considerando a necessidade de proceder à regularização registral do bem na Conservatória do Registo Predial de Tondela, o mesmo ficou descrito, a favor do Estado Português, sob o n.º 01443, com a inscrição G-1:
 
@@ -100,7 +102,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Tondela do edifício da ex-Escola Preparatória de Tondela, antigo Colégio de Santa Maria, sito na freguesia e concelho de Tondela, distrito de Viseu, inscrito na matriz predial urbana sob o artigo n.º 2470, da freguesia de Tondela, e descrito a favor do Estado Português, na Conservatória do Registo Predial de Tondela sob o n.º 01443/201201, com a inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Tondela do edifício da ex-Escola Preparatória de Tondela, antigo Colégio de Santa Maria, sito na freguesia e concelho de Tondela, distrito de Viseu, inscrito na matriz predial urbana sob o artigo n.º [número], da freguesia de Tondela, e descrito a favor do Estado Português, na Conservatória do Registo Predial de Tondela sob o n.º 01443/201201, com a inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, em virtude de a mesma já ter sido destinada a fins sócio-culturais e educativos, que possibilitará ao concelho e às suas organizações usufruir de um conjunto de infra-estruturas logísticas e técnicas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão o [Despacho n.º 10321/2022](https://diariodarepu
 
 «Da classe de Radaristas:
 
-243788 Luís Miguel de Matos Monteiro (no quadro)»
+[número] [nome] (no quadro)»
 
 deve ler-se:
 
 «Da classe de Radaristas:
 
-243788 Jorge Ricardo Gomes Monteiro (no quadro)»
+[número] [nome] (no quadro)»
 
 Com a delegação de competência conferida no ponto xliv) da alínea c) do n.º 2, do Despacho do Almirante CEMA n.º 6359/2022, de 12 de maio, publicado no Diário da República, 2.ª série, n.º 98, de 20 de maio de 2022.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1232200:por
 title: Portaria n.º 482/2009
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 08692982, José Dias
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Por portaria de 19 de Dezembro de 2008 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR ART 08692982, José Domingos Sardinha Dias.
+TCOR ART [número], [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 19 de Dezembro de 2008, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR ART 13081985, Henrique José Pereira dos Santos.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR ART [número], [nome].
 
 12 de Março de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
 

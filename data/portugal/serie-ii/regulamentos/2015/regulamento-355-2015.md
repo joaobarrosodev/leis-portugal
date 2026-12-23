@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,11 +137,11 @@ c) Periodontologia.
 
 1 - Para os efeitos previstos nos regulamentos n.º 84/2012, de 29 de fevereiro e n.º 89/2012, de 1 de março e ao abrigo do n.º 2 do artigo 44.º do Estatuto da OMD e dos artigos 44.º e 46.º do Código do Procedimento Administrativo, o Conselho Diretivo delega as competências instrutórias e consultivas na seguinte composição:
 
-a) Comissão Constitutiva da especialidade de Cirurgia Oral: Professor Doutor António Felino, Professor Doutor João Carvalho, Prof. Doutor Germano Rocha, Dr. Jerónimo Fernandes, Prof. Doutor Ricardo Faria e Almeida, Profª. Doutora Eunice Carrilho e Dr. Laredo de Sousa.
+a) Comissão Constitutiva da especialidade de Cirurgia Oral: Professor Doutor [nome], Professor Doutor [nome], Prof. [nome], Dr. [nome], Prof. [nome], Profª. Doutora [nome]. Laredo de Sousa.
 
-b) Comissão Constitutiva da especialidade de Odontopediatria: Dr. Gil Fernandes Alves, Dr. Tiago Pires Frazão e Profª. Doutora Filomena Salazar.
+b) Comissão Constitutiva da especialidade de Odontopediatria: Dr. [nome], Dr. [nome]ª. Doutora [nome].
 
-c) Comissão Constitutiva da especialidade de Periodontologia: Dr. Pedro Pires, Prof. Doutor Paulo Ribeiro de Melo e Dr. Ricardo Oliveira Pinto.
+c) Comissão Constitutiva da especialidade de Periodontologia: Dr. [nome], Prof. [nome]. [nome].
 
 2 - Na falta ou impedimento de membro de comissão constitutiva, o Conselho Diretivo nomeará de entre os seus membros diretivos o respetivo suplente, o qual, invocando essa qualidade, poderá assumir funções em mais do que uma comissão, ressalvados os impedimentos previstos quando aplicáveis.
 

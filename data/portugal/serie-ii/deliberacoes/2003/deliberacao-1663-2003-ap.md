@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1663/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Outubro de 2003:
 
-António Manuel Ferreira Moura, técnico principal de radiologia - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais.
+[nome], técnico principal de radiologia - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais.
 
 5 de Novembro de 2003. - O Vogal Executivo, António Paraíso de Almeida Machado.

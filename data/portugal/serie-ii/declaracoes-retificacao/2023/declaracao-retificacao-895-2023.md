@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,59 +94,59 @@ Júri n.º 2 de Medicina Geral e Familiar - ARS LVT
 
 Onde se lê:
 
-«2.º Vogal - Dr. António Manuel Leitão Dias - Assistente Graduado - Agrupamento de Centros de Saúde Arrábida;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado - Agrupamento de Centros de Saúde Arrábida;»
 
 deve ler-se:
 
-«2.º Vogal - Dr. António Manuel Leitão Dias - Assistente Graduado Sénior - Agrupamento de Centros de Saúde Arrábida;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Agrupamento de Centros de Saúde Arrábida;»
 
 Júri n.º 10 de Medicina Geral e Familiar - ARS Algarve
 
 Onde se lê:
 
-«2.º Vogal - Dr.ª Vanessa Alexandra Zacarias Guerreiro - Assistente Graduada Sénior - Agrupamento de Centros de Saúde Algarve I Central;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada Sénior - Agrupamento de Centros de Saúde Algarve I Central;»
 
 deve ler-se:
 
-«2.º Vogal - Dr.ª Vanessa Alexandra Zacarias Guerreiro - Assistente Graduada - Agrupamento de Centros de Saúde Algarve I Central;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada - Agrupamento de Centros de Saúde Algarve I Central;»
 
 Júri n.º 11 de Medicina Geral e Familiar - ARS Alentejo
 
 Onde se lê:
 
-«2.º Vogal - Dr. João António Pereira Oliveira Guerra Marques - Assistente Graduado - Unidade Local de Saúde do Baixo Alentejano, E. P. E.;
+«2.º Vogal - Dr. [nome] - Assistente Graduado - Unidade Local de Saúde do Baixo Alentejano, E. P. E.;
 
 Vogais suplentes:
 
-1.º Vogal - Dr. Nuno Frederico Montalvão Cardoso Jacinto - Assistente Graduado - Unidade Local de Saúde do Baixo Alentejano, E. P. E.;»
+1.º Vogal - Dr. [nome] - Assistente Graduado - Unidade Local de Saúde do Baixo Alentejano, E. P. E.;»
 
 deve ler-se:
 
-«2.º Vogal - Dr. João António Pereira Oliveira Guerra Marques - Assistente Graduado - Agrupamento de Centros de Saúde Alentejo Central;
+«2.º Vogal - Dr. [nome] - Assistente Graduado - Agrupamento de Centros de Saúde Alentejo Central;
 
 Vogais suplentes:
 
-1.º Vogal - Dr. Nuno Frederico Montalvão Cardoso Jacinto - Assistente Graduado - Agrupamento de Centros de Saúde Alentejo Central;»
+1.º Vogal - Dr. [nome] - Assistente Graduado - Agrupamento de Centros de Saúde Alentejo Central;»
 
 Júri n.º 15 de Medicina Geral e Familiar - ARS Centro
 
 Onde se lê:
 
-«2.º Vogal - Dr. Luís Filipe de Barros Albuquerque - Assistente Graduado - Agrupamento de Centros de Saúde do Dão Lafões;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado - Agrupamento de Centros de Saúde do Dão Lafões;»
 
 deve ler-se:
 
-«2.º Vogal - Dr. Luís Filipe de Barros Albuquerque - Assistente Graduado Sénior - Agrupamento de Centros de Saúde do Dão Lafões;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Agrupamento de Centros de Saúde do Dão Lafões;»
 
 Júri n.º 21 de Medicina Geral e Familiar - ARS Norte
 
 Onde se lê:
 
-«2.º Vogal - Dr.ª Maria Graça Gonçalves Mota - Assistente Graduada - Agrupamento de Centros de Saúde Tâmega I - Baixo Tâmega;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada - Agrupamento de Centros de Saúde Tâmega I - Baixo Tâmega;»
 
 deve ler-se:
 
-«2.º Vogal - Dr.ª Maria Graça Gonçalves Mota - Assistente Graduada Sénior - Agrupamento de Centros de Saúde Tâmega I - Baixo Tâmega;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada Sénior - Agrupamento de Centros de Saúde Tâmega I - Baixo Tâmega;»
 
 16 de novembro de 2023. - O Vogal do Conselho Diretivo, Tiago Jorge Gonçalves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,22 +99,22 @@ validation:
 
 Deliberação n.º 452/2001. - Por deliberação de 22 de Fevereiro de 2001 do conselho directivo:
 
-Licenciado António Manuel de Jesus Rodrigues - nomeado director-adjunto da Delegação de Lisboa.
+Licenciado [nome] - nomeado director-adjunto da Delegação de Lisboa.
 
-Licenciada Maria do Carmo Antunes da Silva - nomeada directora da Delegação do Porto.
+Licenciada [nome] - nomeada directora da Delegação do Porto.
 
-Licenciado Armando Pereira Cardoso - nomeado director-adjunto da Delegação do Porto.
+Licenciado [nome] - nomeado director-adjunto da Delegação do Porto.
 
-Licenciada Maria Joana Gaspar de Melo Albino de Campos Cruz - nomeada directora da Delegação de Aveiro.
+Licenciada [nome] - nomeada directora da Delegação de Aveiro.
 
-Licenciado Vítor Manuel da Costa Leonardo - nomeado director da Delegação de Coimbra.
+Licenciado [nome] - nomeado director da Delegação de Coimbra.
 
-Licenciado Arnaldo José Taínha de Oliveira - nomeado director da Delegação de Faro.
+Licenciado [nome] - nomeado director da Delegação de Faro.
 
-Licenciado Fernando Manuel Carvalho Castanheira - nomeado director da Delegação de Beja.
+Licenciado [nome] - nomeado director da Delegação de Beja.
 
-Licenciado João António Primo Carrapiço - nomeado director da Delegação de Évora.
+Licenciado [nome] - nomeado director da Delegação de Évora.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-22 de Fevereiro de 2001. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+22 de Fevereiro de 2001. - O Assessor do Conselho Directivo, [nome].

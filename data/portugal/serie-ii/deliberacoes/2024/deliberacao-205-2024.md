@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840850156:por
 title: Deliberação n.º 205/2024
 short_title: null
-summary: Subdelegação de competências no diretor do Departamento de Infraestruturas e Recursos, Dr. Rui Manuel de Almeida
-  Figueiredo
+summary: Subdelegação de competências no diretor do Departamento de Infraestruturas e Recursos, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ validation:
 
 # Deliberação n.º 205/2024
 
-Subdelegação de competências no Diretor do Departamento de Infraestruturas e Recursos, o Senhor Dr. Rui Manuel de Almeida Figueiredo
+Subdelegação de competências no Diretor do Departamento de Infraestruturas e Recursos, o Senhor Dr. [nome]
 
-Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega no Diretor do Departamento de Infraestruturas e Recursos, o Senhor Dr. Rui Manuel de Almeida Figueiredo, as seguintes competências:
+Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega no Diretor do Departamento de Infraestruturas e Recursos, o Senhor Dr. [nome], as seguintes competências:
 
 1 - No âmbito do Serviço de Instalações e Equipamentos da Unidade Local de Saúde do Estuário do Tejo, E. P. E.:
 
@@ -113,7 +114,7 @@ c) Prospetivar modelos inovadores de comunicação digital com os utentes ou pot
 
 3 - Competência para articular-se com os demais Departamentos ou Serviços, e sempre que haja eventual sobreposição de competências com o respetivo Departamento, bem como com os membros do Conselho de Administração que tutelam os demais departamentos e serviços existentes e/ou os que venham a ser criados, com a finalidade de agilizar, gerir e encontrar soluções mais adequadas no âmbito das competências do Departamento que dirige.
 
-4 - O Conselho de Administração mais delega no Senhor Dr. Rui Manuel de Almeida Figueiredo, a plena legitimidade para representar a Unidade Local de Saúde do Estuário do Tejo, E. P. E., com entidades externas, nomeadamente SPMS, ACSS, CNCS, bem como outras que se entenda como necessárias, sempre que o âmbito se enquadre nos serviços que subintende e no Departamento que dirige.
+4 - O Conselho de Administração mais delega no Senhor Dr. [nome], a plena legitimidade para representar a Unidade Local de Saúde do Estuário do Tejo, E. P. E., com entidades externas, nomeadamente SPMS, ACSS, CNCS, bem como outras que se entenda como necessárias, sempre que o âmbito se enquadre nos serviços que subintende e no Departamento que dirige.
 
 5 - Competência e legitimidade para que, enquanto responsável pela Cibersegurança da Unidade Local de Saúde do Estuário do Tejo, E. P. E., desenvolva e implemente medidas de segurança informática que considere como necessárias e com relevância para esta Unidade Local de Saúde.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Assim:
 
 Nos termos da alínea a) do artigo 3.º e do n.º 1 do artigo 5.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, alterado pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de Junho, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar a comissão de serviço do Prof. Doutor Mário João de Oliveira Ruivo no cargo de presidente do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
+1 - Renovar a comissão de serviço do Prof. [nome] no cargo de presidente do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
 
 2 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 

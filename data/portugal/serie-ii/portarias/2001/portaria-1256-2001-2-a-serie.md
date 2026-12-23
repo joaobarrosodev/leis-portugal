@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,33 +109,33 @@ A adopção das diferentes estratégias vacinais reveste-se de uma complexidade 
 
 1 - Assim, nomeio os abaixo indicados para constituírem a Comissão Técnica de Vacinação:
 
-Dr.ª Maria da Graça Freitas, da Direcção-Geral da Saúde, que preside;
+Dr.ª [nome], da Direcção-Geral da Saúde, que preside;
 
-Dr.ª Ana Leça Pereira, do Hospital de D. Estefânia, Lisboa;
+Dr.ª [nome], do Hospital de D. Estefânia, Lisboa;
 
-Dr.ª Ana Paula Abreu, da Sub-Região de Saúde de Lisboa;
+Dr.ª [nome], da Sub-Região de Saúde de Lisboa;
 
-Prof. Doutor Guilherme Gonçalves, do Centro Regional de Saúde Pública do Norte, Porto;
+Prof. [nome], do Centro Regional de Saúde Pública do Norte, Porto;
 
-Dr. Kamal Mansinho, do Hospital de Egas Moniz, Lisboa;
+Dr. [nome], do Hospital de Egas Moniz, Lisboa;
 
-Dr.ª Lígia Viana, da Unidade Local de Saúde de Matosinhos;
+Dr.ª [nome], da Unidade Local de Saúde de Matosinhos;
 
-Prof. Doutor Luís Almeida Santos, do Hospital de São João, Porto;
+Prof. [nome], do Hospital de São João, Porto;
 
-Dr.ª Luiza Rocha, da Sub-Região de Saúde de Setúbal;
+Dr.ª [nome], da Sub-Região de Saúde de Setúbal;
 
-Prof. Doutor Manuel do Carmo Gomes, da Faculdade de Ciências da Universidade de Lisboa;
+Prof. [nome], da Faculdade de Ciências da Universidade de Lisboa;
 
-Prof.ª Doutora Margarida Menezes Ferreira, do Instituto Nacional da Farmácia e do Medicamento;
+Prof.ª [nome], do Instituto Nacional da Farmácia e do Medicamento;
 
-Enfermeira Maria Gabriela Silva Rego, da Sub-Região de Saúde de Lisboa;
+Enfermeira [nome], da Sub-Região de Saúde de Lisboa;
 
-Dr.ª Maria da Graça Rocha, do Hospital Pediátrico de Coimbra;
+Dr.ª [nome], do Hospital Pediátrico de Coimbra;
 
-Dr.ª Paula Maria Valente, da Sub-Região de Saúde de Évora;
+Dr.ª [nome], da Sub-Região de Saúde de Évora;
 
-Dr.ª Paula Valente, do Hospital de Santa Maria, Lisboa.
+Dr.ª [nome], do Hospital de Santa Maria, Lisboa.
 
 2 - Compete à Comissão:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122025468:por
 title: Regulamento n.º 326/2019
 short_title: null
-summary: Regulamento Municipal da Casa Estúdio Carlos Relvas
+summary: Regulamento Municipal da Casa Estúdio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 O Dr. José Tavares Veiga Silva Maltez, na qualidade de Presidente da Câmara Municipal de Golegã, torna Público, nos termos e para os efeitos do disposto no artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e no uso das competências que lhe são conferidas nos termos da alínea t) do n.º 1 do artigo 35.º da mesma Lei, que foi aprovado em sessão ordinária da Assembleia Municipal, realizada em vinte e oito de fevereiro de dois mil e dezanove, sob proposta da Câmara Municipal em sua sessão ordinária de doze de julho e vinte e nove de novembro de dois mil e dezoito, publicado pelo [Aviso n.º 923/2018](https://diariodarepublica.pt/dr/detalhe/aviso/923-2018-114541511), na 2.ª Série do Diário da República n.º 185, de vinte e cinco de setembro de dois mil e dezoito, o qual, após submissão e apreciação pública nos termos legais, se considera aprovado de forma definitiva.
 
-O Regulamento Municipal da Casa Estúdio Carlos Relvas entra em vigor no dia seguinte à publicação do presente edital no Diário da República, e encontra-se agora disponível, na sua versão final, no site da Câmara Municipal da Golegã em www.cm-golega.pt onde poderá ser consultado e descarregado.
+O Regulamento Municipal da Casa Estúdio [nome] entra em vigor no dia seguinte à publicação do presente edital no Diário da República, e encontra-se agora disponível, na sua versão final, no site da Câmara Municipal da Golegã em www.cm-golega.pt onde poderá ser consultado e descarregado.
 
 Para constar se publica o presente Edital e outros de igual teor, que vão ser afixados nos lugares públicos de estilo.
 
@@ -120,23 +122,23 @@ Para constar se publica o presente Edital e outros de igual teor, que vão ser a
 
 Preâmbulo
 
-Por iniciativa da Câmara Municipal da Golegã em colaboração com o MC/IPPAR (atual DGPC), foi restaurado e devolvido à sua função e traçado originais, o atelier-estúdio fotográfico de Carlos Relvas, e em ato inaugural de 20 de abril de 2007 aberto um museu, então designado por "Casa-Museu Carlos Relvas", "Museu Casa Relvas", "Casa-Estúdio Carlos Relvas". Tendo em conta a natureza das suas coleções, o museu Casa Relvas teve a sua génese no legado patrimonial de Carlos Augusto de Mascarenhas Relvas de Campos, que nasceu e morreu na Vila da Golegã entre 1838 e 1894.
+Por iniciativa da Câmara Municipal da Golegã em colaboração com o MC/IPPAR (atual DGPC), foi restaurado e devolvido à sua função e traçado originais, o atelier-estúdio fotográfico de [nome], e em ato inaugural de 20 de abril de 2007 aberto um museu, então designado por "Casa-Museu [nome]", "Museu Casa Relvas", "Casa-Estúdio [nome]". Tendo em conta a natureza das suas coleções, o museu Casa Relvas teve a sua génese no legado patrimonial de [nome], que nasceu e morreu na Vila da Golegã entre 1838 e 1894.
 
-Homem eclético, Relvas interessou-se sobretudo pela fotografia, produzindo uma obra de grande envergadura, onde se destaca também a magnífica casa-estúdio que construiu no jardim da sua residência do Outeiro. Mas além de fotógrafo, foi ainda político e lavrador, criador de cavalos e cavaleiro, inventor e até músico. O museu tem desenvolvido uma ação importante na valorização e divulgação do Legado, sendo Carlos Relvas reconhecido, como um dos maiores fotógrafos de sempre e uma das personalidades mais populares e famosas do Portugal oitocentista.
+Homem eclético, Relvas interessou-se sobretudo pela fotografia, produzindo uma obra de grande envergadura, onde se destaca também a magnífica casa-estúdio que construiu no jardim da sua residência do Outeiro. Mas além de fotógrafo, foi ainda político e lavrador, criador de cavalos e cavaleiro, inventor e até músico. O museu tem desenvolvido uma ação importante na valorização e divulgação do Legado, sendo [nome] reconhecido, como um dos maiores fotógrafos de sempre e uma das personalidades mais populares e famosas do Portugal oitocentista.
 
-Considerando o significativo relevo histórico e artístico do edifício e sua envolvente, da obra de Carlos Relvas e a importância do museu Casa Relvas na valorização dos recursos culturais do território onde se insere, com o presente regulamento pretende-se portanto, definir a vocação, objetivos, enquadramento orgânico, as funções museológicas, o horário e regime de acesso do público, bem como a gestão de recursos humanos e financeiros da Casa-Estúdio Carlos Relvas.
+Considerando o significativo relevo histórico e artístico do edifício e sua envolvente, da obra de [nome] e a importância do museu Casa Relvas na valorização dos recursos culturais do território onde se insere, com o presente regulamento pretende-se portanto, definir a vocação, objetivos, enquadramento orgânico, as funções museológicas, o horário e regime de acesso do público, bem como a gestão de recursos humanos e financeiros da Casa-Estúdio [nome].
 
-Regulamento Municipal da Casa-Estúdio Carlos Relvas
+Regulamento Municipal da Casa-Estúdio [nome]
 
 Disposições gerais
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento define as regras relativas à estrutura, gestão, funcionamento, e organização da Casa-Estúdio Carlos Relvas, enquanto instituição museológica com caráter permanente, sem fins lucrativos, ao serviço da sociedade e do seu desenvolvimento, aberta ao público e dotada de uma estrutura organizacional, que lhe permite adquirir, conservar, estudar e valorizar um conjunto de bens culturais com objetivos científicos, educativos e lúdicos.
+O presente regulamento define as regras relativas à estrutura, gestão, funcionamento, e organização da Casa-Estúdio [nome], enquanto instituição museológica com caráter permanente, sem fins lucrativos, ao serviço da sociedade e do seu desenvolvimento, aberta ao público e dotada de uma estrutura organizacional, que lhe permite adquirir, conservar, estudar e valorizar um conjunto de bens culturais com objetivos científicos, educativos e lúdicos.
 
 ###### Artigo 2.º — Legislação habilitante
 
-É considerada legislação habilitante ou aplicável, todo o diploma legal que respeite as normas de funcionamento e gestão de instituições museológicas, sendo o presente regulamento da Casa-Estúdio Carlos Relvas aprovado no âmbito da seguinte legislação:
+É considerada legislação habilitante ou aplicável, todo o diploma legal que respeite as normas de funcionamento e gestão de instituições museológicas, sendo o presente regulamento da Casa-Estúdio [nome] aprovado no âmbito da seguinte legislação:
 
 a) Constituição da República Portuguesa, de 2 de abril de 1976, incluindo a VI Revisão Constitucional, de 2004.
 
@@ -148,11 +150,11 @@ d) [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516
 
 ###### Artigo 3.º — Criação e denominação
 
-Por iniciativa da Câmara Municipal da Golegã, foi criado um Museu com a designação de "Casa-Estúdio Carlos Relvas", igualmente denominado "Museu Casa Relvas", em face do patrono que lhe está associado em Ato inaugural de 20 de abril de 2007, conforme menção constante da ata n.º 7/2007.
+Por iniciativa da Câmara Municipal da Golegã, foi criado um Museu com a designação de "Casa-Estúdio [nome]", igualmente denominado "Museu Casa Relvas", em face do patrono que lhe está associado em Ato inaugural de 20 de abril de 2007, conforme menção constante da ata n.º 7/2007.
 
 ###### Artigo 4.º — Localização e propriedade
 
-1 - A Casa-Estúdio Carlos Relvas, adiante designada de "CR", é constituída pelo conjunto arquitetónico oitocentista que lhe está adstrito, imóveis, área envolvente e jardins (delimitação e ZGP em vigor), classificado como IIP - Imóvel de Interesse Público ([Decreto n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto/2-1996-621157), de 6 de março) e pelo acervo museológico que lhe está afeto, situada no Atelier Fotográfico de Carlos Relvas, localizado no largo D. Manuel I na Golegã, freguesia de Golegã e concelho de Golegã, é propriedade do Município da Golegã.
+1 - A Casa-Estúdio [nome], adiante designada de "CR", é constituída pelo conjunto arquitetónico oitocentista que lhe está adstrito, imóveis, área envolvente e jardins (delimitação e ZGP em vigor), classificado como IIP - Imóvel de Interesse Público ([Decreto n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto/2-1996-621157), de 6 de março) e pelo acervo museológico que lhe está afeto, situada no Atelier Fotográfico de [nome], localizado no largo [nome] I na Golegã, freguesia de Golegã e concelho de Golegã, é propriedade do Município da Golegã.
 
 2 - A CR poderá integrar pólos ou núcleos museológicos instalados noutros locais do concelho de Golegã sob a sua tutela funcional.
 
@@ -192,9 +194,9 @@ Tipologia e conteúdos funcionais
 
 ###### Artigo 10.º — Missão e vocação
 
-1 - A CR tem por missão a preservação e salvaguarda das coleções que constituem o espólio do Legado de Carlos Relvas (Golegã, 1838-1894) e outras coleções que constituem o seu acervo e bem assim, do conjunto que constitui o património arquitetónico oitocentista e sua envolvente natural e paisagística.
+1 - A CR tem por missão a preservação e salvaguarda das coleções que constituem o espólio do Legado de [nome] (Golegã, 1838-1894) e outras coleções que constituem o seu acervo e bem assim, do conjunto que constitui o património arquitetónico oitocentista e sua envolvente natural e paisagística.
 
-2 - A vocação da CR é a investigação, estudo, conservação, documentação, valorização, incorporação, comunicação e divulgação, dos testemunhos materiais e imateriais do legado de Carlos Relvas e todas as espécies relativas à produção artística no âmbito da fotografia e documental do autor, e produção relacionada correspondente ao período histórico de produção, principalmente referente ao séc. XIX, e todas as formas artísticas e documentais relacionadas.
+2 - A vocação da CR é a investigação, estudo, conservação, documentação, valorização, incorporação, comunicação e divulgação, dos testemunhos materiais e imateriais do legado de [nome] e todas as espécies relativas à produção artística no âmbito da fotografia e documental do autor, e produção relacionada correspondente ao período histórico de produção, principalmente referente ao séc. XIX, e todas as formas artísticas e documentais relacionadas.
 
 3 - A CR é todavia, também, uma instituição museológica de abrangência e referência regional no âmbito da natureza das suas coleções, e tem como objetivo fundamental constituir-se como Repositório do património e da memória histórica-cultural no município de Golegã e na região que lhe está historicamente ligada.
 
@@ -210,7 +212,7 @@ Tipologia e conteúdos funcionais
 
 5 - Compete à CR divulgar o seu acervo museológico a partir da edição e venda de materiais (catálogos, livros referentes ao estudo das suas coleções e brochuras, postais, réplicas, etc.) e promover a divulgação das suas atividades.
 
-6 - Compete ao Museu Casa-Estúdio Carlos Relvas estabelecer uma relação privilegiada com os estabelecimentos de ensino da área em que se insere, ao nível da animação cultural e a partir das suas atividades expositivas e outras.
+6 - Compete ao Museu Casa-Estúdio [nome] estabelecer uma relação privilegiada com os estabelecimentos de ensino da área em que se insere, ao nível da animação cultural e a partir das suas atividades expositivas e outras.
 
 7 - Compete à CR concretizar atividades de investigação nos domínios da museologia e do património, bem como enquadrar atividades culturais e museológicas no âmbito da intervenção da Câmara Municipal neste domínio.
 
@@ -298,7 +300,7 @@ O preço dos bilhetes de entrada de visitantes, respetivas modalidades e isenç�
 
 4 - Na receção existem em permanência o livro de visitantes e sugestões bem como quaisquer apreciações e outras opiniões, existe também o livro de reclamações.
 
-5 - Funciona também na receção um espaço de Consulta Local e o Centro de Documentação onde é facultado o acesso à consulta presencial das obras disponibilizadas sobre temáticas relacionadas com Fotografia de acordo com a natureza das coleções do museu e com o Legado de Carlos Relvas.
+5 - Funciona também na receção um espaço de Consulta Local e o Centro de Documentação onde é facultado o acesso à consulta presencial das obras disponibilizadas sobre temáticas relacionadas com Fotografia de acordo com a natureza das coleções do museu e com o Legado de [nome].
 
 6 - O diálogo com o visitante que pretenda reclamar deve ser em primeira fase estabelecido pelo funcionário da receção. Em caso de apresentação da reclamação no livro de reclamações, a mesma será encaminhada de acordo com a legislação em vigor.
 
@@ -314,7 +316,7 @@ O preço dos bilhetes de entrada de visitantes, respetivas modalidades e isenç�
 
 1 - A CR facultará sempre que possível a quem o solicite, os dados que possuí sobre o seu acervo (por exemplo textos ou imagens), tendo em vista a valorização das suas coleções.
 
-2 - Quem deseje utilizar os dados cedidos pela CR, deve fazer o respetivo pedido por escrito, fundamentado, e no caso do banco de imagens de Carlos Relvas enquadrado nas Normas de Utilização de Imagens em vigor e aprovadas pelo Município de Golegã.
+2 - Quem deseje utilizar os dados cedidos pela CR, deve fazer o respetivo pedido por escrito, fundamentado, e no caso do banco de imagens de [nome] enquadrado nas Normas de Utilização de Imagens em vigor e aprovadas pelo Município de Golegã.
 
 3 - Quem solicita e utiliza os dados facultados deve sempre mencionar a origem da informação.
 
@@ -370,21 +372,21 @@ Instrumentos de divulgação
 
 1 - Exposição permanente:
 
-A exposição permanente do museu localiza-se no edifício do estúdio fotográfico de Carlos Relvas, ocupando os espaços expositivos, distribuídos por três pisos:
+A exposição permanente do museu localiza-se no edifício do estúdio fotográfico de [nome], ocupando os espaços expositivos, distribuídos por três pisos:
 
 a) O percurso da visita é precedido pelo atendimento ao público na receção, onde são explicados os espaços a visitar e duração da visita e modalidade da mesma. A visita inicia-se pela entrada do piso térreo de acesso ao jardim, segue-se a apresentação da sala de entrada e peças que a compõem, bem como a sala "Câmara Escura".
 
 Segue-se pelo corredor do piso térreo para a visualização de uma projeção audiovisual e peças expostas na Sala de Tonificação com os dois nichos de lavagem. Posteriormente segue-se para o designado espaços de Laboratórios "Claros" e Sala de Retoque, que dá novamente acesso ao corredor chegando à Sala de Espera ou de Convívio onde se apresentam as peças expostas desde pintura, livros, prémios e mobiliário, destacando a profusa decoração de paredes e tetos.
 
-b) Posteriormente seguindo pela escada em caracol, visita-se o piso superior com a Galeria envidraçada e o Escritório de Carlos Relvas. A Galeria envidraçada é composta por dois redondéis de vidro um junto ao acesso da escada em caracol e que dá para a vista panorâmica sobre a lezíria e os campos da Golegã, outro oposto, correspondente ao espaço de preparação dos modelos fotográficos, seguindo pelo espaço amplo do atelier fotográfico, onde se expõem ladeadas por duas cordas que realizam a condução do percurso expositivo e do visitante, do lado esquerdo a coleção fixa permanente de mobiliário de decoração e à direita a coleção fixa permanente de material fotográfico proveniente do legado original. Ao fundo da Galeria, o Escritório com a Biblioteca pessoal sobre Fotografia pertencente a Carlos Relvas, a decoração romântica do interior e os dois acessos diretos ao exterior.
+b) Posteriormente seguindo pela escada em caracol, visita-se o piso superior com a Galeria envidraçada e o Escritório de [nome]. A Galeria envidraçada é composta por dois redondéis de vidro um junto ao acesso da escada em caracol e que dá para a vista panorâmica sobre a lezíria e os campos da Golegã, outro oposto, correspondente ao espaço de preparação dos modelos fotográficos, seguindo pelo espaço amplo do atelier fotográfico, onde se expõem ladeadas por duas cordas que realizam a condução do percurso expositivo e do visitante, do lado esquerdo a coleção fixa permanente de mobiliário de decoração e à direita a coleção fixa permanente de material fotográfico proveniente do legado original. Ao fundo da Galeria, o Escritório com a Biblioteca pessoal sobre Fotografia pertencente a [nome], a decoração romântica do interior e os dois acessos diretos ao exterior.
 
-c) Da Galeria, descendo pela escada em caracol chega-se até ao piso inferior à Sala de saída onde se expõem algumas publicações de época, contributos editoriais e autorais de Carlos Relvas catálogos originais, folhas de exposições da época, álbuns originais e diplomas. Esta sala faz a ligação ao corredor de saída onde se apresentam as exposições temporárias o qual faz a ligação à receção e loja.
+c) Da Galeria, descendo pela escada em caracol chega-se até ao piso inferior à Sala de saída onde se expõem algumas publicações de época, contributos editoriais e autorais de [nome] catálogos originais, folhas de exposições da época, álbuns originais e diplomas. Esta sala faz a ligação ao corredor de saída onde se apresentam as exposições temporárias o qual faz a ligação à receção e loja.
 
 2 - Exposições Temporárias:
 
 A CR organiza exposições temporárias apresentadas no Corredor de Saída no piso inferior.
 
-As exposições temporárias sobre a divulgação do estudo das coleções originais de Carlos Relvas são da responsabilidade do Museu e é da responsabilidade da instituição o emanar de conhecimento sobre as coleções de que é proprietária. As exposições sobre o espólio original são intercaladas com exposições preferencialmente de fotografia particulares e de autor.
+As exposições temporárias sobre a divulgação do estudo das coleções originais de [nome] são da responsabilidade do Museu e é da responsabilidade da instituição o emanar de conhecimento sobre as coleções de que é proprietária. As exposições sobre o espólio original são intercaladas com exposições preferencialmente de fotografia particulares e de autor.
 
 3 - Os direitos de autor dos textos produzidos pelos técnicos afetos à CR, no âmbito das suas funções enquanto técnicos, pertencem à própria instituição.
 
@@ -396,7 +398,7 @@ a) Documentação impressa: toda a documentação gráfica emanada pelo museu de
 
 b) Internet: O museu divulga na internet, no portal do Município de Golegã, com a devida regularidade, designadamente as atividades de divulgação das coleções, que inclui Folha Informativa de divulgação do espólio e o Banco de Imagens disponibilizadas. O sítio Web é atualizado com uma regularidade mensal, e sempre que a programação de iniciativas o justifique.
 
-c) Documentação fotográfica e audiovisual: As normas pelas quais se rege para a cedência e utilização de imagens do espólio de autor e de bens do património cultural e natural integrados nas coleções da CR são as estipuladas no documento «Normas de Utilização de Imagens da Casa-Estúdio Carlos Relvas" aprovadas pelo Município de Golegã.
+c) Documentação fotográfica e audiovisual: As normas pelas quais se rege para a cedência e utilização de imagens do espólio de autor e de bens do património cultural e natural integrados nas coleções da CR são as estipuladas no documento «Normas de Utilização de Imagens da Casa-Estúdio [nome]" aprovadas pelo Município de Golegã.
 
 d) Através de vários instrumentos, como os meios de comunicação social, na receção do Museu e no exterior, em sinalética com diferentes suportes para publicidade, utilizando a colocação de cartazes e mupis, nos locais designados para o efeito e aprovados pela Câmara Municipal de Golegã.
 
@@ -404,11 +406,11 @@ Artigo 30.º
 
 Educação e comunicação
 
-1 - Os Programas de Atividades são, em conjunto com a exposição permanente e as temporárias, a face visível do Museu Casa-Estúdio Carlos Relvas, o seu modo de comunicar com o público, seja ele sénior, escolar, venha individualmente, ou em grupo, seja um simples amante de património, de fotografia ou um investigador especializado.
+1 - Os Programas de Atividades são, em conjunto com a exposição permanente e as temporárias, a face visível do Museu Casa-Estúdio [nome], o seu modo de comunicar com o público, seja ele sénior, escolar, venha individualmente, ou em grupo, seja um simples amante de património, de fotografia ou um investigador especializado.
 
 2 - A CR organiza diversos tipos de visitas e atividades pedagógicas, de acordo com os respetivos públicos destinatários.
 
-3 - O Museu Casa-Estúdio Carlos Relvas dispõe de um roteiro informativo/breve guia de visitas utilizado de acordo com o respetivo público-alvo.
+3 - O Museu Casa-Estúdio [nome] dispõe de um roteiro informativo/breve guia de visitas utilizado de acordo com o respetivo público-alvo.
 
 4 - A CR dispõe de serviço educativo que promove atividades sempre que possível com visitas à medida de cada solicitação: desde visitas preparadas para o ensino pré-escolar até ao público adulto, desde a visita geral ao museu até às visitas temáticas e acompanhamento de especialistas.
 
@@ -424,7 +426,7 @@ Educação e comunicação
 
 10 - Para além das visitas acima referidas e dedicadas a diversos tipos de público, o Museu disponibiliza também:
 
-a) A Carteira de atividades preferencialmente, em todas as pausas letivas escolares, geralmente dirigidas ao público infantil e juvenil sob uma temática específica lúdica, histórica, artística sobre fotografia, sobre a figura de Carlos Relvas ou relacionadas com a família Relvas;
+a) A Carteira de atividades preferencialmente, em todas as pausas letivas escolares, geralmente dirigidas ao público infantil e juvenil sob uma temática específica lúdica, histórica, artística sobre fotografia, sobre a figura de [nome] ou relacionadas com a família [nome];
 
 b) Encontros específicos; Cursos; Palestras; Atividades Expositivas e outras que se enquadram nas datas anuais das Celebrações do Património Cultural em termos Nacionais e Internacionais; Celebrações relacionadas com a Fotografia; ou outros, Feiras, Eventos e Celebrações Festivas do Município de Golegã.
 

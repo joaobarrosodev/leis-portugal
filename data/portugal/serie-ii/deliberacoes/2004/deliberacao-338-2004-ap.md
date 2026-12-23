@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 338/2004 - AP. - Por deliberação do conselho de administração de 19 de Dezembro de 2003:
 
-João Manuel Oliveira Gomes, José Manuel dos Santos Roseiro, Maria Helena de Brito Valente Rocha, Maria Leonor Reis Oliveira Sanches, enfermeiros-chefes deste Hospital - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], enfermeiros-chefes deste Hospital - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Janeiro de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

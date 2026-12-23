@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Cumpre, ainda, salientar que a presente medida de política pública visa potenc
 
 A medida de Apoio ao Voluntariado contribui, ainda, para a promoção da inclusão social, designadamente dos seus destinatários, e para o combate à pobreza, encontrando-se integrada no âmbito da execução do Portugal 2020.
 
-Por força do [Decreto-Lei n.º 39/2017](https://diariodarepublica.pt/web/guest/pesquisa/-/search/106824980/details/normal?l=1), de 4 de abril, que procedeu à primeira alteração ao disposto no [Decreto-Lei n.º 282/2009](https://diariodarepublica.pt/web/guest/pesquisa/-/search/491420/details/normal?l=1), de 7 de outubro, a Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada, adiante designada CASES, é a entidade que, no âmbito do Ministério do Trabalho, Solidariedade e Segurança Social, tem por atribuição a prossecução de políticas na área do voluntariado.
+Por força do [Decreto-Lei n.º 39/2017](https://diariodarepublica.pt/web/guest/pesquisa/-/search/106824980/details/normal?l=1), de 4 de abril, que procedeu à primeira alteração ao disposto no [Decreto-Lei n.º 282/2009](https://diariodarepublica.pt/web/guest/pesquisa/-/search/491420/details/normal?l=1), de 7 de outubro, a Cooperativa [nome] para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada, adiante designada CASES, é a entidade que, no âmbito do Ministério do Trabalho, Solidariedade e Segurança Social, tem por atribuição a prossecução de políticas na área do voluntariado.
 
 Assim, ao abrigo do disposto nos n.os 1, 5 e 6 do artigo 4.º e no n.º 3 do artigo 14.º do [Decreto-Lei n.º 282/2009](https://diariodarepublica.pt/web/guest/pesquisa/-/search/491420/details/normal?l=1), de 7 de outubro, na redação que lhe foi dada pelo [Decreto-Lei n.º 39/2017](https://diariodarepublica.pt/web/guest/pesquisa/-/search/106824980/details/normal?l=1), de 4 de abril, manda o Governo, pelo Ministro do Trabalho, Solidariedade e Segurança Social, o seguinte:
 

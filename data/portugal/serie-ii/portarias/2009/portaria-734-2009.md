@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,39 +94,39 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares destinados ao regime de contrato em seguida mencionados sejam promovidos no posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do EMFAR, com a redacção que lhes foi dada pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a instrução complementar da respectiva especialidade:
 
-ASPOFG TPAA, 135914 C, Marta Martins da Silva Berhan da Costa - CFMTFA.
+ASPOFG TPAA, [número] C, [nome] - CFMTFA.
 
-ASPOFG TPAA, 135251 C, Maria Alexandra Gouveia Gonçalves - SAS (*).
+ASPOFG TPAA, [número] C, [nome] - SAS (*).
 
-ASPOFG TPAA. 136046 K, Inês Isabel Pereira Soares - DINST.
+ASPOFG TPAA. [número] K, [nome] - DINST.
 
-ASPOFG TPAA,135918 F, Carlos David Marques Pedreiro - AHFA.
+ASPOFG TPAA,[número] F, [nome] - AHFA.
 
-ASPOFG TPAA, 136045 A, Inês da Cruz Lourenço Roque - DGPRM.
+ASPOFG TPAA, [número] A, [nome] - DGPRM.
 
-ASPOFG TPAA, 135907 L, Paulo Alexandre Alves de Sá - CASO.
+ASPOFG TPAA, [número] L, [nome] - CASO.
 
-ASPOFG TPAA, 135905 D, Sandrine Borges da Silva - DP.
+ASPOFG TPAA, [número] D, [nome] - DP.
 
-ASPOFG TPAA, 135917 H, Viviana Filipa Monteiro Rebelo Soares - CFMTFA.
+ASPOFG TPAA, [número] H, [nome] - CFMTFA.
 
-ASPOFG TPAA, 135943 G, João Paulo Pereira Bastos Antunes - BALUM (*).
+ASPOFG TPAA, [número] G, [nome] - BALUM (*).
 
-ASPOFG TPAA, 135908 J, Valter Franco da Silva - DFFA.
+ASPOFG TPAA, [número] J, [nome] - DFFA.
 
-ASPOFG TPAA, 135919 D, Ana Rita Barroso Ponces - BA1.
+ASPOFG TPAA, [número] D, [nome] - BA1.
 
-ASPOFG TPAA, 135906 B, Maria Luísa Santos Arteiro - BA5
+ASPOFG TPAA, [número] B, [nome] - BA5
 
-ASPOFG TPAA, 135942 J, Cláudia Patricia Correia Amoedo -COFA.
+ASPOFG TPAA, [número] J, [nome] -COFA.
 
-ASPOFG TPAA, 135911 J, Raquel Sofia de Brito Ramos Cardoso -COFA.
+ASPOFG TPAA, [número] J, [nome] -COFA.
 
-ASPOFG TPAA, 135912 G, Ivo André Trindade Fonseca - DFFA.
+ASPOFG TPAA, [número] G, [nome] - DFFA.
 
-ASPOFG TPAA, 135913 E, Sandrina Cardoso Ferreira - DFFA.
+ASPOFG TPAA, [número] E, [nome] - DFFA.
 
-ASPOFG TPAA, 135910 L, Tito Gonçalo Henriques Pedroso - DA.
+ASPOFG TPAA, [número] L, [nome] - DA.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 2008, com excepção dos militares indicados com asterisco, que contam a antiguidade desde 15 de Agosto de 2008 e os efeitos administrativos desde 1 de Setembro de 2008.
 

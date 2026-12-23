@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 233/2005
 
-Deliberação n.º 233/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 23 de Dezembro de 2004, nos termos do n.º 1 do artigo 141.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é revogada a deliberação do conselho directivo deste Instituto de 9 de Setembro de 2004, considerando-se consequentemente anulado o acto publicado no Diário da República, 2.ª série, n.º 233, de 2 de Outubro de 2004 (deliberação n.º 1204/2004), na parte respeitante a Ana Maria Rego Gormicho Simões Duarte.
+Deliberação n.º 233/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 23 de Dezembro de 2004, nos termos do n.º 1 do artigo 141.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é revogada a deliberação do conselho directivo deste Instituto de 9 de Setembro de 2004, considerando-se consequentemente anulado o acto publicado no Diário da República, 2.ª série, n.º 233, de 2 de Outubro de 2004 (deliberação n.º 1204/2004), na parte respeitante a [nome].
 
 31 de Janeiro de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

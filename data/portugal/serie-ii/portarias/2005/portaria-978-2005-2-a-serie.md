@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TODCI:
 
 Major:
 
-CAP TODCI Q 040458-G, João António Rendas Graça, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 049926-K, Jorge Manuel Jesus dos Santos, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 049966-J, Jorge Manuel Fragoso Dias da Silva, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 059751-B, Rui Manuel Dias da Silva, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
 Preenchem as vagas em aberto no respectivo quadro especial criadas pelo despacho n.º 32/05/A, de 29 de Julho, do CEMFA.
 

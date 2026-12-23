@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Regulamento de Funcionamento das Piscinas Descobertas da Freguesia de Arega
 
 Nota justificativa
 
-A prática de atividades físicas e desportivas constitui um importante fator de equilíbrio, bem-estar e desenvolvimento dos cidadãos, sendo indispensável ao funcionamento harmonioso da sociedade. A prática de atividades físicas e desportivas é reconhecida como um elemento fundamental de educação, cultura e vida social do cidadão, proclamando-se o interesse e direito à sua prática. A administração e gestão das Piscinas Descobertas de Arega rege-se pelos seguintes princípios orientadores: Focalização nos utentes; Melhoria contínua da organização; Abordagem da gestão como um sistema e por processos; Abordagem às tomadas de decisão baseada em factos. De modo que a sua utilização se processe de uma forma correta e racional, torna-se essencial a existência de um conjunto de normas e princípios a que deve obedecer essa utilização. Assim, no uso da competência prevista nos artigos 112.º e 241.º da Constituição da República, nos artigos 135.º a 139.º do Código do Procedimento Administrativo, na alínea k), do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o presente Regulamento de Funcionamento Interno da Piscina Descoberta da Freguesia de Arega.
+A prática de atividades físicas e desportivas constitui um importante fator de equilíbrio, bem-estar e desenvolvimento dos cidadãos, sendo indispensável ao funcionamento harmonioso da sociedade. A prática de atividades físicas e desportivas é reconhecida como um elemento fundamental de educação, cultura e vida social do cidadão, proclamando-se o interesse e direito à sua prática. A administração e gestão das Piscinas Descobertas [nome] rege-se pelos seguintes princípios orientadores: Focalização nos utentes; Melhoria contínua da organização; Abordagem da gestão como um sistema e por processos; Abordagem às tomadas de decisão baseada em factos. De modo que a sua utilização se processe de uma forma correta e racional, torna-se essencial a existência de um conjunto de normas e princípios a que deve obedecer essa utilização. Assim, no uso da competência prevista nos artigos 112.º e 241.º da Constituição da República, nos artigos 135.º a 139.º do Código do Procedimento Administrativo, na alínea k), do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o presente Regulamento de Funcionamento Interno da Piscina Descoberta da Freguesia de Arega.
 
 ### CAPÍTULO I — PRINCÍPIOS GERAIS DE ORIENTAÇÃO
 

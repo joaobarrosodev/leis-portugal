@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1515/2024
 
-A XVIII Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, reconduzir como seus delegados, para a Região Autónoma dos Açores, o juiz de direito Dr. José Emanuel Guimarães Freitas e, para a Região Autónoma da Madeira, o juiz de direito Dr. Alexandre Leonel Cordeiro Azadinho.
+A XVIII Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, reconduzir como seus delegados, para a Região Autónoma dos Açores, o juiz de direito Dr. [nome] e, para a Região Autónoma da Madeira, o juiz de direito Dr. [nome].
 
 Os efeitos da recondução retroagem à data imediatamente seguinte da cessação das funções que desempenharam no âmbito da XVII Comissão Nacional de Eleições.
 

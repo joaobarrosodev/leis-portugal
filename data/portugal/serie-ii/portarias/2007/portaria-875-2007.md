@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2808575:por
 title: Portaria n.º 875/2007
 short_title: null
-summary: Nomeação do tenente-coronel ENGEL (060156-L) Cipriano Fernando Mendes Figueiredo
+summary: Nomeação do tenente-coronel ENGEL ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ validation:
 
 # Portaria n.º 875/2007
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do tenente-general adjunto do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, nomear o tenente-coronel ENGEL (060156-L) Cipriano Fernando Mendes Figueiredo, para o cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, acumulando com idênticas funções em Camberra, Austrália, e em Jacarta, República da Indonésia, em substituição do capitão-de-mar-e-guerra Fuzileiro (200672) José António Ruivo, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do tenente-general adjunto do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, nomear o tenente-coronel ENGEL ([número]) [nome], para o cargo de adido de defesa junto da Embaixada de Portugal em Díli, Timor-Leste, acumulando com idênticas funções em Camberra, Austrália, e em Jacarta, República da Indonésia, em substituição do capitão-de-mar-e-guerra Fuzileiro ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

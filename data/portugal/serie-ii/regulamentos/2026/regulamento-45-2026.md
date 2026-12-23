@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,9 +135,9 @@ d) A qualquer pessoa singular a quem, por decisão judicial ou administrativa da
 
 1 - A atribuição do apoio ao Incentivo à Natalidade implica que as candidaturas satisfaçam as seguintes condições:
 
-a) Que a gestante seja residente no Salão;
+a) Que a gestante seja residente no [morada];
 
-b) Que a criança seja residente no Salão;
+b) Que a criança seja residente no [morada];
 
 c) Que a criança resida efetivamente com o(s) progenitor(es), familiares ou outrem que possuam a sua guarda;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão a publicação inserta no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2024, [Aviso n.º 11549/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11549-2024-867563296), retifica-se que onde se lê:
 
-"Rita Ferreira Veloso - 15,85"
+"[nome] - 15,85"
 
 deve ler-se:
 
-"Rita Ferreira Veloso - 13,85"
+"[nome] - 13,85"
 
 5 de junho de 2024. - A Diretora da Área de Gestão de Recursos Humanos, Maria Adelaide Oliveira Canas.
 

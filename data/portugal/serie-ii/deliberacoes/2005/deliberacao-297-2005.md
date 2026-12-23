@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 297/2005. - Por deliberação do conselho de administração de 2 de Fevereiro de 2005:
 
-Rita Marisa dos Santos Rodrigues, auxiliar de acção médica do quadro deste Hospital - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 14 de Março de 2005.
+[nome], auxiliar de acção médica do quadro deste Hospital - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 14 de Março de 2005.
 
 18 de Fevereiro de 2005. - O Vogal Executivo, Pedro Roldão.

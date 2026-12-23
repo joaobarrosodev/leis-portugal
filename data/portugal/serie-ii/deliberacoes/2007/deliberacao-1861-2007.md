@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1346100:por
 title: Deliberação n.º 1861/2007
 short_title: null
-summary: Recondução de Luís Gabriel de Andrade Moniz no cargo de director do serviço de ginecologia
+summary: Recondução de [nome] no cargo de director do serviço de ginecologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1861/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, Luís Gabriel de Andrade Moniz, chefe de serviço de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi reconduzido no cargo de director de serviço de ginecologia, pelo período de mais três anos, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos reportados a 18 de Dezembro de 2006.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, [nome], chefe de serviço de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi reconduzido no cargo de director de serviço de ginecologia, pelo período de mais três anos, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos reportados a 18 de Dezembro de 2006.
 
 5 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

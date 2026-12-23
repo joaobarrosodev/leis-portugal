@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,7 +322,7 @@ Plano de estudos
 | Psicologia da Criança, Adolescente e Adulto | CSHE | Semestral | 56 | 22 - T:11; S:11 | 2 | - |
 | Radiologia e Imagiologia | CMC | Semestral | 42 | 22 -T:11; TP:11 | 1,5 | - |
 | Desenvolvimento da Dentição | CMC | Semestral | 84 | 30 - T:5; S:25 | 3 | - |
-| Efeitos Iatrogénicos do Tratamento Ortodôntico | CMC | Semestral | 42 | 14 - S:14 | 1,5 | - |
+| Efeitos [nome] | CMC | Semestral | 42 | 14 - S:14 | 1,5 | - |
 | Diagnóstico e Plano de Tratamento III | CMC | Semestral | 56 | 22- S:22 | 2 | - |
 | Técnica Ortodôntica III | CMC | Semestral | 84 | 44 - TP:22; S:22 | 3 | - |
 | Medicina Dentária Baseada na Evidência | CDPC | Semestral | 42 | 22 - T:15; PL:7 | 1,5 | - |
@@ -338,7 +340,7 @@ Plano de estudos
 | Metodologias de Investigação | CDPC | Semestral | 56 | 22 - T:15; PL:7 | 2 | - |
 | Biomateriais Ortodônticos | CRO | Semestral | 56 | 22 - T:11; S:11 | 2 | - |
 | Etiologia e Epidemiologia da Má Oclusão | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |
-| Necessidade de Tratamento Ortodôntico | CMC | Semestral | 42 | 22 - TP:11; S:11 | 1,5 | - |
+| Necessidade de Tratamento [nome] | CMC | Semestral | 42 | 22 - TP:11; S:11 | 1,5 | - |
 | Tratamento Ortodôntico Interdisciplinar I | CMC | Semestral | 56 | 22 - T:4; S:18 | 2 | - |
 | Diagnóstico e Plano de Tratamento IV | CMC | Semestral | 56 | 22- S:22 | 2 | - |
 | Técnica Ortodôntica IV | CMC | Semestral | 84 | 44 - TP:22; S:22 | 3 | - |
@@ -354,7 +356,7 @@ Plano de estudos
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) |
 | Fisiologia e Fisiopatologia do Sistema Estomatognático | CMFP | Semestral | 42 | 22 - T:4; S:18 | 1,5 | - |
 | Análise do Crescimento e Tratamento | CMC | Semestral | 42 | 22 - T:2; TP:20 | 1,5 | - |
-| Efeito a Longo Prazo do Tratamento Ortodôntico | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |
+| Efeito a Longo Prazo do Tratamento [nome] | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |
 | Tratamento Ortodôntico Interdisciplinar II | CMC | Semestral | 56 | 44 - T:8; S:36 | 2 | - |
 | Seminários de Avaliação do Tratamento I | CMC | Semestral | 56 | 44 - S:44 | 2 | - |
 | Literatura Ortodôntica III | CMC | Semestral | 42 | 22 - S:22 | 1,5 | - |
@@ -369,7 +371,7 @@ Plano de estudos
 | Total | Contacto |  |  |  |  |  |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) |
 | Genética | CMFP | Semestral | 28 | 22 - T:20; PL:2 | 1 | - |
-| Fendas Orofaciais e Anomalias Craniofaciais | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |
+| Fendas [nome] | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |
 | Saúde, Higiene e Segurança | CDPC | Semestral | 28 | 22 - T:4; S:18 | 1 | - |
 | Deontologia, Gestão e Administração | CSHE | Semestral | 42 | 22 - T:6; S:16 | 1,5 | - |
 | Tratamento Ortodôntico Interdisciplinar III | CMC | Semestral | 42 | 22 - T:2; S:20 | 1,5 | - |

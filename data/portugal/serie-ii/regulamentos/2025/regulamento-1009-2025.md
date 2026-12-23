@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -661,7 +663,7 @@ Todos os cálculos aqui apresentados baseiam-se em dados objetivos quanto aos cu
 
 Para termos uma base de cálculo rigorosamente científica, teria de existir uma equipa de especialistas que observasse o comportamento de cada técnico, o desempenho dos programas informáticos, etc., as vezes necessárias para conseguir padronizar os tempos de execução de cada tarefa numa distribuição probabilística. Ora, tal procedimento levaria a um arrastar de processos e a uma escalada nos custos que contrariam qualquer princípio de bom senso e de proporcionalidade, uma vez que o custo de tal método seria incomensuravelmente superior ao seu benefício. Neste caso, parece, preferível utilizar métodos mais simplificados (mas nem por isso menos válidos) de aferição dos tempos de execução das subtarefas que contribuem para a tarefa ou ato a ser tributado.
 
-29 de julho de 2025. - O Presidente da Câmara Manoel Batista Calçada Pombal
+29 de julho de 2025. - O Presidente da Câmara [nome]
 
 (2) Parece-nos que Vasques (2008) tem toda a razão quando afirma que a expressão utilizada não é feliz, uma vez que o legislador quer significar utilização privativa e não utilização privada.
 

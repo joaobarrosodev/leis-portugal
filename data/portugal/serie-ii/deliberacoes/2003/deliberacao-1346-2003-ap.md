@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1346/2003 - AP. - Por deliberação de 7 de Agosto de 2003 do conselho de administração do Hospital do Conde do Bracial:
 
-João Fernando Castro Costa - nomeado provisoriamente, após concurso externo de ingresso, técnico de 2.ª classe, área de radiologia, do quadro de pessoal do Hospital do Conde do Bracial, produzindo a posse efeitos, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º, do Código do Procedimento Administrativo, à data de início de funções (30 de Agosto de 2003). (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado provisoriamente, após concurso externo de ingresso, técnico de 2.ª classe, área de radiologia, do quadro de pessoal do Hospital do Conde do Bracial, produzindo a posse efeitos, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º, do Código do Procedimento Administrativo, à data de início de funções (30 de Agosto de 2003). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Agosto de 2003. - O Administrador-Delegado, Varandas de Sousa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1898/2002 - AP. - Por deliberação do conselho de administração do Hospital do Montijo de 21 de Agosto de 2002:
 
-Ana Paula Parreira Figueiredo, assistente de medicina interna - autorizada a progressão na carreira para assistente graduada, após aprovação em concurso de habilitação ao grau de consultor da carreira médica hospitalar, com efeitos a partir da data da publicação da lista de classificação final (17 de Maio de 2002).
+[nome], assistente de medicina interna - autorizada a progressão na carreira para assistente graduada, após aprovação em concurso de habilitação ao grau de consultor da carreira médica hospitalar, com efeitos a partir da data da publicação da lista de classificação final (17 de Maio de 2002).
 
 29 de Agosto de 2002. - A Administradora-Delegada, Ana Maria Nunes.

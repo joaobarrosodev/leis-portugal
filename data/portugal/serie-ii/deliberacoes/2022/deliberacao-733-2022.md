@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 733/2022
 
-Considerando que a [Deliberação n.º 36/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/36-2018-114501489), publicada na 2.ª série do Diário da República, n.º 7, de 10 de janeiro de 2018, o Conselho Regulador da ERC - Entidade Reguladora para a Comunicação Social, ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 17 de janeiro, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, delegou no Dr. Rui Eugénio Varão Mouta, técnico superior da ERC, nomeado em regime de comissão de serviços como Diretor do Departamento Jurídico da ERC, com possibilidade de subdelegação:
+Considerando que a [Deliberação n.º 36/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/36-2018-114501489), publicada na 2.ª série do Diário da República, n.º 7, de 10 de janeiro de 2018, o Conselho Regulador da ERC - Entidade Reguladora para a Comunicação Social, ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 17 de janeiro, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, delegou no Dr. [nome], técnico superior da ERC, nomeado em regime de comissão de serviços como Diretor do Departamento Jurídico da ERC, com possibilidade de subdelegação:
 
 a) "Os poderes para a prática de todos os atos necessários à instrução dos processos em curso no Departamento Jurídico, incluindo a convocatória e a condução da audiência de conciliação e a inquirição de testemunhas, bem como os necessários ao indeferimento liminar de requerimentos não identificados e daqueles cujo pedido seja ininteligível ou omisso, e ainda os necessários ao conhecimento das questões prévias dos processos e respetiva decisão e os necessários ao arquivamento e ao indeferimento de queixas em casos de manifesta simplicidade, nomeadamente, por manifesta incompetência da ERC, por manifesta ilegitimidade do requerente e por manifesta simplicidade do pedido;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23900/2025/2](https://diari
 
 Em «3) BEP OE202312/0513», onde se lê:
 
-«Filippe Clemente, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
 
 deve ler-se:
 
-«Felippe Clemente, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
 
 24 de novembro de 2025. - O Presidente do Conselho Diretivo, António Rua.
 

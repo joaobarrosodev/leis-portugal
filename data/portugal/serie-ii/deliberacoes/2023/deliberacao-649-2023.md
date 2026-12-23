@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Nomeação na categoria de assessor, ramo de nutrição
 
-Na sequência de procedimento concursal comum, cujo aviso de abertura ([Aviso n.º 1003/2023](https://diariodarepublica.pt/dr/detalhe/aviso/1003-2023-206157952)), foi publicado no Diário da República, 2.ª série, n.º 11, de 16 de janeiro de 2023 e [Declaração de Retificação n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/69-2023-206563275), publicado no Diário da República, 2.ª série, n.º 19, de 26 de janeiro de 2023, e após deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 22 de maio de 2023, é nomeada na primeira posição remuneratória da categoria de assessor, ramo de nutrição, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., a técnica superior de saúde Rute Sá Pereira Lopes Ferreira Azevedo, com efeitos à data da publicação deste aviso.
+Na sequência de procedimento concursal comum, cujo aviso de abertura ([Aviso n.º 1003/2023](https://diariodarepublica.pt/dr/detalhe/aviso/1003-2023-206157952)), foi publicado no Diário da República, 2.ª série, n.º 11, de 16 de janeiro de 2023 e [Declaração de Retificação n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/69-2023-206563275), publicado no Diário da República, 2.ª série, n.º 19, de 26 de janeiro de 2023, e após deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 22 de maio de 2023, é nomeada na primeira posição remuneratória da categoria de assessor, ramo de nutrição, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., a técnica superior de saúde [nome], com efeitos à data da publicação deste aviso.
 
 25 de maio de 2023. - O Presidente do Conselho de Administração, Dr. António Franklim Ribeiro Ramos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1584/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 10 de Outubro de 2003:
 
-Maria Madalena Henriques Cardoso Freitas, assistente administrativa especialista do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, tesoureira, escalão 1, índice 250, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], assistente administrativa especialista do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, tesoureira, escalão 1, índice 250, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 22 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

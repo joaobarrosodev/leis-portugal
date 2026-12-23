@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,88 +101,22 @@ Nestes termos, atendendo ao disposto no n.º 9 do artigo 14.º do [Decreto-Lei n
 
 1 - Designar, como consultores do PESSOAS 2030, em regime de comissão de serviço, com remuneração fixada de acordo com a experiência e os conhecimentos de cada um, nomeadamente na área dos fundos europeus, os seguintes trabalhadores:
 
-a) Diogo Filipe Nunes do Espírito Santo, nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior;
+a) [nome], nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior;
 
-b) Margarida Rodrigues Camacho, nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior;
+b) [nome], nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior;
 
-c) Paulo Diogo Ferreira, nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior.
+c) [nome], nível remuneratório 21 da tabela remuneratória única, referente à carreira geral de técnico superior.
 
 2 - Os ora designados possuem o perfil, a experiência e os conhecimentos adequados à prossecução das atribuições e dos objetivos do PESSOAS 2030, bem como reconhecida aptidão para o exercício das funções neste Programa, conforme evidenciado pelas notas curriculares anexas à presente deliberação, da qual fazem parte integrante.
 
 3 - A presente designação produz efeitos a 1 de outubro de 2026 e tem a duração de dois anos, renováveis por iguais períodos, tendo como limite o quadro financeiro plurianual vigente à presente data (Portugal 2030).
 
-22 de setembro de 2026. - A Presidente da Comissão Diretiva do Programa Temática Demografia, Qualificações e Inclusão (PESSOAS 2030), Ana Coelho.
+22 de setembro de 2026. - A Presidente da Comissão Diretiva do Programa Temática Demografia, Qualificações e Inclusão (PESSOAS 2030), [nome].
 
 ANEXOS
 
 Notas curriculares
 
-Dados Pessoais:
-
-Nome: Diogo Filipe Nunes do Espírito Santo.
-
-Data de Nascimento: [data].
-
-Habilitações Académicas:
-
-2011-2013 | Mestrado em Contabilidade, Fiscalidade e Finanças Empresariais, ISEG - Instituto Superior de Economia e Gestão;
-
-2007-2011 | Licenciatura em Gestão, ISEG - Instituto Superior de Economia e Gestão;
-
-2025 | Certificado de Competências Pedagógicas (CCP), IEFP.
-
-Experiência Profissional:
-
-Março 2025 - atual | Técnico de Análise e Acompanhamento de Projetos do Programa Demografia, Qualificações e Inclusão (PESSOAS 2030), através das empresas Reditus, Lda. e BSO Consulting, Lda.;
-
-Março 2022 - março 2025 | Co-Fundador e CEO na Corphoenix Agência de Marketing;
-
-Setembro 2019 - julho 2024 | Prestador de Serviços de Auditoria e Analista de Projetos na António Bernardo e Associados - Sociedade de Auditores, Lda.; Outubro 2016 - agosto 2019 | Controller Financeiro na Right Co, Lda.;
-
-Outubro 2015 - setembro2016 | Controller Gestão na Fnac Portugal.
-
-Dados Pessoais:
-
-Nome: Margarida Rodrigues Camacho.
-
-Data de Nascimento: [data].
-
-Habilitações Académicas:
-
-2016-2019 | Licenciatura em Gestão de Empresas, ISAL - Instituto Superior de Administração e Línguas, Madeira.
-
-Experiência Profissional:
-
-Setembro 2024 - atual | Técnico de Análise e Acompanhamento de Projetos do Programa Demografia, Qualificações e Inclusão (PESSOAS 2030), através das empresas Solidnetworks - Business Consulting, Lda., Idóneos, Lda. e Reditus S. A.;
-
-Novembro 2023 - setembro 2024 | Talent Manager, através da empresa Lindit;
-
-Maio 2023 - agosto 2023 | Técnico de Análise e Acompanhamento de Projetos do Programa Operacional de Inclusão Social e Emprego (POISE) - Programa Escolhas, através da empresa Idóneos, Lda.;
-
-Janeiro 2022 - abril 2023 | Técnico de Análise e Acompanhamento de Projetos no Alto Comissariado para as Migrações - FAMI, através das empresas Egor Portugal - Consultores Internacionais de Sistemas Humanos e Formação, Lda. e Idóneos, Lda.;
-
-Dezembro 2019 - dezembro 2021 | Consultora de Projetos de Incentivos, Previsão Dinâmica, Lda.;
-
-Janeiro 2020 - dezembro 2021 | Gestora Financeira, Clínica Monumental Lido, Lda.;
-
-Outubro 2015 - novembro 2019 | Assistente de Contabilidade, Previsão Dinâmica, Lda.
-
-Dados Pessoais:
-
-Nome: Paulo Diogo Ferreira.
-
-Data de Nascimento: [data].
-
-Habilitações Académicas:
-
-2021-2022 | Pós-Graduação em Ciência Política e Relações Internacionais - FCSH - Universidade Nova de Lisboa;
-
-2017-2020 | Licenciatura em Ciência Política - ISCTE - Instituto Universitário de Lisboa.
-
-Experiência Profissional:
-
-Outubro de 2024 a setembro de 2026: Analista de fundos comunitários no Programa PESSOAS 2030, com responsabilidades que incluem a verificação físico-financeira de reembolsos, a análise de execução, elaboração de pareceres técnicos, contestações e análise de procedimentos de contratação pública, no domínio da qualificação inicial, através das empresas de trabalho temporário Reditus S.A e Solidnetworks - Business Consulting, Lda.;
-
-Dezembro 2023 a agosto de 2024: Gestor de Projetos na Unicenter Consultoria Empresarial com a responsabilidade de gestão de equipas e implementação de projetos na área da educação/formação e elaboração de projetos para financiamento comunitário; 2021 - Bolsa de iniciação à investigação - CICS.NOVA - Projeto YO&JUST.
+[…]
 
 320048506

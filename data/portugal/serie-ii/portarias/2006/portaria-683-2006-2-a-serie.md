@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais TABST:
 
 Alferes graduado em tenente:
 
-TEN TPAA 111911-H, Luís Manuel Marques Neves, COFA.
+TEN TPAA [número], [nome], COFA.
 
 Conta a antiguidade desde 1 de Outubro de 2004 e os efeitos administrativos desde 29 de Novembro de 2004.
 
 Preenche vaga em aberto no respectivo quadro.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do TEN TABST 120313-E, Jorge Manuel Rodrigues da Fonseca.
+Fica colocado na lista de antiguidade imediatamente à esquerda do TEN TABST [número], [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

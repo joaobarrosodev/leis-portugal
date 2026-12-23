@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ validation:
 
 # Deliberação n.º 290/2005
 
-Deliberação n.º 290/2005. - Nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 11.º do [Decreto-Lei n.º 48059](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48059-1967-400846), de 23 de Novembro de 1967, e considerando o disposto na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, por remissão do n.º 3 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho n.º 27 271/2004, de 3 de Dezembro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 30 de Dezembro de 2004, o conselho de administração do Hospital de Nossa Senhora da Ajuda - Espinho deliberou, em reunião de 18 de Fevereiro de 2005, subdelegar na vogal executiva do conselho de administração Rosa Maria Vieira da Cunha Pinto de Castro as seguintes competências:
+Deliberação n.º 290/2005. - Nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 11.º do [Decreto-Lei n.º 48059](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48059-1967-400846), de 23 de Novembro de 1967, e considerando o disposto na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, por remissão do n.º 3 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho n.º 27 271/2004, de 3 de Dezembro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 30 de Dezembro de 2004, o conselho de administração do Hospital de Nossa Senhora da Ajuda - Espinho deliberou, em reunião de 18 de Fevereiro de 2005, subdelegar na vogal executiva do conselho de administração [nome] as seguintes competências:
 
 1 - No âmbito da gestão interna de recursos humanos:
 

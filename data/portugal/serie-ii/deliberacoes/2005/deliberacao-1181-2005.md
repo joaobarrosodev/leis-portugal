@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1181/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 11 de Agosto de 2005:
 
-Carla Maria Martins Curinha, técnica profissional de 1.ª classe, remunerada pelo escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do mesmo quadro de pessoal, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], técnica profissional de 1.ª classe, remunerada pelo escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do mesmo quadro de pessoal, com efeitos reportados à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Amida Ussene Gandá, técnica profissional de 1.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], técnica profissional de 1.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

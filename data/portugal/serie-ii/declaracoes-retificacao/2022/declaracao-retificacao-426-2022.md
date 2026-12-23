@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Retifica o [Edital n.º 507/2022](https://diariodarepublica.pt/dr/detalhe/edital
 
 Onde se lê:
 
-«2.º Vogal Efetivo - Rita Susana Jordão Coelho Marques, Técnica Superior do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;»
+«2.º Vogal Efetivo - [nome], Técnica Superior do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;»
 
 deve ler-se:
 
-«2.º Vogal Efetivo - Rita Susana Jordão Coelho Marques, chefe da Divisão dos Serviços Académicos do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;»
+«2.º Vogal Efetivo - [nome], chefe da Divisão dos Serviços Académicos do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;»
 
 1 de abril de 2022. - A Presidente do Instituto Superior de Economia e Gestão, Prof.ª Doutora Clara Patrícia Costa Raposo.
 

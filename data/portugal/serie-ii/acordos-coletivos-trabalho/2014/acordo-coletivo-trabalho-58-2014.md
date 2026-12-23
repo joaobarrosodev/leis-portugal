@@ -4,8 +4,8 @@ id: pt:dre:25683002:por
 title: Acordo Coletivo de Trabalho n.º 58/2014
 short_title: null
 summary: Acordo coletivo de entidade empregadora pública sobre duração e organização do tempo de trabalho celebrado entre
-  o Centro de Oncologia dos Açores Prof. Doutor José Conde, com exceção dos trabalhadores inseridos nas carreiras específicas
-  de saúde, e o SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
+  o Centro de Oncologia dos Açores Prof. [nome], com exceção dos trabalhadores inseridos nas carreiras específicas de saúde,
+  e o SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 58/2014
 
-Acordo Coletivo de Entidade Empregadora Pública sobre Duração e Organização do Tempo de Trabalho celebrado entre o Centro de Oncologia dos Açores Prof. Doutor José Conde, com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, e o SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+Acordo Coletivo de Entidade Empregadora Pública sobre Duração e Organização do Tempo de Trabalho celebrado entre o Centro de Oncologia dos Açores Prof. [nome], com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, e o SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -101,7 +103,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente Acordo Coletivo de Entidade Empregadora Pública, abreviadamente designado por ACEEP ou simplesmente Acordo, aplica-se aos trabalhadores em regime de contrato de trabalho em funções públicas, filiados no SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, que exercem funções no Centro de Oncologia dos Açores Prof. Doutor José Conde, com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, doravante designada por Entidade Empregadora Pública.
+1 - O presente Acordo Coletivo de Entidade Empregadora Pública, abreviadamente designado por ACEEP ou simplesmente Acordo, aplica-se aos trabalhadores em regime de contrato de trabalho em funções públicas, filiados no SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, que exercem funções no Centro de Oncologia dos Açores Prof. [nome], com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, doravante designada por Entidade Empregadora Pública.
 
 2 - Para cumprimento do disposto na alínea g) do artigo 350.º do Anexo I - Regime, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, que aprovou o Regime de Contrato de Trabalho em Funções Públicas, doravante também designado por RCTFP, estima-se que serão abrangidos por este Acordo cerca de 12 trabalhadores.
 
@@ -455,7 +457,7 @@ Raúl Aguiar do Rego, Presidente do Conselho de Administração.
 
 Pela Associação Sindical:
 
-Orivaldo Manuel Bettencourt da Costa Chaves, na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 29 de abril de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 59/2014, a fl. 15 do livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1834/2004 - AP. - Por despacho do presidente do conselho de administração da Maternidade do Dr. Alfredo da Costa de 30 de Julho de 2004, proferido por competência delegada conforme a deliberação n.º 835/2004, publicada no Diário da República, 2.ª série, n.º 138, de 14 de Junho de 2004, e tendo sido considerada a urgente conveniência de serviço:
 
-Marta Celeste de Almeida de Sousa Pinto, enfermeira especialista em saúde materna e obstétrica, escalão 8, índice 285, do novo sistema retributivo, do quadro de pessoal do Hospital de São Bernardo, S. A., Setúbal - nomeada definitivamente enfermeira especialista de saúde materna e obstétrica, escalão 8, índice 285, do novo sistema retributivo, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com produção de efeitos a partir de 18 de Agosto de 2004.
+[nome], enfermeira especialista em saúde materna e obstétrica, escalão 8, índice 285, do novo sistema retributivo, do quadro de pessoal do Hospital de São Bernardo, S. A., Setúbal - nomeada definitivamente enfermeira especialista de saúde materna e obstétrica, escalão 8, índice 285, do novo sistema retributivo, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com produção de efeitos a partir de 18 de Agosto de 2004.
 
 30 de Julho de 2004. - O Presidente do Conselho de Administração, Jorge Branco.

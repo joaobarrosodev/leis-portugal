@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -296,7 +298,7 @@ A estrutura dos Serviços Municipais é constituída pelas seguintes unidades or
 
 1.5.4 - Subunidade de Cemitérios;
 
-1.5.5 - Subunidade do Museu da Baleia;
+1.5.5 - Subunidade do Museu [nome];
 
 1.5.6 - Subunidade de Parque de Viaturas.
 
@@ -1580,9 +1582,9 @@ f) Organizar e manter atualizados, em colaboração com a Divisão Administrativ
 
 g) Executar outras tarefas que se enquadrem no âmbito do serviço, sempre que superiormente solicitadas.
 
-###### Artigo 48.º — Subunidade do Museu da Baleia
+###### Artigo 48.º — Subunidade do Museu [nome]
 
-1 - À Subunidade do Museu da Baleia, compete:
+1 - À Subunidade do Museu [nome], compete:
 
 a) Preparar e propor estudos de índole etnográfica, cultural ou histórica sobre a atividade baleeira, especialmente no arquipélago da Madeira;
 

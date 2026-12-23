@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:884568024:por
 title: Deliberação n.º 1091/2024
 short_title: null
-summary: Nomeação da licenciada Sandra Mariza Letras Raposo Leite, em regime de substituição, como coordenadora da Unidade
-  de Expediente e Arquivo, na dependência hierárquica da Direção de Serviços do Património.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Expediente e Arquivo, na
+  dependência hierárquica da Direção de Serviços do Património.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Sandra Mariza Letras Raposo Leite, em regime de substituição, como Coordenadora da Unidade de Expediente e Arquivo, na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Expediente e Arquivo, na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Expediente e Arquivo, da AIMA, I. P., o cargo de dirigente intermédio de 3.º grau.
 
@@ -113,54 +115,6 @@ a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.p
 
 ## ANEXO — Nota Curricular
 
-I - Identificação - Sandra Mariza Letras Raposo Leite.
-
-II - Data e local de Nascimento - 28 de março de 1973 em Oeiras.
-
-III - Categoria profissional - Técnica Superior.
-
-IV - Habilitações Académicas:
-
-Atualmente a frequentar o Mestrado em Curadoria e Humanidades Digitais, na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, 2023/2025. Licenciada em Ciências da Informação e da Documentação pela Universidade Aberta, 2020.
-
-V - Atividade Profissional relevante: Desde 1 de dezembro de 2021 exerce as funções de Técnica Superior no Gabinete de Estudos, Planeamento e Formação - Núcleo de
-
-Documentação do Serviço de Estrangeiros e Fronteiras. Assistente Técnica, no Arquivo
-
-Histórico Ultramarino de 1 de setembro de 2021 a 30 de novembro de 2021; Assistente Operacional de Ação Educativa, na Câmara Municipal de Sintra, de 06 de outubro a 31 de agosto de 2021. Assistente de editores, na empresa Vasp - Distribuidora de Publicações, SA de 01 de julho de 2016 a outubro de 2020. Legal & Corporate Affairs Assistant, Assistente de Marketing e Assistente de Compliance, na empresa Novartis Farma, SA., de 01 de março de 2011 a 31 de maio de 2014. Entre outras funções representadas em outras empresas.
-
-VI - Formações relevantes:
-
-Formação - O Uso de Vocabulários Controlados na Organização e Gestão de Informação Sobre Património Cultural, pela BAD, em 2023.
-
-Webinar - Inteligência artificial e formação profissional, em 2023.
-
-Formação - Como fazer relatórios Estatísticos, pela BAD em 2023 14.º Congresso Nacional BAD, pela BAD, em 2023.
-
-Formação - Uma Europa Digital para os Cidadãos, pela Faculdade de Direito do Porto, em 2023. Conferência Rescaldo da Jurisprudência Proferida no ano de 2022 em Matéria de Contratação Pública, pela Faculdade de Direito da Universidade do Porto, em 2023.
-
-“2.ª Conferência Internacional de Gestão da Informação e Arquivos” (CIGIA), pela BAD, em 2023. Formação “Introdução à Segurança da Informação Classificada”, pelo Gabinete Nacional de Segurança, em 2022.
-
-Formação - Paleografia no Mundo Arquivístico, pela BAD, 2022.
-
-Formação - Reengenharia de Processos - Modelar para Otimizar Fluxos”, pela BAD, em 2022. Formação Aplicação da Lista Consolidada Para a Classificação e Avaliação da Informação Pública, pela BAD, em 2022.
-
-“1.º Encontro Nacional da Comunidade de Utilizadores da Plataforma CLAV”, pela DGLAB, em 2022.
-
-Formação - Passaporte para a Gestão de Documentos Eletrónicos e Preservação Digital, pela BAD, em 2022.
-
-Formação - Elaboração de Relatório de Avaliação de Documentos Acumulados, pela BAD, em 2022.
-
-Ciclo de Reflexões e Debates - Sistemas eletrónicos de gestão de documentos de arquivo: permuta de experiências, pela BAD, em 2022.
-
-Encontro Nacional Sobre Preservação Digital, pela BAD, em 2022.
-
-Webinar - “Como fazer um Guia de Arquivos”, pela BAD, em 2022.
-
-Estratégia e Modelos para Implementação de Serviços para Gestão de dados em Instituições de Investigação, pela BAD, em 2021.
-
-Formação - Descrição e Indexação nos Arquivos, pela BAD, em 2021.
-
-Entre outras.
+[…]
 
 317964338

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,15 +120,15 @@ e) Criar ações de formação para disseminar e partilhar essas práticas no co
 
 4 - Apresentar um relatório de execução do plano de ação até final de agosto de 2024;
 
-5 - Designar o Lic.º Hélder António Cacito Marto para Coordenador da equipa multidisciplinar, sendo para efeitos remuneratórios equiparado ao cargo de direção intermédia de 3.º grau;
+5 - Designar o Lic.º [nome] para Coordenador da equipa multidisciplinar, sendo para efeitos remuneratórios equiparado ao cargo de direção intermédia de 3.º grau;
 
 6 - Assim, a equipa multidisciplinar é constituída, a tempo parcial, pelos seguintes trabalhadores:
 
-Lic.º Carlos Eugénio Neves Simões;
+Lic.º [nome];
 
-Lic.ª Cláudia Margarida Monteiro Nabais Martins;
+Lic.ª [nome];
 
-Lic.ª Susana Machado Cordeiro de Castro.
+Lic.ª [nome].
 
 7 - A presente deliberação produz efeitos a 14/09/2023.
 

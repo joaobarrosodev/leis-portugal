@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 307/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Aldoar - R. R. E. de Serpa Pinto:
 
-Maria Alexandra Jesus Teixeira - início em 15 de Julho de 2003.
+[nome] - início em 15 de Julho de 2003.
 
 Centro de Saúde de Baião:
 
-Amélia Maria Oliveira Costa Rocha - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
 Centro de Saúde de Gondomar:
 
-Madalena Conceição Ramos Oliveira Santos - início em 15 de Julho de 2003.
+[nome] - início em 15 de Julho de 2003.
 
 Centro de Saúde de Negrelos:
 
-Carla Alice Coelho Ferreira - início em 14 de Julho de 2003.
+[nome] - início em 14 de Julho de 2003.
 
-Fernanda Ferreira Silva - início em 14 de Abril de 2003.
+[nome] - início em 14 de Abril de 2003.
 
 Centro de Saúde de Paços de Ferreira:
 
-Maria Augusta Dias Alves - início em 22 de Julho de 2003.
+[nome] - início em 22 de Julho de 2003.
 
 Centro de Saúde de Valongo:
 
-Adelaide Conceição Sousa Loureiro - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 15 de Janeiro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

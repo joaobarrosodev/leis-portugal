@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ c) Sendo o estudante menor, a pessoa que demonstre exercer o poder paternal ou t
 
 a) Boletim de candidatura, nos termos fixados pelo IUEM;
 
-b) Ficha ENES do ano civil em que a candidatura é apresentada: documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudos a que concorre;
+b) [nome] do ano civil em que a candidatura é apresentada: documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudos a que concorre;
 
 c) Documento de identificação;
 
@@ -224,7 +226,7 @@ b) Notificação de Deferimento emitida pela Direção Geral do Ensino Superior 
 
 6 - A candidatura é validada após o pagamento do emolumento de candidatura e submissão de toda a documentação solicitada para o efeito.
 
-7 - A entrega e o respetivo envio da Ficha ENES é obrigatório para a seriação/colocação e para efetivar matrícula.
+7 - A entrega e o respetivo envio da [nome] é obrigatório para a seriação/colocação e para efetivar matrícula.
 
 ###### Artigo 13.º — Emigrantes portugueses, familiares que com eles residam e lusodescendentes - Instrução do processo de candidatura
 
@@ -244,7 +246,7 @@ a) Documento comprovativo da situação de emigrante, de seu familiar ou de luso
 
 b) Quando concorrem com a titularidade do ensino secundário português:
 
-i) Ficha ENES do ano civil em que se está a candidatar; ii) documento comprovativo de conclusão do curso de ensino secundário.
+i) [nome] do ano civil em que se está a candidatar; ii) documento comprovativo de conclusão do curso de ensino secundário.
 
 c) Quando concorrem com a titularidade do diploma estrangeiro de curso de ensino secundário do respetivo país ou nele obtido:
 

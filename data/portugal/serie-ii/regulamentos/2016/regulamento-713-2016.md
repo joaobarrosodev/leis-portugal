@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -255,7 +257,7 @@ Largo S. Jorge - Caldas de São Jorge (1);
 
 Rua do Rio Uíma - Caldas de São Jorge (1);
 
-Rua Pe. António Inácio Costa e Silva - Pigeiros (1).
+Rua Pe. [nome] - Pigeiros (1).
 
 Canedo, Vale e Vila Maior:
 
@@ -325,7 +327,7 @@ Rua Central da Vergada (1);
 
 Alameda Alfredo Henriques (1).
 
-Nogueira da Regedoura:
+[nome]:
 
 Avenida S. Cristóvão (2);
 
@@ -351,7 +353,7 @@ Largo de Santo Isidoro (1).
 
 Sanguedo:
 
-Rua Pe. David Fernandes Coelho (2).
+Rua Pe. [nome] (2).
 
 Santa Maria da Feira, Travanca, Sanfins e Espargo:
 

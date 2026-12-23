@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2563130:por
 title: Deliberação n.º 2668/2008
 short_title: null
-summary: Acumulação de funções Alexandra André
+summary: Acumulação de funções [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, de 11 de Setembro de 2008:
 
-Maria Alexandra de Albuquerque André, Técnica de Diagnóstico e Terapêutica de 2.ª classe de Radiologia do quadro de pessoal residual deste Hospital, autorizada a acumulação de funções de 6 horas semanais no Instituto Superior de Tecnologia da Saúde de Coimbra, com efeitos a 11 de Setembro de 2008. (Isento de fiscalização do Tribunal de Contas)
+[nome], Técnica de Diagnóstico e Terapêutica de 2.ª classe de Radiologia do quadro de pessoal residual deste Hospital, autorizada a acumulação de funções de 6 horas semanais no Instituto Superior de Tecnologia da Saúde de Coimbra, com efeitos a 11 de Setembro de 2008. (Isento de fiscalização do Tribunal de Contas)
 
 29 de Setembro de 2008. - O Vogal do Conselho de Administração, Isabel Bento.

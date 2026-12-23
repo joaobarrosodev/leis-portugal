@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -568,7 +570,7 @@ d) Apoio à área dos idosos na resposta Centro de Dia: 20 (euro) por utente.
 
 3 - Os apoios definidos nas alíneas identificadas no número anterior, são cumuláveis, com um limite máximo por Instituição de 3.000 (euro).
 
-4 - A Associação Humanitária dos Bombeiros Voluntários de Góis beneficiará de um apoio extraordinário no montante de 3.000 (euro), dada a especificidade da sua atividade.
+4 - A Associação Humanitária dos Bombeiros Voluntários [nome] beneficiará de um apoio extraordinário no montante de 3.000 (euro), dada a especificidade da sua atividade.
 
 5 - Nos termos do n.º 1 do artigo 4.º da [Lei n.º 6/2020](https://diariodarepublica.pt/dr/detalhe/lei/6-2020-131338916), de 10 de abril, a atribuição dos apoios descritos nos artigos anteriores, é aprovada pelo Presidente da Câmara Municipal de Góis, com base na proposta apresentada pela Comissão de Gestão.
 
@@ -590,7 +592,7 @@ c) Declaração da Direção, sob compromisso de honra, em que seja evidenciado 
 
 ###### Artigo 47.º — Outros apoios a disponibilizar
 
-1 - São ainda disponibilizados os seguintes apoios às Instituições do Setor Social e Associação Humanitária dos Bombeiros Voluntários de Góis, acumuláveis com os descritos no artigo 45.º:
+1 - São ainda disponibilizados os seguintes apoios às Instituições do Setor Social e Associação Humanitária dos Bombeiros Voluntários [nome], acumuláveis com os descritos no artigo 45.º:
 
 a) Disponibilização de máscaras e equipamentos de proteção individual (EPI) destinados a funcionários e utentes, com um limite máximo de 10 máscaras por pessoa e 5 EPI por funcionário ao serviço;
 
@@ -760,11 +762,11 @@ Página da Internet: www.cm-gois.pt
 
 Correio eletrónico: goisesolidario@cm-gois.pt ou correio@cm-gois.pt
 
-Telefone: 235 770 110
+Telefone: [número]
 
 Serviço Municipal Proteção Civil: 235 770 117
 
-Telemóvel Ação Social: 961 349 683
+Telemóvel Ação Social: [número]
 
 ###### Artigo 66.º — Entrada em vigor
 

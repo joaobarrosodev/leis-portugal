@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,18 +91,18 @@ Por ter sido publicado com inexactidão o aviso n.º 15 426/2009, no Diário da 
 
 «Vogais efectivos:
 
-Dr. Pedro de Alexandre Ferreira Alves, chefe de divisão de Estratégia e Planeamento, que substituirá a presidente do júri nas suas faltas e impedimentos.
+Dr. [nome], chefe de divisão de Estratégia e Planeamento, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-Dr.ª Ana Palmira Gaspar Albino de Campos Cruz, directora do Departamento Administrativo e Financeiro.»
+Dr.ª [nome], directora do Departamento Administrativo e Financeiro.»
 
 deve ler-se:
 
 «Vogais efectivos:
 
-Dr.ª Ana Palmira Gaspar Albino de Campos Cruz, directora do Departamento Administrativo e Financeiro, que substituirá a presidente do júri nas suas faltas e impedimentos.
+Dr.ª [nome], directora do Departamento Administrativo e Financeiro, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-Dr. Carlos Manuel Almeida dos Reis, técnico superior da Divisão de Estratégia e Planeamento.»
+Dr. [nome], técnico superior da Divisão de Estratégia e Planeamento.»
 
-25 de Setembro de 2009. - O Presidenteda Câmara, Gil Nadais.
+25 de Setembro de 2009. - O [nome], [nome].
 
 302379598

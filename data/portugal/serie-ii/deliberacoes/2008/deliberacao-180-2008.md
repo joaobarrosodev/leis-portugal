@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Delegação de competências do conselho directivo do Instituto do Emprego e Formação Profissional, I. P., na directora do Departamento de Desenvolvimento Organizacional e Estratégico
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada Sara Maria Murta Ribeiro Lopes para, no âmbito das atribuições que incumbem ao Departamento de Desenvolvimento Organizacional e Estratégico que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada [nome] para, no âmbito das atribuições que incumbem ao Departamento de Desenvolvimento Organizacional e Estratégico que dirige:
 
 a) Autorizar a concessão de apoios financeiros aos trabalhadores do IEFP, I. P., até ao valor de (euro) 1 500, decorrente da participação em cursos de pós-graduação, de acordo com a regulamentação interna em vigor;
 

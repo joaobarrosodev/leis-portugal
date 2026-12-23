@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 9 de Março de 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 16844501 Carlos Filipe dos Santos Lopes - BtrAAA/BrigMec;
+Asp RC NIM [número] [nome] - BtrAAA/BrigMec;
 
-Asp RC NIM 13861103 Cláudia Raquel Sousa Silvério - BtrAAA/BrigMec;
+Asp RC NIM [número] [nome] - BtrAAA/BrigMec;
 
-Asp RC NIM 07442000 Carmina Ermelinda Gomes - HMP;
+Asp RC NIM [número] [nome] - HMP;
 
-Asp RC NIM 00264699 Hugo de Carvalho Osório Ribeiro de Figueiredo - DARH;
+Asp RC NIM [número] [nome] - DARH;
 
-Asp RC NIM 12287200 Hélder Rafael dos Santos Moreira - RTransp;
+Asp RC NIM [número] [nome] - RTransp;
 
-Asp RC NIM 04575001 Hugo Miguel Lajoso Camelo - RG 3;
+Asp RC NIM [número] [nome] - RG 3;
 
-Asp RC NIM 18630001 António Maximiano Cardoso Lucas - RAAA1;
+Asp RC NIM [número] [nome] - RAAA1;
 
-Asp RC NIM 12180898 Hélio Manuel Monteiro dos Reis - RI 14.
+Asp RC NIM [número] [nome] - RI 14.
 
-15 de Junho de 2010. - Por subdelegação do Exmo. COR TIR INF DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Ex.ª o GEN CEME, o Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
+15 de Junho de 2010. - Por subdelegação do Exmo. COR TIR INF DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Ex.ª o GEN CEME, o Chefe da Repartição, [nome], COR INF.
 
 204282287

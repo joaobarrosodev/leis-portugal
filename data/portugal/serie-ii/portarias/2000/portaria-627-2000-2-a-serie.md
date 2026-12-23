@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 627/2000 (2.ª série)
 
-Portaria n.º 627/2000 (2.ª série). - Louvo o coronel de infantaria NIM 35037062, Rui Martins Rodrigues, pela forma altamente competente e responsável como tem desempenhado as suas funções há mais de três anos, na inspecção responsável pela análise de programas de sistemas, dois dos quais como inspector-director.
+Portaria n.º 627/2000 (2.ª série). - Louvo o coronel de infantaria NIM [número], [nome], pela forma altamente competente e responsável como tem desempenhado as suas funções há mais de três anos, na inspecção responsável pela análise de programas de sistemas, dois dos quais como inspector-director.
 
 Oficial muito inteligente e com enormes qualidades de trabalho, possuidor de uma sólida formação profissional e de elevada cultura geral e militar, dotado de um forte espírito de bem servir, dedicou-se, totalmente, às suas funções, tendo sempre presente a dignificação das Forças Armadas e do Exército a que pertence.
 
@@ -93,10 +95,10 @@ De salientar, entre os diversos trabalhos realizados, pela qualidade das propost
 
 O conjunto de distintas qualidades humanas, morais e profissionais demonstradas foram importantes para a forma como soube adaptar-se e para o elevado desempenho no difícil e complexo cargo de inspector-director da análise de programas e sistemas.
 
-Por tudo o atrás exposto e pelo relacionamento franco e leal que estabeleceu com todos os que prestam serviço na IGFAR, o coronel Rui Rodrigues tornou-se credor deste público louvor e os seus serviços, dos quais resultaram lustre e honra para a IGFAR e para as Forças Armadas, devem ser considerados extraordinários, relevantes e distintos.
+Por tudo o atrás exposto e pelo relacionamento franco e leal que estabeleceu com todos os que prestam serviço na IGFAR, o coronel [nome] tornou-se credor deste público louvor e os seus serviços, dos quais resultaram lustre e honra para a IGFAR e para as Forças Armadas, devem ser considerados extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de infantaria NIM 35037062, Rui Martins Rodrigues.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de infantaria NIM [número], [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,13 +158,13 @@ validation:
 
 Deliberação n.º 1031/2005. - Nos termos e ao abrigo das disposições conjugadas do n.º 1 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), e do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, e tendo presente a distribuição de pelouros pelos seus membros constante da deliberação n.º 195/2005, de 27 de Janeiro, publicada no Diário da República, 2.ª série, n.º 35, de 18 de Fevereiro de 2005, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) deliberou:
 
-1 - Subdelegar, com a faculdade de subdelegar, no seu presidente, Dr. Rui Santos Ivo, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, relativamente ao pessoal sujeito ao regime da função pública ou com relação jurídica de emprego privado, a competência para a prática dos seguintes actos:
+1 - Subdelegar, com a faculdade de subdelegar, no seu presidente, Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, relativamente ao pessoal sujeito ao regime da função pública ou com relação jurídica de emprego privado, a competência para a prática dos seguintes actos:
 
 a) Autorizar pedidos de equiparação a bolseiro no País ou no estrangeiro, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, e do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 28 de Agosto;
 
 b) Autorizar as comissões gratuitas de serviço previstas no n.º 3 do despacho n.º 23/87, de 25 de Novembro, publicado no Diário da República, 2.ª série, n.º 7, de 9 de Janeiro de 1988.
 
-2 - Subdelegar, com a faculdade de subdelegar, no seu vice-presidente, Dr. António Faria Vaz, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, a competência para a prática dos seguintes actos:
+2 - Subdelegar, com a faculdade de subdelegar, no seu vice-presidente, Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, a competência para a prática dos seguintes actos:
 
 a) Autorizar a introdução no mercado de medicamentos de uso humano, bem como renovar estas autorizações, suspendê-las e revogá-las, nos termos do regime aprovado pelo [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção resultante do [Decreto-Lei n.º 249/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1993-380317), de 9 de Julho, do [Decreto-Lei n.º 209/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-1994-223070), de 6 de Agosto, do [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, do [Decreto-Lei n.º 291/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-1998-241415), de 17 de Setembro, do [Decreto-Lei n.º 242/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2000-560266), de 26 de Setembro, da [Lei n.º 84/2001](https://diariodarepublica.pt/dr/detalhe/lei/84-2001-375404), de 3 de Agosto, do [Decreto-Lei n.º 249/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2003-481731), de 11 de Outubro, do [Decreto-Lei n.º 90/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2004-223427), de 20 de Abril, e do [Decreto-Lei n.º 97/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2004-223178), de 23 de Abril;
 
@@ -172,7 +174,7 @@ c) Conceder autorizações de introdução de medicamentos no mercado mediante c
 
 d) Autorizar as alterações de rotulagem e do folheto informativo, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 101/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-1994-264965), de 19 de Abril, na redacção dada pelo [Decreto-Lei n.º 283/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2000-614350), de 10 de Novembro.
 
-3 - Subdelegar, com a faculdade de subdelegar, no seu vogal Dr. Manuel Martins das Neves Dias, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, relativamente a todos os funcionários do INFARMED com relação jurídica de emprego público, a competência para a prática dos seguintes actos:
+3 - Subdelegar, com a faculdade de subdelegar, no seu vogal Dr. [nome], nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do despacho de subdelegação de competências do Secretário de Estado da Saúde de 15 de Julho de 2005, relativamente a todos os funcionários do INFARMED com relação jurídica de emprego público, a competência para a prática dos seguintes actos:
 
 a) Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, para além dos limites fixados nos n.os 1 e 2 da mesma disposição legal e com observância do disposto no n.º 1 do artigo 30.º do mesmo diploma;
 

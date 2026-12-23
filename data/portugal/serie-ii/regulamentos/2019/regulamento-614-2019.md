@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -613,7 +615,7 @@ O presente Regulamento entra em vigor decorridos 15 dias úteis sobre a sua publ
 
 Para constar se lavrou o presente Regulamento e outros de igual teor que também vão ser afixados nos lugares públicos do estilo.
 
-E eu, Glória Rodrigues, secretária da Junta de Freguesia de São Pedro da Torre o subscrevi.
+E eu, [nome], secretária da Junta de Freguesia de São Pedro da Torre o subscrevi.
 
 9 de julho de 2019. - O Presidente da Junta, António Joaquim Dias.
 

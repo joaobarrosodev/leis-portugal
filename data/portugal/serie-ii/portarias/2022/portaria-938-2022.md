@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049423:por
 title: Portaria n.º 938/2022
 short_title: null
-summary: Louva e concede a Medalha de Defesa Nacional, 1.ª classe, à Dr.ª Maria Irene da Silva Paredes
+summary: Louva e concede a Medalha de Defesa Nacional, 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 938/2022
 
-Louvo, por proposta do Secretário de Estado da Defesa Nacional, a Dr.ª Maria Irene da Silva Paredes, pela forma extraordinariamente competente, profissional, dedicada e eficiente como desempenha as funções de técnica especialista no seu Gabinete.
+Louvo, por proposta do Secretário de Estado da Defesa Nacional, a Dr.ª [nome], pela forma extraordinariamente competente, profissional, dedicada e eficiente como desempenha as funções de técnica especialista no seu Gabinete.
 
 Dotada de relevantes qualidades profissionais e pessoais, de uma excecional capacidade de análise e de elevada competência técnico-profissional, revelou uma rápida adaptação às suas funções, executando-as de forma cuidada, rigorosa e ponderada, pugnando sempre pelo superior interesse nacional nas tarefas que desempenha.
 
 É de realçar que a sua vasta experiência profissional, incluindo funções de gestão e direção nas áreas da internacionalização e do investimento, aliadas às qualidades atrás referidas, tem permitido um relevante acompanhamento na monotorização da execução da Lei de Programação Militar, bem como no desenvolvimento de uma nova abordagem à estratégia de desenvolvimento da Base Tecnológica e Industrial de Defesa, atualizando-a em linha com o novo contexto estratégico internacional.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª Maria Irene da Silva Paredes, que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª [nome], que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 1.ª classe, à Dr.ª Maria Irene da Silva Paredes.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

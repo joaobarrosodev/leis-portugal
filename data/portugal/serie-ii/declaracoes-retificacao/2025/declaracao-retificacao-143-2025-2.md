@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 143/2025/2
 
-No Aviso, deste Município, n.º 3037/2025/2, publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro de 2025, onde se lê «António Pedro Rocha Gonçalves» deve ler-se «António Pedro Rocha Teixeira».
+No Aviso, deste Município, n.º 3037/2025/2, publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro de 2025, onde se lê «[nome]» deve ler-se «[nome]».
 
 31 de janeiro de 2025. - O Vereador, José Alexandre Coutinho Bastos de Pinho.
 

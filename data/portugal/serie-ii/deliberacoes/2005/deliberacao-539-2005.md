@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 539/2005
 
-Deliberação n.º 539/2005. - A firma Astra Alpha Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 539/2005. - A firma [nome], Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Vanticon, Comprimido Revestido, 20 mg, concedida em 1 de Julho de 1999, consubstanciada na autorização com os registos n.os 2951283, 2951382 e 2951481;
 

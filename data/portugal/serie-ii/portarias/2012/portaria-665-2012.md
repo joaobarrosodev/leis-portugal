@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 665/2012
 
-O Recolhimento de Santa Maria Madalena ou das Convertidas foi instituído em 1722 pelo Arcebispo de Braga D. Rodrigo de Moura Teles, para acolher «mulheres convertidas a Deus [...] arrependidas [...] dos seus erros».
+O Recolhimento de Santa Maria Madalena ou das Convertidas foi instituído em 1722 pelo Arcebispo de Braga [nome], para acolher «mulheres convertidas a Deus [...] arrependidas [...] dos seus erros».
 
 O edifício divide-se em dois pisos que se desenvolvem em torno de um pátio em forma de U, com as celas e as dependências de serviço. A fachada principal, onde se situam as entradas da capela e do recolhimento, é marcada pelo torreão retangular, possivelmente um acrescento de época posterior.
 

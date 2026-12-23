@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1085333046:por
 title: Deliberação n.º 461/2026
 short_title: null
-summary: Nomeação da assistente graduada de medicina geral e familiar Dr.ª Fabíola Manuela Oliveira Ferreira como assistente
-  graduada sénior de medicina geral e familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde
-  do Alto Minho, E. P. E.
+summary: Nomeação da assistente graduada de medicina geral e familiar Dr.ª [nome] como assistente graduada sénior de medicina
+  geral e familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Deliberação n.º 461/2026
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Medicina Geral e Familiar, aberto pelo [Aviso n.º 17563/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17563-2025-925084567), publicado no Diário da República, 2.ª série, n.º 135, de 16 de julho e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 12 de março de 2026, a Dr.ª Fabíola Manuela Oliveira Ferreira, Assistente Graduada de Medicina Geral e Familiar, é nomeada Assistente Graduada Sénior de Medicina Geral e Familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Medicina Geral e Familiar, aberto pelo [Aviso n.º 17563/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17563-2025-925084567), publicado no Diário da República, 2.ª série, n.º 135, de 16 de julho e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 12 de março de 2026, a Dr.ª [nome], Assistente Graduada de Medicina Geral e Familiar, é nomeada Assistente Graduada Sénior de Medicina Geral e Familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República.
 
 16 de março de 2026. - A Vogal Executiva do Conselho de Administração, Dr.ª Lúcia Silva Marinho.
 

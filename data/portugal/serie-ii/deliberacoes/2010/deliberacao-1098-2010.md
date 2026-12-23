@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Para os devidos efeitos foi igualmente autorizada a consulta às seguintes empre
 
 FDO - Construções, S. A.
 
-Construção Gabriel A. S. Couto, S. A.
+Construção [nome], S. A.
 
 Eusébio & Filhos, S. A.
 

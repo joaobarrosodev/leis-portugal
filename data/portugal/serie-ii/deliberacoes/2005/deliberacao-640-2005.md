@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Deliberação n.º 640/2005
 
-Deliberação n.º 640/2005. - Considerando que a sociedade Irmãos Faria, Lda., com sede social na Rua da Alegria, 347 a 349, 4000-044 Porto, é detentora do alvará de armazém de medicamentos especializados, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 866, de 20 de Outubro de 1975, para as instalações sitas na Rua da Alegria, 347 a 349, 4000-044 Porto;
+Deliberação n.º 640/2005. - Considerando que a sociedade [nome], Lda., com sede social na Rua da Alegria, 347 a 349, 4000-044 Porto, é detentora do alvará de armazém de medicamentos especializados, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 866, de 20 de Outubro de 1975, para as instalações sitas na Rua da Alegria, 347 a 349, 4000-044 Porto;
 
 Considerando que, em 11 de Julho de 2001, a sociedade remeteu a este Instituto o original do alvará com o registo n.º 866, de 20 de Outubro de 1975, e requereu o cancelamento do mencionado alvará de armazém de comércio de medicamentos, com fundamento na cessação da actividade acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 866, de 20 de Outubro de 1975, concedido à sociedade Irmãos Faria, Lda., para as instalações sitas na Rua da Alegria, 347 a 349, 4000-044 Porto, freguesia de Santo Ildefonso, concelho e distrito do Porto, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 866, de 20 de Outubro de 1975, concedido à sociedade [nome], Lda., para as instalações sitas na Rua da Alegria, 347 a 349, 4000-044 Porto, freguesia de Santo Ildefonso, concelho e distrito do Porto, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 19 de Abril de 2005. - Pelo Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

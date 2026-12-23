@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,14 +76,13 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1985533:por
-  label: "Exonerado o engenheiro Alderico dos Santos Machado, o engenheiro António José Portela da Costa Gouveia e a Dra.\
-    \ Elsa Maria Roncon Santos, pela RES.14/96IIS.07.03.1996.PCM, DR.IIS [57] de 07.03.1996\0\0"
+  label: "Exonerado o engenheiro [nome], o engenheiro [nome] e a Dra. [nome], pela RES.14/96IIS.07.03.1996.PCM, DR.IIS [57]\
+    \ de 07.03.1996\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/14-1996-1985533
   date: '1996-03-07'
 - type: amended_by
   target: pt:dre:3273804:por
-  label: "Exonerado o Eng. José Manuel da Costa Consiglieri Pedroso pela Res.20-A/97(2ªSÉRIE).1997.04.10.PCM, DR.iis [94]-3ºSupl\
-    \ de 1997.04.22\0\0"
+  label: "Exonerado o Eng. [nome] pela Res.20-A/97(2ªSÉRIE).1997.04.10.PCM, DR.iis [94]-3ºSupl de 1997.04.22\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/20-a-1997-3273804
   date: '1997-04-10'
 - type: amended_by

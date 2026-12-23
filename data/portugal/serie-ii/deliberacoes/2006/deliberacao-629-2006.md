@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 629/2006. - Por deliberação do conselho de administração deste Instituto de 21 de Março de 2006:
 
-António Mendes Coelho e Maria Filomena Ribeiro Monteiro, enfermeiros-chefes, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
+[nome], enfermeiros-chefes, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
 
-Jacinto Malva de Oliveira, enfermeiro-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 3 de Abril de 2006, pelo período de três meses.
+[nome], enfermeiro-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 3 de Abril de 2006, pelo período de três meses.
 
-António Alfonso Rodrigues Tavares, enfermeiro especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
 
-Andreia Patrícia Soares Barjona Gomes, Anunciação Ferreira Dionísio, Gonçalo Alexandre dos Santos Geraldo, Fernando Manuel Trindade Coelho Rego, Isaura Silva Pereira Rangel, Maria Conceição Brito Estevães, Maria Isabel Martins e Thea Sheila Charles, enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Abril de 2006, pelo período de três meses.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

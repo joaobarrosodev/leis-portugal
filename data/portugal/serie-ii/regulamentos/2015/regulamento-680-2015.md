@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ c) a última prestação, correspondente a 30 % após a conclusão da atividade 
 
 4 - Só podem fazer parte do processo de candidatura as atividades que se realizam no ano civil a que se reporta o apoio.
 
-5 - As candidaturas devem ser formalizadas pessoalmente, junto do Gabinete de Desporto da CMSC, ou por correio registado com aviso de receção para a Câmara Municipal de Santa Cruz, sita à praça Dr. João Abel de Freitas, 9100-157 Santa Cruz, nos prazos previstos no presente regulamento e devidamente acompanhadas dos seguintes documentos:
+5 - As candidaturas devem ser formalizadas pessoalmente, junto do Gabinete de Desporto da CMSC, ou por correio registado com aviso de receção para a Câmara Municipal de Santa Cruz, sita à praça Dr. [nome], 9100-157 Santa Cruz, nos prazos previstos no presente regulamento e devidamente acompanhadas dos seguintes documentos:
 
 a) Preenchimento do formulário de candidatura (anexo 2 ou 4) a que se candidata, disponível no site do município;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ José Alberto Pacheco Brito Dias, Presidente da Câmara Municipal de Pampilhosa 
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretario Nacional do SINTAP e José Joaquim Abraão, na qualidade de Secretário-Geral do SINTAP, ambos mandatários do SINTAP.
+[nome], na qualidade de Secretario Nacional do [nome], na qualidade de Secretário-Geral do SINTAP, ambos mandatários do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -628,9 +630,9 @@ José Alberto Pacheco Brito Dias, Presidente da Câmara Municipal de Pampilhosa 
 
 Pela Associação Sindical:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral e mandatário do SINTAP.
+[nome], na qualidade de Secretário-Geral e mandatário do SINTAP.
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP.
 
 Depositado em 17 de setembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 67/2015, a fls. 43 do livro n.º 1.
 

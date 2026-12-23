@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,6 +294,6 @@ Este Regulamento revoga o Regimento aprovado em 30 de novembro de 2006 e publica
 
 Este Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-24 de outubro de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+24 de outubro de 2013. - O Presidente, [nome], juiz conselheiro.
 
 207349717

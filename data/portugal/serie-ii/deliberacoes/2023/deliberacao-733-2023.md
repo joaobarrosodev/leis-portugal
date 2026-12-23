@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:215872973:por
 title: Deliberação n.º 733/2023
 short_title: null
-summary: Delegação de competências do conselho diretivo na presidente, Dr.ª Teresa Fernandes, no âmbito do Fundo Especial
-  de Segurança Social dos Profissionais da Área da Cultura
+summary: Delegação de competências do conselho diretivo na presidente, Dr.ª [nome], no âmbito do Fundo Especial de Segurança
+  Social dos Profissionais da Área da Cultura
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ De acordo com a Portaria n.º 417/2012, de 19 de dezembro, que aprovou os Estatu
 
 A deliberação n.º 08/2021, de 13 de maio de 2021, do Conselho Diretivo, procedeu à distribuição da gestão das áreas de atuação dos seus membros, ficando sob responsabilidade da Presidente, nos termos da alínea c) do ponto 1.1 "Os Fundos que funcionam junto do IGFSS, com exceção do Fundo Especial de Segurança Social dos Profissionais da Banca dos Casinos e do Fundo de Socorro Social";
 
-Assim, em reunião ordinária de 22 de junho de 2023, deliberou o Conselho Diretivo do IGFSS, IP, delegar na Presidente, Teresa Fernandes:
+Assim, em reunião ordinária de 22 de junho de 2023, deliberou o Conselho Diretivo do IGFSS, IP, delegar na Presidente, [nome]:
 
 1 - A competência para a gestão e administração do Fundo Especial de Segurança Social dos Profissionais da Área da Cultura, promovendo pela prática de todos os atos, designadamente os relacionados com a decisão das prestações, com faculdade de subdelegação.
 

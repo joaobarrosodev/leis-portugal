@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,55 +88,55 @@ Deliberação n.º 153/2005. - Por deliberação do conselho de administração 
 
 Prorrogado por mais seis meses a partir das datas indicadas o regime de horário acrescido concedido ao pessoal de enfermagem abaixo referido:
 
-Enfermeira-supervisora Maria Manuela Vieira Martins Borges - 23 de Janeiro de 2005.
+Enfermeira-supervisora [nome] - 23 de Janeiro de 2005.
 
-Enfermeiro-chefe Camilo Saraiva Meneses Areias - 23 de Janeiro de 2005.
+Enfermeiro-chefe [nome] - 23 de Janeiro de 2005.
 
-Enfermeira especialista Elisabete Conde Pinto Moura - 26 de Janeiro de 2005.
+Enfermeira especialista [nome] - 26 de Janeiro de 2005.
 
-Enfermeira-chefe Maria Amélia Dias Ferreira - 1 de Fevereiro de 2005.
+Enfermeira-chefe [nome] - 1 de Fevereiro de 2005.
 
-Enfermeiro-chefe Renato António Gomes Pinto - 1 de Fevereiro de 2005.
+Enfermeiro-chefe [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira especialista Margarida Maria Pereira Silva Cardoso - 1 de Fevereiro de 2005.
+Enfermeira especialista [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira especialista Maria Alice Correia Santos Cardoso Martins - 1 de Fevereiro de 2005.
+Enfermeira especialista [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Anabela Silva Guedes Coelho - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Cecília Conceição Arieira - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Etelberta Conceição Dores Nascimento Costa - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeiro graduado Fausto Manuel Gouveia Ferreira - 1 de Fevereiro de 2005.
+Enfermeiro graduado [nome] - 1 de Fevereiro de 2005.
 
-Enfermeiro graduado José António Sá Pinto Barros - 1 de Fevereiro de 2005.
+Enfermeiro graduado [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Eduarda Alves Pereira - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Emília Leite Araújo - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Judite Rodrigues Vidal - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Lúcia Machado Monteiro - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeiro graduado Rogério Luís Sampaio - 1 de Fevereiro de 2005.
+Enfermeiro graduado [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Sandra Adélia Santos Ferreira - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Sandra Cristina Carvalho Lopes Castro Ferreira - 1 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 1 de Fevereiro de 2005.
 
-Enfermeiro graduado Valdemar Gonçalves Mendes - 1 de Fevereiro de 2005.
+Enfermeiro graduado [nome] - 1 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Helena Silva Figueiredo Gomes Marques Freitas - 2 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 2 de Fevereiro de 2005.
 
-Enfermeira graduada Rosalina Rodrigues Fernandes Silva - 2 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 2 de Fevereiro de 2005.
 
-Enfermeira-chefe Maria Conceição Marques Ferreira - 4 de Fevereiro de 2005.
+Enfermeira-chefe [nome] - 4 de Fevereiro de 2005.
 
-Enfermeira graduada Isabel Maria Sousa Alves Pereira - 4 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 4 de Fevereiro de 2005.
 
-Enfermeira graduada Maria Helena Campo Branco - 4 de Fevereiro de 2005.
+Enfermeira graduada [nome] - 4 de Fevereiro de 2005.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

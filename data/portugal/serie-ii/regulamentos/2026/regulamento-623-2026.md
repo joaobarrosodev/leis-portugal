@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ d) Proporcionar um espaço seguro, acolhedor e adequado ao desenvolvimento infan
 
 ###### Artigo 3.º — Localização
 
-A Ludoteca funciona na Rua Henrique Maia, 52, Pedras Salgadas 5450-156 - Bornes de Aguiar.
+A Ludoteca funciona na Rua [morada], Pedras Salgadas [morada] - Bornes de Aguiar.
 
 ### CAPÍTULO II — FUNCIONAMENTO
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,25 +260,25 @@ O corpo docente responsável pelo Ciclo será composto pelos seguintes elementos
 
 Direção:
 
-Maria de Lurdes Afonso Lopes, Assistente Graduada de Pediatria Médica da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica.
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica.
 
 Formação Específica:
 
-Maria de Lurdes Afonso Lopes, Assistente Graduada de Pediatria Médica da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica;
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica;
 
-Catarina Sobral Blanco Limbert, Assistente Graduada de Pediatria Médica da ULS de São José,
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José,
 
 Professora Auxiliar de Pediatria da Nova Medical School/Faculdade de Ciências Médicas, Lisboa;
 
-Catarina da Encarnação Roque Diamantino, Assistente Graduada de Pediatria Médica da ULS de São José, Assistente Convidada de Pediatria da Nova Medical School/Faculdade de Ciências Médicas, Lisboa;
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Assistente Convidada de Pediatria da Nova Medical School/Faculdade de Ciências Médicas, Lisboa;
 
-Maria Júlia Calvo Galhardo, Assistente Graduada de Pediatria Médica da ULS de São José, Professora Auxiliar Convidada de Pediatria da Nova Medical School/Faculdade de Ciências Médicas, Lisboa;
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Professora Auxiliar Convidada de Pediatria da Nova Medical School/Faculdade de Ciências Médicas, Lisboa;
 
-Ana Laura Ganhão Fitas, Assistente Graduada de Pediatria Médica da ULS de São José, Assistente Convidada de Pediatria da Nova Medical Medical School/Faculdade de Ciências Médicas, Lisboa.
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Assistente Convidada de Pediatria da Nova Medical Medical School/Faculdade de Ciências Médicas, Lisboa.
 
-Luís Manuel Varandas, Assistente Graduado Sénior de Pediatria Médica, Responsável da Especialidade de Pediatria da ULS de São José - H. D. Estefânia, Professor Auxiliar de Pediatria da Nova Medical School/Faculdade de Ciências Médicas de Lisboa, e Professor Associado, UEI de Clínica das Doenças Tropicais, Instituto de Higiene e Medicina Tropical, UNL;
+[nome], Assistente Graduado Sénior de Pediatria Médica, Responsável da Especialidade de Pediatria da ULS de São José - [nome], Professor Auxiliar de Pediatria da Nova Medical School/Faculdade de Ciências Médicas de Lisboa, e Professor Associado, UEI de Clínica das Doenças Tropicais, Instituto de Higiene e Medicina Tropical, UNL;
 
-José António Silva Nunes, Assistente Graduado Sénior de Endocrinologia e Nutrição,
+[nome], Assistente Graduado Sénior de Endocrinologia e Nutrição,
 
 Responsável do Serviço de Endocrinologia, Diabetes e Metabolismo da ULS de São José - Hospital Curry Cabral, Professor Auxiliar Convidado de Endocrinologia da Nova Medical School/Faculdade de Ciências Médicas de Lisboa.
 
@@ -284,33 +286,33 @@ Formação Básica
 
 Imagiologia:
 
-Maria Rita Teixeira Cabrita Carneiro, Assistente Graduada de Imagiologia da ULS de São José;
+[nome], Assistente Graduada de Imagiologia da ULS de São José;
 
 Laboratório:
 
-Isaura Maria Quaresma Rodrigues, Assistente Graduada de Patologia Clínica da ULS de São José;
+[nome], Assistente Graduada de Patologia Clínica da ULS de São José;
 
 Bioquímica:
 
-Maria Paula Borges de Lemos Macedo, Professora Auxiliar com Agregação da Faculdade de Ciências Médicas de Lisboa, Professora Catedrática de Anatomofisiologia, e Coordenadora do Curso de Doutorado em Biomedicina da Universidade de Aveiro.
+[nome], Professora Auxiliar com Agregação da Faculdade de Ciências Médicas de Lisboa, Professora Catedrática de Anatomofisiologia, e Coordenadora do Curso de Doutorado em Biomedicina da Universidade de Aveiro.
 
 Genética:
 
-Maria Margarida Marques Neves Venâncio, Assistente Graduada de Genética Médica,
+[nome], Assistente Graduada de Genética Médica,
 
 Responsável da Especialidade de Genética Médica da ULS de São José;
 
 Epidemiologia:
 
-Daniel Virella Gomes - Assistente Graduado Sénior de Pediatria Médica da ULS de São José, Mestre em Epidemiologia.
+[nome] - Assistente Graduado Sénior de Pediatria Médica da ULS de São José, Mestre em Epidemiologia.
 
 Imunologia:
 
-Luís Miguel Borrego - Professor Auxiliar com Agregação, da Nova Medical School/Faculdade de Ciências Médicas de Lisboa.
+[nome] - Professor Auxiliar com Agregação, da Nova Medical School/Faculdade de Ciências Médicas de Lisboa.
 
 Investigação:
 
-João Pedro Marques Farela Neves - Assistente Graduado de Pediatria Médica da ULS de São José, Professor Auxiliar Convidado de Pediatria da Nova Medical School/Faculdade de Ciências Médicas de Lisboa.
+[nome] - Assistente Graduado de Pediatria Médica da ULS de São José, Professor Auxiliar Convidado de Pediatria da Nova Medical School/Faculdade de Ciências Médicas de Lisboa.
 
 f) Local e meios técnicos disponíveis
 
@@ -376,25 +378,25 @@ O Ciclo incluirá a realização e participação em trabalhos de natureza teór
 
 i) Constituição do júri de seleção
 
-Luís Manuel Varandas, Assistente Graduado Sénior de Pediatria, Responsável da Especialidade de Pediatria da ULS São José;
+[nome], Assistente Graduado Sénior de Pediatria, Responsável da Especialidade de Pediatria da ULS São José;
 
-Maria de Lurdes Afonso Lopes, Assistente Graduada de Pediatria da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica;
+[nome], Assistente Graduada de Pediatria da ULS de São José, Responsável da Unidade de Endocrinologia Pediátrica;
 
-Catarina Sobral Blanco Limbert, Assistente Graduada de Pediatria Médica da ULS de São José, Professora Associada de Pediatria da Faculdade de Ciências Médicas, Lisboa;
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Professora Associada de Pediatria da Faculdade de Ciências Médicas, Lisboa;
 
-José António Silva Nunes, Assistente Graduado Sénior de Endocrinologia e Nutrição, Responsável da Especialidade de Endocrinologia, Diabetes e Metabolismo da ULS de São José.
+[nome], Assistente Graduado Sénior de Endocrinologia e Nutrição, Responsável da Especialidade de Endocrinologia, Diabetes e Metabolismo da ULS de São José.
 
 j) Tipo de avaliação de conhecimentos
 
 A avaliação de conhecimentos será efetuada por júri de avaliação que será composto por:
 
-Luís Manuel Varandas, Assistente Graduado Sénior de Pediatria, Responsável da Especialidade de Pediatria da ULS São José;
+[nome], Assistente Graduado Sénior de Pediatria, Responsável da Especialidade de Pediatria da ULS São José;
 
-Maria de Lurdes Afonso Lopes, Assistente Graduada de Pediatria, Responsável da Unidade de Endocrinologia Pediátrica da ULS de São José;
+[nome], Assistente Graduada de Pediatria, Responsável da Unidade de Endocrinologia Pediátrica da ULS de São José;
 
-Catarina Sobral Blanco Limbert, Assistente Graduada de Pediatria Médica da ULS de São José, Professora Associada de Pediatria da Faculdade de Ciências Médicas, Lisboa;
+[nome], Assistente Graduada de Pediatria Médica da ULS de São José, Professora Associada de Pediatria da Faculdade de Ciências Médicas, Lisboa;
 
-José António Silva Nunes, Assistente Graduado Sénior de Endocrinologia e Nutrição, Responsável da Especialidade de Endocrinologia, Diabetes e Metabolismo da ULS de São José.
+[nome], Assistente Graduado Sénior de Endocrinologia e Nutrição, Responsável da Especialidade de Endocrinologia, Diabetes e Metabolismo da ULS de São José.
 
 A avaliação constará de:
 

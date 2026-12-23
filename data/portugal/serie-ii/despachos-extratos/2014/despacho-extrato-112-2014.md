@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1994297:por
 title: Despacho (extrato) n.º 112/2014
 short_title: null
-summary: Nomeação de Pedro Manuel Bastos Rodrigues Soares, para iniciar funções no Grupo Parlamentar do Bloco de Esquerda,
-  com efeitos a partir do dia 2 de janeiro de 2014
+summary: Nomeação de [nome], para iniciar funções no Grupo Parlamentar do Bloco de Esquerda, com efeitos a partir do dia 2
+  de janeiro de 2014
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,4 +101,4 @@ validation:
 
 Por despacho de 16 de dezembro de 2013, do Presidente do Grupo Parlamentar do Bloco de Esquerda:
 
-Pedro Manuel Bastos Rodrigues Soares, professor do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa (IGOT-UL) - nomeado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de assistente parlamentar do Grupo Parlamentar do Bloco de Esquerda, com efeitos a partir do dia 2 de janeiro de 2014.
+[nome], professor do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa (IGOT-UL) - nomeado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de assistente parlamentar do Grupo Parlamentar do Bloco de Esquerda, com efeitos a partir do dia 2 de janeiro de 2014.

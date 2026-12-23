@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ Acesso a tecnologias de Informação e Comunicação;
 
 Consulta do fundo local;
 
-Consulta do fundo Irene Lisboa;
+Consulta do fundo [nome];
 
 Autoformação e Aprendizagem ao longo da vida.
 
@@ -236,7 +238,7 @@ ii) Todos os esclarecimentos de que necessitem sobre métodos de pesquisa e util
 
 e) Informação à comunidade, disponibilizando documentos sobre temas da atualidade e aspetos de interesse para a comunidade local.
 
-f) Fundo Local e Fundo Irene Lisboa;
+f) Fundo Local e Fundo [nome];
 
 g) Acesso às novas tecnologias de Informação através da disponibilização de terminais informáticos, suportes multimédia e pesquisas na Internet.
 
@@ -352,7 +354,7 @@ a) Obras de referência (enciclopédias, dicionários, anuários, etc.);
 
 b) Obras raras ou de difícil acesso;
 
-c) Obras pertencentes ao fundo local ou ao fundo Irene Lisboa, de que não exista mais do que um exemplar;
+c) Obras pertencentes ao fundo local ou ao fundo [nome], de que não exista mais do que um exemplar;
 
 d) Obras que se encontrem em mau estado de conservação;
 

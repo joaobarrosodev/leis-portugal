@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1271360:por
 title: Declaração de Rectificação n.º 128/2011
 short_title: null
-summary: Rectifica o aviso n.º 26 890/2010 - Agrupamento de Escolas Nadir Afonso
+summary: Rectifica o aviso n.º 26 890/2010 - Agrupamento de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

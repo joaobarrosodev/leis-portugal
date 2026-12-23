@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:838135473:por
 title: Despacho n.º 645/2024
 short_title: null
-summary: Nomeação, em regime de comissão de serviço e em regime de substituição, de João Pedro Peça de Oliveira como diretor
-  de Serviços de Sustentabilidade, Campus e Infraestruturas
+summary: Nomeação, em regime de comissão de serviço e em regime de substituição, de [nome] como diretor de Serviços de Sustentabilidade,
+  Campus e Infraestruturas
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ III - A existência de lugar previsto e não ocupado no mapa de pessoal;
 
 IV - A experiência e aptidão técnica para o exercício das funções.
 
-Verificando-se todos os requisitos legais exigidos, nos termos do Código do Trabalho e ao abrigo do artigo 13.º do Regulamento dos dirigentes da Universidade Nova de Lisboa ([Regulamento n.º 578/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/578-2017-114132885), publicado no Diário da República, 2.ª série, n.º 210, de 31 de outubro), no uso da competência prevista na alínea d) do n.º 1, do artigo 18.º dos Estatutos da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, publicados no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, nomeio, em regime de comissão de serviço e em regime de substituição, João Pedro Peça de Oliveira, como Diretor de Serviços de Sustentabilidade, Campus e Infraestruturas, cargo de dirigente intermédio de 1.º grau.
+Verificando-se todos os requisitos legais exigidos, nos termos do Código do Trabalho e ao abrigo do artigo 13.º do Regulamento dos dirigentes da Universidade Nova de Lisboa ([Regulamento n.º 578/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/578-2017-114132885), publicado no Diário da República, 2.ª série, n.º 210, de 31 de outubro), no uso da competência prevista na alínea d) do n.º 1, do artigo 18.º dos Estatutos da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, publicados no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, nomeio, em regime de comissão de serviço e em regime de substituição, [nome], como Diretor de Serviços de Sustentabilidade, Campus e Infraestruturas, cargo de dirigente intermédio de 1.º grau.
 
 A presente nomeação produz efeitos a 1 de janeiro de 2024.
 

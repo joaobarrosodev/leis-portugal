@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Por meu despacho de 02 de Fevereiro de 2009, proferido por delegação de competências, concedida Equiparação a Bolseiro no estrangeiro, aos seguintes docentes desta Faculdade:
 
-Doutora Alexandra Maria Pinheiro Pelúcia, professora auxiliar convidada desta Faculdade, durante o período compreendido entre 09 e 14 de Fevereiro de 2009.
+Doutora [nome], professora auxiliar convidada desta Faculdade, durante o período compreendido entre 09 e 14 de Fevereiro de 2009.
 
-Doutora Susana Margarida Münch Miranda, assistente convidada desta Faculdade, durante o período compreendido entre 09 e 12 de Fevereiro de 2009.
+Doutora [nome], assistente convidada desta Faculdade, durante o período compreendido entre 09 e 12 de Fevereiro de 2009.
 
-Doutora Cláudia Maria Azenha Margato de Ramalho Sousa, professora auxiliar convidada desta Faculdade, durante o período compreendido entre 15 de Fevereiro e 09 de Março de 2009.
+Doutora [nome], professora auxiliar convidada desta Faculdade, durante o período compreendido entre 15 de Fevereiro e 09 de Março de 2009.
 
-Doutora Maria Fernanda Antunes de Abreu, professora auxiliar desta Faculdade, durante o período compreendido entre 17 e 23 de Fevereiro de 2009.
+Doutora [nome], professora auxiliar desta Faculdade, durante o período compreendido entre 17 e 23 de Fevereiro de 2009.
 
-Doutora Helena Virgínia Topa Valentim, professora auxiliar desta Faculdade, durante o período compreendido entre 01 e 03 de Março de 2009.
+Doutora [nome], professora auxiliar desta Faculdade, durante o período compreendido entre 01 e 03 de Março de 2009.
 
-Doutora Maria Adelaide da Conceição Miranda, professora associada desta Faculdade, durante o período compreendido entre 03 e 07 de Março de 2009.
+Doutora [nome], professora associada desta Faculdade, durante o período compreendido entre 03 e 07 de Março de 2009.
 
 2 de Fevereiro de 2009. - O Director, João Sàágua.

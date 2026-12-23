@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Considerando que a Câmara Municipal de Mira, empenhada na maior eficácia e efi
 
 Pelo Empregador Público Câmara Municipal de Mira:
 
-O Presidente, Raul José Rei Soares de Almeida;
+O Presidente, [nome];
 
 Pela Associação Sindical SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos e Albino Casimiro Mendes da Silva, ambos na qualidade de Secretário Nacional e Mandatários do SINTAP.
+[nome], ambos na qualidade de Secretário Nacional e Mandatários do SINTAP.
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -660,13 +662,13 @@ Pelo Empregador Público:
 
 Câmara Municipal de Mira:
 
-O Presidente, Raul José Rei Soares de Almeida.
+O Presidente, [nome].
 
 Pela Associação Sindical:
 
 SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos e Albino Casimiro Mendes da Silva, ambos na qualidade de Secretários Nacionais e Mandatários do SINTAP.
+[nome], ambos na qualidade de Secretários Nacionais e Mandatários do SINTAP.
 
 Depositado em 2 de fevereiro de 2016, ao abrigo do artigo 368.º
 

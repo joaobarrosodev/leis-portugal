@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Portaria n.º 52/2003 (2.ª série)
 
-Portaria n.º 52/2003 (2.ª série). - Por portaria de 27 de Dezembro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido aos postos a seguir indicados, nos termos do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, o MAJ INF GRAD COR (DFA) 51404011, Luís Manuel Fialho Gomes:
+Portaria n.º 52/2003 (2.ª série). - Por portaria de 27 de Dezembro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido aos postos a seguir indicados, nos termos do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, o MAJ INF GRAD COR (DFA) [número], [nome]:
 
 Tenente-coronel, com antiguidade de 30 de Setembro de 1981;
 
 Coronel, com antiguidade de 14 de Dezembro de 1987.
 
-Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do COR INF 50991311, José Manuel da Silva Viegas, e à direita do COR INF 51404111, Francisco Nunes Roque.
+Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do COR INF [número], [nome], e à direita do COR INF [número], [nome].
 
 Tem direito aos vencimentos do posto de coronel desde 1 de Junho de 1997, nos termos do artigo 2.º do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, ficando integrado no 3.º escalão, índice 480, da estrutura remuneratória, ao abrigo do n.º 2 do artigo 15.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro.
 

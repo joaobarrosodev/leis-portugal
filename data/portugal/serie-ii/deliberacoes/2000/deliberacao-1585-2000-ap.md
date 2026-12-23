@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1585/2000 - AP
 
-Deliberação n.º 1585/2000 - AP. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida pela deliberação do conselho de administração de 10 de Agosto de 2000, subdelego no administrador hospitalar Carlos Luís Neves Gante Ribeiro a competência para a prática dos seguintes actos:
+Deliberação n.º 1585/2000 - AP. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida pela deliberação do conselho de administração de 10 de Agosto de 2000, subdelego no administrador hospitalar [nome] a competência para a prática dos seguintes actos:
 
 1 - No âmbito das competências que foram delegadas:
 

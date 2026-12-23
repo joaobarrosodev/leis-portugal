@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Assim:
 
 Nos termos do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para o cargo de comissário do Plano Nacional de Leitura, o Prof. Doutor Fernando José Branco Pinto do Amaral, Professor da Faculdade de Letras de Lisboa, cujo mandato tem a duração de três anos, renovável durante a execução do Plano.
+1 - Nomear, para o cargo de comissário do Plano Nacional de Leitura, o Prof. [nome], Professor da Faculdade de Letras de Lisboa, cujo mandato tem a duração de três anos, renovável durante a execução do Plano.
 
 2 - Determinar que ao cargo de comissário do Plano Nacional de Leitura corresponde estatuto remuneratório equiparado a cargo de direcção superior de 1.º grau do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado.
 

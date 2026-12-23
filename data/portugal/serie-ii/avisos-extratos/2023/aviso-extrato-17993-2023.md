@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 Para os devidos efeitos, torna-se público que, por deliberação do Conselho de Administração deste Centro Hospitalar de Lisboa Ocidental, EPE, em sessão realizada a 15 de março de 2023 e com fundamento no deferimento do pedido de suspeição apresentado por dois candidatos, procedeu-se à alteração da composição do júri do procedimento concursal comum conducente ao recrutamento de pessoal médico para a categoria de assistente graduado sénior da área hospitalar de medicina interna da carreira especial médica/carreira médica, aberto pelo [Aviso (extrato) n.º 1703/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1703-2023-206533191), publicado no Diário da República, 2.ª série, n.º 18, de 25 de janeiro de 2023, o qual passa a ter a seguinte composição:
 
-Presidente: Dra. Vera Maria Sargo Escoto, Assistente Graduada Sénior e Diretora Clínica da Unidade Local de saúde do Norte Alentejano, EPE
+Presidente: Dra. [nome], Assistente Graduada Sénior e Diretora Clínica da Unidade Local de saúde do Norte Alentejano, EPE
 
-Vogais Efetivos: Dr. Juan Urbano Galvez, Assistente Graduado Sénior da Unidade Local de Saúde do Norte Alentejano, EPE e Dr. Juan Alba Gil, Assistente Graduado Sénior da Unidade Local de Saúde do Norte Alentejano, EPE
+Vogais Efetivos: Dr. [nome], Assistente Graduado Sénior da Unidade Local de Saúde do Norte Alentejano, EPE e Dr. [nome], Assistente Graduado Sénior da Unidade Local de Saúde do Norte Alentejano, EPE
 
-Vogais Suplentes: Dra. Adelaide Belo, Assistente Graduada Sénior da Unidade de Saúde Local do Litoral, EPE e Dr. Vítor Paixão Dias, Assistente Graduado Sénior do Centro Hospitalar de Vila Nova de Gaia, EPE
+Vogais Suplentes: Dra. [nome], Assistente Graduada Sénior da Unidade de Saúde Local do Litoral, EPE e Dr. [nome], Assistente Graduado Sénior do Centro Hospitalar de Vila Nova de Gaia, EPE
 
 Nos termos dos números 7 e 8 do artigo 7.º da Portaria n.º 207/2011, de 24 de maio, na sua redação atual, bem como dos números 6 a 7 da cláusula 9.ª do Acordo Coletivo de Trabalho que regula a tramitação do procedimento concursal de recrutamento para os postos de trabalho da carreira médica, publicado no BTE n.º 48, de 29 de novembro de 2011, alterado e republicado pelo ACT, publicado no BTE n.º 43, de 22 de novembro de 2015, o novo júri dará continuidade e assumirá integralmente todas as operações do procedimento.
 

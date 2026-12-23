@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,50 +88,50 @@ Deliberação n.º 1848/2002 - AP. - Por deliberação de 5 de Abril de 2002 do 
 
 Centro de Saúde de Baião:
 
-Lígia Eduarda Pereira Monterroso - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 Centro de Saúde de Paços de Ferreira:
 
-Eliana Gomes Ribeiro - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 Centro de Saúde de Paranhos:
 
-Alexandra Manuela Fonseca Queirós Macedo - com início em 17 de Abril de 2002.
+[nome] - com início em 17 de Abril de 2002.
 
-Marta Alexandra Medina Espinheira - com início em 4 de Abril de 2002.
+[nome] - com início em 4 de Abril de 2002.
 
 Centro de Saúde de Penafiel:
 
-Carla Mariana Moreira Campos - com início em 19 de Abril de 2002.
+[nome] - com início em 19 de Abril de 2002.
 
-Vera Isabel Alves Lisboa - com início em 9 de Abril de 2002.
+[nome] - com início em 9 de Abril de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Catarina Alexandra Lopes Mourão - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
-Sandra Zita Dias Botelho - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Daniela Maria Gomes Rodrigues - com início em 9 de Abril de 2002.
+[nome] - com início em 9 de Abril de 2002.
 
-Manuela Campelo Costa - com início em 9 de Abril de 2002.
+[nome] - com início em 9 de Abril de 2002.
 
 Centro de Saúde de Rio Tinto:
 
-Isabel Cristina Morais Carvalho Lopes - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
-José Maria Silva Soares - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 Centro de Saúde de Valongo:
 
-Susana Alexandra Ribeiro Vasconcelos - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 Centro de Saúde de Vila do Conde:
 
-Ana Cristina Maia Araújo - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
-António Paulo Costa Rodrigues - com início em 3 de Abril de 2002.
+[nome] - com início em 3 de Abril de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

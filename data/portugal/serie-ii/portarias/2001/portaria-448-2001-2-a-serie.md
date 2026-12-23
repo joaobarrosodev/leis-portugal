@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 448/2001 (2.ª série)
 
-Portaria n.º 448/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º e 252.º do Código da Justiça Militar, promotor de justiça do Tribunal Militar Territorial de Coimbra o COR INF NIM 06087067, José Semedo dos Santos. Inicia o biénio em 20 de Fevereiro de 2001, com termo a 19 de Fevereiro de 2003.
+Portaria n.º 448/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º e 252.º do Código da Justiça Militar, promotor de justiça do Tribunal Militar Territorial de Coimbra o COR INF NIM [número], [nome]. Inicia o biénio em 20 de Fevereiro de 2001, com termo a 19 de Fevereiro de 2003.
 
 7 de Fevereiro de 2001. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

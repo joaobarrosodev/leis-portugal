@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from leis_portugal.infrastructure.markdown import render_markdown, write_if_changed  # noqa: E402
 from leis_portugal.infrastructure.repository import Acervo  # noqa: E402
 from leis_portugal.services import atos_com_pessoas  # noqa: E402
 from leis_portugal.services.limpeza_serie2 import clean_history, clean_record, is_series2  # noqa: E402
@@ -42,7 +43,9 @@ def clean_file(path: Path, *, root: Path, write: bool) -> tuple[str, str]:
     if left:
         return "por limpar", record.id
     if write and cut:
-        repository.write(record, clean, path)
+        # Sem passar por `write`: comparava com o texto gravado, e um corte maior por cima de outro parecia-lhe um corte perdido.
+        repository.validate(record)
+        write_if_changed(path, render_markdown(record.to_dict(), clean))
     if write and in_history:
         repository.write_history(path, history)
     return ("cortado" if cut or in_history else "limpo"), record.id

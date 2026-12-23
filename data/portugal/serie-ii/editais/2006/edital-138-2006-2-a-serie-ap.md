@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Edital n.º 138/2006 (2.ª série) - AP
 
-Edital n.º 138/2006 (2.ª série) - AP. - Luís Carlos Andrade Ferreira, director municipal do Planeamento Estratégico e Urbanismo, nos termos da alínea b) do n.º 1 do artigo 68.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para cumprimento do disposto no artigo 91.º do mesmo diploma, faz público que:
+Edital n.º 138/2006 (2.ª série) - AP. - [nome], director municipal do Planeamento Estratégico e Urbanismo, nos termos da alínea b) do n.º 1 do artigo 68.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para cumprimento do disposto no artigo 91.º do mesmo diploma, faz público que:
 
 1.º Em cumprimento do disposto na alínea b) do artigo 4.º da [Lei n.º 91/95](https://diariodarepublica.pt/dr/detalhe/lei/91-1995-547220), de 2 de Setembro, alterada pelas Leis n.os [165/99](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563), de 14 de Setembro, e [64/2003](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), de 23 de Agosto, e no artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelos Decretos-Leis n.os [53/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2000-494840), de 7 de Abril, e [310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, foi aprovada a elaboração do Plano de Pormenor da Quinta da Perdigueira e respectivos termos de referência.
 

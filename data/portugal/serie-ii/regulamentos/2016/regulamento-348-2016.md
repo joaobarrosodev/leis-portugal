@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,6 +272,6 @@ As informações relativas aos principais meios de financiamento e o relatório 
 
 O presente regulamento entra em vigor no dia seguinte à sua publicação.
 
-16 de março de 2016. - O Conselho Regulador da ERC: Carlos Magno, presidente - Alberto Arons de Carvalho, vice-presidente - Luísa Roseira, vogal - Raquel Alexandra Brízida Castro (abstenção), vogal - Rui Gomes, vogal.
+16 de março de 2016. - O Conselho Regulador da ERC: Carlos Magno, presidente - Alberto Arons de Carvalho, vice-presidente - Luísa Roseira, vogal - [nome] (abstenção), vogal - Rui Gomes, vogal.
 
 309462553

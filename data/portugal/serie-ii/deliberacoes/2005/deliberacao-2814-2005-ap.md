@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2814/2005 - AP. - Por deliberação de 22 de Dezembro de 2004 do conselho de administração deste Instituto:
 
-Maria de Lurdes Matias Lopes, enfermeira graduada do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto - autorizada a prorrogação do exercício do regime de horário acrescido (quarenta e duas horas semanais), por um período de três meses, com efeitos a 1 de Janeiro de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome] - autorizada a prorrogação do exercício do regime de horário acrescido (quarenta e duas horas semanais), por um período de três meses, com efeitos a 1 de Janeiro de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Julho de 2005. - O Administrador-Delegado, J. Pereira Né.

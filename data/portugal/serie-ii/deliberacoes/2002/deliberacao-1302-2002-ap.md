@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1302/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 9 de Maio de 2002:
 
-Maria Carvalho Lopes das Neves - nomeada técnica especialista, área neurofisiologia, escalão 1, índice 175.
+[nome] - nomeada técnica especialista, área neurofisiologia, escalão 1, índice 175.
 
-Susana Maria Simões Moncóvio - nomeada técnica especialista, área neurofisiologia, escalão 1, índice 175.
+[nome] - nomeada técnica especialista, área neurofisiologia, escalão 1, índice 175.
 
-António José dos Santos Silva - nomeado assistente graduado de cirurgia geral, em regime de trabalho de tempo completo, escalão 2, índice 145, com efeitos a 14 de Março de 1999.
+[nome] - nomeado assistente graduado de cirurgia geral, em regime de trabalho de tempo completo, escalão 2, índice 145, com efeitos a 14 de Março de 1999.
 
-Jorge Augusto Silva Romariz - nomeado assistente graduado de pediatria, em regime de trabalho de tempo completo, escalão 1, com efeitos a 19 de Abril de 2002.
+[nome] - nomeado assistente graduado de pediatria, em regime de trabalho de tempo completo, escalão 1, com efeitos a 19 de Abril de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

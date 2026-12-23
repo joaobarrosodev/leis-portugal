@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 818/2003 (2.ª série)
 
-Edital n.º 818/2003 (2.ª série). - José Eduardo Lopes Nunes, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público que, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor:
+Edital n.º 818/2003 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público que, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor:
 
 1 - Se encontra aberto concurso de provas públicas, pelo prazo de 30 dias seguidos a partir da data da publicação do presente edital no Diário da República, para efeitos de recrutamento de um professor-coordenador para a Escola Superior de Gestão do Instituto Politécnico do Cávado e do Ave para provimento de uma vaga na área científica de e-Business do grupo disciplinar de Informática, com a referência ESG/2003-03(1).
 
@@ -142,12 +144,12 @@ Presidente - Prof. Doutor José Eduardo Lopes Nunes, presidente do Instituto Pol
 
 Vogais efectivos:
 
-Prof. Doutor João Baptista da Costa Carvalho.
+Prof. [nome].
 
-Prof. Doutor Goran D. Putnik.
+Prof. [nome].
 
-Prof. Doutor Joaquim Borges Gouveia.
+Prof. [nome].
 
-Prof. Doutor Luís Alfredo Martins do Amaral.
+Prof. [nome].
 
 24 de Junho de 2003. - O Presidente, José Eduardo Lopes Nunes.

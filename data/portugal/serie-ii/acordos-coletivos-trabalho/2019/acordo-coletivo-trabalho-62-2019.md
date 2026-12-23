@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ Atendendo às especificidades dos serviços que a Área Metropolitana de Lisboa 
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público (ACEP), entre:
 
-Pelo Empregador Público, Área Metropolitana de Lisboa: Carlos Humberto de Carvalho, na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana;
+Pelo Empregador Público, Área Metropolitana de Lisboa: [nome], na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana;
 
 Pela Associação Sindical, SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-geral e Mandatário
+[nome], na qualidade de Secretário-geral e Mandatário
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário
+[nome], na qualidade de Secretário Nacional e Mandatário
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -453,15 +455,15 @@ Pelo Empregador Público:
 
 Área Metropolitana de Lisboa:
 
-Carlos Humberto de Carvalho, na qualidade de Primeiro-Secretário Metropolitano.
+[nome], na qualidade de Primeiro-Secretário Metropolitano.
 
 Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-geral e Mandatário.
+[nome], na qualidade de Secretário-geral e Mandatário.
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário.
+[nome], na qualidade de Secretário Nacional e Mandatário.
 
 Depositado em 11 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 8/2019, a fls. 2 do Livro n.º 3.
 

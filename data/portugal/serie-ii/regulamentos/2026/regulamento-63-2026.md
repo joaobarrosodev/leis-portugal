@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1098,7 +1100,7 @@ b) Assegurar a monitorização dos instrumentos de planeamento municipal e desen
 
 c) Acompanhar e elaborar pareceres sobre programas territoriais de âmbito nacional (setoriais e especiais) e de âmbito regional com incidência no território municipal, assim como participar na elaboração de programas e planos intermunicipais;
 
-d) Assegurar com os demais serviços municipais, o cumprimento do Plano Diretor Municipal, designadamente que se refere às componentes ambientais, e colaborar na fiscalização das áreas de RAN e REN, Rede Natura 2000, para a salvaguarda dos valores específicos que estes regimes prosseguem;
+d) Assegurar com os demais serviços municipais, o cumprimento do Plano Diretor Municipal, designadamente que se refere às componentes ambientais, e colaborar na fiscalização das áreas de [nome], Rede Natura 2000, para a salvaguarda dos valores específicos que estes regimes prosseguem;
 
 e) Participar na elaboração e prestar apoio no acompanhamento do Plano Municipal de Defesa da Floresta contra Incêndios e, sempre que solicitado, cooperar com o Serviço de Proteção Civil e Gestão Florestal;
 
@@ -1830,7 +1832,7 @@ i) Organizar e apoiar iniciativas de animação que promovam uma maior e melhor 
 
 j) Assegurar o funcionamento do Conselho Municipal de Juventude;
 
-k) Colaborar com a Comissão de Proteção de Crianças e Jovens de Moura.
+k) Colaborar com a Comissão de Proteção de Crianças e Jovens [nome].
 
 l) Promover, criar e desenvolver programas para jovens, designadamente nas áreas de ocupação de tempos livres, do voluntariado, da cooperação e do associativismo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Quadro de Oficiais TPAA
 
 Alferes graduado em Tenente, os:
 
-TEN TABST 133181 H, Andreia Cecília Gonçalves Costa - AFA.
+TEN TABST [número] H, [nome] - AFA.
 
-TEN TOCC 134428 F, Bruno Alexandre Cardoso Ribeiro - AFA.
+TEN TOCC [número] F, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2011.
 

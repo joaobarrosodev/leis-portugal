@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -369,7 +371,7 @@ Considerando as alíneas o), u) e v) do n.º 1 do artigo 16.º do anexo da [Lei 
 
 É celebrado o presente contrato-programa entre:
 
-A União de Freguesias de Alverca do Ribatejo e Sobralinho, neste ato outorgando a Junta de Freguesia da União de Freguesias de Alverca do Ribatejo e Sobralinho, pessoa coletiva n.º 510 834 302, com sede na Rua Dr. Miguel Bombarda n.º 23 2615-125 Alverca do Ribatejo, representada pelo Presidente, Carlos Manuel Gonçalves, com poderes para o ato, adiante designado por 1.º outorgante;
+A União de Freguesias de Alverca do Ribatejo e Sobralinho, neste ato outorgando a Junta de Freguesia da União de Freguesias de Alverca do Ribatejo e Sobralinho, pessoa coletiva n.º 510 834 302, com sede na Rua Dr. Miguel Bombarda n.º 23 2615-125 Alverca do Ribatejo, representada pelo Presidente, [nome], com poderes para o ato, adiante designado por 1.º outorgante;
 
 A ___ (nome da entidade), pessoa coletiva número ___, com sede social na ___, representado pelo Presidente ___, com poderes para o ato, adiante designado por 2.º outorgante.
 

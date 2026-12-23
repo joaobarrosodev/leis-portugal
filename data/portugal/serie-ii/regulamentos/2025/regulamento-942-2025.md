@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -700,7 +702,7 @@ V) Anexo R. 22 denominado “Regulamento da Incubadora de Empresas de Base não 
 
 X) Anexo R. 23 denominado “Regulamento Municipal de edificação de muros, muros de vedação e vedações”
 
-Z) Anexo R. 24 denominado “Regulamento de Isenções de Impostos e Taxas Municipais de Marvão”
+Z) Anexo R. 24 denominado “Regulamento de Isenções de Impostos e Taxas Municipais [nome]”
 
 AA) Anexo R 25 denominado “Regulamento do Fundo Municipal de Emergência Social (FMES) de Marvão”
 
@@ -714,7 +716,7 @@ AE) Anexo R. 29 denominado “Regulamento da Creche Municipal “Piratas das Are
 
 AF) Anexo R. 30 denominado “Regulamento de Incentivo à Natalidade - Kit Bébé do Município de Marvão”
 
-AG) Anexo R. 31 denominado “Regulamento de Procedimentos da Marca “Marvão e o Destino”
+AG) Anexo R. 31 denominado “Regulamento de Procedimentos da Marca “[nome] e o Destino”
 
 ###### Artigo 5.º — Alterações às normas do Código Regulamentar
 
@@ -730,7 +732,7 @@ Segunda Parte: Capítulo XII - Normas Específicas do Regime Jurídico de Urbani
 
 ###### Artigo 7.º — Alteração ao Regulamento de Isenções de Impostos e taxas Municipais de Marvão
 
-É aditado ao R. 24 do Regulamento de Isenções de Impostos e Taxas Municipais de Marvão, o artigo 11.º-A relativo à Isenção do Imposto Municipal sobre Imóveis (IMI) dos prédios urbanos localizados no interior das muralhas da vila de Marvão.
+É aditado ao R. 24 do Regulamento de Isenções de Impostos e Taxas Municipais [nome], o artigo 11.º-A relativo à Isenção do Imposto Municipal sobre Imóveis (IMI) dos prédios urbanos localizados no interior das muralhas da vila de Marvão.
 
 ###### Artigo 11.º-A — Isenção do Imposto Municipal sobre Imóveis (IMI) localizadosno interior das muralhas da vila de Marvão
 
@@ -6154,7 +6156,7 @@ c) Aplicação de sanções disciplinares no estabelecimento de ensino que frequ
 
 CAPÍTULO V
 
-MARVÃO SOLIDÁRIO
+[nome]
 
 Artigo 385.º
 
@@ -9166,7 +9168,7 @@ Autoliquidação
 
 2 - O pagamento das taxas que sejam objeto de autoliquidação deve ser efetuado em momento prévio ao início dos trabalhos, da utilização ou à realização das demais operações urbanísticas, sob pena de, consoante os casos, serem desencadeados os procedimentos de tutela da legalidade urbanística previstos na lei e no presente Código ou os meios de cobrança coerciva previstos no Código de Procedimento e Processo Tributário.
 
-3 - O pagamento por autoliquidação deve ser efetuado por DUC logo que o serviço se encontre disponível, ou por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º PT50 0035 0444 00000113730 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
+3 - O pagamento por autoliquidação deve ser efetuado por DUC logo que o serviço se encontre disponível, ou por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º [número] 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
 4 - Em alternativa ao pagamento a que se alude no número anterior o interessado pode provar que se encontra garantido o pagamento da quantia mediante prestação por montante indeterminado ou pelo montante previsto no presente Código, mediante a junção através do sistema informático de documento comprovativo da caução prestada conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
@@ -10449,7 +10451,7 @@ k) «Anexo R.11» denominado «Regulamento do Parque Habitacional de Marvão»;
 
 l) «Anexo R.12» denominado «Regulamento - Normas de Funcionamento das Hortas Municipais»;
 
-m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do Ninho de Empresas de Marvão»;
+m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do [nome]»;
 
 n) «Anexo R.14» denominado «Regulamento do Co-Work de Marvão»;
 
@@ -10461,7 +10463,7 @@ q) «Anexo R. 17» denominado «Regulamento de Concessão Benefícios Sociais ao
 
 r) «Anexo R.18» denominado «Regulamento Municipal de Apoio às Associações sem fins lucrativos e às IPSSs do Concelho de Marvão»;
 
-s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão»
+s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]»
 
 t) «Anexo R.20» denominado «Regulamento - Normas de Componente de Apoio à Família - Pré-escolar»
 
@@ -10471,7 +10473,7 @@ v) «Anexo R.22» denominado «Regulamento da Incubadora de Empresas de Base nã
 
 x) «Anexo R.23» denominado «Regulamento Municipal de Edificação de muros, muros de vedação e vedações»
 
-z) «Anexo R.24» denominado “Regulamento de Isenção de Impostos e Taxas Municipais de Marvão»
+z) «Anexo R.24» denominado “Regulamento de Isenção de Impostos e Taxas Municipais [nome]»
 
 aa) «Anexo R.25» denominado “Regulamento do Fundo Municipal de Emergência Social (FMES) de Marvão»
 
@@ -10485,7 +10487,7 @@ ee) «Anexo E.29» denominado “Regulamento da Creche Municipal “Piratas das 
 
 ff) «Anexo R.30» denominado “Regulamento de Incentivo à Natalidade - Kit Bebé do Município de Marvão”
 
-gg) «Anexo R.31» denominado “Regulamento de Procedimento da Marca “Marvão e o Destino”
+gg) «Anexo R.31» denominado “Regulamento de Procedimento da Marca “[nome] e o Destino”
 
 ## ANEXO R.1 — Regulamento de Atribuição de Distinções Honoríficas
 
@@ -11295,11 +11297,11 @@ O presente regulamento encontra-se sujeito às formas de publicidade legalmente 
 
 Na Câmara Velha funcionam atualmente os seguintes serviços:
 
-a) Arquivo Histórico de Marvão;
+a) Arquivo Histórico [nome];
 
 b) Sala de Leitura;
 
-c) Sala Mousinho da Silveira;
+c) Sala [nome];
 
 d) Galeria de arte;
 
@@ -11459,7 +11461,7 @@ O presente regulamento encontra-se sujeito às formas de publicidade legalmente 
 
 1. O presente Regulamento define as regras de funcionamento e utilização do Museu Municipal de Marvão, doravante abreviadamente designado apenas por Museu.
 
-2 - No Museu integram-se, atualmente, dois núcleos museológicos, o “Núcleo Museológico Militar” e o “Núcleo Romano da Ammaia”.
+2 - No Museu integram-se, atualmente, dois núcleos museológicos, o “Núcleo Museológico Militar” e o “Núcleo [nome]”.
 
 ###### Artigo 2.º — Instalações
 
@@ -11467,7 +11469,7 @@ O presente regulamento encontra-se sujeito às formas de publicidade legalmente 
 
 2 - O Núcleo Museológico Militar situa-se no interior do Castelo de Marvão.
 
-3 - O Núcleo Romano da Ammaia situa-se nas Ruínas da Ammaia.
+3 - O Núcleo [nome] situa-se nas Ruínas da Ammaia.
 
 4 - O Museu, poderá integrar outros núcleos ou polos com localização diferente, situados no Concelho de Marvão
 
@@ -11485,7 +11487,7 @@ c) Outras que se venham a constituir.
 
 2 - O Núcleo Museológico Militar integra no seu espólio a coleção de Armaria e Cartografia
 
-3 - O Núcleo Romano da Ammaia integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
+3 - O Núcleo [nome] integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
 
 4 - Para além das coleções já existentes, poderá o Museu incorporar outras coleções através de:
 
@@ -11569,7 +11571,7 @@ l) A respeitar as demais regras e condições de funcionamento e utilização fi
 
 2 - A contrapartida devida pela utilização do espaço e dos serviços prestados é fixado por deliberação da câmara municipal de acordo com o disposto no Código Regulamentar em matéria de preços municipais.
 
-3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo Romano da Ammaia é fixado pela Fundação Cidade de Ammaia.
+3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo [nome] é fixado pela Fundação Cidade de Ammaia.
 
 ###### Artigo 10.º — Regras de funcionamento e utilização
 
@@ -12159,7 +12161,7 @@ Sem prejuízo da responsabilidade civil a que haja lugar, constitui contraordena
 
 O presente regulamento encontra-se sujeito às formas de publicidade legalmente previstas para as decisões dos órgãos das autarquias locais e deverá ser publicitado na página eletrónica do município.
 
-## ANEXO R.13 — Regulamento: Normas de Funcionamento e Candidaturas do Ninho das Empresas de Marvão
+## ANEXO R.13 — Regulamento: Normas de Funcionamento e Candidaturas do [nome]
 
 ###### Artigo 1.º — Objetivo
 
@@ -12323,27 +12325,27 @@ c) Inibição temporária da utilização das instalações.
 
 2.2 - A sanção referida na alínea c) do n.º 2.1 do presente artigo será aplicada pela Câmara Municipal.
 
-## ANEXO R.14 — Regulamento Co-Work Marvão
+## ANEXO R.14 — Regulamento [nome]
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço Co.Work Marvão, bem como candidatura/ inscrição e utilização de todos os serviços.
+O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço Co.[nome], bem como candidatura/ inscrição e utilização de todos os serviços.
 
 ###### Artigo 2.º — Objetivos
 
-1 - O Co-Work Marvão tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
+1 - O [nome] tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
 
-2 - O Co-Work Marvão, de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de Co-Workers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
+2 - O [nome], de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de Co-Workers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
 
 ###### Artigo 3.º — Destinatários
 
-1 - Podem candidatar-se ao Co-Work Marvão profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
+1 - Podem candidatar-se ao [nome] profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
 
 2 - Podem ainda candidatar-se associações ou fundações, bem como qualquer indivíduo com mais de 18 anos e ainda indivíduos com menos de dezoito anos desde que obtida autorização dos seus representantes legais para contratar e a obrigação de pagamento de todas as obrigações decorrentes da utilização do Co-work seja assumida pelos representantes legais do utilizador menor.
 
 ###### Artigo 4.º — Candidatura/ Inscrição
 
-1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do Ninho de Empresas de Marvão;
+1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do [nome];
 
 2 - As candidaturas decorrem em contínuo, atribuindo-se a prioridade de integração segundo a sua ordem de chegada.
 
@@ -12359,7 +12361,7 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 2 - O presente regulamento faz parte integrante do termo de aceitação referido no número anterior e é aceite pelo utilizador, que o rubrica e assina, obrigando-se a cumpri-lo nos seus precisos termos.
 
-3 - Em caso de utilização diária ou semanal, os Co-Workers ficam limitados aos espaços disponíveis no Co-Work Marvão, devendo sempre que possível efetuar marcação prévia na receção do Ninho de Empresas de Marvão.
+3 - Em caso de utilização diária ou semanal, os Co-Workers ficam limitados aos espaços disponíveis no [nome], devendo sempre que possível efetuar marcação prévia na receção do [nome].
 
 ###### Artigo 6.º — Onerosidade
 
@@ -12371,29 +12373,29 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 ###### Artigo 7.º — Horário e Utilização de Áreas de Circulação e Equipamentos de Uso Comum
 
-1 - O Co-Work Marvão tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
+1 - O [nome] tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
 
 2 - Sem prejuízo do fixado no n.º anterior, o horário de funcionamento pode ser alterado em função das necessidades específicas de cada Co-Worker, o qual deve solicitar fundamentadamente tal alteração - especificando o horário pretendido - junto do técnico municipal designado para o efeito, o qual avaliará e decidirá a situação pretendida.
 
 3 - A utilização dos espaços e serviços disponíveis está reservada aos Co-Workers e respetivos clientes ou convidados, no período de funcionamento e nas condições previstas no presente regulamento.
 
-4 - A limpeza do espaço Co-Work Marvão será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
+4 - A limpeza do espaço [nome] será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
 
-5 - As salas de reunião disponíveis no Ninho de Empresas de Marvão estão disponíveis para utilização dos Co-Workers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
+5 - As salas de reunião disponíveis no [nome] estão disponíveis para utilização dos Co-Workers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
 
-6 - Não é permitido fumar nem beber bebidas alcoólicas Co-Work Marvão.
+6 - Não é permitido fumar nem beber bebidas alcoólicas [nome].
 
-7 - Recomenda-se a todos os utilizadores do Co-Work Marvão a utilização eficiente de equipamentos de uso comum, luz e água.
+7 - Recomenda-se a todos os utilizadores do [nome] a utilização eficiente de equipamentos de uso comum, luz e água.
 
 8 - Todos os Co-Workers terão acesso gratuito à internet.
 
-9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço Co-Work Marvão.
+9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço [nome].
 
 10 - Deverá ser mantido o sigilo profissional por parte dos Co-Workers.
 
 ###### Artigo 8.º — Resolução e Cessação do Termo de Aceitação/Utilização dos Serviços
 
-1 - Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo Co-Work Marvão e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
+1 - Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo [nome] e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
 
 a) Caducidade dos prazos de utilização no Termo de Aceitação/ Utilização;
 
@@ -12403,9 +12405,9 @@ c) Falta de pagamento ao Município de Marvão;
 
 d) Por iniciativa do utilizador, devidamente justificada;
 
-e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes Co-Workers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o Co-Work Marvão;
+e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes Co-Workers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o [nome];
 
-f) A resolução do Termo de Aceitação/Utilização não prejudica de forma alguma o direito previsto ao Co-Work Marvão de haver o pagamento das faturas ou da parte destas vencidas.
+f) A resolução do Termo de Aceitação/Utilização não prejudica de forma alguma o direito previsto ao [nome] de haver o pagamento das faturas ou da parte destas vencidas.
 
 ###### Artigo 9.º — Responsabilidades e Danos
 
@@ -13048,13 +13050,13 @@ As dúvidas e omissões que sejam na execução do presente regulamento serão r
 | Participação em (-) de 50 % das reuniões do CLAS | 25 |  |  |
 | Nenhuma participação nas reuniões do CLAS | 0 |  |  |
 
-## ANEXO R.19 — Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão
+## ANEXO R.19 — Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários de Marvão.
+O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários [nome].
 
 ###### Artigo 2.º — Definição
 
@@ -13072,7 +13074,7 @@ Os Bombeiros beneficiários do presente regulamento estão sujeitos, em geral, a
 
 ###### Artigo 5.º — Benefícios Sociais
 
-O Município de Marvão concede aos Bombeiros Voluntários de Marvão os seguintes benefícios:
+O Município de Marvão concede aos Bombeiros Voluntários [nome] os seguintes benefícios:
 
 a) Preferência, em condições de igualdade com outros concorrentes, na atribuição de benefícios previstos no Regulamento do Parque Habitacional de Marvão;
 
@@ -13336,7 +13338,7 @@ d) Comprovativo de não dívida ao Município relativo a todos os membros do agr
 
 2 - Poderão ainda ter acesso as crianças que comprovem, através da apresentação de relatório psicossocial, a necessidade de frequência destas atividades, não obstante o disposto na alínea c) do número anterior;
 
-3 - No período não letivo e interrupções letivas poderão frequentar as crianças que residam noutro concelho e que não se encontrem matriculadas nos estabelecimentos de ensino do concelho de Marvão sendo, no entanto, priorizadas as inscrições relativas a crianças que frequentem o Agrupamento de Escolas de Marvão, bem como as inscrições relativas a crianças residentes no concelho de Marvão.
+3 - No período não letivo e interrupções letivas poderão frequentar as crianças que residam noutro concelho e que não se encontrem matriculadas nos estabelecimentos de ensino do concelho de Marvão sendo, no entanto, priorizadas as inscrições relativas a crianças que frequentem o Agrupamento de Escolas [nome], bem como as inscrições relativas a crianças residentes no concelho de Marvão.
 
 Sempre que se achar pertinente e solicitado o Encarregado de Educação deverá facultar o comprovativo de matricula do estabelecimento de ensino que frequenta;
 
@@ -13568,7 +13570,7 @@ A incubadora de Empresas de Base não Tecnológica da Beirã constitui-se como i
 
 1 - A incubadora de empresas da Beirã apresenta como missão a dinamização da atividade económica através do apoio à constituição, instalação e desenvolvimento de ideias de empreendedores individuais, micro e pequenas empresas na sua fase embrionária e de consolidação, proporcionando-lhes condições físicas e técnicas para o seu crescimento e afirmação no território, bem como incentivar empresas já constituídas para o desenvolvimento de produtos e serviços.
 
-2 - Constituem objetivos primordiais da Incubadora de Empresas da Beirã:
+2 - Constituem objetivos primordiais da Incubadora de Empresas [nome]:
 
 Fomentar o empreendedorismo, incentivar e apoiar a criação de empresas, principalmente de caráter inovador e com potencial de crescimento;
 
@@ -13586,7 +13588,7 @@ A incubadora de empresas de Beirã destina-se a fomentar a instalação e a perm
 
 ###### Artigo 5.º — Órgão de Gestão
 
-A Gestão da Incubadora de Empresas da Beirã é assegurada pelo Município de Marvão, a quem compete assegurar os recursos técnicos, financeiros e humanos necessários ao normal funcionamento da Incubadora.
+A Gestão da Incubadora de Empresas [nome] é assegurada pelo Município de Marvão, a quem compete assegurar os recursos técnicos, financeiros e humanos necessários ao normal funcionamento da Incubadora.
 
 ### CAPÍTULO II — DESTINATÁRIOS
 
@@ -13718,7 +13720,7 @@ f) As cláusulas de rescisão ou exclusão.
 
 ###### Artigo 16.º — Instalações
 
-1 - A incubadora de empresas de Beirã situa-se em edifício anexo à Antiga Estação Ferroviária da Beirã/Marvão.
+1 - A incubadora de empresas de Beirã situa-se em edifício anexo à Antiga Estação Ferroviária [nome]/[nome].
 
 2 - A incubadora dispõe dos seguintes espaços:
 
@@ -14072,7 +14074,7 @@ Com a entrada em vigor do presente Regulamento ficam revogadas todas as disposi�
 
 O presente Regulamento entra em vigor no dia seguinte após a sua publicitação no Diário da República.
 
-## ANEXO R.24 — Regulamento de Isenções de Impostos e Taxas Municipais de Marvão
+## ANEXO R.24 — Regulamento de Isenções de Impostos e Taxas Municipais [nome]
 
 Preâmbulo
 
@@ -14992,7 +14994,7 @@ Número de Postos de Trabalho a Manter - PTM = ponderação de até 60 %
 
 sendo que:
 
-AF (Apoio Financeiro) = MMA (Montante Máximo de Apoio) * (% VN + % PTM).
+AF (Apoio Financeiro) = MMA (Montante [nome]) * (% VN + % PTM).
 
 ###### Artigo 5.º — Candidaturas
 
@@ -15014,7 +15016,7 @@ e) Não tenham beneficiado de qualquer auxílio estatal não reembolsável para 
 
 ###### Artigo 7.º — Instrução do Pedido
 
-1 - O pedido deve ser instruído com base em formulário próprio do Fundo Municipal de Emergência Empresarial de Marvão, no qual conste a identificação do candidato, morada, contacto telefónico, devendo o mesmo anexar a seguinte documentação:
+1 - O pedido deve ser instruído com base em formulário próprio do Fundo Municipal de Emergência Empresarial [nome], no qual conste a identificação do candidato, morada, contacto telefónico, devendo o mesmo anexar a seguinte documentação:
 
 a) Cópia traçada do cartão de cidadão do empresário em nome individual ou do representante legal da sociedade, com menção expressa “ Autorizo a reprodução exclusivamente para efeitos de candidatura ao Fundo Municipal de Emergência Empresarial.
 
@@ -15140,11 +15142,11 @@ A Universidade Sénior de Marvão apresentar-se-á como resposta social de elei�
 
 A [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, atribui aos Municípios competências no âmbito da intervenção social; a Universidade Sénior de Marvão será a resposta social do Município de Marvão para os munícipes com idade superior a 50 anos e como tal, impõe-se regulamentar o seu funcionamento sendo que os custos e benefícios deste projeto, de natureza cultural e social, não têm relevância do ponto de vista financeiro.
 
-1Rosa, Maria João, O envelhecimento da sociedade Portuguesa. Lisboa: Ensaios da Fundação, 2012
+1Rosa, [nome], O envelhecimento da sociedade Portuguesa. Lisboa: Ensaios da Fundação, 2012
 
 ###### Artigo 1.º — Criação
 
-A Universidade Sénior de Marvão pertence ao Município de Marvão, com sede no largo de Santa Maria, 7330-101 Marvão.
+A Universidade Sénior de Marvão pertence ao Município de Marvão, com sede no largo de Santa Maria, 7330-101 [nome].
 
 ###### Artigo 2.º — Logótipo
 
@@ -16250,19 +16252,19 @@ O apoio a conceder reveste a modalidade de incentivo à natalidade.
 
 As dúvidas e omissões resultantes da aplicação do presente regulamento serão resolvidas por deliberação do órgão executivo da Município.
 
-## ANEXO R. 31 — Regulamento de Procedimentos da Marca “Marvão e o Destino”
+## ANEXO R. 31 — Regulamento de Procedimentos da Marca “[nome] e o Destino”
 
 Enquadramento
 
-1 - O Município de Marvão promove a materialização e afirmação da marca “Marvão é o Destino”, através de um selo que permite identificar os produtos e serviços com origem no concelho de Marvão.
+1 - O Município de Marvão promove a materialização e afirmação da marca “[nome] é o Destino”, através de um selo que permite identificar os produtos e serviços com origem no concelho de Marvão.
 
 2 - Este documento retrata os objetivos estratégicos da marca, bem como as principais vantagens que representa para o tecido económico local e os requisitos fundamentais para a adesão, a fim de oficializar o uso do seu logotipo para a promoção de produtos e serviços.
 
-3 - Através de uma identidade visual de identificação rápida e aplicação simples, procura-se reconhecer o concelho marvanense como origem de bens com qualidades únicas e dificilmente reproduzidas noutro local, a partir dos atributos associados à marca “Marvão é o Destino” de tradição, história, cultura, qualidade, natureza e endogenia.
+3 - Através de uma identidade visual de identificação rápida e aplicação simples, procura-se reconhecer o concelho marvanense como origem de bens com qualidades únicas e dificilmente reproduzidas noutro local, a partir dos atributos associados à marca “[nome] é o Destino” de tradição, história, cultura, qualidade, natureza e endogenia.
 
 ###### Artigo 1.º — Objetivos Estratégicos
 
-1 - Assumindo-se como a materialização de um projeto impulsionador da promoção externa e interna do concelho, a marca “Marvão é o Destino” tem como objetivos estratégicos:
+1 - Assumindo-se como a materialização de um projeto impulsionador da promoção externa e interna do concelho, a marca “[nome] é o Destino” tem como objetivos estratégicos:
 
 a) Reconhecer os produtos, experiências, sabores e tradições locais, estimulando a sua procura, para projetar o concelho a nível nacional;
 
@@ -16280,25 +16282,25 @@ g) Atrair empreendedorismo, investimento, emprego, turismo, comércio e serviço
 
 ###### Artigo 2.º — Entidades Envolvidas e Competências
 
-1 - A entidade gestora do sistema de adesão à marca “Marvão é o Destino” é o Município de Marvão, representado pelo Presidente da Câmara ou pelo Vereador responsável com competências delegadas.
+1 - A entidade gestora do sistema de adesão à marca “[nome] é o Destino” é o Município de Marvão, representado pelo Presidente da Câmara ou pelo Vereador responsável com competências delegadas.
 
 2 - O presidente da Câmara Municipal designará três técnicos, 1 da área administrativa e financeira, 1 da área do turismo e cultura e 1 da área da comunicação, que pelo período correspondente ao mandato do executivo, integrarão a comissão de avaliação e acompanhamento.
 
 3 - Compete ao Presidente da Câmara Municipal:
 
-a) Proceder à validação oficial da adesão à marca “Marvão é o destino” com base na informação da comissão de avaliação e acompanhamento;
+a) Proceder à validação oficial da adesão à marca “[nome] é o destino” com base na informação da comissão de avaliação e acompanhamento;
 
-b) Assegurar a gestão do sistema de adesão à marca “Marvão é o destino”;
+b) Assegurar a gestão do sistema de adesão à marca “[nome] é o destino”;
 
-c) Assegurar a gestão das plataformas digitais da marca “Marvão é o Destino”, site e redes sociais;
+c) Assegurar a gestão das plataformas digitais da marca “[nome] é o Destino”, site e redes sociais;
 
-d) Assegurar a inscrição das entidades autorizadas no registo de utilizadores da marca “Marvão é o destino”, designado por catálogo;
+d) Assegurar a inscrição das entidades autorizadas no registo de utilizadores da marca “[nome] é o destino”, designado por catálogo;
 
 e) Verificar e coordenar o cumprimento das normas estabelecidas no presente regulamento através de ações de verificação externa aos aderentes autorizados, em articulação com a comissão de avaliação e acompanhamento;
 
-f) Assegurar o cumprimento da estratégia de operacionalização da marca “Marvão é o destino”;
+f) Assegurar o cumprimento da estratégia de operacionalização da marca “[nome] é o destino”;
 
-g) Desenvolver campanhas de sensibilização e comunicação para a valorização da marca “Marvão é o destino”;
+g) Desenvolver campanhas de sensibilização e comunicação para a valorização da marca “[nome] é o destino”;
 
 h) Dar conhecimento à Câmara Municipal dos pedidos de adesão à marca validados.
 
@@ -16308,7 +16310,7 @@ a) Proceder à análise das candidaturas apresentadas;
 
 b) Efetuar proposta fundamentada ao presidente da Câmara com intenção de deferimento ou indeferimento da candidatura;
 
-c) Efetuar o acompanhamento do processo de adesão à marca “Marvão é o destino”;
+c) Efetuar o acompanhamento do processo de adesão à marca “[nome] é o destino”;
 
 d) Fiscalizar o cumprimento por parte dos aderentes, das obrigações e normas impostas pelo presente regulamento;
 
@@ -16318,9 +16320,9 @@ f) Comunicar ao presidente todas e quaisquer situações de que tenha conhecimen
 
 ###### Artigo 3.º — Objetivos de Realização
 
-1 - A marca “Marvão é o Destino” visa contribuir para a promoção e consumo de bens com origem local, através das seguintes metas:
+1 - A marca “[nome] é o Destino” visa contribuir para a promoção e consumo de bens com origem local, através das seguintes metas:
 
-a) Reforço da utilização e reconhecimento da marca “Marvão é o Destino”;
+a) Reforço da utilização e reconhecimento da marca “[nome] é o Destino”;
 
 b) Criação de um selo para identificar os produtos aderentes;
 
@@ -16332,33 +16334,33 @@ e) Organização de campanhas de comunicação e marketing.
 
 ###### Artigo 4.º — Vantagens de Adesão
 
-1 - A marca “Marvão é o Destino”, promovida pelo Município de Marvão, visa reconhecer os produtos e serviços com origem no concelho, com o principal objetivo de dinamizar a economia local. Entre as principais vantagens de adesão à marca destacam-se:
+1 - A marca “[nome] é o Destino”, promovida pelo Município de Marvão, visa reconhecer os produtos e serviços com origem no concelho, com o principal objetivo de dinamizar a economia local. Entre as principais vantagens de adesão à marca destacam-se:
 
 a) Integrar uma estratégia coletiva de promoção de bens com origem no concelho de Marvão;
 
 b) Beneficiar das campanhas de comunicação e marketing da marca, a promover pelo município, e assim reforçar a visibilidade dos produtos e serviços aderentes;
 
-c) Utilizar a marca “Marvão é o Destino” nos rótulos, embalagens e todo o material promocional dos produtos e serviços reconhecidos, possibilitando a imediata identificação, por parte do consumidor, da sua origem, como forma de reconhecimento da sua qualidade e autenticidade;
+c) Utilizar a marca “[nome] é o Destino” nos rótulos, embalagens e todo o material promocional dos produtos e serviços reconhecidos, possibilitando a imediata identificação, por parte do consumidor, da sua origem, como forma de reconhecimento da sua qualidade e autenticidade;
 
 d) Integrar eventos locais, nacionais e internacionais em que o Município de Marvão esteja presente com um espaço ou outras ativações;
 
-e) Integrar o catálogo de produtos e serviços reconhecidos com o selo “Marvão é o Destino”.
+e) Integrar o catálogo de produtos e serviços reconhecidos com o selo “[nome] é o Destino”.
 
 ###### Artigo 5.º — Utilização da Marca
 
-1 - Todas as formas de divulgação e utilização da marca “Marvão é o Destino” devem ter a aprovação do Presidente da Câmara Municipal, só estando autorizada a sua utilização em produtos, serviços e/ou estabelecimentos devidamente creditados.
+1 - Todas as formas de divulgação e utilização da marca “[nome] é o Destino” devem ter a aprovação do Presidente da Câmara Municipal, só estando autorizada a sua utilização em produtos, serviços e/ou estabelecimentos devidamente creditados.
 
-2 - A autorização de uso da marca “Marvão é o Destino” não substituirá de forma alguma o cumprimento dos requisitos e exigências estabelecidos pela legislação vigente para produção, elaboração, transformação, distribuição e/ou venda ao público. O mesmo cumprimento dos requisitos e exigências estabelecidos pela legislação vigente são mandatários para os serviços e estabelecimentos aderentes à marca “Marvão é o Destino”.
+2 - A autorização de uso da marca “[nome] é o Destino” não substituirá de forma alguma o cumprimento dos requisitos e exigências estabelecidos pela legislação vigente para produção, elaboração, transformação, distribuição e/ou venda ao público. O mesmo cumprimento dos requisitos e exigências estabelecidos pela legislação vigente são mandatários para os serviços e estabelecimentos aderentes à marca “[nome] é o Destino”.
 
 3 - A autorização de uso da marca está sujeita ao cumprimento continuado dos requisitos referentes aos quais foi concedida e ao cumprimento dos requisitos que, no futuro, possam ser estabelecidos mediante a reformulação do Regulamento.
 
 4 - A entidade autorizada a utilizar a marca deverá dar conhecimento ao Presidente da Câmara Municipal, no prazo de 15 dias úteis, de factos que afetem a sua legitimação para utilizar a marca. Por exemplo, a suspensão ou revogação de autorizações sanitárias, ou outras necessárias para o exercício da sua atividade.
 
-5 - O uso da marca “Marvão é o Destino” consiste na aplicação do selo “Marvão é o Destino” nos seus rótulos, embalagens e materiais de divulgação. Em contrapartida, a o Presidente da Câmara Municipal compromete-se na promoção regional, nacional e internacional dos produtos, serviços e estabelecimentos certificados.
+5 - O uso da marca “[nome] é o Destino” consiste na aplicação do selo “[nome] é o Destino” nos seus rótulos, embalagens e materiais de divulgação. Em contrapartida, a o Presidente da Câmara Municipal compromete-se na promoção regional, nacional e internacional dos produtos, serviços e estabelecimentos certificados.
 
-6 - A reprodução da marca/selo “Marvão é o Destino” deve ser ajustada às caraterísticas gráficas com as quais foi registada e, especificamente, deve ser adaptada pelo aderente ao modelo e às condições técnicas e gráficas contempladas no manual de identidade e uso da marca. A reprodução da marca/selo “Marvão é o Destino” está sempre sujeita a uma validação por parte do Presidente da Câmara Municipal, seja em que formato ou fim for (desde arte-final para produção, apresentação powerpoint, websites, redes sociais, vídeos).
+6 - A reprodução da marca/selo “[nome] é o Destino” deve ser ajustada às caraterísticas gráficas com as quais foi registada e, especificamente, deve ser adaptada pelo aderente ao modelo e às condições técnicas e gráficas contempladas no manual de identidade e uso da marca. A reprodução da marca/selo “[nome] é o Destino” está sempre sujeita a uma validação por parte do Presidente da Câmara Municipal, seja em que formato ou fim for (desde arte-final para produção, apresentação powerpoint, websites, redes sociais, vídeos).
 
-7 - O selo “Marvão é o Destino” não pode ser usado de maneira a desacreditar ou enganar os consumidores sobre as caraterísticas do produto.
+7 - O selo “[nome] é o Destino” não pode ser usado de maneira a desacreditar ou enganar os consumidores sobre as caraterísticas do produto.
 
 8 - A utilização fraudulenta ou não autorizada da marca será alvo de processo das autoridades competentes.
 
@@ -16370,37 +16372,37 @@ a) Manter as condições de acesso de cada produto, serviço ou estabelecimento 
 
 b) Comunicar ao Presidente da Câmara Municipal qualquer alteração à informação que consta no formulário de inscrição;
 
-c) Atualizar a informação relativa ao produto, serviço ou estabelecimento e imagem da aplicação do selo nos mesmos, para efeitos de divulgação no website e redes sociais da iniciativa e no catálogo da marca “Marvão é o Destino”;
+c) Atualizar a informação relativa ao produto, serviço ou estabelecimento e imagem da aplicação do selo nos mesmos, para efeitos de divulgação no website e redes sociais da iniciativa e no catálogo da marca “[nome] é o Destino”;
 
 d) Aceitar todas as ações de verificação, controlo e fiscalização solicitadas;
 
-e) Utilizar de forma eficaz e visível a marca “Marvão é o Destino” em todos os produtos/serviços para os quais o seu uso foi autorizado;
+e) Utilizar de forma eficaz e visível a marca “[nome] é o Destino” em todos os produtos/serviços para os quais o seu uso foi autorizado;
 
-f) Cumprir as regras de reprodução gráfica e utilização do selo, conforme definido no manual de identidade e uso da marca “Marvão é o Destino”;
+f) Cumprir as regras de reprodução gráfica e utilização do selo, conforme definido no manual de identidade e uso da marca “[nome] é o Destino”;
 
-g) Submeter a aprovação prévia do Presidente da Câmara Municipal o(s) suporte(s) onde vai ser aplicado o selo da marca “Marvão é o Destino”;
+g) Submeter a aprovação prévia do Presidente da Câmara Municipal o(s) suporte(s) onde vai ser aplicado o selo da marca “[nome] é o Destino”;
 
 h) Submeter qualquer nova proposta de utilização do selo à prévia aprovação do Presidente da Câmara Municipal;
 
-i) Comunicar, com a antecedência de 60 dias, a intenção de deixar de utilizar o selo da marca “Marvão é o Destino” nos produtos, serviços ou estabelecimentos aderentes, para efeito de retirada do direito de utilização do marca e selo que lhes diga respeito;
+i) Comunicar, com a antecedência de 60 dias, a intenção de deixar de utilizar o selo da marca “[nome] é o Destino” nos produtos, serviços ou estabelecimentos aderentes, para efeito de retirada do direito de utilização do marca e selo que lhes diga respeito;
 
 j) Estar disposto a participar em feiras e eventos promocionais que o Presidente da Câmara Municipal organize ou participe;
 
 k) Cumprir e manter os requisitos e exigências estabelecidos na legislação em vigor para produção, processamento, transformação, distribuição e/ou venda ao público de produtos autorizados. Devem cumprir a legislação sanitária e ambiental e estar devidamente habilitados para realizar a atividade por meio de licenças ou autorizações necessárias.
 
-2 - No caso de estabelecimentos, os aderentes ficam, ainda, obrigados a divulgar a adesão através de sinalética da marca “Marvão é o Destino”, a colocar no exterior, em local visível, e da disponibilização de material informativo referente à marca no local.
+2 - No caso de estabelecimentos, os aderentes ficam, ainda, obrigados a divulgar a adesão através de sinalética da marca “[nome] é o Destino”, a colocar no exterior, em local visível, e da disponibilização de material informativo referente à marca no local.
 
-3 - No caso de incumprimento das obrigações previstas nos números anteriores, o Presidente da Câmara Municipal poderá não autorizar a adesão, manutenção ou renovação da adesão à marca “Marvão é o Destino” para produtos, serviços ou estabelecimentos aderentes.
+3 - No caso de incumprimento das obrigações previstas nos números anteriores, o Presidente da Câmara Municipal poderá não autorizar a adesão, manutenção ou renovação da adesão à marca “[nome] é o Destino” para produtos, serviços ou estabelecimentos aderentes.
 
 ###### Artigo 7.º — Requisitos Gerais de Adesão
 
-1 - Podem candidatar-se à marca “Marvão é o Destino” as unidades de alojamento, restauração, estabelecimentos comerciais, produtores e agrupamentos de produtores locais, artesãos, associações e empresas de animação e de atividades turísticas pertencentes ao concelho de Marvão.
+1 - Podem candidatar-se à marca “[nome] é o Destino” as unidades de alojamento, restauração, estabelecimentos comerciais, produtores e agrupamentos de produtores locais, artesãos, associações e empresas de animação e de atividades turísticas pertencentes ao concelho de Marvão.
 
 2 - A atribuição da marca prevê o cumprimento de requisitos mínimos necessários, nomeadamente:
 
 a) Os produtos e serviços candidatos serão avaliados por uma Comissão de Avaliação;
 
-b) As entidades que desejam integrar a marca “Marvão é o Destino” deverão assinar e entregar, juntamente com a Ficha de Inscrição, uma Declaração de Compromisso que atesta a sua conformidade para com os critérios, deveres e direitos de adesão à marca “Marvão é o Destino” presencialmente ou por email para geral@cm-marvao.pt;
+b) As entidades que desejam integrar a marca “[nome] é o Destino” deverão assinar e entregar, juntamente com a Ficha de Inscrição, uma Declaração de Compromisso que atesta a sua conformidade para com os critérios, deveres e direitos de adesão à marca “[nome] é o Destino” presencialmente ou por email para geral@cm-marvao.pt;
 
 c) Todas as tipologias da atividade deverão ter sede, ou instalações, no concelho de Marvão. Serão avaliadas pontualmente exceções, desde que devidamente justificadas, sendo necessário, neste caso, comprovar que o proponente contribui inequivocamente para a marca e para os valores a ela associados, criando valor para o concelho e para a comunidade.
 
@@ -16408,35 +16410,35 @@ c) Todas as tipologias da atividade deverão ter sede, ou instalações, no conc
 
 Unidades de alojamento
 
-1 - Para além das condições gerais de atribuição, as unidades de alojamento que pretendam aderir à marca “Marvão é o Destino” terão que:
+1 - Para além das condições gerais de atribuição, as unidades de alojamento que pretendam aderir à marca “[nome] é o Destino” terão que:
 
 a) Ter sede no concelho de Marvão, privilegiando a arte de bem receber, atendimento personalizado, serviços de qualidade, indo de encontro à identidade da região incluindo os aspetos da sua cultura, história, tradição e paisagem;
 
-b) Divulgar a marca “Marvão é o Destino”, através da colocação de sinalética no exterior da unidade de alojamento e da disponibilização de material promocional da iniciativa.
+b) Divulgar a marca “[nome] é o Destino”, através da colocação de sinalética no exterior da unidade de alojamento e da disponibilização de material promocional da iniciativa.
 
 Restauração
 
-1 - Para além das condições gerais de atribuição, os restaurantes, cafés, bares e pastelarias que pretendam aderir à marca “Marvão é o Destino” terão que:
+1 - Para além das condições gerais de atribuição, os restaurantes, cafés, bares e pastelarias que pretendam aderir à marca “[nome] é o Destino” terão que:
 
 a) Ter sede no concelho de Marvão;
 
 b) Oferecer, nas suas ementas ou catálogos, um mínimo de dois pratos ou produtos reconhecidos como tradicionais do concelho de Marvão e/ou com origem no território. Neste âmbito, incluem-se tanto os pratos tradicionais, que privilegiem a utilização de produtos locais, como os vinhos, queijos, doçaria, entre outros produtos;
 
-c) Divulgar a marca “Marvão é o Destino”, através da colocação de sinalética no exterior do estabelecimento e da disponibilização de material promocional da iniciativa no estabelecimento.
+c) Divulgar a marca “[nome] é o Destino”, através da colocação de sinalética no exterior do estabelecimento e da disponibilização de material promocional da iniciativa no estabelecimento.
 
 Empresas de animação e atividades turísticas
 
-1 - Para além das condições gerais de atribuição, as empresas de animação e atividades turísticas que pretendam aderir à marca “Marvão é o Destino” terão que:
+1 - Para além das condições gerais de atribuição, as empresas de animação e atividades turísticas que pretendam aderir à marca “[nome] é o Destino” terão que:
 
 a) Ser desenvolvidas no concelho de Marvão;
 
 b) Desenvolver atividades turísticas e recreativas ligadas à ao património natural, cultural e histórico do concelho de Marvão;
 
-c) Divulgar a marca “Marvão é o Destino”, através da colocação de sinalética no exterior do estabelecimento, sempre que aplicável, e da disponibilização de material promocional da iniciativa nos locais de prestação de serviços.
+c) Divulgar a marca “[nome] é o Destino”, através da colocação de sinalética no exterior do estabelecimento, sempre que aplicável, e da disponibilização de material promocional da iniciativa nos locais de prestação de serviços.
 
 Produtos
 
-1 - Para além das condições gerais de atribuição, os produtos que pretendam aderir à marca “Marvão é o Destino” terão que:
+1 - Para além das condições gerais de atribuição, os produtos que pretendam aderir à marca “[nome] é o Destino” terão que:
 
 a) Ter sede no concelho de Marvão;
 
@@ -16446,7 +16448,7 @@ c) Contribuir para a promoção do concelho de Marvão enquanto território de o
 
 Estabelecimentos comerciais e associações
 
-1 - Para além das condições gerais de atribuição, os estabelecimentos comerciais (como lojas de artesanato) e as associações (comerciais ou de produtores), que pretendam aderir à marca “Marvão é o Destino” terão que:
+1 - Para além das condições gerais de atribuição, os estabelecimentos comerciais (como lojas de artesanato) e as associações (comerciais ou de produtores), que pretendam aderir à marca “[nome] é o Destino” terão que:
 
 a) Ter sede no concelho de Marvão;
 
@@ -16454,13 +16456,13 @@ b) No caso dos estabelecimentos comerciais, vender produtos de origem em Marvão
 
 c) No caso das associações, trabalhar diretamente com agentes económicos do concelho de Marvão e contribuir para o desenvolvimento da sua atividade;
 
-d) Divulgar a marca “Marvão é o Destino” através da colocação de sinalética no exterior do estabelecimento e da disponibilização de material promocional da iniciativa nas suas instalações.
+d) Divulgar a marca “[nome] é o Destino” através da colocação de sinalética no exterior do estabelecimento e da disponibilização de material promocional da iniciativa nas suas instalações.
 
 ###### Artigo 9.º — Candidatura e Método de Avaliação
 
 Ficha de Inscrição
 
-1 - Os interessados deverão preencher a Ficha de Inscrição e a Declaração de Compromisso que se encontram em anexo e entregar presencialmente, ou por email, para geral@cm-marvao.pt, bem como uma fotografia representativa dos produtos, estabelecimentos ou serviços que queiram aderir à marca “Marvão é o Destino”.
+1 - Os interessados deverão preencher a Ficha de Inscrição e a Declaração de Compromisso que se encontram em anexo e entregar presencialmente, ou por email, para geral@cm-marvao.pt, bem como uma fotografia representativa dos produtos, estabelecimentos ou serviços que queiram aderir à marca “[nome] é o Destino”.
 
 Avaliação
 
@@ -16468,7 +16470,7 @@ Avaliação
 
 2 - A primeira fase da avaliação é o estudo de cada candidatura.
 
-3 - No caso de ser concedido o direito de utilização da marca “Marvão é o Destino” serão facultados materiais gráficos e virtuais adaptados a cada tipo de produto ou serviço. A marca tem associado um logótipo, já registado, que será o símbolo a utilizar por todos os aderentes e deverá cumprir todos os requisitos estabelecidos para cada uma das classes, a estar presente, de forma visível, em todos os materiais de comunicação desenvolvidos pelo aderente e nos meios/espaços utilizados para o desenvolvimento da sua atividade.
+3 - No caso de ser concedido o direito de utilização da marca “[nome] é o Destino” serão facultados materiais gráficos e virtuais adaptados a cada tipo de produto ou serviço. A marca tem associado um logótipo, já registado, que será o símbolo a utilizar por todos os aderentes e deverá cumprir todos os requisitos estabelecidos para cada uma das classes, a estar presente, de forma visível, em todos os materiais de comunicação desenvolvidos pelo aderente e nos meios/espaços utilizados para o desenvolvimento da sua atividade.
 
 ###### Artigo 10.º — Controlo, Vigência, Renovação e Revogação da Utilização da Marca
 
@@ -16488,9 +16490,9 @@ Vigência de autorização do uso da marca
 
 Revalidação de utilização da marca
 
-1 - O processo de revalidação de utilização do selo da marca “Marvão é o Destino” é anual, salvo incumprimento do estabelecido no presente regulamento ou manifestação do aderente, que deve ser comunicada ao Presidente da Câmara Municipal, através da formalização por email ou carta registada.
+1 - O processo de revalidação de utilização do selo da marca “[nome] é o Destino” é anual, salvo incumprimento do estabelecido no presente regulamento ou manifestação do aderente, que deve ser comunicada ao Presidente da Câmara Municipal, através da formalização por email ou carta registada.
 
-2 - Em caso de não renovação da utilização do selo da marca “Marvão é o Destino” ou de retirada do direito de utilização, o aderente deverá retirar de comercialização os produtos ou serviços com a aplicação daquele selo, ou retirar qualquer menção à adesão ao selo “Marvão é o Destino” nos estabelecimentos aderentes, no prazo máximo de sessenta dias contados da cessação da vigência da declaração de conformidade ou de renovação anteriormente autorizada.
+2 - Em caso de não renovação da utilização do selo da marca “[nome] é o Destino” ou de retirada do direito de utilização, o aderente deverá retirar de comercialização os produtos ou serviços com a aplicação daquele selo, ou retirar qualquer menção à adesão ao selo “[nome] é o Destino” nos estabelecimentos aderentes, no prazo máximo de sessenta dias contados da cessação da vigência da declaração de conformidade ou de renovação anteriormente autorizada.
 
 Rescisão do direito de uso da marca
 
@@ -16500,7 +16502,7 @@ Rescisão do direito de uso da marca
 
 Revogação de autorização de uso da marca
 
-A autorização para uso da marca “Marvão é o Destino”, como também o uso do seu selo, poderá ser revogada automaticamente pelo Presidente da Câmara Municipal caso ocorra uma das seguintes situações:
+A autorização para uso da marca “[nome] é o Destino”, como também o uso do seu selo, poderá ser revogada automaticamente pelo Presidente da Câmara Municipal caso ocorra uma das seguintes situações:
 
 a) Quando o uso da marca pelo titular da autorização contradizer ou exceder as condições estabelecidas no presente regulamento e na própria autorização, ou se o uso for manifestamente prejudicial para os fins para os quais a autorização foi concedida, como, por exemplo, usar a marca como marca principal do produto;
 
@@ -16508,17 +16510,17 @@ b) Quando o titular da autorização, ou os produtos para os quais foi autorizad
 
 Procedimento para a revogação do uso da marca
 
-1 - Sempre que se verifique a ocorrência de qualquer circunstância que justifique a revogação do uso da marca “Marvão é o Destino”, o Presidente da Câmara Municipal comunicará este facto ao aderente, disponibilizando os factos, omissões ou circunstâncias que provocam a revogação da autorização de uso da mesma.
+1 - Sempre que se verifique a ocorrência de qualquer circunstância que justifique a revogação do uso da marca “[nome] é o Destino”, o Presidente da Câmara Municipal comunicará este facto ao aderente, disponibilizando os factos, omissões ou circunstâncias que provocam a revogação da autorização de uso da mesma.
 
-2 - A revogação da autorização de uso da marca “Marvão é o Destino” provocará o imediato cancelamento do uso da mesma, devendo o aderente cancelar a utilização de todo e qualquer material publicitário e de divulgação que ostente o logótipo ou selo, como também qualquer menção.
+2 - A revogação da autorização de uso da marca “[nome] é o Destino” provocará o imediato cancelamento do uso da mesma, devendo o aderente cancelar a utilização de todo e qualquer material publicitário e de divulgação que ostente o logótipo ou selo, como também qualquer menção.
 
 ###### Artigo 11.º — Disposições Finais
 
 Ações em defesa da marca
 
-1 - Compete ao Presidente da Câmara Municipal, o recurso aos tribunais para defesa da marca “Marvão é o destino”, de acordo com os critérios legais concretamente aplicáveis.
+1 - Compete ao Presidente da Câmara Municipal, o recurso aos tribunais para defesa da marca “[nome] é o destino”, de acordo com os critérios legais concretamente aplicáveis.
 
-2 - Se as entidades autorizadas tiverem conhecimento de alegada violação da marca “Marvão é o Destino”, poderão dar conhecimento de tal facto ao Presidente da Câmara Municipal, que lhes concedeu a autorização, a qual poderá desencadear ações contra antigas entidades autorizadas que não cessem a utilização da marca, uma vez que lhes tenha sido revogada a autorização.
+2 - Se as entidades autorizadas tiverem conhecimento de alegada violação da marca “[nome] é o Destino”, poderão dar conhecimento de tal facto ao Presidente da Câmara Municipal, que lhes concedeu a autorização, a qual poderá desencadear ações contra antigas entidades autorizadas que não cessem a utilização da marca, uma vez que lhes tenha sido revogada a autorização.
 
 Responsabilidades
 
@@ -16530,11 +16532,11 @@ Responsabilidades
 
 Proteção de dados
 
-1 - Os dados de caráter pessoal que constem nas solicitações remetidas pelos interessados, serão tratados confidencialmente pelo titular que na solicitação deve autorizar expressamente o referido tratamento, com a única finalidade de verificação de cumprimento dos requisitos regulamentados, para outorga da autorização de utilizações da marca “Marvão é o Destino”. Para tal fim, os dados poderão ser cedidos às autoridades de certificação designadas ou contratadas pelo Presidente da Câmara Municipal, às quais se imporá a obrigação de confidencialidade e de cedência a terceiros.
+1 - Os dados de caráter pessoal que constem nas solicitações remetidas pelos interessados, serão tratados confidencialmente pelo titular que na solicitação deve autorizar expressamente o referido tratamento, com a única finalidade de verificação de cumprimento dos requisitos regulamentados, para outorga da autorização de utilizações da marca “[nome] é o Destino”. Para tal fim, os dados poderão ser cedidos às autoridades de certificação designadas ou contratadas pelo Presidente da Câmara Municipal, às quais se imporá a obrigação de confidencialidade e de cedência a terceiros.
 
 2 - No caso de não ser concedida a autorização, os dados serão eliminados.
 
-3 - Uma vez concedida a autorização, os dados serão tratados para a sua integração no Registo de Pessoas Autorizadas (Registo de utilizadores da marca “Marvão é o Destino”) será retirada do Registo e eliminados os dados, da pessoa que perde a autorização.
+3 - Uma vez concedida a autorização, os dados serão tratados para a sua integração no Registo de Pessoas Autorizadas (Registo de utilizadores da marca “[nome] é o Destino”) será retirada do Registo e eliminados os dados, da pessoa que perde a autorização.
 
 4 - Com caráter geral, e exceto no disposto anteriormente, a possibilidade de cedência dos dados a autoridades de certificação designadas ou contratadas pelo Presidente da Câmara Municipal para verificação do cumprimento dos requisitos regulamentados, ou por obrigação legal, os dados pessoais não são comunicados a terceiros.
 
@@ -16550,7 +16552,7 @@ Dever de sigilo
 
 Alterações ao regulamento
 
-O Município de Marvão, como proprietário da marca “Marvão é o Destino”, será a única entidade autorizada a fazer as modificações ao presente regulamento e seus anexos. Essas modificações serão notificadas às entidades autorizadas a utilizar a marca, para que possam cumprir as suas disposições.
+O Município de Marvão, como proprietário da marca “[nome] é o Destino”, será a única entidade autorizada a fazer as modificações ao presente regulamento e seus anexos. Essas modificações serão notificadas às entidades autorizadas a utilizar a marca, para que possam cumprir as suas disposições.
 
 Erros ou omissões
 

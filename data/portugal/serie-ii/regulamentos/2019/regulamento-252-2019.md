@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ k) Políticas de Desenvolvimento dos Recursos Humanos;
 
 l) Relações Internacionais;
 
-m) Serviço Social - Erasmus Mundus - MA Advanced Development in Social Work;
+m) Serviço Social - [nome] - MA Advanced Development in Social Work;
 
 n) Sociedade Risco e Saúde;
 
@@ -605,7 +607,7 @@ Parecer favorável do Conselho Científico, em 20 de julho de 2018.
 
 Aprovado pelo Presidente do ISCSP, em 27 de julho de 2018.
 
-27 de julho de 2018. - O Presidente, Prof. Cat. Manuel Meirinho.
+27 de julho de 2018. - O Presidente, Prof. Cat. [nome].
 
 ## ANEXO A — Estrutura do projeto de trabalho final de mestrado
 

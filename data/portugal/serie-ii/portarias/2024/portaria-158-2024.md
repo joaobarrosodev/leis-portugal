@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 158/2024
 
-A Igreja de Nossa Senhora da Purificação de Oeiras começou a ser erguida em 1702, no local de um templo de génese trecentista com a mesma invocação, que terá estado na origem da paróquia de Oeiras. O edifício atual, destinado a servir uma freguesia em franca expansão, foi projetado pelo arquiteto régio João Antunes, figura maior do barroco nacional. A igreja sofreu novas obras após o Terremoto de 1755, das quais resultaram diversos elementos pombalinos contrastando com o estilo inicial.
+A Igreja de Nossa Senhora da Purificação de Oeiras começou a ser erguida em 1702, no local de um templo de génese trecentista com a mesma invocação, que terá estado na origem da paróquia de Oeiras. O edifício atual, destinado a servir uma freguesia em franca expansão, foi projetado pelo arquiteto régio [nome], figura maior do barroco nacional. A igreja sofreu novas obras após o Terremoto de 1755, das quais resultaram diversos elementos pombalinos contrastando com o estilo inicial.
 
 No interior, destacam-se os mármores policromos conjugados com ciclos pictóricos filiáveis num barroco decididamente pós-tenebrista, bem como peças setecentistas de grande interesse, como a pia batismal, os púlpitos ou o notável lavatório da sacristia, e ainda outras que se conservaram do templo anterior, incluindo um excelente arcaz e algumas pinturas muito singelas, provenientes de um antigo retábulo maneirista.
 

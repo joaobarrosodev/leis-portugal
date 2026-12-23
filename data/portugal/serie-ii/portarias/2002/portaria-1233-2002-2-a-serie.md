@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ Quadro de oficiais ADMAER:
 
 Coronel:
 
-TCOR ADMAER ADCN 020583-E, Eurico Manuel Claro Marmelo da Luz - NAPMA.
+TCOR ADMAER ADCN [número], [nome] - NAPMA.
 
-TCOR ADMAER Q 023196-H, João Pereira de Araújo - GAEMFA.
+TCOR ADMAER Q [número], [nome] - GAEMFA.
 
-O primeiro-oficial mantem-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ADMAER 001030-J, Manuel António Lourenço de Campos Almeida, verificada em 27 de Junho de 2002.
+O primeiro-oficial mantem-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ADMAER [número], [nome], verificada em 27 de Junho de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Junho de 2002.
 
-Ficam colocados por esta ordem na respectiva lista de antiguidades à esquerda do COR ADMAER 020582-G, João Pedro Ferreira Leitão.
+Ficam colocados por esta ordem na respectiva lista de antiguidades à esquerda do COR ADMAER [número], [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

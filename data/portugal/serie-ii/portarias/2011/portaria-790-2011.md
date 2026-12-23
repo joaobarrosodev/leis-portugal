@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2595417:por
 title: Portaria n.º 790/2011
 short_title: null
-summary: Promoção a capitão do tenente NIM 05406596, António Valente
+summary: Promoção a capitão do tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por portaria de 21 de Outubro de 2011 do Major-General Director de Administração de Recursos Humanos, no uso da subdelegação de competências do Exmo Tenente-General Ajudante-General do Exército, por delegação de SExa o General Chefe do Estado-Maior do Exército, conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de Janeiro e publicado no Diário da República, 2.ª série, n.º 21 de 31 de Janeiro de 2011 (pág.s 5884 e 5885), atento ao Despacho de SExa o General CEME, de 15 de Outubro de 2011, transmitido pela Nota n.º 11523, de 20 de Outubro de 2011, do GabCEME, após Despacho de concordância de 14 de Outubro de 2011, de SExa. o Secretário de Estado Adjunto e da Defesa Nacional, exarado no Oficio n.º 4110/CG de 04 de Outubro de 2011, da DGPRM, foi promovido ao posto de CAPITÃO, nos termos do n.º 1 do artigo 183.º e da alínea d) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º alínea b) do n.º 1 do artigo 217.º e artigo 239.º do referido Estatuto, o seguinte militar que se encontrava na situação de demorado:
 
-Tenente MAT 05406596, António Adalberto de Almeida Valente.
+Tenente MAT [número], [nome].
 
 Este oficial conta a antiguidade desde 01 de Outubro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

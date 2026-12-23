@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1159467:por
 title: Deliberação n.º 1093/2008
 short_title: null
-summary: Nomeação de Hugo João Felgueiras Antas na categoria de estagiário da carreira de pessoal técnico superior
+summary: Nomeação de [nome] na categoria de estagiário da carreira de pessoal técnico superior
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 1 de Abril de 2008:
 
-Hugo João Felgueiras Antas, assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal deste Hospital - nomeado em comissão de serviço, precedendo concurso, na categoria de estagiário, escalão 1, índice 321, da carreira de pessoal técnico superior, com efeitos à data da aceitação de nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal deste Hospital - nomeado em comissão de serviço, precedendo concurso, na categoria de estagiário, escalão 1, índice 321, da carreira de pessoal técnico superior, com efeitos à data da aceitação de nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
 
 3 de Abril de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

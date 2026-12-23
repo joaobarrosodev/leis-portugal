@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,6 +113,6 @@ Mercado potencial de embalagens nos SMAUT
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/07/126000000/2786627866.pdf)
 
-17 de Junho de 2011. - O Secretário de Estado do Ambiente, Humberto Delgado Ubach Chaves Rosa.
+17 de Junho de 2011. - O Secretário de Estado do Ambiente, Humberto Delgado [nome].
 
 204835411

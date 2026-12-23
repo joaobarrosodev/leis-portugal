@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,9 +150,9 @@ Os médicos dentistas qualificados em medicina dentária no sono devem saber ide
 
 Adultos e Crianças e pacientes com necessidades especiais (S. Down, Atletas, Grávidas, Condutores profissionais e pilotos de aviação);
 
-Distúrbios Respiratórios Relacionados com o sono: Ronco (apneico e não apneico), Apneia Obstrutiva do Sono (na qual se inclui o síndrome de resistência da via aérea superior e as hipopneias);
+Distúrbios Respiratórios Relacionados com o sono: Ronco (apneico e não apneico), [nome] (na qual se inclui o síndrome de resistência da via aérea superior e as hipopneias);
 
-Distúrbios relacionados com o movimento: Bruxismo relacionado com o sono (primário ou secundário); O bruxismo do sono, está classificado como um distúrbio de movimento pela ICSD-3 (International Classification of Sleep Disorders-3), causando fragmentação do sono e consequente impacto negativo na qualidade de vida dos doentes, desempenho cognitivo e estado emocional, entre outras.
+Distúrbios relacionados com o movimento: Bruxismo relacionado com o sono (primário ou secundário); O bruxismo do sono, está classificado como um distúrbio de movimento pela ICSD-3 (International Classification of [nome]-3), causando fragmentação do sono e consequente impacto negativo na qualidade de vida dos doentes, desempenho cognitivo e estado emocional, entre outras.
 
 Dor orofacial relacionada com o Sono: Odontalgia atípica; Síndrome de boca ardente; Cefaleia; Disfunção temporomandibular;
 
@@ -162,7 +164,7 @@ Alterações craniofaciais relacionadas com o sono.
 
 Com base nas diretrizes do parágrafo anterior, a competência setorial no sono compreende, ainda: identificar bruxismo do sono, identificar os fatores de risco associados, através do reconhecimento de sinais e sintomas extra-orais, como dor facial, intraorais, como desgastes dentários, alterações nas mucosas e emocionais, como stress e ansiedade. Deve ainda realizar a sua orientação terapêutica numa perspetiva multidisciplinar a qual deve incluir fisioterapeutas, psicólogos, entre outras especialidades médicas e não médicas, considerando o bem-estar e qualidade de vida do doente. O médico dentista competente deve ter a capacidade de realizar dispositivos intraorais adequados ao quadro clínico inicial do doente.
 
-Relativamente ao grupo de população especial, como atletas e de acordo com as guidelines estabelecidas pela Task Force Britânica de Sono e Bem-Estar, British Consensus Sport Sleep Medicine e American College of Sports Medicine a relação entre a medicina do sono e a medicina desportiva é primordial. O sono é um determinante importante na saúde dos atletas, bem-estar e performance. O médico dentista integrado nas equipas multidisciplinares deverá ter um importante papel na promoção da saúde e bem-estar destes atletas, através do sono promovendo: o rastreio/screening dos distúrbios do sono, com a aplicação de questionários e elaboração de história clínica, a educação em sono baseada na evidência a atletas e treinadores, a incorporação de regras de higiene do sono na rotina diária dos atletas, que incluam um ambiente e horários apropriados (com a inclusão de 30 a 60 m de sleep onset), a elaboração da história clínica de acordo com a guideline. Os médicos dentistas qualificados em medicina dentária no sono, devem estabelecer protocolos de colaboração e atuação com o médico qualificado em medicina do sono no sentido de delinear o fluxograma da abordagem terapêutica ao doente. Os médicos dentistas qualificados em medicina dentária no sono devem garantir que a sua prática clínica não ultrapasse a sua área de competência.
+Relativamente ao grupo de população especial, como atletas e de acordo com as guidelines estabelecidas pela Task Force Britânica de Sono e Bem-Estar, [nome] of Sports Medicine a relação entre a medicina do sono e a medicina desportiva é primordial. O sono é um determinante importante na saúde dos atletas, bem-estar e performance. O médico dentista integrado nas equipas multidisciplinares deverá ter um importante papel na promoção da saúde e bem-estar destes atletas, através do sono promovendo: o rastreio/screening dos distúrbios do sono, com a aplicação de questionários e elaboração de história clínica, a educação em sono baseada na evidência a atletas e treinadores, a incorporação de regras de higiene do sono na rotina diária dos atletas, que incluam um ambiente e horários apropriados (com a inclusão de 30 a 60 m de sleep onset), a elaboração da história clínica de acordo com a guideline. Os médicos dentistas qualificados em medicina dentária no sono, devem estabelecer protocolos de colaboração e atuação com o médico qualificado em medicina do sono no sentido de delinear o fluxograma da abordagem terapêutica ao doente. Os médicos dentistas qualificados em medicina dentária no sono devem garantir que a sua prática clínica não ultrapasse a sua área de competência.
 
 O presente projeto de regulamento foi proposto pela Comissão Constitutiva da Medicina Dentária no Sono à Comissão de Acompanhamento, a qual o propôs ao Conselho Diretivo para aprovação.
 
@@ -234,11 +236,11 @@ iv) Experiência comprovada, através da apresentação de casos clínicos trata
 
 3 - A formação deve respeitar um ratio de professor por aluno de 1 para 26 nas aulas teóricas, como máximo, e de 1 professor para 8-10 alunos na componente prática de modo a garantir a qualidade da mesma.
 
-4 - O corpo docente da formação deverá ser constituído pelo menos por 80 % dos docentes, com competência em medicina no sono e medicina dentária no sono e/ou com certificação internacional (academias competentes internacionais, como a EADSM (European Academy of Dental Sleep Medicine), ESRS (European Sleep Research Society), AADSM (American Academy of Dental Sleep Medicine) e congêneres cientificamente associadas e ainda Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros como Masters ou Pós Graduações Internacionais Universitárias.
+4 - O corpo docente da formação deverá ser constituído pelo menos por 80 % dos docentes, com competência em medicina no sono e medicina dentária no sono e/ou com certificação internacional (academias competentes internacionais, como a EADSM (European Academy of [nome]), ESRS (European Sleep Research Society), AADSM (American Academy of [nome]) e congêneres cientificamente associadas e ainda Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros como Masters ou Pós Graduações Internacionais Universitárias.
 
 5 - São fixadas as áreas de formação indicadas no Anexo I a este regulamento, as quais, face ao constante desenvolvimento técnico e científico poderão ser objeto de atualização por decisão do Conselho Diretivo da OMD, ouvida a Comissão de Acompanhamento ou a comissão de avaliação de acesso à competência setorial em causa (caso exista).
 
-6 - Para efeitos de cumprimento do requisito previsto na alínea (iii) do artigo 3.º apenas será considerada a formação que seja considerada idónea pela OMD, sem prejuízo do disposto no n.º 8 e que seja ministrada por EADSM (European Academy of Dental Sleep Medicine), ESRS (European Sleep Research Society), AADSM (American Academy of Dental Sleep Medicine) e congêneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros Masters ou Pós Graduações Internacionais Universitárias.
+6 - Para efeitos de cumprimento do requisito previsto na alínea (iii) do artigo 3.º apenas será considerada a formação que seja considerada idónea pela OMD, sem prejuízo do disposto no n.º 8 e que seja ministrada por EADSM (European Academy of [nome]), ESRS (European Sleep Research Society), AADSM (American Academy of [nome]) e congêneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros Masters ou Pós Graduações Internacionais Universitárias.
 
 7 - As entidades formadoras que tenham formação nos termos definidos nos números anteriores poderão solicitar à OMD a atribuição de idoneidade da formação.
 
@@ -250,7 +252,7 @@ iv) Experiência comprovada, através da apresentação de casos clínicos trata
 
 11 - A formação obtida por candidatos no estrangeiro poderá ser reconhecida para efeitos de acesso à competência setorial se ficar demonstrado que cumpre com os critérios fixados no presente regulamento e seja lecionada por uma entidade formadora admitida ao abrigo deste regulamento ou ainda mediante a exibição de certificado de reconhecimento da formação emitido ao abrigo do [Decreto-Lei n.º 66/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), de 16 de agosto.
 
-12 - Para efeitos do número anterior, considera-se como idónea a titularidade de diplomas e certificações emitidas pelas academias competentes internacionais, como as academias EADSM (European Academy of Dental Sleep Medicine), ESRS (European Sleep Research Society), AADSM (American Academy of Dental Sleep Medicine) e congéneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospital Hospitalares ou outros Masters ou Pós Graduações Internacionais Universitárias, desde que se encontrem em conformidade com os requisitos de formação previstos no n.º 1 do artigo 4.º
+12 - Para efeitos do número anterior, considera-se como idónea a titularidade de diplomas e certificações emitidas pelas academias competentes internacionais, como as academias EADSM (European Academy of [nome]), ESRS (European Sleep Research Society), AADSM (American Academy of [nome]) e congéneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospital Hospitalares ou outros Masters ou Pós Graduações Internacionais Universitárias, desde que se encontrem em conformidade com os requisitos de formação previstos no n.º 1 do artigo 4.º
 
 ###### Artigo 5.º — Casos Clínicos
 
@@ -258,13 +260,13 @@ iv) Experiência comprovada, através da apresentação de casos clínicos trata
 
 a) 5 (cinco) casos de sucesso terapêutico com diferentes graus de severidade de apneia e ronco de acordo com a linhas de orientação para os dispositivos intraorais (apresentar pelo menos 3 (três) tipos dispositivos diferentes, em que um dos casos tem terapia combinada);
 
-b) 1 (um) caso de sucesso terapêutico de DROS - Distúrbios Respiratórios Obstrutivos do Sono em populações especiais como, atletas de alta competição, grávidas, condutores profissionais, pilotos de aviação ou pacientes sindrômicos.
+b) 1 (um) caso de sucesso terapêutico de DROS - Distúrbios [nome] em populações especiais como, atletas de alta competição, grávidas, condutores profissionais, pilotos de aviação ou pacientes sindrômicos.
 
 c) 2 (dois) casos de não resposta terapêutico (apresentar opções de tratamento ou encaminhamento);
 
 d) 2 (dois) casos de Screening pediátrico (demonstrar conhecimento no rastreio e identificação de população de risco pediátrica, com HC (história clínica), exame intraoral, exame extra oral e postural, aplicação de questionários PSQ, OSA 18 e encaminhamento);
 
-e) 2 (dois) casos clínicos de Bruxismo do Sono em adultos, isolado de DROS - Distúrbios Respiratórios Obstrutivos do Sono, (HC, diagnóstico clínico e tratamento);
+e) 2 (dois) casos clínicos de Bruxismo do Sono em adultos, isolado de DROS - Distúrbios [nome], (HC, diagnóstico clínico e tratamento);
 
 2 - Os casos clínicos deverão ter em consideração os seguintes indicadores para controlo da terapia:
 
@@ -332,7 +334,7 @@ Observação freio lingual e labial.
 
 g) Avaliação e palpação da ATM, musculatura orofacial e estruturas anexas;
 
-h) Amplitude de movimento articular; Registo de amplitude de movimento mandibular, registo terapêutico inicial, registo terapêutico validado com ou sem DISE (Drug Induced Sleep Endoscopy) ou outro método de validação (nasofaringoscópio, rinofaringómetro);
+h) Amplitude de movimento articular; Registo de amplitude de movimento mandibular, registo terapêutico inicial, registo terapêutico validado com ou sem DISE ([nome]) ou outro método de validação (nasofaringoscópio, rinofaringómetro);
 
 i) Identificação dos fatores preditivos de sucesso e insucesso terapêutico;
 
@@ -390,7 +392,7 @@ c) Apresentação de prova de acordo com sorteio pela comissão de avaliação d
 
 3 - O candidato deverá frequentar pelo menos 40 (quarenta) horas de formação no total dos 3 (três) anos.
 
-4 - São consideradas as seguintes entidades formativas: EADSM (European Academy of Dental Sleep Medicine), ESRS (European Sleep Research Society), AADSM (American Academy of Dental Sleep Medicine) e congéneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros Masters ou Pós-Graduações Internacionais Universitárias.
+4 - São consideradas as seguintes entidades formativas: EADSM (European Academy of [nome]), ESRS (European Sleep Research Society), AADSM (American Academy of [nome]) e congéneres cientificamente associadas, Faculdades de Medicina Dentária, Faculdades de Medicina, Centros Hospitalares ou outros Masters ou Pós-Graduações Internacionais Universitárias.
 
 5 - Para a demonstração de prova, a comissão de avaliação selecionará aleatoriamente os médicos dentistas qualificados para apresentação de certificação reconhecida pelas entidades supramencionadas e das horas mínimas de formação contínua estabelecidas no n.º 3.
 
@@ -476,15 +478,15 @@ Medicina Dentária do Sono:
 
 7 - COAT-Continuar a terapia de abertura das vias aéreas
 
-8 - Comorbidades orais na Apneia Obstrutiva do Sono (observação, abordagem e gestão)
+8 - Comorbidades orais na [nome] (observação, abordagem e gestão)
 
 9 - Bruxismo do Sono
 
-10 - Sono Pediátrico (critérios de observação, fatores de risco, abordagem e gestão da Apneia Obstrutiva do Sono e do ronco)
+10 - Sono Pediátrico (critérios de observação, fatores de risco, abordagem e gestão da [nome] e do ronco)
 
 11 - Tratamento Ortognático (cirurgia Maxila-mandíbula, Marpe-Baume)
 
-12 - Estimulação do Nervo Hipoglosso (seleção do doente, análise intraoral, papel do médico dentista)
+12 - Estimulação do [nome] (seleção do doente, análise intraoral, papel do médico dentista)
 
 13 - Terapia Combinada CPAP-MAD
 
@@ -536,7 +538,7 @@ Em contexto específico para a medicina dentária no sono:
 
 Interpretação de exames de sono nível I/II e III e fluídos biológicos;
 
-Medicina Dentária no Sono: terapia miofuncional e exercícios miofuncionais; registo da mordida com régua de George Gauge e impressões intra-orais (silicone ou scanner); entrega e ajuste do dispositivo de avanço mandibular.
+Medicina Dentária no Sono: terapia miofuncional e exercícios miofuncionais; registo da mordida com régua de [nome] e impressões intra-orais (silicone ou scanner); entrega e ajuste do dispositivo de avanço mandibular.
 
 ## ANEXO II
 
@@ -586,7 +588,7 @@ a) Presença de alucinações hipnagógicas e hipnopômpicas, paralisia do sono 
 
 b) Presença de sintomas de síndrome de pernas inquietas (desconforto noturno por movimentos involuntários das pernas).
 
-c) Sonambulismo, Acordares Confusional ou terrores noturnos.
+c) Sonambulismo, [nome] ou terrores noturnos.
 
 d) Ronco, apneias presenciadas, acordar sufocado ou com sensação de engasgo ou respiração encurtada.
 

@@ -4,7 +4,7 @@ id: pt:dre:1467281:por
 title: Deliberação n.º 1437/2009
 short_title: null
 summary: Procedimento por ajuste directo, nos termos do Decreto-Lei n.º 34/2009, de 6 de Fevereiro, para a requalificação
-  da Escola Básica 2,3 Dr. José Lopes de Oliveira, de Mortágua
+  da Escola Básica 2,3 Dr. [nome], de Mortágua
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1437/2009
 
-Requalificação da Escola Básica 2,3 Dr. José Lopes de Oliveira, de Mortágua - Procedimento de ajuste directo. - Dr. Afonso Sequeira Abrantes, Presidente da Câmara Municipal de Mortágua, torna pública nos termos e para efeitos previstos no n.º1 do artigo 2.ºdo [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada em sua reunião ordinária de 6 de Maio de 2009, do teor seguinte:
+Requalificação da Escola Básica 2,3 Dr. [nome], de Mortágua - Procedimento de ajuste directo. - Dr. Afonso Sequeira Abrantes, Presidente da Câmara Municipal de Mortágua, torna pública nos termos e para efeitos previstos no n.º1 do artigo 2.ºdo [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada em sua reunião ordinária de 6 de Maio de 2009, do teor seguinte:
 
 "Câmara Municipal de Mortágua, considerando que:
 
@@ -97,7 +99,7 @@ Requalificação da Escola Básica 2,3 Dr. José Lopes de Oliveira, de Mortágua
 
 3 - O [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, veio, no essencial, estabelecer medidas excepcionais de contratação pública, a vigorar transitoriamente em 2009 e 2010, aplicáveis aos contratos de empreitada de obras públicas, de concessão de obras públicas, de locação ou aquisição de bens móveis e de aquisição de serviços, necessários para a concretização de medidas, designadamente, no eixo prioritário relativo à modernização do parque escolar.
 
-Assim, tendo em conta os pressupostos acima referidos e dando cumprimento ao disposto no n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a Câmara Municipal de Mortágua, em reunião de Câmara realizada no dia 6 de Maio de 2009, deliberou, por unanimidade, adoptar o procedimento de ajuste directo para a concretização do investimento relativo à intervenção de requalificação da Escola Básica 2,3 Dr. José Lopes de Oliveira, tendo em conta a seguinte fundamentação:
+Assim, tendo em conta os pressupostos acima referidos e dando cumprimento ao disposto no n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a Câmara Municipal de Mortágua, em reunião de Câmara realizada no dia 6 de Maio de 2009, deliberou, por unanimidade, adoptar o procedimento de ajuste directo para a concretização do investimento relativo à intervenção de requalificação da Escola Básica 2,3 Dr. [nome], tendo em conta a seguinte fundamentação:
 
 1 - A intervenção em causa insere-se no âmbito do eixo prioritário relativo à modernização do parque escolar.
 

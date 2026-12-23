@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por de Deliberação do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., de 02 de Junho de 2022, do procedimento concursal comum conducente para a ocupação de um posto de trabalho, na categoria de Enfermeiro Gestor, da carreira especial de enfermagem e da carreira de enfermagem da Unidade Local de Saúde do Nordeste, E. P. E., aberto pelo [Aviso n.º 13754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13754-2022-185897617), de 11 de junho, publicado no DR, 2.ª série, n.º 132, página 306, de 02 de junho, com referência E - Área da mulher e da criança, serviços de pediatria e serviços de obstetrícia:
 
-1.ª Maria de Lurdes Loureiro Pereira - 13.90 valores
+1.ª [nome] - 13.90 valores
 
 2 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1731716:por
 title: Deliberação n.º 1623/2007
 short_title: null
-summary: Recondução da Dr.ª Maria Amélia Maniés Roque no cargo de directora do serviço de ginecologia
+summary: Recondução da Dr.ª [nome] no cargo de directora do serviço de ginecologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1623/2007
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 22 de Maio de 2007, a Dr.ª Maria Amélia Maniés Roque, chefe de serviço de ginecologia, foi reconduzida no cargo de directora do serviço de ginecologia, com efeitos a partir de 1 de Maio de 2007.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 22 de Maio de 2007, a Dr.ª [nome], chefe de serviço de ginecologia, foi reconduzida no cargo de directora do serviço de ginecologia, com efeitos a partir de 1 de Maio de 2007.
 
 26 de Julho de 2007. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

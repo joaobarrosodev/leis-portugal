@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 17/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 6 de Dezembro de 2001:
 
-Rui Manuel Portela Plácido dos Santos, Manuel Fernandes Torres Figueiredo, António Quintas Soares Ferreira, Manuel Joaquim Cunha Gonçalves, Jorge Manuel Ferreira Sousa Pinto, Fernando Carlos Fonte Ferreira, Maria Teresa Alves Ribeiro Marinho, Maria José da Silva Chaves, Amélia de Fátima Gonçalves, António Azevedo Costa Queiroz, Alfredo Manuel Gonçalves Sequeira e Antero Manuel Paiva Martins Ferreira, assistentes administrativos principais, índice 280, escalão 6, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, por urgente conveniência de serviço, para o mesmo quadro, para a categoria de assistente administrativo especialista, índice 205, escalão 4.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais, índice 280, escalão 6, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados, por urgente conveniência de serviço, para o mesmo quadro, para a categoria de assistente administrativo especialista, índice 205, escalão 4.
 
-António Eusébio Sequeira Saraiva, assistente administrativo especialista, índice 305, escalão 4, do quadro de pessoal do ex-Centro Regional da Segurança Social do Norte - nomeado por urgente conveniência de serviço, para a mesma categoria, índice 305, escalão 4, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativo especialista, índice 305, escalão 4, do quadro de pessoal do ex-Centro Regional da Segurança Social do Norte - nomeado por urgente conveniência de serviço, para a mesma categoria, índice 305, escalão 4, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

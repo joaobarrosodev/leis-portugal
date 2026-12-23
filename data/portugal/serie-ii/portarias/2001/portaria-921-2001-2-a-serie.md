@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,40 +86,40 @@ validation:
 
 Portaria n.º 921/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de primeiro-tenente da mesma classe, de acordo com a alínea a) do n.º 1 do artigo 176.º do EMFAR e com a alínea d) do artigo 217.º do mesmo Estatuto, os seguintes segundos-tenentes da classe de oficiais técnicos:
 
-75866, 2TEN OT Inácio Paixão da Luz.
+[número], 2TEN OT [nome].
 
-957663, 2TEN OT Manuel Alberto Lopes.
+[número], 2TEN OT [nome].
 
-40064, 2TEN OT José Augusto de Matos.
+[número], 2TEN OT [nome].
 
-145365, 2TEN OT José Rodrigo Aldonso Serrano.
+[número], 2TEN OT [nome].
 
-54667, 2TEN OT Manuel Veríssimo António.
+[número], 2TEN OT [nome].
 
-43564, 2TEN OT José Engrácio Leo Lopes.
+[número], 2TEN OT [nome].
 
-48865, 2TEN OT Abel Joaquim Gomes de Figueiredo.
+[número], 2TEN OT [nome].
 
-114866, 2TEN OT Júlio Freitas de Sousa.
+[número], 2TEN OT [nome].
 
-86272, 2TEN OT Albino Simões Mateus.
+[número], 2TEN OT [nome].
 
-1024863, 2TEN OT José Joaquim Barros Arenga.
+[número], 2TEN OT [nome].
 
-162168, 2TEN OT António da Conceição Graça.
+[número], 2TEN OT [nome].
 
-78765, 2TEN OT Francisco Caneira de Oliveira.
+[número], 2TEN OT [nome].
 
-31964, 2TEN OT Álvaro Gil Boucho Soares.
+[número], 2TEN OT [nome].
 
-124770, 2TEN OT José Conceição Rodrigues.
+[número], 2TEN OT [nome].
 
-971863, 2TEN OT João André.
+[número], 2TEN OT [nome].
 
-147264, 2TEN OT José Joviano Guerreiro Gonçalves.
+[número], 2TEN OT [nome].
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 3 de Maio de 2001, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados à esquerda do 809662, primeiro-tenente da classe de oficiais técnicos Rui Jorge de Almeida de Oliveira.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados à esquerda do [número], primeiro-tenente da classe de oficiais técnicos [nome].
 
 7 de Maio de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

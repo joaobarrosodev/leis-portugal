@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Efectivamente, ao contrário do que sugere o texto supracitado, o conselho direc
 
 Assim, nos termos do supra-exposto, corrigindo a sua deliberação n.º 1412/2003, de 29 de Maio, publicada no Diário da República, 2.ª série, n.º 212, de 13 de Setembro de 2003, o conselho directivo delibera:
 
-1 - Delegar no seu vice-presidente, licenciado José Nuno Rangel Cid Proença, e nos seus vogais, licenciados Maria Madalena de Sousa Monteiro Oliveira e Silva, Carlos Fernando Escaleira dos Anjos, Maria Isabel de Manique Ferreira Braga Tavares Branco, José Eduardo Amorim Guia Perdigão e Maria Joaquina Ruas Madeira, sem poderes de subdelegação e em estreita articulação com os serviços centrais naturalmente vocacionados para tal em razão da matéria, a competência para, no âmbito das atribuições e competências dos departamentos e dos gabinetes a seu cargo, autorizar as despesas relacionadas com a contratação pública relativa à aquisição de bens móveis e de serviços, nos termos do procedimento previsto no artigo 81.º, n.os 1, alíneas b) e c), 2 e 3 do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite quantitativo máximo dos Euro 24 940 por este preceito consignados.
+1 - Delegar no seu vice-presidente, licenciado [nome], e nos seus vogais, licenciados [nome], [nome], [nome], [nome], sem poderes de subdelegação e em estreita articulação com os serviços centrais naturalmente vocacionados para tal em razão da matéria, a competência para, no âmbito das atribuições e competências dos departamentos e dos gabinetes a seu cargo, autorizar as despesas relacionadas com a contratação pública relativa à aquisição de bens móveis e de serviços, nos termos do procedimento previsto no artigo 81.º, n.os 1, alíneas b) e c), 2 e 3 do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite quantitativo máximo dos Euro 24 940 por este preceito consignados.
 
 2 - A presente deliberação retroage os seus efeitos ao dia 29 de Maio de 2003, ratificando-se os actos entretanto praticados pelos dirigentes supra-referidos no âmbito das matérias constantes da presente delegação.
 

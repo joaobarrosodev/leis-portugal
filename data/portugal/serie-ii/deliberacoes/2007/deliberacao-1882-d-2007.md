@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ O montante das propinas será fixado pelo Senado, com base em proposta do Consel
 
 1 - Estabelecimento de ensino: Universidade do Porto.
 
-2 - Unidade orgânica (faculdade, escola, instituto, etc.): Faculdade de Psicologia e de Ciências da Educação, em colaboração com as Universidades de Alexandru Ion Cuza-Iasi, Roménia; Bolton Institute, Grã-Bretanha; Edge Hill University College, Grã-Bretanha; Eötvös Lorand Tudomanyegyetem, Hungria; Hochschule Magdeburg-Stendal, Alemanha; Hogeschool Van Arnhem en Nijmegen, Holanda; Karlstads Universitet, Suécia; Lillehammer University College, Noruega; Tallinn Pedagogical University, Estonia; Universidade Católica Portuguesa, Braga; Universidade Técnica, Lisboa; University of Debrecen, Hungria; West University of Timisoara, Roménia; Zaporizhzhya State University, Ucrânia.
+2 - Unidade orgânica (faculdade, escola, instituto, etc.): Faculdade de Psicologia e de Ciências da Educação, em colaboração com as Universidades de [nome], Roménia; Bolton Institute, Grã-Bretanha; Edge Hill University College, Grã-Bretanha; [nome], Hungria; [nome], Alemanha; [nome] en Nijmegen, Holanda; [nome], Suécia; Lillehammer University College, Noruega; Tallinn Pedagogical University, Estonia; Universidade Católica Portuguesa, Braga; Universidade Técnica, Lisboa; University of Debrecen, Hungria; West University of Timisoara, Roménia; Zaporizhzhya State University, Ucrânia.
 
 3 - Curso: Estudos de Desenvolvimento em Ciências Sociais e Educacionais.
 

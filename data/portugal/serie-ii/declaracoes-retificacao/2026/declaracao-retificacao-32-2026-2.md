@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Composição da Equipa Multidisciplinar de Turismo e Comunicação
 
 A Equipa Multidisciplinar de Turismo e Comunicação é composta pelos seguintes elementos:
 
-a) Sónia Cristina Palmeira Vicente, Técnica Superior;
+a) [nome], Técnica Superior;
 
-b) Ana Lúcia Januário Alves, Técnica Superior;
+b) [nome], Técnica Superior;
 
-c) Gonçalo Filipe Silva Félix Caetano, Técnico Superior;
+c) [nome], Técnico Superior;
 
-d) Hugo Gonçalo dos Santos Rilhó, Técnico Superior;
+d) [nome], Técnico Superior;
 
-e) Maria Isabel Pereira Martins, Técnica Superior.»
+e) [nome], Técnica Superior.»
 
 deve ler-se:
 
@@ -114,19 +116,19 @@ Composição da Equipa Multidisciplinar de Turismo e Comunicação
 
 A Equipa Multidisciplinar de Turismo e Comunicação é composta pelos seguintes elementos:
 
-a) Sónia Cristina Palmeira Vicente, Técnica Superior;
+a) [nome], Técnica Superior;
 
-b) Ana Lúcia Januário Alves, Técnica Superior;
+b) [nome], Técnica Superior;
 
-c) Gonçalo Filipe Silva Félix Caetano, Técnico Superior;
+c) [nome], Técnico Superior;
 
-d) Hugo Gonçalo dos Santos Rilhó, Técnico Superior;
+d) [nome], Técnico Superior;
 
-e) Maria Isabel Pereira Martins, Técnica Superior;
+e) [nome], Técnica Superior;
 
-f) Tiago Faria de Carvalho, Técnica Superior;
+f) [nome], Técnica Superior;
 
-g) Henrique Manuel Inácio Bértolo, Assistente Técnico.»
+g) [nome], Assistente Técnico.»
 
 5 de janeiro de 2026. - O Presidente da Câmara Municipal, Herminio José da Cruz Augusto Rodrigues.
 

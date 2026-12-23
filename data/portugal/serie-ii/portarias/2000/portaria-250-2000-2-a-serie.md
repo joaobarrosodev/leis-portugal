@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ validation:
 
 # Portaria n.º 250/2000 (2.ª série)
 
-Portaria n.º 250/2000 (2.ª série). - Pela [Portaria n.º 560/75](https://diariodarepublica.pt/dr/detalhe/portaria/560-1975-307375), de 17 de Setembro, foi, no âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriado, entre outros, a Artur Teles Barradas de Carvalho o prédio rústico "Herdade dos Alfeijós de Baixo", inscrito na matriz cadastral da freguesia de Chancelaria, concelho de Alter do Chão, sob o artigo 1 da secção N, com a área de 140,7000 ha.
+Portaria n.º 250/2000 (2.ª série). - Pela [Portaria n.º 560/75](https://diariodarepublica.pt/dr/detalhe/portaria/560-1975-307375), de 17 de Setembro, foi, no âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriado, entre outros, a [nome] o prédio rústico "Herdade dos Alfeijós de Baixo", inscrito na matriz cadastral da freguesia de Chancelaria, concelho de Alter do Chão, sob o artigo 1 da secção N, com a área de 140,7000 ha.
 
 Em data posterior à intervenção estatal foi o identificado prédio, ao abrigo da [Portaria n.º 246/79](https://diariodarepublica.pt/dr/detalhe/portaria/246-1979-383618), de 29 de Maio, entregue para exploração a três rendeiros mediante vínculo contratual com o Estado Português.
 
-Designadamente, a João Constantino Casimiro foi entregue uma área de 52,0500 ha, a João Correia Canarias uma área de 62,5000 ha e a Francisco Mendes de Oliveira uma área de 23,1500 ha.
+Designadamente, a [nome] foi entregue uma área de 52,0500 ha, a [nome] uma área de 62,5000 ha e a [nome] uma área de 23,1500 ha.
 
 Organizado e instruído o respectivo processo administrativo, na sequência dos pedidos de reversão do ex-titular do prédio expropriado, foi ordenada, pela portaria n.º 735/98 (2.ª série), publicada no Diário da República, 2.ª série, n.º 178, de 4 de Agosto de 1998, a reversão das áreas de 52,0500 ha e 62,5000 ha do prédio "Alfeijós de Baixo", verificados que estavam os requisitos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 
-Porém, constatou-se que as áreas revertidas, por lapso, não são exactamente aquelas que, de facto, faziam parte dos lotes explorados por João Constantino Casimiro e João Correia Canarias.
+Porém, constatou-se que as áreas revertidas, por lapso, não são exactamente aquelas que, de facto, faziam parte dos lotes explorados por [nome].
 
-Efectivamente, verificou-se que a área que foi entregue a João Constantino Casimiro tinha 54,5750 ha e não 52,0500 ha e a que foi entregue a João Correia Canarias tinha 62,9750 ha e não 62,5000 ha.
+Efectivamente, verificou-se que a área que foi entregue a [nome] tinha 54,5750 ha e não 52,0500 ha e a que foi entregue a [nome] tinha 62,9750 ha e não 62,5000 ha.
 
 Como tal e por obediência aos princípios da certeza e da segurança jurídica:
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3036660:por
 title: Declaração de Rectificação n.º 1549/2011
 short_title: null
-summary: Rectifica o despacho n.º 2825/2011, de aprovação de modelo n.º 245.04.11.3.01 de António Moutinho, publicado no Diário
-  da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011
+summary: Rectifica o despacho n.º 2825/2011, de aprovação de modelo n.º 245.04.11.3.01 de [nome], publicado no Diário da República,
+  2.ª série, n.º 28, de 9 de Fevereiro de 2011
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

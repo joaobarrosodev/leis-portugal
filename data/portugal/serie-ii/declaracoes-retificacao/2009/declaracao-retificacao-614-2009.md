@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804755:por
 title: Declaração de Rectificação n.º 614/2009
 short_title: null
-summary: Rectificação - Maria Paula de Almeida Rocha e Reis
+summary: Rectificação - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 614/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República 2.ª Série, n.º 28 de 10 de Fevereiro de 2009, pág. 5911, deliberação (extracto) n.º 440/2009, rectifica-se onde se lê: "Maria Paula de Almeida Rocha e Reis, nomeada com a categoria de Chefe de Serviço de Pediatria, ... a que corresponde actualmente ao nível 88" deve ler-se: "Maria Paula de Almeida Rocha e Reis, nomeada com a categoria de Chefe de Serviço de Pediatria, ... a que corresponde actualmente ao nível 87"
+Por ter saído com inexactidão a publicação inserta no Diário da República 2.ª Série, n.º 28 de 10 de Fevereiro de 2009, pág. 5911, deliberação (extracto) n.º 440/2009, rectifica-se onde se lê: "[nome], nomeada com a categoria de Chefe de Serviço de Pediatria, ... a que corresponde actualmente ao nível 88" deve ler-se: "[nome], nomeada com a categoria de Chefe de Serviço de Pediatria, ... a que corresponde actualmente ao nível 87"
 
 (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo. 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto).
 

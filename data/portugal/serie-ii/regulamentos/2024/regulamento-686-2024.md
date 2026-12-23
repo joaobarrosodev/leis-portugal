@@ -4,7 +4,7 @@ id: pt:dre:869420862:por
 title: Regulamento n.º 686/2024
 short_title: null
 summary: Aprova o Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação
-  de Paula Frassinetti.
+  de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Regulamento n.º 686/2024
 
-Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de Paula Frassinetti
+Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de [nome]
 
-A Província Portuguesa do Instituto das Irmãs de Santa Doroteia, entidade instituidora da Escola Superior de Educação de Paula Frassinetti, vem, ao abrigo do disposto no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, proceder à publicação do Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de Paula Frassinetti.
+A Província Portuguesa do Instituto das Irmãs de Santa Doroteia, entidade instituidora da Escola Superior de Educação de [nome], vem, ao abrigo do disposto no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, proceder à publicação do Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de [nome].
 
 O presente regulamento foi aprovado em reunião do Conselho Técnico-Científico, em 15 de maio de 2024. Com a sua entrada em vigor, é revogado o anterior [Regulamento n.º 937/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/937-2021-173343032), publicado na 2.ª série do DR, n.º 207, de 25 de outubro.
 
@@ -118,7 +120,7 @@ O presente regulamento visa definir os procedimentos aplicáveis no âmbito de p
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-Os processos de creditação aplicam-se no âmbito da formação conferente de grau académico ou diploma, ministrada na Escola Superior de Educação de Paula Frassinetti (ESEPF) e para prosseguimento de estudos atestando a adequação e compatibilidade das competências adquiridas em contextos de formação e educação formal, não formal e informal às competências definidas para o curso ou ciclo de estudos em que o estudante está matriculado.
+Os processos de creditação aplicam-se no âmbito da formação conferente de grau académico ou diploma, ministrada na Escola Superior de Educação de [nome] (ESEPF) e para prosseguimento de estudos atestando a adequação e compatibilidade das competências adquiridas em contextos de formação e educação formal, não formal e informal às competências definidas para o curso ou ciclo de estudos em que o estudante está matriculado.
 
 ###### Artigo 3.º — Conceitos
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:832064:por
 title: Portaria n.º 398/2012
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TS 040378-E, António Teixeira Gomes
+summary: Promoção ao posto de MAJ do CAP TS [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de Oficiais TS:
 
 Major:
 
-CAP TS Q 040378-E, António Teixeira Gomes, CMA
+CAP TS Q [número], [nome], CMA
 
-Preenche transitoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR a vaga de COR, que se encontrava nos mesmos termos ocupada pelo MAJ TS 029351-C, Manuel da Costa Godinho, o qual passa a preencher a vaga de MAJ deixada em aberto pela passagem à situação de reserva do MAJ TS 038240-L, Cândido Carvalhosa Pereira, verificada em 20 de dezembro de 2011.
+Preenche transitoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR a vaga de COR, que se encontrava nos mesmos termos ocupada pelo MAJ TS [número], [nome], o qual passa a preencher a vaga de MAJ deixada em aberto pela passagem à situação de reserva do MAJ TS [número], [nome], verificada em 20 de dezembro de 2011.
 
 Conta a antiguidade desde 20 de dezembro de 2011.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206321283

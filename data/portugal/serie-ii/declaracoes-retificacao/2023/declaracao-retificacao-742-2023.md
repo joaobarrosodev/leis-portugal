@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Assim, onde se lê:
 | « | Ordenação | Nome | Nota final |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| 1 | Ângela Gabriela Almeida Cardoso Rodrigues ... | 17,10 |  |
-| 2 | Marina Ivone Lamego Silva Henriques ... | 14,48 |  |
-| 3 | Luís Ricardo Ribeiro Maia ... | 12,99 | » |
+| 1 | [nome] ... | 17,10 |  |
+| 2 | [nome] ... | 14,48 |  |
+| 3 | [nome] ... | 12,99 | » |
 
 deve ler-se:
 
 | « | Ordenação | Nome | Nota final |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| 1 | Ana Patrícia Santos Cardoso ... | 18,7 |  |
-| 2 | Gorete Maria Pereira Santos ... | 17,3 |  |
-| 3 | Pedro Miguel Martins Rego ... | 14,5 |  |
-| 4 | Isabel Regina Ribeiro Gonçalves ... | 13,7 |  |
-| 5 | Francisco José Dias Agostinho ... | 13,3 | » |
+| 1 | [nome] ... | 18,7 |  |
+| 2 | [nome] ... | 17,3 |  |
+| 3 | [nome] ... | 14,5 |  |
+| 4 | [nome] ... | 13,7 |  |
+| 5 | [nome] ... | 13,3 | » |
 
-22 de setembro de 2023. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Aida Maria Marques Teixeira Valente Monteiro.
+22 de setembro de 2023. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].
 
 316883093

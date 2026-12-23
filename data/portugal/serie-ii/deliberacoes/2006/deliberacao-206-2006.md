@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 206/2006
 
-Deliberação n.º 206/2006. - Competências - delegações e subdelegações. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 20 de Janeiro de 2006, deliberou delegar no chefe do Gabinete de Logística Operacional da Divisão Logística, capitão-tenente José António Zeferino Henriques, a competência para autorizar despesas no âmbito do Comando da Zona Marítima do Centro:
+Deliberação n.º 206/2006. - Competências - delegações e subdelegações. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 20 de Janeiro de 2006, deliberou delegar no chefe do Gabinete de Logística Operacional da Divisão Logística, capitão-tenente [nome], a competência para autorizar despesas no âmbito do Comando da Zona Marítima do Centro:
 
 a) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -102,4 +104,4 @@ b) Com empreitadas de obras públicas até ao limite de Euro 4987,97, de acordo 
 
 2 - Esta deliberação produz efeitos a partir da presente data.
 
-20 de Janeiro de 2006. - O Presidente, Fernando Delfim Guimarães Tavares de Almeida, CALM. - O Vogal, 2.º Comandante, Febo Nuno de Oliveira Vargas de Matos, CMG. - O Vogal, chefe do DAF, João Carlos Dias Carvalho, CTEN AN. - O Secretário, António Pedro Mesquita Bernardino, 1TEN AN.
+20 de Janeiro de 2006. - O Presidente, Fernando Delfim Guimarães Tavares de Almeida, CALM. - O Vogal, 2.º Comandante, [nome], CMG. - O Vogal, chefe do DAF, João Carlos Dias Carvalho, CTEN AN. - O Secretário, [nome], 1TEN AN.

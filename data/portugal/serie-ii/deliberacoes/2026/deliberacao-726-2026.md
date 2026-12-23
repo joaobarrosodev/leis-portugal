@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,9 +139,9 @@ O Conselho Diretivo da CCDR Alentejo, I. P. deliberou, por unanimidade a delega�
 
 3.4 - Coordenação de competências específicas no âmbito da UOT;
 
-3.5 - Competências partilhadas com o Vice-Presidente Anibal Reis Costa;
+3.5 - Competências partilhadas com o Vice-Presidente [nome];
 
-3.6 - Competências partilhadas com o Vice-Presidente Joaquim Roberto Grilo.
+3.6 - Competências partilhadas com o Vice-Presidente [nome].
 
 3.3.1 - No âmbito de competências especificas da UPDR:
 
@@ -169,7 +171,7 @@ Assegurar o funcionamento do Observatório das Dinâmicas Regionais (ODR).
 
 a) Promover a elaboração, alteração e revisão do Programa Regional de Ordenamento do Território (PROT) e desenvolver as ações necessárias à sua implementação, monitorização e avaliação, bem como à sua articulação com o Programa Nacional da Política de Ordenamento do Território (PNPOT).
 
-3.5.1 - Competências partilhadas com o Vice-Presidente Anibal Reis Costa no âmbito da Unidade de Planeamento e do Desenvolvimento Regional:
+3.5.1 - Competências partilhadas com o Vice-Presidente [nome] no âmbito da Unidade de Planeamento e do Desenvolvimento Regional:
 
 Na área do planeamento estratégico e diagnóstico
 
@@ -177,7 +179,7 @@ a) Promover a concertação estratégica dos serviços e de outros agentes regio
 
 b) Realizar atividades de planeamento do investimento público que permitam assegurar o desenvolvimento, de forma territorialmente coerente e à escala regional, de infraestruturas e de redes de serviços coletivos.
 
-3.6.1 - Competências partilhadas com o Vice-Presidente Joaquim Roberto Grilo No âmbito da Unidade de Planeamento e do Desenvolvimento Regional:
+3.6.1 - Competências partilhadas com o Vice-Presidente [nome] No âmbito da Unidade de Planeamento e do Desenvolvimento Regional:
 
 Na área da execução, monitorização e representatividade:
 
@@ -203,7 +205,7 @@ No âmbito da Unidade de Gestão Administrativa, Financeira e Recursos Humanos:
 
 a) Assegurar a gestão global de todo o património imobiliário da CCDR Alentejo, I. P., nomeadamente a gestão de todos os contratos de arrendamento em vigor.
 
-4 - São delegadas no Vice-Presidente Anibal Sousa Reis Coelho da Costa, as competências para a prática dos atos inerentes à prossecução de competências das seguintes estruturas orgânicas:
+4 - São delegadas no Vice-Presidente [nome], as competências para a prática dos atos inerentes à prossecução de competências das seguintes estruturas orgânicas:
 
 4.1 - Unidade de Planeamento e Desenvolvimento Regional (competências específicas);
 
@@ -273,7 +275,7 @@ u) Colaborar na concretização da gestão integrada da zona costeira;
 
 v) Exercer as demais competências que a legislação avulsa, explicita ou implicitamente, cometa à CCDR, I. P., nas áreas do ordenamento do território e urbanismo.
 
-5 - São delegadas no Vice-presidente Joaquim Roberto Grilo as competências para a prática dos atos inerentes à prossecução de competências especificas das seguintes estruturas orgânicas:
+5 - São delegadas no Vice-presidente [nome] as competências para a prática dos atos inerentes à prossecução de competências especificas das seguintes estruturas orgânicas:
 
 5.1 - Unidade de Planeamento e Desenvolvimento Regional;
 
@@ -313,7 +315,7 @@ d) Dinamizar, acompanhar, orientar e apoiar tecnicamente as práticas de gestão
 
 e) Promover em colaboração com outras entidades, a implementação da Convenção Europeia da Paisagem no território regional e participar em programas comunitários e internacionais que visem o reforço da sustentabilidade, da coesão, da competitividade e da boa governação do território e das cidades, em articulação com a Direção-Geral do Território (DGT).
 
-6 - A Vice-Presidente para a área da agricultura e pescas, Helena Isabel Sequeira Costa Lança Cortes Cavaco, assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências respeitantes às seguintes unidades orgânicas e estruturas sub-regionais de coordenação da agricultura e desenvolvimento rural:
+6 - A Vice-Presidente para a área da agricultura e pescas, [nome], assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências respeitantes às seguintes unidades orgânicas e estruturas sub-regionais de coordenação da agricultura e desenvolvimento rural:
 
 6.1 - Unidade de Agricultura e Pescas (UAP);
 
@@ -337,7 +339,7 @@ c) Assegurar a manutenção das unidades experimentais do setor da vinha;
 
 d) Proceder à emissão de declarações com interesse vitivinícola, frutícola e olivícola em zonas inseridas em região delimitada, no âmbito da REN;
 
-e) Coordenar as ações de experimentação aplicada, demonstração e divulgação dos Centros de Experimentação/Polos de Inovação de Moura e Serpa, assegurando a gestão dos mesmos e a execução dos projetos;
+e) Coordenar as ações de experimentação aplicada, demonstração e divulgação dos Centros de Experimentação/Polos de Inovação de [nome], assegurando a gestão dos mesmos e a execução dos projetos;
 
 f) Promover, apoiar e prestar apoio técnico aos setores produtivos regionais;
 
@@ -457,7 +459,7 @@ p) Fomentar e apoiar o empreendedorismo e o associativismo das pescas;
 
 q) Avaliar a execução dos instrumentos financeiros de apoio à agricultura, assim como os impactos resultantes da sua aplicação, propondo medidas concretas em matéria de conceção e procedimentos.
 
-7 - A Vice-Presidente para a área do ambiente, Sónia Cristina Silva dos Ramos, assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências da Unidade de Ambiente, Conservação da Natureza e Biodiversidade:
+7 - A Vice-Presidente para a área do ambiente, [nome], assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências da Unidade de Ambiente, Conservação da Natureza e Biodiversidade:
 
 Na área da condução regional da política de ambiente:
 
@@ -531,7 +533,7 @@ h) Apoiar o ICNF, I. P., na elaboração e execução dos planos de controlo, co
 
 i) Contribuir regionalmente para a definição dos objetivos da conservação da natureza e da biodiversidade, nomeadamente os da Rede Natura 2000 e da Estratégia Nacional de Conservação da Natureza e Biodiversidade.
 
-8 - O Vice-Presidente para a área da cultura, Henrique Eva Ferreira Carvalho Sim-Sim, assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências da Unidade de Cultura:
+8 - O Vice-Presidente para a área da cultura, [nome], assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente os poderes para a prática dos atos inerentes à prossecução das competências da Unidade de Cultura:
 
 Na área da salvaguarda do património cultural:
 
@@ -629,9 +631,9 @@ b) Articular com outras entidades públicas ou privadas que prossigam atribuiç�
 
 c) Dar cumprimento às recomendações das organizações internacionais de que Portugal é parte.
 
-9 - O Vice-Presidente para a área da educação, Silvino António Barata Alhinho, assume as competências que lhe foram conferidas pelo n.º 5 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada.
+9 - O Vice-Presidente para a área da educação, [nome], assume as competências que lhe foram conferidas pelo n.º 5 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada.
 
-10 - São ainda delegadas no Vice-presidente Silvino António Barata Alhinho as competências para a prática dos atos inerentes à prossecução das competências Unidade de Planeamento e Desenvolvimento Regional, na área dos equipamentos da educação, designadamente:
+10 - São ainda delegadas no Vice-presidente [nome] as competências para a prática dos atos inerentes à prossecução das competências Unidade de Planeamento e Desenvolvimento Regional, na área dos equipamentos da educação, designadamente:
 
 a) Participar no planeamento da rede escolar da circunscrição regional, promovendo, sem prejuízo das competências dos serviços da área governativa da educação, ações de planeamento e execução do ordenamento das redes da educação pré-escolar, dos ensinos básico e secundário, incluindo as suas modalidades especiais, bem com as de educação e formação de jovens e adultos;
 
@@ -657,7 +659,7 @@ k) Cooperar com outros serviços, organismos e entidades, tendo em vista a reali
 
 l) Colaborar na execução das políticas educativas em articulação com os serviços da área governativa da educação.
 
-11 - O Vice-Presidente para a área da saúde, António Marciano Graça Lopes, assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
+11 - O Vice-Presidente para a área da saúde, [nome], assume as competências que lhe foram conferidas pelos números 5 e 6 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, na sua versão atualizada, designadamente as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
 
 12 - No âmbito das atividades desenvolvidas pelas unidades orgânicas que se encontram sobre a coordenação de cada um dos membros do Conselho Diretivo, nos termos dos pontos anteriores, são ainda delegadas as seguintes competências:
 

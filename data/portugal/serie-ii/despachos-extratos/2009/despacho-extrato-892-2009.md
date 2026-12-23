@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3411431:por
 title: Despacho (extracto) n.º 892/2009
 short_title: null
-summary: Nomeação por transferência de Susana Cristina Moncheira Bento Mendes
+summary: Nomeação por transferência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por meu despacho de 29.12.2008, no exercício de competência delegada, obtida a anuência do Administrador do Arsenal do Alfeite:
 
-Susana Cristina Moncheira Bento Mendes, empregada administrativa do nível 1, do quadro de pessoal do Arsenal do Alfeite - transferida para o lugar de assistente administrativa, escalão 5, índice 238, do quadro de pessoal do Centro de Estudos Judiciários, com efeitos a 31 de Dezembro de 2008, considerando-se exonerada do lugar de origem a partir daquela data.
+[nome], empregada administrativa do nível 1, do quadro de pessoal do Arsenal do Alfeite - transferida para o lugar de assistente administrativa, escalão 5, índice 238, do quadro de pessoal do Centro de Estudos Judiciários, com efeitos a 31 de Dezembro de 2008, considerando-se exonerada do lugar de origem a partir daquela data.
 
 (Não carece da fiscalização prévia do T. C.)
 

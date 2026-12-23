@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,61 +94,61 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Alferes grad. ten. (1970344) João Almeida Duque Martinho.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (1970324) Márcio Leonel Carvalho Lourenço.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (1970329) Rogério Gil Raposo.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (1970325) Pedro Filipe Saragoça Ribeiro.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (1970323) Marco Manuel Pereira dos Santos.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (1970336) Vasco Rodrigo Diogo Dias.
+Alferes ([número]) [nome].
 
-Alferes (1970335) Cláudia Margarida dos Santos.
+Alferes ([número]) [nome].
 
-Alferes (1970321) Jorge Manuel Machado Meireles.
+Alferes ([número]) [nome].
 
-Alferes (1970326) Ricardo Alexandre Vaz Alves.
+Alferes ([número]) [nome].
 
-Alferes (1979340) Fernando Miguel Magano Martins.
+Alferes ([número]) [nome].
 
-Alferes (1970332) Paulo Alexandre Ferro Cabrita.
+Alferes ([número]) [nome].
 
-Alferes (1970341) Hugo Alexandre das Neves Dias Silva.
+Alferes ([número]) [nome].
 
-Alferes (1970333) Robson Daniel Ribeiro Lima.
+Alferes ([número]) [nome].
 
-Alferes (1970327) Filipe Alexandre da Silva Soares.
+Alferes ([número]) [nome].
 
-Alferes (1970328) Pedro Miguel dos Santos Rosa.
+Alferes ([número]) [nome].
 
 Cavalaria:
 
-Alferes grad. ten. (1970330) José Manuel Brito de Sousa.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes grad. ten. (1970317) Paulo César Brito dos Santos.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (1970339) Adriano José Torrão Cristiano.
+Alferes ([número]) [nome].
 
-Alferes (1970338) Paulo Joaquim Babo Nogueira.
+Alferes ([número]) [nome].
 
-Alferes (1970337) Bruno Alexandre M. Ferreira Marques.
+Alferes ([número]) [nome].
 
 Serviço de Administração Militar:
 
-Alferes (1970320) Rui Alexandre Peixe Eleutério.
+Alferes ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Alferes (1860387) António Manuel Santos Galan.
+Alferes ([número]) [nome].
 
-Alferes (1880190) Eduardo Beja Batista Diogo.
+Alferes ([número]) [nome].
 
-Alferes (1856025) Amândio Pereira Anes de Azevedo.
+Alferes ([número]) [nome].
 
-Alferes (1856593) Joaquim António Trindade Tavares.
+Alferes ([número]) [nome].
 
 Os oficiais acima referidos contam a antiguidade relativa ao posto de tenente e têm direito a perceber os vencimentos inerentes àquele posto desde 1 de Outubro de 2003, em conformidade com o disposto na alínea a) do n.º 1 do artigo 125.º e no n.º 2 do artigo 133.º, ambos do mencionado EMGNR.
 

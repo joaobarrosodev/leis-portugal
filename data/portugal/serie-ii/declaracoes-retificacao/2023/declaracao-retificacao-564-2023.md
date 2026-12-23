@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 142, de 24 de julho de 2023, o [Despacho n.º 7659/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7659-2023-216008572) e o respetivo sumário, retifica-se que:
 
-Onde se lê, no sumário, «Nomeação da mestre Inês Catarina Pedreiro Gomes» deve ler-se «Nomeação da licenciada Inês Catarina Pedreiro Gomes»;
+Onde se lê, no sumário, «Nomeação da mestre [nome]» deve ler-se «Nomeação da licenciada [nome]»;
 
-Onde se lê, no texto, «Mestre Inês Catarina Pedreiro Gomes» deve ler-se «licenciada Inês Catarina Pedreiro Gomes».
+Onde se lê, no texto, «Mestre [nome]» deve ler-se «licenciada [nome]».
 
 25 de julho de 2023. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Por portaria de 1 de Outubro de 2007 do tenente-general ajudante-general do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, publicado no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, do general Chefe do Estado-Maior do Exército, ingressaram no quadro permanente do serviço de saúde - medicina e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º, ambos do EMFAR, os seguintes militares:
 
-TEN AL 05726300, Carlos Miguel Cheganças Capela.
+TEN AL [número], [nome].
 
-TEN AL 10743600, Jorge Alexandre Cunha Labandeiro.
+TEN AL [número], [nome].
 
-TEN AL 01717800, Ricardo Miguel Teixeira Dias.
+TEN AL [número], [nome].
 
-TEN AL 12136099, Maria Inês da Conceição Quintas.
+TEN AL [número], [nome].
 
-TEN AL 07494999, Paula Neto Janeira.
+TEN AL [número], [nome].
 
-TEN AL 14779000, Nuno José Araújo Fidalgo de Oliveira.
+TEN AL [número], [nome].
 
-TEN AL 14023698, Rosa Maria Queiroz Pereira Gil Cardiga.
+TEN AL [número], [nome].
 
-TEN AL 03420898, Nuno Miguel Rocha de Assunção Barbosa.
+TEN AL [número], [nome].
 
-TEN AL 17731200, Artur Jorge Ramos Furet.
+TEN AL [número], [nome].
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2005.
 

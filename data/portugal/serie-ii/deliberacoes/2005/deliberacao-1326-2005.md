@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1326/2005. - Por deliberação de 13 de Setembro de 2005 do conselho de administração deste Centro:
 
-Teresa de Jesus da Silva Teixeira Antunes da Silva, assessora da carreira técnica superior de serviço social, escalão 2, índice 660, do quadro deste Centro, de nomeação definitiva - promovida a assessora principal da carreira técnica superior de serviço social, escalão 1, índice 710, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], assessora da carreira técnica superior de serviço social, escalão 2, índice 660, do quadro deste Centro, de nomeação definitiva - promovida a assessora principal da carreira técnica superior de serviço social, escalão 1, índice 710, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 19 de Setembro de 2005. - O Administrador Hospitalar, Carlos Gante.

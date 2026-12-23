@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:951113515:por
 title: Despacho (extrato) n.º 13919/2025
 short_title: null
-summary: Renovação da comissão de serviço do licenciado Carlos Alberto Martins Meireles no cargo de diretor da Unidade de
-  Serviços Jurídicos e de Apoio à Administração Local.
+summary: Renovação da comissão de serviço do licenciado [nome] no cargo de diretor da Unidade de Serviços Jurídicos e de Apoio
+  à Administração Local.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 13919/2025
 
-Nos termos dos artigos 23.º e 24.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P., deliberou no dia 29 de outubro de 2025, renovar a comissão de serviço, do licenciado Carlos Alberto Martins Meireles, como dirigente intermédio de 1.º grau, no cargo de Diretor da Unidade de Serviços Jurídicos e de Apoio à Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P., pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 15 de janeiro de 2025.
+Nos termos dos artigos 23.º e 24.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P., deliberou no dia 29 de outubro de 2025, renovar a comissão de serviço, do licenciado [nome], como dirigente intermédio de 1.º grau, no cargo de Diretor da Unidade de Serviços Jurídicos e de Apoio à Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P., pelo período de 3 anos, atendendo aos desempenhos e aos resultados obtidos, evidenciados, designadamente, nos relatórios de demonstração das atividades prosseguidas, com efeitos reportados a 15 de janeiro de 2025.
 
 19 de novembro de 2025. - O Presidente do Conselho Diretivo da CCDR Norte, I. P., António Augusto Magalhães da Cunha.
 

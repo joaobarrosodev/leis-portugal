@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1089/2004 - AP. - Por deliberação do coordenador sub-region
 
 Autorizada a nomeação na categoria de assistente/ramo de nutrição, da carreira técnica superior de saúde, do quadro de pessoal da Sub-Região de Saúde de Bragança, precedendo concurso externo de ingresso:
 
-Óscar José Carvalho Araújo Peixoto Cerqueira - Centro de Saúde de Vinhais.
+[nome] - Centro de Saúde de Vinhais.
 
-Cristina Maria Vieira Pinheiro - Centro de Saúde de Miranda do Douro.
+[nome] - Centro de Saúde de Miranda do Douro.
 
-César Carlos Vieira Valente - Centro de Saúde de Torre de Moncorvo.
+[nome] - Centro de Saúde de Torre de Moncorvo.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,41 +91,41 @@ validation:
 
 Portaria n.º 1521/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP da arma de infantaria e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP AL (10552797) José Carlos Pereira de Andrade - EPI - 14,84.
+ASP AL ([número]) [nome] - EPI - 14,84.
 
-TEN AL (32055092) Paulo Jorge Fernando Laranjo - CTAT - 14,60.
+TEN AL ([número]) [nome] - CTAT - 14,60.
 
-ASP AL (10283495) Hélder Fernando Ramos Parcelas - EPI - 14,07.
+ASP AL ([número]) [nome] - EPI - 14,07.
 
-ASP AL (06312797) Marco Paulo Antunes Rafael Lopes - EPI - 13,89.
+ASP AL ([número]) [nome] - EPI - 13,89.
 
-ASP AL (00079197) Vladimiro Raimundo Emídio Cancela - CTAT - 13,82.
+ASP AL ([número]) [nome] - CTAT - 13,82.
 
-ASP AL (12159096) Henrique Manuel Alves Montenegro - EPI - 13,62.
+ASP AL ([número]) [nome] - EPI - 13,62.
 
-ASP AL (18256796) Bruno Alexandre Gonçalves Esteves - RI 13 - 13,56.
+ASP AL ([número]) [nome] - RI 13 - 13,56.
 
-ASP AL (10075095) Tiago Emanuel Martins Cardoso Ferreira - RG 1 - 13,44.
+ASP AL ([número]) [nome] - RG 1 - 13,44.
 
-ASP AL (11758996) Nuno Miguel Flores da Silva - RG 3 - 13,37.
+ASP AL ([número]) [nome] - RG 3 - 13,37.
 
-ASP AL (11236797) Bruno Paulo Lobão Moura - 2.º BIMec - 13,36.
+ASP AL ([número]) [nome] - 2.º BIMec - 13,36.
 
-ASP AL (13297295) Bruno Manuel Correia Teixeira - RI 13 - 13,33.
+ASP AL ([número]) [nome] - RI 13 - 13,33.
 
-ASP AL (36883693) Alcino José Parada Pires - EPI - 13,31.
+ASP AL ([número]) [nome] - EPI - 13,31.
 
-ASP AL (12039796) Carlos Francisco Rama Monteiro Ferreira - RI 14 - 13,29.
+ASP AL ([número]) [nome] - RI 14 - 13,29.
 
-ASP AL (14591396) Eduardo Filipe Cadima Santos Ribeiro - 1.ºBIMec - 12,97.
+ASP AL ([número]) [nome] - 1.ºBIMec - 12,97.
 
-ASP AL (19714395) Henrique José Caetano Carvalho - RI 3 - 12,88.
+ASP AL ([número]) [nome] - RI 3 - 12,88.
 
-ASP AL (04341196) António Manuel Morgado Ferreira - RI 2 - 12,84.
+ASP AL ([número]) [nome] - RI 2 - 12,84.
 
-ASP AL (13481297) José Edgar Ferreira Rainho de Carvalho - 2.ºBIMec - 12,81.
+ASP AL ([número]) [nome] - 2.ºBIMec - 12,81.
 
-ASP AL (01109796) Rui Pedro Pereira Tavares - RI 14 - 12,61.
+ASP AL ([número]) [nome] - RI 14 - 12,61.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

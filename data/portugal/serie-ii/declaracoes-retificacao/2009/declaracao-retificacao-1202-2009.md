@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1202/2009
 
-Nos termos do aviso (texto integral) n.º 8397/2009 publicado no D.R. 2.ª série n.º 76 de 20/04/2009, onde se diz no ponto 13.1 "Rua José Magro n.º 4, 2.º B" deverá constar "Rua José Magro n.º 2-A".
+Nos termos do aviso (texto integral) n.º 8397/2009 publicado no D.R. 2.ª série n.º 76 de 20/04/2009, onde se diz no ponto 13.1 "Rua [morada] B" deverá constar "Rua [morada]".
 
 20 de Abril de 2009. - O Presidente da Câmara, Carlos Humberto de Carvalho.
 

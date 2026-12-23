@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3281382:por
 title: Portaria n.º 785/2011
 short_title: null
-summary: Promoção a major do capitão NIM 26888593, Paulo Pires
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 24 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de concordância de 14 de Outubro de 2011, de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional, exarado no Oficio n.º 4110/CG de 4 de Outubro de 2011, da DGPRM, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do artigo 217.º e artigo 240.º do referido Estatuto, o seguinte militar que se encontrava na situação de demorado:
 
-Capitão CAV, 26888593, Paulo Agostinho Rodrigues Pires.
+Capitão CAV, [número], [nome].
 
 Este Oficial conta a antiguidade do novo posto desde 1 de Outubro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
 Fica na situação de Supranumerário no respectivo quadro Especial, nos termos da alínea c) do n.º 2 do artigo 174.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do MAJ CAV, 17170192, Vasco Cavaleiro da Cunha Brazão.
+Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do MAJ CAV, [número], [nome].
 
 27 de Outubro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

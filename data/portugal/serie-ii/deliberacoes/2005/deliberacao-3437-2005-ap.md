@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3437/2005 - AP. - Por deliberação de 9 de Setembro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Matilde Correia Neves Calado, enfermeira do Centro de Saúde da Figueira da Foz - autorizada a equiparação a bolseiro, no período de Setembro de 2005 a Julho de 2006, a fim de frequentar o estágio de Psicologia da área Clínica Dinâmica e Sistémica da Faculdade de Psicologia e Ciências da Educação, a tempo parcial, quinze horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do Centro de Saúde da Figueira da Foz - autorizada a equiparação a bolseiro, no período de Setembro de 2005 a Julho de 2006, a fim de frequentar o estágio de Psicologia da área Clínica Dinâmica e Sistémica da Faculdade de Psicologia e Ciências da Educação, a tempo parcial, quinze horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Setembro de 2005. - A Coordenadora, Isabel Maria Alves Ventura.

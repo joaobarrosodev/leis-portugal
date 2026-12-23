@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de março de 2023: Delegação de competências do Conselho de Gestão nos Vice-Reitores e Pró-Reitores
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Vice-Reitores, Prof. Doutor Luís José Proença de Figueiredo Neves, Prof. Doutor Delfim Ferreira Leão, Prof. Doutor João Ramalho de Sousa Santos, Prof. Doutor Alfredo Manuel Pereira Geraldes Dias, Prof.ª Doutora Cristina Maria Pinto Albuquerque, Prof. Doutor João Nuno Cruz Matos Calvão da Silva, e nos Pró-Reitores, Prof.ª Doutora Patrícia Carla Gama Pinto Pereira Silva Vasconcelos Correia, Prof. Doutor Paulo Jorge Marques Peixoto, Prof.ª Doutora Aldora Gabriela Gomes Fernandes, Doutor Nuno Ricardo Furtado Dias Mendonça, Doutora Ana Filipa Evaristo Mendes Godinho, com possibilidade de subdelegação nos dirigentes, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito do respetivo pelouro diga respeito, e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Vice-Reitores, Prof. [nome], Prof. [nome], Prof. [nome], Prof. [nome], Prof.ª [nome], Prof. [nome], e nos Pró-Reitores, Prof.ª [nome], Prof. [nome], Prof.ª [nome], Doutor [nome], Doutora [nome], com possibilidade de subdelegação nos dirigentes, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito do respetivo pelouro diga respeito, e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 
@@ -116,13 +118,13 @@ Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições d
 
 3 - Mais delibera o Conselho de Gestão delegar:
 
-a) No Vice-Reitor Prof. Doutor Luís José Proença de Figueiredo Neves, as competências para:
+a) No Vice-Reitor Prof. [nome], as competências para:
 
 i) Autorizar o processamento de despesas cujas faturas, por motivo justificado, deem entrada nos serviços para além do prazo regulamentar;
 
 ii) Autorizar reposições de abonos indevidamente pagos, bem como a sua reposição em prestações, mediante apresentação de plano de pagamentos;
 
-b) Na Vice-Reitora Prof. Doutora Cristina Maria Pinto Albuquerque, as competências relativas à área académica, designadamente para:
+b) Na Vice-Reitora Prof. [nome], as competências relativas à área académica, designadamente para:
 
 i) Determinar o não pagamento ou a redução do valor a pagar de propinas, taxas, emolumentos e juros de mora, no âmbito de processos de liquidação relativos a cursos conferentes de grau;
 

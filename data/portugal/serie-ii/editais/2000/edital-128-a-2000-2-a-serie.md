@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 128-A/2000 (2.ª série)
 
-Edital n.º 128-A/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde, criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura, [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A professora associada Maria Carolina S. T. Costa e Silva, directora da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), tendo em consideração as deliberações do conselho científico da ESTSP, na reunião de 27 de Outubro de 1999, faz saber que se encontra aberto concurso relativo ao ano lectivo de 1999-2000 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da Escola Superior de Tecnologia da Saúde do Porto (ESTSP) dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro:
+Edital n.º 128-A/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde, criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura, [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A professora associada [nome], directora da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), tendo em consideração as deliberações do conselho científico da ESTSP, na reunião de 27 de Outubro de 1999, faz saber que se encontra aberto concurso relativo ao ano lectivo de 1999-2000 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da Escola Superior de Tecnologia da Saúde do Porto (ESTSP) dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro:
 
 Análises Clínicas e Saúde Pública;
 
@@ -274,27 +276,27 @@ Em caso de dúvidas, o júri pode exigir a qualquer dos candidatos a apresentaç
 
 7 - Constituição do júri:
 
-Presidente - Maria Carolina S. T. Costa e Silva.
+Presidente - [nome].
 
 Vogais:
 
-Margarida Maria de Brito Loebe Guimarães.
+[nome].
 
-Maria Cristina Damas Argel de Melo.
+[nome].
 
-Maria Teresa Pena Escudeiro de Oliveira Bastos.
+[nome].
 
-Agostinho Luís da Silva Cruz.
+[nome].
 
-Maria Cristina Prudêncio Pereira Soares.
+[nome].
 
-Maria Manuela Amorim de Silva e Sousa.
+[nome].
 
-Ana Paula Nunes Dolgner.
+[nome].
 
-Maria Luísa Gomes Pinto Nogueira.
+[nome].
 
-Maria João Moreira Gonçalves Falcão e Cunha.
+[nome].
 
 8 - Calendário escolar:
 

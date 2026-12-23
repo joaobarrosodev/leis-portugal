@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ O Fundo Ambiental (FA), criado pelo [Decreto-Lei n.º 42-A/2016](https://diariod
 
 No âmbito das atividades do extinto Fundo de Proteção dos Recursos Hídricos (FPRH), e de acordo com o Anexo à [Portaria n.º 486/2010](https://diariodarepublica.pt/dr/detalhe/portaria/486-2010-334358), de 13 de julho, foi apresentado pelo Município de Mafra o Projeto «Limpeza e Desobstrução das Linhas de Água do Concelho de Mafra».
 
-O projeto consiste na limpeza das margens e desobstrução das seguintes linhas de água do concelho de Mafra: Rio Pequeno; Rio Lizandro; Ribeiro da Vidigueira; Ribeira do Casal Novo; Ribeira de Muchalforro; Ribeira de Cheleiros; Ribeira do Falcão; Rio Cuco; Rio Trancão; Rio Safarujo; Rio do Sobral e Ribeira de Pedrulhos.
+O projeto consiste na limpeza das margens e desobstrução das seguintes linhas de água do concelho de Mafra: Rio Pequeno; Rio Lizandro; [nome]; Ribeira do Casal Novo; Ribeira de Muchalforro; Ribeira de Cheleiros; Ribeira do Falcão; [nome]; Rio Trancão; Rio Safarujo; Rio do Sobral e Ribeira de Pedrulhos.
 
 Esta intervenção é necessária de forma a desobstruir e permitir o normal escoamento de águas e detritos rochosos, o que, de outra forma, pode agravar as condições para a ocorrência de cheias. Será efetuada a limpeza e requalificação da faixa de proteção à linha de água (10 metros de cada margem) e do leito, bem como a retirada de lixos inseridos nessas zonas, sendo destruída a vegetação invasora e espontânea sem interesse, como forma de aumentar a capacidade de escoamento.
 

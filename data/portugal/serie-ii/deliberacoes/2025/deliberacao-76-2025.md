@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:903136153:por
 title: Deliberação n.º 76/2025
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental com Heraclides
-  Sequeira dos Santos Silva como técnico superior.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental com [nome]
+  como técnico superior.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 76/2025
 
-Por deliberação de 2024-11-29, do Conselho Diretivo do LNEC, I. P., foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com Heraclides Sequeira dos Santos Silva, como técnico superior, na área jurídica e na área funcional de Gestão de Contratos de Ciência e Tecnologia, posicionado na 1.ª posição remuneratória e no nível 16, da tabela remuneratória única, com efeitos a 2025-01-01.
+Por deliberação de 2024-11-29, do Conselho Diretivo do LNEC, I. P., foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com [nome], como técnico superior, na área jurídica e na área funcional de Gestão de Contratos de Ciência e Tecnologia, posicionado na 1.ª posição remuneratória e no nível 16, da tabela remuneratória única, com efeitos a 2025-01-01.
 
 8 de janeiro de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

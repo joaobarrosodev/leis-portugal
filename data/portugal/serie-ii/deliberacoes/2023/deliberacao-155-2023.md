@@ -4,7 +4,7 @@ id: pt:dre:207414447:por
 title: Deliberação n.º 155/2023
 short_title: null
 summary: Contratação, na carreira médica, na categoria de assistente graduado sénior da especialidade de cirurgia geral, da
-  Dr.ª Cármen Filipa Ribeiro Dias Carneiro
+  Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 155/2023
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Cirurgia Geral, aberto pelo [Aviso n.º 16963/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16963-2022-200477445), publicado no Diário da República, 2.ª série, n.º 168, de 31 de agosto de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 25 de janeiro de 2023, a Dr.ª Cármen Filipa Ribeiro Dias Carneiro, assistente graduada de Cirurgia Geral, celebra contrato de trabalho em funções públicas para a categoria de assistente graduada sénior de Cirurgia Geral, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 26 de janeiro de 2023, ficando exonerada da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Cirurgia Geral, aberto pelo [Aviso n.º 16963/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16963-2022-200477445), publicado no Diário da República, 2.ª série, n.º 168, de 31 de agosto de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 25 de janeiro de 2023, a Dr.ª [nome], assistente graduada de Cirurgia Geral, celebra contrato de trabalho em funções públicas para a categoria de assistente graduada sénior de Cirurgia Geral, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 26 de janeiro de 2023, ficando exonerada da categoria anterior.
 
 30 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:66547499:por
 title: Portaria n.º 131/2015
 short_title: null
-summary: Classifica como monumento de interesse público o Palácio da Quinta da Portela, também designado Palácio dos Marqueses
-  de Pomares, e jardim fronteiro, na Quinta da Portela, Coimbra, freguesia de Santo António dos Olivais, concelho e distrito
-  de Coimbra
+summary: Classifica como monumento de interesse público o [nome], também designado Palácio dos Marqueses de Pomares, e jardim
+  fronteiro, na Quinta da Portela, Coimbra, freguesia de Santo António dos Olivais, concelho e distrito de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +93,15 @@ validation:
 
 # Portaria n.º 131/2015
 
-O Palácio da Quinta da Portela resulta da reconstrução barroca tardia, datada de finais do século XVIII e do início da centúria seguinte, da casa senhorial seiscentista dos Marqueses de Pomares, assinalando a concessão do título nobiliárquico em 1886.
+O [nome] resulta da reconstrução barroca tardia, datada de finais do século XVIII e do início da centúria seguinte, da casa senhorial seiscentista dos Marqueses de Pomares, assinalando a concessão do título nobiliárquico em 1886.
 
 O edifício principal, desenvolvido em torno de um pátio interior, é uma imponente estrutura na qual se destaca a elegante frontaria, cuja composição já evidencia o gosto neoclássico. Do conjunto merece ainda realce a capela, que alberga um amplo retábulo dedicado a Nossa Senhora da Conceição, bem como o andar nobre, com mobiliário da época e programas decorativos de gosto rococó, incluindo pinturas murais de grande riqueza cromática e figurativa.
 
 O terreiro fronteiro ao palácio, ladeado por anexos agrícolas, é centrado por fonte em pedra, e a área ajardinada organiza-se em diversas composições de cameleiras centenárias.
 
-O Palácio da Quinta da Portela configura uma das mais interessantes casas nobres do Barroco final na região de Coimbra, evidenciando superior qualidade arquitetónica e oferecendo um raro testemunho regional da sua tipologia e cronologia.
+O [nome] configura uma das mais interessantes casas nobres do Barroco final na região de Coimbra, evidenciando superior qualidade arquitetónica e oferecendo um raro testemunho regional da sua tipologia e cronologia.
 
-A classificação do Palácio da Quinta da Portela, também designado Palácio dos Marqueses de Pomares, e jardim fronteiro, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do [nome], também designado Palácio dos Marqueses de Pomares, e jardim fronteiro, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção do monumento agora classificado será fixada por portaria, nos termos do disposto no artigo 43.º da referida lei.
 
@@ -112,7 +113,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Palácio da Quinta da Portela, também designado Palácio dos Marqueses de Pomares, e jardim fronteiro, na Quinta da Portela, Coimbra, freguesia de Santo António dos Olivais, concelho e distrito de Coimbra, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o [nome], também designado Palácio dos Marqueses de Pomares, e jardim fronteiro, na Quinta da Portela, Coimbra, freguesia de Santo António dos Olivais, concelho e distrito de Coimbra, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 11 de fevereiro de 2015. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

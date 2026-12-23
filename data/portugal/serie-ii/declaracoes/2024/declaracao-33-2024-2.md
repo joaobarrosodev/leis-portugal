@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,8 +105,8 @@ Via Circular Urbana da Cidade - Troço Norte: Obra - Interseção com a Rua Jos�
 | N.º parcela<br>(sequencial) | Proprietário(s) | Área<br>m2 | Data<br>deliberação | Matriz Predial | Descrição<br>predial | Encargos<br>relatório perito | Previsão no plano<br>de urbanização |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rústico | Urbano |  |  |  |  |  |  |  |
-| 36-1 | Belmiro Martins Morim - Cabeça de Casal da Herança DeManuel David Martins MorimAlípio Martins MorimMaria Albina Martins MorimBelmiro Manuel Martins MorimSérgio Alexandre da Costa Morim | 291,00 |  |  | 3493UF AAT4096UF AAT | – | 83.770,00 € | Zonas habitacionais - De expansão tipificada - HE0 |
-| 182 | Esmeralda Martins Morim FontesRua José André, 663 4490-095 Póvoa de Varzim | 374,00 |  |  | 7421UF AAT8652UF AAT | 3279Aver-o-Mar3389Aver-o-Mar | 158.748,00 € | Zonas habitacionais - De expansão tipificada - HE0 |
+| 36-1 | [nome] - Cabeça de Casal da Herança [nome] | 291,00 |  |  | 3493UF AAT4096UF AAT | – | 83.770,00 € | Zonas habitacionais - De expansão tipificada - HE0 |
+| 182 | [nome], [número]-095 Póvoa de Varzim | 374,00 |  |  | 7421UF AAT8652UF AAT | 3279Aver-o-Mar3389Aver-o-Mar | 158.748,00 € | Zonas habitacionais - De expansão tipificada - HE0 |
 
 | ![A imagem não se encontra disponível.](https://dre.pt/application/file/860274844) |
 | --- |

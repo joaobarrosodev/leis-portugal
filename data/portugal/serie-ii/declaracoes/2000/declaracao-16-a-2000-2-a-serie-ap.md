@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Parcela de terreno com o n.º 10, com a área de 1040 m2, a destacar do prédio 
 
 Parcela de terreno com o n.º 11, com a área de 560 m2, a destacar do prédio rústico, sito na Várzea, inscrito na respectiva matriz da freguesia de São Julião sob o artigo 82 e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz na ficha n.º 875 da mesma freguesia, pertencente a [nome], casado com [nome], residente na [morada];
 
-Parcela de terreno com o n.º 12, com a área de 280 m2, a destacar do prédio urbano, sito na Várzea, inscrito na respectiva matriz da freguesia de São Julião sob o artigo 4620, e descrito na 1.ª Conservatória do Registo Predial da mesma freguesia na ficha n.º 876, pertencente a [nome], casado com [nome], residente na 49 Avenue de la Grand Armée, 75016 Paris;
+Parcela de terreno com o n.º 12, com a área de 280 m2, a destacar do prédio urbano, sito na Várzea, inscrito na respectiva matriz da freguesia de São Julião sob o artigo 4620, e descrito na 1.ª Conservatória do Registo Predial da mesma freguesia na ficha n.º 876, pertencente a [nome], casado com [nome], residente na [morada] [nome], [número] Paris;
 
-Parcela de terreno com o n.º 13, com a área de 200 m2, a destacar do prédio misto sito na Várzea, inscrito na matriz predial rústica da freguesia de São Julião sob o artigo rústico 74 e na matriz predial urbana da freguesia de Tavarede sob o artigo 671 e omissos na 1.ª Conservatória do Registo Predial, pertencente aos herdeiros de [nome], sem determinação de parte ou direito: [nome], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casada com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], e [nome], também conhecida por [nome], viúva, residente na [morada];
+Parcela de terreno com o n.º 13, com a área de 200 m2, a destacar do prédio misto sito na Várzea, inscrito na matriz predial rústica da freguesia de São Julião sob o artigo rústico [número] e na matriz predial urbana da freguesia de Tavarede sob o artigo 671 e omissos na 1.ª Conservatória do Registo Predial, pertencente aos herdeiros de [nome], sem determinação de parte ou direito: [nome], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casada com [nome] sob o regime da comunhão geral de bens, residentes na [morada], casado com [nome] sob o regime da comunhão geral de bens, residentes na [morada], e [nome], também conhecida por [nome], viúva, residente na [morada];
 
 Parcela de terreno com o n.º 14, com a área de 400 m2, a destacar do prédio urbano sito na Várzea, inscrito na respectiva matriz da freguesia de São Julião sob o artigo 4652 e descrito na 1.ª Conservatória do Registo Predial da mesma freguesia na ficha n.º 675, pertencente a [nome], residente na [morada].
 

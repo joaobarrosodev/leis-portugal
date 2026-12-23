@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,31 +102,31 @@ Capitão:
 
 Quadro de oficiais NAV:
 
-TEN NAV Q 105061-D, Rui Jorge Veloso Rocha, BA 1.
+TEN NAV Q [número], [nome], BA 1.
 
 Quadro de oficiais TMI:
 
-TEN TMI Q 036555-G, Luís Lopes dos Santos, GEAFA.
+TEN TMI Q [número], [nome], GEAFA.
 
-TEN TMI Q 060238-J, Mário João Marques, DI.
+TEN TMI Q [número], [nome], DI.
 
-TEN TMI Q 033653-L, Luís Fernando da Silva Cesteiro, DI.
+TEN TMI Q [número], [nome], DI.
 
 Quadro de oficiais TMMT:
 
-TEN TMMT Q 118939-F, Carlos Teodoro Augusto Morais, BA 1.
+TEN TMMT Q [número], [nome], BA 1.
 
 Quadro de oficiais TABST:
 
-TEN TABST Q 120311-J, Paulo César Marques Picado, AFA.
+TEN TABST Q [número], [nome], AFA.
 
 Quadro de oficiais TS:
 
-TEN TS Q 040383-A, António José Cunha Correia, HFA.
+TEN TS Q [número], [nome], HFA.
 
 Quadro de oficiais CHBM:
 
-TEN CHBM Q 026387-H, José João dos Santos Serra, BANDMUS.
+TEN CHBM Q [número], [nome], BANDMUS.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

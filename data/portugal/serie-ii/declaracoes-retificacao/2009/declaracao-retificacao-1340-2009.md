@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Na página 17459, em 13. a) (1), onde se lê: «(...) Estas provas são realizad
 
 Na página 17457, em 2. a), onde se lê «(...) conforme decorre dos números 1 e 2 do artigo 4.º do Regulamento de Incentivos, ao estatuir que só beneficiam dos incentivos aplicáveis pelo Ministério da Defesa Nacional,.(...)», deve ler-se «(...)conforme decorre dos números 1 e 2 do artigo 4.º do [Decreto-Lei n.º 320-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-a-2000-393396), de 15 de Dezembro, ao estatuir que só beneficiam dos incentivos aplicáveis pelo Ministério da Defesa Nacional,.(...)».
 
-18 de Maio de 2009. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+18 de Maio de 2009. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 201819028

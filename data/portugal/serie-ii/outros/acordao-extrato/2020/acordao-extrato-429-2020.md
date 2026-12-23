@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ b) Não se pronunciar pela inconstitucionalidade das normas constantes dos artig
 
 c) Não se pronunciar pela inconstitucionalidade da norma constante do artigo 12.º do mesmo Decreto.
 
-A relatora atesta, nos termos do disposto no artigo 15.º-A, do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio, o voto de conformidade dos Conselheiros: Mariana Rodrigues Canotilho - José António Teles Pereira, que apresenta declaração conjunta com a Conselheira Maria José Rangel de Mesquita - Vice-Presidente João Pedro Caupers - Gonçalo de Almeida Ribeiro - José João Abrantes - Lino Rodrigues Ribeiro, com a seguinte declaração de voto: "não acompanho o ponto 12. da fundamentação por entender que a RAM tem direito às receitas do IRC e do IVA devidas por sujeitos passivos não Residentes, independentemente de terem no território Regional estabelecimento estável; por outro lado, baseando o poder legislativo na alínea a), no n.º 1, do artigo 227.º da CRP - como parece resultar da argumentação daquele ponto - seria necessário averiguar se o limite ao exercício da atividade da TVDE na RAM está ou não em desconformidade com a liberdade de empresa consagrada no artigo 61.º da CRP, o que não se fez no Acórdão." - Assunção Raimundo.
+A relatora atesta, nos termos do disposto no artigo 15.º-A, do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio, o voto de conformidade dos Conselheiros: [nome] - [nome], que apresenta declaração conjunta com a Conselheira [nome] - Vice-Presidente [nome] - [nome] - [nome] - [nome], com a seguinte declaração de voto: "não acompanho o ponto 12. da fundamentação por entender que a RAM tem direito às receitas do IRC e do IVA devidas por sujeitos passivos não Residentes, independentemente de terem no território Regional estabelecimento estável; por outro lado, baseando o poder legislativo na alínea a), no n.º 1, do artigo 227.º da CRP - como parece resultar da argumentação daquele ponto - seria necessário averiguar se o limite ao exercício da atividade da TVDE na RAM está ou não em desconformidade com a liberdade de empresa consagrada no artigo 61.º da CRP, o que não se fez no Acórdão." - [nome].
 
-Lisboa, 11 de agosto de 2020. - Assunção Raimundo - Pedro Machete (com declaração) - Maria de Fátima Mata-Mouros (com declaração) - Fernando Vaz Ventura - Joana Fernandes Costa (com declaração) - Maria José Rangel de Mesquita (com declaração conjunta com o Senhor Conselheiro José António Teles Pereira) - Manuel da Costa Andrade.
+Lisboa, 11 de agosto de 2020. - [nome] - [nome] (com declaração) - [nome] (com declaração) - [nome] - [nome] (com declaração) - [nome] (com declaração conjunta com o Senhor [nome]) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

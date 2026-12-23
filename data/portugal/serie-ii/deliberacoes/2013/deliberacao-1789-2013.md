@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1789/2013
 
-1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, artigo 5.º do [Decreto-Lei n.º 79/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2010-334887), de 27 de março, alínea g) do artigo 2.º da Portaria n.º 189/2012, de 15 de junho, são delegadas na diretora do Departamento de Cinema e do Audiovisual deste Instituto, licenciada Maria Filomena Allen Serras Pereira Furtado, as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
+1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, artigo 5.º do [Decreto-Lei n.º 79/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2010-334887), de 27 de março, alínea g) do artigo 2.º da Portaria n.º 189/2012, de 15 de junho, são delegadas na diretora do Departamento de Cinema e do Audiovisual deste Instituto, licenciada [nome], as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
 
 a) Outorgar os contratos de apoio financeiro, devendo, no entanto, constar também sempre a assinatura de um dos membros do conselho diretivo.
 

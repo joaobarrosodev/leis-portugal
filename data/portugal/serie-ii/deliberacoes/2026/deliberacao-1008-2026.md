@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Assim, nos termos do artigo 10.º do DL n.º 42/2026, de 16 de fevereiro, os car
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º grau, os trabalhadores infra elencados, que cessam funções:
 
-Gonçalo Amândio Ginestal Machado Monteiro Albuquerque, no cargo de Diretora de Centro do Centro de Emprego de Dão Latões, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretora de Centro do Centro de Emprego de [nome], com efeitos a 31 de julho de 2026;
 
-Jorge Manuel Ferreirinho Diogo, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026;
 
-Maria de Fátima Morais Mendes, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026
 
-João Paulo Alves Sequeira Teixeira, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Castelo Branco, com efeitos a 31 de julho de 2026
 
-Sónia Alexandra Domingos Pinto, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Coimbra, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Coimbra, com efeitos a 31 de julho de 2026;
 
-Sancha Julieta Figueiredo Dias de Almeida, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Coimbra, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Coimbra, com efeitos a 31 de julho de 2026;
 
-Anabela dos Santos Vicente Rocha, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional da Guarda, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional da Guarda, com efeitos a 31 de julho de 2026;
 
-Maria de Lurdes Amador Monteiro Santiago, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional da Guarda, com efeitos a 31 de julho de 2026;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional da Guarda, com efeitos a 31 de julho de 2026;
 
-Paula Cristina Marques da Silva Vaz, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
 
-Constança Maria Baptista de Oliveira da Encarnação Mendes, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
 
-Helena Paula Fernandes Costa, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
 
-Paula Cristina Miranda Almeida Gonçalves, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Leiria, com efeitos a 6 de agosto de 2026;
 
-Catarina Castilho Marques de Sá, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional do Pinhal Interior Norte, com efeitos a 31 de julho de 2026.
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional do Pinhal Interior Norte, com efeitos a 31 de julho de 2026.
 
 2026-08-24. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

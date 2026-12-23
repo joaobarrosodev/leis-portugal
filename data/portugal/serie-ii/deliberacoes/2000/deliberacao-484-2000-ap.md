@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 484/2000 - AP. - Por deliberação de 31 de Dezembro de 1999 do conselho de administração deste Centro, proferida nos termos do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro:
 
-Rosa Maria Pereira Simões, enfermeira, em regime de contrato administrativo de provimento neste Centro Regional de Coimbra do Instituto Português de Oncologia de Francisco Gentil - autorizada a acumulação de funções públicas, para o exercício de funções de enfermagem no Centro Psiquiátrico de Recuperação de Arnes.
+[nome], enfermeira, em regime de contrato administrativo de provimento neste Centro Regional de Coimbra do Instituto Português de Oncologia de Francisco Gentil - autorizada a acumulação de funções públicas, para o exercício de funções de enfermagem no Centro Psiquiátrico de Recuperação de Arnes.
 
 15 de Fevereiro de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

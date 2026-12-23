@@ -4,7 +4,7 @@ id: pt:dre:1660237:por
 title: Declaração de Rectificação n.º 1730/2010
 short_title: null
 summary: Rectifica o aviso n.º 8522/2010, publicado no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2010 - Agrupamento
-  de Escolas de Manuel Faria de Sousa
+  de Escolas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1730/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8522/2010, inserto no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2010, rectifica-se a data de início de funções do docente do grupo 240 Paulo Fernando Cerqueira Silveira, pelo que onde se lê «16-09-2009» deve ler-se «1-9-2009».
+Por ter sido publicado com inexactidão o aviso n.º 8522/2010, inserto no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2010, rectifica-se a data de início de funções do docente do grupo 240 [nome], pelo que onde se lê «16-09-2009» deve ler-se «1-9-2009».
 
 20 de Agosto de 2010. - O Director, António Carvalho Sousa.
 

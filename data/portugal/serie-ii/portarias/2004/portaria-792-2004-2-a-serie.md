@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 792/2004 (2.ª série)
 
-Portaria n.º 792/2004 (2.ª série). - O tenente-coronel de infantaria NIM 04273084, Pedro Manuel Monteiro Sardinha, completou dois anos de serviço no meu Gabinete exercendo as funções de meu assessor militar para o Exército.
+Portaria n.º 792/2004 (2.ª série). - O tenente-coronel de infantaria NIM [número], [nome], completou dois anos de serviço no meu Gabinete exercendo as funções de meu assessor militar para o Exército.
 
-Ao longo deste período em que, para além das suas funções como assessor, tem vindo a ser chamado a desempenhar as funções de chefe do Gabinete, nos impedimentos deste, o tenente-coronel Sardinha demonstrou uma total disponibilidade para o serviço, muitas vezes com elevado sacrifício pessoal e familiar, total dedicação e extrema lealdade, qualidades que o enaltecem como homem e prestigiam o Exército que serve.
+Ao longo deste período em que, para além das suas funções como assessor, tem vindo a ser chamado a desempenhar as funções de chefe do Gabinete, nos impedimentos deste, o tenente-coronel [nome] demonstrou uma total disponibilidade para o serviço, muitas vezes com elevado sacrifício pessoal e familiar, total dedicação e extrema lealdade, qualidades que o enaltecem como homem e prestigiam o Exército que serve.
 
 Nas múltiplas tarefas que lhe foram cometidas, este oficial fez prova de grande desenvoltura, inteligência, iniciativa e eficácia, competência técnica, rigor e capacidade de organização que o tornaram num colaborador de grande valia para o Ministro de Estado e da Defesa Nacional.
 
@@ -98,8 +100,8 @@ Ao longo deste período merece ainda especial destaque a sensibilidade e maturid
 
 Por outro lado, a sua facilidade de relacionamento humano facilmente o destaca como elemento muito estimado não só pelos seus colegas no Gabinete como também por muitas entidades e pessoas que, com ele, tiveram de privar, devido à natureza das suas funções. Esta faceta da sua personalidade contribuiu em muito para o bom ambiente de trabalho no meu Gabinete, factor imprescindivel ao bom rendimento das actividades desenvolvidas.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o tenente-coronel de infantaria Pedro Manuel Monteiro Sardinha pela competência, lealdade e espírito de sacrifício com que, ao longo destes dois anos, exerceu as funções que lhe foram cometidas, o que a par da sua facilidade de relacionamento humano em muito contribuíram para o bom desempenho do meu Gabinete, revelando qualidades que o creditam como um distinto oficial do Exército e de onde resultou honra e lustre para as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o tenente-coronel de infantaria [nome] pela competência, lealdade e espírito de sacrifício com que, ao longo destes dois anos, exerceu as funções que lhe foram cometidas, o que a par da sua facilidade de relacionamento humano em muito contribuíram para o bom desempenho do meu Gabinete, revelando qualidades que o creditam como um distinto oficial do Exército e de onde resultou honra e lustre para as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel de infantaria Pedro Manuel Monteiro Sardinha.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel de infantaria [nome].
 
 25 de Junho de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

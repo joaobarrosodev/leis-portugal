@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1696743:por
 title: Declaração n.º 56/2009
 short_title: null
-summary: Licença sem vencimento do professor Alberto Manuel Almeida Vieira
+summary: Licença sem vencimento do professor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 56/2009
 
-Maria Margarida Cardoso da Silva Ferraz Freitas, Presidente da Comissão Administrativa do Agrupamento Vertical de Escolas Arqueólogo Mário Cardoso, no uso das competências que lhe são conferidas, concede deferimento ao pedido de licença sem vencimento, por dois meses (Janeiro e Fevereiro/2009) solicitado pelo professor do Grupo 240, Alberto Manuel Almeida Vieira.
+[nome], Presidente da Comissão Administrativa do Agrupamento Vertical de Escolas Arqueólogo [nome], no uso das competências que lhe são conferidas, concede deferimento ao pedido de licença sem vencimento, por dois meses (Janeiro e Fevereiro/2009) solicitado pelo professor do Grupo 240, [nome].
 
 18 de Dezembro de 2008. - A Presidente da Comissão Administrativa, Maria Margarida Cardoso da Silva Ferraz Freitas.

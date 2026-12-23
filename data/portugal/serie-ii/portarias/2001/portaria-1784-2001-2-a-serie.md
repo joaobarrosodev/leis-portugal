@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Portaria n.º 1784/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP da arma de transmissões e foram promovidos ao posto de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-TEN RC (16117991) Artur Jorge Fernandes Martins, AM - 14,92.
+TEN RC ([número]) [nome], AM - 14,92.
 
-TEN AL (15550894) David Lopes Antunes, AM - 14,62.
+TEN AL ([número]) [nome], AM - 14,62.
 
-TEN AL (29751093) Mónica Teresa Ferreira dos Anjos, AM - 13,12.
+TEN AL ([número]) [nome], AM - 13,12.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 1999.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 499/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, o aviso n.º 1277/2009, a decisão definitiva condenatória, aplicada em sede de processo de contra-ordenação, referente à empresa Paulo Matos - Mediação Imobiliária, Unipessoal, Lda., número de identificação de pessoa colectiva 506492885, Largo da Soutinha, 29, 4715-117 Braga, rectifica-se que onde se lê «Coima única no montante de 14 000 (euro), tornada definitiva em 25 de Setembro de 2005» deve ler-se «Coima única no montante de 5000 (euro), tornada definitiva por decisão judicial em 29 de Maio de 2006».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, o aviso n.º 1277/2009, a decisão definitiva condenatória, aplicada em sede de processo de contra-ordenação, referente à empresa [nome] - Mediação Imobiliária, Unipessoal, Lda., número de identificação de pessoa colectiva [número], Largo [morada], [morada] Braga, rectifica-se que onde se lê «Coima única no montante de 14 000 (euro), tornada definitiva em 25 de Setembro de 2005» deve ler-se «Coima única no montante de 5000 (euro), tornada definitiva por decisão judicial em 29 de Maio de 2006».
 
 23 de Janeiro de 2009. - O Presidente do Conselho Directivo, H. Ponce de Leão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 84/2002 (2.ª série)
 
-Declaração n.º 84/2002 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 14 de Março de 2002, proferida por competência própria, foi o Dr. Surecha Raicar abatido à lista de classificação final do concurso externo de provimento para o preenchimento de 54 lugares vagos de assistente de clínica geral, tornada pública pelo aviso n.º 13 261/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e, consequentemente, anulação da nomeação publicada no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2002, apêndice n.º 16, a p. 9.
+Declaração n.º 84/2002 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 14 de Março de 2002, proferida por competência própria, foi o Dr. [nome] abatido à lista de classificação final do concurso externo de provimento para o preenchimento de 54 lugares vagos de assistente de clínica geral, tornada pública pelo aviso n.º 13 261/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e, consequentemente, anulação da nomeação publicada no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2002, apêndice n.º 16, a p. 9.
 
 16 de Fevereiro de 2002. - A Vogal do Conselho de Administração, Maria Helena Martins Alves.

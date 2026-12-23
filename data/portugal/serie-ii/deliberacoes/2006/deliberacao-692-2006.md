@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 692/2006. - Por deliberação de 10 de Maio de 2006 do conselho de administração deste Hospital:
 
-Carolina Maria do Nascimento Ladeiro Escalda - nomeada definitivamente, precedendo concurso de acesso limitado na categoria de chefe de serviço de ortopedia e traumatologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome] - nomeada definitivamente, precedendo concurso de acesso limitado na categoria de chefe de serviço de ortopedia e traumatologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 11 de Maio de 2006. - Pelo Conselho de Administração, o Presidente, Alvaro Carvalho.

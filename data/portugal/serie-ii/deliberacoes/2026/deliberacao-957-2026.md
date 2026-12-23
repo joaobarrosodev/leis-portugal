@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ O conselho diretivo da CCDR Lisboa e Vale do Tejo, I. P., por sua deliberação 
 
 O Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência, assumirá, sob dependência funcional direta da Presidente do Conselho Diretivo, de entre outras competências, as inerentes à definição, desenvolvimento, coordenação e avaliação da estratégia global de comunicação institucional da CCDR Lisboa e Vale do Tejo, I. P., pelo que importa dotar o mencionado Núcleo com o necessário e adequado dirigente.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Eládio Joel da Costa Pais Gonçalves Moreira, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo, depois de ponderado o curriculum e desempenho do Eládio Joel da Costa Pais Gonçalves Moreira do Pós-Graduado em Digitalização da Administração Pública e licenciado em Filosofia, o Conselho Diretivo, em reunião de 4 de agosto de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo.
+Assim, e para o preenchimento e exercício do lugar de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo, depois de ponderado o curriculum e desempenho do [nome] em Digitalização da Administração Pública e licenciado em Filosofia, o Conselho Diretivo, em reunião de 4 de agosto de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo de Chefe de equipa do Núcleo denominado Gabinete de Assessoria, Comunicação e Relações Institucionais da Presidência (GACRI), integrado na Unidade de Apoio ao Conselho Diretivo.
 
 A presente nomeação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 

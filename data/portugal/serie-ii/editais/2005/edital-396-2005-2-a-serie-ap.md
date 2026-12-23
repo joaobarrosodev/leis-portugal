@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 396/2005 (2.ª série) - AP
 
-Edital n.º 396/2005 (2.ª série) - AP. - Carlos Manuel Marta Gonçalves, presidente do município da Tondela:
+Edital n.º 396/2005 (2.ª série) - AP. - [nome], presidente do município da Tondela:
 
 Faz público que, de harmonia com o disposto no n.º 1 do artigo 1.º da [Lei n.º 26/94](https://diariodarepublica.pt/dr/detalhe/lei/26-1994-218491), de 19 de Agosto, os subsídios e transferências atribuídos durante o ano de 2004 foram os seguintes:
 

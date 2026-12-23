@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ validation:
 
 # Regulamento n.º 129/2007
 
-Atendendo ao disposto no [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, no [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115), de 2 de Outubro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho, nos Decretos-Leis n.os [64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, e [88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), de 23 de Maio, e na Portaria n.º 401/2007, de 5 de Abril, o conselho científico da Escola Superior de Educação de Paula Frassinetti, reunido a 22 de Maio de 2007, dando cumprimento ao disposto no artigo 10.º deste último normativo, aprovou o presente Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso:
+Atendendo ao disposto no [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, no [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115), de 2 de Outubro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho, nos Decretos-Leis n.os [64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, e [88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), de 23 de Maio, e na Portaria n.º 401/2007, de 5 de Abril, o conselho científico da Escola Superior de Educação de [nome], reunido a 22 de Maio de 2007, dando cumprimento ao disposto no artigo 10.º deste último normativo, aprovou o presente Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso:
 
 ###### Artigo 1.º — Objecto e âmbito
 
-O disposto no presente Regulamento disciplina os regimes de mudança de curso, transferência e reingresso nos cursos ministrados na Escola Superior de Educação de Paula Frassinetti, adiante designada por ESEPF.
+O disposto no presente Regulamento disciplina os regimes de mudança de curso, transferência e reingresso nos cursos ministrados na Escola Superior de Educação de [nome], adiante designada por ESEPF.
 
 O disposto no presente Regulamento aplica-se aos ciclos de estudos conducentes ao grau de licenciado e aos ciclos de estudos conducentes ao grau de mestre, adiante designados por cursos da ESEPF.
 

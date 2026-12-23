@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ validation:
 
 Por despacho do Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, ao abrigo e para os fins dos artigos 68.º, n.º 1, e 70.º, n.º 1, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de janeiro, foram nomeados como juízes de direito, em regime de estágio, com efeitos a partir de 1 de setembro de 2026, inclusive, e para exercerem funções nos tribunais a seguir indicados:
 
-1 - Filipe de Casto Santos - Tribunal Administrativo e Fiscal de Braga;
+1 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-2 - Rui Miguel Oliveira Machado - Tribunal Administrativo e Fiscal de Braga;
+2 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-3 - Carla Sofia da Rocha Tavares - Tribunal Administrativo e Fiscal de Braga;
+3 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-4 - Beatriz Alves Resende Couto - Tribunal Administrativo e Fiscal de Aveiro;
+4 - [nome] - Tribunal Administrativo e Fiscal de Aveiro;
 
-5 - José Pedro Paixão Pereira dos Santos - Tribunal Administrativo e Fiscal de Aveiro;
+5 - [nome] - Tribunal Administrativo e Fiscal de Aveiro;
 
-6 - João Miguel Gomes Almeida - Tribunal Administrativo e Fiscal de Aveiro;
+6 - [nome] - Tribunal Administrativo e Fiscal de Aveiro;
 
-7 - Beatriz Catarina Machado Ribeiro - Tribunal Administrativo e Fiscal do Porto;
+7 - [nome] - Tribunal Administrativo e Fiscal do Porto;
 
-8 - Joana Filipa de Almeida Ferreira - Tribunal Administrativo e Fiscal de Porto;
+8 - [nome] - Tribunal Administrativo e Fiscal de Porto;
 
-9 - Sofia Manuela Dias Moreira - Tribunal Administrativo de Círculo de Lisboa e Tribunal Tributário de Lisboa;
+9 - [nome] - Tribunal Administrativo de Círculo de Lisboa e Tribunal Tributário de Lisboa;
 
-10 - Lídia Raquel dos Santos Gaspar - Tribunal Administrativo e Fiscal de Sintra;
+10 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-11 - Teresa Maria Feliciano Roque - Tribunal Administrativo e Fiscal de Sintra;
+11 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-12 - João Miguel Calisto Barreiros - Tribunal Administrativo e Fiscal de Almada;
+12 - [nome] - Tribunal Administrativo e Fiscal de Almada;
 
-13 - Bruno Ricardo da Costa Teixeira - Tribunal Administrativo e Fiscal de Almada;
+13 - [nome] - Tribunal Administrativo e Fiscal de Almada;
 
 Posse: Dia 3 de setembro de 2025, pelas 15h, perante o Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, nas instalações do Supremo Tribunal Administrativo, ou no primeiro dia útil subsequente ao termo de eventual gozo de férias, de licenças de casamento, parentalidade, ou ao terminus de período de faltas por doença.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Igreja da Misericórdia de Vila Viçosa foi erguida em meados do século XVI, época de grande dinamismo cultural e artístico relacionada com a presença e o mecenato da Corte dos Bragança, ligando-se à instituição da Santa Casa da Misericórdia local. A fachada atual resulta de uma remodelação da segunda metade do século XVIII, tendo-se conservado nela o elegante portal de mármore quinhentista.
 
-A igreja constitui um exemplar arquitetónico de grande importância na região, possuindo diversos elementos de boa qualidade representativos dos estilos maneirista e barroco, nomeadamente no que respeita ao acervo de talha dourada e azulejaria. Merecem destaque os azulejos figurativos com elementos rococós atribuídos à oficina de Policarpo de Oliveira Bernardes, um dos principais artistas do denominado Ciclo dos Mestres joaninos. É ainda de realçar a ênfase dada, na ornamentação e invocações das capelas, ao culto Mariano.
+A igreja constitui um exemplar arquitetónico de grande importância na região, possuindo diversos elementos de boa qualidade representativos dos estilos maneirista e barroco, nomeadamente no que respeita ao acervo de talha dourada e azulejaria. Merecem destaque os azulejos figurativos com elementos rococós atribuídos à oficina de [nome], um dos principais artistas do denominado Ciclo dos Mestres joaninos. É ainda de realçar a ênfase dada, na ornamentação e invocações das capelas, ao culto Mariano.
 
 A classificação da Igreja do Espírito Santo, ou Igreja da Misericórdia de Vila Viçosa, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Assim, determino:
 
 João Queiroz, na qualidade de Diretor-Geral do Ensino Superior;
 
-Maria de Lurdes Correia Fernandes, indicada pelo Conselho de Reitores das Universidades Portuguesas;
+[nome], indicada pelo Conselho de Reitores das Universidades Portuguesas;
 
-Pedro Dominguinhos, indicado pelo Conselho Coordenador dos Institutos Superiores Politécnicos;
+[nome], indicado pelo Conselho Coordenador dos Institutos Superiores Politécnicos;
 
-Afonso d'Oliveira Martins, indicado pela Associação Portuguesa de Ensino Superior Privado.
+[nome], indicado pela Associação Portuguesa de Ensino Superior Privado.
 
 2 - A coordenação da representação portuguesa é assegurada pelo Diretor-Geral do Ensino Superior.
 

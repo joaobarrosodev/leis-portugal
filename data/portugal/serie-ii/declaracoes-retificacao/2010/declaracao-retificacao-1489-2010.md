@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Considerando que a deliberação de 2 de Julho de 2010, do conselho directivo do
 
 [...]
 
-Delegação Regional de Lisboa e Vale do Tejo - Licenciado Adelino de Jesus Antunes»
+Delegação Regional de Lisboa e Vale do Tejo - Licenciado [nome]»
 
 deve ler-se:
 
@@ -98,7 +100,7 @@ deve ler-se:
 
 [...]
 
-Delegação Regional de Lisboa e Vale do Tejo - licenciado António Manuel Figueiredo Maia»
+Delegação Regional de Lisboa e Vale do Tejo - licenciado [nome]»
 
 19 de Julho de 2010. - O Presidente do Conselho Directivo, João Castel-Branco Goulão.
 

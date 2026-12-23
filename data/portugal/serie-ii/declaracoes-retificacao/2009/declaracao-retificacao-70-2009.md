@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 70/2009
 
-Por ter adquirido nova habilitação académica, e de acordo com o Artigo 1.º do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, rectifica-se a classificação profissional da docente Juliana Isabel Aleixo Candeias, realizada no biénio 1987/1989 e publicada no Diário da República, n.º 64, 2.ª Série, de 17 de Março de 1990, pelo que:
+Por ter adquirido nova habilitação académica, e de acordo com o Artigo 1.º do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, rectifica-se a classificação profissional da docente [nome], realizada no biénio 1987/1989 e publicada no Diário da República, n.º 64, 2.ª Série, de 17 de Março de 1990, pelo que:
 
 Rectifica-se:
 

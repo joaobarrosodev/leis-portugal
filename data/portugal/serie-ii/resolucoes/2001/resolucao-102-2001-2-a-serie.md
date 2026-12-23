@@ -4,7 +4,7 @@ id: pt:dre:1497165:por
 title: Resolução n.º 102/2001 (2.ª série)
 short_title: null
 summary: Cria a autoridade nacional para efeitos do Tratado de Proibição Total de Ensaios Nucleares e designa presidente daquela
-  autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. Alberto Maria Gonçalves Vieira Borges
+  autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,8 +99,7 @@ relationships:
   date: '2002-02-14'
 - type: amended_by
   target: pt:dre:1487668:por
-  label: "Prorrogada a nomeação do Dr. Alberto Maria Gonçalves Vieira Borges pela RES.65/2003(2ªSÉRIE).2003.08.29.PCM, DR.IIS\
-    \ [216] de 18/Set/2003\0\0"
+  label: "Prorrogada a nomeação do Dr. [nome] pela RES.65/2003(2ªSÉRIE).2003.08.29.PCM, DR.IIS [216] de 18/Set/2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/65-2003-1487668
   date: '2003-08-29'
 - type: cites
@@ -157,7 +158,7 @@ a) A autoridade nacional será presidida por um alto funcionário do Ministério
 
 b) Para além dos representantes ministeriais mencionados na alínea anterior, poderão ainda fazer parte da autoridade nacional, mediante proposta a formular nesse sentido pela mesma, elementos de outros ministérios ou entidades cuja participação venha a ser considerada necessária para a prossecução dos objectivos do Tratado.
 
-2 - Designar presidente da autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. Alberto Maria Gonçalves Vieira Borges, com o estatuto de encarregado de missão junto do Ministério dos Negócios Estrangeiros para as questões do Tratado de Proibição Total de Ensaios Nucleares, equiparado, para efeitos remuneratórios, a subdirector-geral da Administração Pública, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
+2 - Designar presidente da autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. [nome], com o estatuto de encarregado de missão junto do Ministério dos Negócios Estrangeiros para as questões do Tratado de Proibição Total de Ensaios Nucleares, equiparado, para efeitos remuneratórios, a subdirector-geral da Administração Pública, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
 a) A missão terá a duração de 12 meses, com efeitos a partir da data da publicação desta resolução;
 

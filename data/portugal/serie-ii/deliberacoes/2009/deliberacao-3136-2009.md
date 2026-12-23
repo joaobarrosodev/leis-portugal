@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 3136/2009
 
-Ao abrigo da deliberação n.º 3047/2009 de 28 de Setembro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 216 de 6 de Novembro, conjugado com o disposto no artigo 36.º n.º 2 do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 9 de Novembro subdelegar no seu Presidente Sr. Dr. José Alberto da Costa Ferreira a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 1 500(euro).
+Ao abrigo da deliberação n.º 3047/2009 de 28 de Setembro do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República, 2.ª série, n.º 216 de 6 de Novembro, conjugado com o disposto no artigo 36.º n.º 2 do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, deliberou em reunião de 9 de Novembro subdelegar no seu Presidente Sr. Dr. [nome] a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 1 500(euro).
 
 Consideram-se ratificados todos os actos praticados pelo Presidente do Conselho Administrativo desde 9 de Novembro, no âmbito dos poderes ora subdelegados.
 

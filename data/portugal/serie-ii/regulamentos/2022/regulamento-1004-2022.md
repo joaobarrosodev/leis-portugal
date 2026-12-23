@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Considerando que o Regulamento das Bolsas Geração NOVA foi revisto, com vista 
 
 Assim, nos termos do artigo 101.º do CPA, o Projeto de Alteração do Regulamento foi submetido a consulta pública, para recolha de sugestões, procedendo-se, para o efeito, à sua publicação no Diário da República, 2.ª série, n.º 153 de 9 de agosto de 2022, [Despacho n.º 9855/2022](https://diariodarepublica.pt/dr/detalhe/despacho/9855-2022-187212900) e na Internet, no sítio institucional dos Serviços de Ação Social da Universidade Nova de Lisboa (SASNOVA).
 
-Ouvido o Conselho de Estudantes, o Reitor da UNL, Professor Doutor João Sàágua, revogou o Regulamento do Fundo de Apoio Social dos Serviços de Ação Social da UNL n.º 275/2021, publicado no Diário da República, 2.ª série, n.º 57, de 23 de março de 2021, e em Conselho de Ação Social, que preside, aprovou o presente regulamento.
+Ouvido o Conselho de Estudantes, o Reitor da UNL, Professor Doutor [nome], revogou o Regulamento do Fundo de Apoio Social dos Serviços de Ação Social da UNL n.º 275/2021, publicado no Diário da República, 2.ª série, n.º 57, de 23 de março de 2021, e em Conselho de Ação Social, que preside, aprovou o presente regulamento.
 
 27 de setembro de 2022. - A Administradora Executiva dos Serviços de Ação Social, Maria Paula Machado.
 

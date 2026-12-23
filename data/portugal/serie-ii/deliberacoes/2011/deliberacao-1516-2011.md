@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:830144:por
 title: Deliberação n.º 1516/2011
 short_title: null
-summary: Autorizada a prorrogação do acordo de cedência de interesse público da assistente de clínica geral Maria Teresa Rodrigues
-  de Campos Silva
+summary: Autorizada a prorrogação do acordo de cedência de interesse público da assistente de clínica geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 09 de Agosto de 2011.
 
-Maria Teresa Rodrigues de Campos Silva, Assistente de Clínica Geral, foi autorizada a prorrogação do Acordo de Cedência de Interesse Público desta Unidade Local de Saúde para a Administração Regional de saúde do Alentejo, IP, até 31-12-2011.
+[nome], Assistente de Clínica Geral, foi autorizada a prorrogação do Acordo de Cedência de Interesse Público desta Unidade Local de Saúde para a Administração Regional de saúde do Alentejo, IP, até 31-12-2011.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

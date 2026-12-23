@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,10 +108,10 @@ Deliberação n.º 853/2001 - AP. - Por deliberação de 27 de Março de 2001 do
 
 Nomeados definitivamente, precedendo concurso, na categoria de assistente hospitalar de neurocirurgia da carreira médica hospitalar os assistentes eventuais a seguir indicados, em regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a 1 de Abril de 2001:
 
-Maria Joana do Carmo Ferreira Boleo Tomé.
+[nome].
 
-Gonçalo Maria Mourão Neto d'Almeida.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, e do artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-30 de Março de 2001. - A Técnica Superior, Elsa Mesquita.
+30 de Março de 2001. - A Técnica Superior, [nome].

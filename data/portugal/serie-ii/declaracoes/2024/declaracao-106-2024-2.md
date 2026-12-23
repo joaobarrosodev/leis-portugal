@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1234,7 +1236,7 @@ i) As atividades de turismo de natureza na área da Reserva Natural do Estuário
 
 1 - Os espaços agrícolas de produção tipo I de nível I correspondem aos espaços da área terrestre de proteção parcial integrados na RNET que contêm valores naturais e paisagísticos relevantes e de sensibilidade ecológica moderada, incluindo espaços que constituem o enquadramento ou transição para a área estuarina, podendo conter elementos estruturantes da paisagem.
 
-2 - Estes espaços compreendem as áreas agrícolas da Lezíria Sul de Vila Franca de Xira a sul da vala da Saragoça/caminho do Manuel dos Santos até à Ponta da Erva (contornando a oeste o corredouro do Pontal a norte do mouchão das Garças, e a este o caminho entre as valas I e II do Juncal do Sul).
+2 - Estes espaços compreendem as áreas agrícolas da Lezíria Sul de Vila Franca de Xira a sul da vala da Saragoça/caminho do [nome] até à Ponta da Erva (contornando a oeste o corredouro do Pontal a norte do mouchão das Garças, e a este o caminho entre as valas I e II do Juncal do Sul).
 
 3 - Constituem objetivos prioritários destas áreas a preservação e valorização dos valores de natureza biológica e paisagísticas relevantes para a garantia da biodiversidade e a manutenção das utilizações tradicionais do solo e dos recursos hídricos.
 
@@ -1820,7 +1822,7 @@ f) Os acessos, percursos e áreas de estacionamento exterior têm que ser constr
 
 g) Só é permitida a impermeabilização de 10 % da área não utilizada na implantação do edificado permitido;
 
-2 - Nos Núcleos Edificados das Quintas do Bulhaco, Quinta do Palyarte, Quinta da Portela e Quinta do Alto é permitida a construção nova, para viabilizar aldeamentos turísticos ou conjuntos turísticos, que ficam sujeitas aos seguintes parâmetros:
+2 - Nos Núcleos Edificados das [nome], Quinta do Palyarte, Quinta da Portela e Quinta do Alto é permitida a construção nova, para viabilizar aldeamentos turísticos ou conjuntos turísticos, que ficam sujeitas aos seguintes parâmetros:
 
 a) O índice de construção máximo para edificação nova, incluindo as ampliações, é de 0,10 aplicado à área da Categoria de Espaço afeta ao Núcleo Edificado de Quintas, excluída da área ocupada pelas edificações existentes;
 
@@ -2902,7 +2904,7 @@ h) U8 - Expansão sul de Cotovios;
 
 i) U9 - Quinta da Azibreira;
 
-j) U10 - Multiusos do Aglomerado de Trancoso;
+j) U10 - Multiusos do Aglomerado [nome];
 
 k) U11 - Expansão do Aglomerado de Calhandriz/Loureiro;
 
@@ -2918,7 +2920,7 @@ p) U16A - Quinta do Cochão;
 
 q) U16B - Quinta do Cochão;
 
-r) U17 - Envolvente dos Moinhos da Póvoa;
+r) U17 - Envolvente dos [nome];
 
 s) U18 - Expansão de Póvoa de Santa Iria;
 
@@ -2974,7 +2976,7 @@ ix) U40 - Quinta do Bom Jesus;
 
 x) U41 - Baltares;
 
-xi) U42 - Olival dos Cantos e Anexos (U41A) e João Cravo e Rosário (U41B);
+xi) U42 - Olival dos Cantos e Anexos (U41A) e [nome] (U41B);
 
 xii) U43 - Estacal;
 
@@ -3026,7 +3028,7 @@ xxxv) U66 - Casal do Urjal;
 
 xxxvi) U67 - Casal do Pinheiro;
 
-xxxvii) U68 - Casal das Areias II;
+xxxvii) U68 - [nome];
 
 xxxviii) U69 - Quinta da Azinheira;
 
@@ -3046,7 +3048,7 @@ jj) U74 - Antiga Escola da Armada
 
 1 - As unidades de execução, as unidades operativas de planeamento e gestão e a divisão destas em unidades de execução deve ser efetuada de modo a assegurar um desenvolvimento harmonioso, uma justa repartição de encargos e benefícios e devem ainda integrar áreas a afetar a espaços públicos ou equipamentos de utilização coletiva.
 
-2 - As áreas de RAN e REN no interior das unidades de execução e das unidades operativas de planeamento e gestão devem ser preservadas de edificação ou usos que diminuam ou destruam as suas capacidades agrícolas ou ecológicas.
+2 - As áreas de [nome] no interior das unidades de execução e das unidades operativas de planeamento e gestão devem ser preservadas de edificação ou usos que diminuam ou destruam as suas capacidades agrícolas ou ecológicas.
 
 3 - Na programação e execução das Unidades aplica-se o regime de cada categoria de espaço abrangida, salvo se disposto de forma diferente neste artigo, sendo para essas unidades atribuídos parâmetros específicos que assumem carácter excecional.
 
@@ -3208,7 +3210,7 @@ iv) O índice de impermeabilização máximo da área exterior ao perímetro urb
 
 v) A urbanização e edificação devem ser precedidas de Plano de Pormenor ou operação de loteamento para totalidade da Unidade.
 
-13 - O ordenamento da U10 - Multiúsos do Aglomerado de Trancoso, orienta-se pelos seguintes princípios:
+13 - O ordenamento da U10 - Multiúsos do Aglomerado [nome], orienta-se pelos seguintes princípios:
 
 a) Objetivos:
 
@@ -3328,7 +3330,7 @@ ii) A ocupação fica ainda condicionada à apresentação de estudo geotécnico
 
 iii) A urbanização e edificação devem ser precedidas de operação de loteamento para totalidade da área a urbanizar complementada com projeto paisagístico devidamente articulado para a restante área.
 
-21 - O ordenamento da U17 - Envolvente dos Moinhos da Póvoa, sem prejuízo do estabelecido no n.º 2 do artigo 79.º, orienta-se pelos seguintes princípios:
+21 - O ordenamento da U17 - Envolvente dos [nome], sem prejuízo do estabelecido no n.º 2 do artigo 79.º, orienta-se pelos seguintes princípios:
 
 a) Objetivos:
 
@@ -3746,7 +3748,7 @@ iv) As intervenções previstas devem ser precedidas de unidades de execução p
 
 a) Objetivos:
 
-i) Promover a alteração do limite da Servidão da Reserva de Margas e Calcários, junto da Direção Geral de Energia e Geologia, que emitiu parecer favorável à presente proposta de ocupação, com vista à reconversão urbanística dos loteamentos ilegais no quadro da Lei das AUGI;
+i) Promover a alteração do limite da Servidão da Reserva de [nome], junto da Direção Geral de Energia e Geologia, que emitiu parecer favorável à presente proposta de ocupação, com vista à reconversão urbanística dos loteamentos ilegais no quadro da Lei das AUGI;
 
 ii) Estruturar e programar a ocupação urbana articulada com a reconversão urbanística prevista para a U70B - Zona Alta de Arcena, com um desenho urbano coerente e que proporcione ambientes aprazíveis com espaços verdes e equipamentos de utilização coletiva;
 
@@ -3784,7 +3786,7 @@ iii) Na ocupação da U39 - Quinta do Alferes e Anexo ao Solo Rural abrangido pe
 
 iv) A ocupação da U48 - Quinta do Moinho de Ferro fica condicionada à execução da obra de regularização integral do Rio Crós-Cós;
 
-v) A ocupação da U70B - Zona Alta de Arcena, na área abrangida pela servidão da Reserva de Margas e Calcários, encontra-se dependente da concretização da alteração ao limite desta Servidão e da definição da gestão do processo de permutas, no quadro da execução da U70A - Zona a Reestruturar de Arcena;
+v) A ocupação da U70B - Zona Alta de Arcena, na área abrangida pela servidão da Reserva de [nome], encontra-se dependente da concretização da alteração ao limite desta Servidão e da definição da gestão do processo de permutas, no quadro da execução da U70A - Zona a Reestruturar de Arcena;
 
 vi) Os sistemas de execução das Unidades Operativas de Planeamento e Gestão U32 a U69 e U70B a U73 regem-se pelo disposto na [Lei n.º 91/95](https://diariodarepublica.pt/dr/detalhe/lei/91-1995-547220), de 2 de setembro, com a redação atualizada ou outra que a venha alterar;
 
@@ -3888,7 +3890,7 @@ f) Seja respeitada a legislação relativa a servidões administrativas e restri
 
 O presente Plano revoga os seguintes Planos:
 
-a) Plano de Pormenor da Zona Industrial Povos - Castanheira (DR n.º 25, 2.ª série, de 30 de janeiro de 1996);
+a) Plano de Pormenor da Zona Industrial Povos - [nome] (DR n.º 25, 2.ª série, de 30 de janeiro de 1996);
 
 b) Plano de Pormenor da Frente Ribeirinha de Alhandra (DR n.º 110, 2.ª série, 12 de maio de 1999, alterado pelo DR n.º 170, 2.ª série, de 25 de julho de 2002);
 
@@ -3908,9 +3910,9 @@ i) Plano de Pormenor de Reconversão Clandestina Casalinhos - Vialonga (DR n.º 
 
 j) Plano de Pormenor de Reconversão Clandestina Casal da Serra - Póvoa de Santa Iria (DR n.º 275, 2.ª série, de 28 de novembro de 1995);
 
-k) Plano de Pormenor de Reconversão Clandestina Casal do Pinheiro - S. João dos Montes (DR n.º 203, 2.ª série, de 2 de setembro de 1995);
+k) Plano de Pormenor de Reconversão Clandestina [nome] - S. João dos Montes (DR n.º 203, 2.ª série, de 2 de setembro de 1995);
 
-l) Plano de Pormenor de Reconversão Clandestina Casal do Pocinho - Vialonga (DR n.º 2, 2.ª série, de 3 de janeiro de 1995);
+l) Plano de Pormenor de Reconversão Clandestina [nome] - Vialonga (DR n.º 2, 2.ª série, de 3 de janeiro de 1995);
 
 m) Plano de Pormenor de Reconversão Clandestina Encosta Fonte/Vale Doutor - Alverca (DR n.º 169, 2.ª série, de 23 de julho de 1996);
 
@@ -4034,7 +4036,7 @@ Imóveis em Vias de Classificação
 
 28 - Reduto do Casal da Entrega ou Forte 3.º da Subserra (Despacho de 15 de setembro de 2005);
 
-29 - Reduto Novo da Costa da Freira ou Forte de Francisca Loura (Despacho de 15 de setembro de 2005);
+29 - Reduto Novo da Costa da Freira ou Forte de [nome] (Despacho de 15 de setembro de 2005);
 
 30 - Forte dos Sinais ou Reduto do Moinho Branco (Despacho de 15 de setembro de 2005);
 
@@ -4046,7 +4048,7 @@ Imóveis em Vias de Classificação
 
 34 - Forte da Portela Grande (Despacho de 15 de setembro de 2005);
 
-35 - Forte da Portela Pequena (Despacho de 15 de setembro de 2005).
+35 - Forte da [nome] (Despacho de 15 de setembro de 2005).
 
 Outros Imóveis com Interesse
 
@@ -4054,7 +4056,7 @@ Arquitetura Religiosa
 
 36 - Igreja de S. Sebastião de Alpriate (Vialonga)
 
-37 - Ermida de S. João Baptista (Castanheira do Ribatejo)
+37 - [nome] (Castanheira do Ribatejo)
 
 38 - Ermida de N.ª Sr.ª do Tojo (Castanheira do Ribatejo)
 
@@ -4064,27 +4066,27 @@ Arquitetura Religiosa
 
 41 - Ermida de N.ª Sr.ª de Alcamé (Lezíria) (Vila Franca de Xira)
 
-42 - Ermida de S. José (Vila Franca de Xira)
+42 - [nome] (Vila Franca de Xira)
 
 43 - Ermida de Nossa Senhora da Esperança (Vila Franca de Xira)
 
 44 - Igreja Matriz de S. João Baptista (Alhandra)
 
-45 - Ermida de N.ª Sr.ª da Conceição do Portal (Alhandra)
+45 - Ermida de N.ª Sr.ª da [nome] (Alhandra)
 
 46 - Antigo Convento de N.ª Sr.ª dos Anjos (Sobralinho)
 
 47 - Igreja Matriz de S. Pedro (Alverca do Ribatejo)
 
-48 - Ermida de S. Clemente (Alverca do Ribatejo)
+48 - [nome] (Alverca do Ribatejo)
 
 49 - Ermida de N.ª Sr.ª da Piedade (ADARSE) (Alverca do Ribatejo)
 
 50 - Igreja Matriz de S. Marcos (Calhandriz)
 
-51 - Ermida de S. Romão (São João dos Montes)
+51 - [nome] (São João dos Montes)
 
-52 - Capela de S. José de Subserra (São João dos Montes)
+52 - [nome] (São João dos Montes)
 
 53 - Igreja Matriz e Cemitério (São João dos Montes)
 
@@ -4202,7 +4204,7 @@ Arquitetura Civil
 
 109 - Cais da Póvoa de Santa Iria (Póvoa de Santa Iria)
 
-110 - Fontanário do Morgado da Póvoa (Póvoa de Santa Iria)
+110 - [nome] (Póvoa de Santa Iria)
 
 111 - Quinta do Duque (Vialonga)
 
@@ -4222,7 +4224,7 @@ Arquitetura Civil
 
 119 - Quinta Municipal da Subserra (São João dos Montes)
 
-120 - Marco do Morgado da Póvoa (Póvoa de Santa Iria)
+120 - [nome] (Póvoa de Santa Iria)
 
 121 - Quinta do Cochão (Alverca)
 
@@ -4238,13 +4240,13 @@ Arquitetura Industrial
 
 126 - Bairro Fabril das OGMA (Alverca do Ribatejo)
 
-127 - Moinho de Vento do Casal dos Tojais (São João dos Montes)
+127 - Moinho de Vento do [nome] (São João dos Montes)
 
-128 - Moinho de Vento do Casal dos Tojais (São João dos Montes)
+128 - Moinho de Vento do [nome] (São João dos Montes)
 
-129 - Moinhos do Forte de Subserra (São João dos Montes)
+129 - [nome] (São João dos Montes)
 
-130 - Moinhos de Santa Iria (Póvoa de Santa Iria)
+130 - [nome] (Póvoa de Santa Iria)
 
 131 - Moinho do Serpa (Vialonga)
 
@@ -4254,17 +4256,17 @@ Arquitetura Industrial
 
 Património Militar
 
-134 - Bateria dos Melros ou Forte de Maria Joana (Alverca do Ribatejo)
+134 - Bateria dos Melros ou Forte de [nome] (Alverca do Ribatejo)
 
 135 - Reduto das Sarnadas ou Reduto dos Dois Moinhos (Alverca do Ribatejo/Calhandriz)
 
-136 - Reduto Chão de Oliveira ou Forte de Calhandriz (Alverca do Ribatejo/Calhandriz)
+136 - [nome] ou Forte de Calhandriz (Alverca do Ribatejo/Calhandriz)
 
 137 - Forte 2.º de Calhandriz ou Forte de Mato Cabeço ou Forte de Santa Catarina (Calhandriz)
 
 138 - Forte 3.º de Calhandriz ou Forte do Casalado ou Forte do Cartaxo (Calhandriz)
 
-139 - Forte da Quintela Pequena (Forte da Casa)
+139 - Forte da [nome] (Forte da Casa)
 
 140 - Forte da Quintela Grande (Forte da Casa)
 
@@ -4296,15 +4298,15 @@ C9. Conjunto edificado em Povos
 
 Sítios Arqueológicos
 
-I. Terraço Quaternário da Castanheira (Castanheira do Ribatejo)
+[nome] (Castanheira do Ribatejo)
 
 II. Monte dos Castelinhos (Castanheira do Ribatejo)
 
-III. Estação Romana da Quinta do Borrecho (Vila Franca de Xira)
+III. Estação [nome] (Vila Franca de Xira)
 
 IV. Gruta da Pedra Furada (Vila Franca de Xira)
 
-V. Estação Romana do Casal da Boiça (Vila Franca de Xira)
+[nome] (Vila Franca de Xira)
 
 VI. Estação Arqueológica Romana da Escola Velha de Povos (Vila Franca de Xira)
 
@@ -4316,7 +4318,7 @@ IX. Quinta do Moinho de Vento (Alverca do Ribatejo)
 
 X. Antigo Convento de N.ª Sr.ª do Monte do Carmo (Alverca do Ribatejo)
 
-XI. Terraço Quaternário de Alverca (Alverca do Ribatejo)
+XI. Terraço [nome] de Alverca (Alverca do Ribatejo)
 
 XII. Estação Pré-Histórica da Ribeira da Póvoa (Póvoa de Santa Iria)
 
@@ -4332,15 +4334,15 @@ XVII. Vale de Santa Sofia (Vila Franca de Xira)
 
 XVIII. Quinta de Santo António de Bolonha (Póvoa de Santa Iria)
 
-XIX. Mouchão da Póvoa III (Vila Franca de Xira)
+XIX. [nome] (Vila Franca de Xira)
 
-XX. Mouchão da Póvoa II (Vila Franca de Xira)
+XX. [nome] (Vila Franca de Xira)
 
 XXI. Mouchão do Lombo do Tejo 2 (Vila Franca de Xira)
 
 XXII. Mouchão do Lombo do Tejo 1 (Vila Franca de Xira)
 
-XXIII. Mouchão da Póvoa IV (Vila Franca de Xira)
+XXIII. [nome] (Vila Franca de Xira)
 
 XXIV. Mouchão de Alhandra II (Vila Franca de Xira)
 
@@ -4350,19 +4352,19 @@ XXVI. Forte da Arroteia (Forte da Casa)
 
 XXVII. Forte da Lapa (Vialonga)
 
-XXVIII. Verdelha dos Ruivos - Pedreira do Casal do Penedo 2 (Vialonga)
+XXVIII. Verdelha dos Ruivos - [nome] 2 (Vialonga)
 
 XXIX. Casal do Penedo (Vialonga)
 
 XXX. Monte Serves (Vialonga)
 
-XXXI. Estela Funerária de Alverca (Alverca do Ribatejo)
+XXXI. [nome] (Alverca do Ribatejo)
 
 XXXII. Casa da Câmara (Alverca do Ribatejo)
 
 XXXIII. Cupa do Bom Sucesso (Alverca do Ribatejo)
 
-XXXIV. Reduto do Chão da Oliveira (Alverca do Ribatejo)
+XXXIV. [nome] (Alverca do Ribatejo)
 
 XXXV. Tapada da Serra 1 (Alverca do Ribatejo)
 
@@ -4404,7 +4406,7 @@ LIII. Quinta da Granja - Indeterminado (Cachoeiras)
 
 LIV. Ponte da Couraça (Castanheira do Ribatejo)
 
-LV. Castanheira Velha - Achados Isolados (Castanheira do Ribatejo)
+LV. [nome] - Achados Isolados (Castanheira do Ribatejo)
 
 LVI. Açougue Velho - Miliário e Silo (Alverca do Ribatejo)
 
@@ -4441,7 +4443,7 @@ Parâmetros urbanísticos a aplicar nas U32 a U69 e U70B a U73
 | U 40 - Quinta do Bom Jesus | 0,23 | 0,40 |
 | U 41 - Baltares | 0,24 | 0,40 |
 | U 42A - Olival dos Cantos e Anexos | 0,35 | 0,70 |
-| U 42B - João Cravo e Rosário | 0,30 | 0,54 |
+| U 42B - [nome] | 0,30 | 0,54 |
 | U 43 - Estacal | 0,46 | 0,84 |
 | U 44 - Panasqueira I | 0,30 | 0,51 |
 | U 45 - Zona do Moledo | 0,31 | 0,60 |

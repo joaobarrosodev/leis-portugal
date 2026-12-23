@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Compete à Câmara dos Solicitadores, nos termos do artigo 8.º do [Decreto-Lei 
 
 ###### Artigo 2.º — Noções
 
-1 - Para os efeitos do presente regulamento, entende-se por laudo um parecer técnico e juízo sobre a qualificação e valorização dos serviços prestados por solicitador, tendo em atenção as normas do [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), de 26 de Abril, e o presente regulamento.
+1 - Para os efeitos do presente regulamento, entende-se por laudo um parecer técnico e juízo sobre a qualificação e valorização dos serviços prestados por solicitador, tendo em atenção as normas do [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), de 26 de Abril, e o presente regulamento.
 
 2 - Para os efeitos do presente regulamento, entende-se como honorários a retribuição dos serviços profissionais prestados pelo solicitador, na prática de actos próprios da profissão.
 

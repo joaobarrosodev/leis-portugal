@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,85 +88,85 @@ validation:
 
 # Portaria n.º 1040/2005 (2.ª série)
 
-Portaria n.º 1040/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar de 1 de Outubro de 2005, os aspirantes do curso "Vice-almirante Teixeira da Mota", 2000-2005, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1040/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar de 1 de Outubro de 2005, os aspirantes do curso "Vice-almirante [nome]", 2000-2005, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-21900, Nádia Sofia Oliveira Rijo.
+[número], [nome].
 
-22899, Pedro Manuel Ascensão Bismarck de Melo.
+[número], [nome].
 
-21100, Isabel Maria Morais Gonçalves Bué.
+[número], [nome].
 
-22100, Sofia Vitoriano Saldanha Junceiro.
+[número], [nome].
 
-21700, Hugo Filipe Bravo da Guia.
+[número], [nome].
 
-21300, Joana Laura Pacheco Queirós Cardoso.
+[número], [nome].
 
-21400, Luís Alberto Henriques Constantino.
+[número], [nome].
 
-25699, Aristides Telemaco Pereira da Costa.
+[número], [nome].
 
-26400, Ester Eunice da Costa Pereira.
+[número], [nome].
 
-804796, Vítor Monteiro Teixeira.
+[número], [nome].
 
-25700, Filipe Alexandre Reis Vieira.
+[número], [nome].
 
-24799, Bruno José de Sá Vaz.
+[número], [nome].
 
-24400, Rita João Ribeiro de Carvalho.
+[número], [nome].
 
-23700, Tiago Henriques Carinhas.
+[número], [nome].
 
-26699, João José Ferraz Fernandes.
+[número], [nome].
 
-25400, Ana Sofia Alface dos Reis.
+[número], [nome].
 
-22400, Ricardo Miguel Alves Teixeira.
+[número], [nome].
 
-23800, Ricardo Filipe de Oliveira Martins.
+[número], [nome].
 
-22000, Ricardo Beirão Cortez Saraiva da Rocha.
+[número], [nome].
 
-24599, João Filipe Henriques Pombo.
+[número], [nome].
 
-23900, Rui Pedro Hipólito Martins.
+[número], [nome].
 
 Administração naval:
 
-20900, António Joaquim Nunes Cardoso.
+[número], [nome].
 
-20300, Ana Maria Vardasca Barbosa Queirós.
+[número], [nome].
 
-22900, Sandra Marisa da Silva Cruz.
+[número], [nome].
 
-402898, Pedro Miguel Cavaca Neves.
+[número], [nome].
 
-22300, Sílvia de Jesus Martins Seno.
+[número], [nome].
 
 Engenheiros navais:
 
-24399, Nélson Renato Gomes Morais (ENMEC).
+[número], [nome] (ENMEC).
 
-23000, Ricardo José Santos Veloso (ENAEL).
+[número], [nome] (ENAEL).
 
-21200, Paulo Alexandre Rosado Gaspar (ENAEL).
+[número], [nome] (ENAEL).
 
 Fuzileiros:
 
-23400, Philippe Dias.
+[número], [nome].
 
-22999, Tiago José de Jesus Gameiro Catela.
+[número], [nome].
 
 1 - Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe pela ordem como vão indicados.
 
 2 - Os militares a seguir indicados foram admitidos ao abrigo do artigo 179.º do Regulamento da Escola Naval e consequentemente encontram-se abrangidos pelo n.º 2 do artigo 241.º do referido Regulamento:
 
-402898, Pedro Miguel Cavaca Neves - graduado no posto de aspirante a oficial.
+[número], [nome] - graduado no posto de aspirante a oficial.
 
-804796, Vítor Monteiro Teixeira - graduado no posto de aspirante a oficial.
+[número], [nome] - graduado no posto de aspirante a oficial.
 
 3 - Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2005, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

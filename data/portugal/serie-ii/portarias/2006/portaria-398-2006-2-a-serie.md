@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q 079116-E, Carlos Manuel Caroço Balhana, HFA.
+MAJ MED Q [número], [nome], HFA.
 
-MAJ MED Q 079117-C, Manuel dos Santos Domingos, HFA.
+MAJ MED Q [número], [nome], HFA.
 
-MAJ MED Q 079120-C, João Pedro Patrício Pires, HFA.
+MAJ MED Q [número], [nome], HFA.
 
-Preenchem respectivamente as vagas em aberto pelas passagens à situação de reserva do TCOR MED 064566-E, Rui Abrantes Pimentel, TCOR MED 064554-A, Manuel Jacinto, TCOR MED 062289-D, Fernando Carlos Teles de Menezes Galrão, verificadas em 30 de Dezembro de 2005.
+Preenchem respectivamente as vagas em aberto pelas passagens à situação de reserva do TCOR MED [número], [nome], TCOR MED [número], [nome], TCOR MED [número], [nome], verificadas em 30 de Dezembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Dezembro de 2005.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 50/2000 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 18 de Novembro de 1999:
 
-Dr. Luís Tibiriçá Melchiades Dória e Dr. João José Santiago Alves Correia - autorizada a progressão a assistentes graduados de ginecologia/obstetrícia e medicina interna, por se encontrarem habilitados com o grau de consultor, após o respectivo concurso de habilitação na área de ginecologia, obstetrícia e medicina interna, com efeitos a 11 e 29 de Maio de 1999, respectivamente, conforme publicação no Diário da República, 2.ª série, n.º 181, de 5 de Agosto de 1999.
+Dr. [nome]. [nome] - autorizada a progressão a assistentes graduados de ginecologia/obstetrícia e medicina interna, por se encontrarem habilitados com o grau de consultor, após o respectivo concurso de habilitação na área de ginecologia, obstetrícia e medicina interna, com efeitos a 11 e 29 de Maio de 1999, respectivamente, conforme publicação no Diário da República, 2.ª série, n.º 181, de 5 de Agosto de 1999.
 
 23 de Novembro de 1999. - O Director, José Guilherme Abrantes do Carmo.

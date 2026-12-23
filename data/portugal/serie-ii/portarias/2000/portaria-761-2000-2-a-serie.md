@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 761/2000 (2.ª série)
 
-Portaria n.º 761/2000 (2.ª série). - Considerando que foi obtida dos respectivos serviços tutelares a anuência para a transferência da assessora principal Maria Suzete do Carmo Aleixo de Meneses para o quadro de pessoal da Direcção-Geral dos Serviços Prisionais;
+Portaria n.º 761/2000 (2.ª série). - Considerando que foi obtida dos respectivos serviços tutelares a anuência para a transferência da assessora principal [nome] para o quadro de pessoal da Direcção-Geral dos Serviços Prisionais;
 
 Considerando que a referida funcionária foi provida na categoria actual em lugar criado a extinguir quando vagar;
 

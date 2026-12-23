@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ Adoção da nova Classificação Portuguesa das Atividades Económicas (CAE-Rev.
 
 Para além destas matérias, a reflexão interna no âmbito do Conselho concretizou-se ainda nas reuniões do Plenário e das Secções e nos Grupos de Trabalho, sobre os seguintes assuntos, entre outros:
 
-Novos projetos e metodologias do INE e do Banco de Portugal, com foco nas novas séries das estatísticas externas e das contas nacionais financeiras, da nova base das contas nacionais portuguesas, do índice de preços e medição da inflação e do desenvolvimento das estatísticas do Turismo.
+Novos projetos e metodologias do [nome] de Portugal, com foco nas novas séries das estatísticas externas e das contas nacionais financeiras, da nova base das contas nacionais portuguesas, do índice de preços e medição da inflação e do desenvolvimento das estatísticas do Turismo.
 
 Acompanhamento de matérias relativas ao mercado de trabalho, nomeadamente Inquérito ao Emprego, estatísticas sobre remunerações, instrumentos de Regulamentação Coletiva do Trabalho, doenças profissionais, entre outros assuntos, e aprovação de recomendação sobre estatísticas das remunerações.
 
@@ -255,7 +257,7 @@ Continuação da utilização de modos mistos de recolha nos inquéritos às fam
 
 No âmbito da produção e divulgação estatística:
 
-Disponibilização de 99,3 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 99,6 % do total das ocorrências previstas; e as EDC 98,5 %), com 97,6 % no calendário previsto ou com antecipação, para o conjunto do INE e EDC.
+Disponibilização de 99,3 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 99,6 % do total das ocorrências previstas; e as EDC 98,5 %), com 97,6 % no calendário previsto ou com antecipação, para o conjunto do [nome].
 
 Continuação do desenvolvimento da Base de População Residente (BPR).
 
@@ -323,7 +325,7 @@ Cooperação com os países de língua portuguesa, nomeadamente através do apoi
 
 Acompanhamento da implementação da Agenda 2030 e dos respetivos indicadores de monitorização dos Objetivos de Desenvolvimento Sustentável (disponibilização da oitava divulgação nacional de acompanhamento estatístico da Agenda 2030 da Organização das Nações Unidas - ONU).
 
-Acompanhamento de várias iniciativas no âmbito da Agenda Europeia da Inovação. No conjunto do INE e das EDC, em 2024, foi utilizado um total de 660,7 recursos humanos a tempo integral (565,4 do INE e 95,3 das EDC) e o custeio das atividades deste exercício na ótica da Contabilidade Patrimonial totalizou o valor de 42,3 milhões de euros, 77,1 % da responsabilidade do INE.
+Acompanhamento de várias iniciativas no âmbito da Agenda Europeia da Inovação. No conjunto do [nome], em 2024, foi utilizado um total de 660,7 recursos humanos a tempo integral (565,4 do INE e 95,3 das EDC) e o custeio das atividades deste exercício na ótica da Contabilidade Patrimonial totalizou o valor de 42,3 milhões de euros, 77,1 % da responsabilidade do INE.
 
 Banco de Portugal
 
@@ -383,7 +385,7 @@ Na qualidade de Autoridade Estatística, o ano de 2024 foi marcado pelo início 
 
 No que concerne à Difusão Estatística:
 
-O ano de 2024 foi especialmente produtivo no que se refere à divulgação de informação estatística, como evidenciam os 309 momentos de divulgação (+12,4 % que em 2023), um máximo histórico. Merecem destaque a divulgação de “Em Focos” em datas comemorativas, como o Dia Internacional da Educação, Dia da Mulher, Dia do Pai, Dia Mundial da Saúde, comemoração dos 50 anos da Revolução do 25 de abril, Dia do Trabalhador, Dia da Mãe, Dia das Famílias, Dia da Criança e Dia da Juventude. Divulgaram-se, pela primeira vez, os indicadores de confiança sectoriais derivados dos Inquéritos Qualitativos de Conjuntura às Empresas, bem como uma série sobre os principais agregados da Administração Pública Regional, tendo-se ainda redifundido informação do Banco de Portugal sobre o Investimento Direto Estrangeiro. A DREM passou também a disponibilizar informação referente à caracterização do subemprego, atividade secundária, subutilização do trabalho e jovens em condição NEEF e dados sobre os valores reais mensais e anuais da remuneração mensal média por trabalhador, desde 2014. Na sequência do mencionado no ponto anterior foram realizadas sessões de apresentação públicas sobre o painel da Saúde e sobre o IRTM. Procedeu-se também à divulgação dos resultados do ICHSRAM. O portal da DREM passou a conter o resultado de um extenso trabalho de compilação de resultados eleitorais acompanhada de um painel de dados interativo. Em 2024, lançou-se uma nova publicação designada por “Demografia em Números”. Foram criados dashboards sobre a comercialização do Vinho
+O ano de 2024 foi especialmente produtivo no que se refere à divulgação de informação estatística, como evidenciam os 309 momentos de divulgação (+12,4 % que em 2023), um máximo histórico. Merecem destaque a divulgação de “Em Focos” em datas comemorativas, como o Dia Internacional da Educação, Dia da Mulher, Dia do Pai, Dia Mundial da Saúde, comemoração dos 50 anos da Revolução do 25 de abril, Dia do Trabalhador, [nome], Dia das Famílias, Dia da Criança e Dia da Juventude. Divulgaram-se, pela primeira vez, os indicadores de confiança sectoriais derivados dos Inquéritos Qualitativos de Conjuntura às Empresas, bem como uma série sobre os principais agregados da Administração Pública Regional, tendo-se ainda redifundido informação do Banco de Portugal sobre o Investimento Direto Estrangeiro. A DREM passou também a disponibilizar informação referente à caracterização do subemprego, atividade secundária, subutilização do trabalho e jovens em condição NEEF e dados sobre os valores reais mensais e anuais da remuneração mensal média por trabalhador, desde 2014. Na sequência do mencionado no ponto anterior foram realizadas sessões de apresentação públicas sobre o painel da Saúde e sobre o IRTM. Procedeu-se também à divulgação dos resultados do ICHSRAM. O portal da DREM passou a conter o resultado de um extenso trabalho de compilação de resultados eleitorais acompanhada de um painel de dados interativo. Em 2024, lançou-se uma nova publicação designada por “Demografia em Números”. Foram criados dashboards sobre a comercialização do Vinho
 
 Madeira, indicadores económicos mensais, emprego na administração pública e um Painel da Saúde da RAM. Nas redes sociais foi evidente o crescimento, particularmente no Instagram, plataforma onde a DREM passou de 214 seguidores em 2023 para 443 em 2024.
 

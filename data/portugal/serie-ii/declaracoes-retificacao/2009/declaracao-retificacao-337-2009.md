@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 337/2009
 
-Por ter saído com inexactidão, no Diário da República n.º 5, 2.ª série de 2009-01-08, pag. 669 o despacho (extracto) n.º 534/2009, onde se lê, «Manuela Marouca Dias ...» deve ler-se «Manuel Marouca Dias ...»
+Por ter saído com inexactidão, no Diário da República n.º 5, 2.ª série de 2009-01-08, pag. 669 o despacho (extracto) n.º 534/2009, onde se lê, «[nome] ...» deve ler-se «[nome] ...»
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

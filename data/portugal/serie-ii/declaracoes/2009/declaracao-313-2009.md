@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 313/2009
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna de 06 de Julho de 2009, foi punido com a pena disciplinar de 120 (cento e vinte) dias de Suspensão, nos termos dos artigos 27.º alínea c) e 30.º n.os 1 e 2.º do RDGNR, suspensa pelo prazo de 1 (um) ano, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correcção, conforme o preceituado nos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d), f) e i), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2 alíneas c) e d), 12.º, n.º 1 e 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana (RDGNR), aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro e o disposto nos artigos 3.º e 8.º do Código Deontológico do Serviço Policial aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 7/2, o 1.º Sargento n.º 1950677, João Carlos Ribeiro Nunes, do Comando Territorial de Santarém, da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
+Por despacho de S. Ex.ª o Ministro da Administração Interna de 06 de Julho de 2009, foi punido com a pena disciplinar de 120 (cento e vinte) dias de Suspensão, nos termos dos artigos 27.º alínea c) e 30.º n.os 1 e 2.º do RDGNR, suspensa pelo prazo de 1 (um) ano, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correcção, conforme o preceituado nos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d), f) e i), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2 alíneas c) e d), 12.º, n.º 1 e 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana (RDGNR), aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro e o disposto nos artigos 3.º e 8.º do Código Deontológico do Serviço Policial aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 7/2, o 1.º Sargento n.º [número], [nome], do Comando Territorial de Santarém, da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
 
 28 de Julho de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, TEN. COR. INF.
 

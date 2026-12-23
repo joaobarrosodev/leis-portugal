@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 766/2004 (2.ª série)
 
-Portaria n.º 766/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o MGEN (07054264) Mário Delfim Guimarães Tavares de Almeida passe à situração de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 6 de Maio de 2004. Fica com a remuneração mensal de Euro 4141,49. Conta 52 anos, 6 meses e 17 dias de serviço, nos termos do artigo 45.º do EMFAR.
+Portaria n.º 766/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o MGEN ([número]) [nome] passe à situração de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 6 de Maio de 2004. Fica com a remuneração mensal de Euro 4141,49. Conta 52 anos, 6 meses e 17 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
-20 de Maio de 2004. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+20 de Maio de 2004. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

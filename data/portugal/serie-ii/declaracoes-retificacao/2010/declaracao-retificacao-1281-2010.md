@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Por ter saído inexacta a publicação no Diário da República, 2.ª série, n.
 
 «Data Nascimento
 
-Cristopher Adriano Alves Rocha...22-12-86»
+[nome]...22-12-86»
 
 deve ler-se:
 
 «Data nascimento
 
-Christopher Adriano Alves Rocha...22-12-86»
+[nome]...22-12-86»
 
 23 de Junho de 2010. - Pelo Director Nacional, a Chefe de Departamento de Nacionalidade, Maria Helena Bastos Martins.
 

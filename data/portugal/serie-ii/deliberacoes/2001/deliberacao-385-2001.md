@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 385/2001
 
-Deliberação n.º 385/2001. - A firma Solvay Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Duphalac Dry, pó oral 950 mg/g, concedida em 20 de Maio de 1995, consubstanciada na autorização com os registos n.os 2286888, 2286987, 2410389, 2287084, 2287183, 2287282 e 2287381.
+Deliberação n.º 385/2001. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], pó oral 950 mg/g, concedida em 20 de Maio de 1995, consubstanciada na autorização com os registos n.os [número], [número]7, 2410389, 2287084, 2287183, 2287282 e 2287381.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Duphalac Dry, pó oral 950 mg/g, nas apresentações caixa de 10 unidades, caixa de 20 unidades, caixa de 30 unidades, frasco de 150 g, frasco de 200 g, frasco de 350 g, frasco de 700 g.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento [nome], pó oral 950 mg/g, nas apresentações caixa de 10 unidades, caixa de 20 unidades, caixa de 30 unidades, frasco de 150 g, frasco de 200 g, frasco de 350 g, frasco de 700 g.
 
-Assim, a pedido da sociedade Solvay Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Duphalac Dry, pó oral 950 mg/g, consubstanciada nos registos n.os 2286888, 2286987, 2410389, 2287084, 2287183, 2287282 e 2287381, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pó oral 950 mg/g, consubstanciada nos registos n.os [número], [número], [número], [número], [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 30 de Janeiro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

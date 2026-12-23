@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135302:por
 title: Portaria n.º 470/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau prata, à assistente técnica Maria José da Rocha Lourenço
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau prata, à assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 470/2022
 
-Louvo a assistente técnica Maria José da Rocha Lourenço pelo profissionalismo, dedicação, competência e lealdade com que desempenhou as funções de minha Secretária Pessoal e demais atividades de apoio ao meu Gabinete.
+Louvo a assistente técnica [nome] pelo profissionalismo, dedicação, competência e lealdade com que desempenhou as funções de minha Secretária Pessoal e demais atividades de apoio ao meu Gabinete.
 
 Dotada de uma vastíssima experiência e extraordinário sentido de dever, pautou sempre a sua ação por um notável sentido de serviço público, que muito contribuiu para encontrar as melhores respostas para as diferentes solicitações. A forma extremamente educada e cordial como se relaciona é reconhecida por todos e constitui um valiosíssimo contributo para a excelência das relações humanas e profissionais deste Gabinete.
 
 A sua atitude de bem servir e as qualidades pessoais e profissionais evidenciadas permitiram que os vários assuntos que acompanhou, em interação com Gabinetes de outros membros do Governo, várias entidades externas e entidades ou órgãos tutelados pelo Ministro da Defesa Nacional, tivessem sempre o melhor seguimento ou acompanhamento.
 
-Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do meu grande apreço pela forma excecionalmente meritória como a assistente técnica Maria José da Rocha Lourenço soube sempre interpretar e executar as tarefas que lhe foram cometidas, devendo os serviços por si prestados ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do meu grande apreço pela forma excecionalmente meritória como a assistente técnica [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, devendo os serviços por si prestados ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, à assistente técnica Maria José da Rocha Lourenço.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, à assistente técnica [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

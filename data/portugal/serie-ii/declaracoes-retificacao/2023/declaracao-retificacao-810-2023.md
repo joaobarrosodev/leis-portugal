@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter sido publicado com inexatidão o [Despacho n.º 10099/2023](https://diar
 
 Onde se lê:
 
-«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Professora Adjunta, em regime de tempo integral e dedicação exclusiva, a Maria de Fátima Caixeiro da Cunha, com efeitos reportados a 17 de agosto de 2023»
+«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Professora Adjunta, em regime de tempo integral e dedicação exclusiva, a [nome], com efeitos reportados a 17 de agosto de 2023»
 
 deve ler-se:
 
-«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de professora adjunta, em regime de tempo integral e dedicação exclusiva, a Maria de Fátima Caixeiro da Cunha Tavares, com efeitos reportados a 17 de agosto de 2021»
+«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de professora adjunta, em regime de tempo integral e dedicação exclusiva, a [nome], com efeitos reportados a 17 de agosto de 2021»
 
 E onde se lê:
 
-«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Professora Adjunta, em regime de tempo integral e dedicação exclusiva, a Gina Maria da Silva Marques, com efeitos reportados a 17 de agosto de 2023»
+«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Professora Adjunta, em regime de tempo integral e dedicação exclusiva, a [nome], com efeitos reportados a 17 de agosto de 2023»
 
 deve ler-se:
 
-«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de professora adjunta, em regime de tempo integral e dedicação exclusiva, a Gina Maria da Silva Marques, com efeitos reportados a 14 de junho de 2017»
+«O contrato de trabalho em funções públicas por tempo indeterminado, na categoria de professora adjunta, em regime de tempo integral e dedicação exclusiva, a [nome], com efeitos reportados a 14 de junho de 2017»
 
 11 de outubro de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

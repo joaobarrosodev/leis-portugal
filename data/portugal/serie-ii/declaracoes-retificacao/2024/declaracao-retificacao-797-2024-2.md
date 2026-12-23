@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se declara que se retifica o [Despacho (extrato) n.º 10
 
 Onde se lê:
 
-"Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Luís Neves: [...]"
+"Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]: [...]"
 
 deve ler-se:
 
-"Por despacho de 4 de setembro de 2024 do diretor nacional da Polícia Judiciária, Dr. Luís Neves: [...]"
+"Por despacho de 4 de setembro de 2024 do diretor nacional da Polícia Judiciária, Dr. [nome]: [...]"
 
 (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 

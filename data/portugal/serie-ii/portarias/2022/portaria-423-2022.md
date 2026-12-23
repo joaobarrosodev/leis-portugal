@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459054:por
 title: Portaria n.º 423/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional Pedro Miguel Aguiar Matias
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Portaria n.º 423/2022
 
-Louvo, por proposta do Secretária de Estado de Recursos Humanos e Antigos Combatentes, o assistente operacional Pedro Miguel Aguiar Matias pela sua competência e qualidades pessoais no exercício das suas funções como motorista do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes, pautando a sua conduta pelos ditames da lealdade, zelo, dedicação e espírito de sacrifício relevantes.
+Louvo, por proposta do Secretária de Estado de Recursos Humanos e Antigos Combatentes, o assistente operacional [nome] pela sua competência e qualidades pessoais no exercício das suas funções como motorista do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes, pautando a sua conduta pelos ditames da lealdade, zelo, dedicação e espírito de sacrifício relevantes.
 
-Considera-se assim que é de inteira e elementar justiça dar público conhecimento da forma meritória como o assistente operacional Pedro Miguel Aguiar Matias soube interpretar e executar as tarefas que lhe foram cometidas e cuja ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
+Considera-se assim que é de inteira e elementar justiça dar público conhecimento da forma meritória como o assistente operacional [nome] soube interpretar e executar as tarefas que lhe foram cometidas e cuja ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional Pedro Miguel Aguiar Matias.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 75/2001 - AP. - Por autorização do Secretário de Estado do
 
 Autorizados os contratos a termo certo, por três meses renováveis uma única vez, até ao limite de seis meses, com as seguintes enfermeiras:
 
-Sara Cristina da Silva Ruivo, deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 1 de Agosto de 2000.
+[nome], deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 1 de Agosto de 2000.
 
-Susana Isabel Almeida Sá, deliberação do conselho de administração de 9 de Agosto de 2000, com efeitos a 16 de Agosto de 2000.
+[nome], deliberação do conselho de administração de 9 de Agosto de 2000, com efeitos a 16 de Agosto de 2000.
 
-Cláudia Alves Silva Valente, deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 1 de Agosto de 2000.
+[nome], deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 1 de Agosto de 2000.
 
-Sandra Cristina Gomes Marques dos Santos, deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 11 de Agosto de 2000.
+[nome], deliberação do conselho de administração de 6 de Junho de 2000, com efeitos a 11 de Agosto de 2000.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

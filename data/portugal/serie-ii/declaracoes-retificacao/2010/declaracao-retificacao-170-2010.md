@@ -4,7 +4,7 @@ id: pt:dre:2857547:por
 title: Declaração de Rectificação n.º 170/2010
 short_title: null
 summary: Rectificação do despacho n.º 26 339/2009, publicado no Diário da República, n.º 234, 2.ª série, de 3 de Dezembro,
-  que nomeia a licenciada Joana Marques Gomes da Silva Proença Amorim
+  que nomeia a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 170/2010
 
-Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2009, o despacho n.º 26 339/2009, rectifica-se que onde se lê «Joana Marques Gomes da Silva Proença Amorim» deve ler-se «Maria Joana Marques Gomes da Silva Proença Amorim».
+Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2009, o despacho n.º 26 339/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de Janeiro de 2010. - O Chefe do Gabinete, Luís de Pinho Lopes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P., em sessão de 17/01/2008:
 
-Prof.ª Doutora Maria de Fátima Terra Pinheiro Pereira - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Genética e Biologia Forense da Delegação do Norte do INML, I.P., a partir de 19 de Março de 2008, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Prof.ª Doutora [nome] - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Genética e Biologia Forense da Delegação do Norte do INML, I.P., a partir de 19 de Março de 2008, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P., em sessão de 27/03/2008:
 
-Dr.ª Maria Fernanda Coutinho Rodrigues - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Clínica Forense da Delegação do Norte do INML, I.P., a partir de 1 de Junho de 2008, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Dr.ª [nome] - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Clínica Forense da Delegação do Norte do INML, I.P., a partir de 1 de Junho de 2008, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 2 de Outubro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

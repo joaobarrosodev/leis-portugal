@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 143/2021
 
-Declara-se que fica sem efeito a inclusão de Fausto José Sobrinho Salgueiro, assistente operacional do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., publicada no Diário da República, n.º 176, 2.ª série, de 9 de setembro de 2021 ([Aviso n.º 17107/2021](https://diariodarepublica.pt/dr/detalhe/aviso/17107-2021-171002125)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente operacional do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., publicada no Diário da República, n.º 176, 2.ª série, de 9 de setembro de 2021 ([Aviso n.º 17107/2021](https://diariodarepublica.pt/dr/detalhe/aviso/17107-2021-171002125)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2021-10-04. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1318/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 6 de Junho de 2001:
 
-José Alberto Rogeiro Roseta Duarte - nomeado, precedendo concurso interno geral de ingresso para provimento de um lugar de assistente de cirurgia geral, para lugar do quadro de pessoal deste Hospital, em regime de dedicação exclusiva de quarenta e duas horas semanais com efeitos a 1 de Julho de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso interno geral de ingresso para provimento de um lugar de assistente de cirurgia geral, para lugar do quadro de pessoal deste Hospital, em regime de dedicação exclusiva de quarenta e duas horas semanais com efeitos a 1 de Julho de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

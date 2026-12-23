@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1905533:por
 title: Portaria n.º 67/2010
 short_title: null
-summary: Passagem ao estado de armamento do NRP D. Francisco de Almeida
+summary: Passagem ao estado de armamento do NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 # Portaria n.º 67/2010
 
-Alteração do estado de armamento de unidades navais - NRP D. Francisco de Almeida
+Alteração do estado de armamento de unidades navais - NRP [nome]
 
-Tornando-se necessário armar o NRP D. Francisco de Almeida na sequência do seu aumento ao efectivo dos navios de guerra, em 15 de Janeiro de 2010;
+Tornando-se necessário armar o NRP [nome] na sequência do seu aumento ao efectivo dos navios de guerra, em 15 de Janeiro de 2010;
 
 No uso da competência conferida pelo disposto na alínea a) do n.º 1 do Artigo 17.º da [Lei Orgânica n.º 1-A/2009](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2009-345291), de 7 de Julho:
 
 Manda o Chefe do Estado-Maior da Armada:
 
-Passar o NRP D. Francisco de Almeida ao estado de armamento, a partir de 15 de Janeiro de 2010.
+Passar o NRP [nome] ao estado de armamento, a partir de 15 de Janeiro de 2010.
 
 Ministério da Defesa Nacional - Marinha, 12-01-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

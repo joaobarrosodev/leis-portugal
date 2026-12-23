@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135159:por
 title: Deliberação n.º 508/2009
 short_title: null
-summary: Nomeação na categoria de técnico superior principal, área de arquitectura, de Luís Miguel da Silca Bernardo
+summary: Nomeação na categoria de técnico superior principal, área de arquitectura, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Nomeado, na sequência de concurso interno de acesso limitado, para a categoria 
 
 (Isento de Fiscalização prévia do Tribunal de Contas).
 
-Luís Miguel da Silva Bernardo
+[nome]
 
 5 de Fevereiro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.

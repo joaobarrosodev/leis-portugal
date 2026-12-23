@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1450/2004. - Considerando que, de acordo com o n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o recrutamento dos titulares dos cargos de direcção intermédia, a que se reportam os n.os 1, 2 e 4 do artigo 2.º da mesma lei, deve ser efectuado de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao cargo a exercer;
 
-Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de director de Serviço de Sistemas de Informação e Telecomunicações, em comissão de serviço, pelo período de três anos, o licenciado Carlos Alberto dos Santos Ferreira, com efeitos a partir de 18 de Novembro de 2004.
+Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de director de Serviço de Sistemas de Informação e Telecomunicações, em comissão de serviço, pelo período de três anos, o licenciado [nome], com efeitos a partir de 18 de Novembro de 2004.
 
 O nomeado tem o perfil pretendido para prosseguir as atribuições e os objectivos do serviço e é dotado da necessária competência para o exercício do cargo, conforme é amplamente confirmado pelo curriculum vitae anexo.
 
@@ -96,58 +98,4 @@ O nomeado tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Carlos Alberto dos Santos Ferreira, nascido a [data], divorciado.
-
-II - Habilitações literárias:
-
-Licenciatura em Biologia pela Faculdade de Ciências da Universidade Clássica de Lisboa;
-
-Assistente de investigação da carreira de investigação pelo Instituto Português de Investigação Marítima.
-
-III - Formação profissional:
-
-Participação em diversos cursos, seminários e congressos, nacionais e internacionais, os quais versaram, designadamente, sobre os seguintes temas:
-
-Administração de Sistemas;
-
-Internet Working Fundamentals;
-
-Tecnologias de Informação para Fiscalização e Controlo: Gestão Operacional e Tomada de Decisão;
-
-General Overview of the Portuguese Monitoring, Control and Surveillance System;
-
-Smartcards em Saúde: Onde Está a Inteligência de um "Cartão Inteligente";
-
-Boas Práticas de Gestão de Sistemas de Informação em Unidades de Saúde;
-
-Sistema Integrado de Avaliação do Desempenho na Administração Pública;
-
-Desenvolvimento de um Sistema de Informação de Gestão através de uma Estratégia de Integração de Sistemas no Hospital de Santa Maria;
-
-2.º Congresso Nacional de Administração Pública: Projectos de Mudança.
-
-IV - Experiência profissional:
-
-1) Antiguidade na função pública - ingressou na função pública em Outubro de 1985, como estagiário de investigação no Instituto Nacional de Investigação das Pescas;
-
-2) Categoria actual - inspector superior assessor principal do quadro de pessoal da Inspecção-Geral das Pescas desde Julho de 2000;
-
-3) Cargo actual - director de Serviço de Sistemas de Informação e Telecomunicações no Hospital de Santa Maria, em regime de substituição, desde Novembro de 2002;
-
-4) Cargo desempenhado - chefe de divisão de Análise e Programação da Actividade Inspectiva, Inspecção-Geral das Pessoas, de 1996 a 2001.
-
-V - No exercício das funções destacam-se as seguintes actividades relevantes:
-
-Coordenação do SIFICAP, Sistema de Fiscalização e Controlo das Actividades da Pesca, no qual está englobado todo o sistema informático e de planeamento que suporta, a nível nacional, as actividades da IGP, Marinha Portuguesa, Força Aérea Portuguesa, Guarda Nacional Republicana/Brigada Fiscal e Estados membros da EU;
-
-Membro de grupos de trabalho e responsável pela execução dos projectos de informatização do NI "Capricórnio";
-
-Responsável pelo apoio informático aos Serviços do Instituto Nacional das Pescas/Instituto Português de Investigação Marítima;
-
-Responsável pela implementação e coordenação da Unidade Central de Informática;
-
-Elaboração das atribuições e competências da Divisão de Informática do IPIM;
-
-Responsável pela Informática e Comunicações da Inspecção-Geral das Pescas;
-
-Direcção do Serviço de Informática e Telecomunicações do Hospital de Santa Maria.
+[…]

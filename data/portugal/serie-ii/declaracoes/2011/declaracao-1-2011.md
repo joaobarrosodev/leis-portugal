@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,16 +77,15 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3405243:por
-  label: Declarada ter sido renovada, por deliberação de 17.12.2013 do Conselho dos Julgados de Paz, a nomeação do Dr. António
-    dos Santos Carreiro como Juiz de Paz do Julgado de Paz de Agrupamento de concelhos de Palmela/Setúbal pela DECL.3/2014.13.01.2014.CJP-AR,
+  label: Declarada ter sido renovada, por deliberação de 17.12.2013 do Conselho dos Julgados de Paz, a nomeação do Dr. [nome]
+    como Juiz de Paz do Julgado de Paz de Agrupamento de concelhos de Palmela/Setúbal pela DECL.3/2014.13.01.2014.CJP-AR,
     DR.IIS [8] de 13.01.2014
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/3-2014-3405243
   date: '2014-01-13'
 - type: amended_by
   target: pt:dre:3405244:por
-  label: Declarada ter sido renovada, por Deliberação de 17.12.2013 do Conselho dos Julgados de Paz, a nomeação da Drª Maria
-    Judite Costa Dias Matias como Juiz de Paz do Julgado de Paz de Lisboa pela DECL.4/2014.13.01.2014.CJP-AR, DR.IIS [8] de
-    13.01.2014
+  label: Declarada ter sido renovada, por Deliberação de 17.12.2013 do Conselho dos Julgados de Paz, a nomeação da Drª [nome]
+    como Juiz de Paz do Julgado de Paz de Lisboa pela DECL.4/2014.13.01.2014.CJP-AR, DR.IIS [8] de 13.01.2014
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/4-2014-3405244
   date: '2014-01-13'
 - type: cites
@@ -113,12 +114,12 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 9 de Dezembro de 2010, as seguintes nomeações de Juízes de Paz por um triénio:
 
-[Deliberação n.º 47/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/47-2010-1797421) - Dr.ª Maria Fernanda da Tripa Carretas, nomeada Juíza de Paz do Julgado de Paz do Seixal, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
+[Deliberação n.º 47/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/47-2010-1797421) - Dr.ª [nome], nomeada Juíza de Paz do Julgado de Paz do Seixal, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
 
-Dr.ª Maria Judite Costa Dias Matias, nomeada Juíza de Paz do Julgado de Paz de Lisboa, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
+Dr.ª [nome], nomeada Juíza de Paz do Julgado de Paz de Lisboa, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
 
-Dr. António dos Santos Carreiro, nomeado Juiz de Paz do Julgado de Paz de Palmela/Setúbal, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
+Dr. [nome], nomeado Juiz de Paz do Julgado de Paz de Palmela/Setúbal, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
 
-Lisboa, 22 de Dezembro de 2010. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+Lisboa, 22 de Dezembro de 2010. - O Presidente, [nome], juiz conselheiro.
 
 204113936

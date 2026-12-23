@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 Acordo Coletivo de Entidade Empregadora Pública entre a União das Freguesias de Castro Verde e Casével e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
 
-A Junta de Freguesia da União das Freguesias de Castro Verde e Casével, Concelho de Castro Verde, Pessoa Coletiva n.º 510835902, com sede nesta localidade, na Praça do Município n.º 3 em Castro Verde, aqui representada por José de Brito Silva Martins, na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de 03 fevereiro do corrente ano.
+A Junta de Freguesia da União das Freguesias de Castro Verde e Casével, Concelho de Castro Verde, Pessoa Coletiva n.º 510835902, com sede nesta localidade, na Praça do Município n.º 3 em Castro Verde, aqui representada por [nome], na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de 03 fevereiro do corrente ano.
 
 e
 
-O STAL - Sindicato dos trabalhadores da Administração Local, com o NIF n.º 500912742, com sede em Lisboa, na Rua D. Luís I, 20F, aqui representado por Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
+O STAL - Sindicato dos trabalhadores da Administração Local, com o NIF n.º 500912742, com sede em Lisboa, na Rua D. Luís I, 20F, aqui representado por [nome], Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -327,15 +329,15 @@ Freguesia de Castro Verde e Casével,
 
 O Presidente da Junta de Freguesia,
 
-José de Brito Silva Martins.
+[nome].
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Vasco de Brito Soares Santana.
+[nome].
 
-Henrique Jesus Robalo Vilallonga.
+[nome].
 
 Membros da Direção Nacional e Mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 

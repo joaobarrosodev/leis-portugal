@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049411:por
 title: Portaria n.º 926/2022
 short_title: null
-summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Brigadeiro-General Nuno Correia Barrento de Lemos Pires
+summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Brigadeiro-General [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 926/2022
 
-O Brigadeiro-General Nuno Correia Barrento de Lemos Pires edificou em Moçambique a Missão de Treino da União Europeia naquele país, desempenhando as funções de Comandante entre 14 de setembro de 2021 e 9 de setembro de 2022, revelando, uma vez mais, as suas características pessoais de dedicação, visão estratégica e capacidade de liderança, que foram determinantes para o sucesso da missão, contribuindo decisivamente para dignificar e honrar, a nível internacional, a imagem das nossas Forças Armadas e de Portugal.
+O Brigadeiro-General [nome] edificou em Moçambique a Missão de Treino da União Europeia naquele país, desempenhando as funções de Comandante entre 14 de setembro de 2021 e 9 de setembro de 2022, revelando, uma vez mais, as suas características pessoais de dedicação, visão estratégica e capacidade de liderança, que foram determinantes para o sucesso da missão, contribuindo decisivamente para dignificar e honrar, a nível internacional, a imagem das nossas Forças Armadas e de Portugal.
 
 Num contexto de extrema exigência e complexidade, a sua ação foi fundamental para garantir o apoio e acompanhamento de todos os militares sob o seu comando, tendo conseguido alcançar uma eficiente ligação político-militar, não só a nível nacional, mas também com as autoridades locais e com as diversas organizações internacionais presentes em Moçambique.
 
-Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao 01537268, Brigadeiro-General, Nuno Correia Barrento de Lemos Pires.
+Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao [número], Brigadeiro-General, [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

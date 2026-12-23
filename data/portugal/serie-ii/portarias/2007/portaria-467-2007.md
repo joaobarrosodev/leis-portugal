@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 467/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º, de acordo com o artigo 129.º, e do n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de músicos o militar 6312391, 1SAR B José António Peixoto Veloso, no posto de subtenente, a contar de 26 de Março de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e do n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º, de acordo com o artigo 129.º, e do n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de músicos o militar [número], 1SAR B [nome], no posto de subtenente, a contar de 26 de Março de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e do n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade e classe à esquerda do 6312991, segundo-tenente da classe de músicos Délio Alexandre Coelho Gonçalves.
+Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade e classe à esquerda do [número], segundo-tenente da classe de músicos [nome].
 
 14 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

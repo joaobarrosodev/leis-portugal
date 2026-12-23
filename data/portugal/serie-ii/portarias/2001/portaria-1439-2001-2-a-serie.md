@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA Q (020225 J) Henrique Manuel Leitão Faustino, BA6.
+MAJ TPAA Q ([número] J) [nome], BA6.
 
-Nos termos do n.º 5 do artigo 166.º do EMFAR, ocupa transitoriamente a vaga de COR TPAA em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA (002414 H) Manuel da Conceição Colaço, verificada em 30 de Junho de 2001.
+Nos termos do n.º 5 do artigo 166.º do EMFAR, ocupa transitoriamente a vaga de COR TPAA em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA ([número] H) [nome], verificada em 30 de Junho de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 30 de Junho de 2001.
 

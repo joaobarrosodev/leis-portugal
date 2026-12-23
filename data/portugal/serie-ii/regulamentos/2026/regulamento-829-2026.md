@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,17 +129,17 @@ Pretende-se, deste modo, assegurar uma gestão equilibrada do espaço público, 
 
 O Regulamento prevê ainda a definição de critérios claros para a atribuição dos distintivos, os procedimentos para a sua emissão e controlo, bem como os mecanismos de fiscalização aplicáveis, promovendo maior transparência, previsibilidade e eficácia na gestão da mobilidade nesta área.
 
-Assim, e ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, bem como dos artigos 25.º, n.º 1, alínea g), e 33.º, n.º 1, alíneas k) e ee), do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e ainda do artigo 98.º e seguintes do Código do Procedimento Administrativo, é elaborado o presente Projeto de Regulamento Municipal do Selo de Residente do Sítio da Nazaré.
+Assim, e ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, bem como dos artigos 25.º, n.º 1, alínea g), e 33.º, n.º 1, alíneas k) e ee), do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e ainda do artigo 98.º e seguintes do Código do Procedimento Administrativo, é elaborado o presente Projeto de Regulamento Municipal do Selo de Residente do Sítio [nome].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Norma Habilitante
 
-No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, nas alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nas suas redações atuais, é estabelecido o Regulamento Específico do Selo de Residente do Sítio da Nazaré.
+No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, nas alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nas suas redações atuais, é estabelecido o Regulamento Específico do Selo de Residente do Sítio [nome].
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-1 - O presente Regulamento estabelece as regras aplicáveis à atribuição e utilização do Selo de Residente do Sítio da Nazaré, bem como as condições de acesso e circulação automóvel naquela área em períodos de maior afluência.
+1 - O presente Regulamento estabelece as regras aplicáveis à atribuição e utilização do Selo de Residente do Sítio [nome], bem como as condições de acesso e circulação automóvel naquela área em períodos de maior afluência.
 
 2 - O Regulamento tem como objetivos:
 
@@ -245,7 +247,7 @@ b) Contrato de arrendamento, acrescido do último recibo de renda.
 
 a) Por correio eletrónico, para o endereço geral@cm-nazare.pt;
 
-b) Por via postal, para o endereço Avenida Vieira Guimarães, n.º 54, 2450-112 Nazaré;
+b) Por via postal, para o endereço Avenida [morada], [morada] Nazaré;
 
 c) Presencialmente, no Balcão Único de Atendimento ao público.
 
@@ -321,7 +323,7 @@ d) Não cumprimento das normas estabelecidas no presente Regulamento.
 
 ###### Artigo 17.º — Fiscalização
 
-1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal Nazaré Qualifica, E. M. Unipessoal, L.da, no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
+1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal [nome], E. M. Unipessoal, L.da, no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
 
 2 - O pessoal de fiscalização deterá as competências e prerrogativas de autoridade pública destinadas à fiscalização, nos termos da lei e normas regulamentares aplicáveis, do cumprimento de todas as disposições legais e do presente Regulamento, dispondo dos mais amplos poderes administrativos e de autoridade cuja delegação seja em direito, permitida.
 

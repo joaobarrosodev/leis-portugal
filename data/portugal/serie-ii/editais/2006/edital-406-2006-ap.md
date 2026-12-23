@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 406/2006 - AP
 
-Sara Isabel Mansinho Fernandes de Almeida, vice-presidente da Câmara Municipal de Tavira, torna público que a Assembleia Municipal, em sessão ordinária de 19 de Dezembro de 2005, deliberou, sob proposta da Câmara Municipal aprovada em reunião de 7 do mesmo mês e ano, aprovar as seguintes alterações ao regulamento do Conselho Municipal de Juventude de Tavira, que entrarão em vigor no dia útil imediatamente a seguir ao término do prazo de 30 dias úteis de apreciação pública, a que se refere o artigo 118.º do CPA, contado da data de publicação do presente edital na 2.ª série do Diário da República, se nenhuma sugestão de alteração for apresentada e aprovada:
+[nome], vice-presidente da Câmara Municipal de Tavira, torna público que a Assembleia Municipal, em sessão ordinária de 19 de Dezembro de 2005, deliberou, sob proposta da Câmara Municipal aprovada em reunião de 7 do mesmo mês e ano, aprovar as seguintes alterações ao regulamento do Conselho Municipal de Juventude de Tavira, que entrarão em vigor no dia útil imediatamente a seguir ao término do prazo de 30 dias úteis de apreciação pública, a que se refere o artigo 118.º do CPA, contado da data de publicação do presente edital na 2.ª série do Diário da República, se nenhuma sugestão de alteração for apresentada e aprovada:
 
 "Artigo 2.º
 

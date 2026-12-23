@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -782,9 +784,9 @@ a) Área do Plano de Urbanização da Meia Praia;
 
 b) Área de estudo do Plano de Urbanização da Luz;
 
-c) Cidade de Lagos, a sul da Estrada Nacional n.º 125.
+c) Cidade de Lagos, a sul da Estrada [morada].
 
-3 - A Zona B refere-se à cidade de Lagos, a norte da Estrada Nacional n.º 125.
+3 - A Zona B refere-se à cidade de Lagos, a norte da Estrada [morada].
 
 4 - A Zona C é composta pelas outras zonas urbanas do município de Lagos.
 

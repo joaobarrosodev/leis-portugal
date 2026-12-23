@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1020448504:por
 title: Regulamento n.º 81/2026
 short_title: null
-summary: Regulamento do Torneio de Futsal «Luís Gouveia».
+summary: Regulamento do Torneio de Futsal «[nome]».
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,21 +105,21 @@ validation:
 
 # Regulamento n.º 81/2026
 
-Regulamento do Torneio de Futsal “Luís Gouveia”
+Regulamento do Torneio de Futsal “[nome]”
 
-Dr. Carlos Alberto de Miranda, na qualidade de Presidente da Câmara Municipal da Sertã, e no uso das competências que lhe são conferidas nos termos da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos do artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 30 de dezembro de 2025, sob proposta da Câmara Municipal de 30 de dezembro de 2025 aprovou o Regulamento do Torneio de Futsal “Luís Gouveia” entrando o mesmo em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, nos termos do seguinte regulamento:
+Dr. Carlos Alberto de Miranda, na qualidade de Presidente da Câmara Municipal da Sertã, e no uso das competências que lhe são conferidas nos termos da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos do artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 30 de dezembro de 2025, sob proposta da Câmara Municipal de 30 de dezembro de 2025 aprovou o Regulamento do Torneio de Futsal “[nome]” entrando o mesmo em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, nos termos do seguinte regulamento:
 
-Regulamento do Torneio de Futsal “Luís Gouveia”
+Regulamento do Torneio de Futsal “[nome]”
 
 ###### Artigo 1.º — Torneio de futsal
 
-1 - A organização do Torneio “Luís Gouveia” é da responsabilidade do Município da Sertã.
+1 - A organização do Torneio “[nome]” é da responsabilidade do Município da Sertã.
 
 2 - A cada ano civil corresponde uma edição do Torneio.
 
 ###### Artigo 2.º — Inscrições
 
-1 - A inscrição no Torneio “Luís Gouveia” é da responsabilidade das equipas participantes e efetua-se, anualmente, através de correio eletrónico ou no Pavilhão Desportivo Municipal da Sertã.
+1 - A inscrição no Torneio “[nome]” é da responsabilidade das equipas participantes e efetua-se, anualmente, através de correio eletrónico ou no Pavilhão Desportivo Municipal da Sertã.
 
 2 - Só é permitido a inscrição de equipas que representem associações/coletividades ou empresas.
 
@@ -353,7 +355,7 @@ ii) O torneio é limitado à participação de 18 (dezoito) equipas, com o míni
 
 ## ANEXO 2 — Modelo de declaração do representante legal da associação/coletividade ou empresa participante
 
-Eu ___ (nome), na qualidade de ___ (indicar a qualidade em que outorga - presidente, gerente, administrador, etc.) da Associação/ Empresa ___, com o número de pessoa coletiva n.º ___, declaro que a minha entidade participa no Torneio Luís Gouveia, promovido pelo Município da Sertã, representada pela Equipa ___ (nome).
+Eu ___ (nome), na qualidade de ___ (indicar a qualidade em que outorga - presidente, gerente, administrador, etc.) da Associação/ Empresa ___, com o número de pessoa coletiva n.º ___, declaro que a minha entidade participa no [nome], promovido pelo Município da Sertã, representada pela Equipa ___ (nome).
 
 Sertã, ___
 

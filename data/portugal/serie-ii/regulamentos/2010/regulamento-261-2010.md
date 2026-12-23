@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,13 +160,13 @@ C. A área de especialização em História da Arte Medieval tem como objectivo 
 
 D. A área de especialização em História da Arte Moderna tem como objectivo a aquisição pelos alunos dos seguintes conhecimentos e competências:
 
-1) Dominar conceitos, métodos e fontes de investigação específicos da História da Arte do Renascimento e Barroco;
+1) Dominar conceitos, métodos e fontes de investigação específicos da História da Arte do [nome];
 
 2) Adquirir capacidade de análise e identificação das obras de arte da Idade Moderna;
 
 3) Adquirir competências de inventariação de obras de arte modernas;
 
-4) Aplicar conhecimentos e as competências de investigação em História da Arte do Renascimento e do Barroco na realização de uma dissertação;
+4) Aplicar conhecimentos e as competências de investigação em História da Arte do [nome] na realização de uma dissertação;
 
 5) Dominar os conhecimentos e as competências de investigação em História da Arte Moderna adequados ao desempenho profissional em áreas de Museologia e Patrimoniologia nos domínios público e privado.
 

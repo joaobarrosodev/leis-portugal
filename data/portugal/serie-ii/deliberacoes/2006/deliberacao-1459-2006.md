@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 26 de Setembro de 2006, proferido por competência própria:
 
-Foi Luís Gabriel de Andrade Moniz, assistente graduado de ginecologia/obstetrícia, escalão 5, índice 180, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeado chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], assistente graduado de ginecologia/obstetrícia, escalão 5, índice 180, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeado chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Foi Clara Maria Porfírio Soares, assistente graduada de ginecologia/obstetrícia, escalão 3, índice 170, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 1, índice 175, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], assistente graduada de ginecologia/obstetrícia, escalão 3, índice 170, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 1, índice 175, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Foi Abílio Jorge Ferreira Lacerda, assistente graduado de ginecologia/obstetrícia, escalão 3, índice 170, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeado chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 1, índice 175, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], assistente graduado de ginecologia/obstetrícia, escalão 3, índice 170, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeado chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 1, índice 175, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Foi Maria José da Silva Alves, assistente graduada de ginecologia/obstetrícia, escalão 4, índice 175, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], assistente graduada de ginecologia/obstetrícia, escalão 4, índice 175, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
-Foi Maria Alice Soares Monteiro Correia, assistente graduada de ginecologia/obstetrícia, escalão 4, índice 175, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], assistente graduada de ginecologia/obstetrícia, escalão 4, índice 175, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nomeada chefe de serviço de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de publicação da presente nomeação.
 
 29 de Setembro de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

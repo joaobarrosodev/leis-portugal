@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Resolução n.º 48/2002 (2.ª série)
 
-Resolução n.º 48/2002 (2.ª série). - A [Resolução do Conselho de Ministros n.º 77/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2000-301022), de 6 de Julho, criou a Agência Nacional para os Programas Comunitários Sócrates e Leonardo da Vinci, com o objectivo de assegurar a gestão da 2.ª fase dos programas comunitários "Sócrates" e "Leonardo da Vinci", bem como dos programas "Tempus III" e "Europass - Formação".
+Resolução n.º 48/2002 (2.ª série). - A [Resolução do Conselho de Ministros n.º 77/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2000-301022), de 6 de Julho, criou a Agência Nacional para os Programas Comunitários [nome], com o objectivo de assegurar a gestão da 2.ª fase dos programas comunitários "Sócrates" e "[nome]", bem como dos programas "Tempus III" e "Europass - Formação".
 
 Pela mencionada resolução foi nomeado o encarregado de missão, a quem se atribuiu a coordenação global da Agência.
 
@@ -112,7 +114,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, ao abrigo do disposto nos artigos 21.º e 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a licenciada Maria João dos Santos Peliz Ribeiro Donato encarregada de missão, a quem compete a coordenação global da Agência Nacional para os Programas Comunitários Sócrates e Leonardo da Vinci.
+1 - Nomear, ao abrigo do disposto nos artigos 21.º e 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a licenciada [nome] encarregada de missão, a quem compete a coordenação global da Agência Nacional para os Programas Comunitários [nome].
 
 2 - A presente nomeação produz efeitos a partir de 1 de Maio de 2002.
 
@@ -120,18 +122,4 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 ## ANEXO — Curriculum vitae
 
-Maria João dos Santos Peliz Ribeiro Donato, nascida em [data], em Leiria, portadora do bilhete de identidade n.º [número], de [número], passado pelo Arquivo de Identificação de Lisboa, casada, residente na [morada], concluiu a licenciatura em Psicologia Clínica no Instituto Superior de Psicologia Aplicada, em Julho de 1988, com a classificação de 13 valores.
-
-Carreira profissional - a carreira profissional tem sido desenvolvida, fundamentalmente, primeiro, como estagiária no serviço de psicologia do Hospital de Júlio de Matos, posteriormente, como consultora na empresa Challenge Consultores, Direcção-Geral da Indústria, ENI - Electricidade Naval e Industrial, S. A., e Direcção-Geral da Indústria, segundo a seguinte ordem cronológica:
-
-De 1 de Setembro de 1988 a 31 de Agosto de 1990 - admitida como estagiária no serviço de psicologia clínica do Hospital de Júlio de Matos;
-
-De 1 de Setembro de 1990 a 31 de Dezembro de 1997 - admitida na empresa Challenge Consultores, onde exerceu funções como consultora de recursos humanos, tendo elaborado e implementado vários projectos na área de diagnóstico e auditorias organizacionais, de gestão e de recursos humanos bem como implementação de sistemas de garantia da qualidade em PME;
-
-De 1 de Janeiro de 1998 a 31 de Março de 1999 - ingressou na Direcção-Geral da Indústria, tendo como funções a gestão do gabinete do director-geral e as relações com os responsáveis pelas várias direcções. Foi responsável pela implementação e gestão do programa de qualidade total da Direcção-Geral da Indústria. Em Junho de 1998 passou a exercer funções de adjunto do director do serviço, apoiando a Divisão de Apoio Técnico da Direcção de Serviços de Gestão. Tinha a seu cargo a coordenação da área de formação e desenvolvimento, comunicações, gestão do património, equipamentos e instalações;
-
-De 1 de Abril 1999 a 31 de Dezembro 2001 - entrou para a empresa ENI - Electricidade Naval e Industrial, S. A., onde exercia as funções de chefe do Departamento de Recursos Humanos e de gestor da qualidade. Em acumulação com os cargos anteriores tinha a gestão do sistema de comunicações da empresa, gestão do parque informático e manutenção das instalações e equipamentos;
-
-1 de Janeiro 2002 - reingressou na Direcção-Geral da Indústria, como adjunta do director de serviços de Gestão.
-
-Formação extra-escolar - realizou no País inúmeros cursos de aperfeiçoamento e promoção profissional, seminários, jornadas e congressos.
+[…]

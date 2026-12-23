@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ Por deliberação de 7 de Fevereiro de 2011, do conselho directivo do Instituto 
 
 6 - Pagamento de juros: os juros são pagos anual e postecipadamente em 15 de Fevereiro de cada ano até à data de amortização, sendo o primeiro pagamento de juros efectuado em 15 de Fevereiro de 2012, respeitando ao período entre 14 de Fevereiro de 2011 (inclusive) e 15 de Fevereiro de 2012 (exclusive).
 
-Se a data de pagamento de juros ou de reembolso de capital for um dia não útil de acordo com o sistema TARGET ('Trans-European Automated Real-Time Gross Settlement Express Transfer'), o pagamento será efectuado no dia útil seguinte de acordo com o mesmo sistema, não sendo exigíveis, por esse facto, quaisquer juros adicionais.
+Se a data de pagamento de juros ou de reembolso de capital for um dia não útil de acordo com o sistema TARGET ('[nome]'), o pagamento será efectuado no dia útil seguinte de acordo com o mesmo sistema, não sendo exigíveis, por esse facto, quaisquer juros adicionais.
 
 7 - Base para cálculo de juros: actual/actual.
 
@@ -181,7 +183,7 @@ Tal isenção não se aplica se os titulares das obrigações do Tesouro forem r
 
 Esta informação reflecte o regime de tributação vigente à data do presente aviso para os valores mobiliários representativos de dívida pública. Não retrata o particular regime das instituições financeiras residentes e não dispensa a consulta da legislação aplicável (quer a indicada nestas condições gerais, quer qualquer outra que se mostre relevante).
 
-13 - Admissão à cotação: as obrigações do Tesouro foram admitidas à cotação na Euronext Lisbon, MTS Portugal, BrokerTec, BGC e-Speed e na EuroMTS.
+13 - Admissão à cotação: as obrigações do Tesouro foram admitidas à cotação na [nome], MTS Portugal, BrokerTec, BGC e-Speed e na EuroMTS.
 
 14 de Fevereiro de 2011. - O Presidente do Conselho Directivo, Alberto Soares.»
 

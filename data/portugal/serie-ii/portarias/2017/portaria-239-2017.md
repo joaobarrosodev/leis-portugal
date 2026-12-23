@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108037662:por
 title: Portaria n.º 239/2017
 short_title: null
-summary: Lotação completa e normal dos Navios da Classe D. Carlos I
+summary: Lotação completa e normal dos Navios da Classe [nome] I
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 239/2017
 
-Decorrente do processo de ajustamento organizacional da Marinha e do processo de transição para a categoria de oficiais dos sargentos da classe de enfermeiro/técnico de diagnóstico e terapêutica, torna-se necessário rever a lotação completa e normal dos navios da classe D. Carlos I;
+Decorrente do processo de ajustamento organizacional da Marinha e do processo de transição para a categoria de oficiais dos sargentos da classe de enfermeiro/técnico de diagnóstico e terapêutica, torna-se necessário rever a lotação completa e normal dos navios da classe [nome] I;
 
 Assim, no uso da competência que me é conferida pelo artigo 17.º da Lei Orgânica de Bases da Organização das Forças Armadas (LOBOFA) (1), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais (RIFUN), determino que:
 
 ###### Artigo Único
 
-1 - A lotação completa e normal dos navios da classe D. Carlos I é a que consta no mapa anexo ao presente despacho e do qual faz parte integrante.
+1 - A lotação completa e normal dos navios da classe [nome] I é a que consta no mapa anexo ao presente despacho e do qual faz parte integrante.
 
 2 - É revogada a Portaria do Almirante Chefe do Estado-Maior da Armada n.º 23/16 (2), de 2 de fevereiro.
 
 31-07-2017. - O Almirante Chefe do Estado-Maior da Armada, António Silva Ribeiro, Almirante.
 
-## ANEXO — Lotação completa e normal dos navios da classe D. Carlos I
+## ANEXO — Lotação completa e normal dos navios da classe [nome] I
 
 Oficiais:
 

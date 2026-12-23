@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 888/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 17418/2009, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, rectifica-se, na parte que interessa, que onde se lê «[...] M/100177 - José Pedro Machado Franco, Comandante da Divisão Policial de Vila Franca de Xira, com efeitos desde 6 de Fevereiro de 2008;» deve ler-se «[...] M/100177 - José Pedro Mateus Viegas Machado Franco, comandante da Divisão Policial de Vila Franca de Xira, com efeitos desde 6 de Fevereiro de 2008;».
+Por ter saído com inexactidão o despacho (extracto) n.º 17418/2009, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, rectifica-se, na parte que interessa, que onde se lê «[...] M/[número] - [nome], Comandante da Divisão Policial de Vila Franca de Xira, com efeitos desde 6 de Fevereiro de 2008;» deve ler-se «[...] M/[número] - [nome], comandante da Divisão Policial de Vila Franca de Xira, com efeitos desde 6 de Fevereiro de 2008;».
 
 28 de Abril de 2010. - O Director do Departamento de Recursos Humanos, Miguel Mendes, intendente.
 

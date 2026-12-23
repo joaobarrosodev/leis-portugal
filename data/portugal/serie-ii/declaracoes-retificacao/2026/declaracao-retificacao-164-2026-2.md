@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1073,7 +1075,7 @@ Numa situação em que ocorra a impossibilidade de desligar um cabo de carregame
 
 3 - Caso se verifique a impossibilidade de resposta, por se tratar de uma reclamação anónima ou para a qual não são conhecidos meios de contacto da entidade que a apresentou, deve considerar-se como respondida na data em que se identifique esta situação.
 
-#### SECÇÃO V — DESEMPENHO EM AÇÕES RELACIONADAS COM A ENTRADA E SAÍDA DE ENTIDADES DA REDE DE MOBILIDADE ELÉTRICA
+#### SECÇÃO V — DESEMPENHO EM AÇÕES RELACIONADAS COM A ENTRADA E [nome] DA REDE DE MOBILIDADE ELÉTRICA
 
 ###### Artigo 74.º — Desempenho da EGME na integração, remoção ou alteração de CEME, OPC ou DPC da rede de mobilidade elétrica
 
@@ -1223,7 +1225,7 @@ j) Número de dias em que foi excedido o prazo previsto para a disponibilizaçã
 
 2 - Os indicadores previstos nas alíneas a) a f) do número anterior devem ser publicados pela EGME na sua página na internet.
 
-#### SECÇÃO IV — INFORMAÇÃO RELATIVA À ATUAÇÃO DA EGME NA ENTRADA E SAÍDA DE ENTIDADES DA REDE DE MOBILIDADE ELÉTRICA
+#### SECÇÃO IV — INFORMAÇÃO RELATIVA À ATUAÇÃO DA EGME NA ENTRADA E [nome] DA REDE DE MOBILIDADE ELÉTRICA
 
 ###### Artigo 82.º — Dados sobre integração, remoção ou alteração de CEME, OPC ou DPC da rede de mobilidade elétrica
 

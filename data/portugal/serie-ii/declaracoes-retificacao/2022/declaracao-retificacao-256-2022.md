@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter saído com inexatidão a Portaria n.º 25/2022, publicada no Diário da República, 2.ª série, n.º 5, de 7 de janeiro de 2022, a p. 55, retifica-se que onde se lê:
 
-«A 11003216 Técnica superior LING Sónia Cristina Aires Bonifácio de Lima desempenha, desde março de 2018, as funções de minha secretária pessoal.»
+«A [número] Técnica superior [nome] desempenha, desde março de 2018, as funções de minha secretária pessoal.»
 
 deve ler-se:
 
-«A 11001008 técnica superior LING Sónia Cristina Aires Bonifácio de Lima desempenha, desde março de 2018, as funções de minha secretária pessoal.»
+«A [número] técnica superior [nome] desempenha, desde março de 2018, as funções de minha secretária pessoal.»
 
 22-03-2022. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

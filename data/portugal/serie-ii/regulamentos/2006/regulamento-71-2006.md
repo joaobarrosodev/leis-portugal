@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 Regulamento n.º 71/2006. - Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos. - O [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, regulamenta as provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos que não sejam titulares da respectiva habilitação de acesso, tal como previsto na Lei de Bases do Sistema Educativo (especificamente no n.º 5 do artigo 12.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, alterada pelas Leis n.os [115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro, e [49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto).
 
-Nos termos dos artigos 6.º e 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, compete ao órgão legal e estatutariamente competente de cada estabelecimento de ensino superior elaborar e aprovar o regulamento destas provas. Por deliberação do conselho científico da Escola Superior de Educação de Paula Frassinetti, é aprovado o regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos cursos de licenciatura desta Escola:
+Nos termos dos artigos 6.º e 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, compete ao órgão legal e estatutariamente competente de cada estabelecimento de ensino superior elaborar e aprovar o regulamento destas provas. Por deliberação do conselho científico da Escola Superior de Educação de [nome], é aprovado o regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos cursos de licenciatura desta Escola:
 
 ### CAPÍTULO I — Objecto e âmbito
 
 ###### Artigo 1.º
 
-1 - O presente regulamento disciplina a realização das provas especialmente adequadas, adiante designadas por provas, destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Educação de Paula Frassinetti, doravante designada por ESEPF.
+1 - O presente regulamento disciplina a realização das provas especialmente adequadas, adiante designadas por provas, destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Educação de [nome], doravante designada por ESEPF.
 
 2 - As provas têm como objectivo facultar o acesso ao ensino superior aos indivíduos maiores de 23 anos que, não sendo titulares da respectiva habilitação de acesso, mostrem possuir os conhecimentos mínimos indispensáveis à frequência de determinado curso superior e a capacidade, experiência e maturidade que os qualifiquem como candidatos a uma formação superior.
 

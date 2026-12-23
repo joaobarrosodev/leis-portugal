@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ TABELAS DE RETENÇÃO NA FONTE PARA A REGIÃO AUTÓNOMA DOS AÇORES - 2013
 
 TABELA II - TRABALHO DEPENDENTE
 
-CASADO UNICO TITULAR
+[nome] TITULAR
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/01/015000001/0000200006.pdf)
 
@@ -198,7 +200,7 @@ TABELAS DE RETENÇÃO NA FONTE PARA A REGIÃO AUTÓNOMA DOS AÇORES - 2013
 
 TABELA V - TRABALHO DEPENDENTE
 
-CASADO UNICO TITULAR - DEFICIENTE
+[nome] TITULAR - DEFICIENTE
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/01/015000001/0000200006.pdf)
 
@@ -244,7 +246,7 @@ TABELAS DE RETENÇÃO NA FONTE PARA A REGIÃO AUTÓNOMA DOS AÇORES - 2013
 
 TABELA XI - TRABALHO DEPENDENTE ARTIGO 29.º DA LEI DO ORÇAMENTO DO ESTADO PARA 2013
 
-CASADO UNICO TITULAR
+[nome] TITULAR
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/01/015000001/0000200006.pdf)
 
@@ -268,7 +270,7 @@ TABELAS DE RETENÇÃO NA FONTE PARA A REGIÃO AUTÓNOMA DOS AÇORES - 2013
 
 TABELA XIV - TRABALHO DEPENDENTE ARTIGO 29.º DA LEI DO ORÇAMENTO DO ESTADO PARA 2013
 
-CASADO UNICO TITULAR - DEFICIENTE
+[nome] TITULAR - DEFICIENTE
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/01/015000001/0000200006.pdf)
 

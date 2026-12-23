@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão, retifica-se o [Despacho n.º 5910/2023](https://
 
 Assim, onde se lê:
 
-«e) Renato António Lourenço da Silva, Assistente de Saúde Pública, com efeitos a 6 de fevereiro de 2023, na jurisdição do ACES Central;»
+«e) [nome], Assistente de Saúde Pública, com efeitos a 6 de fevereiro de 2023, na jurisdição do ACES Central;»
 
 deve ler-se:
 
-«e) Renato António Lourenço da Silva, Assistente de Saúde Pública, com efeitos a 6 de fevereiro de 2023, na jurisdição do ACES Lisboa Central;».
+«e) [nome], Assistente de Saúde Pública, com efeitos a 6 de fevereiro de 2023, na jurisdição do ACES Lisboa Central;».
 
 8 de janeiro de 2024. - A Diretora-Geral da Saúde, Rita Sá Machado.
 

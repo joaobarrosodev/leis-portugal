@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 679/2010
 
-Rectifica-se o aviso n.º 18173/2009, publicado no Diário da República, 2.ª série, n.º 200, de 15 de Outubro de 2009. Onde se lê «Orlanda de Lurdes Viamonte Póvoa - Equiparada a assistente do 2.º triénio» deve ler-se «Orlanda de Lurdes Viamonte Póvoa - Assistente do 2.º triénio».
+Rectifica-se o aviso n.º 18173/2009, publicado no Diário da República, 2.ª série, n.º 200, de 15 de Outubro de 2009. Onde se lê «[nome] - Equiparada a assistente do 2.º triénio» deve ler-se «[nome] - Assistente do 2.º triénio».
 
 30 de Março de 2010. - O Administrador, José Manuel Gomes.
 

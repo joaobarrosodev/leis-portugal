@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1913/2011
 
-Por ter saído com inexactidão o edital n.º 899/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, relativo ao concurso documental de recrutamento para a categoria de professor auxiliar, na área disciplinar de Sociologia, subárea de Análise de Dados em Ciências Sociais, rectifica-se o n.º vii, constituição do júri, e, onde se lê «Doutor João Alfredo dos Reis Peixoto, Professor Associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa» deve ler-se «Doutor João Alfredo dos Reis Peixoto, professor associado com agregação do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa».
+Por ter saído com inexactidão o edital n.º 899/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, relativo ao concurso documental de recrutamento para a categoria de professor auxiliar, na área disciplinar de Sociologia, subárea de Análise de Dados em Ciências Sociais, rectifica-se o n.º vii, constituição do júri, e, onde se lê «Doutor [nome], Professor Associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa» deve ler-se «Doutor [nome], professor associado com agregação do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa».
 
 5 de Dezembro de 2011. - O Reitor, Luís Antero Reto.
 

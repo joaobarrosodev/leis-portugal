@@ -4,7 +4,7 @@ id: pt:dre:206802520:por
 title: Declaração de Retificação n.º 89/2023
 short_title: null
 summary: Retifica o Aviso (extrato) n.º 23075/2022, referente à conclusão com sucesso de período experimental da trabalhadora
-  Carla Alexandra da Silva Santos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Declaração de Retificação n.º 89/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 233, de 5 de dezembro de 2022, o [Aviso (extrato) n.º 23075/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/23075-2022-204310045), referente à conclusão com sucesso de período experimental da trabalhadora Carla Alexandra da Silva Santos, procede-se à sua retificação.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 233, de 5 de dezembro de 2022, o [Aviso (extrato) n.º 23075/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/23075-2022-204310045), referente à conclusão com sucesso de período experimental da trabalhadora [nome], procede-se à sua retificação.
 
 Assim, onde se lê:
 

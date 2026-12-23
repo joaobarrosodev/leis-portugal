@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1360/2000 (2.ª série)
 
-Portaria n.º 1360/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel TODCI (018466-H) Pedro Manuel dos Santos Silva para o cargo "AH8 OPF 0105 - AC2 Plans ASACS/DC" no ICAOC 8, em Torrejon, Espanha.
+Portaria n.º 1360/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel TODCI ([número]) [nome] para o cargo "AH8 OPF 0105 - AC2 Plans ASACS/DC" no ICAOC 8, em Torrejon, Espanha.
 
 A presente portaria produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de Contas.)
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154475:por
 title: Portaria n.º 337/2008
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ NAV 048201-D Carlos Jorge Ramos Páscoa e do MAJ NAV 045066-K Luís Filipe da Silva
-  Neto
+summary: Promoção ao posto de TCOR dos MAJ NAV [número] [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,14 +102,14 @@ Quadro de Oficiais NAV
 
 Tenente-coronel:
 
-MAJ NAVADCN048201-D Carlos Jorge Ramos Páscoa, IASFA
+MAJ NAVADCN048201-D [nome], IASFA
 
-MAJNAVADCN045066-K, Luís Filipe da Silva Neto, JALLC
+MAJNAVADCN045066-K, [nome], JALLC
 
-Mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, pelo que não preenchem a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV 042125-B José Eusébio Pereira Barata Cordeiro de Araújo, verificada em 30JAN08.
+Mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, pelo que não preenchem a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV [número] [nome], verificada em 30JAN08.
 
 Contam a antiguidade e os efeitos administrativos desde 30JAN08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-30 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+30 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1044/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 217, de 10 de novembro de 2022, o [Edital n.º 1671/2022](https://diariodarepublica.pt/dr/detalhe/edital/1671-2022-203260992), abertura de procedimento concursal de promoção para a categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Empresariais, da Faculdade de Direito, com a referência IT136-22-11968, no ponto VIII - Júri do Concurso, onde se lê «Doutor Paulo Manuel Olavo de Pitta e Cunha, Professor Catedrático da Faculdade de Direito da Universidade Católica Portuguesa;» deve ler-se «Doutor Paulo Miguel Olavo de Pitta e Cunha, professor catedrático da Faculdade de Direito da Universidade Católica Portuguesa.»
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 217, de 10 de novembro de 2022, o [Edital n.º 1671/2022](https://diariodarepublica.pt/dr/detalhe/edital/1671-2022-203260992), abertura de procedimento concursal de promoção para a categoria de professor/a associado/a, em regime de contrato de trabalho em funções públicas por tempo indeterminado, para a área disciplinar de Ciências Jurídico-Empresariais, da Faculdade de Direito, com a referência IT136-22-11968, no ponto VIII - Júri do Concurso, onde se lê «Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade Católica Portuguesa;» deve ler-se «Doutor [nome], professor catedrático da Faculdade de Direito da Universidade Católica Portuguesa.»
 
 06/12/2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

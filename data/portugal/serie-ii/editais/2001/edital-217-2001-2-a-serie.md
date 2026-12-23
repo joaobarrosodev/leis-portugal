@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 217/2001 (2.ª série)
 
-Edital n.º 217/2001 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 1 de Março de 2001, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão, apresentado pela licenciada Cristina Belmira Gaio Martins da Silva:
+Edital n.º 217/2001 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 1 de Março de 2001, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão, apresentado pela licenciada [nome]:
 
-Presidente - Doutor João Carlos Carvalho das Neves, professor associado com agregação do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor associado com agregação do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor João Luís Correia Duque, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor António Campos Pires Caiado, professor auxiliar da Universidade Aberta.
+Doutor [nome], professor auxiliar da Universidade Aberta.
 
 20 de Março de 2001. - O Presidente do Conselho Científico, Jorge Henriques dos Santos.

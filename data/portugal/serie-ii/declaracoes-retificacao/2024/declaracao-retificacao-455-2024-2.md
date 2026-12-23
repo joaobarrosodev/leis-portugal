@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Nos termos e para os efeitos do disposto nos artigos 23.º e 24.º da [Lei n.º 
 
 Onde se lê:
 
-"[...] torna-se público que, por despacho de 20 de dezembro de 2022, foi renovada a comissão de serviço à licenciada Isabel Maria Vargas de Sousa Miguel Elias da Costa, como dirigente intermédia de 1.º grau, no cargo de Diretora de Serviços dos Assuntos Estatutários, Ensino e Qualificação da Direção-Geral de Recursos da Defesa Nacional, pelo período de 3 anos, [...]."
+"[...] torna-se público que, por despacho de 20 de dezembro de 2022, foi renovada a comissão de serviço à licenciada [nome], como dirigente intermédia de 1.º grau, no cargo de Diretora de Serviços dos Assuntos Estatutários, Ensino e Qualificação da Direção-Geral de Recursos da Defesa Nacional, pelo período de 3 anos, [...]."
 
 deve ler-se:
 
-"[...] torna-se público que, por despacho de 20 de dezembro de 2023, foi renovada a comissão de serviço à licenciada Isabel Maria Vargas de Sousa Miguel Elias da Costa, como dirigente intermédia de 1.º grau, no cargo de Diretora de Serviços dos Assuntos Estatutários, Ensino e Qualificação da Direção-Geral de Recursos da Defesa Nacional, pelo período de 3 anos, [...]."
+"[...] torna-se público que, por despacho de 20 de dezembro de 2023, foi renovada a comissão de serviço à licenciada [nome], como dirigente intermédia de 1.º grau, no cargo de Diretora de Serviços dos Assuntos Estatutários, Ensino e Qualificação da Direção-Geral de Recursos da Defesa Nacional, pelo período de 3 anos, [...]."
 
 10 de maio de 2024. - O Diretor-Geral, Vasco Hilário.
 

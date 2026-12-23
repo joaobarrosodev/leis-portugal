@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 626/2001 (2.ª série)
 
-Portaria n.º 626/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os aspirantes da classe de técnicos superiores navais em regime de voluntariado graduados em subtenente 9101499, Bruno Alexandre Gonçalves Neves, 9101399, Rita Maria de Carvalho Ayala Leitão Rodrigues de Oliveira, e 9101299, Ana Luísa Pinto Cardoso, no serviço efectivo em regime de contrato, no posto de subtenente, a contar de 9 de Março de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do posto, ficando colocados no 1.º escalão.
+Portaria n.º 626/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os aspirantes da classe de técnicos superiores navais em regime de voluntariado graduados em subtenente [número], [nome], [número], [nome], e [número], [nome], no serviço efectivo em regime de contrato, no posto de subtenente, a contar de 9 de Março de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do posto, ficando colocados no 1.º escalão.
 
-Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 4400199, subtenente da classe de técnicos superiores navais em regime de contrato João Guilherme Manaia Tadeia.
+Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 22 de Março de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

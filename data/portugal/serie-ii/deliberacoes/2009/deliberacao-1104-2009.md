@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,119 +88,119 @@ Deliberação do Conselho Superior do Ministério Público de 3 de Abril de 2009
 
 Nomeados procuradores-adjuntos como auxiliares, para as comarcas que lhes vão indicadas, com efeitos a partir, de 15 de Julho de 2009, os seguintes procuradores-adjuntos estagiários:
 
-Licenciado Miguel Ferreira da Costa Aguiar Cardoso - Serpa;
+Licenciado [nome] - Serpa;
 
-Licenciada Maria José Jerónimo Magalhães - Ferreira do Zêzere;
+Licenciada [nome] - Ferreira do Zêzere;
 
-Licenciada Rita Andreia Balsinha dos Reis - Celorico da Beira;
+Licenciada [nome] - Celorico da Beira;
 
-Licenciada Ludovina Glória da Costa Ferreira - Soure;
+Licenciada [nome] - Soure;
 
-Licenciada Maria de Fátima Martins Baptista - Arraiolos;
+Licenciada [nome] - Arraiolos;
 
-Licenciada Sara Alexandra Brandão Fernandes -Ponte da Barca;
+Licenciada [nome] da Barca;
 
-Licenciada Maria Filipa Xavier Pinto de Azevedo - Vila Nova de Cerveira/Paredes de Coura;
+Licenciada [nome] - Vila Nova de Cerveira/Paredes de Coura;
 
-Licenciado Filipe dos Santos Dias - Lagos;
+Licenciado [nome] - Lagos;
 
-Licenciada Sofia Cristina Salgado Ramos - Amares;
+Licenciada [nome] - Amares;
 
-Licenciado Frederico José de Magalhães e Menezes de Ancêde e Fonseca - Cinfães;
+Licenciado [nome] - Cinfães;
 
-Licenciada Ana Cristina Freitas e Castro - Bombarral;
+Licenciada [nome] - Bombarral;
 
-Licenciada Susana da Silva Santos - Mealhada;
+Licenciada [nome] - Mealhada;
 
-Licenciado Manuel José Ruaz Martins - Vieira do Minho;
+Licenciado [nome] - Vieira do Minho;
 
-Licenciada Carla Alexandra da Costa Brites - Cartaxo;
+Licenciada [nome] - Cartaxo;
 
-Licenciada Maria Leonor Queiroz Pereira Gil Cardiga - Reguengos de Monsaraz;
+Licenciada [nome] - Reguengos de Monsaraz;
 
-Licenciada Catarina Isabel Figueiredo Giraldes - Condeixa-a-Nova;
+Licenciada [nome] - Condeixa-a-Nova;
 
-Licenciada Susana Isabel Pena Rodrigues Almeida - Nazaré;
+Licenciada [nome] - Nazaré;
 
-Licenciada Sabina de Jesus Pereira Santos - Tábua;
+Licenciada [nome] - Tábua;
 
-Licenciada Sara Carneiro Rodrigues Miguel - Murça/Sabrosa;
+Licenciada [nome] - Murça/Sabrosa;
 
-Licenciada Andreia da Cunha Macedo - Fronteira/Avis;
+Licenciada [nome] - Fronteira/Avis;
 
-Licenciada Rui Filipe Bessa da Silva - Penacova;
+Licenciada [nome] - Penacova;
 
-Licenciada Joana Rosário César de Campos -Cuba/Portel;
+Licenciada [nome] -Cuba/Portel;
 
-Licenciada Patrícia Alexandra Madeira Fonseca - Coruche;
+Licenciada [nome] - Coruche;
 
-Licenciada Íris Susana Sousa Monteiro de Oliveira - Lagos;
+Licenciada [nome] - Lagos;
 
-Licenciada Teresa Lúcia Moita Ramos - Estremoz;
+Licenciada [nome] - Estremoz;
 
-Licenciada Marco Nuno Correia Costa - Armamar/Tabuaço;
+Licenciada [nome] - Armamar/Tabuaço;
 
-Licenciada Sara Fernandes da Costa - Almeida;
+Licenciada [nome] - [nome];
 
-Licenciada Susana Maria de Matos Rocha - Golegã;
+Licenciada [nome] - Golegã;
 
-Licenciada Sílvia Maria Melo Simas Pereira do Couto - Nelas;
+Licenciada [nome] - Nelas;
 
-Licenciada Inês de Gouveia Miguel - Nisa/Castelo de Vide;
+Licenciada [nome] - Nisa/Castelo de Vide;
 
-Licenciada Joana Alexandra Monteiro Leite Soares - Alijó;
+Licenciada [nome] - Alijó;
 
-Licenciada Cristiana da Costa Rodrigues - Sátão/Fornos de Algodres;
+Licenciada [nome] - Sátão/Fornos de Algodres;
 
-Licenciado Francisco António Pereira Jorge Cachapuz Guerra - Montalegre/Boticas;
+Licenciado [nome] - Montalegre/Boticas;
 
-Licenciada Ana Cristina da Fonseca Santos - Tavira;
+Licenciada [nome] - Tavira;
 
-Licenciada Catarina de Lurdes Lima Tomás - Almeirim;
+Licenciada [nome] - Almeirim;
 
-Licenciado Hugo Jorge Alexandre Pereira - Almodôvar/Mértola;
+Licenciado [nome] - Almodôvar/Mértola;
 
-Licenciado João Ricardo da Silva Calaveiras Afonso - Ponte de Sor;
+Licenciado [nome] - Ponte de Sor;
 
-Licenciada Liliana Andreia Bezerra de Sá - Vila Nova de Foz Côa/Meda;
+Licenciada [nome] - Vila Nova de Foz Côa/Meda;
 
-Licenciada Filipa Leal Moutinho - Valpaços;
+Licenciada [nome] - Valpaços;
 
-Licenciada Ana Isabel Cardoso Brandão - Ourique;
+Licenciada [nome] - Ourique;
 
-Licenciada Helga Patrícia Torela Ataíde - Vila Flor/Carrazeda de Ansiães;
+Licenciada [nome] - Vila Flor/Carrazeda de Ansiães;
 
-Licenciada Maria Raquel Baptista Madureira Rebelo - Funchal;
+Licenciada [nome] - Funchal;
 
-Licenciada Ana Cristina de Figueiredo Pereira Lourenço - Idanha-a-Nova/Penamacor;
+Licenciada [nome] - Idanha-a-Nova/Penamacor;
 
-Licenciada Ana Filipa dos Santos Cruz - Vila Franca do Campo;
+Licenciada [nome] - Vila Franca do Campo;
 
-Licenciada Sandra José Teodósio Parreira - Funchal;
+Licenciada [nome] - Funchal;
 
-Licenciada Joana Maria Arcanjo Moreira - Miranda do Douro/Vimioso;
+Licenciada [nome] - Miranda do Douro/Vimioso;
 
-Licenciada Ana Isabel Pereira Gonçalves - Torre de Moncorvo/Alfândega da Fé;
+Licenciada [nome] - Torre de Moncorvo/Alfândega da Fé;
 
-Licenciado Diogo Filipe do Patrocínio e Silva Rocha Neves - Ponta do Sol;
+Licenciado [nome] - Ponta do Sol;
 
-Licenciada Anabela Lobato Torres dos Santos Silva - Santa Cruz;
+Licenciada [nome] - Santa Cruz;
 
-Licenciada Denisa Teodoro Lopes Marcelino - Ponta Delgada;
+Licenciada [nome] - Ponta Delgada;
 
-Licenciada Zita Sanches Jorge - Angra do Heroísmo;
+Licenciada [nome] - Angra do Heroísmo;
 
-Licenciada Margarida Maria Gaspar Pinto de Faria - Ponta do Sol;
+Licenciada [nome] - Ponta do Sol;
 
-Licenciada Sandra Maria Marques Oliveira - Santa Cruz;
+Licenciada [nome] - Santa Cruz;
 
-Licenciada Maria Teresa das Neves Antunes Barata - Ponta Delgada;
+Licenciada [nome] - Ponta Delgada;
 
-Licenciada Carla Sofia Cardoso dos Santos - Ribeira Grande;
+Licenciada [nome] - Ribeira Grande;
 
-Licenciada Telma Maria dos Santos Neves - Vila Praia da Vitória;
+Licenciada [nome] - Vila Praia da Vitória;
 
-Licenciada Ana Rita Nunes Rodrigues de Andrade - Angra do Heroísmo*
+Licenciada [nome] - Angra do Heroísmo*
 
 Os Senhores Procuradores-Adjuntos Estagiários têm de tomar posse nas novas comarcas, até 17 de Julho de 2009.
 

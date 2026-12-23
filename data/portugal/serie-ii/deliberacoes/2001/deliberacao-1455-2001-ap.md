@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1455/2001 - AP. - Por deliberações dos conselhos de administração do Hospital Distrital da Figueira da Foz e dos Hospitais da Universidade de Coimbra de 31 de Maio e 13 de Junho de 2001, respectivamente, e por despacho de ratificação do presidente da Administração Regional de Saúde de 28 de Junho de 2001:
 
-Autorizada a transferência da técnica profissional de 1.ª classe Sara Gabriel Pedrosa Carvalheira Gabriel do quadro de pessoal dos Hospitais da Universidade de Coimbra para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Agosto de 2001. (Não carecem de visto do Tribunal de Contas.)
+Autorizada a transferência da técnica profissional de 1.ª classe [nome] do quadro de pessoal dos Hospitais da Universidade de Coimbra para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Agosto de 2001. (Não carecem de visto do Tribunal de Contas.)
 
 16 de Julho de 2001. - A Administradora-Delegada, Isabel Neves.

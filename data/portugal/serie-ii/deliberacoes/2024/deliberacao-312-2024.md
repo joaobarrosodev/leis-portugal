@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,12 +97,12 @@ Considerando que, nos termos da alínea b) do n.º 1 do artigo 33.º do [Decreto
 
 Deliberou o Conselho Diretivo da CCDR Alentejo, I. P., na sua reunião de 14 de fevereiro de 2024:
 
-1 - Designar a Dr.ª Rosa Onofre, Diretora da Unidade do Ordenamento Território nos termos e para os efeitos previstos na alínea b) do n.º 1 do artigo 33.º do [Decreto-Lei n.º 73/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2009-603209), de 31 de março, na redação introduzida pelo [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio.
+1 - Designar a Dr.ª [nome], Diretora da Unidade do Ordenamento Território nos termos e para os efeitos previstos na alínea b) do n.º 1 do artigo 33.º do [Decreto-Lei n.º 73/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2009-603209), de 31 de março, na redação introduzida pelo [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio.
 
-2 - Designar, nas suas ausências e impedimentos, o Engenheiro Luís Rufo Técnico Superior afeto àquela Unidade de Ordenamento do Território.
+2 - Designar, nas suas ausências e impedimentos, o Engenheiro [nome] Técnico Superior afeto àquela Unidade de Ordenamento do Território.
 
 3 - A presente deliberação produz efeitos em 1 de janeiro de 2024.
 
-20 de fevereiro de 2024. - O Substituto Legal do Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., Aníbal Reis Costa.
+20 de fevereiro de 2024. - O Substituto Legal do Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., [nome].
 
 317378902

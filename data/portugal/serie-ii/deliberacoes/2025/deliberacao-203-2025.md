@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Os Estatutos da ANAC - Autoridade Nacional da Aviação Civil, aprovados pelo [D
 
 Desde 1 de janeiro de 2024, o conselho de Administração da ANAC é presidido pela Dr.ª Ana Cristina Rodrigues Vieira da Mata, que, por via da [Resolução do Conselho de Ministros n.º 184/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/184-2023-812826250), de 7 de dezembro de 2021, publicada no Diário da República, 1.ª série, n.º 246, de 22 de dezembro de 2023, foi designada para o exercício de tais funções.
 
-Paralelamente, integram também o conselho de administração, na qualidade de Vogais, o Eng.º Duarte Nuno Lopes da Silva, designado pela [Resolução do Conselho de Ministros n.º 61/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2021-163442508), publicada na 1.ª série do Diário da República, n.º 95, de 17 de maio de 2021, e, mais recentemente, desde 25 de janeiro de 2025, o Dr. Pedro Miguel Sirgado Pisco dos Santos, designado pela [Resolução do Conselho de Ministros n.º 12/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2025-904742814), publicada na 1.ª série do Diário da República, n.º 17, de 24 de janeiro de 2025.
+Paralelamente, integram também o conselho de administração, na qualidade de Vogais, o Eng.º [nome], designado pela [Resolução do Conselho de Ministros n.º 61/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2021-163442508), publicada na 1.ª série do Diário da República, n.º 95, de 17 de maio de 2021, e, mais recentemente, desde 25 de janeiro de 2025, o Dr. [nome], designado pela [Resolução do Conselho de Ministros n.º 12/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2025-904742814), publicada na 1.ª série do Diário da República, n.º 17, de 24 de janeiro de 2025.
 
 Desta forma, e em consequência da recente alteração da composição do referido órgão de administração da ANAC, com a designação de um terceiro administrador, afigura-se necessário proceder à redistribuição dos vários pelouros correspondentes às diversas áreas de atuação da Autoridade Nacional da Aviação Civil e alterar, consequentemente, a delegação de poderes do Conselho de Administração nos seus membros.
 
@@ -144,7 +146,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 1.1.6 - A Encarregada de Proteção de Dados (EPD).
 
-1.2 - Ao Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva:
+1.2 - Ao Vogal do Conselho de Administração, Eng.º [nome]:
 
 1.2.1 - A Direção de Conformidade e Controlo de Gestão (DCC);
 
@@ -160,7 +162,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 1.2.7 - O Responsável de Cibersegurança Interna (RCI).
 
-1.3 - Ao Vogal do Conselho de Administração, Dr. Pedro Miguel Sirgado Pisco dos Santos:
+1.3 - Ao Vogal do Conselho de Administração, Dr. [nome]:
 
 1.3.1 - A Direção Jurídica (DJU);
 
@@ -174,13 +176,13 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 1.3.6 - O Gabinete de Recursos Humanos (GRH).
 
-1.4 - Na ausência ou impedimento da Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata, as competências nesta delegadas pelo Conselho de Administração têm-se por delegadas no Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva.
+1.4 - Na ausência ou impedimento da Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata, as competências nesta delegadas pelo Conselho de Administração têm-se por delegadas no Vogal do Conselho de Administração, Eng.º [nome].
 
-1.5 - Na ausência ou impedimento do Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva, as competências nele delegadas têm-se por delegadas na Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata.
+1.5 - Na ausência ou impedimento do Vogal do Conselho de Administração, Eng.º [nome], as competências nele delegadas têm-se por delegadas na Presidente do Conselho de Administração, Dr.ª Ana Cristina Rodrigues Vieira da Mata.
 
-1.6 - Na ausência ou impedimento da Presidente do Conselho de Administração Dr.ª Ana Cristina Rodrigues Vieira da Mata, e do Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva, as competências nestes delegadas têm-se por delegadas na Vogal do Conselho de Administração, Dr. Pedro Miguel Sirgado Pisco dos Santos.
+1.6 - Na ausência ou impedimento da Presidente do Conselho de Administração Dr.ª Ana Cristina Rodrigues Vieira da Mata, e do Vogal do Conselho de Administração, Eng.º [nome], as competências nestes delegadas têm-se por delegadas na Vogal do Conselho de Administração, Dr. [nome].
 
-1.7 - Na ausência ou impedimento do Vogal do Conselho de Administração, Dr. Pedro Miguel Sirgado Pisco dos Santos, as competências neste delegadas têm-se por delegadas em qualquer um dos outros membros do Conselho de Administração.
+1.7 - Na ausência ou impedimento do Vogal do Conselho de Administração, Dr. [nome], as competências neste delegadas têm-se por delegadas em qualquer um dos outros membros do Conselho de Administração.
 
 2 - O Conselho de Administração delibera delegar nos seus membros as seguintes competências:
 
@@ -240,7 +242,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 2.6 - As competências enunciadas nos pontos 2.3.1, 2.3.2, 2.4.3 a 2.4.9 e 2.5.1 podem ser subdelegadas nos dirigentes ou nos trabalhadores das respetivas áreas.
 
-3 - No Vogal do Conselho de Administração, Eng.º Duarte Nuno Lopes da Silva:
+3 - No Vogal do Conselho de Administração, Eng.º [nome]:
 
 3.1 - Na área de gestão geral:
 
@@ -288,7 +290,7 @@ Assim, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 49.º, todos do C
 
 3.5 - As competências enunciadas nos pontos 3.2, 3.3.3 a 3.3.9 e 3.4 podem ser subdelegadas nos dirigentes ou nos trabalhadores das respetivas áreas.
 
-4 - Na Vogal do Conselho de Administração, Dr. Pedro Miguel Sirgado Pisco dos Santos:
+4 - Na Vogal do Conselho de Administração, Dr. [nome]:
 
 4.1 - Na área de gestão geral:
 

@@ -4,8 +4,7 @@ id: pt:dre:890791821:por
 title: Declaração de Retificação n.º 850/2024/2
 short_title: null
 summary: Retifica o Despacho n.º 11635/2024, de 2 de outubro, que designa, em regime de substituição, em cargo de direção
-  intermédia de 1.º grau, no cargo de diretora de serviços de Gestão de Recursos Humanos e Formação, a mestre Maria Helena
-  Ferreira de Morais Pires.
+  intermédia de 1.º grau, no cargo de diretora de serviços de Gestão de Recursos Humanos e Formação, a mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +85,15 @@ validation:
 
 # Declaração de Retificação n.º 850/2024/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 11635/2024, de 2 de outubro, que designa, em regime de substituição, em cargo de direção intermédia de 1.º grau, no cargo de diretora de serviços de Gestão de Recursos Humanos e Formação, a mestre Maria Helena Ferreira de Morais Pires, publicado no Diário da República, 2.ª série, n.º 191, de 2 de outubro de 2024, procede-se à sua retificação, nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 11635/2024, de 2 de outubro, que designa, em regime de substituição, em cargo de direção intermédia de 1.º grau, no cargo de diretora de serviços de Gestão de Recursos Humanos e Formação, a mestre [nome], publicado no Diário da República, 2.ª série, n.º 191, de 2 de outubro de 2024, procede-se à sua retificação, nos seguintes termos:
 
 Onde se lê:
 
-"Considerando que a mestre Maria Helena Ferreira de Morais Pires, docente do Agrupamento de Escolas Artur Gonçalves, em Torres Novas, preenche os requisitos legais e possui o perfil e a necessária experiência e aptidão técnica para o exercício das funções inerentes ao cargo em apreço, conforme síntese curricular anexa:"
+"Considerando que a mestre [nome], docente do Agrupamento de Escolas [nome], em Torres Novas, preenche os requisitos legais e possui o perfil e a necessária experiência e aptidão técnica para o exercício das funções inerentes ao cargo em apreço, conforme síntese curricular anexa:"
 
 deve ler-se:
 
-"Considerando que a mestre Maria Helena Ferreira de Morais Pires, docente do Agrupamento de Escolas Templários, em Tomar, preenche os requisitos legais e possui o perfil e a necessária experiência e aptidão técnica para o exercício das funções inerentes ao cargo em apreço, conforme síntese curricular anexa:"
+"Considerando que a mestre [nome], docente do Agrupamento de Escolas Templários, em Tomar, preenche os requisitos legais e possui o perfil e a necessária experiência e aptidão técnica para o exercício das funções inerentes ao cargo em apreço, conforme síntese curricular anexa:"
 
 4 de outubro de 2024. - A Diretora-Geral, Maria Luísa Gaspar do Pranto Lopes de Oliveira.
 

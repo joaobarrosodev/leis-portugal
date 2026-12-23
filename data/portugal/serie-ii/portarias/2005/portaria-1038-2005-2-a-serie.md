@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1038/2005 (2.ª série)
 
-Portaria n.º 1038/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o 23388, primeiro-tenente da classe de engenheiros navais Carlos Manuel Ribeiro Gonçalves (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2005, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, ficando na situação de supranumerário ao quadro de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado Estatuto, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 1038/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o [número], primeiro-tenente da classe de engenheiros navais [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2005, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, ficando na situação de supranumerário ao quadro de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do 20588, capitão-tenente da classe de engenheiros navais Rui Manuel Simões Sousa, e à direita do 22788, capitão-tenente da classe de engenheiros navais João Paulo Sardo Carapinha.
+Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do [número], capitão-tenente da classe de engenheiros navais [nome], e à direita do [número], capitão-tenente da classe de engenheiros navais [nome].
 
 18 de Outubro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

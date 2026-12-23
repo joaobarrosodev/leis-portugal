@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 123/2000 (2.ª série) - AP
 
-Edital n.º 123/2000 (2.ª série) - AP. - Dr. Hélio Fausto Moita dos Santos Fresco, vice-presidente da Câmara Municipal do concelho de São Pedro do Sul:
+Edital n.º 123/2000 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal do concelho de São Pedro do Sul:
 
 Torna público que, em cumprimento da deliberação desta Câmara Municipal de 9 de Novembro de 1999 e de 28 de Dezembro de 1999, bem como da deliberação da Assembleia Municipal de 30 de Dezembro de 1999, foi aprovada a alteração e actualização do artigo 31.º, ponto 5, secção II, capítulo VI, da Tabela de Taxas e Licenças e a rectificação da alínea a) do artigo 62.º, secção II, capítulo XIV, da referida Tabela, as quais entram em vigor 15 dias após a sua publicação no Diário da República e cujo teor se passa a transcrever:
 

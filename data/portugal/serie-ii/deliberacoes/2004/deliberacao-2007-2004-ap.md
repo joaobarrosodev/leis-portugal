@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Deliberação n.º 2007/2004 - AP. - Por despacho do vogal executivo de 22 de Setembro de 2004:
 
-Dr. Pedro Manuel Godinho Azancot de Menezes, assistente de urologia do Hospital de Reynaldo dos Santos - autorizada acumulação de funções com o Centro Hospitalar de Lisboa (Zona Central), Hospitais Capuchos/Desterro em doze horas semanais, a partir de 15 de Setembro de 2004.
+Dr. [nome], assistente de urologia do Hospital de Reynaldo dos Santos - autorizada acumulação de funções com o Centro Hospitalar de Lisboa (Zona Central), Hospitais Capuchos/Desterro em doze horas semanais, a partir de 15 de Setembro de 2004.
 
 29 de Setembro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

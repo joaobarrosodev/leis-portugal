@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1234,6 +1236,6 @@ Ao abrigo das competências regulamentares da ERSE, é revogado o Regulamento de
 
 3 - A regulamentação que integra os documentos previstos no presente regulamento, já aprovados pela ERSE, mantém-se em vigor até à aprovação de novos documentos que os venham substituir, devendo-se, na sua aplicação, ter em conta as disposições do presente regulamento.
 
-30 de março de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+30 de março de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 314122328

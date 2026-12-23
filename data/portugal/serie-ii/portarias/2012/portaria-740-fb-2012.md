@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ validation:
 
 # Portaria n.º 740-FB/2012
 
-A Casa de Santa Maria é projeto do arquiteto Raul Lino, e resulta de encomenda de Jorge O'Neill - importante homem de negócios, descendente direto da Real Casa Soberana da Irlanda e Grande Oficial de várias Ordens Portuguesas - que, em Maio de 1902, submete o projeto a licenciamento da Câmara Municipal de Cascais. O local escolhido é a enseada de Santa Marta, entre a fortaleza farol e a ponte do mesmo nome, em local de grande beleza natural e paisagística.
+A Casa de Santa Maria é projeto do arquiteto [nome], e resulta de encomenda de [nome] - importante homem de negócios, descendente direto da Real Casa Soberana da Irlanda e Grande Oficial de várias Ordens Portuguesas - que, em Maio de 1902, submete o projeto a licenciamento da Câmara Municipal de Cascais. O local escolhido é a enseada de Santa Marta, entre a fortaleza farol e a ponte do mesmo nome, em local de grande beleza natural e paisagística.
 
-A Casa de Santa Maria é uma das primeiras obras que Raul Lino projeta após o seu regresso a Portugal, na sequência da sua formação em Inglaterra e Alemanha, e onde explora - à semelhança de outras casas por si projetadas para o concelho de Cascais -, os valores românticos de inspiração "Arts and Crafts" e recebidos do seu "mestre Albrecht Haupt" que passam pela revalorização da cultura nacional, nomeadamente ao nível dos materiais e sistemas construtivos, dos jogos volumétricos e das sequências espaciais, visando a empatia entre obra humana e paisagem, que culmina na "construção do lugar". Esta perspetiva é, à época, profundamente inovadora, pois insurge-se contra um quadro cultural que continuava a privilegiar modelos revivalistas e ecléticos de origem estrangeira.
+A Casa de Santa Maria é uma das primeiras obras que [nome] projeta após o seu regresso a Portugal, na sequência da sua formação em Inglaterra e Alemanha, e onde explora - à semelhança de outras casas por si projetadas para o concelho de Cascais -, os valores românticos de inspiração "Arts and Crafts" e recebidos do seu "mestre [nome]" que passam pela revalorização da cultura nacional, nomeadamente ao nível dos materiais e sistemas construtivos, dos jogos volumétricos e das sequências espaciais, visando a empatia entre obra humana e paisagem, que culmina na "construção do lugar". Esta perspetiva é, à época, profundamente inovadora, pois insurge-se contra um quadro cultural que continuava a privilegiar modelos revivalistas e ecléticos de origem estrangeira.
 
-Estes valores estão refletidos na disposição da casa ao longo da enseada, com a fachada principal virada ao mar que, com os seus volumes recortados, enfatiza a vivência física e visual para com a paisagem envolvente. As ampliações de que foi alvo, em 1914 e 1918, esta última por aquisição da casa por parte de José Lino - irmão de Raul Lino -, reforçam a maestria do autor no articular dos diferentes momentos, constituindo por isso um registo particularmente importante para a compreensão da evolução do pensamento do próprio arquiteto.
+Estes valores estão refletidos na disposição da casa ao longo da enseada, com a fachada principal virada ao mar que, com os seus volumes recortados, enfatiza a vivência física e visual para com a paisagem envolvente. As ampliações de que foi alvo, em 1914 e 1918, esta última por aquisição da casa por parte de [nome] - irmão de [nome] -, reforçam a maestria do autor no articular dos diferentes momentos, constituindo por isso um registo particularmente importante para a compreensão da evolução do pensamento do próprio arquiteto.
 
-Acresce a importância do conjunto pelas artes decorativas da autoria do próprio Raul Lino (azulejaria, cantaria, mobiliário, serralharia, pintura mural, têxteis e porcelanas) e dos espólios artísticos (de diferentes épocas e lugares) integrados em obra, nomeadamente os painéis de azulejos de finais do século XVII e um teto de madeira pintado a óleo oriundos de uma antiga capela em Frielas, ambos atribuídos ao mestre António de Oliveira Bernardes.
+Acresce a importância do conjunto pelas artes decorativas da autoria do próprio [nome] (azulejaria, cantaria, mobiliário, serralharia, pintura mural, têxteis e porcelanas) e dos espólios artísticos (de diferentes épocas e lugares) integrados em obra, nomeadamente os painéis de azulejos de finais do século XVII e um teto de madeira pintado a óleo oriundos de uma antiga capela em Frielas, ambos atribuídos ao mestre [nome].
 
 A classificação da Casa de Santa Maria, incluindo o jardim, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: carácter matricial do bem; génio do respetivo criador; valor estético, técnico ou material intrínseco do bem; conceção arquitetónica, urbanística e paisagística.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ validation:
 
 # Portaria n.º 827/2011
 
-O Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP), no âmbito das atribuições de que está incumbido quanto à gestão integrada do financiamento e da Tesouraria do Estado, pretende adquirir os bens e serviços necessários ao upgrade para a versão 7 do Wallstreet Suite e aquisição do módulo TRM Swift para ligação do Wallstreet Suite à plataforma SWIFT.
+O Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP), no âmbito das atribuições de que está incumbido quanto à gestão integrada do financiamento e da Tesouraria do Estado, pretende adquirir os bens e serviços necessários ao upgrade para a versão 7 do [nome] e aquisição do módulo TRM Swift para ligação do [nome] à plataforma SWIFT.
 
-Neste sentido, o despacho n.º 11229/2010 do Ministro de Estado e das Finanças, publicado no Diário da República no dia 9 de Julho de 2010, autorizou a realização da despesa inerente à aquisição, pelo IGCP, dos bens e serviços necessários ao upgrade para a versão 7 do Wallstreet Suite e aquisição do módulo TRM Swift para a ligação do Wallstreet Suite à plataforma SWIFT.
+Neste sentido, o despacho n.º 11229/2010 do Ministro de Estado e das Finanças, publicado no Diário da República no dia 9 de Julho de 2010, autorizou a realização da despesa inerente à aquisição, pelo IGCP, dos bens e serviços necessários ao upgrade para a versão 7 do [nome] e aquisição do módulo TRM Swift para a ligação do [nome] à plataforma SWIFT.
 
 Revela-se agora que, por necessidades de alteração da calendarização deste projecto, a data de início apenas decorrerá no dia 3 de Outubro de 2011, prolongando-se a sua realização até ao ano de 2012, o que motivará a existência de uma despesa orçamental em mais de um ano económico.
 
 Considerando estes pressupostos, e nos termos dos artigos 22.º, n.º 1, do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do artigo 12.º, n.º 1, do [Decreto-Lei n.º 29-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217), de 1 de Março, e do artigo 45.º, n.º 2, da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de Agosto, e no uso da competência delegada na alínea h) do n.º 1 do despacho n.º 12907/2011, publicado na 2.ª série do Diário da República de 28 de Setembro de 2011, determina-se o seguinte:
 
-1 - Fica o IGCP autorizado à repartição dos encargos relativos ao contrato a celebrar com a Wallstreet Systems Sweden AB, relativo à aquisição dos bens e serviços necessários ao upgrade para a versão 7 do Wallstreet Suite e aquisição do módulo TRM Swift para ligação do Wallstreet Suite à plataforma SWIFT, da seguinte forma:
+1 - Fica o IGCP autorizado à repartição dos encargos relativos ao contrato a celebrar com a Wallstreet Systems Sweden AB, relativo à aquisição dos bens e serviços necessários ao upgrade para a versão 7 do [nome] e aquisição do módulo TRM Swift para ligação do [nome] à plataforma SWIFT, da seguinte forma:
 
 Ano económico de 2011 - (euro) 350 000;
 

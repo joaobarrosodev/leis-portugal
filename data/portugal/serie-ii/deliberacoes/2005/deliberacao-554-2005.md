@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 554/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 31 de Março de 2005:
 
-Lucília Conceição Lourenço Alcântara Martins, Maria de Nazaré Antónia Martins Cardoso Paiva e Emília Maria Mendes Martins Preto Santos, técnicas profissionais especialistas do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remuneradas pelo escalão 5, índice 337 - nomeadas na sequência de concurso na categoria de técnico profissional especialista principal, do mesmo quadro de pessoal, remuneradas pelo escalão 5, índice 360, com efeitos a 31 de Março de 2005, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], [nome], técnicas profissionais especialistas do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remuneradas pelo escalão 5, índice 337 - nomeadas na sequência de concurso na categoria de técnico profissional especialista principal, do mesmo quadro de pessoal, remuneradas pelo escalão 5, índice 360, com efeitos a 31 de Março de 2005, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
-Maria Dulce Amaral Bento Araújo, Maria Luísa Salema Leal de Matos, Artur Manuel Augusto Costa Santos e Carlos Alberto Gouveia Duarte Coelho, técnicos profissionais especialistas do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerados pelo escalão 4, índice 316 - nomeados na sequência de concurso na categoria de técnico profissional especialista principal do mesmo quadro de pessoal, remunerados pelo escalão 2, índice 326, com efeitos a 31 de Março de 2005, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], [nome], [nome], técnicos profissionais especialistas do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerados pelo escalão 4, índice 316 - nomeados na sequência de concurso na categoria de técnico profissional especialista principal do mesmo quadro de pessoal, remunerados pelo escalão 2, índice 326, com efeitos a 31 de Março de 2005, considerando-se exonerados dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

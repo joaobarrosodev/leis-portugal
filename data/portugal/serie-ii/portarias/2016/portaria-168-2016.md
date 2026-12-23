@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74616582:por
 title: Portaria n.º 168/2016
 short_title: null
-summary: Prorrogação da Comissão de Serviço do Tenente-Coronel Jorge Manuel dos Reis Gamito Torres
+summary: Prorrogação da Comissão de Serviço do Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 168/2016
 
-Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de fevereiro, e nos termos da [Portaria n.º 496/2013](https://diariodarepublica.pt/dr/detalhe/portaria/496-2013-2433704), de 3 de julho, prorrogar a comissão de serviço do Tenente-coronel (11957487) INF Jorge Manuel dos Reis Gamito Torres, por um período de 273 (duzentos e setenta e três) dias, com início a 25 de outubro de 2016, no cargo de "Oficial de Ligação na Missão Militar junto da OTAN e UE", a fim de desempenhar funções na Missão Permanente de Portugal junto da Organização das Nações Unidas (MPPONU), em Nova Iorque, Estados Unidos da América, para o qual foi nomeado pela [Portaria n.º 707/2013](https://diariodarepublica.pt/dr/detalhe/portaria/707-2013-3238302), de 7 de outubro, publicada no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2013.
+Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de fevereiro, e nos termos da [Portaria n.º 496/2013](https://diariodarepublica.pt/dr/detalhe/portaria/496-2013-2433704), de 3 de julho, prorrogar a comissão de serviço do Tenente-coronel ([número]) INF [nome], por um período de 273 (duzentos e setenta e três) dias, com início a 25 de outubro de 2016, no cargo de "Oficial de Ligação na Missão Militar junto da OTAN e UE", a fim de desempenhar funções na Missão Permanente de Portugal junto da Organização das Nações Unidas (MPPONU), em Nova Iorque, Estados Unidos da América, para o qual foi nomeado pela [Portaria n.º 707/2013](https://diariodarepublica.pt/dr/detalhe/portaria/707-2013-3238302), de 7 de outubro, publicada no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2013.
 
 11 de maio de 2016. - O Ministro dos Negócios Estrangeiros, Augusto Ernesto Santos Silva. - O Ministro da Defesa Nacional, José Alberto de Azeredo Ferreira Lopes.
 

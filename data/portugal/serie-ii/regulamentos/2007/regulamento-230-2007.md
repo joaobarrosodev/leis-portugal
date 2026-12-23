@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Regulamento da Casa do Ambiente e do Cidadão
 
 2 - Reserva das instalações:
 
-2.1 - A utilização das instalações é precedida por um pedido de reserva, em modelo próprio, dirigido com, pelo menos, 10 dias de antecedência, através de correio, fax ou por mensagem de correio electrónico à Secretaria-Geral do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Direcção de Serviços de Documentação, Comunicação e Relações Públicas, Rua de O Século, 51, 3.º, 1200-433 Lisboa; telefone: 213231516; fax: 213231571; correio electrónico: relacoes.publicasgsg.maotdr.gov.pt.
+2.1 - A utilização das instalações é precedida por um pedido de reserva, em modelo próprio, dirigido com, pelo menos, 10 dias de antecedência, através de correio, fax ou por mensagem de correio electrónico à Secretaria-Geral do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Direcção de Serviços de Documentação, Comunicação e Relações Públicas, Rua de O Século, 51, 3.º, 1200-433 Lisboa; telefone: [número]; fax: [número]; correio electrónico: relacoes.publicasgsg.maotdr.gov.pt.
 
 2.2 - O modelo referido no número anterior poderá ser obtido na Direcção de Serviços de Documentação, Comunicação e Relações Públicas ou no sítio da Secretaria-Geral do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional.
 

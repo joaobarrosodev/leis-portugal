@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Declaração de rectificação n.º 712/2011
 
 Por meu despacho de 30 de Março de 2011, foi alterado o júri do procedimento concursal comum para recrutamento de 14 postos de trabalho na carreira/categoria de assistente técnico, constantes do mapa de pessoal da Autoridade para as Condições do Trabalho, na modalidade de contrato em funções públicas por tempo indeterminado, publicado pelo aviso n.º 224/2010 no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a pp. 386 a 388, que passa a ter a seguinte constituição:
 
-Presidente - Ana Paula Carvalho Oliveira Serrano Faria Marques, técnica superior.
+Presidente - [nome], técnica superior.
 
-1.º vogal efectivo - Fernanda Maria Soares Jorge Mendes da Silva, assistente técnica, que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - [nome], assistente técnica, que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo - Maria Clara Gomes Sousa Santos, assistente técnica.
+2.º vogal efectivo - [nome], assistente técnica.
 
-1.º vogal suplente - Isabel Maria Pereira Martins Ventura, assistente técnica.
+1.º vogal suplente - [nome], assistente técnica.
 
-2.º vogal suplente - Paulo Alexandre Cunha Lopes, assistente técnico.
+2.º vogal suplente - [nome], assistente técnico.
 
 5 de Abril de 2011. - O Inspector-Geral do Trabalho, José Luís Forte.
 

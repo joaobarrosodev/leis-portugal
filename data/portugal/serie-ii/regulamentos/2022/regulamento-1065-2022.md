@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -457,7 +459,7 @@ g) Curriculum Vitae (obrigatório para titulares de um curso de especialização
 
 a) Cópia do documento de identificação;
 
-b) Ficha ENES comprovativa de realização de exames nacionais do ensino secundário correspondentes às provas de ingresso fixadas para o ciclo de estudos a que se candidata, e ter nota mínima (obrigatório, com exceção de candidatos estrangeiros);
+b) [nome] comprovativa de realização de exames nacionais do ensino secundário correspondentes às provas de ingresso fixadas para o ciclo de estudos a que se candidata, e ter nota mínima (obrigatório, com exceção de candidatos estrangeiros);
 
 c) Certidão de habilitações do ensino secundário, descriminada por 10.º, 11.º e 12.º anos;
 

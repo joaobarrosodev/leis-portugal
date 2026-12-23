@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Alteração do Regulamento do licenciamento de atividades diversas da Freguesia de Poiares (Santo André)
 
-Cristina Bela Esteves, Presidente da Junta de Freguesia de Poiares (Santo André), concelho de Vila Nova de Poiares:
+[nome], Presidente da Junta de Freguesia de Poiares (Santo André), concelho de Vila Nova de Poiares:
 
 Torna público que, a Assembleia de Freguesia de Poiares (Santo André), pela deliberação de 16 de junho de 2021, sob proposta da Junta de Freguesia de Poiares (Santo André), aprovou por unanimidade a Alteração do Regulamento do licenciamento de atividades diversas da Freguesia de Poiares (Santo André), aprovada em reunião do órgão executivo em 9 de abril de 2021 e tendo sido objeto de consulta pública através de afixação nos lugares públicos do Edital n.º 06/2021, datado 16 de abril, bem como na sua divulgação através da página eletrónica da Junta de Freguesia, https://fpsa.pt/.
 

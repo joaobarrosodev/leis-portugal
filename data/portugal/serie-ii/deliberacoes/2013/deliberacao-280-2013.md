@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2016741:por
 title: Deliberação n.º 280/2013
 short_title: null
-summary: Cessação da nomeação em regime de substituição de Ana Maria Bernardo Amaral do cargo de diretora do Núcleo de Infância
-  e Juventude, da Unidade de Desenvolvimento Social e Programas, do Centro Distrital de Coimbra
+summary: Cessação da nomeação em regime de substituição de [nome] do cargo de diretora do Núcleo de Infância e Juventude,
+  da Unidade de Desenvolvimento Social e Programas, do Centro Distrital de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 280/2013
 
-Através da Deliberação n.º 168/12, de 18 de setembro de 2012, foi nomeada, em regime de substituição, Ana Maria Bernardo Amaral, para o cargo de Diretora do Núcleo de Infância e Juventude, da Unidade de Desenvolvimento Social e Programas, do Centro Distrital de Coimbra, com efeitos a 24 de setembro de 2012.
+Através da Deliberação n.º 168/12, de 18 de setembro de 2012, foi nomeada, em regime de substituição, [nome], para o cargo de Diretora do Núcleo de Infância e Juventude, da Unidade de Desenvolvimento Social e Programas, do Centro Distrital de Coimbra, com efeitos a 24 de setembro de 2012.
 
 Através de requerimento, veio a trabalhadora apresentar o pedido de cessação da respetiva comissão de serviço. O referido requerimento mereceu a concordância do Diretor de Segurança Social do Centro Distrital de Coimbra.
 

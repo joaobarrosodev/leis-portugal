@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Declaração de rectificação n.º 1633/2009
 
 Nomeação para desempenho de funções de Professor Titular
 
-Maria Margarida Ferreira Silva, Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas Joaquim Inácio Cruz Sobral, avisa que por ter saído com inexactidão o despacho (extracto) n.º 13624/2009 de 12 de Junho de 2009, publicado no Diário da República, 2.ª série, n.º 112, de 12 de Junho, rectifica-se que onde se lê "Ana Paula", deve ler-se " Ana Paula Fernandes Santos Pinto"
+Maria Margarida Ferreira Silva, Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas [nome], avisa que por ter saído com inexactidão o despacho (extracto) n.º 13624/2009 de 12 de Junho de 2009, publicado no Diário da República, 2.ª série, n.º 112, de 12 de Junho, rectifica-se que onde se lê "[nome]", deve ler-se " [nome]"
 
 25 de Junho de 2009. - A Presidente da Comissão Administrativa Provisória, Maria Margarida Ferreira Silva.
 

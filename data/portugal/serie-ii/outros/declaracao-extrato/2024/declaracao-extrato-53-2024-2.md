@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Alteração por Adaptação do Plano de Pormenor de São Romão Olhalvas por for
 
 Anabela Graça, Vice-Presidente da Câmara Municipal de Leiria, declara, nos termos do artigo 121.º, n.º 1 alínea b) e n.º 3 do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que por deliberação da Câmara Municipal, de 11 de junho de 2024, foi aprovada a alteração do Plano de Pormenor de São Romão Olhalvas por adaptação ao Plano de Gestão de Risco de Inundações do Vouga, Mondego e Lis aprovado pela [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
-As adaptações contemplam a inclusão das ARPSI - Áreas de Risco Potencial Significativo de Inundação e as normas aplicáveis constantes do Plano de Gestão de Risco de Inundações, e incidem sobre a área do plano que é afetada pelo atravessamento do Rio Lis.
+As adaptações contemplam a inclusão das ARPSI - Áreas de Risco Potencial Significativo de Inundação e as normas aplicáveis constantes do Plano de Gestão de Risco de Inundações, e incidem sobre a área do plano que é afetada pelo atravessamento do [nome].
 
 A adaptação referida abrange o regulamento do plano, alterando os artigos 3.º, 14.º, 15.º e 16.º e aditando os artigos 9.º A,9.º B, 9.ºC, 9.ºD, 9.ºE, 9.ºF, 9.ºG, 9.ºH, 9.ºI, e o desdobramento da Planta de Implantação do plano, com o aditamento da peça gráfica “Planta de implantação - ARPSI - Áreas de Risco Potencial Significativo de Inundação, peça desenhada n.º 30 A”, à esc.1:2000.
 

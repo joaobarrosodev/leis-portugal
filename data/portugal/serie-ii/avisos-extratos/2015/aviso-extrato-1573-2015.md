@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Aviso (extrato) n.º 1573/2015
 
-Em conformidade com o parecer da Comissão de Coordenação e Desenvolvimento Regional (CCDR) do Algarve, de 29/08/2014, emitido na sequência da conferência de serviços relativa à proposta de alteração da delimitação da Reserva Ecológica Nacional (REN) do concelho de Tavira, realizada no dia 29/08/2014, cuja conclusão de sentido favorável é convertida em aprovação definitiva da alteração da delimitação da REN em vigor, conforme disposto no artigo 11.º, n.º 5, do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, alterado e republicado pelo [Decreto-Lei n.º 239/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), de 2 de novembro, com a redação introduzida no artigo 20.º, n.os 4 e 5, pelo [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, procede-se à publicação da alteração da delimitação da REN de Tavira, aprovada pela Resolução do Conselho de Ministros n.º 20/1997, de 8 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 84/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/84-2007-635866), de 25 de junho, e pela [Resolução do Conselho de Ministros n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-2008-248500), de 21 de janeiro.
+Em conformidade com o parecer da Comissão de Coordenação e Desenvolvimento Regional (CCDR) do Algarve, de 29/08/2014, emitido na sequência da conferência de serviços relativa à proposta de alteração da delimitação da Reserva Ecológica Nacional (REN) do concelho de Tavira, realizada no dia 29/08/2014, cuja conclusão de sentido favorável é convertida em aprovação definitiva da alteração da delimitação da REN em vigor, conforme disposto no artigo 11.º, n.º 5, do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, alterado e republicado pelo [Decreto-Lei n.º 239/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), de 2 de novembro, com a redação introduzida no artigo 20.º, n.os 4 e 5, pelo [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho, procede-se à publicação da alteração da delimitação da [nome], aprovada pela Resolução do Conselho de Ministros n.º 20/1997, de 8 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 84/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/84-2007-635866), de 25 de junho, e pela [Resolução do Conselho de Ministros n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-2008-248500), de 21 de janeiro.
 
 A alteração da delimitação da REN municipal de Tavira, ilustrada na carta anexa à presente publicação e tendo como objetivo a instalação de um projeto agrícola para produção de frutos vermelhos, é efetuada ao abrigo do disposto no artigo 16.º do Regime Jurídico da REN, tendo-se seguido o procedimento previsto nos artigos 10.º e 11.º do mesmo regime jurídico.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ validation:
 
 Portaria n.º 1525/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP do serviço de administração militar e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP AL (07858197) Luís Filipe Queirós Correia - HMR 2 - 14,97.
+ASP AL ([número]) [nome] - HMR 2 - 14,97.
 
-ASP AL (11406897) Margarida Maria Rodrigues dos Santos - EPAM - 13,76.
+ASP AL ([número]) [nome] - EPAM - 13,76.
 
-ASP AL (00898797) Urbano Teixeira Correia - CF/ZMM - 13,50.
+ASP AL ([número]) Urbano [nome] - CF/ZMM - 13,50.
 
-ASP AL (10799397) Nuno Salvador Vicente Pedro - DST - 13,37.
+ASP AL ([número]) [nome] - DST - 13,37.
 
-ASP AL (15784797) João Carlos Alves Batista - EPAM - 13,12.
+ASP AL ([número]) [nome] - EPAM - 13,12.
 
-ASP AL (15510995) Nuno Miguel de Sousa Gomes - EPAM - 12,77.
+ASP AL ([número]) [nome] - EPAM - 12,77.
 
-ASP AL (14086195) Tiago Miguel Velhuco Alves Simenta - EPA - 12,63.
+ASP AL ([número]) [nome] - EPA - 12,63.
 
-ASP AL (09503796) Vânia Dalida da Silva Santos - CM - 12,61.
+ASP AL ([número]) [nome] - CM - 12,61.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

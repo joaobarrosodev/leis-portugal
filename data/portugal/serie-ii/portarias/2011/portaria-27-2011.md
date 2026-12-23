@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262961:por
 title: Portaria n.º 27/2011
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TABST 057373-G, Luís Augusto Padinha Infante
+summary: Promoção ao posto de TCOR do MAJ TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TABST
 
 Tenente-coronel:
 
-MAJ TABST Q 057373-G, Luís Augusto Padinha Infante, AFA
+MAJ TABST Q [número], [nome], AFA
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST 045237-J, António Jorge Lopes de Oliveira, verificada em 21DEZ2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST [número], [nome], verificada em 21DEZ2010.
 
 Conta a antiguidade e os efeitos administrativos desde 21DEZ2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204128638

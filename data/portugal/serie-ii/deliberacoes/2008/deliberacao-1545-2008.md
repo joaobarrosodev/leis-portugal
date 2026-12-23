@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Por deliberações do Conselho de Administração do Centro Hospitalar de Vila N
 
 Nomeados Enfermeiros Especialistas em Médico-Cirúrgica, com efeitos a 08/05/2007
 
-Maria Clara da Silva Gonçalves Rodrigues da Silva, 4.º escalão índice 190.
+[nome], 4.º escalão índice 190.
 
-Maria Manuela Correia Barros, 3.º escalão índice 175.
+[nome], 3.º escalão índice 175.
 
-Judite Cristina Moreira Pacheco, 4.º escalão índice 190.
+[nome], 4.º escalão índice 190.
 
-Isabel Correia Gomes, 3.º escalão índice 175.
+[nome], 3.º escalão índice 175.
 
-Olinda Rosa Barbosa Alves Pereira, 3.º escalão índice 175.
+[nome], 3.º escalão índice 175.
 
-Maria de Fátima da Costa Sena Afonso, 4.º escalão índice 190.
+[nome], 4.º escalão índice 190.
 
-Domingos Ferreira Leal, 1.º escalão índice 153.
+[nome], 1.º escalão índice 153.
 
-Melanie Machado Andrade, 1.º escalão índice 153.
+[nome], 1.º escalão índice 153.
 
-Rosa Maria Fernandes Oliveira, 1.º escalão índice 153.
+[nome], 1.º escalão índice 153.
 
 27 de Maio de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

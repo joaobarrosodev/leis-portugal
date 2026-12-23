@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -335,7 +337,7 @@ i) Organizar e/ou integrar outras ações e projetos de promoção do bem-estar,
 
 1 - O Laboratório de Ensino e Aprendizagem (LEA) tem por missão a melhoria contínua dos processos de ensino/aprendizagem nos cursos abrangendo os três ciclos de estudos e a formação contínua da FEUP, com o objetivo de promover o potencial académico dos estudantes nas suas várias vertentes, com base numa cultura de ensino de excelência.
 
-2 - Ao LEA compete:
+2 - [nome] compete:
 
 a) Acompanhar o estado-da-arte da área de ensino/aprendizagem, com relevância para a FEUP;
 

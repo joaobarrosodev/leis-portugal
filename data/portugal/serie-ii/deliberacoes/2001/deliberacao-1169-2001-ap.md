@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1169/2001 - AP. - Por deliberação do conselho de administração de 5 de Março de 2001 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 27 de Abril de 2001:
 
-Celebrado contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 5 de Março de 2001, com Cristina Isabel Cardoso Pinto para exercer as funções correspondentes à categoria de técnica superior de 2.ª classe, ramo de farmácia da carreira de pessoal técnico superior.
+Celebrado contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 5 de Março de 2001, com [nome] para exercer as funções correspondentes à categoria de técnica superior de 2.ª classe, ramo de farmácia da carreira de pessoal técnico superior.
 
 29 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

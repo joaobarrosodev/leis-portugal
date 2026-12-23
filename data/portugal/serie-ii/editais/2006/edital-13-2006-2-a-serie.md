@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,10 +140,10 @@ Presidente - Rui Alberto Martins Teixeira, presidente do Instituto Politécnico 
 
 Vogais:
 
-José Luís Pais Ribeiro, professor associado da Faculdade de Psicologia da Universidade do Porto.
+[nome], professor associado da Faculdade de Psicologia da Universidade do Porto.
 
-Maria Alice Martins da Silva Calçada Bastos, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+[nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
-Célia Samarina de Brito Santos, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
 20 de Dezembro de 2005. - O Presidente, Rui Alberto Martins Teixeira.

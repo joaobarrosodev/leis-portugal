@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ b) Negar provimento ao recurso.
 
 Custas pela recorrente, fixando-se a taxa de justiça em 25 unidades de conta, ponderados os critérios referidos no artigo 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 4 de outubro (artigo 6.º, n.º 1, do mesmo diploma).
 
-Lisboa, 31 de maio de 2017. - Pedro Machete - Fernando Vaz Ventura - Catarina Sarmento e Castro - Lino Rodrigues Ribeiro (vencido conforme declaração anexa) - Manuel da Costa Andrade.
+Lisboa, 31 de maio de 2017. - [nome] - [nome] - [nome] - [nome] (vencido conforme declaração anexa) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional
 

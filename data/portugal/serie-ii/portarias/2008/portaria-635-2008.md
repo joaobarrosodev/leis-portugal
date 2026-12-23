@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2923774:por
 title: Portaria n.º 635/2008
 short_title: null
-summary: Promoção ao posto de ASPOF de vários ASPOFG RHL-OFI
+summary: Promoção ao posto de ASPOF de vários [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,32 +96,32 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 RHL-OFI:
 
-ASPOFGRHL-OFI 135689 F, Catarina Inês Canhoto Valério, SJD
+ASPOFGRHL-OFI [número] F, [nome], SJD
 
-ASPOFG RHL-OFI 135668 C, Sónia Margarida Gonçalves de Oliveira, CZAA
+[nome] [número] C, [nome], CZAA
 
-ASPOFG RHL-OFI 135669 A, Michelle Rêgo Pereira, CRM
+[nome] [número] A, [nome], CRM
 
-ASPOFG RHL-OFI 135687 K, Maria Dulce Alves Martins, CFMTFA
+[nome] [número] K, [nome], CFMTFA
 
-ASPOFG RHL-OFI 135675 F, Joana Morais De Azevedo Teixeira, CLAFA
+[nome] [número] F, [nome] De [nome], CLAFA
 
-ASPOFG RHL-OFI 135676 D, Raquel Ribeiro Cardoso Vieira, CZAA
+[nome] [número] D, [nome], CZAA
 
-ASPOFG RHL-OFI 135673 K, Sílvia Patricia Pereira Estevão, AFA
+[nome] [número] K, [nome], AFA
 
-ASPOFG RHL-OFI 135598 J, Carlos Alberto Ventura Belindro, CPSIFA
+[nome] [número] J, [nome], CPSIFA
 
-ASPOFG RHL-OFI 135670 E, David Manuel Ferreira Cavaco, CZAA
+[nome] [número] E, [nome], CZAA
 
-ASPOFG RHL-OFI 135671 C, Eliana Catarina Guedes Ribeiro, CRM
+[nome] [número] C, [nome], CRM
 
-ASPOFG RHL-OFI 135672 A, Emílio Alexandre Monteiro Alves, CRM
+[nome] [número] A, [nome], CRM
 
-ASPOFG RHL-OFI 135674 H, João Pedro Branco de Almeida da Silva Alves, SDFA
+[nome] [número] H, [nome], SDFA
 
-ASPOFG RHL-OFI 135688 H, Sílvia Manuela Marques Torres, CZAA
+[nome] [número] H, [nome], CZAA
 
 Contam a antiguidade e os efeitos administrativos desde 01DEZ07.
 
-14 de Maio de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+14 de Maio de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

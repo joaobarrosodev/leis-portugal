@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, a Universidade de Aveiro a adquirir o prédio urbano sito na Rua dos Santos Mártires, em Aveiro, composto de rés-do-chão, 1.º e 2.º andares, com a área coberta de 2754 m2, dependência de 890 m2 e quinta de 1304 m2, inscrito na matriz predial urbana da freguesia da Glória sob o artigo 2077, descrito na Conservatória do Registo Predial de Aveiro sob o n.º 00615/210488.
+1 - Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, a Universidade de Aveiro a adquirir o prédio urbano sito na Rua dos Santos Mártires, em Aveiro, composto de rés-do-chão, 1.º e 2.º andares, com a área coberta de 2754 m2, dependência de 890 m2 e quinta de 1304 m2, inscrito na matriz predial urbana da freguesia da Glória sob o artigo [número], descrito na Conservatória do Registo Predial de Aveiro sob o n.º [número].
 
 2 - A aquisição referida no número anterior é feita pelo montante de 405 000 000$00, correspondentes a euro 2 020 131,48, com a dispensa da realização de oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
 

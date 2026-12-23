@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2712/2009
 
-Consultado o processo individual do trabalhador Ricardo José dos Santos Cavaco para efeitos de celebração do contrato de trabalho em funções públicas por tempo indeterminado, na sequência da admissão que foi determinada pelo concurso publicado pelo aviso n.º 13 000-J/2009, no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, constata-se que, por lapso, não foi verificado que o referido trabalhador não reunia um dos requisitos necessários para ser admitido ao referido concurso, nomeadamente não ter celebrado contrato com o Ministério da Educação nos anos escolares de 2003-2004 e 2004-2005. Assim sendo, torna-se necessário proceder à anulação desta admissão.
+Consultado o processo individual do trabalhador [nome] para efeitos de celebração do contrato de trabalho em funções públicas por tempo indeterminado, na sequência da admissão que foi determinada pelo concurso publicado pelo aviso n.º 13 000-J/2009, no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, constata-se que, por lapso, não foi verificado que o referido trabalhador não reunia um dos requisitos necessários para ser admitido ao referido concurso, nomeadamente não ter celebrado contrato com o Ministério da Educação nos anos escolares de 2003-2004 e 2004-2005. Assim sendo, torna-se necessário proceder à anulação desta admissão.
 
 Face ao que antecede, determino a anulação desta admissão, e em consequência não se procede à celebração do contrato de trabalho a que este concurso dizia respeito.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 64/2009
 
-Por ter sido publicada incorrectamente na [Rectificação n.º 2335/2008](https://diariodarepublica.pt/dr/detalhe/rectificacao/2335-2008-782441), inserta no Diário da República n.º 207, de 24 de Outubro de 2008, a data de publicação da classificação profissional da docente Maria Leonor Braz Costa Lopes Teixeira, rectifica-se:
+Por ter sido publicada incorrectamente na [Rectificação n.º 2335/2008](https://diariodarepublica.pt/dr/detalhe/rectificacao/2335-2008-782441), inserta no Diário da República n.º 207, de 24 de Outubro de 2008, a data de publicação da classificação profissional da docente [nome], rectifica-se:
 
 Onde se lê: "a classificação profissional publicada no Diário da República, 2.ª série, n.º 8, de 10 de Janeiro de 2008, relativa à profissionalização em serviço realizada no biénio 1995-1997"
 

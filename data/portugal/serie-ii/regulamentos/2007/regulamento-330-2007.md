@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ a) "Área Bruta de Construção (abc)"- Valor numérico, expresso em m2, resulta
 
 b) "Área Máxima de Impermeabilização" (AI) - É o valor máximo permitido, expresso em m2, resultante do somatório da área de implantação das construções de qualquer tipo e das áreas de solos pavimentados com materiais impermeáveis ou que propiciem o mesmo efeito, designadamente em arruamentos, estacionamentos, equipamentos desportivos e logradouros.
 
-c) "Área Edificável" (AE) - área cujo perímetro define o polígono máximo onde se poderão implantar as construções, incluindo os logradouros e as destinadas às infra-estruturas e excluindo designadamente as áreas de REN e RAN.
+c) "Área Edificável" (AE) - área cujo perímetro define o polígono máximo onde se poderão implantar as construções, incluindo os logradouros e as destinadas às infra-estruturas e excluindo designadamente as áreas de [nome].
 
 d) "Área Máxima de implantação" (ATI) - Valor máximo permitido, expresso em m2, do somatório das áreas resultantes da projecção no plano horizontal de todos os edifícios (residenciais e não residenciais), incluindo anexos, mas excluindo varandas e platibandas.
 
@@ -1156,7 +1158,7 @@ Unidades de Alojamento - Moradias:
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 60 unid.
 
@@ -1176,7 +1178,7 @@ Unidades de Alojamento - Apartamentos:
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 150 unid.
 
@@ -1194,7 +1196,7 @@ Serviços - Comércio - Equipamentos:
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 25 unid.
 

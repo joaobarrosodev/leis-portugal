@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1577/2002 - AP. - Por deliberação do conselho de administração de 14 de Fevereiro de 2002:
 
-Célia Maria Silva Marques, Conceição Maria Crespo Seixas da Cruz, Maria João Gonçalves Veloso Santos Pais Alves e Francisco Manuel Martins Coelho - nomeados auxiliares de apoio e vigilância do quadro de pessoal deste Hospital, precedendo concurso, por urgente conveniência de serviço, com efeitos a 14 de Fevereiro de 2002. (Não carecem de visto do Tribunal de Contas.)
+[nome], [nome], [nome] - nomeados auxiliares de apoio e vigilância do quadro de pessoal deste Hospital, precedendo concurso, por urgente conveniência de serviço, com efeitos a 14 de Fevereiro de 2002. (Não carecem de visto do Tribunal de Contas.)
 
 28 de Junho de 2002. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

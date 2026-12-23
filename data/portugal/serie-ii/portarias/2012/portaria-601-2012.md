@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,95 +111,95 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 11 de outubro de 2012, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção, os Alferes em regime de contrato a seguir mencionados:
 
-ALF 05969797 Daniel Alexandre A. Namorado dos Vultos
+ALF [número] [nome]
 
-ALF 00150897 Pedro Miguel Alves Soares
+ALF [número] [nome]
 
-ALF 00811799 Adriano Manuel Pereira Alves
+ALF [número] [nome]
 
-ALF 07618001 Helder Ricardo Meira Alves
+ALF [número] [nome]
 
-ALF 03837097 Ana Luísa Alves Cardoso
+ALF [número] [nome]
 
-ALF 11574700 Jorge Alexandre Dias Ferraz
+ALF [número] [nome]
 
-ALF 08929198 Vítor Fernando Mineiro Brandão Carneiro
+ALF [número] [nome]
 
-ALF 18949199 Ricardo Luis Morais Pinto
+ALF [número] [nome]
 
-ALF 04753798 José Ricardo V. De Carvalho de Castro
+ALF [número] [nome] De [nome]
 
-ALF 09259699 José Manuel Vaqueiro Mendes
+ALF [número] [nome]
 
-ALF 15167899 Luis Miguel Canhoto da Silva
+ALF [número] [nome]
 
-ALF 06315101 Jacinta de Fátima Alves de Faria
+ALF [número] [nome]
 
-ALF 00676598 Patricia Roques da Silveira Cachetas
+ALF [número] [nome]
 
-ALF 19991502 Eurico Gonçalo Guerreiro de Pires Rodrigues
+ALF [número] [nome]
 
-ALF 13968698 Vítor Manuel Figueiredo Dourado
+ALF [número] [nome]
 
-ALF 08766600 José Diogo Chin Correia Pinto
+ALF [número] [nome]
 
-ALF 09758599 Sandra Rute Silva Rodrigues
+ALF [número] [nome]
 
-ALF 03078299 Ana Rita Rafael Perdigão
+ALF [número] [nome]
 
-ALF 01294398 Eufrásia Georgina Neto Correia
+ALF [número] [nome]
 
-ALF 13235400 Edgar Alexandre Piazentim Ferreira Mota Sousa
+ALF [número] [nome]
 
-ALF 15998199 Marco Filipe da Costa Ricardo
+ALF [número] [nome]
 
-ALF 17176999 Pedro Miguel Capela Alves
+ALF [número] [nome]
 
-ALF 00756303 Cindy da Costa Ferreira
+ALF [número] [nome]
 
-ALF 15577097 Filipe Eduardo Machado Silva
+ALF [número] [nome]
 
-ALF 09469701 Nilza Diana de Sousa Oliveira
+ALF [número] [nome]
 
-ALF 13037198 Filipe Xavier Rosa de Oliveira
+ALF [número] [nome]
 
-ALF 07415798 Sara Dias dos Santos
+ALF [número] [nome]
 
-ALF 15979202 José Miguel da Silva Neves
+ALF [número] [nome]
 
-ALF 13902698 Tiago António Lucas Arsénio
+ALF [número] [nome]
 
-ALF 01460098 Carla Isabel Bendito da Silva Inácio
+ALF [número] [nome]
 
-ALF 07710900 Lídia de Jesus Das Neves Gonçalves
+ALF [número] [nome]
 
-ALF 01493602 Vera Isabel da Canhota Escudeiro
+ALF [número] [nome]
 
-ALF 18930102 João Carlos Alves Ramos
+ALF [número] [nome]
 
-ALF 19068597 Joaquim Miguel Cidraes Caldeira Fernandes
+ALF [número] [nome]
 
-ALF 01398499 Tiago Alexandre Canada dos Santos
+ALF [número] [nome]
 
-ALF 04609097 Renato Ercílio de Pinho e Sá
+ALF [número] [nome]
 
-ALF 09617400 Andreia de Jesus Pires Afonso Mendes
+ALF [número] [nome]
 
-ALF 00512998 Vanda Cristina Lourenço Farinha
+ALF [número] [nome]
 
-ALF 01374901 Sandra Catarina da Silva Simões
+ALF [número] [nome]
 
-ALF 12661797 Sílvia Filipe Nogueira
+ALF [número] [nome]
 
-ALF 18534697 Ana Alexandra Ferreira Gaspar
+ALF [número] [nome]
 
-ALF 01712501 Sandra Susete Viamontes Lopes
+ALF [número] [nome]
 
-ALF 00870501 Liliane Amaral Cláudio
+ALF [número] [nome]
 
-ALF 06552401 Julieta Maria Abreu Bacelar de Vasconcelos
+ALF [número] [nome]
 
-ALF 12793200 Rui Miguel Alves Loução
+ALF [número] [nome]
 
 Os referidos oficiais contam a antiguidade do novo posto desde 8 de outubro de 2012, ficando integrados na primeira posição da estrutura remuneratória do posto de Tenente, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

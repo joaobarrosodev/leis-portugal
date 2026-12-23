@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Para os devidos efeitos, declara-se que o Despacho n.º 5976/2024, publicado no 
 
 Onde se lê:
 
-"Carolina Marinho Pereira, para o cargo de assessora financeira;"
+"[nome], para o cargo de assessora financeira;"
 
 deve ler-se:
 
-"Carolina Marinho Pereira, para o cargo de assessora jurídica;"
+"[nome], para o cargo de assessora jurídica;"
 
 28 de maio de 2024. - O Secretário-Geral, Albino de Azevedo Soares.
 

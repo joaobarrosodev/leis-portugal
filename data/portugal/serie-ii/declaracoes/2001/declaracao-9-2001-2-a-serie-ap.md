@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração n.º 9/2001 (2.ª série) - AP. - Por despacho do conselho de admin
 
 Autorizada a prorrogação do regime de horário acrescido, por mais um ano, às seguintes enfermeiras, com efeitos a partir da data a seguir a cada uma indicada:
 
-Maria Belém Oliveira Gonçalves Coimbra - 1 de Fevereiro de 2001.
+[nome] - 1 de Fevereiro de 2001.
 
-Ana Luísa Penicheiro Jesus Correia - 15 de Fevereiro de 2001.
+[nome] - 15 de Fevereiro de 2001.
 
-Maria de Fátima de Loureiro Ribeiro Marques - 15 de Fevereiro de 2001.
+[nome] - 15 de Fevereiro de 2001.
 
-Maria Helena da Encarnação Moreira - 15 de Fevereiro de 2001.
+[nome] - 15 de Fevereiro de 2001.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

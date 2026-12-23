@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 604/2010
 
-Por ter saído com inexactidão o despacho n.º 4736/2010, publicado no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, relativo à divulgação da lista de candidatos admitidos e excluídos ao procedimento concursal comum, publicitado através do aviso n.º 19 208/2009, publicado no Diário da República, 2.ª série, n.º 209, de 28 de Outubro de 2009, rectifica-se que onde se lê «M.ª Luísa Rosário Guerreiro Ramos, [...] e)» deve ler-se «M.ª Luísa Rosário Guerreiro Ramos, [...] b)».
+Por ter saído com inexactidão o despacho n.º 4736/2010, publicado no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, relativo à divulgação da lista de candidatos admitidos e excluídos ao procedimento concursal comum, publicitado através do aviso n.º 19 208/2009, publicado no Diário da República, 2.ª série, n.º 209, de 28 de Outubro de 2009, rectifica-se que onde se lê «M.ª [nome], [...] e)» deve ler-se «M.ª [nome], [...] b)».
 
 17 de Março de 2010. - O Presidente, Paulo Nuno Rodrigues Marques Augusto.
 

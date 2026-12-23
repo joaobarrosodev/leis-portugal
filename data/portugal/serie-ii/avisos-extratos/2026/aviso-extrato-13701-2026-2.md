@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1129395608:por
 title: Aviso (extrato) n.º 13701/2026/2
 short_title: null
-summary: Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Latino Coelho,
-  Lamego, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de
-  técnico superior ― sistemas e tecnologias de informação.
+summary: Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas [nome], Lamego,
+  mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico
+  superior ― sistemas e tecnologias de informação.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 # Aviso (extrato) n.º 13701/2026/2
 
-1 - Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, e do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Diretor do Agrupamento de Escolas Latino Coelho, Lamego, de 25/05/2026, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do dia seguinte à publicação do presente aviso na Bolsa de Emprego Público (www.bep.gov.pt), o procedimento concursal comum para o preenchimento de um posto de trabalho previsto e não ocupado no mapa de pessoal, na carreira e categoria de Técnico Superior - Sistemas e Tecnologias de Informação, na modalidade de relação jurídica de emprego público por tempo indeterminado.
+1 - Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, e do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Diretor do Agrupamento de Escolas [nome], Lamego, de 25/05/2026, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do dia seguinte à publicação do presente aviso na Bolsa de Emprego Público (www.bep.gov.pt), o procedimento concursal comum para o preenchimento de um posto de trabalho previsto e não ocupado no mapa de pessoal, na carreira e categoria de Técnico Superior - Sistemas e Tecnologias de Informação, na modalidade de relação jurídica de emprego público por tempo indeterminado.
 
-2 - Local de trabalho - Agrupamento de Escolas Latino Coelho, Lamego.
+2 - Local de trabalho - Agrupamento de Escolas [nome], Lamego.
 
 3 - Caracterização do posto de trabalho - Exercício de funções executivas, aplicação de boas práticas, métodos e processos, com base em orientações e instruções estabelecidas, de grau médio de complexidade, na área de sistemas e tecnologias de informação, nos termos do [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134); funções exercidas no Agrupamento, visando assegurar o regular funcionamento das infraestruturas tecnológicas, sistemas de informação, equipamentos e redes, garantindo a sua disponibilidade, desempenho e segurança; participação em projetos de desenvolvimento, implementação ou evolução de sistemas e tecnologias de informação, bem como o apoio técnico aos utilizadores; apoio à execução de atividades de gestão, administração, monitorização, manutenção, formação e apoio à utilização de sistemas e tecnologias de informação, garantindo o seu bom funcionamento e a segurança da informação tratada e armazenada por estes.
 
@@ -102,8 +104,8 @@ validation:
 
 5 - Posicionamento remuneratório - 1.ª posição remuneratória, nível remuneratório 16 da Tabela Remuneratória Única (TRU), da carreira e categoria de técnico superior.
 
-6 - O aviso integral do procedimento concursal será publicitado na Bolsa de Emprego Público (BEP) e na página eletrónica institucional do Agrupamento de Escolas Latino Coelho.
+6 - O aviso integral do procedimento concursal será publicitado na Bolsa de Emprego Público (BEP) e na página eletrónica institucional do Agrupamento de Escolas [nome].
 
-25 de maio de 2026. - O Diretor do Agrupamento de Escolas Latino Coelho, Lamego, José António Fernandes Martins Rocha.
+25 de maio de 2026. - O Diretor do Agrupamento de Escolas [nome], Lamego, José António Fernandes Martins Rocha.
 
 320006932

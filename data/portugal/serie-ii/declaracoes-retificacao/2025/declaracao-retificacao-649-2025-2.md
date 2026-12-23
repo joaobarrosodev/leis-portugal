@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter sido publicada informação incorreta no [Aviso (extrato) n.º 16394/202
 
 Onde se lê:
 
-«Maria Otília Faustino Martins Gonçalves, carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.»
+«[nome], carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.»
 
 deve ler-se:
 
-«Maria Otília Faustino Martins Gonçalves, carreira e categoria de assistente operacional, 3.ª posição remuneratória e nível remuneratório n.º 7.»
+«[nome], carreira e categoria de assistente operacional, 3.ª posição remuneratória e nível remuneratório n.º 7.»
 
 10 de julho de 2025. - O Presidente da Junta de Freguesia de Alcantarilha e Pêra, Roberto Nuno Santos Cabrita.
 

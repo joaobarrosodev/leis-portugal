@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1676/2005. - Considerando o disposto no n.º 1 do artigo 25.º dos Estatutos da Universidade de Coimbra e no artigo 33.º do Regulamento da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, o conselho administrativo da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, reunido em sessão de 15 de Maio de 2005, deliberou, nos termos dos artigos 35.º a 42.º do Código do Procedimento Administrativo, delegar a competência para autorização de pagamento de despesas até ao montante de Euro 1000, através do fundo de maneio constituído nos coordenadores dos seguintes projectos:
 
-Unidade n.º 70/94, Prof. Doutor António Marinho Amorim Costa.
+Unidade n.º 70/94, Prof. [nome].
 
-Unidade n.º 313/94, Prof. Doutor Sebastião José Formosinho Sanches Simões.
+Unidade n.º 313/94, Prof. [nome].
 
-Unidade n.º 285/94, Prof. Doutor Luís Filipe Martins Menezes.
+Unidade n.º 285/94, Prof. [nome].
 
-Unidade n.º 283/94, Prof.ª Doutora Cristina Maria Proença Padez.
+Unidade n.º 283/94, Prof.ª [nome].
 
-Projecto Nodeszelos, Prof.ª Doutora Maria da Graça Bontempo Vaz Rasteiro.
+Projecto Nodeszelos, Prof.ª [nome].
 
 Consideram-se ratificados os actos dos coordenadores acima indicados que, no âmbito das matérias atrás referidas, hajam sido praticados entre 1 de Janeiro de 2005 e a data de publicação da presente deliberação.
 

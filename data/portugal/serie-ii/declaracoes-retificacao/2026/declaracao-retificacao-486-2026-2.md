@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,29 +122,29 @@ No n.º 29, onde se lê:
 
 «29 - Composição do júri do procedimento:
 
-Presidente - Ricardo Nuno da Silva Pereira de Melo, Adjunto do Diretor;
+Presidente - [nome], Adjunto do Diretor;
 
-1 - º Vogal efetivo - Zilda Maria Ribeiro Novais de França, Docente do grupo 300, que substituirá o Presidente nas suas ausências e impedimentos;
+1 - º Vogal efetivo - [nome], Docente do grupo 300, que substituirá o Presidente nas suas ausências e impedimentos;
 
-2 - º Vogal efetivo - Ana Paula de Oliveira Simões, Psicóloga;
+2 - º Vogal efetivo - [nome], Psicóloga;
 
-1 - º Vogal suplente - Elisabete de Sousa Moutinho, Docente do grupo 230;
+1 - º Vogal suplente - [nome], Docente do grupo 230;
 
-2 - º Vogal suplente - Maria Odete Gomes da Silva, Coordenadora do Departamento de Educação Especial.»
+2 - º Vogal suplente - [nome], Coordenadora do Departamento de Educação Especial.»
 
 deve ler-se:
 
 «29 - Composição do júri do procedimento:
 
-Presidente - Ana Paula de Oliveira Simões, Psicóloga;
+Presidente - [nome], Psicóloga;
 
-1.º Vogal efetivo - Zilda Maria Ribeiro Novais de França, Docente do grupo 300, que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], Docente do grupo 300, que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Ricardo Nuno da Silva Pereira de Melo, Adjunto do Diretor;
+2.º Vogal efetivo - [nome], Adjunto do Diretor;
 
-1.º Vogal suplente - Elisabete de Sousa Moutinho, Docente do grupo 230;
+1.º Vogal suplente - [nome], Docente do grupo 230;
 
-2.º Vogal suplente - Maria Odete Gomes da Silva, Coordenadora do Departamento de Educação Especial.»
+2.º Vogal suplente - [nome], Coordenadora do Departamento de Educação Especial.»
 
 29 de maio de 2026. - O Diretor, Eugénio Miguel Rosas de Oliveira.
 

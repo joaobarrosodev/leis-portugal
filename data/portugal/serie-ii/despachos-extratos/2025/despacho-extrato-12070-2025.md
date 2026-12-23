@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -115,46 +117,46 @@ Lista 253/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Regiany Paula de Jesus | 29/10/1997 |
-| Everaldo Bezerra da Silva | 12/02/1977 |
-| Thaylon Yuri Soeiro Santana | 03/05/1999 |
-| Leonardo Miranda Teixeira | 21/01/1979 |
-| Uneliton Souto Ferreira | 14/12/1986 |
-| Daria Baranova | 05/04/1983 |
-| Paulo Roberto Silva Sales | 16/10/1978 |
-| Rafaella Silva de Sousa | 11/06/2003 |
-| Victor da Silva Rossi | 25/12/1997 |
-| Adilson da Silva Alves | 16/02/1976 |
-| Leandro Chaves de Abreu | 29/03/1996 |
-| Tiago Pedro da Silva | 31/07/1989 |
-| Icaro Marcel Lopes de Souza | 10/12/1988 |
-| Nathália Xavier Velasco | 15/08/1998 |
-| Marcela Inacio dos Santos | 16/11/1984 |
-| Camila Sales da Silva | 27/11/1986 |
-| Nicolas Zattar Ferraz | 21/12/2005 |
-| Suellen Kretzschmar Rosa | 10/05/1996 |
-| Jeovana Souza Barbosa | 16/01/1982 |
-| Daniel Andrade Moreira | 13/04/1998 |
-| Abdu Seidi | 31/01/1990 |
-| Larissa de Souza Santos | 16/02/1995 |
-| Alyson Moreira Nogueira | 12/12/1996 |
-| Nurian Brandao | 11/02/1994 |
-| Cristofer Lucio de Jesus | 30/01/1986 |
-| Adriana Vital de Albuquerque Santana | 30/07/1980 |
-| Anderson Ferreira da Silva | 07/06/1985 |
-| Matheus Muniz Lacerda | 08/02/1997 |
-| Gabriel Marques Barbosa | 13/02/1996 |
-| Allan Yoshio Suzuki | 03/07/1993 |
-| Ewerton Jose de Almeida | 28/12/1981 |
-| Edval Bernardo Nunes | 17/09/1968 |
-| Angélica Cynara Aurélio Feitosa | 18/11/1983 |
-| Carlos Eduardo dos Santos Pereira | 07/04/1981 |
-| Carla de Freitas Pires | 17/03/1982 |
-| Douglas Souza Soares | 23/01/1982 |
-| Vitoria Costanti do Nascimento | 18/11/2002 |
-| Marília Natália da Silva Almeida | 04/05/1989 |
-| Gean Rodrigo Lopes Antunes | 13/02/1995 |
-| Eduardo Patrik Pereira Peres dos Santos | 04/08/1998 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 > Retificado pelo/a [Declaração de Retificação n.º 478/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/478-2026-1129302338), com efeitos a partir de 2025-10-14.
 

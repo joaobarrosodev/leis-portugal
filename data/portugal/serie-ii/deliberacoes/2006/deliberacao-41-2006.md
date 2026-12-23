@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Alegações:
 
 10 - Informa ainda que o pedido de alteração do capital social do operador, apresentado junto desta AACS, visava colmatar as dificuldades financeiras que eram sentidas, permitindo assim o reinício das emissões.
 
-11 - Importa referir que no âmbito da audiência prévia foi requerida e realizada a audição da testemunha apresentada, Dr. José Augusto Madalena.
+11 - Importa referir que no âmbito da audiência prévia foi requerida e realizada a audição da testemunha apresentada, Dr. [nome].
 
 Apreciação:
 
@@ -153,7 +155,7 @@ A lei consagra uma consequência para a omissão da administração, mas a regra
 
 O acto tácito é, pois, uma ficção legal, estabelecida em benefício exclusivo dos particulares que não são obrigados a impugná-lo, podendo aguardar pela prática do acto expresso. Daí que não resulte caso decidido ou caso resolvido da não impugnação do acto tácito e que a formação deste não desonere a Administração de proferir acto expresso.
 
-Constituindo uma ficção da existência de um acto administrativo para permitir a abertura das vias impugnatórias e a protecção dos direitos e interesses legítimos dos interessados, o acto tácito não poderá prevalecer se a Administração vier a praticar, como está obrigada, um acto expresso, mesmo após o decurso do prazo de formação daquele, sendo através do exercício dos meios impugnatórios contra o acto expresso que os particulares devem efectuar a defesa dos seus direitos e interesses legítimos (cf. o Acórdão do Tribunal Central Administrativo de 6 de Julho de 2000, recurso n.º 4053, Acórdão do Supremo Tribunal Administrativo de 1 de Julho de 1993, in Acórdãos Doutrinais, n.º 389, p. 511, e J. M. Santos Botelho, A. Pires Esteves e J. Cândido de Pinho, in Código do Procedimento Administrativo Anotado, 1992, p. 264). E que, se com a prolação do acto expresso a vontade psicológica da Administração se manifestou, fica vedado o apelo à presunção de vontade em certo sentido quando esta presunção tem apenas uma finalidade muito precisa: dotar os particulares com um instrumento de impugnação de um comportamento omissivo da Administração lesiva dos seus interesses (cf. o citado Acórdão do Supremo Tribunal Administrativo de 1 de Julho de 1993) (cf. o Acórdão do Tribunal Central Administrativo de 19 de Maio de 2005, processo n.º 06190/2002)."
+Constituindo uma ficção da existência de um acto administrativo para permitir a abertura das vias impugnatórias e a protecção dos direitos e interesses legítimos dos interessados, o acto tácito não poderá prevalecer se a Administração vier a praticar, como está obrigada, um acto expresso, mesmo após o decurso do prazo de formação daquele, sendo através do exercício dos meios impugnatórios contra o acto expresso que os particulares devem efectuar a defesa dos seus direitos e interesses legítimos (cf. o Acórdão do Tribunal Central Administrativo de 6 de Julho de 2000, recurso n.º 4053, Acórdão do Supremo Tribunal Administrativo de 1 de Julho de 1993, in Acórdãos Doutrinais, n.º 389, p. 511, e [nome], [nome], in Código do Procedimento Administrativo Anotado, 1992, p. 264). E que, se com a prolação do acto expresso a vontade psicológica da Administração se manifestou, fica vedado o apelo à presunção de vontade em certo sentido quando esta presunção tem apenas uma finalidade muito precisa: dotar os particulares com um instrumento de impugnação de um comportamento omissivo da Administração lesiva dos seus interesses (cf. o citado Acórdão do Supremo Tribunal Administrativo de 1 de Julho de 1993) (cf. o Acórdão do Tribunal Central Administrativo de 19 de Maio de 2005, processo n.º 06190/2002)."
 
 De facto, o artigo 18.º da Lei da Rádio não estabelece qualquer presunção de deferimento tácito, pelo que tal não poderá ser a sua consequência directa, pois, ao contrário do alegado pelo visado, não é o indeferimento tácito que tem de estar expressamente previsto na norma, mas sim o deferimento tácito, como sucede aliás em outros preceitos do diploma em questão, como o supramencionado artigo 17.º c) Relativamente à alegação de furto dos equipamentos do centro emissor. Tal informação foi transmitida em Maio de 2005 à ANACOM, no sentido de justificar a ausência de emissões desde Fevereiro de 2005. Importa salientar que na resposta à audiência prévia, ora em análise, não é referida a data de ocorrência do furto, presumindo-se que se verificou antes de 16 de Fevereiro de 2005, data da primeira monitorização da ANACOM.
 
@@ -183,7 +185,7 @@ Sendo o furto um facto de terceiro, tal, por si só, não desonera o operador do
 
 Assim, ao contrário do que alegado pelo visado, não poderá concluir-se que a ausência de emissões da RVM - Rádio Voz do Minho, Lda., esteja abrangida pela ressalva da alínea a) do artigo 70.º da Lei da Rádio.
 
-d) Audição da testemunha Dr. José Augusto Madelena. - Em 28 de Novembro e mediante requerimento do interessado, foi ouvida a testemunha, na qualidade de director-geral da Rede A, Lda. Importa referir que o depoimento prestado, não sendo conclusivo quanto às demais matérias apresentadas e já supra-referidas, por desconhecimento dos factos pela testemunha, salientou, no entanto, que a RVM - Rádio Voz do Minho, Lda., não dispunha de meios humanos a si afectos, sendo que quaisquer anomalias registadas no decurso da emissão eram comunicadas por técnicos informadores, que estavam ao serviço da Rede A, Lda., no sentido de ser assegurada a sua resolução.
+d) Audição da testemunha Dr. [nome]. - Em 28 de Novembro e mediante requerimento do interessado, foi ouvida a testemunha, na qualidade de director-geral da Rede A, Lda. Importa referir que o depoimento prestado, não sendo conclusivo quanto às demais matérias apresentadas e já supra-referidas, por desconhecimento dos factos pela testemunha, salientou, no entanto, que a RVM - Rádio Voz do Minho, Lda., não dispunha de meios humanos a si afectos, sendo que quaisquer anomalias registadas no decurso da emissão eram comunicadas por técnicos informadores, que estavam ao serviço da Rede A, Lda., no sentido de ser assegurada a sua resolução.
 
 Acrescentou que, pese embora tivesse tido conhecimento da ocorrência do furto, nada mais sabia sobre a matéria, pois à data da sua ocorrência a testemunha não estava ainda em funções, as quais se iniciaram em 2003. De presumir, portanto, que, de acordo com o depoimento prestado, o furto terá ocorrido em data anterior.
 
@@ -193,6 +195,6 @@ Conclusão:
 
 A AACS, no exercício das competências previstas na alínea f) do n.º 3 do artigo 24.º, conjugado com o disposto no artigo 2.º, ambos da [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de Novembro, delibera tornar definitiva a deliberação adoptada em 6 de Outubro de 2005, revogando o alvará de que é titular a RVM - Rádio Voz do Minho, Lda., para o exercício da actividade de radiodifusão no concelho de Paredes de Coura, frequência de 88,9 MHz, por ausência de emissão por período superior a dois meses, nos termos da alínea a) do artigo 70.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro.
 
-Esta deliberação foi aprovada por maioria, com votos de José Garibaldi (relator), Armando Torres Paulo, Sebastião Lima Rego, João Amaral, Carlos Veiga Pereira e José Manuel Mendes e abstenção de Maria de Lurdes Monteiro.
+Esta deliberação foi aprovada por maioria, com votos de [nome] (relator), [nome], [nome], [nome], [nome] e abstenção de [nome].
 
 21 de Dezembro de 2005. - O Presidente, Armando Torres Paulo.

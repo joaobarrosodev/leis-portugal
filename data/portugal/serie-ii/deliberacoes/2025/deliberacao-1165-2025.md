@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nomeação da diretora do Departamento da Mulher, Criança e Adolescente da ULS TS, E. P. E.
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 05/06/2025, e nos termos do estabelecido no artigo 99.º do Capítulo IV, Subsecção III, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, nomeia-se a Sra. Dra. Maria da Conceição Marques Nunes, em regime de comissão de serviço, para o cargo de Diretora do Departamento da Mulher, Criança e Adolescente, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Departamento da Mulher, Criança e Adolescente, aberto por aviso publicado no sítio institucional na Internet (https://www.chts.min-saude.pt/recrutamento/) em 9 de abril de 2025.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 05/06/2025, e nos termos do estabelecido no artigo 99.º do Capítulo IV, Subsecção III, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, nomeia-se a Sra. Dra. [nome], em regime de comissão de serviço, para o cargo de Diretora do Departamento da Mulher, Criança e Adolescente, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Departamento da Mulher, Criança e Adolescente, aberto por aviso publicado no sítio institucional na Internet (https://www.chts.min-saude.pt/recrutamento/) em 9 de abril de 2025.
 
 29 de julho de 2025. - O Presidente do Conselho de Administração, Dr. José Luís Gaspar.
 

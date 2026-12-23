@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Introdução - Considerações gerais
 
 12 - Cumpre explicitar que não assiste razão à concorrente e que o seu esforço argumentativo revela desconhecimento, desde logo, do disposto no artigo 98.º do CPA, que consagra, precisamente, a possibilidade de "o órgão competente para a decisão" solicitar parecer, que, caso não esteja previsto como uma fase do procedimento, é considerado facultativo e não vinculativo. E o mesmo resulta, também, do disposto no artigo 47.º dos Estatutos da ERC (aprovados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de Novembro), que lhe permite encarregar terceiros da realização de estudos ou de pareceres técnicos relativos a matérias abrangidas pelas atribuições que lhe estão cometidas. Como tal, o Conselho Regulador encontra-se evidentemente habilitado, em face dos citados preceitos, a angariar os pareceres externos que considere necessários e úteis à boa decisão.
 
-13 - Por outro lado, não se pode deixar de concordar com a consideração da Telecinco de que o Conselho Regulador da ERC "detém todos os conhecimentos necessários para uma fiel e adequada ponderação sobre os documentos sujeitos à sua cognição" (par. 40). Porém, tal juízo não obsta, contrariamente ao suposto pela concorrente, a que sejam solicitados pareceres sobre questões de indubitável complexidade técnica, cuja análise e ponderação é pressuposto de uma decisão, aqui, aliás, de especial responsabilidade. No presente caso, houve, num primeiro momento, recurso ao Centro de Estudos de Gestão Empresarial da Universidade Nova de Lisboa (CEGE-UNL) e ao Instituto de Engenharia de Sistemas e Computadores do Porto (INESC), instituições especialmente habilitadas para o exercício das tarefas consultivas solicitadas. Para além destes, e tendo sempre presente um princípio pró-concurso, de que, depois, mais se falará, a ERC solicitou ainda, mais recentemente, parecer a um consultor de média, Luís Pinto Enes, relativamente a temáticas suscitadas, essencialmente, pela Pronúncia da ZON II. Por constituírem uma análise especializada, aprofundada e fundamentada sobre as questões objecto de consulta, os pareceres emanados auxiliaram a tomada da decisão do Conselho Regulador. Naturalmente que, vinculando apenas os seus autores, os pareceres não condicionam a avaliação do Conselho, sobretudo no caso de, eventualmente, conterem elementos que não podem, sequer, ser considerados na presente fase concursal.
+13 - Por outro lado, não se pode deixar de concordar com a consideração da Telecinco de que o Conselho Regulador da ERC "detém todos os conhecimentos necessários para uma fiel e adequada ponderação sobre os documentos sujeitos à sua cognição" (par. 40). Porém, tal juízo não obsta, contrariamente ao suposto pela concorrente, a que sejam solicitados pareceres sobre questões de indubitável complexidade técnica, cuja análise e ponderação é pressuposto de uma decisão, aqui, aliás, de especial responsabilidade. No presente caso, houve, num primeiro momento, recurso ao Centro de Estudos de Gestão Empresarial da Universidade Nova de Lisboa (CEGE-UNL) e ao Instituto de Engenharia de Sistemas e Computadores do Porto (INESC), instituições especialmente habilitadas para o exercício das tarefas consultivas solicitadas. Para além destes, e tendo sempre presente um princípio pró-concurso, de que, depois, mais se falará, a ERC solicitou ainda, mais recentemente, parecer a um consultor de média, [nome], relativamente a temáticas suscitadas, essencialmente, pela Pronúncia da ZON II. Por constituírem uma análise especializada, aprofundada e fundamentada sobre as questões objecto de consulta, os pareceres emanados auxiliaram a tomada da decisão do Conselho Regulador. Naturalmente que, vinculando apenas os seus autores, os pareceres não condicionam a avaliação do Conselho, sobretudo no caso de, eventualmente, conterem elementos que não podem, sequer, ser considerados na presente fase concursal.
 
 14 - A concorrente desenvolve, ainda, o argumento de que o parecer do CEGE-UNL "não comporta o alcance que lhe surge imputado na proposta" do Conselho Regulador da ERC (par. 42). Sobre esta ideia, cabe salientar que, não sendo o parecer vinculativo, poderia até o Conselho não seguir o ali explanado - embora, essencialmente, não tenha sido isso o que se verificou. O parecer, solicitado como acto consultivo, representou um contributo para a fundamentação da decisão do Conselho, que não abdicou, por essa via, das suas naturais competências para ponderar e avaliar as propostas das concorrentes. O recurso a um acto consultivo não limita, é bom de ver, as competências de análise do órgão decisório.
 
@@ -184,7 +186,7 @@ g) A regularização da situação fiscal dos candidatos e perante a segurança 
 
 23 - Mal se vê, de facto, como esta apreciação poderia considerar-se suficiente, enquanto cumprimento de um dever do Conselho Regulador, se, porventura, não tivesse natureza substantiva. De todo o modo, é bom notá-lo, e como parâmetro da sua pronúncia, o Conselho Regulador considera que não lhe cabe dar como provadas as exigências que resultem das diferentes condições de admissão a Concurso. Antes, deverá qualificar como satisfatórios (enquanto juízo positivo) os elementos apresentados pelas candidaturas, se e na medida em que permitam encarar como razoável, como plausível, aquilo que expõem e se propõem demonstrar.
 
-24 - Dá-se, assim, como assente que, em caso de dúvida, vale o princípio do "favor" do concurso e dos concorrentes, no seguimento, aliás, do que sustenta a doutrina jus-administrativa (cf., para o efeito, Mário Esteves de Oliveira, Rodrigo Esteves de Oliveira, Concursos e outros Procedimentos de Adjudicação Administrativa, Das Fontes às Garantias, 2.ª reimpressão da edição de 1998, Almedina, Coimbra, 2005, p. 125). E o Conselho também tem noção, na senda do atrás referido, que a decisão de admissão de uma proposta é "um acto ou momento decisivo", a partir do qual os concorrentes "têm direito (e a Administração está comprometida reciprocamente)" a que, entre outras dimensões, "as suas propostas sejam apreciadas e classificadas, segundo os critérios do concurso", e, bem assim, a "impugnar todas as decisões intercalares ou finais que afectem a sua posição no concurso (ou beneficiem a de outrem)" - cf. Mário e Rodrigo Esteves de Oliveira, ob. cit., p. 440.
+24 - Dá-se, assim, como assente que, em caso de dúvida, vale o princípio do "favor" do concurso e dos concorrentes, no seguimento, aliás, do que sustenta a doutrina jus-administrativa (cf., para o efeito, [nome], [nome], Concursos e outros Procedimentos de Adjudicação Administrativa, Das Fontes às Garantias, 2.ª reimpressão da edição de 1998, Almedina, Coimbra, 2005, p. 125). E o Conselho também tem noção, na senda do atrás referido, que a decisão de admissão de uma proposta é "um acto ou momento decisivo", a partir do qual os concorrentes "têm direito (e a Administração está comprometida reciprocamente)" a que, entre outras dimensões, "as suas propostas sejam apreciadas e classificadas, segundo os critérios do concurso", e, bem assim, a "impugnar todas as decisões intercalares ou finais que afectem a sua posição no concurso (ou beneficiem a de outrem)" - cf. [nome], ob. cit., p. 440.
 
 25 - Relativamente às condições de admissão a Concurso que, atrás, se mencionaram como exemplo de situações em que, necessariamente, deve ser realizada uma análise de cariz material ou substantivo, isso significará, mais em concreto, que a demonstração da viabilidade económico-financeira se poderá ter por assente se, razoavelmente (não se exigindo, repete-se, um standard de certeza), os elementos de natureza económico-financeira aduzidos no projecto do concorrente tornarem legítima a convicção de que as expectativas de share, de receitas publicitárias, de merchandising, etc., estão ancoradas numa análise sólida o suficiente. E, no que se refere à suficiência dos recursos humanos e técnicos a afectar ao projecto, a operação de análise do Conselho basear-se-á, mutatis mutandis, no mesmo processo: o confronto entre aqueles recursos e o projecto de televisão que, em concreto, é apresentado por cada concorrente, deverá, a final, justificar uma convicção razoável de adequação, por ampla que seja a latitude com que tal apreciação de razoabilidade é arquitectada.
 
@@ -214,11 +216,11 @@ A.1. Candidatura da Telecinco, S. A
 
 A.1.1. Pedido de candidatura
 
-35 - O pedido de candidatura da concorrente encontra-se formalizado por escrito, datado e assinado pelos seus administradores David Alves Borges e Augusto Torres Boucinha, é dirigido ao Presidente do Conselho Regulador da ERC e dele consta, ainda, a identificação da concorrente e a referência ao Regulamento, satisfazendo as exigências do n.º 1 do artigo 7.º do mesmo Regulamento.
+35 - O pedido de candidatura da concorrente encontra-se formalizado por escrito, datado e assinado pelos seus administradores [nome], é dirigido ao Presidente do Conselho Regulador da ERC e dele consta, ainda, a identificação da concorrente e a referência ao Regulamento, satisfazendo as exigências do n.º 1 do artigo 7.º do mesmo Regulamento.
 
 A.1.2. Declaração do representante com poderes para vincular a concorrente (alínea a) do n.º 1 do artigo 8.º do Regulamento)
 
-36 - A concorrente juntou uma declaração subscrita pelos administradores David Alves Borges e Augusto Torres Boucinha, devidamente reconhecidos com poderes para o acto, assumindo o compromisso de:
+36 - A concorrente juntou uma declaração subscrita pelos administradores [nome], devidamente reconhecidos com poderes para o acto, assumindo o compromisso de:
 
 a) Aceitar as condições do Concurso Público para o licenciamento de um serviço de programas de âmbito nacional, generalista e de acesso não condicionado livre;
 
@@ -294,7 +296,7 @@ A.1.11. Descrição detalhada da actividade televisiva que a concorrente se prop
 
 A.1.12. Declaração da entidade reguladora relativa a serviços de programas já licenciados (alínea l) do n.º 1 do artigo 8.º do Regulamento).
 
-61 - A concorrente, invocando a sua recente constituição, considera-se "manifestamente impossibilitada de apresentar a declaração titulada em seu nome prevista na alínea l) do n.º 1 do artigo 8.º do (...) Regulamento". Junta, pois, uma declaração, sob compromisso de honra, assinada pelos administradores David Alves Borges e Augusto Torres Boucinha, com bastantes poderes para o acto, a qual teria cabimento em face do disposto no n.º 7 do artigo 8.º do Regulamento, nos seguintes termos:
+61 - A concorrente, invocando a sua recente constituição, considera-se "manifestamente impossibilitada de apresentar a declaração titulada em seu nome prevista na alínea l) do n.º 1 do artigo 8.º do (...) Regulamento". Junta, pois, uma declaração, sob compromisso de honra, assinada pelos administradores [nome], com bastantes poderes para o acto, a qual teria cabimento em face do disposto no n.º 7 do artigo 8.º do Regulamento, nos seguintes termos:
 
 "(...) tendo por referência cada um dos serviços de programas difundidos por via hertziana terrestre assume a observância:
 
@@ -306,7 +308,7 @@ A.1.12. Declaração da entidade reguladora relativa a serviços de programas j�
 
 A.1.13. Declaração relativa à conformidade das cópias apresentadas com os originais e aceitação da sua prevalência (alínea m) do n.º 1 do artigo 8.º do Regulamento)
 
-63 - A concorrente cumpre o estabelecido na alínea m) do n.º 1 do artigo 8.º do Regulamento, apresentando declaração em conformidade, assinada pelos administradores David Alves Borges e Augusto Torres Boucinha.
+63 - A concorrente cumpre o estabelecido na alínea m) do n.º 1 do artigo 8.º do Regulamento, apresentando declaração em conformidade, assinada pelos administradores [nome].
 
 A.1.14. Outros elementos que a concorrente considere relevantes para a apreciação da candidatura (alínea n) do n.º 1 do artigo 8.º do Regulamento)
 
@@ -434,13 +436,13 @@ Passa-se a analisar, de seguida, a candidatura da ZON II, sendo de anotar que se
 
 A.2.1. Pedido de candidatura
 
-121 - O pedido de candidatura da concorrente encontra-se formalizado por escrito, datado e assinado por Rodrigo Costa e José Pereira da Costa, respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, é dirigido ao Presidente do Conselho Regulador da ERC e dele consta ainda a identificação da concorrente e a referência ao Regulamento do Concurso, satisfazendo as exigências do n.º 1 do artigo 7.º do mesmo Regulamento.
+121 - O pedido de candidatura da concorrente encontra-se formalizado por escrito, datado e assinado por [nome], respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, é dirigido ao Presidente do Conselho Regulador da ERC e dele consta ainda a identificação da concorrente e a referência ao Regulamento do Concurso, satisfazendo as exigências do n.º 1 do artigo 7.º do mesmo Regulamento.
 
 122 - Como particularidade do pedido, assinale-se a circunstância de ser elencado um conjunto de factores, nas páginas 4 e 5 do documento, numerados de 1 a 5, cuja verificação é considerada crítica pela própria concorrente. Em nenhuma passagem se refere que esses "factores" podem constituir um modo de condicionar as propostas apresentadas, o que poderia significar uma situação de exclusão da candidatura. Não estando esses "factores" identificados pela própria concorrente como propostas condicionadas, tendo em conta a sua inserção no pedido e não em qualquer dos documentos que o instruem, que seria o espaço indicado para a concretização das propostas, e considerando a declaração de que adiante se dará destaque, quanto à aceitação das condições do concurso (alínea a) do n.º 2 do artigo 8.º do Regulamento), entende-se que as considerações em causa não passam de um mero exercício crítico de reflexão, encetado pela concorrente, mas que não prejudica qualquer dos compromissos que se propõe assumir no projecto em caso de atribuição da licença.
 
 A.2.2. Protocolo vinculativo dos constituintes (alínea a) do n.º 2 do artigo 8.º do Regulamento)
 
-123 - Para efeitos de cumprimento da alínea a) do n.º 2 do artigo 8.º do Regulamento, a concorrente juntou uma declaração subscrita por Rodrigo Costa e José Pereira da Costa, respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, em seu nome e em representação da concorrente, aceitando as condições do Concurso e sujeitando-se às obrigações decorrentes do acto de candidatura e ao conteúdo das respectivas propostas, em caso de atribuição da licença.
+123 - Para efeitos de cumprimento da alínea a) do n.º 2 do artigo 8.º do Regulamento, a concorrente juntou uma declaração subscrita por [nome], respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, em seu nome e em representação da concorrente, aceitando as condições do Concurso e sujeitando-se às obrigações decorrentes do acto de candidatura e ao conteúdo das respectivas propostas, em caso de atribuição da licença.
 
 124 - Nestes termos, a concorrente cumpre na íntegra o disposto na norma do Regulamento acima mencionada.
 
@@ -498,11 +500,11 @@ A.2.10. Declaração da entidade reguladora relativa a serviços de programas j�
 
 A.2.11. Declaração relativa à conformidade das cópias apresentadas com os originais e aceitação da sua prevalência (alínea m) do n.º 1 do artigo 8.º do Regulamento)
 
-143 - A concorrente cumpre o estabelecido na alínea m) do n.º 1 do artigo 8.º do Regulamento, apresentando declaração em conformidade, assinada por Rodrigo Costa e José Pereira da Costa, respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir.
+143 - A concorrente cumpre o estabelecido na alínea m) do n.º 1 do artigo 8.º do Regulamento, apresentando declaração em conformidade, assinada por [nome], respectivamente Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir.
 
 A.2.13. Indicação expressa da morada para a qual deverá ser enviada toda a correspondência no âmbito do Concurso (n.º 3 do artigo 8.º do Regulamento)
 
-144 - A concorrente entregou declaração subscrita, igualmente, por Rodrigo Costa e José Pereira da Costa, respectivamente, Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, cumprindo o disposto nesta norma regulamentar.
+144 - A concorrente entregou declaração subscrita, igualmente, por [nome], respectivamente, Presidente Executivo e Administrador da ZON Multimédia - Serviços de Telecomunicações e Multimédia, S.G.P.S., S. A., única accionista da sociedade a constituir, cumprindo o disposto nesta norma regulamentar.
 
 A.2.14. Suficiência e qualidade dos meios humanos e técnicos
 
@@ -630,7 +632,7 @@ d) A Direcção de Informação assegurará as tarefas de encomenda e supervisã
 
 201 - Posto isto, os esclarecimentos apresentados pela concorrente relativamente aos pontos 118, 121, bem como sobre os pontos 110 a 117 da Proposta Fundamentada, terão de ser considerados improcedentes, sob pena de violação evidente do princípio da intangibilidade ou da imutabilidade das propostas.
 
-202 - Argumenta, por outro lado, a concorrente que, "atendendo à conjuntura económica actual, assiste-se, um pouco por todo o mundo, a uma racionalização dos serviços de notícias de televisão e, inclusivamente a despedimentos, como sucedeu recentemente no Reino Unido com o fecho de delegações regionais da ITV e despedimentos no SKY News."
+202 - Argumenta, por outro lado, a concorrente que, "atendendo à conjuntura económica actual, assiste-se, um pouco por todo o mundo, a uma racionalização dos serviços de notícias de televisão e, inclusivamente a despedimentos, como sucedeu recentemente no Reino Unido com o fecho de delegações regionais da ITV e despedimentos no [nome]."
 
 203 - Ora, a questão em crise na Proposta Fundamentada não se prende, como já aclarado, com as características do projecto mas sim na ausência de demonstração da suficiência dos meios técnicos e humanos face ao projecto televisivo apresentado. Em particular, no respeitante à área da informação, demonstrar que uma equipa constituída apenas por seis elementos pode assegurar o projecto apresentado. Porém, como a concorrente reconhece, esse contingente só poderá ser suficiente com o recurso a contratação externa das tarefas de produção de conteúdos. Aliás, note-se, a concorrente apresenta alguns exemplos estrangeiros de operadores de televisão que recorrem, abundante ou mesmo exclusivamente, à contratação de produção externa. Mas será, porventura, significativo que em nenhum momento a concorrente, como forma de reforçar a sua posição, apresente dados sobre os recursos humanos que aqueles projectos envolvem.
 
@@ -782,6 +784,6 @@ Tudo visto, nos termos e com base nos fundamentos atrás expostos, o Conselho Re
 
 3 - Nos termos do disposto no n.º 4 do artigo 11.º do Regulamento do Concurso, deverá proceder-se à notificação das concorrentes do conteúdo desta decisão final de exclusão das candidaturas acima identificadas.
 
-23 de Março de 2009. - O Conselho Regulador: José Alberto de Azeredo Lopes, com declaração de voto - Elísio Cabral de Oliveira - Luís Gonçalves da Silva, voto contra, com declaração de voto - Maria Estrela Serrano - Rui Assis Ferreira, voto contra, com declaração de voto.
+23 de Março de 2009. - O Conselho Regulador: [nome], com declaração de voto - [nome] - [nome], voto contra, com declaração de voto - [nome] - [nome], voto contra, com declaração de voto.
 
 201589759

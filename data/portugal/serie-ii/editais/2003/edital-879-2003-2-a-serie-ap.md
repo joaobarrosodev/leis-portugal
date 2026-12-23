@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -289,7 +291,7 @@ e) Entidade Inspectora (EI) - a empresa habilitada a efectuar inspecções a ins
 
 ###### Artigo 9.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, devem participar, por escrito, à Câmara Municipal todos os acidentes ocorridos em instalações, no prazo máximo de três dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, devem participar, por escrito, à Câmara Municipal todos os acidentes ocorridos em instalações, no prazo máximo de três dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes, a EI procede à imediata imobilização e selagem das instalações, mediante determinação da Câmara Municipal, até ser feita uma inspecção às instalações a fim de ser elaborado relatório técnico que faça a descrição pormenorizada do acidente e até à supressão das deficiências das instalações.
 
@@ -331,7 +333,7 @@ e) Entidade Inspectora (EI) - a empresa habilitada a efectuar inspecções a ins
 
 2 - A primeira listagem a apresentar pelos instaladores nos termos do número anterior deve incluir todas as instalações colocadas em serviço após a publicação do [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro.
 
-3 - As EMA devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
+3 - [nome] devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
 
 4 - A primeira lista a apresentar pelas EMA a que se refere o número anterior, deverá ser entregue na Câmara Municipal de Ovar até 31 de Janeiro de 2004.
 

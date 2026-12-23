@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -369,7 +371,7 @@ e) [...]
 
 2 - [...]
 
-a) Informam imediatamente a CMVM desse facto, através do endereço eletrónico prudencial@cmvm.pt;
+a) Informam imediatamente a CMVM desse facto, através do endereço eletrónico [número];
 
 b) [...] e
 
@@ -431,7 +433,7 @@ b) Projeções financeiras para os três anos subsequentes à data do incumprime
 
 c) Medidas devidamente calendarizadas para a regularização prudencial da entidade.
 
-6 - Em situações de incumprimento de requisitos prudenciais, as comunicações a efetuar à CMVM ao abrigo do artigo 40.º do Regime das Empresas de Investimento devem ser efetuadas para o endereço eletrónico: prudencial@cmvm.pt
+6 - Em situações de incumprimento de requisitos prudenciais, as comunicações a efetuar à CMVM ao abrigo do artigo 40.º do Regime das Empresas de Investimento devem ser efetuadas para o endereço eletrónico: [número]
 
 Artigo 4.º-B
 

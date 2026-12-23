@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116695492:por
 title: Regulamento n.º 668/2018
 short_title: null
-summary: Projeto de Regulamento de Concurso de Fotografia - Recriação Histórica do Cerco de Almeida
+summary: Projeto de Regulamento de Concurso de Fotografia - Recriação Histórica do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,27 +101,27 @@ validation:
 
 # Regulamento n.º 668/2018
 
-Para cumprimento do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, se publica para apreciação pública pelo período de 30 dias o Projeto de Regulamento de Concurso de Fotografia - Recriação Histórica do Cerco de Almeida, em anexo.
+Para cumprimento do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, se publica para apreciação pública pelo período de 30 dias o Projeto de Regulamento de Concurso de Fotografia - Recriação Histórica do [nome], em anexo.
 
 2 de outubro de 2018. - O Presidente da Câmara, Eng. António José Monteiro Machado.
 
-Projeto de Regulamento de Concurso de Fotografia Recriação Histórica do Cerco de Almeida
+Projeto de Regulamento de Concurso de Fotografia Recriação Histórica do [nome]
 
 Preâmbulo
 
-A Recriação Histórica do Cerco de Almeida é um evento de índole histórico e cultural, reconstituindo com rigor histórico, um dos episódios mais marcantes da história das Guerras Peninsulares, aquando da III Invasão Francesa de 1810. Pretende-se divulgar o valioso Património Histórico material e imaterial de caráter militar, recriando táticas militares, combates noturnos, capitulação da praça de guerra, acampamento militar e mercado oitocentista, tudo isto num cenário genuíno e com a grandiosidade de uma fortaleza candidata a Património Mundial da UNESCO.
+A Recriação Histórica do [nome] é um evento de índole histórico e cultural, reconstituindo com rigor histórico, um dos episódios mais marcantes da história das Guerras Peninsulares, aquando da III Invasão Francesa de 1810. Pretende-se divulgar o valioso Património Histórico material e imaterial de caráter militar, recriando táticas militares, combates noturnos, capitulação da praça de guerra, acampamento militar e mercado oitocentista, tudo isto num cenário genuíno e com a grandiosidade de uma fortaleza candidata a Património Mundial da UNESCO.
 
 A divulgação do Património Cultural e a promoção e realização de eventos de interesse municipal, constituem matérias reservadas à Câmara Municipal de Almeida, pela [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação dada pela Lei n.º.75/2013, de 12 de setembro, que estabelece as competências e regime jurídico de funcionamento dos Órgãos Municipais no seu 33.º, Artº no n.º 1 alínea t) e ff).
 
-Nestes termos, o presente regulamento, visa a definição das regras aplicáveis ao «Concurso de Fotografia da Recriação Histórica do Cerco de Almeida».
+Nestes termos, o presente regulamento, visa a definição das regras aplicáveis ao «Concurso de Fotografia da Recriação Histórica do [nome]».
 
 ###### Artigo 1.º — Objetivos
 
-São objetivos deste regulamento obter uma imagem com o fim de promover o Evento - Recriação Histórica do Cerco de Almeida. A imagem selecionada será utilizada para servir de base a todo o material promocional e comunicacional do Evento.
+São objetivos deste regulamento obter uma imagem com o fim de promover o Evento - Recriação Histórica do [nome]. A imagem selecionada será utilizada para servir de base a todo o material promocional e comunicacional do Evento.
 
 ###### Artigo 2.º — Entidade Promotora
 
-A entidade promotora é o Município de Almeida - Área de Turismo - com sede nas Portas de S. Francisco - 6350-130 Almeida, com o e-mail turismo.almeida@cm-almeida.pt
+A entidade promotora é o Município de Almeida - Área de Turismo - com sede nas Portas de S. Francisco - 6350-130 [nome], com o e-mail [número]
 
 ###### Artigo 3.º — Condições de Participação
 
@@ -157,7 +159,7 @@ a) O Júri do presente concurso será composto pelos seguintes elementos:
 
 5) Um profissional de fotografia a convidar pelo Executivo do Município.
 
-b) O Júri delibera e divulga o vencedor do concurso até dia 30 de setembro do ano anterior ao evento, para permitir que a promoção da Recriação Histórica do Cerco de Almeida seja iniciada, o mais breve possível, através da participação do Município de Almeida, em Feiras de Turismo e outras iniciativas consideradas de interesse turístico relevante, nomeadamente recriações históricas;
+b) O Júri delibera e divulga o vencedor do concurso até dia 30 de setembro do ano anterior ao evento, para permitir que a promoção da Recriação Histórica do [nome] seja iniciada, o mais breve possível, através da participação do Município de Almeida, em Feiras de Turismo e outras iniciativas consideradas de interesse turístico relevante, nomeadamente recriações históricas;
 
 c) De acordo com o presente regulamento, o Júri apreciará a qualidade técnica e artística das fotografias, atribuindo os prémios estabelecidos;
 

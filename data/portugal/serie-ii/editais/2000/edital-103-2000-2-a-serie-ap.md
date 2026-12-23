@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Edital n.º 103/2000 (2.ª série) - AP
 
-Edital n.º 103/2000 (2.ª série) - AP. - João de Deus Andrade de Sousa, vice-presidente da Câmara Municipal do concelho de Nordeste:
+Edital n.º 103/2000 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal do concelho de Nordeste:
 
 Torna público que a Assembleia Municipal de Nordeste, em sessão ordinária de 24 do corrente, aprovou sob proposta da Câmara o seguinte Regulamento e Tabela de Taxas e Licenças, o qual foi submetido a inquérito público pelo período de 30 dias, na parte que respeita às obras particulares:
 

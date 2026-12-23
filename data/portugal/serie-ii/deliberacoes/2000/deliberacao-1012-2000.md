@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1012/2000. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 13 de Julho de 2000, no uso das competências delegadas:
 
-José Flávio Guimarães Videira - equiparado a bolseiro, nos períodos de 24 de Julho a 3 de Setembro e de 14 de Setembro a 15 de Dezembro de 2000. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - equiparado a bolseiro, nos períodos de 24 de Julho a 3 de Setembro e de 14 de Setembro a 15 de Dezembro de 2000. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 18 de Julho de 2000. - O Administrador-Delegado, Manuel Andrade.

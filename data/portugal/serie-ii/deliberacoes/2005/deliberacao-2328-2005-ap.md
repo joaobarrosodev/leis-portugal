@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2328/2005 - AP. - Por deliberação de 30 de Março de 2005 d
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - Unidade de Soares dos Reis, e início nas datas indicadas:
 
-Anabela Alves Pereira - 13 de Dezembro de 2004.
+[nome] - 13 de Dezembro de 2004.
 
-Ângela Maria Moreno Lumiar Ramos - 8 de Janeiro de 2005.
+[nome] - 8 de Janeiro de 2005.
 
-Miguel Fernando Costa Marta - 13 de Janeiro de 2005.
+[nome] - 13 de Janeiro de 2005.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

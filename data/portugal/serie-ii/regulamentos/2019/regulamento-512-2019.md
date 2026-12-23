@@ -4,7 +4,7 @@ id: pt:dre:122566154:por
 title: Regulamento n.º 512/2019
 short_title: null
 summary: Regulamento do exercício de serviços de rent-a-car por empresas sem instalação no domínio público aeroportuário e
-  com reserva devidamente comprovada no Aeroporto João Paulo II
+  com reserva devidamente comprovada no Aeroporto [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Regulamento n.º 512/2019
 
-Regulamento do exercício de serviços de rent-a-car por empresas sem instalações no domínio público aeroportuário e com reserva devidamente comprovada (Aeroporto João Paulo II)
+Regulamento do exercício de serviços de rent-a-car por empresas sem instalações no domínio público aeroportuário e com reserva devidamente comprovada (Aeroporto [nome])
 
 Considerando que:
 
@@ -127,13 +129,13 @@ Com base no exposto, e nos termos do disposto na alínea g) do artigo 7.º do [D
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece e define as condições exigidas para o acesso e permanência no perímetro aeroportuário do Aeroporto João Paulo II, administrado pela ANA, S. A., para o exercício da atividade de aluguer de viaturas automóvel sem condutor por pessoas singulares ou coletivas que não disponham de estabelecimento ou instalações no Aeroporto.
+O presente Regulamento estabelece e define as condições exigidas para o acesso e permanência no perímetro aeroportuário do Aeroporto [nome], administrado pela ANA, S. A., para o exercício da atividade de aluguer de viaturas automóvel sem condutor por pessoas singulares ou coletivas que não disponham de estabelecimento ou instalações no Aeroporto.
 
 ###### Artigo 2.º — Definições
 
 No presente Regulamento, sempre que iniciados por maiúscula e salvo se do contexto claramente resultar um sentido diferente, os termos abaixo indicados têm o significado que a seguir lhes é atribuído:
 
-a) Aeroporto: o Aeroporto João Paulo II, administrado pela ANA, S. A., ao abrigo do Contrato de Concessão celebrado com o Estado Português;
+a) Aeroporto: o Aeroporto [nome], administrado pela ANA, S. A., ao abrigo do Contrato de Concessão celebrado com o Estado Português;
 
 b) Entidades: quaisquer pessoas singulares ou coletivas legalmente habilitadas para o exercício da atividade de rent-a-car e estabelecidas em território nacional que não disponham de estabelecimento ou instalações no Aeroporto;
 
@@ -159,9 +161,9 @@ e) Shuttle: modo de transporte coletivo privado para transporte de clientes, que
 
 a) A Entidade que pretenda promover a entrega de veículo e/ou a recolha de clientes no Aeroporto através da utilização de cartão de avença deve, com antecedência nunca inferior a 72 h, dirigir à ANA, S. A., o seu pedido de emissão de cartão por escrito, bem como preencher e enviar digitalização do «Formulário de Avença para Estacionamento no Parque» existente para o efeito, acompanhado por digitalização do certificado de matrícula do veículo/Shuttle a que aquela fica associada, através do seguinte contacto (ou presencialmente no local de recolha dos cartões, indicado abaixo):
 
-Pontadelgada.airport@ana.pt
+[número]
 
-A recolha posterior do cartão de avença deve ser efetuada na Caixa Parque situada na aerogare ou na Tesouraria da ANA, S. A., situada na Aerogare do Aeroporto João Paulo II;
+A recolha posterior do cartão de avença deve ser efetuada na Caixa Parque situada na aerogare ou na Tesouraria da ANA, S. A., situada na [nome];
 
 b) A Entidade deve entregar e/ou devolver o veículo ou o Shuttle nos locais designados para o efeito, e apenas nestes, sob pena de, se assim não suceder, incorrer em incumprimento nos termos do presente Regulamento;
 
@@ -187,7 +189,7 @@ f) As Entidades são responsáveis por quaisquer danos causados nas instalaçõe
 
 2 - Os quantitativos da taxa de exploração estão previstos no tarifário em vigor e são atualizáveis pela ANA, S. A., sendo que, durante os três primeiros anos, essa atualização terá como limite a evolução do IPC (Índice de Preços no Consumidor) nos Açores, excluindo a habitação, publicado pelo instituto Nacional de Estatística até 31 de dezembro do ano anterior ao ano em questão.
 
-3 - A taxa de exploração referida nos números anteriores deve ser paga por transferência bancária com envio do respetivo comprovativo para o contacto referido na alínea a) do n.º 6 do artigo 3.º ou na Tesouraria da ANA, S. A., situada na Aerogare do Aeroporto João Paulo II.
+3 - A taxa de exploração referida nos números anteriores deve ser paga por transferência bancária com envio do respetivo comprovativo para o contacto referido na alínea a) do n.º 6 do artigo 3.º ou na Tesouraria da ANA, S. A., situada na [nome].
 
 4 - O pagamento dos quantitativos da taxa de exploração previstos nas alíneas d) e e) do n.º 6 do artigo 3.º devem ser efetuados em qualquer caixa manual ou automática, através da leitura do cartão de avença. No caso de uso de bilhete, o pagamento deve ser efetuado previamente à saída da viatura.
 

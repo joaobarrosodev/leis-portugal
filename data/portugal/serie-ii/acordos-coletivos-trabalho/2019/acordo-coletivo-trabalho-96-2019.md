@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -399,19 +401,19 @@ Pelo Empregador Público:
 
 Pela Freguesia de Vila de Frades:
 
-Susana Isabel Candeias Damas, na qualidade de Presidente;
+[nome], na qualidade de Presidente;
 
-Inácio Joaquim Cid Lucas, na qualidade de Tesoureiro; e
+[nome], na qualidade de Tesoureiro; e
 
-Maria de Nazaré Bossa da Silva Borralho de Carvalho da Silva, na qualidade de Secretária.
+[nome], na qualidade de Secretária.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL; e
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL; e
 
-Delmiro Aureliano Neves Ramos Palma, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 12 de março de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 28/2019, a fls. 5 do Livro n.º 3.
 

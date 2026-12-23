@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Presidente - reitor da Universidade do Minho.
 
 Vogais:
 
-Doutor José Oliveira Barata, professor catedrático aposentado da Faculdade de Letras da Universidade de Coimbra;
+Doutor [nome], professor catedrático aposentado da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Isabel Maria Sabino Correia, professora catedrática da Faculdade de Belas-Artes da Universidade de Lisboa;
+Doutora [nome], professora catedrática da Faculdade de Belas-Artes da Universidade de Lisboa;
 
-Doutor Jorge Olímpio Bento, professor catedrático da Faculdade de Desporto da Universidade do Porto;
+Doutor [nome], professor catedrático da Faculdade de Desporto da Universidade do Porto;
 
-Doutor Carlos Alberto Ferreira Neto, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
 
-Doutor Mário António Pinto Vieira de Carvalho, professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 3.2 - As deliberações são tomadas por maioria absoluta dos votos dos membros do júri presentes à reunião, não sendo permitidas abstenções.»
 

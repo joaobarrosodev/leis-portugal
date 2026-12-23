@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais PIL:
 
 Major:
 
-CAP PIL Q (045035-K) Manuel Inácio Roques Faustino - BA 6.
+CAP PIL Q ([número]) [nome] - BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ PIL (035214-E) Manuel Joaquim Ourives Tavares, verificada em 5 de Julho de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ PIL ([número]) [nome], verificada em 5 de Julho de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 5 de Julho de 2002.
 

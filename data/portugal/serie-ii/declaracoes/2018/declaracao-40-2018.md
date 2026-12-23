@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ validation:
 
 # Declaração n.º 40/2018
 
-Juiz de Paz, Dr. Luís Filipe Brito da Silva Guerra, deferido o seu pedido de exoneração, com efeitos a partir de 14 de setembro de 2018, conforme Deliberação n.º 41/2918, de 11 de setembro de 2018, vistos os princípios do artigo 305.º da LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20.06 e atento o disposto no artigo 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
+Juiz de Paz, Dr. [nome], deferido o seu pedido de exoneração, com efeitos a partir de 14 de setembro de 2018, conforme Deliberação n.º 41/2918, de 11 de setembro de 2018, vistos os princípios do artigo 305.º da LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20.06 e atento o disposto no artigo 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
 
-19 de setembro de 2018. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+19 de setembro de 2018. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 311661962

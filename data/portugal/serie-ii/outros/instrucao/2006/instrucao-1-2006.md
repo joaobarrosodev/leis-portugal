@@ -33,7 +33,9 @@ legal_status_basis:
     detail: '1 - É revogada a [Instrução n.º 1/2006]-SRMTC - Aplicação à Região Autónoma da Madeira (RAM) das instruções para
       a inventariação das participações e das concessões do Estado e de outros entes públicos e equiparados, publicada no
       Diário da República, 2.ª série, n.º 193, de 6 de outubro de 2006, e no '
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,4 +116,4 @@ No uso da competência que me é conferida pela alínea a) do artigo 104.º da [
 
 4 - A publicação da presente instrução na 2.ª série do Diário da República e do Jornal Oficial da Região Autónoma da Madeira, nos termos dos n.os 2, alínea d), e 3 do artigo 9.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663).
 
-19 de Setembro de 2006. - O Juiz Conselheiro, Manuel Mota Botelho.
+19 de Setembro de 2006. - O Juiz Conselheiro, [nome].

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -740,7 +742,7 @@ e) Gerir os processos relativos a avarias ou outras ocorrências verificadas com
 
 f) Receber e tramitar, interna e externamente as participações de acidente, em conjunto com a Secção de Património;
 
-g) Proceder aos actos de investigação de acidentes para os fins previstos no artigo 12.º do Regime de Utilização dos Veículos Automóveis da Frota Municipal;
+g) Proceder aos actos de investigação de acidentes para os fins previstos no artigo 12.º do Regime de Utilização dos Veículos [nome];
 
 h) Elaborar as respectivas informações e fazer propostas de actuação ao Director do DAF;
 

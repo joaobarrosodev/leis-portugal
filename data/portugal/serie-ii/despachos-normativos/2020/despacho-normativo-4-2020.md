@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -262,7 +264,7 @@ a) Declaração de remunerações entregue na Segurança Social relativa aos tra
 
 b) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização:
 
-Número de Identificação Fiscal 508666236 e Número de Identificação da Segurança Social 20003562314;
+Número de Identificação Fiscal 508666236 e Número de Identificação da Segurança Social [número];
 
 c) Código de acesso à certidão permanente de registo comercial.
 

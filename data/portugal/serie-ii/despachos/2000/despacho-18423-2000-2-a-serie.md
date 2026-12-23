@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ validation:
 
 # Despacho n.º 18423/2000 (2.ª série)
 
-Despacho n.º 18 423/2000 (2.ª série). - O sistema multimunicipal de captação, tratamento e abastecimento de água do Sotavento Algarvio, criado pela alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 379/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/379-1993-665155), de 5 de Novembro, e subsequentemente concretizado pelo [Decreto-Lei n.º 130/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1995-519642), de 5 de Junho, integra como utilizadores iniciais os municípios de Castro Marim, Faro, Loulé, Olhão, São Brás de Alportel, Tavira e Vila Real de Santo António.
+Despacho n.º 18 423/2000 (2.ª série). - O sistema multimunicipal de captação, tratamento e abastecimento de água do [nome], criado pela alínea a) do n.º 3 do artigo 3.º do [Decreto-Lei n.º 379/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/379-1993-665155), de 5 de Novembro, e subsequentemente concretizado pelo [Decreto-Lei n.º 130/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1995-519642), de 5 de Junho, integra como utilizadores iniciais os municípios de Castro Marim, Faro, Loulé, Olhão, São Brás de Alportel, Tavira e Vila Real de Santo António.
 
-Considerando que o município de Alcoutim manifestou interesse em integrar este sistema multimunicipal, que a sociedade concessionária do sistema Águas do Sotavento Algarvio, S. A., propôs o respectivo alargamento àquele município, e que os municípios utilizadores iniciais se pronunciaram favoravelmente ao alargamento do sistema ao município de Alcoutim, nos termos e para os efeitos emergentes do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 130/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1995-519642), de 5 de Junho, determino:
+Considerando que o município de Alcoutim manifestou interesse em integrar este sistema multimunicipal, que a sociedade concessionária do sistema [nome], S. A., propôs o respectivo alargamento àquele município, e que os municípios utilizadores iniciais se pronunciaram favoravelmente ao alargamento do sistema ao município de Alcoutim, nos termos e para os efeitos emergentes do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 130/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1995-519642), de 5 de Junho, determino:
 
-É reconhecido o interesse público justificativo do alargamento do sistema multimunicipal de captação, tratamento e abastecimento de água do Sotavento Algarvio ao município de Alcoutim, o qual poderá figurar como utilizador deste sistema.
+É reconhecido o interesse público justificativo do alargamento do sistema multimunicipal de captação, tratamento e abastecimento de água do [nome] ao município de Alcoutim, o qual poderá figurar como utilizador deste sistema.
 
 23 de Agosto de 2000. - O Ministro do Ambiente e do Ordenamento do Território, José Sócrates Carvalho Pinto de Sousa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1209/2001 - AP. - Por deliberação do conselho de administração de 21 de Maio de 2001:
 
-Dr. Rui Fernando Pinheiro Oliveira Dessa, assistente de oncologia médica do quadro do pessoal deste Hospital - autorizada a licença sem vencimento de longa duração pelo período de 10 anos, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Junho de 2001.
+Dr. [nome], assistente de oncologia médica do quadro do pessoal deste Hospital - autorizada a licença sem vencimento de longa duração pelo período de 10 anos, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Junho de 2001.
 
 30 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

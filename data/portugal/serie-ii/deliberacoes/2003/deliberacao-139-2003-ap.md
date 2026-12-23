@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 139/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Novembro de 2002:
 
-Idália Carminda Pereira Esteves - nomeada chefe de equipa de urgência hospitalar D', com efeitos a partir de 21 de Novembro de 2002.
+[nome] - nomeada chefe de equipa de urgência hospitalar D', com efeitos a partir de 21 de Novembro de 2002.
 
-Rui Sequeira Lemos Pereira - cessação de funções de chefe de equipa de urgência hospitalar D', com efeitos reportados a 27 de Setembro de 2002.
+[nome] - cessação de funções de chefe de equipa de urgência hospitalar D', com efeitos reportados a 27 de Setembro de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

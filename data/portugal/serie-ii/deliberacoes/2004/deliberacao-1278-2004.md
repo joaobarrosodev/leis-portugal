@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1278/2004. - Por deliberação de 15 de Abril de 2004 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Francisco Manuel Miranda Guedes Bianchi Aguiar, assistente graduado de pediatria - concedida licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de pediatria - concedida licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Outubro de 2004. - O Presidente do Conselho de Administração, Nuno Morujão.

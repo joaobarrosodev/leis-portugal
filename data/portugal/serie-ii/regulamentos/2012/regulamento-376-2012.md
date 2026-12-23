@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ Por ser verdade se publica o presente «edital» que vai por mim assinado e irá
 
 4 de julho de 2012. - O Presidente da Assembleia Municipal, José Manuel Maia Nunes de Almeida.
 
-Regulamento Específico de Estacionamento e Circulação da UGEC Costa da Caparica - Praias
+Regulamento Específico de Estacionamento e Circulação da [nome] - Praias
 
 #### SECÇÃO I — Definições e conceitos
 
@@ -401,7 +403,7 @@ b) Caso reúna as condições do n.º 2 do artigo anterior:
 
 1 - Sem prejuízo da responsabilidade civil e penal, que ao caso couber, as infrações ao disposto neste regulamento são sancionadas em conformidade com o Regulamento Geral de Estacionamento e com o Código da Estrada e legislação complementar.
 
-2 - No caso concreto do Paredão da Costa da Caparica, e por fazer parte do Domínio Público Hídrico, aplica-se o [Decreto-Lei n.º 309/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-1993-633152), de 2 de setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1994-218348), de 20 de agosto, assim como as disposições conjugadas no n.º 1 do artigo 1.º do [Decreto-Lei n.º 218/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1995-432458), de 26 de agosto e alíneas a) e b) do n.º 1, do artigo 49.º da Resolução de Conselho de Ministros n.º 86/2003, de 25 de junho.
+2 - No caso concreto do [nome], e por fazer parte do Domínio Público Hídrico, aplica-se o [Decreto-Lei n.º 309/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-1993-633152), de 2 de setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1994-218348), de 20 de agosto, assim como as disposições conjugadas no n.º 1 do artigo 1.º do [Decreto-Lei n.º 218/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1995-432458), de 26 de agosto e alíneas a) e b) do n.º 1, do artigo 49.º da Resolução de Conselho de Ministros n.º 86/2003, de 25 de junho.
 
 ###### Artigo 16.º — Alterações
 

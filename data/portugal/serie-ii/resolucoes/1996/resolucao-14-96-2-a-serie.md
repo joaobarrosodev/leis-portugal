@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,20 +76,18 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3273803:por
-  label: "Exonerado o Engº Alderico dos Santos Machado. o Engº António José Portela da Costa Gouveia e a Drª Eugénia Corte\
-    \ Real Novais dos Reis, dos cargos de vogal, pela RES.20-B/97(2ªSÉRIE).1997.04.10.PCM DR.IIS [94]3ºSupl de 1997.04.22\0\
-    \0"
+  label: "Exonerado o Engº [nome]. o Engº [nome] e a Drª [nome], dos cargos de vogal, pela RES.20-B/97(2ªSÉRIE).1997.04.10.PCM\
+    \ DR.IIS [94]3ºSupl de 1997.04.22\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/20-b-1997-3273803
   date: '1997-04-10'
 - type: amended_by
   target: pt:dre:3314749:por
-  label: "Exonerado Rui Manuel Rodrigues Simões pela RES.87/98(2ªSÉRIE).1998.06.17.PCM, DR.IIS [153] de 06/Jul/1998\0\0"
+  label: "Exonerado [nome] pela RES.87/98(2ªSÉRIE).1998.06.17.PCM, DR.IIS [153] de 06/Jul/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/87-1998-3314749
   date: '1998-06-17'
 - type: amended_by
   target: pt:dre:2701533:por
-  label: "Exonerado Pedro Manuel de Almeida Gonçalves pela RES.52/2000(2ªSÉRIE).2000.04.06.PCM DR.IIS [101] DE 02/MAI/2000\0\
-    \0"
+  label: "Exonerado [nome] pela RES.52/2000(2ªSÉRIE).2000.04.06.PCM DR.IIS [101] DE 02/MAI/2000\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/52-2000-2701533
   date: '2000-04-06'
 article_structure:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 2100/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 31 de Outubro de 2001:
 
-Emília Contreiras Colaço Brito, Eugénia Maria da Luz Viegas Casalinho e Leandro Manuel César da Assunção - renovados os contratos de trabalho a termo certo como auxiliares de acção médica, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com efeitos respectivamente a partir de 18, 27 e 18 de Dezembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - renovados os contratos de trabalho a termo certo como auxiliares de acção médica, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com efeitos respectivamente a partir de 18, 27 e 18 de Dezembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Novembro de 2001. - O Director, Alfredo Lacerda Cabral.

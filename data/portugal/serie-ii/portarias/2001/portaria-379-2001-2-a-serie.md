@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Quadro de oficiais TOMET:
 
 Major:
 
-CAP TOMET Q 043607-A, José Manuel dos Reis Dias - CFMTFA.
+CAP TOMET Q [número], [nome] - CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOMET 004951-E, Nélson Martins Tomás, verificada em 25 de Dezembro de 2000.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOMET [número], [nome], verificada em 25 de Dezembro de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 25 de Dezembro de 2000.
 

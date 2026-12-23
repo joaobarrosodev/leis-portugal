@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,33 +114,33 @@ Quadro de oficiais PILAV:
 
 Capitão:
 
-TEN PILAV Q 099744-H, Paulo Vieira Gamboa - BA5.
+TEN PILAV Q [número], [nome] - BA5.
 
-TEN PILAV Q 091724-K, Paulo João Loureiro Videira - BA11.
+TEN PILAV Q [número], [nome] - BA11.
 
-TEN PILAV Q 099763-D, Vítor Jorge Luís Duarte - BA11.
+TEN PILAV Q [número], [nome] - BA11.
 
-TEN PILAV Q 099741-C, Rodrigo Jorge de Castro Ferreira - BA5.
+TEN PILAV Q [número], [nome] - BA5.
 
-TEN PILAV Q 099781-B, João Paulo Henriques Raimundo - BA11.
+TEN PILAV Q [número], [nome] - BA11.
 
-TEN PILAV Q 099782-L, Alexandre Moura Maia Torres Carona - BA1.
+TEN PILAV Q [número], [nome] - BA1.
 
-TEN PILAV Q 096678-K, César Jorge Gaspar Anastácio - BA11.
+TEN PILAV Q [número], [nome] - BA11.
 
-TEN PILAV Q 099748-L, Pedro Miguel Oliveira Bernardino - BA1.
+TEN PILAV Q [número], [nome] - BA1.
 
-TEN PILAV Q 095503-F, Victor Hugo Oliveira Soares Costa - BA1.
+TEN PILAV Q [número], [nome] - BA1.
 
-TEN PILAV Q 099765-L, Carlos Orlando Gomes Peixoto - BA4.
+TEN PILAV Q [número], [nome] - BA4.
 
-TEN PILAV Q 099769-C, Paulo Alexandre Coelho Tavares Pires - BA5.
+TEN PILAV Q [número], [nome] - BA5.
 
-TEN PILAV Q 099786-C, José Miguel Paes Godinho - BA4.
+TEN PILAV Q [número], [nome] - BA4.
 
-TEN PILAV Q 099770-G, Carlos Jorge Guerreiro Candeias - BA11.
+TEN PILAV Q [número], [nome] - BA11.
 
-TEN PILAV Q 095478-A, Pedro Nuno Sequeira Gonçalves - BA4.
+TEN PILAV Q [número], [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

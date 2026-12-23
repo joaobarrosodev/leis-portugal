@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 O Mosteiro de Odivelas, o Memorial de Odivelas e a Igreja do Santíssimo Nome de Jesus, Matriz de Odivelas, em Odivelas, freguesia e concelho de Odivelas, distrito de Lisboa, encontram-se classificados, respetivamente, como monumentos nacionais (Mosteiro de Odivelas e Memorial de Odivelas) pelo Decreto de 16 de junho de 1910, publicado no Diário do Governo n.º 136, de 23 de junho de 1910, e como imóvel de interesse público (Igreja do Santíssimo Nome de Jesus, Matriz de Odivelas) pela [Portaria n.º 1111/2005](https://diariodarepublica.pt/dr/detalhe/portaria/1111-2005-596346), publicada no Diário da República, II Série, n.º 218, de 14 de novembro.
 
-Os três imóveis situam-se em grande relação de proximidade, no centro histórico de Odivelas, definindo o núcleo mais antigo da povoação medieval. A Igreja Matriz, situada no enfiamento do Mosteiro, terá fundação quinhentista, talvez coeva das importantes obras efetuadas no cenóbio nesta mesma centúria, e o Memorial datará possivelmente do reinado de D. Dinis, instituidor do mosteiro cisterciense que se ergue a cerca de 200 metros, ou dos anos subsequentes, localizando-se então à entrada da localidade, e talvez igualmente no início dos limites da jurisdição territorial das freiras de Cister.
+Os três imóveis situam-se em grande relação de proximidade, no centro histórico de Odivelas, definindo o núcleo mais antigo da povoação medieval. A Igreja Matriz, situada no enfiamento do Mosteiro, terá fundação quinhentista, talvez coeva das importantes obras efetuadas no cenóbio nesta mesma centúria, e o Memorial datará possivelmente do reinado de [nome], instituidor do mosteiro cisterciense que se ergue a cerca de 200 metros, ou dos anos subsequentes, localizando-se então à entrada da localidade, e talvez igualmente no início dos limites da jurisdição territorial das freiras de Cister.
 
 Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração o enquadramento dos imóveis, bem como a proximidade entre estes, os limites do centro histórico de Odivelas, a homogeneidade da estrutura urbana envolvente e a existência de outro edificado de interesse patrimonial relevante.
 

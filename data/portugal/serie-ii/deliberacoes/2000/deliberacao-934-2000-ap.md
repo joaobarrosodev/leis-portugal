@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 934/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a renovação do horário acrescido pelo período de um ano às seguintes técnicas de diagnóstico e terapêutica abaixo indicadas, com efeitos a partir de 20 de Fevereiro de 2000:
 
-Josefina Lídia Freitas R. Santos Soares.
+[nome].
 
-Maria Fernanda Ribeiro Pinto.
+[nome].
 
 15 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

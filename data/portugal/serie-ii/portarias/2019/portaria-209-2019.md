@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 A Igreja da Misericórdia de Caminha foi erguida entre 1551 e 1561, data na qual foi concluído o programa decorativo interior. A fachada quinhentista foi alterada em 1650, mantendo, no entanto, o portal original. Nesta mesma data construiu-se a Casa do Consistório, destinada a receber as reuniões da Irmandade fundada em 1516. O revestimento azulejar do templo é ainda seiscentista, embora a restante decoração tenha sido renovada na primeira metade do século XVIII.
 
-Apesar da sua feição eclética, resultante das diferentes campanhas de obras, o templo permanece um interessante exemplo da arquitetura do Renascimento em Portugal, destacando-se a elegante loggia dupla que acompanha o alçado poente, bem como o portal principal, de modelo erudito, e as obras de pintura de influência flamenga que subsistiram, da autoria dos pintores André e Francisco de Padilha, com vasta obra no norte do país. Merece ainda referência a decoração barroca do interior, de assinalável coerência artística, integrando pintura, imaginária, talha, carpintarias e azulejos.
+Apesar da sua feição eclética, resultante das diferentes campanhas de obras, o templo permanece um interessante exemplo da arquitetura do Renascimento em Portugal, destacando-se a elegante loggia dupla que acompanha o alçado poente, bem como o portal principal, de modelo erudito, e as obras de pintura de influência flamenga que subsistiram, da autoria dos pintores [nome], com vasta obra no norte do país. Merece ainda referência a decoração barroca do interior, de assinalável coerência artística, integrando pintura, imaginária, talha, carpintarias e azulejos.
 
 A classificação da Igreja da Misericórdia de Caminha reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

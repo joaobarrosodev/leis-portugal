@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201679072:por
 title: Deliberação n.º 1056/2022
 short_title: null
-summary: Nomeação da Dr.ª Cláudia de Albuquerque Borges e Maia para Coordenadora Regional de Saúde Mental da Administração
-  Regional de Saúde
+summary: Nomeação da Dr.ª [nome] para Coordenadora Regional de Saúde Mental da Administração Regional de Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 O [Decreto-Lei n.º 113/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938), de 14 de dezembro, estabelece os princípios gerais e as regras da organização e funcionamento dos serviços de saúde mental e o artigo 13.º, determina que as Administrações Regionais de Saúde devem assegurar a implementação e acompanhamento do Plano Regional para a Saúde Mental e, consequentemente, a nomeação de uma Coordenação Regional de Saúde Mental.
 
-Na sequência da [Deliberação n.º 411/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/411-2022-181453947), publicada no Diário da República n.º 64/2022, Série II, de 31/03/2022, foi deliberado pelo Conselho Diretivo, em reunião datada de 03/08/2022, integrar a Dr.ª Cláudia de Albuquerque Borges e Maia, Coordenadora da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências, na mencionada Coordenação Regional de Saúde Mental da Administração Regional de Saúde, com produção de efeitos à data da deliberação.
+Na sequência da [Deliberação n.º 411/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/411-2022-181453947), publicada no Diário da República n.º 64/2022, Série II, de 31/03/2022, foi deliberado pelo Conselho Diretivo, em reunião datada de 03/08/2022, integrar a Dr.ª [nome], Coordenadora da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências, na mencionada Coordenação Regional de Saúde Mental da Administração Regional de Saúde, com produção de efeitos à data da deliberação.
 
 22 de setembro de 2022. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

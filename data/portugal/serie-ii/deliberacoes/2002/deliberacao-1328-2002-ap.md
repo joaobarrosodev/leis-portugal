@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1328/2002 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2002:
 
-Célia Maria Sousa Alexandre Garcia, Maria da Conceição Carvalho Ramos Barata e Teresa Prazeres Trigo, assistentes administrativas, escalão 3, índice 211, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeadas, precedendo concurso, assistentes administrativas principais, escalão 2, índice 225, do quadro do mesmo Subgrupo Hospitalar, ficando exoneradas do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativas, escalão 3, índice 211, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeadas, precedendo concurso, assistentes administrativas principais, escalão 2, índice 225, do quadro do mesmo Subgrupo Hospitalar, ficando exoneradas do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Maio de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

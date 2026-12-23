@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220216454:por
 title: Portaria n.º 456/2023
 short_title: null
-summary: Nomeação do 21700, Capitão-Tenente Hugo Filipe Bravo da Guia, para o cargo de Capitão do Porto de Lagos
+summary: Nomeação do [número], Capitão-Tenente [nome], para o cargo de Capitão do Porto de Lagos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o 21700 Capitão-tenente Hugo Filipe Bravo da Guia para o cargo de Capitão do Porto de Lagos, com efeitos à data de tomada da posse, em substituição do 20496 Capitão-de-fragata Pedro Luís Fernandes da Palma, que fica exonerado do referido cargo naquela data.
+Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-tenente [nome] para o cargo de Capitão do Porto de Lagos, com efeitos à data de tomada da posse, em substituição do [número] Capitão-de-fragata [nome], que fica exonerado do referido cargo naquela data.
 
-27-07-2023. - O Almirante da Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
+27-07-2023. - O Almirante da Autoridade Marítima Nacional, [nome], Almirante.
 
 316736597

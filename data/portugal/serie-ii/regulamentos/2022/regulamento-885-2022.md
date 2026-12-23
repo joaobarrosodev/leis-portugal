@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201090116:por
 title: Regulamento n.º 885/2022
 short_title: null
-summary: Projeto de Regulamento de Utilização e Funcionamento do Estádio Manuela Machado
+summary: Projeto de Regulamento de Utilização e Funcionamento do Estádio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ Joaquim Luís Nobre Pereira, Presidente da Câmara Municipal de Viana do Castelo
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido
 
-"Projeto de Regulamento de Utilização e Funcionamento do Estádio Manuela Machado
+"Projeto de Regulamento de Utilização e Funcionamento do Estádio [nome]
 
 Preâmbulo
 
@@ -125,7 +127,7 @@ Criar mais e melhores condições para a prática desportiva, de acordo com as a
 
 Estimular e incentivar o associativismo desportivo, proporcionando aos clubes, às coletividades e a outras entidades que se dedicam à promoção do desporto, condições e meios para melhorar a qualidade dos serviços que prestam na comunidade.
 
-O presente Regulamento visa estabelecer as normas de funcionamento e utilização do Estádio Municipal Manuela Machado, no sentido de proporcionar à comunidade escolar, clubes e coletividades do concelho de Viana do Castelo a prática saudável de atividades físicas e desportivas, proporcionando o acesso fácil dos cidadãos à prática desportiva que constitui fator de desenvolvimento desportivo no concelho. É por isso importante regulamentar as condições de utilização.
+O presente Regulamento visa estabelecer as normas de funcionamento e utilização do Estádio Municipal Manuela [nome], no sentido de proporcionar à comunidade escolar, clubes e coletividades do concelho de Viana do Castelo a prática saudável de atividades físicas e desportivas, proporcionando o acesso fácil dos cidadãos à prática desportiva que constitui fator de desenvolvimento desportivo no concelho. É por isso importante regulamentar as condições de utilização.
 
 Nota justificativa
 
@@ -135,7 +137,7 @@ O presente projeto de regulamento é elaborado com base nas disposições consta
 
 ###### Artigo 1.º — Objeto e Âmbito
 
-1 - O presente Regulamento estabelece as normas referentes à gestão e utilização das instalações do Estádio Municipal Manuela Machado.
+1 - O presente Regulamento estabelece as normas referentes à gestão e utilização das instalações do Estádio Municipal Manuela [nome].
 
 2 - O Estádio Municipal é uma infraestrutura desportiva municipal vocacionada para a formação, competição, recreação e para a realização de eventos desportivos.
 

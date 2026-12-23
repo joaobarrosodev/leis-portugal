@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ validation:
 
 Deliberação n.º 1004/2002. - Por deliberação de 6 de Junho de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Osvaldo José dos Santos d'Araújo - nomeado, precedendo concurso, inspector superior de 1.ª classe da carreira de inspecção de navios do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, inspector superior de 1.ª classe da carreira de inspecção de navios do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Ana Paula Braga da Costa Campos - nomeada, precedendo concurso, assessora principal, da carreira de técnico superior, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, assessora principal, da carreira de técnico superior, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-José Manuel da Graça Dias - nomeado, precedendo concurso, assessor principal, da carreira de técnico superior, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, assessor principal, da carreira de técnico superior, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Vítor Manuel Soares Francisco - nomeado, precedendo concurso, técnico profissional especialista da carreira de técnico profissional do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico profissional especialista da carreira de técnico profissional do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-José António Ramalhal Lopes - nomeado, precedendo concurso, técnico profissional principal da carreira de técnico profissional do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico profissional principal da carreira de técnico profissional do quadro especial transitório constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2002. - O Presidente do Conselho de Administração, Eduardo da Silva Martins.

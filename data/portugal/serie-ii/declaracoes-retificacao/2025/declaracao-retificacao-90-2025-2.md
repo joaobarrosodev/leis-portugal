@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 | Nome | Categoria | PR 31/12/2020 | NR 31/12/2020 | PR 01/01/2021 | NR 01/01/2021 |
 | --- | --- | --- | --- | --- | --- |
-| Aura Maria Duarte Jesus | Técnico Superior | 10 | 46 | 11 | 49 |
+| [nome] | Técnico Superior | 10 | 46 | 11 | 49 |
 
 deve ler-se:
 
 | Nome | Categoria | PR 31/12/2022 | NR 31/12/2022 | PR 01/01/2023 | NR 01/01/2023 |
 | --- | --- | --- | --- | --- | --- |
-| Aura Maria Duarte Jesus | Técnico Superior | 3 | 20 | 4 | 24 |
+| [nome] | Técnico Superior | 3 | 20 | 4 | 24 |
 
 14 de janeiro de 2025. - A Diretora-Geral, em regime de suplência, Maria de Lurdes Camacho.
 

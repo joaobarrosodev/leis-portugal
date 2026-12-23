@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1099/2004. - Por despacho do vogal executivo do Hospital de São Teotónio, S. A., de 22 de Julho de 2004:
 
-Maria do Carmo da Silva Abreu, assistente de pediatria, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - exonerada do quadro de pessoal deste Hospital, ao abrigo do Decreto-Lei n.º 427/98, de 7 de Dezembro, a partir de 1 de Agosto de 2004.
+[nome], assistente de pediatria, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - exonerada do quadro de pessoal deste Hospital, ao abrigo do Decreto-Lei n.º 427/98, de 7 de Dezembro, a partir de 1 de Agosto de 2004.
 
 10 de Agosto de 2004. - O Chefe da Repartição de Pessoal, António Martins da Silva.

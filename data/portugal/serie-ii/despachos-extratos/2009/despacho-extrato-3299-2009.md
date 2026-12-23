@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852657:por
 title: Despacho (extracto) n.º 3299/2009
 short_title: null
-summary: Nomeação para técnico superior principal do serviço social de Conceição Maria O. Bento
+summary: Nomeação para técnico superior principal do serviço social de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 3299/2009
 
-Por despacho do Coordenador da Sub-Região de Saúde de Aveiro de 31/12/2008, foi autorizada a nomeação para Técnico Superior Principal do Serviço Social - Conceição Maria Oliveira Bento para um lugar de quadro do Centro de Saúde de Santa Maria da Feira.
+Por despacho do Coordenador da Sub-Região de Saúde de Aveiro de 31/12/2008, foi autorizada a nomeação para Técnico Superior Principal do Serviço Social - [nome] para um lugar de quadro do Centro de Saúde de Santa Maria da Feira.
 
 (Isento de fiscalização prévia do TC)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 2323/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte, foram ratificadas as renovações do contrato de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, celebrado com as assistentes administrativas abaixo designadas, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Barão do Corvo, e início nas datas indicadas:
 
-Eugénia Maria Jesus Mesquita - 1 de Janeiro de 2005.
+[nome] - 1 de Janeiro de 2005.
 
-Sílvia Raquel Sousa Osório - 1 de Janeiro de 2005.
+[nome] - 1 de Janeiro de 2005.
 
-Susana Cristina Cunha Godinho Plácido - 29 de Dezembro de 2004.
+[nome] - 29 de Dezembro de 2004.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

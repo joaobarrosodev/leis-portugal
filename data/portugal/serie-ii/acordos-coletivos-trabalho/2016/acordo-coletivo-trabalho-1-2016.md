@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Sentindo essa necessidade, o Município da Trofa entendeu como primordial enceta
 
 Neste sentido regulamenta-se a duração e organização do tempo de trabalho, nomeadamente através da redução do período normal de trabalho das quarenta horas semanais previstas na lei para as trinta e cinco horas semanais, bem como a possibilidade de serem adotados diversas modalidades de trabalho, permitindo a conciliação a vida profissional com a vida pessoal e familiar e a realização das atividades do serviço;
 
-Trata-se de um documento que permitirá, certamente, aos trabalhadores do Município da Trofa uma maior conciliação da vida pessoal e familiar com a vida profissional e, concomitantemente, aumentará a motivação no desempenho das suas funções Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município da Trofa, representado pelo Presidente da Câmara Municipal, Dr. Sérgio Humberto Pereira da Silva, o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte (STAAE-ZN), representado pelo Dr. António Albano Gonçalves Teixeira, na qualidade de Vice-Presidente, e o Sindicato Nacional das Polícias Municipais (SNPM), representado pelo Sr. Pedro Rogério Rodrigues Maldonado e pelo Sr. Paulino José Teixeira de Freitas, na qualidade de mandatários.
+Trata-se de um documento que permitirá, certamente, aos trabalhadores do Município da Trofa uma maior conciliação da vida pessoal e familiar com a vida profissional e, concomitantemente, aumentará a motivação no desempenho das suas funções Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município da Trofa, representado pelo Presidente da Câmara Municipal, Dr. Sérgio Humberto Pereira da Silva, o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte (STAAE-ZN), representado pelo Dr. [nome], na qualidade de Vice-Presidente, e o Sindicato Nacional das Polícias Municipais (SNPM), representado pelo Sr. [nome] e pelo Sr. [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -521,13 +523,13 @@ Pelas Associações Sindicais:
 
 Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte (STAAE-ZN):
 
-António Albano Gonçalves Teixeira, Mandatário.
+[nome], Mandatário.
 
 Sindicato Nacional das Polícias Municipais (SNPM):
 
-Pedro Rogério Rodrigues Maldonado, membro da Direção.
+[nome], membro da Direção.
 
-Paulino José Teixeira de Freitas, membro da Direção.
+[nome], membro da Direção.
 
 Depositado em 09 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 396/2015, a fls. 87 do Livro n.º 1.
 

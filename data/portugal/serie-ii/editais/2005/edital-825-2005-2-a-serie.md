@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,20 +114,20 @@ d) Três exemplares do curriculum vitae detalhado, dactilografado, em formato de
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Isabel Maria Carrilho Calado Antunes Lopes, professora-adjunta da Escola Superior de Educação de Coimbra.
+Presidente - Doutora [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
 Vogais efectivos:
 
-Mestre José Pedro Cerdeira Coelho e Silva, professor-adjunto da Escola Superior de Educação de Coimbra.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Coimbra.
 
-Mestre Anabela Sousa Lopes, professora-adjunta da Escola Superior de Comunicação Social.
+Mestre [nome], professora-adjunta da Escola Superior de Comunicação Social.
 
 Vogais suplentes:
 
-Mestre Helena Maria dos Santos Nunes Ribeiro, professora-adjunta da Escola Superior de Comunicação Social, Instituto Politécnico de Lisboa.
+Mestre [nome], professora-adjunta da Escola Superior de Comunicação Social, Instituto Politécnico de Lisboa.
 
-Mestre Rui Fernando Almeida Simões, professor-adjunto da Escola Superior de Comunicação Social.
+Mestre [nome], professor-adjunto da Escola Superior de Comunicação Social.
 
-Doutor Paulo Renato Martins Ribeiro Silva Lourenço, professor auxiliar da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
+Doutor [nome], professor auxiliar da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
 19 de Setembro de 2005. - O Presidente, José Manuel Torres Farinha.

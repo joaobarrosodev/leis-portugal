@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,43 +112,43 @@ Quadro de Oficiais PILAV
 
 Tenente:
 
-ALF PILAV 135346-C, Francisco de Oliveira Reis - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135315-C, Marco António Gonçalves Moreira - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135359-E, Tiago Luís Alves Pereira - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135332-C, Sérgio Pinto da Silva - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135352-H, Filipe Dias Fernandes - BA6
+ALF PILAV [número], [nome] - BA6
 
-ALF PILAV 135353-F, Luis Tiago da Silva Fernandes - BA11
+ALF PILAV [número], [nome] - BA11
 
-ALF PILAV 135327-G, Rómulo Magalhães Alves Pereira - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135335-H, Nelson Ferreira - BA11
+ALF PILAV [número], [nome] - BA11
 
-ALF PILAV 135374-J, Diogo Filipe Lourenço Jorge - BA6
+ALF PILAV [número], [nome] - BA6
 
-ALF PILAV 135321-H, Tiago Miguel Ferreira Marques - BA11
+ALF PILAV [número], [nome] - BA11
 
-ALF PILAV 135356-L, Pedro Filipe Taveira Seixas Nunes - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135331-E, Diogo Alexandre Coelho Bento - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135328-E, Steve Santos Morais - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135312-J, João Pedro Silva Vieira Gomes - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135317-K, Samuel Henrique da Fonseca Gartner - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135334-K, Fábio David Fernandes Gonçalves - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135354-D, Rui André Góis Sancho - BA11
+ALF PILAV [número], [nome] - BA11
 
-ALF PILAV 135350-A, Daniel Filipe Rodrigues Teixeira - CPESFA
+ALF PILAV [número], [nome] - CPESFA
 
-ALF PILAV 135378-A, Bruno Alexandre do Rego Pais de Aguiar - BA6
+ALF PILAV [número], [nome] - BA6
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -156,6 +158,6 @@ ALF PILAV 135378-A, Bruno Alexandre do Rego Pais de Aguiar - BA6
 
 5 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207418964

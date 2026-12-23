@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,19 +230,19 @@ h) Lista resumo com indicação das publicações científicas que hajam sido se
 
 5.1 - O júri tem a seguinte constituição:
 
-Presidente - Reitor da Universidade dos Açores, Professor Doutor João Luís Roque Baptista Gaspar
+Presidente - Reitor da Universidade dos Açores, Professor Doutor [nome]
 
 Vogais:
 
-Doutor Carlos Alberto Silva Melo Santos, Professor Catedrático da Faculdade de Economia e Gestão da Universidade dos Açores;
+Doutor [nome], Professor Catedrático da Faculdade de Economia e Gestão da Universidade dos Açores;
 
-Doutor João Luís Correia Duque, Professor Catedrático do ISEG - Lisbon School of Economics and Management da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do ISEG - Lisbon School of Economics and Management da Universidade de Lisboa;
 
-Doutor Manuel José da Rocha Armada, Professor Catedrático da Escola de Economia e Gestão da Universidade do Minho;
+Doutor [nome], Professor Catedrático da Escola de Economia e Gestão da Universidade do Minho;
 
-Doutor Mário José Amaral Fortuna, Professor Catedrático da Faculdade de Economia e Gestão da Universidade dos Açores;
+Doutor [nome], Professor Catedrático da Faculdade de Economia e Gestão da Universidade dos Açores;
 
-Doutor Vítor Fernando da Conceição Gonçalves, Professor Catedrático do ISEG - Lisbon School of Economics and Management da Universidade de Lisboa.
+Doutor [nome], Professor Catedrático do ISEG - Lisbon School of Economics and Management da Universidade de Lisboa.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 O [Decreto-Lei n.º 41/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2015-66837098), de 24 de março, aprovou a atribuição de um subsídio social de mobilidade aos cidadãos beneficiários, no âmbito dos serviços aéreos entre o Continente e a Região Autónoma dos Açores (RAA) e entre esta e a Região Autónoma da Madeira (RAM), prosseguindo objetivos de coesão social e territorial.
 
-Nos termos do referido diploma legal, regulamentado pela [Portaria n.º 95-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/95-a-2015-66868367), de 27 de março, o subsídio social de mobilidade é atribuído aos passageiros estudantes, aos passageiros residentes na RAA e aos passageiros residentes equiparados que reúnam, à data da realização da viagem, as condições de elegibilidade estabelecidas no mesmo.
+Nos termos do referido diploma legal, regulamentado pela [Portaria n.º 95-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/95-a-2015-66868367), de 27 de março, o subsídio social de mobilidade é atribuído aos passageiros estudantes, aos passageiros residentes na [morada] e aos passageiros residentes equiparados que reúnam, à data da realização da viagem, as condições de elegibilidade estabelecidas no mesmo.
 
 Nos termos do artigo 5.º do referido decreto-lei, o pagamento do subsídio social de mobilidade é efetuado pela entidade prestadora do serviço de pagamento designada para o efeito, pelos membros do Governo responsáveis pelas áreas das finanças e do transporte aéreo, que demonstre ter capacidade e experiência de prestação de serviços de pagamento, sendo a prestação do serviço atribuída de acordo com as normas de contratação pública, sempre que aplicável.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 944/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 22 de Fevereiro de 2001.
 
-Maria Beatriz Silva Ferreira, enfermeira graduada do quadro de pessoal do Hospital Distrital de Faro - autorizada a transferência para esta Sub-Região de Saúde, do quadro de pessoal do Hospital de São José de Fafe, para idêntica categoria.
+[nome], enfermeira graduada do quadro de pessoal do Hospital Distrital de Faro - autorizada a transferência para esta Sub-Região de Saúde, do quadro de pessoal do Hospital de São José de Fafe, para idêntica categoria.
 
 18 de Abril de 2001. - O Presidente do Conselho de Administração, José Alberto Oliveira Castro Peixoto.

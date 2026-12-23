@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Deliberação de delegação de competências do conselho directivo do Instituto
 
 Profissional, I. P., no director do Departamento de Recursos Humanos
 
-O conselho directivo, nos termos e ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º no estatuto do pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no director do Departamento de Recursos Humanos, licenciado João Carlos Pereira Saraiva, para, no âmbito das atribuições que incumbem ao Departamento de Recursos Humanos que dirige:
+O conselho directivo, nos termos e ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º no estatuto do pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no director do Departamento de Recursos Humanos, licenciado [nome], para, no âmbito das atribuições que incumbem ao Departamento de Recursos Humanos que dirige:
 
 a) Assinar a correspondência e o expediente necessários ao bom funcionamento dos serviços, em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e dos demais documentos destinados aos órgãos e respectivos titulares da Presidência da República, Assembleia da República, Governo e tribunais superiores, às entidades e organismos internacionais, ao Provedor de Justiça e às confederações patronais e sindicais;
 

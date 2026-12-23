@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Alvará n.º 3/2007
 
-Para os devidos efeitos se faz saber que, ao abrigo do n.º 2 do artigo 18.º do [Decreto-Lei n.º 133-A/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-a-1997-158178), de 30 de Maio, é emitido o presente alvará de abertura e funcionamento do estabelecimento denominado por Casa de Repouso do Ameal, sito em Ribeiro do Amial, Menoita, freguesia de Pera de Moço, concelho da Guarda, distrito da Guarda, propriedade da Casa de Repouso do Ameal, Lda., cujo requerente é António Joaquim Pires.
+Para os devidos efeitos se faz saber que, ao abrigo do n.º 2 do artigo 18.º do [Decreto-Lei n.º 133-A/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-a-1997-158178), de 30 de Maio, é emitido o presente alvará de abertura e funcionamento do estabelecimento denominado por Casa de Repouso do Ameal, sito em [nome], Menoita, freguesia de Pera de Moço, concelho da Guarda, distrito da Guarda, propriedade da Casa de Repouso do Ameal, Lda., cujo requerente é [nome].
 
 As actividades e a respectiva lotação máxima autorizadas são as seguintes:
 

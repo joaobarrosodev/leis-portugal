@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 710/2006
 
-Deliberação n.º 710/2006. - A firma AstraZeneca Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos Exanta, Comprimido Revestido por Película a 24 mg, concedida em 26 de Maio de 2004, consubstanciada na autorização com o registo n.º 5096284, e Melagatran AstraZeneca, Solução Injectável a 3 mg/0,3 ml, concedida em 26 de Maio de 2004, consubstanciada na autorização com o registo n.º 5096383, requereu ao INFARMED a revogação dos mesmos, conforme ofício de 24 de Fevereiro de 2006.
+Deliberação n.º 710/2006. - A firma AstraZeneca Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos Exanta, Comprimido Revestido por Película a 24 mg, concedida em 26 de Maio de 2004, consubstanciada na autorização com o registo n.º [número], e [nome], Solução Injectável a 3 mg/0,3 ml, concedida em 26 de Maio de 2004, consubstanciada na autorização com o registo n.º 5096383, requereu ao INFARMED a revogação dos mesmos, conforme ofício de 24 de Fevereiro de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

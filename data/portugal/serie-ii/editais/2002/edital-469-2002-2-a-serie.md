@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,19 +132,19 @@ h) Menção expressa da disponibilidade para o exercício imediato de funções 
 
 7 - A composição do júri é a seguinte:
 
-Presidente - Prof.ª Doutora Christine Escallier, professora auxiliar.
+Presidente - Prof.ª [nome], professora auxiliar.
 
 Vogais efectivos:
 
-Prof. Doutor Carlos Manuel Nogueira Fino, professor associado.
+Prof. [nome], professor associado.
 
-Prof.ª Doutora Jesus Maria Angélica Fernandes Sousa, professora associada.
+Prof.ª [nome], professora associada.
 
 Vogais suplentes:
 
-Prof.ª Aldina Mécia Loja e Silva Melo, professora auxiliar.
+Prof.ª [nome], professora auxiliar.
 
-Prof. Doutor António Maria Veloso Bento, professor auxiliar.
+Prof. [nome], professor auxiliar.
 
 8 - O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

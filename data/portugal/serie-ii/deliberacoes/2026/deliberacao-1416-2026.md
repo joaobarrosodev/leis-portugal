@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,19 +117,19 @@ j) Identificar oportunidades de simplificação, uniformização e automatizaç�
 
 3 - Afetar temporariamente à EMAPRA, pelo período da sua duração e com manutenção dos direitos inerentes aos postos de trabalho de origem, os seguintes trabalhadores do mapa de pessoal da Casa Pia de Lisboa, I. P.:
 
-a) Tiago Luís dos Santos Albuquerque Rodrigues, Técnico Superior.
+a) [nome], Técnico Superior.
 
-b) Helena Margarida de Matos Carvalho, Técnica Superior.
+b) [nome], Técnica Superior.
 
-c) Vasco André Ferreira Dias Mateus, Técnico Superior.
+c) [nome], Técnico Superior.
 
-d) Carla Sofia Ribeiro Costa, Assistente Técnica.
+d) [nome], Assistente Técnica.
 
-e) Paulo César da Silva Martins Ribeiro, Assistente Técnico.
+e) [nome], Assistente Técnico.
 
-f) Fátima Domingos, Assistente Operacional.
+f) [nome], Assistente Operacional.
 
-4 - Designar Tiago Luís dos Santos Albuquerque Rodrigues como Coordenador da EMAPRA, equiparado, para efeitos remuneratórios, a diretor técnico. A designação e a equiparação remuneratória produzem efeitos a partir do início de funcionamento da equipa e cessam com o termo da sua duração ou com a sua extinção antecipada.
+4 - Designar [nome] como Coordenador da EMAPRA, equiparado, para efeitos remuneratórios, a diretor técnico. A designação e a equiparação remuneratória produzem efeitos a partir do início de funcionamento da equipa e cessam com o termo da sua duração ou com a sua extinção antecipada.
 
 5 - A duração da equipa pode ser prorrogada por deliberação expressa do Conselho Diretivo, a publicar no Diário da República, fundamentada na avaliação dos resultados e na subsistência dos objetivos específicos de natureza multidisciplinar e temporária.
 

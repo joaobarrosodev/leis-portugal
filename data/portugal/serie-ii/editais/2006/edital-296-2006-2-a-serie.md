@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ d) Quaisquer outros documentos que os candidatos entendam dever apresentar por c
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Dr.ª Ana Isabel Bernardino Rodrigues Medeiros, chefe de divisão do Departamento Jurídico do Instituto Politécnico de Viseu.
+Presidente - Dr.ª [nome], chefe de divisão do Departamento Jurídico do Instituto Politécnico de Viseu.
 
 Vogais efectivos:
 
-Edna Maria Roque Abrantes Soares, chefe de secção do Instituto Politécnico de Viseu.
+[nome], chefe de secção do Instituto Politécnico de Viseu.
 
-Salomite Almeida Barbosa Figueiredo Esteves Dias, assistente administrativa especialista do Instituto Politécnico de Viseu.
+[nome], assistente administrativa especialista do Instituto Politécnico de Viseu.
 
 Vogais suplentes:
 
-Olga Maria das Neves Cabido Sá e Melo, chefe de secção do Instituto Politécnico de Viseu.
+[nome], chefe de secção do Instituto Politécnico de Viseu.
 
-Maria Odete Gomes Mota, Chefe de Secção do Instituto Politécnico de Viseu.
+[nome], Chefe de Secção do Instituto Politécnico de Viseu.
 
 14 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

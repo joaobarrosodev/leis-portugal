@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ h) Certidão do registo criminal.
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Professor associado Augusto José Franco de Oliveira.
+Presidente - Professor associado [nome].
 
 Vogais efectivos:
 
-Professor catedrático Carlos Alberto dos Santos Braumann.
+Professor catedrático [nome].
 
-Professor associado José Rodrigues Dias.
+Professor associado [nome].
 
 Vogais suplentes:
 
-Professor auxiliar Russel Alpizar-Jara.
+Professor auxiliar [nome].
 
-Professor auxiliar Jorge Salazar Serrano.
+Professor auxiliar [nome].
 
 9 - A lista dos candidatos admitidos bem como a lista de classificação final serão afixadas nos seguintes locais:
 
@@ -168,6 +170,6 @@ Colégio Espírito Santo - Expositor do Gabinete de Relações Públicas;
 
 Serviços Administrativos - Expositor do Gabinete de Gestão de Recursos Humanos;
 
-Colégio Luís António Verney - Expositor do Departamento de Matemática.
+Colégio [nome] - Expositor do Departamento de Matemática.
 
 18 de Outubro de 2000. - O Reitor, Jorge Quina Ribeiro de Araújo.

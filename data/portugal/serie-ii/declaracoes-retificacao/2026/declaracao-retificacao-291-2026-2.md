@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Para os devidos efeitos e no uso da competência delegada pelo presidente da Câ
 
 Assim, no sumário e no título, onde se lê:
 
-«Celebração de contrato de trabalho por tempo indeterminado na categoria de técnico superior - direito - Nelson Jorge Correia Raposo»
+«Celebração de contrato de trabalho por tempo indeterminado na categoria de técnico superior - direito - [nome]»
 
 deve ler-se:
 
-«Celebração de contrato de trabalho por tempo indeterminado na categoria de assistente técnico-administrativo - Nelson Jorge Correia Raposo»
+«Celebração de contrato de trabalho por tempo indeterminado na categoria de assistente técnico-administrativo - [nome]»
 
 27 de março de 2026. - O Vereador, Luís Carlos Reis Ventura.
 

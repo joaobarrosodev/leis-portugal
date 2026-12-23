@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1977/2000 - AP. - Por deliberação de 19 de Setembro de 2000 do conselho de administração do Centro:
 
-Maria Isabel Martins Vidal Correia Santos, enfermeira graduada, nível I, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2000, pelo período de um ano.
+[nome], enfermeira graduada, nível I, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2000, pelo período de um ano.
 
 Por deliberação de 26 de Setembro de 2000 do conselho de administração do Centro:
 
-Maria Soledade Correia Neves, enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2000, pelo período de 90 dias.
+[nome], enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Outubro de 2000, pelo período de 90 dias.
 
 Por deliberação de 3 de Outubro de 2000 do conselho de administração do Centro:
 
-Ana Cristina Vicente Seabra Cardoso Teles, assistente principal da carreira técnica superior de saúde, ramo de farmácia, do quado deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de um ano.
+[nome], assistente principal da carreira técnica superior de saúde, ramo de farmácia, do quado deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2000, pelo período de um ano.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 561/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 23 de Março de 2005:
 
-Dr. João António Costa Cabral Albuquerque e Castro, assistente hospitalar graduado de cirurgia vascular do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais - promovido a chefe de serviço de cirurgia vascular do quadro do mesmo Hospital, em regime de tempo completo, de trinta e cinco horas semanais, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
+Dr. [nome], assistente hospitalar graduado de cirurgia vascular do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais - promovido a chefe de serviço de cirurgia vascular do quadro do mesmo Hospital, em regime de tempo completo, de trinta e cinco horas semanais, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
 
 4 de Abril de 2005. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

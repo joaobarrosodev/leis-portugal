@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 O Edifício onde se encontra instalado o Museu Militar encontra-se classificado como imóvel de interesse público, conforme [Decreto n.º 45 327](https://diariodarepublica.pt/dr/detalhe/decreto/45327-1963-687977), publicado no Diário do Governo, 1.ª série, n.º 251, de 25 de outubro de 1963.
 
-Data do reinado de D. João V a reedificação das tercenas das Portas da Cruz, desaparecidas num incêndio em 1726, que serviam de apoio a várias instituições públicas da cidade. O magnífico portal poente, da autoria de Fernando de Larre, data ainda da primeira campanha de obras do novo edifício, que foi reformado, mesmo antes de estar concluído, após o Terramoto de 1755, para ser entregue ao Real Arsenal do Exército. As intervenções no imóvel continuaram a desenrolar-se ao longo de todo o século xix, e na segunda metade da centúria algumas salas do edifício setecentista - decoradas por nomes tão relevantes como Pedro Alexandrino ou Bruno José do Vale - foram adaptadas a museu, função que o monumento conserva até a atualidade.
+Data do reinado de [nome] V a reedificação das tercenas das Portas da Cruz, desaparecidas num incêndio em 1726, que serviam de apoio a várias instituições públicas da cidade. O magnífico portal poente, da autoria de [nome], data ainda da primeira campanha de obras do novo edifício, que foi reformado, mesmo antes de estar concluído, após o Terramoto de 1755, para ser entregue ao Real Arsenal do Exército. As intervenções no imóvel continuaram a desenrolar-se ao longo de todo o século xix, e na segunda metade da centúria algumas salas do edifício setecentista - decoradas por nomes tão relevantes como [nome] ou [nome] - foram adaptadas a museu, função que o monumento conserva até a atualidade.
 
 A envolvente do imóvel abrange a frente marítima das expansões portuárias do Plano Geral da primeira metade do século xx, bem como tecido consolidado do núcleo histórico da cidade de Lisboa, incluindo frentes urbanas, conjuntos arquitetónicos e imóveis de interesse patrimonial reconhecido, bem como as respetivas servidões administrativas.
 
@@ -133,7 +135,7 @@ São criadas três ASA, conforme planta constante do anexo referido, em que:
 
 Na Zona A:
 
-As obras a realizar devem ser precedidas de uma intervenção arqueológica prévia, e devem promover a preservação, manutenção e valorização do monumento (traçado da Muralha Fernandina).
+As obras a realizar devem ser precedidas de uma intervenção arqueológica prévia, e devem promover a preservação, manutenção e valorização do monumento (traçado da [nome]).
 
 Na Zona B:
 

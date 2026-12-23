@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Declaração de rectificação n.º 35/2010
 
 Por ter saído com inexactidão no aviso n.º 21867/2009, publicado no Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2009, o n.º 30, rectifica-se que onde se lê:
 
-«1.º Vogal efectivo: Isabel Maria Duarte Melo Moura - Chefe de Divisão de Medidas e Ensaios.»
+«1.º Vogal efectivo: [nome] - Chefe de Divisão de Medidas e Ensaios.»
 
 deve ler-se:
 
-«1.º vogal efectivo: Isabel Maria Nunes Bravo Moura, chefe de divisão de Medidas e Ensaios.»
+«1.º vogal efectivo: [nome], chefe de divisão de Medidas e Ensaios.»
 
 4 de Janeiro de 2010. - A Directora, Fernanda da Piedade Martins Chilrito Mendes Bernardo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 
 a) Sobre fundo de cor branca;
 
-b) À esquerda, variante estilizada e parcial do escudo nacional sem representação dos 7 castelos e com cinco escudetes postos em aspa (ou quincunce) e desenhados a cor cinzenta escura ladeado à direita por 6 paralelogramos interligados entre si de cor verde clara, verde-escuro, vermelho e vermelho escuro e um triângulo de cor cinzenta, remetendo para as iniciais do Ministério da Administração Interna e para os princípios de união, eficiência, integração, interajuda e esforço conjunto. À direita do símbolo um elemento gráfico separador constituído por uma linha vertical de cor cinzenta e, à direita desta, o logótipo. Este utilizando a fonte tipográfica Palatino Linotype contendo em 3 linhas a sigla SGMAI, a palavra "Secretaria" e na última linha a palavra "Geral". Na parte inferior e centrado ao símbolo e a estas 3 linhas, surge a identificação da tutela, "Ministério da Administração Interna".
+b) À esquerda, variante estilizada e parcial do escudo nacional sem representação dos 7 castelos e com cinco escudetes postos em aspa (ou quincunce) e desenhados a cor cinzenta escura ladeado à direita por 6 paralelogramos interligados entre si de cor verde clara, verde-escuro, vermelho e vermelho escuro e um triângulo de cor cinzenta, remetendo para as iniciais do Ministério da Administração Interna e para os princípios de união, eficiência, integração, interajuda e esforço conjunto. À direita do símbolo um elemento gráfico separador constituído por uma linha vertical de cor cinzenta e, à direita desta, o logótipo. Este utilizando a fonte tipográfica [nome] contendo em 3 linhas a sigla SGMAI, a palavra "Secretaria" e na última linha a palavra "Geral". Na parte inferior e centrado ao símbolo e a estas 3 linhas, surge a identificação da tutela, "Ministério da Administração Interna".
 
 2 - Tradução cromática das cores do símbolo e logótipo para diferentes sistemas de impressão e de utilização:
 
@@ -189,7 +191,7 @@ Cinzento Claro (símbolo e logótipo):
 
 Cmyk: C 46 % M 37 % Y 34 % K 15 %
 
-Pantone: Cool Gray 8C
+Pantone: [nome] 8C
 
 Ncs: 5000-N
 
@@ -209,7 +211,7 @@ Rgb: R 60 % G 60 % B 60 %
 
 HEXADECIMAL: # 3C3C3C
 
-Família Tipográfica utilizado: Palatino Linotype.
+Família Tipográfica utilizado: [nome].
 
 Composição símbolo/logótipo: o símbolo situa-se à esquerda do logótipo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Considerando que a Assembleia da República foi informada, nos termos do artigo 
 
 Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º, ambos da Lei de Defesa Nacional e nos termos do disposto no artigo 1.º e no n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos Decretos-Leis n.os [348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, determina o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como participação de Portugal para a missão da OTAN no âmbito das Assurance Measures, através do Standing NATO Maritime Group 1 (SNMG1), uma unidade naval da Classe "Bartolomeu Dias" e respetiva guarnição, incluindo como meios orgânicos, um destacamento de helicópteros e equipa de abordagem, bem como a praticar os atos necessários para, ainda no âmbito desta participação nacional, ser assumido o Comando do SNMG1 por um Oficial general, cujo estado-maior internacional embarcado integra uma componente nacional.
+1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como participação de Portugal para a missão da OTAN no âmbito das Assurance Measures, através do Standing NATO Maritime Group 1 (SNMG1), uma unidade naval da Classe "[nome]" e respetiva guarnição, incluindo como meios orgânicos, um destacamento de helicópteros e equipa de abordagem, bem como a praticar os atos necessários para, ainda no âmbito desta participação nacional, ser assumido o Comando do SNMG1 por um Oficial general, cujo estado-maior internacional embarcado integra uma componente nacional.
 
 2 - A participação nacional na missão OTAN, prevista no número anterior, executa a tarefa de patrulha intensa de área, no mar Báltico, no mar Negro e no mar Mediterrâneo.
 

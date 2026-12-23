@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:852762950:por
 title: Deliberação n.º 219/2024
 short_title: null
-summary: Nomeação da Dr.ª Maria Gonzalez Mora, assistente graduada da especialidade de medicina geral e familiar, como coordenadora
-  do internato médico de medicina geral e familiar do Algarve, da Administração Regional de Saúde do Algarve, I. P.
+summary: Nomeação da Dr.ª [nome], assistente graduada da especialidade de medicina geral e familiar, como coordenadora do
+  internato médico de medicina geral e familiar do Algarve, da Administração Regional de Saúde do Algarve, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Ao abrigo do ponto n.º 2, do artigo 13.º, da Portaria n.º 79/2018 de 16 de março, os coordenadores das especialidades de medicina geral e familiar e de saúde pública são nomeados por despacho do Conselho Diretivo da ARS, I. P., respetiva, por um período de três anos renovável, de entre médicos com a respetiva especialidade com reconhecida competência e experiência na formação de médicos internos.
 
-Atendendo a que a Dra. Maria Gonzalez Mora, Assistente Graduada da especialidade de Medicina Geral e Familiar do mapa de pessoal do Agrupamento de Centros de Saúde do Algarve III - Sotavento, vem exercendo as funções de Coordenadora do Internato Médico de Medicina Geral e Familiar do Algarve, conforme nomeação conferida por deliberação do Conselho Diretivo de 02 de março de 2022, com efeitos a 7 de julho de 2020, pelo período de três anos;
+Atendendo a que a Dra. [nome], Assistente Graduada da especialidade de Medicina Geral e Familiar do mapa de pessoal do Agrupamento de Centros de Saúde do Algarve III - Sotavento, vem exercendo as funções de Coordenadora do Internato Médico de Medicina Geral e Familiar do Algarve, conforme nomeação conferida por deliberação do Conselho Diretivo de 02 de março de 2022, com efeitos a 7 de julho de 2020, pelo período de três anos;
 
-Atendendo a que a Dra. Maria Gonzalez Mora, demonstra reunir o perfil e as condições necessárias para o desempenho destas funções, o Conselho Diretivo, em reunião datada de 18 de maio de 2023, deliberou nomear a Dra. Maria Gonzalez Mora, como Coordenadora do Internato Médico de Medicina Geral e Familiar do Algarve, com efeitos a 05 de maio de 2023, pelo período de três anos.
+Atendendo a que a Dra. [nome], demonstra reunir o perfil e as condições necessárias para o desempenho destas funções, o Conselho Diretivo, em reunião datada de 18 de maio de 2023, deliberou nomear a Dra. [nome], como Coordenadora do Internato Médico de Medicina Geral e Familiar do Algarve, com efeitos a 05 de maio de 2023, pelo período de três anos.
 
 29 de janeiro de 2024. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

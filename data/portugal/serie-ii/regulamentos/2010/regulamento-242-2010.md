@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,15 +145,15 @@ validation:
 
 # Regulamento n.º 242/2010
 
-O [Decreto-Lei n.º 173/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2009-493025), de 3 de Agosto, que aprova o Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, veio consagrar um nível de protecção elevado para as denominações de origem Porto e Douro e para a indicação geográfica Duriense, bem como para as respectivas menções tradicionais. Impõe-se assegurar a referida protecção através de uma disciplina completa e integrada da apresentação, designação e protecção das referidas denominações de origem, indicação geográfica e menções tradicionais.
+O [Decreto-Lei n.º 173/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2009-493025), de 3 de Agosto, que aprova o Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, veio consagrar um nível de protecção elevado para as denominações de origem [nome] e [nome] e para a indicação geográfica Duriense, bem como para as respectivas menções tradicionais. Impõe-se assegurar a referida protecção através de uma disciplina completa e integrada da apresentação, designação e protecção das referidas denominações de origem, indicação geográfica e menções tradicionais.
 
-O [Decreto-Lei n.º 47/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2007-518860), de 27 de Fevereiro, que aprova a Lei Orgânica do Instituto dos Vinhos do Porto e do Douro, IP (IVDP, IP) estabelece na alínea q) do n.º 2 do artigo 5.º que é competência do Presidente do IVDP, IP a organização da inscrição e o condicionamento do uso de todas as marcas, rótulos e embalagens destinados à identificação dos vinhos com denominação de origem Porto ou Douro ou com indicação geográfica Duriense.
+O [Decreto-Lei n.º 47/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2007-518860), de 27 de Fevereiro, que aprova a Lei Orgânica do Instituto dos Vinhos do Porto e do Douro, IP (IVDP, IP) estabelece na alínea q) do n.º 2 do artigo 5.º que é competência do Presidente do IVDP, IP a organização da inscrição e o condicionamento do uso de todas as marcas, rótulos e embalagens destinados à identificação dos vinhos com denominação de origem [nome] ou Douro ou com indicação geográfica Duriense.
 
 A disciplina da rotulagem - designação, apresentação e protecção - encontra-se disseminada por diversa regulamentação comunitária e nacional pelo que se torna necessário atender às múltiplas alterações legislativas verificadas, à experiência do organismo certificador e às necessidades de adaptação do sector às exigências do mercado, sem prejuízo das particularidades regionais que a identidade de uma tradição acumulada impõe e de uma eficaz individualização do vinho perante os consumidores num quadro de concorrência.
 
 O presente regulamento apresenta-se articulado com o objectivo de disciplinar os domínios não abrangidos pela regulamentação comunitária ou nacional ou em que os Estados membros ou os organismos de certificação competentes gozam de liberdade regulamentadora, evitando-se as repetições e as desactualizações derivadas da dinâmica legislativa, em especial a comunitária. Procede-se, igualmente, à fusão e actualização de três regulamentos anteriores do IVDP, IP - Regulamentos n.º 36/2005, n.º 23/2006 e n.º 48/2006 - e dá-se cumprimento ao imposto pelo citado Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro no que respeita à regulamentação das menções tradicionais e à definição do estágio dos vinhos.
 
-Por fim, as menções tradicionais da denominação de origem Porto merecem uma especial disciplina. O reconhecimento e a disciplina de algumas destas menções são muito antigos. É o caso, por exemplo, dos vinhos do Porto Ruby e Vintage. Se o uso de algumas dessas menções remonta a meados do século XVIII, a disciplina jurídica começa a esboçar-se no início do século XX com o [Decreto n.º 20](https://diariodarepublica.pt/dr/detalhe/decreto/20-1913-586447):956, de 2 de Março de 1932, relativo ao comércio dos vinhos do Porto. A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP) no uso dos seus poderes de disciplina emanou o Regulamento das Categorias Especiais do Vinho do Porto aprovado pelo Conselho Geral do IVP em 27 de Novembro de 1973, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções Vintage, Late Bottled Vintage, vinho do Porto com data de colheita e vinho do Porto com indicação de idade. De seguida, foi publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de Junho, que aprovou o Regulamento da Denominação de Origem Vinho do Porto, que no seu artigo 11.º, n.º 1, alínea c), definiu e regulamentou, nomeadamente, o vinho do Porto Vintage, Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade. O prestígio destas menções é retomado no [Regulamento n.º 36/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/36-2005-2243876) das categorias especiais do vinho do Porto e no citado Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro. Perante a regulamentação específica de que gozam, o seu uso tradicional, bem como o modo preciso com que estão definidas, as menções do vinho do Porto beneficiam de grande reputação e de uma clara força distintiva ou apelativa que a actual disciplina deverá reforçar. São menções que identificam categorias de vinho do Porto que pelo seu nível de qualidade e características organolépticas próprias e específicas, apenas podemos encontrar nesta categoria de vinho. As menções tradicionais do vinho do Porto estão intimamente associadas à denominação de origem e a uma tradição típica da Região Demarcada do Douro. São modos de expressão dos conhecimentos humanos próprios de uma região determinada conjugados com as inimitáveis características do meio natural. Neste sentido, pretende-se com o actual regulamento contribuir para a valorização das categorias especiais do vinho do Porto, assegurar-lhes uma disciplina que concorra para a afirmação do seu grande renome, atestando a tipicidade e a unicidade baseadas em métodos de elaboração e de envelhecimento, com uma qualidade, cor, aroma e sabor que lhe atribuem características excepcionais ou singulares.
+Por fim, as menções tradicionais da denominação de origem [nome] merecem uma especial disciplina. O reconhecimento e a disciplina de algumas destas menções são muito antigos. É o caso, por exemplo, dos vinhos do Porto [nome]. Se o uso de algumas dessas menções remonta a meados do século XVIII, a disciplina jurídica começa a esboçar-se no início do século XX com o [Decreto n.º 20](https://diariodarepublica.pt/dr/detalhe/decreto/20-1913-586447):956, de 2 de Março de 1932, relativo ao comércio dos vinhos do Porto. A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP) no uso dos seus poderes de disciplina emanou o Regulamento das Categorias Especiais do Vinho do Porto aprovado pelo Conselho Geral do IVP em 27 de Novembro de 1973, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções [nome], Late Bottled Vintage, vinho do Porto com data de colheita e vinho do Porto com indicação de idade. De seguida, foi publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de Junho, que aprovou o Regulamento da Denominação de Origem Vinho do Porto, que no seu artigo 11.º, n.º 1, alínea c), definiu e regulamentou, nomeadamente, o vinho do Porto [nome], Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade. O prestígio destas menções é retomado no [Regulamento n.º 36/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/36-2005-2243876) das categorias especiais do vinho do Porto e no citado Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro. Perante a regulamentação específica de que gozam, o seu uso tradicional, bem como o modo preciso com que estão definidas, as menções do vinho do Porto beneficiam de grande reputação e de uma clara força distintiva ou apelativa que a actual disciplina deverá reforçar. São menções que identificam categorias de vinho do Porto que pelo seu nível de qualidade e características organolépticas próprias e específicas, apenas podemos encontrar nesta categoria de vinho. As menções tradicionais do vinho do Porto estão intimamente associadas à denominação de origem e a uma tradição típica da Região Demarcada do Douro. São modos de expressão dos conhecimentos humanos próprios de uma região determinada conjugados com as inimitáveis características do meio natural. Neste sentido, pretende-se com o actual regulamento contribuir para a valorização das categorias especiais do vinho do Porto, assegurar-lhes uma disciplina que concorra para a afirmação do seu grande renome, atestando a tipicidade e a unicidade baseadas em métodos de elaboração e de envelhecimento, com uma qualidade, cor, aroma e sabor que lhe atribuem características excepcionais ou singulares.
 
 Assim, nos termos do disposto nos artigos 19.º, n.os 1 e 3, 22.º, 23.º, n.os 1 e 3, 26.º, n.os 1 e 3, 28.º, n.os 1 e 3, 32.º, n.º 4, e 33.º, n.os 1 e 3, do Estatuto das denominações de origem e indicação geográfica da Região Demarcada do Douro, aprovado pelo [Decreto-Lei n.º 173/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2009-493025), de 3 de Agosto, e dos artigos 5.º, n.º 2, alíneas e), f), e q), 8.º, n.º 2, alínea c), e 9.º, n.º 2, alínea c), do [Decreto-Lei n.º 47/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2007-518860), de 27 de Fevereiro, a Presidência do IVDP, IP, após prévia aprovação ou parecer do Conselho Interprofissional, estabelece o seguinte regulamento:
 
@@ -161,7 +163,7 @@ Regulamento de protecção e apresentação das denominações de origem e indic
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento estabelece o regime aplicável à protecção e apresentação das denominações de origem Porto e Douro e da indicação geográfica Duriense, disciplinando as respectivas menções, estágio, rotulagem e embalagem, bem como as categorias especiais de vinho do Porto.
+O presente regulamento estabelece o regime aplicável à protecção e apresentação das denominações de origem [nome] e [nome] e da indicação geográfica Duriense, disciplinando as respectivas menções, estágio, rotulagem e embalagem, bem como as categorias especiais de vinho do Porto.
 
 ###### Artigo 2.º — Definições
 
@@ -415,13 +417,13 @@ c) 5 mm, se o volume nominal do recipiente for superior a 100 cl.
 
 O estágio dos vinhos com direito à indicação geográfica Duriense está definido no Anexo III do presente regulamento.
 
-### CAPÍTULO IV — Denominação de origem Porto
+### CAPÍTULO IV — Denominação de origem [nome]
 
 ###### Artigo 15.º — Indicações obrigatórias da rotulagem
 
 Deverão constar obrigatoriamente da rotulagem da garrafa de vinho do Porto as seguintes indicações:
 
-a) A denominação de origem Vinho do Porto, Vin de Porto, Port Wine, Porto, Port, Oporto, Portwein, Portvin e Portwijn ou outras traduções aprovadas pelo IVDP, IP;
+a) A denominação de origem Vinho do Porto, [nome], Port Wine, Porto, Port, Oporto, Portwein, Portvin e Portwijn ou outras traduções aprovadas pelo IVDP, IP;
 
 b) A marca;
 
@@ -437,7 +439,7 @@ g) A indicação Produto de Portugal e suas traduções;
 
 h) A indicação do ano do engarrafamento nos vinhos Colheita e com Indicação de Idade;
 
-i) A indicação do ano da colheita nos vinhos Vintage, Late Bottled Vintage e Colheita;
+i) A indicação do ano da colheita nos vinhos [nome], Late Bottled Vintage e Colheita;
 
 j) O número de lote, precedido da letra maiúscula L, facilmente visível, claramente legível e indelével, conforme legislação nacional, comunitária ou do país de destino, podendo ser marcado na garrafa ou na cápsula;
 
@@ -459,7 +461,7 @@ d) Referência a, pelo menos, quatro ou mais castas de que o vinho do Porto prov
 
 e) Referência ao estatuto da entidade nos termos da legislação em vigor, quando o vinho em questão for proveniente exclusivamente de uvas colhidas de videiras que fazem parte da exploração vitícola e se a vinificação tiver sido efectuada nessa exploração ou o detentor da exploração vitícola assuma inequivocamente a direcção efectiva e a responsabilidade exclusiva pela vinificação, pelo vinho produzido e pelo respectivo engarrafamento;
 
-f) Não Filtrado ou Unfiltered, eventualmente associada às menções referidas nas alíneas a), b) e e) do n.º 1, do anexo V, para os vinhos Vintage, Late Bottled Vintage e Crusted, nos termos a definir pelo IVDP, IP;
+f) Não Filtrado ou Unfiltered, eventualmente associada às menções referidas nas alíneas a), b) e e) do n.º 1, do anexo V, para os vinhos [nome], Late Bottled Vintage e Crusted, nos termos a definir pelo IVDP, IP;
 
 g) A indicação do vinho ter sido envelhecido em madeira para os vinhos com Data de Colheita e com Indicação de Idade e para os vinhos Reserva Tawny e Reserva Branco;
 
@@ -471,7 +473,7 @@ i) Outras indicações admitidas nos termos da regulamentação nacional, comuni
 
 1 - Sem prejuízo do disposto no artigo seguinte, na rotulagem da garrafa de vinho do Porto deve constar a indicação de apenas uma das seguintes menções tradicionais:
 
-a) Vintage;
+a) [nome];
 
 b) Late Bottled Vintage ou LBV, a qual terá de figurar numa só linha e no mesmo tipo de impressão e cor;
 
@@ -501,7 +503,7 @@ l) Rosado ou Rosé.
 
 1 - Na rotulagem da garrafa de vinho do Porto pode ainda constar, nos termos da alínea c) do artigo 16.º, a indicação de apenas uma das seguintes menções tradicionais:
 
-a) Envelhecido em Garrafa, Bottle Matured ou Bottle Aged para os vinhos Vintage, Late Bottled Vintage, Crusted ou Garrafeira;
+a) Envelhecido em Garrafa, [nome] ou [nome] para os vinhos [nome], Late Bottled Vintage, Crusted ou Garrafeira;
 
 b) Velho ou Old, para os vinhos com Indicação de Idade de 10 ou 20 anos, Colheita e Branco com pelo menos 10 anos de envelhecimento em madeira;
 
@@ -513,9 +515,9 @@ e) Ruby para o vinho Reserva ou Reserve;
 
 f) Tawny para os vinhos com Indicação de Idade e Tawny ou White para os vinhos com Data de Colheita e Reserva ou Reserve;
 
-g) Especial ou Special ou Finest para os vinhos Reserva ou Reserve, Reserva Ruby ou Ruby Reserve, Reserva Tawny ou Tawny Reserve e Reserva Branco ou White Reserve;
+g) Especial ou Special ou Finest para os vinhos Reserva ou Reserve, Reserva Ruby ou [nome], Reserva Tawny ou Tawny Reserve e Reserva Branco ou White Reserve;
 
-h) Fine para o vinho Tawny, Ruby, Rosado ou Rosé e Branco, Blanc ou White;
+h) Fine para o vinho Tawny, Ruby, Rosado ou [nome], Blanc ou White;
 
 i) Lágrima para vinho do Porto muito doce.
 
@@ -591,11 +593,11 @@ e) Os vinhos sujeitos a regimes especiais.
 
 Às categorias especiais de vinho do Porto são atribuídas menções tradicionais reconhecidas no presente regulamento, associadas àquela denominação de origem e que obedeçam cumulativamente às características físico-químicas e organolépticas legalmente fixadas para a denominação de origem e às regras consagradas neste regulamento.
 
-###### Artigo 23.º — Vintage
+###### Artigo 23.º — [nome]
 
 1 - Vinho do Porto com características organolépticas de excepcional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, IP com direito ao uso da designação e data correspondente, nos termos dos números seguintes.
 
-2 - Para obter a aprovação da designação Vintage, deve ser entregue no IVDP, IP, nas terceiras semanas dos meses de Janeiro a Junho do segundo ano a contar do ano da vindima, quatro garrafas do vinho a apreciar, representativas do lote a constituir.
+2 - Para obter a aprovação da designação [nome], deve ser entregue no IVDP, IP, nas terceiras semanas dos meses de Janeiro a Junho do segundo ano a contar do ano da vindima, quatro garrafas do vinho a apreciar, representativas do lote a constituir.
 
 3 - Pelo menos 15 dias antes do início do engarrafamento, os agentes económicos podem requerer ao IVDP, IP uma apreciação de características dos lotes efectivamente constituídos a engarrafar.
 
@@ -621,9 +623,9 @@ e) Os vinhos sujeitos a regimes especiais.
 
 6 - A sua comercialização será permitida a partir da aprovação do registo.
 
-7 - O vinho do Porto com direito ao uso da designação Late Bottled Vintage ou LBV que estagie em garrafa durante um período mínimo de três anos pode usar a menção Bottle Matured, Bottle Aged ou Envelhecido em garrafa.
+7 - O vinho do Porto com direito ao uso da designação Late Bottled Vintage ou LBV que estagie em garrafa durante um período mínimo de três anos pode usar a menção [nome], [nome] ou Envelhecido em garrafa.
 
-8 - No caso previsto no número anterior, o agente económico indicará ao IVDP, IP, na altura da comunicação do respectivo engarrafamento, a sua intenção de reservar uma dada quantidade de vinho para Bottle Matured ou Envelhecido em garrafa, cujo rótulo será aprovado após o referido estágio.
+8 - No caso previsto no número anterior, o agente económico indicará ao IVDP, IP, na altura da comunicação do respectivo engarrafamento, a sua intenção de reservar uma dada quantidade de vinho para [nome] ou Envelhecido em garrafa, cujo rótulo será aprovado após o referido estágio.
 
 ###### Artigo 25.º — Vinho do Porto com Data de Colheita
 
@@ -669,13 +671,13 @@ d) Mais de 40 anos de idade ou 40 anos de idade quando o vinho tenha como destin
 
 4 - O registo definitivo do vinho apreciado previamente - condição indispensável à autorização para início de comercialização - apenas deverá ser efectuado depois de decorrido o prazo mínimo de 3 anos, contados a partir da data de apreciação prévia referida no n.º 2, devendo apresentar na garrafa um depósito aderente às paredes.
 
-5 - No vinho do Porto com direito ao uso da designação Crusted é permitido o uso da menção Bottle Matured, Bottle Aged ou Envelhecido em garrafa.
+5 - No vinho do Porto com direito ao uso da designação Crusted é permitido o uso da menção [nome], [nome] ou Envelhecido em garrafa.
 
 ###### Artigo 28.º — Reserva ou Reserve
 
 1 - Vinho do Porto com características organolépticas de muito boa qualidade, apresentando complexidade de aroma e sabor, obtido por lotação de vinhos de grau de estágio variável que lhe conferem características organolépticas específicas, reconhecido pelo IVDP, IP com direito ao uso da designação nos termos dos números seguintes.
 
-2 - Para obter a aprovação de vinho do Porto Reserva devem ser entregues no IVDP, IP quatro garrafas do vinho a apreciar, representativas do lote efectivamente constituído para o vinho Branco e o Tawny ou do lote a constituir para o Ruby.
+2 - Para obter a aprovação de vinho do Porto Reserva devem ser entregues no IVDP, IP quatro garrafas do vinho a apreciar, representativas do lote efectivamente constituído para o vinho [nome] e o Tawny ou do lote a constituir para o Ruby.
 
 3 - O vinho do Porto com direito ao uso da designação Reserva ou Reserve que se apresente tinto ou retinto pode utilizar cumulativamente a menção Ruby.
 
@@ -769,7 +771,7 @@ São revogados:
 
 a) [Regulamento n.º 36/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/36-2005-2243876), de 18 de Abril - Regulamento das categorias especiais do vinho do Porto;
 
-b) [Regulamento n.º 23/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/23-2006-1686415), de 29 de Março - Regulamento de designação, apresentação e protecção da denominação de origem Porto;
+b) [Regulamento n.º 23/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/23-2006-1686415), de 29 de Março - Regulamento de designação, apresentação e protecção da denominação de origem [nome];
 
 c) [Regulamento n.º 48/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/48-2006-1178035), de 27 de Abril - Regulamento de designação, apresentação e protecção da denominação de origem Douro e da indicação geográfica Duriense.
 
@@ -783,7 +785,7 @@ Aprovado em reunião do Conselho Interprofissional do IVDP, IP, de 26 de Feverei
 
 Proceda-se à publicação deste regulamento no Diário da República, 2.ª série.
 
-Data de fecho: 26 de Fevereiro de 2010. - A Presidência do Instituto dos Vinhos do Douro e do Porto, IP, Luciano Vilhena Pereira.
+Data de fecho: 26 de Fevereiro de 2010. - A Presidência do Instituto dos Vinhos do Douro e do Porto, IP, [nome].
 
 ## ANEXO I — Critérios para a utilização das menções tradicionais para a denominação de origem (DO) Douro
 
@@ -817,11 +819,11 @@ g) Cuvée Especial - Vinho espumante DO Douro ou IG Duriense com característica
 
 ## ANEXO V — Indicações relativas às definições de menções tradicionais, cor e doçura dos vinhos com direito à denominação de origem (DO) Porto
 
-A denominação de origem Porto pode ser utilizada pelo vinho generoso a integrar na categoria de vinho licoroso, apresentando as seguintes Indicações:
+A denominação de origem [nome] pode ser utilizada pelo vinho generoso a integrar na categoria de vinho licoroso, apresentando as seguintes Indicações:
 
 1 - Tipos e Menções tradicionais:
 
-a) Vintage - Vinho do Porto com características organolépticas de excepcional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, IP com direito ao uso da designação e data correspondente, nos termos referidos no artigo 23.º;
+a) [nome] - Vinho do Porto com características organolépticas de excepcional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo IVDP, IP com direito ao uso da designação e data correspondente, nos termos referidos no artigo 23.º;
 
 b) Late Bottled Vintage ou LBV - Vinho do Porto com características organolépticas de elevada qualidade, proveniente de uma só vindima, tinto e encorpado, no momento da aprovação, de aroma e paladar finos, reconhecido pelo IVDP, IP com direito ao uso da designação, nos termos referidos no artigo 24.º;
 

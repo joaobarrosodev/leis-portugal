@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,16 +146,16 @@ c) Ser profissionalizado.
 
 Júri do concurso:
 
-Presidente - Prof.ª Doutora Maria José Sá Correia, professora-coordenadora da Escola Superior de Educação de Viseu.
+Presidente - Prof.ª [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Mestra Susana Cristina Fidalgo Fonseca Moura Lopes, professora-adjunta da Escola Superior de Educação de Viseu.
+[nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Mestra Maria Gabriela Nunes, professora-adjunta da Escola Superior de Educação de Castelo Branco.
+[nome], professora-adjunta da Escola Superior de Educação de Castelo Branco.
 
 Vogal suplente:
 
-Mestre Vasco Soares Oliveira e Cunha, professor-coordenador da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-coordenador da Escola Superior de Educação de Viseu.
 
 1 de Março de 2000. - O Presidente, João Pedro de Barros.

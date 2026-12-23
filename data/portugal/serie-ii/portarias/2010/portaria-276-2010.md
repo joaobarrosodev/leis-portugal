@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,31 +87,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9100610 Tânia Cristina Soeiro Amaral
+[número] [nome]
 
-9100310 Ana Cláudia Andrade Pereira
+[número] [nome]
 
-9101210 Mauro Filipe Ribeiro Fonseca
+[número] [nome]
 
-9101710 Gonçalo Miguel Rosa dos Santos Jorge
+[número] [nome]
 
-9101010 Pedro Miguel Henriques Pereira Carvalho Gonçalves
+[número] [nome]
 
-9100210 Natacha Neto Cerdeira
+[número] [nome]
 
-9100410 Maria João da Costa e Costa
+[número] [nome]
 
-9100110 Filipa Isabel Marques Belchior
+[número] [nome]
 
-9101410 João Pedro Sá Serra Leitão
+[número] [nome]
 
-9100710 Sónia Isabel Murjal Rebotim da Silva
+[número] [nome]
 
-9100810 Charlene Soel Izaque
+[número] [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 05 de Março de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9102409 aspirante da classe de Técnicos Superiores Navais em Regime de Contrato Sérgio Teles da Silva.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] aspirante da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 13-04-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

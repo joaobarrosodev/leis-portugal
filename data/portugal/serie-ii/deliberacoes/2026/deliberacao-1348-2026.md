@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Monitorização e Operações, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Rui Pedro Fernandes Teixeira de Castro, para exercer, em regime de substituição, o cargo de Diretor da Unidade de Monitorização e Operações.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor da Unidade de Monitorização e Operações.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,18 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Rui Pedro Fernandes Teixeira de Castro, nascido em Mirandela a [data], é licenciado em Informática de Gestão pela Universidade Europeia (1991).
-
-Iniciou a sua atividade profissional entre 1991 e 1992 como professor do Ensino Secundário na área de Informática. Em paralelo, desempenhou funções de formador na Antígona - Empresa de Formação e exerceu atividade de consultoria na Projesi - Empresa de Consultadoria e Desenvolvimento de Software.
-
-Entre 1993 e 2000 integrou a TMN - Telecomunicações Móveis Nacionais, onde desempenhou funções como Técnico Superior de Informática, com responsabilidades na gestão e coordenação de projetos nas áreas da Qualidade e Serviço a Clientes.
-
-Em março de 2000 ingressou no Instituto de Informática, I. P., como Técnico de Informática na Unidade de Deployment e Testes, tendo assumido igualmente responsabilidades como responsável de projeto. Ao longo do seu percurso na organização, exerceu funções de liderança, nomeadamente como Team Leader da equipa de Supervisão.
-
-Atualmente desempenha funções de Coordenador de Área no Instituto de Informática, I. P., sendo responsável pela coordenação da Área de Suporte Aplicacional, integrada no Departamento de Administração de Sistemas (DAS). No âmbito destas funções, assegura a gestão e coordenação da exploração em ambiente de produção das componentes aplicacionais, de bases de dados e de soluções Microsoft que suportam o Sistema de Informação da Segurança Social.
-
-No exercício das suas funções, tem igualmente promovido a capacitação técnica das equipas, através da participação e dinamização de ações de formação, bem como contribuído ativamente para a execução e melhoria contínua dos serviços prestados no âmbito do DAS/ASA.
-
-Ao longo do seu percurso profissional, frequentou diversas ações de formação na área das tecnologias de informação, evidenciando uma forte orientação para a colaboração entre equipas e para a articulação com áreas funcionais distintas.
+[…]
 
 320066381

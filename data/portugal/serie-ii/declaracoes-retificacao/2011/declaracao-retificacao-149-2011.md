@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 149/2011
 
-Por ter saído com inexactidão a publicação do edital n.º 839/2010, publicado no Diário da República, 2.ª série, n.º 157, de 13 de Agosto de 2010, referente ao concurso documental para um posto de trabalho e provimento da respectiva vaga na categoria de professor catedrático na área disciplinar de Ciências da Comunicação (Cinema), rectifica-se que, no n.º 8 do mesmo, o vogal membro do júri «Doutor José Carlos Gaspar Venâncio, professor catedrático da Universidade da Beira Interior», é suprimido.
+Por ter saído com inexactidão a publicação do edital n.º 839/2010, publicado no Diário da República, 2.ª série, n.º 157, de 13 de Agosto de 2010, referente ao concurso documental para um posto de trabalho e provimento da respectiva vaga na categoria de professor catedrático na área disciplinar de Ciências da Comunicação (Cinema), rectifica-se que, no n.º 8 do mesmo, o vogal membro do júri «Doutor [nome], professor catedrático da Universidade da Beira Interior», é suprimido.
 
 2010-11-25. - O Reitor, João António de Sampaio Rodrigues Queiroz.
 

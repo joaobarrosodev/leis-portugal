@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,26 +92,26 @@ Portaria n.º 250/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Oficiais RHL:
 
-ASPOFG RHL SEN 129996-E, Ana Rita Brito dos Santos e Silva - GCEMFA.
+ASPOFG RHL SEN [número], [nome] - GCEMFA.
 
-ASPOFG RHL SEN 130003-C, Alexandre Miguel Fazendas Borges Leite - CLAFA.
+ASPOFG RHL SEN [número], [nome] - CLAFA.
 
-ASPOFG RHL SEN 129999-K, Raul do Carmo Cabral Gonçalves Ribeiro - CRM.
+ASPOFG RHL SEN [número], [nome] - CRM.
 
-ASPOFG RHL SEN 130004-A, Anabela Pereira Brandão - GCEMFA.
+ASPOFG RHL SEN [número], [nome] - GCEMFA.
 
-ASPOFG RHL SEN 129997-C, Nuno Filipe Batista de Lima Figueiredo Ribeiro - GCEMFA.
+ASPOFG RHL SEN [número], [nome] - GCEMFA.
 
-ASPOFG RHL SEN 129998-A, Carina Garcia de Almeida - CRM.
+ASPOFG RHL SEN [número], [nome] - CRM.
 
-ASPOFG RHL SEN 129993-L, Sónia Cristina Magalhães Matos - SJD.
+ASPOFG RHL SEN [número], [nome] - SJD.
 
-ASPOFG RHL SEN 130026-B, Vanda Manuela Guerreiro Nogueira Aires Relvas - SJD.
+ASPOFG RHL SEN [número], [nome] - SJD.
 
-ASPOFG RHL SEN 129994-J, Rita Susana Resende Vieira Cruz Coelho - CRM.
+ASPOFG RHL SEN [número], [nome] - CRM.
 
-ASPOFG RHL SEN 130005-K, Jorge Manuel Barroso Patrão - BA1.
+ASPOFG RHL SEN [número], [nome] - BA1.
 
 Contam a antiguidade e os efeitos administrativos desde 11 de Janeiro de 2001.
 
-16 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+16 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

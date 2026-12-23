@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Declaração de rectificação n.º 3067/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 207, de 26 de Outubro de 2009, o despacho (extracto) n.º 23461/2009, de 30 de Setembro, relativo à nomeação do júri de prova para obtenção do grau de doutor requerida pela mestre Alexandra Sofia Quintas Fernandes, rectifica-se que:
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 207, de 26 de Outubro de 2009, o despacho (extracto) n.º 23461/2009, de 30 de Setembro, relativo à nomeação do júri de prova para obtenção do grau de doutor requerida pela mestre [nome], rectifica-se que:
 
-1) Onde se lê «Doutora Maria Manuela Costa Malheiro Dias Aurélio Ferreira, Professora Associada da Universidade Aberta (Orientadora)» deve ler-se «Doutora Maria Manuela Costa Malheiro Dias Aurélio Ferreira, professora associada da Universidade Aberta (co-orientadora)»;
+1) Onde se lê «Doutora [nome], Professora Associada da Universidade Aberta (Orientadora)» deve ler-se «Doutora [nome], professora associada da Universidade Aberta (co-orientadora)»;
 
-2) Onde se lê «Ulisses Manuel de Miranda Azeiteiro, Professor Auxiliar com Agregação Universidade Aberta (Co-orientador)» deve ler-se «Ulisses Manuel de Miranda Azeiteiro, professor auxiliar com agregação da Universidade Aberta (orientador)».
+2) Onde se lê «[nome], Professor Auxiliar com Agregação Universidade Aberta (Co-orientador)» deve ler-se «[nome], professor auxiliar com agregação da Universidade Aberta (orientador)».
 
 10 de Dezembro de 2009. - O Reitor, Carlos António Alves dos Reis.
 

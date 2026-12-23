@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 950/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 23 de Junho de 2004, no uso das competências delegadas:
 
-Maria de Fátima Madureira Carvalho Vieira - nomeada provisoriamente, precedendo concurso, no lugar de técnico de radiologia de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedendo concurso, no lugar de técnico de radiologia de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 29 de Junho de 2004. - A Administradora, Marta Araújo.

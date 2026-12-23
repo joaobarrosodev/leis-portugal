@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Nos termos do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, na sua redação atual e tendo sido aprovado pela Senhora Presidente do ISAVE - Instituto Superior de Saúde o Regulamento do Concurso Especial para Titulares de Outros Cursos Superiores, vem a SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, L.da, entidade instituidora do ISAVE - Instituto Superior de Saúde, proceder à respetiva publicação, para vigorar a partir do ano letivo de 2026-2027 inclusive.
 
-11 de maio de 2026. - O Gerente, Fausto José Robalo Amaro.
+11 de maio de 2026. - O Gerente, [nome].
 
 Regulamento do Concurso Especial para Titulares de Outros Cursos Superiores
 

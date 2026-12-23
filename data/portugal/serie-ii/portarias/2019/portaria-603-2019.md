@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Portaria n.º 603/2019
 
-O Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), tem responsabilidades e atribuições a nível nacional e regional nos domínios da previsão e vigilância meteorológica. No âmbito das suas competências, o IPMA, I. P., disponibiliza informação e emite avisos especiais para os cidadãos e para as entidades responsáveis em matéria de proteção civil, quanto à ocorrência de situações meteorológicas adversas, para as quais a rede instalada, constituída pelo sistema de radares do continente (Coruche, Loulé e Arouca) e pelo radar instalado na ilha de Porto Santo, tem sido particularmente importante enquanto ferramenta de diagnóstico e previsão a muito curto prazo (Nowcasting).
+O Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), tem responsabilidades e atribuições a nível nacional e regional nos domínios da previsão e vigilância meteorológica. No âmbito das suas competências, o IPMA, I. P., disponibiliza informação e emite avisos especiais para os cidadãos e para as entidades responsáveis em matéria de proteção civil, quanto à ocorrência de situações meteorológicas adversas, para as quais a rede instalada, constituída pelo sistema de radares do continente (Coruche, [nome]) e pelo radar instalado na ilha de Porto Santo, tem sido particularmente importante enquanto ferramenta de diagnóstico e previsão a muito curto prazo (Nowcasting).
 
 No que diz respeito à rede de radares meteorológicos, desde há muito que foi identificada a necessidade de se proceder à instalação de radares meteorológicos nas Regiões Autónomas dos Açores e da Madeira ([Resolução da Assembleia da República n.º 100/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/100-2010-343094), de 11 de agosto). Contudo e até à presente data, apenas se procedeu à construção do radar na ilha de Porto Santo, na Região Autónoma da Madeira, estando ainda por concretizar a instalação dos radares previstos para a Região Autónoma dos Açores.
 

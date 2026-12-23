@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,9 +128,9 @@ validation:
 
 # Despacho n.º 876/2014
 
-1 - Nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, delego no Chefe do Estado-Maior da Armada, e por inerência Autoridade Marítima Nacional (AMN), almirante Luís Manuel Fourneaux Macieira Fragoso, a competência para autorizar, no âmbito do respetivo ramo e dos órgãos da AMN, após prévia concordância do Ministro da Defesa Nacional, os processamentos relativos a deslocações em missão oficial ao estrangeiro.
+1 - Nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, delego no Chefe do Estado-Maior da Armada, e por inerência Autoridade Marítima Nacional (AMN), almirante [nome], a competência para autorizar, no âmbito do respetivo ramo e dos órgãos da AMN, após prévia concordância do Ministro da Defesa Nacional, os processamentos relativos a deslocações em missão oficial ao estrangeiro.
 
-2 - Delego ainda no Chefe do Estado-Maior da Armada, almirante Luís Manuel Fourneaux Macieira Fragoso, e por inerência Autoridade Marítima Nacional, a competência para autorizar despesas:
+2 - Delego ainda no Chefe do Estado-Maior da Armada, almirante [nome], e por inerência Autoridade Marítima Nacional, a competência para autorizar despesas:
 
 a) Com locação e aquisição de bens e serviços, até 1 246 994,70 (euro), de acordo com o previsto na alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
 
@@ -140,7 +142,7 @@ d) Com indemnizações a terceiros, resultantes de decisão judicial ou de acord
 
 3 - As autorizações de despesas superiores a 299 278,74 (euro) relativas a construções e grandes reparações ficam sujeitas à prévia concordância do Ministro da Defesa Nacional, sem prejuízo de posteriores determinações quanto à coordenação de outras despesas relativas a equipamento e material militar, no âmbito das diretivas sobre a execução do orçamento da defesa.
 
-4 - Delego ainda no Chefe do Estado-Maior da Armada, almirante Luís Manuel Fourneaux Macieira Fragoso, a competência para:
+4 - Delego ainda no Chefe do Estado-Maior da Armada, almirante [nome], a competência para:
 
 a) Autorizar as visitas ou arribadas, a portos nacionais, de navios de propulsão nuclear;
 
@@ -148,7 +150,7 @@ b) Autorizar a realização de exercícios de instrução e preparação das for
 
 c) Ao abrigo do disposto na alínea g) do artigo 2.º do [Decreto-Lei n.º 122/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2011-145184), de 29 de dezembro, autorizar a atribuição de subsídios a entidades particulares que na realização das respetivas atividades procedam à divulgação e promoção da missão da Marinha, dos valores da instituição e da doutrina naval, estabelecendo, por cada ano económico, o montante máximo de 6000 (euro) (seis mil euros) por entidade e de 30 000 (euro) (trinta mil euros) no conjunto das entidades a serem objeto de atribuição de subsídios por contrapartida de adequada dotação inscrita no orçamento da Marinha.
 
-5 - Delego ainda na Autoridade Marítima Nacional, almirante Luís Manuel Fourneaux Macieira Fragoso, a competência para:
+5 - Delego ainda na Autoridade Marítima Nacional, almirante [nome], a competência para:
 
 a) Conceder, nos termos do n.º 3 do artigo 1.º da [Portaria n.º 310/95](https://diariodarepublica.pt/dr/detalhe/portaria/310-1995-229355), de 13 de abril, alterada pela Portaria n.º 334/2013, de 14 de novembro, a medalha de coragem, abnegação e humanidade; o diploma de louvor; e a medalha de filantropia e dedicação;
 

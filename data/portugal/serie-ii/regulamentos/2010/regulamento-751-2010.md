@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1597528:por
 title: Regulamento n.º 751/2010
 short_title: null
-summary: Projecto de Alteração ao Regulamento do Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar
+summary: Projecto de Alteração ao Regulamento do Concurso Professor [nome] - Incentivo ao Sucesso Escolar
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 751/2010
 
-Berta Ferreira Milheiro Nunes, Presidente da Câmara Municipal do Concelho de Alfandega da Fé, faz público que, por deliberação da Câmara Municipal de Alfandega da Fé, de 23 de Agosto de 2010 foi determinado desencadear o período de discussão pública referente ao Projecto de Alteração ao Regulamento do Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar, o qual se encontra para consulta na Secretaria desta Câmara Municipal, nos dias úteis (das 9h00 as 12h30 e das 14h00 as 17h30), procedendo-se também a sua publicação no Diário da República, 2.ª serie, nos termos do n.º 1 do artigo 118 do Código do Procedimento Administrativo, aprovado pelo decreto-lei n.º 442/91, de 15 de Novembro, com as alterações introduzidas pelo decreto-lei n.º 6/96, de 31 de Janeiro.
+Berta Ferreira Milheiro Nunes, Presidente da Câmara Municipal do Concelho de Alfandega da Fé, faz público que, por deliberação da Câmara Municipal de Alfandega da Fé, de 23 de Agosto de 2010 foi determinado desencadear o período de discussão pública referente ao Projecto de Alteração ao Regulamento do Concurso Professor [nome] - Incentivo ao Sucesso Escolar, o qual se encontra para consulta na Secretaria desta Câmara Municipal, nos dias úteis (das 9h00 as 12h30 e das 14h00 as 17h30), procedendo-se também a sua publicação no Diário da República, 2.ª serie, nos termos do n.º 1 do artigo 118 do Código do Procedimento Administrativo, aprovado pelo decreto-lei n.º 442/91, de 15 de Novembro, com as alterações introduzidas pelo decreto-lei n.º 6/96, de 31 de Janeiro.
 
 Os eventuais interessados poderão dirigir, por escrito, as suas sugestões, dentro do prazo de trinta dias, contados a partir da data da publicação do respectivo projecto, conforme n 2 do artigo 118 do diploma atrás citado.
 
@@ -98,7 +100,7 @@ Para constar se lavrou o presente edital e outros de igual teor que vão ser afi
 
 Paços do Concelho de Alfandega da Fé, 21 de Setembro de 2010. - A Presidente da Câmara Municipal, Berta Ferreira Milheiro Nunes.
 
-Regulamento do "Concurso Professor João Baptista Vilares Incentivo ao Sucesso Escolar"
+Regulamento do "Concurso Professor [nome] ao Sucesso Escolar"
 
 Preâmbulo
 
@@ -110,11 +112,11 @@ Considerando que a Autarquia tem vindo a disponibilizar um conjunto de meios e r
 
 A Câmara Municipal entende oportuno desenvolver um projecto de incentivo especificamente orientado para os alunos do Ensino Secundário, no sentido de os motivar não só para um melhor desempenho escolar, mas também de apoiar a continuidade dos seus estudos.
 
-Nestes termos, ao abrigo do disposto no artigo 241.º, da Constituição da República Portuguesa, e no uso das competências fixadas na alínea a) do n.º 7.º e alínea l) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal, na sua reunião do dia 13 de Outubro de 2003, aprovou o regulamento "Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar"
+Nestes termos, ao abrigo do disposto no artigo 241.º, da Constituição da República Portuguesa, e no uso das competências fixadas na alínea a) do n.º 7.º e alínea l) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal, na sua reunião do dia 13 de Outubro de 2003, aprovou o regulamento "Concurso Professor [nome] - Incentivo ao Sucesso Escolar"
 
 ###### Artigo 1.º — Âmbito
 
-O concurso a que se refere o presente Regulamento tem a designação de "Concurso João Baptista Vilares - Incentivo ao Sucesso Escolar", adiante identificado apenas por "Concurso".
+O concurso a que se refere o presente Regulamento tem a designação de "Concurso [nome] - Incentivo ao Sucesso Escolar", adiante identificado apenas por "Concurso".
 
 ###### Artigo 2.º — Objecto
 

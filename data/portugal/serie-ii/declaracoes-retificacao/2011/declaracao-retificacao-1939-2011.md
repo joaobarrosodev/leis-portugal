@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1939/2011
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 231, de 2 de Dezembro de 2011, o despacho (extracto) n.º 16378/2011, rectifica-se, para os devidos efeitos, que onde se lê «Maria Manuela Neves Figueiredo, Professora Catedrática da Universidade Aberta» deve ler-se «Maria Manuela Neves Figueiredo, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 231, de 2 de Dezembro de 2011, o despacho (extracto) n.º 16378/2011, rectifica-se, para os devidos efeitos, que onde se lê «[nome], Professora Catedrática da Universidade Aberta» deve ler-se «[nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa».
 
 12 de Dezembro de 2011. - A Chefe de Equipa da Área Operativa dos Recursos Humanos, Ana Rita Sequeira Martins Alves Pereira de Almeida Costa.
 

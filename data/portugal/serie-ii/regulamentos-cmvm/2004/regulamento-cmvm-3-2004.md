@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Finalmente, aproveitou-se o ensejo para, ao abrigo do disposto na alínea c) do 
 
 O presente regulamento foi sujeito a consulta pública.
 
-Ao abrigo do disposto no n.º 2 do artigo 5.º, no artigo 212.º, na alínea c) do n.º 4 do artigo 214.º, no n.º 2 do artigo 351.º e na alínea b) do n.º 1 do artigo 353.º, todos do Código dos Valores Mobiliários, o conselho directivo da CMVM, ouvidas a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., e a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., aprovou o seguinte regulamento:
+Ao abrigo do disposto no n.º 2 do artigo 5.º, no artigo 212.º, na alínea c) do n.º 4 do artigo 214.º, no n.º 2 do artigo 351.º e na alínea b) do n.º 1 do artigo 353.º, todos do Código dos Valores Mobiliários, o conselho directivo da CMVM, ouvidas a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., e a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., aprovou o seguinte regulamento:
 
 ###### Artigo 1.º — Alterações ao regulamento da CMVM n.º 5/2000
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,109 +92,109 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Tenente 1991057, Jorge António de Jesus Soares Cunha Cardoso.
+Tenente [número], [nome].
 
-Tenente 1991059, Ricardo Filipe da Silva Cortinhas.
+Tenente [número], [nome].
 
-Tenente 1991074, Eduardo Romeu de Oliveira Lérias.
+Tenente [número], [nome].
 
-Tenente 1980994, João Filipe do Vale Loureiro Nunes de Figueiredo.
+Tenente [número], [nome].
 
-Tenente 1991077 Reinaldo Saraiva Hermenegildo.
+Tenente [número] [nome].
 
-Tenente 1991071, Orlando Filipe Abelha de Garcia Libório.
+Tenente [número], [nome].
 
-Tenente 1991070, Eduardo Gonçalves Lima.
+Tenente [número], [nome].
 
-Tenente 1991068, Luís Manuel Ferreira Fernandes.
+Tenente [número], [nome].
 
-Tenente 1991039, Pedro Miguel Martins Ares.
+Tenente [número], [nome].
 
-Tenente 1991043, David Pinheiro Martins.
+Tenente [número], [nome].
 
-Tenente 1991045, Nuno Miguel da Silva Rosário.
+Tenente [número], [nome].
 
-Tenente 1991076, David Teixeira Pires.
+Tenente [número], [nome].
 
-Tenente 1980989, Marco Armando Lourenço de Pina.
+Tenente [número], [nome].
 
-Tenente 1991061, António Pedro Batista Marcelino da Silva.
+Tenente [número], [nome].
 
-Tenente 1991067, Edgar António Ferreira da Palma.
+Tenente [número], [nome].
 
-Tenente 1991049, António da Silva Ramos.
+Tenente [número], [nome].
 
-Tenente 1991042, Carlos Eduardo Patronilho Rodrigues de Queiroz.
+Tenente [número], [nome].
 
-Tenente 1991058, José Lourenço Pereira Beleza.
+Tenente [número], [nome].
 
-Tenente 1991069 Emanuel do Carmo Delgado Carapinha.
+Tenente [número] [nome].
 
-Tenente 1991060, José Bernardino de Sousa Moutinho.
+Tenente [número], [nome].
 
-Tenente 1991051, Jorge Alexandre Ferreira da Costa.
+Tenente [número], [nome].
 
-Tenente 1991040, Rui Manuel Rodrigues Chantre
+Tenente [número], [nome]
 
-Tenente 1991053, Pedro Miguel Alves Barrete.
+Tenente [número], [nome].
 
-Tenente 1991056, Énio Miguel Pinto da Silva.
+Tenente [número], [nome].
 
-Tenente 1991066, João Paulo Morais Oliveira.
+Tenente [número], [nome].
 
-Tenente 1991073, João Paulo Ventinhas Barroso e Silva.
+Tenente [número], [nome].
 
-Tenente 1991055, João Eduardo Cordeiro Gonçalves.
+Tenente [número], [nome].
 
 Cavalaria:
 
-Tenente 1980962, Carlos Filipe Vilhena Correia.
+Tenente [número], [nome].
 
-Tenente 1991044, Ricardo Filipe de Novais Lopes.
+Tenente [número], [nome].
 
-Tenente 1991062, Tiago Costa Pinto.
+Tenente [número], [nome].
 
-Tenente 1991048, Gonçalo Filipe Freitas Reis.
+Tenente [número], [nome].
 
-Tenente 1991047, Rui Daniel Baptista Rosa Ferreira.
+Tenente [número], [nome].
 
-Tenente 1980996, Sandro Miguel Dias de Oliveira.
+Tenente [número], [nome].
 
-Tenente 1991052, Fernando Viana da Cruz Cardoso Colaço.
+Tenente [número], [nome].
 
 Administração militar:
 
-Tenente 1991038, Jorge Filipe Ribeiro Esteves Roma.
+Tenente [número], [nome].
 
 Serviço de saúde/medicina:
 
-Tenente 1991078, Leonel Bernardo Ricardo.
+Tenente [número], [nome].
 
-Tenente 1991079, Ricardo Jorge António Cardoso Gomes.
+Tenente [número], [nome].
 
-Tenente 1991081, Gonçalo José Rosa Inácio Rodrigues.
+Tenente [número], [nome].
 
-Tenente 1991080, Francisco Manuel Moscoso e Costa.
+Tenente [número], [nome].
 
 Serviço de saúde/veterinária:
 
-Tenente 1991083, Hugo Manuel Bernardo Rocha.
+Tenente [número], [nome].
 
-Tenente 1991082, Patrícia Isabel Figueiredo Jorge.
+Tenente [número], [nome].
 
 Quadro técnico de pessoal e secretariado:
 
-Tenente 1870651, José Augusto da Silva Borges
+Tenente [número], [nome]
 
-Tenente 1906037, José Carlos Monteiro Prazeres.
+Tenente [número], [nome].
 
-Tenente 1920693, Paulo Jorge da Silva Salvado.
+Tenente [número], [nome].
 
-Tenente 1920666, José Francisco Caldeira Curião.
+Tenente [número], [nome].
 
-Tenente 1870626, Artur da Costa Ribeiro Moreira.
+Tenente [número], [nome].
 
-Tenente 1920646, António Manuel Freire Vitorino.
+Tenente [número], [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de capitão desde 1 de Outubro de 2009, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

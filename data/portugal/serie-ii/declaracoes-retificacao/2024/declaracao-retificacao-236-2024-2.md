@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Por ter sido publicado com inexatidão o [Despacho n.º 1157/2024](https://diari
 
 1 - No n.º 1, alínea d), onde se lê:
 
-"d) Na Chefe de Divisão, Licenciada Ângela Maria Dias Mateus Ferreira, a competência para:
+"d) Na Chefe de Divisão, Licenciada [nome], a competência para:
 
 i) Emitir as certidões de dívida destinadas à cobrança coerciva de propinas, taxas de inscrição e juros devidos à Universidade de Coimbra;
 
@@ -108,11 +110,11 @@ deve ler-se:
 
 2 - No n.º 2, onde se lê:
 
-"2 - Nas minhas faltas, ausências e impedimentos, as competências previstas na alínea a) do n.º 1 do [Despacho n.º 9711/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9711-2023-221846164), de 20 de setembro, relativas aos/às trabalhadores/as e/ou aos serviços que se encontrem na minha direta dependência são exercidas pela Chefe de Divisão, Licenciada Ângela Maria Dias Mateus Ferreira."
+"2 - Nas minhas faltas, ausências e impedimentos, as competências previstas na alínea a) do n.º 1 do [Despacho n.º 9711/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9711-2023-221846164), de 20 de setembro, relativas aos/às trabalhadores/as e/ou aos serviços que se encontrem na minha direta dependência são exercidas pela Chefe de Divisão, Licenciada [nome]."
 
 deve ler-se:
 
-"2 - Nas minhas faltas, ausências e impedimentos, as competências previstas nas alíneas a) e b) do n.º 1 do [Despacho n.º 9711/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9711-2023-221846164), de 20 de setembro, relativas aos/às trabalhadores/as e/ou aos serviços que se encontrem na minha direta dependência são exercidas pela chefe de divisão licenciada Ângela Maria Dias Mateus Ferreira."
+"2 - Nas minhas faltas, ausências e impedimentos, as competências previstas nas alíneas a) e b) do n.º 1 do [Despacho n.º 9711/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9711-2023-221846164), de 20 de setembro, relativas aos/às trabalhadores/as e/ou aos serviços que se encontrem na minha direta dependência são exercidas pela chefe de divisão licenciada [nome]."
 
 31 de janeiro de 2024. - A Diretora do Serviço de Gestão Académica, Rosa Isabel Moreira Martins.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Deliberação n.º 1088/2026
 
-Considerando que o licenciado Paulo Jorge Teixeira Paiva iniciou funções como Diretor da Direção de Serviços de Administração de Recursos do IMT, I. P. em 1 de fevereiro de 2023;
+Considerando que o licenciado [nome] iniciou funções como Diretor da Direção de Serviços de Administração de Recursos do IMT, I. P. em 1 de fevereiro de 2023;
 
 Considerando que, pelo Despacho n.º 12655/2025, de 17 de outubro, publicado na 2.ª série do Diário da República n.º 209, de 29 de outubro, lhe foram delegadas e subdelegadas competências para a prática de diversos atos nas áreas de contratação pública, gestão financeira, patrimonial e de recursos humanos, mas não ficou salvaguardada a delegação para a prática de atos relativos a empreitadas que foram autorizados, mas não objeto de publicação, situação que importa regularizar;
 
 Considerando, ainda, que, pela [Deliberação n.º 158/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/158-2026-1049253859), de 9 de fevereiro, publicada na 2.ª série do Diário da República n.º 31, de 13 de fevereiro, se procedeu à alteração da delegação de competências nos membros do Conselho Diretivo, aprovada pela [Deliberação n.º 1270/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1270-2025-938604487), de 2 de outubro e publicada na 2.ª série do Diário da República n.º 194, de 8 de outubro, mediante redistribuição de pelouros, entre as quais a Direção de Serviços de Administração de Recursos;
 
-Considerando o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), nos artigos 21.º, números 1, 2 e 6 e 38.º, números 2 e 3 da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ainda o [Decreto-Lei n.º 236/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2012-191561), de 31 de outubro, que aprovou a orgânica do Instituto da Mobilidade e dos Transportes, I. P., (IMT, I. P.), alterado e republicado pelo [Decreto-Lei n.º 77/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), de 14 de maio e a Portaria n.º 209/2015, de 16 de julho, que aprovou os Estatutos do IMT, I. P., o Conselho Diretivo do IMT, I. P., delibera delegar e subdelegar no Diretor de serviços da Direção de Serviços de Administração e Recursos Licenciado, Paulo Jorge Teixeira Paiva, os poderes para a prática dos seguintes atos:
+Considerando o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), nos artigos 21.º, números 1, 2 e 6 e 38.º, números 2 e 3 da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ainda o [Decreto-Lei n.º 236/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2012-191561), de 31 de outubro, que aprovou a orgânica do Instituto da Mobilidade e dos Transportes, I. P., (IMT, I. P.), alterado e republicado pelo [Decreto-Lei n.º 77/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), de 14 de maio e a Portaria n.º 209/2015, de 16 de julho, que aprovou os Estatutos do IMT, I. P., o Conselho Diretivo do IMT, I. P., delibera delegar e subdelegar no Diretor de serviços da Direção de Serviços de Administração e Recursos Licenciado, [nome], os poderes para a prática dos seguintes atos:
 
 1 - Em matéria de gestão orçamental, tesouraria e realização de despesas e arrecadação de receitas:
 

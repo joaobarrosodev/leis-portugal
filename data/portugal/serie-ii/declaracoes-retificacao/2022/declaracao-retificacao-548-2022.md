@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ No sumário, onde se lê:
 
 deve ler-se:
 
-«Abertura do procedimento de Classificação como de interesse municipal do Edifício do Museu Municipal Santos Rocha, Biblioteca Pública Municipal Pedro Fernandes Tomás e Auditório Municipal, sito na Rua Calouste Gulbenkian, freguesia de Buarcos e S. Julião, concelho da Figueira da Foz, distrito de Coimbra.»
+«Abertura do procedimento de Classificação como de interesse municipal do Edifício do Museu Municipal Santos Rocha, Biblioteca Pública Municipal [nome], sito na Rua Calouste Gulbenkian, freguesia de Buarcos e S. Julião, concelho da Figueira da Foz, distrito de Coimbra.»
 
 No segundo parágrafo, onde se lê:
 

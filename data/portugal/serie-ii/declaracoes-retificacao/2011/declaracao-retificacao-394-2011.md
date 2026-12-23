@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração de rectificação n.º 394/2011
 
-Por ter sido publicado com erro a designação da subconcessão do Pinhal Interior constante do despacho n.º 17736/2010, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, pelo qual foi declarada a utilidade pública com carácter de urgência da expropriação das parcelas necessárias à execução da obra da EN 236-1 - variante do Troviscal (lote 8) - trecho 0 + 000 a 2 + 200 - expropriações - plantas parcelares VATR.E.201.01 a VATR.E.201.04, venho, nos termos e para os efeitos do artigo 148.º do CPA, proceder à rectificação pelo que onde se lê «da subconcessionária do Douro Interior,» deve ler-se «da subconcessionária do Pinhal Interior,», devendo os encargos ser suportados pela subconcessionária ASCENDI Pinhal Interior - Estradas do Pinhal Interior, S. A.
+Por ter sido publicado com erro a designação da subconcessão do Pinhal Interior constante do despacho n.º 17736/2010, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, pelo qual foi declarada a utilidade pública com carácter de urgência da expropriação das parcelas necessárias à execução da obra da EN 236-1 - variante do Troviscal (lote 8) - trecho 0 + 000 a 2 + 200 - expropriações - plantas parcelares VATR.E.201.01 a VATR.E.201.04, venho, nos termos e para os efeitos do artigo 148.º do CPA, proceder à rectificação pelo que onde se lê «da subconcessionária do Douro Interior,» deve ler-se «da subconcessionária do Pinhal Interior,», devendo os encargos ser suportados pela subconcessionária [nome] - Estradas do Pinhal Interior, S. A.
 
 8 de Janeiro de 2011. - O Secretário de Estado Adjunto, das Obras Públicas e das Comunicações, Paulo Jorge Oliveira Ribeiro de Campos.
 

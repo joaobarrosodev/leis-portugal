@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Declaração de rectificação n.º 478/2011
 
-Por lapso foi publicado no Diário da República, 2ª série, n.º 246, de 22 de Dezembro de 2010, o aviso (extracto) n.º 26919/2010, respeitante a celebração de contrato de trabalho em funções públicas por tempo indeterminado de Luís Daniel Maia de Almeida, quando deveria ter sido publicado o aviso respeitante à homologação da lista unitária de ordenação final dos candidatos aprovados no concurso externo de ingresso para especialista de informática, grau 1, nível 2, da qual consta como aprovado Luís Daniel Maia de Almeida. Assim, rectifica-se que onde se lê:
+Por lapso foi publicado no Diário da República, 2ª série, n.º 246, de 22 de Dezembro de 2010, o aviso (extracto) n.º 26919/2010, respeitante a celebração de contrato de trabalho em funções públicas por tempo indeterminado de [nome], quando deveria ter sido publicado o aviso respeitante à homologação da lista unitária de ordenação final dos candidatos aprovados no concurso externo de ingresso para especialista de informática, grau 1, nível 2, da qual consta como aprovado [nome]. Assim, rectifica-se que onde se lê:
 
 «Por despacho de 27/11/2009 do Senhor Presidente do Instituto Politécnico de Viseu.
 
-Luís Daniel Maia de Almeida, Técnico Superior da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viseu, celebrado contrato de trabalho em funções públicas por tempo indeterminado, precedendo concurso externo de ingresso, como Especialista de Informática Grau 1, Nível 2, do grupo de pessoal não docente da mesma instituição, com efeitos à data da homologação (14/12/2010)».
+[nome], Técnico Superior da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viseu, celebrado contrato de trabalho em funções públicas por tempo indeterminado, precedendo concurso externo de ingresso, como Especialista de Informática Grau 1, Nível 2, do grupo de pessoal não docente da mesma instituição, com efeitos à data da homologação (14/12/2010)».
 
 deve ler-se:
 
@@ -97,33 +99,33 @@ deve ler-se:
 
 Candidatos aprovados
 
-Luís Daniel Maia de Almeida - 15,4 valores
+[nome] - 15,4 valores
 
-António Jorge da Silva Morgado - 9,9 valores
+[nome] - 9,9 valores
 
 Candidatos excluídos
 
-António Jorge Santos Oliveira
+[nome]
 
-António José Nunes Ferreira Torres
+[nome]
 
-Filipe José Ferreira Simões
+[nome]
 
-Júlio César Monteiro
+[nome]
 
-Luís Miguel Henriques Gomes Serra
+[nome]
 
-Marcos Miguel Lopes Gomes
+[nome]
 
-Nuno Miguel Mendes dos Santos Amaro
+[nome]
 
-Paulo Jorge Leitão
+[nome]
 
-Pedro Filipe Antunes Lopes
+[nome]
 
-Pedro Miguel Antunes Anágua Mateus
+[nome]
 
-Vítor Jorge Afonso Ribeiro».
+[nome]».
 
 17 de Fevereiro de 2011. - O Administrador, Mário Luís Guerra de Sequeira e Cunha.
 

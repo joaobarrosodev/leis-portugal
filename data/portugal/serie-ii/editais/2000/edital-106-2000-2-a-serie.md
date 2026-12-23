@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 106/2000 (2.ª série)
 
-Edital n.º 106/2000 (2.ª série). - O Doutor Daniel Filipe de Lima Moura, professor catedrático da Faculdade de Medicina da Universidade do Porto e vice-reitor da mesma Universidade, faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para provimento de uma vaga de professor associado do 6.º grupo, subgrupo B (Ecologia e Planctologia), do Instituto de Ciências Biomédicas de Abel Salazar, desta Universidade.
+Edital n.º 106/2000 (2.ª série). - O Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto e vice-reitor da mesma Universidade, faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para provimento de uma vaga de professor associado do 6.º grupo, subgrupo B (Ecologia e Planctologia), do Instituto de Ciências Biomédicas de Abel Salazar, desta Universidade.
 
 Em conformidade com o estipulado nos artigos 37.º, 38.º, 41.º, 42.º e 43.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -138,6 +140,6 @@ A este concurso é ainda aplicável o disposto nos artigos 44.º, 46.º, 47.º e
 
 E, para constar, se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Arnaldo António Gomes de Azevedo, director dos Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], director dos Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 1 de Fevereiro de 2000. - O Vice-Reitor, Daniel Moura.

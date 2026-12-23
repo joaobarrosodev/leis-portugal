@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Assembleia Municipal de Tomar
 
 Deliberação
 
-«Entrando no Ponto Três da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 15.04.2011, sobre o "Plano de Pormenor da Área Turística de Vila Nova - Serra", ao abrigo do n.º 8, do Artigo 77.º, e do n.º 1, do Artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na actual redacção, o Senhor Presidente da Assembleia Municipal em exercício abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: António Augusto Brito Costa, dos Independentes por Tomar; Presidente da Câmara Municipal de Tomar; José Pedro Gomes Correia de Vasconcelos, dos Independentes por Tomar; Presidente da Câmara Municipal de Tomar (2.ª intervenção); João Manuel Pimenta Henriques Simões, dos Independentes por Tomar e António Augusto Brito Costa, do Partido Social Democrata (2.ª intervenção). O Senhor Deputado Municipal António Augusto Brito Costa, do Partido Social Democrata, apresentou uma Proposta para que conste na deliberação, do seguinte teor: "De acordo com o n.º 3 do artigo 25.º do RJIGT:
+«Entrando no Ponto Três da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 15.04.2011, sobre o "Plano de Pormenor da Área Turística de Vila Nova - Serra", ao abrigo do n.º 8, do Artigo 77.º, e do n.º 1, do Artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na actual redacção, o Senhor Presidente da Assembleia Municipal em exercício abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: [nome], dos Independentes por Tomar; Presidente da Câmara Municipal de Tomar; [nome], dos Independentes por Tomar; Presidente da Câmara Municipal de Tomar (2.ª intervenção); [nome], dos Independentes por Tomar e [nome], do Partido Social Democrata (2.ª intervenção). O Senhor Deputado Municipal [nome], do Partido Social Democrata, apresentou uma Proposta para que conste na deliberação, do seguinte teor: "De acordo com o n.º 3 do artigo 25.º do RJIGT:
 
 1 - "A planta de implantação e o regulamento do Plano de Pormenor de Vila Nova - Serra, alteram e revogam a planta de ordenamento e o regulamento do Plano Director Municipal de Tomar, fora da área do Plano de Ordenamento da Albufeira do Castelo de Bode, nos termos seguintes:
 
@@ -146,7 +148,7 @@ b) O Plano, na sua área de intervenção, revoga a qualificação do solo const
 
 Não havendo mais inscrições, o Senhor Presidente da Assembleia Municipal em exercício passou à votação a deliberação de Câmara, incluindo a Proposta apresentada, tendo sido aprovada com vinte e nove votos a favor do Partido Social Democrata, Partido Socialista, Independentes por Tomar e CDS/Partido Popular, um voto contra do Senhor Deputado Municipal não inscrito e três abstenções da Coligação Democrática Unitária e Bloco de Esquerda.
 
-O Senhor Deputado Municipal não Inscrito António Antunes da Cruz, apresentou uma Declaração de Voto do seguinte teor: "Declaração de Voto - António Antunes da Cruz, na qualidade de membro não inscrito da Assembleia Municipal de Tomar, na 2.ª Sessão Ordinária realizada no dia 29 de Abril de 2011, decidiu no ponto 3 da Ordem de Trabalhos - Plano de Pormenor da Área Turística de Vila Nova - Serra - tendo em conta que:
+O Senhor Deputado Municipal não Inscrito [nome], apresentou uma Declaração de Voto do seguinte teor: "Declaração de Voto - [nome], na qualidade de membro não inscrito da Assembleia Municipal de Tomar, na 2.ª Sessão Ordinária realizada no dia 29 de Abril de 2011, decidiu no ponto 3 da Ordem de Trabalhos - Plano de Pormenor da Área Turística de Vila Nova - Serra - tendo em conta que:
 
 O processo presente a discussão e votação desta Assembleia Municipal, se encontra insuficientemente instruído no que concerne aos previsíveis investimentos do erário municipal, tendente a viabilizar o projecto de iniciativa privada e especificamente por não aludir em momento algum a contrapartidas a favor do Município nem estar espelhada minimamente a planificação quanto a infra-estruturas básicas (abastecimento de água pública e domiciliária, saneamento básico, recolha de lixos domésticos e industriais, telecomunicações, iluminação pública e doméstica, acessos, transportes, entre outros);
 
@@ -156,7 +158,7 @@ Que desse facto resultam ao longo dos tempos avultados prejuízos para o erário
 
 Pelo que declara para a acta os fundamentos e a sua decisão de votar contra.
 
-Tomar, 29 de Abril de 2011. - António Antunes da Cruz».
+Tomar, 29 de Abril de 2011. - [nome]».
 
 Esta Deliberação foi tomada em minuta.
 

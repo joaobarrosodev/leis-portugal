@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Ao abrigo do artigo 31.º dos Estatutos da Entidade Reguladora dos Serviços Ene
 
 a) Em cada um dos membros do Conselho de Administração, a competência para autorizar a realização de despesas até ao montante de (euro) 12.5000 (doze mil e quinhentos euros), incluindo o imposto sobre o valor acrescentado;
 
-b) No Presidente com a responsabilidade de acompanhamento da Direção de Administração Geral (DAG), Pedro Verdelho, a competência para aprovação das alterações orçamentais decorrentes da execução orçamental da ERSE e das aplicações financeiras.
+b) No Presidente com a responsabilidade de acompanhamento da Direção de Administração Geral (DAG), [nome], a competência para aprovação das alterações orçamentais decorrentes da execução orçamental da ERSE e das aplicações financeiras.
 
-2 - Ao abrigo do disposto no n.º 3 do artigo 44.º do Código do Procedimento Administrativo, delegar na Diretora da DAG, Elvira Grilo Carlota, no âmbito dos atos de administração ordinária, a autorização de despesas na aquisição de bens e serviços até ao montante de (euro) 10.000 (dez mil euros), incluindo o imposto sobre o valor acrescentado, e a reposição do fundo de caixa.
+2 - Ao abrigo do disposto no n.º 3 do artigo 44.º do Código do Procedimento Administrativo, delegar na Diretora da DAG, [nome], no âmbito dos atos de administração ordinária, a autorização de despesas na aquisição de bens e serviços até ao montante de (euro) 10.000 (dez mil euros), incluindo o imposto sobre o valor acrescentado, e a reposição do fundo de caixa.
 
 3 - As delegações de autorização de despesas conferidas envolvem a autorização de pagamentos respetivos, desde que verificados todos os requisitos legais e condições estabelecidas contratualmente.
 

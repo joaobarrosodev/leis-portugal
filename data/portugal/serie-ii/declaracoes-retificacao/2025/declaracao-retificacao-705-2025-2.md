@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 705/2025/2
 
-Por ter saído com inexatidão o [Aviso n.º 18635/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/18635-2025-926354041), publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, retifica-se que onde se lê «Maria Filomena Vinagre Reis, Farmacêutica Assessora Sénior, área de Farmácia Hospitalar» deve ler-se «Filomena Maria Vinagre Alves da Silva Ribeiro dos Reis, farmacêutica assessora sénior, área de análises clínicas».
+Por ter saído com inexatidão o [Aviso n.º 18635/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/18635-2025-926354041), publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, retifica-se que onde se lê «[nome], Farmacêutica Assessora Sénior, área de Farmácia Hospitalar» deve ler-se «[nome], farmacêutica assessora sénior, área de análises clínicas».
 
 25 de julho de 2025. - O Presidente do Conselho de Administração, Dr. José Gaspar Pinto de Andrade Pais.
 

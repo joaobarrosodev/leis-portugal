@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,43 +114,43 @@ Capitão:
 
 Quadro de oficiais ENGAER:
 
-TEN ENGAER Q 105076-B, Maria da Luz Neves Madruga Alves dos Santos de Matos - AFA.
+TEN ENGAER Q [número], [nome] - AFA.
 
-TEN ENGAER Q 106154-C, Rui Miguel Morais de Magalhães - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
-TEN ENGAER Q 106100-D, Susana Marina da Conceição Pereira Abelho - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
-TEN ENGAER Q 091816-E, Carlos Nuno da Cruz Branco Lourenço - AFA.
+TEN ENGAER Q [número], [nome] - AFA.
 
 Quadro de oficiais ENGEL:
 
-TEN ENGEL Q 101793-E, Horácio Filipe da Conceição dos Santos - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
-TEN ENGEL Q 106813-L, Elisabete Marisa Pinto Vidal Faria - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
-TEN ENGEL Q 103579-H, Ana Paula da Silva Jorge - COFA.
+TEN ENGEL Q [número], [nome] - COFA.
 
 Quadro de oficiais ENGINF:
 
-TEN ENGIF Q 106823-H, Hélder José dos Santos Guerreiro - DINFA.
+TEN ENGIF Q [número], [nome] - DINFA.
 
 Quadro de oficiais ADMAER:
 
-TEN ADMAER Q 106809-B, Paulo Jorge Gonçalves da Cunha - DF.
+TEN ADMAER Q [número], [nome] - DF.
 
-TEN ADMAER Q 096721-B, Jaques Manuel Lourenço Tiago - SA-CLAFA.
+TEN ADMAER Q [número], [nome] - SA-CLAFA.
 
-TEN ADMAER Q 106837-H, Pedro Gustavo Baptista da Rocha Arede - DF.
+TEN ADMAER Q [número], [nome] - DF.
 
-TEN ADMAER Q 106806-H, José Manuel Simões de Matos - SA-CLAFA.
+TEN ADMAER Q [número], [nome] - SA-CLAFA.
 
-TEN ADMAER Q 105123-H, António Manuel Lima Vaz Fernandes Cravo - BA 1.
+TEN ADMAER Q [número], [nome] - BA 1.
 
-TEN ADMAER Q 092849-G, Nuno Alexandre Cruz dos Santos - COFA.
+TEN ADMAER Q [número], [nome] - COFA.
 
 Quadro de oficiais JUR:
 
-TEN JUR Q 127838-L, Carla Maria Caetano Pedro dos Santos Mariano Alves - EMFA.
+TEN JUR Q [número], [nome] - EMFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

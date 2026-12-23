@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,60 +86,60 @@ validation:
 
 Deliberação n.º 2029/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 31 de Julho de 2002, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais), aos enfermeiros abaixo indicados, pelos períodos e datas adiante indicadas:
 
-Mónica Alexandre M. Pereira - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Delmira Maria Morais Pombo - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Ana Cristina da Fonseca Poiares - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Luís Miguel Leitão Marques - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Rita Sara Gomes Barbosa - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Francisco José da Silva Jorge - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-José Elias Azevedo Santos - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Bruno Miguel Mestrinho - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Maria Teresa Filipe dos Santos - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Neuza Cristina Moura Reis - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Lúcio Lara Almeida Silva - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Mário Jorge B. Barral - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Hugo Daniel L. Pereira - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Susana Patrícia V. Silva - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Vanda Maria Garcia Gomes - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Sónia Sofia Poeiras Carlos - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Sandra Teresa Lopes Rosário - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Sofia Isabel M. Esteves Lopes - 1 de Agosto de 2002, seis meses.
+[nome] - 1 de Agosto de 2002, seis meses.
 
-Deolinda Leal Santos Costa - 3 de Agosto de 2002, seis meses.
+[nome] - 3 de Agosto de 2002, seis meses.
 
-Maria Clara Silva Oliveira Vital - 21 de Agosto de 2002, seis meses.
+[nome] - 21 de Agosto de 2002, seis meses.
 
-Rosa Maria Amaro de Matos - 1 de Agosto de 2002, três meses.
+[nome] - 1 de Agosto de 2002, três meses.
 
-Maria Teresa Leça Ramada - 2 de Agosto de 2002, três meses.
+[nome] - 2 de Agosto de 2002, três meses.
 
-Maria Isabel Colaço - 2 de Agosto de 2002, três meses.
+[nome] - 2 de Agosto de 2002, três meses.
 
-Alzira Maria dos Santos Cabral - 3 de Agosto de 2002, três meses.
+[nome] - 3 de Agosto de 2002, três meses.
 
-Ana Maria Mendes - 12 de Agosto de 2002, três meses.
+[nome] - 12 de Agosto de 2002, três meses.
 
-Maria Benedita Pimentel - 12 de Agosto de 2002, três meses.
+[nome] - 12 de Agosto de 2002, três meses.
 
-Maria Isabel Rodrigues Neves - 18 de Agosto de 2002, três meses.
+[nome] - 18 de Agosto de 2002, três meses.
 
-José Roberto Mendes Gonçalves - 18 de Agosto de 2002, três meses.
+[nome] - 18 de Agosto de 2002, três meses.
 
 13 de Setembro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

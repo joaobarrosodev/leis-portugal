@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 145/2008
 
-Por ter sido publicado com inexactidão no Diário da República, 2.º série n.º 69, de 8 de Abril de 2008, consideram-se sem efeito os despachos n.º 10302/2008 e 10303/2008, relativos à Licença sem Vencimento da Professora, Deolinda Maria Mateus Bessa Pereira, com provimento definitivo em lugar do quadro, do grupo 230.
+Por ter sido publicado com inexactidão no Diário da República, 2.º série n.º 69, de 8 de Abril de 2008, consideram-se sem efeito os despachos n.º 10302/2008 e 10303/2008, relativos à Licença sem Vencimento da Professora, [nome], com provimento definitivo em lugar do quadro, do grupo 230.
 
 8 de Abril de 2008. - A Presidente do Conselho Executivo, Ercília Gonçalves Costa.

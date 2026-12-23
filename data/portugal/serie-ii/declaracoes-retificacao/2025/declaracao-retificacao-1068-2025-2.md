@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «Por despacho de 08/10/2025 da presidente do Instituto Politécnico de Setúbal:
 
-Daniel Jorge Martins Coelho Pó - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, assistente convidado, em regime de Tempo parcial a 45 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 550,48 €; assistente convidado a 45 % correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 06/03/2026.»
+[nome] - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, assistente convidado, em regime de Tempo parcial a 45 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 550,48 €; assistente convidado a 45 % correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 06/03/2026.»
 
 deve ler-se:
 
 «Por despacho de 8 de outubro de 2025 da presidente do Instituto Politécnico de Setúbal:
 
-Daniel Jorge Martins Coelho Pó - autorizada a contratação de trabalho em funções públicas a termo resolutivo certo, assistente convidado, em regime de tempo parcial a 45 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 550,48 €, assistente convidado a 45 % correspondente ao escalão 1, índice 100, no período de 9 de outubro de 2025 a 6 de março de 2026, considerando-se sem efeito a situação jurídico-funcional anterior.»
+[nome] - autorizada a contratação de trabalho em funções públicas a termo resolutivo certo, assistente convidado, em regime de tempo parcial a 45 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 550,48 €, assistente convidado a 45 % correspondente ao escalão 1, índice 100, no período de 9 de outubro de 2025 a 6 de março de 2026, considerando-se sem efeito a situação jurídico-funcional anterior.»
 
 17 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

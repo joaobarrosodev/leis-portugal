@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 845/2023
 
-Por ter sido publicado com inexatidão o [Despacho n.º 9494/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9494-2023-221611664), no Diário da República, 2.ª série, n.º 179, de 14 de setembro de 2023, retifica-se que onde se lê «Ordenação - Assistentes operacionais - Nome - Jorge Manuel Pato Marcelo, posição 6, nível 10» deve ser considerado sem efeito e onde se lê «Marisa Isabel Veiga Bacalhau - posição 4, nível 24» deve ler-se «Marisa Isabel Veiga Bacalhau - posição 6, nível 32».
+Por ter sido publicado com inexatidão o [Despacho n.º 9494/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9494-2023-221611664), no Diário da República, 2.ª série, n.º 179, de 14 de setembro de 2023, retifica-se que onde se lê «Ordenação - Assistentes operacionais - Nome - [nome], posição 6, nível 10» deve ser considerado sem efeito e onde se lê «[nome] - posição 4, nível 24» deve ler-se «[nome] - posição 6, nível 32».
 
 20 de setembro de 2023. - O Vereador dos Recursos Humanos, José Francisco Calado Banha.
 

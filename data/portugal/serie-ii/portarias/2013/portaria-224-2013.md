@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Para além do seu interesse histórico e arquitetónico, o Mercado Municipal de 
 
 A classificação do Mercado Municipal de Olhão reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
-A zona especial de proteção (ZEP) tem em consideração a envolvente urbanística e paisagística do imóvel, nomeadamente a sua relação com a praça Patrão Joaquim Lopes, a antiga alfândega, o vizinho cais de embarque, as áreas ajardinadas e a frente marítima, e a sua fixação visa salvaguardar este enquadramento, bem como os corredores de aproximação visual e as perspetivas de contemplação.
+A zona especial de proteção (ZEP) tem em consideração a envolvente urbanística e paisagística do imóvel, nomeadamente a sua relação com a praça [nome], a antiga alfândega, o vizinho cais de embarque, as áreas ajardinadas e a frente marítima, e a sua fixação visa salvaguardar este enquadramento, bem como os corredores de aproximação visual e as perspetivas de contemplação.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, e nos artigos 25.º e 45.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelo [Decreto-Lei n.º 265/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-2012-190388), de 28 de dezembro, de acordo com o disposto nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 

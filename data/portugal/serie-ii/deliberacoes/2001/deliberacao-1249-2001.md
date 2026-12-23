@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1249/2001
 
-Deliberação n.º 1249/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a Proposta/DOLI/2738, de 9 de Julho de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Central, sita na Avenida do General Moutinho, 1, freguesia da Trafaria, concelho de Almada, distrito de Setúbal, formulado em 20 de Novembro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Deliberação n.º 1249/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a Proposta/DOLI/2738, de 9 de Julho de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Central, sita na Avenida [morada], freguesia da Trafaria, concelho de Almada, distrito de Setúbal, formulado em 20 de Novembro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 Considerando que:
 
@@ -100,6 +102,6 @@ Não houve qualquer outra candidatura à pretendida transferência;
 
 Foram ouvidas a ARS e a câmara municipal interessadas, tendo o parecer das duas entidades sido favorável à transferência:
 
-Delibera deferir o pedido de transferência da Farmácia Central para a Estrada Militar n.º 1, 1-A a 1-C, e Avenida da Liberdade, 42, fracção LB, com entrada pelos n.os 1-B e 1-C, freguesia da Trafaria, concelho de Almada, distrito de Setúbal, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da Farmácia Central para a Estrada [morada], 1-A a 1-C, e Avenida [morada], fracção LB, com entrada pelos n.os 1-B e 1-C, freguesia da Trafaria, concelho de Almada, distrito de Setúbal, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 12 de Julho de 2001. - O Concelho de Administração: Miguel Andrade, presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

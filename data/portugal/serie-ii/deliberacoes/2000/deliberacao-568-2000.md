@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 568/2000. - Por deliberação de 4 de Abril de 2000 do conselho directivo:
 
-Nazaré Gualdina Guerreiro da Silva - autorizada a nomeação, precedendo concurso, na categoria de auxiliar administrativo, carreira de auxiliar administrativo, a título provisório, durante o período probatório de um ano, convertendo-se automaticamente em definitiva, independentemente de quaisquer formalidades, no seu termo, sendo remunerada pelo escalão 1, índice 190.
+[nome] - autorizada a nomeação, precedendo concurso, na categoria de auxiliar administrativo, carreira de auxiliar administrativo, a título provisório, durante o período probatório de um ano, convertendo-se automaticamente em definitiva, independentemente de quaisquer formalidades, no seu termo, sendo remunerada pelo escalão 1, índice 190.
 
 17 de Abril de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2262/2010
 
-Por terem saído com inexactidão os n.os 11 e 19 do edital n.º 1075/2010, publicado no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, rectifica-se que, no n.º 11, onde se lê «Instituto Superior de Engenharia de Coimbra» deve ler-se «Escola Superior Agrária de Coimbra», e no n.º 19, onde se lê «Presidente: José de Jesus Gaspar, Vice-Presidente da ESAC» deve ler-se «Presidente: José de Jesus Gaspar, presidente da ESAC».
+Por terem saído com inexactidão os n.os 11 e 19 do edital n.º 1075/2010, publicado no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, rectifica-se que, no n.º 11, onde se lê «Instituto Superior de Engenharia de Coimbra» deve ler-se «Escola Superior Agrária de Coimbra», e no n.º 19, onde se lê «Presidente: [nome], Vice-Presidente da ESAC» deve ler-se «Presidente: [nome], presidente da ESAC».
 
 29 de Outubro de 2010. - O Vice-Presidente, João Benjamim Rodrigues Pereira.
 

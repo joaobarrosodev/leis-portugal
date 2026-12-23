@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,43 +92,43 @@ validation:
 
 # Edital n.º 374/2000 (2.ª série)
 
-Edital n.º 374/2000 (2.ª série). - Por despacho de 19 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor F. Ramôa Ribeiro proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 3730/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2000, para provimento de dois lugares de professor associado do Departamento de Engenharia Mecânica nas áreas científicas de Termodinâmica e Mecânica dos Fluídos, ou Energia ou Aerodinâmico e Propulsão, ou Ciência do Ambiente, ou Tecnologias do Ambiente do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 374/2000 (2.ª série). - Por despacho de 19 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor [nome] proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 3730/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2000, para provimento de dois lugares de professor associado do Departamento de Engenharia Mecânica nas áreas científicas de Termodinâmica e Mecânica dos Fluídos, ou Energia ou Aerodinâmico e Propulsão, ou Ciência do Ambiente, ou Tecnologias do Ambiente do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Rafael Janeiro Borges, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Domingos Xavier Filonemo Carlos Viegas, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Carlos Alberto Diogo Soares Borrego, professor catedrático da Universidade de Aveiro;
+Doutor [nome], professor catedrático da Universidade de Aveiro;
 
-Doutor Eduardo Alberto Baptista Maldonado, professor catedrático da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Rui Manuel Baptista Ganho, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Júlio Maggiolly Novais, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor José Joaquim Delgado Domingos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Diamantino Freitas Gomes Durão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Luís Manuel Braga da Costa Campos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Carlos Alberto Mota Soares, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Heitor Lobato Girão Pina, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Manuel José Martinho Barata Marques, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutora Maria da Graça Martins da Silva Carvalho, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor José Carlos Fernandes Pereira, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Manuel Frederico Tojal de Valsassina Heitor, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

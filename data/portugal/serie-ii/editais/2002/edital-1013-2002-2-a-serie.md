@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Edital n.º 1013/2002 (2.ª série). - A Faculdade de Direito da Universidade Nova de Lisboa faz saber que está aberto concurso até 6 de Setembro com vista ao recrutamento de um assistente de investigação para a disciplina de Sistema e Direito da Segurança Social, ao abrigo do protocolo celebrado entre esta Faculdade e o Ministério do Trabalho e da Solidariedade. É requisito de admissão da candidatura a formação universitária em Direito da Segurança Social. Para a selecção, podem os candidatos ser submetidos a uma entrevista perante o júri.
 
-Os interessados devem dirigir a sua candidatura, por carta, acompanhada de curriculum vitae, ao director da Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa, telefone: 213847400.
+Os interessados devem dirigir a sua candidatura, por carta, acompanhada de curriculum vitae, ao director da Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa, telefone: [número].
 
 16 de Julho de 2002. - A Secretária, Teresa Margarida Pires.

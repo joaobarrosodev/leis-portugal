@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Os montantes inscritos em cada ano económico podem ser acrescidos do saldo apur
 
 ###### Artigo 4.º — Delegação de competências
 
-Nos termos do disposto no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, delego, com a faculdade de subdelegação, na Diretora-Geral da Administração da Justiça Isabel Maria Afonso Matos Namora, todas as competências atribuídas ao órgão competente para a decisão de contratar, no âmbito do procedimento cuja despesa ora se autoriza, nomeadamente a aprovação e correção das peças do procedimento, a designação do júri, a decisão de adjudicação, a aprovação da minuta do contrato a celebrar, a respetiva assinatura e as competências para a prática de todos os atos necessários à execução do contrato que vier a ser celebrado.
+Nos termos do disposto no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, delego, com a faculdade de subdelegação, na Diretora-Geral da Administração da Justiça [nome], todas as competências atribuídas ao órgão competente para a decisão de contratar, no âmbito do procedimento cuja despesa ora se autoriza, nomeadamente a aprovação e correção das peças do procedimento, a designação do júri, a decisão de adjudicação, a aprovação da minuta do contrato a celebrar, a respetiva assinatura e as competências para a prática de todos os atos necessários à execução do contrato que vier a ser celebrado.
 
 ###### Artigo 5.º — Entrada em vigor
 

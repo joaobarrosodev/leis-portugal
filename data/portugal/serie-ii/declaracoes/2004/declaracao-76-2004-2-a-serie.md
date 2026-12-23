@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 76/2004 (2.ª série)
 
-Declaração n.º 76/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.16.08.07/01-04.PP, em 16 de Março de 2004, o Plano de Pormenor da Zona Industrial e de Armazenagem de Gandra, no município de Valença, ratificado pela [Resolução do Conselho de Ministros n.º 15/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-2004-545848), publicada no Diário da República, 1.ª série-B, n.º 51, de 1 de Março de 2004.
+Declaração n.º 76/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.16.08.07/01-04.PP, em 16 de Março de 2004, o Plano de Pormenor da Zona Industrial e de Armazenagem [nome], no município de Valença, ratificado pela [Resolução do Conselho de Ministros n.º 15/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-2004-545848), publicada no Diário da República, 1.ª série-B, n.º 51, de 1 de Março de 2004.
 
 18 de Março de 2004. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

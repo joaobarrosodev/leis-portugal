@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 366/2017
 
-Esta moradia apalaçada de gaveto, com dois pisos, água-furtada e jardim, foi construída nos primeiros anos do século xx, quase seguramente sob projeto do arquiteto José Luís Monteiro, um dos poucos autores a quem se poderia atribuir a erudição e rigor classicista do desenho, claramente filiado no academismo francês, e distinto da feição eclética da generalidade dos restantes programas arquitetónicos então erguidos na capital. É inegável a relevância arquitetónica e urbanística do imóvel no contexto das Avenidas Novas, onde inaugurou a feição opulenta que se desejava para o local, assumida inclusivamente no seu caráter híbrido, entre prédio de habitação e palacete.
+Esta moradia apalaçada de gaveto, com dois pisos, água-furtada e jardim, foi construída nos primeiros anos do século xx, quase seguramente sob projeto do arquiteto [nome], um dos poucos autores a quem se poderia atribuir a erudição e rigor classicista do desenho, claramente filiado no academismo francês, e distinto da feição eclética da generalidade dos restantes programas arquitetónicos então erguidos na capital. É inegável a relevância arquitetónica e urbanística do imóvel no contexto das Avenidas Novas, onde inaugurou a feição opulenta que se desejava para o local, assumida inclusivamente no seu caráter híbrido, entre prédio de habitação e palacete.
 
 A ausência de um programa urbanístico coerente, antes de mais causa da heterogeneidade das construções das Avenidas, viria a propiciar a substituição do edificado original por tipologias mais rentáveis, pelo que este prédio constitui, atualmente, um raro e particularmente valioso testemunho do bairro nas décadas iniciais de 1900. O valor patrimonial que lhe é reconhecido, incluindo a sua presença urbana, e nomeadamente da sua fachada principal, bem como a necessidade de salvaguardar o existente, justificam plenamente a classificação.
 

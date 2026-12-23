@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 406/2023
 
-Por ter sido publicado com inexatidão o Aviso n.º 9377/2023, do Diário da República, 2.ª série, n.º 92, de 12 de maio, onde se lê «Prof. Doutor Manuel Mendes» deve ler-se «Prof. Doutor Manuel Matos».
+Por ter sido publicado com inexatidão o Aviso n.º 9377/2023, do Diário da República, 2.ª série, n.º 92, de 12 de maio, onde se lê «Prof. [nome]» deve ler-se «Prof. [nome]».
 
 12 de maio de 2023. - O Vice-Presidente do IPL, Prof. Doutor Manuel Matos.
 

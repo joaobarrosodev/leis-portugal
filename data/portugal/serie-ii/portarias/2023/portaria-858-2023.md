@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:808199532:por
 title: Portaria n.º 858/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional de 2.ª classe ao Tenente-Coronel Pedro Miguel Vaz Pires Ferreira
+summary: Louva e concede a Medalha da Defesa Nacional de 2.ª classe ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 858/2023
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 09868194, Tenente-Coronel de Infantaria Pedro Miguel Vaz Pires Ferreira, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, desde junho de 2020, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Tenente-Coronel de [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, desde junho de 2020, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-Dotado de notáveis qualidades pessoais e profissionais, com sólida formação militar e humana, o Tenente-Coronel Pedro Ferreira tem vindo a desenvolver uma valiosa ação na preparação, acompanhamento, execução e coordenação de um largo espectro de atividades, demonstrando elevada capacidade de iniciativa nas matérias sob a sua responsabilidade.
+Dotado de notáveis qualidades pessoais e profissionais, com sólida formação militar e humana, o Tenente-Coronel [nome] tem vindo a desenvolver uma valiosa ação na preparação, acompanhamento, execução e coordenação de um largo espectro de atividades, demonstrando elevada capacidade de iniciativa nas matérias sob a sua responsabilidade.
 
-No desempenho das suas funções, salienta-se a qualidade do apoio técnico prestado no âmbito das aquisições de equipamentos e sistemas de armas, que contribuiu para o processo de edificação das capacidades militares das Forças Armadas. A forma extremamente empreendedora e proficiente como coordena projetos da área do desenvolvimento de capacidades, materializada em análises, estudos e propostas, oportunos e pertinentes, tem sustentado a participação nacional em diversos projetos cooperativos internacionais no âmbito da Agência Europeia de Defesa, como é exemplo o Project Team Counter Improvised Explosive Devices (PT C-IED).
+No desempenho das suas funções, salienta-se a qualidade do apoio técnico prestado no âmbito das aquisições de equipamentos e sistemas de armas, que contribuiu para o processo de edificação das capacidades militares das Forças Armadas. A forma extremamente empreendedora e proficiente como coordena projetos da área do desenvolvimento de capacidades, materializada em análises, estudos e propostas, oportunos e pertinentes, tem sustentado a participação nacional em diversos projetos cooperativos internacionais no âmbito da Agência Europeia de Defesa, como é exemplo o Project [nome] (PT C-IED).
 
 No exercício da representatividade nacional em fóruns internacionais, o oficial destaca-se, ainda, pela sua proatividade, pronta disponibilidade, rigor e responsabilidade em todas as funções relacionadas com a NATO Support and Procurement Agency (NSPA), quer no apoio ao Agency Supervisory Board, quer através da participação como representante nacional nos Comités Logistic (LOG) e Finance, Administration and Audit (FAA), que têm permitido consolidar a qualidade do contributo de Portugal, através da Defesa Nacional, em várias parcerias naquela Agência.
 
 Finalmente, é de enfatizar a sua atividade profícua no âmbito da Conferência dos Diretores Nacionais de Armamento da NATO, em apoio ao diretor-geral de Recursos da Defesa Nacional, por inerência, o diretor nacional de Armamento, sublinhando-se o seu acompanhamento da iniciativa «Ukraine Defense Contact Group», demonstrando em todas as circunstâncias um elevado dinamismo, invulgar capacidade de trabalho, resiliência, disciplina e organização, contribuindo para a consolidação da imagem nacional junto dos parceiros internacionais.
 
-Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente-Coronel Pedro Miguel Vaz Pires Ferreira, que têm contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente-Coronel [nome], que têm contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional de 2.ª classe ao 09868194, Tenente-Coronel de Infantaria, Pedro Miguel Vaz Pires Ferreira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional de 2.ª classe ao [número], Tenente-Coronel de Infantaria, [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

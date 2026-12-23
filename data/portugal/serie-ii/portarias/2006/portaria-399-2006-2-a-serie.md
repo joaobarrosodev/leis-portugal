@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q 082149-H, Miguel António Castro Neves Nunes dos Santos, BA 4.
+MAJ MED Q [número], [nome], BA 4.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem a situação de adido em comissão normal do TCOR MED 071372-C, Victor Manuel Silva Santos, verificada em 4 de Janeiro de 2006.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem a situação de adido em comissão normal do TCOR MED [número], [nome], verificada em 4 de Janeiro de 2006.
 
 Conta a antiguidade e os efeitos administrativos desde 4 de Janeiro de 2006.
 

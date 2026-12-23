@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1420/2002 (2.ª série)
 
-Portaria n.º 1420/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Hugo Alexandre Magalhães de Brito, constante da relação adjunta que faz parte integrante desta portaria.
+Portaria n.º 1420/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], constante da relação adjunta que faz parte integrante desta portaria.
 
 9 de Setembro de 2002. - O Chefe do Estado Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Hugo Alexandre Magalhães de Brito. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto de Leixões, em 29 de Dezembro de 2001, quando, depois de sem êxito ter tentado impedir que Maria da Glória Nunes dos Santos se lançasse da ponte móvel para as águas do porto de Leixões, de imediato se lançou, ele próprio, à água, que se encontrava gelada dada a época do ano, tendo nadado para o local onde Maria da Glória já se encontrava inanimada, a boiar e prestes a afogar-se, recolhendo-a e transportando-a para uma embarcação que se encontrava nas imediações e para a qual Maria da Glória foi içada e posteriormente conduzida para um hospital, tendo assim sido resgatada com vida, constituindo esta acção um importante serviço na salvação de náufragos.
+[nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto de Leixões, em 29 de Dezembro de 2001, quando, depois de sem êxito ter tentado impedir que [nome] se lançasse da ponte móvel para as águas do porto de Leixões, de imediato se lançou, ele próprio, à água, que se encontrava gelada dada a época do ano, tendo nadado para o local onde [nome] já se encontrava inanimada, a boiar e prestes a afogar-se, recolhendo-a e transportando-a para uma embarcação que se encontrava nas imediações e para a qual [nome] foi içada e posteriormente conduzida para um hospital, tendo assim sido resgatada com vida, constituindo esta acção um importante serviço na salvação de náufragos.

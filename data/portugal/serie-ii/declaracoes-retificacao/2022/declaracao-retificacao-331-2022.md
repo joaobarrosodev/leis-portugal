@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Retifica o [Aviso n.º 1446/2022](https://diariodarepublica.pt/dr/detalhe/aviso/
 
 Tendo o [Aviso n.º 1446/2022](https://diariodarepublica.pt/dr/detalhe/aviso/1446-2022-178051145), publicado no Diário da República, 2.ª série, n.º 16, de 24 de janeiro de 2022, sido publicado com a seguinte inexatidão, procede-se à sua retificação, nos seguintes termos:
 
-Onde se lê «Agrupamento de Escolas de Santa Comba Dão» deve ler-se «Agrupamento de Escolas Barbosa du Bocage».
+Onde se lê «Agrupamento de Escolas de Santa Comba Dão» deve ler-se «Agrupamento de [nome] du Bocage».
 
 5 de abril de 2022. - O Diretor, António Carlos Correia Caetano.
 

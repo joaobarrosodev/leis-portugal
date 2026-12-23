@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Assim, onde se lê:
 
 «Excluídos:
 
-Carla Sofia Carvalho a) e b)
+[nome] a) e b)
 
-Cristina Isabel Gandara de Carvalho a) e b)
+[nome] a) e b)
 
-Liliana Margarida de Jesus Cação Pelicano da Silva a) e b)
+[nome] a) e b)
 
-Rui Manuel Branco Rama Lopes a)
+[nome] a)
 
-Sofia Milene Gomes Cardoso b)
+[nome] b)
 
-Virgínia da Conceição Costa Cabral a)
+[nome] a)
 
 Observações:
 
@@ -114,13 +116,13 @@ deve-se ler:
 
 «Excluídos:
 
-Ana Luísa Correia Barreto a) e b).
+[nome] a) e b).
 
-Ana Paula Dias Rocha a) e b).
+[nome] a) e b).
 
-Carla Isabel Ferreira Mariano a), b e c).
+[nome] a), b e c).
 
-Gustavo Emanuel de Almeida Sá Guerreiro da Palma a) e b).
+[nome] a) e b).
 
 Observações:
 

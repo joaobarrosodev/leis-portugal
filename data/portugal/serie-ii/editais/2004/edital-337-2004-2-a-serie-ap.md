@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Edital n.º 337/2004 (2.ª série) - AP
 
-Edital n.º 337/2004 (2.ª série) - AP. - José Arménio Lopes Neno, vice-presidente da Câmara Municipal de Oeiras:
+Edital n.º 337/2004 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na 2.ª reunião da V sessão ordinária, realizada no dia 2 de Dezembro de 2003, nos termos do preceituado na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com redacção alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, mediante proposta da Câmara tomada em reunião ordinária, datada de 24 de Setembro de 2003, após apreciação pública, efectuada nos termos do artigo 118.º do Código do Procedimento Administrativo, por edital n.º 219/2003, de 6 de Maio, o Regulamento sobre o Licenciamento da Actividade de Exploração de Máquinas de Diversão e as taxas provisórias aplicáveis às respectivas licenças, que seguidamente se transcreve:
 

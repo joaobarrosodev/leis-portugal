@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Mobilidade na modalidade de mobilidade intercarreiras
 
-Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho torna-se público a mobilidade intercarreiras, pelo período de 18 meses, com início a 15 de setembro de 2025 da trabalhadora Marília de Jesus Agulhas Bergano, titular de contrato de trabalho em funções públicas por tempo indeterminado, integrada na carreira e categoria de Assistente Técnica, do Mapa de Pessoal do Município de Barrancos, afeta a Unidade de Ação Sociocultural/Agrupamento de Escolas de Barrancos, transitou para a categoria/carreira de Técnica Superior dentro da mesma Unidade Orgânica, ficando posicionada na 1.ª posição remuneratória da categoria de assistente técnico e nível 16 da Tabela Remuneratória Única.
+Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho torna-se público a mobilidade intercarreiras, pelo período de 18 meses, com início a 15 de setembro de 2025 da trabalhadora [nome], titular de contrato de trabalho em funções públicas por tempo indeterminado, integrada na carreira e categoria de Assistente Técnica, do Mapa de Pessoal do Município de Barrancos, afeta a Unidade de Ação Sociocultural/Agrupamento de Escolas de Barrancos, transitou para a categoria/carreira de Técnica Superior dentro da mesma Unidade Orgânica, ficando posicionada na 1.ª posição remuneratória da categoria de assistente técnico e nível 16 da Tabela Remuneratória Única.
 
 11 de setembro de 2025. - O Presidente, Leonel Caçador Rodrigues.
 

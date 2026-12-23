@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2534400:por
 title: Deliberação n.º 1956/2008
 short_title: null
-summary: Promoção por mérito e excelência de Hugo Manuel Teixeira Costa
+summary: Promoção por mérito e excelência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 08-07-2008, proferida por competência própria:
 
-Hugo Manuel Teixeira Costa, Auxiliar de Acção Médica, escalão 3, índice 160, do NSR com nomeação definitiva do quadro de pessoal da Maternidade Dr. Alfredo da Costa - promovido à categoria de Auxiliar de Acção médica Principal, escalão 1, índice 181, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 da al. b) do n.º 3 do artigo 15.º da Lei 10/2004 de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69 de 22-03-04, com produção de efeitos à data de publicação da presente nomeação.
+[nome], Auxiliar de Acção Médica, escalão 3, índice 160, do NSR com nomeação definitiva do quadro de pessoal da Maternidade Dr. Alfredo da Costa - promovido à categoria de Auxiliar de Acção médica Principal, escalão 1, índice 181, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 da al. b) do n.º 3 do artigo 15.º da Lei 10/2004 de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69 de 22-03-04, com produção de efeitos à data de publicação da presente nomeação.
 
 15 de Julho de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

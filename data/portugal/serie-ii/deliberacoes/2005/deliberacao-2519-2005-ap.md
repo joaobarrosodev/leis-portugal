@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 2519/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Lúcia de Fátima Inocêncio Afonso, assistente administrativa - início a 1 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 1 de Fevereiro de 2005.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Adão dos Santos Cascais, assistente administrativo - início a 1 de Março de 2005.
+[nome], assistente administrativo - início a 1 de Março de 2005.
 
-Paula Cristina Morgado Costa, assistente administrativa - início a 1 de Março de 2005.
+[nome], assistente administrativa - início a 1 de Março de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

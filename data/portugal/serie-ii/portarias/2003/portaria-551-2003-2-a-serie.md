@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 551/2003 (2.ª série)
 
-Portaria n.º 551/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do n.º 1 do artigo 247.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, ouvido o Conselho Superior da Magistratura, prorrogar a comissão de serviço, por mais um triénio e em regime de acumulação no Tribunal Militar Territorial do Porto, com efeitos a partir de 27 de Janeiro de 2003, ao juiz auditor Leonardo Pereira Queiroz, do 2.º TMT do Porto.
+Portaria n.º 551/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do n.º 1 do artigo 247.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, ouvido o Conselho Superior da Magistratura, prorrogar a comissão de serviço, por mais um triénio e em regime de acumulação no Tribunal Militar Territorial do Porto, com efeitos a partir de 27 de Janeiro de 2003, ao juiz auditor [nome], do 2.º TMT do Porto.
 
 Nos termos do disposto no artigo 250.º do Código de Justiça Militar, conjugado com os n.os 2 e 3 do artigo 19.º do [Decreto-Lei n.º 214/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1988-560020), de 17 de Junho, será abonado, pela referida acumulação de funções, de um terço do vencimento correspondente ao cargo.
 

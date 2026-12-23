@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:928296801:por#n-6'
     detail: 6 - A presente deliberação revoga a [Deliberação n.º 497/2025], publicada na 2.ª série do Diário da República
       n.º 67/2025, de 4 de abril.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,7 +286,7 @@ j) Promover a submissão dos trabalhadores a junta médica da Direção-Geral de
 
 k) Conceder licenças sem retribuição por períodos não superiores a 60 dias.
 
-3 - Na Vogal do Conselho Diretivo, Rosália Celina Ramoa da Silva Rodrigues, os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
+3 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
 
 No âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST):
 
@@ -318,7 +320,7 @@ a) Na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Ana Lu
 
 b) Na falta, ausência ou impedimento da Vice-Presidente Sandra Isabel Pires Silva da Rosa, as suas competências são exercidas pela Presidente do Conselho Diretivo, Ana Luísa da Silva Gonçalves Machado;
 
-c) Na falta, ausência ou impedimento da Vogal, Rosália Celina Ramoa da Silva Rodrigues, as suas competências são exercidas pela Vice-Presidente Sandra Isabel Pires Silva da Rosa.
+c) Na falta, ausência ou impedimento da Vogal, [nome], as suas competências são exercidas pela Vice-Presidente Sandra Isabel Pires Silva da Rosa.
 
 5 - A presente deliberação revoga a [Deliberação n.º 270/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/270-2025-908703874), publicada na 2.ª série do Diário da República, 2.ª série, n.º 39/2025, de 25 de fevereiro.
 

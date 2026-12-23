@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1551/2000 - AP. - Por despacho do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 18 de Agosto de 2000:
 
-Ana Isabel Antunes Santos e Paula Margarida Santos Martins Varão - contratadas a termo certo, pelo período de seis meses, eventualmente renováveis, para desempenhar funções de assistente administrativo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 21 de Agosto de 2000. (Isento de fiscalização prévia do Tribunal de Contas, ao abrigo do disposto no n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - contratadas a termo certo, pelo período de seis meses, eventualmente renováveis, para desempenhar funções de assistente administrativo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 21 de Agosto de 2000. (Isento de fiscalização prévia do Tribunal de Contas, ao abrigo do disposto no n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 21 de Agosto de 2000. - O Administrador-Delegado, Luís Manuel Chaves Soveral Botelho.

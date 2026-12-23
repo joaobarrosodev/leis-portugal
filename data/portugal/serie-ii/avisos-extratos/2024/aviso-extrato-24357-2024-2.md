@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,31 +93,31 @@ Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º e do artigo 46.º 
 
 | Nome | Carreira | Avaliação<br>final | Data<br>de homologação |
 | --- | --- | --- | --- |
-| Ana Margarida Paiva Antunes de Carvalho | Enfermeiro | 16,36 | 10/07/2024 |
-| Ana Maria Macedo Pinto Fernandes | Enfermeiro | 20,00 | 03/10/2024 |
-| Ana Raquel Carvalho Matos | Enfermeiro | 17,51 | 10/07/2024 |
-| André Nascimento Eleutério | Enfermeiro | 16,00 | 10/07/2024 |
-| Catarina Alexandra Querido Cruz | Enfermeiro | 14,92 | 05/09/2024 |
-| Diana Patrícia Nicolau Marques Ladeira | Enfermeiro | 17,10 | 21/06/2024 |
-| Eduardo José Carvalho Meireles | Enfermeiro | 18,02 | 10/07/2024 |
-| Guilherme José Salgueiro dos Santos Carita | Enfermeiro | 16,07 | 10/10/2024 |
-| Hélder Aires da Silva Oliveira Baião | Enfermeiro | 20,00 | 03/10/2024 |
-| Hélder Fernando dos Santos Peres Ribeiro | Enfermeiro | 20,00 | 03/10/2024 |
-| Joana Isabel Dias Lopes Almeida Fontes | Enfermeiro | 20,00 | 03/10/2024 |
-| João Pedro Pereira Rosado | Enfermeiro | 19,5 | 21/06/2024 |
-| José Manuel Pereira Lopes | Enfermeiro | 16,13 | 10/10/2024 |
-| Juliana Alexandre Madeira | Enfermeiro | 16,00 | 10/07/2024 |
-| Luís Manuel Patrício Ladeira | Enfermeiro | 20,00 | 03/10/2024 |
-| Marisa de Jesus Manique | Enfermeiro | 16,42 | 10/07/2024 |
-| Mónica Isabel Lopes Alves | Enfermeiro | 19,684 | 03/10/2024 |
-| Paulo Ricardo Lopes Pereira Couto | Enfermeiro | 15,14 | 05/09/2024 |
-| Pedro Vaz Paixão | Enfermeiro | 15,30 | 05/09/2024 |
-| Rafael Rodrigo Matos Figueiredo | Enfermeiro | 18,00 | 02/08/2024 |
-| Renato Manuel Rodrigues Corvo | Enfermeiro | 15,00 | 02/08/2024 |
-| Ricardo Luís Varela Santos Brito Marques | Enfermeiro | 20,00 | 03/10/2024 |
-| Sérgio Lopes Pires | Enfermeiro | 17,04 | 29/05/2024 |
-| Vasco Filipe de Figueiredo Soares da Veiga | Enfermeiro | 18,20 | 05/09/2024 |
-| Ana Sofia Campanário Figueiredo | Técnica Superior | 14,26 | 19/09/2024 |
+| [nome] | Enfermeiro | 16,36 | 10/07/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 17,51 | 10/07/2024 |
+| [nome] | Enfermeiro | 16,00 | 10/07/2024 |
+| [nome] | Enfermeiro | 14,92 | 05/09/2024 |
+| [nome] | Enfermeiro | 17,10 | 21/06/2024 |
+| [nome] | Enfermeiro | 18,02 | 10/07/2024 |
+| [nome] | Enfermeiro | 16,07 | 10/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 19,5 | 21/06/2024 |
+| [nome] | Enfermeiro | 16,13 | 10/10/2024 |
+| [nome] | Enfermeiro | 16,00 | 10/07/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 16,42 | 10/07/2024 |
+| [nome] | Enfermeiro | 19,684 | 03/10/2024 |
+| [nome] | Enfermeiro | 15,14 | 05/09/2024 |
+| [nome] | Enfermeiro | 15,30 | 05/09/2024 |
+| [nome] | Enfermeiro | 18,00 | 02/08/2024 |
+| [nome] | Enfermeiro | 15,00 | 02/08/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 17,04 | 29/05/2024 |
+| [nome] | Enfermeiro | 18,20 | 05/09/2024 |
+| [nome] | Técnica Superior | 14,26 | 19/09/2024 |
 
 25 de outubro de 2024. - A Diretora do Departamento de Gestão de Recursos Humanos, Edi Vieira da Luz Gomes.
 

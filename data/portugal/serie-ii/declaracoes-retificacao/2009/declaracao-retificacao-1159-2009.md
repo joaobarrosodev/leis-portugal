@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1159/2009
 
-Rectifica-se o nosso aviso (extracto) n.º 6214/2009, publicado no Diário da República, 2.ª Série, n.º 58 de 24 de Março de 2009, pelo que onde se lê "... José Luis Reis Fernandes... com efeitos a partir de 20 de Fevereiro de 2008." deve ler-se "...José Luis Reis Fernandes... com efeitos a partir de 16 de Julho de 2007.".
+Rectifica-se o nosso aviso (extracto) n.º 6214/2009, publicado no Diário da República, 2.ª Série, n.º 58 de 24 de Março de 2009, pelo que onde se lê "... [nome]... com efeitos a partir de 20 de Fevereiro de 2008." deve ler-se "...[nome]... com efeitos a partir de 16 de Julho de 2007.".
 
 8 de Abril de 2009. - O Presidente da Câmara, Ápio Cláudio do Carmo Assunção.
 

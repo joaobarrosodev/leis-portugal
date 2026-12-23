@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 108/2002. - Por deliberação do conselho directivo de 21 de Dezembro de 2001:
 
-Maria da Conceição Evangelista Estêvão Santana - nomeada, procedendo concurso, na categoria de técnico de 2.ª classe, da carreira técnica, do quadro de pessoal ainda vigente do ex-Instituto de Medicina Legal de Lisboa.
+[nome] - nomeada, procedendo concurso, na categoria de técnico de 2.ª classe, da carreira técnica, do quadro de pessoal ainda vigente do ex-Instituto de Medicina Legal de Lisboa.
 
-Susana de Morais Valente Martins da Fonseca - nomeada definitivamente, após estágio, especialista superior de 2.ª classe de medicina legal do quadro de pessoal ainda vigente do ex-Instituto de Medicina Legal de Lisboa.
+[nome] - nomeada definitivamente, após estágio, especialista superior de 2.ª classe de medicina legal do quadro de pessoal ainda vigente do ex-Instituto de Medicina Legal de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

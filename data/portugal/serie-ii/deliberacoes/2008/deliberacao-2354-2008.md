@@ -5,7 +5,7 @@ title: Deliberação n.º 2354/2008
 short_title: null
 summary: Subdelegação de competências relativas à Intervenção Operacional da Cultura delegadas na comissão directiva do POVT,
   com excepção das competências referidas nos n.os  2 e 3 da presente deliberação, na presidente da comissão directiva do
-  POVT, Helena Pinheiro Azevedo
+  POVT, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Programa Operacional Valorização do Território - Deliberação da comissão d
 
 Ao abrigo da alíneas aa) do artigo 45.0 do Decreto-Lei n.0 312/2007, de 17 de Setembro, na redacção dada pelo Decreto-Lei n.0 74/2008, de 22 de Abril, e ao abrigo do Despacho n.0 18219/2008, publicado na 2.ª série do DR de 8 de Julho de 2008, do Senhor Ministro das Obras Públicas, Transportes e Comunicações, a Comissão Directiva do Programa Operacional Valorização do Território (POVT) deliberou em 10 de Julho de 2008, o seguinte:
 
-1 - Subdelegar todas as competências relativas à Intervenção Operacional da Cultura, delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das competências referidas no ponto 2 e 3 da presente deliberação, na Presidente da Comissão Directiva do POVT, Helena Pinheiro Azevedo, e em caso de ausência ou impedimento no Vogal Executivo Germano Martins;
+1 - Subdelegar todas as competências relativas à Intervenção Operacional da Cultura, delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das competências referidas no ponto 2 e 3 da presente deliberação, na Presidente da Comissão Directiva do POVT, [nome], e em caso de ausência ou impedimento no Vogal Executivo [nome];
 
-2 - Subdelegar na Chefe de Projecto da Unidade de Acompanhamento Financeiro do POC, Ana Maria Lavadinho Telo Gama Feijó, competências para a prática dos seguintes actos:
+2 - Subdelegar na Chefe de Projecto da Unidade de Acompanhamento Financeiro do POC, [nome], competências para a prática dos seguintes actos:
 
 a) Verificar a despesa elegível apresentada pelos executores e apresentar proposta para validação da Presidente da Comissão Directiva;
 
@@ -104,9 +106,9 @@ c) Assegurar a gestão corrente dos recursos humanos afectos à Estrutura de Apo
 
 d) Assegurar a gestão da correspondência corrente, nomeadamente a assinatura da correspondência a expedir para o exterior e despachar a correspondência recebida pelos respectivos técnicos, à excepção da correspondência trocada com as Autoridades Nacionais e Comunitárias bem como a relativa ao Controlo de 1.0 nível.
 
-Nas faltas e impedimentos da Chefe de Projecto, as competências previstas neste número são exercidas pela Técnica de Estrutura de Apoio Técnico do POC, Ana Isabel Mendes Gonçalves.
+Nas faltas e impedimentos da Chefe de Projecto, as competências previstas neste número são exercidas pela Técnica de Estrutura de Apoio Técnico do POC, [nome].
 
-3 - Subdelegar no Secretário Técnico do POVT responsável pela área jurídica, Arminda RoIdão Bento, as competências relativas ao Controlo de 1.º Nível do POC até ao respectivo encerramento, o qual reporta à Presidente da Comissão Directiva;
+3 - Subdelegar no Secretário Técnico do POVT responsável pela área jurídica, [nome], as competências relativas ao Controlo de 1.º Nível do POC até ao respectivo encerramento, o qual reporta à Presidente da Comissão Directiva;
 
 4 - O técnico responsável pelo Controlo de 1.0 nível no âmbito da Autoridade de Gestão do POC mantém essas funções com salvaguarda das exigências específicas de separação de funções, enquanto for necessário nessa área;
 

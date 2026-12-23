@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,55 +221,55 @@ f) Quaisquer outros elementos que possam ser relevantes para apreciação do seu
 
 22 - Constituição do Júri para os Recrutamentos:
 
-Referência (A): Presidente do Júri: Toni Nuno Azevedo, Chefe da DOP;
+Referência (A): Presidente do Júri: [nome], Chefe da DOP;
 
-1.º Vogal Efetivo: Mário Manuel Figueiredo, Assistente Operacional/Encarregado Geral;
+1.º Vogal Efetivo: [nome], Assistente Operacional/Encarregado Geral;
 
-2.º Vogal Efetivo: José António Mesquita Geraldo, AO/AO, área de (Pedreiro);
+2.º Vogal Efetivo: [nome], AO/AO, área de (Pedreiro);
 
-1.º Vogal Suplente: Catarina Afonso Mesquita e Mota, TS/TS, na área de Direito;
+1.º Vogal Suplente: [nome], TS/TS, na área de Direito;
 
-2.º Vogal Suplente: Carlos Miguel Figueiredo Soeiro, TS/TS, na área de Recursos Humanos.
+2.º Vogal Suplente: [nome], TS/TS, na área de Recursos Humanos.
 
-Referência (B): Presidente do Júri: Maria da Conceição Bastos Pereira, Chefe da DECAJ;
+Referência (B): Presidente do Júri: [nome], Chefe da DECAJ;
 
-1.º Vogal Efetivo: Artur Manuel Pinto Madureira, TS/TS na área de Gestão Desportiva;
+1.º Vogal Efetivo: [nome], TS/TS na área de Gestão Desportiva;
 
-2.º Vogal Efetivo: Ana Catarina Leria Rocha Pinto, TS/TS, na área de Estudos Europeus;
+2.º Vogal Efetivo: [nome], TS/TS, na área de Estudos Europeus;
 
-1.º Vogal Suplente: Catarina Afonso Mesquita e Mota, TS/TS, na área de Direito;
+1.º Vogal Suplente: [nome], TS/TS, na área de Direito;
 
-2.º Vogal Suplente: Carlos Miguel Figueiredo Soeiro, TS/TS, na área de Recursos Humanos.
+2.º Vogal Suplente: [nome], TS/TS, na área de Recursos Humanos.
 
-Referência (C): Presidente do Júri: Nuno Miguel Jacinto, Chefe da DASU;
+Referência (C): Presidente do Júri: [nome], Chefe da DASU;
 
-1.º Vogal Efetivo: Ana Sofia da Silva Araújo, TS/TS, na área de Educação Ambiental;
+1.º Vogal Efetivo: [nome], TS/TS, na área de Educação Ambiental;
 
-2.º Vogal Efetivo: Margarida Manuel Reboredo da Fonseca, TS/TS, na área de Educação Ambiental;
+2.º Vogal Efetivo: [nome], TS/TS, na área de Educação Ambiental;
 
-1.º Vogal Suplente: Catarina Afonso Mesquita e Mota, TS/TS, na área de Direito;
+1.º Vogal Suplente: [nome], TS/TS, na área de Direito;
 
-2.º Vogal Suplente: Carlos Miguel Figueiredo Soeiro, TS/TS, na área de Recursos Humanos.
+2.º Vogal Suplente: [nome], TS/TS, na área de Recursos Humanos.
 
-Referência (D): Presidente do Júri: Toni Nuno Azevedo, Chefe da DOP;
+Referência (D): Presidente do Júri: [nome], Chefe da DOP;
 
-1.º Vogal Efetivo: Mário Manuel Figueiredo, AO/Encarregado Geral;
+1.º Vogal Efetivo: [nome], AO/Encarregado Geral;
 
-2.º Vogal Efetivo: Armando Manuel da Silva Neves, AO/Encarregado Operacional;
+2.º Vogal Efetivo: [nome], AO/Encarregado Operacional;
 
-1.º Vogal Suplente: Catarina Afonso Mesquita e Mota, TS/TS, na área de Direito;
+1.º Vogal Suplente: [nome], TS/TS, na área de Direito;
 
-2.º Vogal Suplente: Carlos Miguel Figueiredo Soeiro, TS/TS, na área de Recursos Humanos.
+2.º Vogal Suplente: [nome], TS/TS, na área de Recursos Humanos.
 
-Referência (E): Presidente do Júri: Maria da Conceição Bastos Pereira, Chefe da DECAJ;
+Referência (E): Presidente do Júri: [nome], Chefe da DECAJ;
 
-1.º Vogal Efetivo: Maria Antónia Morais dos Santos, AT/Coordenadora Técnica;
+1.º Vogal Efetivo: [nome], AT/Coordenadora Técnica;
 
-2.º Vogal Efetivo: Clotilde de Jesus Leitão Veríssimo Gabriel, AO/Encarregada Operacional;
+2.º Vogal Efetivo: [nome], AO/Encarregada Operacional;
 
-1.º Vogal Suplente: Catarina Afonso Mesquita e Mota, TS/TS, na área de Direito;
+1.º Vogal Suplente: [nome], TS/TS, na área de Direito;
 
-2.º Vogal Suplente: Carlos Miguel Figueiredo Soeiro, TS/TS, na área de Recursos Humanos.
+2.º Vogal Suplente: [nome], TS/TS, na área de Recursos Humanos.
 
 23 - Nos termos do disposto na alínea a) do n.º 1 do artigo 11.º da Portaria n.º 233/2022, de 09 de setembro, o presente aviso será publicitado na 2.ª série do Diário da República, na Bolsa de Emprego Pública (www.bep.gov.pt), e na página eletrónica do Município de Alfândega da Fé.
 

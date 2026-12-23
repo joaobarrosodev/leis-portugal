@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1533917:por
 title: Portaria n.º 929/2009
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de engenheiros navais o primeiro-tenente Abel Filipe Braga de Almeida
-  Tavares
+summary: Promove ao posto de capitão-tenente da classe de engenheiros navais o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente da classe de Engenheiros Navais:
 
-21292 Abel Filipe Braga de Almeida Tavares
+[número] [nome]
 
-(no quadro) Que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Março de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, resultante do abate aos quadros permanentes do 23788 CTEN EN-MEC Sérgio Bruno Nogueira Ribeiro e Silva, ficando colocado no 1.º escalão do novo posto.
+(no quadro) Que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Março de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, resultante do abate aos quadros permanentes do [número] CTEN EN-MEC [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 25191 capitão-tenente da classe de Engenheiros Navais Daniel Jorge Gaspar da Silva.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Engenheiros Navais [nome].
 
 18 de Setembro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

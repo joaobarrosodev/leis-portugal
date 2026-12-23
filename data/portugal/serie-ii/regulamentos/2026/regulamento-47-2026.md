@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ ARP: 8º3’27.6092’’W; 39º12’42.2308’’N
 
 1 - Realização de voos tipo VFR/IFR (Visual Fligth Rules/Instrument Flight Rules) e RNP APCH (Required Navigation Performance Approach).
 
-2 - Encontram-se definidos no artigo 28.º e na Tabela 2 da Tabela de Tarifas respetivamente, as condições de utilização e os valores a cobrar, no que respeita à Tarifa de Terminal pela utilização de Sistema ILS/DME e RNP APRCH.
+2 - Encontram-se definidos no artigo 28.º e na Tabela 2 da Tabela de Tarifas respetivamente, as condições de utilização e os valores a cobrar, no que respeita à Tarifa de Terminal pela utilização de Sistema ILS/[nome].
 
 3 - Existência de PAPI’s, lado direito e esquerdo de ambas as Pistas, 03 e 21.
 
@@ -504,7 +506,7 @@ OUTRAS TARIFAS DE OPERAÇÃO
 
 ###### Artigo 28.º
 
-Tarifa de Terminal - Utilização de ILS/DME (Instrument Landing System/Distance Measurement Equipment) ou Utilização RNP APROACH (Required Navigation Performance Approach)
+Tarifa de Terminal - Utilização de ILS/DME (Instrument Landing System/[nome]) ou Utilização RNP APROACH (Required Navigation Performance Approach)
 
 1 - O sistema ILS/DME, é um sistema de navegação de ajuda à aproximação e aterragem de precisão, por instrumentos.
 

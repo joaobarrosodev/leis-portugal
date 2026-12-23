@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente da Arma de Transmissões no posto de Tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno 17616502, Tiago Argentino Matos dos Santos - 13,17
+Alferes aluno [número], [nome] - 13,17
 
-Alferes aluno 09194305, João Carlos Ferreira Monteiro - 13,13
+Alferes aluno [número], [nome] - 13,13
 
-Alferes aluno 17970505, Humberto Nélson Ribeiro da Costa - 13,04
+Alferes aluno [número], [nome] - 13,04
 
 Contam a antiguidade no posto de Alferes desde 1 de outubro de 2010.
 

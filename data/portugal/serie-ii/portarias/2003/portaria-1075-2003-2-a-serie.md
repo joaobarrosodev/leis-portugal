@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1075/2003 (2.ª série)
 
-Portaria n.º 1075/2003 (2.ª série). - Considerando que o licenciado Paulino Carvalho Baptista Martins, técnico superior principal da carreira técnica superior de reinserção social, do quadro de pessoal do Instituto de Reinserção Social, a exercer funções de chefe da Divisão Administrativa e Financeira da Câmara Municipal de Mira, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação de respectivo lugar;
+Portaria n.º 1075/2003 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal da carreira técnica superior de reinserção social, do quadro de pessoal do Instituto de Reinserção Social, a exercer funções de chefe da Divisão Administrativa e Financeira da Câmara Municipal de Mira, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação de respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

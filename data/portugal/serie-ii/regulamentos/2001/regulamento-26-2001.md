@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Regulamento da Biblioteca e Centro de Documentação Jurídica
 
 ### CAPÍTULO I — Biblioteca da Ordem dos Advogados
 
-A Biblioteca da Ordem dos Advogados abriu ao público em 1 de Março de 1932, aos advogados inscritos na Ordem, bem como aos magistrados. O primeiro acervo documental da Biblioteca compreendia cerca de 5000 volumes, que lhe haviam sido doados em 1929 pela Associação dos Advogados de Lisboa; em 1935, existiam já nesse fundo cerca de 7345 obras. O primeiro director da Biblioteca foi o Dr. Vicente Rodrigues Monteiro e o seu primeiro bibliotecário o coronel Teotónio Malta Jotta, que exerceu durante 45 anos tais funções.
+A Biblioteca da Ordem dos Advogados abriu ao público em 1 de Março de 1932, aos advogados inscritos na Ordem, bem como aos magistrados. O primeiro acervo documental da Biblioteca compreendia cerca de 5000 volumes, que lhe haviam sido doados em 1929 pela Associação dos Advogados de Lisboa; em 1935, existiam já nesse fundo cerca de 7345 obras. O primeiro director da Biblioteca foi o Dr. [nome] e o seu primeiro bibliotecário o coronel [nome], que exerceu durante 45 anos tais funções.
 
 A actividade da Biblioteca viria a ser interrompida em 18 de Setembro de 1989, data do respectivo encerramento por motivo de obras. A reabertura ao público só foi possível em Maio de 1992, não se tendo registado, até à data, alterações significativas no desenvolvimento da sua actividade.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1662/2002 (2.ª série)
 
-Portaria n.º 1662/2002 (2.ª série). - O capitão-de-mar-e-guerra (NII 88768) João Fernando Esteves Pinto de Almeida tem vindo a exercer de forma exemplar, dedicada, competente e eficiente, ao longo dos últimos três anos, as missões inerentes às funções que lhe foram atribuídas na Direcção-Geral de Infra-Estruturas, na área dos sistemas e tecnologias de informação (SI/TI).
+Portaria n.º 1662/2002 (2.ª série). - O capitão-de-mar-e-guerra (NII [número]) [nome] tem vindo a exercer de forma exemplar, dedicada, competente e eficiente, ao longo dos últimos três anos, as missões inerentes às funções que lhe foram atribuídas na Direcção-Geral de Infra-Estruturas, na área dos sistemas e tecnologias de informação (SI/TI).
 
 Possuidor de elevada postura ética, espírito de missão e assinalável capacidade de trabalho, associada a uma grande disponibilidade, tem desenvolvido uma intensa actividade em que evidencia um apurado sentido do dever e das responsabilidades, bem como sólidos conhecimentos técnicos que o tornam um colaborador de excepção na complexa e fundamental área das SI/TI.
 
@@ -100,10 +102,10 @@ Apraz-me também salientar o modo empenhado, dinâmico e esclarecido como tem vi
 
 Militar leal, firme e coerente nas suas atitudes e convicções, tem pautado o seu procedimento, em todas as circunstâncias, pelo rigor, pela qualidade e pela oportunidade, algumas vezes só possível com exemplar espírito de abnegação, revelando ainda qualidades pessoais que muito contribuíram para a criação e manutenção de um são e motivador ambiente de trabalho.
 
-Pelo que antecede, louvo o capitão-de-mar-e-guerra João Fernando Esteves Pinto de Almeida, considerando os serviços prestados como extraordinários, relevantes e muito distintos, dos quais reconhecidamente resultaram honra e lustre para a defesa nacional e para o País.
+Pelo que antecede, louvo o capitão-de-mar-e-guerra [nome], considerando os serviços prestados como extraordinários, relevantes e muito distintos, dos quais reconhecidamente resultaram honra e lustre para a defesa nacional e para o País.
 
 Assim:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra (NII 88768) João Fernando Esteves Pinto de Almeida.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra (NII [número]) [nome].
 
 28 de Outubro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

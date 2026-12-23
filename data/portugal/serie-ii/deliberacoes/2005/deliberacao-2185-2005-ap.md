@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ Deliberação n.º 2185/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Bragança:
 
-Matilde da Assunção Parreira Pereira, assistente administrativa - início a 11 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 11 de Fevereiro de 2005.
 
 Centro de Saúde de Miranda do Douro:
 
-Sílvia Delmina Rodrigues Fernandes, assistente administrativa - início a 9 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 9 de Fevereiro de 2005.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Marisa Cristina Ramos Maçorano, assistente administrativa - início a 22 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 22 de Fevereiro de 2005.
 
 Centro de Saúde de Vimioso:
 
-Helena de Jesus Moreno Dias Carreira, assistente administrativa - início a 24 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 24 de Fevereiro de 2005.
 
 Centro de Saúde de Vinhais:
 
-Cristina Filomena da Costa Leite Samões, assistente administrativa - início a 17 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 17 de Fevereiro de 2005.
 
-Maria Isabel Gonçalves Lousada Alves, assistente administrativa - início a 17 de Fevereiro de 2005.
+[nome], assistente administrativa - início a 17 de Fevereiro de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

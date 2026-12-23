@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108250263:por
 title: Regulamento n.º 522/2017
 short_title: null
-summary: Alteração ao Regulamento Municipal Loulé Solidário - Apoio Social a Pessoas e Famílias
+summary: Alteração ao Regulamento Municipal [nome] - Apoio Social a Pessoas e Famílias
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ validation:
 
 # Regulamento n.º 522/2017
 
-O Presidente da Câmara Municipal de Loulé, Dr. Vítor Manuel Gonçalves Aleixo, torna público que a Câmara Municipal aprovou em reunião ordinária realizada em 6 de setembro de 2017 à alteração ao Regulamento Municipal Loulé Solidário - Apoio Social a Pessoas e Famílias.
+O Presidente da Câmara Municipal de Loulé, Dr. Vítor Manuel Gonçalves Aleixo, torna público que a Câmara Municipal aprovou em reunião ordinária realizada em 6 de setembro de 2017 à alteração ao Regulamento Municipal [nome] - Apoio Social a Pessoas e Famílias.
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica as alterações ao mencionado regulamento, nos termos do artigo 139.º do Código do Procedimento Administrativo.
 
 21 de setembro de 2017. - O Presidente da Câmara Municipal, Vítor Manuel Gonçalves Aleixo.
 
-Alteração ao preceito do Regulamento Municipal Loulé Solidário - Apoio Social a Pessoas e Famílias
+Alteração ao preceito do Regulamento Municipal [nome] - Apoio Social a Pessoas e Famílias
 
 Âmbito
 
-As presentes regras aplicam-se às condições de acesso ao apoio económico a conceder pelo Município de Loulé a Pessoas e ou Famílias que se encontrem em situação económico-social precária comprovada e que sejam residentes no Município de Loulé, nos termos do Regulamento Municipal Loulé Solidário, publicado no Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2014, com o [Aviso n.º 9358/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9358-2014-56056910).
+As presentes regras aplicam-se às condições de acesso ao apoio económico a conceder pelo Município de Loulé a Pessoas e ou Famílias que se encontrem em situação económico-social precária comprovada e que sejam residentes no Município de Loulé, nos termos do Regulamento Municipal [nome], publicado no Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2014, com o [Aviso n.º 9358/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9358-2014-56056910).
 
-Nos termos do artigo 241 da Constituição da República Portuguesa, apresenta-se a alteração ao Regulamento Municipal Loulé Solidário:
+Nos termos do artigo 241 da Constituição da República Portuguesa, apresenta-se a alteração ao Regulamento Municipal [nome]:
 
-Alteração ao Regulamento Municipal Loulé Solidário
+Alteração ao Regulamento Municipal [nome]
 
-Os artigos 4.º, n.º 2, 5.º, 6.º, n.º 1, alínea b), 7.º, n.º 3, 8.º, n.º 2.3 e 2.4 do Regulamento Municipal Loulé Solidário, publicado no Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2014, com o [Aviso n.º 9358/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9358-2014-56056910), passam a ter a seguinte redação:
+Os artigos 4.º, n.º 2, 5.º, 6.º, n.º 1, alínea b), 7.º, n.º 3, 8.º, n.º 2.3 e 2.4 do Regulamento Municipal [nome], publicado no Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2014, com o [Aviso n.º 9358/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9358-2014-56056910), passam a ter a seguinte redação:
 
 ###### Artigo 4.º — Conceitos
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,9 +192,9 @@ c) As pessoas/entidades que promovem as atividades e/ou que beneficiam da cedên
 
 ###### Artigo 5.º — Localização e contactos
 
-1 - O AMT está localizado na Rua Comendador Alberto Cardoso de Matos, n.º 97, 3460-552, Tondela.
+1 - O AMT está localizado na Rua [morada], [morada], Tondela.
 
-2 - Informações sobre o AMT podem ser solicitadas à Divisão de Cultura, Turismo e Eventos (Gabinete Técnico de Eventos e Projetos Culturais), através do contacto telefónico 232 811 110 ou do endereço eletrónico gabinete.eventos@cm-tondela.pt.
+2 - Informações sobre o AMT podem ser solicitadas à Divisão de Cultura, Turismo e Eventos (Gabinete Técnico de Eventos e Projetos Culturais), através do contacto telefónico [número] ou do endereço eletrónico gabinete.eventos@cm-tondela.pt.
 
 ###### Artigo 6.º — Áreas funcionais
 

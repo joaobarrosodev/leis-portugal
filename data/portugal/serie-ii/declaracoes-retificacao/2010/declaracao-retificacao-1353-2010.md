@@ -4,7 +4,7 @@ id: pt:dre:2508149:por
 title: Declaração de Rectificação n.º 1353/2010
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 1813/2010, relativo à celebração de CTFP por tempo indeterminado com a Doutora
-  Ana Cristina Ferreira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1353/2010
 
-Por ter saído inexacto, no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro, o despacho (extracto) n.º 1813/2010, rectifica-se que onde se lê «Doutora Isabel Cristina Ribeiro Pires» deve ler-se «Doutora Ana Cristina Silvestre Ferreira».
+Por ter saído inexacto, no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro, o despacho (extracto) n.º 1813/2010, rectifica-se que onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]».
 
 5 de Julho de 2010. - A Directora dos Serviços de Recursos Humanos, Eliana da Costa Barros.
 

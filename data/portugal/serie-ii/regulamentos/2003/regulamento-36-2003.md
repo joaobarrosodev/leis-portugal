@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Regulamento n.º 36/2003. - Por deliberação do conselho geral da Ordem dos Adv
 
 ###### Artigo 2.º — Laudo
 
-O laudo sobre honorários constitui parecer técnico e juízo sobre a qualificação e valorização dos serviços prestados pelo advogado, tendo em atenção as normas do Estatuto da Ordem dos Advogados, a [Portaria n.º 240/2000](https://diariodarepublica.pt/dr/detalhe/portaria/240-2000-281595), de 3 de Maio, e o presente regulamento.
+O laudo sobre honorários constitui parecer técnico e juízo sobre a qualificação e valorização dos serviços prestados pelo advogado, tendo em atenção as normas do Estatuto da Ordem dos Advogados, a [Portaria n.º [número]](https://diariodarepublica.pt/dr/detalhe/portaria/240-2000-281595), de 3 de Maio, e o presente regulamento.
 
 ###### Artigo 3.º — Honorários
 

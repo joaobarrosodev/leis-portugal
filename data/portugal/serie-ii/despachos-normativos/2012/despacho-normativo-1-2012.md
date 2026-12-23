@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ c) A criação de um verdadeiro sistema tarifário intermodal na Área Metropoli
 
 d) Com o surgimento do sistema «Andante» na Área Metropolitana do Porto, pretendeu-se criar um sistema tarifário intermodal que substituísse os títulos monomodais dos diferentes operadores, de forma a promover a utilização dos transportes de uma forma articulada entre os vários modos de transporte;
 
-e) A redução da comparticipação dos «passe 4_18@escola.tp» e «passe sub23@superior.tp» foi estabelecida no Orçamento do Estado de 2011, não tendo no entanto sido implementada.
+e) A redução da comparticipação dos «passe 4_[número]» e «passe [número]» foi estabelecida no Orçamento do Estado de 2011, não tendo no entanto sido implementada.
 
 Assim, nos termos e ao abrigo do disposto na alínea b) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 8/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-1993-469604), de 11 de janeiro, determina-se o seguinte:
 
@@ -155,7 +157,7 @@ b) Os atuais assinantes de títulos mensais da STCP que procedam à migração p
 
 17 - Estabelece-se ainda a convergência de preços entre as assinaturas Navegante urbano e Andante Z3, a partir de 1 de janeiro de 2013.
 
-18 - Como estava já previsto no Orçamento do Estado de 2011, a percentagem de bonificação ou de desconto para os títulos de transporte para os «passe 4_18@escola.tp» e «passe sub23@superior.tp» será uniformizada para 25 %, a partir de 1 de fevereiro de 2012. Simultaneamente será criado, através das alterações regulamentares necessárias, um segundo escalão do «passe 4_18@escola.tp», com bonificação de 50 %, válido para beneficiários do escalão «A» do Apoio Social Escolar.
+18 - Como estava já previsto no Orçamento do Estado de 2011, a percentagem de bonificação ou de desconto para os títulos de transporte para os «passe 4_[número]» e «passe [número]» será uniformizada para 25 %, a partir de 1 de fevereiro de 2012. Simultaneamente será criado, através das alterações regulamentares necessárias, um segundo escalão do «passe 4_[número]», com bonificação de 50 %, válido para beneficiários do escalão «A» do Apoio Social Escolar.
 
 19 - A percentagem de bonificação ou de desconto dos títulos de transporte para reformados, sénior, pensionista e criança, praticados nas áreas metropolitanas de Lisboa e Porto e por operadores internos será uniformizada para 25 %, a partir de 1 de fevereiro de 2012, devendo proceder-se às alterações regulamentares e contratuais entre operadores necessárias.
 

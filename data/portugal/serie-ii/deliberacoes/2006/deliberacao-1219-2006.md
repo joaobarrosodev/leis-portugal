@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1219/2006
 
-Por deliberação de 20 de Julho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a nomeação de Eugénia Maria Belo Fabião Aparício, técnica especialista de fisioterapia, como coordenadora da área de fisioterapia, com efeitos a partir de 29 de Março de 2006, nos termos do artigo 82.º do Decreto Lei n.º 564/99, de 21 de Dezembro. Estas funções de coordenação são exercidas pelo período de dois anos, prorrogável, nos termos do n.º 3 do artigo 82.º do mesmo decreto-lei. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 20 de Julho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a nomeação de [nome], técnica especialista de fisioterapia, como coordenadora da área de fisioterapia, com efeitos a partir de 29 de Março de 2006, nos termos do artigo 82.º do Decreto Lei n.º 564/99, de 21 de Dezembro. Estas funções de coordenação são exercidas pelo período de dois anos, prorrogável, nos termos do n.º 3 do artigo 82.º do mesmo decreto-lei. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Agosto de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

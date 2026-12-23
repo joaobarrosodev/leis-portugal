@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 22 de maio de 2024, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro-gestor para serviços ou unidades das áreas de saúde materna e obstétrica, a preencher por enfermeiros detentores da especialidade de saúde materna e obstétrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 25336-C/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25336-c-2023-835864055), publicado na 2.ª série do Diário da República, n.º 250, de 29 de dezembro.
 
-1 - Elisabete Garcia da Cunha dos Santos - 14,40 valores;
+1 - [nome] - 14,40 valores;
 
-2 - Helena Maria Roque Marchão - 10,92 valores;
+2 - [nome] - 10,92 valores;
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:806652:por
 title: Declaração de Rectificação n.º 1992/2009
 short_title: null
-summary: Rectificação à acumulação de funções de Ana Paula Morais - enfermeira graduada
+summary: Rectificação à acumulação de funções de [nome] - enfermeira graduada
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ Por ter saído com inexactidão no Diário da República, n.º 132, 2.ª série,
 
 onde se lê "...foi autorizada a acumular funções públicas na escola Superior de Enfermagem de Coimbra:
 
-Ana Paula Morais, Enfermeira Graduada em Regime de Contrato de Trabalho em Funções Públicas...", deve ler-se "...foi autorizada a acumular funções públicas no Instituto do Emprego e Formação Profissional, I.P.:
+[nome], Enfermeira Graduada em Regime de Contrato de Trabalho em Funções Públicas...", deve ler-se "...foi autorizada a acumular funções públicas no Instituto do Emprego e Formação Profissional, I.P.:
 
-Ana Paula Morais, Enfermeira Graduada em Regime de Contrato de Trabalho em Funções Públicas ..."
+[nome], Enfermeira Graduada em Regime de Contrato de Trabalho em Funções Públicas ..."
 
 11 de Agosto de 2009. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.
 

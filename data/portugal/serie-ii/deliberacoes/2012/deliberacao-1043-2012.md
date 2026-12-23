@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto nos n.º 2 do artigo 8.º e n.º 2 do artigo 11.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 22 de março de 2012, aprovar a atribuição dos pelouros abaixo referidos aos membros do Conselho de Administração, nos seguintes termos:
 
-a) Eng. Pedro António Martins Mendes, Presidente:
+a) Eng. [nome], Presidente:
 
 Delegação Norte;
 
@@ -100,7 +102,7 @@ Direção-Geral de Contratos;
 
 Direção de Comunicação e Imagem.
 
-b) Dr.ª Carla Marina Teixeira Ramos Ferreira, Vogal:
+b) Dr.ª [nome], Vogal:
 
 Secretaria-Geral;
 
@@ -108,7 +110,7 @@ Direção-Geral Administrativa e Financeira;
 
 Área de Auditoria Interna, integrada no Gabinete de Planeamento Estratégico e Apoio à Gestão.
 
-c) Dr. Luís Manuel Flores de Carvalho, Vogal:
+c) Dr. [nome], Vogal:
 
 Gabinete de Planeamento Estratégico e Apoio à Gestão, com exceção da área relativa à Auditoria Interna;
 

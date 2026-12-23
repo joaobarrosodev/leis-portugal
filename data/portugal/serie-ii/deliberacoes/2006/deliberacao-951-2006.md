@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,180 +86,180 @@ validation:
 
 Por deliberação do conselho de administração de 24 de Maio de 2006, foi autorizada a cessação do regime de horário acrescido a partir de 1 de Setembro de 2006 aos profissionais de enfermagem a seguir mencionados:
 
-Amélia Maria Coelho Alves Pinto.
+[nome].
 
-Ana Maria Sá Pereira Guerreiro.
+[nome].
 
-António Mota Moreira.
+[nome].
 
-Arminda Fátima Pereira Matos.
+[nome].
 
-Carlota Gonçalves Guerreiro.
+[nome].
 
-Cipriano José Silva Almeida.
+[nome].
 
-Clara Maria Rodrigues Ramos.
+[nome].
 
-Cláudia Maria Carneiro Silva.
+[nome].
 
-Cristina Manuela Campos Moreira Silva.
+[nome].
 
-Delfim António Cruz Oliveira.
+[nome].
 
-Duarte Marcelo Cruz Lourenço.
+[nome].
 
-Elisa Clara Carvalho Santos.
+[nome].
 
-Eurídice Maria Corrêa Portela Rodrigues da Silva.
+[nome].
 
-Fernanda Rosa Vieira Carvalho.
+[nome].
 
-Francisco António Fidalgo Roque.
+[nome].
 
-Graça Maria Pereira Silva.
+[nome].
 
-Graça Maria Silva Duarte.
+[nome].
 
-Isabel Maria Pereira Figueiredo Lima Fernandes.
+[nome].
 
-Isaura Sousa Silva Coelho Costa.
+[nome].
 
-Joana Mónica Medeiros Pinto Monteiro.
+[nome].
 
-Joaquim José Barros Abreu Ribeiro.
+[nome].
 
-Joaquina Magalhães Gonçalves.
+[nome].
 
-José Cerqueira Pereira.
+[nome].
 
-Leonor Emília Barbosa Pinto.
+[nome].
 
-Lucília Maria Sousa Ferreira.
+[nome].
 
-Manuel Conceição Silva Rocha.
+[nome].
 
-Manuel Ferreira Pinto.
+[nome].
 
-Manuel Vieira Mendes.
+[nome].
 
-Margarida Monteiro Alves.
+[nome].
 
-Maria Alexandra Barros Pedroso Paes Amaral.
+[nome].
 
-Maria Anjos Felizarda Martins Vieira.
+[nome].
 
-Maria Augusta Leão Alves Sá.
+[nome].
 
-Maria Clementina Castro Moreira Carvalho.
+[nome].
 
-Maria Conceição Castro Neves Santos.
+[nome].
 
-Maria Conceição Freitas Coutinho.
+[nome].
 
-Maria Constança Moreira Gouveia.
+[nome].
 
-Maria da Graça Barroso Vilela Cabeço Rente.
+[nome].
 
-Maria da Graça Pinto Silva Campos.
+[nome].
 
-Maria de Fátima Cardoso Oliveira.
+[nome].
 
-Maria de Fátima Mateus Freire.
+[nome].
 
-Maria de Fátima Nunes Teixeira.
+[nome].
 
-Maria de Fátima Sequeira Silva Ferreira.
+[nome].
 
-Maria de Lurdes Angélico Monteiro.
+[nome].
 
-Maria de Lurdes Correia.
+[nome].
 
-Maria de Lurdes Rita Tavares Abrantes.
+[nome].
 
-Maria do Carmo Lopes T. Silva.
+[nome].
 
-Maria do Céu Gonçalves Calheiros.
+[nome].
 
-Maria Elisabete Pereira Queiroz Leite.
+[nome].
 
-Maria Fernanda Dias Touças.
+[nome].
 
-Maria Fernanda Nascimento Cruz.
+[nome].
 
-Maria Filomena Gonçalves Silva.
+[nome].
 
-Maria Gabriela Landureza Regalado Sousa.
+[nome].
 
-Maria Glória Pinto Simão de Carvalho.
+[nome].
 
-Maria Goretti B. Lopes Santos.
+[nome].
 
-Maria Helena Matos Dionísio Ramos Morgado.
+[nome].
 
-Maria Helena Mota Silva.
+[nome].
 
-Maria Ilídia Santos Pereira Silva.
+[nome].
 
-Maria Isabel Barbosa Ribeiro.
+[nome].
 
-Maria Isabel Faria Alvares Guedes Vaz Leite.
+[nome].
 
-Maria Isabel Pinto Dias.
+[nome].
 
-Maria João Schuller Almeida.
+[nome].
 
-Maria José Câmara Freitas Correia.
+[nome].
 
-Maria José Guimarães Meneses Lemos Teixeira.
+[nome].
 
-Maria José Ramos Silva.
+[nome].
 
-Maria José Silva Martins.
+[nome].
 
-Maria José Veludo Peinado.
+[nome].
 
-Maria Leonilde Resende Oliveira.
+[nome].
 
-Maria Luísa Beça Teixeira Filipe.
+[nome].
 
-Maria Madalena Oliveira Filgueiras.
+[nome].
 
-Maria Manuela Abreu Lobo Matos Couto Magalhães.
+[nome].
 
-Maria Manuela Martins Rocha Ferraz.
+[nome].
 
-Maria Manuela Rodrigues Amorim Ferreira.
+[nome].
 
-Maria Margarida Diogo Birges.
+[nome].
 
-Maria Pombalina Silva Gomes Araújo.
+[nome].
 
-Maria Rosa Rocha Moreira Santos.
+[nome].
 
-Maria Teresa Tavares Simões Silva.
+[nome].
 
-Maria Teresa Santos Maia e Silva.
+[nome].
 
-Maria Zilda Ribeiro Peixoto Alarcão.
+[nome].
 
-Miguel José Morais Monteiro.
+[nome].
 
-Nabela Diamantina Lopes Moura Pires.
+[nome].
 
-Olívia Maria Pires Lourenço Orlando Lopes Silva.
+[nome].
 
-Paula Fernanda Gomes Martins.
+[nome].
 
-Paula Isabel Torres M. Faria Paula.
+[nome].
 
-Maria Gonçalves Feiteira.
+[nome].
 
-Rosária de Fátima Moreira Rodrigues Vaz.
+[nome].
 
-Susana Alcina Mota Gonçalves Pinheiro.
+[nome].
 
-Teresa Maria Sendão Pereira.
+[nome].
 
-Vilma Aurora Afonso.
+[nome].
 
 21 de Junho de 2006. - A Directora do Serviço de Gestão de Recursos Humanos, Leonilde Cavalheiro.

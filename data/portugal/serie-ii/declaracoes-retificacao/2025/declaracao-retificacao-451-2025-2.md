@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 27435/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27435-2024-899202189), publicado no Diário da República, 2.ª série, n.º 237, de 6 de dezembro de 2024, retifica-se que, a p 10, onde se lê «João Ribeiro, chefe de divisão, Autoridade de Segurança Alimentar e Económica,» sob o título «ECONOMIA», deve ler-se «João Ribeiro, técnico superior, Autoridade Nacional de Emergência e Proteção Civil,» sob o título «ADMINISTRAÇÃO INTERNA».
+Por ter saído com inexatidão o [Aviso n.º 27435/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27435-2024-899202189), publicado no Diário da República, 2.ª série, n.º 237, de 6 de dezembro de 2024, retifica-se que, a p 10, onde se lê «[nome], chefe de divisão, Autoridade de Segurança Alimentar e Económica,» sob o título «ECONOMIA», deve ler-se «[nome], técnico superior, Autoridade Nacional de Emergência e Proteção Civil,» sob o título «ADMINISTRAÇÃO INTERNA».
 
 2025-04-30. - O Diretor Central, Vasco Sérgio Costa.
 

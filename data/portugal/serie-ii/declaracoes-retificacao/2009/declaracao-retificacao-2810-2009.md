@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1655113:por
 title: Declaração de Rectificação n.º 2810/2009
 short_title: null
-summary: Rectifica o despacho n.º 11132/2009 - licenciatura em Audiologia, na Escola Superior de Saúde Egas Moniz
+summary: Rectifica o despacho n.º 11132/2009 - licenciatura em Audiologia, na Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Tendo-se verificado um erro na publicação no Diário da República, 2.ª séri
 
 1 - Estabelecimento de ensino: Egas Moniz, Cooperativa de Ensino Superior, C. R. L.
 
-2 - Unidade orgânica: Escola Superior de Saúde Egas Moniz.
+2 - Unidade orgânica: Escola Superior de Saúde [nome].
 
 3 - Curso: Audiologia.
 
@@ -118,7 +120,7 @@ QUADRO N.º 1
 
 Egas Moniz - Cooperativa de Ensino Superior, C. R. L.
 
-Escola Superior de Saúde Egas Moniz
+Escola Superior de Saúde [nome]
 
 Audiologia
 

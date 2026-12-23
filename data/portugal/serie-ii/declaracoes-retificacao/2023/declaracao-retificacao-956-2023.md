@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 956/2023
 
-Torna-se público, para os devidos efeitos, que, por ter havido lapso na publicação do [Aviso n.º 20372/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20372-2023-223206679), para consolidação interna na categoria para atividade diferente de vários trabalhadores, no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2023, retifica-se que onde se lê «Ana Lúcia Pereira Ribeiro, de assistente operacional (ação educativa), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023 e Maria Rosa Teixeira da Costa, de assistente operacional (ação educativa), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023» deve ler-se «Ana Lúcia Pereira Ribeiro, de assistente operacional (saúde), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023 e Maria Rosa Teixeira da Costa, de assistente operacional (ação educativa), para a categoria de assistente operacional (saúde), com efeitos a 1 de setembro de 2023».
+Torna-se público, para os devidos efeitos, que, por ter havido lapso na publicação do [Aviso n.º 20372/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20372-2023-223206679), para consolidação interna na categoria para atividade diferente de vários trabalhadores, no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2023, retifica-se que onde se lê «[nome], de assistente operacional (ação educativa), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023 e [nome], de assistente operacional (ação educativa), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023» deve ler-se «[nome], de assistente operacional (saúde), para a categoria de assistente operacional (desporto), com efeitos a 1 de setembro de 2023 e [nome], de assistente operacional (ação educativa), para a categoria de assistente operacional (saúde), com efeitos a 1 de setembro de 2023».
 
 24 de outubro de 2023. - O Presidente da Câmara, Pedro Daniel Machado Gomes, Dr.
 

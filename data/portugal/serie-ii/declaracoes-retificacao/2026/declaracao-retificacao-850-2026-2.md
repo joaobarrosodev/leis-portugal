@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 1953/2026, publicado no Diário da República, 2.ª série, n.º 32, de 16 de fevereiro de 2026, referente aos contratos de trabalho em funções públicas a termo resolutivo certo com a categoria de assistente convidado, retifica-se que onde se lê:
 
-«[...] Diogo Luís Trindade Pinheiro Algarvio, em regime de tempo parcial 50 % no período de 16/09/2025 a 17/07/2026; [...]»
+«[...] [nome], em regime de tempo parcial 50 % no período de 16/09/2025 a 17/07/2026; [...]»
 
 deve ler-se:
 
-«[...] Diogo Luís Trindade Pinheiro Algarvio, em regime de tempo parcial 50 % no período de 15/09/2025 a 17/07/2026; [...]»
+«[...] [nome], em regime de tempo parcial 50 % no período de 15/09/2025 a 17/07/2026; [...]»
 
 31 de julho de 2026. - O Presidente, João Miguel Raimundo Peres Moutão.
 

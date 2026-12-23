@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 357/2005 (2.ª série)
 
-Portaria n.º 357/2005 (2.ª série). - Louvo o general Manuel José Taveira Martins pela forma exemplar, extraordinariamente competente, notável e dedicada como tem vindo a desempenhar as funções de Chefe do Estado-Maior da Força Aérea.
+Portaria n.º 357/2005 (2.ª série). - Louvo o general [nome] pela forma exemplar, extraordinariamente competente, notável e dedicada como tem vindo a desempenhar as funções de Chefe do Estado-Maior da Força Aérea.
 
-Militar dotado de excepcionais qualidades profissionais e humanas, apurado sentido das responsabilidades, bom senso e grande patriotismo, o general Taveira Martins confirmou as qualidades que vem revelando ao longo de uma brilhante carreira militar de mais de 41 anos, demonstrando no exercício das exigentes funções de Chefe do Estado-Maior da Força Aérea excepcionais capacidades de comando e liderança, elevado sentido do dever e da disciplina e cultivando, a par de uma permanente disponibilidade, uma inexcedível dedicação e espírito de missão, elevados dotes de carácter e virtudes militares.
+Militar dotado de excepcionais qualidades profissionais e humanas, apurado sentido das responsabilidades, bom senso e grande patriotismo, o general [nome] confirmou as qualidades que vem revelando ao longo de uma brilhante carreira militar de mais de 41 anos, demonstrando no exercício das exigentes funções de Chefe do Estado-Maior da Força Aérea excepcionais capacidades de comando e liderança, elevado sentido do dever e da disciplina e cultivando, a par de uma permanente disponibilidade, uma inexcedível dedicação e espírito de missão, elevados dotes de carácter e virtudes militares.
 
-Correspondendo ao admirável esforço que o País tem feito nos últimos anos para modernizar as capacidades da Força Aérea portuguesa, o general Taveira Martins demonstrou possuir uma preocupação permanente com a defesa do interesse nacional e um conhecimento muito consistente das soluções tecnológicas e operacionais que permitirão à Força Aérea continuar a cumprir com eficácia as suas missões, nomeadamente as que decorrem dos compromissos internacionais assumidos pelo Estado Português.
+Correspondendo ao admirável esforço que o País tem feito nos últimos anos para modernizar as capacidades da Força Aérea portuguesa, o general [nome] demonstrou possuir uma preocupação permanente com a defesa do interesse nacional e um conhecimento muito consistente das soluções tecnológicas e operacionais que permitirão à Força Aérea continuar a cumprir com eficácia as suas missões, nomeadamente as que decorrem dos compromissos internacionais assumidos pelo Estado Português.
 
-Na qualidade de um dos principais conselheiros militares do Ministro da Defesa Nacional, o general Taveira Martins demonstrou possuir um conhecimento profundo do ramo que comanda, contribuindo para a elaboração de importantes documentos estruturantes da Defesa Nacional, como o conceito estratégico militar, as missões das Forças Armadas e o sistema de forças nacional. Este mesmo conhecimento revelar-se-ia muito útil para o equilíbrio e o realismo que foram conseguidos na preparação da Lei de Programação Militar e nas propostas e discussões do orçamento anual do Ministério da Defesa Nacional. A diligência, o pragmatismo e a determinação do general Taveira Martins permitiram ainda resolver inúmeros problemas das políticas de reequipamento, pessoal e organização da Força Aérea portuguesa.
+Na qualidade de um dos principais conselheiros militares do Ministro da Defesa Nacional, o general [nome] demonstrou possuir um conhecimento profundo do ramo que comanda, contribuindo para a elaboração de importantes documentos estruturantes da Defesa Nacional, como o conceito estratégico militar, as missões das Forças Armadas e o sistema de forças nacional. Este mesmo conhecimento revelar-se-ia muito útil para o equilíbrio e o realismo que foram conseguidos na preparação da Lei de Programação Militar e nas propostas e discussões do orçamento anual do Ministério da Defesa Nacional. A diligência, o pragmatismo e a determinação do general [nome] permitiram ainda resolver inúmeros problemas das políticas de reequipamento, pessoal e organização da Força Aérea portuguesa.
 
-Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios, extraordinários, excepcionalmente relevantes e distintíssimos os serviços prestados pelo general Taveira Martins que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
+Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios, extraordinários, excepcionalmente relevantes e distintíssimos os serviços prestados pelo general [nome] que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
 
-Atento o presente louvor, manda o Governo pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o general Manuel José Taveira Martins.
+Atento o presente louvor, manda o Governo pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o general [nome].
 
 8 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 403/2015
 
-A Ponte do Arco, erguida no sítio da Barrela, sobre o curso do rio Pinhão, afluente do rio Douro, fazia parte do troço da via romana que unia Emerita Augusta (Mérida) e Aquae Flaviae (Chaves), e constitui, com a desta última localidade, uma das duas únicas pontes desta cronologia conhecidas em Trás-os-Montes.
+A Ponte do Arco, erguida no sítio da Barrela, sobre o curso do rio Pinhão, afluente do rio Douro, fazia parte do troço da via romana que unia [nome] (Mérida) e [nome] (Chaves), e constitui, com a desta última localidade, uma das duas únicas pontes desta cronologia conhecidas em Trás-os-Montes.
 
 De origem romana, esta pequena ponte foi bastante modificada na Baixa Idade Média, e alvo de obras nos séculos seguintes. São, no entanto, ainda evidentes as marcas da obra romana, da qual resultaram o tabuleiro plano e grande parte da estrutura básica, incluindo as aduelas de talhe perfeito que formam o arco redondo, os paramentos interiores em cantarias regulares almofadadas e os pegões, que assentam com precisão nos blocos de granito marginando o rio.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração de Retificação n.º 273/2026/2
 
-Para os devidos efeitos e considerando que o Despacho n.º 9934/2025, publicado no Diário da República, 2.ª série, n.º 159, de 20 de agosto de 2025, relativo à designação em regime de comissão de serviço do técnico superior Rui Miguel de Macedo e Silva, no cargo de chefe de Unidade de Fiscalização de Legalização Urbanística e Proteção (cargo de direção intermédia de 3.º grau), com efeitos a partir de 1 de julho de 2025, saiu com inexatidão, retifica-se o mesmo, nos seguintes termos:
+Para os devidos efeitos e considerando que o Despacho n.º 9934/2025, publicado no Diário da República, 2.ª série, n.º 159, de 20 de agosto de 2025, relativo à designação em regime de comissão de serviço do técnico superior [nome], no cargo de chefe de Unidade de Fiscalização de Legalização Urbanística e Proteção (cargo de direção intermédia de 3.º grau), com efeitos a partir de 1 de julho de 2025, saiu com inexatidão, retifica-se o mesmo, nos seguintes termos:
 
 Onde se lê:
 
-«designo, em Comissão de serviço, pelo período de três anos, o Técnico Superior, Rui Manuel Macedo da Silva, [...], com efeitos a 01 de Julho de 2025.»
+«designo, em Comissão de serviço, pelo período de três anos, o Técnico Superior, [nome], [...], com efeitos a 01 de Julho de 2025.»
 
 deve ler-se:
 
-«designo, em comissão de serviço, pelo período de três anos, o técnico superior, Rui Miguel de Macedo e Silva, [...], com efeitos a 1 de julho de 2025.»
+«designo, em comissão de serviço, pelo período de três anos, o técnico superior, [nome], [...], com efeitos a 1 de julho de 2025.»
 
 4 de dezembro de 2025. - A Vereadora da Câmara Municipal, Tatiana Homem de Gouveia.
 

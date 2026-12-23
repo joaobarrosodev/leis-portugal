@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -859,29 +861,29 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 Barreiro
 
-USF do Lavradio - Rua D. José Cárcamo Lobo, 2835-372 Lavradio;
+USF do Lavradio - Rua [morada]-372 Lavradio;
 
 USF Eça - Rua Eça de Queirós, n.º 38, 2830 Barreiro;
 
-UCSP do Bocage - Avenida do Bocage, n.º 34, 2830 Barreiro;
+UCSP do Bocage - Avenida [morada], 2830 Barreiro;
 
 USF da Quinta da Lomba - Rua Jornal Heraldo, Santo André, 2830 Barreiro;
 
 UCSP da Quinta da Lomba - Rua Jornal Heraldo, Santo André, 2830 Barreiro (integra as extensões de Palhais e Coina):
 
-Extensão de Palhais - Largo da Liberdade, n.º 2, Palhais, 2830 Barreiro;
+Extensão de Palhais - Largo [morada], Palhais, 2830 Barreiro;
 
 Extensão de Coina - Rua Real Fábrica do vidro, Coina, 2830 Barreiro.
 
 Moita
 
-UCSP Baixa da Banheira - Estrada Nacional 11, n.º 246, 2835 Baixa da Banheira;
+UCSP Baixa da Banheira - Estrada [morada], 2835 Baixa da Banheira;
 
-USF Querer Mais - Rua João Villaret, 2835 Vale da Amoreira;
+USF Querer Mais - Rua [morada] Vale da Amoreira;
 
-UCSP da Moita - Largo Dr. Joaquim Marques Elias, 2860 Moita;
+UCSP da Moita - Largo [morada] Moita;
 
-UCSP de Alhos Vedros - Largo da Graça, 2860 Alhos Vedros.
+UCSP de Alhos Vedros - Largo [morada] Alhos Vedros.
 
 Montijo
 
@@ -889,29 +891,29 @@ UCSP do Montijo, Avenida Luís de Camões, n.º 21, 2870 Montijo;
 
 UCSP do Montijo Periférico (agrega as extensões de Canha, Santo Isidro e Pegões):
 
-Extensão de Canha - Largo Professor Dr. Manuel Maurício, 2985-004 Canha;
+Extensão de Canha - Largo [morada]-004 Canha;
 
-Extensão de Santo Isidro - Avenida Engenheiro Pereira Caldas, 2985 Santo Isidro;
+Extensão de Santo Isidro - Avenida [morada] Santo Isidro;
 
-Extensão de Pegões - Rua Humberto Delgado, 2985-212 Pegões Cruzamento;
+Extensão de Pegões - Rua Humberto Delgado, [morada] Pegões Cruzamento;
 
-UCSP do Afonsoeiro - Rua D. Francisco Manuel de Melo, n.º 71, 2870 Montijo.
+UCSP do Afonsoeiro - Rua [morada], 2870 Montijo.
 
 Alcochete
 
-UCSP de Alcochete - Rua Capitão Salgueiro Maia, 2890 Alcochete (integra as extensões de Barroca, Samouco, Passil e S. Francisco):
+UCSP de Alcochete - Rua [morada] Alcochete (integra as extensões de Barroca, Samouco, [nome]):
 
 Extensão de Barroca - Barroca D'Alva, 2890 Alcochete;
 
-Extensão de Samouco - Praça do MFA, n.º 11, 2890 Alcochete;
+Extensão de Samouco - Praça [morada], 2890 Alcochete;
 
 Extensão de Passil - Passil, 2890 Alcochete;
 
 Extensão de São Francisco - Estrada Nacional, São Francisco, 2890 Alcochete.
 
-USP Arnaldo Sampaio, sediada na Avenida Henrique Galvão, n.º 21, 2830-308 Barreiro, com pólos na UCSP Moita, UCSP Montijo e UCSP Alcochete.
+USP [nome], sediada na Avenida [morada], [morada] Barreiro, com pólos na UCSP Moita, UCSP Montijo e UCSP Alcochete.
 
-URAP, sediada na Rua D. José Cárcamo Lobo, 2835-372 Lavradio, com pólos na UCSP Moita, UCSP Montijo e UCSP Alcochete.
+URAP, sediada na Rua [morada]-372 Lavradio, com pólos na UCSP Moita, UCSP Montijo e UCSP Alcochete.
 
 Candidaturas de 5 UCC's: Barreiro, Baixa da Banheira, Moita, Montijo e Alcochete."
 

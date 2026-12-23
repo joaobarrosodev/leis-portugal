@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 465/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Janeiro de 2001:
 
-José António Ferreira Peres de Sousa, assistente hospitalar graduado de otorrinolaringologia do quadro do Hospital Distrital do Barreiro - nomeado, precedendo concurso, assistente hospitalar de otorrinolaringologia do quadro do Hospital de D. Estefânia, por já ser detentor do grau de consultor em otorrinolaringologia, passando automaticamente à categoria de assistente hospitalar graduado de otorrinolaringologia, escalão 4, índice 175. A presente nomeação produz efeitos a 1 de Fevereiro de 2001.
+[nome], assistente hospitalar graduado de otorrinolaringologia do quadro do Hospital Distrital do Barreiro - nomeado, precedendo concurso, assistente hospitalar de otorrinolaringologia do quadro do Hospital de D. Estefânia, por já ser detentor do grau de consultor em otorrinolaringologia, passando automaticamente à categoria de assistente hospitalar graduado de otorrinolaringologia, escalão 4, índice 175. A presente nomeação produz efeitos a 1 de Fevereiro de 2001.
 
 7 de Fevereiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

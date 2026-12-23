@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,27 +96,27 @@ Considerando a deliberação do Conselho Directivo do Instituto Nacional de Medi
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal em sessão de 1 de Abril de 2005:
 
-Prof. Doutor Agostinho José Carvalho dos Santos, assistente graduado de medicina legal - nomeado director do Internato de Medicina Legal da Delegação do Porto, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Prof. [nome], assistente graduado de medicina legal - nomeado director do Internato de Medicina Legal da Delegação do Porto, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal em sessão de 28 de Julho de 2005:
 
-Licenciada Luísa Maria Osório Duarte Eiras, assistente graduada de medicina legal - nomeada directora do Internato de Medicina Legal da Delegação de Lisboa, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciada [nome], assistente graduada de medicina legal - nomeada directora do Internato de Medicina Legal da Delegação de Lisboa, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal em sessão de 14 de Outubro de 2005:
 
-Licenciada Ana Paula Mira Pena de Campos e Sousa, assistente de medicina legal - nomeada directora do Internato de Medicina Legal da Delegação de Coimbra, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciada [nome], assistente de medicina legal - nomeada directora do Internato de Medicina Legal da Delegação de Coimbra, nos termos da [Portaria n.º 247/98](https://diariodarepublica.pt/dr/detalhe/portaria/247-1998-175796), de 21 de Abril. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal em sessão de 4 de Abril de 2006:
 
-Prof. Doutor Agostinho José Carvalho dos Santos, assistente graduado de medicina legal - nomeado coordenador nacional da área profissional de medicina legal, nos termos da [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200), de 22 de Fevereiro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Prof. [nome], assistente graduado de medicina legal - nomeado coordenador nacional da área profissional de medicina legal, nos termos da [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200), de 22 de Fevereiro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal em sessão de 26 de Abril de 2007:
 
-Licenciada Ana Paula Mira Pena de Campos e Sousa, assistente graduada de medicina legal - cessa as funções de directora do Internato de Medicina Legal da Delegação de Coimbra, a seu pedido, com efeitos a partir de 26 de Março de 2007. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciada [nome], assistente graduada de medicina legal - cessa as funções de directora do Internato de Medicina Legal da Delegação de Coimbra, a seu pedido, com efeitos a partir de 26 de Março de 2007. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P. em sessão de 17 de Maio de 2007:
 
-Prof. Doutor Agostinho José Carvalho dos Santos, assistente graduado de medicina legal - cessa as funções de coordenador nacional da área profissional de medicina legal e de director do Internato de Medicina Legal da Delegação do Porto. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Prof. [nome], assistente graduado de medicina legal - cessa as funções de coordenador nacional da área profissional de medicina legal e de director do Internato de Medicina Legal da Delegação do Porto. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 12 de Março de 2009. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.
 

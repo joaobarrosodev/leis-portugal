@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2041314:por
 title: Declaração de Rectificação n.º 676/2009
 short_title: null
-summary: Rectificação do júri das provas de agregação no ramo de Literatura Comparada, requeridas pelo doutor Carlos Jorge
-  Figueiredo Jorge, publicada no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009
+summary: Rectificação do júri das provas de agregação no ramo de Literatura Comparada, requeridas pelo doutor [nome], publicada
+  no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 676/2009
 
-Por ter sido publicado com inexactidão o [Aviso n.º 3558/2009](https://diariodarepublica.pt/dr/detalhe/aviso/3558-2009-1371304) (2.ª série) no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009, respeitante à constituição do júri das provas para obtenção do título de agregado por esta Universidade no ramo de Literatura Comparada, requeridas pelo Doutor Carlos Jorge Figueiredo Jorge, rectifica-se que onde se lê "Doutor Carlos Alberto Duarte de Carvalho, professor catedrático aposentado da Faculdade de Letras da Universidade de Lisboa", deve ler-se "Doutor Alberto Duarte de Carvalho, professor catedrático aposentado da Faculdade de Letras da Universidade de Lisboa".
+Por ter sido publicado com inexactidão o [Aviso n.º 3558/2009](https://diariodarepublica.pt/dr/detalhe/aviso/3558-2009-1371304) (2.ª série) no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009, respeitante à constituição do júri das provas para obtenção do título de agregado por esta Universidade no ramo de Literatura Comparada, requeridas pelo Doutor [nome], rectifica-se que onde se lê "Doutor [nome], professor catedrático aposentado da Faculdade de Letras da Universidade de Lisboa", deve ler-se "Doutor [nome], professor catedrático aposentado da Faculdade de Letras da Universidade de Lisboa".
 
 25 de Fevereiro de 2009. - A Directora dos Serviços Académicos, Margarida Cabral.

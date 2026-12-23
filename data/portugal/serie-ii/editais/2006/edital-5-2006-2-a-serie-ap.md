@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Edital n.º 5/2006 (2.ª série) - AP. - Engenheiro António Gonçalves Braganç
 
 Para constar se publica este e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, Alexandra Maria de Carvalho Pereira, chefe de divisão dos Serviços Financeiros, o subscrevi.
+E eu, [nome], chefe de divisão dos Serviços Financeiros, o subscrevi.
 
 28 de Novembro de 2005. - O Presidente da Câmara, António Gonçalves Bragança Fernandes.

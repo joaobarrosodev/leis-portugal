@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 O despacho n.º 26831/2009, de 30 de Novembro, publicado no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2009, foi publicado com inexactidão, que importa corrigir, pelo que determino a sua rectificação. Assim, onde se lê:
 
-«Ao abrigo do disposto no n.º 11 da [Resolução do Conselho de Ministros n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2008-387075), de 7 de Janeiro, na redacção que lhe foi dada pelas Resoluções do Conselho de Ministros n.os [30/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/30-2009-603233), de 2 de Abril, e [113/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/113-2009-482602), de 26 de Novembro, tendo em conta os curricula e perfis profissionais dos visados, nomeio os licenciados Sílvia Cristina Henrique Diogo, Fernanda Paula Fonseca Barros da Costa, Norberto José da Silva Soares Correia e Ana Isabel Prata Soares para o exercício dos cargos de secretário técnico da autoridade de gestão do PRODER, com efeitos a partir de 1 de Dezembro de 2009.»
+«Ao abrigo do disposto no n.º 11 da [Resolução do Conselho de Ministros n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2008-387075), de 7 de Janeiro, na redacção que lhe foi dada pelas Resoluções do Conselho de Ministros n.os [30/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/30-2009-603233), de 2 de Abril, e [113/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/113-2009-482602), de 26 de Novembro, tendo em conta os curricula e perfis profissionais dos visados, nomeio os licenciados [nome], [nome], [nome] para o exercício dos cargos de secretário técnico da autoridade de gestão do PRODER, com efeitos a partir de 1 de Dezembro de 2009.»
 
 deve ler-se:
 
-«Ao abrigo do disposto no n.º 11 da [Resolução do Conselho de Ministros n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2008-387075), de 7 de Janeiro, na redacção que lhe foi dada pelas Resoluções do Conselho de Ministros n.os [30/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/30-2009-603233), de 2 de Abril, e [113/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/113-2009-482602), de 26 de Novembro, tendo em conta os curricula e perfis profissionais dos visados, nomeio os licenciados Sílvia Cristina Henrique Diogo, Fernanda Paula Fonseca Barros da Costa, Norberto José da Silva Soares Correia e Ana Isabel Prata Ramos para o exercício dos cargos de secretário técnico da autoridade de gestão do PRODER, com efeitos a partir de 1 de Dezembro de 2009.»
+«Ao abrigo do disposto no n.º 11 da [Resolução do Conselho de Ministros n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2008-387075), de 7 de Janeiro, na redacção que lhe foi dada pelas Resoluções do Conselho de Ministros n.os [30/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/30-2009-603233), de 2 de Abril, e [113/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/113-2009-482602), de 26 de Novembro, tendo em conta os curricula e perfis profissionais dos visados, nomeio os licenciados [nome], [nome], [nome] para o exercício dos cargos de secretário técnico da autoridade de gestão do PRODER, com efeitos a partir de 1 de Dezembro de 2009.»
 
 22 de Dezembro de 2009. - A Secretária-Geral-Adjunta, Maria Isabel Salgado.
 

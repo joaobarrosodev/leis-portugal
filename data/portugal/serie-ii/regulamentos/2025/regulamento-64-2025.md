@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2303,12 +2305,12 @@ Tipologias de Intervenção relacionadas com o Ciclo de Vida.
 | Conceção | PlaneamentoElaboração do Projeto Gestão/Coordenação do ProjetoRevisão do ProjetoAprovação do Projeto |
 | Produção/ Fabrico | Direção Técnica Direção de OperaçõesDireção Industrial/Direção ComercialPlaneamentoLogística |
 | Instalação | Direção TécnicaFiscalizaçãoComissionamento |
-| Exploração | Manutenção e Gestão de AtivosDireção de OperaçõesGestão IndustrialSaúde, Higiene e Segurança no TrabalhoGestão da QualidadeGestão Ambiental |
+| Exploração | Manutenção e Gestão de [nome], Higiene e Segurança no [nome] |
 | Tipologia de Intervenção (Atividades de Suporte) | Atividades Associadas |
 | Ensino | Ensino Superior (Universitário, Politécnico)Ensino Técnico e Formação Profissional |
-| Investigação e Desenvolvimento (Atividades de I&D) | Investigação - fundamental e aplicadaDesenvolvimento e PrototipagemConformidade RegulatóriaPatentes e Propriedade Industrial |
-| Consultoria e Certificação | Estudos e ProjetosPerícias, Pareceres e AuditoriasAvaliações e AnálisesInovação - produto, processo, organização, marketing |
-| Avaliação e Certificação | NormalizaçãoFiscalização, Verificações e AuditoriasEnsaios e TestesCertificação |
+| Investigação e Desenvolvimento (Atividades de I&D) | Investigação - fundamental e aplicadaDesenvolvimento e [nome] |
+| Consultoria e Certificação | Estudos e ProjetosPerícias, Pareceres e [nome] - produto, processo, organização, marketing |
+| Avaliação e Certificação | NormalizaçãoFiscalização, Verificações e [nome] |
 | Administração Pública | Apreciação de ProjetosRealização de Vistorias |
 
 ###### Artigo 16.º — Critérios de Graduação dos Atos
@@ -4251,7 +4253,7 @@ De acordo com o Regime jurídico dos graus e diplomas do ensino superior ([Decre
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Águas Subterrâneas e Recursos Hidrominerais | ConceçãoProduçãoGestão e ManutençãoEstudos e ConsultoriaInvestigação, Ensino e NormalizaçãoManutenção e Gestão de Ativos |
+| Águas Subterrâneas e Recursos Hidrominerais | [nome], Ensino e NormalizaçãoManutenção e Gestão de Ativos |
 | Extração e Beneficiação de Recursos Minerais |  |
 | Sondagens e Prospeção Geofísica |  |
 | Obras Geotécnicas |  |
@@ -5557,7 +5559,7 @@ Reações químicas envolvendo catalisadores.
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Topografia | Elaboração, coordenação e revisão de projetos Execução/ FiscalizaçãoGestão de Projetos e Investimentos PeríciaInvestigação, Ensino e Normalização Manutenção e Gestão de Ativos |
+| Topografia | Elaboração, coordenação e revisão de projetos Execução/ [nome], Ensino e Normalização Manutenção e Gestão de Ativos |
 | Geodesia |  |
 | Hidrografia |  |
 | Cartografia |  |
@@ -5780,7 +5782,7 @@ Disposições regulamentares existentes relacionadas com a prática de alguns at
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Produção Agrícola e Animal | Conceção/ProjetoProduçãoGestão e ManutençãoEstudos e Consultoria |
+| Produção Agrícola e Animal | Conceção/[nome] |
 | Engenharia Rural |  |
 | Engenharia Alimentar |  |
 | Proteção das Plantas |  |
@@ -5980,7 +5982,7 @@ III - Coordenação das atividades inerentes aos atos próprios da produção ag
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| 1 - Espaços Florestais | ConceçãoProduçãoExecuçãoGestão e ExploraçãoEstudos e ConsultoriaEnsinoAdministração Pública e ConcessõesGestão de AtivosComunicação |
+| 1 - Espaços Florestais | [nome] Pública e ConcessõesGestão de AtivosComunicação |
 | 2 - Produção Lenhosa e de Cortiça |  |
 | 3 - Área das Estruturas fundiárias e Infraestruturas florestais |  |
 | 4 - Área do Transporte e transformação de produtos florestais |  |
@@ -6155,7 +6157,7 @@ A graduação dos Atos não regulados de Engenharia Florestal ou regulados em di
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Ciclo de Vida de Produtos | ConceçãoProduçãoExecuçãoGestão e ExploraçãoEstudos e ConsultoriaInvestigação, Ensino e NormalizaçãoManutenção e Gestão de e AtivosComunicação |
+| Ciclo de Vida de Produtos | [nome], Ensino e NormalizaçãoManutenção e Gestão de e AtivosComunicação |
 | Caracterização e Seleção de Materiais e Produtos |  |
 | Tecnologias de Fusão, Fundição e outros Processos Térmicos |  |
 | Tecnologias de Produção de Materiais e Nanomateriais |  |
@@ -6815,7 +6817,7 @@ A graduação dos Atos de Engenharia de Informática é uma matriz de correspond
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Avaliação AmbientalGestão Ambiental e SustentabilidadeAbastecimento e Tratamento de ÁguaDrenagem e Tratamento de Águas Residuais e pluviaisGestão de ResíduosGestão de Ecossistemas e Conservação da NaturezaGestão de Recursos HídricosClima e Alterações ClimáticasGestão da Qualidade do ArAcústica e VibraçõesEnergiaSaúde Ambiental e Segurança e Saúde no TrabalhoGestão de Solos e SubsolosGestão Marinha e Costeira | Conceção ProduçãoGestão e Exploração Estudos e ConsultoriaInvestigação, Ensino e Normalização Administração Pública e Concessões |
+| Avaliação [nome] de Águas Residuais e pluviaisGestão de ResíduosGestão de Ecossistemas e Conservação da NaturezaGestão de Recursos [nome] da Qualidade do [nome] e Segurança e Saúde no [nome] e Costeira | Conceção [nome], Ensino e Normalização Administração Pública e Concessões |
 | Planeamento e Ordenamento do TerritórioPolíticas e Economia Ambiental | Estudos e ConsultoriaInvestigação, Ensino e NormalizaçãoAdministração Pública e Concessões |
 | Gestão de Ativos |  |
 
@@ -9606,8 +9608,8 @@ A graduação dos Atos não regulados de Engenharia do Ambiente ou regulados em 
 
 | Atos | Áreas de Atividade |
 | --- | --- |
-| Gestão de Organizações | Gestão (âmbito - por atividade ou negócio)Gestão dos Recursos HumanosGestão de equipasGestão, planeamento e controlo financeiroGestão da ComunicaçãoGestão EstratégicaRealizar a avaliação estratégicaGestão da InovaçãoGestão do Conhecimento |
-|  | Gestão e Transferência de TecnologiaGestão da InformaçãoGestão de InvestimentosGestão FinanceiraGestão ComercialGestão AmbientalGestão da SegurançaGestão da QualidadeGestão de ProjetosGestão Estratégia do Risco |
+| Gestão de Organizações | Gestão (âmbito - por atividade ou negócio)Gestão dos Recursos HumanosGestão de equipasGestão, planeamento e controlo financeiroGestão da [nome] a avaliação estratégicaGestão da InovaçãoGestão do Conhecimento |
+|  | Gestão e Transferência de [nome] Estratégia do Risco |
 | Projeto e Conceção de Sistemas | Investigação, desenvolvimento e conceção de produtos, serviços, sistemas e instalaçõesPlaneamento, Conceção e Dimensionamento de Sistemas de Produção e de Provisão de ServiçosImplantação, Construção e Montagem de Infraestruturas, Sistemas e Instalações |
 | Operações | LogísticaGestão da Manutenção e Gestão de AtivosAnálise e Melhoria Contínua de Sistemas |
 | Investigação, Normalização e Ensino | Áreas de Engenharia e gestão industrialEstudos e Consultoria Técnica e de Gestão Legislação e Normalização |
@@ -10048,7 +10050,7 @@ A graduação dos Atos não regulados de Engenharia de Gestão Industrial ou reg
 | 3.1.5 | Gestão de Stocks e inventários |  |  |  |  |  |
 | 3.1.5.1 | Definir de Políticas de Gestão de Stocks e de Stockagem |  |  |  |  |  |
 | 3.1.5.1.1 | Matérias-primas e materiais |  |  | • | • | • |
-| 3.1.5.1.2 | Work in Progress WIP |  |  | • | • | • |
+| 3.1.5.1.2 | Work in [nome] |  |  | • | • | • |
 | 3.1.5.1.3 | Produto acabado |  |  | • | • | • |
 | 3.1.5.2 | Determinar níveis de serviço necessários |  |  |  |  |  |
 | 3.1.5.2.1 | Quantificar níveis de stocks |  | • | • | • | • |
@@ -10878,11 +10880,11 @@ A graduação dos Atos não regulados de Engenharia de Aeronáutica e Espacial o
 | 5.2.1.4 | Definição de Políticas (parcerias, subcontratação, make or buy, etc.) |  |  | • | • |
 | 5.2.2 | Engenharia de Performance |  |  | • | • |
 | 5.2.2.1 | Análise de Performance de Aeroportos |  |  | • | • |
-| 5.2.2.2 | Tabelas de Maximum Climb Gradient |  |  | • | • |
-| 5.2.2.3 | Tabelas de Cruise Climb Optimum Gradient |  |  | • | • |
+| 5.2.2.2 | Tabelas de [nome] |  |  | • | • |
+| 5.2.2.3 | Tabelas de [nome] |  |  | • | • |
 | 5.2.2.4 | Rotas e áreas de Operação |  |  | • | • |
 | 5.2.2.5 | Cálculo de Cartas RTOLW (reduced take-off and landing weight) |  |  | • | • |
-| 5.2.2.6 | Mínimos de Aproximação LVO (Low Visibility Operations) |  |  | • | • |
+| 5.2.2.6 | Mínimos de Aproximação LVO ([nome]) |  |  | • | • |
 | 5.2.2.7 | Monitorização de Performance | • | • | • | • |
 | 5.2.2.8 | Cartas Personalizadas do RM |  |  | • | • |
 | 5.2.2.9 | Cálculo de Radiação Cósmica por Voo |  |  | • | • |
@@ -10895,7 +10897,7 @@ A graduação dos Atos não regulados de Engenharia de Aeronáutica e Espacial o
 | 5.2.3.1 | Monitorização de ODR (operator differences requirements) | • | • | • | • |
 | 5.2.3.2 | Análise de Transmissões Operacionais | • | • | • | • |
 | 5.2.3.3 | Atualização de Informação de Massa e Centragem | • | • | • | • |
-| 5.2.3.4 | Monitorização de Altitude de RVSM (Reduced Vertical SeparationMinimum) | • | • | • | • |
+| 5.2.3.4 | Monitorização de Altitude de RVSM ([nome]) | • | • | • | • |
 | 5.2.3.5 | Aplicação de Service Bulletins | • | • | • | • |
 | 5.2.3.6 | Gestão da Informação de Códigos SELCAL |  |  | • | • |
 | 5.2.3.7 | Revisão de Manuais em XML |  |  | • | • |
@@ -10924,25 +10926,25 @@ A graduação dos Atos não regulados de Engenharia de Aeronáutica e Espacial o
 | 5.3.1.2 | Coordenação dos processos de aprovação de sistemas de Electronic Flight Bag (EFB) (sistema operativo, hardware e aplicações) junto da Autoridade Nacional de Aviação Civil |  |  | • | • |
 | 5.3.1.3 | Coordenação dos processos de aprovação de sistemas de Electronic Technical Logbook (sistema operativo, hardware e aplicações) junto da Autoridade Nacional de Aviação Civil |  |  | • | • |
 | 5.3.1.4 | Coordenação dos processos de aprovação de sistemas de Electronic Cabin Flight Bag (sistema operativo, hardware e aplicações) junto da Autoridade Nacional de Aviação Civil |  |  | • | • |
-| 5.3.1.5 | Coordenação dos processos de aprovação de sistemas de EFB Mounting Devices junto da Autoridade Nacional de Aviação Civil |  |  | • | • |
+| 5.3.1.5 | Coordenação dos processos de aprovação de sistemas de [nome] junto da Autoridade Nacional de Aviação Civil |  |  | • | • |
 | 5.3.1.6 | Gestão de projeto de sistemas de Electronic Flight Bag (sistema operativo, hardware e aplicações) do Operador Aéreo |  |  | • | • |
 | 5.3.1.7 | Gestão de projeto de sistemas de Electronic Technical Logbook (sistema operativo, hardware e aplicações) do Operador Aéreo |  |  | • | • |
 | 5.3.1.8 | Gestão de projeto de sistemas de Electronic Cabin Flight Bag (sistema operativo, hardware e aplicações) do Operador Aéreo |  |  | • | • |
-| 5.3.1.9 | Gestão de projeto de sistemas de EFB Mounting Devices do OperadorAéreo |  |  | • | • |
+| 5.3.1.9 | Gestão de projeto de sistemas de [nome] |  |  | • | • |
 | 5.3.1.10 | Gestão de projeto de aproveitamento de sistemas aviónicos de tipo AID (Aircraft Interface Devices) instalados nas aeronaves |  |  | • | • |
 | 5.3.1.11 | Gestão do programa EFB, apoio ao EFB Administrator e parte integrante da EFB Administration |  |  | • | • |
 | 5.3.2 | Electronic Flight Bag |  |  |  |  |
 | 5.3.2.1 | Desenvolvimento de software/aplicações especializados em cálculo de performance (desempenho) de aeronaves em todas as fases de voo (descolagem, cruzeiro, aterragem) | • | • | • | • |
 | 5.3.2.2 | Desenvolvimento de software/aplicações especializados em cálculo de massa e centragem automáticos para apoio às tripulações de voo | • | • | • | • |
 | 5.3.2.3 | Desenvolvimento de software/aplicações com as funções de Electronic Flight Folder (EFF) utilizando os standards da indústria (ARINC 633) para apoio às tripulações de voo | • | • | • | • |
-| 5.3.2.4 | Desenvolvimento de software/aplicações que apresentem informação de NOTAMs, SNOWTAMs, RAIM Prediction, METARs, TAFs, e de outra informação aeronáutica relevante, para apoio às tripulações de voo | • | • | • | • |
+| 5.3.2.4 | Desenvolvimento de software/aplicações que apresentem informação de NOTAMs, SNOWTAMs, [nome], METARs, TAFs, e de outra informação aeronáutica relevante, para apoio às tripulações de voo | • | • | • | • |
 | 5.3.2.5 | Desenvolvimento de software/aplicações que comuniquem com aviónicos como sejam os AID (Aircraft Interface Devices), recolham informação relevante e apresentem a mesma às tripulações de voo | • | • | • | • |
 | 5.3.2.6 | Avaliação e seleção de aplicações utilizadas para o Electronic FlightBag (EFB) |  |  | • | • |
 | 5.3.2.7 | Teste de aplicações, base de dados e dados de navegação associados ao ciclo AIRAC: por necessidade de quality control e quality assurance |  |  | • | • |
 | 5.3.2.8 | Edição técnica do “EFB Policy & Procedures Manual” |  |  | • | • |
 | 5.3.3 | Ferramentas de Back-Office para apoio à Operação |  |  |  |  |
 | 5.3.3.1 | Desenvolvimento de software/aplicações especializados em gestão de dados de aeroporto, pista, interceções, obstáculos, avião, motor, entre outras variáveis necessárias como entradas nos cálculos de performance ou relevantes para conhecimento do tripulante de voo durante a operação da aeronave | • | • | • | • |
-| 5.3.3.2 | Desenvolvimento de software/aplicações especializados no apoio ao Despacho Operacional, como sejam o cálculo de Maximum Take-Off Weight (MTOW) e Maximum Landing Weight (MLW). |  |  | • | • |
+| 5.3.3.2 | Desenvolvimento de software/aplicações especializados no apoio ao Despacho Operacional, como sejam o cálculo de [nome] (MTOW) e [nome] (MLW). |  |  | • | • |
 | 5.3.3.3 | Criação de base de dados de aeroporto | • | • | • | • |
 | 5.3.3.4 | Criação de base de dados de navegação (utilizada no FlightManagement System da aeronave) | • | • | • | • |
 | 5.4. | Edição Técnica e Publicações |  |  |  |  |
@@ -11067,7 +11069,7 @@ A graduação dos Atos não regulados de Engenharia de Aeronáutica e Espacial o
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Engenharia Clínica e Gestão | ProjetoExecução e DesenvolvimentoGestão e Manutenção Estudos e ConsultoriaInvestigação e Ensino |
+| Engenharia Clínica e Gestão | [nome] e Ensino |
 | Imagiologia e Física Médica |  |
 | Robótica e Instrumentação Biomédica |  |
 | Informática Médica e Saúde Digital |  |
@@ -11239,7 +11241,7 @@ A graduação dos Atos não regulados de Engenharia de Biomédica e Bioengenhari
 
 | Domínios | Áreas de Atividade |
 | --- | --- |
-| Proteção Civil | Conceção ProduçãoGestão e Manutenção Estudos e ConsultoriaProdução de Materiais/Produtos e Serviços (Ciclo de Vida)Planeamento e Ordenamento do Território Investigação, Ensino, Normalização e MetrologiaAdministração Pública e Concessões Gestão e Manutenção de Ativos |
+| Proteção Civil | Conceção [nome]/Produtos e Serviços (Ciclo de Vida)Planeamento e Ordenamento do Território Investigação, Ensino, Normalização e MetrologiaAdministração Pública e Concessões Gestão e Manutenção de Ativos |
 | Segurança e Saúde no Trabalho |  |
 | Qualidade, Sustentabilidade e Responsabilidade Social |  |
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,16 +116,16 @@ c) Compete à Unidade de Imunoprofilaxia promover, realizar e coordenar estudos 
 
 3 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 4.º dos Estatutos do INRB, I.P., nomear, desde já, Coordenadores das Unidades de Investigação e Desenvolvimento Tecnológico referidas nos pontos anteriores, os seguintes investigadores e técnicos superiores:
 
-a) Unidade de Sanidade Animal - Doutora Alice da Conceição Ferro Antas de Barros Amado
+a) Unidade de Sanidade Animal - Doutora [nome]
 
-b) Unidade de Higiene Pública - Doutor Jorge Manuel Silva Barbosa
+b) Unidade de Higiene Pública - Doutor [nome]
 
-c) Unidade de Imunoprofilaxia - Doutor José Manuel Correia da Costa, em acumulação com o cargo de Director do LNIV.
+c) Unidade de Imunoprofilaxia - Doutor [nome], em acumulação com o cargo de Director do LNIV.
 
 4 - Ao abrigo do n.º 1 do artigo 5.º da [Portaria n.º 1416/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1416-2007-628847), de 30 de Outubro, que aprovou os Estatutos do INRB, I.P., criar, no âmbito do LNIV, um Centro de Actividade, designado de "Ambiente, Segurança e Qualidade".
 
 5 - Compete ao Centro de Actividades referido no ponto 4, prestar apoio especializado à Direcção e às supra mencionadas Unidades de Investigação e Desenvolvimento Tecnológico do LNIV, nas áreas do ambiente e segurança, certificação e acreditação, bem como realizar as auditorias internas necessárias à verificação da conformidade com os manuais, procedimentos internos e as normas nacionais e internacionais aplicáveis. Cabe ainda a este Centro, a coordenação das auditorias técnicas e a organização de ensaios interlaboratoriais para avaliação da competência dos laboratórios, no âmbito de Laboratório Nacional de Referência.
 
-6 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 5.º dos Estatutos do INRB, I.P., nomear, desde já, Coordenadora do Centro de Actividades "Ambiente, Segurança e Qualidade", a Senhora Dra. Maria de Fátima Barreto Loja Lourosa, que dependerá hierárquica e funcionalmente do Director do LNIV.
+6 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 5.º dos Estatutos do INRB, I.P., nomear, desde já, Coordenadora do Centro de Actividades "Ambiente, Segurança e Qualidade", a Senhora Dra. [nome], que dependerá hierárquica e funcionalmente do Director do LNIV.
 
 4 de Março de 2008. - A Presidente do Conselho Directivo, Rosa Sá.

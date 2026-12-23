@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Declaração de Retificação n.º 1003/2025/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 12512/2025, no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2025, referente à nomeação de adjunta da Escola Artística de Música do Conservatório Nacional, Lisboa, onde se lê «o cargo de Adjunta da Escola Artística de Música do Conservatório Nacional para o Projeto Orquestra Geração a docente: Solange Cristina Gonçalves da Silva, grupo de recrutamento M09.» deve ler-se «o cargo de Adjunta da Direção da Escola Artística de Música do Conservatório Nacional a docente: Solange Cristina Gonçalves da Silva, grupo de recrutamento M09.».
+Por ter sido publicado com inexatidão o Despacho n.º 12512/2025, no Diário da República, 2.ª série, n.º 206, de 24 de outubro de 2025, referente à nomeação de adjunta da Escola Artística de Música do Conservatório Nacional, Lisboa, onde se lê «o cargo de Adjunta da Escola Artística de Música do Conservatório Nacional para o Projeto Orquestra Geração a docente: [nome], grupo de recrutamento M09.» deve ler-se «o cargo de Adjunta da Direção da Escola Artística de Música do Conservatório Nacional a docente: [nome], grupo de recrutamento M09.».
 
 27 de outubro de 2025. - O Diretor, Cândido Manuel da Silva Fernandes.
 

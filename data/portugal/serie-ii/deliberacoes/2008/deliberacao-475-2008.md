@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1921202:por
 title: Deliberação n.º 475/2008
 short_title: null
-summary: Transferência de Artur Jorge Ascenço Simões
+summary: Transferência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação de 10-01-08, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Artur Jorge Ascenço Simões, Enfermeiro Especialista , pertencente ao quadro de pessoal do Hospital Militar Regional n.º 2, autorizada a transferência, ao abrigo do Artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Montemor-o-Velho.
+[nome], Enfermeiro Especialista , pertencente ao quadro de pessoal do Hospital Militar Regional n.º 2, autorizada a transferência, ao abrigo do Artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Montemor-o-Velho.
 
 (Não carece de fiscalização prévia do TC)
 

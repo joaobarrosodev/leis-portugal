@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -591,7 +593,7 @@ Parecer favorável do Conselho Científico, em 18 de janeiro de 2024.
 
 Aprovado pelo Presidente do ISCSP, em 30 de janeiro de 2024.
 
-30 de janeiro de 2024. - O Presidente, Prof. Cat. Ricardo Ramos Pinto.
+30 de janeiro de 2024. - O Presidente, Prof. Cat. [nome].
 
 ## ANEXO A — Estrutura do projeto de trabalho final de mestrado
 

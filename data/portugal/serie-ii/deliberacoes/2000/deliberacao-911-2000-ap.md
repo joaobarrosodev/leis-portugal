@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 911/2000 - AP. - Por deliberação do conselho de administração de 6 de Abril de 2000 do Hospital de Garcia de Orta:
 
-Autorizada a prorrogação da nomeação, em regime de substituição, da assistente administrativa especialista, Maria Carolina Costa Mestre Pinto Almeida, no lugar de chefe de secção do quadro de pessoal do mesmo Hospital, com efeitos a partir de 12 de Maio de 2000, pelo período de seis meses, ao abrigo do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578).
+Autorizada a prorrogação da nomeação, em regime de substituição, da assistente administrativa especialista, [nome], no lugar de chefe de secção do quadro de pessoal do mesmo Hospital, com efeitos a partir de 12 de Maio de 2000, pelo período de seis meses, ao abrigo do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578).
 
 8 de Maio de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

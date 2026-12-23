@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extracto) n.º 2630/2009
 
-Maria Helena Calado Amaral, Presidente da Comissão Executiva Instaladora do Agrupamento de Escolas D. Luís de Ataíde, no uso da competência delegada no n.º 1.1 do despacho n.º 23 731/2006, publicado no Diário da República, 2.ª série, n.º 224, de 21 de Novembro, e de acordo com a alínea b do artigo 2.º e o n.º 2 do artigo 22.º do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a partir de 17 de Novembro de 2008, nomeia para a categoria de professor titular do quadro deste Agrupamento de Escolas os docentes de nomeação definitiva:
+[nome], Presidente da Comissão Executiva Instaladora do Agrupamento de Escolas [nome], no uso da competência delegada no n.º 1.1 do despacho n.º 23 731/2006, publicado no Diário da República, 2.ª série, n.º 224, de 21 de Novembro, e de acordo com a alínea b do artigo 2.º e o n.º 2 do artigo 22.º do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a partir de 17 de Novembro de 2008, nomeia para a categoria de professor titular do quadro deste Agrupamento de Escolas os docentes de nomeação definitiva:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/01/013000000/0291902919.pdf)
 

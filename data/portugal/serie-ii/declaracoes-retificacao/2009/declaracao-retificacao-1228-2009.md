@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ António Jorge Nunes, presidente da Câmara Municipal de Bragança, para os devi
 
 Assim, onde se lê:
 
-«2 - Ao abrigo do disposto no n.º 7 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, e pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, e [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, promover uma sessão de esclarecimento pública a realizar dia 6 de Maio de 2009 pelas 21:30 no Auditório Paulo Quintela.
+«2 - Ao abrigo do disposto no n.º 7 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, e pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, e [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, promover uma sessão de esclarecimento pública a realizar dia 6 de Maio de 2009 pelas 21:30 no Auditório [nome].
 
-3 - Realizar dia 5 de Maio de 2009, pelas 17:30 no Auditório Paulo Quintela, uma sessão de esclarecimento sobre a proposta do plano com todas as Juntas de Freguesia do Concelho de Bragança.»
+3 - Realizar dia 5 de Maio de 2009, pelas 17:30 no Auditório [nome], uma sessão de esclarecimento sobre a proposta do plano com todas as Juntas de Freguesia do Concelho de Bragança.»
 
 deve ler-se:
 
-«2 - Ao abrigo do disposto no n.º 7 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, e pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, e [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, promover uma sessão de esclarecimento pública a realizar dia 18 de Maio de 2009 pelas 21:30 no Auditório Paulo Quintela.
+«2 - Ao abrigo do disposto no n.º 7 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, e pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, e [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, promover uma sessão de esclarecimento pública a realizar dia 18 de Maio de 2009 pelas 21:30 no Auditório [nome].
 
-3 - Realizar dia 12 de Maio de 2009, pelas 21:30 no Auditório Paulo Quintela, uma sessão de esclarecimento sobre a proposta do plano com todas as Juntas de Freguesia do Concelho de Bragança.»
+3 - Realizar dia 12 de Maio de 2009, pelas 21:30 no Auditório [nome], uma sessão de esclarecimento sobre a proposta do plano com todas as Juntas de Freguesia do Concelho de Bragança.»
 
 Para constar e surtir os devidos efeitos se publica o presente aviso e outros de igual teor, a divulgar através da comunicação social e que vão ser afixados nos lugares públicos do costume e publicado no Diário da República, 2.ª série.
 

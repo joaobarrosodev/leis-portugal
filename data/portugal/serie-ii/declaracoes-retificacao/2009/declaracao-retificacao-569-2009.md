@@ -4,7 +4,7 @@ id: pt:dre:1927402:por
 title: Declaração de Rectificação n.º 569/2009
 short_title: null
 summary: Rectificação do aviso n.º 2694/2009, publicado no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2009,
-  relativo ao posicionamento na carreira da trabalhadora Maria Margarida de Freitas Rodrigues
+  relativo ao posicionamento na carreira da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 569/2009
 
-Torna-se público que se procede à rectificação do aviso n.º 2694/2009 publicado na 2.ª série do Diário da República, n.º 20 de 29.01.2009, pelo que, onde se lê "o Conselho de Administração dos Serviços Municipalizados de Loures, em reunião de 29.12.2008, deliberou nomear na categoria de Engenheiro Civil Assessor Principal, a trabalhadora Maria Margarida de Freitas Rodrigues", deve ler-se "o Conselho de Administração dos Serviços Municipalizados de Loures, em reunião de 29.12.2008, deliberou autorizar a celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Técnico Superior, na posição remuneratória 8.ª e no nível remuneratório 39."
+Torna-se público que se procede à rectificação do aviso n.º 2694/2009 publicado na 2.ª série do Diário da República, n.º 20 de 29.01.2009, pelo que, onde se lê "o Conselho de Administração dos Serviços Municipalizados de Loures, em reunião de 29.12.2008, deliberou nomear na categoria de Engenheiro Civil Assessor Principal, a trabalhadora [nome]", deve ler-se "o Conselho de Administração dos Serviços Municipalizados de Loures, em reunião de 29.12.2008, deliberou autorizar a celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Técnico Superior, na posição remuneratória 8.ª e no nível remuneratório 39."
 
 13 de Fevereiro de 2009. - O Vogal do Conselho de Administração, Jorge Manuel Firmino Baptista.
 

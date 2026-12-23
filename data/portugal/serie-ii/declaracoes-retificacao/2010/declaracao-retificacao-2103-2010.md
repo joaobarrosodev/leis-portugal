@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2103/2010
 
-Aos 22 de Setembro de 2010, foi publicada no Diário da República, 2.ª série, n.º 185, a declaração n.º 187/2010, referente a declaração de utilidade pública com carácter urgente e consequente autorização de tomada de posse administrativa de duas parcelas de terreno destinadas a construção do arruamento de ligação da Cruz de Pau à Barranha sobre o IC1 - 1.ª fase - Parcelas 1 e 2 (processo n.º 397785/09 SJ), bem identificadas na planta cadastral anexa à referida declaração, propriedade do Leixões Sport Club, dela constando por lapso que as mesmas se encontram inscritas na «Conservatória do Registo Predial 022471/151297, Senhora da Hora», quando as inscrições correctas são «CRP 02247/151297».
+Aos 22 de Setembro de 2010, foi publicada no Diário da República, 2.ª série, n.º 185, a declaração n.º 187/2010, referente a declaração de utilidade pública com carácter urgente e consequente autorização de tomada de posse administrativa de duas parcelas de terreno destinadas a construção do arruamento de ligação da [nome] à Barranha sobre o IC1 - 1.ª fase - Parcelas 1 e 2 (processo n.º 397785/09 SJ), bem identificadas na planta cadastral anexa à referida declaração, propriedade do Leixões Sport Club, dela constando por lapso que as mesmas se encontram inscritas na «Conservatória do Registo Predial 022471/151297, Senhora da Hora», quando as inscrições correctas são «CRP 02247/151297».
 
 Pelo presente instrumento rectifica-se o lapso acima referenciado, de modo a que conste que as parcelas n.os 1 e 2 da declaração n.º 187/2010, publicada no Diário da República, 2.ª série, n.º 185, de 22 de Setembro de 2010, se encontram inscritas na Conservatória do Registo Predial sob o número agora rectificado.
 

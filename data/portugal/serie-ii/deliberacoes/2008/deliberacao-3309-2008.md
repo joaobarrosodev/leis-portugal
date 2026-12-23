@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2281018:por
 title: Deliberação n.º 3309/2008
 short_title: null
-summary: Exoneração da assistente de medicina legal licenciada Tânia Mayumi Shimizu
+summary: Exoneração da assistente de medicina legal licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P., em sessão de 8 de Outubro de 2008:
 
-Lic.ª Tânia Mayumi Shimizu, assistente de medicina legal do quadro de pessoal deste Instituto a exercer funções na Delegação do Sul, exonerada, a seu pedido, com efeitos a 19 de Outubro de 2008 (não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Lic.ª [nome], assistente de medicina legal do quadro de pessoal deste Instituto a exercer funções na Delegação do Sul, exonerada, a seu pedido, com efeitos a 19 de Outubro de 2008 (não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 28 de Novembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

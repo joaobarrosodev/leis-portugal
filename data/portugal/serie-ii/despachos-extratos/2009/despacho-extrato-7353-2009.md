@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Despacho (extracto) n.º 7353/2009
 
-Por despacho de 10 de Novembro da Presidente do Conselho Executivo, no uso das competências delegadas no [Despacho n.º 13862/2008](https://diariodarepublica.pt/dr/detalhe/despacho/13862-2008-2390995), do Director Regional de Educação de Lisboa e Vale do Tejo, publicado no Diário da República n.º 96, 2.ª Série, de 19 de Maio de 2008, foi autorizada a seu pedido, a rescisão do contrato administrativo de provimento, nos termos do artigo 8.º da [Portaria n.º 1046/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1046-2004-481171) de 16 de Agosto, do docente João Manuel.
+Por despacho de 10 de Novembro da Presidente do Conselho Executivo, no uso das competências delegadas no [Despacho n.º 13862/2008](https://diariodarepublica.pt/dr/detalhe/despacho/13862-2008-2390995), do Director Regional de Educação de Lisboa e Vale do Tejo, publicado no Diário da República n.º 96, 2.ª Série, de 19 de Maio de 2008, foi autorizada a seu pedido, a rescisão do contrato administrativo de provimento, nos termos do artigo 8.º da [Portaria n.º 1046/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1046-2004-481171) de 16 de Agosto, do docente [nome].
 
 27 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Maria de Fátima dos Santos Rodrigues.

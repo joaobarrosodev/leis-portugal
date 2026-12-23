@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Vitalina São Facundo Inácio Janeiro, Enfermeira, na Firma Francisco Janeiro, Lda.;
+[nome], Enfermeira, na Firma [nome], Lda.;
 
-Maria Isabel Pinto Gonçalves Peladinho, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
-Ângela Martins Mira, Médica Interna de Formação Específica de Medicina Geral e Familiar, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Médica Interna de Formação Específica de Medicina Geral e Familiar, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
-José Manuel Henriques Tomé, Enfermeiro, na Fundação da Casa do Povo de Santana da Serra;
+[nome], Enfermeiro, na Fundação da Casa do Povo de Santana da Serra;
 
-Noémia Cristina Carolino Sanches, Técnica Superior de Diagnóstico e Terapêutica de Radiologia, no Hospital de São Paulo de Serpa;
+[nome], Técnica Superior de Diagnóstico e Terapêutica de Radiologia, no Hospital de São Paulo de Serpa;
 
-Maria Ana Carvoeiro Velhinho, Técnica Superior de Diagnóstico e Terapêutica de Radiologia, no Hospital de São Paulo de Serpa;
+[nome], Técnica Superior de Diagnóstico e Terapêutica de Radiologia, no Hospital de São Paulo de Serpa;
 
-Sílvia do Rosário Piteira Natário de Lourenço, Médica Interna de Formação Específica de Medicina Geral e Familiar, no Centro Hospital de Setúbal - Hospital São Bernardo, e na Escola Superior de Saúde de Alcoitão.
+[nome], Médica Interna de Formação Específica de Medicina Geral e Familiar, no Centro Hospital de Setúbal - Hospital São Bernardo, e na Escola Superior de Saúde de Alcoitão.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

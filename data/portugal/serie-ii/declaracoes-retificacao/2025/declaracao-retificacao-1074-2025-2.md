@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «Por despacho de 11/09/2025 do vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do Despacho n.º 8530/2025, publicado no Diário da República, 2.ª série, n.º 140, de 23/07/2025:
 
-Sandra Isabel Pratas Rodrigues - autorizada contratação de trabalho em funções públicas a termo resolutivo certo, Professor adjunto convidado, em regime de Tempo parcial a 40 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 885,79 €; Professor adjunto convidado a 40 % correspondente ao escalão 1, índice 185, pelo período de 01/09/2025 a 31/08/2026.»
+[nome] - autorizada contratação de trabalho em funções públicas a termo resolutivo certo, Professor adjunto convidado, em regime de Tempo parcial a 40 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 885,79 €; Professor adjunto convidado a 40 % correspondente ao escalão 1, índice 185, pelo período de 01/09/2025 a 31/08/2026.»
 
 deve ler-se:
 
 «Por despacho de 11/09/2025 do vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do Despacho n.º 8530/2025, publicado no Diário da República, 2.ª série, n.º 140, de 23/07/2025:
 
-Sandra Isabel Pratas Rodrigues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 885,79 €, como professora adjunta convidada a 40 %, correspondente ao escalão 1, índice 185, pelo período de 16/09/2025 a 31/08/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 885,79 €, como professora adjunta convidada a 40 %, correspondente ao escalão 1, índice 185, pelo período de 16/09/2025 a 31/08/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
 
 19 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

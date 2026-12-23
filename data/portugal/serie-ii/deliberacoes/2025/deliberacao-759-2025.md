@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:921436587:por
 title: Deliberação n.º 759/2025
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Maria de Fátima Soares da Costa como coordenadora do Núcleo de Contratação
-  Pública da Direção de Administração e Infraestruturas.
+summary: Renovação da comissão de serviço da licenciada [nome] como coordenadora do Núcleo de Contratação Pública da Direção
+  de Administração e Infraestruturas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 759/2025
 
-Torna-se público que, o Conselho Diretivo do IGFSS, I. P. em reunião ordinária de 22 de maio de 2025 deliberou renovar a comissão de serviço da licenciada Maria de Fátima Soares da Costa, em cargo de direção intermédia de 2.º grau, como Coordenadora do Núcleo de Contratação Pública da Direção de Administração e Infraestruturas, integrada no Departamento de Gestão e Administração do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+Torna-se público que, o Conselho Diretivo do IGFSS, I. P. em reunião ordinária de 22 de maio de 2025 deliberou renovar a comissão de serviço da licenciada [nome], em cargo de direção intermédia de 2.º grau, como Coordenadora do Núcleo de Contratação Pública da Direção de Administração e Infraestruturas, integrada no Departamento de Gestão e Administração do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 A renovação a comissão de serviço fundamenta-se na avaliação global do desempenho verificada e nas atividades e resultados obtidos, conforme expresso na avaliação e no relatório apresentado.
 

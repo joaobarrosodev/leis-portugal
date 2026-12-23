@@ -4,7 +4,7 @@ id: pt:dre:201313078:por
 title: Despacho (extrato) n.º 11298/2022
 short_title: null
 summary: Revogação da autorização provisória de exercício da atividade correspondente ao caducado Alvará n.º 471 e consequente
-  Revogação da Carta de Estanqueiro n.º 2837, de que é titular a sociedade Moura Silva & Filhos, S. A.
+  Revogação da Carta de Estanqueiro n.º 2837, de que é titular a sociedade [nome] & Filhos, S. A.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Despacho (extrato) n.º 11298/2022
 
-A empresa "Moura Silva & Filhos, S. A." (doravante designada por empresa) é titular do Alvará n.º 471 referente uma oficina pirotécnica, localizada no Alto de Simães, União de freguesia de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.
+A empresa "[nome] & Filhos, S. A." (doravante designada por empresa) é titular do Alvará n.º 471 referente uma oficina pirotécnica, localizada no Alto de Simães, União de freguesia de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.
 
 A empresa está ainda autorizada a comercializar artigos pirotécnicos ao abrigo da Carta de Estanqueiro n.º 2837.
 
@@ -127,6 +129,6 @@ Nestes termos, fica vedado o exercício da atividade referente à oficina pirot�
 
 Fica, ainda, obrigada a proceder à remoção e/ou alienação de todos os produtos explosivos que, eventualmente, se encontrem nas instalações da referida oficina pirotécnica, no prazo que lhe for determinado para o efeito, sob pena de, em caso de incumprimento incorrer no crime de desobediência, previsto e punido pelo artigo 348.º do Código Penal, com pena de prisão até 1 ano ou pena de multa até 120 dias, em caso de desobediência simples ou, em pena de prisão até 2 anos ou pena de multa até 240 dias, no caso de desobediência qualificada, sendo as pessoas coletivas suscetíveis de responsabilidade criminal por força do artigo 11.º do Código Penal.
 
-6 de setembro de 2022. - O Diretor Nacional Adjunto da Unidade Orgânica de Operações e Segurança, Constantino José Mendes de Azevedo Ramos, Superintendente-Chefe.
+6 de setembro de 2022. - O Diretor Nacional Adjunto da Unidade Orgânica de Operações e Segurança, [nome], Superintendente-Chefe.
 
 315684058

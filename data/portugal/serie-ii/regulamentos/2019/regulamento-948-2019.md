@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Normas de Funcionamento dos Espaços para a Realização de Eventos Organizados 
 
 Preâmbulo
 
-O Camões - Instituto da Cooperação e da Língua, I. P. (Camões, I. P.) possui vários espaços que poderão ser utilizados por entidades externas para a realização de atividades diversas nos domínios da Cooperação, da Cultura e da Língua.
+O [nome] - Instituto da Cooperação e da Língua, I. P. ([nome], I. P.) possui vários espaços que poderão ser utilizados por entidades externas para a realização de atividades diversas nos domínios da Cooperação, da Cultura e da Língua.
 
 As características do edifício de arquitetura romântica construído no início do Sec. XX e restaurado em 2002, aliadas à sua localização no centro de Lisboa e à proximidade com a estação do Metropolitano do Marquês de Pombal, têm sido o argumento para diversas entidades que ali organizam conferências, lançamento de livros, workshops, exposições, entre outros.
 
@@ -117,7 +119,7 @@ Para efeitos do presente regulamento, entende-se como espaços passíveis de ced
 
 a) Salão de Exposições.
 
-b) Auditório Camões.
+b) [nome].
 
 ###### Artigo 3.º — Horários de Funcionamento
 
@@ -129,7 +131,7 @@ Salão de Exposições:
 
 Excecionalmente o horário poderá prolongar-se até às 20h00.
 
-Auditório Camões:
+[nome]:
 
 2.ª a 6.ª feira, das 09h30 às 18h00.
 
@@ -139,7 +141,7 @@ Excecionalmente o horário poderá prolongar-se até às 20h00.
 
 ###### Artigo 4.º — Gestão e Programação
 
-Compete ao Camões, I. P.:
+Compete ao [nome], I. P.:
 
 1) A administração, a conservação e a manutenção dos espaços;
 
@@ -151,19 +153,19 @@ Compete ao Camões, I. P.:
 
 ###### Artigo 5.º — Meios Técnicos
 
-1 - O Camões, I. P. está dotado de material logístico, designadamente mobiliário, equipamento informático de som e de vídeo, conforme consta do anexo II do presente regulamento;
+1 - O [nome], I. P. está dotado de material logístico, designadamente mobiliário, equipamento informático de som e de vídeo, conforme consta do anexo II do presente regulamento;
 
 2 - Todos os equipamentos existentes no Camões, I. P. são para uso exclusivo nos próprios espaços sob a sua gestão;
 
-3 - Caso se verifique que os equipamentos existentes não são suficientes para a realização da atividade, o Camões, I. P. pode autorizar a entidade promotora a instalar equipamentos suplementares a serem manipulados sempre por técnicos da entidade promotora - esta situação terá sempre de ser autorizada previamente;
+3 - Caso se verifique que os equipamentos existentes não são suficientes para a realização da atividade, o [nome], I. P. pode autorizar a entidade promotora a instalar equipamentos suplementares a serem manipulados sempre por técnicos da entidade promotora - esta situação terá sempre de ser autorizada previamente;
 
 4 - Para a preparação de equipamento e material ou para verificação das salas, o requisitante terá acesso ao local, sempre acompanhado por colaboradores do Camões, I. P.;
 
-5 - Os equipamentos existentes no Camões, I. P. serão manipulados por trabalhadores do Instituto ou por pessoal exterior, desde que devidamente autorizado pelo Camões, I. P.
+5 - Os equipamentos existentes no Camões, I. P. serão manipulados por trabalhadores do Instituto ou por pessoal exterior, desde que devidamente autorizado pelo [nome], I. P.
 
-6 - Em caso de perda ou dano de qualquer material ou equipamento durante o período de manipulação por pessoal exterior ao Camões, I. P., caberá à entidade responsável pela iniciativa o pagamento da reparação ou reposição dos mesmos.
+6 - Em caso de perda ou dano de qualquer material ou equipamento durante o período de manipulação por pessoal exterior ao [nome], I. P., caberá à entidade responsável pela iniciativa o pagamento da reparação ou reposição dos mesmos.
 
-7 - O Camões, I. P. reserva-se o direito de, durante a realização ou preparação de qualquer iniciativa, ter presente nos espaços o pessoal que considere adequado para zelar pela sua gestão.
+7 - O [nome], I. P. reserva-se o direito de, durante a realização ou preparação de qualquer iniciativa, ter presente nos espaços o pessoal que considere adequado para zelar pela sua gestão.
 
 ### Capítulo IV — Utilização das Instalações
 
@@ -175,7 +177,7 @@ Os trabalhadores em exercício de funções no Camões, I. P. devem cumprir e fa
 
 ###### Artigo 6.º — Utilizadores
 
-Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e organismos legalmente existentes, locais, regionais, nacionais ou estrangeiros a quem o Camões, I. P. possa ceder os seus espaços para a realização de quaisquer iniciativas temporárias ou pontuais.
+Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e organismos legalmente existentes, locais, regionais, nacionais ou estrangeiros a quem o [nome], I. P. possa ceder os seus espaços para a realização de quaisquer iniciativas temporárias ou pontuais.
 
 ###### Artigo 7.º — Pedidos de Utilização
 
@@ -187,7 +189,7 @@ Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e o
 
 4 - Os pedidos formulados fora do prazo regulamentar apenas serão considerados em função da disponibilidade do espaço e dos recursos necessários à realização da iniciativa na altura da sua recepção.
 
-5 - Se a área cedida não se encontrar disponível durante parte ou a totalidade do período da realização do evento projetado por qualquer razão que não seja imputável ao Camões, I. P., nomeadamente por ter sido requisitada pelo Estado ou com fundamento em interesses essenciais para a Instituição, o Camões, I. P. poderá cancelar a reserva, apresentando uma proposta alternativa.
+5 - Se a área cedida não se encontrar disponível durante parte ou a totalidade do período da realização do evento projetado por qualquer razão que não seja imputável ao [nome], I. P., nomeadamente por ter sido requisitada pelo Estado ou com fundamento em interesses essenciais para a Instituição, o [nome], I. P. poderá cancelar a reserva, apresentando uma proposta alternativa.
 
 6 - Caso os eventos impliquem cobrança de inscrição, ingresso ou outras importâncias, esta informação deverá ser indicada no Formulário de Cedência de Espaço e devem contemplar valores diferenciados para os colaboradores do Camões, I. P.
 
@@ -201,7 +203,7 @@ Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e o
 
 1 - Todas as entidades utilizadoras dos espaços cedidos, pontual ou temporariamente, têm a obrigatoriedade de solicitar os pedidos de autorização e pagamento de taxas e licenças necessárias à realização dos eventos, nomeadamente a Licença de Representação e Direitos de autor, sendo estas da inteira responsabilidade do requerente;
 
-2 - Sem prejuízo de responsabilidade criminal, o utilizador é civilmente responsável pelos danos decorrentes da utilização indevida dos espaços, furtos ou extravio, devendo repor os bens danificados ou ressarcir o Camões, I. P. do valor correspondente;
+2 - Sem prejuízo de responsabilidade criminal, o utilizador é civilmente responsável pelos danos decorrentes da utilização indevida dos espaços, furtos ou extravio, devendo repor os bens danificados ou ressarcir o [nome], I. P. do valor correspondente;
 
 3 - No caso de exposições ou uso de bens valiosos, deve a entidade requisitante assegurar os seguros inerentes ao uso, transporte e exposição das obras.
 
@@ -213,7 +215,7 @@ Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e o
 
 3 - Aos funcionários do Camões, I. P. cabe apenas garantir o acesso aos espaços, montar o equipamento logístico da sua responsabilidade, assegurar o funcionamento dos equipamentos informáticos e audiovisuais do Instituto e supervisionar todo o processo;
 
-4 - O Camões, I. P. declina qualquer responsabilidade sobre os equipamentos e demais material dos promotores, designadamente por qualquer dano ou deterioração, não havendo lugar a qualquer indemnização por esse facto;
+4 - O [nome], I. P. declina qualquer responsabilidade sobre os equipamentos e demais material dos promotores, designadamente por qualquer dano ou deterioração, não havendo lugar a qualquer indemnização por esse facto;
 
 5 - No próprio dia, ou no dia imediatamente seguinte, as entidades utilizadoras do evento devem levantar o seu material e equipamentos que lhes pertençam;
 
@@ -231,7 +233,7 @@ Consideram-se utilizadores todas as pessoas, entidades públicas ou privadas e o
 
 ###### Artigo 11.º — Acesso a Áreas Reservadas
 
-O acesso às zonas técnicas e administrativas está reservado exclusivamente aos trabalhadores do Camões, I. P. ou a terceiros que, no exercício das suas funções, estejam devidamente identificados e autorizados pelo Camões, I. P..
+O acesso às zonas técnicas e administrativas está reservado exclusivamente aos trabalhadores do Camões, I. P. ou a terceiros que, no exercício das suas funções, estejam devidamente identificados e autorizados pelo [nome], I. P..
 
 ###### Artigo 12.º — Interdições
 
@@ -253,11 +255,11 @@ Nos espaços sob gestão do Camões, I. P. não é permitido:
 
 ###### Artigo 13.º — Divulgação
 
-1 - A pedido da entidade promotora, o Camões, I. P. poderá divulgar as iniciativas nos seus meios de comunicação (i.e. site, redes sociais), desde que o material de divulgação seja enviado atempadamente e nos formatos digitais solicitados pela equipa do Gabinete de Documentação e Comunicação;
+1 - A pedido da entidade promotora, o [nome], I. P. poderá divulgar as iniciativas nos seus meios de comunicação (i.e. site, redes sociais), desde que o material de divulgação seja enviado atempadamente e nos formatos digitais solicitados pela equipa do Gabinete de Documentação e Comunicação;
 
 2 - A entidade promotora responsabiliza-se, após validação e autorização do Camões, I. P., a colocar o logotipo do Instituto em todos os materiais de divulgação sempre que se justifique;
 
-3 - A entidade promotora é ainda responsável pelo layout e impressão de todos os materiais de divulgação da iniciativa, devendo os mesmos serem previamente aprovados pelo Camões, I. P.;
+3 - A entidade promotora é ainda responsável pelo layout e impressão de todos os materiais de divulgação da iniciativa, devendo os mesmos serem previamente aprovados pelo [nome], I. P.;
 
 4 - A recolha e difusão de imagens dentro do espaço do Camões, I. P. carece de autorização deste instituto.
 
@@ -283,7 +285,7 @@ a) Pelo Ministério dos Negócios Estrangeiros;
 
 b) Por Embaixadas;
 
-c) Por entidades apoiadas pelo Camões, I. P.;
+c) Por entidades apoiadas pelo [nome], I. P.;
 
 d) Por antigos colaboradores do Camões, I. P.
 
@@ -293,7 +295,7 @@ d) Por antigos colaboradores do Camões, I. P.
 
 ###### Artigo 16.º — Divulgação das Normas de Funcionamento
 
-1 - O Camões, I. P. procederá à divulgação deste regulamento junto de todos os intervenientes em iniciativas a realizar nos seus espaços;
+1 - O [nome], I. P. procederá à divulgação deste regulamento junto de todos os intervenientes em iniciativas a realizar nos seus espaços;
 
 2 - O presente regulamento encontra-se também à disposição de todos os interessados no site oficial do Camões - Instituto da Cooperação e da Língua, I. P..
 

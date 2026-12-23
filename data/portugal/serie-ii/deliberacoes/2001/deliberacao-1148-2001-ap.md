@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1148/2001 - AP. - Por deliberação do conselho de administração do Hospital Rainha Santa Isabel - Torres Novas de 26 de Maio de 1999 e parecer favorável do conselho de administração dos Hospitais da Universidade de Coimbra de 12 de Abril de 1999:
 
-Elsa Maria Mendes Lopes Godinho, auxiliar de alimentação - autorizada a requisição a partir de 1 de Julho de 1999 dos Hospitais da Universidade de Coimbra para este Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de alimentação - autorizada a requisição a partir de 1 de Julho de 1999 dos Hospitais da Universidade de Coimbra para este Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Maio de 2001. - A Administradora-Delegada, Maria de Lourdes Caixaria Bastos.

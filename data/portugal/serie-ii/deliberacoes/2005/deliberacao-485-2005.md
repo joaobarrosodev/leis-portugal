@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 485/2005. - Por deliberação do conselho de administração de 5 de Março de 2005:
 
-Elsa Maria Sousa Tavares, técnica principal de radiologia, e Francelina Penelpe Sousa Pinto Tavares, técnica de 1.ª classe de radiologia, desta instituição - autorizadas a acumular funções a partir de 1 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal de radiologia, e [nome], técnica de 1.ª classe de radiologia, desta instituição - autorizadas a acumular funções a partir de 1 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 11 de Março de 2005. - A Administradora, Célia Gouveia Rosa.

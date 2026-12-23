@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 45, de 5 de março de 2025, retifica-se a [Deliberação (extrato) n.º 302/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/302-2025-909476571) e, assim, onde se lê:
 
-«[...] Licenciada Daniela Figueiredo Patrício [...]»
+«[...] Licenciada [nome] [...]»
 
 deve ler-se:
 
-«[...] Licenciada Daniela Filipa Teixeira de Sousa [...]».
+«[...] Licenciada [nome] [...]».
 
 5 de março de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

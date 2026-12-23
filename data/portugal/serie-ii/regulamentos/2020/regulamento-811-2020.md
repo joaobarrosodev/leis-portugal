@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ d) Promover a integração de estudantes com Necessidades Educativas Especiais (
 
 2 - Ao Gabinete de Alojamento compete:
 
-a) A coordenação e gestão das Residências Alfredo de Sousa, Fraústo da Silva e do Lumiar, assegurando o cumprimento do regulamento das residências universitárias;
+a) A coordenação e gestão das Residências [nome], [nome], assegurando o cumprimento do regulamento das residências universitárias;
 
 b) Assegurar o cumprimento das normas de segurança e higiene, com base no que legalmente ou contratualmente for estabelecido, em articulação com o Gabinete de Manutenção Fiscalização e Segurança;
 

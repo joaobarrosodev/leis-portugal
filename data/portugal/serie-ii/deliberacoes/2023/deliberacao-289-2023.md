@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Considerando que o Encarregado de Proteção de Dados da APA, I. P., oportunamen
 
 O Conselho Diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.), no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P., e dando cumprimento ao citado artigo 37.º do RGPD, delibera:
 
-1 - Designar como Encarregado de Proteção de Dados da APA, I. P., Sónia Carnoto Pacheco, Técnica Superior integrada no mapa de pessoal da APA, I. P. atualmente a desempenhar funções de assessoria do Conselho Diretivo, por reconhecidamente, deter o perfil e as competências necessárias ao desempenho das inerentes funções. 2
+1 - Designar como Encarregado de Proteção de Dados da APA, I. P., [nome], Técnica Superior integrada no mapa de pessoal da APA, I. P. atualmente a desempenhar funções de assessoria do Conselho Diretivo, por reconhecidamente, deter o perfil e as competências necessárias ao desempenho das inerentes funções. 2
 
 2 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 

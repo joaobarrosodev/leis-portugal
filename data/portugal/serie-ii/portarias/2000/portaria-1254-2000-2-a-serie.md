@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 1254/2000 (2.ª série). - Por portaria de 1 de Agosto de 2000 do GEN CEME, é graduado no posto de tenente-coronel, nos termos da alínea a) do n.º 1 do artigo 69.º do EMFAR, o seguinte militar:
 
-MAJ CAV 19493878, Rui Eduardo Azenha Sampaio de Oliveira.
+MAJ CAV [número], [nome].
 
 Este oficial conta a antiguidade no posto de tenente-coronel desde 19 de Agosto de 2000, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, com a redacção que lhe foi dada pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 
 Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga do QE de superior de apoio.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV 13951683, Jorge Manuel Antunes Cameira.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV [número], [nome].
 
 19 de Agosto de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

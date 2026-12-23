@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Medalha de honra do município
 
 2 - A medalha de honra do município será de ouro, e usada pendente no pescoço com uma fita com 3 cm de largura com as cores da bandeira do município.
 
-3 - Aos agraciados com a medalha de ouro será entregue diploma que lhes outorga o título de "Cidadão Honorário de Baião".
+3 - Aos agraciados com a medalha de ouro será entregue diploma que lhes outorga o título de "Cidadão Honorário [nome]".
 
 Medalhas de mérito
 

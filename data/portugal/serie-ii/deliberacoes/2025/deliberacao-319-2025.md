@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação da Universidade do Minho, em anexo ao [D
 
 Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 26 de fevereiro de 2025, deliberou:
 
-1 - Delegar na Vice-Reitora Sandra Cristina Almeida Paiva, a competência para autorizar:
+1 - Delegar na Vice-Reitora [nome], a competência para autorizar:
 
 a) A realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respetivos pelouros, de valor inferior a €50.000,00, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, desde que cabimentadas por dimensões próprias;
 

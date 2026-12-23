@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1128/2001. - Por deliberação de 9 de Julho de 2001, o conselho directivo do Instituto de Gestão Financeira da Segurança Social procedeu à seguinte distribuição das diferentes áreas de actuação:
 
-1 - Presidente do conselho directivo - licenciado Francisco António Lobo Brandão Rodrigues Cal:
+1 - Presidente do conselho directivo - licenciado [nome]:
 
 1.1 - Departamento de Orçamento e Conta;
 
@@ -94,11 +96,11 @@ Deliberação n.º 1128/2001. - Por deliberação de 9 de Julho de 2001, o conse
 
 1.4 - Unidade de Auditoria do Sistema de Solidariedade e Segurança Social.
 
-2 - Vogal - licenciado Raul Jorge Correia Esteves:
+2 - Vogal - licenciado [nome]:
 
 2.1 - Departamento Financeiro.
 
-3 - Vogal - licenciada Maria Madalena de Sousa Monteiro Oliveira e Silva:
+3 - Vogal - licenciada [nome]:
 
 3.1 - Departamento de Património Imobiliário;
 
@@ -106,7 +108,7 @@ Deliberação n.º 1128/2001. - Por deliberação de 9 de Julho de 2001, o conse
 
 3.3 - Departamento Administrativo.
 
-4 - Vogal - licenciado Vítor Manuel Paulo Porto:
+4 - Vogal - licenciado [nome]:
 
 4.1 - Delegações do IGFSS;
 

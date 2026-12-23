@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -428,13 +430,13 @@ Pela Entidade Empregadora Pública:
 
 Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional.
 
-Vítor Jorge Ribeiro Santos, Diretor Regional da Organização e Administração Pública.
+[nome], Diretor Regional da Organização e Administração Pública.
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Rui Jorge Ferreira e Helena da Conceição Costa Brito, na qualidade de mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 22 de maio de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 77/2014, a fls. 18 do Livro n.º 1.
 

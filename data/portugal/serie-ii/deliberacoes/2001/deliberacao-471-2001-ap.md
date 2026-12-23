@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 471/2001 - AP. - Por deliberação do conselho de administração do Hospital de São João de Deus de 10 de Outubro de 2000 e do conselho de administração deste Hospital de 31 de Janeiro de 2001:
 
-Constança de Jesus Dias Carneiro - autorizada a transferência para o lugar de enfermeira graduada, sendo exonerada do lugar que ocupava a partir da aceitação. (Não carece de fiscalização prévia.)
+[nome] - autorizada a transferência para o lugar de enfermeira graduada, sendo exonerada do lugar que ocupava a partir da aceitação. (Não carece de fiscalização prévia.)
 
 7 de Fevereiro de 2001. - O Administrador-Delegado, Carlos Alberto.

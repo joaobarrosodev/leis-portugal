@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, com a redacção dada pelo [Decreto-Lei n.º 157/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), de 10 de Julho, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências:
 
-1 - Na licenciada Sandra Maria da Silva Alves para, no âmbito das atribuições da Direcção de Serviços Administrativos que dirige:
+1 - Na licenciada [nome] para, no âmbito das atribuições da Direcção de Serviços Administrativos que dirige:
 
 a) Definir a política de compras de bens e serviços, necessários à actividade do IEFP, IP, nas melhores condições de preço-qualidade e de optimização da gestão de stocks, com base na actualização constante e na aplicação generalizada do manual de aquisições e do catálogo de compras;
 
@@ -113,7 +115,7 @@ h) Autorizar as dispensas e justificar as faltas dos respectivos colaboradores;
 
 i) Autorizar as deslocações em serviço no país e a utilização de automóvel próprio, sempre que não seja possível dispor de viaturas do IEFP, IP, ou quando a utilização de transportes públicos não seja compatível com a urgência do serviço a realizar ou desta opção resultem maiores encargos para o Instituto.
 
-2 - Na licenciada Ana Cristina Gaspar da Silva Alves para, no âmbito das atribuições da Direcção de Serviços Financeiros que dirige:
+2 - Na licenciada [nome] para, no âmbito das atribuições da Direcção de Serviços Financeiros que dirige:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços, em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 
@@ -155,7 +157,7 @@ l) Autorizar as deslocações em serviço no país e a utilização de automóve
 
 Os poderes mencionados nas alíneas b), c), d) e h) do n.º 2 serão exercidos conjuntamente com um dos membros do Conselho Directivo, em cumprimento dos n.os 4 e 5 do artigo 3.º da Portaria n.º 637/2007, de 30 de Maio, que aprova os estatutos do IEFP, IP, republicada em anexo à Portaria n.º 570/2009, de 29 de Maio.
 
-3 - Na licenciada Ângela Maria Alves da Costa para, no âmbito das atribuições da Direcção de Serviços de Controlo de Gestão que dirige:
+3 - Na licenciada [nome] para, no âmbito das atribuições da Direcção de Serviços de Controlo de Gestão que dirige:
 
 a) Representar o IEFP, IP, nos processos de planeamento macroeconómico, junto dos organismos competentes da administração pública;
 
@@ -171,7 +173,7 @@ f) Autorizar as dispensas e justificar as faltas dos respectivos colaboradores;
 
 g) Autorizar as deslocações em serviço no país e a utilização de automóvel próprio, sempre que não seja possível dispor de viaturas do IEFP, IP, ou quando a utilização de transportes públicos não seja compatível com a urgência do serviço a realizar ou desta opção resultem maiores encargos para o Instituto.
 
-4 - Na licenciada Helena Maria Filipe Cesário Baptista para, no âmbito das atribuições da Estrutura de Projecto de Acompanhamento de Programas Comunitários que dirige:
+4 - Na licenciada [nome] para, no âmbito das atribuições da Estrutura de Projecto de Acompanhamento de Programas Comunitários que dirige:
 
 a) Assegurar o acompanhamento dos programas comunitários, representando o IEFP, IP, nas relações com os respectivos gestores, no âmbito da prestação de contas e do controlo de saldos e reembolsos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 782/2002 - AP
 
-Deliberação n.º 782/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 28 de Janeiro de 2002, proferida por subdelegação do Secretário de Estado da Saúde, foi ratificada a renovação do contrato de trabalho a termo certo celebrado com Paula Alexandra Pereira Melo Nascimento, nos termos do n.º 1 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de mais seis meses, renováveis, para o exercício de funções equiparadas a auxiliar de acção médica, com produção de efeitos reportada a 1 de Fevereiro de 2002.
+Deliberação n.º 782/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 28 de Janeiro de 2002, proferida por subdelegação do Secretário de Estado da Saúde, foi ratificada a renovação do contrato de trabalho a termo certo celebrado com [nome], nos termos do n.º 1 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de mais seis meses, renováveis, para o exercício de funções equiparadas a auxiliar de acção médica, com produção de efeitos reportada a 1 de Fevereiro de 2002.
 
 11 de Fevereiro de 2002. - O Administrador-Delegado, Leonel Rodrigues.

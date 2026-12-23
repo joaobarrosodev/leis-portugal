@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 114/2005
 
-Deliberação n.º 114/2005. - Considerando que a sociedade Laboratórios Boehringer Mannheim de Portugal, S. A., com sede social na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A001/97, de 8 de Janeiro, para as instalações sitas na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha;
+Deliberação n.º 114/2005. - Considerando que a sociedade Laboratórios [nome] de Portugal, S. A., com sede social na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A001/97, de 8 de Janeiro, para as instalações sitas na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha;
 
-Considerando que a sociedade Laboratórios Boehringer Mannheim de Portugal, S. A., informa que, por escritura de fusão, de 22 de Setembro de 1998, foi incorporada na sociedade Roche Farmacêutica Química, Lda.;
+Considerando que a sociedade Laboratórios [nome] de Portugal, S. A., informa que, por escritura de fusão, de 22 de Setembro de 1998, foi incorporada na sociedade Roche Farmacêutica Química, Lda.;
 
-Considerando que em 30 de Julho de 2004, a sociedade Laboratórios Boehringer Mannheim de Portugal, S. A., remeteu o original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A001/97, de 8 de Janeiro, com fundamento na cessação da actividade na morada acima identificada:
+Considerando que em 30 de Julho de 2004, a sociedade Laboratórios [nome] de Portugal, S. A., remeteu o original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A001/97, de 8 de Janeiro, com fundamento na cessação da actividade na morada acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea i) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A001/97, emitida à sociedade Laboratórios Boehringer Mannheim de Portugal, S. A., para as instalações sitas na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha, freguesia de Carnaxide, concelho de Oeiras, distrito de Lisboa, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea i) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A001/97, emitida à sociedade Laboratórios [nome] de Portugal, S. A., para as instalações sitas na Rua da Barruncheira, 6, Carnaxide, 2796 Linda-a-Velha, freguesia de Carnaxide, concelho de Oeiras, distrito de Lisboa, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 19 de Janeiro de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Despacho (extrato) n.º 14629/2012
 
-Por despacho do vice-presidente Arquiteto António Porfírio Maia de 15 de janeiro de 2012 nos termos do disposto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, é efetuada a correção material da carta da Reserva Ecológica do município de Olhão, republicando a versão corrigida, atenta a apreciação devidamente fundamentada cuja documentação escrita e cartográfica fica registada nesta Comissão de Coordenação e desenvolvimento Regional do Algarve.
+Por despacho do vice-presidente Arquiteto [nome] de 15 de janeiro de 2012 nos termos do disposto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, é efetuada a correção material da carta da Reserva Ecológica do município de Olhão, republicando a versão corrigida, atenta a apreciação devidamente fundamentada cuja documentação escrita e cartográfica fica registada nesta Comissão de Coordenação e desenvolvimento Regional do Algarve.
 
 30 de outubro de 2012. - A Diretora de Serviços de Comunicação, Gestão Administrativa e Financeira, Ana Lúcia Guerreiro.
 

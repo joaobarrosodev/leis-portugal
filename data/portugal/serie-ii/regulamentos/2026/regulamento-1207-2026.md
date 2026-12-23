@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Regulamento da Unidade Local de Proteção Civil da União das Freguesias de Trancoso e Souto Maior
 
-Paulo Jorge Cabral Rico, Presidente da Junta da União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 24 de julho de 2026, aprovou o Regulamento da Unidade Local de Proteção Civil de Trancoso e Souto Maior, nos termos da proposta da Junta de Freguesia de 17 de julho de 2026, com o parecer (vinculativo) da Comissão Municipal de Proteção Civil de 16 de julho de 2026, o qual abaixo se transcreve:
+Paulo Jorge Cabral Rico, Presidente da Junta da União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 24 de julho de 2026, aprovou o Regulamento da Unidade Local de Proteção Civil de [nome], nos termos da proposta da Junta de Freguesia de 17 de julho de 2026, com o parecer (vinculativo) da Comissão Municipal de Proteção Civil de 16 de julho de 2026, o qual abaixo se transcreve:
 
 Preâmbulo
 

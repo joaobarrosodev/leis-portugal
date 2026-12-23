@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1366/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 4 de Novembro de 2004:
 
-Alzira Maria Venâncio Ferrão Silveira, assistente graduada de pediatria do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a praticar o horário de trinta e cinco horas semanais, com efeitos a partir de 1 de Dezembro de 2004. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduada de pediatria do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a praticar o horário de trinta e cinco horas semanais, com efeitos a partir de 1 de Dezembro de 2004. (Isento de visto do Tribunal de Contas.)
 
 5 de Novembro de 2004. - O Administrador de Recursos Humanos, Luís Botelho.

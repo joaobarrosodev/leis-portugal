@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,10 +126,10 @@ Presidente - Professor-coordenador Válter Victorino Lemos, presidente do Instit
 
 Vogais:
 
-Prof. Doutor Rui Armando Gomes Santiago, professor auxiliar da Universidade de Aveiro.
+Prof. [nome], professor auxiliar da Universidade de Aveiro.
 
-Prof.ª Doutora Maria João Guardado Moreira, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Castelo Branco.
+Prof.ª [nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Castelo Branco.
 
-Prof. Doutor Luís Manuel Teixeira Souta, professor-adjunto do Instituto Politécnico de Setúbal.
+Prof. [nome], professor-adjunto do Instituto Politécnico de Setúbal.
 
 28 de Julho de 2004. - O Presidente, Válter Victorino Lemos.

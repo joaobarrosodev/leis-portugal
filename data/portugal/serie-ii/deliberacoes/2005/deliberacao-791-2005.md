@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Deliberação n.º 791/2005. - Por deliberação de 17 de Maio de 2005 do conselho directivo do Instituto da Segurança Social, I. P.:
 
-Mário dos Santos Ribeiro, operador de reprografia - nomeado definitivamente na categoria de assistente administrativo da carreira de assistente administrativo, por reclassificação, ao abrigo e nos termos do n.º 2 do artigo 7.º conjugado com o n.º 3 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], operador de reprografia - nomeado definitivamente na categoria de assistente administrativo da carreira de assistente administrativo, por reclassificação, ao abrigo e nos termos do n.º 2 do artigo 7.º conjugado com o n.º 3 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Maio de 2005. - O Director, José Joaquim Gonçalves Antunes.

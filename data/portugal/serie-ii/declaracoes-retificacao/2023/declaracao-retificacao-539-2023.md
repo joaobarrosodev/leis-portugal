@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:216187084:por
 title: Declaração de Retificação n.º 539/2023
 short_title: null
-summary: Retifica o Despacho n.º 6517/2023, de 30 de maio, que designa o licenciado Afonso Chuva Brás como técnico especialista
-  do Gabinete do Secretário de Estado Adjunto do Primeiro-Ministro
+summary: Retifica o Despacho n.º 6517/2023, de 30 de maio, que designa o licenciado [nome] como técnico especialista do Gabinete
+  do Secretário de Estado Adjunto do Primeiro-Ministro
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nos termos alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](htt
 
 ## ANEXO — Republicação do [Despacho n.º 6517/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6517-2023-214401969), de 16 de junho
 
-1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnico especialista do meu Gabinete o licenciado Afonso Chuva Brás.
+1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnico especialista do meu Gabinete o licenciado [nome].
 
 2 - O designado fica autorizado a exercer as atividades referidas na alínea a) do n.º 3 do artigo 7.º do referido decreto-lei.
 
@@ -121,28 +123,6 @@ Nos termos alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](htt
 
 Nota curricular
 
-Dados biográficos:
-
-Nome: Afonso Chuva Brás
-
-Habilitações e atividade académica:
-
-Licenciado em Direito, pela Faculdade de Direito da Universidade de Lisboa (em 2014). Mestrando em Direito e Ciência Jurídica, especialidade em Direito Constitucional, na Faculdade de Direito da Universidade de Lisboa (desde 2015);
-
-Assistente convidado da Faculdade de Direito da Universidade de Lisboa nas unidades curriculares de Direitos Fundamentais, Direito Internacional Público, Direito da União Europeia, Contencioso da União Europeia e Ciência Política (desde 2018);
-
-Assistente convidado do Instituto Superior de Economia e Gestão da Universidade de Lisboa na unidade curricular de Introdução ao Direito (desde 2017);
-
-Assistente convidado da Academia Militar de Lisboa na unidade curricular de Direito Internacional Humanitário e dos Conflitos Armados (desde 2022);
-
-Investigador Assistente no Centro de Investigação de Direito Público, do Instituto de Ciências Jurídico-Políticas da Faculdade de Direito da Universidade de Lisboa (desde 2015).
-
-Percurso profissional:
-
-Paralegal na Cardigos e Associados - Sociedade de Advogados (2014);
-
-Advogado estagiário na PLMJ - Sociedade de Advogados (2015);
-
-Adjunto do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros do XXI Governo Constitucional (2015 a 2019).
+[…]
 
 316676868

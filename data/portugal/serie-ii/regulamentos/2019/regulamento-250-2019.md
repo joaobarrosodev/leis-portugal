@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ As datas de calendarização são definidas anualmente pela comissão de acompan
 
 2 - Os participantes podem adicionar anexos (fotos, mapas, plantas de localização) à proposta, cujo conteúdo sirva de apoio à análise.
 
-3 - Os formulários de proposta, devidamente preenchidos, devem ser entregues no período definido para o efeito, na sede ou delegações da União de Freguesias de Faro (Sé e S. Pedro), via correio eletrónico para geral@uf-faro.pt ou através de correio postal, dirigido à União das Freguesias de Faro (Sé e São Pedro), para Rua Reitor Teixeira Guedes, n.º 2 - 8000-423 Faro.
+3 - Os formulários de proposta, devidamente preenchidos, devem ser entregues no período definido para o efeito, na sede ou delegações da União de Freguesias de Faro (Sé e S. Pedro), via correio eletrónico para geral@uf-faro.pt ou através de correio postal, dirigido à União das Freguesias de Faro (Sé e São Pedro), para Rua [morada] - [morada] Faro.
 
 ###### Artigo 7.º — Apreciação de Propostas
 
@@ -192,7 +194,7 @@ j) A proposta não deverá ser demasiado genérica ou muito abrangente, podendo 
 
 1 - Qualquer freguês anteriormente admitido à participação pode reclamar da lista provisória de projetos a votação, através do preenchimento de um formulário específico para o efeito, que estará disponível na sede e delegações da União de Freguesias de Faro (Sé e S. Pedro), assim como online, através do site www.uf-faro.pt.
 
-2 - Os formulários de reclamação devidamente preenchidos podem ser entregues no período definido para o efeito e entregues na sede ou delegações da União das Freguesias de Faro (Sé e S. Pedro), via correio eletrónico para geral@uf-faro.pt ou através de correio postal, dirigido à UFF, para Rua Reitor Teixeira Guedes, n.º 2 - 8000-423 Faro.
+2 - Os formulários de reclamação devidamente preenchidos podem ser entregues no período definido para o efeito e entregues na sede ou delegações da União das Freguesias de Faro (Sé e S. Pedro), via correio eletrónico para geral@uf-faro.pt ou através de correio postal, dirigido à UFF, para Rua [morada] - [morada] Faro.
 
 ###### Artigo 9.º — Votação dos Projetos
 

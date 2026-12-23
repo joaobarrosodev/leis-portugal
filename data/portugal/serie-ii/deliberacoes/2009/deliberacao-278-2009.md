@@ -4,7 +4,7 @@ id: pt:dre:1852636:por
 title: Deliberação n.º 278/2009
 short_title: null
 summary: Delegação de competências do conselho directivo no director da Unidade de Certificação e Reparação do Centro Nacional
-  de Protecção contra os Riscos Profissionais (CNPRP) António Pedro Pires
+  de Protecção contra os Riscos Profissionais (CNPRP) [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 278/2009
 
-1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, no artigo 25.º, n.º 3 dos respectivos estatutos, anexos à Portaria n.º 638/2007, de 30 de Maio, e na Deliberação n.º 174/2007, de 5 de Dezembro, o Conselho Directivo delega, com a faculdade de subdelegação, no mestre António Pedro Pires, Director da Unidade de Certificação e Reparação (UCR), a competência para, no alcance material e geográfico da sua actuação, e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do conselho directivo sobre a matéria, praticar os actos a seguir mencionados:
+1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, no artigo 25.º, n.º 3 dos respectivos estatutos, anexos à Portaria n.º 638/2007, de 30 de Maio, e na Deliberação n.º 174/2007, de 5 de Dezembro, o Conselho Directivo delega, com a faculdade de subdelegação, no mestre [nome], Director da Unidade de Certificação e Reparação (UCR), a competência para, no alcance material e geográfico da sua actuação, e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do conselho directivo sobre a matéria, praticar os actos a seguir mencionados:
 
 1.1 - Assinar a correspondência relacionada com assuntos de natureza urgente necessária ao normal funcionamento da respectiva unidade orgânica, incluindo a correspondência dirigida aos tribunais, com excepção da que for dirigida ao Presidente da República, à Assembleia da República, ao Governo e aos titulares destes órgãos de soberania, à Provedoria da Justiça e a outras entidades de idêntica ou superior posição na hierarquia do Estado, salvaguardando as situações de mero expediente ou de natureza urgente;
 

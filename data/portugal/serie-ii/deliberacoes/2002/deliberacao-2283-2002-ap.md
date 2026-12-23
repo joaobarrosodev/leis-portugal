@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2283/2002 - AP. - Por deliberação de 31 de Outubro de 2002 do conselho de administração do Hospital do Conce do Bracial:
 
-Andreia Filipa Sousa Santinhos, operadora de lavandaria, 1.º escalão, de nomeação definitiva do quadro de pessoal do Hospital do Conde do Bracial - nomeada, em comissão de serviço, pelo período probatório de um ano, mediante concurso, auxiliar de acção médica, 1.º escalão, do mesmo quadro de pessoal, convertendo-se a referida comissão de serviço automaticamente em definitiva, independentemente de quaisquer formalidades, no termo daquele período e ficando exonerada do lugar anterior. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], operadora de lavandaria, 1.º escalão, de nomeação definitiva do quadro de pessoal do Hospital do Conde do Bracial - nomeada, em comissão de serviço, pelo período probatório de um ano, mediante concurso, auxiliar de acção médica, 1.º escalão, do mesmo quadro de pessoal, convertendo-se a referida comissão de serviço automaticamente em definitiva, independentemente de quaisquer formalidades, no termo daquele período e ficando exonerada do lugar anterior. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 15 de Novembro de 2002. - A Administradora-Delegada, Mariana Raposo Correia.

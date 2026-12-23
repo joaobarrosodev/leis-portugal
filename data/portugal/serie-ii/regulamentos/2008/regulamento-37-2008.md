@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1288,7 +1290,7 @@ p) Exercer as demais funções que lhe forem cometidas por lei ou despacho.
 
 ###### Artigo 50.º — Serviço de Obras por Administração Directa
 
-Compete ao Sector de Obras por Administração Directa, no âmbito da Rede Viária e Infra-estruturas de saneamento Básico e Electricidade, Equipamentos Mecânicos e Redes Prediais, bem como no âmbito da Construção Civil, Carpintaria e Serralharia, designadamente:
+Compete ao Sector de Obras por Administração Directa, no âmbito da Rede Viária e Infra-estruturas de saneamento Básico e Electricidade, Equipamentos Mecânicos e Redes Prediais, bem como no âmbito da Construção Civil, [nome], designadamente:
 
 a) Promover a gestão e executar as obras por administração directa, exercendo o permanente controlo físico - financeiro;
 

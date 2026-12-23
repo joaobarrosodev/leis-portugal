@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 892/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Abril de 2000:
 
-Maria Arminda Amaro Monteiro, enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 17 de Maio de 2000.
+[nome], enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 17 de Maio de 2000.
 
 8 de Maio de 2000. - A Administradora-Delegada, Teresa Sustelo.

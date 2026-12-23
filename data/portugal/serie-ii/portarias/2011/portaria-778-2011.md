@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 3 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente da Arma de Engenharia e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 17537103, Luís Filipe Costa dos Santos Neves - 14,31
+Tenente aluno [número], [nome] - 14,31
 
-Tenente aluno 09365902, Ana Rita Letra Macedo Marques - 13,93
+Tenente aluno [número], [nome] - 13,93
 
-Tenente aluno 01157904, Raquel Sofia de Brito Lima e Rebelo da Costa - 13,92
+Tenente aluno [número], [nome] - 13,92
 
-Tenente aluno 12654503, Pedro Miguel Campos Coelho - 13,90
+Tenente aluno [número], [nome] - 13,90
 
-Tenente aluno 14425103, Tiago Miguel Albano Flambó - 13,37
+Tenente aluno [número], [nome] - 13,37
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2009.
 

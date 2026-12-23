@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Deliberação n.º 151/2006
 
-Deliberação n.º 151/2006. - Ao abrigo do disposto no n.º 2 do artigo 20.º do [Decreto-Lei n.º 549/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/549-1999-633296), de 14 de Dezembro, e nos artigos 35.º e 37.º do Código do Procedimento Administrativo, o conselho administrativo da Inspecção-Geral do Ambiente delega na directora dos Serviços Administrativos e Financeiros, licenciada Ana Maria Pereira Carvalho Veríssimo, as suas competências em matéria de realização da despesa, até ao limite de Euro 10 000.
+Deliberação n.º 151/2006. - Ao abrigo do disposto no n.º 2 do artigo 20.º do [Decreto-Lei n.º 549/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/549-1999-633296), de 14 de Dezembro, e nos artigos 35.º e 37.º do Código do Procedimento Administrativo, o conselho administrativo da Inspecção-Geral do Ambiente delega na directora dos Serviços Administrativos e Financeiros, licenciada [nome], as suas competências em matéria de realização da despesa, até ao limite de Euro 10 000.
 
 A presente deliberação produz efeitos a partir da presente data, considerando-se, porém, ratificados todos os actos que no âmbito dos poderes delegados tenham entretanto sido praticados.
 
-12 de Dezembro de 2005. - O Conselho Administrativo: António João Sequeira Ribeiro, inspector-geral - Leonor Moreira Cartaxo, subinspectora-geral - Ana Maria Pereira Carvalho Veríssimo, directora dos Serviços Administrativos e Financeiros.
+12 de Dezembro de 2005. - O Conselho Administrativo: [nome], inspector-geral - [nome], subinspectora-geral - [nome], directora dos Serviços Administrativos e Financeiros.

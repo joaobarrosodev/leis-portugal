@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,19 +120,19 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Nomear presidente do conselho de administração do Instituto de Estradas de Portugal - IEP o engenheiro Pedro Eduardo Passos da Cunha Serra.
+1.º Nomear presidente do conselho de administração do Instituto de Estradas de Portugal - IEP o engenheiro [nome].
 
-2.º Nomear vogais do conselho de administração do Instituto de Estradas de Portugal - IEP o engenheiro Artur Pato Mendes de Magalhães e o licenciado Álvaro Jaime Neves da Silva.
+2.º Nomear vogais do conselho de administração do Instituto de Estradas de Portugal - IEP o engenheiro [nome] e o licenciado [nome].
 
-3.º Nomear vice-presidente do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o engenheiro José Alberto Alves Nunes do Valle.
+3.º Nomear vice-presidente do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o engenheiro [nome].
 
-4.º Nomear o vogal executivo do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o licenciado Álvaro Jaime Neves da Silva.
+4.º Nomear o vogal executivo do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o licenciado [nome].
 
-5.º Nomear administrador-delegado do Instituto para a Construção Rodoviária - ICOR o engenheiro Artur Pato Mendes de Magalhães.
+5.º Nomear administrador-delegado do Instituto para a Construção Rodoviária - ICOR o engenheiro [nome].
 
-6.º Os ora nomeados engenheiro Pedro Eduardo Passos da Cunha Serra, engenheiro Artur Pato Mendes de Magalhães e licenciado Álvaro Jaime Neves da Silva exercem as suas funções em regime de acumulação, nos termos do artigo 7.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e da [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto, auferindo por esse facto uma remuneração adicional a fixar por despacho conjunto dos Ministros das Finanças e do Equipamento Social.
+6.º Os ora nomeados engenheiro [nome], engenheiro [nome] e licenciado [nome] exercem as suas funções em regime de acumulação, nos termos do artigo 7.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e da [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto, auferindo por esse facto uma remuneração adicional a fixar por despacho conjunto dos Ministros das Finanças e do Equipamento Social.
 
-7.º Para os efeitos dos números anteriores, são requisitados o engenheiro Artur Pato Mendes de Magalhães e o licenciado Álvaro Jaime Neves da Silva, respectivamente, ao Instituto Português do Património Arquitectónico e ao Conselho Económico e Social.
+7.º Para os efeitos dos números anteriores, são requisitados o engenheiro [nome] e o licenciado [nome], respectivamente, ao Instituto Português do Património Arquitectónico e ao Conselho Económico e Social.
 
 8.º A presente resolução produz efeitos a partir de 15 de Março de 2001.
 

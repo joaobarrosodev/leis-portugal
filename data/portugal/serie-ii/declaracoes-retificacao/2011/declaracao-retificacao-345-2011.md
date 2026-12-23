@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,35 +93,35 @@ Para os devidos efeitos, faz-se pública a rectificação a seguir indicada, ref
 
 Referência B, onde se lê, no artigo 21.º, composição do júri:
 
-«Presidente - Maria Eugénia Vasques Lopes Sargento Grilo, chefe da Divisão Administrativa e Financeira.
+«Presidente - [nome], chefe da Divisão Administrativa e Financeira.
 
 Vogais efectivos:
 
-Emanuel Ferreira Rocha Pontes, técnico de informática dos Serviços Municipalizados da Câmara Municipal da Caldas da Rainha, que substitui o presidente nas suas faltas e impedimentos.
+[nome], técnico de informática dos Serviços Municipalizados da Câmara Municipal da Caldas da Rainha, que substitui o presidente nas suas faltas e impedimentos.
 
-João Paulo Neves Marques Paulo, técnico superior.
+[nome], técnico superior.
 
 Vogais suplentes:
 
-Jacinta Maria Marques Paulo, técnica de informática.
+[nome], técnica de informática.
 
-Maria de Lurdes dos Santos Susano Carvalho, técnica superior.»
+[nome], técnica superior.»
 
 deve ler-se:
 
-«Presidente - Dr.ª Susana Maria Soares Laranjeira Nobre, técnica superior do Munícipio de Óbidos.
+«Presidente - Dr.ª [nome], técnica superior do Munícipio de Óbidos.
 
 Vogais efectivos:
 
-José Emanuel Malvar Rodrigues Ferreira, que substitui o presidente nas suas faltas e impedimentos.
+[nome], que substitui o presidente nas suas faltas e impedimentos.
 
-João Paulo Neves Marques Paulo, técnico superior.
+[nome], técnico superior.
 
 Vogais suplentes:
 
-Maria de Lurdes dos Santos Susano Carvalho, técnica superior.
+[nome], técnica superior.
 
-Maria Eugénia Vasques Lopes Sargento Grilo, chefe da Divisão Administrativa e Financeira.»
+[nome], chefe da Divisão Administrativa e Financeira.»
 
 28 de Janeiro de 2011. - O Presidente da Câmara, Dr. Fernando José da Costa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Ao abrigo dos n.os 1 e 2 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de dezembro, o Conselho de Administração delibera proceder à alteração do n.º 11 da deliberação do Conselho de Administração n.º 810/2012, publicada na 2.ª série do Diário da República n.º 117, de 19 de junho de 2012, que passa a ter a seguinte redação:
 
-11 - Autorizar o vogal do conselho de administração, Prof. Doutor Helder Ferreira Vasconcelos, a:
+11 - Autorizar o vogal do conselho de administração, Prof. [nome], a:
 
 a) Subdelegar na Diretora de Informação e Consumidores (DIC) os poderes para autorizar o registo de utilizadores de estações do serviço de rádio pessoal - banda do cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de março, com as alterações subsequentes, bem como para autorizar a emissão de certificados de exame do serviço de amador, nos termos do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de março, com as alterações subsequentes, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -611,7 +613,7 @@ Tedos = 0,201 × (18,03 + 5,44) = 4,717 ≈ 4,80 €
 
 = TT = 4,80 + (30,53 × 1,50 h) = 50,595 ≈ 50,00 €
 
-2.4 - Colocação de Pedra Tumular:
+2.4 - Colocação de [nome]:
 
 = TT = Tedos + SC × tme
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 158/2026
 
-Considerando ter cessado funções, a seu pedido, a Vogal do Conselho Diretivo, Maria da Luz Rodrigues António, em 31 de janeiro último;
+Considerando ter cessado funções, a seu pedido, a Vogal do Conselho Diretivo, [nome], em 31 de janeiro último;
 
 Considerando o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), nos artigos 21.º, números 1, 2 e 6 e 38.º, números 2 e 3 da Lei-Quadro dos Institutos Públicos aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ainda o [Decreto-Lei n.º 236/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2012-191561), de 31 de outubro, que aprovou a orgânica do Instituto da Mobilidade e dos Transportes, I. P., (IMT, I. P.) alterado e republicado pelo [Decreto-Lei n.º 77/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2014-25344767), de 14 de maio e a Portaria n.º 209/2015, de 16 de julho que aprovou os Estatutos do IMT, I. P., o Conselho Diretivo do IMT, I. P., delibera:
 
@@ -121,7 +123,7 @@ f) Gabinete de Assessoria Técnica e;
 
 g) Gabinete de Auditoria Interna.
 
-1.2 - Vogal do Conselho Diretivo, Dr. Pedro Miguel Guerreiro da Silva:
+1.2 - Vogal do Conselho Diretivo, Dr. [nome]:
 
 a) Direção de Serviços de Regulamentação Jurídico-Económica, à exceção do Departamento de Regulamentação e Licenciamento de Atividades Marítimo-Portuárias;
 

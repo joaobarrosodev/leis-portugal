@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ i) Gabinete de Comunicação;
 
 j) Gabinete de Sistemas e Tecnologias de Informação.
 
-2 - Ao Vogal do Conselho Diretivo, Dr. António Pedro Pinto Machado de Eça Pinheiro, fica atribuída a responsabilidade de coordenação e gestão para decidir os assuntos relacionados às áreas dos seguintes departamentos, unidades orgânicas e áreas funcionais:
+2 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão para decidir os assuntos relacionados às áreas dos seguintes departamentos, unidades orgânicas e áreas funcionais:
 
 a) Departamento de Gestão de Recursos Humanos;
 
@@ -167,7 +169,7 @@ h) Gabinete de Gestão de Instalações e Equipamentos;
 
 i) Gabinete de Controlo Interno.
 
-3 - Delegar e subdelegar sem prejuízo do disposto em lei especial, no Presidente do Conselho Diretivo Dr. Luís Mendes Cabral e no Vogal do Conselho Diretivo Dr. António Pedro Pinto Machado de Eça Pinheiro, as competências para a prática dos seguintes atos relativos à gestão recursos humanos, financeiros, patrimoniais e jurídicos no âmbito das áreas que lhe estão atribuídas no ponto 1 e 2 da presente deliberação:
+3 - Delegar e subdelegar sem prejuízo do disposto em lei especial, no Presidente do Conselho Diretivo Dr. Luís Mendes Cabral e no Vogal do Conselho Diretivo Dr. [nome], as competências para a prática dos seguintes atos relativos à gestão recursos humanos, financeiros, patrimoniais e jurídicos no âmbito das áreas que lhe estão atribuídas no ponto 1 e 2 da presente deliberação:
 
 a) Autorizar o gozo de férias anteriores à aprovação do plano anual, bem como e a acumulação parcial com as férias do ano seguinte, nos casos em que tal competência não seja do dirigente intermédio;
 
@@ -187,7 +189,7 @@ h) Praticar todos os atos respeitantes à realização de horas suplementares e 
 
 i) Autorizar a inscrição e participação dos trabalhadores em funções públicas em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que ocorram fora do território nacional, incluindo os destinados a assegurar a presença portuguesa em quaisquer reuniões ou instâncias de âmbito europeu, do Conselho da Europa, da Organização Mundial da Saúde, da Comunidade dos Países de Língua Portuguesa e da Cimeira Ibero -Americana, nos termos da legislação aplicável e com observância do disposto no Despacho n.º 6411/2015, de 29 de maio, publicado no Diário da República, 2.ª série, n.º 11, de 9 de junho de 2015;
 
-j) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos do INEM, aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no Diário da República, 2.ª série, n.º 142, de 25 de julho;
+j) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos [nome], aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no Diário da República, 2.ª série, n.º 142, de 25 de julho;
 
 k) Autorizar a utilização de veículo próprio em serviço oficial, nos termos legalmente permitidos;
 
@@ -207,7 +209,7 @@ d) Emitir as certidões e declarações solicitadas da informação detida pelo 
 
 e) Autorizar a passagem de certidões de documentos que contenham matéria confidencial e quando não haja interesse direto do requerente.
 
-5 - Delegar e subdelegar sem prejuízo do disposto em lei especial, ao Vogal do Conselho Diretivo do INEM, I. P., Dr. António Pedro Pinto Machado de Eça Pinheiro, as competências para a prática dos seguintes atos relativos a todas as áreas no âmbito à gestão de recursos humanos, financeiros e patrimoniais:
+5 - Delegar e subdelegar sem prejuízo do disposto em lei especial, ao Vogal do Conselho Diretivo do INEM, I. P., Dr. [nome], as competências para a prática dos seguintes atos relativos a todas as áreas no âmbito à gestão de recursos humanos, financeiros e patrimoniais:
 
 a) Autorizar o exercício de funções a tempo parcial, o exercício de funções na modalidade de isenção de horário de trabalho e pedidos de dispensa para amamentação ou aleitação, e demais atos no âmbito da proteção na parentalidade;
 

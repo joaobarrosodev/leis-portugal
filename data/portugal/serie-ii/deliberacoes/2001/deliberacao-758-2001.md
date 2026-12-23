@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 758/2001
 
-Deliberação n.º 758/2001. - Por deliberação de 1 de Março de 2001, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Biclin, solução injectável, 125 mg/ml, consubstanciado no n.º 8438853, cujo titular era a firma Bristol-Myers Squibb Farmacêutica Portuguesa, Lda.
+Deliberação n.º 758/2001. - Por deliberação de 1 de Março de 2001, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Biclin, solução injectável, 125 mg/ml, consubstanciado no n.º [número], cujo titular era a firma [nome], Lda.
 
 A referida deliberação enferma contudo um erro, dado que o número de registo relativo àquele medicamento é o 8438846.
 

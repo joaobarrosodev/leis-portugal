@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Deliberação n.º 501/2004. - Considerando que a Comissão Europeia proferiu a 
 
 Considerando ainda que durante o procedimento de arbitragem foi alterado o nome do titular nacional das autorizações de introdução no mercado constantes do referido anexo I para Sandoz, GmbH;
 
-Considerando também que durante o procedimento de arbitragem foi alterado o nome do medicamento para Lisinopril Sandoz, 5 mg, comprimidos, e Lisinopril Sandoz, 20 mg, comprimidos:
+Considerando também que durante o procedimento de arbitragem foi alterado o nome do medicamento para [nome], 5 mg, comprimidos, e [nome], 20 mg, comprimidos:
 
 O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera o seguinte:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 698/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 16 de Janeiro de 2002:
 
-Helena Maria Sampaio Cunha - ratificada a celebração do contrato de trabalho a termo certo com este Hospital, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, eventualmente renovável por um único e igual período, com início em 26 de Novembro de 2001, para exercer funções correspondentes à categoria de auxiliar de acção médica.
+[nome] - ratificada a celebração do contrato de trabalho a termo certo com este Hospital, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, eventualmente renovável por um único e igual período, com início em 26 de Novembro de 2001, para exercer funções correspondentes à categoria de auxiliar de acção médica.
 
 18 de Fevereiro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

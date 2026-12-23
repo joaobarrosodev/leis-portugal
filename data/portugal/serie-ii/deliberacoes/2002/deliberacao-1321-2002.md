@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1321/2002. - Devidamente homologada por deliberação de 31 de Julho de 2002 do conselho de administração da Unidade Local de Saúde de Matosinhos, publica-se, para os devidos efeitos, a classificação final do internato complementar de medicina interna (época de Julho) da seguinte médica:
 
-Iva Castorina Teixeira e Castro Guimarães - 18,7 valores. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - 18,7 valores. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Julho de 2002. - O Vogal Executivo, Pedro Esteves.

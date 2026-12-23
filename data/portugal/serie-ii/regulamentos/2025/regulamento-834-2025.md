@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -305,7 +307,7 @@ As competências da Câmara Municipal, previstas no presente Regulamento, consid
 
 2 - O Município de Odivelas poderá proceder à recolha de imagens para acervo do seu Arquivo Histórico.
 
-3 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada 2675-432 Odivelas.
+3 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso, Urbanização [morada] Odivelas.
 
 4 - Os dados pessoais são recolhidos pelo Município de Odivelas para efeitos de inscrição e destinam-se a fins estatísticos, de acordo com os artigos do presente Regulamento e ao abrigo da legislação referida no seu Preâmbulo.
 

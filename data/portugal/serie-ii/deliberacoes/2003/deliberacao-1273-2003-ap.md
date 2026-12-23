@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1273/2003 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Baião:
 
-Amélia Maria Oliveira Costa Rocha - início em 17 de Março de 2003.
+[nome] - início em 17 de Março de 2003.
 
 Centro de Saúde de Campanhã:
 
-Maria Alexandra Rocha Cruz - início em 10 de Março de 2003.
+[nome] - início em 10 de Março de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Maria Esperança Martins Ribeiro Moreira - início em 3 de Março de 2003.
+[nome] - início em 3 de Março de 2003.
 
 Centro de Saúde de Rio Tinto:
 
-Maria Dores Oliveira Martins - início em 5 de Março de 2003.
+[nome] - início em 5 de Março de 2003.
 
 Centro de Saúde de Soares dos Reis:
 
-Beatriz Silva Ferreira Costa - início em 17 de Março de 2003.
+[nome] - início em 17 de Março de 2003.
 
 3 de Setembro de 2003. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

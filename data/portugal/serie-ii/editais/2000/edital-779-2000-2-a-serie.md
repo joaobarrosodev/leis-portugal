@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,15 +156,15 @@ Presidente - Maria Adelaide Morgado Ferreira, professora-coordenadora da Escola 
 
 Vogais efectivos:
 
-Aníbal Custódio dos Santos, director da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], director da Escola Superior de Enfermagem do Dr. [nome].
 
-José Barroco Correia, presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
+[nome], presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
 
-Maria Manuela de Sousa e Alvim Montezuma de Carvalho, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogal suplente:
 
-Daniel Marques da Silva, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
 17 - No caso de impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

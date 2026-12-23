@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,9 +126,9 @@ Dr. Basílio Horta, na qualidade de Presidente da Câmara Municipal de Sintra;
 
 Pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Dr. Jorge Alves Pereira, na qualidade de vice-presidente em representação da Presidente;
+Dr. [nome], na qualidade de vice-presidente em representação da Presidente;
 
-Dr. José Carlos Fragoso, na qualidade de dirigente mandatado pela Direção.
+Dr. [nome], na qualidade de dirigente mandatado pela Direção.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -630,9 +632,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Jorge Alves Pereira, na qualidade de vice-presidente em representação da Presidente;
+[nome], na qualidade de vice-presidente em representação da Presidente;
 
-José Carlos Fragoso, na qualidade de dirigente mandatado pela Direção.
+[nome], na qualidade de dirigente mandatado pela Direção.
 
 Depositado em 30 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 175/2016, a fls. 28 do Livro n.º 2.
 

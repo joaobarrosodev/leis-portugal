@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Edital n.º 91/2001 (2.ª série) - AP. - Maria Amélia Macedo Antunes, presidente da Câmara Municipal do Montijo:
 
-Torna público, que por deliberação tomada em reunião do executivo municipal de 31 de Janeiro do ano em curso titulada pela proposta n.º 3373/01 foi aprovado ampliar a área de intervenção do Plano de Pormenor a que se refere a deliberação camarária de 21 de Junho de 2000 (proposta n.º 2614/00) no sentido de nele ficar incluída a propriedade que lhe é contígua com a área de 48 200 m2 perfazendo o total de 212 856 m2, a qual confronta do norte com Alberto Jorge de Araújo Lopes, do sul com José Júlio Almeida Nicolau, João Augusto Celestino Soares Moreira Rato e EN4, do nascente com Rua do Infante D. Francisco e EM 502 e do poente com Alberto Jorge de Araújo Lopes e António Silva Amaro Júnior.
+Torna público, que por deliberação tomada em reunião do executivo municipal de 31 de Janeiro do ano em curso titulada pela proposta n.º 3373/01 foi aprovado ampliar a área de intervenção do Plano de Pormenor a que se refere a deliberação camarária de 21 de Junho de 2000 (proposta n.º 2614/00) no sentido de nele ficar incluída a propriedade que lhe é contígua com a área de 48 200 m2 perfazendo o total de 212 856 m2, a qual confronta do norte com [nome], do sul com [nome], [nome] e EN4, do nascente com Rua [morada] e do poente com [nome].
 
 Mais torna público que se irá dar a devida publicidade no Diário da República e através da comunicação social bem como conhecimento à Comissão de Coordenação da Região de Lisboa e Vale do Tejo (CCRLVT) para os efeitos previstos no artigo 74.º, n.º 1, e 75.º, n.º 7, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro.
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, José António Monteiro da Cunha, director do Departamento Administrativo e Financeiro, o subscrevo.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevo.
 
 6 de Fevereiro de 2001. - A Presidente da Câmara, Maria Amélia Antunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 113/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 09 de abril de 2015, o Mestre Florestal Principal n.º 1985065 Elmano Duarte Freitas Silva, do Comando Territorial da Guarda, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Assiduidade Grau Cobre com que foi agraciado pela Liga dos Bombeiros Portugueses.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 09 de abril de 2015, o Mestre Florestal Principal n.º [número] [nome], do Comando Territorial da Guarda, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Assiduidade Grau Cobre com que foi agraciado pela Liga dos Bombeiros Portugueses.
 
 22 de abril de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, tenente-coronel.
 

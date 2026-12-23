@@ -4,7 +4,7 @@ id: pt:dre:1224561:por
 title: Declaração de Rectificação n.º 699/2010
 short_title: null
 summary: Rectifica o aviso n.º 6641/2010 - lista nominativa do pessoal que cessou funções por motivo de aposentação no Agrupamento
-  de Escolas Nadir Afonso
+  de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 699/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 6641/2010, inserto no Diário da República, 2.ª série, n.º 63, de 31 de Março de 2010, lista nominativa do pessoal do Agrupamento de Escolas Nadir Afonso cuja relação jurídica de emprego pública cessou por motivo de aposentação no ano de 2009, rectifica-se que, na coluna «Índice», relativamente ao professor Rui Morais Queirós, onde se lê «340» deve ler-se «299».
+Por ter sido publicado com inexactidão o aviso n.º 6641/2010, inserto no Diário da República, 2.ª série, n.º 63, de 31 de Março de 2010, lista nominativa do pessoal do Agrupamento de Escolas [nome] cuja relação jurídica de emprego pública cessou por motivo de aposentação no ano de 2009, rectifica-se que, na coluna «Índice», relativamente ao professor [nome], onde se lê «340» deve ler-se «299».
 
 1 de Abril de 2010. - O Director, Joaquim Tomaz.
 

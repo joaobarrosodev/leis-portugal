@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1777/2003. - Por deliberações do conselho de administraçã
 
 De 9 de Setembro de 2003:
 
-Ana Cristina Vicente Seabra Cardoso Teles, assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2003, pelo período de um ano.
+[nome], assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Novembro de 2003, pelo período de um ano.
 
 De 30 de Outubro de 2003:
 
-Jacinto Malva Oliveira, enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Novembro de 2003, pelo período de seis meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Novembro de 2003, pelo período de seis meses.
 
 De 3 de Novembro de 2003:
 
-Maria do Carmo Pereirinha Vaz Flores, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Novembro de 2003, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Novembro de 2003, pelo período de seis meses.
 
 11 de Novembro de 2003. - O Administrador Hospitalar, Carlos Gante.

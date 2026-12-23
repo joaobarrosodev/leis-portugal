@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 389/2006 - AP. - Por despacho da vogal executiva da administração de 23 de Dezembro de 2005:
 
-Paulo Jorge Rodrigues Marques Pereira, técnico de diagnóstico e terapêutica principal de radiologia, do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, nos termos do n.º 1 e do n.º 2 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, de 1 de Fevereiro a 31 de Julho de 2006. (Isento de visto do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica principal de radiologia, do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, nos termos do n.º 1 e do n.º 2 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, de 1 de Fevereiro a 31 de Julho de 2006. (Isento de visto do Tribunal de Contas.)
 
 16 de Março de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

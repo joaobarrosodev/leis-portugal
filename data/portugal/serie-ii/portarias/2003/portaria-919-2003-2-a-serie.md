@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 919/2003 (2.ª série)
 
-Portaria n.º 919/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o capitão TODCI (038736-D) António José Freire Lopes dos Santos para o cargo GO GBX 046 Surveillance Control Officer da NAEW&CF E-3A Component, em Geilenkirchen, Alemanha, em substituição do capitão TODCI (042141-D) Fernando Manuel Pinto Duarte, que fica exonerado do referido cargo.
+Portaria n.º 919/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o capitão TODCI ([número]) [nome] para o cargo GO GBX 046 Surveillance Control Officer da NAEW&CF E-3A Component, em Geilenkirchen, Alemanha, em substituição do capitão TODCI ([número]) [nome], que fica exonerado do referido cargo.
 
 A presente portaria produz efeitos a partir de 1 de Maio de 2003.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Assim, nos termos do disposto na alínea g) do artigo 7.º do [Decreto-Lei n.º 
 
 O projeto do presente Regulamento foi aprovado por despacho do Conselho de Administração da Docapesca - Portos e Lotas, S. A., de 31 de março de 2026, e submetido a consulta pública, nos termos do disposto do n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, [Aviso (extrato) n.º 7893/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/7893-2026-1082860265) - Diário da República n.º 68, Série II de 8 de abril de 2026.
 
-28 de maio de 2026. - O Conselho de Administração da Docapesca - Portos e Lotas, S. A.: Dr. Afonso Gonçalves da Silva Oliveira, presidente - Dr.ª Isabel Maria Ribeiro Tavares Esteves, vogal - Dr.ª Márcia Isabel Duarte Passos Resende - vogal.
+28 de maio de 2026. - O Conselho de Administração da Docapesca - Portos e Lotas, S. A.: Dr. Afonso Gonçalves da Silva Oliveira, presidente - Dr.ª Isabel Maria Ribeiro Tavares Esteves, vogal - Dr.ª [nome] - vogal.
 
 Regulamento Específico de Tarifas - 2026
 
@@ -910,7 +912,7 @@ Pórtico Auto Rolante
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1128773831/1129049738.png) |
 | --- |
 
-Grua Móvel (Portos de Peniche e Nazaré) €/ h
+Grua Móvel (Portos de [nome]) €/ h
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1128773831/1129049739.png) |
 | --- |
@@ -964,7 +966,7 @@ Tv - Tempo total de ocupação em dias indivisíveis
 
 a) TUP - Tarifa de Uso de Porto em avença, por embarcação, nos termos do artigo 36.º;
 
-3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de Peniche e Nazaré, a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora x Boca da Embarcação).
+3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de [nome], a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora x Boca da Embarcação).
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1128773831/1129049743.png) |
 | --- |
@@ -1024,7 +1026,7 @@ Ingressos
 
 ###### Artigo 46.º — Tarifa de Utilização de Infraestruturas - Núcleo de Recreio
 
-1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “Marina da Ribeira”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
+1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “[nome]”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
 
 2 - Às embarcações estacionadas, pela gestão de resíduos, é devida a taxa de 9,00€/ano.
 
@@ -1279,7 +1281,7 @@ Tarifa de Disponibilidade
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1128773831/1129049773.png) |
 | --- |
 
-8 - Pela prestação do serviço de recolha e gestão de resíduos serão devidas as seguintes taxas nos Portos da Nazaré e Peniche, em Euros, calculadas mensalmente em função dos m³ de água consumida doce e salgada:
+8 - Pela prestação do serviço de recolha e gestão de resíduos serão devidas as seguintes taxas nos Portos da [nome], em Euros, calculadas mensalmente em função dos m³ de água consumida doce e salgada:
 
 Recolha de Lixo
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ a) Presencialmente, nos polos de atendimento da União das Freguesias de Vila No
 
 b) Por correio eletrónico, através do endereço geral@uf-famalicaoecalendario.pt;
 
-c) Por telefone, para os seguintes contactos: 252 322 066/252 320 953.
+c) Por telefone, para os seguintes contactos: [número]/[número].
 
 3 - Os pedidos devem ser realizados com a maior antecedência possível e, em todo o caso, com pelo menos 48 horas de antecedência em relação à data da deslocação.
 
@@ -331,7 +333,7 @@ a) Cumprir as regras estabelecidas no presente regulamento, respeitando a organi
 
 b) Prestar informações verdadeiras, corretas, completas e atualizadas, necessárias à correta prestação do serviço;
 
-c) Informar, com a maior brevidade possível, em caso de desmarcação, o polo onde agendou a deslocação ou através do contacto telefónico para o 252 322 066/252 322 641;
+c) Informar, com a maior brevidade possível, em caso de desmarcação, o polo onde agendou a deslocação ou através do contacto telefónico para o [número]/252 322 641;
 
 d) Comunicar à União das Freguesias de Vila Nova de Famalicão e Calendário qualquer alteração aos dados fornecidos aquando da inscrição;
 

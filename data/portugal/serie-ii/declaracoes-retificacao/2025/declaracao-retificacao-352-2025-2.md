@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 3703/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3703-2025-906543125), publicado no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2025, retifica-se que, a p. 41, onde se lê «Maria Madalena Gomes Soares, assistente operacional,» deve ler-se «Maria Madalena Gomes Soares, assistente técnica,».
+Por ter saído com inexatidão o [Aviso n.º 3703/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3703-2025-906543125), publicado no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2025, retifica-se que, a p. 41, onde se lê «[nome], assistente operacional,» deve ler-se «[nome], assistente técnica,».
 
 2025-03-31. - O Diretor Central, Vasco Sérgio Costa.
 

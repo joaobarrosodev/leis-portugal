@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1208036:por
 title: Deliberação n.º 513/2007
 short_title: null
-summary: Nomeação da assistente graduada de psiquiatria Sara Miguel da Cunha Mariano
+summary: Nomeação da assistente graduada de psiquiatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 513/2007
 
-Por deliberação do conselho de administração de 21 de Fevereiro de 2007, foi Sara Miguel da Cunha Mariano, assistente de psiquiatria, nomeada definitivamente, precedendo concurso, assistente graduada de psiquiatria do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 21 de Fevereiro de 2007, foi [nome], assistente de psiquiatria, nomeada definitivamente, precedendo concurso, assistente graduada de psiquiatria do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

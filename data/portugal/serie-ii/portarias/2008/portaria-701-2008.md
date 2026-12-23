@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:757733:por
 title: Portaria n.º 701/2008
 short_title: null
-summary: Promoção ao posto de capitão-de-mar-e-guerra da classe de médicos navais Mário Francisco Candosa Dias da Fonseca
+summary: Promoção ao posto de capitão-de-mar-e-guerra da classe de médicos navais [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Médicos Navais:
 
-10983 Mário Francisco Candosa Dias da Fonseca
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Janeiro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, por alteração do quadro especial aprovado pelo despacho do ALM CEMA n.º 09/08, de 25MAR08, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 10483 capitão-de-mar-e-guerra da classe de Médicos Navais Luís António de Medeiros Ramos.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Médicos Navais [nome].
 
 21 de Julho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

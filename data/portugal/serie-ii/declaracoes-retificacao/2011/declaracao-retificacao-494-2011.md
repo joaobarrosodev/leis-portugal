@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 494/2011
 
-Para os devidos efeitos, rectifica-se a lista unitária de ordenação final homologada, publicada no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, através do aviso n.º 4537/2011, pelo que onde se lê «Maria Joana de Almeida Azevedo Santos Rodrigues» deve ler-se «Maria Joana Santos de Almeida Azevedo Rodrigues».
+Para os devidos efeitos, rectifica-se a lista unitária de ordenação final homologada, publicada no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, através do aviso n.º 4537/2011, pelo que onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Fevereiro de 2011. - O Presidente, Humberto Meirinhos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Portaria n.º 1692/2000 (2.ª série)
 
-Portaria n.º 1692/2000 (2.ª série). - No âmbito legal de aplicação do [Decreto-Lei n.º 407-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-a-1975-668330), de 30 de Julho, foi nacionalizado o prédio rústico denominado "Panasqueira", com 1512,5750 ha, sito na freguesia de Figueira de Cavaleiros do município de Ferreira do Alentejo e inscrito na matriz cadastral sob o artigo 1 da secção BB1.
+Portaria n.º 1692/2000 (2.ª série). - No âmbito legal de aplicação do [Decreto-Lei n.º 407-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-a-1975-668330), de 30 de Julho, foi nacionalizado o prédio rústico denominado "Panasqueira", com 1512,5750 ha, sito na freguesia de Figueira de Cavaleiros do município de Ferreira do Alentejo e inscrito na matriz cadastral sob o artigo [número] da secção BB[número].
 
-Oportunamente vieram Maria da luz Alves de Aires Mateus Pablo e Susana Maria Mateus Pablo de Almeida Capela, duas das anteriores proprietárias do prédio, requerer, nos termos e para os efeitos do disposto no n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, a reversão de 114,1740 ha do mesmo, com fundamento na circunstância de se encontrarem na posse de seus anteriores titulares.
+Oportunamente vieram [nome] da luz [nome], duas das anteriores proprietárias do prédio, requerer, nos termos e para os efeitos do disposto no n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, a reversão de 114,1740 ha do mesmo, com fundamento na circunstância de se encontrarem na posse de seus anteriores titulares.
 
-Consultados os serviços localmente competentes, verificou-se que os anteriores proprietários José Manuel Aires Mateus e José Manuel da Costa Aires Mateus têm já desde há vários anos exercido a posse da supra-referida área.
+Consultados os serviços localmente competentes, verificou-se que os anteriores proprietários [nome] têm já desde há vários anos exercido a posse da supra-referida área.
 
 Constatou-se, pois, que se encontram reunidos os requisitos e pressupostos legalmente exigidos para a reversão pedida, não obstante a posse se reportar a apenas dois dos anteriores titulares do prédio, sabendo que todos eles recuperam, na proporção das respectivas quotas, a titularidade desta área.
 

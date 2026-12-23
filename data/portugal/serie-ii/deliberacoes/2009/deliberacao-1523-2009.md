@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Aprovação do projecto de execução, caderno de encargos, convite, lista de em
 
 Depois de estudado o assunto, em reunião ordinária de 08.05.2009, ficou deliberado por unanimidade aprovar em minuta, para efeitos de execução imediata, o seguinte:
 
-"Na sequência da Proposta de enquadramento da empreitada de "Centro Escolar de Barqueiros" no âmbito do eixo prioritário "Modernização do Parque Escolar", expressa na informação n.º 20-09-DO-JMA, datada de 05.05.2009, com vista à execução da referida empreitada, é de todo conveniente a abertura de um procedimento por ajuste directo, com base no n.º 2 do artigo 1.º, conjugado com o n.º 1, do artigo 5.º, ambos do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, com um preço base de 1.265.825,79 (euro) (um milhão, duzentos e sessenta e cinco mil, oitocentos e vinte e cinco euros e setenta e nove cêntimos), acrescido de IVA, e um prazo de execução de dezasseis meses.
+"Na sequência da Proposta de enquadramento da empreitada de "Centro Escolar de Barqueiros" no âmbito do eixo prioritário "Modernização do Parque Escolar", expressa na informação n.º [número]-JMA, datada de 05.05.2009, com vista à execução da referida empreitada, é de todo conveniente a abertura de um procedimento por ajuste directo, com base no n.º 2 do artigo 1.º, conjugado com o n.º 1, do artigo 5.º, ambos do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, com um preço base de 1.265.825,79 (euro) (um milhão, duzentos e sessenta e cinco mil, oitocentos e vinte e cinco euros e setenta e nove cêntimos), acrescido de IVA, e um prazo de execução de dezasseis meses.
 
 Neste sentido propõe-se que a Exma. Câmara delibere:
 
@@ -104,7 +106,7 @@ Neste sentido propõe-se que a Exma. Câmara delibere:
 
 3 - Convidar, para efeitos de apresentação de propostas com vista à execução da empreitada e, ao abrigo do n.º 1, do artigo 6.º, do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, as empresas a seguir designadas:
 
-Alexandre Barbosa Borges, S. A.
+[nome], S. A.
 
 Vilacelos - Construções, Lda.
 

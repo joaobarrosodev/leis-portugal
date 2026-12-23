@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Declaração n.º 142/2000 (2.ª série)
 
-Declaração n.º 142/2000 (2.ª série). - Dada por finda a comissão de serviço nesta Inspecção-Geral do licenciado José Joaquim Antunes Fernandes, comissário da Polícia de Segurança Pública a partir de 17 de Abril de 2000, em virtude de ter sido nomeado e iniciado funções noutro organismo, ao abrigo das disposições conjugadas dos n.os 1, 2 e 5, alínea b), do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e artigo 74.º, n.º 2, do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, e alínea g) do n.º 1.º da [Portaria n.º 689/95](https://diariodarepublica.pt/dr/detalhe/portaria/689-1995-476718), de 30 de Junho.
+Declaração n.º 142/2000 (2.ª série). - Dada por finda a comissão de serviço nesta Inspecção-Geral do licenciado [nome], comissário da Polícia de Segurança Pública a partir de 17 de Abril de 2000, em virtude de ter sido nomeado e iniciado funções noutro organismo, ao abrigo das disposições conjugadas dos n.os 1, 2 e 5, alínea b), do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e artigo 74.º, n.º 2, do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, e alínea g) do n.º 1.º da [Portaria n.º 689/95](https://diariodarepublica.pt/dr/detalhe/portaria/689-1995-476718), de 30 de Junho.
 
 18 de Maio de 2000. - O Subinspector-Geral, José Vicente Gomes de Almeida.

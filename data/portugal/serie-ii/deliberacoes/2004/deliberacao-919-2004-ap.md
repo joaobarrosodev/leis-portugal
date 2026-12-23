@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 919/2004 - AP. - Por deliberação de 29 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Centro, ratificado pela mesma deliberação do mesmo conselho de administração:
 
-Alberto Manuel de Oliveira Figueiredo Ferreira, auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início a 2 de Abril de 2004, para os serviços de âmbito sub-regional. (Isento de fiscalização do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início a 2 de Abril de 2004, para os serviços de âmbito sub-regional. (Isento de fiscalização do Tribunal de Contas.)
 
 19 de Abril de 2004. - O Coordenador, Luiz Miguel Santiago.

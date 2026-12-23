@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2160/2004 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Algarve e da Administração Regional de Saúde do Norte de 1 de Julho e de 29 de Setembro de 2004, respectivamente:
 
-Sandra Maria Almeida Guerra Coelho, técnica superior de 2.ª classe da área de psicologia do quadro de pessoal da Administração Regional de Saúde do Algarve, Sub-Região de Saúde de Faro - autorizada a transferência para idêntico lugar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, serviços de âmbito sub-regional.
+[nome], técnica superior de 2.ª classe da área de psicologia do quadro de pessoal da Administração Regional de Saúde do Algarve, Sub-Região de Saúde de Faro - autorizada a transferência para idêntico lugar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, serviços de âmbito sub-regional.
 
 20 de Outubro de 2004. - Pelo Coordenador, o Director de Serviços da Administração Geral, Virgílio Lopes Miguel.

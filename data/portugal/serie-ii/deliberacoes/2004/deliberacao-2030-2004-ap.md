@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2030/2004 - AP. - Por deliberação de 16 de Setembro de 2004 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Dora Natália Baixinho Carvalho Faria, técnica de 2.ª classe de dietética - autorizado o regime de horário acrescido, até 31 de Dezembro de 2004, com início a 20 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de dietética - autorizado o regime de horário acrescido, até 31 de Dezembro de 2004, com início a 20 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Setembro de 2004. - O Presidente da Comissão Instaladora, Luís Duarte.

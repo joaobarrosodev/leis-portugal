@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1674/2005
 
-Deliberação n.º 1674/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho da Secretária de Estado Adjunta e da Saúde n.º 21 437/2005, de 14 de Setembro, publicado no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2005, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delibera delegar e subdelegar no director clínico Dr. Armando Ary Nogueira Catarino a competência para a prática dos actos abaixo indicados:
+Deliberação n.º 1674/2005. - 1 - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelo despacho da Secretária de Estado Adjunta e da Saúde n.º 21 437/2005, de 14 de Setembro, publicado no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2005, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delibera delegar e subdelegar no director clínico Dr. [nome] a competência para a prática dos actos abaixo indicados:
 
 1.1 - Aprovar a constituição das equipas do serviço de urgência e respectivas alterações, desde que destas não resultem acréscimos de despesas;
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675832:por
 title: Deliberação n.º 437/2013
 short_title: null
-summary: Designação em regime de substituição da licenciada Ana Mafalda Sardinha de Freitas Caetano Nunes como diretora executiva
-  do CED de Nossa Senhora da Conceição
+summary: Designação em regime de substituição da licenciada [nome] como diretora executiva do [nome] Senhora da Conceição
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,31 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento (CED), os serviços centrais e o Centro Cultural Casapiano. Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp proceder à designação em regime de substituição da Licenciada Ana Mafalda Sardinha de Freitas Caetano Nunes, como diretora executiva do CED de Nossa Senhora da Conceição, cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp proceder à designação em regime de substituição da Licenciada [nome], como diretora executiva do [nome] Senhora da Conceição, cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Ana Mafalda Sardinha de Freitas Caetano Nunes
-
-Licenciada em Medicina Veterinária pela Universidade Técnica de Lisboa.
-
-Frequentou o Mestrado em Relações Interculturais da Universidade Aberta e a Pós-Graduação em Gestão e Administração Escolar da Universidade Nova de Lisboa (2001-2002).
-
-Realizou com aproveitamento o Programa de Formação em Gestão Pública (FORGEP) em 2007.
-
-Foi nomeada Diretora de Estabelecimento em 30 de novembro de 1999, precedendo concurso como Diretora do Colégio Nossa Senhora da Conceição. Foi renovada a comissão de serviço em 2002 e em 2005.
-
-Em 2008 celebrou contrato de comissão de serviço para o exercício de funções dirigentes como Diretora Executiva do CED Nossa Senhora da Conceição, funções que ainda exerce.
-
-Foi Assessora de Direção do Colégio Nossa Senhora da Conceição entre 1990 e 1999.
-
-Nomeada em 27 de novembro de 2002 para assegurar a Administração da Casa Pia de Lisboa, em coadjuvação, até à nomeação da nova equipa dirigente.
-
-Foi nomeada Docente Titular da Casa Pia de Lisboa em junho de 2008, precedendo concurso.
-
-É docente do Mapa da Casa Pia de Lisboa, Código 230 desde 1987. Neste âmbito exerceu cargos de Diretora de Turma e de Delegada de Disciplina e participou na elaboração do Programa de Área de Integração nos Módulos de FQ/CN, dos cursos de nível 2.
-
-Foi nomeada em 5 de janeiro de 2011, Diretora Executiva do CED de D. Maria Pia, em acumulação com o cargo de Diretora Executiva do CED de Nossa Senhora da Conceição, cargo que exerceu até 1 de junho de 2012.
+[…]
 
 12 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

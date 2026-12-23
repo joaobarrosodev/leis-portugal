@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1828833:por
 title: Regulamento n.º 127/2013
 short_title: null
-summary: Regulamento do Prémio Solicitador Daniel Lopes Cardoso
+summary: Regulamento do Prémio Solicitador [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Nota justificativa
 
 Nos termos da alínea f) do n.º 1 do artigo 30.º do Estatuto da Câmara dos Solicitadores (ECS) compete à Assembleia Geral aprovar outros regulamentos que lhe sejam submetidos pelo conselho geral.
 
-A experiência demonstra que o regulamento do prémio Solicitador Daniel Lopes Cardoso, aprovado em assembleia geral de 29 de abril de 2011 e publicado no Diário da República, 2.ª série, de 11 de agosto (regulamento n.º 483/2011), carece de aperfeiçoamentos, nomeadamente de uma melhor definição da sua periodicidade, que deve coincidir com os congressos ordinários.
+A experiência demonstra que o regulamento do prémio Solicitador [nome], aprovado em assembleia geral de 29 de abril de 2011 e publicado no Diário da República, 2.ª série, de 11 de agosto (regulamento n.º 483/2011), carece de aperfeiçoamentos, nomeadamente de uma melhor definição da sua periodicidade, que deve coincidir com os congressos ordinários.
 
-Regulamento do Prémio Solicitador Daniel Lopes Cardoso
+Regulamento do Prémio Solicitador [nome]
 
 Preâmbulo
 
-O solicitador Daniel Lopes Cardoso marcou profundamente a vida da Câmara dos Solicitadores.
+O solicitador [nome] marcou profundamente a vida da Câmara dos Solicitadores.
 
 Nos 30 anos em que exerceu a atividade profissional, precocemente interrompida em 2008, destacou-se:
 
@@ -111,11 +113,11 @@ d) No empenho com que se dedicou à classe, participando ativamente na vida da C
 
 e) No esforço permanente de aproximar os solicitadores de outras profissões jurídicas da Europa, consubstanciado na fundação do Comité de Postulantes Europeus.
 
-A melhor forma de homenagear o Solicitador Daniel Lopes Cardoso e o exemplo que constituiu é assumida ao fomentar o seu exemplo, premiando o estudo e a qualidade dos trabalhos que se relacionem com a profissão, pelo que se justifica inteiramente a institucionalização do "Prémio Solicitador Daniel Lopes Cardoso".
+A melhor forma de homenagear o Solicitador [nome] e o exemplo que constituiu é assumida ao fomentar o seu exemplo, premiando o estudo e a qualidade dos trabalhos que se relacionem com a profissão, pelo que se justifica inteiramente a institucionalização do "Prémio Solicitador [nome]".
 
-Assim, nos termos da alínea f) do n.º 1 do artigo 30.º do Estatuto da Câmara dos Solicitadores, é aprovado o regulamento do prémio solicitador Daniel Lopes Cardoso, o qual se rege pelas seguintes disposições:
+Assim, nos termos da alínea f) do n.º 1 do artigo 30.º do Estatuto da Câmara dos Solicitadores, é aprovado o regulamento do prémio solicitador [nome], o qual se rege pelas seguintes disposições:
 
-1 - O prémio Solicitador Daniel Lopes Cardoso visa incentivar a criação de trabalhos:
+1 - O prémio Solicitador [nome] visa incentivar a criação de trabalhos:
 
 a) Jurídicos ou técnicos relacionados com a atividade profissional dos associados;
 
@@ -127,7 +129,7 @@ c) Sobre ética e deontologia profissional.
 
 3 - Cada trabalho só pode abranger um dos temas referidos no número um e deve ser apresentado em dois exemplares datilografados, a dois espaços, usando a fonte Garamond, tamanho 12, em folhas formato A4 numeradas, com um limite máximo de 125 páginas, sendo obrigatoriamente assinados sob pseudónimo não relacionável com o autor.
 
-4 - Os exemplares dos trabalhos são entregues no Conselho Geral da Câmara dos Solicitadores, até ao dia fixado no aviso referido no n.º 2, em sobrescrito endereçado ao Presidente da Câmara dos Solicitadores, com a menção: "Prémio Daniel Lopes Cardoso".
+4 - Os exemplares dos trabalhos são entregues no Conselho Geral da Câmara dos Solicitadores, até ao dia fixado no aviso referido no n.º 2, em sobrescrito endereçado ao Presidente da Câmara dos Solicitadores, com a menção: "Prémio [nome]".
 
 5 - No sobrescrito contendo os trabalhos o remetente só se pode identificar com o pseudónimo.
 

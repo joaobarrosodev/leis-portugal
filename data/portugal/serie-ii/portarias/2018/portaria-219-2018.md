@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:114973052:por
 title: Portaria n.º 219/2018
 short_title: null
-summary: Autoriza o Hospital da Senhora da Oliveira Guimarães, E. P. E., a assumir um encargo plurianual até ao montante de
-  110 720,00 EUR, a que acresce IVA à taxa legal em vigor, com a aquisição de reagentes para rastreio pré-natal
+summary: Autoriza o Hospital da Senhora da [nome], E. P. E., a assumir um encargo plurianual até ao montante de 110 720,00
+  EUR, a que acresce IVA à taxa legal em vigor, com a aquisição de reagentes para rastreio pré-natal
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +109,13 @@ validation:
 
 # Portaria n.º 219/2018
 
-O Hospital da Senhora da Oliveira Guimarães, E. P. E., pretende proceder à aquisição de reagentes para rastreio pré-natal, celebrando o correspondente contrato pelo período de 3 anos, pelo que é necessária autorização para a assunção de compromissos plurianuais, ratificando os encargos já suportados em anos anteriores.
+O Hospital da Senhora da [nome], E. P. E., pretende proceder à aquisição de reagentes para rastreio pré-natal, celebrando o correspondente contrato pelo período de 3 anos, pelo que é necessária autorização para a assunção de compromissos plurianuais, ratificando os encargos já suportados em anos anteriores.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de Estado da Saúde, ao abrigo do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação, no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica o Hospital da Senhora da Oliveira Guimarães, E. P. E., autorizado a assumir um encargo plurianual até ao montante de 110 720,00 EUR (cento e dez mil, setecentos e vinte euros), a que acresce IVA à taxa legal em vigor, com a à aquisição de reagentes para rastreio pré-natal.
+1 - Fica o Hospital da Senhora da [nome], E. P. E., autorizado a assumir um encargo plurianual até ao montante de 110 720,00 EUR (cento e dez mil, setecentos e vinte euros), a que acresce IVA à taxa legal em vigor, com a à aquisição de reagentes para rastreio pré-natal.
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 
@@ -127,7 +129,7 @@ Manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de 
 
 3 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado no ano anterior.
 
-4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Hospital da Senhora da Oliveira Guimarães, E. P. E.
+4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Hospital da Senhora da [nome], E. P. E.
 
 29 de março de 2018. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 26 de fevereiro de 2018. - A Secretária de Estado da Saúde, Rosa Augusta Valente de Matos Zorrinho.
 

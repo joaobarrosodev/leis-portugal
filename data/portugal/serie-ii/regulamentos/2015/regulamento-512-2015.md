@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Atendendo a que os Municípios dispõem de atribuições no domínio da promoç�
 
 Considerando que para a execução das referidas atribuições são conferidas aos órgãos municipais competências ao nível do apoio à captação e fixação de empresas, emprego e investimento nos respetivos Municípios.
 
-Considerando a necessidade de incentivar o investimento empresarial no Concelho de Castelo de Paiva, nomeadamente todo o investimento que seja relevante para o desenvolvimento sustentado, que surja no CACE do Vale do Sousa e Baixo Tâmega que contribua para a criação de novos postos de trabalho, assentes na qualificação, na inovação e na tecnologia, pretende-se com este Regulamento definir medidas concretas de apoio e de incentivo à atividade empresarial, de acordo com a matriz de desenvolvimento do Concelho de Castelo de Paiva.
+Considerando a necessidade de incentivar o investimento empresarial no Concelho de Castelo de Paiva, nomeadamente todo o investimento que seja relevante para o desenvolvimento sustentado, que surja no CACE do Vale do [nome] que contribua para a criação de novos postos de trabalho, assentes na qualificação, na inovação e na tecnologia, pretende-se com este Regulamento definir medidas concretas de apoio e de incentivo à atividade empresarial, de acordo com a matriz de desenvolvimento do Concelho de Castelo de Paiva.
 
 Assim:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2519/2010
 
-Por o aviso referente a contratos de trabalho em funções públicas por tempo indeterminado ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, a p. 55058, rectifica-se que onde se lê «António Dias Fernandes, para o exercício de funções de Assistente Técnico, com a remuneração mensal ilíquida correspondendo à Posição 2.ª, Nível Remuneratório 7, da carreira de Assistente Técnico» deve ler-se «António Dias Fernandes, para o exercício de funções de assistente técnico, com a remuneração mensal ilíquida correspondendo à posição 3.ª, nível remuneratório 8, da carreira de assistente técnico».
+Por o aviso referente a contratos de trabalho em funções públicas por tempo indeterminado ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, a p. [número], rectifica-se que onde se lê «[nome], para o exercício de funções de Assistente Técnico, com a remuneração mensal ilíquida correspondendo à Posição 2.ª, Nível Remuneratório 7, da carreira de Assistente Técnico» deve ler-se «[nome], para o exercício de funções de assistente técnico, com a remuneração mensal ilíquida correspondendo à posição 3.ª, nível remuneratório 8, da carreira de assistente técnico».
 
 18 de Novembro de 2010. - Por delegação de competências, o Chefe da Divisão de Gestão de Recursos Humanos, José Augusto Santos.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2040771:por
 title: Portaria n.º 354/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR PILAV 062336-K, Alberto Manuel Alves Francisco, e do TCOR PILAV 062312-B, Teodorico
-  Dias Lopes
+summary: Promoção ao posto de COR do TCOR PILAV [número], [nome], e do TCOR PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV ADCN 062336-K Alberto Manuel Alves Francisco - AIRSOU-I
+TCOR PILAV ADCN [número] [nome] - AIRSOU-I
 
-TCOR PILAV Q 062312-B Teodorico Dias Lopes - AFA
+TCOR PILAV Q [número] [nome] - AFA
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 049840-J Alberto Luciano Martins, verificada em 01NOV08.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número] [nome], verificada em 01NOV08.
 
 Contam a antiguidade e os efeitos administrativos desde 01NOV08.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2809/2005 - AP. - Por deliberação do conselho de administração de 22 de Junho de 2005:
 
-Teresa Maria Casal Vieira Marques dos Santos - nomeada definitivamente, precedendo concurso, técnica superior de 2.ª classe, área de organização e gestão, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, precedendo concurso, técnica superior de 2.ª classe, área de organização e gestão, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Junho de 2005. - O Vogal Executivo, Nuno Valença Ferreira.

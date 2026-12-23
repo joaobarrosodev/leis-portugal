@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «Membros efectivos:
 
-Arménio Alfredo da Cruz Sousa Santos - coordenador técnico - CCMJM.
+[nome] - coordenador técnico - CCMJM.
 
 Membros suplentes:
 
-Laura Ferreira Teixeira Vilarinho - investigador - CSPJM.»
+[nome] - investigador - CSPJM.»
 
 deve ler-se:
 
 «Membros efectivos:
 
-Arménio Alfredo da Cruz Sousa Santos - coordenador técnico - CGMJM.
+[nome] - coordenador técnico - CGMJM.
 
 Membros suplentes:
 
-Laura Ferreira Teixeira Vilarinho - investigador - CGMJM.»
+[nome] - investigador - CGMJM.»
 
 29 de Outubro de 2009. - O Presidente, José Pereira Miguel.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 717/2023
 
-Por ter sido publicado com inexatidão o [Despacho n.º 2480/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2480-2023-207628999), no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2023, referente à nomeação do júri das provas públicas para atribuição do título de especialista, na área de Desporto - Fitness (CNAEF 813), em que é candidata Joana Prior de Freitas, procede-se à sua retificação, nos seguintes termos:
+Por ter sido publicado com inexatidão o [Despacho n.º 2480/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2480-2023-207628999), no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2023, referente à nomeação do júri das provas públicas para atribuição do título de especialista, na área de Desporto - Fitness (CNAEF 813), em que é candidata [nome], procede-se à sua retificação, nos seguintes termos:
 
 Onde se lê:
 
-«Prof.ª Doutora Vânia Azevedo Ferreira Brandão de Loureiro, professora adjunta do Instituto Politécnico de Beja da Escola Superior de Educação de Beja;»
+«Prof.ª [nome], professora adjunta do Instituto Politécnico de Beja da Escola Superior de Educação de Beja;»
 
 deve ler-se:
 
-«Prof. Doutor Luís Manuel da Cruz Murta, professor coordenador do Instituto Politécnico de Beja da Escola Superior de Educação de Beja;»
+«Prof. [nome], professor coordenador do Instituto Politécnico de Beja da Escola Superior de Educação de Beja;»
 
 13 de setembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

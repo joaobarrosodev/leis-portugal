@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -589,7 +591,7 @@ O presente Regulamento e Tabela de Taxas e Preços entra em vigor 15 (quinze) di
 | 4.2 | Licença de venda ambulante de lotarias | 21,00 € |
 | 4.3 | Licença de arrumador de automóveis | 18,25 € |
 | 4.4 | Licença especial de ruído | 14,00 € |
-| 4.5 | Licença de uso e porte de arma | 14,74 € |
+| 4.5 | Licença de uso e porte de arma | [número],[número] € |
 
 ## ANEXO II — Tabela de Taxas: Canídeos e Gatídeos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1015,7 +1017,7 @@ j) (Revogada.)
 
 k) «Extranet de portabilidade» - sítio seguro alojado em anacom.pt, onde é disponibilizada informação pertinente para a portabilidade, e cujo acesso exterior ao regulador é restrito à Entidade de Referência e às empresas com obrigações de portabilidade;
 
-l) «Gama DDI» - gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respetivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
+l) «[nome]» - gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respetivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
 
 m) «Janela de portabilidade» - período de três horas consecutivas, durante o qual ocorre a portabilidade ou alteração de NRN, estabelecido entre as 8 e as 23 horas. Existem quatro janelas de portabilidade definidas: das 8 às 11, das 12 às 15, das 16 às 19 e das 20 às 23 horas;
 

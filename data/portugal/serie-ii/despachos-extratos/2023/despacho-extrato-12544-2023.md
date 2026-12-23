@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225353961:por
 title: Despacho (extrato) n.º 12544/2023
 short_title: null
-summary: Exonera da Polícia de Segurança Pública a técnica superior M/002438 Adriana Lisa da Silva Esteves
+summary: Exonera da Polícia de Segurança Pública a técnica superior M/[número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 12544/2023
 
-Por ter consolidado a mobilidade na categoria, no mapa de pessoal da Câmara Municipal de Lisboa, é exonerada da PSP, a Técnica Superior M/002438 Adriana Lisa da Silva Esteves, do Departamento de Saúde e Assistência na Doença da Direção Nacional, com efeitos a 16-04-2023.
+Por ter consolidado a mobilidade na categoria, no mapa de pessoal da Câmara Municipal de Lisboa, é exonerada da PSP, a Técnica Superior M/[número] [nome], do Departamento de Saúde e Assistência na Doença da Direção Nacional, com efeitos a 16-04-2023.
 
 21-11-2023. - O Diretor do DRH, Dr. Manuel João, técnico superior.
 

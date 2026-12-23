@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 853/2002
 
-Deliberação n.º 853/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1478, de 8 de Abril de 2002, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Aliança, sita na Rua de Nossa Senhora da Caridade, 952, na freguesia de Vermoim, concelho da Maia, distrito do Porto, formulado em 18 de Maio de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Deliberação n.º 853/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1478, de 8 de Abril de 2002, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Aliança, sita na Rua [morada], na freguesia de Vermoim, concelho da Maia, distrito do Porto, formulado em 18 de Maio de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 Considerando que:
 

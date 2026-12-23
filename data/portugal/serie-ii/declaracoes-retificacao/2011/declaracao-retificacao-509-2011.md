@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 509/2011
 
 No número do Diário da República a seguir indicado deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 609/2011 no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, rectifica-se que, a p. 862, onde se lê «Maria Gabriela Santos Andrade Almeida Costa» deve ler-se «Maria Graciela Santos Andrade Almeida Costa».
+Por ter saído com inexactidão o aviso n.º 609/2011 no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, rectifica-se que, a p. 862, onde se lê «[nome]» deve ler-se «[nome]».
 
 28 de Fevereiro de 2011. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

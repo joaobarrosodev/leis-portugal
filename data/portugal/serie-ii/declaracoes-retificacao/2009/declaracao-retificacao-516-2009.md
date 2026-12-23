@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter saído com inexactidão, no Diário da República n.º 2, 2.ª série, d
 
 Onde se lê:
 
-«...Maria Manuela Fonseca Louro... nomeada definitivamente na categoria de Técnica Superior de 2.ª classe, da carreira técnica superior...»
+«...[nome]... nomeada definitivamente na categoria de Técnica Superior de 2.ª classe, da carreira técnica superior...»
 
 deve ler-se:
 
-«...Maria Manuela Fonseca Louro... nomeada definitivamente na categoria de Assessor da carreira técnica superior...»
+«...[nome]... nomeada definitivamente na categoria de Assessor da carreira técnica superior...»
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

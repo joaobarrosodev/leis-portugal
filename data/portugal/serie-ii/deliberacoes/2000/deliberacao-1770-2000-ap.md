@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1770/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 22 de Agosto de 2000:
 
-Maria Lília Ferreira Rodrigues Bravo, assistente de pediatria da carreira médica hospitalar em regime de dedicação exclusiva - autorizada a passagem ao horário de quarenta e duas horas semanais, com efeitos a partir de 2 de Outubro de 2000.
+[nome], assistente de pediatria da carreira médica hospitalar em regime de dedicação exclusiva - autorizada a passagem ao horário de quarenta e duas horas semanais, com efeitos a partir de 2 de Outubro de 2000.
 
 27 de Setembro de 2000. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

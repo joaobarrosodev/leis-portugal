@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -712,7 +714,7 @@ h) E13 - Piscinas Municipais;
 
 i) E14 - Assembleia de Deus;
 
-j) E15 - Museu Etnográfico do Traje Algarvio.
+j) E15 - Museu Etnográfico do [nome].
 
 4 - Os materiais e cores a aplicar nas construções dos equipamentos de utilização colectiva, dada a natureza mais dinâmica e inovadora dos mesmos, podem diferir dos definidos no Capítulo II do presente Regulamento, sendo permitidos, desde que devidamente enquadrados e justificados do ponto de vista arquitectónico com a envolvente, materiais como o vidro temperado, o aço inox, a madeira, chapa metálica, entre outros que pelas características técnicas e visuais contribuam para o melhoramento da imagem e reforço do núcleo enquanto entidade una.
 
@@ -746,7 +748,7 @@ Sempre que em qualquer obra, particular ou não, se verifiquem achados arqueoló
 
 ###### Artigo 39.º — Verde de valorização urbana
 
-1 - A remodelação da área identificada na Planta de Implantação como verde de valorização urbana, referente ao Jardim de Verbena e envolvente, fica sujeita à elaboração de projecto de execução que deve salvaguardar a mancha arbórea e arbustiva existente e valorizar a Fonte de Oito Bicos, parte integrante do antigo Paço Episcopal, tendo como referência o respectivo estudo de pormenor integrado no Plano.
+1 - A remodelação da área identificada na Planta de Implantação como verde de valorização urbana, referente ao Jardim de Verbena e envolvente, fica sujeita à elaboração de projecto de execução que deve salvaguardar a mancha arbórea e arbustiva existente e valorizar a Fonte de Oito Bicos, parte integrante do antigo [nome], tendo como referência o respectivo estudo de pormenor integrado no Plano.
 
 2 - Nesta área é permitida a localização de pequenas unidades multifuncionais de apoio, bem como de equipamentos urbanos que assegurem o conforto e o bem-estar dos seus utilizadores.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 175/2008
 
-Concurso interno geral de acesso para a categoria de Enfermeiro Especialista de Saúde Materna e Obstétrica do quadro de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso publicado no Diário da República, 2.ª série n.º 92 de 14 de Maio de 2007.
+Concurso interno geral de acesso para a categoria de Enfermeiro [nome] do quadro de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso publicado no Diário da República, 2.ª série n.º 92 de 14 de Maio de 2007.
 
 Deliberação:
 
 Por deliberação do Conselho de administração da Maternidade Dr. Alfredo da Costa de 18 de Dezembro de 2007, foi deliberada a prorrogação do prazo fixado no aviso publicado no Diário da República, 2.ª série n.º 92 de 14 de Maio de 2007, pelo prazo máximo de validade previsto na Lei, ou seja dois anos a contar da publicação na respectiva lista de classificação final, mantendo-se inalterado o limite de vagas postas a concurso.
 
-8 de Janeiro de 2008. - Vogal Executiva do Conselho de administração, Margarida Moura Theias, Mestre.
+8 de Janeiro de 2008. - Vogal Executiva do Conselho de administração, [nome], Mestre.

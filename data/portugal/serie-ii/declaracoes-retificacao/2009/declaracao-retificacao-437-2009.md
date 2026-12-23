@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 437/2009
 
-Por ter sido publicado com inexactidão, o Aviso n.º 2916/2009 (extracto) no Diário da República, 2.º Série, n.º 23 de 03/02/2009, onde se lê "Marilisa Maria Silva de Almeida", deve ler-se "Marilisa Filomena Tudela Pena dos Santos Cambraia" - Grupo 520.
+Por ter sido publicado com inexactidão, o Aviso n.º 2916/2009 (extracto) no Diário da República, 2.º Série, n.º 23 de 03/02/2009, onde se lê "[nome]", deve ler-se "[nome]" - Grupo 520.
 
 3 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Raquel Maria Mota Veiga Carvalho.

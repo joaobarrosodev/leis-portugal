@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 437/2005 (2.ª série)
 
-Portaria n.º 437/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada exonerar o 90769, capitão-de-mar-e-guerra da classe de administração naval, na reserva, Manuel António Lopes, do cargo de director do Arsenal do Alfeite e nomear o 90669, capitão-de-mar-e-guerra da classe de administração naval Sérgio Manuel Paio Ferreira Topa, para o referido cargo, além do quadro do pessoal do Arsenal do Alfeite.
+Portaria n.º 437/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada exonerar o [número], capitão-de-mar-e-guerra da classe de administração naval, na reserva, [nome], do cargo de director do Arsenal do Alfeite e nomear o [número], capitão-de-mar-e-guerra da classe de administração naval [nome], para o referido cargo, além do quadro do pessoal do Arsenal do Alfeite.
 
 11 de Março de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

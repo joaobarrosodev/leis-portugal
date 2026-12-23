@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TOMET:
 
 Tenente:
 
-TENG TOMET Q 102355 B, Lídia Maria Gonçalves Santana - BA6.
+TENG TOMET Q [número] B, [nome] - BA6.
 
-TENG TOMET Q 092712 A, Aníbal Gaspar - BA4.
+TENG TOMET Q [número] A, [nome] - BA4.
 
-ALF TOMET Q 083170 A, Jorge Manuel Fernandes Correia - BA5.
+ALF TOMET Q [número] A, [nome] - BA5.
 
-TENG TOMET Q 092711 C, Carlos Alberto Marques Martins - CFMTFA.
+TENG TOMET Q [número] C, [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

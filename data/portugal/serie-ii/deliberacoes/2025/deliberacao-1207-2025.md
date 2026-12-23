@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1207/2025
 
-No uso das competências que me são conferidas, nos termos definidos no artigo 21.º, n.º 6, conjugado com o disposto no artigo 24.º, n.º 3, ambos do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com a redação introduzida pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, designo os docentes, Iola Mara Pires Ribeiro, do grupo de recrutamento 500, como Subdiretora; Ana Margarida Guerreiro Casimiro, do grupo de recrutamento 300, como adjunta do secundário; Hugo Miguel Gago Barradas, do grupo de recrutamento 260, como adjunto do 2.º e 3.º ciclos e Maria Otília Santos Matias Fernandes, do grupo de recrutamento 110, como adjunta do 1.º ciclo.
+No uso das competências que me são conferidas, nos termos definidos no artigo 21.º, n.º 6, conjugado com o disposto no artigo 24.º, n.º 3, ambos do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com a redação introduzida pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, designo os docentes, [nome], do grupo de recrutamento 500, como Subdiretora; [nome], do grupo de recrutamento 300, como adjunta do secundário; [nome], do grupo de recrutamento 260, como adjunto do 2.º e 3.º ciclos e [nome], do grupo de recrutamento 110, como adjunta do 1.º ciclo.
 
 23 de julho de 2025. - O Diretor, Carlos Manuel Guerreiro Gomes Luís.
 

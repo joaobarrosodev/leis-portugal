@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ De forma a evitar consequências gravosas para a execução do Plano de Pormenor
 
 Mais foi deliberado aprovar em minuta esta parte da acta para execução imediata.
 
-Mação, 30 de Abril de 2004. - O Presidente da Assembleia Municipal, (Assinatura ilegível.) - A Responsável pela Elaboração da Acta, Maria Manuela Martins Filipe Soares.
+Mação, 30 de Abril de 2004. - O Presidente da Assembleia Municipal, (Assinatura ilegível.) - A Responsável pela Elaboração da Acta, [nome].
 
 ## ANEXO — Medidas preventivas
 

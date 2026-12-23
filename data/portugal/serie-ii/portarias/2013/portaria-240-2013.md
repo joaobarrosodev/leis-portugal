@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de Oficiais TS
 
 Alferes, a:
 
-1SAR SS 123562 B Carla Alexandra Torres Machado - DS
+1SAR SS [número] B [nome] - DS
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-É colocada na respetiva lista de antiguidade imediatamente à esquerda do TEN/TS 129736-J Filipe Gabriel Gouveia Garcia.
+É colocada na respetiva lista de antiguidade imediatamente à esquerda do TEN/TS [número] [nome].
 
 É integrada na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

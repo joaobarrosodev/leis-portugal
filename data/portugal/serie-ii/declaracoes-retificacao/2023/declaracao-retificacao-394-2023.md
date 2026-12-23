@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2021-159432383), de 15 de março, conjugada com o disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que o Sumário do [Despacho n.º 4617/2023](https://diariodarepublica.pt/dr/detalhe/despacho/4617-2023-211842787), publicado no Diário da República, 2.ª série, n.º 40, de 17 de abril de 2023, saiu com as seguintes inexatidões, que mediante declaração da entidade emitente assim se retificam:
 
-Onde se lê «Designa Catarina Alexandra Martins Rodrigues como substituta do chefe do Gabinete da Ministra da Coesão Territorial» deve ler-se «Procede à primeira alteração ao [Despacho n.º 5359/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5359-2022-182937662), de 30 de março».
+Onde se lê «Designa [nome] como substituta do chefe do Gabinete da Ministra da Coesão Territorial» deve ler-se «Procede à primeira alteração ao [Despacho n.º 5359/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5359-2022-182937662), de 30 de março».
 
 8 de maio de 2023. - O Secretário-Geral, David Xavier.
 

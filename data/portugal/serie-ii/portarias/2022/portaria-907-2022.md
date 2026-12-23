@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204708813:por
 title: Portaria n.º 907/2022
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Cabo-Mor António Luís Ramos Coelho
+summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Cabo-Mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 907/2022
 
-Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional (DGPDN), o 330287 Cabo-Mor António Luis Ramos Coelho pela forma extraordinariamente competente e empenhada como desempenhou as funções que lhe foram cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos três anos.
+Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional (DGPDN), o [número] Cabo-Mor [nome] pela forma extraordinariamente competente e empenhada como desempenhou as funções que lhe foram cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos três anos.
 
-Enquanto Operador do Posto de Controlo, o Cabo-Mor Ramos Coelho revelou elevada competência na receção, registo, classificação, encaminhamento e arquivo do expediente bem como no acesso autorizado à informação classificada, sempre com uma postura de grande disponibilidade e espírito de sacrifício, sublinhando-se o modo eficiente como operou os sistemas SEIF, MMHS e Cifra do MNE e ainda todo o acompanhamento e apoio prestados na implementação do sistema de gestão documental EDOCLINK.
+Enquanto Operador do Posto de Controlo, o Cabo-Mor [nome] revelou elevada competência na receção, registo, classificação, encaminhamento e arquivo do expediente bem como no acesso autorizado à informação classificada, sempre com uma postura de grande disponibilidade e espírito de sacrifício, sublinhando-se o modo eficiente como operou os sistemas SEIF, MMHS e Cifra do MNE e ainda todo o acompanhamento e apoio prestados na implementação do sistema de gestão documental EDOCLINK.
 
 Militar organizado e metódico, manifestou nas mais diversas circunstâncias ser uma mais-valia para o serviço e para toda a DGPDN, evidenciando disciplina, sensatez e sã camaradagem, granjeando assim a consideração, respeito e amizade de todos os que com ele privaram.
 
 Dotado de sólidos conhecimentos técnico-profissionais, numa área fundamental à atividade da Direção-Geral, atendeu sempre de forma célere, diligente e responsável às inúmeras e permanentes solicitações colocadas superiormente, sendo de sublinhar a sua participação nos Exercícios CMX e SNEX.
 
-Pelas suas excecionais qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Cabo-Mor 330287 António Luís Ramos Coelho desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas suas excecionais qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Cabo-Mor [número] [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao Cabo-Mor 330287 António Luís Ramos Coelho.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao Cabo-Mor [número] [nome].
 
 6 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

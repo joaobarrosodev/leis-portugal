@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636827:por
 title: Portaria n.º 97/2009
 short_title: null
-summary: Promoção ao posto de ASPOF da ASPOFG TABST 135717-E, Iolanda de Fátima Dias Rodrigues e da ASPOFG TABST 135621-G,
-  Ana Teresa Costa Galveia
+summary: Promoção ao posto de [nome] [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TABST:
 
-ASPOFG TABST 135717 E, Iolanda de Fátima Dias Rodrigues CFMTFA
+ASPOFG TABST [número] E, [nome]
 
-ASPOFG TABST 135621 G, Ana Teresa Costa Galveia BA11
+ASPOFG TABST [número] G, [nome] BA11
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2007.
 
-3 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+3 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

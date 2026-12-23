@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ d) Sem custas, por delas estar isento o recorrente (artigo 4.º, n.º 1, alínea
 
 Notifique.
 
-Lisboa, 22 de junho de 2017. - Fernando Vaz Ventura - Pedro Machete - Lino Rodrigues Ribeiro - Catarina Sarmento e Castro (Vencida, nos termos da declaração de voto junta) - Manuel da Costa Andrade.
+Lisboa, 22 de junho de 2017. - [nome] - [nome] - [nome] - [nome] (Vencida, nos termos da declaração de voto junta) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

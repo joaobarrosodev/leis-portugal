@@ -4,8 +4,8 @@ id: pt:dre:3634207:por
 title: Declaração de Rectificação n.º 3100/2009
 short_title: null
 summary: Rectifica o despacho n.º 26018/2009, de 9 de Novembro, do Gabinete do Secretário de Estado da Juventude e do Desporto,
-  que nomeia Pedro Manuel Amaro Martins Vaz para exercer as funções de adjunto, publicado no Diário da República, 2.ª série,
-  n.º 231, de 27 de Novembro de 2009
+  que nomeia [nome] para exercer as funções de adjunto, publicado no Diário da República, 2.ª série, n.º 231, de 27 de Novembro
+  de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 Ao abrigo da alínea h) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, conjugados com o disposto no n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, e alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 1 de Abril, declara-se que o despacho n.º 26018/2009, publicado no Diário da República, 2.ª série, n.º 231, de 27 Novembro de 2009, saiu com as seguintes inexactidões que, mediante declaração da entidade emitente, assim se rectificam:
 
-1 - No sumário, onde se lê «Nomeia o licenciado Pedro Manuel Amaro Martins Vaz» deve ler-se «Nomeia Pedro Manuel Amaro Martins Vaz».
+1 - No sumário, onde se lê «Nomeia o licenciado [nome]» deve ler-se «Nomeia [nome]».
 
-2 - No n.º 1, onde se lê «nomeio o licenciado Pedro Manuel Amaro Martins Vaz» deve ler-se «nomeio Pedro Manuel Amaro Martins Vaz».
+2 - No n.º 1, onde se lê «nomeio o licenciado [nome]» deve ler-se «nomeio [nome]».
 
 3 - No n.º 2, onde se lê «produz efeitos a 9 de Novembro de 2009» deve ler-se «produz efeitos a partir da presente data».
 

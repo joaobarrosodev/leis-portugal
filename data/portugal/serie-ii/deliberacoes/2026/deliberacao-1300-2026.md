@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções no cargo de direção intermédia de 2.º grau, os trabalhadores infra identificados, que cessam funções, nos termos seguintes:
 
-A licenciada, Sandra Filipa Monteiro Pinto Alves, no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento do Centro de Emprego de Loures/Odivelas, com efeitos a 31 de outubro de 2026;
+A licenciada, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento do Centro de Emprego de Loures/Odivelas, com efeitos a 31 de outubro de 2026;
 
-O licenciado, Sérgio Moutinho Miguel, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego do Oeste Norte, com efeitos a 15 de novembro de 2026.
+O licenciado, [nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego do Oeste Norte, com efeitos a 15 de novembro de 2026.
 
 2026-11-16. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

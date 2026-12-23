@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -227,7 +229,7 @@ Círculo com 5 m de raio com centro nas captações
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243332435.pdf)
 
-Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema Hayford Gauss - datum Lisboa.
+Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema [nome] - datum Lisboa.
 
 ## ANEXO II — Zonas do perímetro de protecção às captações SL1, FD1 e FD2 do pólo da Golpilheira
 
@@ -249,7 +251,7 @@ Pólo da Calvaria de Baixo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243332435.pdf)
 
-Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema Hayford Gauss - datum Lisboa.
+Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema [nome] - datum Lisboa.
 
 ## ANEXO IV — Zonas de protecção alargada
 
@@ -261,4 +263,4 @@ Pólo da Calvaria de Baixo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243332435.pdf)
 
-Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema Hayford Gauss - datum Lisboa.
+Nota. - As coordenadas indicadas são coordenadas rectangulares planas no sistema [nome] - datum Lisboa.

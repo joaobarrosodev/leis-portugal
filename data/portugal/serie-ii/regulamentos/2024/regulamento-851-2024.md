@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -378,7 +380,7 @@ b) Dados dos titulares de responsabilidades parentais: Nome, NIF, grau de parent
 
 10 - Os titulares singulares têm direito ao acesso, retificação, apagamento, limitação e oposição do tratamento aos/dos seus dados pessoais, e à portabilidade desses dados, bem como à reclamação junto da Comissão Nacional de Proteção de Dados ou outra entidade de controlo competente.
 
-11 - Qualquer reclamação deverá ser dirigida ao/à Encarregado/a de Proteção de Dados da Câmara Municipal de Mêda, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-meda.pt), ou via endereço postal para a morada Largo do Município 6430-197 Mêda, ou contacto telefónico 279 880 040.
+11 - Qualquer reclamação deverá ser dirigida ao/à Encarregado/a de Proteção de Dados da Câmara Municipal de Mêda, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-meda.pt), ou via endereço postal para a morada Largo do Município 6430-197 Mêda, ou contacto telefónico [número].
 
 ###### Artigo 19.º — Dúvidas e omissões
 

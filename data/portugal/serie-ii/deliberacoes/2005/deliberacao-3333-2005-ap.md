@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3333/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Agosto de 2005:
 
-Elvira Carmo Costa, enfermeira graduada do quadro do Instituto Português do Sangue - autorizada a cessação do regime de acumulação de funções de doze horas semanais com o Hospital de D. Estefânia com efeitos a 6 de Setembro de 2005.
+[nome], enfermeira graduada do quadro do Instituto Português do Sangue - autorizada a cessação do regime de acumulação de funções de doze horas semanais com o Hospital de D. Estefânia com efeitos a 6 de Setembro de 2005.
 
 2 de Setembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

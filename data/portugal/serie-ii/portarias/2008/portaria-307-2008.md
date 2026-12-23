@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,18 +94,18 @@ Quadro de Oficiais TMMA
 
 Tenente-coronel:
 
-MAJ TMMA ADCN 059730-K, Joaquim Manuel Martins do Vale Lima, IESM
+MAJ TMMA ADCN [número], [nome], IESM
 
-MAJ TMMA ADCN 037744-K, Fernando Manuel Gomes Estevão Torcato, IASFA
+MAJ TMMA ADCN [número], [nome], IASFA
 
-MAJ TMMA Q 041869-C, José Brás Rodrigues Temporão, DMA
+MAJ TMMA Q [número], [nome], DMA
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMA 059748-B Fernando Manuel Faria Da Silva Carneiro, verificada em 29JAN08.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMA [número] [nome], verificada em 29JAN08.
 
 Contam a antiguidade e os efeitos administrativos desde 29JAN08.
 
-Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TMMA059729-F Luís Manuel Martins de Oliveira.
+Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TMMA059729-F [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do nº 1 do artigo 12º do Decreto-Lei nº 328/99, de 18AGO.
 
-29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Torna público que, em reunião de Câmara de 20 de Maio de 2002 e da Assembleia
 
 Assim, e de conformidade com o n.º 4 do artigo 29.º da [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, o presente Regulamento entra em vigor no concelho 15 dias após a sua publicação.
 
-Para constar se lavrou o presente edital que vai ser afixado no lugar de estilo e eu, Maria de Lurdes da Silva Amieiro Miranda Coelho, directora de Departamento Administrativa e Financeiro, o subscrevi.
+Para constar se lavrou o presente edital que vai ser afixado no lugar de estilo e eu, [nome], directora de Departamento Administrativa e Financeiro, o subscrevi.
 
 24 de Fevereiro de 2003. - O Vereador, com delegação de competências, Manuel Norberto de Moura Soares.
 

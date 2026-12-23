@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1040304:por
-  label: "Renovado o mandato do Prof. Doutor António do Pranto Nogueira Leite, pela RES.7/2009.25.02.2009.PCM, DR.IIS [39]\
-    \ de 25.02.2009\0\0"
+  label: "Renovado o mandato do Prof. [nome], pela RES.7/2009.25.02.2009.PCM, DR.IIS [39] de 25.02.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/7-2009-1040304
   date: '2009-02-25'
 - type: cites
@@ -123,6 +124,6 @@ As competências descritas requerem que o conselho consultivo seja composto por 
 
 Assim:
 
-Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta da Ministra de Estado e das Finanças, para o conselho consultivo do Instituto de Gestão do Crédito Público os Profs. Doutores António Nogueira Leite, José António Ferreira Machado e João Luís Correia Duque e a Dr.ª Teodora Pereira Cardoso.
+Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta da Ministra de Estado e das Finanças, para o conselho consultivo do Instituto de Gestão do Crédito Público os Profs. Doutores [nome], [nome] e a Dr.ª [nome].
 
 10 de Julho de 2003. - O Primeiro-Ministro, José Manuel Durão Barroso.

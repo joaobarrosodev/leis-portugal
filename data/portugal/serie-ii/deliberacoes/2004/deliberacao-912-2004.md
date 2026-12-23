@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 912/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 2 de Junho de 2004:
 
-Carla Teresa Melo Grilo Oliveira, auxiliar de alimentação do quadro de pessoal deste Centro - autorizada a reclassificação para a categoria de cozinheiro, escalão 1, índice 146, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a partir de 26 de Novembro de 1999. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], auxiliar de alimentação do quadro de pessoal deste Centro - autorizada a reclassificação para a categoria de cozinheiro, escalão 1, índice 146, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a partir de 26 de Novembro de 1999. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 7 de Junho de 2004. - A Administradora, Marta Araújo.

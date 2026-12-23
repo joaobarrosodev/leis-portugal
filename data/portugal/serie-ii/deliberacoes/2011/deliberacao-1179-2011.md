@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174936:por
 title: Deliberação n.º 1179/2011
 short_title: null
-summary: Subdelegação de competências na responsável da Unidade de Apoio à Gestão do ACES Dão Lafões III - Dr.ª Maria Liseta
-  da Rocha Pereira Neto
+summary: Subdelegação de competências na responsável da Unidade de Apoio à Gestão do ACES Dão Lafões III - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Subdelegação de competências na responsável da Unidade de Apoio à Gestão do ACES Dão Lafões III
 
-Ao abrigo e nos termos dos artigos 35.º, n.º 1 e 2, 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, no uso das faculdades conferidas pela deliberação n.º 2314/2010 do Conselho Directivo da Administração Regional de Saúde do Centro, I. P., publicada no Diário da República, 2.ª série n.º 239, de 13 de Dezembro de 2010 e com base nas competências próprias consagradas no artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, o Director Executivo do ACES Dão Lafões III delibera subdelegar na responsável da Unidade de Apoio à Gestão, Dra. Maria Liseta da Rocha Pereira Neto, as competências necessárias para a prática dos seguintes actos:
+Ao abrigo e nos termos dos artigos 35.º, n.º 1 e 2, 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, no uso das faculdades conferidas pela deliberação n.º 2314/2010 do Conselho Directivo da Administração Regional de Saúde do Centro, I. P., publicada no Diário da República, 2.ª série n.º 239, de 13 de Dezembro de 2010 e com base nas competências próprias consagradas no artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, o Director Executivo do ACES Dão Lafões III delibera subdelegar na responsável da Unidade de Apoio à Gestão, Dra. [nome], as competências necessárias para a prática dos seguintes actos:
 
 No âmbito da gestão dos Recursos Humanos do respectivo ACES:
 

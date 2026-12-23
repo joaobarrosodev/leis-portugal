@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 109/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 21 de Novembro de 2001:
 
-António Carlos Gonçalves Regueiró - anulada a nomeação de técnico de cardiopneumografia de 2.ª classe, publicada no Diário da República, 2.ª série, n.º 212, apêndice n.º 110, de 12 de Setembro de 2001.
+[nome] - anulada a nomeação de técnico de cardiopneumografia de 2.ª classe, publicada no Diário da República, 2.ª série, n.º 212, apêndice n.º 110, de 12 de Setembro de 2001.
 
-Margarida Maria Henriques Lopes - anulada a nomeação da técnica de cardiopneumografia de 2.ª classe, publicada no Diário da República, 2.ª série, n.º 229, apêndice n.º 113, de 2 de Outubro de 2001.
+[nome] - anulada a nomeação da técnica de cardiopneumografia de 2.ª classe, publicada no Diário da República, 2.ª série, n.º 229, apêndice n.º 113, de 2 de Outubro de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

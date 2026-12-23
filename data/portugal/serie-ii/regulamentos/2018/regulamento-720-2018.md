@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Rua Padre Joaquim Espanca, Vila Viçosa, lado oposto, sentido Praça da Repúbli
 
 Rua Padre Joaquim Espanca junto ao Paço, junto às garagens nos n.os 14, 16 e 42B, complementado com linha amarela contínua na sua extensão;
 
-Rua Padre Joaquim Espanca junto ao Paço, frente aos n.os 21A e 27, do lado direito no sentido Praça da República/largo D. João IV, complementado com linha amarela contínua na sua extensão.
+Rua Padre Joaquim Espanca junto ao Paço, frente aos n.os 21A e 27, do lado direito no sentido Praça da República/largo [nome], complementado com linha amarela contínua na sua extensão.
 
 8 de outubro de 2018. - O Vice-Presidente da Câmara Municipal, Luís Manuel do Nascimento.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2471764:por
 title: Portaria n.º 600/2012
 short_title: null
-summary: Passagem à situação de reserva do MAJ SGE NIM 01782778, José Manuel Lombo
+summary: Passagem à situação de reserva do MAJ SGE NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Portaria n.º 600/2012
 
-Manda o Chefe do Estado-Maior do Exército que o MAJ SGE NIM 01782778, José Manuel Lombo, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o MAJ SGE NIM [número], [nome], transite para a:
 
 Situação de reserva
 
 Nos termos da alínea c) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerados nesta situação desde 11 de setembro de 2012.
 
-3 de outubro de 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Henrique Augusto Fernandes de Melo Gomes, major-general.
+3 de outubro de 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 206450081

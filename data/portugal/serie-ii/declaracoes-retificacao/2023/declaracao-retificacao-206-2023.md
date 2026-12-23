@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 2591/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2591-2023-207752791), publicado no Diário da República, 2.ª série, n.º 39, de 23 de fevereiro, retifica-se o mesmo.
 
-Assim, onde se lê «Subdelegação de competências na Dr.ª Teresa Palaio, no âmbito do Departamento de Obras, Logística e Manutenção» deve ler-se «Subdelegação de competências do vereador Luís Miguel Reisinho de Oliveira Calha, na diretora do Departamento de Obras, Logística e Manutenção, Dr.ª Maria Teresa de Sousa Palaio e Santos Pereira».
+Assim, onde se lê «Subdelegação de competências na Dr.ª [nome], no âmbito do Departamento de Obras, Logística e Manutenção» deve ler-se «Subdelegação de competências do vereador [nome], na diretora do Departamento de Obras, Logística e Manutenção, Dr.ª [nome]».
 
 27 de fevereiro de 2023. - O Presidente da Câmara, Álvaro Manuel Balseiro Amaro.
 

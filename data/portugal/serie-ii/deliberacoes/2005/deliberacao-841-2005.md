@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ VI - Entrada em vigor
 
 A presente deliberação entra em vigor cinco dias após publicação no Diário da República.
 
-17 de Maio de 2005. - Luís Lingnau da Silveira (presidente) - Luís Barroso - Eduardo Campos - Amadeu Guerra - Ana Luísa Geraldes - Alexandre Sousa Pinheiro.
+17 de Maio de 2005. - [nome] (presidente) - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Tabela de procedimentos para efeitos de pagamento de taxas
 

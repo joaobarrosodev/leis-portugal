@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -599,7 +601,7 @@ Concelho do Cartaxo
 
 Freguesias ... Contingente ... Vagas ... Estacionamento
 
-Ereira ... 1 ... 0 ... Rua da República, 4, Ereira.
+Ereira ... 1 ... 0 ... Rua [morada], Ereira.
 
 Lapa ... 1 ... 0 ... Rua de Caetano Valério, Lapa.
 

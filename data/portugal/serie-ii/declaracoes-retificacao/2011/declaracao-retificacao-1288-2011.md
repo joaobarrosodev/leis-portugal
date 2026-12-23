@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1288/2011
 
 Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, a p. 39619, rectifica-se que onde se lê
 
-«Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P. de 16-06-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à Assistente Graduada de Pediatria Helena Maria Pereira Faria Jardim, do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 25 de Maio de 2010»
+«Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P. de 16-06-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à Assistente [nome], do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 25 de Maio de 2010»
 
 deve ler-se:
 
-«Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I. P., de 16 de Junho de 2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à assistente graduada de pediatria Helena Maria Pereira Faria Jardim, do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 28 de Maio de 2010».
+«Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I. P., de 16 de Junho de 2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à assistente graduada de pediatria [nome], do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 28 de Maio de 2010».
 
 9 de Agosto de 2011. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1876585:por
 title: Deliberação n.º 1712/2010
 short_title: null
-summary: Acumulação de funções públicas - técnica principal de radiologia Maria Helena Boeiro
+summary: Acumulação de funções públicas - técnica principal de radiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Faro, E. P. E., de 09.09.2010:
 
-Maria Helena Batista Boeiro, Técnica Principal de Radiologia da carreira de Técnico de Diagnóstico e Terapêutica do Mapa de Pessoal deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro - Universidade do Algarve, nos termos do artº. 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/2.
+[nome], Técnica Principal de Radiologia da carreira de Técnico de Diagnóstico e Terapêutica do Mapa de Pessoal deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro - Universidade do Algarve, nos termos do artº. 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/2.
 
-15 de Setembro de 2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+15 de Setembro de 2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203702172

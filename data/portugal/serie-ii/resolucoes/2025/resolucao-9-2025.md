@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ II - Análise da situação
 
 III - Resolução
 
-7 - Do que antecede, resolve o Conselho Administrativo delegar no Vogal do Conselho Administrativo, Diretor Financeiro, Capitão-de-fragata de Administração Nuno Sacchetti Viana Machado, a competência para autorizar a realização de despesas até ao limite de €50.000,00.
+7 - Do que antecede, resolve o Conselho Administrativo delegar no Vogal do Conselho Administrativo, Diretor Financeiro, Capitão-de-fragata de Administração [nome], a competência para autorizar a realização de despesas até ao limite de €50.000,00.
 
 8 - A delegação de competências mencionada em 7. não pode ser subdelegada.
 
@@ -122,7 +124,7 @@ III - Resolução
 
 10 - Compete à Direção Financeira auditar o integral cumprimento dos normativos legais e internos de todos os atos relativos ao exercício das competências delegadas no âmbito desta resolução.”
 
-O Presidente, João Paulo Ramalho Marreiros, Contra-Almirante. - O Vogal, Nuno Sacchetti Viana Machado, Capitão-de-Fragata. - O Secretário, Mário José de Oliveira Nunes Barra, Capitão-de-Fragata.»
+O Presidente, João Paulo Ramalho Marreiros, Contra-Almirante. - O Vogal, [nome], Capitão-de-Fragata. - O Secretário, [nome], Capitão-de-Fragata.»
 
 5 de dezembro de 2025. - O Diretor-Geral, João Paulo Ramalho Marreiros, Contra-Almirante.
 

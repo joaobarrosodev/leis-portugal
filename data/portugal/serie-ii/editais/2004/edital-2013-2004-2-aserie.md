@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ validation:
 
 Edital n.º 2013/2004 (2.ª série). - Notificação de cancelamento da inscrição de pessoas colectivas mediadoras de seguros. - Ao abrigo do artigo 70.º, n.º 1, alínea b), do Código do Procedimento Administrativo, na sequência da devolução pelos serviços postais das cartas de 21 de Junho e de 25 de Agosto de 2004, remetidas para os respectivos endereços registados no Instituto de Seguros de Portugal (ISP), ficam notificadas as sociedades de mediação de seguros:
 
-2000784, Jorge Elói Silva, Lda., Porto;
+[número], [nome], Lda., Porto;
 
 2001963, Francisco & Irmão, Lda., Mira;
 
 2007476, MARINEL - Soc. Med. Seguros, Lda., Amora;
 
-2008073, Nuno Ventura - Med. Seguros, Lda., Santarém;
+[número], [nome] - Med. Seguros, Lda., Santarém;
 
 2008559, LC - Mediação de Seguros, Lda., Bárrio ACB;
 

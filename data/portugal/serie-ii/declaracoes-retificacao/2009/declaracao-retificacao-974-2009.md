@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152249:por
 title: Declaração de Rectificação n.º 974/2009
 short_title: null
-summary: Rectifica a data da nomeação definitiva do Prof. Doutor Paulo de Lyz Girou Martins Ferrinho, publicado no Diário
-  da República, 2.ª série, n.º 42, de 2 de Março de 2009
+summary: Rectifica a data da nomeação definitiva do Prof. [nome], publicado no Diário da República, 2.ª série, n.º 42, de
+  2 de Março de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 974/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6667/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6667-2009-3380423), publicado no D.R., 2.ª série, n.º 42, referente à nomeação definitiva na categoria de Professor Associado com agregação do Doutor Paulo de Lyz Girou Martins Ferrinho, rectifica-se o seguinte: onde se lê "com efeitos a 03/12/2008" deve ler-se "com efeitos a 01/01/2009".
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6667/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6667-2009-3380423), publicado no D.R., 2.ª série, n.º 42, referente à nomeação definitiva na categoria de Professor Associado com agregação do Doutor [nome], rectifica-se o seguinte: onde se lê "com efeitos a 03/12/2008" deve ler-se "com efeitos a 01/01/2009".
 
 24 de Março de 2009. - A Secretária Executiva, Maria José de Freitas.
 

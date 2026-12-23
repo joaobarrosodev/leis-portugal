@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,8 @@ relationships:
   date: '1999-08-26'
 - type: amended_by
   target: pt:dre:890915:por
-  label: "Exonerados Jorge Zúniga de Almeida Santos e Rui Jorge Barreto das Neves Soares nomeados pelo presente diploma, pela\
-    \ RES.76-A/2002(2ªSÉRIE).2002.11.07.PCM DR.IIS [258]SUPL DE 08/NOV/2002 \0\0"
+  label: "Exonerados [nome] nomeados pelo presente diploma, pela RES.76-A/2002(2ªSÉRIE).2002.11.07.PCM DR.IIS [258]SUPL DE\
+    \ 08/NOV/2002 \0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/76-a-2002-890915
   date: '2002-11-07'
 article_structure:

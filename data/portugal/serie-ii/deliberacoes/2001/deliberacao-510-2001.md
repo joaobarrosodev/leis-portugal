@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação n.º 510/2001. - Nos termos dos artigos 35.º a 41.º do Código d
 
 Delegação de competências
 
-1 - No presidente do conselho de administração, Dr. Fernando Serra Lourinho, com a faculdade de subdelegar, as seguintes competências:
+1 - No presidente do conselho de administração, Dr. [nome], com a faculdade de subdelegar, as seguintes competências:
 
 1.1 - No âmbito da gestão de recursos humanos:
 
@@ -116,7 +118,7 @@ b) Autorizar a inscrição e a participação dos funcionários em estágios, co
 
 Delegação de competências
 
-2 - No administrador-delegado, Dr. Licínio Oliveira de Carvalho, com a faculdade de subdelegar, as seguintes competências:
+2 - No administrador-delegado, Dr. [nome], com a faculdade de subdelegar, as seguintes competências:
 
 2.1 - No âmbito da gestão dos recursos humanos:
 
@@ -144,4 +146,4 @@ b) Autorizar deslocações em serviço, qualquer que seja o meio de transporte, 
 
 A presente deliberação produz efeitos a partir de 1 de Fevereiro de 2001, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora delegados e subdelegados.
 
-22 de Fevereiro de 2001. - O Conselho de Administração: Fernando Serra Lourinho - Licínio Oliveira de Carvalho - Carlos Mariano Lopes da Silva - Emanuel Sismeiro Joaquim.
+22 de Fevereiro de 2001. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,31 +87,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de aspirante a oficial os, cadetes da classe de Técnicos Navais em Regime de Contrato:
 
-9105810, Tiago Miguel Mendes Rento
+[número], [nome]
 
-9103810, Ana Lúcia Carvalho Nunes
+[número], [nome]
 
-9104410, Sofia Daniela Oliveira Moreira Alves
+[número], [nome]
 
-9321910, Sara Alexandra da Costa Chalante
+[número], [nome]
 
-9103410, Maura Sofia Fontes Neves
+[número], [nome]
 
-9105910, Raul Alexandre Duarte Moura
+[número], [nome]
 
-9105110, Duarte José Oliveira Santos
+[número], [nome]
 
-9103710, Ana Lúcia Andrade Nascimento
+[número], [nome]
 
-9103210, Inês Pedrosa Monteiro de Sousa
+[número], [nome]
 
-9105010, João Pedro Aleixo de Oliveira
+[número], [nome]
 
-9106210, Luís Miguel Serralha Pita
+[número], [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 03 de Dezembro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do 9100910 aspirante da classe de Técnicos Navais em Regime de Contrato Marco António Coelho Brandão.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do [número] aspirante da classe de Técnicos Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 28-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

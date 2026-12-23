@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1571/2003 - AP. - Por deliberação de 16 de Outubro de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Filipa Filomena de Passos Palmeira - autorizado o contrato de trabalho a termo certo como técnica superior de 2.ª classe, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 20 de Outubro de 2003.
+[nome] - autorizado o contrato de trabalho a termo certo como técnica superior de 2.ª classe, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 20 de Outubro de 2003.
 
 29 de Outubro de 2003. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

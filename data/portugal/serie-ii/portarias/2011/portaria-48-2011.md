@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2095770:por
 title: Portaria n.º 48/2011
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata Carlos Alexandre Ferreira Garcia
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 48/2011
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Marinha 22783, Carlos Alexandre Ferreira Garcia (supranumerário ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 24 de Setembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, deixando de estar demorado na promoção, ficando na situação de supranumerário ao quadro, de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado estatuto, e colocado na 1.ª posição remuneratória do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Marinha [número], [nome] (supranumerário ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 24 de Setembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, deixando de estar demorado na promoção, ficando na situação de supranumerário ao quadro, de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado estatuto, e colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 21783 capitão-de-mar-e-guerra da classe de Marinha Augusto António Alves Salgado e à direita do 22382 capitão-de-mar-e-guerra da classe de Marinha Paulo Manuel José Isabel.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Marinha [nome] e à direita do [número] capitão-de-mar-e-guerra da classe de Marinha [nome].
 
 27-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

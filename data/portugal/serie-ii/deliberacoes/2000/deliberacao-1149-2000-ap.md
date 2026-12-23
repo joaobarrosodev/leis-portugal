@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1149/2000 - AP. - Por deliberação de 27 de Abril de 2000 do conselho de administração do Hospital de São João de Deus, Vila Nova de Famalicão, e despacho de 9 de Junho de 2000 da chefe de Divisão de Gestão de Recursos Humanos, no uso de competência subdelegada:
 
-Maria de Fátima Veloso da Costa, enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 14 de Junho de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 14 de Junho de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 16 de Junho de 2000. - A Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

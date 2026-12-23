@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:893148121:por
 title: Deliberação n.º 1403/2024
 short_title: null
-summary: Designação, em regime de substituição, de Carlos Manuel Marques Pereira, no cargo de chefe da Equipa de Administração,
-  Património e Centro Gráfico, do Centro Distrital de Viseu.
+summary: Designação, em regime de substituição, de [nome], no cargo de chefe da Equipa de Administração, Património e Centro
+  Gráfico, do Centro Distrital de Viseu.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Diretivo deliberou, em 29 de agosto de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, artigo 27.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, em regime de substituição, o seguinte trabalhador do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular anexa à presente deliberação:
 
-1 - Carlos Manuel Marques Pereira, técnico superior, no cargo de Chefe de Equipa de Administração, Património e Centro Gráfico, do Núcleo Administrativo, Financeiro e Recursos Humanos, do Centro Distrital de Viseu;
+1 - [nome], técnico superior, no cargo de Chefe de Equipa de Administração, Património e Centro Gráfico, do Núcleo Administrativo, Financeiro e Recursos Humanos, do Centro Distrital de Viseu;
 
 2 - A presente Deliberação produz efeitos 1 de setembro de 2024.
 
@@ -101,12 +103,6 @@ O Conselho Diretivo deliberou, em 29 de agosto de 2024, nos termos e ao abrigo d
 
 Nota curricular
 
-Carlos Manuel Marques Pereira, Licenciado em Contabilidade pela Escola Superior de Tecnologia e Gestão de Viseu, do Instituto Politécnico de Viseu, é técnico superior do Instituto da Segurança Social, I. P.
-
-Foi assistente administrativo no Núcleo de Administração e Contabilidade, do Instituto de Gestão Financeira da Segurança Social, Delegação Distrital de Viseu, entre janeiro de 2002 e junho de 2004.
-
-Posteriormente passou a técnico administrativo no Núcleo de Administração e Património, do Centro Distrital da Segurança Social de Viseu, exercendo funções de apoio e coordenação do serviço de manutenção.
-
-De 2008 a 2009 desempenhou funções de técnico de informática no Núcleo de Planeamento e Gestão de Informação, do Centro Distrital de Viseu; de 2009 a 2012 exerceu funções como técnico de informática do Instituto de Informática, I. P.; de 2012 a 2023 exerceu funções como Chefe da Equipa de Administração, Património de Centro Gráfico, no Centro Distrital de Viseu.
+[…]
 
 318243099

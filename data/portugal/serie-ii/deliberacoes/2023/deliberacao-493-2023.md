@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:212849930:por
 title: Deliberação n.º 493/2023
 short_title: null
-summary: Delegação de poderes no Dr. José Miguel Almeida e na Dr.ª Teresa Gil, vogais do conselho de administração da Comissão
-  do Mercado de Valores Mobiliários (CMVM) para autorizar a aplicação/desaplicação de excedentes de tesouraria em certificados
-  especiais de dívida de curto prazo (CEDIC)
+summary: Delegação de poderes no Dr. [nome] e na Dr.ª [nome], vogais do conselho de administração da Comissão do Mercado de
+  Valores Mobiliários (CMVM) para autorizar a aplicação/desaplicação de excedentes de tesouraria em certificados especiais
+  de dívida de curto prazo (CEDIC)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 20 de abril de 2023, delegar, nos termos da alínea j) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. José Miguel Almeida e na Dra. Teresa Gil, ambos Vogais do Conselho de Administração da CMVM, o poder de, em conjunto e por unanimidade, autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP), até ao limite de 10 milhões de euros.
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 20 de abril de 2023, delegar, nos termos da alínea j) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. [nome] e na Dra. [nome], ambos Vogais do Conselho de Administração da CMVM, o poder de, em conjunto e por unanimidade, autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP), até ao limite de 10 milhões de euros.
 
 A presente deliberação produz efeitos a partir da data de publicação.
 

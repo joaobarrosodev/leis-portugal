@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,62 +86,62 @@ validation:
 
 Portaria n.º 1290/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, os seguintes segundos-tenentes da classe do serviço especial:
 
-502882, 2TEN SEE Fernando Manuel Silva Mota.
+[número], 2TEN SEE [nome].
 
-418182, 2TEN SEE Aníbal Paulo Calado Ribeiro Saldanha.
+[número], 2TEN SEE [nome].
 
-405683, 2TEN SEE Manuel César Tibério Magarreiro.
+[número], 2TEN SEE [nome].
 
-500787, 2TEN SEE Henrique Rato Caldeira.
+[número], 2TEN SEE [nome].
 
-403086, 2TEN SEC João José Vieira Serra.
+[número], 2TEN SEC [nome].
 
-501386, 2TEN SEE António Fernando Brochado Ribeiro.
+[número], 2TEN SEE [nome].
 
-254182, 2TEN SEH António Lavajo Brigas.
+[número], 2TEN SEH [nome].
 
-502282, 2TEN SEH José Augusto Brites de Pinho.
+[número], 2TEN SEH [nome].
 
-402785, 2TEN SEH Dinis Manuel Duarte de Oliveira.
+[número], 2TEN SEH [nome].
 
-415581, 2TEN SEH Vítor Manuel Arruda Vasconcelos Capelo.
+[número], 2TEN SEH [nome].
 
-413782, 2TEN SEC Aníbal José da Silva Setoca.
+[número], 2TEN SEC [nome].
 
-501387, 2TEN SEH Luís Manuel de Jesus Correia.
+[número], 2TEN SEH [nome].
 
-74686, 2TEN SEP José António Neves Ferreira.
+[número], 2TEN SEP [nome].
 
-74886, 2TEN SEP José Sevivas Marracho.
+[número], 2TEN SEP [nome].
 
-73887, 2TEN SEP José Carlos Teixeira Fernandez.
+[número], 2TEN SEP [nome].
 
-75087, 2TEN SEP Victor Gabriel Monteiro Pires.
+[número], 2TEN SEP [nome].
 
-60288, 2TEN SEP João Luís Moreira Gaspar.
+[número], 2TEN SEP [nome].
 
-76388, 2TEN SEP João Manuel do Rosário Guerreiro.
+[número], 2TEN SEP [nome].
 
-60889, 2TEN SEP Paulo Alexandre Pereira Loura.
+[número], 2TEN SEP [nome].
 
-60089, 2TEN SEG Mário Júlio Teixeira Pinto.
+[número], 2TEN SEG [nome].
 
-76289, 2TEN SEP Pedro Alexandre Ribeiro Soares.
+[número], 2TEN SEP [nome].
 
-73789, 2TEN SEG Fernando Gonçalves Rodrigues Mendes.
+[número], 2TEN SEG [nome].
 
-74089, 2TEN SEP José Manuel Saraiva de Oliveira.
+[número], 2TEN SEP [nome].
 
-74189, 2TEN SEP Marco Luís de Morais Monteiro de Sousa Ferreira.
+[número], 2TEN SEP [nome].
 
-74289, 2TEN SEG António José Borges Reis.
+[número], 2TEN SEG [nome].
 
-67790, 2TEN SEG Paulo César Mosca Rodrigues.
+[número], 2TEN SEG [nome].
 
-5502491, 2TEN SEG Alexandre Correia Nunes da Silva.
+[número], 2TEN SEG [nome].
 
 Satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 2 de Outubro de 2003, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos no n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 408686, primeiro-tenente da classe do serviço especial Francisco José Gaspar Carapinha.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número], primeiro-tenente da classe do serviço especial [nome].
 
 7 de Outubro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

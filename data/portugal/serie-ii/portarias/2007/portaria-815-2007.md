@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982053:por
 title: Portaria n.º 815/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TABST 057398-B, Rui Manuel da Conceição Mira Coroa
+summary: Promoção ao posto de MAJ do CAP TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TABST:
 
 Major:
 
-CAP TABST Q 057398-B, Rui Manuel da Conceição Mira Coroa, GAEMFA.
+CAP TABST Q [número], [nome], GAEMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 045237-J, António Jorge Lopes de Oliveira, verificada em 11 de Junho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número], [nome], verificada em 11 de Junho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Junho de 2007.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do MAJ TABST 066559-C, Carlos Manuel Marques Rebelo dos Santos.
+Fica colocado na respectiva lista de antiguidade à esquerda do MAJ TABST [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

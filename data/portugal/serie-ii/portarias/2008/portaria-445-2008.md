@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2189029:por
 title: Portaria n.º 445/2008
 short_title: null
-summary: Promoção a Ten RC do alferes (NIM 18550197) Miguel Nuno Soares Semblano Pinheiro
+summary: Promoção a Ten RC do alferes (NIM [número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao posto de tenente desde 29-12-2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes a seguir mencionado:
 
-- ALF RC (NIM 18550197) Miguel Nuno Soares Semblano Pinheiro - RI 10.
+- ALF RC (NIM [número]) [nome] - RI 10.
 
-25 de Fevereiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+25 de Fevereiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

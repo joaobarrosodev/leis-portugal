@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,17 +142,17 @@ Entrevista.
 
 10 - O júri terá a seguinte composição:
 
-Presidente - Ilídio Duarte Rodrigues, professor-coordenador do Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL).
+Presidente - [nome], professor-coordenador do Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL).
 
 Vogais efectivos:
 
-Maria Luísa Matos Reis Pereira Cabral Sacadura, professora-adjunta da Escola Superior de Gestão de Santarém (ESGS).
+[nome], professora-adjunta da Escola Superior de Gestão de Santarém (ESGS).
 
-Ana Teresa Silva Veiga Duarte, professora-adjunta da Escola Superior de Gestão de Santarém (ESGS).
+[nome], professora-adjunta da Escola Superior de Gestão de Santarém (ESGS).
 
 Vogais suplentes:
 
-António Rocha Dias de Andrade, professor-adjunto do Instituto Superior de Contabilidade e Administração de Aveiro (ISCAA).
+[nome], professor-adjunto do Instituto Superior de Contabilidade e Administração de Aveiro (ISCAA).
 
 11 - Prazo de validade - o concurso é válido para esta vaga, caducando com o preenchimento da mesma.
 

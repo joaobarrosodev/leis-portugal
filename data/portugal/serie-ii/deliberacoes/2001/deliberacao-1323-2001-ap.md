@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1323/2001 - AP. - Por deliberação do conselho de administração de 4 de Janeiro de 2001:
 
-Francisco Daniel Pereira Pião e Maria Sara Silva, auxiliares de apoio e vigilância - celebrados os contratos de trabalho a termo certo ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos e o vencimento correspondente ao índice 134 do anexo I ao [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, e dos artigos 41.º e 51.º do decreto-lei da execução orçamental, a partir de 15 de Janeiro de 2001.
+[nome], auxiliares de apoio e vigilância - celebrados os contratos de trabalho a termo certo ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos e o vencimento correspondente ao índice 134 do anexo I ao [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, e dos artigos 41.º e 51.º do decreto-lei da execução orçamental, a partir de 15 de Janeiro de 2001.
 
 13 de Junho de 2001. - O Administrador Hospitalar e Director do Serviço de Gestão de Recursos Humanos, por competência delegada, Fernando Neto.

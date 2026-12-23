@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 63/2009
 
-Por ter saído com inexactidão o aviso n.º 28638/2008, publicado no D.R. n.º 232, 2.ª Série, de 2 de Dezembro de 2008, rectifica-se onde se lê «1.º Vogal Efectivo - Dr. Henrique Manuel Barrelas Rita, Assistente de Medicina Interna do Hospital do Litoral Alentejano» deve ler-se «1.º Vogal Efectivo - Dr. Henrique José Barrelas Rita, Assistente de Medicina Interna do Hospital do Litoral Alentejano.»
+Por ter saído com inexactidão o aviso n.º 28638/2008, publicado no D.R. n.º 232, 2.ª Série, de 2 de Dezembro de 2008, rectifica-se onde se lê «1.º Vogal Efectivo - Dr. [nome], Assistente de Medicina Interna do Hospital do Litoral Alentejano» deve ler-se «1.º Vogal Efectivo - Dr. [nome], Assistente de Medicina Interna do Hospital do Litoral Alentejano.»
 
 22 de Dezembro de 2008. - A Presidente do Conselho de Administração, Adelaide Belo.

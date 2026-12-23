@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 Assim, na DREALG, onde se lê:
 
-«ES Padre António Vieira»
+«[nome]»
 
 deve ler-se:
 
-«ES Padre António Martins de Oliveira»
+«[nome]»
 
 onde se lê:
 
-«ES Laura Ayres, Faro (distrito), Quarteira (concelho)»
+«ES [nome], Faro (distrito), Quarteira (concelho)»
 
 deve ler-se:
 
-«ES Laura Ayres, Faro (distrito), Loulé (concelho)»
+«ES [nome], Faro (distrito), Loulé (concelho)»
 
 e onde se lê:
 
@@ -123,15 +125,15 @@ Na DREC, onde se lê:
 
 deve ler-se:
 
-«ES de Júlio Dinis»
+«[nome]»
 
 e onde se lê:
 
-«Campus ES Feitor Pinto/ES Campos de Melo»
+«Campus [nome]/[nome]»
 
 deve ler-se:
 
-«Campus ES Frei Heitor Pinto/ES Campos de Melo»
+«Campus [nome]/[nome]»
 
 E na DREN, onde se lê:
 

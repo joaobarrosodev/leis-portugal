@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,8 +102,8 @@ Devidamente homologada pelo Conselho de Administração em 18.10.2023, torna-se 
 
 Lista de classificação final
 
-Andreia Sofia Sousa Botelho Trindade Veiga - 19,85 valores - Aprovada
+[nome] - 19,85 valores - Aprovada
 
-Bárbara Cristina Moreira da Cruz Teixeira Pinto Rodrigues - 19,85 valores - Aprovada
+[nome] - 19,85 valores - Aprovada
 
-Cristina Miranda Cruz - 19,85 valores - Aprovada
+[nome] - 19,85 valores - Aprovada

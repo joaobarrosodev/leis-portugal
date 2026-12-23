@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,19 +204,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 12 - A constituição do júri será a seguinte:
 
-Presidente - Mestre Orlando Isidoro Afonso Rodrigues, presidente do conselho directivo da Escola Superior Agrária deste Instituto.
+Presidente - Mestre [nome], presidente do conselho directivo da Escola Superior Agrária deste Instituto.
 
 Vogais efectivos:
 
-Mestre Fernando Augusto Pereira, professor-adjunto da Escola Superior Agrária deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior Agrária deste Instituto.
 
-Fernando António Torrão Fernandes, técnico superior de 2.ª classe estagiário da Escola Superior Agrária deste Instituto.
+[nome], técnico superior de 2.ª classe estagiário da Escola Superior Agrária deste Instituto.
 
 Vogais suplentes:
 
-Engenheira Paula Sofia Alves do Cabo, assistente do 1.º triénio da Escola Superior Agrária deste Instituto.
+Engenheira [nome], assistente do 1.º triénio da Escola Superior Agrária deste Instituto.
 
-Maria de Jesus Rodrigues Caldeireiro Nunes, técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto.
+[nome], técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

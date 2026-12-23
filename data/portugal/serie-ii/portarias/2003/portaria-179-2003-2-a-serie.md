@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED ADCN (070972-H) José Carlos da Cruz Mirones, EMFADI.
+MAJ MED ADCN ([número]) [nome], EMFADI.
 
-MAJ MED Q (071348-B) Mário Rui Rocha Guerra, CMA.
+MAJ MED Q ([número]) [nome], CMA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED (018589-C) António José Ribeiro da Silva, verificada em 21 de Novembro de 2002.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED ([número]) [nome], verificada em 21 de Novembro de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Novembro de 2002.
 

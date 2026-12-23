@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 124/2006. - Por deliberação do conselho de administração de 30 de Dezembro de 2005:
 
-Ana Bela Ribeiro Gomes e Maria Manuela Canhão Fernandes Marcelino Ferreira, assistentes de anestesiologia - autorizada a progressão à categoria de assistente graduado de anestesiologia ao abrigo da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a partir de 23 de Fevereiro de 2005 e de 9 de Fevereiro de 2004, respectivamente. (Não carece de fiscalização prévia.)
+[nome], assistentes de anestesiologia - autorizada a progressão à categoria de assistente graduado de anestesiologia ao abrigo da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a partir de 23 de Fevereiro de 2005 e de 9 de Fevereiro de 2004, respectivamente. (Não carece de fiscalização prévia.)
 
 4 de Janeiro de 2006. - O Vogal do Conselho de Administração, Ricardo Silva Santos.

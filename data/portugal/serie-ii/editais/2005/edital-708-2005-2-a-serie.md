@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Xavier Monteys Roig, professor catedrático do Departamento de Projectes Arquitectònics da Escola Técnica Superior de Arquitectura del Vallès da Universidade Politécnica da Catalunha.
+Doutor [nome], professor catedrático do Departamento de [nome] da Escola Técnica Superior de Arquitectura del Vallès da Universidade Politécnica da Catalunha.
 
-Doutor Mário Júlio Teixeira Kruger, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Manuel Correia Fernandes, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutora Maria Clara Teles Mendes, professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Jorge Novais Telles Faria Corrêa Bastos, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Esteves Guimarães, professor associado da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor associado da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor José Manuel Aguiar Portela da Costa, professor associado da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

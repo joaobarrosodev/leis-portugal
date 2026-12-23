@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Com a entrada em vigor da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/det
 
 Impôs-se, assim, a necessidade de, por aplicação do regime previsto no artigo 19.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, elaborar a lista nominativa do pessoal colocado em situação de mobilidade especial.
 
-Nestes termos, e cumpridas que foram todas as formalidades legais, publique-se a lista nominativa do pessoal do Centro Hospitalar do Médio Ave, E.P.E., colocado em situação de mobilidade especial, a qual produz efeitos no dia seguinte ao da sua publicação, referente a José Gonçalo Alves Correia da Silva, enfermeiro graduado, na situação de licença sem vencimento de longa duração desde 01 de Agosto de 1996 e que pretendia retomar as respectivas funções.
+Nestes termos, e cumpridas que foram todas as formalidades legais, publique-se a lista nominativa do pessoal do Centro Hospitalar do Médio Ave, E.P.E., colocado em situação de mobilidade especial, a qual produz efeitos no dia seguinte ao da sua publicação, referente a [nome], enfermeiro graduado, na situação de licença sem vencimento de longa duração desde 01 de Agosto de 1996 e que pretendia retomar as respectivas funções.
 
 Lista nominativa dos funcionários do Centro Hospitalar do Médio Ave, E.P.E., colocados em situação de mobilidade especial
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 690/2001 (2.ª série). - Por portaria de 7 de Março de 2001 do GEN CEME, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto, o:
 
-MAJ SGE 60548370, António Manuel Pereira Neves.
+MAJ SGE [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro após a promoção, nos termos do n.º 1.º da [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), de 24 de Fevereiro, pelo que não encerra vaga.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR SGE 15695268, António Gomes de Almeida.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR SGE [número], [nome].
 
 9 de Março de 2001. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, COR ART.

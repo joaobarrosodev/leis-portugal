@@ -582,7 +582,29 @@ def _table_cells(text: str) -> Iterable[tuple[int, int, str]]:
             offset += len(line)
 
 
-_CV_HEADING = re.compile(r"(?im)^\W*(?:anexo\W*)?(?:(?:nota|s[íi]ntese|sinopse|resumo)s?\s+curricular(?:es)?|curriculum\s+vitae|curr[íi]culo(?:\s+\w+){0,2})\W*(?:de\s[^\n]{0,90}|d[oa]\s[^\n]{0,90})?$")
+_CV_HEADING = re.compile(
+    r"(?im)^\W*(?:anexo(?:\s+(?:[IVXL]+|\d+|[A-Z]))?\b\W*)?(?:(?:nota|s[íi]ntese|sinopse|resumo)s?\s+curricular(?:es)?\W*(?:de\s[^\n]{0,90}|d[oa]\s[^\n]{0,90})?|"
+    r"(?P<plain>curriculum\s+vitae|curr[íi]culo(?:\s+s[íi]ntese)?)(?:\s+de\s[^\n]{0,90})?(?<![;,.]))[ \t]*$"
+)
+# O que não é o percurso de ninguém: o articulado de um regulamento ou outro anexo.
+_AFTER_CV = re.compile(r"(?m)^(?:#+\s*)?(?:Artigo\s+\d|CAP[ÍI]TULO\s|SEC[ÇC][ÃA]O\s+[IVX]+|Cl[áa]usula\s|ANEXO\b|Anexo\s+[IVX]+\b)")
+
+
+def _cv_sections(text: str) -> Iterable[tuple[int, int]]:
+    """O percurso de cada pessoa: identifica-a mesmo sem o nome, e por isso sai até ao fim, até à assinatura ou até ao anexo seguinte."""
+    done = 0
+    for heading in _CV_HEADING.finditer(text):
+        # «... os seguintes documentos:», «Carta de motivação;»: numa lista do que se entrega, «Curriculum vitae» é só mais um.
+        if heading.start() < done or heading["plain"] and text[: heading.start()].rstrip().endswith((":", ";", ",")):
+            continue
+        ends = [match.start() for match in re.finditer(r"(?m)^.*$", text) if match.start() > heading.end() and _SIGNATURE_LINE.match(match.group(0))][:1]
+        if other := _AFTER_CV.search(text, heading.end() + 1):
+            ends.append(other.start())
+        done = min(ends, default=len(text.rstrip()))
+        section = text[heading.end() : done]
+        if section.strip(" \n…«»[]."):  # se não, já foi cortada
+            yield heading.end() + len(section) - len(section.lstrip()), heading.end() + len(section.rstrip())
+
 
 
 # Terras e palavras comuns que também são apelidos: só contam coladas a um nome.
@@ -735,14 +757,7 @@ _STREET_NAME = re.compile(
 
 def _cuts(text: str) -> list[Cut]:
     """O que sai do texto (já sem marcação e sem o nome de quem assina)."""
-    found: list[Cut] = []
-    heading = _CV_HEADING.search(text)
-    if heading:
-        # O percurso de uma pessoa identifica-a mesmo sem o nome: sai até ao fim ou até à assinatura.
-        end = next((match.start() for match in re.finditer(r"(?m)^.*$", text) if match.start() > heading.end() and _SIGNATURE_LINE.match(match.group(0))), len(text.rstrip()))
-        section = text[heading.end() : end]
-        if section.strip(" \n…«»[]."):  # se não, já foi cortada
-            found.append(Cut(heading.end() + len(section) - len(section.lstrip()), heading.end() + len(section.rstrip()), "currículo"))
+    found = [Cut(start, end, "currículo") for start, end in _cv_sections(text)]
     names: list[tuple[int, int]] = []
     for run, start in _runs(text):
         if _looks_like_person(run) and not _is_parish(text, run, start) and not _PLACE_BEFORE.search(text[max(0, start - 120) : start]):

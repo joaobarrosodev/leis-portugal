@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Em 20 de Agosto de 1999, e por se ter verificado que haviam sido omitidas na del
 
 Nimed pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagem de 10 unidades, com o registo n.º 9692210;
 
-Aulin pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º 9696815;
+Aulin pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º [número];
 
-Nimesulide HPF Júnior, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
+[nome], granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
 
 Donulide pediátrico, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2265890.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ validation:
 
 # Edital n.º 220/2006 (2.ª série) - AP
 
-Edital n.º 220/2006 (2.ª série) - AP. - António Manuel Leitão Borges, licenciado em Engenharia Civil e presidente da Câmara Municipal de Resende, faz público, em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, que a Câmara Municipal de Resende, na sua reunião de 21 de Fevereiro de 2006, aprovou o projecto de alteração ao Regulamento Municipal de Urbanização, Edificação e Taxas e ao capítulo III da tabela de taxas, tarifas e outros preços, que irá manter-se em apreciação pública pelo prazo de 30 dias úteis contados a partir da data da sua publicação no Diário da República.
+Edital n.º 220/2006 (2.ª série) - AP. - [nome], licenciado em Engenharia Civil e presidente da Câmara Municipal de Resende, faz público, em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, que a Câmara Municipal de Resende, na sua reunião de 21 de Fevereiro de 2006, aprovou o projecto de alteração ao Regulamento Municipal de Urbanização, Edificação e Taxas e ao capítulo III da tabela de taxas, tarifas e outros preços, que irá manter-se em apreciação pública pelo prazo de 30 dias úteis contados a partir da data da sua publicação no Diário da República.
 
 Quaisquer sugestões e ou eventuais reclamações deverão ser dirigidas por escrito ao presidente da Câmara dentro do prazo já referido.
 
 Para constar se lavraram o presente edital e outros de igual teor, que vão ser afixados nos locais de estilo do concelho.
 
-E eu, Maria Carminda Duarte, chefe de divisão de Gestão Administrativa e de Assuntos Culturais e Desportivos da Câmara Municipal de Resende, o subscrevi.
+E eu, [nome], chefe de divisão de Gestão Administrativa e de Assuntos Culturais e Desportivos da Câmara Municipal de Resende, o subscrevi.
 
 15 de Março de 2006. - O Presidente da Câmara, António Borges.
 

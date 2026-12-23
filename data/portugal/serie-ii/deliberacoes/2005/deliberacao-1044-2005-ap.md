@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ validation:
 
 Deliberação n.º 1044/2005 - AP. - Por deliberação do conselho de administração de 14 de Outubro de 2004, ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 4 de Fevereiro de 2005, foi autorizada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com as seguintes auxiliares de acção médica, e com efeitos a partir das seguintes datas:
 
-Albertina Jesus Tavares Silva - 21 de Outubro de 2004.
+[nome] - 21 de Outubro de 2004.
 
-Tânia Isabel Barroso Marques Sousa - 20 de Outubro de 2004.
+[nome] - 20 de Outubro de 2004.
 
-Manuela Alexandra Rodrigues Estrela Gouveia - 20 de Outubro de 2004.
+[nome] - 20 de Outubro de 2004.
 
-Maria de Fátima Lourenço Simões - 21 de Outubro de 2004.
+[nome] - 21 de Outubro de 2004.
 
-Eduardo Jorge Pena Oliveira - 21 de Outubro de 2004.
+[nome] - 21 de Outubro de 2004.
 
-Anica de Jesus Sousa - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Cidália Maria Vargas - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Maria Lucrécia Martins Reinaldo - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

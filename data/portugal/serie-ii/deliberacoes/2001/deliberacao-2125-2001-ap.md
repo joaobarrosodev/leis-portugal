@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2125/2001 - AP. - Por deliberação de 25 de Outubro de 2001 do conselho de administração:
 
-Susana Isabel Ferreira Lopes, enfermeira do serviço de neonatologia - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), pelo período de um mês, com início em 1 de Dezembro de 2001.
+[nome], enfermeira do serviço de neonatologia - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), pelo período de um mês, com início em 1 de Dezembro de 2001.
 
 8 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

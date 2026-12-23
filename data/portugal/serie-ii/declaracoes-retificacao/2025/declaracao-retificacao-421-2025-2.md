@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 Onde se lê:
 
-«[...] ao trabalhador: António Pedro Branco Gomes de Sousa Maia, técnico superior do mapa de pessoal da Direção-Geral das Atividades Económicas, até ao dia 30 de maio de 2027.»
+«[...] ao trabalhador: [nome], técnico superior do mapa de pessoal da Direção-Geral das Atividades Económicas, até ao dia 30 de maio de 2027.»
 
 deve ler-se:
 
-«[...] ao trabalhador: António Pedro Branco Gomes de Sousa Maia, técnico superior do mapa de pessoal da Direção-Geral das Atividades Económicas, até ao dia 30 de junho de 2027.»
+«[...] ao trabalhador: [nome], técnico superior do mapa de pessoal da Direção-Geral das Atividades Económicas, até ao dia 30 de junho de 2027.»
 
 17 de abril de 2025. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel. - 10 de abril de 2025. - O Secretário de Estado da Economia, João Rui da Silva Gomes Ferreira.
 

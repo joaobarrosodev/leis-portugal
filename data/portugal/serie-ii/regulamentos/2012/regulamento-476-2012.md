@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 476/2012
 
-Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal de Lagoa aprovou em sua sessão extraordinária realizada no dia 1 de outubro de 2012, sob proposta da Câmara Municipal, aprovada na reunião ordinária realizada no dia 17 de julho de 2012 o «Regulamento Hortas Comunitárias LagoaSocial», cujo projeto foi publicitado no Diário da República, 2.ª série n.º 159, de 17 de agosto de 2012 e submetido a apreciação pública nos termos do disposto nos artigos 117.º e 118.º do Código do Procedimento Administrativo.
+Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal de Lagoa aprovou em sua sessão extraordinária realizada no dia 1 de outubro de 2012, sob proposta da Câmara Municipal, aprovada na reunião ordinária realizada no dia 17 de julho de 2012 o «Regulamento Hortas Comunitárias [nome]», cujo projeto foi publicitado no Diário da República, 2.ª série n.º 159, de 17 de agosto de 2012 e submetido a apreciação pública nos termos do disposto nos artigos 117.º e 118.º do Código do Procedimento Administrativo.
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento que entrará em vigor no dia seguinte à sua publicação no Diário da República.
 
@@ -114,11 +116,11 @@ Assim, no uso das competências previstas nos artigos 112.º n.º 8 e artigo 241
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as regras de participação no Projeto Hortas Comunitárias LagoaSocial, no âmbito do procedimento de atribuição de talhões aos agregados familiares residentes no concelho de Lagoa, Algarve.
+O presente regulamento estabelece as regras de participação no Projeto Hortas Comunitárias [nome], no âmbito do procedimento de atribuição de talhões aos agregados familiares residentes no concelho de Lagoa, Algarve.
 
 ###### Artigo 2.º — Objetivos das Hortas Comunitárias LagoaSocial
 
-Os principais objetivos do Projeto Hortas Comunitárias LagoaSocial são:
+Os principais objetivos do Projeto Hortas Comunitárias [nome] são:
 
 Fomentar a prática da agricultura tradicional e biológica, aliada a momentos de lazer e convívio entre a comunidade;
 
@@ -132,13 +134,13 @@ Desenvolver estratégias de promoção do cultivo de bens alimentares para autoc
 
 ###### Artigo 3.º — Definições
 
-No âmbito das Hortas Comunitárias LagoaSocial, entende-se por:
+No âmbito das Hortas Comunitárias [nome], entende-se por:
 
-Horta de Subsistência - espaço cultivado, sem recorrer a produtos químicos de síntese, onde o munícipe retira produtos hortícolas destinados ao autoconsumo e ou troca com os outros utilizadores do espaço;
+[nome] - espaço cultivado, sem recorrer a produtos químicos de síntese, onde o munícipe retira produtos hortícolas destinados ao autoconsumo e ou troca com os outros utilizadores do espaço;
 
-Horta Social - espaço cultivado, sem recorrer a produtos químicos de síntese, onde o morador em habitação social retira produtos hortícolas destinados ao autoconsumo e ou troca com os outros utilizadores do espaço;
+[nome] - espaço cultivado, sem recorrer a produtos químicos de síntese, onde o morador em habitação social retira produtos hortícolas destinados ao autoconsumo e ou troca com os outros utilizadores do espaço;
 
-Horta Pedagógica - espaço cultivado, sem recorrer a produtos químicos de síntese, com infraestruturas de apoio para a formação dos utilizadores, onde se realizam ações de formação, educação e sensibilização da comunidade;
+[nome] - espaço cultivado, sem recorrer a produtos químicos de síntese, com infraestruturas de apoio para a formação dos utilizadores, onde se realizam ações de formação, educação e sensibilização da comunidade;
 
 Hortelão - pessoa que, após a formação adequada fornecida pela Autarquia, cultiva o talhão atribuído de acordo com os princípios da agricultura tradicional e biológica, e trata da horta, segundo as regras definidas no presente regulamento;
 
@@ -154,15 +156,15 @@ Equipamentos de Utilização Partilhada - Equipamentos disponibilizados pela Câ
 
 ###### Artigo 4.º — Destinatários das Hortas Comunitárias LagoaSocial
 
-Podem candidatar-se ao Concurso Público de Classificação para a Atribuição de Talhões no âmbito do Projeto Hortas Comunitárias LagoaSocial, qualquer pessoa singular que represente o respetivo agregado familiar, maior, residente no concelho de Lagoa, que apresente a respetiva candidatura devidamente instruída e através da qual manifesta a aceitação do conteúdo do presente regulamento, de acordo com os seguintes critérios:
+Podem candidatar-se ao Concurso Público de Classificação para a Atribuição de Talhões no âmbito do Projeto Hortas Comunitárias [nome], qualquer pessoa singular que represente o respetivo agregado familiar, maior, residente no concelho de Lagoa, que apresente a respetiva candidatura devidamente instruída e através da qual manifesta a aceitação do conteúdo do presente regulamento, de acordo com os seguintes critérios:
 
-Horta Subsistência - Qualquer munícipe residente no concelho de Lagoa, com idade superior a 18 anos;
+[nome] - Qualquer munícipe residente no concelho de Lagoa, com idade superior a 18 anos;
 
-Horta Social - qualquer munícipe do concelho de Lagoa, maior de idade, que habite no parque habitacional propriedade do Município de Lagoa;
+[nome] - qualquer munícipe do concelho de Lagoa, maior de idade, que habite no parque habitacional propriedade do Município de Lagoa;
 
-Horta Pedagógica - qualquer entidade pública, ou privada de cariz social ou educativo sem fins lucrativos, que intervenha socio educativamente no concelho de Lagoa;
+[nome] - qualquer entidade pública, ou privada de cariz social ou educativo sem fins lucrativos, que intervenha socio educativamente no concelho de Lagoa;
 
-### CAPÍTULO II — Concurso público de classificação para atribuição de talhões no âmbito do projeto Hortas Comunitárias LagoaSocial
+### CAPÍTULO II — Concurso público de classificação para atribuição de talhões no âmbito do projeto Hortas Comunitárias [nome]
 
 ###### Artigo 5.º — Modalidade e prazo de validade dos concursos
 
@@ -190,7 +192,7 @@ Outros aspetos considerados pertinentes.
 
 ###### Artigo 8.º — Critérios de classificação das candidaturas
 
-1 - O Serviço Gestor fará a seleção dos candidatos por cada Horta Comunitária, tendo em conta os seguintes critérios de classificação, cujos indicadores são descriminados no anexo I:
+1 - O Serviço Gestor fará a seleção dos candidatos por cada [nome], tendo em conta os seguintes critérios de classificação, cujos indicadores são descriminados no anexo I:
 
 Rendimento mensal per capita do agregado familiar;
 
@@ -232,7 +234,7 @@ Considera-se agregado familiar do candidato, o conjunto de pessoas que com ele v
 
 2 - Para efeitos do cálculo do rendimento mensal per capita, é considerado o quantitativo que resulto da divisão por 12 dos rendimentos anuais ilíquidos apurados nos termos do número anterior, dividido pelo número de pessoas que compõem o respetivo agregado familiar.
 
-### CAPÍTULO III — Horta Comunitária LagoaSocial
+### CAPÍTULO III — [nome]
 
 ###### Artigo 13.º — Direitos dos hortelãos
 
@@ -298,7 +300,7 @@ A formação é obrigatória para todos os futuros hortelãos, como forma de gar
 
 ###### Artigo 17.º — Organização das Hortas de Lagoa
 
-1 - Cada Horta Comunitária tem as seguintes áreas de atividades demarcadas:
+1 - Cada [nome] tem as seguintes áreas de atividades demarcadas:
 
 Área de Convívio e Lazer;
 
@@ -308,7 +310,7 @@ Talhões individuais de atividade hortícola;
 
 Zonas de passagem: permitem a circulação na horta, devendo estar desimpedidas e em bom estado de conservação.
 
-###### Artigo 18.º — Acordo de utilização das Hortas Comunitárias LagoaSocial
+###### Artigo 18.º — Acordo de utilização das Hortas Comunitárias [nome]
 
 1 - O acordo de utilização, celebrado ao abrigo do presente regulamento, é válido pelo período de um ano, podendo ser renovado por igual período a pedido do utilizador, desde que a situação inicial de atribuição se mantenha.
 
@@ -320,7 +322,7 @@ Zonas de passagem: permitem a circulação na horta, devendo estar desimpedidas 
 
 ###### Artigo 19.º — Custos
 
-As Hortas Comunitárias LagoaSocial têm associado um custo anual para comparticipação nas despesas de água, eletricidade e formação, a determinar anualmente mediante deliberação camarária.
+As Hortas Comunitárias [nome] têm associado um custo anual para comparticipação nas despesas de água, eletricidade e formação, a determinar anualmente mediante deliberação camarária.
 
 ###### Artigo 20.º — Fiscalização
 
@@ -336,13 +338,13 @@ As Hortas Comunitárias LagoaSocial têm associado um custo anual para compartic
 
 2 - O incumprimento das condições expressas no presente regulamento, constituirá qualquer das partes na faculdade de utilizar os mecanismos legais competentes para a resolução do caso que se suscite.
 
-## ANEXO I — Mapa anexo ao Regulamento do Projeto de Regulamento das Hortas Comunitárias LagoaSocial, nos termos do artigos 8.º e 9.º
+## ANEXO I — Mapa anexo ao Regulamento do Projeto de Regulamento das Hortas Comunitárias [nome], nos termos do artigos 8.º e 9.º
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/11/225000000/3772437728.pdf)
 
 ## ANEXO II
 
-Minuta de acordo de utilização, nos termos do artigo 8.º do Regulamento do Projeto de Regulamento das Hortas Comunitárias LagoaSocial.
+Minuta de acordo de utilização, nos termos do artigo 8.º do Regulamento do Projeto de Regulamento das Hortas Comunitárias [nome].
 
 Primeiro outorgante:
 
@@ -428,7 +430,7 @@ Duração, renovação e rescisão
 
 3 - O Segundo outorgante pode, a qualquer altura, rescindir o acordo, devendo do facto informar o Primeiro outorgante com uma antecedência de dez dias úteis, não podendo reclamar qualquer indemnização por eventuais benfeitorias realizadas no local.
 
-4 - A participação do Segundo outorgante no Projeto Hortas Comunitárias LagoaSocial implica a aceitação das normas do Regulamento Geral e a assinatura do presente Acordo.
+4 - A participação do Segundo outorgante no Projeto Hortas Comunitárias [nome] implica a aceitação das normas do Regulamento Geral e a assinatura do presente Acordo.
 
 Cláusula Quinta
 

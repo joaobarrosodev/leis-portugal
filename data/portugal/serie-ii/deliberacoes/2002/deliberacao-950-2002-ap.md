@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 950/2002 - AP. - Por deliberação de 3 de Abril de 2002 do conselho de administração:
 
-Alice Monteiro Baptista Rodeia, auxiliar de acção médica principal, escalão 5, índice 230, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, precedendo concurso, encarregada de sector (área de acção médica), escalão 2, índice 240, do quadro do mesmo Subgrupo Hospitalar, ficando exonerada do anterior lugar desde a data de aceitação da nomeação.
+[nome], auxiliar de acção médica principal, escalão 5, índice 230, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, precedendo concurso, encarregada de sector (área de acção médica), escalão 2, índice 240, do quadro do mesmo Subgrupo Hospitalar, ficando exonerada do anterior lugar desde a data de aceitação da nomeação.
 
 2 de Abril de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

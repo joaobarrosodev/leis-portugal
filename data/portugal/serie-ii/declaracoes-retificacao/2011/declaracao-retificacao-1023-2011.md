@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração de rectificação n.º 1023/2011
 
-Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 150, de 4 de Agosto de 2010, o despacho n.º 12 562/2010, relativamente à nomeação do licenciado António Manuel Domingues Pires como assessor do Gabinete do Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, rectifica-se que onde se lê «4 - O presente despacho produz efeitos a partir de 24 de Julho de 2009.» deve ler-se «4 - O presente despacho produz efeitos a partir de 24 de Julho de 2010.».
+Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 150, de 4 de Agosto de 2010, o despacho n.º 12 562/2010, relativamente à nomeação do licenciado [nome] como assessor do Gabinete do Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, rectifica-se que onde se lê «4 - O presente despacho produz efeitos a partir de 24 de Julho de 2009.» deve ler-se «4 - O presente despacho produz efeitos a partir de 24 de Julho de 2010.».
 
 7 de Junho de 2011. - O Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, Fernando Medina Maciel Almeida Correia.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ validation:
 
 # Deliberação n.º 1007/2006
 
-Por deliberação de 20 de Junho de 2006 do conselho de administração deste Hospital, foram nomeados definitivamente à data de 20 de Junho, precedendo concurso interno de acesso limitado, na categoria de enfermeiro especialista em saúde materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Agosto, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, Maria Manuela Carrilho Pastor, Maria Lisete Cruz Carreiras, Ana Paula Pinto Lopes Tavares, Teresa Isabel Palma Rodrigues, Conceição de Jesus Rodrigues Leal Batista, Sara Elisabete Cavaco Palma, Maria Manuela Pires Nascimento, Manuela Leonor Borreicho Prates Repas e Carlos Antero Guerra Monteiro Rodrigues.
+Por deliberação de 20 de Junho de 2006 do conselho de administração deste Hospital, foram nomeados definitivamente à data de 20 de Junho, precedendo concurso interno de acesso limitado, na categoria de enfermeiro especialista em saúde materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Agosto, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 27 de Junho de 2006. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

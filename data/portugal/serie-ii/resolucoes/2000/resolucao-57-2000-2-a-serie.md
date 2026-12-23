@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear coordenador da Comissão Nacional de Luta contra a SIDA o Prof. Doutor Fernando Aires Alves Nunes Ventura, com o estatuto de encarregado de missão, equiparado a director-geral para todos os efeitos legais, e a duração de três anos.
+1 - Nomear coordenador da Comissão Nacional de Luta contra a SIDA o Prof. [nome], com o estatuto de encarregado de missão, equiparado a director-geral para todos os efeitos legais, e a duração de três anos.
 
 2 - O nomeado fica incumbido, para além do desempenho das tarefas inerentes à coordenação da Comissão Nacional de Luta contra a SIDA, de apresentar uma estratégia de reestruturação orgânica e funcional da actual Comissão que permita uma racionalização e optimização dos meios afectos a este fim, no sentido de melhorar a prevenção e a qualidade de vida dos doentes.
 

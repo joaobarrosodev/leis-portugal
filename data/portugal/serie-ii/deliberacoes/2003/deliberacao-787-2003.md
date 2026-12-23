@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,49 +88,49 @@ Deliberação n.º 787/2003. - Por deliberação de 19 de Março de 2003 do cons
 
 Enfermeira-chefe:
 
-Fátima Cristina Oliveira Silva Pinho.
+[nome].
 
 Enfermeiras especialistas:
 
-Laura Maria Santos Silva Oliveira.
+[nome].
 
-Madalena Martins Dias Costa.
+[nome].
 
-Maria Margarida Neves Torres.
+[nome].
 
-Teresa Jesus Alves Pires Freitas Marinho.
+[nome].
 
 Enfermeiras graduadas:
 
-Ana Paula Barbosa Ferreira Cardoso Figueiredo.
+[nome].
 
-Anabela Vieira Sousa.
+[nome].
 
-Carla Maria Ribeiro Silva Teles.
+[nome].
 
-Cristina Maria Vaz Silva Carvalho.
+[nome].
 
-Delfina Fernandes Antunes Morais.
+[nome].
 
-Ducialina Augusta Jesus Costa Pereira Fernandes.
+[nome].
 
-Maria Baptista Amaral Morais Sarmento.
+[nome].
 
-Maria Cristina Pinhão Leite Leão Rosas Garrido.
+[nome].
 
-Maria Helena Lucas Sá Cachada Oliveira.
+[nome].
 
-Maria João Gomes Fontelonga.
+[nome].
 
-Maria Manuela Moura Mota.
+[nome].
 
-Maria Teresa Ginja Cordeiro.
+[nome].
 
-Martine Charlotte Laly Aguedo.
+[nome].
 
-Rui Manuel Saraiva Guedes Moreira.
+[nome].
 
-Susana Cristina Fonseca Monteiro.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

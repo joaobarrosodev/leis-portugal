@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Portaria n.º 336/2004 (2.ª série)
 
-Portaria n.º 336/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei, conjugado com o artigo 166.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina, graduados em subtenente, 7100103, António José Carmelo Romão, 7100203, Ruy Manuel Guerreiro Fernandes e Fernandes, 7100603, Carla Frederica Mehmel de Espiney Amaro, 7100303, Hugo Roberto Garnacha Constantino, 7100403, Pedro Alexandre Fernandes da Ponte, 7100503, Alexandra Ferreira Ferrão Couto e Vasconcelos, 7100803, Susana João dos Santos Farinha Stapleton Garcia, e 7100703, Cristina Maria Esteves Milho, a contar de 13 de Fevereiro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
+Portaria n.º 336/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei, conjugado com o artigo 166.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina, graduados em subtenente, [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], a contar de 13 de Fevereiro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
 
-Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 7100202, segundo-tenente da classe de médicos navais, Inês Maria Tanganho do Nascimento.
+Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de médicos navais, [nome].
 
 11 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

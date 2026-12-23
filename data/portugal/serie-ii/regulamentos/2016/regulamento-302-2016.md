@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Loteamento da Zona de Atividades Económicas do Polo II - Bombarral (Alteraçõe
 
 30 - Consoante a atividade a exercer, poderão ser exigidos projetos e avaliações acústicas relativamente ao exterior.
 
-Os técnicos municipais, Márcia Carvalho, arq.; Nuno Morais, arq
+Os técnicos municipais, [nome], arq.; [nome], arq
 
 Memória descritiva e justificativa
 

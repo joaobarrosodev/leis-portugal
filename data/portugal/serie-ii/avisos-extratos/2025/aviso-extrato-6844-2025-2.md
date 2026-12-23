@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ ii) Projeto Sumário e Plano de Gestão para a vigência da comissão de serviç
 
 5 - Submissão de candidaturas - a manifestação de interesse individual deverá ser efetuada através de requerimento, dirigido ao Presidente do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E., encaminhado para o Serviço de Gestão de Recursos Humanos para o endereço sgrh@chtmad.min-saude.pt, até à data fixada.
 
-6 - Comissão de análise - a manifestação de interesse individual será analisada por uma comissão de análise composta pelo Sr. Diretor Clínico Hospitalar, Dr. Francisco Esteves, incluindo os vogais Adjuntos do Diretor Clínico: Dr. Filipe Rodrigues e a Dr. Ricardo Almendra.
+6 - Comissão de análise - a manifestação de interesse individual será analisada por uma comissão de análise composta pelo Sr. Diretor Clínico Hospitalar, Dr. [nome], incluindo os vogais Adjuntos do Diretor Clínico: Dr. [nome] e a Dr. [nome].
 
 7 - Análise, discussão e parecer - a seleção dos candidatos será efetuada mediante análise do Curriculum Vitae, Projeto Sumário e Plano de Gestão. Salvaguarda-se a possibilidade de entrevista aos candidatos/as (presencial ou por videoconferência) em caso de necessidade.
 

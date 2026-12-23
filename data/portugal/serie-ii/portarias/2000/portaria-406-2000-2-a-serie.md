@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART Q 005255-J, Onildo Pinheiro Rosa - IAEFA.
+CAP TOCART Q [número], [nome] - IAEFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOCART 014296-E, José António Costa de Almeida, verificada em 1 de Outubro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOCART [número], [nome], verificada em 1 de Outubro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

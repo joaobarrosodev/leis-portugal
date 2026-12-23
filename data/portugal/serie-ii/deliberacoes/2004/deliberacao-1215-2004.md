@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,79 +88,79 @@ Deliberação n.º 1215/2004. - Por deliberação do conselho de administração
 
 1 de Outubro de 2004:
 
-Ana Cândida Silva Ferreira Alves, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ana Paula Romero Sousa, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Eugénia Maria Barbosa Oliveira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Alzira Vale Martins Morais, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Praxedes Lopes Pinto Januário, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Paula Cristina Bernardo Carneiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ana Maria Nogueira Januário Gomes Lemos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Paula Trindade Sequeira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-António Manuel Ganhão Marques Freitas, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Augusta Cármen Costa Coelho Ramalho Vieira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Cristina Maria Vale Magalhães, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Elisa Maria Santos Cardoso, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Francisco José Sousa Santos Sardo, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Francisco Miguel Rocha Pinto Sousa, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Isabel Maria Pereira Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-José António Von Stein Ferreira Gomes, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Lídia Maria Lopes Azevedo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Lúcia Fernanda Tavares, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Margarida Paula Andrade Amaral Santos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Assunção Henriques Duarte, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Clara Silva Cunha Soares, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Eduarda Oliveira Almeida, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Isabel Bento Lopo Teixeira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Lurdes Ferreira Silva Elvas, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Alexandra Rodrigues Gonçalves, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Cristina Moreira Machado Santos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Rosa Maria Romão Jesus Jacinto, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Sónia Maria Silva Rocha Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Stela Marina Marques Benidio, enfermeira graduada.
+[nome], enfermeira graduada.
 
 2 de Outubro de 2004:
 
-Maria Fernanda Alves Branco Miguel, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Roseira Maria Dias Maia Seabra, enfermeira graduada.
+[nome], enfermeira graduada.
 
 8 de Outubro de 2004:
 
-Maria Clara Rodrigues Morais, enfermeira especialista.
+[nome], enfermeira especialista.
 
 9 de Outubro de 2004:
 
-Maria Paula Sousa Rajão Moreno, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Conceição Veiga Guimarães, enfermeira especialista.
+[nome], enfermeira especialista.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

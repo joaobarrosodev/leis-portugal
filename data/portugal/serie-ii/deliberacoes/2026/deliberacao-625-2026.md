@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1127910950:por
 title: Deliberação n.º 625/2026
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Lidia Murgeiro Barbosa Rodrigues para o cargo de coordenadora
-  do Gabinete de Contratação Pública e de Apoio à Gestão de Contratos (GCP).
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de coordenadora do Gabinete de Contratação
+  Pública e de Apoio à Gestão de Contratos (GCP).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 625/2026
 
-Torna-se público que, por deliberação do Conselho Diretivo do Instituto dos Registos e do Notariado, I. P., de 19 de março de 2026, foi designada, com efeitos a 1 de abril de 2026, em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, para o cargo de Coordenadora do Gabinete de Contratação Pública e de Apoio à Gestão de Contratos (GCP) (cargo de direção intermédia de 2.º grau), a Licenciada Lidia Murgeiro Barbosa Rodrigues, Técnica Superior, do mapa de pessoal deste Instituto, nos termos das disposições conjugadas do n.º 1 do artigo 20.º, e n.os1 e 2, do artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
+Torna-se público que, por deliberação do Conselho Diretivo do Instituto dos Registos e do Notariado, I. P., de 19 de março de 2026, foi designada, com efeitos a 1 de abril de 2026, em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, para o cargo de Coordenadora do Gabinete de Contratação Pública e de Apoio à Gestão de Contratos (GCP) (cargo de direção intermédia de 2.º grau), a Licenciada [nome], Técnica Superior, do mapa de pessoal deste Instituto, nos termos das disposições conjugadas do n.º 1 do artigo 20.º, e n.os1 e 2, do artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
 12 de maio de 2026. - A Diretora do Departamento de Recursos Humanos do Instituto dos Registos e do Notariado, I. P., Maria Manuel Borges Meruje.
 

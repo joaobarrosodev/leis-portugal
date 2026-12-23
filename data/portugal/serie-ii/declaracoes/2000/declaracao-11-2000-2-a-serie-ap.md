@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 11/2000 (2.ª série) - AP
 
-Declaração n.º 11/2000 (2.ª série) - AP. - Para os devidos efeitos se publica que, em virtude de o único candidato, José Fortunato da Silva Vieira, ter apresentado desistência do concurso para a categoria de assistente de anatomia patológica da carreira médica hospitalar, cujo concurso institucional interno geral foi aberto por aviso publicado no Diário da República, 2.ª série, n.º 119, de 22 de Maio de 1999, o mesmo é encerrado e considerado deserto.
+Declaração n.º 11/2000 (2.ª série) - AP. - Para os devidos efeitos se publica que, em virtude de o único candidato, [nome], ter apresentado desistência do concurso para a categoria de assistente de anatomia patológica da carreira médica hospitalar, cujo concurso institucional interno geral foi aberto por aviso publicado no Diário da República, 2.ª série, n.º 119, de 22 de Maio de 1999, o mesmo é encerrado e considerado deserto.
 
 28 de Abril de 2000. - O Administrador-Delegado, Lino Henrique Soares Mesquita Machado.

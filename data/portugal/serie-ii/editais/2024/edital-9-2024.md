@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -255,23 +257,23 @@ Nota. - Quando da necessidade de clarificação de dúvidas interpretativas na a
 
 14 - Júri:
 
-Presidente de júri (por delegação de competências do Sr. Presidente deste Instituto): Doutora Alcinda Maria do Sarmento Sacramento Costa dos Reis, Professora Adjunta e Subdiretora da Escola Superior de Saúde do Instituto Politécnico de Santarém.
+Presidente de júri (por delegação de competências do Sr. Presidente deste Instituto): Doutora [nome], Professora Adjunta e Subdiretora da Escola Superior de Saúde do Instituto Politécnico de Santarém.
 
 Vogais efetivos:
 
-Mestre Maria Isabel da Costa Silva, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;
+Mestre [nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;
 
-Doutor Carlos António Sampaio de Jesus Laranjeira, Professor Coordenador na Escola Superior de Saúde do Instituto Politécnico de Leiria;
+Doutor [nome], Professor Coordenador na Escola Superior de Saúde do Instituto Politécnico de Leiria;
 
-Doutora Maria Helena dos Santos Quaresma, Professora Coordenadora na Escola Superior de Enfermagem de Coimbra;
+Doutora [nome], Professora Coordenadora na Escola Superior de Enfermagem de Coimbra;
 
-Doutora Maria Isabel Soares Parente Lajoso Amorim, Professora Coordenadora na Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
+Doutora [nome], Professora Coordenadora na Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
 
-Doutora Patrícia Carla da Silva Pereira, Professora Coordenadora na Escola Superior Enfermagem de Lisboa.
+Doutora [nome], Professora Coordenadora na Escola Superior Enfermagem de Lisboa.
 
 Vogal Suplente:
 
-Doutor Joaquim Manuel de Oliveira Lopes, Professor Coordenador na Escola Superior de Enfermagem de Lisboa;
+Doutor [nome], Professor Coordenador na Escola Superior de Enfermagem de Lisboa;
 
 15 -O Presidente do Júri nas suas ausências e impedimentos será substituído pelo primeiro vogal efetivo.
 
@@ -283,6 +285,6 @@ Doutor Joaquim Manuel de Oliveira Lopes, Professor Coordenador na Escola Superio
 
 14 de dezembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João
 
-Miguel Raimundo Peres Moutão.
+[nome].
 
 317168812

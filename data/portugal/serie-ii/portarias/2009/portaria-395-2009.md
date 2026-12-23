@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 8 Outubro de 2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial a seguir mencionados:
 
-ASP RC - NIM 09619500 - Magda Alexandra da Costa Miranda - EPA;
+ASP RC - NIM [número] - [nome] - EPA;
 
-ASP RC - NIM 08564598 - Carina de Jesus Porto da Liberdade Sobreiros - RA 5.
+ASP RC - NIM [número] - [nome] - RA 5.
 
 Por subdelegação do major-general DARH, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

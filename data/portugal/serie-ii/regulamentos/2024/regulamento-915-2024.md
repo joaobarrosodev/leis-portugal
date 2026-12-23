@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ O proprietário e editor da INGENIUM é a Ordem dos Engenheiros e o Diretor e Di
 
 O Conselho Diretivo Nacional elabora o Regulamento Editorial e Comunicacional, atendendo ao disposto no n.º 1 do artigo 58.º e no artigo 133.º, ambos do EOE, sendo posteriormente aprovado pela Assembleia de Representantes, nos termos da alínea f) do n.º 5 do artigo 39.º do EOE e após verificação da conformidade legal e estatutária pelo Conselho de Supervisão, à semelhança dos restantes Regulamentos.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

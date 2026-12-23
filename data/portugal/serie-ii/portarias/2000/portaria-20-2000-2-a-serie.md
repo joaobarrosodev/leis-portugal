@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Oficiais PA RC:
 
 Alferes:
 
-ASPOF PA 126122-D, Ricardo Daniel de Jesus Fernandes - DGMFA.
+ASPOF PA [número], [nome] - DGMFA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Julho de 1999.
 

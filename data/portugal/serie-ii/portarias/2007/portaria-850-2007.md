@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2673260:por
 title: Portaria n.º 850/2007
 short_title: null
-summary: Gradua no posto de capitão-de-mar-e-guerra da classe de marinha o 20980, capitão-de-fragata José António Croca Favinha
+summary: Gradua no posto de capitão-de-mar-e-guerra da classe de marinha o [número], capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 850/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-de-mar-e-guerra o 20980, capitão-de-fragata da classe de marinha José António Croca Favinha (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º do EMFAR, a contar de 10 de Setembro de 2007, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-de-mar-e-guerra o [número], capitão-de-fragata da classe de marinha [nome] (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º do EMFAR, a contar de 10 de Setembro de 2007, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
 
 13 de Setembro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

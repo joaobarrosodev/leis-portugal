@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2435/2005 - AP. - Por deliberação do conselho de administração de 25 de Maio de 2005:
 
-Dr.ª Maria Susana Costa de Oliveira Gonçalves de Figueiredo - nomeada precedendo concurso interno geral de acesso chefe de serviço de endocrinologia do quadro de pessoal médico deste Hospital, escalão 2, índice 185, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome] - nomeada precedendo concurso interno geral de acesso chefe de serviço de endocrinologia do quadro de pessoal médico deste Hospital, escalão 2, índice 185, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Junho de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

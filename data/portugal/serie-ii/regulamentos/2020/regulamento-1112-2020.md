@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Regulamento do Mestrado em Tecnologias Geoespaciais (Master of Science in Geospa
 
 ###### Artigo 1.º — Criação
 
-1 - A Universidade Nova de Lisboa, através do Instituto Superior de Estatística e Gestão de Informação - Nova Information Management School (NOVA IMS) sob proposta do Conselho Científico, criou em consórcio com a Universidad Jaume I (UJI), Castellón, Espanha e a Westfaelische Wilhelms-Universität Münster (WWU), Alemanha, o 2.º Ciclo em Tecnologias Geoespaciais, conducente ao grau de mestre, registado na Direção-Geral do Ensino Superior com o número R/A-Ef 3221/2011 com as alterações introduzidas no registo número R/A-Ef 3221/2011/AL01.
+1 - A Universidade Nova de Lisboa, através do Instituto Superior de Estatística e Gestão de Informação - Nova Information Management School (NOVA IMS) sob proposta do Conselho Científico, criou em consórcio com a [nome] I (UJI), Castellón, Espanha e a [nome] (WWU), Alemanha, o 2.º Ciclo em Tecnologias Geoespaciais, conducente ao grau de mestre, registado na Direção-Geral do Ensino Superior com o número R/A-Ef 3221/2011 com as alterações introduzidas no registo número R/A-Ef 3221/2011/AL01.
 
 2 - O grau de mestre é titulado por uma carta de curso, de acordo com o determinado no artigo 49.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a nova redação dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto.
 

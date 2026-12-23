@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2559/2010
 
 No Diário da República, 2.ª série, n.º 223, de 17 de Novembro de 2010, a p. 56657, foi publicado com inexactidão o último parágrafo do n.º 16 do aviso n.º 23805/2010, referente ao procedimento concursal n.º 64/2010.
 
-Assim, onde se lê «Vogais suplentes: Ana Maria André, e Carita Fabiana Santos, ambas Técnicas Superiores da carreira de Técnico Superior.» deve ler-se «Vogais suplentes: Ana Maria André e Lina Maria Santos Guerreiro Silva, ambas técnicas superiores da carreira de técnico superior.».
+Assim, onde se lê «Vogais suplentes: [nome], e [nome], ambas Técnicas Superiores da carreira de Técnico Superior.» deve ler-se «Vogais suplentes: [nome], ambas técnicas superiores da carreira de técnico superior.».
 
 22 de Novembro de 2010. - Por delegação do Presidente da Câmara, a Vereadora, Maria Teresa Francisco Menalha.
 

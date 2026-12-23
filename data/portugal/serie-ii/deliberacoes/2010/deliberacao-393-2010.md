@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Fornecimento e Montagem de Sistema Solar Térmico
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Ponte de Lima, na sua reunião realizada no dia 29 de Junho de 2009, deliberou por unanimidade, no âmbito do Plano de Lançamento da Economia Europeia consagrado no [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar como Prioridade de Investimento a melhoria da Eficiência Energética nos seguintes edifícios e instalações Municipais: Piscinas Municipais de Ponte de Lima e Freixo, Campo do Triunfo, Campo do Cruzeiro, Pavilhão Municipal, Gimnodesportivo de Fontão, Gimnodesportivo de Vitorino de Piães, Centro Escolar da Ribeira e Centro Escolar da Feitosa, através da instalação de Sistema Solar Térmico, composto por Painéis Solares, estabelecendo a prioridade deste investimento como Acções Integradas no Eixo Prioritário da "Energias Renováveis, Eficiências Energéticas e Redes de Transportes", nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, com vista seguir-se o procedimento por Ajuste Directo, consignado no artigo 5.º do mesmo Diploma Legal:
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Ponte de Lima, na sua reunião realizada no dia 29 de Junho de 2009, deliberou por unanimidade, no âmbito do Plano de Lançamento da Economia Europeia consagrado no [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar como Prioridade de Investimento a melhoria da Eficiência Energética nos seguintes edifícios e instalações Municipais: Piscinas Municipais de Ponte de Lima e Freixo, Campo do Triunfo, Campo do Cruzeiro, Pavilhão Municipal, Gimnodesportivo de Fontão, Gimnodesportivo de [nome], Centro Escolar da Ribeira e Centro Escolar da Feitosa, através da instalação de Sistema Solar Térmico, composto por Painéis Solares, estabelecendo a prioridade deste investimento como Acções Integradas no Eixo Prioritário da "Energias Renováveis, Eficiências Energéticas e Redes de Transportes", nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, com vista seguir-se o procedimento por Ajuste Directo, consignado no artigo 5.º do mesmo Diploma Legal:
 
 Entidade Adjudicante: Câmara Municipal de Ponte de Lima
 

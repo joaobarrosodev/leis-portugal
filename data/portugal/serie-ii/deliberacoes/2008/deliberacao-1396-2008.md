@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagalo - Ovar de 25 de Outubro, e em cumprimento do Despacho n.º 27144/2005, de 30 de Dezembro do Gabinete da Secretária de Estado Adjunta e da Saúde, será cessado o regime de horário acrescido, com quarenta e duas horas semanais, a partir de 1 de Janeiro de 2007, aos seguintes enfermeiros:
 
-João Augusto da Fonseca Rente - Enfermeiro Especialista. Lúcia Maria de Oliveira Dias Monteiro - Enfermeira Chefe. Maria da Luz Martins de Pera Macias Alonso - Enfermeira Chefe. Maria Emília de Castro Oliveira Correia - Enfermeira Chefe. Sónía Maria de Bastos Martins - Enfermeira Graduada
+[nome] - Enfermeiro Especialista. [nome] - Enfermeira Chefe. [nome] - Enfermeira Chefe. [nome] - Enfermeira Chefe. [nome] - Enfermeira Graduada
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

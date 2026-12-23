@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -825,9 +827,9 @@ i) Reserva Ecológica Nacional (REN);
 
 ii) Rede Natura 2000 - Sítios de Importância Comunitária (SIC's):
 
-Serras da Peneda e Gerês (PTCON0001);
+[nome] (PTCON0001);
 
-Rio Lima (PTCON0020).
+[nome] (PTCON0020).
 
 2 - Património:
 
@@ -1415,7 +1417,7 @@ A construção ou adaptação de pré-existências para habitação unifamiliar 
 
 2 - O espaço florestal de produção engloba as áreas de significativa dimensão e continuidade que no conjunto são constituídas por:
 
-a) Áreas florestadas e de incultos localizados em declives inferiores a 30 % e não integradas em REN e Rede Natura 2000;
+a) Áreas florestadas e de incultos localizados em declives inferiores a 30 % e não integradas em [nome] 2000;
 
 b) Áreas florestadas e de incultos localizados em REN, apenas no caso de ocorrerem em áreas de cabeceiras de linhas de água situadas em declive inferior a 30 %.
 
@@ -1531,7 +1533,7 @@ c) Segurança Pública e Proteção Civil.
 
 ###### Artigo 55.º — Identificação
 
-1 - O Espaço Florestal de Conservação corresponde ao conjunto das áreas florestais integradas em Rede Natura 2000, SIC Serras da Peneda e Gerês e SIC Rio Lima. Desempenha como subfunção principal a conservação da Natureza e da biodiversidade, associando-se-lhe ainda o recreio, o enquadramento e a estética da paisagem.
+1 - O Espaço Florestal de Conservação corresponde ao conjunto das áreas florestais integradas em Rede Natura 2000, [nome]. Desempenha como subfunção principal a conservação da Natureza e da biodiversidade, associando-se-lhe ainda o recreio, o enquadramento e a estética da paisagem.
 
 2 - A subfunção principal de conservação visa contribuir para assegurar a biodiversidade, através da conservação ou do restabelecimento dos habitats naturais e da flora e da fauna selvagens num estado de conservação favorável e da proteção, gestão e controlo das espécies. Desempenha igualmente uma importante vertente na conservação dos sistemas e valores ecológicos e paisagísticos, na preservação de geomonumentos, na conservação de cenários de elevado valor estético, bem como uma importante vertente no âmbito da investigação e educação ambiental.
 
@@ -2549,7 +2551,7 @@ a) Adotam-se os parâmetros estabelecidos nos artigos 71.º, 75.º, 79.º e 81.�
 
 A execução realiza-se através de operações urbanísticas enquadradas em operações de loteamento, unidade de execução ou Plano de Pormenor, sem prejuízo do disposto no artigo 81.º
 
-UOPG 3, 4 e 5 - Polos Urbanos do Vade, do Neiva e do Homem
+UOPG 3, 4 e 5 - Polos Urbanos do Vade, do [nome]
 
 1 - Objetivos Programáticos:
 
@@ -2687,7 +2689,7 @@ d) A utilização de vegetação autóctone para a regeneração natural, foment
 
 Tratando-se de uma área sensível e de interesse paisagístico, deve ser considerada não edificável, sem prejuízo da criação de equipamentos de apoio, sempre de cariz amovível e obrigatoriamente pouco intrusivos, adotando-se os parâmetros estabelecidos nos artigos 76.º e 77.º
 
-UOPG 12,13,14 e 15 - Parques Empresariais do Neiva, de Arcozelo, do Vale do Homem e de Oleiros
+UOPG 12,13,14 e 15 - Parques Empresariais [nome], de Arcozelo, do Vale do Homem e de Oleiros
 
 1 - Objetivos Programáticos:
 
@@ -2737,7 +2739,7 @@ ii) Imóvel de Interesse Público:
 
 09 - Citânia de S. Julião de Caldelas ([Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26-02-1982)
 
-10 - Castro de Barbudo (Decreto n.º 1/86, DR, 1.ª série, n.º 2, de 03-01-1986)
+10 - [nome] (Decreto n.º 1/86, DR, 1.ª série, n.º 2, de 03-01-1986)
 
 11 - Torre dos Coimbras ([Portaria n.º 740-AL/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-al-2012-2213754), DR, 2.ª série, de 24-12-2012)
 
@@ -2767,9 +2769,9 @@ a) Arquitetónicos
 
 07 - Capela de Santa Ana - Pico de Regalados
 
-08 - Capela de S. Tiago de Francelos - Vila de Prado
+08 - [nome] - Vila de Prado
 
-09 - Cruzeiro dos Quatro Evangelistas - Soutelo
+09 - [nome] - Soutelo
 
 10 - Solar de Gondomil - Moure
 
@@ -2801,9 +2803,9 @@ a) Arquitetónicos
 
 24 - Capela de Santo António de Chascua - Duas Igrejas
 
-25 - Capela de S. Pedro do Montório - Cervães
+25 - [nome] - Cervães
 
-26 - Capela de S. Sebastião - Vila de Prado
+26 - [nome] - Vila de Prado
 
 27 - Capela do Sr. da Salvação - Pico de Regalados
 
@@ -2833,7 +2835,7 @@ a) Arquitetónicos
 
 40 - Igreja de S. Martinho - Rio Mau
 
-41 - Igreja de S. Miguel - Prado S. Miguel
+41 - Igreja de S. Miguel - [nome]
 
 42 - Igreja de Stª Marinha - Vila de Prado
 
@@ -2849,7 +2851,7 @@ a) Arquitetónicos
 
 48 - Santuário de N.ª S.ª do Alívio - Soutelo
 
-49 - Cruzeiro de S. João de Padronelo - Aboim da Nóbrega
+49 - [nome] - Aboim da Nóbrega
 
 50 - Casa da Quinta do Paço - Atães
 
@@ -2859,7 +2861,7 @@ a) Arquitetónicos
 
 53 - Casa da Quinta do Inglês - Freiriz
 
-54 - Capela e Solar de Febros - Lage
+54 - [nome] - Lage
 
 55 - Casa da Quinta do Sol - Barbudo
 
@@ -2919,11 +2921,11 @@ b) Arqueológicos
 
 24 - Mamoa de Penedos Mourinhos - Neocalcolítico
 
-25 - Mamoa de Penedo da Portela - Neocalcolítico
+25 - [nome] - Neocalcolítico
 
 26 - Sepultura na Quinta do Paço - Medieval Cristão
 
-27 - Marco Miliário da Bouça do Castro - Romano
+27 - [nome] - Romano
 
 28 - Menir de Sobradelo - Neocalcolítico
 

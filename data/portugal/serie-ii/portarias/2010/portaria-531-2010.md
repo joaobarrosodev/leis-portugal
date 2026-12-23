@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1438837:por
 title: Portaria n.º 531/2010
 short_title: null
-summary: Extensão de encargos - docagem do NRP Álvares Cabral
+summary: Extensão de encargos - docagem do NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Considerando que o n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diarioda
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Defesa Nacional, o seguinte:
 
-1 - Autorizar a Marinha, através da Direcção de Navios, na aquisição de serviços de docagem e manutenção do NRP Álvares Cabral à sociedade Arsenal do Alfeite, S. A., sociedade anónima com capitais exclusivamente públicos, a realizar despesa no montante máximo de (euro) 11 506 612 com IVA incluído, entre 1 de Junho de 2010 e 31 de Março de 2011.
+1 - Autorizar a Marinha, através da Direcção de Navios, na aquisição de serviços de docagem e manutenção do NRP [nome] à sociedade Arsenal do Alfeite, S. A., sociedade anónima com capitais exclusivamente públicos, a realizar despesa no montante máximo de (euro) 11 506 612 com IVA incluído, entre 1 de Junho de 2010 e 31 de Março de 2011.
 
 2 - Os encargos orçamentais resultantes da despesa não poderão exceder, em cada ano económico, os seguintes montantes, a que acresce IVA à taxa legal em vigor:
 

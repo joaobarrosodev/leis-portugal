@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1668604:por
 title: Deliberação n.º 2160/2011
 short_title: null
-summary: Opção por contrato individual de trabalho da Dr.ª Andreia Sofia Mantas da Silva
+summary: Opção por contrato individual de trabalho da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2160/2011
 
-Por deliberação do Conselho de Administração desta Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 17 de Maio de 2011, concordou-se com a opção definitiva pelo regime de contrato individual de trabalho feito pela Assistente de Medicina Geral e Familiar da carreira especial médica da Especialidade de Medicina Geral e Familiar, Dr.ª Andreia Sofia Mantas da Silva, nos termos do artigo 14.º do Decreto-Lei n.º.183/2008, de 4 de Setembro, tornando-se efectiva a cessação do vínculo à função pública a partir de 8 de Setembro de 2011, data em que o contrato individual de trabalho a celebrar no âmbito do Código do Trabalho com a Unidade Local de Saúde do Baixo Alentejo, E. P. E., passa a produzir efeitos.
+Por deliberação do Conselho de Administração desta Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 17 de Maio de 2011, concordou-se com a opção definitiva pelo regime de contrato individual de trabalho feito pela Assistente de Medicina Geral e Familiar da carreira especial médica da Especialidade de Medicina Geral e Familiar, Dr.ª [nome], nos termos do artigo 14.º do Decreto-Lei n.º.183/2008, de 4 de Setembro, tornando-se efectiva a cessação do vínculo à função pública a partir de 8 de Setembro de 2011, data em que o contrato individual de trabalho a celebrar no âmbito do Código do Trabalho com a Unidade Local de Saúde do Baixo Alentejo, E. P. E., passa a produzir efeitos.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

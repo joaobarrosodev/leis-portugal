@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 247/2000. - Por deliberação de 23 de Setembro de 1999 do conselho directivo deste Centro Regional e despacho de 1 de Fevereiro de 2000 do director-geral da Administração Pública:
 
-Maria Odete Silva Sousa, oriunda do Gabinete da Área de Sines com a categoria de servente, reclassificada na categoria de auxiliar administrativa integrada no quadro de pessoal deste Centro Regional em lugar automaticamente criado e a extinguir quando vagar, nos termos do n.º 1 do artigo 5.º, conjugado com o n.º 2 do artigo 3.º, do [Decreto-Lei n.º 14/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1997-533396), de 17 de Janeiro. (Não carece de fiscalização.)
+[nome], oriunda do Gabinete da Área de Sines com a categoria de servente, reclassificada na categoria de auxiliar administrativa integrada no quadro de pessoal deste Centro Regional em lugar automaticamente criado e a extinguir quando vagar, nos termos do n.º 1 do artigo 5.º, conjugado com o n.º 2 do artigo 3.º, do [Decreto-Lei n.º 14/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1997-533396), de 17 de Janeiro. (Não carece de fiscalização.)
 
 22 de Fevereiro de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

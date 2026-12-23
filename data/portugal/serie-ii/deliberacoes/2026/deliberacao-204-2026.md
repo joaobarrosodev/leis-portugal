@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1062753080:por
 title: Deliberação n.º 204/2026
 short_title: null
-summary: Cessação de funções das licenciadas Carla Cristina Silva Marques e Carla Susana Feliciano Peixinho Ferreira Esteves,
-  respetivamente, como secretária técnica da Unidade de Encerramento 1 e coordenadora da Equipa de Projeto Coordenação de
-  Encerramento 2, da Autoridade de Gestão do Programa Temático Demografia, Qualificações e Inclusão (PESSOAS 2030).
+summary: Cessação de funções das licenciadas [nome], respetivamente, como secretária técnica da Unidade de Encerramento 1
+  e coordenadora da Equipa de Projeto Coordenação de Encerramento 2, da Autoridade de Gestão do Programa Temático Demografia,
+  Qualificações e Inclusão (PESSOAS 2030).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 5/2023](ht
 
 O n.º 3 do Mapa I da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua atual redação, estabelece que o Secretariado Técnico do PESSOAS 2030 pode integrar, em simultâneo, um máximo de 11 secretários técnicos e 6 equipas de projeto, dirigidas por coordenadores de projeto, e competindo-lhes, de acordo com o n.º 12 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na sua atual redação, e n.º 13 da Resolução do Conselho de Ministros supracitada, desempenhar as funções que lhes forem cometidas pela comissão diretiva do PESSOAS 2030.
 
-Por sua vez, por força do n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, nos termos e para os efeitos do disposto no n.º 10 do artigo 72.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 janeiro, na sua atual redação, manteve-se em funções, por se considerar indispensável para assegurar o normal encerramento do Programa Operacional Inclusão Social e Emprego (POISE), Programa Operacional Capital Humano (POCH) e Programa Operacional Apoio às Pessoas Mais Carenciadas (POAPMC), entre outros, a Secretária Técnica da Unidade de Encerramento 1 (UE1) Carla Cristina Silva Marques e a Coordenadora da equipa de projeto Coordenação de Encerramento 2 (CE2) Carla Susana Feliciano Peixinho Esteves.
+Por sua vez, por força do n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, nos termos e para os efeitos do disposto no n.º 10 do artigo 72.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 janeiro, na sua atual redação, manteve-se em funções, por se considerar indispensável para assegurar o normal encerramento do Programa Operacional Inclusão Social e Emprego (POISE), Programa Operacional Capital Humano (POCH) e Programa Operacional Apoio às Pessoas Mais Carenciadas (POAPMC), entre outros, a Secretária Técnica da Unidade de Encerramento 1 (UE1) [nome] e a Coordenadora da equipa de projeto Coordenação de Encerramento 2 (CE2) [nome].
 
 Nos termos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, no n.º 10 do artigo 72.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 janeiro, na sua atual redação, mantém-se em funções no máximo até à data da declaração de encerramento do PO ISE, POCH e POAPMC.
 
@@ -111,12 +113,12 @@ Com a conclusão da submissão no dia 16 de fevereiro de 2026 dos Relatórios Fi
 
 Torna-se, assim, necessário fazer cessar as comissões de serviço acima mencionadas, pelo que, nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a Comissão Diretiva do PESSOAS 2030, em reunião realizada a 20/02/2026 exonera, por se encontrar verificada a condição inicial:
 
-a) A licenciada Carla Cristina Silva Marques, das funções de Secretária Técnica da Unidade de Encerramento 1 (UE1), para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 16 de fevereiro de 2026;
+a) A licenciada [nome], das funções de Secretária Técnica da Unidade de Encerramento 1 (UE1), para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 16 de fevereiro de 2026;
 
-b) A licenciada Carla Susana Feliciano Peixinho Esteves, das funções de Coordenadora da equipa de projeto Coordenação de Encerramento 2 (CE2), para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 16 de fevereiro de 2026.
+b) A licenciada [nome], das funções de Coordenadora da equipa de projeto Coordenação de Encerramento 2 (CE2), para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 16 de fevereiro de 2026.
 
 Visto e aprovado em 20 de fevereiro de 2026.
 
-23 de fevereiro de 2026. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, Ana Coelho.
+23 de fevereiro de 2026. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, [nome].
 
 319967955

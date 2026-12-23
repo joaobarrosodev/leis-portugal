@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -396,7 +398,7 @@ III - Em matéria de contratação pública e em matéria fiscal
 
 IV - Regulamentos municipais em vigor
 
-Praticar todos os atos previstos nos Regulamentos Municipais em vigor cuja delegação de competências não esteja, legal ou regulamentarmente, excluída, a saber: Regulamento Municipal de Taxas e Outras Receitas; Regulamento Urbanístico do Município de Aveiro; Regulamento dos Canais Urbanos da Ria de Aveiro; Regulamento das Distinções Honoríficas, Chave de Honra e Toponímia; Regulamento do Cais dos Pescadores de São Jacinto; Regulamento de Resíduos Urbanos e Limpeza Pública; Regulamento Municipal de Obras e Trabalhos na Via Pública do Município de Aveiro; Regulamento das Feiras, Venda Ambulante, Mercados e Atividades Diversas do Município de Aveiro; Regulamento da Gestão da Mobilidade; Regulamento Municipal de Inspeção e Manutenção de Ascensores; Regulamento dos Museus de Aveiro; Regulamento do Fundo de Apoio a Famílias; Regulamento de Publicidade e Ocupação do Espaço Público e dos Horários de Funcionamento do Município de Aveiro; Regulamento Municipal de Apoio às Associações; Regulamento das Habitações Sociais Propriedade do Município de Aveiro; Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - Mário Duarte, Regulamento Municipal da Rede de Bibliotecas do Município de Aveiro, Regulamento de Exploração de Modalidades Afins de Jogos de Fortuna ou Azar e Outras Formas de Jogo do Município de Aveiro e Regulamento de Instrução dos Procedimentos Administrativos do Município de Aveiro.
+Praticar todos os atos previstos nos Regulamentos Municipais em vigor cuja delegação de competências não esteja, legal ou regulamentarmente, excluída, a saber: Regulamento Municipal de Taxas e Outras Receitas; Regulamento Urbanístico do Município de Aveiro; Regulamento dos Canais Urbanos da Ria de Aveiro; Regulamento das Distinções Honoríficas, Chave de Honra e Toponímia; Regulamento do Cais dos Pescadores de São Jacinto; Regulamento de Resíduos Urbanos e Limpeza Pública; Regulamento Municipal de Obras e Trabalhos na Via Pública do Município de Aveiro; Regulamento das Feiras, Venda Ambulante, Mercados e Atividades Diversas do Município de Aveiro; Regulamento da Gestão da Mobilidade; Regulamento Municipal de Inspeção e Manutenção de Ascensores; Regulamento dos Museus de Aveiro; Regulamento do Fundo de Apoio a Famílias; Regulamento de Publicidade e Ocupação do Espaço Público e dos Horários de Funcionamento do Município de Aveiro; Regulamento Municipal de Apoio às Associações; Regulamento das Habitações Sociais Propriedade do Município de Aveiro; Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - [nome], Regulamento Municipal da Rede de Bibliotecas do Município de Aveiro, Regulamento de Exploração de Modalidades Afins de Jogos de Fortuna ou Azar e Outras Formas de Jogo do Município de Aveiro e Regulamento de Instrução dos Procedimentos Administrativos do Município de Aveiro.
 
 V - Outras matérias
 

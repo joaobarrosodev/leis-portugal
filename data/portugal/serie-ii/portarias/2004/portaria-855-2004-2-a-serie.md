@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 855/2004 (2.ª série)
 
-Portaria n.º 855/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de primeiro-tenente a 7100104, segundo-tenente da classe de médicos navais, Anabela Batista Alves (no quadro), a contar de 2 de Abril de 2004, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado Estatuto.
+Portaria n.º 855/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de primeiro-tenente a [número], segundo-tenente da classe de médicos navais, [nome] (no quadro), a contar de 2 de Abril de 2004, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado Estatuto.
 
 19 de Julho de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

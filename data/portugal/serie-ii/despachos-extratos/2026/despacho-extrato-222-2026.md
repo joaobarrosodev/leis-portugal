@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:994000600:por
 title: Despacho (extrato) n.º 222/2026
 short_title: null
-summary: Autoriza o contrato em período experimental com João Tiago Silvestre Pimpão.
+summary: Autoriza o contrato em período experimental com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 222/2026
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 05.12.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental com João Tiago Silvestre Pimpão, na carreira e categoria de Técnico Superior, na sequência de procedimento concursal comum, para a Escola superior de Comunicação do instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2026, auferindo o vencimento correspondente à posição 1.ª, nível 16 da tabela remuneratória única.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 05.12.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental com [nome], na carreira e categoria de Técnico Superior, na sequência de procedimento concursal comum, para a Escola superior de Comunicação do instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2026, auferindo o vencimento correspondente à posição 1.ª, nível 16 da tabela remuneratória única.
 
 19.12.2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

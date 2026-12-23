@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,7 +276,7 @@ b) Utilizar o uso do fogo com equipamentos de queima e de combustão destinados 
 
 c) Queimar matos cortados e amontoados ou qualquer tipo de sobrantes de exploração.
 
-3 - Fora do período crítico a realização de queimas de sobrantes não requerer pedido de licença, mas a prévia comunicação telefónica nos termos do artigo 37.º (Gabinete de Proteção Civil - contacto: 271571125), devendo, no entanto, cumprir as regras definidas no artigo 13.º e as demais normas que sejam aplicáveis.
+3 - Fora do período crítico a realização de queimas de sobrantes não requerer pedido de licença, mas a prévia comunicação telefónica nos termos do artigo 37.º (Gabinete de Proteção Civil - contacto: [número]), devendo, no entanto, cumprir as regras definidas no artigo 13.º e as demais normas que sejam aplicáveis.
 
 ###### Artigo 12.º — Exceções
 

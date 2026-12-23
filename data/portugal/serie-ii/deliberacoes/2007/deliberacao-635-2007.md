@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2068774:por
 title: Deliberação n.º 635/2007
 short_title: null
-summary: Nomeação definitiva do Dr. Augusto Manuel Almeida Lourenço e do Dr. Paulo Manuel Alexandre Costa Correia como chefes
-  de serviço de cirurgia geral
+summary: Nomeação definitiva do Dr. [nome]. [nome] como chefes de serviço de cirurgia geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 635/2007
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 28 de Fevereiro de 2007, foram o Dr. Augusto Manuel Almeida Lourenço e o Dr. Paulo Manuel Alexandre Costa Correia nomeados definitivamente chefes de serviço de cirurgia geral, a que corresponde o escalão 1, índice 175, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, em regime de tempo completo (trinta e cinco horas semanais) e em regime de exclusividade (quarenta e duas horas semanais), respectivamente.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 28 de Fevereiro de 2007, foram o Dr. [nome] e o Dr. [nome] nomeados definitivamente chefes de serviço de cirurgia geral, a que corresponde o escalão 1, índice 175, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, em regime de tempo completo (trinta e cinco horas semanais) e em regime de exclusividade (quarenta e duas horas semanais), respectivamente.
 
 23 de Março de 2007. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

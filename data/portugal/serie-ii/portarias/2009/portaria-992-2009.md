@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778052:por
 title: Portaria n.º 992/2009
 short_title: null
-summary: Promoção a major do capitão NIM 16797293, Paulo Raínha
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 09 de Junho de 2009 de S.Ex.ªo General Chefe do Estado-Maior do Exército foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP ADMIL 16797293 - Paulo Jorge Raínha
+CAP ADMIL [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 14 de Janeiro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ ADMIL 19914490 - Paulo José Rodrigues Duarte.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ ADMIL [número] - [nome].
 
 13 de Julho de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
 

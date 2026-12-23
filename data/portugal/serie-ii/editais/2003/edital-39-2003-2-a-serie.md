@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Manuel Carlos Lopes Porto, professor catedrático da Faculdade de Direito da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra.
 
-Doutor Jorge Manuel Moura Loureiro Miranda, professor catedrático da Faculdade de Direito da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Lisboa.
 
-Doutor António José Avelãs Nunes, professor catedrático da Faculdade de Direito da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra.
 
-Doutor Nuno João de Oliveira Valério, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutora Ana Bela Ferreira Macias Nunes, professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutora Maria Manuel Lemos Leitão Marques, professora associada da Faculdade de Economia da Universidade de Coimbra.
+Doutora [nome], professora associada da Faculdade de Economia da Universidade de Coimbra.
 
 (Não carece de visto do Tribunal de Contas.)
 

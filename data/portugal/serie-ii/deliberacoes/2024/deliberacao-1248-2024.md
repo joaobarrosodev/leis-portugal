@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ As normas constantes dos artigos 44.º a 50.º do CPA;
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 4 de abril de 2024, delibera:
 
-1 - Delegar na Administradora dos Serviços de Ação Social, Cláudia Andreia da Cunha Belém Toneca, as seguintes competências:
+1 - Delegar na Administradora dos Serviços de Ação Social, [nome], as seguintes competências:
 
 1.1 - No âmbito da gestão patrimonial:
 

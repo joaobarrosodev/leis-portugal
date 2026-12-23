@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,21 +107,21 @@ Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Nomear, sob proposta da Ministra de Estado e das Finanças e do Ministro da Economia, para integrarem o conselho de administração da Agência Portuguesa para o Investimento, E. P. E., as seguintes personalidades:
 
-Presidente - Dr. Miguel José Ribeiro Cadilhe.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Fernando da Costa Lima.
+Dr. [nome].
 
-Dr. Dietmar Appelt.
+Dr. [nome].
 
-Dr. Paulo José da Silva Vieira.
+Dr. [nome].
 
-Dr. António Jorge Ferreira Filipe.
+Dr. [nome].
 
-Prof. Doutor João Silveira Lobo.
+Prof. [nome].
 
-2 - Nomear ainda como vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o embaixador Pedro Manuel dos Reis Alves Catarino.
+2 - Nomear ainda como vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o embaixador [nome].
 
 3 - Determinar que o conselho de administração agora nomeado proceda à designação dos administradores que assumirão funções executivas, atento o disposto nos artigos 15.º e 16.º dos estatutos da API.
 

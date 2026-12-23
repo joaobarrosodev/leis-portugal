@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Despacho Conjunto n.º 1084/2001
 
-Despacho conjunto n.º 1084/2001. - Considerando que, ao abrigo dos n.os 1 e 2 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril, e pelo despacho n.º 22 197/2001, do director-geral da Administração Pública, publicado no Diário da República, 2.ª série, n.º 249, de 26 de Outubro de 2001, foi Beatriz Isabel Ribeiro Correia afecta à Direcção-Geral da Administração Pública na carreira/categoria de técnico superior/técnica superior de 2.ª classe;
+Despacho conjunto n.º 1084/2001. - Considerando que, ao abrigo dos n.os 1 e 2 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril, e pelo despacho n.º 22 197/2001, do director-geral da Administração Pública, publicado no Diário da República, 2.ª série, n.º 249, de 26 de Outubro de 2001, foi [nome] afecta à Direcção-Geral da Administração Pública na carreira/categoria de técnico superior/técnica superior de 2.ª classe;
 
 Considerando o interesse da integração da funcionária no quadro de pessoal da Inspecção-Geral, em lugar a acrescer automaticamente:
 
 Ao abrigo do disposto no n.º 3 do artigo 5.º do [Decreto-Lei n.º 54/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2000-494841), de 7 de Abril, determina-se:
 
-1 - A integração de Beatriz Isabel Ribeiro Correia no quadro de pessoal da Inspecção-Geral do Ministério do Trabalho e da Solidariedade, na seguinte situação jurídico-funcional:
+1 - A integração de [nome] no quadro de pessoal da Inspecção-Geral do Ministério do Trabalho e da Solidariedade, na seguinte situação jurídico-funcional:
 
 Nome ... Carreira ... Categoria ... Escalão/índice
 
-Beatriz Isabel Ribeiro Correia ... Técnico superior ... Técnico superior de 2.ª classe. ... 1/400
+[nome] ... Técnico superior ... Técnico superior de 2.ª classe. ... 1/400
 
 2 - A integração produz efeitos na data do início de funções na Inspecção-Geral do Ministério do Trabalho e da Solidariedade.
 

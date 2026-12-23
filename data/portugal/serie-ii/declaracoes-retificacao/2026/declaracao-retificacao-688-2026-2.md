@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Por ter sido publicado com inexatidão o [Aviso n.º 3744/2026/2](https://diario
 
 Onde se lê:
 
-«Doutora Neuza Cláudia Melo Quintino Freitas Ferreira, na categoria de Professor Auxiliar em dedicação exclusiva, posicionado no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Gestão, aberto pelo Edital n.º 1052/2025, publicado no Diário da República, 2.ª série, n.º 114, de 16 de junho;
+«Doutora [nome], na categoria de Professor Auxiliar em dedicação exclusiva, posicionado no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Gestão, aberto pelo Edital n.º 1052/2025, publicado no Diário da República, 2.ª série, n.º 114, de 16 de junho;
 
-Doutor Raphaël Marques Baptista, na categoria de Professor Auxiliar em dedicação exclusiva, posicionada no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionado pelo procedimento concursal na área disciplinar da Ciências da Comunicação, aberto pelo Edital n.º 1286/2024, publicado no Diário da República, 2.ª série, n.º 165, de 27 de agosto;
+Doutor [nome], na categoria de Professor Auxiliar em dedicação exclusiva, posicionada no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionado pelo procedimento concursal na área disciplinar da Ciências da Comunicação, aberto pelo Edital n.º 1286/2024, publicado no Diário da República, 2.ª série, n.º 165, de 27 de agosto;
 
-Doutora Rita Maria Pottier de Lima e Amorim, na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.
+Doutora [nome], na categoria de Professor Associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.
 
 9 de janeiro de 2026. - O Diretor Executivo, Jorge Piteira Martins.»
 
 deve ler-se:
 
-«Doutora Neuza Cláudia Melo Quintino Freitas Ferreira, na categoria de professor auxiliar em dedicação exclusiva, posicionado no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Gestão, aberto pelo Edital n.º 1052/2025, publicado no Diário da República, 2.ª série, n.º 114, de 16 de junho;
+«Doutora [nome], na categoria de professor auxiliar em dedicação exclusiva, posicionado no 1.º escalão, índice 195 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Gestão, aberto pelo Edital n.º 1052/2025, publicado no Diário da República, 2.ª série, n.º 114, de 16 de junho;
 
-Doutora Rita Maria Pottier de Lima e Amorim, na categoria de professor associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.
+Doutora [nome], na categoria de professor associado em dedicação exclusiva, posicionada no 2.º escalão, índice 230 da categoria, com efeitos a 30 de dezembro de 2025, por ter sido selecionada pelo procedimento concursal na área disciplinar de Línguas Estrangeiras, aberto pelo Edital n.º 939/2025, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio.
 
 9 de janeiro de 2026. - O Diretor Executivo, Jorge Piteira Martins.»
 

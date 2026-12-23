@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2048/2010
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 1770/2010, publicada no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, rectifica-se que onde se lê «Célia Cláudia Lourenço Rodrigues» deve ler-se «Cristina Maria dos Santos Veloso».
+Por ter saído com inexactidão a deliberação (extracto) n.º 1770/2010, publicada no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Setembro de 2010. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

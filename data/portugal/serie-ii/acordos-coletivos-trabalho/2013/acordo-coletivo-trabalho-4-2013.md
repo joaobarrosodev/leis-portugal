@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Acordo Coletivo de Entidade Empregadora Pública
 
 O Regime de Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado RCTFP) aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Nesta medida, é estabelecido o presente Acordo Coletivo de Entidade Empregadora, entre o Gabinete de Planeamento e Políticas do Ministério da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, representado pelo seu Diretor, Eng. Eduardo Diniz, e pelo Secretário de Estado da Agricultura, Eng. José Diogo Santiago de Albuquerque, o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, Dr. Hélder Manuel Sebastião Rosalino e o Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, representado pelo seu Vice-Presidente Dr. Jorge Manuel do Vale Alves Pereira.
+Nesta medida, é estabelecido o presente Acordo Coletivo de Entidade Empregadora, entre o Gabinete de Planeamento e Políticas do Ministério da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, representado pelo seu Diretor, Eng. [nome], e pelo Secretário de Estado da Agricultura, Eng. José Diogo Santiago de Albuquerque, o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, Dr. Hélder Manuel Sebastião Rosalino e o Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, representado pelo seu Vice-Presidente Dr. [nome].
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -512,11 +514,11 @@ O Secretário de Estado da Administração Pública, Hélder Manuel Sebastião R
 
 O Secretário de Estado da Agricultura, José Diogo Santiago de Albuquerque.
 
-O Diretor do Gabinete de Planeamento e Políticas, Eduardo Diniz.
+O Diretor do Gabinete de Planeamento e Políticas, [nome].
 
 Pela Associação Sindical:
 
-O Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, Jorge Manuel do Vale Alves Pereira.
+O Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, [nome].
 
 Depositado em 4 de abril de 2013, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 4/2013, a fls. 5 do Livro n.º 1.
 

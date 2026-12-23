@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1046/2001
 
-Deliberação n.º 1046/2001. - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, conjugados com o n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, o conselho de direcção do Instituto Nacional de Emergência Médica, fazendo ainda uso da faculdade que lhe foi conferida pelo n.º 3 do despacho n.º 7832/2001, (2.ª série), do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 89, de 16 de Abril de 2001, delega no seu presidente, Dr. João Manuel de Andrade França Gouveia, os poderes para, no âmbito dos assuntos médicos e de formação deste Instituto:
+Deliberação n.º 1046/2001. - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, conjugados com o n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, o conselho de direcção do Instituto Nacional de Emergência Médica, fazendo ainda uso da faculdade que lhe foi conferida pelo n.º 3 do despacho n.º 7832/2001, (2.ª série), do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 89, de 16 de Abril de 2001, delega no seu presidente, Dr. [nome], os poderes para, no âmbito dos assuntos médicos e de formação deste Instituto:
 
 1) Autorizar despesas com aquisição de bens e serviços, até ao montante de 100 000 contos;
 

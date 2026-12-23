@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -131,25 +133,25 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Clemente Luís Bentes Camarinha;
+[nome];
 
-José Mendes Pina;
+[nome];
 
 > Alterado pelo/a [Portaria n.º 1065/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1065-2009-3227990), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-João Francisco Prazeres Bentes;
+[nome];
 
-Manuel Moniz Barreto Romão;
+[nome];
 
-Autarca de freguesia - Amílcar Manuel dos Santos Charneco;
+Autarca de freguesia - [nome];
 
-Representante da Autoridade Florestal Nacional - Paulo Adriano Sim Sim Dias;
+Representante da Autoridade Florestal Nacional - [nome];
 
-Representante das associações de defesa do ambiente - Nélson Ricardo Feliciano Fonseca;
+Representante das associações de defesa do ambiente - [nome];
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade - Nuno Grade.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - [nome].
 
 > Alterado pelo/a [Portaria n.º 1065/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1065-2009-3227990), publicado em 2009-10-23.
 

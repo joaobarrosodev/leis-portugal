@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,31 +86,31 @@ validation:
 
 Deliberação n.º 714/2005. - Por deliberação do conselho de administração de 23 de Março de 2005, foi prorrogado por mais seis meses a partir das datas indicadas o regime de horário acrescido concedido ao pessoal de enfermagem abaixo referido:
 
-Ana Paula Feliz Branco, enfermeira graduada - 26 de Abril de 2005.
+[nome], enfermeira graduada - 26 de Abril de 2005.
 
-Maria Fátima Oliveira Martins Fangueiro, enfermeira especialista - 28 de Abril de 2005.
+[nome], enfermeira especialista - 28 de Abril de 2005.
 
-Rosa Tavares Jesus Costa Resende, enfermeira graduada - 28 de Abril de 2005.
+[nome], enfermeira graduada - 28 de Abril de 2005.
 
-Maria Amélia Maia Pereira de Carvalho Tomás, enfermeira-chefe - 1 de Maio de 2005.
+[nome], enfermeira-chefe - 1 de Maio de 2005.
 
-Alda Rosa Alves Rodrigues, enfermeira especialista - 1 de Maio de 2005.
+[nome], enfermeira especialista - 1 de Maio de 2005.
 
-Ângela Maria Rabumba Santos Monteiro, enfermeira especialista - 1 de Maio de 2005.
+[nome], enfermeira especialista - 1 de Maio de 2005.
 
-Maria Fátima Carvalho Silva Terra, enfermeira especialista - 1 de Maio de 2005.
+[nome], enfermeira especialista - 1 de Maio de 2005.
 
-Maria Graça Magalhães Farelo, enfermeira especialista - 1 de Maio de 2005.
+[nome], enfermeira especialista - 1 de Maio de 2005.
 
-Maria Manuela Valente Pereira Oliveira, enfermeira especialista - 1 de Maio de 2005.
+[nome], enfermeira especialista - 1 de Maio de 2005.
 
-Maria João Santos Vieira, enfermeira graduada - 1 de Maio de 2005.
+[nome], enfermeira graduada - 1 de Maio de 2005.
 
-Maria Judite Fernandes Castro, enfermeira graduada - 1 de Maio de 2005.
+[nome], enfermeira graduada - 1 de Maio de 2005.
 
-Maria Conceição Oliveira Osório, enfermeira graduada - 2 de Maio de 2005.
+[nome], enfermeira graduada - 2 de Maio de 2005.
 
-Cristina Isabel Nunes Almeida Teixeira, enfermeira graduada - 3 de Maio de 2005.
+[nome], enfermeira graduada - 3 de Maio de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

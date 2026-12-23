@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe de Administração Naval os seguintes guardas-marinhas graduados:
 
-22302 Irina Vanessa Martins Cabrita;
+[número] [nome];
 
-23901 Glória Patrícia Quintas Pires Robalo;
+[número] [nome];
 
 no posto de guarda-marinha, a contar de 01 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, do novo posto, para efeitos do número 2 do artigo 68.º do EMFAR, ficando colocados no 1º escalão do novo posto.
 

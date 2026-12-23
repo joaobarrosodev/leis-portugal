@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, em comissão de serviço, o Prof. Doutor Fernando Augusto Godinho Gomes Mendes Gil, professor na École des Hautes Études en Sciences Sociales da Universidade de Paris, para junto do Ministro da Ciência e da Tecnologia:
+1 - Nomear, em comissão de serviço, o Prof. [nome], professor na École des Hautes Études en Sciences Sociales da Universidade de Paris, para junto do Ministro da Ciência e da Tecnologia:
 
 a) Propor a definição dos objectivos programáticos de natureza interdisciplinar de uma iniciativa que envolva investigadores portugueses e estrangeiros afectos durante períodos determinados a projectos de investigação temáticos, formulados a partir de objectos precisos;
 

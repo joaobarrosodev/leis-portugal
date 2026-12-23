@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -285,7 +287,7 @@ c) Respeitem afastamento mínimo de 10 m medidos entre o limite de estabulação
 
 ###### Artigo 19.º — Caracterização
 
-1 - Correspondem aos núcleos centrais dos aglomerados de Mira e Praia de Mira que, pelo seu passado e dinâmica actual, se assumem como espaços marcadamente urbanos. Caracterizam-se por uma ocupação densa e de um elevado nível de funções associadas e de uma maior concentração de comércio, serviços e equipamentos. Esta classe de espaços deve ser sujeita a planos municipais de ordenamento do território a escalas que se julguem adequadas.
+1 - Correspondem aos núcleos centrais dos aglomerados de [nome] que, pelo seu passado e dinâmica actual, se assumem como espaços marcadamente urbanos. Caracterizam-se por uma ocupação densa e de um elevado nível de funções associadas e de uma maior concentração de comércio, serviços e equipamentos. Esta classe de espaços deve ser sujeita a planos municipais de ordenamento do território a escalas que se julguem adequadas.
 
 2 - Englobam ainda os núcleos centrais dos aglomerados Carapelhos, Portomar e Seixo que, pela sua actual dinâmica, importam reforçar e estruturar no sentido de lhes conferir um carácter de maior urbanidade, em que o tratamento dos espaços públicos constitui uma das preocupações prioritárias.
 
@@ -297,7 +299,7 @@ c) Respeitem afastamento mínimo de 10 m medidos entre o limite de estabulação
 
 ###### Artigo 21.º — Cérceas
 
-1 - Para os aglomerados de Mira e Praia de Mira, o número máximo de pisos admitidos será fixado em Plano Municipal de Ordenamento do Território, quando ratificado.
+1 - Para os aglomerados de [nome], o número máximo de pisos admitidos será fixado em Plano Municipal de Ordenamento do Território, quando ratificado.
 
 2 - Para os núcleos centrais dos aglomerados de Seixo, Portomar e Carapelhos, o número máximo de pisos admitidos acima do solo é de quatro (rés-do-chão + três).
 

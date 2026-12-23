@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 Acordo Coletivo de Empregador Público entre o Município de Almada e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Entre o Município de Almada - Câmara Municipal, com o NIF 500051054 e sede no Largo Luís de Camões, 2800-158 Almada, representado por Joaquim Estêvão Miguel Judas, portador do CC n.º 01292817 e com domicilio profissional na mesma morada, na qualidade de Presidente da Câmara Municipal e de dirigente máximo dos respetivos serviços, por força do disposto no artigo 2.º, n.º 2, alínea a) do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro,
+Entre o Município de Almada - Câmara Municipal, com o NIF 500051054 e sede no Largo Luís de Camões, 2800-158 Almada, representado por Joaquim Estêvão Miguel Judas, portador do CC n.º [número] e com domicilio profissional na mesma morada, na qualidade de Presidente da Câmara Municipal e de dirigente máximo dos respetivos serviços, por força do disposto no artigo 2.º, n.º 2, alínea a) do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro,
 
-E o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, com o NIPC 501094544 e sede na Rua Damasceno Monteiro, 144, 1170-113 Lisboa, representado pelo seu Secretário-Geral e legal representante José Joaquim Abraão, portador do CC n.º 3574831, e por Joaquim José Grácio Ribeiro, portador do CC n.º 076873803, devidamente credenciado para o efeito, ambos com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
+E o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, com o NIPC 501094544 e sede na Rua Damasceno Monteiro, 144, 1170-113 Lisboa, representado pelo seu Secretário-Geral e legal representante [nome], portador do CC n.º [número], e por [nome], portador do CC n.º [número], devidamente credenciado para o efeito, ambos com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
 
 É celebrado o Acordo Coletivo de Entidade Empregadora Pública o Município de Almada - Câmara Municipal e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
@@ -375,9 +377,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Joaquim José Grácio Ribeiro, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-José Joaquim Abraão, Secretário-Geral do SINTAP.
+[nome], Secretário-Geral do SINTAP.
 
 Depositado em 28 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 80/2016, a fls. 15 do Livro n.º 2.
 

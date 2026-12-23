@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ Autorizada a prorrogação, por mais um ano, do regime de horário acrescido aos
 
 Com efeitos a 1 de Dezembro de 1999:
 
-Elisabete Maria Neves Borges.
+[nome].
 
-Filomena de Jesus Ribeiro.
+[nome].
 
-Ilusinda de Jesus Oliveira Cruz.
+[nome].
 
-Jaime José Santos Sousa.
+[nome].
 
-Manuel Fernando Mota dos Santos.
+[nome].
 
-Manuela Fernanda Pinto Duarte.
+[nome].
 
-Maria da Silva Marques Barbosa.
+[nome].
 
-Maria de Fátima Morais Caldeira Terêncio Torres.
+[nome].
 
-Maria Idalina Teixeira Moreira.
+[nome].
 
-Maria Leonor Chaves.
+[nome].
 
-Maria Olinda Lopes Teixeira.
+[nome].
 
-Sónia Veloso Trevisan.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Nomeados, precedendo concurso, enfermeiros especialistas do quadro do Hospital d
 
 Nomes ... Escalão ... Índice
 
-Helena Maria da Cunha Moreira Arruda ... 2 ... 160
+[nome] ... 2 ... 160
 
-Maria Cristina Mesquita Vidigal ........ 2 ... 160
+[nome] ........ 2 ... 160
 
-Sandra Maria Cota Pereira .............. 1 ... 153
+[nome] .............. 1 ... 153
 
-Paula Maria Cunha Duarte ............... 1 ... 153
+[nome] ............... 1 ... 153
 
-Edite Maria Gemelgo Russo .............. 1 ... 153
+[nome] .............. 1 ... 153
 
-Flora Socorro Monteiro ................. 3 ... 175
+Flora [nome] ................. 3 ... 175
 
 A presente nomeação produz efeitos à data da posse.
 

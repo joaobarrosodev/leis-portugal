@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2311/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2009, a p. 28 039, o aviso n.º 12 557/2009, relativo à abertura de procedimento concursal, rectifica-se que onde se lê, no n.º 13, «Presidente do Júri: Ângelo Medeiros Furtado, Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Povoação» deve ler-se «Presidente do Júri: Dr. José Manuel dos Santos Gaudêncio, Mestre em Gestão de Empresas» e onde se lê «Vogais efectivos: Dr.ª Maria Gorete Velho Cabral de Medeiros Costa, técnica superior do Gabinete Jurídico da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e Dr. ...» deve ler-se «Vogais efectivos: Dr.ª Maria Gorete Velho Cabral de Medeiros Costa, técnica superior do Gabinete Jurídico da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e Dr.ª Maria da Estrela Aguiar, Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Lagoa».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2009, a p. 28 039, o aviso n.º 12 557/2009, relativo à abertura de procedimento concursal, rectifica-se que onde se lê, no n.º 13, «Presidente do Júri: [nome], Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Povoação» deve ler-se «Presidente do Júri: Dr. [nome], Mestre em Gestão de Empresas» e onde se lê «Vogais efectivos: Dr.ª [nome], técnica superior do Gabinete Jurídico da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e Dr. ...» deve ler-se «Vogais efectivos: Dr.ª [nome], técnica superior do Gabinete Jurídico da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e Dr.ª [nome], Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Lagoa».
 
 10 de Setembro de 2009. - O Presidente da Câmara, Francisco da Silva Álvares.
 

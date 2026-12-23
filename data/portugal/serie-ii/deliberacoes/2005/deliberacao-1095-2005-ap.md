@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1095/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde do Bonfim e Batalha - Unidade do Bonfim:
 
-Carla Alexandra Fernandes Silva Ramos - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Cátia Regina Alves Bento - início em 27 de Agosto de 2004.
+[nome] - início em 27 de Agosto de 2004.
 
-Maria Amélia Dourado Rodrigues - início em 27 de Agosto de 2004.
+[nome] - início em 27 de Agosto de 2004.
 
 22 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e Recursos Humanos, Maria Leonor Eirado.

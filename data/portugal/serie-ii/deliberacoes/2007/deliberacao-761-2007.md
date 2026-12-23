@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 29 de Março de 2007, foram nomeados enfermeiros especialistas em saúde materna e obstetrícia, com efeitos a 16 de Abril de 2007:
 
-Marta do Rosário de Azevedo Mota, 1.º escalão, índice 153.
+[nome], 1.º escalão, índice 153.
 
-Paula Dores Pinto Janeiro, 2.º escalão, índice 160
+[nome], 2.º escalão, índice 160
 
-Maria Emília Silva do Vale, 2.º escalão, índice 160.
+[nome], 2.º escalão, índice 160.
 
-Ana Marisa Silva Duarte Bessa, 3.º escalão, índice 175.
+[nome], 3.º escalão, índice 175.
 
-10 Abril de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
+10 Abril de 2007. - O Vogal do Conselho de Administração, [nome].

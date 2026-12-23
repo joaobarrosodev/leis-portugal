@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ No âmbito das suas competências próprias, atribuídas pela [Lei n.º 75/2013]
 
 ###### Artigo 4.º — Local de realização
 
-1 - O Mercado decorrerá na praça D. Duarte, largo Pintor Gata e rua Grão Vasco.
+1 - O Mercado decorrerá na praça [nome], largo [nome] e rua [nome].
 
 2 - O acesso, circulação e delimitação de áreas serão efetuados conforme sinalização no terreno, salvaguardando-se o livre acesso às residências e estabelecimentos envolventes.
 

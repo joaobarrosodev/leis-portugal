@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ A aprovação da Assembleia Municipal.
 
 Face ao exposto, remete-se à consideração superior a proposta de rectificação para reunião de Câmara, para posteriormente ser remetido à Assembleia Municipal, onde se deve proceder à aprovação desta rectificação, que será efectuada nos termos do artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019)."
 
-Usando da palavra, Orlando Sobral disse que lhe parecia que este documento seria muito complexo para ser analisado em tão pouco tempo, no entanto verifica que se trata apenas de uma rectificação que não foi feita em devido tempo.
+Usando da palavra, [nome] disse que lhe parecia que este documento seria muito complexo para ser analisado em tão pouco tempo, no entanto verifica que se trata apenas de uma rectificação que não foi feita em devido tempo.
 
 Concluiu que acha o espaço de percursos pedonais bastante grande, podendo dar lugar a mais estacionamentos.
 

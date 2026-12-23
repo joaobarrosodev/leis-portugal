@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,11 +156,11 @@ f) Outra experiência profissional relevante.
 
 Vogais:
 
-Maria Luísa Gomes Pinto Nogueira, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
-Maria de Fátima Simões Monsanto, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Lina Vieira, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 9 - As candidaturas podem ser apresentadas directamente nos serviços da Escola Superior de Tecnologia da Saúde do Porto ou enviadas, por correio registado, para o seguinte endereço: Escola Superior de Tecnologia da Saúde do Porto (concurso: professor-adjunto, área de Radioterapia), Rua de João de Oliveira Ramos, 87, 4000-294 Porto.
 

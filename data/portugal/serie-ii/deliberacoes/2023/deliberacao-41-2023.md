@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205810139:por
 title: Deliberação n.º 41/2023
 short_title: null
-summary: Nomeação em regime de substituição de Karoline Queiroz de Agrela como coordenadora da Unidade de Regime Jurídico
-  de Emprego e das Relações Coletivas de Trabalho
+summary: Nomeação em regime de substituição de [nome] como coordenadora da Unidade de Regime Jurídico de Emprego e das Relações
+  Coletivas de Trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,52 +103,12 @@ A designação em regime de substituição dos cargos de direção intermédia d
 
 Com a vacatura do cargo de Coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho, torna-se necessário, proceder à nomeação de um dirigente em regime de substituição.
 
-Assim, o Conselho Diretivo da ACSS, delibera nomear em regime de substituição a licenciada Karoline Queiroz de Agrela no cargo de Coordenadora da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo, com efeitos a 1 de janeiro de 2023.
+Assim, o Conselho Diretivo da ACSS, delibera nomear em regime de substituição a licenciada [nome] no cargo de Coordenadora da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo, com efeitos a 1 de janeiro de 2023.
 
 27 de dezembro de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 
 Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: Karoline Queiroz de Agrela;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Mestranda em Direito e Ciência Jurídica - Direito do Trabalho, na Faculdade de Direito da Universidade de Lisboa;
-
-Pós-Graduação em Direito do Trabalho e Segurança Social na Faculdade de Direito da Universidade de Lisboa;
-
-Licenciatura em Direito - Faculdade de Direito da Universidade de Lisboa;
-
-Mestrado em Políticas e Desenvolvimento de Recursos Humanos - Departamento de Economia - Instituto Superior de Ciências do Trabalho e da Empresa - ISCTE;
-
-Pós-Graduação em Políticas e Desenvolvimento de Recursos Humanos - Departamento de Economia - Instituto Superior de Ciências do Trabalho e da Empresa - ISCTE;
-
-Licenciatura em Psicologia do Desporto e Exercício - Escola Superior de Desporto de Rio Maior - Instituto Politécnico de Santarém;
-
-Bacharelato em Psicologia do Desporto e Exercício - Escola Superior de Desporto de Rio Maior - Instituto Politécnico de Santarém.
-
-3 - Experiência profissional:
-
-De outubro de 2021 até à presente data exerce funções de mediadora/conciliadora na Direção de Serviços para as Relações Profissionais da Direção-Geral do Emprego e das Relações de Trabalho do Ministério do Trabalho, Solidariedade e Segurança Social;
-
-Entre março de 2021 e setembro de 2022 exerceu, em regime de substituição, o cargo de chefe da Divisão de Apoio Jurídico e Organizacional na Comissão para a Cidadania e a Igualdade de Género (CIG);
-
-Entre novembro de 2019 e fevereiro de 2021 exerceu funções de Técnica Especialista no Gabinete do Ministro da Administração Interna, do XXII Governo Constitucional;
-
-Entre dezembro de 2018 e outubro de 2019 exerceu funções de mediadora/conciliadora na Direção de Serviços para as Relações Profissionais da Direção-Geral do Emprego e das Relações de Trabalho do Ministério do Trabalho, Solidariedade e Segurança Social;
-
-Entre dezembro de 2016 e novembro de 2018 exerceu funções de técnica superior na Direção de Serviços de Regulamentação Coletiva e Organizações do Trabalho da Direção-Geral do Emprego e das Relações de Trabalho do Ministério do Trabalho, Solidariedade e Segurança Social;
-
-Entre abril de 2015 e outubro de 2016 exerceu funções de técnica superior na Direção-Geral da Administração e do Emprego Público do Ministério das Finanças;
-
-Entre janeiro de 2011 e março de 2015 exerceu funções de técnica superior na Secretaria-Geral do Ministério da Solidariedade e Segurança Social;
-
-Entre janeiro de 2008 e dezembro de 2010 exerceu funções de diretora técnica no Estádio Universitário de Lisboa;
-
-Entre abril de 2005 e junho de 2008 exerceu funções na Secretaria-Geral do Ministério da Ciência, Tecnologia e Ensino Superior Síntese Curricular.
+[…]
 
 316012625

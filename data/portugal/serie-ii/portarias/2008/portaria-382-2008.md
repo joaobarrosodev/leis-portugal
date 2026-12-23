@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 382/2008
 
-A Portaria n.º 1172/2007 publicada no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007, autorizou a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, conjugado com o disposto no n.º 1 do artigo 124.º do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto, ao Município do Alandroal, do prédio rústico inscrito na matriz predial rústica sob o artigo 003.0088.0000 da freguesia de Juromenha (Nª. Sra. do Loreto) e registado na Conservatória do Registo Predial do Alandroal na ficha n.º 299/170398, inscrição G-1, Ap. 170398, com a área de 20 500 m2, denominado "Castelo" correspondente ao interior da Fortaleza de Juromenha.
+A Portaria n.º 1172/2007 publicada no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007, autorizou a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, conjugado com o disposto no n.º 1 do artigo 124.º do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto, ao Município do Alandroal, do prédio rústico inscrito na matriz predial rústica sob o artigo [número].0088.0000 da freguesia de Juromenha (Nª. Sra. do Loreto) e registado na Conservatória do Registo Predial do Alandroal na ficha n.º 299/170398, inscrição G-1, Ap. 170398, com a área de 20 500 m2, denominado "Castelo" correspondente ao interior da Fortaleza de Juromenha.
 
 Verifica-se que no n.º 6 da citada Portaria, o prazo de 2 nos para conferir o destino que fundamenta a cessão não contempla o que foi proposto e aceite pelo Município do Alandroal, pelo que se torna necessário proceder à sua alteração.
 

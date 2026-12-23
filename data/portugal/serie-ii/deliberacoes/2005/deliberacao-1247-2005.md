@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1247/2005. - Por deliberação do conselho de administração de 20 de Julho de 2005 do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A.:
 
-Maria Conceição Magalhães Loubet, assistente administrativa principal - concedida licença sem vencimento de longa duração, ao abrigo do disposto no n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 8 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal - concedida licença sem vencimento de longa duração, ao abrigo do disposto no n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 8 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Agosto de 2005. - A Administradora, Marta Araújo.

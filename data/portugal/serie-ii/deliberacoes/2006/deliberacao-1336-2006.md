@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,17 +136,17 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 2 - Para efeitos do número anterior, é efectuada a distribuição das seguintes responsabilidades:
 
-Ao presidente do conselho de administração, João António do Vale Ferreira, para além do previsto no n.º 5 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), do plano de investimentos, do projecto de empresarialização e do projecto do novo Hospital, a coordenação do Gabinete de Imprensa, do Serviço de Apoio Jurídico e do Serviço de Auditoria Interna;
+Ao presidente do conselho de administração, [nome], para além do previsto no n.º 5 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), do plano de investimentos, do projecto de empresarialização e do projecto do novo Hospital, a coordenação do Gabinete de Imprensa, do Serviço de Apoio Jurídico e do Serviço de Auditoria Interna;
 
-Ao vogal executivo Adelino Paulo Gouveia, a responsabilidade pela gestão corrente e coordenação do Serviço de Pessoal, do Serviço de Segurança, Higiene e Saúde no Trabalho, do Serviço de Gestão Patrimonial e Financeira, do Serviço de Apoio Jurídico na Área do Contencioso, do Serviço de Instalações e Equipamentos e de outros serviços de apoio geral, em estreita colaboração com a enfermeira-directora, e acompanhamento e monitorização do plano de investimentos e acompanhamento das candidaturas ao Programa Operacional de Saúde XXI;
+Ao vogal executivo [nome], a responsabilidade pela gestão corrente e coordenação do Serviço de Pessoal, do Serviço de Segurança, Higiene e Saúde no Trabalho, do Serviço de Gestão Patrimonial e Financeira, do Serviço de Apoio Jurídico na Área do Contencioso, do Serviço de Instalações e Equipamentos e de outros serviços de apoio geral, em estreita colaboração com a enfermeira-directora, e acompanhamento e monitorização do plano de investimentos e acompanhamento das candidaturas ao Programa Operacional de Saúde XXI;
 
-À vogal executiva Maria José Dias Mota Magalhães Barros, a responsabilidade pela gestão corrente e coordenação do Serviço de Gestão de Doentes, do Serviço de Aprovisionamento, do Gabinete de Planeamento e de Informação para a Gestão, do Departamento de Formação, Ensino e Investigação, do Serviço de Informática e Telecomunicações, do Gabinete de Auditoria Codificação e Arquivo Clínico, do Gabinete da Qualidade, do Gabinete do Utente e dos seguintes serviços de suporte à prestação de cuidados: Serviço de Farmácia, Serviço de Nutrição e Dietética, Serviço Social, Serviço de Assistência Religiosa, Bloco Operatório, em estreita colaboração com o director clínico, e Serviço de Esterilização, em estreita colaboração com a enfermeira-directora.
+À vogal executiva [nome], a responsabilidade pela gestão corrente e coordenação do Serviço de Gestão de Doentes, do Serviço de Aprovisionamento, do Gabinete de Planeamento e de Informação para a Gestão, do Departamento de Formação, Ensino e Investigação, do Serviço de Informática e Telecomunicações, do Gabinete de Auditoria Codificação e Arquivo Clínico, do Gabinete da Qualidade, do Gabinete do Utente e dos seguintes serviços de suporte à prestação de cuidados: Serviço de Farmácia, Serviço de Nutrição e Dietética, Serviço Social, Serviço de Assistência Religiosa, Bloco Operatório, em estreita colaboração com o director clínico, e Serviço de Esterilização, em estreita colaboração com a enfermeira-directora.
 
-3 - Delegar no presidente do conselho de administração, João António do Vale Ferreira, com a faculdade de subdelegar, a competência, em matéria de gestão de recursos humanos, para a prática dos seguintes actos:
+3 - Delegar no presidente do conselho de administração, [nome], com a faculdade de subdelegar, a competência, em matéria de gestão de recursos humanos, para a prática dos seguintes actos:
 
 3.1 - Conferir posse ao pessoal, incluindo o dirigente e de chefia, ao abrigo do artigo 10.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro;
 
-4 - Delegar e subdelegar, com a faculdade de subdelegar, no vogal executivo Adelino Paulo Gouveia os poderes necessários, em matéria de recursos humanos, para a prática dos seguintes actos:
+4 - Delegar e subdelegar, com a faculdade de subdelegar, no vogal executivo [nome] os poderes necessários, em matéria de recursos humanos, para a prática dos seguintes actos:
 
 4.1 - Todos os actos subsequentes à abertura de concursos, à excepção dos previstos nos n.os 8.1 e 9.1, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 
@@ -216,7 +218,7 @@ Ao vogal executivo Adelino Paulo Gouveia, a responsabilidade pela gestão corren
 
 5.3 - Assegurar a regularidade da cobrança das receitas e da realização e o pagamento da despesa, permitindo-lhe autorizar pagamentos em prestações e declarar a dívida como incobrável.
 
-6 - Delegar e subdelegar, com a faculdade de subdelegar, na vogal executiva Maria José Dias Mota Magalhães Barros, em matéria de gestão de doentes, os poderes necessários para a prática dos seguintes actos:
+6 - Delegar e subdelegar, com a faculdade de subdelegar, na vogal executiva [nome], em matéria de gestão de doentes, os poderes necessários para a prática dos seguintes actos:
 
 6.1 - Assinar termos de responsabilidade relativos às deslocações de utentes a outras unidades de saúde para efeitos de realização de exames e ou outros tratamentos que o Centro Hospitalar de Vila Nova de Gaia não tenha condições de prestar;
 
@@ -240,7 +242,7 @@ Ao vogal executivo Adelino Paulo Gouveia, a responsabilidade pela gestão corren
 
 7.6 - Conceder adiantamentos a empreiteiros e fornecedores de bens e serviços, desde que cumpridos os condicionamentos previstos nos n.os 1, 2 e 3 do artigo 72.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e no artigo 214.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março.
 
-8 - Delegar no director clínico, Raul Alfredo de Almeida César de Sá, os poderes necessários para a prática dos seguintes actos:
+8 - Delegar no director clínico, [nome], os poderes necessários para a prática dos seguintes actos:
 
 8.1 - Praticar todos os actos subsequentes à abertura de concursos das carreiras de pessoal médico, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 
@@ -262,7 +264,7 @@ Ao vogal executivo Adelino Paulo Gouveia, a responsabilidade pela gestão corren
 
 8.10 - Autorizar as AUE, de acordo com o despacho n.º 9114/2002.
 
-9 - Delegar na enfermeira-directora, Maria Alberta Fernandes Pacheco Aguiar, os poderes necessários para a prática dos seguintes actos:
+9 - Delegar na enfermeira-directora, [nome], os poderes necessários para a prática dos seguintes actos:
 
 9.1 - Praticar todos os actos subsequentes à abertura de concursos de enfermeiros e de serviços gerais, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 
@@ -278,4 +280,4 @@ Ao vogal executivo Adelino Paulo Gouveia, a responsabilidade pela gestão corren
 
 10 - A presente deliberação produz efeitos a partir de 15 de Maio de 2006, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora delegados.
 
-31 de Agosto de 2006. - O Conselho de Administração: João Ferreira, presidente - Maria de Barros, vogal executiva - Adelino Gouveia, vogal executivo - Raul César Sá, director clínico - Alberta Aguiar, enfermeira-directora.
+31 de Agosto de 2006. - O Conselho de Administração: João Ferreira, presidente - Maria de Barros, vogal executiva - Adelino Gouveia, vogal executivo - [nome], director clínico - [nome], enfermeira-directora.

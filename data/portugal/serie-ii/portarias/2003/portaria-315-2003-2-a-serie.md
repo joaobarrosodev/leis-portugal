@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 315/2003 (2.ª série)
 
-Portaria n.º 315/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção 1 a 1-8, da freguesia de Santo Agostinho, concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 315/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção [número] a [número], da freguesia de Santo Agostinho, concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Organizado e instruído o processo administrativo na sequência do pedido de reversão dos lotes n.os 108-OL e 33-A do referido prédio rústico "Herdade dos Machados", apresentado legítimos herdeiros, Arnalda Neves Tavares da Costa e Nuno Tristão Neves, confirma-se o preenchimento dos requisitos previstos nos termos do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
+Organizado e instruído o processo administrativo na sequência do pedido de reversão dos lotes n.os 108-OL e 33-A do referido prédio rústico "Herdade dos Machados", apresentado legítimos herdeiros, [nome], confirma-se o preenchimento dos requisitos previstos nos termos do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 
 Nestes termos:
 

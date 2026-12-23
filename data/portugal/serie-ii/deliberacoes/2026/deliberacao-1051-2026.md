@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º grau, os trabalhadores infra elencados, que agora cessam funções, com efeitos a 31 de agosto de 2026:
 
-Samuel dos Santos Pereira, no cargo de Diretor de Centro do Centro de Emprego e Formação do Médio Tejo;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação do Médio Tejo;
 
-Ana Maria Constantino Hipólito, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
 
-Lucília Sanjuan Antunes Fernandes, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
 
-Maria da Luz Amante Ferreira, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo;
 
-Conceição Isabel Eugénio Silva Duarte, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Santarém;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Santarém;
 
-Ana Isabel Frazão Vicente, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Santarém;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Santarém;
 
-Jorge Daniel Fonseca dos Reis, no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Santarém;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Santarém;
 
-Vítor Manuel dos Santos Castanheira, no cargo de Diretor de Centro do Centro de Emprego de Almada;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Almada;
 
-Maria do Carmo Guia Manuel Oliveira, no cargo de Diretora de Centro do Centro de Emprego do Sul Tejo;
+[nome], no cargo de Diretora de Centro do Centro de Emprego do Sul Tejo;
 
-Patrícia Semiramis Mateus Branco Lourenço, no cargo de Diretora-Adjunta de Centro do Centro de Emprego do Sul Tejo;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego do Sul Tejo;
 
-Carla Alexandra dos Santos Filipe, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Seixal;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Seixal;
 
-Ana Raquel dos Anjos Luís Galhardo, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Seixal;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Seixal;
 
-Maria Luísa Caravela Oliveira, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Setúbal.
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Setúbal.
 
 2026-09-02. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

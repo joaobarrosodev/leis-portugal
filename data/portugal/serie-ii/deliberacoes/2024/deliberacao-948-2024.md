@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052469:por
 title: Deliberação n.º 948/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Alcindo José de Oliveira Monteiro Cardoso no cargo de chefe da Divisão de
-  Infraestruturas e Gestão de Recursos Hídricos, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Infraestruturas e Gestão de Recursos
+  Hídricos, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Alcindo José de Oliveira Monteiro Cardoso, no cargo de Chefe da Divisão de Infraestruturas e Gestão de Recursos Hídricos.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Infraestruturas e Gestão de Recursos Hídricos.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,74 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Alcindo José de Oliveira Monteiro Cardoso;
-
-Data de nascimento: [data];
-
-Naturalidade: Lemede, freguesia e concelho de Cantanhede.
-
-2 - Habilitações literárias:
-
-Licenciatura em Agronomia, pelo Instituto Superior de Agronomia.
-
-3 - Experiência profissional:
-
-Projetista de recuperação de regadios tradicionais na QUIMIGAL (setembro 1986 a abril 1989);
-
-Na ex-Direcção Regional de Agricultura da Beira Litoral (DRABL) desempenhou várias atividades associadas à análise, acompanhamento e fiscalização de projetos de infraestruturas coletivas no âmbito dos programas comunitários PEDAP, PAMAF, AGRIS e PRODER;
-
-Coautor do estudo prévio da unidade VI do Baixo Vouga Lagunar - projeto do Vouga;
-
-Representante da ex-DRABL no âmbito do acompanhamento da elaboração de estudos, projetos e na execução empreitadas aproveitamento hidroagrícolas;
-
-Técnico responsável pelo 1.º enchimento e exploração das barragens do Lapão e da Macieira;
-
-Interlocutor da ex-DRABL com o Laboratório Nacional de Engenharia Civil para a realização dos estudos em modelo hidráulico reduzido dos descarregadores de cheias das barragens da Macieira e do Lapão;
-
-Representante do Estado na Associação de Beneficiários do Baixo Vouga;
-
-Chefe de Divisão de Infraestruturas Rurais, Hidráulica, Engenharia Agrícola e Ambiente da DRABL, de 30 de janeiro 2004 a 28 de fevereiro 2007;
-
-Chefe de Divisão de Ordenamento, Ambiente e Infraestruturas da DRAP Centro de 2 de abril 2007 a 4 de outubro 2012;
-
-Técnico Superior na Divisão de Infraestruturas e Ambiente da DRAP Centro, de 5 de outubro 2012 a 30 de junho de 2018;
-
-Chefe de Divisão de Infraestruturas e Ambiente da DRAP Centro, desde 1 de julho de 2018 até à presente data;
-
-Representante da ex-DRABL no grupo de trabalho para elaborar proposta de
-
-“Implementação da estratégia para o regadio, infraestruturas e estruturação fundiária para o plano de desenvolvimento rural 2007-2013”;
-
-Representante da Direção Regional de Agricultura e Pescas do Centro na Comissão Mista de Coordenação na elaboração do Plano Regional de Ordenamento do Território da Região Centro (2012);
-
-Representante da DRAPC na Comissão Consultiva de acompanhamento da Revisão dos Planos Diretores Municipais de Mortágua e Trancoso;
-
-Representante da Direção Regional de Agricultura e Pescas do Centro na Comissão Consultiva do Programa Regional de Ordenamento do Território de Centro (PROT- C) na elaboração do Plano Regional de Ordenamento do Território da Região Centro (2022);
-
-Representante da DRAP Centro no Grupo de Trabalho GERAR - Gestão e Reestruturação Rural que decorreu de julho a dezembro 2012;
-
-Representante da DRAPC na Comissão Consultiva Para acompanhamento da elaboração do Programa Especial das Albufeiras de Ribeiradio e Ermida (PERAE);
-
-Representante da DRAPC na Comissão Consultiva para acompanhamento da elaboração do Programa Especial da Albufeira de Castelo do Bode (PEACB);
-
-Representante da DRAPC nos Conselhos de Região Hidrográfica do Douro, Centro e Tejo;
-
-Representante da DRAPC na CTADN - Comissão Técnica de Acompanhamento da Diretiva Nitratos (Diretiva n.º.91/676/CEE);
-
-Representante da DRAPC na CTADL - Comissão Técnica de Acompanhamento da Diretiva Lamas (Diretiva n.º.86/278/CEE);
-
-Mediador no Portal Autárquico no âmbito do Sistema de Informação do Regime Jurídico de Urbanização e Edificação (SIRJUE).
-
-4 - Formação profissional:
-
-“Especialização de Técnicos em Rega e Drenagem”, Instituto para o Desenvolvimento Agrário da região Centro, 27 de dezembro 1993 a 18 de março 1994;
-
-1.º Curso de “Exploração e Segurança de Barragens”, Instituto da Água, 3 a 15 de maio 1999;
-
-“Planeamento de Emergência. Jornadas Técnicas de Proteção Civil”, Serviço Nacional de Proteção Civil e Instituto da Água, 18 e 19 de junho 2002;
-
-“FORGEP - Programa de Formação em Gestão Pública”, Instituto Nacional de Administração, 2 de outubro a 21 de dezembro 2006.
+[…]
 
 317753049

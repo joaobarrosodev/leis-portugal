@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados, sejam promovidos no posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do EMFAR, com a redacção que lhes foi dada pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a Instrução Complementar da respectiva especialidade:
 
-ASPOFG TINF 131394 A, Julio Miguel Henriques Marques, CFMTFA.
+ASPOFG TINF [número] A, [nome], CFMTFA.
 
-ASPOFG TINF 136040 L, Francisco Jose da Silva Cardoso, AM1.
+ASPOFG TINF [número] L, [nome], AM1.
 
-ASPOFG TINF 136037 L, Rui Manuel de Almeida Figueiredo, BALUM.
+ASPOFG TINF [número] L, [nome], BALUM.
 
-ASPOFG TINF 135945 C, Rafael Matos Fernandes, CFMTFA.
+ASPOFG TINF [número] C, [nome], CFMTFA.
 
-ASPOFG TINF 135935 F, Nelson Jose Vieira Afonso, DINFA.
+ASPOFG TINF [número] F, [nome], DINFA.
 
-ASPOFG TINF 136048 F, Miguel Fernandes Nicolau Campos, COFA.
+ASPOFG TINF [número] F, [nome], COFA.
 
-ASPOFG TINF 135936 D, Jorge Filipe Hipolito Marujo Morais da Cruz, DINFA.
+ASPOFG TINF [número] D, [nome], DINFA.
 
-ASPOFG TINF 136036 B, Andre Pimentel Laranjeira do Carmo Azevedo, BA6.
+ASPOFG TINF [número] B, [nome], BA6.
 
-ASPOFG TINF 135934 H, Ana Filipa Barata Marques, DINFA.
+ASPOFG TINF [número] H, [nome], DINFA.
 
-ASPOFG TINF 136039 G, Pedro Miguel Goncalves Baptista, COFA.
+ASPOFG TINF [número] G, [nome], COFA.
 
-ASPOFG TINF 136041 J, Ricardo Jose Soares da Cruz Ramalho Pereira, CFMTFA.
+ASPOFG TINF [número] J, [nome], CFMTFA.
 
-ASPOFG TINF 135938 L, Bruno Jose de Carvalho Cavaleiro, BA1.
+ASPOFG TINF [número] L, [nome], BA1.
 
-ASPOFG TINF 136044 C, Liliana Filipa Pereira Alves, BALUM.
+ASPOFG TINF [número] C, [nome], BALUM.
 
-ASPOFG TINF 136042 G, Carla Sofia Leao Mira, CTA.
+ASPOFG TINF [número] G, [nome], CTA.
 
-ASPOFG TINF 136038 J, Janina de Jesus, BA11.
+ASPOFG TINF [número] J, [nome], BA11.
 
-ASPOFG TINF 135937 B, Carlos Alexandre Goncalves de Castro, DINFA.
+ASPOFG TINF [número] B, [nome], DINFA.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 2008.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1196/2000 (2.ª série)
 
-Portaria n.º 1196/2000 (2.ª série). - O município da Covilhã solicitou a cedência de uma parcela de terreno, com a área de 165 m2, a desanexar da Quinta de São Miguel, inscrita na matriz predial rústica sob o artigo 685 da freguesia de Tortosendo, para um caminho rural entre Tortosendo e a variante do quilómetro 0+000 ao quilómetro 0+841,31.
+Portaria n.º 1196/2000 (2.ª série). - O município da Covilhã solicitou a cedência de uma parcela de terreno, com a área de 165 m2, a desanexar da Quinta de São Miguel, inscrita na matriz predial rústica sob o artigo [número] da freguesia de Tortosendo, para um caminho rural entre Tortosendo e a variante do quilómetro 0+000 ao quilómetro 0+841,31.
 
 Assim:
 

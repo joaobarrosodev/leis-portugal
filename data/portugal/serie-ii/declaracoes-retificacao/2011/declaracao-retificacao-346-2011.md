@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 346/2011
 
-Por ter saído com inexactidão o aviso n.º 1687/2011, publicado no Diário da República, 2.ª série, n.º 11, de 17 de Janeiro de 2011, referente à discussão pública da alteração ao alvará de loteamento n.º 339/05, sito na Rua Dois, Sítio da Hortinha, freguesia de Sarilhos Grandes, rectifica-se que onde se lê «Luís Pedro Cerqueira, Director do Departamento de Administração Urbanística do Município de Montijo» deve ler-se «Luís Pedro Cerqueira, Director do Departamento de Ordenamento do Território e Urbanismo» e, ainda, onde se lê «[o] processo poderá ser consultado todos os dias úteis, das 9 às 16 horas, na Divisão de Gestão Administrativa do Departamento de Administração Urbanística» deve ler-se «[o] processo poderá ser consultado todos os dias úteis, das 9 às 16 horas, na Divisão de Gestão Administrativa do Departamento de Ordenamento do Território e Urbanismo».
+Por ter saído com inexactidão o aviso n.º 1687/2011, publicado no Diário da República, 2.ª série, n.º 11, de 17 de Janeiro de 2011, referente à discussão pública da alteração ao alvará de loteamento n.º 339/05, sito na Rua Dois, Sítio da Hortinha, freguesia de Sarilhos Grandes, rectifica-se que onde se lê «[nome], Director do Departamento de Administração Urbanística do Município de Montijo» deve ler-se «[nome], Director do Departamento de Ordenamento do Território e Urbanismo» e, ainda, onde se lê «[o] processo poderá ser consultado todos os dias úteis, das 9 às 16 horas, na Divisão de Gestão Administrativa do Departamento de Administração Urbanística» deve ler-se «[o] processo poderá ser consultado todos os dias úteis, das 9 às 16 horas, na Divisão de Gestão Administrativa do Departamento de Ordenamento do Território e Urbanismo».
 
 20 de Janeiro de 2011. - O Director de Departamento, por delegação, Luís Pedro Cerqueira.
 

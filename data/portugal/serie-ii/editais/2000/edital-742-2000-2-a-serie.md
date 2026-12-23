@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,14 +144,14 @@ d) Experiência mínima de cinco anos na condução de grupos estrangeiros em te
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Manuel Rosado Caldeira Pais, professor-coordenador da Escola Superior de Hotelaria e Turismo do Estoril.
+Presidente - [nome], professor-coordenador da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais:
 
-Raul Manuel das Roucas Filipe, professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
+[nome], professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Isilda Maria Lopes de Sousa Ramos Leitão, professora-adjunta da Escola Superior de Hotelaria e Turismo do Estoril.
+[nome], professora-adjunta da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Vítor Manuel Cadete Ambrósio, professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
+[nome], professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
 
 4 de Outubro de 2000. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

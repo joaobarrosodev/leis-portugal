@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Tendo a Portaria n.º 404/2023, de 5 de dezembro, entrado em vigor a 1 de janeir
 
 Assim, na sua reunião de 1 de agosto de 2024, deliberou o seguinte:
 
-1 - Ratificar todos os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro, publicada na 2.ª série do Diário da República, n.º 29, de 10 de fevereiro, entre 1 de janeiro de 2024 e 29 de fevereiro de 2024, pelo Diretor Regional da DRAP Lisboa e Vale do Tejo, José Nuno Lacerda Fonseca e pelo Diretor Regional da DRAP Centro, Fernando Carlos Alves Martins.
+1 - Ratificar todos os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro, publicada na 2.ª série do Diário da República, n.º 29, de 10 de fevereiro, entre 1 de janeiro de 2024 e 29 de fevereiro de 2024, pelo Diretor Regional da DRAP Lisboa e Vale do Tejo, [nome] e pelo Diretor Regional da DRAP Centro, [nome].
 
 2 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 1 de janeiro de 2024.
 

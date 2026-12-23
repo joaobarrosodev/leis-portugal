@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,16 +172,16 @@ Como evidência de aprovação e concordância total do conteúdo, assinam em ba
 
 | Presidente da Junta de Freguesia | Assinatura | Data |
 | --- | --- | --- |
-| Nuno Filipe Ferreira dos Santos Leitão | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
 | Secretário | Assinatura | Data |
-| Joana Teresa Cardoso Feitor Almeida | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
 | Tesoureiro | Assinatura | Data |
-| Samuel David dos Santos Saldanha | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
 | Vogais | Assinatura | Data |
-| Pedro Alexandre Ribeiro Gonçalves | _______________________ | 03/09/2024 |
-| José Carlos Marques Tremoço | _______________________ | 03/09/2024 |
-| Marisa Alexandra Fernandes Dias | _______________________ | 03/09/2024 |
-| José Elias Parreira Ramalho | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
+| [nome] | _______________________ | 03/09/2024 |
 
 Nos termos da alínea f), do artigo 9.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, compete à Assembleia de Freguesia aprovar o Código de Ética e Conduta da JF-SSB.
 

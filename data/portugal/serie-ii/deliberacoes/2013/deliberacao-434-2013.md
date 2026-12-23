@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675829:por
 title: Deliberação n.º 434/2013
 short_title: null
-summary: Designação em regime de substituição do licenciado Pedro Filipe Cardoso Nerra como diretor da Unidade de Assuntos
-  Financeiros
+summary: Designação em regime de substituição do licenciado [nome] como diretor da Unidade de Assuntos Financeiros
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento, os serviços centrais e o Centro Cultural Casapiano. Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição, do Licenciado Pedro Filipe Cardoso Nerra, como diretor da Unidade de Assuntos Financeiros, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição, do Licenciado [nome], como diretor da Unidade de Assuntos Financeiros, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Pedro Filipe Cardoso Nerra
-
-Formação académica:
-
-Licenciatura em Contabilidade e Administração, ramo de Auditoria do Instituto Superior de Contabilidade e Administração de Lisboa.
-
-First Certificate em Inglês pelo Cambridge School
-
-Percurso profissional:
-
-Desde dezembro de 2008 - Diretor da Unidade de Assuntos Financeiros da Casa Pia de Lisboa, I. P., exercendo o respetivo cargo, até dezembro de 2011, em contrato de comissão de serviço e, desde 26 de dezembro de 2011, em regime de substituição;
-
-Membro da Comissão Paritária do acordo de cooperação existente entre o Instituto de Emprego e Formação Profissional (IEFP) e a Casa Pia de Lisboa (CPL).
-
-Nomeado pelo Conselho Diretivo da Casa Pia de Lisboa como gestor do processo "Gestão do Património".
-
-2004-2008 - Colaborou com a Casa Pia de Lisboa, em regime de avença, prestando serviços na Divisão de Contabilidade e Património, na qual participou na elaboração de Orçamentos e apresentação de mapas financeiros de projetos, com cofinanciamento europeu, ou de projetos com outras entidades nacionais e no controle e análise de contabilidade financeira, de custos e orçamental.
-
-Contribuiu no encerramento e apresentação dos mapas finais das contas de gerência.
-
-Colaborou, no âmbito da área financeira, para o desenvolvimento do projeto R.I.S. implementado pela Casa Pia de Lisboa, I. P.
-
-2002-2003 - Estágio na área financeira da empresa Minafim Consultores e Associados, Lda., desempenhando funções de reporte ao Diretor Financeiro, efetivando a contabilidade das diversas empresas externas e do grupo e preparação da informação financeira para a respetiva análise.
-
-Formação profissional:
-
-Diversas ações de formação nas áreas de informática e nas áreas da contabilidade financeira, de custos e de gestão orçamental. Frequência e finalização do Programa de Formação em Gestão Pública (FORGEP).
+[…]
 
 11 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

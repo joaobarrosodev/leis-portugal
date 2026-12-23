@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,50 +88,50 @@ Deliberação n.º 1187/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Arcozelo e Boa Nova:
 
-Ana Paula Silva Vieira - com início em 1 de Março de 2004.
+[nome] - com início em 1 de Março de 2004.
 
-Corina Tavares Oliveira - com início em 1 de Março de 2004.
+[nome] - com início em 1 de Março de 2004.
 
-João Pedro Florim Nunes Silva - com início em 26 de Fevereiro de 2004.
+[nome] - com início em 26 de Fevereiro de 2004.
 
-Maria Célia Ramos Almeida - com início em 1 de Março de 2004.
+[nome] - com início em 1 de Março de 2004.
 
-Maria Emília Rodrigues Ramadas - com início em 17 de Fevereiro de 2004.
+[nome] - com início em 17 de Fevereiro de 2004.
 
-Maria Manuela Ferreira Guimarães - com início em 26 de Fevereiro de 2004.
+[nome] - com início em 26 de Fevereiro de 2004.
 
 Centro de Saúde de Campanhã:
 
-Maria Manuela Gonçalves Moreira Neves - com início em 10 de Fevereiro de 2004.
+[nome] - com início em 10 de Fevereiro de 2004.
 
 Centro de Saúde de Carvalhosa e Foz do Douro:
 
-Laura Odete Freitas Eira Teixeira - com início em 4 de Março de 2004.
+[nome] - com início em 4 de Março de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas:
 
-Maria Alexandrina Ferreira Carvalho - com início em 25 de Fevereiro de 2004.
+[nome] - com início em 25 de Fevereiro de 2004.
 
-Maria Gabriela Moreira Silva Pinto - com início em 10 de Fevereiro de 2004.
+[nome] - com início em 10 de Fevereiro de 2004.
 
 Centro de Saúde de Paranhos:
 
-Laurinda Lima Martins Teixeira - com início em 23 de Fevereiro de 2004.
+[nome] - com início em 23 de Fevereiro de 2004.
 
-Maria Clara Miranda Silva Pereira - com início em 16 de Fevereiro de 2004.
+[nome] - com início em 16 de Fevereiro de 2004.
 
-Teresa Manuela Correia Alves - com início em 16 de Fevereiro de 2004.
+[nome] - com início em 16 de Fevereiro de 2004.
 
-Vânia Emanuela Moreira Silva - com início em 23 de Fevereiro de 2004.
+[nome] - com início em 23 de Fevereiro de 2004.
 
-Zulmira Aurora Miranda Oliveira Gomes - com início em 25 de Fevereiro de 2004.
+[nome] - com início em 25 de Fevereiro de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Olinda Maria Marques Costa Fernandes - com início em 1 de Março de 2004.
+[nome] - com início em 1 de Março de 2004.
 
 Centro de Saúde de Rebordosa:
 
-Luísa Maria Luz Campos - com início em 1 de Março de 2004.
+[nome] - com início em 1 de Março de 2004.
 
 2 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

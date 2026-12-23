@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ a) Parque Municipal de Campismo de Monte Gordo;
 
 b) Espaço de Parqueamento da Frente Ribeirinha de Vila Real de Santo António (espaço designado por "Parque da Muralha");
 
-c) Espaço de Parqueamento da Frente Mar da Praia da Manta Rota (espaço designado por "Parque da Manta Rota");
+c) Espaço de Parqueamento da Frente Mar da [nome] (espaço designado por "Parque da Manta Rota");
 
 d) Outros locais que a Câmara Municipal venha a licenciar.
 

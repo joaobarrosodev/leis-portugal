@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Nomeados em Comissão de Serviço como Diretores de Departamento nas áreas abaixo indicadas, a partir de 1 de abril de 2012, os seguintes médicos:
 
-José Paulo Caimoto Jácome, Chefe de Serviço de Cirurgia Geral - Departamento de Especialidades Cirúrgicas;
+[nome], Chefe de Serviço de Cirurgia Geral - Departamento de Especialidades Cirúrgicas;
 
-Maurílio Domingos Agostinho Gaspar, Chefe de Serviço de Pediatria - Departamento da Mulher e da Criança;
+[nome], Chefe de Serviço de Pediatria - Departamento da Mulher e da Criança;
 
-Maria Isabel Ferreira dos Santos, Chefe de Serviço de Pedopsiquiatria - Departamento de Psiquiatria e Saúde Mental.
+[nome], Chefe de Serviço de Pedopsiquiatria - Departamento de Psiquiatria e Saúde Mental.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

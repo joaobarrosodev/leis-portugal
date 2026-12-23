@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ Em que: OF = Ordenação Final; PC = Prova de Conhecimentos; EPS = Entrevista Pr
 
 Ref. A - Técnico Superior (Jurista)
 
-Presidente - Ângela Maria Rocha Dias Pinheiro Costa (Chefe de Divisão); Vogais efectivos - Maria Dulce Peres Filipe de Sousa Ribeiro (Chefe de Divisão) e Sofia Isabel Ferreira Cruz Sampaio Freitas (Chefe de Divisão); Vogais suplentes - José Manuel Fonseca Figueiras (Chefe de Divisão) e António Costa Nogueira (Chefe de Divisão)
+Presidente - [nome] (Chefe de Divisão); Vogais efectivos - [nome] (Chefe de Divisão) e [nome] (Chefe de Divisão); Vogais suplentes - [nome] (Chefe de Divisão) e [nome] (Chefe de Divisão)
 
 Ref. G - Assistente Operacional (Auxiliar da Acção Educativa)
 
-Presidente - Adelino Duarte Machado (Chefe de Divisão); Vogais efectivos - Maria Dulce Peres Filipe Sousa Ribeiro (Chefe de Divisão) e Sílvia Rosa Barbosa Rodrigues (Técnica Superior); Vogais suplentes - Maria de Fátima Abreu Costa Sousa (Educadora de Infância) e Rosa Maria Soares Gonçalves Freitas (Educadora de Infância).»
+Presidente - [nome] (Chefe de Divisão); Vogais efectivos - [nome] (Chefe de Divisão) e [nome] (Técnica Superior); Vogais suplentes - [nome] (Educadora de Infância) e [nome] (Educadora de Infância).»
 
 deve ler-se:
 
@@ -171,35 +173,35 @@ EPS = Entrevista profissional de selecção.
 
 Ref. A - técnico superior (jurista):
 
-Presidente - Maria Dulce Peres Filipe de Sousa Ribeiro (chefe de divisão).
+Presidente - [nome] (chefe de divisão).
 
 Vogais efectivos:
 
-Sofia Isabel Ferreira Cruz Sampaio Freitas (chefe de divisão).
+[nome] (chefe de divisão).
 
-Isabel Cristiana Vivas Gomes Alves (técnica superior).
+[nome] (técnica superior).
 
 Vogais suplentes:
 
-José Manuel Fonseca Figueiras (chefe de divisão).
+[nome] (chefe de divisão).
 
-António Costa Nogueira (chefe de divisão).
+[nome] (chefe de divisão).
 
 Ref. G - assistente operacional (auxiliar da acção educativa)
 
-Presidente - Maria Dulce Peres Filipe Sousa Ribeiro (chefe de divisão)
+Presidente - [nome] (chefe de divisão)
 
 Vogais efectivos:
 
-Sílvia Rosa Barbosa Rodrigues (técnica superior).
+[nome] (técnica superior).
 
-Maria de Fátima Abreu Costa Sousa (educadora de infância).
+[nome] (educadora de infância).
 
 Vogais suplentes:
 
-Rosa Maria Soares Gonçalves Freitas (educadora de infância).
+[nome] (educadora de infância).
 
-Ana Cristina Gonçalves Soares (educadora de infância).»
+[nome] (educadora de infância).»
 
 Esta rectificação implica novo prazo de candidatura pelo período de 10 dias úteis, a contar da publicitação desta declaração de rectificação no Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1682/2001 (2.ª série)
 
-Portaria n.º 1682/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos do n.º 2 do artigo 258.º e do n.º 2 do artigo 233.º, ambos do Código de Justiça Militar, defensor oficioso do Tribunal Militar Territorial de Tomar o CAP SGE NIM 07655982, Albertino Carvalho Figueiredo.
+Portaria n.º 1682/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos do n.º 2 do artigo 258.º e do n.º 2 do artigo 233.º, ambos do Código de Justiça Militar, defensor oficioso do Tribunal Militar Territorial de Tomar o CAP SGE NIM [número], [nome].
 
 Inicia o biénio em 17 de Setembro de 2001 com termo a 16 de Setembro de 2003.
 

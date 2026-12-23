@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3850/2005 - AP. - Por despacho do conselho de administração do Hospital de Sousa Martins de 21 de Setembro de 2005, ratificado por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 14 de Outubro de 2005:
 
-Dulce Helena de Jesus Lourenço e Maria Cristina Franco Assunção Andrade - autorizada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de acção médica, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com efeitos a 1 de Outubro de 2005.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de acção médica, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com efeitos a 1 de Outubro de 2005.
 
 3 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

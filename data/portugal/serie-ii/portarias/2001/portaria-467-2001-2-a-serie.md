@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 467/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que em 30 de Julho de 1998 cessou o exercício de funções dirigentes como chefe de divisão na Direcção-Geral da Aviação Civil a licenciada Maria de Lourdes Ferreira Pinto da Rocha, técnica superior de informática principal, da carreira técnica superior de informática, do quadro de pessoal do Instituto de Informática, e que a mesma reúne os requisitos necessários para acesso à categoria de assessor informático principal:
+Considerando que em 30 de Julho de 1998 cessou o exercício de funções dirigentes como chefe de divisão na Direcção-Geral da Aviação Civil a licenciada [nome], técnica superior de informática principal, da carreira técnica superior de informática, do quadro de pessoal do Instituto de Informática, e que a mesma reúne os requisitos necessários para acesso à categoria de assessor informático principal:
 
 Manda o Governo, pelos Ministros das Finanças e da Reforma do Estado e da Administração Pública, o seguinte:
 

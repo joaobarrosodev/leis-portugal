@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,49 +99,49 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente da Arma de Infantaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-ASIRANTE ALUNO 09635205, Francisco Miguel Sousa da Silva 15,55
+ASIRANTE ALUNO [número], [nome] 15,55
 
-ASIRANTE ALUNO 09845209, Luís Carlos Martins da Silva 14,73
+ASIRANTE ALUNO [número], [nome] 14,73
 
-ASIRANTE ALUNO 08138803, Pedro Gonçalo Esteves Simões 14,53
+ASIRANTE ALUNO [número], [nome] 14,53
 
-ASIRANTE ALUNO 19829803, Sérgio Aurélio Cerqueira da Encarnação 14,18
+ASIRANTE ALUNO [número], [nome] 14,18
 
-ASIRANTE ALUNO 13094306, Pedro Miguel Pires da Silva - 14,06
+ASIRANTE ALUNO [número], [nome] - 14,06
 
-ASIRANTE ALUNO 19252906, Nuno Filipe Gonçalves Carvalho - 13,76
+ASIRANTE ALUNO [número], [nome] - 13,76
 
-ASIRANTE ALUNO 03881803, Rodrigo José de Oliveira Ferreira - 13,62
+ASIRANTE ALUNO [número], [nome] - 13,62
 
-ASIRANTE ALUNO 11122506, João Francisco Godinho Baptista - 13,61
+ASIRANTE ALUNO [número], [nome] - 13,61
 
-ASIRANTE ALUNO 13937505, Luís Carlos Orvalho Conde da Luz - 13,60
+ASIRANTE ALUNO [número], [nome] - 13,60
 
-ASIRANTE ALUNO 03623906, Filipe Coutinho Valente Simão Freire - 13,58
+ASIRANTE ALUNO [número], [nome] - 13,58
 
-ASIRANTE ALUNO 17944706, Rui Jorge Portela dos Anjos - 13,45
+ASIRANTE ALUNO [número], [nome] - 13,45
 
-ASIRANTE ALUNO 14572103, Hugo Miguel de Almeida Pereira - 13,44
+ASIRANTE ALUNO [número], [nome] - 13,44
 
-ASIRANTE ALUNO 13909306, Bruno Ricardo Pereira Reis - 13,32
+ASIRANTE ALUNO [número], [nome] - 13,32
 
-ASIRANTE ALUNO 05666309, Miguel Cândido Pereira E. Domingos de Almeida - 13,25
+ASIRANTE ALUNO [número], [nome] - 13,25
 
-ASIRANTE ALUNO 16168009, João Pedro Silva Sousa - 13,09
+ASIRANTE ALUNO [número], [nome] - 13,09
 
-ASIRANTE ALUNO 16283806, Carlos Manuel Ramos da Silva Rainho - 13,05
+ASIRANTE ALUNO [número], [nome] - 13,05
 
-ASIRANTE ALUNO 09761509, Rui Emanuel Martins Pina - 12,92
+ASIRANTE ALUNO [número], [nome] - 12,92
 
-ASIRANTE ALUNO 03599004, João Miguel Teixeira Magalhães - 12,74
+ASIRANTE ALUNO [número], [nome] - 12,74
 
-ASIRANTE ALUNO 10724504, Gonçalo Luís Pita de Carvalho - 12,61
+ASIRANTE ALUNO [número], [nome] - 12,61
 
-ASIRANTE ALUNO 05411204, André Filipe Pinto da Fonseca - 12,60
+ASIRANTE ALUNO [número], [nome] - 12,60
 
-ASIRANTE ALUNO 16719403, Bruno Miguel dos Santos Folhas - 12,51
+ASIRANTE ALUNO [número], [nome] - 12,51
 
-ASIRANTE ALUNO 01416906, Paulo Henrique Moniz Franco Torres Soares - 12,25
+ASIRANTE ALUNO [número], [nome] - 12,25
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2012, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 2161/2002 - AP. - Por deliberação de 27 de Setembro de 2002 do conselho de administração deste Hospital, foi autorizada a concessão do horário acrescido, quarenta e duas horas semanais, por um período de três meses, com início em 1 de Outubro de 2002, aos seguintes enfermeiros do serviço da unidade de cuidados intensivos polivalentes:
 
-Diodoro Neto Pino.
+[nome].
 
-Maria Clara Maia Silva.
+[nome].
 
-Maria das Dores Pires Delgado.
+[nome].
 
-Paula Cristina Ramos Coelho.
+[nome].
 
 9 de Outubro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Considerando que a gestão dos serviços de abastecimento público de água, san
 
 Uma boa e responsável governação, implica necessariamente, a tomada de decisões que se demonstrem em sincronia para com os princípios da prossecução do interesse público e das populações, tal como resulta do n.º 2 do artigo 235.º, da Constituição da República Portuguesa, bem como, da garantia efetiva de qualidade dos serviços, da proteção dos interesses dos cidadãos e da eficiência contínua sendo estes, verdadeiros valores que devem nortear as decisões dos órgãos municipais.
 
-Por deliberação da Assembleia Municipal deste município, em 18 de maio de 2017, o município de Mafra determinou o resgate do contrato de concessão, celebrado em 15 de dezembro de 1994 com a empresa Compagnie Générale dês Eaux (Portugal) - Consultadoria e Engenharia, S. A., atualmente Be Water, SA, através do qual haviam sido concessionados os serviços de exploração, gestão do sistema de captação, tratamento, distribuição de água e do sistema de recolha e tratamento e rejeição dos efluentes do Concelho de Mafra.
+Por deliberação da Assembleia Municipal deste município, em 18 de maio de 2017, o município de Mafra determinou o resgate do contrato de concessão, celebrado em 15 de dezembro de 1994 com a empresa [nome] dês Eaux (Portugal) - Consultadoria e Engenharia, S. A., atualmente Be Water, SA, através do qual haviam sido concessionados os serviços de exploração, gestão do sistema de captação, tratamento, distribuição de água e do sistema de recolha e tratamento e rejeição dos efluentes do Concelho de Mafra.
 
 Ao assumir o município de Mafra a gestão dos já mencionados serviços e sopesando todos os princípios acima referidos, mostrou-se imperioso que a gestão dos mesmos, se fizesse através de um modelo de gestão direta, com recurso a serviços municipalizados, criados para o efeito, conforme estabelecido na alínea a) do n.º 1 do artigo 7.º, e n.º 1 do artigo 14.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto e alíneas a) e b) do n.º 1 do artigo 10.º da [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), de 31 de agosto.
 
@@ -605,7 +607,7 @@ a) Serviço de Gestão de Rede de Água (SGRA);
 
 b) Serviço de Obras (SOBR);
 
-c) Serviço de Gestão de Rede de Águas Resíduais (GRAR).
+c) Serviço de Gestão de Rede de [nome] (GRAR).
 
 ###### Artigo 24.º — Serviços não integrados nas Unidades Orgânicas
 

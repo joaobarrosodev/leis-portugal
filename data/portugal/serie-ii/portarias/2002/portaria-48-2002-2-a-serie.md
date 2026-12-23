@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 48/2002 (2.ª série). - Por portaria de 10 de Dezembro de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o:
 
-TCOR ART (REF) 31410258, José Ernesto Lisboa Cabral da Silva.
+TCOR ART (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -113,7 +115,7 @@ Tenente-coronel, com a antiguidade de 9 de Junho de 1981;
 
 Coronel, com a antiguidade de 1 de Janeiro de 1987.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de artilharia 50582211, Viriato Joaquim de Macedo Osório, e à direita do coronel de artilharia 50707611, Sebastião Baptista da Silva.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de artilharia [número], [nome], e à direita do coronel de artilharia [número], [nome].
 
 Transitou para a situação de reserva por limite de idade desde 23 de Janeiro de 1992, mantendo-se ao serviço até ser desligado desde 15 de Outubro de 1992. Regressou à efectividade do serviço em 1 de Março de 1994 e desligado do mesmo desde 23 de Janeiro de 2001.
 

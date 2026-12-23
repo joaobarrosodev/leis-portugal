@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ f) Informar ou emitir os pareceres que lhe sejam solicitados e prestar o apoio j
 
 g) Elaborar o plano de formação anual do INRB, promovendo as respectivas inscrições e procedendo à Avaliação dos resultados.
 
-3 - Por urgente conveniência de serviço, nomear desde já, e com efeitos a 1 de Outubro, Coordenadora do Centro de Actividade "Gestão de Recursos Humanos", em regime de substituição, a Dr.ª Maria Madalena Palmeiro Papinha Carvalho, nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.º 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
+3 - Por urgente conveniência de serviço, nomear desde já, e com efeitos a 1 de Outubro, Coordenadora do Centro de Actividade "Gestão de Recursos Humanos", em regime de substituição, a Dr.ª [nome], nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.º 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
 
 4 - O Coordenador do Centro de Actividade mencionado depende hierárquica e funcionalmente, nos termos do n.º 3 do artigo 5.º da [Portaria n.º 1416/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1416-2007-628847), de 30 de Outubro, da Presidente do INRB.
 

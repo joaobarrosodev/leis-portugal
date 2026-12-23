@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O utente que paga o tributo retira dele a utilidade do serviço.
 
 A finalidade da fixação das receitas a cobrar a título emolumentar aos requerentes, a título de contrapartida pelo custo dos serviços prestados, é perspetivada como um autêntico pressuposto da independência e condição de exercício das competências das entidades administrativas independentes, contribuindo para a economia, eficiência, eficácia e ética na prestação dos serviços públicos, apanágio do princípio da boa administração pública, prescrito no n.º 1 do artigo 5.º do Código do Procedimento Administrativo e no n.º 2 do artigo 41.º da Carta dos Direitos Fundamentais da União Europeia.
 
-Acresce que a prossecução da missão da AMT, enquanto regulador económico independente, cuja credencial constitucional reside no n.º 3 do artigo 267.º da Constituição da República Portuguesa, exige responsabilização ética, transparência e sujeição ao escrutínio democrático, inspiradora do valor da confiança na sociedade e na Economia e da estabilidade das próprias organizações.
+Acresce que a prossecução da missão da AMT, enquanto regulador económico independente, cuja credencial constitucional reside no [morada] do artigo 267.º da Constituição da República Portuguesa, exige responsabilização ética, transparência e sujeição ao escrutínio democrático, inspiradora do valor da confiança na sociedade e na Economia e da estabilidade das próprias organizações.
 
 As taxas são fixadas com base nos critérios definidos no artigo 14.º da [Lei n.º 26/2006](https://diariodarepublica.pt/dr/detalhe/lei/26-2006-357350), de 22 de agosto, que aprovou o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos, no Despacho n.º 8617/2002, de 29 de abril, e ainda por referência aos valores constantes de regulamentos análogos de outras entidades reguladoras e organismos públicos.
 

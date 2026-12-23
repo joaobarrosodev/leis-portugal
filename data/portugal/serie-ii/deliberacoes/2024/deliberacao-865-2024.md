@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:870653226:por
 title: Deliberação n.º 865/2024
 short_title: null
-summary: Cessação do exercício de funções da mestre Gracinda Rodrigues Olim Marote no cargo de diretora do Departamento de
-  Resíduos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.).
+summary: Cessação do exercício de funções da mestre [nome] no cargo de diretora do Departamento de Resíduos da Agência Portuguesa
+  do Ambiente, I. P. (APA, I. P.).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Deliberação n.º 865/2024
 
-Cessação do exercício de funções da Mestre Gracinda Rodrigues Olim Marote no cargo de Diretora do Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.).
+Cessação do exercício de funções da Mestre [nome] no cargo de Diretora do Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.).
 
-Considerando o pedido nesse sentido apresentado pela dirigente em questão, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., delibera, nos termos do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, aceitar a cessação do exercício de funções dirigentes, pela Mestre Gracinda Rodrigues Olim Marote, Diretora Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P., para o qual havia sido designada, em regime de substituição, pela [Deliberação n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/297-2023-210441019), publicada no Diário da República, 2.ª série, n.º 54, de 16 de março.
+Considerando o pedido nesse sentido apresentado pela dirigente em questão, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., delibera, nos termos do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, aceitar a cessação do exercício de funções dirigentes, pela Mestre [nome], Diretora Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P., para o qual havia sido designada, em regime de substituição, pela [Deliberação n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/297-2023-210441019), publicada no Diário da República, 2.ª série, n.º 54, de 16 de março.
 
 O exercício de funções cessará a 30 de abril de 2024.
 

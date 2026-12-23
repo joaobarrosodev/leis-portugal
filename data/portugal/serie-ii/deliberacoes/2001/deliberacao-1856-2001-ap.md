@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 1856/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a atribuição do regime de horário acrescido de quarenta e duas horas semanais à enfermeira graduada a seguir identificada, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Póvoa de Varzim:
 
-Irene Abreu Gomes - início em 1 de Setembro de 2001.
+[nome] - início em 1 de Setembro de 2001.
 
 2 de Outubro de 2001. - Pelo Coordenador, a Directora de Serviços, Maria Elisa F. Silva Nata.

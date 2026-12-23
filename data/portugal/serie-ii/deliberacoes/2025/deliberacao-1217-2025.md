@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 1217/2025
 
-Em 14/09/2023, ao abrigo do disposto no art. 1.º, n.º 8 dos Estatutos, da Casa Pia de Lisboa, I. P. (CPL, IP), aprovados pela Portaria n.º 24/2013, de 24 de janeiro, o Conselho Diretivo deliberou criar a Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica (EMTI), tendo designado como Coordenador da mesma, o docente Hélder António Cacito Marto.
+Em 14/09/2023, ao abrigo do disposto no art. 1.º, n.º 8 dos Estatutos, da Casa Pia de Lisboa, I. P. (CPL, IP), aprovados pela Portaria n.º 24/2013, de 24 de janeiro, o Conselho Diretivo deliberou criar a Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica (EMTI), tendo designado como Coordenador da mesma, o docente [nome].
 
-Contudo, ocorreu que o docente Hélder António Cacito Marto, em mobilidade estatutária nesta entidade empregadora pública, regressou ao Ministério da Educação, Ciência e Inovação, em 01/09/2025 e, por consequência, o mesmo cessou assim as suas funções de coordenação da EMTI.
+Contudo, ocorreu que o docente [nome], em mobilidade estatutária nesta entidade empregadora pública, regressou ao Ministério da Educação, Ciência e Inovação, em 01/09/2025 e, por consequência, o mesmo cessou assim as suas funções de coordenação da EMTI.
 
-Sucedendo ainda que o docente Carlos Eugénio Neves Simões, também em mobilidade estatutária nesta entidade empregadora pública, - e afeto à EMTI -, desligou-se do serviço, por motivo de aposentação;
+Sucedendo ainda que o docente [nome], também em mobilidade estatutária nesta entidade empregadora pública, - e afeto à EMTI -, desligou-se do serviço, por motivo de aposentação;
 
 Por conseguinte, em face disso, torna-se necessário proceder à recomposição da EMTI.
 
@@ -103,17 +105,17 @@ Os objetivos da equipa mantêm-se inalterados, sendo necessário a execução do
 
 É necessário assegurar a Coordenação da equipa devido à saída do coordenador anteriormente designado, decorrente do seu regresso ao Ministério da Educação, Ciência e Inovação, com efeitos a 01/09/2025, dia a partir do qual cessam as funções de coordenação que exercia;
 
-Urge proceder à substituição do docente Carlos Eugénio Neves Simões, afeto à EMTI, que se aposentou;
+Urge proceder à substituição do docente [nome], afeto à EMTI, que se aposentou;
 
 Verificou-se a necessidade de integrar um novo docente, que se encontra a desempenhar funções técnico-pedagógicas, na Unidade de Educação e Formação (UEF), do Departamento de Apoio à Coordenação (DAC).
 
 Destarte, atento o exposto, em reunião realizada em 04/09/2025, deliberou o Conselho Diretivo:
 
-Designar, com efeitos a 01/09/2025, e até 31/12/2026, o docente Francisco Manuel Ascensão Marta, em mobilidade estatutária nesta entidade empregadora pública, como Coordenador da Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica, porquanto o mesmo reúne o perfil e as habilitações adequadas à função; o qual, para efeitos remuneratórios, deverá ser equiparado ao cargo de direção intermédia de 3.º grau, em conformidade com o n.º 5 da [Deliberação n.º 978/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/978-2023-222421510), de 4 de outubro;
+Designar, com efeitos a 01/09/2025, e até 31/12/2026, o docente [nome], em mobilidade estatutária nesta entidade empregadora pública, como Coordenador da Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica, porquanto o mesmo reúne o perfil e as habilitações adequadas à função; o qual, para efeitos remuneratórios, deverá ser equiparado ao cargo de direção intermédia de 3.º grau, em conformidade com o n.º 5 da [Deliberação n.º 978/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/978-2023-222421510), de 4 de outubro;
 
-Integrar na EMTI, com efeitos a 01/09/2025 e até 31/12/2026, em substituição do docente Carlos Eugénio Neves Simões que se aposentou, a docente Dulce Maria Correia Rodrigues Chagas Coutinho da Costa, em mobilidade estatutária na CPL, IP;
+Integrar na EMTI, com efeitos a 01/09/2025 e até 31/12/2026, em substituição do docente [nome] que se aposentou, a docente [nome], em mobilidade estatutária na CPL, IP;
 
-Integrar na referida EMTI, a tempo parcial, com efeitos a 01/09/2025 e até 31/12/2026, o docente Renato Miguel Fernandes Araújo, afeto ao DAC/UEF.
+Integrar na referida EMTI, a tempo parcial, com efeitos a 01/09/2025 e até 31/12/2026, o docente [nome], afeto ao DAC/UEF.
 
 21/09/2025. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

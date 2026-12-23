@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -623,7 +625,7 @@ d) Capacidade de deposição do equipamento previsto para o local.
 
 2 - A Entidade Gestora efetua os seguintes tipos de recolha, nas zonas indicadas:
 
-a) Recolha indiferenciada porta-a-porta: Zona Histórica de Olhão, R. dos Lavadouros e R. das Lavadeiras, arruamentos transversais à R. Almirante Reis (a sul do Caminho de Ferro), Urbanização Pinheiros de Marim, Urbanização João Luís Graça e Zona Urbana da Fuseta a sul da linha do Caminho de Ferro (com exceção da zona marginal);
+a) Recolha indiferenciada porta-a-porta: Zona Histórica de Olhão, R. dos Lavadouros e R. das Lavadeiras, arruamentos transversais à R. Almirante Reis (a sul do Caminho de Ferro), Urbanização Pinheiros de Marim, Urbanização [nome] Urbana da Fuseta a sul da linha do Caminho de Ferro (com exceção da zona marginal);
 
 b) Recolha indiferenciada de proximidade, em todo o restante território municipal;
 

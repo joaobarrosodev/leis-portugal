@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 728/2009
 
-Por ter saído com inexactidão o [Despacho n.º 16696/2008](https://diariodarepublica.pt/dr/detalhe/despacho/16696-2008-3631563), publicado no Diário da República, 2.ª série, n.º 117, de 19 de Junho de 2008, nas páginas 26 788 e 26 788, rectifica-se onde se lê ...«C. S. Vila do Conde e Modivas - U. Vila do Conde, Natércia Maria Ramos Reis Vila do Conde», deve ler-se ...«C. S. Vila do Conde e Modivas - U. Vila do Conde, Natércia Maria Ramos Reis».
+Por ter saído com inexactidão o [Despacho n.º 16696/2008](https://diariodarepublica.pt/dr/detalhe/despacho/16696-2008-3631563), publicado no Diário da República, 2.ª série, n.º 117, de 19 de Junho de 2008, nas páginas 26 788 e 26 788, rectifica-se onde se lê ...«C. S. Vila do Conde e Modivas - U. Vila do Conde, [nome]», deve ler-se ...«C. S. Vila do Conde e Modivas - U. Vila do Conde, [nome]».
 
 20 de Fevereiro de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Declaração n.º 326/2007
 
-Declara-se que fica sem efeito a inclusão de Mariana Tomásia Carvalho Bruxo Marques, auxiliar de acção médica principal do Centro Hospitalar do Baixo Alentejo, E. P. E., no Diário da República, n.º 18, de 25 de Janeiro de 2007 ([Aviso n.º 1181/2007](https://diariodarepublica.pt/dr/detalhe/aviso/1181-2007-2636851), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], auxiliar de acção médica principal do Centro Hospitalar do Baixo Alentejo, E. P. E., no Diário da República, n.º 18, de 25 de Janeiro de 2007 ([Aviso n.º 1181/2007](https://diariodarepublica.pt/dr/detalhe/aviso/1181-2007-2636851), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de João Manuel Pedrosa Agostinha, professor do Agrupamento de Escolas do Barreiro, no Diário da República, n.º 40, de 26 de Fevereiro de 2007 ([Aviso n.º 3487/2007](https://diariodarepublica.pt/dr/detalhe/aviso/3487-2007-1800895), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor do Agrupamento de Escolas do Barreiro, no Diário da República, n.º 40, de 26 de Fevereiro de 2007 ([Aviso n.º 3487/2007](https://diariodarepublica.pt/dr/detalhe/aviso/3487-2007-1800895), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Rita Dores Rendeiro Candeias Vargas Eusébio, chefe de secção da Câmara Municipal de Oeiras, no Diário da República, n.º 212, de 5 de Novembro de 2007 ([Aviso n.º 21460/2007](https://diariodarepublica.pt/dr/detalhe/aviso/21460-2007-2601009), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de secção da Câmara Municipal de Oeiras, no Diário da República, n.º 212, de 5 de Novembro de 2007 ([Aviso n.º 21460/2007](https://diariodarepublica.pt/dr/detalhe/aviso/21460-2007-2601009), 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Albertina Alves Nóbrega, enfermeira graduada do Hospital de Santa Maria, E. P. E., no Diário da República, n.º 212, de 5 de Novembro de 2007 ([Aviso n.º 21460/2007](https://diariodarepublica.pt/dr/detalhe/aviso/21460-2007-2601009), 2.ª Série) em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], enfermeira graduada do Hospital de Santa Maria, E. P. E., no Diário da República, n.º 212, de 5 de Novembro de 2007 ([Aviso n.º 21460/2007](https://diariodarepublica.pt/dr/detalhe/aviso/21460-2007-2601009), 2.ª Série) em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 29 de Novembro de 2007. - O Presidente do Conselho Directivo, António Maldonado Gonelha.

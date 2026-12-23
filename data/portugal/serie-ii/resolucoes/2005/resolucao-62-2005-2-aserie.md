@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,6 +117,6 @@ Resolução n.º 62/2005 (2.ª série). - De acordo com o n.º 2 do artigo 7.º 
 
 Assim:
 
-Nos termos do n.º 2 do artigo 7.º dos Estatutos do Instituto de Gestão do Crédito Público, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, com as alterações introduzidas pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, e [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado Luís Adriano Alberti de Varennes e Mendonça para o cargo de vogal do conselho directivo do Instituto de Gestão do Crédito Público.
+Nos termos do n.º 2 do artigo 7.º dos Estatutos do Instituto de Gestão do Crédito Público, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, com as alterações introduzidas pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, e [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado [nome] para o cargo de vogal do conselho directivo do Instituto de Gestão do Crédito Público.
 
 15 de Setembro de 2005. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

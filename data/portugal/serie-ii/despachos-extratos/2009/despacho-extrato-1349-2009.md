@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3413507:por
 title: Despacho (extracto) n.º 1349/2009
 short_title: null
-summary: Nomeação da Dr.ª Patrícia da Natividade Antunes Paiva
+summary: Nomeação da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 1349/2009
 
-Por despacho de 22 de Dezembro de 2008, do Reitor da Universidade Nova de Lisboa, foi a Dra. Patrícia da Natividade Antunes Paiva, técnica superior de 2.ª classe da carreira técnico superior, de nomeação definitiva, da Reitoria da Universidade Nova de Lisboa, nomeada, precedendo concurso, a técnico superior de 1.ª classe, da mesma carreira, com efeitos a partir da data da aceitação, considerando-se exonerada do lugar anterior, a partir da mesma data. (Isento de fiscalização prévia do T. C.)
+Por despacho de 22 de Dezembro de 2008, do Reitor da Universidade Nova de Lisboa, foi a Dra. [nome], técnica superior de 2.ª classe da carreira técnico superior, de nomeação definitiva, da Reitoria da Universidade Nova de Lisboa, nomeada, precedendo concurso, a técnico superior de 1.ª classe, da mesma carreira, com efeitos a partir da data da aceitação, considerando-se exonerada do lugar anterior, a partir da mesma data. (Isento de fiscalização prévia do T. C.)
 
 22 de Dezembro de 2008. - A Administradora, Fernanda Cabanelas Antão.

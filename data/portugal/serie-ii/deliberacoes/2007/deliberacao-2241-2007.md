@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2240505:por
 title: Deliberação n.º 2241/2007
 short_title: null
-summary: Nomeação de Maria do Céu Silva Vivas Rodrigues na categoria de especialista de informática do grau 3, nível 1, da
-  carreira de especialista de informática
+summary: Nomeação de [nome] na categoria de especialista de informática do grau 3, nível 1, da carreira de especialista de
+  informática
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 2241/2007
 
-Por deliberação do conselho de administração de 11 de Outubro de 2007, foi Maria do Céu Silva Vivas Rodrigues, especialista de informática do grau 2, nível 2, da carreira de especialista de informática deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de especialista de informática do grau 3, nível 1, escalão 1, índice 720, da carreira de especialista de informática do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 11 de Outubro de 2007, foi [nome], especialista de informática do grau 2, nível 2, da carreira de especialista de informática deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de especialista de informática do grau 3, nível 1, escalão 1, índice 720, da carreira de especialista de informática do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Outubro de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

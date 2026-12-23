@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1188/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 7 de Junho de 2000:
 
-Ana Cristina Rodrigues de Matos e de Melo Bento, interna do internato complementar de pediatria médica - autorizada a prorrogação, por mais três meses, da interrupção do respectivo internato, com efeitos a 8 de Junho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], interna do internato complementar de pediatria médica - autorizada a prorrogação, por mais três meses, da interrupção do respectivo internato, com efeitos a 8 de Junho de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2000. - O Presidente do Conselho de Administração, Alberto Trigueiros Sampaio.

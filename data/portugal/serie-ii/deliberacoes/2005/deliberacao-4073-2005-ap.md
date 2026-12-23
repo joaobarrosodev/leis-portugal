@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Deliberação n.º 4073/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Patrícia Carla da Cruz Estanislau ... Técnica de radiologia ... 6-7-2005 ... 7-10-2005 ... 10-8-2005
+[nome] ... Técnica de radiologia ... 6-7-2005 ... 7-10-2005 ... 10-8-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/20
 
 | Nome | Carreira/categoria(origem) | Carreira/categoria(destino) | Posição/nível remuneratório | Data Despacho(SEDN) | Data Despacho(DGAEP) | Data Despacho(DP) | Data efeitos consolidação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Daniela Ferreira Barbosa | Assistente Operacional | Assistente Técnico | 1/7 | 15-12-2023 | 04-03-2024 | 02-01-2025 | 01-04-2024 |
-| Maria José Barros Rolim Ramalho | Assistente Operacional | Assistente Técnico | 2/8 | 15-12-2023 | 04-03-2024 | 16-03-2024 | 01-04-2024 |
+| [nome] | Assistente Operacional | Assistente Técnico | 1/7 | 15-12-2023 | 04-03-2024 | 02-01-2025 | 01-04-2024 |
+| [nome] | Assistente Operacional | Assistente Técnico | 2/8 | 15-12-2023 | 04-03-2024 | 16-03-2024 | 01-04-2024 |
 
-13 de janeiro de 2025. - O Diretor do Pessoal, Luís Miguel Gomes Graça, Major-General Piloto Aviador.
+13 de janeiro de 2025. - O Diretor do Pessoal, [nome], Major-General Piloto Aviador.
 
 318560927

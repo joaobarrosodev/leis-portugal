@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ validation:
 
 # Despacho n.º 3941-A/2026
 
-Na sequência da evolução epidemiológica da Dermatose Nodular Contagiosa (DNC) e da Peste Suína Africana (PSA) na Península Ibérica, bem como da ocorrência e risco de introdução de outras doenças listadas da categoria A, nos termos do Regulamento (UE) 2016/429, do Parlamento Europeu e do Conselho de 9 de março de 2016, e especificadas no Regulamento de Execução (UE) 2018/1882, da Comissão, de 3 de dezembro de 2018, torna-se necessário assegurar a manutenção do estatuto sanitário nacional e reforçar as medidas de prevenção e controlo aplicáveis.
+Na sequência da evolução epidemiológica da [nome] (DNC) e da Peste Suína Africana (PSA) na Península Ibérica, bem como da ocorrência e risco de introdução de outras doenças listadas da categoria A, nos termos do Regulamento (UE) 2016/429, do Parlamento Europeu e do Conselho de 9 de março de 2016, e especificadas no Regulamento de Execução (UE) 2018/1882, da Comissão, de 3 de dezembro de 2018, torna-se necessário assegurar a manutenção do estatuto sanitário nacional e reforçar as medidas de prevenção e controlo aplicáveis.
 
 Nos termos da referida legislação europeia, os Estados-Membros devem adotar medidas adequadas para prevenir a introdução e propagação de doenças transmissíveis dos animais, designadamente através da implementação de medidas de biossegurança ao longo de toda a cadeia de produção, incluindo nas explorações pecuárias, no transporte de animais e nas operações de concentração, comercialização, abate e exportação.
 

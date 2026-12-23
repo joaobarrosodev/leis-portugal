@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 735/2000 (2.ª série)
 
-Portaria n.º 735/2000 (2.ª série). - Louvo o tenente-general do Exército Aurélio Manuel Trindade pela forma notável e competente como desempenhou as funções de inspector-geral das Forças Armadas (IGFAR) do Ministério da Defesa Nacional.
+Portaria n.º 735/2000 (2.ª série). - Louvo o tenente-general do Exército [nome] pela forma notável e competente como desempenhou as funções de inspector-geral das Forças Armadas (IGFAR) do Ministério da Defesa Nacional.
 
 General dotado de forte e vincada personalidade e senhor de grande experiência profissional, no âmbito do comando, direcção e chefia, demonstrou no desempenho de sete anos nas funções de IGFAR as suas já reconhecidas qualidades pessoais, espírito de missão e de bem servir na valiosa, essencial e excelente colaboração prestada, no âmbito da função inspectiva, aos vários ministros da defesa com quem trabalhou.
 
@@ -97,12 +99,12 @@ O alto nível do cumprimento das suas funções foi materializado pela elaboraç
 
 Estes instrumentos, um fecundo e inovador trabalho já por si, tornaram-se extremamente importantes e valiosos por permitirem conduzir a bom termo, com resultados muito positivos, as várias acções de inspecção que o inspector-geral e os seus directos colaboradores desenvolveram junto de várias entidades das Forças Armadas e dos órgãos e serviços centrais do Ministério da Defesa Nacional.
 
-Através da sua actividade de direcção, o tenente-general Aurélio Trindade guindou a IGFAR ao seu actual estado de desenvolvimento e de actuação, para a qual contribuiu uma visão prospectiva da actividade de inspecção e, mérito da sua acção de liderança, a criação, renovação e manutenção de uma equipa de trabalho, que sempre se pautou por um bom desempenho e pela defesa do interesse nacional.
+Através da sua actividade de direcção, o tenente-general [nome] guindou a IGFAR ao seu actual estado de desenvolvimento e de actuação, para a qual contribuiu uma visão prospectiva da actividade de inspecção e, mérito da sua acção de liderança, a criação, renovação e manutenção de uma equipa de trabalho, que sempre se pautou por um bom desempenho e pela defesa do interesse nacional.
 
-Por tudo isso, considero justo realçar publicamente os serviços prestados pelo tenente-general Aurélio Trindade como inspector-geral das Forças Armadas, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
+Por tudo isso, considero justo realçar publicamente os serviços prestados pelo tenente-general [nome] como inspector-geral das Forças Armadas, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o tenente-general Aurélio Manuel Trindade.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o tenente-general [nome].
 
 14 de Abril de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

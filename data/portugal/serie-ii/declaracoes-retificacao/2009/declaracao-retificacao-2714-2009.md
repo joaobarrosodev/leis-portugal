@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2714/2009
 
-Por ter saído com inexactidão o aviso n.º 10588/2009, publicado no Diário da República, 2.ª série, n.º 109, de 5 de Junho de 2009, rectifica-se que, a p. 22722, a publicação referente a Maria Filomena Almeida Paulo não deve ser considerada sob o título «Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional» mas sim «Ministério da Agricultura, do Desenvolvimento Rural e das Pescas».
+Por ter saído com inexactidão o aviso n.º 10588/2009, publicado no Diário da República, 2.ª série, n.º 109, de 5 de Junho de 2009, rectifica-se que, a p. [número], a publicação referente a [nome] não deve ser considerada sob o título «Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional» mas sim «Ministério da Agricultura, do Desenvolvimento Rural e das Pescas».
 
 30 de Outubro de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

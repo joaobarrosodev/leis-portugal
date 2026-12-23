@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, os aspirantes da Classe de Técnicos Superiores Navais em Regime de Contrato
 
-9102407, Susana Alexandra Coelho Duarte
+[número], [nome]
 
-9102707, João Carlos Monteiro Madeira Rosendo
+[número], [nome]
 
-9102607, Cátia Sofia dos Santos Martins
+[número], [nome]
 
-9102507, Fernanda Maria Costa e Costa
+[número], [nome]
 
-9102207, Teresa Maria Feliciano Roque
+[número], [nome]
 
-9102907, Ricardo José Simões Borges
+[número], [nome]
 
-9103007, Hugo Jorge Gomes de Castro
+[número], [nome]
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 30 de Maio de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9100807 subtenente da classe de Técnicos Superiores Navais em Regime de Contrato Sandra Cristina Pacheco da Silva.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] subtenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 18 de Agosto de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

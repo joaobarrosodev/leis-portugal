@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Nesta área do Turismo, a par de outras, os Municípios, em especial os das regi
 
 Esta ação de promoção, através da implementação de venda dinâmica de produtos com identidade regional e a sua afirmação de potencial, será uma excelente oportunidade para dar a conhecer o melhor de Santa Marta de Penaguião. Para além disso, permitirá também potenciar e valorizar o concelho, fomentar a produção e cultura locais, valorizando os produtos endógenos e dignificando os promotores desta região.
 
-Os espaços turísticos do Município, nomeadamente a Loja Interativa de Turismo (LIT), o Espaço Frei João de Mansilha e a Casa do Cantoneiro, sob as suas diferentes especificidades, têm como principais objetivos a divulgação da nossa cultura e a promoção do desenvolvimento turístico da região, e encontram-se aptos para a exposição de diversos produtos da gastronomia, artesanato e produção agrícola local. Uma vez que estes são os locais com maior afluência de visitantes/turistas, é de todo pertinente que sejam estes os locais destinados à venda de produtos regionais, nomeadamente artesanato, vinhos, frutos secos, doces e compotas, bem como artigos de merchandising e souvenirs, autênticos e únicos deste concelho.
+Os espaços turísticos do Município, nomeadamente a Loja Interativa de Turismo (LIT), o Espaço [nome] e a Casa do Cantoneiro, sob as suas diferentes especificidades, têm como principais objetivos a divulgação da nossa cultura e a promoção do desenvolvimento turístico da região, e encontram-se aptos para a exposição de diversos produtos da gastronomia, artesanato e produção agrícola local. Uma vez que estes são os locais com maior afluência de visitantes/turistas, é de todo pertinente que sejam estes os locais destinados à venda de produtos regionais, nomeadamente artesanato, vinhos, frutos secos, doces e compotas, bem como artigos de merchandising e souvenirs, autênticos e únicos deste concelho.
 
 De salientar que o objetivo desta ação de promoção em nada irá afetar ou prejudicar os comerciantes do concelho.
 
@@ -175,7 +177,7 @@ São considerados lugares de venda de produtos dentro dos espaços do Município
 
 a) LIT (Loja Interativa de Turismo) - espaço fechado destinado à visita de toda a comunidade, e à permanência dos produtos;
 
-b) Espaço Frei João de Mansilha - espaço fechado destinado à visita de toda a comunidade, e à permanência dos produtos;
+b) Espaço [nome] - espaço fechado destinado à visita de toda a comunidade, e à permanência dos produtos;
 
 c) Casa do Cantoneiro - espaço fechado destinado à visita de toda a comunidade, e à permanência dos produtos.
 

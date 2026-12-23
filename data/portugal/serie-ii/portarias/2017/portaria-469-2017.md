@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 469/2017
 
-A atual Igreja Matriz de Cascais resulta da reconstrução seiscentista, atribuída ao arquiteto João Nunes Tinoco (também autor do risco do retábulo-mor), de um templo já existente no século XVI. Localizado no centro histórico de Cascais, na proximidade da zona costeira e de vários imóveis com interesse cultural, o edifício possui elementos que denotam as diversas épocas de construção, sendo a fachada já posterior ao terramoto de 1755.
+A atual Igreja Matriz de Cascais resulta da reconstrução seiscentista, atribuída ao arquiteto [nome] (também autor do risco do retábulo-mor), de um templo já existente no século XVI. Localizado no centro histórico de Cascais, na proximidade da zona costeira e de vários imóveis com interesse cultural, o edifício possui elementos que denotam as diversas épocas de construção, sendo a fachada já posterior ao terramoto de 1755.
 
 A simplicidade do exterior contrasta com a riqueza decorativa da nave e dependências anexas, que integram notáveis obras de pintura, escultura e talha, e ainda painéis de azulejo de grande qualidade, todos atribuíveis a alguns dos maiores artistas nacionais.
 

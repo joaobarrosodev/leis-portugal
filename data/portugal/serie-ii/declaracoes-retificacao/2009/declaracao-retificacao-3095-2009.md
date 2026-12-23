@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 3095/2009
 
-Por ter saído com inexactidão a subdelegação de competências publicada no Diário da República, 2.ª série, n.º 180, de 11 de Setembro de 2009, no que diz respeito ao responsável pelo Serviço de Aprovisionamento, Dr. Paulo Alves, rectifica-se que, no n.º 3.2, onde se lê:
+Por ter saído com inexactidão a subdelegação de competências publicada no Diário da República, 2.ª série, n.º 180, de 11 de Setembro de 2009, no que diz respeito ao responsável pelo Serviço de Aprovisionamento, Dr. [nome], rectifica-se que, no n.º 3.2, onde se lê:
 
 «3.2 - Autorizar, até ao montante de (euro) 5000 as despesas com aquisições de serviços, designadamente as decorrentes da reparação de equipamentos e da renovação de contratos de assistência técnica;»
 

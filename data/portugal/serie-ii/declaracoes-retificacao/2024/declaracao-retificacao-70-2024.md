@@ -4,7 +4,7 @@ id: pt:dre:839655160:por
 title: Declaração de Retificação n.º 70/2024
 short_title: null
 summary: Retificação do Aviso n.º 1365/2024, publicado no Diário da República, 2.ª série, n.º 14, de 19 de janeiro de 2024,
-  sobre a contratação de Luís Filipe Ferreira Borges Esteves
+  sobre a contratação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Por ter saído com inexatidão, retifica-se o [Aviso n.º 1365/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1365-2024-838135691), publicado no Diário da República, 2.ª série, n.º 14, de 19 de janeiro de 2024. Assim, no sumário do conteúdo do ato, onde se lê:
 
-«Contratação de Luís Filipe Ferreira Borges Esteves na categoria de especialista de informática, grau 2, nível 1, em regime de contrato de trabalho em funções públicas por tempo indeterminado.»
+«Contratação de [nome] na categoria de especialista de informática, grau 2, nível 1, em regime de contrato de trabalho em funções públicas por tempo indeterminado.»
 
 deve ler-se:
 
-«Contratação de Luís Filipe Ferreira Borges Esteves na categoria de técnico de informática, grau 2, nível 1, em regime de contrato de trabalho em funções públicas por tempo indeterminado.»
+«Contratação de [nome] na categoria de técnico de informática, grau 2, nível 1, em regime de contrato de trabalho em funções públicas por tempo indeterminado.»
 
 No texto do aviso, onde se lê:
 
-«[...] foi autorizada a contratação de Luís Filipe Ferreira Borges Esteves, na categoria de Especialista de Informática [...]»
+«[...] foi autorizada a contratação de [nome], na categoria de Especialista de Informática [...]»
 
 deve ler-se:
 
-«[...] foi autorizada a contratação de Luís Filipe Ferreira Borges Esteves, na categoria de técnico de informática [...]»
+«[...] foi autorizada a contratação de [nome], na categoria de técnico de informática [...]»
 
 22 de janeiro de 2024. - O Chefe de Divisão do Departamento de Gestão de Recursos Humanos, Dr. João Montezuma de Carvalho.
 

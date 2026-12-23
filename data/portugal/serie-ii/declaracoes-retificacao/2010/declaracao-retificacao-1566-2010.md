@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 1566/2010
 
-Por ter sido publicado com inexactidão a declaração n.º 332/2009, de 6 de Outubro, publicada no Diário da República, 2.ª série, n.º 193, referente à declarada a utilidade pública da expropriação das parcelas de terreno necessárias à construção do arruamento de ligação entre a Rua dos Carregais (IC29) à EN 209 (Rua de Luís de Camões), na freguesia de São Cosme, rectifica-se que onde se lê «Parcela de terreno identificada com a letra B, com a área de 453,59 m2, sito no lugar dos Carregais, freguesia de Gondomar (S. Cosme), inscrita na matriz predial urbana sob o artigo 4015 da freguesia de Gondomar (S. Cosme), propriedade de Paredes Gest - Administração de Condomínios;» deve ler-se «Parcela de terreno identificada com a letra B, com a área de 453,59 m2, sito no lugar dos Carregais, freguesia de Gondomar (São Cosme), inscrita na matriz predial urbana sob o artigo 7743 da freguesia de Gondomar (São Cosme), descrita na Conservatória do Registo Predial de Gondomar sob o n.º 4015 da freguesia de Gondomar (São Cosme), propriedade dos Condóminos do Edifício Carregais Park, sito na Rua dos Carregais 435, 447, 457, 467, 477, 489, 491, 501, 523, 531 e 539 da freguesia de Gondomar (São Cosme);».
+Por ter sido publicado com inexactidão a declaração n.º 332/2009, de 6 de Outubro, publicada no Diário da República, 2.ª série, n.º 193, referente à declarada a utilidade pública da expropriação das parcelas de terreno necessárias à construção do arruamento de ligação entre a Rua dos Carregais (IC29) à EN 209 (Rua de Luís de Camões), na freguesia de São Cosme, rectifica-se que onde se lê «Parcela de terreno identificada com a letra B, com a área de 453,59 m2, sito no lugar dos Carregais, freguesia de Gondomar (S. Cosme), inscrita na matriz predial urbana sob o artigo [número] da freguesia de Gondomar (S. Cosme), propriedade de Paredes Gest - Administração de Condomínios;» deve ler-se «Parcela de terreno identificada com a letra B, com a área de 453,59 m2, sito no lugar dos Carregais, freguesia de Gondomar (São Cosme), inscrita na matriz predial urbana sob o artigo [número] da freguesia de Gondomar (São Cosme), descrita na Conservatória do Registo Predial de Gondomar sob o n.º [número] da freguesia de Gondomar (São Cosme), propriedade dos Condóminos do Edifício Carregais Park, sito na Rua dos Carregais 435, 447, 457, 467, 477, 489, 491, 501, 523, 531 e 539 da freguesia de Gondomar (São Cosme);».
 
 Esta rectificação foi aprovada em sessão da assembleia municipal de Gondomar, de 16 de Junho de 2010, nos termos do n.º 2 do artigo 14.º do Código das Expropriações aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, alterado e republicado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de Setembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O disposto no artigo 95.º do Regime Jurídico das Instituições de Ensino Supe
 
 As normas constantes dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA);
 
-O Conselho de Gestão do Instituto Politécnico de Viseu, em reunião de 1 de outubro de 2025, e no âmbito da gestão financeira, deliberou delegar nos respetivos membros, Professor Doutor José dos Santos Costa, Presidente, Professor Doutor João Manuel Vinhas Ramos Marques, Vice-Presidente, Professor Doutor João Paulo Rodrigues Balula, Vice-Presidente, Professora Doutora Helena Maria Vala Correia, Vice-Presidente e Dr.ª Carla Arminda Resende Coimbra, Administradora do Instituto:
+O Conselho de Gestão do Instituto Politécnico de Viseu, em reunião de 1 de outubro de 2025, e no âmbito da gestão financeira, deliberou delegar nos respetivos membros, Professor Doutor [nome], Presidente, Professor Doutor [nome], Vice-Presidente, Professor Doutor [nome], Vice-Presidente, Professora [nome], Vice-Presidente e Dr.ª [nome], Administradora do Instituto:
 
 1 - A competência para autorizar pagamentos, cujo correspondente processo de despesa não tenha sido por si autorizado e desde que reunidas duas assinaturas dos referidos membros;
 

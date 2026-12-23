@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 90/2024
 
-Para os devidos efeitos se torna público que por ter saído com incorreção o [Aviso n.º 1091/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1091-2024-836906026), publicado no Diário da República, 2.ª série (parte H), n.º 12, de 17 de janeiro de 2024, retifica-se que onde se lê «Daniela Filipa Santos Falacho» deve ler-se «Daniela Fernandes dos Santos Falacho» e onde se lê «Fábio Lages Laginha» deve ler-se «Fábio Lages Seichinha».
+Para os devidos efeitos se torna público que por ter saído com incorreção o [Aviso n.º 1091/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1091-2024-836906026), publicado no Diário da República, 2.ª série (parte H), n.º 12, de 17 de janeiro de 2024, retifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de janeiro de 2024. - A Presidente da Câmara, Rosa Cristina Gonçalves da Palma.
 

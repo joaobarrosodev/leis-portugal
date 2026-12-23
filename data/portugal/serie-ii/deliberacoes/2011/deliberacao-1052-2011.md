@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2314686:por
 title: Deliberação n.º 1052/2011
 short_title: null
-summary: Mobilidade intercarreiras do assistente técnico Mário dos Santos Neves
+summary: Mobilidade intercarreiras do assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 2010-09-14 do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Mário dos Santos Neves, Assistente Técnico do mapa de pessoal do ACES Baixo Mondego I - autorizada a mobilidade intercarreiras, para a categoria de Técnico Superior, ao abrigo do artigo 60.º da Lei n.º 12-A/2009 de 27 de Fevereiro.
+[nome], Assistente Técnico do mapa de pessoal do ACES Baixo Mondego I - autorizada a mobilidade intercarreiras, para a categoria de Técnico Superior, ao abrigo do artigo 60.º da Lei n.º 12-A/2009 de 27 de Fevereiro.
 
 28 de Março de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

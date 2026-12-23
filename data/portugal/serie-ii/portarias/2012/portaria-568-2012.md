@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2178694:por
 title: Portaria n.º 568/2012
 short_title: null
-summary: Promoção a TCOR do MAJ PILAV 096678-K, César Jorge Gaspar Anastácio
+summary: Promoção a TCOR do MAJ PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais PILAV
 
 Tenente-Coronel:
 
-MAJ PILAV Q 096678 K César Jorge Gaspar Anastácio - BA6
+MAJ PILAV Q [número] K [nome] - BA6
 
-Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV 078754 L César Paulo da Silva Rodrigues, verificada em 28 de setembro de 2011.
+Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV [número] L [nome], verificada em 28 de setembro de 2011.
 
-Fica colocado à esquerda do TCOR PILAV 099781 B João Paulo Henriques Raimundo.
+Fica colocado à esquerda do TCOR PILAV [número] B [nome].
 
 Conta a antiguidade desde 1 de outubro de 2012.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206437381

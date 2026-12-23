@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 2.1.1 - [...]
 
-2.2 - Na Diretora da Direção de Organização e Gestão, Maria Fernanda Alves Pimenta:
+2.2 - Na Diretora da Direção de Organização e Gestão, [nome]:
 
 2.2.1 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, para as áreas de Recursos Humanos;
 
@@ -135,7 +137,7 @@ validation:
 
 2.2.3 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, para a área de Apoio ao Cliente.
 
-2.2.4 - Nas ausências, faltas e impedimentos da Diretora de Organização e Gestão, Maria Fernanda Alves Pimenta, as competências nela delegadas, constantes do n.º 2.2.2. da presente Deliberação, são exercidas pela Chefe do Departamento de Recursos Financeiros, Anabela Fernandes de Almeida Santos.
+2.2.4 - Nas ausências, faltas e impedimentos da Diretora de Organização e Gestão, [nome], as competências nela delegadas, constantes do n.º 2.2.2. da presente Deliberação, são exercidas pela Chefe do Departamento de Recursos Financeiros, [nome].
 
 2.3 - [...]
 

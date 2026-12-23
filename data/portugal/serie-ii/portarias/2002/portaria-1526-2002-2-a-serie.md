@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Portaria n.º 1526/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP do serviço de material e foram promovidos aos postos de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-TEN AL (12556995) João Osvaldo Pereira da Silva - EPSM - 13,71.
+TEN AL ([número]) [nome] - EPSM - 13,71.
 
-TEN AL (02715695) Pedro Manuel da Silva Rebola - EPSM - 13,34.
+TEN AL ([número]) [nome] - EPSM - 13,34.
 
-TEN AL (09384194) Énio Rodrigo Pereira Chambel - EPSM - 12,81.
+TEN AL ([número]) [nome] - EPSM - 12,81.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2000.
 

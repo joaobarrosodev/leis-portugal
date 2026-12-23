@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter saído com inexatidão o sumário do Despacho n.º 14435/2024, de 5 de d
 
 Onde se lê:
 
-«Nomeação, em regime de substituição, para cargo de chefe de divisão, de Maria Leonarda Pereira Correia»
+«Nomeação, em regime de substituição, para cargo de chefe de divisão, de [nome]»
 
 deve ler-se:
 
-«Nomeação da mestre Maria Leonarda Pereira Correia para o cargo da chefe de divisão da Divisão de Gestão Alimentar dos Serviços de Ação Social da Universidade de Évora».
+«Nomeação da mestre [nome] para o cargo da chefe de divisão da Divisão de Gestão Alimentar dos Serviços de Ação Social da Universidade de Évora».
 
 5 de dezembro de 2024. - A Diretora de Serviços, Maria José Rosado.
 

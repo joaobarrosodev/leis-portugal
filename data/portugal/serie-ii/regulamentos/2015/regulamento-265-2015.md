@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:67271334:por
 title: Regulamento n.º 265/2015
 short_title: null
-summary: Regulamento do Estudante Internacional da Escola Superior de Educação de Paula Frassinetti
+summary: Regulamento do Estudante Internacional da Escola Superior de Educação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,15 +106,15 @@ validation:
 
 # Regulamento n.º 265/2015
 
-Regulamento do Estudante Internacional da Escola Superior de Educação de Paula Frassinetti
+Regulamento do Estudante Internacional da Escola Superior de Educação de [nome]
 
-A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de Paula Frassinetti - ESEPF -, procede nos termos do n.º 3 do artigo 14.ª do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, à publicação do Regulamento do Estudante Internacional.
+A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de [nome] - ESEPF -, procede nos termos do n.º 3 do artigo 14.ª do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, à publicação do Regulamento do Estudante Internacional.
 
-10 de abril de 2015. - A Provincial da PPIISD, Irmã Maria Lúcia Ferreira Soares.
+10 de abril de 2015. - A Provincial da PPIISD, [nome].
 
 Regulamento do Estudante Internacional
 
-Conforme determina o [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, foi aprovado em Conselho Técnico-Científico da Escola Superior de Educação de Paula Frassinetti, em reunião de 8 de abril de 2015, o presente Regulamento do Estudante Internacional.
+Conforme determina o [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, foi aprovado em Conselho Técnico-Científico da Escola Superior de Educação de [nome], em reunião de 8 de abril de 2015, o presente Regulamento do Estudante Internacional.
 
 ###### Artigo 1.º — Âmbito de aplicação
 
@@ -176,9 +178,9 @@ A candidatura à matrícula e à inscrição é realizada através do concurso e
 
 ###### Artigo 8.º — Apresentação de candidaturas
 
-1 - As candidaturas são apresentadas diretamente à Escola Superior de Educação de Paula Frassinetti, em função da prévia definição de fases e prazos.
+1 - As candidaturas são apresentadas diretamente à Escola Superior de Educação de [nome], em função da prévia definição de fases e prazos.
 
-2 - As fases e o prazo de apresentação da candidatura são anualmente fixados pelo Conselho de Direção, através de Despacho, ouvido o Conselho Técnico-Científico, com a antecedência prevista na legislação aplicável e são comunicados à Direção -Geral do Ensino Superior e divulgados no sítio da internet da Escola Superior de Educação de Paula Frassinetti.
+2 - As fases e o prazo de apresentação da candidatura são anualmente fixados pelo Conselho de Direção, através de Despacho, ouvido o Conselho Técnico-Científico, com a antecedência prevista na legislação aplicável e são comunicados à Direção -Geral do Ensino Superior e divulgados no sítio da internet da Escola Superior de Educação de [nome].
 
 ###### Artigo 9.º — Seriação dos candidatos
 
@@ -218,7 +220,7 @@ a) Boletim de candidatura;
 
 b) Diploma ou certificado nos termos do artigo 4.º;
 
-c) Ficha ENES, no caso de serem titulares do ensino secundário português;
+c) [nome], no caso de serem titulares do ensino secundário português;
 
 d) Documentação exigida pela legislação aplicável, no caso de serem titulares de habilitação legalmente equivalente ao ensino secundário;
 
@@ -236,11 +238,11 @@ f) Documento de identificação pessoal (cópia e original).
 
 ###### Artigo 12.º — Emolumentos e propinas
 
-Sob proposta do Conselho de Direção da ESEPF, os emolumentos e propinas são fixados anualmente pela entidade instituidora da Escola Superior de Educação de Paula Frassinetti, mediante tabela própria, e são divulgados no sítio da internet da Escola no prazo estabelecido para a apresentação das candidaturas.
+Sob proposta do Conselho de Direção da ESEPF, os emolumentos e propinas são fixados anualmente pela entidade instituidora da Escola Superior de Educação de [nome], mediante tabela própria, e são divulgados no sítio da internet da Escola no prazo estabelecido para a apresentação das candidaturas.
 
 ###### Artigo 13.º — Reingresso, mudança de curso e transferência
 
-Aos estudantes internacionais admitidos através do regime de reingresso, mudança de curso e transferência aplica-se o Regulamento de Mudança de Curso, Transferência e Reingresso da Escola Superior de Educação de Paula Frassinetti e o correspondente regime jurídico na parte aplicável.
+Aos estudantes internacionais admitidos através do regime de reingresso, mudança de curso e transferência aplica-se o Regulamento de Mudança de Curso, Transferência e Reingresso da Escola Superior de Educação de [nome] e o correspondente regime jurídico na parte aplicável.
 
 ###### Artigo 14.º — Integração social e cultural
 
@@ -248,7 +250,7 @@ A ESEPF, em colaboração com entidades relevantes, promove iniciativas destinad
 
 ###### Artigo 15.º — Informação
 
-A Escola Superior de Educação de Paula Frassinetti comunica à Direção-Geral do Ensino Superior, nos termos e prazos por esta fixados, informação sobre os candidatos admitidos e matriculados e inscritos através do concurso especial de acesso e ingresso para estudantes internacionais.
+A Escola Superior de Educação de [nome] comunica à Direção-Geral do Ensino Superior, nos termos e prazos por esta fixados, informação sobre os candidatos admitidos e matriculados e inscritos através do concurso especial de acesso e ingresso para estudantes internacionais.
 
 ###### Artigo 16.º — Omissões e Dúvidas
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540363:por
 title: Deliberação n.º 649/2011
 short_title: null
-summary: Nomeação em regime de substituição, director de serviços Partilhados, do licenciado Álvaro Eduardo da Costa Amaral
+summary: Nomeação em regime de substituição, director de serviços Partilhados, do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,29 +100,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que o licenciado Álvaro Eduardo da Costa Amaral, técnico superior do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director de Serviços Partilhados,
+Considerando que o licenciado [nome], técnico superior do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director de Serviços Partilhados,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear o licenciado Álvaro Eduardo da Costa Amaral, Director de Serviços Partilhados, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear o licenciado [nome], Director de Serviços Partilhados, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-Álvaro Eduardo da Costa Amaral, nascido em Moçambique, em [data], Licenciado em Organização e Gestão de Empresas, exerce, desde Fevereiro de 2008, as funções inerentes ao cargo de Director de Serviços Partilhados da Casa Pia de Lisboa, I. P.
-
-Em Fevereiro de 2001 iniciou o exercício das funções inerentes ao cargo de Director de Serviços de Gestão e Administração da Casa Pia de Lisboa, tendo sido renovada a respectiva comissão de serviços em Junho de 2002 e Junho de 2005, cargo que desempenhou até Janeiro de 2008.
-
-Em Junho de 1999 foi nomeado, mediante concurso, Director de Serviços Administrativos da Casa Pia de Lisboa, cargo que desempenhou até Fevereiro de 2001.
-
-De Setembro de 1992 a Junho de 1999 exerceu funções de Técnico Superior na Casa Pia de Lisboa.
-
-De Setembro de 1991 a Agosto de 1992, enquanto docente, leccionou diversas disciplinas curriculares no 2.º e 3.º Ciclo e ensino técnico-profissional.
-
-Realizou, com aproveitamento, o Programa de Formação em Gestão Pública (FORGEP) em 2006.
-
-Técnico Oficial de Contas, com inscrição suspensa, a seu pedido, na respectiva Ordem.
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

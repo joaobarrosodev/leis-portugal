@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Despacho n.º 624/2005 (2.ª série). - Por despacho do presidente do Instituto Politécnico de Lisboa de 11 de Novembro de 2004:
 
-Maria Florbela Guerreiro Godinho - autorizado o contrato administrativo de provimento como equiparada a professora-adjunta em regime de tempo parcial, 50%, para a Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, com início em 1 de Outubro de 2004 e termo em 30 de Setembro de 2005, correspondente ao índice 185 fixado pelo estatuto remuneratório dos docentes do ensino superior politécnico, auferindo a remuneração mensal ilíquida de Euro 912,51. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o contrato administrativo de provimento como equiparada a professora-adjunta em regime de tempo parcial, 50%, para a Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, com início em 1 de Outubro de 2004 e termo em 30 de Setembro de 2005, correspondente ao índice 185 fixado pelo estatuto remuneratório dos docentes do ensino superior politécnico, auferindo a remuneração mensal ilíquida de Euro 912,51. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Dezembro de 2004. - Pelo Conselho Directivo, o Presidente, António da Cruz Belo.

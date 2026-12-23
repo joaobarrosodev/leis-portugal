@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180360:por
 title: Deliberação n.º 1473/2008
 short_title: null
-summary: Licença sem vencimento de longa duração de Manuel António Rodrigues Oliveira Santos
+summary: Licença sem vencimento de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 10/04/2008:
 
-Manuel António Rodrigues Oliveira, Operário Qualificado - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353) de 31/3, com efeitos a 11/04/2008.
+[nome], Operário Qualificado - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353) de 31/3, com efeitos a 11/04/2008.
 
 16 de Maio de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

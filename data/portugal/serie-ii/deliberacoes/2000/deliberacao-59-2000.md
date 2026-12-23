@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 59/2000. - Por deliberação de 30 de Novembro de 1999 do conselho directivo deste Centro Regional:
 
-Cristina Rosa Antunes Soares Matos, assistente administrativa da carreira administrativa do quadro de pessoal do Instituto Português da Juventude - transferida com a mesma categoria para o quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e na alínea a) do n.º 2 do artigo 128.º do Código do Processo Administrativo, considerando-se exonerada do anterior lugar, com efeitos a partir da data de aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa da carreira administrativa do quadro de pessoal do Instituto Português da Juventude - transferida com a mesma categoria para o quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e na alínea a) do n.º 2 do artigo 128.º do Código do Processo Administrativo, considerando-se exonerada do anterior lugar, com efeitos a partir da data de aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Dezembro de 1999. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

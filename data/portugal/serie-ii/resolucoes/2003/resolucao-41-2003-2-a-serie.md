@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,9 +137,9 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor Fernando Manuel Ramôa Ribeiro do cargo de gestor da Intervenção Operacional da Ciência, Tecnologia, Inovação.
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de gestor da Intervenção Operacional da Ciência, Tecnologia, Inovação.
 
-2 - Nomear, por urgente conveniência de serviço, sob proposta do Ministro da Ciência e do Ensino Superior, gestor da IOCTI o Prof. Doutor Pedro António Martins Mendes, com o estatuto de encarregado de missão junto do citado membro do Governo, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e do artigo 33.º, n.º 1, do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril.
+2 - Nomear, por urgente conveniência de serviço, sob proposta do Ministro da Ciência e do Ensino Superior, gestor da IOCTI o Prof. [nome], com o estatuto de encarregado de missão junto do citado membro do Governo, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e do artigo 33.º, n.º 1, do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril.
 
 3 - Atribuir ao gestor da IOCTI a remuneração correspondente à de presidente do conselho de administração de empresa pública do grupo B, nível 1.
 
@@ -149,7 +151,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 ## ANEXO — Nota biográfica
 
-Nome - Pedro António Martins Mendes.
+Nome - [nome].
 
 Data de nascimento - [data].
 

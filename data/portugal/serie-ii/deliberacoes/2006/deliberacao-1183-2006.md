@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1183/2006
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 7 de Agosto de 2006, foi Alexandre Manuel Assis das Neves, auxiliar de acção médica principal, nomeado encarregado de sector do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 7 de Agosto de 2006, foi [nome], auxiliar de acção médica principal, nomeado encarregado de sector do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 22 de Agosto de 2006. - A Vogal do Conselho de Administração, Isabel Bento.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ deve ler-se:
 
 Este regulamento aplica-se aos ciclos de estudos conducentes ao grau de licenciado e ao grau de mestre obtido por intermédio de um ciclo de estudos de mestrado integrado.»
 
-8 de julho de 2025. - O Gerente, Manuel de Almeida Damásio.
+8 de julho de 2025. - O Gerente, [nome].
 
 319310046

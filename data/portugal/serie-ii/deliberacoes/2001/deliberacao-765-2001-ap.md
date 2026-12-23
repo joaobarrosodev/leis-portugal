@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 765/2001 - AP. - Por deliberação de 23 de Fevereiro de 2001
 
 Autorizada a renovação do horário acrescido (quarenta e duas horas semanais) por seis meses, a partir de 23 de Fevereiro de 2001, às enfermeiras do serviço de anestesia:
 
-Carla Cecília Cerqueira Silva Mendes - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Rosa Maria Gonçalves Correia Natal - enfermeira, graduada.
+[nome] - enfermeira, graduada.
 
-Rosária Maria Amaro Teixeira - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Sandra Maria Paiva Oliveira Fernandes - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Simone Jesus Leite Fernandes - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
 15 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

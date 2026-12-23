@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Declaração n.º 10/2005 (2.ª série) - AP. - Torna-se público que a Assemble
 
 A expropriação destina-se à implementação da obra destinada à construção da Rotunda de Perrace, em Mouriz, dando execução ao plano de urbanização da cidade de Paredes devidamente aprovado e plenamente eficaz através da [Resolução do Conselho de Ministros n.º 141/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/141-1998-220729), publicada na 2.ª série do Diário da República datado de 12 de Dezembro.
 
-A parcela a expropriar com a área de 200 m2, é propriedade de Adão Carlos Sousa Barbosa, sendo destacada de um prédio de maiores dimensões inscrito na matriz predial rústica sob o artigo 679 e na matriz predial urbana sob os artigos 64 e 615 e descrito na Conservatória do Registo Predial de Paredes sob o n.º 00551/050593.
+A parcela a expropriar com a área de 200 m2, é propriedade de [nome], sendo destacada de um prédio de maiores dimensões inscrito na matriz predial rústica sob o artigo [número] e na matriz predial urbana sob os artigos 64 e 615 e descrito na Conservatória do Registo Predial de Paredes sob o n.º [número].
 
 A deliberação de expropriação foi proferida ao abrigo do teor conjugado da alínea c) do n.º 7 do artigo 64.º e alíneas r) do n.º 1 e b) do n.º 3 do artigo 53.º, todas da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, como também do n.º 2 do artigo 14.º, do n.º 1 do artigo 15.º e do n.º 1 do artigo 19.º do Código das Expropriações em vigor ([Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro), e fundamenta-se, de facto e de direito, nos justificativos integrantes do concernente processo administrativo.
 

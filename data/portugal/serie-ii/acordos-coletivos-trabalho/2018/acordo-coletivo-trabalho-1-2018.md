@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,19 +114,19 @@ Considerando que a Junta de Freguesia de Quarteira, empenhada na maior eficácia
 
 Pela Junta de Freguesia de Quarteira:
 
-Telmo Manuel Machado Pinto (Presidente),
+[nome] (Presidente),
 
-Eduardo Manuel Graça Amador (Secretário),
+[nome] (Secretário),
 
-Jorge Manuel Domingues Guerreiro (Tesoureiro),
+[nome] (Tesoureiro),
 
-David Jorge Costa Pimentel (Vogal) e
+[nome] (Vogal) e
 
-Sónia Alexandra Martins dos Santos Neves (Vogal).
+[nome] (Vogal).
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -664,21 +666,21 @@ Pelo empregador público,
 
 Pela Junta de Freguesia de Quarteira:
 
-Telmo Manuel Machado Pinto (Presidente),
+[nome] (Presidente),
 
-Eduardo Manuel Graça Amador (Secretário),
+[nome] (Secretário),
 
-Jorge Manuel Domingues Guerreiro (Tesoureiro),
+[nome] (Tesoureiro),
 
-David Jorge Costa Pimentel (Vogal) e
+[nome] (Vogal) e
 
-Sónia Alexandra Martins Dos Santos Neves (Vogal).
+[nome] (Vogal).
 
 Pela associação sindical,
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP
 
 Depositado em 4 de outubro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 126/2017, a fls. 63 do Livro n.º 2.
 

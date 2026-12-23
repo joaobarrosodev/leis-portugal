@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,7 +316,7 @@ Largo da Feira - para veículos pesados de carga e de passageiros;
 
 Centro Coordenador de Transportes - para veículos ligeiros de passageiros de aluguer e veículos pesados de passageiros;
 
-Junto a Escola EB 2, 3/S Dr. João de Brito Camacho - parque de estacionamento para veículos ligeiros de passageiros;
+Junto a Escola EB 2, 3/S Dr. [nome] - parque de estacionamento para veículos ligeiros de passageiros;
 
 Parque de estacionamento da Câmara Municipal de Almodôvar - quatro lugares no troço da Rua da Laracha compreendido entre a Rua de Serpa Pinto e a Rua do Parque Infantil.
 

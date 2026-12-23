@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 203/2003 - AP. - Por deliberação de 21 de Outubro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Almut Maennel, enfermeira graduada, do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - autorizada a transferência para lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde de Arganil, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - autorizada a transferência para lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde de Arganil, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Dezembro de 2002. - O Coordenador, Fernando Lopes de Almeida.

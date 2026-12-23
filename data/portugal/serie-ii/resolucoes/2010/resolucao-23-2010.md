@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,15 +144,15 @@ Nos termos do n.º 1 do artigo 6.º dos Estatutos da CP - Comboios de Portugal, 
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro das Obras Públicas, Transportes e Comunicações, para integrarem o conselho de administração da CP - Comboios de Portugal, E. P. E., para o triénio de 2010-2012, os seguintes membros:
 
-a) Presidente - José Salomão Coelho Benoliel;
+a) Presidente - [nome];
 
-b) Vice-presidente - Alfredo Vicente Pereira;
+b) Vice-presidente - [nome];
 
-c) Vogal - Nuno Alexandre Baltazar de Sousa Moreira;
+c) Vogal - [nome];
 
-d) Vogal - Cristina Maria dos Santos Pinto Dias; e
+d) Vogal - [nome]; e
 
-e) Vogal - Madalena Paixão de Sousa.
+e) Vogal - [nome].
 
 2 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

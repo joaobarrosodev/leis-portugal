@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -466,7 +468,7 @@ e) Comparecer no local do sinistro sempre que as circunstancias o aconselhem;
 
 f) Assumir a coordenação das operações de socorro de âmbito Municipal, nas situações previstas no Plano de Emergência Municipal, bem como quando a dimensão do sinistro requeira o emprego de meios de mais de um Corpo de Bombeiros;
 
-g) Sem prejuízo da dependência hierárquica e funcional do Presidente da Câmara de Ferreira do Zêzere, o Comandante Operacional Municipal deve manter uma articulação permanente com o Comandante Operacional Distrital das Operações de Socorro;
+g) Sem prejuízo da dependência hierárquica e funcional do Presidente da Câmara de [nome], o Comandante Operacional Municipal deve manter uma articulação permanente com o Comandante Operacional Distrital das Operações de Socorro;
 
 2 - O COM coordena e funciona como agente facilitador entre todas as entidades envolvidas nas operações de socorro de âmbito Municipal, nas situações previstas no Plano de Emergência Municipal.
 

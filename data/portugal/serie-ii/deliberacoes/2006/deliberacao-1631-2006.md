@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1631/2006
 
-Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 10 de Outubro de 2006, foi autorizada a passagem à situação de licença sem vencimento pelo período de um ano de Carlos Gerardo Diniz da Gama, assistente hospitalar de cirurgia geral do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia, ao abrigo do n.º 1 dos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 12 de Outubro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 10 de Outubro de 2006, foi autorizada a passagem à situação de licença sem vencimento pelo período de um ano de [nome], assistente hospitalar de cirurgia geral do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia, ao abrigo do n.º 1 dos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 12 de Outubro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Novembro de 2006. - O Presidente do Conselho de Administração, Eduardo Martins Alves da Silva.

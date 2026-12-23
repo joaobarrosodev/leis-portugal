@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração n.º 13/2003 (2.ª série) - AP. - A Câmara Municipal de Melgaço torna público que, de acordo com o disposto no artigo 14.º, n.os 2 e 3 da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, a Assembleia Municipal, na reunião ordinária realizada no dia 26 de Abril de 2003, deliberou, sob proposta do executivo, de 4 de Abril de 2003, declarar a utilidade pública da expropriação com carácter de urgência de duas parcelas de terreno a seguir referenciadas e identificadas na planta em anexo.
 
-Parcela n.º 1 com a área de 1410 m2 a destacar de um prédio, inscrito na matriz sob os artigos 876-Urbano, 194-Rústico e 195-Rústico, descritos na conservatória do registo predial sob o n.º 00106/120887, sito no lugar de Galvão, freguesia da vila, a confrontar a norte com Estrada Nacional, a sul com Avenida do Capitão Salgueiro Maia, a nascente com [nome] e a poente com [nome], pertencente a [nome], casado com [nome], casado com [nome], residentes no dito lugar de Galvão, da freguesia da Vila.
+Parcela n.º 1 com a área de 1410 m2 a destacar de um prédio, inscrito na matriz sob os artigos [número]Urbano, [número]Rústico e [número]Rústico, descritos na conservatória do registo predial sob o n.º [número], sito no lugar de Galvão, freguesia da vila, a confrontar a norte com Estrada Nacional, a sul com Avenida do Capitão Salgueiro Maia, a nascente com [nome] e a poente com [nome], pertencente a [nome], casado com [nome], casado com [nome], residentes no dito lugar de Galvão, da freguesia da Vila.
 
-Parcela n.º 2 com a área de 102 m2 a destacar de um prédio inscrito na matriz urbana sob o artigo 234, descrito na conservatória do registo predial, sob o n.º 00337/041197, sito no lugar de Galvão, freguesia da vila, confrontando a norte com estrada nacional, a sul com Avenida do Capitão Salgueiro Maia e [nome], a nascente com [nome] e a poente com [nome], pertencente a [nome], casada com [nome], residentes na [morada], e [nome], casado com [nome], residentes no [morada].
+Parcela n.º 2 com a área de 102 m2 a destacar de um prédio inscrito na matriz urbana sob o artigo [número], descrito na conservatória do registo predial, sob o n.º [número], sito no lugar de Galvão, freguesia da vila, confrontando a norte com estrada nacional, a sul com Avenida do Capitão Salgueiro Maia e [nome], a nascente com [nome] e a poente com [nome], pertencente a [nome], casada com [nome], residentes na [morada], e [nome], casado com [nome], residentes no [morada].
 
 A expropriação destina-se à construção do acesso ao centro de estágios de Melgaço.
 

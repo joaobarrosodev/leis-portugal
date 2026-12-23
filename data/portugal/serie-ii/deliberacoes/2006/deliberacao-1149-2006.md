@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Por deliberações do conselho directivo de 26 de Julho e de 16 de Agosto de 2006, respectivamente:
 
-Foram Paula Alexandra Simões Maciel, Maria de Fátima Sampaio Pereira Teixeira e Maria de Fátima da Cunha Pinto Dias nomeadas definitivamente, precedendo concurso, assistentes administrativas especialistas, da carreira de assistente administrativo, do quadro de pessoal da DGHN.
+Foram [nome], [nome] nomeadas definitivamente, precedendo concurso, assistentes administrativas especialistas, da carreira de assistente administrativo, do quadro de pessoal da DGHN.
 
-Foram Isabel Maria Dias Martins e Bruno Alexandre da Conceição Fróis nomeados definitivamente, precedendo concurso, assistentes administrativos especialistas, da carreira de assistente administrativo, do quadro de pessoal da DGHL.
+Foram [nome] nomeados definitivamente, precedendo concurso, assistentes administrativos especialistas, da carreira de assistente administrativo, do quadro de pessoal da DGHL.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

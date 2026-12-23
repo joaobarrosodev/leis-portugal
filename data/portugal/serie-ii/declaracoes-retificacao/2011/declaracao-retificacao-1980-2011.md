@@ -4,7 +4,7 @@ id: pt:dre:3434496:por
 title: Declaração de Rectificação n.º 1980/2011
 short_title: null
 summary: Rectifica o aviso n.º 19781/2011, publicado no Diário da República, 2.ª série, n.º 191, de 4 de Outubro de 2011,
-  a p. 39537, referente a Helena Maria de Oliveira Barata
+  a p. [número], referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1980/2011
 
-Por ter saído com inexactidão o aviso n.º 19781/2011, publicado no Diário da República, 2.ª série, n.º 191, de 4 de Outubro de 2011, a p. 39537, rectifica-se que onde se lê «Helena Maria de Oliveira Barta» deve ler-se «Helena Maria de Oliveira Barata».
+Por ter saído com inexactidão o aviso n.º 19781/2011, publicado no Diário da República, 2.ª série, n.º 191, de 4 de Outubro de 2011, a p. [número], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Novembro de 2011. - A Secretária-Geral, Maria Isabel Lopes Afonso Pereira Leitão.
 

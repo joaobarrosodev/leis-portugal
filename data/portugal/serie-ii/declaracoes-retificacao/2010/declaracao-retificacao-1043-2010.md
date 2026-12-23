@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Rectificação ao aviso n.º 8109/2010, publicado no Diário da República, 2.ª
 
 Para os devidos efeitos, torna-se público que o aviso n.º 8109/2010, publicado no Diário da República, 2.ª série, n.º 78, de 22 de Abril de 2010, saiu com inexactidão, assim, no título, onde se lê «Renovação em comissão de serviço» deverá ler-se «Nomeação em regime de substituição».
 
-30 de Abril de 2010. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, Carlos Santos.
+30 de Abril de 2010. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, [nome].
 
 303232737

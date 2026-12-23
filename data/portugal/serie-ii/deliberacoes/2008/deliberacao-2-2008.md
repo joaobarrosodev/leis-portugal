@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,10 +119,10 @@ c) Compete à Unidade de Imunoprofilaxia e Quimioprofilaxia promover, realizar e
 
 Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 4º dos Estatutos do INRB, IP, nomear, desde já, Coordenadores das Unidades de Investigação e Desenvolvimento Tecnológico referidas nos pontos anteriores, os seguintes investigadores e técnicos superiores:
 
-Unidade de Sanidade Animal - Doutora Alice da Conceição Ferro Antas de Barros Amado
+Unidade de Sanidade Animal - Doutora [nome]
 
-Unidade de Higiene Pública - Doutor Jorge Manuel Silva Barbosa
+Unidade de Higiene Pública - Doutor [nome]
 
-Unidade de Imunoprofilaxia e Quimioprofilaxia - Dr.ª Maria de Fátima Barreto Loja Lourosa
+Unidade de Imunoprofilaxia e Quimioprofilaxia - Dr.ª [nome]
 
 5 de Dezembro de 2007. - A Presidente do Conselho Directivo, Rosa Sá.

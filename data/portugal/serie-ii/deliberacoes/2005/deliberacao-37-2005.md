@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 37/2005. - Por meu despacho de 10 de Dezembro de 2004:
 
-Maria Antonieta Carmo Dias Sousa, Luís Alberto Lima Pinheiro Torres, Branca Adelaide Silva Mendes Gomes Veiga Gomes, assistentes graduados de ginecologia/obstetrícia - nomeados, precedendo concurso, chefes de serviço de ginecologia/obtetrícia. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], Branca [nome], assistentes graduados de ginecologia/obstetrícia - nomeados, precedendo concurso, chefes de serviço de ginecologia/obtetrícia. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Dezembro de 2004. - O Presidente do Conselho de Administração, Nuno Morujão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2918/2009
 
-Por ter saído com inexactidão rectifica-se o aviso (extracto) n.º 20410/2009, publicado no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2009. Assim, onde se lê «para preenchimento de dois postos de trabalho» deve ler-se «para preenchimento de quatro postos de trabalho», onde se lê «Maria de Lurdes Pires dos Santos Pascoal Nabais» deve ler-se «Sandra Lucas dos Santos», onde se lê «Sandra Maria Magalhães Melo» deve ler-se «Maria de Lurdes Pires dos Santos Pascoal Nabais» e onde se lê «Sandra Lucas dos Santos» deve ler-se» Sandra Maria Magalhães Melo».
+Por ter saído com inexactidão rectifica-se o aviso (extracto) n.º 20410/2009, publicado no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2009. Assim, onde se lê «para preenchimento de dois postos de trabalho» deve ler-se «para preenchimento de quatro postos de trabalho», onde se lê «[nome]» deve ler-se «[nome]», onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se» [nome]».
 
 18 de Novembro de 2009. - O Director, Carlos Manuel Ferreira Pinto.
 

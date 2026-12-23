@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 522/2002 (2.ª série)
 
-Portaria n.º 522/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 3 do artigo 255.º, do n.º 2 do artigo 24.º e dos n.os 1 e 2 do artigo 233.º, todos do Código de Justiça Militar, nomear o MGEN RES (NIM 44412861) Alberto da Luz Augusto, promotor de justiça no Tribunal Militar Territorial de Tomar, para o julgamento do processo n.º 19/01, que corre seus termos naquele Tribunal.
+Portaria n.º 522/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 3 do artigo 255.º, do n.º 2 do artigo 24.º e dos n.os 1 e 2 do artigo 233.º, todos do Código de Justiça Militar, nomear o MGEN RES (NIM [número]) [nome], promotor de justiça no Tribunal Militar Territorial de Tomar, para o julgamento do processo n.º 19/01, que corre seus termos naquele Tribunal.
 
 28 de Fevereiro de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas,general.

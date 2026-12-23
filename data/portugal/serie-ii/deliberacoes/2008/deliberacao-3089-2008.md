@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:910779:por
 title: Deliberação n.º 3089/2008
 short_title: null
-summary: Autorizada a acumulação de funções públicas aos seguintes enfermeiros graduados, António Neto Cavaco e Jorge Miguel
-  Olho Azul do Rosário
+summary: Autorizada a acumulação de funções públicas aos seguintes enfermeiros graduados, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., de 4 de Novembro de 2008.
 
-António Neto Cavaco e Jorge Miguel Olho Azul do Rosário, enfermeiros graduados do quadro de pessoal residual do ex-Hospital José Joaquim Fernandes, Beja, foram autorizadas as acumulações de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiros graduados do quadro de pessoal residual do ex-Hospital José [nome], Beja, foram autorizadas as acumulações de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Novembro de 2008. - O Presidente do Conselho de Administração, Rui Sousa Santos.

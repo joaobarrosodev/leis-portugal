@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ No Diário da República, 2.ª Série, n.º 10, de 15/01/2009, foi publicado por
 
 Onde se lê:
 
-"Maria Manuela Oliveira Marques...;"
+"[nome]...;"
 
 Deverá ler-se:
 
-"Maria Teresa Dourado Andrade dos Santos Sotero...;"
+"[nome]...;"
 
 No 7.º parágrafo dá-se sem efeito a actual redacção que passa a ter a seguinte:
 
-Mais se torna público que por despacho da Vice-presidente da Câmara Municipal de Anadia, datado de 23/12/2008 tomado no uso da competência que lhe foi conferida por deliberação da Câmara Municipal de Anadia tomada em sua reunião realizada em 26/10/2005 em conformidade com o n.º 3 do artigo 57.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18/09 alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11/01 e ainda nos termos da al. a), n.º 2, artigo 68.º, da referida [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18/09, foi nomeada nos termos do n.º 8, artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 07/12, aplicado à Administração Local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17/10, e na sequência do concurso supra referido, a candidata, Maria Manuela Oliveira Marques, Assistente Administrativo Principal, para ocupar o respectivo lugar.
+Mais se torna público que por despacho da Vice-presidente da Câmara Municipal de Anadia, datado de 23/12/2008 tomado no uso da competência que lhe foi conferida por deliberação da Câmara Municipal de Anadia tomada em sua reunião realizada em 26/10/2005 em conformidade com o n.º 3 do artigo 57.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18/09 alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11/01 e ainda nos termos da al. a), n.º 2, artigo 68.º, da referida [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18/09, foi nomeada nos termos do n.º 8, artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 07/12, aplicado à Administração Local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17/10, e na sequência do concurso supra referido, a candidata, [nome], Assistente Administrativo Principal, para ocupar o respectivo lugar.
 
 3 de Abril de 2009. - O Presidente da Câmara, Litério Augusto Marques.
 

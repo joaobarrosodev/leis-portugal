@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Conclusão do período experimental na carreira e categoria de técnico superior
 
 Em cumprimento do disposto na alínea b) do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, conjugado com o estipulado no artigo 25.º da Portaria 233/2022, torna-se público que concluiu com sucesso o período experimental, na carreira e categoria de técnico superior, na sequência da celebração do contrato de trabalho em funções públicas a termo resolutivo incerto, em 1 de agosto de 2025, admitida na sequência de Procedimento de Oferta de Colocação - POC2025/743 - recrutamento centralizado, ficando posicionado na 1.ª (primeira) posição remuneratória da categoria e no nível remuneratório 16 (dezasseis) da tabela remuneratória única, a seguinte trabalhadora:
 
-Ana Rita Almeida Vieira
+[nome]
 
 31 de março de 2026. - A Diretora do Departamento Financeiro e de Recursos Humanos, Sandra Clara Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1306/2000. - 1 - O conselho administrativo da Faculdade de Belas-Artes, em reunião de 11 de Outubro de 2000, sob a presidência do presidente do conselho directivo e com a presença dos vogais, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar:
 
-a) Na presidente do conselho directivo, professora Maria João Gamito, a competência para autorizar despesas no âmbito da Faculdade de Belas-Artes, previstas na alínea b) do n.º 1 e no n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
+a) Na presidente do conselho directivo, professora [nome], a competência para autorizar despesas no âmbito da Faculdade de Belas-Artes, previstas na alínea b) do n.º 1 e no n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-b) Na secretária da Faculdade, licenciada Ana Paula Costa Carreira, a competência para autorizar despesas com aquisição de bens e serviços até 1000 contos;
+b) Na secretária da Faculdade, licenciada [nome], a competência para autorizar despesas com aquisição de bens e serviços até 1000 contos;
 
-c) Na chefe de secção da Faculdade, Maria Teresa Anjos, a competência para autorizar despesas com a aquisição de bens e serviços, até 200 contos.
+c) Na chefe de secção da Faculdade, [nome], a competência para autorizar despesas com a aquisição de bens e serviços, até 200 contos.
 
 2 - Deliberou ainda o conselho administrativo que os documentos de despesa incluídos em relação de documentos submetidos à sua autorização podem ser pagos com visto de apenas dois membros do conselho.
 

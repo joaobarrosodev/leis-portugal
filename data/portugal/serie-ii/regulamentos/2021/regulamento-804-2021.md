@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -515,7 +517,7 @@ Entende-se que a prossecução de tais atribuições, nos domínios do desenvolv
 
 Conscientes das dificuldades económicas que alguns agregados familiares do Concelho de Oliveira do Bairro experienciam, relacionadas com situações de lay-off, desemprego, doença ou outras situações de fragilidade social, motivadas direta ou indiretamente pela pandemia, e que limitam gravemente a capacidade das famílias do concelho para suportar os custos de habitação (no que diz respeito às despesas com renda ou prestação de empréstimo bancário, para habitação permanente do agregado familiar), entende-se necessário implementar uma medida excecional e temporária para apoio aos munícipes nestas circunstâncias.
 
-O presente procedimento regulamentar iniciou-se por proposta datada de 20/07/2020 do Sr. Vice-Presidente da Câmara, cujo Aviso de início do mesmo foi publicitado em 24/07/2020, tendo sido posteriormente submetido a audiência prévia dos interessados, não tendo havido até ao termo do prazo da mesma, a receção de qualquer contributo ou sugestão.
+O presente procedimento regulamentar iniciou-se por proposta datada de 20/07/2020 do Sr. [nome], cujo Aviso de início do mesmo foi publicitado em 24/07/2020, tendo sido posteriormente submetido a audiência prévia dos interessados, não tendo havido até ao termo do prazo da mesma, a receção de qualquer contributo ou sugestão.
 
 «CAPÍTULO I
 
@@ -713,7 +715,7 @@ d) Para as candidaturas apresentadas por agravamento das despesas habitacionais,
 
 2 - O requerimento, assim como os documentos solicitados no mesmo, poderão ser remetidos via e-mail para acaosocial@cm-olb.pt.
 
-3 - Caso o requerente não disponha de meios eletrónicos para tal, poderá solicitar o requerimento no Serviço de Ação Social através do número de telefone 234 732 146 ou do e-mail: acaosocial@cm-olb.pt.
+3 - Caso o requerente não disponha de meios eletrónicos para tal, poderá solicitar o requerimento no Serviço de Ação Social através do número de telefone [número] ou do e-mail: acaosocial@cm-olb.pt.
 
 4 - Sendo uma medida de apoio que pretende dar resposta a situações de crise, não se estabelece um período definido para apresentação das candidaturas, podendo estas ser entregues a todo o tempo no Balcão de Atendimento Integrado da Câmara Municipal, idealmente após análise prévia efetuada em atendimento agendado com profissional do Serviço de Ação Social e Idade Maior.
 

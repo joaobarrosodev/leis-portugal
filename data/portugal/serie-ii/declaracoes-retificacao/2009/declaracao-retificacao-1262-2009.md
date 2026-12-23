@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Declaração de rectificação n.º 1262/2009
 
 Por ter saído com inexactidão a instituição a que pertence um dos membros do júri nomeado para o concurso para provimento de um lugar de professor catedrático no grupo de disciplinas de Parasitologia Médica do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa, a que se refere o edital n.º 408/2009, publicado no Diário da República, n.º 83, de 29 de Abril de 2009, procede-se à respectiva rectificação nos seguintes termos:
 
-Onde se lê «Doutor Rui Ferreira Alves Moreira, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.» deve ler-se «Doutor Rui Ferreira Alves Moreira, professor catedrático da Faculdade de Farmácia da Universidade de Lisboa.».
+Onde se lê «Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.» deve ler-se «Doutor [nome], professor catedrático da Faculdade de Farmácia da Universidade de Lisboa.».
 
 7 de Maio de 2009. - O Vice-Reitor, Adolfo Yáñez Casal.
 

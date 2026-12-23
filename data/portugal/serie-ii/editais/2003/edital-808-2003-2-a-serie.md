@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,20 +138,20 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Doutor José Manuel Salvador Tribolet, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor António Dias Figueiredo, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Carlos Fernando da Silva Ramos, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor Hélder Jorge Pinheiro Pita, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Jorge Fernandes da Silva Bernardino, professor-coordenador do Instituto Superior de Engenharia de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Coimbra.
 
 Vogais suplentes:
 
-Doutor João Manuel Simões da Rocha, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor Walter Jorge Mendes Vieira, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 26 de Junho de 2003. - O Presidente, José Manuel Torres Farinha.

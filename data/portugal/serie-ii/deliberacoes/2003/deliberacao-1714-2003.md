@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Deliberação n.º 1714/2003
 
-Deliberação n.º 1714/2003. - Pedido de revisão da especialidade farmacêutica, nos termos da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, requerida pela empresa Pharmacia Corporation Laboratórios, Lda., do medicamento Farlutal Depot, suspensão injectável, 500 mg/2,5 ml. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
+Deliberação n.º 1714/2003. - Pedido de revisão da especialidade farmacêutica, nos termos da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, requerida pela empresa [nome], Lda., do medicamento [nome], suspensão injectável, 500 mg/2,5 ml. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
 
 Assim, ao abrigo da alínea a) do n.º 1 do artigo 5.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, o conselho de administração, no uso dos poderes que lhe foram subdelegados no n.º 1.1 do despacho do Secretário de Estado da Saúde n.º 20 322/2002, de 16 de Agosto, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002, delibera:
 
-Revogar a AIM do Farlutal Depot, suspensão injectável, 500 mg/2,5 ml, consubstanciada no registo n.º 8529503, com fundamento na falta de resposta ao pedido de elementos adicionais de 31 de Outubro de 2001, relativo ao parecer farmacêutico intermédio de 30 de Setembro de 2001, oportunamente informado ao requerente na convocatória de que este foi alvo para a audiência prévia;
+Revogar a [nome], suspensão injectável, 500 mg/2,5 ml, consubstanciada no registo n.º 8529503, com fundamento na falta de resposta ao pedido de elementos adicionais de 31 de Outubro de 2001, relativo ao parecer farmacêutico intermédio de 30 de Setembro de 2001, oportunamente informado ao requerente na convocatória de que este foi alvo para a audiência prévia;
 
 Que, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, a presente revogação seja publicada no Diário da República, 2.ª série;
 
-Que seja concedido o prazo de 90 dias para retirada do mercado do medicamento Farlutal Depot, suspensão injectável, 500 mg/2,5 ml.
+Que seja concedido o prazo de 90 dias para retirada do mercado do medicamento [nome], suspensão injectável, 500 mg/2,5 ml.
 
 A presente deliberação deverá, nos termos legais, ser notificada à interessada.
 

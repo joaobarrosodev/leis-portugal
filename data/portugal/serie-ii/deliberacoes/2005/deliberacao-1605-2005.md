@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1605/2005. - Por deliberação de 16 de Novembro de 2005 do conselho de administração do Centro Hospitalar do Barlavento Algarvio, S. A.:
 
-Célia Maria Nicolau Velho, Dora Manuela Silva Santos, Fernando Alberto Botelho Domingos, José Manuel Ricardo Vieira, Maria Augusta da Silva, Maria Aurora Inácio Alexandre, Maria Cecília Carmo Jesus, Maria Felisbela Correia Amado, Maria Gabriela Marreiros Canelas Velez Ferreira, Maria Helena Fernandes Luz Conceição Silva, Maria Isabel Duarte Madeira, Maria de Lurdes Rainho Tavares, Maria Manuela Fernandes Coelho, Maria Odete Espírito Santo Nunes, Maria Olga Sequeira Caetano, Maria Otília Franco Nascimento Ataíde e Teresa Paula Reis Leite - nomeados, por urgente conveniência de serviço, com efeitos a 3 de Novembro de 2005, precedendo concurso, auxiliares de acção médica principal do quadro de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326), de 16 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, por urgente conveniência de serviço, com efeitos a 3 de Novembro de 2005, precedendo concurso, auxiliares de acção médica principal do quadro de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326), de 16 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2005. - O Vogal do Conselho de Administração, Tiago Botelho Martins da Silva.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2383285:por
 title: Declaração n.º 116/2007
 short_title: null
-summary: Declaração de punição aplicada ao militar da GNR soldado n.º 1790413, José Geada Pires
+summary: Declaração de punição aplicada ao militar da GNR soldado n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 116/2007
 
-Por despacho do Secretário de Estado Adjunto e da Administração Interna, de 11 Abril de 2007, foi punido com a pena disciplinar de separação de serviço, por violação dos artigos 17.º, n.º 2.º, alínea a), 14.º, n.º 1 e n.º 2, alínea p), e o 8.º, n.º 3, todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), conjugado com o artigo 152.º, n.º 1, alínea a), do Código da Estrada, previsto e punido pelas disposições conjugadas dos artigos 27.º, alínea f), 33.º, 21.º, n.º 1, 41.º, n.º 2, alínea c), e 43.º, do RDGNR, o soldado n.º 1790413, José Geada Pires, do Grupo Territorial de Castelo Branco da Brigada Territorial n.º 5 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
+Por despacho do Secretário de Estado Adjunto e da Administração Interna, de 11 Abril de 2007, foi punido com a pena disciplinar de separação de serviço, por violação dos artigos 17.º, n.º 2.º, alínea a), 14.º, n.º 1 e n.º 2, alínea p), e o 8.º, n.º 3, todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), conjugado com o artigo 152.º, n.º 1, alínea a), do Código da Estrada, previsto e punido pelas disposições conjugadas dos artigos 27.º, alínea f), 33.º, 21.º, n.º 1, 41.º, n.º 2, alínea c), e 43.º, do RDGNR, o soldado n.º [número], [nome], do Grupo Territorial de Castelo Branco da Brigada Territorial n.º 5 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
 
 23 de Abril de 2007. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

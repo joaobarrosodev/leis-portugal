@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 1020/2003 (2.ª série). - Por portaria do CEME de 17 de Julho de 2003, em regime de substituição, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressou no quadro especial de farmácia, desde 4 de Julho de 2003, nas vagas autorizadas por despacho de 1 de Outubro de 2002, do GEN CEME e foi promovido ao posto de alferes, o seguinte militar:
 
-ALF GRAD FARM 08176795, Eduardo Esperança de Carvalho.
+ALF GRAD FARM [número], [nome].
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 2003.
 

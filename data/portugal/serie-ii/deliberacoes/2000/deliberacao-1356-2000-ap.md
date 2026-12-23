@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1356/2000 - AP. - Por deliberação de 17 de Fevereiro de 2000, do Conselho de Administração do Hospital de São João, e despacho de 11 de Julho de 2000, da Chefe de Divisão de Gestão de Recursos Humanos, no uso de competência subdelegada:
 
-Maria do Carmo Martins João, enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 17 de Julho de 2000, na Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, em regime de dezoito horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 17 de Julho de 2000, na Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, em regime de dezoito horas semanais, escalão 1, da carreira de enfermagem.
 
 18 de Julho de 2000. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

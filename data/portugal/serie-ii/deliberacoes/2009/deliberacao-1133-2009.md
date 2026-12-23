@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1133/2009
 
-Emídio Ferreira dos Santos Sousa, Dr., Vereador do Pelouro de Obras Municipais, Protecção Civil e Ambiente, no uso das competências que lhe foram delegadas, pelo Sr. Presidente da Câmara, por despacho de 07 de Novembro de 2005:
+[nome], Dr., Vereador do Pelouro de Obras Municipais, Protecção Civil e Ambiente, no uso das competências que lhe foram delegadas, pelo Sr. Presidente da Câmara, por despacho de 07 de Novembro de 2005:
 
 Torna público, para cumprimento do estipulado no n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, que a Câmara Municipal de Santa Maria da Feira, em sua reunião ordinária de 30 de Março de 2009, deliberou adoptar o procedimento de ajuste directo para a concretização do investimento relativo à intervenção de construção do "Centro Escolar de Mosteirô - Mosteirô" - Santa Maria da Feira, tendo em conta a seguinte fundamentação:
 

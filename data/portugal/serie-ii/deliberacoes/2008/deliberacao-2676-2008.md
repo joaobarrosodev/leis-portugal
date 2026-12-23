@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Por deliberação do Conselho de Administração de 23 de Setembro de 2008:
 
 Nomeados definitivamente, precedendo concurso, na categoria de chefe de secção do quadro de pessoal deste Hospital, os seguintes profissionais, cujo escalão e índice a seguir a cada nome se indicam, ficando exonerados do lugar que ocupam, com efeitos à data da aceitação de nomeação do novo lugar:
 
-Maria Teresa de Sousa Tinoco Alves - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
-Adalberto Veiga da Costa - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
-Maria do Céu Leite da Fonseca Araújo Campos - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
-Teresa Maria da Cruz Carneiro - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
-Germana Maria da Silva Peixoto de Araújo Martins - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
-Rosa Ludovina de Oliveira Martins Correia Araújo - escalão 2, índice 350.
+[nome] - escalão 2, índice 350.
 
-Fernando Jorge Martins Campos - escalão 1, índice 337.
+[nome] - escalão 1, índice 337.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

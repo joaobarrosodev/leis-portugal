@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2405765:por
 title: Deliberação n.º 3201/2009
 short_title: null
-summary: Licença sem remuneração de Eunice Miranda
+summary: Licença sem remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 18/11/2009:
 
-Eunice Fernandes Miranda, Assistente Operacional, deste Hospital - autorizada a licença sem remuneração de longa duração ao abrigo do artigo 234 da Lei 59/2008 de 11/09, a partir de 08 de Dezembro de 2009.
+[nome], Assistente Operacional, deste Hospital - autorizada a licença sem remuneração de longa duração ao abrigo do artigo 234 da Lei 59/2008 de 11/09, a partir de 08 de Dezembro de 2009.
 
-19/11/2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+19/11/2009. - A Técnica Superior, [nome].
 
 202615306

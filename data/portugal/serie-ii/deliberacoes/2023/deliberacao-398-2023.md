@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 398/2023
 
-Ao abrigo do disposto no n.º 2 e 3 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no n.º 4 do artigo 7.º do [Decreto-Lei n.º 136/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531), de 2 de julho, o Conselho Diretivo do Instituto Nacional de Estatística delibera delegar, na funcionária Paula Alexandra Dourado Serôdio, colocada no Serviço Jurídico e Contencioso, competência de assinatura para instrução de processos de contraordenação estatística, bem como:
+Ao abrigo do disposto no n.º 2 e 3 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no n.º 4 do artigo 7.º do [Decreto-Lei n.º 136/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531), de 2 de julho, o Conselho Diretivo do Instituto Nacional de Estatística delibera delegar, na funcionária [nome], colocada no Serviço Jurídico e Contencioso, competência de assinatura para instrução de processos de contraordenação estatística, bem como:
 
 a) Assinatura de notificações dos processos de contraordenação estatística e expediente relacionado;
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1786162:por
 title: Declaração de Rectificação n.º 1768/2010
 short_title: null
-summary: Rectifica a publicação inserta no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010 - Luís Miguel Capão
-  Filipe
+summary: Rectifica a publicação inserta no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1768/2010
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, a p. 39620, deliberação (extracto) n.º 1293/2010, rectifica-se que onde se lê «Luís Miguel Capão Filipe, Assistente Graduado Hospitalar de Medicina Interna - nomeado em comissão de serviço, [...] nos termos do artigo 28.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 04 de Agosto» deve ler-se «Luís Miguel Capão Filipe, assistente graduado hospitalar de medicina interna - nomeado em comissão de serviço, [...] nos termos do artigo 23.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, a p. [número], deliberação (extracto) n.º 1293/2010, rectifica-se que onde se lê «[nome], Assistente Graduado Hospitalar de Medicina Interna - nomeado em comissão de serviço, [...] nos termos do artigo 28.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 04 de Agosto» deve ler-se «[nome], assistente graduado hospitalar de medicina interna - nomeado em comissão de serviço, [...] nos termos do artigo 23.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto».
 
 (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 

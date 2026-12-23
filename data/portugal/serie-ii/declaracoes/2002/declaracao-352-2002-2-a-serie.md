@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ A Associação de Promoção e Desenvolvimento de Castelões, com sede em São P
 
 A CNASTI - Confederação Nacional de Acção sobre Trabalho Infantil, com sede em São José de São Lázaro, Braga;
 
-A Emanuel Jovens - Associação Juvenil, com sede em Coimbra;
+A [nome] - Associação Juvenil, com sede em Coimbra;
 
-A Fundação Manuel Leão, com sede em Mafamude, Vila Nova de Gaia;
+A Fundação [nome], com sede em Mafamude, Vila Nova de Gaia;
 
-A Sociedade Musical Fraternidade Operária Grandolense, com sede em Grândola.
+A Sociedade Musical [nome], com sede em Grândola.
 
 11 de Novembro de 2002. - O Secretário-Geral, José M. Sousa Rego.

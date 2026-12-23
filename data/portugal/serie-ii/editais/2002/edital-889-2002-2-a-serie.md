@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ f) Quatro exemplares do curriculum vitae detalhado.
 
 9 - O júri terá a seguinte constituição:
 
-Professor-coordenador Francisco José Freire Lucas, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professor-coordenador [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
-Professor associado Valter José da Guia Lúcio, da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Professor associado [nome], da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Professor-adjunto Luís Filipe Carvalho Jorge, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professor-adjunto [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
 10 - Os processos de candidatura devem ser entregues pessoalmente ou remetidos pelo correio, com aviso de recepção, para o Instituto Politécnico de Castelo Branco, Avenida de Pedro Álvares Cabral, 12, 6000-084 Castelo Branco.
 

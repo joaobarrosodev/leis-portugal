@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1665/2006
 
-Por deliberação do conselho de administração do Hospital de 19 de Outubro de 2006, foi a assistente eventual de pediatria médica Sílvia Sofia Dinis Cardoso Marques Afonso, em regime de contrato administrativo de provimento no Centro Hospitalar de Torres Vedras, nomeada, precedendo concurso, assistente hospitalar de pediatria médica, escalão 1, índice 120, do quadro de pessoal do Hospital de Dona Estefânia.
+Por deliberação do conselho de administração do Hospital de 19 de Outubro de 2006, foi a assistente eventual de pediatria médica [nome], em regime de contrato administrativo de provimento no Centro Hospitalar de Torres Vedras, nomeada, precedendo concurso, assistente hospitalar de pediatria médica, escalão 1, índice 120, do quadro de pessoal do Hospital de Dona Estefânia.
 
 13 de Novembro de 2006. - A Vogal Executiva, Ana Cristina Andrade.

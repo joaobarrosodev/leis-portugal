@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 54/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 30 de Dezembro de 2004:
 
-Dr. Raul de Matos César, assistente eventual de medicina física e reabilitação, do Hospital de São Teotónio, S. A. - autorizada a licença sem vencimento de 90 dias, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de visto do Tribunal de Contas.)
+Dr. [nome], assistente eventual de medicina física e reabilitação, do Hospital de São Teotónio, S. A. - autorizada a licença sem vencimento de 90 dias, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de visto do Tribunal de Contas.)
 
 4 de Janeiro de 2005. - O Administrador de Recursos Humanos, Luís Botelho.

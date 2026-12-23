@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,27 +109,27 @@ Nos termos das disposições da alínea f) do n.º 1 do artigo 5.º do [Decreto-
 
 1 - No sumário onde se lê:
 
-«Designação da licenciada Dione Margarida Padre Santo Coelho Pinto para responsável das Equipas Técnicas Especializadas de Tratamento e Centros de Respostas Integradas na Península de Setúbal.»
+«Designação da licenciada [nome] para responsável das Equipas Técnicas Especializadas de Tratamento e Centros de Respostas Integradas na Península de Setúbal.»
 
 deve ler-se:
 
-«Designação da licenciada Dione Margarida Padre Santo Coelho Pereira para responsável das Equipas Técnicas Especializadas de Tratamento, do CRI na Península de Setúbal.»
+«Designação da licenciada [nome] para responsável das Equipas Técnicas Especializadas de Tratamento, do CRI na Península de Setúbal.»
 
 2 - No n.º 1 da [Deliberação (extrato) n.º 743/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/743-2022-185156408), n.º 121, de 24 de junho, onde se lê:
 
-«Designar a licenciada Dione Margarida Padre Santo Coelho Pinto, médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal e CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.»
+«Designar a licenciada [nome], médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal e CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.»
 
 deve ler-se:
 
-«Designar a licenciada Dione Margarida Padre Santo Coelho Pereira, médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal, do CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.»
+«Designar a licenciada [nome], médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal, do CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.»
 
 3 - Na nota curricular onde se lê:
 
-«Nome: Dione Margarida Padre Santo Coelho Pinto.»
+«Nome: [nome].»
 
 deve ler-se:
 
-«Nome: Dione Margarida Padre Santo Coelho Pereira.»
+«Nome: [nome].»
 
 24 de junho de 2022. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2213901:por
 title: Portaria n.º 740-CM/2012
 short_title: null
-summary: Classifica como sítio de interesse público as Pinturas Rupestres da Fraga do Gato, na Calçada de Alpajares, freguesia
-  de Poiares, concelho de Freixo de Espada à Cinta, distrito de Bragança, e fixa a zona especial de proteção, área non aedificandi,
-  do sítio identificado e da Calçada de Alpajares, classificada como imóvel de interesse público pelo Decreto nº 120/77, de
-  29 de setembro
+summary: Classifica como sítio de interesse público as Pinturas [nome], na Calçada de Alpajares, freguesia de Poiares, concelho
+  de Freixo de Espada à Cinta, distrito de Bragança, e fixa a zona especial de proteção, área non aedificandi, do sítio identificado
+  e da Calçada de Alpajares, classificada como imóvel de interesse público pelo Decreto nº 120/77, de 29 de setembro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +113,7 @@ Antes da invenção da escrita, a arte rupestre e a sua codificação simbólica
 
 O valor das pinturas deve ainda ser visto em associação com o contexto ambiental e patrimonial em que se inserem - Parque Natural do Douro Internacional, Calçada de Alpajares, Castro de São Paulo - que formam um cenário de elevado interesse paisagístico e cultural.
 
-A classificação das Pinturas Rupestres da Fraga do Gato reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua extensão e ao que nela se reflete do ponto de vista da memória colectiva e à sua importância do ponto de vista da investigação histórica ou científica.
+A classificação das Pinturas [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua extensão e ao que nela se reflete do ponto de vista da memória colectiva e à sua importância do ponto de vista da investigação histórica ou científica.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória colectiva, e nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi.
 
@@ -128,7 +129,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - São classificadas como sítio de interesse público as Pinturas Rupestres da Fraga do Gato, na Calçada de Alpajares, freguesia de Poiares, concelho de Freixo de Espada à Cinta, distrito de Bragança, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - São classificadas como sítio de interesse público as Pinturas [nome], na Calçada de Alpajares, freguesia de Poiares, concelho de Freixo de Espada à Cinta, distrito de Bragança, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 2 - Nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi.
 

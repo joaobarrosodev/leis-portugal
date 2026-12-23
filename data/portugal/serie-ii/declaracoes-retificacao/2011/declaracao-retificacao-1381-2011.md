@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por terem sido detectadas inexactidões no n.º iv do edital n.º 569/2011, publ
 
 Assim, onde se lê:
 
-«Doutor Pedro Valente Dias Guerreiro, professor catedrático da Universidade do Algarve;»
+«Doutor [nome], professor catedrático da Universidade do Algarve;»
 
 deve ler-se:
 
-«Doutor Pedro João Valente Dias Guerreiro, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade do Algarve.»
+«Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade do Algarve.»
 
 31 de Agosto de 2011. - O Vice-Reitor, José Esteves Pereira.
 

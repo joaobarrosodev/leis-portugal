@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 895/2023
 
-Luís dos Santos Fernandes Presidente da Câmara Municipal de Vinhais, torna público que, no seguimento da proposta da Câmara Municipal aprovada em Reunião do Órgão Executivo realizada no dia 13 de abril de 2023, após discussão pública em cumprimento do disposto no Código do Procedimento Administrativo, o "Regulamento Municipal de Apoio ao Fomento da Apicultura", foi aprovado em Sessão Ordinária da Assembleia Municipal, datada de 29 de junho de 2023, o qual entra em vigor no dia seguinte à publicação no Diário da República.
+[nome] Municipal de Vinhais, torna público que, no seguimento da proposta da Câmara Municipal aprovada em Reunião do Órgão Executivo realizada no dia 13 de abril de 2023, após discussão pública em cumprimento do disposto no Código do Procedimento Administrativo, o "Regulamento Municipal de Apoio ao Fomento da Apicultura", foi aprovado em Sessão Ordinária da Assembleia Municipal, datada de 29 de junho de 2023, o qual entra em vigor no dia seguinte à publicação no Diário da República.
 
 5 de julho de 2023. - O Presidente da Câmara Municipal, Luís dos Santos Fernandes.
 

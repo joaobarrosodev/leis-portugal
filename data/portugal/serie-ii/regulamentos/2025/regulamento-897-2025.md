@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ p) [Regulamento n.º 446/2024](https://diariodarepublica.pt/dr/detalhe/regulamen
 
 1 - O Município de Batalha é a Entidade Titular, que nos termos da lei, tem por atribuição assegurar a provisão do serviço de água no respetivo território.
 
-2 - A Entidade Gestora responsável pela conceção, construção, exploração e gestão do sistema de captação, tratamento e distribuição de água para consumo humano é a Águas da Batalha E. M., S. A.
+2 - A Entidade Gestora responsável pela conceção, construção, exploração e gestão do sistema de captação, tratamento e distribuição de água para consumo humano é a [nome], S. A.
 
 ###### Artigo 6.º — Definições
 
@@ -1843,7 +1845,7 @@ Em tudo o que não se encontre especificamente previsto neste Regulamento é apl
 
 2 - Quando as partes, em caso de litígio, recorram a mecanismos de resolução extrajudicial de conflitos suspende-se no seu decurso os prazos previstos nos n.os 1 e 4 do artigo 10.º da [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366) de 26 de julho, na sua redação atual.
 
-3 - O tribunal arbitral à qual a entidade gestora se encontra vinculada é o Centro Nacional de Informação e Arbitragem (CNIACC) - Rua D. Afonso Henriques, 1 4700-030 Braga; Telefone 253 619 107, endereço eletrónico: geral@cniacc.pt.
+3 - O tribunal arbitral à qual a entidade gestora se encontra vinculada é o Centro Nacional de Informação e Arbitragem (CNIACC) - Rua D. Afonso Henriques, 1 4700-030 Braga; Telefone [número], endereço eletrónico: geral@cniacc.pt.
 
 ###### Artigo 105.º — Aplicação no Tempo
 

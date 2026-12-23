@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:890820737:por
 title: Deliberação n.º 1343/2024
 short_title: null
-summary: Designa, em regime de substituição, a licenciada Marta Susana Vilela Pereira Lopes da Silva para o cargo de chefe
-  de divisão de Gestão Financeira e Patrimonial.
+summary: Designa, em regime de substituição, a licenciada [nome] para o cargo de chefe de divisão de Gestão Financeira e Patrimonial.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,25 +92,15 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial ficou vago a partir do dia 16 de março de 2024 e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a licenciada Marta Susana Vilela Pereira Lopes da Silva possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 8 de agosto de 2024, deliberou:
+Considerando que a licenciada [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 8 de agosto de 2024, deliberou:
 
-1 - Designar a licenciada Marta Susana Vilela Pereira Lopes da Silva, técnica superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., para exercer, em regime de substituição, o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, com efeitos a 9 de setembro de 2024.
+1 - Designar a licenciada [nome], técnica superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., para exercer, em regime de substituição, o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, com efeitos a 9 de setembro de 2024.
 
 2 de outubro de 2024. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 
 Nota curricular
 
-Nome: Marta Susana Vilela Pereira Lopes da Silva
-
-Nacionalidade: Portuguesa
-
-Habilitações Académicas
-
-Licenciatura em Gestão
-
-Frequência em diversas ações de formação, nomeadamente de Normalização Contabilística, Sistema Fiscal e procedimentos tributários, POCMS, SNCAP e Sistema Informático SAP.
-
-Experiência Profissional
+[…]
 
 02/11/2001 - atualidade - técnica superior - Administração Regional de Saúde de Lisboa e Vale do Tejo
 

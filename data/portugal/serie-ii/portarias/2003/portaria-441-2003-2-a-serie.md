@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,14 +95,14 @@ validation:
 
 Portaria n.º 441/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 3 de Janeiro de 2003, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP C PE RC (081521195) Álvaro José Mendonça Soares;
+ASP C PE RC ([número]) [nome];
 
-ASP A AA MÍSSIL RC (04440000) António José Moreira da Cunha;
+ASP A AA MÍSSIL RC ([número]) [nome];
 
-ASP E SAP. ENGENHARIA RC (10997700) Cláudia Marina Coelho de Sousa;
+ASP E SAP. ENGENHARIA RC ([número]) [nome];
 
-ASP C PE RC (01852101) Mónica Patrícia de Matos Coelho;
+ASP C PE RC ([número]) [nome];
 
-ASP AM INTENDÊNCIA RC (06133396) Ricardo Miguel Moreira de Sá Cardoso.
+ASP AM INTENDÊNCIA RC ([número]) [nome].
 
-13 de Março de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, coronel de infantaria.
+13 de Março de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], coronel de infantaria.

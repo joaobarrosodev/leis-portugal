@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Deliberação n.º 529/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 27 de Dezembro de 2000, foi autorizada a prorrogação dos contratos de trabalho a termo certo, por mais seis meses, a partir de 7 de Dezembro de 2000, ao abrigo do n.º 3 do artigo 14.º, do artigo 18.º, alínea a), e do artigo 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1989-619722), de 7 de Julho, com as seguintes administradoras hospitalares:
 
-Ana Cristina Gouveia de Andrade Freire Madahíl.
+[nome].
 
-Laura Maria Figueiredo Sousa Dâmaso Silveira.
+[nome].
 
 15 de Fevereiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

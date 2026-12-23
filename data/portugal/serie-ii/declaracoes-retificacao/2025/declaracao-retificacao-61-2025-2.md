@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Declaração de Retificação n.º 61/2025/2
 
-O Chefe do Estado-Maior-General das Forças Armadas, António Silva Ribeiro, Almirante, por seu despacho na data abaixo indicada e nos termos dos artigos 25.º, 26.º, 27.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão o Despacho n.º 2171/2023, no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, a p. 64, retifica que, onde se lê:
+O Chefe do Estado-Maior-General das Forças Armadas, [nome], Almirante, por seu despacho na data abaixo indicada e nos termos dos artigos 25.º, 26.º, 27.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão o Despacho n.º 2171/2023, no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, a p. 64, retifica que, onde se lê:
 
 «Terceira Classe:
 
-1940739, Tenente-Coronel de Cavalaria, André Martins Santos. Estado-Maior-General das Forças Armadas de 28 de dezembro de 2022.»
+[número], Tenente-Coronel de Cavalaria, [nome]. Estado-Maior-General das Forças Armadas de 28 de dezembro de 2022.»
 
 deve ler-se:
 
 «Segunda Classe:
 
-1940739, Tenente-Coronel de Cavalaria, André Martins Santos. Estado-Maior-General das Forças Armadas de 28 de dezembro de 2022.»
+[número], Tenente-Coronel de Cavalaria, [nome]. Estado-Maior-General das Forças Armadas de 28 de dezembro de 2022.»
 
 20 de janeiro de 2025. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

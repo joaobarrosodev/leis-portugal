@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -369,9 +371,9 @@ As instituições de ensino superior e/ou seus alunos estão isentos do pagament
 
 ###### Artigo 19.º — (Equipamentos culturais)
 
-1 - As associações, coletividades e instituições de natureza cultural, legalmente constituídas e sem fins lucrativos, que pretendam obter a cedência de utilização dos equipamentos culturais da propriedade do Município de Silves ou sob administração municipal, designadamente a Biblioteca Municipal de Silves, a Casa da Cultura Islâmica e Mediterrânica e o Teatro Mascarenhas Gregório, para a realização de eventos e atividades culturais, compatíveis com a natureza desses equipamentos, ficam isentas do pagamento das taxas previstas nos artigos 88.º, 89.º e 91.º da tabela geral de taxas, mediante deliberação favorável da Câmara Municipal de Silves e celebração de protocolo de cooperação cultural com o Município de Silves, que vise a diversificação da oferta cultural, a promoção da realização de eventos e programas culturais, o desenvolvimento cultural do concelho de Silves e/ou a prossecução de outros fins públicos em benefício da comunidade.
+1 - As associações, coletividades e instituições de natureza cultural, legalmente constituídas e sem fins lucrativos, que pretendam obter a cedência de utilização dos equipamentos culturais da propriedade do Município de Silves ou sob administração municipal, designadamente a Biblioteca Municipal de Silves, a Casa da Cultura Islâmica e Mediterrânica e o Teatro [nome], para a realização de eventos e atividades culturais, compatíveis com a natureza desses equipamentos, ficam isentas do pagamento das taxas previstas nos artigos 88.º, 89.º e 91.º da tabela geral de taxas, mediante deliberação favorável da Câmara Municipal de Silves e celebração de protocolo de cooperação cultural com o Município de Silves, que vise a diversificação da oferta cultural, a promoção da realização de eventos e programas culturais, o desenvolvimento cultural do concelho de Silves e/ou a prossecução de outros fins públicos em benefício da comunidade.
 
-2 - Os partidos políticos e as associações sindicais e patronais que pretendam obter a cedência de utilização da Biblioteca Municipal de Silves e do Teatro Mascarenhas Gregório, para a realização de atividades, eventos e reuniões de natureza política ou do interesse dos seus associados, que se afigurem compatíveis com a natureza desses equipamentos e desde que não perturbem o seu normal e regular funcionamento, ficam isentas do pagamento das taxas previstas nos artigos 88.º e 91.º da tabela geral de taxas.
+2 - Os partidos políticos e as associações sindicais e patronais que pretendam obter a cedência de utilização da Biblioteca Municipal de Silves e do Teatro Mascarenhas [nome], para a realização de atividades, eventos e reuniões de natureza política ou do interesse dos seus associados, que se afigurem compatíveis com a natureza desses equipamentos e desde que não perturbem o seu normal e regular funcionamento, ficam isentas do pagamento das taxas previstas nos artigos 88.º e 91.º da tabela geral de taxas.
 
 3 - Os particulares que realizem atividades ou eventos culturais apoiados, coorganizados ou em parceria com o Município de Silves, nos equipamentos culturais da propriedade do Município de Silves ou sob administração municipal, estão isentos do pagamento das taxas previstas nos artigos 86.º a 91.º da tabela geral de taxas.
 

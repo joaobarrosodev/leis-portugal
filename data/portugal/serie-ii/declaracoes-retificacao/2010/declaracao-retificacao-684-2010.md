@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ Para os devidos efeitos, rectifica-se o aviso n.º 3793/2010, publicado no Diár
 
 Ref.ª D:
 
-Presidente: Maria Paula Santana Gonçalves (Técnica Superior);
+Presidente: [nome] (Técnica Superior);
 
-Vogais efectivos: Florbela Alexandra Nezário Amaro (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos e António Joaquim Gordo Pereira Carapeto (Professor);»
+Vogais efectivos: [nome] (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos e [nome] (Professor);»
 
 Deve-se ler:
 
-«Presidente: António Joaquim Gordo Pereira Carapeto (Professor);
+«Presidente: [nome] (Professor);
 
-Vogais efectivos: Florbela Alexandra Nezário Amaro (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e Maria Paula Santana Gonçalves (Técnica Superior);»
+Vogais efectivos: [nome] (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e [nome] (Técnica Superior);»
 
 Onde se lê:
 
 «Ref.ª E:
 
-Presidente: Florbela Alexandra Nezário Amaro (Técnica Superior);
+Presidente: [nome] (Técnica Superior);
 
-Vogais efectivos: José Manuel Portela Campos (Engenheiro Florestal), que substitui o presidente nas suas faltas e impedimentos e Arnaldo Filipe Baptista Martinho (Técnico superior);»
+Vogais efectivos: [nome] (Engenheiro Florestal), que substitui o presidente nas suas faltas e impedimentos e [nome] (Técnico superior);»
 
 Deve-se ler:
 
-«Presidente: José Manuel Portela Campos (Engenheiro Florestal);
+«Presidente: [nome] (Engenheiro Florestal);
 
-Vogais efectivos: Florbela Alexandra Nezário Amaro (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e Arnaldo Filipe Baptista Martinho (Técnico Superior);»
+Vogais efectivos: [nome] (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e [nome] (Técnico Superior);»
 
 19 de Março de 2010. - O Presidente, Manuel Luís da Rosa Narra.
 

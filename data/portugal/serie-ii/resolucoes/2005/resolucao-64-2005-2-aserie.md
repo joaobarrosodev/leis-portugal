@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1751841:por
-  label: "Aceite o pedido de renúncia da engenheira Natércia Magalhães Rego Cabral, pela RES.27/2007.22.06.2007.PCM, DR.IIS\
-    \ [119] de 22.06.2007\0\0"
+  label: "Aceite o pedido de renúncia da engenheira [nome], pela RES.27/2007.22.06.2007.PCM, DR.IIS [119] de 22.06.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/27-2007-1751841
   date: '2007-06-22'
 - type: cites
@@ -112,39 +113,39 @@ Dr. Nuno Brito, director-geral dos Assuntos Comunitários (Ministério dos Negó
 
 Dr. Manuel José Ribeiro da Costa, director-geral de Estudos e Previsão (Ministério das Finanças e da Administração Pública);
 
-Mestra Elza Maria Henriques Deus Pais, responsável pela Estrutura de Missão contra a Violência Doméstica (Presidência do Conselho de Ministros);
+[nome], responsável pela Estrutura de Missão contra a Violência Doméstica (Presidência do Conselho de Ministros);
 
 Dr.ª Alda Caetano de Carvalho, directora-geral do Departamento de Prospectiva e Planeamento (Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional);
 
-Prof. Doutor António Miguel Amoedo Lebre de Freitas, director do Gabinete de Estratégia e Estudos (Ministério da Economia e da Inovação);
+Prof. [nome], director do Gabinete de Estratégia e Estudos (Ministério da Economia e da Inovação);
 
 Engenheira Natércia Magalhães Rego Cabral, presidente do Conselho Superior de Obras Públicas e Transportes (Ministério das Obras Públicas, Transportes e Comunicações);
 
 Dr.ª Cândida Soares, directora-geral de Estudos, Estatística e Planeamento (Ministério do Trabalho e da Solidariedade Social);
 
-Dr. Edmundo Gomes, director do Gabinete de Gestão Financeira (Ministério da Educação).
+Dr. [nome], director do Gabinete de Gestão Financeira (Ministério da Educação).
 
 2 - Designar como suplentes dos representantes referidos no número anterior:
 
-Dr.ª Nelza Vargas Florêncio, directora do Gabinete de Estudos e Planeamento de Instalações (Ministério da Administração Interna);
+Dr.ª [nome], directora do Gabinete de Estudos e Planeamento de Instalações (Ministério da Administração Interna);
 
 Dr.ª Teresa Maria Caldeira Temudo Nunes, directora-geral da Administração Pública (Ministério das Finanças e da Administração Pública);
 
 Engenheiro João Gonçalves, presidente do Instituto do Ambiente (Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional);
 
-Engenheiro Nuno Jorge Martins Pião de Souza e Silva, subdirector do Gabinete de Estratégia e Estudos (Ministério da Economia e da Inovação);
+Engenheiro [nome], subdirector do Gabinete de Estratégia e Estudos (Ministério da Economia e da Inovação);
 
-Prof. Doutor António Manuel Soares Serrano, director do Gabinete de Planeamento e Política Agro-Alimentar (Ministério da Agricultura, do Desenvolvimento Rural e das Pescas);
+Prof. [nome], director do Gabinete de Planeamento e Política Agro-Alimentar (Ministério da Agricultura, do Desenvolvimento Rural e das Pescas);
 
 Dr. Fernando Ribeiro Lopes, director-geral do Emprego e Relações de Trabalho (Ministério do Trabalho e da Solidariedade Social);
 
 Dr. Manuel Ferreira Teixeira, presidente do Instituto de Gestão Informática e Financeira (Ministério da Saúde);
 
-Prof. Doutor Luís Torres de Magalhães, presidente da UMIC Agência para a Sociedade do Conhecimento (Ministério da Ciência, Tecnologia e Ensino Superior).
+Prof. [nome], presidente da UMIC Agência para a Sociedade do Conhecimento (Ministério da Ciência, Tecnologia e Ensino Superior).
 
-3 - Designar como representante efectiva do sector empresarial do Estado no Conselho Económico e Social a Dr.ª Maria José Marrafinha Pardana Constâncio.
+3 - Designar como representante efectiva do sector empresarial do Estado no Conselho Económico e Social a Dr.ª [nome].
 
-4 - Designar suplente da representante designada no número anterior o Dr. José Manuel da Silva Rodrigues.
+4 - Designar suplente da representante designada no número anterior o Dr. [nome].
 
 5 - A presente resolução produz efeitos desde a data da sua aprovação.
 

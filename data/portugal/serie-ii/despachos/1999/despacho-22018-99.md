@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Deliberação genérica n.º 2
 
 1 - Para os efeitos do disposto no [Decreto-Lei n.º 216/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1997-208254), de 18 de Agosto, consideram-se como tendo nível, objectivos e natureza idênticos aos do grau de doutor pelas universidades portuguesas os graus académicos indicados no mapa anexo a esta deliberação, que dela se considera parte integrante, desde que conferidos por universidades de qualquer dos países nele referidos.
 
-2 - No caso da Suíça, ficam também abrangidos por esta deliberação o grau de docteur atribuído pela École Polytechnique Fédérale de Lausanne e o grau de doktor atribuído pela Eidgenossische Hochschule de Zurich.
+2 - No caso da Suíça, ficam também abrangidos por esta deliberação o grau de docteur atribuído pela École Polytechnique Fédérale de Lausanne e o grau de doktor atribuído pela [nome].
 
 3 - No caso da Suíça, não são abrangidos pela presente deliberação, por não corresponderem à natureza e objectivos do grau de doutor pelas universidades portuguesas, os graus académicos de doktor, docteur e dottore em Medicina, Medicina Dentária e Medicina Veterinária obtidos após períodos de trabalho de um a quatro semestres.
 

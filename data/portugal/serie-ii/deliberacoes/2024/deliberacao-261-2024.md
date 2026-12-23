@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,9 +115,9 @@ A Divisão da Conferência de Serviços tem, pois, uma função de primordial im
 
 Neste pressuposto, importa dotar desde já a referida divisão com o dirigente intermédio de 2.º grau, que a chefiará, tudo no sentido de se operacionalizar a conferência de serviços na sua dupla vertente, de conferência interna e externa, assegurando-se, assim, o papel conferido por lei às CCDR, I. P., muito concretamente nos domínios fixados nas várias alíneas do n.º 1 do artigo 5.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio;
 
-O técnico superior António Ernesto Trindade Correia de Magalhães, tendo já exercido funções na CCDR LVT como chefe de divisão de apoio jurídico e enquanto técnico superior, revela reunir o perfil e as condições adequados para o exercício do cargo de chefe da Divisão da Conferência de Serviços, que integra a Unidade de Serviços Jurídicos e de Apoio à Administração Local.
+O técnico superior [nome], tendo já exercido funções na CCDR LVT como chefe de divisão de apoio jurídico e enquanto técnico superior, revela reunir o perfil e as condições adequados para o exercício do cargo de chefe da Divisão da Conferência de Serviços, que integra a Unidade de Serviços Jurídicos e de Apoio à Administração Local.
 
-Assim, o Conselho Diretivo, em reunião de 8 de janeiro de 2024, deliberou pela designação em regime de substituição do licenciado António Ernesto Trindade Correia de Magalhães para o exercício do cargo de direção intermédia de 2.º grau de chefe da Divisão da Conferência de Serviços;
+Assim, o Conselho Diretivo, em reunião de 8 de janeiro de 2024, deliberou pela designação em regime de substituição do licenciado [nome] para o exercício do cargo de direção intermédia de 2.º grau de chefe da Divisão da Conferência de Serviços;
 
 Esta designação em regime de substituição é determinada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
@@ -127,42 +129,6 @@ A nota curricular consta em anexo.
 
 Nota Curricular
 
-António Correia de Magalhães
-
-Data de Nascimento: [data]
-
-Currículo Académico
-
-Licenciatura em Direito, em 1989, na área de Ciências Jurídicas, pelo Departamento de Direito da Universidade Portucalense do Porto.
-
-Advogado com a cédula profissional n.º 4185.
-
-Inscrição na Ordem dos Advogados suspensa, a seu pedido.
-
-Currículo Profissional
-
-De 27 de julho a 17 de dezembro de 1992, exerceu funções como conselheiro técnico do Secretário de Estado da Administração Local e Ordenamento do Território;
-
-Em 18 de novembro de 1993, iniciou o exercício de funções no Gabinete Jurídico da então Comissão de Coordenação da Região de Lisboa e Vale do Tejo (CCRLVT), na área do planeamento e ordenamento do território, em regime de contrato a termo certo, situação que manteve até junho de 1998;
-
-Em 17 de junho de 1998, após concurso, tomou posse como técnico superior de 2.ª classe do quadro de pessoal da Comissão de Coordenação da Região de Lisboa e Vale do Tejo;
-
-Entre abril e julho de 1998, lecionou a cadeira semestral de Direito do Ordenamento do território no CESE de gestão autárquica e regional da Escola Superior de Gestão de Santarém;
-
-Em 25 de outubro de 1999, após concurso, aceitou o lugar de técnico superior de 1.ª classe do quadro de pessoal da Comissão de Coordenação da Região de Lisboa e Vale do Tejo;
-
-Entre 9 de outubro de 2006 e o dia 20 de dezembro de 2013, exerceu funções de Chefe de Divisão do Gabinete Jurídico da Comissão de Coordenação e Desenvolvimento e Regional de Lisboa e Vale do Tejo (CCDRLVT);
-
-De 21 de dezembro de 2013 até 3 de dezembro de 2015, desempenhou as funções de técnico superior na Divisão de Apoio Jurídico da DSAJAL/CCDR-LVT;
-
-De 4 de dezembro de 2015 a 5 de novembro de 2017, exerceu funções de Adjunto no Gabinete da Senhora Secretária de Estado do Ordenamento do Território e da Conservação da Natureza (XXI Governo Constitucional);
-
-De 6 de novembro de 2017 até à presente data, desempenha funções de técnico superior na Divisão de Apoio Jurídico da DSAJAL, da então CCDR LVT.
-
-Exerceu atividade como formador em ação de formação ministrada pela CCDR sobre enquadramento legal dos instrumentos de gestão territorial;
-
-Integrou grupos constituídos a nível ministerial para a preparação da Lei de Bases do Ordenamento Território e regulamentação da [Lei n.º 44/2004](https://diariodarepublica.pt/dr/detalhe/lei/44-2004-480525), de 19 de agosto, e para avaliação dos mecanismos de consolidação da fusão das competências da Conservação da Natureza e das Florestas no Instituto da Conservação da Natureza e das Florestas, I. P.
-
-Exerceu advocacia nas áreas do direito societário e administrativo.
+[…]
 
 317344793
